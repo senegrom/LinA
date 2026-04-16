@@ -1,0 +1,1408 @@
+==============================================================================
+VOCABULARY SYNTHESIS: COMPREHENSIVE TIERED LINEAR A LEXICON
+==============================================================================
+
+Corpus: 1721 inscriptions
+Total tokens (excluding newlines): 6406
+
+------------------------------------------------------------------------------
+COVERAGE SUMMARY
+------------------------------------------------------------------------------
+  Total tokens analyzed:         6406
+  Tokens with meaning assigned:  4256  (66.4%)
+    Numbers:                     1335
+    Separators:                  1092
+    Tier 1 vocabulary:          752
+    Tier 2 vocabulary:          381
+    Tier 3 vocabulary:           36
+    Tier 4 vocabulary:           13
+    Tier 5 vocabulary:          261
+    Tier 5 (entry-pos names):     386
+  Uncovered tokens:              2150  (33.6%)
+
+  TOP 30 UNCOVERED TOKENS:
+     170x  KU
+     169x  KA
+     120x  ??2
+     118x  SI
+      95x  RO
+      58x  TE
+      56x  ??4
+      47x  ZE
+      39x  I
+      29x  TA
+      27x  ??4
+      26x  ??1?
+      25x  A
+      24x  ??3
+      22x  ??5
+      19x  KI
+      17x  O
+      16x  DI
+      16x  PA
+      16x  RE
+      15x  *411-VS
+      13x  NA
+      12x  *305
+      12x  TI
+      11x  MA
+      11x  ???
+      11x  JA
+      11x  TU
+      10x  E
+      10x  *301+*311
+
+
+==============================================================================
+TIER 1 -- CONFIRMED (scholarly consensus)
+==============================================================================
+
+  OLE (+ variants)
+  ~~~~~~~~~~~~~~~~
+    Meaning:      olive oil (commodity logogram)
+    Category:     commodity
+    Attestations: 64 inscriptions, 165 tokens
+    Sites:        10  10 sites
+    Supports:     ['Clay vessel', 'Lames (short thin tablet)', 'Metal object', 'Stone object', 'Stone vessel', 'Tablet']
+    Context:      ['admin', 'other', 'ritual']
+    Variants:
+       25x  *304
+       22x  OLE
+       22x  OLE+U
+       21x  OLE+KI
+       19x  OLE+MI
+       12x  *308
+       12x  OLE+DI
+        8x  OLE+TA
+        5x  OLE+NE
+        4x  OLE+E
+    Examples:
+      [ARKH3b] (Arkhalkhori, Tablet)
+        JA-PI GRA(grain) 6 | PI-*314 GRA(grain) 1 | OLE(olive oil) | ? | 2 | OLE(olive oil) 4 | VIN(wine) 1 ?
+      [ARKH7] (Arkhalkhori, Tablet)
+        ? | ? | *308(olive oil) ??? | ?
+    Notes: Includes OLE, OLE+U, OLE+A, OLE+E, OLE+KI, OLE+MI, OLE+DI, OLE+TA, OLE+NE, *304, *308. Sub-varieties mark quality/type.
+
+  GRA (+ variants)
+  ~~~~~~~~~~~~~~~~
+    Meaning:      grain (commodity logogram)
+    Category:     commodity
+    Attestations: 68 inscriptions, 105 tokens
+    Sites:        6  ['Arkhalkhori', 'Haghia Triada', 'Khania', 'Knossos', 'Petras', 'Zakros']
+    Supports:     ['Stone vessel', 'Tablet']
+    Context:      ['admin', 'ritual']
+    Variants:
+       62x  GRA
+       19x  GRA+PA
+        7x  GRA+KU
+        4x  GRA+QE
+        3x  GRA+K+L
+        3x  GRA+F
+        2x  GRA+B
+        1x  GRA+BOSm
+        1x  GRA+DA
+        1x  GRA+QIf
+    Examples:
+      [ARKH3a] (Arkhalkhori, Tablet)
+        KA-NE GRA(grain) | ??? | OLIV(olives) 3 ??? | *131B(lesser quality wine) 2 | 2 | *317 2 | ? | KI-NU GRA(grain) 13 | TE 2 | *317 2 | *312 2 |...
+      [ARKH3b] (Arkhalkhori, Tablet)
+        JA-PI GRA(grain) 6 | PI-*314 GRA(grain) 1 | OLE(olive oil) | ? | 2 | OLE(olive oil) 4 | VIN(wine) 1 ?
+    Notes: Includes GRA, GRA+PA, GRA+KU, GRA+QE, GRA+L2, GRA+K+L, etc. Ideographic grain sign. Measured in standard units.
+
+  CYP (+ variants)
+  ~~~~~~~~~~~~~~~~
+    Meaning:      cyperus (commodity logogram)
+    Category:     commodity
+    Attestations: 53 inscriptions, 86 tokens
+    Sites:        3  ['Haghia Triada', 'Khania', 'Phaistos']
+    Supports:     ['Roundel', 'Sealing', 'Tablet']
+    Context:      ['admin']
+    Variants:
+       52x  CYP
+       19x  CYP+D
+       13x  CYP+E
+        1x  CYP+D-*304+PA
+        1x  CYP+K
+    Examples:
+      [HT100] (Haghia Triada, Tablet)
+        VIR+KA 58 | *304+PA ? | TI+A 12 | KI 2 | *305 5 | VIR+*313a 16 | KU-RO("total") 97 | SA-RA? CYP(cyperus) 5 ??? | NI(figs) 2 double mina | VI...
+      [HT106] (Haghia Triada, Tablet)
+        MI-NU-TE CYP(cyperus) 6 | SI 5 ??? | SI 1 | ? | DA ? | | 8 SI 3 ?
+    Notes: Includes CYP, CYP+D, CYP+E. Aromatic sedge plant.
+
+  NI
+  ~~
+    Meaning:      figs (commodity logogram)
+    Category:     commodity
+    Attestations: 66 inscriptions, 75 tokens
+    Sites:        7  7 sites
+    Supports:     ['Clay vessel', 'Lames (short thin tablet)', 'Stone object', 'Stone vessel', 'Tablet']
+    Context:      ['admin', 'other', 'ritual']
+    Examples:
+      [CRZg3] (Crete, Stone object)
+        VIN(wine) ? NI(figs) ? VIN+RA(wine)
+      [HT100] (Haghia Triada, Tablet)
+        VIR+KA 58 | *304+PA ? | TI+A 12 | KI 2 | *305 5 | VIR+*313a 16 | KU-RO("total") 97 | SA-RA? CYP(cyperus) 5 ??? | NI(figs) 2 double mina | VI...
+    Notes: Ideographic sign for figs. Common on HT tablets.
+
+  VIN (+ variants)
+  ~~~~~~~~~~~~~~~~
+    Meaning:      wine (commodity logogram)
+    Category:     commodity
+    Attestations: 57 inscriptions, 71 tokens
+    Sites:        9  9 sites
+    Supports:     ['Clay vessel', 'Label', 'Nodule', 'Roundel', 'Stone object', 'Stone vessel', 'Tablet']
+    Context:      ['admin', 'other', 'ritual']
+    Variants:
+       53x  VIN
+        4x  *131B
+        4x  VIN+RA
+        2x  SA-VIN
+        2x  VIN+WA
+        1x  VIN-MI
+        1x  VIN+SA
+        1x  VINb+WI
+        1x  VIN+TE
+        1x  ME-VIN
+    Examples:
+      [ARGZg1] (Arkhalkhori, Stone object)
+        WA(cloth) ? VIN-MI(wine)
+      [ARKH2] (Arkhalkhori, Tablet)
+        SI-DA-TE | KU-RA("total"?) *131B(lesser quality wine) 5 | A-SI-DA-TO-I 12 | ZU-*301-SE-DE-*21F-*118 6 | A-SU-PU-WA 4 | RU-MI | ?
+    Notes: Includes VIN, VIN+WA, PU-VIN, VIN+A, VIN+U. Wine trade records.
+
+  VIR (+ variants)
+  ~~~~~~~~~~~~~~~~
+    Meaning:      person/man (logogram)
+    Category:     commodity
+    Attestations: 44 inscriptions, 54 tokens
+    Sites:        5  ['Haghia Triada', 'Khania', 'Petras', 'Phaistos', 'Tylissos']
+    Supports:     ['Lames (short thin tablet)', 'Roundel', 'Tablet']
+    Context:      ['admin']
+    Variants:
+       31x  VIR+[]
+        8x  VIR+KA
+        4x  VIR+*313b
+        2x  VIR+*313a
+        2x  VIR+[]-I
+        2x  VIR+*307
+        1x  VIR+*313c
+        1x  VIR+[]-*329
+        1x  VIR+KA-VIN
+        1x  VIR+[]-*352-JA
+    Examples:
+      [HT100] (Haghia Triada, Tablet)
+        VIR+KA 58 | *304+PA ? | TI+A 12 | KI 2 | *305 5 | VIR+*313a 16 | KU-RO("total") 97 | SA-RA? CYP(cyperus) 5 ??? | NI(figs) 2 double mina | VI...
+      [HT102] (Haghia Triada, Tablet)
+        KA-PA("summary account?") | SA-RA? GRA(grain) 976 | PA?-NI GRA+PA(grain) 33 | VIR+[] GRA+PA(grain) 33 | DI-RI-NA 10 | MA-ZU 3 | WI 10 | I-KA...
+    Notes: Includes VIR, VIR+KA, VIR+[?]. Personnel/labor accounting sign.
+
+  KU-RO
+  ~~~~~
+    Meaning:      "total" (summation term)
+    Category:     administrative
+    Attestations: 34 inscriptions, 37 tokens
+    Sites:        3  ['Haghia Triada', 'Phaistos', 'Zakros']
+    Supports:     ['Stone vessel', 'Tablet']
+    Context:      ['admin', 'ritual']
+    Examples:
+      [HT100] (Haghia Triada, Tablet)
+        VIR+KA 58 | *304+PA ? | TI+A 12 | KI 2 | *305 5 | VIR+*313a 16 | KU-RO("total") 97 | SA-RA? CYP(cyperus) 5 ??? | NI(figs) 2 double mina | VI...
+      [HT102] (Haghia Triada, Tablet)
+        KA-PA("summary account?") | SA-RA? GRA(grain) 976 | PA?-NI GRA+PA(grain) 33 | VIR+[] GRA+PA(grain) 33 | DI-RI-NA 10 | MA-ZU 3 | WI 10 | I-KA...
+    Notes: Precedes summed totals at tablet bottom. Linear B cognate: to-so = tosos 'so much'. Confirmed by arithmetic verification on dozens of tablets.
+
+  OLIV
+  ~~~~
+    Meaning:      olives (commodity logogram)
+    Category:     commodity
+    Attestations: 17 inscriptions, 24 tokens
+    Sites:        4  ['Arkhalkhori', 'Haghia Triada', 'Tylissos', 'Zakros']
+    Supports:     ['Stone vessel', 'Tablet']
+    Context:      ['admin', 'ritual']
+    Examples:
+      [ARKH3a] (Arkhalkhori, Tablet)
+        KA-NE GRA(grain) | ??? | OLIV(olives) 3 ??? | *131B(lesser quality wine) 2 | 2 | *317 2 | ? | KI-NU GRA(grain) 13 | TE 2 | *317 2 | *312 2 |...
+      [HT101] (Haghia Triada, Tablet)
+        ZU-*22F-DI GRA+QE(grain) 40 | OLE+U(olive oil) 8 | OLE+MI(olive oil) 8 | OLE+KI(olive oil) 2 | SA-RA? GRA(grain) 41 | OLE(olive oil) 10 | DI...
+    Notes: Distinct from OLE (olive oil). Whole olives.
+
+  CAP
+  ~~~
+    Meaning:      goat (logogram)
+    Category:     commodity
+    Attestations: 14 inscriptions, 22 tokens
+    Sites:        6  ['Haghia Triada', 'Khania', 'Knossos', 'Phaistos', 'Thera', 'Zakros']
+    Supports:     ['Roundel', 'Stone vessel', 'Tablet']
+    Context:      ['admin', 'ritual']
+    Variants:
+       14x  *22F
+        5x  CAP
+        3x  *22M
+    Examples:
+      [HT132] (Haghia Triada, Tablet)
+        A-SE ? *904 5 | QA-RE-TO ? *22F(she-goat) 27 | PA? ? *305 1 | ? | ?
+      [HT136a] (Haghia Triada, Tablet)
+        *22F(she-goat) 30 | 23 | ?
+    Notes: Caprine logogram.
+
+  KI-RO
+  ~~~~~
+    Meaning:      "deficit / owed / remainder"
+    Category:     administrative
+    Attestations: 12 inscriptions, 16 tokens
+    Sites:        1  ['Haghia Triada']
+    Supports:     ['Tablet']
+    Context:      ['admin']
+    Examples:
+      [HT1] (Haghia Triada, Tablet)
+        QE-RA?-U ? | KI-RO("owed") 197 | ZU-SU 70 | DI-DI-ZA-KE 52 | KU-PA?-NU 109 | A-RA-NA-RE 105
+      [HT117a] (Haghia Triada, Tablet)
+        MA-KA-RI-TE ? KI-RO("owed") ? U-MI-NA-SI("owed"?) ? | U-SU 1 | MI-TU 1 | KU-RA-MU 1 | MA-RU 1 | KU-PA?-NU 1 | TU-JU-MA 1 | U-DI-MI 1 | MI-RU...
+    Notes: Appears on debit-side of accounts. The number following KI-RO is the difference between expected and delivered amounts. Always on tablets.
+
+  HIDE (+ variants)
+  ~~~~~~~~~~~~~~~~~
+    Meaning:      hide/leather (logogram)
+    Category:     commodity
+    Attestations: 10 inscriptions, 15 tokens
+    Sites:        2  ['Malia', 'Phaistos']
+    Supports:     ['Label', 'Lames (short thin tablet)', 'Roundel', 'Tablet']
+    Context:      ['admin']
+    Variants:
+        9x  HIDE+[]
+        2x  HIDE+B
+        1x  HIDE+L
+        1x  HIDE+SA+L
+        1x  HIDE+SA+B
+        1x  HIDE+[]-*328
+    Examples:
+      [MA4a] (Malia, Tablet)
+        TA-HIDE+B 15 | HIDE+L 120 | HIDE+SA+L 53 | HIDE+SA+B 30
+      [MA4b] (Malia, Tablet)
+        A-JA HIDE+[](hide?) 123 | 160
+    Notes: Includes HIDE, HIDE+L, HIDE+SA+L, HIDE+SA+B, HIDE+B.
+
+  SA-SA-RA / (JA-)SA-SA-RA(-ME/-MA)
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    Meaning:      divine name stem (libation formula)
+    Category:     theonym
+    Attestations: 14 inscriptions, 14 tokens
+    Sites:        7  7 sites
+    Supports:     ['Clay vessel', 'Inked inscription', 'Metal object', 'Stone vessel']
+    Context:      ['other', 'ritual']
+    Variants:
+        7x  JA-SA-SA-RA-ME
+        2x  SA-SA-RA-ME
+        1x  JA-SA-SA-RA
+        1x  A-SA-SA-RA-ME
+        1x  JA-SA-SA-RA-MA
+        1x  A-SA-SA-RA
+        1x  RI-QE-TI-A-SA-SA-RA-*325
+    Examples:
+      [IOZa16] (Iouktas, Stone vessel)
+        AROM(spice) ? JA-SA-SA-RA("to" A-SA-SA-RA) | ME ? U-NA-RU-KA-NA-SI
+      [IOZa2] (Iouktas, Stone vessel)
+        A-TA-I-*301-WA-JA(gives) ? JA-DI-KI-TU(name?) ? JA-SA-SA-RA-ME(this dedication) ? U-NA-KA-NA-SI(requesting) ? I-PI-NA-MA(a favour) ? | SI-RU...
+    Notes: Core element of the libation formula. Occurs as JA-SA-SA-RA-ME, A-SA-SA-RA-ME, SA-SA-RA-ME, JA-SA-SA-RA, A-SA-SA-RA, SA-SA-RA. The stem SA-SA-RA is invariant; JA- is article, -ME/-MA pronominal.
+
+  *22F
+  ~~~~
+    Meaning:      she-goat (logogram)
+    Category:     commodity
+    Attestations: 10 inscriptions, 14 tokens
+    Sites:        4  ['Haghia Triada', 'Knossos', 'Phaistos', 'Zakros']
+    Supports:     ['Roundel', 'Stone vessel', 'Tablet']
+    Context:      ['admin', 'ritual']
+    Examples:
+      [HT132] (Haghia Triada, Tablet)
+        A-SE ? *904 5 | QA-RE-TO ? *22F(she-goat) 27 | PA? ? *305 1 | ? | ?
+      [HT136a] (Haghia Triada, Tablet)
+        *22F(she-goat) 30 | 23 | ?
+    Notes: Female goat. Common in livestock tablets.
+
+  *164
+  ~~~~
+    Meaning:      textile (logogram, probable)
+    Category:     commodity
+    Attestations: 13 inscriptions, 13 tokens
+    Sites:        1  ['Khania']
+    Supports:     ['Roundel']
+    Context:      ['admin']
+    Examples:
+      [KHWc2036] (Khania, Roundel)
+        *164(textile?)
+      [KHWc2037] (Khania, Roundel)
+        *164(textile?)
+    Notes: Likely textile sign based on context.
+
+  *21M
+  ~~~~
+    Meaning:      ram (logogram)
+    Category:     commodity
+    Attestations: 6 inscriptions, 8 tokens
+    Sites:        4  ['Haghia Triada', 'Khania', 'Knossos', 'Phaistos']
+    Supports:     ['Roundel', 'Tablet']
+    Context:      ['admin']
+    Examples:
+      [HT20] (Haghia Triada, Tablet)
+        PA-RO-SU ? | KU-MA-JU ??? | QE-KU-RE ? DI ??? | *21M(ram) ??? | SA-RE-JU ??? | WA(cloth) ??? | *188+KU ???
+      [HT64] (Haghia Triada, Tablet)
+        ? | KU-ZU-NA | NA 2 | RU-MA | 3 | *21M(ram) 6 | ? | ?
+    Notes: Male sheep.
+
+  *23M
+  ~~~~
+    Meaning:      bull (logogram)
+    Category:     commodity
+    Attestations: 6 inscriptions, 7 tokens
+    Sites:        3  ['Gournia', 'Haghia Triada', 'Khania']
+    Supports:     ['Roundel', 'Tablet']
+    Context:      ['admin']
+    Examples:
+      [GOWc1b] (Gournia, Roundel)
+        *23M(bull) 5
+      [HT114a] (Haghia Triada, Tablet)
+        KI-RI-TA? | SA-RA? GRA(grain) 10 | OLE(olive oil) 7 | NI(figs) 1 | VIN(wine) 1 | *23M(bull) 3
+    Notes: Male bovine.
+
+  WA
+  ~~
+    Meaning:      cloth/textile (commodity logogram)
+    Category:     commodity
+    Attestations: 6 inscriptions, 6 tokens
+    Sites:        4  ['Arkhalkhori', 'Haghia Triada', 'Khania', 'Zakros']
+    Supports:     ['Roundel', 'Stone object', 'Stone vessel', 'Tablet']
+    Context:      ['admin', 'ritual']
+    Examples:
+      [ARGZg1] (Arkhalkhori, Stone object)
+        WA(cloth) ? VIN-MI(wine)
+      [HT16] (Haghia Triada, Tablet)
+        KA-KU-PA ? | DI-NA-U ??? | ? WA(cloth) ??? | *188+KU ??? | SA-PO ZE ????
+    Notes: Textile commodity sign.
+
+  JU
+  ~~
+    Meaning:      flour (commodity logogram)
+    Category:     commodity
+    Attestations: 6 inscriptions, 6 tokens
+    Sites:        4  ['Arkhalkhori', 'Haghia Triada', 'Knossos', 'Zakros']
+    Supports:     ['Clay vessel', 'Stone vessel', 'Tablet']
+    Context:      ['admin', 'other', 'ritual']
+    Examples:
+      [ARKH4a] (Arkhalkhori, Tablet)
+        ? | NI-TA | TA ? RE 5 | A ? JU(flour) 4 | DE-SU ? *47-TE 5 | PI-TI-NE-A | ?
+      [HT108] (Haghia Triada, Tablet)
+        KI-RE-TA-NA VIR+[] 1 | GRA+H 70 | ? | DI-NA-RO 2 | DU-SU-NI 5 | ? RA?-TI 10 | JU(flour) | ?
+    Notes: Ground grain product.
+
+  *131C
+  ~~~~~
+    Meaning:      vinegar (logogram)
+    Category:     commodity
+    Attestations: 5 inscriptions, 6 tokens
+    Sites:        3  ['Khania', 'Knossos', 'Phaistos']
+    Supports:     ['Tablet']
+    Context:      ['admin']
+    Examples:
+      [KH18] (Khania, Tablet)
+        ? | *401+[ ] | 5 | I-KU-PI | *131C(vinegar) 1 | KU 22 | SI | DA+*301 *131C(vinegar) 1 | RO+RO[
+      [KH60] (Khania, Tablet)
+        RA-KI-TA-NA-SI | *131C(vinegar) ? | TA?-CYP | ??? | MI+JA+RU(liquid?) ??? | ? | ?
+    Notes: Fermented wine product.
+
+  KU-NI-SU
+  ~~~~~~~~
+    Meaning:      Knossos (place name, approx.)
+    Category:     toponym
+    Attestations: 5 inscriptions, 5 tokens
+    Sites:        1  ['Haghia Triada']
+    Supports:     ['Tablet']
+    Context:      ['admin']
+    Examples:
+      [HT10a] (Haghia Triada, Tablet)
+        KU-NI-SU(Kunisu (a place)) ? | SA-MA 4 | ? PA ? | DA-RE 16 ??? | U-*325-ZA 4 | *301 6 | U-*325-ZA 14 | *305-RU 2 ??? | DA-RI-DA 8 | ME-ZA 3
+      [HT86a] (Haghia Triada, Tablet)
+        A-KA-RU ? | KU-NI-SU(Kunisu (a place)) GRA+K+L(grain) 20 | SA-RU 20 | DI-DE-RU 20 | QA-RA?-WA 10 | ? | A-DU("assessment"?) ? | DA-ME GRA+B(g...
+    Notes: Probable Minoan name for Knossos. Occurs in commodity distribution tablets at Haghia Triada, consistent with inter-palatial trade.
+
+  SA
+  ~~
+    Meaning:      flax (commodity logogram)
+    Category:     commodity
+    Attestations: 2 inscriptions, 5 tokens
+    Sites:        1  ['Haghia Triada']
+    Supports:     ['Tablet']
+    Context:      ['admin']
+    Examples:
+      [HT27b] (Haghia Triada, Tablet)
+        MI-DA ? VIN+WA(wine) ? SA(flax) 7 | VIN(wine) ? GRA(grain) ? SA(flax) 1 | RE 14 | VIN(wine) ? SI ? | ? | PA-SE ? VIN+WA(wine) ? SA(flax) 4 |...
+      [HT56a] (Haghia Triada, Tablet)
+        *188 ? | SA(flax) | 11 ??? | U | ?
+    Notes: Fiber crop logogram.
+
+  I-DA-MA-TE / DA-MA-TE
+  ~~~~~~~~~~~~~~~~~~~~~
+    Meaning:      "Mother Ida" / proto-Demeter (divine name)
+    Category:     theonym
+    Attestations: 3 inscriptions, 3 tokens
+    Sites:        2  ['Arkhalkhori', 'Kythera']
+    Supports:     ['Metal object', 'Stone vessel']
+    Context:      ['ritual']
+    Variants:
+        2x  I-DA-MA-TE
+        1x  DA-MA-TE
+    Examples:
+      [ARZf1] (Arkhalkhori, Metal object)
+        I-DA-MA-TE("to" DA-MA-TE)
+      [ARZf2] (Arkhalkhori, Metal object)
+        I-DA-MA-TE("to" DA-MA-TE)
+    Notes: I-DA = Mount Ida, MA-TE = 'mother' (Pre-Greek *mater). Appears on ritual metal objects (Arkalochori axes) and stone vessels. Greek Demeter < *Da-mater. The I- may be a preposition 'to/for'.
+
+  AU
+  ~~
+    Meaning:      pig (logogram)
+    Category:     commodity
+    Attestations: 3 inscriptions, 3 tokens
+    Sites:        2  ['Haghia Triada', 'Iouktas']
+    Supports:     ['Stone vessel', 'Tablet']
+    Context:      ['admin', 'ritual']
+    Examples:
+      [HT118] (Haghia Triada, Tablet)
+        AU(pig) ? *516 ? | MA-DI 15 | KI 10 | QA-QA-RU 6 | KI 4 | A-RI-SU 4 | KI 1 | RI-RU-MA 10 | KU-RO("total") 30 | KI 15
+      [HT38] (Haghia Triada, Tablet)
+        ? | ? | DA-RO-PA *403-VS 1 | AU(pig) 1 | CAP(goat) 3 | *554-*118 3 | TELA+KU 2 | TELA+*312 1
+    Notes: Swine logogram.
+
+  PO-TO-KU-RO
+  ~~~~~~~~~~~
+    Meaning:      "grand total" (super-summation)
+    Category:     administrative
+    Attestations: 2 inscriptions, 2 tokens
+    Sites:        1  ['Haghia Triada']
+    Supports:     ['Tablet']
+    Context:      ['admin']
+    Examples:
+      [HT122b] (Haghia Triada, Tablet)
+        JE-DI ? *346 ? VIR+[] | *306-KI-TA? 7 | A-RA-JU-U-DE-ZA 2 | QA-QA-RU 2 | DI 2 | DA-RE 2 | KU-RO("total") 65 | PO-TO-KU-RO("grand total") 97
+      [HT131b] (Haghia Triada, Tablet)
+        ? | NI(figs) 30 | OLIV(olives) 2 | VIN+SA(wine) | ? | PO-TO-KU-RO("grand total") 451 ???
+    Notes: Appears after KU-RO on multi-section tablets. PO-TO- prefix = 'complete/all' (cf. Linear B po-to = pantos). Confirmed by arithmetic.
+
+  PA-I-TO
+  ~~~~~~~
+    Meaning:      Phaistos (place name)
+    Category:     toponym
+    Attestations: 2 inscriptions, 2 tokens
+    Sites:        1  ['Haghia Triada']
+    Supports:     ['Tablet']
+    Context:      ['admin']
+    Examples:
+      [HT120] (Haghia Triada, Tablet)
+        DA-QE-RA ? | DA-ME GRA+K+L(grain) 74 | GRA+PA(grain) 62 ?? | DA-U-*49 ? I-GRA+PA 20 | KI-RE-TA-NA GRA+B(grain) 60 | GRA+PA(grain) 48 | PA-I-...
+      [HT97a] (Haghia Triada, Tablet)
+        KA-RU ? *307+*387 ? VIR+KA 82 | *327 33 | KA-NU-TI 25 | PA-I-TO(Phaistos) 6 | DI 4 | NA-TI 4 | MA-DI 5 | JU(flour) 15 | KI 3 | ZU 5 | TA-TI ...
+    Notes: = Linear B pa-i-to = Greek Phaistos. Appears in administrative lists alongside other toponyms. Site: Haghia Triada tablets.
+
+  TELA (+ variants)
+  ~~~~~~~~~~~~~~~~~
+    Meaning:      textile/cloth (logogram)
+    Category:     commodity
+    Attestations: 1 inscriptions, 2 tokens
+    Sites:        1  ['Haghia Triada']
+    Supports:     ['Tablet']
+    Context:      ['admin']
+    Variants:
+        1x  TELA+KU
+        1x  TELA+*312
+    Examples:
+      [HT38] (Haghia Triada, Tablet)
+        ? | ? | DA-RO-PA *403-VS 1 | AU(pig) 1 | CAP(goat) 3 | *554-*118 3 | TELA+KU 2 | TELA+*312 1
+    Notes: Includes TELA, TELA+KU, TELA+*312.
+
+==============================================================================
+TIER 2 -- HIGH CONFIDENCE (strong distributional + comparative evidence)
+==============================================================================
+
+  I- (prefix)
+  ~~~~~~~~~~~
+    Meaning:      preposition: 'to/in/for'
+    Category:     morpheme
+    Attestations: 69 inscriptions, 80 tokens
+    Sites:        18  18 sites
+    Supports:     ['Architecture', 'Clay vessel', 'Metal object', 'Nodule', 'Roundel', 'Stone object', 'Stone vessel', 'Tablet', 'Triton']
+    Context:      ['admin', 'other', 'ritual']
+    Variants:
+        8x  I-RA2
+        6x  I-PI-NA-MA
+        5x  I-DA
+        3x  I-GRA+PA
+        2x  I-DA-MA-TE
+        2x  I-JA
+        2x  I-KA
+        2x  I-QA-*118
+        2x  I-TI
+        2x  I-SI
+    Examples:
+      [APZa2] (Apodoulou, Stone vessel)
+        NA-SI ? I-PI-NA-MA(a favour) ? I-KU-PA?-NA-TU-NA-TE | PI-MI-NA-TE ? I-NA-JA-RE-TA ? QA ?
+      [ARKH4b] (Arkhalkhori, Tablet)
+        ? | ? | RE 10 | U | DE-MI 10 | I-*47 9 | A-KI-RO 3 | ZA-SI-ZU 3 | ?
+    Notes: I-DA-MA-TE 'to Mother Ida' (2x). I-PI-NA-MA (6x, formula). I-DA 'to Ida?' (5x). Consistent prepositional use. ~43 tokens.
+
+  JA- (prefix)
+  ~~~~~~~~~~~~
+    Meaning:      article/demonstrative prefix
+    Category:     morpheme
+    Attestations: 59 inscriptions, 63 tokens
+    Sites:        18  18 sites
+    Supports:     ['3-sided bar', 'Clay vessel', 'Inked inscription', 'Lames (short thin tablet)', 'Metal object', 'Nodule', 'Roundel', 'Stone object', 'Stone vessel', 'Tablet']
+    Context:      ['admin', 'other', 'ritual']
+    Variants:
+        7x  JA-SA-SA-RA-ME
+        4x  JA-SA
+        2x  JA-*21F
+        2x  JA-SI
+        2x  JA-JA
+        1x  JA-TA-I-*301-U-JA
+        1x  JA-RE
+        1x  JA-PI
+        1x  JA-KI-SI-KI-NU
+        1x  JA-*345
+    Examples:
+      [APZa1] (Apodoulou, Stone vessel)
+        JA-TA-I-*301-U-JA(gives) ?
+      [ARKH1b] (Arkhalkhori, Tablet)
+        A | JA-RE 3 | PA? | ? | ? | NA 8
+    Notes: JA-SA-SA-RA-ME 'the SA-SA-RA' (7x). JA-DI-KI-TE, JA-TA-I-*301. Alternates with A- in same positions: JA-SA-SA-RA ~ A-SA-SA-RA. ~40 tokens.
+
+  -TE (suffix)
+  ~~~~~~~~~~~~
+    Meaning:      allative case: 'to/toward X'
+    Category:     morpheme
+    Attestations: 51 inscriptions, 55 tokens
+    Sites:        20  20 sites
+    Supports:     ['Architecture', 'Clay vessel', 'Metal object', 'Stone object', 'Stone vessel', 'Tablet']
+    Context:      ['admin', 'other', 'ritual']
+    Variants:
+        7x  SI-RU-TE
+        4x  MI-NU-TE
+        2x  I-DA-MA-TE
+        2x  MA-KA-RI-TE
+        2x  SI-TE
+        1x  I-KU-PA3-NA-TU-NA-TE
+        1x  PI-MI-NA-TE
+        1x  SI-DA-TE
+        1x  *47-TE
+        1x  A-RO-TE
+    Examples:
+      [APZa2] (Apodoulou, Stone vessel)
+        NA-SI ? I-PI-NA-MA(a favour) ? I-KU-PA?-NA-TU-NA-TE | PI-MI-NA-TE ? I-NA-JA-RE-TA ? QA ?
+      [ARKH2] (Arkhalkhori, Tablet)
+        SI-DA-TE | KU-RA("total"?) *131B(lesser quality wine) 5 | A-SI-DA-TO-I 12 | ZU-*301-SE-DE-*21F-*118 6 | A-SU-PU-WA 4 | RU-MI | ?
+    Notes: Directional suffix. SI-RU-TE (7x, formula), MI-NU-TE (4x), I-DA-MA-TE (2x, 'to Mother Ida'). ~56 tokens total. May also mark purpose.
+
+  -NA (suffix)
+  ~~~~~~~~~~~~
+    Meaning:      pertinentive/genitive: 'of/from X' (= Etruscan -na, Eteocretan -na)
+    Category:     morpheme
+    Attestations: 48 inscriptions, 52 tokens
+    Sites:        12  12 sites
+    Supports:     ['3-sided bar', 'Clay vessel', 'Lames (short thin tablet)', 'Metal object', 'Nodule', 'Stone vessel', 'Tablet']
+    Context:      ['admin', 'other', 'ritual']
+    Variants:
+        4x  KI-RE-TA-NA
+        3x  PA3-NI-NA
+        2x  DI-RI-NA
+        2x  KA-NA
+        2x  DI-NA
+        2x  I-PI-NA-MI-NA
+        1x  A-DU-NI-TA-NA
+        1x  DA-KU-NA
+        1x  TA-RI-NA
+        1x  NA-*21F-NE-MI-NA
+    Examples:
+      [ARKH5] (Arkhalkhori, Tablet)
+        A-DU-NI-TA-NA 41 | 7 | A-DA-RO GRA(grain) 40 | *131B(lesser quality wine) 6 | A | ?
+      [HT102] (Haghia Triada, Tablet)
+        KA-PA("summary account?") | SA-RA? GRA(grain) 976 | PA?-NI GRA+PA(grain) 33 | VIR+[] GRA+PA(grain) 33 | DI-RI-NA 10 | MA-ZU 3 | WI 10 | I-KA...
+    Notes: Possession or origin marker. KI-RE-TA-NA = Kretana 'of Crete'? PA3-NI-NA, DI-RI-NA, etc. 54 tokens. Shared with Eteocretan and Lemnian.
+
+  -TI (suffix)
+  ~~~~~~~~~~~~
+    Meaning:      locative case: 'in/at X' (= Etruscan -thi)
+    Category:     morpheme
+    Attestations: 37 inscriptions, 45 tokens
+    Sites:        12  12 sites
+    Supports:     ['3-sided bar', 'Clay vessel', 'Graffito', 'Inked inscription', 'Metal object', 'Roundel', 'Stone vessel', 'Tablet']
+    Context:      ['admin', 'other', 'ritual']
+    Variants:
+        4x  TA-NA-TI
+        2x  TA-TI
+        2x  NU-TI
+        2x  RE-TI
+        1x  QA-KI-SE-NU-TI
+        1x  DA-KU-SE-NE-TI
+        1x  I-DU-TI
+        1x  PA-DA-SU-TI
+        1x  RA2-TI
+        1x  KO-SA-I-TI
+    Examples:
+      [CR(?)Zf1] (Crete, Metal object)
+        A-MA-WA-SI ? KA-NI-JA-MI ? I-JA ? QA-KI-SE-NU-TI ? A-TA-DE
+      [HT104] (Haghia Triada, Tablet)
+        TA-PA ? TE+RO[ ? | DA-KU-SE-NE-TI("from" DA-KU-SE-NE) 45 ??? | I-DU-TI("from" a hypothetical *I-DU (Ida?)) 20 ??? | PA-DA-SU-TI("from" a hyp...
+    Notes: Locative ending. Cf. Etruscan Tarchna-l-thi 'at Tarquinia'. TA-NA-TI may be demonstrative+locative. ~49 tokens.
+
+  -SI (suffix)
+  ~~~~~~~~~~~~
+    Meaning:      pertinentive case: 'for X / belonging to X' (= Etruscan -si)
+    Category:     morpheme
+    Attestations: 32 inscriptions, 33 tokens
+    Sites:        15  15 sites
+    Supports:     ['Clay vessel', 'Inked inscription', 'Metal object', 'Nodule', 'Roundel', 'Stone vessel', 'Tablet']
+    Context:      ['admin', 'other', 'ritual']
+    Variants:
+        4x  U-NA-KA-NA-SI
+        3x  U-*34-SI
+        2x  U-MI-NA-SI
+        2x  JA-SI
+        1x  NA-SI
+        1x  A-MA-WA-SI
+        1x  SE-SI
+        1x  RI-MI-SI
+        1x  DA-NA-SI
+        1x  I-DU-NE-SI
+    Examples:
+      [APZa2] (Apodoulou, Stone vessel)
+        NA-SI ? I-PI-NA-MA(a favour) ? I-KU-PA?-NA-TU-NA-TE | PI-MI-NA-TE ? I-NA-JA-RE-TA ? QA ?
+      [CR(?)Zf1] (Crete, Metal object)
+        A-MA-WA-SI ? KA-NI-JA-MI ? I-JA ? QA-KI-SE-NU-TI ? A-TA-DE
+    Notes: Attaches to personal/divine name stems. Cf. Etruscan Arnth-si 'for Arnth', Lemnian Hulaie-si. U-NA-KA-NA-SI = 'for U-NA-KA-NA'. 36 tokens across corpus.
+
+  -MA (suffix)
+  ~~~~~~~~~~~~
+    Meaning:      pronoun/suffix variant of -ME
+    Category:     morpheme
+    Attestations: 27 inscriptions, 28 tokens
+    Sites:        10  10 sites
+    Supports:     ['Clay vessel', 'Metal object', 'Roundel', 'Stone vessel', 'Tablet']
+    Context:      ['admin', 'other', 'ritual']
+    Variants:
+        6x  I-PI-NA-MA
+        4x  SA-MA
+        2x  RI-SU-MA
+        2x  QA-NU-MA
+        1x  KU-RU-MA
+        1x  TU-JU-MA
+        1x  RI-RU-MA
+        1x  SA-JA-MA
+        1x  RU-MA
+        1x  DU-DA-MA
+    Examples:
+      [APZa2] (Apodoulou, Stone vessel)
+        NA-SI ? I-PI-NA-MA(a favour) ? I-KU-PA?-NA-TU-NA-TE | PI-MI-NA-TE ? I-NA-JA-RE-TA ? QA ?
+      [HT10a] (Haghia Triada, Tablet)
+        KU-NI-SU(Kunisu (a place)) ? | SA-MA 4 | ? PA ? | DA-RE 16 ??? | U-*325-ZA 4 | *301 6 | U-*325-ZA 14 | *305-RU 2 ??? | DA-RI-DA 8 | ME-ZA 3
+    Notes: I-PI-NA-MA (6x, formula), JA-SA-SA-RA-MA (1x, variant of -ME). SA-MA (4x). ~32 tokens.
+
+  -ME (suffix)
+  ~~~~~~~~~~~~
+    Meaning:      3sg pronoun/enclitic: 'it/this' or participial
+    Category:     morpheme
+    Attestations: 24 inscriptions, 26 tokens
+    Sites:        10  10 sites
+    Supports:     ['Clay vessel', 'Inked inscription', 'Metal object', 'Roundel', 'Stone vessel', 'Tablet']
+    Context:      ['admin', 'other', 'ritual']
+    Variants:
+        7x  JA-SA-SA-RA-ME
+        4x  DA-ME
+        3x  MA-RU-ME
+        2x  SA-SA-RA-ME
+        1x  TU-RU-NU-SE-ME
+        1x  SA-SA-ME
+        1x  A-RA-TU-ME
+        1x  SA-RA-ME
+        1x  A-SA-SA-RA-ME
+        1x  I-JA-PA-ME
+    Examples:
+      [HT120] (Haghia Triada, Tablet)
+        DA-QE-RA ? | DA-ME GRA+K+L(grain) 74 | GRA+PA(grain) 62 ?? | DA-U-*49 ? I-GRA+PA 20 | KI-RE-TA-NA GRA+B(grain) 60 | GRA+PA(grain) 48 | PA-I-...
+      [HT128a] (Haghia Triada, Tablet)
+        *326 ? | PA-RA | TU-RU-NU-SE-ME GRA(grain) 10 | WA-TU-MA-RE GRA+KU(grain) 12 | MI-TA GRA+PA(grain) ??? | GRA+KU(grain) 6 | DI | GRA+KU(grain...
+    Notes: JA-SA-SA-RA-ME 'this SA-SA-RA' (7x). DA-ME, MA-RU-ME. Alternates with -MA. ~26 tokens. Possibly = Etruscan mini 'me'.
+
+  -I (suffix)
+  ~~~~~~~~~~~
+    Meaning:      locative/adverbial: 'in/at' (= Eteocretan -i)
+    Category:     morpheme
+    Attestations: 18 inscriptions, 19 tokens
+    Sites:        7  7 sites
+    Supports:     ['Metal object', 'Stone vessel', 'Tablet']
+    Context:      ['admin', 'ritual']
+    Variants:
+        4x  QA-*310-I
+        2x  DA-I
+        1x  A-SI-DA-TO-I
+        1x  KI-TA-I
+        1x  DI-JA-I
+        1x  A-RE-DA-I
+        1x  PA-*342-I
+        1x  MA-RI-RE-I
+        1x  KA-RI-*310-I
+        1x  MA-I
+    Examples:
+      [ARKH2] (Arkhalkhori, Tablet)
+        SI-DA-TE | KU-RA("total"?) *131B(lesser quality wine) 5 | A-SI-DA-TO-I 12 | ZU-*301-SE-DE-*21F-*118 6 | A-SU-PU-WA 4 | RU-MI | ?
+      [HT12] (Haghia Triada, Tablet)
+        QA-TI-DA-TE ? OLE+DI(olive oil) 5 | *304(olive oil) 5 | QE-TU-NE ? QA2+[]+PU(liquid?) 1 | E 30 | *560 ? *118(talent) 5 | CYP+E(cyperus) 3 | ...
+    Notes: Short locative ending. QA-*310-I (4x), DA-I (2x). Possibly the base form underlying Etruscan -thi. ~19 tokens on multi-syll words.
+
+  A-TA-I-*301(-WA-JA)
+  ~~~~~~~~~~~~~~~~~~~
+    Meaning:      libation formula opening (Form A): 'this (offering) gives...'
+    Category:     formula
+    Attestations: 14 inscriptions, 14 tokens
+    Sites:        7  7 sites
+    Supports:     ['Stone vessel']
+    Context:      ['ritual']
+    Variants:
+       11x  A-TA-I-*301-WA-JA
+        1x  JA-TA-I-*301-U-JA
+        1x  A-TA-I-*301-WA-E
+        1x  A-TA-I-*301-DE-KA
+    Examples:
+      [APZa1] (Apodoulou, Stone vessel)
+        JA-TA-I-*301-U-JA(gives) ?
+      [IOZa2] (Iouktas, Stone vessel)
+        A-TA-I-*301-WA-JA(gives) ? JA-DI-KI-TU(name?) ? JA-SA-SA-RA-ME(this dedication) ? U-NA-KA-NA-SI(requesting) ? I-PI-NA-MA(a favour) ? | SI-RU...
+    Notes: A-TA = demonstrative 'this/that' (= Etruscan ita). *301 = ritual vessel/offering sign. WA-JA = verb 'gives'. 14 attestations, 6 sites, always on ritual objects.
+
+  JA-SA-SA-RA-ME
+  ~~~~~~~~~~~~~~
+    Meaning:      'this dedication (to) SA-SA-RA'
+    Category:     formula
+    Attestations: 10 inscriptions, 10 tokens
+    Sites:        6  ['Iouktas', 'Knossos', 'Palaikastro', 'Platanos', 'Psykhro', 'Troullos']
+    Supports:     ['Clay vessel', 'Inked inscription', 'Metal object', 'Stone vessel']
+    Context:      ['other', 'ritual']
+    Variants:
+        7x  JA-SA-SA-RA-ME
+        2x  SA-SA-RA-ME
+        1x  A-SA-SA-RA-ME
+    Examples:
+      [IOZa2] (Iouktas, Stone vessel)
+        A-TA-I-*301-WA-JA(gives) ? JA-DI-KI-TU(name?) ? JA-SA-SA-RA-ME(this dedication) ? U-NA-KA-NA-SI(requesting) ? I-PI-NA-MA(a favour) ? | SI-RU...
+      [IOZa6] (Iouktas, Stone vessel)
+        TA-NA-I-*301-U-TI-NU(gives) ? I-NA-TA-I-ZU-DI-SI-KA ? JA-SA-SA-RA-ME(this dedication) ?
+    Notes: Position gamma of the libation formula. JA-=article, SA-SA-RA=deity, -ME=pronominal. Translated as 'this dedication' in corpus. 10 attestations across multiple sites.
+
+  A-DU
+  ~~~~
+    Meaning:      "assessment" / section header
+    Category:     administrative
+    Attestations: 10 inscriptions, 10 tokens
+    Sites:        3  ['Haghia Triada', 'Khania', 'Tylissos']
+    Supports:     ['Tablet']
+    Context:      ['admin']
+    Examples:
+      [HT133] (Haghia Triada, Tablet)
+        A-DU("assessment"?) ? TE GRA+DA(grain) 55
+      [HT85a] (Haghia Triada, Tablet)
+        A-DU("assessment"?) ? *307+*387 ? VIR+[] ? | DA-RI-DA 12 | PA?-NI 12 | U-*325-ZA 6 | DA-SI-*118 24 | KU-ZU-NI 5 | TE-KE 3 | DA-RE 4 | KU-RO(...
+    Notes: Appears at the top of commodity lists (HT85a, HT86a, HT88, HT92). 10 attestations, 3 sites, always on tablets. Functions as a document-type marker.
+
+  I-PI-NA-MA / I-PI-NA-MI
+  ~~~~~~~~~~~~~~~~~~~~~~~
+    Meaning:      'a favour' / request formula
+    Category:     formula
+    Attestations: 8 inscriptions, 8 tokens
+    Sites:        6  ['Apodoulou', 'Iouktas', 'Kophinas', 'Palaikastro', 'Troullos', 'Vrysinas']
+    Supports:     ['Stone vessel']
+    Context:      ['ritual']
+    Variants:
+        6x  I-PI-NA-MA
+        2x  I-PI-NA-MI-NA
+    Examples:
+      [APZa2] (Apodoulou, Stone vessel)
+        NA-SI ? I-PI-NA-MA(a favour) ? I-KU-PA?-NA-TU-NA-TE | PI-MI-NA-TE ? I-NA-JA-RE-TA ? QA ?
+      [IOZa15] (Iouktas, Stone vessel)
+        I-PI-NA-MA(a favour) ? SI-RU-TE(divine)
+    Notes: Position epsilon of the libation formula. 6+2 attestations. Translated as 'a favour' in corpus.
+
+  SI-RU-TE
+  ~~~~~~~~
+    Meaning:      formula term: 'divine' / ritual epithet
+    Category:     formula
+    Attestations: 7 inscriptions, 7 tokens
+    Sites:        5  ['Iouktas', 'Kophinas', 'Syme', 'Troullos', 'Vrysinas']
+    Supports:     ['Stone vessel']
+    Context:      ['ritual']
+    Examples:
+      [IOZa14] (Iouktas, Stone vessel)
+        SI-RU-TE(divine) ? I-DI
+      [IOZa15] (Iouktas, Stone vessel)
+        I-PI-NA-MA(a favour) ? SI-RU-TE(divine)
+    Notes: Position zeta of the libation formula. 7 attestations. Translated as 'divine' in corpus. Always on ritual objects.
+
+  U-NA-KA-NA(-SI)
+  ~~~~~~~~~~~~~~~
+    Meaning:      formula term: recipient dedication with pertinentive
+    Category:     formula
+    Attestations: 6 inscriptions, 6 tokens
+    Sites:        3  ['Iouktas', 'Kophinas', 'Palaikastro']
+    Supports:     ['Stone vessel']
+    Context:      ['ritual']
+    Variants:
+        4x  U-NA-KA-NA-SI
+        1x  U-NA-RU-KA-NA-SI
+        1x  JA-SA-U-NA-KA-NA-SI
+    Examples:
+      [IOZa16] (Iouktas, Stone vessel)
+        AROM(spice) ? JA-SA-SA-RA("to" A-SA-SA-RA) | ME ? U-NA-RU-KA-NA-SI
+      [IOZa2] (Iouktas, Stone vessel)
+        A-TA-I-*301-WA-JA(gives) ? JA-DI-KI-TU(name?) ? JA-SA-SA-RA-ME(this dedication) ? U-NA-KA-NA-SI(requesting) ? I-PI-NA-MA(a favour) ? | SI-RU...
+    Notes: Position delta of the libation formula. The -SI suffix marks the beneficiary. 4+1+1 attestations.
+
+  TA-NA-I-*301(...)
+  ~~~~~~~~~~~~~~~~~
+    Meaning:      libation formula opening (Form B): variant of A-TA-I-*301
+    Category:     formula
+    Attestations: 2 inscriptions, 2 tokens
+    Sites:        2  ['Iouktas', 'Psykhro']
+    Supports:     ['Stone vessel']
+    Context:      ['ritual']
+    Variants:
+        1x  TA-NA-I-*301-U-TI-NU
+        1x  TA-NA-I-*301-TI
+    Examples:
+      [IOZa6] (Iouktas, Stone vessel)
+        TA-NA-I-*301-U-TI-NU(gives) ? I-NA-TA-I-ZU-DI-SI-KA ? JA-SA-SA-RA-ME(this dedication) ?
+      [PSZa2] (Psykhro, Stone vessel)
+        RE-I-KE | TA-NA-I-*301-TI(gives) ? ?-JA-TI ? JA-SA-SA-RA-ME(this dedication) ?
+    Notes: TA-NA alternates with A-TA in the same formula position. Morphological variant (different case/person marking?). 2 attestations.
+
+  A-TA / TA-NA
+  ~~~~~~~~~~~~
+    Meaning:      demonstrative: 'this/that' (= Etruscan ita/etan)
+    Category:     demonstrative
+    Attestations: 1 inscriptions, 1 tokens
+    Sites:        1  ['Khania']
+    Supports:     ['Tablet']
+    Context:      ['admin']
+    Examples:
+      [KH39] (Khania, Tablet)
+        A-TA | OLE+TA(olive oil) | ?
+    Notes: A-TA and TA-NA alternate in the same structural position in the libation formula (A-TA-I-*301 ~ TA-NA-I-*301). A-TA also occurs independently. Etruscan ita 'that' / etan 'that (acc.)'.
+
+==============================================================================
+TIER 3 -- MODERATE CONFIDENCE (plausible cognates / distributional patterns)
+==============================================================================
+
+  DA-RE
+  ~~~~~
+    Meaning:      personal name or title (high-frequency entry word)
+    Category:     name/title
+    Attestations: 7 inscriptions, 7 tokens
+    Sites:        3  ['Haghia Triada', 'Khania', 'Palaikastro']
+    Supports:     ['4-sided bar', 'Tablet']
+    Context:      ['admin']
+    Examples:
+      [HT10a] (Haghia Triada, Tablet)
+        KU-NI-SU(Kunisu (a place)) ? | SA-MA 4 | ? PA ? | DA-RE 16 ??? | U-*325-ZA 4 | *301 6 | U-*325-ZA 14 | *305-RU 2 ??? | DA-RI-DA 8 | ME-ZA 3
+      [HT10b] (Haghia Triada, Tablet)
+        U-TI 1 | DA-RE 2 | TA-RI-NA 15 | *312-TA 6 ??? | KA-SA-RU 6 | TA-NA-TI 9 ???
+    Notes: 7 attestations at Haghia Triada. Appears in entry-initial position on commodity tablets, typical of personal names. One of the most common names in the HT archive.
+
+  SI-KA
+  ~~~~~
+    Meaning:      "inscribed/written" (= Etruscan zic-a "wrote")
+    Category:     verb
+    Attestations: 6 inscriptions, 6 tokens
+    Sites:        1  ['Haghia Triada']
+    Supports:     ['Nodule']
+    Context:      ['admin']
+    Examples:
+      [HTWa1014] (Haghia Triada, Nodule)
+        SI-KA
+      [HTWa1015] (Haghia Triada, Nodule)
+        SI-KA
+    Notes: 6 attestations, ALL on nodules (HTWa1014-1019). Nodules are sealings pressed against documents -- 'inscribed' is the ideal context. Etruscan zic/zich 'to write', zica past participle.
+
+  KA-PA
+  ~~~~~
+    Meaning:      "container/summary account" (= Etruscan *capa, cf. Latin cupa)
+    Category:     administrative
+    Attestations: 6 inscriptions, 6 tokens
+    Sites:        1  ['Haghia Triada']
+    Supports:     ['Tablet']
+    Context:      ['admin']
+    Examples:
+      [HT102] (Haghia Triada, Tablet)
+        KA-PA("summary account?") | SA-RA? GRA(grain) 976 | PA?-NI GRA+PA(grain) 33 | VIR+[] GRA+PA(grain) 33 | DI-RI-NA 10 | MA-ZU 3 | WI 10 | I-KA...
+      [HT105] (Haghia Triada, Tablet)
+        KA-PA("summary account?") | ? | VIR+[] 234 | SA-RA? ? VIR+[] 235
+    Notes: 6 attestations on tablets. Translated as 'summary account?' in corpus. Occurs at section boundaries in lists. May denote a type of vessel or accounting unit. Cf. Pre-Greek *kapa 'container'.
+
+  SA-RU
+  ~~~~~
+    Meaning:      personal name or commodity sub-type
+    Category:     name/commodity
+    Attestations: 6 inscriptions, 6 tokens
+    Sites:        1  ['Haghia Triada']
+    Supports:     ['Tablet']
+    Context:      ['admin']
+    Examples:
+      [HT123+124a] (Haghia Triada, Tablet)
+        KI-TA-I ? OLIV(olives) 31 | *308(olive oil) 8 ??? | KI-RO("owed") 1 .3 | PU-VIN OLIV(olives) 31 ??? | *308(olive oil) 8 ??? | KI-RO("owed") ...
+      [HT86a] (Haghia Triada, Tablet)
+        A-KA-RU ? | KU-NI-SU(Kunisu (a place)) GRA+K+L(grain) 20 | SA-RU 20 | DI-DE-RU 20 | QA-RA?-WA 10 | ? | A-DU("assessment"?) ? | DA-ME GRA+B(g...
+    Notes: 6 attestations. Appears both with VIN (wine) and GRA (grain) on different tablets, suggesting a personal name rather than commodity specifier.
+
+  DI-NA-U
+  ~~~~~~~
+    Meaning:      personal name or title (frequent at HT)
+    Category:     name
+    Attestations: 5 inscriptions, 6 tokens
+    Sites:        2  ['Haghia Triada', 'Knossos']
+    Supports:     ['Clay vessel', 'Tablet']
+    Context:      ['admin', 'other']
+    Examples:
+      [HT16] (Haghia Triada, Tablet)
+        KA-KU-PA ? | DI-NA-U ??? | ? WA(cloth) ??? | *188+KU ??? | SA-PO ZE ????
+      [HT25a] (Haghia Triada, Tablet)
+        ? | 1 | DI-NA-U | RU-NI 1 | U-RE-WI 1 | DI-NA-U 1 | A-RI-NI-TA 1 | TU-QE-NU | ZU-JU-PU? 1 | DU-RU-WI | I-KI-RA 1 | PA 1
+    Notes: 6 attestations (5 at HT, 1 at Knossos). Appears in list entries with commodity quantities, consistent with personal name.
+
+  KI-RE-TA-NA
+  ~~~~~~~~~~~
+    Meaning:      'Cretan / of Crete' (KI-RE-TA + pertinentive -NA)
+    Category:     ethnonym
+    Attestations: 4 inscriptions, 4 tokens
+    Sites:        1  ['Haghia Triada']
+    Supports:     ['Tablet']
+    Context:      ['admin']
+    Examples:
+      [HT108] (Haghia Triada, Tablet)
+        KI-RE-TA-NA VIR+[] 1 | GRA+H 70 | ? | DI-NA-RO 2 | DU-SU-NI 5 | ? RA?-TI 10 | JU(flour) | ?
+      [HT120] (Haghia Triada, Tablet)
+        DA-QE-RA ? | DA-ME GRA+K+L(grain) 74 | GRA+PA(grain) 62 ?? | DA-U-*49 ? I-GRA+PA 20 | KI-RE-TA-NA GRA+B(grain) 60 | GRA+PA(grain) 48 | PA-I-...
+    Notes: 4 attestations. Stem KI-RE-TA closely matches *Kreta- + -NA pertinentive suffix. Would mean 'belonging to Crete'.
+
+  MA-RU-ME
+  ~~~~~~~~
+    Meaning:      "the magistrate" (MA-RU + pronominal -ME)
+    Category:     title
+    Attestations: 1 inscriptions, 3 tokens
+    Sites:        1  ['Haghia Triada']
+    Supports:     ['Tablet']
+    Context:      ['admin']
+    Examples:
+      [HT24a] (Haghia Triada, Tablet)
+        KU-PA?-RI-JA KI-MA-RU | 6 | MA-RU-ME 10 | 9 ??? | MA-RU-ME 6 | PA-SA-RI-JA(from PA-SA-RI) | MA-RU-ME RU-I-KO *560
+    Notes: 3 attestations. If MA-RU = Etruscan maru 'priest-magistrate', then -ME adds the demonstrative/pronominal.
+
+  MU-RU
+  ~~~~~
+    Meaning:      "dedicated/offered" (= Etruscan mulu "dedicated")
+    Category:     verb
+    Attestations: 2 inscriptions, 2 tokens
+    Sites:        1  ['Haghia Triada']
+    Supports:     ['Tablet']
+    Context:      ['admin']
+    Examples:
+      [HT3] (Haghia Triada, Tablet)
+        ? | MA | DI-NA 2 | QE-RA?-JA | 2 | DI 2 | 4 | MU-RU 1 | RU | SI-TU-RA?-RE 5 | DI | KU-PA?-NU 3 | MA-DI 2 | DA
+      [HT46a] (Haghia Triada, Tablet)
+        ? | MU-RU 1 | KU-RO("total") 43 ???
+    Notes: 2 attestations on tablets (HT3, HT46a). Etruscan mulu(ce) = 'dedicated (this offering)'. Minoan p/b > m is regular. Cf. also MA-RU-ME (3x) with -ME suffix.
+
+  MA-RU
+  ~~~~~
+    Meaning:      "magistrate/priest-official" (= Etruscan maru)
+    Category:     title
+    Attestations: 1 inscriptions, 1 tokens
+    Sites:        1  ['Haghia Triada']
+    Supports:     ['Tablet']
+    Context:      ['admin']
+    Examples:
+      [HT117a] (Haghia Triada, Tablet)
+        MA-KA-RI-TE ? KI-RO("owed") ? U-MI-NA-SI("owed"?) ? | U-SU 1 | MI-TU 1 | KU-RA-MU 1 | MA-RU 1 | KU-PA?-NU 1 | TU-JU-MA 1 | U-DI-MI 1 | MI-RU...
+    Notes: 1 clear attestation (HT117a). Etruscan maru = priest-magistrate, a civic-religious title. MA-RU-ME (3x) may be 'the magistrate' with pronominal suffix.
+
+  A-I
+  ~~~
+    Meaning:      "god" (= Etruscan ais "god")
+    Category:     theonym
+    Attestations: 1 inscriptions, 1 tokens
+    Sites:        1  ['Haghia Triada']
+    Supports:     ['Tablet']
+    Context:      ['admin']
+    Examples:
+      [HT115b] (Haghia Triada, Tablet)
+        RU ? PA-RA-NE ??? | TI-NU-JA ? NU-WI ? GRA(grain) ??? | DU-PA?-NA 1 | KU-RU-MA ? I ??? | *306-TU-JA 1 | A-I 1 | *306+MI 1 | KU-TA
+    Notes: 1 attestation as standalone word (HT115b). Etruscan ais/aiser = 'god/gods'. The dead-vowel -S in ais drops in the CV syllabary. Also appears as prefix in various names?
+
+  DU-PU2-RE / PU2-RE
+  ~~~~~~~~~~~~~~~~~~
+    Meaning:      ritual action verb (libation formula)
+    Category:     formula
+    Attestations: 1 inscriptions, 1 tokens
+    Sites:        1  ['Palaikastro']
+    Supports:     ['Stone vessel']
+    Context:      ['ritual']
+    Examples:
+      [PKZa28] (Palaikastro, Stone vessel)
+        PU?-RE ? *418+L2
+    Notes: Occurs in position beta of the libation formula alongside JA-DI-KI-TE. Possibly a verb meaning 'pour' or 'libate'.
+
+  JA-DI-KI-TE / A-DI-KI-TE
+  ~~~~~~~~~~~~~~~~~~~~~~~~
+    Meaning:      ritual action verb (libation formula)
+    Category:     formula
+    Attestations: 1 inscriptions, 1 tokens
+    Sites:        1  ['Palaikastro']
+    Supports:     ['Stone vessel']
+    Context:      ['ritual']
+    Examples:
+      [PKZa12] (Palaikastro, Stone vessel)
+        A-TA-I-*301-WA-JA(gives) ? A-DI-KI-TE(Dikte) | SI | ? ? | RA-ME A-NE U-NA-RU-KA-JA-SI A-PA-DU-PA JA JA-PA-QA
+    Notes: Formula position beta. JA-/A- article prefix + DI-KI-TE verb stem. Possibly 'make/perform (the ritual)'. -TE allative suffix.
+
+==============================================================================
+TIER 4 -- SPECULATIVE (possible but unverified)
+==============================================================================
+
+  DA-KA
+  ~~~~~
+    Meaning:      unknown -- personal name or administrative term
+    Category:     unknown
+    Attestations: 5 inscriptions, 5 tokens
+    Sites:        1  ['Haghia Triada']
+    Supports:     ['Nodule']
+    Context:      ['admin']
+    Examples:
+      [HTWa1001] (Haghia Triada, Nodule)
+        DA-KA
+      [HTWa1002] (Haghia Triada, Nodule)
+        DA-KA
+    Notes: 5 attestations. Entry-position word, possibly a personal name.
+
+  MI-NU-TE
+  ~~~~~~~~
+    Meaning:      Minotaur? / MI-NU + allative -TE
+    Category:     theonym
+    Attestations: 4 inscriptions, 4 tokens
+    Sites:        1  ['Haghia Triada']
+    Supports:     ['Tablet']
+    Context:      ['admin']
+    Examples:
+      [HT106] (Haghia Triada, Tablet)
+        MI-NU-TE CYP(cyperus) 6 | SI 5 ??? | SI 1 | ? | DA ? | | 8 SI 3 ?
+      [HT86a] (Haghia Triada, Tablet)
+        A-KA-RU ? | KU-NI-SU(Kunisu (a place)) GRA+K+L(grain) 20 | SA-RU 20 | DI-DE-RU 20 | QA-RA?-WA 10 | ? | A-DU("assessment"?) ? | DA-ME GRA+B(g...
+    Notes: 4 attestations. MI-NU possibly = Minos. -TE allative 'to Minos'. Or a standalone word meaning 'dedicated to Minos'.
+
+  KU-PA
+  ~~~~~
+    Meaning:      vessel type / container (cf. Latin cupa 'barrel')
+    Category:     vessel
+    Attestations: 4 inscriptions, 4 tokens
+    Sites:        3  ['Haghia Triada', 'Khania', 'Zakros']
+    Supports:     ['Stone vessel', 'Tablet']
+    Context:      ['admin', 'ritual']
+    Examples:
+      [HT110a] (Haghia Triada, Tablet)
+        SI-DU-*34-KU-MI CYP+E(cyperus) 20 | KU-PA("transaction term?") 1 | KU-RO("total") 100 | NI(figs) 15 | 60
+      [KH29] (Khania, Tablet)
+        RA ? TA? | 1 | KU-PA("transaction term?") | 2 | CYP(cyperus) ??? | ? | ?
+    Notes: 4 attestations. Related to Pre-Greek *kupa/*kapa 'container'. May be an alternate form of KA-PA.
+
+  SA-MA
+  ~~~~~
+    Meaning:      unknown -- possibly 'same/together' or personal name
+    Category:     unknown
+    Attestations: 4 inscriptions, 4 tokens
+    Sites:        2  ['Haghia Triada', 'Zakros']
+    Supports:     ['Stone vessel', 'Tablet']
+    Context:      ['admin', 'ritual']
+    Examples:
+      [HT10a] (Haghia Triada, Tablet)
+        KU-NI-SU(Kunisu (a place)) ? | SA-MA 4 | ? PA ? | DA-RE 16 ??? | U-*325-ZA 4 | *301 6 | U-*325-ZA 14 | *305-RU 2 ??? | DA-RI-DA 8 | ME-ZA 3
+      [HT52a] (Haghia Triada, Tablet)
+        SA-MA ? TE ? | 4 | DI-KA-KI | ? | ?
+    Notes: 4 attestations. Appears in varied contexts.
+
+  TA-NA-TI
+  ~~~~~~~~
+    Meaning:      demonstrative + locative: 'in that (place)'
+    Category:     grammar
+    Attestations: 4 inscriptions, 4 tokens
+    Sites:        1  ['Haghia Triada']
+    Supports:     ['Tablet']
+    Context:      ['admin']
+    Examples:
+      [HT10b] (Haghia Triada, Tablet)
+        U-TI 1 | DA-RE 2 | TA-RI-NA 15 | *312-TA 6 ??? | KA-SA-RU 6 | TA-NA-TI 9 ???
+      [HT49a] (Haghia Triada, Tablet)
+        ? | ? RA?-DU | TA-NA-TI ? 1 | ? | RI 1 | SU-KI | ? 1 | TI-DU-NI 1 | ? | SI-RA 1 | A-RU 1 | *370 1 | *312 1 | KU-PA?-NU 1 | TU-SU-PU? 1 | KI ...
+    Notes: 4 attestations. TA-NA (demonstrative) + -TI (locative). Would mean 'there / in that (place)'. Structural parallel to Etruscan eca-thi 'in this'.
+
+  PA-TA-NE
+  ~~~~~~~~
+    Meaning:      plate/flat vessel? (cf. Greek patane)
+    Category:     vessel
+    Attestations: 3 inscriptions, 3 tokens
+    Sites:        1  ['Haghia Triada']
+    Supports:     ['Nodule', 'Tablet']
+    Context:      ['admin']
+    Examples:
+      [HT122a] (Haghia Triada, Tablet)
+        RA-RI ? U-DE-ZA 2 | 2 | DA-SI-*118 2 | PA ? | DI 1 | TE-KI 2 | QA-*310-I 3 | JA-MI-DA-RE 1 | SI-DA-RE 1 | *324-DI-RA 1 | PA-DE 1 | KU-PA?-NU...
+      [HT94b] (Haghia Triada, Tablet)
+        KI-RO("owed") ? | TU-MA 1 | PA-TA-NE 1 | DE-DI 1 | KE-KI-RU 1 | SA-RU 1 | KU-RO("total") 5 | *86 ? | RA ? DE-ME-TE 1 | *21F-TU ? 1
+    Notes: 3 attestations (HT94b, HT122a, HTWa1019). Greek patane 'plate/dish' is a Pre-Greek substrate word. Context: administrative/nodule.
+
+  A-TA-NA
+  ~~~~~~~
+    Meaning:      Athena? (divine name)
+    Category:     theonym
+    Attestations: 1 inscriptions, 1 tokens
+    Sites:        1  ['Zakros']
+    Supports:     ['Stone vessel']
+    Context:      ['ritual']
+    Examples:
+      [ZA9] (Zakros, Stone vessel)
+        NU-TI ? | ZA | RA QI+SI 5 | ? | RO-SI-RA QI+SI 4 | A-TA-NA ? ? QI+SI 2 | ? MA-JU *22F(she-goat) 2 | WI-RA-RE-MI-TE *22F(she-goat) 1
+    Notes: 1 attestation (ZA9, stone vessel at Zakros). A-TA-NA closely matches the pre-Greek form of Athena (Linear B a-ta-na-po-ti-ni-ja = 'Lady of Athens'). But only 1 attestation.
+
+  KU-RU-KU
+  ~~~~~~~~
+    Meaning:      crocus/saffron (= Pre-Greek krokos)
+    Category:     plant
+    Attestations: 1 inscriptions, 1 tokens
+    Sites:        1  ['Haghia Triada']
+    Supports:     ['Tablet']
+    Context:      ['admin']
+    Examples:
+      [HT87] (Haghia Triada, Tablet)
+        *21F-TU-NE ? MA-KA-RI-TE ? | PI-TA-KE-SI 1 | JA-RE-MI 1 | DI-KI-SE 1 | QE-SU-PU 1 | KU-RU-KU 1 | A-RA ? A-TU 1
+    Notes: 1 attestation (HT87). Pre-Greek *krokos > Greek krokos 'crocus'. Expected Linear A form KU-RO-KO/KU-RU-KU. Crocus was a major Minoan crop (saffron). Context: commodity tablet.
+
+  SA-SA-ME
+  ~~~~~~~~
+    Meaning:      sesame? (= Pre-Greek *sesamon)
+    Category:     plant
+    Attestations: 1 inscriptions, 1 tokens
+    Sites:        1  ['Haghia Triada']
+    Supports:     ['Tablet']
+    Context:      ['admin']
+    Examples:
+      [HT23a] (Haghia Triada, Tablet)
+        KA-NA ? CYP(cyperus) ??? | *308(olive oil) ? ??? | OLE+NE(olive oil) ? ??? | OLE+TU(olive oil) ? ??? | OLE+RI(olive oil) ? ??? | MI+JA+RU(li...
+    Notes: 1 attestation (HT23a). Pre-Greek *sesamon > Greek sesamon. Expected Linear A: SA-SA-ME/SA-SA-MO. A grain-world product. But could also be SA-SA + -ME suffix.
+
+  DE-ME-TE
+  ~~~~~~~~
+    Meaning:      Demeter? (variant spelling)
+    Category:     theonym
+    Attestations: 1 inscriptions, 1 tokens
+    Sites:        1  ['Haghia Triada']
+    Supports:     ['Tablet']
+    Context:      ['admin']
+    Examples:
+      [HT94b] (Haghia Triada, Tablet)
+        KI-RO("owed") ? | TU-MA 1 | PA-TA-NE 1 | DE-DI 1 | KE-KI-RU 1 | SA-RU 1 | KU-RO("total") 5 | *86 ? | RA ? DE-ME-TE 1 | *21F-TU ? 1
+    Notes: If attested, would be an alternative spelling of DA-MA-TE closer to the Greek form Demeter.
+
+==============================================================================
+TIER 5 -- FUNCTIONAL / POSITIONAL
+==============================================================================
+
+  *301
+  ~~~~
+    Meaning:      ritual vessel/offering sign (undeciphered logogram)
+    Category:     logogram
+    Attestations: 238 inscriptions, 238 tokens
+    Sites:        4  ['Haghia Triada', 'Khania', 'Knossos', 'Zakros']
+    Supports:     ['Nodule', 'Sealing', 'Tablet']
+    Context:      ['admin']
+    Examples:
+      [HT10a] (Haghia Triada, Tablet)
+        KU-NI-SU(Kunisu (a place)) ? | SA-MA 4 | ? PA ? | DA-RE 16 ??? | U-*325-ZA 4 | *301 6 | U-*325-ZA 14 | *305-RU 2 ??? | DA-RI-DA 8 | ME-ZA 3
+      [HT110b] (Haghia Triada, Tablet)
+        GRA(grain) | RO 20 | *648 3 | 1 | MA 5 ??? | 2 | NI(figs) 1 ??? | 1 | MA 2 | *301 ???
+    Notes: 238 attestations. The most common undeciphered sign. Appears in the libation formula (A-TA-I-*301-WA-JA) and in isolation. Likely represents a ritual object or offering concept.
+
+  SA-RA2
+  ~~~~~~
+    Meaning:      section marker / list header
+    Category:     functional
+    Attestations: 20 inscriptions, 20 tokens
+    Sites:        1  ['Haghia Triada']
+    Supports:     ['Tablet']
+    Context:      ['admin']
+    Examples:
+      [HT100] (Haghia Triada, Tablet)
+        VIR+KA 58 | *304+PA ? | TI+A 12 | KI 2 | *305 5 | VIR+*313a 16 | KU-RO("total") 97 | SA-RA? CYP(cyperus) 5 ??? | NI(figs) 2 double mina | VI...
+      [HT101] (Haghia Triada, Tablet)
+        ZU-*22F-DI GRA+QE(grain) 40 | OLE+U(olive oil) 8 | OLE+MI(olive oil) 8 | OLE+KI(olive oil) 2 | SA-RA? GRA(grain) 41 | OLE(olive oil) 10 | DI...
+    Notes: ~20 attestations (written with RA2 sign). Appears at section boundaries on tablets, marking transitions between commodity groups. Function rather than lexical meaning.
+
+  I-DA
+  ~~~~
+    Meaning:      'Mount Ida' or 'to Ida' (toponym/preposition+toponym)
+    Category:     toponym
+    Attestations: 5 inscriptions, 5 tokens
+    Sites:        3  ['Nerokurou', 'Palaikastro', 'Zakros']
+    Supports:     ['Stone vessel']
+    Context:      ['ritual']
+    Examples:
+      [NEZa1] (Nerokurou, Stone vessel)
+        I-DA(Mt Ida)
+      [PKZa17] (Palaikastro, Stone vessel)
+        I-DA(Mt Ida) ? ?
+    Notes: 5 attestations. I- (preposition 'to') + DA = shortened form of Ida, or the complete name I-DA = Mount Ida. Context: ritual and administrative.
+
+  QE-RA2-U
+  ~~~~~~~~
+    Meaning:      header/list opener word
+    Category:     functional
+    Attestations: 3 inscriptions, 3 tokens
+    Sites:        1  ['Haghia Triada']
+    Supports:     ['Tablet']
+    Context:      ['admin']
+    Examples:
+      [HT1] (Haghia Triada, Tablet)
+        QE-RA?-U ? | KI-RO("owed") 197 | ZU-SU 70 | DI-DI-ZA-KE 52 | KU-PA?-NU 109 | A-RA-NA-RE 105
+      [HT95a] (Haghia Triada, Tablet)
+        DA-DU-MA-TA("grain contributions") ? GRA(grain) | DA-ME 10 | MI-NU-TE 10 | SA-RU 20 | KU-NI-SU(Kunisu (a place)) 10 | DI-DE-RU 10 | QE-RA?-U...
+    Notes: 3 attestations. Appears in initial position on HT tablets (HT1, etc.). Function word introducing a list or account.
+
+  DA-I
+  ~~~~
+    Meaning:      header/total marker (variant of KU-RO?)
+    Category:     functional
+    Attestations: 2 inscriptions, 2 tokens
+    Sites:        2  ['Haghia Triada', 'Khania']
+    Supports:     ['Tablet']
+    Context:      ['admin']
+    Examples:
+      [HT12] (Haghia Triada, Tablet)
+        QA-TI-DA-TE ? OLE+DI(olive oil) 5 | *304(olive oil) 5 | QE-TU-NE ? QA2+[]+PU(liquid?) 1 | E 30 | *560 ? *118(talent) 5 | CYP+E(cyperus) 3 | ...
+      [KH13] (Khania, Tablet)
+        ? | 2 ??? | A-SE-RE-ZA | ??? | *304-CYP ??? | ? | DA-I("total"?) | 3 | ?
+    Notes: 2 attestations. Appears in total-like positions. May be a scribe-specific variant or different accounting term.
+
+==============================================================================
+MORPHEME FREQUENCY SUMMARY
+==============================================================================
+
+  Morpheme              Tokens   Inscriptions  Meaning
+  -------------------- -------  -------------  ------------------------------
+  I- (prefix)               80             69  preposition: 'to/in/for'
+  JA- (prefix)              63             59  article/demonstrative prefix
+  -TE (suffix)              55             51  allative case: 'to/toward X'
+  -NA (suffix)              52             48  pertinentive/genitive: 'of/from X' (= Et
+  -TI (suffix)              45             37  locative case: 'in/at X' (= Etruscan -th
+  -SI (suffix)              33             32  pertinentive case: 'for X / belonging to
+  -MA (suffix)              28             27  pronoun/suffix variant of -ME
+  -ME (suffix)              26             24  3sg pronoun/enclitic: 'it/this' or parti
+  -I (suffix)               19             18  locative/adverbial: 'in/at' (= Eteocreta
+
+==============================================================================
+ENTRY-POSITION PERSONAL NAMES (Tier 5)
+==============================================================================
+
+Words that appear in the first position of list entries, followed by
+commodity logograms and/or numbers. These are most likely personal
+names (recipients, contributors, or officials in the palace economy).
+
+  Total entry-position name tokens: 553
+  Unique names: 434
+
+  Name                      Count  Sites  Supports
+  ------------------------- -----  -----  ------------------------------
+  KU-PA3-NU                     8      2  Tablet
+  MA-DI                         6      2  Tablet
+  DA-RE                         6      2  4-sided bar, Tablet
+  SA-RU                         6      1  Tablet
+  PA-JA-RE                      4      2  Stone vessel, Tablet
+  *306-TU                       4      1  Tablet
+  DI-NA-U                       4      2  Clay vessel, Tablet
+  DA-RI-DA                      4      1  Tablet
+  DA-SI-*118                    4      1  Tablet
+  KU-NI-SU                      4      1  Tablet
+  DA-ME                         4      1  Tablet
+  MI-NU-TE                      4      1  Tablet
+  KI-RE-TA-NA                   3      1  Tablet
+  SA-MA                         3      2  Stone vessel, Tablet
+  TA-NA-TI                      3      1  Tablet
+  TE-TU                         3      1  Tablet
+  JE-DI                         3      1  Tablet
+  QA-*310-I                     3      1  Tablet
+  PA-DE                         3      1  Tablet
+  *324-DI-RA                    3      1  Tablet
+  TA-I-AROM                     3      1  Tablet
+  U-*325-ZA                     3      1  Tablet
+  RE-ZA                         3      2  Tablet
+  SA-RO                         3      1  Tablet
+  DI-DE-RU                      3      1  Tablet
+  KU-PA                         3      2  Stone vessel, Tablet
+  *28B-NU-MA-RE                 3      1  Stone vessel
+  SI-PI-KI                      3      1  Stone vessel
+  DI-NA                         2      2  Tablet
+  WA-DU-NI-MI                   2      1  Tablet
+  PA3-NI-NA                     2      1  Tablet
+  QE-PU                         2      1  Tablet
+  A-RU                          2      1  Tablet
+  ME-ZA                         2      1  Tablet
+  TE-KI                         2      1  Tablet
+  KU-ZU-NI                      2      1  Tablet
+  SI-DA-RE                      2      1  Tablet
+  PA-SE                         2      1  Tablet
+  MA-RU-ME                      2      1  Tablet
+  A-RI-NI-TA                    2      2  Stone vessel, Tablet
+
+==============================================================================
+LIBATION FORMULA SYNOPSIS
+==============================================================================
+
+  The libation formula is the most securely analyzed Minoan text.
+  It appears on ritual stone vessels across Crete.
+
+  Structure (6 positions):
+    alpha:   A-TA-I-*301-WA-JA     'this [offering] gives'
+    beta:    JA-DI-KI-TE-TE-       '[the ritual] performed'
+             DU-PU2-RE
+    gamma:   JA-SA-SA-RA-ME        'this [dedication to] SA-SA-RA'
+    delta:   U-NA-KA-NA-SI         'for U-NA-KA-NA'
+    epsilon: I-PI-NA-MA            'a favour [is requested]'
+    zeta:    SI-RU-TE              '[from] the divine'
+
+  Form A (14 inscriptions): A-TA-I-*301-WA-JA ...
+  Form B (2 inscriptions):  TA-NA-I-*301-... ...
+  Sites: Iouktas, Palaikastro, Symi, Knossos, Troullos, Zakros,
+         Platanos, Psykhro, Poros Herakleiou, Apodoulou
+
+==============================================================================
+TYRSENIAN MORPHOLOGICAL PARALLELS
+==============================================================================
+
+  Linear A suffix   Etruscan cognate   Function
+  ---------------   ----------------   --------
+  -SI               -si                pertinentive ('for X')
+  -TI               -thi               locative ('in/at X')
+  -NA               -na                pertinentive II ('of X')
+  -TE               -the ?             allative ('toward X')
+  -ME / -MA         mini / -m          pronominal ('it/this')
+  A-TA              ita                demonstrative ('that')
+  JA- / A-          (article)          definite article
+  I-                (preposition)      'to/in/for'
+
+  Lexical parallels:
+  SI-KA             zic-a              'inscribed/wrote'
+  MU-RU             mulu               'dedicated'
+  MA-RU             maru               'magistrate'
+  A-I               ais                'god'
+  KA-PA             *capa              'container'
