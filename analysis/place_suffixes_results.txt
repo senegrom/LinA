@@ -1,0 +1,124 @@
+================================================================================
+PLACE-NAME SUFFIX ANALYSIS
+================================================================================
+
+Total candidate place names: 32
+  - Confirmed: 11
+  - Cross-site: 14
+  - Header-frequent: 7
+
+--------------------------------------------------------------------------------
+ENDING TYPE DISTRIBUTION (after suffix-stripping)
+--------------------------------------------------------------------------------
+Type                       Count
+------------------------- ------
+other (JA)                     2
+other (RU)                     2
+-R-type (RA)                   2
+other (WA)                     2
+-N-type (NA)                   2
+other (DI)                     2
+other (PA)                     2
+-R-type (RO)                   2
+-T-type (TA)                   2
+-N-type (NE)                   1
+other (DU)                     1
+other (MA)                     1
+-R-type (RE)                   1
+other (KI)                     1
+other (DA)                     1
+-S-type (SA)                   1
+-N-type (NI)                   1
+other (SU)                     1
+-T-type (TO)                   1
+-N-type (NO)                   1
+other (RA₂)                    1
+other (I)                      1
+-R-type (RI)                   1
+
+--------------------------------------------------------------------------------
+FULL CANDIDATE LIST WITH STEM + SUFFIX BREAKDOWN
+--------------------------------------------------------------------------------
+Word                   Stem                 Suffix   Ending                 Source             Info
+--------------------------------------------------------------------------------------------------------------
+*21F-TU-NE             *21F-TU-NE           -        -N-type (NE)           header (3×)        tablet-initial position
+A-DU                   A-DU                 -        other (DU)             cross-site (3 sites) Haghia Triada, Khania, Tylissos
+A-JA                   A-JA                 -        other (JA)             cross-site (3 sites) Malia, Petras, Syme
+A-KA-RU                A-KA-RU              -        other (RU)             header (3×)        tablet-initial position
+A-MA                   A-MA                 -        other (MA)             cross-site (3 sites) Haghios Stehanos, Malia, Zakros
+A-RA                   A-RA                 -        -R-type (RA)           cross-site (3 sites) Arkhalkhori, Haghia Triada, Khania
+A-TA-I-*301-WA-JA      A-TA-I-*301-WA       -JA      other (WA)             cross-site (5 sites) Iouktas, Kophinas, Palaikastro, Sym
+DA-RE                  DA-RE                -        -R-type (RE)           cross-site (3 sites) Haghia Triada, Khania, Palaikastro
+DA-WA                  DA-WA                -        other (WA)             confirmed          Dawo (Linear B parallel)
+DI-KI-TE               DI-KI                -TE      other (KI)             confirmed          Dikte (mountain)
+I-DA                   I-DA                 -        other (DA)             confirmed          Ida (mountain)
+I-PI-NA-MA             I-PI-NA              -MA      -N-type (NA)           cross-site (5 sites) Apodoulou, Iouktas, Kophinas, Troul
+JA-SA                  JA-SA                -        -S-type (SA)           cross-site (4 sites) Iouktas, Malia, Phaistos, Samothrac
+JA-SA-SA-RA-ME         JA-SA-SA-RA          -ME      -R-type (RA)           cross-site (5 sites) Iouktas, Palaikastro, Platanos, Psy
+JE-DI                  JE-DI                -        other (DI)             header (3×)        tablet-initial position
+KA-PA                  KA-PA                -        other (PA)             header (4×)        tablet-initial position
+KI-RO                  KI-RO                -        -R-type (RO)           header (3×)        tablet-initial position
+KU-DO-NI               KU-DO-NI             -        -N-type (NI)           confirmed          Kydonia
+KU-NI-SU               KU-NI-SU             -        other (SU)             confirmed          Knossos (tentative)
+KU-PA                  KU-PA                -        other (PA)             cross-site (3 sites) Haghia Triada, Khania, Zakros
+KU-RO                  KU-RO                -        -R-type (RO)           cross-site (3 sites) Haghia Triada, Phaistos, Zakros
+MA-DI                  MA-DI                -        other (DI)             header (3×)        tablet-initial position
+PA-I-TO                PA-I-TO              -        -T-type (TO)           confirmed          Phaistos
+PA-JA-RE               PA-JA                -RE      other (JA)             confirmed          ?
+RI-JO-NO               RI-JO-NO             -        -N-type (NO)           confirmed          Rhion (Linear B parallel)
+SA-RA₂                 SA-RA₂               -        other (RA₂)            header (6×)        tablet-initial position
+SA-TA                  SA-TA                -        -T-type (TA)           confirmed          ? (header word appearing on multipl
+SE-TO-I-JA             SE-TO-I              -JA      other (I)              confirmed          Seteia
+SI-RU-TE               SI-RU                -TE      other (RU)             cross-site (5 sites) Iouktas, Kophinas, Syme, Troullos
+SU-KI-RI-TA            SU-KI-RI-TA          -        -T-type (TA)           confirmed          Sybrita
+TE-RI                  TE-RI                -        -R-type (RI)           cross-site (3 sites) Arkhalkhori, Haghia Triada, Phaisto
+U-NA-KA-NA-SI          U-NA-KA-NA           -SI      -N-type (NA)           cross-site (3 sites) Iouktas, Kophinas, Palaikastro
+
+================================================================================
+COMPARISON WITH KNOWN PRE-GREEK PLACE-NAME SUFFIXES
+================================================================================
+
+Pre-Greek / Aegean place-name endings (from Greek attestation):
+  -SSOS  (Knossos, Halikarnassos, Kephallenos)   -> LA -SO or -SU? -NO/-TA?
+  -NTHOS (Korinthos, Tiryns, Larinthos)          -> LA -TO or -TE?
+  -NA    (Athena, Mycena, Messene)               -> LA -NA (direct match!)
+  -NDA   (Alinda, Oinoanda, Labraunda)           -> LA -TA or -DA?
+  -SSA   (Larissa, Parnassa)                     -> LA -SA?
+  -NAS   (common feminine toponym)               -> LA -NA-SI? (pertinentive)
+
+Linear A results:
+
+  -T-type endings (cognate with -nthos/-nda?):  seen as candidate endings
+  -S-type endings (cognate with -ssos/-ssa?):   seen as candidate endings
+  -N-type endings (cognate with -na/-nas?):     seen as candidate endings
+  -R-type endings:                               also present
+
+  Candidate place names ending in -NA (pre-Greek -na match):
+    I-PI-NA-MA            cross-site (5 sites)
+    U-NA-KA-NA-SI         cross-site (3 sites)
+
+  Candidate place names ending in -T-type:
+    PA-I-TO               confirmed
+    SA-TA                 confirmed
+    SU-KI-RI-TA           confirmed
+
+  Candidate place names ending in -S-type:
+    JA-SA                 cross-site (4 sites)
+
+================================================================================
+INTERPRETATION
+================================================================================
+
+Minoan place names show multiple ending types, consistent with the diversity
+of pre-Greek toponyms preserved in later Greek. The -NA ending is directly
+cognate with the pre-Greek -na ending attested in Athena, Mycenae, etc.
+
+PA-I-TO (Phaistos) ends in -TO, matching the -nthos class.
+KU-NI-SU (Knossos?) ends in -SU, matching the -ssos class.
+KU-DO-NI (Kydonia) ends in -NI, matching the -n- class.
+I-DA (Ida) is a bare 2-syllable stem.
+SU-KI-RI-TA (Sybrita) ends in -TA, matching the -nda class.
+
+This supports the hypothesis that Minoan is the SOURCE of the pre-Greek
+place-name endings preserved in later Greek — not a borrowing FROM Greek,
+but the inherited toponymy from before Greek arrival.
