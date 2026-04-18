@@ -1,0 +1,874 @@
+==============================================================================
+LINEAR B PARALLEL ANALYSIS
+Minoan-Mycenaean Substrate Dictionary
+==============================================================================
+
+Linear A corpus:    1721 inscriptions
+Linear A annotations: 1723 records
+Unique LA translit forms (normalized): 1317
+Annotation-tagged PLACE NAMES in LA:   345
+Linear B lexicon surveyed:             175 entries
+
+==============================================================================
+SECTION 1 -- KEY HYPOTHESIS TESTS
+==============================================================================
+
+>>> HYPOTHESIS: Does LA A-TA-NA correspond to LB a-ta-na-po-ti-ni-ja (Athena)?
+    Linear B form: a-ta-na-po-ti-ni-ja
+    RESULT: POSITIVE MATCH -- 3 LA form(s)
+      * A-TA-NA: 1 inscriptions (ZA9)
+         [ZA9 @ Zakros] NU-TI | 𐄁 | ZA | RA | QI+SI | 5 | 𐝫 | RO-SI-RA | QI+SI | 4 | <<A-TA-NA>> | 𐄁 | 𐝫 | QI+SI | 2 | 𐄁 | MA-JU | *22F | 2 | WI-RA-RE-MI-TE | *22F | 1
+      * A-TA-NA-TE [PLACE-NAME-tagged]: 1 inscriptions (ZA10a)
+         [ZA10a @ Zakros] TA-NA-TE | 2 | PA | 1 | A-KU-MI-NA | 1 | <<A-TA-NA-TE>> | 1 | A-MI-DA-U | 1 | A-DU-KU-MI-NA | 1 | DA-I-PI-TA | 1 | DU-RE-ZA-SE | 2
+      * A-TA-RE: 1 inscriptions (ZA8)
+         [ZA8 @ Zakros] KI-RA | 𐄁 | <<A-TA-RE>> | 𐄁 | NI | ¹⁄2 | KU-TU-KO-RE | double mina | A-RI-NI-TA | 1 | ? | TA-I-NU-MA-PA | ¹⁄2 | MA-KA-I-SE | 2 | 𐝃𐝆 | DA-I-PI-TA | 2 | ¹⁄2 | KA-I-RO | 4 | ?
+
+>>> HYPOTHESIS: Does LA have PI-PI-TU-NA (Minoan goddess in LB)?
+    Linear B form: pi-pi-tu-na
+    RESULT: NO DIRECT MATCH for main form
+
+>>> HYPOTHESIS: Does LA have MA-KA (Mother Earth in Thebes LB tablets)?
+    Linear B form: ma-ka
+    RESULT: POSITIVE MATCH -- 3 LA form(s)
+      * MA-KA-I-TA [PLACE-NAME-tagged]: 2 inscriptions (PK1, ZA5b)
+         [PK1 @ Palaikastro] SI | 𐄁 | NE-TI | 1 | KA-QA | 2 | — | A-DU-ZA | 1 | TA2-TA-RE | 1 | — | TA2-TI-TE | 1 | O-KA-MI-ZA-SI-I-NA | 1 | — | O-TE-JA | 1 | — | RA-NA-TU-SU | 1 | NI-MI | 1 | — | TU-SU | 1 | 
+         [ZA5b @ Zakros] *28B-NU-MA-RE | 20 | SI-PI-KI | 1 | ¹⁄2 | <<MA-KA-I-TA>> | 3
+      * MA-KA-RI-TE: 2 inscriptions (HT117a, HT87)
+         [HT117a @ Haghia Triada] <<MA-KA-RI-TE>> | 𐄁 | KI-RO | 𐄁 | U-MI-NA-SI | 𐄁 | U-SU | 1 | MI-TU | 1 | KU-RA-MU | 1 | MA-RU | 1 | KU-PA3-NU | 1 | TU-JU-MA | 1 | U-DI-MI | 1 | MI-RU-TA-RA-RE | 1 | TE-JA-RE
+         [HT87 @ Haghia Triada] *21F-TU-NE | 𐄁 | <<MA-KA-RI-TE>> | 𐄁 | PI-TA-KE-SI | 1 | JA-RE-MI | 1 | DI-KI-SE | 1 | QE-SU-PU | 1 | KU-RU-KU | 1 | A-RA | 𐄁 | A-TU | 1
+      * MA-KA-I-SE [PLACE-NAME-tagged]: 1 inscriptions (ZA8)
+         [ZA8 @ Zakros] KI-RA | 𐄁 | A-TA-RE | 𐄁 | NI | ¹⁄2 | KU-TU-KO-RE | double mina | A-RI-NI-TA | 1 | ? | TA-I-NU-MA-PA | ¹⁄2 | <<MA-KA-I-SE>> | 2 | 𐝃𐝆 | DA-I-PI-TA | 2 | ¹⁄2 | KA-I-RO | 4 | ?
+
+>>> HYPOTHESIS: Does LA have SI-TO-PO-TI-NI-JA (Grain Lady)?
+    Linear B form: si-to-po-ti-ni-ja
+    RESULT: POSITIVE MATCH -- 1 LA form(s)
+      * SI-TU [PLACE-NAME-tagged]: 2 inscriptions (HTWa1019, ZA20)
+         [HTWa1019 @ Haghia Triada] PA-TA-NE | <<SI-TU>>
+         [ZA20 @ Zakros] 𐝫 | DU-RE-ZA-SE | MI | 𐄁 | 4 | SI-TE-TU | 1 | <<SI-TU>> | 6 | TE-AROM | 12 | RU-MA-TA-SE | 3 | KU-RA | 130 | 𐝫
+
+>>> HYPOTHESIS: Does LA have PA-I-TO (Phaistos)? -- confirmation test
+    Linear B form: pa-i-to
+    RESULT: POSITIVE MATCH -- 1 LA form(s)
+      * PA-I-TO [PLACE-NAME-tagged]: 2 inscriptions (HT120, HT97a)
+         [HT120 @ Haghia Triada] DA-QE-RA | 𐄁 | DA-ME | GRA+K+L | 74 | GRA+PA | 62 | 𐝆𐝀 | DA-U-*49 | 𐄁 | I-GRA+PA | 20 | KI-RE-TA-NA | GRA+B | 60 | GRA+PA | 48 | <<PA-I-TO>> | 3 | ¹⁄5
+         [HT97a @ Haghia Triada] KA-RU | 𐄁 | *307+*387 | 𐄁 | VIR+KA | 82 | *327 | 33 | KA-NU-TI | 25 | <<PA-I-TO>> | 6 | DI | 4 | NA-TI | 4 | MA-DI | 5 | JU | 15 | KI | 3 | ZU | 5 | TA-TI | 2 | DE | 𐄁 | 3 | A 
+
+>>> HYPOTHESIS: Does LA have KU-DO-NI-JA (Kydonia / Chania)?
+    Linear B form: ku-do-ni-ja
+    RESULT: NO DIRECT MATCH for main form
+
+>>> HYPOTHESIS: Does LA have DI-KA-TA / DI-KI-TE (Mt Dikte)?
+    Linear B form: di-ka-ta
+    RESULT: POSITIVE MATCH -- 1 LA form(s)
+      * DI-KI-SE [PLACE-NAME-tagged]: 2 inscriptions (HT117b, HT87)
+         [HT117b @ Haghia Triada] *21F-TU-NE | 𐄁 | KU-RE-JU | 1 | <<DI-KI-SE>> | 1
+         [HT87 @ Haghia Triada] *21F-TU-NE | 𐄁 | MA-KA-RI-TE | 𐄁 | PI-TA-KE-SI | 1 | JA-RE-MI | 1 | <<DI-KI-SE>> | 1 | QE-SU-PU | 1 | KU-RU-KU | 1 | A-RA | 𐄁 | A-TU | 1
+
+==============================================================================
+SECTION 2 -- SYSTEMATIC SWEEP OF LINEAR B LEXICON AGAINST LINEAR A
+==============================================================================
+
+------------------------------------------------------------------------------
+CATEGORY: PLACE NAMES shared between Linear A and Linear B
+Matches found: 4
+------------------------------------------------------------------------------
+  LB pa-i-to                       =  Phaistos
+     note: Minoan/Pre-Greek; S. Crete palace
+       [EXACT      ] LA PA-I-TO                in 2 ins: HT120, HT97a [PLACE-NAME-tagged]
+
+  LB se-to-i-ja                    =  Seteia / eastern district
+     note: eastern Cretan administrative district; Minoan
+       [EXACT      ] LA SE-TO-I-JA             in 1 ins: PRZa1 [PLACE-NAME-tagged]
+
+  LB su-ki-ri-ta                   =  Sybrita/Sukirita
+     note: central Crete; attested as LA SU-KI-RI-TA
+       [EXACT      ] LA SU-KI-RI-TA            in 1 ins: PHWa32 [PLACE-NAME-tagged]
+
+  LB ku-pa-ri-so                   =  Kyparissos
+     note: 'cypress-place', Pre-Greek -nth/-ss suffix
+       [SUBSTRING  ] LA KU-PA-RI               in 1 ins: PE1
+
+------------------------------------------------------------------------------
+CATEGORY: DIVINE NAMES shared (religious continuity)
+Matches found: 7
+------------------------------------------------------------------------------
+  LB a-ta-na-po-ti-ni-ja           =  Mistress Athena
+     note: KN V 2; pre-Greek -na stem; prototype Athena
+       [SUBSTRING  ] LA A-TA-NA                in 1 ins: ZA9
+
+  LB a-ta-na                       =  Atana
+     note: base form for Athena (name alone)
+       [EXACT      ] LA A-TA-NA                in 1 ins: ZA9
+       [SUPERSTRING] LA A-TA-NA-JE             in 1 ins: THEZb6
+       [SUPERSTRING] LA A-TA-NA-TE             in 1 ins: ZA10a [PLACE-NAME-tagged]
+
+  LB a-re                          =  Ares
+     note: war god; pre-Greek
+       [EXACT      ] LA A-RE                   in 1 ins: THEZb4
+
+  LB pa-de                         =  Pade
+     note: KN F- series; Minoan divine child?
+       [EXACT      ] LA PA-DE                  in 3 ins: HT122a, HT9a, HT9b [PLACE-NAME-tagged]
+
+  LB ma-te-re-te-i-ja              =  Mater Theia (Mother of Gods)
+     note: Rhea/Gaia precursor
+       [SUBSTRING  ] LA MA-TE-RE               in 1 ins: PH15a
+
+  LB te-i-ja                       =  Theia (divine)
+       [SUPERSTRING] LA SU-KI-RI-TE-I-JA       in 1 ins: HTZb158b
+
+  LB a-ma                          =  A-ma (divine?)
+     note: LA A-MA pattern (sanctuary related?)
+       [EXACT      ] LA A-MA                   in 3 ins: HSZg1, MA1b, ZA7b
+
+------------------------------------------------------------------------------
+CATEGORY: PERSONAL NAMES shared (stock Minoan names)
+Matches found: 19
+------------------------------------------------------------------------------
+  LB da-i-pi-ta                    =  Da-i-pi-ta
+     note: personal name; matches LA DA-I-PI-TA (ZA)
+       [EXACT      ] LA DA-I-PI-TA             in 2 ins: ZA10a, ZA8 [PLACE-NAME-tagged]
+
+  LB pa-ra-ne                      =  Pa-ra-ne
+     note: personal name; LA parallel
+       [EXACT      ] LA PA-RA-NE               in 2 ins: HT115a, HT115b [PLACE-NAME-tagged]
+       [VARIANT    ] LA PA-RA                  in 2 ins: HT128a, PH3a [PLACE-NAME-tagged]
+       [SUPERSTRING] LA A-PA-RA-NE             in 2 ins: HT96a, HT96b
+
+  LB ku-pa-nu                      =  Ku-pa-nu
+     note: personal name; matches LA KU-PA3-NU?
+       [VARIANT    ] LA KU-PA3-NU              in 7 ins: HT1, HT117a, HT122a, HT3, HT49a... [PLACE-NAME-tagged]
+       [VARIANT    ] LA KU-PA                  in 4 ins: HT110a, KH29, ZA11a, ZA11b
+       [VARIANT    ] LA KU-PA3                 in 1 ins: HT101
+
+  LB ma-ka-i-ta                    =  Ma-ka-i-ta
+     note: possibly personal name; in LA MA-KA-I-TA
+       [EXACT      ] LA MA-KA-I-TA             in 2 ins: PK1, ZA5b [PLACE-NAME-tagged]
+
+  LB ma-ka-ri-te                   =  Ma-ka-ri-te
+     note: possibly personal name
+       [EXACT      ] LA MA-KA-RI-TE            in 2 ins: HT117a, HT87
+
+  LB ma-di                         =  Ma-di
+     note: name or sheep count; matches LA MA-DI
+       [EXACT      ] LA MA-DI                  in 6 ins: HT118, HT3, HT69, HT85b, HT97a... [PLACE-NAME-tagged]
+
+  LB ku-ni-su                      =  Kunisu
+     note: Semitic loan 'emmer wheat' OR personal name; LA KU-NI-SU
+       [EXACT      ] LA KU-NI-SU               in 5 ins: HT10a, HT86a, HT86b, HT95a, HT95b [PLACE-NAME-tagged]
+
+  LB te-tu                         =  Te-tu
+     note: name fragment; matches LA TE-TU
+       [EXACT      ] LA TE-TU                  in 3 ins: HT13, HT7a, HT85b [PLACE-NAME-tagged]
+
+  LB sa-ma                         =  Sa-ma (personal name or PN)
+     note: LA SA-MA at 4 sites
+       [EXACT      ] LA SA-MA                  in 4 ins: HT10a, HT52a, HT6b, ZA10b [PLACE-NAME-tagged]
+
+  LB sa-ru                         =  Sa-ru
+     note: matches LA SA-RU
+       [EXACT      ] LA SA-RU                  in 6 ins: HT123+124a, HT86a, HT86b, HT94b, HT95a... [PLACE-NAME-tagged]
+
+  LB da-re                         =  Da-re
+     note: matches LA DA-RE
+       [EXACT      ] LA DA-RE                  in 7 ins: HT10a, HT10b, HT122b, HT7a, HT85a... [PLACE-NAME-tagged]
+
+  LB di-na-u                       =  Di-na-u
+     note: matches LA DI-NA-U
+       [EXACT      ] LA DI-NA-U                in 5 ins: HT16, HT25a, HT9a, HT9b, KNZb<27> [PLACE-NAME-tagged]
+
+  LB te-ri                         =  Te-ri
+     note: LA TE-RI
+       [EXACT      ] LA TE-RI                  in 3 ins: ARKH6, HT91, PH(?)31b
+
+  LB a-ra                          =  A-ra
+     note: LA A-RA (3 inscriptions)
+       [EXACT      ] LA A-RA                   in 3 ins: ARKH1a, HT87, KH79+89
+
+  LB a-ri-ni-ta                    =  A-ri-ni-ta
+     note: LA A-RI-NI-TA
+       [EXACT      ] LA A-RI-NI-TA             in 2 ins: HT25a, ZA8 [PLACE-NAME-tagged]
+
+  LB ku-pa3-na-tu                  =  Ku-pa3-na-tu
+     note: LA KU-PA3-NA-TU
+       [EXACT      ] LA KU-PA3-NA-TU           in 2 ins: HT119, HT47a [PLACE-NAME-tagged]
+       [SUPERSTRING] LA I-KU-PA3-NA-TU-NA-TE   in 1 ins: APZa2
+
+  LB qe-ra2-u                      =  Qe-ra2-u
+     note: LA QE-RA2-U
+       [EXACT      ] LA QE-RA2-U               in 3 ins: HT1, HT95a, HT95b [PLACE-NAME-tagged]
+
+  LB ku-pa3-nu                     =  Ku-pa3-nu
+     note: LA KU-PA3-NU
+       [EXACT      ] LA KU-PA3-NU              in 7 ins: HT1, HT117a, HT122a, HT3, HT49a... [PLACE-NAME-tagged]
+       [VARIANT    ] LA KU-PA                  in 4 ins: HT110a, KH29, ZA11a, ZA11b
+       [VARIANT    ] LA KU-PA3                 in 1 ins: HT101
+
+  LB u-mi-na-si                    =  U-mi-na-si
+     note: LA U-MI-NA-SI
+       [EXACT      ] LA U-MI-NA-SI             in 2 ins: HT117a, HT28b
+
+------------------------------------------------------------------------------
+CATEGORY: TITLES / PROFESSIONS shared (institutional vocab)
+Matches found: 0
+------------------------------------------------------------------------------
+  (no matches)
+
+------------------------------------------------------------------------------
+CATEGORY: COMMODITY / CONTENT WORDS shared (substrate vocab)
+Matches found: 5
+------------------------------------------------------------------------------
+  LB ki-ri-ta                      =  kritha (barley)
+     note: pre-Greek -nth suffix likely
+       [VARIANT    ] LA KI-RI-TA2              in 2 ins: HT114a, HT121
+       [SUPERSTRING] LA SU-KI-RI-TA            in 1 ins: PHWa32 [PLACE-NAME-tagged]
+
+  LB mi-ta                         =  mintha (mint)
+     note: pre-Greek -nth; matches LA MI-TU or MI-TA variant
+       [EXACT      ] LA MI-TA                  in 1 ins: HT128a
+
+  LB ka-pa                         =  karpos (fruit)
+     note: LA KA-PA  parallel attested in lexicon.json
+       [EXACT      ] LA KA-PA                  in 6 ins: HT102, HT105, HT140, HT6a, HT8b...
+
+  LB ma-ri                         =  mali/wool (flock)
+     note: LA MA-RU = mallos 'flock of wool'
+       [EXACT      ] LA MA-RI                  in 1 ins: HT128a
+
+  LB ka-ti                         =  kati (small water flask)
+     note: LA KA-TI hydria
+       [EXACT      ] LA KA-TI                  in 1 ins: HT63 [PLACE-NAME-tagged]
+
+------------------------------------------------------------------------------
+CATEGORY: DESCRIPTIVE ADJECTIVES shared
+Matches found: 1
+------------------------------------------------------------------------------
+  LB pa-ra-jo                      =  palaios (old)
+       [VARIANT    ] LA PA-RA                  in 2 ins: HT128a, PH3a [PLACE-NAME-tagged]
+
+------------------------------------------------------------------------------
+CATEGORY: ACTION / VERB FORMS shared
+Matches found: 0
+------------------------------------------------------------------------------
+  (no matches)
+
+------------------------------------------------------------------------------
+CATEGORY: MISC shared (religious places, objects, abstract)
+Matches found: 1
+------------------------------------------------------------------------------
+  LB a-du                          =  A-du
+     note: may be admin term; LA A-DU
+       [EXACT      ] LA A-DU                   in 10 ins: HT133, HT85a, HT86a, HT88, HT92...
+
+==============================================================================
+SECTION 3 -- FULL BILINGUAL CONTEXTS FOR HIGHEST-CONFIDENCE MATCHES
+==============================================================================
+
+============================================================
+LINEAR B   a-du   =   A-du   [MISC]
+LINEAR A   A-DU   (EXACT match, 10 inscriptions)
+Notes: may be admin term; LA A-DU
+
+Linear A contexts (up to 5 tablets):
+  [HT133 @ Haghia Triada] <<A-DU>> | 𐄁 | TE | GRA+DA | 55
+  [HT85a @ Haghia Triada] <<A-DU>> | 𐄁 | *307+*387 | 𐄁 | VIR+[?] | 𐄁 | DA-RI-DA | 12 | PA3-NI | 12 | U-*325-ZA | 6 | DA-SI-*118 | 24 | KU-ZU-NI | 5 | TE-KE | 3 | DA-RE | 4 | KU-RO | 66
+  [HT86a @ Haghia Triada] A-KA-RU | 𐄁 | KU-NI-SU | GRA+K+L | 20 | SA-RU | 20 | DI-DE-RU | 20 | QA-RA2-WA | 10 | — | <<A-DU>> | 𐄁 | DA-ME | GRA+B | 20 | MI-NU-TE | 20
+  [HT88 @ Haghia Triada] <<A-DU>> | VIR+KA | 20 | RE-ZA | 6 | NI | 𐄁 | KI-KI-NA | 7 | KI-RO | 𐄁 | KU-PA3-PA3 | 1 | KA-JU | 1 | KU-PA3-NU | 1 | PA-JA-RE | 1 | SA-MA-RO | 1 | DA-TA-RE | 1 | KU-RO | 6
+  [HT92 @ Haghia Triada] TE | 𐄁 | <<A-DU>> | 𐄁 | GRA | 680 | *304 | 12
+
+============================================================
+LINEAR B   da-re   =   Da-re   [PERSON]
+LINEAR A   DA-RE   (EXACT match, 7 inscriptions)
+Notes: matches LA DA-RE
+
+Linear A contexts (up to 5 tablets):
+  [HT10a @ Haghia Triada] KU-NI-SU | 𐄁 | SA-MA | 4 | 𐄁 | PA | 𐄁 | <<DA-RE>> | 16 | ¹⁄2 | U-*325-ZA | 4 | *301 | 6 | U-*325-ZA | 14 | *305-RU | 2 | ¹⁄2 | DA-RI-DA | 8 | ME-ZA | 3
+  [HT10b @ Haghia Triada] U-TI | 1 | <<DA-RE>> | 2 | TA-RI-NA | 15 | *312-TA | 6 | ¹⁄2 | KA-SA-RU | 6 | TA-NA-TI | 9 | ¹⁄4
+  [HT122b @ Haghia Triada] JE-DI | 𐄁 | *346 | 𐄁 | VIR+[?] | *306-KI-TA2 | 7 | A-RA-JU-U-DE-ZA | 2 | QA-QA-RU | 2 | DI | 2 | <<DA-RE>> | 2 | KU-RO | 65 | PO-TO-KU-RO | 97
+  [HT7a @ Haghia Triada] QE-TI | 𐄁 | VIR+[?] | I-RU-JA | 3 | DU-JA | 4 | TA-NA-TI | 1 | <<DA-RE>> | 1 | TE-TU | 1
+  [HT85a @ Haghia Triada] A-DU | 𐄁 | *307+*387 | 𐄁 | VIR+[?] | 𐄁 | DA-RI-DA | 12 | PA3-NI | 12 | U-*325-ZA | 6 | DA-SI-*118 | 24 | KU-ZU-NI | 5 | TE-KE | 3 | <<DA-RE>> | 4 | KU-RO | 66
+
+============================================================
+LINEAR B   ku-pa3-nu   =   Ku-pa3-nu   [PERSON]
+LINEAR A   KU-PA3-NU   (EXACT match, 7 inscriptions)
+Notes: LA KU-PA3-NU
+
+Linear A contexts (up to 5 tablets):
+  [HT1 @ Haghia Triada] QE-RA2-U | 𐄁 | KI-RO | 197 | ZU-SU | 70 | DI-DI-ZA-KE | 52 | <<KU-PA3-NU>> | 109 | A-RA-NA-RE | 105
+  [HT117a @ Haghia Triada] MA-KA-RI-TE | 𐄁 | KI-RO | 𐄁 | U-MI-NA-SI | 𐄁 | U-SU | 1 | MI-TU | 1 | KU-RA-MU | 1 | MA-RU | 1 | <<KU-PA3-NU>> | 1 | TU-JU-MA | 1 | U-DI-MI | 1 | MI-RU-TA-RA-RE | 1 | TE-JA-RE | 1 | NA-DA-RE | 1 | KU-RO | 10 | — | SA-TA | 𐄁 |
+  [HT122a @ Haghia Triada] RA-RI | 𐄁 | U-DE-ZA | 2 | 2 | DA-SI-*118 | 2 | PA | 𐄁 | DI | 1 | TE-KI | 2 | QA-*310-I | 3 | JA-MI-DA-RE | 1 | SI-DA-RE | 1 | *324-DI-RA | 1 | PA-DE | 1 | <<KU-PA3-NU>> | 1 | PA-TA-NE | 1 | *306-TU | 1 | DU | 1 | <<KU-PA3-NU>
+  [HT3 @ Haghia Triada] 𐝫 | MA | DI-NA | 2 | QE-RA2-JA | 2 | DI | 2 | 4 | MU-RU | 1 | RU | SI-TU-RA2-RE | 5 | DI | <<KU-PA3-NU>> | 3 | MA-DI | 2 | DA
+  [HT49a @ Haghia Triada] 𐝫 | 𐄁 | RA2-DU | TA-NA-TI | 𐄁 | 1 | 𐝫 | RI | 1 | SU-KI | 𐝫 | 1 | TI-DU-NI | 1 | 𐝫 | SI-RA | 1 | A-RU | 1 | *370 | 1 | *312 | 1 | <<KU-PA3-NU>> | 1 | TU-SU-PU2 | 1 | KI | 1 | — | 𐝫 | 5 | TU | 4 | KI | 1 | 𐝫
+
+============================================================
+LINEAR B   ka-pa   =   karpos (fruit)   [COMMOD]
+LINEAR A   KA-PA   (EXACT match, 6 inscriptions)
+Notes: LA KA-PA  parallel attested in lexicon.json
+
+Linear A contexts (up to 5 tablets):
+  [HT102 @ Haghia Triada] <<KA-PA>> | SA-RA2 | GRA | 976 | PA3-NI | GRA+PA | 33 | VIR+[?] | GRA+PA | 33 | DI-RI-NA | 10 | MA-ZU | 3 | WI | 10 | I-KA | 5 | KU-RO | 1060
+  [HT105 @ Haghia Triada] <<KA-PA>> | 𐝫 | VIR+[?] | 234 | SA-RA2 | 𐄁 | VIR+[?] | 235
+  [HT140 @ Haghia Triada] U-*34-SI | 𐄁 | *86-SI-NI | 𐄁 | 1 | JE-DI | 𐄁 | OLE+KI | 1 | ¹⁄2 | 𐄁 | U-*34-SI | 𐄁 | *86-SI-*118-KA | 3 | KA | MA | KA | 4 | OLE+U | 3 | KA | 1 | OLE+U | 1 | KA | 1 | OLE+U | 2 | <<KA-PA>> | ¹⁄2 | OLE+U | 6 | ¹⁄2
+  [HT6a @ Haghia Triada] <<KA-PA>> | 𐄁 | DA-TA-RA | 𐄁 | TE | 𐄁 | NI | 15 | PI-TA-JA | 24 | JA+RU | 𐝓 | MA-*321 | 10 | O-RA2-DI-NE | 2 | KA-PA-QE | 5 | ³⁄4 | DA-QE-RA | 𐄁 | QE-PI-TA | 22 | ³⁄4 | NI | 15 | ¹⁄2
+  [HT8b @ Haghia Triada] SU-PU2-*188 | 1 | — | 5 | PA3-*188 | 2 | QA-*310-I | 1 | ³⁄8 | <<KA-PA>> | ¹⁄2 | PA-JA-RE | 1 | ¹⁄8 | *86+'*188' | ¹⁄2 | ¹⁄2
+
+============================================================
+LINEAR B   ma-di   =   Ma-di   [PERSON]
+LINEAR A   MA-DI   (EXACT match, 6 inscriptions)
+Notes: name or sheep count; matches LA MA-DI
+
+Linear A contexts (up to 5 tablets):
+  [HT118 @ Haghia Triada] AU | 𐄁 | *516 | 𐄁 | <<MA-DI>> | 15 | KI | 10 | QA-QA-RU | 6 | KI | 4 | A-RI-SU | 4 | KI | 1 | RI-RU-MA | 10 | KU-RO | 30 | KI | 15
+  [HT3 @ Haghia Triada] 𐝫 | MA | DI-NA | 2 | QE-RA2-JA | 2 | DI | 2 | 4 | MU-RU | 1 | RU | SI-TU-RA2-RE | 5 | DI | KU-PA3-NU | 3 | <<MA-DI>> | 2 | DA
+  [HT69 @ Haghia Triada] 𐝫 | 5 | DI | 8 | <<MA-DI>> | 4 | DI | 12 | 𐝫
+  [HT85b @ Haghia Triada] KI-KI-RA-JA | 𐄁 | KI-RE-TA2 | 1 | QE-KA | 1 | PA | 1 | TE-TU | 1 | KA | 1 | DI | 1 | ME-ZA | 1 | RE-DI-SE | 1 | WA-DU-NI-MI | 1 | <<MA-DI>> | 1 | QA-*310-I | 1
+  [HT97a @ Haghia Triada] KA-RU | 𐄁 | *307+*387 | 𐄁 | VIR+KA | 82 | *327 | 33 | KA-NU-TI | 25 | PA-I-TO | 6 | DI | 4 | NA-TI | 4 | <<MA-DI>> | 5 | JU | 15 | KI | 3 | ZU | 5 | TA-TI | 2 | DE | 𐄁 | 3 | A | 5 | 𐝫
+
+============================================================
+LINEAR B   sa-ru   =   Sa-ru   [PERSON]
+LINEAR A   SA-RU   (EXACT match, 6 inscriptions)
+Notes: matches LA SA-RU
+
+Linear A contexts (up to 5 tablets):
+  [HT123+124a @ Haghia Triada] KI-TA-I | 𐄁 | OLIV | 31 | *308 | 8 | ¹⁄4 | KI-RO | 1 | .3 | PU-VIN | OLIV | 31 | ¹⁄2 | *308 | 8 | ³⁄4 | KI-RO | .3 | <<SA-RU>> | OLIV | 16 | *308 | 4 | ≈ ¹⁄6 | KI-RO | ³⁄4 | DA-TU | OLIV | 15 | *308 | 4 | ¹⁄4 | KI-RO | ³⁄
+  [HT86a @ Haghia Triada] A-KA-RU | 𐄁 | KU-NI-SU | GRA+K+L | 20 | <<SA-RU>> | 20 | DI-DE-RU | 20 | QA-RA2-WA | 10 | — | A-DU | 𐄁 | DA-ME | GRA+B | 20 | MI-NU-TE | 20
+  [HT86b @ Haghia Triada] A-KA-RU | 𐄁 | KU-NI-SU | GRA+K+L | 20 | <<SA-RU>> | 20 | DI-DE
+  [HT94b @ Haghia Triada] KI-RO | 𐄁 | TU-MA | 1 | PA-TA-NE | 1 | DE-DI | 1 | KE-KI-RU | 1 | <<SA-RU>> | 1 | KU-RO | 5 | *86 | 𐄁 | RA | 𐄁 | DE-ME-TE | 1 | *21F-TU | 𐄁 | 1
+  [HT95a @ Haghia Triada] DA-DU-MA-TA | 𐄁 | GRA | DA-ME | 10 | MI-NU-TE | 10 | <<SA-RU>> | 20 | KU-NI-SU | 10 | DI-DE-RU | 10 | QE-RA2-U | 7
+
+============================================================
+LINEAR B   di-na-u   =   Di-na-u   [PERSON]
+LINEAR A   DI-NA-U   (EXACT match, 5 inscriptions)
+Notes: matches LA DI-NA-U
+
+Linear A contexts (up to 5 tablets):
+  [HT16 @ Haghia Triada] KA-KU-PA | 𐄁 | <<DI-NA-U>> | ¹⁄8 | 𐄁 | WA | ¹⁄3 | *188+KU | ³⁄8 | SA-PO | ZE | ¹⁄16
+  [HT25a @ Haghia Triada] 𐝫 | 1 | <<DI-NA-U>> | RU-NI | 1 | U-RE-WI | 1 | <<DI-NA-U>> | 1 | A-RI-NI-TA | 1 | TU-QE-NU | ZU-JU-PU2 | 1 | DU-RU-WI | I-KI-RA | 1 | PA | 1
+  [HT9a @ Haghia Triada] SA-RO | 𐄁 | TE | 𐄁 | VIN | 𐄁 | PA-DE | 𐄁 | 5 | ³⁄4 | *306-TU | 10 | <<DI-NA-U>> | 4 | QE-PU | 2 | *324-DI-RA | 2 | ¹⁄2 | TA-I-AROM | 2 | ¹⁄2 | A-RU | 4 | ¹⁄4 | KU-RO | 31 | ³⁄4
+  [HT9b @ Haghia Triada] PA3 | 𐄁 | WA-JA-PI | — | KA-*305 | 𐄁 | PA-DE | 3 | A-SI | 3 | *306-TU | 8 | *324-DI-RA | 2 | QE-PU | 2 | TA-I-AROM | 2 | <<DI-NA-U>> | 4 | KU-RO | 24
+  [KNZb<27> @ Knossos] <<DI-NA-U>> | 𐄁 | VIN | 17
+
+============================================================
+LINEAR B   ku-ni-su   =   Kunisu   [PERSON]
+LINEAR A   KU-NI-SU   (EXACT match, 5 inscriptions)
+Notes: Semitic loan 'emmer wheat' OR personal name; LA KU-NI-SU
+
+Linear A contexts (up to 5 tablets):
+  [HT10a @ Haghia Triada] <<KU-NI-SU>> | 𐄁 | SA-MA | 4 | 𐄁 | PA | 𐄁 | DA-RE | 16 | ¹⁄2 | U-*325-ZA | 4 | *301 | 6 | U-*325-ZA | 14 | *305-RU | 2 | ¹⁄2 | DA-RI-DA | 8 | ME-ZA | 3
+  [HT86a @ Haghia Triada] A-KA-RU | 𐄁 | <<KU-NI-SU>> | GRA+K+L | 20 | SA-RU | 20 | DI-DE-RU | 20 | QA-RA2-WA | 10 | — | A-DU | 𐄁 | DA-ME | GRA+B | 20 | MI-NU-TE | 20
+  [HT86b @ Haghia Triada] A-KA-RU | 𐄁 | <<KU-NI-SU>> | GRA+K+L | 20 | SA-RU | 20 | DI-DE
+  [HT95a @ Haghia Triada] DA-DU-MA-TA | 𐄁 | GRA | DA-ME | 10 | MI-NU-TE | 10 | SA-RU | 20 | <<KU-NI-SU>> | 10 | DI-DE-RU | 10 | QE-RA2-U | 7
+  [HT95b @ Haghia Triada] A-DU | 𐄁 | SA-RU | 10 | 𐝫 | 𐄁 | 𐝫 | DA-ME | 10 | MI-NU-TE | 10 | <<KU-NI-SU>> | 10 | DI-DE-RU | 10 | QE-RA2-U | 10
+
+============================================================
+LINEAR B   sa-ma   =   Sa-ma (personal name or PN)   [PERSON]
+LINEAR A   SA-MA   (EXACT match, 4 inscriptions)
+Notes: LA SA-MA at 4 sites
+
+Linear A contexts (up to 5 tablets):
+  [HT10a @ Haghia Triada] KU-NI-SU | 𐄁 | <<SA-MA>> | 4 | 𐄁 | PA | 𐄁 | DA-RE | 16 | ¹⁄2 | U-*325-ZA | 4 | *301 | 6 | U-*325-ZA | 14 | *305-RU | 2 | ¹⁄2 | DA-RI-DA | 8 | ME-ZA | 3
+  [HT52a @ Haghia Triada] <<SA-MA>> | 𐄁 | TE | 𐄁 | 4 | DI-KA-KI | 𐝫 | 𐝫
+  [HT6b @ Haghia Triada] WA-DU-NI-MI | 3 | ≈ ¹⁄6 | RA-TI-SE | 1 | MA-RI-RE-I | 3 | DU-DA-MA | 66 | DA-KI | 3 | ¹⁄4 | <<SA-MA>> | 35 | PA3-NI-NA | 17 | ¹⁄2
+  [ZA10b @ Zakros] WA-*362 | 2 | DU-RE-ZA-SE | *131B | 5 | U-*49 | 6 | MA-ZA | 5 | MA-KI-DE-TE | 5 | <<SA-MA>> | 5 | A-DE | 4 | A-MI-TA | 3 | RA2-RO-RE | 2 | PA-JA-RE | 1 | KA-KU-NE-TE | ¹⁄2 | TA | 2 | DU | 1
+
+============================================================
+LINEAR B   a-ma   =   A-ma (divine?)   [DIVINE]
+LINEAR A   A-MA   (EXACT match, 3 inscriptions)
+Notes: LA A-MA pattern (sanctuary related?)
+
+Linear A contexts (up to 5 tablets):
+  [HSZg1 @ Haghios Stehanos] <<A-MA>>
+  [MA1b @ Malia] <<A-MA>> | 𐄁 | *47 | QE-DE-MI-NU
+  [ZA7b @ Zakros] <<A-MA>> | 𐝫𐝄𐝉𐝫 | 𐝫
+
+============================================================
+LINEAR B   a-ra   =   A-ra   [PERSON]
+LINEAR A   A-RA   (EXACT match, 3 inscriptions)
+Notes: LA A-RA (3 inscriptions)
+
+Linear A contexts (up to 5 tablets):
+  [ARKH1a @ Arkhalkhori] TA-PI | 𐄁 | QA | KI | 𐝫 | 𐄁 | <<A-RA>> | 𐝫 | A-SU-MI-*118 | NE | 2 | ¹⁄2 | A-PA | MI-KI-SA-NE
+  [HT87 @ Haghia Triada] *21F-TU-NE | 𐄁 | MA-KA-RI-TE | 𐄁 | PI-TA-KE-SI | 1 | JA-RE-MI | 1 | DI-KI-SE | 1 | QE-SU-PU | 1 | KU-RU-KU | 1 | <<A-RA>> | 𐄁 | A-TU | 1
+  [KH79+89 @ Khania] MI-NA | PA-TA | 𐄁 | <<A-RA>> | PA-DA-NI | 𐝫
+
+============================================================
+LINEAR B   pa-de   =   Pade   [DIVINE]
+LINEAR A   PA-DE   (EXACT match, 3 inscriptions)
+Notes: KN F- series; Minoan divine child?
+
+Linear A contexts (up to 5 tablets):
+  [HT122a @ Haghia Triada] RA-RI | 𐄁 | U-DE-ZA | 2 | 2 | DA-SI-*118 | 2 | PA | 𐄁 | DI | 1 | TE-KI | 2 | QA-*310-I | 3 | JA-MI-DA-RE | 1 | SI-DA-RE | 1 | *324-DI-RA | 1 | <<PA-DE>> | 1 | KU-PA3-NU | 1 | PA-TA-NE | 1 | *306-TU | 1 | DU | 1 | KU-PA3-NU | 
+  [HT9a @ Haghia Triada] SA-RO | 𐄁 | TE | 𐄁 | VIN | 𐄁 | <<PA-DE>> | 𐄁 | 5 | ³⁄4 | *306-TU | 10 | DI-NA-U | 4 | QE-PU | 2 | *324-DI-RA | 2 | ¹⁄2 | TA-I-AROM | 2 | ¹⁄2 | A-RU | 4 | ¹⁄4 | KU-RO | 31 | ³⁄4
+  [HT9b @ Haghia Triada] PA3 | 𐄁 | WA-JA-PI | — | KA-*305 | 𐄁 | <<PA-DE>> | 3 | A-SI | 3 | *306-TU | 8 | *324-DI-RA | 2 | QE-PU | 2 | TA-I-AROM | 2 | DI-NA-U | 4 | KU-RO | 24
+
+============================================================
+LINEAR B   qe-ra2-u   =   Qe-ra2-u   [PERSON]
+LINEAR A   QE-RA2-U   (EXACT match, 3 inscriptions)
+Notes: LA QE-RA2-U
+
+Linear A contexts (up to 5 tablets):
+  [HT1 @ Haghia Triada] <<QE-RA2-U>> | 𐄁 | KI-RO | 197 | ZU-SU | 70 | DI-DI-ZA-KE | 52 | KU-PA3-NU | 109 | A-RA-NA-RE | 105
+  [HT95a @ Haghia Triada] DA-DU-MA-TA | 𐄁 | GRA | DA-ME | 10 | MI-NU-TE | 10 | SA-RU | 20 | KU-NI-SU | 10 | DI-DE-RU | 10 | <<QE-RA2-U>> | 7
+  [HT95b @ Haghia Triada] A-DU | 𐄁 | SA-RU | 10 | 𐝫 | 𐄁 | 𐝫 | DA-ME | 10 | MI-NU-TE | 10 | KU-NI-SU | 10 | DI-DE-RU | 10 | <<QE-RA2-U>> | 10
+
+============================================================
+LINEAR B   te-ri   =   Te-ri   [PERSON]
+LINEAR A   TE-RI   (EXACT match, 3 inscriptions)
+Notes: LA TE-RI
+
+Linear A contexts (up to 5 tablets):
+  [ARKH6 @ Arkhalkhori] DA-NA-TU | 𐄁 | KU | <<TE-RI>> | 𐝫
+  [HT91 @ Haghia Triada] I-KA | 𐄁 | *326 | 𐄁 | GRA | .3 | *304 | ≈ ¹⁄6 | 𐄁 | OLE+KI | ≈ ¹⁄6 | OLE+U | ≈ ¹⁄6 | OLE+MI | ≈ ¹⁄6 | OLIV | ≈ ¹⁄6 | NI | ≈ ¹⁄6 | VIN | ≈ ¹⁄6 | E | 5 | <<TE-RI>> | 𐄁 | OLE+MI | ≈ ¹⁄6 | E | 3 | 𐝫
+  [PH(?)31b @ Phaistos] 𐝫 | *22F | 2 | *21F | 1 | DU-RI | *22M | 1 | TU | NE-*22M | 1 | *22F | 5 | <<TE-RI>> | *21M | 1 | RI-RU-MA-TI | *21M | AU-SI-RE | A-MI-DA-O | *22M | 1
+
+============================================================
+LINEAR B   te-tu   =   Te-tu   [PERSON]
+LINEAR A   TE-TU   (EXACT match, 3 inscriptions)
+Notes: name fragment; matches LA TE-TU
+
+Linear A contexts (up to 5 tablets):
+  [HT13 @ Haghia Triada] KA-U-DE-TA | VIN | 𐄁 | TE | 𐄁 | RE-ZA | 5 | ¹⁄2 | <<TE-TU>> | 56 | TE-KI | 27 | ¹⁄2 | KU-ZU-NI | 18 | DA-SI-*118 | 19 | I-DU-NE-SI | 5 | KU-RO | 130 | ¹⁄2
+  [HT7a @ Haghia Triada] QE-TI | 𐄁 | VIR+[?] | I-RU-JA | 3 | DU-JA | 4 | TA-NA-TI | 1 | DA-RE | 1 | <<TE-TU>> | 1
+  [HT85b @ Haghia Triada] KI-KI-RA-JA | 𐄁 | KI-RE-TA2 | 1 | QE-KA | 1 | PA | 1 | <<TE-TU>> | 1 | KA | 1 | DI | 1 | ME-ZA | 1 | RE-DI-SE | 1 | WA-DU-NI-MI | 1 | MA-DI | 1 | QA-*310-I | 1
+
+============================================================
+LINEAR B   a-ri-ni-ta   =   A-ri-ni-ta   [PERSON]
+LINEAR A   A-RI-NI-TA   (EXACT match, 2 inscriptions)
+Notes: LA A-RI-NI-TA
+
+Linear A contexts (up to 5 tablets):
+  [HT25a @ Haghia Triada] 𐝫 | 1 | DI-NA-U | RU-NI | 1 | U-RE-WI | 1 | DI-NA-U | 1 | <<A-RI-NI-TA>> | 1 | TU-QE-NU | ZU-JU-PU2 | 1 | DU-RU-WI | I-KI-RA | 1 | PA | 1
+  [ZA8 @ Zakros] KI-RA | 𐄁 | A-TA-RE | 𐄁 | NI | ¹⁄2 | KU-TU-KO-RE | double mina | <<A-RI-NI-TA>> | 1 | ? | TA-I-NU-MA-PA | ¹⁄2 | MA-KA-I-SE | 2 | 𐝃𐝆 | DA-I-PI-TA | 2 | ¹⁄2 | KA-I-RO | 4 | ?
+
+============================================================
+LINEAR B   da-i-pi-ta   =   Da-i-pi-ta   [PERSON]
+LINEAR A   DA-I-PI-TA   (EXACT match, 2 inscriptions)
+Notes: personal name; matches LA DA-I-PI-TA (ZA)
+
+Linear A contexts (up to 5 tablets):
+  [ZA10a @ Zakros] TA-NA-TE | 2 | PA | 1 | A-KU-MI-NA | 1 | A-TA-NA-TE | 1 | A-MI-DA-U | 1 | A-DU-KU-MI-NA | 1 | <<DA-I-PI-TA>> | 1 | DU-RE-ZA-SE | 2
+  [ZA8 @ Zakros] KI-RA | 𐄁 | A-TA-RE | 𐄁 | NI | ¹⁄2 | KU-TU-KO-RE | double mina | A-RI-NI-TA | 1 | ? | TA-I-NU-MA-PA | ¹⁄2 | MA-KA-I-SE | 2 | 𐝃𐝆 | <<DA-I-PI-TA>> | 2 | ¹⁄2 | KA-I-RO | 4 | ?
+
+============================================================
+LINEAR B   ku-pa3-na-tu   =   Ku-pa3-na-tu   [PERSON]
+LINEAR A   KU-PA3-NA-TU   (EXACT match, 2 inscriptions)
+Notes: LA KU-PA3-NA-TU
+
+Linear A contexts (up to 5 tablets):
+  [HT119 @ Haghia Triada] *327 | 34 | VIR+[?] | 67 | RI-MI-SI | 13 | KO-JA | 10 | <<KU-PA3-NA-TU>> | 7 | TI | 7 | JA-*345 | 10 | *306-TU | 2 | *327-JU | 8 | KU-RO | 160
+  [HT47a @ Haghia Triada] KA | ]TU+RO | 𐄁 | <<KU-PA3-NA-TU>> | 20 | DU | 20 | U | PI | 10 | KI-DA-RO | 5 | MI-NU-MI
+
+============================================================
+LINEAR B   ma-ka-i-ta   =   Ma-ka-i-ta   [PERSON]
+LINEAR A   MA-KA-I-TA   (EXACT match, 2 inscriptions)
+Notes: possibly personal name; in LA MA-KA-I-TA
+
+Linear A contexts (up to 5 tablets):
+  [PK1 @ Palaikastro] SI | 𐄁 | NE-TI | 1 | KA-QA | 2 | — | A-DU-ZA | 1 | TA2-TA-RE | 1 | — | TA2-TI-TE | 1 | O-KA-MI-ZA-SI-I-NA | 1 | — | O-TE-JA | 1 | — | RA-NA-TU-SU | 1 | NI-MI | 1 | — | TU-SU | 1 | MA-TI-ZA-I-TE | 1 | — | MA-TE-TI | 1 | <<MA-KA-I-T
+  [ZA5b @ Zakros] *28B-NU-MA-RE | 20 | SI-PI-KI | 1 | ¹⁄2 | <<MA-KA-I-TA>> | 3
+
+============================================================
+LINEAR B   ma-ka-ri-te   =   Ma-ka-ri-te   [PERSON]
+LINEAR A   MA-KA-RI-TE   (EXACT match, 2 inscriptions)
+Notes: possibly personal name
+
+Linear A contexts (up to 5 tablets):
+  [HT117a @ Haghia Triada] <<MA-KA-RI-TE>> | 𐄁 | KI-RO | 𐄁 | U-MI-NA-SI | 𐄁 | U-SU | 1 | MI-TU | 1 | KU-RA-MU | 1 | MA-RU | 1 | KU-PA3-NU | 1 | TU-JU-MA | 1 | U-DI-MI | 1 | MI-RU-TA-RA-RE | 1 | TE-JA-RE | 1 | NA-DA-RE | 1 | KU-RO | 10 | — | SA-TA | 𐄁 |
+  [HT87 @ Haghia Triada] *21F-TU-NE | 𐄁 | <<MA-KA-RI-TE>> | 𐄁 | PI-TA-KE-SI | 1 | JA-RE-MI | 1 | DI-KI-SE | 1 | QE-SU-PU | 1 | KU-RU-KU | 1 | A-RA | 𐄁 | A-TU | 1
+
+============================================================
+LINEAR B   pa-i-to   =   Phaistos   [PLACE]
+LINEAR A   PA-I-TO   (EXACT match, 2 inscriptions)
+Notes: Minoan/Pre-Greek; S. Crete palace
+
+Linear A contexts (up to 5 tablets):
+  [HT120 @ Haghia Triada] DA-QE-RA | 𐄁 | DA-ME | GRA+K+L | 74 | GRA+PA | 62 | 𐝆𐝀 | DA-U-*49 | 𐄁 | I-GRA+PA | 20 | KI-RE-TA-NA | GRA+B | 60 | GRA+PA | 48 | <<PA-I-TO>> | 3 | ¹⁄5
+  [HT97a @ Haghia Triada] KA-RU | 𐄁 | *307+*387 | 𐄁 | VIR+KA | 82 | *327 | 33 | KA-NU-TI | 25 | <<PA-I-TO>> | 6 | DI | 4 | NA-TI | 4 | MA-DI | 5 | JU | 15 | KI | 3 | ZU | 5 | TA-TI | 2 | DE | 𐄁 | 3 | A | 5 | 𐝫
+
+============================================================
+LINEAR B   pa-ra-ne   =   Pa-ra-ne   [PERSON]
+LINEAR A   PA-RA-NE   (EXACT match, 2 inscriptions)
+Notes: personal name; LA parallel
+
+Linear A contexts (up to 5 tablets):
+  [HT115a @ Haghia Triada] *47-NU-RA-JA | 𐄁 | I | 𐄁 | GRA+BOSm | RI-TA-MA-NU-WI | 2 | *301-U-RA | NA-*21F-NE-MI-NA | 1 | SE-KU-TU | ¹⁄2 | <<PA-RA-NE>> | 1 | A-SE-JA | 𐝂𐝂𐝂𐝂 | KA-PO-RU | 1 | RI-SU-MA | SU | 2 | ¹⁄5 | 𐝫
+  [HT115b @ Haghia Triada] RU | 𐄁 | <<PA-RA-NE>> | ¹⁄2 | TI-NU-JA | 𐄁 | NU-WI | 𐄁 | GRA | ¹⁄2 | DU-PA3-NA | 1 | KU-RU-MA | 𐄁 | I | ¹⁄2 | *306-TU-JA | 1 | A-I | 1 | *306+MI | 1 | KU-TA
+
+============================================================
+LINEAR B   u-mi-na-si   =   U-mi-na-si   [PERSON]
+LINEAR A   U-MI-NA-SI   (EXACT match, 2 inscriptions)
+Notes: LA U-MI-NA-SI
+
+Linear A contexts (up to 5 tablets):
+  [HT117a @ Haghia Triada] MA-KA-RI-TE | 𐄁 | KI-RO | 𐄁 | <<U-MI-NA-SI>> | 𐄁 | U-SU | 1 | MI-TU | 1 | KU-RA-MU | 1 | MA-RU | 1 | KU-PA3-NU | 1 | TU-JU-MA | 1 | U-DI-MI | 1 | MI-RU-TA-RA-RE | 1 | TE-JA-RE | 1 | NA-DA-RE | 1 | KU-RO | 10 | — | SA-TA | 𐄁 |
+  [HT28b @ Haghia Triada] A-SI-JA-KA | 𐄁 | <<U-MI-NA-SI>> | 𐄁 | SA-RA2 | GRA | 20 | OLE+DI | 5 | NI | 2 | VIN | 4 | PU-RA2 | NI | 6 | JA-*21F | VIN | 6 | WI-DI-NA | OLE+DI | 3 | VIN | 3 | ¹⁄4
+
+============================================================
+LINEAR B   a-re   =   Ares   [DIVINE]
+LINEAR A   A-RE   (EXACT match, 1 inscriptions)
+Notes: war god; pre-Greek
+
+Linear A contexts (up to 5 tablets):
+  [THEZb4 @ Thera] <<A-RE>>
+
+============================================================
+LINEAR B   a-ta-na   =   Atana   [DIVINE]
+LINEAR A   A-TA-NA   (EXACT match, 1 inscriptions)
+Notes: base form for Athena (name alone)
+
+Linear A contexts (up to 5 tablets):
+  [ZA9 @ Zakros] NU-TI | 𐄁 | ZA | RA | QI+SI | 5 | 𐝫 | RO-SI-RA | QI+SI | 4 | <<A-TA-NA>> | 𐄁 | 𐝫 | QI+SI | 2 | 𐄁 | MA-JU | *22F | 2 | WI-RA-RE-MI-TE | *22F | 1
+
+==============================================================================
+SECTION 4 -- MINOAN-MYCENAEAN SUBSTRATE DICTIONARY
+(Consolidated list: words surviving the Linear A -> Linear B transition)
+==============================================================================
+
+Linear A form           Linear B form           Category  Meaning
+------------------------------------------------------------------------------
+KA-PA                   ka-pa                   COMMOD    karpos (fruit) [EXACT, n=6]
+KI-RI-TA2               ki-ri-ta                COMMOD    kritha (barley) [VARIANT, n=2]
+KA-TI                   ka-ti                   COMMOD    kati (small water flask) [EXACT, n=1]
+MA-RI                   ma-ri                   COMMOD    mali/wool (flock) [EXACT, n=1]
+MI-TA                   mi-ta                   COMMOD    mintha (mint) [EXACT, n=1]
+PA-RA                   pa-ra-jo                DESCR     palaios (old) [VARIANT, n=2]
+A-MA                    a-ma                    DIVINE    A-ma (divine?) [EXACT, n=3]
+PA-DE                   pa-de                   DIVINE    Pade [EXACT, n=3]
+A-RE                    a-re                    DIVINE    Ares [EXACT, n=1]
+A-TA-NA                 a-ta-na                 DIVINE    Atana [EXACT, n=1]
+A-DU                    a-du                    MISC      A-du [EXACT, n=10]
+DA-RE                   da-re                   PERSON    Da-re [EXACT, n=7]
+KU-PA3-NU               ku-pa-nu                PERSON    Ku-pa-nu [VARIANT, n=7]
+KU-PA3-NU               ku-pa3-nu               PERSON    Ku-pa3-nu [EXACT, n=7]
+MA-DI                   ma-di                   PERSON    Ma-di [EXACT, n=6]
+SA-RU                   sa-ru                   PERSON    Sa-ru [EXACT, n=6]
+DI-NA-U                 di-na-u                 PERSON    Di-na-u [EXACT, n=5]
+KU-NI-SU                ku-ni-su                PERSON    Kunisu [EXACT, n=5]
+KU-PA                   ku-pa-nu                PERSON    Ku-pa-nu [VARIANT, n=4]
+KU-PA                   ku-pa3-nu               PERSON    Ku-pa3-nu [VARIANT, n=4]
+SA-MA                   sa-ma                   PERSON    Sa-ma (personal name or PN) [EXACT, n=4]
+A-RA                    a-ra                    PERSON    A-ra [EXACT, n=3]
+QE-RA2-U                qe-ra2-u                PERSON    Qe-ra2-u [EXACT, n=3]
+TE-RI                   te-ri                   PERSON    Te-ri [EXACT, n=3]
+TE-TU                   te-tu                   PERSON    Te-tu [EXACT, n=3]
+A-RI-NI-TA              a-ri-ni-ta              PERSON    A-ri-ni-ta [EXACT, n=2]
+DA-I-PI-TA              da-i-pi-ta              PERSON    Da-i-pi-ta [EXACT, n=2]
+KU-PA3-NA-TU            ku-pa3-na-tu            PERSON    Ku-pa3-na-tu [EXACT, n=2]
+MA-KA-I-TA              ma-ka-i-ta              PERSON    Ma-ka-i-ta [EXACT, n=2]
+MA-KA-RI-TE             ma-ka-ri-te             PERSON    Ma-ka-ri-te [EXACT, n=2]
+PA-RA                   pa-ra-ne                PERSON    Pa-ra-ne [VARIANT, n=2]
+PA-RA-NE                pa-ra-ne                PERSON    Pa-ra-ne [EXACT, n=2]
+U-MI-NA-SI              u-mi-na-si              PERSON    U-mi-na-si [EXACT, n=2]
+KU-PA3                  ku-pa-nu                PERSON    Ku-pa-nu [VARIANT, n=1]
+KU-PA3                  ku-pa3-nu               PERSON    Ku-pa3-nu [VARIANT, n=1]
+PA-I-TO                 pa-i-to                 PLACE     Phaistos [EXACT, n=2]
+SE-TO-I-JA              se-to-i-ja              PLACE     Seteia / eastern district [EXACT, n=1]
+SU-KI-RI-TA             su-ki-ri-ta             PLACE     Sybrita/Sukirita [EXACT, n=1]
+
+Total substrate dictionary entries: 38
+
+==============================================================================
+SECTION 5 -- PREDICTIONS FROM lineara.xyz LEXICON (CROSS-CHECK)
+Linear A entries that already cite Linear B cognates in their gloss
+==============================================================================
+
+These entries from the lexicon.json already claim LB cognacy. We verify each one is actually attested in the corpus and show contexts.
+
+  LA 𐘇𐘳𐘙  (translit ~ A-TA-RE)
+    Gloss: Cf. Linear B, ataro PY An ἀτᾰλος = tender; delicate (of crops?) - or - ἀθᾰλος = without a branch, twig; without an olive branch – or - ἁδρος = full-grown – or – ἁθρος = groats, meal, green fodder, for
+    Corpus attestation: 1 inscriptions (ZA8)
+
+  LA 𐘆𐘦𐘘  (translit ~ DI-DE-RU)
+    Gloss: Cf. Linear B didero. See also kunisu (Semitic) for emmer wheat.
+    Corpus attestation: 3 inscriptions (HT86a, HT95a, HT95b)
+
+  LA 𐘚𐘘𐘱  (translit ~ I-RU-JA)
+    Gloss: Greek ἰέρυια, Cf. Linear B iyereya
+    Corpus attestation: 1 inscriptions (HT7a)
+
+  LA 𐘾𐘂  (translit ~ KA-PA)
+    Gloss: Greek κάρπα, Cf. Linear B kapo = fruit
+    Corpus attestation: 6 inscriptions (HT102, HT105, HT140, HT6a, HT8b)
+
+  LA 𐘾𐘠  (translit ~ KA-TI)
+    Gloss: Greek κάρτις. Etymologically derived from Linear B kati hydria (water flask).
+    Corpus attestation: 1 inscriptions (HT63)
+
+  LA 𐙁𐘆  (translit ~ MA-DI)
+    Gloss: HT 69 HT 85 HT 97 HT 118 – all =LM I b ma/di (unknown) Cf. L.R. Palmer, Linear B,madi (multiple occurrences). Some kind of livestock, possibly a lamb, or the name of ashepherd. Pareidolia B
+    Corpus attestation: 6 inscriptions (HT118, HT3, HT69, HT85b, HT97a)
+
+  LA 𐙁𐘘  (translit ~ MA-RU)
+    Gloss: mallo/j = flock of wool Cf. Linear B mari mali/ = wool.
+    Corpus attestation: 1 inscriptions (HT117a)
+
+  LA 𐘋𐘍  (translit ~ ME-ZA)
+    Gloss: ** HT 10 HT 85 LM 1 b me/za (fem. sing.) = greater, bigger Cf. Linear B mezo me/zwnme/zoj. Pareidolia B:
+    Corpus attestation: 2 inscriptions (HT10a, HT85b)
+
+  LA 𐝫𐘻𐘳  (translit ~ MI-TA)
+    Gloss: mi/nqa = mint Definitely etymologically derived from Linear B mita. Pareidolia B:
+    Corpus attestation: 1 inscriptions (HT128a)
+
+  LA 𐝫𐘢𐘻𐘅𐘃  (translit ~ PI-MI-NA-TE)
+    Gloss: HT 116 LM 1 b spi/mina te/ -> spe/rma = and seed (used in conjunction with grain)Cf. Linear B pema = spe/rma>. Pareidolia P:
+    Corpus attestation: 1 inscriptions (APZa2)
+
+  LA 𐘫𐘝𐘾𐚗  (translit ~ PU-NI-KA-*363)
+    Gloss: ** funi/kasoj = crimson, red (of wine). Cf. Linear B ponikiya ponikiyo foini/kioj= crimson (of Phoenician origin). In spite of divergent spelling, Pareidolia B:
+    Corpus attestation: 1 inscriptions (ZA14)
+
+  LA 𐘿𐘠  (translit ~ QE-TI)
+    Gloss: ** HT 7 = a very large pot, pithos Cf. Linear B qeto pi/qoj Pareidolia B:
+    Corpus attestation: 1 inscriptions (HT7a)
+
+  LA 𐘞𐘞𐘋  (translit ~ SA-SA-ME)
+    Gloss: * HT 23 sasa/me = sesame. Cf. Linear B sasama sasa/ma. Pareidolia B:
+    Corpus attestation: 1 inscriptions (HT23a)
+
+  LA 𐘤𐘢𐘸  (translit ~ SI-PI-KI)
+    Gloss: ZA 4 LM I b ZA 5 LM I b ** (ZA 5 is definitely a military tablet) ZA 15 LM I b Cf.Linear B qisipe(e) ci/fee = swords -or- = band, bracelet, necklace <- sfiggi/ <- sfiggi/on (If itis the latter, there 
+    Corpus attestation: 3 inscriptions (ZA15a, ZA4a, ZA5b)
+
+  LA 𐘤𐘹  (translit ~ SI-TU)
+    Gloss: HT Wa 1019 LM 1 b + sita2 KH 9 LM 1 b ZA 20 si/tu si/tun = wheat. Cf. Linear B sitosi/ton + site si/te (dat. sing.) ZA 26 LM I b. Pareidolia B:
+    Corpus attestation: 2 inscriptions (HTWa1019, ZA20)
+
+  LA 𐘀𐘮𐝫  (translit ~ DA-WA)
+    Gloss: ** KN Za 10 PGS = place name. Cf. LB Dawo Da/#oj / Da/#on. Pareidolia B:
+    Corpus attestation: 1 inscriptions (KNZa10)
+
+  LA 𐝫𐘸𐘙𐘳𐘅  (translit ~ KI-RE-TA-NA)
+    Gloss: (kiretai) ** HT 85 HT 114 HT 121 HT 125 HT 129 all = LM 1 b kri/qai = barley +kiretana ** HT 2 HT 8 HT 108 HT 120, all = LM 1 b kriqani/aj = like barley, barley(attributive) + kiretaiwinu kri/qai = ba
+    Corpus attestation: 4 inscriptions (HT108, HT120, HT2, HT8a)
+
+==============================================================================
+SECTION 6 -- STATISTICAL SUMMARY
+==============================================================================
+
+Linear B words surveyed: 175
+Linear B words with >=1 LA match: 37 (21.1%)
+
+Match rate by category:
+  PLACE   :   4/ 29 matched ( 13.8%)
+  DIVINE  :   7/ 31 matched ( 22.6%)
+  PERSON  :  19/ 30 matched ( 63.3%)
+  TITLE   :   0/ 25 matched (  0.0%)
+  COMMOD  :   5/ 38 matched ( 13.2%)
+  DESCR   :   1/ 10 matched ( 10.0%)
+  ACTION  :   0/  9 matched (  0.0%)
+  MISC    :   1/  3 matched ( 33.3%)
+
+INTERPRETATION:
+  - PLACE match rate: strongest form of evidence; toponyms are most
+    conservative across language/script changes.
+  - DIVINE match rate: religious continuity indicator.
+  - COMMOD/TITLE match rate: institutional / substrate vocabulary.
+  - Low PERSON match rate is expected: most individuals named in LB
+    are Mycenaean-period Greeks, not Minoan-period people.
+
+==============================================================================
+SECTION 7 -- NOTABLE NEGATIVE RESULTS (LB forms absent from LA)
+==============================================================================
+
+These Linear B forms were searched but NOT found in Linear A.
+Absence may reflect (a) true absence in the Minoan language;
+(b) the LA corpus being too small / too specialized (admin records);
+(c) phonological changes between LA and LB not captured by our
+variant generator.
+
+  LB ko-no-so                     (PLACE ): Knossos
+  LB a-mi-ni-so                   (PLACE ): Amnisos
+  LB a-mi-ni-si-jo                (PLACE ): man of Amnisos
+  LB tu-ri-so                     (PLACE ): Tylissos
+  LB ku-do-ni-ja                  (PLACE ): Kydonia (Chania)
+  LB ri-jo-no                     (PLACE ): Rhion
+  LB a-pa-ta-wa                   (PLACE ): Aptara
+  LB da-wo                        (PLACE ): Dawo
+  LB ku-ta-to                     (PLACE ): Kytaton / Kytaistos
+  LB ra-to                        (PLACE ): Latos
+  LB ra-su-to                     (PLACE ): Lassos/Rhasthos
+  LB pu-na-so                     (PLACE ): Phunasos
+  LB e-ko-so                      (PLACE ): Axos
+  LB qa-mo                        (PLACE ): Qamos
+  LB u-ta-no                      (PLACE ): Uthanos
+  LB do-ti-ja                     (PLACE ): Dotia
+  LB ra-ja                        (PLACE ): Laia
+  LB ri-jo                        (PLACE ): Rhion
+  LB da-mi-ni-jo                  (PLACE ): Damnios
+  LB da-22-to                     (PLACE ): Da-*22-to
+  LB ka-ta-no                     (PLACE ): Kathanos
+  LB po-ti-ni-ja                  (DIVINE): Potnia (Lady/Mistress)
+  LB si-to-po-ti-ni-ja            (DIVINE): Grain Lady (Demeter precursor?)
+  LB pi-pi-tu-na                  (DIVINE): Pipituna
+  LB qe-ra-si-ja                  (DIVINE): Qerasia
+  LB ma-ka                        (DIVINE): Ma-ka (Mother Earth)
+  LB e-ma-a2                      (DIVINE): Hermes
+  LB e-ma                         (DIVINE): Hermes (short)
+  LB di-we                        (DIVINE): Zeus (dative)
+  LB di-wo                        (DIVINE): Zeus (genitive)
+  LB e-ra                         (DIVINE): Hera
+  LB po-se-da-o                   (DIVINE): Poseidon
+  LB po-si-da-e-ja                (DIVINE): Posidaeia (fem. of Poseidon)
+  LB pa-ja-wo                     (DIVINE): Paiawon / Paean
+  LB di-ka-ta-jo                  (DIVINE): Diktaios (of Dikta)
+  LB e-re-u-ti-ja                 (DIVINE): Eileithyia
+  LB di-wi-ja                     (DIVINE): Diwia (female Zeus)
+  LB ma-na-sa                     (DIVINE): Manasa
+  LB ma-ri-ne-u                   (DIVINE): Marineus
+  LB do-po-ta                     (DIVINE): Despotas / Master
+  LB pe-re-swa                    (DIVINE): Preswa (Persephone?)
+  LB di-wo-nu-so                  (DIVINE): Dionysus
+  LB qa-qa-ro                     (PERSON): Qa-qa-ro
+  LB di-de-ro                     (PERSON): Di-de-ro
+  LB ku-ru-me-no                  (PERSON): Klymenos
+  LB e-ke-to                      (PERSON): Hector
+  LB te-se-u                      (PERSON): Theseus
+  LB a-da-ma-o                    (PERSON): Adamao
+  LB o-i-ka-ra                    (PERSON): Oihalai
+  LB ka-sa-to                     (PERSON): Xanthos
+  LB ko-ka-ro                     (PERSON): Kokalos
+  LB a-ke-ro                      (PERSON): Angelos/Ageron
+  LB wa-na-ka                     (TITLE ): wanax / king
+  LB wa-na-ka-te                  (TITLE ): wanaktei (dative)
+  LB ra-wa-ke-ta                  (TITLE ): lawagetas (leader of people)
+  LB e-qe-ta                      (TITLE ): heqetas (follower / companion)
+  LB qa-si-re-u                   (TITLE ): gwasileus (basileus / local chief)
+  LB qa-si-re-wi-ja               (TITLE ): gwasileia (basileus' entourage)
+  LB ko-re-te                     (TITLE ): koreter (mayor/governor)
+  LB po-ro-ko-re-te               (TITLE ): pro-koreter (vice-mayor)
+  LB te-re-ta                     (TITLE ): telestas (landholder / official)
+  LB do-e-ro                      (TITLE ): doelos (male slave)
+  LB do-e-ra                      (TITLE ): doela (female slave)
+  LB i-je-re-u                    (TITLE ): hiereus (priest)
+  LB i-je-re-ja                   (TITLE ): hiereia (priestess)
+  LB ka-ke-u                      (TITLE ): khalkeus (copper/bronze worker)
+  LB ke-ra-me-u                   (TITLE ): kerameus (potter)
+  LB te-o-jo-do-e-ro              (TITLE ): slave of the god
+  LB da-mo-ko-ro                  (TITLE ): damokoros (official)
+  LB me-ri-du-ma                  (TITLE ): honey-steward (meli + dumar)
+  LB ra-pi-ti-ra2                 (TITLE ): seamstress
+  LB po-me                        (TITLE ): poimen (shepherd)
+  LB pe-re-ke-u                   (TITLE ): pelekeus (axe-worker)
+  LB e-re-ta                      (TITLE ): eretas (oarsman)
+  LB i-je-ro-wo-ko                (TITLE ): hierurgos (sacrificing priest)
+  LB si-to                        (COMMOD): sitos (wheat/grain)
+  LB sa-sa-ma                     (COMMOD): sasama (sesame)
+  LB ku-ru-so                     (COMMOD): khrysos (gold)
+  LB ka-ko                        (COMMOD): khalkos (copper/bronze)
+  LB ku-pa-ro                     (COMMOD): kyperos (cyperus plant)
+  LB ka-na-ko                     (COMMOD): knakos (safflower)
+  LB wo-no                        (COMMOD): woinos (wine)
+  LB e-ra-wo                      (COMMOD): elaiwon (olive oil)
+  LB e-ra3-wo                     (COMMOD): elaiwon (variant)
+  LB me-ri                        (COMMOD): meli (honey)
+  LB qe-to                        (COMMOD): pithos (large jar)
+  LB ti-ri-po                     (COMMOD): tripos (three-legged cauldron)
+  LB to-pe-za                     (COMMOD): torpeza (table)
+  LB pa-ka-na                     (COMMOD): phasgana (small swords)
+  LB po-ni-ki-jo                  (COMMOD): phoinikios (crimson/Phoenician)
+  LB pa-we-a                      (COMMOD): pharwea (cloth/textiles)
+  LB ko-wa                        (COMMOD): korwa (girl / young female)
+  LB ko-wo                        (COMMOD): korwos (boy / young male)
+  LB i-qo                         (COMMOD): hippos (horse)
+  LB po-ro                        (COMMOD): polos (colt / young horse)
+  LB qo-u-ko-ro                   (TITLE ): boukolos (cattle-herd)
+  LB ai-za                        (COMMOD): aiza (goat)
+  LB o-no                         (COMMOD): onos (ass)
+  LB we-ka-ta                     (COMMOD): wergatas (worker/draught)
+  LB ne-wa                        (DESCR ): newa (new)
+  LB me-zo                        (DESCR ): meizon (greater)
+  LB me-wi-jo                     (DESCR ): meiwion (lesser)
+  LB e-ru-ta-ra                   (DESCR ): erythra (red)
+  LB re-u-ko                      (DESCR ): leukos (white)
+  LB ke-ke-me-na                  (DESCR ): kekeimena (common/shared)
+  LB i-je-ro                      (DESCR ): hieros (sacred)
+  LB do-so-mo                     (ACTION): dosmos (payment / gift)
+  LB o-pe-ro                      (ACTION): ophelos (owed/deficit)
+  LB a-pu-do-si                   (ACTION): apudosis (delivery)
+  LB pe-re                        (ACTION): pherei (brings)
+  LB do-se                        (ACTION): dosei (gives)
+  LB e-ke                         (ACTION): ekhei (has)
+  LB a-ke                         (ACTION): agei (leads/conducts)
+  LB po-ro-te-ke                  (ACTION): proetheke
+  LB ke-re-na-i                   (ACTION): cleaning (?)
+  LB di-pe                        (COMMOD): dipe (cup)
+  LB te-u-ke                      (COMMOD): teuchos (vessel)
+  LB te-me-no                     (MISC  ): temenos (sacred precinct)
+  LB e-re-e                       (MISC  ): place of sanctuary
+  LB te-o                         (DIVINE): theos (god)
+  LB te-o-i                       (DIVINE): theoi (to the gods)
+  LB mi-ru                        (PERSON): Mi-ru
+  LB ti-ri-to                     (PLACE ): Tirito / Tylissos?
+  LB e-ra3-wo                     (COMMOD): elaiwon
+  LB ne-do-wo-te                  (PLACE ): Nedwos
+  LB ra-wi-ja-ja                  (DESCR ): Lawiaia (female captives)
+  LB sa-ma-ri-wa                  (PLACE ): Sa-ma-ri-wa
+  LB pa-si-te-o-i                 (DIVINE): Pansi Theoi (All the Gods)
+  LB di-de-ro                     (COMMOD): didero (barley derivative?)
+  LB a-ta-ro                      (COMMOD): ataro (tender crop?)
+  LB me-zo                        (DESCR ): meizon (bigger/fem.)
+  LB sa-sa-ma                     (COMMOD): sasama (sesame)
+  LB qe-to                        (COMMOD): pithos (large jar)
+  LB i-je-re-ja                   (TITLE ): hiereia (priestess)
+  LB po-ni-ki-ja                  (COMMOD): phoinikia (crimson)
+  LB ki-re-ta-ni-ja               (COMMOD): krithanias (barley-like)
+  LB da-wo                        (PLACE ): Dawo (place)
+  LB si-ta                        (COMMOD): sita (wheat)
+
+==============================================================================
+SECTION 8 -- LINEAR A PLACE-NAME-TAGGED WORDS NOT IN OUR LB SURVEY
+Additional Minoan toponyms that might have (as yet unidentified) LB
+cognates, sorted by attestation frequency.
+==============================================================================
+
+  SA-RA2                  attested in  19 inscriptions: HT100, HT101, HT102, HT105
+  I-DA                    attested in   5 inscriptions: NEZa1, PKZa17, PKZa18, ZA21b
+  NA                      attested in   5 inscriptions: ARKH1b, HT62+73, HT64, KNWc42
+  *306-TU                 attested in   4 inscriptions: HT119, HT122a, HT9a, HT9b
+  DA-ME                   attested in   4 inscriptions: HT120, HT86a, HT95a, HT95b
+  DA-RI-DA                attested in   4 inscriptions: HT10a, HT122a, HT85a, HT93a
+  DA-SI-*118              attested in   4 inscriptions: HT122a, HT13, HT85a, HT99b
+  MI-NU-TE                attested in   4 inscriptions: HT106, HT86a, HT95a, HT95b
+  PA-JA-RE                attested in   4 inscriptions: HT29, HT88, HT8b, ZA10b
+  QA-*310-I               attested in   4 inscriptions: HT122a, HT85b, HT8a, HT8b
+  SA-RO                   attested in   4 inscriptions: HT17, HT19, HT42+59, HT9a
+  *21F-*118               attested in   3 inscriptions: KH88, ZA14, ZA5a
+  *21F-TU-NE              attested in   3 inscriptions: HT117b, HT7b, HT87
+  *28B-NU-MA-RE           attested in   3 inscriptions: ZA15a, ZA4a, ZA5b
+  *304+PA-CYP+D           attested in   3 inscriptions: HTWa1021bis, HTWc3016, HTWeWc3020
+  *324-DI-RA              attested in   3 inscriptions: HT122a, HT9a, HT9b
+  DI-DE-RU                attested in   3 inscriptions: HT86a, HT95a, HT95b
+  KI-RE-TA-NA             attested in   3 inscriptions: HT108, HT120, HT8a
+  NU                      attested in   3 inscriptions: HT62+73, KH3, PKZa8
+  PA-SE-JA                attested in   3 inscriptions: HT93a, HTWc3001, HTWc3002
+  PA-TA-NE                attested in   3 inscriptions: HT122a, HT94b, HTWa1019
+  QA-QA-RU                attested in   3 inscriptions: HT118, HT122b, HT93a
+  RO                      attested in   3 inscriptions: HT110b, KH100, ZA1b
+  SI-PI-KI                attested in   3 inscriptions: ZA15a, ZA4a, ZA5b
+  TA-I-AROM               attested in   3 inscriptions: HT39, HT9a, HT9b
+  TA-NA-TI                attested in   3 inscriptions: HT10b, HT7a, HT98a
+  *659                    attested in   2 inscriptions: MA10a, MA10c
+  A-RU                    attested in   2 inscriptions: HT49a, HT9a
+  AU-SI-RE                attested in   2 inscriptions: PH(?)31a, PH(?)31b
+  DI-KI-SE                attested in   2 inscriptions: HT117b, HT87
+  DI-RI-NA                attested in   2 inscriptions: HT102, HT93a
+  DU-RE-ZA-SE             attested in   2 inscriptions: ZA10a, ZA10b
+  GRA+E                   attested in   2 inscriptions: KYZg1, MAWc<5>
+  I-KA                    attested in   2 inscriptions: HT102, HT91
+  JE                      attested in   2 inscriptions: KH1, KH50
+  KA-DI                   attested in   2 inscriptions: ZA15b, ZA4a
+  KI-RE-TA2               attested in   2 inscriptions: HT129, HT85b
+  KU-RE-JU                attested in   2 inscriptions: HT117b, HT39
+  KU-ZU-NI                attested in   2 inscriptions: HT13, HT85a
+  ME-ZA                   attested in   2 inscriptions: HT10a, HT85b
+  PA3-NI                  attested in   2 inscriptions: HT102, HT85a
+  PA3-NI-NA               attested in   2 inscriptions: HT6b, HT93a
+  QE-KA                   attested in   2 inscriptions: HT111a, HT85b
+  QE-PU                   attested in   2 inscriptions: HT9a, HT9b
+  QE-SI-ZU-E              attested in   2 inscriptions: ZA15a, ZA4a
+  RE-ZA                   attested in   2 inscriptions: HT13, HT88
+  RU-MA-TA                attested in   2 inscriptions: HT29, HT99b
+  SE                      attested in   2 inscriptions: HT51a, KH28
+  SI-DA-RE                attested in   2 inscriptions: HT122a, HT17
+  SI-TU                   attested in   2 inscriptions: HTWa1019, ZA20
