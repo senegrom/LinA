@@ -1,13 +1,13 @@
 # Linear A: Final Report
 
 A comprehensive computational investigation of the Linear A script.
-Project consists of 66 analysis scripts producing 63 result files,
+Project consists of 88 analysis scripts producing 83 result files,
 analysing a corpus of 1721 Linear A inscriptions.
 
 ## Abstract
 
 Linear A, the undeciphered script of Minoan Crete (c. 1800-1450 BCE),
-has been subjected to systematic computational analysis across 66
+has been subjected to systematic computational analysis across 88
 independent studies. The findings consistently support a single
 hypothesis:
 
@@ -215,8 +215,8 @@ lexically still dark.
 
 ## Project Inventory
 
-- **66 analysis scripts** in `analysis/`
-- **63 result files** with detailed findings
+- **88 analysis scripts** in `analysis/`
+- **83 result files** with detailed findings
 - **1721 inscriptions** in the corpus (lineara.xyz + supplement)
 - **Research documents**: README.md, FINDINGS.md, approaches.md,
   linear-a-compendium.md, inscriptions.md, sign-inventory.md,
