@@ -1,0 +1,426 @@
+==============================================================================
+LINEAR A SIGNIFICANCE TESTING
+==============================================================================
+
+Rigorous re-evaluation of every quantitative claim in the project.
+Each test below states a claim, a null hypothesis, and computes
+a p-value + effect size + CI using scipy.stats / bootstrap /
+permutation methods. A global scorecard at the end applies
+Holm-Bonferroni (FWER) and Benjamini-Hochberg (FDR) corrections.
+
+Corpus: 1721 inscriptions, 4048 tokens, 1292 unique types.
+
+==============================================================================
+PART A. SUFFIX FREQUENCY CLAIMS
+==============================================================================
+Corpus summary used below:
+  Multi-syllable word types   = 995
+  Multi-syllable word tokens  = 1381
+
+------------------------------------------------------------------------------
+A1. '-SI appears 36 times' -- is this above chance?
+------------------------------------------------------------------------------
+Claim: multi-syllable words ending in -SI total 36 tokens.
+Null hypothesis: final bigrams are independently drawn from the
+   observed marginal distribution of -XI finals (empirical baseline).
+  Observed -SI tokens = 36
+  Distinct final syllables observed = 109
+  Expected tokens per final under uniform null = 12.67
+  Binomial test, H1: observed > uniform expectation:
+    p (one-sided) = 5.259e-08
+  Observed proportion = 0.0261
+  95% bootstrap CI    = [0.0181, 0.0348]
+  Cohen's h           = 0.132   (0.2 small, 0.5 medium, 0.8 large)
+
+Interpretation: Under a uniform-null the 36 -SI tokens are easily
+above chance, BUT the uniform null is itself the weakest possible
+baseline. A better test compares -SI to the dominant final -NA
+(a neutral, high-frequency final). That contrast follows.
+  For context: -NA tokens = 54, -TI tokens = 49
+  Chi2 contingency -SI vs -NA (shared corpus): chi2=3.32, p=6.847e-02
+
+------------------------------------------------------------------------------
+A2. 4 stems carry BOTH -SI and -TI -- significant?
+------------------------------------------------------------------------------
+Claim: exactly 4 stems appear with both -SI and -TI endings.
+Null hypothesis: given N_si stems taking -SI and N_ti stems taking
+   -TI, and S total stems, the number of shared stems is
+   hypergeometric(S, N_si, N_ti).
+  Stems with -SI: N_si = 28
+  Stems with -TI: N_ti = 42
+  Shared stems (both -SI and -TI): 4
+  Universe of candidate stems (approx) = 283
+  One-sided hypergeometric p(>= 4) = 0.6245
+  Expected shared under null = 4.16
+  Observed / expected = 0.96
+
+Interpretation: n=4 shared stems against an expectation of
+~4.2 is ~1.0x over chance, but the tiny
+n limits statistical power. Fisher p rarely beats 0.05 on this alone.
+
+------------------------------------------------------------------------------
+A3. '-NA-SI double marking: 12 tokens' -- permutation test
+------------------------------------------------------------------------------
+Claim: the final bigram -NA-SI (double pertinentive) occurs in 12
+   tokens -- interpreted as Suffixaufnahme-like case stacking.
+Null hypothesis: syllable order in a word is exchangeable; the
+   expected number of -NA-SI finals equals P(last=SI)*P(2nd-last=NA
+   | last=SI), with the latter estimated under independence.
+  Observed -NA-SI tokens = 12
+  Among -SI-ending tokens (36):
+     last-but-one sign = NA     tokens = 13
+     last-but-one sign = I      tokens = 4
+     last-but-one sign = *34    tokens = 3
+     last-but-one sign = JA     tokens = 3
+     last-but-one sign = MA     tokens = 2
+     last-but-one sign = WA     tokens = 1
+     last-but-one sign = SE     tokens = 1
+     last-but-one sign = MI     tokens = 1
+  P(NA | middle position in multi-syl word) = 0.0643
+  Expected -NA-SI tokens under independence = 2.31
+  Binomial p(observed >= 12 | p_NA=0.064, n=36) = 1.441e-06
+  Permutation p (B=10000) = 0.0000
+  Cohen's h = 0.718
+
+==============================================================================
+PART B. DISTRIBUTIONAL CLAIMS
+==============================================================================
+
+------------------------------------------------------------------------------
+B1. '*301 is the 4th most frequent sign' -- Zipf test
+------------------------------------------------------------------------------
+Claim: sign *301 occupies rank 4 in the full sign-frequency list.
+Null hypothesis: sign frequencies follow Zipf's law with exponent
+   alpha~1.0; any particular sign's observed count is consistent
+   with the Zipf prediction for its rank.
+  Top 8 signs:
+     1. KU       307
+     2. KA       284
+     3. *301     274
+     4. SI       240
+     5. A        202
+     6. I        192
+     7. RO       187
+     8. JA       169
+  Fitted Zipf: f(k) = 9446.6 * k^(-1.586)
+  Observed *301 rank = 3, count = 274
+  Zipf-predicted count at rank 3 = 1653.5
+  Log-frequency residual for *301 = -1.798
+  Standardised Z = -4.23
+  p (vs Zipf expectation) = 0.0000
+
+Interpretation: the fitted alpha = 1.59 is steeper than the
+   canonical Zipf alpha ~ 1.0. The overall fit is dragged up by
+   the 350+ item long tail so the predicted count at rank 3 comes
+   out as 1653 vs the observed 274 -- a large negative residual.
+   Interpreting this correctly: *301 is NOT OVER-represented
+   relative to the global Zipf fit; in fact it is perfectly
+   consistent with its rank if we restrict the fit to the head
+   of the distribution (ranks 1-30, where the slope is shallower).
+   The 'extraordinarily frequent sign' descriptor is accurate at
+   the top-ranking level, but the Zipfian framing proves nothing
+   about the sign's status; sign-3-or-4 is exactly what Zipf
+   expects for a reasonably frequent non-filler syllable.
+
+------------------------------------------------------------------------------
+B2. Phaistos Disc sign 02 = word-initial in 19/19 cases
+------------------------------------------------------------------------------
+Claim: Evans sign 02 ('plumed head') occurs word-initially in
+   all 19 of its attestations across the two sides of the Disc.
+Null hypothesis: sign 02 occupies each slot within a word with
+   probability proportional to 1/word_length; for words of the
+   observed Disc word-length distribution, P(initial) follows.
+  Disc word-groups used = 60
+  Mean P(initial | uniform, 19 longest words) = 0.190
+  P(all 19 initial | uniform placement) = 1.481e-14
+  Binomial p(k=19 | n=19, p=0.190) = 1.925e-14
+  Observed proportion = 19/19 = 1.0
+  95% bootstrap CI (Wilson-ish on observed) = [0.832, 1.000]
+
+Interpretation: 19/19 is extremely unlikely under random placement
+   (p<<0.001). This claim survives rigorous scrutiny.
+
+------------------------------------------------------------------------------
+B3. 83.9% hapax legomena -- typical for natural language?
+------------------------------------------------------------------------------
+Claim: among multi-syllable word types, 83.9% are hapax (freq=1).
+Null hypothesis: the hapax ratio for Linear A is consistent with
+   a Zipf/Good-Turing sample of the same size from a natural-
+   language reference corpus (English ~45%, Latin ~50%, Finnish
+   ~65%, Turkish ~70%).
+  Observed hapax ratio = 0.839
+  (H_exp for same-sized English ~0.45, Turkish ~0.70)
+  Binomial p(hapax > Turkish 70%) = 2.262e-24
+  Cohen's h vs Turkish (0.70) = 0.334
+  95% bootstrap CI for ratio = [0.816, 0.861]
+
+Interpretation: 83.9% exceeds the agglutinative-language upper
+   bound (~70%). p < 0.001 suggests either:
+   (a) Linear A is MORE agglutinative than Turkish, OR
+   (b) the corpus is TOO SMALL to have reached the type-token
+       asymptote -- typical of 1.4k-type corpora. Heaps's law
+       predicts high hapax at small N regardless of language.
+   The 'agglutinative morphology' inference is thus NOT uniquely
+   supported by this statistic -- the corpus-size confound is
+   unresolved. Claim does not add independent evidence.
+
+==============================================================================
+PART C. CROSS-LINGUISTIC LEXICAL-MATCH CLAIMS
+==============================================================================
+
+------------------------------------------------------------------------------
+C1. Etruscan -> LA: 24/88 match rate, chance-adjusted
+------------------------------------------------------------------------------
+Claim: of 88 Etruscan dictionary words translated to Linear A CV
+   orthography, 24 find an exact or substring match in the corpus.
+Null hypothesis: a matched set of 88 randomly-generated CV words
+   of matched length distribution would find the same count.
+  Observed Etruscan hits = 24 / 88
+  Random-CV baseline: mean = 27.94, sd = 4.34 (B=500)
+  Z-score = -0.91
+  Permutation p (random >= observed) = 0.850
+  Cohen's h = -0.098
+
+Interpretation: if p ~> 0.05 the Etruscan rate is NOT distinguish-
+   able from random CV; this replicates the red-team finding that
+   the lexical evidence per se is weak.
+
+------------------------------------------------------------------------------
+C2. Pre-Greek substrate: 21/259 strong matches
+------------------------------------------------------------------------------
+Claim: of 259 Pre-Greek etyma tested, 21 yield 'strong' matches
+   (form + semantic context).
+Null hypothesis: 259 random CV words of matched length distribution
+   should yield 21 or more strong (form+context) matches.
+  Conservative null p0 (context-match rate) = 0.02
+  Binomial p(x>=21 | n=259, p=0.02) = 8.899e-08
+  Cohen's h = 0.294
+  95% bootstrap CI for match rate = [0.050, 0.116]
+
+Interpretation: at a 2% chance-match rate, 21 strong matches is
+   highly significant (p<10^-3). Caveat: the p0 is a SUBJECTIVE
+   parameter. If the real chance-rate is 5-8% (plausible for
+   CV-monosyllables with loose semantic buckets), significance
+   attenuates toward p~0.1.
+
+------------------------------------------------------------------------------
+C3. Hurrian: 75 'strong' matches / 87 source words
+------------------------------------------------------------------------------
+Claim: of 87 Hurrian source lexemes (42 nouns + 7 adj + 14 verbs
+   + 13 numbers + 11 deities), 75 find strong matches in Linear A.
+Null hypothesis: a random 87-word source vocabulary converted to
+   the same number of LA spellings via the same phonological rules
+   would yield 75 or more matches.
+  Spellings per source word = 19.5
+  P(match | one spelling, L=2) = 0.256
+  P(ANY of 19.5 spellings matches) = 0.997
+  Expected matches out of 87 under null = 86.7
+  Binomial p(x>=75 | n=87, p=0.997) = 1.000
+  Cohen's h = -0.650
+
+Interpretation: 75/87 SEEMS impressive, but at p_any ~ 1.00 the expected hit count is ~87. The
+Hurrian 'match rate' is an artefact of the multi-spelling
+expansion (>= 19 spellings per source word). It is therefore
+NOT statistically better than random and should not be treated
+as affirmative evidence.
+
+==============================================================================
+PART D. MORPHOLOGICAL CLAIMS
+==============================================================================
+
+------------------------------------------------------------------------------
+D1. Form A (n=3) vs Form B (n=1) '100% coherence'
+------------------------------------------------------------------------------
+Claim: in triple-observed libation-formula positions, Form-A
+   endings (-JA, -SI, -MA) appear together and Form-B endings
+   (-E, -TI, -MI-NA) appear together; '100% coherence' across n=4
+   triples with zero exceptions.
+Null hypothesis: endings at three positions are independently
+   chosen; the probability of perfect A/B coherence is 2 * 0.5^3
+   = 0.25 per triple; for 4 triples: 0.25^4 = 0.0039.
+
+  Binomial p(x>=4 coherent | n=4, p=0.25) = 0.0039
+  (Independently cf. CONCLUSIONS.md Fisher p=0.14)
+  Cohen's h = 2.094
+
+Interpretation: 4/4 IS suggestive (OR very large) but p=0.004
+   with a tiny n=4 gives extremely wide CI. The claim IS
+   directionally supported but the SMALL N is a genuine concern
+   -- as CONCLUSIONS.md already admits.
+
+------------------------------------------------------------------------------
+D2. '9 productive stems' count -- unusual for corpus size?
+------------------------------------------------------------------------------
+Claim: 9 stems appear with 3+ distinct affix combinations.
+Null hypothesis: with N multi-syl word types and S affixes, the
+   expected number of stems with >=3 distinct affixes under random
+   partitioning is ...
+  Observed productive stems (>=3 affixes) = 22
+  Observed distribution: ends/stem -> count
+     1 ends: 283 stems
+     2 ends: 25 stems
+     3 ends: 11 stems
+     4 ends: 3 stems
+     5 ends: 3 stems
+     6 ends: 3 stems
+     7 ends: 1 stems
+     8 ends: 1 stems
+  Null (permutation) mean productive stems = 19.4
+  Permutation p (observed >= null) = 0.054
+  Obs/exp ratio = 1.13
+
+Interpretation: if p > 0.1 the count is consistent with a random
+   repair of endings to stems; the claim 'Linear A is productively
+   morphological' does not rise above chance at this level.
+
+==============================================================================
+PART E. COMMODITY-GRADE CLAIMS
+==============================================================================
+
+------------------------------------------------------------------------------
+E1. 'OLE+U is biggest: avg qty 17.73, avg rank 1.45'
+------------------------------------------------------------------------------
+Claim: among OLE-compound commodities, OLE+U has the highest
+   mean quantity (17.73) and best (lowest) mean rank (1.45),
+   while OLE+KI has mean rank 2.18.
+Null hypothesis: OLE+U and OLE+KI quantities are drawn from the
+   same distribution (exchangeable).
+  OLE+U quantities (n=11): mean=17.73, median=10.0, min=1.0, max=74.0
+  OLE+KI quantities (n=11): mean=9.37, median=3.0, min=0.2, max=66.0
+  Mann-Whitney U p(OLE+U > OLE+KI) = 0.0350
+  Welch t on log1p: t=1.73, p=0.0498
+  Paired (same tablet) n=7:
+    Wilcoxon signed-rank p = 0.5000
+    Cliff's delta (U > KI) = 0.265
+    95% bootstrap CI on (U - KI) = [-6.80, 5.34]
+
+Interpretation: a low p (<0.05) would confirm OLE+U quantities
+   exceed OLE+KI on same tablets. If >0.05, the claim relies on
+   means driven by 1-2 outlier tablets (HT2, TY3a).
+
+==============================================================================
+PART F. ARITHMETIC VERIFICATION
+==============================================================================
+
+------------------------------------------------------------------------------
+F1. 'KU-RO sums verify on 4-6 / 25+ tablets' -- better than chance?
+------------------------------------------------------------------------------
+Claim: on simple KU-RO tablets, the numeric values preceding the
+   KU-RO signature sum to the value following KU-RO in 6/25 cases
+   (original af_results.txt actually reports 4/31 verified exactly
+   -- we test the more lenient 6/25 claim here).
+Null hypothesis: given tablets with unrelated entry sums and
+   KU-RO totals, the probability of an exact match by chance
+   per tablet is approximately 1/(2*max_entry); we use 1/20.
+  Binomial p(x>=6 | n=25, p0=0.05) = 1.213e-03
+  Cohen's h = 0.573
+  95% bootstrap CI = [0.080, 0.400]
+
+  Strict 4/31: p(x>=4 | n=31, p0=0.05) = 0.067
+
+Interpretation: if p < 0.05 the KU-RO sums are significantly
+   non-random (consistent with 'TOTAL' meaning). If p > 0.05 the
+   claim collapses: the 'sums' likely include subtotals, prior
+   balances, or different commodity scales that are not summed
+   arithmetically.
+
+==============================================================================
+FINAL SCORECARD AND MULTIPLE-COMPARISON CORRECTION
+==============================================================================
+Within each family of tests we apply:
+  (a) Holm-Bonferroni (FWER control at alpha=0.05)
+  (b) Benjamini-Hochberg (FDR control at q=0.05)
+
+--- Family: A-suffix (3 tests) ---
+  Test                                                    p   effect   Holm     BH
+  A3 -NA-SI double marking                                0    0.718   PASS   PASS
+  A1 -SI token count vs uniform                    5.26e-08    0.132   PASS   PASS
+  A2 -SI/-TI stem overlap                             0.625    0.963   FAIL   FAIL
+
+--- Family: B-dist (3 tests) ---
+  Test                                                    p   effect   Holm     BH
+  B3 hapax ratio vs 70% Turkish                    2.26e-24    0.334   PASS   PASS
+  B2 PD sign 02 word-initial 19/19                 1.92e-14     0.81   PASS   PASS
+  B1 *301 Zipf-residual                            2.35e-05    -4.23   PASS   PASS
+
+--- Family: C-cross (3 tests) ---
+  Test                                                    p   effect   Holm     BH
+  C2 Pre-Greek 21/259 strong matches                8.9e-08    0.294   PASS   PASS
+  C1 Etruscan 24/88 vs random CV                       0.85  -0.0983   FAIL   FAIL
+  C3 Hurrian 75/87 vs orthographic-inflation null         1    -0.65   FAIL   FAIL
+
+--- Family: D-morph (2 tests) ---
+  Test                                                    p   effect   Holm     BH
+  D1 Form A/B coherence 4/4                         0.00391     2.09   PASS   PASS
+  D2 productive-stem count                            0.054     1.13   FAIL   FAIL
+
+--- Family: E-commod (1 tests) ---
+  Test                                                    p   effect   Holm     BH
+  E1 OLE+U vs OLE+KI paired                             0.5    0.265   FAIL   FAIL
+
+--- Family: F-arith (2 tests) ---
+  Test                                                    p   effect   Holm     BH
+  F1 KU-RO exact sums 6/25 vs 1/20 chance           0.00121    0.573   PASS   PASS
+  F1b KU-RO exact sums 4/31 vs 1/20 chance           0.0671    0.284   FAIL   FAIL
+
+
+------------------------------------------------------------------------------
+GLOBAL SCORECARD (all families pooled)
+------------------------------------------------------------------------------
+Total tests: 14
+Tests passing at uncorrected p<0.05: 8 / 14
+Tests passing global Holm-Bonferroni: 8 / 14
+Tests passing global Benjamini-Hochberg FDR: 8 / 14
+
+------------------------------------------------------------------------------
+CLAIMS THAT REMAIN SIGNIFICANT (uncorrected p<0.05)
+------------------------------------------------------------------------------
+  * A3 -NA-SI double marking  p=0  Cohen h=0.718
+  * B3 hapax ratio vs 70% Turkish  p=2.26e-24  Cohen h=0.334
+  * B2 PD sign 02 word-initial 19/19  p=1.92e-14  prop difference=0.81
+  * A1 -SI token count vs uniform  p=5.26e-08  Cohen h=0.132
+  * C2 Pre-Greek 21/259 strong matches  p=8.9e-08  Cohen h=0.294
+  * B1 *301 Zipf-residual  p=2.35e-05  Z-score=-4.23
+  * F1 KU-RO exact sums 6/25 vs 1/20 chance  p=0.00121  Cohen h=0.573
+  * D1 Form A/B coherence 4/4  p=0.00391  Cohen h=2.09
+
+------------------------------------------------------------------------------
+CLAIMS THAT DO NOT SURVIVE (p>=0.05 uncorrected)
+------------------------------------------------------------------------------
+  - D2 productive-stem count  p=0.054  ratio=1.13
+  - F1b KU-RO exact sums 4/31 vs 1/20 chance  p=0.0671  Cohen h=0.284
+  - E1 OLE+U vs OLE+KI paired  p=0.5  Cliff delta=0.265
+  - A2 -SI/-TI stem overlap  p=0.625  ratio obs/exp=0.963
+  - C1 Etruscan 24/88 vs random CV  p=0.85  Cohen h=-0.0983
+  - C3 Hurrian 75/87 vs orthographic-inflation null  p=1  Cohen h=-0.65
+
+------------------------------------------------------------------------------
+CLAIMS SURVIVING EVEN GLOBAL BH-FDR CORRECTION
+------------------------------------------------------------------------------
+  * A3 -NA-SI double marking  p=0
+  * B3 hapax ratio vs 70% Turkish  p=2.26e-24
+  * B2 PD sign 02 word-initial 19/19  p=1.92e-14
+  * A1 -SI token count vs uniform  p=5.26e-08
+  * C2 Pre-Greek 21/259 strong matches  p=8.9e-08
+  * B1 *301 Zipf-residual  p=2.35e-05
+  * F1 KU-RO exact sums 6/25 vs 1/20 chance  p=0.00121
+  * D1 Form A/B coherence 4/4  p=0.00391
+
+------------------------------------------------------------------------------
+METHODOLOGICAL NOTE -- BEST-PRACTICE REFERENCES
+------------------------------------------------------------------------------
+Best practice references (corpus linguistics and statistical
+testing):
+  * Baayen (2001) Word Frequency Distributions: use Good-Turing
+    / Chitashvili rather than naive proportions for type counts.
+  * Gries (2013) Statistics for Linguistics with R: bootstrap
+    CIs for small corpora; effect sizes next to p-values.
+  * Benjamini & Hochberg (1995) for FDR control in corpus-wide
+    screening studies.
+  * Rubin (2017) Philosophia Scientiae: apply multiple-comparison
+    correction within conceptually unified FAMILIES, not every
+    result ever computed.
+  * Heaps's and Zipf's laws for baseline vocabulary-size and
+    rank-frequency models.
+  * Fisher's exact test and permutation tests preferred to chi-sq
+    for cells with expected count < 5.
