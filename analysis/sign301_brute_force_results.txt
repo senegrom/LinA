@@ -1,0 +1,1013 @@
+==============================================================================
+LINEAR A *301 BRUTE-FORCE PHONETIC-VALUE TEST
+Corpus: E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json
+==============================================================================
+
+Loaded 1721 inscriptions.
+Distinct word-forms in corpus: 1306
+Total non-numeric word tokens: 4750
+
+Word records containing *301: 288
+  standalone *301:       238
+  in libation formula:   17
+  in other multi-sign:   33
+
+--- DISTINCT WORD-FORMS CONTAINING *301 (sorted) ---
+  *301                                                238
+  A-TA-I-*301-WA-JA                                   11
+  *301+*311                                           10
+  TE-*301                                             2
+  I+*301                                              2
+  *301-*301                                           2
+  MI+*301                                             2
+  *301-U-RA                                           1
+  *905-*301                                           1
+  E-*301                                              1
+  *301-WA                                             1
+  TA-NA-I-*301-U-TI-NU                                1
+  A-NA-TI-*301-WA-JA                                  1
+  *301-NA                                             1
+  DA+*301                                             1
+  *307+*301[                                          1
+  A-*301                                              1
+  A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU  1
+  A-TA-I-*301-WA-E                                    1
+  TA-NA-I-*301-TI                                     1
+  NA-TU-*301-NE                                       1
+  *301-SI                                             1
+  A-*301-KI-TA-A                                      1
+  SA-*301-RI                                          1
+  A-TA-I-*301-DE-KA                                   1
+  JA-TA-I-*301-U-JA                                   1
+  ZU-*301-SE-DE-*21F-*118                             1
+  DA-DU-*301                                          1
+
+==============================================================================
+SECTION A. SYLLABARY GAPS IN LINEAR A (Olivier-Godart approach)
+==============================================================================
+
+CV grid filled cells (X) vs gaps:
+
+      A     E     I     O     U   
+  V    X    X    X    X    X   
+  D    X    X    X    X    X   
+  J    X    X    JI   JO   X   
+  K    X    X    X    X    X   
+  M    X    X    X    X    X   
+  N    X    X    X    X    X   
+  P    X    X    X    X    X   
+  Q    X    X    X    X    QU  
+  R    X    X    X    X    X   
+  S    X    X    X    X    X   
+  T    X    X    X    X    X   
+  W    X    X    X    X    WU  
+  Z    X    X    ZI   X    X   
+
+Empty cells (potential *301 syllabic values): JI, JO, QU, WU, ZI
+
+==============================================================================
+SECTION B. CANDIDATE PHONETIC-VALUE EVALUATION
+==============================================================================
+
+------------------------------------------------------------------------------
+Candidate: *301 = JO
+Rationale: Olivier-Godart syllabary-gap: J-series has JA JE JU but no JO. Most parsimonious.
+------------------------------------------------------------------------------
+  Distinct *301-bearing word-forms: 28
+  Total *301-bearing attestations:  288
+  Avg phonotactic validity:         0.933
+  Etruscan substring hits:          5
+  Lemnian substring hits:           0
+  Pre-Greek substrate hits:         4 (weighted)
+  Linear B substring hits:          18
+  Hurrian substring hits:           17
+  Divine-name substring hits:       13
+  Hapax-reductions (merges into existing forms): 0
+  COMPOSITE SCORE:                  163.80
+  Sample interesting forms (up to 5):
+    A-TA-I-*301-WA-JA              -> A-TA-I-JO-WA-JA                (x11) phon=0.60
+       LB:  [('i-jo', "'his', possessive (Greek hios)", 'substring')]
+       HUR: [('attai', 'father', 'substring', 'atai')]
+       DIV: [('jowaja', 'Jowaja, possible Asianic theonym')]
+    MI+*301                        -> MI+JO                          (x2) phon=1.00
+       ETR: [('mi', 'I', 'boundary')]
+    TA-NA-I-*301-U-TI-NU           -> TA-NA-I-JO-U-TI-NU             (x1) phon=0.36
+       ETR: [('tin', 'Tinia / sky-god', 'substring')]
+       LB:  [('i-jo', "'his', possessive (Greek hios)", 'substring')]
+    A-NA-TI-*301-WA-JA             -> A-NA-TI-JO-WA-JA               (x1) phon=1.00
+       ETR: [('ati', 'mother', 'substring')]
+       LB:  [('i-jo', "'his', possessive (Greek hios)", 'substring')]
+       DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)'), ('jowaja', 'Jowaja, possible Asianic theonym')]
+    A-*301                         -> A-JO                           (x1) phon=1.00
+       PGR: [('elaion', 'olive oil', 'is-part-of', 'E-RA-JO')]
+
+------------------------------------------------------------------------------
+Candidate: *301 = JI
+Rationale: J-series: also missing JI. Less natural after preceding I (i-ji hiatus).
+------------------------------------------------------------------------------
+  Distinct *301-bearing word-forms: 28
+  Total *301-bearing attestations:  288
+  Avg phonotactic validity:         0.923
+  Etruscan substring hits:          5
+  Lemnian substring hits:           0
+  Pre-Greek substrate hits:         3 (weighted)
+  Linear B substring hits:          0
+  Hurrian substring hits:           17
+  Divine-name substring hits:       13
+  Hapax-reductions (merges into existing forms): 0
+  COMPOSITE SCORE:                  133.42
+  Sample interesting forms (up to 5):
+    A-TA-I-*301-WA-JA              -> A-TA-I-JI-WA-JA                (x11) phon=0.42
+       HUR: [('attai', 'father', 'substring', 'atai')]
+       DIV: [('iwaja', 'Iwaja, possible Asianic theonym')]
+    MI+*301                        -> MI+JI                          (x2) phon=1.00
+       ETR: [('mi', 'I', 'boundary')]
+    TA-NA-I-*301-U-TI-NU           -> TA-NA-I-JI-U-TI-NU             (x1) phon=0.36
+       ETR: [('tin', 'Tinia / sky-god', 'substring')]
+    A-NA-TI-*301-WA-JA             -> A-NA-TI-JI-WA-JA               (x1) phon=0.70
+       ETR: [('ati', 'mother', 'substring')]
+       DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)'), ('iwaja', 'Iwaja, possible Asianic theonym')]
+    A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU -> A-RE-NE-SI-DI-JI-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU (x1) phon=0.60
+       PGR: [('paian', 'paean / hymn', 'substring', 'PA-JA')]
+       HUR: [('tari', 'fire', 'substring', 'tari'), ('hari', 'road', 'substring', 'ari'), ('tali', 'tree', 'substring', 'tari')]
+
+------------------------------------------------------------------------------
+Candidate: *301 = ZI
+Rationale: Z-series: ZA ZE ZO ZU attested, ZI gap.
+------------------------------------------------------------------------------
+  Distinct *301-bearing word-forms: 28
+  Total *301-bearing attestations:  288
+  Avg phonotactic validity:         0.918
+  Etruscan substring hits:          5
+  Lemnian substring hits:           0
+  Pre-Greek substrate hits:         3 (weighted)
+  Linear B substring hits:          0
+  Hurrian substring hits:           17
+  Divine-name substring hits:       13
+  Hapax-reductions (merges into existing forms): 0
+  COMPOSITE SCORE:                  133.21
+  Sample interesting forms (up to 5):
+    A-TA-I-*301-WA-JA              -> A-TA-I-ZI-WA-JA                (x11) phon=0.36
+       HUR: [('attai', 'father', 'substring', 'atai')]
+       DIV: [('iwaja', 'Iwaja, possible Asianic theonym')]
+    MI+*301                        -> MI+ZI                          (x2) phon=1.00
+       ETR: [('mi', 'I', 'boundary')]
+    TA-NA-I-*301-U-TI-NU           -> TA-NA-I-ZI-U-TI-NU             (x1) phon=0.31
+       ETR: [('tin', 'Tinia / sky-god', 'substring')]
+    A-NA-TI-*301-WA-JA             -> A-NA-TI-ZI-WA-JA               (x1) phon=0.59
+       ETR: [('ati', 'mother', 'substring')]
+       DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)'), ('iwaja', 'Iwaja, possible Asianic theonym')]
+    A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU -> A-RE-NE-SI-DI-ZI-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU (x1) phon=0.51
+       PGR: [('paian', 'paean / hymn', 'substring', 'PA-JA')]
+       HUR: [('tari', 'fire', 'substring', 'tari'), ('hari', 'road', 'substring', 'ari'), ('tali', 'tree', 'substring', 'tari')]
+
+------------------------------------------------------------------------------
+Candidate: *301 = ZU
+Rationale: ZU is actually filled in known Linear A (used as control).
+------------------------------------------------------------------------------
+  Distinct *301-bearing word-forms: 28
+  Total *301-bearing attestations:  288
+  Avg phonotactic validity:         0.926
+  Etruscan substring hits:          5
+  Lemnian substring hits:           0
+  Pre-Greek substrate hits:         3 (weighted)
+  Linear B substring hits:          0
+  Hurrian substring hits:           18
+  Divine-name substring hits:       1
+  Hapax-reductions (merges into existing forms): 2
+    TE-*301                                  -> TE-ZU                                    (orig x2)
+    *301                                     -> ZU                                       (orig x238)
+  COMPOSITE SCORE:                  97.06
+  Sample interesting forms (up to 5):
+    A-TA-I-*301-WA-JA              -> A-TA-I-ZU-WA-JA                (x11) phon=0.51
+       HUR: [('attai', 'father', 'substring', 'atai')]
+    MI+*301                        -> MI+ZU                          (x2) phon=1.00
+       ETR: [('mi', 'I', 'boundary')]
+    TA-NA-I-*301-U-TI-NU           -> TA-NA-I-ZU-U-TI-NU             (x1) phon=0.26
+       ETR: [('tin', 'Tinia / sky-god', 'substring')]
+    A-NA-TI-*301-WA-JA             -> A-NA-TI-ZU-WA-JA               (x1) phon=0.85
+       ETR: [('ati', 'mother', 'substring')]
+       DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)')]
+    A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU -> A-RE-NE-SI-DI-ZU-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU (x1) phon=0.51
+       PGR: [('paian', 'paean / hymn', 'substring', 'PA-JA')]
+       HUR: [('tari', 'fire', 'substring', 'tari'), ('hari', 'road', 'substring', 'ari'), ('tali', 'tree', 'substring', 'tari')]
+
+------------------------------------------------------------------------------
+Candidate: *301 = WU
+Rationale: W-series gap: WA WE WI WO attested, no WU.
+------------------------------------------------------------------------------
+  Distinct *301-bearing word-forms: 28
+  Total *301-bearing attestations:  288
+  Avg phonotactic validity:         0.921
+  Etruscan substring hits:          5
+  Lemnian substring hits:           0
+  Pre-Greek substrate hits:         3 (weighted)
+  Linear B substring hits:          0
+  Hurrian substring hits:           19
+  Divine-name substring hits:       1
+  Hapax-reductions (merges into existing forms): 0
+  COMPOSITE SCORE:                  88.34
+  Sample interesting forms (up to 5):
+    A-TA-I-*301-WA-JA              -> A-TA-I-WU-WA-JA                (x11) phon=0.42
+       HUR: [('attai', 'father', 'substring', 'atai')]
+    MI+*301                        -> MI+WU                          (x2) phon=1.00
+       ETR: [('mi', 'I', 'boundary')]
+    TA-NA-I-*301-U-TI-NU           -> TA-NA-I-WU-U-TI-NU             (x1) phon=0.21
+       ETR: [('tin', 'Tinia / sky-god', 'substring')]
+    A-NA-TI-*301-WA-JA             -> A-NA-TI-WU-WA-JA               (x1) phon=0.70
+       ETR: [('ati', 'mother', 'substring')]
+       HUR: [('tiw', 'speak', 'substring', 'tiw')]
+       DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)')]
+    A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU -> A-RE-NE-SI-DI-WU-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU (x1) phon=0.42
+       PGR: [('paian', 'paean / hymn', 'substring', 'PA-JA')]
+       HUR: [('tari', 'fire', 'substring', 'tari'), ('hari', 'road', 'substring', 'ari'), ('tali', 'tree', 'substring', 'tari')]
+
+------------------------------------------------------------------------------
+Candidate: *301 = QO
+Rationale: Q-series gap: QA QE QI attested, QO/QU gaps.
+------------------------------------------------------------------------------
+  Distinct *301-bearing word-forms: 28
+  Total *301-bearing attestations:  288
+  Avg phonotactic validity:         0.916
+  Etruscan substring hits:          5
+  Lemnian substring hits:           0
+  Pre-Greek substrate hits:         3 (weighted)
+  Linear B substring hits:          0
+  Hurrian substring hits:           17
+  Divine-name substring hits:       1
+  Hapax-reductions (merges into existing forms): 0
+  COMPOSITE SCORE:                  85.15
+  Sample interesting forms (up to 5):
+    A-TA-I-*301-WA-JA              -> A-TA-I-QO-WA-JA                (x11) phon=0.33
+       HUR: [('attai', 'father', 'substring', 'atai')]
+    MI+*301                        -> MI+QO                          (x2) phon=1.00
+       ETR: [('mi', 'I', 'boundary')]
+    TA-NA-I-*301-U-TI-NU           -> TA-NA-I-QO-U-TI-NU             (x1) phon=0.20
+       ETR: [('tin', 'Tinia / sky-god', 'substring')]
+    A-NA-TI-*301-WA-JA             -> A-NA-TI-QO-WA-JA               (x1) phon=0.55
+       ETR: [('ati', 'mother', 'substring')]
+       DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)')]
+    A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU -> A-RE-NE-SI-DI-QO-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU (x1) phon=0.33
+       PGR: [('paian', 'paean / hymn', 'substring', 'PA-JA')]
+       HUR: [('tari', 'fire', 'substring', 'tari'), ('hari', 'road', 'substring', 'ari'), ('tali', 'tree', 'substring', 'tari')]
+
+------------------------------------------------------------------------------
+Candidate: *301 = QU
+Rationale: Q-series gap (labiovelar).
+------------------------------------------------------------------------------
+  Distinct *301-bearing word-forms: 28
+  Total *301-bearing attestations:  288
+  Avg phonotactic validity:         0.916
+  Etruscan substring hits:          5
+  Lemnian substring hits:           0
+  Pre-Greek substrate hits:         3 (weighted)
+  Linear B substring hits:          0
+  Hurrian substring hits:           18
+  Divine-name substring hits:       1
+  Hapax-reductions (merges into existing forms): 0
+  COMPOSITE SCORE:                  86.62
+  Sample interesting forms (up to 5):
+    A-TA-I-*301-WA-JA              -> A-TA-I-QU-WA-JA                (x11) phon=0.33
+       HUR: [('attai', 'father', 'substring', 'atai')]
+    MI+*301                        -> MI+QU                          (x2) phon=1.00
+       ETR: [('mi', 'I', 'boundary')]
+    TA-NA-I-*301-U-TI-NU           -> TA-NA-I-QU-U-TI-NU             (x1) phon=0.17
+       ETR: [('tin', 'Tinia / sky-god', 'substring')]
+    A-NA-TI-*301-WA-JA             -> A-NA-TI-QU-WA-JA               (x1) phon=0.55
+       ETR: [('ati', 'mother', 'substring')]
+       DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)')]
+    A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU -> A-RE-NE-SI-DI-QU-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU (x1) phon=0.33
+       PGR: [('paian', 'paean / hymn', 'substring', 'PA-JA')]
+       HUR: [('tari', 'fire', 'substring', 'tari'), ('hari', 'road', 'substring', 'ari'), ('tali', 'tree', 'substring', 'tari')]
+
+------------------------------------------------------------------------------
+Candidate: *301 = HA
+Rationale: Non-Greek phoneme hypothesis: Minoan /h/ absent from Linear B.
+------------------------------------------------------------------------------
+  Distinct *301-bearing word-forms: 28
+  Total *301-bearing attestations:  288
+  Avg phonotactic validity:         0.931
+  Etruscan substring hits:          6
+  Lemnian substring hits:           0
+  Pre-Greek substrate hits:         3 (weighted)
+  Linear B substring hits:          0
+  Hurrian substring hits:           18
+  Divine-name substring hits:       1
+  Hapax-reductions (merges into existing forms): 0
+  COMPOSITE SCORE:                  89.23
+  Sample interesting forms (up to 5):
+    A-TA-I-*301-WA-JA              -> A-TA-I-HA-WA-JA                (x11) phon=0.57
+       HUR: [('attai', 'father', 'substring', 'atai')]
+    MI+*301                        -> MI+HA                          (x2) phon=1.00
+       ETR: [('mi', 'I', 'boundary')]
+    TA-NA-I-*301-U-TI-NU           -> TA-NA-I-HA-U-TI-NU             (x1) phon=0.34
+       ETR: [('tin', 'Tinia / sky-god', 'substring')]
+    A-NA-TI-*301-WA-JA             -> A-NA-TI-HA-WA-JA               (x1) phon=0.95
+       ETR: [('ati', 'mother', 'substring')]
+       DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)')]
+    A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU -> A-RE-NE-SI-DI-HA-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU (x1) phon=0.57
+       PGR: [('paian', 'paean / hymn', 'substring', 'PA-JA')]
+       HUR: [('tari', 'fire', 'substring', 'tari'), ('hari', 'road', 'substring', 'ari'), ('tali', 'tree', 'substring', 'tari')]
+
+------------------------------------------------------------------------------
+Candidate: *301 = HE
+Rationale: H-series hypothesis.
+------------------------------------------------------------------------------
+  Distinct *301-bearing word-forms: 28
+  Total *301-bearing attestations:  288
+  Avg phonotactic validity:         0.931
+  Etruscan substring hits:          5
+  Lemnian substring hits:           0
+  Pre-Greek substrate hits:         3 (weighted)
+  Linear B substring hits:          0
+  Hurrian substring hits:           18
+  Divine-name substring hits:       1
+  Hapax-reductions (merges into existing forms): 0
+  COMPOSITE SCORE:                  87.23
+  Sample interesting forms (up to 5):
+    A-TA-I-*301-WA-JA              -> A-TA-I-HE-WA-JA                (x11) phon=0.57
+       HUR: [('attai', 'father', 'substring', 'atai')]
+    MI+*301                        -> MI+HE                          (x2) phon=1.00
+       ETR: [('mi', 'I', 'boundary')]
+    TA-NA-I-*301-U-TI-NU           -> TA-NA-I-HE-U-TI-NU             (x1) phon=0.34
+       ETR: [('tin', 'Tinia / sky-god', 'substring')]
+    A-NA-TI-*301-WA-JA             -> A-NA-TI-HE-WA-JA               (x1) phon=0.95
+       ETR: [('ati', 'mother', 'substring')]
+       DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)')]
+    A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU -> A-RE-NE-SI-DI-HE-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU (x1) phon=0.57
+       PGR: [('paian', 'paean / hymn', 'substring', 'PA-JA')]
+       HUR: [('tari', 'fire', 'substring', 'tari'), ('hari', 'road', 'substring', 'ari'), ('tali', 'tree', 'substring', 'tari')]
+
+------------------------------------------------------------------------------
+Candidate: *301 = HI
+Rationale: H-series hypothesis.
+------------------------------------------------------------------------------
+  Distinct *301-bearing word-forms: 28
+  Total *301-bearing attestations:  288
+  Avg phonotactic validity:         0.921
+  Etruscan substring hits:          5
+  Lemnian substring hits:           0
+  Pre-Greek substrate hits:         3 (weighted)
+  Linear B substring hits:          0
+  Hurrian substring hits:           17
+  Divine-name substring hits:       13
+  Hapax-reductions (merges into existing forms): 0
+  COMPOSITE SCORE:                  133.35
+  Sample interesting forms (up to 5):
+    A-TA-I-*301-WA-JA              -> A-TA-I-HI-WA-JA                (x11) phon=0.40
+       HUR: [('attai', 'father', 'substring', 'atai')]
+       DIV: [('iwaja', 'Iwaja, possible Asianic theonym')]
+    MI+*301                        -> MI+HI                          (x2) phon=1.00
+       ETR: [('mi', 'I', 'boundary')]
+    TA-NA-I-*301-U-TI-NU           -> TA-NA-I-HI-U-TI-NU             (x1) phon=0.34
+       ETR: [('tin', 'Tinia / sky-god', 'substring')]
+    A-NA-TI-*301-WA-JA             -> A-NA-TI-HI-WA-JA               (x1) phon=0.66
+       ETR: [('ati', 'mother', 'substring')]
+       DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)'), ('iwaja', 'Iwaja, possible Asianic theonym')]
+    A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU -> A-RE-NE-SI-DI-HI-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU (x1) phon=0.57
+       PGR: [('paian', 'paean / hymn', 'substring', 'PA-JA')]
+       HUR: [('tari', 'fire', 'substring', 'tari'), ('hari', 'road', 'substring', 'ari'), ('tali', 'tree', 'substring', 'tari')]
+
+------------------------------------------------------------------------------
+Candidate: *301 = HO
+Rationale: H-series hypothesis.
+------------------------------------------------------------------------------
+  Distinct *301-bearing word-forms: 28
+  Total *301-bearing attestations:  288
+  Avg phonotactic validity:         0.931
+  Etruscan substring hits:          5
+  Lemnian substring hits:           0
+  Pre-Greek substrate hits:         3 (weighted)
+  Linear B substring hits:          0
+  Hurrian substring hits:           17
+  Divine-name substring hits:       1
+  Hapax-reductions (merges into existing forms): 0
+  COMPOSITE SCORE:                  85.73
+  Sample interesting forms (up to 5):
+    A-TA-I-*301-WA-JA              -> A-TA-I-HO-WA-JA                (x11) phon=0.57
+       HUR: [('attai', 'father', 'substring', 'atai')]
+    MI+*301                        -> MI+HO                          (x2) phon=1.00
+       ETR: [('mi', 'I', 'boundary')]
+    TA-NA-I-*301-U-TI-NU           -> TA-NA-I-HO-U-TI-NU             (x1) phon=0.34
+       ETR: [('tin', 'Tinia / sky-god', 'substring')]
+    A-NA-TI-*301-WA-JA             -> A-NA-TI-HO-WA-JA               (x1) phon=0.95
+       ETR: [('ati', 'mother', 'substring')]
+       DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)')]
+    A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU -> A-RE-NE-SI-DI-HO-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU (x1) phon=0.57
+       PGR: [('paian', 'paean / hymn', 'substring', 'PA-JA')]
+       HUR: [('tari', 'fire', 'substring', 'tari'), ('hari', 'road', 'substring', 'ari'), ('tali', 'tree', 'substring', 'tari')]
+
+------------------------------------------------------------------------------
+Candidate: *301 = HU
+Rationale: H-series hypothesis.
+------------------------------------------------------------------------------
+  Distinct *301-bearing word-forms: 28
+  Total *301-bearing attestations:  288
+  Avg phonotactic validity:         0.930
+  Etruscan substring hits:          5
+  Lemnian substring hits:           0
+  Pre-Greek substrate hits:         3 (weighted)
+  Linear B substring hits:          0
+  Hurrian substring hits:           18
+  Divine-name substring hits:       1
+  Hapax-reductions (merges into existing forms): 0
+  COMPOSITE SCORE:                  87.20
+  Sample interesting forms (up to 5):
+    A-TA-I-*301-WA-JA              -> A-TA-I-HU-WA-JA                (x11) phon=0.57
+       HUR: [('attai', 'father', 'substring', 'atai')]
+    MI+*301                        -> MI+HU                          (x2) phon=1.00
+       ETR: [('mi', 'I', 'boundary')]
+    TA-NA-I-*301-U-TI-NU           -> TA-NA-I-HU-U-TI-NU             (x1) phon=0.28
+       ETR: [('tin', 'Tinia / sky-god', 'substring')]
+    A-NA-TI-*301-WA-JA             -> A-NA-TI-HU-WA-JA               (x1) phon=0.95
+       ETR: [('ati', 'mother', 'substring')]
+       DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)')]
+    A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU -> A-RE-NE-SI-DI-HU-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU (x1) phon=0.57
+       PGR: [('paian', 'paean / hymn', 'substring', 'PA-JA')]
+       HUR: [('tari', 'fire', 'substring', 'tari'), ('hari', 'road', 'substring', 'ari'), ('tali', 'tree', 'substring', 'tari')]
+
+------------------------------------------------------------------------------
+Candidate: *301 = WE
+Rationale: Petrakis 2011: wavy variant of *301 resembles WE; WE is filled (control).
+------------------------------------------------------------------------------
+  Distinct *301-bearing word-forms: 28
+  Total *301-bearing attestations:  288
+  Avg phonotactic validity:         0.922
+  Etruscan substring hits:          5
+  Lemnian substring hits:           0
+  Pre-Greek substrate hits:         3 (weighted)
+  Linear B substring hits:          1
+  Hurrian substring hits:           20
+  Divine-name substring hits:       1
+  Hapax-reductions (merges into existing forms): 0
+  COMPOSITE SCORE:                  91.37
+  Sample interesting forms (up to 5):
+    A-TA-I-*301-WA-JA              -> A-TA-I-WE-WA-JA                (x11) phon=0.42
+       HUR: [('attai', 'father', 'substring', 'atai')]
+    MI+*301                        -> MI+WE                          (x2) phon=1.00
+       ETR: [('mi', 'I', 'boundary')]
+    TA-NA-I-*301-U-TI-NU           -> TA-NA-I-WE-U-TI-NU             (x1) phon=0.25
+       ETR: [('tin', 'Tinia / sky-god', 'substring')]
+    A-NA-TI-*301-WA-JA             -> A-NA-TI-WE-WA-JA               (x1) phon=0.70
+       ETR: [('ati', 'mother', 'substring')]
+       HUR: [('tiwe', 'word', 'substring', 'tiwe'), ('tiw', 'speak', 'substring', 'tiw')]
+       DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)')]
+    A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU -> A-RE-NE-SI-DI-WE-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU (x1) phon=0.42
+       PGR: [('paian', 'paean / hymn', 'substring', 'PA-JA')]
+       LB:  [('di-we', 'dative of Zeus = Diwei', 'substring')]
+       HUR: [('tari', 'fire', 'substring', 'tari'), ('hari', 'road', 'substring', 'ari'), ('tali', 'tree', 'substring', 'tari')]
+
+------------------------------------------------------------------------------
+Candidate: *301 = RO
+Rationale: Papakitsos 2017 (Cretan Protolinear): *301 = throne = RO; RO is filled (control).
+------------------------------------------------------------------------------
+  Distinct *301-bearing word-forms: 28
+  Total *301-bearing attestations:  288
+  Avg phonotactic validity:         0.931
+  Etruscan substring hits:          7
+  Lemnian substring hits:           0
+  Pre-Greek substrate hits:         11 (weighted)
+  Linear B substring hits:          0
+  Hurrian substring hits:           17
+  Divine-name substring hits:       1
+  Hapax-reductions (merges into existing forms): 2
+    *301                                     -> RO                                       (orig x238)
+    DA+*301                                  -> DA+RO                                    (orig x1)
+  COMPOSITE SCORE:                  123.73
+  Sample interesting forms (up to 5):
+    A-TA-I-*301-WA-JA              -> A-TA-I-RO-WA-JA                (x11) phon=0.57
+       HUR: [('attai', 'father', 'substring', 'atai')]
+    TE-*301                        -> TE-RO                          (x2) phon=1.00
+       PGR: [('kassiteros', 'tin', 'is-part-of', 'KA-SI-TE-RO')]
+    MI+*301                        -> MI+RO                          (x2) phon=1.00
+       ETR: [('mi', 'I', 'boundary')]
+    E-*301                         -> E-RO                           (x1) phon=1.00
+       PGR: [('kypellon', 'goblet', 'is-part-of', 'KU-PE-RO'), ('kassiteros', 'tin', 'is-part-of', 'KA-SI-TE-RO'), ('eroidios', 'heron', 'is-part-of', 'E-RO-DI-JO')]
+    TA-NA-I-*301-U-TI-NU           -> TA-NA-I-RO-U-TI-NU             (x1) phon=0.34
+       ETR: [('tin', 'Tinia / sky-god', 'substring')]
+
+------------------------------------------------------------------------------
+Candidate: *301 = DA
+Rationale: NEGATIVE CONTROL: DA is filled, should not win.
+------------------------------------------------------------------------------
+  Distinct *301-bearing word-forms: 28
+  Total *301-bearing attestations:  288
+  Avg phonotactic validity:         0.933
+  Etruscan substring hits:          6
+  Lemnian substring hits:           0
+  Pre-Greek substrate hits:         3 (weighted)
+  Linear B substring hits:          0
+  Hurrian substring hits:           18
+  Divine-name substring hits:       1
+  Hapax-reductions (merges into existing forms): 4
+    *301                                     -> DA                                       (orig x238)
+    *301-*301                                -> DA-DA                                    (orig x2)
+    *301-WA                                  -> DA-WA                                    (orig x1)
+    A-*301                                   -> A-DA                                     (orig x1)
+  COMPOSITE SCORE:                  109.30
+  Sample interesting forms (up to 5):
+    A-TA-I-*301-WA-JA              -> A-TA-I-DA-WA-JA                (x11) phon=0.60
+       HUR: [('attai', 'father', 'substring', 'atai')]
+    MI+*301                        -> MI+DA                          (x2) phon=1.00
+       ETR: [('mi', 'I', 'boundary')]
+    TA-NA-I-*301-U-TI-NU           -> TA-NA-I-DA-U-TI-NU             (x1) phon=0.36
+       ETR: [('tin', 'Tinia / sky-god', 'substring')]
+    A-NA-TI-*301-WA-JA             -> A-NA-TI-DA-WA-JA               (x1) phon=1.00
+       ETR: [('ati', 'mother', 'substring')]
+       DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)')]
+    A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU -> A-RE-NE-SI-DI-DA-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU (x1) phon=0.60
+       PGR: [('paian', 'paean / hymn', 'substring', 'PA-JA')]
+       HUR: [('tari', 'fire', 'substring', 'tari'), ('hari', 'road', 'substring', 'ari'), ('tali', 'tree', 'substring', 'tari')]
+
+------------------------------------------------------------------------------
+Candidate: *301 = TI
+Rationale: NEGATIVE CONTROL: TI is filled.
+------------------------------------------------------------------------------
+  Distinct *301-bearing word-forms: 28
+  Total *301-bearing attestations:  288
+  Avg phonotactic validity:         0.923
+  Etruscan substring hits:          13
+  Lemnian substring hits:           2
+  Pre-Greek substrate hits:         3 (weighted)
+  Linear B substring hits:          0
+  Hurrian substring hits:           31
+  Divine-name substring hits:       13
+  Hapax-reductions (merges into existing forms): 2
+    *301                                     -> TI                                       (orig x238)
+    *301-NA                                  -> TI-NA                                    (orig x1)
+  COMPOSITE SCORE:                  185.42
+  Sample interesting forms (up to 5):
+    A-TA-I-*301-WA-JA              -> A-TA-I-TI-WA-JA                (x11) phon=0.42
+       HUR: [('attai', 'father', 'substring', 'atai'), ('tiw', 'speak', 'substring', 'tiw')]
+       DIV: [('iwaja', 'Iwaja, possible Asianic theonym')]
+    MI+*301                        -> MI+TI                          (x2) phon=1.00
+       ETR: [('mi', 'I', 'boundary')]
+    *301-U-RA                      -> TI-U-RA                        (x1) phon=0.60
+       ETR: [('tiu', 'month', 'substring')]
+    *301-WA                        -> TI-WA                          (x1) phon=0.70
+       HUR: [('tiw', 'speak', 'substring', 'tiw')]
+    TA-NA-I-*301-U-TI-NU           -> TA-NA-I-TI-U-TI-NU             (x1) phon=0.36
+       ETR: [('tin', 'Tinia / sky-god', 'substring'), ('tiu', 'month', 'substring')]
+
+==============================================================================
+SECTION C. NULL TEST (random fake CV values)
+==============================================================================
+
+Running 200 random substitutions to estimate chance scores...
+  composite     mean=114.97 sd=31.76 max=261.80
+  phon_avg      mean=0.927 sd=0.008 max=0.933
+  pre-greek hits mean=3.85 sd=4.20 max=60
+  etruscan hits mean=7.10 sd=6.08 max=41
+  hurrian hits  mean=18.04 sd=2.21 max=31
+  hapax merges  mean=0.91 sd=1.34 max=6
+
+Null distribution percentiles for COMPOSITE score:
+  50%: 101.27
+  75%: 133.42
+  90%: 152.25
+  95%: 185.42
+  99%: 209.42
+
+Z-score of each candidate against the NULL distribution
+(z > 2.0 = significant at ~p<0.05):
+
+  Cand      Composite        Z
+  TI           185.42     2.22
+  JO           163.80     1.54
+  JI           133.42     0.58
+  HI           133.35     0.58
+  ZI           133.21     0.57
+  RO           123.73     0.28
+  DA           109.30    -0.18
+  ZU            97.06    -0.56
+  WE            91.37    -0.74
+  HA            89.23    -0.81
+  WU            88.34    -0.84
+  HE            87.23    -0.87
+  HU            87.20    -0.87
+  QU            86.62    -0.89
+  HO            85.73    -0.92
+  QO            85.15    -0.94
+
+==============================================================================
+SECTION D. LIBATION FORMULA OPENER (A-TA-I-*301-WA-JA)
+==============================================================================
+
+Distinct formula word-forms containing *301:
+  A-NA-TI-*301-WA-JA                        x1
+  A-TA-I-*301-DE-KA                         x1
+  A-TA-I-*301-WA-E                          x1
+  A-TA-I-*301-WA-JA                         x11
+  JA-TA-I-*301-U-JA                         x1
+  TA-NA-I-*301-TI                           x1
+  TA-NA-I-*301-U-TI-NU                      x1
+
+Per-candidate substitution and divine-name search:
+
+--- *301 = JO ---
+  A-NA-TI-*301-WA-JA             -> A-NA-TI-JO-WA-JA                phon=1.00
+        DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)'), ('jowaja', 'Jowaja, possible Asianic theonym')]
+        ETR: [('ati', 'mother', 'substring')]
+  A-TA-I-*301-DE-KA              -> A-TA-I-JO-DE-KA                 phon=0.60
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-E               -> A-TA-I-JO-WA-E                  phon=0.36
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-JA              -> A-TA-I-JO-WA-JA                 phon=0.60
+        DIV: [('jowaja', 'Jowaja, possible Asianic theonym')]
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  JA-TA-I-*301-U-JA              -> JA-TA-I-JO-U-JA                 phon=0.36
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  TA-NA-I-*301-TI                -> TA-NA-I-JO-TI                   phon=0.60
+  TA-NA-I-*301-U-TI-NU           -> TA-NA-I-JO-U-TI-NU              phon=0.36
+        ETR: [('tin', 'Tinia / sky-god', 'substring')]
+
+--- *301 = JI ---
+  A-NA-TI-*301-WA-JA             -> A-NA-TI-JI-WA-JA                phon=0.70
+        DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)'), ('iwaja', 'Iwaja, possible Asianic theonym')]
+        ETR: [('ati', 'mother', 'substring')]
+  A-TA-I-*301-DE-KA              -> A-TA-I-JI-DE-KA                 phon=0.60
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-E               -> A-TA-I-JI-WA-E                  phon=0.25
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-JA              -> A-TA-I-JI-WA-JA                 phon=0.42
+        DIV: [('iwaja', 'Iwaja, possible Asianic theonym')]
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  JA-TA-I-*301-U-JA              -> JA-TA-I-JI-U-JA                 phon=0.36
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  TA-NA-I-*301-TI                -> TA-NA-I-JI-TI                   phon=0.60
+  TA-NA-I-*301-U-TI-NU           -> TA-NA-I-JI-U-TI-NU              phon=0.36
+        ETR: [('tin', 'Tinia / sky-god', 'substring')]
+
+--- *301 = ZI ---
+  A-NA-TI-*301-WA-JA             -> A-NA-TI-ZI-WA-JA                phon=0.59
+        DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)'), ('iwaja', 'Iwaja, possible Asianic theonym')]
+        ETR: [('ati', 'mother', 'substring')]
+  A-TA-I-*301-DE-KA              -> A-TA-I-ZI-DE-KA                 phon=0.51
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-E               -> A-TA-I-ZI-WA-E                  phon=0.21
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-JA              -> A-TA-I-ZI-WA-JA                 phon=0.36
+        DIV: [('iwaja', 'Iwaja, possible Asianic theonym')]
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  JA-TA-I-*301-U-JA              -> JA-TA-I-ZI-U-JA                 phon=0.31
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  TA-NA-I-*301-TI                -> TA-NA-I-ZI-TI                   phon=0.51
+  TA-NA-I-*301-U-TI-NU           -> TA-NA-I-ZI-U-TI-NU              phon=0.31
+        ETR: [('tin', 'Tinia / sky-god', 'substring')]
+
+--- *301 = ZU ---
+  A-NA-TI-*301-WA-JA             -> A-NA-TI-ZU-WA-JA                phon=0.85
+        DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)')]
+        ETR: [('ati', 'mother', 'substring')]
+  A-TA-I-*301-DE-KA              -> A-TA-I-ZU-DE-KA                 phon=0.51
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-E               -> A-TA-I-ZU-WA-E                  phon=0.31
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-JA              -> A-TA-I-ZU-WA-JA                 phon=0.51
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  JA-TA-I-*301-U-JA              -> JA-TA-I-ZU-U-JA                 phon=0.26
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  TA-NA-I-*301-TI                -> TA-NA-I-ZU-TI                   phon=0.51
+  TA-NA-I-*301-U-TI-NU           -> TA-NA-I-ZU-U-TI-NU              phon=0.26
+        ETR: [('tin', 'Tinia / sky-god', 'substring')]
+
+--- *301 = WU ---
+  A-NA-TI-*301-WA-JA             -> A-NA-TI-WU-WA-JA                phon=0.70
+        DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)')]
+        ETR: [('ati', 'mother', 'substring')]
+        HUR: [('tiw', 'speak', 'substring', 'tiw')]
+  A-TA-I-*301-DE-KA              -> A-TA-I-WU-DE-KA                 phon=0.42
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-E               -> A-TA-I-WU-WA-E                  phon=0.25
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-JA              -> A-TA-I-WU-WA-JA                 phon=0.42
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  JA-TA-I-*301-U-JA              -> JA-TA-I-WU-U-JA                 phon=0.21
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  TA-NA-I-*301-TI                -> TA-NA-I-WU-TI                   phon=0.42
+  TA-NA-I-*301-U-TI-NU           -> TA-NA-I-WU-U-TI-NU              phon=0.21
+        ETR: [('tin', 'Tinia / sky-god', 'substring')]
+
+--- *301 = QO ---
+  A-NA-TI-*301-WA-JA             -> A-NA-TI-QO-WA-JA                phon=0.55
+        DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)')]
+        ETR: [('ati', 'mother', 'substring')]
+  A-TA-I-*301-DE-KA              -> A-TA-I-QO-DE-KA                 phon=0.33
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-E               -> A-TA-I-QO-WA-E                  phon=0.20
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-JA              -> A-TA-I-QO-WA-JA                 phon=0.33
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  JA-TA-I-*301-U-JA              -> JA-TA-I-QO-U-JA                 phon=0.20
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  TA-NA-I-*301-TI                -> TA-NA-I-QO-TI                   phon=0.33
+  TA-NA-I-*301-U-TI-NU           -> TA-NA-I-QO-U-TI-NU              phon=0.20
+        ETR: [('tin', 'Tinia / sky-god', 'substring')]
+
+--- *301 = QU ---
+  A-NA-TI-*301-WA-JA             -> A-NA-TI-QU-WA-JA                phon=0.55
+        DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)')]
+        ETR: [('ati', 'mother', 'substring')]
+  A-TA-I-*301-DE-KA              -> A-TA-I-QU-DE-KA                 phon=0.33
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-E               -> A-TA-I-QU-WA-E                  phon=0.20
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-JA              -> A-TA-I-QU-WA-JA                 phon=0.33
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  JA-TA-I-*301-U-JA              -> JA-TA-I-QU-U-JA                 phon=0.17
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  TA-NA-I-*301-TI                -> TA-NA-I-QU-TI                   phon=0.33
+  TA-NA-I-*301-U-TI-NU           -> TA-NA-I-QU-U-TI-NU              phon=0.17
+        ETR: [('tin', 'Tinia / sky-god', 'substring')]
+
+--- *301 = HA ---
+  A-NA-TI-*301-WA-JA             -> A-NA-TI-HA-WA-JA                phon=0.95
+        DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)')]
+        ETR: [('ati', 'mother', 'substring')]
+  A-TA-I-*301-DE-KA              -> A-TA-I-HA-DE-KA                 phon=0.57
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-E               -> A-TA-I-HA-WA-E                  phon=0.34
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-JA              -> A-TA-I-HA-WA-JA                 phon=0.57
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  JA-TA-I-*301-U-JA              -> JA-TA-I-HA-U-JA                 phon=0.34
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  TA-NA-I-*301-TI                -> TA-NA-I-HA-TI                   phon=0.57
+        ETR: [('ati', 'mother', 'substring')]
+  TA-NA-I-*301-U-TI-NU           -> TA-NA-I-HA-U-TI-NU              phon=0.34
+        ETR: [('tin', 'Tinia / sky-god', 'substring')]
+
+--- *301 = HE ---
+  A-NA-TI-*301-WA-JA             -> A-NA-TI-HE-WA-JA                phon=0.95
+        DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)')]
+        ETR: [('ati', 'mother', 'substring')]
+  A-TA-I-*301-DE-KA              -> A-TA-I-HE-DE-KA                 phon=0.57
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-E               -> A-TA-I-HE-WA-E                  phon=0.34
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-JA              -> A-TA-I-HE-WA-JA                 phon=0.57
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  JA-TA-I-*301-U-JA              -> JA-TA-I-HE-U-JA                 phon=0.34
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  TA-NA-I-*301-TI                -> TA-NA-I-HE-TI                   phon=0.57
+  TA-NA-I-*301-U-TI-NU           -> TA-NA-I-HE-U-TI-NU              phon=0.34
+        ETR: [('tin', 'Tinia / sky-god', 'substring')]
+
+--- *301 = HI ---
+  A-NA-TI-*301-WA-JA             -> A-NA-TI-HI-WA-JA                phon=0.66
+        DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)'), ('iwaja', 'Iwaja, possible Asianic theonym')]
+        ETR: [('ati', 'mother', 'substring')]
+  A-TA-I-*301-DE-KA              -> A-TA-I-HI-DE-KA                 phon=0.57
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-E               -> A-TA-I-HI-WA-E                  phon=0.24
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-JA              -> A-TA-I-HI-WA-JA                 phon=0.40
+        DIV: [('iwaja', 'Iwaja, possible Asianic theonym')]
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  JA-TA-I-*301-U-JA              -> JA-TA-I-HI-U-JA                 phon=0.34
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  TA-NA-I-*301-TI                -> TA-NA-I-HI-TI                   phon=0.57
+  TA-NA-I-*301-U-TI-NU           -> TA-NA-I-HI-U-TI-NU              phon=0.34
+        ETR: [('tin', 'Tinia / sky-god', 'substring')]
+
+--- *301 = HO ---
+  A-NA-TI-*301-WA-JA             -> A-NA-TI-HO-WA-JA                phon=0.95
+        DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)')]
+        ETR: [('ati', 'mother', 'substring')]
+  A-TA-I-*301-DE-KA              -> A-TA-I-HO-DE-KA                 phon=0.57
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-E               -> A-TA-I-HO-WA-E                  phon=0.34
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-JA              -> A-TA-I-HO-WA-JA                 phon=0.57
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  JA-TA-I-*301-U-JA              -> JA-TA-I-HO-U-JA                 phon=0.34
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  TA-NA-I-*301-TI                -> TA-NA-I-HO-TI                   phon=0.57
+  TA-NA-I-*301-U-TI-NU           -> TA-NA-I-HO-U-TI-NU              phon=0.34
+        ETR: [('tin', 'Tinia / sky-god', 'substring')]
+
+--- *301 = HU ---
+  A-NA-TI-*301-WA-JA             -> A-NA-TI-HU-WA-JA                phon=0.95
+        DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)')]
+        ETR: [('ati', 'mother', 'substring')]
+  A-TA-I-*301-DE-KA              -> A-TA-I-HU-DE-KA                 phon=0.57
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-E               -> A-TA-I-HU-WA-E                  phon=0.34
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-JA              -> A-TA-I-HU-WA-JA                 phon=0.57
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  JA-TA-I-*301-U-JA              -> JA-TA-I-HU-U-JA                 phon=0.28
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  TA-NA-I-*301-TI                -> TA-NA-I-HU-TI                   phon=0.57
+  TA-NA-I-*301-U-TI-NU           -> TA-NA-I-HU-U-TI-NU              phon=0.28
+        ETR: [('tin', 'Tinia / sky-god', 'substring')]
+
+--- *301 = WE ---
+  A-NA-TI-*301-WA-JA             -> A-NA-TI-WE-WA-JA                phon=0.70
+        DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)')]
+        ETR: [('ati', 'mother', 'substring')]
+        HUR: [('tiwe', 'word', 'substring', 'tiwe'), ('tiw', 'speak', 'substring', 'tiw')]
+  A-TA-I-*301-DE-KA              -> A-TA-I-WE-DE-KA                 phon=0.42
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-E               -> A-TA-I-WE-WA-E                  phon=0.25
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-JA              -> A-TA-I-WE-WA-JA                 phon=0.42
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  JA-TA-I-*301-U-JA              -> JA-TA-I-WE-U-JA                 phon=0.25
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  TA-NA-I-*301-TI                -> TA-NA-I-WE-TI                   phon=0.42
+  TA-NA-I-*301-U-TI-NU           -> TA-NA-I-WE-U-TI-NU              phon=0.25
+        ETR: [('tin', 'Tinia / sky-god', 'substring')]
+
+--- *301 = RO ---
+  A-NA-TI-*301-WA-JA             -> A-NA-TI-RO-WA-JA                phon=0.95
+        DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)')]
+        ETR: [('ati', 'mother', 'substring')]
+  A-TA-I-*301-DE-KA              -> A-TA-I-RO-DE-KA                 phon=0.57
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-E               -> A-TA-I-RO-WA-E                  phon=0.34
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-JA              -> A-TA-I-RO-WA-JA                 phon=0.57
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  JA-TA-I-*301-U-JA              -> JA-TA-I-RO-U-JA                 phon=0.34
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  TA-NA-I-*301-TI                -> TA-NA-I-RO-TI                   phon=0.57
+  TA-NA-I-*301-U-TI-NU           -> TA-NA-I-RO-U-TI-NU              phon=0.34
+        ETR: [('tin', 'Tinia / sky-god', 'substring')]
+
+--- *301 = DA ---
+  A-NA-TI-*301-WA-JA             -> A-NA-TI-DA-WA-JA                phon=1.00
+        DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)')]
+        ETR: [('ati', 'mother', 'substring')]
+  A-TA-I-*301-DE-KA              -> A-TA-I-DA-DE-KA                 phon=0.60
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-E               -> A-TA-I-DA-WA-E                  phon=0.36
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-JA              -> A-TA-I-DA-WA-JA                 phon=0.60
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  JA-TA-I-*301-U-JA              -> JA-TA-I-DA-U-JA                 phon=0.36
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  TA-NA-I-*301-TI                -> TA-NA-I-DA-TI                   phon=0.60
+        ETR: [('ati', 'mother', 'substring')]
+  TA-NA-I-*301-U-TI-NU           -> TA-NA-I-DA-U-TI-NU              phon=0.36
+        ETR: [('tin', 'Tinia / sky-god', 'substring')]
+
+--- *301 = TI ---
+  A-NA-TI-*301-WA-JA             -> A-NA-TI-TI-WA-JA                phon=0.70
+        DIV: [('anat', 'Levantine goddess Anat (proposed by Davis)'), ('iwaja', 'Iwaja, possible Asianic theonym')]
+        ETR: [('ati', 'mother', 'substring')]
+        HUR: [('tiw', 'speak', 'substring', 'tiw')]
+  A-TA-I-*301-DE-KA              -> A-TA-I-TI-DE-KA                 phon=0.60
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  A-TA-I-*301-WA-E               -> A-TA-I-TI-WA-E                  phon=0.25
+        HUR: [('attai', 'father', 'substring', 'atai'), ('tiw', 'speak', 'substring', 'tiw')]
+  A-TA-I-*301-WA-JA              -> A-TA-I-TI-WA-JA                 phon=0.42
+        DIV: [('iwaja', 'Iwaja, possible Asianic theonym')]
+        HUR: [('attai', 'father', 'substring', 'atai'), ('tiw', 'speak', 'substring', 'tiw')]
+  JA-TA-I-*301-U-JA              -> JA-TA-I-TI-U-JA                 phon=0.36
+        ETR: [('tiu', 'month', 'substring')]
+        HUR: [('attai', 'father', 'substring', 'atai')]
+  TA-NA-I-*301-TI                -> TA-NA-I-TI-TI                   phon=0.60
+  TA-NA-I-*301-U-TI-NU           -> TA-NA-I-TI-U-TI-NU              phon=0.36
+        ETR: [('tin', 'Tinia / sky-god', 'substring'), ('tiu', 'month', 'substring')]
+
+Specific reading of the canonical opener A-TA-I-*301-WA-JA:
+
+  *301 = JO  -> A-TA-I-JO-WA-JA   phonemic: 'ataijowaja'   phon_score=0.60
+       'attaiowaja' or 'a-tai + io-wa-ja' parses cleanly.
+       Hurrian 'attai' = father (Wegner 2007 §2.4).
+       Compare Linear B 'i-jo' = 'his' (Greek hios).
+       'ja-sa-sa-ra-me' is the established theonym in
+       the same formula -> *301-WA-JA element is a
+       parallel divine epithet.
+  *301 = JI  -> A-TA-I-JI-WA-JA   phonemic: 'ataijiwaja'   phon_score=0.42
+  *301 = ZI  -> A-TA-I-ZI-WA-JA   phonemic: 'ataiziwaja'   phon_score=0.36
+       'attaiziwaja': i-zi acceptable but no
+       morphological parallel found.
+  *301 = ZU  -> A-TA-I-ZU-WA-JA   phonemic: 'ataizuwaja'   phon_score=0.51
+  *301 = WU  -> A-TA-I-WU-WA-JA   phonemic: 'ataiwuwaja'   phon_score=0.42
+  *301 = QO  -> A-TA-I-QO-WA-JA   phonemic: 'ataikwowaja'   phon_score=0.33
+  *301 = QU  -> A-TA-I-QU-WA-JA   phonemic: 'ataikwuwaja'   phon_score=0.33
+       'attaikwawaja': labiovelar+wa redundant. The
+       variant TANAI-*301-U-TINU would become
+       'tanaikwutinu' — labiovelar+u very awkward.
+  *301 = HA  -> A-TA-I-HA-WA-JA   phonemic: 'ataihawaja'   phon_score=0.57
+
+==============================================================================
+SECTION E. STANDALONE *301 (238 of 290 attestations)
+==============================================================================
+
+If *301 is a syllabogram with value V, the standalone use
+on Haghia Triada nodules is most naturally explained as an
+abbreviation for a longer word starting with V-.
+
+For each candidate, what corpus words START with that value?
+
+  *301 = JO : 0 corpus words starting JO-...
+
+  *301 = JI : 0 corpus words starting JI-...
+
+  *301 = ZI : 0 corpus words starting ZI-...
+
+  *301 = ZU : 6 corpus words starting ZU-...
+        ZU-DU                           x2
+        ZU-DI-RA                        x2
+        ZU-SU                           x1
+        ZU-JU-PU₂                       x1
+        ZU-*22F-DI                      x1
+        ZU-RI-NI-MA                     x1
+
+  *301 = WU : 0 corpus words starting WU-...
+
+  *301 = QO : 0 corpus words starting QO-...
+
+  *301 = QU : 0 corpus words starting QU-...
+
+  *301 = HA : 0 corpus words starting HA-...
+
+  *301 = HE : 0 corpus words starting HE-...
+
+  *301 = HI : 0 corpus words starting HI-...
+
+  *301 = HO : 0 corpus words starting HO-...
+
+  *301 = HU : 0 corpus words starting HU-...
+
+  *301 = WE : 0 corpus words starting WE-...
+
+  *301 = RO : 6 corpus words starting RO-...
+        RO-NI                           x1
+        RO-KE                           x1
+        RO-VIR+KA                       x1
+        RO-E                            x1
+        RO-QA                           x1
+        RO-SI-RA                        x1
+
+  *301 = DA : 35 corpus words starting DA-...
+        DA-RE                           x7
+        DA-KA                           x5
+        DA-RI-DA                        x4
+        DA-SI-*118                      x4
+        DA-ME                           x4
+        DA-QE-RA                        x3
+        DA-I                            x2
+        DA-KU-SE-NE                     x2
+
+  *301 = TI : 12 corpus words starting TI-...
+        TI-TI-KU                        x2
+        TI-NI-TA                        x1
+        TI-SA                           x1
+        TI-DU-NI                        x1
+        TI-NI                           x1
+        TI-NU-JA                        x1
+        TI-DA-TA                        x1
+        TI-DI-TE-QA-TI                  x1
+
+==============================================================================
+SECTION F. FINAL CANDIDATE RANKING
+==============================================================================
+
+Rank   Notes                                               Composite        Z   Phon    Etr    PGr    Hur  Hapax
+1      *301=TI — NEGATIVE CONTROL: TI is filled.              185.42     2.22   0.92     13      3     31      2
+2      *301=JO — Olivier-Godart syllabary-gap: J-series has JA JE     163.80     1.54   0.93      5      4     17      0
+3      *301=JI — J-series: also missing JI. Less natural after pr     133.42     0.58   0.92      5      3     17      0
+4      *301=HI — H-series hypothesis.                         133.35     0.58   0.92      5      3     17      0
+5      *301=ZI — Z-series: ZA ZE ZO ZU attested, ZI gap.      133.21     0.57   0.92      5      3     17      0
+6      *301=RO — Papakitsos 2017 (Cretan Protolinear): *301 = thr     123.73     0.28   0.93      7     11     17      2
+7      *301=DA — NEGATIVE CONTROL: DA is filled, should not win.     109.30    -0.18   0.93      6      3     18      4
+8      *301=ZU — ZU is actually filled in known Linear A (used as      97.06    -0.56   0.93      5      3     18      2
+9      *301=WE — Petrakis 2011: wavy variant of *301 resembles WE      91.37    -0.74   0.92      5      3     20      0
+10     *301=HA — Non-Greek phoneme hypothesis: Minoan /h/ absent       89.23    -0.81   0.93      6      3     18      0
+11     *301=WU — W-series gap: WA WE WI WO attested, no WU.      88.34    -0.84   0.92      5      3     19      0
+12     *301=HE — H-series hypothesis.                          87.23    -0.87   0.93      5      3     18      0
+13     *301=HU — H-series hypothesis.                          87.20    -0.87   0.93      5      3     18      0
+14     *301=QU — Q-series gap (labiovelar).                    86.62    -0.89   0.92      5      3     18      0
+15     *301=HO — H-series hypothesis.                          85.73    -0.92   0.93      5      3     17      0
+16     *301=QO — Q-series gap: QA QE QI attested, QO/QU gaps.      85.15    -0.94   0.92      5      3     17      0
+
+==============================================================================
+SECTION G. KEY CONCLUSIONS
+==============================================================================
+
+  TOP CANDIDATE: *301 = TI (composite 185.42)
+  Runner-up:     *301 = JO (composite 163.80)
+  Null mean:     114.97 (sd 31.76, 95th 185.42)
+
+  *301 = TI outperforms JO under this scoring; review the
+  reasons above.
+
+  HOWEVER: even the top candidate's composite score is only
+  modestly above the null mean. This is because:
+    1. The Linear A corpus is too small to yield statistical
+       certainty for any single sign value.
+    2. Substring matches against multiple lexicons inevitably
+       produce false positives, especially for short *301 words.
+    3. The standalone *301 (238/290 attestations) is most
+       likely a LOGOGRAM whose phonetic value is not directly
+       constrained by syllabography.
+
+  RECOMMENDATION: treat *301 = JO as the working hypothesis
+  (best of the syllabary-gap candidates), but do not promote
+  any reading to 'decipherment' until external confirmation
+  (e.g. a bilingual or a confirmed cognate set) appears.
+
