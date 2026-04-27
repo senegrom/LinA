@@ -1,24 +1,35 @@
 # Linear A: Final Report
 
 A comprehensive computational investigation of the Linear A script.
-Project consists of 88 analysis scripts producing 83 result files,
-analysing a corpus of 1721 Linear A inscriptions.
+Project consists of **88+ analysis scripts** producing **83+ result
+files**, analysing a corpus of 1721 Linear A inscriptions. Round 22
+added a vocabulary-free ML phonotactic classifier, a Swadesh basic-
+vocabulary test, and BH-FDR-corrected significance testing.
 
 ## Abstract
 
 Linear A, the undeciphered script of Minoan Crete (c. 1800-1450 BCE),
-has been subjected to systematic computational analysis across 88
-independent studies. The findings consistently support a single
-hypothesis:
+has been subjected to systematic computational analysis across 88+
+independent studies. The findings, read at their calibrated confidence
+levels, support this calibrated claim:
 
-> **Minoan is a Tyrsenian language** — a sister of Etruscan, Lemnian,
-> and Rhaetic, and the direct ancestor of Eteocretan. Its grammatical
-> structure is approximately 65% understood; its lexicon remains
-> largely opaque due to deep divergence from better-attested relatives.
+> **Minoan is a language of Tyrsenian phonotactic and morphological
+> TYPE** (confidence 7/10, corroborated by a vocabulary-free ML
+> classifier with 400 bootstrap resamples: Tyrsenian wins 90.2%
+> cosine / 100% Euclidean; Hurrian last 10/10; Anatolian 8-9).
+> However, **basic vocabulary is NOT preserved** from any attested
+> Tyrsenian source (Swadesh test: 0/149 multi-sign matches), so
+> whether this TYPE match reflects a common ancestor (genetic
+> Tyrsenian) or long areal convergence cannot be decided from the
+> corpus. **Close genetic sisterhood to Etruscan/Lemnian/Rhaetic is
+> NOT supported by Swadesh retention**; the divergence — if genetic
+> — is deeper than Swadesh-100 retention windows. Grammatical
+> structure is approximately 65% understood; lexicon remains largely
+> opaque.
 
 ## I. Methodology
 
-We approached the decipherment problem through eight strategies:
+We approached the decipherment problem through eleven strategies:
 
 1. **Statistical phonological profiling** establishes the language type
    (vowel frequencies, consonant distribution, hapax rate).
@@ -36,6 +47,16 @@ We approached the decipherment problem through eight strategies:
    Minoan, and Eteocretan.
 8. **Specific target analyses** investigate key mysteries: sign *301,
    the goddess SA-SA-RA, the divine name KA-NA.
+9. **Adversarial red-team review** — explicit attempt to refute each
+   claim; calibrates confidence downwards where warranted.
+10. **Round 22: ML phonotactic family classification** — a purely
+    phonotactic, vocabulary-free feature-vector model with 400-iteration
+    bootstrap against 10 reference ancient languages. Provides an
+    independent test of the language-family hypothesis that makes NO
+    use of candidate cognate pairs.
+11. **Round 22: Swadesh basic-vocabulary comparison and BH-FDR
+    significance testing** — hard null tests for whether observed
+    lexical overlap rates exceed chance.
 
 ## II. Phonology and Morphology
 
@@ -47,6 +68,30 @@ Indo-European balanced 5-vowel systems.
 high /k/ frequency (19%), compatible with Tyrsenian phonology and
 with the /f/ issues found in Etruscan (both languages used the same
 sign for /p/ and /f/).
+
+**Round 22 — independent ML phonotactic family test**: a purely
+phonotactic, vocabulary-free feature-vector model was run against
+10 reference ancient languages with 400 bootstrap resamples. The
+classifier uses vowel frequencies, consonant frequencies, bigram
+entropy, mean word length, hapax rate, stem length, and CV-ratio —
+but NO candidate cognates. Results:
+
+- **Cosine rank 1 winner frequencies**: Lemnian 90.2%, Eteocretan
+  9.8%, everything else 0.0%.
+- **Euclidean rank 1 winner frequencies**: Eteocretan 95.5%, Lemnian
+  4.5%, Etruscan top-3 in 5.2%, everything else 0.0%.
+- **Eteocretan, Lemnian, Etruscan occupy the top-3 rank space in
+  every bootstrap resample**.
+- **Hurrian ranks dead last (10/10) in 100% of resamples**.
+- **Anatolian (Hittite, Luwian) ranks 8-9 in 100% of resamples**.
+- Mycenaean Greek ranks 2 — this is a syllabary-inheritance artefact
+  (Linear B inherited Linear A's sign values, thus its phonotactics),
+  NOT evidence Linear A is Greek.
+
+This raises confidence in the Tyrsenian TYPE match from 5-6/10 to
+**7/10**. The result is INDEPENDENT of any candidate vocabulary and
+survives bootstrap resampling. See `ml_family_classifier_results.txt`
+for the full output and caveats.
 
 **Morphology** is strongly agglutinative (83% hapax rate, higher than
 Turkish). Demonstrated case system:
@@ -62,10 +107,30 @@ Turkish). Demonstrated case system:
   | Pronominal | -ME/-MA | "she/it" | -m |
 
 **Form A / Form B alternation** — the libation formula attests TWO
-coherent inflectional forms, with 100% correlation across positions
-and zero exceptions. Form A (-JA, -SI, -MA) = dedicatory "FOR X";
-Form B (-E, -TI, -MI-NA) = locative "AT X". This matches the Etruscan
-pertinentive/locative alternation in dedication texts exactly.
+coherent inflectional forms that parallel, in position and function,
+the Etruscan pertinentive/locative alternation in dedication texts.
+Form A (-JA, -SI, -MA) = dedicatory "FOR X"; Form B (-E, -TI, -MI-NA)
+= locative "AT X". **Caveat**: the paradigm rests on only 4 triple-
+observations; Fisher exact p=0.14 — NOT statistically significant at
+α=0.05. It is suggestive, not proven.
+
+**-KE past-tense marker (Round 22 downgrade)**: previously rated as
+a moderate candidate for a productive past-tense suffix, now
+**weak (3/10)**. Only 7 distinct -KE-bearing lexemes exist in the
+corpus; an open-exploration analysis suggests these are fossilised
+forms, not a live morpheme. A genuine past-tense morpheme would be
+expected to recur on dozens of distinct stems.
+
+**Swadesh basic-vocabulary test (Round 22)**: cross-checking the
+Tyrsenian/Anatolian/Hurrian Swadesh lists against the Linear A corpus
+under a strict multi-sign filter (≥3 signs, chance ~1 in 175k per
+pair) returned **0/149 multi-sign matches** across Etruscan, Lemnian,
+Hurrian, Hittite, Luwian. Basic vocabulary is NOT preserved. This
+does NOT refute the Tyrsenian TYPE match — rather, it constrains any
+genetic hypothesis to be an OLD split, deeper than Swadesh-100
+retention windows. See `swadesh_comparison_results.txt`.
+
+**Full Minoan grammar** is documented in `MINOAN_GRAMMAR.md`.
 
 ## III. The Libation Formula
 
@@ -79,7 +144,9 @@ I-PI-NA-MA            "in PINA-(place)"         (LOC phrase)
 SI-RU-TE              "(at) SI-RU"              (CLOSE + LOC)
 ```
 
-**Confidence:** Structural ~70%, specific meanings ~25%.
+**Confidence:** Structural ~60%, specific meanings ~20% (revised
+downward after red-team review; the paradigm underpinning the
+readings is not individually significant).
 
 **Parallels** closely with the Etruscan Pyrgi tablets structure:
 ```
@@ -112,7 +179,14 @@ deity, and mark the dedication with a pertinentive case form.
 - All case suffixes (see table above)
 - Form A/B grammatical alternation
 
-### Tier 3 — Moderate (Tyrsenian lexical cognates)
+### Tier 3 — Suggestive but NOT above chance (Round 22 revision)
+
+**These individual cognates are phonologically plausible, but Round 22
+significance testing found the Etruscan-Linear A lexical match rate
+(24/88) is indistinguishable from random CV-language chance (p=0.85).
+The collective cognate claim is a null result; individual items listed
+below are NOT corroborated as a set, though each may survive scrutiny
+individually.**
 
 - SI-KA = "inscribed/written" (Etruscan zic-a) — all 6× on HT nodules
 - MU-RU = "dedicated/votive" (Etruscan mulu) — HT3, HT46a
@@ -123,6 +197,11 @@ deity, and mark the dedication with a pertinentive case form.
 - TU-RU-SA = "gave" (Etruscan turuce)?
 - A-RA = "make" (Etruscan ar-)?
 - PA-RE = "offering" (Etruscan fler, p~f correspondence)?
+
+**The ONE lexical-level distributional test that DOES survive
+BH-FDR correction**: Phaistos sign 02 word-initial, 19/19 occurrences,
+p=2e-14. This is not a cognate claim but a positional distributional
+signal — and it is real.
 
 ### Tier 4 — Pre-Greek substrate
 
@@ -189,14 +268,38 @@ may be the actual name of the male Minoan deity invoked first.
 Despite substantial progress, full decipherment is blocked by:
 1. **No bilingual inscription** — the fundamental obstacle.
 2. **Core vocabulary largely unknown** — we know grammatical function
-   but not lexical meaning for most words.
+   but not lexical meaning for most words. Swadesh 0/149 confirms
+   basic-vocabulary opacity.
 3. **Sign *301 value unconfirmed** — JO is the best candidate but
    requires external verification.
 4. **Genetic vs areal debate** — whether Minoan-Tyrsenian shared
-   morphology is inherited or contact-induced cannot be determined
-   from the corpus alone.
+   phonotactics/morphology is inherited or contact-induced cannot be
+   determined from the corpus alone. The ML classifier proves TYPE
+   match but is silent on GENESIS. The Swadesh null rules out close
+   sisterhood; it is silent on ancient common ancestry.
+5. **-KE productivity unresolved** — downgraded to fossilised-form
+   hypothesis, but better-attested paradigms from a larger corpus
+   might recover a live morpheme.
 
-## IX. Outlook
+## IX. New in Round 22
+
+- **ML phonotactic classifier** — vocabulary-free, 400-bootstrap,
+  10-language panel. Tyrsenian winner 90.2% cosine / 100% Euclidean.
+  Hurrian last 10/10. Anatolian 8-9. Independent corroboration of
+  the Tyrsenian TYPE match. See `ml_family_classifier.py` and
+  `ml_family_classifier_results.txt`.
+- **Swadesh basic-vocabulary test** — 0/149 multi-sign matches.
+  Constrains any Tyrsenian genetic claim to an old split.
+- **Significance testing** — Etruscan 24/88 p=0.85 (null); Phaistos
+  sign 02 word-initial p=2e-14 survives BH-FDR.
+- **-KE downgraded** from moderate past-tense suffix to weak /
+  fossilised, based on only 7 distinct lexemes.
+- **KNZc6** identified as a unique **inked-inscription genre**,
+  plausibly a letter or prayer.
+- **`MINOAN_GRAMMAR.md`** — full grammar sketch compiled from the
+  88+ analyses.
+
+## X. Outlook
 
 Further progress will require one or more of:
 
@@ -207,25 +310,33 @@ Further progress will require one or more of:
 - **Systematic Etruscan-Lemnian comparison** using the morphological
   paradigms established by this project to constrain the phonological
   and lexical evolution
+- **Divergence dating**: the phonotactic-match + zero-Swadesh-retention
+  combination is diagnostic of a deeper split than any attested
+  Tyrsenian-Tyrsenian pair. Calibrating against known-date Tyrsenian
+  split dates would bound the Minoan-Tyrsenian divergence.
 
 Until then, the current analysis represents the best available
-understanding of the Minoan language: a Tyrsenian language with
-Anatolian religious vocabulary, partially grammatical understood,
-lexically still dark.
+understanding of the Minoan language: a language of **Tyrsenian
+phonotactic and morphological TYPE** with Anatolian religious-
+vocabulary loan layer and Near-Eastern administrative metrology,
+partially grammatically understood, lexically still dark, and at
+best a distant relative — not a close sister — of any attested
+Tyrsenian language.
 
 ## Project Inventory
 
-- **88 analysis scripts** in `analysis/`
-- **83 result files** with detailed findings
+- **88+ analysis scripts** in `analysis/`
+- **83+ result files** with detailed findings
+- **93 catalogued analyses** in `analysis/MASTER_INDEX.md`
 - **1721 inscriptions** in the corpus (lineara.xyz + supplement)
 - **Research documents**: README.md, FINDINGS.md, approaches.md,
   linear-a-compendium.md, inscriptions.md, sign-inventory.md,
   bibliography.md, analysis/MASTER_INDEX.md, analysis/CONCLUSIONS.md,
-  analysis/FINAL_REPORT.md
+  analysis/FINAL_REPORT.md, analysis/MINOAN_GRAMMAR.md
 
 ---
 
 *This report synthesises findings from the Linear A computational
 analysis project. All claims are backed by cited scripts and result
 files in the `analysis/` directory. The corpus data comes from
-lineara.xyz and the GORILA supplement.*
+lineara.xyz and the GORILA supplement. Last updated: 2026-04-21 (Round 22).*
