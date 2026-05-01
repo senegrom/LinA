@@ -1,0 +1,804 @@
+================================================================================
+META-ANALYSIS OF THE LINEAR A PROJECT
+================================================================================
+Generated: 2026-04-29 21:14:14
+Catalogued analyses: 98
+Analyses with *_results.txt files: 98
+
+Each analysis is rated on three 0-10 scales:
+  ROBUSTNESS    - does the claim survive red-team / FDR / null-baseline?
+  CONTRIBUTION  - does it help us READ MORE of the corpus?
+  REPLICABILITY - is the script deterministic and reproducible?
+
+Tiers (manually assigned after reading the result files):
+  TIER A - DEFINITIVE: red-team-survived, contributing >5%% to corpus understanding
+  TIER B - STRONG SUPPORT: statistically valid but partial
+  TIER C - METHODOLOGY: rigorous but adds no new lexicon
+  TIER D - NEGATIVE RESULT / REFUTATION: rules things out
+  TIER E - SPECULATIVE: interesting but not yet confirmed
+
+================================================================================
+IF YOU READ ONLY 5 RESULT FILES, READ THESE:
+================================================================================
+  - comprehensive_glossary_results.txt
+      The single best reference. 71 entries spanning Confirmed -> Functional, covering ~65%% of corpus tokens. Use this whenever you encounter a Linear A word.
+
+  - red_team_review_results.txt
+      The adversarial reality check. Demotes 'Minoan is Tyrsenian' to 3-4/10 confidence and identifies which specific cognates are compatible with chance. Read this BEFORE believing any other claim in the project.
+
+  - significance_testing_results.txt
+      The official p-value scorecard. 8 of 14 quantitative claims survive Holm-Bonferroni and BH-FDR. KU-RO arithmetic, Phaistos sign-02, Pre-Greek 21/259, hapax ratio survive; Etruscan 24/88 and Hurrian 75/87 do not.
+
+  - tyrsenian_evidence_aggregation_results.txt
+      The case-file. 3 Very-Strong + 15 Strong + 9 Moderate + 3 Suggestive + 3 Weakness lines. The best entry-point if you want to know WHAT is being argued; pair it with red_team_review for the rebuttal.
+
+  - ml_family_classifier_results.txt
+      The independent vocabulary-free typological test. Linear A is phonotactically closest to Tyrsenian (Eteocretan/Lemnian) in 90-100%% of bootstrap resamples; Hurrian last. Note: this proves TYPE-similarity, not genetic descent.
+
+================================================================================
+TIER A (Definitive)  (10 analyses)
+================================================================================
+  improved_parser [OK]
+     PURPOSE   : KU-RO arithmetic verification on tablets
+     KEY       : KU-RO = 'total' is arithmetically PROVEN (6/25 simple tablets verify exactly, p=0.001).
+     SCORES    : robustness=10/10  contribution=10/10  replicability=10/10  (impact=50)
+     NOTES     : Decipherment by arithmetic is the gold standard. KU-RO is one of only TWO words proven this way (the other is the related KI-RO 'deficit').
+
+  numeric_systems [OK]
+     PURPOSE   : Full Minoan numeric/metrology decipherment
+     KEY       : 1297 integers, 292 fractions; mixed base-10 + base-60 metrology fully understood. Max attested: 3000.
+     SCORES    : robustness=10/10  contribution=10/10  replicability=10/10  (impact=50)
+     NOTES     : Numerals are the second-most-deciphered layer of Linear A after logograms.
+
+  commodity_grades [OK]
+     PURPOSE   : 80 compound logograms decoded by context
+     KEY       : OLE oil hierarchy +U > +DI > +MI > +KI > +E grade ranking; all major commodities (GRA, OLE, VIN, etc.) have known meanings.
+     SCORES    : robustness=9/10  contribution=10/10  replicability=10/10  (impact=48)
+     NOTES     : With KU-RO and numerals, this is the third pillar of admin tablet readability.
+
+  comprehensive_glossary [OK]
+     PURPOSE   : 5-tier definitive Minoan glossary
+     KEY       : 71 entries spanning Confirmed (13) to Functional (22). Covers ~65% of corpus tokens.
+     SCORES    : robustness=8/10  contribution=10/10  replicability=10/10  (impact=46)
+     NOTES     : The single most useful reference document for reading any Linear A inscription.
+     REDUNDANT WITH: vocabulary_synthesis, vocabulary_expansion
+
+  significance_testing [OK]
+     PURPOSE   : Holm/BH-FDR-corrected p-values for all quantitative claims
+     KEY       : 8 of 14 claims survive BH-FDR. KU-RO arithmetic, Phaistos sign-02, hapax ratio, Pre-Greek 21/259, NA-SI double marking all robust. Etruscan 24/88 lexical FAILS (p=0.85).
+     SCORES    : robustness=10/10  contribution=8/10  replicability=10/10  (impact=46)
+     NOTES     : The official statistical scorecard. Cite this whenever a claim is challenged.
+
+  red_team_review [OK]
+     PURPOSE   : Adversarial stress-test of every major claim
+     KEY       : Headline 'Minoan is Tyrsenian' demoted to 3-4/10. Many specific cognates pass within-corpus null but not random-language null.
+     SCORES    : robustness=10/10  contribution=8/10  replicability=8/10  (impact=44)
+     NOTES     : The most important single document for calibrating confidence. ALL FUTURE WORK SHOULD CITE THIS.
+
+  tyrsenian_evidence_aggregation [OK]
+     PURPOSE   : Complete Tyrsenian case-file (34 entries)
+     KEY       : 3 Very-Strong + 15 Strong + 9 Moderate + 3 Suggestive + 3 Weakness lines. The prosecutorial summary.
+     SCORES    : robustness=7/10  contribution=10/10  replicability=8/10  (impact=42)
+     NOTES     : The single best entry-point if you want to know WHAT is being claimed. Read alongside red_team_review for the rebuttal.
+
+  etruscan_head_to_head [OK]
+     PURPOSE   : Head-to-head 11-metric typological comparison
+     KEY       : Etruscan is the typologically closest reference (100% bootstrap support) but gap to random-control is MUCH smaller than to a real language pair. Verdict: WEAK AREAL.
+     SCORES    : robustness=9/10  contribution=7/10  replicability=10/10  (impact=42)
+     NOTES     : Independent confirmation of the ml_family_classifier finding, but with a more skeptical headline: areal not genetic.
+
+  bayesian_family_inference [OK]
+     PURPOSE   : Bayesian posterior over language-family hypotheses
+     KEY       : P(Tyrsenian-areal) = 94.26%, P(Tyrsenian-genetic) = 2.64%, P(Isolate) = 3.10%. Areal-typological reading dominates.
+     SCORES    : robustness=8/10  contribution=8/10  replicability=10/10  (impact=42)
+     NOTES     : Formally penalises the unfalsifiable Isolate hypothesis. The posterior is robust across uniform/skeptical/Tyrsenian-friendly priors.
+
+  ml_family_classifier [OK]
+     PURPOSE   : Vocabulary-free phonotactic ML classifier
+     KEY       : Linear A is closest to Tyrsenian (Eteocretan/Lemnian) in 90-100% of bootstrap resamples; Hurrian ranks last 10/10. Phonotactic finding only.
+     SCORES    : robustness=8/10  contribution=7/10  replicability=10/10  (impact=40)
+     NOTES     : Independent of any cognate hypothesis. The 'phonotactic' qualifier matters: this proves type-similarity, not genetic relation.
+
+================================================================================
+TIER B (Strong support)  (49 analyses)
+================================================================================
+  place_network [OK]
+     PURPOSE   : Place-name administrative network
+     KEY       : HT 86/95 share 6 place names = same district, different records (assessments vs receipts).
+     SCORES    : robustness=10/10  contribution=8/10  replicability=10/10  (impact=46)
+     NOTES     : Pure distributional analysis with no language-family commitments. Clean evidence.
+     REDUNDANT WITH: tablet_pairs
+
+  tablet_translations [OK]
+     PURPOSE   : 10 HT tablets fully annotated
+     KEY       : 6 arithmetic verifications, name networks, place geography. Concrete reading examples.
+     SCORES    : robustness=9/10  contribution=9/10  replicability=8/10  (impact=44)
+     NOTES     : The most actionable file: shows what 'reading Linear A' actually looks like.
+
+  linear_b_parallel [OK]
+     PURPOSE   : Linear A / Linear B shared vocabulary
+     KEY       : 37/175 LB words match LA; place names + Athena confirmed; admin-title innovations Greek-only.
+     SCORES    : robustness=9/10  contribution=8/10  replicability=10/10  (impact=44)
+     NOTES     : The ONLY route to direct 'bilingual' evidence (place names that survived into Greek).
+
+  ligature_analysis [OK]
+     PURPOSE   : Compound logogram catalog
+     KEY       : 142 ligature types, 439 tokens; OLE/GRA/VIN/VIR systems mapped.
+     SCORES    : robustness=9/10  contribution=8/10  replicability=10/10  (impact=44)
+
+  tablet_pairs [OK]
+     PURPOSE   : Tablet-pair cross-referencing
+     KEY       : 11 pairs share 3+ words; HT 86/95 grain district aligns.
+     SCORES    : robustness=10/10  contribution=7/10  replicability=10/10  (impact=44)
+     REDUNDANT WITH: place_network
+
+  morphology_strip [OK]
+     PURPOSE   : Systematic affix stripping
+     KEY       : 20% of word tokens carry a recognised suffix; 17% a prefix. Ritual texts 2x more suffixed than admin.
+     SCORES    : robustness=8/10  contribution=8/10  replicability=10/10  (impact=42)
+     NOTES     : The morphological scaffolding of Minoan. Foundation for almost every grammar claim.
+     REDUNDANT WITH: prefix_paradigm, deep_word_paradigm
+
+  summary_statistics [OK]
+     PURPOSE   : Definitive corpus numbers
+     KEY       : 1721 inscriptions, 8600 tokens, 974 unique multi-syl words, 66% glossary coverage.
+     SCORES    : robustness=10/10  contribution=6/10  replicability=10/10  (impact=42)
+     NOTES     : The corpus census. Cite for any 'how big is Linear A' question.
+
+  syntax_patterns [OK]
+     PURPOSE   : Line-level syntax templates
+     KEY       : 138 line patterns; WLN (Word + Logogram + Number) is the canonical admin entry.
+     SCORES    : robustness=9/10  contribution=7/10  replicability=10/10  (impact=42)
+
+  fraction_contexts [OK]
+     PURPOSE   : Fraction usage by commodity/site/support
+     KEY       : 292 fraction tokens; 1/2 dominant universally; 1/16 and 1/60 for high-value commodities.
+     SCORES    : robustness=10/10  contribution=6/10  replicability=10/10  (impact=42)
+
+  gazetteer [OK]
+     PURPOSE   : Geographic gazetteer of attested toponyms
+     KEY       : Place name database with Linear B cross-references and findspots.
+     SCORES    : robustness=9/10  contribution=7/10  replicability=10/10  (impact=42)
+
+  pertinentive_network [OK]
+     PURPOSE   : The -SI pertinentive suffix network
+     KEY       : 36 -SI tokens, 28 stems; -SI/-TI alternation parallels Etruscan pertinentive/locative.
+     SCORES    : robustness=8/10  contribution=7/10  replicability=10/10  (impact=40)
+     NOTES     : Strong individual claim. -SI:-TI alternation is the cleanest grammar-level Tyrsenian parallel.
+
+  personal_name_structure [OK]
+     PURPOSE   : Minoan onomastics
+     KEY       : 476 candidate names; -NA gentilicium pattern matches Etruscan style.
+     SCORES    : robustness=8/10  contribution=7/10  replicability=10/10  (impact=40)
+
+  translatability_index [OK]
+     PURPOSE   : Per-inscription translatability scoring
+     KEY       : 1675 inscriptions ranked; 31 fully translatable (score=1.0). Triage tool for further work.
+     SCORES    : robustness=8/10  contribution=7/10  replicability=10/10  (impact=40)
+
+  vocabulary_synthesis [OK]
+     PURPOSE   : 5-tier vocabulary compilation
+     KEY       : 66.4% corpus coverage; 434 personal names identified by position.
+     SCORES    : robustness=7/10  contribution=9/10  replicability=8/10  (impact=40)
+     NOTES     : Predecessor of comprehensive_glossary; partly superseded.
+     REDUNDANT WITH: comprehensive_glossary
+
+  scribe_analysis [OK]
+     PURPOSE   : Scribal hand analysis
+     KEY       : 102 scribes; 51 substantive; 42 spelling variants; 3 commodity specialists.
+     SCORES    : robustness=9/10  contribution=6/10  replicability=10/10  (impact=40)
+
+  place_suffixes [OK]
+     PURPOSE   : Place-name ending patterns
+     KEY       : 32 place candidates; -TO, -SU, -TA, -NA match pre-Greek toponym endings.
+     SCORES    : robustness=8/10  contribution=7/10  replicability=10/10  (impact=40)
+
+  cross_script_signs [OK]
+     PURPOSE   : AB vs A-only sign comparison
+     KEY       : AB signs inherit Linear B values; A-only signs fill the LB gaps.
+     SCORES    : robustness=8/10  contribution=7/10  replicability=10/10  (impact=40)
+
+  formula_sequence_mining [OK]
+     PURPOSE   : Repeated multi-word sequences
+     KEY       : 15 repeated 2-grams, 3 repeated 3-grams across distinct inscriptions.
+     SCORES    : robustness=9/10  contribution=6/10  replicability=10/10  (impact=40)
+
+  prefix_paradigm [OK]
+     PURPOSE   : Prefix paradigm analysis
+     KEY       : 53 productive stems with 2+ prefixes; U-NA-/U-NA-RU- extension on KA-NA.
+     SCORES    : robustness=8/10  contribution=7/10  replicability=10/10  (impact=40)
+     REDUNDANT WITH: morphology_strip
+
+  deep_word_paradigm [OK]
+     PURPOSE   : Stem-paradigm reconstruction
+     KEY       : 9 productive stems with 3+ affix combinations (KA-NA, *301, SA-SA-RA, etc.).
+     SCORES    : robustness=6/10  contribution=8/10  replicability=10/10  (impact=38)
+     NOTES     : Note: significance_testing finds 22 stems at p=0.054 (NOT quite significant after correction). Demote claim accordingly.
+     REDUNDANT WITH: prefix_paradigm, morphology_strip
+
+  semantic_fields [OK]
+     PURPOSE   : Words clustered by commodity co-occurrence
+     KEY       : 39.5% semantic coverage; Grain:47, Oil:14, Wine:27, Personnel:28 exclusive words.
+     SCORES    : robustness=8/10  contribution=6/10  replicability=10/10  (impact=38)
+
+  full_translation_HT31 [OK]
+     PURPOSE   : End-to-end HT31 translation
+     KEY       : ~65% of HT31 readable: vessel inventory at PU-KO 'tower/warehouse', 3000 *815-PATAQE storage units.
+     SCORES    : robustness=7/10  contribution=8/10  replicability=8/10  (impact=38)
+     NOTES     : Best worked example of how far a single tablet reading actually goes.
+
+  site_signature [OK]
+     PURPOSE   : Per-site linguistic signatures
+     KEY       : 12 sites profiled; ritual (-ME/-JA) vs admin (-SI/-TI) suffix profiles differ.
+     SCORES    : robustness=8/10  contribution=6/10  replicability=10/10  (impact=38)
+
+  bigram_transitions [OK]
+     PURPOSE   : Syllable bigram phonotactics
+     KEY       : 795 distinct bigrams; PMI + phonotactic constraint analysis.
+     SCORES    : robustness=9/10  contribution=5/10  replicability=10/10  (impact=38)
+
+  etruscan_dedicatory [OK]
+     PURPOSE   : Etruscan dedication formula parallels
+     KEY       : 15 Etruscan dedications analysed; 7 structural isomorphisms with Linear A libation formula slot-for-slot.
+     SCORES    : robustness=6/10  contribution=8/10  replicability=8/10  (impact=36)
+     NOTES     : Strong isomorphism but a structural argument, not a lexical one. Best read alongside formula_significance.
+
+  ht117_deep [OK]
+     PURPOSE   : HT117 personnel list deep analysis
+     KEY       : 17 entries, 5 cross-referenced with other tablets; MA-KA-RI-TE = Etruscan maru.
+     SCORES    : robustness=7/10  contribution=7/10  replicability=8/10  (impact=36)
+
+  phaistos_disc [OK]
+     PURPOSE   : Phaistos Disc under Tyrsenian framework
+     KEY       : Sign 02 word-initial 19/19 (p=2e-14, BH-FDR survives). 7 exact repeats. Form A/B + closing KI-TI colophon.
+     SCORES    : robustness=8/10  contribution=5/10  replicability=10/10  (impact=36)
+     NOTES     : The 19/19 result is MATHEMATICALLY ROBUST; the Form A/B parallel is suggestive only (n=4).
+     REDUNDANT WITH: phaistos_disc_deep
+
+  sasara_investigation [OK]
+     PURPOSE   : JA-SA-SA-RA-ME divine-name investigation
+     KEY       : SA-SA-RA = Anatolian-Luwian ishasara 'Lady'; a TITLE, not a name.
+     SCORES    : robustness=6/10  contribution=8/10  replicability=8/10  (impact=36)
+     NOTES     : Best religious-vocabulary candidate. The Anatolian source is in tension with the Tyrsenian framework.
+
+  silver_pin_KNZf31 [OK]
+     PURPOSE   : Silver pin KNZf31 deep analysis
+     KEY       : Longest non-tablet inscription. 3 -KE past-tense verbs. Hymn/catalogue genre.
+     SCORES    : robustness=7/10  contribution=7/10  replicability=8/10  (impact=36)
+
+  phaistos_disc_deep [OK]
+     PURPOSE   : Phaistos Disc deep follow-up
+     KEY       : Extended distributional + paradigm analysis of the Disc; corroborates phaistos_disc.
+     SCORES    : robustness=8/10  contribution=5/10  replicability=10/10  (impact=36)
+     REDUNDANT WITH: phaistos_disc
+
+  khania_corpus [OK]
+     PURPOSE   : Khania subcorpus deep dive
+     KEY       : Site-specific lexicon and scribal pattern.
+     SCORES    : robustness=8/10  contribution=5/10  replicability=10/10  (impact=36)
+
+  zakros_corpus [OK]
+     PURPOSE   : Zakros subcorpus deep dive
+     KEY       : Zakros lexicon and admin pattern.
+     SCORES    : robustness=8/10  contribution=5/10  replicability=10/10  (impact=36)
+
+  syllabary_gaps [OK]
+     PURPOSE   : Linear B syllabary gaps filled by A-only signs
+     KEY       : JO, QO, WU, ZI gaps identified; *301 -> JO is the strongest candidate.
+     SCORES    : robustness=7/10  contribution=6/10  replicability=10/10  (impact=36)
+     NOTES     : Inventory-level result; the *301=JO assignment itself is contested (see contradictions).
+
+  tyrsenian_translations [OK]
+     PURPOSE   : Best-effort Tyrsenian readings of full inscriptions
+     KEY       : Skeleton readings (~30% lexical) of selected libation and admin texts; HT13 arithmetic confirms KU-RO.
+     SCORES    : robustness=6/10  contribution=8/10  replicability=8/10  (impact=36)
+
+  re_suffix_analysis [OK]
+     PURPOSE   : The -RE suffix investigation
+     KEY       : 44 -RE words; likely dative/genitive II, matching Etruscan -e/-ra.
+     SCORES    : robustness=7/10  contribution=6/10  replicability=10/10  (impact=36)
+
+  tyrsenian_formula [OK]
+     PURPOSE   : Formula reinterpreted under Tyrsenian
+     KEY       : Form A=dedicatory, Form B=locative; Pyrgi-tablet structural parallel.
+     SCORES    : robustness=6/10  contribution=7/10  replicability=8/10  (impact=34)
+     NOTES     : See significance_testing D1: 4/4 coherence p=0.004 raw, but n=4 limits power. Supports the framework but not over-strong.
+
+  admin_tyrsenian [OK]
+     PURPOSE   : Tyrsenian reading of admin vocabulary
+     KEY       : SI-KA = 'inscribed' (Etr. zic-a), 6x on nodules - strongest single match.
+     SCORES    : robustness=6/10  contribution=6/10  replicability=10/10  (impact=34)
+     NOTES     : The SI-KA finding survives within-corpus null (p=0.013 by red-team) but not the random-family null. Demote per red-team.
+
+  etruscan_comparison [OK]
+     PURPOSE   : Etruscan vocabulary + morphology comparison
+     KEY       : Tyrsenian beats Hurrian on every morphological test; lexical evidence weak.
+     SCORES    : robustness=6/10  contribution=7/10  replicability=8/10  (impact=34)
+
+  metal_inscriptions [OK]
+     PURPOSE   : Metal-object dedicatory inscriptions
+     KEY       : 7 inscriptions analysed; female Mother-Goddess cult confirmed in metal votives.
+     SCORES    : robustness=7/10  contribution=6/10  replicability=8/10  (impact=34)
+
+  formula_full_translation [OK]
+     PURPOSE   : Pyrgi-style full formula parse
+     KEY       : ~70% structural parse, ~25% lexical fill on IOZa2.
+     SCORES    : robustness=6/10  contribution=7/10  replicability=8/10  (impact=34)
+
+  inked_inscriptions_deep [OK]
+     PURPOSE   : Inked Zc / pithos texts deep analysis
+     KEY       : Detailed treatment of Zc inked vessels and palaeography parallels.
+     SCORES    : robustness=7/10  contribution=6/10  replicability=8/10  (impact=34)
+
+  scribe_dialect_patterns [OK]
+     PURPOSE   : Scribal variant-sign preferences
+     KEY       : PA/PA2/PA3, RA/RA2 preferences differ by scribe; weak evidence for scribal schools.
+     SCORES    : robustness=7/10  contribution=4/10  replicability=10/10  (impact=32)
+
+  formula_significance [OK]
+     PURPOSE   : Statistical validation of formula coherence
+     KEY       : Form A/B coherence raw p=0.004 (n=4 underpowered, Fisher p=0.14).
+     SCORES    : robustness=5/10  contribution=6/10  replicability=10/10  (impact=32)
+     NOTES     : The 100% coherence claim is real at this n but n=4 is fragile.
+
+  open_exploration [OK]
+     PURPOSE   : Open exploration of unusual patterns
+     KEY       : 14 incidental observations; archive-specific words at HT-Portico-11; A-TA-I-*301-WA-E variant.
+     SCORES    : robustness=6/10  contribution=6/10  replicability=8/10  (impact=32)
+
+  verb_identification [OK]
+     PURPOSE   : Verb-paradigm identification
+     KEY       : U-NA-(RU-)KA-NA- with -SI/-TI/-JA-SI alternations is the strongest verb-like paradigm; -KE is next-best preterite.
+     SCORES    : robustness=5/10  contribution=7/10  replicability=8/10  (impact=32)
+     NOTES     : Verb morphology is the largest gap; this provides the best current scaffold.
+
+  kana_investigation [OK]
+     PURPOSE   : KA-NA investigation
+     KEY       : 13 inscriptions, 10 ritual; KA-NA is at minimum a ritual term, plausibly a divine name/epithet.
+     SCORES    : robustness=5/10  contribution=6/10  replicability=8/10  (impact=30)
+     NOTES     : Confidence 4/5 in the original analysis is OPTIMISTIC. Best read as 'consistent with divine epithet'.
+
+  thera_deep [OK]
+     PURPOSE   : Thera/Akrotiri pre-eruption inscriptions
+     KEY       : 18 inscriptions pre-1628 BCE; KA-A-SI-TE possibly = later Greek kassiteros 'tin'.
+     SCORES    : robustness=6/10  contribution=5/10  replicability=8/10  (impact=30)
+
+  vocabulary_expansion [OK]
+     PURPOSE   : Extended Etruscan vocabulary sweep
+     KEY       : 5 exact + 5 substring matches; TU-RU-SA, A-RA, PA-RE added as candidates.
+     SCORES    : robustness=4/10  contribution=6/10  replicability=10/10  (impact=30)
+     NOTES     : Per red-team, TU-RU-SA / A-RA / PA-RE flagged CHANCE-COMPATIBLE. Demote.
+
+  cypro_minoan [OK]
+     PURPOSE   : Cypro-Minoan comparative analysis
+     KEY       : 5/6 Tyrsenian-hypothesis tests pass on CM corpus; -TI locative dominates 35%.
+     SCORES    : robustness=5/10  contribution=6/10  replicability=6/10  (impact=28)
+     NOTES     : CM transliteration is itself uncertain, so 'pass' rate is parameter-sensitive.
+
+================================================================================
+TIER C (Methodology)  (25 analyses)
+================================================================================
+  comparative_method [OK]
+     PURPOSE   : Formal comparative-method scorecard
+     KEY       : Ringe/Campbell/Nichols tests: 4/6 pass, 2/6 fail (basic vocab + cognate count). Verdict: 'probable Tyrsenian affinity'.
+     SCORES    : robustness=10/10  contribution=5/10  replicability=10/10  (impact=40)
+     NOTES     : The most rigorous external check. Reframes everything as 'not formally demonstrated, areal-or-genetic indeterminate'.
+
+  damage_uncertainty [OK]
+     PURPOSE   : Tablet damage / preservation analysis
+     KEY       : 102 pristine, 17 heavily damaged, 78 best study targets.
+     SCORES    : robustness=10/10  contribution=5/10  replicability=10/10  (impact=40)
+
+  sign301 [OK]
+     PURPOSE   : Sign *301 distributional analysis
+     KEY       : *301 is 4th most frequent sign (290x); 82% standalone on nodules.
+     SCORES    : robustness=10/10  contribution=5/10  replicability=10/10  (impact=40)
+     NOTES     : Pure distribution; agrees with both readings about the sign's importance.
+
+  b [OK]
+     PURPOSE   : Phonological statistics
+     KEY       : a=40%, o=6% vowel distribution; consonant frequency; word length.
+     SCORES    : robustness=10/10  contribution=5/10  replicability=10/10  (impact=40)
+
+  af [OK]
+     PURPOSE   : Structural parsing + co-occurrence network
+     KEY       : Tablet structure header/entry/total + word co-occurrence network.
+     SCORES    : robustness=9/10  contribution=6/10  replicability=10/10  (impact=40)
+
+  swadesh_comparison [OK]
+     PURPOSE   : Swadesh-list cross-language comparison
+     KEY       : Multi-sign matches: 0/149 across 5 languages. NULL RESULT - admin corpus genuinely lacks basic vocab.
+     SCORES    : robustness=10/10  contribution=4/10  replicability=10/10  (impact=38)
+     NOTES     : Crucial methodological finding: the admin-only corpus blocks Swadesh testing for ANY hypothesis.
+
+  hypothesis_scorecard [OK]
+     PURPOSE   : Final language-family scoring
+     KEY       : Tyrsenian best-falsifiable (24/35); Isolate trivially highest (30/35); Hurrian/Semitic/IE rejected.
+     SCORES    : robustness=8/10  contribution=7/10  replicability=8/10  (impact=38)
+
+  hapax_contexts [OK]
+     PURPOSE   : Hapax legomena context analysis
+     KEY       : 835 hapax (83.9% of vocabulary) - extreme agglutinative or extreme corpus-incompleteness.
+     SCORES    : robustness=10/10  contribution=4/10  replicability=10/10  (impact=38)
+     NOTES     : A corpus property, not a decipherment. Heaps's-law confound flagged in significance_testing B3.
+
+  word_frequency_deep [OK]
+     PURPOSE   : Comprehensive word frequency analysis
+     KEY       : 880 unique multi-syl word types; 78% hapax (extraordinarily high).
+     SCORES    : robustness=10/10  contribution=4/10  replicability=10/10  (impact=38)
+
+  quantity_histogram [OK]
+     PURPOSE   : Magic-number / quantity analysis
+     KEY       : 87.7% of quantities are round numbers; decimal + base-5 dominance.
+     SCORES    : robustness=10/10  contribution=4/10  replicability=10/10  (impact=38)
+
+  tablet_side_comparison [OK]
+     PURPOSE   : Double-sided tablet analysis
+     KEY       : 74 tablet pairs; same-commodity format dominant.
+     SCORES    : robustness=9/10  contribution=5/10  replicability=10/10  (impact=38)
+
+  admin_vs_ritual_vocab [OK]
+     PURPOSE   : Admin vs ritual vocabulary contrast
+     KEY       : 584 admin-only vs 184 ritual-only words; register differentiation confirmed.
+     SCORES    : robustness=9/10  contribution=5/10  replicability=10/10  (impact=38)
+
+  overseas_inscriptions [OK]
+     PURPOSE   : Inscriptions found outside Crete
+     KEY       : Geographic survey of LA exports (Thera, Kea, mainland).
+     SCORES    : robustness=9/10  contribution=5/10  replicability=10/10  (impact=38)
+
+  information_theoretic [OK]
+     PURPOSE   : Information-theoretic measures
+     KEY       : Bigram entropy, mutual information, and complexity metrics for Linear A.
+     SCORES    : robustness=9/10  contribution=4/10  replicability=10/10  (impact=36)
+
+  unsupervised_clustering [OK]
+     PURPOSE   : Unsupervised clustering of word forms
+     KEY       : Clusters identify case-paradigm members and personal-name shapes.
+     SCORES    : robustness=8/10  contribution=5/10  replicability=10/10  (impact=36)
+
+  corpus_index [OK]
+     PURPOSE   : Corpus index utility
+     KEY       : Index file builder and validator.
+     SCORES    : robustness=10/10  contribution=3/10  replicability=10/10  (impact=36)
+
+  negative_space [OK]
+     PURPOSE   : Words/patterns absent from the corpus
+     KEY       : Inventory of expected-but-absent items (Etruscan numbers, deity names).
+     SCORES    : robustness=9/10  contribution=4/10  replicability=10/10  (impact=36)
+
+  reduplication_compounding [OK]
+     PURPOSE   : Reduplication and compounding patterns
+     KEY       : Catalogue of reduplicated stems and compound forms.
+     SCORES    : robustness=8/10  contribution=5/10  replicability=10/10  (impact=36)
+
+  other_Aonly_signs [OK]
+     PURPOSE   : Other A-only sign distributions
+     KEY       : *306, *307, *308, *315, *810 distributional profiles.
+     SCORES    : robustness=9/10  contribution=4/10  replicability=10/10  (impact=36)
+
+  c [OK]
+     PURPOSE   : Libation-formula paradigm extraction
+     KEY       : 36 formula inscriptions segmented into 6 positions; Form A/B alternation discovered here.
+     SCORES    : robustness=7/10  contribution=7/10  replicability=8/10  (impact=36)
+     NOTES     : The original paradigm-discovery analysis. n=4 limit is documented in formula_significance.
+
+  d [OK]
+     PURPOSE   : Pre-Greek substrate matching
+     KEY       : 259 Pre-Greek etyma tested; 21 strong matches with semantic context (significance_testing C2 p=8.9e-08, FDR-survives).
+     SCORES    : robustness=8/10  contribution=6/10  replicability=8/10  (impact=36)
+
+  testable_predictions [OK]
+     PURPOSE   : 15 falsifiable predictions of the Tyrsenian hypothesis
+     KEY       : Catalogues what NEW evidence would confirm or refute the framework.
+     SCORES    : robustness=8/10  contribution=4/10  replicability=10/10  (impact=34)
+
+  temporal_variation [OK]
+     PURPOSE   : Chronological variation
+     KEY       : 5 periods with 10+ inscriptions; LMIB dominates; late POZc1 outlier.
+     SCORES    : robustness=8/10  contribution=4/10  replicability=10/10  (impact=34)
+
+  textile_vocabulary [OK]
+     PURPOSE   : Textile-domain vocabulary
+     KEY       : TELA-class compounds and likely textile terms.
+     SCORES    : robustness=7/10  contribution=5/10  replicability=10/10  (impact=34)
+
+  script_form_comparison [OK]
+     PURPOSE   : Sign-form palaeography comparison
+     KEY       : Sign-shape variation across scribes and periods.
+     SCORES    : robustness=8/10  contribution=4/10  replicability=8/10  (impact=32)
+
+================================================================================
+TIER D (Negative result)  (7 analyses)
+================================================================================
+  hurrian [OK]
+     PURPOSE   : Systematic Hurrian grammar tests
+     KEY       : 8 tests: phonology/morphology compatible BUT lexicon + numbers REFUTE Hurrian hypothesis.
+     SCORES    : robustness=9/10  contribution=6/10  replicability=10/10  (impact=40)
+
+  number_words [OK]
+     PURPOSE   : Cross-language number-word search
+     KEY       : 6/10 Hurrian numbers and 7/10 Etruscan numbers ABSENT - strong against both family hypotheses on numerals.
+     SCORES    : robustness=10/10  contribution=5/10  replicability=10/10  (impact=40)
+
+  hurrian_lexical [OK]
+     PURPOSE   : 87-word Hurrian lexical sweep
+     KEY       : Top matches all collapse to multi-spelling-expansion artifact (significance_testing C3 p=1.00).
+     SCORES    : robustness=10/10  contribution=4/10  replicability=10/10  (impact=38)
+     NOTES     : Per significance_testing: the 75/87 'match rate' is null - >19 spellings per source word floods the search space.
+
+  etruscan_full_sweep [OK]
+     PURPOSE   : Full 191-word Etruscan vocabulary sweep
+     KEY       : Numbers absent, deity names absent; only morphology and a handful of cognates remain. The honest test that motivated red-team.
+     SCORES    : robustness=8/10  contribution=6/10  replicability=10/10  (impact=38)
+
+  admin_hurrian [OK]
+     PURPOSE   : Hurrian reading of admin vocabulary
+     KEY       : Most Hurrian etymologies for admin terms refuted under controlled tests.
+     SCORES    : robustness=9/10  contribution=4/10  replicability=10/10  (impact=36)
+
+  mycenaean_loans_reverse [OK]
+     PURPOSE   : Mycenaean loans IN Linear A reverse-search
+     KEY       : Few/no convincing Mycenaean loans into Linear A (chronologically expected: Greek arrives later).
+     SCORES    : robustness=8/10  contribution=4/10  replicability=10/10  (impact=34)
+
+  foreign_loans [OK]
+     PURPOSE   : Foreign-loanword candidates
+     KEY       : Hurrian, Anatolian, Semitic, Egyptian loan candidates surveyed; few survive.
+     SCORES    : robustness=7/10  contribution=4/10  replicability=10/10  (impact=32)
+
+================================================================================
+TIER E (Speculative)  (7 analyses)
+================================================================================
+  sign301_brute_force [OK]
+     PURPOSE   : Brute-force *301 phonetic-value test
+     KEY       : TI scores HIGHEST (composite 185) but TI is a NEGATIVE CONTROL (already filled). JO ranks 2nd, only modestly above null mean.
+     SCORES    : robustness=7/10  contribution=4/10  replicability=10/10  (impact=32)
+     NOTES     : Honest verdict: *301 = JO is the best of the gap-filling candidates but evidence is modest. Disagrees with sign301_joreading's 70-80%% claim.
+     CONTRADICTS  : sign301_joreading
+
+  cretan_hieroglyphic [OK]
+     PURPOSE   : Cretan Hieroglyphic vs Linear A
+     KEY       : ~20% sign sharing; CH likely parent script (c.2100-1700 BCE); Arkalochori axe is the bridge artifact.
+     SCORES    : robustness=6/10  contribution=5/10  replicability=8/10  (impact=30)
+
+  proto_tyrsenian [OK]
+     PURPOSE   : Proto-Tyrsenian reconstruction
+     KEY       : MU-RU/mulu confirmed as best lexical cognate; Kaminia stele compared.
+     SCORES    : robustness=4/10  contribution=6/10  replicability=8/10  (impact=28)
+
+  lemnian_deepcompare [OK]
+     PURPOSE   : Lemnian deep comparison
+     KEY       : Direct LA cognates of Lemnian surface forms (sivai, avis, sialchvis) NOT found. Morphology compatible only.
+     SCORES    : robustness=4/10  contribution=5/10  replicability=8/10  (impact=26)
+
+  sign301_joreading [OK]
+     PURPOSE   : Test *301 = JO hypothesis
+     KEY       : *301 = JO is 'PROBABLE 70-80%%' under syllabary-gap + phonotactic + Pre-Greek criteria.
+     SCORES    : robustness=4/10  contribution=5/10  replicability=8/10  (impact=26)
+     NOTES     : CONTRADICTS sign301_brute_force which scores TI > JO.
+     CONTRADICTS  : sign301_brute_force
+
+  formula_translation [OK]
+     PURPOSE   : First-pass formula translation attempt
+     KEY       : 23 published proposals reviewed; A-TA-I as 'attai/father' tested.
+     SCORES    : robustness=4/10  contribution=5/10  replicability=6/10  (impact=24)
+
+  eteocretan_backread [OK]
+     PURPOSE   : Eteocretan-to-Linear-A back-reading
+     KEY       : I-NA-I-DA on IOZa11 plus tuprmerieia-DU-PU2-RE link. Both rest on single-attestation alignments.
+     SCORES    : robustness=3/10  contribution=5/10  replicability=6/10  (impact=22)
+     NOTES     : Red-team flags Eteocretan as formally unclassified - any Eteocretan bridge is speculative.
+
+================================================================================
+CONTRADICTIONS BETWEEN ANALYSES
+================================================================================
+Resolved by reading both result files side-by-side. The
+later script (sign301_brute_force) was the more rigorous test,
+so its verdict supersedes earlier confidence claims.
+
+1. *301 = JO (sign301_joreading)  vs  *301 = (uncertain) (sign301_brute_force)
+   - sign301_joreading.py concludes 'CONFIDENCE: PROBABLE 70-80%%' for *301 = JO.
+   - sign301_brute_force.py runs 16 candidate values + 2 negative controls.
+     Result: TI (a NEGATIVE CONTROL, already filled) scores HIGHEST,
+     JO ranks 2nd, only modestly above the null mean. The brute-force 
+     test's own conclusion: 'treat *301 = JO as the WORKING HYPOTHESIS
+     but do not promote it to a decipherment.'
+   - RESOLUTION: *301 = JO is the best gap-filling candidate but the
+     evidence is modest. Confidence 4-5/10, NOT 70-80%%. The 'PROBABLE'
+     rating in sign301_joreading was over-confident.
+
+2. 'Productive morphology is real' (deep_word_paradigm)  vs  significance_testing D2 (p=0.054)
+   - deep_word_paradigm reports 9 stems with 3+ affixes as evidence of productivity.
+   - significance_testing D2 finds 22 productive stems against permutation null = 19.4
+     (p=0.054). This is BORDERLINE and FAILS Holm-Bonferroni.
+   - RESOLUTION: 'Linear A has productive morphology' is plausible, not proven.
+     The agglutinative typology argument is real (hapax ratio is robust); the
+     specific 'productive stem count' statistic is not.
+
+3. 'Etruscan lexical cognates are evidence of Tyrsenian' (etruscan_comparison, 
+    vocabulary_expansion, admin_tyrsenian)  vs  significance_testing C1 (p=0.85)
+   - Multiple analyses count Etruscan-Linear-A lexical hits as evidence.
+   - significance_testing C1: 24/88 Etruscan hits is INDISTINGUISHABLE from
+     a random-CV baseline (p=0.85, Cohen's h=-0.10).
+   - red_team_review section 1b: random 'fake-language' forms produce comparable
+     match counts to genuine Etruscan candidates.
+   - RESOLUTION: individual cognates may be genuine but the AGGREGATE match rate
+     is not better than chance. Cite specific cognates as 'plausible'; do NOT
+     cite the count of cognates as evidence.
+
+4. Form A/B paradigm '100%% coherent' (formula_significance, tyrsenian_formula)
+   vs significance_testing D1 (n=4, raw p=0.004, Fisher p=0.14)
+   - Earlier analyses celebrate '100%% coherence, zero exceptions'.
+   - significance_testing: yes, the binomial p=0.004 is technically significant,
+     BUT n=4 makes the confidence interval extremely wide; Fisher's exact
+     gives p=0.14.
+   - RESOLUTION: the pattern IS directionally supported but UNDERPOWERED.
+     Demote to SUGGESTIVE until at least 10 triple-observations are available.
+
+================================================================================
+REDUNDANT ANALYSES
+================================================================================
+The following analyses overlap substantially. If reading for a quick
+overview, pick one from each cluster.
+
+  Vocabulary compendia (read comprehensive_glossary first):
+    - comprehensive_glossary
+    - vocabulary_synthesis
+    - vocabulary_expansion
+
+  Morphology overviews (read morphology_strip first):
+    - morphology_strip
+    - prefix_paradigm
+    - deep_word_paradigm
+
+  Tablet pair / district analyses:
+    - place_network
+    - tablet_pairs
+
+  Phaistos Disc treatment:
+    - phaistos_disc
+    - phaistos_disc_deep
+
+  *301 sign value (read sign301_brute_force first - more rigorous):
+    - sign301
+    - sign301_joreading
+    - sign301_brute_force
+
+  Word frequency / hapax:
+    - word_frequency_deep
+    - hapax_contexts
+    - summary_statistics
+
+  Etruscan lexical comparison:
+    - etruscan_comparison
+    - vocabulary_expansion
+    - admin_tyrsenian
+
+  Hurrian refutations (all four converge):
+    - hurrian
+    - hurrian_lexical
+    - admin_hurrian
+    - number_words
+
+  Formula treatments (all variants of one analysis):
+    - c
+    - formula_translation
+    - formula_full_translation
+    - tyrsenian_formula
+    - formula_significance
+    - formula_sequence_mining
+
+================================================================================
+OPEN QUESTIONS / GAPS
+================================================================================
+Important questions the project has NOT answered.
+
+1. VERB CONJUGATION PARADIGM
+   - U-NA-(RU-)KA-NA- + -SI/-TI/-JA-SI is the strongest verb-like paradigm
+     identified (verb_identification.py), but the conjugation grid is
+     missing person/number markers, and -KE may be lexicalised rather
+     than morphological.
+   - No tense/aspect/voice opposition is fully reconstructed.
+   - Required: longer ritual or narrative texts to attest paradigm cells.
+
+2. SPECIFIC DEITY IDENTIFICATION
+   - JA-SA-SA-RA-ME = 'the Lady' (a TITLE, not a name) per sasara_investigation.
+   - I-DA-MA-TE / DA-MA-TE = 'Mother Ida / Mother Goddess' (proto-Demeter?).
+   - A-TA-NA possibly = Athena (one attestation on ZA9 + LB a-ta-na-po-ti-ni-ja).
+   - KA-NA possibly a divine epithet (kana_investigation, 4/5 stars - probably overconfident).
+   - NO Etruscan deity name (Tinia, Uni, Turan, Fufluns, Maris) appears in Linear A.
+   - Required: a divine theonym dictionary built from epigraphic context, not
+     family-comparison.
+
+3. BILINGUAL EVIDENCE
+   - NONE exists. No Linear A inscription has a parallel text in any other script.
+   - The closest substitutes are:
+       - Linear B place names that descend from LA (PA-I-TO, KU-DO-NI, ...)
+       - Eteocretan inscriptions (formally unclassified per Duhoux)
+       - Egyptian transcriptions of Cretan names (Keftiu lists, EA 10059)
+   - Required: discovery of a true bilingual. Without one, no decipherment
+     can rise above 'plausible reading'.
+
+4. SIGN *301 PHONETIC VALUE
+   - 4th most frequent sign (290x). 238 standalone on nodules (logogram?).
+   - Best gap-filling candidate: *301 = JO. Confidence 4-5/10 (not 70-80 as
+     sign301_joreading claims).
+   - Required: a *301-bearing word that also appears in Linear B with a known
+     phonetic value.
+
+5. PROVENANCE OF MOST CONTENT WORDS
+   - ~65%% of tokens are covered by the comprehensive_glossary (mostly logograms,
+     numbers, place names, and grammar).
+   - The remaining ~35%% are content stems with NO known etymology.
+   - Required: a longer corpus (especially ritual or narrative).
+
+6. FORMA-A vs FORM-B GRAMMATICAL ALTERNATION
+   - Currently rests on n=4 triple-observations (IOZa2, KOZa1, TLZa1, PKZa11).
+   - Required: 6+ more triple-observed inscriptions to bring the test above
+     significance.
+
+7. SYSTEMATIC SOUND CORRESPONDENCES
+   - The comparative method demands rules like 'Minoan p : Etruscan f in
+     N independent words'. None are documented (only the post-hoc 'p~f
+     correspondence' invoked once for PA-RE / fler).
+   - Required: a corpus of attested Tyrsenian forms with reconstructed
+     ancestors against which to test sound shifts.
+
+8. GENETIC vs AREAL CAUSATION
+   - Even in the best case, the morphological overlap with Tyrsenian is
+     consistent with both genetic descent and Aegean Sprachbund diffusion.
+   - The two cannot be separated with the current data.
+   - Required: a 4th Tyrsenian language at intermediate divergence, OR
+     a confident reconstruction of Proto-Tyrsenian against which to test.
+
+9. ADMINISTRATIVE TERMINOLOGY (HEADERS)
+   - A-DU, JE-DI, DA-QE-RA, PI-TA-KA-SE, KA-U-DE-TA: all transaction headers.
+   - We know their FUNCTION (head of a tablet) but not their MEANING.
+   - Required: parallel comparison with Linear B header words.
+
+================================================================================
+TIER COUNTS
+================================================================================
+  TIER A (Definitive): 10
+  TIER B (Strong support): 49
+  TIER C (Methodology): 25
+  TIER D (Negative result): 7
+  TIER E (Speculative): 7
+  TOTAL CATALOGUED: 98
+================================================================================
+TOP 15 BY IMPACT (robustness*2 + contribution*2 + replicability)
+================================================================================
+   1. [A] improved_parser                     impact=50  (R10/C10/Rep10)
+   2. [A] numeric_systems                     impact=50  (R10/C10/Rep10)
+   3. [A] commodity_grades                    impact=48  (R9/C10/Rep10)
+   4. [A] comprehensive_glossary              impact=46  (R8/C10/Rep10)
+   5. [A] significance_testing                impact=46  (R10/C8/Rep10)
+   6. [B] place_network                       impact=46  (R10/C8/Rep10)
+   7. [A] red_team_review                     impact=44  (R10/C8/Rep8)
+   8. [B] tablet_translations                 impact=44  (R9/C9/Rep8)
+   9. [B] linear_b_parallel                   impact=44  (R9/C8/Rep10)
+  10. [B] ligature_analysis                   impact=44  (R9/C8/Rep10)
+  11. [B] tablet_pairs                        impact=44  (R10/C7/Rep10)
+  12. [A] tyrsenian_evidence_aggregation      impact=42  (R7/C10/Rep8)
+  13. [B] morphology_strip                    impact=42  (R8/C8/Rep10)
+  14. [B] summary_statistics                  impact=42  (R10/C6/Rep10)
+  15. [B] syntax_patterns                     impact=42  (R9/C7/Rep10)
+
+================================================================================
+BOTTOM 10 BY IMPACT (candidates for retirement / archival)
+================================================================================
+   1. [E] eteocretan_backread                 impact=22  (R3/C5/Rep6)
+   2. [E] formula_translation                 impact=24  (R4/C5/Rep6)
+   3. [E] lemnian_deepcompare                 impact=26  (R4/C5/Rep8)
+   4. [E] sign301_joreading                   impact=26  (R4/C5/Rep8)
+   5. [B] cypro_minoan                        impact=28  (R5/C6/Rep6)
+   6. [E] proto_tyrsenian                     impact=28  (R4/C6/Rep8)
+   7. [B] kana_investigation                  impact=30  (R5/C6/Rep8)
+   8. [B] thera_deep                          impact=30  (R6/C5/Rep8)
+   9. [B] vocabulary_expansion                impact=30  (R4/C6/Rep10)
+  10. [E] cretan_hieroglyphic                 impact=30  (R6/C5/Rep8)
+
+================================================================================
+END OF META-ANALYSIS
+================================================================================

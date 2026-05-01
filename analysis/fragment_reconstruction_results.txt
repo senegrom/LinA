@@ -1,0 +1,383 @@
+================================================================================
+LINEAR A FRAGMENT RECONSTRUCTION
+================================================================================
+
+Pattern-matching damaged signs against the intact corpus.
+Damage marker: 𐝫  (rendered as '?' inside word patterns).
+
+----------------------------------------------------------------------
+CORPUS DAMAGE STATISTICS
+----------------------------------------------------------------------
+Inscriptions in corpus           : 1721
+Inscriptions with any damage     : 333 (19.3%)
+Word tokens (excl. separators)   : 5882
+  containing damage marker       : 583 (9.9%)
+Sign tokens (raw, excl. seps)    : 10501
+  damaged signs                  : 2171 (20.7%)
+
+----------------------------------------------------------------------
+RECONSTRUCTION ATTEMPTS
+----------------------------------------------------------------------
+Total damaged tokens analysed    : 583
+  intra-word pattern match       : 4
+  bigram (full-damage) fill      : 26
+  opaque (no candidate)          : 553
+
+Confidence — intra-word reconstructions:
+  MEDIUM 3
+  LOW    1
+Confidence — bigram fills:
+  HIGH   1
+  MEDIUM 1
+  LOW    24
+
+High-confidence reconstructions  : 1
+Medium-confidence reconstructions: 4
+Fraction of damage tokens with HIGH conf: 0.2%
+Fraction with MEDIUM-or-better        : 0.9%
+Fraction remaining opaque              : 94.9%
+
+----------------------------------------------------------------------
+CROSS-VALIDATION (hide a sign in an intact word, predict it back)
+----------------------------------------------------------------------
+(Method: take an intact word with >=2 attestations and >=2 syllables.
+Hide one syllable.  Look up all corpus words matching the visible-
+syllable pattern, drop the original word, and predict the hidden
+syllable from the top-ranked alternative.)
+
+Caveat: Linear A is a high-hapax corpus.  Most visible-syllable
+patterns have no attested alternative, so single-sign prediction is
+inherently noisy.  truth_recall below is the ceiling - a syllable
+that no candidate ever produced cannot be predicted at any rank.
+
+Scoreable trials        : 200  (skipped 195 unique-pattern words)
+Correct (top candidate) : 0
+Top-1 accuracy          : 0.0%
+Top-3 accuracy          : 0.0%
+Top-5 accuracy          : 0.0%
+True syllable in any cand: 3.0%  (recall ceiling)
+By position:
+  first   0/89  acc=0.0%
+  last    0/100  acc=0.0%
+  middle  0/11  acc=0.0%
+Rank distribution (where the truth ended up):
+  truth_unseen   194
+  rank_6+        6
+
+----------------------------------------------------------------------
+TARGETED INSCRIPTIONS
+----------------------------------------------------------------------
+
+### HT117a
+  site=Haghia Triada  support=Tablet  context=LMIB
+  text: MA-KA-RI-TE | KI-RO | U-MI-NA-SI | \n U-SU 1 \n MI-TU 1 \n KU-RA-MU 1 \n MA-RU 1 \n KU-PA₃-NU 1 \n TU-JU-MA 1 \n U-DI-MI 1 \n MI-RU-TA-RA-RE 1 \n TE-JA-RE 1 \n NA-DA-RE 1 \n KU-RO 10 \n <U+02014> \n SA-TA | \n KU-KU-D...
+  (no damage tokens detected)
+
+### PKZa11
+  site=Palaikastro  support=Stone vessel  context=
+  text: A-TA-I-*301-WA-E | A-DI-KI-TE-TE | \n | RE | PI-TE-RI | A-KO-A-NE | A \n SA-SA-RA-ME | U-NA-RU-KA-NA-TI | \n I-PI-NA-MI-NA SI-RU | DMG | I-NA-JA-PA-QA
+  [LOW   ] bigram-fill  damaged=DMG  top=1 (score=1, prev->X=1, X->next=0)
+           context: SI-RU ___ I-NA-JA-PA-QA
+  [LOW   ] editor-restoration  word=A-DI-KI-TE-TE  (6 signs, 1 damaged)  other-attest=0
+  [HIGH  ] editor-restoration  word=RE  (2 signs, 1 damaged)  other-attest=15
+  [MEDIUM] editor-restoration  word=I-PI-NA-MI-NA  (6 signs, 1 damaged)  other-attest=1
+  [MEDIUM] editor-restoration  word=SI-RU  (3 signs, 1 damaged)  other-attest=1
+
+### KH1
+  site=Khania  support=Tablet  context=
+  text: JE | GRA+F 70 \n 3 ¹⁄₂ \n NI \n DMG
+  [OPAQUE] DMG  reason: fully damaged, weak/no context
+           context: NI ___ (start/end)
+  [MEDIUM] editor-restoration  word=JE  (2 signs, 1 damaged)  other-attest=2
+
+### KH10
+  site=Khania  support=Tablet  context=LMIB
+  text: DMG \n 2 \n DMG ¹⁄₂ \n GRA 10 \n I-PA-SA-JA | QA-*118 \n A-KI-PI-E-TE GRA 90
+  [MEDIUM] bigram-fill  damaged=DMG  top=*304 (score=2, prev->X=1, X->next=1)
+           context: 2 ___ ¹⁄₂
+  [OPAQUE] DMG  reason: fully damaged, weak/no context
+           context: (start/end) ___ 2
+
+### KH100
+  site=Khania  support=Tablet  context=LMIIIA
+  text: *352-*306 \n RO VIN \n KE ¹⁄₄ \n DMG
+  [OPAQUE] DMG  reason: fully damaged, weak/no context
+           context: ¹⁄₄ ___ (start/end)
+  [HIGH  ] editor-restoration  word=RO  (2 signs, 1 damaged)  other-attest=94
+  [LOW   ] editor-restoration  word=KE  (2 signs, 1 damaged)  other-attest=0
+
+### KH104
+  site=Khania  support=Tablet  context=
+  text: GRA 1/2 \n DMG DA-RE GRA
+  [OPAQUE] DMG  reason: fully damaged, weak/no context
+           context: 1/2 ___ DA-RE
+
+### KH12
+  site=Khania  support=Tablet  context=LMIB
+  text: CYP 2 \n *308 ¹⁄₂ \n MI+JA+RU ¹⁄₂ \n ¹⁄₃ \n *335 ¹⁄₃ \n *516 \n ¹⁄₁₆ \n *401+*304 ¹⁄₅ \n *401+RU <U+1074D>-? \n *401+RU <U+1074D>-? \n DMG
+  [OPAQUE] <U+1074D>-?  reason: fully damaged, weak/no context
+           context: *401+RU ___ *401+RU
+  [OPAQUE] <U+1074D>-?  reason: fully damaged, weak/no context
+           context: *401+RU ___ DMG
+  [OPAQUE] DMG  reason: fully damaged, weak/no context
+           context: <U+1074D>-? ___ (start/end)
+
+### KH13
+  site=Khania  support=Tablet  context=LMIB
+  text: DMG \n 2 ¹⁄₂ \n A-SE-RE-ZA \n ?-E-<U+10749> \n *304-CYP ¹⁄₃ \n DMG \n DA-I \n 3 \n DMG
+  [MEDIUM] intra-word  pattern=?-E-?  top=*355-E-*354 (1x)
+           context: A-SE-RE-ZA ___ *304-CYP
+           cited in: PH10
+  [OPAQUE] DMG  reason: fully damaged, weak/no context
+           context: (start/end) ___ 2
+  [OPAQUE] DMG  reason: fully damaged, weak/no context
+           context: ¹⁄₃ ___ DA-I
+  [OPAQUE] DMG  reason: fully damaged, weak/no context
+           context: 3 ___ (start/end)
+  [LOW   ] editor-restoration  word=A-SE-RE-ZA  (6 signs, 2 damaged)  other-attest=0
+  [MEDIUM] editor-restoration  word=DA-I  (4 signs, 2 damaged)  other-attest=1
+
+### KH14
+  site=Khania  support=Tablet  context=LMIB
+  text: RA | \n A-MA-JA | CYP 6 \n CYP ¹⁄₄ \n *336 2 \n CYP ¹⁄₁₆ \n NI ¹⁄₄ \n VIR+*307 2 \n CYP \n DMG
+  [OPAQUE] DMG  reason: fully damaged, weak/no context
+           context: CYP ___ (start/end)
+  [HIGH  ] editor-restoration  word=RA  (2 signs, 1 damaged)  other-attest=8
+
+### KH16
+  site=Khania  support=Tablet  context=LMIB
+  text: 22 \n CYP <U+10747>-<U+10749>-? \n U-TA-I-SI CYP+D \n ¹⁄₂ \n TA \n DMG
+  [LOW   ] bigram-fill  damaged=<U+10747>-<U+10749>-?  top=¹⁄₄ (score=5, prev->X=5, X->next=0)  alts=¹⁄₂(score=5), ¹⁄₃(score=4), 2(score=4)
+           context: CYP ___ U-TA-I-SI
+  [OPAQUE] DMG  reason: fully damaged, weak/no context
+           context: TA ___ (start/end)
+  [LOW   ] editor-restoration  word=U-TA-I-SI  (5 signs, 1 damaged)  other-attest=0
+  [HIGH  ] editor-restoration  word=TA  (2 signs, 1 damaged)  other-attest=28
+
+### KANZa1
+  site=Kannia  support=Stone vessel  context=
+  text: A | I \n DMG \n DMG
+  [OPAQUE] DMG  reason: fully damaged, weak/no context
+           context: I ___ DMG
+  [OPAQUE] DMG  reason: fully damaged, weak/no context
+           context: DMG ___ (start/end)
+  [HIGH  ] editor-restoration  word=A  (2 signs, 1 damaged)  other-attest=24
+  [HIGH  ] editor-restoration  word=I  (2 signs, 1 damaged)  other-attest=38
+
+### KNZa18
+  site=Knossos  support=Stone vessel  context=
+  text: | JA | DMG | JA | JA-WA |
+  [OPAQUE] DMG  reason: fully damaged, weak/no context
+           context: JA ___ JA
+  [HIGH  ] editor-restoration  word=JA  (2 signs, 1 damaged)  other-attest=10
+  [HIGH  ] editor-restoration  word=JA  (2 signs, 1 damaged)  other-attest=10
+  [LOW   ] editor-restoration  word=JA-WA  (3 signs, 1 damaged)  other-attest=0
+
+### PKZa9
+  site=Palaikastro  support=Stone vessel  context=
+  text: DMG \n JA-U-PA-MA-I-DA | DI
+  [OPAQUE] DMG  reason: fully damaged, weak/no context
+           context: (start/end) ___ JA-U-PA-MA-I-DA
+  [LOW   ] editor-restoration  word=JA-U-PA-MA-I-DA  (8 signs, 2 damaged)  other-attest=0
+  [HIGH  ] editor-restoration  word=DI  (3 signs, 2 damaged)  other-attest=15
+
+### PSIZa2
+  site=Psykhro  support=Stone vessel  context=LMIB
+  text: | DMG
+  [OPAQUE] DMG  reason: fully damaged, weak/no context
+           context: (start/end) ___ (start/end)
+
+### ZA11a
+  site=Zakros  support=Stone vessel  context=
+  text: DI-DI-KO-RA-ME-TA₂ | *516 | \n GRA+PA \n RA-MA-SI VIN ¹⁄₂ \n E-KU-RU 2 ¹⁄₄ \n JU <U+10748>-<U+10749> \n VIN ¹⁄₂ \n QE+GRA+PA 4 \n KU-PA | GRA+PA 1 \n PI-*310-A \n OLIV 2 \n DMG
+  [OPAQUE] DMG  reason: fully damaged, weak/no context
+           context: 2 ___ (start/end)
+  [LOW   ] editor-restoration  word=DI-DI-KO-RA-ME-TA₂  (7 signs, 1 damaged)  other-attest=0
+  [LOW   ] editor-restoration  word=RA-MA-SI  (4 signs, 1 damaged)  other-attest=0
+  [LOW   ] editor-restoration  word=E-KU-RU  (4 signs, 1 damaged)  other-attest=0
+  [LOW   ] editor-restoration  word=PI-*310-A  (4 signs, 1 damaged)  other-attest=0
+
+### ZA11b
+  site=Zakros  support=Stone vessel  context=
+  text: E-TO-RI *516 | \n SA-*301-RI | GRA+PA 1 \n I-OLIV 1 \n I-DE \n RA 2 \n KU-PA | GRA+PA 3 \n DMG
+  [OPAQUE] DMG  reason: fully damaged, weak/no context
+           context: 3 ___ (start/end)
+  [LOW   ] editor-restoration  word=I-DE  (4 signs, 2 damaged)  other-attest=0
+  [HIGH  ] editor-restoration  word=RA  (2 signs, 1 damaged)  other-attest=8
+
+----------------------------------------------------------------------
+PROPOSED CORRECTIONS — INTRA-WORD (HIGH confidence, ranked)
+----------------------------------------------------------------------
+#   inscr      pattern                top                    attest context                       
+
+----------------------------------------------------------------------
+PROPOSED CORRECTIONS — BIGRAM FILL (HIGH confidence, ranked)
+----------------------------------------------------------------------
+#   inscr      top                    score  context                                 
+1   HT49a      ¹⁄₄                    6      1 ___ 5                                 
+
+----------------------------------------------------------------------
+MEDIUM-CONFIDENCE INTRA-WORD RECONSTRUCTIONS (top 40)
+----------------------------------------------------------------------
+#   inscr      pattern                top                    attest
+1   KH7a       JE-?-?                 JE-TA-NA               1     
+2   KH13       ?-E-?                  *355-E-*354            1     
+3   ZA18b      JE-?-?                 JE-TA-NA               1     
+
+----------------------------------------------------------------------
+EDITOR RESTORATION AUDIT — confidence by attestation
+----------------------------------------------------------------------
+In this corpus the editorial transliterations always *drop* the
+damaged-sign marker rather than committing to a syllabic guess.
+So instead of comparing position-by-position, we audit by asking:
+'is the editor's restored word recurrently attested elsewhere?'
+Hapax restorations on damaged tablets are the weakest links and
+most worth rechecking against the originals.
+
+Total syllabic editorial restorations  : 659
+  editor's reading attested elsewhere  : 371 (56.3%)  — strong restoration
+  editor's reading is hapax (this insc only): 288 (43.7%)  — weak / unverified
+  algorithm picks same word as editor  : 659
+
+Confidence band assignment for editorial restorations:
+  HIGH  (>=3 other attestations)   : 290
+  MED   (1-2 other attestations)   : 81
+  LOW   (hapax, no corroboration)  : 288
+
+-- Hapax editorial restorations to recheck (top 40 by length) --
+(words attested only on damaged tablets — confidence low)
+  KNZc6      editor=JU-KU-NA-PA-KU-NU-U-I-ZU  10 signs (1 damaged)
+  PKZa15     editor=JA-DI-KI-TE-TE-DU-PU₂-RE  10 signs (2 damaged)
+  PKZa8      editor=JA-SA-U-NA-KA-NA-SI       9 signs (2 damaged)
+  APZa2      editor=I-KU-PA₃-NA-TU-NA-TE      9 signs (2 damaged)
+  IOZa8      editor=A-NA-TI-*301-WA-JA        8 signs (2 damaged)
+  PKZa9      editor=JA-U-PA-MA-I-DA           8 signs (2 damaged)
+  PKZa12     editor=U-NA-RU-KA-JA-SI          8 signs (2 damaged)
+  HT122b     editor=A-RA-JU-U-DE-ZA           7 signs (1 damaged)
+  HTZb159    editor=A-NA-NU-SI-JA-SE          7 signs (1 damaged)
+  HTZb160    editor=PA-TA-DA-DU-PU₂-RE        7 signs (1 damaged)
+  IOZa16     editor=U-NA-RU-KA-NA-SI          7 signs (1 damaged)
+  KH60       editor=RA-KI-TA-NA-SI            7 signs (2 damaged)
+  KNZb35     editor=JA-DI-WI                  7 signs (4 damaged)
+  KNZf31     editor=SI-SI-ZA-NE-*310          7 signs (2 damaged)
+  PH30       editor=MA-RE-RI-MI-DE            7 signs (2 damaged)
+  ZA11a      editor=DI-DI-KO-RA-ME-TA₂        7 signs (1 damaged)
+  HT154a     editor=TU-ME-PA-JA               6 signs (2 damaged)
+  IOZa5      editor=I-JA-RE-DI-JA             6 signs (1 damaged)
+  IOZb10     editor=A-SA-SA-RA-ME             6 signs (1 damaged)
+  KH13       editor=A-SE-RE-ZA                6 signs (2 damaged)
+  KH90       editor=MA-TA-RI-TA               6 signs (2 damaged)
+  PH7a       editor=U-DI-RI-KI                6 signs (2 damaged)
+  PH7a       editor=JA-RU-MA-NE               6 signs (2 damaged)
+  PH7a       editor=JA-SI-DA-RA               6 signs (2 damaged)
+  PKZa11     editor=A-DI-KI-TE-TE             6 signs (1 damaged)
+  PKZa12     editor=A-PA-DU-PA                6 signs (2 damaged)
+  PRZa1      editor=TA-NA-SU-TE-KE            6 signs (1 damaged)
+  APZa2      editor=I-NA-JA-RE-TA             6 signs (1 damaged)
+  ARKH1a     editor=A-SU-MI-*118              6 signs (2 damaged)
+  ARKH1a     editor=MI-KI-SA-NE               6 signs (2 damaged)
+  HT3        editor=SI-TU-RA₂-RE              5 signs (1 damaged)
+  HT4        editor=TA-PI-SI-DI               5 signs (1 damaged)
+  HT27a      editor=I-MI-SA-RA                5 signs (1 damaged)
+  HT47b      editor=RA-NA-RE                  5 signs (2 damaged)
+  HT54a      editor=KI-MI-RA₂                 5 signs (2 damaged)
+  HT64       editor=KU-ZU-NA                  5 signs (2 damaged)
+  HT139      editor=PU-MA-KU                  5 signs (2 damaged)
+  HTZb158a   editor=TU-SE-SU-KI               5 signs (1 damaged)
+  IOZa11     editor=I-NA-I-DA                 5 signs (1 damaged)
+  KH6        editor=TE-NU-RE                  5 signs (2 damaged)
+
+-- Strongly attested editorial restorations (top 20 by attest count) --
+  HT39       editor=KU                        (169 other attestations)
+  HT40       editor=KU                        (169 other attestations)
+  HT42+59    editor=KU                        (169 other attestations)
+  HT45b      editor=KU                        (169 other attestations)
+  HT49b      editor=KU                        (169 other attestations)
+  HT62+73    editor=KU                        (169 other attestations)
+  HT131a     editor=KU                        (169 other attestations)
+  HT154a     editor=KU                        (169 other attestations)
+  KH7a       editor=KU                        (169 other attestations)
+  KH49       editor=KU                        (169 other attestations)
+  PK3        editor=KU                        (169 other attestations)
+  ARKH3a     editor=KU                        (169 other attestations)
+  ARKH6      editor=KU                        (169 other attestations)
+  HT47a      editor=KA                        (168 other attestations)
+  HT49b      editor=KA                        (168 other attestations)
+  HT62+73    editor=KA                        (168 other attestations)
+  HT79+83    editor=KA                        (168 other attestations)
+  HT93a      editor=KA                        (168 other attestations)
+  HT140      editor=KA                        (168 other attestations)
+  HT140      editor=KA                        (168 other attestations)
+
+----------------------------------------------------------------------
+OPAQUE DAMAGE (sample of unreconstructed tokens)
+----------------------------------------------------------------------
+  HT3        dmg=DMG  pat=  ctx: (start/end) ___ MA  (fully damaged, weak/no context)
+  HT4        dmg=DMG  pat=  ctx: (start/end) ___ *306-TI-KA-A-RE  (fully damaged, weak/no context)
+  HT5        dmg=DMG  pat=  ctx: (start/end) ___ *307  (fully damaged, weak/no context)
+  HT5        dmg=DMG  pat=  ctx: 10 ___ DMG  (fully damaged, weak/no context)
+  HT5        dmg=DMG  pat=  ctx: DMG ___ (start/end)  (fully damaged, weak/no context)
+  HT15       dmg=DMG  pat=  ctx: 400 ___ (start/end)  (fully damaged, weak/no context)
+  HT22       dmg=DMG  pat=  ctx: (start/end) ___ GRA+L2  (fully damaged, weak/no context)
+  HT23b      dmg=DMG  pat=  ctx: 1 ___ E  (fully damaged, weak/no context)
+  HT23b      dmg=DMG  pat=  ctx: 7 ___ (start/end)  (fully damaged, weak/no context)
+  HT25a      dmg=DMG  pat=  ctx: (start/end) ___ 1  (fully damaged, weak/no context)
+  HT25b      dmg=DMG  pat=  ctx: (start/end) ___ DMG  (fully damaged, weak/no context)
+  HT25b      dmg=DMG  pat=  ctx: DMG ___ KU-RO  (fully damaged, weak/no context)
+  HT26a      dmg=DMG  pat=  ctx: 5 ___ (start/end)  (fully damaged, weak/no context)
+  HT26b      dmg=DMG  pat=  ctx: 7 ___ (start/end)  (fully damaged, weak/no context)
+  HT30       dmg=DMG  pat=  ctx: ¹⁄₅ ___ (start/end)  (fully damaged, weak/no context)
+  HT33       dmg=<U+10749>-<U+1074B>-?  pat=  ctx: QA2+[?]+RE ___ 3  (fully damaged, weak/no context)
+  HT34       dmg=DMG  pat=  ctx: MI+JA+KA ___ ¹⁄₃  (fully damaged, weak/no context)
+  HT38       dmg=DMG  pat=  ctx: (start/end) ___ DMG  (fully damaged, weak/no context)
+  HT38       dmg=DMG  pat=  ctx: DMG ___ DA-RO-PA  (fully damaged, weak/no context)
+  HT39       dmg=DMG  pat=  ctx: DU+[ ] ___ (start/end)  (fully damaged, weak/no context)
+  HT40       dmg=DMG  pat=  ctx: KU ___ (start/end)  (fully damaged, weak/no context)
+  HT41a      dmg=DMG  pat=  ctx: (start/end) ___ DMG  (fully damaged, weak/no context)
+  HT41a      dmg=DMG  pat=  ctx: DMG ___ QE-TU  (fully damaged, weak/no context)
+  HT41b      dmg=DMG  pat=  ctx: (start/end) ___ DMG  (fully damaged, weak/no context)
+  HT41b      dmg=DMG  pat=  ctx: DMG ___ (start/end)  (fully damaged, weak/no context)
+
+----------------------------------------------------------------------
+STONE-VESSEL LIBATION FORMULA — DAMAGED ATTESTATIONS
+----------------------------------------------------------------------
+Inscriptions on stone vessels often follow the libation formula
+'A-TA-I-*301-WA-(JA/E) ... (A-)JA-SA-SA-RA-ME ...'.  Damaged
+attestations of the formula's anchor words can often be
+reconstructed from intact parallels.
+
+Formula-anchor attestations on stone-vessel inscriptions:
+  [HIGH  ] IOZa2      editor=JA-SA-SA-RA-ME          (6x elsewhere) visible-signs=JA-SA-SA-RA-ME
+  [HIGH  ] IOZa2      editor=I-PI-NA-MA              (5x elsewhere) visible-signs=I-PI-NA-MA
+  [HIGH  ] IOZa9      editor=JA-SA-SA-RA-ME          (6x elsewhere) visible-signs=JA-SA-SA-RA-ME
+  [HIGH  ] IOZa15     editor=I-PI-NA-MA              (5x elsewhere) visible-signs=I-PI-NA-MA
+  [LOW   ] IOZa16     editor=U-NA-RU-KA-NA-SI        (0x elsewhere) visible-signs=U-NA-RU-KA-NA-SI
+  [MEDIUM] PKZa11     editor=I-PI-NA-MI-NA           (1x elsewhere) visible-signs=I-PI-NA-MI-NA
+  [LOW   ] PKZa12     editor=U-NA-RU-KA-JA-SI        (0x elsewhere) visible-signs=U-NA-RU-KA-JA-SI
+  [HIGH  ] SYZa1      editor=A-TA-I-*301-WA-JA       (10x elsewhere) visible-signs=A-TA-I-*301-WA-JA
+  [HIGH  ] SYZa3      editor=A-TA-I-*301-WA-JA       (10x elsewhere) visible-signs=A-TA-I-*301-WA-JA
+  [HIGH  ] SYZa8      editor=A-TA-I-*301-WA-JA       (10x elsewhere) visible-signs=A-TA-I-*301-WA-JA
+  [HIGH  ] TLZa1      editor=I-PI-NA-MA              (5x elsewhere) visible-signs=I-PI-NA-MA
+  [HIGH  ] VRYZa1     editor=I-PI-NA-MA              (5x elsewhere) visible-signs=I-PI-NA-MA
+  [HIGH  ] APZa2      editor=I-PI-NA-MA              (5x elsewhere) visible-signs=I-PI-NA-MA
+(13 formula-anchor attestations on damaged stone vessels)
+
+================================================================================
+FINAL SUMMARY
+================================================================================
+Damaged word tokens in corpus              : 583
+  reconstructible at HIGH conf (intra+bg)  : 1
+  reconstructible at MEDIUM conf           : 4
+  remain opaque                            : 553
+Editorial restorations audited             : 659
+  fully corroborated (HIGH attest band)    : 290
+  weak / hapax (LOW conf, recommend recheck): 288
+
+Reconstruction is most successful when the damaged token sits in a
+formulaic position (libation anchors, KU-RO totals, fixed numerals).
+Hapax editorial restorations on damaged tablets are the highest-
+priority items for re-collation against the original tablets.
+
+================================================================================
+END OF REPORT
+================================================================================
