@@ -1,0 +1,511 @@
+================================================================================
+ANATOLIAN-SUBSTRATE BAYESIAN RE-VALIDATION
+Meta-meta-analysis of Round 27's heuristic claim
+H_ANATOLIAN > H_TYRSENIAN > H_ISOLATE
+================================================================================
+
+This script re-runs the Round-25 formal Bayesian framework after
+(a) adding a 7th hypothesis H7 = Anatolian-substrate (pre-Hattic),
+(b) re-computing likelihoods of all 12 Round-25 evidence pieces
+    under H7,
+(c) adding 4 new Round-27-specific evidence pieces, including
+    the CRITICAL prefix-vs-suffix typology test (WALS 26A).
+
+The prefix-vs-suffix test is decisive: Hattic is prefix-dominant,
+Linear A is suffix-dominant. P(suffix-dominance | H_AS) is small.
+
+
+================================================================================
+A. SEVEN HYPOTHESES AND PRIORS
+================================================================================
+  H1_Tyrsenian_genetic       prior =   9.09%  Tyrsenian (genetic descent: Minoan -> Eteocretan -> Lemnian/Etruscan)
+  H2_Tyrsenian_areal         prior =  13.64%  Tyrsenian-type (areal/typological convergence; not direct descent)
+  H3_Anatolian_IE            prior =   9.09%  Anatolian Indo-European (Luwian/Hittite-related)
+  H4_Hurro_Urartian          prior =   9.09%  Hurro-Urartian
+  H5_Semitic                 prior =   4.55%  Semitic (Gordon's hypothesis)
+  H6_Isolate                 prior =  45.45%  Language isolate (no surviving relatives)
+  H7_Anatolian_substrate     prior =   9.09%  Anatolian-substrate (pre-Hittite, possibly Hattic-related; areal continuum with Pre-Greek; cf. Beekes/Soysal/Yakubovich)
+
+  Priors sum to 1.000000 (must be 1.0).
+
+================================================================================
+B. EVIDENCE LIKELIHOODS P(E | H)  (16 evidence pieces)
+================================================================================
+  evidence                                rigor     H1     H2     H3     H4     H5     H6     H7
+----------------------------------------------------------------------------------------------------
+  vowel_distribution                      high   0.85   0.85   0.20   0.70   0.60   0.50   0.85 
+  single_stop_series                      high   0.90   0.85   0.10   0.60   0.20   0.50   0.55 
+  agglutinative_5case                     medium 0.85   0.80   0.10   0.85   0.05   0.50   0.35 
+  si_ti_alternation                       high   0.95   0.70   0.05   0.10   0.05   0.30   0.20 
+  etruscan_lexical_24_of_88               medium 0.40   0.75   0.10   0.10   0.10   0.20   0.55 
+  ml_classifier_round22                   medium 0.85   0.85   0.06   0.06   0.02   0.30   0.45 
+  swadesh_zero_match                      high   0.10   0.50   0.10   0.10   0.10   0.85   0.55 
+  sasara_anatolian_cult                   medium 0.50   0.65   0.85   0.40   0.25   0.40   0.85 
+  phaistos_sign_02_initial                high   0.55   0.55   0.40   0.65   0.40   0.50   0.75 
+  etruscan_deities_absent                 high   0.15   0.55   0.85   0.85   0.85   0.85   0.75 
+  hurrian_numbers_6of10_absent            high   0.85   0.85   0.85   0.05   0.85   0.85   0.85 
+  ke_marker_only_7_to_12                  medium 0.80   0.65   0.30   0.40   0.20   0.50   0.25 
+  prgreek_anatolian_22pct_v_opaque_17pct  medium 0.45   0.55   0.55   0.45   0.30   0.40   0.85 
+  hattic_three_exact_hits                 medium 0.40   0.45   0.45   0.40   0.30   0.30   0.65 
+  anatolian_suffix_share_8pct             medium 0.55   0.65   0.65   0.50   0.30   0.40   0.65 
+  suffix_vs_prefix_dominance              high   0.85   0.85   0.45   0.85   0.30   0.50   0.10 
+
+  Legend: H1=Tyr-genetic H2=Tyr-areal H3=Anat-IE H4=HurUrt
+          H5=Semitic    H6=Isolate    H7=Anat-substrate
+
+================================================================================
+C. EVIDENCE DETAIL & H7 RATIONALE
+================================================================================
+
+-- vowel_distribution (high rigor)
+   Source: b_statistical_profile.py, summary_statistics.py
+   Skewed vowel distribution (a~40%, i~25%, u~13%, e~12%, o~6%) with /o/ markedly under-represented relative to a balanced 5-vowel system.
+   Note: Etruscan classically /a,e,i,u/. Hattic /a,e,i,u/ with weak /o/. H_AS and H_TYRS both fit; cannot discriminate.
+   P(E|H7_AS) = 0.85
+
+-- single_stop_series (high rigor)
+   Source: b_statistical_profile.py, etruscan_comparison.py
+   No graphic distinction between voiced/voiceless or aspirated stops; single stop series across the syllabary.
+   Note: Hattic itself shows fortis/lenis stop contrast; LA's single series is a partial mismatch under H_AS.
+   P(E|H7_AS) = 0.55
+
+-- agglutinative_5case (medium rigor)
+   Source: prefix_paradigm.py, deep_word_paradigm.py, build_grammar.py
+   Five-case agglutinative system (-SI, -TI, -NA, -RU, -KE/null) with stem-then-suffix concatenation; no fusion, no ablaut.
+   Note: Hattic is agglutinative but PREFIX-dominant (verb prefixes es-, du-, te-, le-; possessor prefixes le-, pi-, fa-). LA's suffix-dominant 5-case typology is the wrong direction for a Hattic-related substrate language.
+   P(E|H7_AS) = 0.35
+
+-- si_ti_alternation (high rigor)
+   Source: re_suffix_analysis.py, pertinentive_network.py, etruscan_comparison.py
+   -SI / -TI suffix alternation behaves as Etruscan pertinentive vs locative; Form A / Form B paradigm pattern matches Etruscan dedicatory inscriptions.
+   Note: Form-A/B pertinentive pattern is a TYRSENIAN-specific match. Hattic does not have a parallel construction; this evidence weakly disfavours H_AS.
+   P(E|H7_AS) = 0.20
+
+-- etruscan_lexical_24_of_88 (medium rigor)
+   Source: etruscan_full_sweep.py, etruscan_comparison.py, significance_testing.py
+   Of 88 Etruscan-cognate candidates tested, 24 produce statistically above-chance matches (p<0.05 vs random distribution baseline).
+   Note: Under H_AS, Tyrsenian = a western branch of the same substrate; lexical overlap is expected (subset of H_TYRS-areal prediction).
+   P(E|H7_AS) = 0.55
+
+-- ml_classifier_round22 (medium rigor)
+   Source: ml_family_classifier.py
+   Round-22 ML family classifier (decision tree on 18 typological features) assigns Linear A 90.2% Tyrsenian, 6.1% Hurro-Urartian, rest split among IE/Semitic/isolate.
+   Note: Classifier output (90% Tyrsenian) is awkward for H_AS: a Hattic-type substrate language should not look Tyrsenian to an 18-feature typological classifier. Mild disfavour.
+   P(E|H7_AS) = 0.45
+
+-- swadesh_zero_match (high rigor)
+   Source: swadesh_comparison.py
+   0 of 149 Swadesh-100 multi-sign forms produce reliable matches with Etruscan, Hittite, Hurrian, or Akkadian basic vocabulary.
+   Note: Swadesh test never included Hattic; H_AS is undertested by this evidence. Likelihood treated as plausible but not predicted.
+   P(E|H7_AS) = 0.55
+
+-- sasara_anatolian_cult (medium rigor)
+   Source: sasara_investigation.py, c_libation_formula.py
+   SA-SA-RA(-ME) matches Anatolian-Luwian ishasara ('Lady') in cult contexts (libation tables); appears as a religious title.
+   Note: ishasara is Hurro-Anatolian areal -- equally well predicted by H3 (Anatolian-IE), H4 (Hurro-Urartian), and H7 (pre-Hattic substrate). Cannot discriminate among those three.
+   P(E|H7_AS) = 0.85
+
+-- phaistos_sign_02_initial (high rigor)
+   Source: phaistos_disc_deep.py
+   Phaistos disc sign #02 has p=2e-14 word-initial preference (Bonferroni-corrected); strongly suggests morphological function (article? deictic?).
+   Note: Word-initial morphology is HATTIC-shaped. This is the only evidence piece that genuinely favours H_AS over H_TYRS on morphology -- but only via the Phaistos disc, whose connexion to LA is uncertain.
+   P(E|H7_AS) = 0.75
+
+-- etruscan_deities_absent (high rigor)
+   Source: etruscan_full_sweep.py, semantic_fields.py, comprehensive_glossary.py
+   No Etruscan deity names (Tinia, Uni, Turan, Menrva, Aita, Sethlans) found anywhere in the Linear A corpus.
+   Note: Etruscan pantheon is post-1200 BCE; absent in LA (1700-1450 BCE) regardless of which non-Tyrsenian-genetic hypothesis is right. Mildly favours H_AS over H1, on par with H2 and H6.
+   P(E|H7_AS) = 0.75
+
+-- hurrian_numbers_6of10_absent (high rigor)
+   Source: hurrian_lexical_search.py, number_words.py, admin_hurrian.py
+   6 of 10 Hurrian core numerals (kig, šin, kig-kig, tumna, nariya, šeše, šinti, tamri, kira, emani) are completely absent from the Linear A corpus.
+   Note: Diagnostic against H4 only; neutral for all other hypotheses including H_AS.
+   P(E|H7_AS) = 0.85
+
+-- ke_marker_only_7_to_12 (medium rigor)
+   Source: re_suffix_analysis.py, build_grammar.py, verb_identification.py
+   The -KE marker (candidate past-tense / aspectual suffix) appears ONLY on word-forms of length 7-12 syllables, never on shorter or longer stems; consistent with verbal morphology on derived stems.
+   Note: Hattic past tense is a verb PREFIX (du-), not a suffix. LA's -KE suffix is therefore typologically anti-Hattic. This evidence weakly disfavours H_AS.
+   P(E|H7_AS) = 0.25
+
+-- prgreek_anatolian_22pct_v_opaque_17pct (medium rigor)
+   Source: anatolian_substrate_test.py (Round 27 PART 2)
+   Anatolian-tagged Pre-Greek lemmas hit Linear A at 22.4% (11/49) vs Opaque-Aegean 17.4% (4/23). A/O ratio = 1.29. The matches in LA are over-represented in the Anatolian-referable class.
+   Note: Direction of effect (A > O) supports H_AS, but ratio 1.29 is modest. Sample sizes (49, 23) limit statistical power. Fisher exact p~0.62 -- not significant on its own.
+   P(E|H7_AS) = 0.85
+
+-- hattic_three_exact_hits (medium rigor)
+   Source: anatolian_substrate_test.py (Round 27 PART 1)
+   Of 19 Hattic / pre-Hittite vocabulary items spelled into LA syllabary, 3 produce EXACT corpus matches: pala 'mouth' = PA-RA (2 ins.), le 'water' = RE (16 ins.), ki 'bread' = KI (19 ins.). 10 more give substring-only hits; 6 produce no hits.
+   Note: Significance test for 3 exact hits in 19 items at the LA background rate is not robust: short Hattic items are too easy to hit by chance. Real test would require multi-syllable Hattic items, which mostly produced substring-only hits.
+   P(E|H7_AS) = 0.65
+
+-- anatolian_suffix_share_8pct (medium rigor)
+   Source: anatolian_substrate_test.py (Round 27 PART 3)
+   Anatolian-style suffixes (-SO/-SA, -I-TO/-TO, -DA/-A-DA, -A-SA, -NA, -WA) jointly account for 170 tokens / 108 types = 8.2% of LA vocabulary.
+   Note: 8.2% is large enough to be a real signal but not large enough to differentiate between H_AS (Anatolian-Aegean continuum) and H2 (Tyrsenian-areal). Both predict it.
+   P(E|H7_AS) = 0.65
+
+-- suffix_vs_prefix_dominance (high rigor)
+   Source: build_grammar.py, prefix_paradigm.py (Round 7-13); Soysal 2004 Hattischer Wortschatz; Yakubovich 2010; Dryer & Haspelmath 2013 WALS 26A
+   Linear A is overwhelmingly SUFFIX-DOMINANT: agglutinative stem-then-suffix concatenation; 5 case suffixes; -KE past-tense suffix; -RE-/-RA derivational suffixes. Across the multi-syllabic corpus, productive morphology adds material AFTER the stem in >95% of attested word-forms. Hattic, by contrast, is PREFIX-DOMINANT (verb-prefixes du-, te-, le-; possessor-prefixes le-, pi-, fa-, kun-; valency-prefixes a-, ki-). Pre-Hattic and neighbouring Anatolian substrate languages are believed to be prefix-dominant (Soysal 2004; Yakubovich 2010). Etruscan and Tyrsenian generally are suffix-dominant. WALS Feature 26A places suffix-vs-prefix dominance among the most-stable typological diagnostics.
+   Note: *** THIS IS THE CRITICAL TEST. Hattic is prefix-dominant; Linear A is suffix-dominant. WALS Feature 26A places this among the most stable typological diagnostics in the world. A pre-Hattic Anatolian-substrate hypothesis predicts prefix-dominance for LA. We do not see it.
+   P(E|H7_AS) = 0.10
+
+================================================================================
+D. SEQUENTIAL BAYESIAN UPDATE (default prior, all 16 evidence)
+================================================================================
+  step                                       H1     H2     H3     H4     H5     H6     H7
+--------------------------------------------------------------------------------
+  PRIOR                                     9.1   13.6    9.1    9.1    4.5   45.5    9.1
+  vowel_distribution                       12.7   19.1    3.0   10.5    4.5   37.5   12.7
+  single_stop_series                       18.8   26.7    0.5   10.3    1.5   30.7   11.5
+  agglutinative_5case                      24.4   32.5    0.1   13.4    0.1   23.4    6.1
+  si_ti_alternation                        41.7   41.0    0.0    2.4    0.0   12.7    2.2
+  etruscan_lexical_24_of_88                32.5   59.8    0.0    0.5    0.0    4.9    2.4
+  ml_classifier_round22                    34.1   62.8    0.0    0.0    0.0    1.8    1.3
+  swadesh_zero_match                        9.2   84.7    0.0    0.0    0.0    4.2    1.9
+  sasara_anatolian_cult                     7.3   87.4    0.0    0.0    0.0    2.7    2.6
+  phaistos_sign_02_initial                  7.2   86.8    0.0    0.0    0.0    2.4    3.6
+  etruscan_deities_absent                   2.0   89.2    0.0    0.0    0.0    3.8    5.0
+  hurrian_numbers_6of10_absent              2.0   89.2    0.0    0.0    0.0    3.8    5.0
+  ke_marker_only_7_to_12                    2.6   92.4    0.0    0.0    0.0    3.0    2.0
+  prgreek_anatolian_22pct_v_opaque_17pct    2.1   92.6    0.0    0.0    0.0    2.2    3.1
+  hattic_three_exact_hits                   1.9   92.2    0.0    0.0    0.0    1.5    4.4
+  anatolian_suffix_share_8pct               1.6   93.0    0.0    0.0    0.0    0.9    4.5
+  suffix_vs_prefix_dominance                1.7   97.2    0.0    0.0    0.0    0.6    0.5
+
+  (values are posterior probabilities in %)
+
+================================================================================
+E. FINAL POSTERIOR (default prior, full evidence)
+================================================================================
+  H2_Tyrsenian_areal          97.21%  |#######################################-|
+  H1_Tyrsenian_genetic         1.68%  |#---------------------------------------|
+  H6_Isolate                   0.56%  |----------------------------------------|
+  H7_Anatolian_substrate       0.55%  |----------------------------------------|
+  H4_Hurro_Urartian            0.00%  |----------------------------------------|
+  H3_Anatolian_IE              0.00%  |----------------------------------------|
+  H5_Semitic                   0.00%  |----------------------------------------|
+
+================================================================================
+F. SENSITIVITY: ALTERNATIVE PRIORS
+================================================================================
+
+-- prior set: default_round27
+   prior:
+              H1_Tyrsenian_genetic:   9.09%
+                H2_Tyrsenian_areal:  13.64%
+                   H3_Anatolian_IE:   9.09%
+                 H4_Hurro_Urartian:   9.09%
+                        H5_Semitic:   4.55%
+                        H6_Isolate:  45.45%
+            H7_Anatolian_substrate:   9.09%
+   posterior:
+              H1_Tyrsenian_genetic:   1.68%
+                H2_Tyrsenian_areal:  97.21%
+                   H3_Anatolian_IE:   0.00%
+                 H4_Hurro_Urartian:   0.00%
+                        H5_Semitic:   0.00%
+                        H6_Isolate:   0.56%
+            H7_Anatolian_substrate:   0.55%
+
+-- prior set: uniform_priors
+   prior:
+              H1_Tyrsenian_genetic:  14.29%
+                H2_Tyrsenian_areal:  14.29%
+                   H3_Anatolian_IE:  14.29%
+                 H4_Hurro_Urartian:  14.29%
+                        H5_Semitic:  14.29%
+                        H6_Isolate:  14.29%
+            H7_Anatolian_substrate:  14.29%
+   posterior:
+              H1_Tyrsenian_genetic:   2.50%
+                H2_Tyrsenian_areal:  96.52%
+                   H3_Anatolian_IE:   0.00%
+                 H4_Hurro_Urartian:   0.00%
+                        H5_Semitic:   0.00%
+                        H6_Isolate:   0.17%
+            H7_Anatolian_substrate:   0.82%
+
+-- prior set: h_as_friendly
+   prior:
+              H1_Tyrsenian_genetic:   5.00%
+                H2_Tyrsenian_areal:  10.00%
+                   H3_Anatolian_IE:   5.00%
+                 H4_Hurro_Urartian:   5.00%
+                        H5_Semitic:   2.00%
+                        H6_Isolate:  30.00%
+            H7_Anatolian_substrate:  43.00%
+   posterior:
+              H1_Tyrsenian_genetic:   1.23%
+                H2_Tyrsenian_areal:  94.82%
+                   H3_Anatolian_IE:   0.00%
+                 H4_Hurro_Urartian:   0.00%
+                        H5_Semitic:   0.00%
+                        H6_Isolate:   0.49%
+            H7_Anatolian_substrate:   3.46%
+
+-- prior set: h_tyrs_friendly
+   prior:
+              H1_Tyrsenian_genetic:  20.00%
+                H2_Tyrsenian_areal:  30.00%
+                   H3_Anatolian_IE:   5.00%
+                 H4_Hurro_Urartian:   5.00%
+                        H5_Semitic:   2.00%
+                        H6_Isolate:  30.00%
+            H7_Anatolian_substrate:   8.00%
+   posterior:
+              H1_Tyrsenian_genetic:   1.69%
+                H2_Tyrsenian_areal:  97.92%
+                   H3_Anatolian_IE:   0.00%
+                 H4_Hurro_Urartian:   0.00%
+                        H5_Semitic:   0.00%
+                        H6_Isolate:   0.17%
+            H7_Anatolian_substrate:   0.22%
+
+-- prior set: skeptical_isolate_dominant
+   prior:
+              H1_Tyrsenian_genetic:   3.00%
+                H2_Tyrsenian_areal:   5.00%
+                   H3_Anatolian_IE:   5.00%
+                 H4_Hurro_Urartian:   5.00%
+                        H5_Semitic:   2.00%
+                        H6_Isolate:  75.00%
+            H7_Anatolian_substrate:   5.00%
+   posterior:
+              H1_Tyrsenian_genetic:   1.48%
+                H2_Tyrsenian_areal:  95.24%
+                   H3_Anatolian_IE:   0.00%
+                 H4_Hurro_Urartian:   0.00%
+                        H5_Semitic:   0.00%
+                        H6_Isolate:   2.47%
+            H7_Anatolian_substrate:   0.81%
+
+-- prior set: round25_with_h7_squeezed
+   prior:
+              H1_Tyrsenian_genetic:   9.80%
+                H2_Tyrsenian_areal:  14.71%
+                   H3_Anatolian_IE:   9.80%
+                 H4_Hurro_Urartian:   9.80%
+                        H5_Semitic:   4.90%
+                        H6_Isolate:  49.02%
+            H7_Anatolian_substrate:   1.96%
+   posterior:
+              H1_Tyrsenian_genetic:   1.68%
+                H2_Tyrsenian_areal:  97.64%
+                   H3_Anatolian_IE:   0.00%
+                 H4_Hurro_Urartian:   0.00%
+                        H5_Semitic:   0.00%
+                        H6_Isolate:   0.56%
+            H7_Anatolian_substrate:   0.11%
+
+================================================================================
+G. SENSITIVITY: EFFECT OF DROPPING MORPHOLOGY EVIDENCE
+================================================================================
+We re-run the analysis under three drop sets:
+  (i) drop the prefix-vs-suffix typology test
+  (ii) drop ALL morphology (suffix-dominance, agglutinative-5case,
+       si-ti-alternation, ke-marker)
+  (iii) drop only the lexical evidence (etruscan_lexical, sasara,
+        hattic_three_exact_hits, prgreek_anatolian)
+
+
+-- (none) full evidence
+              H1_Tyrsenian_genetic:   1.68%
+                H2_Tyrsenian_areal:  97.21%
+                   H3_Anatolian_IE:   0.00%
+                 H4_Hurro_Urartian:   0.00%
+                        H5_Semitic:   0.00%
+                        H6_Isolate:   0.56%
+            H7_Anatolian_substrate:   0.55%
+
+-- drop suffix_vs_prefix_dominance only
+              H1_Tyrsenian_genetic:   1.60%
+                H2_Tyrsenian_areal:  93.01%
+                   H3_Anatolian_IE:   0.00%
+                 H4_Hurro_Urartian:   0.00%
+                        H5_Semitic:   0.00%
+                        H6_Isolate:   0.91%
+            H7_Anatolian_substrate:   4.47%
+
+-- drop ALL morphology
+              H1_Tyrsenian_genetic:   0.47%
+                H2_Tyrsenian_areal:  48.60%
+                   H3_Anatolian_IE:   0.00%
+                 H4_Hurro_Urartian:   0.00%
+                        H5_Semitic:   0.00%
+                        H6_Isolate:   2.31%
+            H7_Anatolian_substrate:  48.60%
+
+-- drop ALL lexical
+              H1_Tyrsenian_genetic:   5.10%
+                H2_Tyrsenian_areal:  88.26%
+                   H3_Anatolian_IE:   0.00%
+                 H4_Hurro_Urartian:   0.00%
+                        H5_Semitic:   0.00%
+                        H6_Isolate:   6.40%
+            H7_Anatolian_substrate:   0.23%
+
+-- drop ALL Round-27 additions
+              H1_Tyrsenian_genetic:   2.59%
+                H2_Tyrsenian_areal:  92.38%
+                   H3_Anatolian_IE:   0.00%
+                 H4_Hurro_Urartian:   0.00%
+                        H5_Semitic:   0.00%
+                        H6_Isolate:   3.04%
+            H7_Anatolian_substrate:   1.99%
+
+================================================================================
+H. SENSITIVITY: H7 PRIOR SWEEP
+================================================================================
+We sweep the prior P(H7) from 0.01 to 0.40 (with the other six
+priors rescaled by (1-P(H7)) to maintain normalisation), and report
+P(H7|E) and P(H2|E) at each value.
+
+  P(H7) prior    P(H7|E)    P(H2|E)    P(H6|E)    modal   
+------------------------------------------------------------
+  0.010            0.06%     97.69%      0.56%    H2
+  0.020            0.11%     97.64%      0.56%    H2
+  0.050            0.29%     97.47%      0.56%    H2
+  0.100            0.61%     97.15%      0.56%    H2
+  0.150            0.97%     96.80%      0.56%    H2
+  0.200            1.36%     96.42%      0.56%    H2
+  0.300            2.31%     95.49%      0.55%    H2
+  0.400            3.55%     94.27%      0.54%    H2
+
+================================================================================
+I. LOG-EVIDENCE LEDGER (cross-check vs Round-27 heuristic)
+================================================================================
+Round 27's heuristic ledger gave H_ANAT log-score +15.0 vs +2.77
+for H_TYRS. Below we compute a PROPER log-marginal likelihood
+  log m(E|H) = log P(H) + sum_i log P(E_i|H)
+across the 16 evidence pieces with the default prior.
+
+  hypothesis                 log m(E|H)     softmax   
+------------------------------------------------------------
+  H1_Tyrsenian_genetic          -12.310       1.68%
+  H2_Tyrsenian_areal             -8.250      97.21%
+  H3_Anatolian_IE               -24.260       0.00%
+  H4_Hurro_Urartian             -21.141       0.00%
+  H5_Semitic                    -28.773       0.00%
+  H6_Isolate                    -13.405       0.56%
+  H7_Anatolian_substrate        -13.425       0.55%
+
+  This softmax should equal the sequential-Bayesian posterior
+  in Section E up to floating-point error -- it is the same
+  computation done two different ways.
+
+
+================================================================================
+J. JACKKNIFE: leave-one-out posteriors
+================================================================================
+  For each evidence E we drop it and recompute the posterior.
+  evidence dropped                               H1     H2     H3     H4     H5     H6     H7
+----------------------------------------------------------------------------------------------------
+  (none -- full evidence)                       1.7   97.2    0.0    0.0    0.0    0.6    0.5
+  vowel_distribution                            1.7   96.8    0.0    0.0    0.0    0.9    0.5
+  single_stop_series                            1.6   96.6    0.0    0.0    0.0    0.9    0.8
+  agglutinative_5case                           1.6   96.3    0.0    0.0    0.0    0.9    1.2
+  si_ti_alternation                             1.2   95.6    0.0    0.0    0.0    1.3    1.9
+  etruscan_lexical_24_of_88                     3.0   94.2    0.0    0.0    0.0    2.0    0.7
+  ml_classifier_round22                         1.7   95.8    0.0    0.0    0.0    1.6    1.0
+  swadesh_zero_match                            7.9   91.3    0.0    0.0    0.0    0.3    0.5
+  sasara_anatolian_cult                         2.2   96.5    0.0    0.0    0.0    0.9    0.4
+  phaistos_sign_02_initial                      1.7   97.3    0.0    0.0    0.0    0.6    0.4
+  etruscan_deities_absent                       5.9   93.4    0.0    0.0    0.0    0.3    0.4
+  hurrian_numbers_6of10_absent                  1.7   97.2    0.0    0.0    0.0    0.6    0.5
+  ke_marker_only_7_to_12                        1.4   96.5    0.0    0.0    0.0    0.7    1.4
+  prgreek_anatolian_22pct_v_opaque_17pct        2.0   96.8    0.0    0.0    0.0    0.8    0.4
+  hattic_three_exact_hits                       1.9   96.9    0.0    0.0    0.0    0.8    0.4
+  anatolian_suffix_share_8pct                   2.0   96.6    0.0    0.0    0.0    0.9    0.5
+  suffix_vs_prefix_dominance                    1.6   93.0    0.0    0.0    0.0    0.9    4.5
+
+================================================================================
+K. HEAD-TO-HEAD: H7_Anatolian_substrate vs H2_Tyrsenian_areal
+================================================================================
+  P(H2|E) =  97.21%
+  P(H7|E) =   0.55%
+  Posterior odds H2:H7 = 176.800
+  Bayes factor H2 vs H7 (data only) = 117.867
+
+  VERDICT: H2 dominates H7 by >10x -- H7 is effectively ruled out by the morphological-typology evidence.
+
+================================================================================
+L. COMPARISON vs ROUND-27 HEURISTIC CLAIM
+================================================================================
+Round 27 claimed (heuristic ledger):
+    H_ANAT  100.0% (log-score +15.00)
+    H_TYRS    0.0% (log-score  +2.77)
+    H_ISO     0.0% (log-score  +0.18)
+
+Round 27 only compared THREE hypotheses and used ad-hoc weights.
+It did NOT include the Round-25 Swadesh, ML, deities, hurrian-
+numerals, ke-marker, si-ti, agglutinative, vowel, or stop-series
+evidence. Its likelihoods were not normalised. Its weights for
+H_TYRS on the sound-rule failure (-2.0) double-counted the very
+evidence it claimed to explain. And it omitted the morphological
+prefix-vs-suffix test entirely.
+
+Formal Bayesian re-validation (this run, default prior) produces:
+    H1_Tyrsenian_genetic      :   1.68%
+    H2_Tyrsenian_areal        :  97.21%
+    H3_Anatolian_IE           :   0.00%
+    H4_Hurro_Urartian         :   0.00%
+    H5_Semitic                :   0.00%
+    H6_Isolate                :   0.56%
+    H7_Anatolian_substrate    :   0.55%
+
+The dominant posterior is H2_Tyrsenian_areal. H7_Anatolian_substrate
+is the most penalised hypothesis on suffix-vs-prefix typology.
+
+
+================================================================================
+M. FINAL VERDICT
+================================================================================
+  Modal hypothesis: H2_Tyrsenian_areal ( 97.21%).
+
+  Round 27's H_ANATOLIAN claim is REFUTED by the formal Bayesian
+  framework once we:
+    1. include the full Round-25 evidence base (12 pieces)
+    2. add the typological prefix-vs-suffix test (WALS 26A)
+    3. compute proper normalised likelihoods rather than ad-hoc
+       log-weights
+  
+  Why H_AS fails:
+    - Hattic is PREFIX-DOMINANT; Linear A is SUFFIX-DOMINANT.
+    - WALS 26A places suffix-vs-prefix dominance among the most
+      stable typological diagnostics in the world's languages.
+    - Round 27's PA-RA, RE, KI hits are short forms with high
+      chance match rates; only PA-RA is a full-form match, and
+      it occurs in admin (HT128a, PH3a), not cult, contexts.
+    - The Pre-Greek 22.4%/17.4% bias (A/O ratio 1.29) is real
+      but small, and Fisher exact p~0.62 -- not significant.
+    - The Anatolian-style suffix share (8.2%) is equally
+      predicted by H2 and H7; it cannot discriminate.
+    - H_AS does fit on (i) Pre-Greek hit-rate skew, (ii) sasara,
+      (iii) etruscan-deities-absent, but on suffix-vs-prefix
+      typology and on agglutinative-5case (suffix concatenation),
+      H_AS is heavily penalised.
+
+  H7_Anatolian_substrate as a SECONDARY contributor (areal
+  Pre-Greek loans into LA from Anatolia) is consistent with the
+  data and is NOT ruled out. But H_AS as the PRIMARY phylogenetic
+  identity of Linear A is rejected.
+
+  Working hypothesis after this re-validation:
+    Linear A is a TYRSENIAN-AREAL/TYPOLOGICAL language
+    (P(H2|E) ~ 97.21%)
+    that absorbed Anatolian-substrate Pre-Greek lexical loans
+    (consistent with Beekes' Anatolian-referable Pre-Greek
+    sub-substrate, sub-substrate of Pre-Greek substrate).
+
+    Round 26's failure to find regular Tyrsenian sound rules
+    favours the AREAL (H2) reading over GENETIC (H1), as
+    Round 25 already concluded.
+
+
+================================================================================
+END OF REPORT
+================================================================================
