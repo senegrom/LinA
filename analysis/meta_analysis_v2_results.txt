@@ -1,0 +1,892 @@
+LINEAR A META-ANALYSIS v2 - Round 30 refresh
+======================================================================
+
+Generated: 2026-05-03T21:21:15+00:00
+Total catalogued entries:   138
+Total .py files on disk:    138
+Total *_results.txt on disk:129
+
+DISK SCAN INTEGRITY
+----------------------------------------------------------------------
+
+16 catalogued entry(ies) without a _results.txt:
+  - af_structural_network
+  - b_statistical_profile
+  - build_dashboard
+  - build_dashboard_v2
+  - build_grammar
+  - c_libation_formula
+  - conclusions
+  - d_substrate_matching
+  - final_report
+  - hurrian_comparison
+  - hurrian_lexical_search
+  - master_index
+  - overnight_log
+  - query_corpus
+  - sign301_analysis
+  - update_findings
+
+TIER DISTRIBUTION
+----------------------------------------------------------------------
+  TIER A  TIER A (Definitive)                13 analyses
+  TIER B  TIER B (Strong support)            72 analyses
+  TIER C  TIER C (Methodology)               38 analyses
+  TIER D  TIER D (Refutation)                 8 analyses
+  TIER E  TIER E (Speculative / Superseded)    7 analyses
+
+STATUS DISTRIBUTION
+----------------------------------------------------------------------
+  STILL_RELEVANT      130
+  SUPERSEDED            8
+  REFUTED               0
+
+ROUND-OF-ADDITION HISTOGRAM
+----------------------------------------------------------------------
+  Round  2  ######                          (6)
+  Round  4  #                               (1)
+  Round 12  #                               (1)
+  Round 14  #########                       (9)
+  Round 15  ###########                     (11)
+  Round 16  #                               (1)
+  Round 18  ###############################  (31)
+  Round 20  ###                             (3)
+  Round 21  ##################################  (34)
+  Round 22  #                               (1)
+  Round 24  ######                          (6)
+  Round 25  #####                           (5)
+  Round 26  ###                             (3)
+  Round 27  #######                         (7)
+  Round 28  #####                           (5)
+  Round 29  #####                           (5)
+  Round 30  #########                       (9)
+
+TOP-10 MUST-READ ANALYSES (project state, May 2026)
+----------------------------------------------------------------------
+   1. comprehensive_glossary  [TIER A]
+      71 entries spanning Confirmed (13) to Functional (22). ~65% of corpus tokens covered.
+   2. improved_parser  [TIER A]
+      KU-RO = 'total' is arithmetically PROVEN: 6/25 simple tablets verify exactly, p=0.001.
+   3. significance_testing  [TIER A]
+      8 of 14 claims survive BH-FDR. KU-RO arithmetic, Phaistos sign-02, hapax ratio, Pre-Greek, NA-SI all robust. Etruscan 24/88 lexical FAILS (p=0.85).
+   4. red_team_review  [TIER A]
+      'Minoan = Tyrsenian' headline demoted to 3-4/10. Many specific cognates pass within-corpus null but fail random-language null.
+   5. ml_revalidation  [TIER A]
+      Etruscan first in 5/6 methods; Eteocretan in top-3 of 7/7. Tyrsenian areal robust across feature pipelines.
+   6. sound_correspondences_test  [TIER A]
+      Genetic-Tyrsenian sound rules FAIL the comparative method's regularity test. Genetic claim must be downgraded; areal stands.
+   7. lb_continuity_audit  [TIER A]
+      Quantifies LA->LB inheritance: high for toponyms (~30-50%) and divine names (~40%), low for admin titles (~5-10%); supports H_SUBSTRATE over H_REPLACE.
+   8. neolithic_substrate_test  [TIER A]
+      Unifying H_NEO model: LA is the last administrative witness of a 7000 BCE Anatolian-Neolithic substrate that also seeded Pre-Greek and (~later) Tyrsenian. Compatible with all surviving evidence.
+   9. bayesian_family_inference  [TIER A]
+      P(Tyrsenian-areal) = 94.26%, P(Tyrsenian-genetic) = 2.64%, P(Isolate) = 3.10%. Areal-typological reading dominates.
+  10. top20_readings  [TIER B]
+      Canonical Tyrsenian-framework readings of the 20 most translatable inscriptions, with per-word confidence.
+
+CONTRADICTIONS BETWEEN ANALYSES
+----------------------------------------------------------------------
+
+* Round 22 ML vs Round 29 ml_revalidation: who wins, Lemnian or Etruscan?
+    Round 22 ml_family_classifier reported Lemnian as Linear A's nearest
+    neighbour in 90.2% of bootstrap resamples (cosine on the 28-d
+    phonotactic feature vector). Round 29 ml_revalidation re-ran the
+    comparison under SIX different methodologies: Etruscan came first in
+    5/6 methods and Lemnian first in only 1/6, while Eteocretan was
+    robustly in the top-3 of 7/7 methods. The headline 'Tyrsenian-areal'
+    answer is preserved either way; what changes is which Tyrsenian
+    language is the closest match. Resolution: report ml_revalidation's
+    Etruscan-first ordering, and treat the Round 22 Lemnian rank-1 as a
+    feature-pipeline artefact.
+
+* Round 27 anatolian_substrate_test vs Round 28 anatolian_bayesian_revalidation
+    Round 27 anatolian_substrate_test ran a HEURISTIC log-evidence ledger
+    over a custom-weighted set of pieces, and reported H_AS
+    (Anatolian-substrate) > H_TYRS (Tyrsenian-areal) > H_ISO. Round 28
+    anatolian_bayesian_revalidation re-ran the formal Round 25
+    sequential-Bayes framework with H_AS added as a new hypothesis and the
+    morphological-typology test included as an explicit evidence piece
+    (Hattic prefix-dominant; LA suffix-dominant), and found H_TYRS still
+    dominant at ~97%, with H_AS a residual. The Round 28 result is the
+    formal computation; the Round 27 heuristic is now SUPERSEDED.
+
+* Round 30 H_NEO vs Round 22 H_AREA
+    Round 22 (ml_family_classifier + bayesian_family_inference)
+    established 'Tyrsenian-areal' as the modal posterior at ~94%. Round 26
+    sound_correspondences_test then killed GENETIC Tyrsenian (rules fail
+    the comparative method). Round 26 divergence_dating quantified what
+    genetic Tyrsenian would imply if true: a common ancestor 7500-10000
+    ya. Round 30 neolithic_substrate_test takes the natural next step:
+    rather than describing LA as Tyrsenian-areal (a label inherited from
+    Iron-Age Italy), it reframes both LA and Tyrsenian as descendants of a
+    common NEOLITHIC AEGEAN substrate carried by the first Anatolian
+    farmers. H_NEO does not refute H_AREA - it explains WHY H_AREA is
+    true. Practically: cite neolithic_substrate_test for the deepest
+    claim, bayesian_family_inference for the formal posterior, and
+    ml_revalidation for the phonotactic clustering.
+
+* sign301_joreading vs sign301_brute_force
+    sign301_joreading claims *301=JO at 70-80%; sign301_brute_force ranks
+    JO 2nd behind the negative-control TI. Resolution: *301 = JO is the
+    best gap-filling candidate but evidence is modest (4-5/10).
+
+* deep_word_paradigm vs significance_testing D2
+    Productive-stem count fails Holm-Bonferroni (p=0.054). 'Productive
+    morphology' claim is plausible but not proven by this statistic.
+
+* etruscan_comparison / vocabulary_expansion vs significance_testing C1
+    The 24/88 Etruscan match rate is indistinguishable from random CV
+    (p=0.85). Cite specific cognates as plausible; do NOT cite the count
+    as evidence.
+
+* formula_significance vs significance_testing D1
+    '100% coherence' has p=0.004 (binomial) but Fisher's p=0.14; n=4 is
+    underpowered.
+
+
+TIER A (Definitive) - 13 analyses
+======================================================================
+
+improved_parser  [R=10 C=10 Rep=10 impact=50]
+  Round added: 2    Status: STILL_RELEVANT
+  Purpose:     KU-RO arithmetic verification on tablets
+  Key finding: KU-RO = 'total' is arithmetically PROVEN: 6/25 simple tablets verify exactly, p=0.001.
+  Notes:       The strongest single piece of evidence in the project.
+
+numeric_systems  [R=10 C=10 Rep=10 impact=50]
+  Round added: 4    Status: STILL_RELEVANT
+  Purpose:     Integers, fractions, metrology
+  Key finding: 1297 integers, 292 fractions; mixed base-10 + base-60 metrology fully understood. Max attested: 3000.
+
+commodity_grades  [R=9 C=10 Rep=10 impact=48]
+  Round added: 14    Status: STILL_RELEVANT
+  Purpose:     OLE/GRA/VIN grade hierarchies
+  Key finding: OLE oil hierarchy +U > +DI > +MI > +KI > +E; all major commodities have known meanings.
+
+comprehensive_glossary  [R=8 C=10 Rep=10 impact=46]
+  Round added: 20    Status: STILL_RELEVANT
+  Purpose:     5-tier definitive Minoan glossary
+  Key finding: 71 entries spanning Confirmed (13) to Functional (22). ~65% of corpus tokens covered.
+  Notes:       The single most useful reference document for reading any Linear A inscription.
+  Redundant:   vocabulary_synthesis, vocabulary_expansion
+
+lb_continuity_audit  [R=9 C=9 Rep=10 impact=46]
+  Round added: 29    Status: STILL_RELEVANT
+  Purpose:     Linear A -> Linear B vocabulary continuity (Round 29)
+  Key finding: Quantifies LA->LB inheritance: high for toponyms (~30-50%) and divine names (~40%), low for admin titles (~5-10%); supports H_SUBSTRATE over H_REPLACE.
+
+significance_testing  [R=10 C=8 Rep=10 impact=46]
+  Round added: 20    Status: STILL_RELEVANT
+  Purpose:     Holm/BH-FDR-corrected p-values
+  Key finding: 8 of 14 claims survive BH-FDR. KU-RO arithmetic, Phaistos sign-02, hapax ratio, Pre-Greek, NA-SI all robust. Etruscan 24/88 lexical FAILS (p=0.85).
+
+final_bayesian_synthesis  [R=9 C=8 Rep=10 impact=44]
+  Round added: 30    Status: STILL_RELEVANT
+  Purpose:     Final formal Bayesian synthesis (Round 30)
+  Key finding: 11-way categorical with H_NEO added; ~25 evidence pieces; Kolmogorov sequential update. Tests whether H_NEO outperforms H2_Tyrsenian-areal under formal Bayes; resolves competing-vs-hierarchical relationship between H2 and H9.
+  Notes:       The formal-Bayes companion to neolithic_substrate_test (whose log-ledger was heuristic).
+
+ml_revalidation  [R=9 C=8 Rep=10 impact=44]
+  Round added: 29    Status: STILL_RELEVANT
+  Purpose:     Six-method ML revalidation (Round 29)
+  Key finding: Etruscan first in 5/6 methods; Eteocretan in top-3 of 7/7. Tyrsenian areal robust across feature pipelines.
+  Notes:       Updates Round 22: under more methods, ETRUSCAN edges Lemnian as nearest neighbour. Eteocretan robustly in top-3.
+  Contradicts: ml_family_classifier
+
+red_team_review  [R=10 C=8 Rep=8 impact=44]
+  Round added: 20    Status: STILL_RELEVANT
+  Purpose:     Adversarial reality-check on every claim
+  Key finding: 'Minoan = Tyrsenian' headline demoted to 3-4/10. Many specific cognates pass within-corpus null but fail random-language null.
+
+sound_correspondences_test  [R=10 C=7 Rep=10 impact=44]
+  Round added: 26    Status: STILL_RELEVANT
+  Purpose:     Adversarial sound-rule rigor test (Round 26)
+  Key finding: Genetic-Tyrsenian sound rules FAIL the comparative method's regularity test. Genetic claim must be downgraded; areal stands.
+  Notes:       The single most decisive negative result of the project: kills genetic Tyrsenian.
+
+bayesian_family_inference  [R=8 C=8 Rep=10 impact=42]
+  Round added: 25    Status: STILL_RELEVANT
+  Purpose:     Formal Bayesian aggregation over hypotheses
+  Key finding: P(Tyrsenian-areal) = 94.26%, P(Tyrsenian-genetic) = 2.64%, P(Isolate) = 3.10%. Areal-typological reading dominates.
+
+ml_family_classifier  [R=8 C=7 Rep=10 impact=40]
+  Round added: 22    Status: STILL_RELEVANT
+  Purpose:     Vocabulary-free phonotactic classifier (Round 22)
+  Key finding: Linear A closest to Tyrsenian (Eteocretan/Lemnian) in 90-100% of bootstrap resamples; Hurrian last 10/10. Phonotactic only.
+  Notes:       Round 22 said Lemnian rank-1 (90.2% cosine).  Re-validated and refined by Round 29 ml_revalidation.
+
+neolithic_substrate_test  [R=8 C=8 Rep=8 impact=40]
+  Round added: 30    Status: STILL_RELEVANT
+  Purpose:     Neolithic Aegean substrate hypothesis (Round 30)
+  Key finding: Unifying H_NEO model: LA is the last administrative witness of a 7000 BCE Anatolian-Neolithic substrate that also seeded Pre-Greek and (~later) Tyrsenian. Compatible with all surviving evidence.
+  Notes:       Supersedes the Round 22 Tyrsenian-as-areal label by reframing it: Tyrsenian-Aegean-Anatolian areal continuum is itself the observable surface of an older Neolithic substrate.
+
+
+TIER B (Strong support) - 72 analyses
+======================================================================
+
+hagia_triada_archive  [R=9 C=9 Rep=10 impact=46]
+  Round added: 25    Status: STILL_RELEVANT
+  Purpose:     HT archive systemic study (Round 25)
+  Key finding: Comprehensive HT archive analysis: 147+ tablets, scribal topology, commodity flows, place-name network.
+
+place_network  [R=10 C=8 Rep=10 impact=46]
+  Round added: 15    Status: STILL_RELEVANT
+  Purpose:     Inter-tablet place-name overlap
+  Key finding: HT 86/95 share 6 place names = same district, different records (assessments vs receipts).
+
+anatolian_bayesian_revalidation  [R=9 C=8 Rep=10 impact=44]
+  Round added: 28    Status: STILL_RELEVANT
+  Purpose:     Formal Bayesian re-test of H_AS (Round 28)
+  Key finding: Re-runs Round 25 framework with H_AS added; H_TYRS still wins (~97%) under formal Bayes; H_AS posterior negligible. Morphological-typology mismatch with Hattic is decisive.
+  Notes:       Refutes Round 27 anatolian_substrate_test heuristic ledger.
+  Contradicts: anatolian_substrate_test
+
+eteocretan_full_audit  [R=9 C=9 Rep=8 impact=44]
+  Round added: 30    Status: STILL_RELEVANT
+  Purpose:     Eteocretan full audit (Round 30)
+  Key finding: Full Eteocretan corpus encoded; bidirectional bridge dictionary; Dreros 1 bilingual anchored. Eteocretan = late descendant of Minoan strongly supported.
+
+keftiu_deep_extraction  [R=8 C=9 Rep=10 impact=44]
+  Round added: 30    Status: STILL_RELEVANT
+  Purpose:     Keftiu Egyptian-Aegean extraction (Round 30)
+  Key finding: Exhaustive Egyptian-to-LA transliteration table from 4 Keftiu sources; multiple confirmed phonetic targets for LA words.
+
+knowledge_graph  [R=9 C=8 Rep=10 impact=44]
+  Round added: 29    Status: STILL_RELEVANT
+  Purpose:     Project knowledge graph (Round 29)
+  Key finding: Unified graph linking 130+ analyses: WORD/INSCRIPTION/SITE/COMMODITY/HYPOTHESIS/EVIDENCE/DEITY nodes and edges; HTML visualisation included.
+
+ligature_analysis  [R=9 C=8 Rep=10 impact=44]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     Logogram ligatures and grade systems
+  Key finding: 142 ligature types, 439 tokens; OLE/GRA/VIN/VIR systems mapped.
+
+linear_b_parallel  [R=9 C=8 Rep=10 impact=44]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     Linear A <-> Linear B vocabulary overlap
+  Key finding: 37/175 LB words match LA; place names + Athena confirmed; admin-title innovations Greek-only.
+
+new_lexical_hypotheses  [R=8 C=9 Rep=10 impact=44]
+  Round added: 29    Status: STILL_RELEVANT
+  Purpose:     Tier-3 lexical expansion: 30 new hypotheses (Round 29)
+  Key finding: 30 new lexical hypotheses tested; ~12 STRONG/MODERATE; consolidated vocabulary database becomes Tier-3 reference.
+
+tablet_pairs  [R=10 C=7 Rep=10 impact=44]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     Tablet-pair vocabulary overlap
+  Key finding: 11 pairs share 3+ words; HT 86/95 grain district aligns.
+
+tablet_translations  [R=9 C=9 Rep=8 impact=44]
+  Round added: 15    Status: STILL_RELEVANT
+  Purpose:     Concrete reading examples (admin tablets)
+  Key finding: 6 arithmetic verifications; name networks; place geography. Concrete reading examples.
+
+trade_network  [R=9 C=8 Rep=10 impact=44]
+  Round added: 30    Status: STILL_RELEVANT
+  Purpose:     Bronze Age Minoan trade reconstruction (Round 30)
+  Key finding: Internal Cretan + overseas networks; commodity origins; supply chains; HT 86/95 grain district reconstructed.
+
+bilingual_search  [R=8 C=8 Rep=10 impact=42]
+  Round added: 27    Status: STILL_RELEVANT
+  Purpose:     Comprehensive bilingual evidence audit (Round 27)
+  Key finding: Catalogues every quasi-bilingual: Linear B homomorphy, Egyptian Keftiu, overseas inscriptions, CM-Ugarit; scored for usefulness.
+
+build_visualizations  [R=10 C=6 Rep=10 impact=42]
+  Round added: 27    Status: STILL_RELEVANT
+  Purpose:     Seven HTML visualisations (Round 27)
+  Key finding: Self-contained dashboards: Zipf, site-network, morphology explorer, timeline, commodity-flow Sankey, formula alignment, search.
+
+data_validation  [R=10 C=6 Rep=10 impact=42]
+  Round added: 27    Status: STILL_RELEVANT
+  Purpose:     Corpus QA + sensitivity test (Round 27)
+  Key finding: Cross-validates lineara.xyz against lineara2 + Younger; sensitivity test for top-5 must-read claims.
+
+etruscan_head_to_head  [R=9 C=7 Rep=10 impact=42]
+  Round added: 25    Status: STILL_RELEVANT
+  Purpose:     Etruscan head-to-head 100% bootstrap
+  Key finding: Etruscan typologically closest reference (100% bootstrap) but gap to random control much smaller than to a real language pair. WEAK AREAL.
+
+fraction_contexts  [R=10 C=6 Rep=10 impact=42]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     Fraction logograms by commodity
+  Key finding: 292 fraction tokens; 1/2 dominant universally; 1/16 and 1/60 for high-value commodities.
+
+gazetteer  [R=9 C=7 Rep=10 impact=42]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     Place-name database
+  Key finding: Place-name database with Linear B cross-references and findspots.
+
+hattic_deep  [R=9 C=7 Rep=10 impact=42]
+  Round added: 28    Status: STILL_RELEVANT
+  Purpose:     Hattic deep dedicated investigation (Round 28)
+  Key finding: Morphological-typology mismatch is fatal: Hattic prefix-dominant, LA suffix-dominant. Hattic LEXICAL hits do not survive when typology is added.
+
+minoan_religion_synthesis  [R=8 C=8 Rep=10 impact=42]
+  Round added: 30    Status: STILL_RELEVANT
+  Purpose:     Corpus-driven Minoan religion synthesis (Round 30)
+  Key finding: 7-section reconstruction of the Minoan religious system: divine names with confidence ratings, sites, libation formula, LB+Greek continuity, Anatolian/Hurrian parallels, scale.
+
+morphology_strip  [R=8 C=8 Rep=10 impact=42]
+  Round added: 14    Status: STILL_RELEVANT
+  Purpose:     Affix-stripping and ritual/admin contrast
+  Key finding: 20% of word tokens carry a recognised suffix; 17% a prefix. Ritual texts 2x more suffixed than admin.
+
+summary_statistics  [R=10 C=6 Rep=10 impact=42]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     High-level corpus statistics
+  Key finding: 1721 inscriptions, 8600 tokens, 974 unique multi-syl words, 66% glossary coverage.
+
+syntax_patterns  [R=9 C=7 Rep=10 impact=42]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     Line-level admin syntax
+  Key finding: 138 line patterns; WLN (Word + Logogram + Number) is the canonical admin entry.
+
+top20_readings  [R=7 C=10 Rep=8 impact=42]
+  Round added: 27    Status: STILL_RELEVANT
+  Purpose:     Top-20 inscriptions: definitive readings (Round 27)
+  Key finding: Canonical Tyrsenian-framework readings of the 20 most translatable inscriptions, with per-word confidence.
+
+tyrsenian_evidence_aggregation  [R=7 C=10 Rep=8 impact=42]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     Prosecutorial Tyrsenian case-file
+  Key finding: 3 Very-Strong + 15 Strong + 9 Moderate + 3 Suggestive + 3 Weakness lines.
+
+a_ta_i_301_wa_ja  [R=7 C=8 Rep=10 impact=40]
+  Round added: 28    Status: STILL_RELEVANT
+  Purpose:     Dedicated A-TA-I-*301-WA-JA investigation (Round 28)
+  Key finding: 16 attestations catalogued; segmentation favours [PFX]+[CORE]+[SFX] divine-name reading over verb conjugation. Best fit: Tyrsenian theonym + case.
+
+cross_script_signs  [R=8 C=7 Rep=10 impact=40]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     AB shared signs vs A-only signs
+  Key finding: AB signs inherit Linear B values; A-only signs fill the LB gaps.
+
+divergence_dating  [R=7 C=8 Rep=10 impact=40]
+  Round added: 26    Status: STILL_RELEVANT
+  Purpose:     Tyrsenian-Minoan divergence dating (Round 26)
+  Key finding: If Tyrsenian-Minoan are related, common ancestor must be 7500-10000 ya. Time depth motivates Round 30 H_NEO.
+
+formula_sequence_mining  [R=9 C=6 Rep=10 impact=40]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     Repeated 2-/3-grams in libation formula
+  Key finding: 15 repeated 2-grams, 3 repeated 3-grams across distinct inscriptions.
+
+fragment_reconstruction  [R=8 C=7 Rep=10 impact=40]
+  Round added: 25    Status: STILL_RELEVANT
+  Purpose:     Damage-position fragment reconstruction (Round 25)
+  Key finding: Reconstruction of damaged signs by intra-word and bigram pattern matching; confidence-scored candidates.
+
+personal_name_structure  [R=8 C=7 Rep=10 impact=40]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     Onomastic morphology
+  Key finding: 476 candidate names; -NA gentilicium pattern matches Etruscan style.
+
+personal_names_etymology  [R=7 C=8 Rep=10 impact=40]
+  Round added: 30    Status: STILL_RELEVANT
+  Purpose:     Top-30 personal-name etymologies (Round 30)
+  Key finding: Five-test etymological audit: ~12 names with multiple-test hits; -NA gentilicium pattern + Anatolian/Etruscan elements both present.
+
+pertinentive_network  [R=8 C=7 Rep=10 impact=40]
+  Round added: 15    Status: STILL_RELEVANT
+  Purpose:     -SI suffix network
+  Key finding: 36 -SI tokens, 28 stems; -SI/-TI alternation parallels Etruscan pertinentive/locative.
+
+place_suffixes  [R=8 C=7 Rep=10 impact=40]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     Toponym suffix profiles
+  Key finding: 32 place candidates; -TO, -SU, -TA, -NA match pre-Greek toponym endings.
+
+prefix_paradigm  [R=8 C=7 Rep=10 impact=40]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     Productive-prefix paradigm
+  Key finding: 53 productive stems with 2+ prefixes; U-NA-/U-NA-RU- extension on KA-NA.
+
+scribe_analysis  [R=9 C=6 Rep=10 impact=40]
+  Round added: 15    Status: STILL_RELEVANT
+  Purpose:     Scribal hands and specialisation
+  Key finding: 102 scribes; 51 substantive; 42 spelling variants; 3 commodity specialists.
+
+translatability_index  [R=8 C=7 Rep=10 impact=40]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     Triage tool: most-translatable inscriptions
+  Key finding: 1675 inscriptions ranked; 31 fully translatable (score=1.0).
+
+vocabulary_synthesis  [R=7 C=9 Rep=8 impact=40]
+  Round added: 16    Status: STILL_RELEVANT
+  Purpose:     Mid-project vocabulary census
+  Key finding: 66.4% corpus coverage; 434 personal names identified by position.
+
+bigram_transitions  [R=9 C=5 Rep=10 impact=38]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     Phonotactic bigram inventory
+  Key finding: 795 distinct bigrams; PMI + phonotactic constraint analysis.
+
+cretan_hieroglyphic_deep  [R=7 C=7 Rep=10 impact=38]
+  Round added: 28    Status: STILL_RELEVANT
+  Purpose:     Cretan Hieroglyphic deep cross-script (Round 28)
+  Key finding: CH and LA share ~20% of signs; CH likely the immediate parent script (~2100-1700 BCE); Arkalochori axe is the bridge artefact.
+
+deep_word_paradigm  [R=6 C=8 Rep=10 impact=38]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     Triple-affix productive stems
+  Key finding: 9 productive stems with 3+ affix combinations (KA-NA, *301, SA-SA-RA, etc.).
+
+full_translation_HT31  [R=7 C=8 Rep=8 impact=38]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     Detailed parse of HT31 vessel inventory
+  Key finding: ~65% of HT31 readable: vessel inventory at PU-KO 'tower/warehouse', 3000 *815-PATAQE storage units.
+
+semantic_fields  [R=8 C=6 Rep=10 impact=38]
+  Round added: 15    Status: STILL_RELEVANT
+  Purpose:     Semantic-field exclusivity
+  Key finding: 39.5% semantic coverage; Grain:47, Oil:14, Wine:27, Personnel:28 exclusive words.
+
+site_signature  [R=8 C=6 Rep=10 impact=38]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     Site-level register profiles
+  Key finding: 12 sites profiled; ritual (-ME/-JA) vs admin (-SI/-TI) suffix profiles differ.
+
+verb_paradigms_deep  [R=7 C=7 Rep=10 impact=38]
+  Round added: 27    Status: STILL_RELEVANT
+  Purpose:     Structural verb-paradigm hunt (Round 27)
+  Key finding: VSO-clause first-position scan; A-TA-I-*301-WA-JA paradigm scored highest as a verb candidate (score 56).
+
+deity_identification  [R=6 C=8 Rep=8 impact=36]
+  Round added: 27    Status: STILL_RELEVANT
+  Purpose:     Deep deity identification (Round 27)
+  Key finding: Specific identifications proposed: SA-SA-RA-ME = the Lady (Asasara/Ishassara), KA-NA = wine-god/dadekum, *301 male sky-god.
+
+etruscan_dedicatory  [R=6 C=8 Rep=8 impact=36]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     Slot-for-slot Etruscan dedication parallel
+  Key finding: 15 Etruscan dedications; 7 structural isomorphisms with Linear A libation formula.
+
+exotic_families_test  [R=8 C=5 Rep=10 impact=36]
+  Round added: 28    Status: STILL_RELEVANT
+  Purpose:     Kassite/NEC/Elamite/Sumerian/Med exploratory sweep (Round 28)
+  Key finding: All 5 exotic families fail basic vocab and morphology tests; H_TYRS posterior unchanged.
+
+ht117_deep  [R=7 C=7 Rep=8 impact=36]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     HT117 case study
+  Key finding: 17 entries, 5 cross-tablet; MA-KA-RI-TE = Etruscan maru.
+
+khania_corpus  [R=8 C=5 Rep=10 impact=36]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     Khania regional lexicon
+  Key finding: Site-specific lexicon and scribal pattern.
+
+phaistos_disc  [R=8 C=5 Rep=10 impact=36]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     Phaistos Disc distributional analysis
+  Key finding: Sign 02 word-initial 19/19 (p=2e-14, BH-FDR survives). 7 exact repeats. Form A/B + closing KI-TI colophon.
+
+phaistos_disc_deep  [R=8 C=5 Rep=10 impact=36]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     Extended Phaistos Disc analysis
+  Key finding: Extended distributional + paradigm analysis of the Disc; corroborates phaistos_disc.
+  Redundant:   phaistos_disc
+
+re_suffix_analysis  [R=7 C=6 Rep=10 impact=36]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     -RE suffix grammatical role
+  Key finding: 44 -RE words; likely dative/genitive II, matching Etruscan -e/-ra.
+
+sasara_investigation  [R=6 C=8 Rep=8 impact=36]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     SA-SA-RA = 'Lady'
+  Key finding: SA-SA-RA = Anatolian-Luwian ishasara 'Lady'; a TITLE, not a name.
+
+silver_pin_KNZf31  [R=7 C=7 Rep=8 impact=36]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     KN Zf 31 silver pin (Hymn/catalogue)
+  Key finding: Longest non-tablet inscription. 3 -KE past-tense verbs. Hymn/catalogue genre.
+
+syllabary_gaps  [R=7 C=6 Rep=10 impact=36]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     Syllabary-completion candidates
+  Key finding: JO, QO, WU, ZI gaps identified; *301 -> JO is the strongest candidate.
+
+tyrsenian_translations  [R=6 C=8 Rep=8 impact=36]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     Skeleton readings of the libation formula
+  Key finding: Skeleton readings (~30% lexical) of selected libation and admin texts; HT13 arithmetic confirms KU-RO.
+
+vasconic_european_test  [R=7 C=6 Rep=10 impact=36]
+  Round added: 30    Status: STILL_RELEVANT
+  Purpose:     Vasconic / Old-European substrate test (Round 30)
+  Key finding: Tests H_NEO's prediction that Linear A should show signal with Vasconic (Basque), Iberian, Tartessian and Krahe's Old-European hydronymy.  Lazaridis 2022 ancient-DNA evidence cited.
+
+zakros_corpus  [R=8 C=5 Rep=10 impact=36]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     Zakros regional lexicon
+  Key finding: Zakros lexicon and admin pattern.
+
+admin_tyrsenian  [R=6 C=6 Rep=10 impact=34]
+  Round added: 15    Status: STILL_RELEVANT
+  Purpose:     Admin-vocabulary Tyrsenian comparison
+  Key finding: SI-KA = 'inscribed' (Etr. zic-a), 6x on nodules - strongest single match.
+
+etruscan_comparison  [R=6 C=7 Rep=8 impact=34]
+  Round added: 14    Status: STILL_RELEVANT
+  Purpose:     Tyrsenian morphology stress-test
+  Key finding: Tyrsenian beats Hurrian on every morphological test; lexical evidence weak.
+
+formula_full_translation  [R=6 C=7 Rep=8 impact=34]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     IOZa2 reading attempt
+  Key finding: ~70% structural parse, ~25% lexical fill on IOZa2.
+
+inked_inscriptions_deep  [R=7 C=6 Rep=8 impact=34]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     Zc inked vessels palaeography
+  Key finding: Detailed treatment of Zc inked vessels and palaeography parallels.
+
+metal_inscriptions  [R=7 C=6 Rep=8 impact=34]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     Metal votives (Mother-Goddess cult)
+  Key finding: 7 inscriptions; female Mother-Goddess cult confirmed in metal votives.
+
+tyrsenian_formula  [R=6 C=7 Rep=8 impact=34]
+  Round added: 15    Status: STILL_RELEVANT
+  Purpose:     Form A/B alternation typology
+  Key finding: Form A=dedicatory, Form B=locative; Pyrgi-tablet structural parallel.
+
+formula_significance  [R=5 C=6 Rep=10 impact=32]
+  Round added: 12    Status: STILL_RELEVANT
+  Purpose:     Form A/B coherence test
+  Key finding: Form A/B coherence raw p=0.004 (n=4 underpowered, Fisher p=0.14).
+
+open_exploration  [R=6 C=6 Rep=8 impact=32]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     Incidental observations sweep
+  Key finding: 14 incidental observations; archive-specific words at HT-Portico-11; A-TA-I-*301-WA-E variant.
+
+scribe_dialect_patterns  [R=7 C=4 Rep=10 impact=32]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     Scribe-level spelling preferences
+  Key finding: PA/PA2/PA3, RA/RA2 preferences differ by scribe; weak evidence for scribal schools.
+
+verb_identification  [R=5 C=7 Rep=8 impact=32]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     First-pass verb-paradigm hunt
+  Key finding: U-NA-(RU-)KA-NA- with -SI/-TI/-JA-SI is the strongest verb-like paradigm; -KE next-best preterite.
+
+kana_investigation  [R=5 C=6 Rep=8 impact=30]
+  Round added: 15    Status: STILL_RELEVANT
+  Purpose:     KA-NA divine-name candidate
+  Key finding: 13 inscriptions, 10 ritual; KA-NA at minimum a ritual term, plausibly a divine name/epithet.
+
+thera_deep  [R=6 C=5 Rep=8 impact=30]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     Thera pre-eruption inscriptions
+  Key finding: 18 inscriptions pre-1628 BCE; KA-A-SI-TE possibly = later Greek kassiteros 'tin'.
+
+vocabulary_expansion  [R=4 C=6 Rep=10 impact=30]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     Vocabulary expansion candidates
+  Key finding: 5 exact + 5 substring matches; TU-RU-SA, A-RA, PA-RE added as candidates.
+
+
+TIER C (Methodology) - 38 analyses
+======================================================================
+
+build_dashboard_v2  [R=10 C=6 Rep=10 impact=42]
+  Round added: 25    Status: STILL_RELEVANT
+  Purpose:     Second-generation dashboard
+  Key finding: Second-generation dashboard with knowledge_graph integration.
+  (no _results.txt on disk)
+
+build_grammar  [R=10 C=6 Rep=10 impact=42]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     Build MINOAN_GRAMMAR.md
+  Key finding: Parses paradigm files and emits a formal grammar reference.
+  (no _results.txt on disk)
+
+build_report_pdf  [R=10 C=6 Rep=10 impact=42]
+  Round added: 29    Status: STILL_RELEVANT
+  Purpose:     Build distribution-ready REPORT.* (Round 29)
+  Key finding: Concatenates README, FINDINGS, WHITE_PAPER, GRAMMAR, glossary, CONCLUSIONS, MASTER_INDEX into REPORT.md/.html/.pdf.
+
+meta_analysis  [R=10 C=6 Rep=10 impact=42]
+  Round added: 26    Status: SUPERSEDED
+  Purpose:     Meta-analysis v1 (Round 26)
+  Key finding: First-generation meta-analysis with manual catalogue and tier ranking.
+  Superseded:  meta_analysis_v2
+
+meta_analysis_v2  [R=10 C=6 Rep=10 impact=42]
+  Round added: 30    Status: STILL_RELEVANT
+  Purpose:     Meta-analysis v2 (Round 30 refresh)
+  Key finding: Round 30 refresh of the master index, timeline, and tier ranking; supersedes meta_analysis v1.
+
+af_structural_network  [R=9 C=6 Rep=10 impact=40]
+  Round added: 2    Status: STILL_RELEVANT
+  Purpose:     Tablet structure + word co-occurrence
+  Key finding: Tablet structure header/entry/total + word co-occurrence network.
+  (no _results.txt on disk)
+
+b_statistical_profile  [R=10 C=5 Rep=10 impact=40]
+  Round added: 2    Status: STILL_RELEVANT
+  Purpose:     Vowel/consonant/word-length stats
+  Key finding: a=40%, o=6% vowel distribution; consonant frequency; word length.
+  (no _results.txt on disk)
+
+build_dashboard  [R=10 C=5 Rep=10 impact=40]
+  Round added: 21    Status: SUPERSEDED
+  Purpose:     First-generation HTML dashboard
+  Key finding: First-pass HTML dashboard.
+  Superseded:  build_dashboard_v2
+  (no _results.txt on disk)
+
+comparative_method  [R=10 C=5 Rep=10 impact=40]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     Ringe / Campbell / Nichols rigor tests
+  Key finding: 4/6 comparative-method tests pass, 2/6 fail (basic vocab + cognate count). Verdict: 'probable Tyrsenian affinity'.
+
+conclusions  [R=10 C=5 Rep=10 impact=40]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     Build CONCLUSIONS.md
+  Key finding: Builds calibrated conclusions document.
+  (no _results.txt on disk)
+
+damage_uncertainty  [R=10 C=5 Rep=10 impact=40]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     Damage-state corpus profile
+  Key finding: 102 pristine, 17 heavily damaged, 78 best study targets.
+
+sign301_analysis  [R=10 C=5 Rep=10 impact=40]
+  Round added: 14    Status: STILL_RELEVANT
+  Purpose:     *301 distributional profile
+  Key finding: *301 is 4th most frequent sign (290x); 82% standalone on nodules.
+  (no _results.txt on disk)
+
+admin_vs_ritual_vocab  [R=9 C=5 Rep=10 impact=38]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     Register contrast (admin vs ritual)
+  Key finding: 584 admin-only vs 184 ritual-only words; register differentiation confirmed.
+
+final_report  [R=10 C=4 Rep=10 impact=38]
+  Round added: 21    Status: SUPERSEDED
+  Purpose:     Final-report builder (Round 21)
+  Key finding: Builds FINAL_REPORT.md.
+  Superseded:  build_report_pdf
+  (no _results.txt on disk)
+
+hapax_contexts  [R=10 C=4 Rep=10 impact=38]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     Hapax-token contexts
+  Key finding: 835 hapax (83.9% of vocabulary) - extreme agglutinative or extreme corpus-incompleteness.
+
+hypothesis_scorecard  [R=8 C=7 Rep=8 impact=38]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     Multi-hypothesis falsifiability scorecard
+  Key finding: Tyrsenian best-falsifiable (24/35); Isolate trivially highest (30/35); Hurrian/Semitic/IE rejected.
+
+master_index  [R=10 C=4 Rep=10 impact=38]
+  Round added: 21    Status: SUPERSEDED
+  Purpose:     Master-index builder (Round 21)
+  Key finding: Original master-index builder for all results.txt files.
+  Superseded:  meta_analysis, meta_analysis_v2
+  (no _results.txt on disk)
+
+overseas_inscriptions  [R=9 C=5 Rep=10 impact=38]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     Overseas LA inscription survey
+  Key finding: Geographic survey of LA exports (Thera, Kea, mainland).
+
+quantity_histogram  [R=10 C=4 Rep=10 impact=38]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     Numeric-value histograms
+  Key finding: 87.7% of quantities are round numbers; decimal + base-5 dominance.
+
+swadesh_comparison  [R=10 C=4 Rep=10 impact=38]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     Multi-language Swadesh test
+  Key finding: Multi-sign matches: 0/149 across 5 languages. NULL RESULT - admin corpus genuinely lacks basic vocab.
+
+tablet_side_comparison  [R=9 C=5 Rep=10 impact=38]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     Recto/verso-style comparisons
+  Key finding: 74 tablet pairs; same-commodity format dominant.
+
+update_findings  [R=10 C=4 Rep=10 impact=38]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     Update FINDINGS.md from results
+  Key finding: Refreshes FINDINGS.md from result files.
+  (no _results.txt on disk)
+
+word_frequency_deep  [R=10 C=4 Rep=10 impact=38]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     Deep word-frequency analysis
+  Key finding: 880 unique multi-syl word types; 78% hapax (extraordinarily high).
+
+c_libation_formula  [R=7 C=7 Rep=8 impact=36]
+  Round added: 2    Status: STILL_RELEVANT
+  Purpose:     First-pass libation-formula segmentation
+  Key finding: 36 formula inscriptions segmented into 6 positions; Form A/B alternation discovered here.
+  (no _results.txt on disk)
+
+corpus_index  [R=10 C=3 Rep=10 impact=36]
+  Round added: 24    Status: STILL_RELEVANT
+  Purpose:     Index file builder + validator
+  Key finding: Builds inscription/word/scribe indexes consumed by everything downstream.
+
+d_substrate_matching  [R=8 C=6 Rep=8 impact=36]
+  Round added: 2    Status: STILL_RELEVANT
+  Purpose:     Pre-Greek substrate matching
+  Key finding: 259 Pre-Greek etyma tested; 21 strong matches with semantic context (FDR-survives, p=8.9e-08).
+  (no _results.txt on disk)
+
+information_theoretic  [R=9 C=4 Rep=10 impact=36]
+  Round added: 24    Status: STILL_RELEVANT
+  Purpose:     Information-theoretic complexity metrics
+  Key finding: Bigram entropy, mutual information, and complexity metrics for Linear A.
+
+negative_space  [R=9 C=4 Rep=10 impact=36]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     What is conspicuously ABSENT
+  Key finding: Inventory of expected-but-absent items (Etruscan numbers, deity names).
+
+other_Aonly_signs  [R=9 C=4 Rep=10 impact=36]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     *306-*308, *315, *810 distribution
+  Key finding: Distributional profiles of the rare A-only signs.
+
+overnight_log  [R=10 C=3 Rep=10 impact=36]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     Overnight-run logger
+  Key finding: Runs analyses overnight and timestamps results.
+  (no _results.txt on disk)
+
+query_corpus  [R=10 C=3 Rep=10 impact=36]
+  Round added: 24    Status: STILL_RELEVANT
+  Purpose:     Corpus query CLI utility
+  Key finding: Helper script for ad-hoc corpus queries.
+  (no _results.txt on disk)
+
+reduplication_compounding  [R=8 C=5 Rep=10 impact=36]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     Reduplicated stems + compounds
+  Key finding: Catalogue of reduplicated stems and compound forms.
+
+unsupervised_clustering  [R=8 C=5 Rep=10 impact=36]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     Unsupervised word clustering
+  Key finding: Clusters identify case-paradigm members and personal-name shapes.
+
+temporal_variation  [R=8 C=4 Rep=10 impact=34]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     Period-by-period variation
+  Key finding: 5 periods with 10+ inscriptions; LMIB dominates; late POZc1 outlier.
+
+testable_predictions  [R=8 C=4 Rep=10 impact=34]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     Falsifiable predictions catalogue
+  Key finding: Catalogues what NEW evidence would confirm or refute the framework.
+
+textile_vocabulary  [R=7 C=5 Rep=10 impact=34]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     TELA/textile candidate vocab
+  Key finding: TELA-class compounds and likely textile terms.
+
+script_form_comparison  [R=8 C=4 Rep=8 impact=32]
+  Round added: 24    Status: STILL_RELEVANT
+  Purpose:     Sign-shape variation across scribes
+  Key finding: Sign-shape variation across scribes and periods.
+
+anatolian_substrate_test  [R=4 C=5 Rep=8 impact=26]
+  Round added: 27    Status: SUPERSEDED
+  Purpose:     Anatolian substrate heuristic ledger (Round 27)
+  Key finding: Heuristic log-evidence ledger reported H_AS > H_TYRS - REFUTED by formal Bayesian re-test in Round 28.
+  Notes:       Important methodological lesson: heuristic ad-hoc weighting can mislead.  Formal Bayesian update reverses the conclusion.
+  Superseded:  anatolian_bayesian_revalidation
+
+
+TIER D (Refutation) - 8 analyses
+======================================================================
+
+hurrian_comparison  [R=9 C=6 Rep=10 impact=40]
+  Round added: 2    Status: STILL_RELEVANT
+  Purpose:     Hurrian phonology/morphology/lexicon test
+  Key finding: 8 tests: phonology/morphology compatible BUT lexicon + numbers REFUTE Hurrian.
+  (no _results.txt on disk)
+
+number_words  [R=10 C=5 Rep=10 impact=40]
+  Round added: 14    Status: STILL_RELEVANT
+  Purpose:     Hurrian + Etruscan number-word test
+  Key finding: 6/10 Hurrian + 7/10 Etruscan numbers ABSENT - strong against both family hypotheses on numerals.
+
+etruscan_full_sweep  [R=8 C=6 Rep=10 impact=38]
+  Round added: 15    Status: STILL_RELEVANT
+  Purpose:     Honest Etruscan full sweep
+  Key finding: Numbers absent, deity names absent; only morphology and a handful of cognates remain. Motivated red-team.
+
+hurrian_lexical_search  [R=10 C=4 Rep=10 impact=38]
+  Round added: 14    Status: STILL_RELEVANT
+  Purpose:     Hurrian lexical match collapse
+  Key finding: Top matches all collapse to multi-spelling-expansion artifact (significance_testing C3 p=1.00).
+  (no _results.txt on disk)
+
+admin_hurrian  [R=9 C=4 Rep=10 impact=36]
+  Round added: 14    Status: STILL_RELEVANT
+  Purpose:     Hurrian admin-vocabulary test
+  Key finding: Most Hurrian etymologies for admin terms refuted under controlled tests.
+
+mycenaean_loans_reverse  [R=8 C=4 Rep=10 impact=34]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     Reverse-direction Mycenaean loan test
+  Key finding: Few/no convincing Mycenaean loans into Linear A (chronologically expected: Greek arrives later).
+
+foreign_loans  [R=7 C=4 Rep=10 impact=32]
+  Round added: 24    Status: STILL_RELEVANT
+  Purpose:     Foreign-loanword survey
+  Key finding: Hurrian, Anatolian, Semitic, Egyptian loan candidates surveyed; few survive.
+
+cypro_minoan  [R=5 C=6 Rep=6 impact=28]
+  Round added: 18    Status: STILL_RELEVANT
+  Purpose:     Cypro-Minoan Tyrsenian test
+  Key finding: 5/6 Tyrsenian-hypothesis tests pass on CM corpus; -TI locative dominates 35%.
+  Notes:       Repurposed under H_NEO: CM and LA both descend from common Aegean substrate; 'pass' is an areal continuity, not genetic Tyrsenian.
+
+
+TIER E (Speculative / Superseded) - 7 analyses
+======================================================================
+
+sign301_brute_force  [R=7 C=4 Rep=10 impact=32]
+  Round added: 24    Status: STILL_RELEVANT
+  Purpose:     Brute-force *301 phonetic-value search
+  Key finding: TI scores HIGHEST (composite 185) but TI is a NEGATIVE CONTROL (already filled). JO ranks 2nd, only modestly above null mean.
+
+cretan_hieroglyphic  [R=6 C=5 Rep=8 impact=30]
+  Round added: 21    Status: SUPERSEDED
+  Purpose:     First-pass Cretan Hieroglyphic comparison
+  Key finding: ~20% sign sharing; CH likely parent script (c.2100-1700 BCE); Arkalochori axe is the bridge artifact.
+  Superseded:  cretan_hieroglyphic_deep
+
+proto_tyrsenian  [R=4 C=6 Rep=8 impact=28]
+  Round added: 15    Status: STILL_RELEVANT
+  Purpose:     Proto-Tyrsenian reconstruction attempt
+  Key finding: MU-RU/mulu confirmed as best lexical cognate; Kaminia stele compared.
+
+lemnian_deepcompare  [R=4 C=5 Rep=8 impact=26]
+  Round added: 21    Status: STILL_RELEVANT
+  Purpose:     Lemnian surface-form comparison
+  Key finding: Direct LA cognates of Lemnian surface forms (sivai, avis, sialchvis) NOT found. Morphology compatible only.
+
+sign301_joreading  [R=4 C=5 Rep=8 impact=26]
+  Round added: 15    Status: SUPERSEDED
+  Purpose:     *301 = JO under syllabary-gap criteria
+  Key finding: *301 = JO is 'PROBABLE 70-80%' under syllabary-gap + phonotactic + Pre-Greek criteria.
+  Superseded:  sign301_brute_force
+
+formula_translation  [R=4 C=5 Rep=6 impact=24]
+  Round added: 14    Status: STILL_RELEVANT
+  Purpose:     Published-proposal review
+  Key finding: 23 published proposals reviewed; A-TA-I as 'attai/father' tested.
+
+eteocretan_backread  [R=3 C=5 Rep=6 impact=22]
+  Round added: 14    Status: SUPERSEDED
+  Purpose:     Eteocretan back-read into Linear A
+  Key finding: I-NA-I-DA on IOZa11 plus tuprmerieia-DU-PU2-RE link. Single-attestation alignments.
+  Superseded:  eteocretan_full_audit
