@@ -158,6 +158,7 @@ Source: `analysis/final_bayesian_synthesis.py` Section O. Hierarchical reading (
 | Morphology only | **H_AREA 42.9%, H_NEO 17.8% (modal flip)** |
 | **Pre-Greek lexical sub-prediction dropped (Round 35)** | **H_NEO 90–95% (conservative; modal unchanged)** |
 | **STRICT LB continuity coding (Round 40, `analysis/lb_continuity_blind_reverify.py`)** | **H_TYR 91.64%, H_NEO 8.12% (modal flip, see `CONTINGENCY_R39.md`)** |
+| **Round 42 H_NEO vs H_TYR discriminator** (`analysis/h_neo_vs_h_tyr_discriminator.py`; 5 pre-registered tests) | **Combined BF(H_NEO:H_TYR) = 0.97 — inconclusive; 3 tests favour H_NEO (T1 BF=4.97 strongest: Swadesh 0/149 incompatible with t<5000 ya; T2 BF=2.62; T5 BF=1.06), 2 favour H_TYR (T3 BF=0.70; T4 BF=0.10 strongest: r(date,rate)=+0.68 signal grows over time). T3/T4 underpowered (~80% HT, ~80% LMIB). Corpus does not discriminate; credible set {H_NEO, H_TYR} survives. R41 STRICT moves 8.12% -> 7.87% (no material change).** |
 
 The "morphology-only flip" is the most informative subset diagnostic: it confirms that LA's *typological morphology* is unambiguously Tyrsenian-shaped, but the post-Round-26 *non-morphological* evidence (Swadesh, divergence dating, lexical-field bias, aDNA, archaeology) decisively tips the posterior to H_NEO. The reading is: **H_NEO = Tyrsenian-areal morphology + Neolithic-depth divergence-dating + aDNA chain of custody.**
 

@@ -26,6 +26,20 @@ under LOOSE continuity, H_TYR under STRICT; the credible set is
 {H_NEO, H_TYR}**. The single-number headlines below are the LOOSE
 reading; STRICT alternatives are flagged inline.
 
+**Round 42 finding (H_NEO vs H_TYR discriminator, `analysis/h_neo_vs_h_tyr_discriminator.py`).**
+Five pre-registered tests were run to discriminate the two surviving credible-set
+members. Combined Bayes factor BF(H_NEO:H_TYR) = **0.97** — essentially
+inconclusive. Per-test split: 3 favour H_NEO (T1 chronological depth BF=4.97;
+T2 contact vs ancestry BF=2.62; T5 case-suffix morphology BF=1.06), 2 favour
+H_TYR (T3 geographic BF=0.70; T4 chronological stratification BF=0.10, with
+r(date,rate)=+0.68 — signal grows over time). The strongest H_NEO signal is
+T1 (Swadesh 0/149 incompatible with t<5000 ya); the strongest H_TYR signal
+is T4 (post-LMIA accretion). T3 and T4 are heavily underpowered (~80% Hagia
+Triada, ~80% LMIB) — the corpus distribution itself, not the hypothesis pair,
+limits resolution. **The corpus does not discriminate H_NEO from H_TYR; the
+credible set {H_NEO, H_TYR} survives.** R41 LOOSE remains 99.99%; STRICT
+moves marginally from 8.12% to 7.87%.
+
 **The picture as of Round 30 (theoretical shift)**: through Rounds
 22-27 the working model was a **Bronze-Age areal Tyrsenian Sprachbund**
 (H_AREA, Bayesian P=94.26%-97.21%). Rounds 28-30 added enough new
