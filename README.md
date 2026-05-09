@@ -30,12 +30,15 @@ This is an **extraordinary claim** — and the project explicitly treats it as s
 
 ## The Bottom Line
 
-> **Linear A is the last direct epigraphic witness of the Anatolian-Neolithic substrate language family carried into Crete c. 7000 BCE; Tyrsenian (Etruscan, Lemnian, Rhaetic), Pre-Greek, Pre-Hattic, Old European, and Vasconic are collateral branches of that same Late-Neolithic source community.**
+> **Round 40 disclosure (methodological contingency, see [`CONTINGENCY_R39.md`](CONTINGENCY_R39.md)).** The R39-aware Bayesian synthesis ([`analysis/bayesian_synthesis_r39.py`](analysis/bayesian_synthesis_r39.py)) folds the LA→LB continuity result directly into the formal ledger and re-audits it under the Round 36 strict-vs-loose re-verification ([`analysis/lb_continuity_blind_reverify.py`](analysis/lb_continuity_blind_reverify.py)). The headline now depends on the LOOSE/STRICT adjudication of what counts as a continuity hit. Under **LOOSE** continuity (DIRECT + DRIFT + PARTIAL substring; the Round 28 default) P(H_NEO) = 99.99%, modal H_NEO. Under **STRICT** continuity (DIRECT + DRIFT only) the LB Bayes factor flips and P(H_NEO) = 8.12%, with **H_TYR (Tyrsenian-areal) modal at 91.64%**. The honest project headline is therefore: **H_NEO is the favoured hypothesis under LOOSE continuity (P=99.99%); H_TYR under STRICT (P=91.64%); the credible set is {H_NEO, H_TYR}**. The earlier single-number framings below are the LOOSE reading.
 
-Formal Bayesian posterior (Round-35 revised): **P(H_NEO) in [94.54%, 99.71%], midline 98.60%** (CONSERVATIVE / MIDLINE / GENEROUS scenarios per `analysis/bayesian_synthesis_r35.py`).
-Robust under six alternative prior schemes; H_NEO modal under every prior.
+> **Linear A is the last direct epigraphic witness of the Anatolian-Neolithic substrate language family carried into Crete c. 7000 BCE; Tyrsenian (Etruscan, Lemnian, Rhaetic), Pre-Greek, Pre-Hattic, Old European, and Vasconic are collateral branches of that same Late-Neolithic source community.** *(LOOSE-continuity reading; under STRICT, H_TYR is the modal claim instead.)*
+
+Formal Bayesian posterior (Round-35 revised, LOOSE coding): **P(H_NEO) in [94.54%, 99.71%], midline 98.60%** (CONSERVATIVE / MIDLINE / GENEROUS scenarios per `analysis/bayesian_synthesis_r35.py`).
+Robust under six alternative prior schemes; H_NEO modal under every prior **under LOOSE continuity coding**.
 Bayes factor on data: **53.13 (midline) – 62.79 (conservative)** — Kass-Raftery "very strong" band (BF > 30); the original "decisive" framing (BF > 100) is downgraded.
-Calibrated confidence (extraordinary-claim adjusted): **6–7 / 10**.
+**Round 40 STRICT-flip alternative**: P(H_NEO) = 8.12%, H_TYR modal at 91.64% — see `CONTINGENCY_R39.md`.
+Calibrated confidence (extraordinary-claim adjusted, LOOSE): **6–7 / 10**.
 
 ---
 
@@ -55,6 +58,7 @@ Calibrated confidence (extraordinary-claim adjusted): **6–7 / 10**.
 | **Find a specific analysis** (tiered catalogue of 138 scripts) | [`analysis/MASTER_INDEX.md`](analysis/MASTER_INDEX.md) |
 | **See the timeline** (32-round narrative arc) | [`TIMELINE.md`](TIMELINE.md) |
 | **Calibrated findings** (with confidence levels) | [`FINDINGS.md`](FINDINGS.md) |
+| **Round 40 methodological contingency** (LOOSE vs STRICT continuity, credible set) | [`CONTINGENCY_R39.md`](CONTINGENCY_R39.md) |
 | **Case studies** (specific inscriptions read in detail) | [`CASE_STUDIES.md`](CASE_STUDIES.md) |
 | **Consolidated 68-page report** (PDF / HTML / MD) | [`REPORT.md`](REPORT.md) · [`REPORT.html`](REPORT.html) |
 | **Reconstructed Minoan grammar** | [`analysis/MINOAN_GRAMMAR.md`](analysis/MINOAN_GRAMMAR.md) |
@@ -95,7 +99,7 @@ Calibrated confidence (extraordinary-claim adjusted): **6–7 / 10**.
 | 4 | **Egyptian Keftiu confirmation** | 3 exact LA toponym matches in Egyptian sources: Knossos = KU-NI-SU (5×), Phaistos = PA-I-TO (2×), Setoia = SE-TO-I-JA (1×). Joint p < **10⁻⁶**. | **8–9/10** |
 | 5 | **Cretan Hieroglyphic continuity** | 82.6% logogram identity, identical decimal numerical system, identical 4-sign votive formula I-DA-MA-TE on Arkalochori axes. Same language in glyptic + abstract administrative forms. | **7–8/10** |
 | 6 | **Eteocretan as SISTER of Linear A** | Round 29 audit: 19.4% lexical retention over hypothetical 1000-year transition is too low for direct descent. Best read as sister-branch divergence in 3rd-millennium-BCE eastern Crete. Strongest match: Eteocretan *tuprmerieia* "may it become pure" ↔ LA DU-PU₂-RE in libation tail. | **7/10** |
-| 7 | **H_NEO at P in [94.54%, 99.71%], midline 98.60%** | 11-hypothesis, 25-evidence formal Bayesian update; Round-35 revision (`analysis/bayesian_synthesis_r35.py`) drops the refuted Pre-Greek lexical sub-prediction. Robust under 6 alternative priors; H_NEO modal under every prior. BF on data 53.13–62.79 (Kass-Raftery "very strong"; previous "decisive" framing downgraded). | **6–7/10** (extraordinary-claim adjusted) |
+| 7 | **H_NEO at P in [94.54%, 99.71%], midline 98.60% (LOOSE continuity); STRICT-flip yields H_TYR modal at 91.64%, H_NEO at 8.12% — credible set {H_NEO, H_TYR}** | 11-hypothesis, 25-evidence formal Bayesian update; Round-35 revision (`analysis/bayesian_synthesis_r35.py`) drops the refuted Pre-Greek lexical sub-prediction; Round 40 disclosure of LOOSE/STRICT bifurcation in `analysis/bayesian_synthesis_r39.py` and `analysis/lb_continuity_blind_reverify.py` (see `CONTINGENCY_R39.md`). Robust under 6 alternative priors **under LOOSE coding**; modal flips to H_TYR under STRICT coding. | **6–7/10** under LOOSE; collapses to ~8% for H_NEO under STRICT |
 | 8 | **Genetic Tyrsenian REJECTED** | All 8 named sound-correspondence rules **fail** the Ringe/Bomhard regularity test; Swadesh-100 returns **0/149** matches; required divergence depth (~7,500–10,000 ya) is too old for the comparative method. | **REJECTED 2/10** |
 | 9 | **Hattic / Anatolian-substrate REJECTED** | WALS Feature 26A: Hattic is prefix-dominant, LA is suffix-dominant (5 case suffixes; 23% of vocabulary suffixed vs 7% prefixed). Bayesian P(H_AS) = 0.55%, BF H_AREA:H_AS = 117.9. | **REJECTED 1/10** |
 | 10 | **Hurrian REJECTED** | 6/10 Hurrian numbers absent; core vocabulary missing (ewri, eni, tuppi, purli); no Hurrian deities. ML phonotactic classifier ranks Hurrian dead last (10/10) in 100% of 400 bootstrap resamples. | **REJECTED 0/10** |
@@ -110,7 +114,7 @@ In the interest of intellectual honesty, here is what this project does **not** 
 
 2. **We cannot translate >60% of content vocabulary.** Grammatical function (case, paradigm membership, position) is recovered for most words, but specific lexical meaning remains opaque.
 
-3. **The H_NEO claim is "extraordinary."** The Round-35 revised posterior P(H_NEO) in [94.54%, 99.71%] (midline 98.60%) inside the formal Bayesian model is not the same as real-world certainty. Methodological underdetermination at ~9,000-year divergence depth means H_NEO predicts that *no* regular sound correspondences will ever surface — by construction. The Round-35 Pre-Greek phonotactic blind test (`analysis/pregreek_blind_test.py`) further found no statistically significant Pre-Greek signal at corpus scale (p>=1=1.000, p>=2=0.59/0.93, p>=3=0.13/0.26 over two nulls, 10,000 perms), removing one lexical sub-prediction from the case. We treat this as an *extraordinary claim* that requires extraordinary evidence; calibrated confidence is **6–7/10**.
+3. **The H_NEO claim is "extraordinary" — and now also methodologically contingent (Round 40).** The Round-35 revised posterior P(H_NEO) in [94.54%, 99.71%] (midline 98.60%) inside the formal Bayesian model is not the same as real-world certainty. Methodological underdetermination at ~9,000-year divergence depth means H_NEO predicts that *no* regular sound correspondences will ever surface — by construction. The Round-35 Pre-Greek phonotactic blind test (`analysis/pregreek_blind_test.py`) found no statistically significant Pre-Greek signal at corpus scale (p>=1=1.000, p>=2=0.59/0.93, p>=3=0.13/0.26 over two nulls, 10,000 perms), removing one lexical sub-prediction from the case. **The Round 40 disclosure goes further:** the R39-aware synthesis (`analysis/bayesian_synthesis_r39.py`) shows that the H_NEO posterior depends on a methodological choice in the LA→LB continuity audit (`analysis/lb_continuity_blind_reverify.py`). Under LOOSE coding (counts substring-partial matches as continuity hits) P(H_NEO) saturates at 99.99%; under STRICT coding (DIRECT + DRIFT only) it collapses to 8.12% and H_TYR (Tyrsenian-areal) becomes modal at 91.64%. The defensible credible set is {H_NEO, H_TYR}. We treat this as an *extraordinary claim* that requires extraordinary evidence; calibrated confidence is **6–7/10 under LOOSE**, undefined as a single number across the LOOSE/STRICT bifurcation. See [`CONTINGENCY_R39.md`](CONTINGENCY_R39.md).
 
 4. **No bilingual exists.** The Eteocretan Dreros bilinguals are *sister*-language anchors, not direct LA Rosetta stones. Egyptian Keftiu sources confirm three toponyms but contain no continuous LA text.
 
@@ -295,4 +299,4 @@ github.com/senegrom/LinA, WHITE_PAPER_v3.md.
 
 > *"The project's overall falsifiability index is 0.827 — testable with caveats."* — [`analysis/falsifiability_audit_results.txt`](analysis/falsifiability_audit_results.txt)
 
-> *"P(H_NEO | E) in [94.54%, 99.71%], midline 98.60%; H_NEO modal under every prior tested."* — Round-35 revision in [`analysis/bayesian_synthesis_r35.py`](analysis/bayesian_synthesis_r35.py) (the unrevised 99.09% headline in [`analysis/final_bayesian_synthesis_results.txt`](analysis/final_bayesian_synthesis_results.txt) is superseded).
+> *"P(H_NEO | E) in [94.54%, 99.71%], midline 98.60%; H_NEO modal under every prior tested."* — Round-35 revision in [`analysis/bayesian_synthesis_r35.py`](analysis/bayesian_synthesis_r35.py) (the unrevised 99.09% headline in [`analysis/final_bayesian_synthesis_results.txt`](analysis/final_bayesian_synthesis_results.txt) is superseded; **Round 40 disclosure in [`CONTINGENCY_R39.md`](CONTINGENCY_R39.md): under STRICT continuity coding the LB Bayes factor flips and H_TYR becomes modal at 91.64% — credible set {H_NEO, H_TYR}**).

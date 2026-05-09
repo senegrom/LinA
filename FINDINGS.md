@@ -12,6 +12,20 @@ audit, Neolithic substrate test, ML revalidation across 7 methods).
 
 ## Executive summary
 
+**Round 40 caveat (methodological contingency, see `CONTINGENCY_R39.md`).**
+The R39-aware Bayesian synthesis (`analysis/bayesian_synthesis_r39.py`)
+folds the Round 28 LB continuity result directly into the formal ledger
+and re-audits it under the Round 36 strict-vs-loose re-verification
+(`analysis/lb_continuity_blind_reverify.py`). The headline depends on a
+methodological choice: under **LOOSE continuity** (DIRECT + DRIFT +
+PARTIAL substring, the Round 28 default) P(H_NEO) = 99.99%, modal H_NEO;
+under **STRICT continuity** (DIRECT + DRIFT only) the LB Bayes factor
+flips and P(H_NEO) = 8.12%, with H_TYR (Tyrsenian-areal) modal at
+91.64%. The honest framing now is: **H_NEO is the favoured hypothesis
+under LOOSE continuity, H_TYR under STRICT; the credible set is
+{H_NEO, H_TYR}**. The single-number headlines below are the LOOSE
+reading; STRICT alternatives are flagged inline.
+
 **The picture as of Round 30 (theoretical shift)**: through Rounds
 22-27 the working model was a **Bronze-Age areal Tyrsenian Sprachbund**
 (H_AREA, Bayesian P=94.26%-97.21%). Rounds 28-30 added enough new
@@ -19,7 +33,9 @@ evidence — ancient-DNA continuity, divergence-dating constraint,
 Pre-Hattic resonance with non-Hattic typology, Egyptian Keftiu
 toponym matches, Cretan Hieroglyphic continuity, Eteocretan
 reframing — that a deeper **Neolithic Anatolian-Aegean substrate**
-hypothesis (H_NEO) now explains the data better.
+hypothesis (H_NEO) now explains the data better **under LOOSE
+continuity coding**. Under STRICT coding (Round 40 disclosure) H_TYR
+returns to modal status; see `CONTINGENCY_R39.md`.
 
 **The new working model: H_NEO (Neolithic Anatolian-Aegean substrate,
 ~7000 BCE)**
@@ -760,7 +776,7 @@ Evidence against:
 | **Tyrsenian phonotactic TYPE (ML 7/7 methods)** | **8/10** (UPGRADED Round 30) |
 | Tyrsenian-areal (Bayesian P=97.21%) | **8/10** |
 | Place names confirmed (Phaistos, Knossos, Setoia) | **8-9/10** (Round 28 Egyptian Keftiu) |
-| **H_NEO (Neolithic substrate) — best unifying model** | **6-7/10** (NEW Round 30) |
+| **H_NEO (Neolithic substrate) — best unifying model under LOOSE LB continuity (Round 40)** | **6-7/10** (NEW Round 30; LOOSE; STRICT yields H_TYR modal at 91.64%, see `CONTINGENCY_R39.md`) |
 | Tyrsenian morphological TYPE | **6/10** |
 | **Eteocretan as SISTER (not descendant)** | **7/10** (NEW Round 29) |
 | **Cretan Hieroglyphic LA continuity** | **7-8/10** (NEW Round 28) |

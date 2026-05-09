@@ -338,17 +338,26 @@ dialog .d-body th { width: 130px; color: var(--muted); font-weight: 500; }
     138 analyses, 1,721 inscriptions, 71-entry glossary, 11-way Bayesian synthesis. Calibrated to Round 31.</p>
 
   <div class="heroneo">
-    <div class="lbl">Working model (Round 30-31)</div>
-    <h2>H_NEO &mdash; Neolithic Anatolian-Aegean substrate</h2>
+    <div class="lbl">Working model (Round 30-31; Round 40 contingency below)</div>
+    <h2>H_NEO &mdash; Neolithic Anatolian-Aegean substrate (LOOSE-continuity reading)</h2>
     <p>Linear A is the last direct administrative witness of the Neolithic Anatolian-Aegean substrate
        language family carried by the first farmers from western Anatolia into Crete c. 7000 BCE.
        Tyrsenian (Etruscan, Lemnian, Raetic), Pre-Greek (Beekes), Pre-Hattic (Soysal), Old European (Krahe),
        and Vasconic-Atlantic (Vennemann) are collateral branches at sub-diagnostic depths. At ~9000-year
        divergence the regular comparative method cannot work; only structural-typological echoes remain.</p>
+    <p style="margin-top:10px; padding:10px 12px; background:rgba(255,255,255,0.12); border-radius:4px; font-size:13.5px;">
+       <strong>Round 40 caveat (methodological contingency, see <code>CONTINGENCY_R39.md</code>).</strong>
+       The H_NEO headline is regime-contingent. Under <strong>LOOSE</strong> continuity coding
+       (DIRECT + DRIFT + PARTIAL substring; Round 28 default) P(H_NEO)=99.99%, modal H_NEO.
+       Under <strong>STRICT</strong> coding (DIRECT + DRIFT only) the LB Bayes factor flips and
+       P(H_NEO)=8.12%, with H_TYR (Tyrsenian-areal) modal at 91.64%. Credible set: <strong>{H_NEO, H_TYR}</strong>.
+       See <code>analysis/bayesian_synthesis_r39.py</code> and <code>analysis/lb_continuity_blind_reverify.py</code>.
+    </p>
     <div class="kpis">
-      <div class="kpi"><div class="v">94.5&ndash;99.7%</div><div class="l">P(H9 Anatolian-Neolithic) [midline 98.6%, R35-revised]</div></div>
-      <div class="kpi"><div class="v">1.4%</div><div class="l">P(H2 Tyrsenian-areal) [midline]</div></div>
-      <div class="kpi"><div class="v">53&ndash;63</div><div class="l">Bayes factor on data (Kass-Raftery "very strong")</div></div>
+      <div class="kpi"><div class="v">94.5&ndash;99.99%</div><div class="l">P(H9 Anatolian-Neolithic) under LOOSE continuity (R35 / R39)</div></div>
+      <div class="kpi"><div class="v">8.12%</div><div class="l">P(H9) under STRICT continuity (R40 disclosure)</div></div>
+      <div class="kpi"><div class="v">91.64%</div><div class="l">P(H2 Tyrsenian-areal) under STRICT (modal flip)</div></div>
+      <div class="kpi"><div class="v">53&ndash;63</div><div class="l">Bayes factor on data (LOOSE; Kass-Raftery "very strong")</div></div>
       <div class="kpi"><div class="v">7-25 ka</div><div class="l">Divergence date (95% HPD)</div></div>
       <div class="kpi"><div class="v">25</div><div class="l">Independent evidence pieces</div></div>
     </div>
@@ -357,8 +366,8 @@ dialog .d-body th { width: 130px; color: var(--muted); font-weight: 500; }
   <h2>Corpus statistics</h2>
   <div class="stats-grid"><div class="stat"><div class="num">1,721</div><div class="lbl">Inscriptions</div></div><div class="stat"><div class="num">7,987</div><div class="lbl">Tokens</div></div><div class="stat"><div class="num">1,437</div><div class="lbl">Unique words</div></div><div class="stat"><div class="num">497</div><div class="lbl">Unique signs</div></div><div class="stat"><div class="num">53</div><div class="lbl">Sites</div></div><div class="stat"><div class="num">102</div><div class="lbl">Scribes</div></div><div class="stat"><div class="num">12</div><div class="lbl">Periods</div></div><div class="stat"><div class="num">138</div><div class="lbl">Analyses</div></div></div>
 
-  <h2>Calibrated confidence (Round 31, R35-revised)</h2>
-  <div class="panel"><div class="conf-row"><div class="lbl">KU-RO arithmetic / admin / logograms</div><div class="val">8.0/10</div><div class="conf-bar"><div class="fill" style="width:80%"></div></div></div><div class="conf-row"><div class="lbl">Place names (PA-I-TO, KU-NI-SU, KU-DO-NI, ...)</div><div class="val">8.5/10</div><div class="conf-bar"><div class="fill" style="width:85%"></div></div></div><div class="conf-row"><div class="lbl">LA -&gt; LB continuity (Bayesian H_PRESERVE)</div><div class="val">9.0/10</div><div class="conf-bar"><div class="fill" style="width:90%"></div></div></div><div class="conf-row"><div class="lbl">Tyrsenian phonotactic / typological TYPE</div><div class="val">8.0/10</div><div class="conf-bar"><div class="fill" style="width:80%"></div></div></div><div class="conf-row"><div class="lbl">Bayesian P(H9 Anatolian-Neolithic) in [94.54%, 99.71%], midline 98.60% (R35 revision; bayesian_synthesis_r35.py)</div><div class="val">7.5/10</div><div class="conf-bar"><div class="fill" style="width:75%"></div></div></div><div class="conf-row"><div class="lbl">Phaistos sign-02 word-initial (BH-FDR survives)</div><div class="val">7.0/10</div><div class="conf-bar"><div class="fill" style="width:70%"></div></div></div><div class="conf-row"><div class="lbl">Morphological case system (-SI/-TI/-NA/-TE/-RE)</div><div class="val">6.0/10</div><div class="conf-bar"><div class="fill" style="width:60%"></div></div></div><div class="conf-row"><div class="lbl">Case-system parallels with Etruscan</div><div class="val">6.0/10</div><div class="conf-bar"><div class="fill" style="width:60%"></div></div></div><div class="conf-row"><div class="lbl">Eteocretan as SISTER (not descendant) of Linear A</div><div class="val">7.0/10</div><div class="conf-bar"><div class="fill" style="width:70%"></div></div></div><div class="conf-row"><div class="lbl">Demonstrative A-TA = Etruscan ita / Eteocretan et</div><div class="val">5.0/10</div><div class="conf-bar"><div class="fill" style="width:50%"></div></div></div><div class="conf-row"><div class="lbl">Sign *301 = JO theonym element</div><div class="val">5.0/10</div><div class="conf-bar"><div class="fill" style="width:50%"></div></div></div><div class="conf-row"><div class="lbl">Form A / Form B paradigm (Fisher p=0.14)</div><div class="val">3.5/10</div><div class="conf-bar"><div class="fill" style="width:35%"></div></div></div><div class="conf-row"><div class="lbl">-KE past-tense (fossilised; not productive)</div><div class="val">3.0/10</div><div class="conf-bar"><div class="fill" style="width:30%"></div></div></div><div class="conf-row"><div class="lbl">Specific Etruscan lexical cognates (24/88, p=0.85)</div><div class="val">3.0/10</div><div class="conf-bar"><div class="fill" style="width:30%"></div></div></div><div class="conf-row"><div class="lbl">Hurrian / Greek-as-LA / Semitic (refuted)</div><div class="val">1.0/10</div><div class="conf-bar"><div class="fill" style="width:10%"></div></div></div></div>
+  <h2>Calibrated confidence (Round 31, R35-revised; Round 40 contingency disclosed)</h2>
+  <div class="panel"><div class="conf-row"><div class="lbl">KU-RO arithmetic / admin / logograms</div><div class="val">8.0/10</div><div class="conf-bar"><div class="fill" style="width:80%"></div></div></div><div class="conf-row"><div class="lbl">Place names (PA-I-TO, KU-NI-SU, KU-DO-NI, ...)</div><div class="val">8.5/10</div><div class="conf-bar"><div class="fill" style="width:85%"></div></div></div><div class="conf-row"><div class="lbl">LA -&gt; LB continuity (Bayesian H_PRESERVE)</div><div class="val">9.0/10</div><div class="conf-bar"><div class="fill" style="width:90%"></div></div></div><div class="conf-row"><div class="lbl">Tyrsenian phonotactic / typological TYPE</div><div class="val">8.0/10</div><div class="conf-bar"><div class="fill" style="width:80%"></div></div></div><div class="conf-row"><div class="lbl">Bayesian P(H9 Anatolian-Neolithic): LOOSE 94.54-99.99% (midline 98.60%, R35/R39); STRICT 8.12% with H2 modal at 91.64% (R40 contingency, see CONTINGENCY_R39.md)</div><div class="val">7.5/10 (LOOSE)</div><div class="conf-bar"><div class="fill" style="width:75%"></div></div></div><div class="conf-row"><div class="lbl">Phaistos sign-02 word-initial (BH-FDR survives)</div><div class="val">7.0/10</div><div class="conf-bar"><div class="fill" style="width:70%"></div></div></div><div class="conf-row"><div class="lbl">Morphological case system (-SI/-TI/-NA/-TE/-RE)</div><div class="val">6.0/10</div><div class="conf-bar"><div class="fill" style="width:60%"></div></div></div><div class="conf-row"><div class="lbl">Case-system parallels with Etruscan</div><div class="val">6.0/10</div><div class="conf-bar"><div class="fill" style="width:60%"></div></div></div><div class="conf-row"><div class="lbl">Eteocretan as SISTER (not descendant) of Linear A</div><div class="val">7.0/10</div><div class="conf-bar"><div class="fill" style="width:70%"></div></div></div><div class="conf-row"><div class="lbl">Demonstrative A-TA = Etruscan ita / Eteocretan et</div><div class="val">5.0/10</div><div class="conf-bar"><div class="fill" style="width:50%"></div></div></div><div class="conf-row"><div class="lbl">Sign *301 = JO theonym element</div><div class="val">5.0/10</div><div class="conf-bar"><div class="fill" style="width:50%"></div></div></div><div class="conf-row"><div class="lbl">Form A / Form B paradigm (Fisher p=0.14)</div><div class="val">3.5/10</div><div class="conf-bar"><div class="fill" style="width:35%"></div></div></div><div class="conf-row"><div class="lbl">-KE past-tense (fossilised; not productive)</div><div class="val">3.0/10</div><div class="conf-bar"><div class="fill" style="width:30%"></div></div></div><div class="conf-row"><div class="lbl">Specific Etruscan lexical cognates (24/88, p=0.85)</div><div class="val">3.0/10</div><div class="conf-bar"><div class="fill" style="width:30%"></div></div></div><div class="conf-row"><div class="lbl">Hurrian / Greek-as-LA / Semitic (refuted)</div><div class="val">1.0/10</div><div class="conf-bar"><div class="fill" style="width:10%"></div></div></div></div>
 
   <h2>Glossary tiers (71 entries)</h2>
   <div class="panel"><table class="compact"><thead><tr><th>Tier</th><th>Count</th><th>Description</th></tr></thead><tbody><tr><td><span class="tier confirmed">Confirmed</span></td><td>13</td><td>Direct arithmetic / bilingual proof</td></tr><tr><td><span class="tier high">High</span></td><td>16</td><td>Strong morphological / cognate evidence</td></tr><tr><td><span class="tier moderate">Moderate</span></td><td>10</td><td>Plausible Tyrsenian cognate</td></tr><tr><td><span class="tier speculative">Speculative</span></td><td>10</td><td>Pre-Greek substrate candidate</td></tr><tr><td><span class="tier functional">Functional</span></td><td>22</td><td>Structural role known, meaning opaque</td></tr></tbody></table>
@@ -463,7 +472,7 @@ dialog .d-body th { width: 130px; color: var(--muted); font-weight: 500; }
    (final_bayesian_synthesis, Round 31). 25 evidence pieces, sequential update,
    sensitivity over 6 prior sets and jackknife leave-one-out.</p>
 
-  <div class="note good"><strong>Final verdict (R35-revised):</strong> H9 (Anatolian-Neolithic substrate) is the modal hypothesis under every prior tested.
+  <div class="note good"><strong>Final verdict (R35-revised, LOOSE continuity):</strong> H9 (Anatolian-Neolithic substrate) is the modal hypothesis under every prior tested.
    The Round-31 default-prior posterior of 99.09% was conditioned on a Pre-Greek phonotactic sub-prediction that the Round-35 blind test
    (<code>analysis/pregreek_blind_test.py</code>) refuted at corpus scale (p&ge;1=1.000, p&ge;2=0.59/0.93, p&ge;3=0.13/0.26 over two nulls, 10,000 perms).
    The Round-35 Bayesian re-run (<code>analysis/bayesian_synthesis_r35.py</code>) reports a three-scenario posterior:
@@ -472,6 +481,15 @@ dialog .d-body th { width: 130px; color: var(--muted); font-weight: 500; }
    GENEROUS P(H9) = 99.71% (BF = 53.13, H9-friendly prior).
    The Bayes factor on data falls into the Kass-Raftery "very strong" band (BF &gt; 30); the previous "decisive" framing (BF &gt; 100) is downgraded.
    No leave-one-out modal flip across all 25 evidence pieces.</div>
+
+  <div class="note warn"><strong>Round 40 caveat (methodological contingency, see <code>CONTINGENCY_R39.md</code>).</strong>
+   The R39-aware synthesis (<code>analysis/bayesian_synthesis_r39.py</code>) folds the Round 28 LA&rarr;LB continuity result directly into the formal 25-evidence ledger
+   and re-audits it under the Round 36 strict-vs-loose re-verification (<code>analysis/lb_continuity_blind_reverify.py</code>).
+   Two regimes emerge: under <strong>LOOSE</strong> continuity (DIRECT + DRIFT + PARTIAL substring; Round 28 default) P(H9) saturates at 99.99% across BF in [10<sup>2</sup>, 10<sup>4</sup>], modal H9.
+   Under <strong>STRICT</strong> continuity (DIRECT + DRIFT only) the LB Bayes factor flips and the inherited modal becomes
+   H2 Tyrsenian-areal at <strong>91.64%</strong>, with P(H9) collapsing to <strong>8.12%</strong>.
+   The honest project headline is therefore: <strong>H9 favoured under LOOSE (P=99.99%); H2 under STRICT (P=91.64%); credible set {H9, H2}</strong>.
+   The single-number figures above and the Round 35 / Round 36 framings are the LOOSE column of a two-column matrix.</div>
 
   <div class="hypo"></div>
 
