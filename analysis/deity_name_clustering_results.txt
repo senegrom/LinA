@@ -1,0 +1,397 @@
+
+==============================================================================
+DEITY-NAME CLUSTERING vs COMMON-NOUN / TOPONYM LEXICON
+==============================================================================
+Question: do Linear A DEITY NAMES pattern WITH the rest of the
+lexicon (H_NEO: substrate continuity), or pattern DIFFERENTLY
+(H_TYR: Bronze-Age cultic borrowing)?
+
+Three categories sourced from glossary + place_network + deity
+identification. Tests stdlib-only (math, statistics, random):
+  - chi-square on CV patterns
+  - K-S on word-length distributions (pairwise)
+  - permutation test (10 000) on bigram-distance chi-square
+  - explicit form match against Etruscan theonyms
+
+Corpus: lineara.xyz (Younger / GORILA). 1292 distinct word-types (after filtering numerals/ideograms).
+
+==============================================================================
+1. CATEGORY CONSTRUCTION
+==============================================================================
+  DEITY    : 26 forms attested in corpus
+  TOPONYM  : 28 forms attested in corpus
+  COMMON   : 31 forms attested in corpus
+
+  DEITY forms:
+    A-DI-KI-TE
+    A-DI-KI-TE-TE
+    A-SA-SA-RA
+    A-SA-SA-RA-ME
+    A-TA-I-*301-WA-JA
+    A-TA-NA
+    DA-MA-TE
+    I-DA-MA-TE
+    I-PI-NA-MA
+    I-PI-NA-MI-NA
+    JA-DI-KI-TU
+    JA-SA-SA-RA
+    JA-SA-SA-RA-MA
+    JA-SA-SA-RA-ME
+    JA-SA-U-NA-KA-NA-SI
+    KA-NA
+    KA-NA-NI-TI
+    PA-DE
+    RI-QE-TI-A-SA-SA-RA-*325
+    SA-SA-RA-ME
+    SE-KA-NA-SI
+    TA-NA-I-*301-U-TI-NU
+    U-NA-KA-NA
+    U-NA-KA-NA-SI
+    U-NA-RU-KA-NA-SI
+    U-NA-RU-KA-NA-TI
+
+  TOPONYM forms:
+    A-RA-NA-RE
+    DA-ME
+    DA-QE-RA
+    DA-RE
+    DA-U-*49
+    DI-DE-RU
+    DI-NA
+    DI-NA-RO
+    I-DA
+    KI-RE-TA-NA
+    KU-NI-SU
+    MI-DA-RA
+    MI-NU-TE
+    PA-I-TO
+    PA-SE
+    PA-TA-NE
+    QA-RA2-WA
+    QE-RA2-U
+    RA-TI-SE
+    RU-MA-TA
+    SA-RU
+    SE-TO-I-JA
+    SI-RA
+    SU-KI-RI-TA
+    TI-NI-TA
+    TU-RU-SA
+    U-MI-NA-SI
+    WA-DU-NI-MI
+
+  COMMON-NOUN forms:
+    A-DU
+    A-I
+    A-KA-RU
+    A-TA
+    A-TA-RE
+    DA-RI-DA
+    DI-DI-ZA-KE
+    JE-DI
+    KA-PA
+    KA-U-DE-TA
+    KI-RO
+    KO-RU
+    KU-PA3-NU
+    KU-RO
+    KU-RU-KU
+    MA-DI
+    MA-KA-RI-TE
+    MA-RU
+    MU-RU
+    PA-JA-RE
+    PA-RE
+    PI-TA-KA-SE
+    PO-TO-KU-RO
+    PU-KO
+    QE-RA2-JA
+    SA-SA-ME
+    SI-KI-RA
+    TA-NU-MU-TI
+    TA-PA
+    WI-TE-JA-MU
+    ZU-SU
+
+==============================================================================
+2. PHONOTACTIC STATISTICS PER CATEGORY
+==============================================================================
+
+  --- DEITY  (n=26) ---
+  mean length          : 4.62 syllabograms (stdev=1.44, min=2, max=8)
+  mean V/C ratio       : 0.139
+  bigram entropy (bits): 5.151  (over 94 bigram tokens, 46 types)
+  CV-pattern distribution (whole word):
+    VCCC                 n=  5  ( 19.2%)
+    CCCC                 n=  5  ( 19.2%)
+    VCCCC                n=  4  ( 15.4%)
+    CCCCC                n=  2  (  7.7%)
+    CC                   n=  2  (  7.7%)
+    VCCCCC               n=  2  (  7.7%)
+    VCVLCC               n=  1  (  3.8%)
+    VCC                  n=  1  (  3.8%)
+    CCC                  n=  1  (  3.8%)
+    CCVCCCC              n=  1  (  3.8%)
+    CCCVCCCL             n=  1  (  3.8%)
+    CCVLVCC              n=  1  (  3.8%)
+  Initial syllabogram class:
+    V                    n= 13  ( 50.0%)
+    C                    n= 13  ( 50.0%)
+  Final syllabogram class:
+    C                    n= 25  ( 96.2%)
+    L                    n=  1  (  3.8%)
+  Initial-syllabogram first letter:
+    V                    n= 13  ( 50.0%)
+    J                    n=  5  ( 19.2%)
+    K                    n=  2  (  7.7%)
+    S                    n=  2  (  7.7%)
+    D                    n=  1  (  3.8%)
+    P                    n=  1  (  3.8%)
+    R                    n=  1  (  3.8%)
+    T                    n=  1  (  3.8%)
+  Final-syllabogram first letter:
+    T                    n=  7  ( 26.9%)
+    M                    n=  5  ( 19.2%)
+    N                    n=  5  ( 19.2%)
+    S                    n=  4  ( 15.4%)
+    R                    n=  2  (  7.7%)
+    J                    n=  1  (  3.8%)
+    D                    n=  1  (  3.8%)
+    L                    n=  1  (  3.8%)
+  Top-5 bigrams:
+    KA-NA          n=8
+    SA-SA          n=7
+    SA-RA          n=7
+    U-NA          n=5
+    JA-SA          n=4
+
+  --- TOPONYM  (n=28) ---
+  mean length          : 2.96 syllabograms (stdev=0.69, min=2, max=4)
+  mean V/C ratio       : 0.080
+  bigram entropy (bits): 5.745  (over 55 bigram tokens, 54 types)
+  CV-pattern distribution (whole word):
+    CCC                  n= 12  ( 42.9%)
+    CC                   n=  6  ( 21.4%)
+    CCCC                 n=  3  ( 10.7%)
+    VCCC                 n=  2  (  7.1%)
+    CVL                  n=  1  (  3.6%)
+    VC                   n=  1  (  3.6%)
+    CVC                  n=  1  (  3.6%)
+    CCV                  n=  1  (  3.6%)
+    CCVC                 n=  1  (  3.6%)
+  Initial syllabogram class:
+    C                    n= 25  ( 89.3%)
+    V                    n=  3  ( 10.7%)
+  Final syllabogram class:
+    C                    n= 26  ( 92.9%)
+    L                    n=  1  (  3.6%)
+    V                    n=  1  (  3.6%)
+  Initial-syllabogram first letter:
+    D                    n=  7  ( 25.0%)
+    S                    n=  4  ( 14.3%)
+    V                    n=  3  ( 10.7%)
+    P                    n=  3  ( 10.7%)
+    K                    n=  2  (  7.1%)
+    M                    n=  2  (  7.1%)
+    Q                    n=  2  (  7.1%)
+    R                    n=  2  (  7.1%)
+    T                    n=  2  (  7.1%)
+    W                    n=  1  (  3.6%)
+  Final-syllabogram first letter:
+    R                    n=  8  ( 28.6%)
+    S                    n=  5  ( 17.9%)
+    T                    n=  5  ( 17.9%)
+    N                    n=  3  ( 10.7%)
+    M                    n=  2  (  7.1%)
+    L                    n=  1  (  3.6%)
+    D                    n=  1  (  3.6%)
+    W                    n=  1  (  3.6%)
+    V                    n=  1  (  3.6%)
+    J                    n=  1  (  3.6%)
+  Top-5 bigrams:
+    DI-NA          n=2
+    A-RA          n=1
+    RA-NA          n=1
+    NA-RE          n=1
+    DA-ME          n=1
+
+  --- COMMON  (n=31) ---
+  mean length          : 2.74 syllabograms (stdev=0.82, min=2, max=4)
+  mean V/C ratio       : 0.094
+  bigram entropy (bits): 5.681  (over 54 bigram tokens, 52 types)
+  CV-pattern distribution (whole word):
+    CC                   n= 12  ( 38.7%)
+    CCC                  n=  7  ( 22.6%)
+    CCCC                 n=  6  ( 19.4%)
+    VC                   n=  2  (  6.5%)
+    VCC                  n=  2  (  6.5%)
+    VV                   n=  1  (  3.2%)
+    CVCC                 n=  1  (  3.2%)
+  Initial syllabogram class:
+    C                    n= 26  ( 83.9%)
+    V                    n=  5  ( 16.1%)
+  Final syllabogram class:
+    C                    n= 30  ( 96.8%)
+    V                    n=  1  (  3.2%)
+  Initial-syllabogram first letter:
+    K                    n=  7  ( 22.6%)
+    V                    n=  5  ( 16.1%)
+    P                    n=  5  ( 16.1%)
+    M                    n=  4  ( 12.9%)
+    D                    n=  2  (  6.5%)
+    S                    n=  2  (  6.5%)
+    T                    n=  2  (  6.5%)
+    J                    n=  1  (  3.2%)
+    Q                    n=  1  (  3.2%)
+    W                    n=  1  (  3.2%)
+    Z                    n=  1  (  3.2%)
+  Final-syllabogram first letter:
+    R                    n= 11  ( 35.5%)
+    D                    n=  4  ( 12.9%)
+    T                    n=  4  ( 12.9%)
+    K                    n=  3  (  9.7%)
+    P                    n=  2  (  6.5%)
+    S                    n=  2  (  6.5%)
+    M                    n=  2  (  6.5%)
+    V                    n=  1  (  3.2%)
+    N                    n=  1  (  3.2%)
+    J                    n=  1  (  3.2%)
+  Top-5 bigrams:
+    A-TA          n=2
+    KU-RO          n=2
+    A-DU          n=1
+    A-I           n=1
+    A-KA          n=1
+
+==============================================================================
+3. STATISTICAL TESTS — DO THE CATEGORIES DIFFER?
+==============================================================================
+
+3.1 Chi-square on CV-pattern frequencies (3 categories)
+  contingency: 19 CV-patterns x 3 categories
+  chi-square = 64.120   dof = 36   p-approx = 0.0027
+  -> significant: CV patterns differ between categories.
+
+3.2 Kolmogorov-Smirnov on word-length distributions (pairwise)
+  DEITY    vs COMMON    D=0.620  p-approx=0.0000
+  DEITY    vs TOPONYM   D=0.632  p-approx=0.0000
+  COMMON   vs TOPONYM   D=0.524  p-approx=0.0003
+
+3.3 Permutation test on bigram-distribution chi-square distance
+  observed bigram-distance chi^2 = 376.746
+  permutations done             = 10000
+  empirical p-value             = 0.0001
+  -> significant: bigram distributions differ across categories.
+
+3.4 Pairwise permutation tests (deity vs each control)
+  DEITY    vs COMMON    obs chi^2 = 139.909   perm p = 0.0001
+  DEITY    vs TOPONYM   obs chi^2 = 138.408   perm p = 0.0002
+  COMMON   vs TOPONYM   obs chi^2 = 107.000   perm p = 0.0667
+
+==============================================================================
+4. ETRUSCAN DEITY-NAME COMPARISON (FORM-LEVEL)
+==============================================================================
+If H_TYR is correct in a STRONG sense — that Linear A and Etruscan
+share a common Tyrsenian religious vocabulary — we should see
+form-level matches, not just typological similarity. We score each
+Linear A deity name against each Etruscan theonym on consonant-skeleton
+Levenshtein similarity.
+
+  Best Etruscan-theonym match per Linear A deity name:
+    Linear A                       <-> Etruscan      similarity
+    ----------------------------------------------------------------------
+    A-TA-NA                          <-> TIN           1.000
+    SE-KA-NA-SI                      <-> SELVANS       0.600
+    U-NA-KA-NA-SI                    <-> NETHUNS       0.600
+    U-NA-RU-KA-NA-SI                 <-> NETHUNS       0.600
+    JA-SA-U-NA-KA-NA-SI              <-> SELVANS       0.500
+    KA-NA                            <-> TIN           0.500
+    PA-DE                            <-> APLU          0.500
+    TA-NA-I-*301-U-TI-NU             <-> TIN           0.500
+    I-PI-NA-MI-NA                    <-> VOLTUMNA      0.400
+    U-NA-KA-NA                       <-> NETHUNS       0.400
+    U-NA-RU-KA-NA-TI                 <-> TURAN         0.400
+    A-DI-KI-TE                       <-> AITA          0.333
+    A-SA-SA-RA                       <-> USIL          0.333
+    A-TA-I-*301-WA-JA                <-> TIN           0.333
+    DA-MA-TE                         <-> AITA          0.333
+    I-DA-MA-TE                       <-> AITA          0.333
+    I-PI-NA-MA                       <-> TIN           0.333
+    RI-QE-TI-A-SA-SA-RA-*325         <-> VETIS         0.333
+    A-DI-KI-TE-TE                    <-> TIN           0.250
+    A-SA-SA-RA-ME                    <-> MENERVA       0.250
+    JA-DI-KI-TU                      <-> AITA          0.250
+    JA-SA-SA-RA                      <-> VETIS         0.250
+    KA-NA-NI-TI                      <-> TIN           0.250
+    SA-SA-RA-ME                      <-> MENERVA       0.250
+    JA-SA-SA-RA-MA                   <-> MENERVA       0.200
+    JA-SA-SA-RA-ME                   <-> MENERVA       0.200
+
+  >= 0.70 (strong form match)  : 1
+  0.40-0.70 (typological only) : 10
+  < 0.40 (no form match)       : 15
+
+  Strong matches (require independent vetting; consonant-skeleton
+  similarity is necessary but not sufficient for cognacy):
+    A-TA-NA  <->  TIN  (Tin/Tinia (sky-father))  sim=1.000
+
+==============================================================================
+5. HONEST VERDICT: H_NEO vs H_TYR
+==============================================================================
+
+  Mean lengths : DEITY=4.62  TOPONYM=2.96  COMMON=2.74
+  Mean V/C ratio: DEITY=0.139  TOPONYM=0.080  COMMON=0.094
+  Bigram entropy: DEITY=5.151  TOPONYM=5.745  COMMON=5.681
+
+  Number of tests where DEITY is significantly different from a
+  control category (alpha=0.05): 4
+  Strong (>=0.7) Etruscan deity-name form matches: 1
+
+INTERPRETATION (calibrated):
+
+  If sig_count == 0 AND n_strong == 0:
+      -> Mild evidence FOR H_NEO. Deity names are phonotactically
+         indistinguishable from common nouns + toponyms, AND there
+         is no form-level match with attested Tyrsenian theonyms.
+         Consistent with substrate continuity: divine names are
+         drawn from the same lexical pool as the rest.
+
+  If sig_count >= 2 AND n_strong == 0:
+      -> Ambiguous. Deity names are statistically distinguishable
+         (consistent with H_TYR's prediction of cultic loaning),
+         BUT the loans are not from Etruscan/Tyrsenian — they are
+         from somewhere else (Anatolian-Hurrian, as the philological
+         analysis already concluded). Does not strongly favour
+         either hypothesis as currently framed.
+
+  If sig_count >= 2 AND n_strong >= 2:
+      -> Mild evidence FOR H_TYR. Deity names form a distinct
+         phonotactic stratum AND show form-level matches with
+         Tyrsenian theonyms.
+
+  In any case, the Bayesian posterior should NOT swing strongly,
+  because (i) the deity sample is small (n=~26), (ii) phonotactic
+  difference between categories is expected even within a single
+  family (e.g. Greek place-names differ from Greek common nouns),
+  and (iii) a 'no form match' result is consistent with both
+  hypotheses if the loans came from a third source.
+
+CONCRETE READING OF THIS RUN:
+  - Multiple tests significant BUT no Etruscan form match:
+    deity names are a distinct phonotactic stratum but the
+    loans (if any) come from outside Tyrsenian. Net update on
+    H_NEO vs H_TYR is small/ambiguous.
+
+LIMITATIONS:
+  - Categories are author-curated lists; no ground truth exists.
+  - 'Deity names' include titles (SA-SA-RA-ME ~ ishassara-ma) and
+    bare theonyms (KA-NA, *301). Mixing borrowing routes blunts
+    discriminating power.
+  - The corpus has only ~14-30 attestations of the central libation
+    formula, and the deity-name sample reflects that scarcity.
+  - Phonotactic similarity is not the same as cognacy. A negative
+    Etruscan match does not refute H_TYR's typological version
+    (shared linguistic family with hundreds of millennia of drift).
+
+==============================================================================
+END OF DEITY-NAME CLUSTERING REPORT
