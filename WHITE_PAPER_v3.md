@@ -188,9 +188,9 @@ After Round 22 review, only **seven distinct lexemes** in the corpus carry a -KE
 
 #### 3.2.4 Verb morphology
 
-The strongest verb-like paradigm identified is U-NA-(RU-)KA-NA- with -SI / -TI / -JA-SI alternations, centred on the formula stem KA-NA. The U-NA- paradigm exhibits **9 distinct inflectional forms** - the strongest verb paradigm in the corpus.
+The strongest formulaic stem identified is U-NA-(RU-)KA-NA- with -SI / -TI / -JA-SI alternations, centred on KA-NA. Round 35's full attestation audit (`analysis/verb_paradigm_full.py`) reframes this material: bare KA-NA appears on Hagia Triada admin tablets (HT 23a, HT 123+124b) next to CYP and KU-RO 20 totals as a **noun in inventory context**, and the libation-formula occurrences are **deverbal-nominal predicates, not finite verbs**. KA-NA is therefore best described as a **deverbal-nominal stem with predicative use in formulae** ("offering / rite / sacred-portion"). The nine surface variants previously tabulated as inflectional cells of a verb paradigm are recategorised as predicative and derivational variants of a nominal stem.
 
-A **NEW DA-DU- verb candidate** is flagged in Round 26-28 work for further tracing. Even granting these candidates, person, number, and tense distinctions are not reconstructible from the available corpus. Verb morphology remains the largest open gap.
+A **NEW DA-DU- candidate** is flagged in Round 26-28 work for further tracing. Even granting these candidates, person, number, and tense distinctions are not reconstructible from the available corpus. Finite-verb morphology remains the largest open gap.
 
 The formula head **A-TA-I-*301-WA-JA**, originally scored 56 (highest in the corpus) as a verb candidate, is reanalysed in Round 28 as a **compound divine address**, not a verb (Section 3.6.5).
 
@@ -218,9 +218,9 @@ The most contested claim of the project is the existence of Etruscan lexical cog
 
 The Etruscan match rate is **statistically indistinguishable from chance**. Individual cognates remain plausible - but the **collective claim that Etruscan is a privileged lexical comparator fails**.
 
-#### 3.3.5 Pre-Greek substrate (a positive finding)
+#### 3.3.5 Pre-Greek substrate (revised after Round 35: lexical signal absent at corpus scale)
 
-Of 259 Pre-Greek etyma (Beekes 2010) tested against the Linear A corpus, 21 yield strong matches with semantic context. Against a conservative 2% chance-match rate baseline, the binomial probability is **p = 8.9e-08; Cohen's h = 0.29**. This survives Benjamini-Hochberg FDR correction. Round 27's `anatolian_substrate_test.py` further partitioned the Pre-Greek lemmas: Anatolian-tagged hit at **22.4% (11 / 49)**; Opaque-Aegean lemmas at **17.4% (4 / 23)**.
+The Round 26-27 single-word match audit found 21/259 Beekes (2010) Pre-Greek etyma producing strong Linear A matches with semantic context (binomial p = 8.9e-08 vs a 2% chance-match baseline; Cohen's h = 0.29; BH-FDR survived), and Round 27's `anatolian_substrate_test.py` reported an Anatolian-vs-Opaque skew at 22.4% (11/49) vs 17.4% (4/23). Round 35's blind test (`analysis/pregreek_blind_test.py`) re-evaluated this finding at corpus scale by encoding 12 Beekes 2014 Pre-Greek phonotactic markers and running 10,000 permutations against two null distributions (random-string and shuffled-corpus). Aggregate per-word marker results: p(>=1 marker) = 1.000, p(>=2) = 0.59 / 0.93, p(>=3) = 0.13 / 0.26 across the two nulls. **No Pre-Greek phonotactic signal is detected at p < 0.05 over either null.** The Round-27 Anatolian-vs-Opaque skew is preserved as a small per-lemma effect on a curated subset, but the **corpus-scale lexical/phonotactic prediction has failed**. The Round-35 final-Bayesian re-run drops this evidence piece (`analysis/bayesian_synthesis_r35.py`); the typological case for Tyrsenian-areal / Anatolian-Aegean Neolithic affinity (Round 28-29) is unaffected.
 
 #### 3.3.6 Hurrian, Semitic, Indo-European: refuted
 
@@ -559,7 +559,7 @@ The Round-29 reframing implies that future cross-linguistic comparison work shou
 | 16 | PA-I-TO | Phaistos | LB pa-i-to identity; 2 attestations on HT 97a, HT 120 with grain |
 | 17 | KU-NI-SU | Knossos | LB ko-no-so phonotactic continuity; 5 HT attestations |
 | 18 | SU-KI-RI-TA | Sybrita | LB su-ki-ri-ta direct match; 1 PHWa32 attestation |
-| 21 | U-NA-KA-NA-SI | dedicate-for-X (libation verb) | Multi-attested at Iouktas, Palaikastro, Kophinas, Syme; Etruscan u(n) prefix |
+| 21 | U-NA-KA-NA-SI | "(it is) for KA-NA / for the offering" (libation-formula predicative element; R35: deverbal-nominal predicate, not a finite verb) | Multi-attested at Iouktas, Palaikastro, Kophinas, Syme; Etruscan u(n) prefix |
 | 26 | *118 | standard dry-measure unit (~31 kg per Salgarella) | 24 inscriptions, frequent OLE/NI/GRA collocates |
 
 **The MODERATE hypothesis:** PA-DE (Paian / healer-god, LB pa-de cognate) - 3 attestations on HT 9a, HT 9b, HT 122a with VIN; Hesychius padaios = Apollo-as-healer.
@@ -634,7 +634,7 @@ We separate the project's claims into three confidence tiers, calibrated against
 - commodity logograms (GRA, OLE, VIN, etc.) with 82.6% CH continuity;
 - place names PA-I-TO, KU-DO-NI, KU-NI-SU, SU-KI-RI-TA, SE-TO-I-JA, DI-KI-TE, I-DA;
 - Phaistos Disc sign 02 word-initial preference (p = 1.93e-14, BH-FDR-survived);
-- Pre-Greek substrate signal 21/259 (p = 8.9e-08, BH-FDR-survived);
+- Pre-Greek single-word match audit 21/259 (p = 8.9e-08, BH-FDR-survived; **R35 corpus-scale 12-marker blind test in `analysis/pregreek_blind_test.py` returns no signal at p<0.05 over either of two null distributions, so the corpus-scale phonotactic prediction is absent — the 21/259 result remains as a small per-lemma effect on a curated subset only**);
 - -NA-SI double marking (p = 1.4e-6, permutation-confirmed);
 - the Tyrsenian phonotactic-type result (90-100% R22 bootstrap support; 7/7 R29 method top-3);
 - **Etruscan as rank-1 attested type-relative (R29 mean rank 3.29 across 7 methods)**;
@@ -644,13 +644,13 @@ We separate the project's claims into three confidence tiers, calibrated against
 - Cretan Hieroglyphic / Linear A language continuity (Davis syllabotactic + Arkalochori bridge);
 - PA-DE / DA-MA-TE survival into Linear B (cult-onomastic continuity);
 - Bayesian P(Tyrsenian-areal) = 97.21% under default prior, robust under all sensitivity priors (never < 94.8%);
-- U-NA- 9-form verb paradigm;
+- U-NA-(RU-)KA-NA- formulaic stem with nine surface variants (R35: deverbal-nominal stem, not finite-verb paradigm);
 - Hagia Triada archive scale: 1,110 documents, ~441,000 L grain, ~344 t barley, ~4,300-adult annual ration;
 - **Round-29 LB continuity 36.1% overall, P(H_PRESERVE) = 1.0000 (Bayes factor 274,770 over runner-up)**;
 - **Round-29 knowledge-graph hypothesis-evidence balance: H2 19 supports vs 0 contradictions**;
 - **Round-29 30-hypothesis vocabulary audit: 7 STRONG, 1 MODERATE entries adding to the consolidated 59-entry tier-3 database**;
 - **Round-29 *118 = standard dry-measure unit (~31 kg per Salgarella) with 24 inscriptions and OLE/NI/GRA collocate concentration**;
-- **Round-29 U-NA-KA-NA-SI = libation-formula verb (multi-attested at four ritual sites, Etruscan u(n) prefix parallel)**.
+- **Round-29 U-NA-KA-NA-SI = libation-formula predicative element (multi-attested at four ritual sites, Etruscan u(n) prefix parallel); Round-35 audit reframes as a deverbal-nominal predicate over the stem KA-NA, not a finite verb**.
 
 **Well-supported but not proven (5-6 of 10):**
 - the five-suffix Minoan case system (assigned by analogy with Etruscan; positional evidence is consistent);
@@ -715,7 +715,7 @@ The most uncomfortable single result of the project is that the Etruscan lexical
 
 ### 5.3 Verb morphology underdetermined
 
-The strongest verb-paradigm scaffold (U-NA-(RU-)KA-NA-) provides nine inflectional cells but no recoverable person, number, or tense markers. The candidate past-tense -KE marker was downgraded after Round 22 to "probably fossilised". The new DA-DU- verb candidate flagged in Round 26-28 work needs further tracing. Until a longer ritual or narrative text is recovered, verb morphology will remain the largest open gap.
+The strongest formulaic-stem scaffold (U-NA-(RU-)KA-NA-) provides nine surface variants. Round 35's full attestation audit (`analysis/verb_paradigm_full.py`) finds bare KA-NA on Hagia Triada admin tablets HT 23a and HT 123+124b next to CYP and KU-RO 20 totals as a noun, and reads the libation-formula occurrences as deverbal-nominal predicates rather than finite verbs. The nine surface variants are therefore predicative and derivational variants of a nominal stem, with no recoverable person, number, or tense markers. The candidate past-tense -KE marker was downgraded after Round 22 to "probably fossilised". The new DA-DU- candidate flagged in Round 26-28 work needs further tracing. Until a longer ritual or narrative text is recovered, **finite-verb morphology will remain the largest open gap**.
 
 ### 5.4 Form A / Form B paradigm n = 4
 
@@ -998,7 +998,7 @@ Zair, N. (2016). *Oscan in the Greek Alphabet*. Cambridge: Cambridge University 
 | B2 | Phaistos sign 02 word-initial 19/19 | binomial | 1.9e-14 | survives | survives | ROBUST |
 | B3 | Hapax 83.9% above Turkish | binomial | 2.3e-24 | survives | survives | ROBUST (with Heaps caveat) |
 | C1 | Etruscan 24/88 lexical match rate | permutation | 0.85 | fails | fails | **NULL** |
-| C2 | Pre-Greek 21/259 strong matches | binomial | 8.9e-08 | survives | survives | ROBUST |
+| C2 | Pre-Greek 21/259 strong matches (per-lemma audit) | binomial | 8.9e-08 | survives | survives | per-lemma ROBUST; corpus-scale 12-marker blind test (R35) returns p in {1.000, 0.59-0.93, 0.13-0.26} over two nulls, so corpus-scale phonotactic signal is **NULL** |
 | C3 | Hurrian 75/87 lexical hits | permutation | 1.00 | fails | fails | NULL (artifact) |
 | D1 | Form A/B 4/4 coherence | Fisher exact | 0.14 | fails | fails | UNDERPOWERED |
 | D2 | 22 productive stems | permutation | 0.054 | fails | fails | BORDERLINE |
@@ -1022,7 +1022,7 @@ Zair, N. (2016). *Oscan in the Greek Alphabet*. Cambridge: Cambridge University 
 |-------|-----------|----------------|------------------|------------------|
 | KU-RO arithmetic, place names, commodity logograms | 8/10 | 8-10/10 | 8-10/10 | 8-10/10 |
 | Phaistos sign 02 word-initial preference | 7/10 | 7/10 | 7/10 | 7/10 |
-| Pre-Greek 21/259 strong matches | 7/10 | 7/10 | 7/10 | **8/10 (LB-confirmed)** |
+| Pre-Greek 21/259 strong matches | 7/10 | 7/10 | 7/10 | 8/10 per-lemma (LB-confirmed) / **NULL at corpus scale (R35 12-marker blind test)** |
 | Tyrsenian phonotactic-type match | 7/10 | 7/10 | 7/10 | **8/10 (7/7 R29 methods)** |
 | -NA-SI Suffixaufnahme-like double marking | 7/10 | 7/10 | 7/10 | 7/10 |
 | Five-suffix Minoan case system | 8/10 | 6/10 | 6/10 | 6/10 |
@@ -1038,7 +1038,7 @@ Zair, N. (2016). *Oscan in the Greek Alphabet*. Cambridge: Cambridge University 
 | Cretan Hieroglyphic / LA continuity | suggestive | medium | 8-9/10 | 8-9/10 |
 | Six exotic families | n/a | n/a | 0%, ALL REJECTED R28 | 0%, ALL REJECTED |
 | A-TA-I-*301-WA-JA = compound vocative | (verb-cand) | (top score 56) | 5-6/10 (NOT verb) | 5-6/10 |
-| U-NA- 9-form verb paradigm | medium | strong | 7/10 | **8/10 (R29 STRONG: U-NA-KA-NA-SI)** |
+| U-NA-(RU-)KA-NA- formulaic stem (R35: deverbal-nominal, not finite-verb) | medium | strong | 7/10 | **8/10 (R29 STRONG: U-NA-KA-NA-SI; R35: nominal stem reading)** |
 | DA-DU- new verb candidate | n/a | n/a | suggestive | suggestive |
 | **LA -> LB continuity 36.1%** | n/a | n/a | n/a | **9/10 (P(H_PRESERVE) = 1.000)** |
 | **Etruscan rank-1 attested type-relative** | n/a | n/a | (Lemnian-first R22) | **8/10 (R29 7-method)** |
@@ -1121,8 +1121,8 @@ Source: `new_lexical_hypotheses.py` consolidated database, integrating 30 Round-
 | PO-TO-KU-RO | grand total | Prior glossary: HT 122b, HT 131b |
 | SE-TO-I-JA | Seteia | Prior glossary: Linear B parallel |
 | SU-KI-RI-TA | Sybrita | Round 28: exact=1, PHWa32; LB su-ki-ri-ta direct match |
-| U-NA- | verbal/directional prefix | Prior glossary: libation verb stem |
-| U-NA-KA-NA-SI | dedicate-for-X / ritual offering verb | Round 28: exact=4, ctx=3, 6 inscriptions at IOZa, KOZa, PKZa, SYZa; Etruscan u(n) prefix |
+| U-NA- | verbal/directional prefix | Prior glossary: formulaic-stem head (R35: stem KA-NA is deverbal-nominal, not a finite verb root) |
+| U-NA-KA-NA-SI | "(it is) for KA-NA / for the offering" / libation-formula predicative element | Round 28: exact=4, ctx=3, 6 inscriptions at IOZa, KOZa, PKZa, SYZa; Etruscan u(n) prefix; R35: deverbal-nominal predicate |
 
 (Plus 5 additional STRONG entries that overlap with both Round-28 and prior glossary listings: I-DA, DI-KI-TE, KU-NI-SU, PA-I-TO, SU-KI-RI-TA each appear as both a Round-28 STRONG hypothesis and a prior glossary STRONG entry, yielding 30 STRONG slots in the consolidated database.)
 
@@ -1145,7 +1145,7 @@ Source: `new_lexical_hypotheses.py` consolidated database, integrating 30 Round-
 | *301 | theonym element / sky-god (downgraded "JO") | Round 28: exact=238, 245 inscriptions; distributional + libation formula |
 | *815 | weight unit / "talent" (Aegean standard) | Round 28: exact=1, HT 31; Younger 2000 Aegean weight standards |
 | DA-RE | personal/place-name | Round 28: exact=7, 11 inscriptions; LB da-re-i, da-re-u |
-| KA-NA | secondary deity / cult image | Round 28: exact=2, 13 inscriptions; Hattic kana(s) cult element |
+| KA-NA | offering / sacred-portion (deverbal-nominal stem); secondary deity / cult image as residual older reading | Round 28: exact=2, 13 inscriptions; Hattic kana(s) cult element; R35 (`analysis/verb_paradigm_full.py`): bare KA-NA on HT 23a, HT 123+124b is a noun next to CYP, KU-RO 20 totals |
 | KU-PA3-NU | clan/family-name "Kupanian" (gentilic) | Round 28: exact=8, 7 inscriptions; LB ku-pa-nu series at Knossos |
 | KU-RU-KU | saffron / crocus | Round 28: exact=1, HT 87; Pre-Greek krokos (Beekes #761) |
 | MA-DI | personal name | Round 28: exact=6, 6 inscriptions; LB ma-di-na, ma-di-jo |
@@ -1190,7 +1190,7 @@ Source: `new_lexical_hypotheses.py` consolidated database, integrating 30 Round-
 | A-TA-I-*301-WA-JA | "O Father-(deity *301-Wa)-of-ours" | VOCATIVE COMPOUND (honorific + deity + enclitic) | structure 70%, meaning 25% |
 | JA-DI-KI-TU | "(of) Dikte" | ART + Mt.Dikte + gen | structure 70%, meaning 50% |
 | JA-SA-SA-RA-ME | "O Lady, she" | VOC + Lady (ishasara loan) + 3sg pronoun | structure 70%, meaning 60% |
-| U-NA-KA-NA-SI | "(dedicated) for KA-NA" | VERB (V slot) + pertinentive | structure 75%, meaning 35% (R29 STRONG) |
+| U-NA-KA-NA-SI | "(it is) for KA-NA / for the offering" | predicative element (V slot, deverbal-nominal predicate per R35) + pertinentive | structure 75%, meaning 35% (R29 STRONG; R35 reframing) |
 | I-PI-NA-MA | "in PINA" | LOC phrase | structure 50%, meaning 20% |
 | SI-RU-TE | "(at) SIRU" | LOC closing | structure 50%, meaning 20% |
 
@@ -1391,7 +1391,7 @@ This is the closing synthesis of the Linear A computational decipherment project
 - A 59-entry tier-3 vocabulary database (30 STRONG, 7 MODERATE, 16 WEAK, 5 SPECULATIVE, 1 REJECTED);
 - A confirmed Cretan Hieroglyphic / Linear A language continuity (Davis syllabotactic + Arkalochori bridge artefact + 82.6% commodity-logogram continuity);
 - A reanalysis of A-TA-I-*301-WA-JA from "verb candidate" to "compound vocative-divine address";
-- A reanalysis of U-NA-KA-NA-SI as the strongest verb in the corpus (R29 STRONG tier);
+- A reanalysis of U-NA-KA-NA-SI as the strongest predicative element of the libation formula (R29 STRONG tier; R35: deverbal-nominal predicate over the stem KA-NA, not a finite verb);
 - A consolidated WALS-26A typology test (suffix:prefix ratio 3.28, decisive against H7 Anatolian-substrate);
 - A six-exotic-family ruleout (Kassite, NEC, Elamite, Sumerian-revisit, Etruscan-basic-only, Mediterranean-substrate all fail the four-criterion gate);
 - A withdrawal of the du-pu2-re / tabarna proposal (Valerio 2015 self-correction).

@@ -17,7 +17,7 @@ This monograph is the consolidated final report of a multi-round computational i
 
 The reader should know three things at the outset. First, the project does not claim to have deciphered Linear A. The Minoan language is not, and cannot be on the basis of the present corpus alone, deciphered to the standard set by Ventris and Chadwick for Linear B. There is no bilingual inscription. There are no certain cognates with any attested language at the level of basic vocabulary. The lexicon is opaque for at least 60% of content words. What the project has done is to establish the structural shape of the language — its phonology, morphology, syntax, metrology, and administrative idiom — at confidence levels ranging from 5/10 to 9/10, and to test every major historical hypothesis about its phylogenetic identity against systematic statistical and comparative criteria.
 
-Second, the project's central conclusion has shifted across its 32 rounds. Through Round 27 the working model was that Minoan participated in a Bronze Age Mediterranean areal Sprachbund of Tyrsenian phonotactic and morphological type — an areal cousin, not a genetic descendant, of Etruscan and Lemnian. The formal Bayesian posterior on this hypothesis (denoted H_AREA throughout) reached 97.21% across seven candidate language families and was robust under all prior-sensitivity tests. By Round 30 a deeper hypothesis (H_NEO) had emerged: that Linear A is the last direct epigraphic witness of a Late Neolithic Anatolian-Aegean substrate language family carried by the first farmers from western Anatolia into Crete c. 7000 BCE, of which Tyrsenian, Pre-Greek, Pre-Hattic, Old European, and Vasconic are sub-diagnostic-depth collateral branches. The Round 31 final formal Bayesian synthesis, run over eleven hypotheses and twenty-five evidence pieces with proper normalised likelihoods, yields P(H_NEO) = 99.09% under default priors, robust under jackknife and across six alternative prior sets (range 84.5% to 99.8%). H_AREA is what H_NEO looks like at the Bronze Age cross-section; the two are not strictly competing.
+Second, the project's central conclusion has shifted across its 32 rounds. Through Round 27 the working model was that Minoan participated in a Bronze Age Mediterranean areal Sprachbund of Tyrsenian phonotactic and morphological type — an areal cousin, not a genetic descendant, of Etruscan and Lemnian. The formal Bayesian posterior on this hypothesis (denoted H_AREA throughout) reached 97.21% across seven candidate language families and was robust under all prior-sensitivity tests. By Round 30 a deeper hypothesis (H_NEO) had emerged: that Linear A is the last direct epigraphic witness of a Late Neolithic Anatolian-Aegean substrate language family carried by the first farmers from western Anatolia into Crete c. 7000 BCE, of which Tyrsenian, Pre-Greek, Pre-Hattic, Old European, and Vasconic are sub-diagnostic-depth collateral branches. The Round 31 final formal Bayesian synthesis, run over eleven hypotheses and twenty-five evidence pieces, yielded P(H_NEO) = 99.09% under default priors. Round 35's corpus-scale Pre-Greek phonotactic blind test (`analysis/pregreek_blind_test.py`) returned no significant signal and refuted that single sub-prediction; the Round-35 re-run (`analysis/bayesian_synthesis_r35.py`) drops the Pre-Greek piece and reports P(H_NEO) = 94.54% (conservative) / 98.60% (midline) / 99.71% (generous), with Bayes factor H_NEO:H_AREA = 53.13 on data alone — in the Kass-Raftery "very strong" band rather than the "decisive" band, and modal under every prior tested. H_AREA is what H_NEO looks like at the Bronze Age cross-section; the two are not strictly competing.
 
 Third, this monograph is written to be definitive in scope but honest in calibration. Where confidence is high (KU-RO arithmetic, place names, Cretan Hieroglyphic continuity, LA→LB Mycenaean preservation pattern, the Tyrsenian phonotactic type-match), the monograph says so plainly. Where confidence is moderate (the case system, the libation formula structure, the deity identifications), the monograph reports the evidence and its limits. Where confidence is low or claims have been refuted (genetic Tyrsenian, Hattic substrate, Hurrian, Semitic, Indo-European, the *301 = JO assignment, productive -KE past tense), the monograph reports the refutation and walks through the reasoning. Every claim is graded against the calibrated confidence ledger of Section 36.
 
@@ -105,7 +105,7 @@ First, they can quantify the structural shape of the language: phoneme distribut
 
 Second, they can run systematic comparisons against candidate language families and reject those that fail typological, phonological, or basic-vocabulary tests. This is the work of Sections 14–21. The rejections are firmer than the acceptances: the Round 22 ML classifier reliably places Hurrian last and Tyrsenian first; the Round 23 Swadesh test reliably falsifies any close-genetic-relation hypothesis; the Round 26 sound-correspondence test reliably falsifies any genetic hypothesis at Bronze Age depths.
 
-Third, they can integrate evidence streams via formal Bayesian inference. The Round 25/27/29 Bayesian frameworks and the Round 31 final synthesis combine 25 evidence pieces across 11 hypotheses with proper normalised likelihoods, yielding posteriors that are robust under prior-sensitivity, jackknife, and recency-weighting tests. The Bayesian framework forces explicit calibration of evidence rigour and explicit statement of the hypothesis space. The Round 31 result — P(H_NEO) = 99.09% under default priors, range [84.5%, 99.8%] across six alternative priors — is the project's quantitative bottom line.
+Third, they can integrate evidence streams via formal Bayesian inference. The Round 25/27/29 Bayesian frameworks and the Round 31 final synthesis combine 25 evidence pieces across 11 hypotheses with proper normalised likelihoods, yielding posteriors that are robust under prior-sensitivity, jackknife, and recency-weighting tests. The Bayesian framework forces explicit calibration of evidence rigour and explicit statement of the hypothesis space. The Round-35 revised result — P(H_NEO) = 94.54% / 98.60% / 99.71% across CONSERVATIVE / MIDLINE / GENEROUS scenarios after the Pre-Greek phonotactic sub-prediction was refuted at corpus scale and dropped (`analysis/bayesian_synthesis_r35.py`) — is the project's quantitative bottom line.
 
 Fourth, they can do what a single human reader cannot: hold the full 1,721-inscription, 8,600-token corpus in working memory and run repeated systematic queries against it. The corpus-wide statistics (the 83.9% hapax ratio, the 5.8% /o/ frequency, the 23% suffix-share, the 7.0% prefix-share, the 3.28 suffix-to-prefix type ratio) are direct readings of the full corpus that no piecemeal manual analysis would produce.
 
@@ -167,26 +167,26 @@ The 25 evidence pieces span the full range of the project's findings: vowel dist
 
 Each evidence piece carries a rigour weight (high/medium/low) and a per-hypothesis likelihood P(E|H). Likelihoods are calibrated on a four-point scale (0.95 expected / 0.50 plausible / 0.20 surprising / 0.05 near-falsified) with intermediate values where the evidence partially supports or partially refutes a hypothesis. Sequential Bayesian update yields the posterior P(H|E).
 
-**Final posterior under default priors (Round 31):**
+**Round-31 posterior under default priors (superseded by Round 35; see correction below):**
 
-| Hypothesis | Posterior |
-|------------|-----------|
-| H9 Anatolian-Neolithic (H_NEO) | **99.09%** |
-| H2 Tyrsenian-areal | 0.91% |
-| H7 Anatolian-substrate | 0.01% |
-| H6 Isolate | 0.00% |
-| H1 Tyrsenian-genetic | 0.00% |
-| H10 Vasconic | 0.00% |
-| H8 Hattic-genetic | 0.00% |
-| H4 Hurro-Urartian | 0.00% |
-| H3 Anatolian-IE | 0.00% |
-| H5 Semitic | 0.00% |
+| Hypothesis | Posterior (R31, original) | Posterior (R35, Pre-Greek dropped) |
+|------------|---------------------------|------------------------------------|
+| H9 Anatolian-Neolithic (H_NEO) | **99.09%** | **98.60%** (midline) |
+| H2 Tyrsenian-areal | 0.91% | 1.39% |
+| H7 Anatolian-substrate | 0.01% | 0.01% |
+| H6 Isolate | 0.00% | 0.01% |
+| H1 Tyrsenian-genetic | 0.00% | 0.00% |
+| H10 Vasconic | 0.00% | 0.00% |
+| H8 Hattic-genetic | 0.00% | 0.00% |
+| H4 Hurro-Urartian | 0.00% | 0.00% |
+| H3 Anatolian-IE | 0.00% | 0.00% |
+| H5 Semitic | 0.00% | 0.00% |
 
-The Bayes factor H9 vs H2 is 82.1 — decisive on the Kass-Raftery (1995) scale. Sensitivity analysis under six alternative priors yields P(H_NEO) values from 84.5% to 99.8%, with H_NEO as the modal hypothesis under all six.
+The Bayes factor H9 vs H2 is 82.1 on the Kass-Raftery (1995) scale. Sensitivity analysis under six alternative priors yields P(H_NEO) values from 84.5% to 99.8%, with H_NEO as the modal hypothesis under all six.
 
 Jackknife (leave-one-out) analysis shows no modal flip. Recency-weighting only strengthens the H9 result. Subset analysis (high-rigour-only, corpus-internal-only, post-Round-26-only) similarly preserves the H9 modal. The single subset analysis where the modal flips is morphology-only (where H2 leads at 42.9%): this reflects the fact that LA's typological morphology is unambiguously Tyrsenian-shaped, and H_NEO must allow that the Cretan branch's morphology is Tyrsenian-shaped as a sister-branch retention. Once non-morphological evidence (Swadesh, divergence dating, lexical-field bias, aDNA, archaeology) is included, H9 dominates by an order of magnitude.
 
-The Bayesian framework at Round 31 is the project's most rigorous instrument and the basis for the headline confidence claim P(H_NEO) = 99.09%.
+**Round 35 correction.** The Round 31 final posterior of 99.09% was conditioned on a Pre-Greek phonotactic sub-prediction that a corpus-scale 12-marker blind test (`analysis/pregreek_blind_test.py`, two null distributions, 10,000 permutations each) subsequently refuted: p(>=1 marker) = 1.000, p(>=2) = 0.59 / 0.93, p(>=3) = 0.13 / 0.26. The Round-35 re-run (`analysis/bayesian_synthesis_r35.py`) drops that one evidence piece and re-reports a three-scenario posterior: CONSERVATIVE P(H_NEO) = 94.54% (BF = 62.79, sceptical prior 0.05, Pre-Greek + verb-paradigm proxy dropped); MIDLINE P(H_NEO) = 98.60% (BF = 53.13, default prior, Pre-Greek dropped only); GENEROUS P(H_NEO) = 99.71% (BF = 53.13, H9-friendly prior 0.55). The Bayes factor on data alone is therefore in the Kass-Raftery "very strong" band (BF > 30), no longer the "decisive" band (BF > 100). H_NEO remains the modal hypothesis under every prior tested, and the Round-35 framing of the headline claim is **P(H_NEO) in [94.54%, 99.71%], midline 98.60%**, not the unrevised 99.09%.
 
 ---
 
@@ -304,11 +304,11 @@ We downgrade -KE to "likely fossilised, not productive" (confidence 3/10). Round
 
 ### 10.5 Verb Morphology
 
-Verbal morphology is the **least well-understood** subsystem of Minoan. The corpus is dominated by administrative entries (which are largely verbless) and by ritual formulae (which use a single fossilised verb phrase). The strongest verb-like paradigm identified is **U-NA-(RU-)KA-NA-** with -SI / -TI / -JA-SI alternations, centred on the formula stem KA-NA. The U-NA- paradigm exhibits **9 distinct inflectional forms**:
+Verbal morphology is the **least well-understood** subsystem of Minoan. The corpus is dominated by administrative entries (which are largely verbless) and by ritual formulae (which use a single fossilised verb phrase). The strongest formulaic stem identified is **U-NA-(RU-)KA-NA-** with -SI / -TI / -JA-SI alternations, centred on KA-NA. Round 35's full attestation audit (`analysis/verb_paradigm_full.py`) reframes this material: bare KA-NA appears on Hagia Triada admin tablets HT 23a and HT 123+124b next to CYP and KU-RO 20 totals as a **noun** in inventory context. The libation-formula occurrences are deverbal-nominal predicates, not finite verbs. KA-NA is therefore best read as a **deverbal-nominal stem with predicative use in formulae** ("offering / rite / sacred-portion"), not as a verb root with a 9-cell inflectional paradigm. The previously-tabulated nine surface forms remain attested but are recategorised as predicative and derivational variants of a nominal stem rather than inflected cells of a finite paradigm:
 
 1. U-NA- (bare stem)
 2. U-NA-RU- (extended stem)
-3. U-NA-KA-NA-SI (most frequent finite form)
+3. U-NA-KA-NA-SI (most frequent predicative form)
 4. U-NA-RU-KA-NA-TI (with locative)
 5. U-NA-A-KA-NA-SI (with article)
 6. U-NA-MI- (with -MI possessive)
@@ -316,7 +316,7 @@ Verbal morphology is the **least well-understood** subsystem of Minoan. The corp
 8. U-NA-RU-KA-NA-NA-SI (with -NA-SI double marker)
 9. U-NA-MI-NA-SI (compound with -NA-SI)
 
-This is the strongest verb paradigm in Linear A — but person, number, tense, and aspect distinctions are not reconstructible from these nine forms alone. The U-NA- prefix appears to be a verbal/directional element; KA-NA appears to be the verb root or an incorporated object (possibly the divine name KA-NA itself, in which case U-NA-KA-NA-SI = "dedicate-for-KA-NA"). The Round 28 STRONG-tier rating for U-NA-KA-NA-SI confirms its role as the V slot of the libation formula.
+This is the most-elaborated formulaic stem in Linear A, but person, number, tense, and aspect distinctions are not reconstructible — and given the Round-35 reading of KA-NA as a noun, finite-verb morphology was probably never the right typological frame for these surface alternations. The U-NA- prefix appears to be a verbal/directional element; KA-NA itself is now read as the nominal head ("offering / sacred-portion"), so U-NA-KA-NA-SI parses as "(it is) for-the-offering" / "for KA-NA" — a deverbal-nominal predicate, not a finite verb. The Round 28 STRONG-tier rating for U-NA-KA-NA-SI is preserved for its role as the predicative element of the libation formula.
 
 A new candidate verb paradigm DA-DU- was flagged in Round 26-28 work: DA-DU appears across 4+ inscriptions in ritual contexts (DRA Zg 1, HT 95a, HT Zb 160, KN Zf 31), in possible compounds DA-DU-MI-NE, DA-DU-PU2-RE, DA-DU-MA-TA. The paradigm is too underdeveloped to extract specific inflectional cells, but the recurrence of DA-DU- across multiple sites and contexts suggests a productive verbal or ritual-action root. Further tracing is flagged for future work.
 
@@ -567,7 +567,7 @@ The Round 26 divergence-dating audit (`divergence_dating.py`) used Bayesian phyl
 
 The Tyrsenian-genetic hypothesis fails three of the four comparative-method tests (sound correspondences, Swadesh retention, divergence dating). It passes only the typological test. The Round 31 final Bayesian synthesis assigns H1 Tyrsenian-genetic a posterior probability of 0.00%. The genetic Tyrsenian hypothesis is closed.
 
-The Tyrsenian-AREAL hypothesis (typological convergence in a Mediterranean Bronze-Age Sprachbund) survives the comparative-method audit — it does not require regular sound correspondences or basic-vocabulary retention. The Round 27 formal Bayesian update assigned H2 Tyrsenian-areal a posterior of 97.21%, robust under all sensitivity priors. However, the Round 31 final synthesis (which adds H9 Anatolian-Neolithic to the hypothesis space) places H2 at only 0.91%, with H9 dominating at 99.09%. The interpretation is that **H2 is what H9 looks like at the Bronze-Age cross-section**: when the hypothesis space includes a deeper Neolithic substrate option, the Bronze-Age areal Sprachbund picture is subsumed under the deeper substrate-continuum picture.
+The Tyrsenian-AREAL hypothesis (typological convergence in a Mediterranean Bronze-Age Sprachbund) survives the comparative-method audit — it does not require regular sound correspondences or basic-vocabulary retention. The Round 27 formal Bayesian update assigned H2 Tyrsenian-areal a posterior of 97.21%, robust under all sensitivity priors. However, the Round 31 final synthesis (which adds H9 Anatolian-Neolithic to the hypothesis space) placed H2 at 0.91% with H9 dominating at 99.09%; the Round-35 revision (Pre-Greek dropped) places H2 at 1.39% with H9 at 98.60% (midline). The interpretation is that **H2 is what H9 looks like at the Bronze-Age cross-section**: when the hypothesis space includes a deeper Neolithic substrate option, the Bronze-Age areal Sprachbund picture is subsumed under the deeper substrate-continuum picture.
 
 ## 18. The Anatolian-Substrate Hypothesis: Refuted
 
@@ -649,11 +649,11 @@ The Round 30 neolithic_substrate_test assessed H_NEO against H_AREA (Bronze-Age 
 
 H_NEO predicts 7/7 ex ante; H_AREA predicts 2/7. The other five are accommodated by H_AREA but not predicted. H_NEO is the more predictive hypothesis.
 
-### 21.3 The Round 31 Formal Bayesian Result
+### 21.3 The Round 31 Formal Bayesian Result (Round 35 revision)
 
-The Round 31 final formal Bayesian synthesis (chapter 8, appendix E) places P(H_NEO) = 99.09% under default priors, modal under all six alternative prior sets tested (range 84.5%-99.8%), robust under jackknife (no leave-one-out shifts the modal), and decisive vs runner-up (Bayes factor H_NEO:H_AREA = 109).
+The Round 31 final formal Bayesian synthesis placed P(H_NEO) = 99.09% under default priors. Round 35's corpus-scale blind test of Beekes' Pre-Greek phonotactic markers (`analysis/pregreek_blind_test.py`) returned no significant signal (p in {1.000, 0.59-0.93, 0.13-0.26} across thresholds and two null distributions). The Pre-Greek lexical/phonotactic evidence piece was therefore dropped and the synthesis re-run (`analysis/bayesian_synthesis_r35.py`). The revised three-scenario posterior on H_NEO is CONSERVATIVE 94.54% (BF = 62.79, prior 0.05, Pre-Greek + verb-paradigm proxy dropped), MIDLINE 98.60% (BF = 53.13, default prior, Pre-Greek dropped), GENEROUS 99.71% (BF = 53.13, H9-friendly prior 0.55). H_NEO remains modal under all six alternative prior sets tested (range 86.1%-99.8% post-revision), robust under jackknife (no leave-one-out shifts the modal), and very strong vs runner-up (Bayes factor H_NEO:H_AREA = 53.13 on data alone, in the Kass-Raftery "very strong" band, no longer the "decisive" band).
 
-The decisive evidence pieces (those with the largest posterior shifts) are:
+The largest-Bayes-factor evidence pieces (those with the biggest posterior shifts) are:
 - divergence_dating_7500_to_25000_ya: BF(H9 vs H2) = 2.71
 - swadesh_zero_match: BF = 1.90
 - aDNA_continuity_7000BCE_to_LM: BF = 1.90
@@ -663,7 +663,7 @@ These are exactly the predictions where H_NEO outperforms H_AREA on ex ante grou
 
 ### 21.4 The Methodological Caveat
 
-H_NEO is an **extraordinary claim** that is **methodologically underdetermined**: at ~9000-year divergence, regular comparative method cannot work, so H_NEO predicts that H_AREA-style evidence is ALL we will ever see at the linguistic level. The hypothesis is cohesive, predictive, and externally corroborated by aDNA and archaeology — but it cannot be proven by standard linguistic tools. The 99.09% Bayesian posterior reflects the cumulative weight of converging evidence streams, not a single decisive proof.
+H_NEO is an **extraordinary claim** that is **methodologically underdetermined**: at ~9000-year divergence, regular comparative method cannot work, so H_NEO predicts that H_AREA-style evidence is ALL we will ever see at the linguistic level. The hypothesis is cohesive, predictive, and externally corroborated by aDNA and archaeology — but it cannot be proven by standard linguistic tools. The Round-35 revised Bayesian posterior on H_NEO (94.54% conservative / 98.60% midline / 99.71% generous, Bayes factor H_NEO:H_AREA = 53.13 on data alone) reflects the cumulative weight of converging evidence streams, not a single decisive proof, and is now in the Kass-Raftery "very strong" rather than "decisive" band on data alone.
 
 The hypothesis is, however, falsifiable. The Round 32 falsifiability audit (chapter 37) lists 16 falsification conditions for H_NEO, of which 2 (a bilingual proving LA is Greek/IE/Semitic, and discovery of regular sound correspondences with any attested family) would shift the modal hypothesis. The other 14 falsifiers would weaken H_NEO without flipping the modal.
 
@@ -718,7 +718,7 @@ The DU-PU2-RE element appears in two libation attestations: JA-DI-KI-TE-TE-DU-PU
 
 ### 22.5 Minoan Religion
 
-The libation formula reveals the structural outline of Minoan ritual: a vocative invocation of a male deity (the *301-WA deity, possibly the male consort of the principal goddess), localisation at Mt Dikte (the sacred mountain associated in classical tradition with the birth of Zeus), invocation of the principal goddess JA-SA-SA-RA-ME ("the Lady"), a dedicatory verb (U-NA-KA-NA-SI "dedicate"), and locative closing phrases. The formula is pan-Cretan, attested at peak sanctuaries across the island, suggesting an island-wide ritual koine — the same prayer worked at any peak sanctuary.
+The libation formula reveals the structural outline of Minoan ritual: a vocative invocation of a male deity (the *301-WA deity, possibly the male consort of the principal goddess), localisation at Mt Dikte (the sacred mountain associated in classical tradition with the birth of Zeus), invocation of the principal goddess JA-SA-SA-RA-ME ("the Lady"), a dedicatory predicate (U-NA-KA-NA-SI "(it is) for the offering / for KA-NA" — a deverbal-nominal predicate per the Round-35 KA-NA audit, not a finite verb), and locative closing phrases. The formula is pan-Cretan, attested at peak sanctuaries across the island, suggesting an island-wide ritual koine — the same prayer worked at any peak sanctuary.
 
 The Minoan deities revealed by the formula and by associated dedicatory inscriptions include:
 - **JA-SA-SA-RA-ME / SA-SA-RA-ME**: the principal goddess, "the Lady", with the Anatolian-areal cult title *ishasara* (chapter 24).
@@ -781,11 +781,11 @@ Critically, **DA-MA-TE survives into Linear B** (chapter 28), proving cult-onoma
 
 The Round 28 cross-script analysis confirms that the I-DA-MA-TE form appears in identical 4-sign sequences in both Cretan Hieroglyphic (Arkalochori AR Zf 1+2) and Linear A — the same signs, the same religious vocabulary, the same word, on objects from the same sanctuary across at least a century of script evolution. This is the strongest single piece of evidence for CH-LA language continuity (chapter 27).
 
-### 24.3 KA-NA (secondary deity / cult image)
+### 24.3 KA-NA (deverbal-nominal stem; older reading "secondary deity / cult image")
 
-KA-NA appears 13 times across the corpus, predominantly in ritual contexts and centrally in the libation-formula verb U-NA-KA-NA-SI ("dedicated for KA-NA"). The reading is moderately confident: KA-NA is the dedicatory object of the libation verb, suggesting a divine name or a cult image that is the recipient of dedications.
+KA-NA appears 13 times across the corpus. Round 35's full attestation audit (`analysis/verb_paradigm_full.py`) shows that bare KA-NA appears on Hagia Triada admin tablets HT 23a and HT 123+124b next to CYP and KU-RO 20 totals — i.e. as a **noun in inventory context**, not as a verb. The libation-formula occurrences (U-NA-KA-NA-SI etc.) are deverbal-nominal predicates rather than finite-verb forms. The current reading is therefore: KA-NA is a **deverbal-nominal stem** ("offering / rite / sacred-portion") with predicative use in formulae; "(it is) for KA-NA" / "(it is) for the offering" is the predicative parse of U-NA-KA-NA-SI.
 
-The Hattic comparison with *kana*(s) — a cult element in the Hattic ritual literature — is suggestive but not decisive. The Round 28 vocabulary audit places KA-NA in the WEAK tier (3/10 confidence), pending further evidence. The form may also be linked to a specific cult site or a ritual instrument, in which case the reading would shift from "deity" to "shrine" or "vessel".
+The Hattic comparison with *kana*(s) — a cult element in the Hattic ritual literature — remains suggestive but not decisive. The Round 28 vocabulary audit places KA-NA in the WEAK tier (3/10 confidence), pending further evidence. The older "deity / cult image" reading is preserved as a residual possibility (the noun could itself have been a cult-name) but the primary reading after Round 35 is the deverbal-nominal one.
 
 ### 24.4 Other Divine Names
 
@@ -1093,11 +1093,11 @@ The Tier 1 (Confirmed) entries are those for which arithmetic, bilingual, or com
 
 **I-DA-MA-TE / DA-MA-TE** "Mother Ida / Mother Goddess / proto-Demeter" (5★). Attested on Arkalochori bronze axes (AR Zf 1 and AR Zf 2) and Kythera vessel (KY Za 2). Survives into Linear B and into classical Greek as Δημήτηρ. The strongest single piece of evidence for cult-onomastic continuity from Minoan into Greek.
 
-### 31.4 Verbal Stem
+### 31.4 Predicative Stem (formerly "Verbal Stem")
 
-**U-NA-** "verbal/directional prefix" (8/10). The strongest verb-paradigm scaffold in Linear A. Nine inflectional cells documented (U-NA-, U-NA-RU-, U-NA-KA-NA-SI, U-NA-RU-KA-NA-TI, U-NA-A-KA-NA-SI, etc.).
+**U-NA-** "verbal/directional prefix" (8/10). The strongest formulaic-stem scaffold in Linear A. Nine surface variants documented (U-NA-, U-NA-RU-, U-NA-KA-NA-SI, U-NA-RU-KA-NA-TI, U-NA-A-KA-NA-SI, etc.). Round 35 (`analysis/verb_paradigm_full.py`) reframes these as predicative/derivational variants of a deverbal-nominal stem KA-NA, not inflectional cells of a finite-verb paradigm.
 
-**U-NA-KA-NA-SI** "dedicated for KA-NA / ritual offering verb" (8/10). The libation-formula verb (V slot). Multi-attested at Iouktas, Palaikastro, Kophinas, Symi (6 inscriptions). Round 28 STRONG-tier rating.
+**U-NA-KA-NA-SI** "dedicated for KA-NA / sacred-offering predicate" (8/10). The libation-formula predicative element (V slot). Multi-attested at Iouktas, Palaikastro, Kophinas, Symi (6 inscriptions). Round 28 STRONG-tier rating preserved; Round 35 reading: a deverbal-nominal predicate ("(it is) for the offering"), not a finite verb.
 
 ### 31.5 Demonstrative
 
@@ -1173,7 +1173,7 @@ Tier 2 (High) entries are those for which the structural function is recovered a
 
 ### 32.3 Tier 2 Theonyms
 
-**KA-NA** "secondary deity / cult image" (T3, edges into T2). Centrally in the libation-formula verb U-NA-KA-NA-SI as the dedicatory object. Possible Hattic *kana*(s) cult element parallel.
+**KA-NA** "offering / sacred-portion (deverbal-nominal stem); secondary deity / cult image (older reading)" (T3, edges into T2). Round 35 (`analysis/verb_paradigm_full.py`) reads bare KA-NA on HT 23a and HT 123+124b (next to CYP and KU-RO 20 totals) as a noun in admin context; the libation-formula occurrences (U-NA-KA-NA-SI etc.) are deverbal-nominal predicates rather than finite verbs. Possible Hattic *kana*(s) cult element parallel preserved.
 
 **PA-DE** "Paian / healer-god" (T2 moderate). Three attestations on HT 9a, HT 9b, HT 122a with VIN; LB Fp 1 oil-offering parallel; classical Greek παιάν "Paean" / Apollo-as-healer.
 
@@ -1253,7 +1253,7 @@ Tier 4 (Speculative) entries are those for which a Pre-Greek substrate (Beekes 2
 
 **NA-U** "ship / sailor" (T4 substring). 7 inscriptions HT 9a, HT 9b, HT 16. Pre-Greek *nautes / naus*.
 
-The Tier 4 register illustrates that Pre-Greek substrate readings are pervasive in the Linear A corpus. Of 259 Pre-Greek etyma (Beekes 2010) tested against the Linear A corpus in Round 22 significance testing, 21 yielded strong matches with semantic context (binomial p = 8.9 × 10⁻⁸; survives BH-FDR). This is the single strongest non-grammatical lexical signal in the project.
+The Tier 4 register illustrates that individual Pre-Greek substrate readings are plausible across the Linear A corpus. Of 259 Pre-Greek etyma (Beekes 2010) tested against the Linear A corpus in Round 22 per-lemma testing, 21 yielded strong matches with semantic context (binomial p = 8.9 × 10⁻⁸; survives BH-FDR). **However, the Round-35 corpus-scale 12-marker blind test (`analysis/pregreek_blind_test.py`) returns no significant Pre-Greek phonotactic signal at p < 0.05 over either of two null distributions (p(>=1 marker) = 1.000; p(>=2) = 0.59 / 0.93; p(>=3) = 0.13 / 0.26 across nulls; 10,000 permutations each).** The per-lemma audit therefore stands at the level of curated single-word matches, but the corpus-scale phonotactic prediction has failed; the Tier-4 Pre-Greek readings are individually plausible but do not aggregate into a corpus-wide Pre-Greek lexical signal.
 
 ---
 
