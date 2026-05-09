@@ -220,14 +220,20 @@ observations; Fisher exact p=0.14 — NOT statistically significant at
 -KE-bearing lexemes exist in the corpus; an open-exploration
 analysis suggests these are fossilised forms, not a live morpheme.
 
-**Verb paradigms (Round 26)**: a composite-score search for verb
-stems returned **A-TA-I-*301-WA-JA as the highest-scoring
-candidate (composite=56)** — the head element of the libation
-formula is the strongest verb-stem candidate in the corpus. The
-**U-NA- paradigm with 9 distinct inflectional forms** is confirmed
-(U-NA-, U-NA-KA-NA-SI, U-NA-RU-KA-NA-TI, U-NA-A-KA-NA-SI, etc.) —
-the strongest verb paradigm in Linear A. A **NEW DA-DU- candidate**
-is flagged for further tracing.
+**Verb paradigms (Round 26, refined Round 35)**: a composite-score
+search for verb stems originally returned **A-TA-I-*301-WA-JA as the
+highest-scoring candidate (composite=56)** and the **U-NA-(RU-)KA-NA-
+stem with 9 distinct surface forms** (U-NA-, U-NA-KA-NA-SI,
+U-NA-RU-KA-NA-TI, U-NA-A-KA-NA-SI, etc.). Round 35
+(`analysis/verb_paradigm_full.py`) reframes the latter: bare KA-NA
+appears on Hagia Triada admin tablets HT 23a and HT 123+124b next to
+CYP and KU-RO 20 totals as a **noun** in inventory context. KA-NA is
+therefore a **deverbal-nominal stem with predicative use in formulae**
+("offering / rite / sacred-portion"), not a verb root with a 9-cell
+inflectional paradigm; the nine surface forms are predicative and
+derivational variants of a nominal stem. A-TA-I-*301-WA-JA is
+reanalysed (Round 28) as a compound vocative divine address, not a
+verb. A **NEW DA-DU- candidate** is flagged for further tracing.
 
 **Round 29 — SUFFIX-DOMINANT typology (decisive against H_AS)**:
 across LA's 8 canonical suffixes (-SI, -TI, -NA, -TE, -RE, -ME, -MA,
@@ -259,7 +265,7 @@ retention windows. See `swadesh_comparison_results.txt`.
 A-TA-I-*301-WA-JA     "This deity *301-WA"   (DEM + theonym + CASE; HEAD VERB candidate, R26)
 JA-DI-KI-TU           "of Dikte"             (ART + Mt.Dikte, gen.)
 JA-SA-SA-RA-ME        "O Lady, she"          (VOC + title 5★ + PRON)
-U-NA-KA-NA-SI         "dedicated-for KA-NA"  (VERB-paradigm member, 9 forms confirmed R26)
+U-NA-KA-NA-SI         "(it is) for KA-NA"    (deverbal-nominal predicate; KA-NA also a bare noun on HT 23a / HT 123+124b — R35 verb_paradigm_full.py)
 I-PI-NA-MA            "in PINA-(place)"      (LOC phrase)
 SI-RU-TE              "(at) SI-RU"           (CLOSE + LOC)
 ```
@@ -540,7 +546,11 @@ Despite substantial progress, full decipherment is blocked by:
   sound rules FAIL.** GENETIC Tyrsenian DOWNGRADED to **2/10**.
 - **Divergence dating**: ~7,500-10,000 ya required.
 - **Verb paradigms deep**: A-TA-I-*301-WA-JA composite 56;
-  U-NA- 9-form paradigm.
+  U-NA-(RU-)KA-NA- 9 surface forms (recategorised by R35
+  `analysis/verb_paradigm_full.py` as predicative/derivational
+  variants of a deverbal-nominal stem KA-NA, not finite-verb cells;
+  bare KA-NA on HT 23a + HT 123+124b admin tablets next to CYP and
+  KU-RO 20 totals = noun in inventory context).
 - **Deity identification**: SA-SA-RA-ME 5★; I-DA-MA-TE 5★.
   PA-DE and DA-MA-TE survive into Linear B.
 - **Visualizations**: 7 HTML viz pages.

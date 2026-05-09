@@ -97,6 +97,12 @@ ml_revalidation re-runs the Round 22 phonotactic test under SIX entirely differe
 
 neolithic_substrate_test proposes H_NEO: LA is the last administrative witness of a Neolithic Aegean substrate carried by the first Anatolian farmers c. 7000 BCE.  This unifies all surviving evidence: LA's Tyrsenian-areal phonotactics (the substrate is shared); the failed sound correspondences (substrate is too deep for genetic rules); the divergence-dating window; LA->LB continuity (substrate persists into Greek); and the Pre-Greek + Anatolian + Eteocretan parallels (all are surface manifestations of the same Neolithic stratum). eteocretan_full_audit confirms Eteocretan as a late Minoan descendant. keftiu_deep_extraction harvests Egyptian-Aegean evidence. trade_network reconstructs the supply chain. personal_names_etymology applies five-test etymology to the top-30 names.
 
+## Phase 11: Audit and downgrade (Round 35)
+
+**Round 35**
+
+Three load-bearing claims were audited adversarially. (a) The Round-33 *sign *118 unusual polyvalence* claim is **refuted** by `analysis/sign_polyvalence_audit.py`: of 113 signs attested >=5 times, zero are statistically polyvalent at BH-FDR q<0.05; *118 itself ranks 87/113 by Shannon entropy (H=0.516, mean=0.990, bootstrap p=1.000) — more specific than the typical syllabogram, not less. (Salgarella's separate *118 = standard dry-measure unit reading per se still stands.) (b) The Pre-Greek phonotactic sub-prediction of H_NEO is **absent at corpus scale** under `analysis/pregreek_blind_test.py` (12 markers, two nulls, 10,000 perms; p>=1=1.000, p>=2=0.59/0.93, p>=3=0.13/0.26). (c) The U-NA-(RU-)KA-NA- "9-form verb paradigm" reading is **refined** by `analysis/verb_paradigm_full.py`: bare KA-NA appears on HT 23a and HT 123+124b admin tablets next to CYP and KU-RO 20 totals as a noun, so KA-NA is best read as a deverbal-nominal stem with predicative use in formulae, not a finite verb with 9 inflected cells. The Round-31 final Bayesian (P(H_NEO)=99.09%) is **revised** by `analysis/bayesian_synthesis_r35.py`: dropping the refuted Pre-Greek evidence, the three-scenario posterior is CONSERVATIVE 94.54% (BF=62.79) / MIDLINE 98.60% (BF=53.13) / GENEROUS 99.71% (BF=53.13). The Bayes factor on data falls into the Kass-Raftery "very strong" band (BF>30); the original "decisive" framing (BF>100) is downgraded. H_NEO remains modal under every prior tested.
+
 ## Hypothesis lifecycle
 
 | Hypothesis | Proposed | Status | Killed in round |
@@ -122,6 +128,7 @@ neolithic_substrate_test proposes H_NEO: LA is the last administrative witness o
 - **Round 28**: anatolian_bayesian_revalidation reverses Round 27's heuristic ledger by formal Bayesian update.
 - **Round 29**: ml_revalidation under SIX methodologies updates Round 22's Lemnian rank-1 to Etruscan rank-1.
 - **Round 30**: neolithic_substrate_test proposes H_NEO unifying model.
+- **Round 35**: sign_polyvalence_audit refutes the R33 *118 polyvalence claim; pregreek_blind_test finds no Pre-Greek phonotactic signal at corpus scale; verb_paradigm_full reframes KA-NA as deverbal-nominal; bayesian_synthesis_r35 revises P(H_NEO) to [94.54%, 99.71%], midline 98.60%, with BF in the Kass-Raftery "very strong" band rather than "decisive".
 
 ## Pointers
 

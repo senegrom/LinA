@@ -148,9 +148,17 @@ SI-RU-TE             (LOC closing)           "at SIRU"
 
 **Confidence**: structure 60%, specific meanings 20%. Note: the
 Form A vs Form B case alternation has n=4 triple-observations and
-Fisher p=0.14 — NOT significant. Round 26 identifies A-TA-I-*301-WA-JA
-as the strongest verb-stem candidate in the corpus (composite=56),
-and U-NA- as a confirmed 9-form verb paradigm.
+Fisher p=0.14 — NOT significant. Round 26 originally identified
+A-TA-I-*301-WA-JA as the strongest verb-stem candidate (composite=56)
+and U-NA-(RU-)KA-NA- as a 9-surface-form paradigm. Round 28 reanalyses
+A-TA-I-*301-WA-JA as a compound vocative divine address, not a verb.
+Round 35 (`analysis/verb_paradigm_full.py`) further reframes
+U-NA-(RU-)KA-NA-: bare KA-NA appears on HT 23a and HT 123+124b admin
+tablets next to CYP and KU-RO 20 totals as a noun, so KA-NA is best
+read as a **deverbal-nominal stem with predicative use in formulae**
+("offering / rite / sacred-portion"), not a finite verb with 9
+inflected cells. The nine surface forms remain attested but are
+recategorised as predicative and derivational variants.
 
 **The DU-PU2-RE element (Round 29 NEW)**: appears in two libation
 attestations — **JA-DI-KI-TE-TE-DU-PU2-RE** (PKZa15, Palaikastro
@@ -260,6 +268,34 @@ Note: the older Hattic-tabarna route was **rejected by Valerio 2015**.
   eastern Crete. Strongest LA match: **tuprmerieia ↔ DU-PU2-RE**
   in libation formula (PKZa15, HTZb160). Second-strongest:
   **inai ↔ I-NA-I-DA** on IOZa11 (Iouktas).
+
+## New in Round 35 — audit corrections
+
+- **Sign *118 polyvalence claim REFUTED** (`analysis/sign_polyvalence_audit.py`):
+  of 113 signs attested >=5 times, zero are statistically polyvalent at
+  BH-FDR q<0.05. *118 ranks 87/113 by Shannon entropy (H=0.516 bits;
+  mean across all signs = 0.990; bootstrap p=1.000) — *more specific*
+  than the typical syllabogram, not less. Salgarella's separate *118 =
+  standard dry-measure unit reading is unaffected.
+- **Pre-Greek phonotactic signal ABSENT at corpus scale**
+  (`analysis/pregreek_blind_test.py`): 12-marker blind test, two nulls,
+  10,000 perms; p>=1=1.000, p>=2=0.59/0.93, p>=3=0.13/0.26. The lexical
+  sub-prediction H_NEO put on Pre-Greek does not cash out; the
+  morphological/typological case is unaffected.
+- **Round 31 final Bayesian REVISED** via `analysis/bayesian_synthesis_r35.py`:
+  the Pre-Greek lexical evidence is dropped and a three-scenario
+  posterior is reported — CONSERVATIVE P(H_NEO)=94.54% (BF=62.79),
+  MIDLINE P(H_NEO)=98.60% (BF=53.13), GENEROUS P(H_NEO)=99.71%
+  (BF=53.13). The Bayes factor on data lies in the Kass-Raftery
+  "very strong" band (BF>30); the original "decisive" framing
+  (BF>100) is downgraded. H_NEO remains modal under every prior.
+- **KA-NA reframed as deverbal-nominal**
+  (`analysis/verb_paradigm_full.py`): bare KA-NA on HT 23a and HT
+  123+124b admin tablets next to CYP and KU-RO 20 totals = noun in
+  inventory context. The nine U-NA-(RU-)KA-NA- surface forms remain
+  attested but are recategorised as predicative/derivational variants
+  of a nominal stem ("offering / rite / sacred-portion"), not finite
+  verb cells.
 
 ## New in Round 30 — H_NEO theoretical shift
 

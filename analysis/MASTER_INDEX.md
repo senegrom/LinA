@@ -99,7 +99,7 @@ python E:/OneDrive/Coding/LinA/analysis/<script_name>.py
 | `full_translation_HT31` | 21 | [OK] | ~65% of HT31 readable: vessel inventory at PU-KO 'tower/warehouse', 3000 *815-PATAQE storage units. | 7 | 8 | 8 |
 | `semantic_fields` | 15 | [OK] | 39.5% semantic coverage; Grain:47, Oil:14, Wine:27, Personnel:28 exclusive words. | 8 | 6 | 10 |
 | `site_signature` | 18 | [OK] | 12 sites profiled; ritual (-ME/-JA) vs admin (-SI/-TI) suffix profiles differ. | 8 | 6 | 10 |
-| `verb_paradigms_deep` | 27 | [OK] | VSO-clause first-position scan; A-TA-I-*301-WA-JA paradigm scored highest as a verb candidate (score 56). | 7 | 7 | 10 |
+| `verb_paradigms_deep` | 27 | [OK] | VSO-clause first-position scan; A-TA-I-*301-WA-JA paradigm scored highest as a verb candidate (score 56). R28 reanalyses A-TA-I-*301-WA-JA as a compound vocative divine address, not a verb. R35 `verb_paradigm_full.py` reframes the U-NA-(RU-)KA-NA- 9-form paradigm as deverbal-nominal predicative/derivational variants. | 7 | 7 | 10 |
 | `deity_identification` | 27 | [OK] | Specific identifications proposed: SA-SA-RA-ME = the Lady (Asasara/Ishassara), KA-NA = wine-god/dadekum, *301 male sky-god. | 6 | 8 | 8 |
 | `etruscan_dedicatory` | 18 | [OK] | 15 Etruscan dedications; 7 structural isomorphisms with Linear A libation formula. | 6 | 8 | 8 |
 | `exotic_families_test` | 28 | [OK] | All 5 exotic families fail basic vocab and morphology tests; H_TYRS posterior unchanged. | 8 | 5 | 10 |
@@ -123,8 +123,8 @@ python E:/OneDrive/Coding/LinA/analysis/<script_name>.py
 | `formula_significance` | 12 | [OK] | Form A/B coherence raw p=0.004 (n=4 underpowered, Fisher p=0.14). | 5 | 6 | 10 |
 | `open_exploration` | 21 | [OK] | 14 incidental observations; archive-specific words at HT-Portico-11; A-TA-I-*301-WA-E variant. | 6 | 6 | 8 |
 | `scribe_dialect_patterns` | 18 | [OK] | PA/PA2/PA3, RA/RA2 preferences differ by scribe; weak evidence for scribal schools. | 7 | 4 | 10 |
-| `verb_identification` | 21 | [OK] | U-NA-(RU-)KA-NA- with -SI/-TI/-JA-SI is the strongest verb-like paradigm; -KE next-best preterite. | 5 | 7 | 8 |
-| `kana_investigation` | 15 | [OK] | 13 inscriptions, 10 ritual; KA-NA at minimum a ritual term, plausibly a divine name/epithet. | 5 | 6 | 8 |
+| `verb_identification` | 21 | [OK] | U-NA-(RU-)KA-NA- with -SI/-TI/-JA-SI is the strongest predicative paradigm; -KE next-best preterite. R35 `verb_paradigm_full.py` reframes the U-NA-(RU-)KA-NA- material as predicative/derivational variants of a deverbal-nominal stem KA-NA, not finite-verb cells. | 5 | 7 | 8 |
+| `kana_investigation` | 15 | [OK] | 13 inscriptions, 10 ritual; KA-NA at minimum a ritual term, plausibly a divine name/epithet. R35 `verb_paradigm_full.py` finds bare KA-NA on HT 23a + HT 123+124b admin tablets next to CYP and KU-RO 20 totals, so KA-NA is best read as a deverbal-nominal stem ("offering / rite / sacred-portion") with predicative use in formulae rather than a finite-verb root with a 9-cell paradigm. | 5 | 6 | 8 |
 | `thera_deep` | 18 | [OK] | 18 inscriptions pre-1628 BCE; KA-A-SI-TE possibly = later Greek kassiteros 'tin'. | 6 | 5 | 8 |
 | `vocabulary_expansion` | 18 | [OK] | 5 exact + 5 substring matches; TU-RU-SA, A-RA, PA-RE added as candidates. | 4 | 6 | 10 |
 
@@ -430,15 +430,16 @@ Read one per cluster:
 | `word_frequency_deep` | C | 18 | [OK] | 880 unique multi-syl word types; 78% hapax (extraordinarily high). |
 | `zakros_corpus` | B | 21 | [OK] | Zakros lexicon and admin pattern. |
 
-## Open questions / gaps (Round 30)
+## Open questions / gaps (Round 30, Round-35-revised)
 
-1. **Verb conjugation paradigm** - U-NA-(RU-)KA-NA- + -SI/-TI/-JA-SI is the strongest verb-like paradigm; full conjugation grid still unattested.
+1. **Verb conjugation paradigm** - the U-NA-(RU-)KA-NA- material previously read as a 9-cell verb paradigm is reframed by R35 `verb_paradigm_full.py` as predicative/derivational variants of a deverbal-nominal stem KA-NA ("offering / rite / sacred-portion"). Bare KA-NA appears on HT 23a + HT 123+124b admin tablets next to CYP and KU-RO 20 totals as a noun. A genuine finite-verb conjugation grid is still unattested.
 2. **Specific deity identification** - 'the Lady' (JA-SA-SA-RA-ME) is a title, not a name; *301-bearing male sky-god proposed but not named.
 3. **No Rosetta Stone** - the closest substitutes are LB place-name descendants, the Egyptian Keftiu corpus (`keftiu_deep_extraction`) and the Dreros 1 Eteocretan bilingual (`eteocretan_full_audit`).
 4. **Sign *301 phonetic value** - JO is best candidate; brute-force test gives modest support.
 5. **~30% of tokens** still unidentified content words.
 6. **Form A/B paradigm** - n=4 underpowered; needs 6+ more triple-observations.
 7. **Systematic sound correspondences** - none documented; only ad-hoc rules. Sound_correspondences_test confirms genetic Tyrsenian fails.
-8. **Genetic vs areal vs Neolithic substrate** - H_NEO is the most parsimonious unifying model under the present evidence; new evidence (peak-sanctuary excavations, additional bilinguals) could discriminate further.
-9. **Admin headers** (A-DU, JE-DI, DA-QE-RA, ...) - function known, exact meaning unknown.
+8. **Genetic vs areal vs Neolithic substrate** - H_NEO is the most parsimonious unifying model under the present evidence. R35 `bayesian_synthesis_r35.py` revises the Round-31 P(H_NEO)=99.09% headline to a three-scenario posterior — CONSERVATIVE 94.54% (BF=62.79), MIDLINE 98.60% (BF=53.13), GENEROUS 99.71% (BF=53.13) — after the Pre-Greek phonotactic sub-prediction was refuted by `pregreek_blind_test.py` (p>=1=1.000, p>=2=0.59/0.93, p>=3=0.13/0.26 over two nulls, 10,000 perms). The Bayes factor on data lies in the Kass-Raftery "very strong" band (BF>30); the original "decisive" framing (BF>100) is downgraded. H_NEO remains modal under every prior tested. New evidence (peak-sanctuary excavations, additional bilinguals) could discriminate further.
+9. **Sign *118 polyvalence** (R33 claim) - REFUTED by R35 `sign_polyvalence_audit.py`: of 113 signs attested >=5 times, zero are statistically polyvalent at BH-FDR q<0.05; *118 ranks 87/113 by Shannon entropy (H=0.516, mean=0.990, bootstrap p=1.000). Salgarella's separate *118 = standard dry-measure unit reading per se still stands.
+10. **Admin headers** (A-DU, JE-DI, DA-QE-RA, ...) - function known, exact meaning unknown.
 

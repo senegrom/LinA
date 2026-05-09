@@ -167,7 +167,7 @@ Six word-groups, all preserved in full, separated by 𐄁. The text is approxima
 | α | opening (deity invocation) | **A-TA-I-*301-WA-JA** |
 | β | epithet (toponym) | **JA-DI-KI-TU** |
 | γ | divine name | **JA-SA-SA-RA-ME** |
-| δ | predicate (dedication verb) | **U-NA-KA-NA-SI** |
+| δ | predicate (deverbal-nominal predicate; KA-NA = nominal stem per R35 `analysis/verb_paradigm_full.py`) | **U-NA-KA-NA-SI** |
 | ε | ritual term / place | **I-PI-NA-MA** |
 | ζ | closing (locative) | **SI-RU-TE** |
 
@@ -178,7 +178,7 @@ Six word-groups, all preserved in full, separated by 𐄁. The text is approxima
 | **A-TA-I-*301-WA-JA** | A-TA- (DEM "this") + I- (PREP) | *301-WA (theonym/epithet) | -JA (Form-A case marker, pertinentive/dative) | A-TA = Etr. ita/eta ("this"); I- = preposition (cf. I-DA-MA-TE "to Mother Ida"); -JA Form-A in 100%-correlated alternation with -E (Form-B). |
 | **JA-DI-KI-TU** | JA- (sacral / proclitic) | DI-KI (Mt Dikte) | -TU (oblique / sacral case variant) | JA- = sacral proclitic on theonyms (Tier 2); DI-KI = Mt Dikte (Glossary, Tier 1; cross-referenced with A-DI-KI-TE on KO Za 1, PK Za 11, PR Za 1). The -TU variant is rare; on most attestations the toponym appears as A-DI-KI-TE (with -TE allative). |
 | **JA-SA-SA-RA-ME** | JA- (sacral) | SA-SA-RA (the Lady stem) | -ME (3sg pronominal "she/it") | The single most attested theonym in the corpus, on 16+ ritual objects across at least 5 sites. Glossary, Tier 1. The Anatolian comparison (ishasara-) is areally suggestive but not strict Indo-European cognation. |
-| **U-NA-KA-NA-SI** | U- (verbal/directional prefix) + NA- (?) | KA-NA (root; a divine name or ritual root) | -SI (pertinentive "for / belonging to") | The canonical libation predicate. U- prefix is paralleled in U-QE-TI on PL Zf 1; -SI is the Tier-2 pertinentive (44 corpus tokens). |
+| **U-NA-KA-NA-SI** | U- (verbal/directional prefix) + NA- (?) | KA-NA (deverbal-nominal stem per R35 `analysis/verb_paradigm_full.py`: bare KA-NA on HT 23a + HT 123+124b admin tablets next to CYP and KU-RO 20 = noun; older "divine/ritual root" reading retained as residual) | -SI (pertinentive "for / belonging to") | The canonical libation predicative element &mdash; a deverbal-nominal predicate, not a finite verb. U- prefix is paralleled in U-QE-TI on PL Zf 1; -SI is the Tier-2 pertinentive (44 corpus tokens). |
 | **I-PI-NA-MA** | I- (PREP "in") | PI-NA (place / ritual term) | -MA (Form-A 3sg encl. variant of -ME) | I- = preposition; PI-NA hapax-stem; -MA paradigmatic with -ME (Tier 2). |
 | **SI-RU-TE** | — | SI-RU (place / cult site) | -TE (allative "to / toward") | SI-RU recurs on TL Za 1 (Troullos) and KO Za 1 (Kophinas) — likely a generic ritual location word, not a single specific toponym. -TE is the allative (Tier 2). |
 
@@ -191,7 +191,7 @@ Six word-groups, all preserved in full, separated by 𐄁. The text is approxima
 | **A-TA-I-*301-WA-JA** | "(I) dedicate / (this is) for the *301-WA deity" | HIGH (structurally certain; the specific theonym is not lexicalised) | The phrase opens 11 inscriptions across 5 sites (Iouktas, Kophinas, Palaikastro, Syme, Troullos). |
 | **JA-DI-KI-TU** | "(of) Mt Dikte" (sacral genitive) | HIGH | Mt Dikte is the southeastern Cretan mountain associated in classical tradition with the birth of Zeus. The variant A-DI-KI-TE (with -TE allative) is more common; -TU is the Iouktas-local oblique variant. *Glossary, Tier 1.* |
 | **JA-SA-SA-RA-ME** | "the Lady — she" (i.e., the Minoan goddess as object of the dedication) | CONFIRMED | The single most attested divine name; appears verbatim on 16+ ritual objects across 5+ sites. Anatolian *ishasara-* "lady" + Minoan -ME pronoun is the standard reading; alternative Semitic readings (Cryptcracker 2016) lack grammatical coherence. *Glossary, Tier 1.* |
-| **U-NA-KA-NA-SI** | "(it is) dedicated-for-KANA" or "is offered to KA-NA" | HIGH (grammatical structure); MODERATE (KA-NA semantics) | The canonical libation predicate. KA-NA is itself a divine-name / ritual root on 13 attestations (10 of them in ritual contexts), with at least 5 prefix combinations. *Glossary, Tier 3.* |
+| **U-NA-KA-NA-SI** | "(it is) for KA-NA / dedicated-for-the-offering" | HIGH (grammatical structure); MODERATE (KA-NA semantics) | The canonical libation predicative element, read as a deverbal-nominal predicate (R35 `analysis/verb_paradigm_full.py`), not a finite verb. KA-NA is itself attested as a bare noun on HT 23a and HT 123+124b admin tablets next to CYP and KU-RO 20 totals; the libation occurrences are predicative uses of the same nominal stem. The older "divine name / ritual root" reading (13 attestations, 10 ritual, 5 prefix combinations) is retained as a residual possibility, but the primary R35 reading is "offering / rite / sacred-portion". *Glossary, Tier 3.* |
 | **I-PI-NA-MA** | "in PI-NA, her-(possession)" or "in PI-NA, Form-A" | MODERATE | I- = preposition; PI-NA appears 5 times across 5 different sites in the libation formula but never independently — it is the encl.-bearing slot of the formula. |
 | **SI-RU-TE** | "to / at SI-RU" | MODERATE | SI-RU recurs on 5 sites (Iouktas, Kophinas, Syme, Troullos, Vrysinas). The fact that it is shared across so many sites suggests a generic ritual term ("at the holy place / at the sanctuary") rather than a specific cult site. |
 
@@ -545,7 +545,7 @@ The five case studies above together exemplify every grammatical category, every
 - **Prepositions**: I- ("to / for"), in IO Za 2 (I-PI-NA-MA) and KN Zf 31 (I-JA, I-DA-PA3-NI).
 - **Case markers**: -SI (pertinentive) on IO Za 2, KN Zf 31 short reading; -TE (allative) on IO Za 2, KN Zf 31, PR Za 1; -RE (dative) on HT 86; -NA (pertinentive II) on KN Zf 31, HT 31.
 - **Pronominal clitics**: -ME (3sg) on IO Za 2, PR Za 1; -MA (Form-A variant) attested elsewhere; -MI (1sg) on KN Zf 31.
-- **Verbal**: -KE past active on KN Zf 31, PR Za 1; -SI as verb-frame on IO Za 2's U-NA-KA-NA-SI; U- prefix on IO Za 2, KN Zf 31.
+- **Verbal / predicative**: -KE past active on KN Zf 31, PR Za 1; -SI as predicative-frame on IO Za 2's U-NA-KA-NA-SI (a deverbal-nominal predicate per R35 `analysis/verb_paradigm_full.py`, not a finite verb); U- prefix on IO Za 2, KN Zf 31.
 - **Numeric / arithmetic**: HT 86 (with verified KU-RO totals), HT 31 (with sectional totals).
 
 **Sociolinguistic register coverage.**

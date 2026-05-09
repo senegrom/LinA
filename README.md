@@ -7,7 +7,7 @@
 ![analyses](https://img.shields.io/badge/analyses-140%2B-blue)
 ![dashboard](https://img.shields.io/badge/dashboard-v3%20available-success)
 ![white%20paper](https://img.shields.io/badge/white%20paper-v3-informational)
-![Bayesian](https://img.shields.io/badge/P(H__NEO)-99.09%25-orange)
+![Bayesian](https://img.shields.io/badge/P(H__NEO)-94.5%25%E2%80%9399.7%25%20%5Bmidline%2098.6%25%5D-orange)
 ![falsifiability](https://img.shields.io/badge/falsifiability%20index-0.827-orange)
 ![corpus](https://img.shields.io/badge/corpus-1721%20inscriptions-lightgrey)
 ![python](https://img.shields.io/badge/python-3.12-blue)
@@ -22,7 +22,7 @@ Linear A is the writing system of Minoan Crete (c. 1800–1450 BCE). It has been
 
 2. **The language is most plausibly the last direct epigraphic witness of a Neolithic Anatolian-Aegean substrate language family** — carried into Crete by the first farmers c. 7000 BCE, of which Tyrsenian (Etruscan, Lemnian, Rhaetic), Pre-Greek, Pre-Hattic, Old European, and the Vasconic-Atlantic substrate are sub-diagnostic-depth collateral branches. **Genetic affiliation to any specific known language family is rejected**: sound correspondences fail the Ringe/Bomhard test, Swadesh-100 returns 0/149 matches, and the divergence depth required (~7,500–10,000 ya) is older than the comparative method can reach.
 
-3. **Formal Bayesian synthesis (11 hypotheses, 25 evidence pieces, sequential Kolmogorov update) places the Neolithic-substrate hypothesis at posterior P(H_NEO) = 99.09%**, robust under six alternative priors (range 84–99.8%), robust to leave-one-out jackknife, and decisive against the runner-up (Bayes factor = 109).
+3. **Formal Bayesian synthesis (11 hypotheses, 25 evidence pieces, sequential Kolmogorov update) places the Neolithic-substrate hypothesis at posterior P(H_NEO) in [94.54%, 99.71%], midline 98.60%** (Round-35 revision after the Pre-Greek lexical sub-prediction was refuted by `analysis/pregreek_blind_test.py`; see `analysis/bayesian_synthesis_r35.py`). H_NEO remains the modal hypothesis under every prior tested. The Bayes factor on data alone falls into the Kass-Raftery "very strong" band (BF > 30) rather than the original "decisive" band (BF > 100). The Round-31 99.09% headline is superseded.
 
 This is an **extraordinary claim** — and the project explicitly treats it as such. The falsifiability audit identifies 16 claims with explicit falsifiers, mean falsifiability index 0.827, eminently testable.
 
@@ -32,9 +32,9 @@ This is an **extraordinary claim** — and the project explicitly treats it as s
 
 > **Linear A is the last direct epigraphic witness of the Anatolian-Neolithic substrate language family carried into Crete c. 7000 BCE; Tyrsenian (Etruscan, Lemnian, Rhaetic), Pre-Greek, Pre-Hattic, Old European, and Vasconic are collateral branches of that same Late-Neolithic source community.**
 
-Formal Bayesian posterior: **P(H_NEO) = 99.09%** (default prior).
-Robust under six alternative prior schemes: **84.46% – 99.84%**.
-Bayes factor over runner-up: **109**.
+Formal Bayesian posterior (Round-35 revised): **P(H_NEO) in [94.54%, 99.71%], midline 98.60%** (CONSERVATIVE / MIDLINE / GENEROUS scenarios per `analysis/bayesian_synthesis_r35.py`).
+Robust under six alternative prior schemes; H_NEO modal under every prior.
+Bayes factor on data: **53.13 (midline) – 62.79 (conservative)** — Kass-Raftery "very strong" band (BF > 30); the original "decisive" framing (BF > 100) is downgraded.
 Calibrated confidence (extraordinary-claim adjusted): **6–7 / 10**.
 
 ---
@@ -95,7 +95,7 @@ Calibrated confidence (extraordinary-claim adjusted): **6–7 / 10**.
 | 4 | **Egyptian Keftiu confirmation** | 3 exact LA toponym matches in Egyptian sources: Knossos = KU-NI-SU (5×), Phaistos = PA-I-TO (2×), Setoia = SE-TO-I-JA (1×). Joint p < **10⁻⁶**. | **8–9/10** |
 | 5 | **Cretan Hieroglyphic continuity** | 82.6% logogram identity, identical decimal numerical system, identical 4-sign votive formula I-DA-MA-TE on Arkalochori axes. Same language in glyptic + abstract administrative forms. | **7–8/10** |
 | 6 | **Eteocretan as SISTER of Linear A** | Round 29 audit: 19.4% lexical retention over hypothetical 1000-year transition is too low for direct descent. Best read as sister-branch divergence in 3rd-millennium-BCE eastern Crete. Strongest match: Eteocretan *tuprmerieia* "may it become pure" ↔ LA DU-PU₂-RE in libation tail. | **7/10** |
-| 7 | **H_NEO at 99.09% formal Bayesian** | 11-hypothesis, 25-evidence formal Bayesian update. Robust under 6 alternative priors (range 84–99.8%). Robust to leave-one-out jackknife. Decisive vs runner-up (BF = 109). | **6–7/10** (extraordinary-claim adjusted) |
+| 7 | **H_NEO at P in [94.54%, 99.71%], midline 98.60%** | 11-hypothesis, 25-evidence formal Bayesian update; Round-35 revision (`analysis/bayesian_synthesis_r35.py`) drops the refuted Pre-Greek lexical sub-prediction. Robust under 6 alternative priors; H_NEO modal under every prior. BF on data 53.13–62.79 (Kass-Raftery "very strong"; previous "decisive" framing downgraded). | **6–7/10** (extraordinary-claim adjusted) |
 | 8 | **Genetic Tyrsenian REJECTED** | All 8 named sound-correspondence rules **fail** the Ringe/Bomhard regularity test; Swadesh-100 returns **0/149** matches; required divergence depth (~7,500–10,000 ya) is too old for the comparative method. | **REJECTED 2/10** |
 | 9 | **Hattic / Anatolian-substrate REJECTED** | WALS Feature 26A: Hattic is prefix-dominant, LA is suffix-dominant (5 case suffixes; 23% of vocabulary suffixed vs 7% prefixed). Bayesian P(H_AS) = 0.55%, BF H_AREA:H_AS = 117.9. | **REJECTED 1/10** |
 | 10 | **Hurrian REJECTED** | 6/10 Hurrian numbers absent; core vocabulary missing (ewri, eni, tuppi, purli); no Hurrian deities. ML phonotactic classifier ranks Hurrian dead last (10/10) in 100% of 400 bootstrap resamples. | **REJECTED 0/10** |
@@ -110,13 +110,13 @@ In the interest of intellectual honesty, here is what this project does **not** 
 
 2. **We cannot translate >60% of content vocabulary.** Grammatical function (case, paradigm membership, position) is recovered for most words, but specific lexical meaning remains opaque.
 
-3. **The H_NEO claim is "extraordinary."** P(H_NEO) = 99.09% inside the formal Bayesian model is not the same as 99% real-world certainty. Methodological underdetermination at ~9,000-year divergence depth means H_NEO predicts that *no* regular sound correspondences will ever surface — by construction. We treat this as an *extraordinary claim* that requires extraordinary evidence; calibrated confidence is **6–7/10**, not 99%.
+3. **The H_NEO claim is "extraordinary."** The Round-35 revised posterior P(H_NEO) in [94.54%, 99.71%] (midline 98.60%) inside the formal Bayesian model is not the same as real-world certainty. Methodological underdetermination at ~9,000-year divergence depth means H_NEO predicts that *no* regular sound correspondences will ever surface — by construction. The Round-35 Pre-Greek phonotactic blind test (`analysis/pregreek_blind_test.py`) further found no statistically significant Pre-Greek signal at corpus scale (p>=1=1.000, p>=2=0.59/0.93, p>=3=0.13/0.26 over two nulls, 10,000 perms), removing one lexical sub-prediction from the case. We treat this as an *extraordinary claim* that requires extraordinary evidence; calibrated confidence is **6–7/10**.
 
 4. **No bilingual exists.** The Eteocretan Dreros bilinguals are *sister*-language anchors, not direct LA Rosetta stones. Egyptian Keftiu sources confirm three toponyms but contain no continuous LA text.
 
 5. **Most personal names are unetymologisable.** The top-30 personal-name etymology pass produced no high-confidence reconstructions.
 
-6. **Verb morphology is underdetermined.** The U-NA- paradigm (9 inflectional forms) and A-TA-I-\*301-WA-JA (composite score 56) are the strongest verb-candidate stems, but tense/aspect/voice categories cannot be assigned without a bilingual.
+6. **Verb morphology is underdetermined.** The U-NA-(RU-)KA-NA- stem still shows 9 attested surface forms, but Round 35 (`analysis/verb_paradigm_full.py`) reframes these as predicative/derivational variants of a deverbal-nominal stem KA-NA — bare KA-NA appears on Hagia Triada admin tablets HT 23a and HT 123+124b next to CYP and KU-RO 20 totals as a noun in inventory context, so the libation-formula occurrences are deverbal-nominal predicates ("offering / rite / sacred-portion"), not finite verbs. The "9-form verb paradigm" framing is withdrawn. A-TA-I-\*301-WA-JA (composite score 56) is reanalysed as a compound vocative divine address, not a verb. Tense/aspect/voice categories cannot be assigned without a bilingual.
 
 7. **Sign \*301 = JO is the best heuristic candidate but not proven.** Round 24 brute-force evaluation of all syllabary-gap candidates does not show JO statistically significant over alternatives. Confidence 4/10.
 
@@ -146,7 +146,8 @@ pip install numpy scipy scikit-learn networkx matplotlib
 # 4. Run any analysis
 python analysis/improved_parser.py            # KU-RO arithmetic verification
 python analysis/ml_revalidation.py            # 7-method phonotactic ML
-python analysis/final_bayesian_synthesis.py   # the headline 99.09% number
+python analysis/final_bayesian_synthesis.py   # Round-31 headline 99.09% (default prior)
+python analysis/bayesian_synthesis_r35.py     # Round-35 revision: P(H_NEO) in [94.54%, 99.71%], midline 98.60%
 python analysis/falsifiability_audit.py       # falsifiability index 0.827
 
 # 5. Rebuild the dashboard
@@ -179,7 +180,8 @@ LinA/
 │   ├── MASTER_INDEX.md                ← tiered catalogue (TIER A/B/C/D/E)
 │   ├── CONCLUSIONS.md                 ← round-by-round conclusions log
 │   ├── MINOAN_GRAMMAR.md              ← reconstructed Minoan grammar
-│   ├── final_bayesian_synthesis.py    ← P(H_NEO) = 99.09%
+│   ├── final_bayesian_synthesis.py    ← Round-31: P(H_NEO) = 99.09% (superseded)
+│   ├── bayesian_synthesis_r35.py       ← Round-35 revision: P(H_NEO) in [94.54%, 99.71%], midline 98.60%
 │   ├── falsifiability_audit.py        ← falsifiability index = 0.827
 │   ├── ml_revalidation.py             ← 7-method ML phonotactic clustering
 │   ├── improved_parser.py             ← KU-RO arithmetic, p = 0.001
@@ -230,7 +232,8 @@ The full narrative is in [`TIMELINE.md`](TIMELINE.md). In broad strokes:
 | **Anatolian substrate proposed and refuted** | 27–28 | Hattic prefix-dominant vs LA suffix-dominant (WALS 26A). Formal Bayesian re-test: P(H_AS) = 0.55% → **Hattic REJECTED** |
 | **ML revalidation** | 29 | Round 22 result re-run under 7 methodologies: Tyrsenian top-3 in 7/7. LA → LB continuity audit: P(H_PRESERVE) = 1.0000 |
 | **H_NEO unification** | 30 | Neolithic substrate test: H_NEO predicts 7/7 ex ante, H_AREA only 2/7 |
-| **Final Bayesian + falsifiability** | 31–32 | 11-hypothesis, 25-evidence formal Bayesian: **P(H_NEO) = 99.09%**. Falsifiability index: **0.827** |
+| **Final Bayesian + falsifiability** | 31–32 | 11-hypothesis, 25-evidence formal Bayesian: **P(H_NEO) = 99.09%** (Round-35 revised to [94.54%, 99.71%], midline 98.60%). Falsifiability index: **0.827** |
+| **Audit and downgrade** | 33–35 | Round-33 *118 polyvalence claim refuted (`analysis/sign_polyvalence_audit.py`: 87/113 by entropy, p_null=1.000); Pre-Greek phonotactic signal absent at corpus scale (`analysis/pregreek_blind_test.py`); KA-NA reframed as deverbal-nominal (`analysis/verb_paradigm_full.py`); Bayesian re-run (`analysis/bayesian_synthesis_r35.py`) downgrades BF from "decisive" to "very strong" |
 
 ---
 
@@ -292,4 +295,4 @@ github.com/senegrom/LinA, WHITE_PAPER_v3.md.
 
 > *"The project's overall falsifiability index is 0.827 — testable with caveats."* — [`analysis/falsifiability_audit_results.txt`](analysis/falsifiability_audit_results.txt)
 
-> *"P(H_NEO | E) = 99.09%, robust under all six alternative priors (range 84.46% – 99.84%)."* — [`analysis/final_bayesian_synthesis_results.txt`](analysis/final_bayesian_synthesis_results.txt)
+> *"P(H_NEO | E) in [94.54%, 99.71%], midline 98.60%; H_NEO modal under every prior tested."* — Round-35 revision in [`analysis/bayesian_synthesis_r35.py`](analysis/bayesian_synthesis_r35.py) (the unrevised 99.09% headline in [`analysis/final_bayesian_synthesis_results.txt`](analysis/final_bayesian_synthesis_results.txt) is superseded).
