@@ -1,0 +1,189 @@
+==============================================================================
+PRE-GREEK BLIND PHONOTACTIC TEST (Round 35)
+Linear A vs Beekes (2014) Pre-Greek substrate markers
+==============================================================================
+
+Linear A unique transliterated word forms loaded: 1159
+Phonotactic markers tested (Beekes 2014): 12
+  M1_nth_nd                    suffix containing -nt- / -nd- / -nth- (Beekes' single most diagnostic marker)
+  M2_geminate                  geminate -ss-/-tt-/-nn-/-ll- (LA writes by repeated syllable, e.g. SA-SA-)
+  M3_ssos_ending               word ends in repeated-S syllable like -SO-SO-, -SA-SA, or -SI-SO  (Knossos type)
+  M4_initial_nasal_cluster     initial pn-/kn-/gn-/mn- cluster (LA: KV-NV- or MV-NV-) at word start
+  M5_a_o_alternation           same consonant-skeleton appears with a- and o-vowels in the corpus
+  M6_u_o_alternation           same consonant-skeleton appears with u- and o-vowels in the corpus
+  M7_i_e_alternation           same consonant-skeleton appears with i- and e-vowels in the corpus
+  M8_prenasalised_stop         prenasalised stop sequence: M+P/B/W or N+T/D/K syllables adjacent
+  M9_inthos_final              word ends with -I/U-NI-TO / -I-TE / -I-TI (the -inthos suffix written in LA)
+  M10_sos_final                word ends with -SO / -SU / -SA after >=2 syllables (Beekes -ssos type)
+  M11_anaptyctic               consonant clusters resolved by anaptyctic vowel (e.g. KU-PA-RI- = kypari-)
+  M12_final_open               word ends in a vowel-only (open) syllable (the Pre-Greek -e/-a final)
+
+==============================================================================
+OBSERVED MARKER STATISTICS
+==============================================================================
+  Total marker hits in corpus      : 2366
+  Mean markers per LA word         : 2.0414
+  Fraction matching >=1 marker     : 0.9698
+  Fraction matching >=2 markers    : 0.5945
+  Fraction matching >=3 markers    : 0.3097
+
+  Per-marker hit counts:
+    M1_nth_nd                         2  (0.173% of LA words)
+    M2_geminate                      37  (3.192% of LA words)
+    M3_ssos_ending                  173  (14.927% of LA words)
+    M4_initial_nasal_cluster         18  (1.553% of LA words)
+    M5_a_o_alternation              231  (19.931% of LA words)
+    M6_u_o_alternation              184  (15.876% of LA words)
+    M7_i_e_alternation              459  (39.603% of LA words)
+    M8_prenasalised_stop             49  (4.228% of LA words)
+    M9_inthos_final                  31  (2.675% of LA words)
+    M10_sos_final                    42  (3.624% of LA words)
+    M11_anaptyctic                   31  (2.675% of LA words)
+    M12_final_open                 1109  (95.686% of LA words)
+
+==============================================================================
+NULL DISTRIBUTION (a):  RANDOM-STRING, n_perm=10000
+Sampling syllables independently from per-position empirical
+distributions.  Preserves CV-syllabary phonotactics, destroys
+any cross-syllable structural marker.
+==============================================================================
+  >=1 marker:  observed=0.9698  null_mean=0.9882+-0.0039  p=1
+  >=2 marker:  observed=0.5945  null_mean=0.5984+-0.0217  p=0.5884
+  >=3 marker:  observed=0.3097  null_mean=0.2818+-0.0248  p=0.1339
+  per-word :   observed=2.0414  null_mean=2.0165+-0.0580  p=0.3322
+
+==============================================================================
+NULL DISTRIBUTION (b):  SHUFFLED-CORPUS, n_perm=10000
+Each word's syllables are permuted in place.  Preserves length
+and exact phoneme inventory; destroys order-dependent markers
+(prefix clusters, suffix patterns).
+==============================================================================
+  >=1 marker:  observed=0.9698  null_mean=0.9698+-0.0000  p=1
+  >=2 marker:  observed=0.5945  null_mean=0.6059+-0.0082  p=0.9273
+  >=3 marker:  observed=0.3097  null_mean=0.3033+-0.0091  p=0.2611
+  per-word :   observed=2.0414  null_mean=2.0331+-0.0182  p=0.3284
+
+==============================================================================
+TOP-30 LA WORDS BY PHONOTACTIC-MARKER DENSITY
+==============================================================================
+  #   LA word                #mk  markers                          cognate                prior  gloss
+  1   A-RA-KO-KU-ZU-WA-SA-TO-MA-RO-AU-TA-DE-PO-NI-ZA 6    M3,M5,M6,M7,M10,M12              --                     5      no proposed cognate  p=0.501
+  2   U-NA-KA-NA-SI-OLE      6    M3,M5,M6,M8,M10,M12              --                     5      no proposed cognate  p=0.0195
+  3   *330+SA                5    M3,M5,M6,M7,M12                  --                     5      no proposed cognate  p=0.001
+  4   A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU 5    M3,M7,M10,M11,M12                --                     5      no proposed cognate  p=0.773
+  5   A-TA-RE                5    M5,M6,M7,M11,M12                 --                     5      no proposed cognate  p=0.0485
+  6   KU-NI-TE               5    M4,M7,M8,M9,M12                  --                     5      no proposed cognate  p=0.045
+  7   MI-NU-TE               5    M4,M7,M8,M9,M12                  --                     5      no proposed cognate  p=0.039
+  8   SA-*301-RI             5    M3,M5,M6,M7,M12                  --                     5      no proposed cognate  p=0.0805
+  9   SA-RA                  5    M3,M5,M6,M7,M12                  --                     5      no proposed cognate  p=0.0635
+  10  SA-RA2                 5    M3,M5,M6,M7,M12                  Etr. sar/onomastic     3      name (Tyrsenian)  p=0.0825
+  11  SA-RI                  5    M3,M5,M6,M7,M12                  --                     5      no proposed cognate  p=0.08
+  12  SA-RO                  5    M3,M5,M6,M7,M12                  --                     5      no proposed cognate  p=0.057
+  13  SA-RU                  5    M3,M5,M6,M7,M12                  --                     5      no proposed cognate  p=0.0795
+  14  SI+SE-RA+KA            5    M3,M5,M6,M7,M12                  --                     5      no proposed cognate  p=0.06
+  15  SI-RA                  5    M3,M5,M6,M7,M12                  --                     5      no proposed cognate  p=0.0865
+  16  SI-RU                  5    M3,M5,M6,M7,M12                  --                     5      no proposed cognate  p=0.0685
+  17  U-TE                   5    M5,M6,M7,M9,M12                  --                     5      no proposed cognate  p=0.09
+  18  WI-SA-SA-NE            5    M2,M3,M7,M10,M12                 --                     5      no proposed cognate  p=0.025
+  19  *188+KU                4    M5,M6,M7,M12                     --                     5      no proposed cognate  p=0.383
+  20  *188-DU                4    M5,M6,M7,M12                     --                     5      no proposed cognate  p=0.388
+  21  *301-NA                4    M5,M6,M7,M12                     --                     5      no proposed cognate  p=0.268
+  22  *304+PA                4    M5,M6,M7,M12                     --                     5      no proposed cognate  p=0.371
+  23  *305-RU                4    M5,M6,M7,M12                     --                     5      no proposed cognate  p=0.404
+  24  *306+MI                4    M5,M6,M7,M12                     --                     5      no proposed cognate  p=0.386
+  25  *314-TA-MA             4    M5,M6,M7,M12                     --                     5      no proposed cognate  p=0.462
+  26  *316+KI                4    M5,M6,M7,M12                     --                     5      no proposed cognate  p=0.293
+  27  *322-RI                4    M5,M6,M7,M12                     --                     5      no proposed cognate  p=0.271
+  28  *330+DA                4    M5,M6,M7,M12                     --                     5      no proposed cognate  p=0.243
+  29  *341+PI                4    M5,M6,M7,M12                     --                     5      no proposed cognate  p=0.29
+  30  *358-NI                4    M5,M6,M7,M12                     --                     5      no proposed cognate  p=0.301
+
+Multiple-testing correction on the top-30:
+  Bonferroni (alpha=0.05/30): 1 significant
+  BH-FDR     (alpha=0.05)   : 1 significant
+
+  Surviving items (Bonferroni-significant):
+    *330+SA                mk=5  p=0.001  cognate=-- (no proposed cognate) prior_tier=5
+
+  Surviving items (BH-FDR significant):
+    *330+SA                mk=5  p=0.001  cognate=-- (no proposed cognate) prior_tier=5
+
+  Top-30 cognate prior tiers:
+    Tier 3 (Moderate   ): 1
+    Tier 5 (None/Forced): 29
+
+==============================================================================
+LEAVE-ONE-OUT JACKKNIFE  (top-30 only, on >=1 marker fraction)
+Drop each top-30 word in turn; recompute aggregate fraction
+of LA words with >=1 marker; record delta and rank-shift.
+==============================================================================
+  Baseline (real) fraction with >=1 marker: 0.9698
+  Largest 10 |delta| under leave-one-out:
+  LA word                frac_LOO   delta     
+  A-RA-KO-KU-ZU-WA-SA-TO-MA-RO-AU-TA-DE-PO-NI-ZA 0.9698     -0.000026
+  U-NA-KA-NA-SI-OLE      0.9698     -0.000026
+  *330+SA                0.9698     -0.000026
+  A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU 0.9698     -0.000026
+  A-TA-RE                0.9698     -0.000026
+  KU-NI-TE               0.9698     -0.000026
+  MI-NU-TE               0.9698     -0.000026
+  SA-*301-RI             0.9698     -0.000026
+  SA-RA                  0.9698     -0.000026
+  SA-RA2                 0.9698     -0.000026
+
+  Maximum |delta| across all top-30 drops: 0.000026
+  -> Signal is HIGHLY ROBUST (no single word drives it).
+
+==============================================================================
+COMPATIBILITY WITH ROUND 29 TYRSENIAN ML REVALIDATION
+==============================================================================
+Round 29 placed Etruscan (Tyrsenian) at aggregate rank 1 across 7
+independent ML methods; a Tyrsenian language sat in the top 3 of
+7/7 methods.  That result is about TYPOLOGICAL CV-skeleton similarity
+of the LA corpus to a reference corpus.  The present test asks a
+ORTHOGONAL question: do LA words carry the *Pre-Greek* substrate's
+DIAGNOSTIC phonotactic markers?
+
+These tests are COMPATIBLE if and only if Etruscan also carries the
+Pre-Greek marker profile or, equivalently, if the Pre-Greek substrate
+is upstream of both LA and Tyrsenian (i.e. the Anatolian-Aegean
+Neolithic substrate hypothesis H_NEO).  H_NEO predicts BOTH (a) LA
+phonotactically resembles Etruscan -- the Round 29 result -- AND
+(b) LA carries Beekes' Pre-Greek markers above chance -- the test
+below.  Failure of (b) would WEAKEN H_NEO without rescuing a non-
+Anatolian alternative; success of (b) STRENGTHENS H_NEO.
+
+==============================================================================
+HONEST VERDICT
+==============================================================================
+  Aggregate per-word marker test (random-string null):
+    p (>=1 marker) = 1
+    p (>=2 markers) = 0.5884
+    p (>=3 markers) = 0.1339
+    p (mean #markers per word) = 0.3322
+
+  Aggregate per-word marker test (shuffled-corpus null):
+    p (>=1 marker) = 1
+    p (>=2 markers) = 0.9273
+    p (>=3 markers) = 0.2611
+    p (mean #markers per word) = 0.3284
+
+  Pre-Greek substrate signal in LA at p < 0.05:  ABSENT
+
+  No statistically significant Pre-Greek phonotactic
+  signal over either null.  Either the markers are too
+  diffuse in LA's CV-syllabic representation to be
+  detectable, or the lexical case for H_NEO must rest on
+  qualitative toponym/theonym anchors rather than corpus
+  statistics.
+
+
+Impact on H_NEO:
+  WEAKENS.  The lexical lever predicted by H_NEO is not
+  cashing out at corpus scale.  Posterior should be
+  re-evaluated.
+
+
+==============================================================================
+END OF REPORT
+==============================================================================

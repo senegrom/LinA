@@ -1,0 +1,79 @@
+==============================================================================
+BUILD PUBLICATION FIGURES -- Linear A project
+==============================================================================
+figures dir : E:\OneDrive\Coding\LinA\figures
+backend     : Agg
+
+
+==============================================================================
+FIGURES GENERATED: 8
+==============================================================================
+
+FILE       : fig_posterior.png
+  path     : E:\OneDrive\Coding\LinA\figures\fig_posterior.png
+  size (in): 8.5 x 5.0
+  dpi      : 300
+  caption  : Final posterior probability across the 11 hypotheses tested in the formal Bayesian synthesis (25 evidence pieces, default priors). Y-axis is log-scaled. H9_Anatolian_Neolithic (highlighted, dark blue) holds 99.09% of the posterior mass; the runner-up H2_Tyrsenian_areal holds 0.91%; all other hypotheses are below 0.01%. Bayes factor H9 vs H2 is 82 (decisive on the Kass-Raftery scale).
+  placement: PEER_REVIEW_BRIEF.md section 'A. Final posterior'; WHITE_PAPER_v3.md Figure 1 (Bayesian conclusion).
+
+FILE       : fig_bayes_factors.png
+  path     : E:\OneDrive\Coding\LinA\figures\fig_bayes_factors.png
+  size (in): 11.0 x 7.0
+  dpi      : 300
+  caption  : Sequential Bayesian update across 25 evidence pieces. Top panel: posterior P(H | E_{1..i}) trajectories for all 11 hypotheses; the modal H9 trajectory is highlighted. Annotations mark the evidence steps that produce a >= 4 percentage-point jump in P(H9). Bottom panel: cumulative log10 Bayes factor H9 vs H2 at each step. The dominant contributors are divergence_dating, swadesh_zero_match, sound_correspondences_fail, core_aegean_lexical_bias, and aDNA_continuity.
+  placement: PEER_REVIEW_BRIEF.md section on cumulative evidence; WHITE_PAPER_v3.md as supplementary figure documenting the order in which evidence pieces drive the posterior.
+
+FILE       : fig_lb_continuity.png
+  path     : E:\OneDrive\Coding\LinA\figures\fig_lb_continuity.png
+  size (in): 11.0 x 4.8
+  dpi      : 300
+  caption  : Linear A -> Linear B lexical continuity by semantic field. Observed continuity rates (dark blue) compared against the H_REPLACE null (light grey, ~5%) and the H_SUBSTRATE prediction (orange). Right panel: posterior probabilities of the three competing models; H_PRESERVE wins decisively with Bayes factor 274,771 over H_SUBSTRATE. Aggregate continuity = 36.1% across n = 299 LB lexemes.
+  placement: PEER_REVIEW_BRIEF.md substrate-continuity section; WHITE_PAPER_v3.md figure documenting Mycenaean preservation of the Minoan name-stratum.
+
+FILE       : fig_ml_methods.png
+  path     : E:\OneDrive\Coding\LinA\figures\fig_ml_methods.png
+  size (in): 11.0 x 5.0
+  dpi      : 300
+  caption  : Cross-method ranking heatmap. Rows: 7 independent methodology families (Kneser-Ney 4-gram language model, reservoir RNN embedding, LDA topic model, discrete distribution divergences, first-order Markov NLL, gzip NCD, edit-distance nearest-neighbour). Columns: 11 reference languages. Cells show each language's rank under each method (1 = closest to LA, 11 = farthest). The aggregate rank-1 column is highlighted in red. Etruscan attains rank-1 under 3/7 methods and aggregate rank-1 across all 7.
+  placement: PEER_REVIEW_BRIEF.md ML revalidation section; WHITE_PAPER_v3.md showing methodological robustness.
+
+FILE       : fig_corpus_distribution.png
+  path     : E:\OneDrive\Coding\LinA\figures\fig_corpus_distribution.png
+  size (in): 14.0 x 5.0
+  dpi      : 300
+  caption  : Corpus profile (n = 1721 inscriptions, lineara.xyz canonical edition). (a) Inscriptions per findspot, top 12 sites; (b) inscriptions per Cretan Bronze-Age period (Middle Minoan blue-light, Late Minoan blue-dark); (c) inscriptions per support / object type (top 10).
+  placement: PEER_REVIEW_BRIEF.md corpus section; WHITE_PAPER_v3.md introductory figure.
+
+FILE       : fig_falsifiability.png
+  path     : E:\OneDrive\Coding\LinA\figures\fig_falsifiability.png
+  size (in): 11.0 x 7.0
+  dpi      : 300
+  caption  : Falsifiability audit. Top panel: per-claim falsifiability index (FI in [0, 1]) for the 16 pre-specified falsifiers. Horizontal lines mark the 'eminently testable' (FI >= 0.85) and 'testable with caveats' (FI 0.65-0.85) thresholds; project mean FI = 0.827. Bottom panel: per-claim delta P(H9 | E) under the Bayesian scenario where the claim is falsified. Bars in red indicate that falsification flips the modal hypothesis (F1 bilingual; F3 sound correspondences); green bars indicate that H9 retains modality even after the claim is hypothetically falsified.
+  placement: PEER_REVIEW_BRIEF.md Popper-compliance section; WHITE_PAPER_v3.md supplementary figure on testability.
+
+FILE       : fig_glossary_confidence.png
+  path     : E:\OneDrive\Coding\LinA\figures\fig_glossary_confidence.png
+  size (in): 11.0 x 5.0
+  dpi      : 300
+  caption  : Comprehensive Minoan glossary (n = 71 entries) by confidence tier. Left: per-tier counts and percentages. Right: collapsed confidence-band donut (HIGH = Confirmed + High; MODERATE = Tier 3 plausible Tyrsenian cognates; LOW = Tier 4 pre-Greek substrate candidates; FUNCTIONAL = items whose role is known but whose meaning is not specifically determined).
+  placement: PEER_REVIEW_BRIEF.md decipherment-status section; WHITE_PAPER_v3.md figure documenting interpretive yield.
+
+FILE       : fig_evidence_summary.png
+  path     : E:\OneDrive\Coding\LinA\figures\fig_evidence_summary.png
+  size (in): 11.0 x 14.0
+  dpi      : 300
+  caption  : One-page evidence summary infographic. Header: working hypothesis and posterior. Section 1: 13 strong evidence lines spanning corpus statistics, ML revalidation, Bayesian analysis, divergence dating, aDNA, archaeology, and substrate continuity. Section 2: 3 honest weaknesses including the morphology-only modal flip and deep-time underdetermination. Section 3: 16 pre-specified falsifiers from the falsifiability audit, each annotated with the delta P(H9) under the scenario where the claim is falsified. Designed as the front-matter figure for the peer-review brief.
+  placement: PEER_REVIEW_BRIEF.md FRONT-MATTER one-page summary; WHITE_PAPER_v3.md executive summary figure.
+
+==============================================================================
+DATA-COVERAGE NOTES
+==============================================================================
+- fig_posterior, fig_bayes_factors, fig_falsifiability, fig_evidence_summary,
+  fig_lb_continuity, fig_glossary_confidence, fig_ml_methods: all built from
+  fully-parseable structured data in the round-30/33 results .txt files.
+- fig_corpus_distribution: built directly from data/lineara.xyz/inscriptions.json
+  (1721 inscriptions).
+- fig_lb_continuity: the LA->LB audit reports field-level continuity rates and
+  Bayesian model posteriors but does not provide a Monte-Carlo random-null
+  histogram, so the H_REPLACE prediction (~5%) is plotted as the null.
+- All structured inputs were parseable; no data fabrication occurred.
