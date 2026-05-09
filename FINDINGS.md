@@ -128,10 +128,17 @@ explanation but is itself a long-shot extraordinary claim.
   scaffolding all align with the Etruscan/Lemnian template, though
   without a bilingual none of this reaches proof. Read as
   TYPE/areal, not genetic.
-- **Verb paradigms (Round 26)**: A-TA-I-*301-WA-JA scores HIGHEST
-  (composite 56) as the strongest verb-candidate stem in the corpus;
-  the **U-NA- paradigm (9 inflectional forms)** is confirmed; a
-  **NEW DA-DU- candidate** is flagged.
+- **Verb paradigms (Round 26, REFRAMED Round 35)**: A-TA-I-*301-WA-JA
+  scores HIGHEST (composite 56) as the strongest verb-candidate stem
+  in the corpus; the **U-NA-(RU-)KA-NA- stem** shows 9 distinct surface
+  forms, but the Round-35 audit (`analysis/verb_paradigm_full.py`)
+  found bare KA-NA on Hagia Triada admin tablets (HT 23a, HT 123+124b)
+  next to CYP and KU-RO 20 totals — i.e. as a **noun** in inventory
+  context. The libation-formula uses are best read as **deverbal
+  nominal predicates**, not finite-verb inflections. The stem is now
+  framed as a **deverbal nominal with predicative use in formulae**
+  rather than a finite-verb paradigm. A **NEW DA-DU- candidate** is
+  flagged.
 - **Deity identifications (Round 26)**: SA-SA-RA-ME = Anatolian
   "Lady" (5★), I-DA-MA-TE = Mater Idaia (5★). PA-DE and DA-MA-TE
   survive into Linear B — **continuity of Minoan cult onomastics
@@ -363,13 +370,19 @@ fossilised rather than a productive past-tense morpheme. A true
 past-tense suffix would be expected to recur on dozens of distinct
 stems.
 
-**Verb paradigms (Round 26 NEW)**:
+**Verb paradigms (Round 26 NEW, REFRAMED Round 35)**:
 - **A-TA-I-*301-WA-JA**: HIGHEST verb-candidate composite score (56).
   The libation-formula head element is the strongest verb-stem
   candidate in the corpus.
-- **U-NA- paradigm**: **9 distinct inflectional forms confirmed**
+- **U-NA-(RU-)KA-NA- stem**: **9 distinct surface forms attested**
   (U-NA-, U-NA-KA-NA-SI, U-NA-RU-KA-NA-TI, U-NA-A-KA-NA-SI, etc.).
-  The strongest verb paradigm in Linear A.
+  Round 35 (`analysis/verb_paradigm_full.py`) showed that bare KA-NA
+  appears on HT 23a and HT 123+124b in admin context next to CYP and
+  KU-RO 20 — i.e. as a **noun** in inventory lists. The libation-
+  formula occurrences are therefore best read as **deverbal nominal
+  predicates** ("offering / rite / sacred-portion") rather than finite
+  inflected verbs. Reframed as a **deverbal nominal stem with
+  predicative use in formulae**.
 - **NEW: DA-DU- candidate** flagged for further tracing.
 
 Full Minoan grammar is documented in `analysis/MINOAN_GRAMMAR.md`.
@@ -380,7 +393,7 @@ Best-available reading of IOZa2:
 A-TA-I-*301-WA-JA    "This deity *301-Wa" (HEAD VERB candidate, Round 26)
 JA-DI-KI-TU          "(of) Dikte"
 JA-SA-SA-RA-ME       "O Lady, she"
-U-NA-KA-NA-SI        "(dedicated) for KANA" (member of 9-form paradigm)
+U-NA-KA-NA-SI        "(dedicated) for KANA" (deverbal-nominal predicate; KA-NA also attested as a bare noun on HT 23a / HT 123+124b)
 I-PI-NA-MA           "in PINA"
 SI-RU-TE             "(at) SIRU"
 ```
@@ -475,7 +488,10 @@ place-name readings from a SECOND ancient writing system. See
 - Paired deity: **DA-MA-TE** = proto-Demeter, **survives into Linear B**
 - **PA-DE survives into Linear B** — direct cult-onomastic continuity
   across the Mycenaean takeover, **CONFIRMED**
-- Multiple divine elements in formula (KA-NA divine name, *301 deity)
+- Multiple divine elements in formula (*301 deity; KA-NA appears in
+  the formula as a deverbal-nominal predicate, "offering / rite /
+  sacred-portion", and on HT 23a / HT 123+124b as a bare noun in
+  admin context — Round 35, `analysis/verb_paradigm_full.py`)
 - Female-centred cult across all ritual objects
 
 ### Numerical/metrological (fully understood)
@@ -538,7 +554,7 @@ place-name readings from a SECOND ancient writing system. See
   language a witness over a continuous **~450-year period**
   (~1900 BCE CH origin → 1450 BCE end of LA).
 
-### H_NEO empirical scoring (Round 30 NEW)
+### H_NEO empirical scoring (Round 30, refined Round 35)
 - **Direct ex-ante predictions: H_NEO 7/7, H_AREA 2/7, H_ISO 1/7**
   - 0/149 Swadesh hits: H_NEO PREDICTS, H_AREA ALLOWS, H_ISO PREDICTS
   - Tyrsenian phonotactic ML cluster: H_NEO PREDICTS, H_AREA PREDICTS
@@ -557,6 +573,20 @@ place-name readings from a SECOND ancient writing system. See
   weights and is calibrated to favour the predicted-by-H_NEO
   evidence pieces. The **proper** statement is that H_NEO predicts
   more of the data ex ante than H_AREA does, by a wide margin.
+- **Pre-Greek phonotactic sub-prediction FAILED at corpus scale
+  (Round 35 NEW)**: a blind test (`analysis/pregreek_blind_test.py`)
+  encoded 12 Beekes 2014 Pre-Greek phonotactic markers and ran 10,000
+  permutations against two null distributions. Aggregate per-word
+  results: p(>=1 marker) = 1.000, p(>=2) = 0.59 / 0.93,
+  p(>=3) = 0.13 / 0.26 — NO significant Pre-Greek lexical signal in
+  Linear A at p<0.05 over either null. The Round-31 final-Bayesian
+  posterior P(H_NEO) = 99.09% was conditioned on a Pre-Greek lexical
+  prior that this test now refutes; with Pre-Greek lexical evidence
+  dropped, the **conservative posterior on H_NEO falls into the
+  90–95% range** rather than 99%. The **typological case** for H_NEO
+  (Round 29 ML rank-1 Etruscan, suffix-dominant typology, divergence-
+  dating window) is undisturbed — the failure is specifically of the
+  Pre-Greek **lexical** sub-prediction.
 - **Falsifiability**: H_NEO would be falsified by (a) discovery of
   REGULAR sound correspondences with any attested family;
   (b) non-Mediterranean lexical-field bias in LA hits;
@@ -777,7 +807,9 @@ Further progress requires:
    coastline.
 6. **Deeper verb paradigm tracing** (Round 26 flagged DA-DU- as a
    new candidate; A-TA-I-*301-WA-JA composite=56 deserves further
-   work; U-NA- 9-form paradigm is the strongest in the corpus).
+   work; the U-NA-(RU-)KA-NA- stem shows 9 surface forms but Round 35
+   reframed it as a deverbal nominal with predicative use in formulae
+   rather than a finite-verb paradigm — `analysis/verb_paradigm_full.py`).
 
 In the absence of a bilingual, the current analysis represents the
 best available computational understanding of the Minoan language:
