@@ -1,0 +1,75 @@
+==============================================================================
+BUILD TRANSLATOR -- RESULTS
+==============================================================================
+
+Generated:           2026-05-08 18:54:49
+Output HTML:         E:\OneDrive\Coding\LinA\translator.html
+HTML size:           189,480 bytes
+Build time:          0.10 s
+
+Inputs
+  inscriptions:      E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json (1721 records)
+  word index:        E:\OneDrive\Coding\LinA\analysis\indexes\word_index.json (1437 words)
+  comp. glossary:    E:\OneDrive\Coding\LinA\analysis\comprehensive_glossary_results.txt (61 entries)
+  new hypotheses:    E:\OneDrive\Coding\LinA\analysis\new_lexical_hypotheses_results.txt (49 entries)
+
+Total glossary (after merge + curated): 97 entries
+
+Tier distribution
+  Functional       29
+  Confirmed        23
+  Moderate         13
+  Speculative      10
+  High              7
+  Weak              7
+  Strong            7
+  Rejected          1
+
+Embedded data
+  unique transliterated word forms (corpus): 1250
+  prefixes registered: 50
+  suffixes registered: 25
+  pre-loaded examples: 7
+
+Features delivered
+  [x] paste-and-translate input panel
+  [x] morphological parser (prefix / stem / suffix)
+  [x] glossary lookup with tier-coded confidence
+  [x] functional interpretation (libation / admin / dedicatory)
+  [x] visual cards with morphology + corpus attestations
+  [x] nearest-neighbour comparison (Levenshtein) against full corpus
+  [x] examples menu pre-loaded
+  [x] JSON / text export
+  [x] glossary search box
+  [x] dark mode default + light-mode toggle persisted to localStorage
+  [x] Ctrl+Enter shortcut
+  [x] mobile-responsive grid layout
+  [x] zero external runtime dependencies
+
+Open E:/OneDrive/Coding/LinA/translator.html in any modern browser.
+
+--- BUILD LOG ---
+======================================================================
+BUILD TRANSLATOR
+======================================================================
+Loading inscriptions ...
+  1721 inscriptions
+Loading word index ...
+  1437 unique words
+Parsing comprehensive glossary ...
+  61 entries from comprehensive_glossary
+Parsing new lexical hypotheses ...
+  49 entries from new_lexical_hypotheses
+  merged glossary: 97 entries
+    Functional       29
+    Confirmed        23
+    Moderate         13
+    Speculative      10
+    High              7
+    Weak              7
+    Strong            7
+    Rejected          1
+Building word table ...
+  1250 unique transliterated word forms (from inscriptions)
+Writing E:\OneDrive\Coding\LinA\translator.html ...
+  189,480 bytes

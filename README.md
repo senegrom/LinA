@@ -47,6 +47,11 @@ Calibrated confidence (extraordinary-claim adjusted): **6–7 / 10**.
 | **5-minute version** | [`EXECUTIVE_SUMMARY.md`](EXECUTIVE_SUMMARY.md) |
 | **Browse interactively** (514 KB self-contained HTML) | [`dashboard_v3.html`](dashboard_v3.html) |
 | **Browse the older dashboard** (with knowledge graph) | [`analysis/dashboard.html`](analysis/dashboard.html) · [`analysis/knowledge_graph.html`](analysis/knowledge_graph.html) |
+| **All 11 interactive visualisations** (geo, chrono, browser, sankey, network, ...) | [`analysis/viz/index.html`](analysis/viz/index.html) |
+| **Geographic map of the corpus** (53 sites, click to inspect) | [`analysis/viz/interactive_map.html`](analysis/viz/interactive_map.html) |
+| **Chronological timeline** (MMIA → LMIIIA, click a period) | [`analysis/viz/interactive_timeline.html`](analysis/viz/interactive_timeline.html) |
+| **Inscription browser** (all 1,721 inscriptions, filter & search) | [`analysis/viz/inscription_browser.html`](analysis/viz/inscription_browser.html) |
+| **Commodity flow explorer** (sites → logograms → recipients) | [`analysis/viz/commodity_explorer.html`](analysis/viz/commodity_explorer.html) |
 | **Find a specific analysis** (tiered catalogue of 138 scripts) | [`analysis/MASTER_INDEX.md`](analysis/MASTER_INDEX.md) |
 | **See the timeline** (32-round narrative arc) | [`TIMELINE.md`](TIMELINE.md) |
 | **Calibrated findings** (with confidence levels) | [`FINDINGS.md`](FINDINGS.md) |
@@ -185,6 +190,19 @@ LinA/
 │   ├── ... (135+ more)
 │   ├── dashboard.html                 ← v2 dashboard
 │   ├── knowledge_graph.html           ← unified knowledge graph viz
+│   ├── viz/                           ← 11 interactive HTML visualisations
+│   │   ├── index.html                 ← landing page for all viz
+│   │   ├── interactive_map.html       ← geographic map (53 sites)
+│   │   ├── interactive_timeline.html  ← chronological timeline
+│   │   ├── inscription_browser.html   ← 1,721-inscription browser
+│   │   ├── commodity_explorer.html    ← sites → logograms → recipients
+│   │   ├── search.html                ← full-text search
+│   │   ├── site_network.html          ← force-directed site/vocab graph
+│   │   ├── morphology_explorer.html   ← prefix-stem-suffix explorer
+│   │   ├── frequency_distribution.html  ← Zipf curve
+│   │   ├── timeline.html              ← MMIA → LMIIIA period timeline
+│   │   ├── commodity_flow.html        ← Sankey diagram
+│   │   └── formula_alignment.html     ← libation formula alignment
 │   └── *_results.txt                  ← machine-readable outputs
 │
 └── data/

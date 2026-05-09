@@ -934,7 +934,7 @@ function tokenise(text) {
       p = p.replace(/^[·•]+/, "").replace(/[·•]+$/, "");
       if (!p) continue;
       // strip word-divider glyphs
-      p = p.replace(/[\u{10841}\u{10842}]/gu, "");
+      p = p.replace(/[\\u{10841}\\u{10842}]/gu, "");
       if (!p) continue;
       tokens.push(p);
     }
