@@ -1,0 +1,186 @@
+================================================================================
+FINAL UNIFIED BAYESIAN SYNTHESIS  (Linear A phylogenetic identity)
+All R31-R44 corrections folded into a single matrix
+================================================================================
+
+This is the project's FINAL Bayesian state.  Every methodological
+correction accumulated across rounds R31-R44 is folded into one
+coherent matrix.  Prior round headlines (R31's 99.09%, R35's 98.60%,
+R39's 99.99% / 8.12%) were each conditioned on different subsets of
+these corrections.  The honest summary is a credible interval, not
+a single number.
+
+Corrections applied (per-cell):
+  R35  Drop the Pre-Greek lexical piece (failed corpus-scale blind
+       test): `prgreek_anatolian_22pct_v_opaque_17pct`.
+  R39  LB-continuity BF (PARAMETRIC 274,770 -> empirical [10^2,10^4])
+       with STRICT-criterion flip in favour of H_REPLACE.
+  R42  Combined H_NEO vs H_TYR discriminator BF=0.97 (inconclusive,
+       no posterior shift -- not applied as an active LR).
+  R44a Six-cognate STRICT audit: 3/6 LOOSE survive STRICT.  Lexical-
+       Tyrsenian-cognate evidence has its log-LR contribution halved
+       in the STRICT-cognate (`half`) regime.  Pieces affected:
+           etruscan_lexical_24_of_88
+           si_ti_alternation
+           sasara_anatolian_cult
+           hattic_three_exact_hits
+           anatolian_suffix_share_8pct
+  R44b CH-LA continuity (separate from LB): three regimes with
+       LOOSE BF=940338, STRICT BF=58216,
+       STRICTEST BF=10689 and STRICTEST modal
+       FLIP to H_INDEPENDENT (mapped to H6_Isolate).
+
+================================================================================
+A. PRIOR  +  RECONCILIATION WITH PREVIOUS ROUNDS
+================================================================================
+  R31 (25 evidence; no formal LB; no CH-LA; full lex weight)
+      P(H_NEO|E) =  99.085%   P(H_TYR|E) =   0.905%
+  R35 (24 evidence; Pre-Greek dropped; no formal LB; no CH-LA)
+      P(H_NEO|E) =  98.596%
+
+================================================================================
+B. UNIFIED SENSITIVITY MATRIX  (default prior)
+================================================================================
+  Cells are (LB regime, CH-LA regime, lex-cognate weight).
+  Pre-Greek piece dropped in every cell.  R42 discriminator NOT applied
+  (BF=0.97 inconclusive).
+
+    #  LB                CH-LA        lex    P(H_NEO)    P(H_TYR)    P(H_ISO)    P(H_AIE)    BF(H9:H2)  modal     
+--------------------------------------------------------------------------------------------------------------
+    1  LOOSE-WEAKEST     LOOSE       full     99.972%      0.028%      0.000%      0.000%     2656.5  H9        
+    2  LOOSE-WEAKEST     LOOSE       half     99.970%      0.030%      0.000%      0.000%     2461.2  H9        
+    3  LOOSE-WEAKEST     STRICTEST   full     99.403%      0.014%      0.559%      0.000%     5313.0  H9        
+    4  LOOSE-WEAKEST     STRICTEST   half     96.006%      0.015%      3.887%      0.000%     4922.4  H9        
+    5  LOOSE-MIDLINE     LOOSE       full     99.997%      0.003%      0.000%      0.000%    26565.2  H9        
+    6  LOOSE-MIDLINE     LOOSE       half     99.997%      0.003%      0.000%      0.000%    24611.9  H9        
+    7  LOOSE-MIDLINE     STRICT      full     99.995%      0.005%      0.000%      0.000%    15939.1  H9        
+    8  LOOSE-MIDLINE     STRICT      half     99.995%      0.005%      0.000%      0.000%    14767.1  H9        
+    9  LOOSE-MIDLINE     STRICTEST   full     99.935%      0.001%      0.056%      0.000%    53130.4  H9        
+   10  LOOSE-MIDLINE     STRICTEST   half     99.576%      0.002%      0.403%      0.000%    49223.8  H9        
+   11  LOOSE-STRONGEST   LOOSE       full    100.000%      0.000%      0.000%      0.000%   265652.1  H9        
+   12  STRICT-FLIP       LOOSE       full      4.240%     95.760%      0.000%      0.000%     0.0332  H2        
+   13  STRICT-FLIP       LOOSE       half      3.940%     96.060%      0.000%      0.000%     0.0308  H2        
+   14  STRICT-FLIP       STRICTEST   half      0.048%      0.583%     96.788%      0.000%     0.0615  H6        
+
+================================================================================
+C. EXTREMUM CELLS  --  most generous, midline, most conservative
+================================================================================
+
+  MOST GENEROUS  (every-pro)        P(H_NEO)=  100.000%  P(H_TYR)=    0.000%  P(H_ISO)=    0.000%  BF(H9:H2)= 265652.1  modal=H9
+  MIDLINE        (canonical)        P(H_NEO)=   99.997%  P(H_TYR)=    0.003%  P(H_ISO)=    0.000%  BF(H9:H2)=  26565.2  modal=H9
+  MOST CONSERVATIVE (every-con)     P(H_NEO)=    0.048%  P(H_TYR)=    0.583%  P(H_ISO)=   96.788%  BF(H9:H2)=   0.0615  modal=H6
+
+  Reading:
+    * 'MOST GENEROUS' is what someone steel-manning H_NEO would cite.
+    * 'MIDLINE' is the calibrated default after R35+R39 corrections.
+    * 'MOST CONSERVATIVE' is the steel-man for the sceptic: every
+      adjudication that COULD swing against H_NEO does swing against.
+
+================================================================================
+D. RANKED CELL TABLE  (P(H_NEO) descending)  -  the 95% CI
+================================================================================
+  Cells ranked by P(H_NEO).  We treat the matrix's cells as an
+  equiprobable ensemble over methodological choices (a simplification:
+  this is NOT a proper hyper-prior over LOOSE/STRICT, just a uniform
+  weighting across 14 cells designed to span the methodological space).
+
+  rank  LB                CH-LA        lex    P(H_NEO)  modal
+--------------------------------------------------------------------------------
+     1  LOOSE-STRONGEST   LOOSE       full    100.000%  H9
+     2  LOOSE-MIDLINE     LOOSE       full     99.997%  H9
+     3  LOOSE-MIDLINE     LOOSE       half     99.997%  H9
+     4  LOOSE-MIDLINE     STRICT      full     99.995%  H9
+     5  LOOSE-MIDLINE     STRICT      half     99.995%  H9
+     6  LOOSE-WEAKEST     LOOSE       full     99.972%  H9
+     7  LOOSE-WEAKEST     LOOSE       half     99.970%  H9
+     8  LOOSE-MIDLINE     STRICTEST   full     99.935%  H9
+     9  LOOSE-MIDLINE     STRICTEST   half     99.576%  H9
+    10  LOOSE-WEAKEST     STRICTEST   full     99.403%  H9
+    11  LOOSE-WEAKEST     STRICTEST   half     96.006%  H9
+    12  STRICT-FLIP       LOOSE       full      4.240%  H2
+    13  STRICT-FLIP       LOOSE       half      3.940%  H2
+    14  STRICT-FLIP       STRICTEST   half      0.048%  H6
+
+  Empirical 95% CI for P(H_NEO):  [0.048%, 100.000%]
+  Empirical 90% CI for P(H_NEO):  [3.940%, 99.997%]
+  Median P(H_NEO) across cells :  99.935%
+  Min   P(H_NEO) (most cons.)  :  0.048%
+  Max   P(H_NEO) (most gen.)   :  100.000%
+
+
+================================================================================
+E. PER-HYPOTHESIS POSTERIOR  --  most generous vs midline vs most cons
+================================================================================
+  hypothesis                     most gen.     midline  most cons.
+----------------------------------------------------------------------
+  H9_Anatolian_Neolithic          100.000%     99.997%      0.048%
+  H2_Tyrsenian_areal                0.000%      0.003%      0.583%
+  H7_Anatolian_substrate            0.000%      0.000%      0.000%
+  H1_Tyrsenian_genetic              0.000%      0.000%      0.000%
+  H6_Isolate                        0.000%      0.000%     96.788%
+  H_other                           0.000%      0.000%      2.581%
+  H8_Hattic_genetic                 0.000%      0.000%      0.000%
+  H10_Vasconic                      0.000%      0.000%      0.000%
+  H4_Hurro_Urartian                 0.000%      0.000%      0.000%
+  H3_Anatolian_IE                   0.000%      0.000%      0.000%
+  H5_Semitic                        0.000%      0.000%      0.000%
+
+================================================================================
+F. ROBUSTNESS  --  R42 discriminator (BF=0.97, NOT applied)
+================================================================================
+  Round 41 H_NEO vs H_TYR discriminator combined-test result:
+      BF(NEO:TYR) = 0.9672    log10-BF = -0.0145
+  Direction is marginally pro-H_TYR but well within sampling noise.
+  Applying BF=0.97 multiplicatively to any cell shifts P(H_NEO) by
+  fractions of a percentage point in either direction, so we
+  REPORT IT as robustness but do NOT apply it as a live LR.  Note
+  this asymmetry: under MOST GENEROUS the prior is already saturated
+  (P(H_NEO) ~99.99%), so BF=0.97 is irrelevant; under MOST
+  CONSERVATIVE the prior is already low (P(H_NEO) ~ a few %), so
+  BF=0.97 is also irrelevant.  The discriminator is genuinely
+  inconclusive at the level of model selection.
+
+================================================================================
+G. HONEST VERDICT
+================================================================================
+
+  After folding R35+R39+R42+R44 corrections into a single matrix,
+  the project's posterior on H_NEO no longer sits at any single
+  number.  The honest sensitivity envelope is:
+
+      MOST GENEROUS    (LB-STRONGEST + CH-LA-LOOSE     + full lex)
+          P(H_NEO|E)  = 100.000%
+          modal        = H9
+
+      MIDLINE          (LB-MIDLINE   + CH-LA-LOOSE     + full lex)
+          P(H_NEO|E)  = 99.997%
+          modal        = H9
+
+      MOST CONSERVATIVE(LB-STRICT-FLIP + CH-LA-STRICTEST + half lex)
+          P(H_NEO|E)  = 0.048%
+          modal        = H6
+
+      95% CI (uniform-cell ensemble) :  [0.048%, 100.000%]
+      Range over 14-cell matrix      :  [0.048%, 100.000%]
+      Median across cells            :  99.935%
+
+
+  PROJECT HEADLINE (honest single-sentence framing):
+      Under joint LOOSE-coding of LB, CH-LA, and Tyrsenian cognate
+      audits, P(H_NEO|E) saturates near 100%; under joint STRICTEST
+      coding it collapses below 1%; the posterior is therefore
+      methodologically contingent and the credible set is
+      {H_NEO, H_TYR, H_Isolate}.  The single-number headline
+      is no longer defensible; the matrix is.
+
+  COMPARISON TO PREVIOUS ROUND HEADLINES:
+      R31  (only Pre-Greek active)     : 99.085%
+      R35  (Pre-Greek dropped)         : 98.596%
+      R39  LOOSE-MIDLINE saturated     : ~99.99%
+      R39  STRICT-FLIP                 : ~ 8.12%
+      R44  STRICTEST CH-LA / half lex  : 0.048%
+      R44  full envelope               : [0.048%, 100.000%]
+
+================================================================================
+END OF FINAL UNIFIED BAYESIAN SYNTHESIS
+================================================================================
