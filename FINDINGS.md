@@ -40,6 +40,34 @@ limits resolution. **The corpus does not discriminate H_NEO from H_TYR; the
 credible set {H_NEO, H_TYR} survives.** R41 LOOSE remains 99.99%; STRICT
 moves marginally from 8.12% to 7.87%.
 
+**Rounds 44-45 finding (cognate / case-suffix STRICT audits, CH-LA continuity,
+deity-name clustering, final unified Bayesian).** Three further STRICT audits
+(`analysis/six_cognates_strict_audit.py`, `analysis/case_suffix_strict_audit.py`,
+`analysis/ch_la_continuity_audit.py`) plus a deity-clustering test
+(`analysis/deity_name_clustering.py`) were folded into a final 14-cell unified
+synthesis (`analysis/bayesian_synthesis_final.py`). The six lexical cognates
+audit returns 6/6 LOOSE but only 3/6 STRICT (SI-KA, MA-RU, A-TA-RE survive,
+with MA-RU cross-confirmed on the Lemnian Kaminia stele); the five case
+suffixes audit returns 5/5 LOOSE but only 3/5 STRICT (-SI, -TI, -NA survive;
+-TE and -RE fail on disputed Etruscan correspondences), dropping the
+effective Bayes factor for case-suffix evidence from ~25 to ~9 — **the
+morphological case is now also half-strength in STRICT regimes, alongside
+the previously-flagged LB and LA->LB lexical layers**. CH-LA continuity
+exhibits the same LOOSE/STRICT/STRICTEST contingency as LA-LB, with
+STRICTEST flipping the modal to H_INDEPENDENT; deity-name clustering shows
+a distinct stratum driven by ritual compounding, not by borrowing direction
+(small impact on the synthesis). The final unified Bayesian's 14-cell
+sensitivity matrix yields MOST GENEROUS P(H_NEO) = 100%, MIDLINE 99.997%,
+**MOST CONSERVATIVE P(H_NEO) = 0.048% with H6 Isolate modal at 96.79%**,
+median 99.935%; **95% CI for P(H_NEO) = [0.048%, 100.000%]** (90% CI =
+[3.940%, 99.997%]). The credible set is now **{H_NEO, H_TYR, H_Isolate}**
+(H_Isolate readmitted by R45). What survives ALL regimes is unchanged:
+rejection of IE, Hurrian, Semitic, Hattic-genetic, and Vasconic; Linear A
+is some kind of **Pre-IE Aegean substrate language**, and H_NEO / H_TYR /
+H_Isolate are all internally consistent with that minimal claim. The
+previously-stated LOOSE/STRICT bifurcation [8.12%, 99.99%] is superseded
+by the wider [0.048%, 100%] sensitivity envelope.
+
 **The picture as of Round 30 (theoretical shift)**: through Rounds
 22-27 the working model was a **Bronze-Age areal Tyrsenian Sprachbund**
 (H_AREA, Bayesian P=94.26%-97.21%). Rounds 28-30 added enough new
