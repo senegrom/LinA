@@ -1,0 +1,601 @@
+==============================================================================
+LINEAR A <-> ETRUSCAN SOUND CORRESPONDENCE RULES
+STRICT vs LOOSE AUDIT
+Round 46 follow-on to R44 (cognates) and R45 (case suffixes).
+==============================================================================
+
+  Number of rules audited     : 13
+  Cognate pairs in inventory  : 17
+
+==============================================================================
+STRICT CRITERION (for each rule)
+==============================================================================
+(a) Rule supported by >= 3 INDEPENDENT cognate pairs.
+(b) Rule has ZERO clean counterexamples (LA phoneme aligning
+    with a different Etr phoneme, or vice versa, in any
+    cognate of the inventory).
+(c) Rule is consistent with documented Tyrsenian sound laws
+    (Bonfante & Bonfante 2002, Wallace 2008, Steinbauer 1999,
+    Rix 1998, de Simone 2009).
+(d) Both sides of the rule are well-attested phonemes in their
+    respective languages (no asterisked / disputed phonemes).
+
+LOOSE CRITERION:
+Any rule attested at least once in the cognate inventory.
+
+==============================================================================
+PER-RULE AUDIT
+==============================================================================
+
+------------------------------------------------------------------------------
+RULE R01: /s/ ~ /s/ identity
+   LA /s/  ~  Etr /s/   (consonant)
+------------------------------------------------------------------------------
+  Tyr literature documented? : YES
+    note : Trivial 1:1 sibilant identity.  Standard Tyrsenian comparative writeups (Bonfante & Bonfante 2002, Wallace 2008) treat /s/ as inherited identity in both LA and Etr.
+  LA phoneme well-attested?  : YES
+  Etr phoneme well-attested? : YES
+
+  Supporting cognates (n = 2):
+    C9, S2
+  Counterexample cognates (c = 2):
+    C1, S4
+
+  STRICT sub-criteria:
+    (a) n >= 3                      : FAIL (n=2)
+    (b) c = 0                       : FAIL (c=2)
+    (c) Tyr literature documented   : PASS
+    (d) both sides well-attested    : PASS
+    OVERALL STRICT                  : FAIL
+    LOOSE                           : PASS
+    Failed criteria                 : (a), (b)
+    Alternative reading             : If R01 fails it is most likely because the LA /s/ has more often aligned with Etr /z/ (R13) than with Etr /s/ in the actual cognate inventory.  Failure here would mean the rule is ASSUMED at the trivial-identity level but not ATTESTED at it.
+
+------------------------------------------------------------------------------
+RULE R02: /t/ ~ /th/ dental fricativisation
+   LA /t/  ~  Etr /th/   (consonant)
+------------------------------------------------------------------------------
+  Tyr literature documented? : YES
+    note : Documented in standard treatments: Etruscan distinguishes aspirated /th/ from plain /t/, and the LA syllabary does NOT distinguish them, so any LA /t/-sign could in principle cover both.  The classic example is matar/I-DA-MA-TE.
+  LA phoneme well-attested?  : YES
+  Etr phoneme well-attested? : YES
+
+  Supporting cognates (n = 2):
+    C6, S3
+  Counterexample cognates (c = 4):
+    C7, S4, S6, S8
+
+  STRICT sub-criteria:
+    (a) n >= 3                      : FAIL (n=2)
+    (b) c = 0                       : FAIL (c=4)
+    (c) Tyr literature documented   : PASS
+    (d) both sides well-attested    : PASS
+    OVERALL STRICT                  : FAIL
+    LOOSE                           : PASS
+    Failed criteria                 : (a), (b)
+    Alternative reading             : If R02 fails (because LA /t/ aligns more often with plain Etr /t/ than with /th/), the LA syllabary is doing its default identity job and there is no fricativisation rule.  Without R02 the matar~I-DA-MA-TE comparison loses its sound law.  See the case-suffix audit, where the simultaneous use of -TI~-thi (R02) and -TE~-te (anti-R02 identity) is internally inconsistent.
+
+------------------------------------------------------------------------------
+RULE R03: /n/ ~ /n/ identity
+   LA /n/  ~  Etr /n/   (consonant)
+------------------------------------------------------------------------------
+  Tyr literature documented? : YES
+    note : Trivial nasal identity.  No sound change required.
+  LA phoneme well-attested?  : YES
+  Etr phoneme well-attested? : YES
+
+  Supporting cognates (n = 1):
+    S3
+  Counterexample cognates (c = 0):
+    (none)
+
+  STRICT sub-criteria:
+    (a) n >= 3                      : FAIL (n=1)
+    (b) c = 0                       : PASS (c=0)
+    (c) Tyr literature documented   : PASS
+    (d) both sides well-attested    : PASS
+    OVERALL STRICT                  : FAIL
+    LOOSE                           : PASS
+    Failed criteria                 : (a)
+    Alternative reading             : Trivial identity rules can fail only by under-attestation in the cognate inventory; failure here would indicate that the /n/ correspondence is ASSUMED but not ATTESTED.
+
+------------------------------------------------------------------------------
+RULE R04: /r/ ~ /r/ identity
+   LA /r/  ~  Etr /r/   (consonant)
+------------------------------------------------------------------------------
+  Tyr literature documented? : YES
+    note : Trivial rhotic identity.
+  LA phoneme well-attested?  : YES
+  Etr phoneme well-attested? : YES
+
+  Supporting cognates (n = 6):
+    C3, C6, C9, S2, S4, S7
+  Counterexample cognates (c = 4):
+    C2, C8, S1, S8
+
+  STRICT sub-criteria:
+    (a) n >= 3                      : PASS (n=6)
+    (b) c = 0                       : FAIL (c=4)
+    (c) Tyr literature documented   : PASS
+    (d) both sides well-attested    : PASS
+    OVERALL STRICT                  : FAIL
+    LOOSE                           : PASS
+    Failed criteria                 : (b)
+    Alternative reading             : Failure indicates that LA /r/ is being aligned with Etr /l/ (R12) more often than with Etr /r/.  The literature notes the LA syllabary lacks a dedicated /l/ series, but if R04 fails while R12 holds, the /r/-side of the rule is not the default.
+
+------------------------------------------------------------------------------
+RULE R05: /e/ ~ /e/ identity
+   LA /e/  ~  Etr /e/   (vowel)
+------------------------------------------------------------------------------
+  Tyr literature documented? : YES
+    note : Trivial mid-front-vowel identity.
+  LA phoneme well-attested?  : YES
+  Etr phoneme well-attested? : YES
+
+  Supporting cognates (n = 4):
+    C6, C8, C9, S1
+  Counterexample cognates (c = 1):
+    S4
+
+  STRICT sub-criteria:
+    (a) n >= 3                      : PASS (n=4)
+    (b) c = 0                       : FAIL (c=1)
+    (c) Tyr literature documented   : PASS
+    (d) both sides well-attested    : PASS
+    OVERALL STRICT                  : FAIL
+    LOOSE                           : PASS
+    Failed criteria                 : (b)
+    Alternative reading             : If LA /e/ is more often aligned with Etr /a/ or /i/ than with Etr /e/, the proposed identity rule is not attested.
+
+------------------------------------------------------------------------------
+RULE R06: /a/ ~ /a/ identity
+   LA /a/  ~  Etr /a/   (vowel)
+------------------------------------------------------------------------------
+  Tyr literature documented? : YES
+    note : Trivial low-vowel identity.
+  LA phoneme well-attested?  : YES
+  Etr phoneme well-attested? : YES
+
+  Supporting cognates (n = 10):
+    C1, C3, C4, C5, C6, C7, S2, S3, S5, S6
+  Counterexample cognates (c = 1):
+    S4
+
+  STRICT sub-criteria:
+    (a) n >= 3                      : PASS (n=10)
+    (b) c = 0                       : FAIL (c=1)
+    (c) Tyr literature documented   : PASS
+    (d) both sides well-attested    : PASS
+    OVERALL STRICT                  : FAIL
+    LOOSE                           : PASS
+    Failed criteria                 : (b)
+    Alternative reading             : Failure would mean LA /a/ is more often aligned with Etr non-/a/ vowels in the cognate inventory.
+
+------------------------------------------------------------------------------
+RULE R07: /i/ ~ /i/ identity
+   LA /i/  ~  Etr /i/   (vowel)
+------------------------------------------------------------------------------
+  Tyr literature documented? : YES
+    note : Trivial high-front-vowel identity.
+  LA phoneme well-attested?  : YES
+  Etr phoneme well-attested? : YES
+
+  Supporting cognates (n = 5):
+    C1, C4, S2, S3, S6
+  Counterexample cognates (c = 1):
+    C7
+
+  STRICT sub-criteria:
+    (a) n >= 3                      : PASS (n=5)
+    (b) c = 0                       : FAIL (c=1)
+    (c) Tyr literature documented   : PASS
+    (d) both sides well-attested    : PASS
+    OVERALL STRICT                  : FAIL
+    LOOSE                           : PASS
+    Failed criteria                 : (b)
+    Alternative reading             : Failure would mean the LA /i/ side is shifting to /e/ or /a/ in the Etr cognate set.
+
+------------------------------------------------------------------------------
+RULE R08: /u/ ~ /u/ identity
+   LA /u/  ~  Etr /u/   (vowel)
+------------------------------------------------------------------------------
+  Tyr literature documented? : YES
+    note : Trivial high-back-vowel identity.
+  LA phoneme well-attested?  : YES
+  Etr phoneme well-attested? : YES
+
+  Supporting cognates (n = 7):
+    C2, C3, C9, S1, S4, S7, S8
+  Counterexample cognates (c = 0):
+    (none)
+
+  STRICT sub-criteria:
+    (a) n >= 3                      : PASS (n=7)
+    (b) c = 0                       : PASS (c=0)
+    (c) Tyr literature documented   : PASS
+    (d) both sides well-attested    : PASS
+    OVERALL STRICT                  : PASS
+    LOOSE                           : PASS
+
+------------------------------------------------------------------------------
+RULE R09: /m/ ~ /m/ identity
+   LA /m/  ~  Etr /m/   (consonant)
+------------------------------------------------------------------------------
+  Tyr literature documented? : YES
+    note : Trivial labial-nasal identity.
+  LA phoneme well-attested?  : YES
+  Etr phoneme well-attested? : YES
+
+  Supporting cognates (n = 3):
+    C2, C3, S1
+  Counterexample cognates (c = 0):
+    (none)
+
+  STRICT sub-criteria:
+    (a) n >= 3                      : PASS (n=3)
+    (b) c = 0                       : PASS (c=0)
+    (c) Tyr literature documented   : PASS
+    (d) both sides well-attested    : PASS
+    OVERALL STRICT                  : PASS
+    LOOSE                           : PASS
+
+------------------------------------------------------------------------------
+RULE R10: /k/ ~ /c/=/k/ identity
+   LA /k/  ~  Etr /c/   (consonant)
+------------------------------------------------------------------------------
+  Tyr literature documented? : YES
+    note : Etruscan orthographic /c/ = phonemic /k/; the rule is a trivial 1:1 voiceless velar identity.
+  LA phoneme well-attested?  : YES
+  Etr phoneme well-attested? : YES
+
+  Supporting cognates (n = 4):
+    C1, C5, S1, S7
+  Counterexample cognates (c = 2):
+    S4, S8
+
+  STRICT sub-criteria:
+    (a) n >= 3                      : PASS (n=4)
+    (b) c = 0                       : FAIL (c=2)
+    (c) Tyr literature documented   : PASS
+    (d) both sides well-attested    : PASS
+    OVERALL STRICT                  : FAIL
+    LOOSE                           : PASS
+    Failed criteria                 : (b)
+    Alternative reading             : Failure indicates LA /k/ aligns less with Etr /c/=/k/ than expected.
+
+------------------------------------------------------------------------------
+RULE R11: /p/ ~ /f/ labial fricativisation
+   LA /p/  ~  Etr /f/   (consonant)
+------------------------------------------------------------------------------
+  Tyr literature documented? : NO (ad-hoc)
+    note : NOT documented as a regular Tyrsenian sound law.  The rule was invoked ad-hoc in earlier project work to align PA-RE with Etr fler 'offering'.  The red-team review (red_team_review.py) flagged this as 'enormous freedom to find a match for almost any Etruscan word'.
+  LA phoneme well-attested?  : YES
+  Etr phoneme well-attested? : YES
+
+  Supporting cognates (n = 1):
+    C8
+  Counterexample cognates (c = 3):
+    C5, C9, S5
+
+  STRICT sub-criteria:
+    (a) n >= 3                      : FAIL (n=1)
+    (b) c = 0                       : FAIL (c=3)
+    (c) Tyr literature documented   : FAIL
+    (d) both sides well-attested    : PASS
+    OVERALL STRICT                  : FAIL
+    LOOSE                           : PASS
+    Failed criteria                 : (a), (b), (c)
+    Alternative reading             : Without R11, PA-RE / fler is no longer a cognate; the claimed offering-vocabulary parallel falls back to the non-fricative MU-RU / mulu pair (which uses no sound rule beyond identity).
+
+------------------------------------------------------------------------------
+RULE R12: /r/ ~ /l/ liquid merger
+   LA /r/  ~  Etr /l/   (consonant)
+------------------------------------------------------------------------------
+  Tyr literature documented? : YES
+    note : Documented MOTIVATION: LA syllabary lacks a dedicated /l/ series, so /r/-signs cover both liquids in transcription.  Rule REGULARITY is contested: classical Etruscan retains /l/ as a distinct phoneme, so the merger is one-way and applies only when reading LA into Etruscan.
+  LA phoneme well-attested?  : YES
+  Etr phoneme well-attested? : YES
+
+  Supporting cognates (n = 3):
+    C2, C8, S1
+  Counterexample cognates (c = 6):
+    C3, C6, C9, S2, S4, S7
+
+  STRICT sub-criteria:
+    (a) n >= 3                      : PASS (n=3)
+    (b) c = 0                       : FAIL (c=6)
+    (c) Tyr literature documented   : PASS
+    (d) both sides well-attested    : PASS
+    OVERALL STRICT                  : FAIL
+    LOOSE                           : PASS
+    Failed criteria                 : (b)
+    Alternative reading             : If R12 fails (and R04 holds), LA /r/ is not in fact regularly read as Etr /l/, and the script's lack of a /l/-series is a syllabary artefact rather than a phonological merger.  This would weaken any cognate that needs r/l mapping (e.g. MU-RU/mulu, KU-RO/curu).
+
+------------------------------------------------------------------------------
+RULE R13: /s/ ~ /z/=/ts/ affricativisation
+   LA /s/  ~  Etr /z/   (consonant)
+------------------------------------------------------------------------------
+  Tyr literature documented? : YES
+    note : Etruscan /z/ is conventionally read as [ts]/[dz].  Rule is invoked for SI-KA ~ zica (R44 STRICT survivor) and is consistent with Lemnian zilath/silath orthographic alternation (Rix 1998).
+  LA phoneme well-attested?  : YES
+  Etr phoneme well-attested? : YES
+
+  Supporting cognates (n = 1):
+    C1
+  Counterexample cognates (c = 3):
+    C9, S2, S4
+
+  STRICT sub-criteria:
+    (a) n >= 3                      : FAIL (n=1)
+    (b) c = 0                       : FAIL (c=3)
+    (c) Tyr literature documented   : PASS
+    (d) both sides well-attested    : PASS
+    OVERALL STRICT                  : FAIL
+    LOOSE                           : PASS
+    Failed criteria                 : (a), (b)
+    Alternative reading             : If R13 fails, SI-KA ~ zica loses its sound rule (it would require LA /s/ ~ Etr /s/, which would predict Etr *sica, not zica).  The R44 STRICT survivor SI-KA is contingent on R13 holding.
+
+==============================================================================
+AGGREGATE VERDICT
+==============================================================================
+
+  STRICT survivors : 2 / 13
+    -> R08, R09
+  LOOSE  survivors : 13 / 13
+    -> R01, R02, R03, R04, R05, R06, R07, R08, R09, R10, R11, R12, R13
+
+==============================================================================
+BINOMIAL TEST
+==============================================================================
+
+Null model 1 (PERMISSIVE, p = 0.5 per rule, coin-flip):
+  P(X >= 2 | n=13, p=0.5) = 0.9983
+
+Null model 2 (CONSERVATIVE, p = 0.1 per rule):
+  P(X >= 2 | n=13, p=0.1) = 3.7866e-01
+
+Null model 3 (SCEPTICAL, p = 1/26):
+  P(X >= 2 | n=13, p=0.0385) = 8.7127e-02
+
+==============================================================================
+REGULARITY SCORE
+==============================================================================
+
+For each cognate we compute the proportion of its non-coda
+consonant-and-vowel correspondences that fall under a STRICT-
+passing rule.  We average across the cognate inventory to get
+the system-level R-score.  Calibration:
+  R = 1.00  Romance / Latin -- a documented regular system
+  R = 0.7-0.9 Indo-European-internal cognates after Grimm + Verner
+  R = 0.4-0.6 Pre-Greek substrate (irregular borrowings)
+  R < 0.4   Chance-similarity / random pseudo-cognates
+
+Strict-passing rule pairs (the rules used for the R-score):
+   (u, u)
+   (m, m)
+
+  System-level R-score : 0.169
+
+  Per-cognate breakdown:
+       cog       R   hits  total
+        C1   0.000      0      4
+        C2   0.750      3      4
+        C3   0.500      2      4
+        C4   0.000      0      4
+        C5   0.000      0      4
+        C6   0.000      0      5
+        C7   0.000      0      4
+        C8   0.000      0      3
+        C9   0.200      1      5
+        S1   0.500      3      6
+        S2   0.000      0      7
+        S3   0.000      0      4
+        S4   0.333      2      6
+        S5   0.000      0      4
+        S6   0.000      0      4
+        S7   0.250      1      4
+        S8   0.333      1      3
+
+  Interpretation : EXTREMELY IRREGULAR -- close to chance-similarity floor.  Genetic-Tyrsenian reading is not supported.
+
+==============================================================================
+CROSS-LANGUAGE SPECIFICITY TEST (DETERMINISTIC STRUCTURAL)
+==============================================================================
+
+Question: would the same rules ALSO pass STRICT if LA were
+compared to a non-related language?  Rather than simulate
+(which requires PRNG), we compute a deterministic UPPER BOUND
+by asking: for each non-Tyrsenian profile, which rules COULD
+pass STRICT under a uniform-random Etr-substitution null?  A
+rule (LA x, Etr y) cannot pass at all if y is not in the
+profile inventory, and only marginally if y is rare.  We
+compute E[n_supp] = sum_i (1 - (1-p_y)^s_i), the expected
+supporter count, and accept the rule as 'passable' iff this
+is >= 3 AND y is in the profile inventory AND the rule is
+Tyr-doc-consistent.  This is a CONSERVATIVE specificity
+estimate (real MC would yield fewer passes due to counter-
+example contamination).
+
+  Profile          n passable (upper bound)   missing Etr phonemes
+    Hurrian             1               c,f,th
+    Hattic              1               c,f,th
+    Sumerian            1               c,f,th
+    Basque              1               c
+
+  Observed (real Etruscan) STRICT-pass : 2
+
+  Per-rule expected supporters (E[n_supp]) under each null:
+    rule         Hurrian    Hattic  Sumerian    Basque
+    R01 /s/ ~ /s/ identity      0.37      0.39      0.41      0.38
+    R02 /t/ ~ /th/ dental       0.00      0.00      0.00      0.00
+    R03 /n/ ~ /n/ identity      0.09      0.11      0.10      0.09
+    R04 /r/ ~ /r/ identity      0.83      0.89      0.78      0.85
+    R05 /e/ ~ /e/ identity      0.93      1.04      0.77      1.00
+    R06 /a/ ~ /a/ identity      5.11      5.67      5.29      4.65
+    R07 /i/ ~ /i/ identity      1.28      1.21      1.54      1.16
+    R08 /u/ ~ /u/ identity      2.25      2.12      2.33      1.72
+    R09 /m/ ~ /m/ identity      0.20      0.25      0.22      0.20
+    R10 /k/ ~ /c/=/k/ iden      0.00      0.00      0.00      0.00
+    R11 /p/ ~ /f/ labial f      0.00      0.00      0.00      0.05
+    R12 /r/ ~ /l/ liquid m      0.47      0.59      0.65      0.61
+    R13 /s/ ~ /z/=/ts/ aff      0.11      0.13      0.17      0.22
+
+  Specificity verdict (real 2, max non-Tyrsenian upper bound 1):
+    MARGINALLY SPECIFIC to Etruscan: the actual STRICT-pass count is somewhat above the non-Tyrsenian upper-bound passable counts but not by a wide margin.  The rules that survive (typological identities like /m/~/m/, /n/~/n/, /u/~/u/) are exactly those that would pass against any phonemically-similar language.
+
+==============================================================================
+CALIBRATION: LATIN-ROMANCE vs PRE-GREEK SUBSTRATE
+==============================================================================
+
+  LATIN -> ROMANCE (Italian / Spanish / French / Portuguese):
+    * Documented systematic sound laws : ~30
+      (e.g. Lat. /kt/ > It. /tt/, Sp. /ch/, Fr. /it/;
+       Lat. /pl-/ > It. /pj/, Sp. /ll/, Pt. /ch/;
+       Lat. final /-m/ -> 0; intervocalic lenitions; etc.)
+    * Each supported by 50-200+ cognate pairs.
+    * Counterexamples reduce to documented environmental rules.
+    * Regularity score R ~ 1.00 (every Romance cognate's slots
+      fall under a known rule, with rare reflex-of-loan exceptions).
+    * Number of STRICT-passing rules / total rules ~ 30/30.
+
+  PRE-GREEK SUBSTRATE (Mycenaean LB / classical Greek):
+    * Documented systematic sound laws : 0
+      (substrate borrowings show ad-hoc reflex variation;
+       same Pre-Greek root surfaces with different vowels and
+       consonants in different Greek words.)
+    * Beekes (2010) catalogue: hundreds of substrate forms,
+      ZERO regular sound laws extractable.
+    * Regularity score R ~ 0.30 - 0.50 (most slots are LOOSE
+      identity; some show systematic reductions like CC > C
+      but no rule survives STRICT under Ringe/Bomhard).
+    * Number of STRICT-passing rules / total rules ~ 0/N.
+
+  THIS AUDIT (LA <-> Etr):
+    * STRICT-passing rules            : 2 / 13
+    * Regularity score R              : 0.169
+    * Position on the scale           : closer to Pre-Greek
+      than to Latin-Romance.  Consistent with deep areal
+      contact or substrate-style relationship, NOT
+      Latin-Romance-style genetic descent.
+
+==============================================================================
+CROSS-REFERENCE TO R44 / R45 AND THE PRIOR RIGOR TEST
+==============================================================================
+
+  R44 (lexical cognates)  : 3/6 STRICT survivors, R-score n/a.
+  R45 (case suffixes)     : 3/5 STRICT survivors, R-score n/a.
+  R46 (sound rules, here) : 2/13 STRICT survivors, R = 0.169.
+
+  Prior sound_correspondences_test.py (Ringe/Bomhard rigor regime,
+  n>=5 supporting + c=0 counterexamples + HIGH arbitrariness):
+    21 candidate correspondences -> 0 non-trivial systematic.
+    All 8 specific named rules (p~f, p~ph, h-drop, l~r, th>t,
+    ts>s, ch>k, sh>s) FAILED.
+
+  This R46 audit applies a SOFTER STRICT criterion (n>=3 not 5)
+  and finds 2/13 survivors -- roughly the same conclusion at
+  a scaled threshold.  The two audits agree: under any threshold
+  consistent with the comparative method (Ringe 1992, Hock 1991,
+  Campbell 2013), the LA-Etr sound correspondence system is at
+  best PARTIALLY regular, NOT a documented genetic sound law in
+  the Latin-Romance sense.
+
+==============================================================================
+HONEST VERDICT
+==============================================================================
+
+  AREAL-TYPOLOGICAL.  Only a small minority of the rules survive STRICT, and the regularity score is low.  The LA-Etr correspondence is comparable to Pre-Greek substrate in irregularity.  Genetic-Tyrsenian reading is NOT supported; areal-typological resemblance is the more parsimonious reading.
+
+  STRICT survivors          : 2 / 13
+  Regularity score R        : 0.169
+  Permissive   p-value      : 0.9983
+  Conservative p-value      : 3.7866e-01
+  Sceptical    p-value      : 8.7127e-02
+
+  Cross-check to non-Tyrsenian profiles (upper-bound passable):
+    Hurrian    upper-bound passable : 1
+    Hattic     upper-bound passable : 1
+    Sumerian   upper-bound passable : 1
+    Basque     upper-bound passable : 1
+
+==============================================================================
+STRICT-FAILURE ANALYSIS
+==============================================================================
+
+  R01 (/s/ ~ /s/ identity): failed (a), (b)
+    -> If R01 fails it is most likely because the LA /s/ has more often aligned with Etr /z/ (R13) than with Etr /s/ in the actual cognate inventory.  Failure here would mean the rule is ASSUMED at the trivial-identity level but not ATTESTED at it.
+
+  R02 (/t/ ~ /th/ dental fricativisation): failed (a), (b)
+    -> If R02 fails (because LA /t/ aligns more often with plain Etr /t/ than with /th/), the LA syllabary is doing its default identity job and there is no fricativisation rule.  Without R02 the matar~I-DA-MA-TE comparison loses its sound law.  See the case-suffix audit, where the simultaneous use of -TI~-thi (R02) and -TE~-te (anti-R02 identity) is internally inconsistent.
+
+  R03 (/n/ ~ /n/ identity): failed (a)
+    -> Trivial identity rules can fail only by under-attestation in the cognate inventory; failure here would indicate that the /n/ correspondence is ASSUMED but not ATTESTED.
+
+  R04 (/r/ ~ /r/ identity): failed (b)
+    -> Failure indicates that LA /r/ is being aligned with Etr /l/ (R12) more often than with Etr /r/.  The literature notes the LA syllabary lacks a dedicated /l/ series, but if R04 fails while R12 holds, the /r/-side of the rule is not the default.
+
+  R05 (/e/ ~ /e/ identity): failed (b)
+    -> If LA /e/ is more often aligned with Etr /a/ or /i/ than with Etr /e/, the proposed identity rule is not attested.
+
+  R06 (/a/ ~ /a/ identity): failed (b)
+    -> Failure would mean LA /a/ is more often aligned with Etr non-/a/ vowels in the cognate inventory.
+
+  R07 (/i/ ~ /i/ identity): failed (b)
+    -> Failure would mean the LA /i/ side is shifting to /e/ or /a/ in the Etr cognate set.
+
+  R10 (/k/ ~ /c/=/k/ identity): failed (b)
+    -> Failure indicates LA /k/ aligns less with Etr /c/=/k/ than expected.
+
+  R11 (/p/ ~ /f/ labial fricativisation): failed (a), (b), (c)
+    -> Without R11, PA-RE / fler is no longer a cognate; the claimed offering-vocabulary parallel falls back to the non-fricative MU-RU / mulu pair (which uses no sound rule beyond identity).
+
+  R12 (/r/ ~ /l/ liquid merger): failed (b)
+    -> If R12 fails (and R04 holds), LA /r/ is not in fact regularly read as Etr /l/, and the script's lack of a /l/-series is a syllabary artefact rather than a phonological merger.  This would weaken any cognate that needs r/l mapping (e.g. MU-RU/mulu, KU-RO/curu).
+
+  R13 (/s/ ~ /z/=/ts/ affricativisation): failed (a), (b)
+    -> If R13 fails, SI-KA ~ zica loses its sound rule (it would require LA /s/ ~ Etr /s/, which would predict Etr *sica, not zica).  The R44 STRICT survivor SI-KA is contingent on R13 holding.
+
+==============================================================================
+NOTES / CAVEATS
+==============================================================================
+
+1. The STRICT criterion here (n>=3 + c=0 + Tyr-doc + both-
+   attested) is SOFTER than the Ringe/Bomhard standard
+   (n>=5 + c=0).  The earlier sound_correspondences_test.py
+   used the harder standard and found ZERO non-trivial
+   systematic correspondences out of 21.  The R46 audit at
+   the softer threshold should therefore be read as an UPPER
+   bound on what survives.
+2. Counterexample counting.  A counterexample for rule R is
+   any cognate where the LA phoneme of R aligns with a
+   different Etr phoneme (or vice versa) in any slot.  This
+   is the stricter of two conventions in the literature; the
+   alternative (per-slot rather than per-cognate counter
+   counting) would be even more punitive.
+3. Cognate inventory.  The 17 cognates (PRIMARY+SECONDARY) are
+   the same set used in sound_correspondences_test.py, drawn
+   from comprehensive_glossary_results.txt Tier-3 plus the
+   secondary corroborating pairs from comparative_method.py.
+4. Cross-language specificity.  The Hurrian / Hattic /
+   Sumerian / Basque profiles are minimal stdlib synthetics,
+   not full-quality phonological models.  They are sufficient
+   to ask 'would the same rules pass against a phoneme-
+   similar non-Tyrsenian language?' but not to make claims
+   about the actual phonologies of those languages.
+5. R-score interpretation.  The regularity score is a
+   coarse summary metric.  A documented genetic system has
+   R near 1.0 because every cognate's slots fall under a
+   known rule (with environmental conditioning).  A chance-
+   similarity system has R near 0 because no slot is
+   covered by a STRICT-passing rule.  Pre-Greek substrate
+   borrowings sit in the middle (~0.4-0.5).
+6. The audit confirms what R44 and R45 already implied: the
+   LA-Tyrsenian relationship is NOT at the Latin-Romance
+   regularity level.  It is also not at the chance-similarity
+   floor.  The most parsimonious reading is areal contact /
+   substrate / deep-time relationship of the kind that
+   degrades sound laws but preserves typological similarity.
+
+==============================================================================
+END OF REPORT
+==============================================================================

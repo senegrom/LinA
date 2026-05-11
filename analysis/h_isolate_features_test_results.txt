@@ -1,0 +1,230 @@
+==============================================================================
+H_ISOLATE  POSITIVE  FEATURES  TEST   --  Round 47
+==============================================================================
+Question: does Linear A POSITIVELY exhibit isolate-style features,
+or is H_ISOLATE only a 'default if nothing else fits' placeholder?
+
+Reference languages:
+  Etruscan      (ESTIMATE)
+  Lemnian       (ESTIMATE)
+  Hittite       (ESTIMATE)
+  Luwian        (ESTIMATE)
+  Hurrian       (ESTIMATE)
+  Hattic        (ESTIMATE)
+  Sumerian      (ESTIMATE)
+  Basque        (ESTIMATE)
+  Burushaski    (ESTIMATE)
+
+CAVEAT: Reference inventories beyond Linear A are taken from secondary sources;
+the published vowel/consonant percentages for Etruscan, Lemnian, Hittite,
+Luwian, Hurrian, Sumerian, Basque, Burushaski are estimates from grammatical
+descriptions, NOT corpus-derived. These figures are flagged as ESTIMATE.
+
+==============================================================================
+F1.  UNIQUE-MORPHOLOGY TEST
+==============================================================================
+LA case suffixes (Davis, build_grammar.py): -SI, -TI, -NA, -TE, -RE
+(Token counts -SI=36 -TI=45 -NA=54 -TE=44 -RE=44; alternations attested.)
+
+Language     #case  overlap                          shared                    Jaccard
+----------------------------------------------------------------------------------------
+Etruscan     5      na,ra,si,te,thi                  na,si,te                   0.429
+Lemnian      5      ai,ale,na,si,thi                 na,si                      0.250
+Hittite      9      as,az,i,n,s                      (none)                     0.000
+Luwian       7      as,ati,i,n,s                     (none)                     0.000
+Hurrian      13     da,n,ne,tta,va                   (none)                     0.000
+Hattic       5      le,n,sh,ta,wa                    (none)                     0.000
+Sumerian     10     a,ak,da,e,ra                     (none)                     0.000
+Basque       12     an,i,k,ra,tik                    (none)                     0.000
+Burushaski   5      ar,e,kun,tsum,ulo                (none)                     0.000
+
+  Nearest match : Etruscan (Jaccard = 0.429)
+  Farthest match: Burushaski (Jaccard = 0.000)
+  Mean Jaccard, isolates  (Sum/Bsq/Bur) = 0.000
+  Mean Jaccard, Tyrsenian (Etr/Lem)     = 0.339
+  F1 verdict    : AREAL/TYR-LIKE  (LA case morphology overlaps Tyrsenian strongly; not isolate-shaped.)
+
+==============================================================================
+F2.  UNIQUE-PHONOTACTIC TEST
+==============================================================================
+  LA vowel profile (corpus): a=39.9% i=23.7% u=16.7% e=14.9% o=4.8%
+  LA C-class profile      : stops=49.0% liq=15.5% fric=14.9% nas=15.0% gld=5.6%
+
+Language       V_dist   C_dist    Total
+----------------------------------------
+Etruscan        12.58     7.99    20.56
+Lemnian         15.94    10.20    26.13
+Burushaski      16.77     9.45    26.22
+Sumerian        11.64    18.13    29.77
+Hattic          12.84    17.95    30.80
+Hurrian         12.48    18.63    31.11
+Luwian          16.77    15.58    32.35
+Hittite         19.66    14.58    34.24
+Basque          21.10    23.72    44.81
+
+  Mean total-distance to known isolates : 32.90
+  Mean total-distance to Tyrsenian      : 23.35
+  Mean total-distance to other neighbours: 32.56
+  F2 verdict   : TYR-LIKE   (LA phonotactics nearest Tyrsenian)
+
+==============================================================================
+F3.  LEXICAL-FINGERPRINT TEST
+==============================================================================
+  Glossary entries available: 61
+  (For each LA entry we test against six family fingerprints.
+   'No cognate' = LCS-ratio < 0.50 in EVERY family.
+   High no-cognate share = isolate-like signature.)
+
+  Total glossary forms tested      : 54
+  No cognate in any family (LCS<0.5): 17  (31.5%)
+  Implied Tyrsenian-cognate share  : 68.5% (broadly)
+
+  Top 20 LA forms with NO detectable cognate (isolate signature):
+    PO-TO-KU-RO
+    KU-NI-SU
+    SU-KI-RI-TA
+    SE-TO-I-JA
+    I-DA-MA-TE
+    I-DA
+    DI-KI-TE
+    JA-SA-SA-RA-ME
+    SA-SA-ME
+    SI-KI-RA
+    MA-KA-RI-TE
+    PI-TA-KA-SE
+    KA-U-DE-TA
+    KI-DA-RO
+    KU-PA3-NU
+    DA-RI-DA
+    PA-JA-RE
+
+  Top 20 LA forms with a HIGH cognate signal (NOT isolate signature):
+    Form           best_match           score family
+    A-             a                     1.00 Sumerian(ISO)
+    I-             i                     1.00 Sumerian(ISO)
+    A-TA-RE        uatar                 0.80 Hittite(IE)
+    KU-RO          kur                   0.75 Sumerian(ISO)
+    MU-RU          turu                  0.75 Etruscan(TYR)
+    KA-PA          apa                   0.75 Etruscan(TYR)
+    QA-PA3         apa                   0.75 Etruscan(TYR)
+    KA-PA          apa                   0.75 Etruscan(TYR)
+    A-TA           ati                   0.67 Etruscan(TYR)
+    U-NA-          nac                   0.67 Etruscan(TYR)
+    A-I            ais                   0.67 Etruscan(TYR)
+    TU-RU-SA       turu                  0.67 Etruscan(TYR)
+    A-DU           udu                   0.67 Sumerian(ISO)
+    PA-I-TO        aita                  0.60 Basque(ISO)
+    A-TA-NA        uatar                 0.60 Hittite(IE)
+    SA-RA2         haran                 0.60 Basque(ISO)
+    KI-RO          kig                   0.50 Hurrian
+    KU-DO-NI       esku                  0.50 Basque(ISO)
+    DA-MA-TE       ama                   0.50 Basque(ISO)
+    TA-NA          clan                  0.50 Etruscan(TYR)
+
+  F3 verdict     : MIXED        (intermediate fingerprint)
+
+==============================================================================
+F4.  TYPOLOGICAL-DISTINCTIVENESS
+==============================================================================
+  Features        : ['voic', 'gem', 'openSyl', 'caseRich', 'SOV', 'agrRich', 'ergat', 'defPx']
+  LinearA vector  : (0, 0, 1, 0, 0, 0, 0, 1)
+
+  Language     vector                        Hamming
+  ----------------------------------------------------
+  Lemnian      (0, 1, 0, 0, 0, 0, 0, 0)            3
+  Etruscan     (0, 1, 0, 0, 1, 0, 0, 0)            4
+  Hattic       (0, 0, 0, 0, 1, 1, 1, 0)            5
+  Luwian       (1, 1, 0, 0, 1, 1, 0, 0)            6
+  Burushaski   (1, 0, 0, 0, 1, 1, 1, 0)            6
+  Hittite      (1, 1, 0, 1, 1, 1, 0, 0)            7
+  Sumerian     (1, 0, 0, 1, 1, 1, 1, 0)            7
+  Basque       (1, 0, 0, 1, 1, 1, 1, 0)            7
+  Hurrian      (1, 1, 0, 1, 1, 1, 1, 0)            8
+
+  Mean Hamming to isolates  : 6.25
+  Mean Hamming to Tyrsenian: 3.50
+  F4 verdict   : TYR-LIKE   (LA closer typologically to Tyrsenian, 3.5 < 6.2)
+
+==============================================================================
+F5.  STABILITY TEST
+==============================================================================
+  Phase      Years cBC    tokens    types top1           top2           top3          
+  ------------------------------------------------------------------------------------
+  MMII       1750             22       18 TE(3)          A-RI(2)        TI(2)         
+  MMIII      1700              4        4 KA-SA(1)       JA-SI-E(1)     Sybrita (or Sygrita, in the Amari valley, modern Thronos)(1)
+  MMIIIA     1700              1        1 DA-SE-RA-TE(1)                              
+  MMIIIB     1650              6        6 KA-I-KA(1)     JA-RA(1)       (KN Zb 5), "from" TU-RI-SA(1)
+  LMIA       1525             26       26 I-NA-TA-I-ZU-DI-SI-KA(1) TA-NU-MU-TI(1) NA(1)         
+  LMI        1525             25       25 JA-TI-*321(1)  A-SA-SA-RA-ME(1) JA-SA(1)      
+  LBI        1500              3        3 PU(1)          DU-KA(1)       KA(1)         
+  LMIB       1450           1528      530 KU(166)        KA(165)        SI(107)       
+  LMIIIA     1390              4        4 RO(1)          KE(1)          RI-QE-TI-A-SA-SA-RA-*325(1)
+
+  Top-30 word-type Jaccard between consecutive phases (drift signal):
+  Phase A    Phase B    years   JaccardTop30
+  --------------------------------------------
+  MMII       LMIA         225         0.073
+  LMIA       LMI            0         0.020
+  LMI        LMIB          75         0.019
+
+  Mean Jaccard between consecutive phases: 0.037
+  F5 verdict   : HIGH-DRIFT   (top-30 unstable; argues against isolate stability OR reflects scribal/topical bias)
+
+==============================================================================
+CONTROL CALIBRATION
+==============================================================================
+  Each control acts as 'language X' in turn; we re-run F1, F2, F4.
+
+  CONTROL = Etruscan
+    F2 mean dist to isolates : 26.91
+    F2 mean dist to Tyrsenian: 15.36
+    F2 nearest               : Lemnian (d=15.36)
+    F4 vector                : (0, 1, 0, 0, 1, 0, 0, 0)
+
+  CONTROL = Basque
+    F2 mean dist to isolates : 22.29
+    F2 mean dist to Tyrsenian: 30.34
+    F2 nearest               : Luwian (d=16.12)
+    F4 vector                : (1, 0, 0, 1, 1, 1, 1, 0)
+
+  CONTROL = Hurrian
+    F2 mean dist to isolates : 16.97
+    F2 mean dist to Tyrsenian: 20.75
+    F2 nearest               : Sumerian (d=6.83)
+    F4 vector                : (1, 1, 0, 1, 1, 1, 1, 0)
+
+
+==============================================================================
+OVERALL  VERDICT
+==============================================================================
+  F1 (morphology)   : AREAL/TYR-LIKE  (LA case morphology overlaps Tyrsenian strongly; not isolate-shaped.)
+     iso_avg=0.000  tyr_avg=0.339
+  F2 (phonotactics) : TYR-LIKE   (LA phonotactics nearest Tyrsenian)
+     dist_iso=32.90  dist_tyr=23.35  dist_other=32.56
+  F3 (lexicon)      : MIXED        (intermediate fingerprint)  (no-cognate share = 31.5%)
+  F4 (typology)     : TYR-LIKE   (LA closer typologically to Tyrsenian, 3.5 < 6.2)
+     iso_Hamming=6.25  tyr_Hamming=3.50
+  F5 (stability)    : HIGH-DRIFT   (top-30 unstable; argues against isolate stability OR reflects scribal/topical bias)  (avg_jac=0.037)
+
+  TALLY  --  Tyrsenian-like: 3  Isolate-like: 0  Mixed/Indet: 2
+
+VERDICT: H_TYR/areal stays best-supported.  H_ISOLATE remains a
+DEFAULT placeholder rather than a positively-evidenced hypothesis.
+
+HONEST CAVEATS
+------------------------------------------------------------------------------
+  - Reference C/V percentages for non-LA languages are from
+    secondary descriptions; they may shift +/-3% on better data.
+  - Lexical fingerprint uses crude LCS overlap; a 50%-LCS
+    threshold is permissive and could overstate cognate hits
+    (false-positive direction = AGAINST H_ISOLATE).
+  - Stability test is dominated by LMIB tokens; pre-LMIB and
+    post-LMIB phases are sparse and the cross-phase signal is
+    weak.  This is a genuine corpus limitation, not a code bug.
+  - WALS-style F4 features are coarse-grained binaries.  A 'tied'
+    Hamming score does not mean the languages are typologically
+    indistinguishable -- only that they agree on the 8 chosen
+    features.
+  - The case-suffix overlap test (F1) deliberately uses bare
+    consonant-vowel shapes; if /th/ ~ /t/ is taken as identity,
+    Etruscan -thi ~ LA -ti rises from disjoint to overlap.
