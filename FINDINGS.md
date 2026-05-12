@@ -96,6 +96,38 @@ Tyrsenian) has actively-attested feature support**. The R45
 reading sharpens: arithmetic says H_Isolate wins by default, positive-
 features say H_TYR.
 
+**Round 49 finding (LA-CM continuity audit + H_TYR positive
+predictions test; converged project thesis).** Two further audits
+close the positive-evidence case. `analysis/la_cm_continuity_audit.py`
+is the project's first direct Linear A - Cypro-Minoan continuity
+audit (74 CM signs encoded); it returns LOOSE 56.8% / STRICT 52.7% /
+STRICTEST 31.1% sign-form continuity, with BF >= 10,001 LOOSE /
+BF = 362.95 STRICT / BF = 255,517 STRICTEST under H_AREAL_AEGEAN.
+**LA-CM is now the strongest cross-script continuity result in the
+project, higher than LA-LB (36% / 9%) and CH-LA (37.5% / 27% / 11.5%)
+at EVERY strictness level; LA and CM share substantial sign-forms
+and the relationship is best modelled as areal adoption of an Aegean
+script tradition** (script continuity, not necessarily language
+identity). `analysis/h_tyr_positive_predictions.py` then runs 6
+sub-tests of H_TYR's positive predictions with combined BF = **29,547**
+(log10 = 4.47), robust to jackknife (worst-case BF = 295) — **H_TYR
+is BOTH least-bad AND positively supported, not just default-by-
+elimination**. The R47 result that LA was NOT a Tyrsenian genetic
+sister (Swadesh 0/149, 2/5 ad-hoc case suffixes) and NOT a Neolithic
+Anatolian substrate (R47 AH probe NO signal) survives unchanged.
+**Converged project thesis (R49): Linear A's genetic origin is
+undetermined (Pre-Greek substrate / isolate / unknown); the corpus
+records heavy Tyrsenian areal contact (Etruscan, Lemnian, Rhaetic
+family) in the LMIA-LMIB ritual register, most parsimoniously via
+Bronze-Age Aegean maritime networks; LA and Cypro-Minoan share a
+Cretan script tradition (areal-Aegean script family); direction-of-
+borrowing between LA and Tyrsenian is not corpus-resolvable.** The
+arithmetic-conservative posterior still puts H_Isolate modal (96.8%)
+by elimination, but H_Isolate has zero positive evidential support;
+only H_TYR areal-contact has actively-attested features. The credible
+set {H_NEO, H_TYR, H_Isolate} remains the arithmetic-conservative
+reading; the positive-evidence reading is H_TYR areal contact.
+
 **The picture as of Round 30 (theoretical shift)**: through Rounds
 22-27 the working model was a **Bronze-Age areal Tyrsenian Sprachbund**
 (H_AREA, Bayesian P=94.26%-97.21%). Rounds 28-30 added enough new
