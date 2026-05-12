@@ -68,6 +68,34 @@ H_Isolate are all internally consistent with that minimal claim. The
 previously-stated LOOSE/STRICT bifurcation [8.12%, 99.99%] is superseded
 by the wider [0.048%, 100%] sensitivity envelope.
 
+**Round 47 finding (positive-features re-reading of the {H_NEO, H_TYR,
+H_Isolate} credible set).** Four fresh-angle audits were run to test
+whether positive feature-evidence agrees with the R45 maximal-
+conservative arithmetic (which places H_Isolate modal at 96.79%):
+`analysis/diachronic_drift_analysis.py` (inconclusive on H_NEO vs H_TYR
+vs H_Isolate; the corpus is ~80% LMIB administrative register, no
+punctuated-replacement signature), `analysis/h_isolate_features_test.py`
+(tally 3 Tyrsenian-like, 0 Isolate-like, 2 mixed, with Basque and
+Etruscan controls calibrating correctly — **H_Isolate gains NO positive
+feature evidence; it remains a default placeholder**),
+`analysis/anatolian_hurrian_deep_probe.py` (the Anatolian-Hurrian
+wordlist hit-rate against LA is NOT significantly higher than a Sumerian
+control; the 11 BH-significant "AH matches" are most parsimoniously
+accidental — **H_NEO's Anatolian-substrate prediction NOT supported
+beyond the already-confirmed SA-SA-RA / ishassara cultic loan**), and
+`analysis/sound_correspondence_strict_audit.py` (LA-Tyrsenian is NOT at
+Latin-Romance regularity level but also NOT at chance-similarity floor —
+most parsimonious reading: **areal-contact / deep-time relationship
+that degrades sound laws but preserves typological similarity**).
+**Two perspectives now diverge:** under maximal-conservative arithmetic
+H_Isolate dominates (96.79%); under positive-features evidence
+H_Isolate has zero positive grounding and H_NEO's Anatolian-substrate
+sub-prediction is unsupported, so **only H_TYR (areal-contact
+Tyrsenian) has actively-attested feature support**. The R45
+[0.048%, 100%] arithmetic envelope is unchanged; the qualitative
+reading sharpens: arithmetic says H_Isolate wins by default, positive-
+features say H_TYR.
+
 **The picture as of Round 30 (theoretical shift)**: through Rounds
 22-27 the working model was a **Bronze-Age areal Tyrsenian Sprachbund**
 (H_AREA, Bayesian P=94.26%-97.21%). Rounds 28-30 added enough new
