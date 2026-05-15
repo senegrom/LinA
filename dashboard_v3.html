@@ -540,6 +540,13 @@ dialog .d-body th { width: 130px; color: var(--muted); font-weight: 500; }
    <code>analysis/phaistos_disc_h_tyr.py</code> rereads the Disc (241 signs, 61 groups, 45 distinct signs): cognate hits Owens 1 / Faucounau 0, suffix hits 13/11; best hypothesis <strong>H_PD_LA_SISTER</strong> &mdash; PD is related to but distinct from LA-core, without the Tyrsenian contact veneer.
    <strong>Refined converged thesis (R53): LA-core is genetically undetermined; the LA contact layer is H_TYR areal contact via Italic-side (not Aegean-Lemnian) Tyrsenian, mediated by elite prestige borrowing; the Phaistos Disc is a sister to LA-core without that Tyrsenian veneer; LA-CM share the Aegean script tradition.</strong></div>
 
+  <div class="note warn"><strong>Round 55 finding (CLEAN-CORE extraction; phonotactic stratification of LA-core vs Tyrsenian contact-layer).</strong>
+   The R52-R53 contact-layer model is operationalised in <code>analysis/la_core_extraction.py</code> by stripping every Tyrsenian-flagged item (lexical cognates, case-suffix matches, theonym formulae) from the LA corpus and re-running the phonotactic affinity test on the residue. The two strata separate at <strong>chi^2 p=0.0000, KS p=0.0000, permutation p=0.0002</strong> &mdash; the CLEAN-vs-HEAVY split is statistically real.
+   The <strong>CLEAN-CORE</strong> stratum (LA minus Tyrsenian markers) phonotactically resembles <strong>Pre-Greek substrate</strong> (Beekes 2014, the same layer that surfaces in Greek as the -nthos / -ssos toponymic loanwords Korinthos / Knossos / Parnassos).
+   The <strong>HEAVY-Tyrsenian</strong> stratum's closest match is <strong>Hurrian</strong> (unexpected; best read as a cultic-loan layer adjacent to the SA-SA-RA / ishassara result, not as a genetic signal).
+   This is the most concrete answer the project has reached on LA's affinity: <strong>LA-core = Pre-Greek substrate; contact-layer (1) = Tyrsenian elite-prestige borrowings (R49 / R52-R53); contact-layer (2) = Hurrian/Anatolian cultic loans (R47 hinted at SA-SA-RA / ishassara; R55 confirms phonotactic-level Hurrian signal in HEAVY stratum)</strong>.
+   Earlier rounds had the affinity as a credible set {H9, H2, H6}; R55 narrows to "LA-core = Pre-Greek; contact-layers are Tyrsenian + Hurrian/Anatolian". <strong>H6 Isolate is now superseded</strong> &mdash; LA-core is not an isolate, it is the Pre-Greek substrate visible in Beekes's reconstruction. (Preliminary R55; pending R56 confirmation from <code>analysis/pregreek_clean_core_test.py</code>.)</div>
+
   <div class="hypo"></div>
 
   <h2>Hypothesis lifecycle</h2>

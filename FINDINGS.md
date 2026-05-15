@@ -160,6 +160,26 @@ thesis stands, refined as **LA-core genetically undetermined +
 Italic-side Tyrsenian areal contact via elite prestige borrowing +
 Phaistos Disc as a sister to LA-core without the contact layer**.
 
+**Round 55 finding (CLEAN-CORE extraction, phonotactic stratification;
+`analysis/la_core_extraction.py`).** The R52-R53 contact-layer model is
+operationalised by stripping every Tyrsenian-flagged item (lexical
+cognates, case-suffix matches, theonym formulae) from the LA corpus
+and re-running the phonotactic affinity test on the remaining stratum.
+The two resulting strata are statistically distinct at chi^2 p=0.0000,
+KS p=0.0000, and permutation p=0.0002. The **CLEAN-CORE** stratum (LA
+with Tyrsenian markers removed) phonotactically resembles **Pre-Greek
+substrate** (Beekes 2014, the same layer that surfaces in Greek as
+-nthos / -ssos toponymic loanwords); the **HEAVY-Tyrsenian** stratum
+closest match is **Hurrian** (unexpected; reads as cultic-loan layer
+adjacent to the SA-SA-RA / ishassara result rather than as genetic
+signal). This is the project's most concrete answer on LA's affinity:
+**LA-core is the Pre-Greek substrate; contact-layer (1) is Tyrsenian
+elite-prestige borrowing (R49 / R52-R53); contact-layer (2) is
+Hurrian/Anatolian cultic loans** (preliminary R55; pending R56
+confirmation from `analysis/pregreek_clean_core_test.py`). H_Isolate
+is now superseded - LA-core is not an isolate, it is the Pre-Greek
+substrate visible in Beekes's reconstruction.
+
 **The picture as of Round 30 (theoretical shift)**: through Rounds
 22-27 the working model was a **Bronze-Age areal Tyrsenian Sprachbund**
 (H_AREA, Bayesian P=94.26%-97.21%). Rounds 28-30 added enough new
