@@ -128,6 +128,38 @@ only H_TYR areal-contact has actively-attested features. The credible
 set {H_NEO, H_TYR, H_Isolate} remains the arithmetic-conservative
 reading; the positive-evidence reading is H_TYR areal contact.
 
+**Rounds 52-53 sharpen the contact-layer mechanism and reread the
+Phaistos Disc.** Six audits refine the R49 thesis without disturbing
+its arithmetic. `analysis/la_lemnian_direct_comparison.py` shows
+LA-Etruscan matches MORE numerous than LA-Lemnian (sign-test p=0.024
+combined), so the Eichner / Robertson Lemnian-archaism prediction is
+NOT supported — the LA contact register aligns with Italic-side
+Tyrsenian, not Aegean-Lemnian (MA-RU ~ *maras* reaffirmed).
+`analysis/sociolinguistic_register_analysis.py` finds Tyrsenian
+markers distribute UNIFORMLY across ADMIN and CULTIC genres (18.31%
+vs 15.82%, BF=1.27 uninformative), arguing against register-targeted
+contact. `analysis/syllabogram_triangulation.py` shows 51/51 AB
+syllabograms converging on the LB canon across LB+CH+CM transfers,
+with 27 A-only signs remaining LOW-consensus.
+`analysis/proto_tyrsenian_reconstruction.py` scores LA at 0.089
+(lex) / 0.184 (lex+morph) Tyrsenian-membership: 12.1% of PT etyma
+have LA reflexes vs 3.0% (Sumerian) / 6.1% (Basque) controls, signal
+ratio 1.000 (no PT etymon disconfirmed by LA), MA-RU the most secure
+four-branch cognate — verdict H_TYR_areal.
+`analysis/semantic_class_register_reconciliation.py` resolves the
+R49/R52 tension: SEM-CLASS dominates REGISTER 192:1, and the
+mechanism is **ELITE CONTACT / PRESTIGE BORROWING** — Tyrsenian
+vocabulary entered LA in cultic/prestige/technical semantic classes
+and was then deployed by the scribal elite across both admin and
+cultic genres. `analysis/phaistos_disc_h_tyr.py` rereads the Disc
+(241 signs, 61 groups, 45 distinct signs): cognate hits Owens 1 /
+Faucounau 0, suffix hits 13/11, best hypothesis H_PD_LA_SISTER —
+the Phaistos Disc is related to but distinct from the LA core, and
+lacks the Tyrsenian contact veneer. Net effect: the converged
+thesis stands, refined as **LA-core genetically undetermined +
+Italic-side Tyrsenian areal contact via elite prestige borrowing +
+Phaistos Disc as a sister to LA-core without the contact layer**.
+
 **The picture as of Round 30 (theoretical shift)**: through Rounds
 22-27 the working model was a **Bronze-Age areal Tyrsenian Sprachbund**
 (H_AREA, Bayesian P=94.26%-97.21%). Rounds 28-30 added enough new
