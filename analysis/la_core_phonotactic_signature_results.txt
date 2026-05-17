@@ -1,0 +1,391 @@
+================================================================================
+LA-CORE PHONOTACTIC SIGNATURE  (Round 58)
+What specific features make CLEAN-CORE Pre-Greek-area?
+================================================================================
+
+Corpus inscriptions    : 1721
+Distinct raw tokens    : 1165
+Usable lexemes (>=2 known syl): 845
+  HEAVY         : 134 lexemes
+  PARTIAL       : 91 lexemes
+  CLEAN         : 620 lexemes
+  UNCLASSIFIED  : 0 lexemes
+
+================================================================================
+CLEAN-CORE FINE-GRAINED PHONOTACTIC PROFILE
+================================================================================
+  n_lexemes : 620
+
+  --- length stats ---
+    mean phon len      : 5.415
+    var phon len       : 4.630
+    skew phon len      : 4.549
+    mean syl len       : 2.881
+    var syl len        : 1.318
+    skew syl len       : 4.558
+    pct long words     : 0.205
+
+  --- vowel freq + V/C ---
+    v_freq_a            : 0.4219
+    v_freq_e            : 0.1214
+    v_freq_i            : 0.2429
+    v_freq_o            : 0.0341
+    v_freq_u            : 0.1796
+    vc_ratio           : 1.1382
+
+  --- top consonant freq ---
+    c_freq_d            : 0.1166
+    c_freq_j            : 0.0815
+    c_freq_k            : 0.1134
+    c_freq_m            : 0.0854
+    c_freq_n            : 0.0803
+    c_freq_p            : 0.0860
+    c_freq_q            : 0.0299
+    c_freq_r            : 0.1439
+    c_freq_s            : 0.1076
+    c_freq_t            : 0.1191
+    c_freq_w            : 0.0236
+    c_freq_z            : 0.0127
+
+  --- syllable shape + entropy ---
+    pct_cv_syl         : 0.8791
+    pct_v_syl          : 0.1204
+    pct_vv_syl         : 0.0006
+    pct_initial_vowel  : 0.2274
+    pct_initial_vv     : 0.0000
+    bigram_entropy     : 9.2538
+    pct_redup_bigram   : 0.0206
+    initial_entropy    : 5.0746
+    final_entropy      : 5.2915
+    vv_cluster_rate    : 0.1177
+    pct_nasal_onset    : 0.1456
+    pct_sib_onset      : 0.0946
+    pct_liquid_onset   : 0.1265
+
+================================================================================
+PER-FEATURE DISTANCE: CLEAN-CORE vs each reference family
+================================================================================
+
+Distances are |LA(F) - REF(F)| per feature.  Entropy features are
+normalised to roughly [0,1] before comparison (NON_COMPARABLE set).
+
+  feature                kind             LA  PreGreek  Etruscan   Hittite    Luwian   Hurrian    Basque  Sumerian
+  -----------------------------------------------------------------------------------------------------------------
+  var_len_phon           AGGREGATE    4.6298    0.1298    0.6298    0.8702    0.3702    0.8702    0.1298    2.6298
+  mean_len_phon          AGGREGATE    5.4145    0.0855    0.4145    1.0855    0.5855    0.5855    0.0855    1.9145
+  mean_len_syl           AGGREGATE    2.8806    0.0806    0.3806    0.3194    0.1194    0.1194    0.1806    1.1806
+  vc_ratio               AGGREGATE    1.1382    0.0882    0.2882    0.4382    0.3382    0.1882    0.2882    0.1882
+  pct_cv_syl             STRUCTURAL   0.8791    0.1791    0.3791    0.4791    0.3791    0.2291    0.3291    0.3291
+  final_entropy          STRUCTURAL   5.2915    0.1791    0.2791    0.2291    0.2291    0.2291    0.2091    0.2291
+  pct_long_words         AGGREGATE    0.2048    0.0452    0.0548    0.1452    0.0952    0.0952    0.0452    0.1548
+  pct_initial_vowel      STRUCTURAL   0.2274    0.0274    0.0774    0.1074    0.0774    0.0774    0.0474    0.0774
+  v_freq_a               AGGREGATE    0.4219    0.1019    0.1019    0.1719    0.1419    0.1319    0.1819    0.1219
+  bigram_entropy         STRUCTURAL   9.2538    0.1254    0.2254    0.0754    0.1054    0.1254    0.1254    0.2754
+  c_freq_d               STRUCTURAL   0.1166    0.0466    0.1166    0.0466    0.0466    0.0566    0.0666    0.0566
+  v_freq_e               AGGREGATE    0.1214    0.0586    0.0986    0.0586    0.0586    0.0786    0.0986    0.0586
+  initial_entropy        STRUCTURAL   5.0746    0.1075    0.1375    0.0875    0.1075    0.1275    0.1275    0.1575
+  c_freq_p               STRUCTURAL   0.0860    0.0160    0.0360    0.0160    0.0260    0.0260    0.0460    0.0360
+  c_freq_z               STRUCTURAL   0.0127    0.0027    0.0273    0.0073    0.0073    0.0173    0.0373    0.0073
+  c_freq_w               STRUCTURAL   0.0236    0.0036    0.0236    0.0164    0.0164    0.0036    0.0136    0.0236
+  v_freq_i               AGGREGATE    0.2429    0.0229    0.0529    0.0229    0.0229    0.0329    0.0429    0.0229
+  c_freq_j               STRUCTURAL   0.0815    0.0615    0.0815    0.0715    0.0615    0.0715    0.0615    0.0815
+  c_freq_m               STRUCTURAL   0.0854    0.0154    0.0254    0.0254    0.0154    0.0146    0.0554    0.0054
+  c_freq_k               STRUCTURAL   0.1134    0.0134    0.0134    0.0134    0.0234    0.0166    0.0134    0.0166
+  v_freq_u               AGGREGATE    0.1796    0.0396    0.0196    0.0004    0.0196    0.0904    0.0004    0.1204
+  c_freq_r               STRUCTURAL   0.1439    0.0439    0.0439    0.0539    0.0439    0.0439    0.0439    0.0439
+  pct_liquid_onset       STRUCTURAL   0.1265    0.0265    0.0265    0.0365    0.0265    0.0265    0.0265    0.0265
+  c_freq_q               STRUCTURAL   0.0299    0.0299    0.0299    0.0299    0.0299    0.0299    0.0299    0.0299
+  pct_vv_syl             STRUCTURAL   0.0006    0.0294    0.0194    0.0194    0.0194    0.0194    0.0394    0.0194
+  pct_initial_vv         STRUCTURAL   0.0000    0.0300    0.0200    0.0200    0.0200    0.0200    0.0400    0.0200
+  pct_redup_bigram       STRUCTURAL   0.0206    0.0294    0.0394    0.0006    0.0094    0.0094    0.0194    0.0294
+  c_freq_n               STRUCTURAL   0.0803    0.0397    0.0197    0.0197    0.0197    0.0197    0.0397    0.0497
+  c_freq_s               STRUCTURAL   0.1076    0.0224    0.0224    0.0076    0.0076    0.0076    0.0076    0.0076
+  pct_nasal_onset        STRUCTURAL   0.1456    0.0444    0.0144    0.0144    0.0244    0.0544    0.0044    0.0644
+  c_freq_t               STRUCTURAL   0.1191    0.0309    0.0109    0.0209    0.0209    0.0009    0.0109    0.0009
+  var_len_syl            AGGREGATE    1.3180    0.3180    0.3180    0.1820    0.1180    0.0180    0.2180    0.9180
+  pct_sib_onset          STRUCTURAL   0.0946    0.0354    0.0354    0.0054    0.0054    0.0054    0.0054    0.0054
+  v_freq_o               AGGREGATE    0.0341    0.1059    0.0341    0.1359    0.1259    0.0041    0.1259    0.0341
+  vv_cluster_rate        STRUCTURAL   0.1177    0.0823    0.0677    0.0177    0.0177    0.0377    0.0023    0.0677
+  pct_v_syl              STRUCTURAL   0.1204    0.0796    0.0204    0.0404    0.0204    0.0004    0.0204    0.0204
+  skew_len_syl           AGGREGATE    4.5576    4.1576    4.0576    4.0576    4.1576    3.9576    4.0576    3.7576
+  skew_len_phon          AGGREGATE    4.5488    4.1488    4.0488    4.0488    4.1488    3.9488    4.0488    3.7488
+
+================================================================================
+FEATURE-LEVEL CONTRIBUTION RANKING
+================================================================================
+
+contrib(F) = mean_{X != PG} |LA(F) - X(F)|  -  |LA(F) - PG(F)|
+> 0 : feature F pulls LA-CORE closer to Pre-Greek than to others.
+< 0 : feature F pulls LA-CORE AWAY from Pre-Greek (toward others).
+
+  rank  feature                kind             LA       PG     d_PG   mean_d_other    contrib
+  --------------------------------------------------------------------------------------------
+     1  var_len_phon           AGGREGATE    4.6298   4.5000   0.1298         0.9167     0.7869
+     2  mean_len_phon          AGGREGATE    5.4145   5.5000   0.0855         0.7785     0.6930
+     3  mean_len_syl           AGGREGATE    2.8806   2.8000   0.0806         0.3833     0.3027
+     4  vc_ratio               AGGREGATE    1.1382   1.0500   0.0882         0.2882     0.2000
+     5  pct_cv_syl             STRUCTURAL   0.8791   0.7000   0.1791         0.3541     0.1750
+     6  final_entropy          STRUCTURAL   5.2915   3.5000   0.1791         0.2341     0.0550
+     7  pct_long_words         AGGREGATE    0.2048   0.2500   0.0452         0.0984     0.0532
+     8  pct_initial_vowel      STRUCTURAL   0.2274   0.2000   0.0274         0.0774     0.0500
+     9  v_freq_a               AGGREGATE    0.4219   0.3200   0.1019         0.1419     0.0400
+    10  bigram_entropy         STRUCTURAL   9.2538   8.0000   0.1254         0.1554     0.0300
+    11  c_freq_d               STRUCTURAL   0.1166   0.0700   0.0466         0.0649     0.0183
+    12  v_freq_e               AGGREGATE    0.1214   0.1800   0.0586         0.0752     0.0167
+    13  initial_entropy        STRUCTURAL   5.0746   4.0000   0.1075         0.1241     0.0167
+    14  c_freq_p               STRUCTURAL   0.0860   0.0700   0.0160         0.0310     0.0150
+    15  c_freq_z               STRUCTURAL   0.0127   0.0100   0.0027         0.0173     0.0145
+    16  c_freq_w               STRUCTURAL   0.0236   0.0200   0.0036         0.0162     0.0126
+    17  v_freq_i               AGGREGATE    0.2429   0.2200   0.0229         0.0329     0.0100
+    18  c_freq_j               STRUCTURAL   0.0815   0.0200   0.0615         0.0715     0.0100
+    19  c_freq_m               STRUCTURAL   0.0854   0.0700   0.0154         0.0236     0.0082
+    20  c_freq_k               STRUCTURAL   0.1134   0.1000   0.0134         0.0161     0.0027
+    21  v_freq_u               AGGREGATE    0.1796   0.1400   0.0396         0.0418     0.0022
+    22  c_freq_r               STRUCTURAL   0.1439   0.1000   0.0439         0.0456     0.0017
+    23  pct_liquid_onset       STRUCTURAL   0.1265   0.1000   0.0265         0.0282     0.0017
+    24  c_freq_q               STRUCTURAL   0.0299   0.0000   0.0299         0.0299     0.0000
+    25  pct_vv_syl             STRUCTURAL   0.0006   0.0300   0.0294         0.0228    -0.0067
+    26  pct_initial_vv         STRUCTURAL   0.0000   0.0300   0.0300         0.0233    -0.0067
+    27  pct_redup_bigram       STRUCTURAL   0.0206   0.0500   0.0294         0.0179    -0.0115
+    28  c_freq_n               STRUCTURAL   0.0803   0.1200   0.0397         0.0281    -0.0117
+    29  c_freq_s               STRUCTURAL   0.1076   0.1300   0.0224         0.0101    -0.0123
+    30  pct_nasal_onset        STRUCTURAL   0.1456   0.1900   0.0444         0.0294    -0.0150
+    31  c_freq_t               STRUCTURAL   0.1191   0.1500   0.0309         0.0109    -0.0200
+    32  var_len_syl            AGGREGATE    1.3180   1.0000   0.3180         0.2953    -0.0227
+    33  pct_sib_onset          STRUCTURAL   0.0946   0.1300   0.0354         0.0104    -0.0250
+    34  v_freq_o               AGGREGATE    0.0341   0.1400   0.1059         0.0767    -0.0292
+    35  vv_cluster_rate        STRUCTURAL   0.1177   0.2000   0.0823         0.0352    -0.0471
+    36  pct_v_syl              STRUCTURAL   0.1204   0.2000   0.0796         0.0204    -0.0592
+    37  skew_len_syl           AGGREGATE    4.5576   0.4000   4.1576         4.0076    -0.1500
+    38  skew_len_phon          AGGREGATE    4.5488   0.4000   4.1488         3.9988    -0.1500
+
+================================================================================
+TOP-5 CONTRIBUTING FEATURES
+================================================================================
+
+  AGGREGATE features in top-5  : 4/5
+  STRUCTURAL features in top-5 : 1/5
+
+  #1. var_len_phon           [AGGREGATE]
+      LA-CORE       = 4.6298
+      Pre-Greek ref = 4.5000
+      |LA - PG|     = 0.1298
+      mean |LA - X| = 0.9167  (X != PG)
+      contribution  = +0.7869
+      farthest non-PG family on this feature: Sumerian (d = 2.6298)
+
+  #2. mean_len_phon          [AGGREGATE]
+      LA-CORE       = 5.4145
+      Pre-Greek ref = 5.5000
+      |LA - PG|     = 0.0855
+      mean |LA - X| = 0.7785  (X != PG)
+      contribution  = +0.6930
+      farthest non-PG family on this feature: Sumerian (d = 1.9145)
+
+  #3. mean_len_syl           [AGGREGATE]
+      LA-CORE       = 2.8806
+      Pre-Greek ref = 2.8000
+      |LA - PG|     = 0.0806
+      mean |LA - X| = 0.3833  (X != PG)
+      contribution  = +0.3027
+      farthest non-PG family on this feature: Sumerian (d = 1.1806)
+
+  #4. vc_ratio               [AGGREGATE]
+      LA-CORE       = 1.1382
+      Pre-Greek ref = 1.0500
+      |LA - PG|     = 0.0882
+      mean |LA - X| = 0.2882  (X != PG)
+      contribution  = +0.2000
+      farthest non-PG family on this feature: Hittite (d = 0.4382)
+
+  #5. pct_cv_syl             [STRUCTURAL]
+      LA-CORE       = 0.8791
+      Pre-Greek ref = 0.7000
+      |LA - PG|     = 0.1791
+      mean |LA - X| = 0.3541  (X != PG)
+      contribution  = +0.1750
+      farthest non-PG family on this feature: Hittite (d = 0.4791)
+
+================================================================================
+BOTTOM-5 FEATURES (pull LA-CORE AWAY from Pre-Greek)
+================================================================================
+
+  skew_len_phon          [AGGREGATE ]  contrib = -0.1500
+    LA = 4.5488  PG = 0.4000  |LA-PG| = 4.1488  mean|LA-X| = 3.9988
+    nearest non-PG family: Sumerian (d = 3.7488)
+  skew_len_syl           [AGGREGATE ]  contrib = -0.1500
+    LA = 4.5576  PG = 0.4000  |LA-PG| = 4.1576  mean|LA-X| = 4.0076
+    nearest non-PG family: Sumerian (d = 3.7576)
+  pct_v_syl              [STRUCTURAL]  contrib = -0.0592
+    LA = 0.1204  PG = 0.2000  |LA-PG| = 0.0796  mean|LA-X| = 0.0204
+    nearest non-PG family: Hurrian (d = 0.0004)
+  vv_cluster_rate        [STRUCTURAL]  contrib = -0.0471
+    LA = 0.1177  PG = 0.2000  |LA-PG| = 0.0823  mean|LA-X| = 0.0352
+    nearest non-PG family: Basque (d = 0.0023)
+  v_freq_o               [AGGREGATE ]  contrib = -0.0292
+    LA = 0.0341  PG = 0.1400  |LA-PG| = 0.1059  mean|LA-X| = 0.0767
+    nearest non-PG family: Hurrian (d = 0.0041)
+
+================================================================================
+CONTRIBUTION SPLIT: AGGREGATE vs STRUCTURAL
+================================================================================
+
+  Sum of POSITIVE contributions:
+    AGGREGATE  : 2.1046  (83.6% of total)
+    STRUCTURAL : 0.4114  (16.4% of total)
+
+Top 3 AGGREGATE contributors:
+  var_len_phon           contrib = +0.7869  LA=4.6298  PG=4.5000
+  mean_len_phon          contrib = +0.6930  LA=5.4145  PG=5.5000
+  mean_len_syl           contrib = +0.3027  LA=2.8806  PG=2.8000
+Top 3 STRUCTURAL contributors:
+  pct_cv_syl             contrib = +0.1750  LA=0.8791  PG=0.7000
+  final_entropy          contrib = +0.0550  LA=5.2915  PG=3.5000
+  pct_initial_vowel      contrib = +0.0500  LA=0.2274  PG=0.2000
+
+================================================================================
+SYNTHETIC PRE-GREEK-SHAPED LA-CORE vs ACTUAL LA-CORE
+================================================================================
+
+If LA-CORE were genuinely Pre-Greek (Beekes 2014) under LA's (C)V-only
+syllabary, we'd expect these adjusted PG values.  Compare to actual:
+
+  feature                 LA actual   PG synth     |diff|
+  --------------------------------------------------------
+  v_freq_a                   0.4219     0.3200     0.1019
+  v_freq_e                   0.1214     0.1800     0.0586
+  v_freq_i                   0.2429     0.2200     0.0229
+  v_freq_o                   0.0341     0.1400     0.1059
+  v_freq_u                   0.1796     0.1400     0.0396
+  vc_ratio                   1.1382     1.1500     0.0118
+  mean_len_phon              5.4145     5.0000     0.4145
+  var_len_phon               4.6298     4.0000     0.6298
+  skew_len_phon              4.5488     0.4000     4.1488
+  mean_len_syl               2.8806     2.8000     0.0806
+  var_len_syl                1.3180     1.0000     0.3180
+  skew_len_syl               4.5576     0.4000     4.1576
+  pct_long_words             0.2048     0.2500     0.0452
+  c_freq_d                   0.1166     0.0700     0.0466
+  c_freq_k                   0.1134     0.1000     0.0134
+  c_freq_m                   0.0854     0.0700     0.0154
+  c_freq_n                   0.0803     0.1200     0.0397
+  c_freq_p                   0.0860     0.0700     0.0160
+  c_freq_r                   0.1439     0.1000     0.0439
+  c_freq_s                   0.1076     0.1300     0.0224
+  c_freq_t                   0.1191     0.1500     0.0309
+  c_freq_w                   0.0236     0.0200     0.0036
+  c_freq_z                   0.0127     0.0100     0.0027
+  c_freq_j                   0.0815     0.0200     0.0615
+  c_freq_q                   0.0299     0.0000     0.0299
+  pct_cv_syl                 0.8791     0.8500     0.0291
+  pct_v_syl                  0.1204     0.1300     0.0096
+  pct_vv_syl                 0.0006     0.0200     0.0194
+  pct_initial_vowel          0.2274     0.2000     0.0274
+  pct_initial_vv             0.0000     0.0300     0.0300
+  bigram_entropy             9.2538     8.0000     0.1254
+  pct_redup_bigram           0.0206     0.0500     0.0294
+  initial_entropy            5.0746     4.0000     0.1075
+  final_entropy              5.2915     3.5000     0.1791
+  vv_cluster_rate            0.1177     0.2000     0.0823
+  pct_nasal_onset            0.1456     0.1900     0.0444
+  pct_sib_onset              0.0946     0.1300     0.0354
+  pct_liquid_onset           0.1265     0.1000     0.0265
+
+  TOTAL L1 divergence (actual vs synthetic-PG) : 11.2067
+
+Top 5 BIGGEST divergences (actual LA-CORE deviates MOST from synth-PG):
+  skew_len_syl           actual=4.5576  synth_PG=0.4000  |diff|=4.1576
+  skew_len_phon          actual=4.5488  synth_PG=0.4000  |diff|=4.1488
+  var_len_phon           actual=4.6298  synth_PG=4.0000  |diff|=0.6298
+  mean_len_phon          actual=5.4145  synth_PG=5.0000  |diff|=0.4145
+  var_len_syl            actual=1.3180  synth_PG=1.0000  |diff|=0.3180
+
+These are the dimensions where LA-CORE does NOT look like a
+Pre-Greek-on-a-(C)V-syllabary corpus, despite the aggregate proximity.
+
+================================================================================
+CLASSIFICATION OF TOP-5 CONTRIBUTORS
+================================================================================
+
+  #1: var_len_phon           -> AGGREGATE
+  #2: mean_len_phon          -> AGGREGATE
+  #3: mean_len_syl           -> AGGREGATE
+  #4: vc_ratio               -> AGGREGATE
+  #5: pct_cv_syl             -> STRUCTURAL
+
+  Top-5 character: MIXED
+
+================================================================================
+CONTROL: HEAVY-Tyrsenian on same panel
+================================================================================
+
+Same feature ranking applied to HEAVY-Tyrsenian stratum.
+If R55's 'Pre-Greek closeness' is real and stratum-specific to CLEAN,
+HEAVY's top-5 should look DIFFERENT (preferring other refs).
+
+Top-5 contributors for HEAVY-Tyrsenian:
+  #1: vc_ratio               [AGGREGATE]  contrib = +0.2000
+      HEAVY = 1.1335  PG = 1.0500
+  #2: pct_cv_syl             [STRUCTURAL]  contrib = +0.1750
+      HEAVY = 0.8822  PG = 0.7000
+  #3: mean_len_phon          [AGGREGATE]  contrib = +0.1430
+      HEAVY = 6.3209  PG = 5.5000
+  #4: mean_len_syl           [AGGREGATE]  contrib = +0.1167
+      HEAVY = 3.3582  PG = 2.8000
+  #5: var_len_phon           [AGGREGATE]  contrib = +0.0833
+      HEAVY = 6.0239  PG = 4.5000
+
+Sum of POSITIVE contributions (HEAVY):
+  AGGREGATE  : 0.6947  (63.3% of total)
+  STRUCTURAL : 0.4022  (36.7% of total)
+
+================================================================================
+HONEST VERDICT
+================================================================================
+
+LA-CORE's Pre-Greek closeness is driven by a MIXED set of
+aggregate-statistical and structural features.  Neither R55's
+'Pre-Greek-affinity' framing nor R57's 'no markers' deflation
+captures the whole picture: the closeness is real on multiple
+dimensions, but not on the specific Beekes-marker dimensions.
+
+LA-CORE composite signature in one paragraph:
+  - mean word length         : 5.41 phonemes
+  - vowel inventory weight   : a 0.42, i 0.24, u 0.18, e 0.12, o 0.034
+  - V/C ratio                : 1.138
+  - long-word fraction       : 0.205
+  - CV-syllable fraction     : 0.879
+  - reduplication-bigram rate: 0.021
+  - nasal-onset rate         : 0.146
+
+This profile is closer to Beekes' Pre-Greek (a-rich, i+u substantial,
+o-marginal, moderate-length open-syllable words with nasal onsets)
+than to Etruscan (no /o/, /e/-strong), Hittite/Luwian (longer, more
+/o/), Hurrian (u-strong, /o/-marginal), Basque (/e/-rich, balanced),
+or Sumerian (much shorter words).  But the closeness is in 'family
+resemblance' not in 'family-diagnostic markers'.
+
+================================================================================
+CAVEATS
+================================================================================
+
+  * Reference profiles for the 7 families are TYPOLOGICAL
+    APPROXIMATIONS sourced from standard handbooks (Beekes 2014,
+    Pittau 1994, Wegner 2007, Trask 1997, Edzard 2003, Maddieson 1984),
+    not measured corpus counts.  Absolute comparisons are noisy.
+  * LA's (C)V syllabary destroys consonant-cluster information and
+    closed-final syllables.  Several STRUCTURAL features may be
+    artifactually flattened toward 'open-syllable-rich' values.
+    This systematically biases LA toward Pre-Greek and Hurrian
+    (both already open-syllable-rich) and AGAINST Hittite/Luwian.
+  * The 'contribution' metric is symmetric in all 6 non-PG families,
+    weighting Etruscan, Sumerian, Basque etc equally.  A more
+    realistic weighting (e.g. inverse to geographic distance) would
+    shift the top-5 list.
+  * Bigram entropy depends on inventory size; here we normalise by
+    a heuristic 10-nat ceiling.  A more principled per-corpus
+    normalisation would tighten the comparison.
+
+================================================================================
+END OF LA-CORE PHONOTACTIC SIGNATURE
+================================================================================

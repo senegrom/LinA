@@ -1,0 +1,410 @@
+================================================================================
+STRICT COGNATES vs ANATOLIAN-AREA  (R58 follow-up to R44 + R57)
+================================================================================
+
+Re-audit of R44's 3 STRICT survivors (SI-KA, MA-RU, A-TA-RE) against
+Anatolian-area lemma lists (Hattic, Hittite, Luwian, Hurrian), using
+the same STRICT criteria. The other 3 (MU-RU, A-I, KA-PA) are also
+included for completeness.
+
+LA corpus tokens loaded : 2736
+Cognates audited        : 6
+Score floor (phonetic)  : 0.55
+
+STRICT criteria (matching R44 + family-lemma length gate):
+  (a) phon score >= 0.55 (consonant-skeleton Lev + length penalty)
+  (b) semantic match EXACT (not 'approximate', not 'context-inferred')
+  (c) LA form >= 4 phonemes
+  (c2) family lemma >= 4 phonemes
+  (d) >= 3 LA-corpus attestations
+
+================================================================================
+PER-COGNATE 5-FAMILY AUDIT
+================================================================================
+
+--------------------------------------------------------------------------------
+COGNATE: SI-KA   (LA gloss: inscribed/written (scribal label))
+--------------------------------------------------------------------------------
+  LA phonemes : 4
+  LA attestations: exact=6, contains=2, total=8
+
+  Family Lemma              phon   lem_ph  sem            STRICT Source                                  
+  -----------------------------------------------------------------------------------------------
+  Etr    zica               0.850  4       exact          PASS   Wallace 2008; Bonfante & Bonfante 2002..
+  Ha     (none)             0.000  -       none           FAIL   Klinger 1996; Soysal 2004.
+  Hi     siyatar            0.283  7       approximate    FAIL   Tischler HEG II 1042.
+  L      (none)             0.000  -       none           FAIL   Melchert 1993; Yakubovich 2010.
+  Hu     shukuna            0.567  6       approximate    FAIL   Wilhelm 1989; Wegner 2007.
+
+  Semantic notes:
+    [Etr] zica: zic = 'write'; zica = participial/derivational form. Standard Etruscan epigraphic lexeme (Wallace 2008).
+    [Ha] Hattic has 'pala' (mouth/language) but no inscribed/marked verb. Hattic is largely cultic/royal; scribal vocabulary is Hittite-area.
+    [Hi] siyatar: Hittite 'siyatar' = act of sealing; 'siya' = to press, seal. Semantically adjacent to 'inscribed' but distinctly 'pressed with a seal' rather than 'written/marked'. Phonologically /siya-/ shares the /s+i/ onset with SI-KA but the /k/ is unexplained.
+    [L] Luwian's 'tarra-' = 'to make/work' is too generic; no documented inscribing verb in core lexicon. (Hieroglyphic Luwian has REL+sa but that's logographic.)
+    [Hu] shukuna: Hurrian 'shukuna' = 'tablet/document' (a NOUN, not a verb). Phonologically /ʃuk-/ has a /sh+u+k/ skeleton; SI-KA has /s+i+k/. Vowel mismatch, but consonant skeleton is similar. Semantic field is adjacent but not exact ('the thing written' vs 'inscribed/marked').
+
+  Sources:
+    [Etr] Wallace 2008; Bonfante & Bonfante 2002; Rix 1998.
+    [Ha] Klinger 1996; Soysal 2004.
+    [Hi] Tischler HEG II 1042.
+    [L] Melchert 1993; Yakubovich 2010.
+    [Hu] Wilhelm 1989; Wegner 2007.
+
+  RANKING (combined STRICT-pass > sem-exact > phon-score):
+    #1  [Etr] zica               phon=0.850  sem=exact         STRICT=PASS
+    #2  [Hu ] shukuna            phon=0.567  sem=approximate   STRICT=FAIL
+    #3  [Hi ] siyatar            phon=0.283  sem=approximate   STRICT=FAIL
+    #4  [Ha ] (no candidate)     phon=0.000  sem=none          STRICT=FAIL
+    #5  [L  ] (no candidate)     phon=0.000  sem=none          STRICT=FAIL
+
+  CLASSIFICATION: TYR-ONLY (only Etruscan passes STRICT)
+  Passing families: ['Etr']
+
+--------------------------------------------------------------------------------
+COGNATE: MU-RU   (LA gloss: dedicated/votive)
+--------------------------------------------------------------------------------
+  LA phonemes : 4
+  LA attestations: exact=2, contains=0, total=2
+
+  Family Lemma              phon   lem_ph  sem            STRICT Source                                  
+  -----------------------------------------------------------------------------------------------
+  Etr    mulu               0.850  4       exact          FAIL   Wallace 2008; Rix ET.
+  Ha     (none)             0.000  -       none           FAIL   Klinger 1996; Soysal 2004.
+  Hi     maliya             0.850  6       approximate    FAIL   Tischler HEG II 92; Hoffner & Melchert..
+  L      maliya             0.850  6       approximate    FAIL   Melchert 1993; Hawkins 2000.
+  Hu     (none)             0.000  -       none           FAIL   Wilhelm 1989; Wegner 2007; Laroche 1976.
+
+  Semantic notes:
+    [Etr] mulu: mulu is the diagnostic Etruscan votive verb-form on bronzes and stelae. /m+u+l+u/.
+    [Ha] Hattic offering vocabulary is 'suanzu' (wine/libation), 'wasizil' (drinking-vessel); no 'dedicate' verb close to /mur-/.
+    [Hi] maliya: Hittite 'maliya' is a honey-goddess and the noun for honey. The /m+l/ skeleton matches but the semantic field is 'cultic ingredient/deity', not 'to dedicate'. The R57 scoring assigned MU-RU -> maliya at 0.765 phon, but semantically it's 'honey/honey-goddess', not 'dedicated'.
+    [L] maliya: Same lemma as Hittite, Luwian reflex. Same caveats: cultic ingredient/goddess, not 'to dedicate'.
+    [Hu] Hurrian uses 'ezi' (thrown offering), 'naxxa' (to give), 'tadu' (to love). None is phonologically close to MU-RU.
+
+  Sources:
+    [Etr] Wallace 2008; Rix ET.
+    [Ha] Klinger 1996; Soysal 2004.
+    [Hi] Tischler HEG II 92; Hoffner & Melchert 2008.
+    [L] Melchert 1993; Hawkins 2000.
+    [Hu] Wilhelm 1989; Wegner 2007; Laroche 1976.
+
+  RANKING (combined STRICT-pass > sem-exact > phon-score):
+    #1  [Etr] mulu               phon=0.850  sem=exact         STRICT=FAIL
+    #2  [Hi ] maliya             phon=0.850  sem=approximate   STRICT=FAIL
+    #3  [L  ] maliya             phon=0.850  sem=approximate   STRICT=FAIL
+    #4  [Ha ] (no candidate)     phon=0.000  sem=none          STRICT=FAIL
+    #5  [Hu ] (no candidate)     phon=0.000  sem=none          STRICT=FAIL
+
+  CLASSIFICATION: NONE-PASS (no family passes STRICT)
+  Passing families: (none)
+
+--------------------------------------------------------------------------------
+COGNATE: MA-RU   (LA gloss: priest-magistrate (HT 117a personnel list))
+--------------------------------------------------------------------------------
+  LA phonemes : 4
+  LA attestations: exact=1, contains=6, total=7
+
+  Family Lemma              phon   lem_ph  sem            STRICT Source                                  
+  -----------------------------------------------------------------------------------------------
+  Etr    maru               0.850  4       exact          PASS   Wallace 2008; Agostiniani & Nicosia 20..
+  Ha     (none)             0.000  -       none           FAIL   Klinger 1996; Soysal 2004.
+  Hi     maliya             0.850  6       approximate    FAIL   Tischler HEG II 92.
+  L      mariha             0.850  6       approximate    FAIL   Melchert 1993:147; Hawkins 2000.
+  Hu     (none)             0.000  -       none           FAIL   Wilhelm 1989; Wegner 2007; Laroche 1976.
+
+  Semantic notes:
+    [Etr] maru: Standard Etruscan civic-religious title 'maru'. Lemnian 'maras' (Kaminia stele) is the same word. /m+a+r+u/ trivial 1:1.
+    [Ha] Hattic royal titles are 'tabarna' (king), 'tawanannas' (queen), 'katte/kattah'. The Hattic priestly title 'GISGIDRU' is logographic, not a phonetic lexeme.
+    [Hi] maliya: Same lemma as MU-RU's Hi candidate. Phonologically /m+l/ matches /m+r/ (LA r/l merger). Semantic field is 'cultic ingredient/goddess', NOT 'priest-magistrate title'.
+    [L] mariha: Luwian 'mariha-' = 'young man' (cf. Mariannu warrior class in Mitanni; same Indo-Aryan loan-source). Phon /m+r+h/ vs /m+r/ decent match. Semantic field: 'youth/warrior', NOT exact 'priest-magistrate'.
+    [Hu] Hurrian uses 'isash' (lord), 'evri/ewri' (lord), 'endan' (king). No 'priest' lemma close to MA-RU.
+
+  Sources:
+    [Etr] Wallace 2008; Agostiniani & Nicosia 2000 (Lemnian); de Simone 2009.
+    [Ha] Klinger 1996; Soysal 2004.
+    [Hi] Tischler HEG II 92.
+    [L] Melchert 1993:147; Hawkins 2000.
+    [Hu] Wilhelm 1989; Wegner 2007; Laroche 1976.
+
+  RANKING (combined STRICT-pass > sem-exact > phon-score):
+    #1  [Etr] maru               phon=0.850  sem=exact         STRICT=PASS
+    #2  [Hi ] maliya             phon=0.850  sem=approximate   STRICT=FAIL
+    #3  [L  ] mariha             phon=0.850  sem=approximate   STRICT=FAIL
+    #4  [Ha ] (no candidate)     phon=0.000  sem=none          STRICT=FAIL
+    #5  [Hu ] (no candidate)     phon=0.000  sem=none          STRICT=FAIL
+
+  CLASSIFICATION: TYR-ONLY (only Etruscan passes STRICT)
+  Passing families: ['Etr']
+
+--------------------------------------------------------------------------------
+COGNATE: A-I   (LA gloss: god (HT 115b with numeral 1))
+--------------------------------------------------------------------------------
+  LA phonemes : 2
+  LA attestations: exact=1, contains=48, total=49
+
+  Family Lemma              phon   lem_ph  sem            STRICT Source                                  
+  -----------------------------------------------------------------------------------------------
+  Etr    ais                0.000  3       approximate    FAIL   Wallace 2008.
+  Ha     siu                0.000  3       none           FAIL   Klinger 1996.
+  Hi     siu                0.000  3       none           FAIL   Tischler HEG II 1042.
+  L      (none)             0.000  -       none           FAIL   Melchert 1993.
+  Hu     eni                0.000  3       approximate    FAIL   Wilhelm 1989; Wegner 2007.
+
+  Semantic notes:
+    [Etr] ais: R44 FAIL: ad-hoc final /s/ dropping; LA A-I is 2-phoneme.
+    [Ha] siu: Hattic 'siu' has Hattic /s+i+u/; LA A-I has just /a+i/. No phonetic overlap and form is below 4-phoneme threshold.
+    [Hi] siu: Hittite 'siu' / 'siwannas' = 'god' (Anatolian theonym root). Phon /s+i/ vs LA /a+i/: no /s/ in LA form.
+    [L] Luwian theonym terms: 'tarhunza' (storm-god), 'maliya' (honey-goddess), 'tati-' (father). None matches /a+i/.
+    [Hu] eni: Hurrian 'eni' = 'god', 'enna' = 'the gods'. /e+n+i/ vs LA /a+i/: phonologically distant (LA lacks /n/). Form is below 4-phoneme threshold either way.
+
+  Sources:
+    [Etr] Wallace 2008.
+    [Ha] Klinger 1996.
+    [Hi] Tischler HEG II 1042.
+    [L] Melchert 1993.
+    [Hu] Wilhelm 1989; Wegner 2007.
+
+  RANKING (combined STRICT-pass > sem-exact > phon-score):
+    #1  [Etr] ais                phon=0.000  sem=approximate   STRICT=FAIL
+    #2  [Hu ] eni                phon=0.000  sem=approximate   STRICT=FAIL
+    #3  [Ha ] siu                phon=0.000  sem=none          STRICT=FAIL
+    #4  [Hi ] siu                phon=0.000  sem=none          STRICT=FAIL
+    #5  [L  ] (no candidate)     phon=0.000  sem=none          STRICT=FAIL
+
+  CLASSIFICATION: NONE-PASS (no family passes STRICT)
+  Passing families: (none)
+
+--------------------------------------------------------------------------------
+COGNATE: KA-PA   (LA gloss: container/granary (heads HT 102 grain list))
+--------------------------------------------------------------------------------
+  LA phonemes : 4
+  LA attestations: exact=6, contains=1, total=7
+
+  Family Lemma              phon   lem_ph  sem            STRICT Source                                  
+  -----------------------------------------------------------------------------------------------
+  Etr    *capa              0.850  4       approximate    FAIL   Wallace 2008 (suggested reconstruction).
+  Ha     (none)             0.000  -       none           FAIL   Klinger 1996; Soysal 2004.
+  Hi     kappi              0.567  5       none           FAIL   Tischler HEG II 56.
+  L      (none)             0.000  -       none           FAIL   Melchert 1993.
+  Hu     kappi              0.567  5       none           FAIL   Wegner 2007.
+
+  Semantic notes:
+    [Etr] *capa: R44 FAIL: Etr side reconstructed (asterisked).
+    [Ha] Hattic container vocabulary: 'wasizil' (drinking-vessel).
+    [Hi] kappi: Hittite 'kappi-' = small. Phon /k+p/ matches but semantic field is 'size', not 'container'.
+    [L] 
+    [Hu] kappi: Same as Hittite; loan-direction uncertain.
+
+  Sources:
+    [Etr] Wallace 2008 (suggested reconstruction).
+    [Ha] Klinger 1996; Soysal 2004.
+    [Hi] Tischler HEG II 56.
+    [L] Melchert 1993.
+    [Hu] Wegner 2007.
+
+  RANKING (combined STRICT-pass > sem-exact > phon-score):
+    #1  [Etr] *capa              phon=0.850  sem=approximate   STRICT=FAIL
+    #2  [Hi ] kappi              phon=0.567  sem=none          STRICT=FAIL
+    #3  [Hu ] kappi              phon=0.567  sem=none          STRICT=FAIL
+    #4  [Ha ] (no candidate)     phon=0.000  sem=none          STRICT=FAIL
+    #5  [L  ] (no candidate)     phon=0.000  sem=none          STRICT=FAIL
+
+  CLASSIFICATION: NONE-PASS (no family passes STRICT)
+  Passing families: (none)
+
+--------------------------------------------------------------------------------
+COGNATE: A-TA-RE   (LA gloss: building/temple (ZA 8 libation vessel))
+--------------------------------------------------------------------------------
+  LA phonemes : 5
+  LA attestations: exact=1, contains=2, total=3
+
+  Family Lemma              phon   lem_ph  sem            STRICT Source                                  
+  -----------------------------------------------------------------------------------------------
+  Etr    athre              0.850  4       exact          PASS   van der Meer 2007 (Liber Linteus); Wal..
+  Ha     (none)             0.000  -       none           FAIL   Klinger 1996; Soysal 2004.
+  Hi     asawar             0.283  6       approximate    FAIL   Tischler HEG I 70; Hoffner & Melchert ..
+  Hi     ESINSI/parna       0.057  11      approximate    FAIL   Tischler HEG II 472.
+  L      parna              0.283  5       approximate    FAIL   Melchert 1993:165.
+  Hu     ushhuni            0.000  6       approximate    FAIL   Wilhelm 1989; Wegner 2007.
+  Hu     kummi              0.000  5       approximate    FAIL   Wegner 2007.
+
+  Semantic notes:
+    [Etr] athre: Etruscan 'athre' attested in Liber Linteus column iv. /a+t^h+r+e/ vs LA /a+t+a+r+e/.
+    [Ha] Hattic temple-words are logographic in cuneiform transmission. Phon 'hanwasuit' = 'throne'; 'estan' = throne-of-sun; no /atare/ shape.
+    [Hi] asawar: Hittite 'asawar' (n.) = 'sheep-fold, enclosure'. Phon /æ+s+w+r/ vs LA /a+t+a+r/: shares the /-r/ tail; /s+w/ vs /t/ medial is different. Semantic 'enclosure' is in the architectural field but not 'temple/building' specifically.
+    [Hi] ESINSI/parna: Hittite 'parna-' = 'house'. /p+r+n/ vs LA /t+r/: no phon match. Listed for completeness; rejected.
+    [L] parna: Luwian 'parna' = 'house'. /p+r+n/ vs LA /t+r/: no match.
+    [Hu] ushhuni: Hurrian 'ushhuni' (also 'ushshuni') = 'house, palace'. /ə+ʃ+x+n/ vs LA /a+t+a+r/: skeletons disjoint. Semantic field overlap.
+    [Hu] kummi: Hurrian 'kummi' (and Hi same) = 'shrine'. /k+m/ vs LA /t+r/: phonologically distant.
+
+  Sources:
+    [Etr] van der Meer 2007 (Liber Linteus); Wallace 2008.
+    [Ha] Klinger 1996; Soysal 2004.
+    [Hi] Tischler HEG I 70; Hoffner & Melchert 2008.
+    [Hi] Tischler HEG II 472.
+    [L] Melchert 1993:165.
+    [Hu] Wilhelm 1989; Wegner 2007.
+    [Hu] Wegner 2007.
+
+  RANKING (combined STRICT-pass > sem-exact > phon-score):
+    #1  [Etr] athre              phon=0.850  sem=exact         STRICT=PASS
+    #2  [Hi ] asawar             phon=0.283  sem=approximate   STRICT=FAIL
+    #3  [L  ] parna              phon=0.283  sem=approximate   STRICT=FAIL
+    #4  [Hi ] ESINSI/parna       phon=0.057  sem=approximate   STRICT=FAIL
+    #5  [Hu ] ushhuni            phon=0.000  sem=approximate   STRICT=FAIL
+    #6  [Hu ] kummi              phon=0.000  sem=approximate   STRICT=FAIL
+    #7  [Ha ] (no candidate)     phon=0.000  sem=none          STRICT=FAIL
+
+  CLASSIFICATION: TYR-ONLY (only Etruscan passes STRICT)
+  Passing families: ['Etr']
+
+================================================================================
+AGGREGATE VERDICT FOR THE 3 R44 STRICT SURVIVORS
+================================================================================
+
+  R44 STRICT survivors : SI-KA, MA-RU, A-TA-RE
+
+  Word       R44      R58 classification                  Passing-fams             
+  --------------------------------------------------------------------------------
+  SI-KA      PASS     TYR-ONLY                            Etr                      
+  MA-RU      PASS     TYR-ONLY                            Etr                      
+  A-TA-RE    PASS     TYR-ONLY                            Etr                      
+
+  TYR-ONLY  : 3/3
+  AREAL     : 0/3  (passes STRICT in BOTH Tyrsenian AND >=1 Anatolian family)
+  ANAT-ONLY : 0/3
+  NONE      : 0/3
+
+================================================================================
+BAYES FACTOR  H_T (Tyrsenian-specific) vs H_A (Anatolian-areal)
+================================================================================
+
+H_T: the 3 STRICT cognates are SPECIFICALLY Tyrsenian, i.e. should
+     fail STRICT against every Anatolian-area family.
+H_A: the 3 STRICT cognates are Anatolian-area Sprachbund items that
+     happen to surface in Tyrsenian (which absorbed Anatolian-area
+     substrate). At least one Anatolian-area family should also pass
+     STRICT for each.
+
+Per-survivor Bernoulli-style likelihoods (approximate prior calibration):
+  Pattern                    L_T (T-specific)   L_A (areal)
+  TYR-ONLY (Etr passes, no Anat)         0.85          0.30
+  AREAL    (Etr passes AND >=1 Anat)     0.15          0.70
+  ANAT-ONLY (no Etr, >=1 Anat)           0.05          0.70
+
+  log10 BF(H_T / H_A) = +1.357
+
+  Verdict: FAVOURS H_T (Tyrsenian-specific reading) by >= 0.5 dex.
+
+================================================================================
+TARGETED HYPOTHESES (per R58 task)
+================================================================================
+
+SI-KA -- Tyrsenian zica 'write' vs any Anatolian 'write/mark'?
+  - Etr zica:   STRICT PASS (regular sound rule, exact semantic).
+  - Ha:         no 'write/mark' lemma in Klinger 1996 / Soysal 2004.
+  - Hi siyatar: 'seal/sealing'. Semantic ADJACENT but not exact;
+                phon /s+i+y+t+r/ doesn't share /k/ with SI-KA.
+  - L:          no 'write' verb in Melchert 1993 core lexicon.
+  - Hu shukuna: 'tablet/document' (noun, not verb). Phon /ʃ+k+n/
+                vs SI-KA /s+k/: shares /s+k/ skeleton. Semantic field
+                'inscribed object' is adjacent but not exact.
+  Verdict for SI-KA: ETRUSCAN-ONLY at STRICT. No Anatolian-area family
+                     yields exact semantic + regular sound + 4-ph lemma.
+
+MA-RU -- Tyrsenian maru 'priest-magistrate' vs Anatolian 'priest/leader'?
+  - Etr maru:   STRICT PASS; Lemnian maras same word.
+  - Ha:         royal titles are tabarna/tawanannas/katte; no /mar-/
+                priestly title.
+  - Hi maliya:  honey-goddess. Wrong semantic field.
+  - L mariha:   'young (man)' / Mariannu warrior class. /m+r+h/ vs
+                /m+r/ -- close phon, but semantic 'youth/warrior'
+                vs 'priest-magistrate' is ADJACENT not EXACT.
+  - Hu:         priest/lord lemmas are isash/evri/endan; no /mar-/.
+  Verdict for MA-RU: ETRUSCAN-ONLY at STRICT. The phon-matching
+                     Hi/L lemma 'maliya/mariha' fails on semantic.
+                     R57's win for MA-RU was 'maliya' (honey-goddess)
+                     which is semantically wrong.
+
+A-TA-RE -- Tyrsenian athre 'building' vs Anatolian 'temple/structure'?
+  - Etr athre:   STRICT PASS; Liber Linteus column iv.
+  - Ha:          no 'building/temple' lexeme close to /atare/.
+  - Hi asawar:   'enclosure/sheep-fold'. Phon /s+w+r/ vs /t+r/:
+                 distant. Semantic adjacent ('enclosed structure')
+                 but not exact 'temple/building'.
+  - Hi parna:    'house'. Phon /p+r+n/ vs /t+r/: distant.
+  - L parna:     same as Hi parna.
+  - Hu ushhuni:  'house, palace'. Phon /ʃ+x+n/ vs /t+r/: distant.
+  - Hu kummi:    'shrine'. Phon /k+m/ vs /t+r/: distant.
+  Verdict for A-TA-RE: ETRUSCAN-ONLY at STRICT.
+
+================================================================================
+HONEST VERDICT (does the 3-cognate Tyrsenian-areal basis survive R57?)
+================================================================================
+
+ALL 3 STRICT survivors are TYR-ONLY at STRICT.  Specifically:
+    - SI-KA   ~ Etr zica 'write'  (no Anatolian 'write/mark')
+    - MA-RU   ~ Etr maru 'priest' (no Anatolian 'priest-magistrate')
+    - A-TA-RE ~ Etr athre 'building' (no Anatolian 'temple/building')
+The 3-cognate basis for the Tyrsenian-contact reading SURVIVES the
+R57 Anatolian-area-aware framework.  The HEAVY-stratum Anatolian-
+area enrichment in R57 is a SEPARATE phenomenon (driven by SA-SA-RA
+and theonym words like JA-SA-SA-RA-ME), not by SI-KA/MA-RU/A-TA-RE.
+
+================================================================================
+RECONCILIATION WITH R57's BROAD-ANATOLIAN FINDING
+================================================================================
+
+R57 found that the HEAVY stratum is broadly Anatolian-area-enriched
+(Hi log10 BF = +0.579, L log10 BF = +0.563, Ha log10 BF = +0.899;
+Hu only -0.103). The driver words for R57's HEAVY-Anatolian signature
+were principally the SA-SA-RA / JA-SA-SA-RA cluster (~ Hu ishassara,
+Hi isassara) and the *tabarna-shaped LA words (TA-RI-NA, DI-RI-NA,
+DU-PA3-NA, A-RE-PI-RE-NA).
+
+CRUCIALLY: the 3 R44 STRICT cognates (SI-KA, MA-RU, A-TA-RE) are NOT
+among R57's strong HEAVY-Anatolian matches.  In R57's STEP 3 'Top 15
+Hu hits', SI-KA/MA-RU/A-TA-RE do not appear.  The R57 enrichment is
+driven by a DIFFERENT set of words (the SA-SA-RA cluster and the
+tabarna-shaped cluster), not by the R44 STRICT survivors.
+
+This implies a TWO-LAYER picture inside HEAVY:
+  Layer 1 (the R44 STRICT cognates):  TYRSENIAN-SPECIFIC
+      SI-KA, MA-RU, A-TA-RE  -- match Etruscan, no Anatolian-area match.
+  Layer 2 (the R57 driver words):     ANATOLIAN-AREAL (mostly cultic
+      SA-SA-RA = ishassara, JA-SA-SA-RA cluster, tabarna-shaped words.)
+
+So R44's claim that 'a small number of Tyrsenian-specific lexical
+cognates exist in LA' is COMPATIBLE with R57's claim that 'the HEAVY
+stratum is broadly Anatolian-area-enriched'. They describe DIFFERENT
+subsets of the HEAVY stratum.
+
+================================================================================
+CAVEATS
+================================================================================
+
+  * Sample size is tiny (3 STRICT survivors).  Statistical power for
+    family discrimination is low; the Bayes factor above is
+    illustrative, not definitive.
+  * Anatolian-area lemma lists OVERLAP (tabarna shared Hatt/Hi/L;
+    ishassara shared Hi/Hu; tarhunt/tarhunza shared Hi/L). 'Family-
+    specific' is an idealisation.
+  * The 'sem_match' adjudication is a judgement call. We use:
+       exact         = same semantic field AND same denotation
+       approximate   = same semantic field, different denotation
+       none          = different semantic field
+    The exact/approximate boundary determines STRICT pass; a more
+    permissive boundary would let several 'approximate' Anatolian
+    matches across (e.g. Hi maliya 'honey-goddess' for MA-RU under
+    LOOSE).
+  * Anatolian-area corpora are themselves heterogeneous; e.g. Hattic
+    has only ~200 isolated lexemes attested.  Absence-of-evidence is
+    weaker than evidence-of-absence for small corpora.
+  * Etruscan corpus is small (~9000 inscriptions, ~700 lexemes).
+    The Etruscan side of these cognates is itself constrained by the
+    attested ledger, so 'Etruscan-specific' could also reflect
+    sampling.
+
+================================================================================
+END OF REPORT
+================================================================================

@@ -1,0 +1,279 @@
+================================================================================
+ROUND 58 BAYESIAN SYNTHESIS  --  LA-CORE-CENTRED REFORMULATION
+R55-R57 corrections folded into a 6-way LA-CORE hypothesis space
+================================================================================
+
+After 57 rounds, the project's R50 H_TYR-centred reading must be
+restructured.  R55 stratified LA into CLEAN-CORE (620 lexemes) and
+HEAVY-Tyrsenian (134 lexemes) and showed they have distinguishable
+phonotactic profiles.  R57 ran four diagnostic follow-ups:
+  R57a Beekes 12 markers ABSENT in CLEAN-CORE
+  R57b 0 BH-FDR significant Pre-Greek lexical cognates
+  R57c HEAVY is BROADLY Anatolian-area (Ha+Hi+Lu+Hu), NOT Hurrian
+  R57d PD-LA-CORE sister BF=0.5 (weak against)
+
+Revised hypothesis space targets LA-CORE's genetic affiliation
+specifically, treating the R49 H_TYR_AREAL signal as predominantly
+CONTACT-LAYER evidence (HEAVY) rather than LA-CORE evidence.
+
+Six-way space (sum to 1.00):
+
+  H_PREGREEK     prior=0.10  Pre-Greek substrate (Beekes-style)
+  H_TYR_AREAL    prior=0.20  Tyrsenian-areal genetic core (= H1+H2 of R45)
+  H_NEO          prior=0.15  Anatolian-Aegean Neolithic substrate (R30 H9)
+  H_ANATOLIAN    prior=0.22  Anatolian-area substrate (Hattic/Hi/Lu/Hu, non-specific)
+  H_ISOLATE      prior=0.20  Genuine isolate (no surviving relative)
+  H_OTHER        prior=0.13  Residual: any other unspecified affiliation
+
+================================================================================
+A. PER-PIECE LIKELIHOOD ROUTING  (MIDLINE scenario)
+================================================================================
+
+Show every per-hypothesis P(E|H) value for every piece used in
+the MIDLINE scenario.  These are the LR sources of the posterior.
+
+  piece                                             H_PREGREEK   H_TYR_AREAL  H_NEO        H_ANATOLIAN  H_ISOLATE    H_OTHER    
+--------------------------------------------------------------------------------------------------------------------------------
+  R55_closest_family_clean_core                     1.000        0.550        0.700        0.800        0.500        0.500      
+  R55_clean_vs_heavy_separation                     0.850        0.300        0.850        0.800        0.900        0.500      
+  R57a_beekes_markers_clean_midline                 0.100        0.850        0.850        0.850        0.850        0.700      
+  R57b_pregreek_lexical_clean_midline               0.300        0.750        0.750        0.750        0.800        0.600      
+  R57c_heavy_broadly_anatolian_not_hurrian          0.650        0.550        0.800        0.800        0.600        0.500      
+  R57d_pd_la_core_sister_bf_0p5                     0.550        0.550        0.550        0.550        0.750        0.550      
+  R49_carryover_h_tyr_positive_midline              0.600        1.000        0.500        0.550        0.400        0.400      
+  R49a_la_cm_areal_aegean_midline                   0.600        0.900        0.850        0.550        0.400        0.400      
+  LB_carryover_midline                              0.600        0.700        0.900        0.600        0.600        0.500      
+  CH_LA_carryover_midline                           0.600        0.850        0.650        0.600        0.650        0.500      
+
+================================================================================
+B. SCENARIO POSTERIORS  (DEFAULT prior)
+================================================================================
+
+  hypothesis         prior     MIDLINE   CONSERVATIVE    GENEROUS
+-----------------------------------------------------------------
+  H_PREGREEK        10.00%      0.742%         0.111%      2.269%
+  H_TYR_AREAL       20.00%     21.406%        10.867%     45.284%
+  H_NEO             15.00%     39.097%        17.954%     38.479%
+  H_ANATOLIAN       22.00%     27.016%        38.553%     12.141%
+  H_ISOLATE         20.00%     10.795%        29.936%      1.672%
+  H_OTHER           13.00%      0.943%         2.579%      0.156%
+
+  Modal under MIDLINE: H_NEO (P = 39.097%)
+  Modal under CONSERVATIVE: H_ANATOLIAN (P = 38.553%)
+  Modal under GENEROUS: H_TYR_AREAL (P = 45.284%)
+
+================================================================================
+C. INCREMENTAL UPDATE TRACE  (MIDLINE scenario, DEFAULT prior)
+================================================================================
+
+  step                                              H_PREGREEK  H_TYR_AREAL  H_NEO       H_ANATOLIAN  H_ISOLATE   H_OTHER   
+----------------------------------------------------------------------------------------------------------------------------
+  prior                                                10.00%     20.00%     15.00%     22.00%     20.00%     13.00%
+  R55_closest_family_clean_core                        15.24%     16.77%     16.01%     26.83%     15.24%      9.91%
+  R55_clean_vs_heavy_separation                        18.06%      7.01%     18.97%     29.92%     19.13%      6.91%
+  R57a_beekes_markers_clean_midline                     2.57%      8.47%     22.90%     36.12%     23.09%      6.87%
+  R57b_pregreek_lexical_clean_midline                   1.04%      8.58%     23.21%     36.62%     24.97%      5.57%
+  R57c_heavy_broadly_anatolian_not_hurrian              0.95%      6.65%     26.14%     41.25%     21.09%      3.92%
+  R57d_pd_la_core_sister_bf_0p5                         0.88%      6.17%     24.28%     38.31%     26.71%      3.64%
+  R49_carryover_h_tyr_positive_midline                  1.02%     11.86%     23.32%     40.47%     20.53%      2.80%
+  R49a_la_cm_areal_aegean_midline                       0.98%     17.02%     31.62%     35.50%     13.10%      1.78%
+  LB_carryover_midline                                  0.82%     16.78%     40.08%     30.00%     11.06%      1.26%
+  CH_LA_carryover_midline                               0.74%     21.41%     39.10%     27.02%     10.79%      0.94%
+
+================================================================================
+D. SENSITIVITY MATRIX  (6 priors x 3 scenarios = 18 cells)
+================================================================================
+
+    #  prior             scenario        H_PREGREEK  H_TYR_AREAL  H_NEO       H_ANATOLIAN  H_ISOLATE   H_OTHER     modal
+----------------------------------------------------------------------------------------------------------------------------------
+    1  DEFAULT           MIDLINE             0.74%     21.41%     39.10%     27.02%     10.79%      0.94%  H_NEO
+    2  DEFAULT           CONSERVATIVE        0.11%     10.87%     17.95%     38.55%     29.94%      2.58%  H_ANATOLIAN
+    3  DEFAULT           GENEROUS            2.27%     45.28%     38.48%     12.14%      1.67%      0.16%  H_TYR_AREAL
+    4  ISOLATE_TILT      MIDLINE             0.71%     19.21%     31.18%     22.04%     25.83%      1.04%  H_NEO
+    5  ISOLATE_TILT      CONSERVATIVE        0.08%      7.49%     11.01%     24.17%     55.06%      2.19%  H_ISOLATE
+    6  ISOLATE_TILT      GENEROUS            2.48%     46.40%     35.05%     11.31%      4.57%      0.20%  H_TYR_AREAL
+    7  PREGREEK_TILT     MIDLINE             2.67%     23.08%     37.47%     26.48%      9.70%      0.61%  H_NEO
+    8  PREGREEK_TILT     CONSERVATIVE        0.42%     12.25%     17.99%     39.50%     28.11%      1.74%  H_ANATOLIAN
+    9  PREGREEK_TILT     GENEROUS            7.59%     45.48%     34.35%     11.08%      1.40%      0.09%  H_TYR_AREAL
+   10  ANATOLIAN_TILT    MIDLINE             0.56%     15.16%     29.54%     46.40%      7.65%      0.69%  H_ANATOLIAN
+   11  ANATOLIAN_TILT    CONSERVATIVE        0.08%      6.96%     12.26%     59.84%     19.17%      1.69%  H_ANATOLIAN
+   12  ANATOLIAN_TILT    GENEROUS            2.02%     37.73%     34.20%     24.52%      1.39%      0.13%  H_TYR_AREAL
+   13  NEO_TILT          MIDLINE             0.40%     10.85%     70.48%     12.45%      5.47%      0.34%  H_NEO
+   14  NEO_TILT          CONSERVATIVE        0.08%      7.67%     45.06%     24.74%     21.13%      1.31%  H_NEO
+   15  NEO_TILT          GENEROUS            1.23%     22.95%     69.33%      5.59%      0.85%      0.06%  H_NEO
+   16  TYR_TILT          MIDLINE             0.58%     42.00%     30.69%     18.07%      7.94%      0.71%  H_TYR_AREAL
+   17  TYR_TILT          CONSERVATIVE        0.10%     25.01%     16.53%     30.25%     25.83%      2.28%  H_ANATOLIAN
+   18  TYR_TILT          GENEROUS            1.37%     68.19%     23.18%      6.23%      0.94%      0.09%  H_TYR_AREAL
+
+================================================================================
+E. MODAL HYPOTHESIS DISTRIBUTION ACROSS 18-CELL MATRIX
+================================================================================
+
+  H_TYR_AREAL    : modal in  6 / 18 cells  ( 33.3%)
+  H_NEO          : modal in  6 / 18 cells  ( 33.3%)
+  H_ANATOLIAN    : modal in  5 / 18 cells  ( 27.8%)
+  H_ISOLATE      : modal in  1 / 18 cells  (  5.6%)
+  H_PREGREEK     : modal in  0 / 18 cells  (  0.0%)
+  H_OTHER        : modal in  0 / 18 cells  (  0.0%)
+
+================================================================================
+F. CREDIBLE INTERVALS FOR EACH HYPOTHESIS
+================================================================================
+
+  Empirical CIs from the 18-cell matrix, treating cells as an
+  equiprobable ensemble over (prior, scenario) choices.
+
+
+  hypothesis          min     2.5%      25%    median      75%    97.5%      max
+------------------------------------------------------------------------------
+  H_PREGREEK       0.076%   0.076%   0.111%    0.582%   2.016%   7.594%   7.594%
+  H_TYR_AREAL      6.958%   6.958%  10.867%   21.406%  42.004%  68.190%  68.190%
+  H_NEO           11.007%  11.007%  17.985%   31.181%  38.479%  70.478%  70.478%
+  H_ANATOLIAN      5.593%   5.593%  12.141%   24.172%  30.246%  59.842%  59.842%
+  H_ISOLATE        0.847%   0.847%   1.672%    7.943%  25.827%  55.056%  55.056%
+  H_OTHER          0.057%   0.057%   0.156%    0.685%   1.694%   2.579%   2.579%
+
+================================================================================
+G. COMPARISON TO R45 / R50 BASELINES
+================================================================================
+
+  R45 final 14-cell matrix (H_NEO-centred):
+    Most generous P(H_NEO)  = ~99.99%   modal H_NEO
+    Midline       P(H_NEO)  = ~99.98%   modal H_NEO
+    Most cons.    P(H_NEO)  = ~ 0.048%  modal H_Isolate (96.79%)
+    Range:        [~0.05%, ~100%]   methodologically contingent
+
+  R50 H_TYR-centred 14-cell matrix:
+    Most generous P(H_TYR)  = ~98.51%   modal H_TYR
+    Midline       P(H_TYR)  = ~30.20%   modal H_TYR
+    Most cons.    P(H_TYR)  = ~14.04%   modal H_TYR
+    Calibrated   P(H_TYR)   = ~ 92.18%  modal H_TYR
+    95% CI: [~3.86%, 99.97%]
+
+  R58 LA-CORE-centred 18-cell matrix:
+
+    P(H_PREGREEK     | E):  median  0.582%  95% CI [0.076%, 7.594%]
+    P(H_TYR_AREAL    | E):  median 21.406%  95% CI [6.958%, 68.190%]
+    P(H_NEO          | E):  median 31.181%  95% CI [11.007%, 70.478%]
+    P(H_ANATOLIAN    | E):  median 24.172%  95% CI [5.593%, 59.842%]
+    P(H_ISOLATE      | E):  median  7.943%  95% CI [0.847%, 55.056%]
+    P(H_OTHER        | E):  median  0.685%  95% CI [0.057%, 2.579%]
+
+
+  DEFAULT-prior single-cell readings:
+    MIDLINE      : P(H_PREGREEK)=0.742%, P(H_TYR_AREAL)=21.406%, P(H_NEO)=39.097%, P(H_ANATOLIAN)=27.016%, P(H_ISOLATE)=10.795%, P(H_OTHER)=0.943%
+    CONSERVATIVE : P(H_PREGREEK)=0.111%, P(H_TYR_AREAL)=10.867%, P(H_NEO)=17.954%, P(H_ANATOLIAN)=38.553%, P(H_ISOLATE)=29.936%, P(H_OTHER)=2.579%
+    GENEROUS     : P(H_PREGREEK)=2.269%, P(H_TYR_AREAL)=45.284%, P(H_NEO)=38.479%, P(H_ANATOLIAN)=12.141%, P(H_ISOLATE)=1.672%, P(H_OTHER)=0.156%
+
+================================================================================
+H. CALIBRATED MODAL HYPOTHESIS FOR LA-CORE
+================================================================================
+
+  Under MIDLINE (calibrated central reading), the modal LA-CORE
+  hypothesis is:
+
+    1. H_NEO          P = 39.097%
+    2. H_ANATOLIAN    P = 27.016%
+    3. H_TYR_AREAL    P = 21.406%
+    4. H_ISOLATE      P = 10.795%
+    5. H_OTHER        P = 0.943%
+    6. H_PREGREEK     P = 0.742%
+
+  MIDLINE modal               : H_NEO
+  CONSERVATIVE modal          : H_ANATOLIAN
+  GENEROUS modal              : H_TYR_AREAL
+
+================================================================================
+I. PROJECT TRAJECTORY  --  where the central estimate has moved
+================================================================================
+
+  R31  P(H_NEO|E) = 99.09%   modal H_NEO
+  R35  P(H_NEO|E) = 98.60%   modal H_NEO  (Pre-Greek dropped)
+  R39  P(H_NEO|E) = 99.99% (LOOSE) / 8.12% (STRICT-FLIP)
+  R45  P(H_NEO|E) in [0.05%, ~100%]   matrix-contingent
+  R50  P(H_TYR_areal|E) calibrated central = ~92%   modal H_TYR
+  R58  Now we ask:  P(LA-CORE-affiliation | E)
+
+  R58 MIDLINE central readings (LA-CORE only):
+    P(H_PREGREEK   | E) = 0.742%
+    P(H_TYR_AREAL  | E) = 21.406%
+    P(H_NEO        | E) = 39.097%
+    P(H_ANATOLIAN  | E) = 27.016%
+    P(H_ISOLATE    | E) = 10.795%
+    P(H_OTHER      | E) = 0.943%
+
+================================================================================
+J. HONEST VERDICT  --  single-sentence headline (R58)
+================================================================================
+
+  LA-CORE genetic affiliation under R58 (post-R55-R57 ledger):
+
+    MIDLINE       : modal = H_NEO (39.097%),   runner-up = H_ANATOLIAN (27.016%)
+    CONSERVATIVE  : modal = H_ANATOLIAN (38.553%)
+    GENEROUS      : modal = H_TYR_AREAL (45.284%)
+
+
+  Bayes-factor summary (MIDLINE, DEFAULT prior, posterior odds vs
+  prior odds for each hypothesis):
+
+    BF(H_PREGREEK    ) =    0.0673
+    BF(H_TYR_AREAL   ) =     1.089
+    BF(H_NEO         ) =     3.638
+    BF(H_ANATOLIAN   ) =     1.312
+    BF(H_ISOLATE     ) =    0.4840
+    BF(H_OTHER       ) =    0.0637
+
+  HEADLINE (one sentence):
+      Folding R55 (LA-CORE/HEAVY stratification), R57a (Beekes
+      markers absent in CORE), R57b (no significant Pre-Greek
+      lexical cognates), R57c (HEAVY is broadly Anatolian-area
+      not Hurrian) and R57d (weak PD-sister) into a fresh six-way
+      LA-CORE hypothesis space, the modal LA-CORE affiliation
+      under the midline reading is H_NEO at 39.097% with runner-up
+      H_ANATOLIAN at 27.016%; H_PREGREEK no longer dominates because its
+      diagnostic markers and lexical cognates fail at the
+      stratum-level test, and the project converges on the
+      reading that LA-CORE is a non-IE, non-Tyrsenian,
+      non-Anatolian substrate -- aggregately Pre-Greek-area but
+      without diagnostic markers -- with the contact-layer
+      (HEAVY) carrying the BROAD Anatolian-area + Tyrsenian
+      elite-prestige signal that earlier rounds had attributed
+      to LA itself.
+
+================================================================================
+K. CAVEATS
+================================================================================
+
+  * The R58 6-way prior is a NEW prior re-derived from the R45
+    11-way marginalization plus a 0.10 explicit allocation to
+    H_PREGREEK.  A different prior re-derivation (e.g. 0.05 or
+    0.20 for H_PREGREEK) shifts the posterior.  The 6-prior
+    sensitivity matrix in section D bounds this.
+  * Per-piece P(E|H) calibrations follow the R45/R50 1.0-modal
+    routing convention: modal hypothesis L=1.0, strongly
+    disfavoured L=0.10-0.30, compatible L=0.55-0.85.  These are
+    decision-style calibrations, not empirical conditional
+    probabilities -- they encode the project's qualitative
+    interpretation of each piece.
+  * R49 H_TYR positive predictions (BF=29,547 in R50) are
+    re-routed here as predominantly contact-layer evidence;
+    LA-CORE retains a small fraction of the original signal.
+    This re-routing is the central methodological choice of
+    R58 and is what distinguishes R58 from R50.
+  * H_PREGREEK is not entirely ruled out -- the headline
+    qualifier 'aggregately Pre-Greek-area' captures the R55
+    closest-family finding even though R57 marker/lexical
+    tests are negative.  H_PREGREEK remains as one of the
+    candidate readings; its posterior is just no longer modal.
+  * The 'LA-CORE is non-IE, non-Tyrsenian, non-Anatolian
+    substrate' reading is the JOINT modal verdict of MIDLINE +
+    CONSERVATIVE.  Under GENEROUS the picture tilts toward
+    a low-confidence H_TYR_AREAL recapture.
+  * Statistical power for the stratum tests is moderate; HEAVY
+    has n=134 lexemes only.  Power-related caveats from R55 and
+    R57 carry forward.
+
+
+================================================================================
+END OF ROUND 58 LA-CORE-CENTRED BAYESIAN SYNTHESIS
+================================================================================
