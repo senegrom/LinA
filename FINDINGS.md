@@ -180,6 +180,30 @@ confirmation from `analysis/pregreek_clean_core_test.py`). H_Isolate
 is now superseded - LA-core is not an isolate, it is the Pre-Greek
 substrate visible in Beekes's reconstruction.
 
+**Round 57 qualification (audit of the R55 reading;
+`analysis/pregreek_clean_core_test.py`, `analysis/pregreek_lexical_search.py`,
+`analysis/hurrian_contact_layer.py`, `analysis/la_pd_shared_features.py`).**
+Four follow-up audits substantially qualify R55. (1) Beekes 2014's 12
+diagnostic Pre-Greek phonotactic markers are ABSENT in CLEAN-CORE too, so
+R35's null verdict extends to the stripped stratum; R55's "closeness" was
+driven by aggregate vowel-frequency/length, not diagnostic markers.
+(2) Lexical search finds 0 BH-FDR-significant cognates between LA-CORE and
+Beekes' ~75 Pre-Greek words; 4/10 STRICT targets (Phaistos, Knossos,
+Korinthos) score well but the CLEAN-vs-controls 1.3-3.2x ratio is
+non-specific. (3) HEAVY-stratum is broadly Anatolian-area (Hattic BF +0.899,
+Hittite +0.579, Luwian +0.563, Hurrian -0.103), NOT specifically Hurrian;
+R55's "Hurrian closest" was a lemma-list-winner artefact. (4) PD-LA-CORE
+LOOSE shows no CORE-vs-FULL delta (combined BF=0.5; consistent with
+H_PD_LA_SISTER but low-power). Revised reading: **LA-CORE is a non-IE,
+non-Tyrsenian, non-Anatolian substrate in the broad Pre-Greek typological
+vicinity** (aggregate phonotactic profile), but it carries NEITHER Beekes'
+diagnostic markers NOR specific Pre-Greek lexical cognates; the
+contact-layer is BROAD ANATOLIAN-AREA (Hattic > Hittite > Luwian > Hurrian)
+with Tyrsenian/Etruscan as a separate semantically-distinct elite-prestige
+overlay. Genetic affiliation of LA-CORE remains genuinely undetermined;
+"Pre-Greek" is a typological vicinity, not a specific reading. The
+PD-as-sister-to-LA-core inference is downgraded to low-confidence.
+
 **The picture as of Round 30 (theoretical shift)**: through Rounds
 22-27 the working model was a **Bronze-Age areal Tyrsenian Sprachbund**
 (H_AREA, Bayesian P=94.26%-97.21%). Rounds 28-30 added enough new
