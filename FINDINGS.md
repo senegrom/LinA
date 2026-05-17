@@ -204,6 +204,41 @@ overlay. Genetic affiliation of LA-CORE remains genuinely undetermined;
 "Pre-Greek" is a typological vicinity, not a specific reading. The
 PD-as-sister-to-LA-core inference is downgraded to low-confidence.
 
+**Round 59 reconciliation (two-layer HEAVY, LA-CORE phonotactic signature,
+R58 Bayesian re-synthesis;
+`analysis/strict_cognates_vs_anatolian.py`,
+`analysis/la_core_phonotactic_signature.py`,
+`analysis/bayesian_synthesis_r58.py`).** Three audits triangulate the
+R44/R57 apparent tension and re-route the R49 H_TYR signal.
+(1) A re-audit of the R44 three STRICT lexical cognates (SI-KA, MA-RU,
+A-TA-RE) against every Anatolian-area family finds all three Anatolian
+best-matches FAIL STRICT on semantic exactness, with log10 BF(Tyr/Anat) =
++1.36 — the R44 three STRICT cognates remain TYRSENIAN-SPECIFIC. The
+HEAVY stratum therefore has a TWO-LAYER STRUCTURE: Layer 1 (R44 STRICT
+three) is Tyrsenian-specific, Layer 2 (the R57 driver words: SA-SA-RA,
+the JA-SA-SA-RA cluster, tabarna-shaped forms) is Anatolian-areal; R44
+and R57 describe DIFFERENT SUBSETS of HEAVY and are compatible.
+(2) The CLEAN-CORE phonotactic signature is characterised: mean length
+5.41 phonemes, V/C 1.14, CV 0.879, vowel a 0.42 / i 0.24 / u 0.18 /
+e 0.12 / o 0.034 — closer to Beekes Pre-Greek than to Etr/Hi/L/Hu/Bas/Sum
+on AGGREGATE measures but NOT on STRUCTURAL markers, reinforcing R57
+(family resemblance, not family-diagnostic; with the standing caveat
+that LA's (C)V syllabary biases the comparison toward open-syllable-rich
+families). (3) The R58 Bayesian re-synthesis is the project's most
+important methodological choice in this round: a new 6-way LA-CORE
+hypothesis space is opened and the R49 H_TYR positive signal is
+RE-ROUTED to the CONTACT-LAYER rather than to LA-CORE itself. Modal
+LA-CORE affiliation: R58 MIDLINE H_NEO 39.1%, H_ANATOLIAN 27.0%; R58
+CONSERVATIVE H_ANATOLIAN modal; R58 GENEROUS H_TYR_AREAL low-confidence
+recapture. H_PREGREEK no longer dominates because diagnostic markers
+and lexical cognates fail. The joint modal verdict (MIDLINE +
+CONSERVATIVE): **LA-CORE is a non-IE, non-Tyrsenian, non-Anatolian
+substrate, aggregately Pre-Greek-area but without diagnostic markers**.
+The modal hypothesis has FLIPPED BACK from H_TYR_AREAL (R50, 92%) to
+H_NEO (R58, 39%) — but at much lower confidence than the original R31
+(99%); the R49 H_TYR signal was correct as evidence for the contact-
+layer but mis-attributed to LA-CORE in R50.
+
 **The picture as of Round 30 (theoretical shift)**: through Rounds
 22-27 the working model was a **Bronze-Age areal Tyrsenian Sprachbund**
 (H_AREA, Bayesian P=94.26%-97.21%). Rounds 28-30 added enough new
