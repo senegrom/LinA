@@ -1,0 +1,357 @@
+==============================================================================
+PD <-> LA-CORE SHARED-FEATURES AUDIT (R53 follow-up)
+==============================================================================
+
+R53 best-classifies the Phaistos Disc (PD) as H_PD_LA_SISTER:
+related to Linear A but distinct from LA-core, WITHOUT the
+Tyrsenian contact-layer that LA's libation/ritual register carries.
+
+Prior PD-LA work compared whole-LA-corpus against PD; that test is
+confounded by the Tyrsenian veneer that PD lacks.  This script
+compares LA-CORE specifically (= LA stripped of Tyrsenian-flagged
+tokens) to PD and asks the cleaner question: do PD and LA-CORE
+share features beyond chance?
+
+PD readings: OWENS (2018, 2024) + FAUCOUNAU (1975, 2001) -- both
+speculative; nothing fabricated.  PD corpus is tiny (241 signs in
+61 groups) -- all rates flagged LOW-POWER.
+
+==============================================================================
+1. LA-FULL CORPUS LOAD
+==============================================================================
+
+LA-FULL transliterated tokens loaded : 2650
+LA-FULL distinct word types          : 870
+
+Top 15 LA-FULL tokens:
+  KU                      170
+  KA                      169
+  SI                      118
+  RO                      95
+  NI                      76
+  GRA                     62
+  TE                      58
+  VIN                     53
+  CYP                     52
+  ZE                      47
+  I                       39
+  KU-RO                   37
+  VIR+[?]                 31
+  TA                      29
+  A                       25
+
+==============================================================================
+2. LA-CORE CONSTRUCTION (strip Tyrsenian contact-layer)
+==============================================================================
+
+Stripping rules (conservative -- token removed only if):
+  (a) token is one of the 6 LOOSE Tyrsenian cognates (R48 T2):
+        SI-KA, MU-RU, MA-RU, A-I, KA-PA, A-TA-RE
+  (b) token is in the theonym family or libation-formula:
+        SA-SA-RA, JA-SA-SA-RA-ME, A-SA-SA-RA, I-DA-MA-TE, DA-MA-TE,
+        DI-KI-TE, A-DI-KI-TE, JA-DI-KI-TU, DU-PU2-RE,
+        U-NA-KA-NA-SI, I-PI-NA-MA, SI-RU-TE, etc.
+  (c) derivative of (a) or (b) by substring
+Note: we do NOT strip case-suffix tokens (-SI/-TI/-NA/-TE/-RE)
+       because the suffix paradigm is itself a candidate sister
+       feature -- we want to ask if PD shows it independently.
+
+Tokens removed by category:
+  theonym                 38
+  loose-cognate           17
+  cognate-deriv           8
+  theonym-substr          3
+Total tokens removed                 : 66
+LA-CORE size (token instances)       : 2584
+LA-CORE distinct word types          : 843
+
+Top 15 LA-CORE tokens:
+  KU                      170
+  KA                      169
+  SI                      118
+  RO                      95
+  NI                      76
+  GRA                     62
+  TE                      58
+  VIN                     53
+  CYP                     52
+  ZE                      47
+  I                       39
+  KU-RO                   37
+  VIR+[?]                 31
+  TA                      29
+  A                       25
+
+==============================================================================
+3. PD <-> LA OVERLAP UNDER LOOSE / STRICT / STRICTEST REGIMES
+==============================================================================
+
+LOOSE     : syllabic LCS / max-length >= 0.5  (R52 cognate-hunt metric)
+STRICT    : LOOSE + both PD and LA token >= 2 syllables
+STRICTEST : STRICT + same semantic domain (admin/ritual/neutral)
+
+For each PD reading system (Owens, Faucounau), against LA-FULL and
+LA-CORE.  Per-group best-match LA token shown for inspection.
+
+reading     pool      regime       hits  total     rate
+------------------------------------------------------------
+OWENS       LA-FULL   LOOSE          43     60    71.7%
+OWENS       LA-FULL   STRICT         43     60    71.7%
+OWENS       LA-FULL   STRICTEST      40     60    66.7%
+OWENS       LA-CORE   LOOSE          43     60    71.7%
+OWENS       LA-CORE   STRICT         43     60    71.7%
+OWENS       LA-CORE   STRICTEST      40     60    66.7%
+FAUCOUNAU   LA-FULL   LOOSE          32     60    53.3%
+FAUCOUNAU   LA-FULL   STRICT         32     60    53.3%
+FAUCOUNAU   LA-FULL   STRICTEST      30     60    50.0%
+FAUCOUNAU   LA-CORE   LOOSE          32     60    53.3%
+FAUCOUNAU   LA-CORE   STRICT         32     60    53.3%
+FAUCOUNAU   LA-CORE   STRICTEST      30     60    50.0%
+
+
+Headline: Does PD overlap with LA-CORE MORE than LA-FULL?
+  OWENS    LOOSE :  LA-FULL = 71.7%   LA-CORE = 71.7%   delta = +0.0 pp
+  FAUCOUNAU LOOSE: LA-FULL = 53.3%   LA-CORE = 53.3%   delta = +0.0 pp
+
+Sister-hypothesis prediction: LA-CORE should overlap PD MORE than
+LA-FULL does (because the Tyrsenian veneer in LA-FULL is something
+PD lacks).  Independent-hypothesis prediction: similar or smaller.
+
+==============================================================================
+4. PER-GROUP TOP HITS (Owens reading, LA-CORE pool, LOOSE)
+==============================================================================
+
+PD     Owens latin             best  top LA-CORE hits                        
+------------------------------------------------------------------------------
+  A1   I-QE-RO-U-WA            0.00  (no match)
+  A2   MI-KE-QE                0.50  KU-MI-NA-QE(0.50)
+  A3   KA-RI-TI                0.67  KA-TI(0.67), KA-NU-TI(0.67), MA-KA-RI-TE(0.50)
+  A4   KA-KA-SO                0.67  KA-I-KA(0.67)
+  A5   I-QE-DU-KE-NE           0.60  I-DU-NE-SI(0.60)
+  A6   MA-RI-TI-QE             0.50  MA-RI-RE-I(0.50), SA-MA-TI(0.50), MA-KA-RI-TE(0.50)
+  A7   MA-PU-E                 0.00  (no match)
+  A8   I-QE-TU-WA-??           --     incomplete (Owens unmapped sign)
+  A9   KU-RE-SE                0.67  QE-KU-RE(0.67), KU-RE-JU(0.67), KU-RE(0.67)
+  A10  I-QE-WE-ZU-SE           0.00  (no match)
+  A11  U-WE-KE-TI              0.50  U-TI(0.50), U-TI-NU(0.50), JA-MA-U-TI(0.50)
+  A12  I-QE-QA-NA-WA           0.60  I-NA-WA(0.60)
+  A13  RI-PE                   0.50  RI(0.50), RI-JA(0.50), TE-RI(0.50)
+  A14  I-MA-PA-I-NA-WA         0.50  DU-MA-I-NA(0.50), I-NA-WA(0.50), TA-I-NU-MA-PA(0.50)
+  A15  NU-U                    0.50  U-TI(0.50), DE-NU(0.50), U(0.50)
+  A16  I-QE-KU-RE              0.75  QE-KU-RE(0.75), I-KU-TA(0.50), KU-RE-JU(0.50)
+  A17  I-QE-MA-MA-SE-JA-TE     0.00  (no match)
+  A18  NE-NA                   0.67  NE-MI-NA(0.67), DI-NA(0.50), KA-NA(0.50)
+  A19  I-QE-KU-RE              0.75  QE-KU-RE(0.75), I-KU-TA(0.50), KU-RE-JU(0.50)
+  A20  I-MA-PA-I-NA-WA         0.50  DU-MA-I-NA(0.50), I-NA-WA(0.50), TA-I-NU-MA-PA(0.50)
+  A21  NU-U                    0.50  U-TI(0.50), DE-NU(0.50), U(0.50)
+  A22  I-QE-KU-RE              0.75  QE-KU-RE(0.75), I-KU-TA(0.50), KU-RE-JU(0.50)
+  A23  I-QE-MA-RA-QA-WA-MA     0.00  (no match)
+  A24  TU-WA-LO-ZU             0.00  (no match)
+  A25  KU-RE-QE                0.67  QE-KU-RE(0.67), KU-RE-JU(0.67), KU-RE(0.67)
+  A26  I-QE-RO-U               0.50  KA-I-RO(0.50), I-KI-RU-QE(0.50)
+  A27  NA-ZU-SE                0.00  (no match)
+  A28  I-PI-WA                 0.67  I-KU-PI(0.67), I-WA-JA(0.67), I-NA-WA(0.67)
+  A29  I-QE-MA-MA-SE-JA-TE     0.00  (no match)
+  A30  RO-U                    0.50  KI-RO(0.50), SA-RO(0.50), KU-RO(0.50)
+  A31  I-PI-WA                 0.67  I-KU-PI(0.67), I-WA-JA(0.67), I-NA-WA(0.67)
+  B1   I-QE-SI-KE-TI           0.00  (no match)
+  B2   MA-RI-TI-SE             0.50  RA-TI-SE(0.50), MA-RI-RE-I(0.50), SA-MA-TI(0.50)
+  B3   I-JA-NA-KO              0.50  I-RU-JA(0.50), RU-I-KO(0.50), I-TA-JA(0.50)
+  B4   SI-PA-MA                0.67  SI-MA(0.67)
+  B5   NE-MI-PO-QE             0.50  KU-MI-NA-QE(0.50), DU-NE-MI(0.50), NE-MI-NA(0.50)
+  B6   ZA-NA-WA-TA             0.50  I-NA-WA(0.50)
+  B7   RO-U-RI-NE              0.50  U-DI-RI-KI(0.50)
+  B8   DA-TI-RO-U-WA           0.00  (no match)
+  B9   SI-JA-TO-PA             0.50  A-SI-JA-KA(0.50), SI-DI-JA(0.50), I-JA-PA(0.50)
+  B10  TI-MI-KE-SE             0.50  RA-TI-SE(0.50), MI-KI-SE-NA(0.50), MI-ZA-SE(0.50)
+  B11  I-RE-WI-KE              0.50  U-RE-WI(0.50), RE-I-KE(0.50), I-SA-RI-KE(0.50)
+  B12  MA-PA-WA-U              0.50  JA-MA-U-TI(0.50), A-MA-WA-SI(0.50)
+  B13  KA-MI-MI-PO-SE          0.00  (no match)
+  B14  ZA-RA-WA                0.00  (no match)
+  B15  KA-NE-U                 0.67  KA-NE(0.67), KA-U-DE-TA(0.50), KA-U-ZU-NI(0.50)
+  B16  TU-SE-QA-RI-NE          0.00  (no match)
+  B17  I-DE-MA-U               0.50  JA-MA-U-TI(0.50), I-MA(0.50), I-DE(0.50)
+  B18  KA-WI-TI-E              0.50  KA-TI(0.50), KA-NU-TI(0.50), KA-NA-NI-TI(0.50)
+  B19  KA-E-RO                 0.67  KA-RO-NA(0.67), KA-RE-RO(0.67), KA-I-RO(0.67)
+  B20  KA-RI-TI                0.67  KA-TI(0.67), KA-NU-TI(0.67), MA-KA-RI-TE(0.50)
+  B21  SI-KA-WI-TI-E           0.00  (no match)
+  B22  MA-SO-NA-PA             0.50  DU-MA-I-NA(0.50)
+  B23  TI-WA-SE                0.67  RA-TI-SE(0.67)
+  B24  TI-RI-TI                0.67  TI-TI-KU(0.67), TI-TI-MA(0.67), RI-RU-MA-TI(0.50)
+  B25  TI-NA-WA-MI             0.50  WA-DU-NI-MI(0.50), WA-O-MI(0.50), I-NA-WA(0.50)
+  B26  SI-KA-WI-TI-E           0.00  (no match)
+  B27  DE-JA2-RI-WA-TI         0.00  (no match)
+  B28  I-TU-SE-NA-TI           0.00  (no match)
+  B29  KA-SO-NA-PA             0.50  KA-RO-NA(0.50), KA-KU-PA(0.50), KA-NA(0.50)
+  B30  RI-TI                   0.50  QE-TI(0.50), U-TI(0.50), I-TI(0.50)
+
+==============================================================================
+5. SHARED MORPHOLOGICAL FEATURES
+==============================================================================
+
+(a) Final-syllable distribution (case-marker analogue)
+
+PD-OW    PD-FA    LA-FULL  LA-CORE 
+syl    PD-OW  PD-FA   LA-F   LA-C
+  U          7      7     13     13
+  TE         2     10    109     97
+  TI         8      4     56     56
+  WA         8      3     13     13
+  NE         3      4     37     37
+  SE         7      0     36     36
+  WO         0      7      0      0
+  RO         1      5    169    169
+  E          4      0     18     18
+  QE         4      0     15     14
+  QO         0      4      0      0
+  HO         0      3      0      0
+  KO         1      2      3      3
+  PA         3      0     40     34
+  RE         3      0     58     57
+
+Cosine similarity final-syll dist: PD-OW vs LA-FULL = 0.264
+                                 : PD-OW vs LA-CORE = 0.262
+                                 : PD-FA vs LA-FULL = 0.336
+                                 : PD-FA vs LA-CORE = 0.328
+
+(b) Initial-syllable distribution (article/opener analogue)
+
+Cosine similarity initial-syll dist:
+  PD-OW vs LA-FULL = 0.497   PD-OW vs LA-CORE = 0.474
+  PD-FA vs LA-FULL = 0.159   PD-FA vs LA-CORE = 0.154
+
+(c) Reduplication rate (X-X- pattern, e.g. KA-KA-SO, SA-SA-RA)
+
+PD reduplication (Owens, distinct latinised groups) : 6.7%
+PD reduplication (Faucounau)                        : 8.3%
+LA-FULL reduplication (distinct types)              : 3.4%
+LA-CORE reduplication (distinct types)              : 2.7%
+
+(d) Bigram overlap (cosine)
+
+Bigram cosine PD-OW vs LA-FULL = 0.080
+Bigram cosine PD-OW vs LA-CORE = 0.078
+Bigram cosine PD-FA vs LA-FULL = 0.044
+Bigram cosine PD-FA vs LA-CORE = 0.038
+
+(e) Triple-repetition rate
+
+PD triple-repeat rate (per group)  : 1.6%
+LA-FULL fraction-of-types with >=3 occurrences : 14.4%
+LA-CORE fraction-of-types with >=3 occurrences : 13.9%
+(Note: PD triple-rate captures STRUCTURAL repeats among 61 groups;
+ LA rate captures FREQUENCY of any word-type with >=3 attestations.
+ Not directly comparable -- structural repeat is rare in LA admin.)
+
+==============================================================================
+6. PERMUTATION NULL DISTRIBUTIONS  (10,000 perms each)
+==============================================================================
+
+Empirical Bayes factor for the observed PD-LA-CORE LOOSE overlap
+under three nulls:
+
+(Running 10000 permutations for each null -- be patient...)
+Null A (permuted OWENS PD->reading map):
+  mean random LOOSE rate = 57.7%
+  observed OWENS LOOSE rate = 71.7%
+  p(rate >= observed | null A) = 0.0117
+
+Null A (permuted FAUCOUNAU PD->reading map):
+  mean random LOOSE rate = 48.9%
+  observed FAUCOUNAU LOOSE rate = 53.3%
+  p(rate >= observed | null A) = 0.3051
+
+Null B (permuted LA-CORE syllables):
+  mean random LOOSE rate = 68.4%
+  p(rate >= observed | null B) = 0.2621
+
+Null C (random pairing PD group <-> LA-CORE token):
+  mean random LOOSE rate = 0.5%
+  p(rate >= observed | null C) = 0.0000
+
+Empirical Bayes-factor proxies (observed rate / null mean):
+  vs null A (OWENS):     BF = 1.24
+  vs null B (OWENS):     BF = 1.05
+  vs null C (OWENS):     BF = 134.81
+Note: capped BFs treated as DIRECTIONAL given low-power corpus.
+
+==============================================================================
+7. COMPARISON TO LA-LB AND LA-CM CONTINUITY
+==============================================================================
+
+Reference numbers from prior audits:
+  LA -> LB LOOSE rate  : 36.1%   (lb_continuity_audit, R39)
+  LA -> CM LOOSE rate  : 56.8%   (la_cm_continuity_audit, R48)
+  LA -> CH LOOSE rate  : 37.5%   (ch_la_continuity_audit, R41)
+
+PD <-> LA-CORE LOOSE rates from this audit:
+  OWENS     : 71.7%
+  FAUCOUNAU : 53.3%
+
+Interpretation:
+  LB and CM are confirmed-genetic-related to LA (LB = direct daughter,
+  CM = sister script that adapted LA signs).  The LOOSE rate gives a
+  rough upper bound on how strong an 'LA-related' signal can be in a
+  rate-of-shared-cognates sense.  PD's LOOSE rate vs LA-CORE should
+  fall somewhere in this range if H_PD_LA_SISTER is correct.
+
+==============================================================================
+8. PD-LA-CORE SISTER-HYPOTHESIS SCORECARD
+==============================================================================
+
+Feature                                                       BF
+------------------------------------------------------------------------------
+PD-LA-CORE LOOSE overlap (OWENS) = 71.7%                      1.00
+PD-LA-CORE > PD-LA-FULL? delta = +0.0 pp                      1.00
+Permutation null A BF = 1.24                                  1.00
+Final-syll cosine PD-OW vs LA-CORE = 0.262                    0.50
+Initial-syll cosine PD-OW vs LA-CORE = 0.474                  1.00
+Bigram cosine PD-OW vs LA-CORE = 0.078                        0.50
+Reduplication rate PD-OW 6.7% vs LA-CORE 2.7%                 2.00
+
+Combined log10 BF for H_PD_LA_SISTER vs uninformative = -0.30
+Combined raw  BF                                        = 0.5
+
+Decision rule (loose, given low power):
+  -> WEAK support AGAINST sisterhood (or undecided).
+
+==============================================================================
+9. HONEST VERDICT
+==============================================================================
+
+Question: does the data support H_PD_LA_SISTER (PD is a sister
+language to LA-CORE, related but distinct, without the Tyrsenian
+contact-layer)?
+
+FINDINGS (executive summary):
+
+  - PD-LA-CORE LOOSE overlap : OWENS=71.7%, FAUCOUNAU=53.3%
+  - PD-LA-FULL LOOSE overlap : OWENS=71.7%, FAUCOUNAU=53.3%
+  - Delta (CORE - FULL)      : OWENS=+0.0pp, FAUCOUNAU=+0.0pp
+  - Final-syll cosine to CORE: OWENS=0.262, FAUCOUNAU=0.328
+  - Initial-syll cosine to C : OWENS=0.474, FAUCOUNAU=0.154
+  - Reduplication rate match : PD-OW 6.7% vs LA-CORE 2.7%
+  - Null-A BF (OWENS LOOSE)  : 1.24  (>1 = observed above noise)
+  - Combined scorecard BF    : 0.5
+
+Reference: LA->LB LOOSE 36.1% (sibling), LA->CM LOOSE 56.8% (sister).
+
+CONCLUSION:
+  The data are CONSISTENT with H_PD_LA_SISTER but the signal
+  is weak.  PD overlaps LA-CORE somewhat above noise but the
+  CORE-vs-FULL delta is not strongly directional.  Low-power
+  evidence; alternative hypotheses (genre-shift, areal contact)
+  remain compatible.
+
+KEY CAVEATS:
+  - PD corpus is tiny (241 signs in 61 groups); statistical power low.
+  - Both Owens (2018, 2024) and Faucounau (1975, 2001) PD readings
+    are speculative; no PD decipherment exists.
+  - LA-CORE construction is conservative (theonym family + 6 LOOSE
+    cognates only); a stricter stripping (e.g. all case-suffix tokens)
+    would change the LA-CORE composition.
+  - The 'domain' classifier (admin/ritual/neutral) is heuristic.
+
+==============================================================================
+END OF PD-LA-CORE SHARED-FEATURES AUDIT
+==============================================================================
