@@ -307,6 +307,33 @@ stratum preserved at sanctuary sites where Eteocretan inscriptions
 cluster (Praisos, Dreros). R30's "sister-not-descendant" reading is
 **REFINED, not overturned**.
 
+**Round 66 follow-ups (palatial-collapse site-distribution test;
+expanded Beekes lexical re-run; `analysis/palatial_collapse_test.py`,
+`analysis/la_core_pregreek_glossary_overlap.py`).** Two further
+audits stress-test the R63-R64 picture from within the LA corpus.
+R66a (palatial-collapse mechanism): site-distribution test of the
+R64 prediction returns LAYER_1 tokens 10 PALATIAL / 0 SANCTUARY /
+0 SECONDARY (Tyrsenian-specific items palatial-only, CONFIRMED) and
+LAYER_2 tokens 52 PALATIAL / 24 SANCTUARY / 3 SECONDARY (Anatolian-
+areal cultic concentrates at sanctuary sites); chi^2 = 3.18, p =
+0.0745, log10 BF = +1.14 (modest asymmetry support, statistical
+power moderate due to small LAYER_1 list, n=5). The R64 palatial-vs-
+sanctuary mechanism is INTERNALLY SUPPORTED by the LA corpus, not
+just imposed from the Eteocretan-side preservation pattern. R66b
+(Beekes glossary expansion): R57's lexical search is re-run against
+a 239-item Beekes glossary (vs R57's 64-item subset) and returns
+STRICT hits 10 (was 5) / MODERATE hits 37, with enrichment 6.53x
+STRICT and 4.33x MODERATE vs controls — **lexical signal IS
+detectable at 6.5x but 0/10 survives BH-FDR correction**, consistent
+with substrate signal at toponym + phonotactic levels and weak at
+the strict lexical level. The 6 R44 LOOSE Tyrsenian cognates all
+score sem=0 vs Beekes (separate stratum from any Pre-Greek lexical
+layer). **Combined R66 reading: the two-layer + three-tier picture
+(toponym substrate signal positive, lexical detectable-but-sub-FDR,
+Tyrsenian/Anatolian contact layers distinct) is internally
+consistent; R64's palatial-vs-sanctuary asymmetry has modest LA-
+internal Bayesian support (BF +1.14).**
+
 **The picture as of Round 30 (theoretical shift)**: through Rounds
 22-27 the working model was a **Bronze-Age areal Tyrsenian Sprachbund**
 (H_AREA, Bayesian P=94.26%-97.21%). Rounds 28-30 added enough new
