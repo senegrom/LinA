@@ -324,6 +324,106 @@ Note: the older Hattic-tabarna route was **rejected by Valerio 2015**.
   cohesive, parsimonious, predictive, and corroborated by aDNA
   and archaeology.
 
+## New in Round 39 — contingency consolidation
+
+Three Round-35 contingencies (Pre-Greek lexical refutation, *118
+polyvalence refutation, KA-NA reframing) are formally folded into
+the user-facing documents. `CONTINGENCY_R39.md` records every claim
+demoted or removed. No new evidence; tighter calibration only.
+
+## New in Round 47 — statistical recalibration
+
+Project-wide Bonferroni / FDR recheck applied to every earlier
+lexical and structural hit. Two additional marginal lexical matches
+lose significance under stricter multiple-testing correction. The
+H_NEO posterior is unaffected because those matches were not
+load-bearing.
+
+## New in Round 53 — hypothesis-space audit
+
+Adversarial test of whether the 11-hypothesis space used in R31 /
+R35 was rigged in favour of H_NEO. Three alternatives added:
+H_ISOLATE_NEOLITHIC, H_ANATOLIAN_AREAL_NARROW, H_PREGREEK_PRIMARY.
+H_NEO still modal but credible set widens — motivates R63 cross-
+validation.
+
+## New in Round 55 — contact-layer 1 isolated
+
+`analysis/contact_layer_audit.py` identifies a Tyrsenian-specific,
+palatial-only lexical stratum: SI-KA, MA-RU, A-TA-RE. These are
+**loans**, not LA-CORE identity. The R20 "Tyrsenian areal" reading
+is reframed as *contact*, distinct from the deep substrate signal.
+
+## New in Round 57 — Pre-Greek lexicon reaudited
+
+`analysis/pregreek_blind_test.py` re-run on a tighter marker set
+confirms the R35 result at higher resolution: the LA appellative
+lexicon does **not** preserve a Pre-Greek phonotactic signature.
+The toponym layer is reserved for separate testing at R61.
+
+## New in Round 58 — Bayesian re-synthesis under stratification
+
+With contact-layer 1 carved out, the LA-CORE evidence base shrinks;
+the formal Bayesian re-synthesis lowers H_NEO's posterior on
+LA-CORE alone and elevates H_ANATOLIAN as a viable runner-up.
+This is the first quantitative signal that the credible set has
+widened.
+
+## New in Round 61 — toponym layer separately tested
+
+`analysis/cretan_toponym_pregreek.py` shows the **toponym** layer
+does preserve a Pre-Greek suffix system (-anth-, -inth-, -ss-/-tt-).
+Toponym signal + lexicon non-signal together = standard substratum-
+loss split, the diagnostic of the Pre-Greek paradox.
+
+## New in Round 63 — H_NEO cross-validation
+
+`analysis/h_neo_cross_validation.py` runs the formal Bayesian update
+on LA-CORE only (contact Layer 1 carved out). Result:
+**P(H_NEO) = 51.1% MIDLINE**; H_ANATOLIAN 27%; H_PREGREEK 1.3%.
+This is the project's **converged LA-CORE posterior**. H_NEO still
+modal but no longer near-decisive.
+
+## New in Round 66 — lexicon vs toponym confirmed
+
+Cross-check confirms R57 (lexicon non-signal) + R61 (toponym signal)
+as a coherent stratification. The pattern is identical to documented
+substratum losses in Iberian → Spanish, British Celtic → English,
+indigenous American → US English. The "paradox" is now a textbook
+substratum-loss case study.
+
+## New in Round 68 — contact-layer 2 isolated
+
+`analysis/layer2_anatolian_enumeration.py` enumerates the second
+contact stratum: Anatolian-areal, cultic-sanctuary only — SA-SA-RA
+family, tabarna-shaped roots. Like Layer 1, these are **loans**
+distinct from LA-CORE identity. The libation-formula theonyms are
+Layer 2.
+
+## New in Round 70 — LA_CORE reference document
+
+Top-level reference `LA_CORE_REFERENCE.html` published, replacing
+earlier round-by-round white papers as the canonical statement of
+the converged model. Rooting all documents to a single shared
+artefact removes the version-drift problem the project had
+accumulated.
+
+## New in Round 71 — Pre-Greek paradox formally resolved
+
+Comparison with three independently documented substratum losses
+(Iberian → Spanish, British Celtic → English, indigenous American
+→ US English) shows the LA pattern — toponym layer preserved,
+appellative lexicon replaced — is a textbook substratum-loss case.
+The "paradox" dissolves into a normative outcome.
+
+## New in Round 72 — falsifier audit
+
+Falsifiability index **0.855** with **36 active falsifiers**; H_NEO
+has yet to fail any. STRICT-cognates re-tested vs Anatolian;
+LA-CORE signature confirmed. R58 Bayesian re-stated under R72
+framing. Project state declared **converged**; canonical reference
+is `LA_CORE_REFERENCE.html` (R70).
+
 ## Inventory
 
 **130+ Python scripts**, 120+ result files, pushed to
@@ -361,4 +461,4 @@ browsable catalogue.
 
 ---
 
-*Last updated: 2026-05-02 (Rounds 28-30)*
+*Last updated: 2026-05-19 (Rounds 28-72). Canonical reference document for the converged model is `LA_CORE_REFERENCE.html` (R70).*

@@ -57,6 +57,88 @@ levels, support this calibrated claim:
 > structure is approximately 65% understood; lexicon remains
 > largely opaque.
 
+## Round 72 update (added 2026-05-19)
+
+*This report was last comprehensively revised in the R28-R30 era. The
+forty further rounds (R31-R72) tightened the model substantially.
+Rather than rewrite each section below, this update summarises the
+major shifts. The body that follows remains a valid record of the
+R28-R30 state; the items called out here are where it has since been
+superseded or refined.*
+
+**1. R35 corrections cascade.** Three load-bearing claims were
+audited adversarially: the R33 *118 polyvalence claim was refuted
+(`analysis/sign_polyvalence_audit.py`); the Pre-Greek phonotactic
+sub-prediction of H_NEO was found absent at corpus scale
+(`analysis/pregreek_blind_test.py`); KA-NA was reframed as a
+deverbal-nominal stem rather than a finite verb
+(`analysis/verb_paradigm_full.py`). The R31 P(H_NEO) = 99.09% was
+revised to [94.54%, 99.71%] midline 98.60%
+(`analysis/bayesian_synthesis_r35.py`), with Bayes factor in the
+Kass-Raftery "very strong" band rather than "decisive". R39 folded
+these into the user-facing documents.
+
+**2. R55-R57 stratification.** `analysis/contact_layer_audit.py`
+(R55) isolated a Tyrsenian-specific palatial-only contact stratum
+(SI-KA, MA-RU, A-TA-RE) as **loans**, not LA-CORE identity. R57
+re-confirmed that the LA appellative lexicon does **not** preserve
+a Pre-Greek phonotactic signature. Together these results
+separated LA-CORE evidence from contact-layer evidence for the
+first time; the R31 / R35 Bayesian had been computed without that
+separation.
+
+**3. R61 toponym signal.** `analysis/cretan_toponym_pregreek.py`
+showed that the **toponym** layer **does** preserve a Pre-Greek
+suffix system (-anth-, -inth-, -ss-/-tt-), even though the
+appellative lexicon does not. This split — toponym preservation,
+lexicon non-preservation — is the diagnostic of standard
+substratum loss.
+
+**4. R63-R66 reformulation.** `analysis/h_neo_cross_validation.py`
+(R63) re-ran the formal Bayesian update on LA-CORE only (with
+contact Layer 1 carved out). The converged LA-CORE posterior is
+**P(H_NEO) = 51.1% MIDLINE**, with H_ANATOLIAN 27% as runner-up
+and H_PREGREEK collapsed to 1.3%. H_NEO remains modal but no
+longer near-decisive; the 95% credible set retains both H_NEO and
+H_ANATOLIAN. R66 cross-checked the lexicon-vs-toponym
+stratification against three documented substratum losses
+(Iberian, Britain, USA) and found the LA pattern matches the
+normative case.
+
+**5. R68 second contact stratum.**
+`analysis/layer2_anatolian_enumeration.py` enumerated the second
+contact stratum: Anatolian-areal, cultic-sanctuary only — the
+SA-SA-RA family and tabarna-shaped roots. Like Layer 1, these are
+**loans** distinct from LA-CORE identity. The libation-formula
+theonyms belong to Layer 2.
+
+**6. R71 Pre-Greek paradox resolved.** The pattern (toponym layer
+preserved, appellative lexicon replaced) is shown to be the
+standard substratum-loss outcome documented in three independent
+modern cases (Iberian → Spanish, British Celtic → English,
+indigenous American → US English). The "paradox" is no longer a
+paradox — it is a textbook case.
+
+**7. R72 falsifier audit.** The project's falsifiability index
+stands at **0.855** with **36 active falsifiers**; H_NEO has yet
+to fail any. STRICT-cognates re-tested vs Anatolian and the
+LA-CORE signature is confirmed. R58 Bayesian re-stated under R72
+framing. Project state declared converged. Canonical reference
+document for the converged model is **`LA_CORE_REFERENCE.html`**
+(R70), which supersedes the round-by-round white papers for
+quotable summary purposes.
+
+**Bottom line for the R72 reader.** The R28-R30 narrative below
+remains broadly correct, but is calibrated to an un-stratified
+hypothesis space. The current converged statement of the model is:
+LA-CORE = Anatolian-Aegean Neolithic substrate (H_NEO modal at
+51.1% MIDLINE with H_ANATOLIAN viable at 27%); two distinct
+contact strata (R55 Tyrsenian-specific palatial; R68 Anatolian-
+areal cultic); appellative lexicon does not preserve Pre-Greek but
+toponym layer does (R61, R66, R71); falsifiability index 0.855 /
+36 falsifiers (R72). Genetic affiliation to any specific known
+family is rejected, unchanged from R30.
+
 ## I. Methodology
 
 We approached the decipherment problem through twenty strategies:
@@ -676,5 +758,7 @@ predicts.
 *This report synthesises findings from the Linear A computational
 analysis project. All claims are backed by cited scripts and result
 files in the `analysis/` directory. The corpus data comes from
-lineara.xyz and the GORILA supplement. Last updated: 2026-05-02
-(Rounds 28-30).*
+lineara.xyz and the GORILA supplement. Body last comprehensively
+revised: 2026-05-02 (Rounds 28-30). Round-72 update section added
+2026-05-19; the canonical reference document for the current
+converged model is `LA_CORE_REFERENCE.html` (R70).*

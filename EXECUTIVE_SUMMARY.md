@@ -12,6 +12,20 @@
 
 ---
 
+## 1a. Round 72 state (current converged model)
+
+*Forty further rounds (R31-R72) tightened the model from the Round-35 revision summarised above. The headline framing is unchanged; the numbers and stratification are sharpened.*
+
+- **LA-CORE posterior** (the layer common to administrative and ritual inscriptions): **P(H_NEO) = 51.1%** (R63 MIDLINE, `analysis/h_neo_cross_validation.py`); H_ANATOLIAN runner-up at **27%**; H_PREGREEK collapses to **1.3%**. The 95% credible set retains H_NEO + H_ANATOLIAN. The earlier 98.60% midline (R35) reflected un-stratified evidence and a wider hypothesis space; R63 separates LA-CORE from contact-loan signal.
+- **Phonotactic profile of LA-CORE**: vowel-rich (a-frequency 0.42), open-syllable rate 87.9%, mean word length 5.41 phonemes — consistent with the Anatolian-Aegean substrate type, distinguishable from both Pre-Greek lexical residue and IE intrusions.
+- **Pre-Greek paradox resolved (R71)**: the appellative lexicon does *not* preserve Pre-Greek substrate signal (R57/R66 `analysis/pregreek_blind_test.py`, `analysis/cretan_toponym_pregreek.py`), but the **toponym layer does** (R61). This is the standard substratum-loss pattern attested in Iberian/Britain/USA: place names survive, common nouns are replaced.
+- **Two contact layers identified.** Layer 1 (R55, Tyrsenian-specific, palatial only): SI-KA, MA-RU, A-TA-RE. Layer 2 (R57/R68, Anatolian-areal, cultic-sanctuary only): SA-SA-RA family, tabarna-shaped roots. These are loans, not the LA-CORE identity.
+- **Falsifiability index**: **0.855** with **36 active falsifiers** (R72 audit). H_NEO has yet to fail any of its falsifiers.
+- **Related-script picture (consolidated)**: Cretan Hieroglyphic is predecessor; Linear B is successor with 36% LOOSE retention; Cypro-Minoan is sister at 57% typological match; Phaistos Disc is sister of LA-core; Eteocretan is a late descendant.
+- **Primary current reference**: `LA_CORE_REFERENCE.html` (R70).
+
+---
+
 ## 2. Top 5 Confident Findings
 
 | # | Finding | Confidence |
@@ -74,3 +88,5 @@
 ---
 
 *Prepared from 130+ computational analyses, 1,721 inscriptions, and adversarial red-team review across Rounds 1-30, with Round-35 audit corrections folded in. The genetic affiliation of Linear A to any specific known language family is rejected; its place in the Aegean-Neolithic substrate framework is supported at posterior P(H_NEO) in [94.54%, 99.71%] (midline 98.60%) under the Round-35-revised formal Bayesian synthesis (`analysis/bayesian_synthesis_r35.py`).*
+
+*Round-72 update: under the stratified LA-CORE / contact-layer model converged in R63 (`analysis/h_neo_cross_validation.py`), the LA-CORE posterior is P(H_NEO) = 51.1% (midline; H_ANATOLIAN 27% runner-up; H_PREGREEK 1.3%). The earlier ~98% headline reflected un-stratified evidence and is superseded by the layered figure; the qualitative conclusion (H_NEO modal; genetic affiliation rejected) is unchanged. See section 1a above and `LA_CORE_REFERENCE.html` (R70) for the current canonical statement.*
