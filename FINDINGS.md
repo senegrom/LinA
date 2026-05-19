@@ -334,6 +334,35 @@ Tyrsenian/Anatolian contact layers distinct) is internally
 consistent; R64's palatial-vs-sanctuary asymmetry has modest LA-
 internal Bayesian support (BF +1.14).**
 
+**Round 68 consolidation (LA-CORE feature catalog;
+aDNA re-check under R63; `analysis/la_core_feature_catalog.py`,
+`analysis/adna_recheck_r63.py`).** Two consolidating audits close the
+R63-R66 picture. R68a compiles a comprehensive academic-ready
+reference document (~4200 words, 7 sections: Phonology, Morphology,
+Lexicon, Syllabary, Onomastics, Syntax, Confidence Ledger) that
+becomes the project's primary top-level **REFERENCE document** for
+the LA-CORE substrate, and resolves the apparent Pre-Greek paradox:
+the appellative lexicon lacks Beekes' diagnostic markers (R35, R57),
+but the toponym layer DOES carry them (R61) -- this is the standard
+substratum-loss pattern (lexicon erodes faster than fossilised place
+names), not an internal contradiction. R68b re-checks the 7 H_NEO
+aDNA predictions against 2023-2026 literature (Lazaridis 2017,
+Skourtanioti 2023, Koptekin 2025, Cassidy 2024, Yediay 2024, Lipson
+2025, Skoglund 2026, modern-Cretan 2026): UNIFORMLY supported, 6
+PASS / 1 INSUF (P4 Iron-Age East-Crete window not yet sampled). But
+the aggregate aDNA fit is H_NEO 92.9%, H_ANATOLIAN 82.1%, H_PREGREEK
+82.1%, H_ISOLATE 60.7% -- **aDNA evidence is no longer
+DISCRIMINATING** under R63's refined hypothesis space because all
+three pre-IE substrate hypotheses are aDNA-compatible. R63's modal
+advantage for H_NEO is therefore LINGUISTIC (HEAVY broadly Anatolian
+not Hurrian, PD-LA-CORE sister BF, R49a areal-Aegean, LB/CH
+carryover, R61 toponym suffixes), with aDNA functioning as
+BACKGROUND PRIOR rather than headline evidence. No 2024-2026 paper
+refutes H_NEO. **Combined R68 reading: catalog formalises the
+converged model as a single reference; aDNA is supportive but no
+longer the discriminator -- the discriminating evidence lives in
+the corpus-linguistic channels.**
+
 **The picture as of Round 30 (theoretical shift)**: through Rounds
 22-27 the working model was a **Bronze-Age areal Tyrsenian Sprachbund**
 (H_AREA, Bayesian P=94.26%-97.21%). Rounds 28-30 added enough new
