@@ -1,0 +1,1716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Linear A &mdash; A Computational Reference (LA-CORE, R68)</title>
+<style>
+  :root {
+    --accent: #1a5490;
+    --accent-soft: #e8eef5;
+    --accent-line: #c6d4e3;
+    --text: #1d1d1f;
+    --text-soft: #4a4a4f;
+    --muted: #6b6b70;
+    --rule: #d8d8dc;
+    --bg: #ffffff;
+    --code-bg: #f5f6f8;
+    --tier1: #1a5490;
+    --tier2: #4a7ab0;
+    --tier3: #7c9dc4;
+    --tier4: #b8c9dc;
+    --tier5: #d8d8dc;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2.5rem 1.75rem 4rem;
+  }
+  header.title {
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 1.25rem;
+    margin-bottom: 2rem;
+  }
+  header.title h1 {
+    font-size: 2.05rem;
+    font-weight: 600;
+    margin: 0 0 0.4rem;
+    letter-spacing: -0.015em;
+    line-height: 1.2;
+  }
+  header.title .subtitle {
+    color: var(--text-soft);
+    font-size: 1.07rem;
+    margin: 0.25rem 0 0.85rem;
+    font-style: italic;
+  }
+  header.title .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    font-size: 0.88rem;
+    color: var(--muted);
+    align-items: center;
+  }
+  header.title .meta .badge {
+    display: inline-block;
+    padding: 0.18rem 0.55rem;
+    border: 1px solid var(--accent-line);
+    border-radius: 3px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 500;
+    font-size: 0.82rem;
+    text-decoration: none;
+  }
+  header.title .meta .badge:hover {
+    background: var(--accent);
+    color: #fff;
+  }
+  nav.toc {
+    background: var(--code-bg);
+    border-left: 3px solid var(--accent);
+    padding: 0.95rem 1.25rem;
+    margin: 0 0 2.5rem;
+    font-size: 0.93rem;
+  }
+  nav.toc h2 {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 0.5rem;
+    font-weight: 600;
+  }
+  nav.toc ol {
+    margin: 0;
+    padding: 0 0 0 1.4rem;
+    columns: 2;
+    column-gap: 2rem;
+  }
+  nav.toc li { margin: 0.18rem 0; }
+  nav.toc a { color: var(--accent); text-decoration: none; }
+  nav.toc a:hover { text-decoration: underline; }
+
+  h2.section {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--text);
+    margin: 2.5rem 0 1rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid var(--rule);
+    letter-spacing: -0.005em;
+  }
+  h2.section .num {
+    color: var(--accent);
+    font-weight: 500;
+    margin-right: 0.55rem;
+  }
+  h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text);
+    margin: 1.5rem 0 0.55rem;
+  }
+  p { margin: 0.6rem 0 0.9rem; }
+  p.lead {
+    font-size: 1.04rem;
+    color: var(--text-soft);
+  }
+
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  code, .mono {
+    font-family: "SF Mono", "Cascadia Mono", "Roboto Mono", Consolas, "Courier New", monospace;
+    font-size: 0.92em;
+    background: var(--code-bg);
+    padding: 0.08em 0.36em;
+    border-radius: 3px;
+    color: #2a2a2e;
+  }
+  pre {
+    font-family: "SF Mono", "Cascadia Mono", "Roboto Mono", Consolas, "Courier New", monospace;
+    background: var(--code-bg);
+    border-left: 3px solid var(--accent-line);
+    padding: 0.85rem 1rem;
+    overflow-x: auto;
+    font-size: 0.86rem;
+    line-height: 1.55;
+    border-radius: 3px;
+  }
+  pre code { background: transparent; padding: 0; }
+
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 1rem 0 1.5rem;
+    font-size: 0.92rem;
+  }
+  th, td {
+    text-align: left;
+    padding: 0.45rem 0.7rem;
+    border-bottom: 1px solid var(--rule);
+    vertical-align: top;
+  }
+  th {
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 0.84rem;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    border-bottom: 2px solid var(--accent-line);
+  }
+  tbody tr:hover { background: #fafbfc; }
+  .conf-high { color: #1a6c3a; font-weight: 600; }
+  .conf-mod  { color: #8b6a14; font-weight: 600; }
+  .conf-low  { color: #a14545; font-weight: 600; }
+
+  details.section-card {
+    border: 1px solid var(--rule);
+    border-radius: 5px;
+    margin: 0.65rem 0;
+    background: #fff;
+  }
+  details.section-card[open] {
+    border-color: var(--accent-line);
+    box-shadow: 0 1px 3px rgba(26,84,144,0.06);
+  }
+  details.section-card > summary {
+    cursor: pointer;
+    padding: 0.65rem 1rem;
+    font-weight: 600;
+    color: var(--accent);
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    user-select: none;
+  }
+  details.section-card > summary::-webkit-details-marker { display: none; }
+  details.section-card > summary::before {
+    content: "+";
+    display: inline-block;
+    width: 1.1em;
+    height: 1.1em;
+    text-align: center;
+    line-height: 1;
+    border: 1px solid var(--accent-line);
+    border-radius: 3px;
+    margin-right: 0.55rem;
+    font-weight: 400;
+    color: var(--accent);
+    transition: transform 0.15s ease;
+    flex-shrink: 0;
+  }
+  details.section-card[open] > summary::before {
+    content: "\2212"; /* minus */
+  }
+  details.section-card > summary .sub {
+    font-weight: 400;
+    color: var(--muted);
+    font-size: 0.82rem;
+    margin-left: auto;
+  }
+  details.section-card > .body {
+    padding: 0 1.1rem 1rem;
+    border-top: 1px solid var(--rule);
+    padding-top: 0.6rem;
+  }
+
+  .svg-figure {
+    margin: 1.25rem 0 0.5rem;
+    text-align: center;
+  }
+  .svg-figure svg {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+  .svg-caption {
+    font-size: 0.85rem;
+    color: var(--muted);
+    text-align: center;
+    margin-top: 0.45rem;
+    font-style: italic;
+    padding: 0 1rem;
+  }
+  .svg-caption strong { color: var(--text-soft); font-style: normal; }
+
+  .callout {
+    border-left: 3px solid var(--accent);
+    background: var(--accent-soft);
+    padding: 0.75rem 1rem;
+    margin: 1rem 0;
+    font-size: 0.93rem;
+    border-radius: 0 3px 3px 0;
+  }
+  .callout strong { color: var(--accent); }
+  .callout.warn {
+    border-left-color: #b88a14;
+    background: #fbf5e6;
+  }
+  .callout.warn strong { color: #8b6a14; }
+
+  ul.tight, ol.tight { margin: 0.4rem 0 0.9rem; padding-left: 1.4rem; }
+  ul.tight li, ol.tight li { margin: 0.15rem 0; }
+
+  .open-questions li { margin: 0.4rem 0; }
+  .open-questions li strong { color: var(--accent); }
+
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--rule);
+    font-size: 0.85rem;
+    color: var(--muted);
+    text-align: center;
+  }
+  footer a { color: var(--muted); }
+
+  .kbd {
+    display: inline-block;
+    padding: 0 0.35em;
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    background: #f8f8fb;
+    font-family: inherit;
+    font-size: 0.85em;
+    color: var(--text-soft);
+  }
+
+  /* Print */
+  @media print {
+    body { font-size: 11pt; }
+    .page { max-width: none; padding: 0.5in; }
+    nav.toc { break-after: page; }
+    details.section-card { break-inside: avoid; }
+    details.section-card > summary::before { display: none; }
+    details.section-card[open] > .body { display: block !important; }
+    details.section-card:not([open]) > .body { display: block !important; }
+    details.section-card > summary { background: var(--accent-soft); }
+    a { color: var(--text); text-decoration: none; }
+    .svg-figure { break-inside: avoid; }
+    table { break-inside: avoid; }
+    h2.section { break-after: avoid; }
+  }
+
+  @media (max-width: 640px) {
+    .page { padding: 1.5rem 1rem 3rem; }
+    header.title h1 { font-size: 1.55rem; }
+    nav.toc ol { columns: 1; }
+    table { font-size: 0.85rem; }
+    th, td { padding: 0.35rem 0.45rem; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="title">
+  <h1>Linear A &mdash; A Computational Reference</h1>
+  <p class="subtitle">The LA-CORE thesis: substrate, contact layers, and the converged R68 model</p>
+  <div class="meta">
+    <span><strong>Round 68</strong></span>
+    <span>|</span>
+    <span>Compiled 2026-05</span>
+    <span>|</span>
+    <span>1,721 inscriptions &middot; 620 LA-CORE lexemes</span>
+    <span>|</span>
+    <a class="badge" href="https://github.com/senegrom/LinA" rel="noopener">github.com/senegrom/LinA</a>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Table of contents">
+  <h2>Contents</h2>
+  <ol>
+    <li><a href="#summary">Executive summary</a></li>
+    <li><a href="#posterior">Posterior distribution</a></li>
+    <li><a href="#model">Two-layer / three-tier model</a></li>
+    <li><a href="#catalog">LA-CORE feature catalog</a></li>
+    <li><a href="#relatives">Related languages</a></li>
+    <li><a href="#ledger">Evidence ledger</a></li>
+    <li><a href="#open">Open questions</a></li>
+    <li><a href="#reproduce">Reproduce results</a></li>
+  </ol>
+</nav>
+
+<!-- ============================================================ -->
+<!-- 1. EXECUTIVE SUMMARY                                          -->
+<!-- ============================================================ -->
+<section id="summary">
+  <h2 class="section"><span class="num">1.</span>Executive summary</h2>
+
+  <p class="lead">After 68 rounds of computational analysis of the published Linear A corpus
+  (1,721 inscriptions, c. 1700&ndash;1450&nbsp;BCE), the project has converged on a
+  multi-tier model that separates the substrate language of Bronze-Age Crete
+  from the contact layers and toponymic fossils that surface in the same script.</p>
+
+  <p>The core analytical move is the <strong>stratum split</strong>: the LA appellative
+  lexicon (n=620, dubbed <em>LA-CORE</em>) is statistically separable from a
+  Tyrsenian-flagged HEAVY stratum (n=134) at &chi;<sup>2</sup>(CV) p&nbsp;&approx;&nbsp;6.8&times;10<sup>-7</sup>,
+  KS(word length) p&nbsp;&approx;&nbsp;3.5&times;10<sup>-5</sup>, and bigram-permutation
+  p&nbsp;=&nbsp;0.0002 (<code>la_core_extraction.py</code>, R55;
+  <code>la_core_phonotactic_signature.py</code>, R58). Once HEAVY is stripped, the
+  residual CORE shows a 5-vowel inventory dominated by /a, i, u/ with marginal
+  /e, o/, a single voiceless stop series, a phonemic uvular /q/, merged liquids,
+  87.9% CV-syllables, and mean word length 5.41 phonemes.</p>
+
+  <p>Under the formal R63 Bayesian synthesis (10-piece evidence ledger,
+  6-hypothesis space, 18-cell sensitivity matrix), the MIDLINE posterior places
+  <strong>H_NEO (Anatolian-Aegean Neolithic substrate) at 51.0%</strong>,
+  H_ANATOLIAN and H_TYR_AREAL essentially tied at 18.8% and 18.6%, H_ISOLATE
+  at 9.4%, and H_PREGREEK and H_OTHER residual. H_NEO is modal in 12 of 18
+  sensitivity cells; H_ANATOLIAN edges narrowly under CONSERVATIVE
+  (30.4% vs H_ISOLATE 29.5%); H_PREGREEK never crosses 13% in any cell.
+  Three additional findings discipline the modal claim: (i) Beekes' 12
+  diagnostic Pre-Greek phonotactic markers are <em>absent</em> word-internally
+  in LA-CORE (R57); (ii) the 52-toponym set is decisively Pre-Greek-suffixed
+  (BF&nbsp;=&nbsp;1.88&times;10<sup>5</sup>, R61); (iii) the lexical Pre-Greek
+  signal is 6.5&times; enriched but not BH-FDR significant (R66). The
+  reconciliation is the standard substratum-loss pattern: toponyms retain
+  pre-Greek suffixes while the appellative lexicon does not.</p>
+
+  <p>Above the substrate, two contact streams are distinguishable:
+  <strong>Layer&nbsp;1</strong>, Tyrsenian-specific palatial-scribal borrowings
+  (SI-KA, MA-RU, A-TA-RE survive STRICT audit; lost at the 1450&nbsp;BCE Mycenaean
+  takeover) and <strong>Layer&nbsp;2</strong>, Anatolian-areal sanctuary
+  vocabulary (SA-SA-RA family, JA-SA-SA-RA-ME, tabarna-shaped admin titles;
+  partially preserved into Eteocretan). Three case suffixes (-SI, -TI, -NA)
+  survive a STRICT audit with Etruscan parallels at typological-Bayes-factor
+  ~9; two more (-TE, -RE) survive only LOOSE. Numerical notation
+  (decimal integers + sexagesimal fractions) and tablet arithmetic are
+  CONFIRMED at T1.</p>
+
+  <p>The lexicon is largely opaque: 13 of 71 glossary entries are T1-CONFIRMED;
+  combined T1+T2+T5 entries cover ~65% of Minoan tokens. The project's
+  evidential weight rests primarily on <em>grammatical structure</em>, not on
+  lexical translation, and no bilingual exists. The converged thesis is
+  reported as a credible set, not a point estimate.</p>
+</section>
+
+<!-- ============================================================ -->
+<!-- 2. POSTERIOR DISTRIBUTION VISUALIZATION                       -->
+<!-- ============================================================ -->
+<section id="posterior">
+  <h2 class="section"><span class="num">2.</span>Posterior distribution (R63, MIDLINE)</h2>
+
+  <p>Six-way Bayesian synthesis over the LA-CORE hypothesis space, evaluated
+  after the R61 toponym piece is folded into the 10-piece evidence ledger
+  (<a href="https://github.com/senegrom/LinA/blob/master/analysis/bayesian_synthesis_r63.py"><code>bayesian_synthesis_r63.py</code></a>).
+  The MIDLINE column under the DEFAULT prior is the project's headline column;
+  CONSERVATIVE and GENEROUS columns are shown for context.</p>
+
+  <div class="svg-figure" role="img" aria-label="Bar chart of R63 MIDLINE posterior distribution over six hypotheses">
+    <svg viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+      <!-- axes & gridlines -->
+      <defs>
+        <style>
+          .axis { stroke: #6b6b70; stroke-width: 1; fill: none; }
+          .grid { stroke: #e3e6ec; stroke-width: 1; stroke-dasharray: 2,3; fill: none; }
+          .lbl  { font: 11px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a4a4f; }
+          .lblb { font: 12px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1d1d1f; font-weight: 600; }
+          .ttl  { font: 13px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a4a4f; font-weight: 600; }
+          .pct  { font: 11px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #ffffff; font-weight: 600; }
+          .pctd { font: 11px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a4a4f; font-weight: 600; }
+          .bar-h_neo  { fill: #1a5490; }
+          .bar-h_anat { fill: #4a7ab0; }
+          .bar-h_tyr  { fill: #4a7ab0; }
+          .bar-h_iso  { fill: #7c9dc4; }
+          .bar-h_pg   { fill: #b8c9dc; }
+          .bar-h_oth  { fill: #d8d8dc; }
+        </style>
+      </defs>
+
+      <!-- title -->
+      <text x="400" y="22" text-anchor="middle" class="ttl">R63 MIDLINE posterior over LA-CORE hypothesis space</text>
+
+      <!-- plot area: x 80..760, y 60..340 -->
+      <!-- gridlines at 0,10,20,30,40,50,60% -->
+      <!-- y_max = 60% -->
+      <!-- scale: 60% => 280 px (y=60 top, y=340 bottom) -->
+      <g>
+        <line class="grid" x1="80"  y1="60"  x2="760" y2="60"/>
+        <line class="grid" x1="80"  y1="106" x2="760" y2="106"/>
+        <line class="grid" x1="80"  y1="153" x2="760" y2="153"/>
+        <line class="grid" x1="80"  y1="200" x2="760" y2="200"/>
+        <line class="grid" x1="80"  y1="246" x2="760" y2="246"/>
+        <line class="grid" x1="80"  y1="293" x2="760" y2="293"/>
+        <line class="axis" x1="80"  y1="340" x2="760" y2="340"/>
+        <line class="axis" x1="80"  y1="60"  x2="80"  y2="340"/>
+
+        <!-- y-axis labels -->
+        <text x="72" y="64"  text-anchor="end" class="lbl">60%</text>
+        <text x="72" y="110" text-anchor="end" class="lbl">50%</text>
+        <text x="72" y="157" text-anchor="end" class="lbl">40%</text>
+        <text x="72" y="204" text-anchor="end" class="lbl">30%</text>
+        <text x="72" y="250" text-anchor="end" class="lbl">20%</text>
+        <text x="72" y="297" text-anchor="end" class="lbl">10%</text>
+        <text x="72" y="344" text-anchor="end" class="lbl">0%</text>
+
+        <!-- prior reference line at 13% (avg) is not directly meaningful; instead we mark 50% threshold -->
+        <line x1="80" y1="106" x2="760" y2="106" stroke="#a14545" stroke-width="1" stroke-dasharray="4,3"/>
+        <text x="755" y="100" text-anchor="end" class="lbl" fill="#a14545">50% majority threshold</text>
+      </g>
+
+      <!-- bars: 6 hypotheses, x positions ~ centred on intervals -->
+      <!-- region width 680 / 6 = ~113.3 per slot; bar width 70, centre at 80 + (i+0.5)*113.3 -->
+      <!-- y_top = 340 - p*(280/60) ; bottom y=340 -->
+      <!-- H_NEO       51.05% -> h = 51.05 * (280/60) = 238.23 -> y = 101.77 -->
+      <!-- H_TYR_AREAL 18.63% -> h = 86.94                          -> y = 253.06 -->
+      <!-- H_ANATOLIAN 18.81% -> h = 87.78                          -> y = 252.22 -->
+      <!-- H_ISOLATE    9.40% -> h = 43.87                          -> y = 296.13 -->
+      <!-- H_PREGREEK   1.29% -> h =  6.02                          -> y = 333.98 -->
+      <!-- H_OTHER      0.82% -> h =  3.83                          -> y = 336.17 -->
+
+      <g>
+        <!-- H_NEO -->
+        <rect class="bar-h_neo" x="102" y="102" width="70" height="238"/>
+        <text x="137" y="124" text-anchor="middle" class="pct">51.05%</text>
+        <text x="137" y="358" text-anchor="middle" class="lblb">H_NEO</text>
+        <text x="137" y="374" text-anchor="middle" class="lbl">Anatolian-Aegean</text>
+        <text x="137" y="388" text-anchor="middle" class="lbl">Neolithic substrate</text>
+
+        <!-- H_ANATOLIAN -->
+        <rect class="bar-h_anat" x="215" y="252" width="70" height="88"/>
+        <text x="250" y="266" text-anchor="middle" class="pct">18.81%</text>
+        <text x="250" y="358" text-anchor="middle" class="lblb">H_ANATOLIAN</text>
+        <text x="250" y="374" text-anchor="middle" class="lbl">Anatolian-area</text>
+        <text x="250" y="388" text-anchor="middle" class="lbl">substrate</text>
+
+        <!-- H_TYR_AREAL -->
+        <rect class="bar-h_tyr" x="328" y="253" width="70" height="87"/>
+        <text x="363" y="267" text-anchor="middle" class="pct">18.63%</text>
+        <text x="363" y="358" text-anchor="middle" class="lblb">H_TYR_AREAL</text>
+        <text x="363" y="374" text-anchor="middle" class="lbl">Tyrsenian-areal</text>
+        <text x="363" y="388" text-anchor="middle" class="lbl">genetic core</text>
+
+        <!-- H_ISOLATE -->
+        <rect class="bar-h_iso" x="441" y="296" width="70" height="44"/>
+        <text x="476" y="290" text-anchor="middle" class="pctd">9.40%</text>
+        <text x="476" y="358" text-anchor="middle" class="lblb">H_ISOLATE</text>
+        <text x="476" y="374" text-anchor="middle" class="lbl">genuine isolate</text>
+
+        <!-- H_PREGREEK -->
+        <rect class="bar-h_pg" x="554" y="334" width="70" height="6"/>
+        <text x="589" y="328" text-anchor="middle" class="pctd">1.29%</text>
+        <text x="589" y="358" text-anchor="middle" class="lblb">H_PREGREEK</text>
+        <text x="589" y="374" text-anchor="middle" class="lbl">Pre-Greek substrate</text>
+        <text x="589" y="388" text-anchor="middle" class="lbl">(Beekes-style)</text>
+
+        <!-- H_OTHER -->
+        <rect class="bar-h_oth" x="667" y="336" width="70" height="4"/>
+        <text x="702" y="330" text-anchor="middle" class="pctd">0.82%</text>
+        <text x="702" y="358" text-anchor="middle" class="lblb">H_OTHER</text>
+        <text x="702" y="374" text-anchor="middle" class="lbl">residual</text>
+      </g>
+
+      <!-- x-axis label -->
+      <text x="400" y="412" text-anchor="middle" class="lbl">Hypothesis (sorted by posterior probability)</text>
+
+      <!-- y-axis label rotated -->
+      <text transform="translate(20,200) rotate(-90)" text-anchor="middle" class="lbl">Posterior P(H | E)</text>
+    </svg>
+  </div>
+  <p class="svg-caption">
+    <strong>Figure 1.</strong> Posterior over six LA-CORE hypotheses under the DEFAULT prior, MIDLINE scenario.
+    H_NEO crosses the 50% majority threshold (51.05%) after R61's toponym-layer Pre-Greek evidence is folded in.
+    Source: <a href="https://github.com/senegrom/LinA/blob/master/analysis/bayesian_synthesis_r63.py"><code>analysis/bayesian_synthesis_r63.py</code></a>.
+  </p>
+
+  <h3>Cross-scenario comparison</h3>
+
+  <div class="svg-figure" role="img" aria-label="Side-by-side bar comparison of three scenario posteriors">
+    <svg viewBox="0 0 800 280" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+      <defs>
+        <style>
+          .gax { stroke: #c6d4e3; stroke-width: 1; fill: none; }
+          .glb { font: 10px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #6b6b70; }
+          .glbb { font: 11px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1d1d1f; font-weight: 600; }
+          .gpl { font: 9.5px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a4a4f; font-weight: 600; }
+          .gpw { font: 9.5px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #ffffff; font-weight: 600; }
+          .gttl { font: 12px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a4a4f; font-weight: 600; }
+          .b1 { fill: #1a5490; }
+          .b2 { fill: #4a7ab0; }
+          .b3 { fill: #7c9dc4; }
+          .b4 { fill: #b8c9dc; }
+        </style>
+      </defs>
+      <text x="400" y="18" text-anchor="middle" class="gttl">MIDLINE vs CONSERVATIVE vs GENEROUS (DEFAULT prior)</text>
+
+      <!-- three panels: x ranges 50-275, 290-515, 530-755; y 50-220 -->
+      <!-- y-max 55%; scale 170 px / 55 -->
+      <!-- helper: y(p) = 220 - p*(170/55) -->
+
+      <!-- ============================= MIDLINE ============================= -->
+      <g>
+        <text x="162" y="40" text-anchor="middle" class="glbb">MIDLINE</text>
+        <text x="162" y="54" text-anchor="middle" class="glb">modal H_NEO 51.05%</text>
+        <line class="gax" x1="50"  y1="220" x2="275" y2="220"/>
+        <line class="gax" x1="50"  y1="58"  x2="275" y2="58"/>
+        <line class="gax" x1="50"  y1="89"  x2="275" y2="89"/>
+        <line class="gax" x1="50"  y1="120" x2="275" y2="120"/>
+        <line class="gax" x1="50"  y1="151" x2="275" y2="151"/>
+        <line class="gax" x1="50"  y1="182" x2="275" y2="182"/>
+        <line class="gax" x1="50"  y1="58"  x2="50"  y2="220" stroke="#6b6b70" stroke-width="1"/>
+        <text x="45" y="62" text-anchor="end" class="glb">55%</text>
+        <text x="45" y="151" text-anchor="end" class="glb">25%</text>
+        <text x="45" y="223" text-anchor="end" class="glb">0%</text>
+
+        <!-- bars: 6 hyps, width 28 each; xstart 60, spacing 36 -->
+        <!-- H_NEO 51.05 h=157.79 y=62.21 -->
+        <rect class="b1" x="60"  y="62"  width="28" height="158"/>
+        <text x="74" y="58" text-anchor="middle" class="gpl">51</text>
+        <!-- H_ANATOLIAN 18.81 h=58.14 y=161.86 -->
+        <rect class="b2" x="96"  y="162" width="28" height="58"/>
+        <text x="110" y="158" text-anchor="middle" class="gpl">19</text>
+        <!-- H_TYR_AREAL 18.63 h=57.59 y=162.41 -->
+        <rect class="b2" x="132" y="162" width="28" height="58"/>
+        <text x="146" y="158" text-anchor="middle" class="gpl">19</text>
+        <!-- H_ISOLATE 9.40 h=29.05 y=190.95 -->
+        <rect class="b3" x="168" y="191" width="28" height="29"/>
+        <text x="182" y="187" text-anchor="middle" class="gpl">9</text>
+        <!-- H_PREGREEK 1.29 -->
+        <rect class="b4" x="204" y="216" width="28" height="4"/>
+        <text x="218" y="212" text-anchor="middle" class="gpl">1</text>
+        <!-- H_OTHER 0.82 -->
+        <rect class="b4" x="240" y="218" width="28" height="2"/>
+        <text x="254" y="214" text-anchor="middle" class="gpl">1</text>
+      </g>
+
+      <!-- ============================= CONSERVATIVE ============================= -->
+      <g>
+        <text x="402" y="40" text-anchor="middle" class="glbb">CONSERVATIVE</text>
+        <text x="402" y="54" text-anchor="middle" class="glb">modal H_ANATOLIAN 30.42%</text>
+        <line class="gax" x1="290" y1="220" x2="515" y2="220"/>
+        <line class="gax" x1="290" y1="58"  x2="515" y2="58"/>
+        <line class="gax" x1="290" y1="89"  x2="515" y2="89"/>
+        <line class="gax" x1="290" y1="120" x2="515" y2="120"/>
+        <line class="gax" x1="290" y1="151" x2="515" y2="151"/>
+        <line class="gax" x1="290" y1="182" x2="515" y2="182"/>
+        <line class="gax" x1="290" y1="58"  x2="290" y2="220" stroke="#6b6b70" stroke-width="1"/>
+
+        <!-- H_NEO 26.57 -->
+        <rect class="b1" x="300" y="138" width="28" height="82"/>
+        <text x="314" y="134" text-anchor="middle" class="gpl">27</text>
+        <!-- H_ANATOLIAN 30.42 -->
+        <rect class="b2" x="336" y="126" width="28" height="94"/>
+        <text x="350" y="122" text-anchor="middle" class="gpl">30</text>
+        <!-- H_TYR_AREAL 10.72 -->
+        <rect class="b2" x="372" y="187" width="28" height="33"/>
+        <text x="386" y="183" text-anchor="middle" class="gpl">11</text>
+        <!-- H_ISOLATE 29.53 -->
+        <rect class="b3" x="408" y="129" width="28" height="91"/>
+        <text x="422" y="125" text-anchor="middle" class="gpl">30</text>
+        <!-- H_PREGREEK 0.22 -->
+        <rect class="b4" x="444" y="219" width="28" height="1"/>
+        <text x="458" y="215" text-anchor="middle" class="gpl">0</text>
+        <!-- H_OTHER 2.54 -->
+        <rect class="b4" x="480" y="212" width="28" height="8"/>
+        <text x="494" y="208" text-anchor="middle" class="gpl">3</text>
+      </g>
+
+      <!-- ============================= GENEROUS ============================= -->
+      <g>
+        <text x="642" y="40" text-anchor="middle" class="glbb">GENEROUS</text>
+        <text x="642" y="54" text-anchor="middle" class="glb">modal H_NEO 48.47%</text>
+        <line class="gax" x1="530" y1="220" x2="755" y2="220"/>
+        <line class="gax" x1="530" y1="58"  x2="755" y2="58"/>
+        <line class="gax" x1="530" y1="89"  x2="755" y2="89"/>
+        <line class="gax" x1="530" y1="120" x2="755" y2="120"/>
+        <line class="gax" x1="530" y1="151" x2="755" y2="151"/>
+        <line class="gax" x1="530" y1="182" x2="755" y2="182"/>
+        <line class="gax" x1="530" y1="58"  x2="530" y2="220" stroke="#6b6b70" stroke-width="1"/>
+
+        <!-- H_NEO 48.47 h=149.82 y=70.18 -->
+        <rect class="b1" x="540" y="70"  width="28" height="150"/>
+        <text x="554" y="66" text-anchor="middle" class="gpl">48</text>
+        <!-- H_ANATOLIAN 8.16 -->
+        <rect class="b2" x="576" y="195" width="28" height="25"/>
+        <text x="590" y="191" text-anchor="middle" class="gpl">8</text>
+        <!-- H_TYR_AREAL 38.03 h=117.55 y=102.45 -->
+        <rect class="b2" x="612" y="102" width="28" height="118"/>
+        <text x="626" y="98" text-anchor="middle" class="gpl">38</text>
+        <!-- H_ISOLATE 1.40 -->
+        <rect class="b3" x="648" y="216" width="28" height="4"/>
+        <text x="662" y="212" text-anchor="middle" class="gpl">1</text>
+        <!-- H_PREGREEK 3.81 -->
+        <rect class="b4" x="684" y="208" width="28" height="12"/>
+        <text x="698" y="204" text-anchor="middle" class="gpl">4</text>
+        <!-- H_OTHER 0.13 -->
+        <rect class="b4" x="720" y="220" width="28" height="0.5"/>
+        <text x="734" y="216" text-anchor="middle" class="gpl">0</text>
+      </g>
+
+      <!-- shared x-axis label -->
+      <text x="74"  y="238" text-anchor="middle" class="glb">NEO</text>
+      <text x="110" y="238" text-anchor="middle" class="glb">ANA</text>
+      <text x="146" y="238" text-anchor="middle" class="glb">TYR</text>
+      <text x="182" y="238" text-anchor="middle" class="glb">ISO</text>
+      <text x="218" y="238" text-anchor="middle" class="glb">PG</text>
+      <text x="254" y="238" text-anchor="middle" class="glb">OTH</text>
+
+      <text x="314" y="238" text-anchor="middle" class="glb">NEO</text>
+      <text x="350" y="238" text-anchor="middle" class="glb">ANA</text>
+      <text x="386" y="238" text-anchor="middle" class="glb">TYR</text>
+      <text x="422" y="238" text-anchor="middle" class="glb">ISO</text>
+      <text x="458" y="238" text-anchor="middle" class="glb">PG</text>
+      <text x="494" y="238" text-anchor="middle" class="glb">OTH</text>
+
+      <text x="554" y="238" text-anchor="middle" class="glb">NEO</text>
+      <text x="590" y="238" text-anchor="middle" class="glb">ANA</text>
+      <text x="626" y="238" text-anchor="middle" class="glb">TYR</text>
+      <text x="662" y="238" text-anchor="middle" class="glb">ISO</text>
+      <text x="698" y="238" text-anchor="middle" class="glb">PG</text>
+      <text x="734" y="238" text-anchor="middle" class="glb">OTH</text>
+
+      <text x="400" y="266" text-anchor="middle" class="glb">Six hypotheses (NEO=H_NEO, ANA=H_ANATOLIAN, TYR=H_TYR_AREAL, ISO=H_ISOLATE, PG=H_PREGREEK, OTH=H_OTHER); y-axis 0&ndash;55%</text>
+    </svg>
+  </div>
+  <p class="svg-caption">
+    <strong>Figure 1b.</strong> Three-scenario comparison under the DEFAULT prior.
+    MIDLINE: H_NEO clear modal (51%); CONSERVATIVE: H_ANATOLIAN narrowly modal
+    (30%) with H_ISOLATE essentially tied (30%); GENEROUS: H_NEO modal (48%)
+    with H_TYR_AREAL runner-up (38%). H_PREGREEK never crosses 13% in any of
+    the 18 sensitivity cells.
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Scenario</th>
+        <th>Modal</th>
+        <th>P(modal)</th>
+        <th>Runner-up</th>
+        <th>P(runner-up)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>MIDLINE (DEFAULT prior)</td><td>H_NEO</td><td>51.05%</td><td>H_ANATOLIAN</td><td>18.81%</td></tr>
+      <tr><td>CONSERVATIVE</td><td>H_ANATOLIAN</td><td>30.42%</td><td>H_ISOLATE</td><td>29.53%</td></tr>
+      <tr><td>GENEROUS</td><td>H_NEO</td><td>48.47%</td><td>H_TYR_AREAL</td><td>38.03%</td></tr>
+      <tr><td>Modal-frequency over 18-cell matrix</td><td colspan="4">H_NEO 12/18 &middot; H_ANATOLIAN 3/18 &middot; H_ISOLATE 2/18 &middot; H_TYR_AREAL 1/18 &middot; H_PREGREEK 0/18 &middot; H_OTHER 0/18</td></tr>
+    </tbody>
+  </table>
+
+  <h3>R63 incremental update trace (MIDLINE)</h3>
+  <p>Each row shows the posterior after one further evidence piece is folded
+  into the ledger. The R58 baseline is reached after the
+  CH&ndash;LA continuity carryover; R63 adds the R61 toponym piece.</p>
+
+  <table>
+    <thead>
+      <tr><th>Step</th><th>H_NEO</th><th>H_ANATOLIAN</th><th>H_TYR_AREAL</th><th>H_ISOLATE</th><th>H_PREGREEK</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>prior</td><td>15.00%</td><td>22.00%</td><td>20.00%</td><td>20.00%</td><td>10.00%</td></tr>
+      <tr><td>R55 closest-family CLEAN-CORE</td><td>16.01%</td><td>26.83%</td><td>16.77%</td><td>15.24%</td><td>15.24%</td></tr>
+      <tr><td>R55 CLEAN vs HEAVY separation</td><td>18.97%</td><td>29.92%</td><td>7.01%</td><td>19.13%</td><td>18.06%</td></tr>
+      <tr><td>R57 Beekes markers absent</td><td>22.90%</td><td>36.12%</td><td>8.47%</td><td>23.09%</td><td>2.57%</td></tr>
+      <tr><td>R57 PG lexical absent CLEAN</td><td>23.21%</td><td>36.62%</td><td>8.58%</td><td>24.97%</td><td>1.04%</td></tr>
+      <tr><td>R57 HEAVY broadly Anatolian</td><td>26.14%</td><td>41.25%</td><td>6.65%</td><td>21.09%</td><td>0.95%</td></tr>
+      <tr><td>R57 PD-LA-CORE sister</td><td>24.28%</td><td>38.31%</td><td>6.17%</td><td>26.71%</td><td>0.88%</td></tr>
+      <tr><td>R49 H_TYR carryover</td><td>23.32%</td><td>40.47%</td><td>11.86%</td><td>20.53%</td><td>1.02%</td></tr>
+      <tr><td>R49 LA-CM areal-Aegean</td><td>31.62%</td><td>35.50%</td><td>17.02%</td><td>13.10%</td><td>0.98%</td></tr>
+      <tr><td>LB carryover</td><td>40.08%</td><td>30.00%</td><td>16.78%</td><td>11.06%</td><td>0.82%</td></tr>
+      <tr><td>CH-LA carryover (R58 baseline)</td><td>39.10%</td><td>27.02%</td><td>21.41%</td><td>10.79%</td><td>0.74%</td></tr>
+      <tr><td><strong>R61 toponym PG suffix</strong></td><td><strong>51.05%</strong></td><td><strong>18.81%</strong></td><td><strong>18.63%</strong></td><td><strong>9.40%</strong></td><td><strong>1.29%</strong></td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout">
+    <strong>Note on contingency.</strong> An earlier R39 framing (the LOOSE/STRICT
+    LB-continuity bifurcation; <a href="https://github.com/senegrom/LinA/blob/master/CONTINGENCY_R39.md"><code>CONTINGENCY_R39.md</code></a>)
+    showed that the project's headline was methodologically contingent on a
+    single coding choice. The R45 maximal-conservative envelope widened the
+    H_NEO range to [0.048%, 100%] with credible set {H_NEO, H_TYR, H_Isolate}.
+    R55&ndash;R63 then re-routed the H_TYR signal to the <em>contact layer</em>
+    rather than to the substrate itself. The values reported here are the
+    R63 reading <em>for LA-CORE specifically</em>; the full historical
+    contingency is preserved in <a href="https://github.com/senegrom/LinA/blob/master/FINDINGS.md"><code>FINDINGS.md</code></a>.
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- 3. TWO-LAYER + THREE-TIER MODEL                               -->
+<!-- ============================================================ -->
+<section id="model">
+  <h2 class="section"><span class="num">3.</span>The two-layer / three-tier model</h2>
+
+  <p>The corpus is read as three stratified layers stacked on a single substrate.
+  Layer&nbsp;1 (Tyrsenian-specific) and Layer&nbsp;2 (Anatolian-areal) are
+  distinguished by phonotactic profile, semantic class, site distribution, and
+  survival across the 1450&nbsp;BCE Mycenaean takeover. The three <em>tiers</em>
+  (toponym, phonotactic, lexical) capture how the substrate is preserved in
+  the corpus.</p>
+
+  <div class="svg-figure" role="img" aria-label="Diagram of two-layer contact stack over LA-CORE substrate with three preservation tiers">
+    <svg viewBox="0 0 800 460" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+      <defs>
+        <style>
+          .lbl-d  { font: 11px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a4a4f; }
+          .lbl-db { font: 12px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1d1d1f; font-weight: 600; }
+          .lbl-w  { font: 12px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #ffffff; font-weight: 600; }
+          .lbl-wb { font: 13px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #ffffff; font-weight: 700; }
+          .lbl-mt { font: 10px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #6b6b70; font-style: italic; }
+          .lbl-tier { font: 11px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1a5490; font-weight: 600; }
+          .arr    { stroke: #6b6b70; stroke-width: 1.2; fill: none; marker-end: url(#arrowhead); }
+        </style>
+        <marker id="arrowhead" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+          <path d="M0,0 L8,4 L0,8 z" fill="#6b6b70"/>
+        </marker>
+      </defs>
+
+      <!-- title -->
+      <text x="400" y="22" text-anchor="middle" class="lbl-db">LA-CORE substrate + two contact layers + three preservation tiers</text>
+
+      <!-- LAYER 2 (top) Anatolian-areal -->
+      <rect x="120" y="50" width="560" height="55" fill="#7c9dc4" stroke="#5a82a8" stroke-width="1" rx="3"/>
+      <text x="140" y="73" class="lbl-wb">Layer 2 &mdash; Anatolian-areal (sanctuary)</text>
+      <text x="140" y="92" class="lbl-w">SA-SA-RA family &middot; JA-SA-SA-RA-ME &middot; tabarna-shaped admin titles</text>
+      <text x="660" y="73" class="lbl-w" text-anchor="end">survives into Eteocretan</text>
+      <text x="660" y="92" class="lbl-w" text-anchor="end">~ Hurro-Hittite ishasara-ma</text>
+
+      <!-- LAYER 1 Tyrsenian-specific -->
+      <rect x="120" y="115" width="560" height="55" fill="#4a7ab0" stroke="#345a8a" stroke-width="1" rx="3"/>
+      <text x="140" y="138" class="lbl-wb">Layer 1 &mdash; Tyrsenian-specific (palatial scribal)</text>
+      <text x="140" y="157" class="lbl-w">SI-KA &middot; MA-RU &middot; A-TA-RE (R44 STRICT survivors; n=134 HEAVY)</text>
+      <text x="660" y="138" class="lbl-w" text-anchor="end">lost at LMIB collapse</text>
+      <text x="660" y="157" class="lbl-w" text-anchor="end">c. 1450 BCE</text>
+
+      <!-- LA-CORE substrate -->
+      <rect x="120" y="180" width="560" height="105" fill="#1a5490" stroke="#0d365e" stroke-width="1.5" rx="3"/>
+      <text x="140" y="208" class="lbl-wb">LA-CORE &mdash; substrate language (n = 620 lexemes)</text>
+      <text x="140" y="230" class="lbl-w">5-vowel /a, i, u/ core with /e, o/ marginal &middot; single voiceless stop series &middot; phonemic /q/</text>
+      <text x="140" y="248" class="lbl-w">87.9% CV syllables &middot; mean word length 5.41 phonemes</text>
+      <text x="140" y="266" class="lbl-w">6 morphological cases (-SI, -TI, -NA STRICT &middot; -TE, -RE LOOSE)</text>
+      <text x="660" y="208" class="lbl-w" text-anchor="end">R63 MIDLINE:</text>
+      <text x="660" y="230" class="lbl-w" text-anchor="end">H_NEO 51%</text>
+      <text x="660" y="248" class="lbl-w" text-anchor="end">H_ANATOLIAN 19%</text>
+      <text x="660" y="266" class="lbl-w" text-anchor="end">H_TYR_AREAL 19%</text>
+
+      <!-- Underline: aDNA + archaeological continuity -->
+      <text x="400" y="305" text-anchor="middle" class="lbl-mt">aDNA: 79% Anatolian-Neolithic Farmer ancestry in pre-1450 Crete (Lazaridis 2017; Skourtanioti 2023)</text>
+
+      <!-- THREE TIERS BELOW -->
+      <text x="400" y="335" text-anchor="middle" class="lbl-db">Three preservation tiers (how the substrate surfaces)</text>
+
+      <!-- tier 1: toponym -->
+      <rect x="60" y="350" width="220" height="80" fill="#e8eef5" stroke="#c6d4e3" stroke-width="1" rx="3"/>
+      <text x="70" y="368" class="lbl-tier">Tier T1 &middot; Toponym</text>
+      <text x="70" y="385" class="lbl-d">52 LA toponyms; 67.3% with</text>
+      <text x="70" y="400" class="lbl-d">Pre-Greek suffix; BF=1.88e+05</text>
+      <text x="70" y="418" class="lbl-d">PA-I-TO, KU-NI-SU, DI-KI-TE</text>
+
+      <!-- tier 2: phonotactic -->
+      <rect x="290" y="350" width="220" height="80" fill="#e8eef5" stroke="#c6d4e3" stroke-width="1" rx="3"/>
+      <text x="300" y="368" class="lbl-tier">Tier T2 &middot; Phonotactic</text>
+      <text x="300" y="385" class="lbl-d">PreGreek closest by composite</text>
+      <text x="300" y="400" class="lbl-d">distance 0.346 (aggregate)</text>
+      <text x="300" y="418" class="lbl-d">12 Beekes markers absent</text>
+
+      <!-- tier 3: lexical -->
+      <rect x="520" y="350" width="220" height="80" fill="#e8eef5" stroke="#c6d4e3" stroke-width="1" rx="3"/>
+      <text x="530" y="368" class="lbl-tier">Tier T3 &middot; Lexical</text>
+      <text x="530" y="385" class="lbl-d">6.5x enriched vs Beekes</text>
+      <text x="530" y="400" class="lbl-d">glossary but NOT BH-FDR sig.</text>
+      <text x="530" y="418" class="lbl-d">substratum-loss pattern</text>
+
+      <!-- arrows from substrate down to tiers -->
+      <path class="arr" d="M 200 286 L 170 350"/>
+      <path class="arr" d="M 400 286 L 400 350"/>
+      <path class="arr" d="M 600 286 L 630 350"/>
+
+      <!-- legend marker for survival -->
+      <text x="400" y="448" text-anchor="middle" class="lbl-mt">arrows: substrate-survival channels into the surface corpus</text>
+    </svg>
+  </div>
+  <p class="svg-caption">
+    <strong>Figure 2.</strong> Schematic of the converged model. LA-CORE is the substrate language;
+    Layer&nbsp;1 and Layer&nbsp;2 are two distinct contact streams stacked above it. The three tiers
+    (toponym, phonotactic, lexical) describe how the substrate is preserved in the corpus &mdash;
+    decisive at the toponym level, aggregate at the phonotactic level, and sub-FDR at the lexical level.
+    Diagram synthesised from
+    <a href="https://github.com/senegrom/LinA/blob/master/analysis/la_core_extraction.py"><code>la_core_extraction.py</code></a> (R55),
+    <a href="https://github.com/senegrom/LinA/blob/master/analysis/la_core_phonotactic_signature.py"><code>la_core_phonotactic_signature.py</code></a> (R58),
+    <a href="https://github.com/senegrom/LinA/blob/master/analysis/cretan_toponym_pregreek.py"><code>cretan_toponym_pregreek.py</code></a> (R61), and
+    <a href="https://github.com/senegrom/LinA/blob/master/analysis/layer2_anatolian_enumeration.py"><code>layer2_anatolian_enumeration.py</code></a> (R61).
+  </p>
+</section>
+
+<!-- ============================================================ -->
+<!-- 4. CATALOG SECTIONS                                           -->
+<!-- ============================================================ -->
+<section id="catalog">
+  <h2 class="section"><span class="num">4.</span>LA-CORE feature catalog</h2>
+  <p>The catalog summarises LA-CORE under six headings plus a Confidence Ledger.
+  Full text in
+  <a href="https://github.com/senegrom/LinA/blob/master/analysis/la_core_feature_catalog_results.txt"><code>analysis/la_core_feature_catalog_results.txt</code></a>
+  (~4,200 words).</p>
+
+  <!-- ============== PHONOLOGY ============== -->
+  <details class="section-card">
+    <summary>A &middot; Phonology <span class="sub">vowel/consonant inventory, syllable structure, markers</span></summary>
+    <div class="body">
+      <h3>A.1 Vowel inventory</h3>
+      <table>
+        <thead><tr><th>Phoneme</th><th>LA-CORE freq.</th><th>Status</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr><td>/a/</td><td>0.422</td><td>Core</td><td>Dominant; ~40% of vocalic positions</td></tr>
+          <tr><td>/i/</td><td>0.243</td><td>Core</td><td>High front; ~24%</td></tr>
+          <tr><td>/u/</td><td>0.180</td><td>Core</td><td>High rounded; ~18%</td></tr>
+          <tr><td>/e/</td><td>0.121</td><td>Marginal</td><td>~12%; concentrated in suffixes & loans</td></tr>
+          <tr><td>/o/</td><td>0.034</td><td>Marginal</td><td>&lt;4%; non-native distribution</td></tr>
+        </tbody>
+      </table>
+      <p>Three-core-vowel system /a, i, u/ with /e, o/ as marginal phonemes; the
+      /a/-skew is ~1.3&times; a balanced 5-vowel IE system. Matches Beekes'
+      Pre-Greek typological profile at the family-resemblance level (R55,
+      composite distance 0.346) but not at the diagnostic-marker level (R57).</p>
+
+      <h3>A.2 Consonant inventory</h3>
+      <table>
+        <thead><tr><th>Manner / Place</th><th>Labial</th><th>Dental</th><th>Velar</th><th>Uvular</th><th>Note</th></tr></thead>
+        <tbody>
+          <tr><td>Stop (voiceless)</td><td>p</td><td>t</td><td>k</td><td>q</td><td>Single series; no voicing contrast</td></tr>
+          <tr><td>Fricative</td><td>&mdash;</td><td>s, z</td><td>&mdash;</td><td>&mdash;</td><td></td></tr>
+          <tr><td>Nasal</td><td>m</td><td>n</td><td>&mdash;</td><td>&mdash;</td><td></td></tr>
+          <tr><td>Liquid (merged)</td><td>&mdash;</td><td>l/r</td><td>&mdash;</td><td>&mdash;</td><td>Single rhotic</td></tr>
+          <tr><td>Semivowel</td><td>w</td><td>j</td><td>&mdash;</td><td>&mdash;</td><td></td></tr>
+        </tbody>
+      </table>
+      <p>Frequencies (R58): /r/ 0.144, /t/ 0.119, /d/ 0.117, /k/ 0.113, /s/ 0.108,
+      /p/ 0.086, /m/ 0.085, /j/ 0.082, /n/ 0.080, /q/ 0.030, /w/ 0.024, /z/ 0.013.
+      The phonemic /q/ (Q-series QA/QE/QI/QO) and the /s/&ndash;/z/ split (ZA/ZE/ZO)
+      both triangulate HIGH-confidence in R52.</p>
+
+      <h3>A.3 Syllable structure</h3>
+      <p>Linear A is a (C)V syllabary &mdash; 87.9% CV, 12.0% V-only, 0.06% VV.
+      No codas, no clusters as written. Mean syllable length 2.88 per word;
+      per-phoneme word length 5.41 (median 5.0, &sigma;&nbsp;=&nbsp;2.15).</p>
+
+      <h3>A.5 Phonotactic markers (R57)</h3>
+      <p>The 12 Beekes diagnostic Pre-Greek markers are <em>absent</em> in
+      LA-CORE word-internal position. They <em>are</em> elevated in the
+      HEAVY-Tyrsenian stratum (-nth-/-nd- at 7.5%, -ssos at 5.2%, geminate-repeats
+      at 8.2%) and decisively present at the toponym layer (R61 BF=1.88e+05).
+      This stratification is the empirical core of the R55&ndash;R63 model.</p>
+    </div>
+  </details>
+
+  <!-- ============== MORPHOLOGY ============== -->
+  <details class="section-card">
+    <summary>B &middot; Morphology <span class="sub">case system, prefixes, suffixes, libation formula</span></summary>
+    <div class="body">
+      <h3>B.1 Nominal case system</h3>
+      <table>
+        <thead><tr><th>#</th><th>Case</th><th>Suffix</th><th>Function</th><th>Stems</th><th>STRICT</th><th>Confidence</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>Absolutive</td><td>&minus;&Oslash;</td><td>subject / citation</td><td>&mdash;</td><td>&mdash;</td><td class="conf-high">HIGH</td></tr>
+          <tr><td>2</td><td>Pertinentive</td><td>-SI</td><td>"for/of"; dedicatee</td><td>28</td><td>PASS</td><td class="conf-high">HIGH</td></tr>
+          <tr><td>3</td><td>Locative</td><td>-TI</td><td>"at/in"; static loc.</td><td>40</td><td>PASS</td><td class="conf-high">HIGH</td></tr>
+          <tr><td>4</td><td>Pertinentive II</td><td>-NA</td><td>"of"; adjectival</td><td>45</td><td>PASS</td><td class="conf-high">HIGH</td></tr>
+          <tr><td>5</td><td>Allative</td><td>-TE</td><td>"to/toward"; motion</td><td>44</td><td>FAIL</td><td class="conf-mod">MODERATE</td></tr>
+          <tr><td>6</td><td>Dative / Gen II</td><td>-RE</td><td>"to/of"; second dat.</td><td>44</td><td>FAIL</td><td class="conf-mod">MODERATE</td></tr>
+        </tbody>
+      </table>
+      <p>STRICT criterion: (a) attested on &ge;5 stems; (b) Etruscan correspondence
+      directly attested; (c) sound rule regular; (d) semantic match exact;
+      (e) paradigmatic alternation on shared stem. The three STRICT survivors
+      cognate directly to Etruscan -si, -thi, -na; Bayes factor INHERITED-vs-BORROWED
+      ~9.0 (R44).</p>
+
+      <h3>B.2 Form A / Form B alternation (libation formula)</h3>
+      <table>
+        <thead><tr><th>Position</th><th>Form A</th><th>Form B</th></tr></thead>
+        <tbody>
+          <tr><td>Theonymic case</td><td>-JA</td><td>-E</td></tr>
+          <tr><td>Dedicatory case</td><td>-SI</td><td>-TI</td></tr>
+          <tr><td>Closing clitic</td><td>-MA</td><td>-MI-NA</td></tr>
+        </tbody>
+      </table>
+      <p>100% correlation across positions (c_libation_formula.py, R29); Form A =
+      pertinentive/dedicatory ("FOR&nbsp;X"), Form B = locative ("AT&nbsp;X").
+      Statistically underpowered (single-digit attestations per cell).</p>
+
+      <h3>B.4&ndash;B.8 Other categories</h3>
+      <ul class="tight">
+        <li><strong>Definiteness/vocative prefix:</strong> JA- / A- (allomorphs) on theonyms;
+            JA-SA-SA-RA "the/O Lady", JA-DI-KI-TU "(of) Mt. Dikte".</li>
+        <li><strong>Pronominal enclitics:</strong> -ME 3sg "she/her" (16+ attestations on
+            JA-SA-SA-RA-ME), -MA variant, -MI-NA compound.</li>
+        <li><strong>Demonstratives:</strong> A-TA "this" (cf. Etruscan <em>ita</em>), TA-NA "that".</li>
+        <li><strong>Verbal morphology</strong> is the weakest subsystem; only TU-RU-SA
+            (~Etr <em>turuce</em>) attaches a -KE marker at T4 confidence. No verbal
+            paradigm recovered.</li>
+        <li><strong>Derivational suffixes:</strong> -JA (agent), -NU (clan/personnel),
+            -RE (person/dative-like), -RA (stem extension), -RO/-RU (nominaliser),
+            -NE (definite/nominalised), -NI (locative-fossil), -I (fossilised locative).</li>
+      </ul>
+    </div>
+  </details>
+
+  <!-- ============== LEXICON ============== -->
+  <details class="section-card">
+    <summary>C &middot; Lexicon <span class="sub">accounting, ritual, contact-layer borrowings, fractions</span></summary>
+    <div class="body">
+      <h3>C.1 Core vocabulary (T1-confirmed)</h3>
+      <table>
+        <thead><tr><th>Item</th><th>Reading</th><th>Class</th><th>Confidence</th></tr></thead>
+        <tbody>
+          <tr><td>KU-RO</td><td>total</td><td>admin</td><td class="conf-high">CONFIRMED (arithmetic)</td></tr>
+          <tr><td>PO-TO-KU-RO</td><td>grand total</td><td>admin</td><td class="conf-high">CONFIRMED</td></tr>
+          <tr><td>KI-RO</td><td>deficit / owed</td><td>admin</td><td class="conf-high">CONFIRMED</td></tr>
+          <tr><td>JA-SA-SA-RA-ME</td><td>"O Lady, she"</td><td>ritual</td><td class="conf-high">CONFIRMED (T1)</td></tr>
+          <tr><td>I-DA-MA-TE</td><td>"Mother of Ida"</td><td>theonym</td><td class="conf-high">CONFIRMED (T1)</td></tr>
+          <tr><td>DA-MA-TE</td><td>"Mother-Goddess" (proto-Demeter)</td><td>theonym</td><td class="conf-high">CONFIRMED (T1)</td></tr>
+          <tr><td>PA-I-TO</td><td>Phaistos</td><td>toponym</td><td class="conf-high">CONFIRMED</td></tr>
+          <tr><td>KU-NI-SU</td><td>Knossos (tentative)</td><td>toponym</td><td class="conf-high">CONFIRMED</td></tr>
+          <tr><td>SU-KI-RI-TA</td><td>Sybrita</td><td>toponym</td><td class="conf-high">CONFIRMED</td></tr>
+          <tr><td>SE-TO-I-JA</td><td>Setoia / Sitia</td><td>toponym</td><td class="conf-high">CONFIRMED</td></tr>
+          <tr><td>DI-KI-TE</td><td>Mt. Dikte</td><td>toponym</td><td class="conf-high">CONFIRMED</td></tr>
+          <tr><td>I-DA</td><td>Mt. Ida</td><td>toponym</td><td class="conf-high">CONFIRMED</td></tr>
+          <tr><td>KU-DO-NI</td><td>Kydonia / Chania</td><td>toponym</td><td class="conf-high">CONFIRMED</td></tr>
+        </tbody>
+      </table>
+
+      <h3>C.2 Layer-1 Tyrsenian borrowings (palatial contact, lost 1450 BCE)</h3>
+      <table>
+        <thead><tr><th>LA item</th><th>Gloss</th><th>Etruscan cognate</th><th>Audit</th></tr></thead>
+        <tbody>
+          <tr><td>SI-KA</td><td>inscribed / written</td><td>zic-a</td><td class="conf-mod">STRICT-PASS</td></tr>
+          <tr><td>MA-RU</td><td>priest-magistrate</td><td>maru (Lemnian maras)</td><td class="conf-mod">STRICT-PASS</td></tr>
+          <tr><td>A-TA-RE</td><td>building / temple</td><td>athre</td><td class="conf-mod">STRICT-PASS</td></tr>
+          <tr><td>MU-RU</td><td>dedicated / votive</td><td>mulu</td><td class="conf-low">LOOSE only</td></tr>
+          <tr><td>A-I</td><td>god</td><td>ais</td><td class="conf-low">LOOSE only</td></tr>
+          <tr><td>KA-PA</td><td>container / granary</td><td>*capa (reconstructed)</td><td class="conf-low">LOOSE only</td></tr>
+        </tbody>
+      </table>
+
+      <h3>C.3 Layer-2 Anatolian-areal (sanctuary survival)</h3>
+      <p>The SA-SA-RA-ME family (JA-SA-SA-RA-ME 16+ attestations) is cognate
+      to Anatolian <em>ishasara-ma</em> "the Lady". Tabarna-shaped administrative
+      titles, the NA-SI ending (9 stems in HEAVY), and U-NA-KA-NA-SI fit
+      the Anatolian-style construction. This stratum SURVIVES into LM-III
+      sanctuary contexts and Eteocretan, asymmetric to Layer&nbsp;1's loss.</p>
+
+      <h3>C.6 Numerical notation</h3>
+      <p>Decimal positional integers (attested 1&ndash;9999); sexagesimal
+      fractions per Corazza et al. (2020), 17+ distinct signs (1/2, 1/3, 1/4,
+      1/5, 1/6, 1/8, 1/10, 1/16, 1/20, 2/3, 3/4, 3/8, 5/8, 2/5, 3/10, ...).
+      Composite quantities INT+FRAC. Arithmetic verification on HT 85a, HT 9a-b,
+      HT 117, HT 13.</p>
+    </div>
+  </details>
+
+  <!-- ============== SYLLABARY ============== -->
+  <details class="section-card">
+    <summary>D &middot; Syllabary <span class="sub">~78 signs; 51 HIGH-confidence; 27 A-only LOW</span></summary>
+    <div class="body">
+      <p>Total inventory ~78 phonetic signs (R52 triangulation). 51 read at
+      P(top1)&nbsp;&ge;&nbsp;0.95 and H&nbsp;&lt;&nbsp;1.0 bits (HIGH band);
+      27 A-only signs sit at the syllabic-uniform prior (P=0.020, H=5.672) and
+      remain LOW.</p>
+
+      <h3>D.2 Consensus phonetic values (HIGH band)</h3>
+      <table>
+        <thead><tr><th>Row</th><th>Signs (AB# = phon.)</th></tr></thead>
+        <tbody>
+          <tr><td>a-row</td><td>AB08 A, AB01 DA, AB57 JA, AB77 KA, AB80 MA, AB06 NA, AB03 PA, AB16 QA, AB60 RA, AB31 SA, AB59 TA, AB54 WA, AB17 ZA</td></tr>
+          <tr><td>e-row</td><td>AB38 E, AB45 DE, AB46 JE, AB44 KE, AB13 ME, AB24 NE, AB04 TE, AB75 WE, AB78 QE, AB74 ZE, AB27 RE, AB09 SE</td></tr>
+          <tr><td>i-row</td><td>AB28 I, AB07 DI, AB67 KI, AB73 MI, AB30 NI, AB39 PI, AB21 QI, AB53 RI, AB41 SI, AB37 TI, AB40 WI</td></tr>
+          <tr><td>o-row</td><td>AB61 O, AB70 KO, AB02 RO, AB11 PO, AB05 TO, AB20 ZO</td></tr>
+          <tr><td>u-row</td><td>AB10 U, AB51 DU, AB81 KU, AB23 MU, AB55 NU, AB50 PU, AB26 RU, AB58 SU, AB69 TU</td></tr>
+        </tbody>
+      </table>
+
+      <h3>D.4 A-only signs (LOW confidence)</h3>
+      <pre>A301 A302 A303 A304 A305 A306 A307 A308 A309 A310 A311 A312 A313
+A314 A315 A316 A317 A318 A319 A320 A321 A322 A323 A325 A326 A328 A329</pre>
+      <p>27 signs with no LB/CH/CM counterpart. Some likely logograms; others
+      may be allographs. The high-frequency *301 (290+ attestations; 4th
+      most frequent in the corpus) is the strongest candidate for an
+      unrecovered phonetic value (probably "JO" on distributional grounds; T4).</p>
+    </div>
+  </details>
+
+  <!-- ============== ONOMASTICS ============== -->
+  <details class="section-card">
+    <summary>E &middot; Onomastics <span class="sub">52 toponyms (R61); theonyms; personal names</span></summary>
+    <div class="body">
+      <h3>E.1 Toponyms with Pre-Greek suffix (R61, n=52)</h3>
+      <table>
+        <thead><tr><th>Suffix</th><th>Rate</th><th>Examples</th></tr></thead>
+        <tbody>
+          <tr><td>-nthos</td><td rowspan="3">34.6% diagnostic</td><td>PA-I-TO Phaistos, RU-KI-TO Lyttos, KU-TA-TO Kytaistos, WI-NA-TO Inatos, RA-SU-TO Lasithi</td></tr>
+          <tr><td>-ssos</td><td>KU-NI-SU Knossos, KO-NO-SO (variant), A-MI-NI-SO Amnisos, TU-RI-SO Tylissos</td></tr>
+          <tr><td>-nda</td><td>SU-KI-RI-TA Sybrita, MA-KA-I-TA, A-RI-NI-TA, RI-KA-TA Lyktada, DA-RI-DA</td></tr>
+          <tr><td>-nthe</td><td>included above</td><td>DI-KI-TE Dikte, MI-NU-TE</td></tr>
+          <tr><td>-ia / -na / -ne</td><td>23.1% semi-diagnostic</td><td>SE-TO-I-JA, KU-DO-NI-JA, KI-RE-TA-NA Gortyna</td></tr>
+          <tr><td>-nos / -ros</td><td>9.6% low</td><td>U-TA-NO Itanos, RI-JO-NO Rhion</td></tr>
+        </tbody>
+      </table>
+      <p>BF(any-PG) = 1.88&times;10<sup>5</sup> &middot; 14/20 LA&harr;Greek pairs &gt; 99th pct null.</p>
+
+      <h3>E.2 Theonyms</h3>
+      <ul class="tight">
+        <li><strong>JA-SA-SA-RA-ME</strong> "the Lady, she" &mdash; 16+ ritual objects; T1.</li>
+        <li><strong>I-DA-MA-TE</strong> "Mother of Ida" &mdash; ARZf1, ARZf2; T1.</li>
+        <li><strong>DA-MA-TE</strong> "Mother-Goddess" &mdash; KYZa2; proto-Demeter; T1.</li>
+        <li><strong>*301-WA-JA</strong> theonymic element &mdash; 290+ x sign 301; T2.</li>
+        <li><strong>A-TA-NA</strong> Athena (?) &mdash; ZA 9 + LB a-ta-na-po-ti-ni-ja; T4.</li>
+      </ul>
+
+      <h3>E.3 Personal names</h3>
+      <p>Functional tier: KI-DA-RO, KU-PA<sub>3</sub>-NU, DA-RE, MA-DI, SA-RU,
+      DA-RI-DA, PA-JA-RE. Personal names show -RE, -RU, -NU, -RO stems and
+      ~30% bear -SI pertinentive in dedicatory contexts.</p>
+    </div>
+  </details>
+
+  <!-- ============== SYNTAX ============== -->
+  <details class="section-card">
+    <summary>F &middot; Syntax <span class="sub">libation formula, admin tablet template, NP order</span></summary>
+    <div class="body">
+      <h3>F.1 Libation formula template (VSO ritual)</h3>
+      <p>Template: [DEMONSTRATIVE] + [THEONYM] + [VERB] + [PERTINENTIVE-OBJECT].</p>
+      <p>Worked example (IO Za 2, fullest attestation), morphologically parsed:</p>
+
+      <div class="svg-figure" role="img" aria-label="Morphological parse diagram of the IOZa2 libation formula">
+        <svg viewBox="0 0 800 320" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+          <defs>
+            <style>
+              .wbox  { fill: #1a5490; stroke: #0d365e; stroke-width: 1; }
+              .wtxt  { font: 13px "SF Mono", "Cascadia Mono", "Roboto Mono", Consolas, monospace; fill: #ffffff; font-weight: 700; }
+              .mbox  { fill: #e8eef5; stroke: #c6d4e3; stroke-width: 1; }
+              .mtxt  { font: 11px "SF Mono", "Cascadia Mono", "Roboto Mono", Consolas, monospace; fill: #1a5490; font-weight: 700; }
+              .mlbl  { font: 9.5px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a4a4f; }
+              .gloss { font: 10.5px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1d1d1f; font-style: italic; }
+              .sep   { stroke: #c6d4e3; stroke-width: 1; }
+              .pos   { font: 10px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #6b6b70; font-weight: 600; }
+            </style>
+          </defs>
+
+          <!-- title -->
+          <text x="400" y="20" text-anchor="middle" class="pos">Libation-formula parse &mdash; IO Za 2 (Iouktas, fullest attestation)</text>
+
+          <!-- WORDS row (centred boxes) -->
+          <!-- 6 word boxes: x widths and starts -->
+          <!-- W1 A-TA-I-*301-WA-JA      (140w) -->
+          <!-- W2 JA-DI-KI-TU           (110w) -->
+          <!-- W3 JA-SA-SA-RA-ME        (130w) -->
+          <!-- W4 U-NA-KA-NA-SI         (130w) -->
+          <!-- W5 I-PI-NA-MA            (110w) -->
+          <!-- W6 SI-RU-TE              (100w) -->
+          <!-- starts: 20, 175, 300, 445, 590, 715 (total ~720) -->
+
+          <!-- POS row -->
+          <g>
+            <text x="90"  y="48" text-anchor="middle" class="pos">SUBJ (theonym + Form-A)</text>
+            <text x="230" y="48" text-anchor="middle" class="pos">OBJ (deity + obl.)</text>
+            <text x="365" y="48" text-anchor="middle" class="pos">SUBJ2 (Lady + 3sg)</text>
+            <text x="510" y="48" text-anchor="middle" class="pos">VERB (Pert.)</text>
+            <text x="645" y="48" text-anchor="middle" class="pos">LOC (PREP + N)</text>
+            <text x="765" y="48" text-anchor="middle" class="pos">LOC (All.)</text>
+          </g>
+
+          <!-- Word boxes -->
+          <rect class="wbox" x="20"  y="58" width="140" height="34" rx="3"/>
+          <text x="90"  y="80" text-anchor="middle" class="wtxt">A-TA-I-*301-WA-JA</text>
+
+          <rect class="wbox" x="175" y="58" width="110" height="34" rx="3"/>
+          <text x="230" y="80" text-anchor="middle" class="wtxt">JA-DI-KI-TU</text>
+
+          <rect class="wbox" x="300" y="58" width="130" height="34" rx="3"/>
+          <text x="365" y="80" text-anchor="middle" class="wtxt">JA-SA-SA-RA-ME</text>
+
+          <rect class="wbox" x="445" y="58" width="130" height="34" rx="3"/>
+          <text x="510" y="80" text-anchor="middle" class="wtxt">U-NA-KA-NA-SI</text>
+
+          <rect class="wbox" x="590" y="58" width="110" height="34" rx="3"/>
+          <text x="645" y="80" text-anchor="middle" class="wtxt">I-PI-NA-MA</text>
+
+          <rect class="wbox" x="715" y="58" width="80" height="34" rx="3"/>
+          <text x="755" y="80" text-anchor="middle" class="wtxt">SI-RU-TE</text>
+
+          <!-- Morpheme breakdown row -->
+          <!-- Vertical drop lines from word boxes -->
+          <line class="sep" x1="90"  y1="92" x2="90"  y2="110"/>
+          <line class="sep" x1="230" y1="92" x2="230" y2="110"/>
+          <line class="sep" x1="365" y1="92" x2="365" y2="110"/>
+          <line class="sep" x1="510" y1="92" x2="510" y2="110"/>
+          <line class="sep" x1="645" y1="92" x2="645" y2="110"/>
+          <line class="sep" x1="755" y1="92" x2="755" y2="110"/>
+
+          <!-- Morpheme boxes (one row): each word splits into 2-4 morphemes -->
+          <!-- W1: A-TA- + I- + *301-WA- + -JA -->
+          <rect class="mbox" x="22"  y="110" width="32" height="22" rx="2"/>
+          <text x="38" y="125" text-anchor="middle" class="mtxt">A-TA-</text>
+          <rect class="mbox" x="56"  y="110" width="22" height="22" rx="2"/>
+          <text x="67" y="125" text-anchor="middle" class="mtxt">I-</text>
+          <rect class="mbox" x="80"  y="110" width="46" height="22" rx="2"/>
+          <text x="103" y="125" text-anchor="middle" class="mtxt">*301-WA</text>
+          <rect class="mbox" x="128" y="110" width="30" height="22" rx="2"/>
+          <text x="143" y="125" text-anchor="middle" class="mtxt">-JA</text>
+
+          <!-- W2: JA- + DI-KI-TU -->
+          <rect class="mbox" x="177" y="110" width="28" height="22" rx="2"/>
+          <text x="191" y="125" text-anchor="middle" class="mtxt">JA-</text>
+          <rect class="mbox" x="207" y="110" width="76" height="22" rx="2"/>
+          <text x="245" y="125" text-anchor="middle" class="mtxt">DI-KI-TU</text>
+
+          <!-- W3: JA- + SA-SA-RA + -ME -->
+          <rect class="mbox" x="302" y="110" width="28" height="22" rx="2"/>
+          <text x="316" y="125" text-anchor="middle" class="mtxt">JA-</text>
+          <rect class="mbox" x="332" y="110" width="68" height="22" rx="2"/>
+          <text x="366" y="125" text-anchor="middle" class="mtxt">SA-SA-RA</text>
+          <rect class="mbox" x="402" y="110" width="26" height="22" rx="2"/>
+          <text x="415" y="125" text-anchor="middle" class="mtxt">-ME</text>
+
+          <!-- W4: U-NA- + KA-NA + -SI -->
+          <rect class="mbox" x="447" y="110" width="40" height="22" rx="2"/>
+          <text x="467" y="125" text-anchor="middle" class="mtxt">U-NA-</text>
+          <rect class="mbox" x="489" y="110" width="50" height="22" rx="2"/>
+          <text x="514" y="125" text-anchor="middle" class="mtxt">KA-NA</text>
+          <rect class="mbox" x="541" y="110" width="32" height="22" rx="2"/>
+          <text x="557" y="125" text-anchor="middle" class="mtxt">-SI</text>
+
+          <!-- W5: I- + PI-NA + -MA -->
+          <rect class="mbox" x="592" y="110" width="22" height="22" rx="2"/>
+          <text x="603" y="125" text-anchor="middle" class="mtxt">I-</text>
+          <rect class="mbox" x="616" y="110" width="46" height="22" rx="2"/>
+          <text x="639" y="125" text-anchor="middle" class="mtxt">PI-NA</text>
+          <rect class="mbox" x="664" y="110" width="34" height="22" rx="2"/>
+          <text x="681" y="125" text-anchor="middle" class="mtxt">-MA</text>
+
+          <!-- W6: SI-RU + -TE -->
+          <rect class="mbox" x="717" y="110" width="46" height="22" rx="2"/>
+          <text x="740" y="125" text-anchor="middle" class="mtxt">SI-RU</text>
+          <rect class="mbox" x="765" y="110" width="28" height="22" rx="2"/>
+          <text x="779" y="125" text-anchor="middle" class="mtxt">-TE</text>
+
+          <!-- Morpheme labels row 1 -->
+          <text x="38"  y="146" text-anchor="middle" class="mlbl">DEM</text>
+          <text x="67"  y="146" text-anchor="middle" class="mlbl">I-PREP</text>
+          <text x="103" y="146" text-anchor="middle" class="mlbl">theonym</text>
+          <text x="143" y="146" text-anchor="middle" class="mlbl">Form-A</text>
+
+          <text x="191" y="146" text-anchor="middle" class="mlbl">ART</text>
+          <text x="245" y="146" text-anchor="middle" class="mlbl">Mt. Dikte (obl.)</text>
+
+          <text x="316" y="146" text-anchor="middle" class="mlbl">ART</text>
+          <text x="366" y="146" text-anchor="middle" class="mlbl">"Lady"</text>
+          <text x="415" y="146" text-anchor="middle" class="mlbl">3sg.f</text>
+
+          <text x="467" y="146" text-anchor="middle" class="mlbl">verbal</text>
+          <text x="514" y="146" text-anchor="middle" class="mlbl">root</text>
+          <text x="557" y="146" text-anchor="middle" class="mlbl">Pert.</text>
+
+          <text x="603" y="146" text-anchor="middle" class="mlbl">I-PREP</text>
+          <text x="639" y="146" text-anchor="middle" class="mlbl">stem</text>
+          <text x="681" y="146" text-anchor="middle" class="mlbl">enclitic</text>
+
+          <text x="740" y="146" text-anchor="middle" class="mlbl">stem</text>
+          <text x="779" y="146" text-anchor="middle" class="mlbl">Allat.</text>
+
+          <!-- Gloss row -->
+          <text x="20" y="180" class="pos">Gloss:</text>
+          <text x="20" y="200" class="gloss">"(This is the offering FOR) the deity *301-WA of Dikte; the Lady, SHE; [the dedicator] dedicated-for-KA-NA</text>
+          <text x="20" y="218" class="gloss">in PI-NA at SI-RU."</text>
+
+          <!-- Confidence note -->
+          <text x="20" y="252" class="pos">Confidence:</text>
+          <text x="20" y="270" class="gloss">Structural parse ~70% &middot; per-content-word lexical ~25% &middot; Word order VSO (Davis 2014; recurring U-NA-KA-NA-SI template)</text>
+
+          <text x="20" y="300" class="pos">Form A vs Form B alternation:</text>
+          <text x="20" y="318" class="gloss">100% correlation Form A (-JA / -SI / -MA) vs Form B (-E / -TI / -MI-NA) across libation positions (c_libation_formula.py, R29)</text>
+        </svg>
+      </div>
+      <p class="svg-caption">
+        <strong>Figure 4.</strong> Morphological parse of the IOZa2 libation
+        formula. Six words are decomposed into 16 morphemes spanning the
+        prefix, stem, and suffix slots documented in the catalog. Form-A
+        markers (-JA theonymic, -SI dedicatory, -MA closing clitic) appear in
+        positions 1, 4, 5; Form B never co-occurs in this attestation.
+      </p>
+
+      <h3>F.2 Administrative tablet template</h3>
+      <p>Template: [NAME] + [COMMODITY-LOGOGRAM] + [QUANTITY], closing with
+      KU-RO + total or PO-TO-KU-RO + grand total. Arithmetic-verified at T1
+      on HT 85a, HT 9a-b, HT 117, HT 13.</p>
+
+      <h3>F.5 Minimal dedication (ARZf1 bronze axe)</h3>
+      <p>I-DA-MA-TE alone &mdash; "to Mother-Ida"; votive act implicit in the
+      fact of inscription on a bronze axe (parallels Etruscan fler-style
+      offerings without overt verb).</p>
+    </div>
+  </details>
+
+  <!-- ============== CONFIDENCE LEDGER ============== -->
+  <details class="section-card">
+    <summary>G &middot; Confidence ledger <span class="sub">per-claim audit trail (HIGH / MODERATE / LOW)</span></summary>
+    <div class="body">
+      <p>Selected entries; the full 39-row ledger is in
+      <a href="https://github.com/senegrom/LinA/blob/master/analysis/la_core_feature_catalog_results.txt"><code>la_core_feature_catalog_results.txt</code></a>
+      section G.</p>
+      <table>
+        <thead><tr><th>Claim</th><th>Round</th><th>Audit script</th><th>Conf.</th></tr></thead>
+        <tbody>
+          <tr><td>Three-core-vowel system /a, i, u/</td><td>R55, R58</td><td><code>la_core_extraction.py</code></td><td class="conf-high">HIGH</td></tr>
+          <tr><td>5-stop / no voicing series</td><td>R29</td><td><code>b_statistical_profile.py</code></td><td class="conf-high">HIGH</td></tr>
+          <tr><td>/q/ phonemic (Q-series)</td><td>R52</td><td><code>syllabogram_triangulation.py</code></td><td class="conf-high">HIGH</td></tr>
+          <tr><td>Open-syllable structure (87.9% CV)</td><td>R58</td><td><code>la_core_phonotactic_signature.py</code></td><td class="conf-high">HIGH</td></tr>
+          <tr><td>Mean word length 5.41 phonemes</td><td>R58</td><td><code>la_core_phonotactic_signature.py</code></td><td class="conf-high">HIGH</td></tr>
+          <tr><td>Beekes' 12 markers ABSENT word-internal</td><td>R57</td><td><code>pregreek_clean_core_test.py</code></td><td class="conf-high">HIGH</td></tr>
+          <tr><td>Toponym -nthos/-ssos/-nda preserved</td><td>R61</td><td><code>cretan_toponym_pregreek.py</code></td><td class="conf-high">HIGH</td></tr>
+          <tr><td>BF(any-PG toponym) = 1.88e+05</td><td>R61</td><td><code>cretan_toponym_pregreek.py</code></td><td class="conf-high">HIGH</td></tr>
+          <tr><td>-SI / -TI / -NA STRICT-PASS</td><td>R44</td><td><code>case_suffix_strict_audit.py</code></td><td class="conf-high">HIGH</td></tr>
+          <tr><td>-TE / -RE STRICT-FAIL (LOOSE only)</td><td>R44</td><td><code>case_suffix_strict_audit.py</code></td><td class="conf-mod">MODERATE</td></tr>
+          <tr><td>Form A / Form B 100% correlation</td><td>R29</td><td><code>c_libation_formula.py</code></td><td class="conf-mod">MODERATE (low n)</td></tr>
+          <tr><td>-ME 3sg pronominal enclitic</td><td>R29</td><td><code>pertinentive_network.py</code></td><td class="conf-high">HIGH</td></tr>
+          <tr><td>Layer-1 STRICT: SI-KA, MA-RU, A-TA-RE</td><td>R44</td><td><code>six_cognates_strict_audit.py</code></td><td class="conf-mod">MODERATE</td></tr>
+          <tr><td>Layer-2 SA-SA-RA family Anatolian-areal</td><td>R49</td><td><code>layer2_anatolian_enumeration.py</code></td><td class="conf-mod">MODERATE</td></tr>
+          <tr><td>H_NEO modal 51.05% MIDLINE</td><td>R63</td><td><code>bayesian_synthesis_r63.py</code></td><td class="conf-high">HIGH (within model)</td></tr>
+          <tr><td>Lexical Pre-Greek 6.5x but NOT BH-FDR</td><td>R66</td><td><code>la_core_pregreek_glossary_overlap.py</code></td><td class="conf-high">HIGH</td></tr>
+          <tr><td>~78 syllabograms triangulated</td><td>R52</td><td><code>syllabogram_triangulation.py</code></td><td class="conf-high">HIGH</td></tr>
+          <tr><td>Decimal integers / sexagesimal fractions</td><td>R29</td><td><code>numeric_systems.py</code></td><td class="conf-high">HIGH</td></tr>
+          <tr><td>KU-RO = "total" (arithmetic-verified)</td><td>R29</td><td><code>full_translation_HT31.py</code></td><td class="conf-high">HIGH (T1)</td></tr>
+          <tr><td>-KE past-tense (single firm cognate)</td><td>R29</td><td><code>comparative_method.py</code></td><td class="conf-low">LOW (T4)</td></tr>
+        </tbody>
+      </table>
+      <p><span class="conf-high">HIGH</span> = multiple independent lines of
+      evidence, p&nbsp;&lt;&nbsp;0.01, or arithmetic verification.
+      <span class="conf-mod">MODERATE</span> = consistent with the convergence
+      model but single-line or statistically underpowered.
+      <span class="conf-low">LOW</span> = single-attestation or T4-speculative.</p>
+    </div>
+  </details>
+</section>
+
+<!-- ============================================================ -->
+<!-- 5. RELATED LANGUAGES                                          -->
+<!-- ============================================================ -->
+<section id="relatives">
+  <h2 class="section"><span class="num">5.</span>Related languages</h2>
+
+  <p>The diagram below shows the script line (Cretan Hieroglyphic &rarr;
+  Linear A &rarr; Linear B), the sister-script relationship to Cypro-Minoan,
+  the candidate-sister position of the Phaistos Disc to LA-CORE, and the
+  descendant Eteocretan branch that preserves the Anatolian-areal Layer 2
+  into the Iron Age.</p>
+
+  <div class="svg-figure" role="img" aria-label="Family-tree diagram of related languages and scripts in the LA-CORE thesis">
+    <svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+      <defs>
+        <style>
+          .lnode { fill: #ffffff; stroke: #1a5490; stroke-width: 1.5; }
+          .lnode-core { fill: #1a5490; stroke: #0d365e; stroke-width: 1.5; }
+          .lnode-side { fill: #e8eef5; stroke: #4a7ab0; stroke-width: 1.2; }
+          .ltxt  { font: 12px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1d1d1f; font-weight: 600; }
+          .ltxt-w { font: 12px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #ffffff; font-weight: 700; }
+          .lsub  { font: 10px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a4a4f; }
+          .lsub-w { font: 10px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #ffffff; }
+          .edge  { stroke: #1a5490; stroke-width: 2; fill: none; }
+          .edge-d { stroke: #6b6b70; stroke-width: 1.5; stroke-dasharray: 5,4; fill: none; }
+          .edge-s { stroke: #7c9dc4; stroke-width: 1.5; fill: none; }
+          .elbl  { font: 10px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a4a4f; font-style: italic; }
+          .lyear { font: 10px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #6b6b70; }
+        </style>
+        <marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+          <path d="M0,0 L8,4 L0,8 z" fill="#1a5490"/>
+        </marker>
+        <marker id="arrow3" markerWidth="7" markerHeight="7" refX="6.5" refY="3.5" orient="auto">
+          <path d="M0,0 L7,3.5 L0,7 z" fill="#7c9dc4"/>
+        </marker>
+      </defs>
+
+      <!-- title -->
+      <text x="400" y="22" text-anchor="middle" class="ltxt">Linear A and its relatives (script line vs language layers)</text>
+
+      <!-- time axis at left -->
+      <line x1="55" y1="50" x2="55" y2="370" stroke="#c6d4e3" stroke-width="1"/>
+      <text x="50" y="60" text-anchor="end" class="lyear">2000 BCE</text>
+      <text x="50" y="138" text-anchor="end" class="lyear">1700 BCE</text>
+      <text x="50" y="206" text-anchor="end" class="lyear">1450 BCE</text>
+      <text x="50" y="280" text-anchor="end" class="lyear">1200 BCE</text>
+      <text x="50" y="362" text-anchor="end" class="lyear">700 BCE</text>
+
+      <!-- CH (top) -->
+      <rect class="lnode" x="295" y="50" width="170" height="48" rx="3"/>
+      <text x="380" y="73" text-anchor="middle" class="ltxt">Cretan Hieroglyphic</text>
+      <text x="380" y="89" text-anchor="middle" class="lsub">predecessor / ancestor of LA</text>
+
+      <!-- LA (centre, core) -->
+      <rect class="lnode-core" x="295" y="138" width="170" height="55" rx="3"/>
+      <text x="380" y="163" text-anchor="middle" class="ltxt-w">Linear A (LA-CORE)</text>
+      <text x="380" y="180" text-anchor="middle" class="lsub-w">1,721 inscriptions, c. 1700-1450 BCE</text>
+
+      <!-- PD (right of LA, sister candidate) -->
+      <rect class="lnode-side" x="580" y="138" width="160" height="55" rx="3"/>
+      <text x="660" y="163" text-anchor="middle" class="ltxt">Phaistos Disc (PD)</text>
+      <text x="660" y="178" text-anchor="middle" class="lsub">candidate sister of LA-CORE</text>
+      <text x="660" y="190" text-anchor="middle" class="lsub">(R37; low confidence)</text>
+
+      <!-- CM (left of LA, sister script) -->
+      <rect class="lnode-side" x="80" y="138" width="160" height="55" rx="3"/>
+      <text x="160" y="163" text-anchor="middle" class="ltxt">Cypro-Minoan</text>
+      <text x="160" y="178" text-anchor="middle" class="lsub">sister script; areal-Aegean</text>
+      <text x="160" y="190" text-anchor="middle" class="lsub">~57% LOOSE shared sign-forms</text>
+
+      <!-- LB (below, successor) -->
+      <rect class="lnode" x="295" y="245" width="170" height="55" rx="3"/>
+      <text x="380" y="268" text-anchor="middle" class="ltxt">Linear B</text>
+      <text x="380" y="285" text-anchor="middle" class="lsub">successor; Mycenaean; 36% LOOSE</text>
+      <text x="380" y="297" text-anchor="middle" class="lsub">LA cognates</text>
+
+      <!-- Eteocretan (bottom, descendant) -->
+      <rect class="lnode-side" x="295" y="335" width="170" height="48" rx="3"/>
+      <text x="380" y="357" text-anchor="middle" class="ltxt">Eteocretan</text>
+      <text x="380" y="373" text-anchor="middle" class="lsub">preserves Layer 2 only</text>
+
+      <!-- EDGES -->
+      <!-- CH -> LA (script line) -->
+      <line class="edge" x1="380" y1="98" x2="380" y2="138" marker-end="url(#arrow2)"/>
+      <text x="395" y="120" class="elbl">script descent</text>
+
+      <!-- LA -> LB (script line) -->
+      <line class="edge" x1="380" y1="193" x2="380" y2="245" marker-end="url(#arrow2)"/>
+      <text x="395" y="222" class="elbl">script descent (LM IB c. 1450 BCE)</text>
+
+      <!-- LB -> Eteocretan? Not strictly; Eteocretan is from LA via the Layer-2 channel.
+           Show LA -> Eteocretan as dashed sanctuary channel that bypasses LB. -->
+      <path class="edge-d" d="M 295 188 Q 220 270 295 350" marker-end="url(#arrow3)"/>
+      <text x="200" y="280" class="elbl">Layer-2 channel</text>
+      <text x="200" y="293" class="elbl">(sanctuary survival)</text>
+
+      <!-- LA <-> PD (sister) dashed bidirectional -->
+      <path class="edge-s" d="M 465 165 L 580 165"/>
+      <path class="edge-s" d="M 465 170 L 580 170"/>
+      <text x="522" y="158" text-anchor="middle" class="elbl">candidate sister</text>
+
+      <!-- LA <-> CM (sister script) -->
+      <path class="edge-s" d="M 240 165 L 295 165"/>
+      <path class="edge-s" d="M 240 170 L 295 170"/>
+      <text x="267" y="158" text-anchor="middle" class="elbl">script sister</text>
+
+      <!-- legend on right -->
+      <g>
+        <line class="edge" x1="600" y1="240" x2="640" y2="240" marker-end="url(#arrow2)"/>
+        <text x="648" y="244" class="lsub">script descent</text>
+        <line class="edge-s" x1="600" y1="258" x2="640" y2="258"/>
+        <text x="648" y="262" class="lsub">sister relationship</text>
+        <line class="edge-d" x1="600" y1="276" x2="640" y2="276"/>
+        <text x="648" y="280" class="lsub">substrate channel</text>
+      </g>
+    </svg>
+  </div>
+  <p class="svg-caption">
+    <strong>Figure 3.</strong> Related languages and scripts. The script line
+    CH&nbsp;&rarr;&nbsp;LA&nbsp;&rarr;&nbsp;LB is unambiguous (continuous solid arrows);
+    LA &harr; PD and LA &harr; CM are sister relationships at the language and script
+    levels respectively (parallel-line links); Eteocretan inherits the substrate via the
+    Layer-2 sanctuary channel that bypasses the Mycenaean LB administrative replacement.
+    Sources:
+    <a href="https://github.com/senegrom/LinA/blob/master/analysis/eteocretan_r60r61.py"><code>eteocretan_r60r61.py</code></a> (R64),
+    <a href="https://github.com/senegrom/LinA/blob/master/analysis/palatial_collapse_test.py"><code>palatial_collapse_test.py</code></a> (R66).
+  </p>
+
+  <table>
+    <thead><tr><th>Language</th><th>Relation to LA-CORE</th><th>Cognate / continuity rate</th><th>Round</th></tr></thead>
+    <tbody>
+      <tr><td>Cretan Hieroglyphic</td><td>Predecessor / ancestor</td><td>37.5% LOOSE</td><td>R28</td></tr>
+      <tr><td>Linear B</td><td>Successor (Mycenaean)</td><td>36% LOOSE</td><td>R39</td></tr>
+      <tr><td>Cypro-Minoan</td><td>Sister script</td><td>~57% LOOSE sign-forms</td><td>R49</td></tr>
+      <tr><td>Phaistos Disc</td><td>Candidate sister of LA-CORE</td><td>unverified</td><td>R37</td></tr>
+      <tr><td>Eteocretan</td><td>Late descendant (sanctuary channel)</td><td>preserves Layer 2 only</td><td>R28 / R64</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============================================================ -->
+<!-- 6. EVIDENCE LEDGER (compact)                                  -->
+<!-- ============================================================ -->
+<section id="ledger">
+  <h2 class="section"><span class="num">6.</span>Evidence ledger &mdash; headline claims</h2>
+  <p>Compact ledger of the project's major claims, with confidence and the
+  audit script that established each. Items are cross-referenced to GitHub for
+  reproducibility.</p>
+
+  <table>
+    <thead>
+      <tr><th>Claim</th><th>Confidence</th><th>Round</th><th>Script</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>KU-RO = "total"; tablet template <em>Name + Commodity + Quantity</em></td>
+        <td class="conf-high">HIGH (T1)</td>
+        <td>R29</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/improved_parser.py"><code>improved_parser.py</code></a></td>
+      </tr>
+      <tr>
+        <td>Decimal integers + sexagesimal fractions; arithmetic-verified</td>
+        <td class="conf-high">HIGH (T1)</td>
+        <td>R29</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/numeric_systems.py"><code>numeric_systems.py</code></a></td>
+      </tr>
+      <tr>
+        <td>~78 syllabograms triangulated; 51 HIGH-confidence, 27 A-only LOW</td>
+        <td class="conf-high">HIGH</td>
+        <td>R52</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/syllabogram_triangulation.py"><code>syllabogram_triangulation.py</code></a></td>
+      </tr>
+      <tr>
+        <td>LA &rarr; LB 36% LOOSE cognate retention; "preserve names, replace admin"</td>
+        <td class="conf-high">HIGH (LOOSE)</td>
+        <td>R28, R36</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/lb_continuity_audit.py"><code>lb_continuity_audit.py</code></a></td>
+      </tr>
+      <tr>
+        <td>CLEAN-CORE vs HEAVY-Tyrsenian phonotactic separation (p&lt;.001 on three tests)</td>
+        <td class="conf-high">HIGH</td>
+        <td>R55, R58</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/la_core_extraction.py"><code>la_core_extraction.py</code></a></td>
+      </tr>
+      <tr>
+        <td>Beekes' 12 diagnostic markers ABSENT in CLEAN-CORE word-internal</td>
+        <td class="conf-high">HIGH</td>
+        <td>R57</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/pregreek_clean_core_test.py"><code>pregreek_clean_core_test.py</code></a></td>
+      </tr>
+      <tr>
+        <td>Toponym layer DECISIVELY Pre-Greek-suffixed (BF = 1.88e+05)</td>
+        <td class="conf-high">HIGH</td>
+        <td>R61</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/cretan_toponym_pregreek.py"><code>cretan_toponym_pregreek.py</code></a></td>
+      </tr>
+      <tr>
+        <td>Lexical Pre-Greek signal 6.5x enriched but NOT BH-FDR-significant</td>
+        <td class="conf-high">HIGH (negative)</td>
+        <td>R66</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/la_core_pregreek_glossary_overlap.py"><code>la_core_pregreek_glossary_overlap.py</code></a></td>
+      </tr>
+      <tr>
+        <td>HEAVY two-layer structure: Layer 1 Tyrsenian-specific + Layer 2 Anatolian-areal</td>
+        <td class="conf-mod">MODERATE</td>
+        <td>R59, R61</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/layer2_anatolian_enumeration.py"><code>layer2_anatolian_enumeration.py</code></a></td>
+      </tr>
+      <tr>
+        <td>-SI, -TI, -NA case suffixes survive STRICT Etruscan-cognation audit</td>
+        <td class="conf-high">HIGH</td>
+        <td>R44</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/case_suffix_strict_audit.py"><code>case_suffix_strict_audit.py</code></a></td>
+      </tr>
+      <tr>
+        <td>SI-KA, MA-RU, A-TA-RE Layer-1 STRICT cognates (Tyrsenian-specific)</td>
+        <td class="conf-mod">MODERATE</td>
+        <td>R44</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/six_cognates_strict_audit.py"><code>six_cognates_strict_audit.py</code></a></td>
+      </tr>
+      <tr>
+        <td>R63 Bayesian synthesis: H_NEO modal at 51.05% MIDLINE; 12/18 cells</td>
+        <td class="conf-high">HIGH (within model)</td>
+        <td>R63</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/bayesian_synthesis_r63.py"><code>bayesian_synthesis_r63.py</code></a></td>
+      </tr>
+      <tr>
+        <td>H_NEO per-prediction cross-validation: +4.5/7 (marginally modal, fragile)</td>
+        <td class="conf-mod">MODERATE</td>
+        <td>R60</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/h_neo_cross_validation.py"><code>h_neo_cross_validation.py</code></a></td>
+      </tr>
+      <tr>
+        <td>aDNA: pre-1450 Crete ~79% ANF + ~17% CHG, no Steppe component</td>
+        <td class="conf-high">HIGH (Lazaridis 2017, Skourtanioti 2023)</td>
+        <td>R63</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/adna_recheck_r63.py"><code>adna_recheck_r63.py</code></a></td>
+      </tr>
+      <tr>
+        <td>Palatial-collapse mechanism: Layer-1 palatial-only; Layer-2 sanctuary-skewed (BF +1.14)</td>
+        <td class="conf-mod">MODERATE</td>
+        <td>R66</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/palatial_collapse_test.py"><code>palatial_collapse_test.py</code></a></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="callout warn">
+    <strong>Calibration note.</strong> "HIGH (within model)" on the R63 posterior
+    means the 51.05% figure is robust within the 6-hypothesis, 10-evidence-piece
+    space the project actually evaluated; it is NOT a claim about absolute
+    probability that any one hypothesis is "the right answer". The credible
+    set under maximal-conservative arithmetic (R45) is
+    {H_NEO, H_TYR, H_Isolate} with 95% CI for P(H_NEO) [0.048%, 100%];
+    R55&ndash;R63 narrowed this <em>for LA-CORE specifically</em> by re-routing
+    the H_TYR signal to the contact layer.
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- 7. OPEN QUESTIONS                                             -->
+<!-- ============================================================ -->
+<section id="open">
+  <h2 class="section"><span class="num">7.</span>Open questions</h2>
+  <ol class="open-questions">
+    <li><strong>The 27 A-only signs.</strong> Phonetic values for A301&ndash;A329
+    (the signs with no LB/CH/CM counterpart) cannot be triangulated from the
+    current evidence. Some are likely logograms; some may be allographs or
+    rare-context syllabograms. *301 (290+ attestations) is the highest-priority
+    target; <code>sign301_joreading.py</code> proposes "JO" at T4.</li>
+
+    <li><strong>The H_NEO &harr; H_ANATOLIAN deep-time underdetermination.</strong>
+    Per-prediction cross-validation (<a href="https://github.com/senegrom/LinA/blob/master/analysis/h_neo_cross_validation.py"><code>h_neo_cross_validation.py</code></a>, R60)
+    returns H_NEO +4.5/7 vs H_ANATOLIAN +3.5/7 &mdash; the gap rests on the
+    deep-time prediction set (aDNA, Swadesh divergence-dating). Under a
+    sufficiently old H_ANATOLIAN ("H_NEO without Neolithic") the two hypotheses
+    collapse. The comparative method cannot resolve this at &gt;5,000-ya
+    depth.</li>
+
+    <li><strong>Verb morphology.</strong> No verbal paradigm has been recovered.
+    The -KE past-tense marker rests on a single firm Tyrsenian cognate
+    (TU-RU + -KE ~ Etr <em>turuce</em>) at T4 confidence. The U-NA-KA-NA stem
+    shows 9 surface forms across the libation-formula corpus but on HT 23a and
+    HT 123+124b bare KA-NA appears in inventory context, suggesting a
+    deverbal-nominal reading.</li>
+
+    <li><strong>Lexical Pre-Greek at sub-FDR.</strong> The R66 expanded Beekes
+    glossary returns 6.5&times; enrichment over random LA tokens but 0/10
+    individual hits survive BH-FDR correction (<a href="https://github.com/senegrom/LinA/blob/master/analysis/la_core_pregreek_glossary_overlap.py"><code>la_core_pregreek_glossary_overlap.py</code></a>).
+    Whether this is real-but-sub-power signal or noise above an unmodelled
+    background is not corpus-resolvable; an expanded Beekes glossary
+    (current state-of-the-art is partial) would discriminate.</li>
+
+    <li><strong>The Phaistos Disc.</strong> R37 / R55 / R57 suggest a sister-of-LA-CORE
+    reading but combined BF=0.5 (low power; consistent with H_PD_LA_SISTER
+    but undecisive). A second corpus of PD-language text would change the
+    inference; none has been found in over a century.</li>
+  </ol>
+</section>
+
+<!-- ============================================================ -->
+<!-- 8. REPRODUCE RESULTS                                          -->
+<!-- ============================================================ -->
+<section id="reproduce">
+  <h2 class="section"><span class="num">8.</span>Reproduce results</h2>
+
+  <p>All analyses are deterministic Python scripts in
+  <a href="https://github.com/senegrom/LinA/tree/master/analysis"><code>analysis/</code></a>.
+  Each writes a <code>*_results.txt</code> sibling with the full numeric output;
+  no random seeds are used.</p>
+
+  <h3>Clone and set up</h3>
+  <pre><code>git clone https://github.com/senegrom/LinA.git
+cd LinA
+python -m venv .venv
+. .venv/bin/activate         # Linux/macOS
+.venv\Scripts\activate       # Windows PowerShell
+pip install numpy scipy</code></pre>
+
+  <h3>Re-run the headline R63 posterior</h3>
+  <pre><code>python analysis/bayesian_synthesis_r63.py
+# writes analysis/bayesian_synthesis_r63_results.txt</code></pre>
+
+  <h3>Headline scripts</h3>
+  <table>
+    <thead><tr><th>Script</th><th>Round</th><th>What it produces</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/la_core_feature_catalog.py"><code>la_core_feature_catalog.py</code></a></td>
+        <td>R67/R68</td>
+        <td>The 4,200-word reference catalog this page summarises.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/bayesian_synthesis_r63.py"><code>bayesian_synthesis_r63.py</code></a></td>
+        <td>R63</td>
+        <td>6-hypothesis posterior, 18-cell sensitivity matrix.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/bayesian_synthesis_r58.py"><code>bayesian_synthesis_r58.py</code></a></td>
+        <td>R58</td>
+        <td>R63 baseline (pre-R61 toponym fold-in).</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/la_core_extraction.py"><code>la_core_extraction.py</code></a></td>
+        <td>R55</td>
+        <td>CLEAN-CORE / HEAVY-Tyrsenian stratum split.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/la_core_phonotactic_signature.py"><code>la_core_phonotactic_signature.py</code></a></td>
+        <td>R58</td>
+        <td>LA-CORE phonotactic profile + reference-family distances.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/cretan_toponym_pregreek.py"><code>cretan_toponym_pregreek.py</code></a></td>
+        <td>R61</td>
+        <td>52-toponym Pre-Greek-suffix audit; BF = 1.88e+05.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/layer2_anatolian_enumeration.py"><code>layer2_anatolian_enumeration.py</code></a></td>
+        <td>R61</td>
+        <td>HEAVY two-layer enumeration (Tyrsenian vs Anatolian-areal).</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/h_neo_cross_validation.py"><code>h_neo_cross_validation.py</code></a></td>
+        <td>R60</td>
+        <td>Per-prediction H_NEO vs H_ANATOLIAN audit.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/syllabogram_triangulation.py"><code>syllabogram_triangulation.py</code></a></td>
+        <td>R52</td>
+        <td>LB+CH+CM transfer + phonotactic likelihood for ~78 signs.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/case_suffix_strict_audit.py"><code>case_suffix_strict_audit.py</code></a></td>
+        <td>R44</td>
+        <td>STRICT audit of -SI/-TI/-NA/-TE/-RE against Etruscan.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/eteocretan_r60r61.py"><code>eteocretan_r60r61.py</code></a></td>
+        <td>R64</td>
+        <td>Eteocretan re-audit under the LA-CORE / contact-layer framework.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/palatial_collapse_test.py"><code>palatial_collapse_test.py</code></a></td>
+        <td>R66</td>
+        <td>Site-distribution test of the Layer-1/Layer-2 asymmetry.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/adna_recheck_r63.py"><code>adna_recheck_r63.py</code></a></td>
+        <td>R63/R68</td>
+        <td>aDNA prediction re-check under R63 framework (2016&ndash;2026 lit).</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>Companion documents</h3>
+  <ul class="tight">
+    <li><a href="https://github.com/senegrom/LinA/blob/master/FINDINGS.md"><code>FINDINGS.md</code></a> &mdash; calibrated round-by-round findings (R1&ndash;R68).</li>
+    <li><a href="https://github.com/senegrom/LinA/blob/master/PEER_REVIEW_BRIEF.md"><code>PEER_REVIEW_BRIEF.md</code></a> &mdash; 5-page peer-review briefing.</li>
+    <li><a href="https://github.com/senegrom/LinA/blob/master/CONTINGENCY_R39.md"><code>CONTINGENCY_R39.md</code></a> &mdash; LOOSE/STRICT methodological-contingency disclosure.</li>
+    <li><a href="https://github.com/senegrom/LinA/blob/master/analysis/la_core_feature_catalog_results.txt"><code>la_core_feature_catalog_results.txt</code></a> &mdash; full 4,200-word catalog text.</li>
+  </ul>
+</section>
+
+<footer>
+  <p>LA-CORE Reference (R68) &middot; <a href="https://github.com/senegrom/LinA">github.com/senegrom/LinA</a> &middot;
+  All analyses deterministic; no random seeds. Print-friendly: use your browser's File &gt; Print.</p>
+</footer>
+
+</div>
+</body>
+</html>
