@@ -1,0 +1,575 @@
+================================================================================
+A-ONLY SIGNS AUDIT - ROUND 79
+================================================================================
+Corpus:  E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json
+Total inscriptions loaded: 1721
+Targets: *304, *305, *306, *308
+Method: post-R55 stratified, parallel to R77 *301 analysis.
+        Multi-source: distribution + bigram + cosine vs LB +
+        phonotactic candidate-scoring + CV-grid gap-fit + verdict.
+
+(LA corpus bigram table built: 1156 distinct CV-CV bigrams, excluding target signs)
+
+================================================================================
+SIGN *304
+================================================================================
+
+--- 1. ATTESTATION SUMMARY ---
+  Total token occurrences: 42
+  Distinct inscriptions:   38
+
+  Word-position distribution:
+    standalone     33  (78.6%)
+    initial         6  (14.3%)
+    final           3  (7.1%)
+
+  Site distribution:
+    Haghia Triada               28  (66.7%)
+    Khania                       9  (21.4%)
+    Phaistos                     3  (7.1%)
+    Pyrgos                       1  (2.4%)
+    Zakros                       1  (2.4%)
+
+  Support distribution:
+    Tablet                      34  (81.0%)
+    Roundel                      3  (7.1%)
+    Nodule                       2  (4.8%)
+    Lames (short thin tablet)    2  (4.8%)
+    Stone vessel                 1  (2.4%)
+
+  Distinct word-forms (top 12):
+    *304                             25
+    *304+PA                           3
+    *304+[ ]                          3
+    *304+PA-CYP+D                     3
+    *401+*304                         2
+    *304+PA-DA-*47-KU                 1
+    *304+PA-KU-PA                     1
+    CYP+D-*304+PA                     1
+    *304-CYP                          1
+    SI+TA2-*304                       1
+    JA-*304                           1
+
+--- 2. BIGRAM PROFILE ---
+  Preceding (X-*304):
+    (initial)              39  (92.9%)
+    CYP+D                   1  (2.4%)
+    SI+TA2                  1  (2.4%)
+    JA                      1  (2.4%)
+  Following (*304-Y):
+    (final)                36  (85.7%)
+    CYP+D                   3  (7.1%)
+    DA                      1  (2.4%)
+    KU                      1  (2.4%)
+    CYP                     1  (2.4%)
+
+  Trigram (X - *304 - Y) contexts (top 10):
+    (start)      - *304 - (end)         33
+    (start)      - *304 - CYP+D         3
+    (start)      - *304 - DA            1
+    (start)      - *304 - KU            1
+    CYP+D        - *304 - (end)         1
+    (start)      - *304 - CYP           1
+    SI+TA2       - *304 - (end)         1
+    JA           - *304 - (end)         1
+
+--- 3. STRATUM CONTEXT ---
+    ?              42  (100.0%)
+
+--- 4. COSINE SIMILARITY VS LB FILLED SYLLABOGRAMS ---
+  (In-word bigram observations: 9)
+  Top-15 most similar LB signs:
+    Sign   Joint      Pre_sim    Fol_sim    Tokens
+    -------------------------------------------------------
+    TO     0.0977     0.1005     0.0949     17
+    SA     0.0768     0.1472     0.0064     139
+    RE     0.0701     0.1325     0.0077     125
+    MI     0.0486     0.0374     0.0597     96
+    PA     0.0471     0.0614     0.0327     102
+    SU     0.0447     0.0894     0.0000     55
+    I      0.0428     0.0095     0.0762     192
+    SE     0.0427     0.0780     0.0075     67
+    MU     0.0404     0.0808     0.0000     15
+    TI     0.0401     0.0569     0.0233     111
+    WA     0.0395     0.0791     0.0000     48
+    DI     0.0362     0.0601     0.0122     109
+    RI     0.0358     0.0000     0.0716     77
+    DA     0.0300     0.0080     0.0519     138
+    PI     0.0294     0.0454     0.0135     58
+
+--- 5. CROSS-SCRIPT (CH / CM) VISUAL COGNATE CHECK ---
+  Per R52 triangulation: *304 is A-only - no LB/CH/CM cognate.
+  Published inventories consulted:
+    - CH (Younger 2024, Decorte 2018):  no visual match
+    - CM  (Olivier 2007, Valerio 2016):  no visual match
+  External transfer evidence cannot decide *304.
+
+--- 6. CANDIDATE PHONETIC-VALUE SCORING ---
+  Cand   Phon_avg  PGR   LB    DIV   HUR   Composite 
+  -------------------------------------------------------
+  JI     1.000     0     0     0     0     50.00     
+  JO     1.000     0     0     0     0     50.00     
+  QO     1.000     0     0     0     0     50.00     
+  ZI     1.000     0     0     0     0     50.00     
+  HE     1.000     0     0     0     0     50.00     
+  HI     1.000     0     0     0     0     50.00     
+  HO     1.000     0     0     0     0     50.00     
+  YO     1.000     0     0     0     0     50.00     
+  TI     1.000     0     0     0     0     50.00      [CONTROL]
+  RO     1.000     0     0     0     0     50.00      [CONTROL]
+  QU     0.990     0     0     0     0     49.52     
+  WU     0.990     0     0     0     0     49.52     
+  HU     0.990     0     0     0     0     49.52     
+  DA     0.990     0     0     0     0     49.52      [CONTROL]
+  SA     0.990     0     0     0     0     49.52      [CONTROL]
+  HA     0.971     0     0     0     0     48.57     
+  YA     0.971     0     0     0     0     48.57     
+
+--- 7. CV-GRID GAP-FIT TEST ---
+  Restricting to GENUINE GAPS (excluding controls):
+    #1  JI   composite=50.00   (J-series gap.)
+    #2  JO   composite=50.00   (J-series gap (taken by R78 for *301).)
+    #3  QO   composite=50.00   (Q-series gap.)
+    #4  ZI   composite=50.00   (Z-series gap (only).)
+    #5  HE   composite=50.00   (Non-LB H-series.)
+
+--- 8. HONEST VERDICT ---
+  Word-position fractions: stand=0.79 init=0.14 med=0.00 fin=0.07
+  Classification: LIKELY LOGOGRAM (>50%% standalone)
+  Best syllabic value (composite #1): JI
+  Runner-up: JO
+  Third: QO
+  Confidence:  LOW   (A-only sign, no external anchor; n=42)
+               Upgradable to LOW-MODERATE if syllabographic
+               classification holds and top-1 is consistent
+               with R67 vowel-frequency profile.
+
+================================================================================
+SIGN *305
+================================================================================
+
+--- 1. ATTESTATION SUMMARY ---
+  Total token occurrences: 20
+  Distinct inscriptions:   19
+
+  Word-position distribution:
+    standalone     12  (60.0%)
+    final           5  (25.0%)
+    initial         2  (10.0%)
+    medial          1  (5.0%)
+
+  Site distribution:
+    Haghia Triada               16  (80.0%)
+    Khania                       1  (5.0%)
+    Petras                       1  (5.0%)
+    Phaistos                     1  (5.0%)
+    Zakros                       1  (5.0%)
+
+  Support distribution:
+    Tablet                      18  (90.0%)
+    Clay vessel                  1  (5.0%)
+    Stone vessel                 1  (5.0%)
+
+  Distinct word-forms (top 12):
+    *305                             12
+    *305-RU                           1
+    RI-*305                           1
+    KU-*305                           1
+    KA-*305                           1
+    SE-*305                           1
+    RU-PI-*305-MI                     1
+    QA-*305                           1
+    *305-WA-NA                        1
+
+--- 2. BIGRAM PROFILE ---
+  Preceding (X-*305):
+    (initial)              14  (70.0%)
+    RI                      1  (5.0%)
+    KU                      1  (5.0%)
+    KA                      1  (5.0%)
+    SE                      1  (5.0%)
+    PI                      1  (5.0%)
+    QA                      1  (5.0%)
+  Following (*305-Y):
+    (final)                17  (85.0%)
+    RU                      1  (5.0%)
+    MI                      1  (5.0%)
+    WA                      1  (5.0%)
+
+  Trigram (X - *305 - Y) contexts (top 10):
+    (start)      - *305 - (end)         12
+    (start)      - *305 - RU            1
+    RI           - *305 - (end)         1
+    KU           - *305 - (end)         1
+    KA           - *305 - (end)         1
+    SE           - *305 - (end)         1
+    PI           - *305 - MI            1
+    QA           - *305 - (end)         1
+    (start)      - *305 - WA            1
+
+--- 3. STRATUM CONTEXT ---
+    ?              20  (100.0%)
+
+--- 4. COSINE SIMILARITY VS LB FILLED SYLLABOGRAMS ---
+  (In-word bigram observations: 9)
+  Top-15 most similar LB signs:
+    Sign   Joint      Pre_sim    Fol_sim    Tokens
+    -------------------------------------------------------
+    KO     0.1732     0.0000     0.3464     15
+    NA     0.1668     0.2849     0.0487     158
+    DE     0.1659     0.1039     0.2279     35
+    QA     0.1441     0.0648     0.2234     45
+    PO     0.1369     0.0913     0.1826     8
+    MU     0.1184     0.1143     0.1224     15
+    JU     0.1106     0.1964     0.0247     36
+    ZU     0.1102     0.1301     0.0902     32
+    RU     0.1083     0.2040     0.0125     93
+    KE     0.1050     0.2100     0.0000     16
+    RI     0.1007     0.0820     0.1194     77
+    NE     0.0983     0.1433     0.0532     58
+    NU     0.0893     0.1573     0.0214     60
+    MI     0.0794     0.1455     0.0133     96
+    SA     0.0782     0.0405     0.1159     139
+
+--- 5. CROSS-SCRIPT (CH / CM) VISUAL COGNATE CHECK ---
+  Per R52 triangulation: *305 is A-only - no LB/CH/CM cognate.
+  Published inventories consulted:
+    - CH (Younger 2024, Decorte 2018):  no visual match
+    - CM  (Olivier 2007, Valerio 2016):  no visual match
+  External transfer evidence cannot decide *305.
+
+--- 6. CANDIDATE PHONETIC-VALUE SCORING ---
+  Cand   Phon_avg  PGR   LB    DIV   HUR   Composite 
+  -------------------------------------------------------
+  JO     1.000     0     2     0     0     54.00     
+  QO     1.000     0     0     0     0     50.00     
+  HO     1.000     0     0     0     0     50.00     
+  YO     1.000     0     0     0     0     50.00     
+  RO     1.000     0     0     0     0     50.00      [CONTROL]
+  HE     0.980     0     0     0     0     49.00     
+  DA     0.980     0     0     0     0     49.00      [CONTROL]
+  SA     0.980     0     0     0     0     49.00      [CONTROL]
+  TI     0.960     0     0     0     0     48.00      [CONTROL]
+  QU     0.960     0     0     0     0     48.00     
+  WU     0.960     0     0     0     0     48.00     
+  HU     0.960     0     0     0     0     48.00     
+  ZI     0.948     0     0     0     1     47.90     
+  JI     0.948     0     0     0     0     47.40     
+  HI     0.948     0     0     0     0     47.40     
+  HA     0.940     0     0     0     0     47.00     
+  YA     0.940     0     0     0     0     47.00     
+
+--- 7. CV-GRID GAP-FIT TEST ---
+  Restricting to GENUINE GAPS (excluding controls):
+    #1  JO   composite=54.00   (J-series gap (taken by R78 for *301).)
+    #2  QO   composite=50.00   (Q-series gap.)
+    #3  HO   composite=50.00   (Non-LB H-series.)
+    #4  YO   composite=50.00   (J/y series gap.)
+    #5  HE   composite=49.00   (Non-LB H-series.)
+
+--- 8. HONEST VERDICT ---
+  Word-position fractions: stand=0.60 init=0.10 med=0.05 fin=0.25
+  Classification: LIKELY LOGOGRAM (>50%% standalone)
+  Best syllabic value (composite #1): JO
+  Runner-up: QO
+  Third: HO
+  Confidence:  LOW   (A-only sign, no external anchor; n=20)
+               Upgradable to LOW-MODERATE if syllabographic
+               classification holds and top-1 is consistent
+               with R67 vowel-frequency profile.
+
+================================================================================
+SIGN *306
+================================================================================
+
+--- 1. ATTESTATION SUMMARY ---
+  Total token occurrences: 23
+  Distinct inscriptions:   21
+
+  Word-position distribution:
+    initial        12  (52.2%)
+    standalone      8  (34.8%)
+    final           3  (13.0%)
+
+  Site distribution:
+    Khania                      11  (47.8%)
+    Haghia Triada               10  (43.5%)
+    Arkhalkhori                  1  (4.3%)
+    Fourni                       1  (4.3%)
+
+  Support distribution:
+    Tablet                      20  (87.0%)
+    Inked inscription            2  (8.7%)
+    Roundel                      1  (4.3%)
+
+  Distinct word-forms (top 12):
+    *306                              7
+    *306-TU                           4
+    *306-TA-JE                        2
+    *306-TU-JA                        1
+    *306+MI                           1
+    *306-KI-TA₂                       1
+    *306-TI-KA-A-RE                   1
+    *318-*306                         1
+    DI-*306                           1
+    *352-*306                         1
+    *306-VIR+*307                     1
+    *306-CYP+E                        1
+
+--- 2. BIGRAM PROFILE ---
+  Preceding (X-*306):
+    (initial)              20  (87.0%)
+    *318                    1  (4.3%)
+    DI                      1  (4.3%)
+    *352                    1  (4.3%)
+  Following (*306-Y):
+    (final)                11  (47.8%)
+    TU                      5  (21.7%)
+    TA                      2  (8.7%)
+    KI                      1  (4.3%)
+    TI                      1  (4.3%)
+    VIR+*307                1  (4.3%)
+    CYP+E                   1  (4.3%)
+    QE                      1  (4.3%)
+
+  Trigram (X - *306 - Y) contexts (top 10):
+    (start)      - *306 - (end)         8
+    (start)      - *306 - TU            5
+    (start)      - *306 - TA            2
+    (start)      - *306 - KI            1
+    (start)      - *306 - TI            1
+    *318         - *306 - (end)         1
+    DI           - *306 - (end)         1
+    *352         - *306 - (end)         1
+    (start)      - *306 - VIR+*307      1
+    (start)      - *306 - CYP+E         1
+
+--- 3. STRATUM CONTEXT ---
+    ?              23  (100.0%)
+
+--- 4. COSINE SIMILARITY VS LB FILLED SYLLABOGRAMS ---
+  (In-word bigram observations: 15)
+  Top-15 most similar LB signs:
+    Sign   Joint      Pre_sim    Fol_sim    Tokens
+    -------------------------------------------------------
+    NA     0.1440     0.1746     0.1133     158
+    DE     0.1149     0.1959     0.0339     35
+    RI     0.0966     0.0869     0.1064     77
+    A      0.0945     0.0000     0.1890     202
+    PI     0.0843     0.0000     0.1687     58
+    KI     0.0770     0.0769     0.0771     129
+    RA     0.0704     0.0946     0.0461     116
+    QE     0.0631     0.0000     0.1262     46
+    MI     0.0566     0.0187     0.0946     96
+    DA     0.0499     0.0161     0.0837     138
+    U      0.0490     0.0000     0.0980     68
+    QA     0.0464     0.0000     0.0929     45
+    DI     0.0404     0.0481     0.0327     109
+    NE     0.0397     0.0676     0.0119     58
+    MA     0.0388     0.0000     0.0777     119
+
+--- 5. CROSS-SCRIPT (CH / CM) VISUAL COGNATE CHECK ---
+  Per R52 triangulation: *306 is A-only - no LB/CH/CM cognate.
+  Published inventories consulted:
+    - CH (Younger 2024, Decorte 2018):  no visual match
+    - CM  (Olivier 2007, Valerio 2016):  no visual match
+  External transfer evidence cannot decide *306.
+
+--- 6. CANDIDATE PHONETIC-VALUE SCORING ---
+  Cand   Phon_avg  PGR   LB    DIV   HUR   Composite 
+  -------------------------------------------------------
+  JO     1.000     0     1     0     0     52.00     
+  QO     1.000     0     0     0     0     50.00     
+  HO     1.000     0     0     0     0     50.00     
+  YO     1.000     0     0     0     0     50.00     
+  DA     1.000     0     0     0     0     50.00      [CONTROL]
+  RO     1.000     0     0     0     0     50.00      [CONTROL]
+  SA     1.000     0     0     0     0     50.00      [CONTROL]
+  TI     0.983     0     0     0     0     49.13      [CONTROL]
+  HE     0.965     0     0     0     0     48.26     
+  HA     0.965     0     0     0     0     48.26     
+  YA     0.965     0     0     0     0     48.26     
+  JI     0.948     0     0     0     0     47.39     
+  ZI     0.948     0     0     0     0     47.39     
+  HI     0.948     0     0     0     0     47.39     
+  QU     0.913     0     0     0     0     45.65     
+  WU     0.913     0     0     0     0     45.65     
+  HU     0.913     0     0     0     0     45.65     
+
+--- 7. CV-GRID GAP-FIT TEST ---
+  Restricting to GENUINE GAPS (excluding controls):
+    #1  JO   composite=52.00   (J-series gap (taken by R78 for *301).)
+    #2  QO   composite=50.00   (Q-series gap.)
+    #3  HO   composite=50.00   (Non-LB H-series.)
+    #4  YO   composite=50.00   (J/y series gap.)
+    #5  HE   composite=48.26   (Non-LB H-series.)
+
+--- 8. HONEST VERDICT ---
+  Word-position fractions: stand=0.35 init=0.52 med=0.00 fin=0.13
+  Classification: LIKELY PREFIX OR INITIAL SYLLABOGRAM
+  Best syllabic value (composite #1): JO
+  Runner-up: QO
+  Third: HO
+  Confidence:  LOW   (A-only sign, no external anchor; n=23)
+               Upgradable to LOW-MODERATE if syllabographic
+               classification holds and top-1 is consistent
+               with R67 vowel-frequency profile.
+
+================================================================================
+SIGN *308
+================================================================================
+
+--- 1. ATTESTATION SUMMARY ---
+  Total token occurrences: 14
+  Distinct inscriptions:   10
+
+  Word-position distribution:
+    standalone     12  (85.7%)
+    final           2  (14.3%)
+
+  Site distribution:
+    Haghia Triada               11  (78.6%)
+    Khania                       2  (14.3%)
+    Arkhalkhori                  1  (7.1%)
+
+  Support distribution:
+    Tablet                      13  (92.9%)
+    Metal object                 1  (7.1%)
+
+  Distinct word-forms (top 12):
+    *308                             12
+    *188-*308                         1
+    I-*308                            1
+
+--- 2. BIGRAM PROFILE ---
+  Preceding (X-*308):
+    (initial)              12  (85.7%)
+    *188                    1  (7.1%)
+    I                       1  (7.1%)
+  Following (*308-Y):
+    (final)                14  (100.0%)
+
+  Trigram (X - *308 - Y) contexts (top 10):
+    (start)      - *308 - (end)         12
+    *188         - *308 - (end)         1
+    I            - *308 - (end)         1
+
+--- 3. STRATUM CONTEXT ---
+    ?              14  (100.0%)
+
+--- 4. COSINE SIMILARITY VS LB FILLED SYLLABOGRAMS ---
+  (In-word bigram observations: 2)
+  Top-15 most similar LB signs:
+    Sign   Joint      Pre_sim    Fol_sim    Tokens
+    -------------------------------------------------------
+    PI     0.1528     0.3056     0.0000     58
+    TO     0.1231     0.2462     0.0000     17
+    KE     0.1213     0.2425     0.0000     16
+    SE     0.0796     0.1592     0.0000     67
+    DU     0.0729     0.1458     0.0000     78
+    ZU     0.0676     0.1353     0.0000     32
+    NA     0.0658     0.1316     0.0000     158
+    DA     0.0639     0.1279     0.0000     138
+    TI     0.0581     0.1162     0.0000     111
+    KO     0.0460     0.0921     0.0000     15
+    JA     0.0365     0.0730     0.0000     169
+    DE     0.0300     0.0600     0.0000     35
+    ZA     0.0276     0.0552     0.0000     40
+    MI     0.0229     0.0458     0.0000     96
+    QA     0.0225     0.0449     0.0000     45
+
+--- 5. CROSS-SCRIPT (CH / CM) VISUAL COGNATE CHECK ---
+  Per R52 triangulation: *308 is A-only - no LB/CH/CM cognate.
+  Published inventories consulted:
+    - CH (Younger 2024, Decorte 2018):  no visual match
+    - CM  (Olivier 2007, Valerio 2016):  no visual match
+  External transfer evidence cannot decide *308.
+
+--- 6. CANDIDATE PHONETIC-VALUE SCORING ---
+  Cand   Phon_avg  PGR   LB    DIV   HUR   Composite 
+  -------------------------------------------------------
+  JO     0.989     0     1     0     0     51.46     
+  DA     1.000     0     0     0     0     50.00      [CONTROL]
+  TI     1.000     0     0     0     0     50.00      [CONTROL]
+  RO     1.000     0     0     0     0     50.00      [CONTROL]
+  SA     1.000     0     0     0     0     50.00      [CONTROL]
+  QO     0.989     0     0     0     0     49.46     
+  QU     0.989     0     0     0     0     49.46     
+  WU     0.989     0     0     0     0     49.46     
+  HA     0.989     0     0     0     0     49.46     
+  HE     0.989     0     0     0     0     49.46     
+  HO     0.989     0     0     0     0     49.46     
+  HU     0.989     0     0     0     0     49.46     
+  YA     0.989     0     0     0     0     49.46     
+  YO     0.989     0     0     0     0     49.46     
+  JI     0.971     0     0     0     0     48.57     
+  ZI     0.971     0     0     0     0     48.57     
+  HI     0.971     0     0     0     0     48.57     
+
+--- 7. CV-GRID GAP-FIT TEST ---
+  Restricting to GENUINE GAPS (excluding controls):
+    #1  JO   composite=51.46   (J-series gap (taken by R78 for *301).)
+    #2  QO   composite=49.46   (Q-series gap.)
+    #3  QU   composite=49.46   (Q-series gap.)
+    #4  WU   composite=49.46   (W-series gap.)
+    #5  HA   composite=49.46   (Non-LB H-series: /h/ likely a Minoan phoneme.)
+
+--- 8. HONEST VERDICT ---
+  Word-position fractions: stand=0.86 init=0.00 med=0.00 fin=0.14
+  Classification: LIKELY LOGOGRAM (>50%% standalone)
+  Best syllabic value (composite #1): JO
+  Runner-up: QO
+  Third: QU
+  Confidence:  LOW   (A-only sign, no external anchor; n=14)
+               Upgradable to LOW-MODERATE if syllabographic
+               classification holds and top-1 is consistent
+               with R67 vowel-frequency profile.
+
+================================================================================
+AGGREGATE IMPACT IF ALL 4 READINGS ACCEPTED AT MODERATE
+================================================================================
+
+  Total target tokens (*304/*305/*306/*308):  99
+  Distinct inscriptions containing >=1 target: 80
+  Total corpus tokens (atoms): ~7471
+  Total inscriptions in corpus: 1721
+
+  Target tokens / corpus tokens = 1.33%
+  Target inscriptions / corpus = 4.65%
+
+  IF all 4 readings are accepted at MODERATE confidence:
+    - 99 additional corpus tokens become phonetically resolvable
+    - 80 additional inscriptions move from LOW->MODERATE on the
+      decipherment ladder (where target sign was the sole blocker).
+    - Marginal CV-grid coverage gain: adds 4 phonetic values to the
+      27 A-only sign roster, leaving 23 A-only signs LOW-confidence.
+
+  CAUTION:
+    - Total target tokens = 99 (cf. *301 alone = ~290).
+    - The 4 signs together are still <1/3 the corpus weight of *301.
+    - LOW-MODERATE is the *ceiling* without bilingual evidence.
+
+--- PER-SIGN VERDICT TABLE ---
+  Sign   Tokens  Inscs   Classification                 Best     2nd      3rd
+  ------------------------------------------------------------------------------
+  *304   42      38      LIKELY LOGOGRAM (>50%% standal JI       JO       QO
+  *305   20      19      LIKELY LOGOGRAM (>50%% standal JO       QO       HO
+  *306   23      21      LIKELY PREFIX OR INITIAL SYLLA JO       QO       HO
+  *308   14      10      LIKELY LOGOGRAM (>50%% standal JO       QO       QU
+
+--- AGGREGATE TOP-1 READING SET ---
+  Proposed top-1 assignments:
+    *304 -> JI
+    *305 -> JO
+    *306 -> JO
+    *308 -> JO
+
+  CONFLICTS (same value assigned to multiple signs):
+    JO assigned to 3 signs - INTERNAL INCONSISTENCY
+  This is a known feature of A-only signs whose profiles all
+  resemble a small set of frequent LB syllabograms statistically.
+  Distinct readings require external (visual/bilingual) anchors.
+
+================================================================================
+END OF R79 A-ONLY SIGNS AUDIT
+================================================================================
