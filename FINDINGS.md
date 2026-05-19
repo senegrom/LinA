@@ -389,6 +389,33 @@ substratum-loss invocation survives a formal cross-case test, and
 the project's falsifier ledger has been refreshed to 36 entries at
 0.855 testability without losing Popperian discipline.**
 
+**Rounds 75-76 follow-ups (pre-registered NF21-NF25 falsifiers;
+first end-to-end translation under the converged model;
+`analysis/predict_5_falsifiers.py`,
+`analysis/libation_translator_r72.py`).** Two further audits
+push the R71-R72 ledger forward. R75 pre-registers 5 new
+falsifiers NF21-NF25 across 4 evidence categories: P5 STRICT/LOOSE
+LB-to-Greek control (DIGITAL, score 0.815) testing the
+methodological bifurcation directly, P1 STRICT-survivable
+Anatolian-Neolithic cognates (LINGUISTIC, 0.551), P4 Layer-1 vs
+Layer-2 chronological priority (ARCHAEOLOGICAL, 0.545), P3
+Phaistos Disc phonotactic sister-distance (DIGITAL, 0.423), and
+P2 Eteocretan-era aDNA 1200-700 BCE (GENETIC, 0.378); projected
+falsifiability index moves from 0.855 to **0.862 (eminently
+testable)**. R76 applies the R72 converged model to the
+38-inscription libation-formula corpus end-to-end: **HIGH
+confidence 9 / 38 (24%, including IOZa2, IOZa3, IOZa7, IOZa9,
+IOZb10, KYZa2, PKZa27, SYZa8, ARZf1, ARZf2)**, MODERATE 16 (42%),
+LOW 13 (34%); **26.7% of tokens read HIGH end-to-end**; token
+stratum balance CORE 27.4% + MIXED 29.6% = effective CORE 57.0%,
+Layer-2 11.9%, Toponym 3.0%, Layer-1 2.2%, Unknown 25.9%;
+biggest remaining decipherment blocker is sign *301 (multiple
+LOW inscriptions). **Combined R75-R76 reading: the falsifier
+ledger extends to 41 entries at 0.862 projected testability, and
+the project produces its first END-TO-END translation effort
+under the converged model with a 9/38 HIGH-confidence anchor
+set.**
+
 **The picture as of Round 30 (theoretical shift)**: through Rounds
 22-27 the working model was a **Bronze-Age areal Tyrsenian Sprachbund**
 (H_AREA, Bayesian P=94.26%-97.21%). Rounds 28-30 added enough new
