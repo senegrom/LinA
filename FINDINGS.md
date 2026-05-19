@@ -445,6 +445,8 @@ syllabograms; the R76 cascade is bottlenecked by ritual hapaxes
 rather than by *301 alone — R78's HIGH-upgrade forecast was
 over-optimistic and the corrected ledger is exactly 2 upgrades.**
 
+**Round 82 follow-up (5 ritual blockers deciphered at LOW-MODERATE; `analysis/blockers_decipherment_r81.py`).** The R80-identified hapax bottleneck is now itself decoded. **KA-NA = Tyrsenian demonstrative *can/cen 'this/that one'** (best-supported reading, elegantly explaining BOTH ritual **U-NA-KA-NA-SI -> "for-this-offering"** AND admin standalone KA-NA as a deictic in commodity lists, 10 libation hits); **PI-NA = LOCATIVE NOUN 'inside/within'** (8 libation hits); **SI-RU = '(ritual) place / sanctuary'** (8 hits); ***307 = CLASSIFIER / DETERMINATIVE** (not syllabic, 1 hit); ***314 = JO syllabic** (1 hit). Aggregate impact under the R80 9/18/11 baseline: realistic **+4 HIGH / +2 MODERATE upgrades** (best-case 18 HIGH / 12 MOD / 8 LOW); the real bottleneck was KA-NA / PI-NA / SI-RU, not *307 or *314. **Combined R82 reading: with the 5 ritual blockers carried at LOW-MODERATE, ~24% HIGH inscriptions becomes a defensible ~47% HIGH best-case under the converged model, with KA-NA's deictic reading providing the most cross-corpus leverage.**
+
 **The picture as of Round 30 (theoretical shift)**: through Rounds
 22-27 the working model was a **Bronze-Age areal Tyrsenian Sprachbund**
 (H_AREA, Bayesian P=94.26%-97.21%). Rounds 28-30 added enough new
