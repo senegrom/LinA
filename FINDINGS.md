@@ -363,6 +363,32 @@ converged model as a single reference; aDNA is supportive but no
 longer the discriminator -- the discriminating evidence lives in
 the corpus-linguistic channels.**
 
+**Rounds 71-72 follow-ups (substratum-loss formal test; 36-falsifier
+audit refresh; `analysis/substratum_loss_test.py`,
+`analysis/falsifier_audit_refresh.py`).** Two further audits
+stress-test the R68 framing. R71 formally tests the "standard
+substratum-loss" invocation against 7 documented reference cases
+(Iberian->Castilian, Brittonic->English, Native American->American
+English, Etruscan->Latin, Sumerian->Akkadian, Hattic->Hittite,
+Hurrian->Urartian->surrounding): LA's asymmetry score (toponym
+signal preserved + appellative signal lost) is **4 -- top end of
+the 1-4 range, mean 2.86** -- and LA matches the **three CLEANEST
+documented loss cases** (Iberian->Castilian, Brittonic->English,
+Native American->American English). The R68 "Pre-Greek paradox"
+resolution is therefore **statistically defensible, not ad-hoc**.
+R72 refreshes R31's 16-falsifier audit under the R55-R70 framework
+and adds 20 new falsifiers (NF1-NF20): of the 16 R31 originals, 3
+STILL_ACTIVE / 6 CONFIRMED / 6 PARTIALLY_FALSIFIED / 1 SUPERSEDED /
+0 FALSIFIED (**13/16 status-flipped**); of the 20 new, 9 CONFIRMED
+/ 5 PARTIALLY_FALSIFIED / 5 FALSIFIED / 1 STILL_ACTIVE; total 36
+falsifiers; the falsifiability index rises from 0.827 to **0.855
+(eminently testable)**; the Popperian signature shows 5
+high-falsifiability new claims observed and overconfident
+sub-claims paid down. **Combined R71-R72 reading: the R68
+substratum-loss invocation survives a formal cross-case test, and
+the project's falsifier ledger has been refreshed to 36 entries at
+0.855 testability without losing Popperian discipline.**
+
 **The picture as of Round 30 (theoretical shift)**: through Rounds
 22-27 the working model was a **Bronze-Age areal Tyrsenian Sprachbund**
 (H_AREA, Bayesian P=94.26%-97.21%). Rounds 28-30 added enough new
