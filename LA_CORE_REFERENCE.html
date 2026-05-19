@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Linear A &mdash; A Computational Reference (LA-CORE, R68)</title>
+<title>Linear A &mdash; A Computational Reference (LA-CORE, R90)</title>
 <style>
   :root {
     --accent: #1a5490;
@@ -324,13 +324,15 @@
 
 <header class="title">
   <h1>Linear A &mdash; A Computational Reference</h1>
-  <p class="subtitle">The LA-CORE thesis: substrate, contact layers, and the converged R68 model</p>
+  <p class="subtitle">The LA-CORE thesis: substrate, contact layers, decipherment progress through R90</p>
   <div class="meta">
-    <span><strong>Round 68</strong></span>
+    <span><strong>Round 90</strong></span>
     <span>|</span>
     <span>Compiled 2026-05</span>
     <span>|</span>
     <span>1,721 inscriptions &middot; 620 LA-CORE lexemes</span>
+    <span>|</span>
+    <span>36 falsifiers &middot; 0.855 falsifiability index</span>
     <span>|</span>
     <a class="badge" href="https://github.com/senegrom/LinA" rel="noopener">github.com/senegrom/LinA</a>
   </div>
@@ -342,9 +344,12 @@
     <li><a href="#summary">Executive summary</a></li>
     <li><a href="#posterior">Posterior distribution</a></li>
     <li><a href="#model">Two-layer / three-tier model</a></li>
+    <li><a href="#decipherment">Decipherment progress (R76&ndash;R90)</a></li>
     <li><a href="#catalog">LA-CORE feature catalog</a></li>
+    <li><a href="#onomastics">PN onomastic stratification (R88)</a></li>
     <li><a href="#relatives">Related languages</a></li>
     <li><a href="#ledger">Evidence ledger</a></li>
+    <li><a href="#falsifiers">Falsifier audit (R72)</a></li>
     <li><a href="#open">Open questions</a></li>
     <li><a href="#reproduce">Reproduce results</a></li>
   </ol>
@@ -356,10 +361,12 @@
 <section id="summary">
   <h2 class="section"><span class="num">1.</span>Executive summary</h2>
 
-  <p class="lead">After 68 rounds of computational analysis of the published Linear A corpus
+  <p class="lead">After 90 rounds of computational analysis of the published Linear A corpus
   (1,721 inscriptions, c. 1700&ndash;1450&nbsp;BCE), the project has converged on a
   multi-tier model that separates the substrate language of Bronze-Age Crete
-  from the contact layers and toponymic fossils that surface in the same script.</p>
+  from the contact layers and toponymic fossils that surface in the same script.
+  Two end-to-end stratum-coloured translators (libation and admin) operate on
+  the corpus at HIGH-confidence rates of 39.5% and 24% (PN-tagged half-credit).</p>
 
   <p>The core analytical move is the <strong>stratum split</strong>: the LA appellative
   lexicon (n=620, dubbed <em>LA-CORE</em>) is statistically separable from a
@@ -397,11 +404,30 @@
   (decimal integers + sexagesimal fractions) and tablet arithmetic are
   CONFIRMED at T1.</p>
 
-  <p>The lexicon is largely opaque: 13 of 71 glossary entries are T1-CONFIRMED;
-  combined T1+T2+T5 entries cover ~65% of Minoan tokens. The project's
-  evidential weight rests primarily on <em>grammatical structure</em>, not on
-  lexical translation, and no bilingual exists. The converged thesis is
-  reported as a credible set, not a point estimate.</p>
+  <p>The lexicon remains largely opaque, but R76&ndash;R90 made substantial
+  practical progress on translation by separating <em>structural</em> from
+  <em>content</em> resolution. The R76 libation translator (38 stone-vessel
+  inscriptions) read 23.7% HIGH. R82 deciphered five ritual blockers (PI-NA
+  "inside/within"; SI-RU "sanctuary"; KA-NA "this/that" DEM; *314=JO; *307=JI
+  classifier) at LOW-MODERATE confidence, lifting R84's libation HIGH-rate
+  to <strong>39.5%</strong> via six MOD&rarr;HIGH upgrades (IOZa14/15, KOZa1,
+  SYZa3, TLZa1, VRYZa1). R86 confirmed the admin translator is
+  <em>PN-bottlenecked</em>: only ~5% of clay tablets contain the R82 blockers,
+  so the libation gains do not transfer. R88 then classified the top-100
+  personal names into onomastic families: <strong>68% LA-CORE / 12% Tyrsenian
+  L1 / 9% Anatolian L2 / 7% Hurrian / 4% opaque</strong>. R90's PN-tagged admin
+  translator awards half-credit to family-tagged slots, lifting the clay-tablet
+  HIGH-rate from 18.7% (R85 baseline) to <strong>24.1%</strong> under R89-half
+  (+22 tablets) and 30.4% under R89-full (+48 tablets). Sign *301 (290+
+  attestations) remains the single highest-priority unresolved syllabogram;
+  R78 places JO at 40&ndash;55% probability, ZI 15&ndash;25%.</p>
+
+  <p>The converged thesis is reported as a credible set, not a point estimate.
+  Falsifiability has improved across the programme: the R72 audit refresh
+  catalogues <strong>36 falsifiers</strong> (up from R31's 16) with mean
+  falsifiability score <strong>0.855</strong> (R31: 0.827), squarely in the
+  "eminently testable" band. Five new pre-registered falsifiers (R75) push
+  the next decade of testable predictions.</p>
 </section>
 
 <!-- ============================================================ -->
@@ -854,10 +880,266 @@
 </section>
 
 <!-- ============================================================ -->
-<!-- 4. CATALOG SECTIONS                                           -->
+<!-- 4. DECIPHERMENT PROGRESS (R76-R90)                            -->
+<!-- ============================================================ -->
+<section id="decipherment">
+  <h2 class="section"><span class="num">4.</span>Decipherment progress (R76&ndash;R90)</h2>
+
+  <p>R76&ndash;R90 introduced two end-to-end <em>stratum-coloured</em>
+  translators, one for the libation-formula corpus (38 stone vessels) and
+  one for the administrative corpus (411 clay tablets). Each token is tagged
+  with its stratum (CORE / LAYER-1 / LAYER-2 / TOPONYM / MIXED) and a
+  per-token confidence (HIGH / MODERATE / LOW). Inscription-level confidence
+  follows a deterministic rule: HIGH iff &ge;50% tokens HIGH <em>and</em>
+  &ge;60% catalogued (libation), or analogous rules for admin.</p>
+
+  <h3>4.1 Libation translator evolution (R76 &rarr; R84)</h3>
+  <p>Three checkpoints: R76 (baseline), R80 (after *301 was tagged
+  MIXED-301), R84 (after R82 deciphered five ritual blockers at LOW-MOD
+  semantic confidence).</p>
+
+  <div class="svg-figure" role="img" aria-label="Bar chart showing libation translator HIGH/MOD/LOW counts at R76, R80, R84">
+    <svg viewBox="0 0 800 340" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+      <defs>
+        <style>
+          .ax { stroke: #6b6b70; stroke-width: 1; fill: none; }
+          .gr { stroke: #e3e6ec; stroke-width: 1; stroke-dasharray: 2,3; fill: none; }
+          .lb { font: 11px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a4a4f; }
+          .lbb { font: 12px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1d1d1f; font-weight: 600; }
+          .tt { font: 13px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a4a4f; font-weight: 600; }
+          .pct { font: 10.5px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #ffffff; font-weight: 600; }
+          .pctd { font: 10.5px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a4a4f; font-weight: 600; }
+          .bh { fill: #1a5490; }
+          .bm { fill: #7c9dc4; }
+          .bl { fill: #b8c9dc; }
+        </style>
+      </defs>
+      <text x="400" y="20" text-anchor="middle" class="tt">Libation translator: HIGH / MOD / LOW (n=38 inscriptions)</text>
+
+      <!-- gridlines: y_max=20, scale 240/20=12 per unit; y_top=60 (20), y_bot=300 (0) -->
+      <line class="gr" x1="80" y1="60"  x2="760" y2="60"/>
+      <line class="gr" x1="80" y1="120" x2="760" y2="120"/>
+      <line class="gr" x1="80" y1="180" x2="760" y2="180"/>
+      <line class="gr" x1="80" y1="240" x2="760" y2="240"/>
+      <line class="ax" x1="80" y1="300" x2="760" y2="300"/>
+      <line class="ax" x1="80" y1="60"  x2="80"  y2="300"/>
+
+      <text x="72" y="64"  text-anchor="end" class="lb">20</text>
+      <text x="72" y="124" text-anchor="end" class="lb">15</text>
+      <text x="72" y="184" text-anchor="end" class="lb">10</text>
+      <text x="72" y="244" text-anchor="end" class="lb">5</text>
+      <text x="72" y="304" text-anchor="end" class="lb">0</text>
+
+      <!-- Three groups: R76, R80, R84. Each has 3 bars HIGH/MOD/LOW. -->
+      <!-- R76: HIGH=9, MOD=16, LOW=13. R80: HIGH=9, MOD=18, LOW=11. R84: HIGH=15, MOD=12, LOW=11 -->
+      <!-- group x-centres: 200, 400, 600. bar width 50, spacing 4 -->
+      <!-- R76 -->
+      <g>
+        <rect class="bh" x="120" y="192" width="50" height="108"/>
+        <text x="145" y="208" text-anchor="middle" class="pct">9</text>
+        <rect class="bm" x="175" y="108" width="50" height="192"/>
+        <text x="200" y="124" text-anchor="middle" class="pct">16</text>
+        <rect class="bl" x="230" y="144" width="50" height="156"/>
+        <text x="255" y="160" text-anchor="middle" class="pctd">13</text>
+        <text x="200" y="318" text-anchor="middle" class="lbb">R76 (baseline)</text>
+        <text x="200" y="333" text-anchor="middle" class="lb">23.7% HIGH</text>
+      </g>
+      <!-- R80 -->
+      <g>
+        <rect class="bh" x="320" y="192" width="50" height="108"/>
+        <text x="345" y="208" text-anchor="middle" class="pct">9</text>
+        <rect class="bm" x="375" y="84" width="50" height="216"/>
+        <text x="400" y="100" text-anchor="middle" class="pct">18</text>
+        <rect class="bl" x="430" y="168" width="50" height="132"/>
+        <text x="455" y="184" text-anchor="middle" class="pctd">11</text>
+        <text x="400" y="318" text-anchor="middle" class="lbb">R80 (MIXED-301)</text>
+        <text x="400" y="333" text-anchor="middle" class="lb">23.7% HIGH</text>
+      </g>
+      <!-- R84 -->
+      <g>
+        <rect class="bh" x="520" y="120" width="50" height="180"/>
+        <text x="545" y="136" text-anchor="middle" class="pct">15</text>
+        <rect class="bm" x="575" y="156" width="50" height="144"/>
+        <text x="600" y="172" text-anchor="middle" class="pct">12</text>
+        <rect class="bl" x="630" y="168" width="50" height="132"/>
+        <text x="655" y="184" text-anchor="middle" class="pctd">11</text>
+        <text x="600" y="318" text-anchor="middle" class="lbb">R84 (R82-blockers)</text>
+        <text x="600" y="333" text-anchor="middle" class="lb">39.5% HIGH (+6)</text>
+      </g>
+
+      <!-- legend top-right -->
+      <g>
+        <rect class="bh" x="660" y="42" width="14" height="12"/>
+        <text x="678" y="52" class="lb">HIGH</text>
+        <rect class="bm" x="710" y="42" width="14" height="12"/>
+        <text x="728" y="52" class="lb">MOD</text>
+        <rect class="bl" x="660" y="58" width="14" height="12"/>
+        <text x="678" y="68" class="lb">LOW</text>
+      </g>
+    </svg>
+  </div>
+  <p class="svg-caption"><strong>Figure 2a.</strong> Libation translator confidence-class
+  distribution at three checkpoints. R84's +6 HIGH upgrades come from semantic
+  glosses for PI-NA, SI-RU, KA-NA at LOW-MOD confidence: the host inscriptions
+  cross the HIGH-rate threshold even though the underlying readings remain
+  themselves modestly supported.</p>
+
+  <h3>4.2 Admin translator evolution (R85 &rarr; R90)</h3>
+  <p>R85 ran the admin translator on 411 clay tablets and 42 strict
+  KU-RO/KI-RO tablets and confirmed the PN-bottleneck: R82's five blockers
+  touch only ~5% of tablets, yielding +0 HIGH (versus libation's +6).
+  R88 then classified the top-100 PNs by onomastic family (68%
+  LA-CORE / 12% L1 / 9% L2 / 7% HU). R90 awards <em>half-credit</em> to
+  PN family-tagged slots (R89-half) or <em>full credit</em> (R89-full).</p>
+
+  <div class="svg-figure" role="img" aria-label="Bar chart showing admin translator HIGH/MOD/LOW counts at R85, R89-half, R89-full">
+    <svg viewBox="0 0 800 340" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+      <defs>
+        <style>
+          .ax2 { stroke: #6b6b70; stroke-width: 1; fill: none; }
+          .gr2 { stroke: #e3e6ec; stroke-width: 1; stroke-dasharray: 2,3; fill: none; }
+          .lb2 { font: 11px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a4a4f; }
+          .lbb2 { font: 12px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1d1d1f; font-weight: 600; }
+          .tt2 { font: 13px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a4a4f; font-weight: 600; }
+          .pct2 { font: 10px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #ffffff; font-weight: 600; }
+          .pctd2 { font: 10px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a4a4f; font-weight: 600; }
+          .bh2 { fill: #1a5490; }
+          .bm2 { fill: #7c9dc4; }
+          .bl2 { fill: #b8c9dc; }
+        </style>
+      </defs>
+      <text x="400" y="20" text-anchor="middle" class="tt2">Admin translator: HIGH / MOD / LOW (n=411 clay tablets)</text>
+
+      <!-- gridlines: y_max=250 scale 240/250 = 0.96 per unit; y_top=60 (250), y_bot=300 (0) -->
+      <line class="gr2" x1="80" y1="60"  x2="760" y2="60"/>
+      <line class="gr2" x1="80" y1="108" x2="760" y2="108"/>
+      <line class="gr2" x1="80" y1="156" x2="760" y2="156"/>
+      <line class="gr2" x1="80" y1="204" x2="760" y2="204"/>
+      <line class="gr2" x1="80" y1="252" x2="760" y2="252"/>
+      <line class="ax2" x1="80" y1="300" x2="760" y2="300"/>
+      <line class="ax2" x1="80" y1="60"  x2="80"  y2="300"/>
+
+      <text x="72" y="64"  text-anchor="end" class="lb2">250</text>
+      <text x="72" y="112" text-anchor="end" class="lb2">200</text>
+      <text x="72" y="160" text-anchor="end" class="lb2">150</text>
+      <text x="72" y="208" text-anchor="end" class="lb2">100</text>
+      <text x="72" y="256" text-anchor="end" class="lb2">50</text>
+      <text x="72" y="304" text-anchor="end" class="lb2">0</text>
+
+      <!-- R85: HIGH=77, MOD=206, LOW=128.  R89-half: 99,239,73. R89-full: 125,226,60 -->
+      <!-- scale: y = 300 - v*0.96. -->
+      <!-- R85 -->
+      <g>
+        <rect class="bh2" x="120" y="226" width="50" height="74"/>
+        <text x="145" y="242" text-anchor="middle" class="pct2">77</text>
+        <rect class="bm2" x="175" y="102" width="50" height="198"/>
+        <text x="200" y="118" text-anchor="middle" class="pct2">206</text>
+        <rect class="bl2" x="230" y="177" width="50" height="123"/>
+        <text x="255" y="193" text-anchor="middle" class="pctd2">128</text>
+        <text x="200" y="318" text-anchor="middle" class="lbb2">R85 (baseline)</text>
+        <text x="200" y="333" text-anchor="middle" class="lb2">18.7% HIGH</text>
+      </g>
+      <!-- R89-half -->
+      <g>
+        <rect class="bh2" x="320" y="205" width="50" height="95"/>
+        <text x="345" y="221" text-anchor="middle" class="pct2">99</text>
+        <rect class="bm2" x="375" y="71"  width="50" height="229"/>
+        <text x="400" y="87" text-anchor="middle" class="pct2">239</text>
+        <rect class="bl2" x="430" y="230" width="50" height="70"/>
+        <text x="455" y="246" text-anchor="middle" class="pctd2">73</text>
+        <text x="400" y="318" text-anchor="middle" class="lbb2">R89-half (PN tag x0.5)</text>
+        <text x="400" y="333" text-anchor="middle" class="lb2">24.1% HIGH (+22)</text>
+      </g>
+      <!-- R89-full -->
+      <g>
+        <rect class="bh2" x="520" y="180" width="50" height="120"/>
+        <text x="545" y="196" text-anchor="middle" class="pct2">125</text>
+        <rect class="bm2" x="575" y="83"  width="50" height="217"/>
+        <text x="600" y="99" text-anchor="middle" class="pct2">226</text>
+        <rect class="bl2" x="630" y="242" width="50" height="58"/>
+        <text x="655" y="258" text-anchor="middle" class="pctd2">60</text>
+        <text x="600" y="318" text-anchor="middle" class="lbb2">R89-full (PN tag x1)</text>
+        <text x="600" y="333" text-anchor="middle" class="lb2">30.4% HIGH (+48)</text>
+      </g>
+
+      <g>
+        <rect class="bh2" x="660" y="42" width="14" height="12"/>
+        <text x="678" y="52" class="lb2">HIGH</text>
+        <rect class="bm2" x="710" y="42" width="14" height="12"/>
+        <text x="728" y="52" class="lb2">MOD</text>
+        <rect class="bl2" x="660" y="58" width="14" height="12"/>
+        <text x="678" y="68" class="lb2">LOW</text>
+      </g>
+    </svg>
+  </div>
+  <p class="svg-caption"><strong>Figure 2b.</strong> Admin translator
+  confidence-class distribution at three checkpoints. R85 found PN
+  opacity is the primary blocker. R89-half awards half-credit to
+  family-tagged PN slots; R89-full awards full credit. The
+  user-facing headline number is R89-half (24.1%), since
+  family-tagging is a stratum reading, not a referential decipherment.</p>
+
+  <h3>4.3 Sign *301 = JO (R78)</h3>
+  <p>The single most frequent A-only sign (*301, 290+ tokens, 4th most
+  frequent in the corpus) was the standing blocker on the libation
+  formula. R78 (<a href="https://github.com/senegrom/LinA/blob/master/analysis/sign301_decipherment_r77.py"><code>sign301_decipherment_r77.py</code></a>)
+  combined bigram-profile cosine similarity against LB filled
+  syllabograms, phonotactic candidate-scoring, CV-grid gap-fit, and
+  lexical anchor checks. The verdict places <strong>JO at
+  40&ndash;55%</strong> probability (parsimonious by syllabary-gap
+  argument; strongest LB-substrate lexical hit "i-jo" = 'his/hers'),
+  ZI at 15&ndash;25% (slight phonetic match to Anatolian siwa-/tiwa-
+  sun-god), and JI / A2 / HA at 5&ndash;10% each. *301 is a structural
+  dual-function sign: logographic on ~82% of attestations (Haghia
+  Triada nodules) and syllabographic in the libation formula
+  (A-TA-I-*301-WA-JA). Without a bilingual, &gt;80% confidence
+  cannot be reached.</p>
+
+  <h3>4.4 R82 ritual blockers (5 readings)</h3>
+  <table>
+    <thead><tr><th>Blocker</th><th>R82 reading</th><th>Confidence</th><th>Libation impact</th></tr></thead>
+    <tbody>
+      <tr><td>PI-NA</td><td>'inside / within' (LOCATIVE noun)</td><td class="conf-mod">LOW-MOD</td><td>8 inscs hosted I-PI-NA-MA/MI-NA</td></tr>
+      <tr><td>SI-RU</td><td>'(ritual) place / sanctuary'</td><td class="conf-mod">LOW-MOD</td><td>8 inscs hosted SI-RU(-TE) closer</td></tr>
+      <tr><td>KA-NA</td><td>'this/that one' (Tyrsenian DEM accusative; p=0.30 leading)</td><td class="conf-mod">LOW-MOD</td><td>10 inscs hosted U-NA-KA-NA-SI/TI</td></tr>
+      <tr><td>*314</td><td>JO (J-series gap)</td><td class="conf-low">LOW</td><td>1 inscription</td></tr>
+      <tr><td>*307</td><td>JI / classifier (people/group)</td><td class="conf-low">LOW</td><td>1 inscription</td></tr>
+    </tbody>
+  </table>
+  <p>The five readings together lifted libation HIGH-rate from 23.7%
+  (R76 baseline) to 39.5% (R84) via 6 MOD&rarr;HIGH upgrades. Honest
+  caveat: all five glosses are LOW-MOD; if any one is wrong, the
+  corresponding host inscriptions revert. No structural
+  re-decipherment occurred &mdash; only semantic content was attached
+  to morphologically-resolved opaque slots.</p>
+
+  <h3>4.5 What stays unresolved</h3>
+  <ul class="tight">
+    <li><strong>*301 sign (JO ~50%):</strong> resolves to a probability,
+        not a value. ~25&ndash;30% residual probability that *301 is
+        non-syllabic (complex onset, non-CV phoneme, or a true
+        logogram with no productive syllabic reading).</li>
+    <li><strong>Verbal morphology (catalog B.7):</strong> still the
+        weakest subsystem. R82's KA-NA = DEM accusative is contestable;
+        U-NA-(RU-)KA-NA-(SI/TI) parses morphologically but the verbal
+        semantics is heuristic.</li>
+    <li><strong>Closed ritual lexicon:</strong> PI-NA, SI-RU,
+        KA-NA glosses are LOW-MOD ceiling without a bilingual.</li>
+    <li><strong>Admin PN referents:</strong> R88 onomastic family
+        tagging cannot identify <em>who</em> any individual was. Cross-
+        tablet PN-identity checks (HT86a/86b/117a) give prosopography,
+        not biography.</li>
+    <li><strong>Hapax middles:</strong> PKZa11 PI-TE-RI / A-KO-A-NE;
+        PKZa12 A-PA-DU-PA / JA-PA-QA; PRZa1 SE-TO-I-JA A-SA-SA-*802-ME
+        remain LOW.</li>
+  </ul>
+</section>
+
+<!-- ============================================================ -->
+<!-- 5. CATALOG SECTIONS                                           -->
 <!-- ============================================================ -->
 <section id="catalog">
-  <h2 class="section"><span class="num">4.</span>LA-CORE feature catalog</h2>
+  <h2 class="section"><span class="num">5.</span>LA-CORE feature catalog</h2>
   <p>The catalog summarises LA-CORE under six headings plus a Confidence Ledger.
   Full text in
   <a href="https://github.com/senegrom/LinA/blob/master/analysis/la_core_feature_catalog_results.txt"><code>analysis/la_core_feature_catalog_results.txt</code></a>
@@ -1043,9 +1325,48 @@
       <pre>A301 A302 A303 A304 A305 A306 A307 A308 A309 A310 A311 A312 A313
 A314 A315 A316 A317 A318 A319 A320 A321 A322 A323 A325 A326 A328 A329</pre>
       <p>27 signs with no LB/CH/CM counterpart. Some likely logograms; others
-      may be allographs. The high-frequency *301 (290+ attestations; 4th
-      most frequent in the corpus) is the strongest candidate for an
-      unrecovered phonetic value (probably "JO" on distributional grounds; T4).</p>
+      may be allographs. Two follow-up audits resolve the most pressing
+      cases at LOW-MOD confidence.</p>
+
+      <h3>D.4a Sign *301 (R78)</h3>
+      <p>The high-frequency *301 (290+ attestations; 4th most frequent in
+      the corpus) is the standing blocker on the libation formula. R78
+      (<a href="https://github.com/senegrom/LinA/blob/master/analysis/sign301_decipherment_r77.py"><code>sign301_decipherment_r77.py</code></a>)
+      combined four independent lines:</p>
+      <table>
+        <thead><tr><th>Candidate</th><th>P (post-R55)</th><th>Anchor</th></tr></thead>
+        <tbody>
+          <tr><td>JO</td><td>40&ndash;55%</td><td>J-series syllabary gap; LB-substrate lexical hit i-jo "his/hers"; favoured by composite score 96.95</td></tr>
+          <tr><td>ZI</td><td>15&ndash;25%</td><td>slight phonetic match to Anatolian /siwa-/ sun-god; Z-series rare in LA</td></tr>
+          <tr><td>JI / A2 / HA</td><td>5&ndash;10% each</td><td>phonotactic-feasible but no lexical anchor</td></tr>
+          <tr><td>non-syllabic</td><td>~25&ndash;30%</td><td>complex onset / non-Greek phoneme / pure logogram</td></tr>
+        </tbody>
+      </table>
+      <p>*301 is structurally <em>dual-function</em>: logographic on Haghia
+      Triada nodules (~82% of occurrences) and syllabographic in the
+      libation formula (A-TA-I-*301-WA-JA). Without a bilingual no
+      candidate rises above MODERATE. Treated as [MIXED-301] in R80+
+      translator output.</p>
+
+      <h3>D.4b Other A-only signs (R79)</h3>
+      <p>R79 (<a href="https://github.com/senegrom/LinA/blob/master/analysis/a_only_signs_audit_r79.py"><code>a_only_signs_audit_r79.py</code></a>)
+      applied the *301 methodology to *304, *305, *306, *308. Verdict:</p>
+      <table>
+        <thead><tr><th>Sign</th><th>Tokens</th><th>Classification</th><th>Best</th><th>2nd</th></tr></thead>
+        <tbody>
+          <tr><td>*304</td><td>42</td><td>LIKELY LOGOGRAM (79% standalone)</td><td>JI</td><td>JO</td></tr>
+          <tr><td>*305</td><td>20</td><td>LIKELY LOGOGRAM (>50% standalone)</td><td>JO</td><td>QO</td></tr>
+          <tr><td>*306</td><td>23</td><td>LIKELY PREFIX OR INITIAL SYLLABOGRAM</td><td>JO</td><td>QO</td></tr>
+          <tr><td>*308</td><td>14</td><td>LIKELY LOGOGRAM (86% standalone)</td><td>JO</td><td>QO</td></tr>
+        </tbody>
+      </table>
+      <p>JO assigned to 3 of the 4 candidate signs is an
+      <em>internal inconsistency</em> &mdash; a known artefact of A-only
+      signs whose bigram profiles all resemble the same small set of
+      frequent LB syllabograms. Distinct readings require external
+      (visual or bilingual) anchors. All four are mostly logograms;
+      their full resolution would resolve 99 corpus tokens (vs 290 for
+      *301 alone), so the aggregate decipherment gain is modest.</p>
     </div>
   </details>
 
@@ -1303,10 +1624,129 @@ A314 A315 A316 A317 A318 A319 A320 A321 A322 A323 A325 A326 A328 A329</pre>
 </section>
 
 <!-- ============================================================ -->
-<!-- 5. RELATED LANGUAGES                                          -->
+<!-- 6. PN ONOMASTIC STRATIFICATION (R88)                          -->
+<!-- ============================================================ -->
+<section id="onomastics">
+  <h2 class="section"><span class="num">6.</span>PN onomastic stratification (R88)</h2>
+
+  <p>R88 (<a href="https://github.com/senegrom/LinA/blob/master/analysis/pn_etymology_r87.py"><code>pn_etymology_r87.py</code></a>)
+  classified the top-100 personal names from the admin corpus into onomastic
+  families by consonant-skeleton scoring against five reference vocabularies
+  (LA-CORE lexemes; Etruscan; Hittite-Luwian-Hattic; Hurrian; West-Semitic).
+  Each PN scored on length / vowel-share / suffix / cognate match.</p>
+
+  <div class="svg-figure" role="img" aria-label="Pie chart of PN onomastic family distribution">
+    <svg viewBox="0 0 800 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+      <defs>
+        <style>
+          .pi-core { fill: #1a5490; }
+          .pi-l1   { fill: #4a7ab0; }
+          .pi-l2   { fill: #7c9dc4; }
+          .pi-hu   { fill: #b8c9dc; }
+          .pi-op   { fill: #d8d8dc; }
+          .plb { font: 11px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1d1d1f; font-weight: 600; }
+          .plb-w { font: 11px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #ffffff; font-weight: 600; }
+          .plb-s { font: 10px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a4a4f; }
+          .ptt { font: 13px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a4a4f; font-weight: 600; }
+        </style>
+      </defs>
+      <text x="400" y="22" text-anchor="middle" class="ptt">PN onomastic family distribution (top-100 admin PNs; R88)</text>
+
+      <!-- pie centred at (220, 160), radius 90 -->
+      <!-- segments: CORE 68% (245deg), L1 12% (43deg), L2 9% (32deg), HU 7% (25deg), OP 4% (14deg) -->
+      <!-- start angle -90 = top -->
+      <!-- using SVG path arcs -->
+      <!-- CORE: 0..68% -->
+      <path class="pi-core" d="M 220 160 L 220 70 A 90 90 0 1 1 145.95 207.55 Z"/>
+      <!-- L1: 68..80% -->
+      <path class="pi-l1"   d="M 220 160 L 145.95 207.55 A 90 90 0 0 1 130.49 167.42 Z"/>
+      <!-- L2: 80..89% -->
+      <path class="pi-l2"   d="M 220 160 L 130.49 167.42 A 90 90 0 0 1 140.13 124.51 Z"/>
+      <!-- HU: 89..96% -->
+      <path class="pi-hu"   d="M 220 160 L 140.13 124.51 A 90 90 0 0 1 169.50 89.91 Z"/>
+      <!-- OP: 96..100% -->
+      <path class="pi-op"   d="M 220 160 L 169.50 89.91 A 90 90 0 0 1 220 70 Z"/>
+
+      <!-- Slice labels (white inside the pie, only for big slices) -->
+      <text x="245" y="170" text-anchor="middle" class="plb-w">CORE 68%</text>
+
+      <!-- right-side legend with examples -->
+      <g>
+        <rect class="pi-core" x="360" y="62" width="16" height="14"/>
+        <text x="382" y="74" class="plb">LA-CORE  68%  (Pre-Greek / Aegean Neolithic substrate)</text>
+        <text x="396" y="88" class="plb-s">native suffixes -NA / -RU / -RE / -NU; cf. KI-DA-RO, MA-DI, SA-RU, DA-RE</text>
+
+        <rect class="pi-l1" x="360" y="100" width="16" height="14"/>
+        <text x="382" y="112" class="plb">Tyrsenian L1  12%  (Etruscan-like contact layer)</text>
+        <text x="396" y="126" class="plb-s">cf. KU-PA<sub>3</sub>-NU (~Etr.), TA-NA-TI (Etr. thana + -ti)</text>
+
+        <rect class="pi-l2" x="360" y="138" width="16" height="14"/>
+        <text x="382" y="150" class="plb">Anatolian L2  9%  (Hittite / Luwian / Hattic)</text>
+        <text x="396" y="164" class="plb-s">cf. SI-MI-TA (Hatt.); MU-RU; TI-NU</text>
+
+        <rect class="pi-hu" x="360" y="176" width="16" height="14"/>
+        <text x="382" y="188" class="plb">Hurrian  7%</text>
+        <text x="396" y="202" class="plb-s">background-level consonant-skeleton coincidences</text>
+
+        <rect class="pi-op" x="360" y="214" width="16" height="14"/>
+        <text x="382" y="226" class="plb">Opaque / no family score &ge; 0.5  4%</text>
+
+        <text x="360" y="258" class="plb">aDNA cross-corroboration:</text>
+        <text x="360" y="272" class="plb-s">PN phonotactic profile matches R58 LA-CORE signature</text>
+        <text x="360" y="284" class="plb-s">(a 0.37 / i 0.22 / u 0.24 / e 0.12 / o 0.01) at low-e/low-o</text>
+      </g>
+    </svg>
+  </div>
+  <p class="svg-caption">
+    <strong>Figure 5.</strong> Onomastic family distribution of the top-100
+    admin PNs (R88). The CORE plurality and the CORE-conformant phonotactic
+    profile (vowel-share / CV-rate / mean syllables) are consistent with
+    R72's stratified model: admin PNs are predominantly substrate-formed,
+    with scattered L1/L2/HU minorities.
+  </p>
+
+  <h3>6.1 Cross-script LB attestations</h3>
+  <p>Eighteen Linear A PNs reappear in Linear B at Knossos (DMic Aura Jorro
+  dictionary), every one flagged 'non-Greek' / 'incierta'. The strongest single
+  piece of evidence for substrate continuity:</p>
+  <table>
+    <thead><tr><th>LA &harr; LB</th><th>Site</th><th>R88 family</th></tr></thead>
+    <tbody>
+      <tr><td>KI-DA-RO &harr; ki-da-ro</td><td>KN / PY</td><td>LA-CORE / 0.90</td></tr>
+      <tr><td>MA-DI &harr; ma-di</td><td>KN / PY</td><td>LA-CORE / 0.70</td></tr>
+      <tr><td>SA-RU &harr; sa-ru</td><td>KN</td><td>LA-CORE? / 1.00</td></tr>
+      <tr><td>DA-RE &harr; da-re</td><td>KN ('incierta')</td><td>LA-CORE / 0.70</td></tr>
+      <tr><td>MA-RU &harr; ma-ru</td><td>KN</td><td>Tyrsenian-L1 (STRICT-PASS)</td></tr>
+      <tr><td>MU-RU &harr; mu-ru</td><td>KN</td><td>LA-CORE? / 1.00</td></tr>
+      <tr><td>PA-DE &harr; pa-de</td><td>KN F-class</td><td>Tyrsenian-L1? / 0.50 (Cretan deity)</td></tr>
+      <tr><td>PA-RA-NE &harr; pa-ra-ne</td><td>KN</td><td>LA-CORE / 0.90</td></tr>
+    </tbody>
+  </table>
+
+  <h3>6.2 What PN onomastics delivers</h3>
+  <ul class="tight">
+    <li><strong>Stratum tag (not gloss).</strong> Even when a PN is unglossed,
+        we can tag it CORE vs L1 vs L2 with consonant-skeleton scoring. This
+        converts 'opaque PN slot' into 'PN slot of family X', useful for
+        the R89 admin translator.</li>
+    <li><strong>Suffix-paradigm recovery.</strong> -TE / -RU / -RE / -NU / -NA
+        tails are dominated by LA-CORE (productive substrate). Consistent
+        with R44 STRICT-PASS case suffixes (-SI, -TI, -NA) acting on PNs.</li>
+    <li><strong>Cross-site identity.</strong> CORE-tagged PNs recurring across
+        HT86a/86b/117a are plausibly the same person.</li>
+    <li><strong>Foreign-individual flagging.</strong> L1/L2/HU minorities
+        identifiable within a CORE-dominant roster &mdash; a real
+        prosopographic move.</li>
+    <li><strong>Ceiling.</strong> Cannot translate the <em>referent</em>
+        of a name. Knowing 'Smith' is English does not identify the Smith.</li>
+  </ul>
+</section>
+
+<!-- ============================================================ -->
+<!-- 7. RELATED LANGUAGES                                          -->
 <!-- ============================================================ -->
 <section id="relatives">
-  <h2 class="section"><span class="num">5.</span>Related languages</h2>
+  <h2 class="section"><span class="num">7.</span>Related languages</h2>
 
   <p>The diagram below shows the script line (Cretan Hieroglyphic &rarr;
   Linear A &rarr; Linear B), the sister-script relationship to Cypro-Minoan,
@@ -1443,10 +1883,10 @@ A314 A315 A316 A317 A318 A319 A320 A321 A322 A323 A325 A326 A328 A329</pre>
 </section>
 
 <!-- ============================================================ -->
-<!-- 6. EVIDENCE LEDGER (compact)                                  -->
+<!-- 8. EVIDENCE LEDGER (compact)                                  -->
 <!-- ============================================================ -->
 <section id="ledger">
-  <h2 class="section"><span class="num">6.</span>Evidence ledger &mdash; headline claims</h2>
+  <h2 class="section"><span class="num">8.</span>Evidence ledger &mdash; headline claims</h2>
   <p>Compact ledger of the project's major claims, with confidence and the
   audit script that established each. Items are cross-referenced to GitHub for
   reproducibility.</p>
@@ -1546,8 +1986,106 @@ A314 A315 A316 A317 A318 A319 A320 A321 A322 A323 A325 A326 A328 A329</pre>
         <td>R66</td>
         <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/palatial_collapse_test.py"><code>palatial_collapse_test.py</code></a></td>
       </tr>
+      <tr>
+        <td>Substratum-loss profile: LA asymmetry score 4/5 matches Iberian / Brittonic / Native-American (R71)</td>
+        <td class="conf-high">HIGH (qualitative)</td>
+        <td>R71</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/substratum_loss_test.py"><code>substratum_loss_test.py</code></a></td>
+      </tr>
+      <tr>
+        <td>Falsifier audit refresh: 36 falsifiers, mean falsifiability 0.855 (R31 baseline 0.827)</td>
+        <td class="conf-high">HIGH</td>
+        <td>R72</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/falsifier_audit_refresh.py"><code>falsifier_audit_refresh.py</code></a></td>
+      </tr>
+      <tr>
+        <td>Five new pre-registered falsifiers (P1&ndash;P5; STRICT/LOOSE adjudication top-ranked)</td>
+        <td class="conf-high">HIGH (programmatic)</td>
+        <td>R75</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/predict_5_falsifiers.py"><code>predict_5_falsifiers.py</code></a></td>
+      </tr>
+      <tr>
+        <td>Libation translator: 23.7% HIGH baseline (R76); 39.5% HIGH after R82 blocker glosses (R84)</td>
+        <td class="conf-high">HIGH (structural); LOW-MOD (semantic)</td>
+        <td>R76, R84</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/libation_translator_r83_blockers.py"><code>libation_translator_r83_blockers.py</code></a></td>
+      </tr>
+      <tr>
+        <td>Sign *301 = JO at P~40&ndash;55% (R78); structural dual-function (logogram + syllabogram)</td>
+        <td class="conf-mod">MODERATE (T4)</td>
+        <td>R78</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/sign301_decipherment_r77.py"><code>sign301_decipherment_r77.py</code></a></td>
+      </tr>
+      <tr>
+        <td>A-only signs *304/*305/*306/*308 mostly logographic; phonetic top-1 internally inconsistent (JO 3x)</td>
+        <td class="conf-low">LOW (no external anchor)</td>
+        <td>R79</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/a_only_signs_audit_r79.py"><code>a_only_signs_audit_r79.py</code></a></td>
+      </tr>
+      <tr>
+        <td>Five R82 ritual-blocker readings (PI-NA, SI-RU, KA-NA, *314, *307)</td>
+        <td class="conf-low">LOW-MODERATE</td>
+        <td>R82</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/blockers_decipherment_r81.py"><code>blockers_decipherment_r81.py</code></a></td>
+      </tr>
+      <tr>
+        <td>Admin translator: 18.7% HIGH baseline (R85); PN-bottlenecked (5 blockers touch only ~5% of tablets)</td>
+        <td class="conf-high">HIGH</td>
+        <td>R86</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/admin_translator_r85.py"><code>admin_translator_r85.py</code></a></td>
+      </tr>
+      <tr>
+        <td>PN onomastic stratification: 68% LA-CORE / 12% L1 / 9% L2 / 7% HU / 4% opaque (top-100)</td>
+        <td class="conf-mod">MODERATE</td>
+        <td>R88</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/pn_etymology_r87.py"><code>pn_etymology_r87.py</code></a></td>
+      </tr>
+      <tr>
+        <td>PN-tagged admin translator: +22 HIGH (R89-half) / +48 HIGH (R89-full)</td>
+        <td class="conf-mod">MODERATE</td>
+        <td>R90</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/admin_translator_r89_pn_tagged.py"><code>admin_translator_r89_pn_tagged.py</code></a></td>
+      </tr>
     </tbody>
   </table>
+
+  <h3>8.1 Pre-Greek substratum-loss formal test (R71)</h3>
+  <p>R71 (<a href="https://github.com/senegrom/LinA/blob/master/analysis/substratum_loss_test.py"><code>substratum_loss_test.py</code></a>)
+  tested whether LA's appellative-vs-toponym Pre-Greek-signal
+  asymmetry matches the standard substratum-loss profile, or is an
+  artefact of either (i) a Pre-Greek toponym surge with no substrate
+  beneath, or (ii) a fake substrate signal in the toponym set. An
+  ordinal 0&ndash;5 rubric was applied to LA and six documented
+  substratum-loss reference cases.</p>
+  <table>
+    <thead><tr><th>Case</th><th>Toponym</th><th>Appellative</th><th>Asymmetry</th><th>Time gap</th></tr></thead>
+    <tbody>
+      <tr><td>Linear A &rarr; Greek</td><td>5</td><td>1</td><td>4</td><td>~1000 yr</td></tr>
+      <tr><td>Iberian/Basque &rarr; Castilian</td><td>5</td><td>1</td><td>4</td><td>~2000 yr</td></tr>
+      <tr><td>Brittonic &rarr; English</td><td>5</td><td>1</td><td>4</td><td>~1500 yr</td></tr>
+      <tr><td>Native American &rarr; US English</td><td>5</td><td>1</td><td>4</td><td>~400 yr</td></tr>
+      <tr><td>Etruscan &rarr; Latin</td><td>4</td><td>3</td><td>1</td><td>~600 yr</td></tr>
+      <tr><td>Italic substrate &rarr; Vulgar Latin</td><td>3</td><td>2</td><td>1</td><td>~500 yr</td></tr>
+      <tr><td>Slavic substrate &rarr; Hungarian</td><td>3</td><td>1</td><td>2</td><td>~1000 yr</td></tr>
+    </tbody>
+  </table>
+  <p>LA's asymmetry score (4) is shared with the three cleanest
+  documented substratum-loss cases in the world. The 'standard
+  substratum-loss pattern' invocation in the R68 LA-CORE catalog
+  is therefore <em>not ad-hoc</em> &mdash; it is the empirically attested
+  profile in well-documented language-replacement scenarios. The
+  alternative hypothesis H_NO_SUBSTRATE predicts the unattested
+  low-toponym + low-appellative cell, decisively falsified by R61's
+  BF=1.88&times;10<sup>5</sup>. Limitation: the rubric is qualitative,
+  so the match cannot be given a numeric Bayes factor.</p>
+
+  <div class="callout">
+    <strong>Diagnostic uniqueness.</strong> Across the 7 reference cases,
+    no case shows the pattern of strong toponym signal <em>without</em>
+    some substrate beneath it. The asymmetric pattern (top &gt;&gt;
+    app) is therefore specifically diagnostic of substratum loss with
+    toponym persistence.
+  </div>
 
   <div class="callout warn">
     <strong>Calibration note.</strong> "HIGH (within model)" on the R63 posterior
@@ -1562,51 +2100,191 @@ A314 A315 A316 A317 A318 A319 A320 A321 A322 A323 A325 A326 A328 A329</pre>
 </section>
 
 <!-- ============================================================ -->
-<!-- 7. OPEN QUESTIONS                                             -->
+<!-- 9. FALSIFIER AUDIT (R72)                                      -->
+<!-- ============================================================ -->
+<section id="falsifiers">
+  <h2 class="section"><span class="num">9.</span>Falsifier audit (R72)</h2>
+
+  <p>R72 (<a href="https://github.com/senegrom/LinA/blob/master/analysis/falsifier_audit_refresh.py"><code>falsifier_audit_refresh.py</code></a>)
+  refreshed the R31 16-falsifier ledger under the R55&ndash;R70 framework
+  and folded in 20 new falsifiers (NF1&ndash;NF20) introduced by R33&ndash;R70
+  analyses. Status taxonomy: <em>STILL_ACTIVE</em> (claim retained, falsifier
+  not observed); <em>CONFIRMED</em> (positive evidence accumulated);
+  <em>PARTIALLY_FALSIFIED</em> (falsifying observation partly observed; claim
+  survives in restricted form); <em>FALSIFIED</em> (falsifying observation
+  observed; original claim refuted); <em>SUPERSEDED</em> (claim reframed
+  onto a different layer / hypothesis).</p>
+
+  <div class="svg-figure" role="img" aria-label="Stacked bar showing falsifier-status distribution: 36 falsifiers across status categories">
+    <svg viewBox="0 0 800 220" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+      <defs>
+        <style>
+          .fa-c   { fill: #1a6c3a; }   /* CONFIRMED */
+          .fa-a   { fill: #1a5490; }   /* STILL_ACTIVE */
+          .fa-pf  { fill: #b88a14; }   /* PARTIALLY_FALSIFIED */
+          .fa-f   { fill: #a14545; }   /* FALSIFIED */
+          .fa-s   { fill: #7c9dc4; }   /* SUPERSEDED */
+          .fl   { font: 11px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a4a4f; }
+          .flb  { font: 12px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1d1d1f; font-weight: 600; }
+          .flw  { font: 11px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #ffffff; font-weight: 600; }
+          .ftt  { font: 13px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a4a4f; font-weight: 600; }
+        </style>
+      </defs>
+      <text x="400" y="20" text-anchor="middle" class="ftt">36 falsifiers on the R72 ledger (16 original R31 + 20 new R33&ndash;R70)</text>
+
+      <!-- bars at y=50 (R31 16 falsifiers), y=100 (NF1-NF20), y=150 (total) -->
+      <!-- bar width 680, x=80..760, height 30 -->
+      <!-- R31: 3 active, 6 confirmed, 6 PF, 0 F, 1 SUPERSEDED -->
+      <!-- NF:   1 active, 9 confirmed, 5 PF, 5 F, 0 SUPERSEDED -->
+
+      <text x="74" y="68" text-anchor="end" class="flb">R31 (16)</text>
+      <!-- segments (width 680/16 = 42.5 per unit) -->
+      <!-- ACTIVE 3 -->
+      <rect class="fa-a"  x="80"  y="50" width="127.5" height="30"/>
+      <text x="143.75" y="69" text-anchor="middle" class="flw">3 ACTIVE</text>
+      <!-- CONFIRMED 6 -->
+      <rect class="fa-c"  x="207.5" y="50" width="255" height="30"/>
+      <text x="335" y="69" text-anchor="middle" class="flw">6 CONFIRMED</text>
+      <!-- PF 6 -->
+      <rect class="fa-pf" x="462.5" y="50" width="255" height="30"/>
+      <text x="590" y="69" text-anchor="middle" class="flw">6 PART-FALS</text>
+      <!-- SUPERSEDED 1 -->
+      <rect class="fa-s"  x="717.5" y="50" width="42.5" height="30"/>
+      <text x="738.75" y="69" text-anchor="middle" class="flw">1 SUP</text>
+
+      <text x="74" y="118" text-anchor="end" class="flb">NF (20)</text>
+      <!-- segments (width 680/20 = 34 per unit) -->
+      <!-- ACTIVE 1 -->
+      <rect class="fa-a"  x="80"  y="100" width="34"  height="30"/>
+      <text x="97" y="119" text-anchor="middle" class="flw">1</text>
+      <!-- CONFIRMED 9 -->
+      <rect class="fa-c"  x="114" y="100" width="306" height="30"/>
+      <text x="267" y="119" text-anchor="middle" class="flw">9 CONFIRMED</text>
+      <!-- PF 5 -->
+      <rect class="fa-pf" x="420" y="100" width="170" height="30"/>
+      <text x="505" y="119" text-anchor="middle" class="flw">5 PART-FALS</text>
+      <!-- FALSIFIED 5 -->
+      <rect class="fa-f"  x="590" y="100" width="170" height="30"/>
+      <text x="675" y="119" text-anchor="middle" class="flw">5 FALSIFIED</text>
+
+      <!-- Aggregate / total -->
+      <text x="74" y="168" text-anchor="end" class="flb">All (36)</text>
+      <!-- 4 ACTIVE, 15 CONFIRMED, 11 PF, 5 F, 1 SUP. width 680/36 = 18.89 per unit -->
+      <rect class="fa-a"  x="80"  y="150" width="75.56" height="30"/>
+      <text x="117.78" y="169" text-anchor="middle" class="flw">4 ACT</text>
+      <rect class="fa-c"  x="155.56" y="150" width="283.33" height="30"/>
+      <text x="297.22" y="169" text-anchor="middle" class="flw">15 CONFIRMED</text>
+      <rect class="fa-pf" x="438.89" y="150" width="207.78" height="30"/>
+      <text x="542.78" y="169" text-anchor="middle" class="flw">11 PART-FALS</text>
+      <rect class="fa-f"  x="646.67" y="150" width="94.44" height="30"/>
+      <text x="693.89" y="169" text-anchor="middle" class="flw">5 F</text>
+      <rect class="fa-s"  x="741.11" y="150" width="18.89" height="30"/>
+      <text x="750.56" y="169" text-anchor="middle" class="flw">1</text>
+
+      <!-- legend / metric below -->
+      <text x="400" y="200" text-anchor="middle" class="fl">Mean falsifiability score: 0.855 (R72) vs 0.827 (R31) &mdash; "eminently testable" band (&ge; 0.85)</text>
+    </svg>
+  </div>
+  <p class="svg-caption">
+    <strong>Figure 6.</strong> Status distribution of the 36-falsifier ledger.
+    Of the 16 R31 falsifiers, only F1 (LA bilingual), F5 (10+ Swadesh
+    cognates), and F11 (improved divergence dating) remain STILL_ACTIVE.
+    NF1, NF6, NF7, NF11, NF12 have been FALSIFIED (the project paid down its
+    falsifiability debt). The overall falsifiability index rose to 0.855
+    (vs 0.827 at R31), placing the project in the "eminently testable" band.
+  </p>
+
+  <h3>9.1 Five new pre-registered falsifiers (R75)</h3>
+  <p>R75 (<a href="https://github.com/senegrom/LinA/blob/master/analysis/predict_5_falsifiers.py"><code>predict_5_falsifiers.py</code></a>)
+  selected five high-leverage testable predictions by multiplicative
+  scoring on four axes (falsifiability, info-value, feasibility,
+  independence). Pre-registered 2026-05-19.</p>
+  <table>
+    <thead><tr><th>Rank</th><th>ID</th><th>Category</th><th>Composite</th><th>Question</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>P5</td><td>Digital</td><td>0.815</td><td>STRICT-LOOSE adjudication: apply STRICT R44 coding to LB &rarr; Iron-Age Greek control. If STRICT recovers &lt;60% of known LB-Greek cognates, LOOSE is vindicated.</td></tr>
+      <tr><td>2</td><td>P1</td><td>Linguistic</td><td>0.551</td><td>STRICT-survivable LA &harr; Pre-Proto-Anatolian cognates: apply R44 four-criteria to Kloekhorst/Yakubovich. &ge;3 STRICT hits &rArr; H_NEO BF ~ 100&ndash;1000.</td></tr>
+      <tr><td>3</td><td>P4</td><td>Archaeological</td><td>0.545</td><td>Layer-1 vs Layer-2 chronological priority via tablet date-stamps: Layer-1 should be pre-1450-BCE-only; Layer-2 extends into LM-IIIA-B.</td></tr>
+      <tr><td>4</td><td>P3</td><td>Digital</td><td>0.423</td><td>Phaistos Disc phonotactic sister-distance: composite distance to LA-CORE should rank #1 or #2 among 7 reference families.</td></tr>
+      <tr><td>5</td><td>P2</td><td>Genetic</td><td>0.378</td><td>Eteocretan-era aDNA (LM IIIC &ndash; Iron Age): does substrate continuity hold post-1450 BCE?</td></tr>
+    </tbody>
+  </table>
+
+  <h3>9.2 Falsifiers that fired since R31</h3>
+  <ul class="tight">
+    <li><strong>NF1 (FALSIFIED).</strong> Sign *118 statistical polyvalence: claim of phonetic instability did not survive R35 re-analysis.</li>
+    <li><strong>NF6 (FALSIFIED).</strong> U-NA-(RU-)KA-NA- as a 9-form verb paradigm: R35 re-tagged as deverbal-nominal.</li>
+    <li><strong>NF7 (FALSIFIED).</strong> Hattic substrate sharing same lexical fingerprints as LA-CORE: F14 partially falsified by direct comparison.</li>
+    <li><strong>NF11 (FALSIFIED).</strong> Phaistos Disc shallow homomorphy as decisive evidence: R57d set L(H_PREGREEK) = 0.5 (NEUTRAL).</li>
+    <li><strong>NF12 (FALSIFIED).</strong> Single-coherent Pre-Greek source applies to all LA strata uniformly: R61 vs R66 split the layer.</li>
+    <li><strong>F9 (SUPERSEDED).</strong> A-SA-SA-RA-ME &equiv; Anatolian ishasara-ma: still cognate, but now classified Layer-2 contact, not LA-CORE evidence.</li>
+  </ul>
+</section>
+
+<!-- ============================================================ -->
+<!-- 10. OPEN QUESTIONS                                            -->
 <!-- ============================================================ -->
 <section id="open">
-  <h2 class="section"><span class="num">7.</span>Open questions</h2>
+  <h2 class="section"><span class="num">10.</span>Open questions</h2>
+  <p>Five questions remain, partially refined by R71&ndash;R90:</p>
   <ol class="open-questions">
-    <li><strong>The 27 A-only signs.</strong> Phonetic values for A301&ndash;A329
-    (the signs with no LB/CH/CM counterpart) cannot be triangulated from the
-    current evidence. Some are likely logograms; some may be allographs or
-    rare-context syllabograms. *301 (290+ attestations) is the highest-priority
-    target; <code>sign301_joreading.py</code> proposes "JO" at T4.</li>
+    <li><strong>The 27 A-only signs &mdash; partially refined.</strong>
+    R78 places *301 at JO with probability 40&ndash;55% (highest-priority target;
+    290+ attestations). R79 audits *304/*305/*306/*308 and finds all four are
+    mostly logographic; their phonetic top-1 assignments are <em>internally
+    inconsistent</em> (JO assigned to three of four candidates). 23 A-only
+    signs remain LOW. Resolution requires either a bilingual or visual/cognate
+    anchor.</li>
 
-    <li><strong>The H_NEO &harr; H_ANATOLIAN deep-time underdetermination.</strong>
+    <li><strong>The H_NEO &harr; H_ANATOLIAN deep-time underdetermination
+    &mdash; unchanged.</strong>
     Per-prediction cross-validation (<a href="https://github.com/senegrom/LinA/blob/master/analysis/h_neo_cross_validation.py"><code>h_neo_cross_validation.py</code></a>, R60)
-    returns H_NEO +4.5/7 vs H_ANATOLIAN +3.5/7 &mdash; the gap rests on the
-    deep-time prediction set (aDNA, Swadesh divergence-dating). Under a
-    sufficiently old H_ANATOLIAN ("H_NEO without Neolithic") the two hypotheses
-    collapse. The comparative method cannot resolve this at &gt;5,000-ya
-    depth.</li>
+    returns H_NEO +4.5/7 vs H_ANATOLIAN +3.5/7. The R75 P1 pre-registered
+    falsifier (direct STRICT-survivable Anatolian-Neolithic cognates) is the
+    cleanest discriminator and remains untested. The R75 P5 STRICT/LOOSE
+    adjudication is the higher-priority pre-registration (composite 0.815)
+    because it touches the methodological adjudication that determines
+    whether the headline is a point estimate or a credible set.</li>
 
-    <li><strong>Verb morphology.</strong> No verbal paradigm has been recovered.
-    The -KE past-tense marker rests on a single firm Tyrsenian cognate
-    (TU-RU + -KE ~ Etr <em>turuce</em>) at T4 confidence. The U-NA-KA-NA stem
-    shows 9 surface forms across the libation-formula corpus but on HT 23a and
-    HT 123+124b bare KA-NA appears in inventory context, suggesting a
-    deverbal-nominal reading.</li>
+    <li><strong>Verb morphology &mdash; partially refined, mostly unresolved.</strong>
+    R82's KA-NA = 'this/that' (Tyrsenian DEM accusative) at p=0.30 is the
+    leading current gloss, but the morphological status of the deverbal-nominal
+    stem remains heuristic. No verbal paradigm has been recovered. NF6
+    (U-NA-(RU-)KA-NA- as a 9-form verb paradigm) is FALSIFIED. The -KE
+    past-tense marker still rests on TU-RU + -KE ~ Etr <em>turuce</em> at T4.</li>
 
-    <li><strong>Lexical Pre-Greek at sub-FDR.</strong> The R66 expanded Beekes
-    glossary returns 6.5&times; enrichment over random LA tokens but 0/10
-    individual hits survive BH-FDR correction (<a href="https://github.com/senegrom/LinA/blob/master/analysis/la_core_pregreek_glossary_overlap.py"><code>la_core_pregreek_glossary_overlap.py</code></a>).
-    Whether this is real-but-sub-power signal or noise above an unmodelled
-    background is not corpus-resolvable; an expanded Beekes glossary
-    (current state-of-the-art is partial) would discriminate.</li>
+    <li><strong>Lexical Pre-Greek at sub-FDR &mdash; reframed by R71.</strong>
+    R71's qualitative substratum-loss test places LA's appellative-vs-toponym
+    asymmetry (score 4/5) in the same band as Iberian-to-Castilian,
+    Brittonic-to-English, and Native-American-to-US-English. This is not
+    a numeric Bayes factor but is structural evidence that the R66 sub-FDR
+    lexical Pre-Greek signal is consistent with the expected substratum-loss
+    profile, not a methodological flaw. An expanded Beekes glossary would
+    still discriminate but is no longer the bottleneck.</li>
 
-    <li><strong>The Phaistos Disc.</strong> R37 / R55 / R57 suggest a sister-of-LA-CORE
-    reading but combined BF=0.5 (low power; consistent with H_PD_LA_SISTER
-    but undecisive). A second corpus of PD-language text would change the
-    inference; none has been found in over a century.</li>
+    <li><strong>Decipherment ceiling vs translation ceiling &mdash; new
+    framing (R86 / R90).</strong> R86 confirmed that admin tablets are
+    PN-bottlenecked rather than blocker-bottlenecked. R88's onomastic
+    classification + R90's PN-tagged translator delivers
+    <em>stratum-tagging</em> (CORE / L1 / L2 / HU / opaque) but cannot
+    deliver <em>referential</em> decipherment (who is U-MI-NA-SI?).
+    The structural decipherment is approaching ceiling on the libation
+    formula and ~25&ndash;30% on admin; further gains require external
+    anchors (bilingual, third corpus, or new excavation).</li>
+
+    <li><strong>The Phaistos Disc &mdash; unchanged.</strong> R37 / R55 /
+    R57 suggest a sister-of-LA-CORE reading but combined BF=0.5
+    (undecisive). R75 P3 pre-registers a phonotactic-distance test
+    (composite 0.423). A second corpus of PD-language text would
+    change the inference; none has been found in over a century.</li>
   </ol>
 </section>
 
 <!-- ============================================================ -->
-<!-- 8. REPRODUCE RESULTS                                          -->
+<!-- 11. REPRODUCE RESULTS                                         -->
 <!-- ============================================================ -->
 <section id="reproduce">
-  <h2 class="section"><span class="num">8.</span>Reproduce results</h2>
+  <h2 class="section"><span class="num">11.</span>Reproduce results</h2>
 
   <p>All analyses are deterministic Python scripts in
   <a href="https://github.com/senegrom/LinA/tree/master/analysis"><code>analysis/</code></a>.
@@ -1694,12 +2372,67 @@ pip install numpy scipy</code></pre>
         <td>R63/R68</td>
         <td>aDNA prediction re-check under R63 framework (2016&ndash;2026 lit).</td>
       </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/substratum_loss_test.py"><code>substratum_loss_test.py</code></a></td>
+        <td>R71</td>
+        <td>Formal substratum-loss-pattern test against 6 documented reference cases.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/falsifier_audit_refresh.py"><code>falsifier_audit_refresh.py</code></a></td>
+        <td>R72</td>
+        <td>36-falsifier audit refresh + 0.855 falsifiability index.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/predict_5_falsifiers.py"><code>predict_5_falsifiers.py</code></a></td>
+        <td>R75</td>
+        <td>5 pre-registered falsifiers (P1&ndash;P5) for the next decade.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/libation_translator_r72.py"><code>libation_translator_r72.py</code></a></td>
+        <td>R76</td>
+        <td>Libation translator baseline (23.7% HIGH on 38 stone vessels).</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/sign301_decipherment_r77.py"><code>sign301_decipherment_r77.py</code></a></td>
+        <td>R78</td>
+        <td>*301 = JO at P~40&ndash;55%; multi-method decipherment audit.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/a_only_signs_audit_r79.py"><code>a_only_signs_audit_r79.py</code></a></td>
+        <td>R79</td>
+        <td>*304 / *305 / *306 / *308 audit; mostly logograms.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/blockers_decipherment_r81.py"><code>blockers_decipherment_r81.py</code></a></td>
+        <td>R82</td>
+        <td>5 ritual blockers deciphered at LOW-MOD (PI-NA, SI-RU, KA-NA, *314, *307).</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/libation_translator_r83_blockers.py"><code>libation_translator_r83_blockers.py</code></a></td>
+        <td>R84</td>
+        <td>Libation translator with R82 blockers (39.5% HIGH; +6 inscs).</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/admin_translator_r85.py"><code>admin_translator_r85.py</code></a></td>
+        <td>R86</td>
+        <td>Admin translator baseline on 411 clay tablets (PN-bottlenecked).</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/pn_etymology_r87.py"><code>pn_etymology_r87.py</code></a></td>
+        <td>R88</td>
+        <td>Top-100 PN onomastic stratification (68% CORE / 12% L1 / 9% L2 / 7% HU / 4% opaque).</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/admin_translator_r89_pn_tagged.py"><code>admin_translator_r89_pn_tagged.py</code></a></td>
+        <td>R90</td>
+        <td>PN-tagged admin translator (+22 HIGH at R89-half / +48 HIGH at R89-full).</td>
+      </tr>
     </tbody>
   </table>
 
   <h3>Companion documents</h3>
   <ul class="tight">
-    <li><a href="https://github.com/senegrom/LinA/blob/master/FINDINGS.md"><code>FINDINGS.md</code></a> &mdash; calibrated round-by-round findings (R1&ndash;R68).</li>
+    <li><a href="https://github.com/senegrom/LinA/blob/master/FINDINGS.md"><code>FINDINGS.md</code></a> &mdash; calibrated round-by-round findings (R1&ndash;R90).</li>
     <li><a href="https://github.com/senegrom/LinA/blob/master/PEER_REVIEW_BRIEF.md"><code>PEER_REVIEW_BRIEF.md</code></a> &mdash; 5-page peer-review briefing.</li>
     <li><a href="https://github.com/senegrom/LinA/blob/master/CONTINGENCY_R39.md"><code>CONTINGENCY_R39.md</code></a> &mdash; LOOSE/STRICT methodological-contingency disclosure.</li>
     <li><a href="https://github.com/senegrom/LinA/blob/master/analysis/la_core_feature_catalog_results.txt"><code>la_core_feature_catalog_results.txt</code></a> &mdash; full 4,200-word catalog text.</li>
@@ -1707,7 +2440,8 @@ pip install numpy scipy</code></pre>
 </section>
 
 <footer>
-  <p>LA-CORE Reference (R68) &middot; <a href="https://github.com/senegrom/LinA">github.com/senegrom/LinA</a> &middot;
+  <p>LA-CORE Reference (R90) &middot; Compiled 2026-05-20 &middot;
+  <a href="https://github.com/senegrom/LinA">github.com/senegrom/LinA</a> &middot;
   All analyses deterministic; no random seeds. Print-friendly: use your browser's File &gt; Print.</p>
 </footer>
 
