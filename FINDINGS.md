@@ -239,6 +239,40 @@ H_NEO (R58, 39%) — but at much lower confidence than the original R31
 (99%); the R49 H_TYR signal was correct as evidence for the contact-
 layer but mis-attributed to LA-CORE in R50.
 
+**Rounds 60-61 follow-ups (H_NEO cross-validation, toponym-layer
+Pre-Greek, LAYER_2 enumeration; `analysis/h_neo_cross_validation.py`,
+`analysis/cretan_toponym_pregreek.py`,
+`analysis/layer2_anatolian_enumeration.py`).** Three further audits
+stress-test the R58 modal and sharpen the two-tier picture.
+(1) Per-prediction cross-validation on LA-CORE-specific evidence
+returns H_NEO +4.5/7 (fit 82%), H_ANATOLIAN +3.5/7 (fit 75%),
+H_ISOLATE -1.0/7 (fit 43%): **H_NEO is marginally modal but
+FRAGILE** — the gap rests on the deep-time prediction set (P1 aDNA
+chain of custody, P2 Swadesh divergence-dating), and on P3
+(Pre-Greek markers in CLEAN-CORE) the LA-CORE-internal evidence
+actually FAVOURS H_ANATOLIAN over H_NEO; under a deep-time
+H_ANATOLIAN (essentially H_NEO without "Neolithic"), the two
+collapse. (2) Cretan toponyms vs the Pre-Greek suffix system
+(LB direct equations as ground truth, e.g. PA-I-TO = Phaistos):
+the Pre-Greek **toponym suffix system IS DISCRIMINABLE at the LA
+toponym layer** — -SU/-SO -> -ssos and -TO -> -nthos are preserved;
+this is INDEPENDENT positive evidence for the R58 "broad Pre-Greek
+vicinity" reading **at the toponym layer**, even though R57 found
+Beekes' lexical-level markers absent. (3) Full HEAVY-stratum
+classification confirms the R59 two-layer structure: LAYER_1
+(Tyrsenian-specific) includes SI-KA, MA-RU, A-TA-RE; LAYER_2
+(Anatolian-areal) is the theonym family + tabarna-shaped +
+cultic-heavy words; the three R44 STRICT cognates are NOT in
+LAYER_2 — the two streams are distinct contact channels.
+**Refined post-R61 thesis: LA-CORE genetic affiliation = H_NEO
+marginally modal (39%) with H_ANATOLIAN runner-up (27%); the gap
+is FRAGILE and rests on deep-time predictions. Two-tier picture:
+Pre-Greek substrate at the TOPONYM level (positive R61 evidence);
+UNDETERMINED at the LEXICAL level (no diagnostic markers, no
+cognates). Contact-layer = two DISTINCT streams: Tyrsenian-specific
+(R44 STRICT three) + Anatolian-areal (LAYER_2 theonym family,
+tabarna-shaped, cultic-heavy).**
+
 **The picture as of Round 30 (theoretical shift)**: through Rounds
 22-27 the working model was a **Bronze-Age areal Tyrsenian Sprachbund**
 (H_AREA, Bayesian P=94.26%-97.21%). Rounds 28-30 added enough new
