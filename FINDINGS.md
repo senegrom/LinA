@@ -273,6 +273,40 @@ cognates). Contact-layer = two DISTINCT streams: Tyrsenian-specific
 (R44 STRICT three) + Anatolian-areal (LAYER_2 theonym family,
 tabarna-shaped, cultic-heavy).**
 
+**Rounds 63-64 follow-ups (toponym evidence folded into Bayesian
+synthesis; Eteocretan re-audit under R55-R61 framework;
+`analysis/bayesian_synthesis_r63.py`, `analysis/eteocretan_r60r61.py`).**
+Two further audits consolidate the R60-R61 picture. R63 folds the
+R61 Cretan-toponym Pre-Greek discriminability into the formal 25+
+evidence ledger and recomputes the full sensitivity matrix: MIDLINE
+H_NEO moves from R58 39.1% to **51.1% (+11.95pp)** — the project's
+first H_NEO majority post-R45 and the first time toponym-level
+positive evidence reaches the formal posterior; CONSERVATIVE has
+H_ANATOLIAN 30.4% / H_ISOLATE 29.5% (tied); GENEROUS has H_NEO 48.5%
+(modal flips from H_TYR); H_NEO is modal in 12/18 sensitivity cells
+(was 6/18); the biggest loser is H_ANATOLIAN (an Anatolian substrate
+would predict Anatolian, not Pre-Greek, toponyms); H_PREGREEK does
+NOT regain modality (max 12.4%), because the single positive
+toponym-layer piece cannot overcome R57's CLEAN-CORE
+double-negative on diagnostic markers and lexical cognates. R64
+re-audits Eteocretan against the R55-R61 LA-CORE / contact-layer
+framework: Eteocretan is phonotactically compatible with LA-CORE
+(mean length 5.52 vs 5.41; both nearest to Pre-Greek among the
+reference families), but Greek-alphabet transcription reveals real
+consonant density (v/c ratio 0.75 vs LA-CORE 1.14, the LA difference
+attributable to syllabary bias) with ~46% consonant-final lemmas. The
+preservation pattern is **ASYMMETRIC**: Layer-2 (Anatolian-areal
+cultic) PARTIALLY survives at sanctuary sites (anchors: Dreros 1
+*inai* -> LA I-NA-I libation IOZa11; Dreros 2 *tuprmerieia* -> LA
+DU-PU2-RE family); Layer-1 (Tyrsenian-specific administrative)
+essentially NIL preservation (0/5). Best Bayesian: H_SIST 0.345 /
+H_MIX 0.327 / H_DESC 0.249, with H_INDP decisively disfavoured
+(0.102). The mechanism is that Layer-1 was palatial-administrative
+(lost with the palaces c. 1450 BCE) while Layer-2 was a ritual
+stratum preserved at sanctuary sites where Eteocretan inscriptions
+cluster (Praisos, Dreros). R30's "sister-not-descendant" reading is
+**REFINED, not overturned**.
+
 **The picture as of Round 30 (theoretical shift)**: through Rounds
 22-27 the working model was a **Bronze-Age areal Tyrsenian Sprachbund**
 (H_AREA, Bayesian P=94.26%-97.21%). Rounds 28-30 added enough new
