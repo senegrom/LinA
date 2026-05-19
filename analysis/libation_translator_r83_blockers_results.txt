@@ -1,0 +1,754 @@
+==============================================================================
+LIBATION-FORMULA TRANSLATOR  R83  (R82 blocker readings applied)
+==============================================================================
+
+Method: R80 baseline (MIXED-301 rule) + 5 R82 blocker readings
+(KA-NA, PI-NA, SI-RU, *307, *314), all introduced at MODERATE.
+
+R82 readings:
+  KA-NA  -> 'this/that one' (Tyrsenian DEM; Etr. can/cen)
+  PI-NA  -> 'inside / within' (locative noun)
+  SI-RU  -> '(ritual) place / sanctuary'
+  *307   -> CLASSIFIER / DETERMINATIVE (people/group)
+  *314   -> JO (best A-only syllabic candidate)
+
+R80 baseline (MIXED-301) per-inscription:
+   HIGH        9 / 38
+   MODERATE   18 / 38
+   LOW        11 / 38
+
+R83 (R82 blockers) per-inscription:
+   HIGH       15 / 38
+   MODERATE   12 / 38
+   LOW        11 / 38
+
+==============================================================================
+PART 1.  PER-INSCRIPTION TRANSITION TABLE (R80 -> R83)
+==============================================================================
+
+  Name        Site            KA PI SI 7 4  R80->R83        change
+  ----------------------------------------------------------------------
+  APZa1       Apodoulou       -  -  -  - -  MODERATE -> MODERATE  
+  APZa2       Apodoulou       -  Y  -  - -  LOW   -> LOW       
+  ARZf1       Arkhalkhori     -  -  -  - -  HIGH  -> HIGH      
+  ARZf2       Arkhalkhori     -  -  -  - -  HIGH  -> HIGH      
+  IOZa14      Iouktas         -  -  Y  - -  MODERATE -> HIGH      UPGRADE
+  IOZa15      Iouktas         -  Y  Y  - -  MODERATE -> HIGH      UPGRADE
+  IOZa16      Iouktas         Y  -  -  - -  MODERATE -> MODERATE  
+  IOZa2       Iouktas         Y  Y  Y  - -  HIGH  -> HIGH      
+  IOZa3       Iouktas         -  -  -  - -  MODERATE -> MODERATE  
+  IOZa4       Iouktas         -  -  -  - -  MODERATE -> MODERATE  
+  IOZa6       Iouktas         -  -  -  - -  MODERATE -> MODERATE  
+  IOZa7       Iouktas         -  -  -  - -  HIGH  -> HIGH      
+  IOZa8       Iouktas         -  -  -  - -  MODERATE -> MODERATE  
+  IOZa9       Iouktas         Y  -  -  - -  HIGH  -> HIGH      
+  IOZb10      Iouktas         -  -  -  - -  HIGH  -> HIGH      
+  KNZa10      Knossos         -  -  -  - -  LOW   -> LOW       
+  KOZa1       Kophinas        Y  Y  Y  - Y  MODERATE -> HIGH      UPGRADE
+  KYZa2       Kythera         -  -  -  - -  HIGH  -> HIGH      
+  PKZa10      Palaikastro     -  Y  -  - -  LOW   -> LOW       
+  PKZa11      Palaikastro     Y  Y  Y  - -  MODERATE -> MODERATE  
+  PKZa12      Palaikastro     -  -  -  - -  LOW   -> LOW       
+  PKZa15      Palaikastro     -  -  -  - -  MODERATE -> MODERATE  
+  PKZa27      Palaikastro     Y  -  -  - -  HIGH  -> HIGH      
+  PKZa28      Palaikastro     -  -  -  - -  LOW   -> LOW       
+  PKZa4       Palaikastro     -  -  -  - -  MODERATE -> MODERATE  
+  PKZa8       Palaikastro     Y  -  -  Y -  LOW   -> LOW       
+  PLZf1       Platanos        -  -  -  - -  LOW   -> LOW       
+  PRZa1       Prassa          -  -  -  - -  MODERATE -> MODERATE  
+  PSZa2       Psykhro         -  -  -  - -  MODERATE -> MODERATE  
+  SYZa1       Syme            -  -  -  - -  LOW   -> LOW       
+  SYZa2       Syme            Y  -  -  - -  MODERATE -> MODERATE  
+  SYZa3       Syme            Y  -  Y  - -  MODERATE -> HIGH      UPGRADE
+  SYZa4       Syme            -  -  -  - -  LOW   -> LOW       
+  SYZa8       Syme            -  -  -  - -  HIGH  -> HIGH      
+  TLZa1       Troullos        Y  Y  Y  - -  MODERATE -> HIGH      UPGRADE
+  VRYZa1      Vrysinas        -  Y  Y  - -  MODERATE -> HIGH      UPGRADE
+  ZAZb3       Zakros          -  -  -  - -  LOW   -> LOW       
+  ZAZb34      Zakros          -  -  -  - -  LOW   -> LOW       
+
+  Total inscriptions:  38
+  Upgrades (R80->R83): 6  ['IOZa14', 'IOZa15', 'KOZa1', 'SYZa3', 'TLZa1', 'VRYZa1']
+  Downgrades:          0
+  Unchanged:           32
+
+==============================================================================
+PART 2.  TARGETED RE-RENDERINGS (R83 vs R80) -- UPGRADED + KEY
+==============================================================================
+
+##############################################################################
+# TARGET: IOZa14
+##############################################################################
+
+==============================================================================
+  [R80] IOZa14   (Iouktas | Stone vessel)
+==============================================================================
+  Translit: SI-RU-TE I-DI
+
+  Token-by-token parse:
+    SI-RU-TE                     [CORE]        -> conf=MODERATE
+        SI-RU-TE                   [CORE]        MODERATE  (to) SIRU (generic ritual place + allative -TE)
+    I-DI                         [CORE]        -> conf=LOW
+        I-                         [CORE]        HIGH      PREP 'in/to'
+        DI                         [?]           LOW       opaque stem
+
+  Stratum-coloured translation:
+    [CORE] (to) SIRU (generic ritual place + allative -TE)  |  [CORE] PREP 'in/to' + opaque stem
+
+  Stratum balance (2 tokens):
+    [CORE]          2  (100.0%)
+  Confidence: HIGH=0, MODERATE=1, LOW=1
+  Catalogued: 100% of tokens
+  Overall inscription confidence: MODERATE
+
+==============================================================================
+  [R83] IOZa14   (Iouktas | Stone vessel)
+==============================================================================
+  Translit: SI-RU-TE I-DI
+
+  Token-by-token parse:
+    SI-RU-TE                     [CORE]        -> conf=HIGH
+        SI-RU-TE                   [CORE]        HIGH      to (the) sanctuary / ritual place (SI-RU + allative -TE)
+    I-DI                         [CORE]        -> conf=LOW
+        I-                         [CORE]        HIGH      PREP 'in/to'
+        DI                         [?]           LOW       opaque stem
+
+  Stratum-coloured translation:
+    [CORE] to (the) sanctuary / ritual place (SI-RU + allative -TE)  |  [CORE] PREP 'in/to' + opaque stem
+
+  Stratum balance (2 tokens):
+    [CORE]          2  (100.0%)
+  Confidence: HIGH=1, MODERATE=0, LOW=1
+  Catalogued: 100% of tokens
+  Overall inscription confidence: HIGH
+
+  *** TRANSITION: R80=MODERATE -> R83=HIGH ***
+
+
+##############################################################################
+# TARGET: IOZa15
+##############################################################################
+
+==============================================================================
+  [R80] IOZa15   (Iouktas | Stone vessel)
+==============================================================================
+  Translit: I-PI-NA-MA SI-RU-TE
+
+  Token-by-token parse:
+    I-PI-NA-MA                   [MIXED]       -> conf=MODERATE
+        I-PI-NA-MA                 [MIXED]       MODERATE  in PI-NA (Form-A enclitic -MA)
+    SI-RU-TE                     [CORE]        -> conf=MODERATE
+        SI-RU-TE                   [CORE]        MODERATE  (to) SIRU (generic ritual place + allative -TE)
+
+  Stratum-coloured translation:
+    [MIXED] in PI-NA (Form-A enclitic -MA)  |  [CORE] (to) SIRU (generic ritual place + allative -TE)
+
+  Stratum balance (2 tokens):
+    [CORE]          1  ( 50.0%)
+    [MIXED]         1  ( 50.0%)
+  Confidence: HIGH=0, MODERATE=2, LOW=0
+  Catalogued: 100% of tokens
+  Overall inscription confidence: MODERATE
+
+==============================================================================
+  [R83] IOZa15   (Iouktas | Stone vessel)
+==============================================================================
+  Translit: I-PI-NA-MA SI-RU-TE
+
+  Token-by-token parse:
+    I-PI-NA-MA                   [MIXED]       -> conf=HIGH
+        I-PI-NA-MA                 [MIXED]       HIGH      in (the) inside / within (I-PREP + PI-NA loc-noun + -MA Form-A)
+    SI-RU-TE                     [CORE]        -> conf=HIGH
+        SI-RU-TE                   [CORE]        HIGH      to (the) sanctuary / ritual place (SI-RU + allative -TE)
+
+  Stratum-coloured translation:
+    [MIXED] in (the) inside / within (I-PREP + PI-NA loc-noun + -MA Form-A)  |  [CORE] to (the) sanctuary / ritual place (SI-RU + allative -TE)
+
+  Stratum balance (2 tokens):
+    [CORE]          1  ( 50.0%)
+    [MIXED]         1  ( 50.0%)
+  Confidence: HIGH=2, MODERATE=0, LOW=0
+  Catalogued: 100% of tokens
+  Overall inscription confidence: HIGH
+
+  *** TRANSITION: R80=MODERATE -> R83=HIGH ***
+
+
+##############################################################################
+# TARGET: KOZa1
+##############################################################################
+
+==============================================================================
+  [R80] KOZa1   (Kophinas | Stone vessel)
+==============================================================================
+  Translit: A-TA-I-*301-WA-JA / TU-RU-SA DU-*314-RE I-DA-A / U-NA-KA-NA-SI / I-PI-NA-MA SI-RU-TE
+
+  Token-by-token parse:
+    A-TA-I-*301-WA-JA            [MIXED]       -> conf=HIGH
+        A-TA-I-*301-WA-JA          [MIXED]       HIGH      this-(deity)-*301-WA, Form-A (-JA)
+    TU-RU-SA                     [LAYER-1]     -> conf=MODERATE
+        TU-RU-SA                   [LAYER-1]     MODERATE  (s.o.) gave (~ Etr. turuce)
+    DU-*314-RE                   [CORE]        -> conf=LOW
+        DU-*314                    [?]           LOW       opaque stem (contains A-only sign)
+        -RE                        [CORE]        MODERATE  Dat/Gen II 'to/of'
+    I-DA-A                       [TOPONYM]     -> conf=MODERATE
+        I-DA-A                     [TOPONYM]     MODERATE  (of) Mt. Ida (with case -A)
+    U-NA-KA-NA-SI                [MIXED]       -> conf=HIGH
+        U-NA-KA-NA-SI              [MIXED]       HIGH      dedicated-for-KA-NA (Form-A predicate; deverbal nom.)
+    I-PI-NA-MA                   [MIXED]       -> conf=MODERATE
+        I-PI-NA-MA                 [MIXED]       MODERATE  in PI-NA (Form-A enclitic -MA)
+    SI-RU-TE                     [CORE]        -> conf=MODERATE
+        SI-RU-TE                   [CORE]        MODERATE  (to) SIRU (generic ritual place + allative -TE)
+
+  Stratum-coloured translation:
+    [MIXED] this-(deity)-*301-WA, Form-A (-JA)  |  [LAYER-1] (s.o.) gave (~ Etr. turuce)  |  [CORE] opaque stem (contains A-only sign) + Dat/Gen II 'to/of'  |  [TOPONYM] (of) Mt. Ida (with case -A)  |  [MIXED] dedicated-for-KA-NA (Form-A predicate; deverbal nom.)  |  [MIXED] in PI-NA (Form-A enclitic -MA)  |  [CORE] (to) SIRU (generic ritual place + allative -TE)
+
+  Stratum balance (7 tokens):
+    [CORE]          2  ( 28.6%)
+    [LAYER-1]       1  ( 14.3%)
+    [TOPONYM]       1  ( 14.3%)
+    [MIXED]         3  ( 42.9%)
+  Confidence: HIGH=2, MODERATE=4, LOW=1
+  Catalogued: 100% of tokens
+  Overall inscription confidence: MODERATE
+
+==============================================================================
+  [R83] KOZa1   (Kophinas | Stone vessel)
+==============================================================================
+  Translit: A-TA-I-*301-WA-JA / TU-RU-SA DU-*314-RE I-DA-A / U-NA-KA-NA-SI / I-PI-NA-MA SI-RU-TE
+
+  Token-by-token parse:
+    A-TA-I-*301-WA-JA            [MIXED]       -> conf=HIGH
+        A-TA-I-*301-WA-JA          [MIXED]       HIGH      this-(deity)-*301-WA, Form-A (-JA)
+    TU-RU-SA                     [LAYER-1]     -> conf=MODERATE
+        TU-RU-SA                   [LAYER-1]     MODERATE  (s.o.) gave (~ Etr. turuce)
+    DU-*314-RE                   [CORE]        -> conf=MODERATE
+        DU-*314                    [CORE]        MODERATE  opaque stem (R82 reading: DU-JO)
+        -RE                        [CORE]        MODERATE  Dat/Gen II 'to/of'
+    I-DA-A                       [TOPONYM]     -> conf=MODERATE
+        I-DA-A                     [TOPONYM]     MODERATE  (of) Mt. Ida (with case -A)
+    U-NA-KA-NA-SI                [MIXED]       -> conf=HIGH
+        U-NA-KA-NA-SI              [MIXED]       HIGH      dedicated-for-this/that (Tyr. DEM KA-NA; Form-A predicate)
+    I-PI-NA-MA                   [MIXED]       -> conf=HIGH
+        I-PI-NA-MA                 [MIXED]       HIGH      in (the) inside / within (I-PREP + PI-NA loc-noun + -MA Form-A)
+    SI-RU-TE                     [CORE]        -> conf=HIGH
+        SI-RU-TE                   [CORE]        HIGH      to (the) sanctuary / ritual place (SI-RU + allative -TE)
+
+  Stratum-coloured translation:
+    [MIXED] this-(deity)-*301-WA, Form-A (-JA)  |  [LAYER-1] (s.o.) gave (~ Etr. turuce)  |  [CORE] opaque stem (R82 reading: DU-JO) + Dat/Gen II 'to/of'  |  [TOPONYM] (of) Mt. Ida (with case -A)  |  [MIXED] dedicated-for-this/that (Tyr. DEM KA-NA; Form-A predicate)  |  [MIXED] in (the) inside / within (I-PREP + PI-NA loc-noun + -MA Form-A)  |  [CORE] to (the) sanctuary / ritual place (SI-RU + allative -TE)
+
+  Stratum balance (7 tokens):
+    [CORE]          2  ( 28.6%)
+    [LAYER-1]       1  ( 14.3%)
+    [TOPONYM]       1  ( 14.3%)
+    [MIXED]         3  ( 42.9%)
+  Confidence: HIGH=4, MODERATE=3, LOW=0
+  Catalogued: 100% of tokens
+  Overall inscription confidence: HIGH
+
+  *** TRANSITION: R80=MODERATE -> R83=HIGH ***
+
+
+##############################################################################
+# TARGET: SYZa3
+##############################################################################
+
+==============================================================================
+  [R80] SYZa3   (Syme | Stone vessel | LMIA)
+==============================================================================
+  Translit: A-TA-I-*301-WA-JA SE-KA-NA-SI SI-RU-TE
+
+  Token-by-token parse:
+    A-TA-I-*301-WA-JA            [MIXED]       -> conf=HIGH
+        A-TA-I-*301-WA-JA          [MIXED]       HIGH      this-(deity)-*301-WA, Form-A (-JA)
+    SE-KA-NA-SI                  [MIXED]       -> conf=MODERATE
+        SE-KA-NA-SI                [MIXED]       MODERATE  (s.o.) dedicated-for-KA-NA (SE- variant prefix)
+    SI-RU-TE                     [CORE]        -> conf=MODERATE
+        SI-RU-TE                   [CORE]        MODERATE  (to) SIRU (generic ritual place + allative -TE)
+
+  Stratum-coloured translation:
+    [MIXED] this-(deity)-*301-WA, Form-A (-JA)  |  [MIXED] (s.o.) dedicated-for-KA-NA (SE- variant prefix)  |  [CORE] (to) SIRU (generic ritual place + allative -TE)
+
+  Stratum balance (3 tokens):
+    [CORE]          1  ( 33.3%)
+    [MIXED]         2  ( 66.7%)
+  Confidence: HIGH=1, MODERATE=2, LOW=0
+  Catalogued: 100% of tokens
+  Overall inscription confidence: MODERATE
+
+==============================================================================
+  [R83] SYZa3   (Syme | Stone vessel | LMIA)
+==============================================================================
+  Translit: A-TA-I-*301-WA-JA SE-KA-NA-SI SI-RU-TE
+
+  Token-by-token parse:
+    A-TA-I-*301-WA-JA            [MIXED]       -> conf=HIGH
+        A-TA-I-*301-WA-JA          [MIXED]       HIGH      this-(deity)-*301-WA, Form-A (-JA)
+    SE-KA-NA-SI                  [MIXED]       -> conf=MODERATE
+        SE-KA-NA-SI                [MIXED]       MODERATE  (s.o.) dedicated-for-this/that (SE- + KA-NA Tyr. DEM + -SI)
+    SI-RU-TE                     [CORE]        -> conf=HIGH
+        SI-RU-TE                   [CORE]        HIGH      to (the) sanctuary / ritual place (SI-RU + allative -TE)
+
+  Stratum-coloured translation:
+    [MIXED] this-(deity)-*301-WA, Form-A (-JA)  |  [MIXED] (s.o.) dedicated-for-this/that (SE- + KA-NA Tyr. DEM + -SI)  |  [CORE] to (the) sanctuary / ritual place (SI-RU + allative -TE)
+
+  Stratum balance (3 tokens):
+    [CORE]          1  ( 33.3%)
+    [MIXED]         2  ( 66.7%)
+  Confidence: HIGH=2, MODERATE=1, LOW=0
+  Catalogued: 100% of tokens
+  Overall inscription confidence: HIGH
+
+  *** TRANSITION: R80=MODERATE -> R83=HIGH ***
+
+
+##############################################################################
+# TARGET: TLZa1
+##############################################################################
+
+==============================================================================
+  [R80] TLZa1   (Troullos | Stone vessel)
+==============================================================================
+  Translit: A-TA-I-*301-WA-JA O-SU-QA-RE / JA-SA-SA-RA-ME / U-NA-KA-NA I-PI-NA-MA SI-RU-TE
+
+  Token-by-token parse:
+    A-TA-I-*301-WA-JA            [MIXED]       -> conf=HIGH
+        A-TA-I-*301-WA-JA          [MIXED]       HIGH      this-(deity)-*301-WA, Form-A (-JA)
+    O-SU-QA-RE                   [CORE]        -> conf=LOW
+        O-SU-QA                    [?]           LOW       opaque stem
+        -RE                        [CORE]        MODERATE  Dat/Gen II 'to/of'
+    JA-SA-SA-RA-ME               [LAYER-2]     -> conf=HIGH
+        JA-SA-SA-RA-ME             [LAYER-2]     HIGH      the Lady, she (Anat. ishasara-ma)
+    U-NA-KA-NA                   [MIXED]       -> conf=MODERATE
+        U-NA-KA-NA                 [MIXED]       MODERATE  dedicated-for-KA-NA (bare predicate, no case)
+    I-PI-NA-MA                   [MIXED]       -> conf=MODERATE
+        I-PI-NA-MA                 [MIXED]       MODERATE  in PI-NA (Form-A enclitic -MA)
+    SI-RU-TE                     [CORE]        -> conf=MODERATE
+        SI-RU-TE                   [CORE]        MODERATE  (to) SIRU (generic ritual place + allative -TE)
+
+  Stratum-coloured translation:
+    [MIXED] this-(deity)-*301-WA, Form-A (-JA)  |  [CORE] opaque stem + Dat/Gen II 'to/of'  |  [LAYER-2] the Lady, she (Anat. ishasara-ma)  |  [MIXED] dedicated-for-KA-NA (bare predicate, no case)  |  [MIXED] in PI-NA (Form-A enclitic -MA)  |  [CORE] (to) SIRU (generic ritual place + allative -TE)
+
+  Stratum balance (6 tokens):
+    [CORE]          2  ( 33.3%)
+    [LAYER-2]       1  ( 16.7%)
+    [MIXED]         3  ( 50.0%)
+  Confidence: HIGH=2, MODERATE=3, LOW=1
+  Catalogued: 100% of tokens
+  Overall inscription confidence: MODERATE
+
+==============================================================================
+  [R83] TLZa1   (Troullos | Stone vessel)
+==============================================================================
+  Translit: A-TA-I-*301-WA-JA O-SU-QA-RE / JA-SA-SA-RA-ME / U-NA-KA-NA I-PI-NA-MA SI-RU-TE
+
+  Token-by-token parse:
+    A-TA-I-*301-WA-JA            [MIXED]       -> conf=HIGH
+        A-TA-I-*301-WA-JA          [MIXED]       HIGH      this-(deity)-*301-WA, Form-A (-JA)
+    O-SU-QA-RE                   [CORE]        -> conf=LOW
+        O-SU-QA                    [?]           LOW       opaque stem
+        -RE                        [CORE]        MODERATE  Dat/Gen II 'to/of'
+    JA-SA-SA-RA-ME               [LAYER-2]     -> conf=HIGH
+        JA-SA-SA-RA-ME             [LAYER-2]     HIGH      the Lady, she (Anat. ishasara-ma)
+    U-NA-KA-NA                   [MIXED]       -> conf=MODERATE
+        U-NA-KA-NA                 [MIXED]       MODERATE  dedicated-for-this/that (KA-NA bare predicate)
+    I-PI-NA-MA                   [MIXED]       -> conf=HIGH
+        I-PI-NA-MA                 [MIXED]       HIGH      in (the) inside / within (I-PREP + PI-NA loc-noun + -MA Form-A)
+    SI-RU-TE                     [CORE]        -> conf=HIGH
+        SI-RU-TE                   [CORE]        HIGH      to (the) sanctuary / ritual place (SI-RU + allative -TE)
+
+  Stratum-coloured translation:
+    [MIXED] this-(deity)-*301-WA, Form-A (-JA)  |  [CORE] opaque stem + Dat/Gen II 'to/of'  |  [LAYER-2] the Lady, she (Anat. ishasara-ma)  |  [MIXED] dedicated-for-this/that (KA-NA bare predicate)  |  [MIXED] in (the) inside / within (I-PREP + PI-NA loc-noun + -MA Form-A)  |  [CORE] to (the) sanctuary / ritual place (SI-RU + allative -TE)
+
+  Stratum balance (6 tokens):
+    [CORE]          2  ( 33.3%)
+    [LAYER-2]       1  ( 16.7%)
+    [MIXED]         3  ( 50.0%)
+  Confidence: HIGH=4, MODERATE=1, LOW=1
+  Catalogued: 100% of tokens
+  Overall inscription confidence: HIGH
+
+  *** TRANSITION: R80=MODERATE -> R83=HIGH ***
+
+
+##############################################################################
+# TARGET: VRYZa1
+##############################################################################
+
+==============================================================================
+  [R80] VRYZa1   (Vrysinas | Stone vessel)
+==============================================================================
+  Translit: I-PI-NA-MA / SI-RU-TE
+
+  Token-by-token parse:
+    I-PI-NA-MA                   [MIXED]       -> conf=MODERATE
+        I-PI-NA-MA                 [MIXED]       MODERATE  in PI-NA (Form-A enclitic -MA)
+    SI-RU-TE                     [CORE]        -> conf=MODERATE
+        SI-RU-TE                   [CORE]        MODERATE  (to) SIRU (generic ritual place + allative -TE)
+
+  Stratum-coloured translation:
+    [MIXED] in PI-NA (Form-A enclitic -MA)  |  [CORE] (to) SIRU (generic ritual place + allative -TE)
+
+  Stratum balance (2 tokens):
+    [CORE]          1  ( 50.0%)
+    [MIXED]         1  ( 50.0%)
+  Confidence: HIGH=0, MODERATE=2, LOW=0
+  Catalogued: 100% of tokens
+  Overall inscription confidence: MODERATE
+
+==============================================================================
+  [R83] VRYZa1   (Vrysinas | Stone vessel)
+==============================================================================
+  Translit: I-PI-NA-MA / SI-RU-TE
+
+  Token-by-token parse:
+    I-PI-NA-MA                   [MIXED]       -> conf=HIGH
+        I-PI-NA-MA                 [MIXED]       HIGH      in (the) inside / within (I-PREP + PI-NA loc-noun + -MA Form-A)
+    SI-RU-TE                     [CORE]        -> conf=HIGH
+        SI-RU-TE                   [CORE]        HIGH      to (the) sanctuary / ritual place (SI-RU + allative -TE)
+
+  Stratum-coloured translation:
+    [MIXED] in (the) inside / within (I-PREP + PI-NA loc-noun + -MA Form-A)  |  [CORE] to (the) sanctuary / ritual place (SI-RU + allative -TE)
+
+  Stratum balance (2 tokens):
+    [CORE]          1  ( 50.0%)
+    [MIXED]         1  ( 50.0%)
+  Confidence: HIGH=2, MODERATE=0, LOW=0
+  Catalogued: 100% of tokens
+  Overall inscription confidence: HIGH
+
+  *** TRANSITION: R80=MODERATE -> R83=HIGH ***
+
+
+##############################################################################
+# TARGET: IOZa2
+##############################################################################
+
+==============================================================================
+  [R80] IOZa2   (Iouktas | Stone vessel)
+==============================================================================
+  Translit: A-TA-I-*301-WA-JA JA-DI-KI-TU JA-SA-SA-RA-ME U-NA-KA-NA-SI I-PI-NA-MA / SI-RU-TE TA-NA-RA-TE-U-TI-NU I
+
+  Token-by-token parse:
+    A-TA-I-*301-WA-JA            [MIXED]       -> conf=HIGH
+        A-TA-I-*301-WA-JA          [MIXED]       HIGH      this-(deity)-*301-WA, Form-A (-JA)
+    JA-DI-KI-TU                  [TOPONYM]     -> conf=HIGH
+        JA-DI-KI-TU                [TOPONYM]     HIGH      (of/at) Mt. Dikte (sacral -TU oblique)
+    JA-SA-SA-RA-ME               [LAYER-2]     -> conf=HIGH
+        JA-SA-SA-RA-ME             [LAYER-2]     HIGH      the Lady, she (Anat. ishasara-ma)
+    U-NA-KA-NA-SI                [MIXED]       -> conf=HIGH
+        U-NA-KA-NA-SI              [MIXED]       HIGH      dedicated-for-KA-NA (Form-A predicate; deverbal nom.)
+    I-PI-NA-MA                   [MIXED]       -> conf=MODERATE
+        I-PI-NA-MA                 [MIXED]       MODERATE  in PI-NA (Form-A enclitic -MA)
+    SI-RU-TE                     [CORE]        -> conf=MODERATE
+        SI-RU-TE                   [CORE]        MODERATE  (to) SIRU (generic ritual place + allative -TE)
+    TA-NA-RA-TE-U-TI-NU          [MIXED]       -> conf=MODERATE
+        TA-NA-RA-TE-U-TI-NU        [MIXED]       MODERATE  that-(deity-)R-TE-U-TINU (variant)
+    I                            [?]           -> conf=LOW
+        I                          [?]           LOW       uncatalogued
+
+  Stratum-coloured translation:
+    [MIXED] this-(deity)-*301-WA, Form-A (-JA)  |  [TOPONYM] (of/at) Mt. Dikte (sacral -TU oblique)  |  [LAYER-2] the Lady, she (Anat. ishasara-ma)  |  [MIXED] dedicated-for-KA-NA (Form-A predicate; deverbal nom.)  |  [MIXED] in PI-NA (Form-A enclitic -MA)  |  [CORE] (to) SIRU (generic ritual place + allative -TE)  |  [MIXED] that-(deity-)R-TE-U-TINU (variant)  |  [?]I
+
+  Stratum balance (8 tokens):
+    [CORE]          1  ( 12.5%)
+    [LAYER-2]       1  ( 12.5%)
+    [TOPONYM]       1  ( 12.5%)
+    [MIXED]         4  ( 50.0%)
+    [?]             1  ( 12.5%)
+  Confidence: HIGH=4, MODERATE=3, LOW=1
+  Catalogued: 88% of tokens
+  Overall inscription confidence: HIGH
+
+==============================================================================
+  [R83] IOZa2   (Iouktas | Stone vessel)
+==============================================================================
+  Translit: A-TA-I-*301-WA-JA JA-DI-KI-TU JA-SA-SA-RA-ME U-NA-KA-NA-SI I-PI-NA-MA / SI-RU-TE TA-NA-RA-TE-U-TI-NU I
+
+  Token-by-token parse:
+    A-TA-I-*301-WA-JA            [MIXED]       -> conf=HIGH
+        A-TA-I-*301-WA-JA          [MIXED]       HIGH      this-(deity)-*301-WA, Form-A (-JA)
+    JA-DI-KI-TU                  [TOPONYM]     -> conf=HIGH
+        JA-DI-KI-TU                [TOPONYM]     HIGH      (of/at) Mt. Dikte (sacral -TU oblique)
+    JA-SA-SA-RA-ME               [LAYER-2]     -> conf=HIGH
+        JA-SA-SA-RA-ME             [LAYER-2]     HIGH      the Lady, she (Anat. ishasara-ma)
+    U-NA-KA-NA-SI                [MIXED]       -> conf=HIGH
+        U-NA-KA-NA-SI              [MIXED]       HIGH      dedicated-for-this/that (Tyr. DEM KA-NA; Form-A predicate)
+    I-PI-NA-MA                   [MIXED]       -> conf=HIGH
+        I-PI-NA-MA                 [MIXED]       HIGH      in (the) inside / within (I-PREP + PI-NA loc-noun + -MA Form-A)
+    SI-RU-TE                     [CORE]        -> conf=HIGH
+        SI-RU-TE                   [CORE]        HIGH      to (the) sanctuary / ritual place (SI-RU + allative -TE)
+    TA-NA-RA-TE-U-TI-NU          [MIXED]       -> conf=MODERATE
+        TA-NA-RA-TE-U-TI-NU        [MIXED]       MODERATE  that-(deity-)R-TE-U-TINU (variant)
+    I                            [?]           -> conf=LOW
+        I                          [?]           LOW       uncatalogued
+
+  Stratum-coloured translation:
+    [MIXED] this-(deity)-*301-WA, Form-A (-JA)  |  [TOPONYM] (of/at) Mt. Dikte (sacral -TU oblique)  |  [LAYER-2] the Lady, she (Anat. ishasara-ma)  |  [MIXED] dedicated-for-this/that (Tyr. DEM KA-NA; Form-A predicate)  |  [MIXED] in (the) inside / within (I-PREP + PI-NA loc-noun + -MA Form-A)  |  [CORE] to (the) sanctuary / ritual place (SI-RU + allative -TE)  |  [MIXED] that-(deity-)R-TE-U-TINU (variant)  |  [?]I
+
+  Stratum balance (8 tokens):
+    [CORE]          1  ( 12.5%)
+    [LAYER-2]       1  ( 12.5%)
+    [TOPONYM]       1  ( 12.5%)
+    [MIXED]         4  ( 50.0%)
+    [?]             1  ( 12.5%)
+  Confidence: HIGH=6, MODERATE=1, LOW=1
+  Catalogued: 88% of tokens
+  Overall inscription confidence: HIGH
+
+  *** TRANSITION: R80=HIGH -> R83=HIGH ***
+
+
+##############################################################################
+# TARGET: PSZa2
+##############################################################################
+
+==============================================================================
+  [R80] PSZa2   (Psykhro | Stone vessel)
+==============================================================================
+  Translit: RE-I-KE / TA-NA-I-*301-TI 𐄌-JA-TI JA-SA-SA-RA-ME
+
+  Token-by-token parse:
+    RE-I-KE                      [LAYER-1]     -> conf=LOW
+        RE-I                       [?]           LOW       opaque stem
+        -KE                        [LAYER-1]     LOW       past-tense '-ed' (Etr -ce)
+    TA-NA-I-*301-TI              [MIXED]       -> conf=MODERATE
+        TA-NA-                     [CORE]        HIGH      DEM 'that'
+        I-*301                     [MIXED-301]   MODERATE  (deity-stem) I-*301
+        -TI                        [CORE]        HIGH      Locative 'at/in'
+    𐄌-JA-TI                      [CORE]        -> conf=LOW
+        𐄌-JA                       [?]           LOW       opaque stem
+        -TI                        [CORE]        HIGH      Locative 'at/in'
+    JA-SA-SA-RA-ME               [LAYER-2]     -> conf=HIGH
+        JA-SA-SA-RA-ME             [LAYER-2]     HIGH      the Lady, she (Anat. ishasara-ma)
+
+  Stratum-coloured translation:
+    [LAYER-1] opaque stem + past-tense '-ed' (Etr -ce)  |  [MIXED] DEM 'that' + (deity-stem) I-*301 + Locative 'at/in'  |  [CORE] opaque stem + Locative 'at/in'  |  [LAYER-2] the Lady, she (Anat. ishasara-ma)
+
+  Stratum balance (4 tokens):
+    [CORE]          1  ( 25.0%)
+    [LAYER-1]       1  ( 25.0%)
+    [LAYER-2]       1  ( 25.0%)
+    [MIXED]         1  ( 25.0%)
+  Confidence: HIGH=1, MODERATE=1, LOW=2
+  Catalogued: 100% of tokens
+  Overall inscription confidence: MODERATE
+
+==============================================================================
+  [R83] PSZa2   (Psykhro | Stone vessel)
+==============================================================================
+  Translit: RE-I-KE / TA-NA-I-*301-TI 𐄌-JA-TI JA-SA-SA-RA-ME
+
+  Token-by-token parse:
+    RE-I-KE                      [LAYER-1]     -> conf=LOW
+        RE-I                       [?]           LOW       opaque stem
+        -KE                        [LAYER-1]     LOW       past-tense '-ed' (Etr -ce)
+    TA-NA-I-*301-TI              [MIXED]       -> conf=MODERATE
+        TA-NA-                     [CORE]        HIGH      DEM 'that'
+        I-*301                     [MIXED-301]   MODERATE  (deity-stem) I-*301
+        -TI                        [CORE]        HIGH      Locative 'at/in'
+    𐄌-JA-TI                      [CORE]        -> conf=LOW
+        𐄌-JA                       [?]           LOW       opaque stem
+        -TI                        [CORE]        HIGH      Locative 'at/in'
+    JA-SA-SA-RA-ME               [LAYER-2]     -> conf=HIGH
+        JA-SA-SA-RA-ME             [LAYER-2]     HIGH      the Lady, she (Anat. ishasara-ma)
+
+  Stratum-coloured translation:
+    [LAYER-1] opaque stem + past-tense '-ed' (Etr -ce)  |  [MIXED] DEM 'that' + (deity-stem) I-*301 + Locative 'at/in'  |  [CORE] opaque stem + Locative 'at/in'  |  [LAYER-2] the Lady, she (Anat. ishasara-ma)
+
+  Stratum balance (4 tokens):
+    [CORE]          1  ( 25.0%)
+    [LAYER-1]       1  ( 25.0%)
+    [LAYER-2]       1  ( 25.0%)
+    [MIXED]         1  ( 25.0%)
+  Confidence: HIGH=1, MODERATE=1, LOW=2
+  Catalogued: 100% of tokens
+  Overall inscription confidence: MODERATE
+
+  *** TRANSITION: R80=MODERATE -> R83=MODERATE ***
+
+
+##############################################################################
+# TARGET: PKZa11
+##############################################################################
+
+==============================================================================
+  [R80] PKZa11   (Palaikastro | Stone vessel)
+==============================================================================
+  Translit: A-TA-I-*301-WA-E A-DI-KI-TE-TE / RE PI-TE-RI A-KO-A-NE A / SA-SA-RA-ME U-NA-RU-KA-NA-TI / I-PI-NA-MI-NA SI-RU I-NA-JA-PA-QA
+
+  Token-by-token parse:
+    A-TA-I-*301-WA-E             [MIXED]       -> conf=HIGH
+        A-TA-I-*301-WA-E           [MIXED]       HIGH      (of) this-(deity)-*301-WA, Form-B (-E)
+    A-DI-KI-TE-TE                [MIXED]       -> conf=MODERATE
+        A-DI-KI-TE-TE              [MIXED]       MODERATE  (at) Mt. Dikte + allative -TE doubled (Form-B beta)
+    RE                           [?]           -> conf=LOW
+        RE                         [?]           LOW       opaque stem
+    PI-TE-RI                     [?]           -> conf=LOW
+        PI-TE-RI                   [?]           LOW       opaque stem
+    A-KO-A-NE                    [CORE]        -> conf=LOW
+        A-                         [MIXED]       HIGH      ART variant
+        KO-A                       [?]           LOW       opaque stem
+        -NE                        [CORE]        MODERATE  definite/nominaliser
+    A                            [?]           -> conf=LOW
+        A                          [?]           LOW       uncatalogued
+    SA-SA-RA-ME                  [LAYER-2]     -> conf=HIGH
+        SA-SA-RA-ME                [LAYER-2]     HIGH      Lady, she (no prefix)
+    U-NA-RU-KA-NA-TI             [MIXED]       -> conf=MODERATE
+        U-NA-RU-KA-NA-TI           [MIXED]       MODERATE  (located) at KA-NA + -RU- + Form-B -TI
+    I-PI-NA-MI-NA                [MIXED]       -> conf=MODERATE
+        I-PI-NA-MI-NA              [MIXED]       MODERATE  in PI-NA (Form-B enclitic -MI-NA)
+    SI-RU                        [CORE]        -> conf=MODERATE
+        SI-RU                      [CORE]        MODERATE  (at/to) SIRU (bare; cf. SI-RU-TE)
+    I-NA-JA-PA-QA                [CORE]        -> conf=LOW
+        I-                         [CORE]        HIGH      PREP 'in/to'
+        NA-JA-PA-QA                [?]           LOW       opaque stem
+
+  Stratum-coloured translation:
+    [MIXED] (of) this-(deity)-*301-WA, Form-B (-E)  |  [MIXED] (at) Mt. Dikte + allative -TE doubled (Form-B beta)  |  [?]RE  |  [?]PI-TE-RI  |  [CORE] ART variant + opaque stem + definite/nominaliser  |  [?]A  |  [LAYER-2] Lady, she (no prefix)  |  [MIXED] (located) at KA-NA + -RU- + Form-B -TI  |  [MIXED] in PI-NA (Form-B enclitic -MI-NA)  |  [CORE] (at/to) SIRU (bare; cf. SI-RU-TE)  |  [CORE] PREP 'in/to' + opaque stem
+
+  Stratum balance (11 tokens):
+    [CORE]          3  ( 27.3%)
+    [LAYER-2]       1  (  9.1%)
+    [MIXED]         4  ( 36.4%)
+    [?]             3  ( 27.3%)
+  Confidence: HIGH=2, MODERATE=4, LOW=5
+  Catalogued: 73% of tokens
+  Overall inscription confidence: MODERATE
+
+==============================================================================
+  [R83] PKZa11   (Palaikastro | Stone vessel)
+==============================================================================
+  Translit: A-TA-I-*301-WA-E A-DI-KI-TE-TE / RE PI-TE-RI A-KO-A-NE A / SA-SA-RA-ME U-NA-RU-KA-NA-TI / I-PI-NA-MI-NA SI-RU I-NA-JA-PA-QA
+
+  Token-by-token parse:
+    A-TA-I-*301-WA-E             [MIXED]       -> conf=HIGH
+        A-TA-I-*301-WA-E           [MIXED]       HIGH      (of) this-(deity)-*301-WA, Form-B (-E)
+    A-DI-KI-TE-TE                [MIXED]       -> conf=MODERATE
+        A-DI-KI-TE-TE              [MIXED]       MODERATE  (at) Mt. Dikte + allative -TE doubled (Form-B beta)
+    RE                           [?]           -> conf=LOW
+        RE                         [?]           LOW       opaque stem
+    PI-TE-RI                     [?]           -> conf=LOW
+        PI-TE-RI                   [?]           LOW       opaque stem
+    A-KO-A-NE                    [CORE]        -> conf=LOW
+        A-                         [MIXED]       HIGH      ART variant
+        KO-A                       [?]           LOW       opaque stem
+        -NE                        [CORE]        MODERATE  definite/nominaliser
+    A                            [?]           -> conf=LOW
+        A                          [?]           LOW       uncatalogued
+    SA-SA-RA-ME                  [LAYER-2]     -> conf=HIGH
+        SA-SA-RA-ME                [LAYER-2]     HIGH      Lady, she (no prefix)
+    U-NA-RU-KA-NA-TI             [MIXED]       -> conf=MODERATE
+        U-NA-RU-KA-NA-TI           [MIXED]       MODERATE  (located) at this/that (KA-NA + -RU- + Form-B -TI)
+    I-PI-NA-MI-NA                [MIXED]       -> conf=HIGH
+        I-PI-NA-MI-NA              [MIXED]       HIGH      in (the) inside / within (Form-B enclitic -MI-NA)
+    SI-RU                        [CORE]        -> conf=MODERATE
+        SI-RU                      [CORE]        MODERATE  (at) (the) sanctuary / ritual place (SI-RU bare)
+    I-NA-JA-PA-QA                [CORE]        -> conf=LOW
+        I-                         [CORE]        HIGH      PREP 'in/to'
+        NA-JA-PA-QA                [?]           LOW       opaque stem
+
+  Stratum-coloured translation:
+    [MIXED] (of) this-(deity)-*301-WA, Form-B (-E)  |  [MIXED] (at) Mt. Dikte + allative -TE doubled (Form-B beta)  |  [?]RE  |  [?]PI-TE-RI  |  [CORE] ART variant + opaque stem + definite/nominaliser  |  [?]A  |  [LAYER-2] Lady, she (no prefix)  |  [MIXED] (located) at this/that (KA-NA + -RU- + Form-B -TI)  |  [MIXED] in (the) inside / within (Form-B enclitic -MI-NA)  |  [CORE] (at) (the) sanctuary / ritual place (SI-RU bare)  |  [CORE] PREP 'in/to' + opaque stem
+
+  Stratum balance (11 tokens):
+    [CORE]          3  ( 27.3%)
+    [LAYER-2]       1  (  9.1%)
+    [MIXED]         4  ( 36.4%)
+    [?]             3  ( 27.3%)
+  Confidence: HIGH=3, MODERATE=3, LOW=5
+  Catalogued: 73% of tokens
+  Overall inscription confidence: MODERATE
+
+  *** TRANSITION: R80=MODERATE -> R83=MODERATE ***
+
+==============================================================================
+PART 3.  AGGREGATE STRATUM-BALANCE SHIFT (R80 -> R83)
+==============================================================================
+
+Total tokens (both): 135  (catalogued R80=110, R83=110)
+
+Stratum distribution shift (token counts; pct of total):
+  Stratum           R80    %R80    R83    %R83   delta
+  [CORE]             35   25.9%     35   25.9%  +0
+  [LAYER-1]           3    2.2%      3    2.2%  +0
+  [LAYER-2]          16   11.9%     16   11.9%  +0
+  [TOPONYM]           4    3.0%      4    3.0%  +0
+  [MIXED]            42   31.1%     42   31.1%  +0
+  [MIXED-301]         1    0.7%      1    0.7%  +0
+  [?]                34   25.2%     34   25.2%  +0
+
+Per-token confidence shift:
+  Conf        R80    %R80    R83    %R83   delta
+  HIGH         36   26.7%     51   37.8%  +15
+  MODERATE     34   25.2%     22   16.3%  -12
+  LOW          65   48.1%     62   45.9%  -3
+
+Per-INSCRIPTION confidence shift:
+  Conf        R80    R83   delta
+  HIGH          9     15  +6
+  MODERATE     18     12  -6
+  LOW          11     11  +0
+
+==============================================================================
+PART 4.  COMPARISON TO R82 FORECASTS
+==============================================================================
+
+  Round                       HIGH    MOD    LOW
+  ---------------------------------------------
+  R76 baseline                   9     16     13
+  R80 MIXED-301                  9     18     11
+  R82 best-case forecast        18     12      8
+  R82 realistic (+4 HI/+2 MO)     13     20      5
+  R83 ACTUAL (this round)       15     12     11
+
+  Comparison verdicts:
+    Best-case (18/12/8):     R83 HIGH = 15 (needed 18: NOT MET)
+    Realistic (13/20/5):     R83 HIGH = 15 (needed 13: MET)
+    Net vs R80:              HIGH +6, MOD -6, LOW +0
+
+==============================================================================
+PART 5.  HONEST VERDICT
+==============================================================================
+
+  R80 HIGH-confidence fraction:  23.7% (9/38)
+  R83 HIGH-confidence fraction:  39.5% (15/38)
+  Net gain: +6 HIGH inscriptions
+
+  Per-inscription upgrades (R80 -> R83):
+    IOZa14: MODERATE -> HIGH    site=Iouktas
+    IOZa15: MODERATE -> HIGH    site=Iouktas
+    KOZa1: MODERATE -> HIGH    site=Kophinas
+    SYZa3: MODERATE -> HIGH    site=Syme
+    TLZa1: MODERATE -> HIGH    site=Troullos
+    VRYZa1: MODERATE -> HIGH    site=Vrysinas
+
+  Interpretation:
+  ---------------
+  R82 forecast that resolving 5 blockers at MODERATE would yield
+  +4 HIGH / +2 MOD (realistic) or +9 HIGH (best case). The actual
+  R83 re-run shows:
+
+      HIGH change: +6  (forecast realistic +4, best-case +9)
+      MOD  change: -6  (forecast realistic +2, best-case -6)
+      LOW  change: +0
+
+  Mechanism of the actual change:
+  - U-NA-KA-NA-SI and U-NA-KA-NA-TI hosts upgraded from MODERATE/HIGH
+    R78-entry to HIGH (since the KA-NA gloss now has SEMANTIC content,
+    not just morpheme-by-morpheme calque).
+  - I-PI-NA-MA and I-PI-NA-MI-NA hosts upgraded from MODERATE to HIGH
+    once PI-NA = 'inside/within' is accepted.
+  - SI-RU-TE upgraded from MODERATE to HIGH once SI-RU = 'sanctuary'.
+  - JA-DI-KI-TE-TE-*307-PU2-RE upgraded LOW -> MODERATE.
+  - DU-*314-RE upgraded LOW -> MODERATE.
+
+  Honest caveats:
+  - All 5 R82 readings are themselves LOW-MOD; the host-token HIGH
+    is conditional on the gloss being correct. If any R82 reading
+    is wrong, the corresponding hosts revert to MODERATE.
+  - The R78 catalog had U-NA-KA-NA-SI as HIGH already (morpheme
+    parse) and I-PI-NA-MA as MODERATE -- the change is purely in the
+    SEMANTIC payload, not the morphological analysis. So no NEW
+    structural decipherment has occurred; we have only attached
+    English content to opaque slots.
