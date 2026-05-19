@@ -416,6 +416,35 @@ the project produces its first END-TO-END translation effort
 under the converged model with a 9/38 HIGH-confidence anchor
 set.**
 
+**Rounds 78-80 follow-ups (sign *301 deep decipherment; next 4
+A-only signs audited; honest re-run of libation translator under
+MIXED-301; `analysis/sign301_decipherment_r77.py`,
+`analysis/a_only_signs_audit_r79.py`,
+`analysis/libation_translator_r78_mixed301.py`).** Three further
+audits attack the R76-identified *301 bottleneck and honestly
+recheck the cascade. R78 deep-decipherment of *301 (290
+attestations, canonical trigram **I-*301-WA**): top phonetic
+candidate **JO (~40-55%)** with HE / HA secondary; best
+contextual translations are **A-TA-I-*301-WA-JA -> "this-(deity)
+-JO-WA, Form-A"** and **TA-NA-I-*301-U-TI-NU -> "that-(deity)
+-JO-U-TI-NU (oblique)"**; confidence cannot exceed MODERATE
+without a bilingual. R79 audits the next 4 A-only signs (A304,
+A305, A306, A308): KEY FINDING **3 of 4 are LOGOGRAMS not
+syllabograms (>60% standalone)** — only A306 is a plausible
+syllabographic prefix (52% initial); none reaches above LOW
+confidence; recommended tagging **[LOGO-*304], [LOGO-*305],
+[SYL-PREFIX-*306], [LOGO-*308]**. R80 re-runs the libation
+translator with the MIXED-301 rule honestly: only **2 LOW->MOD
+upgrades (IOZa4, PSZa2)**; R78's HIGH-upgrade forecast for
+IOZa2 / KOZa1 / SYZa1 did **NOT survive**; the cascade of OTHER
+ritual hapaxes (PI-NA, SI-RU, *314, *307, KA-NA) is the **real**
+bottleneck and supplies the next decipherment targets.
+**Combined R78-R80 reading: *301 is provisionally JO at
+MODERATE; the next 4 A-only signs are mostly logograms not
+syllabograms; the R76 cascade is bottlenecked by ritual hapaxes
+rather than by *301 alone — R78's HIGH-upgrade forecast was
+over-optimistic and the corrected ledger is exactly 2 upgrades.**
+
 **The picture as of Round 30 (theoretical shift)**: through Rounds
 22-27 the working model was a **Bronze-Age areal Tyrsenian Sprachbund**
 (H_AREA, Bayesian P=94.26%-97.21%). Rounds 28-30 added enough new
