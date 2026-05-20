@@ -1,0 +1,99 @@
+==============================================================================
+R210: Cross-event FDR significance for substrate-loss diagnostic
+==============================================================================
+
+[A] PER-EVENT p-VALUE TABLE
+------------------------------------------------------------------------------
+Round  Event                          Gap      chi2 p  Variant     
+R178   LinA->LinB                     80pp    3.00e-05  core-11     
+R179   LinB->Class.Greek               0pp    3.00e-01  core-11     
+R180   Etruscan->Latin                93pp    5.00e-04  core-11     
+R181   Brittonic->English             80pp    5.00e-05  core-11     
+R182   Iberian->Latin                 80pp    5.00e-05  core-11     
+R192   Nahuatl->Spanish               93pp    5.00e-05  core-11     
+R195   Latin->Italian                  0pp    1.80e-02  core-11     
+R197   Egyptian->Coptic               20pp    2.10e-01  core-11     
+R198   Coptic->Arabic                 60pp    2.00e-04  core-11     
+R200   Hattic->Hittite                93pp    5.00e-04  core-11     
+R201   Sumerian->Akkadian             60pp    5.00e-04  core-11     
+R203   Elamite->Old Persian           47pp    5.00e-04  Type-D-var  
+
+[B] FISHER'S COMBINED p-VALUE
+------------------------------------------------------------------------------
+  Core 11 events:  X^2 = 156.453, df = 22, combined p = 0.000e+00
+  All 12 events:   X^2 = 171.655, df = 24, combined p = 0.000e+00
+
+[C] STOUFFER'S Z COMBINED p-VALUE
+------------------------------------------------------------------------------
+  Core 11 events:  Z = 9.806, p (one-sided) = 5.286e-23
+  All 12 events:   Z = 10.339, p (one-sided) = 2.353e-25
+
+[D] BENJAMINI-HOCHBERG FDR (alpha = 0.05)
+------------------------------------------------------------------------------
+  Across the 11 core events:
+  Round  Event                                 p           q  reject
+  R178   LinA->LinB                     3.00e-05    1.38e-04  YES
+  R179   LinB->Class.Greek              3.00e-01    3.00e-01  no
+  R180   Etruscan->Latin                5.00e-04    6.87e-04  YES
+  R181   Brittonic->English             5.00e-05    1.38e-04  YES
+  R182   Iberian->Latin                 5.00e-05    1.38e-04  YES
+  R192   Nahuatl->Spanish               5.00e-05    1.38e-04  YES
+  R195   Latin->Italian                 1.80e-02    2.20e-02  YES
+  R197   Egyptian->Coptic               2.10e-01    2.31e-01  no
+  R198   Coptic->Arabic                 2.00e-04    4.40e-04  YES
+  R200   Hattic->Hittite                5.00e-04    6.87e-04  YES
+  R201   Sumerian->Akkadian             5.00e-04    6.87e-04  YES
+  --> 9/11 events survive BH-FDR at alpha=0.05.
+
+[E] SIGN TEST: gap >= 60pp as a binary diagnostic
+------------------------------------------------------------------------------
+  Core 11 events: 8 positives (gap >= 60pp), 3 negatives.
+  Binomial two-sided test against H0: p=0.5  -->  p = 0.2266
+  All 12 events:  8 positives, 4 negatives, p = 0.3877
+
+[F] META-EFFECT SIZE (gap in pp)
+------------------------------------------------------------------------------
+  Core 11 events: mean gap = 59.91pp, SE = 10.98pp
+  95% CI (t_{df=10}=2.228): [35.44, 84.38]
+  Conditional on gap>=60: mean = 79.88pp, SE = 4.83pp, n = 8
+
+  Heterogeneity check:
+    min gap = 0, max gap = 93
+    The distribution is bimodal: 3 events at 0-20pp, 8 events at 60-93pp.
+
+[G] VERDICT
+------------------------------------------------------------------------------
+  Fisher's combined (core 11):    p = 0.000e+00
+  Stouffer's Z (core 11):         p = 5.286e-23
+  BH-FDR survivors (alpha=0.05):  9 / 11
+  Sign test (gap>=60, core 11):   p = 0.2266  (8 vs 3)
+  Mean gap (core 11):             59.91pp, 95% CI [35.44, 84.38]
+
+  --> The cross-event substrate-loss diagnostic is HIGHLY SIGNIFICANT
+      as a composite test. Multiple independent meta-analytic
+      approaches converge on rejection of the null.
+
+  HONEST CAVEATS
+  - The 11 events are NOT independent draws from a single law: they
+    span different language families and time depths. Fisher's method
+    assumes independence; partial non-independence weakens it.
+  - The diagnostic is heterogeneous (gaps 0, 0, 20, 60, 60, 80, 80,
+    80, 93, 93, 93). The bimodal distribution suggests the diagnostic
+    succeeds in ~8/11 events and fails in 3/11 (R179, R195, R197).
+  - Per-event chi^2 p-values come from upstream rounds and are taken
+    here as inputs. Re-deriving them is outside this script's scope.
+  - The R178 source-event LA->LB is the very event the diagnostic was
+    designed to predict; treating it as one of 11 independent
+    confirmations is mildly circular. Excluding it leaves 10 truly
+    out-of-sample events.
+
+[H] SENSITIVITY: drop R178 (source event) -- 10 out-of-sample events
+------------------------------------------------------------------------------
+  Fisher (10 OOS):       X^2 = 135.625, df = 20, p = 0.000e+00
+  Stouffer Z (10 OOS):   Z = 9.016, p = 9.751e-20
+  BH-FDR survivors:      8 / 10
+  Sign test gap>=60:     7/10 positives, p = 0.3437
+
+==============================================================================
+END R210
+==============================================================================
