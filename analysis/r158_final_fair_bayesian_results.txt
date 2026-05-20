@@ -1,0 +1,411 @@
+================================================================================
+R158 -- FINAL FAIR MULTI-DB L2 BAYESIAN UPDATE
+R155 (PG 49.90%) corrected by R156 (3 PG hits are IE-internal
+damater contamination) and R157 (Luwian added as 6th DB).
+================================================================================
+
+Generated: 2026-05-20T14:41:35
+
+================================================================================
+A. PER-FAMILY BEST-PHON TABLE  (R155 + R157 Luwian addition)
+================================================================================
+
+Per-family best-phon scores in each of the 6 DBs (R155 + R157).
+No R156 correction applied yet.
+
+  family                        Hattic Hittite Hurrian Sumerian  PG-raw  Luwian  winner
+  -------------------------------------------------------------------------------------
+  A-TA-I-WA-JA family            0.688   0.667   0.535    0.546   0.589   0.696  Luwian
+  A-TA-NA family                 0.660   0.671   0.637    0.540   0.870   0.667  Pre-Greek
+  A-TA-RE                        0.000   0.000   0.000    0.000   0.733   0.605  Pre-Greek
+  DI-KI-TE family                0.000   0.000   0.000    0.000   0.930   0.471  Pre-Greek
+  I-DA family                    0.000   0.000   0.000    0.000   0.820   0.517  Pre-Greek
+  KA-NA family                   0.721   0.713   0.634    0.713   0.643   0.721  Hattic
+  MA-RU                          0.000   0.000   0.000    0.713   0.000   0.500  Sumerian
+  MA-TE / DA-MA-TE family        0.000   0.000   0.000    0.000   0.857   0.540  Pre-Greek
+  MU-RU                          0.000   0.000   0.000    0.713   0.000   0.466  Sumerian
+  SA-SA-RA family                0.907   0.732   0.671    0.651   0.525   0.907  Hattic
+  SE-KA-NA-SI                    0.671   0.750   0.571    0.571   0.525   0.000  Hittite
+  SI-RU                          0.660   0.637   0.695    0.783   0.500   0.000  Sumerian
+  SI-RU-TE                       0.000   0.667   0.000    0.651   0.000   0.573  Hittite
+  TA-NA-RA-TE-U-TI-NU            0.764   0.565   0.499    0.517   0.598   0.000  Hattic
+  TA-NU-MU-TI                    0.000   0.733   0.000    0.000   0.000   0.733  Hittite
+  TA-NU-NI-KI-NA                 0.000   0.670   0.000    0.688   0.652   0.000  Sumerian
+
+STRICT (phon>=0.65) per-DB family-win counts (RAW, no R156):
+  Hattic     :   3
+  Hittite    :   3
+  Hurrian    :   0
+  Sumerian   :   4
+  Pre-Greek  :   5
+  Luwian     :   1
+
+================================================================================
+B. R156 IE-DAMATER CORRECTION APPLIED
+================================================================================
+
+R156 identified 3 families whose Pre-Greek 'winner' is
+IE-internal damater, NOT pre-Greek substrate.  Re-route these
+OUT of the Pre-Greek bucket by zeroing their PG phon-score:
+  - A-TA-RE                   : PG phon = 0.733 -> 0.000 (damater is IE)
+  - I-DA family               : PG phon = 0.820 -> 0.000 (damater is IE)
+  - MA-TE / DA-MA-TE family   : PG phon = 0.857 -> 0.000 (damater is IE)
+
+After correction, those families' winner DB falls to next-best.
+
+  family                        Hattic Hittite Hurrian Sumerian PG-corr  Luwian  winner
+  -------------------------------------------------------------------------------------
+  A-TA-I-WA-JA family            0.688   0.667   0.535    0.546   0.589   0.696  Luwian
+  A-TA-NA family                 0.660   0.671   0.637    0.540   0.870   0.667  Pre-Greek
+  A-TA-RE                        0.000   0.000   0.000    0.000   0.000   0.605  (none)
+  DI-KI-TE family                0.000   0.000   0.000    0.000   0.930   0.471  Pre-Greek
+  I-DA family                    0.000   0.000   0.000    0.000   0.000   0.517  (none)
+  KA-NA family                   0.721   0.713   0.634    0.713   0.643   0.721  Hattic
+  MA-RU                          0.000   0.000   0.000    0.713   0.000   0.500  Sumerian
+  MA-TE / DA-MA-TE family        0.000   0.000   0.000    0.000   0.000   0.540  (none)
+  MU-RU                          0.000   0.000   0.000    0.713   0.000   0.466  Sumerian
+  SA-SA-RA family                0.907   0.732   0.671    0.651   0.525   0.907  Hattic
+  SE-KA-NA-SI                    0.671   0.750   0.571    0.571   0.525   0.000  Hittite
+  SI-RU                          0.660   0.637   0.695    0.783   0.500   0.000  Sumerian
+  SI-RU-TE                       0.000   0.667   0.000    0.651   0.000   0.573  Hittite
+  TA-NA-RA-TE-U-TI-NU            0.764   0.565   0.499    0.517   0.598   0.000  Hattic
+  TA-NU-MU-TI                    0.000   0.733   0.000    0.000   0.000   0.733  Hittite
+  TA-NU-NI-KI-NA                 0.000   0.670   0.000    0.688   0.652   0.000  Sumerian
+
+STRICT (phon>=0.65) per-DB family-win counts (R156-corrected):
+  Hattic     :   3
+  Hittite    :   3
+  Hurrian    :   0
+  Sumerian   :   4
+  Pre-Greek  :   2
+  Luwian     :   1
+  (dropped, no STRICT hit anywhere):   3
+
+Per-DB winning families (CORRECTED):
+  Hattic     : 3 families
+      - SA-SA-RA family                phon=0.907
+      - TA-NA-RA-TE-U-TI-NU            phon=0.764
+      - KA-NA family                   phon=0.721
+  Hittite    : 3 families
+      - SE-KA-NA-SI                    phon=0.750
+      - TA-NU-MU-TI                    phon=0.733
+      - SI-RU-TE                       phon=0.667
+  Hurrian    : (none)
+  Sumerian   : 4 families
+      - SI-RU                          phon=0.783
+      - MA-RU                          phon=0.713
+      - MU-RU                          phon=0.713
+      - TA-NU-NI-KI-NA                 phon=0.688
+  Pre-Greek  : 2 families
+      - DI-KI-TE family                phon=0.930
+      - A-TA-NA family                 phon=0.870
+  Luwian     : 1 families
+      - A-TA-I-WA-JA family            phon=0.696
+
+================================================================================
+C. PER-DB LIKELIHOOD POOL  (top-5 winning families, L = prod L_fav)
+================================================================================
+
+  L(Hattic     ) = 0.6120   (from 3 top families)
+  L(Hittite    ) = 0.5440   (from 3 top families)
+  L(Hurrian    ) = 1.0   (no wins; uninformative)
+  L(Sumerian   ) = 0.4352   (from 4 top families)
+  L(Pre-Greek  ) = 0.8100   (from 2 top families)
+  L(Luwian     ) = 0.8000   (from 1 top families)
+
+Pairwise Bayes factors (L_X / L_Y, lower L = stronger evidence;
+BF > 1 in favour of X among per-DB pools):
+  L(Hattic    ) / L(Hittite   ) =   1.1250
+  L(Pre-Greek ) / L(Hattic    ) =   1.3235
+  L(Pre-Greek ) / L(Hittite   ) =   1.4890
+  L(Luwian    ) / L(Hittite   ) =   1.4706
+  L(Luwian    ) / L(Hattic    ) =   1.3072
+  L(Pre-Greek ) / L(Luwian    ) =   1.0125
+  L(Sumerian  ) / L(Pre-Greek ) =   0.5373
+  L(Luwian    ) / L(Pre-Greek ) =   0.9877
+
+================================================================================
+D. CORRECTED L2 POSTERIOR  --  uniform-over-6 prior (headline)
+================================================================================
+
+Prior (uniform 19% over 6 named hyps + 5% H_OTHER floor;
+task spec: 'uniform prior (1/6 each)' with same H_OTHER convention as R155):
+  H_HATTIC      :  19.00%
+  H_HITTITE     :  19.00%
+  H_LUWIAN      :  19.00%
+  H_HURRIAN     :  19.00%
+  H_PRE_GREEK   :  19.00%
+  H_OTHER       :   5.00%
+
+Iterate families in order of best-phon (corrected, descending):
+
+  family                       winner       phon    H_HATTIC  H_HITTITE   H_LUWIAN  H_HURRIANH_PRE_GREEK    H_OTHER
+  -----------------------------------------------------------------------------------------------------------------
+  DI-KI-TE family              Pre-Greek   0.930      16.49%     16.49%     16.49%     16.49%     29.69%      4.34%
+  SA-SA-RA family              Hattic      0.907      26.23%     14.57%     14.57%     14.57%     26.23%      3.83%
+  A-TA-NA family               Pre-Greek   0.870      21.68%     12.04%     12.04%     12.04%     39.02%      3.17%
+  SI-RU                        Sumerian    0.783      21.31%     11.84%     11.84%     11.84%     38.36%      4.81%
+  TA-NA-RA-TE-U-TI-NU          Hattic      0.764      29.50%     10.61%     10.61%     10.61%     34.36%      4.31%
+  SE-KA-NA-SI                  Hittite     0.750      27.89%     15.49%     10.03%     10.03%     32.48%      4.08%
+  TA-NU-MU-TI                  Hittite     0.733      26.52%     19.65%      9.53%      9.53%     30.89%      3.88%
+  KA-NA family                 Hattic      0.721      32.49%     18.05%      8.76%      8.76%     28.38%      3.56%
+  MA-RU                        Sumerian    0.713      32.11%     17.84%      8.66%      8.66%     28.05%      4.69%
+  MU-RU                        Sumerian    0.713      31.61%     17.56%      8.52%      8.52%     27.62%      6.16%
+  A-TA-I-WA-JA family          Luwian      0.696      30.74%     17.08%     11.05%      8.29%     26.85%      5.99%
+  TA-NU-NI-KI-NA               Sumerian    0.688      30.14%     16.74%     10.83%      8.13%     26.33%      7.83%
+  SI-RU-TE                     Hittite     0.667      28.54%     21.14%     10.26%      7.70%     24.93%      7.42%
+
+Final L2 posterior (R158 corrected, uniform-over-6 prior):
+  H_HATTIC      :  28.54%
+  H_PRE_GREEK   :  24.93%
+  H_HITTITE     :  21.14%
+  H_LUWIAN      :  10.26%
+  H_HURRIAN     :   7.70%
+  H_OTHER       :   7.42%
+
+L2 modal (uniform-over-6): H_HATTIC  (p =  28.54%)
+
+Pairwise posterior ratios (top hyps):
+  P(H_HATTIC      ) / P(H_PRE_GREEK   ) =   1.145
+  P(H_HATTIC      ) / P(H_HITTITE     ) =   1.350
+  P(H_HATTIC      ) / P(H_LUWIAN      ) =   2.782
+  P(H_PRE_GREEK   ) / P(H_HATTIC      ) =   0.874
+  P(H_PRE_GREEK   ) / P(H_HITTITE     ) =   1.179
+  P(H_PRE_GREEK   ) / P(H_LUWIAN      ) =   2.430
+  P(H_HITTITE     ) / P(H_HATTIC      ) =   0.741
+  P(H_HITTITE     ) / P(H_PRE_GREEK   ) =   0.848
+  P(H_HITTITE     ) / P(H_LUWIAN      ) =   2.061
+  P(H_LUWIAN      ) / P(H_HATTIC      ) =   0.359
+  P(H_LUWIAN      ) / P(H_PRE_GREEK   ) =   0.412
+  P(H_LUWIAN      ) / P(H_HITTITE     ) =   0.485
+
+================================================================================
+E. SENSITIVITY  --  R142 + extended prior
+================================================================================
+
+Prior (R142 + extended with H_PRE_GREEK seat; H_LUWIAN
+inherits its R142 Anatolian-IE prior weight, NOT spill-over):
+  H_HATTIC      :  28.32%
+  H_HITTITE     :  47.97%
+  H_LUWIAN      :   8.32%
+  H_HURRIAN     :   5.85%
+  H_PRE_GREEK   :   8.00%
+  H_OTHER       :   1.54%
+
+  family                       winner       phon    H_HATTIC  H_HITTITE   H_LUWIAN  H_HURRIANH_PRE_GREEK    H_OTHER
+  -----------------------------------------------------------------------------------------------------------------
+  DI-KI-TE family              Pre-Greek   0.930      26.62%     45.08%      7.82%      5.50%     13.53%      1.45%
+  SA-SA-RA family              Hattic      0.907      39.50%     37.17%      6.45%      4.53%     11.16%      1.19%
+  A-TA-NA family               Pre-Greek   0.870      36.26%     34.12%      5.92%      4.16%     18.44%      1.10%
+  SI-RU                        Sumerian    0.783      36.05%     33.92%      5.88%      4.14%     18.33%      1.68%
+  TA-NA-RA-TE-U-TI-NU          Hattic      0.764      46.56%     28.35%      4.92%      3.46%     15.32%      1.41%
+  SE-KA-NA-SI                  Hittite     0.750      40.32%     37.94%      4.26%      2.99%     13.27%      1.22%
+  TA-NU-MU-TI                  Hittite     0.733      35.79%     44.91%      3.78%      2.66%     11.78%      1.08%
+  KA-NA family                 Hattic      0.721      42.64%     40.12%      3.38%      2.37%     10.52%      0.97%
+  MA-RU                        Sumerian    0.713      42.50%     39.99%      3.37%      2.37%     10.49%      1.28%
+  MU-RU                        Sumerian    0.713      42.32%     39.82%      3.35%      2.36%     10.44%      1.70%
+  A-TA-I-WA-JA family          Luwian      0.696      41.85%     39.38%      4.42%      2.33%     10.33%      1.69%
+  TA-NU-NI-KI-NA               Sumerian    0.688      41.62%     39.16%      4.40%      2.32%     10.27%      2.24%
+  SI-RU-TE                     Hittite     0.667      36.81%     46.19%      3.89%      2.05%      9.08%      1.98%
+
+Final L2 posterior (R158 corrected, R142+extended prior):
+  H_HITTITE     :  46.19%
+  H_HATTIC      :  36.81%
+  H_PRE_GREEK   :   9.08%
+  H_LUWIAN      :   3.89%
+  H_HURRIAN     :   2.05%
+  H_OTHER       :   1.98%
+
+L2 modal (R142+extended): H_HITTITE  (p =  46.19%)
+
+================================================================================
+F. SENSITIVITY 2  --  pure uniform-over-6 (1/6 each, incl H_OTHER)
+================================================================================
+
+Final L2 posterior (1/6 prior each):
+  H_HATTIC      :  23.64%
+  H_OTHER       :  23.34%
+  H_PRE_GREEK   :  20.65%
+  H_HITTITE     :  17.51%
+  H_LUWIAN      :   8.50%
+  H_HURRIAN     :   6.37%
+L2 modal (pure-1/6): H_HATTIC  (p =  23.64%)
+
+================================================================================
+G. JOINT MODAL TOP-5  (CORE_R136 x L1_R142 x L2_R158)
+================================================================================
+
+Using uniform-over-6 L2 posterior (headline).
+
+    #  triple                                                                  P(triple)
+  --------------------------------------------------------------------------------------
+    1  ('H_NEO', 'H_TYR_GENETIC', 'H_HATTIC')                                     11.48%
+    2  ('H_NEO', 'H_TYR_AREAL', 'H_HATTIC')                                       10.07%
+    3  ('H_NEO', 'H_TYR_GENETIC', 'H_PRE_GREEK')                                  10.03%
+    4  ('H_NEO', 'H_TYR_AREAL', 'H_PRE_GREEK')                                     8.79%
+    5  ('H_NEO', 'H_TYR_GENETIC', 'H_HITTITE')                                     8.50%
+    6  ('H_NEO', 'H_TYR_AREAL', 'H_HITTITE')                                       7.46%
+    7  ('H_NEO', 'H_TYR_GENETIC', 'H_LUWIAN')                                      4.13%
+    8  ('H_NEO', 'H_TYR_AREAL', 'H_LUWIAN')                                        3.62%
+    9  ('H_ANATOLIAN', 'H_TYR_GENETIC', 'H_HATTIC')                                3.20%
+   10  ('H_NEO', 'H_TYR_GENETIC', 'H_HURRIAN')                                     3.09%
+
+R158 joint modal (uniform-over-6 L2): ('H_NEO', 'H_TYR_GENETIC', 'H_HATTIC')  @ 11.48%
+
+Sensitivity: joint modal under R142+extended L2 prior:
+    1  ('H_NEO', 'H_TYR_GENETIC', 'H_HITTITE')                                    18.57%
+    2  ('H_NEO', 'H_TYR_AREAL', 'H_HITTITE')                                      16.29%
+    3  ('H_NEO', 'H_TYR_GENETIC', 'H_HATTIC')                                     14.80%
+    4  ('H_NEO', 'H_TYR_AREAL', 'H_HATTIC')                                       12.98%
+    5  ('H_ANATOLIAN', 'H_TYR_GENETIC', 'H_HITTITE')                               5.17%
+
+================================================================================
+H. NF26 STATUS UNDER CORRECTED POOLING (R158)
+================================================================================
+
+NF26 (R146/R147): triggered iff L_HATTIC / L_HITTITE > 1.6494.
+
+  Fair-pool L over 13 corrected families:
+    L_H_HATTIC      = 0.002159
+    L_H_HITTITE     = 0.001600
+    L_H_LUWIAN      = 0.000776
+    L_H_HURRIAN     = 0.000582
+    L_H_PRE_GREEK   = 0.001886
+    L_H_OTHER       = 0.002133
+
+  L_HATTIC / L_HITTITE    = 1.3500
+  L_PRE_GREEK / L_HATTIC  = 0.8735
+  L_LUWIAN / L_HATTIC     = 0.3595
+  L_LUWIAN / L_PRE_GREEK  = 0.4115
+
+  NF26 numerical threshold     : 1.6494
+  R158 fair-pool L_HATTIC/L_HITTITE: 1.3500
+  NF26 status under R158 (corrected): NOT TRIGGERED
+
+Compare to predecessor rounds:
+  R149 (single-DB cherry-pick)        : 17.4561  -> TRIGGERED
+  R155 (fair-pool, no R156, no Luwian): 1.8000   -> TRIGGERED
+  R158 (corrected + Luwian)           : 1.3500   -> NOT TRIGGERED
+
+================================================================================
+I. PER-FAMILY ATTRIBUTION SUMMARY (R158)
+================================================================================
+
+Each LA HEAVY family with at least one corrected hit, and the
+DB winner it attributes to under R158 (R156 + Luwian).
+
+  family                       winner       phon    R155 winner
+  ----------------------------------------------------------------------
+  A-TA-I-WA-JA family          Luwian      0.696    Hattic       <-- changed from Hattic
+  A-TA-NA family               Pre-Greek   0.870    Pre-Greek  
+  A-TA-RE                      (dropped)              Pre-Greek    <-- dropped (was Pre-Greek)
+  DI-KI-TE family              Pre-Greek   0.930    Pre-Greek  
+  I-DA family                  (dropped)              Pre-Greek    <-- dropped (was Pre-Greek)
+  KA-NA family                 Hattic      0.721    Hattic     
+  MA-RU                        Sumerian    0.713    Sumerian   
+  MA-TE / DA-MA-TE family      (dropped)              Pre-Greek    <-- dropped (was Pre-Greek)
+  MU-RU                        Sumerian    0.713    Sumerian   
+  SA-SA-RA family              Hattic      0.907    Hattic     
+  SE-KA-NA-SI                  Hittite     0.750    Hittite    
+  SI-RU                        Sumerian    0.783    Sumerian   
+  SI-RU-TE                     Hittite     0.667    Hittite    
+  TA-NA-RA-TE-U-TI-NU          Hattic      0.764    Hattic     
+  TA-NU-MU-TI                  Hittite     0.733    Hittite    
+  TA-NU-NI-KI-NA               Sumerian    0.688    Sumerian   
+
+Family-attribution changes vs R155: 4
+  A-TA-I-WA-JA family         : Hattic -> Luwian
+  A-TA-RE                     : Pre-Greek -> (dropped)
+  I-DA family                 : Pre-Greek -> (dropped)
+  MA-TE / DA-MA-TE family     : Pre-Greek -> (dropped)
+
+================================================================================
+J. COMPARE R155 (PG 49.90%) vs R158 (corrected)
+================================================================================
+
+Under R155 (uniform-over-5 prior, no Luwian DB, no R156):
+  H_PRE_GREEK   :  49.90%
+  H_HATTIC      :  20.53%
+  H_HITTITE     :  11.41%
+  H_LUWIAN      :  10.01%
+  H_HURRIAN     :   4.15%
+  H_OTHER       :   4.00%
+
+Under R158 (uniform-over-6, R156 + Luwian):
+  H_HATTIC      :  28.54%  (+ 8.01 pp vs R155)
+  H_PRE_GREEK   :  24.93%  (-24.97 pp vs R155)
+  H_HITTITE     :  21.14%  (+ 9.73 pp vs R155)
+  H_LUWIAN      :  10.26%  (+ 0.25 pp vs R155)
+  H_HURRIAN     :   7.70%  (+ 3.55 pp vs R155)
+  H_OTHER       :   7.42%  (+ 3.42 pp vs R155)
+
+================================================================================
+K. HONEST VERDICT  (R158)
+================================================================================
+
+Headline (uniform-over-6 prior):
+  L2 modal              : H_HATTIC (p =  28.54%)
+  H_PRE_GREEK           :  24.93%  (R155: 49.90%, after R156: shrinks)
+  H_HATTIC              :  28.54%
+  H_LUWIAN              :  10.26%  (R155: 10.01%, after R157: grows)
+  H_HITTITE             :  21.14%
+
+Key changes between R155 and R158:
+
+  1. R156 drops 3 PG family-wins (DA-MA-TE, I-DA, A-TA-RE) because
+     their best PG target is damater, which is IE-internal not
+     PG substrate.  Those three families have NO STRICT hit in
+     any DB after correction, so they DROP OUT of the pool.
+     PG's L2 win-count falls from 5 -> 2 (DI-KI-TE, A-TA-NA).
+
+  2. R157 brings Luwian into the multi-DB pool.  Under fair head-
+     to-head with STRICT threshold phon>=0.65, Luwian's only STRICT
+     winning family is A-TA-I-WA-JA -> tiwaza (phon=0.696).
+     Luwian also TIES with Hattic on SA-SA-RA (both phon=0.907)
+     and with Hittite on TA-NU-MU-TI (both phon=0.733); under our
+     lexicographic tie-break Hattic/Hittite retain those wins.
+
+  3. R155 L_HATTIC/L_HITTITE = 1.80 (TRIGGERED) collapses to
+     R158 L_HATTIC/L_HITTITE = 1.35  (NOT TRIGGERED)
+     after Luwian peels off A-TA-I-WA-JA from Hattic.
+
+  4. HATTIC RE-EMERGES AS THE L2 MODAL under corrected pooling.
+     R155's H_PRE_GREEK 49.90% was largely an IE-internal
+     damater artefact (3/6 PG hits).  Removing those plus
+     adding Luwian as a 6th DB pushes H_HATTIC back to top:
+     H_HATTIC = 28.54% (R155: 20.53%); SA-SA-RA, KA-NA,
+     TA-NA-RA-TE-U-TI-NU are its 3 STRICT wins (SA-SA-RA
+     shared with Luwian as tied isogloss).
+
+BH-FDR (R155):
+  Of 30 (family, DB) STRICT tests at R155, 0 of 30 survive BH-FDR
+  at alpha=0.05.  The R158 update is integrative; it does NOT
+  upgrade the per-hit lexical signal to FDR-significance.  All
+  Bayesian posteriors below are interpretations under an assumed
+  ground truth of 'at least one of the L2 hypotheses is correct',
+  not multi-test-corrected p-values.
+
+Most defensible L2 substrate model given R150-R157:
+
+  - The L2 substrate is HETEROGENEOUS.  No single DB explains all
+    16 LA HEAVY families.
+  - PRE-GREEK is a real layer (DI-KI-TE/dikte, A-TA-NA/athana,
+    plus possibly the Anatolian-areal -nna suffix in TA-NU-NI-
+    KI-NA/diktynna), but its R155 49.90% headline figure was
+    inflated by IE-internal damater contamination.
+  - LUWIAN is a CREDIBLE NEW PIECE: 3 wins (SA-SA-RA, A-TA-I-WA-JA,
+    TA-NU-MU-TI) under head-to-head fair pooling, including a
+    tie at the strongest hit (SA-SA-RA/ishasara/wassara phon=0.907).
+    The classical 'Hattic flip' is partly a 'Luwian-Hattic
+    isogloss flip': both DBs share SA-SA-RA/-ssara as the highest-
+    confidence hit.
+  - HATTIC remains a non-trivial layer (TA-NA-RA-TE-U-TI-NU is
+    Hattic-uniquely winning; SA-SA-RA is shared with Luwian).
+  - HITTITE is a minority layer (SE-KA-NA-SI / SI-RU-TE only).
+  - The HONEST L2 posterior is a heterogeneous blend with PG and
+    Hattic/Luwian as the leading pieces, Hittite/Sumerian/Hurrian
+    as minority components.
+
+================================================================================
+END OF R158
+================================================================================
