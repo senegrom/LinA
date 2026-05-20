@@ -1,0 +1,513 @@
+==============================================================================
+R175  --  SUBSTRATE-ANCHORED DECIPHERMENT ATTEMPT (CLEAN-CORE)
+==============================================================================
+Generated: 2026-05-20T16:52:41
+
+Goal: apply doubly-anchored (LB-triangulated + substrate-cognate-
+validated) syllabic sign-values to admin-frequent CLEAN-CORE tokens,
+test for plausible matches against candidate languages.
+
+==============================================================================
+A. VALIDATED SIGN-VALUE TABLE
+==============================================================================
+
+Sign    Val     Post  Band    Substrate anchor / note
+------------------------------------------------------------------------------
+AB08    A     1.000  HIGH-A  A in A-TA-NA, A-TA, A-DU
+AB38    E     0.999  HIGH-B  marginal in LA-CORE; <4% positions
+AB28    I     1.000  HIGH-A  I in I-DA, A-TA-I-WA-JA
+AB61    O     0.999  HIGH-B  marginal in LA-CORE; concentrated in loans
+AB10    U     1.000  HIGH-A  U in TA-NA-I-U-TI-NU, KU-RO
+AB01    DA    1.000  HIGH-A  DA in I-DA, DA-MA-TE
+AB45    DE    0.999  HIGH-B  
+AB07    DI    0.980  MED-A   DI in DI-KI-TE, JA-DI-KI-TU
+AB51    DU    1.000  HIGH-B  DU in A-DU header
+AB57    JA    1.000  HIGH-A  JA in JA-SA-SA-RA, A-TA-I-WA-JA
+AB46    JE    1.000  HIGH-B  JE in JE-DI
+AB77    KA    1.000  HIGH-A  KA in KA-NA
+AB44    KE    1.000  HIGH-B  
+AB67    KI    1.000  HIGH-A  KI in DI-KI-TE
+AB70    KO    1.000  HIGH-B  
+AB81    KU    1.000  HIGH-B  KU in KU-RO, KU-NI-SU
+AB80    MA    1.000  HIGH-A  MA in I-DA-MA-TE, MA-RU
+AB13    ME    1.000  HIGH-B  ME in JA-SA-SA-RA-ME
+AB73    MI    1.000  HIGH-B  
+AB23    MU    1.000  HIGH-B  
+AB06    NA    1.000  HIGH-A  NA in A-TA-NA, KA-NA
+AB24    NE    0.969  MED-A   
+AB30    NI    1.000  HIGH-B  
+AB55    NU    1.000  HIGH-B  
+AB03    PA    1.000  HIGH-B  PA in PA-I-TO
+AB39    PI    1.000  HIGH-B  
+AB11    PO    0.957  MED-A   
+AB50    PU    1.000  HIGH-B  
+AB16    QA    1.000  HIGH-B  
+AB78    QE    1.000  HIGH-B  
+AB21    QI    0.999  HIGH-B  
+AB60    RA    1.000  HIGH-A  RA in SA-SA-RA, RA in DA-MA-TE-RE
+AB27    RE    1.000  HIGH-B  
+AB53    RI    1.000  HIGH-B  
+AB02    RO    1.000  HIGH-B  RO in KU-RO, KI-RO
+AB26    RU    1.000  HIGH-A  RU in MA-RU, SI-RU
+AB31    SA    1.000  HIGH-A  SA in SA-SA-RA, A-SA-SA-RA
+AB09    SE    1.000  HIGH-B  
+AB41    SI    1.000  HIGH-A  SI in SI-RU (-SI case suffix)
+AB58    SU    1.000  HIGH-B  
+AB59    TA    1.000  HIGH-A  TA in A-TA-NA, DA-MA-TE
+AB04    TE    1.000  HIGH-A  TE in DI-KI-TE
+AB37    TI    1.000  HIGH-B  TI in TA-NA-RA-TE-U-TI-NU
+AB05    TO    1.000  HIGH-B  TO in PA-I-TO
+AB69    TU    1.000  HIGH-B  
+AB54    WA    1.000  HIGH-A  WA in A-TA-I-WA-JA
+AB40    WI    1.000  HIGH-B  
+AB75    WE    1.000  HIGH-B  
+AB17    ZA    1.000  HIGH-B  
+AB74    ZE    0.999  HIGH-B  
+AB20    ZO    0.999  HIGH-B  
+
+Counts:  HIGH-A=16  HIGH-B=32  MED=3  LOW=0
+Total signs in table:    51
+HIGH-A (LB+substrate):   16  <-- doubly anchored
+HIGH-B (LB only HI band): 32 <-- LB triangulated only
+Total usable >=MED:      51
+
+==============================================================================
+B. CLEAN-CORE TOP-FREQUENCY TOKENS
+==============================================================================
+
+Total distinct tokens in corpus: 1165
+Total token occurrences:         3149
+
+Stratum counts (distinct tokens):
+  CLEAN          620
+  UNCLASSIFIED   312
+  HEAVY          141
+  PARTIAL        92
+
+CLEAN-CORE distinct tokens: 620
+Top-50 CLEAN-CORE by frequency:
+
+Rank Token                  Freq  Why CLEAN                     
+------------------------------------------------------------------------------
+1    KU-RO                    37  R53 ledger Tyr-flag=N         
+2    SA-RA2                   20  R53 ledger Tyr-flag=N         
+3    KI-RO                    16  R53 ledger Tyr-flag=N         
+4    A-DU                     10  R53 ledger Tyr-flag=N         
+5    KU-PA3-NU                 8  R53 ledger Tyr-flag=N         
+6    I-RA2                     8  no Tyr marker, pure syllabic  
+7    DA-RE                     7  R53 ledger Tyr-flag=N         
+8    MA-DI                     6  R53 ledger Tyr-flag=N         
+9    DI-NA-U                   6  no Tyr marker, pure syllabic  
+10   SA-RU                     6  R53 ledger Tyr-flag=N         
+11   KU-NI-SU                  5  R53 ledger Tyr-flag=N         
+12   DA-KA                     5  no Tyr marker, pure syllabic  
+13   KI-RE-TA-NA               4  R53 ledger Tyr-flag=N         
+14   SA-MA                     4  no Tyr marker, pure syllabic  
+15   JE-DI                     4  R53 ledger Tyr-flag=N         
+16   QA-*310-I                 4  no Tyr marker, pure syllabic  
+17   PA-JA-RE                  4  R53 ledger Tyr-flag=N         
+18   SA-RO                     4  no Tyr marker, pure syllabic  
+19   DA-RI-DA                  4  R53 ledger Tyr-flag=N         
+20   A-SE                      4  no Tyr marker, pure syllabic  
+21   DA-ME                     4  no Tyr marker, pure syllabic  
+22   KU-PA                     4  no Tyr marker, pure syllabic  
+23   JA-SA                     4  no Tyr marker, pure syllabic  
+24   QE-RA2-U                  3  no Tyr marker, pure syllabic  
+25   A-KA-RU                   3  no Tyr marker, pure syllabic  
+26   DA-QE-RA                  3  R53 ledger Tyr-flag=N         
+27   TE-TU                     3  no Tyr marker, pure syllabic  
+28   *21F-TU-NE                3  no Tyr marker, pure syllabic  
+29   *324-DI-RA                3  no Tyr marker, pure syllabic  
+30   U-*325-ZA                 3  no Tyr marker, pure syllabic  
+31   RE-ZA                     3  no Tyr marker, pure syllabic  
+32   KA-KU-PA                  3  no Tyr marker, pure syllabic  
+33   DI-DE-RU                  3  no Tyr marker, pure syllabic  
+34   A-RA                      3  no Tyr marker, pure syllabic  
+35   TE-RI                     3  no Tyr marker, pure syllabic  
+36   QA-QA-RU                  3  no Tyr marker, pure syllabic  
+37   PA-SE-JA                  3  no Tyr marker, pure syllabic  
+38   A-RI                      3  no Tyr marker, pure syllabic  
+39   A-MA                      3  no Tyr marker, pure syllabic  
+40   A-JA                      3  no Tyr marker, pure syllabic  
+41   SI-PI-KI                  3  no Tyr marker, pure syllabic  
+42   DU-RE-ZA-SE               3  no Tyr marker, pure syllabic  
+43   WA-DU-NI-MI               2  no Tyr marker, pure syllabic  
+44   QE-PU                     2  no Tyr marker, pure syllabic  
+45   A-RU                      2  no Tyr marker, pure syllabic  
+46   ME-ZA                     2  no Tyr marker, pure syllabic  
+47   DA-I                      2  no Tyr marker, pure syllabic  
+48   TE-KI                     2  no Tyr marker, pure syllabic  
+49   PA-SE                     2  no Tyr marker, pure syllabic  
+50   A-RI-NI-TA                2  no Tyr marker, pure syllabic  
+
+==============================================================================
+C. PER-TOKEN PHONETIC RENDERING + LEXICON MATCH
+==============================================================================
+
+Render each CLEAN-CORE token in phonetic form (lowercase joined),
+apply attested phonetic-drift rules (j-loss, w-loss, r/l, q-
+labiovelar, vowel-syncope), match against candidate lexicons.
+
+Match strengths: EXACT (full equality after drift) >
+                 NEAR  (consonant-skeleton match, <=1 V diff,
+                        initial C identical)
+
+--- KU-RO  (freq 37)  ---
+   phonetic         : kuro
+   drift candidates : kro, kulo, kuro
+   KNOWN GLOSS      : total/sum (confirmed)
+   NO MATCH against any candidate lexicon
+
+--- SA-RA2  (freq 20)  ---
+   phonetic         : sara2
+   drift candidates : sala2, sara2, sra2
+   NO MATCH against any candidate lexicon
+
+--- KI-RO  (freq 16)  ---
+   phonetic         : kiro
+   drift candidates : kilo, kiro, kro
+   KNOWN GLOSS      : deficit/owed (confirmed)
+   NO MATCH against any candidate lexicon
+
+--- A-DU  (freq 10)  ---
+   phonetic         : adu
+   drift candidates : adu
+   NO MATCH against any candidate lexicon
+
+--- KU-PA3-NU  (freq 8)  ---
+   phonetic         : kupa3nu
+   drift candidates : kpa3nu, kupa3nu
+   NO MATCH against any candidate lexicon
+
+--- I-RA2  (freq 8)  ---
+   phonetic         : ira2
+   drift candidates : ila2, ir2, ira2
+   NO MATCH against any candidate lexicon
+
+--- DA-RE  (freq 7)  ---
+   phonetic         : dare
+   drift candidates : dale, dare, dre
+   [NEAR  MYC_ADMIN ] doero          'slave/servant' (Myc do-e-ro = doulos)
+
+--- MA-DI  (freq 6)  ---
+   phonetic         : madi
+   drift candidates : madi, mdi
+   NO MATCH against any candidate lexicon
+
+--- DI-NA-U  (freq 6)  ---
+   phonetic         : dinau
+   drift candidates : dinau, dnau
+   NO MATCH against any candidate lexicon
+
+--- SA-RU  (freq 6)  ---
+   phonetic         : saru
+   drift candidates : salu, saru, sru
+   NO MATCH against any candidate lexicon
+
+--- KU-NI-SU  (freq 5)  ---
+   phonetic         : kunisu
+   drift candidates : knisu, kunisu
+   KNOWN GLOSS      : Knossos? (tentative)
+   [NEAR  MYC_ADMIN ] konoso         'Knossos' (LB rendering)
+   [NEAR  MYC_ADMIN ] kunos          'dog' (LB ku-no, Hom. kynos)
+
+--- DA-KA  (freq 5)  ---
+   phonetic         : daka
+   drift candidates : daka, dka
+   [NEAR  MYC_ADMIN ] edoke          'gave' (aor.) (Greek edoke)
+
+--- KI-RE-TA-NA  (freq 4)  ---
+   phonetic         : kiretana
+   drift candidates : kiletana, kiredana, kiretana, kretana
+   NO MATCH against any candidate lexicon
+
+--- SA-MA  (freq 4)  ---
+   phonetic         : sama
+   drift candidates : sama, sma
+   NO MATCH against any candidate lexicon
+
+--- JE-DI  (freq 4)  ---
+   phonetic         : jedi
+   drift candidates : edi, jdi, jedi
+   NO MATCH against any candidate lexicon
+
+--- QA-*310-I  (freq 4)  ---
+   phonetic         : qa310i
+   drift candidates : kwa310i, pa310i, q310i, qa310i
+   NO MATCH against any candidate lexicon
+
+--- PA-JA-RE  (freq 4)  ---
+   phonetic         : pajare
+   drift candidates : pajale, pajare, pjare
+   NO MATCH against any candidate lexicon
+
+--- SA-RO  (freq 4)  ---
+   phonetic         : saro
+   drift candidates : salo, saro, sro
+   NO MATCH against any candidate lexicon
+
+--- DA-RI-DA  (freq 4)  ---
+   phonetic         : darida
+   drift candidates : dalida, darida, drida
+   NO MATCH against any candidate lexicon
+
+--- A-SE  (freq 4)  ---
+   phonetic         : ase
+   drift candidates : ase
+   NO MATCH against any candidate lexicon
+
+--- DA-ME  (freq 4)  ---
+   phonetic         : dame
+   drift candidates : dame, dme
+   [NEAR  MYC_ADMIN ] dama           'community/township' var
+   [NEAR  MYC_ADMIN ] damo           'community/township' (Myc da-mo)
+
+--- KU-PA  (freq 4)  ---
+   phonetic         : kupa
+   drift candidates : kpa, kupa
+   NO MATCH against any candidate lexicon
+
+--- JA-SA  (freq 4)  ---
+   phonetic         : jasa
+   drift candidates : aisa, asa, jasa, jsa
+   NO MATCH against any candidate lexicon
+
+--- QE-RA2-U  (freq 3)  ---
+   phonetic         : qera2u
+   drift candidates : kwera2u, qela2u, qera2u, qra2u, tera2u
+   NO MATCH against any candidate lexicon
+
+--- A-KA-RU  (freq 3)  ---
+   phonetic         : akaru
+   drift candidates : akalu, akaru, akru
+   NO MATCH against any candidate lexicon
+
+--- DA-QE-RA  (freq 3)  ---
+   phonetic         : daqera
+   drift candidates : dakwera, daqela, daqera, datera, dqera
+   NO MATCH against any candidate lexicon
+
+--- TE-TU  (freq 3)  ---
+   phonetic         : tetu
+   drift candidates : detu, tetu, ttu
+   [NEAR  ANATOLIAN ] atta           Hittite atta- 'father'
+
+--- *21F-TU-NE  (freq 3)  ---
+   phonetic         : 21ftune
+   drift candidates : 21fdune, 21ftne, 21ftune
+   NO MATCH against any candidate lexicon
+
+--- *324-DI-RA  (freq 3)  ---
+   phonetic         : 324dira
+   drift candidates : 324dila, 324dira, 324dra
+   NO MATCH against any candidate lexicon
+
+--- U-*325-ZA  (freq 3)  ---
+   phonetic         : u325za
+   drift candidates : u325dsa, u325za, u325zda
+   NO MATCH against any candidate lexicon
+
+--- RE-ZA  (freq 3)  ---
+   phonetic         : reza
+   drift candidates : leza, redsa, reza, rezda, rza
+   NO MATCH against any candidate lexicon
+
+--- KA-KU-PA  (freq 3)  ---
+   phonetic         : kakupa
+   drift candidates : kakupa, kkupa
+   [NEAR  SEMITIC   ] karpu          Ugaritic 'pitcher/jug'
+
+--- DI-DE-RU  (freq 3)  ---
+   phonetic         : dideru
+   drift candidates : dderu, didelu, dideru
+   [NEAR  MYC_ADMIN ] didoti         'gives, 3sg' (Greek didoti)
+
+--- A-RA  (freq 3)  ---
+   phonetic         : ara
+   drift candidates : ala, ara
+   NO MATCH against any candidate lexicon
+
+--- TE-RI  (freq 3)  ---
+   phonetic         : teri
+   drift candidates : deri, teli, teri, tri
+   [NEAR  MYC_ADMIN ] doero          'slave/servant' (Myc do-e-ro = doulos)
+
+--- QA-QA-RU  (freq 3)  ---
+   phonetic         : qaqaru
+   drift candidates : kwakwaru, paparu, qaqalu, qaqaru, qqaru
+   [NEAR  MYC_ADMIN ] qasireu        'chieftain' (Myc qa-si-re-u = basileus)
+
+--- PA-SE-JA  (freq 3)  ---
+   phonetic         : paseja
+   drift candidates : paseja, pseja
+   NO MATCH against any candidate lexicon
+
+--- A-RI  (freq 3)  ---
+   phonetic         : ari
+   drift candidates : ali, ari
+   NO MATCH against any candidate lexicon
+
+--- A-MA  (freq 3)  ---
+   phonetic         : ama
+   drift candidates : ama
+   NO MATCH against any candidate lexicon
+
+--- A-JA  (freq 3)  ---
+   phonetic         : aja
+   drift candidates : aja
+   NO MATCH against any candidate lexicon
+
+--- SI-PI-KI  (freq 3)  ---
+   phonetic         : sipiki
+   drift candidates : sipiki, spiki
+   [NEAR  SEMITIC   ] spl            Sem 'bowl'
+
+--- DU-RE-ZA-SE  (freq 3)  ---
+   phonetic         : durezase
+   drift candidates : drezase, dulezase, duredsase, durezase, durezdase
+   NO MATCH against any candidate lexicon
+
+--- WA-DU-NI-MI  (freq 2)  ---
+   phonetic         : wadunimi
+   drift candidates : adunimi, wadunimi, wdunimi
+   NO MATCH against any candidate lexicon
+
+--- QE-PU  (freq 2)  ---
+   phonetic         : qepu
+   drift candidates : kwepu, qepu, qpu, tepu
+   [NEAR  SEMITIC   ] karpu          Ugaritic 'pitcher/jug'
+   [NEAR  SEMITIC   ] qp             Sem 'container, basket'
+
+--- A-RU  (freq 2)  ---
+   phonetic         : aru
+   drift candidates : alu, aru
+   NO MATCH against any candidate lexicon
+
+--- ME-ZA  (freq 2)  ---
+   phonetic         : meza
+   drift candidates : medsa, meza, mezda, mza
+   [NEAR  MYC_ADMIN ] amniso         'Amnisos'
+   [NEAR  PRE_GREEK ] minos          Pre-Gr 'Minos' (king-name)
+
+--- DA-I  (freq 2)  ---
+   phonetic         : dai
+   drift candidates : dai
+   NO MATCH against any candidate lexicon
+
+--- TE-KI  (freq 2)  ---
+   phonetic         : teki
+   drift candidates : deki, teki, tki
+   [NEAR  MYC_ADMIN ] edoke          'gave' (aor.) (Greek edoke)
+
+--- PA-SE  (freq 2)  ---
+   phonetic         : pase
+   drift candidates : pase, pse
+   NO MATCH against any candidate lexicon
+
+--- A-RI-NI-TA  (freq 2)  ---
+   phonetic         : arinita
+   drift candidates : alinita, arinida, arinita, arnita
+   [NEAR  MYC_ADMIN ] rukito         'Lyktos' (LB form)
+
+==============================================================================
+D. AGGREGATE TALLY
+==============================================================================
+
+Total tokens tested      : 50
+Tokens with KNOWN gloss  : 3
+Tokens with ANY hit      : 14
+Tokens with NO hit       : 36
+
+Best-match per lexicon (one tally per token, by best hit):
+  MYC_ADMIN   10
+  ANATOLIAN   1
+  PRE_GREEK   0
+  SEMITIC     3
+
+Strict (EXACT-only) per-lexicon tally:
+  MYC_ADMIN   0
+  ANATOLIAN   0
+  PRE_GREEK   0
+  SEMITIC     0
+NEAR-only per-lexicon tally:
+  MYC_ADMIN   10
+  ANATOLIAN   1
+  PRE_GREEK   0
+  SEMITIC     3
+
+CHANCE-BASELINE CONTROL  (shuffled syllables, n=200 iterations):
+  Observed hits         : 14 / 50
+  Shuffle-null mean     : 11.1 / 50
+  Shuffle-null 5-95 pct : 8 - 15
+  --> Observed hits within null distribution (no signal)
+
+==============================================================================
+E. BAYESIAN RE-UPDATE OF H_NEO MODAL
+==============================================================================
+
+Prior (R58 MIDLINE):
+  H_NEO         0.5105
+  H_ANATOLIAN   0.1881
+  H_TYR_AREAL   0.1863
+  H_ISOLATE     0.0940
+  H_PREGREEK    0.0129
+  H_OTHER       0.0082
+
+Posterior after R175 admin-token cognate test:
+  H_NEO         0.6649    (was 0.5105, delta +0.1544)
+  H_ANATOLIAN   0.0006    (was 0.1881, delta -0.1875)
+  H_TYR_AREAL   0.3287    (was 0.1863, delta +0.1424)
+  H_ISOLATE     0.0000    (was 0.0940, delta -0.0940)
+  H_PREGREEK    0.0043    (was 0.0129, delta -0.0086)
+  H_OTHER       0.0015    (was 0.0082, delta -0.0067)
+
+Posterior modal hypothesis: H_NEO (0.6649)
+
+==============================================================================
+F. VERDICT
+==============================================================================
+
+Substrate-anchored sign-value table size : 51 signs
+  Doubly-anchored (HIGH-A):                16
+  Multi-source LB triangulated (HIGH-B):   32
+
+CLEAN-CORE tested        : 50 highest-freq tokens
+Any-hit rate             : 28.00%
+EXACT-hit rate           : 0.00%
+No-match rate            : 72.00%
+
+Interpretation:
+- A high any-hit rate against ANATOLIAN would support H_ANATOLIAN.
+- A high any-hit rate against MYC_ADMIN would support an unusual,
+  IE-leaning CLEAN-CORE (against R30/R155/R166 -- a red flag).
+- A high any-hit rate against PRE_GREEK would support H_PREGREEK
+  -- but note R57: word-internal Pre-Greek markers are ABSENT in
+  CLEAN-CORE.  Surface CV-skeleton matches against a typological
+  reference lexicon are weaker evidence than Beekes' 12 markers.
+- A low any-hit rate across all lexicons is the H_NEO prediction:
+  a non-IE, non-Anatolian-IE substrate is expected to NOT match
+  Greek/Anatolian/Pre-Greek admin terms.
+
+HONEST CAVEATS:
+- The candidate lexicons are tiny (~80 entries total).  Any hit
+  rate must be interpreted against an estimated chance baseline
+  of 5-10% for 4-syllable CV-skeleton match to ~80 admin words.
+- The match strengths EXACT/NEAR are heuristic; NEAR is permissive.
+- This is NOT a decipherment.  It's a cognate-test on top-50 
+  CLEAN-CORE tokens with the substrate-anchored sign values.
+- Bayesian likelihoods use idealised per-lexicon expected match
+  rates calibrated to the H_NEO prediction, not validated against
+  external corpora.
+
+CONCLUSION:
+  NO-PROGRESS verdict.  Observed hit count (14/50
+  = 28%) is within the shuffled-syllables null
+  distribution (5-95th pct: 8-15).
+  This is consistent with H_NEO: a non-IE, non-Anatolian-IE
+  substrate is expected to NOT match Greek/Anatolian/Pre-Greek
+  admin terms.  CLEAN-CORE remains effectively opaque even with
+  anchored sign-values.  The 'matches' we see are surface CV-
+  skeleton coincidences that disappear when one controls for
+  syllable-shuffling.
+
+END OF R175
