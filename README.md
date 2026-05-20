@@ -28,6 +28,27 @@ This is an **extraordinary claim** — and the project explicitly treats it as s
 
 ---
 
+## Quick Start (2026 reader)
+
+The narrative below records 113 rounds of incremental hypothesis-testing in chronological order; the project history is intentionally preserved as a feature rather than rewritten. A new reader arriving in 2026 should read the current state first, then return to the round-by-round trail for provenance. The summary that follows is the consolidated R113 state.
+
+**Current converged model (post-R113).** Linear A is now modelled as a **three-stratum** corpus rather than as a single language: (1) a **CORE** stratum that carries the substrate signal, with hierarchical-Bayesian posterior **P(H_NEO) = 67.44%** on the CORE marginal after R110/R111 folded cross-source Pre-Greek corroboration into the synthesis; (2) a **Layer-1 Tyrsenian-genetic contact stratum** (modal H_TYR_GENETIC ~60.6% on the L1 marginal — Etruscan/Lemnian/Rhaetic affinities cashed in via the R44 STRICT cognates SI-KA, MA-RU, A-TA-RE); (3) a **Layer-2 Hittite-anchored Anatolian-areal contact stratum** (modal H_HITTITE ~51.8% on the L2 marginal — cultic/prestige vocabulary including the SA-SA-RA / ishassara cluster and tabarna-shaped formulae). Joint modal (H_NEO, H_TYR_GENETIC, H_HITTITE) sits at P ~22.1%. The earlier single-language framings (R31 99% H_NEO; R45 92% H_TYR-as-language) are superseded by this stratified picture.
+
+**Project status (translation pipeline).** End-to-end whole-corpus translation under the converged model yields **11.7% HIGH-confidence aggregate** across all 1,721 inscriptions (LIBATION 39.5% HIGH, ADMIN 31.8% HIGH, SEAL 2.4% HIGH, OTHER 17.1% HIGH; HIGH+MOD = 92.9% non-LOW). The honest calibration anchor is **Kober-tripod (1948), not Ventris-Chadwick (1952)** — partial sign grid, structural skeleton, replicated stratum signature across three disjoint corpus segments, but not decipherment-strength lexical reading. Without a bilingual anchor, the structural ceiling is projected at HIGH ~25% / H_NEO ~75% at infinite effort (R97 roadmap).
+
+**Where to start as a new reader.**
+
+| Read | For |
+|---|---|
+| [`STATE_R113.md`](STATE_R113.md) | **Definitive consolidated state** (~4,600 words), the canonical entry point |
+| [`LA_CORE_REFERENCE.html`](LA_CORE_REFERENCE.html) | Self-contained interactive reference for the LA-CORE stratum |
+| [`PEER_REVIEW_BRIEF.md`](PEER_REVIEW_BRIEF.md) | Concise brief targeted at academic reviewers |
+| [`MONOGRAPH.md`](MONOGRAPH.md) | Long-form scholarly treatment |
+
+**Honest framing.** The project delivers a three-stratum stratified model, a 12% HIGH whole-corpus translation pipeline, a 36-entry falsifier ledger at falsifiability index **0.855** ("eminently testable"), and a hierarchical-Bayesian posterior reproducible from the scripts. It does **not** deliver decipherment-strength reading in the Ventris-Chadwick sense, and STATE_R113 is explicit about which sub-theses are ROBUST, STRONG, MODERATE, LOW, or NULL on that ladder. Readers who want the round-by-round provenance behind any single claim can follow the chronological R-callouts below.
+
+---
+
 ## The Bottom Line
 
 > **Round 40 disclosure (methodological contingency, see [`CONTINGENCY_R39.md`](CONTINGENCY_R39.md)).** The R39-aware Bayesian synthesis ([`analysis/bayesian_synthesis_r39.py`](analysis/bayesian_synthesis_r39.py)) folds the LA→LB continuity result directly into the formal ledger and re-audits it under the Round 36 strict-vs-loose re-verification ([`analysis/lb_continuity_blind_reverify.py`](analysis/lb_continuity_blind_reverify.py)). The headline now depends on the LOOSE/STRICT adjudication of what counts as a continuity hit. Under **LOOSE** continuity (DIRECT + DRIFT + PARTIAL substring; the Round 28 default) P(H_NEO) = 99.99%, modal H_NEO. Under **STRICT** continuity (DIRECT + DRIFT only) the LB Bayes factor flips and P(H_NEO) = 8.12%, with **H_TYR (Tyrsenian-areal) modal at 91.64%**. The honest project headline is therefore: **H_NEO is the favoured hypothesis under LOOSE continuity (P=99.99%); H_TYR under STRICT (P=91.64%); the credible set is {H_NEO, H_TYR}**. The earlier single-number framings below are the LOOSE reading.
