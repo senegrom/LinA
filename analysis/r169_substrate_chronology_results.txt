@@ -1,0 +1,222 @@
+==============================================================================
+R169 -- LA HEAVY SUBSTRATE CHRONOLOGY AUDIT
+When did the PG + Hattic substrate enter Linear A?
+==============================================================================
+
+Generated: 2026-05-20T15:41:30
+
+Inputs:
+  - data/lineara.xyz/inscriptions.json   (1721 records w/ 'context')
+  - r158_final_fair_bayesian_results.txt (R158-STRICT family list)
+  - r161_l2_geography_by_findsite_results.txt (find-site data)
+  - r163_la_heavy_lb_continuity_results.txt   (LB cross-link data)
+
+Total inscriptions  : 1721
+Dated (context!='') : 1388  (80.7%)
+Undated             : 333  (19.3%)
+
+Period composition of corpus (raw normalized 'context'):
+  MM IIB       :    27  (  1.6%)
+  MM IIIA      :     1  (  0.1%)
+  MM IIIB      :     7  (  0.4%)
+  MM III       :     8  (  0.5%)
+  LM IA        :    20  (  1.2%)
+  LM IB        :  1310  ( 76.1%)
+  LM I         :    10  (  0.6%)
+  LM II        :     4  (  0.2%)
+  MM           :     1  (  0.1%)
+  undated      :   333  ( 19.3%)
+
+==============================================================================
+A. PER-FAMILY CHRONOLOGICAL ATTESTATIONS  (HEAVY substrate)
+==============================================================================
+
+Per-family per-inscription chronological-tag tally.
+Periods abbreviated:  IIA=MMIIA, IIB=MMIIB, IIIA=MMIIIA, IIIB=MMIIIB,
+                      MIII=MMIII, IA=LMIA, IB=LMIB, LI=LMI, LM=LMunsp,
+                      MM=MMunsp, M-L=MM-LM straddle, U=undated.
+
+  family                        lang         IIA  IIB IIIA IIIB MIII   IA   IB   LI   LM   MM  M-L    U    TOT
+  ------------------------------------------------------------------------------------------------------------
+  A-TA-NA family                Pre-Greek      0    0    0    0    0    0    1    0    0    0    0    2      3
+  DI-KI-TE family               Pre-Greek      0    0    0    0    0    0    0    0    0    0    0    3      3
+  SA-SA-RA family               Hattic         0    0    0    0    0    2    0    1    0    0    0   10     13
+  KA-NA family                  Hattic         0    0    0    0    0    0    2    0    0    0    0    9     11
+  TA-NA-RA-TE-U-TI-NU           Hattic         0    0    0    0    0    0    0    0    0    0    0    1      1
+
+Per-token rows (substrate):
+  A-TA-NA family  [Pre-Greek, total=3]:
+    A-TA-NA                   LM IB:1
+    A-TA-NA-TE                undated:1
+    A-TA-NA-JE                undated:1
+  DI-KI-TE family  [Pre-Greek, total=3]:
+    JA-DI-KI-TU               undated:1
+    A-DI-KI-TE                undated:1
+    A-DI-KI-TE-TE             undated:1
+  SA-SA-RA family  [Hattic, total=13]:
+    SA-SA-RA-ME               undated:2
+    JA-SA-SA-RA               undated:1
+    JA-SA-SA-RA-ME            undated:6, LM IA:1
+    JA-SA-SA-RA-MA            LM IA:1
+    A-SA-SA-RA                undated:1
+    A-SA-SA-RA-ME             LM I:1
+  KA-NA family  [Hattic, total=11]:
+    KA-NA                     LM IB:2
+    U-NA-KA-NA                undated:1
+    U-NA-KA-NA-SI             undated:4
+    U-NA-RU-KA-NA-SI          undated:1
+    U-NA-RU-KA-NA-TI          undated:1
+    JA-SA-U-NA-KA-NA-SI       undated:1
+    KA-NA-NI-TI               undated:1
+  TA-NA-RA-TE-U-TI-NU  [Hattic, total=1]:
+    TA-NA-RA-TE-U-TI-NU       undated:1
+
+==============================================================================
+B. PER-FAMILY CHRONOLOGICAL ATTESTATIONS  (CONTROL: other STRICT L2)
+==============================================================================
+
+  family                        lang         IIA  IIB IIIA IIIB MIII   IA   IB   LI   LM   MM  M-L    U    TOT
+  ------------------------------------------------------------------------------------------------------------
+  SE-KA-NA-SI                   Hittite        0    0    0    0    0    1    0    0    0    0    0    0      1
+  SI-RU-TE                      Hittite        0    0    0    0    0    1    0    0    0    0    0    6      7
+  TA-NU-MU-TI                   Hittite        0    0    0    0    0    1    0    0    0    0    0    0      1
+  SI-RU                         Sumerian       0    0    0    0    0    0    1    0    0    0    0    1      2
+  MA-RU                         Sumerian       0    0    0    0    0    0    1    0    0    0    0    0      1
+  MU-RU                         Sumerian       0    0    0    0    0    0    2    0    0    0    0    0      2
+  TA-NU-NI-KI-NA                Sumerian       0    0    0    0    0    0    0    0    0    0    0    1      1
+  A-TA-I-WA-JA family           Luwian         0    0    0    1    0    3    0    2    0    0    0    5     11
+
+==============================================================================
+C. CLEAN-CORE ADMIN BASELINE  (period distribution of pure-admin tokens)
+==============================================================================
+
+  token                IIA  IIB IIIA IIIB MIII   IA   IB   LI   LM   MM  M-L    U    TOT
+  --------------------------------------------------------------------------------------
+  KI-RO                  0    0    0    0    0    0   16    0    0    0    0    0     16
+  KU-RO                  0    0    0    0    0    0   35    0    0    0    0    2     37
+  PO-TO-KU-RO            0    0    0    0    0    0    2    0    0    0    0    0      2
+  JA-DI                  0    1    0    0    0    0    0    0    0    0    0    0      1
+  U-MI-NA-SI             0    0    0    0    0    0    2    0    0    0    0    0      2
+  DA-DU-MA-TA            0    0    0    0    0    0    1    0    0    0    0    0      1
+  I-NA-JA-PA-QA          0    0    0    0    0    0    0    0    0    0    0    1      1
+  MA-KA-RI-TE            0    0    0    0    0    0    2    0    0    0    0    0      2
+  A-DU                   0    0    0    0    0    0    9    0    0    0    0    1     10
+  PA-I-TO                0    0    0    0    0    0    2    0    0    0    0    0      2
+  SU-PU                  0    0    0    0    0    0    0    0    0    0    0    0      0
+  KI-RA                  0    0    0    0    0    0    2    0    0    0    0    0      2
+
+==============================================================================
+D. AGGREGATE PERIOD DISTRIBUTION  (collapsed 4-bin)
+==============================================================================
+
+  class                             EARLY (MM)         LM IA              LM IB (+LM)        STRADDLE (MM-LM)    TOT
+  ------------------------------------------------------------------------------------------------------------------
+  HEAVY substrate (PG+Hattic)          0 (  0.0%)     2 ( 33.3%)     4 ( 66.7%)     0 (  0.0%)     6
+    -- Pre-Greek only                  0 (  0.0%)     0 (  0.0%)     1 (100.0%)     0 (  0.0%)     1
+    -- Hattic only                     0 (  0.0%)     2 ( 40.0%)     3 ( 60.0%)     0 (  0.0%)     5
+  Other STRICT (Hit/Sum/Luw)           1 (  7.7%)     6 ( 46.2%)     6 ( 46.2%)     0 (  0.0%)    13
+  CLEAN-CORE admin                     1 (  1.4%)     0 (  0.0%)    71 ( 98.6%)     0 (  0.0%)    72
+
+==============================================================================
+E. CHI-SQUARE PERIOD x FAMILY-CLASS
+==============================================================================
+
+  H_0 : period distribution is independent of family class
+        (substrate enters at same time as admin).
+  H_1 : period distribution differs by family class
+        (substrate is foundational / new / clustered).
+
+  -----------------------------------------------
+  Test 1: HEAVY substrate vs CLEAN-CORE admin
+  -----------------------------------------------
+    chi^2 =  24.671   df = 3   p = 2.982e-05
+    cells with expected < 5: 6/8
+
+  -----------------------------------------------
+  Test 2: Pre-Greek vs Hattic (within HEAVY substrate)
+  -----------------------------------------------
+    chi^2 =   0.600   df = 3   p = 0.895
+    cells with expected < 5: 8/8
+
+  -----------------------------------------------
+  Test 3: 3-way (HEAVY vs Other STRICT vs admin)
+  -----------------------------------------------
+    chi^2 =  36.980   df = 6   p = 3.045e-06
+    cells with expected < 5: 8/12
+
+==============================================================================
+F. SPECIFIC CULT-SITE CROSS-CHECKS
+==============================================================================
+
+F.1  SA-SA-RA family at Iouktas (peak sanctuary)
+------------------------------------------------------------
+  Total at Iouktas: 5
+    undated      : 3
+    LM IA        : 1
+    LM I         : 1
+      IOZa16    tok=JA-SA-SA-RA       period=undated     ctx_raw=''
+      IOZa2     tok=JA-SA-SA-RA-ME    period=undated     ctx_raw=''
+      IOZa6     tok=JA-SA-SA-RA-ME    period=LM IA       ctx_raw='LMIA'
+      IOZa9     tok=JA-SA-SA-RA-ME    period=undated     ctx_raw=''
+      IOZb10    tok=A-SA-SA-RA-ME     period=LM I        ctx_raw='LMI'
+
+F.2  A-TA-NA family at Zakros (east-coast palace)
+------------------------------------------------------------
+  Total at Zakros: 2
+    LM IB        : 1
+    undated      : 1
+      ZA9       tok=A-TA-NA           period=LM IB       ctx_raw='LMIB'
+      ZA10a     tok=A-TA-NA-TE        period=undated     ctx_raw=''
+
+F.3  Substrate attestations in MM (early phase)
+------------------------------------------------------------
+  (none) -- substrate is ENTIRELY MM-III / LM (or undated).
+
+==============================================================================
+G. VERDICT
+==============================================================================
+
+  HEAVY substrate (n=6, datable):
+    EARLY (MM)   :   0.0%
+    LM IA        :  33.3%
+    LM IB (+LM)  :  66.7%
+    STRADDLE     :   0.0%
+
+  CLEAN-CORE admin (n=72, datable):
+    EARLY (MM)   :   1.4%
+    LM IA        :   0.0%
+    LM IB (+LM)  :  98.6%
+    STRADDLE     :   0.0%
+
+  VERDICT: INCONCLUSIVE (n<10 datable substrate tokens)
+    - HEAVY vs admin: SIGNIFICANT divergence (chi^2 p=2.982e-05)
+    - PG vs Hattic:   not significantly divergent (chi^2 p=0.895)
+
+==============================================================================
+H. IMPLICATIONS FOR BA AEGEAN CONTACT TIMELINE
+==============================================================================
+
+  - LA corpus is overwhelmingly LM IB (~1550-1450), so any 'NEW'
+    verdict may simply reflect the corpus baseline.  Compare to
+    CLEAN-CORE admin which lives in the same documents.
+  - If substrate share of MM-period tokens >> admin share of MM,
+    the substrate has roots EARLIER than LA-as-archive (pre-palatial
+    cult layer, picked up by the LA scribal system).
+  - If substrate share LM-IB >> admin LM-IB, the substrate is more
+    LM-clustered than admin (entered late / palatial-expansion contact).
+  - Iouktas SA-SA-RA periodisation tests the libation-refrain age:
+    if pre-MM-IIIA, refrain is foundational; if LM-only, refrain
+    is a New-Palace import.
+  - Zakros A-TA-NA periodisation tests whether the PG 'Athena'
+    deity-name is a late-palatial east-coast import or older.
+
+  Caveats:
+  - 19.3% of LA inscriptions have NO usable 'context' tag.
+  - Cells with expected count < 5 are common; chi^2 p-values are
+    only screening tools, not definitive.
+  - 'MM II' in lineara.xyz often means 'late MM II / early MM III'
+    palatial deposits; here normalised to MM IIB.
+
+==============================================================================
+END OF R169
+==============================================================================
