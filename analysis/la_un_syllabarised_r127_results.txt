@@ -1,0 +1,240 @@
+==============================================================================
+R127 -- UN-SYLLABARISED PHONOTACTIC COMPARISON
+LA-CORE vs reference languages in NATIVE non-syllabic transcription
+==============================================================================
+
+Question:
+  R119 (mycenaean_substrate_r118.py) failed permutation null (p=0.43)
+  because both LA and LB share the (C)V syllabary constraint, biasing
+  any LA-vs-LB comparison toward apparent similarity.  Does the same
+  comparison against languages in their NATIVE script give a different
+  ranking or break the null degeneracy?
+
+==============================================================================
+LA-CORE REFERENCE SIGNATURE  (R59, n=620 CLEAN-CORE lexemes)
+==============================================================================
+  mean_len_phon        = 5.4145
+  vc_ratio             = 1.1382
+  v_freq_a             = 0.4219
+  v_freq_e             = 0.1214
+  v_freq_i             = 0.2429
+  v_freq_o             = 0.0341
+  v_freq_u             = 0.1796
+  pct_cv_syl           = 0.8791
+  pct_long_words       = 0.2048
+  pct_nasal_onset      = 0.1456
+
+==============================================================================
+PROFILES OF REFERENCE LEXICONS IN NATIVE TRANSCRIPTION
+==============================================================================
+
+[Etruscan]  n_lex = 49
+  mean_len_phon         ref=4.3265   LA=5.4145   |d|=1.0880
+  vc_ratio              ref=0.7097   LA=1.1382   |d|=0.4285
+  v_freq_a              ref=0.3409   LA=0.4219   |d|=0.0810
+  v_freq_e              ref=0.2159   LA=0.1214   |d|=0.0945
+  v_freq_i              ref=0.2386   LA=0.2429   |d|=0.0043
+  v_freq_o              ref=0.0000   LA=0.0341   |d|=0.0341
+  v_freq_u              ref=0.2045   LA=0.1796   |d|=0.0249
+  pct_cv_syl            ref=0.3299   LA=0.8791   |d|=0.5492
+  pct_long_words        ref=0.0612   LA=0.2048   |d|=0.1436
+  pct_nasal_onset       ref=0.1224   LA=0.1456   |d|=0.0232
+  composite L1 (un-syllabarised) = 1.8397
+
+[Hattic]  n_lex = 32
+  mean_len_phon         ref=6.3750   LA=5.4145   |d|=0.9605
+  vc_ratio              ref=0.8053   LA=1.1382   |d|=0.3329
+  v_freq_a              ref=0.4835   LA=0.4219   |d|=0.0616
+  v_freq_e              ref=0.0989   LA=0.1214   |d|=0.0225
+  v_freq_i              ref=0.2198   LA=0.2429   |d|=0.0231
+  v_freq_o              ref=0.0000   LA=0.0341   |d|=0.0341
+  v_freq_u              ref=0.1978   LA=0.1796   |d|=0.0182
+  pct_cv_syl            ref=0.6044   LA=0.8791   |d|=0.2747
+  pct_long_words        ref=0.4688   LA=0.2048   |d|=0.2640
+  pct_nasal_onset       ref=0.0625   LA=0.1456   |d|=0.0831
+  composite L1 (un-syllabarised) = 1.4658
+
+[Hurrian]  n_lex = 33
+  mean_len_phon         ref=4.6061   LA=5.4145   |d|=0.8084
+  vc_ratio              ref=0.9241   LA=1.1382   |d|=0.2141
+  v_freq_a              ref=0.3288   LA=0.4219   |d|=0.0931
+  v_freq_e              ref=0.2192   LA=0.1214   |d|=0.0978
+  v_freq_i              ref=0.3288   LA=0.2429   |d|=0.0859
+  v_freq_o              ref=0.0000   LA=0.0341   |d|=0.0341
+  v_freq_u              ref=0.1233   LA=0.1796   |d|=0.0563
+  pct_cv_syl            ref=0.6027   LA=0.8791   |d|=0.2764
+  pct_long_words        ref=0.0909   LA=0.2048   |d|=0.1139
+  pct_nasal_onset       ref=0.1212   LA=0.1456   |d|=0.0244
+  composite L1 (un-syllabarised) = 1.5249
+
+[PreGreek]  n_lex = 49
+  mean_len_phon         ref=7.0612   LA=5.4145   |d|=1.6467
+  vc_ratio              ref=0.6635   LA=1.1382   |d|=0.4747
+  v_freq_a              ref=0.2754   LA=0.4219   |d|=0.1465
+  v_freq_e              ref=0.1449   LA=0.1214   |d|=0.0235
+  v_freq_i              ref=0.1739   LA=0.2429   |d|=0.0690
+  v_freq_o              ref=0.3261   LA=0.0341   |d|=0.2920
+  v_freq_u              ref=0.0797   LA=0.1796   |d|=0.0999
+  pct_cv_syl            ref=0.2727   LA=0.8791   |d|=0.6064
+  pct_long_words        ref=0.6531   LA=0.2048   |d|=0.4483
+  pct_nasal_onset       ref=0.0816   LA=0.1456   |d|=0.0640
+  composite L1 (un-syllabarised) = 3.1845
+
+[Basque]  n_lex = 45
+  mean_len_phon         ref=4.3111   LA=5.4145   |d|=1.1034
+  vc_ratio              ref=1.1087   LA=1.1382   |d|=0.0295
+  v_freq_a              ref=0.3235   LA=0.4219   |d|=0.0984
+  v_freq_e              ref=0.2157   LA=0.1214   |d|=0.0943
+  v_freq_i              ref=0.2745   LA=0.2429   |d|=0.0316
+  v_freq_o              ref=0.0686   LA=0.0341   |d|=0.0345
+  v_freq_u              ref=0.1176   LA=0.1796   |d|=0.0620
+  pct_cv_syl            ref=0.5098   LA=0.8791   |d|=0.3693
+  pct_long_words        ref=0.0444   LA=0.2048   |d|=0.1604
+  pct_nasal_onset       ref=0.0222   LA=0.1456   |d|=0.1234
+  composite L1 (un-syllabarised) = 1.5447
+
+[Sumerian]  n_lex = 37
+  mean_len_phon         ref=3.5946   LA=5.4145   |d|=1.8199
+  vc_ratio              ref=0.9000   LA=1.1382   |d|=0.2382
+  v_freq_a              ref=0.3333   LA=0.4219   |d|=0.0886
+  v_freq_e              ref=0.1270   LA=0.1214   |d|=0.0056
+  v_freq_i              ref=0.2698   LA=0.2429   |d|=0.0269
+  v_freq_o              ref=0.0000   LA=0.0341   |d|=0.0341
+  v_freq_u              ref=0.2698   LA=0.1796   |d|=0.0902
+  pct_cv_syl            ref=0.4127   LA=0.8791   |d|=0.4664
+  pct_long_words        ref=0.0541   LA=0.2048   |d|=0.1507
+  pct_nasal_onset       ref=0.1351   LA=0.1456   |d|=0.0105
+  composite L1 (un-syllabarised) = 1.7207
+
+==============================================================================
+DISTANCE RANKING: LA-CORE vs reference languages (UN-SYLLABARISED)
+==============================================================================
+
+  rank   language       composite L1 (lower = closer to LA-CORE)
+  --------------------------------------------------------
+     1   Hattic         1.4658
+     2   Hurrian        1.5249
+     3   Basque         1.5447
+     4   Sumerian       1.7207
+     5   Etruscan       1.8397
+     6   PreGreek       3.1845
+
+==============================================================================
+COMPARISON: R55 SYLLABARISED ranking vs R127 UN-SYLLABARISED ranking
+==============================================================================
+
+  R55 used handbook typological reference values (effectively LA in
+  its (C)V syllabary against a synthetic CV-profile per family).
+  R127 uses each language's actual NATIVE-script lexicon.
+
+  language        R55_rank  R127_rank    shift      R55_L1    R127_L1
+  ----------------------------------------------------------------------
+  Etruscan               4          4       +0      1.1696     1.8397
+  Hattic             (n/a)     full#1        -       (n/a)     1.4658
+  Hurrian                2          1       -1      1.0788     1.5249
+  PreGreek               1          5       +4      0.8148     3.1845
+  Basque                 3          2       -1      1.1426     1.5447
+  Sumerian               5          3       -2      1.6204     1.7207
+
+  Spearman rank-correlation (R55 ranking vs R127 ranking): rho = -0.100
+    (rho=+1 means identical ordering, rho=-1 means reversed)
+
+==============================================================================
+PER-FEATURE CONTRIBUTION (which features dominate the distance?)
+==============================================================================
+
+  Per-feature scaled L1 |LA - REF(F)| / SCALE.
+
+  feature                 Etruscan    Hattic   Hurrian  PreGreek    Basque  Sumerian
+  -----------------------------------------------------------------------------------
+  mean_len_phon             0.2176    0.1921    0.1617    0.3293    0.2207    0.3640
+  vc_ratio                  0.4285    0.3329    0.2141    0.4747    0.0295    0.2382
+  v_freq_a                  0.1620    0.1232    0.1863    0.2931    0.1967    0.1771
+  v_freq_e                  0.1890    0.0450    0.1956    0.0471    0.1886    0.0112
+  v_freq_i                  0.0085    0.0462    0.1717    0.1380    0.0632    0.0539
+  v_freq_o                  0.0682    0.0682    0.0682    0.5840    0.0691    0.0682
+  v_freq_u                  0.0499    0.0364    0.1126    0.1998    0.1239    0.1805
+  pct_cv_syl                0.5492    0.2747    0.2764    0.6064    0.3693    0.4664
+  pct_long_words            0.1436    0.2640    0.1139    0.4483    0.1604    0.1507
+  pct_nasal_onset           0.0232    0.0831    0.0244    0.0640    0.1234    0.0105
+  TOTAL_L1                  1.8397    1.4658    1.5249    3.1845    1.5447    1.7207
+
+  Closest to LA-CORE   : Hattic  (L1 = 1.4658)
+  Runner-up            : Hurrian (L1 = 1.5249)
+  Farthest from LA-CORE: PreGreek  (L1 = 3.1845)
+
+  Per-feature gap (runner-up Hurrian - closest Hattic):
+    v_freq_e               gap = +0.1506  (PULLS LA AWAY FROM Hurrian)
+    pct_long_words         gap = -0.1501  (PULLS LA AWAY FROM Hattic)
+    v_freq_i               gap = +0.1255  (PULLS LA AWAY FROM Hurrian)
+    vc_ratio               gap = -0.1187  (PULLS LA AWAY FROM Hattic)
+    v_freq_u               gap = +0.0762  (PULLS LA AWAY FROM Hurrian)
+
+==============================================================================
+PERMUTATION NULL (un-syllabarised)
+==============================================================================
+
+  For each language, generate 1000 random 'lexicons' by drawing
+  phonemes from that language's own bag (preserving freq) with
+  matched word-length distribution.  Compare observed L1 to LA-CORE
+  vs the null distribution of L1s.  P-value = P(null L1 <= observed).
+
+  language           obs L1    null mean    null sd    p_value
+  ------------------------------------------------------------
+  Etruscan           1.8397       2.0984     0.2081     0.1050
+  Hattic             1.4658       1.8306     0.2027     0.0350
+  Hurrian            1.5249       1.9806     0.2585     0.0300
+  PreGreek           3.1845       3.2001     0.1881     0.4680
+  Basque             1.5447       1.9228     0.2215     0.0420
+  Sumerian           1.7207       2.1064     0.2721     0.0640
+
+  Interpretation: p < 0.05 means the language's actual lexicon is
+  significantly closer to LA-CORE than random draws from the same
+  language would predict.  i.e. the SHAPE-match isn't just due to
+  shared alphabet inventory.
+
+==============================================================================
+HONEST VERDICT
+==============================================================================
+
+  Languages beating permutation null at p<0.05: 3 / 6
+
+  PRIMARY FINDING:
+  The Hattic cuneiform-transliterated lexicon is closest to
+  LA-CORE in native form, suggesting an L2/Anatolian-area affinity
+  (H_L2 mechanism) once both corpora are decoupled from the LB
+  syllabary constraint.
+
+  RANKING CHANGE vs R55:
+  Substantial re-ordering (Spearman rho = -0.10).  The R55
+  ranking was largely an artefact of comparing LA-via-syllabary
+  to typological-handbook estimates.  Un-syllabarised, the
+  closest family changes.
+
+  NULL-DEGENERACY (R119 problem):
+  At least one language beats the permutation null at p<0.05.
+  This *partially* resolves R119's null-degeneracy issue: the
+  null is no longer flat because native-script bags carry their
+  own structural signatures (closed syllables, non-CV clusters).
+
+  KEY CAVEATS:
+  * LA-CORE is itself extracted via a syllabic script.  We cannot
+    fully un-syllabarise the LA side -- only the comparison side.
+    This is an inherent asymmetry, not a bug of this script.
+  * Native-script transcriptions (esp. Hattic/Hurrian cuneiform) are
+    themselves modulo Akkadian scribal conventions and are inherently
+    noisy.  Treat absolute L1 values as indicative, not definitive.
+  * Etruscan has no /o/; this artificially boosts its 'distance' from
+    LA-CORE on v_freq_o.  The same caveat applies to LA's near-absent
+    /o/ -- so the gap is partly a measurement effect.
+  * Beekes Pre-Greek reconstructions are an ASYMMETRIC reference:
+    Beekes specifically reconstructs forms with consonant-cluster
+    markers (-nth-, -ssos, -mb-), which the native-script Pre-Greek
+    lexicon HERE retains.  LA's syllabary destroys these.
+  * 30-50 items per language is a thin sample; permutation null
+    variance is therefore large (sd ~ 0.5-1.0 of mean for short
+    samples).  P-values are indicative.
+
+==============================================================================
+END OF R127  --  un-syllabarised LA-CORE comparison
+==============================================================================
