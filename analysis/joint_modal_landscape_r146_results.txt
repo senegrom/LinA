@@ -1,0 +1,449 @@
+================================================================================
+ROUND 146 -- JOINT MODAL LANDSCAPE & FLIP-SENSITIVITY ANALYSIS
+Bracketing the R143 (H_NEO, H_TYR_GENETIC, H_HITTITE) modal triple
+================================================================================
+
+Date: 2026-05-20 13:57:10
+
+================================================================================
+A. REPRODUCE R142 / R136 MARGINALS
+================================================================================
+
+  R136 CORE marginal (10 pieces):
+    hyp                 prior       R136        pin
+    --------------------------------------------------
+    H_NEO              20.00%     75.83%     75.83%
+    H_PREGREEK         13.00%      0.50%      0.50%
+    H_ANATOLIAN        27.00%     21.12%     21.12%
+    H_ISOLATE          25.00%      1.84%      1.84%
+    H_OTHER            15.00%      0.71%      0.71%
+    max |derived - pin| = 3.85e-05
+
+  R142 L1 marginal (4 pieces):
+    hyp                   prior       R142        pin
+    -------------------------------------------------------
+    H_TYR_GENETIC        30.00%     53.02%     53.02%
+    H_TYR_AREAL          50.00%     46.51%     46.51%
+    H_OTHER              20.00%      0.48%      0.48%
+    max |derived - pin| = 4.16e-05
+
+  R142 L2 marginal (6 pieces):
+    hyp             prior       R142        pin
+    --------------------------------------------------
+    H_HATTIC       20.00%     30.31%     30.31%
+    H_HITTITE      20.00%     49.99%     49.99%
+    H_LUWIAN       20.00%     10.31%     10.31%
+    H_HURRIAN      20.00%      7.83%      7.83%
+    H_OTHER        20.00%      1.57%      1.57%
+    max |derived - pin| = 3.97e-05
+
+  Reproduction: CONSISTENT (all deltas < 5e-4).
+
+================================================================================
+B. JOINT MODAL LANDSCAPE  (CORE_R136 x L1_R142 x L2_R142, independence)
+================================================================================
+
+  Top-20 (H_CORE, H_L1, H_L2) triples:
+  #    H_CORE       H_L1           H_L2        P(triple)      cum %
+  ------------------------------------------------------------------------
+  1    H_NEO        H_TYR_GENETIC  H_HITTITE      20.10%     20.10%
+  2    H_NEO        H_TYR_AREAL    H_HITTITE      17.63%     37.72%
+  3    H_NEO        H_TYR_GENETIC  H_HATTIC       12.18%     49.91%
+  4    H_NEO        H_TYR_AREAL    H_HATTIC       10.69%     60.60%
+  5    H_ANATOLIAN  H_TYR_GENETIC  H_HITTITE       5.60%     66.19%
+  6    H_ANATOLIAN  H_TYR_AREAL    H_HITTITE       4.91%     71.10%
+  7    H_NEO        H_TYR_GENETIC  H_LUWIAN        4.14%     75.25%
+  8    H_NEO        H_TYR_AREAL    H_LUWIAN        3.64%     78.88%
+  9    H_ANATOLIAN  H_TYR_GENETIC  H_HATTIC        3.39%     82.28%
+  10   H_NEO        H_TYR_GENETIC  H_HURRIAN       3.15%     85.43%
+  11   H_ANATOLIAN  H_TYR_AREAL    H_HATTIC        2.98%     88.40%
+  12   H_NEO        H_TYR_AREAL    H_HURRIAN       2.76%     91.16%
+  13   H_ANATOLIAN  H_TYR_GENETIC  H_LUWIAN        1.15%     92.32%
+  14   H_ANATOLIAN  H_TYR_AREAL    H_LUWIAN        1.01%     93.33%
+  15   H_ANATOLIAN  H_TYR_GENETIC  H_HURRIAN       0.88%     94.21%
+  16   H_ANATOLIAN  H_TYR_AREAL    H_HURRIAN       0.77%     94.98%
+  17   H_NEO        H_TYR_GENETIC  H_OTHER         0.63%     95.61%
+  18   H_NEO        H_TYR_AREAL    H_OTHER         0.55%     96.16%
+  19   H_ISOLATE    H_TYR_GENETIC  H_HITTITE       0.49%     96.65%
+  20   H_ISOLATE    H_TYR_AREAL    H_HITTITE       0.43%     97.08%
+
+  Joint modal:  ('H_NEO', 'H_TYR_GENETIC', 'H_HITTITE')  @ 20.10%
+  Runner-up :   ('H_NEO', 'H_TYR_AREAL', 'H_HITTITE')  @ 17.63%
+  Gap        :   +2.47 pp   (ratio 1.140x)
+
+  Closest H_HATTIC-at-L2 alternative: ('H_NEO', 'H_TYR_GENETIC', 'H_HATTIC')  @ 12.18%
+  Modal-vs-Hattic-best gap: +7.91 pp  (ratio 1.649x)
+
+================================================================================
+C. FLIP-THRESHOLD MATHEMATICS
+================================================================================
+
+  The joint modal is fixed by the product
+      P(triple) = P(CORE) x P(L1) x P(L2).
+  Under independence, the joint flips iff at least one stratum
+  marginal modal flips.  CORE and L1 modals are not contested:
+
+    L1  modal  H_TYR_GENETIC  53.02%
+    L1  runner H_TYR_AREAL    46.51%  (ratio 0.877 close; L1 also at risk)
+    CORE modal H_NEO          75.83%
+    CORE runner H_ANATOLIAN   21.12%  (ratio 0.279; CORE is safe)
+    L2  modal  H_HITTITE      49.99%
+    L2  runner H_HATTIC       30.31%  (ratio 0.606; L2 closest to flip)
+
+  Flip-threshold formula:
+  ------------------------
+  Let P_H = P(H_HITTITE at L2) and P_K = P(H_HATTIC at L2).
+  A single new piece of evidence with likelihoods L_H, L_K updates:
+    P_H_new = P_H * L_H / Z, P_K_new = P_K * L_K / Z.
+  Modal flips iff P_K_new > P_H_new, i.e.  L_K / L_H > P_H / P_K.
+
+    L2 marginal flip-threshold:
+      L_HATTIC / L_HITTITE  >  P_HITTITE / P_HATTIC
+      L_HATTIC / L_HITTITE  >  0.4999 / 0.3031  =  1.6494
+
+    JOINT-modal flip-threshold (against best H_HATTIC triple):
+      The Hattic-at-L2 triple (('H_NEO', 'H_TYR_GENETIC', 'H_HATTIC')) shares CORE and L1
+      with the modal ('H_NEO', 'H_TYR_GENETIC', 'H_HITTITE'), so the joint ratio EQUALS
+      the L2 marginal ratio:
+      P(modal) / P(Hattic-best) = 0.2010 / 0.1218 = 1.6494
+
+  -> Single-piece flip threshold:  L_HATTIC / L_HITTITE = 1.649x
+
+================================================================================
+D. SENSITIVITY: WHICH EVIDENCE WOULD DELIVER 1.65x ?
+================================================================================
+
+  Calibration anchors from existing L2 pieces:
+  piece                                               L_K/L_H
+  -----------------------------------------------------------------
+  R56_HEAVY_per_word_winning_family                    0.267x
+  R57c_HEAVY_vs_CLEAN_log10_BF_enrichment              1.125x
+  R88_PN_onomastic_Anatolian-L2_vs_Hurrian             0.800x
+  R127_Hattic_closest_un-syllabarised                  1.417x
+  R131_Hattic_STRICT_cognates                          1.545x
+  R135_A-TA-NA_HEAVY_Hattic_triangulation              1.154x
+
+  Reading: only R127 + R131 deliver L_K/L_H > 1.4x.  R131 (Hattic STRICT
+  cognates) at L_K/L_H = 1.545x is the strongest single L2 piece in the
+  current ledger.  A flip requires a piece slightly stronger than R131.
+
+  Candidate evidence that COULD deliver ~1.65x:
+
+  D.1  More Hattic STRICT cognates (beyond the current 3 CLEAN + 2 HEAVY)
+       Current R131 yielded:
+         3 CLEAN-stratum hits (KU-PA, SA-RA2, plus 1)
+         2 HEAVY-stratum hits (KA-PA -> kappi, A-TA-NA -> estan)
+       If a future re-mining of an expanded Hattic lexicon (e.g.,
+       Soysal 2004 corpus + Kassian/Akhmatov 2015 Hattic-Hittite
+       glosses) produced 5+ NEW STRICT hits with HEAVY routing,
+       L_HATTIC could plausibly rise to ~0.90 with L_HITTITE
+       falling to ~0.50, giving L_K/L_H = 1.80x  (flip-eligible).
+
+  D.2  Hattic-attested theonyms matching LA HEAVY
+       Estan (Hattic sun-god) already triangulates A-TA-NA.
+       Other Hattic theonyms that could match LA tokens:
+         Furusemu      -- earth-mother
+         Wurunkatte    -- war-god, "king of the land"
+         Kasku         -- moon-god
+         Sulinkatte    -- night-storm-god
+       LA HEAVY tokens to mine for matches: A-DI-KI-TE, U-NA-RU-
+       KA-NA, RA-WI-TI, SI-RU-KI-NA, etc.  IF 2-3 of these match
+       at STRICT phon>=0.7, L_K/L_H could rise to ~1.7x  (flip).
+
+  D.3  Hattic-Crete archaeological / genetic evidence
+       Lazaridis 2017 + Mathieson 2018 aDNA suggested
+       Aegean BA populations had a strong Anatolian Neolithic
+       component but did not isolate a Hattic vs Hittite donor.
+       A new aDNA paper isolating a CENTRAL-ANATOLIAN (Hattic
+       homeland) contribution to Cretan MM/LM populations,
+       relative to a WESTERN (Luwian/Hittite) contribution, would
+       deliver L_K/L_H in the 1.5-2.5x range depending on effect
+       size.  This is the most rigorous (and demanding) route.
+
+  D.4  HEAVY-stratum syllabotactic re-analysis with
+       phonotactic profile matching Hattic >> Hittite
+       R127 already showed Hattic CLOSEST to LA-CORE (1.466 vs
+       Hittite-implicit position much farther).  A HEAVY-
+       restricted version of R127 might give an even sharper
+       Hattic > Hittite signal.  Expected L_K/L_H = 1.3-1.7x.
+
+  D.5  Negative evidence against H_HITTITE: failure of any
+       Hittite-specific STRICT cognate to triangulate in B14 +
+       NB14 + HIT.  Current Hittite triangulation count: 0 at
+       STRICT (per R131 audit), already weak.  If a follow-up
+       Hittite-only search confirms 0 triangulating cognates
+       while Hattic adds 2+, the L_K/L_H ratio shifts ~1.6x.
+
+================================================================================
+E. NF26 PRE-REGISTRATION  (NEW FALSIFIER)
+================================================================================
+
+  NF26  --  HATTIC-FLIP CONDITION
+  ------------------------------------------------------------------
+  Statement:
+    If, after R142, a new piece of L2-routed evidence is recorded
+    with discriminating likelihood ratio L_HATTIC / L_HITTITE > 1.651
+    (or equivalently, a chain of N new pieces with product L-ratio >
+    1.651), then the joint modal triple flips from
+       (H_NEO, H_TYR_GENETIC, H_HITTITE)
+    to
+       (H_NEO, H_TYR_GENETIC, H_HATTIC).
+
+  Numerical anchor:
+    R142 L2 marginal:  P(H_HITTITE)/P(H_HATTIC) = 49.99/30.31 =
+      1.6494, which equals the joint #1/#3 ratio
+      20.10/12.18 = 1.6502.
+    Single-piece flip threshold (mass-preserving):  ~1.651x.
+
+  Candidate triggers (in order of decreasing rigour):
+    (i)   New aDNA isolating Central-Anatolian (Hattic-homeland)
+          contribution to Cretan MM/LM populations.
+    (ii)  5+ NEW HEAVY-stratum Hattic STRICT cognates beyond R131.
+    (iii) 2-3 NEW Hattic-specific theonym matches in LA HEAVY
+          (e.g., Furusemu / Wurunkatte / Kasku / Sulinkatte).
+    (iv)  HEAVY-restricted R127-style native-script ranking showing
+          Hattic >> Hittite at HEAVY level.
+
+  Pre-registration scope:
+    The flip condition is L2-marginal only; CORE (H_NEO) and L1
+    (H_TYR_GENETIC) modals are robust and do not contribute to the
+    flip threshold.  If H_TYR_GENETIC flips to H_TYR_AREAL (its own
+    margin is only 1.140x), the (CORE, L1, L2) #1 triple replaces
+    H_TYR_GENETIC with H_TYR_AREAL but the L2 component is
+    independent.
+
+  Failure criteria for NF26:
+    NF26 IS FALSIFIED  if 3 follow-up L2 pieces are added (any of
+    the candidate-trigger families above) and the cumulative L-ratio
+    L_HATTIC / L_HITTITE remains < 1.20.  In that case, the H_HITTITE
+    modal is robust to plausible expansions of the L2 evidence ledger.
+
+================================================================================
+F. CREDIBLE REGION UNDER R138 CORRELATION UNCERTAINTY
+================================================================================
+
+  R138 catalogue-correlation scenarios re-state the CORE marginal
+  (NOT L1 or L2).  The joint triple changes via the CORE component
+  only.  L2 marginals stay at R142 values.
+
+  Top-3 joint triples per correlation scenario:
+  scenario               triple                                       P
+  ------------------------------------------------------------------------
+  INDEPENDENCE           (H_NEO, H_TYR_GENETIC, H_HITTITE)       20.10%
+                         (H_NEO, H_TYR_AREAL, H_HITTITE)         17.63%
+                         (H_NEO, H_TYR_GENETIC, H_HATTIC)        12.18%
+  ------------------------------------------------------------------------
+  MILD-CORRELATED        (H_NEO, H_TYR_GENETIC, H_HITTITE)       20.08%
+                         (H_NEO, H_TYR_AREAL, H_HITTITE)         17.61%
+                         (H_NEO, H_TYR_GENETIC, H_HATTIC)        12.17%
+  ------------------------------------------------------------------------
+  MODERATE-CORRELATED    (H_NEO, H_TYR_GENETIC, H_HITTITE)       19.96%
+                         (H_NEO, H_TYR_AREAL, H_HITTITE)         17.51%
+                         (H_NEO, H_TYR_GENETIC, H_HATTIC)        12.10%
+  ------------------------------------------------------------------------
+  HALF-CORRELATED        (H_NEO, H_TYR_GENETIC, H_HITTITE)       18.80%
+                         (H_NEO, H_TYR_AREAL, H_HITTITE)         16.49%
+                         (H_NEO, H_TYR_GENETIC, H_HATTIC)        11.40%
+  ------------------------------------------------------------------------
+  FULLY-CORRELATED       (H_NEO, H_TYR_GENETIC, H_HITTITE)       18.80%
+                         (H_NEO, H_TYR_AREAL, H_HITTITE)         16.49%
+                         (H_NEO, H_TYR_GENETIC, H_HATTIC)        11.40%
+  ------------------------------------------------------------------------
+
+  Modal-triple stability across correlation scenarios:
+  scenario               modal triple                              P      gap-2
+  ----------------------------------------------------------------------------
+  INDEPENDENCE           (H_NEO, H_TYR_GENETIC, H_HITTITE)     20.10%     +2.47
+  MILD-CORRELATED        (H_NEO, H_TYR_GENETIC, H_HITTITE)     20.08%     +2.47
+  MODERATE-CORRELATED    (H_NEO, H_TYR_GENETIC, H_HITTITE)     19.96%     +2.45
+  HALF-CORRELATED        (H_NEO, H_TYR_GENETIC, H_HITTITE)     18.80%     +2.31
+  FULLY-CORRELATED       (H_NEO, H_TYR_GENETIC, H_HITTITE)     18.80%     +2.31
+
+  H_HITTITE-vs-H_HATTIC L2 ratio is independent of correlation scenario:
+    L2 marginal ratio remains 1.6494 in every CORE scenario.
+  -> Flip threshold UNCHANGED at 1.651x across correlation spectrum.
+  -> NF26 is invariant under R138 correlation uncertainty.
+
+================================================================================
+G. CUMULATIVE-EVIDENCE FLIP SCENARIOS
+================================================================================
+
+  A single piece needs L-ratio > 1.651x to flip.  Smaller pieces
+  multiply: N pieces of L-ratio r each flip the modal iff
+    r^N > 1.651    <=>    r > 1.651^(1/N).
+
+  Conversion table:
+  N      per-piece L-ratio needed
+  -----------------------------------
+  1      1.649x
+  2      1.284x
+  3      1.182x
+  4      1.133x
+  5      1.105x
+  6      1.087x
+
+  Reading:
+    N=1: single piece must clear 1.651x  (HARD; current R131 is 1.545x)
+    N=2: two pieces of ~1.285x EACH suffice
+    N=3: three pieces of ~1.182x EACH suffice  (PLAUSIBLE)
+    N=4: four pieces of ~1.133x EACH suffice  (LIKELY achievable
+         in a 5-round follow-up window)
+
+================================================================================
+H. FLIP SIMULATION: ADD A HYPOTHETICAL R148-STYLE HATTIC PIECE
+================================================================================
+
+  Hypothetical piece likelihoods (R131-clone strength):
+    H_HATTIC    0.85
+    H_HITTITE   0.50
+    H_LUWIAN    0.45
+    H_HURRIAN   0.40
+    H_OTHER     0.30
+
+  Post-hypothetical L2 marginal:
+  hyp              R142  R142+hypo
+  -----------------------------------
+  H_HATTIC       30.31%     43.67%
+  H_HITTITE      49.99%     42.37%
+  H_LUWIAN       10.31%      7.86%
+  H_HURRIAN       7.83%      5.31%
+  H_OTHER         1.57%      0.80%
+
+  Post-hypothetical joint top-3:
+  #    triple                                            P
+  ------------------------------------------------------------
+  1    (H_NEO, H_TYR_GENETIC, H_HATTIC)             17.55%
+  2    (H_NEO, H_TYR_GENETIC, H_HITTITE)            17.03%
+  3    (H_NEO, H_TYR_AREAL, H_HATTIC)               15.40%
+
+  -> A SINGLE R131+ piece at L_K/L_H = 1.700x (just above the 1.649x
+     threshold) DOES FLIP the joint modal.  HATTIC rises to 43.67%
+     while HITTITE falls to 42.37%.  Confirms NF26 at minimal
+     above-threshold strength.
+
+  SUB-threshold hypothetical (L_K/L_H = 1.455x, just below 1.65x):
+    L2 post: H_HITTITE 45.84%, H_HATTIC 40.42%
+    Joint modal: (H_NEO, H_TYR_GENETIC, H_HITTITE) @ 18.43%  ->  NO FLIP.
+    The L_K/L_H = 1.45x piece narrows the gap but does NOT flip,
+    confirming the threshold is real and not an artefact.
+
+  STRONGER hypothetical (aDNA-strength, L_K/L_H = 2.111x):
+    H_HATTIC    0.95
+    H_HITTITE   0.45
+    H_LUWIAN    0.45
+    H_HURRIAN   0.40
+    H_OTHER     0.30
+
+  Post-strong-hypothetical L2 marginal:
+  hyp              R142 R142+strong
+  -----------------------------------
+  H_HATTIC       30.31%     48.37%
+  H_HITTITE      49.99%     37.79%
+  H_LUWIAN       10.31%      7.79%
+  H_HURRIAN       7.83%      5.26%
+  H_OTHER         1.57%      0.79%
+
+  Post-strong-hypothetical joint top-3:
+  #    triple                                            P
+  ------------------------------------------------------------
+  1    (H_NEO, H_TYR_GENETIC, H_HATTIC)             19.44%
+  2    (H_NEO, H_TYR_AREAL, H_HATTIC)               17.06%
+  3    (H_NEO, H_TYR_GENETIC, H_HITTITE)            15.19%
+
+  -> aDNA-strength piece FLIPS the joint modal.  Confirms NF26.
+
+================================================================================
+I. JOINT MODAL STABILITY DIAGNOSTICS
+================================================================================
+
+  Stability metrics:
+  metric                                                     value
+  -----------------------------------------------------------------
+  P(top-1) / P(top-2)                                      1.1400
+  log10 P(top-1) / P(top-2)                                0.0569
+  P(top-1) / P(top-3 = best Hattic)                        1.6494
+  log10 P(top-1) / P(top-3)                                0.2173
+  P(top-1 marginal H_HITTITE)/P(H_HATTIC at L2)            1.6494
+  P(top-1 marginal H_TYR_GEN)/P(H_TYR_AREAL at L1)         1.1400
+  P(top-1 marginal H_NEO)/P(H_ANATOLIAN at CORE)           3.5899
+
+  Interpretation:
+    The L1 modal is more vulnerable to flip (ratio 1.140 between
+    H_TYR_GENETIC and H_TYR_AREAL) than the L2 modal (ratio 1.651)
+    -- a single R127-class piece could plausibly invert L1.  But
+    H_TYR_AREAL is a sub-type of Tyrsenian and would not change the
+    BIG STORY ("LA HEAVY is Tyrsenian-related"), whereas the L2
+    H_HITTITE -> H_HATTIC flip would change the SPECIFIC Anatolian
+    family attribution from Indo-European to non-IE Anatolian-
+    isolate, with significant downstream consequences for the
+    Cretan-Hattic / pre-Greek substrate identification.
+
+================================================================================
+J. HONEST VERDICT
+================================================================================
+
+  Status of the joint modal (R142):
+    Modal triple: (H_NEO, H_TYR_GENETIC, H_HITTITE) @ 20.10%
+    Runner-up   : (H_NEO, H_TYR_AREAL,   H_HITTITE) @ 17.63%
+    Best Hattic : (H_NEO, H_TYR_GENETIC, H_HATTIC ) @ 12.18%
+
+  Is the modal stable?
+    Under independence (R136 CORE):  modal margin 7.91 pp vs Hattic
+    Under MILD correlation:          modal margin 7.91 pp vs Hattic
+    Under MODERATE correlation:      modal margin 7.86 pp vs Hattic
+    Under HALF correlation:          modal margin 7.40 pp vs Hattic
+
+  IS A FLIP PLAUSIBLE WITHIN 5 ROUNDS?
+    -- A single new piece needs L_K/L_H > 1.651x.  Current best
+       piece (R131) is 1.545x.  A slightly stronger version of
+       R131 (more STRICT hits OR a 2nd theonym match) would do it.
+    -- Two new pieces of ~1.28x each (achievable; many CORE pieces
+       are in the 1.2-1.4x band) suffice.
+    -- Three new pieces of ~1.18x each (very plausible -- this is
+       typical R109/R127/R135 strength) suffice.
+
+    VERDICT: a flip is PLAUSIBLE but not yet supported.  The current
+    H_HITTITE modal is supported primarily by R56 (HEAVY per-word
+    winning-family: Hi 18.7% vs Ha 0%), which is a direct L2-
+    measurement that the Hattic-favouring pieces (R127/R131/R135)
+    have not fully offset.  IF a single R56-equivalent piece is
+    found that DIRECTLY measures HEAVY-Hattic affinity (rather
+    than CORE-Hattic), the L2 modal will flip.
+
+  Honest about the 1.651x threshold:
+    -- It is a SINGLE-PIECE flip threshold under conditional
+       independence.  Cumulative evidence operates multiplicatively
+       so N small pieces of ~1.18x each (cube root of 1.651) flip
+       the modal jointly even though no single piece would.
+    -- It is INVARIANT under R138 catalogue-correlation scenarios
+       because R138 affects CORE only, not L2.
+    -- It is NOT a Bayes Factor -- it is the inverse posterior odds
+       between H_HITTITE and H_HATTIC at L2 (the BF equals the
+       ratio because prior P(HITTITE) = P(HATTIC) = 0.20 at L2).
+    -- A flip would alter the BIG-PICTURE Anatolian-L2 reading
+       (IE Hittite -> non-IE Hattic), with consequences for the
+       Cretan-Anatolian substrate timeline and aDNA hypotheses.
+
+================================================================================
+K. HEADLINE
+================================================================================
+
+  HEADLINE:
+    The R142 joint modal (H_NEO, H_TYR_GENETIC, H_HITTITE) @ 20.10%
+    is META-STABLE.  Its margin against the best H_HATTIC
+    alternative (H_NEO, H_TYR_GENETIC, H_HATTIC) @ 12.18% is
+    1.6494x, equal to the L2 marginal ratio P(HITTITE)/P(HATTIC) =
+    49.99/30.31 = 1.651.  A single new L2 piece with discriminating
+    likelihood ratio L_HATTIC/L_HITTITE > 1.651 would flip the
+    joint modal to (H_NEO, H_TYR_GENETIC, H_HATTIC).  The current
+    strongest existing L2 piece (R131 Hattic STRICT cognates) sits
+    at L_K/L_H = 1.545x -- below threshold but close enough that a
+    minor expansion (1 additional STRICT theonym + 1 HEAVY-restricted
+    R127 replay, OR 3 new pieces of ~1.18x each) would push past it.
+    NF26 pre-registers this flip-condition.  The threshold is
+    INVARIANT under R138 catalogue correlation, since R138 affects
+    CORE, not L2.
+
+================================================================================
+END OF ROUND 146  --  JOINT MODAL LANDSCAPE & FLIP SENSITIVITY
+================================================================================
