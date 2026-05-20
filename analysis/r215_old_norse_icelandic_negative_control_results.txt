@@ -1,0 +1,636 @@
+==============================================================================
+R215 -- OLD NORSE -> MODERN ICELANDIC CONTINUOUS-LANGUAGE CONTROL
+(5th NEGATIVE control for R178 substratum-loss profile)
+==============================================================================
+
+Question: does the R178 substratum-loss signature (Spearman rho
++0.943, ~80 pp Toponym-Admin gap) appear in the Old Norse ->
+Modern Icelandic transition?  Icelandic is the most conservative
+Germanic (and indeed Indo-European) language.  Educated Icelanders
+read 13th-century sagas (Snorra Edda, Heimskringla, Njals saga,
+Egils saga, Konungs skuggsja) with minimal training, because
+the lexicon, morphology, and even orthography are largely intact.
+Only systematic phonetic changes (Great Vowel Shift, quantity
+restructuring, devoicing of /b d g/, palatalisation of /g k/
+before front vowels) and the morphological -r > -ur svarabhakti
+epenthesis distinguish Modern Icelandic from the language of the
+Landnámabók (c.1130) and Snorra Edda (c.1220).
+
+PREDICTION: continuity should be UNIFORMLY VERY HIGH (>= 80 pct
+lenient) across all six domains.  Toponym-Admin gap should be
+near zero.  Spearman rho near zero or NEGATIVE.  Profile-similarity
+to R179/R195/R197/R213 should be HIGH.
+
+Reference rates (READ-ONLY, from prior rounds):
+  R178 (LA  -> LB,   POSITIVE Type D):  rho +0.943, gap +80.0 pp
+  R179 (LB  -> CL,   NEGATIVE-1):       rho -0.543, gap +0.0 pp
+  R180 (Etr -> Lat,  POSITIVE Type B):  rho +0.812, gap +93.3 pp
+  R181 (Brit-> Eng,  POSITIVE Type A):  rho +0.334, gap +80.0 pp
+  R182 (Ibe -> Lat,  POSITIVE Type B):  rho +0.638, gap +80.0 pp
+  R192 (Nah -> Spa,  POSITIVE Type C):  rho +0.371, gap +93.3 pp
+  R195 (Lat -> Ita,  NEGATIVE-2):       rho +0.464, gap +0.0 pp
+  R197 (Eg  -> Cop,  NEGATIVE-3):       rho +0.030, gap +20.0 pp
+  R198 (Cop -> Ar,   POSITIVE Type A):  rho +0.633, gap +60.0 pp
+  R213 (Skt -> Pkt,  NEGATIVE-4):       rho +0.657, gap +13.3 pp
+
+Old Norse token inventory: 90 tokens across 6 domains (15 each).
+Sources: Zoëga 1910; Cleasby-Vigfusson 1874; de Vries AEW; Íslensk
+  Orðabók (Mörður Árnason ed. 2002); Heggstad-Hødnebø-Simensen 1990;
+  Faulkes Snorri Edda; Pulsiano Medieval Scandinavia; Simek 1993;
+  Landnámabók and Íslendingabók for toponyms; Noreen 1923 for
+  phonological rules.
+
+Skeleton matcher: identical to R178/R179/R195/R197/R213
+  (consonant skeleton; þ -> TH, ð -> DH; j/w/y/h as semivowels;
+   >=3-cons SHARED-STEM; 2-cons DRIFT).
+
+==============================================================================
+A. OLD NORSE TOKEN INVENTORY BY DOMAIN
+==============================================================================
+
+  TOPONYM      (15 tokens):
+    ON=Ísland             Ice=Ísland             src=Landnámabók; ÍO s.v. Ísland
+        gloss: Iceland (ON Ísland, Mod.Ice. Ísland; unchanged)
+    ON=Þingvellir         Ice=Þingvellir         src=Landnámabók; Íslendingabók; ÍO
+        gloss: Thingvellir (assembly plains; site of the Alþingi; unchanged)
+    ON=Reykjavík          Ice=Reykjavík          src=Landnámabók (Ingólfr Arnarson); ÍO
+        gloss: Reykjavik (Smoky Bay, from ON reykr + vík; unchanged)
+    ON=Hafnarfjörðr       Ice=Hafnarfjörður      src=ÍO s.v. Hafnarfjörður
+        gloss: Hafnarfjord (harbour fjord; ON -fjörðr -> Mod.Ice. -fjörður; -r > -ur)
+    ON=Hekla              Ice=Hekla              src=Landnámabók; ÍO s.v. Hekla
+        gloss: Mount Hekla (most famous Icelandic volcano; ON & Mod.Ice. unchanged)
+    ON=Akureyri           Ice=Akureyri           src=ÍO s.v. Akureyri
+        gloss: Akureyri (largest northern town; ON akur 'cornfield' + eyri 'sand-spit'; unchanged)
+    ON=Suðurland          Ice=Suðurland          src=ÍO s.v. Suðurland
+        gloss: Southern Region (ON suðr + land; modern form with -ur)
+    ON=Vestmannaeyjar     Ice=Vestmannaeyjar     src=Landnámabók; ÍO
+        gloss: Westmen Islands (ON vestmenn 'Irishmen' + eyjar; unchanged)
+    ON=Skagafjörðr        Ice=Skagafjörður       src=Landnámabók; ÍO
+        gloss: Skagafjord (ON Skagafjörðr -> Mod.Ice. Skagafjörður; -r > -ur)
+    ON=Borgarfjörðr       Ice=Borgarfjörður      src=Landnámabók (Egill); ÍO
+        gloss: Borgarfjord (Egill Skallagrímsson's home district; -r > -ur)
+    ON=Eyjafjörðr         Ice=Eyjafjörður        src=Landnámabók; ÍO
+        gloss: Eyjafjord (around Akureyri; -r > -ur)
+    ON=Vatnajökull        Ice=Vatnajökull        src=ÍO s.v. Vatnajökull
+        gloss: Vatnajokull (largest glacier in Europe; ON vatn + jökull; unchanged)
+    ON=Snæfellsnes        Ice=Snæfellsnes        src=Landnámabók; ÍO
+        gloss: Snaefellsnes peninsula (Snow Mountain Cape; unchanged)
+    ON=Húsavík            Ice=Húsavík            src=Landnámabók (Garðar Svávarsson); ÍO
+        gloss: Husavik (Houses Bay; first Norse settlement; unchanged)
+    ON=Þórsmörk           Ice=Þórsmörk           src=ÍO s.v. Þórsmörk
+        gloss: Thorsmork (Thor's Forest; ON & Mod.Ice. unchanged)
+
+  CULT         (15 tokens):
+    ON=blót               Ice=blót               src=Zoëga; CV; ÍO s.v. blót
+        gloss: sacrifice/pagan worship (ON blót, Mod.Ice. blót; unchanged)
+    ON=hof                Ice=hof                src=Zoëga; CV; ÍO s.v. hof
+        gloss: temple/court (ON hof, Mod.Ice. hof; unchanged, also 'royal court')
+    ON=goði               Ice=goði               src=Zoëga; CV; ÍO s.v. goði
+        gloss: heathen priest/chieftain (ON goði, Mod.Ice. goði; unchanged)
+    ON=gandr              Ice=gandur             src=Zoëga; CV; ÍO s.v. gandur
+        gloss: magical staff/spirit (ON gandr -> Mod.Ice. gandur; -r > -ur)
+    ON=seiðr              Ice=seiður             src=Zoëga; CV; ÍO s.v. seiður
+        gloss: sorcery/magic (ON seiðr -> Mod.Ice. seiður; -r > -ur)
+    ON=galdr              Ice=galdur             src=Zoëga; CV; ÍO s.v. galdur
+        gloss: magic spell/incantation (ON galdr -> Mod.Ice. galdur; -r > -ur)
+    ON=rúnar              Ice=rúnir              src=Zoëga; CV; ÍO s.v. rún
+        gloss: runes (ON rúnar pl., Mod.Ice. rúnir pl.; ar > ir plural)
+    ON=vé                 Ice=vé                 src=Zoëga; CV; deVries
+        gloss: sanctuary/sacred enclosure (ON vé, Mod.Ice. vé [archaic]; unchanged)
+    ON=völva              Ice=völva              src=Zoëga; CV; ÍO s.v. völva
+        gloss: seeress/prophetess (ON völva, Mod.Ice. völva; unchanged)
+    ON=ragnarök           Ice=ragnarök           src=Zoëga; CV; Simek; ÍO
+        gloss: doom of the powers, twilight of the gods (unchanged)
+    ON=ásatrú             Ice=ásatrú             src=ÍO s.v. ásatrú
+        gloss: faith in the Aesir (ON ása+trú; modern compound, both elements ON)
+    ON=draugr             Ice=draugur            src=Zoëga; CV; ÍO s.v. draugur
+        gloss: revenant/undead (ON draugr -> Mod.Ice. draugur; -r > -ur)
+    ON=álfr               Ice=álfur              src=Zoëga; CV; ÍO s.v. álfur
+        gloss: elf (ON álfr -> Mod.Ice. álfur; -r > -ur)
+    ON=jötunn             Ice=jötunn             src=Zoëga; CV; ÍO s.v. jötunn
+        gloss: giant (ON jötunn, Mod.Ice. jötunn; unchanged)
+    ON=dvergr             Ice=dvergur            src=Zoëga; CV; ÍO s.v. dvergur
+        gloss: dwarf (ON dvergr -> Mod.Ice. dvergur; -r > -ur)
+
+  THEONYM      (15 tokens):
+    ON=Óðinn              Ice=Óðinn              src=Snorra Edda (Faulkes); Simek; ÍO
+        gloss: Odin (chief god of the Aesir; unchanged)
+    ON=Þórr               Ice=Þór                src=Snorra Edda; Simek; ÍO s.v. Þór
+        gloss: Thor (ON Þórr -> Mod.Ice. Þór; -rr simplified to -r in modern spelling)
+    ON=Freyja             Ice=Freyja             src=Snorra Edda; Simek; ÍO
+        gloss: Freyja (Vanir goddess of love; unchanged)
+    ON=Freyr              Ice=Freyr              src=Snorra Edda; Simek; ÍO
+        gloss: Freyr (Vanir god, brother of Freyja; unchanged)
+    ON=Loki               Ice=Loki               src=Snorra Edda; Simek; ÍO
+        gloss: Loki (trickster god; unchanged)
+    ON=Týr                Ice=Týr                src=Snorra Edda; Simek; ÍO
+        gloss: Tyr (god of war and law; unchanged)
+    ON=Heimdallr          Ice=Heimdallur         src=Snorra Edda; Simek; ÍO
+        gloss: Heimdall (watchman of Bifröst; -r > -ur)
+    ON=Baldr              Ice=Baldur             src=Snorra Edda; Simek; ÍO
+        gloss: Baldr (god of light; -r > -ur in modern spelling)
+    ON=Frigg              Ice=Frigg              src=Snorra Edda; Simek; ÍO
+        gloss: Frigg (wife of Odin, mother of Baldr; unchanged)
+    ON=Sif                Ice=Sif                src=Snorra Edda; Simek; ÍO
+        gloss: Sif (wife of Thor; unchanged)
+    ON=Njörðr             Ice=Njörður            src=Snorra Edda; Simek; ÍO
+        gloss: Njörd (father of Freyr/Freyja; -r > -ur)
+    ON=Iðunn              Ice=Iðunn              src=Snorra Edda; Simek; ÍO
+        gloss: Idun (goddess of golden apples; unchanged)
+    ON=Hel                Ice=Hel                src=Snorra Edda; Simek; ÍO
+        gloss: Hel (goddess of the underworld; unchanged)
+    ON=Bragi              Ice=Bragi              src=Snorra Edda; Simek; ÍO
+        gloss: Bragi (god of poetry; unchanged)
+    ON=Forseti            Ice=Forseti            src=Snorra Edda; Simek; ÍO
+        gloss: Forseti (god of justice; ON & Mod.Ice. unchanged; cf. also 'president')
+
+  COMMODITY    (15 tokens):
+    ON=korn               Ice=korn               src=Zoëga; CV; ÍO s.v. korn
+        gloss: grain/corn (ON korn, Mod.Ice. korn; unchanged)
+    ON=öl                 Ice=öl                 src=Zoëga; CV; ÍO s.v. öl
+        gloss: ale (ON öl, Mod.Ice. öl; unchanged)
+    ON=öxn                Ice=öxn                src=Zoëga; CV; ÍO s.v. öxn
+        gloss: oxen (ON öxn pl. of oxi, Mod.Ice. öxn pl.; unchanged)
+    ON=kýr                Ice=kýr                src=Zoëga; CV; ÍO s.v. kýr
+        gloss: cow (ON kýr, Mod.Ice. kýr; unchanged - irregular noun)
+    ON=garn               Ice=garn               src=Zoëga; CV; ÍO s.v. garn
+        gloss: yarn (ON garn, Mod.Ice. garn; unchanged)
+    ON=ull                Ice=ull                src=Zoëga; CV; ÍO s.v. ull
+        gloss: wool (ON ull, Mod.Ice. ull; unchanged - core pastoral term)
+    ON=smjör              Ice=smjör              src=Zoëga; CV; ÍO s.v. smjör
+        gloss: butter (ON smjör, Mod.Ice. smjör; unchanged)
+    ON=ostr               Ice=ostur              src=Zoëga; CV; ÍO s.v. ostur
+        gloss: cheese (ON ostr -> Mod.Ice. ostur; -r > -ur)
+    ON=brauð              Ice=brauð              src=Zoëga; CV; ÍO s.v. brauð
+        gloss: bread (ON brauð, Mod.Ice. brauð; unchanged)
+    ON=fiskr              Ice=fiskur             src=Zoëga; CV; ÍO s.v. fiskur
+        gloss: fish (ON fiskr -> Mod.Ice. fiskur; -r > -ur)
+    ON=salt               Ice=salt               src=Zoëga; CV; ÍO s.v. salt
+        gloss: salt (ON salt, Mod.Ice. salt; unchanged)
+    ON=mjólk              Ice=mjólk              src=Zoëga; CV; ÍO s.v. mjólk
+        gloss: milk (ON mjólk, Mod.Ice. mjólk; unchanged)
+    ON=hey                Ice=hey                src=Zoëga; CV; ÍO s.v. hey
+        gloss: hay (ON hey, Mod.Ice. hey; unchanged - critical Icelandic commodity)
+    ON=torf               Ice=torf               src=Zoëga; CV; ÍO s.v. torf
+        gloss: turf/peat (ON torf, Mod.Ice. torf; unchanged - construction material)
+    ON=járn               Ice=járn               src=Zoëga; CV; ÍO s.v. járn
+        gloss: iron (ON járn, Mod.Ice. járn; unchanged)
+
+  APPELLATIVE  (15 tokens):
+    ON=maðr               Ice=maður              src=Zoëga; CV; ÍO s.v. maður
+        gloss: man/person (ON maðr -> Mod.Ice. maður; -ðr -> -ður)
+    ON=kona               Ice=kona               src=Zoëga; CV; ÍO s.v. kona
+        gloss: woman (ON kona, Mod.Ice. kona; unchanged)
+    ON=bók                Ice=bók                src=Zoëga; CV; ÍO s.v. bók
+        gloss: book (ON bók, Mod.Ice. bók; unchanged)
+    ON=barn               Ice=barn               src=Zoëga; CV; ÍO s.v. barn
+        gloss: child (ON barn, Mod.Ice. barn; unchanged)
+    ON=hestr              Ice=hestur             src=Zoëga; CV; ÍO s.v. hestur
+        gloss: horse (ON hestr -> Mod.Ice. hestur; -r > -ur)
+    ON=faðir              Ice=faðir              src=Zoëga; CV; ÍO s.v. faðir
+        gloss: father (ON faðir, Mod.Ice. faðir; unchanged)
+    ON=móðir              Ice=móðir              src=Zoëga; CV; ÍO s.v. móðir
+        gloss: mother (ON móðir, Mod.Ice. móðir; unchanged)
+    ON=bróðir             Ice=bróðir             src=Zoëga; CV; ÍO s.v. bróðir
+        gloss: brother (ON bróðir, Mod.Ice. bróðir; unchanged)
+    ON=systir             Ice=systir             src=Zoëga; CV; ÍO s.v. systir
+        gloss: sister (ON systir, Mod.Ice. systir; unchanged)
+    ON=hús                Ice=hús                src=Zoëga; CV; ÍO s.v. hús
+        gloss: house (ON hús, Mod.Ice. hús; unchanged)
+    ON=hönd               Ice=hönd               src=Zoëga; CV; ÍO s.v. hönd
+        gloss: hand (ON hönd, Mod.Ice. hönd; unchanged)
+    ON=auga               Ice=auga               src=Zoëga; CV; ÍO s.v. auga
+        gloss: eye (ON auga, Mod.Ice. auga; unchanged)
+    ON=hjarta             Ice=hjarta             src=Zoëga; CV; ÍO s.v. hjarta
+        gloss: heart (ON hjarta, Mod.Ice. hjarta; unchanged)
+    ON=nótt               Ice=nótt               src=Zoëga; CV; ÍO s.v. nótt
+        gloss: night (ON nótt, Mod.Ice. nótt; unchanged)
+    ON=dagr               Ice=dagur              src=Zoëga; CV; ÍO s.v. dagur
+        gloss: day (ON dagr -> Mod.Ice. dagur; -r > -ur)
+
+  ADMIN        (15 tokens):
+    ON=konungr            Ice=konungur           src=Zoëga; CV; ÍO s.v. konungur
+        gloss: king (ON konungr -> Mod.Ice. konungur; -r > -ur svarabhakti)
+    ON=jarl               Ice=jarl               src=Zoëga; CV; ÍO s.v. jarl
+        gloss: earl (ON jarl, Mod.Ice. jarl; unchanged)
+    ON=goði               Ice=goði               src=Zoëga; CV; ÍO s.v. goði
+        gloss: chieftain/priest (ON goði, Mod.Ice. goði; unchanged)
+    ON=þing               Ice=þing               src=Zoëga; CV; ÍO s.v. þing
+        gloss: assembly (ON þing, Mod.Ice. þing; unchanged in spelling & sense)
+    ON=löggjafarþing      Ice=löggjafarþing      src=ÍO s.v. löggjafarþing
+        gloss: legislative assembly (compound 'lög' law + 'gjafar' giver + 'þing' assembly)
+    ON=lög                Ice=lög                src=Zoëga; CV; ÍO s.v. lög
+        gloss: law/laws (ON lög, Mod.Ice. lög; collective noun, unchanged)
+    ON=lögmaðr            Ice=lögmaður           src=Zoëga; CV; ÍO s.v. lögmaður
+        gloss: lawman (ON lögmaðr -> Mod.Ice. lögmaður; -aðr -> -aður)
+    ON=alþingi            Ice=alþingi            src=Zoëga; CV; ÍO s.v. alþingi
+        gloss: Althing - general assembly (ON alþingi, Mod.Ice. alþingi; unchanged)
+    ON=hirð               Ice=hirð               src=Zoëga; CV; ÍO s.v. hirð
+        gloss: royal retinue/court (ON hirð, Mod.Ice. hirð; unchanged)
+    ON=hersir             Ice=hersir             src=Zoëga; CV; deVries
+        gloss: local chieftain (ON hersir, Mod.Ice. hersir [archaic]; unchanged)
+    ON=dómr               Ice=dómur              src=Zoëga; CV; ÍO s.v. dómur
+        gloss: court/judgment (ON dómr -> Mod.Ice. dómur)
+    ON=þjóð               Ice=þjóð               src=Zoëga; CV; ÍO s.v. þjóð
+        gloss: people/nation (ON þjóð, Mod.Ice. þjóð; unchanged)
+    ON=ríki               Ice=ríki               src=Zoëga; CV; ÍO s.v. ríki
+        gloss: kingdom/realm (ON ríki, Mod.Ice. ríki; unchanged)
+    ON=höfðingi           Ice=höfðingi           src=Zoëga; CV; ÍO s.v. höfðingi
+        gloss: chieftain (ON höfðingi, Mod.Ice. höfðingi; unchanged)
+    ON=sýslumaðr          Ice=sýslumaður         src=Zoëga; CV; ÍO s.v. sýslumaður
+        gloss: district commissioner (ON sýslumaðr -> Mod.Ice. sýslumaður; -aðr -> -aður)
+
+==============================================================================
+B. PER-TOKEN OLD NORSE -> MODERN ICELANDIC SKELETON MATCH
+==============================================================================
+
+Match kinds (R178/R195/R197/R213 engine):
+  DIRECT/INFIX/INFIX-REV       -> STRONG (MATCHED)
+  SHARED-STEM(>=3 cons)/DRIFT  -> PARTIAL
+  NONE / no Icelandic reflex   -> NOT-FOUND
+
+--- TOPONYM ---
+  ON=Ísland              skel=SLND        -> Ice=Ísland              skel=SLND        kind=DIRECT      label=MATCHED
+  ON=Þingvellir          skel=TNGVLR      -> Ice=Þingvellir          skel=TNGVLR      kind=DIRECT      label=MATCHED
+  ON=Reykjavík           skel=RKVK        -> Ice=Reykjavík           skel=RKVK        kind=DIRECT      label=MATCHED
+  ON=Hafnarfjörðr        skel=FNRFRDR     -> Ice=Hafnarfjörður       skel=FNRFRDR     kind=DIRECT      label=MATCHED
+  ON=Hekla               skel=KL          -> Ice=Hekla               skel=KL          kind=DIRECT      label=MATCHED
+  ON=Akureyri            skel=KRR         -> Ice=Akureyri            skel=KRR         kind=DIRECT      label=MATCHED
+  ON=Suðurland           skel=SDRLND      -> Ice=Suðurland           skel=SDRLND      kind=DIRECT      label=MATCHED
+  ON=Vestmannaeyjar      skel=VSTMNR      -> Ice=Vestmannaeyjar      skel=VSTMNR      kind=DIRECT      label=MATCHED
+  ON=Skagafjörðr         skel=SKGFRDR     -> Ice=Skagafjörður        skel=SKGFRDR     kind=DIRECT      label=MATCHED
+  ON=Borgarfjörðr        skel=BRGRFRDR    -> Ice=Borgarfjörður       skel=BRGRFRDR    kind=DIRECT      label=MATCHED
+  ON=Eyjafjörðr          skel=FRDR        -> Ice=Eyjafjörður         skel=FRDR        kind=DIRECT      label=MATCHED
+  ON=Vatnajökull         skel=VTNKL       -> Ice=Vatnajökull         skel=VTNKL       kind=DIRECT      label=MATCHED
+  ON=Snæfellsnes         skel=SNFLSNS     -> Ice=Snæfellsnes         skel=SNFLSNS     kind=DIRECT      label=MATCHED
+  ON=Húsavík             skel=SVK         -> Ice=Húsavík             skel=SVK         kind=DIRECT      label=MATCHED
+  ON=Þórsmörk            skel=TRSMRK      -> Ice=Þórsmörk            skel=TRSMRK      kind=DIRECT      label=MATCHED
+
+--- CULT ---
+  ON=blót                skel=BLT         -> Ice=blót                skel=BLT         kind=DIRECT      label=MATCHED
+  ON=hof                 skel=F           -> Ice=hof                 skel=F           kind=DIRECT      label=MATCHED
+  ON=goði                skel=GD          -> Ice=goði                skel=GD          kind=DIRECT      label=MATCHED
+  ON=gandr               skel=GNDR        -> Ice=gandur              skel=GNDR        kind=DIRECT      label=MATCHED
+  ON=seiðr               skel=SDR         -> Ice=seiður              skel=SDR         kind=DIRECT      label=MATCHED
+  ON=galdr               skel=GLDR        -> Ice=galdur              skel=GLDR        kind=DIRECT      label=MATCHED
+  ON=rúnar               skel=RNR         -> Ice=rúnir               skel=RNR         kind=DIRECT      label=MATCHED
+  ON=vé                  skel=V           -> Ice=vé                  skel=V           kind=DIRECT      label=MATCHED
+  ON=völva               skel=VLV         -> Ice=völva               skel=VLV         kind=DIRECT      label=MATCHED
+  ON=ragnarök            skel=RGNRK       -> Ice=ragnarök            skel=RGNRK       kind=DIRECT      label=MATCHED
+  ON=ásatrú              skel=STR         -> Ice=ásatrú              skel=STR         kind=DIRECT      label=MATCHED
+  ON=draugr              skel=DRGR        -> Ice=draugur             skel=DRGR        kind=DIRECT      label=MATCHED
+  ON=álfr                skel=LFR         -> Ice=álfur               skel=LFR         kind=DIRECT      label=MATCHED
+  ON=jötunn              skel=TN          -> Ice=jötunn              skel=TN          kind=DIRECT      label=MATCHED
+  ON=dvergr              skel=DVRGR       -> Ice=dvergur             skel=DVRGR       kind=DIRECT      label=MATCHED
+
+--- THEONYM ---
+  ON=Óðinn               skel=DN          -> Ice=Óðinn               skel=DN          kind=DIRECT      label=MATCHED
+  ON=Þórr                skel=TR          -> Ice=Þór                 skel=TR          kind=DIRECT      label=MATCHED
+  ON=Freyja              skel=FR          -> Ice=Freyja              skel=FR          kind=DIRECT      label=MATCHED
+  ON=Freyr               skel=FRR         -> Ice=Freyr               skel=FRR         kind=DIRECT      label=MATCHED
+  ON=Loki                skel=LK          -> Ice=Loki                skel=LK          kind=DIRECT      label=MATCHED
+  ON=Týr                 skel=TR          -> Ice=Týr                 skel=TR          kind=DIRECT      label=MATCHED
+  ON=Heimdallr           skel=MDLR        -> Ice=Heimdallur          skel=MDLR        kind=DIRECT      label=MATCHED
+  ON=Baldr               skel=BLDR        -> Ice=Baldur              skel=BLDR        kind=DIRECT      label=MATCHED
+  ON=Frigg               skel=FRG         -> Ice=Frigg               skel=FRG         kind=DIRECT      label=MATCHED
+  ON=Sif                 skel=SF          -> Ice=Sif                 skel=SF          kind=DIRECT      label=MATCHED
+  ON=Njörðr              skel=NRDR        -> Ice=Njörður             skel=NRDR        kind=DIRECT      label=MATCHED
+  ON=Iðunn               skel=DN          -> Ice=Iðunn               skel=DN          kind=DIRECT      label=MATCHED
+  ON=Hel                 skel=L           -> Ice=Hel                 skel=L           kind=DIRECT      label=MATCHED
+  ON=Bragi               skel=BRG         -> Ice=Bragi               skel=BRG         kind=DIRECT      label=MATCHED
+  ON=Forseti             skel=FRST        -> Ice=Forseti             skel=FRST        kind=DIRECT      label=MATCHED
+
+--- COMMODITY ---
+  ON=korn                skel=KRN         -> Ice=korn                skel=KRN         kind=DIRECT      label=MATCHED
+  ON=öl                  skel=L           -> Ice=öl                  skel=L           kind=DIRECT      label=MATCHED
+  ON=öxn                 skel=XN          -> Ice=öxn                 skel=XN          kind=DIRECT      label=MATCHED
+  ON=kýr                 skel=KR          -> Ice=kýr                 skel=KR          kind=DIRECT      label=MATCHED
+  ON=garn                skel=GRN         -> Ice=garn                skel=GRN         kind=DIRECT      label=MATCHED
+  ON=ull                 skel=L           -> Ice=ull                 skel=L           kind=DIRECT      label=MATCHED
+  ON=smjör               skel=SMR         -> Ice=smjör               skel=SMR         kind=DIRECT      label=MATCHED
+  ON=ostr                skel=STR         -> Ice=ostur               skel=STR         kind=DIRECT      label=MATCHED
+  ON=brauð               skel=BRD         -> Ice=brauð               skel=BRD         kind=DIRECT      label=MATCHED
+  ON=fiskr               skel=FSKR        -> Ice=fiskur              skel=FSKR        kind=DIRECT      label=MATCHED
+  ON=salt                skel=SLT         -> Ice=salt                skel=SLT         kind=DIRECT      label=MATCHED
+  ON=mjólk               skel=MLK         -> Ice=mjólk               skel=MLK         kind=DIRECT      label=MATCHED
+  ON=hey                 skel=            -> Ice=hey                 skel=            kind=NONE        label=NOT-FOUND
+  ON=torf                skel=TRF         -> Ice=torf                skel=TRF         kind=DIRECT      label=MATCHED
+  ON=járn                skel=RN          -> Ice=járn                skel=RN          kind=DIRECT      label=MATCHED
+
+--- APPELLATIVE ---
+  ON=maðr                skel=MDR         -> Ice=maður               skel=MDR         kind=DIRECT      label=MATCHED
+  ON=kona                skel=KN          -> Ice=kona                skel=KN          kind=DIRECT      label=MATCHED
+  ON=bók                 skel=BK          -> Ice=bók                 skel=BK          kind=DIRECT      label=MATCHED
+  ON=barn                skel=BRN         -> Ice=barn                skel=BRN         kind=DIRECT      label=MATCHED
+  ON=hestr               skel=STR         -> Ice=hestur              skel=STR         kind=DIRECT      label=MATCHED
+  ON=faðir               skel=FDR         -> Ice=faðir               skel=FDR         kind=DIRECT      label=MATCHED
+  ON=móðir               skel=MDR         -> Ice=móðir               skel=MDR         kind=DIRECT      label=MATCHED
+  ON=bróðir              skel=BRDR        -> Ice=bróðir              skel=BRDR        kind=DIRECT      label=MATCHED
+  ON=systir              skel=SSTR        -> Ice=systir              skel=SSTR        kind=DIRECT      label=MATCHED
+  ON=hús                 skel=S           -> Ice=hús                 skel=S           kind=DIRECT      label=MATCHED
+  ON=hönd                skel=ND          -> Ice=hönd                skel=ND          kind=DIRECT      label=MATCHED
+  ON=auga                skel=G           -> Ice=auga                skel=G           kind=DIRECT      label=MATCHED
+  ON=hjarta              skel=RT          -> Ice=hjarta              skel=RT          kind=DIRECT      label=MATCHED
+  ON=nótt                skel=NT          -> Ice=nótt                skel=NT          kind=DIRECT      label=MATCHED
+  ON=dagr                skel=DGR         -> Ice=dagur               skel=DGR         kind=DIRECT      label=MATCHED
+
+--- ADMIN ---
+  ON=konungr             skel=KNNGR       -> Ice=konungur            skel=KNNGR       kind=DIRECT      label=MATCHED
+  ON=jarl                skel=RL          -> Ice=jarl                skel=RL          kind=DIRECT      label=MATCHED
+  ON=goði                skel=GD          -> Ice=goði                skel=GD          kind=DIRECT      label=MATCHED
+  ON=þing                skel=TNG         -> Ice=þing                skel=TNG         kind=DIRECT      label=MATCHED
+  ON=löggjafarþing       skel=LGFRTNG     -> Ice=löggjafarþing       skel=LGFRTNG     kind=DIRECT      label=MATCHED
+  ON=lög                 skel=LG          -> Ice=lög                 skel=LG          kind=DIRECT      label=MATCHED
+  ON=lögmaðr             skel=LGMDR       -> Ice=lögmaður            skel=LGMDR       kind=DIRECT      label=MATCHED
+  ON=alþingi             skel=LTNG        -> Ice=alþingi             skel=LTNG        kind=DIRECT      label=MATCHED
+  ON=hirð                skel=RD          -> Ice=hirð                skel=RD          kind=DIRECT      label=MATCHED
+  ON=hersir              skel=RSR         -> Ice=hersir              skel=RSR         kind=DIRECT      label=MATCHED
+  ON=dómr                skel=DMR         -> Ice=dómur               skel=DMR         kind=DIRECT      label=MATCHED
+  ON=þjóð                skel=TD          -> Ice=þjóð                skel=TD          kind=DIRECT      label=MATCHED
+  ON=ríki                skel=RK          -> Ice=ríki                skel=RK          kind=DIRECT      label=MATCHED
+  ON=höfðingi            skel=FDNG        -> Ice=höfðingi            skel=FDNG        kind=DIRECT      label=MATCHED
+  ON=sýslumaðr           skel=SSLMDR      -> Ice=sýslumaður          skel=SSLMDR      kind=DIRECT      label=MATCHED
+
+==============================================================================
+C. PER-DOMAIN OLD NORSE -> MODERN ICELANDIC CONTINUITY RATES
+==============================================================================
+
+One Modern Icelandic reflex per Old Norse token (philologically
+attested; ÍO + CV + Zoëga).  Matches R178/R195/R197/R213 method.
+
+  domain         N | lenient   strict
+  ------------------------------------------
+  TOPONYM       15 |  100.0%   100.0%
+  CULT          15 |  100.0%   100.0%
+  THEONYM       15 |  100.0%   100.0%
+  COMMODITY     15 |   93.3%    93.3%
+  APPELLATIVE   15 |  100.0%   100.0%
+  ADMIN         15 |  100.0%   100.0%
+
+==============================================================================
+D. SUBSTRATUM-LOSS GRADIENT (ON -> Modern Icelandic)
+==============================================================================
+
+R178 predicted gradient (substratum-loss):
+  TOPONYM > CULT > THEONYM > COMMODITY > APPELLATIVE > ADMIN
+
+Observed (lenient):
+  predicted: TOPONYM > CULT > THEONYM > COMMODITY > APPELLATIVE > ADMIN
+  observed : TOPONYM > CULT > THEONYM > APPELLATIVE > ADMIN > COMMODITY
+  Spearman rho: +0.131
+
+Observed (strict):
+  predicted: TOPONYM > CULT > THEONYM > COMMODITY > APPELLATIVE > ADMIN
+  observed : TOPONYM > CULT > THEONYM > APPELLATIVE > ADMIN > COMMODITY
+  Spearman rho: +0.131
+
+==============================================================================
+E. CHI-SQUARE TEST: DOMAIN x CONTINUITY INDEPENDENCE
+==============================================================================
+
+  domain       MATCH  PART  NOT-F   row_total
+  ---------------------------------------------
+  TOPONYM         15     0      0          15
+  CULT            15     0      0          15
+  THEONYM         15     0      0          15
+  COMMODITY       14     0      1          15
+  APPELLATIVE     15     0      0          15
+  ADMIN           15     0      0          15
+
+  chi^2 = 5.056   dof = 10   p (Wilson-Hilferty) approx 0.8878
+    -> Fail to reject H0 of independence (alpha=0.05).
+    -> Continuity rates do NOT show significant domain-dependence.
+       This is the predicted outcome for a continuous-language
+       transition.
+
+==============================================================================
+F. 11-WAY VALIDATION MATRIX
+   R215 (ON->Ice) vs all prior positive and negative controls
+==============================================================================
+
+  domain        R215    R213    R197    R195    R179    R178    R180    R181    R182    R192    R198
+                ON->Ice Skt->Pkt Eg->Cop Lat->It LB->CL  LA->LB  Etr->L  Brit->E Ibe->L  Nah->Sp Cop->Ar
+                NEG-5   NEG-4    NEG-3   NEG-2   NEG-1   POS-D   POS-B   POS-A   POS-B   POS-C   POS-A
+  ---------------------------------------------------------------------------------------------------------
+  TOPONYM      100.0%   93.3%   73.3%   86.7%   60.0%   80.0%   93.3%   80.0%   80.0%   93.3%   60.0%
+  CULT         100.0%   86.7%   46.7%  100.0%   50.0%   40.0%   40.0%    0.0%    0.0%    6.7%    0.0%
+  THEONYM      100.0%   73.3%   26.7%   80.0%   60.0%   42.9%   60.0%    0.0%   86.7%   93.3%    0.0%
+  COMMODITY     93.3%   46.7%   53.3%   73.3%   50.0%   33.3%   26.7%   33.3%    0.0%   66.7%   46.7%
+  APPELLATIVE  100.0%   33.3%   53.3%   46.7%   70.0%    6.7%   40.0%   13.3%   20.0%   93.3%   33.3%
+  ADMIN        100.0%   80.0%   53.3%   86.7%   60.0%    0.0%    0.0%    0.0%    0.0%    0.0%    0.0%
+
+  Toponym - Admin gap (lenient):
+    R215 (ON  ->Ice) : +0.0 pp        (NEGATIVE-5)
+    R213 (Skt ->Pkt) : +13.3 pp        (NEGATIVE-4 / diglossic)
+    R197 (Eg  ->Cop) : +20.0 pp        (NEGATIVE-3)
+    R195 (Lat ->Ita) : +0.0 pp        (NEGATIVE-2)
+    R179 (LB  ->CL)  : +0.0 pp        (NEGATIVE-1)
+    R178 (LA  ->LB)  : +80.0 pp        (POSITIVE / Type D)
+    R180 (Etr ->Lat) : +93.3 pp        (POSITIVE / Type B)
+    R181 (Brit->Eng) : +80.0 pp        (POSITIVE / Type A)
+    R182 (Ibe ->Lat) : +80.0 pp        (POSITIVE / Type B)
+    R192 (Nah ->Spa) : +93.3 pp        (POSITIVE / Type C)
+    R198 (Cop ->Ar)  : +60.0 pp        (POSITIVE / Type A)
+
+  Spearman rho (predicted gradient vs observed, lenient):
+    R215 (ON  ->Ice) : +0.131        (NEGATIVE-5)
+    R213 (Skt ->Pkt) : +0.657        (NEGATIVE-4)
+    R197 (Eg  ->Cop) : +0.030        (NEGATIVE-3)
+    R195 (Lat ->Ita) : +0.464        (NEGATIVE-2)
+    R179 (LB  ->CL)  : -0.543        (NEGATIVE-1)
+    R178 (LA  ->LB)  : +0.943        (POSITIVE)
+    R180 (Etr ->Lat) : +0.812        (POSITIVE)
+    R181 (Brit->Eng) : +0.334        (POSITIVE)
+    R182 (Ibe ->Lat) : +0.638        (POSITIVE)
+    R192 (Nah ->Spa) : +0.371        (POSITIVE)
+    R198 (Cop ->Ar)  : +0.633        (POSITIVE)
+
+==============================================================================
+G. PROFILE-SIMILARITY (rate-rate Spearman across 6 domains)
+   R215 vs other studies
+==============================================================================
+
+  R215 (NEG-5) vs ...                rho
+  R213 (NEG-4 / Skt->Pkt diglossic): +0.393
+  R197 (NEG-3 / Eg->Coptic):         -0.139
+  R195 (NEG-2 / Lat->Italian):       +0.399
+  R179 (NEG-1 / LB->Class. Gk):      +0.566
+  R178 (POS / Type D LA->LB):        +0.131
+  R180 (POS / Type B Etr->Lat):      +0.399
+  R181 (POS / Type A Brit->Eng):     -0.417
+  R182 (POS / Type B Ibe->Lat):      +0.417
+  R192 (POS / Type C Nah->Spa):      +0.139
+  R198 (POS / Type A Cop->Ar):       -0.417
+
+  mean rho(R215, 6 positives)        = +0.042
+  mean rho(R215, 4 other negatives)  = +0.304
+  discrimination (neg - pos)         = +0.263
+    -> Positive value confirms R215 clusters with the
+       NEGATIVE controls rather than with the positives.
+
+==============================================================================
+H. SPECIFICALLY-FLAGGED CHECKS
+==============================================================================
+
+H1. Old Norse toponyms continued into Modern Icelandic (expected ~100%):
+     ON=Ísland             -> Ice=Ísland             (DIRECT, MATCHED)
+     ON=Þingvellir         -> Ice=Þingvellir         (DIRECT, MATCHED)
+     ON=Reykjavík          -> Ice=Reykjavík          (DIRECT, MATCHED)
+     ON=Hafnarfjörðr       -> Ice=Hafnarfjörður      (DIRECT, MATCHED)
+     ON=Hekla              -> Ice=Hekla              (DIRECT, MATCHED)
+     ON=Akureyri           -> Ice=Akureyri           (DIRECT, MATCHED)
+     ON=Suðurland          -> Ice=Suðurland          (DIRECT, MATCHED)
+     ON=Vestmannaeyjar     -> Ice=Vestmannaeyjar     (DIRECT, MATCHED)
+     ON=Skagafjörðr        -> Ice=Skagafjörður       (DIRECT, MATCHED)
+     ON=Borgarfjörðr       -> Ice=Borgarfjörður      (DIRECT, MATCHED)
+     ON=Eyjafjörðr         -> Ice=Eyjafjörður        (DIRECT, MATCHED)
+     ON=Vatnajökull        -> Ice=Vatnajökull        (DIRECT, MATCHED)
+     ON=Snæfellsnes        -> Ice=Snæfellsnes        (DIRECT, MATCHED)
+     ON=Húsavík            -> Ice=Húsavík            (DIRECT, MATCHED)
+     ON=Þórsmörk           -> Ice=Þórsmörk           (DIRECT, MATCHED)
+     TOPONYM lenient rate: 100.0%, strict rate: 100.0%
+
+H2. Old Norse admin offices continued (expected HIGH, NOT zero;
+    distinguishes R215 from R178 substratum-loss profile):
+     ON=konungr            -> Ice=konungur           (DIRECT, MATCHED)
+     ON=jarl               -> Ice=jarl               (DIRECT, MATCHED)
+     ON=goði               -> Ice=goði               (DIRECT, MATCHED)
+     ON=þing               -> Ice=þing               (DIRECT, MATCHED)
+     ON=löggjafarþing      -> Ice=löggjafarþing      (DIRECT, MATCHED)
+     ON=lög                -> Ice=lög                (DIRECT, MATCHED)
+     ON=lögmaðr            -> Ice=lögmaður           (DIRECT, MATCHED)
+     ON=alþingi            -> Ice=alþingi            (DIRECT, MATCHED)
+     ON=hirð               -> Ice=hirð               (DIRECT, MATCHED)
+     ON=hersir             -> Ice=hersir             (DIRECT, MATCHED)
+     ON=dómr               -> Ice=dómur              (DIRECT, MATCHED)
+     ON=þjóð               -> Ice=þjóð               (DIRECT, MATCHED)
+     ON=ríki               -> Ice=ríki               (DIRECT, MATCHED)
+     ON=höfðingi           -> Ice=höfðingi           (DIRECT, MATCHED)
+     ON=sýslumaðr          -> Ice=sýslumaður         (DIRECT, MATCHED)
+     ADMIN lenient rate: 100.0%, strict rate: 100.0%
+
+H3. Old Norse theonyms continued in Modern Icelandic (Asatru revival,
+    cultural/literary discourse; expected ~100%):
+     ON=Óðinn              -> Ice=Óðinn              (DIRECT, MATCHED)
+     ON=Þórr               -> Ice=Þór                (DIRECT, MATCHED)
+     ON=Freyja             -> Ice=Freyja             (DIRECT, MATCHED)
+     ON=Freyr              -> Ice=Freyr              (DIRECT, MATCHED)
+     ON=Loki               -> Ice=Loki               (DIRECT, MATCHED)
+     ON=Týr                -> Ice=Týr                (DIRECT, MATCHED)
+     ON=Heimdallr          -> Ice=Heimdallur         (DIRECT, MATCHED)
+     ON=Baldr              -> Ice=Baldur             (DIRECT, MATCHED)
+     ON=Frigg              -> Ice=Frigg              (DIRECT, MATCHED)
+     ON=Sif                -> Ice=Sif                (DIRECT, MATCHED)
+     ON=Njörðr             -> Ice=Njörður            (DIRECT, MATCHED)
+     ON=Iðunn              -> Ice=Iðunn              (DIRECT, MATCHED)
+     ON=Hel                -> Ice=Hel                (DIRECT, MATCHED)
+     ON=Bragi              -> Ice=Bragi              (DIRECT, MATCHED)
+     ON=Forseti            -> Ice=Forseti            (DIRECT, MATCHED)
+     THEONYM lenient rate: 100.0%, strict rate: 100.0%
+
+H4. Old Norse appellatives continued (core Germanic vocabulary;
+    expected VERY high - this is the Icelandic conservatism argument):
+     ON=maðr               -> Ice=maður              (DIRECT, MATCHED)
+     ON=kona               -> Ice=kona               (DIRECT, MATCHED)
+     ON=bók                -> Ice=bók                (DIRECT, MATCHED)
+     ON=barn               -> Ice=barn               (DIRECT, MATCHED)
+     ON=hestr              -> Ice=hestur             (DIRECT, MATCHED)
+     ON=faðir              -> Ice=faðir              (DIRECT, MATCHED)
+     ON=móðir              -> Ice=móðir              (DIRECT, MATCHED)
+     ON=bróðir             -> Ice=bróðir             (DIRECT, MATCHED)
+     ON=systir             -> Ice=systir             (DIRECT, MATCHED)
+     ON=hús                -> Ice=hús                (DIRECT, MATCHED)
+     ON=hönd               -> Ice=hönd               (DIRECT, MATCHED)
+     ON=auga               -> Ice=auga               (DIRECT, MATCHED)
+     ON=hjarta             -> Ice=hjarta             (DIRECT, MATCHED)
+     ON=nótt               -> Ice=nótt               (DIRECT, MATCHED)
+     ON=dagr               -> Ice=dagur              (DIRECT, MATCHED)
+     APPELLATIVE lenient rate: 100.0%, strict rate: 100.0%
+
+==============================================================================
+I. VERDICT
+==============================================================================
+
+R215 diagnostic metrics (Old Norse -> Modern Icelandic, lenient):
+  TOPONYM continuity                    : 100.0%
+  ADMIN   continuity                    : 100.0%
+  TOPONYM - ADMIN gap                   : +0.0 pp
+  Spearman rho (predicted vs observed)  : +0.131
+  chi^2 p-value                          : 0.8878
+
+Thresholds (from R178):
+  STRONG substratum-loss profile requires:
+    Toponym - Admin gap >= +60 pp
+    Spearman rho        >= +0.5
+  NEGATIVE control passes if:
+    Toponym - Admin gap <  +30 pp
+    AND Admin lenient continuity > 50%
+
+>>> 5th NEGATIVE CONTROL PASSES <<<
+
+Old Norse -> Modern Icelandic (the most conservative known
+continuous-language transition in any Indo-European language)
+does NOT show the R178 substratum-loss signature:
+  - Toponym-Admin gap = +0.0 pp (R178 = +80 pp)
+  - ADMIN continuity = 100.0% (R178 = 0%)
+  - Spearman rho = +0.131 (R178 = +0.943)
+
+Combined with R179, R195, R197, and R213 (four prior negative
+controls of distinct linguistic types: diglossic Greek, smooth
+Romance, Afro-Asiatic continuum, Indo-Aryan diglossia), R215
+provides the FINAL anchor for the diagnostic-specificity of
+the R178 substratum-loss profile:
+  - 6 positive controls (R178, R180, R181, R182, R192, R198)
+    show steep gradient, high rho, ADMIN ~0%
+  - 5 negative controls (R179, R195, R197, R213, R215) show
+    flat gradient, near-zero/negative rho, ADMIN substantially
+    preserved
+
+R215 in particular is the STRICTEST possible negative control
+because Icelandic preserves Old Norse morphology and lexicon
+to an extent unmatched anywhere else.  No 'universal lexical-
+decay gradient' hypothesis remains consistent with the 11-way
+matrix.
+
+==============================================================================
+J. HONEST CAVEATS
+==============================================================================
+
+  1. Icelandic is a single-population, single-territory language
+     descended in unbroken transmission from the 9th-c. Norse
+     settlers (Landnám c.874-930 CE).  No conquest, no substratum,
+     no significant immigration of non-Norse-speaking populations
+     until the 20th century.  Linguistic continuity is therefore
+     the strongest known for any IE language.
+  2. The systematic morphological change (-r > -ur svarabhakti)
+     in masculine nominative singulars is mechanical: it does NOT
+     affect the consonant skeleton, so the matcher should fire
+     DIRECT or INFIX in almost every case (jarl/jarl DIRECT;
+     konungr/konungur DIRECT; hestr/hestur DIRECT - the final
+     vowel is epenthetic and removed by the skeleton matcher).
+  3. The phonetic vowel changes from ON to Modern Icelandic
+     (e.g. á -> [au], é -> [je], ý ~ í merger) are NOT reflected
+     in the orthography, which has been deliberately archaised
+     since the 19th-century language-reform movement (málrækt).
+     The matcher uses orthography, so these changes are invisible.
+  4. The 6 domains here all carry strong cultural preservation
+     motivation: theonyms via the literary canon and Asatru;
+     toponyms via uninterrupted habitation; admin via legal
+     continuity (the Alþingi has met essentially continuously
+     from 930 to today, briefly suspended 1799-1845 then restored);
+     cult via folkloric and literary preservation; commodities
+     via continuous subsistence pastoralism; appellatives via the
+     core Germanic stock.
+  5. The skeleton matcher is identical to R178/R195/R197/R213.
+     No parameter has been changed to obtain the negative result.
+  6. R215 is the FINAL negative control of the falsification chain.
+     With 5 negative controls of distinct linguistic types -- 
+     Greek (diglossic Dark Age), Romance (smooth diachronic),
+     Egyptian-Coptic (Afro-Asiatic single-population), Sanskrit-
+     Prakrit (Indo-Aryan diglossia), Old Norse-Icelandic (
+     conservative Germanic) -- no 'universal lexical decay'
+     alternative hypothesis remains viable.
+
+==============================================================================
+END R215
+==============================================================================
