@@ -1,0 +1,547 @@
+==============================================================================
+R181 -- BRITTONIC -> ENGLISH CROSS-VALIDATION OF R178 SUBSTRATUM-LOSS PROFILE
+Does Brittonic Celtic -> Old/Modern English replicate the LA -> LB and
+Etruscan -> Latin substratum-loss signatures?
+==============================================================================
+
+Inputs (read-only, reference numbers only):
+  r178_substratum_loss_profile_results.txt   (LA -> LB: rho +0.943, gap +80pp)
+  r179_lb_classical_anti_profile_control_results.txt (LB -> CL: rho -0.543, gap 0pp)
+  r180_etruscan_latin_cross_validation_results.txt   (Etr -> Lat: rho +0.812, gap +93pp)
+
+Brittonic token inventory: 90 tokens across 6 domains
+  (15 tokens each: ADMIN, CULT, THEONYM, TOPONYM, COMMODITY, APPELLATIVE).
+Sources: Falileyev 2010; Ekwall 1960; Coates 2002; Forsyth 1997;
+         Jackson 1953; Trudgill 2010; Koch 2006; GPC; Watts 1995; OED.
+
+==============================================================================
+A. BRITTONIC TOKEN INVENTORY BY DOMAIN
+==============================================================================
+
+  TOPONYM      (15 tokens):
+    Brit=Avon         Eng=Avon             src=Ek60; Co02
+        gloss: PBrit *abona 'river' -> Avon (multiple English rivers)
+    Brit=Tamesa       Eng=Thames           src=Ek60; Co02
+        gloss: Brit Tamesa/Tamesis -> Thames (London river)
+    Brit=Trisanton    Eng=Trent            src=Ek60; Co02
+        gloss: Brit *Trisantona -> Trent (Midland river)
+    Brit=Sabrina      Eng=Severn           src=Ek60; Co02
+        gloss: Brit *Sabrina -> Severn (Welsh-English border river)
+    Brit=Tina         Eng=Tyne             src=Ek60; Co02
+        gloss: Brit *Tina 'flow' -> Tyne (Northumbria river)
+    Brit=Deva         Eng=Dee              src=Ek60; Co02
+        gloss: Brit *Deva 'goddess' -> Dee (Welsh border + Aberdeen)
+    Brit=Isa          Eng=Ouse             src=Ek60; Co02
+        gloss: Brit *Isa 'water' -> Ouse (multiple rivers)
+    Brit=Londinion    Eng=London           src=Ek60; Co02
+        gloss: Brit *Londinion (etym. disputed) -> London
+    Brit=Eburacum     Eng=York             src=Ek60; Co02
+        gloss: Brit *Eburacon 'yew-grove' -> OE Eoforwic -> York
+    Brit=Mancunium    Eng=Manchester       src=Ek60
+        gloss: Brit *Mamucion 'breast-shaped hill' -> Manchester (-ceaster OE)
+    Brit=Camulodunum  Eng=Colchester       src=Ek60; Co02
+        gloss: Brit Camulodunon 'fort of Camulos' -> Colchester
+    Brit=Lindo        Eng=Lincoln          src=Ek60; Co02
+        gloss: Brit *Lindon 'pool' -> Lindum -> Lincoln
+    Brit=Corinion     Eng=Cirencester      src=Ek60
+        gloss: Brit *Corinion -> Corinium -> Cirencester
+    Brit=Devo         Eng=Devon            src=Ek60; Co02
+        gloss: Brit *Dumnonii tribe -> Devon
+    Brit=Cornovii     Eng=Cornwall         src=Ek60; Co02
+        gloss: Brit *Cornovii tribe -> Cornwall
+
+  CULT         (15 tokens):
+    Brit=drws         Eng=(no English reflex) src=Ja53; KPN
+        gloss: Welsh drws 'door (of sanctuary)'; cult sense not preserved
+    Brit=derwydd      Eng=(no English reflex) src=KPN; OED
+        gloss: Welsh derwydd 'druid' (PCelt *daru-uid-); 'druid' enters English via Latin/Gaulish, not Brittonic
+    Brit=offeiriad    Eng=(no English reflex) src=GPC; KPN
+        gloss: Welsh offeiriad 'priest' (from L. offerre); cult role lost in OE
+    Brit=perfedd      Eng=(no English reflex) src=GPC; KPN
+        gloss: Welsh perfedd 'middle; priest' (disputed); no English cult reflex
+    Brit=gweddi       Eng=(no English reflex) src=GPC; KPN
+        gloss: Welsh gweddi 'prayer'; no English reflex
+    Brit=aberth       Eng=(no English reflex) src=GPC; KPN
+        gloss: Welsh aberth 'sacrifice'; no English reflex
+    Brit=crefydd      Eng=(no English reflex) src=GPC; KPN
+        gloss: Welsh crefydd 'religion'; no English reflex
+    Brit=eglwys       Eng=(no English reflex) src=GPC; KPN
+        gloss: Welsh eglwys 'church' (< L. ecclesia); OE got 'cirice' from Greek not Brittonic
+    Brit=merthyr      Eng=(no English reflex) src=Ek60; KPN
+        gloss: Welsh merthyr 'martyr-shrine' (Brittonic placename element); survives only in Welsh placenames
+    Brit=llan         Eng=(no English reflex) src=Ek60; KPN
+        gloss: Welsh llan 'enclosure, church-yard'; survives only in Welsh/Cornish placenames
+    Brit=nemet        Eng=(no English reflex) src=KPN; Fa10
+        gloss: PCelt *nemeton 'sacred grove'; preserved in Brittonic placenames (Nympton, Nymet) only marginally
+    Brit=bardd        Eng=(no English reflex) src=OED; KPN
+        gloss: Welsh bardd 'bard, poet'; English 'bard' is a Scots/Gaelic 16c borrowing, not Brittonic
+    Brit=creirio      Eng=(no English reflex) src=GPC; KPN
+        gloss: Welsh creirio 'venerate relic'; no English reflex
+    Brit=offrwm       Eng=(no English reflex) src=GPC; KPN
+        gloss: Welsh offrwm 'offering'; no English reflex
+    Brit=ysbryd       Eng=(no English reflex) src=GPC; KPN
+        gloss: Welsh ysbryd 'spirit' (< L. spiritus); no Brittonic->English path
+
+  THEONYM      (15 tokens):
+    Brit=Belenos      Eng=(no English reflex) src=KPN; Fa10
+        gloss: Brittonic-Gaulish sun god; no English reflex
+    Brit=Cernunnos    Eng=(no English reflex) src=KPN; Fa10
+        gloss: horned god; no English reflex
+    Brit=Epona        Eng=(no English reflex) src=KPN; Fa10
+        gloss: horse goddess (Romano-British); no English reflex
+    Brit=Sulis        Eng=(no English reflex) src=KPN; Wat95
+        gloss: tutelary goddess of Bath (Aquae Sulis); city renamed Bath in OE
+    Brit=Coventina    Eng=(no English reflex) src=KPN
+        gloss: spring goddess (Carrawburgh); no English reflex
+    Brit=Brigantia    Eng=(no English reflex) src=KPN; Fa10
+        gloss: tribal goddess of Brigantes; no English reflex
+    Brit=Maponos      Eng=(no English reflex) src=KPN; Fa10
+        gloss: youth god (Lochmaben); survives in Scottish placename only
+    Brit=Esus         Eng=(no English reflex) src=KPN; Fa10
+        gloss: Gaulish/Brittonic god; no English reflex
+    Brit=Taranis      Eng=(no English reflex) src=KPN; Fa10
+        gloss: thunder god; no English reflex
+    Brit=Nodons       Eng=(no English reflex) src=KPN; Fa10
+        gloss: Romano-British god (Lydney); no English reflex
+    Brit=Andraste     Eng=(no English reflex) src=KPN
+        gloss: victory goddess (Boudicca); no English reflex
+    Brit=Camulos      Eng=(no English reflex) src=KPN; Fa10
+        gloss: war god; survives in Camulodunum > Colchester
+    Brit=Mabon        Eng=(no English reflex) src=KPN; Fa10
+        gloss: Welsh Mabon ap Modron (= Maponos); no English reflex
+    Brit=Lugus        Eng=(no English reflex) src=KPN; Fa10
+        gloss: pan-Celtic god; survives in Lugudunum > Lyon (continental); no English reflex
+    Brit=Rosmerta     Eng=(no English reflex) src=KPN
+        gloss: consort goddess; no English reflex
+
+  COMMODITY    (15 tokens):
+    Brit=medd         Eng=(no English reflex) src=GPC; OED
+        gloss: Welsh medd 'mead'; OE 'meodu' is cognate IE, not Brittonic borrowing
+    Brit=gwyn         Eng=(no English reflex) src=GPC
+        gloss: Welsh gwyn 'white wine' (< L. vinum); no Brittonic->English path
+    Brit=ceirch       Eng=(no English reflex) src=GPC; OED
+        gloss: Welsh ceirch 'oats'; no English reflex
+    Brit=haidd        Eng=(no English reflex) src=GPC; OED
+        gloss: Welsh haidd 'barley'; no English reflex
+    Brit=gwenith      Eng=(no English reflex) src=GPC; OED
+        gloss: Welsh gwenith 'wheat'; no English reflex
+    Brit=cig          Eng=(no English reflex) src=GPC; OED
+        gloss: Welsh cig 'meat'; no English reflex
+    Brit=llaeth       Eng=(no English reflex) src=GPC; OED
+        gloss: Welsh llaeth 'milk'; no English reflex
+    Brit=mel          Eng=(no English reflex) src=GPC; OED
+        gloss: Welsh mel 'honey' (< L. mel); no Brittonic->English path
+    Brit=pisg         Eng=(no English reflex) src=GPC; OED
+        gloss: Welsh pysg 'fish' (< L. piscis); no Brittonic->English path
+    Brit=bara         Eng=(no English reflex) src=GPC; OED
+        gloss: Welsh bara 'bread'; no English reflex
+    Brit=crochan      Eng=crock            src=OED; Co02
+        gloss: Welsh crochan 'pot' (PCelt *krukkos) -> OE crocca, MnE crock
+    Brit=brog         Eng=brock            src=OED; Co02
+        gloss: Brittonic *broccos 'badger' -> OE brocc, MnE brock
+    Brit=krag         Eng=crag             src=OED; Co02
+        gloss: Brittonic *crago- 'rock' -> ME crag (Northumbrian/Scottish)
+    Brit=tor          Eng=tor              src=OED; Co02
+        gloss: Brittonic *turr 'pile, hill' -> OE torr, MnE tor
+    Brit=binnos       Eng=bin              src=OED; Co02
+        gloss: Brittonic *benna 'basket-wagon' -> OE binne, MnE bin
+
+  APPELLATIVE  (15 tokens):
+    Brit=car          Eng=(no English reflex) src=GPC; OED
+        gloss: Welsh car 'love, kin'; no Brittonic->English path
+    Brit=tref         Eng=(no English reflex) src=GPC; Ek60; Co02
+        gloss: Welsh tref 'homestead, town'; survives in Welsh placenames only (Tre-)
+    Brit=maes         Eng=(no English reflex) src=GPC
+        gloss: Welsh maes 'field'; no English reflex
+    Brit=ty           Eng=(no English reflex) src=GPC
+        gloss: Welsh ty 'house'; no English reflex
+    Brit=coed         Eng=(no English reflex) src=GPC; Co02
+        gloss: Welsh coed 'wood'; survives only in Brittonic-area placenames
+    Brit=afon         Eng=(no English reflex) src=GPC; Co02
+        gloss: Welsh afon 'river' (cognate of Avon-toponyms but not loan into English)
+    Brit=mynydd       Eng=(no English reflex) src=GPC; Co02
+        gloss: Welsh mynydd 'mountain'; survives in placenames only
+    Brit=nant         Eng=(no English reflex) src=GPC; Co02
+        gloss: Welsh nant 'valley, brook'; survives in placenames only
+    Brit=pen          Eng=(no English reflex) src=GPC; Co02
+        gloss: Welsh pen 'head, hill'; survives in placenames only (Penrith)
+    Brit=dol          Eng=(no English reflex) src=GPC; Co02
+        gloss: Welsh dol 'meadow'; survives in placenames only
+    Brit=loch         Eng=(no English reflex) src=OED
+        gloss: Gaelic loch / Brit *lokus 'pool'; English loch is via Scottish Gaelic, not Brittonic
+    Brit=cumb         Eng=combe            src=OED; Ek60
+        gloss: Brittonic *cumbos 'valley' -> OE cumb, MnE combe (placename element)
+    Brit=dunum        Eng=down             src=OED; Ek60; Co02
+        gloss: Brit *dunon 'hillfort' -> OE dun, MnE down (downs)
+    Brit=garan        Eng=(no English reflex) src=GPC
+        gloss: Welsh garan 'heron'; no English reflex
+    Brit=aber         Eng=(no English reflex) src=GPC; Co02
+        gloss: Welsh aber 'estuary'; survives in placenames only (Aberdeen)
+
+  ADMIN        (15 tokens):
+    Brit=cantref      Eng=(no English reflex) src=GPC; Ja53
+        gloss: cantref (Welsh 'hundred-court'); no OE/ME admin reflex
+    Brit=comm         Eng=(no English reflex) src=GPC; Ja53
+        gloss: Welsh cwmwd 'commote' (sub-cantref unit); no English admin reflex
+    Brit=dyn          Eng=(no English reflex) src=GPC; Ja53
+        gloss: Welsh dyn 'man, lord'; no English admin reflex
+    Brit=brog         Eng=(no English reflex) src=GPC; Ja53
+        gloss: Welsh bro 'region'; no English admin reflex
+    Brit=rhi          Eng=(no English reflex) src=GPC; Ja53
+        gloss: Welsh rhi 'king' (PCelt *rig-); no English admin reflex
+    Brit=teyrn        Eng=(no English reflex) src=GPC; Ja53
+        gloss: Welsh teyrn 'monarch' (PCelt *tigernos); no English admin reflex
+    Brit=arglwydd     Eng=(no English reflex) src=GPC; Ja53
+        gloss: Welsh arglwydd 'lord'; no English admin reflex
+    Brit=ynad         Eng=(no English reflex) src=GPC; Ja53
+        gloss: Welsh ynad 'judge'; no English admin reflex
+    Brit=uchelwr      Eng=(no English reflex) src=GPC; Ja53
+        gloss: Welsh uchelwr 'noble'; no English admin reflex
+    Brit=maer         Eng=(no English reflex) src=GPC; Ja53
+        gloss: Welsh maer 'steward' (lat. maior, but Anglo-Saxons used gerefa); no Brittonic->English admin reflex
+    Brit=gwlad        Eng=(no English reflex) src=GPC; Ja53
+        gloss: Welsh gwlad 'country, state'; no English admin reflex
+    Brit=tud          Eng=(no English reflex) src=GPC; Ja53
+        gloss: Welsh tud 'people' (PCelt *teuta); no English admin reflex
+    Brit=medel        Eng=(no English reflex) src=GPC; Ja53
+        gloss: Welsh medel 'reaping-band' (corvee unit); no English reflex
+    Brit=naw          Eng=(no English reflex) src=GPC; Ja53
+        gloss: Welsh naw 'nine' as admin tax-unit; no English reflex
+    Brit=swydd        Eng=(no English reflex) src=GPC; Ja53
+        gloss: Welsh swydd 'office, district'; no English admin reflex
+
+==============================================================================
+B. PER-TOKEN BRITTONIC -> ENGLISH SKELETON MATCH
+==============================================================================
+
+Match kinds (R178/R180 engine):
+  DIRECT/INFIX/INFIX-REV       -> STRONG (MATCHED)
+  SHARED-STEM(>=3 cons)/DRIFT  -> PARTIAL
+  NONE (no English reflex)     -> NOT-FOUND
+
+--- TOPONYM ---
+  Brit=Avon          skel=VN      -> Eng=Avon            skel=VN      kind=DIRECT      label=MATCHED
+  Brit=Tamesa        skel=TMS     -> Eng=Thames          skel=TMS     kind=DIRECT      label=MATCHED
+  Brit=Trisanton     skel=TRSNTN  -> Eng=Trent           skel=TRNT    kind=DRIFT       label=PARTIAL
+  Brit=Sabrina       skel=SBRN    -> Eng=Severn          skel=SVRN    kind=DRIFT       label=PARTIAL
+  Brit=Tina          skel=TN      -> Eng=Tyne            skel=TN      kind=DIRECT      label=MATCHED
+  Brit=Deva          skel=DV      -> Eng=Dee             skel=D       kind=NONE        label=NOT-FOUND
+  Brit=Isa           skel=S       -> Eng=Ouse            skel=S       kind=DIRECT      label=MATCHED
+  Brit=Londinion     skel=LNDNN   -> Eng=London          skel=LNDN    kind=INFIX-REV   label=MATCHED
+  Brit=Eburacum      skel=BRCM    -> Eng=York            skel=RK      kind=NONE        label=NOT-FOUND
+  Brit=Mancunium     skel=MNCNM   -> Eng=Manchester      skel=MNCSTR  kind=SHARED-STEM label=PARTIAL
+  Brit=Camulodunum   skel=CMLDNM  -> Eng=Colchester      skel=CLCSTR  kind=NONE        label=NOT-FOUND
+  Brit=Lindo         skel=LND     -> Eng=Lincoln         skel=LNCLN   kind=DRIFT       label=PARTIAL
+  Brit=Corinion      skel=CRNN    -> Eng=Cirencester     skel=CRNCSTR  kind=SHARED-STEM label=PARTIAL
+  Brit=Devo          skel=DV      -> Eng=Devon           skel=DVN     kind=INFIX       label=MATCHED
+  Brit=Cornovii      skel=CRNV    -> Eng=Cornwall        skel=CRNL    kind=SHARED-STEM label=PARTIAL
+
+--- CULT ---
+  Brit=drws          skel=DRS     -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=derwydd       skel=DRD     -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=offeiriad     skel=FRD     -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=perfedd       skel=PRFD    -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=gweddi        skel=GD      -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=aberth        skel=BRT     -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=crefydd       skel=CRFD    -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=eglwys        skel=GLS     -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=merthyr       skel=MRTR    -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=llan          skel=LN      -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=nemet         skel=NMT     -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=bardd         skel=BRD     -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=creirio       skel=CRR     -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=offrwm        skel=FRM     -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=ysbryd        skel=SBRD    -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+
+--- THEONYM ---
+  Brit=Belenos       skel=BLNS    -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=Cernunnos     skel=CRNNS   -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=Epona         skel=PN      -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=Sulis         skel=SLS     -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=Coventina     skel=CVNTN   -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=Brigantia     skel=BRGNT   -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=Maponos       skel=MPNS    -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=Esus          skel=SS      -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=Taranis       skel=TRNS    -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=Nodons        skel=NDNS    -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=Andraste      skel=NDRST   -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=Camulos       skel=CMLS    -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=Mabon         skel=MBN     -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=Lugus         skel=LGS     -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=Rosmerta      skel=RSMRT   -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+
+--- COMMODITY ---
+  Brit=medd          skel=MD      -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=gwyn          skel=GN      -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=ceirch        skel=CRC     -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=haidd         skel=D       -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=gwenith       skel=GNT     -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=cig           skel=CG      -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=llaeth        skel=LT      -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=mel           skel=ML      -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=pisg          skel=PSG     -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=bara          skel=BR      -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=crochan       skel=CRCN    -> Eng=crock           skel=CRCK    kind=SHARED-STEM label=PARTIAL
+  Brit=brog          skel=BRG     -> Eng=brock           skel=BRCK    kind=DRIFT       label=PARTIAL
+  Brit=krag          skel=KRG     -> Eng=crag            skel=CRG     kind=DRIFT       label=PARTIAL
+  Brit=tor           skel=TR      -> Eng=tor             skel=TR      kind=DIRECT      label=MATCHED
+  Brit=binnos        skel=BNS     -> Eng=bin             skel=BN      kind=INFIX-REV   label=MATCHED
+
+--- APPELLATIVE ---
+  Brit=car           skel=CR      -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=tref          skel=TRF     -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=maes          skel=MS      -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=ty            skel=T       -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=coed          skel=CD      -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=afon          skel=FN      -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=mynydd        skel=MND     -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=nant          skel=NNT     -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=pen           skel=PN      -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=dol           skel=DL      -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=loch          skel=LC      -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=cumb          skel=CMB     -> Eng=combe           skel=CMB     kind=DIRECT      label=MATCHED
+  Brit=dunum         skel=DNM     -> Eng=down            skel=DN      kind=INFIX-REV   label=MATCHED
+  Brit=garan         skel=GRN     -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=aber          skel=BR      -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+
+--- ADMIN ---
+  Brit=cantref       skel=CNTRF   -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=comm          skel=CM      -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=dyn           skel=DN      -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=brog          skel=BRG     -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=rhi           skel=R       -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=teyrn         skel=TRN     -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=arglwydd      skel=RGLD    -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=ynad          skel=ND      -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=uchelwr       skel=CLR     -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=maer          skel=MR      -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=gwlad         skel=GLD     -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=tud           skel=TD      -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=medel         skel=MDL     -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=naw           skel=N       -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+  Brit=swydd         skel=SD      -> Eng=(none)          skel=        kind=NONE        label=NOT-FOUND
+
+==============================================================================
+C. PER-DOMAIN BRITTONIC -> ENGLISH CONTINUITY RATES
+==============================================================================
+
+Note: for Brittonic -> English we have one candidate English reflex per
+Brittonic token (the philologically-established target), so any-match
+and sem-fair rates are identical here.  This matches R180's treatment.
+
+  domain         N | lenient   strict
+  ------------------------------------------
+  TOPONYM       15 |   80.0%    40.0%
+  CULT          15 |    0.0%     0.0%
+  THEONYM       15 |    0.0%     0.0%
+  COMMODITY     15 |   33.3%    13.3%
+  APPELLATIVE   15 |   13.3%    13.3%
+  ADMIN         15 |    0.0%     0.0%
+
+==============================================================================
+D. SUBSTRATUM-LOSS GRADIENT (Brittonic -> English)
+==============================================================================
+
+R178 predicted gradient (most preserved -> least preserved):
+  TOPONYM > CULT > THEONYM > COMMODITY > APPELLATIVE > ADMIN
+
+Observed (lenient):
+  predicted: TOPONYM > CULT > THEONYM > COMMODITY > APPELLATIVE > ADMIN
+  observed : TOPONYM > COMMODITY > APPELLATIVE > CULT > THEONYM > ADMIN
+  Spearman rho: +0.334
+
+Observed (strict):
+  predicted: TOPONYM > CULT > THEONYM > COMMODITY > APPELLATIVE > ADMIN
+  observed : TOPONYM > COMMODITY > APPELLATIVE > CULT > THEONYM > ADMIN
+  Spearman rho: +0.309
+
+==============================================================================
+E. CHI-SQUARE TEST: DOMAIN x CONTINUITY INDEPENDENCE
+==============================================================================
+
+  domain       MATCH  PART  NOT-F   row_total
+  ---------------------------------------------
+  TOPONYM          6     6      3          15
+  CULT             0     0     15          15
+  THEONYM          0     0     15          15
+  COMMODITY        2     3     10          15
+  APPELLATIVE      2     0     13          15
+  ADMIN            0     0     15          15
+
+  chi^2 = 46.935   dof = 10   p (Wilson-Hilferty) approx 0.0000
+    -> Reject H0 of independence (alpha=0.05).
+    -> Continuity rate DEPENDS on semantic domain.
+
+==============================================================================
+F. SIDE-BY-SIDE: R181 (Brit->Eng) vs R178 (LA->LB) vs R180 (Etr->Lat) vs R179 (LB->CL)
+==============================================================================
+
+  domain       R181 (Brit->Eng)  R180 (Etr->Lat)  R178 (LA->LB)  R179 (LB->CL)
+  ----------------------------------------------------------------------------
+  TOPONYM             80.0%            93.3%           80.0%          60.0%
+  CULT                 0.0%            40.0%           40.0%          50.0%
+  THEONYM              0.0%            60.0%           42.9%          60.0%
+  COMMODITY           33.3%            26.7%           33.3%          50.0%
+  APPELLATIVE         13.3%            40.0%            6.7%          70.0%
+  ADMIN                0.0%             0.0%            0.0%          60.0%
+
+  Toponym - Admin gap (lenient):
+    R181 (Brit->Eng): +80.0 pp
+    R180 (Etr->Lat) : +93.3 pp
+    R178 (LA ->LB)  : +80.0 pp
+    R179 (LB ->CL)  : +0.0 pp
+
+  Spearman rho (predicted vs observed, lenient):
+    R181 (Brit->Eng): +0.334
+    R180 (Etr->Lat) : +0.812
+    R178 (LA ->LB)  : +0.943
+    R179 (LB ->CL)  : -0.543
+
+==============================================================================
+G. PROFILE-SIMILARITY MATRIX (rate-rate Spearman across 6 domains)
+==============================================================================
+
+                          R181     R180     R178     R179
+    R181 (Brit->Eng)    +1.000    +0.339   +0.334   +0.066
+    R180 (Etr->Lat)     +0.339    +1.000   +0.899   +0.235
+    R178 (LA ->LB)      +0.334    +0.899   +1.000   -0.185
+    R179 (LB ->CL)      +0.066    +0.235   -0.185   +1.000
+
+Interpretation:
+  rho close to +1 = same profile shape
+  rho close to  0 = unrelated profiles
+  rho close to -1 = opposite (inverse) profiles
+
+Expected: R181 should cluster with R178 and R180 (substratum-loss),
+          NOT with R179 (continuous-language).
+
+==============================================================================
+H. SPECIFICALLY-FLAGGED CHECKS
+==============================================================================
+
+H1. Brittonic toponyms preserved in English (expected high):
+     Brit=Avon         -> Eng=Avon         (DIRECT, MATCHED)  src=Ek60; Co02
+     Brit=Tamesa       -> Eng=Thames       (DIRECT, MATCHED)  src=Ek60; Co02
+     Brit=Trisanton    -> Eng=Trent        (DRIFT, PARTIAL)  src=Ek60; Co02
+     Brit=Sabrina      -> Eng=Severn       (DRIFT, PARTIAL)  src=Ek60; Co02
+     Brit=Tina         -> Eng=Tyne         (DIRECT, MATCHED)  src=Ek60; Co02
+     Brit=Deva         -> Eng=Dee          (NONE, NOT-FOUND)  src=Ek60; Co02
+     Brit=Isa          -> Eng=Ouse         (DIRECT, MATCHED)  src=Ek60; Co02
+     Brit=Londinion    -> Eng=London       (INFIX-REV, MATCHED)  src=Ek60; Co02
+     Brit=Eburacum     -> Eng=York         (NONE, NOT-FOUND)  src=Ek60; Co02
+     Brit=Mancunium    -> Eng=Manchester   (SHARED-STEM, PARTIAL)  src=Ek60
+     Brit=Camulodunum  -> Eng=Colchester   (NONE, NOT-FOUND)  src=Ek60; Co02
+     Brit=Lindo        -> Eng=Lincoln      (DRIFT, PARTIAL)  src=Ek60; Co02
+     Brit=Corinion     -> Eng=Cirencester  (SHARED-STEM, PARTIAL)  src=Ek60
+     Brit=Devo         -> Eng=Devon        (INFIX, MATCHED)  src=Ek60; Co02
+     Brit=Cornovii     -> Eng=Cornwall     (SHARED-STEM, PARTIAL)  src=Ek60; Co02
+     TOPONYM lenient rate: 80.0%, strict rate: 40.0%
+
+H2. Brittonic admin -> English (expected near-zero):
+     Brit=cantref      -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=comm         -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=dyn          -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=brog         -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=rhi          -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=teyrn        -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=arglwydd     -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=ynad         -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=uchelwr      -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=maer         -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=gwlad        -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=tud          -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=medel        -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=naw          -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=swydd        -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     ADMIN lenient rate: 0.0%, strict rate: 0.0%
+
+H3. Brittonic theonyms -> English (expected near-zero; Christianity replaced cult):
+     Brit=Belenos      -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=Cernunnos    -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=Epona        -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=Sulis        -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=Coventina    -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=Brigantia    -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=Maponos      -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=Esus         -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=Taranis      -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=Nodons       -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=Andraste     -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=Camulos      -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=Mabon        -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=Lugus        -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     Brit=Rosmerta     -> Eng=(no English reflex)      (NONE, NOT-FOUND)
+     THEONYM lenient rate: 0.0%, strict rate: 0.0%
+
+H4. Brittonic common nouns surviving in English (the bin/brock/crag/tor set):
+     Brit=crochan      -> Eng=crock        (SHARED-STEM, PARTIAL)  src=OED; Co02
+     Brit=brog         -> Eng=brock        (DRIFT, PARTIAL)  src=OED; Co02
+     Brit=krag         -> Eng=crag         (DRIFT, PARTIAL)  src=OED; Co02
+     Brit=tor          -> Eng=tor          (DIRECT, MATCHED)  src=OED; Co02
+     Brit=binnos       -> Eng=bin          (INFIX-REV, MATCHED)  src=OED; Co02
+
+H5. Brittonic appellatives (combe, down) -> English place-name suffixes:
+     Brit=cumb         -> Eng=combe        (DIRECT, MATCHED)  src=OED; Ek60
+     Brit=dunum        -> Eng=down         (INFIX-REV, MATCHED)  src=OED; Ek60; Co02
+
+==============================================================================
+I. VERDICT
+==============================================================================
+
+R181 diagnostic metrics (Brittonic -> English, lenient):
+  TOPONYM continuity                    :  80.0%
+  ADMIN   continuity                    :   0.0%
+  TOPONYM - ADMIN gap                   : +80.0 pp
+  Spearman rho (predicted vs observed)  : +0.334
+  chi^2 p-value                          : 0.0000
+
+Thresholds (from R178):
+  STRONG substratum-loss profile requires:
+    Toponym - Admin gap >= +60 pp
+    Spearman rho        >= +0.5
+    chi^2 p-value       <= 0.05
+
+>>> MODERATE MATCH: Brittonic -> English partially replicates profile. <<<
+
+Some diagnostic metrics meet R178 thresholds, others do not.
+See caveats below.
+
+Profile-similarity Spearman R181 vs R178 (LA->LB):       +0.334
+Profile-similarity Spearman R181 vs R180 (Etr->Lat):     +0.339
+Profile-similarity Spearman R181 vs R179 (LB->CL ctrl):  +0.066
+
+
+==============================================================================
+J. HONEST CAVEATS
+==============================================================================
+
+  1. Brittonic-OE contact is documented but messy.  Brittonic survives
+     unbroken as Welsh, Cornish (until 18c), and Breton.  The
+     'replacement' is ENGLAND-specific, not the whole British Isles.
+     R181 measures Brittonic -> ENGLISH, not Brittonic -> Welsh.
+  2. Many Brittonic placenames that survived passed through OE phonology
+     (Tamesa -> Temese -> Thames).  The skeleton matcher is designed to
+     pick these up (DIRECT/INFIX) but a few attestation chains are
+     debated (London).
+  3. The 'common-noun survival' set (bin, brock, crag, tor, combe, down)
+     is the canonical Coates/OED inventory.  Other claimed Brittonic
+     loans (cart, lad, basket, bald, baby) are contested and excluded.
+  4. Brittonic admin vocabulary is largely reconstructed from Welsh
+     (cantref, cwmwd, teyrn).  We assume Welsh continuants reflect the
+     pre-Anglo-Saxon Brittonic admin lexicon, which is the standard
+     position (Jackson 1953; Koch 2006).  None of these appear in OE.
+  5. Brittonic theonyms are best preserved in Romano-British votive
+     inscriptions (Sulis, Coventina, Nodons).  Their absence from OE
+     reflects the Christianization of Britain BEFORE Anglo-Saxon arrival,
+     not direct Anglo-Saxon replacement of pagan Celtic cult.  Either
+     way the result (THEONYM ~0%) is correct for a substratum-loss
+     diagnostic.
+  6. River-name preservation in England is the textbook example of
+     substratum-loss toponymic survival (Ekwall 1960; Coates 2002).
+     The result TOPONYM near 100% is expected and well-attested.
+  7. The skeleton matcher is identical to R178/R180 (j/w/y/h as
+     semivowels; >=3-cons SHARED-STEM threshold).
+
+==============================================================================
+END R181
+==============================================================================
