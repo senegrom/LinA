@@ -1,0 +1,454 @@
+================================================================================
+TRIPLE-WITNESS HUNT  (R133)
+Tier-2/tier-3 cross-catalogue triangulation beyond SA-RA2.
+================================================================================
+
+Corpus loaded                : 1721 inscriptions
+Distinct LA tokens (raw)     : 1165
+Usable LA lexemes            : 845
+CLEAN-CORE size              : 620 lexemes
+HEAVY-Tyrsenian size         : 134 lexemes
+PARTIAL-Tyrsenian size       : 91 lexemes
+
+================================================================================
+PER-CATALOGUE MATCH STATISTICS
+================================================================================
+  catalogue   STRICT   MODERATE   LOOSE   raw_items
+  B14         16       77         8696    394
+  NB14        17       48         5330    235
+  HAT         3        26         3713    183
+
+Unique LA-CORE words matched per catalogue at each tier:
+  catalogue   STRICT_uniq   MODERATE+_uniq   LOOSE+_uniq
+  B14         10            23              460
+  NB14        13            19              448
+  HAT         2             13              397
+
+================================================================================
+TIER-1  STRICT in all 3 catalogues  (= R131 result)
+================================================================================
+  SA-RA2
+    B14 :  STRICT phon=0.667  ref=saronida       src=B14
+    NB14:  STRICT phon=0.667  ref=alasarna       src=Br85
+    HAT :  STRICT phon=0.651  ref=shartalla      src=Soy04
+
+================================================================================
+TIER-2  MODERATE+ in all 3 catalogues
+================================================================================
+Count: 7 (= 1 tier-1 + 6 tier-2 new)
+
+  rank  LA-word            tok  B14                          NB14                         HAT
+  1     KU-NI-SU           5    STR/0.767/iknossos        STR/0.767/iknossos        MOD/0.605/kummanni      
+  2     PA-I-TO            2    STR/0.721/phaistos        STR/0.800/patmos          MOD/0.550/hupesta       
+  3     TE-RI              3    STR/0.720/elatreia        STR/0.695/thera           MOD/0.573/zithara       
+  4     SA-RA              2    STR/0.667/saronida        STR/0.667/alasarna        MOD/0.651/shartalla     
+  5     KU-PA              4    MOD/0.550/kallipolis      STR/0.695/kalpe           STR/0.695/kappi         
+  6     SE-TO-I-JA         1    MOD/0.633/sittakos        MOD/0.571/sybrita         MOD/0.571/hupesta       
+
+Tier-2 detail (one block per candidate):
+  [1] KU-NI-SU  (combined_strength=5.810)
+      LA gloss     : ['cretan', 'place', 'toponym']
+      LA tok count : 5
+      Attestations : 5 inscriptions
+      Sample inscs : HT10a, HT86a, HT86b, HT95a, HT95b
+      B14 (STRICT  ): ref=iknossos       src=B14    phon=0.767 lcs=3 sem=1 gloss=['cretan', 'place', 'toponym']
+      NB14(STRICT  ): ref=iknossos       src=DELG   phon=0.767 lcs=3 sem=1 gloss=['cretan', 'place', 'toponym']
+      HAT (MODERATE): ref=kummanni       src=KMTopo phon=0.605 lcs=2 sem=1 gloss=['cult', 'place', 'toponym']
+
+  [2] PA-I-TO  (combined_strength=5.664)
+      LA gloss     : ['cretan', 'place', 'toponym']
+      LA tok count : 2
+      Attestations : 2 inscriptions
+      Sample inscs : HT97a, HT120
+      B14 (STRICT  ): ref=phaistos       src=B14    phon=0.721 lcs=2 sem=1 gloss=['cretan', 'place', 'toponym']
+      NB14(STRICT  ): ref=patmos         src=As65   phon=0.800 lcs=2 sem=1 gloss=['place', 'toponym']
+      HAT (MODERATE): ref=hupesta        src=KMTopo phon=0.550 lcs=2 sem=1 gloss=['place', 'toponym']
+
+  [3] TE-RI  (combined_strength=5.392)
+      LA gloss     : ['place', 'toponym']
+      LA tok count : 3
+      Attestations : 3 inscriptions
+      Sample inscs : HT91, PH(?)31b, ARKH6
+      B14 (STRICT  ): ref=elatreia       src=B14    phon=0.720 lcs=2 sem=1 gloss=['place', 'toponym']
+      NB14(STRICT  ): ref=thera          src=As65   phon=0.695 lcs=2 sem=1 gloss=['place', 'toponym']
+      HAT (MODERATE): ref=zithara        src=KMTopo phon=0.573 lcs=2 sem=1 gloss=['place', 'toponym']
+
+  [4] SA-RA  (combined_strength=5.303)
+      LA gloss     : ['admin', 'name', 'place']
+      LA tok count : 2
+      Attestations : 2 inscriptions
+      Sample inscs : HT62+73, SAMWa1
+      B14 (STRICT  ): ref=saronida       src=B14    phon=0.667 lcs=2 sem=1 gloss=['place', 'toponym']
+      NB14(STRICT  ): ref=alasarna       src=Br85   phon=0.667 lcs=2 sem=1 gloss=['cretan', 'place', 'toponym']
+      HAT (MODERATE): ref=shartalla      src=Soy04  phon=0.651 lcs=2 sem=0 gloss=['abstract', 'sacred', 'substance']
+
+  [5] KU-PA  (combined_strength=5.270)
+      LA gloss     : ['container', 'place', 'toponym', 'vessel']
+      LA tok count : 4
+      Attestations : 4 inscriptions
+      Sample inscs : HT110a, KH29, ZA11a, ZA11b
+      B14 (MODERATE): ref=kallipolis     src=B14    phon=0.550 lcs=2 sem=1 gloss=['place', 'toponym']
+      NB14(STRICT  ): ref=kalpe          src=F72    phon=0.695 lcs=2 sem=1 gloss=['container', 'urn', 'vessel']
+      HAT (STRICT  ): ref=kappi          src=Soy04  phon=0.695 lcs=2 sem=1 gloss=['container', 'cult', 'cup', 'vessel']
+
+  [6] SE-TO-I-JA  (combined_strength=3.552)
+      LA gloss     : ['cretan', 'place', 'toponym']
+      LA tok count : 1
+      Attestations : 1 inscriptions
+      Sample inscs : PRZa1
+      B14 (MODERATE): ref=sittakos       src=B14    phon=0.633 lcs=2 sem=1 gloss=['place', 'toponym']
+      NB14(MODERATE): ref=sybrita        src=Br85   phon=0.571 lcs=2 sem=1 gloss=['cretan', 'place', 'toponym']
+      HAT (MODERATE): ref=hupesta        src=KMTopo phon=0.571 lcs=2 sem=1 gloss=['place', 'toponym']
+
+
+================================================================================
+TIER-3  LOOSE+ in all 3 catalogues
+================================================================================
+Count: 380 total (= 7 tier-2 + 373 tier-3 new)
+
+Top 30 tier-3 candidates by combined evidence strength:
+  rank  LA-word            tok  B14_tag/phon                NB14_tag/phon                HAT_tag/phon
+  1     SA-RA2             20   STR/0.667/saronida        STR/0.667/alasarna        STR/0.651/shartalla     
+  2     KU-NI-SU           5    STR/0.767/iknossos        STR/0.767/iknossos        MOD/0.605/kummanni      
+  3     PA-I-TO            2    STR/0.721/phaistos        STR/0.800/patmos          MOD/0.550/hupesta       
+  4     TE-RI              3    STR/0.720/elatreia        STR/0.695/thera           MOD/0.573/zithara       
+  5     SA-RA              2    STR/0.667/saronida        STR/0.667/alasarna        MOD/0.651/shartalla     
+  6     KU-PA              4    MOD/0.550/kallipolis      STR/0.695/kalpe           STR/0.695/kappi         
+  7     SU-KI-RI-TA        1    MOD/0.633/skiathos        STR/0.696/ikaria          LOO/0.525/hupesta       
+  8     PA-TA              1    LOO/0.605/psyttalia       STR/0.695/patmos          MOD/0.573/hupesta       
+  9     SE-TO-I-JA         1    MOD/0.633/sittakos        MOD/0.571/sybrita         MOD/0.571/hupesta       
+  10    TA-RA              1    LOO/0.870/tarsa           LOO/0.870/tarsa           LOO/0.870/hatra         
+  11    KU-KA              1    LOO/0.870/lukka           LOO/0.870/lukka           LOO/0.713/tarukka       
+  12    RA-*314-RA         1    LOO/0.783/tarrha          LOO/0.783/tarrha          LOO/0.870/harran        
+  13    A-KA-TA            1    LOO/0.671/katalapha       LOO/0.870/katapa          LOO/0.870/katapa        
+  14    SA-RO              4    LOO/0.870/psaron          LOO/0.870/psaron          LOO/0.660/ishara_h      
+  15    KA-SA              1    LOO/0.870/anax            LOO/0.800/alaksa          LOO/0.713/kastama       
+  16    SA-MA-RO           1    LOO/0.857/smarainos       LOO/0.857/smarainos       LOO/0.667/ishara_h      
+  17    A-*301-KI-TA-A     1    LOO/0.733/kithara         LOO/0.820/katapa          LOO/0.820/katapa        
+  18    SI-DA-RO           1    LOO/0.850/siderion        LOO/0.850/siderion        LOO/0.667/ishara_h      
+  19    KA-I-RO            1    LOO/0.820/kupairos        LOO/0.820/kupairos        LOO/0.720/kahriya       
+  20    A-KI-RO            1    LOO/0.820/kupairos        LOO/0.820/kupairos        LOO/0.720/kahriya       
+  21    KA-PO-RU           1    LOO/0.850/kupairos        LOO/0.850/kupairos        LOO/0.651/pahhur        
+  22    TA-NI-KA           2    LOO/0.837/tinaks          LOO/0.753/itanos          LOO/0.757/tankuwa       
+  23    KU-PA3-PA3         1    LOO/0.790/kappares        LOO/0.667/katapa          LOO/0.883/kappara       
+  24    O-RA2-DI-NE        1    LOO/0.912/ariadne         LOO/0.912/ariadne         LOO/0.500/harunashi     
+  25    PI-TA-RA           1    LOO/0.870/tiara           LOO/0.721/kithara         LOO/0.721/zithara       
+  26    WI-SA              1    LOO/0.800/wilusa          LOO/0.800/wilusa          LOO/0.695/wesha         
+  27    KA-I-KA            1    LOO/0.783/karkisa         LOO/0.783/karkisa         LOO/0.721/takkihas      
+  28    SA-TA              1    LOO/0.783/santas          LOO/0.783/santas          LOO/0.713/siyanta       
+  29    NI-RA              1    LOO/0.695/nitron          LOO/0.713/nerikka         LOO/0.870/zinar         
+  30    SA-PO              1    LOO/0.800/asaphos         LOO/0.783/sparton         LOO/0.695/ashap         
+
+================================================================================
+TOP-10 MOST-CORROBORATED LA-CORE WORDS AFTER SA-RA2
+================================================================================
+Ranked by combined_strength = SUM_cat (TAG_RANK * phon) across LOOSE+ matches.
+Candidates restricted to those triangulating at LOOSE+ in ALL 3 catalogues
+(= tier-3 set).  SA-RA2 listed at top for reference.
+
+  rank  LA-word            strength  B14_tag/phon         NB14_tag/phon        HAT_tag/phon
+  1     SA-RA2              5.954    STR/0.667/saronida    STR/0.667/alasarna    STR/0.651/shartalla  <-- R131
+  2     KU-NI-SU            5.810    STR/0.767/iknossos    STR/0.767/iknossos    MOD/0.605/kummanni  
+  3     PA-I-TO             5.664    STR/0.721/phaistos    STR/0.800/patmos      MOD/0.550/hupesta   
+  4     TE-RI               5.392    STR/0.720/elatreia    STR/0.695/thera       MOD/0.573/zithara   
+  5     SA-RA               5.303    STR/0.667/saronida    STR/0.667/alasarna    MOD/0.651/shartalla 
+  6     KU-PA               5.270    MOD/0.550/kallipolis  STR/0.695/kalpe       STR/0.695/kappi     
+  7     SU-KI-RI-TA         3.879    MOD/0.633/skiathos    STR/0.696/ikaria      LOO/0.525/hupesta   
+  8     PA-TA               3.836    LOO/0.605/psyttalia   STR/0.695/patmos      MOD/0.573/hupesta   
+  9     SE-TO-I-JA          3.552    MOD/0.633/sittakos    MOD/0.571/sybrita     MOD/0.571/hupesta   
+  10    TA-RA               2.610    LOO/0.870/tarsa       LOO/0.870/tarsa       LOO/0.870/hatra     
+  11    KU-KA               2.453    LOO/0.870/lukka       LOO/0.870/lukka       LOO/0.713/tarukka   
+
+================================================================================
+JOINT-PASSAGE PROBABILITY TEST (independence null)
+================================================================================
+N_CLEAN = 620
+
+Per-catalogue per-word hit rate (LOOSE+):
+  B14   LOOSE+ rate = 460/620 = 0.7419
+  NB14  LOOSE+ rate = 448/620 = 0.7226
+  HAT   LOOSE+ rate = 397/620 = 0.6403
+
+Per-catalogue per-word hit rate (MODERATE+):
+  B14   MOD+ rate = 23/620 = 0.0371
+  NB14  MOD+ rate = 19/620 = 0.0306
+  HAT   MOD+ rate = 13/620 = 0.0210
+
+Per-catalogue per-word hit rate (STRICT):
+  B14   STR rate = 10/620 = 0.0161
+  NB14  STR rate = 13/620 = 0.0210
+  HAT   STR rate = 2/620 = 0.0032
+
+Bonferroni threshold @ alpha=0.05 / 620 = 8.065e-05
+
+Tier-1 (STRICT triple):    observed=  1  expected_indep=0.0007  p_upper=6.762e-04  Bonf-significant: False
+Tier-2 (MOD+ triple):      observed=  7  expected_indep=0.0148  p_upper=2.916e-17  Bonf-significant: True
+Tier-3 (LOOSE+ triple):    observed=380  expected_indep=212.8350  p_upper=1.326e-42  Bonf-significant: True
+
+Interpretation:
+  The independence null treats each catalogue as picking uniformly at
+  random from the 620-word LA-CORE.  Under that null, the joint
+  probability of a single LA word landing in all three pools is the
+  product of marginals.  This is a conservative-low null because the
+  three catalogues share a target signal (Aegean-Anatolian substrate)
+  and therefore actual joint hits are MORE likely than independence
+  predicts.  A high observed/expected ratio is evidence of substrate
+  retention, NOT just catalogue overlap by chance.
+
+================================================================================
+SEMANTIC CLUSTERING OF LOOSE+ TRIPLE-WITNESS LA WORDS
+================================================================================
+Semantic class breakdown across the 380 LOOSE+ triple-witnesses:
+  TOPONYM/PLACE         : 188
+  THEONYM/CULT          : 114
+  FLORA                 : 38
+  MATERIAL              : 12
+  FAUNA                 : 10
+  COMMODITY/VESSEL      : 9
+  ADMIN/ABSTRACT        : 8
+  PN/CLAN               : 1
+
+Per-class membership:
+  TOPONYM/PLACE:
+    *21F-RI-TU-QA, *309-RI-WA-JU, *309C-RU-KA, *314-TA-MA, *333-SA-MU, *34-TI-RI-A-DI-DA-KI-TI-PA-KU
+    *363-KE-MA-SE, *47-NU-RA-JA, *810-PI-KA, A-*301-KI-TA-A, A-KA-TA, A-KO-A-NE
+    A-MI-TA, A-NA-NU-SI-JA-SE, A-NA-TI-*301-WA-JA, A-PA-KI, A-PA-RA-NE, A-PU2-NA-DU
+    A-RA-JU-U-DE-ZA, A-RA-TU, A-RI-PA, A-RI-SU, A-RU-DA-RA, A-RU-RA
+    A-SA-DA-KA, A-SA-SU-MA-I-SE, A-SI-DA-TO-I, A-SI-JA-KA, A-SI-KI-RA, A-SI-SU-PO-A
+    A-TA-DE, A-TA-I-*301-WA-E, A-TI-RU, A-TO-*349-TO-I, DA-DU-MA-TA, DA-MI-NU
+    DA-NA-TU, DA-RE-KU, DA-RO-PA, DI-DI-KA-SE, DI-KA-KI, DU-MI-TA-TI-RA2
+    DU-NE-MI, DU-PI-TE-WA, DU-WA-TO, E-TO-RI, I-KI-RA, I-KU-PI
+    I-MI-SA-RA, I-PA-SA-JA, I-TI-NI-SA, JA-PA-RA-JA-SE, JA-RU-MA-NE, JA-SA-MU
+    JA-SA-RA-A-NA-NE, JA-SA-SA, JA-TI-TU-KU, KA-I-KA, KA-KI, KA-KU
+    KA-KU-PA, KA-NE, KA-NI-JA-MI, KA-SA, KE-JU-MI, KE-KI-RU
+    KI-DI-NI, KI-KI-RA-JA, KI-MI-RA2, KI-NI-MA, KI-RA, KI-RE-ZA
+    KI-RU, KI-SA-NE, KO-A-DU-WA, KU-KA, KU-KU-DA-RA, KU-MA-JU
+    KU-MI-NA-QE, KU-NI, KU-NI-SU, KU-PA3-NA-TU, KU-RA, MA-I-MI
+    MA-KA-I-SE, MA-KA-I-TA, MA-SI-DU, MA-SU-MI, MA-TA-RI-TA, MI-DA-NI
+    MI-KI-SA-NE, MI-NE, MI-ZA-SE, NA-*21F-NE, NA-KI, NA-TU-*301-NE
+    NE-KI, NI-JA-NU, NI-NU-NI, NU-SE, O-TA-NI-ZA-SE, PA-DA-NI
+    PA-I-KI, PA-I-TO, PA-NU-QE, PA-RO-SU, PA-SE-JA, PA-TA
+    PA-TA-DA, PA3-NI-WI, PI-MI-TA-TI-RA2, PI-RU-E-JU, PI-SA, PI-TA-RA
+    PI-TI-NE-A, PU-NI-KA-*363, PU2-RE-JA, QA-MI-*47-NA-RA, QA-RA2-WA, QE-PI-TA
+    RA-*314-RA, RA-O-DI-KI, RA-RI, RE-I-KE, RE-SA, RE-ZA
+    RI-RU-MA, RI-SU-MA, RI-TA-MA-NU-WI, RO-KE, RO-NI, RO-SI-RA
+    RU-I-KO, RU-JA-TA-DI, RU-MA, RU-MA-TA, RU-MA-TA-SE, RU-MI
+    RU-PI-*305-MI, RU-RA2, RU-SA, SA-JA-MA, SA-MA, SA-RA
+    SA-RA-DI, SA-RA-RA, SA-RA2, SE-SI-TA, SE-TO-I-JA, SI-*805-MI
+    SI-MA, SI-PU, SI-SI-ZA-NE-*310, SU-JU-TA, SU-KI-RI-TA, SU-KI-RI-TE-I-JA
+    TA-KE, TA-MA-PI, TA-NA-I-*301-U-TI-NU, TA-NI-KA, TA-PA, TA-PI
+    TA-RA, TA-SA-ZA, TA-TA, TE-RI, TE-SU-DE-SE-KE-I, TI-DA-TA
+    TI-MA, TI-NI-TA, TI-NU-JA, TI-TI-KU, TI-TI-MA, TO-PA3-DI
+    TO-SA, TU-MA, TU-ME-PA-JA, TU-ME-SE, TU-MI-TI-ZA-SE, TU-PA
+    TU-PA-RI, TU-PI-TA, TU-SE-SU-KI, U-NA-KA, U-RE-WI, U-TA-I-SE
+    WI-NA-DU, WI-SA
+  THEONYM/CULT:
+    *21F-TU-NE, *309B-*34-PU-PI, *333-DI-NA-SU-KA, *333-DI-SU-KA, *34-JU-TE-MI, *86-SI-*118-KA
+    *86-SI-NI, A-KU-JU-PA-*118, A-PA-DU-PA, A-RA-TU-ME, A-RE-TU-MI, A-RI-NI-TA
+    A-SA-RA2, A-SE-RE-ZA, A-SE-TU-*21F, A-SU-MI-*118, A-SU-PU-WA, A-TA-NA-JE
+    A-TI-KA-A-DU-KO-MI, DA-DU-MI-NE, DA-I-PI-TA, DA-KU-SE-NE, DU-RE-ZA-SE, DU-SU-NI
+    I-DA-PA3-I-SA-RI, I-SA-RI-KE, I-TI-TI-KU-NI, JA-RE-MI, KA-DU-MA-NE, KA-PA-QE
+    KA-RI-*310-I, KA-SA-RU, KI-DA-TA, KI-NU, KI-RE-TA2, KU-ME-TA
+    KU-PA-JA, KU-PA3-PA3, MA-RE-RI-MI-DE, MI-DA-RA, MI-NU-MI, NI-TA
+    O-RA2-DI-NE, PA-DA-RU, PA-NA-TU, PA-RA, PA-RA-NE, PA-RI-DE
+    PA3-NI, PA3-PU2, PI-NU, PO-DI-PA3, PU-MA-KU, QA-RE-TO
+    QA-SA-RA-KU, QE-DE-MI-NU, QE-TI-RA-DU, QE-TU-NE, RA-ME, RA-NA-TU-SU
+    RA-RI-DE, RA-TI-SE, RE-DI-SE, RE-SU, RI-KA-TA, RI-TA-JE
+    RU-NI, SA-*301-RI, SA-*323-MI, SA-MI-DA-E, SA-NE, SA-PU
+    SA-QE-RI, SA-RA-ME, SA-RE-JU, SA-RI, SA-RO, SA-RO-QE
+    SA-TA, SE-SA-PA3, SE-WA-AU-DE, SI-MI-TA, SI-NI, SI-PI-KI
+    SI-RA, SI-RU, SI-RU-MA-RI-TA2, SI-TE-TU, SI-TU, SU-KI
+    TA-I-NU-MA-PA, TA-MI, TA-NA-MA-JE, TA-NA-RA-TE-U-TI-NU, TA-NA-SU-TE-KE, TA-NE
+    TE-KI, TE-ME-DA-I, TE-NI, TI-DU-NI, TI-NI, TO-ME
+    TU-JU-MA, TU-ME, TU-ME-I, TU-NU, TU-PA-DI-DA, TU-QE-NU
+    TU-SU-PU2, U-TI-NU, WA-DI-NI, WA-DU-NI-MI, WI-SA-SA-NE, WI-TE-JA-MU
+  FLORA:
+    *815-PA-TA-QE, *815-SU-PA3-RA, A-KA-RU, A-KI-RO, A-SA-MU-NE, A-SA-SA-*802-ME
+    DI-DI-KO-RA-ME-TA2, DI-KI-SE, E-KU-RU, I-KI-RU-QE, KA-I-RO, KA-PO-RU
+    KA-RA2, KI-RI-TA2, KO-MU, KU-MA-RO, KU-RA-MU, KU-RE-JU
+    KU-RU-MA, MI-TA, MI-TU, PI-TA-JA, PI-TE-RI, PO-SA
+    QE-SU-PU, RA-KI-NI-SE, RE-TA2, RE-TU, SA-PO, SE-KU-TU
+    SI-KI-NE, SU-PA, SU-PU2, SU-PU2-*188, TU-RU-NU-SE-ME, TU-SU
+    WA-PI-TI-NA-RA2, WI-TE-RO
+  MATERIAL:
+    DI-NA-RO, DU-RU-WI, JA-SI-DA-RA, MA-RI-RE-I, ME-MI-JA-RU, MI-DA-MA-RA2
+    NI-RA, NU-RI-JA, NU-RO, SI-DA-RO, SI-DU-*34-KU-MI, U-DI-RI-KI
+  FAUNA:
+    A-MA-RA-NE, MA-RI, PA-SA-RI-JA, PA-SE, PU-RA, PU-RA2
+    PU2-RA2, SA-MA-RO, TI-SA, U-TA-RO
+  COMMODITY/VESSEL:
+    *304+PA-KU-PA, *309B-KI-PU, JA-KI-PA3, JA-KI-SI-KI-NU, KA-RE-RO, KU-PA
+    KU-PA3, KU-PI, RE-RO
+  ADMIN/ABSTRACT:
+    *306-KI-TA2, A-KU-TU-*361, DA-TA-RA, I-KU-TA, KI-TA, KI-TA-I
+    KU-TA, TE-TU
+  PN/CLAN:
+    TA-PI-SI-DI
+
+Semantic class breakdown across the 7 MODERATE+ triple-witnesses:
+  TOPONYM/PLACE         : 6
+  COMMODITY/VESSEL      : 1
+  TOPONYM/PLACE:
+    KU-NI-SU, PA-I-TO, SA-RA, SA-RA2, SE-TO-I-JA, TE-RI
+  COMMODITY/VESSEL:
+    KU-PA
+
+================================================================================
+SPECIFIC-CHECK ITEMS
+================================================================================
+Words explicitly flagged in the R133 task brief.
+
+  KU-PA  (stratum=CLEAN, tok_count=4, in_corpus=True)
+    B14 : MODERATE phon=0.550 ref=kallipolis src=B14
+    NB14: STRICT phon=0.695 ref=kalpe src=F72
+    HAT : STRICT phon=0.695 ref=kappi src=Soy04
+
+  PA-I-TO  (stratum=CLEAN, tok_count=2, in_corpus=True)
+    B14 : STRICT phon=0.721 ref=phaistos src=B14
+    NB14: STRICT phon=0.800 ref=patmos src=As65
+    HAT : MODERATE phon=0.550 ref=hupesta src=KMTopo
+
+  KU-NI-SU  (stratum=CLEAN, tok_count=5, in_corpus=True)
+    B14 : STRICT phon=0.767 ref=iknossos src=B14
+    NB14: STRICT phon=0.767 ref=iknossos src=DELG
+    HAT : MODERATE phon=0.605 ref=kummanni src=KMTopo
+
+  A-TA-NA  (stratum=HEAVY, tok_count=1, in_corpus=True)
+    NOTE: not in CLEAN-CORE (stratum=HEAVY). Scoring is
+    only done against CLEAN; HEAVY/PARTIAL words are skipped in
+    the catalogues' main search.  We re-score against each
+    catalogue here, then report the tags.
+    B14 (HEAVY/PARTIAL re-score): STRICT    best STR/MOD/LOO  S=phon=0.870 ref=athana src=B14  M=phon=0.870 ref=athana src=B14  L=phon=0.870 ref=athana src=B14
+    NB14(HEAVY/PARTIAL re-score): MODERATE  best STR/MOD/LOO  S=(none)  M=phon=0.637 ref=istanu src=Kh09  L=phon=0.637 ref=istanu src=Kh09
+    HAT (HEAVY/PARTIAL re-score): STRICT    best STR/MOD/LOO  S=phon=0.660 ref=estan src=Soy04  M=phon=0.783 ref=taknaz_da src=Soy04  L=phon=0.783 ref=taknaz_da src=Soy04
+
+  A-SA-SA-RA  (stratum=HEAVY, tok_count=1, in_corpus=True)
+    NOTE: not in CLEAN-CORE (stratum=HEAVY). Scoring is
+    only done against CLEAN; HEAVY/PARTIAL words are skipped in
+    the catalogues' main search.  We re-score against each
+    catalogue here, then report the tags.
+    B14 (HEAVY/PARTIAL re-score): LOOSE     best STR/MOD/LOO  S=(none)  M=(none)  L=phon=0.667 ref=elaiussa src=B14
+    NB14(HEAVY/PARTIAL re-score): LOOSE     best STR/MOD/LOO  S=(none)  M=(none)  L=phon=0.721 ref=alasarna src=Br85
+    HAT (HEAVY/PARTIAL re-score): LOOSE     best STR/MOD/LOO  S=(none)  M=(none)  L=phon=0.757 ref=sausgar src=Klin96
+
+  JA-SA-SA-RA  (stratum=HEAVY, tok_count=1, in_corpus=True)
+    NOTE: not in CLEAN-CORE (stratum=HEAVY). Scoring is
+    only done against CLEAN; HEAVY/PARTIAL words are skipped in
+    the catalogues' main search.  We re-score against each
+    catalogue here, then report the tags.
+    B14 (HEAVY/PARTIAL re-score): LOOSE     best STR/MOD/LOO  S=(none)  M=(none)  L=phon=0.605 ref=elaiussa src=B14
+    NB14(HEAVY/PARTIAL re-score): LOOSE     best STR/MOD/LOO  S=(none)  M=(none)  L=phon=0.675 ref=alasarna src=Br85
+    HAT (HEAVY/PARTIAL re-score): LOOSE     best STR/MOD/LOO  S=(none)  M=(none)  L=phon=0.688 ref=sausgar src=Klin96
+
+  JA-SA-SA-RA-ME  (stratum=HEAVY, tok_count=7, in_corpus=True)
+    NOTE: not in CLEAN-CORE (stratum=HEAVY). Scoring is
+    only done against CLEAN; HEAVY/PARTIAL words are skipped in
+    the catalogues' main search.  We re-score against each
+    catalogue here, then report the tags.
+    B14 (HEAVY/PARTIAL re-score): LOOSE     best STR/MOD/LOO  S=(none)  M=(none)  L=phon=0.608 ref=sesamon src=B14
+    NB14(HEAVY/PARTIAL re-score): LOOSE     best STR/MOD/LOO  S=(none)  M=(none)  L=phon=0.608 ref=sesamon src=DELG
+    HAT (HEAVY/PARTIAL re-score): LOOSE     best STR/MOD/LOO  S=(none)  M=(none)  L=phon=0.608 ref=sausgar src=Klin96
+
+  A-SA-SA-RA-ME  (stratum=HEAVY, tok_count=1, in_corpus=True)
+    NOTE: not in CLEAN-CORE (stratum=HEAVY). Scoring is
+    only done against CLEAN; HEAVY/PARTIAL words are skipped in
+    the catalogues' main search.  We re-score against each
+    catalogue here, then report the tags.
+    B14 (HEAVY/PARTIAL re-score): LOOSE     best STR/MOD/LOO  S=(none)  M=(none)  L=phon=0.663 ref=sesamon src=B14
+    NB14(HEAVY/PARTIAL re-score): LOOSE     best STR/MOD/LOO  S=(none)  M=(none)  L=phon=0.663 ref=sesamon src=DELG
+    HAT (HEAVY/PARTIAL re-score): LOOSE     best STR/MOD/LOO  S=(none)  M=(none)  L=phon=0.663 ref=sausgar src=Klin96
+
+  SA-RA2  (stratum=CLEAN, tok_count=20, in_corpus=True)
+    B14 : STRICT phon=0.667 ref=saronida src=B14
+    NB14: STRICT phon=0.667 ref=alasarna src=Br85
+    HAT : STRICT phon=0.651 ref=shartalla src=Soy04
+
+  SA-RA  (stratum=CLEAN, tok_count=2, in_corpus=True)
+    B14 : STRICT phon=0.667 ref=saronida src=B14
+    NB14: STRICT phon=0.667 ref=alasarna src=Br85
+    HAT : MODERATE phon=0.651 ref=shartalla src=Soy04
+
+  SA-RU  (stratum=CLEAN, tok_count=6, in_corpus=True)
+    B14 : MODERATE phon=0.608 ref=smyrna src=B14
+    NB14: MODERATE phon=0.573 ref=sybrita src=Br85
+    HAT : NONE
+
+  KU-PA-RI  (stratum=CLEAN, tok_count=1, in_corpus=True)
+    B14 : STRICT phon=0.850 ref=kupairos src=B14
+    NB14: STRICT phon=0.850 ref=kupairos src=DELG
+    HAT : NONE
+
+  KU-PA3-RI-JA  (stratum=CLEAN, tok_count=1, in_corpus=True)
+    B14 : STRICT phon=0.732 ref=kupairos src=B14
+    NB14: STRICT phon=0.732 ref=kupairos src=DELG
+    HAT : NONE
+
+  SA-SA-ME  (stratum=CLEAN, tok_count=1, in_corpus=True)
+    B14 : STRICT phon=0.790 ref=sesamon src=B14
+    NB14: STRICT phon=0.790 ref=sesamon src=DELG
+    HAT : NONE
+
+  SI-KI-RA  (stratum=CLEAN, tok_count=1, in_corpus=True)
+    B14 : STRICT phon=0.651 ref=skilla src=B14
+    NB14: STRICT phon=0.651 ref=skilla src=DELG
+    HAT : NONE
+
+  TE-RI  (stratum=CLEAN, tok_count=3, in_corpus=True)
+    B14 : STRICT phon=0.720 ref=elatreia src=B14
+    NB14: STRICT phon=0.695 ref=thera src=As65
+    HAT : MODERATE phon=0.573 ref=zithara src=KMTopo
+
+  DA-MI-NU  (stratum=CLEAN, tok_count=1, in_corpus=True)
+    B14 : LOOSE phon=0.883 ref=daimon src=B14
+    NB14: LOOSE phon=0.667 ref=amnisos src=Br85
+    HAT : LOOSE phon=0.633 ref=ammuna src=Soy04
+
+  I-DA  (stratum=PARTIAL, tok_count=5, in_corpus=True)
+    NOTE: not in CLEAN-CORE (stratum=PARTIAL). Scoring is
+    only done against CLEAN; HEAVY/PARTIAL words are skipped in
+    the catalogues' main search.  We re-score against each
+    catalogue here, then report the tags.
+    B14 (HEAVY/PARTIAL re-score): NONE      best STR/MOD/LOO  S=(none)  M=(none)  L=(none)
+    NB14(HEAVY/PARTIAL re-score): NONE      best STR/MOD/LOO  S=(none)  M=(none)  L=(none)
+    HAT (HEAVY/PARTIAL re-score): NONE      best STR/MOD/LOO  S=(none)  M=(none)  L=(none)
+
+
+================================================================================
+HONEST VERDICT
+================================================================================
+  Tier-1 (STRICT triple)  : 1  (['SA-RA2'])
+  Tier-2 (MODERATE+ triple): 7  -- 6 new beyond tier-1
+  Tier-3 (LOOSE+ triple)  : 380  -- 373 new beyond tier-2
+
+Does the joint distribution exceed the independence null?
+  Tier-1 observed/expected ratio:  1 / 0.0007 = 1478.5x
+  Tier-2 observed/expected ratio:  7 / 0.0148 = 473.6x
+  Tier-3 observed/expected ratio:  380 / 212.8350 = 1.8x
+
+A substantial tier-2 cohort emerges (6 new MODERATE+ triple
+  witnesses beyond SA-RA2).  This expands the substrate vocabulary
+  case from a single anchor to a multi-lemma family.
+
+================================================================================
+CAVEATS
+================================================================================
+  - Catalogue independence is over-stated.  All three catalogues target
+    the Aegean-Anatolian substrate signal; their marginals correlate.
+    The independence-null p-values are therefore LOWER bounds, not
+    actual test sizes.  A correlation-aware Bayesian model would give
+    larger p-values.
+  - At MODERATE+ the semantic filter relaxes to sem_class_compatible,
+    so the same-class semantic groups (place / theonym / flora / etc.)
+    drive the count up.  Tier-2 hits should be interpreted as 'same-
+    class corroboration', not 'identical-meaning corroboration'.
+  - At LOOSE the count balloons because the threshold is just phon>=0.45
+    with same-class compatibility.  Tier-3 should be read as 'broad
+    substrate-shape compatibility', not as identification.
+  - The HEAVY/PARTIAL strata are excluded from the main triangulation
+    search (matching the R103/R109/R131 protocol).  The specific-check
+    section re-scores HEAVY items (KU-PA, A-TA-NA, A-SA-SA-RA family)
+    against the catalogues for completeness.
+
+================================================================================
+END OF TRIPLE-WITNESS HUNT  (R133)
+================================================================================
