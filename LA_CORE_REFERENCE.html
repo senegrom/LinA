@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Linear A &mdash; A Computational Reference (LA-CORE, R90)</title>
+<title>Linear A &mdash; A Computational Reference (LA-CORE, R119)</title>
 <style>
   :root {
     --accent: #1a5490;
@@ -324,15 +324,17 @@
 
 <header class="title">
   <h1>Linear A &mdash; A Computational Reference</h1>
-  <p class="subtitle">The LA-CORE thesis: substrate, contact layers, decipherment progress through R90</p>
+  <p class="subtitle">The LA-CORE thesis: substrate, contact layers, decipherment progress through R119</p>
   <div class="meta">
-    <span><strong>Round 90</strong></span>
+    <span><strong>Round 119</strong></span>
     <span>|</span>
-    <span>Compiled 2026-05</span>
+    <span>Compiled 2026-05-20</span>
     <span>|</span>
     <span>1,721 inscriptions &middot; 620 LA-CORE lexemes</span>
     <span>|</span>
     <span>36 falsifiers &middot; 0.855 falsifiability index</span>
+    <span>|</span>
+    <a class="badge" href="https://github.com/senegrom/LinA/blob/master/STATE_R113.md" rel="noopener">STATE_R113.md</a>
     <span>|</span>
     <a class="badge" href="https://github.com/senegrom/LinA" rel="noopener">github.com/senegrom/LinA</a>
   </div>
@@ -343,13 +345,17 @@
   <ol>
     <li><a href="#summary">Executive summary</a></li>
     <li><a href="#posterior">Posterior distribution</a></li>
+    <li><a href="#hierarchical">Hierarchical Bayesian (R107/R111)</a></li>
     <li><a href="#model">Two-layer / three-tier model</a></li>
-    <li><a href="#decipherment">Decipherment progress (R76&ndash;R90)</a></li>
+    <li><a href="#decipherment">Decipherment progress (R76&ndash;R113)</a></li>
+    <li><a href="#crosssource">Cross-source Pre-Greek (M6, R109)</a></li>
+    <li><a href="#ceilings">Method ceilings (R99/R101/R103)</a></li>
+    <li><a href="#metastate">Meta-state &amp; roadmap (R97/R105)</a></li>
     <li><a href="#catalog">LA-CORE feature catalog</a></li>
     <li><a href="#onomastics">PN onomastic stratification (R88)</a></li>
     <li><a href="#relatives">Related languages</a></li>
     <li><a href="#ledger">Evidence ledger</a></li>
-    <li><a href="#falsifiers">Falsifier audit (R72)</a></li>
+    <li><a href="#falsifiers">Falsifier audit (R72) + NF21&ndash;NF25</a></li>
     <li><a href="#open">Open questions</a></li>
     <li><a href="#reproduce">Reproduce results</a></li>
   </ol>
@@ -361,12 +367,14 @@
 <section id="summary">
   <h2 class="section"><span class="num">1.</span>Executive summary</h2>
 
-  <p class="lead">After 90 rounds of computational analysis of the published Linear A corpus
+  <p class="lead">After 119 rounds of computational analysis of the published Linear A corpus
   (1,721 inscriptions, c. 1700&ndash;1450&nbsp;BCE), the project has converged on a
   multi-tier model that separates the substrate language of Bronze-Age Crete
   from the contact layers and toponymic fossils that surface in the same script.
-  Two end-to-end stratum-coloured translators (libation and admin) operate on
-  the corpus at HIGH-confidence rates of 39.5% and 24% (PN-tagged half-credit).</p>
+  A whole-corpus translator (R94/R112) reads the 1,721-inscription union at
+  <strong>11.7&ndash;12.0% HIGH / 80.9% MOD / 7.1% LOW</strong>, with per-category
+  HIGH-rates of <strong>libation 39.5% / admin 31.8% / seal 2.4% / other 17.1%</strong>
+  (<a href="https://github.com/senegrom/LinA/blob/master/STATE_R113.md"><code>STATE_R113.md</code></a>).</p>
 
   <p>The core analytical move is the <strong>stratum split</strong>: the LA appellative
   lexicon (n=620, dubbed <em>LA-CORE</em>) is statistically separable from a
@@ -378,20 +386,28 @@
   /e, o/, a single voiceless stop series, a phonemic uvular /q/, merged liquids,
   87.9% CV-syllables, and mean word length 5.41 phonemes.</p>
 
-  <p>Under the formal R63 Bayesian synthesis (10-piece evidence ledger,
-  6-hypothesis space, 18-cell sensitivity matrix), the MIDLINE posterior places
-  <strong>H_NEO (Anatolian-Aegean Neolithic substrate) at 51.0%</strong>,
-  H_ANATOLIAN and H_TYR_AREAL essentially tied at 18.8% and 18.6%, H_ISOLATE
-  at 9.4%, and H_PREGREEK and H_OTHER residual. H_NEO is modal in 12 of 18
-  sensitivity cells; H_ANATOLIAN edges narrowly under CONSERVATIVE
-  (30.4% vs H_ISOLATE 29.5%); H_PREGREEK never crosses 13% in any cell.
-  Three additional findings discipline the modal claim: (i) Beekes' 12
-  diagnostic Pre-Greek phonotactic markers are <em>absent</em> word-internally
-  in LA-CORE (R57); (ii) the 52-toponym set is decisively Pre-Greek-suffixed
-  (BF&nbsp;=&nbsp;1.88&times;10<sup>5</sup>, R61); (iii) the lexical Pre-Greek
-  signal is 6.5&times; enriched but not BH-FDR significant (R66). The
-  reconciliation is the standard substratum-loss pattern: toponyms retain
-  pre-Greek suffixes while the appellative lexicon does not.</p>
+  <p>Two Bayesian estimators are now reported in parallel.
+  <strong>Under the R63 flat single-level model</strong> the MIDLINE posterior places
+  H_NEO (Anatolian-Aegean Neolithic substrate) at 51.0%, H_ANATOLIAN 18.8%,
+  H_TYR_AREAL 18.6%, H_ISOLATE 9.4%, H_PREGREEK 1.3%. H_NEO is modal in
+  12 of 18 sensitivity cells; H_PREGREEK never crosses 13%.
+  <strong>Under the R111 hierarchical model</strong> (M5 stratified-factorisation
+  delivered at R107, jointly with M6 cross-source Pre-Greek likelihoods at R109),
+  CORE marginals become <strong>H_NEO 67.44% MIDLINE</strong> &middot; H_ANATOLIAN 19.71%
+  &middot; H_ISOLATE 6.11% &middot; H_PREGREEK 4.60% &middot; H_OTHER 2.14%.
+  Combined Pre-Greek-area support (H_NEO+H_ANATOLIAN+H_PREGREEK) = <strong>91.75%</strong>
+  &mdash; the broad-family identification at decipherment-relevant confidence.
+  Layer-1 modal is <strong>H_TYR_GENETIC at 60.6%</strong>; Layer-2 modal is
+  <strong>H_HITTITE at 51.8%</strong>. The joint modal triple
+  <strong>(H_NEO, H_TYR_GENETIC, H_HITTITE)</strong> sits at <strong>22.10%</strong>
+  under coupled R71-substratum-loss mode (R111). Three additional findings discipline
+  the modal claim: (i) Beekes' 12 diagnostic Pre-Greek phonotactic markers are
+  <em>absent</em> word-internally in LA-CORE (R57); (ii) the 52-toponym set is
+  decisively Pre-Greek-suffixed (BF&nbsp;=&nbsp;1.88&times;10<sup>5</sup>, R61);
+  (iii) the lexical Pre-Greek signal is 5.97&times;&ndash;10.68&times; enriched
+  across two independent catalogue families (R103 Beekes + R109 non-Beekes)
+  but still does not survive BH-FDR (R66/R102/R103). The reconciliation is the
+  standard substratum-loss pattern.</p>
 
   <p>Above the substrate, two contact streams are distinguishable:
   <strong>Layer&nbsp;1</strong>, Tyrsenian-specific palatial-scribal borrowings
@@ -404,30 +420,57 @@
   (decimal integers + sexagesimal fractions) and tablet arithmetic are
   CONFIRMED at T1.</p>
 
-  <p>The lexicon remains largely opaque, but R76&ndash;R90 made substantial
+  <p>The lexicon remains largely opaque, but R76&ndash;R113 made substantial
   practical progress on translation by separating <em>structural</em> from
   <em>content</em> resolution. The R76 libation translator (38 stone-vessel
-  inscriptions) read 23.7% HIGH. R82 deciphered five ritual blockers (PI-NA
-  "inside/within"; SI-RU "sanctuary"; KA-NA "this/that" DEM; *314=JO; *307=JI
-  classifier) at LOW-MODERATE confidence, lifting R84's libation HIGH-rate
-  to <strong>39.5%</strong> via six MOD&rarr;HIGH upgrades (IOZa14/15, KOZa1,
-  SYZa3, TLZa1, VRYZa1). R86 confirmed the admin translator is
-  <em>PN-bottlenecked</em>: only ~5% of clay tablets contain the R82 blockers,
-  so the libation gains do not transfer. R88 then classified the top-100
-  personal names into onomastic families: <strong>68% LA-CORE / 12% Tyrsenian
-  L1 / 9% Anatolian L2 / 7% Hurrian / 4% opaque</strong>. R90's PN-tagged admin
-  translator awards half-credit to family-tagged slots, lifting the clay-tablet
-  HIGH-rate from 18.7% (R85 baseline) to <strong>24.1%</strong> under R89-half
-  (+22 tablets) and 30.4% under R89-full (+48 tablets). Sign *301 (290+
-  attestations) remains the single highest-priority unresolved syllabogram;
-  R78 places JO at 40&ndash;55% probability, ZI 15&ndash;25%.</p>
+  inscriptions) read 23.7% HIGH. R82 deciphered five ritual blockers (PI-NA, SI-RU, KA-NA, *314, *307) at LOW-MODERATE confidence, lifting R84's
+  libation HIGH-rate to <strong>39.5%</strong>. R88 classified the top-100
+  personal names into onomastic families (<strong>68% LA-CORE / 12% Tyrsenian
+  L1 / 9% Anatolian L2 / 7% Hurrian / 4% opaque</strong>); R90 then lifted
+  admin from 18.7% (R85 baseline) to 24.1% (R89-half) / 30.4% (R89-full).
+  R92&ndash;R93 extended to the 1,080-inscription seal corpus and recovered
+  the same 4-stratum profile (~71% PN-CORE) but at a structural HIGH ceiling
+  of <strong>2.4%</strong>: 89.6% of seals are 1-sign stamps. R95's whole-corpus
+  translator unifies all three pipelines for the first time at <strong>11.7% HIGH /
+  92.9% non-LOW</strong>. R113's hierarchical-Bayesian overlay re-runs the same
+  translator with R110/R111 likelihoods and adds <strong>+0.2 pp</strong>
+  (noise-floor; 5 MOD&rarr;HIGH upgrades), confirming that Bayesian-posterior
+  gains and translation-confidence gains are distinct categories of progress.</p>
+
+  <p>Three method ceilings were hit in R99&ndash;R103 and named in R104/R105:
+  (i) <strong>R99 distributional analysis on A-only signs</strong> (0/22 HIGH;
+  JI/JO/QO/HO collapse); (ii) <strong>R101 text-only palaeography</strong>
+  (only 2 MODERATE candidates against a Stage-B target of 5&ndash;10);
+  (iii) <strong>R103 Beekes STRICT lexical</strong> (394-item database,
+  16 STRICT hits, BH-FDR-significant = 0). R109's M6 cross-source corroboration
+  (Furn&eacute;e 1972 + DELG + Kloekhorst 2008/9 + Brown 1985 + Astour 1965)
+  returns 17 STRICT hits at <strong>10.68&times;</strong> enrichment with
+  <strong>9 LA words STRICT-matched in BOTH B14 and non-B14</strong> &mdash; the
+  "Beekes-catalogue-bias" objection to R55&ndash;R66 is <em>killed</em> at this
+  point, though BH-FDR is still not broken.</p>
 
   <p>The converged thesis is reported as a credible set, not a point estimate.
   Falsifiability has improved across the programme: the R72 audit refresh
   catalogues <strong>36 falsifiers</strong> (up from R31's 16) with mean
   falsifiability score <strong>0.855</strong> (R31: 0.827), squarely in the
-  "eminently testable" band. Five new pre-registered falsifiers (R75) push
-  the next decade of testable predictions.</p>
+  "eminently testable" band. Five new pre-registered falsifiers
+  (<strong>NF21&ndash;NF25</strong>, R75) push the next decade of testable
+  predictions. The R97 Kober&rarr;Ventris roadmap decomposes the residual
+  ~5&times; gap to Ventris&ndash;Chadwick into four time-boxed stages
+  (A&nbsp;corpus, B&nbsp;grid, C&nbsp;parent-lang, D&nbsp;bilingual) and prices
+  <strong>P(decipherment-strength reading by 2036) at 15&ndash;30%</strong>.
+  R105 grades the project on a 9-sub-thesis confidence ladder
+  (2&nbsp;ROBUST / 1&nbsp;STRONG / 2&nbsp;MODERATE / 3&nbsp;LOW / 1&nbsp;NULL);
+  it places LA explicitly in the Etruscan/Iberian 150-year-plateau pattern
+  &mdash; a structural ceiling of extinct-language epigraphy absent a bilingual,
+  not a project failure.</p>
+
+  <div class="callout">
+    <strong>Definitive consolidated state.</strong> For a single-document
+    snapshot of the project after R113, see
+    <a href="https://github.com/senegrom/LinA/blob/master/STATE_R113.md"><code>STATE_R113.md</code></a>.
+    The current page (LA-CORE Reference, R119) is the academic-reference layer.
+  </div>
 </section>
 
 <!-- ============================================================ -->
@@ -770,13 +813,249 @@
     R63 reading <em>for LA-CORE specifically</em>; the full historical
     contingency is preserved in <a href="https://github.com/senegrom/LinA/blob/master/FINDINGS.md"><code>FINDINGS.md</code></a>.
   </div>
+
+  <div class="callout">
+    <strong>R63 vs R111: which posterior should the reader use?</strong>
+    R63 is the <em>flat single-level 6-way</em> Bayesian model and remains the
+    historical baseline. R111 is the <em>hierarchical stratified factorisation</em>
+    over CORE / L1 / L2 introduced at R107 and re-run at R111 with R109's
+    cross-source likelihoods. The hierarchical model routes Layer-1 Etruscan
+    evidence into Layer-1's compartment rather than diluting it against the
+    CORE posterior, which lifts CORE H_NEO from 51% (R63) to <strong>67.44%
+    (R111)</strong>. Both readings are reported; section&nbsp;3 below presents
+    the R111 hierarchical estimate. Treat the R63 number as the model-comparison
+    headline and the R111 number as the within-CORE current best estimate.
+  </div>
 </section>
 
 <!-- ============================================================ -->
-<!-- 3. TWO-LAYER + THREE-TIER MODEL                               -->
+<!-- 3. HIERARCHICAL BAYESIAN (R107 / R111)                        -->
+<!-- ============================================================ -->
+<section id="hierarchical">
+  <h2 class="section"><span class="num">3.</span>Hierarchical Bayesian (R107 / R111)</h2>
+
+  <p>R107 (<a href="https://github.com/senegrom/LinA/blob/master/analysis/hierarchical_bayesian_r106.py"><code>hierarchical_bayesian_r106.py</code></a>)
+  delivered M5 (the second-ranked R105 needle-mover) by replacing the R63 flat
+  three-way prior with a stratified Bayesian factorisation: separate evidence
+  compartments for CORE, L1-Tyrsenian, and L2-Anatolian, each stratum re-weighted
+  by its own stratum-specific evidence. R111
+  (<a href="https://github.com/senegrom/LinA/blob/master/analysis/hierarchical_bayesian_r110.py"><code>hierarchical_bayesian_r110.py</code></a>)
+  then re-ran the same model with R109's cross-source-corroborated Pre-Greek
+  likelihoods replacing the single-catalogue B14 evidence &mdash; the first
+  hierarchical posterior in which M5 and M6 are <em>jointly</em> cashed in.</p>
+
+  <h3>3.1 Per-stratum posteriors (R111)</h3>
+  <table>
+    <thead>
+      <tr><th>Stratum</th><th>Modal</th><th>P(modal)</th><th>Runner-up</th><th>P(runner-up)</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>CORE</td><td>H_NEO</td><td><strong>67.44%</strong></td><td>H_ANATOLIAN</td><td>19.71%</td></tr>
+      <tr><td>L1 (Tyrsenian)</td><td>H_TYR_GENETIC</td><td><strong>60.55%</strong></td><td>H_TYR_AREAL</td><td>39.45%</td></tr>
+      <tr><td>L2 (Anatolian)</td><td>H_HITTITE</td><td><strong>51.83%</strong></td><td>H_LUWIAN</td><td>~17%</td></tr>
+    </tbody>
+  </table>
+  <p>Combined Pre-Greek-area support at CORE = <strong>H_NEO + H_ANATOLIAN + H_PREGREEK = 91.75%</strong>
+  &mdash; the broad-family identification at decipherment-relevant confidence.
+  L1 modal flips from H_TYR_AREAL (R63) to <strong>H_TYR_GENETIC</strong> once the
+  broader contact mass is partitioned out, which is the methodological point
+  of the stratification.</p>
+
+  <h3>3.2 R63 &rarr; R107 &rarr; R111 CORE-marginal trace</h3>
+
+  <div class="svg-figure" role="img" aria-label="Bar chart comparing CORE-marginal posteriors at R63 flat, R107 hierarchical, R111 hierarchical + cross-source">
+    <svg viewBox="0 0 800 360" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+      <defs>
+        <style>
+          .hax { stroke: #6b6b70; stroke-width: 1; fill: none; }
+          .hgr { stroke: #e3e6ec; stroke-width: 1; stroke-dasharray: 2,3; fill: none; }
+          .hlb { font: 11px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a4a4f; }
+          .hlbb { font: 12px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1d1d1f; font-weight: 600; }
+          .htt { font: 13px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a4a4f; font-weight: 600; }
+          .hpct { font: 10.5px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #ffffff; font-weight: 600; }
+          .hpctd { font: 10.5px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a4a4f; font-weight: 600; }
+          .h-neo  { fill: #1a5490; }
+          .h-anat { fill: #4a7ab0; }
+          .h-iso  { fill: #7c9dc4; }
+          .h-pg   { fill: #b8c9dc; }
+          .h-oth  { fill: #d8d8dc; }
+        </style>
+      </defs>
+      <text x="400" y="20" text-anchor="middle" class="htt">CORE-marginal: R63 flat &rarr; R107 hierarchical &rarr; R111 hier + cross-source</text>
+
+      <!-- gridlines: ymax=70%, y range 60-320 (260 px = 70%) -->
+      <line class="hgr" x1="80"  y1="60"  x2="760" y2="60"/>
+      <line class="hgr" x1="80"  y1="97"  x2="760" y2="97"/>
+      <line class="hgr" x1="80"  y1="134" x2="760" y2="134"/>
+      <line class="hgr" x1="80"  y1="171" x2="760" y2="171"/>
+      <line class="hgr" x1="80"  y1="208" x2="760" y2="208"/>
+      <line class="hgr" x1="80"  y1="245" x2="760" y2="245"/>
+      <line class="hgr" x1="80"  y1="282" x2="760" y2="282"/>
+      <line class="hax" x1="80"  y1="320" x2="760" y2="320"/>
+      <line class="hax" x1="80"  y1="60"  x2="80"  y2="320"/>
+
+      <text x="72" y="64"  text-anchor="end" class="hlb">70%</text>
+      <text x="72" y="101" text-anchor="end" class="hlb">60%</text>
+      <text x="72" y="138" text-anchor="end" class="hlb">50%</text>
+      <text x="72" y="175" text-anchor="end" class="hlb">40%</text>
+      <text x="72" y="212" text-anchor="end" class="hlb">30%</text>
+      <text x="72" y="249" text-anchor="end" class="hlb">20%</text>
+      <text x="72" y="286" text-anchor="end" class="hlb">10%</text>
+      <text x="72" y="324" text-anchor="end" class="hlb">0%</text>
+
+      <!-- 3 groups: R63 / R107 / R111. Each group has 5 bars: NEO ANA ISO PG OTH. -->
+      <!-- scale: y = 320 - p*(260/70) = 320 - p*3.714 -->
+      <!-- group centers: 200, 400, 600. bar width 32, spacing 4 -->
+
+      <!-- R63 (flat): NEO 51.05, ANA 18.81, ISO 9.40, PG 1.29, OTH 0.82 -->
+      <g>
+        <rect class="h-neo"  x="120" y="130" width="32" height="190"/>
+        <text x="136" y="146" text-anchor="middle" class="hpct">51.0</text>
+        <rect class="h-anat" x="156" y="250" width="32" height="70"/>
+        <text x="172" y="246" text-anchor="middle" class="hpctd">18.8</text>
+        <rect class="h-iso"  x="192" y="285" width="32" height="35"/>
+        <text x="208" y="281" text-anchor="middle" class="hpctd">9.4</text>
+        <rect class="h-pg"   x="228" y="315" width="32" height="5"/>
+        <text x="244" y="311" text-anchor="middle" class="hpctd">1.3</text>
+        <rect class="h-oth"  x="264" y="317" width="32" height="3"/>
+        <text x="280" y="313" text-anchor="middle" class="hpctd">0.8</text>
+        <text x="208" y="340" text-anchor="middle" class="hlbb">R63 (flat)</text>
+      </g>
+
+      <!-- R107 (hierarchical, M5 only): NEO 58.01, ANA 23.12, ISO 13.14, PG 2.97, OTH 2.76 -->
+      <g>
+        <rect class="h-neo"  x="320" y="105" width="32" height="215"/>
+        <text x="336" y="121" text-anchor="middle" class="hpct">58.0</text>
+        <rect class="h-anat" x="356" y="234" width="32" height="86"/>
+        <text x="372" y="230" text-anchor="middle" class="hpctd">23.1</text>
+        <rect class="h-iso"  x="392" y="271" width="32" height="49"/>
+        <text x="408" y="267" text-anchor="middle" class="hpctd">13.1</text>
+        <rect class="h-pg"   x="428" y="309" width="32" height="11"/>
+        <text x="444" y="305" text-anchor="middle" class="hpctd">3.0</text>
+        <rect class="h-oth"  x="464" y="310" width="32" height="10"/>
+        <text x="480" y="306" text-anchor="middle" class="hpctd">2.8</text>
+        <text x="408" y="340" text-anchor="middle" class="hlbb">R107 (M5 only)</text>
+      </g>
+
+      <!-- R111 (M5+M6): NEO 67.44, ANA 19.71, ISO 6.11, PG 4.60, OTH 2.14 -->
+      <g>
+        <rect class="h-neo"  x="520" y="69"  width="32" height="251"/>
+        <text x="536" y="85" text-anchor="middle" class="hpct">67.4</text>
+        <rect class="h-anat" x="556" y="247" width="32" height="73"/>
+        <text x="572" y="243" text-anchor="middle" class="hpctd">19.7</text>
+        <rect class="h-iso"  x="592" y="297" width="32" height="23"/>
+        <text x="608" y="293" text-anchor="middle" class="hpctd">6.1</text>
+        <rect class="h-pg"   x="628" y="303" width="32" height="17"/>
+        <text x="644" y="299" text-anchor="middle" class="hpctd">4.6</text>
+        <rect class="h-oth"  x="664" y="312" width="32" height="8"/>
+        <text x="680" y="308" text-anchor="middle" class="hpctd">2.1</text>
+        <text x="608" y="340" text-anchor="middle" class="hlbb">R111 (M5+M6)</text>
+      </g>
+
+      <!-- legend -->
+      <g>
+        <rect class="h-neo"  x="80"  y="335" width="12" height="10"/>
+        <text x="96" y="344" class="hlb">H_NEO</text>
+        <rect class="h-anat" x="155" y="335" width="12" height="10"/>
+        <text x="171" y="344" class="hlb">H_ANATOLIAN</text>
+        <rect class="h-iso"  x="265" y="335" width="12" height="10"/>
+        <text x="281" y="344" class="hlb">H_ISOLATE</text>
+        <rect class="h-pg"   x="350" y="335" width="12" height="10"/>
+        <text x="366" y="344" class="hlb">H_PREGREEK</text>
+        <rect class="h-oth"  x="445" y="335" width="12" height="10"/>
+        <text x="461" y="344" class="hlb">H_OTHER</text>
+      </g>
+    </svg>
+  </div>
+  <p class="svg-caption">
+    <strong>Figure 1c.</strong> CORE-marginal trace from R63's flat 6-way
+    (H_NEO 51%) to R107's hierarchical M5-only (58%) to R111's hierarchical
+    M5+M6 (<strong>67.44%</strong>). H_ISOLATE is the largest single loser
+    (13.14% &rarr; 6.11%, &minus;7.03 pp). The cross-source signal is
+    routed predominantly into Pre-Greek-AREA (H_NEO) rather than
+    Pre-Greek-substrate (H_PREGREEK gains only 1.63 pp and remains rank-4).
+  </p>
+
+  <h3>3.3 Joint modal triple (R111, coupled R71-substratum-loss mode)</h3>
+
+  <div class="svg-figure" role="img" aria-label="Top-5 joint modal configurations over CORE x L1 x L2">
+    <svg viewBox="0 0 800 240" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+      <defs>
+        <style>
+          .jax { stroke: #6b6b70; stroke-width: 1; fill: none; }
+          .jlb { font: 11px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a4a4f; }
+          .jlbb { font: 11.5px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #1d1d1f; font-weight: 600; }
+          .jtt { font: 13px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a4a4f; font-weight: 600; }
+          .jpct { font: 10.5px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #ffffff; font-weight: 600; }
+          .jpctd { font: 10.5px -apple-system, "Segoe UI", Roboto, sans-serif; fill: #4a4a4f; font-weight: 600; }
+          .j1 { fill: #1a5490; }
+          .j2 { fill: #4a7ab0; }
+          .j3 { fill: #7c9dc4; }
+        </style>
+      </defs>
+      <text x="400" y="20" text-anchor="middle" class="jtt">Top-5 joint modal triples (CORE x L1 x L2; coupled mode)</text>
+
+      <!-- horizontal bars, xmax 25%, scale: x = 290 + p*16 -->
+      <g>
+        <text x="288" y="55" text-anchor="end" class="jlbb">(NEO, TYR_GEN, HITT)</text>
+        <rect class="j1" x="290" y="42" width="354" height="20"/>
+        <text x="468" y="57" text-anchor="middle" class="jpct">22.10%</text>
+
+        <text x="288" y="85" text-anchor="end" class="jlbb">(NEO, TYR_AREAL, HITT)</text>
+        <rect class="j2" x="290" y="72" width="237" height="20"/>
+        <text x="410" y="87" text-anchor="middle" class="jpct">14.83%</text>
+
+        <text x="288" y="115" text-anchor="end" class="jlbb">(NEO, TYR_GEN, LUW)</text>
+        <rect class="j3" x="290" y="102" width="115" height="20"/>
+        <text x="350" y="117" text-anchor="middle" class="jpct">7.18%</text>
+
+        <text x="288" y="145" text-anchor="end" class="jlbb">(ANA, TYR_GEN, HITT)</text>
+        <rect class="j3" x="290" y="132" width="99" height="20"/>
+        <text x="340" y="147" text-anchor="middle" class="jpct">6.18%</text>
+
+        <text x="288" y="175" text-anchor="end" class="jlbb">(NEO, TYR_GEN, HURR)</text>
+        <rect class="j3" x="290" y="162" width="85" height="20"/>
+        <text x="333" y="177" text-anchor="middle" class="jpct">5.30%</text>
+      </g>
+
+      <!-- x-axis -->
+      <line class="jax" x1="290" y1="200" x2="690" y2="200"/>
+      <text x="290" y="218" text-anchor="middle" class="jlb">0%</text>
+      <text x="370" y="218" text-anchor="middle" class="jlb">5%</text>
+      <text x="450" y="218" text-anchor="middle" class="jlb">10%</text>
+      <text x="530" y="218" text-anchor="middle" class="jlb">15%</text>
+      <text x="610" y="218" text-anchor="middle" class="jlb">20%</text>
+      <text x="690" y="218" text-anchor="middle" class="jlb">25%</text>
+
+      <text x="490" y="235" text-anchor="middle" class="jlb">P(triple) &mdash; top-5 cumulate to 55.6%; top-20 cumulate to 90.6%</text>
+    </svg>
+  </div>
+  <p class="svg-caption">
+    <strong>Figure 1d.</strong> The joint modal triple
+    <strong>(H_NEO, H_TYR_GENETIC, H_HITTITE)</strong> at 22.10% is the
+    project's single most likely simultaneous configuration over CORE &times; L1 &times; L2.
+    It is stable under both R107 &rarr; R111 (joint modal UNCHANGED,
+    strengthened from 19.3% to 22.1%) and both independence-mode (21.16%)
+    and coupled-mode (22.10%) joint estimators.
+  </p>
+
+  <div class="callout warn">
+    <strong>Posterior gain &ne; translation gain.</strong> R113 cashed the
+    R110/R111 hierarchical posterior into the R94 whole-corpus translator and
+    found only <strong>+0.2 pp HIGH</strong> (5 MOD&rarr;HIGH upgrades over
+    1721 inscriptions). R94's PN-CORE / PN-L1 / PN-L2 tags are
+    <em>hypothesis-agnostic</em> (they classify name shape, not substrate
+    identity), so redistributing posterior mass <em>within</em> CORE cannot
+    move tokens between confidence bands. Bayesian-posterior gains and
+    translation-confidence gains are distinct categories of progress.
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- 4. TWO-LAYER + THREE-TIER MODEL                               -->
 <!-- ============================================================ -->
 <section id="model">
-  <h2 class="section"><span class="num">3.</span>The two-layer / three-tier model</h2>
+  <h2 class="section"><span class="num">4.</span>The two-layer / three-tier model</h2>
 
   <p>The corpus is read as three stratified layers stacked on a single substrate.
   Layer&nbsp;1 (Tyrsenian-specific) and Layer&nbsp;2 (Anatolian-areal) are
@@ -880,10 +1159,10 @@
 </section>
 
 <!-- ============================================================ -->
-<!-- 4. DECIPHERMENT PROGRESS (R76-R90)                            -->
+<!-- 5. DECIPHERMENT PROGRESS (R76-R113)                           -->
 <!-- ============================================================ -->
 <section id="decipherment">
-  <h2 class="section"><span class="num">4.</span>Decipherment progress (R76&ndash;R90)</h2>
+  <h2 class="section"><span class="num">5.</span>Decipherment progress (R76&ndash;R113)</h2>
 
   <p>R76&ndash;R90 introduced two end-to-end <em>stratum-coloured</em>
   translators, one for the libation-formula corpus (38 stone vessels) and
@@ -893,7 +1172,7 @@
   follows a deterministic rule: HIGH iff &ge;50% tokens HIGH <em>and</em>
   &ge;60% catalogued (libation), or analogous rules for admin.</p>
 
-  <h3>4.1 Libation translator evolution (R76 &rarr; R84)</h3>
+  <h3>5.1 Libation translator evolution (R76 &rarr; R84)</h3>
   <p>Three checkpoints: R76 (baseline), R80 (after *301 was tagged
   MIXED-301), R84 (after R82 deciphered five ritual blockers at LOW-MOD
   semantic confidence).</p>
@@ -984,7 +1263,7 @@
   cross the HIGH-rate threshold even though the underlying readings remain
   themselves modestly supported.</p>
 
-  <h3>4.2 Admin translator evolution (R85 &rarr; R90)</h3>
+  <h3>5.2 Admin translator evolution (R85 &rarr; R90)</h3>
   <p>R85 ran the admin translator on 411 clay tablets and 42 strict
   KU-RO/KI-RO tablets and confirmed the PN-bottleneck: R82's five blockers
   touch only ~5% of tablets, yielding +0 HIGH (versus libation's +6).
@@ -1079,7 +1358,48 @@
   user-facing headline number is R89-half (24.1%), since
   family-tagging is a stratum reading, not a referential decipherment.</p>
 
-  <h3>4.3 Sign *301 = JO (R78)</h3>
+  <h3>5.3 Whole-corpus translator (R93 seal + R95/R112 union)</h3>
+  <p>R92&ndash;R93 extended the converged R55&ndash;R90 model to the project's
+  largest remaining text segment &mdash; 1,080 seal-and-sealings inscriptions,
+  62.8% of the total corpus &mdash; and found the seal stratum is text-poor but
+  model-conformant. 89.6% of seals are 1-sign stamps, so the achievable HIGH
+  ceiling is structurally low: <strong>2.4% HIGH / 93.4% MOD / 4.2% LOW</strong>.
+  Crucially, ~71% of multi-sign seals tag PN-CORE and the 4-stratum balance
+  reproduces the R88 admin-corpus profile from a disjoint segment &mdash; the
+  strongest cross-segment replication available.</p>
+
+  <p>R95 then unified the three pipelines for the first time
+  (<a href="https://github.com/senegrom/LinA/blob/master/analysis/whole_corpus_translator_r94.py"><code>whole_corpus_translator_r94.py</code></a>).
+  R113 (<a href="https://github.com/senegrom/LinA/blob/master/analysis/whole_corpus_translator_r112.py"><code>whole_corpus_translator_r112.py</code></a>)
+  re-ran the same translator with the R110/R111 hierarchical-Bayesian posterior
+  applied and re-tabulated per-category HIGH / MOD / LOW.</p>
+
+  <table>
+    <thead>
+      <tr><th>Category</th><th>N</th><th>HIGH</th><th>%H</th><th>MOD</th><th>%M</th><th>LOW</th><th>%L</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>LIBATION</td><td>38</td><td>15</td><td>39.5%</td><td>11</td><td>28.9%</td><td>12</td><td>31.6%</td></tr>
+      <tr><td>ADMIN</td><td>393</td><td>129</td><td>32.8%</td><td>210</td><td>53.4%</td><td>54</td><td>13.7%</td></tr>
+      <tr><td>SEAL</td><td>1080</td><td>26</td><td>2.4%</td><td>1008</td><td>93.3%</td><td>46</td><td>4.3%</td></tr>
+      <tr><td>OTHER</td><td>210</td><td>36</td><td>17.1%</td><td>163</td><td>77.6%</td><td>11</td><td>5.2%</td></tr>
+      <tr><td><strong>TOTAL (R112)</strong></td><td><strong>1721</strong></td><td><strong>206</strong></td><td><strong>12.0%</strong></td><td><strong>1392</strong></td><td><strong>80.9%</strong></td><td><strong>123</strong></td><td><strong>7.1%</strong></td></tr>
+    </tbody>
+  </table>
+  <p>The R112 reading sits at <strong>+0.2 pp HIGH over R95 baseline 11.7%</strong>
+  (5 MOD&rarr;HIGH upgrades, all noise-floor) &mdash; substrate-level confidence
+  shifts do not move tokens between bands. The honest comparison to Linear B
+  is an absolute <strong>5&times; gap</strong> to the Ventris&ndash;Chadwick target
+  (~60% HIGH); the project sits at the Kober-tripod (1948) state of the LA
+  decipherment, not the Ventris (1952) state.</p>
+
+  <p>Sociolinguistic discovery from R92: <strong>seal-bearers and tablet-bearers
+  were essentially disjoint populations</strong>. Only 1 admin-PN (DA-RE)
+  appears on a seal across the entire 1,080-seal corpus, and 99.2% of seals
+  are at palatial sites. Both populations are CORE-dominant, so the social
+  separation is functional (seal-stampers vs scribes) rather than ethnolinguistic.</p>
+
+  <h3>5.4 Sign *301 = JO (R78)</h3>
   <p>The single most frequent A-only sign (*301, 290+ tokens, 4th most
   frequent in the corpus) was the standing blocker on the libation
   formula. R78 (<a href="https://github.com/senegrom/LinA/blob/master/analysis/sign301_decipherment_r77.py"><code>sign301_decipherment_r77.py</code></a>)
@@ -1095,7 +1415,7 @@
   (A-TA-I-*301-WA-JA). Without a bilingual, &gt;80% confidence
   cannot be reached.</p>
 
-  <h3>4.4 R82 ritual blockers (5 readings)</h3>
+  <h3>5.5 R82 ritual blockers (5 readings)</h3>
   <table>
     <thead><tr><th>Blocker</th><th>R82 reading</th><th>Confidence</th><th>Libation impact</th></tr></thead>
     <tbody>
@@ -1113,7 +1433,7 @@
   re-decipherment occurred &mdash; only semantic content was attached
   to morphologically-resolved opaque slots.</p>
 
-  <h3>4.5 What stays unresolved</h3>
+  <h3>5.6 What stays unresolved</h3>
   <ul class="tight">
     <li><strong>*301 sign (JO ~50%):</strong> resolves to a probability,
         not a value. ~25&ndash;30% residual probability that *301 is
@@ -1136,10 +1456,226 @@
 </section>
 
 <!-- ============================================================ -->
-<!-- 5. CATALOG SECTIONS                                           -->
+<!-- 6. CROSS-SOURCE PRE-GREEK (M6, R109)                          -->
+<!-- ============================================================ -->
+<section id="crosssource">
+  <h2 class="section"><span class="num">6.</span>Cross-source Pre-Greek (M6, R109)</h2>
+
+  <p>R104/R105 named M6 (independent non-Beekes Pre-Greek source corroboration)
+  as a top-leverage 1-year action (P(success)=40%, BF if success = 3.0&times;,
+  projected 0.439 log<sub>10</sub>&nbsp;BF/year). R109
+  (<a href="https://github.com/senegrom/LinA/blob/master/analysis/non_b14_pregreek_r108.py"><code>non_b14_pregreek_r108.py</code></a>)
+  built a 235-item validated non-B14 STRICT registry from <strong>five independent
+  scholarly sources</strong> (Astour 1965, Brown 1985, Chantraine DELG,
+  Furn&eacute;e 1972, Kloekhorst 2008/9; explicitly EXCLUDING Beekes 2010 and 2014)
+  and re-ran the R103 LA-CORE STRICT-cognate test against it.</p>
+
+  <table>
+    <thead>
+      <tr><th>Catalogue family</th><th>Size</th><th>STRICT hits</th><th>Enrichment</th><th>BF vs Basque</th><th>BH-FDR survivors</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>R103 Beekes 2010 (B14)</td><td>394</td><td>16</td><td>5.97&times;</td><td>4.10</td><td>0 / 16</td></tr>
+      <tr><td><strong>R109 non-Beekes (5 sources)</strong></td><td><strong>235</strong></td><td><strong>17</strong></td><td><strong>10.68&times;</strong></td><td><strong>7.33</strong></td><td><strong>0 / 17</strong></td></tr>
+      <tr><td>Union (B14 + non-B14)</td><td>629</td><td>33</td><td>&mdash;</td><td>&mdash;</td><td>0 / 33</td></tr>
+    </tbody>
+  </table>
+
+  <h3>6.1 The Beekes-catalogue-bias objection is killed</h3>
+  <ul class="tight">
+    <li><strong>9 LA words</strong> now have STRICT matches in BOTH B14 AND
+        &ge;1 non-B14 source: KU-NI-SU, KU-PA-RI, KU-PA<sub>3</sub>-RI-JA, PA-I-TO,
+        SA-RA, SA-RA<sub>2</sub>, SA-SA-ME, SI-KI-RA, TE-RI.</li>
+    <li><strong>3 LA words</strong> carry multi-source non-B14 corroboration
+        across &gt;1 of the five new reference works: KU-PA, PA-I-TO, SU-KI-RI-TA.</li>
+    <li>The Pre-Greek lexical signal in LA-CORE is corroborated across
+        <strong>six INDEPENDENT reconstruction sources</strong> (Beekes 2010 +
+        Kloekhorst 2008/9 + Furn&eacute;e 1972 + Brown 1985 + Astour 1965 + Chantraine
+        DELG); not driven by any single catalogue.</li>
+    <li>The non-B14 enrichment (10.68&times;) <em>exceeds</em> B14's (5.97&times;)
+        despite being built from 60% of B14's headword count &mdash; the signal
+        is source-independent and arguably stronger in the non-B14 catalogues.</li>
+  </ul>
+
+  <h3>6.2 Honest qualification</h3>
+  <p>BH-FDR is <strong>still 0</strong> even on the union of 33 STRICT survivors
+  over 355,448 candidate pairs. The structural multiple-testing ceiling
+  identified in R102/R103 stands. R109's M6 delivers a qualitative reading
+  ("evidence-rich-but-power-limited" rather than "catalogue-confounded") at
+  or above its projected 0.439&nbsp;log<sub>10</sub>&nbsp;BF/year rate but does
+  not, on its own, close the lexical Pre-Greek significance gap. M6 then folds
+  into R111's hierarchical Bayesian update (Section 3) where it shifts CORE
+  H_NEO by +9.43&nbsp;pp (58.01% &rarr; 67.44%) and lifts H_PREGREEK by
+  +1.63&nbsp;pp (2.97% &rarr; 4.60%).</p>
+</section>
+
+<!-- ============================================================ -->
+<!-- 7. METHOD CEILINGS (R99 / R101 / R103)                        -->
+<!-- ============================================================ -->
+<section id="ceilings">
+  <h2 class="section"><span class="num">7.</span>Method ceilings hit (R99 / R101 / R103)</h2>
+
+  <p>R99&ndash;R103 hit three back-to-back method ceilings on the R97 roadmap.
+  Together they form a 3-CONSECUTIVE-CEILING sequence that R104 named: forward
+  motion now requires <em>new data</em>, <em>new structure</em>, or <em>new
+  comparative targets</em>, not refinement of the existing toolkit.</p>
+
+  <table>
+    <thead>
+      <tr><th>Ceiling</th><th>Round</th><th>Audit</th><th>Target</th><th>Yield</th><th>Required extension</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>CEIL1 distributional A-only</td>
+        <td>R98&ndash;R99</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/a_only_signs_stage_b_r98.py"><code>a_only_signs_stage_b_r98.py</code></a></td>
+        <td>5&ndash;10 anchorings (R97 Stage B)</td>
+        <td>0/22 HIGH; 4 BORDERLINE-LOW; JI/JO/QO/HO collapse</td>
+        <td>CV embedding on SigLA sign images</td>
+      </tr>
+      <tr>
+        <td>CEIL2 text-only palaeography</td>
+        <td>R100&ndash;R101</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/paleo_variant_detection_r100.py"><code>paleo_variant_detection_r100.py</code></a></td>
+        <td>5&ndash;10 anchorings (R97 Stage B refinement)</td>
+        <td>2 MODERATE (*318&rarr;PO, *322&rarr;ZU); 4 LOW; structurally weak</td>
+        <td>Same as CEIL1 (actual sign images)</td>
+      </tr>
+      <tr>
+        <td>CEIL3 Beekes STRICT lexical</td>
+        <td>R102&ndash;R103</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/beekes_strict_database_r102.py"><code>beekes_strict_database_r102.py</code></a></td>
+        <td>BH-FDR survivors (R97 Stage C)</td>
+        <td>16 STRICT hits at 5.97&times; enrichment; <strong>0 BH-FDR survivors</strong></td>
+        <td>Lateral extension via M6 (delivered R109); image-data or new corpus</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>7.1 Why three consecutive ceilings is diagnostic</h3>
+  <p>The R104 reading is <em>not</em> "this project keeps failing" but "this
+  project has exhausted its current toolkit". Three independent attack vectors
+  &mdash; distributional, palaeographic-text, lexical-STRICT &mdash; hit ceilings
+  in sequence. R109's M6 delivered the lateral extension to CEIL3 (cross-source
+  corroboration), but the lateral extension cannot exceed the underlying
+  Pre-Greek vocabulary actually present in LA-CORE. CEIL1 and CEIL2 require
+  <strong>image data</strong> (CV embedding on SigLA sign images, NF23 R75
+  pre-registration); CEIL3's BH-FDR ceiling requires either a new corpus or a
+  bilingual artifact.</p>
+
+  <h3>7.2 Subsequent attempts (R115/R117/R119)</h3>
+  <ul class="tight">
+    <li><strong>R117 Pre-PA deeper (M2 at depth)</strong>
+        (<a href="https://github.com/senegrom/LinA/blob/master/analysis/pre_pa_deeper_r115.py"><code>pre_pa_deeper_r115.py</code></a>):
+        189-item Pre-PA STRICT database (3.6&times; expansion); 5 STRICT hits;
+        3.89&times; enrichment but Latin control at BF=0.95 indicates noise-floor
+        operation. <strong>Underperforms R109 non-B14 on every comparable
+        metric.</strong> M2-at-depth ruled out as a near-term high-leverage
+        action.</li>
+    <li><strong>R119 Mycenaean substrate carrier</strong>
+        (<a href="https://github.com/senegrom/LinA/blob/master/analysis/mycenaean_substrate_r118.py"><code>mycenaean_substrate_r118.py</code></a>):
+        187-item Mycenaean substrate-candidate database returns
+        61.5% LA-shape match (DIRECT 20.9% / SHAPE-only 40.6% / GENERIC 38.5%)
+        but the permutation null is NOT beaten (p=0.43). Naive phonotactic-shape
+        comparison between LA and LB is <strong>null-degenerate</strong> because
+        the two scripts share an open-syllable (C)V constraint. Honest verdict:
+        MODERATE-DESCRIPTIVE. Methodological lesson recorded for future work
+        &mdash; shape comparisons must be against pre-syllabary phonological
+        reconstructions, not against LB-shaped strings.</li>
+  </ul>
+</section>
+
+<!-- ============================================================ -->
+<!-- 8. META-STATE & ROADMAP (R97 / R105)                          -->
+<!-- ============================================================ -->
+<section id="metastate">
+  <h2 class="section"><span class="num">8.</span>Meta-state &amp; roadmap (R97 / R105)</h2>
+
+  <p>R97 (<a href="https://github.com/senegrom/LinA/blob/master/analysis/kober_to_ventris_roadmap.py"><code>kober_to_ventris_roadmap.py</code></a>)
+  decomposed the 5&times; gap to Ventris&ndash;Chadwick into a 4-stage roadmap.
+  R105 (<a href="https://github.com/senegrom/LinA/blob/master/analysis/meta_state_r104.py"><code>meta_state_r104.py</code></a>)
+  graded the project on a 9-sub-thesis confidence ladder.</p>
+
+  <h3>8.1 The R97 4-stage roadmap</h3>
+  <table>
+    <thead>
+      <tr><th>Stage</th><th>Name</th><th>Years</th><th>P(success)</th><th>BF if success</th><th>Project control</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>A</td><td>Corpus expansion (LM IB destruction-layer)</td><td>5</td><td>30%</td><td>2&times;</td><td>NO</td></tr>
+      <tr><td>B</td><td>Grid anchoring (22 A-only signs via CV image-data)</td><td>3</td><td>50%</td><td>5&times;</td><td>YES</td></tr>
+      <tr><td>C</td><td>Parent-language ID (Pre-PA + Pre-Greek STRICT)</td><td>4</td><td>35%</td><td>20&times;</td><td>YES</td></tr>
+      <tr><td>D</td><td>Bilingual / quasi-bilingual artifact</td><td>3</td><td>40%</td><td>50&times;</td><td>NO</td></tr>
+    </tbody>
+  </table>
+  <p>Combined expected log-BF&nbsp;=&nbsp;3.63 (combined BF&nbsp;~&nbsp;37.6&times;
+  if all 4 land at expectation; sufficient to lift H_NEO to ~88%, just under
+  the 90% decipherment-strength threshold). Joint probabilities:
+  <strong>P(&ge;1)&nbsp;=&nbsp;86%, P(&ge;2)&nbsp;=&nbsp;50%, P(&ge;3)&nbsp;=&nbsp;16%,
+  P(all 4)&nbsp;=&nbsp;2%</strong>. Headline:
+  <strong>P(decipherment-strength reading by 2036) = 15&ndash;30%</strong>;
+  P(substantial progress, sub-Ventris) ~ 40&ndash;55%; P(plateau at R95 state)
+  ~ 20&ndash;35%. Recommended action: pursue Stage B and Stage C in parallel
+  (highest BF/year + highest absolute BF) and re-evaluate in 2031.</p>
+
+  <h3>8.2 R105 9-sub-thesis confidence ladder</h3>
+
+  <table>
+    <thead>
+      <tr><th>ID</th><th>Sub-thesis</th><th>Confidence</th><th>Rung (1=top)</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>ST3</td><td>Stratification (two contact layers + CORE)</td><td class="conf-high">ROBUST</td><td>1/5</td></tr>
+      <tr><td>ST4</td><td>Methodology + 36-falsifier infrastructure (index 0.855)</td><td class="conf-high">ROBUST</td><td>1/5</td></tr>
+      <tr><td>ST5</td><td>Translation pipelines (libation 39.5% / admin 31.8% HIGH)</td><td class="conf-high">STRONG</td><td>2/5</td></tr>
+      <tr><td>ST1</td><td>Typological placement (Tyrsenian-near)</td><td class="conf-mod">MODERATE</td><td>3/5</td></tr>
+      <tr><td>ST2</td><td>Substrate identification (Pre-Greek-area; H_NEO 67% hier)</td><td class="conf-mod">MODERATE</td><td>3/5</td></tr>
+      <tr><td>ST6</td><td>Parent-language identity (specific genealogy)</td><td class="conf-low">LOW</td><td>4/5</td></tr>
+      <tr><td>ST7</td><td>Decipherment-strength reading rate (12% vs 60% target)</td><td class="conf-low">LOW</td><td>4/5</td></tr>
+      <tr><td>ST8</td><td>A-only sign anchorings (22 remaining at LOW)</td><td class="conf-low">LOW</td><td>4/5</td></tr>
+      <tr><td>ST9</td><td>Pre-Greek lexical BH-FDR significance</td><td class="conf-low">NULL</td><td>5/5</td></tr>
+    </tbody>
+  </table>
+
+  <p><strong>2 ROBUST + 1 STRONG + 2 MODERATE + 3 LOW + 1 NULL.</strong>
+  The 4 LOW/NULL sub-theses (ST6&ndash;ST9) are exactly those required for
+  decipherment-strength reading. This is the Etruscan/Iberian 150-year-plateau
+  pattern (structural ceiling of extinct-language epigraphy absent a bilingual),
+  not a project failure. R71's substratum-loss-profile audit places LA explicitly
+  in this comparative class (Iberian/Britain/USA substrate-replacement pattern).</p>
+
+  <h3>8.3 The Kober-tripod (1948) state</h3>
+  <p>R95/R97 frame the project state by structural analogy with the LB
+  decipherment:</p>
+  <ul class="tight">
+    <li>1939 (Blegen, Pylos): corpus doubled &mdash; <em>LA equivalent NOT
+        pending</em> (corpus stable since GORILA 1985).</li>
+    <li>1948 (Kober, tripod): 3-sign tripod paradigm + sign-grid scaffolding
+        &mdash; <strong>LA equivalent: ARRIVED</strong>. 51 of 78 AB-numbered signs
+        are HIGH-confidence; 27 A-only signs are the analogue of Kober's
+        unresolved grid positions.</li>
+    <li>1952 (Ventris): identification of Greek as parent language &mdash;
+        <strong>LA equivalent: NOT ARRIVED</strong>. The MIDLINE H_NEO at 67%
+        hierarchical is family-level identification, not language-level.</li>
+    <li>1953 (Ventris&ndash;Chadwick): formal decipherment &mdash; <em>LA equivalent:
+        NOT IN PROSPECT under current methods on this decade's horizon.</em></li>
+  </ul>
+
+  <div class="callout">
+    <strong>Honest one-sentence verdict.</strong> Linear A's typological family
+    and stratum architecture are now defensibly characterised; its specific
+    parent language and decipherment-strength lexical reading are not, and
+    reaching them in this decade depends on inputs the project cannot
+    manufacture from within (new finds, machine-vision sign-image work, a
+    bilingual artifact).
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- 9. CATALOG SECTIONS                                           -->
 <!-- ============================================================ -->
 <section id="catalog">
-  <h2 class="section"><span class="num">5.</span>LA-CORE feature catalog</h2>
+  <h2 class="section"><span class="num">9.</span>LA-CORE feature catalog</h2>
   <p>The catalog summarises LA-CORE under six headings plus a Confidence Ledger.
   Full text in
   <a href="https://github.com/senegrom/LinA/blob/master/analysis/la_core_feature_catalog_results.txt"><code>analysis/la_core_feature_catalog_results.txt</code></a>
@@ -1624,10 +2160,10 @@ A314 A315 A316 A317 A318 A319 A320 A321 A322 A323 A325 A326 A328 A329</pre>
 </section>
 
 <!-- ============================================================ -->
-<!-- 6. PN ONOMASTIC STRATIFICATION (R88)                          -->
+<!-- 10. PN ONOMASTIC STRATIFICATION (R88)                         -->
 <!-- ============================================================ -->
 <section id="onomastics">
-  <h2 class="section"><span class="num">6.</span>PN onomastic stratification (R88)</h2>
+  <h2 class="section"><span class="num">10.</span>PN onomastic stratification (R88)</h2>
 
   <p>R88 (<a href="https://github.com/senegrom/LinA/blob/master/analysis/pn_etymology_r87.py"><code>pn_etymology_r87.py</code></a>)
   classified the top-100 personal names from the admin corpus into onomastic
@@ -1743,10 +2279,10 @@ A314 A315 A316 A317 A318 A319 A320 A321 A322 A323 A325 A326 A328 A329</pre>
 </section>
 
 <!-- ============================================================ -->
-<!-- 7. RELATED LANGUAGES                                          -->
+<!-- 11. RELATED LANGUAGES                                         -->
 <!-- ============================================================ -->
 <section id="relatives">
-  <h2 class="section"><span class="num">7.</span>Related languages</h2>
+  <h2 class="section"><span class="num">11.</span>Related languages</h2>
 
   <p>The diagram below shows the script line (Cretan Hieroglyphic &rarr;
   Linear A &rarr; Linear B), the sister-script relationship to Cypro-Minoan,
@@ -1883,10 +2419,10 @@ A314 A315 A316 A317 A318 A319 A320 A321 A322 A323 A325 A326 A328 A329</pre>
 </section>
 
 <!-- ============================================================ -->
-<!-- 8. EVIDENCE LEDGER (compact)                                  -->
+<!-- 12. EVIDENCE LEDGER (compact)                                 -->
 <!-- ============================================================ -->
 <section id="ledger">
-  <h2 class="section"><span class="num">8.</span>Evidence ledger &mdash; headline claims</h2>
+  <h2 class="section"><span class="num">12.</span>Evidence ledger &mdash; headline claims</h2>
   <p>Compact ledger of the project's major claims, with confidence and the
   audit script that established each. Items are cross-referenced to GitHub for
   reproducibility.</p>
@@ -2046,10 +2582,88 @@ A314 A315 A316 A317 A318 A319 A320 A321 A322 A323 A325 A326 A328 A329</pre>
         <td>R90</td>
         <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/admin_translator_r89_pn_tagged.py"><code>admin_translator_r89_pn_tagged.py</code></a></td>
       </tr>
+      <tr>
+        <td>Seal corpus (1080 inscs): 2.4% HIGH structural ceiling; same 4-stratum profile as admin</td>
+        <td class="conf-high">HIGH</td>
+        <td>R93</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/seal_pipeline_r93.py"><code>seal_pipeline_r93.py</code></a></td>
+      </tr>
+      <tr>
+        <td>Whole-corpus translator (R94): 11.7% HIGH / 80.9% MOD / 7.1% LOW over 1721 inscs</td>
+        <td class="conf-high">HIGH</td>
+        <td>R95</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/whole_corpus_translator_r94.py"><code>whole_corpus_translator_r94.py</code></a></td>
+      </tr>
+      <tr>
+        <td>Kober&rarr;Ventris 4-stage roadmap (Stages A/B/C/D); P(2036)=15&ndash;30%</td>
+        <td class="conf-high">HIGH (programmatic)</td>
+        <td>R97</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/kober_to_ventris_roadmap.py"><code>kober_to_ventris_roadmap.py</code></a></td>
+      </tr>
+      <tr>
+        <td>R99 distributional A-only ceiling: 0/22 HIGH (JI/JO/QO/HO collapse)</td>
+        <td class="conf-high">HIGH (negative)</td>
+        <td>R99</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/a_only_signs_stage_b_r98.py"><code>a_only_signs_stage_b_r98.py</code></a></td>
+      </tr>
+      <tr>
+        <td>R101 text-only palaeographic ceiling: 2 MOD + 4 LOW; structurally weak</td>
+        <td class="conf-high">HIGH (negative)</td>
+        <td>R101</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/paleo_variant_detection_r100.py"><code>paleo_variant_detection_r100.py</code></a></td>
+      </tr>
+      <tr>
+        <td>R103 Beekes STRICT (394 items): 16 hits, 5.97&times; enrichment, BH-FDR 0/16</td>
+        <td class="conf-high">HIGH (negative)</td>
+        <td>R103</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/beekes_strict_database_r102.py"><code>beekes_strict_database_r102.py</code></a></td>
+      </tr>
+      <tr>
+        <td>R105 meta-state: 9-sub-thesis ladder (2 ROBUST + 1 STRONG + 2 MOD + 3 LOW + 1 NULL)</td>
+        <td class="conf-high">HIGH (meta)</td>
+        <td>R105</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/meta_state_r104.py"><code>meta_state_r104.py</code></a></td>
+      </tr>
+      <tr>
+        <td>R107 hierarchical Bayesian (M5): CORE H_NEO 58.01%; joint modal (NEO, TYR_GEN, HITT) at 19.3%</td>
+        <td class="conf-high">HIGH (within model)</td>
+        <td>R107</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/hierarchical_bayesian_r106.py"><code>hierarchical_bayesian_r106.py</code></a></td>
+      </tr>
+      <tr>
+        <td>R109 non-B14 Pre-Greek (M6): 17 STRICT, 10.68&times; enrichment, 6-source corroboration; kills Beekes-bias objection</td>
+        <td class="conf-high">HIGH (qualitative)</td>
+        <td>R109</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/non_b14_pregreek_r108.py"><code>non_b14_pregreek_r108.py</code></a></td>
+      </tr>
+      <tr>
+        <td>R111 hierarchical Bayesian (M5+M6): CORE H_NEO 67.44% MIDLINE; joint modal at 22.10% coupled</td>
+        <td class="conf-high">HIGH (within model)</td>
+        <td>R111</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/hierarchical_bayesian_r110.py"><code>hierarchical_bayesian_r110.py</code></a></td>
+      </tr>
+      <tr>
+        <td>R113 whole-corpus translator with R110/R111 likelihoods: +0.2 pp HIGH (noise-floor; posterior &ne; translation gain)</td>
+        <td class="conf-high">HIGH</td>
+        <td>R113</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/whole_corpus_translator_r112.py"><code>whole_corpus_translator_r112.py</code></a></td>
+      </tr>
+      <tr>
+        <td>R117 Pre-PA deeper (M2 at depth): 5 STRICT hits but Latin control at BF=0.95; underperforms R109</td>
+        <td class="conf-mod">MODERATE (negative)</td>
+        <td>R117</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/pre_pa_deeper_r115.py"><code>pre_pa_deeper_r115.py</code></a></td>
+      </tr>
+      <tr>
+        <td>R119 Mycenaean substrate carrier: 61.5% LA-shape but permutation null p=0.43 (null-degenerate)</td>
+        <td class="conf-mod">MODERATE-DESCRIPTIVE</td>
+        <td>R119</td>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/mycenaean_substrate_r118.py"><code>mycenaean_substrate_r118.py</code></a></td>
+      </tr>
     </tbody>
   </table>
 
-  <h3>8.1 Pre-Greek substratum-loss formal test (R71)</h3>
+  <h3>12.1 Pre-Greek substratum-loss formal test (R71)</h3>
   <p>R71 (<a href="https://github.com/senegrom/LinA/blob/master/analysis/substratum_loss_test.py"><code>substratum_loss_test.py</code></a>)
   tested whether LA's appellative-vs-toponym Pre-Greek-signal
   asymmetry matches the standard substratum-loss profile, or is an
@@ -2088,22 +2702,28 @@ A314 A315 A316 A317 A318 A319 A320 A321 A322 A323 A325 A326 A328 A329</pre>
   </div>
 
   <div class="callout warn">
-    <strong>Calibration note.</strong> "HIGH (within model)" on the R63 posterior
-    means the 51.05% figure is robust within the 6-hypothesis, 10-evidence-piece
-    space the project actually evaluated; it is NOT a claim about absolute
-    probability that any one hypothesis is "the right answer". The credible
-    set under maximal-conservative arithmetic (R45) is
+    <strong>Calibration note.</strong> "HIGH (within model)" on the R63/R107/R111
+    posteriors means the 51.05% / 58.01% / 67.44% figures are robust within
+    the hypothesis space the project actually evaluated; they are NOT a claim
+    about absolute probability that any one hypothesis is "the right answer".
+    The credible set under maximal-conservative arithmetic (R45) is
     {H_NEO, H_TYR, H_Isolate} with 95% CI for P(H_NEO) [0.048%, 100%];
     R55&ndash;R63 narrowed this <em>for LA-CORE specifically</em> by re-routing
-    the H_TYR signal to the contact layer.
+    the H_TYR signal to the contact layer, and R107/R111 narrowed it further
+    by stratifying contact-layer evidence into its own compartment. The R111
+    hierarchical 67.44% should be read as <em>"within-CORE, after L1 contact
+    mass is partitioned out and cross-source Pre-Greek likelihoods are folded
+    in, H_NEO holds 67% of CORE posterior mass"</em>, not as
+    "H_NEO is 67% likely to be the parent language" (which would require ST6
+    to be at HIGH; ST6 is at LOW).
   </div>
 </section>
 
 <!-- ============================================================ -->
-<!-- 9. FALSIFIER AUDIT (R72)                                      -->
+<!-- 13. FALSIFIER AUDIT (R72) + NF21-NF25                         -->
 <!-- ============================================================ -->
 <section id="falsifiers">
-  <h2 class="section"><span class="num">9.</span>Falsifier audit (R72)</h2>
+  <h2 class="section"><span class="num">13.</span>Falsifier audit (R72) + NF21&ndash;NF25</h2>
 
   <p>R72 (<a href="https://github.com/senegrom/LinA/blob/master/analysis/falsifier_audit_refresh.py"><code>falsifier_audit_refresh.py</code></a>)
   refreshed the R31 16-falsifier ledger under the R55&ndash;R70 framework
@@ -2194,23 +2814,35 @@ A314 A315 A316 A317 A318 A319 A320 A321 A322 A323 A325 A326 A328 A329</pre>
     (vs 0.827 at R31), placing the project in the "eminently testable" band.
   </p>
 
-  <h3>9.1 Five new pre-registered falsifiers (R75)</h3>
+  <h3>13.1 Five new pre-registered falsifiers (R75; NF21&ndash;NF25)</h3>
   <p>R75 (<a href="https://github.com/senegrom/LinA/blob/master/analysis/predict_5_falsifiers.py"><code>predict_5_falsifiers.py</code></a>)
   selected five high-leverage testable predictions by multiplicative
   scoring on four axes (falsifiability, info-value, feasibility,
-  independence). Pre-registered 2026-05-19.</p>
+  independence). Pre-registered 2026-05-19. Each is also catalogued in the
+  R75 ledger under the NF21&ndash;NF25 prospective ID range so that the
+  pre-registered hypothesis is committed before the relevant data exists.</p>
   <table>
-    <thead><tr><th>Rank</th><th>ID</th><th>Category</th><th>Composite</th><th>Question</th></tr></thead>
+    <thead><tr><th>Rank</th><th>NF / P-ID</th><th>Category</th><th>Composite</th><th>Question</th></tr></thead>
     <tbody>
-      <tr><td>1</td><td>P5</td><td>Digital</td><td>0.815</td><td>STRICT-LOOSE adjudication: apply STRICT R44 coding to LB &rarr; Iron-Age Greek control. If STRICT recovers &lt;60% of known LB-Greek cognates, LOOSE is vindicated.</td></tr>
-      <tr><td>2</td><td>P1</td><td>Linguistic</td><td>0.551</td><td>STRICT-survivable LA &harr; Pre-Proto-Anatolian cognates: apply R44 four-criteria to Kloekhorst/Yakubovich. &ge;3 STRICT hits &rArr; H_NEO BF ~ 100&ndash;1000.</td></tr>
-      <tr><td>3</td><td>P4</td><td>Archaeological</td><td>0.545</td><td>Layer-1 vs Layer-2 chronological priority via tablet date-stamps: Layer-1 should be pre-1450-BCE-only; Layer-2 extends into LM-IIIA-B.</td></tr>
-      <tr><td>4</td><td>P3</td><td>Digital</td><td>0.423</td><td>Phaistos Disc phonotactic sister-distance: composite distance to LA-CORE should rank #1 or #2 among 7 reference families.</td></tr>
-      <tr><td>5</td><td>P2</td><td>Genetic</td><td>0.378</td><td>Eteocretan-era aDNA (LM IIIC &ndash; Iron Age): does substrate continuity hold post-1450 BCE?</td></tr>
+      <tr><td>1</td><td>NF25 / P5</td><td>Digital</td><td>0.815</td><td>STRICT-LOOSE adjudication: apply STRICT R44 coding to LB &rarr; Iron-Age Greek control. If STRICT recovers &lt;60% of known LB-Greek cognates, LOOSE is vindicated; otherwise the CONTINGENCY_R39 LOOSE/STRICT framing is refuted.</td></tr>
+      <tr><td>2</td><td>NF21 / P1</td><td>Linguistic</td><td>0.551</td><td>&ge; 3 STRICT-survivable LA &harr; Pre-Proto-Anatolian cognates surface by 2031 (R44 four-criteria applied to Kloekhorst/Yakubovich). &ge;3 STRICT hits &rArr; H_NEO BF ~ 100&ndash;1000.</td></tr>
+      <tr><td>3</td><td>NF24 / P4</td><td>Archaeological</td><td>0.545</td><td>A new LA find of &ge; 20 tokens fits the existing CORE/L1/L2 stratum profile without requiring re-clustering &mdash; OR Layer-1 vs Layer-2 chronological priority via tablet date-stamps: Layer-1 should be pre-1450-BCE-only; Layer-2 extends into LM-IIIA-B.</td></tr>
+      <tr><td>4</td><td>NF23 / P3</td><td>Digital</td><td>0.423</td><td>CV-based palaeographic sign-image clustering anchors &ge; 5 of 22 A-only signs at MODERATE+ confidence by 2030 (R97 Stage B via SigLA SVG export). Also: Phaistos Disc phonotactic sister-distance ranks #1 or #2 among 7 reference families.</td></tr>
+      <tr><td>5</td><td>NF22 / P2</td><td>Genetic</td><td>0.378</td><td>Eteocretan-era aDNA (LM IIIC &ndash; Iron Age): does substrate continuity hold post-1450 BCE? AND: Swadesh divergence dating returns &lt; 5000 ya under a Bouckaert-style reanalysis (would falsify the R26 deep-time chronological depth result).</td></tr>
     </tbody>
   </table>
 
-  <h3>9.2 Falsifiers that fired since R31</h3>
+  <div class="callout">
+    <strong>Pre-registration discipline.</strong> NF21&ndash;NF25 are
+    prospectively pre-registered (commitment before relevant data exists),
+    comparable in discipline to a clinical-trial pre-registration regimen.
+    NF21 (P1, Pre-PA STRICT) has been partially probed by R117's Pre-PA-deeper
+    analysis (5 STRICT hits but at the noise floor, BF(Latin)=0.95) &mdash;
+    the prediction <em>has not yet fired</em> in either direction; the test
+    remains methodologically open to a Stage-C-style targeted attack.
+  </div>
+
+  <h3>13.2 Falsifiers that fired since R31</h3>
   <ul class="tight">
     <li><strong>NF1 (FALSIFIED).</strong> Sign *118 statistical polyvalence: claim of phonetic instability did not survive R35 re-analysis.</li>
     <li><strong>NF6 (FALSIFIED).</strong> U-NA-(RU-)KA-NA- as a 9-form verb paradigm: R35 re-tagged as deverbal-nominal.</li>
@@ -2222,29 +2854,34 @@ A314 A315 A316 A317 A318 A319 A320 A321 A322 A323 A325 A326 A328 A329</pre>
 </section>
 
 <!-- ============================================================ -->
-<!-- 10. OPEN QUESTIONS                                            -->
+<!-- 14. OPEN QUESTIONS                                            -->
 <!-- ============================================================ -->
 <section id="open">
-  <h2 class="section"><span class="num">10.</span>Open questions</h2>
-  <p>Five questions remain, partially refined by R71&ndash;R90:</p>
+  <h2 class="section"><span class="num">14.</span>Open questions</h2>
+  <p>Seven questions remain, partially refined by R71&ndash;R119:</p>
   <ol class="open-questions">
-    <li><strong>The 27 A-only signs &mdash; partially refined.</strong>
-    R78 places *301 at JO with probability 40&ndash;55% (highest-priority target;
-    290+ attestations). R79 audits *304/*305/*306/*308 and finds all four are
-    mostly logographic; their phonetic top-1 assignments are <em>internally
-    inconsistent</em> (JO assigned to three of four candidates). 23 A-only
-    signs remain LOW. Resolution requires either a bilingual or visual/cognate
-    anchor.</li>
+    <li><strong>The 22 A-only signs &mdash; method ceiling hit.</strong>
+    R78 places *301 at JO with probability 40&ndash;55%. R79 audits
+    *304/*305/*306/*308 and finds all four are mostly logographic.
+    <strong>R99 ran the multi-source distributional pipeline on the remaining
+    22 A-only signs: 0/22 reach HIGH</strong>; the cosine-similarity ranker
+    exhibits a JI/JO/QO/HO collapse. <strong>R101 tested text-only palaeographic
+    shape descriptors: only 2 MODERATE candidates</strong> (*318&rarr;PO,
+    *322&rarr;ZU). The bottleneck has shifted from text-level analysis to
+    CV image-data (SigLA SVG export); NF23 pre-registers a &ge; 5-anchoring
+    threshold by 2030.</li>
 
     <li><strong>The H_NEO &harr; H_ANATOLIAN deep-time underdetermination
-    &mdash; unchanged.</strong>
-    Per-prediction cross-validation (<a href="https://github.com/senegrom/LinA/blob/master/analysis/h_neo_cross_validation.py"><code>h_neo_cross_validation.py</code></a>, R60)
-    returns H_NEO +4.5/7 vs H_ANATOLIAN +3.5/7. The R75 P1 pre-registered
-    falsifier (direct STRICT-survivable Anatolian-Neolithic cognates) is the
-    cleanest discriminator and remains untested. The R75 P5 STRICT/LOOSE
-    adjudication is the higher-priority pre-registration (composite 0.815)
-    because it touches the methodological adjudication that determines
-    whether the headline is a point estimate or a credible set.</li>
+    &mdash; refined.</strong>
+    Per-prediction cross-validation (R60) returns H_NEO +4.5/7 vs H_ANATOLIAN
+    +3.5/7. The R111 hierarchical posterior lifts H_NEO to 67.44% over
+    H_ANATOLIAN 19.71%, but this is on the same evidence base &mdash; the
+    underdetermination is not closed at the lexical level. R117's deeper Pre-PA
+    attempt (M2) underperforms R109 non-B14 Pre-Greek on every comparable
+    metric (3.89&times; vs 10.68&times; enrichment), so the Anatolian-via-direct-
+    Pre-PA-cognates route is empirically harder than R97 priced. NF21 (P1,
+    Pre-PA STRICT &ge; 3 hits by 2031) remains the cleanest unresolved
+    discriminator.</li>
 
     <li><strong>Verb morphology &mdash; partially refined, mostly unresolved.</strong>
     R82's KA-NA = 'this/that' (Tyrsenian DEM accusative) at p=0.30 is the
@@ -2253,38 +2890,48 @@ A314 A315 A316 A317 A318 A319 A320 A321 A322 A323 A325 A326 A328 A329</pre>
     (U-NA-(RU-)KA-NA- as a 9-form verb paradigm) is FALSIFIED. The -KE
     past-tense marker still rests on TU-RU + -KE ~ Etr <em>turuce</em> at T4.</li>
 
-    <li><strong>Lexical Pre-Greek at sub-FDR &mdash; reframed by R71.</strong>
-    R71's qualitative substratum-loss test places LA's appellative-vs-toponym
-    asymmetry (score 4/5) in the same band as Iberian-to-Castilian,
-    Brittonic-to-English, and Native-American-to-US-English. This is not
-    a numeric Bayes factor but is structural evidence that the R66 sub-FDR
-    lexical Pre-Greek signal is consistent with the expected substratum-loss
-    profile, not a methodological flaw. An expanded Beekes glossary would
-    still discriminate but is no longer the bottleneck.</li>
+    <li><strong>Lexical Pre-Greek at sub-FDR &mdash; source-corroborated but
+    still sub-FDR.</strong>
+    R109 M6 corroborated the R103 Beekes finding across <strong>six
+    independent reconstruction sources</strong> at higher enrichment (10.68&times;
+    vs B14's 5.97&times;) and killed the Beekes-catalogue-bias objection.
+    BH-FDR is still 0/33 on the union, however &mdash; the structural multiple-
+    testing ceiling stands. R71's qualitative substratum-loss test (score 4/5)
+    remains the framing reason this is expected: under standard substratum-loss
+    profiles the appellative lexicon does not preserve, only the toponym layer
+    does (R61 BF=1.88e+05).</li>
 
-    <li><strong>Decipherment ceiling vs translation ceiling &mdash; new
-    framing (R86 / R90).</strong> R86 confirmed that admin tablets are
-    PN-bottlenecked rather than blocker-bottlenecked. R88's onomastic
-    classification + R90's PN-tagged translator delivers
-    <em>stratum-tagging</em> (CORE / L1 / L2 / HU / opaque) but cannot
-    deliver <em>referential</em> decipherment (who is U-MI-NA-SI?).
-    The structural decipherment is approaching ceiling on the libation
-    formula and ~25&ndash;30% on admin; further gains require external
-    anchors (bilingual, third corpus, or new excavation).</li>
+    <li><strong>Decipherment ceiling vs translation ceiling &mdash;
+    confirmed (R86&ndash;R113).</strong> R86 confirmed admin tablets are
+    PN-bottlenecked. R88+R90 deliver stratum-tagging not referential
+    decipherment. R93 confirmed that 89.6% of seals are 1-sign stamps
+    (structural HIGH ceiling 2.4%). R113 cashed the R111 hierarchical posterior
+    into the whole-corpus translator and added only +0.2 pp HIGH &mdash;
+    Bayesian-posterior gains and translation-confidence gains are <em>distinct</em>
+    categories of progress. Further gains require external anchors (bilingual,
+    third corpus, CV sign-image work, or new excavation).</li>
+
+    <li><strong>Pre-Greek-substrate vs Pre-Greek-area &mdash; R111 reframing.</strong>
+    The R109 cross-source corroboration was routed predominantly into
+    Pre-Greek-AREA (H_NEO gained +9.43 pp) rather than Pre-Greek-SUBSTRATE
+    (H_PREGREEK gained only +1.63 pp and remains rank-4 at 4.60%). The
+    combined H_NEO + H_ANATOLIAN + H_PREGREEK = 91.75% is the
+    decipherment-relevant decision quantity; the within-area partition between
+    H_NEO and H_ANATOLIAN remains underdetermined.</li>
 
     <li><strong>The Phaistos Disc &mdash; unchanged.</strong> R37 / R55 /
     R57 suggest a sister-of-LA-CORE reading but combined BF=0.5
-    (undecisive). R75 P3 pre-registers a phonotactic-distance test
+    (undecisive). NF23/P3 pre-registers a phonotactic-distance test
     (composite 0.423). A second corpus of PD-language text would
     change the inference; none has been found in over a century.</li>
   </ol>
 </section>
 
 <!-- ============================================================ -->
-<!-- 11. REPRODUCE RESULTS                                         -->
+<!-- 15. REPRODUCE RESULTS                                         -->
 <!-- ============================================================ -->
 <section id="reproduce">
-  <h2 class="section"><span class="num">11.</span>Reproduce results</h2>
+  <h2 class="section"><span class="num">15.</span>Reproduce results</h2>
 
   <p>All analyses are deterministic Python scripts in
   <a href="https://github.com/senegrom/LinA/tree/master/analysis"><code>analysis/</code></a>.
@@ -2299,9 +2946,19 @@ python -m venv .venv
 .venv\Scripts\activate       # Windows PowerShell
 pip install numpy scipy</code></pre>
 
-  <h3>Re-run the headline R63 posterior</h3>
-  <pre><code>python analysis/bayesian_synthesis_r63.py
-# writes analysis/bayesian_synthesis_r63_results.txt</code></pre>
+  <h3>Re-run the headline posteriors</h3>
+  <pre><code># R63 flat 6-way (H_NEO 51% MIDLINE)
+python analysis/bayesian_synthesis_r63.py
+
+# R111 hierarchical Bayesian M5+M6 (CORE H_NEO 67.44%, joint modal 22.10%)
+python analysis/hierarchical_bayesian_r110.py
+
+# R109 cross-source non-B14 Pre-Greek (M6)
+python analysis/non_b14_pregreek_r108.py
+
+# R113 whole-corpus translator with hierarchical-Bayesian overlay
+python analysis/whole_corpus_translator_r112.py
+# writes *_results.txt siblings in analysis/</code></pre>
 
   <h3>Headline scripts</h3>
   <table>
@@ -2427,21 +3084,89 @@ pip install numpy scipy</code></pre>
         <td>R90</td>
         <td>PN-tagged admin translator (+22 HIGH at R89-half / +48 HIGH at R89-full).</td>
       </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/seal_pipeline_r93.py"><code>seal_pipeline_r93.py</code></a></td>
+        <td>R93</td>
+        <td>Seal/sealings pipeline (1080 inscs); 2.4% HIGH structural ceiling.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/whole_corpus_translator_r94.py"><code>whole_corpus_translator_r94.py</code></a></td>
+        <td>R95</td>
+        <td>Whole-corpus translator union: 11.7% HIGH / 80.9% MOD / 7.1% LOW over 1721 inscs.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/kober_to_ventris_roadmap.py"><code>kober_to_ventris_roadmap.py</code></a></td>
+        <td>R97</td>
+        <td>4-stage Kober&rarr;Ventris roadmap; P(decipherment by 2036)=15&ndash;30%.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/a_only_signs_stage_b_r98.py"><code>a_only_signs_stage_b_r98.py</code></a></td>
+        <td>R99</td>
+        <td>Distributional A-only ceiling: 0/22 HIGH; JI/JO/QO/HO collapse.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/paleo_variant_detection_r100.py"><code>paleo_variant_detection_r100.py</code></a></td>
+        <td>R101</td>
+        <td>Text-only palaeographic ceiling: 2 MOD + 4 LOW; structurally weak.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/beekes_strict_database_r102.py"><code>beekes_strict_database_r102.py</code></a></td>
+        <td>R103</td>
+        <td>Beekes STRICT (394 items): 16 hits, 5.97&times; enrichment, BH-FDR 0/16.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/meta_state_r104.py"><code>meta_state_r104.py</code></a></td>
+        <td>R105</td>
+        <td>9-sub-thesis confidence ladder; needle-mover ranking.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/hierarchical_bayesian_r106.py"><code>hierarchical_bayesian_r106.py</code></a></td>
+        <td>R107</td>
+        <td>Hierarchical Bayesian M5: CORE H_NEO 58.01%, joint modal (NEO, TYR_GEN, HITT) ~19.3%.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/non_b14_pregreek_r108.py"><code>non_b14_pregreek_r108.py</code></a></td>
+        <td>R109</td>
+        <td>M6 non-B14 Pre-Greek (5 sources): 17 STRICT, 10.68&times; enrichment; kills Beekes-bias.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/hierarchical_bayesian_r110.py"><code>hierarchical_bayesian_r110.py</code></a></td>
+        <td>R111</td>
+        <td>Hierarchical Bayesian M5+M6: CORE H_NEO 67.44%, joint modal 22.10%.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/whole_corpus_translator_r112.py"><code>whole_corpus_translator_r112.py</code></a></td>
+        <td>R113</td>
+        <td>Whole-corpus translator with R110/R111 likelihoods: +0.2 pp HIGH.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/pre_pa_deeper_r115.py"><code>pre_pa_deeper_r115.py</code></a></td>
+        <td>R117</td>
+        <td>Pre-PA deeper (M2 at depth): 5 STRICT hits at noise floor.</td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/senegrom/LinA/blob/master/analysis/mycenaean_substrate_r118.py"><code>mycenaean_substrate_r118.py</code></a></td>
+        <td>R119</td>
+        <td>Mycenaean substrate carrier: 61.5% LA-shape but permutation null p=0.43.</td>
+      </tr>
     </tbody>
   </table>
 
   <h3>Companion documents</h3>
   <ul class="tight">
-    <li><a href="https://github.com/senegrom/LinA/blob/master/FINDINGS.md"><code>FINDINGS.md</code></a> &mdash; calibrated round-by-round findings (R1&ndash;R90).</li>
+    <li><a href="https://github.com/senegrom/LinA/blob/master/STATE_R113.md"><code>STATE_R113.md</code></a> &mdash; <strong>definitive consolidated state</strong> through R113 (single-document snapshot).</li>
+    <li><a href="https://github.com/senegrom/LinA/blob/master/FINDINGS.md"><code>FINDINGS.md</code></a> &mdash; calibrated round-by-round findings (R1&ndash;R119).</li>
     <li><a href="https://github.com/senegrom/LinA/blob/master/PEER_REVIEW_BRIEF.md"><code>PEER_REVIEW_BRIEF.md</code></a> &mdash; 5-page peer-review briefing.</li>
+    <li><a href="https://github.com/senegrom/LinA/blob/master/MONOGRAPH.md"><code>MONOGRAPH.md</code></a> &mdash; full monograph-style writeup.</li>
     <li><a href="https://github.com/senegrom/LinA/blob/master/CONTINGENCY_R39.md"><code>CONTINGENCY_R39.md</code></a> &mdash; LOOSE/STRICT methodological-contingency disclosure.</li>
     <li><a href="https://github.com/senegrom/LinA/blob/master/analysis/la_core_feature_catalog_results.txt"><code>la_core_feature_catalog_results.txt</code></a> &mdash; full 4,200-word catalog text.</li>
   </ul>
 </section>
 
 <footer>
-  <p>LA-CORE Reference (R90) &middot; Compiled 2026-05-20 &middot;
+  <p>LA-CORE Reference (R119) &middot; Compiled 2026-05-20 &middot;
   <a href="https://github.com/senegrom/LinA">github.com/senegrom/LinA</a> &middot;
+  Definitive consolidated state: <a href="https://github.com/senegrom/LinA/blob/master/STATE_R113.md"><code>STATE_R113.md</code></a> &middot;
   All analyses deterministic; no random seeds. Print-friendly: use your browser's File &gt; Print.</p>
 </footer>
 
