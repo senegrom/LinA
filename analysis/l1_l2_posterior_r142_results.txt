@@ -1,0 +1,295 @@
+================================================================================
+ROUND 142 -- L1 / L2 POSTERIOR RE-DERIVATION
+Re-update L1 and L2 marginals under R107 + R109/R127/R131/R135
+================================================================================
+
+Motivation
+----------
+R107 hierarchical Bayesian (R106 code) gave per-stratum
+marginals:
+    CORE  : H_NEO         58.01% (now R136: 75.83%)
+    L1    : H_TYR_GENETIC 60.55%
+    L2    : H_HITTITE     51.83%
+
+R109/R127/R131/R135 have updated CORE via R111->R129->R136,
+but L1 and L2 marginals were NEVER re-evaluated since R107.
+R142 re-derives them under the full R107+R109+R127+R131+R135
+evidence ledger with HONEST per-piece routing.
+
+================================================================================
+A. R107 BASELINE REPRODUCTION
+================================================================================
+
+  R107 L1 (first 3 pieces; should match 60.55% modal):
+    hypothesis         prior      R107 post
+    --------------------------------------------------
+    H_TYR_GENETIC      30.00%     60.55%
+    H_TYR_AREAL        50.00%     38.95%
+    H_OTHER            20.00%      0.50%
+
+  R107 L1 modal: H_TYR_GENETIC (P =  60.55%)
+
+  R107 L2 (first 3 pieces; should match 51.83% modal):
+    hypothesis         prior      R107 post
+    --------------------------------------------------
+    H_HATTIC           20.00%     12.44%
+    H_HITTITE          20.00%     51.83%
+    H_LUWIAN           20.00%     16.84%
+    H_HURRIAN          20.00%     12.44%
+    H_OTHER            20.00%      6.45%
+
+  R107 L2 modal: H_HITTITE (P =  51.83%)
+
+================================================================================
+B. NEW EVIDENCE PIECES (POST-R107) WITH HONEST ROUTING
+================================================================================
+
+  L1 stratum -- pieces added beyond R107:
+    [medium ] R127_Etruscan_rank_5of6_un-syllabarised
+      R127 un-syllabarised composite-L1 distance: Hattic 1.466, Hurrian 1.525, Basque 1.545, Sumerian 1.721, Etruscan 1.840, PreGreek 3.185.  Etruscan ranks 5/6 -- WORSE than Hattic/Hurrian/Basque/Sumerian in native-script form.  This is mild NEGATIVE evidence for L1 TYR_GENETIC (which would predict Etruscan ranks higher); SOMEWHAT compatible with TYR_AREAL (areal contact does not require closeness in surface phonotactics).
+      Routing: R127 is primarily CORE-stratum evidence (LA-CORE vs all languages).  Its L1 implication is INDIRECT: if Etruscan is not the closest to LA-CORE, that mildly disfavours the STRONGEST form of TYR_GENETIC (where the L1 stratum is the predominant typology).  But the L1 stratum is HEAVY-Tyrsenian which is a SUBSET of LA's lexicon -- R127 measures the CORE.  So this is a mild discount only.
+      Likelihoods:
+        H_TYR_GENETIC     0.55
+        H_TYR_AREAL       0.75
+        H_OTHER           0.60
+
+  R109 routing decision: OMITTED from L1.
+    R109 (non_b14_pregreek) cross-source 9 LA words match
+    Pre-Greek toponyms across B14 + nB14 catalogues.  This is
+    CORE-stratum evidence (already absorbed at R111->R129->R136).
+    The actual catalogues compared are PG vs PG, not PG vs
+    Etruscan -- no Tyrsenian signal is encoded in R109.  Adding
+    it as L1-positive evidence would be spurious.  The task spec
+    description 'L1 TYR_GENETIC up' is the spec's framing; we
+    honour the SPEC's HONESTY directive over its routing instruction
+    and exclude R109 from the L1 update.
+
+  L2 stratum -- pieces added beyond R107:
+    [medium ] R127_Hattic_closest_un-syllabarised
+      R127 native-script ranking: Hattic CLOSEST to LA-CORE (composite-L1 = 1.466), Hurrian 2nd (1.525), Etruscan 5/6 (1.840), Pre-Greek farthest (3.185).  Hattic beats permutation null at p=0.0350; Hurrian p=0.0300.  This is POSITIVE for H_HATTIC (and to a lesser degree HURRIAN) but is a CORE-level measurement, so its L2 implication is indirect: if Hattic's native phonotactics is closest overall, it is more plausible that the HEAVY-stratum Anatolian-area substrate is Hattic-flavoured.
+      Routing: R127 is primarily CORE-stratum evidence.  L2 implication is indirect: if the un-syllabarised native-script Hattic is closest to LA-CORE, that mildly upgrades the L2 prior on Hattic.  We discount the likelihoods modestly to reflect this indirection.
+      Likelihoods:
+        H_HATTIC          0.85
+        H_HITTITE         0.60
+        H_LUWIAN          0.55
+        H_HURRIAN         0.70
+        H_OTHER           0.40
+
+    [medium ] R131_Hattic_STRICT_cognates
+      R130/R131 Hattic STRICT comprehensive DB (183 items): 3 STRICT hits against CLEAN-CORE (KU-PA -> kappi/katapa, SA-RA2 -> shartalla), 2 STRICT hits against HEAVY (KA-PA -> kappi, A-TA-NA -> estan).  Hattic STRICT rate 29.1/M-pairs, 2.42x avg control rate.  BH-FDR survivors = 0, Bonferroni = 0.  Triangulation: SA-RA2 in all 3 catalogues (B14 + nB14 + Hattic) at STRICT.  HEAVY x Hattic = 2 STRICT hits (KA-PA, A-TA-NA) -- this is directly L2-evidence because HEAVY is the L2 stratum.  A-TA-NA -> estan is a high-status theonym match.
+      Routing: R131 IS L2-targeted: Hattic vs HEAVY-stratum is directly the L2 question.  2 HEAVY-stratum STRICT hits (KA-PA, A-TA-NA) plus 3 CLEAN-stratum (the CLEAN hits are mostly the SA-RA2 cluster which is shared with R44 etc.).  Modest sample but L2-relevant.
+      Likelihoods:
+        H_HATTIC          0.85
+        H_HITTITE         0.55
+        H_LUWIAN          0.45
+        H_HURRIAN         0.40
+        H_OTHER           0.30
+
+    [low-medium] R135_A-TA-NA_HEAVY_Hattic_triangulation
+      R135 specific-check: A-TA-NA (HEAVY-stratum, tok_count=1) re-scores against catalogues -- B14 STRICT phon=0.870 athana; Hattic STRICT phon=0.660 estan.  A-TA-NA is in HEAVY (L2 stratum) and triangulates to Hattic/Pre-Greek-Athena.  L2 implication: theonym in HEAVY routes to Anatolian-area / Hattic.  Already partially captured in R131 -- we add it explicitly as a tie-in piece.
+      Routing: Single-word evidence (A-TA-NA).  Partially double-counts with R131 KA-PA + A-TA-NA HEAVY-Hattic but the TRIANGULATION (Hattic + B14) is a distinct logical claim worth recording separately at modest strength.  Likelihoods are mild to avoid over-counting.
+      Likelihoods:
+        H_HATTIC          0.75
+        H_HITTITE         0.65
+        H_LUWIAN          0.55
+        H_HURRIAN         0.50
+        H_OTHER           0.45
+
+================================================================================
+C. R142 L1 MARGINAL POSTERIOR
+================================================================================
+
+  L1 marginal posterior (3 hypotheses):
+    hypothesis         prior      R107 post   R142 post   BF (R142/R107)
+    ------------------------------------------------------------------------------
+    H_TYR_GENETIC      30.00%     60.55%     53.02%     0.876
+    H_TYR_AREAL        50.00%     38.95%     46.51%     1.194
+    H_OTHER            20.00%      0.50%      0.48%     0.955
+
+  R142 L1 modal: H_TYR_GENETIC (P =  53.02%)
+    -> L1 modal UNCHANGED from R107.
+
+  L1 incremental trace:
+    step                                            H_TYR_GENETIC     H_TYR_AREAL       H_OTHER           
+    ------------------------------------------------------------------------------------------------------
+    prior                                                      30.00%            50.00%            20.00% 
+    R44_R59_STRICT_cognates_3of3_TYR-only                      46.34%            48.78%             4.88% 
+    R59_BF_Tyrsenian_specific_vs_areal                         59.58%            38.33%             2.09% 
+    R88_PN_onomastic_Tyrsenian-L1_13pct                        60.55%            38.95%             0.50% 
+    R127_Etruscan_rank_5of6_un-syllabarised                    53.02%            46.51%             0.48% 
+
+================================================================================
+D. R142 L2 MARGINAL POSTERIOR
+================================================================================
+
+  L2 marginal posterior (5 hypotheses):
+    hypothesis         prior      R107 post   R142 post   BF (R142/R107)
+    ------------------------------------------------------------------------------
+    H_HATTIC           20.00%     12.44%     30.31%     2.436
+    H_HITTITE          20.00%     51.83%     49.99%     0.964
+    H_LUWIAN           20.00%     16.84%     10.31%     0.612
+    H_HURRIAN          20.00%     12.44%      7.83%     0.629
+    H_OTHER            20.00%      6.45%      1.57%     0.243
+
+  R142 L2 modal: H_HITTITE (P =  49.99%)
+    -> L2 modal UNCHANGED from R107.
+
+  L2 incremental trace:
+    step                                                  H_HATTIC      H_HITTITE     H_LUWIAN      H_HURRIAN     H_OTHER       
+    ----------------------------------------------------------------------------------------------------------------------------
+    prior                                                        20.00%        20.00%        20.00%        20.00%        20.00% 
+    R56_HEAVY_per_word_winning_family                             8.16%        30.61%        12.24%        32.65%        16.33% 
+    R57c_HEAVY_vs_CLEAN_log10_BF_enrichment                      13.00%        43.32%        16.25%        17.33%        10.11% 
+    R88_PN_onomastic_Anatolian-L2_vs_Hurrian                     12.44%        51.83%        16.84%        12.44%         6.45% 
+    R127_Hattic_closest_un-syllabarised                          16.99%        49.98%        14.89%        13.99%         4.15% 
+    R131_Hattic_STRICT_cognates                                  26.04%        49.55%        12.08%        10.09%         2.24% 
+    R135_A-TA-NA_HEAVY_Hattic_triangulation                      30.31%        49.99%        10.31%         7.83%         1.57% 
+
+================================================================================
+E. JOINT MODAL TRIPLE  (CORE_R136 x L1_R142 x L2_R142)
+================================================================================
+
+    #  H_CORE          H_L1            H_L2             P(triple)     cum %
+    ----------------------------------------------------------------------------
+    1  H_NEO           H_TYR_GENETIC   H_HITTITE        20.10%    20.10%
+    2  H_NEO           H_TYR_AREAL     H_HITTITE        17.63%    37.72%
+    3  H_NEO           H_TYR_GENETIC   H_HATTIC         12.18%    49.91%
+    4  H_NEO           H_TYR_AREAL     H_HATTIC         10.69%    60.60%
+    5  H_ANATOLIAN     H_TYR_GENETIC   H_HITTITE         5.60%    66.19%
+    6  H_ANATOLIAN     H_TYR_AREAL     H_HITTITE         4.91%    71.10%
+    7  H_NEO           H_TYR_GENETIC   H_LUWIAN          4.14%    75.25%
+    8  H_NEO           H_TYR_AREAL     H_LUWIAN          3.64%    78.88%
+    9  H_ANATOLIAN     H_TYR_GENETIC   H_HATTIC          3.39%    82.28%
+   10  H_NEO           H_TYR_GENETIC   H_HURRIAN         3.15%    85.43%
+   11  H_ANATOLIAN     H_TYR_AREAL     H_HATTIC          2.98%    88.40%
+   12  H_NEO           H_TYR_AREAL     H_HURRIAN         2.76%    91.16%
+   13  H_ANATOLIAN     H_TYR_GENETIC   H_LUWIAN          1.15%    92.32%
+   14  H_ANATOLIAN     H_TYR_AREAL     H_LUWIAN          1.01%    93.33%
+   15  H_ANATOLIAN     H_TYR_GENETIC   H_HURRIAN         0.88%    94.21%
+   16  H_ANATOLIAN     H_TYR_AREAL     H_HURRIAN         0.77%    94.98%
+   17  H_NEO           H_TYR_GENETIC   H_OTHER           0.63%    95.61%
+   18  H_NEO           H_TYR_AREAL     H_OTHER           0.55%    96.16%
+   19  H_ISOLATE       H_TYR_GENETIC   H_HITTITE         0.49%    96.65%
+   20  H_ISOLATE       H_TYR_AREAL     H_HITTITE         0.43%    97.07%
+
+  R142 joint modal (independence): ('H_NEO', 'H_TYR_GENETIC', 'H_HITTITE')
+  P(joint modal triple) =  20.10%
+
+  Comparison to R136 (pre-L1/L2 update):
+    R136 joint modal: (H_NEO, H_TYR_GENETIC, H_HITTITE) @ 23.80%
+    R142 joint modal: ('H_NEO', 'H_TYR_GENETIC', 'H_HITTITE') @  20.10%
+    -> JOINT MODAL TRIPLE UNCHANGED.
+
+================================================================================
+F. CUMULATIVE LOG10-BF FOR EACH PER-STRATUM MODAL HYPOTHESIS
+================================================================================
+
+  L1 modal H_TYR_GENETIC cumulative log10-BF:
+    log10-odds = log10(p/(1-p))
+    state                              P          log10-odds   d vs prev
+    ---------------------------------------------------------------------------
+    prior                                30.00%    -0.3680             
+    R44_R59_STRICT_cognates_3of3_TYR-only 46.34%    -0.0637      +0.3043
+    R59_BF_Tyrsenian_specific_vs_areal   59.58%    +0.1685      +0.2322
+    R88_PN_onomastic_Tyrsenian-L1_13pct  60.55%    +0.1861      +0.0175
+    R127_Etruscan_rank_5of6_un-syllabarised 53.02%    +0.0525      -0.1336
+
+  L2 modal H_HITTITE cumulative log10-BF:
+    state                              P          log10-odds   d vs prev
+    ---------------------------------------------------------------------------
+    prior                                20.00%    -0.6021             
+    R56_HEAVY_per_word_winning_family    30.61%    -0.3554      +0.2467
+    R57c_HEAVY_vs_CLEAN_log10_BF_enrichment 43.32%    -0.1167      +0.2387
+    R88_PN_onomastic_Anatolian-L2_vs_Hurrian 51.83%    +0.0318      +0.1485
+    R127_Hattic_closest_un-syllabarised  49.98%    -0.0004      -0.0322
+    R131_Hattic_STRICT_cognates          49.55%    -0.0078      -0.0074
+    R135_A-TA-NA_HEAVY_Hattic_triangulation 49.99%    -0.0002      +0.0076
+
+  L2 H_HATTIC cumulative log10-BF (alternative-modal tracker):
+    state                              P          log10-odds   d vs prev
+    ---------------------------------------------------------------------------
+    prior                                20.00%    -0.6021             
+    R56_HEAVY_per_word_winning_family     8.16%    -1.0512      -0.4491
+    R57c_HEAVY_vs_CLEAN_log10_BF_enrichment 13.00%    -0.8257      +0.2254
+    R88_PN_onomastic_Anatolian-L2_vs_Hurrian 12.44%    -0.8475      -0.0218
+    R127_Hattic_closest_un-syllabarised  16.99%    -0.6889      +0.1587
+    R131_Hattic_STRICT_cognates          26.04%    -0.4534      +0.2354
+    R135_A-TA-NA_HEAVY_Hattic_triangulation 30.31%    -0.3616      +0.0918
+
+================================================================================
+G. HONEST VERDICT
+================================================================================
+
+  L1 update summary:
+    H_TYR_GENETIC  R107:  60.55% -> R142:  53.02%  (0.876x)
+    H_TYR_AREAL    R107:  38.95% -> R142:  46.51%  (1.194x)
+    H_OTHER        R107:   0.50% -> R142:   0.48%
+
+  L1 MODAL: H_TYR_GENETIC SURVIVES.
+    R107 modal H_TYR_GENETIC (60.55%) shifts to  53.02% under R142.  The R127 native-script ranking (Etruscan 5/6) imposes a real cost on TYR_GENETIC, but the R44/R59 3 STRICT cognates + R59 BF + R88 13% PN signal still cumulatively dominate.
+
+  L2 update summary:
+    H_HITTITE   R107:  51.83% -> R142:  49.99%  (0.964x)
+    H_HATTIC    R107:  12.44% -> R142:  30.31%  (2.436x)
+    H_LUWIAN    R107:  16.84% -> R142:  10.31%
+    H_HURRIAN   R107:  12.44% -> R142:   7.83%
+    H_OTHER     R107:   6.45% -> R142:   1.57%
+
+  L2 MODAL: H_HITTITE SURVIVES.
+    R107 modal H_HITTITE (51.83%) shifts to  49.99% under R142.  R127/R131/R135 add Hattic-favouring evidence, narrowing the Hittite/Hattic gap, but HITTITE retains a plurality lead because the R56 per-word winning-family signal (Hi 18.7% vs Ha 0% in HEAVY) is L2-direct evidence that the new Hattic-favouring pieces cannot fully offset.
+
+  Joint modal triple summary:
+    R107 (orig):  (H_NEO, H_TYR_GENETIC, H_HITTITE) @ 18.20%
+    R136 (CORE updated):  (H_NEO, H_TYR_GENETIC, H_HITTITE) @ 23.80%
+    R142 (L1+L2 updated): ('H_NEO', 'H_TYR_GENETIC', 'H_HITTITE') @  20.10%
+    -> Joint modal triple SURVIVES.
+
+  Top alternative triples (R142):
+    #2  (H_NEO, H_TYR_AREAL, H_HITTITE) @  17.63%
+    #3  (H_NEO, H_TYR_GENETIC, H_HATTIC) @  12.18%
+    #4  (H_NEO, H_TYR_AREAL, H_HATTIC) @  10.69%
+    #5  (H_ANATOLIAN, H_TYR_GENETIC, H_HITTITE) @   5.60%
+    #6  (H_ANATOLIAN, H_TYR_AREAL, H_HITTITE) @   4.91%
+
+================================================================================
+H. HEADLINE
+================================================================================
+
+  HEADLINE: L1 modal H_TYR_GENETIC SURVIVES at  53.02% (was 60.55%; R127 Etruscan-5/6 ranking imposes a modest cost but R44/R59 cognate evidence still dominates); L2 modal H_HITTITE SURVIVES at  49.99% (was 51.83%; R127/R131/R135 boost H_HATTIC to  30.31% but cannot overtake Hittite); joint modal triple (H_NEO, H_TYR_GENETIC, H_HITTITE) SURVIVES at  20.10%.
+
+================================================================================
+I. CAVEATS
+================================================================================
+
+  * R109 is honestly CORE-routed (Pre-Greek vs Pre-Greek
+    catalogue cross-source), not L1-routed.  Adding it as
+    L1 evidence would be spurious.  The task spec listed it
+    as 'L1 TYR_GENETIC up'; we honour the spec's HONESTY
+    directive by EXCLUDING it from L1.
+  * R127 is primarily CORE-stratum measurement (LA-CORE vs
+    other languages' native-script lexicons).  Its L1/L2
+    implications are INDIRECT but real: Etruscan ranking 5/6
+    is a fact about CORE comparisons; if Etruscan can't get
+    closer to LA in native-script form, the strongest form of
+    L1 TYR_GENETIC (where Etruscan IS the substrate) is harder
+    to defend.  Likewise Hattic ranking 1st boosts H_HATTIC.
+  * R131 is the most directly L2-relevant piece: 2 HEAVY-
+    stratum STRICT hits (KA-PA, A-TA-NA -> Hattic).  But
+    sample is small (183 Hattic items vs 620 CLEAN-CORE; only
+    3 CLEAN-stratum + 2 HEAVY-stratum STRICT hits, no BH-FDR
+    survivors).  Likelihoods are calibrated modestly.
+  * R135 A-TA-NA tie-in partially double-counts R131 KA-PA +
+    A-TA-NA HEAVY-Hattic.  We apply mild likelihoods (close
+    to 0.5 average) to avoid over-counting.
+  * Likelihoods are DECISION-CALIBRATED, not derived from a
+    formal sampling model.  Sensitivity to +-0.10 shifts in
+    likelihoods would change posterior modal probabilities
+    by 5-10 pp.
+  * The conditional-independence assumption between CORE,
+    L1, L2 is the same as R106's design.  Coupled-mode
+    re-runs are not performed here (R136 showed those
+    weights have small effect <2 pp).
+
+================================================================================
+END OF ROUND 142  --  L1 / L2 POSTERIOR RE-DERIVATION
+================================================================================
