@@ -1,0 +1,489 @@
+==============================================================================
+R166 -- PG vs HATTIC SIGN-LEVEL CO-OCCURRENCE ANALYSIS
+Are R158 PG-attributed tokens and Hattic-attributed tokens distinguishable
+from each other and from CLEAN-CORE at the sign level?
+==============================================================================
+
+LA corpus tokens (transliterated, normalised): 1165 unique forms, 3149 occurrences
+
+STRATUM SIZES
+------------------------------------------------------------------------------
+  PG stratum     : 8 distinct tokens, sum attestations = 6
+  Hattic stratum : 16 distinct tokens, sum attestations = 25
+  CLEAN-CORE     : 687 distinct tokens, sum attestations = 943
+
+STRATUM MEMBERSHIPS
+------------------------------------------------------------------------------
+PG tokens (token -> attestations):
+  [DI-KI-TE family]
+     DI-KI-TE                          att=0
+     JA-DI-KI-TE                       att=0
+     JA-DI-KI-TU                       att=1
+     A-DI-KI-TE                        att=1
+     A-DI-KI-TE-TE                     att=1
+  [A-TA-NA family]
+     A-TA-NA                           att=1
+     A-TA-NA-TE                        att=1
+     A-TA-NA-JE                        att=1
+
+Hattic tokens (token -> attestations):
+  [SA-SA-RA family]
+     SA-SA-RA                          att=0
+     SA-SA-RA-ME                       att=2
+     JA-SA-SA-RA                       att=1
+     JA-SA-SA-RA-ME                    att=7
+     JA-SA-SA-RA-MA                    att=1
+     A-SA-SA-RA                        att=1
+     A-SA-SA-RA-ME                     att=1
+  [KA-NA family]
+     KA-NA                             att=2
+     U-NA-KA-NA                        att=1
+     U-NA-KA-NA-SI                     att=4
+     U-NA-RU-KA-NA                     att=0
+     U-NA-RU-KA-NA-SI                  att=1
+     U-NA-RU-KA-NA-TI                  att=1
+     JA-SA-U-NA-KA-NA-SI               att=1
+     KA-NA-NI-TI                       att=1
+  [TA-NA-RA-TE-U-TI-NU]
+     TA-NA-RA-TE-U-TI-NU               att=1
+
+Top 15 CLEAN-CORE tokens (token -> attestations):
+     KU-RO                             att=37
+     SA-RA2                            att=20
+     KI-RO                             att=16
+     A-DU                              att=10
+     KU-PA3-NU                         att=8
+     I-RA2                             att=8
+     DA-RE                             att=7
+     MA-DI                             att=6
+     DI-NA-U                           att=6
+     SA-RU                             att=6
+     KU-NI-SU                          att=5
+     DA-KA                             att=5
+     SA-MA                             att=4
+     JE-DI                             att=4
+     QA-*310-I                         att=4
+
+==============================================================================
+A. UNIGRAM SIGN-FREQUENCY DISTRIBUTIONS
+==============================================================================
+
+  total sign-tokens: PG=31  Hattic=127  CLEAN=2610
+
+  sign  |  PG(n)  PG(%)  | Hattic(n) Hattic(%) | CLEAN(n)  CLEAN(%)
+  ----- | ------- ------ | --------- --------- | --------- --------
+  A     |     5   16.13% |       2    1.57% |     133    5.10%
+  AU    |     0    0.00% |       0    0.00% |       4    0.15%
+  DA    |     0    0.00% |       0    0.00% |     109    4.18%
+  DE    |     0    0.00% |       0    0.00% |      25    0.96%
+  DI    |     5   16.13% |       0    0.00% |      73    2.80%
+  DU    |     0    0.00% |       0    0.00% |      59    2.26%
+  E     |     0    0.00% |       0    0.00% |      14    0.54%
+  I     |     0    0.00% |       0    0.00% |      92    3.52%
+  JA    |     2    6.45% |      10    7.87% |     116    4.44%
+  JE    |     1    3.23% |       0    0.00% |      12    0.46%
+  JU    |     0    0.00% |       0    0.00% |      26    1.00%
+  KA    |     0    0.00% |      12    9.45% |      69    2.64%
+  KE    |     0    0.00% |       0    0.00% |      14    0.54%
+  KI    |     5   16.13% |       0    0.00% |      88    3.37%
+  KO    |     0    0.00% |       0    0.00% |      10    0.38%
+  KU    |     0    0.00% |       0    0.00% |     118    4.52%
+  MA    |     0    0.00% |       1    0.79% |      72    2.76%
+  ME    |     0    0.00% |      10    7.87% |      25    0.96%
+  MI    |     0    0.00% |       0    0.00% |      72    2.76%
+  MU    |     0    0.00% |       0    0.00% |       8    0.31%
+  NA    |     3    9.68% |      22   17.32% |      41    1.57%
+  NE    |     0    0.00% |       0    0.00% |      40    1.53%
+  NI    |     0    0.00% |       1    0.79% |      45    1.72%
+  NU    |     0    0.00% |       1    0.79% |      48    1.84%
+  O     |     0    0.00% |       0    0.00% |      10    0.38%
+  PA    |     0    0.00% |       0    0.00% |      69    2.64%
+  PA3   |     0    0.00% |       0    0.00% |      32    1.23%
+  PI    |     0    0.00% |       0    0.00% |      41    1.57%
+  PO    |     0    0.00% |       0    0.00% |       7    0.27%
+  PU    |     0    0.00% |       0    0.00% |      16    0.61%
+  PU2   |     0    0.00% |       0    0.00% |      11    0.42%
+  QA    |     0    0.00% |       0    0.00% |      38    1.46%
+  QE    |     0    0.00% |       0    0.00% |      32    1.23%
+  RA    |     0    0.00% |      15   11.81% |      80    3.07%
+  RA2   |     0    0.00% |       0    0.00% |      48    1.84%
+  RE    |     0    0.00% |       0    0.00% |      91    3.49%
+  RI    |     0    0.00% |       0    0.00% |      60    2.30%
+  RO    |     0    0.00% |       0    0.00% |      84    3.22%
+  RU    |     0    0.00% |       3    2.36% |      58    2.22%
+  SA    |     0    0.00% |      29   22.83% |      98    3.75%
+  SE    |     0    0.00% |       0    0.00% |      51    1.95%
+  SI    |     0    0.00% |       6    4.72% |      49    1.88%
+  SU    |     0    0.00% |       0    0.00% |      41    1.57%
+  TA    |     3    9.68% |       1    0.79% |      83    3.18%
+  TA2   |     0    0.00% |       0    0.00% |      12    0.46%
+  TE    |     6   19.35% |       1    0.79% |      71    2.72%
+  TI    |     0    0.00% |       3    2.36% |      38    1.46%
+  TO    |     0    0.00% |       0    0.00% |      16    0.61%
+  TU    |     1    3.23% |       0    0.00% |      52    1.99%
+  U     |     0    0.00% |      10    7.87% |      38    1.46%
+  WA    |     0    0.00% |       0    0.00% |      25    0.96%
+  WI    |     0    0.00% |       0    0.00% |      17    0.65%
+  ZA    |     0    0.00% |       0    0.00% |      29    1.11%
+
+==============================================================================
+B. INITIAL-SIGN DISTRIBUTIONS
+==============================================================================
+
+  sign  | PG  | Hattic | CLEAN
+  ----- | --- | ------ | -----
+  A     |   5 |      2 |   115
+  AU    |   0 |      0 |     3
+  DA    |   0 |      0 |    52
+  DE    |   0 |      0 |     6
+  DI    |   1 |      0 |    26
+  DU    |   0 |      0 |    21
+  E     |   0 |      0 |     5
+  I     |   0 |      0 |    47
+  JA    |   2 |     10 |    40
+  JE    |   0 |      0 |     4
+  JU    |   0 |      0 |     3
+  KA    |   0 |      3 |    29
+  KE    |   0 |      0 |     4
+  KI    |   0 |      0 |    40
+  KO    |   0 |      0 |     4
+  KU    |   0 |      0 |    84
+  MA    |   0 |      0 |    23
+  ME    |   0 |      0 |     4
+  MI    |   0 |      0 |    19
+  NA    |   0 |      0 |     5
+  NE    |   0 |      0 |     2
+  NI    |   0 |      0 |     6
+  NU    |   0 |      0 |    11
+  O     |   0 |      0 |     6
+  PA    |   0 |      0 |    30
+  PA3   |   0 |      0 |     5
+  PI    |   0 |      0 |    16
+  PO    |   0 |      0 |     4
+  PU    |   0 |      0 |     7
+  PU2   |   0 |      0 |     3
+  QA    |   0 |      0 |    26
+  QE    |   0 |      0 |    18
+  RA    |   0 |      0 |    10
+  RA2   |   0 |      0 |     2
+  RE    |   0 |      0 |    13
+  RI    |   0 |      0 |    13
+  RO    |   0 |      0 |     5
+  RU    |   0 |      0 |    15
+  SA    |   0 |      3 |    56
+  SE    |   0 |      0 |     7
+  SI    |   0 |      0 |    28
+  SU    |   0 |      0 |    10
+  TA    |   0 |      1 |    23
+  TA2   |   0 |      0 |     2
+  TE    |   0 |      0 |    17
+  TI    |   0 |      0 |    12
+  TO    |   0 |      0 |     4
+  TU    |   0 |      0 |    21
+  U     |   0 |      8 |    19
+  WA    |   0 |      0 |     9
+  WI    |   0 |      0 |     9
+
+==============================================================================
+C. FINAL-SIGN DISTRIBUTIONS
+==============================================================================
+
+  sign  | PG  | Hattic | CLEAN
+  ----- | --- | ------ | -----
+  A     |   0 |      0 |     6
+  DA    |   0 |      0 |    18
+  DE    |   0 |      0 |     9
+  DI    |   0 |      0 |    26
+  DU    |   0 |      0 |    22
+  E     |   0 |      0 |     7
+  I     |   0 |      0 |    19
+  JA    |   0 |      0 |    52
+  JE    |   1 |      0 |     7
+  JU    |   0 |      0 |    16
+  KA    |   0 |      0 |    26
+  KE    |   0 |      0 |     7
+  KI    |   0 |      0 |    24
+  KU    |   0 |      0 |    14
+  MA    |   0 |      1 |    24
+  ME    |   0 |     10 |    13
+  MI    |   0 |      0 |    30
+  MU    |   0 |      0 |     6
+  NA    |   1 |      4 |     0
+  NE    |   0 |      0 |    33
+  NI    |   0 |      0 |    18
+  NU    |   0 |      1 |    22
+  O     |   0 |      0 |     2
+  PA    |   0 |      0 |    20
+  PA3   |   0 |      0 |    10
+  PI    |   0 |      0 |    12
+  PU    |   0 |      0 |     8
+  PU2   |   0 |      0 |     4
+  QA    |   0 |      0 |     7
+  QE    |   0 |      0 |     9
+  RA    |   0 |      3 |    43
+  RA2   |   0 |      0 |    39
+  RE    |   0 |      0 |    53
+  RI    |   0 |      0 |    18
+  RO    |   0 |      0 |    74
+  RU    |   0 |      0 |    29
+  SA    |   0 |      0 |    18
+  SE    |   0 |      0 |    31
+  SI    |   0 |      6 |     0
+  SU    |   0 |      0 |    14
+  TA    |   0 |      0 |    33
+  TA2   |   0 |      0 |     9
+  TE    |   5 |      0 |    38
+  TI    |   0 |      2 |     0
+  TO    |   0 |      0 |     4
+  TU    |   1 |      0 |    20
+  U     |   0 |      0 |    13
+  WA    |   0 |      0 |     7
+  WI    |   0 |      0 |     8
+  ZA    |   0 |      0 |    19
+
+==============================================================================
+D. PAIRWISE CHI-SQUARE TESTS (UNIGRAM DISTRIBUTION)
+==============================================================================
+
+  PG         vs Hattic      chi2 =   111.44   df =  19   p ~ 0.0000   [ASYMPTOTIC-VIOLATED (19/20 cells with E<5)]
+  PG         vs CLEAN       chi2 =   113.19   df =  52   p ~ 0.0000   [ASYMPTOTIC-VIOLATED (53/53 cells with E<5)]
+  Hattic     vs CLEAN       chi2 =   439.00   df =  52   p ~ 0.0000   [ASYMPTOTIC-VIOLATED (48/53 cells with E<5)]
+
+  Initial-sign distributions:
+  PG         vs Hattic      chi2 =    17.45   df =   6   p ~ 0.0079   [ASYMPTOTIC-VIOLATED (7/7 cells with E<5)]
+  PG         vs CLEAN       chi2 =    32.77   df =  50   p ~ 0.9716   [ASYMPTOTIC-VIOLATED (51/51 cells with E<5)]
+  Hattic     vs CLEAN       chi2 =   152.57   df =  50   p ~ 0.0000   [ASYMPTOTIC-VIOLATED (51/51 cells with E<5)]
+
+  Final-sign distributions:
+  PG         vs Hattic      chi2 =    30.46   df =   9   p ~ 0.0004   [ASYMPTOTIC-VIOLATED (10/10 cells with E<5)]
+  PG         vs CLEAN       chi2 =   202.21   df =  49   p ~ 0.0000   [ASYMPTOTIC-VIOLATED (50/50 cells with E<5)]
+  Hattic     vs CLEAN       chi2 =   586.67   df =  51   p ~ 0.0000   [ASYMPTOTIC-VIOLATED (52/52 cells with E<5)]
+
+  Caveat: with N this small and many sparse cells, the Wilson-Hilferty p-value
+  is approximate.  Treat flagged tests (ASYMPTOTIC-VIOLATED) as exploratory.
+
+==============================================================================
+E. JENSEN-SHANNON DIVERGENCE (BITS)
+==============================================================================
+
+  pair                     JS(unigram)  JS(initial)  JS(final)
+  ----------------------   -----------  -----------  ---------
+  PG      <-> Hattic         0.7193       0.5279       0.8641
+  PG      <-> CLEAN          0.5614       0.6209       0.8260
+  Hattic  <-> CLEAN          0.5133       0.5908       0.8295
+
+  Interpretation:
+    JS = 0   identical distributions
+    JS = 1   maximally divergent (over binary distributions)
+
+==============================================================================
+F. BIGRAM CO-OCCURRENCE
+==============================================================================
+
+  Top 15 bigrams in each stratum (attestation-weighted):
+  -- PG (total 23 bigram-tokens) --
+     DI   -KI      n=5
+     KI   -TE      n=4
+     A    -TA      n=3
+     TA   -NA      n=3
+     JA   -DI      n=2
+     A    -DI      n=2
+     KI   -TU      n=1
+     TE   -TE      n=1
+     NA   -TE      n=1
+     NA   -JE      n=1
+
+  -- Hattic (total 100 bigram-tokens) --
+     SA   -SA      n=14
+     SA   -RA      n=14
+     KA   -NA      n=12
+     RA   -ME      n=10
+     JA   -SA      n=10
+     U    -NA      n=9
+     NA   -KA      n=6
+     NA   -SI      n=6
+     NA   -RU      n=3
+     RU   -KA      n=3
+     A    -SA      n=2
+     RA   -MA      n=1
+     NA   -TI      n=1
+     SA   -U       n=1
+     NA   -NI      n=1
+
+  -- CLEAN (total 1667 bigram-tokens) --
+     KU   -RO      n=39
+     SA   -RA2     n=21
+     KI   -RO      n=17
+     A    -DU      n=15
+     KU   -PA3     n=14
+     DA   -RE      n=12
+     KU   -PA      n=10
+     A    -RA      n=9
+     PA   -JA      n=9
+     RE   -ZA      n=9
+     MI   -DA      n=9
+     PA3  -NU      n=8
+     JA   -RE      n=8
+     DI   -NA      n=8
+     KU   -NI      n=8
+
+  Bigram JS divergence:
+     PG     <-> Hattic   = 0.9740
+     PG     <-> CLEAN    = 0.9412
+     Hattic <-> CLEAN    = 0.9230
+
+==============================================================================
+G. SIGNATURE SIGNS (log2 lift vs CLEAN-CORE, pseudo-count 0.5)
+==============================================================================
+
+  PG signature signs (top 12 over-represented vs CLEAN):
+     JE     lift =  +2.46   PG=  1   CLEAN=  12
+     AU     lift =  +2.35   PG=  0   CLEAN=   4
+     TE     lift =  +2.06   PG=  6   CLEAN=  71
+     NA     lift =  +1.95   PG=  3   CLEAN=  41
+     DI     lift =  +1.78   PG=  5   CLEAN=  73
+     PO     lift =  +1.61   PG=  0   CLEAN=   7
+     KI     lift =  +1.51   PG=  5   CLEAN=  88
+     MU     lift =  +1.43   PG=  0   CLEAN=   8
+     O      lift =  +1.13   PG=  0   CLEAN=  10
+     KO     lift =  +1.13   PG=  0   CLEAN=  10
+     PU2    lift =  +1.00   PG=  0   CLEAN=  11
+     TA     lift =  +0.94   PG=  3   CLEAN=  83
+
+  PG depleted signs (bottom 6 vs CLEAN):
+     RO     lift =  -1.88   PG=  0   CLEAN=  84
+     RE     lift =  -2.00   PG=  0   CLEAN=  91
+     I      lift =  -2.01   PG=  0   CLEAN=  92
+     SA     lift =  -2.10   PG=  0   CLEAN=  98
+     DA     lift =  -2.26   PG=  0   CLEAN= 109
+     KU     lift =  -2.37   PG=  0   CLEAN= 118
+
+  Hattic signature signs (top 12 over-represented vs CLEAN):
+     NA     lift =  +3.22   Hattic= 22   CLEAN=  41
+     ME     lift =  +2.82   Hattic= 10   CLEAN=  25
+     SA     lift =  +2.36   Hattic= 29   CLEAN=  98
+     U      lift =  +2.23   Hattic= 10   CLEAN=  38
+     RA     lift =  +1.73   Hattic= 15   CLEAN=  80
+     KA     lift =  +1.63   Hattic= 12   CLEAN=  69
+     SI     lift =  +1.17   Hattic=  6   CLEAN=  49
+     AU     lift =  +0.93   Hattic=  0   CLEAN=   4
+     TI     lift =  +0.64   Hattic=  3   CLEAN=  38
+     JA     lift =  +0.63   Hattic= 10   CLEAN= 116
+     PO     lift =  +0.20   Hattic=  0   CLEAN=   7
+     RU     lift =  +0.04   Hattic=  3   CLEAN=  58
+
+  Hattic depleted signs (bottom 6 vs CLEAN):
+     RO     lift =  -3.30   Hattic=  0   CLEAN=  84
+     KI     lift =  -3.37   Hattic=  0   CLEAN=  88
+     RE     lift =  -3.41   Hattic=  0   CLEAN=  91
+     I      lift =  -3.43   Hattic=  0   CLEAN=  92
+     DA     lift =  -3.67   Hattic=  0   CLEAN= 109
+     KU     lift =  -3.79   Hattic=  0   CLEAN= 118
+
+  PG vs HATTIC head-to-head (top 8 PG-favouring signs):
+     KI     lift =  +5.20   PG=  5   Hattic=  0
+     DI     lift =  +5.20   PG=  5   Hattic=  0
+     TE     lift =  +3.86   PG=  6   Hattic=  1
+     TA     lift =  +2.96   PG=  3   Hattic=  1
+     A      lift =  +2.88   PG=  5   Hattic=  2
+     JA     lift =  -0.33   PG=  2   Hattic= 10
+     NA     lift =  -0.94   PG=  3   Hattic= 22
+     RU     lift =  -1.07   PG=  0   Hattic=  3
+
+  PG vs HATTIC head-to-head (top 8 Hattic-favouring signs):
+     RU     lift =  -1.07   PG=  0   Hattic=  3
+     TI     lift =  -1.07   PG=  0   Hattic=  3
+     SI     lift =  -1.96   PG=  0   Hattic=  6
+     ME     lift =  -2.65   PG=  0   Hattic= 10
+     U      lift =  -2.65   PG=  0   Hattic= 10
+     KA     lift =  -2.90   PG=  0   Hattic= 12
+     RA     lift =  -3.21   PG=  0   Hattic= 15
+     SA     lift =  -4.14   PG=  0   Hattic= 29
+
+==============================================================================
+H. MUTUAL INFORMATION I(SIGN ; STRATUM)
+==============================================================================
+
+  3-way MI (PG, Hattic, CLEAN)  = 0.1129 bits
+  H(STRATUM)                    = 0.3565 bits
+  MI / H(STRATUM)               = 0.3167  (fraction of stratum entropy explained by sign)
+
+  Top 10 signs by MI contribution (sign distinguishes strata most):
+     NA     MI contrib = 0.0160 bits
+     SA     MI contrib = 0.0140 bits
+     ME     MI contrib = 0.0059 bits
+     RA     MI contrib = 0.0049 bits
+     U      MI contrib = 0.0044 bits
+     DI     MI contrib = 0.0043 bits
+     KI     MI contrib = 0.0042 bits
+     TE     MI contrib = 0.0041 bits
+     KA     MI contrib = 0.0037 bits
+     KU     MI contrib = 0.0036 bits
+
+  2-way MI (PG vs Hattic only)  = 0.4961 bits
+  Top 8 signs distinguishing PG from Hattic:
+     DI     MI contrib = 0.0744 bits
+     KI     MI contrib = 0.0744 bits
+     TE     MI contrib = 0.0650 bits
+     SA     MI contrib = 0.0578 bits
+     A      MI contrib = 0.0401 bits
+     RA     MI contrib = 0.0299 bits
+     TA     MI contrib = 0.0261 bits
+     KA     MI contrib = 0.0239 bits
+
+==============================================================================
+I. TOKEN LENGTH (syllables)
+==============================================================================
+
+  syllables |  PG  | Hattic | CLEAN
+  --------- | ---- | ------ | -----
+          2 |    0 |      2 |   467
+          3 |    2 |      1 |   312
+          4 |    5 |      6 |   120
+          5 |    1 |     14 |    25
+          6 |    0 |      2 |    12
+          7 |    0 |      2 |     4
+          8 |    0 |      0 |     1
+          9 |    0 |      0 |     1
+         18 |    0 |      0 |     1
+
+  Mean length (syl, attestation-weighted): PG = 3.88   Hattic = 4.70   CLEAN = 2.77
+
+==============================================================================
+J. VERDICT  --  ARE PG AND HATTIC DISTINGUISHABLE AT SIGN LEVEL?
+==============================================================================
+
+  JS(PG, Hattic) = 0.7193
+  JS(PG, CLEAN)  = 0.5614
+  JS(Hattic, CLEAN) = 0.5133
+
+  JS(PG, Hattic) / mean(JS(PG, CLEAN), JS(Hattic, CLEAN)) = 1.339
+
+  Sign-level verdict: DISTINGUISHABLE: PG and Hattic look about as different from each other as either looks from CLEAN-CORE.
+  Substrate-model regime: consistent with TWO DISTINCT substrate languages
+
+  Bigram corroboration:
+     JS_bigram(PG, Hattic) = 0.9740
+     JS_bigram(PG, CLEAN)  = 0.9412
+     JS_bigram(Hattic, CLEAN) = 0.9230
+
+  HONEST CAVEATS:
+   1. PG stratum has 8 type tokens with sum attestations 6.
+      Hattic stratum has 16 type tokens with sum attestations 25.
+      Bigrams are sparse; chi-square asymptotics may fail.
+   2. The PG stratum is dominated by DI-KI-TE/A-TA-NA forms (DI, KI, TE, A, TA, NA).
+      The Hattic stratum is dominated by SA-SA-RA + KA-NA + U-NA-* forms.
+      The signature-sign over/under-representation reflects family-level vocabulary,
+      not a phonotactic SIGNATURE of the source language per se.
+   3. Three of the PG attestations (JA-DI-KI-TU, A-DI-KI-TE, A-DI-KI-TE-TE) and many
+      of the Hattic attestations carry the JA-/A- prefix which is itself an
+      Aegean-areal article/vocative marker; it is not diagnostic of EITHER PG or
+      Hattic source individually.
+   4. CLEAN-CORE here is the surface LA corpus minus all substrate/Tyrsenian/cultic
+      tokens; it is itself a *substrate-language* (LA-CORE) sample, not a neutral
+      reference.  Differences between PG/Hattic and CLEAN partly reflect substrate-vs-
+      core differences, not absolute distance.
+
+==============================================================================
+END OF R166
+==============================================================================
