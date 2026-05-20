@@ -1,0 +1,338 @@
+================================================================================
+HATTIC STRICT R130
+Comprehensive Hattic database vs LA-CORE STRICT cognate test.
+R127 ranked Hattic closest (distance 1.466) on un-syllabarised
+phonotactic profile; this round tests whether that closeness
+translates into more STRICT lexical hits than R109/R117.
+================================================================================
+
+Corpus loaded                : 1721 inscriptions
+Distinct LA tokens (raw)     : 1165
+Usable LA lexemes            : 845
+CLEAN-CORE size              : 620 lexemes
+HEAVY-Tyrsenian size         : 134 lexemes
+PARTIAL-Tyrsenian size       : 91 lexemes
+
+================================================================================
+HATTIC DATABASE (R130)
+================================================================================
+Raw candidates entered       : 202
+STRICT validator accepted    : 183
+STRICT validator rejected    : 19
+
+Recognized sources:
+  ['HattOn', 'KMTopo', 'Klin96', 'Soy04']
+
+Hattic-specific markers (priority):
+  Geminate laryngeals   : -hh-, -hhh-, -hhw-
+  Sibilant-h cluster    : sh-, shk-, shp-, shr-, sht-
+  Z-cluster onset       : zz-, zw-, zn-, zk-, zp-, zl-, zt-
+  Initial laryngeal h-  : hl-, hr-, hm-, hn-, hp-, hs-, ht-, hw-, hy-
+  Geminate consonants   : -tt-, -ll-, -nn-, -mm-, -rr-, -kk-, -pp-, -ss-
+  Prefix-fusion         : kt-, tn-, tp-, rn-, rm-, lm-, ln-, mn-
+  Cluster onsets        : kp-, ks-, kth-
+
+Source distribution (R130 Hattic STRICT-validated only):
+  Soy04   : 109 items
+  Klin96  : 35 items
+  KMTopo  : 29 items
+  HattOn  : 10 items
+
+Semantic class breakdown (top 30 tags):
+  cult               47
+  theonym            45
+  place              42
+  toponym            38
+  abstract           27
+  divine             26
+  god                24
+  goddess            20
+  sacred             16
+  royal              14
+  king               11
+  role               11
+  name               11
+  title              10
+  priest             8
+  sun                7
+  person             7
+  substance          7
+  ritual             6
+  throne             5
+  spirit             5
+  ruler              5
+  building           5
+  gate               5
+  instrument         5
+  music              5
+  war                4
+  container          4
+  verb               4
+  flora              3
+
+Rejected items: 19
+  HA001  taru                 src=Soy04 markers=['tr-']
+  HA014  kamrusepa            src=Soy04 markers=['km-', '-rs-']
+  HA059  ne                   src=Soy04 markers=[]
+  HA104  kursa                src=Klin96 markers=['krs-', '-rs-']
+  HA116  azu                  src=Soy04 markers=[]
+  HA117  wesi                 src=Soy04 markers=['ws-']
+  HA205  ankuwa               src=Soy04 markers=['-nk-']
+  HA210  samuha               src=KMTopo markers=['sm-', '-mh-']
+  HA212  salipa               src=KMTopo markers=['sl-', '-lp-']
+  HA234  shapinuwa            src=KMTopo markers=['sh-', 'sp-', '-nw-']
+  HA235  sapinuwa             src=KMTopo markers=['sp-', '-nw-']
+  HA402  tashmisu             src=Klin96 markers=['ts-', '-sm-']
+  HA500  pirwa                src=HattOn markers=['pr-', '-rw-']
+  HA503  siu                  src=HattOn markers=[]
+  HA604  samuha_k             src=Klin96 markers=['sm-', '-mh-']
+  HA613  kursa_k              src=Klin96 markers=['krs-', '-rs-']
+  HA700  kuwatu               src=Soy04 markers=['kw-', '-wt-']
+  HA710  wesi_z               src=Soy04 markers=['ws-']
+  HA719  tarpis               src=Soy04 markers=['trp-', '-rp-']
+
+================================================================================
+MAIN SEARCH  :  CLEAN-CORE x HATTIC (R130)
+================================================================================
+Total CLEAN-CORE x HATTIC pairs scored: 103012
+
+REGIME            phon>=  sem-filter                      hits
+  STRICT          0.65    sem==1 + len-OK + non-triv      3
+  MODERATE        0.55    sem==1 OR same-class            26
+  LOOSE           0.45    sem-class-compatible            3713
+
+BH-FDR survivors (alpha=0.05):
+  STRICT BH-FDR        : 0
+  MODERATE BH-FDR      : 0
+  LOOSE BH-FDR         : 0
+  STRICT Bonferroni    : 0
+
+--------------------------------------------------------------------------------
+TOP-30 LA-CORE x HATTIC PAIRS  (combined across regimes, by phon)
+--------------------------------------------------------------------------------
+  LA             Hattic             src      phon   lcs  sem   class  len   reg
+  TA-TA          attai              Soy04    0.930  2    -     Y      Y     -
+  KU-PA3-PA3     kappara            Soy04    0.883  3    -     Y      Y     LOO
+  KU-PA3-PA3     kappara_x          Klin96   0.883  3    -     Y      Y     LOO
+  NI-RA          zinar              Soy04    0.870  2    -     Y      Y     LOO
+  KA-KU          kasku              Soy04    0.870  2    -     Y      Y     LOO
+  RU-MA          hurma              KMTopo   0.870  2    -     Y      Y     LOO
+  TA-RA          hatra              KMTopo   0.870  2    -     Y      Y     LOO
+  RA-*314-RA     harran             KMTopo   0.870  2    -     Y      Y     LOO
+  A-KA-TA        katapa             KMTopo   0.870  2    -     Y      Y     LOO
+  A-KA-TA        kataha_p           Klin96   0.870  2    -     Y      Y     LOO
+  *309B-*34-PU-PI huppi              Soy04    0.870  2    -     Y      Y     LOO
+  A-TO-*349-TO-I attai              Soy04    0.850  2    -     Y      Y     -
+  NA-*21F-NE     anna               Soy04    0.825  2    -     Y      Y     -
+  A-*301-KI-TA-A katapa             KMTopo   0.820  2    -     Y      Y     LOO
+  A-*301-KI-TA-A kataha_p           Klin96   0.820  2    -     Y      Y     LOO
+  SA-RA2         ishara_h           Klin96   0.800  2    0     n      Y     -
+  SA-RA          ishara_h           Klin96   0.800  2    0     n      Y     -
+  A-RU-RA        harran             KMTopo   0.800  2    -     Y      Y     LOO
+  SI-RA          ishara_h           Klin96   0.800  2    -     Y      Y     LOO
+  TA-PA          katapa             KMTopo   0.800  2    -     Y      Y     LOO
+  KU-PA3-PA3     kappi              Soy04    0.790  3    -     Y      Y     LOO
+  KU-NI-SU       kuzanisu           Soy04    0.788  3    0     n      Y     -
+  KA-KU          pakkun             Soy04    0.783  2    -     Y      Y     LOO
+  KU-PA3-PA3     huppara            Soy04    0.783  2    -     Y      Y     LOO
+  KA-RA2         kallar             Soy04    0.783  2    -     Y      Y     LOO
+  TA-TA          kattah             Soy04    0.783  2    -     Y      Y     LOO
+  TA-TA          katkat             Soy04    0.783  2    -     Y      Y     LOO
+  A-KA-TA        kastama            KMTopo   0.783  2    -     Y      Y     LOO
+  A-PA-KI        hapalki            Soy04    0.783  2    -     Y      Y     LOO
+  A-*301-KI-TA-A kaitahha           Soy04    0.783  2    -     Y      Y     LOO
+
+--------------------------------------------------------------------------------
+STRICT REGIME SURVIVORS (phon>=0.65, sem==1) - all listed
+--------------------------------------------------------------------------------
+  KU-PA          -- kappi                src=Soy04    phon=0.695 lcs=2 la-skel='kp' ha-skel='kpp' overlap=['container', 'vessel']
+  KU-PA          -- katapa               src=KMTopo   phon=0.660 lcs=2 la-skel='kp' ha-skel='ktp' overlap=['place', 'toponym']
+  SA-RA2         -- shartalla            src=Soy04    phon=0.651 lcs=2 la-skel='sr' ha-skel='srtll' overlap=['abstract']
+
+--------------------------------------------------------------------------------
+MODERATE REGIME SURVIVORS  (phon>=0.55, top 40)
+--------------------------------------------------------------------------------
+  LA             Hattic             src      phon   lcs  sem   overlap_or_class
+  KU-PA          kappi              Soy04    0.695  2    1     container,vessel
+  KA-U-DE-TA     katte              Soy04    0.667  2    0     [admin,king,ruler,title]
+  KA-U-DE-TA     katte_x            Klin96   0.667  2    0     [admin,king,ruler,title]
+  KU-PA          katapa             KMTopo   0.660  2    1     place,toponym
+  SA-RA2         shartalla          Soy04    0.651  2    1     abstract
+  SA-RA          shartalla          Soy04    0.651  2    0     [abstract,admin,sacred]
+  KI-RO          kahriya            Soy04    0.637  2    1     abstract
+  KI-RE-TA-NA    pithana            Soy04    0.625  2    0     [abstract,admin,king]
+  PI-TA-KA-SE    pithana            Soy04    0.625  2    0     [abstract,admin,header,king]
+  KU-NI-SU       kummanni           KMTopo   0.605  2    1     place,toponym
+  KA-U-DE-TA     kattah             Soy04    0.605  2    0     [admin,queen,title]
+  KA-U-DE-TA     katkat             Soy04    0.605  2    0     [abstract,admin,earth]
+  PI-TA-KA-SE    kappinas           Soy04    0.587  2    1     abstract
+  KU-NI-SU       kuhsa              KMTopo   0.573  2    1     place,toponym
+  TE-RI          zithara            KMTopo   0.573  2    1     place,toponym
+  PA-TA          hupesta            KMTopo   0.573  2    1     place,toponym
+  KU-PA3-NU      tipiluna           HattOn   0.571  2    1     name,person
+  SE-TO-I-JA     hupesta            KMTopo   0.571  2    1     place,toponym
+  KI-RE-TA-NA    kattah             Soy04    0.558  2    0     [abstract,admin,queen,title]
+  KI-RE-TA-NA    katkat             Soy04    0.558  2    1     abstract
+  KI-RE-TA-NA    kallar             Soy04    0.558  2    1     abstract
+  PI-TA-KA-SE    katkat             Soy04    0.558  2    1     abstract
+  KU-NI-SU       kanesh             Soy04    0.557  3    1     place,toponym
+  KU-NI-SU       narasi             Klin96   0.550  2    0     [cretan,mountain,place,toponym]
+  PA-I-TO        hupesta            KMTopo   0.550  2    1     place,toponym
+  KU-PA          kasapina           Soy04    0.550  2    1     place,toponym
+
+================================================================================
+CONTROLS:  LA-CORE x non-Hattic wordlists
+================================================================================
+  wordlist       pairs    STRICT   MODERATE   LOOSE   
+  HATTIC         103012   3        26         3713    
+  LATIN          27734    1        1          604     
+  SUMERIAN       21508    0        2          300     
+  BASQUE         27734    0        4          746     
+
+Normalised (per-million-pairs) hit rate:
+  wordlist       STRICT     MODERATE   LOOSE     
+  HATTIC         29.1       252.4      36044.3   
+  LATIN          36.1       36.1       21778.3   
+  SUMERIAN       0.0        93.0       13948.3   
+  BASQUE         0.0        144.2      26898.4   
+
+================================================================================
+BAYES FACTOR  (Hattic hit-rate vs each control hit-rate)
+================================================================================
+BF approx = (Hattic hit rate + prior) / (Control hit rate + prior)
+BF > 1 favours 'Hattic enriched over control'.
+BF > 3 = substantial.  BF > 10 = strong.  BF < 0.33 = control-enriched.
+
+  Regime STRICT:
+    HATTIC vs LATIN     : BF = 0.63  (HATTIC 3/103012  vs LATIN 1/27734)
+    HATTIC vs SUMERIAN  : BF = 1.46  (HATTIC 3/103012  vs SUMERIAN 0/21508)
+    HATTIC vs BASQUE    : BF = 1.88  (HATTIC 3/103012  vs BASQUE 0/27734)
+
+  Regime MODERATE:
+    HATTIC vs LATIN     : BF = 4.76  (HATTIC 26/103012  vs LATIN 1/27734)
+    HATTIC vs SUMERIAN  : BF = 2.21  (HATTIC 26/103012  vs SUMERIAN 2/21508)
+    HATTIC vs BASQUE    : BF = 1.59  (HATTIC 26/103012  vs BASQUE 4/27734)
+
+  Regime LOOSE:
+    HATTIC vs LATIN     : BF = 1.65  (HATTIC 3713/103012  vs LATIN 604/27734)
+    HATTIC vs SUMERIAN  : BF = 2.58  (HATTIC 3713/103012  vs SUMERIAN 300/21508)
+    HATTIC vs BASQUE    : BF = 1.34  (HATTIC 3713/103012  vs BASQUE 746/27734)
+
+================================================================================
+STRICT SURVIVORS BY HATTIC SOURCE  (corroboration check)
+================================================================================
+  Soy04   : 2 STRICT survivors
+    KU-PA          -> kappi                phon=0.695
+    SA-RA2         -> shartalla            phon=0.651
+  KMTopo  : 1 STRICT survivors
+    KU-PA          -> katapa               phon=0.660
+
+================================================================================
+MULTI-SOURCE CORROBORATION  (LA word in >=2 Hattic sources)
+================================================================================
+  KU-PA          matched in 2 Hattic sources: ['KMTopo', 'Soy04']
+    Soy04    -> kappi                phon=0.695
+    KMTopo   -> katapa               phon=0.660
+
+================================================================================
+TRIANGULATION  (Hattic STRICT vs R103 B14 / R108 non-B14 PG)
+================================================================================
+If a LA word appears in BOTH a Hattic STRICT hit AND an R103 B14
+or R108 non-B14 Pre-Greek STRICT hit, that is a 'genuine substrate'
+multi-witness candidate -- the same LA word independently flagged
+by Pre-Greek catalogues AND a Hattic substrate database.
+
+R103 B14   STRICT LA words : ['KA-RU', 'KU-NI-SU', 'KU-PA-RI', 'KU-PA3-RI-JA', 'PA-I-TO', 'SA-RA', 'SA-RA2', 'SA-SA-ME', 'SI-KI-RA', 'TE-RI']
+R108 nB14  STRICT LA words : ['DA-RE', 'KU-NI-SU', 'KU-PA', 'KU-PA-RI', 'KU-PA3-RI-JA', 'PA-I-TO', 'PA-TA', 'SA-RA', 'SA-RA2', 'SA-SA-ME', 'SI-KI-RA', 'SU-KI-RI-TA', 'TE-RI']
+R130 HATTIC STRICT LA words: ['KU-PA', 'SA-RA2']
+Triangulation (Hattic + B14)   : 1
+  SA-RA2:
+    B14    : [('saronida', 0.667)]
+    Hattic : [('shartalla', 'Soy04', 0.6514285714285715)]
+Triangulation (Hattic + nB14)  : 2
+  KU-PA: also in R108 non-B14 STRICT
+    Hattic refs: [('kappi', 'Soy04', 0.6950000000000001), ('katapa', 'KMTopo', 0.66)]
+  SA-RA2: also in R108 non-B14 STRICT
+    Hattic refs: [('shartalla', 'Soy04', 0.6514285714285715)]
+Triangulation (Hattic + B14 + nB14): 1
+  SA-RA2: in all three catalogues' STRICT lists
+
+================================================================================
+HEAVY-STRATUM CROSS-CHECK  (Hattic vs HEAVY-Tyrsenian LA)
+================================================================================
+R57 reported HEAVY-Tyrsenian Layer-2 was closest to Hattic.  Are
+there Hattic STRICT matches against HEAVY-Tyrsenian LA words
+beyond the known SA-SA-RA / tabarna family?
+
+HEAVY x Hattic pairs scored : 22386
+HEAVY x Hattic STRICT       : 2
+HEAVY x Hattic MODERATE     : 14
+
+HEAVY x Hattic STRICT survivors:
+  KA-PA          -> kappi                src=Soy04    phon=0.695 overlap=['container', 'vessel']
+  A-TA-NA        -> estan                src=Soy04    phon=0.660 overlap=['divine', 'theonym']
+
+HEAVY x Hattic top-15 MODERATE pairs:
+  A-TA-NA        -> taknaz_da            src=Soy04    phon=0.783
+  TI-NA          -> pithana              src=Soy04    phon=0.713
+  KA-PA          -> kappi                src=Soy04    phon=0.695
+  A-TA-NA        -> estan                src=Soy04    phon=0.660
+  A-TA-RE        -> tahurpa              src=KMTopo   phon=0.633
+  A-TA-RE        -> tahurpa_t            src=KMTopo   phon=0.633
+  A-TA-RE        -> tahurpa_o            src=HattOn   phon=0.633
+  PA-RE          -> pahhur               src=Soy04    phon=0.608
+  PA-RE          -> hapikar              src=Soy04    phon=0.573
+  SI-KA          -> shakili              src=Soy04    phon=0.573
+  TI-NA          -> tabarna              src=Soy04    phon=0.573
+  TI-NA          -> tabarna_t            src=Soy04    phon=0.573
+  TI-NA          -> tabarna_o            src=HattOn   phon=0.573
+  TI-NA          -> tawanana             src=Soy04    phon=0.550
+
+================================================================================
+PER-SOURCE BH-FDR  (do any individual Hattic sources cross alone?)
+================================================================================
+  HattOn  :   5660 pairs,   0 STRICT,   0 BH-FDR survivors
+  KMTopo  :  16414 pairs,   1 STRICT,   0 BH-FDR survivors
+  Klin96  :  19810 pairs,   0 STRICT,   0 BH-FDR survivors
+  Soy04   :  61128 pairs,   2 STRICT,   0 BH-FDR survivors
+
+================================================================================
+R57 / R109 / R117 -> R130 DELTA  (Hattic lexical depth check)
+================================================================================
+R57  Hattic items / STRICT  : 32 / 0
+R109 Hattic-incl. STRICT    : 1  (Kh09 52 items)
+R117 Hattic STRICT          : 1  (Soy04 48 items)
+R130 Hattic STRICT          : 3  (Hattic 183 items)
+
+Reference: R103 B14 PG STRICT = 16
+Reference: R108 nB14 PG STRICT = 17
+Reference: R115 PRE-PA STRICT  = 5 (189 items)
+
+================================================================================
+R127 PHONOTACTIC-vs-LEXICAL RECONCILIATION
+================================================================================
+R127 ranked Hattic CLOSEST (composite distance 1.466) on
+un-syllabarised phonotactic comparison vs LA-CORE.  R130 tests
+whether this surface-phonotactic affinity reflects a lexical
+substrate connection.
+
+Hattic STRICT rate         : 29.1 per million pairs
+Avg control STRICT rate    : 12.0 per million pairs
+Enrichment factor          : 2.42x
+
+Hattic STRICT modestly improves on R57/R109/R117 (combined 1).
+Lexical signal trails phonotactic ranking -- some genuine
+Hattic substrate detectable but small.
+
+================================================================================
+HONEST VERDICT  (R130 Hattic STRICT)
+================================================================================
+
+Hattic DB size                       : 183 items
+Hattic STRICT survivors              : 3
+Hattic BH-FDR survivors              : 0
+Hattic Bonferroni survivors          : 0
+Triangulation (Hattic + B14)         : 1
+Triangulation (Hattic + nB14)        : 2
+Triangulation (Hattic + B14 + nB14)  : 1
+HEAVY-stratum Hattic STRICT          : 2
