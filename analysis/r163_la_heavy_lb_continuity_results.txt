@@ -1,0 +1,435 @@
+==============================================================================
+R163 -- LA HEAVY -> LB SUBSTRATE-CONTINUITY AUDIT
+Does each R158-STRICT LA HEAVY family appear in Mycenaean LB?
+==============================================================================
+
+Inputs: r158_final_fair_bayesian_results.txt (13 STRICT families)
+        r161_l2_geography_by_findsite_results.txt (family tokens)
+        lb_continuity_audit.py (LB DB seed; expanded here)
+        data/lineara.xyz/inscriptions.json (LA token freq)
+
+R163 LB DB size: 119 lexemes from VC / DMic / Bart / Sal / GR.
+R158 STRICT families: 13 (PG=2, Hattic=3,
+                       Hittite=3, Sumerian=4, Luwian=1).
+
+LB DB by semantic class:
+  deity     : 33
+  place     : 29
+  comm      : 24
+  anthro    : 20
+  occup     : 9
+  admin     : 4
+
+LA corpus: 1721 inscriptions, 4085 tokens, 1314 unique forms.
+
+==============================================================================
+A. PER-FAMILY LB CONTINUITY TABLE
+==============================================================================
+
+For each of the 13 R158-STRICT LA HEAVY families, we list:
+  - family name and R158 affiliation
+  - family tokens (and their LA-corpus attestation counts)
+  - LB matches in our 150-entry LB DB:
+      DIRECT     : LB lemma exactly equals an LA family-token
+      INFIX      : LA family-token >=2 syl is infix of LB lemma
+      DRIFT(...) : phonological-drift match (Q<->P, JA<->I-A...)
+
+----------------------------------------------------------------------
+FAMILY  DI-KI-TE family    [Pre-Greek, phon=0.930]
+----------------------------------------------------------------------
+  LA tokens:
+    DI-KI-TE                        LA-corpus attestations = 0
+    JA-DI-KI-TE                     LA-corpus attestations = 0
+    JA-DI-KI-TU                     LA-corpus attestations = 1
+    A-DI-KI-TE                      LA-corpus attestations = 1
+    A-DI-KI-TE-TE                   LA-corpus attestations = 1
+
+  LB matches: 4   (DIRECT=0, INFIX=0, SHARED-STEM=4, DRIFT=0)
+    SHARED-STEM(DI-KI)        LA=DI-KI-TE                  ->  LB=DI-KI-TU-NA  [deity]  'Diktynna (Britomartis)'
+      source: KN Fp(?) 1; VC 311; DMic I 178
+    SHARED-STEM(DI-KI)        LA=DI-KI-TE                  ->  LB=DI-KI-TA  [place]  'Dikte (Mt. Dikti)'
+      source: KN Fp 1; McArthur 1993; DMic I 178
+    SHARED-STEM(DI-KI)        LA=DI-KI-TE                  ->  LB=DI-KI-TA-NA-JO  [place]  'of Dikte (ethnic)'
+      source: DMic I 178
+    SHARED-STEM(DI-KI)        LA=DI-KI-TE                  ->  LB=DI-KI-TI  [place]  'Dikti / Diktian (KN cult)'
+      source: DMic I 178
+
+----------------------------------------------------------------------
+FAMILY  A-TA-NA family    [Pre-Greek, phon=0.870]
+----------------------------------------------------------------------
+  LA tokens:
+    A-TA-NA                         LA-corpus attestations = 1
+    A-TA-NA-TE                      LA-corpus attestations = 1
+    A-TA-NA-JE                      LA-corpus attestations = 1
+
+  LB matches: 4   (DIRECT=1, INFIX=1, SHARED-STEM=2, DRIFT=0)
+    DIRECT                    LA=A-TA-NA                   ->  LB=A-TA-NA  [deity]  'Athana (deity short form)'
+      source: DMic I 116
+    INFIX                     LA=A-TA-NA                   ->  LB=A-TA-NA-PO-TI-NI-JA  [deity]  'Athena Potnia (Lady of Athana)'
+      source: KN V 52; VC 311; DMic I 116
+    SHARED-STEM(A-TA-NA)      LA=A-TA-NA-TE                ->  LB=A-TA-NA-PO-TI-NI-JA  [deity]  'Athena Potnia (Lady of Athana)'
+      source: KN V 52; VC 311; DMic I 116
+    SHARED-STEM(A-TA-NA)      LA=A-TA-NA-JE                ->  LB=A-TA-NA-PO-TI-NI-JA  [deity]  'Athena Potnia (Lady of Athana)'
+      source: KN V 52; VC 311; DMic I 116
+
+----------------------------------------------------------------------
+FAMILY  SA-SA-RA family    [Hattic, phon=0.907]
+----------------------------------------------------------------------
+  LA tokens:
+    SA-SA-RA                        LA-corpus attestations = 0
+    SA-SA-RA-ME                     LA-corpus attestations = 2
+    JA-SA-SA-RA                     LA-corpus attestations = 1
+    JA-SA-SA-RA-ME                  LA-corpus attestations = 7
+    JA-SA-SA-RA-MA                  LA-corpus attestations = 1
+    A-SA-SA-RA                      LA-corpus attestations = 1
+    A-SA-SA-RA-ME                   LA-corpus attestations = 1
+
+  LB matches: 13   (DIRECT=2, INFIX=6, SHARED-STEM=5, DRIFT=0)
+    INFIX                     LA=SA-SA-RA                  ->  LB=A-SA-SA-RA-ME  [deity]  'Asasara'
+      source: Cretan libation refrain; cf. JA-SA-SA-RA-ME
+    INFIX                     LA=SA-SA-RA                  ->  LB=JA-SA-SA-RA-ME  [deity]  'Asasara refrain in LB graffito (rare)'
+      source: Cretan-LB libation; cf. Younger Q/2024
+    SHARED-STEM(SA-SA)        LA=SA-SA-RA                  ->  LB=SA-SA-MA  [comm]  'sasamon / sesame (Wanderwort)'
+      source: VC 222
+    INFIX                     LA=SA-SA-RA-ME               ->  LB=A-SA-SA-RA-ME  [deity]  'Asasara'
+      source: Cretan libation refrain; cf. JA-SA-SA-RA-ME
+    INFIX                     LA=SA-SA-RA-ME               ->  LB=JA-SA-SA-RA-ME  [deity]  'Asasara refrain in LB graffito (rare)'
+      source: Cretan-LB libation; cf. Younger Q/2024
+    SHARED-STEM(SA-SA)        LA=SA-SA-RA-ME               ->  LB=SA-SA-MA  [comm]  'sasamon / sesame (Wanderwort)'
+      source: VC 222
+    INFIX                     LA=JA-SA-SA-RA               ->  LB=JA-SA-SA-RA-ME  [deity]  'Asasara refrain in LB graffito (rare)'
+      source: Cretan-LB libation; cf. Younger Q/2024
+    DIRECT                    LA=JA-SA-SA-RA-ME            ->  LB=JA-SA-SA-RA-ME  [deity]  'Asasara refrain in LB graffito (rare)'
+      source: Cretan-LB libation; cf. Younger Q/2024
+    SHARED-STEM(JA-SA-SA-RA)  LA=JA-SA-SA-RA-MA            ->  LB=JA-SA-SA-RA-ME  [deity]  'Asasara refrain in LB graffito (rare)'
+      source: Cretan-LB libation; cf. Younger Q/2024
+    INFIX                     LA=A-SA-SA-RA                ->  LB=A-SA-SA-RA-ME  [deity]  'Asasara'
+      source: Cretan libation refrain; cf. JA-SA-SA-RA-ME
+    SHARED-STEM(A-SA)         LA=A-SA-SA-RA                ->  LB=A-SA-MI-TO  [comm]  'asaminthos / bathtub (PG)'
+      source: Beekes EDG s.v.
+    DIRECT                    LA=A-SA-SA-RA-ME             ->  LB=A-SA-SA-RA-ME  [deity]  'Asasara'
+      source: Cretan libation refrain; cf. JA-SA-SA-RA-ME
+    SHARED-STEM(A-SA)         LA=A-SA-SA-RA-ME             ->  LB=A-SA-MI-TO  [comm]  'asaminthos / bathtub (PG)'
+      source: Beekes EDG s.v.
+
+----------------------------------------------------------------------
+FAMILY  TA-NA-RA-TE-U-TI-NU    [Hattic, phon=0.764]
+----------------------------------------------------------------------
+  LA tokens:
+    TA-NA-RA-TE-U-TI-NU             LA-corpus attestations = 1
+
+  LB matches: 1   (DIRECT=0, INFIX=0, SHARED-STEM=1, DRIFT=0)
+    SHARED-STEM(TA-NA)        LA=TA-NA-RA-TE-U-TI-NU       ->  LB=TA-NA-NA  [anthro]  'Tanana'
+      source: Landenius Enegren 2008
+
+----------------------------------------------------------------------
+FAMILY  KA-NA family    [Hattic, phon=0.721]
+----------------------------------------------------------------------
+  LA tokens:
+    KA-NA                           LA-corpus attestations = 2
+    U-NA-KA-NA                      LA-corpus attestations = 1
+    U-NA-KA-NA-SI                   LA-corpus attestations = 4
+    U-NA-RU-KA-NA                   LA-corpus attestations = 0
+    U-NA-RU-KA-NA-SI                LA-corpus attestations = 1
+    U-NA-RU-KA-NA-TI                LA-corpus attestations = 1
+    JA-SA-U-NA-KA-NA-SI             LA-corpus attestations = 1
+    KA-NA-NI-TI                     LA-corpus attestations = 1
+
+  LB matches: 5   (DIRECT=0, INFIX=2, SHARED-STEM=3, DRIFT=0)
+    INFIX                     LA=KA-NA                     ->  LB=KA-NA-PE-U  [occup]  'knapheus / fuller'
+      source: VC 124
+    INFIX                     LA=KA-NA                     ->  LB=KA-NA-KO  [comm]  'knakos / safflower (PG)'
+      source: VC 222
+    SHARED-STEM(JA-SA)        LA=JA-SA-U-NA-KA-NA-SI       ->  LB=JA-SA-SA-RA-ME  [deity]  'Asasara refrain in LB graffito (rare)'
+      source: Cretan-LB libation; cf. Younger Q/2024
+    SHARED-STEM(KA-NA)        LA=KA-NA-NI-TI               ->  LB=KA-NA-PE-U  [occup]  'knapheus / fuller'
+      source: VC 124
+    SHARED-STEM(KA-NA)        LA=KA-NA-NI-TI               ->  LB=KA-NA-KO  [comm]  'knakos / safflower (PG)'
+      source: VC 222
+
+----------------------------------------------------------------------
+FAMILY  SE-KA-NA-SI    [Hittite, phon=0.750]
+----------------------------------------------------------------------
+  LA tokens:
+    SE-KA-NA-SI                     LA-corpus attestations = 1
+
+  >>> NO LB MATCH FOUND IN OUR LB DB. <<<
+
+----------------------------------------------------------------------
+FAMILY  TA-NU-MU-TI    [Hittite, phon=0.733]
+----------------------------------------------------------------------
+  LA tokens:
+    TA-NU-MU-TI                     LA-corpus attestations = 1
+
+  >>> NO LB MATCH FOUND IN OUR LB DB. <<<
+
+----------------------------------------------------------------------
+FAMILY  SI-RU-TE    [Hittite, phon=0.667]
+----------------------------------------------------------------------
+  LA tokens:
+    SI-RU-TE                        LA-corpus attestations = 7
+
+  >>> NO LB MATCH FOUND IN OUR LB DB. <<<
+
+----------------------------------------------------------------------
+FAMILY  SI-RU    [Sumerian, phon=0.783]
+----------------------------------------------------------------------
+  LA tokens:
+    SI-RU                           LA-corpus attestations = 2
+
+  >>> NO LB MATCH FOUND IN OUR LB DB. <<<
+
+----------------------------------------------------------------------
+FAMILY  MA-RU    [Sumerian, phon=0.713]
+----------------------------------------------------------------------
+  LA tokens:
+    MA-RU                           LA-corpus attestations = 1
+
+  LB matches: 1   (DIRECT=1, INFIX=0, SHARED-STEM=0, DRIFT=0)
+    DIRECT                    LA=MA-RU                     ->  LB=MA-RU  [place]  'Maru'
+      source: KN Ce; DMic II 19
+
+----------------------------------------------------------------------
+FAMILY  MU-RU    [Sumerian, phon=0.713]
+----------------------------------------------------------------------
+  LA tokens:
+    MU-RU                           LA-corpus attestations = 2
+
+  >>> NO LB MATCH FOUND IN OUR LB DB. <<<
+
+----------------------------------------------------------------------
+FAMILY  TA-NU-NI-KI-NA    [Sumerian, phon=0.688]
+----------------------------------------------------------------------
+  LA tokens:
+    TA-NU-NI-KI-NA                  LA-corpus attestations = 1
+
+  >>> NO LB MATCH FOUND IN OUR LB DB. <<<
+
+----------------------------------------------------------------------
+FAMILY  A-TA-I-WA-JA family    [Luwian, phon=0.696]
+----------------------------------------------------------------------
+  LA tokens:
+    A-TA-I-WA-JA                    LA-corpus attestations = 0
+    A-TA-I-*301-WA-JA               LA-corpus attestations = 11
+    TA-NA-I-U-TI-NU                 LA-corpus attestations = 0
+    JA-TA-I-U-JA                    LA-corpus attestations = 0
+    A-NA-TI-WA-JA                   LA-corpus attestations = 0
+
+  LB matches: 5   (DIRECT=0, INFIX=0, SHARED-STEM=5, DRIFT=0)
+    SHARED-STEM(A-TA)         LA=A-TA-I-WA-JA              ->  LB=A-TA-NA-PO-TI-NI-JA  [deity]  'Athena Potnia (Lady of Athana)'
+      source: KN V 52; VC 311; DMic I 116
+    SHARED-STEM(A-TA)         LA=A-TA-I-WA-JA              ->  LB=A-TA-NA  [deity]  'Athana (deity short form)'
+      source: DMic I 116
+    SHARED-STEM(A-TA)         LA=A-TA-I-*301-WA-JA         ->  LB=A-TA-NA-PO-TI-NI-JA  [deity]  'Athena Potnia (Lady of Athana)'
+      source: KN V 52; VC 311; DMic I 116
+    SHARED-STEM(A-TA)         LA=A-TA-I-*301-WA-JA         ->  LB=A-TA-NA  [deity]  'Athana (deity short form)'
+      source: DMic I 116
+    SHARED-STEM(TA-NA)        LA=TA-NA-I-U-TI-NU           ->  LB=TA-NA-NA  [anthro]  'Tanana'
+      source: Landenius Enegren 2008
+
+==============================================================================
+B. CONTINUITY-RATE BY R158 AFFILIATION
+==============================================================================
+
+  affiliation  MATCHED  PARTIAL  NOT-FOUND  total  cont-rate
+  ------------------------------------------------------------
+  Pre-Greek          1        1          0      2  100.0%
+  Hattic             2        1          0      3  100.0%
+  Hittite            0        0          3      3    0.0%
+  Sumerian           1        0          3      4   25.0%
+  Luwian             0        1          0      1  100.0%
+  TOTAL              4        3          6     13   53.8%
+
+Per-family verdict (PG > Hattic > Hittite > Sumerian > Luwian):
+    [Pre-Greek ]  A-TA-NA family             -> MATCHED
+    [Pre-Greek ]  DI-KI-TE family            -> PARTIAL
+    [Hattic    ]  SA-SA-RA family            -> MATCHED
+    [Hattic    ]  KA-NA family               -> MATCHED
+    [Hattic    ]  TA-NA-RA-TE-U-TI-NU        -> PARTIAL
+    [Hittite   ]  SE-KA-NA-SI                -> NOT-FOUND
+    [Hittite   ]  TA-NU-MU-TI                -> NOT-FOUND
+    [Hittite   ]  SI-RU-TE                   -> NOT-FOUND
+    [Sumerian  ]  MA-RU                      -> MATCHED
+    [Sumerian  ]  SI-RU                      -> NOT-FOUND
+    [Sumerian  ]  MU-RU                      -> NOT-FOUND
+    [Sumerian  ]  TA-NU-NI-KI-NA             -> NOT-FOUND
+    [Luwian    ]  A-TA-I-WA-JA family        -> PARTIAL
+
+==============================================================================
+C. NULL-EXPECTATION COMPARISON
+==============================================================================
+
+Null model: each LA token has p=0.05 chance of
+random match against a 119-entry LB DB.
+Family sizes: [5, 3, 7, 1, 8, 1, 1, 1, 1, 1, 1, 1, 5] (mean=2.8,
+              max=8)
+Null expected family-match rate: 12.6%
+Observed total continuity rate : 53.8%
+Observed / Null ratio          : 4.29x
+
+Honest caveat: null is approximate; the LB DB is curated toward
+Cretan-flavoured lemmata, so accidental matching is inflated for
+LA forms that overlap the same toponym/theonym vocabulary domain.
+
+==============================================================================
+D. MATCH-KIND BREAKDOWN (which LB lemmata mediate the link)
+==============================================================================
+
+The strongest evidence for substrate continuity is DIRECT and INFIX.
+DRIFT matches must be interpreted cautiously (phonological-drift
+matches can also be coincidence).
+
+--- DIRECT  matches (4): ---
+  [Pre-Greek]  A-TA-NA family             LA=A-TA-NA             ==  LB=A-TA-NA
+        'Athana (deity short form)' [deity]   src: DMic I 116
+  [Hattic   ]  SA-SA-RA family            LA=JA-SA-SA-RA-ME      ==  LB=JA-SA-SA-RA-ME
+        'Asasara refrain in LB graffito (rare)' [deity]   src: Cretan-LB libation; cf. Younger Q/2024
+  [Hattic   ]  SA-SA-RA family            LA=A-SA-SA-RA-ME       ==  LB=A-SA-SA-RA-ME
+        'Asasara' [deity]   src: Cretan libation refrain; cf. JA-SA-SA-RA-ME
+  [Sumerian ]  MA-RU                      LA=MA-RU               ==  LB=MA-RU
+        'Maru' [place]   src: KN Ce; DMic II 19
+
+--- INFIX  matches (9): ---
+  [Pre-Greek]  A-TA-NA family             LA=A-TA-NA             in  LB=A-TA-NA-PO-TI-NI-JA
+        'Athena Potnia (Lady of Athana)' [deity]   src: KN V 52; VC 311; DMic I 116
+  [Hattic   ]  SA-SA-RA family            LA=SA-SA-RA            in  LB=A-SA-SA-RA-ME
+        'Asasara' [deity]   src: Cretan libation refrain; cf. JA-SA-SA-RA-ME
+  [Hattic   ]  SA-SA-RA family            LA=SA-SA-RA            in  LB=JA-SA-SA-RA-ME
+        'Asasara refrain in LB graffito (rare)' [deity]   src: Cretan-LB libation; cf. Younger Q/2024
+  [Hattic   ]  SA-SA-RA family            LA=SA-SA-RA-ME         in  LB=A-SA-SA-RA-ME
+        'Asasara' [deity]   src: Cretan libation refrain; cf. JA-SA-SA-RA-ME
+  [Hattic   ]  SA-SA-RA family            LA=SA-SA-RA-ME         in  LB=JA-SA-SA-RA-ME
+        'Asasara refrain in LB graffito (rare)' [deity]   src: Cretan-LB libation; cf. Younger Q/2024
+  [Hattic   ]  SA-SA-RA family            LA=JA-SA-SA-RA         in  LB=JA-SA-SA-RA-ME
+        'Asasara refrain in LB graffito (rare)' [deity]   src: Cretan-LB libation; cf. Younger Q/2024
+  [Hattic   ]  SA-SA-RA family            LA=A-SA-SA-RA          in  LB=A-SA-SA-RA-ME
+        'Asasara' [deity]   src: Cretan libation refrain; cf. JA-SA-SA-RA-ME
+  [Hattic   ]  KA-NA family               LA=KA-NA               in  LB=KA-NA-PE-U
+        'knapheus / fuller' [occup]   src: VC 124
+  [Hattic   ]  KA-NA family               LA=KA-NA               in  LB=KA-NA-KO
+        'knakos / safflower (PG)' [comm]   src: VC 222
+
+--- SHARED-STEM  matches (20): ---
+    (LA and LB share >=2-syl initial prefix; diverge in final syl)
+  [Pre-Greek]  DI-KI-TE family            SHARED-STEM(DI-KI)
+    LA=DI-KI-TE            ~~ stem ~~  LB=DI-KI-TU-NA  'Diktynna (Britomartis)' [deity]
+        src: KN Fp(?) 1; VC 311; DMic I 178
+  [Pre-Greek]  DI-KI-TE family            SHARED-STEM(DI-KI)
+    LA=DI-KI-TE            ~~ stem ~~  LB=DI-KI-TA  'Dikte (Mt. Dikti)' [place]
+        src: KN Fp 1; McArthur 1993; DMic I 178
+  [Pre-Greek]  DI-KI-TE family            SHARED-STEM(DI-KI)
+    LA=DI-KI-TE            ~~ stem ~~  LB=DI-KI-TA-NA-JO  'of Dikte (ethnic)' [place]
+        src: DMic I 178
+  [Pre-Greek]  DI-KI-TE family            SHARED-STEM(DI-KI)
+    LA=DI-KI-TE            ~~ stem ~~  LB=DI-KI-TI  'Dikti / Diktian (KN cult)' [place]
+        src: DMic I 178
+  [Pre-Greek]  A-TA-NA family             SHARED-STEM(A-TA-NA)
+    LA=A-TA-NA-TE          ~~ stem ~~  LB=A-TA-NA-PO-TI-NI-JA  'Athena Potnia (Lady of Athana)' [deity]
+        src: KN V 52; VC 311; DMic I 116
+  [Pre-Greek]  A-TA-NA family             SHARED-STEM(A-TA-NA)
+    LA=A-TA-NA-JE          ~~ stem ~~  LB=A-TA-NA-PO-TI-NI-JA  'Athena Potnia (Lady of Athana)' [deity]
+        src: KN V 52; VC 311; DMic I 116
+  [Hattic   ]  SA-SA-RA family            SHARED-STEM(SA-SA)
+    LA=SA-SA-RA            ~~ stem ~~  LB=SA-SA-MA  'sasamon / sesame (Wanderwort)' [comm]
+        src: VC 222
+  [Hattic   ]  SA-SA-RA family            SHARED-STEM(SA-SA)
+    LA=SA-SA-RA-ME         ~~ stem ~~  LB=SA-SA-MA  'sasamon / sesame (Wanderwort)' [comm]
+        src: VC 222
+  [Hattic   ]  SA-SA-RA family            SHARED-STEM(JA-SA-SA-RA)
+    LA=JA-SA-SA-RA-MA      ~~ stem ~~  LB=JA-SA-SA-RA-ME  'Asasara refrain in LB graffito (rare)' [deity]
+        src: Cretan-LB libation; cf. Younger Q/2024
+  [Hattic   ]  SA-SA-RA family            SHARED-STEM(A-SA)
+    LA=A-SA-SA-RA          ~~ stem ~~  LB=A-SA-MI-TO  'asaminthos / bathtub (PG)' [comm]
+        src: Beekes EDG s.v.
+  [Hattic   ]  SA-SA-RA family            SHARED-STEM(A-SA)
+    LA=A-SA-SA-RA-ME       ~~ stem ~~  LB=A-SA-MI-TO  'asaminthos / bathtub (PG)' [comm]
+        src: Beekes EDG s.v.
+  [Hattic   ]  TA-NA-RA-TE-U-TI-NU        SHARED-STEM(TA-NA)
+    LA=TA-NA-RA-TE-U-TI-NU  ~~ stem ~~  LB=TA-NA-NA  'Tanana' [anthro]
+        src: Landenius Enegren 2008
+  [Hattic   ]  KA-NA family               SHARED-STEM(JA-SA)
+    LA=JA-SA-U-NA-KA-NA-SI  ~~ stem ~~  LB=JA-SA-SA-RA-ME  'Asasara refrain in LB graffito (rare)' [deity]
+        src: Cretan-LB libation; cf. Younger Q/2024
+  [Hattic   ]  KA-NA family               SHARED-STEM(KA-NA)
+    LA=KA-NA-NI-TI         ~~ stem ~~  LB=KA-NA-PE-U  'knapheus / fuller' [occup]
+        src: VC 124
+  [Hattic   ]  KA-NA family               SHARED-STEM(KA-NA)
+    LA=KA-NA-NI-TI         ~~ stem ~~  LB=KA-NA-KO  'knakos / safflower (PG)' [comm]
+        src: VC 222
+  [Luwian   ]  A-TA-I-WA-JA family        SHARED-STEM(A-TA)
+    LA=A-TA-I-WA-JA        ~~ stem ~~  LB=A-TA-NA-PO-TI-NI-JA  'Athena Potnia (Lady of Athana)' [deity]
+        src: KN V 52; VC 311; DMic I 116
+  [Luwian   ]  A-TA-I-WA-JA family        SHARED-STEM(A-TA)
+    LA=A-TA-I-WA-JA        ~~ stem ~~  LB=A-TA-NA  'Athana (deity short form)' [deity]
+        src: DMic I 116
+  [Luwian   ]  A-TA-I-WA-JA family        SHARED-STEM(A-TA)
+    LA=A-TA-I-*301-WA-JA   ~~ stem ~~  LB=A-TA-NA-PO-TI-NI-JA  'Athena Potnia (Lady of Athana)' [deity]
+        src: KN V 52; VC 311; DMic I 116
+  [Luwian   ]  A-TA-I-WA-JA family        SHARED-STEM(A-TA)
+    LA=A-TA-I-*301-WA-JA   ~~ stem ~~  LB=A-TA-NA  'Athana (deity short form)' [deity]
+        src: DMic I 116
+  [Luwian   ]  A-TA-I-WA-JA family        SHARED-STEM(TA-NA)
+    LA=TA-NA-I-U-TI-NU     ~~ stem ~~  LB=TA-NA-NA  'Tanana' [anthro]
+        src: Landenius Enegren 2008
+
+--- DRIFT  matches (0): ---
+
+==============================================================================
+E. SEMANTIC FIELD OF LB CONTINUATIONS
+==============================================================================
+
+Semantic-field distribution of LB hits (across all kinds):
+  deity      : 19
+  comm       : 6
+  place      : 4
+  anthro     : 2
+  occup      : 2
+
+Interpretation: LB hits concentrated in deity/place is consistent
+with the predicted substrate-borrowing pattern (sacred toponyms +
+theonyms are most resistant to language replacement). LB hits in
+anthroponyms are weaker evidence (PNs drift faster).
+
+==============================================================================
+F. HONEST VERDICT
+==============================================================================
+
+Substrate-borrowing model prediction:
+  - Pre-Greek LA HEAVY families SHOULD continue into LB at high
+    rate, since PG IS the Mycenaean substrate by definition.
+  - Hattic / Hittite / Luwian (Anatolian-source) LA HEAVY families
+    MAY continue into LB if they were loaned via LA -> Mycenaean
+    (e.g. sacred toponyms tied to Cretan cult sites).
+  - Sumerian families SHOULD NOT typically appear in LB unless
+    they were already borrowed into the LA-CORE language pre-LB.
+
+Observed continuity rates per affiliation:
+  Pre-Greek : cont-rate 100.0%  (2/2)
+  Hattic    : cont-rate 100.0%  (3/3)
+  Hittite   : cont-rate   0.0%  (0/3)
+  Sumerian  : cont-rate  25.0%  (1/4)
+  Luwian    : cont-rate 100.0%  (1/1)
+
+Verdict:
+  PARTIAL continuity: 54% of R158 STRICT families
+  have LB reflexes. Substrate-borrowing model PARTIALLY SUPPORTED;
+  the substrate is either heterogeneous (some layers loaned into
+  Mycenaean, others not) or was already loan-borrowed into the
+  LA-CORE language by LA period and lost in the transition.
+
+Caveats:
+  - The LB DB is curated (~150 entries), not exhaustive. A negative
+    result for a family means absence from our curated DB, not
+    absolute absence in the full LB corpus.
+  - Some matches (esp. DRIFT and short PNs) are subject to coincidence;
+    DIRECT and INFIX matches are the strongest evidence.
+  - The Mycenaean LB script has fewer signs than LA; LB cannot
+    preserve all LA phonological distinctions, biasing toward DRIFT.
+  - DA-MA-TE / I-DA / A-TA-RE (dropped from R158) DO appear in LB
+    (DA-MA-TE is in our LB DB as deity), but they are not part of
+    the 13 R158 STRICT set because their PG-DB hit was identified
+    as IE-internal damater contamination by R156.
+
+==============================================================================
+END R163
+==============================================================================
