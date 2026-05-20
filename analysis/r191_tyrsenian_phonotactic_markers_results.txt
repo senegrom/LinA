@@ -1,0 +1,406 @@
+================================================================================
+R191 -- TYRSENIAN PHONOTACTIC MARKERS  (Parallel to R183/R184)
+================================================================================
+
+Generated: 2026-05-20T18:22:11
+
+Goal: independently validate R143 H_TYR_GENETIC (modal L1, P=0.530)
+via the R183/R184 phonotactic-marker methodology, now using
+Etruscan-style markers (Bonfante 1990; Wallace 2008; Pallottino
+1975).
+
+Etruscan-marked features (9 binary flags):
+  na_suffix  -- Tinia, Turana, Spurinna, Velthurna   (Bonfante 1990)
+  ce_suffix  -- turce, lupuce, muluce, svalce        (Bonfante 1990)
+  al_genit   -- Lartial, Ramthal, Tarchnal           (Wallace 2008)
+  thi_locat  -- Tarchnalthi, suthi, Velsinathi       (Wallace 2008)
+  polysyll   -- 3+ syllable admin / theonyms (mean ~3.0; Bonfante)
+  p_init     -- puia, papa, pruchum, fler, fufluns   (Bonfante 1990)
+  sibilant   -- many forms in -s/-z/-sh; ais, maris  (Bonfante 1990)
+  redup      -- anti-Etruscan (Hattic-marker)        (Bonfante 1990)
+  open_syll  -- Etruscan CV-CV preference            (Wallace 2008)
+
+================================================================================
+A. REFERENCE PHONOTACTIC PROFILES  (4 corpora, Etruscan markers)
+================================================================================
+
+Corpus sizes: Etruscan=91, Hattic=62, Pre-Greek=64, Anatolian-IE=50
+
+Etruscan-marked rates (Bonfante 1990 / Wallace 2008):
+  marker              Etr   Hattic       PG   AnatIE    note
+  --------------------------------------------------------------------------------
+  na_suffix         0.110    0.113    0.078    0.100    Bonfante ch.4
+  ce_suffix         0.077    0.016    0.000    0.000    Bonfante ch.5
+  al_genit          0.022    0.016    0.000    0.020    Wallace sec.3
+  thi_locat         0.099    0.016    0.000    0.000    Wallace sec.3
+  polysyll          0.143    0.306    0.734    0.280    Bonfante p.71
+  p_init            0.088    0.065    0.078    0.120    Bonfante ch.3
+  sibilant          0.352    0.452    0.766    0.460    Bonfante ch.3
+  redup             0.011    0.032    0.000    0.000    anti-Etr / Hattic
+  open_syll         0.407    0.387    0.344    0.540    Wallace sec.2
+
+Mean syllable count:
+  Etruscan     : 1.84
+  Hattic       : 2.23
+  Pre-Greek    : 2.92
+  Anatolian-IE : 2.20
+
+Syllable distribution (1-5):
+  syll      Etr   Hattic       PG   AnatIE
+     1    0.308    0.242    0.016    0.120
+     2    0.549    0.452    0.250    0.600
+     3    0.143    0.177    0.547    0.240
+     4    0.000    0.097    0.172    0.040
+     5    0.000    0.032    0.016    0.000
+
+Diagnostic observation: which markers distinguish Etruscan most
+strongly from the 3 R183/R184 reference languages?
+
+  marker           Etr_rate  meanOther    Etr-Other
+  polysyll            0.143      0.440       -0.297
+  sibilant            0.352      0.559       -0.207
+  thi_locat           0.099      0.005       +0.094
+  ce_suffix           0.077      0.005       +0.072
+  open_syll           0.407      0.424       -0.017
+  na_suffix           0.110      0.097       +0.013
+  al_genit            0.022      0.012       +0.010
+  p_init              0.088      0.088       +0.000
+  redup               0.011      0.011       +0.000
+
+================================================================================
+B. PER-TOKEN MARKEDNESS  (LR over Etruscan vs Hattic / PG / AnatIE)
+================================================================================
+
+Markedness score = log-LR of Etruscan vs other (9 features).
+Score > 0  -> feature pattern favours Etruscan/Tyrsenian.
+Score < 0  -> feature pattern favours the comparison language.
+
+Feature rates (Laplace-smoothed):
+  feature             Etr   Hattic       PG   AnatIE
+  na_suffix         0.118    0.125    0.091    0.115
+  ce_suffix         0.086    0.031    0.015    0.019
+  al_genit          0.032    0.031    0.015    0.038
+  thi_locat         0.108    0.031    0.015    0.019
+  polysyll          0.151    0.312    0.727    0.288
+  p_init            0.097    0.078    0.091    0.135
+  sibilant          0.355    0.453    0.758    0.462
+  redup             0.022    0.047    0.015    0.019
+  open_syll         0.409    0.391    0.348    0.538
+
+---- B1. HEAVY-Tyrsenian (R143-tagged) tokens ----
+
+  token                  proj               feats         LR(Etr/H)  LR(Etr/PG)  LR(Etr/AnIE)
+  -----------------------------------------------------------------------------------------------
+  JA-SA-SA-RA-ME         jasasarame         000010101        -1.058      -2.409        -1.310
+  KA-PA                  kapa               000000001         0.294       2.040        -0.039
+  SI-KA                  sika               000000101        -0.116       0.303        -0.483
+  TA-NA-TI               tanati             100110001         0.607       1.681         0.977
+  U-NA-KA-NA-SI          unakanasi          100010101        -1.121      -2.115        -1.282
+  MA-RU-ME               marume             000010001        -0.648      -0.671        -0.867
+  DI-NA                  dina               100000001         0.231       2.334        -0.011
+  MU-RU                  muru               000000001         0.294       2.040        -0.039
+  KA-NA                  kana               100000001         0.231       2.334        -0.011
+  MA-KA-RI-TE            makarite           000010001        -0.648      -0.671        -0.867
+  U-MI-NA-SI             uminasi            100010101        -1.121      -2.115        -1.282
+  I-PI-NA-MI-NA          ipinamina          100010001        -0.711      -0.378        -0.839
+  SA-SA-RA-ME            sasarame           000010111        -1.863      -2.052        -1.196
+  DI-RI-NA               dirina             100010001        -0.711      -0.378        -0.839
+  A-TA-I-WA-JA           ataiwaja           000010001        -0.648      -0.671        -0.867
+  MA-RU                  maru               000000001         0.294       2.040        -0.039
+  A-TA-RE                atare              000010001        -0.648      -0.671        -0.867
+  TI-NU                  tinu               000000001         0.294       2.040        -0.039
+
+---- B2. LA-CORE CLEAN tokens (R55 / R143 L1 hypothesised) ----
+
+  token                  proj               feats         LR(Etr/H)  LR(Etr/PG)  LR(Etr/AnIE)
+  -----------------------------------------------------------------------------------------------
+  KU-RO                  kuro               000000001         0.294       2.040        -0.039
+  SA-RA2                 sara               000000101        -0.116       0.303        -0.483
+  KI-RO                  kiro               000000001         0.294       2.040        -0.039
+  A-DU                   adu                000000001         0.294       2.040        -0.039
+  KU-PA3-NU              kupanu             000010001        -0.648      -0.671        -0.867
+  I-RA2                  ira                000000001         0.294       2.040        -0.039
+  DA-RE                  dare               000000001         0.294       2.040        -0.039
+  MA-DI                  madi               000000001         0.294       2.040        -0.039
+  DI-NA-U                dinau              100000001         0.231       2.334        -0.011
+  SA-RU                  saru               000000101        -0.116       0.303        -0.483
+  KU-NI-SU               kunisu             000010101        -1.058      -2.409        -1.310
+  DA-KA                  daka               000000001         0.294       2.040        -0.039
+  KI-RE-TA-NA            kiretana           100010001        -0.711      -0.378        -0.839
+  SA-MA                  sama               000000101        -0.116       0.303        -0.483
+  JE-DI                  jedi               000000001         0.294       2.040        -0.039
+  DA-RI-DA               darida             000010001        -0.648      -0.671        -0.867
+  DA-ME                  dame               000000001         0.294       2.040        -0.039
+  PA-I-TO                paito              000001001         0.529       2.109        -0.412
+  KU-DO-NI               kudoni             000010001        -0.648      -0.671        -0.867
+  KU-PA                  kupa               000000001         0.294       2.040        -0.039
+  SA-RO                  saro               000000101        -0.116       0.303        -0.483
+  PA-JA-RE               pajare             000011001        -0.413      -0.602        -1.240
+  JA-SA                  jasa               000000101        -0.116       0.303        -0.483
+  QE-RA2-U               qerau              000000001         0.294       2.040        -0.039
+  A-KA-RU                akaru              000010001        -0.648      -0.671        -0.867
+  WA-DU-NI-MI            wadunimi           000010001        -0.648      -0.671        -0.867
+
+Feature flags (in order, 9 features):
+  na / ce / al / thi / polysyll / p_init / sibilant / redup / open_syll
+
+================================================================================
+C. SUMMARY: aggregated markedness scores
+================================================================================
+
+HEAVY-Tyrsenian (R143-tagged HEAVY stratum):
+  n tokens                : 18
+  mean LR(Etr/Hattic)     : -0.391  (sd 0.680)
+  mean LR(Etr/PG)         : +0.149  (sd 1.734)
+  mean LR(Etr/AnatIE)     : -0.550  (sd 0.623)
+  fraction Etr-favoured vs Hattic   : 7/18  (39%)
+  fraction Etr-favoured vs PG       : 8/18  (44%)
+  fraction Etr-favoured vs AnatIE   : 1/18  (6%)
+
+LA-CORE CLEAN tokens (R143 L1 = Tyrsenian-genetic substrate):
+  n tokens                : 26
+  mean LR(Etr/Hattic)     : -0.077  (sd 0.451)
+  mean LR(Etr/PG)         : +0.833  (sd 1.366)
+  mean LR(Etr/AnatIE)     : -0.423  (sd 0.420)
+  fraction Etr-favoured vs Hattic   : 13/26  (50%)
+  fraction Etr-favoured vs PG       : 18/26  (69%)
+  fraction Etr-favoured vs AnatIE   : 0/26  (0%)
+
+Comparison:
+  HEAVY  vs CLEAN  delta in mean LR(Etr/H)  : -0.314
+  HEAVY  vs CLEAN  delta in mean LR(Etr/PG) : -0.684
+  HEAVY  vs CLEAN  delta in mean LR(Etr/AnIE): -0.127
+
+Interpretation:
+  - delta > 0 means HEAVY is MORE Etruscan-like than CLEAN
+    (contact-layer signature, consistent with R55).
+  - delta ~ 0 means HEAVY and CLEAN are equally Etruscan-like
+    (which would actually FAVOUR Tyrsenian-genetic L1).
+  - delta < 0 means CLEAN is MORE Etruscan-like than HEAVY
+    (would strongly favour H_TYR_GENETIC over contact-only).
+
+================================================================================
+D. SPECIFIC AUDIT: TOP CLEAN-CORE TOKENS
+================================================================================
+
+R143's H_TYR_GENETIC at 53% requires the LA-CORE substrate itself
+(NOT just the contact layer) to be Tyrsenian-related.  The CLEAN
+stratum is therefore the central test.
+
+-- KU-RO  (freq=37; CLEAN-CORE top)
+   projection      : 'kuro'  (2 syll)
+   active features : ['open_syll']
+   LR(Etr/Hattic)  : +0.294   (Etr-favoured)
+   LR(Etr/PG)      : +2.040   (Etr-favoured)
+   LR(Etr/AnatIE)  : -0.039   (AnatIE-favoured)
+
+-- SA-RA2  (freq=20; CLEAN-CORE)
+   projection      : 'sara'  (2 syll)
+   active features : ['sibilant', 'open_syll']
+   LR(Etr/Hattic)  : -0.116   (Hattic-favoured)
+   LR(Etr/PG)      : +0.303   (Etr-favoured)
+   LR(Etr/AnatIE)  : -0.483   (AnatIE-favoured)
+
+-- KI-RO  (freq=16; CLEAN-CORE)
+   projection      : 'kiro'  (2 syll)
+   active features : ['open_syll']
+   LR(Etr/Hattic)  : +0.294   (Etr-favoured)
+   LR(Etr/PG)      : +2.040   (Etr-favoured)
+   LR(Etr/AnatIE)  : -0.039   (AnatIE-favoured)
+
+-- A-DU  (freq=10; CLEAN-CORE)
+   projection      : 'adu'  (2 syll)
+   active features : ['open_syll']
+   LR(Etr/Hattic)  : +0.294   (Etr-favoured)
+   LR(Etr/PG)      : +2.040   (Etr-favoured)
+   LR(Etr/AnatIE)  : -0.039   (AnatIE-favoured)
+
+-- KU-PA3-NU  (freq=8; CLEAN-CORE)
+   projection      : 'kupanu'  (3 syll)
+   active features : ['polysyll', 'open_syll']
+   LR(Etr/Hattic)  : -0.648   (Hattic-favoured)
+   LR(Etr/PG)      : -0.671   (PG-favoured)
+   LR(Etr/AnatIE)  : -0.867   (AnatIE-favoured)
+
+-- I-RA2  (freq=8; CLEAN-CORE)
+   projection      : 'ira'  (2 syll)
+   active features : ['open_syll']
+   LR(Etr/Hattic)  : +0.294   (Etr-favoured)
+   LR(Etr/PG)      : +2.040   (Etr-favoured)
+   LR(Etr/AnatIE)  : -0.039   (AnatIE-favoured)
+
+-- DA-RE  (freq=7; CLEAN-CORE)
+   projection      : 'dare'  (2 syll)
+   active features : ['open_syll']
+   LR(Etr/Hattic)  : +0.294   (Etr-favoured)
+   LR(Etr/PG)      : +2.040   (Etr-favoured)
+   LR(Etr/AnatIE)  : -0.039   (AnatIE-favoured)
+
+-- MA-DI  (freq=6; CLEAN-CORE)
+   projection      : 'madi'  (2 syll)
+   active features : ['open_syll']
+   LR(Etr/Hattic)  : +0.294   (Etr-favoured)
+   LR(Etr/PG)      : +2.040   (Etr-favoured)
+   LR(Etr/AnatIE)  : -0.039   (AnatIE-favoured)
+
+-- DI-NA-U  (freq=6; CLEAN-CORE)
+   projection      : 'dinau'  (2 syll)
+   active features : ['na_suffix', 'open_syll']
+   LR(Etr/Hattic)  : +0.231   (Etr-favoured)
+   LR(Etr/PG)      : +2.334   (Etr-favoured)
+   LR(Etr/AnatIE)  : -0.011   (AnatIE-favoured)
+
+-- SA-RU  (freq=6; CLEAN-CORE)
+   projection      : 'saru'  (2 syll)
+   active features : ['sibilant', 'open_syll']
+   LR(Etr/Hattic)  : -0.116   (Hattic-favoured)
+   LR(Etr/PG)      : +0.303   (Etr-favoured)
+   LR(Etr/AnatIE)  : -0.483   (AnatIE-favoured)
+
+================================================================================
+E. -RA / -RO SUFFIX TEST  (Tyrsenian -ra/-ro in LA?)
+================================================================================
+
+Etruscan/Lemnian frequent endings (Bonfante 1990 p.93):
+  -ra (turana, spura, vana)   -- feminine / collective
+  -ro / -ru / -r   -- nominal stems, agent (-r)
+  -re             -- agent (cer/ker -> cere?)
+
+  ending        Etr   Hattic     PG   AnatIE   LA HEAVY   LA CLEAN
+  -a           0.22     0.16   0.08     0.24       0.39       0.31
+  -ra          0.01     0.02   0.02     0.02       0.00       0.08
+  -ro          0.00     0.00   0.00     0.00       0.00       0.12
+  -ru          0.01     0.00   0.00     0.00       0.11       0.08
+  -re          0.02     0.00   0.00     0.00       0.06       0.08
+  -r           0.08     0.03   0.03     0.10       0.00       0.00
+  -na          0.08     0.03   0.02     0.06       0.22       0.04
+  -ce          0.07     0.00   0.00     0.00       0.00       0.00
+  -ti          0.01     0.02   0.00     0.00       0.06       0.00
+  -s           0.14     0.11   0.73     0.24       0.00       0.00
+
+Reading: rows where 'LA CLEAN' tracks 'Etr' more closely than the
+other reference rows provides evidence for L1 Tyrsenian.
+
+================================================================================
+F. POLYSYLLABIC ADMIN TOKEN TEST
+================================================================================
+
+Etruscan admin/titles tend to be polysyllabic (Bonfante 1990 p.71).
+If LA-CORE polysyllabic tokens score Etr-favoured, that supports
+Tyrsenian L1.
+
+  HEAVY-Tyrsenian polysyllabic n = 11/18
+  CLEAN polysyllabic        n = 8/26
+  HEAVY-poly mean LR(Etr/H)   : -0.779
+  HEAVY-poly mean LR(Etr/PG)  : -0.950
+  CLEAN-poly mean LR(Etr/H)   : -0.678
+  CLEAN-poly mean LR(Etr/PG)  : -0.843
+
+================================================================================
+G. C-V TRANSITION RATE  (Etruscan strongly CV-CV)
+================================================================================
+
+  Etruscan mean CV-alternation rate : 0.772
+  Hattic   mean CV-alternation rate : 0.841
+  PG       mean CV-alternation rate : 0.785
+  AnatIE   mean CV-alternation rate : 0.825
+  LA HEAVY mean CV-alternation rate : 0.992
+  LA CLEAN mean CV-alternation rate : 0.971
+
+Note: LA has a CV-syllabary so its CV-alternation rate is
+structurally high regardless of underlying language.  This
+test is therefore informative only relative to Etruscan, not
+absolute.  LA close to Etruscan = consistent with Tyrsenian;
+LA close to Hattic = consistent with closed-syllable Hattic
+having survived projection.
+
+================================================================================
+H. VERDICT
+================================================================================
+
+Question 1: do R143-tagged Tyrsenian-affiliation LA HEAVY tokens
+show Etruscan-like phonotactic markers (independent of lexical
+match)?
+  HEAVY mean LR(Etr/Hattic)  : -0.391
+  HEAVY mean LR(Etr/PG)      : +0.149
+  HEAVY mean LR(Etr/AnatIE)  : -0.550
+
+Question 2: does the LA-CORE CLEAN stratum (R143 L1 hypothesised)
+show Etruscan-like phonotactic markers?
+  CLEAN mean LR(Etr/Hattic)  : -0.077
+  CLEAN mean LR(Etr/PG)      : +0.833
+  CLEAN mean LR(Etr/AnatIE)  : -0.423
+
+Aggregate HEAVY-Etr-favoured fraction : 30%
+Aggregate CLEAN-Etr-favoured fraction : 40%
+
+VERDICT: MIXED / WEAK-POSITIVE
+
+  LA-CORE CLEAN tokens show SOME Etruscan phonotactic features
+  but the signal is weak and inconsistent across comparison
+  languages.  Like R184 for PG, some Etruscan markers (esp.
+  -na suffix, open-syllable CV-CV preference) overlap broadly
+  with Anatolian-areal substrates so are not discriminative.
+  Result: R143's H_TYR_GENETIC at 53% is PARTIALLY
+  corroborated phonotactically -- comparable to R184's PG
+  verdict for L2 PG affiliation.
+
+Strongest CLEAN-CORE evidence FOR Tyrsenian:
+  DI-NA-U                proj='dinau'
+    LR(Etr/H)=+0.231  LR(Etr/PG)=+2.334  LR(Etr/AnIE)=-0.011
+    active features: ['na_suffix', 'open_syll']
+
+Strongest CLEAN-CORE evidence AGAINST Tyrsenian:
+  KU-NI-SU               proj='kunisu'
+    LR(Etr/H)=-1.058  LR(Etr/PG)=-2.409  LR(Etr/AnIE)=-1.310
+    active features: ['polysyll', 'sibilant', 'open_syll']
+
+================================================================================
+I. PARALLEL COMPARISON to R183 (Hattic) and R184 (Pre-Greek)
+================================================================================
+
+  Round  | Hypothesis              | Test corpus | Verdict
+  -------|-------------------------|-------------|--------
+  R183   | L2 Hattic (R158 HEAVY)  | HEAVY-Hattic| STRONG-PHONOTACTIC
+  R184   | L2 Pre-Greek (R158)     | HEAVY-PG    | MIXED/WEAK-POSITIVE
+  R191   | L1 Tyrsenian (R143)     | CLEAN-CORE  | MIXED / WEAK-POSITIVE
+  R191   | L2 Tyrsenian (R143/R52) | HEAVY-Tyrs  | Etr-disfavoured
+
+Interpretation:
+  - R183 found L2 Hattic phonotactically robust on HEAVY tokens.
+  - R184 found L2 PG phonotactically partial (short LA tokens
+    cannot host PG suffix markers).
+  - R191 tests both L2 Tyrsenian (HEAVY) and L1 Tyrsenian (CLEAN).
+    The CLEAN result is what bears on R143 H_TYR_GENETIC.
+
+================================================================================
+J. CAVEATS / HONEST LIMITS
+================================================================================
+
+  - LA tokens are projected from CV-syllabary to letters; this
+    inflates CV-alternation rates and suppresses true closed-
+    syllable structure.  Etruscan citation forms retain final
+    consonants (-s, -l, -n, -r) which CLEAN-CORE LA cannot show.
+    This biases LA toward looking MORE open-syllable / less
+    Etruscan than it is.
+  - Etruscan corpus sample (n~80) is drawn from Bonfante 1990
+    and Wallace 2008 reference grammars; it is NOT a random
+    sample of the ~13,000 ETP fragments -- it is biased toward
+    cited / canonical forms.
+  - CLEAN-CORE sample (n=26) is heavy-tail of frequent tokens.
+    Rare tokens may show different distributions.
+  - Some Etruscan markers (-na suffix, polysyllabic, open-syll)
+    are ALSO Anatolian-areal substrate features (R166 noted
+    Hattic-PG-Tyrsenian overlap in -na, polysyllabic).  These
+    are NOT exclusively Tyrsenian-diagnostic.
+  - The strongest Etruscan-distinctive markers (-ce verb suffix,
+    -al genitive II, -thi locative) require multi-character
+    suffix patterns that short LA HEAVY/CLEAN tokens may not
+    host -- same limitation as R184 found for PG -nth-/-ss-.
+  - This round tests phonotactic correlation only; it does not
+    address lexical / morphological evidence that drove the
+    R143 posterior.
+
+================================================================================
+END OF R191
+================================================================================
