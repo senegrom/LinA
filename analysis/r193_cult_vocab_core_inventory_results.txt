@@ -1,0 +1,267 @@
+==============================================================================
+R193 -- CORE CULT VOCABULARY INVENTORY
+Which LA HEAVY families form the geographically-diffused core,
+and does breadth predict next-period survival?
+==============================================================================
+
+Generated: 2026-05-20T18:33:34
+
+Inputs:
+  R158 STRICT family + affiliation (13 families)
+  R161 per-family find-site distribution (Cretan + off-island)
+  R163 LB verdict per family
+  R171 Eteocretan verdict per family
+  R172 CM STRICT verdict per family
+  R177 Classical Greek STRICT verdict per family
+
+Verdict coding: MATCHED=1.0, PARTIAL=0.5, NOT-FOUND=0.0
+Periods aggregated: LB + Eteocretan + Cypro-Minoan + Classical (0..4)
+
+Site-type classification (Cretan only):
+  PEAK / sanctuary  : Iouktas, Kophinas, Psykhro, Syme, Troullos, Vrysinas
+  ADMIN centre      : HagiaTriada, Khania, Knossos, Zakros
+  MISC              : Apodoulou, Arkalochori, Mokhilos, Palaikastro, Petras, Phaistos, Platanos
+
+==============================================================================
+A. PER-FAMILY BREADTH / DEPTH / VERDICT TABLE
+==============================================================================
+
+  family                         lang       sites peak admin misc off depth  LB       Et       CM*      CL*       #per    core
+  ----------------------------------------------------------------------------------------------------------------------------
+  SA-SA-RA family                Hattic         6    3     1    2   0    13  MATCHED  NOT-FOUNDMATCHED  NOT-FOUND  2.0   234.0
+  KA-NA family                   Hattic         6    3     2    1   0    11  MATCHED  NOT-FOUNDMATCHED  PARTIAL    2.5   231.0
+  A-TA-I-WA-JA family            Luwian         5    4     0    1   0    11  PARTIAL  MATCHED  NOT-FOUNDNOT-FOUND  1.5   137.5
+  SI-RU-TE                       Hittite        5    5     0    0   0     7  NOT-FOUNDPARTIAL  PARTIAL  NOT-FOUND  1.0    70.0
+  DI-KI-TE family                Pre-Greek      2    1     0    1   0     3  PARTIAL  MATCHED  NOT-FOUNDMATCHED    2.5    21.0
+  SI-RU                          Sumerian       2    0     1    1   0     2  NOT-FOUNDMATCHED  MATCHED  PARTIAL    2.5    14.0
+  A-TA-NA family                 Pre-Greek      1    0     1    0   1     3  MATCHED  MATCHED  MATCHED  PARTIAL    3.5    13.5
+  MU-RU                          Sumerian       1    0     1    0   0     2  NOT-FOUNDMATCHED  MATCHED  NOT-FOUND  2.0     6.0
+  MA-RU                          Sumerian       1    0     1    0   0     1  MATCHED  MATCHED  MATCHED  NOT-FOUND  3.0     4.0
+  TA-NA-RA-TE-U-TI-NU            Hattic         1    1     0    0   0     1  PARTIAL  MATCHED  NOT-FOUNDNOT-FOUND  1.5     2.5
+  TA-NU-MU-TI                    Hittite        1    0     1    0   0     1  NOT-FOUNDMATCHED  NOT-FOUNDNOT-FOUND  1.0     2.0
+  TA-NU-NI-KI-NA                 Sumerian       1    0     0    1   0     1  NOT-FOUNDMATCHED  NOT-FOUNDNOT-FOUND  1.0     2.0
+  SE-KA-NA-SI                    Hittite        1    1     0    0   0     1  NOT-FOUNDNOT-FOUNDNOT-FOUNDPARTIAL    0.5     1.5
+
+Note: #per = sum of period-survival scores (MATCHED=1, PARTIAL=0.5).
+      core = n_sites * total_depth * (1 + periods_survived).
+
+==============================================================================
+B. SITE-BY-SITE ATTESTATION (per family, in core-score order)
+==============================================================================
+
+  SA-SA-RA family                [Hattic, phon=0.907]
+      Iouktas                     5   [PEAK]
+      Palaikastro                 3   [MISC]
+      Knossos                     2   [ADMIN]
+      Platanos                    1   [MISC]
+      Psykhro                     1   [PEAK]
+      Troullos                    1   [PEAK]
+
+  KA-NA family                   [Hattic, phon=0.721]
+      Iouktas                     3   [PEAK]
+      Palaikastro                 3   [MISC]
+      HagiaTriada                 2   [ADMIN]
+      Khania                      1   [ADMIN]
+      Kophinas                    1   [PEAK]
+      Troullos                    1   [PEAK]
+
+  A-TA-I-WA-JA family            [Luwian, phon=0.696]
+      Syme                        5   [PEAK]
+      Iouktas                     3   [PEAK]
+      Kophinas                    1   [PEAK]
+      Palaikastro                 1   [MISC]
+      Troullos                    1   [PEAK]
+
+  SI-RU-TE                       [Hittite, phon=0.667]
+      Iouktas                     3   [PEAK]
+      Kophinas                    1   [PEAK]
+      Syme                        1   [PEAK]
+      Troullos                    1   [PEAK]
+      Vrysinas                    1   [PEAK]
+
+  DI-KI-TE family                [Pre-Greek, phon=0.930]
+      Palaikastro                 2   [MISC]
+      Iouktas                     1   [PEAK]
+
+  SI-RU                          [Sumerian, phon=0.783]
+      HagiaTriada                 1   [ADMIN]
+      Palaikastro                 1   [MISC]
+
+  A-TA-NA family                 [Pre-Greek, phon=0.870]
+      Zakros                      2   [ADMIN]
+      OFFISLAND:Thera             1   [OFF-ISLAND]
+
+  MU-RU                          [Sumerian, phon=0.713]
+      HagiaTriada                 2   [ADMIN]
+
+  MA-RU                          [Sumerian, phon=0.713]
+      HagiaTriada                 1   [ADMIN]
+
+  TA-NA-RA-TE-U-TI-NU            [Hattic, phon=0.764]
+      Iouktas                     1   [PEAK]
+
+  TA-NU-MU-TI                    [Hittite, phon=0.733]
+      Knossos                     1   [ADMIN]
+
+  TA-NU-NI-KI-NA                 [Sumerian, phon=0.688]
+      Platanos                    1   [MISC]
+
+  SE-KA-NA-SI                    [Hittite, phon=0.750]
+      Syme                        1   [PEAK]
+
+==============================================================================
+C. TOP-5 CORE CULT VOCABULARY (by core-ness score)
+==============================================================================
+
+Rank by core_score = n_sites * total_depth * (1 + periods_survived).
+Ties broken by periods_survived desc, then family name asc.
+
+  #1  SA-SA-RA family  [Hattic, phon=0.907]
+      core_score=234.0;  n_sites=6 (3 peak, 1 admin, 2 misc, 0 off);  depth=13;  periods_survived=2.0/4
+      verdicts:  LB=MATCHED, Et=NOT-FOUND, CM*=MATCHED, CL*=NOT-FOUND
+      sites:  Iouktas(5), Palaikastro(3), Knossos(2), Platanos(1), Psykhro(1), Troullos(1)
+
+  #2  KA-NA family  [Hattic, phon=0.721]
+      core_score=231.0;  n_sites=6 (3 peak, 2 admin, 1 misc, 0 off);  depth=11;  periods_survived=2.5/4
+      verdicts:  LB=MATCHED, Et=NOT-FOUND, CM*=MATCHED, CL*=PARTIAL
+      sites:  Iouktas(3), Palaikastro(3), HagiaTriada(2), Khania(1), Kophinas(1), Troullos(1)
+
+  #3  A-TA-I-WA-JA family  [Luwian, phon=0.696]
+      core_score=137.5;  n_sites=5 (4 peak, 0 admin, 1 misc, 0 off);  depth=11;  periods_survived=1.5/4
+      verdicts:  LB=PARTIAL, Et=MATCHED, CM*=NOT-FOUND, CL*=NOT-FOUND
+      sites:  Syme(5), Iouktas(3), Kophinas(1), Palaikastro(1), Troullos(1)
+
+  #4  SI-RU-TE  [Hittite, phon=0.667]
+      core_score=70.0;  n_sites=5 (5 peak, 0 admin, 0 misc, 0 off);  depth=7;  periods_survived=1.0/4
+      verdicts:  LB=NOT-FOUND, Et=PARTIAL, CM*=PARTIAL, CL*=NOT-FOUND
+      sites:  Iouktas(3), Kophinas(1), Syme(1), Troullos(1), Vrysinas(1)
+
+  #5  DI-KI-TE family  [Pre-Greek, phon=0.930]
+      core_score=21.0;  n_sites=2 (1 peak, 0 admin, 1 misc, 0 off);  depth=3;  periods_survived=2.5/4
+      verdicts:  LB=PARTIAL, Et=MATCHED, CM*=NOT-FOUND, CL*=MATCHED
+      sites:  Palaikastro(2), Iouktas(1)
+
+==============================================================================
+D. BREADTH BINS vs NEXT-PERIOD (LB) SURVIVAL
+==============================================================================
+
+    bin  n_fam  LB-MATCHED  LB-PARTIAL  LB-NF    rate         95% Wilson CI
+  ----------------------------------------------------------------------
+      1      7           2           1      4   35.7%  [ 15.8%,  75.0%]
+      2      2           0           1      1   25.0%  [  9.5%,  90.5%]
+     3+      4           2           1      1   62.5%  [ 30.1%,  95.4%]
+
+'LB-rate' is effective continuity (MATCHED=1, PARTIAL=0.5).  The
+Wilson 95% CI is computed on the binary indicator 'any LB reflex'
+(MATCHED OR PARTIAL).  N per bin is small; CIs are wide.
+
+==============================================================================
+E. BREADTH BINS vs MEAN PERIODS-SURVIVED (LB+Et+CM*+CL*)
+==============================================================================
+
+    bin  n_fam  mean periods    min    max
+  ---------------------------------------------
+      1      7          1.79    0.5    3.5
+      2      2          2.50    2.5    2.5
+     3+      4          1.75    1.0    2.5
+
+==============================================================================
+F. CORRELATION: BREADTH/DEPTH vs PERIODS-SURVIVED
+==============================================================================
+
+  predictor        response            Spearman rho   Pearson r
+  -----------------------------------------------------------------
+  n_sites          periods_survived           0.128      -0.009
+  n_peak_sites     periods_survived          -0.275      -0.261
+  total_depth      periods_survived           0.296       0.074
+  n_sites          LB survival score          0.316       0.356
+  n_peak_sites     LB survival score          0.197       0.146
+  total_depth      LB survival score          0.445       0.471
+  core_score       periods_survived           0.418       0.103
+
+With N=13 families, |rho| ~ 0.55 is roughly the 95% threshold
+for a 1-sided rank-correlation test (rough rule of thumb).
+
+==============================================================================
+G. PREDICTED vs OBSERVED NEXT-PERIOD (LB) SURVIVAL BY BIN
+==============================================================================
+
+  Naive linear predictor:  s_LB_hat = 0.230 + 0.076 * n_sites
+
+  family                         n_sites  obs_LB  pred_LB  residual
+  --------------------------------------------------------------------
+  SA-SA-RA family                      6    1.00     0.69     +0.31
+  KA-NA family                         6    1.00     0.69     +0.31
+  A-TA-I-WA-JA family                  5    0.50     0.61     -0.11
+  SI-RU-TE                             5    0.00     0.61     -0.61
+  DI-KI-TE family                      2    0.50     0.38     +0.12
+  SI-RU                                2    0.00     0.38     -0.38
+  A-TA-NA family                       1    1.00     0.31     +0.69
+  MU-RU                                1    0.00     0.31     -0.31
+  MA-RU                                1    1.00     0.31     +0.69
+  TA-NA-RA-TE-U-TI-NU                  1    0.50     0.31     +0.19
+  TA-NU-MU-TI                          1    0.00     0.31     -0.31
+  TA-NU-NI-KI-NA                       1    0.00     0.31     -0.31
+  SE-KA-NA-SI                          1    0.00     0.31     -0.31
+
+  R^2 of naive n_sites -> LB-score linear predictor: 0.126
+
+==============================================================================
+H. CULT-RESEEDING HYPOTHESIS TEST
+==============================================================================
+
+H_0  : breadth (n_sites) is INDEPENDENT of next-period survival.
+H_1  : higher n_sites -> higher next-period survival (one-tailed).
+
+Observed: Spearman rho(n_sites vs LB score)       = +0.316
+Observed: Spearman rho(n_sites vs periods)        = +0.128
+
+Two-bin contrast (any LB reflex = MATCHED or PARTIAL):
+  bin 1-site   : 3/7 =  42.9%  Wilson [15.8%, 75.0%]
+  bin 2+ sites : 4/6 =  66.7%  Wilson [30.0%, 90.3%]
+
+==============================================================================
+I. HONEST VERDICT
+==============================================================================
+
+Cult-reseeding (R187) breadth-implies-survival hypothesis: WEAK / MIXED
+
+Key findings:
+  - n_sites x LB-score      Spearman rho = +0.316
+  - n_sites x periods-sum   Spearman rho = +0.128
+  - bin 1-site any-LB rate  =  42.9%  (N=7)
+  - bin 2+sites any-LB rate =  66.7%  (N=6)
+  - delta                   = +23.8 pp
+
+Top-5 core cult families (by core_score):
+  #1  SA-SA-RA family  [Hattic]  core=234.0  sites=6 (peak=3)  depth=13  per=2.0/4
+  #2  KA-NA family  [Hattic]  core=231.0  sites=6 (peak=3)  depth=11  per=2.5/4
+  #3  A-TA-I-WA-JA family  [Luwian]  core=137.5  sites=5 (peak=4)  depth=11  per=1.5/4
+  #4  SI-RU-TE  [Hittite]  core=70.0  sites=5 (peak=5)  depth=7  per=1.0/4
+  #5  DI-KI-TE family  [Pre-Greek]  core=21.0  sites=2 (peak=1)  depth=3  per=2.5/4
+
+Honest caveats:
+  1. N=13 STRICT families -> Wilson 95% CIs are ~+-25 pp wide.
+     The bin contrast and the rank-correlation are descriptive,
+     NOT inferentially decisive.
+  2. The find-site distribution from R161 was computed from the
+     transliteratedWords field of inscriptions.json; a token
+     with attestations=0 in R161 still belongs to the family.
+     'Depth' aggregates attestation counts only.
+  3. Site-type tags (PEAK / ADMIN / MISC) follow R161 annotations
+     but Palaikastro is administratively complex (eastern coastal
+     centre + Roussolakkos sanctuary); we tag it MISC.
+  4. Period verdicts collapse three matching grades
+     (MATCHED/PARTIAL/NOT-FOUND).  The 'periods_survived' score
+     therefore ranges 0..4 in 0.5 steps; it is an ordinal index,
+     not a hard count of periods.
+  5. CM uses STRICT verdict (R172), not permissive -- under
+     permissive CM-rate is 13/13, which is uninformative for
+     a survival predictor.
+  6. The cult-reseeding mechanism (R187, f_cult=29.9%) is a
+     statistical fit on aggregate continuity; this round
+     tests its per-family corollary, not the mechanism itself.
+
+==============================================================================
+END R193
+==============================================================================
