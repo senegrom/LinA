@@ -1,0 +1,328 @@
+================================================================================
+ROUND 110  HIERARCHICAL BAYESIAN with R109 NEW EVIDENCE FOLDED IN
+Re-run of R107 (M5) updated with R109 (M6) cross-source corroboration
+================================================================================
+
+Motivation
+----------
+R107 built the 3-stratum hierarchical Bayesian model with
+13 evidence pieces (7 CORE + 3 L1 + 3 L2).  R109 (M6) added
+INDEPENDENT cross-source corroboration of the Pre-Greek-area
+signal in LA-CORE: 5 non-B14 scholarly sources tested
+(As65, Br85, DELG, F72, Kh09), 17 STRICT survivors, 10.68x
+enrichment over Latin/Sumerian/Basque controls (HIGHER than
+R103 B14's 5.97x).  9 LA words STRICT-match in BOTH B14 and
+>=1 non-B14 source; 3 LA words STRICT-match in >=2 non-B14
+sources alone.  BH-FDR survivors = 0 (still sub-FDR).
+
+R110 folds R109 in as a new CORE-stratum evidence piece
+(E_CORE_8) and re-runs the hierarchical update.  L1 and L2
+strata are NOT affected (R109 is a CORE-only test).
+
+
+================================================================================
+A. R107 BASELINE  (re-derived; should match pinned reference)
+================================================================================
+
+  Reproduced R107 CORE marginal posterior (5 hypotheses):
+    hypothesis        R110-derived     R107-pinned    agree?
+    ------------------------------------------------------------
+    H_NEO                   58.01%          58.01%       YES
+    H_PREGREEK               2.97%           2.97%       YES
+    H_ANATOLIAN             23.12%          23.12%       YES
+    H_ISOLATE               13.14%          13.14%       YES
+    H_OTHER                  2.76%           2.76%       YES
+
+  max |derived - pinned| = 4.9733e-05
+  R107 baseline reproduction: CONSISTENT.
+
+================================================================================
+B. R110 NEW EVIDENCE PIECE  E_CORE_8 (R109 cross-source corroboration)
+================================================================================
+
+    [medium] R109_non-B14_cross-source_corroboration
+      Description:
+        R109 NON-B14 STRICT test on 5 independent Pre-Greek sources (As65, Br85, DELG, F72, Kh09)
+        17 STRICT survivors / 132444 pairs (10.68x enrichment vs control average; higher than R103 B14's 5.97x)
+        Bayes factor vs Latin = 2.44, vs Sumerian = 5.68, vs Basque = 7.33
+        9 LA words have STRICT hits in BOTH B14 (R103) AND >=1 non-B14 source (cross-source corroboration)
+        3 LA words have STRICT hits in >=2 non-B14 sources alone (multi-source corroboration)
+        BH-FDR still 0 (the signal does not individually cross FDR -- positive evidence is sub-FDR cross-corroborated)
+        Source: non_b14_pregreek_r108_results.txt.
+
+      Likelihoods (routing-calibrated):
+        H_PREGREEK     = 1.00
+        H_NEO          = 0.75
+        H_ANATOLIAN    = 0.55
+        H_ISOLATE      = 0.30
+        H_OTHER        = 0.50
+
+      Notes:
+        MODERATE rigor because BH-FDR is null
+        The likelihood values are routing-calibrated, not absolute -- they encode 'what each hypothesis predicts for the Pre-Greek-area-typed cross-source corroboration signal', not 'how significant this signal is'
+        The discriminating BF for H_PREGREEK vs H_ISOLATE is 1.00/0.30 = 3.3x odds advantage.
+
+      Discriminating BF for H_PREGREEK over each other CORE hypothesis:
+        H_PREGREEK vs H_NEO       : BF = 1.33
+        H_PREGREEK vs H_ANATOLIAN : BF = 1.82
+        H_PREGREEK vs H_ISOLATE   : BF = 3.33
+        H_PREGREEK vs H_OTHER     : BF = 2.00
+
+================================================================================
+C. R110 CORE-STRATUM UPDATE  (R107 + E_CORE_8)
+================================================================================
+
+  R110 CORE marginal posterior (5 hypotheses):
+    hypothesis         prior   R107 post   R110 post       delta
+    ------------------------------------------------------------
+    H_NEO             20.00%      58.01%      67.44%  +  9.43 pp
+    H_PREGREEK        13.00%       2.97%       4.60%  +  1.63 pp
+    H_ANATOLIAN       27.00%      23.12%      19.71%  -  3.41 pp
+    H_ISOLATE         25.00%      13.14%       6.11%  -  7.03 pp
+    H_OTHER           15.00%       2.76%       2.14%  -  0.62 pp
+
+  R107 CORE modal: H_NEO         (P = 58.01%)
+  R110 CORE modal: H_NEO         (P = 67.44%)
+  -> CORE modal UNCHANGED.  R109 evidence rebalances mass within the
+     CORE stratum but does not unseat the leader.
+
+  Diagnostic: R110 H_PREGREEK rank within CORE stratum:
+    1. H_NEO             67.44%
+    2. H_ANATOLIAN       19.71%
+    3. H_ISOLATE          6.11%
+    4. H_PREGREEK         4.60%  <-- H_PREGREEK
+    5. H_OTHER            2.14%
+
+  R107 H_PREGREEK CORE rank: #4 of 5
+  R110 H_PREGREEK CORE rank: #4 of 5
+
+================================================================================
+D. R110 CORE INCREMENTAL UPDATE TRACE  (all 8 pieces)
+================================================================================
+
+    step                                                H_NEO         H_PREGREEK    H_ANATOLIAN   H_ISOLATE     H_OTHER     
+    --------------------------------------------------------------------------------------------------------------------------
+    prior                                                     20.00%        13.00%        27.00%        25.00%        15.00%
+    R55_CLEAN_closest_family                                  21.55%        18.68%        31.03%        17.96%        10.78%
+    R55_CLEAN_vs_HEAVY_separation                             23.45%        20.32%        29.79%        19.54%         6.90%
+    R57a_Beekes_markers_absent_in_CLEAN                       29.00%         2.96%        36.85%        24.17%         7.02%
+    R57b_R102_lexical_Pre-Greek_search_CLEAN                  29.46%         1.20%        37.44%        26.19%         5.71%
+    R61_TOPONYM_Pre-Greek_suffix_preservation                 40.75%         2.22%        27.62%        24.15%         5.26%
+    R88_PN_onomastic_LA-CORE_majority                         50.53%         2.59%        20.14%        22.90%         3.84%
+    R71_substratum_loss_profile                               58.01%         2.97%        23.12%        13.14%         2.76%
+    R109_non-B14_cross-source_corroboration                   67.44%         4.60%        19.71%         6.11%         2.14%
+
+================================================================================
+E. R110 JOINT POSTERIOR  (independence mode)
+================================================================================
+
+    #  H_CORE          H_L1            H_L2             P(triple)     cum %
+  --------------------------------------------------------------------
+    1  H_NEO           H_TYR_GENETIC   H_HITTITE           21.16%    21.16%
+    2  H_NEO           H_TYR_AREAL     H_HITTITE           13.61%    34.78%
+    3  H_NEO           H_TYR_GENETIC   H_LUWIAN             6.88%    41.66%
+    4  H_ANATOLIAN     H_TYR_GENETIC   H_HITTITE            6.19%    47.84%
+    5  H_NEO           H_TYR_GENETIC   H_HURRIAN            5.08%    52.92%
+    6  H_NEO           H_TYR_GENETIC   H_HATTIC             5.08%    58.00%
+    7  H_NEO           H_TYR_AREAL     H_LUWIAN             4.42%    62.42%
+    8  H_ANATOLIAN     H_TYR_AREAL     H_HITTITE            3.98%    66.40%
+    9  H_NEO           H_TYR_AREAL     H_HURRIAN            3.27%    69.67%
+   10  H_NEO           H_TYR_AREAL     H_HATTIC             3.27%    72.94%
+   11  H_NEO           H_TYR_GENETIC   H_OTHER              2.63%    75.57%
+   12  H_ANATOLIAN     H_TYR_GENETIC   H_LUWIAN             2.01%    77.58%
+   13  H_ISOLATE       H_TYR_GENETIC   H_HITTITE            1.92%    79.50%
+   14  H_NEO           H_TYR_AREAL     H_OTHER              1.69%    81.20%
+   15  H_ANATOLIAN     H_TYR_GENETIC   H_HURRIAN            1.48%    82.68%
+   16  H_ANATOLIAN     H_TYR_GENETIC   H_HATTIC             1.48%    84.16%
+   17  H_PREGREEK      H_TYR_GENETIC   H_HITTITE            1.44%    85.61%
+   18  H_ANATOLIAN     H_TYR_AREAL     H_LUWIAN             1.29%    86.90%
+   19  H_ISOLATE       H_TYR_AREAL     H_HITTITE            1.23%    88.14%
+   20  H_ANATOLIAN     H_TYR_AREAL     H_HURRIAN            0.96%    89.09%
+
+  R110 joint modal (independence): ('H_NEO', 'H_TYR_GENETIC', 'H_HITTITE')
+  P = 21.16%
+
+  R107 joint modal (independence): ('H_NEO', 'H_TYR_GENETIC', 'H_HITTITE')
+  P = 18.20%
+  -> JOINT MODAL UNCHANGED in independence mode.
+
+================================================================================
+F. R110 JOINT POSTERIOR  (coupled R71-substratum-loss mode)
+================================================================================
+
+    #  H_CORE          H_L1            H_L2             P(triple)     cum %
+  --------------------------------------------------------------------
+    1  H_NEO           H_TYR_GENETIC   H_HITTITE           22.10%    22.10%
+    2  H_NEO           H_TYR_AREAL     H_HITTITE           14.83%    36.93%
+    3  H_NEO           H_TYR_GENETIC   H_LUWIAN             7.18%    44.11%
+    4  H_ANATOLIAN     H_TYR_GENETIC   H_HITTITE            6.18%    50.29%
+    5  H_NEO           H_TYR_GENETIC   H_HURRIAN            5.30%    55.60%
+    6  H_NEO           H_TYR_GENETIC   H_HATTIC             5.30%    60.90%
+    7  H_NEO           H_TYR_AREAL     H_LUWIAN             4.02%    64.92%
+    8  H_ANATOLIAN     H_TYR_AREAL     H_HITTITE            3.97%    68.89%
+    9  H_NEO           H_TYR_AREAL     H_HATTIC             3.56%    72.45%
+   10  H_NEO           H_TYR_AREAL     H_HURRIAN            2.97%    75.42%
+   11  H_NEO           H_TYR_GENETIC   H_OTHER              2.75%    78.17%
+   12  H_ANATOLIAN     H_TYR_GENETIC   H_LUWIAN             2.01%    80.18%
+   13  H_ISOLATE       H_TYR_GENETIC   H_HITTITE            1.57%    81.74%
+   14  H_NEO           H_TYR_AREAL     H_OTHER              1.54%    83.28%
+   15  H_ANATOLIAN     H_TYR_GENETIC   H_HURRIAN            1.48%    84.77%
+   16  H_ANATOLIAN     H_TYR_GENETIC   H_HATTIC             1.48%    86.25%
+   17  H_ANATOLIAN     H_TYR_AREAL     H_LUWIAN             1.29%    87.54%
+   18  H_PREGREEK      H_TYR_GENETIC   H_HITTITE            1.11%    88.66%
+   19  H_ISOLATE       H_TYR_AREAL     H_HITTITE            1.01%    89.66%
+   20  H_ANATOLIAN     H_TYR_AREAL     H_HURRIAN            0.95%    90.62%
+
+  R110 joint modal (coupled): ('H_NEO', 'H_TYR_GENETIC', 'H_HITTITE')
+  P = 22.10%
+
+  R107 joint modal (coupled): ('H_NEO', 'H_TYR_GENETIC', 'H_HITTITE')
+  P = 19.26%
+  -> JOINT MODAL UNCHANGED in coupled mode.
+
+  R110 coupled-mode CORE marginal shifts vs R107 coupled:
+    hypothesis       R107 coupl   R110 coupl       delta
+    -------------------------------------------------------
+    H_NEO                60.92%       69.90%  +  8.98 pp
+    H_PREGREEK            2.32%        3.55%  +  1.23 pp
+    H_ANATOLIAN          23.26%       19.57%  -  3.68 pp
+    H_ISOLATE            10.96%        5.03%  -  5.93 pp
+    H_OTHER               2.54%        1.94%  -  0.60 pp
+
+================================================================================
+G. DIAGNOSTIC QUESTIONS  (per task spec)
+================================================================================
+
+  Q1: Does H_PREGREEK become 'competitive' at the CORE stratum?
+      (Compared to H_NEO which is R107's CORE leader at 58.01%.)
+    R107 H_PREGREEK : 2.97%
+    R110 H_PREGREEK : 4.60%
+    Multiplicative change: 1.55x (absolute shift: +    1.63 pp)
+    R110 H_NEO      : 67.44%
+    Ratio H_NEO / H_PREGREEK after R110: 14.65x
+    Verdict: MODESTLY ELEVATED (>=1.5x of R107) but still small in absolute terms
+
+  Q2: Does H_NEO posterior drop materially?
+      (Because R109 evidence is more Pre-Greek-area-specific than
+       Anatolian-Neolithic in general -- some H_NEO mass should
+       transfer to H_PREGREEK.)
+    R107 H_NEO : 58.01%
+    R110 H_NEO : 67.44%
+    Multiplicative change: 1.163x (absolute shift: +    9.43 pp)
+    Verdict: NO -- H_NEO actually ROSE by 9.43 pp.  The task spec's prior expectation ('H_NEO should drop because R109
+    is more Pre-Greek-area-specific than Anatolian-Neolithic') is FALSIFIED.
+    Why: L_PREGREEK/L_NEO = 1.33x is small; meanwhile L_NEO (0.75) is
+    much HIGHER than L_ISOLATE (0.30) and L_OTHER (0.50), so H_NEO
+    GAINS at the expense of H_ISOLATE and H_OTHER (and partly
+    H_ANATOLIAN where L = 0.55).  H_PREGREEK also rises, but the
+    biggest beneficiary of the Pre-Greek-area redistribution is
+    H_NEO, not H_PREGREEK -- because H_NEO had 58% of the mass to
+    rebalance vs H_ISOLATE's 13%.
+
+  Q3: Where does the H_NEO mass transfer to?  (Reading the
+       redistribution shows whether R109 selectively favours
+       Pre-Greek over the other competitors.)
+    H_NEO          : +    9.43 pp
+    H_PREGREEK     : +    1.63 pp
+    H_ANATOLIAN    : -    3.41 pp
+    H_ISOLATE      : -    7.03 pp
+    H_OTHER        : -    0.62 pp
+
+    Share of positive shifts captured by H_PREGREEK: 14.8%
+
+  Q4: Does the JOINT MODAL configuration change?
+       (R107 had (H_NEO, H_TYR_GENETIC, H_HITTITE) at 18.20%.)
+    R107 indep modal  : ('H_NEO', 'H_TYR_GENETIC', 'H_HITTITE') @ 18.20%
+    R110 indep modal  : ('H_NEO', 'H_TYR_GENETIC', 'H_HITTITE') @ 21.16%
+    R107 coupled modal: ('H_NEO', 'H_TYR_GENETIC', 'H_HITTITE') @ 19.26%
+    R110 coupled modal: ('H_NEO', 'H_TYR_GENETIC', 'H_HITTITE') @ 22.10%
+    Verdict: JOINT MODAL UNCHANGED.
+
+================================================================================
+H. M5+M6 COMBINED NEEDLE-MOVER ASSESSMENT
+================================================================================
+
+  R104 projected:
+    M5 (hierarchical Bayesian)     : 0.416 logBF/yr, P(success)=60%
+    M6 (Pre-Greek cross-source)    : 0.439 logBF/yr, P(success)=55%
+  Combined (independent updates)   : ~0.85 logBF/yr if both deliver.
+
+  R107 (M5) delivered: PARTIAL (0.25 log10 entropy reduction).
+  R109 (M6) delivered: STRONG corroboration but sub-FDR -- the
+    likelihood routing is MODERATE (BF_PREGREEK/ISOLATE = 3.3x)
+    not strong (>=10x).
+
+  R110 entropy comparison (nats):
+    H_prior(CORE)     : 1.5718
+    H_R107(CORE post) : 1.1247  (gain vs prior: +0.4471)
+    H_R110(CORE post) : 0.9804  (gain vs prior: +0.5913)
+    Incremental gain from R109 (R107->R110): +0.1442 nats = +0.0626 log10
+
+================================================================================
+I. HONEST VERDICT
+================================================================================
+
+  Quantitative summary:
+    H_PREGREEK CORE marginal: 2.97% (R107) -> 4.60% (R110)
+      multiplicative shift: 1.55x
+      absolute shift:       +    1.63 pp
+    H_NEO CORE marginal:     58.01% (R107) -> 67.44% (R110)
+      H_NEO rose: +    9.43 pp
+
+  Categorical assessment: SMALL shift -- R109 raises H_PREGREEK by a meaningful factor
+  (>=1.5x) but remains small in absolute terms.
+
+  Interpretation:
+    R109 is a MODERATE-likelihood piece (L_PREGREEK/L_ISOLATE = 3.3x,
+    L_PREGREEK/L_NEO = 1.33x, L_PREGREEK/L_ANATOLIAN = 1.82x).  In
+    a Bayesian update following 7 prior CORE-stratum pieces (which
+    HEAVILY suppressed H_PREGREEK -- mainly via E_CORE_3 Beekes-
+    absence with L_PREGREEK = 0.10), the R109 piece can only
+    multiplicatively recover so much.  H_PREGREEK was at 2.97% in
+    R107; after R109 it rises 1.55x to 4.60% -- a small but real
+    upward revision.
+
+    UNEXPECTED finding wrt the task spec.  The spec hypothesised
+    that 'H_NEO posterior should shift DOWN because R109 evidence
+    is more specifically Pre-Greek-area than Anatolian-Neolithic.'
+    The actual R110 result shows H_NEO RISING from 58.01% to
+    67.44% (+9.43 pp).  Reason: L_NEO=0.75 in E_CORE_8 is HIGHER
+    than L_ANATOLIAN=0.55, L_OTHER=0.50, and L_ISOLATE=0.30, so
+    although L_PREGREEK=1.00 is highest, H_NEO is the SECOND-
+    favoured hypothesis and it cannibalises mass primarily from
+    H_ISOLATE (which drops 13.14% -> 6.11%, -7.03 pp).  H_PREGREEK
+    is too low-mass (3% of total) to absorb most of the
+    redistribution even at L=1.00 -- the multiplicative update
+    favours hypotheses that ALREADY have mass.
+
+    The headline finding: M5+M6 TOGETHER produce a hierarchical
+    posterior in which (a) H_PREGREEK is moderately elevated
+    within the CORE stratum relative to R107 (2.97% -> 4.60%,
+    1.55x), (b) H_NEO actually RISES rather than falling because
+    it captures the H_ISOLATE/H_ANATOLIAN mass that R109 also
+    redistributes, (c) the joint modal triple (H_NEO,
+    H_TYR_GENETIC, H_HITTITE) is UNCHANGED and INCREASES from
+    18.20% to 21.16% (indep) / 19.26% to 22.10% (coupled).
+    This is the expected, calibrated response to a single
+    MODERATE-likelihood cross-source corroboration that does
+    not cross FDR.  It is NOT a Pre-Greek-substrate breakthrough;
+    it IS a quantified upward revision of the project's Pre-
+    Greek-area support level -- but the model's accounting
+    routes most of that revision through H_NEO (the dominant
+    Pre-Greek-area-compatible hypothesis with the most prior
+    mass), not through H_PREGREEK itself.
+
+
+  HEADLINE (one sentence):
+      Folding R109's 9-LA-word B14+nB14 cross-corroboration into the
+      R107 hierarchical model lifts H_PREGREEK from 2.97% to 4.60%
+      (1.55x); H_NEO rises from 58.01% to 67.44% (+    9.43 pp)
+      because the Pre-Greek-area redistribution chiefly cannibalises
+      H_ISOLATE/H_ANATOLIAN/H_OTHER, not H_NEO; the joint modal
+      (H_NEO, H_TYR_GENETIC, H_HITTITE) is UNCHANGED and STRENGTHENS
+      to P = 21.16% indep / 22.10% coupled.  Net: a small but
+      real Pre-Greek-substrate boost; CORE modal stays H_NEO.
+
+================================================================================
+END OF ROUND 110  HIERARCHICAL BAYESIAN with R109 FOLDED IN
+================================================================================
