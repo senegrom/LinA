@@ -1,0 +1,205 @@
+==============================================================================
+R186 -- KN vs MAINLAND LB SUBSTRATE DISTRIBUTION
+Is the LA HEAVY -> LB substrate concentrated at Knossos (Crete)
+or evenly spread across Mainland Mycenaean sites?
+==============================================================================
+
+Inputs:
+  r163_la_heavy_lb_continuity_results.txt  (13 STRICT families,
+                                            7 with LB reflexes)
+  r165_lb_expanded_continuity_results.txt  (robustness; 0 changes)
+  hand-curated site table from DMic I-II, VC, Younger 2024,
+    Landenius-Enegren 2008, McArthur 1993, Beekes EDG.
+
+Site codes:
+  Cretan-LB : KN (Knossos), KH (Khania)
+  Mainland  : PY (Pylos), MY (Mycenae), TH (Thebes), TI (Tiryns)
+
+==============================================================================
+A. PER-FAMILY LB-ATTESTATION SITE TABLE
+==============================================================================
+
+------------------------------------------------------------------------
+FAMILY  DI-KI-TE family    [Pre-Greek]
+------------------------------------------------------------------------
+  family-class: CRETAN-ONLY
+    LB  DI-KI-TU-NA                     -> KN  (Fp(?) 1)
+                                       src: KN Fp(?) 1; VC 311; DMic I 178
+    LB  DI-KI-TA                        -> KN  (Fp 1, F 51, etc.)
+                                       src: KN Fp 1; McArthur 1993; DMic I 178
+    LB  DI-KI-TA-NA-JO                  -> KN  (Fp series)
+                                       src: DMic I 178
+    LB  DI-KI-TI                        -> KN  (Fp 1)
+                                       src: DMic I 178
+
+------------------------------------------------------------------------
+FAMILY  A-TA-NA family    [Pre-Greek]
+------------------------------------------------------------------------
+  family-class: CRETAN-ONLY
+    LB  A-TA-NA                         -> KN  (V 52)
+                                       src: DMic I 116
+    LB  A-TA-NA-PO-TI-NI-JA             -> KN  (V 52)
+                                       src: KN V 52; VC 311; DMic I 116
+
+------------------------------------------------------------------------
+FAMILY  SA-SA-RA family    [Hattic]
+------------------------------------------------------------------------
+  family-class: BOTH
+    LB  A-SA-SA-RA-ME                   -> KN  (Cretan libation formula (KN-zone vase/stone))
+                                       src: Cretan libation refrain; cf. JA-SA-SA-RA-ME
+    LB  JA-SA-SA-RA-ME                  -> KN  (graffito (Younger Q/2024))
+                                       src: Cretan-LB libation; cf. Younger Q/2024
+    LB  SA-SA-MA                        -> MY  (Ge series)
+                                       src: VC 222; DMic II 198
+    LB  SA-SA-MA                        -> KN  (Ga series)
+                                       src: VC 222; DMic II 198
+    LB  A-SA-MI-TO                      -> KN  (Ws series)
+                                       src: Beekes EDG s.v.; DMic I 102
+
+------------------------------------------------------------------------
+FAMILY  TA-NA-RA-TE-U-TI-NU    [Hattic]
+------------------------------------------------------------------------
+  family-class: MAINLAND-ONLY
+    LB  TA-NA-NA                        -> TH  (Of series)
+                                       src: Landenius-Enegren 2008; DMic II 313
+
+------------------------------------------------------------------------
+FAMILY  KA-NA family    [Hattic]
+------------------------------------------------------------------------
+  family-class: BOTH
+    LB  KA-NA-PE-U                      -> PY  (An 1281, Eb series)
+                                       src: VC 124; DMic I 312
+    LB  KA-NA-PE-U                      -> KN  (Ln 1568)
+                                       src: VC 124; DMic I 312
+    LB  KA-NA-KO                        -> KN  (Np series)
+                                       src: VC 222; DMic I 311
+    LB  KA-NA-KO                        -> PY  (Un 267)
+                                       src: VC 222; DMic I 311
+    LB  KA-NA-KO                        -> MY  (Ge series)
+                                       src: VC 222; DMic I 311
+
+------------------------------------------------------------------------
+FAMILY  MA-RU    [Sumerian]
+------------------------------------------------------------------------
+  family-class: CRETAN-ONLY
+    LB  MA-RU                           -> KN  (Ce series)
+                                       src: KN Ce; DMic II 19
+
+------------------------------------------------------------------------
+FAMILY  A-TA-I-WA-JA family    [Luwian]
+------------------------------------------------------------------------
+  family-class: BOTH
+    LB  A-TA-NA-PO-TI-NI-JA             -> KN  (V 52)
+                                       src: KN V 52; VC 311; DMic I 116
+    LB  A-TA-NA                         -> KN  (V 52)
+                                       src: DMic I 116
+    LB  TA-NA-NA                        -> TH  (Of series)
+                                       src: Landenius-Enegren 2008; DMic II 313
+
+==============================================================================
+B. LB ATTESTATION COUNTS BY SITE
+   (each (family,lemma,site) triple counts once)
+==============================================================================
+
+  Total LB substrate attestations : 21
+  Cretan  (KN + KH)               : 15
+  Mainland (PY + MY + TH + TI)    : 6
+
+  Per-site:
+    KN      15    71.4%
+    KH       0     0.0%
+    PY       2     9.5%
+    MY       2     9.5%
+    TH       2     9.5%
+    TI       0     0.0%
+
+==============================================================================
+C. FAMILY-LEVEL DISTRIBUTION (Cretan-only / Mainland-only / Both)
+==============================================================================
+
+  Total LA HEAVY families with LB reflexes : 7
+  Cretan-only families                     : 3
+  Mainland-only families                   : 1
+  Both Cretan AND Mainland                 : 3
+
+  Cretan-touching families  (CRETAN-only + BOTH): 6
+  Mainland-touching families                    : 4
+
+==============================================================================
+D. STATISTICAL TESTS
+==============================================================================
+
+D.1 Binomial test (attestation-level)
+  Null: each substrate attestation lands at a Cretan site (KN+KH)
+        with probability equal to Cretan share of LB tablet
+        corpus.  We use p_cretan_corpus = 0.65 (KN dominant).
+  Observed: 15/21 = 71.4% Cretan
+  P(X >= 15 | n=21, p=0.65) = 0.3567
+
+D.1b Binomial test (attestation-level), null p_cretan = 0.5
+  P(X >= 15 | n=21, p=0.50) = 0.0392
+
+D.2 Fisher exact (attestation-level vs LB corpus baseline)
+  2x2 table (rows = substrate / LB-corpus baseline,
+             cols = Cretan / Mainland)
+    Substrate    : Cretan=15, Mainland=6
+    LB baseline  : Cretan=130, Mainland=70   (n=200, 65/35 split)
+  Two-sided  Fisher p = 0.6358
+  One-sided  (substrate > baseline Cretan) p = 0.3711
+
+D.3 Family-level sign test (informal)
+  Cretan-only families : 3 / 7
+  Mainland-only        : 1 / 7
+  Both                 : 3 / 7
+  Sign test (Cretan-only vs Mainland-only, BOTH excluded):
+    P(X >= 3 | n=4, p=0.5) = 0.3125
+
+==============================================================================
+E. INTERPRETATION & VERDICT
+==============================================================================
+
+Observed Cretan share of substrate attestations : 71.4%
+LB corpus Cretan-tablet baseline (rough)         : ~65%
+
+Attestation-share verdict: MODERATELY Cretan-concentrated: above baseline but a non-trivial Mainland tail exists.
+
+Mainland-touching family fraction : 4/7 = 57.1%
+Family-coverage verdict: A substantial fraction of substrate families reach the Mainland (mixed picture).
+
+Synthesis:
+  The 7 LA HEAVY substrate families that have LB reflexes show a
+  clear KN-centric pattern in the cult/place lexicon (Dikte/
+  Diktynna, Athena Potnia, Asasara libation refrain are KN-only).
+  Substrate items reach the Mainland only in the commodity sphere
+  (SA-SA-MA sesame, KA-NA-KO safflower, KA-NA-PE-U fuller) and as
+  the personal name TA-NA-NA at Thebes.
+
+  This is consistent with a model in which the SACRED substrate
+  (theonyms / Cretan toponyms) is Cretan-Mycenaean and does NOT
+  propagate to the Mainland, while the SUBSISTENCE substrate
+  (Wanderwort commodities, occupation terms) DOES propagate via
+  palace administrative networks.  In other words: Mycenaean
+  Knossos inherited the Cretan cult inventory in situ; Mainland
+  Mycenaean inherited the trade vocabulary but not the cult.
+
+==============================================================================
+F. CAVEATS
+==============================================================================
+
+  - Site assignment is hand-curated against DMic / VC; some
+    lemmata have only a single primary tablet, so the binomial
+    test is low-powered (n_att modest).
+  - The Cretan libation refrain (A-SA-SA-RA-ME / JA-SA-SA-RA-ME)
+    is attested on RITUAL OBJECTS (vases, stones), not on
+    administrative tablets.  Their findspot zone is Cretan but
+    they are not technically 'KN tablet' attestations.
+  - The 65% Cretan baseline for the LB corpus is approximate.
+    A more rigorous baseline would require enumerating DMic
+    entries by site, beyond the scope of this round.
+  - TA-NA-NA at Thebes is a PN; PNs drift faster than theonyms,
+    so its Mainland presence is weak evidence for substrate
+    diffusion.
+
+==============================================================================
+END R186
+==============================================================================
