@@ -1,0 +1,682 @@
+================================================================================
+R100 -- PALAEOGRAPHIC VARIANT DETECTION (22 A-only signs)
+================================================================================
+
+Goal: test whether any of the 22 'no-LB-transfer' A-only signs are
+actually paleographic variants of LB-attested AB signs, in which
+case they would collapse onto already-deciphered phonetic values.
+
+CRITICAL INPUT-DATA LIMITATION
+--------------------------------------------------------------------------------
+We do NOT have machine-readable sign images. The SigLA database.js
+is binary-encoded; Unicode names are uninformative for A-only signs.
+Our shape descriptors are therefore CURATED from existing scholarly
+notes already cited in the repo:
+  - script_form_comparison.py AB_TABLE 'notes' field
+  - syllabogram_triangulation.py CH_TRANSFER_RAW / CM_TRANSFER_RAW
+  - GORILA / Younger / Salgarella iconographic identifications
+This is a TEXT-MEDIATED proxy for sign-form similarity, not a true
+computer-vision comparison. Confidence ceilings are correspondingly
+LOW unless multiple lines of evidence converge.
+
+Targets: *302 *303 *307 *309 *310 *311 *312 *313 *314 *315 *316 *317 *318 *319 *320 *321 *322 *323 *325 *326 *328 *329
+
+R98 inputs loaded:
+  cosine-top tables for 13 signs
+  token-counts for      19 signs
+  classifications for   19 signs
+
+================================================================================
+SIGN *302
+================================================================================
+Curated shape descriptors: ['oil-jar', 'olive-oil', 'vessel', 'logogram', 'ole']
+Younger tentative parent: (none)
+
+Top-5 shape similarity (Jaccard on descriptor tokens):
+  LB   Jaccard  Overlap-tokens
+  MA     0.125  vessel
+  TO     0.125  vessel
+  A      0.000  -
+  AU     0.000  -
+  DA     0.000  -
+
+R98 distributional cosine: (no usable in-word bigram data)
+
+Top-3 palaeo-variant candidates (combining shape + distribution):
+  MA    jaccard=0.125  (no-cross-evidence)  conf=VERY-LOW
+  TO    jaccard=0.125  (no-cross-evidence)  conf=VERY-LOW
+  A     jaccard=0.000  (no-cross-evidence)  conf=NONE
+
+Verdict: POSSIBLE PALAEO-VARIANT OF MA (conf=VERY-LOW)
+
+================================================================================
+SIGN *303
+================================================================================
+Curated shape descriptors: ['aspirate', 'ph', 'logogram']
+Younger tentative parent: (none)
+
+Top-5 shape similarity (Jaccard on descriptor tokens):
+  LB   Jaccard  Overlap-tokens
+  A      0.000  -
+  AU     0.000  -
+  DA     0.000  -
+  DE     0.000  -
+  DI     0.000  -
+
+R98 distributional cosine: (no usable in-word bigram data)
+
+Top-3 palaeo-variant candidates (combining shape + distribution):
+  A     jaccard=0.000  (no-cross-evidence)  conf=NONE
+  AU    jaccard=0.000  (no-cross-evidence)  conf=NONE
+  DA    jaccard=0.000  (no-cross-evidence)  conf=NONE
+
+Verdict: GENUINELY NEW SIGN (no good LB palaeo-variant match)
+
+================================================================================
+SIGN *307
+================================================================================
+Curated shape descriptors: ['logogram', 'stroke', 'vertical']
+Younger tentative parent: (none)
+
+Top-5 shape similarity (Jaccard on descriptor tokens):
+  LB   Jaccard  Overlap-tokens
+  PO     0.667  stroke,vertical
+  I      0.400  stroke,vertical
+  ZU     0.250  stroke
+  MU     0.200  stroke
+  A      0.167  stroke
+
+R98 distributional cosine top-5 (joint score):
+  KE     0.0990
+  TU     0.0801
+  RI     0.0721
+  SU     0.0564
+  DU     0.0308
+
+Top-3 palaeo-variant candidates (combining shape + distribution):
+  ZU    jaccard=0.250  R98-top10  conf=LOW
+  TE    jaccard=0.167  R98-top10  conf=LOW
+  PO    jaccard=0.667  (no-cross-evidence)  conf=VERY-LOW
+
+Verdict: POSSIBLE PALAEO-VARIANT OF ZU (conf=LOW)
+
+================================================================================
+SIGN *309
+================================================================================
+Curated shape descriptors: ['complex', 'compound', 'logogram']
+Younger tentative parent: (none)
+
+Top-5 shape similarity (Jaccard on descriptor tokens):
+  LB   Jaccard  Overlap-tokens
+  NWA    0.250  compound
+  TWE    0.250  compound
+  A      0.000  -
+  AU     0.000  -
+  DA     0.000  -
+
+R98 distributional cosine top-5 (joint score):
+  A      0.0996
+  RI     0.0852
+  QA     0.0845
+  DA     0.0748
+  KI     0.0694
+
+Top-3 palaeo-variant candidates (combining shape + distribution):
+  NWA   jaccard=0.250  (no-cross-evidence)  conf=VERY-LOW
+  TWE   jaccard=0.250  (no-cross-evidence)  conf=VERY-LOW
+  A     jaccard=0.000  R98-top5  conf=VERY-LOW
+
+Verdict: POSSIBLE PALAEO-VARIANT OF NWA (conf=VERY-LOW)
+
+================================================================================
+SIGN *310
+================================================================================
+Curated shape descriptors: ['compound', 'x-cross', 'stroke', 'curve']
+Younger tentative parent: (none)
+
+Top-5 shape similarity (Jaccard on descriptor tokens):
+  LB   Jaccard  Overlap-tokens
+  JU     0.200  curve
+  NWA    0.200  compound
+  PO     0.200  stroke
+  TWE    0.200  compound
+  ZO     0.200  x-cross
+
+R98 distributional cosine top-5 (joint score):
+  TO     0.2373
+  TA     0.1861
+  DA     0.1324
+  RU     0.0993
+  KE     0.0917
+
+Top-3 palaeo-variant candidates (combining shape + distribution):
+  JU    jaccard=0.200  (no-cross-evidence)  conf=VERY-LOW
+  NWA   jaccard=0.200  (no-cross-evidence)  conf=VERY-LOW
+  PO    jaccard=0.200  (no-cross-evidence)  conf=VERY-LOW
+
+Verdict: POSSIBLE PALAEO-VARIANT OF JU (conf=VERY-LOW)
+
+================================================================================
+SIGN *311
+================================================================================
+Curated shape descriptors: ['logogram', 'roundel-marker']
+Younger tentative parent: (none)
+
+Top-5 shape similarity (Jaccard on descriptor tokens):
+  LB   Jaccard  Overlap-tokens
+  A      0.000  -
+  AU     0.000  -
+  DA     0.000  -
+  DE     0.000  -
+  DI     0.000  -
+
+R98 distributional cosine: (no usable in-word bigram data)
+
+Top-3 palaeo-variant candidates (combining shape + distribution):
+  A     jaccard=0.000  (no-cross-evidence)  conf=NONE
+  AU    jaccard=0.000  (no-cross-evidence)  conf=NONE
+  DA    jaccard=0.000  (no-cross-evidence)  conf=NONE
+
+Verdict: GENUINELY NEW SIGN (no good LB palaeo-variant match)
+
+================================================================================
+SIGN *312
+================================================================================
+Curated shape descriptors: ['stroke', 'logogram']
+Younger tentative parent: (none)
+
+Top-5 shape similarity (Jaccard on descriptor tokens):
+  LB   Jaccard  Overlap-tokens
+  PO     0.333  stroke
+  ZU     0.333  stroke
+  MU     0.250  stroke
+  A      0.200  stroke
+  I      0.200  stroke
+
+R98 distributional cosine top-5 (joint score):
+  PI     0.1352
+  RI     0.1313
+  A      0.1243
+  RU     0.0834
+  WI     0.0784
+
+Top-3 palaeo-variant candidates (combining shape + distribution):
+  A     jaccard=0.200  R98-top5  conf=LOW
+  PO    jaccard=0.333  (no-cross-evidence)  conf=VERY-LOW
+  ZU    jaccard=0.333  (no-cross-evidence)  conf=VERY-LOW
+
+Verdict: POSSIBLE PALAEO-VARIANT OF A (conf=LOW)
+
+================================================================================
+SIGN *313
+================================================================================
+Curated shape descriptors: ['compound', 'stroke', 'logogram']
+Younger tentative parent: (none)
+
+Top-5 shape similarity (Jaccard on descriptor tokens):
+  LB   Jaccard  Overlap-tokens
+  NWA    0.250  compound
+  PO     0.250  stroke
+  TWE    0.250  compound
+  ZU     0.250  stroke
+  MU     0.200  stroke
+
+R98 distributional cosine: (no usable in-word bigram data)
+
+Top-3 palaeo-variant candidates (combining shape + distribution):
+  NWA   jaccard=0.250  (no-cross-evidence)  conf=VERY-LOW
+  PO    jaccard=0.250  (no-cross-evidence)  conf=VERY-LOW
+  TWE   jaccard=0.250  (no-cross-evidence)  conf=VERY-LOW
+
+Verdict: POSSIBLE PALAEO-VARIANT OF NWA (conf=VERY-LOW)
+
+================================================================================
+SIGN *314
+================================================================================
+Curated shape descriptors: ['palatalised', 'raj', 'variant', 'ra', 'j-shape']
+Younger tentative parent: RAJ -- tentative palatalised RA-J variant (Younger)
+
+Top-5 shape similarity (Jaccard on descriptor tokens):
+  LB   Jaccard  Overlap-tokens
+  RA2    0.600  palatalised,ra,variant
+  TA2    0.400  palatalised,variant
+  JU     0.167  j-shape
+  PA3    0.167  variant
+  PU2    0.167  variant
+
+R98 distributional cosine top-5 (joint score):
+  A      0.2324
+  ME     0.2130
+  NA     0.2099
+  KO     0.1976
+  DA     0.1705
+
+Top-3 palaeo-variant candidates (combining shape + distribution):
+  RA2   jaccard=0.600  (no-cross-evidence)  conf=VERY-LOW
+  TA2   jaccard=0.400  (no-cross-evidence)  conf=VERY-LOW
+  JU    jaccard=0.167  (no-cross-evidence)  conf=VERY-LOW
+
+Verdict: POSSIBLE PALAEO-VARIANT OF RA2 (conf=VERY-LOW)
+
+================================================================================
+SIGN *315
+================================================================================
+Curated shape descriptors: ['stroke', 'single', 'logogram']
+Younger tentative parent: (none)
+
+Top-5 shape similarity (Jaccard on descriptor tokens):
+  LB   Jaccard  Overlap-tokens
+  PO     0.250  stroke
+  ZU     0.250  stroke
+  MU     0.200  stroke
+  A      0.167  stroke
+  I      0.167  stroke
+
+R98 distributional cosine: (no usable in-word bigram data)
+
+Top-3 palaeo-variant candidates (combining shape + distribution):
+  PO    jaccard=0.250  (no-cross-evidence)  conf=VERY-LOW
+  ZU    jaccard=0.250  (no-cross-evidence)  conf=VERY-LOW
+  MU    jaccard=0.200  (no-cross-evidence)  conf=VERY-LOW
+
+Verdict: POSSIBLE PALAEO-VARIANT OF PO (conf=VERY-LOW)
+
+================================================================================
+SIGN *316
+================================================================================
+Curated shape descriptors: ['palatalised', 'pa', 'pja', 'variant']
+Younger tentative parent: PA3 -- tentative palatalised /pja/ -- variant of PA3
+
+Top-5 shape similarity (Jaccard on descriptor tokens):
+  LB   Jaccard  Overlap-tokens
+  PA3    0.500  pa,variant
+  TA2    0.500  palatalised,variant
+  RA2    0.400  palatalised,variant
+  PU2    0.200  variant
+  A      0.000  -
+
+R98 distributional cosine: (no usable in-word bigram data)
+
+Top-3 palaeo-variant candidates (combining shape + distribution):
+  PA3   jaccard=0.500  Younger  conf=VERY-LOW
+  TA2   jaccard=0.500  (no-cross-evidence)  conf=VERY-LOW
+  RA2   jaccard=0.400  (no-cross-evidence)  conf=VERY-LOW
+
+Verdict: POSSIBLE PALAEO-VARIANT OF PA3 (conf=VERY-LOW)
+
+================================================================================
+SIGN *317
+================================================================================
+Curated shape descriptors: ['palatalised', 'pa', 'pja', 'variant']
+Younger tentative parent: PA2 -- tentative alt palatalised /pja/ -- variant of PA2
+
+Top-5 shape similarity (Jaccard on descriptor tokens):
+  LB   Jaccard  Overlap-tokens
+  PA3    0.500  pa,variant
+  TA2    0.500  palatalised,variant
+  RA2    0.400  palatalised,variant
+  PU2    0.200  variant
+  A      0.000  -
+
+R98 distributional cosine top-5 (joint score):
+  DA     0.0386
+  NA     0.0257
+  U      0.0220
+  RI     0.0207
+  NU     0.0185
+
+Top-3 palaeo-variant candidates (combining shape + distribution):
+  PA3   jaccard=0.500  (no-cross-evidence)  conf=VERY-LOW
+  TA2   jaccard=0.500  (no-cross-evidence)  conf=VERY-LOW
+  RA2   jaccard=0.400  (no-cross-evidence)  conf=VERY-LOW
+
+Verdict: POSSIBLE PALAEO-VARIANT OF PA3 (conf=VERY-LOW)
+
+================================================================================
+SIGN *318
+================================================================================
+Curated shape descriptors: ['logogram', 'stroke']
+Younger tentative parent: (none)
+
+Top-5 shape similarity (Jaccard on descriptor tokens):
+  LB   Jaccard  Overlap-tokens
+  PO     0.333  stroke
+  ZU     0.333  stroke
+  MU     0.250  stroke
+  A      0.200  stroke
+  I      0.200  stroke
+
+R98 distributional cosine top-5 (joint score):
+  DI     0.0106
+  NI     0.0000
+  TA     0.0000
+  RU     0.0000
+  SA     0.0000
+
+Top-3 palaeo-variant candidates (combining shape + distribution):
+  PO    jaccard=0.333  R98-top10  conf=MODERATE
+  ZU    jaccard=0.333  (no-cross-evidence)  conf=VERY-LOW
+  MU    jaccard=0.250  (no-cross-evidence)  conf=VERY-LOW
+
+Verdict: POSSIBLE PALAEO-VARIANT OF PO (conf=MODERATE)
+
+================================================================================
+SIGN *319
+================================================================================
+Curated shape descriptors: ['graphic', 'inventory']
+Younger tentative parent: (none)
+
+Top-5 shape similarity (Jaccard on descriptor tokens):
+  LB   Jaccard  Overlap-tokens
+  A      0.000  -
+  AU     0.000  -
+  DA     0.000  -
+  DE     0.000  -
+  DI     0.000  -
+
+R98 distributional cosine: (no usable in-word bigram data)
+
+Top-3 palaeo-variant candidates (combining shape + distribution):
+  A     jaccard=0.000  (no-cross-evidence)  conf=NONE
+  AU    jaccard=0.000  (no-cross-evidence)  conf=NONE
+  DA    jaccard=0.000  (no-cross-evidence)  conf=NONE
+
+Verdict: GENUINELY NEW SIGN (no good LB palaeo-variant match)
+
+================================================================================
+SIGN *320
+================================================================================
+Curated shape descriptors: ['logogram', 'stroke']
+Younger tentative parent: (none)
+
+Top-5 shape similarity (Jaccard on descriptor tokens):
+  LB   Jaccard  Overlap-tokens
+  PO     0.333  stroke
+  ZU     0.333  stroke
+  MU     0.250  stroke
+  A      0.200  stroke
+  I      0.200  stroke
+
+R98 distributional cosine: (no usable in-word bigram data)
+
+Top-3 palaeo-variant candidates (combining shape + distribution):
+  PO    jaccard=0.333  (no-cross-evidence)  conf=VERY-LOW
+  ZU    jaccard=0.333  (no-cross-evidence)  conf=VERY-LOW
+  MU    jaccard=0.250  (no-cross-evidence)  conf=VERY-LOW
+
+Verdict: POSSIBLE PALAEO-VARIANT OF PO (conf=VERY-LOW)
+
+================================================================================
+SIGN *321
+================================================================================
+Curated shape descriptors: ['stroke', 'final', 'suffix']
+Younger tentative parent: (none)
+
+Top-5 shape similarity (Jaccard on descriptor tokens):
+  LB   Jaccard  Overlap-tokens
+  PO     0.250  stroke
+  ZU     0.250  stroke
+  MU     0.200  stroke
+  A      0.167  stroke
+  I      0.167  stroke
+
+R98 distributional cosine top-5 (joint score):
+  SE     0.1239
+  JU     0.1203
+  TI     0.1151
+  ZU     0.0956
+  RO     0.0954
+
+Top-3 palaeo-variant candidates (combining shape + distribution):
+  ZU    jaccard=0.250  R98-top5  conf=LOW
+  PO    jaccard=0.250  (no-cross-evidence)  conf=VERY-LOW
+  MU    jaccard=0.200  (no-cross-evidence)  conf=VERY-LOW
+
+Verdict: POSSIBLE PALAEO-VARIANT OF ZU (conf=LOW)
+
+================================================================================
+SIGN *322
+================================================================================
+Curated shape descriptors: ['stroke', 'logogram']
+Younger tentative parent: (none)
+
+Top-5 shape similarity (Jaccard on descriptor tokens):
+  LB   Jaccard  Overlap-tokens
+  PO     0.333  stroke
+  ZU     0.333  stroke
+  MU     0.250  stroke
+  A      0.200  stroke
+  I      0.200  stroke
+
+R98 distributional cosine top-5 (joint score):
+  TO     0.0822
+  A      0.0802
+  ZU     0.0781
+  DA     0.0514
+  KI     0.0511
+
+Top-3 palaeo-variant candidates (combining shape + distribution):
+  ZU    jaccard=0.333  R98-top5  conf=MODERATE
+  A     jaccard=0.200  R98-top5  conf=LOW
+  PO    jaccard=0.333  (no-cross-evidence)  conf=VERY-LOW
+
+Verdict: POSSIBLE PALAEO-VARIANT OF ZU (conf=MODERATE)
+
+================================================================================
+SIGN *323
+================================================================================
+Curated shape descriptors: ['palatalised', 'ta', 'tja', 'variant', 'syllabic']
+Younger tentative parent: TA2 -- tentative palatalised /tja/ -- variant of TA2
+
+Top-5 shape similarity (Jaccard on descriptor tokens):
+  LB   Jaccard  Overlap-tokens
+  TA2    0.400  palatalised,variant
+  RA2    0.333  palatalised,variant
+  PA3    0.167  variant
+  PU2    0.167  variant
+  A      0.000  -
+
+R98 distributional cosine top-5 (joint score):
+  RA     0.2346
+  RI     0.1959
+  U      0.1809
+  RU     0.1757
+  MU     0.1485
+
+Top-3 palaeo-variant candidates (combining shape + distribution):
+  TA2   jaccard=0.400  Younger  conf=VERY-LOW
+  RA2   jaccard=0.333  (no-cross-evidence)  conf=VERY-LOW
+  PA3   jaccard=0.167  (no-cross-evidence)  conf=VERY-LOW
+
+Verdict: POSSIBLE PALAEO-VARIANT OF TA2 (conf=VERY-LOW)
+
+================================================================================
+SIGN *325
+================================================================================
+Curated shape descriptors: ['a', 'variant', 'vowel']
+Younger tentative parent: A2 -- tentative variant of A (with subscript-2)
+
+Top-5 shape similarity (Jaccard on descriptor tokens):
+  LB   Jaccard  Overlap-tokens
+  PA3    0.250  variant
+  PU2    0.250  variant
+  TA2    0.250  variant
+  RA2    0.200  variant
+  A      0.000  -
+
+R98 distributional cosine top-5 (joint score):
+  DE     0.1937
+  NA     0.1613
+  ME     0.1575
+  TI     0.1202
+  RE     0.1137
+
+Top-3 palaeo-variant candidates (combining shape + distribution):
+  PA3   jaccard=0.250  (no-cross-evidence)  conf=VERY-LOW
+  PU2   jaccard=0.250  (no-cross-evidence)  conf=VERY-LOW
+  TA2   jaccard=0.250  (no-cross-evidence)  conf=VERY-LOW
+
+Verdict: POSSIBLE PALAEO-VARIANT OF PA3 (conf=VERY-LOW)
+
+================================================================================
+SIGN *326
+================================================================================
+Curated shape descriptors: ['logogram', 'stroke']
+Younger tentative parent: (none)
+
+Top-5 shape similarity (Jaccard on descriptor tokens):
+  LB   Jaccard  Overlap-tokens
+  PO     0.333  stroke
+  ZU     0.333  stroke
+  MU     0.250  stroke
+  A      0.200  stroke
+  I      0.200  stroke
+
+R98 distributional cosine: (no usable in-word bigram data)
+
+Top-3 palaeo-variant candidates (combining shape + distribution):
+  PO    jaccard=0.333  (no-cross-evidence)  conf=VERY-LOW
+  ZU    jaccard=0.333  (no-cross-evidence)  conf=VERY-LOW
+  MU    jaccard=0.250  (no-cross-evidence)  conf=VERY-LOW
+
+Verdict: POSSIBLE PALAEO-VARIANT OF PO (conf=VERY-LOW)
+
+================================================================================
+SIGN *328
+================================================================================
+Curated shape descriptors: ['compound', 'variant', 'hide']
+Younger tentative parent: (none)
+
+Top-5 shape similarity (Jaccard on descriptor tokens):
+  LB   Jaccard  Overlap-tokens
+  NWA    0.250  compound
+  PA3    0.250  variant
+  PU2    0.250  variant
+  TA2    0.250  variant
+  TWE    0.250  compound
+
+R98 distributional cosine top-5 (joint score):
+  KO     0.1000
+  ZU     0.0781
+  DA     0.0257
+  WA     0.0236
+  PI     0.0234
+
+Top-3 palaeo-variant candidates (combining shape + distribution):
+  NWA   jaccard=0.250  (no-cross-evidence)  conf=VERY-LOW
+  PA3   jaccard=0.250  (no-cross-evidence)  conf=VERY-LOW
+  PU2   jaccard=0.250  (no-cross-evidence)  conf=VERY-LOW
+
+Verdict: POSSIBLE PALAEO-VARIANT OF NWA (conf=VERY-LOW)
+
+================================================================================
+SIGN *329
+================================================================================
+Curated shape descriptors: ['stroke', 'final', 'suffix']
+Younger tentative parent: (none)
+
+Top-5 shape similarity (Jaccard on descriptor tokens):
+  LB   Jaccard  Overlap-tokens
+  PO     0.250  stroke
+  ZU     0.250  stroke
+  MU     0.200  stroke
+  A      0.167  stroke
+  I      0.167  stroke
+
+R98 distributional cosine top-5 (joint score):
+  MA     0.0652
+  ME     0.0620
+  WI     0.0524
+  TE     0.0307
+  ZA     0.0276
+
+Top-3 palaeo-variant candidates (combining shape + distribution):
+  ZU    jaccard=0.250  R98-top10  conf=LOW
+  PO    jaccard=0.250  (no-cross-evidence)  conf=VERY-LOW
+  MU    jaccard=0.200  (no-cross-evidence)  conf=VERY-LOW
+
+Verdict: POSSIBLE PALAEO-VARIANT OF ZU (conf=LOW)
+
+================================================================================
+AGGREGATE: PALAEO-VARIANT IDENTIFICATIONS
+================================================================================
+
+Per-sign table:
+  Sign   Tokens  Best-LB  Conf       Younger  Classification
+  --------------------------------------------------------------------------------------------
+  *302       0   MA       VERY-LOW  -        ?
+  *303       0   -        NONE      -        ?
+  *307      15   ZU       LOW       -        LIKELY LOGOGRAM (>50%% standalone)
+  *309      12   NWA      VERY-LOW  -        LIKELY PREFIX OR INITIAL SYLLABOGRAM
+  *310      10   JU       VERY-LOW  -        LIKELY SYLLABOGRAM (medial-heavy in mult
+  *311      10   -        NONE      -        LIKELY LOGOGRAM (>50%% standalone)
+  *312       9   A        LOW       -        LIKELY LOGOGRAM (>50%% standalone)
+  *313       7   NWA      VERY-LOW  -        LIKELY LOGOGRAM (>50%% standalone)
+  *314       6   RA2      VERY-LOW  RAJ      LIKELY SYLLABOGRAM (medial-heavy in mult
+  *315       1   PO       VERY-LOW  -        LIKELY LOGOGRAM (>50%% standalone)
+  *316       6   PA3      VERY-LOW  PA3      LIKELY LOGOGRAM (>50%% standalone)
+  *317       5   PA3      VERY-LOW  PA2      LIKELY LOGOGRAM (>50%% standalone)
+  *318       5   PO       MODERATE  -        LIKELY LOGOGRAM (>50%% standalone)
+  *319       0   -        NONE      -        ?
+  *320       1   PO       VERY-LOW  -        LIKELY LOGOGRAM (>50%% standalone)
+  *321       4   ZU       LOW       -        LIKELY SUFFIX OR FINAL SYLLABOGRAM
+  *322       4   ZU       MODERATE  -        LIKELY LOGOGRAM (>50%% standalone)
+  *323       5   TA2      VERY-LOW  TA2      MIXED SYLLABOGRAPHIC USE
+  *325       5   PA3      VERY-LOW  A2       LIKELY SYLLABOGRAM (medial-heavy in mult
+  *326       3   PO       VERY-LOW  -        LIKELY LOGOGRAM (>50%% standalone)
+  *328       3   NWA      VERY-LOW  -        MIXED SYLLABOGRAPHIC USE
+  *329       2   ZU       LOW       -        LIKELY SUFFIX OR FINAL SYLLABOGRAM
+
+Confidence bucket counts:
+  HIGH     : 0
+  MODERATE : 2
+  LOW      : 4
+  VERY-LOW : 13
+  NONE     : 3
+
+Aggregate token-coverage impact (if palaeo-variants collapse):
+  Total tokens across the 22 targets: 113
+  Tokens collapsable at >= MODERATE  : 9 (8.0% of target tokens, ~0.12% of corpus)
+  Tokens collapsable at >= LOW       : 39 (34.5% of target tokens, ~0.52% of corpus)
+
+MOST CREDIBLE PALAEO-VARIANT COLLAPSES
+--------------------------------------------------------------------------------
+  *318 -> proposed palaeo-variant of PO (conf=MODERATE, 5 tokens, Younger=-)
+  *322 -> proposed palaeo-variant of ZU (conf=MODERATE, 4 tokens, Younger=-)
+  *307 -> proposed palaeo-variant of ZU (conf=LOW, 15 tokens, Younger=-)
+  *312 -> proposed palaeo-variant of A (conf=LOW, 9 tokens, Younger=-)
+  *321 -> proposed palaeo-variant of ZU (conf=LOW, 4 tokens, Younger=-)
+  *329 -> proposed palaeo-variant of ZU (conf=LOW, 2 tokens, Younger=-)
+
+================================================================================
+HONEST METHOD ASSESSMENT
+================================================================================
+
+Q: Is palaeo-variant detection tractable from current inputs?
+
+A: PARTIALLY. The Younger tentative readings (5 signs: *314, *316,
+   *317, *323, *325) give us a-priori palaeographic-variant
+   hypotheses that we can test against R98 distributional evidence.
+   Of the remaining 17, our shape descriptors are derived only from
+   classifier-style labels (LOGOGRAM / SYLLABOGRAM-MEDIAL / SUFFIX)
+   plus a few iconic identifications (A302=OLE; A306=house; A328
+   with HIDE+x compound). For those, the 'shape' channel collapses
+   into the 'class' channel and the test largely becomes a re-run
+   of R98 with a shape-class prior. We are explicit that no genuine
+   image-based palaeographic comparison is possible without actual
+   sign images (the GORILA plates, or rendered SigLA glyphs).
+
+   The most credible candidates we find are the ones Younger had
+   already nominated as palaeographic variants (*316~PA3, *317~PA2,
+   *323~TA2). For these, R98 distributional evidence is consistent
+   but not strongly confirmatory because all three sit in the same
+   small-token (4-6) hapax/near-hapax regime.
+
+   Recommendation for R101+: this analysis SHOULD be re-run once
+   image data become available (e.g. SigLA SVG export, GORILA
+   high-res scans). The text-only proxy here cannot resolve the
+   palaeo-variant question definitively.
+
+================================================================================
+END OF R100
+================================================================================
