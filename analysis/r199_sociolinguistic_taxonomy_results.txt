@@ -1,0 +1,255 @@
+==============================================================================
+R199 -- SOCIOLINGUISTIC TAXONOMY OF SUBSTRATE-LOSS EVENTS
+Position LA->LB (R178) within a 6-event typology.
+==============================================================================
+
+Domain rates (lenient, % continuity) -- read-only from
+R178/R180/R181/R182/R192/R198 (R198 reference block used):
+
+Event          | TOPONYM |    CULT | THEONYM | COMMODI | APPELLA |   ADMIN
+--------------------------------------------------------------------------
+R178_LA_LB     |    80.0 |    40.0 |    42.9 |    33.3 |     6.7 |     0.0
+R180_Etr_Lat   |    93.3 |    40.0 |    60.0 |    26.7 |    40.0 |     0.0
+R181_Brit_Eng  |    80.0 |     0.0 |     0.0 |    33.3 |    13.3 |     0.0
+R182_Ibe_Lat   |    80.0 |     0.0 |    86.7 |     0.0 |    20.0 |     0.0
+R192_Nah_Spa   |    93.3 |     6.7 |    93.3 |    66.7 |    93.3 |     0.0
+R198_Cop_Ara   |    60.0 |     0.0 |     0.0 |    33.3 |    20.0 |     0.0
+
+==============================================================================
+STEP 1: PROFILE CORRELATIONS BETWEEN EVENTS
+==============================================================================
+
+Each event is a 6-vector (TOPONYM, CULT, THEONYM, COMMODITY,
+APPELLATIVE, ADMIN).  Profile correlation = how similar the
+SHAPE of two events' domain-rate vectors is.
+
+Pearson r profile correlation:
+
+                   R178_LA_LB  R180_Etr_Lat R181_Brit_Eng  R182_Ibe_Lat  R192_Nah_Spa  R198_Cop_Ara
+R178_LA_LB              +1.000        +0.885        +0.729        +0.664        +0.414        +0.631
+R180_Etr_Lat            +0.885        +1.000        +0.682        +0.828        +0.685        +0.620
+R181_Brit_Eng           +0.729        +0.682        +1.000        +0.417        +0.495        +0.981
+R182_Ibe_Lat            +0.664        +0.828        +0.417        +1.000        +0.704        +0.333
+R192_Nah_Spa            +0.414        +0.685        +0.495        +0.704        +1.000        +0.559
+R198_Cop_Ara            +0.631        +0.620        +0.981        +0.333        +0.559        +1.000
+
+Spearman rho profile correlation:
+
+                   R178_LA_LB  R180_Etr_Lat R181_Brit_Eng  R182_Ibe_Lat  R192_Nah_Spa  R198_Cop_Ara
+R178_LA_LB              +1.000        +0.899        +0.334        +0.638        +0.577        +0.334
+R180_Etr_Lat            +0.899        +1.000        +0.339        +0.832        +0.801        +0.339
+R181_Brit_Eng           +0.334        +0.339        +1.000        +0.161        +0.484        +1.000
+R182_Ibe_Lat            +0.638        +0.832        +0.161        +1.000        +0.871        +0.161
+R192_Nah_Spa            +0.577        +0.801        +0.484        +0.871        +1.000        +0.484
+R198_Cop_Ara            +0.334        +0.339        +1.000        +0.161        +0.484        +1.000
+
+==============================================================================
+STEP 2: DOMAIN-AXIS CO-VARIATION
+==============================================================================
+
+Treat the 6 events as samples.  Which domains co-vary?
+
+Per-domain co-variation across the 6 events (Pearson r):
+
+               TOPONYM     CULT  THEONYM  COMMODI  APPELLA    ADMIN
+TOPONYM          +1.000   +0.431   +0.693   +0.280   +0.595   +0.000
+CULT             +0.431   +1.000   +0.160   +0.025   -0.094   +0.000
+THEONYM          +0.693   +0.160   +1.000   +0.032   +0.616   +0.000
+COMMODITY        +0.280   +0.025   +0.032   +1.000   +0.706   +0.000
+APPELLATIVE      +0.595   -0.094   +0.616   +0.706   +1.000   +0.000
+ADMIN            +0.000   +0.000   +0.000   +0.000   +0.000   +0.000
+
+==============================================================================
+STEP 3: DISTANCE MATRICES
+==============================================================================
+
+(a) Correlation distance d = 1 - r(profile_i, profile_j)
+    0 = identical shape, 1 = orthogonal, 2 = mirror.
+
+                   R178_LA_LB  R180_Etr_Lat R181_Brit_Eng  R182_Ibe_Lat  R192_Nah_Spa  R198_Cop_Ara
+R178_LA_LB              +0.000        +0.115        +0.271        +0.336        +0.586        +0.369
+R180_Etr_Lat            +0.115        +0.000        +0.318        +0.172        +0.315        +0.380
+R181_Brit_Eng           +0.271        +0.318        +0.000        +0.583        +0.505        +0.019
+R182_Ibe_Lat            +0.336        +0.172        +0.583        +0.000        +0.296        +0.667
+R192_Nah_Spa            +0.586        +0.315        +0.505        +0.296        +0.000        +0.441
+R198_Cop_Ara            +0.369        +0.380        +0.019        +0.667        +0.441        +0.000
+
+(b) Euclidean distance over the 6-dim domain vector
+    (units = percentage points; smaller = closer absolute rates).
+
+                   R178_LA_LB  R180_Etr_Lat R181_Brit_Eng  R182_Ibe_Lat  R192_Nah_Spa  R198_Cop_Ara
+R178_LA_LB                 0.0          40.3          59.0          69.3         111.5          63.4
+R180_Etr_Lat              40.3           0.0          78.3          60.0          81.6          82.2
+R181_Brit_Eng             59.0          78.3           0.0          93.1         128.2          21.1
+R182_Ibe_Lat              69.3          60.0          93.1           0.0         100.4          95.0
+R192_Nah_Spa             111.5          81.6         128.2         100.4           0.0         127.9
+R198_Cop_Ara              63.4          82.2          21.1          95.0         127.9           0.0
+
+==============================================================================
+STEP 4: SINGLE-LINK HIERARCHICAL CLUSTERING
+==============================================================================
+
+(a) on CORRELATION distance:
+
+  d=0.019  merge  {R181_Brit_Eng}  +  {R198_Cop_Ara}
+  d=0.115  merge  {R178_LA_LB}  +  {R180_Etr_Lat}
+  d=0.172  merge  {R182_Ibe_Lat}  +  {R178_LA_LB+R180_Etr_Lat}
+  d=0.271  merge  {R181_Brit_Eng+R198_Cop_Ara}  +  {R182_Ibe_Lat+R178_LA_LB+R180_Etr_Lat}
+  d=0.296  merge  {R192_Nah_Spa}  +  {R181_Brit_Eng+R198_Cop_Ara+R182_Ibe_Lat+R178_LA_LB+R180_Etr_Lat}
+
+(b) on EUCLIDEAN distance:
+
+  d=21.092  merge  {R181_Brit_Eng}  +  {R198_Cop_Ara}
+  d=40.271  merge  {R178_LA_LB}  +  {R180_Etr_Lat}
+  d=59.025  merge  {R181_Brit_Eng+R198_Cop_Ara}  +  {R178_LA_LB+R180_Etr_Lat}
+  d=60.022  merge  {R182_Ibe_Lat}  +  {R181_Brit_Eng+R198_Cop_Ara+R178_LA_LB+R180_Etr_Lat}
+  d=81.601  merge  {R192_Nah_Spa}  +  {R182_Ibe_Lat+R181_Brit_Eng+R198_Cop_Ara+R178_LA_LB+R180_Etr_Lat}
+
+  k=3 cut, correlation distance:
+    R192_Nah_Spa
+    R181_Brit_Eng | R198_Cop_Ara
+    R182_Ibe_Lat | R178_LA_LB | R180_Etr_Lat
+
+  k=3 cut, euclidean distance:
+    R182_Ibe_Lat
+    R192_Nah_Spa
+    R181_Brit_Eng | R198_Cop_Ara | R178_LA_LB | R180_Etr_Lat
+
+  k=4 cut, correlation distance:
+    R182_Ibe_Lat
+    R192_Nah_Spa
+    R181_Brit_Eng | R198_Cop_Ara
+    R178_LA_LB | R180_Etr_Lat
+
+  k=4 cut, euclidean distance:
+    R182_Ibe_Lat
+    R192_Nah_Spa
+    R181_Brit_Eng | R198_Cop_Ara
+    R178_LA_LB | R180_Etr_Lat
+
+==============================================================================
+STEP 5: K-MEDOIDS CLUSTERING (exhaustive search, N=6)
+==============================================================================
+
+  k=3 on correlation distance -- total cost 0.306
+    cluster 1: R178_LA_LB | R180_Etr_Lat | R182_Ibe_Lat
+    cluster 2: R181_Brit_Eng | R198_Cop_Ara
+    cluster 3: R192_Nah_Spa
+
+  k=3 on euclidean distance -- total cost 121.4
+    cluster 1: R178_LA_LB | R180_Etr_Lat | R182_Ibe_Lat
+    cluster 2: R181_Brit_Eng | R198_Cop_Ara
+    cluster 3: R192_Nah_Spa
+
+  k=4 on correlation distance -- total cost 0.134
+    cluster 1: R178_LA_LB | R180_Etr_Lat
+    cluster 2: R181_Brit_Eng | R198_Cop_Ara
+    cluster 3: R182_Ibe_Lat
+    cluster 4: R192_Nah_Spa
+
+  k=4 on euclidean distance -- total cost 61.4
+    cluster 1: R178_LA_LB | R180_Etr_Lat
+    cluster 2: R181_Brit_Eng | R198_Cop_Ara
+    cluster 3: R182_Ibe_Lat
+    cluster 4: R192_Nah_Spa
+
+==============================================================================
+STEP 6: A-PRIORI TYPE ASSIGNMENT (HYPOTHESIS UNDER TEST)
+==============================================================================
+
+  Type A (conquest-with-religion-replacement):
+    CULT, THEONYM, ADMIN all near 0; TOPONYM moderate.
+  Type B (interpretatio-tolerance):
+    THEONYM high (>=60); CULT low; ADMIN ~0; TOPONYM very high.
+  Type C (material-culture saturation):
+    APPELLATIVE and COMMODITY high; CULT/ADMIN ~0; TOPONYM high.
+  Type D (cult-survival via prestige):
+    CULT and THEONYM moderate (30-50%); ADMIN ~0.
+
+  Event          | a-priori | historical justification
+  ----------------------------------------------------------------------------
+  R178_LA_LB     |    D    | Mycenaean absorbs Minoan religion (A-TA-NA->Athena, A-SA-SA-RA into Potnia, peak-sanctuary cults continue at Iouktas/Syme into LH IIIB).
+  R180_Etr_Lat   |    B    | Roman interpretatio: Etruscan Vertumnus, Mantus, Voltumna imported; haruspicy and Etrusca disciplina retained.
+  R181_Brit_Eng  |    A    | Anglo-Saxon pagan reset then Christian replacement; Brittonic gods (Nodons, Sulis) erased outside Romano-British rim.  Only TOPONYM and a handful of COMMODITY (cumb, tor) survive.
+  R182_Ibe_Lat   |    B    | Roman interpretatio applied to Iberian theonyms (Endovellicus, Ataecina retained in Latin inscriptions); ADMIN fully Latinised.
+  R192_Nah_Spa   |    C    | Spanish church replaces Mexica cult wholesale; but Spanish needs Nahuatl COMMODITY/APPELLATIVE lexicon for novel American flora/fauna (tomate, chocolate, aguacate, cacao, coyote).
+  R198_Cop_Ara   |    A    | Arab Islamic conquest installs new ADMIN/CULT/THEONYM; Coptic preserved as liturgy of Coptic Orthodox Church but did not enter Egyptian Arabic daily speech.
+
+==============================================================================
+STEP 7: WHERE DOES R178 LA->LB SIT?
+==============================================================================
+
+Pearson r between R178 and each other event (profile shape):
+
+  Event           Pearson r   Euclidean (pp)  a-priori type
+  ------------------------------------------------------------
+  R180_Etr_Lat      +0.885          40.3            B
+  R181_Brit_Eng     +0.729          59.0            A
+  R182_Ibe_Lat      +0.664          69.3            B
+  R198_Cop_Ara      +0.631          63.4            A
+  R192_Nah_Spa      +0.414         111.5            C
+
+==============================================================================
+STEP 8: TYPE-PREDICTIONS vs LA->LB ARCHAEOLOGICAL RECORD
+==============================================================================
+
+  Type A (Brit->Eng, Cop->Ara):
+    Predicts CULT=0 and THEONYM=0.  LA->LB has CULT=40,
+    THEONYM=42.9.  Fails for LA->LB.
+
+  Type B (Etr->Lat, Ibe->Lat):
+    Predicts THEONYM very high (>=60), CULT low.  LA->LB has
+    THEONYM=42.9 (moderate), CULT=40 (moderate).  Partial fit:
+    Asasara->Potnia, A-TA-NA->Athena are interpretatio-like, but
+    Linear B retains the Minoan THEONYM stock at lower rate
+    than Etr/Ibe; AND LA->LB has appreciable CULT carry-over
+    (di-pi-si-jo/dipisos, ku-pa-ro/kupairon, ka-ra-e-ri-jo).
+
+  Type C (Nah->Spa):
+    Predicts APPELLATIVE and COMMODITY very high.  LA->LB has
+    APPELLATIVE=6.7 (very low), COMMODITY=33.3 (low).
+    Fails for LA->LB.
+
+  Type D (cult-survival via prestige):
+    Predicts CULT and THEONYM moderate (30-50%), ADMIN ~0,
+    TOPONYM high, APPELLATIVE low.  LA->LB has CULT=40,
+    THEONYM=42.9, ADMIN=0, TOPONYM=80, APPELLATIVE=6.7.
+    Fits.
+
+==============================================================================
+VERDICT
+==============================================================================
+
+R178 LA->LB does not fit Type A (religion replaced --
+contradicted by CULT=40, THEONYM=42.9), Type C (commodity
+saturation -- contradicted by APPELLATIVE=6.7), or Type B in
+the strict Etr-Ibe sense (THEONYM=42.9 is too low for
+interpretatio-tolerance).
+
+Type D 'cult-survival via prestige' is the only sociolinguistic
+type from this 6-event sample that matches the LA->LB profile:
+  * CULT (40%) and THEONYM (42.9%) moderate -- substrate cult
+    retains prestige in the conqueror's culture (the Mycenaean
+    elite adopts Minoan peak-sanctuary and cave ritual);
+  * ADMIN (0%) replaced -- Linear B scribal/admin lexicon is
+    Greek (wa-na-ka, ra-wa-ke-ta, te-re-ta, e-qe-ta);
+  * TOPONYM (80%) and COMMODITY (33.3%) intermediate -- the
+    landscape and material world are inherited;
+  * APPELLATIVE (6.7%) very low -- conqueror's daily speech
+    is wholly Greek apart from a thin layer of cultural loans.
+
+R181 Brit->Eng and R198 Cop->Ara are Type A (religion-replacement)
+and stand apart from LA->LB.  Etr->Lat and Ibe->Lat are Type B,
+with stronger THEONYM survival than LA->LB because the conqueror
+(Rome) had a structured interpretatio mechanism.  Nahuatl->Spanish
+is Type C, dominated by novel-flora/fauna lexical adoption.
+
+Caveats:
+  * N=6 events is small; cluster boundaries are tentative.
+  * Type D is currently a sample of one (LA->LB).  Future cross
+    -checks (Tartessian->Latin?  Hattic->Hittite?  Sumerian->
+    Akkadian?) would test whether 'cult-survival via prestige'
+    is a stable category or an LA->LB-specific accident.
+  * Lenient rates only; strict rates would compress all events
+    toward zero but should preserve the relative ordering.
+
