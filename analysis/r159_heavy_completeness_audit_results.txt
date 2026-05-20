@@ -1,0 +1,339 @@
+================================================================================
+R159 -- HEAVY-STRATUM COMPLETENESS AUDIT vs 5-DB THEONYM PANEL
+================================================================================
+
+Question: have we exhaustively tested LA HEAVY-stratum HEAVY tokens
+against the 5-DB theonym panel (Hattic, Luwian, Hittite, Hurrian,
+Sumerian, Pre-Greek)? Are there NEW HEAVY tokens with theonym-like
+attestation that could shift the L2 substrate picture?
+
+Corpus loaded                   : 1721 inscriptions
+Distinct LA tokens (raw)        : 1165
+
+================================================================================
+STEP 1: HEAVY-STRATUM ENUMERATION (R54/R150 classifier)
+================================================================================
+HEAVY tokens (full)            : 169
+  -- includes -SI, -TI, -NA suffix forms + cognate substrings
+CLEAN tokens (explicit non-Tyr): 23
+UNCLASSIFIED tokens             : 973
+
+All HEAVY tokens (by frequency):
+  A-TA-I-*301-WA-JA                freq= 11  ctx=ritual/theonym-context       (lib=6, rit=5, adm=0, oth=0)
+  JA-SA-SA-RA-ME                   freq=  7  ctx=ritual/theonym-context       (lib=6, rit=1, adm=0, oth=0)
+  KA-PA                            freq=  6  ctx=admin/scribal                (lib=0, rit=0, adm=6, oth=0)
+  SI-KA                            freq=  6  ctx=admin/scribal                (lib=0, rit=0, adm=6, oth=0)
+  TA-NA-TI                         freq=  4  ctx=admin/scribal                (lib=0, rit=0, adm=4, oth=0)
+  DA-SI-*118                       freq=  4  ctx=admin/scribal                (lib=0, rit=0, adm=4, oth=0)
+  U-NA-KA-NA-SI                    freq=  4  ctx=ritual/theonym-context       (lib=4, rit=0, adm=0, oth=0)
+  PA3-NI-NA                        freq=  3  ctx=admin/scribal                (lib=0, rit=0, adm=3, oth=0)
+  TA-I-AROM                        freq=  3  ctx=admin/scribal                (lib=0, rit=0, adm=3, oth=0)
+  U-*34-SI                         freq=  3  ctx=admin/scribal                (lib=0, rit=0, adm=3, oth=0)
+  MA-RU-ME                         freq=  3  ctx=admin/scribal                (lib=0, rit=0, adm=3, oth=0)
+  DI-NA                            freq=  2  ctx=admin/scribal                (lib=0, rit=0, adm=2, oth=0)
+  MU-RU                            freq=  2  ctx=admin/scribal                (lib=0, rit=0, adm=2, oth=0)
+  DA-I                             freq=  2  ctx=admin/scribal                (lib=0, rit=0, adm=2, oth=0)
+  KA-NA                            freq=  2  ctx=admin/scribal                (lib=0, rit=0, adm=2, oth=0)
+  I-TI                             freq=  2  ctx=ritual/theonym-context       (lib=1, rit=0, adm=1, oth=0)
+  TA-TI                            freq=  2  ctx=admin/scribal                (lib=0, rit=0, adm=2, oth=0)
+  U-MI-NA-SI                       freq=  2  ctx=admin/scribal                (lib=0, rit=0, adm=2, oth=0)
+  NU-TI                            freq=  2  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=1)
+  MA-KA-RI-TE                      freq=  2  ctx=admin/scribal                (lib=0, rit=0, adm=2, oth=0)
+  DI-RI-NA                         freq=  2  ctx=admin/scribal                (lib=0, rit=0, adm=2, oth=0)
+  I-SI                             freq=  2  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=1)
+  JA-SI                            freq=  2  ctx=admin/scribal                (lib=0, rit=0, adm=2, oth=0)
+  SA-SA-RA-ME                      freq=  2  ctx=ritual/theonym-context       (lib=1, rit=0, adm=1, oth=0)
+  RE-TI                            freq=  2  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=1)
+  MA-KA-I-TA                       freq=  2  ctx=ritual/theonym-context       (lib=1, rit=0, adm=0, oth=1)
+  I-PI-NA-MI-NA                    freq=  2  ctx=ritual/theonym-context       (lib=2, rit=0, adm=0, oth=0)
+  DA-I-PI-TA                       freq=  2  ctx=other                        (lib=0, rit=0, adm=0, oth=2)
+  PA-RE                            freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  MA-SI                            freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  KA-PA-QE                         freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  QE-TI                            freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  PA3-KA-RA-TI                     freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  A-SI                             freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  U-TI                             freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  TA-RI-NA                         freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  KA-RO-NA                         freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  RU-ZU-NA                         freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  I-DU-NE-SI                       freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  RA-󽇫-TI                          freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  RA-*164-TI                       freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  KI-MA-RU                         freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  MI-KI-SE-NA                      freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  WI-DI-NA                         freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  DI-JA-I                          freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  A-RE-DA-I                        freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  KI-DE-MA-*323-NA                 freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  SA-MA-TI                         freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  MI-TI                            freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  PA-I-KI                          freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  KA-TI                            freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  KU-ZU-NA                         freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  PI-TA-KE-SI                      freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  KI-KI-NA                         freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  DA-TA-RE                         freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  MA-I-MI                          freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  I-KU-RI-NA                       freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  O-TI                             freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  KA-NU-TI                         freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  NA-TI                            freq=  1  ctx=admin/scribal                (lib=0, rit=0, adm=1, oth=0)
+  ... (+109 more)
+
+================================================================================
+STEP 2: ALREADY-TESTED FAMILIES (R148/R153/R154/R156/R157)
+================================================================================
+Already-tested LA tokens in spec   : 47
+  of which actually in HEAVY corpus: 24
+
+Tested LA HEAVY tokens (intersection with corpus):
+  A-TA-I-*301-WA-JA                freq= 11
+  JA-SA-SA-RA-ME                   freq=  7
+  U-NA-KA-NA-SI                    freq=  4
+  MU-RU                            freq=  2
+  KA-NA                            freq=  2
+  SA-SA-RA-ME                      freq=  2
+  I-PI-NA-MI-NA                    freq=  2
+  A-I                              freq=  1
+  MA-RU                            freq=  1
+  I-NA-TA-I-ZU-DI-SI-KA            freq=  1
+  A-SA-SA-RA-ME                    freq=  1
+  JA-SA-SA-RA                      freq=  1
+  U-NA-RU-KA-NA-SI                 freq=  1
+  KA-NA-NI-TI                      freq=  1
+  TA-NU-MU-TI                      freq=  1
+  JA-SA-SA-RA-MA                   freq=  1
+  A-SA-SA-RA                       freq=  1
+  JA-SA-U-NA-KA-NA-SI              freq=  1
+  U-NA-RU-KA-NA-TI                 freq=  1
+  TA-NU-NI-KI-NA                   freq=  1
+  SE-KA-NA-SI                      freq=  1
+  U-NA-KA-NA                       freq=  1
+  A-TA-RE                          freq=  1
+  A-TA-NA                          freq=  1
+
+FAMILIES already covered:
+  A-I family
+  A-TA-I-WA-JA family
+  A-TA-NA family
+  A-TA-RE family
+  DI-KI-TE family
+  I-DA family
+  I-NA-TA-I-ZU-DI-SI-KA
+  I-PI-NA-MA family
+  KA-NA family
+  MA-RU / MU-RU family
+  MA-TE / DA-MA-TE family
+  PA-DE family
+  SA-SA-RA family
+  SI-RU family
+  TA-NA-RA-TE-U-TI-NU
+  TA-NU family
+
+================================================================================
+STEP 3: NEW HEAVY-STRATUM CANDIDATES NOT YET TESTED
+================================================================================
+Untested HEAVY tokens in corpus  : 145
+
+All untested HEAVY tokens (by frequency):
+  KA-PA                            freq=  6  ctx=admin/scribal                nsyl=2         
+  SI-KA                            freq=  6  ctx=admin/scribal                nsyl=2         
+  TA-NA-TI                         freq=  4  ctx=admin/scribal                nsyl=3         
+  DA-SI-*118                       freq=  4  ctx=admin/scribal                nsyl=2         
+  PA3-NI-NA                        freq=  3  ctx=admin/scribal                nsyl=3         
+  TA-I-AROM                        freq=  3  ctx=admin/scribal                nsyl=2         
+  U-*34-SI                         freq=  3  ctx=admin/scribal                nsyl=2         
+  MA-RU-ME                         freq=  3  ctx=admin/scribal                nsyl=3 -ME     
+  DI-NA                            freq=  2  ctx=admin/scribal                nsyl=2         
+  DA-I                             freq=  2  ctx=admin/scribal                nsyl=2         
+  I-TI                             freq=  2  ctx=ritual/theonym-context       nsyl=2         
+  TA-TI                            freq=  2  ctx=admin/scribal                nsyl=2         
+  U-MI-NA-SI                       freq=  2  ctx=admin/scribal                nsyl=4     LONG
+  NU-TI                            freq=  2  ctx=admin/scribal                nsyl=2         
+  MA-KA-RI-TE                      freq=  2  ctx=admin/scribal                nsyl=4     LONG
+  DI-RI-NA                         freq=  2  ctx=admin/scribal                nsyl=3         
+  I-SI                             freq=  2  ctx=admin/scribal                nsyl=2         
+  JA-SI                            freq=  2  ctx=admin/scribal                nsyl=2         
+  RE-TI                            freq=  2  ctx=admin/scribal                nsyl=2         
+  MA-KA-I-TA                       freq=  2  ctx=ritual/theonym-context       nsyl=4     LONG
+  DA-I-PI-TA                       freq=  2  ctx=other                        nsyl=4     LONG
+  PA-RE                            freq=  1  ctx=admin/scribal                nsyl=2         
+  MA-SI                            freq=  1  ctx=admin/scribal                nsyl=2         
+  KA-PA-QE                         freq=  1  ctx=admin/scribal                nsyl=3         
+  QE-TI                            freq=  1  ctx=admin/scribal                nsyl=2         
+  PA3-KA-RA-TI                     freq=  1  ctx=admin/scribal                nsyl=4     LONG
+  A-SI                             freq=  1  ctx=admin/scribal                nsyl=2         
+  U-TI                             freq=  1  ctx=admin/scribal                nsyl=2         
+  TA-RI-NA                         freq=  1  ctx=admin/scribal                nsyl=3         
+  KA-RO-NA                         freq=  1  ctx=admin/scribal                nsyl=3         
+  RU-ZU-NA                         freq=  1  ctx=admin/scribal                nsyl=2         
+  I-DU-NE-SI                       freq=  1  ctx=admin/scribal                nsyl=4     LONG
+  RA-󽇫-TI                          freq=  1  ctx=admin/scribal                nsyl=2         
+  RA-*164-TI                       freq=  1  ctx=admin/scribal                nsyl=2         
+  KI-MA-RU                         freq=  1  ctx=admin/scribal                nsyl=3         
+  MI-KI-SE-NA                      freq=  1  ctx=admin/scribal                nsyl=4     LONG
+  WI-DI-NA                         freq=  1  ctx=admin/scribal                nsyl=3         
+  DI-JA-I                          freq=  1  ctx=admin/scribal                nsyl=3         
+  A-RE-DA-I                        freq=  1  ctx=admin/scribal                nsyl=4     LONG
+  KI-DE-MA-*323-NA                 freq=  1  ctx=admin/scribal                nsyl=4     LONG
+  SA-MA-TI                         freq=  1  ctx=admin/scribal                nsyl=3         
+  MI-TI                            freq=  1  ctx=admin/scribal                nsyl=2         
+  PA-I-KI                          freq=  1  ctx=admin/scribal                nsyl=3         
+  KA-TI                            freq=  1  ctx=admin/scribal                nsyl=2         
+  KU-ZU-NA                         freq=  1  ctx=admin/scribal                nsyl=2         
+  PI-TA-KE-SI                      freq=  1  ctx=admin/scribal                nsyl=4     LONG
+  KI-KI-NA                         freq=  1  ctx=admin/scribal                nsyl=3         
+  DA-TA-RE                         freq=  1  ctx=admin/scribal                nsyl=3         
+  MA-I-MI                          freq=  1  ctx=admin/scribal                nsyl=3         
+  I-KU-RI-NA                       freq=  1  ctx=admin/scribal                nsyl=4     LONG
+  ... (+95 more)
+
+================================================================================
+STEP 4: TOP 10 NEW HEAVY CANDIDATES (ritual-context-prioritised)
+================================================================================
+rank  LA token                     freq  ctx                    nsyl  score  heuristic-gloss
+1     TA-NA-I-*301-U-TI-NU         1     ritual/theonym-context 6     7.50   ['divine', 'god', 'theonym']
+2     O-KA-MI-ZA-SI-I-NA           1     ritual/theonym-context 7     7.50   ['divine', 'god', 'theonym']
+3     MA-TI-ZA-I-TE                1     ritual/theonym-context 5     7.50   ['divine', 'god', 'theonym']
+4     JA-U-PA-MA-I-DA              1     ritual/theonym-context 6     7.50   ['divine', 'god', 'theonym']
+5     A-TA-I-*301-WA-E             1     ritual/theonym-context 5     7.50   ['divine', 'god', 'theonym']
+6     U-NA-RU-KA-JA-SI             1     ritual/theonym-context 6     7.50   ['divine', 'god', 'theonym']
+7     JA-TA-I-*301-U-JA            1     ritual/theonym-context 5     7.50   ['divine', 'god', 'theonym']
+8     A-DU-NI-TA-NA                1     ritual/theonym-context 5     7.50   ['divine', 'god', 'theonym']
+9     I-NA-I-DA                    1     ritual/theonym-context 4     6.50   ['divine', 'god', 'theonym']
+10    TA-NA-I-*301-TI              1     ritual/theonym-context 4     6.50   ['divine', 'god', 'theonym']
+
+================================================================================
+STEP 5: STRICT PIPELINE x 5-DB THEONYM PANEL (R148-IDENTICAL)
+================================================================================
+Threshold: phon >= 0.65, sem == 1 (theonym/divine on both sides),
+length-compatible, non-trivial, la_phon >= 4, ref_phon >= 4.
+
+STRICT hits per DB (NEW candidates only):
+  HATTIC     : 2 STRICT pair-hit(s)
+  LUWIAN     : 7 STRICT pair-hit(s)
+  HITTITE    : 2 STRICT pair-hit(s)
+  HURRIAN    : 0 STRICT pair-hit(s)
+  SUMERIAN   : 1 STRICT pair-hit(s)
+  PREGREEK   : 1 STRICT pair-hit(s)
+
+STRICT hits per LA candidate x DB (NEW candidates):
+  A-TA-I-*301-WA-E             LUWIAN     best=tiwat          phon=0.720 lcs=2 skels=tw~twt (n=3)
+  I-NA-I-DA                    LUWIAN     best=sanda          phon=0.753 lcs=2 skels=nd~snd (n=1)
+  I-NA-I-DA                    SUMERIAN   best=nidaba         phon=0.820 lcs=2 skels=nd~ndb (n=1)
+  TA-NA-I-*301-TI              LUWIAN     best=santa          phon=0.667 lcs=2 skels=tnt~snt (n=2)
+  TA-NA-I-*301-TI              PREGREEK   best=athaina        phon=0.696 lcs=2 skels=tnt~thn (n=1)
+  TA-NA-I-*301-U-TI-NU         HATTIC     best=tahattanui     phon=0.688 lcs=3 skels=tntn~thttn (n=1)
+  TA-NA-I-*301-U-TI-NU         HITTITE    best=tarhunt        phon=0.667 lcs=3 skels=tntn~trhnt (n=1)
+  TA-NA-I-*301-U-TI-NU         LUWIAN     best=tarhunt        phon=0.667 lcs=3 skels=tntn~trhnt (n=1)
+  U-NA-RU-KA-JA-SI             HATTIC     best=narasi         phon=0.721 lcs=3 skels=nrkjs~nrs (n=1)
+  U-NA-RU-KA-JA-SI             HITTITE    best=hannaras       phon=0.667 lcs=3 skels=nrkjs~hnrs (n=1)
+
+================================================================================
+STEP 6: PER-DB FAMILY-WIN COUNTS (PREVIOUS + NEW)
+================================================================================
+
+Previous (R148/R153/R154/R156/R157) STRICT family-win counts:
+  (These are derived from the respective round results files.)
+  HATTIC   : ~7 STRICT families (R148: A-TA-NA, SA-SA-RA, KA-NA family,
+             DI-KI-TE, etc.) -- the R148 'flip' result.
+  HITTITE  : typically <= 2 STRICT families (R153 adversarial baseline)
+  LUWIAN   : ~5-6 STRICT families per R157 (overlap with HATTIC: tarhunt,
+             santas, arma)
+  HURRIAN  : ~1-2 STRICT families per R154
+  SUMERIAN : 0-1 STRICT families per R153
+  PREGREEK : ~3-4 STRICT families per R156 (Athana, Damater, Dikte)
+
+NEW contributions from R159 (new HEAVY candidates):
+  HATTIC     : 2 NEW familie(s) -- ['A-TA-I-WA-JA family', 'U-NA-RU-KA-JA-SI']
+  LUWIAN     : 2 NEW familie(s) -- ['A-TA-I-WA-JA family', 'I-NA-I-DA']
+  HITTITE    : 2 NEW familie(s) -- ['A-TA-I-WA-JA family', 'U-NA-RU-KA-JA-SI']
+  HURRIAN    : 0 NEW families
+  SUMERIAN   : 1 NEW familie(s) -- ['I-NA-I-DA']
+  PREGREEK   : 1 NEW familie(s) -- ['A-TA-I-WA-JA family']
+
+================================================================================
+STEP 7: TOP UNTESTED HEAVY CANDIDATES (full attestation report)
+================================================================================
+
+[1] LA token: TA-NA-I-*301-U-TI-NU  (freq=1, n_syl=6)
+    Attestation contexts: libation=1, ritual=0, admin=0, other=0
+    Heuristic gloss   : ['divine', 'god', 'theonym']
+    Find-sites        : ['IOZa']
+    STRICT hits       : HATTIC=tahattanui phon=0.688; LUWIAN=tarhunt phon=0.667; HITTITE=tarhunt phon=0.667
+
+[2] LA token: O-KA-MI-ZA-SI-I-NA  (freq=1, n_syl=7)
+    Attestation contexts: libation=1, ritual=0, admin=0, other=0
+    Heuristic gloss   : ['divine', 'god', 'theonym']
+    Find-sites        : ['PK1']
+    STRICT hits       : (none across 5 DBs)
+
+[3] LA token: MA-TI-ZA-I-TE  (freq=1, n_syl=5)
+    Attestation contexts: libation=1, ritual=0, admin=0, other=0
+    Heuristic gloss   : ['divine', 'god', 'theonym']
+    Find-sites        : ['PK1']
+    STRICT hits       : (none across 5 DBs)
+
+[4] LA token: JA-U-PA-MA-I-DA  (freq=1, n_syl=6)
+    Attestation contexts: libation=1, ritual=0, admin=0, other=0
+    Heuristic gloss   : ['divine', 'god', 'theonym']
+    Find-sites        : ['PKZa']
+    STRICT hits       : (none across 5 DBs)
+
+[5] LA token: A-TA-I-*301-WA-E  (freq=1, n_syl=5)
+    Attestation contexts: libation=1, ritual=0, admin=0, other=0
+    Heuristic gloss   : ['divine', 'god', 'theonym']
+    Find-sites        : ['PKZa']
+    STRICT hits       : LUWIAN=tiwat phon=0.720
+
+[6] LA token: U-NA-RU-KA-JA-SI  (freq=1, n_syl=6)
+    Attestation contexts: libation=1, ritual=0, admin=0, other=0
+    Heuristic gloss   : ['divine', 'god', 'theonym']
+    Find-sites        : ['PKZa']
+    STRICT hits       : HATTIC=narasi phon=0.721; HITTITE=hannaras phon=0.667
+
+[7] LA token: JA-TA-I-*301-U-JA  (freq=1, n_syl=5)
+    Attestation contexts: libation=0, ritual=1, admin=0, other=0
+    Heuristic gloss   : ['divine', 'god', 'theonym']
+    Find-sites        : ['APZa']
+    STRICT hits       : (none across 5 DBs)
+
+[8] LA token: A-DU-NI-TA-NA  (freq=1, n_syl=5)
+    Attestation contexts: libation=0, ritual=1, admin=0, other=0
+    Heuristic gloss   : ['divine', 'god', 'theonym']
+    Find-sites        : ['ARKH']
+    STRICT hits       : (none across 5 DBs)
+
+[9] LA token: I-NA-I-DA  (freq=1, n_syl=4)
+    Attestation contexts: libation=1, ritual=0, admin=0, other=0
+    Heuristic gloss   : ['divine', 'god', 'theonym']
+    Find-sites        : ['IOZa']
+    STRICT hits       : LUWIAN=sanda phon=0.753; SUMERIAN=nidaba phon=0.820
+
+[10] LA token: TA-NA-I-*301-TI  (freq=1, n_syl=4)
+    Attestation contexts: libation=0, ritual=1, admin=0, other=0
+    Heuristic gloss   : ['divine', 'god', 'theonym']
+    Find-sites        : ['PSZa']
+    STRICT hits       : LUWIAN=santa phon=0.667; PREGREEK=athaina phon=0.696
+
+================================================================================
+STEP 8: HONEST VERDICT
+================================================================================
+
+NEW HEAVY candidates surfaced     : 10
+Total NEW STRICT pair-hits        : 13
+Total NEW STRICT distinct families: 3
+
+VERDICT: completeness audit yields 13 new STRICT pair-hits
+across 3 distinct LA HEAVY families.
+Best DB: LUWIAN with 7 pair-hit(s).
+
+This MAY shift the L2 substrate ranking. See per-DB updated counts above.
+
+Completeness coverage:
+  Tested LA HEAVY tokens (R148-R157 union): 24 / 169  (14.2%)
+  Tested LA HEAVY families                  : 16
+  Untested HEAVY tokens                     : 145
+  Untested HEAVY w/ ritual context          : 17
+
