@@ -1,0 +1,327 @@
+==============================================================================
+R165 -- EXPANDED LB DB CONTINUITY ROBUSTNESS TEST
+Re-run R163 with ~2x larger LB DB to test robustness
+==============================================================================
+
+Inputs:
+  r163_la_heavy_lb_continuity.py  (LB DB seed, matching algorithm)
+  r163_la_heavy_lb_continuity_results.txt  (baseline rates)
+
+Expanded LB DB size: 227 lexemes
+  Provenance:
+    [R163] core entries : 118
+    [R165+] additions  : 109
+    Total              : 227
+
+LB DB by semantic class (expanded):
+  place     :   63  (R165 additions: +34)
+  deity     :   53  (R165 additions: +20)
+  comm      :   49  (R165 additions: +25)
+  anthro    :   32  (R165 additions: +13)
+  occup     :   21  (R165 additions: +12)
+  admin     :    9  (R165 additions: +5)
+
+Sources cited per LB entry: VC (Ventris-Chadwick 1973),
+DMic (Aura-Jorro 1985-93 vols I-II), Bart (Bartonek 2003),
+Sal (Salgarella 2020), GR (Garcia-Ramon), Nosch 2008,
+Landenius-Enegren 2008, Beekes EDG, McArthur 1993.
+
+LA corpus: 1721 inscriptions, 4085 tokens.
+
+==============================================================================
+A. PER-FAMILY CONTINUITY TABLE  (expanded LB DB)
+==============================================================================
+
+----------------------------------------------------------------------
+FAMILY  DI-KI-TE family    [Pre-Greek, phon=0.930]
+----------------------------------------------------------------------
+  LA tokens:
+    DI-KI-TE                        LA attestations = 0
+    JA-DI-KI-TE                     LA attestations = 0
+    JA-DI-KI-TU                     LA attestations = 1
+    A-DI-KI-TE                      LA attestations = 1
+    A-DI-KI-TE-TE                   LA attestations = 1
+
+  LB matches: 4   (DIRECT=0, INFIX=0, SHARED-STEM=4, DRIFT=0)
+          SHARED-STEM(DI-KI)        LA=DI-KI-TE                  ->  LB=DI-KI-TU-NA  [deity]
+        'Diktynna (Britomartis)'  src: KN Fp(?) 1; VC 311; DMic I 178 [R163]
+          SHARED-STEM(DI-KI)        LA=DI-KI-TE                  ->  LB=DI-KI-TA  [place]
+        'Dikte (Mt. Dikti)'  src: KN Fp 1; DMic I 178 [R163]
+          SHARED-STEM(DI-KI)        LA=DI-KI-TE                  ->  LB=DI-KI-TA-NA-JO  [place]
+        'of Dikte (ethnic)'  src: DMic I 178 [R163]
+          SHARED-STEM(DI-KI)        LA=DI-KI-TE                  ->  LB=DI-KI-TI  [place]
+        'Dikti / Diktian (KN cult)'  src: DMic I 178 [R163]
+
+----------------------------------------------------------------------
+FAMILY  A-TA-NA family    [Pre-Greek, phon=0.870]
+----------------------------------------------------------------------
+  LA tokens:
+    A-TA-NA                         LA attestations = 1
+    A-TA-NA-TE                      LA attestations = 1
+    A-TA-NA-JE                      LA attestations = 1
+
+  LB matches: 4   (DIRECT=1, INFIX=1, SHARED-STEM=2, DRIFT=0)
+          DIRECT                    LA=A-TA-NA                   ->  LB=A-TA-NA  [deity]
+        'Athana (deity short form)'  src: DMic I 116 [R163]
+          INFIX                     LA=A-TA-NA                   ->  LB=A-TA-NA-PO-TI-NI-JA  [deity]
+        'Athena Potnia (Lady of Athana)'  src: KN V 52; VC 311; DMic I 116 [R163]
+          SHARED-STEM(A-TA-NA)      LA=A-TA-NA-TE                ->  LB=A-TA-NA-PO-TI-NI-JA  [deity]
+        'Athena Potnia (Lady of Athana)'  src: KN V 52; VC 311; DMic I 116 [R163]
+          SHARED-STEM(A-TA-NA)      LA=A-TA-NA-JE                ->  LB=A-TA-NA-PO-TI-NI-JA  [deity]
+        'Athena Potnia (Lady of Athana)'  src: KN V 52; VC 311; DMic I 116 [R163]
+
+----------------------------------------------------------------------
+FAMILY  SA-SA-RA family    [Hattic, phon=0.907]
+----------------------------------------------------------------------
+  LA tokens:
+    SA-SA-RA                        LA attestations = 0
+    SA-SA-RA-ME                     LA attestations = 2
+    JA-SA-SA-RA                     LA attestations = 1
+    JA-SA-SA-RA-ME                  LA attestations = 7
+    JA-SA-SA-RA-MA                  LA attestations = 1
+    A-SA-SA-RA                      LA attestations = 1
+    A-SA-SA-RA-ME                   LA attestations = 1
+
+  LB matches: 13   (DIRECT=2, INFIX=6, SHARED-STEM=5, DRIFT=0)
+          INFIX                     LA=SA-SA-RA                  ->  LB=A-SA-SA-RA-ME  [deity]
+        'Asasara'  src: Cretan libation refrain [R163]
+          INFIX                     LA=SA-SA-RA                  ->  LB=JA-SA-SA-RA-ME  [deity]
+        'Asasara LB refrain'  src: Cretan-LB libation; cf. Younger Q/2024 [R163]
+          SHARED-STEM(SA-SA)        LA=SA-SA-RA                  ->  LB=SA-SA-MA  [comm]
+        'sasamon / sesame (Wanderwort)'  src: VC 222 [R163]
+          INFIX                     LA=SA-SA-RA-ME               ->  LB=A-SA-SA-RA-ME  [deity]
+        'Asasara'  src: Cretan libation refrain [R163]
+          INFIX                     LA=SA-SA-RA-ME               ->  LB=JA-SA-SA-RA-ME  [deity]
+        'Asasara LB refrain'  src: Cretan-LB libation; cf. Younger Q/2024 [R163]
+          SHARED-STEM(SA-SA)        LA=SA-SA-RA-ME               ->  LB=SA-SA-MA  [comm]
+        'sasamon / sesame (Wanderwort)'  src: VC 222 [R163]
+          INFIX                     LA=JA-SA-SA-RA               ->  LB=JA-SA-SA-RA-ME  [deity]
+        'Asasara LB refrain'  src: Cretan-LB libation; cf. Younger Q/2024 [R163]
+          DIRECT                    LA=JA-SA-SA-RA-ME            ->  LB=JA-SA-SA-RA-ME  [deity]
+        'Asasara LB refrain'  src: Cretan-LB libation; cf. Younger Q/2024 [R163]
+          SHARED-STEM(JA-SA-SA-RA)  LA=JA-SA-SA-RA-MA            ->  LB=JA-SA-SA-RA-ME  [deity]
+        'Asasara LB refrain'  src: Cretan-LB libation; cf. Younger Q/2024 [R163]
+          INFIX                     LA=A-SA-SA-RA                ->  LB=A-SA-SA-RA-ME  [deity]
+        'Asasara'  src: Cretan libation refrain [R163]
+          SHARED-STEM(A-SA)         LA=A-SA-SA-RA                ->  LB=A-SA-MI-TO  [comm]
+        'asaminthos / bathtub (PG)'  src: Beekes EDG s.v. [R163]
+          DIRECT                    LA=A-SA-SA-RA-ME             ->  LB=A-SA-SA-RA-ME  [deity]
+        'Asasara'  src: Cretan libation refrain [R163]
+          SHARED-STEM(A-SA)         LA=A-SA-SA-RA-ME             ->  LB=A-SA-MI-TO  [comm]
+        'asaminthos / bathtub (PG)'  src: Beekes EDG s.v. [R163]
+
+----------------------------------------------------------------------
+FAMILY  TA-NA-RA-TE-U-TI-NU    [Hattic, phon=0.764]
+----------------------------------------------------------------------
+  LA tokens:
+    TA-NA-RA-TE-U-TI-NU             LA attestations = 1
+
+  LB matches: 1   (DIRECT=0, INFIX=0, SHARED-STEM=1, DRIFT=0)
+          SHARED-STEM(TA-NA)        LA=TA-NA-RA-TE-U-TI-NU       ->  LB=TA-NA-NA  [anthro]
+        'Tanana'  src: Landenius Enegren 2008 [R163]
+
+----------------------------------------------------------------------
+FAMILY  KA-NA family    [Hattic, phon=0.721]
+----------------------------------------------------------------------
+  LA tokens:
+    KA-NA                           LA attestations = 2
+    U-NA-KA-NA                      LA attestations = 1
+    U-NA-KA-NA-SI                   LA attestations = 4
+    U-NA-RU-KA-NA                   LA attestations = 0
+    U-NA-RU-KA-NA-SI                LA attestations = 1
+    U-NA-RU-KA-NA-TI                LA attestations = 1
+    JA-SA-U-NA-KA-NA-SI             LA attestations = 1
+    KA-NA-NI-TI                     LA attestations = 1
+
+  LB matches: 5   (DIRECT=0, INFIX=2, SHARED-STEM=3, DRIFT=0)
+          INFIX                     LA=KA-NA                     ->  LB=KA-NA-PE-U  [occup]
+        'knapheus / fuller'  src: VC 124 [R163]
+          INFIX                     LA=KA-NA                     ->  LB=KA-NA-KO  [comm]
+        'knakos / safflower (PG)'  src: VC 222 [R163]
+          SHARED-STEM(JA-SA)        LA=JA-SA-U-NA-KA-NA-SI       ->  LB=JA-SA-SA-RA-ME  [deity]
+        'Asasara LB refrain'  src: Cretan-LB libation; cf. Younger Q/2024 [R163]
+          SHARED-STEM(KA-NA)        LA=KA-NA-NI-TI               ->  LB=KA-NA-PE-U  [occup]
+        'knapheus / fuller'  src: VC 124 [R163]
+          SHARED-STEM(KA-NA)        LA=KA-NA-NI-TI               ->  LB=KA-NA-KO  [comm]
+        'knakos / safflower (PG)'  src: VC 222 [R163]
+
+----------------------------------------------------------------------
+FAMILY  SE-KA-NA-SI    [Hittite, phon=0.750]
+----------------------------------------------------------------------
+  LA tokens:
+    SE-KA-NA-SI                     LA attestations = 1
+
+  >>> NO LB MATCH FOUND IN EXPANDED LB DB. <<<
+
+----------------------------------------------------------------------
+FAMILY  TA-NU-MU-TI    [Hittite, phon=0.733]
+----------------------------------------------------------------------
+  LA tokens:
+    TA-NU-MU-TI                     LA attestations = 1
+
+  >>> NO LB MATCH FOUND IN EXPANDED LB DB. <<<
+
+----------------------------------------------------------------------
+FAMILY  SI-RU-TE    [Hittite, phon=0.667]
+----------------------------------------------------------------------
+  LA tokens:
+    SI-RU-TE                        LA attestations = 7
+
+  >>> NO LB MATCH FOUND IN EXPANDED LB DB. <<<
+
+----------------------------------------------------------------------
+FAMILY  SI-RU    [Sumerian, phon=0.783]
+----------------------------------------------------------------------
+  LA tokens:
+    SI-RU                           LA attestations = 2
+
+  >>> NO LB MATCH FOUND IN EXPANDED LB DB. <<<
+
+----------------------------------------------------------------------
+FAMILY  MA-RU    [Sumerian, phon=0.713]
+----------------------------------------------------------------------
+  LA tokens:
+    MA-RU                           LA attestations = 1
+
+  LB matches: 1   (DIRECT=1, INFIX=0, SHARED-STEM=0, DRIFT=0)
+          DIRECT                    LA=MA-RU                     ->  LB=MA-RU  [place]
+        'Maru'  src: KN Ce; DMic II 19 [R163]
+
+----------------------------------------------------------------------
+FAMILY  MU-RU    [Sumerian, phon=0.713]
+----------------------------------------------------------------------
+  LA tokens:
+    MU-RU                           LA attestations = 2
+
+  >>> NO LB MATCH FOUND IN EXPANDED LB DB. <<<
+
+----------------------------------------------------------------------
+FAMILY  TA-NU-NI-KI-NA    [Sumerian, phon=0.688]
+----------------------------------------------------------------------
+  LA tokens:
+    TA-NU-NI-KI-NA                  LA attestations = 1
+
+  >>> NO LB MATCH FOUND IN EXPANDED LB DB. <<<
+
+----------------------------------------------------------------------
+FAMILY  A-TA-I-WA-JA family    [Luwian, phon=0.696]
+----------------------------------------------------------------------
+  LA tokens:
+    A-TA-I-WA-JA                    LA attestations = 0
+    A-TA-I-*301-WA-JA               LA attestations = 11
+    TA-NA-I-U-TI-NU                 LA attestations = 0
+    JA-TA-I-U-JA                    LA attestations = 0
+    A-NA-TI-WA-JA                   LA attestations = 0
+
+  LB matches: 5   (DIRECT=0, INFIX=0, SHARED-STEM=5, DRIFT=0)
+          SHARED-STEM(A-TA)         LA=A-TA-I-WA-JA              ->  LB=A-TA-NA-PO-TI-NI-JA  [deity]
+        'Athena Potnia (Lady of Athana)'  src: KN V 52; VC 311; DMic I 116 [R163]
+          SHARED-STEM(A-TA)         LA=A-TA-I-WA-JA              ->  LB=A-TA-NA  [deity]
+        'Athana (deity short form)'  src: DMic I 116 [R163]
+          SHARED-STEM(A-TA)         LA=A-TA-I-*301-WA-JA         ->  LB=A-TA-NA-PO-TI-NI-JA  [deity]
+        'Athena Potnia (Lady of Athana)'  src: KN V 52; VC 311; DMic I 116 [R163]
+          SHARED-STEM(A-TA)         LA=A-TA-I-*301-WA-JA         ->  LB=A-TA-NA  [deity]
+        'Athana (deity short form)'  src: DMic I 116 [R163]
+          SHARED-STEM(TA-NA)        LA=TA-NA-I-U-TI-NU           ->  LB=TA-NA-NA  [anthro]
+        'Tanana'  src: Landenius Enegren 2008 [R163]
+
+==============================================================================
+B. AFFILIATION CONTINUITY RATE  (R165 expanded vs R163 baseline)
+==============================================================================
+
+  affiliation  | R165: MATCH PART NF total rate  | R163 baseline rate
+  ------------------------------------------------------------------------
+  Pre-Greek    |     1    1  0    2 100.0%  |   100.0%  ( +0.0pp)
+  Hattic       |     2    1  0    3 100.0%  |   100.0%  ( +0.0pp)
+  Hittite      |     0    0  3    3   0.0%  |     0.0%  ( +0.0pp)
+  Sumerian     |     1    0  3    4  25.0%  |    25.0%  ( +0.0pp)
+  Luwian       |     0    1  0    1 100.0%  |   100.0%  ( +0.0pp)
+  TOTAL        |     4    3  6   13  53.8%  |    53.8%  ( +0.0pp)
+
+==============================================================================
+C. ROBUSTNESS DELTA  (which families changed verdict?)
+==============================================================================
+
+  affil       family                       R163 -> R165       (change?)
+  ------------------------------------------------------------------------
+  [Pre-Greek]  A-TA-NA family              MATCHED    -> MATCHED     (no change)
+  [Pre-Greek]  DI-KI-TE family             PARTIAL    -> PARTIAL     (no change)
+  [Hattic   ]  SA-SA-RA family             MATCHED    -> MATCHED     (no change)
+  [Hattic   ]  KA-NA family                MATCHED    -> MATCHED     (no change)
+  [Hattic   ]  TA-NA-RA-TE-U-TI-NU         PARTIAL    -> PARTIAL     (no change)
+  [Hittite  ]  SE-KA-NA-SI                 NOT-FOUND  -> NOT-FOUND   (no change)
+  [Hittite  ]  TA-NU-MU-TI                 NOT-FOUND  -> NOT-FOUND   (no change)
+  [Hittite  ]  SI-RU-TE                    NOT-FOUND  -> NOT-FOUND   (no change)
+  [Sumerian ]  MA-RU                       MATCHED    -> MATCHED     (no change)
+  [Sumerian ]  SI-RU                       NOT-FOUND  -> NOT-FOUND   (no change)
+  [Sumerian ]  MU-RU                       NOT-FOUND  -> NOT-FOUND   (no change)
+  [Sumerian ]  TA-NU-NI-KI-NA              NOT-FOUND  -> NOT-FOUND   (no change)
+  [Luwian   ]  A-TA-I-WA-JA family         PARTIAL    -> PARTIAL     (no change)
+
+Summary: 0 upgrades, 0 downgrades, 13 unchanged.
+
+==============================================================================
+D. CRITICAL CHECK: do R158-Hittite families NOW have LB reflexes?
+==============================================================================
+
+  SE-KA-NA-SI                -> NOT-FOUND    (no change)
+  TA-NU-MU-TI                -> NOT-FOUND    (no change)
+  SI-RU-TE                   -> NOT-FOUND    (no change)
+
+  R165 Hittite continuity: 0/3 = 0%   (R163 baseline: 0%)
+
+==============================================================================
+E. NULL EXPECTATION (expanded DB)
+==============================================================================
+
+Null model: per-token p=0.05 against 227-entry LB DB.
+Family sizes: [5, 3, 7, 1, 8, 1, 1, 1, 1, 1, 1, 1, 5] (mean=2.8)
+Null expected match-rate: 12.6%
+Observed: 53.8%
+Observed / Null ratio: 4.29x
+
+Honest caveat: null assumes p=0.05 per token; with a bigger DB the
+per-token chance of a random match grows slightly. The expanded DB
+is still curated (theonyms/places/commodities), so accidental matches
+remain biased toward the substrate-rich semantic domains.
+
+==============================================================================
+F. R165 VERDICT
+==============================================================================
+
+DB expansion:  118 -> 227 entries (+109, x1.92)
+
+R163 per-affiliation rates:
+  Pre-Greek    100.0%  (2/2)
+  Hattic       100.0%  (3/3)
+  Hittite        0.0%  (0/3)
+  Sumerian      25.0%  (1/4)
+  Luwian       100.0%  (1/1)
+
+R165 per-affiliation rates:
+  Pre-Greek    100.0%  (2/2)   delta =  +0.0pp
+  Hattic       100.0%  (3/3)   delta =  +0.0pp
+  Hittite        0.0%  (0/3)   delta =  +0.0pp
+  Sumerian      25.0%  (1/4)   delta =  +0.0pp
+  Luwian       100.0%  (1/1)   delta =  +0.0pp
+
+VERDICT: R163 per-affiliation rates are ROBUST to LB DB expansion.
+  All 5 affiliation rates within +/-20pp of R163 baseline.
+  In particular, Hittite continuity remains 0%  (vs R163 0%).
+  The 'Hittite has no LB substrate footprint' finding HOLDS
+  under DB expansion by ~92%.
+
+HONEST CAVEAT (preserved from R163):
+  - Even at ~200+ entries, the LB DB is NOT exhaustive (DMic
+    contains ~3000-4000 distinct LB lemmata across both volumes).
+  - Absence from our DB does not entail absence from LB corpus,
+    but the curated DB targets exactly the substrate-rich semantic
+    domains (theonyms / toponyms / commodities) where Anatolian
+    or Sumerian loans would be expected to leave reflexes.
+  - The matching algorithm (DIRECT > INFIX > SHARED-STEM > DRIFT)
+    is unchanged from R163, so the change in rates reflects only
+    the +109 new LB entries, not algorithmic drift.
+
+==============================================================================
+END R165
+==============================================================================
