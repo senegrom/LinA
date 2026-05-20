@@ -1,0 +1,564 @@
+================================================================================
+GENETIC ALGORITHM DECIPHERMENT v2  (R122 refinement)
+Four-fix refinement of R121 (R122 baseline)
+================================================================================
+Corpus      : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json
+Inscriptions: 1721
+Distinct tokens: 1308
+
+A-only candidates total: 25
+A-only with >=3 attestations: 19
+    *301    attestations=284  R79/R99-top=JO
+    *304    attestations=40  R79/R99-top=[LOGO]
+    *305    attestations=20  R79/R99-top=[LOGO]
+    *306    attestations=23  R79/R99-top=JO
+    *307    attestations=12  R79/R99-top=JI
+    *308    attestations=14  R79/R99-top=[LOGO]
+    *309    attestations=12  R79/R99-top=[LOGO]
+    *310    attestations=10  R79/R99-top=[LOGO]
+    *312    attestations=8  R79/R99-top=[LOGO]
+    *314    attestations=6  R79/R99-top=[LOGO]
+    *316    attestations=6  R79/R99-top=[LOGO]
+    *317    attestations=4  R79/R99-top=[LOGO]
+    *318    attestations=5  R79/R99-top=[LOGO]
+    *321    attestations=4  R79/R99-top=[LOGO]
+    *322    attestations=4  R79/R99-top=[LOGO]
+    *323    attestations=5  R79/R99-top=[LOGO]
+    *325    attestations=5  R79/R99-top=[LOGO]
+    *326    attestations=3  R79/R99-top=[LOGO]
+    *328    attestations=3  R79/R99-top=[LOGO]
+
+FIX 1 SANITY:
+  F4 anchor tokens (target sign + toponym-like suffix): 30
+    A-TA-I-*301-WA-JA         att=11
+    U-*325-ZA                 att=3
+    *306-TI-KA-A-RE           att=1
+    *305-RU                   att=1
+    *312-TA                   att=1
+    *322-RI                   att=1
+    *312-TE-TE                att=1
+    SA-*323-MI                att=1
+    KI-DE-MA-*323-NA          att=1
+    KI-*310-RE                att=1
+    *301-U-RA                 att=1
+    *306-TU-JA                att=1
+    *306-KI-TA2               att=1
+    *304+PA-KU-PA             att=1
+    RA-*314-RA                att=1
+    *301-WA                   att=1
+    TA-NA-I-*301-U-TI-NU      att=1
+    A-NA-TI-*301-WA-JA        att=1
+    *301-NA                   att=1
+    *306-QE-DU                att=1
+    DU-*314-RE                att=1
+    RU-PI-*305-MI             att=1
+    A-*325-ZA                 att=1
+    *314-TA-MA                att=1
+    JA-DI-KI-TE-TE-*307-PU2-RE att=1
+    NA-TU-*301-NE             att=1
+    *305-WA-NA                att=1
+    *312-TA2                  att=1
+    SA-*301-RI                att=1
+    JA-TA-I-*301-U-JA         att=1
+
+Paradigm pairs present in corpus: 9/20
+F2 STRICT cognate DB entries (R103+R109): 33  (unique LA-Greek pairs: 26)
+Pre-Greek toponym pool (FIX 1 target): 94 entries
+
+Fixed tokens (constant render) : 4350 / 4814  (90.4%)
+Dynamic tokens (re-rendered)   : 464 / 4814  (9.6%)
+
+================================================================================
+BASELINE 1: all-[LOGO]
+================================================================================
+  Fitness: 0.6969
+    F1_phonotactic         0.8694
+    F2_R109_strict_cog     0.4385
+    F3_consistency         0.8030
+    F4_toponym_anchored    0.5160
+    F5_substratum_loss     0.5958
+    F6_palaeo_collision    1.0000
+    F7_stroke_count        1.0000
+    n_strict_cognates      5
+    n_top_hits             8
+    n_top_total            30
+
+================================================================================
+BASELINE 2: R79/R99 top-1
+================================================================================
+    *301    -> JO
+    *304    -> [LOGO]
+    *305    -> [LOGO]
+    *306    -> JO
+    *307    -> JI
+    *308    -> [LOGO]
+    *309    -> [LOGO]
+    *310    -> [LOGO]
+    *312    -> [LOGO]
+    *314    -> [LOGO]
+    *316    -> [LOGO]
+    *317    -> [LOGO]
+    *318    -> [LOGO]
+    *321    -> [LOGO]
+    *322    -> [LOGO]
+    *323    -> [LOGO]
+    *325    -> [LOGO]
+    *326    -> [LOGO]
+    *328    -> [LOGO]
+  Fitness: 0.6878
+    F1_phonotactic         0.8529
+    F2_R109_strict_cog     0.4385
+    F3_consistency         0.8030
+    F4_toponym_anchored    0.4847
+    F5_substratum_loss     0.5687
+    F6_palaeo_collision    1.0000
+    F7_stroke_count        1.0000
+    n_strict_cognates      5
+    n_top_hits             6
+    n_top_total            30
+
+================================================================================
+BASELINE 3: R122 published-best (replayed under v2 fitness)
+================================================================================
+  Fitness under v2: 0.6941
+    F1_phonotactic         0.8693
+    F2_R109_strict_cog     0.4385
+    F3_consistency         0.8030
+    F4_toponym_anchored    0.5621
+    F5_substratum_loss     0.6994
+    F6_palaeo_collision    1.0000
+    F7_stroke_count        0.8222
+    n_strict_cognates      5
+    n_top_hits             14
+    n_top_total            30
+
+================================================================================
+GA v2 RUNS: 8 seeds, pop=80, gen=150, mut=0.05, elite=5
+================================================================================
+
+--- Run 1 (seed=2000) ---
+  Final best fitness: 0.7308  (last-gen avg=0.7269)
+  Plateau gen: 19
+  Breakdown:
+    F1_phonotactic         0.8538
+    F2_R109_strict_cog     0.4385
+    F3_consistency         0.8030
+    F4_toponym_anchored    0.6560
+    F5_substratum_loss     0.8260
+    F6_palaeo_collision    1.0000
+    F7_stroke_count        1.0000
+    n_strict_cognates      5
+    n_top_hits             20
+    n_top_total            30
+  Assignment:
+    *301    -> SO
+    *304    -> DA
+    *305    -> KU
+    *306    -> KA
+    *307    -> [LOGO]
+    *308    -> [LOGO]
+    *309    -> YA
+    *310    -> [LOGO]
+    *312    -> SO
+    *314    -> KA
+    *316    -> [LOGO]
+    *317    -> ZU
+    *318    -> [LOGO]
+    *321    -> JU
+    *322    -> PU
+    *323    -> [LOGO]
+    *325    -> WA
+    *326    -> [CLASSIFIER]
+    *328    -> [LOGO]
+
+--- Run 2 (seed=2001) ---
+  Final best fitness: 0.7308  (last-gen avg=0.7283)
+  Plateau gen: 16
+  Breakdown:
+    F1_phonotactic         0.8536
+    F2_R109_strict_cog     0.4385
+    F3_consistency         0.8030
+    F4_toponym_anchored    0.6560
+    F5_substratum_loss     0.8260
+    F6_palaeo_collision    1.0000
+    F7_stroke_count        1.0000
+    n_strict_cognates      5
+    n_top_hits             20
+    n_top_total            30
+  Assignment:
+    *301    -> SO
+    *304    -> DA
+    *305    -> KU
+    *306    -> KA
+    *307    -> [CLASSIFIER]
+    *308    -> [LOGO]
+    *309    -> YA
+    *310    -> [LOGO]
+    *312    -> SO
+    *314    -> KA
+    *316    -> [LOGO]
+    *317    -> TA
+    *318    -> [CLASSIFIER]
+    *321    -> RA
+    *322    -> PU
+    *323    -> [LOGO]
+    *325    -> KU
+    *326    -> NU
+    *328    -> DA
+
+--- Run 3 (seed=2002) ---
+  Final best fitness: 0.7308  (last-gen avg=0.7279)
+  Plateau gen: 15
+  Breakdown:
+    F1_phonotactic         0.8537
+    F2_R109_strict_cog     0.4385
+    F3_consistency         0.8030
+    F4_toponym_anchored    0.6560
+    F5_substratum_loss     0.8260
+    F6_palaeo_collision    1.0000
+    F7_stroke_count        1.0000
+    n_strict_cognates      5
+    n_top_hits             20
+    n_top_total            30
+  Assignment:
+    *301    -> SO
+    *304    -> DA
+    *305    -> KU
+    *306    -> KA
+    *307    -> [LOGO]
+    *308    -> [LOGO]
+    *309    -> ZA
+    *310    -> [CLASSIFIER]
+    *312    -> SO
+    *314    -> KA
+    *316    -> [LOGO]
+    *317    -> TU
+    *318    -> [LOGO]
+    *321    -> YA
+    *322    -> PU
+    *323    -> [LOGO]
+    *325    -> WA
+    *326    -> [CLASSIFIER]
+    *328    -> SU
+
+--- Run 4 (seed=2003) ---
+  Final best fitness: 0.7307  (last-gen avg=0.7282)
+  Plateau gen: 23
+  Breakdown:
+    F1_phonotactic         0.8530
+    F2_R109_strict_cog     0.4385
+    F3_consistency         0.8030
+    F4_toponym_anchored    0.6560
+    F5_substratum_loss     0.8261
+    F6_palaeo_collision    1.0000
+    F7_stroke_count        1.0000
+    n_strict_cognates      5
+    n_top_hits             20
+    n_top_total            30
+  Assignment:
+    *301    -> SO
+    *304    -> DA
+    *305    -> KI
+    *306    -> KA
+    *307    -> [LOGO]
+    *308    -> HU
+    *309    -> RA
+    *310    -> [LOGO]
+    *312    -> SO
+    *314    -> KA
+    *316    -> WA
+    *317    -> TA
+    *318    -> NA
+    *321    -> MA
+    *322    -> PU
+    *323    -> [LOGO]
+    *325    -> WA
+    *326    -> [CLASSIFIER]
+    *328    -> RA
+
+--- Run 5 (seed=2004) ---
+  Final best fitness: 0.7306  (last-gen avg=0.7269)
+  Plateau gen: 22
+  Breakdown:
+    F1_phonotactic         0.8529
+    F2_R109_strict_cog     0.4385
+    F3_consistency         0.8030
+    F4_toponym_anchored    0.6560
+    F5_substratum_loss     0.8261
+    F6_palaeo_collision    1.0000
+    F7_stroke_count        1.0000
+    n_strict_cognates      5
+    n_top_hits             20
+    n_top_total            30
+  Assignment:
+    *301    -> SO
+    *304    -> DA
+    *305    -> KI
+    *306    -> KA
+    *307    -> [LOGO]
+    *308    -> YU
+    *309    -> JU
+    *310    -> [LOGO]
+    *312    -> SO
+    *314    -> KA
+    *316    -> SA
+    *317    -> HA
+    *318    -> NA
+    *321    -> KA
+    *322    -> TO
+    *323    -> [LOGO]
+    *325    -> WA
+    *326    -> [CLASSIFIER]
+    *328    -> YA
+
+--- Run 6 (seed=2005) ---
+  Final best fitness: 0.7308  (last-gen avg=0.7273)
+  Plateau gen: 16
+  Breakdown:
+    F1_phonotactic         0.8538
+    F2_R109_strict_cog     0.4385
+    F3_consistency         0.8030
+    F4_toponym_anchored    0.6560
+    F5_substratum_loss     0.8260
+    F6_palaeo_collision    1.0000
+    F7_stroke_count        1.0000
+    n_strict_cognates      5
+    n_top_hits             20
+    n_top_total            30
+  Assignment:
+    *301    -> SO
+    *304    -> DA
+    *305    -> KU
+    *306    -> KA
+    *307    -> [CLASSIFIER]
+    *308    -> [LOGO]
+    *309    -> MA
+    *310    -> [LOGO]
+    *312    -> SO
+    *314    -> KA
+    *316    -> [LOGO]
+    *317    -> WU
+    *318    -> [CLASSIFIER]
+    *321    -> QU
+    *322    -> PU
+    *323    -> [LOGO]
+    *325    -> SA
+    *326    -> [LOGO]
+    *328    -> [CLASSIFIER]
+
+--- Run 7 (seed=2006) ---
+  Final best fitness: 0.7308  (last-gen avg=0.7269)
+  Plateau gen: 21
+  Breakdown:
+    F1_phonotactic         0.8537
+    F2_R109_strict_cog     0.4385
+    F3_consistency         0.8030
+    F4_toponym_anchored    0.6560
+    F5_substratum_loss     0.8260
+    F6_palaeo_collision    1.0000
+    F7_stroke_count        1.0000
+    n_strict_cognates      5
+    n_top_hits             20
+    n_top_total            30
+  Assignment:
+    *301    -> SO
+    *304    -> DA
+    *305    -> KU
+    *306    -> KA
+    *307    -> [LOGO]
+    *308    -> [LOGO]
+    *309    -> RA
+    *310    -> [LOGO]
+    *312    -> SO
+    *314    -> KA
+    *316    -> [CLASSIFIER]
+    *317    -> QU
+    *318    -> [LOGO]
+    *321    -> JA
+    *322    -> PI
+    *323    -> [LOGO]
+    *325    -> KU
+    *326    -> [LOGO]
+    *328    -> [CLASSIFIER]
+
+--- Run 8 (seed=2007) ---
+  Final best fitness: 0.7308  (last-gen avg=0.7270)
+  Plateau gen: 17
+  Breakdown:
+    F1_phonotactic         0.8538
+    F2_R109_strict_cog     0.4385
+    F3_consistency         0.8030
+    F4_toponym_anchored    0.6560
+    F5_substratum_loss     0.8260
+    F6_palaeo_collision    1.0000
+    F7_stroke_count        1.0000
+    n_strict_cognates      5
+    n_top_hits             20
+    n_top_total            30
+  Assignment:
+    *301    -> SO
+    *304    -> DA
+    *305    -> KU
+    *306    -> KA
+    *307    -> [LOGO]
+    *308    -> [LOGO]
+    *309    -> JU
+    *310    -> [LOGO]
+    *312    -> SO
+    *314    -> KA
+    *316    -> [LOGO]
+    *317    -> ZA
+    *318    -> [CLASSIFIER]
+    *321    -> HA
+    *322    -> PU
+    *323    -> [LOGO]
+    *325    -> WA
+    *326    -> [LOGO]
+    *328    -> [CLASSIFIER]
+
+================================================================================
+CONVERGENCE ANALYSIS  (modal across 8 runs)
+================================================================================
+SIGN     MODAL         AGREE    R79/R99-top   AGREES   OTHER VOTES
+----------------------------------------------------------------------------------------------------
+*301     SO            100.0%  JO            no       (unanimous)
+*304     DA            100.0%  [LOGO]        no       (unanimous)
+*306     KA            100.0%  JO            no       (unanimous)
+*312     SO            100.0%  [LOGO]        no       (unanimous)
+*314     KA            100.0%  [LOGO]        no       (unanimous)
+*323     [LOGO]        100.0%  [LOGO]        YES      (unanimous)
+*310     [LOGO]         87.5%  [LOGO]        YES      [CLASSIFIER]=1
+*305     KU             75.0%  [LOGO]        no       KI=2
+*307     [LOGO]         75.0%  JI            no       [CLASSIFIER]=2
+*308     [LOGO]         75.0%  [LOGO]        YES      HU=1, YU=1
+*322     PU             75.0%  [LOGO]        no       TO=1, PI=1
+*316     [LOGO]         62.5%  [LOGO]        YES      WA=1, SA=1, [CLASSIFIER]=1
+*325     WA             62.5%  [LOGO]        no       KU=2, SA=1
+*326     [CLASSIFIER]   50.0%  [LOGO]        no       NU=1, [LOGO]=3
+*318     [LOGO]         37.5%  [LOGO]        YES      [CLASSIFIER]=3, NA=2
+*328     [CLASSIFIER]   37.5%  [LOGO]        no       [LOGO]=1, DA=1, SU=1, RA=1, YA=1
+*309     YA             25.0%  [LOGO]        no       ZA=1, RA=2, JU=2, MA=1
+*317     TA             25.0%  [LOGO]        no       ZU=1, TU=1, HA=1, WU=1, QU=1, ZA=1
+*321     JU             12.5%  [LOGO]        no       RA=1, YA=1, MA=1, KA=1, QU=1, JA=1, HA=1
+
+--- TOP-5 MOST-CONVERGENT A-only readings ---
+  *301    modal=SO           agreement=100.0%  R79/R99=JO  (DIFFERS)
+  *304    modal=DA           agreement=100.0%  R79/R99=[LOGO]  (DIFFERS)
+  *306    modal=KA           agreement=100.0%  R79/R99=JO  (DIFFERS)
+  *312    modal=SO           agreement=100.0%  R79/R99=[LOGO]  (DIFFERS)
+  *314    modal=KA           agreement=100.0%  R79/R99=[LOGO]  (DIFFERS)
+
+--- HIGH-CONFIDENCE readings (>=75%% cross-seed agreement) ---
+  *301    modal=SO           agreement=100.0%
+  *304    modal=DA           agreement=100.0%
+  *306    modal=KA           agreement=100.0%
+  *312    modal=SO           agreement=100.0%
+  *314    modal=KA           agreement=100.0%
+  *323    modal=[LOGO]       agreement=100.0%
+  *310    modal=[LOGO]       agreement=87.5%
+  *305    modal=KU           agreement=75.0%
+  *307    modal=[LOGO]       agreement=75.0%
+  *308    modal=[LOGO]       agreement=75.0%
+  *322    modal=PU           agreement=75.0%
+
+================================================================================
+BEST-OVERALL ASSIGNMENT under v2 fitness
+================================================================================
+  Fitness         : 0.7308
+  Baseline 1 (LOGO): 0.6969  ->  gain +0.0339
+  Baseline 2 (R79/R99): 0.6878  ->  gain +0.0430
+  Baseline 3 (R122 published-best replayed): 0.6941  ->  gain +0.0367
+  Breakdown:
+    F1_phonotactic         0.8538
+    F2_R109_strict_cog     0.4385
+    F3_consistency         0.8030
+    F4_toponym_anchored    0.6560
+    F5_substratum_loss     0.8260
+    F6_palaeo_collision    1.0000
+    F7_stroke_count        1.0000
+    n_strict_cognates      5
+    n_top_hits             20
+    n_top_total            30
+  Assignment:
+    *301    -> SO           (DIFFERS)
+    *304    -> DA           (DIFFERS)
+    *305    -> KU           (DIFFERS)
+    *306    -> KA           (DIFFERS)
+    *307    -> [LOGO]       (DIFFERS)
+    *308    -> [LOGO]       (= R79/R99)
+    *309    -> YA           (DIFFERS)
+    *310    -> [LOGO]       (= R79/R99)
+    *312    -> SO           (DIFFERS)
+    *314    -> KA           (DIFFERS)
+    *316    -> [LOGO]       (= R79/R99)
+    *317    -> ZU           (DIFFERS)
+    *318    -> [LOGO]       (= R79/R99)
+    *321    -> JU           (DIFFERS)
+    *322    -> PU           (DIFFERS)
+    *323    -> [LOGO]       (= R79/R99)
+    *325    -> WA           (DIFFERS)
+    *326    -> [CLASSIFIER] (DIFFERS)
+    *328    -> [LOGO]       (= R79/R99)
+
+================================================================================
+COMPARISON: GA v2 vs R122 baseline (R121 GA)
+================================================================================
+  R122 best fitness                : 0.7774  (6 runs)
+  GA v2 best fitness                : 0.7308  (8 runs)
+  R122 signs with >=60%% agreement  : 10 / 19
+  GA v2 signs with >=60% agreement : 13 / 19
+  GA v2 signs with >=75% agreement : 11 / 19
+  GA v2 signs with >=87.5% agreement: 7 / 19
+  GA v2 signs with 100% agreement   : 6 / 19
+
+  GA v2 fitness across seeds   : mean=0.7308  std=0.0001  range=[0.7306, 0.7308]
+
+Best-overall per-objective verification:
+  F1 phonotactic        : 0.8538
+  F2 R109-STRICT cog    : 0.4385  (5 STRICT hits)
+  F3 internal cons.     : 0.8030
+  F4 toponym anchored   : 0.6560  (20/30 LA-tops hit at >=0.6)
+  F5 substratum loss    : 0.8260
+  F6 palaeo collision   : 1.0000
+  F7 stroke count       : 1.0000
+
+================================================================================
+HONEST ASSESSMENT
+================================================================================
+  GA v2 best fitness     : 0.7308
+  R122 best fitness      : 0.7774  (delta = -0.0466)
+  GA v2 high-conf signs (>=75%): 11  (R122 had ~5 at >=80%)
+  -> CONVERGENCE IMPROVED: 4 fixes appear to break search-space sparseness.
+
+  FIX-1 (F4 toponym-anchored) diagnostic:
+    R122 F4              : 0.5714 (invariant across 6 runs)
+    GA v2 F4             : 0.6560
+    GA v2 F4 across seeds: range [0.6560, 0.6560]
+
+  FIX-2 (R109-STRICT cognate) diagnostic:
+    R122 F2 (gameable LCS): up to 0.7303 (overfit)
+    GA v2 F2 (R109 STRICT): 0.4385  (5 strict hits)
+
+  FIX-3 (palaeo-collision F6) diagnostic:
+    GA v2 F6              : 1.0000
+    Best-overall maps     : 8 -> [LOGO]/[CLASSIFIER], 11 -> syllabic
+
+  FIX-4 (stroke-count F7) diagnostic:
+    GA v2 F7              : 1.0000
+
+  CAVEATS (refined):
+    (1) Pre-Greek toponym pool is curated (~94 entries) and
+        biased toward Crete/Aegean substrate forms.
+    (2) R109/R103 STRICT pair count is 33 -- still limited.
+    (3) F6/F7 use approximate palaeographic descriptors (R52/R101
+        proxy); they constrain rather than identify readings.
+    (4) The GA still searches a ~75-value space for ~19 signs;
+        if true readings include H-series or Y-series values that
+        the cognate DB cannot witness, the GA cannot find them.
+
+  VERDICT: Partial improvement.  Some fixes worked, but the
+           sparse-signal problem remains the dominant limiter.
+
+================================================================================
+END GA v2  (R122 four-fix refinement)
+================================================================================
