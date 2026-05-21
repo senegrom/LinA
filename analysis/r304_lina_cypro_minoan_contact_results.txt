@@ -1,0 +1,339 @@
+==============================================================================
+R304 -- LinA / CYPRO-MINOAN CONTACT TEST
+==============================================================================
+
+Question
+--------
+Cypro-Minoan (CM, c.1550-1100 BCE) is the Bronze Age script of
+Cyprus, contemporary with late LinA and Mycenaean LinB.  CM is
+mostly undeciphered but is generally considered descended from /
+cousin to LinA via shared Aegean-Cypriot maritime networks.  R290
+already used CM in the LBA religious-koine test -- the CM token
+se-re-mo was part of the Sharruma chain (LinA / LinB / CM /
+Ugaritic).  R304's specific question:
+
+  Does LinA libation / admin show contact-language signal to a
+  CM-distinct vocabulary inventory at a rate ABOVE the Sumerian-
+  Akkadian chance-floor, AFTER discounting R290 koine matches?
+
+If above:  CM-LinA contact extends BEYOND R290 koine to
+           substrate or trade-loan level
+If null:   CM-LinA contact remains koine-only (R290); no
+           substrate-level shared lexicon
+
+Sequence of LBA contact tests:
+  R299  Phoenician/Canaanite NW Semitic  -> NULL
+  R301  Egyptian/Coptic                  -> NULL (small)
+  R304  Cypro-Minoan                     -> this round
+
+Method: R273 symmetric skeleton matcher (min_skel_len=3 applied
+symmetrically to DIRECT, INFIX, INFIX-REV).  STRICT = MATCHED
+only; LENIENT = MATCHED + PARTIAL.
+
+Inventories:
+  Cypro-Minoan:                        62 forms
+  Sumerian-Akkadian (neg. control):    152 forms
+  LinA-LIBATION (R257):                51 tokens
+  LinA-ADMIN (R270 top 50):            50 tokens
+
+Cypro-Minoan inventory composition:
+  CM0          2
+  CM1         12
+  CM2         17
+  CM3          3
+  COG          2
+  ETEO        10
+  LBA-PN       4
+  LBA-TN      12
+
+==============================================================================
+INVENTORY SKELETON-LENGTH DISTRIBUTION
+==============================================================================
+
+  skel_len     Cypro-Minoan   Sumerian-Akk
+  --------------------------------------------
+  0                       0              2
+  1                       4             21
+  2                      33             61
+  3                      18             39
+  4                       3             21
+  5                       2              6
+  6                       1              2
+  7                       1              0
+
+  CM forms with skel<3 (cannot match STRONG at min=3): 37/62
+  SumAkk forms with skel<3 (cannot match STRONG at min=3): 84/152
+
+==============================================================================
+MAIN RESULTS  (R273 symmetric matcher, min_len=3)
+==============================================================================
+
+  comparison                         N | MATCH  PART  NONE |   STRICT  LENIENT
+  ----------------------------------------------------------------------------
+  LinA-LIBATION x CyproMinoan       51 |     4    43     4 |     7.8%    92.2%
+  LinA-LIBATION x SumerianAkk       51 |     2    48     1 |     3.9%    98.0%
+  LinA-ADMIN    x CyproMinoan       50 |     1    44     5 |     2.0%    90.0%
+  LinA-ADMIN    x SumerianAkk       50 |     0    48     2 |     0.0%    96.0%
+
+==============================================================================
+DIFFERENTIALS  (Cypro-Minoan minus Sumerian-Akkadian, in pp)
+==============================================================================
+
+  LIBATION  STRICT  CyproMinoan - SumAkk =   +3.9 pp  (  7.8% -   3.9%)
+  LIBATION  LENIENT CyproMinoan - SumAkk =   -5.9 pp  ( 92.2% -  98.0%)
+  ADMIN     STRICT  CyproMinoan - SumAkk =   +2.0 pp  (  2.0% -   0.0%)
+  ADMIN     LENIENT CyproMinoan - SumAkk =   -6.0 pp  ( 90.0% -  96.0%)
+
+==============================================================================
+STATISTICAL TESTS  (CyproMinoan vs SumerianAkkadian)
+==============================================================================
+
+  LIBATION STRICT
+    CyproMinoan  strict =   7.8% (4/51)
+    Sumerian-Akk strict =   3.9% (2/51)
+    chi^2 (Yates)       = 0.177  p = 0.6768
+    Fisher exact        p = 0.6779
+    Two-prop z          = +0.842  p = 0.4
+    -> Cannot reject H0 of equal STRICT match rate
+
+  ADMIN STRICT
+    CyproMinoan  strict =   2.0% (1/50)
+    Sumerian-Akk strict =   0.0% (0/50)
+    chi^2 (Yates)       = 0.000  p = 1
+    Fisher exact        p = 1
+    Two-prop z          = +1.005  p = 0.3149
+    -> Cannot reject H0 of equal STRICT match rate
+
+  LIBATION LENIENT
+    CyproMinoan  lenient =  92.2% (47/51)
+    Sumerian-Akk lenient =  98.0% (50/51)
+    chi^2 (Yates)        = 0.841  p = 0.3622
+    Fisher exact         p = 0.3624
+    -> Cannot reject H0 of equal LENIENT match rate
+
+  ADMIN LENIENT
+    CyproMinoan  lenient =  90.0% (45/50)
+    Sumerian-Akk lenient =  96.0% (48/50)
+    chi^2 (Yates)        = 0.614  p = 0.439
+    Fisher exact         p = 0.436
+    -> Cannot reject H0 of equal LENIENT match rate
+
+==============================================================================
+PER-TOKEN INSPECTION  --  LinA-LIBATION STRONG matches vs CyproMinoan
+==============================================================================
+
+  token                  skel   len  kind           koine?   matched form
+  --------------------------------------------------------------------------------
+  JA-SA-SA-RA-ME         srm      3  DIRECT         KOINE    se-re-mo  (skel: srm)
+  A-SA-SA-RA-ME          srm      3  DIRECT         KOINE    se-re-mo  (skel: srm)
+  SA-SA-RA-ME            srm      3  DIRECT         KOINE    se-re-mo  (skel: srm)
+  KA-PO-RU               kpr      3  DIRECT         -        kupiri  (skel: kpr)
+  -- 4 STRONG matches total (3 attributable to R290 koine; 1 putative substrate) --
+
+==============================================================================
+PER-TOKEN INSPECTION  --  LinA-ADMIN STRONG matches vs CyproMinoan
+==============================================================================
+
+  token            skel   len  kind           koine?   matched form
+  --------------------------------------------------------------------------------
+  MI-NU-TE         mnt      3  DIRECT         -        ma-no-ti  (skel: mnt)
+  -- 1 STRONG matches total (0 attributable to R290 koine; 1 putative substrate) --
+
+==============================================================================
+PER-TOKEN INSPECTION  --  LinA-LIBATION STRONG matches vs Sumerian-Akkadian (neg control)
+==============================================================================
+
+  token                  skel   len  kind           matched form
+  ----------------------------------------------------------------------
+  I-NA-JA-RE-TA          nrt      3  DIRECT         Ninurta  (skel: nrt)
+  SI-RU-TE               srt      3  DIRECT         sharrutu  (skel: srt)
+  -- 2 STRONG matches --
+
+==============================================================================
+PER-TOKEN INSPECTION  --  LinA-ADMIN STRONG matches vs Sumerian-Akkadian (neg control)
+==============================================================================
+
+  token            skel   len  kind           matched form
+  ----------------------------------------------------------------------
+  -- 0 STRONG matches --
+
+==============================================================================
+KOINE-SUBTRACTION ANALYSIS  (R290 substrate vs koine reading)
+==============================================================================
+
+R290 established the Sharruma-chain CM tokens 'se-re-mo' and the
+LinA THEONYM tokens JA-SA-SA-RA-ME / A-SA-SA-RA-ME / SA-SA-RA-ME /
+SI-RU-TE as part of the LBA religious koine.  Subtracting these
+from CM-LinA STRONG matches isolates the SUBSTRATE-level signal.
+
+  R290 koine LinA tokens:   ['A-SA-SA-RA-ME', 'JA-SA-SA-RA-ME', 'SA-SA-RA-ME', 'SI-RU-TE']
+  R290 koine CM tokens:     ['sa-ra', 'se-re-mo']
+
+  LIBATION:
+    STRONG matches total        = 4/51 =   7.8%
+    R290-koine-attributable     = 3
+    Putative substrate (residue)= 1/51 =   2.0%
+    Substrate-only delta vs SumAkk =   -2.0 pp
+
+  ADMIN:
+    STRONG matches total        = 1/50 =   2.0%
+    R290-koine-attributable     = 0
+    Putative substrate (residue)= 1/50 =   2.0%
+    Substrate-only delta vs SumAkk =   +2.0 pp
+
+==============================================================================
+CM MATCH-CATEGORY BREAKDOWN
+==============================================================================
+
+Per category, how many of LinA tokens (LIBATION + ADMIN) get their
+STRONG best match from this CM sub-category?
+
+  category     LIB STRONG   ADM STRONG
+  --------------------------------------
+  CM2                   3            0
+  COG                   1            0
+  ETEO                  0            1
+
+==============================================================================
+PRIOR REFERENCE: R273 / R285 / R299 / R301 anchors
+==============================================================================
+
+R273 LinA-LIBATION  x Anatolian-IE STRICT   = 19.6% (10/51)
+R273 LinA-ADMIN     x Anatolian-IE STRICT   = 16.0% (8/50)
+R285 Sumerian-Akkadian phonotactic-z rank vs LinA-LIBATION: 7/7
+     (Mesopotamian; far from LinA; chance-floor reference)
+R299 LinA-LIBATION  x Phoenician   STRICT  =  5.9% (NULL vs SumAkk)
+R299 LinA-ADMIN     x Phoenician   STRICT  =  2.0% (NULL vs SumAkk)
+     Phoenician/Canaanite returned NULL
+R301 LinA-LIBATION  x Egyptian     STRICT  =  9.8% (NULL/small)
+R301 LinA-ADMIN     x Egyptian     STRICT  =  4.0% (NULL/small)
+     Egyptian/Coptic returned NULL (small directional, not sig.)
+
+==============================================================================
+VERDICT
+==============================================================================
+
+  LIBATION STRICT: SMALL POSITIVE (direction toward trade-loan; not significant)
+  ADMIN STRICT: NULL (no contact signal; consistent with chance floor)
+  LIBATION LENIENT: NEGATIVE (CyproMinoan < SumAkk; matcher chance-floor or counter-evidence)
+  ADMIN LENIENT: NEGATIVE (CyproMinoan < SumAkk; matcher chance-floor or counter-evidence)
+
+Substrate-only (R290-koine matches removed):
+  LIBATION STRICT (post-koine): NULL (chance-floor)
+  ADMIN STRICT (post-koine): NULL (chance-floor)
+
+MASTER VERDICT
+--------------
+SMALL Cypro-Minoan-LinA positive direction.  Consistent with
+weak trade-loan signal and / or LA-script-borrowing inflation.
+Not substrate-level.
+
+  Master verdict label: WEAK trade-loan / script-borrowing; no substrate signal
+
+==============================================================================
+CROSS-COMPARISON  R299 Phoenician + R301 Egyptian + R304 CyproMinoan
+==============================================================================
+
+Three independent LBA contact-language inventories, all tested
+against the SumAkk chance-floor:
+
+  corpus          LIB STRICT  ADM STRICT verdict                            
+  ----------------------------------------------------------------------------
+  SumAkk                3.9%        0.0% (chance-floor reference)           
+  Phoenician            5.9%        2.0% NULL (R299)                        
+  Egyptian              9.8%        4.0% NULL/small (R301)                  
+  CyproMinoan           7.8%        2.0% this round (R304)                  
+  CM-postkoine          2.0%        2.0% R290-koine removed                 
+
+If CM-postkoine is in the Phoenician/Egyptian NULL band: no
+substrate-level CM-LinA contact beyond koine and script-borrowing.
+
+==============================================================================
+IMPLICATIONS
+==============================================================================
+
+ 1. STRATUM MODEL.  The R286 3-stratum model (L0 Anatolian /
+    L1 Aegean / L2 Pre-Greek):
+    -> remains at 3 strata; CM does NOT introduce a 4th L3
+       Cypriot-substrate stratum.  Its contact-language role
+       is at the LBA-koine / script-family level.
+
+ 2. KOINE vs SUBSTRATE.  R290 established CM-LinA contact at the
+    LBA religious koine level (Sharruma chain).  R304's specific
+    test is whether contact extends BELOW koine to substrate-level
+    shared lexicon.
+    -> NO: post-koine CM-LinA signal is at chance-floor.
+       R290 koine is the FULL explanation of CM-LinA matches.
+
+ 3. SCRIPT-FAMILY vs LANGUAGE.  CM uses LinA-derived syllabograms,
+    creating a script-borrowing pathway that can inflate skeleton
+    matches.  We use the sign-equivalent transcription convention
+    (Olivier 2007 HoChyMin) and DO NOT pre-commit to phonetic
+    readings.
+
+ 4. COMPARISON TO LinB.  LinB is the post-LinA Mycenaean Greek
+    script.  CM is a contemporary Cypriot script of unknown
+    underlying language.  Both used LA-derived syllabograms, but
+    LinB is securely IE Greek and CM is securely non-IE.  If
+    R304 finds CM at the SumAkk chance-floor, that supports CM
+    being a non-Aegean language using a borrowed Aegean script.
+
+ 5. CONVERGENCE WITH R299/R301.  If all three (Phoenician,
+    Egyptian, CyproMinoan) return NULL or small-only, the LinA
+    contact-language landscape is established: LinA's substrate
+    is overwhelmingly Aegean/Anatolian/Pre-Greek, with NO
+    detectable Mediterranean-wide contact-language admixture
+    at the substrate level.  This is a non-trivial finding.
+
+==============================================================================
+CAVEATS  (honestly stated)
+==============================================================================
+
+ 1. CM CORPUS IS SMALL AND UNDECIPHERED.  The CM corpus is
+    ~250 documents, most very short, and the underlying language
+    is unknown.  The CM forms used here are sign-equivalent
+    transcriptions (LA/LB syllabogram values applied to CM signs)
+    rather than phonetic readings of CM.
+
+ 2. SCRIPT-BORROWING INFLATION.  Because CM uses LA-derived
+    syllabograms, sign-equivalent CM transcriptions can match
+    LinA tokens BY SCRIPT CONSTRUCTION rather than by underlying
+    language similarity.  The inventory below tries to minimise
+    this by including LBA Cypriot toponyms (modern retained names),
+    Eteocypriot substrate forms, and LBA personal names from
+    cuneiform sources -- but the CM-syllabogram items themselves
+    are subject to this inflation.
+
+ 3. ETEOCYPRIOT CHRONOLOGICAL GAP.  Eteocypriot inscriptions at
+    Amathus are 1st-millennium BCE (Hellenistic period; c.500-300
+    BCE), c.700-1000 years AFTER LinA's c.1450 BCE terminus.
+    They are included here as a Cypriot Bronze Age substrate proxy
+    on the assumption that the Cypriot pre-Greek substrate
+    language continued from LBA Cyprus through to the Hellenistic
+    inscriptions, but this assumption is contested (Steele 2014).
+
+ 4. R290 KOINE SUBTRACTION IS NARROW.  Only the documented
+    Sharruma-chain CM/LinA tokens are subtracted as 'koine'.
+    Other CM-LinA matches that may also be koine-attributable
+    (e.g. Hebat / Hepatu / Ishhara chains, if they appear) are
+    NOT subtracted.  This biases the substrate-residue estimate
+    UPWARD; the true substrate signal may be smaller.
+
+ 5. INVENTORY SIZE.  CM inventory is ~55 forms; SumAkk is ~140.
+    The SumAkk chance-floor is computed over a larger reference
+    pool.  The smaller CM pool slightly reduces effective N
+    diversity but the SUBJECT-side (LinA-LIBATION / LinA-ADMIN)
+    Ns are identical (51, 50) for all three contact tests.
+
+ 6. R304 IS A NULL/POSITIVE SCREEN, NOT A SUBSTRATE PROOF.
+    A significant CM > SumAkk differential could be explained by
+    (a) genuine CM-LinA substrate, (b) script-borrowing inflation,
+    (c) generic LBA-Aegean phonotactic similarity at consonant-
+    skeleton level.  R304 only shows direction; etymological
+    cognacy requires follow-up case-by-case study with CM-specific
+    historical-comparative tools (which are largely unavailable
+    given undeciphered status).
+
+==============================================================================
+END R304
+==============================================================================
