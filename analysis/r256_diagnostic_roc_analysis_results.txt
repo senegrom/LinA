@@ -1,0 +1,236 @@
+==============================================================================
+R256 -- ROC/AUC ANALYSIS OF THE R178 SUBSTRATUM-LOSS DIAGNOSTIC
+Stdlib Python 3.14; manual ROC sweep; bootstrap 95% CI on AUC.
+==============================================================================
+
+Dataset (rows; gap = TOPONYM-ADMIN pp; rho = Spearman vs predicted;
+        p   = chi-square independence p-value):
+
+  event                       gap_pp   rho         chi2_p       label
+  ------------------------------------------------------------------------
+  R178 LA->LB                  80.0    +0.943     5.00e-04    POS
+  R180 Etr->Lat                93.3    +0.812     2.00e-04    POS
+  R181 Brit->Eng               80.0    +0.334     1.00e-05    POS
+  R182 Ibe->Lat                80.0    +0.395     1.00e-05    POS
+  R192 Nah->Spa                93.3    +0.395     1.00e-05    POS
+  R198 Cop->Ara                60.0    +0.334     2.00e-04    POS
+  R250 Phr->Gk                100.0    +0.812     1.07e-07    POS
+  R250 Lyd->Gk                 90.0    +0.812     4.40e-04    POS
+  R250 Car->Gk                 87.5    +0.647     6.07e-04    POS
+  R251 Hit->Gk                 64.0    +0.880     3.04e-08    POS
+  R251 Luw->Gk                 60.0    +0.676     8.04e-08    POS
+  R179 LB->CL                   0.0    -0.543     5.00e-01    neg
+  R195 Lat->Ita                 0.0    +0.464     1.82e-02    neg
+  R197 Egy->Cop                20.0    +0.030     2.10e-01    neg
+  R211 Akk->Aram RAW           26.7    -0.116     8.20e-03    neg
+  R212 Aram->Ar RAW            13.3    +0.516     4.30e-03    neg
+  R213 Skt->Pkt RAW            13.3    +0.657     1.02e-02    neg
+  R215 ON->Ice                  0.0    +0.131     8.88e-01    neg
+  R254 OE->ModE                25.0    -0.036     2.24e-04    neg
+  R254 Lat->Ita (R254)         16.4    +0.414     9.61e-02    neg
+
+  N_positives = 11   N_negatives = 9   total = 20
+
+
+==============================================================================
+SCORE: gap_pp
+==============================================================================
+  AUC = 1.0000    95% CI (bootstrap, 10000) = [1.0000, 1.0000]
+  Youden-optimal threshold: gap_pp >= 60.000
+     -> TPR = 1.000   FPR = 0.000   J = 1.000
+  Classifier verdict: EXCELLENT (AUC > 0.95)
+
+  ROC curve (FPR, TPR) sweep (threshold descending):
+    thr=    +inf    FPR=0.000   TPR=0.000
+    thr= 100.000    FPR=0.000   TPR=0.091
+    thr=  93.300    FPR=0.000   TPR=0.273
+    thr=  90.000    FPR=0.000   TPR=0.364
+    thr=  87.500    FPR=0.000   TPR=0.455
+    thr=  80.000    FPR=0.000   TPR=0.727
+    thr=  64.000    FPR=0.000   TPR=0.818
+    thr=  60.000    FPR=0.000   TPR=1.000
+    thr=  26.700    FPR=0.111   TPR=1.000
+    thr=  25.000    FPR=0.222   TPR=1.000
+    thr=  20.000    FPR=0.333   TPR=1.000
+    thr=  16.400    FPR=0.444   TPR=1.000
+    thr=  13.300    FPR=0.667   TPR=1.000
+    thr=   0.000    FPR=1.000   TPR=1.000
+    thr=    -inf    FPR=1.000   TPR=1.000
+
+  ASCII ROC plot:
+  TPR=1.00 |*    *     *    *     *          *               *|
+  TPR=0.95 |                                              .   |
+  TPR=0.90 |                                            .     |
+  TPR=0.86 |                                          .       |
+  TPR=0.81 |*                                      .          |
+  TPR=0.76 |                                     .            |
+  TPR=0.71 |*                                  .              |
+  TPR=0.67 |                                .                 |
+  TPR=0.62 |                              .                   |
+  TPR=0.57 |                            .                     |
+  TPR=0.52 |                         .                        |
+  TPR=0.48 |*                      .                          |
+  TPR=0.43 |                     .                            |
+  TPR=0.38 |*                 .                               |
+  TPR=0.33 |                .                                 |
+  TPR=0.29 |*             .                                   |
+  TPR=0.24 |           .                                      |
+  TPR=0.19 |         .                                        |
+  TPR=0.14 |       .                                          |
+  TPR=0.10 |*   .                                             |
+  TPR=0.05 |  .                                               |
+  TPR=0.00 |*                                                 |
+           +--------------------------------------------------+
+            0.0                                            1.0  FPR
+
+==============================================================================
+SCORE: rho
+==============================================================================
+  AUC = 0.8283    95% CI (bootstrap, 10000) = [0.6162, 0.9697]
+  Youden-optimal threshold: rho >= 0.334
+     -> TPR = 1.000   FPR = 0.444   J = 0.556
+  Classifier verdict: MODERATE (AUC > 0.70)
+
+  ROC curve (FPR, TPR) sweep (threshold descending):
+    thr=    +inf    FPR=0.000   TPR=0.000
+    thr=   0.943    FPR=0.000   TPR=0.091
+    thr=   0.880    FPR=0.000   TPR=0.182
+    thr=   0.812    FPR=0.000   TPR=0.455
+    thr=   0.676    FPR=0.000   TPR=0.545
+    thr=   0.657    FPR=0.111   TPR=0.545
+    thr=   0.647    FPR=0.111   TPR=0.636
+    thr=   0.516    FPR=0.222   TPR=0.636
+    thr=   0.464    FPR=0.333   TPR=0.636
+    thr=   0.414    FPR=0.444   TPR=0.636
+    thr=   0.395    FPR=0.444   TPR=0.818
+    thr=   0.334    FPR=0.444   TPR=1.000
+    thr=   0.131    FPR=0.556   TPR=1.000
+    thr=   0.030    FPR=0.667   TPR=1.000
+    thr=  -0.036    FPR=0.778   TPR=1.000
+    thr=  -0.116    FPR=0.889   TPR=1.000
+    thr=  -0.543    FPR=1.000   TPR=1.000
+    thr=    -inf    FPR=1.000   TPR=1.000
+
+  ASCII ROC plot:
+  TPR=1.00 |                      *    *     *    *     *    *|
+  TPR=0.95 |                                              .   |
+  TPR=0.90 |                                            .     |
+  TPR=0.86 |                                          .       |
+  TPR=0.81 |                      *                .          |
+  TPR=0.76 |                                     .            |
+  TPR=0.71 |                                   .              |
+  TPR=0.67 |                                .                 |
+  TPR=0.62 |     *     *    *     *       .                   |
+  TPR=0.57 |                            .                     |
+  TPR=0.52 |*    *                   .                        |
+  TPR=0.48 |*                      .                          |
+  TPR=0.43 |                     .                            |
+  TPR=0.38 |                  .                               |
+  TPR=0.33 |                .                                 |
+  TPR=0.29 |              .                                   |
+  TPR=0.24 |           .                                      |
+  TPR=0.19 |*        .                                        |
+  TPR=0.14 |       .                                          |
+  TPR=0.10 |*   .                                             |
+  TPR=0.05 |  .                                               |
+  TPR=0.00 |*                                                 |
+           +--------------------------------------------------+
+            0.0                                            1.0  FPR
+
+==============================================================================
+SCORE: combined = gap_pp + 100*rho
+==============================================================================
+  AUC = 1.0000    95% CI (bootstrap, 10000) = [1.0000, 1.0000]
+  Youden-optimal threshold: combined = gap_pp + 100*rho >= 93.400
+     -> TPR = 1.000   FPR = 0.000   J = 1.000
+  Classifier verdict: EXCELLENT (AUC > 0.95)
+
+  ROC curve (FPR, TPR) sweep (threshold descending):
+    thr=    +inf    FPR=0.000   TPR=0.000
+    thr= 181.200    FPR=0.000   TPR=0.091
+    thr= 174.500    FPR=0.000   TPR=0.182
+    thr= 174.300    FPR=0.000   TPR=0.273
+    thr= 171.200    FPR=0.000   TPR=0.364
+    thr= 152.200    FPR=0.000   TPR=0.455
+    thr= 152.000    FPR=0.000   TPR=0.545
+    thr= 132.800    FPR=0.000   TPR=0.636
+    thr= 127.600    FPR=0.000   TPR=0.727
+    thr= 119.500    FPR=0.000   TPR=0.818
+    thr= 113.400    FPR=0.000   TPR=0.909
+    thr=  93.400    FPR=0.000   TPR=1.000
+    thr=  79.000    FPR=0.111   TPR=1.000
+    thr=  64.900    FPR=0.222   TPR=1.000
+    thr=  57.800    FPR=0.333   TPR=1.000
+    thr=  46.400    FPR=0.444   TPR=1.000
+    thr=  23.000    FPR=0.556   TPR=1.000
+    thr=  21.400    FPR=0.667   TPR=1.000
+    thr=  15.100    FPR=0.778   TPR=1.000
+    thr=  13.100    FPR=0.889   TPR=1.000
+    thr= -54.300    FPR=1.000   TPR=1.000
+    thr=    -inf    FPR=1.000   TPR=1.000
+
+  ASCII ROC plot:
+  TPR=1.00 |*    *     *    *     *    *     *    *     *    *|
+  TPR=0.95 |                                              .   |
+  TPR=0.90 |*                                           .     |
+  TPR=0.86 |                                          .       |
+  TPR=0.81 |*                                      .          |
+  TPR=0.76 |                                     .            |
+  TPR=0.71 |*                                  .              |
+  TPR=0.67 |                                .                 |
+  TPR=0.62 |*                             .                   |
+  TPR=0.57 |                            .                     |
+  TPR=0.52 |*                        .                        |
+  TPR=0.48 |*                      .                          |
+  TPR=0.43 |                     .                            |
+  TPR=0.38 |*                 .                               |
+  TPR=0.33 |                .                                 |
+  TPR=0.29 |*             .                                   |
+  TPR=0.24 |           .                                      |
+  TPR=0.19 |*        .                                        |
+  TPR=0.14 |       .                                          |
+  TPR=0.10 |*   .                                             |
+  TPR=0.05 |  .                                               |
+  TPR=0.00 |*                                                 |
+           +--------------------------------------------------+
+            0.0                                            1.0  FPR
+
+==============================================================================
+COMPARISON: Youden-optimal gap vs empirical R178 threshold +60 pp
+==============================================================================
+  Empirical R178 cutoff: gap >= +60.0 pp
+    TP = 11/11    FP = 0/9
+    TPR = 1.000    FPR = 0.000    J = 1.000
+  Missed positives (gap < +60.0):
+  False positives (label=0 but gap >= +60.0):
+    (none)
+
+
+==============================================================================
+CAVEATS
+==============================================================================
+  1. Small N: 11 positives + 9 negatives (= 20 events) is small for
+     ROC. Bootstrap CIs are wide and depend on the resampled support.
+  2. Class imbalance: positives outnumber negatives slightly; the
+     stratified bootstrap (resample within each class) is the correct
+     procedure here, but DeLong would be tighter at small N.
+  3. The 'rho' Spearman value can attain negative values for some
+     negatives (R178 anti-profile signature) but for genetic-continuity
+     events it drifts mildly positive, so 'rho >= +0.5' alone is a
+     less specific classifier than 'gap >= +60pp'.
+  4. We use the SEM-FAIR LENIENT gap from each source file (the
+     honest figure preferred in R178 et seq.).  Switching to ANY-MATCH
+     lenient or STRICT would shift the absolute thresholds but not
+     the ranking, hence not the AUC, at first order.
+  5. R211/R212/R213 are intra-family weak Type-E events: their RAW
+     (PSA-cognate-inflated) gap is used.  ADJUSTED rates would push
+     R211, R212 nearer the positive boundary (R212 ADJ gap = +60pp).
+  6. R254 is methodologically the cleanest negative-control pair
+     (OE->ModE and Lat->Ita on a 7-domain gradient).  Their gaps
+     (+25.0 and +16.4 pp) sit on the high side of the negative
+     distribution, which is why a Youden-optimal threshold above
+     +26 pp separates them cleanly from the positive distribution.
+
+==============================================================================
+END R256
+==============================================================================
