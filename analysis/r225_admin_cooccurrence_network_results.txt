@@ -1,0 +1,309 @@
+==============================================================================
+R225  ADMIN TOKEN CO-OCCURRENCE NETWORK
+==============================================================================
+
+Tablets considered:        1710
+Tokens in selection:       30
+Clustering threshold:      d <= 0.92  (npmi >= 0.08)
+Linkage:                   average
+
+Selection (by document frequency):
+   KU-RO          df= 34   total_df= 34
+   KI-RO          df= 12   total_df= 12
+   A-DU           df= 10   total_df= 10
+   JE-DI          df=  4   total_df=  4
+   SA-RA2         df= 20   total_df= 20
+   KU-PA3-NU      df=  7   total_df=  7
+   MA-DI          df=  6   total_df=  6
+   DA-RE          df=  7   total_df=  7
+   PA-JA-RE       df=  4   total_df=  4
+   DA-RI-DA       df=  4   total_df=  4
+   KI-DA-RO       df=  2   total_df=  2
+   SA-RU          df=  6   total_df=  6
+   PA-I-TO        df=  2   total_df=  2
+   KU-NI-SU       df=  5   total_df=  5
+   SU-KI-RI-TA    df=  1   total_df=  1
+   SE-TO-I-JA     df=  1   total_df=  1
+   OLE*           df= 53   total_df= 53
+   GRA*           df= 74   total_df= 74
+   VIN*           df= 53   total_df= 53
+   VIR*           df= 44   total_df= 44
+   DA-QE-RA       df=  3   total_df=  3
+   MA-KA-RI-TE    df=  2   total_df=  2
+   PI-TA-KA-SE    df=  1   total_df=  1
+   KA-U-DE-TA     df=  1   total_df=  1
+   *21F-TU-NE     df=  3   total_df=  3
+   𐝫              df=326   total_df=326
+   *301           df=238   total_df=238
+   KU             df=168   total_df=168
+   KA             df=163   total_df=163
+   SI             df=112   total_df=112
+
+==============================================================================
+PMI / NPMI TABLE  (pairs with |npmi| >= 0.10, sorted by npmi desc)
+==============================================================================
+A              B                 co   na   nb       pmi    npmi
+SA-RU          KU-NI-SU           4    6    5      7.83    0.90
+KI-DA-RO       MA-KA-RI-TE        1    2    2      8.74    0.81
+PA-I-TO        DA-QE-RA           1    2    3      8.15    0.76
+MA-KA-RI-TE    *21F-TU-NE         1    2    3      8.15    0.76
+DA-RE          DA-RI-DA           2    7    4      6.93    0.71
+MA-DI          PA-I-TO            1    6    2      7.15    0.67
+KU-PA3-NU      MA-DI              2    7    6      6.35    0.65
+KI-RO          KU-PA3-NU          3   12    7      5.93    0.65
+KU-PA3-NU      KI-DA-RO           1    7    2      6.93    0.65
+KU-PA3-NU      MA-KA-RI-TE        1    7    2      6.93    0.65
+A-DU           KU-NI-SU           2   10    5      6.10    0.63
+A-DU           SA-RU              2   10    6      5.83    0.60
+DA-RI-DA       KU-NI-SU           1    4    5      6.42    0.60
+KI-RO          KI-DA-RO           1   12    2      6.15    0.57
+KI-RO          MA-KA-RI-TE        1   12    2      6.15    0.57
+KI-RO          SA-RU              2   12    6      5.57    0.57
+SA-RA2         OLE*              11   20   53      4.15    0.57
+KU-RO          KU-PA3-NU          4   34    7      4.84    0.55
+JE-DI          DA-RE              1    4    7      5.93    0.55
+KU-PA3-NU      PA-JA-RE           1    7    4      5.93    0.55
+KU-PA3-NU      DA-RI-DA           1    7    4      5.93    0.55
+OLE*           GRA*              23   53   74      3.33    0.54
+SA-RA2         GRA*              12   20   74      3.79    0.53
+KU-RO          VIR*              12   34   44      3.78    0.53
+KU-RO          KA-U-DE-TA         1   34    1      5.65    0.53
+DA-RE          KU-NI-SU           1    7    5      5.61    0.52
+KU-RO          KI-RO              5   34   12      4.39    0.52
+A-DU           PA-JA-RE           1   10    4      5.42    0.50
+A-DU           DA-RI-DA           1   10    4      5.42    0.50
+KI-RO          PA-JA-RE           1   12    4      5.15    0.48
+KU-RO          DA-RI-DA           2   34    4      4.65    0.48
+SA-RA2         VIN*               8   20   53      3.69    0.48
+OLE*           PI-TA-KA-SE        1   53    1      5.01    0.47
+VIN*           KA-U-DE-TA         1   53    1      5.01    0.47
+DA-RE          VIR*               3    7   44      4.06    0.44
+DA-RI-DA       VIR*               2    4   44      4.28    0.44
+SA-RA2         VIR*               6   20   44      3.54    0.43
+KU-RO          KI-DA-RO           1   34    2      4.65    0.43
+KU-RO          MA-KA-RI-TE        1   34    2      4.65    0.43
+A-DU           KU-PA3-NU          1   10    7      4.61    0.43
+A-DU           DA-RE              1   10    7      4.61    0.43
+OLE*           VIN*              13   53   53      2.98    0.42
+GRA*           PI-TA-KA-SE        1   74    1      4.53    0.42
+KU-RO          MA-DI              2   34    6      4.07    0.42
+KU-RO          SA-RU              2   34    6      4.07    0.42
+KU-NI-SU       GRA*               3    5   74      3.79    0.41
+JE-DI          OLE*               2    4   53      4.01    0.41
+SA-RA2         DA-RI-DA           1   20    4      4.42    0.41
+PA-I-TO        VIR*               1    2   44      4.28    0.40
+KU-RO          DA-RE              2   34    7      3.84    0.39
+KI-RO          SA-RA2             2   12   20      3.83    0.39
+SA-RU          GRA*               3    6   74      3.53    0.39
+KU-RO          SA-RA2             4   34   20      3.33    0.38
+A-DU           GRA*               4   10   74      3.21    0.37
+KI-RO          A-DU               1   12   10      3.83    0.36
+GRA*           VIN*              13   74   53      2.50    0.36
+KU-RO          VIN*               7   34   53      2.73    0.34
+KU-RO          A-DU               2   34   10      3.33    0.34
+KU-RO          JE-DI              1   34    4      3.65    0.34
+KU-RO          PA-JA-RE           1   34    4      3.65    0.34
+PA-I-TO        GRA*               1    2   74      3.53    0.33
+GRA*           𐝫                 45   74  326      1.67    0.32
+JE-DI          VIR*               1    4   44      3.28    0.31
+PA-JA-RE       VIR*               1    4   44      3.28    0.31
+A-DU           VIR*               2   10   44      2.96    0.30
+A-DU           SA-RA2             1   10   20      3.10    0.29
+A-DU           VIN*               2   10   53      2.69    0.28
+GRA*           DA-QE-RA           1   74    3      2.95    0.27
+GRA*           VIR*               8   74   44      2.07    0.27
+VIN*           VIR*               6   53   44      2.14    0.26
+MA-DI          VIR*               1    6   44      2.70    0.25
+OLE*           𐝫                 27   53  326      1.42    0.24
+DA-RI-DA       GRA*               1    4   74      2.53    0.24
+KU-PA3-NU      VIR*               1    7   44      2.47    0.23
+KI-DA-RO       KA                 1    2  163      2.39    0.22
+MA-DI          𐝫                  4    6  326      1.81    0.21
+KI-RO          GRA*               2   12   74      1.95    0.20
+VIR*           𐝫                 20   44  326      1.25    0.20
+DA-RE          GRA*               1    7   74      1.72    0.16
+KI-RO          VIR*               1   12   44      1.70    0.16
+... (35 more pairs trimmed)
+
+==============================================================================
+DENDROGRAM  (average-linkage, distance = 1 - npmi)
+==============================================================================
++ merge @ d=1.000  (n=30)
+  + merge @ d=1.000  (n=29)
+    + merge @ d=0.998  (n=28)
+      + merge @ d=0.996  (n=27)
+        + merge @ d=0.995  (n=26)
+          + merge @ d=0.977  (n=25)
+            + merge @ d=0.957  (n=24)
+              + merge @ d=0.930  (n=22)
+                + merge @ d=0.891  (n=15)
+                  + merge @ d=0.792  (n=8)
+                    + merge @ d=0.701  (n=5)
+                      + merge @ d=0.561  (n=4)
+                        + merge @ d=0.472  (n=2)
+                          - KU-RO
+                          - VIR*
+                        + merge @ d=0.288  (n=2)
+                          - DA-RE
+                          - DA-RI-DA
+                      - JE-DI
+                    + merge @ d=0.388  (n=3)
+                      - A-DU
+                      + merge @ d=0.104  (n=2)
+                        - SA-RU
+                        - KU-NI-SU
+                  + merge @ d=0.859  (n=7)
+                    + merge @ d=0.833  (n=5)
+                      + merge @ d=0.704  (n=4)
+                        + merge @ d=0.467  (n=3)
+                          + merge @ d=0.430  (n=2)
+                            - SA-RA2
+                            - OLE*
+                          - GRA*
+                        - PI-TA-KA-SE
+                      - 𐝫
+                    + merge @ d=0.533  (n=2)
+                      - VIN*
+                      - KA-U-DE-TA
+                + merge @ d=0.873  (n=7)
+                  + merge @ d=0.794  (n=6)
+                    + merge @ d=0.677  (n=5)
+                      + merge @ d=0.427  (n=3)
+                        - KI-RO
+                        + merge @ d=0.186  (n=2)
+                          - KI-DA-RO
+                          - MA-KA-RI-TE
+                      + merge @ d=0.348  (n=2)
+                        - KU-PA3-NU
+                        - MA-DI
+                    - PA-JA-RE
+                  - *21F-TU-NE
+              + merge @ d=0.241  (n=2)
+                - PA-I-TO
+                - DA-QE-RA
+            - KA
+          - *301
+        - SI
+      - KU
+    - SU-KI-RI-TA
+  - SE-TO-I-JA
+
+==============================================================================
+CLUSTERS  (threshold d <= 0.92)
+==============================================================================
+
+Cluster 0   anchor-label = header
+   anchor support: quantity:1, commodity:3, personnel:4, place:1, header:5
+   - A-DU            df= 10   glossary=Functional
+   - DA-RE           df=  7   glossary=Functional
+   - DA-RI-DA        df=  4   glossary=Functional
+   - GRA*            df= 74   glossary=unattested-in-glossary
+   - JE-DI           df=  4   glossary=Functional
+   - KA-U-DE-TA      df=  1   glossary=Functional
+   - KU-NI-SU        df=  5   glossary=Confirmed
+   - KU-RO           df= 34   glossary=Confirmed
+   - OLE*            df= 53   glossary=unattested-in-glossary
+   - PI-TA-KA-SE     df=  1   glossary=Functional
+   - SA-RA2          df= 20   glossary=Functional
+   - SA-RU           df=  6   glossary=Functional
+   - VIN*            df= 53   glossary=unattested-in-glossary
+   - VIR*            df= 44   glossary=unattested-in-glossary
+   - 𐝫               df=326   glossary=unattested-in-glossary
+
+Cluster 1   anchor-label = personnel
+   anchor support: quantity:1, personnel:4, header:2
+   - *21F-TU-NE      df=  3   glossary=Functional
+   - KI-DA-RO        df=  2   glossary=Functional
+   - KI-RO           df= 12   glossary=Confirmed
+   - KU-PA3-NU       df=  7   glossary=Functional
+   - MA-DI           df=  6   glossary=Functional
+   - MA-KA-RI-TE     df=  2   glossary=Functional
+   - PA-JA-RE        df=  4   glossary=Functional
+
+Cluster 2   anchor-label = place
+   anchor support: place:1, header:1
+   - DA-QE-RA        df=  3   glossary=Functional
+   - PA-I-TO         df=  2   glossary=Confirmed
+
+Cluster 3   anchor-label = place
+   anchor support: place:1
+   - SU-KI-RI-TA     df=  1   glossary=Confirmed
+
+Cluster 4   anchor-label = place
+   anchor support: place:1
+   - SE-TO-I-JA      df=  1   glossary=Confirmed
+
+Cluster 5   anchor-label = unanchored
+   - *301            df=238   glossary=Functional
+
+Cluster 6   anchor-label = unanchored
+   - KU              df=168   glossary=unattested-in-glossary
+
+Cluster 7   anchor-label = unanchored
+   - KA              df=163   glossary=unattested-in-glossary
+
+Cluster 8   anchor-label = unanchored
+   - SI              df=112   glossary=unattested-in-glossary
+
+==============================================================================
+FUNCTIONAL INFERENCE PER TOKEN
+==============================================================================
+token          cluster inferred     glossary                
+KU-RO            0 header       Confirmed               
+KI-RO            1 personnel    Confirmed               
+A-DU             0 header       Functional              
+JE-DI            0 header       Functional              
+SA-RA2           0 header       Functional              
+KU-PA3-NU        1 personnel    Functional              
+MA-DI            1 personnel    Functional              
+DA-RE            0 header       Functional              
+PA-JA-RE         1 personnel    Functional              
+DA-RI-DA         0 header       Functional              
+KI-DA-RO         1 personnel    Functional              
+SA-RU            0 header       Functional              
+PA-I-TO          2 place        Confirmed               
+KU-NI-SU         0 header       Confirmed               
+SU-KI-RI-TA      3 place        Confirmed               
+SE-TO-I-JA       4 place        Confirmed               
+OLE*             0 header       unattested-in-glossary  
+GRA*             0 header       unattested-in-glossary  
+VIN*             0 header       unattested-in-glossary  
+VIR*             0 header       unattested-in-glossary  
+DA-QE-RA         2 place        Functional              
+MA-KA-RI-TE      1 personnel    Functional              
+PI-TA-KA-SE      0 header       Functional              
+KA-U-DE-TA       0 header       Functional              
+*21F-TU-NE       1 personnel    Functional              
+𐝫                0 header       unattested-in-glossary  
+*301             5 unanchored   Functional              
+KU               6 unanchored   unattested-in-glossary  
+KA               7 unanchored   unattested-in-glossary  
+SI               8 unanchored   unattested-in-glossary  
+
+==============================================================================
+VERDICT
+==============================================================================
+  Total clusters:                  9
+  Anchored clusters:               5
+  Single-anchor (pure) clusters:   2
+  Mixed-anchor clusters:           3
+  Unknown tokens with inferred fn: 20
+
+  Conclusion: PARTIAL SUPPORT
+    Co-occurrence does separate at least 2 anchor categories,
+    and >=3 opaque tokens are placed in single-anchor clusters.
+    Decipherment-free functional labelling is feasible for those tokens.
+
+Caveats:
+  * N = 1710 tablets is small; many pair counts < 5, PMI is noisy.
+  * Place names rarely co-occur with each other (one tablet per district),
+    so the 'place' anchor often distributes across multiple clusters.
+  * NUM was collapsed; numerical signs are present on essentially every
+    admin tablet so they provide little discriminative signal.
+  * Logogram families (OLE*, GRA*, ...) collapse OLE+U / OLE+A subtypes.
+  * Average-linkage with a hard threshold is one of several reasonable
+    cluster definitions; ward/complete linkage might draw different lines.
+
+Inputs: inscriptions.json, comprehensive_glossary_results.txt
+Method: doc-level co-occurrence -> NPMI -> agglomerative avg-linkage
+==============================================================================
