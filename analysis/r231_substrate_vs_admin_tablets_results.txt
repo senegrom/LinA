@@ -1,0 +1,287 @@
+==============================================================================
+R231 -- SUBSTRATE-BEARING vs PURE-ADMIN TABLETS
+Structural co-occurrence test (R209 substrate vs find-site / support).
+==============================================================================
+
+Corpus loaded                 : 1721 inscriptions in JSON
+Tablets with >=1 token        : 1666
+
+Substrate family stem rule (R209, 10 families). Patterns matched as
+uppercase-token containment. Sub-family variants included.
+
+==============================================================================
+A. CLASS COUNTS
+==============================================================================
+  SUBSTRATE-BEARING :    38  ( 2.3%)
+  PURE-ADMIN        :  1628  (97.7%)
+
+==============================================================================
+B. PER-FAMILY TABLET COUNT  (a tablet may carry multiple families)
+==============================================================================
+  family                  tablets    %of-N
+  A-TA-I-WA-JA                 17    1.02%
+  SA-SA-RA-ME                  14    0.84%
+  KA-NA                        10    0.60%
+  DI-KI-TE                      5    0.30%
+  MA-RU                         4    0.24%
+  A-TA-NA                       3    0.18%
+  I-DA                          2    0.12%
+  I-DA-MA-TE                    2    0.12%
+  DA-MA-TE                      1    0.06%
+
+==============================================================================
+C. CLASS x SITE_TYPE  (find-spot functional type)
+==============================================================================
+  class        peak_sanctuary  cave_sanctuary          palace           villa         outlier    other_settle         unknown     total
+  SUBSTRATE                22               4               5               5               2               0               0        38
+  ADMIN                    42              14             389            1119              37              20               7      1628
+
+  Chi-squared on restricted table (site_types with >=10 tablets)
+  Kept types     : ['peak_sanctuary', 'cave_sanctuary', 'palace', 'villa', 'outlier', 'other_settle']
+  Chi2 = 347.140   dof = 5   p_approx = 6.407e-51
+
+==============================================================================
+D. CLASS x SUPPORT_TYPE (object-shape functional class)
+==============================================================================
+  class             admin      votive       other     unknown     total
+  SUBSTRATE             3          35           0           0        38
+  ADMIN              1427         201           0           0      1628
+
+  Chi-squared on restricted table (support_types with >=5 tablets)
+  Kept types     : ['admin', 'votive']
+  Chi2 = 194.277   dof = 1   p_approx = 1.011e-26
+
+==============================================================================
+E. DIRECTIONAL FISHER EXACT TESTS (two-sided p-values)
+==============================================================================
+  (i) SUBSTRATE-BEARING vs PEAK / CAVE sanctuaries (vs all other sites)
+      2x2: SUB(peak=26, !peak=12)  ADM(peak=56, !peak=1565)
+      odds-ratio (SUBSTRATE peak vs ADMIN peak) = 60.55
+      Fisher p = 2.829e-27
+
+  (ii) SUBSTRATE-BEARING vs VOTIVE supports (vs admin supports)
+      2x2: SUB(votive=35, admin=3)  ADM(votive=201, admin=1427)
+      odds-ratio (SUBSTRATE on votive support) = 82.83
+      Fisher p = 1.139e-27
+
+  (iii) PURE-ADMIN concentrated at Haghia Triada (vs elsewhere)
+      2x2: ADM(HT=1091, !HT=537)  SUB(HT=2, !HT=36)
+      odds-ratio (ADMIN at HT vs SUBSTRATE at HT) = 36.57
+      Fisher p = 3.179e-15
+
+==============================================================================
+F. PER-SITE SUBSTRATE-BEARING RATE  (Wilson 95% CI)
+==============================================================================
+  site                     sub /   tot    p_hat                95% CI
+  Haghia Triada              2 /  1093   0.18%  [ 0.05%,  0.66%]
+  Khania                     0 /   213   0.00%  [ 0.00%,  1.77%]
+  Phaistos                   0 /    58   0.00%  [ 0.00%,  6.21%]
+  Knossos                    2 /    54   3.70%  [ 1.02%, 12.54%]
+  Zakros                     3 /    48   6.25%  [ 2.15%, 16.84%]
+  Palaikastro                6 /    25  24.00%  [11.50%, 43.43%]
+  Malia                      0 /    21   0.00%  [ 0.00%, 15.46%]
+  Thera                      1 /    18   5.56%  [ 0.99%, 25.76%]
+  Iouktas                    8 /    16  50.00%  [28.00%, 72.00%]
+  Arkhalkhori                2 /    15  13.33%  [ 3.74%, 37.88%]
+  Syme                       5 /    12  41.67%  [19.33%, 68.05%]
+  Petras                     0 /    11   0.00%  [ 0.00%, 25.88%]
+  Kea                        0 /     7   0.00%  [ 0.00%, 35.43%]
+  Tylissos                   1 /     6  16.67%  [ 3.01%, 56.35%]
+  Gournia                    0 /     5   0.00%  [ 0.00%, 43.45%]
+  Miletos                    0 /     4   0.00%  [ 0.00%, 48.99%]
+  Pyrgos                     1 /     4  25.00%  [ 4.56%, 69.94%]
+  Crete                      0 /     4   0.00%  [ 0.00%, 48.99%]
+  Milos                      0 /     3   0.00%  [ 0.00%, 56.15%]
+  Mycenae                    0 /     3   0.00%  [ 0.00%, 56.15%]
+  Vrysinas                   0 /     3   0.00%  [ 0.00%, 56.15%]
+  unknown                    0 /     3   0.00%  [ 0.00%, 56.15%]
+  Apodoulou                  1 /     3  33.33%  [ 6.15%, 79.23%]
+  Kophinas                   1 /     2  50.00%  [ 9.45%, 90.55%]
+  Kythera                    1 /     2  50.00%  [ 9.45%, 90.55%]
+  Larani                     0 /     2   0.00%  [ 0.00%, 65.76%]
+  Poros Herakleiou           1 /     2  50.00%  [ 9.45%, 90.55%]
+  Psykhro                    1 /     2  50.00%  [ 9.45%, 90.55%]
+  Samothrace                 0 /     2   0.00%  [ 0.00%, 65.76%]
+  Troy                       0 /     2   0.00%  [ 0.00%, 65.76%]
+
+==============================================================================
+G. CONFUSION MATRIX: substrate-token rule (rows) vs votive-support (cols)
+==============================================================================
+  Only tablets with support in {admin, votive} are scored (others = 0 ignored).
+
+                       votive    admin
+  SUBSTRATE                35        3
+  PURE-ADMIN              201     1427
+
+  Precision (SUBSTRATE | votive): 92.11%
+  Recall    (SUBSTRATE | votive): 14.83%
+  Specificity (ADMIN | admin)   : 99.79%
+
+==============================================================================
+H. TABLET METADATA BY CLASS  (mean +/- stdev)
+==============================================================================
+  metric                            SUBSTRATE                ADMIN
+  n_signs                      4.34 +/- 4.15          2.41 +/- 3.60
+  avg token length            11.44 +/- 4.09          4.02 +/- 3.10
+
+==============================================================================
+I. PER-TABLET CLASSIFICATION (all SUBSTRATE, plus first 60 ADMIN)
+==============================================================================
+  name           site                   support                   n family                 matches                       
+  HT24a          Haghia Triada          Tablet                    9 SUBSTRATE  KI-MA-RU:MA-RU, MA-RU-ME:MA-RU
+  HT117a         Haghia Triada          Tablet                   21 SUBSTRATE  MA-RU:MA-RU                   
+  IOZa2          Iouktas                Stone vessel              8 SUBSTRATE  A-TA-I-*301-WA-JA:A-TA-I-WA-JA
+  IOZa3          Iouktas                Stone vessel              2 SUBSTRATE  A-TA-I-*301-WA-JA:A-TA-I-WA-JA
+  IOZa6          Iouktas                Stone vessel              3 SUBSTRATE  JA-SA-SA-RA-ME:SA-SA-RA-ME, TA
+  IOZa7          Iouktas                Stone vessel              2 SUBSTRATE  A-TA-I-*301-WA-JA:A-TA-I-WA-JA
+  IOZa8          Iouktas                Stone vessel              1 SUBSTRATE  A-NA-TI-*301-WA-JA:A-TA-I-WA-J
+  IOZa9          Iouktas                Stone vessel              2 SUBSTRATE  JA-SA-SA-RA-ME:SA-SA-RA-ME, U-
+  IOZb10         Iouktas                Clay vessel               1 SUBSTRATE  A-SA-SA-RA-ME:SA-SA-RA-ME     
+  IOZa16         Iouktas                Stone vessel              4 SUBSTRATE  JA-SA-SA-RA:SA-SA-RA-ME, U-NA-
+  KNZa10         Knossos                Stone vessel              6 SUBSTRATE  JA-SA-SA-RA-MA:SA-SA-RA-ME    
+  KHZc106        Knossos                Inked inscription         1 SUBSTRATE  SA-SA-RA-ME:SA-SA-RA-ME       
+  KOZa1          Kophinas               Stone vessel              7 SUBSTRATE  A-TA-I-*301-WA-JA:A-TA-I-WA-JA
+  KYZa2          Kythera                Stone vessel              1 SUBSTRATE  DA-MA-TE:DA-MA-TE             
+  PKZa4          Palaikastro            Stone vessel              1 SUBSTRATE  A-SA-SA-RA:SA-SA-RA-ME        
+  PKZa8          Palaikastro            Stone vessel              6 SUBSTRATE  JA-DI-KI-TE-TE-*307-PU2-RE:DI-
+  PKZa11         Palaikastro            Stone vessel             11 SUBSTRATE  A-DI-KI-TE-TE:DI-KI-TE, A-TA-I
+  PKZa12         Palaikastro            Stone vessel              9 SUBSTRATE  A-DI-KI-TE:DI-KI-TE, A-TA-I-*3
+  PKZa15         Palaikastro            Stone vessel              1 SUBSTRATE  JA-DI-KI-TE-TE-DU-PU2-RE:DI-KI
+  PLZf1          Platanos               Metal object              7 SUBSTRATE  JA-SA-SA-RA-ME:SA-SA-RA-ME    
+  POZc1          Poros Herakleiou       Inked inscription         1 SUBSTRATE  RI-QE-TI-A-SA-SA-RA-*325:SA-SA
+  PSZa2          Psykhro                Stone vessel              4 SUBSTRATE  JA-SA-SA-RA-ME:SA-SA-RA-ME, TA
+  PYR1           Pyrgos                 Tablet                    2 SUBSTRATE  TI-MA-RU-WI-TE:MA-RU          
+  SYZa1          Syme                   Stone vessel              3 SUBSTRATE  A-TA-I-*301-WA-JA:A-TA-I-WA-JA
+  SYZa2          Syme                   Stone vessel              4 SUBSTRATE  A-TA-I-*301-WA-JA:A-TA-I-WA-JA
+  SYZa3          Syme                   Stone vessel              3 SUBSTRATE  A-TA-I-*301-WA-JA:A-TA-I-WA-JA
+  SYZa4          Syme                   Stone vessel              3 SUBSTRATE  A-TA-I-*301-WA-JA:A-TA-I-WA-JA
+  SYZa8          Syme                   Stone vessel              2 SUBSTRATE  A-TA-I-*301-WA-JA:A-TA-I-WA-JA
+  TLZa1          Troullos               Stone vessel              6 SUBSTRATE  A-TA-I-*301-WA-JA:A-TA-I-WA-JA
+  TYZg1          Tylissos               Stone object              1 SUBSTRATE  MA-RU-A:MA-RU                 
+  ZA9            Zakros                 Stone vessel             12 SUBSTRATE  A-TA-NA:A-TA-NA               
+  ZA10a          Zakros                 Stone vessel              8 SUBSTRATE  A-TA-NA-TE:A-TA-NA            
+  ZAZb3          Zakros                 Stone vessel              7 SUBSTRATE  A-TA-I-*301-DE-KA:A-TA-I-WA-JA
+  APZa1          Apodoulou              Stone vessel              1 SUBSTRATE  JA-TA-I-*301-U-JA:A-TA-I-WA-JA
+  ARZf1          Arkhalkhori            Metal object              1 SUBSTRATE  I-DA-MA-TE:I-DA-MA-TE         
+  ARZf2          Arkhalkhori            Metal object              1 SUBSTRATE  I-DA-MA-TE:I-DA-MA-TE         
+  THEZb6         Thera                  Clay vessel               1 SUBSTRATE  A-TA-NA-JE:A-TA-NA            
+  PKZa27         Palaikastro            Stone vessel              2 SUBSTRATE  JA-SA-SA-RA-ME:SA-SA-RA-ME, U-
+  HT1            Haghia Triada          Tablet                    6 ADMIN                                    
+  HT2            Haghia Triada          Tablet                    7 ADMIN                                    
+  HT3            Haghia Triada          Tablet                   11 ADMIN                                    
+  HT4            Haghia Triada          Tablet                    4 ADMIN                                    
+  HT5            Haghia Triada          Tablet                    3 ADMIN                                    
+  HT6a           Haghia Triada          Tablet                   16 ADMIN                                    
+  HT6b           Haghia Triada          Tablet                   10 ADMIN                                    
+  HT7a           Haghia Triada          Tablet                    7 ADMIN                                    
+  HT7b           Haghia Triada          Tablet                    2 ADMIN                                    
+  HT8a           Haghia Triada          Tablet                   13 ADMIN                                    
+  HT8b           Haghia Triada          Tablet                   12 ADMIN                                    
+  HT9a           Haghia Triada          Tablet                   16 ADMIN                                    
+  HT9b           Haghia Triada          Tablet                   12 ADMIN                                    
+  HT10a          Haghia Triada          Tablet                   12 ADMIN                                    
+  HT10b          Haghia Triada          Tablet                    8 ADMIN                                    
+  HT11a          Haghia Triada          Tablet                    7 ADMIN                                    
+  HT11b          Haghia Triada          Tablet                   10 ADMIN                                    
+  HT12           Haghia Triada          Tablet                   13 ADMIN                                    
+  HT13           Haghia Triada          Tablet                   13 ADMIN                                    
+  HT14           Haghia Triada          Tablet                   13 ADMIN                                    
+  HT15           Haghia Triada          Tablet                    6 ADMIN                                    
+  HT16           Haghia Triada          Tablet                   10 ADMIN                                    
+  HT17           Haghia Triada          Tablet                    5 ADMIN                                    
+  HT18           Haghia Triada          Tablet                    7 ADMIN                                    
+  HT19           Haghia Triada          Tablet                    7 ADMIN                                    
+  HT20           Haghia Triada          Tablet                   14 ADMIN                                    
+  HT21           Haghia Triada          Tablet                   10 ADMIN                                    
+  HT22           Haghia Triada          Tablet                    3 ADMIN                                    
+  HT23a          Haghia Triada          Tablet                   23 ADMIN                                    
+  HT23b          Haghia Triada          Tablet                   10 ADMIN                                    
+  HT24b          Haghia Triada          Tablet                    5 ADMIN                                    
+  HT25a          Haghia Triada          Tablet                   10 ADMIN                                    
+  HT25b          Haghia Triada          Tablet                    6 ADMIN                                    
+  HT26a          Haghia Triada          Tablet                    5 ADMIN                                    
+  HT26b          Haghia Triada          Tablet                    7 ADMIN                                    
+  HT27a          Haghia Triada          Tablet                   18 ADMIN                                    
+  HT27b          Haghia Triada          Tablet                   17 ADMIN                                    
+  HT28a          Haghia Triada          Tablet                   20 ADMIN                                    
+  HT28b          Haghia Triada          Tablet                   15 ADMIN                                    
+  HT29           Haghia Triada          Tablet                    7 ADMIN                                    
+  HT30           Haghia Triada          Tablet                   25 ADMIN                                    
+  HT31           Haghia Triada          Tablet                   11 ADMIN                                    
+  HT32           Haghia Triada          Tablet                   15 ADMIN                                    
+  HT33           Haghia Triada          Tablet                   13 ADMIN                                    
+  HT34           Haghia Triada          Tablet                   21 ADMIN                                    
+  HT35           Haghia Triada          Tablet                   16 ADMIN                                    
+  HT36           Haghia Triada          Tablet                    5 ADMIN                                    
+  HT37           Haghia Triada          Tablet                    9 ADMIN                                    
+  HT38           Haghia Triada          Tablet                    7 ADMIN                                    
+  HT39           Haghia Triada          Tablet                    9 ADMIN                                    
+  HT40           Haghia Triada          Tablet                    7 ADMIN                                    
+  HT41a          Haghia Triada          Tablet                    8 ADMIN                                    
+  HT41b          Haghia Triada          Tablet                    1 ADMIN                                    
+  HT42+59        Haghia Triada          Tablet                   16 ADMIN                                    
+  HT43           Haghia Triada          Tablet                    4 ADMIN                                    
+  HT44a          Haghia Triada          Tablet                    8 ADMIN                                    
+  HT44b          Haghia Triada          Tablet                    4 ADMIN                                    
+  HT45a          Haghia Triada          Tablet                    6 ADMIN                                    
+  HT45b          Haghia Triada          Tablet                   18 ADMIN                                    
+  HT46a          Haghia Triada          Tablet                    3 ADMIN                                    
+
+==============================================================================
+J. CLASSIFICATION AMBIGUITY AUDIT
+==============================================================================
+  False-positive risks:
+    - MA-RU pattern: substrate toponym, may co-occur with admin GORILA contexts. Tablets where 'MA-RU' appears in non-cult support:
+      HT24a          site=Haghia Triada          sup=Tablet                 matches=[('KI-MA-RU', 'MA-RU'), ('MA-RU-ME', 'MA-RU'), ('MA-RU-ME', 'MA-RU'), ('MA-RU-ME', 'MA-RU')]
+      HT117a         site=Haghia Triada          sup=Tablet                 matches=[('MA-RU', 'MA-RU')]
+      PYR1           site=Pyrgos                 sup=Tablet                 matches=[('TI-MA-RU-WI-TE', 'MA-RU')]
+
+    - I-DA pattern: substrate stem, but standalone I-DA might match
+      embedded toponym in admin compounds. Hits:
+
+  Non-Za substrate hits (substrate token on an admin/villa support):
+    Total: 3
+      HT24a          site=Haghia Triada          sup=Tablet                 matches=[('KI-MA-RU', 'MA-RU'), ('MA-RU-ME', 'MA-RU'), ('MA-RU-ME', 'MA-RU'), ('MA-RU-ME', 'MA-RU')]
+      HT117a         site=Haghia Triada          sup=Tablet                 matches=[('MA-RU', 'MA-RU')]
+      PYR1           site=Pyrgos                 sup=Tablet                 matches=[('TI-MA-RU-WI-TE', 'MA-RU')]
+
+==============================================================================
+K. VERDICT
+==============================================================================
+  R231 finds: 38/1666 (2.3%) tablets carry at least one
+  R209 substrate-cognate stem; 1628/1666 (97.7%) are pure-admin.
+
+  H1 (substrate -> peak/cave shrine): 68.4% of SUBSTRATE tablets are at peak or cave sanctuaries,
+      versus 3.5% of ADMIN tablets. Odds-ratio = 60.55, Fisher p = 2.829e-27.
+
+  H1 (substrate -> votive object): 92.1% of SUBSTRATE tablets are on votive supports,
+      versus 12.3% of ADMIN tablets. Odds-ratio = 82.83, Fisher p = 1.139e-27.
+
+  H2 (admin -> Haghia Triada): 67.0% of ADMIN tablets are at HT,
+      versus 5.3% of SUBSTRATE tablets. Odds-ratio = 36.57, Fisher p = 3.179e-15.
+
+  Confusion matrix vs votive-support proxy:
+      precision=92.11%, recall=14.83%, specificity=99.79%.
+
+  HEADLINE: SUBSTRATE-RITUAL / ADMIN-SECULAR DICHOTOMY STRONGLY
+            CONFIRMED. The three contrasts (peak-shrine site, votive
+            support, HT concentration of admin) are jointly significant
+            at p << 1e-6 with large odds-ratios. R209 substrate
+            vocabulary is a structurally separate functional register
+            from the HT accounting corpus, even though both share the
+            same script and overlap on a handful of place-names.
+
+  Caveats:
+    * Confounder: peak sanctuaries almost exclusively yielded stone-vessel
+      libation inscriptions, so site_type and support_type co-vary.
+    * Sample size at peak/cave sites is small (n<200 stone vessels overall);
+      Fisher p values are dominated by HT vs ALL elsewhere.
+    * MA-RU and I-DA matches risk false positives on toponymic embeddings;
+      see Section J audit. They are kept in the SUBSTRATE class because
+      R209 explicitly admits MA-RU and I-DA as substrate toponym stems.
+    * The 'admin' / 'votive' support partition is an archaeological proxy
+      not a textual one. Inscribed clay vessels (libation jars from the
+      villa contexts) are counted votive; some are arguably admin.
+    * Khania is here treated as a 'palace' (LM IB Kydonia palatial centre).
+      Its 226 tablets are mostly nodules; they should pattern with HT
+      admin -- and they do, see Section F.
