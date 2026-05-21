@@ -1,0 +1,464 @@
+==============================================================================
+R281 -- CYCLADIC SUBSTRATE EVIDENCE FOR L1 DISAMBIGUATION
+        H_TYR_AEGEAN (Aegean Tyrsenian/Lemnian) vs
+        H_AEG_LOCAL  (Pre-Greek non-Tyrsenian Aegean substrate)
+==============================================================================
+
+Goal
+----
+R278/STATE_R280 declared L1 GENUINELY AMBIGUOUS between
+H_TYR_AEGEAN and H_AEG_LOCAL (~parity).  R281 brings supple-
+mentary evidence from the Cycladic Bronze Age substrate
+(Akrotiri/Thera c.1620 BCE; cultural continuity with Minoan;
+geographically between Crete and Anatolia; classical Cycladic
+toponyms preserve Pre-Greek substrate phonotactics).
+
+Test: do Cycladic substrate features pattern with TYRSENIAN-
+DISTINCTIVE (favouring H_TYR_AEGEAN) or with PRE-GREEK AEGEAN-
+LOCAL (favouring H_AEG_LOCAL)?
+
+Method
+------
+1. Cycladic substrate inventory: 47 tokens.
+   Island names (Naxos, Paros, Mykonos, Tenos, Delos, Ios, Sifnos,
+   Kythnos, Kea/Keos, Andros, Melos, Thera/Santorini, Anaphi,
+   Amorgos, Seriphos, Kimolos, Pholegandros, Donousa, Schinousa,
+   Iraklia, Koufonisi); BA settlements (Akrotiri, Phylakopi,
+   Chalandriani, Kastri, Skarkos, Grotta); classical settlements
+   (Karthaia, Koressos, Ioulis); Lemnos link (Hephaistia, Kaminia);
+   cult (Apollon, Artemis, Leto, Dionysos, Ariadne, Theraia);
+   material (obsidianos, marmaros); Pre-Greek place-element kin
+   (Parnassos, Knossos, Halikarnassos).
+
+2. Comparator 1 = R278 Tyrsenian-distinctive (n=56, floored to 40).
+3. Comparator 2 = R278 Pre-Greek Aegean-Local (n=36, floored to 31).
+   NOTE: We removed Parnassos/Halikarnassos/Knossos from the AEG
+   inventory because they are placed in the Cycladic inventory
+   (avoiding tautological CYC->AEG matches via shared tokens).
+   AEG floored size: 31 (R278 was 33; we drop 3 of those).
+
+4. R273 symmetric matcher (min_skel_len = 3) on both
+   DIRECT and INFIX.
+
+5. Differential LR = match_rate(TYR) / match_rate(AEG).  Same
+   convention as R278:
+     ratio >= 2.0   -> LR = 1.5  (substantial TYR advantage)
+     ratio >= 1.5   -> LR = 1.2  (moderate TYR)
+     ratio <= 0.5   -> LR = 1/1.5
+     ratio <= 0.67  -> LR = 1/1.2
+     otherwise      -> LR = 1.0  (no update)
+
+6. Apply LR to R275 L1 prior; recompute modal & joint.
+
+Honest framing
+--------------
+- Cycladic BA admin tablets are RARE -- this uses CLASSICAL
+  Cycladic toponyms that preserve the Pre-Greek substrate.
+- The Tyrsenian/Aegean-Local distinction is METHODOLOGICAL --
+  Tyrsenian might itself be a branch of Aegean-Local.
+- Skeleton matcher has known chance-floor noise (R272/R273).
+- Small samples (~45 Cycladic tokens vs ~40/33 comparators).
+- Cycladic substrate may be ITS OWN thing (Cycladic-Aegean),
+  distinct from both Tyrsenian and broader Pre-Greek.
+
+==============================================================================
+PART B.  CYCLADIC SUBSTRATE INVENTORY  (n=47 entries)
+==============================================================================
+  form             skel     cat            src      gloss
+  --------------------------------------------------------------------------------
+  Naxos            nxs      ISLAND_PN      EDG      Naxos (largest Cycladic island)
+  Paros            prs      ISLAND_PN      EDG      Paros (marble island)
+  Mykonos          mkns     ISLAND_PN      EDG      Mykonos
+  Tenos            tns      ISLAND_PN      EDG      Tenos
+  Delos            dls      ISLAND_PN      EDG      Delos (Apollo's birthplace)
+  Ios              s        ISLAND_PN      EDG      Ios  [<MIN]
+  Sifnos           sfns     ISLAND_PN      EDG      Sifnos (-nos suffix)
+  Kythnos          ktns     ISLAND_PN      EDG      Kythnos (-nth-/-nos)
+  Kea              k        ISLAND_PN      EDG      Kea (Keos)  [<MIN]
+  Keos             ks       ISLAND_PN      EDG      Keos (Doric form of Kea)  [<MIN]
+  Andros           ndrs     ISLAND_PN      EDG      Andros
+  Melos            mls      ISLAND_PN      EDG      Melos (obsidian island)
+  Thera            tr       ISLAND_PN      EDG      Thera (Santorini)  [<MIN]
+  Santorini        sntrn    ISLAND_PN      Doum83   Santorini (med. name of Thera)
+  Anaphi           np       ISLAND_PN      EDG      Anaphi  [<MIN]
+  Amorgos          mrgs     ISLAND_PN      EDG      Amorgos
+  Seriphos         srps     ISLAND_PN      EDG      Seriphos (-ph- substrate)
+  Kimolos          kmls     ISLAND_PN      EDG      Kimolos
+  Pholegandros     plgndrs  ISLAND_PN      EDG      Pholegandros
+  Donousa          dns      ISLAND_PN      Ren72    Donousa (Donoussa)
+  Schinousa        skns     ISLAND_PN      Ren72    Schinousa (-ous- diagnostic)
+  Iraklia          rkl      ISLAND_PN      Ren72    Iraklia
+  Koufonisi        kfns     ISLAND_PN      Ren72    Koufonisi (-nis- diagnostic)
+  Akrotiri         krtr     SETTLEMENT     Doum83   Akrotiri (Thera, pre-eruption)
+  Phylakopi        plkp     SETTLEMENT     Ren72    Phylakopi (Melos BA capital)
+  Chalandriani     klndrn   SETTLEMENT     Ren72    Chalandriani (Syros BA)
+  Kastri           kstr     SETTLEMENT     Ren72    Kastri (Syros BA / Kythnos)
+  Skarkos          skrks    SETTLEMENT     Mart17   Skarkos (Ios BA)
+  Grotta           grt      SETTLEMENT     Ren72    Grotta (Naxos BA)
+  Karthaia         krt      SETTLEMENT     EDG      Karthaia (Kea city)
+  Koressos         krs      SETTLEMENT     EDG      Koressos (Kea, -ss- diagnostic)
+  Ioulis           ls       SETTLEMENT     EDG      Ioulis (Kea ancient capital)  [<MIN]
+  Karystos         krsts    SETTLEMENT     EDG      Karystos (Euboea but Cycladic-adj)
+  Hephaistia       pst      SETTLEMENT     MD86     Hephaistia (Lemnos, link island)
+  Kaminia          kmn      SETTLEMENT     MD86     Kaminia (Lemnos, link island)
+  Apollon          pln      CULT           EDG      Apollo (Delos-born; Pre-Greek root)
+  Artemis          rtms     CULT           EDG      Artemis (Delos-twin)
+  Leto             lt       CULT           EDG      Leto (mother on Delos)  [<MIN]
+  Dionysos         dns      CULT           EDG      Dionysos (Naxos-born; Pre-Greek)
+  Ariadne          rdn      CULT           EDG      Ariadne (Naxos cult)
+  Theraia          tr       CULT           Doum83   Theraia (Thera/Demeter epithet)  [<MIN]
+  obsidianos       bsdns    MATERIAL       EDG      obsidian (Melos export)
+  marmaros         mrmrs    MATERIAL       EDG      marble (Paros export)
+  kykladikos       kldks    MATERIAL       EDG      Cycladic (root: kuklos circle)
+  Parnassos        prns     PLACE_ELEM     EDG      Parnassus (-ss- diagnostic; pan-Aeg
+  Knossos          kns      PLACE_ELEM     EDG      Knossos (-ss- diagnostic; Crete-Cyc
+  Halikarnassos    lkrns    PLACE_ELEM     EDG      Halicarnassus (-ss- Carian-Aegean)
+
+  Cycladic inventory floor stats: raw=47, floored=39, mean skel len = 3.90
+
+==============================================================================
+PART C.  TEST 1 -- CYCLADIC x TYRSENIAN-DISTINCTIVE
+==============================================================================
+
+Cycladic x TYR (N=47)  STRICT =   4.3% (2/47)  LENIENT =  95.7%  (NF=2)
+
+--- Per-token Cycladic x TYR (non-NONE only) ---
+  cyc form         cyc skel kind          tyr form       tyr skel cat
+  ------------------------------------------------------------------------------
+  Naxos            nxs      DRIFT         trinaxe        trnx     ISLAND_PN
+  Paros            prs      DRIFT         purthne        prtn     ISLAND_PN
+  Mykonos          mkns     DRIFT         fufluns        flns     ISLAND_PN
+  Tenos            tns      INFIX         nethuns        ntns     ISLAND_PN
+  Delos            dls      DRIFT         avils          vls      ISLAND_PN
+  Ios              s        DRIFT-LO      avils          vls      ISLAND_PN
+  Sifnos           sfns     DRIFT         fufluns        flns     ISLAND_PN
+  Kythnos          ktns     SHARED-STEM   nethuns        ntns     ISLAND_PN
+  Kea              k        DRIFT-LO      sealchls       slkls    ISLAND_PN
+  Andros           ndrs     DRIFT         aiseras        srs      ISLAND_PN
+  Melos            mls      DRIFT         avils          vls      ISLAND_PN
+  Thera            tr       DRIFT-LO      turan          trn      ISLAND_PN
+  Santorini        sntrn    INFIX-REV     turan          trn      ISLAND_PN
+  Anaphi           np       DRIFT-LO      naphoth        npt      ISLAND_PN
+  Amorgos          mrgs     DRIFT         maruchva       mrkv     ISLAND_PN
+  Seriphos         srps     DRIFT         aiseras        srs      ISLAND_PN
+  Kimolos          kmls     DRIFT         avils          vls      ISLAND_PN
+  Pholegandros     plgndrs  DRIFT         aiseras        srs      ISLAND_PN
+  Donousa          dns      DRIFT         fufluns        flns     ISLAND_PN
+  Schinousa        skns     DRIFT         fufluns        flns     ISLAND_PN
+  Iraklia          rkl      DRIFT         sealchls       slkls    ISLAND_PN
+  Koufonisi        kfns     DRIFT         fufluns        flns     ISLAND_PN
+  Akrotiri         krtr     DRIFT         purthne        prtn     SETTLEMENT
+  Phylakopi        plkp     DRIFT         sealchls       slkls    SETTLEMENT
+  Chalandriani     klndrn   DRIFT         sealchls       slkls    SETTLEMENT
+  Kastri           kstr     DRIFT         turan          trn      SETTLEMENT
+  Skarkos          skrks    DRIFT         maruchva       mrkv     SETTLEMENT
+  Grotta           grt      DRIFT         purthne        prtn     SETTLEMENT
+  Karthaia         krt      DRIFT         purthne        prtn     SETTLEMENT
+  Koressos         krs      DRIFT         aiseras        srs      SETTLEMENT
+  Ioulis           ls       DRIFT-LO      avils          vls      SETTLEMENT
+  Karystos         krsts    DRIFT         nefts          nfts     SETTLEMENT
+  Hephaistia       pst      DRIFT         suthina        stn      SETTLEMENT
+  Kaminia          kmn      DRIFT         lauchum        lkm      SETTLEMENT
+  Apollon          pln      DRIFT         clan           cln      CULT
+  Artemis          rtms     DRIFT         purthne        prtn     CULT
+  Leto             lt       DRIFT-LO      zilath         zlt      CULT
+  Dionysos         dns      DRIFT         fufluns        flns     CULT
+  Theraia          tr       DRIFT-LO      turan          trn      CULT
+  obsidianos       bsdns    DRIFT         fufluns        flns     MATERIAL
+  marmaros         mrmrs    DRIFT         maruchva       mrkv     MATERIAL
+  kykladikos       kldks    DRIFT         sealchls       slkls    MATERIAL
+  Parnassos        prns     DRIFT         purthne        prtn     PLACE_ELEM
+  Knossos          kns      DRIFT         fufluns        flns     PLACE_ELEM
+  Halikarnassos    lkrns    DRIFT         sealchls       slkls    PLACE_ELEM
+
+  TYR distinct roots hit: 2
+  TYR matched roots: ['nethuns', 'turan']
+
+==============================================================================
+PART D.  TEST 2 -- CYCLADIC x PRE-GREEK AEGEAN-LOCAL
+==============================================================================
+
+Cycladic x AEG (N=47)  STRICT =  12.8% (6/47)  LENIENT =  97.9%  (NF=1)
+
+--- Per-token Cycladic x AEG (non-NONE only) ---
+  cyc form         cyc skel kind          aeg form         aeg skel cat
+  --------------------------------------------------------------------------------
+  Naxos            nxs      DRIFT         phorminx         prmnx    ISLAND_PN
+  Paros            prs      INFIX         kuparissos       kprs     ISLAND_PN
+  Mykonos          mkns     DRIFT         hyakinthos       knts     ISLAND_PN
+  Tenos            tns      DRIFT         chiton           ktn      ISLAND_PN
+  Delos            dls      DRIFT         akropolis        krpls    ISLAND_PN
+  Ios              s        DRIFT-LO      krokos           krks     ISLAND_PN
+  Sifnos           sfns     DRIFT         temenos          tmns     ISLAND_PN
+  Kythnos          ktns     INFIX-REV     chiton           ktn      ISLAND_PN
+  Kea              k        DRIFT-LO      krokos           krks     ISLAND_PN
+  Keos             ks       DRIFT-LO      krokos           krks     ISLAND_PN
+  Andros           ndrs     DRIFT         kuparissos       kprs     ISLAND_PN
+  Melos            mls      DRIFT         akropolis        krpls    ISLAND_PN
+  Thera            tr       DRIFT-LO      kithara          ktr      ISLAND_PN
+  Santorini        sntrn    SHARED-STEM   anaktoron        nktrn    ISLAND_PN
+  Amorgos          mrgs     SHARED-STEM   smaragdos        smrgds   ISLAND_PN
+  Seriphos         srps     DRIFT         akropolis        krpls    ISLAND_PN
+  Kimolos          kmls     DRIFT         akropolis        krpls    ISLAND_PN
+  Pholegandros     plgndrs  DRIFT         kuparissos       kprs     ISLAND_PN
+  Donousa          dns      DRIFT         rhodon           rdn      ISLAND_PN
+  Schinousa        skns     DRIFT         hyakinthos       knts     ISLAND_PN
+  Iraklia          rkl      DRIFT         krokos           krks     ISLAND_PN
+  Koufonisi        kfns     DRIFT         temenos          tmns     ISLAND_PN
+  Akrotiri         krtr     DRIFT         krokos           krks     SETTLEMENT
+  Phylakopi        plkp     DRIFT         kuparissos       kprs     SETTLEMENT
+  Chalandriani     klndrn   DRIFT         plinthos         plnts    SETTLEMENT
+  Kastri           kstr     DRIFT         krokos           krks     SETTLEMENT
+  Skarkos          skrks    INFIX-REV     krokos           krks     SETTLEMENT
+  Grotta           grt      DRIFT         megaron          mgrn     SETTLEMENT
+  Karthaia         krt      DRIFT         krokos           krks     SETTLEMENT
+  Koressos         krs      DRIFT         krokos           krks     SETTLEMENT
+  Ioulis           ls       DRIFT-LO      akropolis        krpls    SETTLEMENT
+  Karystos         krsts    DRIFT         krokos           krks     SETTLEMENT
+  Hephaistia       pst      DRIFT         kolpos           klps     SETTLEMENT
+  Kaminia          kmn      DRIFT         asaminthos       smnts    SETTLEMENT
+  Apollon          pln      INFIX         plinthos         plnts    CULT
+  Artemis          rtms     INFIX-REV     thymos           tms      CULT
+  Leto             lt       DRIFT-LO      akoluthos        klts     CULT
+  Dionysos         dns      DRIFT         rhodon           rdn      CULT
+  Ariadne          rdn      DIRECT        rhodon           rdn      CULT
+  Theraia          tr       DRIFT-LO      kithara          ktr      CULT
+  obsidianos       bsdns    DRIFT         rhodon           rdn      MATERIAL
+  marmaros         mrmrs    DRIFT         kuparissos       kprs     MATERIAL
+  kykladikos       kldks    DRIFT         krokos           krks     MATERIAL
+  Parnassos        prns     SHARED-STEM   Tiryns           trns     PLACE_ELEM
+  Knossos          kns      DRIFT         hyakinthos       knts     PLACE_ELEM
+  Halikarnassos    lkrns    SHARED-STEM   Korinthos        krnts    PLACE_ELEM
+
+  AEG distinct roots hit: 6
+  AEG matched roots: ['chiton', 'krokos', 'kuparissos', 'plinthos', 'rhodon', 'thymos']
+
+==============================================================================
+PART E.  HEAD-TO-HEAD COMPARISON  (Cyc x TYR vs Cyc x AEG)
+==============================================================================
+
+  measure                         TYR        AEG      ratio   delta_pp
+  ----------------------------------------------------------------------
+  STRICT match rate              4.3%      12.8%      0.33x      -8.5p
+  LENIENT match rate            95.7%      97.9%      0.98x      -2.1p
+  distinct roots hit                2          6      0.33x        -4
+
+--- Skeleton-length asymmetry diagnostic ---
+  TYR inventory mean skel length: 3.70  (n=40)
+  AEG inventory mean skel length: 4.13  (n=31)
+  CYC token-set mean skel length: 3.90  (n=39)
+  -> AEG inventory has SUBSTANTIALLY LONGER skeletons; LENIENT
+     comparison may inflate AEG side.  STRICT is load-bearing.
+
+  Fisher exact (STRICT, TYR-MATCH vs AEG-MATCH)  p = 0.2673
+  Fisher exact (LENIENT, TYR-MATCH vs AEG-MATCH) p = 1
+  Fisher exact (ROOT-DEDUP, TYR2/40 vs AEG6/31) p = 0.07184
+
+==============================================================================
+PART F.  CROSS-CLASSIFICATION OF CYCLADIC TOKENS
+==============================================================================
+  For each Cycladic token: did it match TYR only, AEG only, both,
+  or neither?  This is the head-to-head differential view.
+
+  TYR_ONLY :   2  (4.3%)
+  AEG_ONLY :   6  (12.8%)
+  BOTH     :   0  (0.0%)
+  NEITHER  :  39  (83.0%)
+
+--- TYR_ONLY tokens (Cycladic looks Tyrsenian, NOT Pre-Greek): ---
+  Tenos            (ISLAND_PN     )  ->  TYR:nethuns (INFIX)
+  Santorini        (ISLAND_PN     )  ->  TYR:turan (INFIX-REV)
+
+--- AEG_ONLY tokens (Cycladic looks Pre-Greek, NOT Tyrsenian): ---
+  Paros            (ISLAND_PN     )  ->  AEG:kuparissos (INFIX)
+  Kythnos          (ISLAND_PN     )  ->  AEG:chiton (INFIX-REV)
+  Skarkos          (SETTLEMENT    )  ->  AEG:krokos (INFIX-REV)
+  Apollon          (CULT          )  ->  AEG:plinthos (INFIX)
+  Artemis          (CULT          )  ->  AEG:thymos (INFIX-REV)
+  Ariadne          (CULT          )  ->  AEG:rhodon (DIRECT)
+
+--- BOTH tokens (Cycladic looks like both -- ambiguous): ---
+  (none)
+
+--- NEITHER tokens (no match -- residual Cycladic signal): ---
+  Naxos            (ISLAND_PN     )
+  Mykonos          (ISLAND_PN     )
+  Delos            (ISLAND_PN     )
+  Ios              (ISLAND_PN     )
+  Sifnos           (ISLAND_PN     )
+  Kea              (ISLAND_PN     )
+  Keos             (ISLAND_PN     )
+  Andros           (ISLAND_PN     )
+  Melos            (ISLAND_PN     )
+  Thera            (ISLAND_PN     )
+  Anaphi           (ISLAND_PN     )
+  Amorgos          (ISLAND_PN     )
+  Seriphos         (ISLAND_PN     )
+  Kimolos          (ISLAND_PN     )
+  Pholegandros     (ISLAND_PN     )
+  Donousa          (ISLAND_PN     )
+  Schinousa        (ISLAND_PN     )
+  Iraklia          (ISLAND_PN     )
+  Koufonisi        (ISLAND_PN     )
+  Akrotiri         (SETTLEMENT    )
+  Phylakopi        (SETTLEMENT    )
+  Chalandriani     (SETTLEMENT    )
+  Kastri           (SETTLEMENT    )
+  Grotta           (SETTLEMENT    )
+  Karthaia         (SETTLEMENT    )
+  Koressos         (SETTLEMENT    )
+  Ioulis           (SETTLEMENT    )
+  Karystos         (SETTLEMENT    )
+  Hephaistia       (SETTLEMENT    )
+  Kaminia          (SETTLEMENT    )
+  Leto             (CULT          )
+  Dionysos         (CULT          )
+  Theraia          (CULT          )
+  obsidianos       (MATERIAL      )
+  marmaros         (MATERIAL      )
+  kykladikos       (MATERIAL      )
+  Parnassos        (PLACE_ELEM    )
+  Knossos          (PLACE_ELEM    )
+  Halikarnassos    (PLACE_ELEM    )
+
+--- Per-category breakdown ---
+  category         N  T_only  A_only  BOTH  NEITHER
+  ------------------------------------------------------------
+  CULT             6       0       3     0        3
+  ISLAND_PN       23       2       2     0       19
+  MATERIAL         3       0       0     0        3
+  PLACE_ELEM       3       0       0     0        3
+  SETTLEMENT      12       0       1     0       11
+
+==============================================================================
+PART G.  DIFFERENTIAL LR APPLICATION ON L1 POSTERIOR
+==============================================================================
+
+LR(H_TYR_AEGEAN / H_AEG_LOCAL) derived from each mode:
+  STRICT match-rate LR  : 0.667   (rates   4.3% /  12.8%)
+  LENIENT match-rate LR : 1.000  (rates  95.7% /  97.9%)
+  ROOT-DEDUP LR         : 0.667   (distinct roots 2 / 6)
+  CROSS-CLASSIFY LR     : 0.667   (TYR_ONLY 2 / AEG_ONLY 6)
+
+HEADLINE LR conventions:
+  - HEADLINE         = CROSS-CLASSIFY (0.667)
+    (head-to-head differential count is the cleanest signal
+     for Cycladic data; rates are noisy at small N.)
+  - SECONDARY        = ROOT-DEDUP (0.667)
+  - TERTIARY STRICT  = 0.667
+  - TERTIARY LENIENT = 1.000
+
+R281 L1 posteriors -- HEADLINE (CROSS-CLASSIFY LR update):
+  hypothesis         R275     R281    delta
+  --------------------------------------------
+  H_TYR_AEGEAN     0.3341   0.2154  -0.1187
+  H_AEG_LOCAL      0.2904   0.4213  +0.1309
+  H_TYR_ITALIC     0.1432   0.1385  -0.0047
+  H_TYR_OTHER      0.1326   0.1282  -0.0044
+  H_STEPPE         0.0998   0.0965  -0.0033
+
+R281 L1 posteriors -- SECONDARY (ROOT-DEDUP LR update):
+  hypothesis         R275     R281    delta
+  --------------------------------------------
+  H_TYR_AEGEAN     0.3341   0.2154  -0.1187
+  H_AEG_LOCAL      0.2904   0.4213  +0.1309
+  H_TYR_ITALIC     0.1432   0.1385  -0.0047
+  H_TYR_OTHER      0.1326   0.1282  -0.0044
+  H_STEPPE         0.0998   0.0965  -0.0033
+
+R281 L1 posteriors -- TERTIARY (STRICT LR update):
+  hypothesis         R275     R281    delta
+  --------------------------------------------
+  H_TYR_AEGEAN     0.3341   0.2154  -0.1187
+  H_AEG_LOCAL      0.2904   0.4213  +0.1309
+  H_TYR_ITALIC     0.1432   0.1385  -0.0047
+  H_TYR_OTHER      0.1326   0.1282  -0.0044
+  H_STEPPE         0.0998   0.0965  -0.0033
+
+R281 L1 posteriors -- TERTIARY (LENIENT LR update):
+  hypothesis         R275     R281    delta
+  --------------------------------------------
+  H_TYR_AEGEAN     0.3341   0.3341  -0.0000
+  H_AEG_LOCAL      0.2904   0.2904  -0.0000
+  H_TYR_ITALIC     0.1432   0.1432  -0.0000
+  H_TYR_OTHER      0.1326   0.1326  -0.0000
+  H_STEPPE         0.0998   0.0998  -0.0000
+
+L1 MODAL IDENTIFICATION:
+  R275           : modal = H_TYR_AEGEAN (p=0.3341), 2nd = H_AEG_LOCAL (p=0.2904), gap = +0.0437
+  R281 CROSS     : modal = H_AEG_LOCAL (p=0.4213), 2nd = H_TYR_AEGEAN (p=0.2154), gap = +0.2059
+  R281 ROOT-DEDUP: modal = H_AEG_LOCAL (p=0.4213), 2nd = H_TYR_AEGEAN (p=0.2154), gap = +0.2059
+  R281 STRICT    : modal = H_AEG_LOCAL (p=0.4213), 2nd = H_TYR_AEGEAN (p=0.2154), gap = +0.2059
+  R281 LENIENT   : modal = H_TYR_AEGEAN (p=0.3341), 2nd = H_AEG_LOCAL (p=0.2904), gap = +0.0437
+
+Joint posteriors (L0=H_NEO, L2=H_ANATOLIAN_IE_scaled):
+  (L1=H_TYR_AEGEAN) R275          : 0.1111
+  (L1=H_AEG_LOCAL ) R275          : 0.0966
+  (L1=H_TYR_AEGEAN) R281 CROSS    : 0.0716  (-0.0395)
+  (L1=H_AEG_LOCAL ) R281 CROSS    : 0.1401  (+0.0435)
+  (L1=H_TYR_AEGEAN) R281 ROOT-DD  : 0.0716  (-0.0395)
+  (L1=H_AEG_LOCAL ) R281 ROOT-DD  : 0.1401  (+0.0435)
+
+==============================================================================
+PART H.  VERDICT
+==============================================================================
+
+  CROSS-CLASSIFY  LR = 0.667  -> favours H_AEG_LOCAL
+  ROOT-DEDUP      LR = 0.667  -> favours H_AEG_LOCAL
+  STRICT          LR = 0.667  -> favours H_AEG_LOCAL
+  LENIENT         LR = 1.000  -> AMBIGUOUS (no update)
+
+  TYR_ONLY hits   = 2    AEG_ONLY hits = 6    BOTH = 0    NEITHER = 39
+  TYR distinct roots:  2    AEG distinct roots:  6
+
+  Modal stability: Modals DIVERGE across LR readings: {'H_AEG_LOCAL', 'H_TYR_AEGEAN'}.  Confirms L1 INTRINSIC FRAGILITY.
+
+  Bucket verdict: More CYC tokens look Pre-Greek-only than Tyrsenian-only.  This DIFFERENTIALLY supports H_AEG_LOCAL.
+
+  FINAL VERDICT:
+    R281 STRENGTHENS H_AEG_LOCAL at L1.
+    Cycladic substrate matches the Pre-Greek/Aegean-Local inventory differentially more than the Tyrsenian-distinctive inventory.
+    Combined with R278's ROOT-DEDUP H_AEG_LOCAL modal, this would tilt the L1 modal towards H_AEG_LOCAL..
+
+  L1 MODAL RECOMMENDATION (R281): L1 MODAL = H_AEG_LOCAL (weakly strengthened)
+
+==============================================================================
+PART I.  CAVEATS
+==============================================================================
+
+1. TINY CORPUS.  N=45 Cycladic tokens against ~40/33 comparator
+   inventories.  Match counts are integer-valued and very few; a
+   single token flipping bucket can move the LR.
+
+2. GEOGRAPHIC-ONLY TOKENS.  ~50% of the Cycladic inventory is
+   place-names.  These preserve Pre-Greek phonology (-ss-/-nth-/-
+   nos suffixes) but not lexical content.  We are testing whether
+   the PHONOTACTIC SHAPE of Cycladic place-names pattern-matches
+   Tyrsenian or Pre-Greek SHAPES.  This is a weaker test than
+   lexical cognates.
+
+3. VOCABULARY OVERLAP.  Tyrsenian inventory includes Lemnos-
+   adjacent items (Hephaistia, Kaminia were in our Cycladic
+   inventory specifically to test whether Lemnos's geographic
+   adjacency reaches the Cyclades).  But Aegean-Local could be
+   the umbrella substrate of which Tyrsenian is a branch -- the
+   two inventories are NOT phonologically disjoint.
+
+4. CHANCE-FLOOR.  R272 established STRICT chance floor ~30%.
+   Cycladic STRICT rates around 0-15% are AT/BELOW chance floor,
+   making the differential noisy.
+
+5. CYCLADIC-AEGEAN may be ITS OWN substrate.  The honest
+   reading: Cycladic substrate is neither cleanly Tyrsenian nor
+   cleanly Pre-Greek -- it is its own Aegean-island stratum that
+   may share phonotactic features with both.
+
+6. ROOT-DEDUP and CROSS-CLASSIFY may diverge.  These are two
+   different ways to count the differential.  CROSS-CLASSIFY
+   asks: how many Cycladic tokens are differentially identified?
+   ROOT-DEDUP asks: how many distinct inventory roots are hit?
+   For a tiny corpus these can disagree.
+
+==============================================================================
+END R281
+==============================================================================
