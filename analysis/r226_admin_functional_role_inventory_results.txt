@@ -1,0 +1,580 @@
+==============================================================================
+R226  ADMIN FUNCTIONAL-ROLE INVENTORY  (top-80 admin tokens)
+==============================================================================
+
+Tablets considered:        1710
+Selected admin tokens:     80
+Clustering threshold:      d <= 0.92  (npmi >= 0.08)
+Linkage:                   average
+NPMI distance cache size:  3160
+
+Anchors used:
+   quantity    (3 present)  KI-RO, KU-RO, PO-TO-KU-RO
+   commodity   (8 present)  CYP*, GRA*, OLE*, OLIV*, TELA*, TI*, VIN*, ZE*
+   personnel   (8 present)  DA-RE, DA-RI-DA, KI-DA-RO, KU-PA3-NU, MA-DI, PA-JA-RE, SA-RU, VIR*
+   place       (4 present)  KU-NI-SU, PA-I-TO, SE-TO-I-JA, SU-KI-RI-TA
+   header      (8 present)  *21F-TU-NE, A-DU, DA-QE-RA, JE-DI, KA-U-DE-TA, MA-KA-RI-TE, PI-TA-KA-SE, SA-RA2
+
+==============================================================================
+TOKEN SELECTION  (sorted by document frequency)
+==============================================================================
+   1.  𐝫                df=326  tier=unattested-in-glossary  
+   2.  *301             df=238  tier=Functional              
+   3.  KU               df=168  tier=unattested-in-glossary  
+   4.  KA               df=163  tier=unattested-in-glossary  
+   5.  SI               df=112  tier=unattested-in-glossary  
+   6.  RO               df= 95  tier=unattested-in-glossary  
+   7.  ¹⁄2              df= 79  tier=unattested-in-glossary  
+   8.* GRA*             df= 74  tier=unattested-in-glossary  
+   9.  NI               df= 67  tier=unattested-in-glossary  
+  10.  TE               df= 58  tier=unattested-in-glossary  
+  11.* CYP*             df= 53  tier=unattested-in-glossary  
+  12.* OLE*             df= 53  tier=unattested-in-glossary  
+  13.* VIN*             df= 53  tier=unattested-in-glossary  
+  14.* ZE*              df= 47  tier=unattested-in-glossary  
+  15.  ¹⁄₄              df= 45  tier=unattested-in-glossary  
+  16.* VIR*             df= 44  tier=unattested-in-glossary  
+  17.  I                df= 39  tier=unattested-in-glossary  
+  18.  —                df= 38  tier=unattested-in-glossary  
+  19.* KU-RO            df= 34  tier=Confirmed               
+  20.  TA               df= 29  tier=unattested-in-glossary  
+  21.* TI*              df= 27  tier=unattested-in-glossary  
+  22.  A                df= 24  tier=unattested-in-glossary  
+  23.  *304             df= 22  tier=unattested-in-glossary  
+  24.  ¹⁄₁₆             df= 22  tier=unattested-in-glossary  
+  25.* SA-RA2           df= 20  tier=Functional              
+  26.  ³⁄₄              df= 20  tier=unattested-in-glossary  
+  27.  ¹⁄3              df= 19  tier=unattested-in-glossary  
+  28.  O                df= 17  tier=unattested-in-glossary  
+  29.* OLIV*            df= 17  tier=unattested-in-glossary  
+  30.  PA               df= 16  tier=unattested-in-glossary  
+  31.  ¹⁄₅              df= 16  tier=unattested-in-glossary  
+  32.  ≈ ¹⁄₆            df= 16  tier=unattested-in-glossary  
+  33.  *411-VS          df= 15  tier=unattested-in-glossary  
+  34.  KI               df= 15  tier=unattested-in-glossary  
+  35.  RE               df= 14  tier=unattested-in-glossary  
+  36.  *164             df= 13  tier=unattested-in-glossary  
+  37.  DI               df= 13  tier=unattested-in-glossary  
+  38.  NA               df= 13  tier=unattested-in-glossary  
+  39.* KI-RO            df= 12  tier=Confirmed               
+  40.  *305             df= 11  tier=unattested-in-glossary  
+  41.  A-TA-I-*301-WA-JA df= 11  tier=unattested-in-glossary  
+  42.  TU               df= 11  tier=unattested-in-glossary  
+  43.  *22F             df= 10  tier=unattested-in-glossary  
+  44.  *301+*311        df= 10  tier=unattested-in-glossary  
+  45.* A-DU             df= 10  tier=Functional              
+  46.  JA               df= 10  tier=unattested-in-glossary  
+  47.  MA               df= 10  tier=unattested-in-glossary  
+  48.  ¹⁄₈              df= 10  tier=unattested-in-glossary  
+  49.  *188             df=  9  tier=unattested-in-glossary  
+  50.  *516             df=  9  tier=unattested-in-glossary  
+  51.  DA               df=  9  tier=unattested-in-glossary  
+  52.  E                df=  9  tier=unattested-in-glossary  
+  53.  RA               df=  9  tier=unattested-in-glossary  
+  54.  *308             df=  8  tier=Functional              
+  55.  *86+*188         df=  8  tier=unattested-in-glossary  
+  56.  HIDE+[?]         df=  8  tier=unattested-in-glossary  
+  57.  I-RA2            df=  8  tier=unattested-in-glossary  
+  58.  MI+JA+RU         df=  8  tier=unattested-in-glossary  
+  59.  NE               df=  8  tier=unattested-in-glossary  
+  60.  QA2+[?]+PU       df=  8  tier=unattested-in-glossary  
+  61.  QE               df=  8  tier=unattested-in-glossary  
+  62.* DA-RE            df=  7  tier=Functional              
+  63.* KU-PA3-NU        df=  7  tier=Functional              
+  64.* MA-DI            df=  6  tier=Functional              
+  65.* SA-RU            df=  6  tier=Functional              
+  66.* KU-NI-SU         df=  5  tier=Confirmed               
+  67.* DA-RI-DA         df=  4  tier=Functional              
+  68.* JE-DI            df=  4  tier=Functional              
+  69.* PA-JA-RE         df=  4  tier=Functional              
+  70.* *21F-TU-NE       df=  3  tier=Functional              
+  71.* DA-QE-RA         df=  3  tier=Functional              
+  72.* KI-DA-RO         df=  2  tier=Functional              
+  73.* MA-KA-RI-TE      df=  2  tier=Functional              
+  74.* PA-I-TO          df=  2  tier=Confirmed               
+  75.* PO-TO-KU-RO      df=  2  tier=Confirmed               
+  76.* KA-U-DE-TA       df=  1  tier=Functional              
+  77.* PI-TA-KA-SE      df=  1  tier=Functional              
+  78.* SE-TO-I-JA       df=  1  tier=Confirmed               
+  79.* SU-KI-RI-TA      df=  1  tier=Confirmed               
+  80.* TELA*            df=  1  tier=unattested-in-glossary  
+
+==============================================================================
+TOP NPMI PAIRS  (|npmi| >= 0.10, sorted desc, top 60)
+==============================================================================
+A                B                   co   na   nb       pmi    npmi
+*308             MI+JA+RU             4    8    8      6.74    0.77
+DA-QE-RA         PA-I-TO              1    3    2      8.15    0.76
+E                QA2+[?]+PU           4    9    8      6.57    0.75
+DA-RE            DA-RI-DA             2    7    4      6.93    0.71
+MI+JA+RU         QA2+[?]+PU           3    8    8      6.32    0.69
+E                MI+JA+RU             3    9    8      6.15    0.67
+MA-DI            PA-I-TO              1    6    2      7.15    0.67
+KU-PA3-NU        MA-DI                2    7    6      6.35    0.65
+KI-RO            KU-PA3-NU            3   12    7      5.93    0.65
+A-DU             KU-NI-SU             2   10    5      6.10    0.63
+A-DU             SA-RU                2   10    6      5.83    0.60
+PI-TA-KA-SE      ³⁄₄                  1    1   20      6.42    0.60
+DA-RI-DA         KU-NI-SU             1    4    5      6.42    0.60
+KI-RO            ≈ ¹⁄₆                4   12   16      5.15    0.59
+DA-RI-DA         PA                   2    4   16      5.74    0.59
+*308             QA2+[?]+PU           2    8    8      5.74    0.59
+CYP*             ¹⁄3                 11   53   19      4.22    0.58
+KI-RO            MA-KA-RI-TE          1   12    2      6.15    0.57
+OLE*             OLIV*               10   53   17      4.25    0.57
+KI-RO            SA-RU                2   12    6      5.57    0.57
+OLE*             QA2+[?]+PU           6   53    8      4.60    0.56
+GRA*             OLIV*               12   74   17      4.03    0.56
+KU-PA3-NU        PA-JA-RE             1    7    4      5.93    0.55
+DA-QE-RA         ¹⁄₈                  1    3   10      5.83    0.54
+*22F             RA                   2   10    9      5.25    0.54
+PA-I-TO          ¹⁄₅                  1    2   16      5.74    0.53
+KI-RO            QA2+[?]+PU           2   12    8      5.15    0.53
+KU-RO            VIR*                12   34   44      3.78    0.53
+CYP*             NI                  21   53   67      3.34    0.53
+DA-RE            KU-NI-SU             1    7    5      5.61    0.52
+¹⁄3              ¹⁄₈                  3   19   10      4.75    0.52
+CYP*             QA2+[?]+PU           5   53    8      4.33    0.51
+A-TA-I-*301-WA-JA JA                   2   11   10      4.96    0.51
+SA-RA2           ¹⁄₅                  4   20   16      4.42    0.51
+SA-RA2           ≈ ¹⁄₆                4   20   16      4.42    0.51
+A-DU             PA-JA-RE             1   10    4      5.42    0.50
+A-DU             DA-RI-DA             1   10    4      5.42    0.50
+JE-DI            MA                   1    4   10      5.42    0.50
+PA-JA-RE         ¹⁄₈                  1    4   10      5.42    0.50
+DA-RI-DA         ¹⁄₈                  1    4   10      5.42    0.50
+OLIV*            ¹⁄₄                  7   17   45      3.97    0.50
+KI               NE                   2   15    8      4.83    0.50
+*305             TU                   2   11   11      4.82    0.49
+CYP*             ¹⁄₁₆                 9   53   22      3.72    0.49
+¹⁄₁₆             ≈ ¹⁄₆                4   22   16      4.28    0.49
+PI-TA-KA-SE      ¹⁄₄                  1    1   45      5.25    0.49
+VIN*             ≈ ¹⁄₆                7   53   16      3.82    0.48
+CYP*             ≈ ¹⁄₆                7   53   16      3.82    0.48
+KI-RO            PA-JA-RE             1   12    4      5.15    0.48
+DA-QE-RA         ¹⁄₅                  1    3   16      5.15    0.48
+MA-DI            NE                   1    6    8      5.15    0.48
+SA-RA2           VIN*                 8   20   53      3.69    0.48
+NI               ≈ ¹⁄₆                8   67   16      3.67    0.47
+¹⁄2              ¹⁄₄                 18   79   45      3.11    0.47
+DA-RI-DA         DI                   1    4   13      5.04    0.47
+KA-U-DE-TA       VIN*                 1    1   53      5.01    0.47
+KU-PA3-NU        NE                   1    7    8      4.93    0.46
+DA-RE            QE                   1    7    8      4.93    0.46
+CYP*             MI+JA+RU             4   53    8      4.01    0.46
+CYP*             ¹⁄2                 19   53   79      2.96    0.46
+... (332 more |npmi|>=0.10 pairs not shown)
+
+==============================================================================
+CLUSTERS  (28 clusters, threshold d <= 0.92)
+==============================================================================
+
+Cluster 0   anchor-label = commodity   size=26
+   anchor support: quantity:3, commodity:5, personnel:3, place:1, header:3
+   - CYP*             * df= 53  tier=unattested-in-glossary
+   - DA-QE-RA         * df=  3  tier=Functional            
+   - GRA*             * df= 74  tier=unattested-in-glossary
+   - KI-RO            * df= 12  tier=Confirmed             
+   - KU-RO            * df= 34  tier=Confirmed             
+   - MA-KA-RI-TE      * df=  2  tier=Functional            
+   - NI                 df= 67  tier=unattested-in-glossary
+   - OLE*             * df= 53  tier=unattested-in-glossary
+   - OLIV*            * df= 17  tier=unattested-in-glossary
+   - PA-I-TO          * df=  2  tier=Confirmed             
+   - PA-JA-RE         * df=  4  tier=Functional            
+   - PO-TO-KU-RO      * df=  2  tier=Confirmed             
+   - SA-RA2           * df= 20  tier=Functional            
+   - SA-RU            * df=  6  tier=Functional            
+   - TA                 df= 29  tier=unattested-in-glossary
+   - VIN*             * df= 53  tier=unattested-in-glossary
+   - VIR*             * df= 44  tier=unattested-in-glossary
+   - ¹⁄2                df= 79  tier=unattested-in-glossary
+   - ¹⁄3                df= 19  tier=unattested-in-glossary
+   - ¹⁄₁₆               df= 22  tier=unattested-in-glossary
+   - ¹⁄₄                df= 45  tier=unattested-in-glossary
+   - ¹⁄₅                df= 16  tier=unattested-in-glossary
+   - ¹⁄₈                df= 10  tier=unattested-in-glossary
+   - —                  df= 38  tier=unattested-in-glossary
+   - ≈ ¹⁄₆              df= 16  tier=unattested-in-glossary
+   - 𐝫                  df=326  tier=unattested-in-glossary
+
+Cluster 1   anchor-label = personnel   size=10
+   anchor support: personnel:4, place:1, header:2
+   - A-DU             * df= 10  tier=Functional            
+   - DA-RE            * df=  7  tier=Functional            
+   - DA-RI-DA         * df=  4  tier=Functional            
+   - DI                 df= 13  tier=unattested-in-glossary
+   - JE-DI            * df=  4  tier=Functional            
+   - KU-NI-SU         * df=  5  tier=Confirmed             
+   - KU-PA3-NU        * df=  7  tier=Functional            
+   - MA                 df= 10  tier=unattested-in-glossary
+   - MA-DI            * df=  6  tier=Functional            
+   - PA                 df= 16  tier=unattested-in-glossary
+
+Cluster 2   anchor-label = header   size=4
+   anchor support: header:2
+   - KA-U-DE-TA       * df=  1  tier=Functional            
+   - PI-TA-KA-SE      * df=  1  tier=Functional            
+   - TE                 df= 58  tier=unattested-in-glossary
+   - ³⁄₄                df= 20  tier=unattested-in-glossary
+
+Cluster 3   anchor-label = header   size=1
+   anchor support: header:1
+   - *21F-TU-NE       * df=  3  tier=Functional            
+
+Cluster 4   anchor-label = personnel   size=1
+   anchor support: personnel:1
+   - KI-DA-RO         * df=  2  tier=Functional            
+
+Cluster 5   anchor-label = place   size=1
+   anchor support: place:1
+   - SU-KI-RI-TA      * df=  1  tier=Confirmed             
+
+Cluster 6   anchor-label = place   size=1
+   anchor support: place:1
+   - SE-TO-I-JA       * df=  1  tier=Confirmed             
+
+Cluster 7   anchor-label = commodity   size=1
+   anchor support: commodity:1
+   - TELA*            * df=  1  tier=unattested-in-glossary
+
+Cluster 8   anchor-label = commodity   size=1
+   anchor support: commodity:1
+   - ZE*              * df= 47  tier=unattested-in-glossary
+
+Cluster 9   anchor-label = commodity   size=3
+   anchor support: commodity:1
+   - *305               df= 11  tier=unattested-in-glossary
+   - TI*              * df= 27  tier=unattested-in-glossary
+   - TU                 df= 11  tier=unattested-in-glossary
+
+Cluster 10   anchor-label = unanchored   size=1
+   - *301               df=238  tier=Functional            
+
+Cluster 11   anchor-label = unanchored   size=1
+   - KU                 df=168  tier=unattested-in-glossary
+
+Cluster 12   anchor-label = unanchored   size=1
+   - KA                 df=163  tier=unattested-in-glossary
+
+Cluster 13   anchor-label = unanchored   size=1
+   - SI                 df=112  tier=unattested-in-glossary
+
+Cluster 14   anchor-label = unanchored   size=1
+   - RO                 df= 95  tier=unattested-in-glossary
+
+Cluster 15   anchor-label = unanchored   size=4
+   - DA                 df=  9  tier=unattested-in-glossary
+   - I                  df= 39  tier=unattested-in-glossary
+   - KI                 df= 15  tier=unattested-in-glossary
+   - NE                 df=  8  tier=unattested-in-glossary
+
+Cluster 16   anchor-label = unanchored   size=3
+   - A                  df= 24  tier=unattested-in-glossary
+   - NA                 df= 13  tier=unattested-in-glossary
+   - QE                 df=  8  tier=unattested-in-glossary
+
+Cluster 17   anchor-label = unanchored   size=6
+   - *304               df= 22  tier=unattested-in-glossary
+   - *308               df=  8  tier=Functional            
+   - E                  df=  9  tier=unattested-in-glossary
+   - MI+JA+RU           df=  8  tier=unattested-in-glossary
+   - QA2+[?]+PU         df=  8  tier=unattested-in-glossary
+   - RE                 df= 14  tier=unattested-in-glossary
+
+Cluster 18   anchor-label = unanchored   size=1
+   - O                  df= 17  tier=unattested-in-glossary
+
+Cluster 19   anchor-label = unanchored   size=1
+   - *411-VS            df= 15  tier=unattested-in-glossary
+
+Cluster 20   anchor-label = unanchored   size=1
+   - *164               df= 13  tier=unattested-in-glossary
+
+Cluster 21   anchor-label = unanchored   size=2
+   - A-TA-I-*301-WA-JA   df= 11  tier=unattested-in-glossary
+   - JA                 df= 10  tier=unattested-in-glossary
+
+Cluster 22   anchor-label = unanchored   size=3
+   - *22F               df= 10  tier=unattested-in-glossary
+   - *516               df=  9  tier=unattested-in-glossary
+   - RA                 df=  9  tier=unattested-in-glossary
+
+Cluster 23   anchor-label = unanchored   size=1
+   - *301+*311          df= 10  tier=unattested-in-glossary
+
+Cluster 24   anchor-label = unanchored   size=1
+   - *188               df=  9  tier=unattested-in-glossary
+
+Cluster 25   anchor-label = unanchored   size=1
+   - *86+*188           df=  8  tier=unattested-in-glossary
+
+Cluster 26   anchor-label = unanchored   size=1
+   - HIDE+[?]           df=  8  tier=unattested-in-glossary
+
+Cluster 27   anchor-label = unanchored   size=1
+   - I-RA2              df=  8  tier=unattested-in-glossary
+
+==============================================================================
+FUNCTIONAL-ROLE INVENTORY  (per token)
+==============================================================================
+token              df  cl role       conf  best-anchor max-npmi  tier                  
+𐝫                 326   0 commodity  high  commodity     0.32  unattested-in-glossary
+*301              238  10 personnel  none  personnel     0.08  Functional            
+KU                168  11 personnel  none  personnel     0.05  unattested-in-glossary
+KA                163  12 personnel  low   personnel     0.22  unattested-in-glossary
+SI                112  13 commodity  none  commodity     0.10  unattested-in-glossary
+RO                 95  14 unanchored none  unanchored    0.00  unattested-in-glossary
+¹⁄2                79   0 commodity  high  commodity     0.46  unattested-in-glossary
+GRA*               74   0 commodity  high  commodity     1.00  unattested-in-glossary
+NI                 67   0 commodity  high  commodity     0.53  unattested-in-glossary
+TE                 58   2 header     high  header        0.45  unattested-in-glossary
+CYP*               53   0 commodity  high  commodity     1.00  unattested-in-glossary
+OLE*               53   0 commodity  high  commodity     1.00  unattested-in-glossary
+VIN*               53   0 commodity  high  commodity     1.00  unattested-in-glossary
+ZE*                47   8 commodity  high  commodity     1.00  unattested-in-glossary
+¹⁄₄                45   0 commodity  high  commodity     0.50  unattested-in-glossary
+VIR*               44   0 commodity  high  personnel     1.00  unattested-in-glossary
+I                  39  15 commodity  none  commodity     0.14  unattested-in-glossary
+—                  38   0 commodity  high  quantity      0.42  unattested-in-glossary
+KU-RO              34   0 commodity  high  quantity      1.00  Confirmed             
+TA                 29   0 commodity  high  personnel     0.36  unattested-in-glossary
+TI*                27   9 commodity  high  commodity     1.00  unattested-in-glossary
+A                  24  16 place      low   place         0.48  unattested-in-glossary
+*304               22  17 commodity  low   commodity     0.63  unattested-in-glossary
+¹⁄₁₆               22   0 commodity  high  commodity     0.49  unattested-in-glossary
+SA-RA2             20   0 commodity  high  header        1.00  Functional            
+³⁄₄                20   2 header     high  header        0.60  unattested-in-glossary
+¹⁄3                19   0 commodity  high  commodity     0.58  unattested-in-glossary
+O                  17  18 unanchored none  unanchored    0.00  unattested-in-glossary
+OLIV*              17   0 commodity  high  commodity     1.00  unattested-in-glossary
+PA                 16   1 personnel  high  personnel     0.59  unattested-in-glossary
+¹⁄₅                16   0 commodity  high  place         0.53  unattested-in-glossary
+≈ ¹⁄₆              16   0 commodity  high  quantity      0.59  unattested-in-glossary
+*411-VS            15  19 unanchored none  unanchored    0.00  unattested-in-glossary
+KI                 15  15 place      low   place         0.54  unattested-in-glossary
+RE                 14  17 personnel  low   personnel     0.33  unattested-in-glossary
+*164               13  20 unanchored none  unanchored    0.00  unattested-in-glossary
+DI                 13   1 personnel  high  personnel     0.74  unattested-in-glossary
+NA                 13  16 commodity  low   commodity     0.21  unattested-in-glossary
+KI-RO              12   0 commodity  high  quantity      1.00  Confirmed             
+*305               11   9 commodity  high  header        0.41  unattested-in-glossary
+A-TA-I-*301-WA-JA   11  21 unanchored none  unanchored    0.00  unattested-in-glossary
+TU                 11   9 commodity  high  personnel     0.42  unattested-in-glossary
+*22F               10  22 personnel  low   personnel     0.45  unattested-in-glossary
+*301+*311          10  23 unanchored none  unanchored    0.00  unattested-in-glossary
+A-DU               10   1 personnel  high  header        1.00  Functional            
+JA                 10  21 personnel  low   personnel     0.43  unattested-in-glossary
+MA                 10   1 personnel  high  header        0.50  unattested-in-glossary
+¹⁄₈                10   0 commodity  high  header        0.54  unattested-in-glossary
+*188                9  24 quantity   low   quantity      0.51  unattested-in-glossary
+*516                9  22 personnel  low   personnel     0.46  unattested-in-glossary
+DA                  9  15 personnel  low   personnel     0.46  unattested-in-glossary
+E                   9  17 commodity  low   commodity     0.49  unattested-in-glossary
+RA                  9  22 personnel  low   personnel     0.46  unattested-in-glossary
+*308                8  17 personnel  low   personnel     0.48  Functional            
+*86+*188            8  25 unanchored none  unanchored    0.00  unattested-in-glossary
+HIDE+[?]            8  26 unanchored none  unanchored    0.00  unattested-in-glossary
+I-RA2               8  27 unanchored none  unanchored    0.00  unattested-in-glossary
+MI+JA+RU            8  17 commodity  low   commodity     0.46  unattested-in-glossary
+NE                  8  15 personnel  low   personnel     0.48  unattested-in-glossary
+QA2+[?]+PU          8  17 commodity  low   commodity     0.56  unattested-in-glossary
+QE                  8  16 personnel  low   personnel     0.46  unattested-in-glossary
+DA-RE               7   1 personnel  high  personnel     1.00  Functional            
+KU-PA3-NU           7   1 personnel  high  personnel     1.00  Functional            
+MA-DI               6   1 personnel  high  personnel     1.00  Functional            
+SA-RU               6   0 commodity  high  personnel     1.00  Functional            
+KU-NI-SU            5   1 personnel  high  place         1.00  Confirmed             
+DA-RI-DA            4   1 personnel  high  personnel     1.00  Functional            
+JE-DI               4   1 personnel  high  header        1.00  Functional            
+PA-JA-RE            4   0 commodity  high  personnel     1.00  Functional            
+*21F-TU-NE          3   3 header     high  header        1.00  Functional            
+DA-QE-RA            3   0 commodity  high  header        1.00  Functional            
+KI-DA-RO            2   4 personnel  high  personnel     1.00  Functional            
+MA-KA-RI-TE         2   0 commodity  high  header        1.00  Functional            
+PA-I-TO             2   0 commodity  high  place         1.00  Confirmed             
+PO-TO-KU-RO         2   0 commodity  high  quantity      1.00  Confirmed             
+KA-U-DE-TA          1   2 header     high  header        1.00  Functional            
+PI-TA-KA-SE         1   2 header     high  header        1.00  Functional            
+SE-TO-I-JA          1   6 place      high  place         1.00  Confirmed             
+SU-KI-RI-TA         1   5 place      high  place         1.00  Confirmed             
+TELA*               1   7 commodity  high  commodity     1.00  unattested-in-glossary
+
+==============================================================================
+PER-ROLE-CLASS SUMMARY
+==============================================================================
+
+## QUANTITY  (1 tokens)
+  *188               df=  9  conf=low    npmi=0.51  tier=unattested-in-glossary 
+
+## HEADER  (5 tokens)
+  *21F-TU-NE       * df=  3  conf=high   npmi=1.00  tier=Functional     transaction header
+  PI-TA-KA-SE      * df=  1  conf=high   npmi=1.00  tier=Functional     header (grain with TE)
+  KA-U-DE-TA       * df=  1  conf=high   npmi=1.00  tier=Functional     wine tablet header
+  TE                 df= 58  conf=high   npmi=0.45  tier=unattested-in-glossary 
+  ³⁄₄                df= 20  conf=high   npmi=0.60  tier=unattested-in-glossary 
+
+## PERSONNEL  (23 tokens)
+  A-DU             * df= 10  conf=high   npmi=1.00  tier=Functional     transaction header
+  KU-PA3-NU        * df=  7  conf=high   npmi=1.00  tier=Functional     clan/supplier name
+  DA-RE            * df=  7  conf=high   npmi=1.00  tier=Functional     personal/place name
+  MA-DI            * df=  6  conf=high   npmi=1.00  tier=Functional     personal name
+  KU-NI-SU         * df=  5  conf=high   npmi=1.00  tier=Confirmed      Knossos (tentative)
+  JE-DI            * df=  4  conf=high   npmi=1.00  tier=Functional     transaction header
+  DA-RI-DA         * df=  4  conf=high   npmi=1.00  tier=Functional     personal name
+  KI-DA-RO         * df=  2  conf=high   npmi=1.00  tier=Functional     personal name (cross-B attested)
+  PA                 df= 16  conf=high   npmi=0.59  tier=unattested-in-glossary 
+  DI                 df= 13  conf=high   npmi=0.74  tier=unattested-in-glossary 
+  MA                 df= 10  conf=high   npmi=0.50  tier=unattested-in-glossary 
+  KA                 df=163  conf=low    npmi=0.22  tier=unattested-in-glossary 
+  RE                 df= 14  conf=low    npmi=0.33  tier=unattested-in-glossary 
+  *22F               df= 10  conf=low    npmi=0.45  tier=unattested-in-glossary 
+  JA                 df= 10  conf=low    npmi=0.43  tier=unattested-in-glossary 
+  *516               df=  9  conf=low    npmi=0.46  tier=unattested-in-glossary 
+  DA                 df=  9  conf=low    npmi=0.46  tier=unattested-in-glossary 
+  RA                 df=  9  conf=low    npmi=0.46  tier=unattested-in-glossary 
+  *308               df=  8  conf=low    npmi=0.48  tier=Functional     unknown but frequent
+  NE                 df=  8  conf=low    npmi=0.48  tier=unattested-in-glossary 
+  QE                 df=  8  conf=low    npmi=0.46  tier=unattested-in-glossary 
+  *301               df=238  conf=none   npmi=0.08  tier=Functional     theonym element (probably JO)
+  KU                 df=168  conf=none   npmi=0.05  tier=unattested-in-glossary 
+
+## PLACE  (4 tokens)
+  SU-KI-RI-TA      * df=  1  conf=high   npmi=1.00  tier=Confirmed      Sybrita (place)
+  SE-TO-I-JA       * df=  1  conf=high   npmi=1.00  tier=Confirmed      Seteia
+  A                  df= 24  conf=low    npmi=0.48  tier=unattested-in-glossary 
+  KI                 df= 15  conf=low    npmi=0.54  tier=unattested-in-glossary 
+
+## COMMODITY  (38 tokens)
+  GRA*             * df= 74  conf=high   npmi=1.00  tier=unattested-in-glossary 
+  OLE*             * df= 53  conf=high   npmi=1.00  tier=unattested-in-glossary 
+  VIN*             * df= 53  conf=high   npmi=1.00  tier=unattested-in-glossary 
+  CYP*             * df= 53  conf=high   npmi=1.00  tier=unattested-in-glossary 
+  ZE*              * df= 47  conf=high   npmi=1.00  tier=unattested-in-glossary 
+  VIR*             * df= 44  conf=high   npmi=1.00  tier=unattested-in-glossary 
+  KU-RO            * df= 34  conf=high   npmi=1.00  tier=Confirmed      total (sums verified arithmetically)
+  TI*              * df= 27  conf=high   npmi=1.00  tier=unattested-in-glossary 
+  SA-RA2           * df= 20  conf=high   npmi=1.00  tier=Functional     section marker / place name / admin 
+  OLIV*            * df= 17  conf=high   npmi=1.00  tier=unattested-in-glossary 
+  KI-RO            * df= 12  conf=high   npmi=1.00  tier=Confirmed      deficit/owed/balance
+  SA-RU            * df=  6  conf=high   npmi=1.00  tier=Functional     personal/place name
+  PA-JA-RE         * df=  4  conf=high   npmi=1.00  tier=Functional     personal name
+  DA-QE-RA         * df=  3  conf=high   npmi=1.00  tier=Functional     grain accounting header
+  PO-TO-KU-RO      * df=  2  conf=high   npmi=1.00  tier=Confirmed      grand total
+  MA-KA-RI-TE      * df=  2  conf=high   npmi=1.00  tier=Functional     'to the magistrate' (with allative)
+  PA-I-TO          * df=  2  conf=high   npmi=1.00  tier=Confirmed      Phaistos (place name)
+  TELA*            * df=  1  conf=high   npmi=1.00  tier=unattested-in-glossary 
+  𐝫                  df=326  conf=high   npmi=0.32  tier=unattested-in-glossary 
+  ¹⁄2                df= 79  conf=high   npmi=0.46  tier=unattested-in-glossary 
+  NI                 df= 67  conf=high   npmi=0.53  tier=unattested-in-glossary 
+  ¹⁄₄                df= 45  conf=high   npmi=0.50  tier=unattested-in-glossary 
+  —                  df= 38  conf=high   npmi=0.42  tier=unattested-in-glossary 
+  TA                 df= 29  conf=high   npmi=0.36  tier=unattested-in-glossary 
+  ¹⁄₁₆               df= 22  conf=high   npmi=0.49  tier=unattested-in-glossary 
+  ¹⁄3                df= 19  conf=high   npmi=0.58  tier=unattested-in-glossary 
+  ¹⁄₅                df= 16  conf=high   npmi=0.53  tier=unattested-in-glossary 
+  ≈ ¹⁄₆              df= 16  conf=high   npmi=0.59  tier=unattested-in-glossary 
+  *305               df= 11  conf=high   npmi=0.41  tier=unattested-in-glossary 
+  TU                 df= 11  conf=high   npmi=0.42  tier=unattested-in-glossary 
+  ¹⁄₈                df= 10  conf=high   npmi=0.54  tier=unattested-in-glossary 
+  *304               df= 22  conf=low    npmi=0.63  tier=unattested-in-glossary 
+  NA                 df= 13  conf=low    npmi=0.21  tier=unattested-in-glossary 
+  E                  df=  9  conf=low    npmi=0.49  tier=unattested-in-glossary 
+  MI+JA+RU           df=  8  conf=low    npmi=0.46  tier=unattested-in-glossary 
+  QA2+[?]+PU         df=  8  conf=low    npmi=0.56  tier=unattested-in-glossary 
+  SI                 df=112  conf=none   npmi=0.10  tier=unattested-in-glossary 
+  I                  df= 39  conf=none   npmi=0.14  tier=unattested-in-glossary 
+
+## UNANCHORED  (9 tokens)
+  RO                 df= 95  conf=none   npmi=0.00  tier=unattested-in-glossary 
+  O                  df= 17  conf=none   npmi=0.00  tier=unattested-in-glossary 
+  *411-VS            df= 15  conf=none   npmi=0.00  tier=unattested-in-glossary 
+  *164               df= 13  conf=none   npmi=0.00  tier=unattested-in-glossary 
+  A-TA-I-*301-WA-JA   df= 11  conf=none   npmi=0.00  tier=unattested-in-glossary 
+  *301+*311          df= 10  conf=none   npmi=0.00  tier=unattested-in-glossary 
+  *86+*188           df=  8  conf=none   npmi=0.00  tier=unattested-in-glossary 
+  HIDE+[?]           df=  8  conf=none   npmi=0.00  tier=unattested-in-glossary 
+  I-RA2              df=  8  conf=none   npmi=0.00  tier=unattested-in-glossary 
+
+==============================================================================
+NOTABLE FINDINGS
+==============================================================================
+
+NEW PERSONNEL CANDIDATES  (clustered with KI-RO / personnel anchors, conf >= med, opaque in glossary)
+   - DI               df= 13  conf=high  max-npmi-to-personnel=0.74
+   - PA               df= 16  conf=high  max-npmi-to-personnel=0.59
+   - MA               df= 10  conf=high  max-npmi-to-personnel=0.50
+
+NEW HEADER CANDIDATES  (clustered with KU-RO / A-DU / SA-RA2, conf >= med)
+   - ³⁄₄              df= 20  conf=high  max-npmi-to-header=0.60
+   - TE               df= 58  conf=high  max-npmi-to-header=0.45
+
+NEW COMMODITY-DETAIL CANDIDATES  (clustered with OLE* / GRA* / VIN*, conf >= med)
+   - ≈ ¹⁄₆            df= 16  conf=high  max-npmi-to-commodity=0.59
+   - ¹⁄3              df= 19  conf=high  max-npmi-to-commodity=0.58
+   - ¹⁄₈              df= 10  conf=high  max-npmi-to-commodity=0.54
+   - ¹⁄₅              df= 16  conf=high  max-npmi-to-commodity=0.53
+   - NI               df= 67  conf=high  max-npmi-to-commodity=0.53
+   - ¹⁄₄              df= 45  conf=high  max-npmi-to-commodity=0.50
+   - ¹⁄₁₆             df= 22  conf=high  max-npmi-to-commodity=0.49
+   - ¹⁄2              df= 79  conf=high  max-npmi-to-commodity=0.46
+   - —                df= 38  conf=high  max-npmi-to-commodity=0.42
+   - TU               df= 11  conf=high  max-npmi-to-commodity=0.42
+   - *305             df= 11  conf=high  max-npmi-to-commodity=0.41
+   - TA               df= 29  conf=high  max-npmi-to-commodity=0.36
+   - 𐝫                df=326  conf=high  max-npmi-to-commodity=0.32
+
+NEW PLACE-NAME CANDIDATES  (clustered with PA-I-TO / KU-DO-NI / KU-NI-SU)
+   (none beyond the existing anchor set)
+
+UNANCHORED / ISOLATED  (9 tokens — clustering failed)
+   - RO               df= 95  best-class=unanchored  max-npmi=0.00
+   - O                df= 17  best-class=unanchored  max-npmi=0.00
+   - *411-VS          df= 15  best-class=unanchored  max-npmi=0.00
+   - *164             df= 13  best-class=unanchored  max-npmi=0.00
+   - A-TA-I-*301-WA-JA df= 11  best-class=unanchored  max-npmi=0.00
+   - *301+*311        df= 10  best-class=unanchored  max-npmi=0.00
+   - *86+*188         df=  8  best-class=unanchored  max-npmi=0.00
+   - HIDE+[?]         df=  8  best-class=unanchored  max-npmi=0.00
+   - I-RA2            df=  8  best-class=unanchored  max-npmi=0.00
+
+==============================================================================
+VERDICT
+==============================================================================
+  Total tokens inventoried:           80
+  Anchor tokens:                       31
+  Non-anchor, confidence high:         18
+  Non-anchor, confidence med:          0
+  Non-anchor, confidence low:          18
+  Non-anchor, confidence none:         13
+
+  Opaque-glossary tokens:              73
+    assigned to role (conf >= med):    42
+    assigned to role (conf >= low):    60
+    in single-anchor cluster:          11
+
+  Pure (single-anchor) clusters:       8
+  Mixed-anchor clusters:               2
+  Unanchored mega/singletons:          18
+
+  Conclusion: METHOD SCALES
+    Decipherment-free clustering does produce a non-trivial functional
+    inventory at 80 tokens: at least 3 pure single-anchor clusters and
+    >= 8 opaque tokens receive medium-or-better confidence assignments.
+
+CAVEATS
+  * N = 1710 tablets; many pairs have co-counts < 3, so NPMI is noisy.
+  * Tokens with df < 3 inevitably get low confidence — sample size is the cap.
+  * Place names rarely co-occur (one tablet per district), so 'place'
+    clustering is conservative by construction.
+  * Single-letter sign-form tokens (KU, KA, SI, etc.) appear in nearly every
+    tablet and act like stop-words — they fall out as unanchored.
+  * Anchor-class definitions ARE prior knowledge from the glossary. This is
+    STRUCTURAL inference, not unsupervised semantic discovery: we use known
+    members of each class to label the clusters.
+  * Confidence tiers are heuristic; they have not been calibrated against a
+    held-out gold set.
+
+Inputs:  inscriptions.json, comprehensive_glossary_results.txt, R225 result
+Method:  doc-level co-occurrence -> NPMI -> avg-linkage clustering -> anchor labelling
+==============================================================================
