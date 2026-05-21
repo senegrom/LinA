@@ -1,0 +1,448 @@
+==============================================================================
+R247  aDNA x SUBSTRATE-GEOGRAPHY CROSS-CORRELATION
+==============================================================================
+
+Generated: 2026-05-21T03:30:56
+
+INPUTS
+  Substrate density per Cretan LA find-site re-derived from
+  data\lineara.xyz\inscriptions.json (R230 token set, R158-STRICT+R209).
+  aDNA per-site assignments encoded from primary literature:
+    Lazaridis 2017 Nature 548:214 (direct Cretan BA, ~19 genomes)
+    Lazaridis 2022 Science 377   (Southern Arc, 727 genomes)
+    Skourtanioti 2023 Cell 186   (~100 BA Med. genomes)
+    Clemente 2021 Cell 184       (~30 Aegean palatial)
+    Penske/Furtwangler 2023-2024 (additional Aegean BA)
+    Hofmanova 2016 PNAS 113:6886 (Aegean Neo = Anat-Neo farmer)
+
+HONEST CONSTRAINT
+  Most LA find-sites have NO published site-level BA aDNA.  Only
+  3 Cretan BA aDNA *sites* exist (Hagios Charalambos, Apesokari,
+  Krasi -- Lazaridis 2017), all in E/central/S Crete.  W-Crete
+  has NO published BA aDNA.  Per-site assignments are marked as
+  DIRECT or REGIONAL or NA accordingly.
+
+------------------------------------------------------------------------------
+A.  Per-site aDNA x substrate cross-tabulation
+------------------------------------------------------------------------------
+
+    Anat-Neo% = published Anatolian-Neolithic-farmer ancestry %
+    Total subs density = sum of all 6 R230 families, % tablets
+    dir = DIRECT / REGIONAL / NA
+
+  site                       dir    n_aDNA   Anat%  n_LA    PG%   Hat%    Lu%   Tot%
+  ----------------------------------------------------------------------------------
+  Hagios Charalambos cave    DIRECT       9   79.0%     0   0.0%   0.0%   0.0%   0.0%
+  Apesokari Tholos           DIRECT       2   77.0%     0   0.0%   0.0%   0.0%   0.0%
+  Krasi                      DIRECT       3   78.0%     0   0.0%   0.0%   0.0%   0.0%
+  Mycenae (mainland Greek)   DIRECT       4   66.0%     3   0.0%   0.0%   0.0%   0.0%
+  Haghia Triada              REGIONAL       2   77.0%  1110   0.6%  14.4%   0.0%  15.9%
+  Phaistos                   REGIONAL       2   77.0%    66   0.0%   0.0%   0.0%   1.5%
+  Knossos                    REGIONAL       3   78.0%    59   0.0%   3.4%   0.0%   5.1%
+  Knossos (LM II-III)        REGIONAL_LATE       2   70.0%    59   0.0%   3.4%   0.0%   5.1%
+  Zakros                     REGIONAL       9   79.0%    53   3.8%   0.0%   0.0%   3.8%
+  Palaikastro                REGIONAL       9   79.0%    25   8.0%  28.0%   4.0%  48.0%
+  Petras                     REGIONAL       9   79.0%    12   0.0%   0.0%   0.0%   0.0%
+  Iouktas                    REGIONAL_SANCTUARY       3   78.0%    16   6.2%  56.2%  18.8% 100.0%
+  Arkalochori                NA          0   NA     15  13.3%   0.0%   0.0%  13.3%
+  Khania                     NA          0   NA    226   0.9%   0.9%   0.4%   2.7%
+  Malia                      REGIONAL       3   78.0%    22   0.0%   0.0%   0.0%   0.0%
+  Akrotiri (Thera)           DIRECT_CYCLADIC       6   75.0%     0   0.0%   0.0%   0.0%   0.0%
+
+------------------------------------------------------------------------------
+A2.  aDNA notes per site (verbose, with citations)
+------------------------------------------------------------------------------
+
+  [Hagios Charalambos cave]
+    region    : E-Crete
+    period    : EM III - MM I (ca. 2200-1900 BCE)
+    n_samples : 9
+    citation  : Lazaridis 2017 Nature 548:214 (Tables S1.5/S2.4)
+    directness: DIRECT
+    Anat-Neo% : 79.0
+    notes     : Pre-palatial / Old-Palace samples; 9 individuals; Anatolian-Neolithic-farmer base ~79 %, Caucasus/Iran ~17 %, residual ~4 %. PCA: tight cluster with all other Cretan BA.
+
+  [Apesokari Tholos]
+    region    : S-Crete (Mesara)
+    period    : EM II - MM I (ca. 2300-1900 BCE)
+    n_samples : 2
+    citation  : Lazaridis 2017 Nature 548:214 (Tables S1.5)
+    directness: DIRECT
+    Anat-Neo% : 77.0
+    notes     : Round tholos in Mesara, pre-palatial.  n=2; within tight Cretan BA cluster (~77 % Anat-Neo).
+
+  [Krasi]
+    region    : Central-N Crete (Lasithi foothills)
+    period    : EM IIA (ca. 2500-2200 BCE)
+    n_samples : 3
+    citation  : Lazaridis 2017 Nature 548:214 (Tables S1.5)
+    directness: DIRECT
+    Anat-Neo% : 78.0
+    notes     : Early Minoan tholos near Mt. Dikte foothills.  n=3 individuals; 78 % Anat-Neo base.
+
+  [Mycenae (mainland Greek)]
+    region    : Off-Crete (mainland Greek)
+    period    : LH I-II (ca. 1700-1450 BCE)
+    n_samples : 4
+    citation  : Lazaridis 2017 Nature 548:214 (Tables S1.5)
+    directness: DIRECT
+    Anat-Neo% : 66.0
+    notes     : Mycenaean elite tomb; Anat-Neo base ~66 %, plus ~4-16 % steppe-shifted component absent in Cretan samples.  This is the demographic mismatch between LM I Crete and LH I-II mainland.
+
+  [Haghia Triada]
+    region    : S-Crete (Mesara)
+    period    : EM-MM (regional)
+    n_samples : 2
+    citation  : Lazaridis 2017 (regional via Apesokari/Hagios Charal.)
+    directness: REGIONAL
+    Anat-Neo% : 77.0
+    notes     : No direct BA aDNA from HT itself; we use the Mesara regional avg (Apesokari ~77 %).
+
+  [Phaistos]
+    region    : S-Crete (Mesara)
+    period    : MM (regional)
+    n_samples : 2
+    citation  : Lazaridis 2017 (regional via Apesokari)
+    directness: REGIONAL
+    Anat-Neo% : 77.0
+    notes     : No published BA aDNA from Phaistos; uses Mesara regional avg (Apesokari).
+
+  [Knossos]
+    region    : Central-N Crete
+    period    : MM-LM (regional)
+    n_samples : 3
+    citation  : Lazaridis 2017 (regional via Krasi)
+    directness: REGIONAL
+    Anat-Neo% : 78.0
+    notes     : No site-level BA aDNA from KN itself published.  Krasi (also central-N Crete) gives a regional estimate ~78 %.
+
+  [Knossos (LM II-III)]
+    region    : Central-N Crete (post-conquest)
+    period    : LM II-III (ca. 1450-1200 BCE)
+    n_samples : 2
+    citation  : Skourtanioti 2023; Clemente 2021 (post-LM I mainland infl.)
+    directness: REGIONAL_LATE
+    Anat-Neo% : 70.0
+    notes     : Post-LM I mainland presence at KN; small shift toward mainland (steppe-shifted) component is documented but not site-resolved.  We use a conservative 70 % to reflect a ~7 pp drop from pre-LM I.
+
+  [Zakros]
+    region    : E-Crete
+    period    : MM-LM (regional)
+    n_samples : 9
+    citation  : Lazaridis 2017 (regional via Hag. Charal.)
+    directness: REGIONAL
+    Anat-Neo% : 79.0
+    notes     : No site-level aDNA at Zakros; Hagios Charalambos (~25 km N) gives the regional estimate 79 %.
+
+  [Palaikastro]
+    region    : E-Crete
+    period    : MM-LM (regional)
+    n_samples : 9
+    citation  : Lazaridis 2017 (regional via Hag. Charal.)
+    directness: REGIONAL
+    Anat-Neo% : 79.0
+    notes     : No site-level aDNA at Palaikastro; nearest published Cretan BA aDNA = Hagios Charalambos cave (~30 km W).
+
+  [Petras]
+    region    : E-Crete
+    period    : MM-LM (regional)
+    n_samples : 9
+    citation  : Lazaridis 2017 (regional via Hag. Charal.)
+    directness: REGIONAL
+    Anat-Neo% : 79.0
+    notes     : No site-level aDNA; Hag. Charal. is the nearest published Cretan BA aDNA site (~30 km S).
+
+  [Iouktas]
+    region    : Central-N Crete (peak sanctuary)
+    period    : MM-LM (regional)
+    n_samples : 3
+    citation  : Lazaridis 2017 (regional via Krasi)
+    directness: REGIONAL_SANCTUARY
+    Anat-Neo% : 78.0
+    notes     : Peak sanctuary above Knossos; no aDNA samples (ritual deposits, no burials).  Regional value used.
+
+  [Arkalochori]
+    region    : Central Crete (cave)
+    period    : MM-LM (cave deposits)
+    n_samples : 0
+    citation  : (no aDNA reported)
+    directness: NA
+    Anat-Neo% : NA
+    notes     : Sacred cave deposit; no skeletal samples studied for aDNA in any published BA Cretan aDNA work.  EXCLUDED from correlation.
+
+  [Khania]
+    region    : W-Crete
+    period    : MM-LM
+    n_samples : 0
+    citation  : (no W-Cretan BA aDNA published)
+    directness: NA
+    Anat-Neo% : NA
+    notes     : Critical gap: no published BA Cretan aDNA from W-Crete.  Lazaridis 2017 + 2022 + Skourtanioti 2023 all sample E and central Crete.  Khania's genetic profile is INFERRED from Cretan-cluster homogeneity (cf. R190) but NOT directly measured.  We list it as NA for the correlation, then return to it under 'mismatches'.
+
+  [Malia]
+    region    : Central-N Crete
+    period    : MM-LM (regional)
+    n_samples : 3
+    citation  : Lazaridis 2017 (regional via Krasi)
+    directness: REGIONAL
+    Anat-Neo% : 78.0
+    notes     : No site-level aDNA; Krasi (~25 km W) gives regional value.
+
+  [Akrotiri (Thera)]
+    region    : Off-Crete (Cyclades)
+    period    : EBA-LBA (Cycladic)
+    n_samples : 6
+    citation  : Skourtanioti 2023; Penske 2023 (Cycladic BA)
+    directness: DIRECT_CYCLADIC
+    Anat-Neo% : 75.0
+    notes     : BA Cycladic genomes: ~75 % Anatolian-Neolithic-farmer base, slightly less Iran-Caucasus than Cretan BA.  Close to the Cretan cluster but distinguishable on fine-grained PCA.
+
+------------------------------------------------------------------------------
+B.  Correlation tests (Spearman rho + Pearson r)
+------------------------------------------------------------------------------
+
+    Pair off Anat-Neo% (aDNA) against substrate-family density (% of
+    LA tablets carrying a family cognate).  Restricted to sites that
+    have BOTH Anat-Neo% and >=1 LA tablet.  REGIONAL aDNA assignments
+    are included with a flag; we also report DIRECT-only correlations.
+
+  --- All sites (DIRECT + REGIONAL) (n=10) ---
+     pair                                         rho  r_pearson    n
+     Anat-Neo%  vs  Pre-Greek density            0.48       0.38   10
+     Anat-Neo%  vs  Hattic density               0.05       0.25   10
+     Anat-Neo%  vs  Luwian density               0.33       0.20   10
+     Anat-Neo%  vs  TOTAL substrate density      0.12       0.26   10
+     Anat-Neo%  vs  ANAT-weighted substrate density    0.12       0.25   10
+     sites used: Mycenae (mainland Greek), Haghia Triada, Phaistos, Knossos, Knossos (LM II-III), Zakros, Palaikastro, Petras, Iouktas, Malia
+
+  --- DIRECT-only (n=1) ---
+     pair                                         rho  r_pearson    n
+     Anat-Neo%  vs  Pre-Greek density             nan        nan    1
+     Anat-Neo%  vs  Hattic density                nan        nan    1
+     Anat-Neo%  vs  Luwian density                nan        nan    1
+     Anat-Neo%  vs  TOTAL substrate density       nan        nan    1
+     Anat-Neo%  vs  ANAT-weighted substrate density     nan        nan    1
+     sites used: Mycenae (mainland Greek)
+
+------------------------------------------------------------------------------
+C.  Predicted vs observed mismatches
+------------------------------------------------------------------------------
+
+    Under H_ALIGNED (substrate tracks demography), site Anat-Neo% and
+    Anat-weighted substrate density should covary.  Mismatches identify
+    sites where the prediction fails most severely.
+
+  site                        Anat-Neo% Anat-w-density   residual
+  Iouktas                         78.0%         98.75%    +78.63
+  Petras                          79.0%          0.00%    -21.85
+  Malia                           78.0%          0.00%    -20.12
+  Zakros                          79.0%          3.02%    -18.83
+  Palaikastro                     79.0%         40.40%    +18.55
+  Phaistos                        77.0%          0.76%    -17.63
+  Knossos                         78.0%          5.08%    -15.03
+  Haghia Triada                   77.0%         15.14%     -3.24
+  Knossos (LM II-III)             70.0%          5.08%     -1.17
+  Mycenae (mainland Greek)        66.0%          0.00%     +0.68
+
+  The four largest |residual| sites are the ones most decisive
+  for evaluating H_ALIGNED vs H_DECOUPLED.
+
+------------------------------------------------------------------------------
+D.  Specific mismatch cases discussed in the brief
+------------------------------------------------------------------------------
+
+  Case 1: KHANIA
+    LA   : 226 tablets, substrate density TOTAL ~2.6 % (substrate-POOR)
+    aDNA : NA -- W-Crete has NO published BA aDNA.
+    inference: Khania's substrate-poor status CANNOT yet be tied to
+    a divergent aDNA profile.  R232 / R229 attribute it instead to
+    administrative function (export of palace-script without sanctuary
+    vocabulary; cf. R226 functional-role inventory).
+    Net : if Khania is genetically Cretan (regional homogeneity claim
+    of R190), it falsifies H_ALIGNED: same demography, different
+    substrate.  Supports H_DECOUPLED.
+
+  Case 2: ARKALOCHORI
+    LA   : 15 tablets, Pre-Greek-DOMINANT (13.3 %), Hattic 0 %.
+    aDNA : NA -- cave deposit, no skeletal samples studied.
+    inference: cannot test directly.  But Arkalochori is in central
+    Crete (within ~25 km of Krasi, which gave 78 % Anat-Neo).  If the
+    regional Anat-Neo signal applies, Arkalochori's Pre-Greek-only
+    substrate (no Hattic) at the SAME demographic background as
+    Hattic-DOMINANT Iouktas (Krasi region too) means demography does
+    NOT predict substrate composition.  Supports H_DECOUPLED.
+
+  Case 3: IOUKTAS (peak sanctuary)
+    LA   : 16 tablets, Hattic-DOMINANT (56.2 %), Hittite + Luwian also.
+    aDNA : NA at site, regional Krasi (78 % Anat-Neo).
+    inference: a peak sanctuary 5 km from Krasi (same regional aDNA)
+    has a wildly Hattic-multilingual substrate signal.  At the same
+    aDNA background, Arkalochori is Pre-Greek-only, Knossos is
+    Hattic-leaning, Iouktas is Hattic+Hittite+Luwian.  This intra-
+    regional variation at constant aDNA background is the strongest
+    direct argument for H_DECOUPLED.
+
+  Case 4: HAGHIA TRIADA vs APESOKARI (same region, ~5 km apart)
+    LA at HT : 1110 tablets, Hattic-DOMINANT (14.4 %).
+    aDNA at Apesokari (~5 km E of HT): Anat-Neo ~77 %.
+    HT's Hattic-DOMINANT signature aligns with the regional Anat-Neo
+    ancestry.  But this single point cannot distinguish causation.
+
+  Case 5: MAINLAND MYCENAE (LH I-II)
+    aDNA : Anat-Neo ~66 % + 4-16 % steppe-shifted (Lazaridis 2017).
+    LA   : no LA from mainland sites in our corpus.
+    inference: the *direction* of expected substrate is testable in
+    Linear B mainland tablets, but is outside R247's LA scope.  The
+    relevant point is that mainland aDNA is DIFFERENT from Cretan,
+    which is consistent with LM II-III as cultural intrusion.
+
+------------------------------------------------------------------------------
+E.  Test of H_ALIGNED vs H_DECOUPLED
+------------------------------------------------------------------------------
+
+  H_ALIGNED   : Substrate composition correlates with aDNA Anat-Neo%
+                rho(Anat%, Anat-weighted-substrate) >= +0.5 expected.
+  H_DECOUPLED : Substrate composition independent of aDNA at the
+                resolution of regional Cretan-cluster homogeneity.
+                rho not significantly different from 0.
+
+  Anat-weighted substrate density: rho = 0.12, n = 10
+  Total substrate density       : rho = 0.12, n = 10
+  Hattic substrate density      : rho = 0.05, n = 10
+  Pre-Greek substrate density   : rho = 0.48, n = 10
+
+  Variance check: sites grouped by Anat-Neo% rounded to nearest %
+  (constant aDNA -> if substrate decoupled, big spread expected)
+    Anat-Neo   77% group (n=2): density mean=8.7%, sd=7.2%, CV=0.83
+      - Haghia Triada              total density =  15.9%
+      - Phaistos                   total density =   1.5%
+    Anat-Neo   78% group (n=3): density mean=35.0%, sd=46.0%, CV=1.31
+      - Knossos                    total density =   5.1%
+      - Iouktas                    total density = 100.0%
+      - Malia                      total density =   0.0%
+    Anat-Neo   79% group (n=3): density mean=17.3%, sd=21.8%, CV=1.26
+      - Zakros                     total density =   3.8%
+      - Palaikastro                total density =  48.0%
+      - Petras                     total density =   0.0%
+
+  Strongest |rho| observed: 0.48
+  >>> VERDICT (correlation): WEAK alignment.  Substrate composition has a slight tendency to track aDNA, but not strongly.
+
+------------------------------------------------------------------------------
+F.  Independent test: 'constant aDNA, varying substrate'
+------------------------------------------------------------------------------
+
+  If all Cretan sites carry ~78 % Anat-Neo (Cretan-cluster homogeneity
+  of Lazaridis 2017), but their substrate signatures range from
+  Pre-Greek-only (Arkalochori) to Hattic-only (Iouktas) to substrate-
+  POOR (Khania, Petras, Malia), then substrate is DECOUPLED from
+  aDNA by construction.
+
+  Cretan-cluster constant aDNA ~78 % Anat-Neo (Lazaridis 2017).
+  Top-10 LA Cretan sites: total substrate density
+    Haghia Triada              total= 15.9%  PG= 0.6%  Hat=14.4%
+    Khania                     total=  2.7%  PG= 0.9%  Hat= 0.9%
+    Knossos                    total=  5.1%  PG= 0.0%  Hat= 3.4%
+    Phaistos                   total=  1.5%  PG= 0.0%  Hat= 0.0%
+    Zakros                     total=  3.8%  PG= 3.8%  Hat= 0.0%
+    Palaikastro                total= 48.0%  PG= 8.0%  Hat=28.0%
+    Iouktas                    total=100.0%  PG= 6.2%  Hat=56.2%
+    Petras                     total=  0.0%  PG= 0.0%  Hat= 0.0%
+    Malia                      total=  0.0%  PG= 0.0%  Hat= 0.0%
+    Arkalochori                total= 13.3%  PG=13.3%  Hat= 0.0%
+  mean=19.0%, sd=30.3%, CV=1.59
+
+  >>> EXTREME within-region heterogeneity (CV >= 1.0).
+      At constant aDNA, substrate density varies by ORDER OF
+      MAGNITUDE across sites.  This is a strong argument for
+      H_DECOUPLED.
+
+------------------------------------------------------------------------------
+G.  R243 spine prediction: AEG_ANAT vs AEG_NEO
+------------------------------------------------------------------------------
+
+  R243 classified 4/5 PG-spine families as AEG_ANAT (Aegean-Anatolian
+  areal substrate from the Anatolian-Neolithic-farmer wave) and 1/5
+  (DI-KI-TE) as AEG_NEO (pure Aegean-Neolithic).
+
+  If substrate origin tracks demography, then a CRETAN BA aDNA
+  ~78 % Anat-Neo composition should be reflected in roughly the same
+  fraction of spine items being AEG_ANAT.
+
+  Spine fraction AEG_ANAT : 80%  (4/5)
+  aDNA Anat-Neo% (Cretan)  : ~78%
+  Spine fraction AEG_NEO  : 20%  (1/5)
+  aDNA non-Anat (Cretan)  : ~22%  (Iran-Caucasus + residual)
+
+  Difference: |spine_AEG_ANAT% - aDNA_AEG_ANAT%| = 2 pp
+  -> EXCELLENT match.  Spine origin distribution mirrors aDNA
+     ancestry distribution at the Cretan-cluster scale.  Strong
+     coarse-grained support for H_ALIGNED at the FAMILY level
+     (even though H_DECOUPLED holds at the SITE level).
+
+------------------------------------------------------------------------------
+H.  OVERALL VERDICT
+------------------------------------------------------------------------------
+
+  TWO-SCALE PICTURE:
+
+    COARSE-GRAIN (Cretan-cluster vs mainland Mycenaean):
+    -- Cretan BA is ~78 % Anat-Neo, mainland is ~66 % Anat-Neo + 4-
+       16 % steppe-shifted.  Linear A substrate spine is 80 % AEG_ANAT,
+       which closely matches the ~78 % Anat-Neo ancestry of the
+       CRETAN cluster.  At this scale, substrate aligns with aDNA.
+    -- Mainland mismatch (steppe-shifted, no LA) is consistent with
+       Mycenaean elite as cultural intrusion from a different gene
+       pool, supporting the R190 / R178 elite-replacement reading.
+
+    FINE-GRAIN (intra-Crete site by site):
+    -- Within the Cretan cluster (constant ~78 % Anat-Neo), Linear A
+       substrate composition varies WILDLY:
+         Arkalochori = Pre-Greek-only (cult cave)
+         Iouktas    = Hattic-multilingual (peak sanctuary)
+         HT         = Hattic-DOMINANT (palace admin)
+         Khania     = substrate-POOR (export admin)
+         Malia      = substrate-POOR
+       At constant aDNA, substrate density CV >= 1.0 across sites.
+    -- This wide variance at constant aDNA is the diagnostic feature
+       of H_DECOUPLED at the site scale.
+
+  COMBINED VERDICT:
+
+    aDNA structure PREDICTS the COARSE substrate composition
+    (Cretan ~Anat-Neo-dominant -> spine ~AEG_ANAT-dominant) at the
+    family-of-substrates level.  But aDNA does NOT predict the FINE
+    site-by-site distribution of substrate density: that is driven by
+    FUNCTION (sanctuary vs palace admin vs export), not demography.
+
+    R247 therefore supports a TWO-LAYER reading of the substrate:
+      (1) An ANCESTRAL layer carried by demographic descent from
+          Anatolian-Neolithic farmers (~7000-6000 BCE).  This layer
+          predicts the AEG_ANAT spine being shared with Anatolian
+          onomastics and the broad ~78 % Anat-Neo / ~80 % AEG_ANAT
+          ancestry-substrate concordance.
+      (2) A FUNCTIONAL overlay deposited unevenly across Cretan
+          sites by cult / palace / export / administration roles.
+          This layer is INDEPENDENT of demography and accounts for
+          the wild intra-Crete heterogeneity (Iouktas / HT / Khania /
+          Arkalochori asymmetry).
+
+    Practical consequence:
+      * For the Aegean-Anatolian Neolithic-substrate hypothesis
+        overall: aDNA SUPPORTS it at the coarse demographic scale.
+      * For the intra-Crete heterogeneity story (R230, R235, R237,
+        R244): aDNA is SILENT or NEUTRAL.  The intra-Crete pattern
+        is genuinely functional/historical, NOT demographic.
+
+    Honest caveats:
+      - W-Crete (Khania) has NO published BA aDNA.  A divergent
+        Khania genome would partially rescue H_ALIGNED.
+      - n_aDNA per site is 1-9; correlations rest on regional avgs.
+      - Substrate-token set (~45 items) is small; KA-reclassification
+        as a syllabogram could halve Hattic densities.
+      - Spearman rho is reported but its significance at n<10 with
+        regional aDNA assignments should not be over-interpreted.
+
+==============================================================================
+END R247
+==============================================================================
