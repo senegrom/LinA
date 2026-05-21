@@ -1,0 +1,302 @@
+==============================================================================
+R311  FINAL BAYESIAN TUPLE REFRESH  --  incorporating R305-R308 evidence
+==============================================================================
+
+R292 starting point (recap):
+  L0 H_NEO            = 0.7414
+  L1 H_AEG_CYCLADIC   = 0.3203
+  L2 H_ANATOLIAN_IE   = 0.4036
+  Joint headline      = 0.0958
+
+Evidence updates applied this round:
+  U1 R297 ROC AUC=1.0          --  LR=1.00 (validation, not new evidence)
+  U2 R298 H_AEG_CYCLADIC topo  --  LR=1.00 (already folded in R292)
+  U3 R299+R301+R304 NULLs      --  LR=1.00 (no new substrate, 3-stratum confirmed)
+  U4 R305 aDNA L1 PCA offset   --  LR=1.30 (CYC vs LOCAL_NON_CYC)
+  U5 R306 Cretan-Mainland      --  LR=1.40 split: L0=1.10, L1=1.27
+  U6 R307 Eteocretan NULL      --  LR=1.05 on H_NEO (demic-loss prediction)
+  U7 R308 EDG-tag localization --  LR=1.00 (refinement only)
+
+==============================================================================
+A. R292 POSTERIORS (starting point)
+==============================================================================
+
+L0:
+    H_NEO                  0.7414
+    H_ANAT                 0.1884
+    H_OTHER                0.0702
+
+L1:
+    H_AEG_CYCLADIC         0.3203
+    H_AEG_LOCAL_NON_CYC    0.2192
+    H_TYR_AEGEAN           0.1578
+    H_TYR_ITALIC           0.1078
+    H_TYR_OTHER            0.1001
+    H_STEPPE               0.0948
+
+L2:
+    H_ANATOLIAN_IE         0.4036
+    H_HATTIC               0.2852
+    H_LUWIC                0.1997
+    H_TYRSENIAN            0.0575
+    H_AEGEAN_NEOLITHIC     0.0437
+    H_OTHER                0.0082
+    H_HURRIAN              0.0022
+
+==============================================================================
+B. UPDATE TRACE  --  base case
+==============================================================================
+
+Step 1.  Apply U4 (R305) to L1: LR=1.30 toward H_AEG_CYCLADIC
+         (with reciprocal down-weight on H_AEG_LOCAL_NON_CYC).
+  L1 after R305:
+    H_AEG_CYCLADIC         0.3983   (+0.0780 vs R292)
+    H_AEG_LOCAL_NON_CYC    0.1613   (-0.0579 vs R292)
+    H_TYR_AEGEAN           0.1509   (-0.0069 vs R292)
+    H_TYR_ITALIC           0.1031   (-0.0047 vs R292)
+    H_TYR_OTHER            0.0957   (-0.0044 vs R292)
+    H_STEPPE               0.0907   (-0.0041 vs R292)
+
+Step 2.  Apply U5 (R306) L1 component: LR=1.27 on H_AEG_CYCLADIC.
+  L1 after R306-L1:
+    H_AEG_CYCLADIC         0.4567   (+0.0584 vs post-R305)
+    H_AEG_LOCAL_NON_CYC    0.1456   (-0.0157 vs post-R305)
+    H_TYR_AEGEAN           0.1363   (-0.0147 vs post-R305)
+    H_TYR_ITALIC           0.0931   (-0.0100 vs post-R305)
+    H_TYR_OTHER            0.0864   (-0.0093 vs post-R305)
+    H_STEPPE               0.0819   (-0.0088 vs post-R305)
+
+Step 3.  Apply U5 (R306) L0 component: LR=1.10 on H_NEO.
+  L0 after R306-L0:
+    H_NEO                  0.7592   (+0.0178 vs R292)
+    H_ANAT                 0.1754   (-0.0130 vs R292)
+    H_OTHER                0.0654   (-0.0048 vs R292)
+
+Step 4.  Apply U6 (R307): LR=1.05 on H_NEO (demic-loss).
+  L0 after R307:
+    H_NEO                  0.7681   (+0.0088 vs post-R306-L0)
+    H_ANAT                 0.1690   (-0.0064 vs post-R306-L0)
+    H_OTHER                0.0630   (-0.0024 vs post-R306-L0)
+
+Step 5.  L2 unchanged this round (R297 confidence-only; R308 refinement).
+
+==============================================================================
+C. FINAL R311 POSTERIORS  (point estimate, base case)
+==============================================================================
+
+L0 (R311 final):
+    H_NEO                  0.7681   (+0.0267 vs R292)
+    H_ANAT                 0.1690   (-0.0194 vs R292)
+    H_OTHER                0.0630   (-0.0072 vs R292)
+
+L1 (R311 final):
+    H_AEG_CYCLADIC         0.4567   (+0.1364 vs R292)
+    H_AEG_LOCAL_NON_CYC    0.1456   (-0.0736 vs R292)
+    H_TYR_AEGEAN           0.1363   (-0.0215 vs R292)
+    H_TYR_ITALIC           0.0931   (-0.0147 vs R292)
+    H_TYR_OTHER            0.0864   (-0.0137 vs R292)
+    H_STEPPE               0.0819   (-0.0129 vs R292)
+
+L2 (R311 final):
+    H_ANATOLIAN_IE         0.4036   (+0.0000 vs R292)
+    H_HATTIC               0.2852   (+0.0000 vs R292)
+    H_LUWIC                0.1997   (+0.0000 vs R292)
+    H_TYRSENIAN            0.0575   (+0.0000 vs R292)
+    H_AEGEAN_NEOLITHIC     0.0437   (+0.0000 vs R292)
+    H_OTHER                0.0082   (+0.0000 vs R292)
+    H_HURRIAN              0.0022   (+0.0000 vs R292)
+
+==============================================================================
+D. MODAL TUPLE  (R311 base case)
+==============================================================================
+
+  L0 modal: H_NEO                  p = 0.7681
+  L1 modal: H_AEG_CYCLADIC         p = 0.4567   2nd: H_AEG_LOCAL_NON_CYC    p = 0.1456  gap = +0.3111
+  L2 modal: H_ANATOLIAN_IE         p = 0.4036   2nd: H_HATTIC               p = 0.2852  gap = +0.1184
+
+  R311 HEADLINE TUPLE: (H_NEO, H_AEG_CYCLADIC, H_ANATOLIAN_IE)
+  Joint posterior:      0.1416
+
+  R292 headline:        (H_NEO, H_AEG_CYCLADIC, H_ANATOLIAN_IE) joint=0.0958
+  R292 -> R311 joint delta = +0.0457
+  STATUS:               HEADLINE TUPLE PRESERVED (same as R292)
+
+==============================================================================
+E. ALTERNATIVE TUPLES  (R311 base, descending joint posterior)
+==============================================================================
+
+  (H_NEO, H_AEG_CYCLADIC        , H_ANATOLIAN_IE  ) = 0.1416
+  (H_NEO, H_AEG_CYCLADIC        , H_HATTIC        ) = 0.1000
+  (H_NEO, H_AEG_CYCLADIC        , H_LUWIC         ) = 0.0700
+  (H_NEO, H_AEG_LOCAL_NON_CYC   , H_ANATOLIAN_IE  ) = 0.0451
+  (H_NEO, H_TYR_AEGEAN          , H_ANATOLIAN_IE  ) = 0.0422
+  (H_NEO, H_AEG_LOCAL_NON_CYC   , H_HATTIC        ) = 0.0319
+  (H_NEO, H_TYR_AEGEAN          , H_HATTIC        ) = 0.0298
+  (H_NEO, H_AEG_LOCAL_NON_CYC   , H_LUWIC         ) = 0.0223
+  (H_NEO, H_TYR_AEGEAN          , H_LUWIC         ) = 0.0209
+
+==============================================================================
+F. MONTE CARLO 95% CIs  (n_iter=10000, log-LR sd=0.20)
+==============================================================================
+
+  Marginal CIs:
+    p(H_NEO)              = 0.7681   95% CI [0.6531, 0.8521]
+    p(H_AEG_CYCLADIC)     = 0.4567   95% CI [0.3068, 0.6127]
+    p(H_AEG_LOCAL_NON_CYC)= 0.1456   95% CI [0.0801, 0.2363]
+    p(H_ANATOLIAN_IE)     = 0.4036   95% CI [0.4036, 0.4036]
+    p(H_HATTIC)           = 0.2852   95% CI [0.2852, 0.2852]
+    p(H_LUWIC)            = 0.1997   95% CI [0.1997, 0.1997]
+
+  Modal identity stability across MC draws:
+    L0 modal:
+      H_NEO                  = 10000/10000 (100.0%)
+    L1 modal:
+      H_AEG_CYCLADIC         = 9954/10000 (99.5%)
+      H_AEG_LOCAL_NON_CYC    = 46/10000 (0.5%)
+    L2 modal:
+      H_ANATOLIAN_IE         = 10000/10000 (100.0%)
+
+  Joint posterior CIs:
+    (H_NEO, H_AEG_CYCLADIC, H_ANATOLIAN_IE) = 0.1416
+        95% CI [0.0914, 0.1934]  median 0.1402
+    (H_NEO, H_AEG_CYCLADIC, H_HATTIC      ) = 0.1000
+        95% CI [0.0646, 0.1367]  median 0.0991
+    (H_NEO, H_AEG_CYCLADIC, H_LUWIC       ) = 0.0700
+        95% CI [0.0452, 0.0957]  median 0.0694
+    (H_NEO, H_AEG_LOCAL_NON_CYC, H_ANATOLIAN_IE) = 0.0451
+        95% CI [0.0245, 0.0735]  median 0.0446
+    (H_NEO, H_TYR_AEGEAN, H_ANATOLIAN_IE)    = 0.0422
+        95% CI [0.0310, 0.0516]  median 0.0417
+
+==============================================================================
+G. SENSITIVITY SWEEP
+==============================================================================
+
+  case                                                    |  p(NEO) |  p(CYC) |  p(LOC) | p(ANAT_IE) |   joint
+  --------------------------------------------------------------------------------------------------------------
+  BASE   (R305=1.30, R306-L0=1.10, R306-L1=1.27, R307=1.05) |  0.7681 |  0.4567 |  0.1456 |     0.4036 |  0.1416
+  R306 ALL-L1 split (L0=1.00, L1=1.40)                    |  0.7506 |  0.4810 |  0.1391 |     0.4036 |  0.1457
+  R306 ALL-L0 split (L0=1.40, L1=1.00)                    |  0.8082 |  0.3983 |  0.1613 |     0.4036 |  0.1299
+  R305 WEAK (LR=1.10)                                     |  0.7681 |  0.4041 |  0.1800 |     0.4036 |  0.1253
+  R305 STRONG (LR=1.50)                                   |  0.7681 |  0.5015 |  0.1201 |     0.4036 |  0.1554
+  LR scale 0.5x (log-space)                               |  0.7550 |  0.3867 |  0.1806 |     0.4036 |  0.1178
+  LR scale 1.5x (log-space)                               |  0.7806 |  0.5276 |  0.1148 |     0.4036 |  0.1662
+
+  Joint posterior range across sensitivities:
+    min   0.1178   (LR scale 0.5x (log-space))
+    max   0.1662   (LR scale 1.5x (log-space))
+    range 0.0484
+
+==============================================================================
+H. R292 -> R311 EVOLUTION SUMMARY
+==============================================================================
+
+  L0:
+    H_NEO                  0.7414 -> 0.7681  delta = +0.0267
+    H_ANAT                 0.1884 -> 0.1690  delta = -0.0194
+    H_OTHER                0.0702 -> 0.0630  delta = -0.0072
+
+  L1:
+    H_AEG_CYCLADIC         0.3203 -> 0.4567  delta = +0.1364
+    H_AEG_LOCAL_NON_CYC    0.2192 -> 0.1456  delta = -0.0736
+    H_TYR_AEGEAN           0.1578 -> 0.1363  delta = -0.0215
+    H_TYR_ITALIC           0.1078 -> 0.0931  delta = -0.0147
+    H_TYR_OTHER            0.1001 -> 0.0864  delta = -0.0137
+    H_STEPPE               0.0948 -> 0.0819  delta = -0.0129
+
+  L2 (unchanged this round):
+    H_ANATOLIAN_IE         0.4036 -> 0.4036  delta = +0.0000
+    H_HATTIC               0.2852 -> 0.2852  delta = +0.0000
+    H_LUWIC                0.1997 -> 0.1997  delta = +0.0000
+    H_TYRSENIAN            0.0575 -> 0.0575  delta = +0.0000
+    H_AEGEAN_NEOLITHIC     0.0437 -> 0.0437  delta = +0.0000
+    H_OTHER                0.0082 -> 0.0082  delta = +0.0000
+    H_HURRIAN              0.0022 -> 0.0022  delta = +0.0000
+
+  Joint headline (NEO, CYC, ANAT_IE):
+    R292: 0.0958
+    R311: 0.1416    delta = +0.0457
+
+  CYC vs LOCAL_NON_CYC gap (L1):
+    R292: +0.1011
+    R311: +0.3111    delta = +0.2100
+
+==============================================================================
+I. FINAL HEADLINE TUPLE RECOMMENDATION
+==============================================================================
+
+  R311 RECOMMENDED HEADLINE TUPLE: (H_NEO, H_AEG_CYCLADIC, H_ANATOLIAN_IE)
+  Joint posterior:                  0.1416
+  MC 95% CI for joint:              [0.0914, 0.1934]
+  MC median:                        0.1402
+  Modal stability (L0 H_NEO):       10000/10000 (100.0%)
+  Modal stability (L1 CYCLADIC):    9954/10000 (99.5%)
+  Modal stability (L2 ANAT_IE):     10000/10000 (100.0%)
+
+  RECOMMENDATION:
+    R292 -> R311 headline tuple is PRESERVED.
+    (H_NEO, H_AEG_CYCLADIC, H_ANATOLIAN_IE) remains modal.
+    Joint posterior moves from 0.0958 to 0.1416
+    (delta = +0.0457).
+    The R305 aDNA L1 reinforcement is the largest single driver;
+    R306 Cretan-Mainland contributes ~40% LR jointly.
+
+  COVERAGE: cumulative joint posterior range across all sensitivities:
+    [0.1178, 0.1662]
+    Spread = 0.0484
+
+==============================================================================
+J. CAVEATS
+==============================================================================
+
+  1. HEURISTIC BAYESIAN.  All LR magnitudes (R305 aDNA, R306 Cretan-
+     Mainland, R307 Eteocretan) are JUDGEMENT CALLS calibrated from
+     the individual round verdicts.  The base LRs (1.30, 1.40, 1.05)
+     are mid-range readings.  Sensitivity sweep gives a +-50% log-
+     space range plus targeted variants for R305 weak/strong and
+     R306 L0/L1 split alternatives.
+
+  2. R305 LR=1.30 IS THE STRONGEST INDIVIDUAL SIGNAL.  The +1.48 z-
+     score PCA offset is independent corroboration of H_AEG_CYCLADIC
+     against H_AEG_LOCAL_NON_CYC.  Strong-but-modest reading: 1.30
+     reflects an aDNA-anchored independent line of evidence.  Some
+     readers would justify LR=1.5; weaker readers LR=1.1.
+
+  3. R306 LR=1.40 IS JOINT-LEVEL.  The Cretan-vs-Mainland substrate
+     test (p=4.07e-05) is highly significant but addresses a
+     SUBSTRATE-CONTINUITY question that spans L0 and L1.  We split
+     the LR multiplicatively into LR_L0=1.10 and LR_L1=1.27 (product
+     ~ 1.40).  Sensitivity variants assign the full 1.40 entirely
+     to L0 or entirely to L1; the base symmetric split is the
+     pre-registered allocation.
+
+  4. R307 LR=1.05 IS A WEAK CONFIRMATORY UPDATE.  The Eteocretan-
+     LinA NULL is exactly what R178 predicted (admin acrolect dies);
+     it does not strongly DISCRIMINATE between L0 alternatives.
+     The mild 1.05 reflects the confirmatory rather than diagnostic
+     character of the evidence.
+
+  5. CONDITIONAL INDEPENDENCE.  R305, R306, R307 are treated as
+     conditionally independent updates.  They ARE largely independent:
+       * R305 = aDNA PCA offset (genetic/demographic)
+       * R306 = Cretan-Mainland substrate test (lexical/distributional)
+       * R307 = Eteocretan feature-level NULL (typological)
+     Each addresses a different layer of evidence.  Cross-coupling
+     is weak but non-zero (R305 and R306 both ultimately speak to
+     Cycladic L1 demics).  Naive multiplication may modestly over-
+     count.
+
+  6. L2 UNCHANGED THIS ROUND.  Rounds R305-R308 do not directly
+     update L2.  R297 ROC validation is L2-umbrella confidence-only.
+     R308 is a refinement of R306's substrate-decay reading.  The
+     L2 modal (H_ANATOLIAN_IE umbrella) and its sub-bucket structure
+     are carried forward from R292.
+
+  7. UMBRELLA STABILITY.  The L2 umbrella (Anatolian-area substrate)
+     remains the interpretively stable quantity.  Whether the modal
+     sub-bucket is H_ANATOLIAN_IE, H_HATTIC, or H_LUWIC is
+     methodology-contingent; the umbrella mass (~70%) is robust.
+
+==============================================================================
+END R311
+==============================================================================
