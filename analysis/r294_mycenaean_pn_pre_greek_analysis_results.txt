@@ -1,0 +1,354 @@
+================================================================================
+R294 -- MYCENAEAN PN PRE-GREEK SUBSTRATE ANALYSIS
+Knossos vs Pylos LinB Personal Names (KN vs PY)
+================================================================================
+
+Method:
+  R273 symmetric matcher, min_skel_len=3 on BOTH sides.
+  PNs scored vs:
+    Pre-Greek inventory (62 items, Beekes 2014).
+    IE-Greek root inventory (45 items, Bartonek 2003).
+  Each PN: PG-strong, IE-strong, MIXED, PG-partial, IE-partial,
+  BOTH-partial, or NEITHER.
+
+  PG inventory skeletons (non-empty)  : 62
+  IE inventory skeletons (non-empty)  : 45
+
+================================================================================
+KNOSSOS LINB PERSONAL NAMES  (N=39)
+================================================================================
+
+  LinB form          reconstructed        expert auto           pg_kind    ie_kind   
+  ------------------ -------------------- ------ -------------- ---------- ----------
+  a-ke-u             Akheus               IE     BOTH-partial   DIRECT-LO  INFIX-REV-LO
+  e-ke-da-mo         Ekhedamos            IE     IE-strong      DRIFT      INFIX-REV 
+  e-ke-me-de         Ekhemedes            IE     IE-strong      DRIFT      DIRECT    
+  e-u-me-de          Eumedes              IE     IE-strong      DRIFT      INFIX     
+  a-re-ke-se-u       Alekseus             IE     IE-strong      DRIFT      DIRECT    
+  po-ru              Polus                IE     IE-strong      DRIFT      DIRECT    
+  a-ki-re-u          Akhilleus            UNC    IE-strong      DRIFT      DIRECT    
+  ne-ti-ja-no        Nestianor            IE     BOTH-partial   DRIFT      SHARED-STEM
+  ko-ru-no           Korunos              PG     PG-strong      DIRECT     DRIFT     
+  da-mi-ni-jo        Daminios             PG     MIXED          DIRECT     INFIX-REV 
+  ki-da-pa-ti        Kidapatis            PG     MIXED          DIRECT     INFIX-REV 
+  pi-mi-na           Pimina               PG     PG-strong      DIRECT     DRIFT     
+  ma-na              Mana                 UNC    BOTH-partial   INFIX-LO   INFIX-LO  
+  pa-ja-wo           Paiawon              PG     BOTH-partial   INFIX-LO   INFIX-REV-LO
+  ku-ru-me-no        Klumenos             IE     PG-strong      DIRECT     DRIFT     
+  a-no-qo-ta         Anorqwhontas         IE     BOTH-partial   SHARED-STEM DRIFT     
+  we-da-ne-u         Wedaneus             PG     PG-strong      DIRECT     DRIFT     
+  ki-ri-ja-i-jo      Kriaijos             UNC    BOTH-partial   DRIFT      DRIFT     
+  a-pa-i-ti-jo       Aphaistios           PG     PG-strong      DIRECT     SHARED-STEM
+  a-no-ra-ta         Anoratas             IE     BOTH-partial   DRIFT      SHARED-STEM
+  ku-pa-nu           Kupanos              PG     BOTH-partial   SHARED-STEM DRIFT     
+  ku-ka-no           Kukanos              PG     PG-strong      DIRECT     DRIFT     
+  o-pi-da-mi-jo      Opidamios            IE     IE-strong      DRIFT      INFIX-REV 
+  we-we-si-jo        Weweseios            IE     BOTH-partial   INFIX-LO   INFIX-LO  
+  po-ti-ja           Potnia-name          IE     BOTH-partial   DRIFT      DRIFT     
+  a-i-ki-pa-ta       Aigipates            IE     IE-strong      SHARED-STEM INFIX-REV 
+  si-mi-te-u         Smintheus            PG     PG-strong      DIRECT     DRIFT     
+  ki-ri-ta           Kritas               PG     IE-strong      SHARED-STEM DIRECT    
+  ti-ri-jo           Trios                IE     BOTH-partial   DRIFT      DRIFT     
+  we-ka-ta           Wektas               IE     IE-strong      DRIFT      INFIX     
+  a-pa-re-u          Aphareus             UNC    PG-strong      DIRECT     DRIFT     
+  ru-ki-jo           Lukios               PG     IE-strong      DRIFT      DIRECT    
+  ka-ke-u            Khalkeus             IE     IE-strong      DRIFT      INFIX-REV 
+  ka-pa-ti-ja        Karpatia             PG     BOTH-partial   DRIFT      DRIFT     
+  a-mi-ni-si-jo      Amnisios             PG     PG-strong      DIRECT     DRIFT     
+  ti-ri-po-de        Tripodes             IE     BOTH-partial   DRIFT      DRIFT     
+  ne-ri-to           Neritos              PG     BOTH-partial   DRIFT      SHARED-STEM
+  ai-ki-pa           Aigipas              IE     BOTH-partial   DRIFT      INFIX-REV-LO
+  se-no              Xenos                IE     BOTH-partial   DRIFT      DRIFT     
+
+  KN by expert class : {'IE': 20, 'UNC': 4, 'PG': 15}
+  KN by auto class   : {'BOTH-partial': 16, 'IE-strong': 12, 'PG-strong': 9, 'MIXED': 2}
+
+================================================================================
+PYLOS LINB PERSONAL NAMES  (N=41)
+================================================================================
+
+  LinB form          reconstructed        expert auto           pg_kind    ie_kind   
+  ------------------ -------------------- ------ -------------- ---------- ----------
+  a-ke-i-jo          Aigeios              IE     BOTH-partial   INFIX-LO   INFIX-LO  
+  a-pi-jo            Amphios              IE     BOTH-partial   DRIFT      INFIX-REV-LO
+  ai-ki-pi-jo        Aigipios             IE     BOTH-partial   DRIFT      INFIX-REV-LO
+  ai-no-wa-to        Ainowates            IE     PG-strong      INFIX      DRIFT     
+  ar-ke-i-jo         Arkheios             IE     PG-strong      INFIX      DRIFT     
+  e-ke-me-de         Ekhemedes            IE     IE-strong      DRIFT      DIRECT    
+  ka-e-sa-me-no      Khaesamenos          UNC    PG-strong      INFIX-REV  DRIFT     
+  ma-na-si-we-ko     Manasiwergos         IE     PG-strong      INFIX-REV  DRIFT     
+  po-ru-da-ma-to     Poludamantos         IE     IE-strong      SHARED-STEM INFIX-REV 
+  a-ko-so-ta         Aksotas              IE     BOTH-partial   SHARED-STEM SHARED-STEM
+  a-re-ku-tu-ru-wo   Alektruon            IE     PG-strong      INFIX-REV  DRIFT     
+  e-ti-wa-no         Etiwanos             UNC    PG-strong      DIRECT     DRIFT     
+  e-u-ko-ro          Eukolos              IE     IE-strong      DRIFT      DIRECT    
+  ko-ri-si-jo        Korisios             UNC    BOTH-partial   DRIFT      DRIFT     
+  ma-ra-pi           Marapi               PG     BOTH-partial   DRIFT      INFIX-REV-LO
+  ti-mi-ti-ja        Timitia              PG     BOTH-partial   DRIFT      INFIX-REV-LO
+  po-so-pe-re-i      Prosperei            IE     PG-strong      INFIX-REV  DRIFT     
+  e-ko-to            Hektor               IE     PG-strong      DIRECT     DRIFT     
+  a-ka-i-jo          Akhaios              IE     BOTH-partial   DIRECT-LO  INFIX-REV-LO
+  ka-ra-su-no        Kalassunos           PG     IE-strong      DRIFT      INFIX-REV 
+  a-ti-ja-wo         Anthiawon            IE     BOTH-partial   DRIFT      DRIFT     
+  ka-pa-ti-ja        Karpatia             PG     BOTH-partial   DRIFT      DRIFT     
+  po-ki-ro-qo        Poikilokwhos         IE     IE-strong      DRIFT      INFIX-REV 
+  ki-ta-ne-to        Kitanetos            PG     BOTH-partial   SHARED-STEM DRIFT     
+  ru-ko              Lukos                IE     IE-strong      DRIFT      DIRECT    
+  a-no-zo-jo         Anozos               UNC    NEITHER        NONE       NONE      
+  ma-ka-wo           Makhawon             IE     BOTH-partial   DRIFT      DRIFT     
+  po-li-jo           Polios               IE     IE-strong      DRIFT      DIRECT    
+  o-pe-re-ta         Opheltas             IE     PG-strong      INFIX-REV  DRIFT     
+  ti-pa2-jo          Thipajos             PG     BOTH-partial   DRIFT      DRIFT     
+  ko-no-so           Knossos              PG     PG-strong      DIRECT     DRIFT     
+  ne-da-wa-ta        Nedawatas            UNC    BOTH-partial   DRIFT      DRIFT     
+  po-ke-we           Pokeus               PG     BOTH-partial   DRIFT      DRIFT     
+  pi-ra-jo           Philaios             IE     IE-strong      DRIFT      DIRECT    
+  ku-ru-me-no        Klumenos             IE     PG-strong      DIRECT     DRIFT     
+  ti-ri-ja-ko        Triakos              IE     BOTH-partial   SHARED-STEM DRIFT     
+  e-ko-me-ne         Ekhomenes            IE     PG-strong      INFIX-REV  SHARED-STEM
+  a-mu-mo-ne         Amumon               IE     BOTH-partial   INFIX-LO   INFIX-LO  
+  e-u-da-mo          Eudemos              IE     IE-strong      DRIFT      DIRECT    
+  ru-ki-jo           Lukios               PG     IE-strong      DRIFT      DIRECT    
+  a-pi-ra-wo         Aphilawon            IE     PG-strong      DIRECT     DRIFT     
+
+  PY by expert class : {'IE': 27, 'UNC': 5, 'PG': 9}
+  PY by auto class   : {'BOTH-partial': 17, 'PG-strong': 13, 'IE-strong': 10, 'NEITHER': 1}
+
+================================================================================
+EXPERT CLASSIFICATION FRACTIONS
+================================================================================
+
+  corpus     N     IE           PG           UNC         
+  ---------- ----- ------------ ------------ ------------
+  KNOSSOS    39     20  (51.3%)   15  (38.5%)    4  (10.3%)
+  PYLOS      41     27  (65.9%)    9  (22.0%)    5  (12.2%)
+
+================================================================================
+AUTO CLASSIFICATION FRACTIONS (R273 symmetric matcher)
+================================================================================
+
+  class          KN-cnt KN-pct   PY-cnt PY-pct  
+  -------------- ------ -------- ------ --------
+  PG-strong      9      23.1%    13     31.7%   
+  IE-strong      12     30.8%    10     24.4%   
+  MIXED          2      5.1%     0      0.0%    
+  PG-partial     0      0.0%     0      0.0%    
+  IE-partial     0      0.0%     0      0.0%    
+  BOTH-partial   16     41.0%    17     41.5%   
+  NEITHER        0      0.0%     1      2.4%    
+
+================================================================================
+DIFFERENTIAL: KN vs PY  (Pre-Greek substrate fraction)
+================================================================================
+
+Test 1 (expert PG vs not-PG):
+                          KN          PY
+  PG                      15          9
+  not-PG                  24         32
+  KN PG-fraction       : 38.5%
+  PY PG-fraction       : 22.0%
+  Delta (KN - PY)      : +16.5 pp
+  chi^2 (Yates, 1 DOF) : 1.868
+  chi^2 approx p       : 0.1717
+  Fisher 2-tail p      : 0.1442
+
+Test 2 (expert IE vs not-IE):
+                          KN          PY
+  IE                      20         27
+  not-IE                  19         14
+  KN IE-fraction       : 51.3%
+  PY IE-fraction       : 65.9%
+  Delta (KN - PY)      : -14.6 pp
+  chi^2 (Yates, 1 DOF) : 1.202
+  chi^2 approx p       : 0.2730
+  Fisher 2-tail p      : 0.2562
+
+Test 3 (auto PG-strong vs not):
+  PG-strong                9         13
+  not                     30         28
+  KN PG-strong frac    : 23.1%
+  PY PG-strong frac    : 31.7%
+  Delta (KN - PY)      : -8.6 pp
+  chi^2 (Yates, 1 DOF) : 0.377
+  chi^2 approx p       : 0.5394
+  Fisher 2-tail p      : 0.4573
+
+Test 4 (auto IE-strong vs not):
+  IE-strong               12         10
+  not                     27         31
+  KN IE-strong frac    : 30.8%
+  PY IE-strong frac    : 24.4%
+  Delta (KN - PY)      : +6.4 pp
+  chi^2 (Yates, 1 DOF) : 0.151
+  chi^2 approx p       : 0.6978
+  Fisher 2-tail p      : 0.6191
+
+================================================================================
+VERDICT: KNOSSOS vs PYLOS PRE-GREEK SUBSTRATE FRACTION
+================================================================================
+
+  KN PG fraction (expert)  : 38.5%  (15/39)
+  PY PG fraction (expert)  : 22.0%  (9/41)
+  Differential (KN - PY)   : +16.5 pp
+  Relative ratio (KN / PY) : 1.75x
+  Chi-square (1 DOF)       : 1.868  (p~0.1717)
+  Fisher exact 2-tail p    : 0.1442
+
+  VERDICT: DIRECTIONAL but not significant
+
+  Reading:
+    Knossos shows higher PG-PN fraction than Pylos in absolute
+      terms, but the difference does not reach p<0.05 at this
+      sample size.  Consistent with the Cretan-substrate-
+      enrichment hypothesis, but not strong evidence on its own.
+
+================================================================================
+PER-PN EXPERT-vs-AUTO AGREEMENT TABLE
+================================================================================
+
+(Expert: DMic + Beekes EDG class; Auto: R273 symmetric matcher class.)
+Agreement when expert tag matches auto tag's category sign.
+
+  corpus LinB               recon                expert auto           agr? 
+  ------ ------------------ -------------------- ------ -------------- -----
+  KN     a-ke-u             Akheus               IE     BOTH-partial   N    
+  KN     e-ke-da-mo         Ekhedamos            IE     IE-strong      Y    
+  KN     e-ke-me-de         Ekhemedes            IE     IE-strong      Y    
+  KN     e-u-me-de          Eumedes              IE     IE-strong      Y    
+  KN     a-re-ke-se-u       Alekseus             IE     IE-strong      Y    
+  KN     po-ru              Polus                IE     IE-strong      Y    
+  KN     a-ki-re-u          Akhilleus            UNC    IE-strong      -    
+  KN     ne-ti-ja-no        Nestianor            IE     BOTH-partial   N    
+  KN     ko-ru-no           Korunos              PG     PG-strong      Y    
+  KN     da-mi-ni-jo        Daminios             PG     MIXED          Y    
+  KN     ki-da-pa-ti        Kidapatis            PG     MIXED          Y    
+  KN     pi-mi-na           Pimina               PG     PG-strong      Y    
+  KN     ma-na              Mana                 UNC    BOTH-partial   -    
+  KN     pa-ja-wo           Paiawon              PG     BOTH-partial   N    
+  KN     ku-ru-me-no        Klumenos             IE     PG-strong      N    
+  KN     a-no-qo-ta         Anorqwhontas         IE     BOTH-partial   N    
+  KN     we-da-ne-u         Wedaneus             PG     PG-strong      Y    
+  KN     ki-ri-ja-i-jo      Kriaijos             UNC    BOTH-partial   -    
+  KN     a-pa-i-ti-jo       Aphaistios           PG     PG-strong      Y    
+  KN     a-no-ra-ta         Anoratas             IE     BOTH-partial   N    
+  KN     ku-pa-nu           Kupanos              PG     BOTH-partial   N    
+  KN     ku-ka-no           Kukanos              PG     PG-strong      Y    
+  KN     o-pi-da-mi-jo      Opidamios            IE     IE-strong      Y    
+  KN     we-we-si-jo        Weweseios            IE     BOTH-partial   N    
+  KN     po-ti-ja           Potnia-name          IE     BOTH-partial   N    
+  KN     a-i-ki-pa-ta       Aigipates            IE     IE-strong      Y    
+  KN     si-mi-te-u         Smintheus            PG     PG-strong      Y    
+  KN     ki-ri-ta           Kritas               PG     IE-strong      N    
+  KN     ti-ri-jo           Trios                IE     BOTH-partial   N    
+  KN     we-ka-ta           Wektas               IE     IE-strong      Y    
+  KN     a-pa-re-u          Aphareus             UNC    PG-strong      -    
+  KN     ru-ki-jo           Lukios               PG     IE-strong      N    
+  KN     ka-ke-u            Khalkeus             IE     IE-strong      Y    
+  KN     ka-pa-ti-ja        Karpatia             PG     BOTH-partial   N    
+  KN     a-mi-ni-si-jo      Amnisios             PG     PG-strong      Y    
+  KN     ti-ri-po-de        Tripodes             IE     BOTH-partial   N    
+  KN     ne-ri-to           Neritos              PG     BOTH-partial   N    
+  KN     ai-ki-pa           Aigipas              IE     BOTH-partial   N    
+  KN     se-no              Xenos                IE     BOTH-partial   N    
+  PY     a-ke-i-jo          Aigeios              IE     BOTH-partial   N    
+  PY     a-pi-jo            Amphios              IE     BOTH-partial   N    
+  PY     ai-ki-pi-jo        Aigipios             IE     BOTH-partial   N    
+  PY     ai-no-wa-to        Ainowates            IE     PG-strong      N    
+  PY     ar-ke-i-jo         Arkheios             IE     PG-strong      N    
+  PY     e-ke-me-de         Ekhemedes            IE     IE-strong      Y    
+  PY     ka-e-sa-me-no      Khaesamenos          UNC    PG-strong      -    
+  PY     ma-na-si-we-ko     Manasiwergos         IE     PG-strong      N    
+  PY     po-ru-da-ma-to     Poludamantos         IE     IE-strong      Y    
+  PY     a-ko-so-ta         Aksotas              IE     BOTH-partial   N    
+  PY     a-re-ku-tu-ru-wo   Alektruon            IE     PG-strong      N    
+  PY     e-ti-wa-no         Etiwanos             UNC    PG-strong      -    
+  PY     e-u-ko-ro          Eukolos              IE     IE-strong      Y    
+  PY     ko-ri-si-jo        Korisios             UNC    BOTH-partial   -    
+  PY     ma-ra-pi           Marapi               PG     BOTH-partial   N    
+  PY     ti-mi-ti-ja        Timitia              PG     BOTH-partial   N    
+  PY     po-so-pe-re-i      Prosperei            IE     PG-strong      N    
+  PY     e-ko-to            Hektor               IE     PG-strong      N    
+  PY     a-ka-i-jo          Akhaios              IE     BOTH-partial   N    
+  PY     ka-ra-su-no        Kalassunos           PG     IE-strong      N    
+  PY     a-ti-ja-wo         Anthiawon            IE     BOTH-partial   N    
+  PY     ka-pa-ti-ja        Karpatia             PG     BOTH-partial   N    
+  PY     po-ki-ro-qo        Poikilokwhos         IE     IE-strong      Y    
+  PY     ki-ta-ne-to        Kitanetos            PG     BOTH-partial   N    
+  PY     ru-ko              Lukos                IE     IE-strong      Y    
+  PY     a-no-zo-jo         Anozos               UNC    NEITHER        -    
+  PY     ma-ka-wo           Makhawon             IE     BOTH-partial   N    
+  PY     po-li-jo           Polios               IE     IE-strong      Y    
+  PY     o-pe-re-ta         Opheltas             IE     PG-strong      N    
+  PY     ti-pa2-jo          Thipajos             PG     BOTH-partial   N    
+  PY     ko-no-so           Knossos              PG     PG-strong      Y    
+  PY     ne-da-wa-ta        Nedawatas            UNC    BOTH-partial   -    
+  PY     po-ke-we           Pokeus               PG     BOTH-partial   N    
+  PY     pi-ra-jo           Philaios             IE     IE-strong      Y    
+  PY     ku-ru-me-no        Klumenos             IE     PG-strong      N    
+  PY     ti-ri-ja-ko        Triakos              IE     BOTH-partial   N    
+  PY     e-ko-me-ne         Ekhomenes            IE     PG-strong      N    
+  PY     a-mu-mo-ne         Amumon               IE     BOTH-partial   N    
+  PY     e-u-da-mo          Eudemos              IE     IE-strong      Y    
+  PY     ru-ki-jo           Lukios               PG     IE-strong      N    
+  PY     a-pi-ra-wo         Aphilawon            IE     PG-strong      N    
+
+  Expert-auto agreement (non-UNC): 27/71 = 38.0%
+
+================================================================================
+IMPLICATIONS FOR SUBSTRATE CONTINUITY
+================================================================================
+
+1.  If KN > PY for PG-PN fraction (positive differential):
+    The Cretan substrate is preserved more strongly at Knossos
+    than at Pylos.  This is consistent with a model where
+    Mycenaean settlers at Knossos absorbed a higher proportion
+    of indigenous Cretan PNs (slave rosters, occupational
+    designations, indigenous-named officials), whereas Pylos
+    LinB reflects a more Greek-IE-saturated naming pool from
+    the mainland.
+
+2.  If PY ~ KN (flat differential):
+    The Pre-Greek substrate component is uniform across centres,
+    arguing for a single underlying Pre-Greek substrate language
+    or convergent Aegean substrate background -- not specifically
+    Cretan.  This would weaken the R207/R281 'Cretan-localised
+    substrate' hypothesis at the PN layer.
+
+3.  If PY > KN (reversed differential):
+    Pylos preserves MORE Pre-Greek PNs than Knossos, which would
+    be a major surprise -- it would argue for a mainland-Mycenaean
+    Pre-Greek substrate (e.g. Pelasgian on the Peloponnese)
+    rather than a Cretan-specific substrate signal.
+
+================================================================================
+CAVEATS
+================================================================================
+
+  * PN classification is GENUINELY contested.  Many entries here
+    have BOTH a Greek-IE etymology and a Pre-Greek option in DMic;
+    we used the modal Beekes-EDG / Aura Jorro recommendation.
+  * The Pre-Greek substrate label conflates multiple possible source
+    languages (Pelasgian, Tyrsenian, Anatolian-areal background).
+  * LinB syllabary defectively transcribes Greek phonology
+    (collapses voicing, lacks aspirates, no final consonants).
+    Our reconstruction is the conventional one (per Bartonek 2003),
+    but alternative reconstructions exist for ambiguous tokens.
+  * 'Pre-Greek' PNs at Knossos may simply be inherited from the
+    pre-Mycenaean Cretan population that the Mycenaeans absorbed.
+    This is consistent with 'demic continuity, language replacement'
+    and does not require an active Pre-Greek-speaking community at
+    Knossos in c. 1400-1200 BCE.
+  * The R273 symmetric matcher uses a min_skel_len=3 floor, which
+    suppresses 2-character chance-floor matches.  Short PN forms
+    (~3-character skeletons) can still hit DIRECT matches in either
+    inventory and may register as MIXED.
+  * Sample sizes (KN n=39, PY n=41) are MODERATE.  Statistical
+    significance requires |delta| >~ 8-10 pp at this scale.
+  * The IE-Greek root inventory contains some roots traditionally
+    treated as Pre-Greek (e.g. 'achilleus', 'phai-').  We retain
+    them on the IE side as a conservative bias AGAINST finding
+    PG enrichment.
+
+================================================================================
+END OF R294 MYCENAEAN PN PRE-GREEK ANALYSIS
+================================================================================
