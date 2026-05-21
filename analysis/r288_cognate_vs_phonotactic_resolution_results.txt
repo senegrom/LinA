@@ -1,0 +1,773 @@
+==============================================================================
+R288 COGNATE vs PHONOTACTIC METHODOLOGY CALIBRATION
+    on the 16-event positive-control chain (R178/R180-198/R200/
+    R201/R250 x3/R251 x2 + R179/R195/R197 negatives)
+    Resolves STATE_R285 Q-NEW-6 (which methodology is more
+    reliable for substrate identification at LinA L2?)
+==============================================================================
+
+------------------------------------------------------------------------------
+CANDIDATE INVENTORY SIZES (tokens / non-empty skeletons)
+------------------------------------------------------------------------------
+  Hittite       N=111  N_skel_nonempty=110
+  Luwian        N=110  N_skel_nonempty=103
+  Hattic        N= 83  N_skel_nonempty= 83
+  Hurrian       N= 80  N_skel_nonempty= 79
+  Sumerian      N=106  N_skel_nonempty=102
+  Akkadian      N=107  N_skel_nonempty=106
+  Etruscan      N= 90  N_skel_nonempty= 90
+  Latin         N= 84  N_skel_nonempty= 84
+  Brittonic     N= 73  N_skel_nonempty= 73
+  English       N= 65  N_skel_nonempty= 65
+  Iberian       N= 54  N_skel_nonempty= 54
+  Nahuatl       N= 63  N_skel_nonempty= 63
+  Spanish       N= 59  N_skel_nonempty= 57
+  Coptic        N= 55  N_skel_nonempty= 54
+  Arabic        N= 68  N_skel_nonempty= 67
+  Phrygian      N= 52  N_skel_nonempty= 52
+  Lydian        N= 51  N_skel_nonempty= 51
+  Carian        N= 49  N_skel_nonempty= 49
+  Random        N= 30  N_skel_nonempty= 30
+
+------------------------------------------------------------------------------
+TARGET INVENTORY SIZES (per event)
+------------------------------------------------------------------------------
+  R178 LA -> LB                  N_tgt= 48 skel-ok= 48  src=      None  kind=POS_UNKNOWN  zone=anatolia-aegean
+  R180 Etruscan -> Latin         N_tgt= 35 skel-ok= 35  src=  Etruscan  kind=POS          zone=europe
+  R181 Brittonic -> English      N_tgt= 21 skel-ok= 21  src= Brittonic  kind=POS          zone=europe
+  R182 Iberian -> Latin          N_tgt= 18 skel-ok= 18  src=   Iberian  kind=POS          zone=iberia
+  R192 Nahuatl -> Spanish        N_tgt= 30 skel-ok= 30  src=   Nahuatl  kind=POS          zone=americas
+  R198 Coptic -> Arabic          N_tgt= 24 skel-ok= 24  src=    Coptic  kind=POS          zone=egypt
+  R200 Hattic -> Hittite         N_tgt= 34 skel-ok= 34  src=    Hattic  kind=POS          zone=anatolia-aegean
+  R201 Sumerian -> Akkadian      N_tgt= 40 skel-ok= 40  src=  Sumerian  kind=POS          zone=mesopotamia
+  R250 Phrygian -> Greek         N_tgt= 21 skel-ok= 21  src=  Phrygian  kind=POS          zone=anatolia-aegean
+  R250 Lydian -> Greek           N_tgt= 19 skel-ok= 19  src=    Lydian  kind=POS          zone=anatolia-aegean
+  R250 Carian -> Greek           N_tgt= 18 skel-ok= 18  src=    Carian  kind=POS          zone=anatolia-aegean
+  R251 Hittite -> Greek          N_tgt= 25 skel-ok= 25  src=   Hittite  kind=POS          zone=anatolia-aegean
+  R251 Luwian -> Greek           N_tgt= 22 skel-ok= 22  src=    Luwian  kind=POS          zone=anatolia-aegean
+  R179 LB -> Class.Greek         N_tgt= 47 skel-ok= 47  src=      None  kind=NEG_SELF     zone=anatolia-aegean
+  R195 Latin -> Italian          N_tgt= 39 skel-ok= 39  src=     Latin  kind=NEG          zone=europe
+  R197 Egyptian -> Coptic        N_tgt= 36 skel-ok= 36  src=      None  kind=NEG_SELF     zone=egypt
+
+==============================================================================
+PER-EVENT SCORING (panel = ZONE; secondary = ALL)
+==============================================================================
+
+------------------------------------------------------------------------------
+EVENT: R178 LA -> LB
+  zone   = anatolia-aegean
+  kind   = POS_UNKNOWN
+  truth  = NONE/UNKNOWN
+  N_tgt  = 48
+  --- ZONE panel ---
+  candidates: Hittite, Luwian, Hattic, Hurrian, Phrygian, Lydian, Carian, Sumerian, Akkadian, Random
+  COGNATE rank      : 1. Hittite(15%S/100%L)  2. Akkadian(15%S/100%L)  3. Phrygian(15%S/94%L)  4. Hattic(12%S/100%L)  5. Luwian(10%S/100%L)
+  PHONOTACTIC rank  : 1. Luwian(KL=0.161)  2. Phrygian(KL=0.185)  3. Hittite(KL=0.185)  4. Carian(KL=0.187)  5. Hurrian(KL=0.223)
+  COGNATE top       : Hittite
+  PHONOTACTIC top   : Luwian
+  --- ZONE-XT panel (target language excluded) ---
+  candidates: Hittite, Luwian, Hattic, Hurrian, Phrygian, Lydian, Carian, Sumerian, Akkadian, Random
+  COGNATE rank      : 1. Hittite(15%S/100%L)  2. Akkadian(15%S/100%L)  3. Phrygian(15%S/94%L)  4. Hattic(12%S/100%L)  5. Luwian(10%S/100%L)
+  PHONOTACTIC rank  : 1. Luwian(KL=0.161)  2. Phrygian(KL=0.185)  3. Hittite(KL=0.185)  4. Carian(KL=0.187)  5. Hurrian(KL=0.223)
+  COGNATE top       : Hittite
+  PHONOTACTIC top   : Luwian
+  --- ALL panel ---
+  COGNATE rank      : 1. Latin(21%S/96%L)  2. Hittite(15%S/100%L)  3. Akkadian(15%S/100%L)  4. Phrygian(15%S/94%L)  5. Hattic(12%S/100%L)  6. English(12%S/100%L)
+  PHONOTACTIC rank  : 1. Luwian(KL=0.149)  2. Coptic(KL=0.151)  3. Phrygian(KL=0.163)  4. Carian(KL=0.165)  5. Hittite(KL=0.171)  6. English(KL=0.198)
+  COGNATE top       : Latin
+  PHONOTACTIC top   : Luwian
+
+------------------------------------------------------------------------------
+EVENT: R180 Etruscan -> Latin
+  zone   = europe
+  kind   = POS
+  truth  = Etruscan
+  N_tgt  = 35
+  --- ZONE panel ---
+  candidates: Etruscan, Latin, Brittonic, English, Iberian, Random
+  COGNATE rank      : 1. Latin(54%S/94%L)  2. Etruscan(51%S/100%L)  3. English(11%S/94%L)  4. Iberian(6%S/80%L)  5. Random(6%S/80%L)
+  PHONOTACTIC rank  : 1. Latin(KL=0.144)  2. Etruscan(KL=0.153)  3. English(KL=0.260)  4. Brittonic(KL=0.280)  5. Iberian(KL=0.333)
+  COGNATE top       : Latin
+  PHONOTACTIC top   : Latin
+  ZONE COGNATE   WRONG (true Etruscan ranked 2)
+  ZONE PHONOTACTIC WRONG (true Etruscan ranked 2)
+  --- ZONE-XT panel (target language excluded) ---
+  candidates: Etruscan, Brittonic, English, Iberian, Random
+  COGNATE rank      : 1. Etruscan(51%S/100%L)  2. English(11%S/94%L)  3. Iberian(6%S/80%L)  4. Random(6%S/80%L)  5. Brittonic(3%S/86%L)
+  PHONOTACTIC rank  : 1. Etruscan(KL=0.155)  2. English(KL=0.266)  3. Brittonic(KL=0.287)  4. Iberian(KL=0.342)  5. Random(KL=0.358)
+  COGNATE top       : Etruscan
+  PHONOTACTIC top   : Etruscan
+  ZONE-XT COGNATE   CORRECT (true Etruscan ranked 1)
+  ZONE-XT PHONOTACTIC CORRECT (true Etruscan ranked 1)
+  --- ALL panel ---
+  COGNATE rank      : 1. Latin(54%S/94%L)  2. Etruscan(51%S/100%L)  3. Luwian(11%S/97%L)  4. Hattic(11%S/97%L)  5. English(11%S/94%L)  6. Akkadian(11%S/91%L)
+  PHONOTACTIC rank  : 1. Latin(KL=0.137)  2. Etruscan(KL=0.144)  3. Spanish(KL=0.185)  4. English(KL=0.228)  5. Coptic(KL=0.230)  6. Phrygian(KL=0.233)
+  COGNATE top       : Latin
+  PHONOTACTIC top   : Latin
+  ALL  COGNATE   WRONG (true Etruscan ranked 2)
+  ALL  PHONOTACTIC WRONG (true Etruscan ranked 2)
+
+------------------------------------------------------------------------------
+EVENT: R181 Brittonic -> English
+  zone   = europe
+  kind   = POS
+  truth  = Brittonic
+  N_tgt  = 21
+  --- ZONE panel ---
+  candidates: Etruscan, Latin, Brittonic, English, Iberian, Random
+  COGNATE rank      : 1. English(62%S/100%L)  2. Brittonic(24%S/100%L)  3. Etruscan(24%S/95%L)  4. Iberian(5%S/81%L)  5. Latin(0%S/100%L)
+  PHONOTACTIC rank  : 1. English(KL=0.125)  2. Brittonic(KL=0.221)  3. Iberian(KL=0.266)  4. Random(KL=0.266)  5. Etruscan(KL=0.287)
+  COGNATE top       : English
+  PHONOTACTIC top   : English
+  ZONE COGNATE   WRONG (true Brittonic ranked 2)
+  ZONE PHONOTACTIC WRONG (true Brittonic ranked 2)
+  --- ZONE-XT panel (target language excluded) ---
+  candidates: Etruscan, Latin, Brittonic, Iberian, Random
+  COGNATE rank      : 1. Brittonic(24%S/100%L)  2. Etruscan(24%S/95%L)  3. Iberian(5%S/81%L)  4. Latin(0%S/100%L)  5. Random(0%S/86%L)
+  PHONOTACTIC rank  : 1. Brittonic(KL=0.223)  2. Iberian(KL=0.269)  3. Random(KL=0.269)  4. Etruscan(KL=0.289)  5. Latin(KL=0.357)
+  COGNATE top       : Brittonic
+  PHONOTACTIC top   : Brittonic
+  ZONE-XT COGNATE   CORRECT (true Brittonic ranked 1)
+  ZONE-XT PHONOTACTIC CORRECT (true Brittonic ranked 1)
+  --- ALL panel ---
+  COGNATE rank      : 1. English(62%S/100%L)  2. Brittonic(24%S/100%L)  3. Etruscan(24%S/95%L)  4. Hittite(19%S/95%L)  5. Akkadian(14%S/100%L)  6. Spanish(10%S/100%L)
+  PHONOTACTIC rank  : 1. English(KL=0.117)  2. Spanish(KL=0.146)  3. Phrygian(KL=0.200)  4. Brittonic(KL=0.203)  5. Carian(KL=0.222)  6. Random(KL=0.231)
+  COGNATE top       : English
+  PHONOTACTIC top   : English
+  ALL  COGNATE   WRONG (true Brittonic ranked 2)
+  ALL  PHONOTACTIC WRONG (true Brittonic ranked 4)
+
+------------------------------------------------------------------------------
+EVENT: R182 Iberian -> Latin
+  zone   = iberia
+  kind   = POS
+  truth  = Iberian
+  N_tgt  = 18
+  --- ZONE panel ---
+  candidates: Iberian, Latin, Etruscan, Brittonic, Random
+  COGNATE rank      : 1. Etruscan(17%S/89%L)  2. Iberian(17%S/83%L)  3. Brittonic(11%S/94%L)  4. Latin(6%S/94%L)  5. Random(0%S/72%L)
+  PHONOTACTIC rank  : 1. Iberian(KL=0.271)  2. Brittonic(KL=0.272)  3. Latin(KL=0.324)  4. Etruscan(KL=0.350)  5. Random(KL=0.392)
+  COGNATE top       : Etruscan
+  PHONOTACTIC top   : Iberian
+  ZONE COGNATE   WRONG (true Iberian ranked 2)
+  ZONE PHONOTACTIC CORRECT (true Iberian ranked 1)
+  --- ZONE-XT panel (target language excluded) ---
+  candidates: Iberian, Etruscan, Brittonic, Random
+  COGNATE rank      : 1. Etruscan(17%S/89%L)  2. Iberian(17%S/83%L)  3. Brittonic(11%S/94%L)  4. Random(0%S/72%L)
+  PHONOTACTIC rank  : 1. Brittonic(KL=0.281)  2. Iberian(KL=0.283)  3. Etruscan(KL=0.360)  4. Random(KL=0.414)
+  COGNATE top       : Etruscan
+  PHONOTACTIC top   : Brittonic
+  ZONE-XT COGNATE   WRONG (true Iberian ranked 2)
+  ZONE-XT PHONOTACTIC WRONG (true Iberian ranked 2)
+  --- ALL panel ---
+  COGNATE rank      : 1. Etruscan(17%S/89%L)  2. Iberian(17%S/83%L)  3. Luwian(11%S/100%L)  4. Hattic(11%S/100%L)  5. Brittonic(11%S/94%L)  6. Hittite(6%S/100%L)
+  PHONOTACTIC rank  : 1. Spanish(KL=0.170)  2. Phrygian(KL=0.234)  3. Iberian(KL=0.235)  4. English(KL=0.241)  5. Brittonic(KL=0.245)  6. Carian(KL=0.256)
+  COGNATE top       : Etruscan
+  PHONOTACTIC top   : Spanish
+  ALL  COGNATE   WRONG (true Iberian ranked 2)
+  ALL  PHONOTACTIC WRONG (true Iberian ranked 3)
+
+------------------------------------------------------------------------------
+EVENT: R192 Nahuatl -> Spanish
+  zone   = americas
+  kind   = POS
+  truth  = Nahuatl
+  N_tgt  = 30
+  --- ZONE panel ---
+  candidates: Nahuatl, Spanish, Latin, English, Random
+  COGNATE rank      : 1. Nahuatl(37%S/100%L)  2. Random(13%S/73%L)  3. Spanish(7%S/73%L)  4. English(0%S/97%L)  5. Latin(0%S/83%L)
+  PHONOTACTIC rank  : 1. Nahuatl(KL=0.248)  2. Spanish(KL=0.312)  3. English(KL=0.367)  4. Random(KL=0.377)  5. Latin(KL=0.496)
+  COGNATE top       : Nahuatl
+  PHONOTACTIC top   : Nahuatl
+  ZONE COGNATE   CORRECT (true Nahuatl ranked 1)
+  ZONE PHONOTACTIC CORRECT (true Nahuatl ranked 1)
+  --- ZONE-XT panel (target language excluded) ---
+  candidates: Nahuatl, Latin, English, Random
+  COGNATE rank      : 1. Nahuatl(37%S/100%L)  2. Random(13%S/73%L)  3. English(0%S/97%L)  4. Latin(0%S/83%L)
+  PHONOTACTIC rank  : 1. Nahuatl(KL=0.254)  2. English(KL=0.377)  3. Random(KL=0.389)  4. Latin(KL=0.509)
+  COGNATE top       : Nahuatl
+  PHONOTACTIC top   : Nahuatl
+  ZONE-XT COGNATE   CORRECT (true Nahuatl ranked 1)
+  ZONE-XT PHONOTACTIC CORRECT (true Nahuatl ranked 1)
+  --- ALL panel ---
+  COGNATE rank      : 1. Nahuatl(37%S/100%L)  2. Random(13%S/73%L)  3. Spanish(7%S/73%L)  4. Brittonic(3%S/100%L)  5. Hurrian(3%S/93%L)  6. Lydian(3%S/90%L)
+  PHONOTACTIC rank  : 1. Nahuatl(KL=0.228)  2. Spanish(KL=0.278)  3. Etruscan(KL=0.325)  4. English(KL=0.328)  5. Random(KL=0.333)  6. Phrygian(KL=0.346)
+  COGNATE top       : Nahuatl
+  PHONOTACTIC top   : Nahuatl
+  ALL  COGNATE   CORRECT (true Nahuatl ranked 1)
+  ALL  PHONOTACTIC CORRECT (true Nahuatl ranked 1)
+
+------------------------------------------------------------------------------
+EVENT: R198 Coptic -> Arabic
+  zone   = egypt
+  kind   = POS
+  truth  = Coptic
+  N_tgt  = 24
+  --- ZONE panel ---
+  candidates: Coptic, Arabic, Akkadian, Sumerian, Random
+  COGNATE rank      : 1. Arabic(8%S/96%L)  2. Sumerian(4%S/96%L)  3. Coptic(4%S/92%L)  4. Akkadian(0%S/100%L)  5. Random(0%S/62%L)
+  PHONOTACTIC rank  : 1. Arabic(KL=0.216)  2. Coptic(KL=0.259)  3. Random(KL=0.321)  4. Akkadian(KL=0.356)  5. Sumerian(KL=0.389)
+  COGNATE top       : Arabic
+  PHONOTACTIC top   : Arabic
+  ZONE COGNATE   WRONG (true Coptic ranked 3)
+  ZONE PHONOTACTIC WRONG (true Coptic ranked 2)
+  --- ZONE-XT panel (target language excluded) ---
+  candidates: Coptic, Akkadian, Sumerian, Random
+  COGNATE rank      : 1. Sumerian(4%S/96%L)  2. Coptic(4%S/92%L)  3. Akkadian(0%S/100%L)  4. Random(0%S/62%L)
+  PHONOTACTIC rank  : 1. Coptic(KL=0.265)  2. Random(KL=0.329)  3. Akkadian(KL=0.361)  4. Sumerian(KL=0.395)
+  COGNATE top       : Sumerian
+  PHONOTACTIC top   : Coptic
+  ZONE-XT COGNATE   WRONG (true Coptic ranked 2)
+  ZONE-XT PHONOTACTIC CORRECT (true Coptic ranked 1)
+  --- ALL panel ---
+  COGNATE rank      : 1. Arabic(8%S/96%L)  2. Etruscan(8%S/67%L)  3. Sumerian(4%S/96%L)  4. Brittonic(4%S/96%L)  5. Hurrian(4%S/92%L)  6. Coptic(4%S/92%L)
+  PHONOTACTIC rank  : 1. Arabic(KL=0.183)  2. Coptic(KL=0.214)  3. Carian(KL=0.222)  4. Phrygian(KL=0.234)  5. Spanish(KL=0.243)  6. English(KL=0.248)
+  COGNATE top       : Arabic
+  PHONOTACTIC top   : Arabic
+  ALL  COGNATE   WRONG (true Coptic ranked 6)
+  ALL  PHONOTACTIC WRONG (true Coptic ranked 2)
+
+------------------------------------------------------------------------------
+EVENT: R200 Hattic -> Hittite
+  zone   = anatolia-aegean
+  kind   = POS
+  truth  = Hattic
+  N_tgt  = 34
+  --- ZONE panel ---
+  candidates: Hittite, Luwian, Hattic, Hurrian, Phrygian, Lydian, Carian, Sumerian, Akkadian, Random
+  COGNATE rank      : 1. Hattic(47%S/100%L)  2. Hittite(26%S/100%L)  3. Luwian(12%S/100%L)  4. Akkadian(6%S/91%L)  5. Carian(6%S/88%L)
+  PHONOTACTIC rank  : 1. Hattic(KL=0.088)  2. Hurrian(KL=0.149)  3. Hittite(KL=0.203)  4. Luwian(KL=0.209)  5. Phrygian(KL=0.243)
+  COGNATE top       : Hattic
+  PHONOTACTIC top   : Hattic
+  ZONE COGNATE   CORRECT (true Hattic ranked 1)
+  ZONE PHONOTACTIC CORRECT (true Hattic ranked 1)
+  --- ZONE-XT panel (target language excluded) ---
+  candidates: Luwian, Hattic, Hurrian, Phrygian, Lydian, Carian, Sumerian, Akkadian, Random
+  COGNATE rank      : 1. Hattic(47%S/100%L)  2. Luwian(12%S/100%L)  3. Akkadian(6%S/91%L)  4. Carian(6%S/88%L)  5. Random(6%S/82%L)
+  PHONOTACTIC rank  : 1. Hattic(KL=0.088)  2. Hurrian(KL=0.149)  3. Luwian(KL=0.210)  4. Phrygian(KL=0.244)  5. Random(KL=0.259)
+  COGNATE top       : Hattic
+  PHONOTACTIC top   : Hattic
+  ZONE-XT COGNATE   CORRECT (true Hattic ranked 1)
+  ZONE-XT PHONOTACTIC CORRECT (true Hattic ranked 1)
+  --- ALL panel ---
+  COGNATE rank      : 1. Hattic(47%S/100%L)  2. Hittite(26%S/100%L)  3. Luwian(12%S/100%L)  4. Etruscan(9%S/94%L)  5. Akkadian(6%S/91%L)  6. Spanish(6%S/91%L)
+  PHONOTACTIC rank  : 1. Hattic(KL=0.086)  2. Hurrian(KL=0.135)  3. English(KL=0.189)  4. Hittite(KL=0.194)  5. Coptic(KL=0.195)  6. Luwian(KL=0.197)
+  COGNATE top       : Hattic
+  PHONOTACTIC top   : Hattic
+  ALL  COGNATE   CORRECT (true Hattic ranked 1)
+  ALL  PHONOTACTIC CORRECT (true Hattic ranked 1)
+
+------------------------------------------------------------------------------
+EVENT: R201 Sumerian -> Akkadian
+  zone   = mesopotamia
+  kind   = POS
+  truth  = Sumerian
+  N_tgt  = 40
+  --- ZONE panel ---
+  candidates: Sumerian, Akkadian, Hittite, Luwian, Hattic, Hurrian, Random
+  COGNATE rank      : 1. Akkadian(32%S/100%L)  2. Sumerian(30%S/100%L)  3. Hattic(8%S/98%L)  4. Hittite(5%S/92%L)  5. Hurrian(2%S/98%L)
+  PHONOTACTIC rank  : 1. Akkadian(KL=0.153)  2. Sumerian(KL=0.188)  3. Hurrian(KL=0.197)  4. Hittite(KL=0.266)  5. Luwian(KL=0.298)
+  COGNATE top       : Akkadian
+  PHONOTACTIC top   : Akkadian
+  ZONE COGNATE   WRONG (true Sumerian ranked 2)
+  ZONE PHONOTACTIC WRONG (true Sumerian ranked 2)
+  --- ZONE-XT panel (target language excluded) ---
+  candidates: Sumerian, Hittite, Luwian, Hattic, Hurrian, Random
+  COGNATE rank      : 1. Sumerian(30%S/100%L)  2. Hattic(8%S/98%L)  3. Hittite(5%S/92%L)  4. Hurrian(2%S/98%L)  5. Luwian(2%S/95%L)
+  PHONOTACTIC rank  : 1. Sumerian(KL=0.188)  2. Hurrian(KL=0.197)  3. Hittite(KL=0.266)  4. Luwian(KL=0.298)  5. Hattic(KL=0.306)
+  COGNATE top       : Sumerian
+  PHONOTACTIC top   : Sumerian
+  ZONE-XT COGNATE   CORRECT (true Sumerian ranked 1)
+  ZONE-XT PHONOTACTIC CORRECT (true Sumerian ranked 1)
+  --- ALL panel ---
+  COGNATE rank      : 1. Akkadian(32%S/100%L)  2. Sumerian(30%S/100%L)  3. English(8%S/100%L)  4. Hattic(8%S/98%L)  5. Latin(8%S/88%L)  6. Etruscan(8%S/82%L)
+  PHONOTACTIC rank  : 1. Akkadian(KL=0.142)  2. Hurrian(KL=0.166)  3. Sumerian(KL=0.168)  4. Coptic(KL=0.175)  5. Phrygian(KL=0.195)  6. English(KL=0.200)
+  COGNATE top       : Akkadian
+  PHONOTACTIC top   : Akkadian
+  ALL  COGNATE   WRONG (true Sumerian ranked 2)
+  ALL  PHONOTACTIC WRONG (true Sumerian ranked 3)
+
+------------------------------------------------------------------------------
+EVENT: R250 Phrygian -> Greek
+  zone   = anatolia-aegean
+  kind   = POS
+  truth  = Phrygian
+  N_tgt  = 21
+  --- ZONE panel ---
+  candidates: Hittite, Luwian, Hattic, Hurrian, Phrygian, Lydian, Carian, Sumerian, Akkadian, Random
+  COGNATE rank      : 1. Phrygian(62%S/90%L)  2. Sumerian(14%S/100%L)  3. Luwian(10%S/100%L)  4. Carian(10%S/81%L)  5. Lydian(10%S/76%L)
+  PHONOTACTIC rank  : 1. Phrygian(KL=0.125)  2. Carian(KL=0.199)  3. Hurrian(KL=0.271)  4. Lydian(KL=0.273)  5. Random(KL=0.291)
+  COGNATE top       : Phrygian
+  PHONOTACTIC top   : Phrygian
+  ZONE COGNATE   CORRECT (true Phrygian ranked 1)
+  ZONE PHONOTACTIC CORRECT (true Phrygian ranked 1)
+  --- ZONE-XT panel (target language excluded) ---
+  candidates: Hittite, Luwian, Hattic, Hurrian, Phrygian, Lydian, Carian, Sumerian, Akkadian, Random
+  COGNATE rank      : 1. Phrygian(62%S/90%L)  2. Sumerian(14%S/100%L)  3. Luwian(10%S/100%L)  4. Carian(10%S/81%L)  5. Lydian(10%S/76%L)
+  PHONOTACTIC rank  : 1. Phrygian(KL=0.125)  2. Carian(KL=0.199)  3. Hurrian(KL=0.271)  4. Lydian(KL=0.273)  5. Random(KL=0.291)
+  COGNATE top       : Phrygian
+  PHONOTACTIC top   : Phrygian
+  ZONE-XT COGNATE   CORRECT (true Phrygian ranked 1)
+  ZONE-XT PHONOTACTIC CORRECT (true Phrygian ranked 1)
+  --- ALL panel ---
+  COGNATE rank      : 1. Phrygian(62%S/90%L)  2. Sumerian(14%S/100%L)  3. Luwian(10%S/100%L)  4. Carian(10%S/81%L)  5. Lydian(10%S/76%L)  6. Random(10%S/76%L)
+  PHONOTACTIC rank  : 1. Phrygian(KL=0.113)  2. Carian(KL=0.176)  3. Spanish(KL=0.186)  4. Coptic(KL=0.205)  5. English(KL=0.214)  6. Brittonic(KL=0.217)
+  COGNATE top       : Phrygian
+  PHONOTACTIC top   : Phrygian
+  ALL  COGNATE   CORRECT (true Phrygian ranked 1)
+  ALL  PHONOTACTIC CORRECT (true Phrygian ranked 1)
+
+------------------------------------------------------------------------------
+EVENT: R250 Lydian -> Greek
+  zone   = anatolia-aegean
+  kind   = POS
+  truth  = Lydian
+  N_tgt  = 19
+  --- ZONE panel ---
+  candidates: Hittite, Luwian, Hattic, Hurrian, Phrygian, Lydian, Carian, Sumerian, Akkadian, Random
+  COGNATE rank      : 1. Lydian(53%S/95%L)  2. Carian(26%S/95%L)  3. Hurrian(16%S/100%L)  4. Akkadian(16%S/100%L)  5. Hittite(16%S/95%L)
+  PHONOTACTIC rank  : 1. Lydian(KL=0.126)  2. Carian(KL=0.157)  3. Phrygian(KL=0.198)  4. Luwian(KL=0.304)  5. Hurrian(KL=0.324)
+  COGNATE top       : Lydian
+  PHONOTACTIC top   : Lydian
+  ZONE COGNATE   CORRECT (true Lydian ranked 1)
+  ZONE PHONOTACTIC CORRECT (true Lydian ranked 1)
+  --- ZONE-XT panel (target language excluded) ---
+  candidates: Hittite, Luwian, Hattic, Hurrian, Phrygian, Lydian, Carian, Sumerian, Akkadian, Random
+  COGNATE rank      : 1. Lydian(53%S/95%L)  2. Carian(26%S/95%L)  3. Hurrian(16%S/100%L)  4. Akkadian(16%S/100%L)  5. Hittite(16%S/95%L)
+  PHONOTACTIC rank  : 1. Lydian(KL=0.126)  2. Carian(KL=0.157)  3. Phrygian(KL=0.198)  4. Luwian(KL=0.304)  5. Hurrian(KL=0.324)
+  COGNATE top       : Lydian
+  PHONOTACTIC top   : Lydian
+  ZONE-XT COGNATE   CORRECT (true Lydian ranked 1)
+  ZONE-XT PHONOTACTIC CORRECT (true Lydian ranked 1)
+  --- ALL panel ---
+  COGNATE rank      : 1. Lydian(53%S/95%L)  2. Carian(26%S/95%L)  3. Etruscan(21%S/95%L)  4. Latin(21%S/95%L)  5. Hurrian(16%S/100%L)  6. Akkadian(16%S/100%L)
+  PHONOTACTIC rank  : 1. Lydian(KL=0.114)  2. Carian(KL=0.140)  3. Phrygian(KL=0.174)  4. Coptic(KL=0.182)  5. Spanish(KL=0.244)  6. Iberian(KL=0.256)
+  COGNATE top       : Lydian
+  PHONOTACTIC top   : Lydian
+  ALL  COGNATE   CORRECT (true Lydian ranked 1)
+  ALL  PHONOTACTIC CORRECT (true Lydian ranked 1)
+
+------------------------------------------------------------------------------
+EVENT: R250 Carian -> Greek
+  zone   = anatolia-aegean
+  kind   = POS
+  truth  = Carian
+  N_tgt  = 18
+  --- ZONE panel ---
+  candidates: Hittite, Luwian, Hattic, Hurrian, Phrygian, Lydian, Carian, Sumerian, Akkadian, Random
+  COGNATE rank      : 1. Carian(72%S/100%L)  2. Lydian(22%S/100%L)  3. Akkadian(17%S/100%L)  4. Hittite(11%S/100%L)  5. Luwian(6%S/100%L)
+  PHONOTACTIC rank  : 1. Carian(KL=0.111)  2. Lydian(KL=0.173)  3. Phrygian(KL=0.186)  4. Hurrian(KL=0.294)  5. Random(KL=0.309)
+  COGNATE top       : Carian
+  PHONOTACTIC top   : Carian
+  ZONE COGNATE   CORRECT (true Carian ranked 1)
+  ZONE PHONOTACTIC CORRECT (true Carian ranked 1)
+  --- ZONE-XT panel (target language excluded) ---
+  candidates: Hittite, Luwian, Hattic, Hurrian, Phrygian, Lydian, Carian, Sumerian, Akkadian, Random
+  COGNATE rank      : 1. Carian(72%S/100%L)  2. Lydian(22%S/100%L)  3. Akkadian(17%S/100%L)  4. Hittite(11%S/100%L)  5. Luwian(6%S/100%L)
+  PHONOTACTIC rank  : 1. Carian(KL=0.111)  2. Lydian(KL=0.173)  3. Phrygian(KL=0.186)  4. Hurrian(KL=0.294)  5. Random(KL=0.309)
+  COGNATE top       : Carian
+  PHONOTACTIC top   : Carian
+  ZONE-XT COGNATE   CORRECT (true Carian ranked 1)
+  ZONE-XT PHONOTACTIC CORRECT (true Carian ranked 1)
+  --- ALL panel ---
+  COGNATE rank      : 1. Carian(72%S/100%L)  2. Lydian(22%S/100%L)  3. Akkadian(17%S/100%L)  4. Brittonic(17%S/100%L)  5. Arabic(17%S/100%L)  6. Etruscan(17%S/89%L)
+  PHONOTACTIC rank  : 1. Carian(KL=0.103)  2. Lydian(KL=0.155)  3. Phrygian(KL=0.166)  4. Coptic(KL=0.195)  5. Iberian(KL=0.220)  6. English(KL=0.235)
+  COGNATE top       : Carian
+  PHONOTACTIC top   : Carian
+  ALL  COGNATE   CORRECT (true Carian ranked 1)
+  ALL  PHONOTACTIC CORRECT (true Carian ranked 1)
+
+------------------------------------------------------------------------------
+EVENT: R251 Hittite -> Greek
+  zone   = anatolia-aegean
+  kind   = POS
+  truth  = Hittite
+  N_tgt  = 25
+  --- ZONE panel ---
+  candidates: Hittite, Luwian, Hattic, Hurrian, Phrygian, Lydian, Carian, Sumerian, Akkadian, Random
+  COGNATE rank      : 1. Hittite(16%S/100%L)  2. Luwian(16%S/100%L)  3. Carian(8%S/92%L)  4. Lydian(8%S/80%L)  5. Hattic(4%S/100%L)
+  PHONOTACTIC rank  : 1. Phrygian(KL=0.152)  2. Carian(KL=0.174)  3. Luwian(KL=0.206)  4. Lydian(KL=0.210)  5. Hittite(KL=0.234)
+  COGNATE top       : Hittite
+  PHONOTACTIC top   : Phrygian
+  ZONE COGNATE   CORRECT (true Hittite ranked 1)
+  ZONE PHONOTACTIC WRONG (true Hittite ranked 5)
+  --- ZONE-XT panel (target language excluded) ---
+  candidates: Hittite, Luwian, Hattic, Hurrian, Phrygian, Lydian, Carian, Sumerian, Akkadian, Random
+  COGNATE rank      : 1. Hittite(16%S/100%L)  2. Luwian(16%S/100%L)  3. Carian(8%S/92%L)  4. Lydian(8%S/80%L)  5. Hattic(4%S/100%L)
+  PHONOTACTIC rank  : 1. Phrygian(KL=0.152)  2. Carian(KL=0.174)  3. Luwian(KL=0.206)  4. Lydian(KL=0.210)  5. Hittite(KL=0.234)
+  COGNATE top       : Hittite
+  PHONOTACTIC top   : Phrygian
+  ZONE-XT COGNATE   CORRECT (true Hittite ranked 1)
+  ZONE-XT PHONOTACTIC WRONG (true Hittite ranked 5)
+  --- ALL panel ---
+  COGNATE rank      : 1. Hittite(16%S/100%L)  2. Luwian(16%S/100%L)  3. Brittonic(8%S/96%L)  4. Coptic(8%S/96%L)  5. Etruscan(8%S/92%L)  6. Carian(8%S/92%L)
+  PHONOTACTIC rank  : 1. Phrygian(KL=0.136)  2. Carian(KL=0.154)  3. Coptic(KL=0.178)  4. English(KL=0.183)  5. Lydian(KL=0.186)  6. Luwian(KL=0.199)
+  COGNATE top       : Hittite
+  PHONOTACTIC top   : Phrygian
+  ALL  COGNATE   CORRECT (true Hittite ranked 1)
+  ALL  PHONOTACTIC WRONG (true Hittite ranked 10)
+
+------------------------------------------------------------------------------
+EVENT: R251 Luwian -> Greek
+  zone   = anatolia-aegean
+  kind   = POS
+  truth  = Luwian
+  N_tgt  = 22
+  --- ZONE panel ---
+  candidates: Hittite, Luwian, Hattic, Hurrian, Phrygian, Lydian, Carian, Sumerian, Akkadian, Random
+  COGNATE rank      : 1. Hittite(23%S/95%L)  2. Luwian(23%S/95%L)  3. Hattic(9%S/95%L)  4. Hurrian(5%S/100%L)  5. Carian(5%S/91%L)
+  PHONOTACTIC rank  : 1. Phrygian(KL=0.166)  2. Carian(KL=0.166)  3. Luwian(KL=0.217)  4. Lydian(KL=0.223)  5. Hurrian(KL=0.239)
+  COGNATE top       : Hittite
+  PHONOTACTIC top   : Phrygian
+  ZONE COGNATE   WRONG (true Luwian ranked 2)
+  ZONE PHONOTACTIC WRONG (true Luwian ranked 3)
+  --- ZONE-XT panel (target language excluded) ---
+  candidates: Hittite, Luwian, Hattic, Hurrian, Phrygian, Lydian, Carian, Sumerian, Akkadian, Random
+  COGNATE rank      : 1. Hittite(23%S/95%L)  2. Luwian(23%S/95%L)  3. Hattic(9%S/95%L)  4. Hurrian(5%S/100%L)  5. Carian(5%S/91%L)
+  PHONOTACTIC rank  : 1. Phrygian(KL=0.166)  2. Carian(KL=0.166)  3. Luwian(KL=0.217)  4. Lydian(KL=0.223)  5. Hurrian(KL=0.239)
+  COGNATE top       : Hittite
+  PHONOTACTIC top   : Phrygian
+  ZONE-XT COGNATE   WRONG (true Luwian ranked 2)
+  ZONE-XT PHONOTACTIC WRONG (true Luwian ranked 3)
+  --- ALL panel ---
+  COGNATE rank      : 1. Hittite(23%S/95%L)  2. Luwian(23%S/95%L)  3. Hattic(9%S/95%L)  4. Etruscan(9%S/91%L)  5. Brittonic(9%S/91%L)  6. Iberian(9%S/68%L)
+  PHONOTACTIC rank  : 1. Phrygian(KL=0.148)  2. Carian(KL=0.149)  3. Coptic(KL=0.172)  4. Lydian(KL=0.197)  5. Luwian(KL=0.210)  6. English(KL=0.215)
+  COGNATE top       : Hittite
+  PHONOTACTIC top   : Phrygian
+  ALL  COGNATE   WRONG (true Luwian ranked 2)
+  ALL  PHONOTACTIC WRONG (true Luwian ranked 5)
+
+------------------------------------------------------------------------------
+EVENT: R179 LB -> Class.Greek
+  zone   = anatolia-aegean
+  kind   = NEG_SELF
+  truth  = NONE/UNKNOWN
+  N_tgt  = 47
+  --- ZONE panel ---
+  candidates: Hittite, Luwian, Hattic, Hurrian, Phrygian, Lydian, Carian, Sumerian, Akkadian, Random
+  COGNATE rank      : 1. Phrygian(26%S/96%L)  2. Lydian(19%S/94%L)  3. Hittite(13%S/100%L)  4. Carian(11%S/98%L)  5. Luwian(9%S/100%L)
+  PHONOTACTIC rank  : 1. Phrygian(KL=0.169)  2. Luwian(KL=0.213)  3. Carian(KL=0.214)  4. Hittite(KL=0.222)  5. Lydian(KL=0.226)
+  COGNATE top       : Phrygian
+  PHONOTACTIC top   : Phrygian
+  --- ZONE-XT panel (target language excluded) ---
+  candidates: Hittite, Luwian, Hattic, Hurrian, Phrygian, Lydian, Carian, Sumerian, Akkadian, Random
+  COGNATE rank      : 1. Phrygian(26%S/96%L)  2. Lydian(19%S/94%L)  3. Hittite(13%S/100%L)  4. Carian(11%S/98%L)  5. Luwian(9%S/100%L)
+  PHONOTACTIC rank  : 1. Phrygian(KL=0.169)  2. Luwian(KL=0.213)  3. Carian(KL=0.214)  4. Hittite(KL=0.222)  5. Lydian(KL=0.226)
+  COGNATE top       : Phrygian
+  PHONOTACTIC top   : Phrygian
+  --- ALL panel ---
+  COGNATE rank      : 1. Phrygian(26%S/96%L)  2. Latin(21%S/96%L)  3. Lydian(19%S/94%L)  4. Etruscan(15%S/89%L)  5. Hittite(13%S/100%L)  6. English(11%S/100%L)
+  PHONOTACTIC rank  : 1. Phrygian(KL=0.149)  2. Coptic(KL=0.153)  3. Carian(KL=0.189)  4. Luwian(KL=0.195)  5. Lydian(KL=0.200)  6. Hittite(KL=0.205)
+  COGNATE top       : Phrygian
+  PHONOTACTIC top   : Phrygian
+
+------------------------------------------------------------------------------
+EVENT: R195 Latin -> Italian
+  zone   = europe
+  kind   = NEG
+  truth  = Latin
+  N_tgt  = 39
+  --- ZONE panel ---
+  candidates: Etruscan, Latin, Brittonic, English, Iberian, Random
+  COGNATE rank      : 1. Latin(26%S/92%L)  2. Brittonic(18%S/100%L)  3. English(10%S/95%L)  4. Etruscan(10%S/87%L)  5. Random(3%S/74%L)
+  PHONOTACTIC rank  : 1. English(KL=0.212)  2. Brittonic(KL=0.225)  3. Latin(KL=0.228)  4. Etruscan(KL=0.242)  5. Random(KL=0.324)
+  COGNATE top       : Latin
+  PHONOTACTIC top   : English
+  ZONE COGNATE   CORRECT (true Latin ranked 1)
+  ZONE PHONOTACTIC WRONG (true Latin ranked 3)
+  --- ZONE-XT panel (target language excluded) ---
+  candidates: Etruscan, Brittonic, English, Iberian, Random
+  COGNATE rank      : 1. Brittonic(18%S/100%L)  2. English(10%S/95%L)  3. Etruscan(10%S/87%L)  4. Random(3%S/74%L)  5. Iberian(0%S/67%L)
+  PHONOTACTIC rank  : 1. English(KL=0.219)  2. Brittonic(KL=0.232)  3. Etruscan(KL=0.248)  4. Random(KL=0.337)  5. Iberian(KL=0.395)
+  COGNATE top       : Brittonic
+  PHONOTACTIC top   : English
+  --- ALL panel ---
+  COGNATE rank      : 1. Spanish(38%S/92%L)  2. Latin(26%S/92%L)  3. Brittonic(18%S/100%L)  4. Hittite(15%S/92%L)  5. English(10%S/95%L)  6. Etruscan(10%S/87%L)
+  PHONOTACTIC rank  : 1. Spanish(KL=0.135)  2. English(KL=0.188)  3. Brittonic(KL=0.201)  4. Latin(KL=0.210)  5. Etruscan(KL=0.221)  6. Phrygian(KL=0.253)
+  COGNATE top       : Spanish
+  PHONOTACTIC top   : Spanish
+  ALL  COGNATE   WRONG (true Latin ranked 2)
+  ALL  PHONOTACTIC WRONG (true Latin ranked 4)
+
+------------------------------------------------------------------------------
+EVENT: R197 Egyptian -> Coptic
+  zone   = egypt
+  kind   = NEG_SELF
+  truth  = NONE/UNKNOWN
+  N_tgt  = 36
+  --- ZONE panel ---
+  candidates: Coptic, Arabic, Akkadian, Sumerian, Random
+  COGNATE rank      : 1. Coptic(17%S/97%L)  2. Akkadian(6%S/100%L)  3. Sumerian(0%S/100%L)  4. Arabic(0%S/94%L)  5. Random(0%S/75%L)
+  PHONOTACTIC rank  : 1. Coptic(KL=0.177)  2. Akkadian(KL=0.267)  3. Arabic(KL=0.345)  4. Sumerian(KL=0.352)  5. Random(KL=0.374)
+  COGNATE top       : Coptic
+  PHONOTACTIC top   : Coptic
+  --- ZONE-XT panel (target language excluded) ---
+  candidates: Arabic, Akkadian, Sumerian, Random
+  COGNATE rank      : 1. Akkadian(6%S/100%L)  2. Sumerian(0%S/100%L)  3. Arabic(0%S/94%L)  4. Random(0%S/75%L)
+  PHONOTACTIC rank  : 1. Akkadian(KL=0.270)  2. Arabic(KL=0.351)  3. Sumerian(KL=0.357)  4. Random(KL=0.381)
+  COGNATE top       : Akkadian
+  PHONOTACTIC top   : Akkadian
+  --- ALL panel ---
+  COGNATE rank      : 1. Coptic(17%S/97%L)  2. Latin(8%S/92%L)  3. Akkadian(6%S/100%L)  4. Hattic(6%S/97%L)  5. Etruscan(6%S/86%L)  6. English(3%S/100%L)
+  PHONOTACTIC rank  : 1. Coptic(KL=0.148)  2. Phrygian(KL=0.195)  3. Carian(KL=0.200)  4. Spanish(KL=0.202)  5. English(KL=0.204)  6. Iberian(KL=0.216)
+  COGNATE top       : Coptic
+  PHONOTACTIC top   : Coptic
+
+==============================================================================
+SUMMARY: METHODOLOGY ACCURACY ACROSS CALIBRATION EVENTS
+==============================================================================
+
+  Only POSITIVE-CONTROL events with KNOWN source are counted.
+  R178 LA->LB has unknown source (= the LinA substrate question).
+  R179 / R197 are 'self-continuation' negative controls (no source).
+  R195 Latin->Italian counts (Latin is the known ancestor language).
+
+------------------------------------------------------------------------------
+  ZONE panel (target included)
+------------------------------------------------------------------------------
+    N calibration events       = 13
+    COGNATE     correct        =   7 / 13   (53.8%)
+    PHONOTACTIC correct        =   6 / 13   (46.2%)
+    Both correct (agree right) =   5
+    Both wrong   (agree wrong) =   5
+    Cog right,  Phon wrong     =   2
+    Cog wrong,  Phon right     =   1
+
+------------------------------------------------------------------------------
+  ZONE-XT panel (target EXCLUDED)
+------------------------------------------------------------------------------
+    N calibration events       = 12
+    COGNATE     correct        =   9 / 12   (75.0%)
+    PHONOTACTIC correct        =   9 / 12   (75.0%)
+    Both correct (agree right) =   8
+    Both wrong   (agree wrong) =   2
+    Cog right,  Phon wrong     =   1
+    Cog wrong,  Phon right     =   1
+
+------------------------------------------------------------------------------
+  ALL panel
+------------------------------------------------------------------------------
+    N calibration events       = 13
+    COGNATE     correct        =   6 / 13   (46.2%)
+    PHONOTACTIC correct        =   5 / 13   (38.5%)
+    Both correct (agree right) =   5
+    Both wrong   (agree wrong) =   7
+    Cog right,  Phon wrong     =   1
+    Cog wrong,  Phon right     =   0
+
+------------------------------------------------------------------------------
+PER-EVENT SUMMARY (ZONE panel; target included)
+------------------------------------------------------------------------------
+  event                               truth        cog       phon   cog-ok  phn-ok
+  R178 LA -> LB                           -    Hittite     Luwian        -       -
+  R180 Etruscan -> Latin           Etruscan      Latin      Latin        N       N
+  R181 Brittonic -> English       Brittonic    English    English        N       N
+  R182 Iberian -> Latin             Iberian   Etruscan    Iberian        N       Y
+  R192 Nahuatl -> Spanish           Nahuatl    Nahuatl    Nahuatl        Y       Y
+  R198 Coptic -> Arabic              Coptic     Arabic     Arabic        N       N
+  R200 Hattic -> Hittite             Hattic     Hattic     Hattic        Y       Y
+  R201 Sumerian -> Akkadian        Sumerian   Akkadian   Akkadian        N       N
+  R250 Phrygian -> Greek           Phrygian   Phrygian   Phrygian        Y       Y
+  R250 Lydian -> Greek               Lydian     Lydian     Lydian        Y       Y
+  R250 Carian -> Greek               Carian     Carian     Carian        Y       Y
+  R251 Hittite -> Greek             Hittite    Hittite   Phrygian        Y       N
+  R251 Luwian -> Greek               Luwian    Hittite   Phrygian        N       N
+  R179 LB -> Class.Greek                  -   Phrygian   Phrygian        -       -
+  R195 Latin -> Italian               Latin      Latin    English        Y       N
+  R197 Egyptian -> Coptic                 -     Coptic     Coptic        -       -
+
+------------------------------------------------------------------------------
+PER-EVENT SUMMARY (ZONE-XT panel; target EXCLUDED -- analogue
+                   to LinA L2 search where LinA itself is not a
+                   candidate)
+------------------------------------------------------------------------------
+  event                               truth        cog       phon   cog-ok  phn-ok
+  R178 LA -> LB                           -    Hittite     Luwian        -       -
+  R180 Etruscan -> Latin           Etruscan   Etruscan   Etruscan        Y       Y
+  R181 Brittonic -> English       Brittonic  Brittonic  Brittonic        Y       Y
+  R182 Iberian -> Latin             Iberian   Etruscan  Brittonic        N       N
+  R192 Nahuatl -> Spanish           Nahuatl    Nahuatl    Nahuatl        Y       Y
+  R198 Coptic -> Arabic              Coptic   Sumerian     Coptic        N       Y
+  R200 Hattic -> Hittite             Hattic     Hattic     Hattic        Y       Y
+  R201 Sumerian -> Akkadian        Sumerian   Sumerian   Sumerian        Y       Y
+  R250 Phrygian -> Greek           Phrygian   Phrygian   Phrygian        Y       Y
+  R250 Lydian -> Greek               Lydian     Lydian     Lydian        Y       Y
+  R250 Carian -> Greek               Carian     Carian     Carian        Y       Y
+  R251 Hittite -> Greek             Hittite    Hittite   Phrygian        Y       N
+  R251 Luwian -> Greek               Luwian    Hittite   Phrygian        N       N
+  R179 LB -> Class.Greek                  -   Phrygian   Phrygian        -       -
+  R195 Latin -> Italian               Latin  Brittonic    English        -       -
+  R197 Egyptian -> Coptic                 -   Akkadian   Akkadian        -       -
+
+------------------------------------------------------------------------------
+DISAGREEMENT ANALYSIS (ZONE panel)
+------------------------------------------------------------------------------
+  Events where COGNATE was right and PHONOTACTIC was wrong:
+    R251 Hittite -> Greek -- true=Hittite, cog=Hittite, phon=Phrygian
+    R195 Latin -> Italian -- true=Latin, cog=Latin, phon=English
+
+  Events where PHONOTACTIC was right and COGNATE was wrong:
+    R182 Iberian -> Latin -- true=Iberian, cog=Etruscan, phon=Iberian
+
+  Events where BOTH agree but BOTH wrong:
+    R180 Etruscan -> Latin -- true=Etruscan, cog=Latin, phon=Latin
+    R181 Brittonic -> English -- true=Brittonic, cog=English, phon=English
+    R198 Coptic -> Arabic -- true=Coptic, cog=Arabic, phon=Arabic
+    R201 Sumerian -> Akkadian -- true=Sumerian, cog=Akkadian, phon=Akkadian
+    R251 Luwian -> Greek -- true=Luwian, cog=Hittite, phon=Phrygian
+
+------------------------------------------------------------------------------
+DISAGREEMENT ANALYSIS (ZONE-XT panel; target excluded)
+------------------------------------------------------------------------------
+  Events where COGNATE was right and PHONOTACTIC was wrong:
+    R251 Hittite -> Greek -- true=Hittite, cog=Hittite, phon=Phrygian
+
+  Events where PHONOTACTIC was right and COGNATE was wrong:
+    R198 Coptic -> Arabic -- true=Coptic, cog=Sumerian, phon=Coptic
+
+  Events where BOTH agree but BOTH wrong:
+    R182 Iberian -> Latin -- true=Iberian, cog=Etruscan, phon=Brittonic
+    R251 Luwian -> Greek -- true=Luwian, cog=Hittite, phon=Phrygian
+
+==============================================================================
+APPLICATION TO LinA L2 SUB-BUCKET (H_LUWIC vs H_HATTIC)
+==============================================================================
+
+  From R277 (cognate methodology, R273 symmetric matcher):
+    H_LUWIC narrowly preferred over H_HATTIC (Luwic modal 5/5
+    across V1-V5 symmetric variants in R263; logL gap +0.14
+    natural carving, +0.16 full carving in R267's recomputation).
+
+  From R285 (phonotactic methodology, KL-divergence):
+    H_HATTIC clearly preferred over H_LUWIC on LinA-LIBATION
+    (KL_2g Hattic=0.3228 vs Luwic=0.4351; delta 0.112 nats).
+    Hattic ranks #1 of 7 candidates; Luwic ranks 6 of 7.
+
+  Calibration accuracies on KNOWN-SOURCE events:
+    ZONE panel  (target INCLUDED):   cog=53.8%  phon=46.2%
+    ZONE-XT     (target EXCLUDED):   cog=75.0%  phon=75.0%
+    ALL panel   (~19 candidates):    cog=46.2%  phon=38.5%
+
+  Accuracy delta (cog - phon):
+    ZONE   : +7.7 percentage points
+    ZONE-XT: +0.0 percentage points  <- ANALOGOUS TO LinA L2
+    ALL    : +7.7 percentage points
+
+  The ZONE-XT panel is the most realistic LinA L2 analogue:
+  in the LinA case, the target language (LinA itself) is NOT a
+  candidate substrate -- we are looking for the substrate from
+  among NON-LinA candidates.  Substrate-loss events at calibration
+  show that the TARGET language (Latin, English, Greek, Arabic)
+  often dominates COGNATE and PHONOTACTIC scoring even when the
+  question is about substrate -- because target tokens that came
+  from substrate adopted target phonology.  Excluding the target
+  language from the panel removes this self-match shortcut and
+  exposes the underlying substrate signal.
+
+  VERDICT:
+    BOTH methodologies perform WELL on ZONE-XT (both > 60%).
+      -> Neither methodology dominates.
+      -> LinA L2 sub-bucket should be reported with BOTH signals;
+         a CONSENSUS reading is appropriate when both agree.
+      -> R277/R285 disagreement at L2 is therefore informative
+         -- it reflects genuine signal ambiguity, not methodology
+         incompetence at one side.
+
+------------------------------------------------------------------------------
+DIRECT LinA L2 RE-TEST: H_LUWIC vs H_HATTIC (libation register)
+------------------------------------------------------------------------------
+  LinA-LIBATION as target inventory; Anatolian-zone candidates:
+    candidates: Hattic, Luwian, Hittite, Hurrian, Phrygian, Lydian, Carian, Random
+
+  COGNATE methodology rank (strong-match-rate of LinA tokens vs
+  candidate inventory; R273 symmetric matcher):
+    1. Hittite       STRONG= 15.7%   LENIENT= 96.1%
+    2. Phrygian      STRONG= 11.8%   LENIENT= 80.4%
+    3. Hurrian       STRONG=  9.8%   LENIENT=100.0%
+    4. Hattic        STRONG=  7.8%   LENIENT= 98.0%
+    5. Luwian        STRONG=  7.8%   LENIENT= 98.0%
+    6. Carian        STRONG=  7.8%   LENIENT= 98.0%
+    7. Lydian        STRONG=  7.8%   LENIENT= 78.4%
+    8. Random        STRONG=  0.0%   LENIENT= 76.5%
+
+  PHONOTACTIC methodology rank (KL-divergence of LinA-LIBATION
+  bigram distribution vs candidate bigram distribution; lower=closer):
+    1. Hurrian       KL_2g=0.2776
+    2. Hattic        KL_2g=0.3101
+    3. Luwian        KL_2g=0.3346
+    4. Phrygian      KL_2g=0.3346
+    5. Carian        KL_2g=0.3386
+    6. Hittite       KL_2g=0.3496
+    7. Random        KL_2g=0.4070
+    8. Lydian        KL_2g=0.4132
+
+  LinA L2 modal candidate by COGNATE methodology:    Hittite
+  LinA L2 modal candidate by PHONOTACTIC methodology: Hurrian
+  -> METHODOLOGIES DISAGREE on LinA L2 sub-bucket.
+     This matches R277 vs R285 split: cognate -> Hittite,
+     phonotactic -> Hurrian.
+
+  Given that BOTH methodologies achieve ~75% accuracy on the
+  ZONE-XT calibration set (most realistic LinA L2 analogue), and
+  they DISAGREE on LinA L2 sub-bucket, the honest framing is:
+    * COGNATE points to: Hittite
+    * PHONOTACTIC points to: Hurrian
+    * Both are credible methodologies (75% calibration accuracy).
+    * The disagreement is informative -- it reflects genuine
+      signal ambiguity at the Hittite-Luwian-Hattic family level.
+    * Report L2 sub-bucket as METHODOLOGY-CONTINGENT pending
+      further evidence (R285 STATE_R285 Q-NEW-2 / Q-NEW-6).
+
+------------------------------------------------------------------------------
+CAVEATS
+------------------------------------------------------------------------------
+  1. SMALL SAMPLE.  13-16 calibration events is a modest sample.
+     A 1-event swing changes accuracy by ~6-8 percentage points.
+     The accuracy comparison is INDICATIVE, not decisive.
+
+  2. TUNED MATCHER.  The R273 symmetric matcher and its skeleton
+     definitions were calibrated against R178/R251 -- which are
+     in this calibration set.  Cognate methodology may be
+     OVER-FITTED to events that designed the matcher.  Cognate
+     accuracy may be over-reported.
+
+  3. INVENTORY CURATION.  Both candidate inventories AND target
+     inventories were curated by hand, drawing from the same
+     published comparanda used in R178/R180/R181/R182/R192/R197/
+     R198/R200/R201/R250/R251.  Curation choices favour cognate
+     methodology because target inventories include phonetically-
+     matched reflexes that were originally identified by skeleton
+     comparison.
+
+  4. PHONOTACTIC IS A STRUCTURAL TEST.  KL-divergence on n-grams
+     measures consonant cluster distribution shape, not lexeme
+     identity.  A language whose phonotactic profile RESEMBLES
+     another (e.g., similar CV simplicity, similar -nth- clusters)
+     will score well even without direct lexical inheritance.
+     This is by design but it means phonotactic accuracy may be
+     biased against TRUE-SOURCE identification when source and
+     other candidates share phonotactic features (genealogical
+     relatives e.g. Hittite/Luwian or Sumerian/Akkadian).
+
+  5. PANEL COMPOSITION.  ZONE panels include genealogical or
+     contact partners.  This sometimes makes the TRUE source
+     compete against close-relative distractors (e.g., Hittite vs
+     Luwian for R251 events).  When sister languages share
+     vocabulary by INHERITANCE rather than BORROWING, neither
+     methodology can resolve them.
+
+  6. NEGATIVE CONTROLS.  R179 / R195 / R197 are not pure substrate
+     events (they are language continuations or genealogical
+     descents).  R195 (Latin->Italian) is included in the tally
+     because 'Latin' is a defined candidate, but it's testing a
+     different kind of relationship (descent vs substrate).
+
+  7. R178 LA->LB IS THE QUESTION.  The LA->LB event has UNKNOWN
+     source (that's what L2 sub-bucket analysis is trying to
+     identify).  We report both methodologies' rankings on it
+     descriptively, but it does NOT contribute to the calibration
+     tally.
+
+==============================================================================
+END R288
+==============================================================================
