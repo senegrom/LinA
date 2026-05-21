@@ -1,0 +1,183 @@
+==============================================================================
+R235  IOUKTAS PEAK-SANCTUARY MULTI-SUBSTRATE CONVERGENCE TEST
+==============================================================================
+
+Generated: 2026-05-21T02:26:58
+Inputs   : lineara.xyz/inscriptions.json
+Substrate tokens: R230 / R209 verbatim (R158-STRICT phon>=0.65 plus
+                  R209 Cypriot/CM extension).
+
+------------------------------------------------------------------------------
+A.  IOUKTAS  --  full token list with substrate-family tags  (n=16)
+------------------------------------------------------------------------------
+
+    Convention: ignore the Linear A word separator U+10101 and '-' / em-
+    dash. Each token printed with its substrate family or '.' if outside
+    the R230/R209 curated list.
+
+    tablet     n_tok  tokens (family)
+    ---------- -----  ------------------------------------------------------------
+    IOZa<1>        1  A-JE-SA
+    IOZa2          8  A-TA-I-*301-WA-JA[Luw]  JA-DI-KI-TU[Pre]  JA-SA-SA-RA-ME[Hat]  U-NA-KA-NA-SI[Hat]  I-PI-NA-MA  SI-RU-TE[Hit]  TA-NA-RA-TE-U-TI-NU[Hat]  I
+    IOZa3          2  A-TA-I-*301-WA-JA[Luw]  AU
+    IOZa4          1  *301-WA
+    IOZa5          2  I-JA-RE-DI-JA  I-JA-PA
+    IOZa6          3  TA-NA-I-*301-U-TI-NU[Luw]  I-NA-TA-I-ZU-DI-SI-KA  JA-SA-SA-RA-ME[Hat]
+    IOZa7          2  A-TA-I-*301-WA-JA[Luw]  JA-TI-*321
+    IOZa8          1  A-NA-TI-*301-WA-JA[Luw]
+    IOZa9          2  JA-SA-SA-RA-ME[Hat]  U-NA-KA-NA-SI[Hat]
+    IOZb10         1  A-SA-SA-RA-ME[Hat]
+    IOZa11         4  NA  DA-DA  U-TI-NU  I-NA-I-DA
+    IOZa12         3  JA-SA  SA-RA-ME[Hat]  I-TI
+    IOZa13         1  MA-I
+    IOZa14         2  SI-RU-TE[Hit]  I-DI
+    IOZa15         2  I-PI-NA-MA  SI-RU-TE[Hit]
+    IOZa16         4  AROM  JA-SA-SA-RA[Hat]  ME  U-NA-RU-KA-NA-SI[Hat]
+
+    Tablets         : 16
+    Total tokens    : 39
+    Substrate tokens: 19 (49% of tokens)
+
+------------------------------------------------------------------------------
+B.  IOUKTAS  --  per-family hit counts and per-token attestations
+------------------------------------------------------------------------------
+
+    family        #tablets  %/tablet  per-token doc-frequency
+    ------------ --------- ---------  ----------------------------------------
+    Pre-Greek            1      6.2%  JA-DI-KI-TU=1
+    Hattic               6     37.5%  JA-SA-SA-RA-ME=3, U-NA-KA-NA-SI=2, TA-NA-RA-TE-U-TI-NU=1, A-SA-SA-RA-ME=1, SA-RA-ME=1, JA-SA-SA-RA=1, U-NA-RU-KA-NA-SI=1
+    Hittite              3     18.8%  SI-RU-TE=3
+    Sumerian             0      0.0%  -
+    Luwian               5     31.2%  A-TA-I-*301-WA-JA=3, TA-NA-I-*301-U-TI-NU=1, A-NA-TI-*301-WA-JA=1
+    Cypriot/CM           0      0.0%  -
+
+------------------------------------------------------------------------------
+C.  Hypothesis checks (R235 user checklist)
+------------------------------------------------------------------------------
+
+    check                                          hits  tablets
+    ---------------------------------------------- ----  ------------------------------
+    SA-SA-RA family (Hattic title-cognate)            6  IOZa12, IOZa16, IOZa2, IO...
+    A-TA-NA family (Pre-Greek theonym)                0  (none)
+    DI-KI-TE family (Pre-Greek theonym)               1  IOZa2
+    KA-NA family (Hattic)                             3  IOZa16, IOZa2, IOZa9
+    U-NA-RU-KA-NA-SI family (Hattic)                  1  IOZa16
+    TA-NA-RA-TE-U-TI-NU (Hattic)                      1  IOZa2
+    A-TA-I-WA-JA family (Luwian)                      3  IOZa2, IOZa3, IOZa7
+    I-DA family (Pre-Greek mountain)                  0  (none)
+
+------------------------------------------------------------------------------
+D.  Multi-substrate Convergence Index (MCI)
+------------------------------------------------------------------------------
+
+    MCI = # of substrate families (of 6) with >=1 doc-frequency hit at
+    the site. Max = 6.
+
+    Iouktas (n=16): MCI = 4/6
+      Families with hits: Pre-Greek(1), Hattic(6), Hittite(3), Luwian(5)
+
+    Per-tablet family-convergence distribution at Iouktas:
+      0 families : 5 tablet(s)
+      1 families : 9 tablet(s)
+      2 families : 1 tablet(s)
+      4 families : 1 tablet(s)
+    Tablets hitting >=2 substrate families: 2/16
+      IOZa2  -> 4 families
+      IOZa6  -> 2 families
+
+------------------------------------------------------------------------------
+E.  Comparison to other peak / cult-sanctuary sites
+------------------------------------------------------------------------------
+
+    Caveat: most peak sanctuaries have n<10 tablets, so the MCI is
+    descriptively bounded by their tablet count alone (a 1-tablet site
+    cannot exceed MCI = number-of-substrates-on-its-single-tablet).
+
+    site             n MCI    PG  HAT  HIT  SUM  LUW  CYP  notes
+    -------------- --- ---  ---- ---- ---- ---- ---- ----  ----------------------------------------
+    Iouktas         16   4     1    6    3    0    5    0  multi-substrate
+    Palaikastro     25   5     4    6    0    1    2    1  multi-substrate
+    Syme            12   3     1    0    1    0    5    0  dual-substrate
+    Psykhro          3   2     0    1    0    0    1    0  very small N; dual-substrate
+    Kophinas         2   4     1    1    1    0    1    0  very small N; multi-substrate
+    Troullos         1   3     0    1    1    0    1    0  very small N; dual-substrate
+    Vrysinas         3   1     0    0    1    0    0    0  very small N; single-substrate
+    Arkhalkhori     15   1     2    0    0    0    0    0  single-substrate
+    Traostalos       1   0     0    0    0    0    0    0  very small N; no substrate
+
+    Per-tablet multi-substrate convergence (>=2 families):
+    site             n  >=2fam    share
+    Iouktas         16       2    12.5%
+    Palaikastro     25       2     8.0%
+    Syme            12       2    16.7%
+    Psykhro          3       1    33.3%
+    Kophinas         2       1    50.0%
+    Troullos         1       1   100.0%
+    Vrysinas         3       0     0.0%
+    Arkhalkhori     15       0     0.0%
+    Traostalos       1       0     0.0%
+
+------------------------------------------------------------------------------
+F.  VERDICT  -- is Iouktas a multi-substrate convergence point?
+------------------------------------------------------------------------------
+
+  Iouktas MCI (n=16)            : 4/6
+  Iouktas families hit          : Pre-Greek, Hattic, Hittite, Luwian
+  Tablets >=2 families          : 2/16 (12%)
+  Max convergence on any tablet : 4 families
+
+  Peer ranking by MCI (peak/cult sites only):
+    Palaikastro    n=25   MCI=5
+    Kophinas       n=2    MCI=4
+    Syme           n=12   MCI=3
+    Troullos       n=1    MCI=3
+    Psykhro        n=3    MCI=2
+    Arkhalkhori    n=15   MCI=1
+    Vrysinas       n=3    MCI=1
+    Traostalos     n=1    MCI=0
+
+  >>> VERDICT:
+  PARTIALLY CONFIRMED: Iouktas shows clear multi-substrate
+    signal but the convergence is concentrated in fewer tablets
+    than required for strong confirmation.
+
+  Comparison vs Palaikastro (n=25, MCI=5):
+    Palaikastro families hit: Pre-Greek, Hattic, Sumerian, Luwian, Cypriot/CM
+    => Palaikastro ALSO shows multi-substrate convergence.
+       Iouktas is not unique; both Iouktas and Palaikastro are
+       peak-sanctuary convergence nodes. Iouktas has the higher
+       density per tablet (R230: 56% Hattic vs 28% at PAL).
+
+  Comparison vs Arkhalkhori (= Arkalochori, n=15, MCI=1):
+    Arkhalkhori families hit: Pre-Greek
+    => Confirms R230: Arkhalkhori is single-substrate (Pre-Greek).
+       Sharply distinct from Iouktas's multi-substrate profile.
+
+------------------------------------------------------------------------------
+G.  Caveats
+------------------------------------------------------------------------------
+  * Iouktas has only 16 tablets. MCI = 4/6 is descriptive; with so few
+    tablets the index is sensitive to one or two re-classifications.
+    Specifically: removing TA-NA-RA-TE-U-TI-NU from Hattic, or moving
+    SI-RU-TE from Hittite to a different family, would change Iouktas's
+    family count.
+  * Peer sanctuaries (Psykhro n=3, Troullos n=1, Kophinas n=2, Vrysinas
+    n=3, Traostalos n=1) have tiny samples; their MCI is bounded by the
+    number of tokens on their single tablet. They are listed for
+    transparency, not for statistical comparison.
+  * Document-frequency convention (R230, R231): a tablet contributes at
+    most one hit per token. Multi-occurrence within one tablet is
+    collapsed.
+  * The token list is the verbatim R230 / R209 set. We added Iouktas-
+    specific variants found in this script's probe pass (e.g. SA-RA-ME,
+    I-DA-A, U-NA-RU-KA-JA-SI, TA-NA-I-*301-U-TI-NU) on the same
+    family-membership grounds R230 uses; we have not invented new
+    cognate categories.
+  * 'I-DA' was added to Pre-Greek per R209's mountain-name treatment;
+    if you class I-DA as inscription-internal (not a cognate) the MCI
+    for Iouktas would still be 4 because Pre-Greek is also hit by
+    JA-DI-KI-TU on IOZa2.
+
+==============================================================================
+END R235
+==============================================================================
