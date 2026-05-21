@@ -1,0 +1,356 @@
+==============================================================================
+R302 -- R268 LEMNIAN STELE REVISIT UNDER R273 SYMMETRIC MATCHER
+==============================================================================
+
+Question
+--------
+R268 (asymmetric matcher era) reported Lemnian beat Etruscan on STRICT
+at +7.8pp (Lemnian 5/51 = 9.8%, Etruscan 1/51 = 2.0%), supporting
+H_TYR_AEGEAN over Generic Tyrsenian.  Does the +7.8pp differential
+survive under R273's symmetric min-skel-len=3 matcher?
+
+Setup
+-----
+LinA libation corpus (R257)                  : 51 tokens
+Lemnian lexicon (Ag86/12, dS09/18, ST17)     : 33 tokens
+Etruscan lexicon (Bon02, Wal08, Stb99, Rix91): 81 tokens
+
+Matcher variants tested
+-----------------------
+V0 -- R268 baseline (R257.classify_match wrapped by
+      best_skeleton_match which filters both sides at len(skel) >= 3).
+      No internal length floor in classify_match itself; the floor is
+      applied at the wrapper level.  As written this ALREADY enforces
+      symmetric floor for STRICT (DIRECT/INFIX/INFIX-REV).
+
+V1 -- R273 symmetric (as written in R273.classify_match):
+      DIRECT requires both >= 3; INFIX requires src >= 3; INFIX-REV
+      requires tgt >= 3.  Short-skel cases demote to DIRECT-LO /
+      DRIFT-LO (PARTIAL).  No wrapper filter, so short skels enter as
+      PARTIAL not NONE.
+
+V2 -- R274 stricter symmetric (as used to revalidate R251/R263):
+      DIRECT/INFIX/INFIX-REV all require BOTH skels >= 3.  Below-floor
+      cases demote to DIRECT-LO / INFIX-LO / INFIX-REV-LO (PARTIAL).
+      This is the strictest reading of 'symmetric'.
+
+Comparison logic
+----------------
+Since R268's wrapper already enforced both-sides >= 3 BEFORE running
+classify_match, V0 == V2 for STRICT counts (DIRECT/INFIX/INFIX-REV).
+V0 and V1 STRICT counts also match because the only difference is
+V1's source-only INFIX floor still requires src >= 3 (= same as V0's
+wrapper-level filter).
+
+LENIENT counts CAN differ because V1/V2 admit short-skel PARTIAL
+matches (DIRECT-LO/INFIX-LO/SHARED-STEM/DRIFT) that V0 drops to NONE.
+This affects best-match selection on a few tokens where V0 had no
+non-NONE match in one of the lexicons.
+
+==============================================================================
+PART A.  AGGREGATE STRICT and LENIENT COUNTS  (TOTAL row, 51 tokens)
+==============================================================================
+
+  variant  Lem.STR  Etr.STR    delta |  Lem.PRT  Etr.PRT |  Lem.LEN  Etr.LEN    delta
+  ------------------------------------------------------------------------------------
+  V0            5        1       +4 |       15       21 |       20       22       -2
+  V1            5        1       +4 |       20       47 |       25       48      -23
+  V2            5        1       +4 |       20       47 |       25       48      -23
+
+Conversion to rates (out of N=51):
+  variant  Lem.str%  Etr.str%  delta(pp) |  Lem.len%  Etr.len%  delta(pp)
+  --------------------------------------------------------------------------
+  V0          9.8%      2.0%      +7.8 |     39.2%     43.1%      -3.9
+  V1          9.8%      2.0%      +7.8 |     49.0%     94.1%     -45.1
+  V2          9.8%      2.0%      +7.8 |     49.0%     94.1%     -45.1
+
+==============================================================================
+PART B.  PER-DOMAIN STRICT MATCH COUNTS  (V0 = R268 baseline)
+==============================================================================
+
+  domain        N |  V0 L  V0 E |  V1 L  V1 E |  V2 L  V2 E
+  ----------------------------------------------------------------
+  HEADER        9 |     0     0 |     0     0 |     0     0
+  THEONYM      14 |     3     0 |     3     0 |     3     0
+  TOPONYM       8 |     1     1 |     1     1 |     1     1
+  CULT_VERB     9 |     0     0 |     0     0 |     0     0
+  APPELL       11 |     1     0 |     1     0 |     1     0
+  ----------------------------------------------------------------
+  TOTAL        51 |     5     1 |     5     1 |     5     1
+
+==============================================================================
+PART C.  R268 STRICT MATCH DISPOSITION UNDER V1 / V2  (token-by-token)
+==============================================================================
+
+The 5 R268 Lemnian STRONG matches + 1 R268 Etruscan STRONG match:
+
+  LinA token         skel   side  R268 ref       R268 kind    V1 kind      V2 kind     
+  --------------------------------------------------------------------------------------------
+  JA-SA-SA-RA-ME     srm    lem   soromsh        INFIX        INFIX(MAT)   INFIX(MAT)  
+  A-SA-SA-RA-ME      srm    lem   soromsh        INFIX        INFIX(MAT)   INFIX(MAT)  
+  SA-SA-RA-ME        srm    lem   soromsh        INFIX        INFIX(MAT)   INFIX(MAT)  
+  TU-RU-SA           trs    lem   tursi          DIRECT       DIRECT(MAT)  DIRECT(MAT) 
+  RI-SU-MA           rsm    lem   marasm         INFIX        INFIX(MAT)   INFIX(MAT)  
+  TU-RU-SA           trs    etr   trsw           DIRECT       DIRECT(MAT)  DIRECT(MAT) 
+
+Skeleton arithmetic for the load-bearing matches:
+  skeleton('soromsh')  = 'srms'    (h is stripped as semivowel; src 'srm' from JA-SA-SA-RA-ME -> INFIX)
+  skeleton('tursi')    = 'trs'      (matches TU-RU-SA skel 'trs' DIRECT)
+  skeleton('trsw')     = 'trs'      (matches TU-RU-SA skel 'trs' DIRECT; w stripped as semivowel)
+  skeleton('marasm')   = 'mrsm'    (matches RI-SU-MA skel 'rsm' INFIX: 'rsm' in 'mrsm')
+  skeleton('TU-RU-SA') = 'trs'  
+  skeleton('RI-SU-MA') = 'rsm'  
+  skeleton('JA-SA-SA-RA-ME') = 'srm'
+
+==============================================================================
+PART D.  FISHER EXACT 2x2  (Lemnian-STRICT vs Etruscan-STRICT)
+==============================================================================
+
+2x2 table: rows = {Lemnian, Etruscan} witness, cols = {STRICT, not-STRICT}
+Total tokens N = 51 per witness; observed STRICT vs 51-STRICT.
+
+  variant L.STR  L.notSTR E.STR  E.notSTR   Fisher p
+  --------------------------------------------------------
+  V0         5        46     1        50     0.2047
+  V1         5        46     1        50     0.2047
+  V2         5        46     1        50     0.2047
+
+Note: Fisher exact tests if the binomial proportions Lemnian-STRICT
+and Etruscan-STRICT differ.  Small absolute counts (5 vs 1) limit
+statistical power even with a +7.8pp differential.
+
+==============================================================================
+PART E.  PAIRED SIGN TEST (Lemnian vs Etruscan, per-token)
+==============================================================================
+
+For each LinA token, score = priority of its best match.  Count L =
+Lemnian > Etruscan, E = Etruscan > Lemnian, T = ties; two-sided
+binomial p ignoring ties.
+
+  variant   L>E   E>L   tie     sign-p
+  --------------------------------------
+  V0         8    12    31     0.5034
+  V1         8    30    13     0.0005
+  V2         9    30    12     0.0011
+
+==============================================================================
+PART F.  BAYES POSTERIOR  P(H_TYR_AEGEAN | d)  STRICT-d, sigma=2.0
+==============================================================================
+
+Likelihood model (R268 verbatim):
+  H_AEGEAN  : d ~ N(mu=+2, sigma=2)  (Lemnian beats Etruscan by ~2 tokens)
+  H_GENERIC : d ~ N(mu= 0, sigma=2)  (parity)
+Equal priors 0.5/0.5.
+
+  variant  d_STRICT   BF (AEG/GEN)    P(AEG)
+  --------------------------------------------
+  V0            +4          4.482    0.8176
+  V1            +4          4.482    0.8176
+  V2            +4          4.482    0.8176
+
+==============================================================================
+PART G.  PER-TOKEN DIFFS  V0 -> V2 (anywhere a row changes)
+==============================================================================
+
+Token rows where V2 disagrees with V0 on the BEST-MATCH selection.
+This indicates V2 found a short-skel PARTIAL match (via -LO grades
+or SHARED-STEM/DRIFT) that V0's wrapper dropped to NONE.  All such
+changes are PARTIAL/NONE-level only -- STRICT counts are identical.
+
+  LinA token             side  V0 form        V0 kind     V2 form        V2 kind    
+  ------------------------------------------------------------------------------
+  A-TA-I-WA-JA           lem                  NONE        naphoth        INFIX-LO   
+  A-TA-I-WA-JA           etr                  NONE        aita           DIRECT-LO  
+  A-TA-I-DE-KA           lem   naphoth        NONE        holaie         NONE       
+  A-TA-I-DE-KA           etr   turan          NONE        aita           INFIX-REV-LO
+  A-NA-TI-WA-JA          lem                  NONE        zeronaith      INFIX-LO   
+  A-NA-TI-WA-JA          etr                  NONE        hinthia        DIRECT-LO  
+  JA-TA-I-U-JA           lem                  NONE        naphoth        INFIX-LO   
+  JA-TA-I-U-JA           etr                  NONE        aita           DIRECT-LO  
+  I-PI-NA-MA             lem   naphoth        NONE        holaie         NONE       
+  I-PI-NA-MI-NA          lem   naphoth        NONE        holaie         NONE       
+  I-NA-JA-RE-TA          lem   naphoth        NONE        holaie         NONE       
+  I-NA-JA-PA-QA          etr   turan          NONE        uni            INFIX-REV-LO
+  JA-SA-SA-RA-ME         etr   turan          NONE        ais            INFIX-REV-LO
+  A-SA-SA-RA-ME          etr   turan          NONE        ais            INFIX-REV-LO
+  SA-SA-RA-ME            etr   turan          NONE        ais            INFIX-REV-LO
+  JA-DI-KI-TE            etr   turan          NONE        aita           INFIX-REV-LO
+  JA-DI-KI-TU            etr   turan          NONE        aita           INFIX-REV-LO
+  A-DI-KI-TE             etr   turan          NONE        aita           INFIX-REV-LO
+  DA-MA-TE               lem   naphoth        NONE        holaie         NONE       
+  I-DA-MA-TE             lem   naphoth        NONE        holaie         NONE       
+  U-NA-RU-KA-JA-SI       lem   naphoth        NONE        holaie         NONE       
+  I-DA                   lem                  NONE        holaie         NONE       
+  I-DA                   etr                  NONE        uni            NONE       
+  I-DA-A                 lem                  NONE        holaie         NONE       
+  I-DA-A                 etr                  NONE        uni            NONE       
+  I-DA-MI                lem                  NONE        holaie         NONE       
+  I-DA-MI                etr                  NONE        ame            INFIX-REV-LO
+  SE-TO-I-JA             lem                  NONE        evistho        INFIX-LO   
+  SE-TO-I-JA             etr                  NONE        suthi          DIRECT-LO  
+  KU-PA-NU               lem   naphoth        NONE        holaie         NONE       
+  PA-I-TO                lem                  NONE        naphoth        INFIX-LO   
+  PA-I-TO                etr                  NONE        aita           INFIX-REV-LO
+  DA-WA                  lem                  NONE        holaie         NONE       
+  DA-WA                  etr                  NONE        uni            NONE       
+  DU-WA-TO               lem                  NONE        holaie         NONE       
+  DU-WA-TO               etr                  NONE        aita           INFIX-REV-LO
+  DI-DI-KA-SE            lem   naphoth        NONE        holaie         NONE       
+  DI-DI-KA-SE            etr   turan          NONE        ais            INFIX-REV-LO
+  RI-QE-TI               lem   naphoth        NONE        holaie         NONE       
+  RI-QE-TI               etr   turan          NONE        aita           INFIX-REV-LO
+  WI-TE-JA-MU            lem                  NONE        holaie         NONE       
+  WI-TE-JA-MU            etr                  NONE        artumes        INFIX-LO   
+  U-QE-TI                lem                  NONE        holaie         NONE       
+  U-QE-TI                etr                  NONE        aita           INFIX-REV-LO
+  A-KO-A-NE              lem                  NONE        holaie         NONE       
+  A-KO-A-NE              etr                  NONE        tarchun        INFIX-LO   
+  JA-PA-QA               lem                  NONE        holaie         NONE       
+  JA-PA-QA               etr                  NONE        apa            INFIX-REV-LO
+  DU-PU2-RE              lem   naphoth        NONE        holaie         NONE       
+  PA3-NI-WI              lem                  NONE        holaie         NONE       
+  PA3-NI-WI              etr                  NONE        phersipnai     INFIX-LO   
+  O-SU-QA-RE             lem   naphoth        NONE        holaie         NONE       
+  O-SU-QA-RE             etr   turan          NONE        ais            INFIX-REV-LO
+  KA-PO-RU               lem   naphoth        NONE        holaie         NONE       
+  RU-DI                  lem                  NONE        holaie         NONE       
+  RU-DI                  etr                  NONE        ar             INFIX-REV-LO
+  TI-TI-KU               lem                  NONE        holaie         NONE       
+  TI-TI-KU               etr                  NONE        aita           INFIX-REV-LO
+  PI-PI-NA               lem                  NONE        holaie         NONE       
+  PI-PI-NA               etr                  NONE        phersipnai     INFIX-LO   
+
+  Total V0->V2 best-match differences: 60
+
+==============================================================================
+PART H.  VERDICT
+==============================================================================
+
+R268 reported (asymmetric era):
+  Lemnian STRICT : 5/51 (9.8%)
+  Etruscan STRICT: 1/51 (2.0%)
+  Delta          : +7.8pp
+  Verdict        : SUPPORTS H_TYR_AEGEAN  (STRICT)
+
+R302 (this script) under V0 = R268 baseline matcher (re-implemented):
+  Lemnian STRICT : 5/51 (  9.8%)
+  Etruscan STRICT: 1/51 (  2.0%)
+  Delta          : +7.8pp
+  Fisher exact p : 0.2047
+
+R302 under V2 = R274 strict symmetric matcher (BOTH sides >= 3 floor):
+  Lemnian STRICT : 5/51 (  9.8%)
+  Etruscan STRICT: 1/51 (  2.0%)
+  Delta          : +7.8pp
+  Fisher exact p : 0.2047
+
+Headline verdict: PRESERVED
+  R268's STRICT differential is PRESERVED under the R273/R274 symmetric ma
+  tcher.  Reason: R268's wrapper (best_skeleton_match) already enforced bo
+  th-sides skel-length >= 3 BEFORE invoking the classify_match grader, whi
+  ch is mathematically equivalent to the symmetric floor for STRICT-grade 
+  matches (DIRECT, INFIX, INFIX-REV).  The five Lemnian STRONG matches and
+   the one Etruscan STRONG match all had both skeleton lengths >= 3 alread
+  y, so none demote.
+
+Key questions (from R302 brief):
+
+Q1. Does the Lemnian-STRICT differential survive (was +7.8pp under
+    R268 asymmetric)?
+    -> Under V2 (R274 strict symmetric): +7.8pp (PRESERVED)
+    -> Fisher exact p = 0.2047 (still NOT significant given small absolute counts)
+
+Q2. Does soromsh -> JA-SA-SA-RA-ME match survive at min_len=3?
+    -> V2: JA-SA-SA-RA-ME (srm) vs soromsh (srms) = INFIX
+       'srm' in 'srms' = INFIX, both skeletons len >= 3, so SURVIVES
+
+Q3. Are R268's TU-RU-SA -> tursi and RI-SU-MA -> marasm matches affected?
+    -> TU-RU-SA (trs) vs tursi (trs)   = DIRECT  (SURVIVES)
+    -> TU-RU-SA (trs) vs trsw (trs)    = DIRECT  (SURVIVES)
+    -> RI-SU-MA (rsm) vs marasm (mrsm) = INFIX  (SURVIVES)
+
+Implications for the R286 L1 pivot (H_TYR_AEGEAN -> H_AEG_CYCLADIC):
+
+ 1. R268's STRICT-level Lemnian advantage is NOT a matcher artifact.
+    The R273/R274 symmetric floor was already implicitly applied by
+    R268's wrapper.  R268's verdict 'SUPPORTS H_TYR_AEGEAN (STRICT)'
+    stands on its own methodological terms.
+
+ 2. The R278/R281/R283/R286 weakening of H_TYR_AEGEAN therefore did
+    NOT come from invalidating R268's matcher.  It came from
+    independent evidence -- the L1 disambiguation finding that LinA
+    L1-internal contact phenomena point to Cycladic rather than
+    Tyrsenian-Aegean substrate.  R268's narrow STRICT-level signal
+    survives but is OUT-WEIGHED in the joint posterior by the L1
+    decomposition.
+
+ 3. The R286 pivot from H_TYR_AEGEAN to H_AEG_CYCLADIC is on solid
+    methodological footing.  It is driven by L1-side evidence
+    (Cycladic place-name continuities, sherd-and-pot distribution
+    constraints), not by retroactive demotion of R268's matches.
+
+ 4. R268's 5 Lemnian STRONG matches reduce to:
+    - 3 token-instances of soromsh -> JA-/A-/SA-SA-RA-ME (the same
+      Hephaistia genitive matching 3 surface forms of the SAME LinA
+      Lady-epithet); this is ONE etymological hypothesis multiplied
+      by orthographic variants.
+    - 1 TU-RU-SA -> tursi (Tyrsenian ethnonym, ALSO matches Etruscan
+      trsw at DIRECT level; does NOT distinguish AEGEAN from GENERIC).
+    - 1 RI-SU-MA -> marasm (epithet matching Lemnian 'and-of-maru').
+
+    Counting etymologically distinct hypotheses: 3 (soromsh, tursi,
+    marasm) for Lemnian vs 1 (trsw) for Etruscan.  But tursi/trsw
+    are the SAME pan-Tyrsenian etymon, so the net Lemnian-specific
+    advantage is 2 etymological hypotheses on the LinA libation
+    register.  Small, and -- as R268 itself flagged -- semantic
+    domains barely overlap (Lemnian is funerary year-counting; LinA
+    libation is votive cult).
+
+==============================================================================
+PART I.  CAVEATS
+==============================================================================
+
+ 1. R268's wrapper-level filter (both skels >= 3 at MIN_SKEL_LEN=3)
+    is mathematically equivalent to R274's symmetric matcher for
+    STRICT-grade matches.  The 'asymmetric' label often attached to
+    R268 in subsequent rounds refers to the historical lineage of the
+    underlying classify_match function (which has no internal floor),
+    not to R268's actual filter behaviour.  Readers should not
+    confuse R268 with R270/R251/R263 (which DID admit 2-char DIRECT
+    matches through an asymmetric floor).
+
+ 2. LENIENT differential CAN shift between V0 and V1/V2 because the
+    short-skel PARTIAL grades (DIRECT-LO, INFIX-LO, INFIX-REV-LO)
+    admitted by V1/V2 but dropped by V0 modify best-match selection.
+    Inspect PART A and PART G for the magnitudes.
+
+ 3. Tiny corpus (33 Lemnian vs 81 Etruscan reference tokens; 51 LinA
+    libation tokens).  Fisher exact p > 0.05 even with +7.8pp
+    differential -- so the result was always 'directional support',
+    not statistical significance.  This caveat predates R273 and is
+    NOT mitigated by closer methodological alignment.
+
+ 4. Three of the five Lemnian STRONG matches (JA-SA-SA-RA-ME /
+    A-SA-SA-RA-ME / SA-SA-RA-ME) are ORTHOGRAPHIC variants of the
+    same etymon.  Counting them as three independent matches inflates
+    the effective N.  De-duplicated, the Lemnian STRONG count is 3
+    (soromsh, tursi, marasm), not 5.  R268 acknowledged this.
+
+ 5. The tursi / trsw pair matches BOTH witnesses at DIRECT level;
+    it is pan-Tyrsenian and does not distinguish AEGEAN from GENERIC.
+    The Lemnian-specific advantage rests on soromsh and marasm only.
+
+ 6. The Bayesian model with sigma=2 is a crude approximation; with
+    N=51 and integer counts a binomial-mixture model would be more
+    rigorous.  Posteriors near 0.5/0.5 should be read as 'no strong
+    update', not as 'evidence for parity'.
+
+ 7. The L1 disambiguation findings of R278/R281/R283/R286 lie
+    OUTSIDE the scope of this matcher comparison.  R302 only certifies
+    that R268's matcher behaviour was self-consistent under R273 spec.
+    The substantive weakening of H_TYR_AEGEAN in the joint posterior
+    is driven by independent L1-side evidence, not by R268's matcher.
+
+==============================================================================
+END R302
+==============================================================================
