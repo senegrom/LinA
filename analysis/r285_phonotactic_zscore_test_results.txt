@@ -1,0 +1,283 @@
+========================================================================
+R285 PHONOTACTIC TYPE-FREQUENCY TEST
+    KL-divergence + chi-square + z-score (permutation null)
+    Independent of the R273-symmetric skeleton matcher
+========================================================================
+
+------------------------------------------------------------------------
+CORPUS SIZES (token counts ; skeleton-non-empty counts)
+------------------------------------------------------------------------
+  LinA-LIBATION                   N_tokens=  51  N_valid_skel=  51
+  LinA-ADMIN                      N_tokens=  50  N_valid_skel=  50
+  LinA-ALL                        N_tokens= 101  N_valid_skel= 101
+  Hattic-cult                     N_tokens=  83  N_valid_skel=  83
+  Luwic-cult                      N_tokens= 130  N_valid_skel= 129
+  Hittite-Luwian-place            N_tokens=  70  N_valid_skel=  70
+  Pre-Greek-Aegean-Local          N_tokens=  38  N_valid_skel=  38
+  Tyrsenian-distinctive           N_tokens=  56  N_valid_skel=  56
+  Cycladic-distinctive            N_tokens=  59  N_valid_skel=  59
+  Sumerian-Akkadian               N_tokens= 152  N_valid_skel= 150
+
+------------------------------------------------------------------------
+TOP-10 BIGRAMS BY CORPUS  (frame char '#' = word boundary)
+------------------------------------------------------------------------
+  LinA-LIBATION
+      t#: 17    #d: 13    #t:  8    n#:  8    #p:  8    #n:  7    m#:  7    #s:  6    s#:  6    dk:  5
+  LinA-ADMIN
+      r#: 18    #k: 12    #d:  9    #s:  7    n#:  7    kr:  6    #m:  6    #p:  6    d#:  5    t#:  5
+  LinA-ALL
+      r#: 23    t#: 22    #d: 22    #k: 16    n#: 15    #p: 14    #s: 13    #t: 12    m#: 11    s#: 10
+  Hattic-cult
+      n#: 27    #t: 18    r#: 13    #s: 12    rn: 12    t#: 12    pn: 10    #p: 10    #z: 10    p#: 10
+  Luwic-cult
+      s#: 64    #p: 21    #l: 18    #t: 17    #k: 17    #m: 17    l#: 17    #r: 14    rn: 13    nt: 13
+  Hittite-Luwian-place
+      s#: 29    #t: 14    #l: 12    #k: 11    n#: 11    #p:  9    rs:  7    #m:  7    r#:  7    tr:  6
+  Pre-Greek-Aegean-Local
+      s#: 27    #k: 10    ts:  8    n#:  7    nt:  7    rn:  7    #t:  6    #l:  5    ns:  5    #p:  5
+  Tyrsenian-distinctive
+      s#: 14    #v: 10    #s:  9    n#:  9    vl:  7    lk:  7    #l:  7    t#:  7    #t:  7    tn:  6
+  Cycladic-distinctive
+      s#: 33    #k: 15    #p: 14    rs:  8    tr:  7    pl:  7    t#:  7    kr:  6    l#:  6    pr:  6
+  Sumerian-Akkadian
+      #n: 30    #s: 27    l#: 26    r#: 23    s#: 23    n#: 20    #g: 17    gl: 16    #r: 14    #l: 13
+
+------------------------------------------------------------------------
+TOP-10 TRIGRAMS BY CORPUS
+------------------------------------------------------------------------
+  LinA-LIBATION
+      #pn:  4    #sr:  4    #dk:  4    nt#:  3    #nr:  3    srm:  3    rm#:  3    dkt:  3    kt#:  3    #dm:  3
+  LinA-ADMIN
+      #kr:  6    kr#:  5    #sr:  3    sr#:  3    #dr:  3    dr#:  3    qr#:  3    #kp:  2    pn#:  2    #d#:  2
+  LinA-ALL
+      #sr:  7    #kr:  6    nt#:  5    #pn:  5    ns#:  5    #d#:  5    pn#:  5    pr#:  5    kr#:  5    #t#:  4
+  Hattic-cult
+      pn#:  8    rn#:  8    #rn:  5    tn#:  4    kt#:  4    #nr:  4    #ts:  4    #pr:  4    #zl:  4    #tr:  3
+  Luwic-cult
+      rs#: 10    ls#: 10    #tr:  9    nt#:  8    #kr:  8    ns#:  8    #ml:  8    rnt:  7    ts#:  7    #ms:  7
+  Hittite-Luwian-place
+      #tr:  5    rs#:  5    ts#:  4    ls#:  4    trs:  4    #ps:  4    ks#:  4    ms#:  4    #ls:  3    #ml:  3
+  Pre-Greek-Aegean-Local
+      ts#:  8    nts:  7    ns#:  5    #kr:  3    ks#:  3    #pr:  3    ls#:  3    rns:  3    rks:  2    rs#:  2
+  Tyrsenian-distinctive
+      #vl:  6    tn#:  5    #sl:  4    #tr:  4    ls#:  3    slk:  3    lk#:  3    ns#:  3    rs#:  3    vl#:  2
+  Cycladic-distinctive
+      #pl:  7    rs#:  6    #kr:  5    ts#:  5    ds#:  4    #pr:  4    ps#:  4    ns#:  4    ks#:  3    str:  3
+  Sumerian-Akkadian
+      gl#: 11    #n#:  8    rs#:  7    #sr:  7    #sn:  7    #gr:  6    ms#:  6    #lg:  5    sn#:  5    sr#:  5
+
+------------------------------------------------------------------------
+SHARED N-GRAM ALPHABET SIZES
+------------------------------------------------------------------------
+  |alphabet_1| = 18
+  |alphabet_2| = 183
+  |alphabet_3| = 591
+
+------------------------------------------------------------------------
+KL-DIVERGENCE (LinA || Candidate)  [nats; lower = closer]
+------------------------------------------------------------------------
+  LinA corpus      Candidate                       KL_1g    KL_2g    KL_3g
+  LinA-LIBATION    Hattic-cult                    0.1814   0.3228   0.1638
+  LinA-LIBATION    Luwic-cult                     0.1612   0.4351   0.2296
+  LinA-LIBATION    Hittite-Luwian-place           0.1706   0.3621   0.1697
+  LinA-LIBATION    Pre-Greek-Aegean-Local         0.1662   0.4083   0.1593
+  LinA-LIBATION    Tyrsenian-distinctive          0.3607   0.4254   0.1693
+  LinA-LIBATION    Cycladic-distinctive           0.1633   0.4037   0.1859
+  LinA-LIBATION    Sumerian-Akkadian              0.2669   0.4461   0.2538
+
+  LinA-ADMIN       Hattic-cult                    0.2002   0.3442   0.1523
+  LinA-ADMIN       Luwic-cult                     0.1675   0.4522   0.2291
+  LinA-ADMIN       Hittite-Luwian-place           0.1723   0.2975   0.1470
+  LinA-ADMIN       Pre-Greek-Aegean-Local         0.2090   0.4154   0.1424
+  LinA-ADMIN       Tyrsenian-distinctive          0.3450   0.4611   0.1506
+  LinA-ADMIN       Cycladic-distinctive           0.1837   0.3749   0.1639
+  LinA-ADMIN       Sumerian-Akkadian              0.1969   0.4185   0.2257
+
+  LinA-ALL         Hattic-cult                    0.1790   0.3467   0.2002
+  LinA-ALL         Luwic-cult                     0.1521   0.4468   0.2733
+  LinA-ALL         Hittite-Luwian-place           0.1684   0.3720   0.2119
+  LinA-ALL         Pre-Greek-Aegean-Local         0.1881   0.5041   0.2147
+  LinA-ALL         Tyrsenian-distinctive          0.3637   0.5470   0.2288
+  LinA-ALL         Cycladic-distinctive           0.1711   0.4502   0.2390
+  LinA-ALL         Sumerian-Akkadian              0.2285   0.4508   0.2989
+
+------------------------------------------------------------------------
+CHI-SQUARE on BIGRAM counts  (LinA vs Candidate)
+    Yates-uncorrected; sparse cells (E<1) dropped.
+------------------------------------------------------------------------
+  LinA corpus      Candidate                        chi2   df        p
+  LinA-LIBATION    Hattic-cult                    119.52   50   0.0000
+  LinA-LIBATION    Luwic-cult                     156.45   46   0.0000
+  LinA-LIBATION    Hittite-Luwian-place           134.92   51   0.0000
+  LinA-LIBATION    Pre-Greek-Aegean-Local         109.80   41   0.0000
+  LinA-LIBATION    Tyrsenian-distinctive          149.04   52   0.0000
+  LinA-LIBATION    Cycladic-distinctive           166.85   56   0.0000
+  LinA-LIBATION    Sumerian-Akkadian              174.87   53   0.0000
+
+  LinA-ADMIN       Hattic-cult                    132.42   49   0.0000
+  LinA-ADMIN       Luwic-cult                     135.86   36   0.0000
+  LinA-ADMIN       Hittite-Luwian-place           116.53   49   0.0000
+  LinA-ADMIN       Pre-Greek-Aegean-Local         123.53   39   0.0000
+  LinA-ADMIN       Tyrsenian-distinctive          151.91   49   0.0000
+  LinA-ADMIN       Cycladic-distinctive           136.72   46   0.0000
+  LinA-ADMIN       Sumerian-Akkadian              130.84   41   0.0000
+
+  LinA-ALL         Hattic-cult                    164.51   60   0.0000
+  LinA-ALL         Luwic-cult                     243.68   62   0.0000
+  LinA-ALL         Hittite-Luwian-place           174.24   61   0.0000
+  LinA-ALL         Pre-Greek-Aegean-Local         151.58   53   0.0000
+  LinA-ALL         Tyrsenian-distinctive          209.16   60   0.0000
+  LinA-ALL         Cycladic-distinctive           200.64   62   0.0000
+  LinA-ALL         Sumerian-Akkadian              260.20   76   0.0000
+
+------------------------------------------------------------------------
+Z-SCORE OF KL(LinA || Candidate) AGAINST SHUFFLED-LinA NULL
+    Null: 2000 character-shuffled permutations of each LinA
+    corpus's skeleton tokens (preserves marginal 1-gram
+    frequencies; destroys phonotactic STRUCTURE).
+    z = (KL_observed - mu_null) / sigma_null.
+    NEGATIVE z = LinA is closer to candidate than random.
+------------------------------------------------------------------------
+  LinA-LIBATION
+    Hattic-cult                   KL= 0.3228  mu_null= 0.2868  sigma= 0.0201  z= +1.791
+    Luwic-cult                    KL= 0.4351  mu_null= 0.4206  sigma= 0.0260  z= +0.559
+    Hittite-Luwian-place          KL= 0.3621  mu_null= 0.3120  sigma= 0.0243  z= +2.062
+    Pre-Greek-Aegean-Local        KL= 0.4083  mu_null= 0.3929  sigma= 0.0284  z= +0.541
+    Tyrsenian-distinctive         KL= 0.4254  mu_null= 0.3978  sigma= 0.0183  z= +1.508
+    Cycladic-distinctive          KL= 0.4037  mu_null= 0.3916  sigma= 0.0289  z= +0.420
+    Sumerian-Akkadian             KL= 0.4461  mu_null= 0.4111  sigma= 0.0166  z= +2.103
+
+  LinA-ADMIN
+    Hattic-cult                   KL= 0.3442  mu_null= 0.3114  sigma= 0.0189  z= +1.735
+    Luwic-cult                    KL= 0.4522  mu_null= 0.4202  sigma= 0.0260  z= +1.231
+    Hittite-Luwian-place          KL= 0.2975  mu_null= 0.2938  sigma= 0.0224  z= +0.165
+    Pre-Greek-Aegean-Local        KL= 0.4154  mu_null= 0.3984  sigma= 0.0260  z= +0.655
+    Tyrsenian-distinctive         KL= 0.4611  mu_null= 0.4126  sigma= 0.0147  z= +3.293
+    Cycladic-distinctive          KL= 0.3749  mu_null= 0.3879  sigma= 0.0276  z= -0.468
+    Sumerian-Akkadian             KL= 0.4185  mu_null= 0.3466  sigma= 0.0167  z= +4.314
+
+  LinA-ALL
+    Hattic-cult                   KL= 0.3467  mu_null= 0.3153  sigma= 0.0178  z= +1.759
+    Luwic-cult                    KL= 0.4468  mu_null= 0.4319  sigma= 0.0246  z= +0.607
+    Hittite-Luwian-place          KL= 0.3720  mu_null= 0.3509  sigma= 0.0219  z= +0.965
+    Pre-Greek-Aegean-Local        KL= 0.5041  mu_null= 0.4989  sigma= 0.0259  z= +0.199
+    Tyrsenian-distinctive         KL= 0.5470  mu_null= 0.5143  sigma= 0.0161  z= +2.038
+    Cycladic-distinctive          KL= 0.4502  mu_null= 0.4651  sigma= 0.0268  z= -0.555
+    Sumerian-Akkadian             KL= 0.4508  mu_null= 0.3961  sigma= 0.0155  z= +3.525
+
+------------------------------------------------------------------------
+PHONOTACTIC RANKING (best = lowest KL_2g)
+------------------------------------------------------------------------
+  LinA-LIBATION
+    1. Hattic-cult                   KL_2g= 0.3228  z= +1.791
+    2. Hittite-Luwian-place          KL_2g= 0.3621  z= +2.062
+    3. Cycladic-distinctive          KL_2g= 0.4037  z= +0.420
+    4. Pre-Greek-Aegean-Local        KL_2g= 0.4083  z= +0.541
+    5. Tyrsenian-distinctive         KL_2g= 0.4254  z= +1.508
+    6. Luwic-cult                    KL_2g= 0.4351  z= +0.559
+    7. Sumerian-Akkadian             KL_2g= 0.4461  z= +2.103
+
+  LinA-ADMIN
+    1. Hittite-Luwian-place          KL_2g= 0.2975  z= +0.165
+    2. Hattic-cult                   KL_2g= 0.3442  z= +1.735
+    3. Cycladic-distinctive          KL_2g= 0.3749  z= -0.468
+    4. Pre-Greek-Aegean-Local        KL_2g= 0.4154  z= +0.655
+    5. Sumerian-Akkadian             KL_2g= 0.4185  z= +4.314
+    6. Luwic-cult                    KL_2g= 0.4522  z= +1.231
+    7. Tyrsenian-distinctive         KL_2g= 0.4611  z= +3.293
+
+  LinA-ALL
+    1. Hattic-cult                   KL_2g= 0.3467  z= +1.759
+    2. Hittite-Luwian-place          KL_2g= 0.3720  z= +0.965
+    3. Luwic-cult                    KL_2g= 0.4468  z= +0.607
+    4. Cycladic-distinctive          KL_2g= 0.4502  z= -0.555
+    5. Sumerian-Akkadian             KL_2g= 0.4508  z= +3.525
+    6. Pre-Greek-Aegean-Local        KL_2g= 0.5041  z= +0.199
+    7. Tyrsenian-distinctive         KL_2g= 0.5470  z= +2.038
+
+------------------------------------------------------------------------
+BAYESIAN UPDATE FROM PHONOTACTIC EVIDENCE  (CONSERVATIVE)
+------------------------------------------------------------------------
+  LR is computed from z-score on bigram KL:
+     LR = exp(-z/2)  capped to [0.5, 2.0]
+  This is a DELIBERATELY GENTLE update because phonotactic
+  distance is a STRUCTURAL signal, not a direct cognate signal.
+
+  L2 PRIOR vs POSTERIOR (LinA-LIBATION phonotactic evidence)
+  hypothesis   cand                            z     LR   prior    post
+  H_HATTIC     Hattic-cult                +1.791  0.500  0.4177  0.3089
+  H_LUWIAN     Luwic-cult                 +0.559  0.756  0.1811  0.2026
+  H_HITTITE    Hittite-Luwian-place       +2.062  0.500  0.1420  0.1050
+  H_HURRIAN    (no candidate)             +0.000  1.000  0.1100  0.1627
+  H_OTHER      (no candidate)             +0.000  1.000  0.1492  0.2207
+
+  L1 PRIOR vs POSTERIOR (LinA-ADMIN phonotactic evidence)
+  hypothesis     cand                            z     LR   prior    post
+  H_TYR_AEGEAN   Tyrsenian-distinctive      +3.293  0.500  0.3341  0.2720
+  H_AEG_LOCAL    Pre-Greek-Aegean-Local     +0.655  0.721  0.2904  0.3409
+  H_TYR_ITALIC   Tyrsenian-distinctive      +3.293  0.500  0.1432  0.1166
+  H_TYR_OTHER    Tyrsenian-distinctive      +3.293  0.500  0.1326  0.1080
+  H_STEPPE       (no candidate)             +0.000  1.000  0.0998  0.1625
+
+------------------------------------------------------------------------
+VERDICT
+------------------------------------------------------------------------
+  LinA-LIBATION best fit: Hattic-cult                   KL=0.3228  z=+1.791
+  LinA-ADMIN    best fit: Hittite-Luwian-place          KL=0.2975  z=+0.165
+  LinA-ALL      best fit: Hattic-cult                   KL=0.3467  z=+1.759
+
+  L2 differential (libation):
+    Hattic-cult :  KL_2g=0.3228  z=+1.791
+    Luwic-cult  :  KL_2g=0.4351  z=+0.559
+    -> Hattic fits LinA-LIBATION phonotactic shape BETTER
+       (KL_2g delta = 0.1124).
+
+  L1 differential (admin):
+    Pre-Greek-Aegean-Local :  KL_2g=0.4154  z=+0.655
+    Tyrsenian-distinctive  :  KL_2g=0.4611  z=+3.293
+    Cycladic-distinctive   :  KL_2g=0.3749  z=-0.468
+    -> Best phonotactic fit on admin (by KL): Cycladic-distinctive
+
+  Sumerian-Akkadian (NEGATIVE control; Mesopotamian, geographically
+  and genealogically far from LinA).  EXPECTATION: Sumerian-
+  Akkadian should rank near the bottom of the fit table.
+    LinA-LIBATION  KL_2g=0.4461  z=+2.103  rank 7/7
+    LinA-ADMIN     KL_2g=0.4185  z=+4.314  rank 5/7
+    -> Negative control PASSES: Sumerian-Akkadian sits at
+       or near the bottom of the rank table.
+
+------------------------------------------------------------------------
+CAVEATS
+------------------------------------------------------------------------
+  1. ORTHOGRAPHIC ASYMMETRY: LinA tokens are CV-syllabic,
+     comparator tokens are alphabetic.  Skeleton extraction
+     strips vowels uniformly, but it does NOT remove the
+     latent CV constraint on which consonants can occur in
+     which positions of a LinA token (e.g. no clusters).
+     This biases LinA bigrams toward sparse, simple inventories.
+  2. SMALL SAMPLE: token counts 30-160 per corpus; KL-
+     divergence is biased on small samples even with Laplace.
+  3. TYPE-FREQUENCY ONLY: token-frequency weighting is not
+     used (each unique token contributes equally).  This is
+     appropriate for substrate comparison but is one design
+     choice among several.
+  4. THE PHONOTACTIC SIGNAL IS WEAKER THAN COGNATE SIGNALS.
+     The Bayesian update applied here is intentionally
+     gentle (LR capped at [0.5, 2.0]).  Treat the resulting
+     posteriors as INCREMENTAL evidence, not as decisive.
+  5. The comparator inventories were CURATED for cognate
+     matching (R263/R278/R283), not as random samples of
+     their respective languages.  Their phonotactic profiles
+     therefore over-represent cult / toponym / admin
+     registers and may not reflect the general phonotactics
+     of Hattic, Luwic, Pre-Greek, Tyrsenian, or Cycladic
+     speech.
+  6. The shuffled-corpus null preserves 1-gram marginals.
+     It tests whether LinA's BIGRAM structure is closer to
+     a candidate than a structureless permutation of LinA
+     would be.  This is a phonotactic-STRUCTURE null, not a
+     random-character null.
+
+========================================================================
+END R285
+========================================================================
