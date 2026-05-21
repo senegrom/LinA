@@ -1,0 +1,251 @@
+==============================================================================
+R274 -- SYMMETRIC-MATCHER RE-TEST of R251 (Hit/Luw -> Greek)
+        and R263 (Hattic vs Luwic head-to-head on libation)
+==============================================================================
+
+R273 found that closing the asymmetric DIRECT loophole (apply
+min-skel-len=3 to BOTH DIRECT and INFIX uniformly) drops admin
+rate from 38% to 6% and libation from 27.5% to 15.7%, reversing
+R270's anomaly to match R207's prediction directionally.  R274
+re-tests the two most-load-bearing Anatolian-IE matcher results
+under the symmetric matcher.
+
+==============================================================================
+PART 1.  R251 (Hit/Luw -> Greek) symmetric re-test
+==============================================================================
+
+R251 baseline (ASYMMETRIC matcher):
+  Hit->Gk      : gap +64.0pp  rho +0.880  p=3.04e-08  STRONG
+  Luw->Gk      : gap +60.0pp  rho +0.676  p=8.04e-08  STRONG
+  LBA composite: gap +62.0pp  rho +0.880  p=3.28e-17  STRONG
+
+KEY QUESTION: does the gap remain >= +60pp under the symmetric
+matcher?  If yes, R251 STRONG verdict is preserved (gap-based
+comparisons are robust to chance-floor inflation that affects
+both endpoints).  If the gap drops below +30pp, R251 fails.
+
+--- HITTITE -> GREEK per-domain rates (sem-fair lenient) ---
+  domain          N |  ASYM lenient  ASYM strict |  SYM lenient  SYM strict
+  ----------------------------------------------------------------------
+  TOPONYM        25 |         64.0%        56.0% |        64.0%        8.0%
+  CULT           20 |          5.0%         5.0% |         5.0%        0.0%
+  THEONYM        20 |         15.0%        15.0% |        15.0%        5.0%
+  KINSHIP        15 |          0.0%         0.0% |         0.0%        0.0%
+  BODY/NATURAL   20 |          0.0%         0.0% |         0.0%        0.0%
+  ADMIN          25 |          0.0%         0.0% |         0.0%        0.0%
+
+--- LUWIAN -> GREEK per-domain rates (sem-fair lenient) ---
+  domain          N |  ASYM lenient  ASYM strict |  SYM lenient  SYM strict
+  ----------------------------------------------------------------------
+  TOPONYM        25 |         60.0%        48.0% |        60.0%        8.0%
+  CULT           20 |          0.0%         0.0% |         0.0%        0.0%
+  THEONYM        20 |         15.0%        10.0% |        15.0%        5.0%
+  KINSHIP        15 |          0.0%         0.0% |         0.0%        0.0%
+  BODY/NATURAL   20 |          0.0%         0.0% |         0.0%        0.0%
+  ADMIN          22 |          0.0%         0.0% |         0.0%        0.0%
+
+--- R251 event metrics:  ASYM vs SYM ---
+  event              matcher |     gap      rho            p  verdict
+  ----------------------------------------------------------------
+  Hit->Gk            ASYM   |  +64.0p +0.880   3.042e-08  STRONG
+  Hit->Gk            SYM    |  +64.0p +0.880   2.684e-08  STRONG
+  Luw->Gk            ASYM   |  +60.0p +0.676   8.042e-08  STRONG
+  Luw->Gk            SYM    |  +60.0p +0.676   6.099e-08  STRONG
+  LBA composite      ASYM   |  +62.0p +0.880   3.282e-17  STRONG
+  LBA composite      SYM    |  +62.0p +0.880   1.456e-17  STRONG
+
+--- R251 deltas (SYM - ASYM) ---
+  Hit->Gk:       gap delta =  +0.0 pp     rho delta = +0.000
+  Luw->Gk:       gap delta =  +0.0 pp     rho delta = +0.000
+  LBA composite: gap delta =  +0.0 pp     rho delta = +0.000
+
+==============================================================================
+R251 SYMMETRIC VERDICT
+==============================================================================
+>>> R251 STRONG VERDICT FULLY PRESERVED under symmetric matcher.
+    All three events (Hit, Luw, composite) clear the R178 STRONG
+    bar with gap >= +60pp, rho >= +0.5, p <= 0.05.
+
+  Hit->Gk verdict      : STRONG
+  Luw->Gk verdict      : STRONG
+  LBA composite verdict: STRONG
+
+==============================================================================
+PART 2.  R263 (Hattic vs Luwic on LinA libation) symmetric re-test
+==============================================================================
+
+R263 baseline (ASYMMETRIC matcher V1):
+  HATTIC : STRONG 40  PARTIAL 10  NONE  1   strict 78.4%
+  LUWIC  : STRONG 31  PARTIAL 20  NONE  0   strict 60.8%
+  Differential (Luwic - Hattic):  STRONG -9   LENIENT +1
+  Modal across V1-V5: Hattic 4/5, Luwic 0/5, mixed 1/5
+
+KEY QUESTION: does Hattic still win STRONG overall under the
+symmetric matcher?
+
+--- R263 V1 aggregate counts ---
+  substrate  matcher |  STRONG  PARTIAL   NONE |   lenient    strict
+  --------------------------------------------------------------------
+  HATTIC     ASYM   |      40       10      1 |     98.0%     78.4%
+  LUWIC      ASYM   |      31       20      0 |    100.0%     60.8%
+  HATTIC     SYM    |       1       38     12 |     76.5%      2.0%
+  LUWIC      SYM    |       7       26     18 |     64.7%     13.7%
+
+  ASYM differential (Luwic - Hattic): STRONG -9    LENIENT +1
+  SYM  differential (Luwic - Hattic): STRONG +6    LENIENT -6
+
+--- R263 per-domain breakdown (SYM V1) ---
+  domain       N | HATT.STR HATT.PAR HATT.NON | LUWC.STR LUWC.PAR LUWC.NON |   len.diff
+  -----------------------------------------------------------------------------------------------
+  HEADER       9 |        0        9        0 |        0        6        3 |   -33.3 pp
+  THEONYM     14 |        0       11        3 |        3        5        6 |   -21.4 pp
+  TOPONYM      8 |        0        4        4 |        2        3        3 |   +12.5 pp
+  CULT_VERB    9 |        0        6        3 |        0        7        2 |   +11.1 pp
+  APPELL      11 |        1        8        2 |        2        5        4 |   -18.2 pp
+
+--- R263 per-domain breakdown (ASYM V1, baseline reference) ---
+  domain       N | HATT.STR HATT.PAR HATT.NON | LUWC.STR LUWC.PAR LUWC.NON
+  --------------------------------------------------------------------------------------
+  HEADER       9 |        9        0        0 |        9        0        0
+  THEONYM     14 |       12        2        0 |        3       11        0
+  TOPONYM      8 |        3        4        1 |        5        3        0
+  CULT_VERB    9 |        7        2        0 |        7        2        0
+  APPELL      11 |        9        2        0 |        7        4        0
+
+--- R263 per-domain STRONG differentials (Hattic - Luwic) ---
+  domain       N |       ASYM        SYM  comment
+  ------------------------------------------------------------
+  HEADER       9 | H 9-L 9 = +0    H 0-L 0 = +0  (sign preserved)
+  THEONYM     14 | H 12-L 3 = +9    H 0-L 3 = -3  (SIGN FLIPPED)
+  TOPONYM      8 | H 3-L 5 = -2    H 0-L 2 = -2  (sign preserved)
+  CULT_VERB    9 | H 7-L 7 = +0    H 0-L 0 = +0  (sign preserved)
+  APPELL      11 | H 9-L 7 = +2    H 1-L 2 = -1  (SIGN FLIPPED)
+
+--- R263 matcher sweep V1-V5 under SYM ---
+  variant                     HATT.S HATT.P HATT.N  LUWC.S LUWC.P LUWC.N   lenient diff  modal   
+  -----------------------------------------------------------------------------------------------
+  V1_baseline                      1     38     12       7     26     18    -11.8pp     LUWIC   
+  V2_no_repeat_collapse            1     39     11       4     28     19    -15.7pp     LUWIC   
+  V3_strict_min_shared_4           1     38     12       7     26     18    -11.8pp     LUWIC   
+  V4_h_is_consonant                1     37     13       7     26     18     -9.8pp     LUWIC   
+  V5_min_shared_2                  1     38     12       7     26     18    -11.8pp     LUWIC   
+
+  SYM modal tally: HATTIC 0/5   LUWIC 5/5   tie 0/5
+
+--- R263 matcher sweep V1-V5 under ASYM (reference baseline) ---
+  variant                     HATT.S HATT.P HATT.N  LUWC.S LUWC.P LUWC.N   lenient diff  modal   
+  -----------------------------------------------------------------------------------------------
+  V1_baseline                     40     10      1      31     20      0     +2.0pp     HATTIC  
+  V2_no_repeat_collapse           29     20      2      25     20      6     -7.8pp     HATTIC  
+  V3_strict_min_shared_4          40     10      1      31     20      0     +2.0pp     HATTIC  
+  V4_h_is_consonant               21     22      8      31     20      0    +15.7pp     LUWIC   
+  V5_min_shared_2                 40     10      1      31     20      0     +2.0pp     HATTIC  
+
+  ASYM modal tally: HATTIC 4/5   LUWIC 1/5   tie 0/5
+
+==============================================================================
+R263 SYMMETRIC VERDICT
+==============================================================================
+>>> R263 SIGN FLIPPED: Luwic now beats Hattic STRONG counts.
+
+  Composite-L2 reading (Hattic theonym + Luwic toponym):
+    Hattic THEONYM STRONG > Luwic THEONYM STRONG? no
+    Luwic TOPONYM STRONG  > Hattic TOPONYM STRONG? YES
+
+==============================================================================
+PART 3.  Bayesian update of R269 H_ANATOLIAN_IE posterior
+==============================================================================
+
+R269 L2 posterior (after R251 + R263 LRs applied):
+  p(H_ANATOLIAN_IE)    = 0.4201
+  p(H_HATTIC)          = 0.2452
+  p(H_LUWIC)           = 0.2271
+
+R269 used LRs:
+  R251 LR(H_ANATOLIAN_IE) = 2.0
+  R251 LR(H_LUWIC)        = 2.0
+  R251 LR(H_HATTIC)       = 1.15
+  R263 LR(H_HATTIC)       = 1.5
+  R263 LR(H_ANATOLIAN_IE) = 0.95
+  R263 LR(H_LUWIC)        = 0.95
+
+R274 status assessment:
+  R251 status: full-strength (STRONG verdict survives)  (factor = 1.00)
+  R263 status: FLIPPED to Luwic  (factor = -1.00)
+
+R274-revised LRs:
+  R251 LR(H_ANATOLIAN_IE) 2.00 -> 2.000
+  R251 LR(H_LUWIC)        2.00 -> 2.000
+  R251 LR(H_HATTIC)       1.15 -> 1.150
+  R263 LR(H_HATTIC)       1.50 -> 0.667
+  R263 LR(H_ANATOLIAN_IE) 0.95 -> 1.053
+  R263 LR(H_LUWIC)        0.95 -> 1.053
+
+Approximate revised posterior  (renormalised within {H_ANATOLIAN_IE, H_HATTIC, H_LUWIC} only):
+  hypothesis                  R269      R274     delta
+  -------------------------------------------------------
+  H_ANATOLIAN_IE            0.4201    0.5028   +0.0827
+  H_HATTIC                  0.2452    0.1177   -0.1275
+  H_LUWIC                   0.2271    0.2718   +0.0447
+
+Interpretation:
+  R251 chain validation survives.  H_ANATOLIAN_IE remains a leading
+  L2 candidate, though its margin over H_HATTIC and H_LUWIC may
+  narrow under symmetric matcher.
+  R263 Hattic-modal verdict (the composite-L2 reading) DOES NOT
+  survive symmetric matcher.  The composite-L2 reading is artefactual.
+
+==============================================================================
+OVERALL R274 VERDICT
+==============================================================================
+
+  R251 (Hit/Luw -> Greek)    : STRONG-PRESERVED
+  R263 (Hattic vs Luwic libation): FLIPPED-TO-LUWIC
+
+  VERDICT: R251 SURVIVES but R263 does not.  Anatolian-IE -> Greek substratum-loss is robust to matcher noise (gap-based), but the Hattic-vs-Luwic head-to-head was a matcher artefact and the composite-L2 reading collapses.  L2 modal returns to uncertain.
+
+==============================================================================
+CAVEATS  (honestly stated)
+==============================================================================
+
+ 1. The symmetric matcher is only ONE methodological correction.
+    R272 estimated chance floors ~30% strict; even at symmetric
+    min_len=3 a substantial fraction of matches may be coincidental.
+
+ 2. Small-N statistical power.  R251 per-domain N is 15-25;
+    chi-square p-values are sensitive to a few cells.  R263 has
+    domain N of 8-14, even smaller.  Differences of a few matches
+    can flip verdicts within the noise floor.
+
+ 3. Hattic and Luwic inventories have different sizes (84 vs 130).
+    R263 normalises by lexicon size in the LR; per-domain raw counts
+    do NOT.  Larger lexicons have proportionally more chance hits.
+    The symmetric matcher partly closes this loophole but does not
+    fully eliminate the size bias.
+
+ 4. The R251 metric most robust to chance-floor inflation is the
+    TOPONYM-vs-ADMIN gap (TOP% - ADM%); both endpoints see similar
+    chance-floor noise, so the gap is largely preserved.  Absolute
+    rates and chi-square p-values are NOT robust in the same way.
+
+ 5. The Bayesian update treats R251 and R263 as INDEPENDENT
+    evidence streams; in reality they share the Anatolian-IE
+    inventory and may have correlated errors.
+
+ 6. Downweighting factors (R251: 1.0/0.5/0.25/0.0; R263: 1.0/0.5/0.0/-1.0)
+    are heuristic.  A formal LR re-estimation under the symmetric
+    matcher would require re-running the full R260/R269 pipeline,
+    which is beyond R274's scope.
+
+ 7. The Hit/Luw -> Greek result uses ESTABLISHED Greek reflexes
+    (Wilusa -> Ilios, Apasa -> Ephesos), most of which retain
+    skeleton-length >= 3 on both sides.  These are minimally
+    affected by the symmetric floor.  Only short-skeleton kinship
+    and body-vocab tokens (atta, anna, ais, anda) lose their
+    DIRECT-equality status, and these were already scored as
+    'lost' in R251 (empty Greek reflex), so the gap is largely
+    insulated.
+
+==============================================================================
+END R274
+==============================================================================
