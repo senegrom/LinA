@@ -1,0 +1,713 @@
+==============================================================================
+R315 -- MARITIME TRADE VOCABULARY PATTERN ANALYSIS
+        ACROSS LBA AEGEAN
+==============================================================================
+
+Question: does LinA MARITIME-TRADE vocabulary show distinct
+cross-substrate patterns compared to INLAND admin/cult vocabulary?
+
+If YES: maritime context defines a substrate-distinct register
+        (predicts higher Pre-Greek rate, lower Anatolian-IE rate).
+If NO:  maritime is a USE-CASE of the same L0 admin acrolect,
+        confirming R207 / R270 homogeneity of L0 across registers.
+
+Method
+------
+1. Site assignment:
+     MARITIME_SITES = ['KE', 'KH', 'KY', 'MA', 'MI', 'PE', 'PK', 'THE', 'TY', 'ZA']
+     INLAND_SITES   = ['AR', 'HT', 'IO', 'KN', 'PH', 'SY']
+   (per Watrous 2004 harbour archaeology; Wachsmann 1998;
+    Cherry 1990 trade routes; Doumas 1983 Akrotiri-Thera.)
+
+2. Token classification:
+   - MARITIME if attestations at coastal sites > inland sites
+   - INLAND   if attestations at inland sites > coastal sites
+   - Ambiguous (equal) tokens dropped.
+
+3. Substrate matching (R273 symmetric, min_skel_len=3 both sides):
+   - PRE_GREEK  -- Pre-Greek / Aegean-Local (R278): 33 forms
+   - ANATOLIAN  -- Hittite + Luwian (R270):        75 forms
+   - CYCLADIC   -- Cycladic-distinctive (R283):    50 forms
+   - LBA_KOINE  -- LBA religious koine (R290):     28 forms
+
+==============================================================================
+PART A.  CORPUS DISTRIBUTION
+==============================================================================
+
+ Site      Records   Content-token-types   Total-tokens
+ ------------------------------------------------------------
+  HT    [INLAND]       334                  525
+  ZA    [MARITIME]      88                   99
+  KH    [MARITIME]      66                   67
+  PH    [INLAND]        36                   38
+  PKZa  [MARITIME]      31                   33
+  IOZa  [INLAND]        20                   26
+  ARKH  [INLAND]        25                   25
+  HTWa  [INLAND]         7                   23
+  HTWc  [INLAND]        12                   17
+  SYZa  [INLAND]        15                   15
+  PK    [MARITIME]      14                   14
+  KN    [INLAND]        12                   12
+  MA    [MARITIME]       9                   10
+  THEZ  [MARITIME]       9                    9
+  KNZa  [INLAND]         8                    8
+  KNZb  [INLAND]         8                    8
+  ZAZb  [MARITIME]       8                    8
+  KNZc  [INLAND]         7                    7
+  KNZf  [INLAND]         7                    7
+  TY    [MARITIME]       7                    7
+  PE    [MARITIME]       6                    6
+  HTZb  [INLAND]         5                    5
+  KNZe  [INLAND]         5                    5
+  KOZa  [OTHER]          5                    5
+  PLZf  [OTHER]          5                    5
+  TLZa  [OTHER]          5                    5
+  APZa  [OTHER]          5                    5
+  CR    [OTHER]          5                    5
+  KNWc  [INLAND]         4                    4
+  PKZb  [MARITIME]       4                    4
+  VRYZ  [OTHER]          4                    4
+  HTZd  [INLAND]         3                    3
+  PHZb  [INLAND]         3                    3
+  KNWb  [INLAND]         2                    2
+  MIZb  [MARITIME]       2                    2
+  PEZb  [MARITIME]       2                    2
+  PEZc  [MARITIME]       2                    2
+  PEZg  [MARITIME]       2                    2
+  PHWc  [INLAND]         2                    2
+  PRZa  [OTHER]          2                    2
+  PSZa  [OTHER]          2                    2
+  SAMW  [OTHER]          2                    2
+  TROZ  [OTHER]          2                    2
+  TRYZ  [OTHER]          2                    2
+  ZAWc  [MARITIME]       1                    2
+  ZAZg  [MARITIME]       2                    2
+  ARZf  [INLAND]         1                    2
+  CRZg  [OTHER]          2                    2
+  GO    [OTHER]          2                    2
+  MILZ  [MARITIME]       2                    2
+  LACH  [OTHER]          2                    2
+  IOZb  [INLAND]         1                    1
+  KAZf  [OTHER]          1                    1
+  KAMZ  [OTHER]          1                    1
+  KE    [MARITIME]       1                    1
+  KEZb  [MARITIME]       1                    1
+  KHWc  [MARITIME]       1                    1
+  KHZc  [MARITIME]       1                    1
+  KNZg  [INLAND]         1                    1
+  KO    [OTHER]          1                    1
+  KYZa  [MARITIME]       1                    1
+  LAZb  [OTHER]          1                    1
+  MAWc  [MARITIME]       1                    1
+  MAZb  [MARITIME]       1                    1
+  MAZe  [MARITIME]       1                    1
+  MI    [MARITIME]       1                    1
+  NEZa  [OTHER]          1                    1
+  PEWs  [MARITIME]       1                    1
+  PHWa  [INLAND]         1                    1
+  PHWg  [INLAND]         1                    1
+  PKZc  [MARITIME]       1                    1
+  PKZg  [MARITIME]       1                    1
+  PYR   [OTHER]          1                    1
+  PYRW  [OTHER]          1                    1
+  PYRZ  [OTHER]          1                    1
+  SEZf  [OTHER]          1                    1
+  SKZb  [OTHER]          1                    1
+  SKOZ  [OTHER]          1                    1
+  SYZb  [INLAND]         1                    1
+  TELZ  [OTHER]          1                    1
+  THEt  [MARITIME]       1                    1
+  TRAZ  [OTHER]          1                    1
+  TYZg  [MARITIME]       1                    1
+  ARGZ  [INLAND]         1                    1
+  GOWc  [OTHER]          1                    1
+  HSZg  [OTHER]          1                    1
+  PORZ  [OTHER]          1                    1
+  INZb  [OTHER]          1                    1
+  HTZf  [INLAND]         1                    1
+
+  TOTAL maritime-classified unique tokens: 230
+  TOTAL inland-classified  unique tokens:  487
+  Maritime total attestations: 254
+  Inland   total attestations: 725
+
+==============================================================================
+PART B.  MARITIME INVENTORY  (TOP 40 BY COASTAL ATTESTATION)
+==============================================================================
+
+  Site-attestation criterion: maritime-attestations > inland.
+  Sites included: KH, ZA, PK, MA, THE, TY, KE, MI, KY, PE
+
+  rank token                  count
+  ------------------------------------
+  1    I-DA                       4
+  2    SI-PI-KI                   3
+  3    DU-RE-ZA-SE                3
+  4    KU-PA                      3
+  5    I-PI-NA-MI-NA              2
+  6    A-NE                       2
+  7    RE-TI                      2
+  8    KA-DI                      2
+  9    A-JA                       2
+  10   DA-I-PI-TA                 2
+  11   SA-MI-DA-E                 2
+  12   A-MA                       2
+  13   SI-TE                      2
+  14   QE-SI-ZU-E                 2
+  15   QE-DE-MI-NU                2
+  16   MA-KA-I-TA                 2
+  17   A-TI-KA-A-DU-KO-MI         2
+  18   I-SE                       2
+  19   SA-SA-RA-ME                2
+  20   TA₂-TI-TE                  1
+  21   A-RE-TU-MI                 1
+  22   TA-NA-MA-JE                1
+  23   SU-PA                      1
+  24   A-TA-NA                    1
+  25   NI-MI                      1
+  26   NE-KI                      1
+  27   RA-KI-TA-NA-SI             1
+  28   I-NA-JA-PA-QA              1
+  29   DA-RE-KU                   1
+  30   MA-ZA                      1
+  31   OLE-JA                     1
+  32   PI-KU-ZU                   1
+  33   NA-KI                      1
+  34   JA-PA                      1
+  35   DU-RE-ZA                   1
+  36   E-MI                       1
+  37   PA-NU-QE                   1
+  38   PI-MU                      1
+  39   QA-QA-DA                   1
+  40   KU-TU-KO-RE                1
+
+==============================================================================
+PART C.  INLAND INVENTORY  (TOP 50 BY INLAND ATTESTATION)
+==============================================================================
+
+  Site-attestation criterion: inland-attestations > maritime.
+  Sites included: HT, KN, IO, AR, SY, PH
+
+  rank token                  count
+  ------------------------------------
+  1    KU-RO                     36
+  2    SA-RA₂                    20
+  3    KI-RO                     16
+  4    I-RA₂                      8
+  5    KU-PA₃-NU                  8
+  6    A-DU                       7
+  7    MA-DI                      6
+  8    KA-PA                      6
+  9    SI-KA                      6
+  10   SA-RU                      6
+  11   DI-NA-U                    6
+  12   DA-RE                      5
+  13   KU-NI-SU                   5
+  14   DA-KA                      5
+  15   MI-NU-TE                   4
+  16   DA-RI-DA                   4
+  17   DA-ME                      4
+  18   SI-RU-TE                   4
+  19   KI-RE-TA-NA                4
+  20   SA-RO                      4
+  21   JE-DI                      4
+  22   TA-NA-TI                   4
+  23   PA-JA-RE                   3
+  24   DA-QE-RA                   3
+  25   PA-TA-NE                   3
+  26   QA-QA-RU                   3
+  27   SA-MA                      3
+  28   TE-RI                      3
+  29   A-SE                       3
+  30   TE-TU                      3
+  31   PA-DE                      3
+  32   A-KA-RU                    3
+  33   PA₃-NI-NA                  3
+  34   QE-RA₂-U                   3
+  35   A-RI                       3
+  36   MA-RU-ME                   3
+  37   JA-SA-SA-RA-ME             3
+  38   KA-KU-PA                   3
+  39   DI-DE-RU                   3
+  40   PA-SE-JA                   3
+  41   ME-ZA                      2
+  42   TA-NI-KA                   2
+  43   DI-KI-SE                   2
+  44   RI-SU-MA                   2
+  45   A-RU                       2
+  46   MA-KA-RI-TE                2
+  47   PU-RA₂                     2
+  48   A-PA-RA-NE                 2
+  49   ZU-DI-RA                   2
+  50   A-SI-JA-KA                 2
+
+==============================================================================
+PART D1.  MARITIME-TOKEN SUBSTRATE ATTRIBUTION
+==============================================================================
+  token                  PG       AnIE     Cyc      Koine     PG-form       
+  ----------------------------------------------------------------------------
+  I-DA                   PARTIAL  PARTIAL  PARTIAL  PARTIAL   rhodon        
+  SI-PI-KI               NOT-FOUND PARTIAL  PARTIAL  PARTIAL                 
+  DU-RE-ZA-SE            NOT-FOUND PARTIAL  PARTIAL  NOT-FOUND                
+  KU-PA                  PARTIAL  NOT-FOUND PARTIAL  NOT-FOUND  kuparissos    
+  I-PI-NA-MI-NA          PARTIAL  PARTIAL  NOT-FOUND PARTIAL   daphne        
+  A-NE                   PARTIAL  PARTIAL  PARTIAL  PARTIAL   rhodon        
+  RE-TI                  NOT-FOUND PARTIAL  PARTIAL  NOT-FOUND                
+  KA-DI                  NOT-FOUND NOT-FOUND PARTIAL  NOT-FOUND                
+  A-JA                   NOT-FOUND NOT-FOUND NOT-FOUND NOT-FOUND                
+  DA-I-PI-TA             PARTIAL  PARTIAL  PARTIAL  PARTIAL   daphne        
+  SA-MI-DA-E             PARTIAL  PARTIAL  PARTIAL  PARTIAL   asaminthos    
+  A-MA                   PARTIAL  PARTIAL  PARTIAL  PARTIAL   thymos        
+  SI-TE                  NOT-FOUND PARTIAL  PARTIAL  PARTIAL                 
+  QE-SI-ZU-E             NOT-FOUND NOT-FOUND NOT-FOUND NOT-FOUND                
+  QE-DE-MI-NU            PARTIAL  PARTIAL  NOT-FOUND NOT-FOUND  asaminthos    
+  MA-KA-I-TA             PARTIAL  NOT-FOUND PARTIAL  PARTIAL   kithara       
+  A-TI-KA-A-DU-KO-MI     NOT-FOUND PARTIAL  PARTIAL  PARTIAL                 
+  I-SE                   PARTIAL  PARTIAL  PARTIAL  PARTIAL   krokos        
+  SA-SA-RA-ME            PARTIAL  MATCHED  NOT-FOUND MATCHED   phorminx      
+  TA₂-TI-TE              PARTIAL  PARTIAL  PARTIAL  PARTIAL   hyakinthos    
+  A-RE-TU-MI             PARTIAL  PARTIAL  MATCHED  NOT-FOUND  thymos        
+  TA-NA-MA-JE            PARTIAL  PARTIAL  NOT-FOUND PARTIAL   chiton        
+  SU-PA                  NOT-FOUND PARTIAL  PARTIAL  PARTIAL                 
+  A-TA-NA                PARTIAL  PARTIAL  NOT-FOUND PARTIAL   chiton        
+  NI-MI                  NOT-FOUND NOT-FOUND NOT-FOUND NOT-FOUND                
+  NE-KI                  PARTIAL  PARTIAL  NOT-FOUND PARTIAL   anaktoron     
+  RA-KI-TA-NA-SI         MATCHED  PARTIAL  PARTIAL  PARTIAL   chiton        
+  I-NA-JA-PA-QA          NOT-FOUND PARTIAL  NOT-FOUND PARTIAL                 
+  DA-RE-KU               PARTIAL  PARTIAL  PARTIAL  NOT-FOUND  krokos        
+  MA-ZA                  NOT-FOUND NOT-FOUND NOT-FOUND NOT-FOUND                
+  OLE-JA                 PARTIAL  PARTIAL  PARTIAL  PARTIAL   labrys        
+  PI-KU-ZU               NOT-FOUND NOT-FOUND NOT-FOUND NOT-FOUND                
+  NA-KI                  PARTIAL  PARTIAL  NOT-FOUND PARTIAL   anaktoron     
+  JA-PA                  PARTIAL  PARTIAL  PARTIAL  PARTIAL   kuparissos    
+  DU-RE-ZA               NOT-FOUND PARTIAL  PARTIAL  NOT-FOUND                
+  E-MI                   PARTIAL  PARTIAL  PARTIAL  PARTIAL   thymos        
+  PA-NU-QE               PARTIAL  PARTIAL  NOT-FOUND PARTIAL   daphne        
+  PI-MU                  NOT-FOUND NOT-FOUND NOT-FOUND NOT-FOUND                
+  QA-QA-DA               NOT-FOUND NOT-FOUND NOT-FOUND NOT-FOUND                
+  KU-TU-KO-RE            PARTIAL  PARTIAL  PARTIAL  PARTIAL   krokos        
+
+==============================================================================
+PART D2.  INLAND-TOKEN SUBSTRATE ATTRIBUTION
+==============================================================================
+  token                  PG       AnIE     Cyc      Koine     PG-form       
+  ----------------------------------------------------------------------------
+  KU-RO                  PARTIAL  PARTIAL  PARTIAL  PARTIAL   krokos        
+  SA-RA₂                 NOT-FOUND PARTIAL  NOT-FOUND PARTIAL                 
+  KI-RO                  PARTIAL  PARTIAL  PARTIAL  PARTIAL   krokos        
+  I-RA₂                  PARTIAL  PARTIAL  PARTIAL  PARTIAL   krokos        
+  KU-PA₃-NU              PARTIAL  PARTIAL  PARTIAL  PARTIAL   kuparissos    
+  A-DU                   PARTIAL  PARTIAL  PARTIAL  PARTIAL   rhodon        
+  MA-DI                  NOT-FOUND NOT-FOUND NOT-FOUND NOT-FOUND                
+  KA-PA                  PARTIAL  NOT-FOUND PARTIAL  NOT-FOUND  kuparissos    
+  SI-KA                  NOT-FOUND NOT-FOUND PARTIAL  PARTIAL                 
+  SA-RU                  NOT-FOUND PARTIAL  NOT-FOUND PARTIAL                 
+  DI-NA-U                PARTIAL  NOT-FOUND PARTIAL  PARTIAL   rhodon        
+  DA-RE                  NOT-FOUND NOT-FOUND PARTIAL  NOT-FOUND                
+  KU-NI-SU               PARTIAL  MATCHED  PARTIAL  MATCHED   hyakinthos    
+  DA-KA                  NOT-FOUND NOT-FOUND PARTIAL  PARTIAL                 
+  MI-NU-TE               MATCHED  PARTIAL  PARTIAL  NOT-FOUND  asaminthos    
+  DA-RI-DA               PARTIAL  NOT-FOUND PARTIAL  PARTIAL   rhodon        
+  DA-ME                  NOT-FOUND NOT-FOUND NOT-FOUND NOT-FOUND                
+  SI-RU-TE               NOT-FOUND PARTIAL  PARTIAL  PARTIAL                 
+  KI-RE-TA-NA            PARTIAL  PARTIAL  MATCHED  PARTIAL   krokos        
+  SA-RO                  NOT-FOUND PARTIAL  NOT-FOUND PARTIAL                 
+  JE-DI                  PARTIAL  PARTIAL  PARTIAL  PARTIAL   rhodon        
+  TA-NA-TI               PARTIAL  PARTIAL  PARTIAL  PARTIAL   hyakinthos    
+  PA-JA-RE               PARTIAL  PARTIAL  PARTIAL  NOT-FOUND  kuparissos    
+  DA-QE-RA               NOT-FOUND NOT-FOUND NOT-FOUND NOT-FOUND                
+  PA-TA-NE               PARTIAL  PARTIAL  PARTIAL  MATCHED   chiton        
+  QA-QA-RU               NOT-FOUND NOT-FOUND NOT-FOUND NOT-FOUND                
+  SA-MA                  PARTIAL  PARTIAL  PARTIAL  PARTIAL   asaminthos    
+  TE-RI                  PARTIAL  PARTIAL  PARTIAL  PARTIAL   kithara       
+  A-SE                   PARTIAL  PARTIAL  PARTIAL  PARTIAL   krokos        
+  TE-TU                  PARTIAL  PARTIAL  PARTIAL  PARTIAL   hyakinthos    
+  PA-DE                  NOT-FOUND NOT-FOUND PARTIAL  NOT-FOUND                
+  A-KA-RU                PARTIAL  PARTIAL  PARTIAL  PARTIAL   krokos        
+  PA₃-NI-NA              PARTIAL  PARTIAL  NOT-FOUND PARTIAL   daphne        
+  QE-RA₂-U               NOT-FOUND NOT-FOUND NOT-FOUND NOT-FOUND                
+  A-RI                   PARTIAL  PARTIAL  PARTIAL  PARTIAL   krokos        
+  MA-RU-ME               PARTIAL  PARTIAL  PARTIAL  PARTIAL   phorminx      
+  JA-SA-SA-RA-ME         PARTIAL  MATCHED  NOT-FOUND MATCHED   phorminx      
+  KA-KU-PA               PARTIAL  NOT-FOUND PARTIAL  NOT-FOUND  kuparissos    
+  DI-DE-RU               NOT-FOUND NOT-FOUND PARTIAL  NOT-FOUND                
+  PA-SE-JA               PARTIAL  PARTIAL  PARTIAL  PARTIAL   kolpos        
+  ME-ZA                  NOT-FOUND NOT-FOUND NOT-FOUND NOT-FOUND                
+  TA-NI-KA               PARTIAL  PARTIAL  NOT-FOUND PARTIAL   chiton        
+  DI-KI-SE               PARTIAL  PARTIAL  PARTIAL  PARTIAL   krokos        
+  RI-SU-MA               PARTIAL  MATCHED  PARTIAL  PARTIAL   kuparissos    
+  A-RU                   PARTIAL  PARTIAL  PARTIAL  PARTIAL   krokos        
+  MA-KA-RI-TE            PARTIAL  PARTIAL  MATCHED  PARTIAL   krokos        
+  PU-RA₂                 PARTIAL  PARTIAL  PARTIAL  NOT-FOUND  kuparissos    
+  A-PA-RA-NE             MATCHED  MATCHED  MATCHED  NOT-FOUND  Parnassos     
+  ZU-DI-RA               NOT-FOUND NOT-FOUND PARTIAL  NOT-FOUND                
+  A-SI-JA-KA             NOT-FOUND NOT-FOUND PARTIAL  PARTIAL                 
+
+==============================================================================
+PART E.  AGGREGATE SUBSTRATE RATES (MARITIME vs INLAND)
+==============================================================================
+
+  N(maritime tokens) = 40
+  N(inland tokens)   = 50
+
+  substrate      reg           MATCHED    PARTIAL   lenient%    strict%
+  ----------------------------------------------------------------------
+  PRE_GREEK      MARITIME            1         23      60.0%       2.5%
+  PRE_GREEK      INLAND              2         31      66.0%       4.0%
+
+  ANATOLIAN_IE   MARITIME            1         29      75.0%       2.5%
+  ANATOLIAN_IE   INLAND              4         29      66.0%       8.0%
+
+  CYCLADIC       MARITIME            1         23      60.0%       2.5%
+  CYCLADIC       INLAND              3         35      76.0%       6.0%
+
+  LBA_KOINE      MARITIME            1         24      62.5%       2.5%
+  LBA_KOINE      INLAND              3         31      68.0%       6.0%
+
+==============================================================================
+PART F.  DIFFERENTIAL ANALYSIS: MARITIME vs INLAND
+==============================================================================
+
+  Two-proportion z-test (pooled variance, two-sided).
+  H_0: MARITIME and INLAND substrate rates are equal.
+  H_1: They differ.
+
+  substrate      mar-strict%  inl-strict%  diff     z        p       
+  --------------------------------------------------------------------------
+  PRE_GREEK        2.5%         4.0%        -1.5pp  -0.39    0.694 
+  ANATOLIAN_IE     2.5%         8.0%        -5.5pp  -1.13    0.258 
+  CYCLADIC         2.5%         6.0%        -3.5pp  -0.80    0.423 
+  LBA_KOINE        2.5%         6.0%        -3.5pp  -0.80    0.423 
+
+  Same for LENIENT rates:
+  substrate      mar-lenient% inl-lenient% diff     z        p       
+  --------------------------------------------------------------------------
+  PRE_GREEK       60.0%        66.0%        -6.0pp  -0.59    0.557 
+  ANATOLIAN_IE    75.0%        66.0%        +9.0pp  +0.93    0.355 
+  CYCLADIC        60.0%        76.0%       -16.0pp  -1.63    0.103 
+  LBA_KOINE       62.5%        68.0%        -5.5pp  -0.55    0.585 
+
+==============================================================================
+PART G.  EXPLICIT SEMANTIC GROUPS (R270 / R257 / Pal95 lift)
+==============================================================================
+
+  Group 1: MARITIME COMMODITY (commodities + chancery transaction)
+
+  COMMODITY_MARITIME  (N=13)
+  token                  gloss                                    PG    AnIE  Cyc   Koi  
+  ----------------------------------------------------------------------------
+  KA-NA-KO               saffron / safflower candidate (Pal95)    P     P     P     P    
+  KU-NI-SU               Knossos receipt / Pre-Greek 'wheat'? (   P     M     P     M    
+  WI-NA-DU               wine candidate (cf. LinB wo-no, wi-no)   .     P     P     .    
+  KU-PA                  copper / KU-PA-NU candidate              P     .     P     .    
+  KU-PA₃-NU              place / depot (R208; Pal95)              P     P     P     P    
+  PU-VIN                 wine-jar transaction (commodity)         .     .     .     .    
+  KU-RO                  chancery total (Pal95, Scho02)           P     P     P     P    
+  KI-RO                  lacking / outstanding (Pal95, Scho02)    P     P     P     P    
+  SA-RA₂                 chancery transfer-to (Scho02)            .     P     .     P    
+  DI-NA-U                transaction term (Younger)               P     .     P     P    
+  KA-PA                  cargo / portion? (admin term)            P     .     P     .    
+  DA-RE                  transaction term (Younger; commodity-a   .     .     P     .    
+  KU-PA                  copper / commodity (alt of KU-PA-NU)     P     .     P     .    
+
+   summary: PG strict=  0.0%, AnIE strict=  7.7%, Cyc strict=  0.0%, Koi strict=  7.7%
+            PG lenient= 69.2%, AnIE lenient= 53.8%, Cyc lenient= 84.6%, Koi lenient= 53.8%
+
+  Group 2: MARITIME PORT-TOPONYMS
+
+  PORT_TOPONYM  (N=7)
+  token                  gloss                                    PG    AnIE  Cyc   Koi  
+  ----------------------------------------------------------------------------
+  A-MI-NI-SO             Amnisos (Knossos's port; LinB a-mi-ni-   M     P     P     P    
+  KU-PA₃-NU              place (possibly = Kydonia / Khania are   P     P     P     P    
+  KU-PA-NU               place / cult-site (Davis 2014)           P     P     P     P    
+  KU-NI-SU               Knossos (KN's reception register)        P     M     P     M    
+  PA-I-TO                Phaistos (LinB pa-i-to)                  .     P     P     P    
+  SE-TO-I-JA             Setoia (East Crete; near Praisos)        .     P     P     P    
+  KI-RE-TA-NA            toponym candidate (Younger)              P     P     M     P    
+
+   summary: PG strict= 14.3%, AnIE strict= 14.3%, Cyc strict= 14.3%, Koi strict= 14.3%
+            PG lenient= 71.4%, AnIE lenient=100.0%, Cyc lenient=100.0%, Koi lenient=100.0%
+
+  Group 3: INLAND TOPONYMS (mountains / cult mtns)
+
+  INLAND_TOPONYM  (N=8)
+  token                  gloss                                    PG    AnIE  Cyc   Koi  
+  ----------------------------------------------------------------------------
+  I-DA                   Mt Ida (central Crete cult mtn)          P     P     P     P    
+  I-DA-A                 Mt Ida (variant)                         P     P     P     P    
+  I-DA-MI                Mt Ida (variant)                         .     .     .     .    
+  JA-DI-KI-TE            Mt Dikte (libation theonym; cult-mtn)    P     .     M     P    
+  A-DI-KI-TE             Mt Dikte (libation theonym; cult-mtn)    P     .     M     P    
+  JA-DI-KI-TU            Mt Dikte (libation theonym; cult-mtn)    P     .     M     P    
+  MA-KA-RI-TE            toponym candidate (inland?)              P     P     M     P    
+  DA-KU-SE-NE            toponym candidate (inland?)              P     P     P     P    
+
+   summary: PG strict=  0.0%, AnIE strict=  0.0%, Cyc strict= 50.0%, Koi strict=  0.0%
+            PG lenient= 87.5%, AnIE lenient= 50.0%, Cyc lenient= 87.5%, Koi lenient= 87.5%
+
+  Group 4: LIBATION CULT VOCABULARY (non-maritime register)
+
+  LIBATION_CULT  (N=35)
+  token                  gloss                                    PG    AnIE  Cyc   Koi  
+  ----------------------------------------------------------------------------
+  A-TA-I-WA-JA           libation header (R257)                   P     P     P     P    
+  A-TA-I-DE-KA           libation header (R257)                   .     .     P     P    
+  A-NA-TI-WA-JA          libation header (R257)                   P     P     P     .    
+  JA-TA-I-U-JA           libation header (R257)                   P     P     P     P    
+  TA-NA-I-U-TI-NU        libation header (R257)                   P     P     P     P    
+  I-PI-NA-MA             libation header (R257)                   P     P     .     P    
+  JA-SA-SA-RA-ME         theonym (R257)                           P     M     .     M    
+  A-SA-SA-RA-ME          theonym (R257)                           P     M     .     M    
+  SA-SA-RA-ME            theonym (R257)                           P     M     .     M    
+  U-NA-KA-NA-SI          theonym (R257)                           P     M     P     M    
+  U-NA-RU-KA-NA-SI       theonym (R257)                           P     M     P     M    
+  U-NA-KA-NA-TI          theonym (R257)                           P     P     P     P    
+  DA-MA-TE               theonym (Demeter; R257)                  .     .     P     .    
+  I-DA-MA-TE             theonym (Mt Ida-mother; R257)            .     .     P     .    
+  TA-NA-I-TI             theonym (R257)                           P     P     P     P    
+  SI-RU-TE               theonym (R257)                           .     P     P     P    
+  DA-WA                  cult verb (R257)                         P     P     P     P    
+  DU-WA-TO               cult verb (R257)                         .     .     .     .    
+  DI-DI-KA-SE            cult verb (R257)                         P     P     P     P    
+  RI-QE-TI               cult verb (R257)                         .     .     .     .    
+  WI-TE-JA-MU            cult verb (R257)                         P     .     P     .    
+  U-QE-TI                cult verb (R257)                         .     .     .     .    
+  PI-TE-RI               cult verb (R257)                         P     P     M     P    
+  A-KO-A-NE              cult verb (R257)                         P     P     P     P    
+  JA-PA-QA               cult verb (R257)                         .     .     .     .    
+  DU-PU₂-RE              appellative (R257)                       P     P     P     .    
+  PA₃-NI-WI              appellative (R257)                       P     P     .     P    
+  O-SU-QA-RE             appellative (R257)                       .     .     .     .    
+  RI-SU-MA               appellative (R257)                       P     M     P     P    
+  KA-PO-RU               appellative (R257)                       M     P     P     .    
+  RU-DI                  appellative (R257)                       P     .     P     P    
+  TI-TI-KU               appellative (R257)                       .     P     .     P    
+  A-RE-PI-RE-NA          appellative (R257)                       P     P     P     P    
+  PI-PI-NA               appellative (R257)                       P     P     .     P    
+  DI-RI-NA               appellative (R257)                       P     P     M     .    
+
+   summary: PG strict=  2.9%, AnIE strict= 17.1%, Cyc strict=  5.7%, Koi strict= 14.3%
+            PG lenient= 71.4%, AnIE lenient= 71.4%, Cyc lenient= 65.7%, Koi lenient= 65.7%
+
+==============================================================================
+PART H.  EXPLICIT-GROUP COMPARISON
+==============================================================================
+
+  group                  N    PGstrict% AnIEstr%  Cycstr%   Koistr%  
+  ----------------------------------------------------------------------
+  COMM_MARITIME          13     0.0%      7.7%      0.0%      7.7%   
+  PORT_TOPONYM           7     14.3%     14.3%     14.3%     14.3%   
+  INLAND_TOPONYM         8      0.0%      0.0%     50.0%      0.0%   
+  LIBATION_CULT          35     2.9%     17.1%      5.7%     14.3%   
+
+  group                  N    PGlen%    AnIElen%  Cyclen%   Koilen%  
+  ----------------------------------------------------------------------
+  COMM_MARITIME          13    69.2%     53.8%     84.6%     53.8%   
+  PORT_TOPONYM           7     71.4%    100.0%    100.0%    100.0%   
+  INLAND_TOPONYM         8     87.5%     50.0%     87.5%     87.5%   
+  LIBATION_CULT          35    71.4%     71.4%     65.7%     65.7%   
+
+==============================================================================
+PART I.  PORT-TOPONYMS vs INLAND-TOPONYMS  (Fisher exact)
+==============================================================================
+
+  Specifically: are port-station names phonotactically MORE
+  Pre-Greek-substrate than inland-Cretan ones?
+
+  PRE_GREEK     : ports 1/7 vs inland 0/8  Fisher p = 0.467
+  ANATOLIAN_IE  : ports 1/7 vs inland 0/8  Fisher p = 0.467
+  CYCLADIC      : ports 1/7 vs inland 4/8  Fisher p = 0.282
+  LBA_KOINE     : ports 1/7 vs inland 0/8  Fisher p = 0.467
+
+==============================================================================
+PART J.  PER-SITE: AKROTIRI / THERA SPECIFIC
+==============================================================================
+
+  Cycladic-distinctive bias on Thera tablets?
+  Note: Thera prefixes are 'THEt' (tablet) and 'THEZ' (Z-subseries
+  clay vessels).  We pool all 'THE'-prefix variants here.
+
+  TE-ME-DA-I             (1) PG-P Cyc-P
+  SI-NI                  (1) AnIE-P
+  A-RE-SA-NA             (1) PG-P AnIE-S Cyc-P Koi-P
+  A-NE                   (1) PG-P AnIE-P Cyc-P Koi-P
+  A-RE                   (1) PG-P AnIE-P Cyc-P Koi-P
+  A-JE                   (1) 
+  KA-A-SI-TE             (1) PG-P AnIE-P Cyc-S Koi-P
+  RE-SA                  (1) PG-P AnIE-P Cyc-P Koi-P
+  A-TA-NA-JE             (1) PG-P AnIE-P Koi-P
+  I-KI-RU-QE             (1) PG-P AnIE-P Cyc-P Koi-P
+
+   N(THE tokens) = 10
+   PG strict=  0.0%, AnIE strict= 10.0%, Cyc strict= 10.0%, Koi strict=  0.0%
+   PG lenient= 80.0%, AnIE lenient= 80.0%, Cyc lenient= 70.0%, Koi lenient= 70.0%
+
+==============================================================================
+PART K.  PER-SITE: KHANIA  (W Crete harbour)
+==============================================================================
+
+   N(KH tokens)        = 66 types, 67 occurrences
+   PG strict=  6.1%, AnIE strict=  3.0%, Cyc strict=  4.5%, Koi strict=  1.5%
+   PG lenient= 68.2%, AnIE lenient= 74.2%, Cyc lenient= 74.2%, Koi lenient= 63.6%
+
+==============================================================================
+PART L.  PER-SITE: ZAKROS  (E Crete harbour palace)
+==============================================================================
+
+   N(ZA tokens)        = 88 types, 99 occurrences
+   PG strict=  3.4%, AnIE strict=  5.7%, Cyc strict=  4.5%, Koi strict=  0.0%
+   PG lenient= 69.3%, AnIE lenient= 77.3%, Cyc lenient= 80.7%, Koi lenient= 67.0%
+
+==============================================================================
+PART L2. MARITIME ADMIN-TABLETS ONLY  (Z-subseries excluded)
+==============================================================================
+
+  This refines the maritime register by excluding Z-subseries
+  inscriptions (stone vessels, clay vessels, libation tables),
+  which are religious/votive contexts.  Pure admin-tablet maritime
+  tokens are mostly KH and ZA chancery records.
+
+  Maritime ADMIN-TABLET tokens (Z-subseries excluded): 192 types, 211 occurrences
+  Maritime CULT-VESSEL tokens (Z-subseries only):    70 types, 74 occurrences
+
+  Top 30 maritime ADMIN-TABLET tokens:
+    1   A-DU                     3
+    2   KU-PA                    3
+    3   SI-PI-KI                 3
+    4   DU-RE-ZA-SE              3
+    5   QE-DE-MI-NU              2
+    6   A-MA                     2
+    7   MA-KA-I-TA               2
+    8   DA-RE                    2
+    9   QE-SI-ZU-E               2
+    10  KA-DI                    2
+    11  SA-MI-DA-E               2
+    12  I-SE                     2
+    13  DA-I-PI-TA               2
+    14  I-DA                     2
+    15  A-TI-KA-A-DU-KO-MI       2
+    16  KA-SA                    1
+    17  A-DU-RE                  1
+    18  A-DA-KI-SI-KA            1
+    19  A-RA-U-DA                1
+    20  WI-SA-SA-NE              1
+    21  WI-NA-DU                 1
+    22  KU-PA-ZU                 1
+    23  DI-SI                    1
+    24  TE-NU-RE                 1
+    25  KI-SA-NE                 1
+    26  RI-TA-JE                 1
+    27  PI-SA                    1
+    28  AU-RE-TE                 1
+    29  E-NA-SI                  1
+    30  I-JA-PA-ME               1
+
+  Substrate rates -- MARITIME ADMIN-TABLET only:
+    N = 30
+    PG strict=  0.0%, AnIE strict=  0.0%, Cyc strict=  0.0%, Koi strict=  0.0%
+    PG lenient= 60.0%, AnIE lenient= 70.0%, Cyc lenient= 83.3%, Koi lenient= 53.3%
+
+  Substrate rates -- MARITIME CULT-VESSEL only:
+    N = 30
+    PG strict=  0.0%, AnIE strict=  6.7%, Cyc strict= 10.0%, Koi strict=  6.7%
+    PG lenient= 73.3%, AnIE lenient= 80.0%, Cyc lenient= 70.0%, Koi lenient= 83.3%
+
+==============================================================================
+PART M.  PER-SITE: HAGIA TRIADA  (central inland admin)
+==============================================================================
+
+   N(HT top-50 tokens) = 50
+   PG strict=  4.0%, AnIE strict=  2.0%, Cyc strict=  2.0%, Koi strict=  2.0%
+   PG lenient= 62.0%, AnIE lenient= 64.0%, Cyc lenient= 70.0%, Koi lenient= 66.0%
+
+==============================================================================
+PART N.  VERDICT
+==============================================================================
+
+  Substrate-signal differential MARITIME vs INLAND (top-N tokens):
+
+    PRE_GREEK     : MAR - INL strict diff =  -1.5pp  (z=-0.39, p=0.694)  ns
+    ANATOLIAN_IE  : MAR - INL strict diff =  -5.5pp  (z=-1.13, p=0.258)  ns
+    CYCLADIC      : MAR - INL strict diff =  -3.5pp  (z=-0.80, p=0.423)  ns
+    LBA_KOINE     : MAR - INL strict diff =  -3.5pp  (z=-0.80, p=0.423)  ns
+
+    PRE_GREEK     : MAR - INL lenient diff =  -6.0pp  (z=-0.59, p=0.557)  ns
+    ANATOLIAN_IE  : MAR - INL lenient diff =  +9.0pp  (z=+0.93, p=0.355)  ns
+    CYCLADIC      : MAR - INL lenient diff = -16.0pp  (z=-1.63, p=0.103)  ns
+    LBA_KOINE     : MAR - INL lenient diff =  -5.5pp  (z=-0.55, p=0.585)  ns
+
+  Interpretation:
+
+    PG: no significant Pre-Greek rate differential.
+        CONSISTENT with single L0 acrolect spanning registers.
+    AnIE: no significant Anatolian-IE rate differential.
+        CONSISTENT with single L0 acrolect spanning registers.
+    Cyc: no significant Cycladic rate differential.
+
+  OVERALL VERDICT:
+
+    NO significant maritime-vs-inland substrate differentials.
+    Maritime context is a USE-CASE of the L0 admin acrolect, NOT
+    a substrate-distinct register.  Confirms R207 / R270 / R290
+    in extending L0 homogeneity to the maritime sub-context.
+
+==============================================================================
+PART O.  IMPLICATIONS FOR L0 ADMIN ACROLECT
+==============================================================================
+
+  R270 established L0 (admin) is phonotactically distinct from
+  L2 (cult).  R315 asks: within L0, are maritime and inland
+  registers DISTINCT substrate-pools or a SINGLE acrolect used
+  in different contexts?
+
+  The PORT-TOPONYM vs INLAND-TOPONYM Fisher tests (PART I) are
+  the cleanest test: both are toponyms (matched POS), but one is
+  coastal and one is inland.  Significant differential on the PG
+  axis would point to register-distinct lexical layers within L0.
+
+  Note also that COMMODITY_MARITIME pools 'true' commodity tokens
+  with chancery-filler (KU-RO, KI-RO, SA-RA2).  The latter are
+  uniformly L0 admin acrolect and should NOT show register-distinct
+  substrate signals.  The 'pure' maritime commodities (saffron,
+  copper, wine) are too few to support a standalone subgroup test.
+
+  We treat the strongest evidence as the AUTOMATED MARITIME-vs-
+  INLAND (PART F) comparison; the EXPLICIT-GROUP comparison
+  (PART H) is corroborative but smaller-N.
+
+==============================================================================
+PART P.  CAVEATS
+==============================================================================
+
+  1. LinA token classification is INTERPRETIVE.  We use
+     tablet-prefix as a proxy for register.  HT (which is
+     5 km inland of Phaistos but ALSO the central admin
+     of the Mesara plain via the Kommos port) is treated as
+     INLAND; this is debatable.  IMPORTANT: many 'maritime'
+     tokens (e.g. I-DA at PKZa, ZA stone-vessel libations)
+     are Z-subseries CULT inscriptions placed AT coastal sites,
+     not maritime-trade tokens.  PART L2 separates admin-tablet
+     maritime tokens from Z-subseries cult tokens.
+  2. Thera (THE) sample is tiny: ~10 unique tokens (THEt + THEZ).
+     Per-site Thera results are NOT robust.
+  3. Khania (KH) and Zakros (ZA) are the dominant maritime
+     contributors (~150 unique tokens between them).  The
+     'maritime register' as analysed is heavily KH+ZA-coloured.
+  4. The R273 symmetric matcher has known chance-floor noise
+     at short skeletons (~2 consonants); the min_skel_len=3
+     floor mitigates but does not eliminate this.
+  5. The Pre-Greek comparator is 38 forms; small N limits
+     statistical power.  A negative result does not exclude
+     Pre-Greek substrate -- only that we cannot DETECT it.
+  6. Maritime vs inland TOPONYMS are inherently dominated by
+     -nth- / -ss- Pre-Greek markers in BOTH registers (Knossos,
+     Phaistos for inland; Amnisos for maritime), so the
+     differential may be SMALL by construction.
+  7. Specific commodity vocabulary (KA-NA-KO 'saffron', WI-NA-DU
+     'wine') has NOT been definitively identified in LinA.  The
+     'commodity' group is a SCHOLARLY HYPOTHESIS, not a
+     confirmed semantic set.
+  8. We did NOT test Levantine / Egyptian loans here (R299, R301
+     established NULL); a positive result on these would be
+     surprising and warrant separate investigation.
