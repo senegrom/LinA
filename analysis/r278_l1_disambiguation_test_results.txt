@@ -1,0 +1,566 @@
+==============================================================================
+R278 -- L1 DISAMBIGUATION:
+        H_TYR_AEGEAN (Aegean Tyrsenian/Lemnian) vs
+        H_AEG_LOCAL  (Pre-Greek non-Tyrsenian Aegean substrate)
+==============================================================================
+
+Goal
+----
+R269/R275 reported L1 modal = H_TYR_AEGEAN but flagged it as
+FRAGILE: under R268 LR x0.5 sensitivity, the L1 modal flips to
+H_AEG_LOCAL.  R278 explores the L1 hypothesis space with a
+supplementary line of evidence: differential lexical match-rates
+between a TYRSENIAN-DISTINCTIVE inventory and a PRE-GREEK (non-
+Tyrsenian) AEGEAN-LOCAL inventory, scored on LinA admin and
+libation registers.
+
+Method
+------
+1. TEST 1 inventory: Tyrsenian-distinctive vocabulary (n=56; floored: 40):
+   Etruscan year/age + kinship + theonyms + cult-verbs +
+   PN roots; Lemnian Kaminia + Hephaistia lexemes; Raetic items.
+
+2. TEST 2 inventory: Pre-Greek Aegean-Local vocabulary (n=38; floored: 33):
+   Beekes EDG / Furnée Pre-Greek loanwords into Greek; -nth-/
+   -ss- diagnostic markers; flora, material culture, place
+   words; explicitly NOT Anatolian-IE and NOT Tyrsenian.
+
+3. Symmetric R273 matcher (min_skel_len = 3) applied UNIFORMLY to DIRECT and INFIX.
+
+4. Targets: LinA admin top-50 (R270) and LinA libation 51-token
+   corpus (R257).  Total LinA targets: 101.
+
+5. Differential LR = match_rate(TYR) / match_rate(AEG).  
+   Heuristic mapping to LR(H_TYR_AEGEAN / H_AEG_LOCAL):
+     ratio >= 2.0  -> LR = 1.5 (substantial Tyrsenian advantage)
+     ratio >= 1.5  -> LR = 1.2 (moderate Tyrsenian advantage)
+     ratio <= 0.5  -> LR = 1/1.5 (substantial Aegean advantage)
+     ratio <= 0.67 -> LR = 1/1.2 (moderate Aegean advantage)
+     otherwise     -> LR = 1.0 (no update)
+
+6. Apply LR to R275 L1 posteriors, recompute modal & joint.
+
+Honest framing
+--------------
+- Inferential disambiguation, not new primary evidence.
+- Tyrsenian and Aegean-Local vocabularies semantically overlap.
+- Skeleton matcher has known chance-floor noise (R272/R273).
+- Small samples ~30 in each inventory.
+- L1 will likely remain SOMEWHAT ambiguous even after this test.
+
+==============================================================================
+PART B.  TYRSENIAN-DISTINCTIVE INVENTORY  (n=56 entries; 40 after floor)
+==============================================================================
+  form          skel   src      lang gloss
+  -------------------------------------------------------------------------
+  avils         vls    Bon02    Etr  of years (gen)
+  avil          vl     Bon02    Etr  year  [<MIN]
+  sealchls      slkls  Wal08    Etr  of forty (gen)
+  lupu          lp     Bon02    Etr  died (formula)  [<MIN]
+  lupuce        lpc    Bon02    Etr  died (3sg)
+  svalce        svlc   Bon02    Etr  lived (year-formula)
+  zilach        zlk    Bon02    Etr  magistrate (highest)
+  zilath        zlt    Bon02    Etr  magistrate (variant)
+  maruchva      mrkv   Wal08    Etr  magistrates (pl)
+  camthi        cmt    Bon02    Etr  camthi (office)
+  purthne       prtn   Bon02    Etr  purthne (governor)
+  lauchum       lkm    Bon02    Etr  king / lord
+  clan          cln    Bon02    Etr  son
+  sech          sk     Bon02    Etr  daughter  [<MIN]
+  puia          p      Bon02    Etr  wife  [<MIN]
+  nefts         nfts   Wal08    Etr  descendant / nephew
+  tinia         tn     Bon02    Etr  Tinia (Jupiter)  [<MIN]
+  menerva       mnrv   Bon02    Etr  Menerva (Minerva)
+  turan         trn    Bon02    Etr  Turan (Venus)
+  fufluns       flns   Bon02    Etr  Fufluns (Dionysus)
+  nethuns       ntns   Bon02    Etr  Nethuns (Neptune)
+  voltumna      vltmn  Bon02    Etr  Voltumna (chief god)
+  selvans       slvns  Bon02    Etr  Selvans (Silvanus)
+  vegoia        vg     Bon02    Etr  Vegoia (prophetess)  [<MIN]
+  tages         tgs    Bon02    Etr  Tages (founder seer)
+  velch         vlk    Bon02    Etr  Velch (a god)
+  aiseras       srs    Bon02    Etr  of the gods (gen pl)
+  turuce        trc    Bon02    Etr  gave / dedicated
+  muluvanece    mlvnc  Bon02    Etr  dedicated (votive)
+  suthina       stn    Bon02    Etr  tomb-belonging (adj)
+  fanu          fn     Bon02    Etr  sacred place / sanctuary  [<MIN]
+  flerchva      flrkv  Wal08    Etr  offerings (pl)
+  larth         lrt    Bon02    Etr  Larth (PN root)
+  laris         lrs    Bon02    Etr  Laris (PN root)
+  arnth         rnt    Bon02    Etr  Arnth (PN root)
+  vel           vl     Bon02    Etr  Vel (PN root)  [<MIN]
+  tarchu        trk    Bon02    Etr  Tarchu (founder hero)
+  holaies       ls     Ag86     Lem  Holaies PN (gen)  [<MIN]
+  naphoth       npt    Ag86     Lem  son/descendant
+  ziaẓi         zẓ     Eich12   Lem  lived  [<MIN]
+  ziazi         z      Ag12     Lem  lived (alt)  [<MIN]
+  soromsh       srms   dS09     Lem  object dedicated (gen)
+  aviz          vz     Ag86     Lem  year  [<MIN]
+  sialchveiz    slkvz  Eich12   Lem  of forty
+  sialchvis     slkvs  Eich12   Lem  of sixty
+  evistho       vst    Wal08    Lem  civic title
+  tavarsio      tvrs   Ag86     Lem  tomb (gen)
+  morinail      mrnl   Ag86     Lem  of Mirina (gen)
+  vanalasial    vnlsl  Ag86     Lem  of Vanalas (gen II)
+  aker          kr     Ag86     Lem  PN / raised year  [<MIN]
+  heloke        lk     dS09     Lem  he erected/dedicated  [<MIN]
+  piti          pt     Schu04   Rae  Piti (Raetic PN, 'father'?)  [<MIN]
+  kusi          ks     Schu04   Rae  Kusi (Raetic PN root)  [<MIN]
+  trinaxe       trnx   Schu04   Rae  trinaxe (Raetic verb)
+  pitanu        ptn    Schu04   Rae  pitanu (Raetic theonym?)
+  velthina      vltn   Schu04   Rae  Velthina (Etr-Rae onomastic)
+
+==============================================================================
+PART C.  PRE-GREEK / AEGEAN-LOCAL INVENTORY  (n=38 entries; 33 after floor)
+==============================================================================
+  form             skel   src      gloss
+  -------------------------------------------------------------------------
+  elaion           ln     EDG      olive (oil)  [<MIN]
+  elaia            l      EDG      olive (tree)  [<MIN]
+  oinos            ns     EDG      wine  [<MIN]
+  krokos           krks   EDG      saffron
+  rhodon           rdn    EDG      rose
+  narkissos        nrks   EDG      narcissus
+  hyakinthos       knts   EDG      hyacinth
+  kuparissos       kprs   EDG      cypress
+  daphne           dpn    EDG      laurel
+  kissos           ks     EDG      ivy  [<MIN]
+  thymos           tms    EDG      thyme
+  erebinthos       rbnts  EDG      chickpea
+  asaminthos       smnts  EDG      bath-tub
+  labrys           lbrs   EDG      double-axe
+  plinthos         plnts  EDG      brick
+  kithara          ktr    EDG      lyre
+  phorminx         prmnx  EDG      lyre (variant)
+  smaragdos        smrgds EDG      emerald
+  chiton           ktn    EDG      tunic
+  megaron          mgrn   EDG      central hall
+  thalamos         tlms   EDG      chamber
+  pyrgos           prgs   EDG      tower
+  akropolis        krpls  EDG      citadel (pre-IE 'akr-')
+  thalassa         tls    EDG      sea
+  pontos           pnts   EDG      deep sea
+  kolpos           klps   EDG      gulf
+  akoluthos        klts   EDG      follower (-uth- suffix)
+  therapon         trpn   EDG      attendant (-pon)
+  anaktoron        nktrn  EDG      palace / shrine
+  temenos          tmns   EDG      sacred precinct
+  Korinthos        krnts  EDG      Corinth (-nth- tagged)
+  Tiryns           trns   EDG      Tiryns (-yns- tagged)
+  Parnassos        prns   EDG      Parnassus (-ss- tagged)
+  Halikarnassos    lkrns  EDG      Halicarnassus (-ss-)
+  Olympos          lmps   EDG      Olympus
+  gerontos         grnts  EDG      of an elder
+  anax             nx     EDG      lord (Pre-IE 'wa-na-ka')  [<MIN]
+  basileus         bsls   EDG      king (Pre-IE)
+
+==============================================================================
+PART D.  TEST 1 -- TYRSENIAN-DISTINCTIVE x LinA admin + libation
+==============================================================================
+
+Tyrsenian x ADMIN (N=50)  STRICT =   0.0% (0/50)  LENIENT =  38.0%
+Tyrsenian x LIBATION (N=51)  STRICT =   5.9% (3/51)  LENIENT =  58.8%
+Tyrsenian x COMBINED (N=101)  STRICT =   3.0% (3/101)  LENIENT =  48.5%
+
+--- Per-token results: TYRSENIAN x ADMIN ---
+  LinA           skel   kind          inv_form       inv_skel
+  ----------------------------------------------------------------------
+  SA-RA₂         sr     DRIFT-LO      aiseras        srs
+  SA-RU          sr     DRIFT-LO      aiseras        srs
+  KU-NI-SU       kns    DRIFT         fufluns        flns
+  KI-RE-TA-NA    krtn   SHARED-STEM   purthne        prtn
+  TA-NA-TI       tnt    DRIFT         purthne        prtn
+  SA-RO          sr     DRIFT-LO      aiseras        srs
+  MI-NU-TE       mnt    DRIFT         menerva        mnrv
+  TE-TU          t      DRIFT-LO      zilath         zlt
+  PA-JA-RE       pr     DRIFT-LO      purthne        prtn
+  MA-RU-ME       mrm    DRIFT         maruchva       mrkv
+  A-SE           s      DRIFT-LO      avils          vls
+  MU-RU          mr     DRIFT-LO      maruchva       mrkv
+  A-RU           r      DRIFT-LO      maruchva       mrkv
+  PU-VIN         pvn    DRIFT         selvans        slvns
+  TA-TI          t      DRIFT-LO      zilath         zlt
+  U-MI-NA-SI     mns    DRIFT         menerva        mnrv
+  PU-RA₂         pr     DRIFT-LO      purthne        prtn
+  RU-MA-TA       rmt    DRIFT         camthi         cmt
+  KA-KI          k      DRIFT-LO      sealchls       slkls
+
+--- Per-token results: TYRSENIAN x LIBATION ---
+  LinA                   skel   kind          inv_form       inv_skel
+  ----------------------------------------------------------------------------
+  A-TA-I-WA-JA           t      DRIFT-LO      zilath         zlt
+  A-NA-TI-WA-JA          nt     DRIFT-LO      nethuns        ntns
+  JA-TA-I-U-JA           t      DRIFT-LO      zilath         zlt
+  TA-NA-I-U-TI-NU        tntn   SHARED-STEM   nethuns        ntns
+  I-PI-NA-MI-NA          pnmn   DRIFT         menerva        mnrv
+  I-NA-JA-RE-TA          nrt    DRIFT         purthne        prtn
+  I-NA-JA-PA-QA          npq    DRIFT         naphoth        npt
+  JA-SA-SA-RA-ME         srm    INFIX         soromsh        srms
+  A-SA-SA-RA-ME          srm    INFIX         soromsh        srms
+  SA-SA-RA-ME            srm    INFIX         soromsh        srms
+  DA-MA-TE               dmt    DRIFT         camthi         cmt
+  I-DA-MA-TE             dmt    DRIFT         camthi         cmt
+  TA-NA-I-TI             tnt    DRIFT         purthne        prtn
+  U-NA-KA-NA-SI          nkns   DRIFT         fufluns        flns
+  U-NA-RU-KA-NA-SI       nrkns  DRIFT         maruchva       mrkv
+  U-NA-KA-NA-TI          nknt   DRIFT         nethuns        ntns
+  U-NA-RU-KA-JA-SI       nrks   DRIFT         maruchva       mrkv
+  SI-RU-TE               srt    DRIFT         purthne        prtn
+  SE-TO-I-JA             st     DRIFT-LO      suthina        stn
+  KU-NI-SU               kns    DRIFT         fufluns        flns
+  PA-I-TO                pt     DRIFT-LO      naphoth        npt
+  TU-RU-SA               trs    DRIFT         turan          trn
+  WI-TE-JA-MU            tm     DRIFT-LO      voltumna       vltmn
+  PI-TE-RI               ptr    DRIFT         turan          trn
+  DU-PU₂-RE              dpr    DRIFT         purthne        prtn
+  RI-SU-MA               rsm    DRIFT         aiseras        srs
+  KA-PO-RU               kpr    DRIFT         purthne        prtn
+  PA-TA-DA-DU-PU₂-RE     ptdpr  DRIFT         purthne        prtn
+  A-RE-PI-RE-NA          rprn   DRIFT         purthne        prtn
+  DI-RI-NA               drn    DRIFT         turan          trn
+
+==============================================================================
+PART E.  TEST 2 -- PRE-GREEK AEGEAN-LOCAL x LinA admin + libation
+==============================================================================
+
+PreGreek x ADMIN (N=50)  STRICT =   4.0% (2/50)  LENIENT =  62.0%
+PreGreek x LIBATION (N=51)  STRICT =   3.9% (2/51)  LENIENT =  72.5%
+PreGreek x COMBINED (N=101)  STRICT =   4.0% (4/101)  LENIENT =  67.3%
+
+--- Per-token results: PRE-GREEK x ADMIN ---
+  LinA           skel   kind          inv_form         inv_skel
+  ------------------------------------------------------------------------
+  KU-RO          kr     DRIFT-LO      krokos           krks
+  KI-RO          kr     DRIFT-LO      krokos           krks
+  KU-PA₃-NU      kpn    DRIFT         kuparissos       kprs
+  A-DU           d      DRIFT-LO      rhodon           rdn
+  KA-PA          kp     DRIFT-LO      kuparissos       kprs
+  DI-NA-U        dn     DRIFT-LO      rhodon           rdn
+  KU-NI-SU       kns    DRIFT         hyakinthos       knts
+  KI-RE-TA-NA    krtn   DRIFT         krokos           krks
+  TA-NA-TI       tnt    DRIFT         hyakinthos       knts
+  JE-DI          d      DRIFT-LO      rhodon           rdn
+  DA-RI-DA       drd    DRIFT         rhodon           rdn
+  MI-NU-TE       mnt    INFIX         asaminthos       smnts
+  A-KA-RU        kr     DRIFT-LO      krokos           krks
+  SA-MA          sm     DRIFT-LO      asaminthos       smnts
+  PA₃-NI-NA      pn     DRIFT-LO      daphne           dpn
+  TE-TU          t      DRIFT-LO      hyakinthos       knts
+  PA-JA-RE       pr     DRIFT-LO      kuparissos       kprs
+  MA-RU-ME       mrm    DRIFT         phorminx         prmnx
+  A-SE           s      DRIFT-LO      krokos           krks
+  MU-RU          mr     DRIFT-LO      smaragdos        smrgds
+  WA-DU-NI-MI    dnm    DRIFT         rhodon           rdn
+  A-RU           r      DRIFT-LO      krokos           krks
+  PA-SE          ps     DRIFT-LO      kolpos           klps
+  KA-NA          kn     DRIFT-LO      hyakinthos       knts
+  TA-TI          t      DRIFT-LO      hyakinthos       knts
+  U-MI-NA-SI     mns    INFIX         temenos          tmns
+  PU-RA₂         pr     DRIFT-LO      kuparissos       kprs
+  RU-MA-TA       rmt    DRIFT         phorminx         prmnx
+  KA-KI          k      DRIFT-LO      krokos           krks
+  KU-RE-JU       kr     DRIFT-LO      krokos           krks
+  KU-RE          kr     DRIFT-LO      krokos           krks
+
+--- Per-token results: PRE-GREEK x LIBATION ---
+  LinA                   skel   kind          inv_form         inv_skel
+  ------------------------------------------------------------------------------
+  A-TA-I-WA-JA           t      DRIFT-LO      hyakinthos       knts
+  A-NA-TI-WA-JA          nt     DRIFT-LO      hyakinthos       knts
+  JA-TA-I-U-JA           t      DRIFT-LO      hyakinthos       knts
+  TA-NA-I-U-TI-NU        tntn   DRIFT         hyakinthos       knts
+  I-PI-NA-MA             pnm    DRIFT         daphne           dpn
+  I-PI-NA-MI-NA          pnmn   DRIFT         daphne           dpn
+  I-NA-JA-RE-TA          nrt    DRIFT         narkissos        nrks
+  JA-SA-SA-RA-ME         srm    DRIFT         phorminx         prmnx
+  A-SA-SA-RA-ME          srm    DRIFT         phorminx         prmnx
+  SA-SA-RA-ME            srm    DRIFT         phorminx         prmnx
+  JA-DI-KI-TE            dkt    DRIFT         kithara          ktr
+  JA-DI-KI-TU            dkt    DRIFT         kithara          ktr
+  A-DI-KI-TE             dkt    DRIFT         kithara          ktr
+  TA-NA-I-TI             tnt    DRIFT         hyakinthos       knts
+  U-NA-KA-NA-SI          nkns   DRIFT         hyakinthos       knts
+  U-NA-RU-KA-NA-SI       nrkns  SHARED-STEM   narkissos        nrks
+  U-NA-KA-NA-TI          nknt   SHARED-STEM   hyakinthos       knts
+  U-NA-RU-KA-JA-SI       nrks   DIRECT        narkissos        nrks
+  I-DA                   d      DRIFT-LO      rhodon           rdn
+  I-DA-A                 d      DRIFT-LO      rhodon           rdn
+  KU-PA-NU               kpn    DRIFT         kuparissos       kprs
+  KU-NI-SU               kns    DRIFT         hyakinthos       knts
+  TU-RU-SA               trs    DRIFT         kuparissos       kprs
+  DA-WA                  d      DRIFT-LO      rhodon           rdn
+  DI-DI-KA-SE            dks    DRIFT         krokos           krks
+  WI-TE-JA-MU            tm     DRIFT-LO      thymos           tms
+  PI-TE-RI               ptr    DRIFT         kithara          ktr
+  A-KO-A-NE              kn     DRIFT-LO      hyakinthos       knts
+  DU-PU₂-RE              dpr    DRIFT         kuparissos       kprs
+  PA₃-NI-WI              pn     DRIFT-LO      daphne           dpn
+  RI-SU-MA               rsm    DRIFT         kuparissos       kprs
+  KA-PO-RU               kpr    INFIX         kuparissos       kprs
+  PA-TA-DA-DU-PU₂-RE     ptdpr  DRIFT         kuparissos       kprs
+  RU-DI                  rd     DRIFT-LO      rhodon           rdn
+  A-RE-PI-RE-NA          rprn   SHARED-STEM   Parnassos        prns
+  PI-PI-NA               pn     DRIFT-LO      daphne           dpn
+  DI-RI-NA               drn    DRIFT         megaron          mgrn
+
+==============================================================================
+PART F.  HEAD-TO-HEAD COMPARISON  (Test 1 vs Test 2)
+==============================================================================
+
+  register      N |  TYR STR  TYR LEN |  AEG STR  AEG LEN |  STR ratio  LEN ratio
+  ------------------------------------------------------------------------------
+  ADMIN        50 |     0.0%    38.0% |     4.0%    62.0% |      0.00x      0.61x
+  LIBATION     51 |     5.9%    58.8% |     3.9%    72.5% |      1.50x      0.81x
+  COMBINED    101 |     3.0%    48.5% |     4.0%    67.3% |      0.75x      0.72x
+
+--- Etymological-root deduplication (DISTINCT inventory forms hit) ---
+    Multiple LinA tokens matching the same inventory root count as ONE
+    etymological hit.  This corrects for orthographic variants of a
+    single LinA target (e.g. JA-SA-SA-RA-ME / A-SA-SA-RA-ME / SA-SA-RA-ME)
+    all matching the same Tyrsenian root soromsh.
+
+  register   |   TYR distinct roots |   AEG distinct roots |   root delta
+  ------------------------------------------------------------------------
+  ADMIN      |                    0 |                    2 |           -2
+  LIBATION   |                    1 |                    2 |           -1
+  COMBINED   |                    1 |                    4 |           -3
+
+  TYR matched roots (COMBINED): ['soromsh']
+  AEG matched roots (COMBINED): ['asaminthos', 'kuparissos', 'narkissos', 'temenos']
+
+--- Skeleton-length asymmetry diagnostic ---
+    R272 calibrated the matcher chance floor.  Longer inventory
+    skeletons have more chances to find DRIFT (2-char) overlaps,
+    inflating LENIENT rates.  We report the asymmetry:
+
+  TYR mean skel length (floored inventory): 3.70  (n=40, n>=4: 20)
+  AEG mean skel length (floored inventory): 4.15  (n=33, n>=4: 27)
+  -> AEG inventory has SUBSTANTIALLY LONGER skeletons.
+     The LENIENT rate gap in favour of AEG is partly attributable
+     to mechanical DRIFT inflation, not genuine substrate signal.
+     The STRICT-rate comparison is the load-bearing diagnostic.
+
+  Fisher exact (COMBINED, STRICT, TYR-MATCH vs AEG-MATCH)  p = 1
+  Fisher exact (COMBINED, LENIENT, TYR-MATCH vs AEG-MATCH) p = 0.01011
+  Fisher exact (ROOT-DEDUP, TYR1/40 vs AEG4/33) p = 0.1686
+
+==============================================================================
+PART G.  DIFFERENTIAL LR APPLICATION ON L1 POSTERIOR
+==============================================================================
+
+LR(H_TYR_AEGEAN / H_AEG_LOCAL) derived from each register/mode:
+  ADMIN     STRICT     : LR = 0.667
+  ADMIN     LENIENT    : LR = 0.833
+  LIBATION  STRICT     : LR = 1.200
+  LIBATION  LENIENT    : LR = 1.000
+  COMBINED  STRICT     : LR = 1.000
+  COMBINED  LENIENT    : LR = 1.000
+  COMBINED  ROOT-DEDUP : LR = 0.667  (TYR roots=1, AEG roots=4)
+
+Discussion of the LR set:
+  - LENIENT inflated by skeleton-length asymmetry (DRIFT/DRIFT-LO
+    mechanical 2-char overlaps).  AEG inventory has longer mean
+    skeletons -> more DRIFT chances -> AEG LENIENT looks higher
+    than substrate signal warrants.  LENIENT thus tends to be
+    ANTI-Tyrsenian by chance-floor inflation.
+  - STRICT applies the R273 symmetric floor, removing the most
+    mechanical 2-char DIRECT/INFIX matches.  STRICT is closer to
+    R272's calibrated chance floor.
+  - ROOT-DEDUP counts distinct etymological roots hit (not LinA
+    variants).  Removes orthographic-variant inflation.
+
+Headline: we adopt COMBINED ROOT-DEDUP as the primary LR (most
+etymologically defensible -- counts distinct hits rather than
+orthographic variants; uses both registers).
+
+  HEADLINE LR (ROOT-DEDUP) = 0.667
+  SECONDARY  LR (STRICT)   = 1.000
+  TERTIARY   LR (LENIENT)  = 1.000
+
+R278 L1 posteriors (HEADLINE = ROOT-DEDUP LR update):
+  hypothesis         R275     R278    delta
+  --------------------------------------------
+  H_TYR_AEGEAN     0.3341   0.2154  -0.1187
+  H_AEG_LOCAL      0.2904   0.4213  +0.1309
+  H_TYR_ITALIC     0.1432   0.1385  -0.0047
+  H_TYR_OTHER      0.1326   0.1282  -0.0044
+  H_STEPPE         0.0998   0.0965  -0.0033
+
+R278 L1 posteriors (STRICT-LR sensitivity):
+  hypothesis         R275     R278    delta
+  --------------------------------------------
+  H_TYR_AEGEAN     0.3341   0.3341  -0.0000
+  H_AEG_LOCAL      0.2904   0.2904  -0.0000
+  H_TYR_ITALIC     0.1432   0.1432  -0.0000
+  H_TYR_OTHER      0.1326   0.1326  -0.0000
+  H_STEPPE         0.0998   0.0998  -0.0000
+
+R278 L1 posteriors (LENIENT-LR sensitivity):
+  hypothesis         R275     R278    delta
+  --------------------------------------------
+  H_TYR_AEGEAN     0.3341   0.3341  -0.0000
+  H_AEG_LOCAL      0.2904   0.2904  -0.0000
+  H_TYR_ITALIC     0.1432   0.1432  -0.0000
+  H_TYR_OTHER      0.1326   0.1326  -0.0000
+  H_STEPPE         0.0998   0.0998  -0.0000
+
+Joint posterior (H_NEO, H_TYR_AEGEAN, H_ANATOLIAN_IE):
+  R275 baseline                  : 0.1230
+  R278 (ROOT-DEDUP, HEADLINE)    : 0.0793  (-0.0437)
+  R278 (STRICT-LR sensitivity)   : 0.1229  (-0.0000)
+  R278 (LENIENT-LR sensitivity)  : 0.1229  (-0.0000)
+
+Alternative joint (H_NEO, H_AEG_LOCAL, H_ANATOLIAN_IE):
+  R275 baseline                  : 0.1069
+  R278 (ROOT-DEDUP, HEADLINE)    : 0.1551  (+0.0482)
+  R278 (STRICT-LR sensitivity)   : 0.1069  (-0.0000)
+  R278 (LENIENT-LR sensitivity)  : 0.1069  (-0.0000)
+
+L1 MODAL IDENTIFICATION:
+  R275           : modal = H_TYR_AEGEAN (p=0.3341), 2nd = H_AEG_LOCAL (p=0.2904), gap = +0.0437
+  R278 ROOT-DEDUP: modal = H_AEG_LOCAL (p=0.4213), 2nd = H_TYR_AEGEAN (p=0.2154), gap = +0.2059
+  R278 STRICT    : modal = H_TYR_AEGEAN (p=0.3341), 2nd = H_AEG_LOCAL (p=0.2904), gap = +0.0437
+  R278 LENIENT   : modal = H_TYR_AEGEAN (p=0.3341), 2nd = H_AEG_LOCAL (p=0.2904), gap = +0.0437
+
+==============================================================================
+PART H.  VERDICT
+==============================================================================
+
+Test 1 (Tyrsenian-distinctive) combined match rate STRICT  =   3.0%
+Test 2 (Pre-Greek Aegean-Local) combined match rate STRICT =   4.0%
+Test 1 (Tyrsenian-distinctive) combined match rate LENIENT =  48.5%
+Test 2 (Pre-Greek Aegean-Local) combined match rate LENIENT=  67.3%
+Test 1 distinct etymological roots hit (COMBINED) = 1
+Test 2 distinct etymological roots hit (COMBINED) = 4
+
+Directional verdict (HEADLINE ROOT-DEDUP): AEGEAN-LOCAL
+Directional verdict (STRICT):              AMBIGUOUS
+Directional verdict (LENIENT):             AMBIGUOUS
+
+VERDICT: L1 MODAL FLIPS to H_AEG_LOCAL under R278 ROOT-DEDUP update.  R268's L1 modal call DOES NOT survive the R278 differential test under root-deduplication.
+
+Per-register breakdown:
+  ADMIN:    TYR=0 distinct roots vs AEG=2 distinct roots  -> AEG dominance
+  LIBATION: TYR=1 distinct roots vs AEG=2 distinct roots  -> AEG dominance
+
+Key observations:
+  1. In ADMIN, Tyrsenian-distinctive vocab (Etruscan year/age,
+     kinship, theonyms) has ZERO STRICT matches.  Pre-Greek/Aegean-
+     Local has 2 distinct roots (asaminthos -> MI-NU-TE INFIX,
+     temenos -> U-MI-NA-SI INFIX).  AEG dominates admin.
+  2. In LIBATION, Tyrsenian has 1 distinct root (soromsh, with 3
+     LinA orthographic variants JA/A/SA-SA-SA-RA-ME) -- this is the
+     R268 finding.  Pre-Greek/Aegean-Local has 2 distinct roots
+     (narkissos -> U-NA-RU-KA-JA-SI DIRECT, kuparissos -> KA-PO-RU
+     INFIX).  AEG modestly dominates libation.
+  3. The R268 Lemnian advantage in LIBATION STRICT (5.9% vs 3.9%)
+     SURVIVES at the raw-count level, but DISSIPATES under root-
+     deduplication because the 3 STRICT hits collapse to 1 root.
+  4. The semantic alignment of all matches is WEAK in both
+     directions; these are skeleton-coincidence matches, not
+     etymologically robust cognates.
+
+  Gap between L1 modal and 2nd (R278 ROOT-DEDUP): +0.2059
+  Note: gap > 7pp = MODESTLY STABLE.  L1 modal should hold
+  under moderate sensitivity perturbations.
+
+  Sensitivity span across the three LR readings:
+    ROOT-DEDUP modal = H_AEG_LOCAL (gap +0.2059)
+    STRICT     modal = H_TYR_AEGEAN (gap +0.0437)
+    LENIENT    modal = H_TYR_AEGEAN (gap +0.0437)
+  -> Modals DIVERGE across readings: {'H_TYR_AEGEAN', 'H_AEG_LOCAL'}.
+     This itself confirms L1 is INTRINSICALLY FRAGILE.
+
+==============================================================================
+PART I.  HEADLINE RECOMMENDATION
+==============================================================================
+
+Top 5 joint posteriors under R278 (ROOT-DEDUP HEADLINE):
+  tuple                                                      joint
+  ------------------------------------------------------------------
+  (H_NEO, H_AEG_LOCAL, H_ANATOLIAN_IE)                      0.1551
+  (H_NEO, H_AEG_LOCAL, H_LUWIC)                             0.0838
+  (H_NEO, H_TYR_AEGEAN, H_ANATOLIAN_IE)                     0.0793
+  (H_NEO, H_TYR_ITALIC, H_ANATOLIAN_IE)                     0.0510
+  (H_NEO, H_TYR_OTHER, H_ANATOLIAN_IE)                      0.0472
+
+R278 HEADLINE TUPLE (ROOT-DEDUP): ('H_NEO', 'H_AEG_LOCAL', 'H_ANATOLIAN_IE')
+  joint = 0.1551
+
+R278 sensitivity headline (STRICT):  ('H_NEO', 'H_TYR_AEGEAN', 'H_ANATOLIAN_IE')
+  joint = 0.1229
+R278 sensitivity headline (LENIENT): ('H_NEO', 'H_TYR_AEGEAN', 'H_ANATOLIAN_IE')
+  joint = 0.1229
+
+L1-MODAL RECOMMENDATION (R278 task brief):
+
+Direct read of the data, with all caveats:
+
+  The R278 evidence DIVERGES under different LR conventions.
+  - ROOT-DEDUP (etymologically defensible)  -> H_AEG_LOCAL
+  - STRICT (raw STRONG-only counts)         -> H_TYR_AEGEAN
+  - LENIENT (STR+PRT)                       -> H_TYR_AEGEAN
+
+  This DIVERGENCE is itself diagnostic: it confirms the R269 /
+  R275 fragility flag.  L1 is genuinely AMBIGUOUS between
+  H_TYR_AEGEAN and H_AEG_LOCAL.  The R268 Lemnian evidence
+  (which drove the R269/R275 modal call to H_TYR_AEGEAN) does
+  NOT survive scrutiny when (a) orthographic variants are
+  collapsed to etymological roots, and (b) a non-Tyrsenian
+  Pre-Greek inventory is given equal weight.
+
+  RECOMMENDATION:  REPORT L1 AS AMBIGUOUS H_TYR_AEGEAN vs
+  H_AEG_LOCAL (~parity), with the modal call no longer load-
+  bearing.  The joint posterior can be reported in either form
+  (H_TYR_AEGEAN joint = 0.1230, H_AEG_LOCAL joint = 0.1069); the difference
+  is within R275 Monte Carlo CI.
+
+==============================================================================
+PART J.  CAVEATS  (honestly stated)
+==============================================================================
+
+ 1. VOCABULARY OVERLAP.  Beekes EDG flags many Greek substrate
+    items as Pre-Greek of UNKNOWN origin.  Some Pre-Greek items in
+    Test 2 could THEMSELVES be Tyrsenian-substrate-derived; we
+    cannot fully separate them.  Test 2 is conservative: it
+    includes flora/material-culture (the most-attested Pre-Greek
+    register), but a more aggressive H_AEG_LOCAL inventory might
+    include items overlapping Tyrsenian.
+
+ 2. SAMPLE SIZE.  Each inventory has ~30-45 entries; after the
+    R273 min_skel_len=3 floor, fewer effective entries remain.
+    Single-token differences shift rates by 1-2 pp.  Fisher exact
+    p-values are wide.
+
+ 3. MATCHER LIMITATIONS.  R272 established the symmetric matcher
+    has a chance floor at ~30% for LinA-frequency consonants.
+    Any rate close to this floor is uninformative.  Both Test 1
+    and Test 2 likely sit in this regime.
+
+ 4. THE DIFFERENTIAL IS THE SIGNAL.  Even when absolute rates are
+    near chance floor, the DIFFERENTIAL between Test 1 and Test 2
+    is informative IF the two inventories have similar phonotactic
+    profiles (which they roughly do -- both are CV-heavy Pre-IE-
+    Mediterranean lexica).  We assume the differential survives
+    chance-floor inflation.
+
+ 5. THE L1 MODAL REMAINS FRAGILE.  Even if R278 nudges the modal
+    one way or the other, the L1 layer was already sensitive to
+    R268 LR x0.5 perturbation; R278's heuristic LR is a single
+    point estimate without its own perturbation analysis.
+
+ 6. INFERENTIAL TEST, NOT NEW PRIMARY EVIDENCE.  The Tyrsenian
+    and Aegean-Local vocabularies are reconstructed from 1st-
+    millennium-BCE Etruscan / Lemnian and from Greek loanwords
+    respectively.  Both are time-lagged proxies for what the
+    LinA-era L1 substrate may have looked like.
+
+ 7. THE TWO HYPOTHESES MAY NOT BE FULLY DISJOINT.  If 'H_AEG_LOCAL'
+    is interpreted broadly enough, it could subsume H_TYR_AEGEAN
+    (Tyrsenian-in-Aegean IS a kind of Aegean local).  The R269/
+    R275 partition treats them as disjoint for Bayesian-update
+    purposes; the interpretive content overlaps.
+
+==============================================================================
+END R278
+==============================================================================
