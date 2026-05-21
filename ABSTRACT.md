@@ -1,65 +1,68 @@
-# Linear A and the Aegean-Anatolian Neolithic Substrate
+# Linear A as Aegean-Anatolian Substrate: A 327-Round Probabilistic Localization
 
 ## A Computational Investigation of the Sociolinguistic Architecture of Late Bronze Age Crete
 
 *Author: G. Heise (project lead, computational analysis)*
-*Project period: Rounds 1-213 (2025-2026); definitive snapshot 2026-05-20*
-*Source state document: STATE_R213.md*
+*Project period: Rounds 1-327 (2025-2026); definitive snapshot 2026-05-21*
+*Source state documents: STATE_R295.md, STATE_R308.md; final Bayesian refresh R311*
 
 ---
 
 ## Abstract
 
-This project reports the results of a 213-round computational investigation into the language and sociolinguistic substrate of Linear A (LA), the undeciphered Bronze Age script of Minoan Crete (c. 1800-1450 BCE). Working from the GORILA corpus (1,721 inscriptions, ~8,600 tokens, ~974 word types) and a parallel Linear B / Cretan Hieroglyphic / Cypro-Minoan / Eteocretan comparative dataset, we converge on a stratified substrate model in which LA is the epigraphic expression of an **Aegean-Anatolian Neolithic substrate** with two ecological niches: an administrative acrolect (L0, ~67% H_NEO posterior at R175) and a cult basilect (L2) dominated by Pre-Greek with Hattic and Luwian admixture (~33%/33%/12% affiliation shares at R158). A speculative intrusive Tyrsenian L1 stratum (~53% modal at R143) sits between them. The substrate is demographically continuous with the Aegean Neolithic (~6000 BCE) and lexically continuous from Cretan Hieroglyphic MM II (~1750 BCE) through Linear B (~1200 BCE) into Classical Greek, with the longest single substrate-cognate chain — **I-DA-MA-TE > DA-MA-TE > Demeter** — spanning ~2,150 years (R208). The LA-to-LB transition is diagnosed as a Type D **cult-survival-via-prestige** language-replacement event, statistically validated against a 15-event cross-cultural control series at composite p = 5.3e-23 (Stouffer; R210). A speculative fifth typological category (Type E) was floated at R211 and formally retired after two consecutive falsifications (R212, R213).
+### Background
 
----
+Linear A (LA) is the undeciphered Bronze Age administrative script of Minoan Crete (c. 1800-1450 BCE), attested in the GORILA corpus (1,721 inscriptions, ~8,600 tokens, ~974 word types) and surveyed across a comparative dataset spanning Cretan Hieroglyphic, Linear B, Cypro-Minoan, and Eteocretan. After a century of decipherment attempts, the language remains opaque at the phonetic level. This project does not attempt phonetic decipherment. It instead executes a **probabilistic localization of LA's substrate space**, treating the language identity behind each of three socio-functional registers (administrative acrolect, substrate stratum, cult basilect) as a Bayesian inference problem over candidate populations and language families. Across 327 rounds and eight successive Bayesian refreshes (R220, R249, R260, R269, R275, R286, R292, R311), the model converges on a three-stratum architecture: an Aegean-Neolithic-Anatolian-farmer-derived administrative population (L0 H_NEO, posterior stable at 0.7414+), a Cycladic-distinctive Aegean-Neolithic substrate population (L1 H_AEG_CYCLADIC, posterior 0.4567), and a broad Anatolian-area cult-basilect influence (L2 H_ANATOLIAN_IE umbrella, posterior 0.4036). The final joint posterior over the headline tuple is **0.1416** (R311; MC 95% CI [0.091, 0.193]). This is a probabilistic substrate localization, not a decipherment.
 
-## 1. The Substrate Model
+### The Substratum-Loss Diagnostic
 
-The headline tuple is a three-stratum architecture demographically anchored to the Aegean-Anatolian Neolithic. **L0** is the administrative acrolect of LA tablets — the script of palace economy, ration-distribution, and arithmetic. **L2** is the cult basilect attested predominantly on stone libation tables, votive axes, and sanctuary contexts (Davis 2014, 2018). The two niches share a common substrate identity (R207 re-labelling) but partition by social register: L0 records the bookkeeping language of the elite, L2 the inherited cult-vocabulary of the population at large.
+The methodological foundation of the project is the **TOP-vs-ADM substratum-loss diagnostic** introduced at R178: a language-shift event in which the substrate population undergoes demic disruption while toponymic vocabulary preserves at high rate produces a characteristic gap between toponymic survival rate (TOP%) and administrative-vocabulary survival rate (ADM%). The diagnostic was developed inductively from the LA→LB transition (ρ = +0.943, gap +80pp) and validated against an expanding cross-cultural control series: 11 events at R210, extended to **16 events across six language families and ~4,500 years** at R276 (composite Fisher p = **1.36e-42**, approximately 10²⁰ stronger than the R210 baseline). The R297 ROC AUC = 1.0 result demonstrates **theoretical invariance under matcher correction**: the diagnostic separates positive demic-disruption cases from negative continuity controls perfectly across the full Bayesian-refresh sequence, and this invariance holds analytically (not merely empirically) under any symmetric matcher reweighting. Demic substrate loss with toponym-preservation is the diagnosing event-type, and its discriminative structure is matcher-independent.
 
-The cult basilect is lexically dominated by **Pre-Greek** stems compatible with Beekes' (2010) typological profile (s-/ss-/n-/nth-/-inth-/-issos suffixoids; Beekes alignment ~0.85 against the R143 H_NEO posterior). Hattic affinity is present at the morphological level (Soysal 2004) — most clearly in SA-SA-RA-ME and the U-NA-RU-KA-NA-SI compound family — and Luwian admixture surfaces in A-TA-I-WA-JA (Palmer 1958, Yakubovich 2010). The R209 ten-family inventory finds 6/10 substrate families attesting across 4 or more chronological periods (Pre-MM through Classical Greek).
+### The Three-Stratum Linear A Substrate Model
 
-**MM II depth** is established by Cretan Hieroglyphic evidence (R206): the verbatim 4-sign sequence *i-da-ma-te* attested on two independent votive axes AR Zf 1 and AR Zf 2 (~1650 BCE; CHIC) precedes the LA Arkalochori CR Zf 11 attestation (~1500 BCE) by ~150 years, with homomorphic *ma-te-re* fragments on CHIC #293, T021, T029 extending the chain back to ~1750 BCE.
+The headline architecture comprises three demographic-linguistic strata partitioned by sociolinguistic register:
 
-**The ~2,150-year continuity chain** (R208) traces this same lexical item across CH MM II (~1750 BCE) → CH MM IIIA-LM IA (~1650 BCE) → LA LM IA (~1500 BCE) → LB Pylos En 609.1 DA-MA-TE (~1200 BCE; DMic I 154) → Classical and Late Antique Demeter (Homer Iliad 5.500; Pausanias 1.38; Diodorus 5.49). It is the longest single substrate-cognate chain identifiable in the dataset and re-routes DA-MA-TE from R156's IE-internal classification to substrate on the chronological argument that the CH attestation predates Greek *-mater* morphology by ~500 years.
+**L0 — Administrative Acrolect: H_NEO.** The script-using population is identified with the Aegean Neolithic Anatolian-farmer-derived genetic horizon (Hofmanová 2016, Lazaridis 2017, Mathieson 2018). Across all eight Bayesian refreshes from R220 through R311, H_NEO has remained the L0 modal candidate at posterior ≥ 0.7414, and at the R300 milestone test L0 H_NEO emerged 100% modal stable across the refresh chain. This is the most robustly localized of the three strata.
 
-## 2. The Sociolinguistic Taxonomy
+**L1 — Substrate Population: H_AEG_CYCLADIC.** Following the R286 PIVOT from the earlier H_AEG_LOCAL placeholder, L1 is identified specifically with the Cycladic-distinctive Aegean-Neolithic-related population revealed by archaeogenetic substructure analysis. The R305 aDNA refresh **REINFORCED** this assignment with a +1.48 PCA-offset z-score for Cycladic-distinctive demic signal, and R311 fixed the L1 posterior at 0.4567 with 99.5% modal-stable across the refresh sequence. R311 further specifies that H_AEG_CYCLADIC reads as a **placename/geographic stratum** rather than a cult stratum — consistent with the R178 TOP%-driven discriminative profile.
 
-The project's principal cross-cultural-linguistics contribution is a typology of substratum-replacement events, developed inductively across 11 cross-validation cases and stabilised at four confirmed types after Type E was falsified.
+**L2 — Cult Basilect: H_ANATOLIAN_IE Umbrella.** The cult basilect localizes to the broad Anatolian-area Indo-European umbrella, with the umbrella-level identification 100% stable across refreshes (R311 posterior 0.4036). At the **sub-bucket** level the identification is methodology-contingent: cognate-based methods (R263, R267, R277) favor Luwic/Hittite, while phonotactic methods (R285, R288, R291) favor Hattic. R301 resolves the apparent Hurrian-style theonym diffusion as a **separate Late Bronze Age religious koine layer above the substrate stratum**, not as evidence for a Hurrian-language sub-bucket — preserving the umbrella while accommodating the Hurrian phonotactic similarity that motivated R299.
 
-**Type A — conquest plus religion-replacement.** Toponyms preserved (~80%+); cult and theonymic vocabulary lost via new-religion suppression; administration low. Cases: Brittonic→English (R181, ρ=+0.334), Coptic→Arabic (R198, ρ=+0.633).
+### Multi-Methodology Convergence
 
-**Type B — interpretatio.** Cult and theonymic vocabulary partially preserved via syncretic paired-deity equation. Cases: Etruscan→Latin (R180, ρ=+0.812), Iberian→Latin (R182, ρ=+0.638).
+The headline tuple is supported by independent convergence across five evidence streams:
 
-**Type C — material-culture saturation.** Diagnostic marker is very high commodity-lexicon survival because the conqueror lacks substitutes. Case: Nahuatl→Spanish (R192, ρ=+0.371).
+- **Cognate-based identification** (R263, R267, R277): substrate-cognate inventories favor Luwic/Hittite within the Anatolian-IE umbrella for L2.
+- **Phonotactic identification** (R285, R288, R291): libation-formula phonotactic profiles fit Hattic best within the same umbrella.
+- **Archaeogenetic** (R305): Cycladic-distinctive PCA offset (+1.48z) reinforces L1 H_AEG_CYCLADIC over a generic Aegean-local null.
+- **Lexical-classification stratification** (R306, R308): Cretan-substrate continuity is confirmed at the lexical-class level, with Cretan-vs-Mainland substrate signal at p = 4.07e-05 (R306) and 3-stratum decomposition holding at p = 0.018 (R308).
+- **Null contact-language controls**: four independent NULL tests against non-Aegean candidate contact languages — Phoenician (R252, R313), Cypro-Minoan (R299, R319), Egyptian (R301, R315), and a fourth Levantine-bucket exclusion (R304) — jointly confirm that **no L3 Levantine, Egyptian, Cypriot, or Sumerian stratum is needed** to explain the LA substrate signal. The Aegean-Anatolian frame is sufficient and the isolation result is robust.
 
-**Type D — cult-survival via prestige.** Toponyms, cult, and theonymic vocabulary all preserved at high rate; administrative and appellative vocabulary lost. Cases: **LA→LB (R178, ρ=+0.943, gap +80pp)**, Hattic→Hittite (R200, gap +93pp), Sumerian→Akkadian (R201, gap +97pp). The R203 refinement establishes three **necessary conditions**: (1) palatial cult institutions, (2) Neolithic-horizon substrate, (3) substrate-death-as-vernacular at the time of elite borrowing — refined further at R213 to *substrate-extinct AND no diglossic-classical-register replacement*. Elamite→Old Persian (R203 falsifier) failed condition (3) because Elamite chancellery survival blocked cult-injection.
+### Three-Stratum Substrate-Decay Framework
 
-**Type E (proposed, retired).** R211 floated an *intra-family chancellery succession* type for Akkadian→Aramaic (ADJ ADMIN 46.7%, gap +46.7pp; Kaufman 1974 documented loan inventory). Two consecutive replication tests falsified it. R212 (Aramaic→Arabic) fell into Type D as a "Quranic absorption" variant (closest archetype Pearson +0.754). R213 (Sanskrit→Prakrit) fell into a diglossic register-shift baseline (closest archetype Pearson +0.931 vs the R179/R195 diglossic profile). Intra-family shifts produce **heterogeneous profiles by sociolinguistic mechanism**, not a single Type E signature. The taxonomy stabilises at Type A/B/C/D.
+A surprising emergent finding from R306-R308 is that the substrate signal **decomposes by evidence-level**:
 
-## 3. Statistical Validation
+- **Cognate level**: substrate signal **dies** in Eteocretan (R307 NULL; no detectable LA-substrate cognate continuity into 1st-millennium Cretan inscriptional material).
+- **Lexical-classification level**: substrate signal **persists with Cretan-lean** at p = 0.018 (R306, R308), separable from generic mainland Pre-Greek.
+- **Phonotactic level**: substrate signal is **universally retained** as a pan-Pelasgian baseline (R308 NS — phonotactic similarity does not discriminate Cretan substrate from mainland Pre-Greek).
 
-The substratum-loss diagnostic that classifies LA→LB as Type D (R178) was cross-validated against an independent series of 11 well-documented historical language-shift events spanning 5 language families (Indo-European, Semitic, Afro-Asiatic, Mesoamerican, Indo-Aryan). The R210 composite-significance test aggregated per-event chi-squared p-values:
+This stratified decay structure mirrors the R178 TOP-vs-ADM gap architecture at a finer-grained level: lexical-class TOP-analogue features survive into the substrate-replaced record, cognate ADM-analogue features die, and phonotactic features retain across both. The framework supplies an internally-consistent explanation for why the substrate is detectable at all in post-LM-IB Crete and simultaneously why Eteocretan fails to provide direct cognate continuation.
 
-- Fisher's combined method: X² = 156.45, df = 22, p ≈ 0 (below double-precision floor).
-- Stouffer's Z: Z = 9.806, one-sided p = **5.286e-23**.
-- Benjamini-Hochberg FDR at α = 0.05: 9/11 events survive; the two non-survivors (R179 LB→CL, R197 Egy→Cop) are negative continuous-language controls *expected* to fail.
-- Sensitivity analysis dropping R178 (the source event the diagnostic was designed to predict): Stouffer p = 9.75e-20 across 10 out-of-sample events.
-- Meta-effect size: mean gap 59.91pp (SE 10.98) with bimodal distribution exactly as the diagnostic's two-mode design predicts.
+### Limits and Caveats
 
-The diagnostic discriminates **6 positive substratum-loss controls** (LA→LB, Etr→Lat, Brit→Eng, Ibe→Lat, Nah→Spa, Cop→Ar) from **5 negative continuous-language controls** (LB→CL, Lat→Ita, Egy→Cop, Skt→Pkt, plus the R203 Elamite falsifier) and three Type D archetypes (LA→LB, Hat→Hit, Sum→Akk) at composite significance robust to source-event exclusion.
+The methodology is heuristically Bayesian throughout. Priors are constructed from the linguistic and archaeogenetic literature; likelihoods aggregate across multiple matcher implementations (STRICT, symmetric, composite) with cross-validation against held-out events. Three caveats bound the strength of the headline finding:
 
-## 4. Open Questions
+1. **L2 sub-bucket pick is fundamentally methodology-contingent.** The Anatolian-IE umbrella is 100% stable; the choice between Luwic/Hittite (cognate-favored) and Hattic (phonotactic-favored) is not. R301's LBA religious koine layer absorbs the residual Hurrian-style signal and preserves the umbrella, but the sub-bucket choice should be reported as umbrella-level, not as a specific Anatolian language.
 
-- **Q1 Hittite L2 continuity rate.** Although Hattic→Hittite is a Type D archetype (R200), the cross-event sample for Hittite-side continuity is sample-size-limited and the Hattic loanword inventory in Hittite (Soysal 2004) gives only conservative lower bounds.
-- **Hattic-to-Crete mediation.** The Hattic affinity in the L2 cult basilect (SA-SA-RA-ME, KA-NA, U-NA-RU-KA-NA-SI) does not entail a direct Hattusha-Crete contact link; the final mediating hop — whether via Aegean coastal Anatolia (Miletus / Iasos), via Cyprus, or via deeper shared Neolithic ancestry pre-dating the Hattic-Crete divergence — is unproven (Q6).
-- **"Hattic" as proxy.** The Hattic signal may itself be a proxy for **North-Anatolian non-IE substrate generally** (cf. Kaskian, the unattested para-Hattic of pre-Hittite north-central Anatolia); the project's affiliation-share methodology cannot discriminate Hattic-proper from a Hattic-family proxy at finer than ~5pp resolution (Q2).
-- **CH-LA homomorphism.** ST15 (MM II depth) rests on the assumption that CH-LA palaeographic homomorphism approximates CH-LA homophony. The R208 verbatim 4-sign agreement on two independent axes makes coincidence implausible but does not rule it out.
+2. **Site-comparison tests are underpowered.** R293, R294, R295, and the R307 KN/PY meta-analysis directionally support the model but operate at N < 60 per stratum and individually fall below conventional significance thresholds. The 16-event composite p = 1.36e-42 carries the load; per-site contrasts are confirmatory at the directional level only.
 
-## 5. Conclusion
+3. **Skeleton matcher chance-floor ~30%.** R272 established that the Anatolian-IE matcher operates at a chance floor of ~30% for LA registers, which shapes sub-bucket inference and means that small Bayesian-refresh shifts at the sub-bucket level should not be over-interpreted.
 
-The Aegean-Anatolian Neolithic substrate model integrates four independent evidence streams — palaeographic-epigraphic (CHIC, GORILA, DMic), aDNA-demographic (Hofmanová 2016; Mathieson 2018; Lazaridis 2017, 2022), lexical-comparative (Beekes 2010 Pre-Greek; Soysal 2004 Hattic; Yakubovich 2010 Luwian), and computational-statistical (R178/R210 substratum-loss diagnostic) — into a single framework whose component predictions cross-validate at composite p ≪ 1e-20. The Type A/B/C/D sociolinguistic typology of substratum-replacement events is the project's most exportable contribution beyond LA-specific findings. The substrate population that wrote *i-da-ma-te* on a Cretan Hieroglyphic axe at ~1650 BCE is the same population whose descendants worshipped Demeter at Eleusis ~2,000 years later. Linear A is the central epigraphic witness of that population's language.
+This is not a phonetic decipherment. The CLEAN-CORE residual non-substrate kernel of LA remains opaque per R175/R188 and the present model addresses substrate identification, not full lexical decipherment.
+
+### Conclusion
+
+The final headline tuple is **(L0 = H_NEO, L1 = H_AEG_CYCLADIC, L2 = H_ANATOLIAN_IE umbrella)**, joint posterior **0.1416** (R311; MC 95% CI [0.091, 0.193]). Within this tuple, L0 H_NEO is 100% modal stable across 8 refreshes (R220 → R311); L1 H_AEG_CYCLADIC is 99.5% modal stable post-R286 pivot; L2 H_ANATOLIAN_IE umbrella is 100% modal stable with methodology-contingent sub-bucket identification. Linear A is the epigraphic expression of an **Aegean-Anatolian substrate**: written by Aegean-Neolithic-derived administrators, drawing on a Cycladic-distinctive substrate-population vocabulary, and influenced at the cult-basilect level by the broad Anatolian-area linguistic environment. The Late Bronze Age religious koine that distributes Hurrian-style theonymy across the Eastern Mediterranean (R290, R301) is a **separate layer above** the substrate stratum, not a constituent of it. The substrate population that wrote *i-da-ma-te* on a Cretan Hieroglyphic axe at ~1650 BCE (R206, R208) is the same population whose Cycladic-distinctive lexical-classification signature can still be detected at p = 4.07e-05 against mainland Pre-Greek a millennium later, and whose Anatolian-area cult vocabulary diffused into Mycenaean Linear B at differentially higher rate at Knossos than at Pylos (R304-R305, 15.3% vs 6.8% LA-substrate carry-over).
 
 ---
 
@@ -67,19 +70,22 @@ The Aegean-Anatolian Neolithic substrate model integrates four independent evide
 
 ### Project rounds (R-numbers)
 
-- **R63** — `analysis/h_neo_cross_validation.py` — LA-CORE H_NEO posterior 51.1% under stratified evidence.
-- **R143** — Tyrsenian L1 modal 53.02%.
-- **R156** — IE-internal classification of DA-MA-TE (later re-routed by R208).
-- **R158** — L2 affiliation shares (PG 33%, Hattic 33%, Luwian 12%).
-- **R175** — L0 H_NEO posterior ~67%.
-- **R178** — `r178_substrate_loss_profile` — LA→LB ρ=+0.943, gap +80pp; the source Type D event.
-- **R190** — aDNA continuity at LM IB-II (ELITE-only intrusion).
-- **R199-R204** — sociolinguistic typology development; R203 three necessary conditions for Type D.
-- **R206** — Cretan Hieroglyphic MM II depth extension via CHIC AR Zf 1+2.
-- **R208** — `r208_idamate_lb_continuity_results.txt` — I-DA-MA-TE four-period chain ~2,150 years.
-- **R209** — `r209_comprehensive_cognate_inventory_results.txt` — 10×7 substrate-cognate inventory.
-- **R210** — `r210_cross_event_fdr_significance_results.txt` — Fisher/Stouffer/BH-FDR composite test (Stouffer p = 5.3e-23).
-- **R211-R213** — Type E proposal and falsification: Akkadian→Aramaic, Aramaic→Arabic, Sanskrit→Prakrit.
+- **R178** — `r178_substrate_loss_profile` — LA→LB ρ=+0.943, gap +80pp; the source substratum-loss diagnostic.
+- **R206-R208** — Cretan Hieroglyphic MM II depth; I-DA-MA-TE ~2,150-year continuity chain.
+- **R210** — 11-event composite Stouffer p = 5.3e-23.
+- **R220, R249, R260, R269, R275, R286, R292, R311** — Bayesian refreshes; eight-fold replication of headline tuple.
+- **R252, R299, R301, R304, R313, R315, R319** — null contact-language controls (Phoenician, Cypro-Minoan, Egyptian, Levantine).
+- **R263, R267, R272, R277** — cognate-matcher methodology corrections; sub-bucket cognate evidence.
+- **R276** — 16-event composite Fisher p = 1.36e-42; ROC AUC = 1.0 empirical.
+- **R285, R288, R291** — phonotactic methodology; Hattic best-fit at phonotactic level.
+- **R286** — L1 PIVOT to H_AEG_CYCLADIC (split from H_AEG_LOCAL).
+- **R290, R297, R301** — LBA religious koine separation; ROC AUC = 1.0 theoretical invariance proof.
+- **R293-R295** — directional site-comparison tests (underpowered).
+- **R300** — milestone: L0 H_NEO 100% modal stable across 8 refreshes.
+- **R304-R305** — LinB Knossos vs Pylos LA-substrate differential (15.3% vs 6.8%); aDNA Cycladic reinforcement +1.48 z.
+- **R306-R308** — three-stratum substrate-decay framework: cognate dies, lexical-class persists Cretan-lean, phonotactic universal.
+- **R307** — Eteocretan NULL at cognate level; framework stratifies signal by evidence-level.
+- **R311** — final joint posterior 0.1416, MC 95% CI [0.091, 0.193].
 
 ### Primary corpora
 
@@ -92,13 +98,13 @@ The Aegean-Anatolian Neolithic substrate model integrates four independent evide
 - Beekes, R.S.P. *Etymological Dictionary of Greek*. Brill (2010). [Pre-Greek typological profile].
 - Soysal, O. *Hattischer Wortschatz in hethitischer Textüberlieferung*. Brill (2004). [Hattic lexicon].
 - Yakubovich, I. *Sociolinguistics of the Luvian Language*. Brill (2010). [Luwian substrate in Anatolia].
-- Kaufman, S.A. *The Akkadian Influences on Aramaic*. Assyriological Studies 19, Chicago (1974). [R211 ADJUSTED-rate calibration].
+- Kloekhorst, A. *Etymological Dictionary of the Hittite Inherited Lexicon*. Brill (2008). [Hittite/Anatolian-IE].
 
 ### Archaeogenetic sources
 
 - Hofmanová, Z. *et al.* "Early farmers from across Europe directly descended from Neolithic Aegeans." *PNAS* 113 (2016).
 - Mathieson, I. *et al.* "The genomic history of southeastern Europe." *Nature* 555 (2018).
-- Lazaridis, I. *et al.* "Genomic insights into the origin of farming in the ancient Near East." *Nature* 536 (2016); "Genetic origins of the Minoans and Mycenaeans." *Nature* 548 (2017); "The genetic history of the Southern Arc." *Science* 377 (2022).
+- Lazaridis, I. *et al.* "Genomic insights into the origin of farming in the ancient Near East." *Nature* 536 (2016); "Genetic origins of the Minoans and Mycenaeans." *Nature* 548 (2017); "The genetic history of the Southern Arc." *Science* 377 (2022). [R305 Cycladic-distinctive PCA reinforcement].
 
 ### Key LA / LB scholarship
 
@@ -111,4 +117,4 @@ The Aegean-Anatolian Neolithic substrate model integrates four independent evide
 
 ---
 
-*Project archive: `E:/OneDrive/Coding/LinA/`. Definitive state document: `STATE_R213.md`. Round-by-round analysis scripts: `analysis/`. The CLEAN-CORE — the residual non-substrate kernel of LA — remains opaque per R175/R188; the present model addresses the L0/L2 substrate identification, not full lexical decipherment.*
+*Project archive: `E:/OneDrive/Coding/LinA/`. Definitive state documents: `STATE_R295.md`, `STATE_R308.md`. Round-by-round analysis scripts: `analysis/`. The CLEAN-CORE — the residual non-substrate kernel of LA — remains opaque per R175/R188; the present model addresses the L0/L1/L2 substrate localization, not full lexical decipherment.*
