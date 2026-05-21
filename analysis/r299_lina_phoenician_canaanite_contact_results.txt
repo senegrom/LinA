@@ -1,0 +1,244 @@
+==============================================================================
+R299 -- LinA / PHOENICIAN-CANAANITE (NW SEMITIC) CONTACT TEST
+==============================================================================
+
+Question
+--------
+The LBA Eastern Mediterranean was a maritime network in which
+Aegean (Minoan + Mycenaean), Cypriot, Levantine (Ugarit, Byblos,
+Tyre, Sidon), and Egyptian centres traded extensively.  LinA
+tablets (c.1800-1450 BCE) are contemporaneous with MBA / early LBA
+Levantine activity.  Do LinA libation / admin tokens show
+Phoenician / Canaanite (NW Semitic) substrate or loan signal?
+
+Method: R273 symmetric skeleton matcher (min_skel_len=3 applied
+symmetrically to DIRECT, INFIX, INFIX-REV).  STRICT = MATCHED only;
+LENIENT = MATCHED + PARTIAL.
+
+Inventories:
+  Phoenician/Canaanite (NW Semitic):  122 forms
+  Sumerian-Akkadian (neg. control):    152 forms
+  LinA-LIBATION (R257):                51 tokens
+  LinA-ADMIN (R270 top 50):            50 tokens
+
+==============================================================================
+INVENTORY SKELETON-LENGTH DISTRIBUTION
+==============================================================================
+
+  skel_len     Phoenician   Sumerian-Akk
+  ----------------------------------------
+  0                     1              2
+  1                     7             21
+  2                    37             61
+  3                    57             39
+  4                    16             21
+  5                     3              6
+  6                     0              2
+  7                     1              0
+
+  Phoenician forms with skel<3 (cannot match STRONG at min=3): 45/122
+  Sumerian-Akk forms with skel<3 (cannot match STRONG at min=3): 84/152
+
+==============================================================================
+MAIN RESULTS  (R273 symmetric matcher, min_len=3)
+==============================================================================
+
+  comparison                         N | MATCH  PART  NONE |   STRICT  LENIENT
+  ----------------------------------------------------------------------------
+  LinA-LIBATION x Phoenician        51 |     3    47     1 |     5.9%    98.0%
+  LinA-LIBATION x SumerianAkk       51 |     2    48     1 |     3.9%    98.0%
+  LinA-ADMIN    x Phoenician        50 |     1    48     1 |     2.0%    98.0%
+  LinA-ADMIN    x SumerianAkk       50 |     0    48     2 |     0.0%    96.0%
+
+==============================================================================
+DIFFERENTIALS  (Phoenician minus Sumerian-Akkadian, in pp)
+==============================================================================
+
+  LIBATION  STRICT  Phoenician - SumAkk =   +2.0 pp  (  5.9% -   3.9%)
+  LIBATION  LENIENT Phoenician - SumAkk =   +0.0 pp  ( 98.0% -  98.0%)
+  ADMIN     STRICT  Phoenician - SumAkk =   +2.0 pp  (  2.0% -   0.0%)
+  ADMIN     LENIENT Phoenician - SumAkk =   +2.0 pp  ( 98.0% -  96.0%)
+
+==============================================================================
+STATISTICAL TESTS  (Phoenician vs SumerianAkkadian)
+==============================================================================
+
+  LIBATION STRICT
+    Phoenician   strict =   5.9% (3/51)
+    Sumerian-Akk strict =   3.9% (2/51)
+    chi^2 (Yates)       = 0.000  p = 1
+    Fisher exact        p = 1
+    Two-prop z          = +0.459  p = 0.6465
+    -> Cannot reject H0 of equal STRICT match rate
+
+  ADMIN STRICT
+    Phoenician   strict =   2.0% (1/50)
+    Sumerian-Akk strict =   0.0% (0/50)
+    chi^2 (Yates)       = 0.000  p = 1
+    Fisher exact        p = 1
+    Two-prop z          = +1.005  p = 0.3149
+    -> Cannot reject H0 of equal STRICT match rate
+
+  LIBATION LENIENT
+    Phoenician   lenient =  98.0% (50/51)
+    Sumerian-Akk lenient =  98.0% (50/51)
+    chi^2 (Yates)        = 0.000  p = 1
+    Fisher exact         p = 1
+    -> Cannot reject H0 of equal LENIENT match rate
+
+  ADMIN LENIENT
+    Phoenician   lenient =  98.0% (49/50)
+    Sumerian-Akk lenient =  96.0% (48/50)
+    chi^2 (Yates)        = 0.000  p = 1
+    Fisher exact         p = 1
+    -> Cannot reject H0 of equal LENIENT match rate
+
+==============================================================================
+PER-TOKEN INSPECTION  --  LinA-LIBATION STRONG matches vs Phoenician
+==============================================================================
+
+  token                  skel   len  kind           matched form
+  ----------------------------------------------------------------------
+  TA-NA-I-U-TI-NU        tntn     4  INFIX-REV      Tanit  (skel: tnt)
+  TA-NA-I-TI             tnt      3  DIRECT         Tanit  (skel: tnt)
+  TU-RU-SA               trs      3  DIRECT         Tyros  (skel: trs)
+  -- 3 STRONG matches --
+
+==============================================================================
+PER-TOKEN INSPECTION  --  LinA-ADMIN STRONG matches vs Phoenician
+==============================================================================
+
+  token            skel   len  kind           matched form
+  ----------------------------------------------------------------------
+  TA-NA-TI         tnt      3  DIRECT         Tanit  (skel: tnt)
+  -- 1 STRONG matches --
+
+==============================================================================
+PER-TOKEN INSPECTION  --  LinA-LIBATION STRONG matches vs Sumerian-Akkadian (neg control)
+==============================================================================
+
+  token                  skel   len  kind           matched form
+  ----------------------------------------------------------------------
+  I-NA-JA-RE-TA          nrt      3  DIRECT         Ninurta  (skel: nrt)
+  SI-RU-TE               srt      3  DIRECT         sharrutu  (skel: srt)
+  -- 2 STRONG matches --
+
+==============================================================================
+PER-TOKEN INSPECTION  --  LinA-ADMIN STRONG matches vs Sumerian-Akkadian (neg control)
+==============================================================================
+
+  token            skel   len  kind           matched form
+  ----------------------------------------------------------------------
+  -- 0 STRONG matches --
+
+==============================================================================
+PRIOR REFERENCE: R273 / R285 anchors for context
+==============================================================================
+
+R273 LinA-LIBATION  x Anatolian-IE STRICT  = 19.6% (10/51)
+R273 LinA-ADMIN     x Anatolian-IE STRICT  = 16.0% (8/50)
+R285 Sumerian-Akkadian phonotactic-z rank vs LinA-LIBATION: 7/7
+     (Mesopotamian; far from LinA; chance-floor reference)
+
+==============================================================================
+VERDICT
+==============================================================================
+
+  LIBATION STRICT: NULL (no contact signal; consistent with chance floor)
+  ADMIN STRICT: NULL (no contact signal; consistent with chance floor)
+  LIBATION LENIENT: NULL (no contact signal; consistent with chance floor)
+  ADMIN LENIENT: NULL (no contact signal; consistent with chance floor)
+
+MASTER VERDICT
+--------------
+NULL result: Phoenician-Canaanite matches LinA at roughly the
+same rate as the Sumerian-Akkadian chance-floor control.  LinA
+is NOT in direct lexical contact with NW Semitic at a level
+detectable by skeleton matching.  This supports the Aegean-
+Anatolian-isolated model (R207 / R273 / R286).  The 3-stratum
+L0/L1/L2 model stays at three strata; no L3 Levantine-trade-
+loan stratum is required.
+
+  Master verdict label: NULL; 3-stratum L0/L1/L2 model intact; no L3 needed
+
+==============================================================================
+IMPLICATIONS
+==============================================================================
+
+ 1. STRATUM MODEL.  The R286 3-stratum model (L0 Anatolian /
+    L1 Aegean / L2 Pre-Greek):
+    -> remains at 3 strata; no L3 Levantine stratum needed.
+
+ 2. TRADE-LOAN vs SUBSTRATE.  The R207 substrate model
+    distinguishes substrate (population-level language contact
+    leaving inherited lexicon) from trade-loan (lexical
+    borrowing in specific domains without population mixing).
+    Phoenician/Canaanite contact with LinA is documented
+    archaeologically (Akrotiri frescoes, Cypriot pottery) but
+    is expected to be trade-loan-only.
+    -> Current data shows NO trade-loan signal above chance
+       floor.  Either trade was not lexicalised in admin/cult
+       vocabulary, or the matcher lacks resolution.
+
+ 3. COMPARISON TO LinB.  Phoenician/Canaanite influence on
+    Mycenaean Greek (in LinB) is minimal: ~5-10 known loans
+    (khrusos 'gold', possibly elephas 'ivory').  If LinA shows
+    less Phoenician contact than even LinB, that's consistent
+    with LinA predating much of the Late Bronze Age intensification
+    of Levantine trade.
+
+==============================================================================
+CAVEATS  (honestly stated)
+==============================================================================
+
+ 1. INVENTORY CONSTRUCTION.  The Phoenician/Canaanite inventory
+    spans c.2000-500 BCE (LBA Ugarit + Iron Age Phoenician).  Some
+    forms (e.g. Tanit, Eshmun, Melqart) are post-LBA and reflect
+    1st-millennium religious developments.  For strict LBA contact
+    test, only the Ugaritic-era forms (El, Baal, Anat, Mot, Yamm,
+    Kothar, Athirat, Reshef, Shapshu, Yarikh) are strictly relevant.
+    But contact-loan vocabulary across centuries is closely related,
+    so including the wider inventory is reasonable for a NULL test.
+
+ 2. SKELETON-LENGTH BIAS.  Phoenician/Canaanite forms tend to be
+    longer (3-5 consonants typical: Baal-shamem, Melqart, Asherah)
+    than Sumerian-Akkadian forms (mix of short logo-like LUGAL, EN,
+    DUB and longer compounds).  The min_len=3 floor partly equalises
+    this but the longer Phoenician forms have a baseline INFIX-REV
+    advantage (more substrings to overlap with LinA's 2-3 consonant
+    skeletons).  The Sumerian-Akkadian baseline corrects for this.
+
+ 3. NW SEMITIC CONSONANT INVENTORY.  NW Semitic has consonant
+    distinctions (emphatics, gutturals, sibilants) that are flattened
+    in the skeleton (sh -> s, kh -> k, ayin -> [removed]).  This
+    inflates apparent NW Semitic / LinA matches that are spurious at
+    the etymological level.  A real cognate test would require
+    systematic sound-law correspondences (e.g. Sem. */sh/ vs LinA
+    /s/), which is beyond scope.
+
+ 4. TRADE-VS-SUBSTRATE DISTINCTION.  Even with a positive signal,
+    skeleton matching cannot distinguish trade-loan from substrate.
+    Substrate diagnosis would require (a) sound-law evidence, (b)
+    distribution across vernacular vs prestige register, (c)
+    archaeological co-occurrence patterns at LinA sites.  R299 is
+    only a preliminary screen.
+
+ 5. CONTROL GROUP CHOICE.  Sumerian-Akkadian is geographically
+    far from Crete and unattested in Aegean Bronze Age contact,
+    making it a reasonable chance-floor reference.  However, R285
+    showed Sumerian-Akkadian DID rank 7/7 (worst) on LinA-LIBATION
+    phonotactic z-score, confirming its chance-floor status.  A
+    second control (e.g. Egyptian, Hurrian, or Cypro-Minoan) would
+    triangulate this further.
+
+ 6. R299 IS A NULL/POSITIVE SCREEN, NOT A SUBSTRATE PROOF.  Even
+    a significant Phoenician > Sumerian differential could be
+    explained by (a) genuine NW Semitic / LinA contact, (b)
+    inflated by longer Phoenician forms, or (c) areal-Aegean
+    phonotactic similarity at the consonant-skeleton level.  R299
+    can only show the direction; etymological cognacy requires
+    follow-up case-by-case study of the specific matches.
+
+==============================================================================
+END R299
+==============================================================================
