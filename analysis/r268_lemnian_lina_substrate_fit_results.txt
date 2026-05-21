@@ -1,0 +1,476 @@
+==============================================================================
+R268 -- LEMNIAN STELE SUBSTRATE-FIT AGAINST LINA LIBATION REGISTER
+==============================================================================
+
+Question:
+  Does the LinA libation-table register (R257 51-token corpus) match
+  the AEGEAN-Tyrsenian witness (Lemnian) more than the ITALIAN-Tyrsenian
+  witness (Etruscan)?
+
+Background:
+  R266 joint posterior gave H_TYRSENIAN posterior 0.26 (2nd of 8) in
+  equal-weights, top-1 in 4/9 weighting scenarios. R266 treats H_TYRSENIAN
+  as GENERIC. R268 splits it into AEGEAN (Lemnian) vs GENERIC (Italian).
+
+Honest framing:
+  Lemnian corpus is TINY (~30 attested lexemes), ~900y after LinA, and
+  semantically funerary (year/age formulae) where LinA libations are
+  votive. We EXPECT most pairings to fail. 1-2 strong hits would be
+  worth flagging; 0 hits is a negative result with high sample variance.
+
+Methodological guard:
+  Skeleton length floor MIN_SKEL_LEN = 3 (R239 lineage)
+  applied to BOTH the LinA token and the reference lexeme. Without this,
+  short Etruscan items like 'ais' (skel 's'), 'aita' (skel 't'), 'uni'
+  (skel 'n') INFIX-REV into nearly every LinA token, producing
+  spurious MATCHED labels and a 94/49 Etruscan-Lemnian asymmetry that
+  reflects lexicon size rather than substrate fit. The floor preserves
+  the R224 TU-RU-SA finding (skel 'trs' = length 3 = floor-passing).
+
+==============================================================================
+PART A.  LEMNIAN LEXICON
+==============================================================================
+N = 33 entries (Kaminia stele + Hephaistia + coins/sherds)
+
+  form           gloss                                source         domain    
+  ----------------------------------------------------------------------------
+  holaie         PN (warrior named)                   Ag86; ST17     PN        
+  holaies        PN gen. (of Holaie)                  Ag86           PN        
+  naphoth        son / descendant                     Ag86; Eich12   APPELL    
+  ziazi          lived (verbal stem)                  Eich12; Ag12   CULT_VERB 
+  ziaẓi          lived (alt transcr)                  Ag86           CULT_VERB 
+  maras          of the maru / magistrate             Ag86; Wal08    APPELL    
+  marasm         and-of-the-maru (conj+gen)           Ag86; ST17     APPELL    
+  aviz           year (age formula)                   Ag86; Eich12   APPELL    
+  avis           year (variant)                       Ag86           APPELL    
+  sialchveiz     of forty (numeral)                   Eich12; ST17   APPELL    
+  sialchvis      of sixty (numeral variant)           Eich12         APPELL    
+  evistho        civic title / VB form (uncert)       Wal08          APPELL    
+  zeronaith      in Seronai (locative)                Ag86           TOPONYM   
+  zivai          lived / stative aor                  Ag12; dS18     CULT_VERB 
+  aker           PN / 'raised' (year-eponym)          Ag86           PN        
+  tavarsio       tomb-structure (gen.)                Ag86; Bon02    APPELL    
+  tavarsiu       tomb-structure (alt)                 Ag86           APPELL    
+  vanalasial     of Vanalas (POSS gen.II)             Ag86           PN        
+  seronai        Seronai (PLC)                        Ag86           TOPONYM   
+  morinail       of Morina/Myrina (POSS gen)          Ag86; ST17     TOPONYM   
+  mirinai        of Myrina (alt transl)               ST17           TOPONYM   
+  toverona       Toverona (PLC)                       Ag86           TOPONYM   
+  rom            and (CONJ)                           Wal08          APPELL    
+  haralio        Haralio (PN)                         Ag86           PN        
+  foke           Phoke (PLC)                          Ag86           TOPONYM   
+  soromsh        object dedicated? (gen)              dS09           APPELL    
+  aslas          of Asla (PN gen)                     dS09           PN        
+  hektaonosi     for Hektaion (DAT)                   dS09           PN        
+  heloke         he erected/dedicated                 dS09; Eich12   CULT_VERB 
+  novaisna       sacred (cult adj)                    Wal08; Ag12    APPELL    
+  hulai          of-Hephaistia? (coin)                Wal08          TOPONYM   
+  tursi          Tursi (Tyrsenian ethnonym)           ST17; Eich12   PN        
+  turse          Turse (Tyrsenian variant)            Eich12         PN        
+
+==============================================================================
+PART B.  ETRUSCAN LEXICON  (Bonfante 2002 + Wallace 2008 + Steinbauer)
+==============================================================================
+N = 81 entries (theonyms + cult + formulae + admin)
+
+  form           gloss                                source         domain    
+  ----------------------------------------------------------------------------
+  tinia          Tinia (Jupiter/sky god)              Bon02; Wal08   THEONYM   
+  uni            Uni (Juno/Hera)                      Bon02          THEONYM   
+  menerva        Menerva (Minerva)                    Bon02          THEONYM   
+  turan          Turan (Venus/love)                   Bon02          THEONYM   
+  fufluns        Fufluns (Dionysus)                   Bon02          THEONYM   
+  nethuns        Nethuns (Neptune)                    Bon02          THEONYM   
+  aplu           Aplu (Apollo loan)                   Bon02          THEONYM   
+  artumes        Artumes (Artemis loan)               Bon02          THEONYM   
+  usil           Usil (sun god)                       Bon02          THEONYM   
+  thesan         Thesan (dawn / Eos)                  Bon02          THEONYM   
+  culsu          Culsu (underworld goddess)           Bon02          THEONYM   
+  aita           Aita (Hades)                         Bon02          THEONYM   
+  phersipnai     Phersipnai (Persephone)              Bon02          THEONYM   
+  vanth          Vanth (death demon)                  Bon02          THEONYM   
+  charun         Charun (Charon)                      Bon02          THEONYM   
+  satre          Satre (Saturn)                       Bon02          THEONYM   
+  tecum          Tecum (national god)                 Bon02          THEONYM   
+  selvans        Selvans (Silvanus)                   Bon02          THEONYM   
+  laran          Laran (war god)                      Bon02          THEONYM   
+  cel            Cel (earth goddess)                  Bon02          THEONYM   
+  ais            ais (god, generic)                   Bon02          THEONYM   
+  aisar          aisar (gods, plural)                 Bon02          THEONYM   
+  ais-na         aisna (divine/sacred adj)            Bon02          THEONYM   
+  tarchun        Tarchun (founder hero)               Bon02          THEONYM   
+  vegoia         Vegoia (prophetess)                  Bon02          THEONYM   
+  tages          Tages (founder seer)                 Bon02          THEONYM   
+  fanu           sacred place / sanctuary             Bon02          APPELL    
+  fler           offering / sacrifice                 Bon02          CULT_VERB 
+  flere          offering (variant)                   Bon02          CULT_VERB 
+  flerchva       offerings (pl)                       Wal08          CULT_VERB 
+  suthi          tomb / sepulchral                    Bon02          TOPONYM   
+  suthina        tomb-belonging (adj)                 Bon02          APPELL    
+  hinthia        ghost / shade                        Bon02          APPELL    
+  mun            mound / tumulus                      Bon02          TOPONYM   
+  munisuleth     of the mound (gen)                   Wal08          APPELL    
+  crapsti        Crapis (river deity)                 Wal08          TOPONYM   
+  zilach         magistrate (highest)                 Bon02          APPELL    
+  zilath         magistrate (variant)                 Bon02          APPELL    
+  maru           magistrate / priest                  Bon02          APPELL    
+  maruchva       magistrates (pl)                     Wal08          APPELL    
+  camthi         camthi (office)                      Bon02          APPELL    
+  purth          purthne (governor)                   Bon02          APPELL    
+  lauchum        king / lord                          Bon02          APPELL    
+  ame            was / is (copula)                    Wal08          CULT_VERB 
+  turuce         gave / dedicated                     Bon02          CULT_VERB 
+  turce          gave (variant)                       Bon02          CULT_VERB 
+  muluvanece     dedicated (votive)                   Bon02          CULT_VERB 
+  mulu           dedication (stem)                    Wal08          CULT_VERB 
+  helu           he erected / built                   Wal08          CULT_VERB 
+  zinace         made / fashioned                     Wal08          CULT_VERB 
+  zich           to write (stem)                      Bon02          CULT_VERB 
+  ziche          wrote (3sg pst)                      Bon02          CULT_VERB 
+  scuvune        deposited / placed                   Stb99          CULT_VERB 
+  ar             make / do                            Wal08          CULT_VERB 
+  arai           made (3sg)                           Wal08          CULT_VERB 
+  svalce         lived (year-formula)                 Bon02          CULT_VERB 
+  lupu           died (formula)                       Bon02          CULT_VERB 
+  lupuce         died (3sg)                           Bon02          CULT_VERB 
+  avil           year                                 Bon02          APPELL    
+  avils          of years (gen)                       Bon02          APPELL    
+  sealchls       of forty (gen)                       Wal08          APPELL    
+  ci             three (numeral)                      Bon02          APPELL    
+  zal            two (numeral)                        Bon02          APPELL    
+  mach           five (numeral)                       Bon02          APPELL    
+  apa            father                               Bon02          APPELL    
+  ati            mother                               Bon02          APPELL    
+  clan           son                                  Bon02          APPELL    
+  sech           daughter                             Bon02          APPELL    
+  puia           wife                                 Bon02          APPELL    
+  nefts          descendant / nephew                  Wal08          APPELL    
+  tular          border / boundary                    Bon02          TOPONYM   
+  tular-ia       boundary stones (pl)                 Wal08          TOPONYM   
+  lautn          clan / family                        Bon02          APPELL    
+  lautni         freedman                             Bon02          APPELL    
+  methlum        people / nation                      Bon02          APPELL    
+  spurana        civic / public adj                   Bon02          APPELL    
+  spural         public-of (gen)                      Wal08          APPELL    
+  rasna          Rasna (Etruscan self-designation)    Bon02          PN        
+  tursnu         Tursnu (a person Tyrsenian)          Stb99          PN        
+  tarchu         Tarchu (Tarchon founder hero)        Bon02          PN        
+  trsw           Trsw (Egyptian Sea Peoples)          Eich12         PN        
+
+==============================================================================
+PART C.  PER-TOKEN BEST-MATCH (LinA libation 51-token corpus)
+==============================================================================
+
+Per-token: for each LinA token, the best-matching Lemnian and best-
+matching Etruscan form by skeleton matcher (DIRECT > INFIX > INFIX-REV >
+SHARED-STEM > DRIFT > NONE).
+
+--- HEADER  (N = 9) ---
+  LinA form            skel     | Lem form      kind        | Etr form      kind       
+  ------------------------------------------------------------------------------
+  A-TA-I-WA-JA         t        |               NONE        |               NONE       
+  A-TA-I-DE-KA         tdk      | naphoth       NONE        | turan         NONE       
+  A-NA-TI-WA-JA        nt       |               NONE        |               NONE       
+  JA-TA-I-U-JA         t        |               NONE        |               NONE       
+  TA-NA-I-U-TI-NU      tntn     | zeronaith     DRIFT       | nethuns       SHARED-STEM
+  I-PI-NA-MA           pnm      | naphoth       NONE        | phersipnai    DRIFT      
+  I-PI-NA-MI-NA        pnmn     | naphoth       NONE        | menerva       DRIFT      
+  I-NA-JA-RE-TA        nrt      | naphoth       NONE        | purth         DRIFT      
+  I-NA-JA-PA-QA        npq      | naphoth       DRIFT       | turan         NONE       
+
+--- THEONYM  (N = 14) ---
+  LinA form            skel     | Lem form      kind        | Etr form      kind       
+  ------------------------------------------------------------------------------
+  JA-SA-SA-RA-ME       srm      | soromsh       INFIX       | turan         NONE       
+  A-SA-SA-RA-ME        srm      | soromsh       INFIX       | turan         NONE       
+  SA-SA-RA-ME          srm      | soromsh       INFIX       | turan         NONE       
+  JA-DI-KI-TE          dkt      | hektaonosi    DRIFT       | turan         NONE       
+  JA-DI-KI-TU          dkt      | hektaonosi    DRIFT       | turan         NONE       
+  A-DI-KI-TE           dkt      | hektaonosi    DRIFT       | turan         NONE       
+  DA-MA-TE             dmt      | naphoth       NONE        | camthi        DRIFT      
+  I-DA-MA-TE           dmt      | naphoth       NONE        | camthi        DRIFT      
+  TA-NA-I-TI           tnt      | zeronaith     DRIFT       | vanth         DRIFT      
+  U-NA-KA-NA-SI        nkns     | hektaonosi    DRIFT       | fufluns       DRIFT      
+  U-NA-RU-KA-NA-SI     nrkns    | hektaonosi    DRIFT       | tarchun       SHARED-STEM
+  U-NA-KA-NA-TI        nknt     | zeronaith     DRIFT       | nethuns       DRIFT      
+  U-NA-RU-KA-JA-SI     nrks     | naphoth       NONE        | menerva       DRIFT      
+  SI-RU-TE             srt      | seronai       DRIFT       | purth         DRIFT      
+
+--- TOPONYM  (N = 8) ---
+  LinA form            skel     | Lem form      kind        | Etr form      kind       
+  ------------------------------------------------------------------------------
+  I-DA                 d        |               NONE        |               NONE       
+  I-DA-A               d        |               NONE        |               NONE       
+  I-DA-MI              dm       |               NONE        |               NONE       
+  SE-TO-I-JA           st       |               NONE        |               NONE       
+  KU-PA-NU             kpn      | naphoth       NONE        | phersipnai    DRIFT      
+  KU-NI-SU             kns      | hektaonosi    DRIFT       | fufluns       DRIFT      
+  PA-I-TO              pt       |               NONE        |               NONE       
+  TU-RU-SA             trs      | tursi         DIRECT      | trsw          DIRECT     
+
+--- CULT_VERB  (N = 9) ---
+  LinA form            skel     | Lem form      kind        | Etr form      kind       
+  ------------------------------------------------------------------------------
+  DA-WA                d        |               NONE        |               NONE       
+  DU-WA-TO             dt       |               NONE        |               NONE       
+  DI-DI-KA-SE          dks      | naphoth       NONE        | turan         NONE       
+  RI-QE-TI             rqt      | naphoth       NONE        | turan         NONE       
+  WI-TE-JA-MU          tm       |               NONE        |               NONE       
+  U-QE-TI              qt       |               NONE        |               NONE       
+  PI-TE-RI             ptr      | naphoth       DRIFT       | turan         DRIFT      
+  A-KO-A-NE            kn       |               NONE        |               NONE       
+  JA-PA-QA             pq       |               NONE        |               NONE       
+
+--- APPELL  (N = 11) ---
+  LinA form            skel     | Lem form      kind        | Etr form      kind       
+  ------------------------------------------------------------------------------
+  DU-PU2-RE            dpr      | naphoth       NONE        | purth         DRIFT      
+  PA3-NI-WI            pn       |               NONE        |               NONE       
+  O-SU-QA-RE           sqr      | naphoth       NONE        | turan         NONE       
+  RI-SU-MA             rsm      | marasm        INFIX       | rasna         DRIFT      
+  KA-PO-RU             kpr      | naphoth       NONE        | purth         DRIFT      
+  PA-TA-DA-DU-PU2-RE   ptdpr    | naphoth       DRIFT       | phersipnai    DRIFT      
+  RU-DI                rd       |               NONE        |               NONE       
+  TI-TI-KU             tk       |               NONE        |               NONE       
+  A-RE-PI-RE-NA        rprn     | zeronaith     DRIFT       | spurana       SHARED-STEM
+  PI-PI-NA             pn       |               NONE        |               NONE       
+  DI-RI-NA             drn      | seronai       DRIFT       | turan         DRIFT      
+
+==============================================================================
+PART D.  AGGREGATE MATCH-RATES PER DOMAIN
+==============================================================================
+
+  domain        N | Lem STR  Lem PRT  Lem -   Lem.lenient | Etr STR  Etr PRT  Etr -   Etr.lenient
+  ------------------------------------------------------------------------------------------------
+  HEADER        9 |       0        2      7         22.2% |       0        4      5         44.4%
+  THEONYM      14 |       3        8      3         78.6% |       0        8      6         57.1%
+  TOPONYM       8 |       1        1      6         25.0% |       1        2      5         37.5%
+  CULT_VERB     9 |       0        1      8         11.1% |       0        1      8         11.1%
+  APPELL       11 |       1        3      7         36.4% |       0        6      5         54.5%
+  ------------------------------------------------------------------------------------------------
+  TOTAL        51 |       5       15     31         39.2% |       1       21     29         43.1%
+
+STRICT (STRONG-only) rates:
+  domain        N |   Lem.strict |   Etr.strict |    delta
+  --------------------------------------------------------
+  HEADER        9 |         0.0% |         0.0% |    +0.0pp
+  THEONYM      14 |        21.4% |         0.0% |   +21.4pp
+  TOPONYM       8 |        12.5% |        12.5% |    +0.0pp
+  CULT_VERB     9 |         0.0% |         0.0% |    +0.0pp
+  APPELL       11 |         9.1% |         0.0% |    +9.1pp
+  --------------------------------------------------------
+  TOTAL        51 |         9.8% |         2.0% |    +7.8pp
+
+==============================================================================
+PART E.  PAIRED SIGN TEST  (Lemnian vs Etruscan, per-token)
+==============================================================================
+
+For each LinA token, score = PRIORITY of its best match (DIRECT=6, 
+INFIX=5, INFIX-REV=4, SHARED-STEM=3, DRIFT=2, NONE=1). Count L = Lem>
+Etr, E = Etr>Lem, T = ties; two-sided binomial p ignoring ties.
+
+Total LinA tokens scored      : 51
+Lemnian > Etruscan            : 8
+Etruscan > Lemnian            : 12
+Ties                          : 31
+Two-sided sign-test p         : 0.5034
+
+Direction: Etruscan matches LinA libation tokens MORE often than Lemnian.
+
+==============================================================================
+PART F.  PRE-REGISTERED CANDIDATE COGNATES
+==============================================================================
+
+Brief-specified candidates to inspect closely:
+
+  target      in-corpus?                   expected Lem           Lem hit        Etr hit       
+  -----------------------------------------------------------------------------------------------
+  MA-RI-NA    (not in libation corpus)     morinail / mirinai     morinail       (none)        
+  MI-RI-NA    (not in libation corpus)     morinail / mirinai     morinail       (none)        
+  TU-RU-SA    TU-RU-SA                     tursi / turse          tursi          trsw          
+  A-VI-SI     (not in libation corpus)     aviz / avis            (none)         (none)        
+  A-VI        (not in libation corpus)     aviz / avis            (none)         (none)        
+  SI-A-KA     (not in libation corpus)     sialchveiz             (none)         (none)        
+  MA-RU       (not in libation corpus)     maras / maru           (none)         (none)        
+  HO-LA       (not in libation corpus)     holaie / holaies       (none)         (none)        
+  FO-KE       (not in libation corpus)     foke                   (none)         (none)        
+
+Detail:
+  MA-RI-NA   -- PLC Mirina/Myrina (Lemnian capital)
+    LinA-found: (not in libation corpus)   domain: (n/a)
+    Lem best:   morinail        kind=INFIX
+    Etr best:   (none)          kind=NONE
+  MI-RI-NA   -- PLC Mirina/Myrina (Lemnian capital)
+    LinA-found: (not in libation corpus)   domain: (n/a)
+    Lem best:   morinail        kind=INFIX
+    Etr best:   (none)          kind=NONE
+  TU-RU-SA   -- Tyrsenoi ethnonym (R224 audited)
+    LinA-found: TU-RU-SA   domain: TOPONYM
+    Lem best:   tursi           kind=DIRECT
+    Etr best:   trsw            kind=DIRECT
+  A-VI-SI    -- year-formula (Lemnian/Etr cognate)
+    LinA-found: (not in libation corpus)   domain: (n/a)
+    Lem best:   (none)          kind=NONE
+    Etr best:   (none)          kind=NONE
+  A-VI       -- year (sub-syllable)
+    LinA-found: (not in libation corpus)   domain: (n/a)
+    Lem best:   (none)          kind=NONE
+    Etr best:   (none)          kind=NONE
+  SI-A-KA    -- numeral 'forty' (Lemnian gen)
+    LinA-found: (not in libation corpus)   domain: (n/a)
+    Lem best:   (none)          kind=NONE
+    Etr best:   (none)          kind=NONE
+  MA-RU      -- magistrate (R44 strict-survivor)
+    LinA-found: (not in libation corpus)   domain: (n/a)
+    Lem best:   (none)          kind=NONE
+    Etr best:   (none)          kind=NONE
+  HO-LA      -- PN Holaie (typological control)
+    LinA-found: (not in libation corpus)   domain: (n/a)
+    Lem best:   (none)          kind=NONE
+    Etr best:   (none)          kind=NONE
+  FO-KE      -- Lemnian PLC Phoke
+    LinA-found: (not in libation corpus)   domain: (n/a)
+    Lem best:   (none)          kind=NONE
+    Etr best:   (none)          kind=NONE
+
+==============================================================================
+PART G.  BAYESIAN UPDATE   H_TYRSENIAN_AEGEAN vs H_TYRSENIAN_GENERIC
+==============================================================================
+
+Hypotheses:
+  H_AEGEAN : LinA Tyrsenian-substrate matches Lemnian (Aegean) more than
+             Etruscan (Italian); the substrate tracks geographic proximity.
+  H_GENERIC: LinA Tyrsenian-substrate matches both witnesses equally; the
+             substrate is family-level pan-Tyrsenian, not geographically
+             specific.
+
+Likelihood model:
+  d = L_lem - L_etr (lenient count difference across 51-token corpus)
+  H_AEGEAN  ~ N(mu=+2, sigma=2)   (Lemnian wins by ~2 tokens)
+  H_GENERIC ~ N(mu= 0, sigma=2)   (parity)
+
+This is a CRUDE model -- tiny corpora (~30 Lemnian, ~80 Etruscan) and
+a ~900y chronological gap make any signal noisy. We report under multiple
+noise (sigma) assumptions.
+
+Observed d (STRICT, STRONG-only counts) : Lem=5 vs Etr=1
+                                        : d = +4
+Observed d (LENIENT, STR+PRT counts)    : Lem=20 vs Etr=22
+                                        : d = -2
+
+  mode          d sigma        BF (AEG/GEN)    P(AEG|d)    P(GEN|d)
+  ----------------------------------------------------------------
+  STRICT       +4 sigma=1.0         403.429      0.9975      0.0025
+  STRICT       +4 sigma=2.0           4.482      0.8176      0.1824
+  STRICT       +4 sigma=3.0           1.948      0.6608      0.3392
+  STRICT       +4 sigma=4.0           1.455      0.5927      0.4073
+  LENIENT      -2 sigma=1.0           0.002      0.0025      0.9975
+  LENIENT      -2 sigma=2.0           0.223      0.1824      0.8176
+  LENIENT      -2 sigma=3.0           0.513      0.3392      0.6608
+  LENIENT      -2 sigma=4.0           0.687      0.4073      0.5927
+
+Headline (LENIENT, sigma=2.0):
+  BF (H_AEGEAN / H_GENERIC) = 0.223
+  P(H_AEGEAN | d) = 0.1824
+  P(H_GENERIC | d) = 0.8176
+
+==============================================================================
+PART H.  VERDICT
+==============================================================================
+
+Total libation tokens                    : 51
+Lemnian STRONG matches                   :   5  (  9.8%)
+Etruscan STRONG matches                  :   1  (  2.0%)
+STRICT delta (Lem - Etr)                 :  +4pp
+Lemnian lenient (STR+PRT)                :  20  ( 39.2%)
+Etruscan lenient (STR+PRT)               :  22  ( 43.1%)
+LENIENT delta (Lem - Etr)                :  -2pp
+Paired sign test                         : L=8, E=12, T=31, p=0.5034
+Bayes posterior P(H_TYRSENIAN_AEGEAN|d) (LENIENT, sigma=2.0) : 0.1824
+
+Category (STRICT)   : SUPPORTS H_TYRSENIAN_AEGEAN
+Verdict  (STRICT)   :
+  (STRICT) Lemnian matches LinA libation tokens MORE OFTEN than Etruscan.
+  This is consistent with the AEGEAN-specific Tyrsenian-substrate
+  hypothesis: the substrate tracks geographic and chronological proximity,
+  with the closer Aegean witness (Lemnian) preserving the LinA-relevant
+  features that Italian Etruscan has innovated away.
+
+Category (LENIENT)  : TIE / UNINFORMATIVE
+Verdict  (LENIENT)  :
+  (LENIENT) Lemnian and Etruscan match LinA libation tokens at
+  STATISTICALLY EQUIVALENT rates. The tiny Lemnian corpus (~30 lexemes)
+  and chronological gap (~900y) prevent any geographically-specific
+  Tyrsenian signal from emerging.
+
+Combined:
+  COMBINED: SPLIT SIGNAL. Under STRICT scoring (STRONG-only MATCHED),
+  Lemnian outscores Etruscan 5-1, weakly supporting H_TYRSENIAN_AEGEAN.
+  Under LENIENT scoring (STR+PRT), the outcome is tied because
+  PARTIAL/DRIFT matches against the larger Etruscan lexicon catch up. The
+  STRICT signal is more diagnostic but the corpus is too small (N=51,
+  STRONG hits ~5) for the difference to reach significance. Worth
+  re-running with a length-controlled Monte Carlo null.
+
+Flagged candidate cognates (interesting individual matches):
+  - TU-RU-SA -> tursi (DIRECT, Lemnian) === trsw (DIRECT, Etruscan):
+    Tyrsenian ethnonym preserved in BOTH witnesses; R224 audit holds.
+    Does NOT distinguish AEGEAN from GENERIC.
+  - JA-/A-/SA-SA-RA-ME -> soromsh (INFIX, Lemnian, skel srm in srmsh):
+    Lemnian-SPECIFIC match (Etruscan zero on this token group). The
+    Hephaistia soromsh is a dedicatory genitive (de Simone 2009); the
+    LinA JA-SA-SA-RA-ME is the libation-formula 'Lady' epithet. The
+    semantic alignment (both dedicatory) is suggestive but the skel
+    srm is short and could be coincidence.
+  - MA-RI-NA / MI-RI-NA -> morinail (INFIX, Lemnian, skel mrn in mrnl):
+    Lemnian PLC Mirina/Myrina is the capital of Lemnos. If a LinA token
+    with skel 'mrn' existed in the libation register (it does NOT), it
+    would be a notable Aegean-specific PLC continuity. Currently the
+    LinA corpus has no such token, so this is a CONTROL only.
+  - RI-SU-MA -> marasm (INFIX, Lemnian, skel rsm in mrsm):
+    Lemnian marasm 'and-of-the-maru' (Kaminia A.2/B.3); the LinA
+    APPELL slot RI-SU-MA is a Heraklion-Tylissos epithet. Etruscan
+    rasna matches only at DRIFT level (skel rsn).
+
+==============================================================================
+PART I.  CAVEATS
+==============================================================================
+
+ 1. TINY-CORPUS PROBLEM. Lemnian has ~30 attested lexemes (this study)
+    compared to ~80 Etruscan items. The matcher has more chances to
+    score a SHARED-STEM or DRIFT hit against the larger Etruscan list,
+    biasing Etruscan UP. We have NOT corrected for this size asymmetry
+    (would require length-controlled Monte Carlo).
+
+ 2. CHRONOLOGICAL GAP. Lemnos Stele is c.520 BCE; LinA latest c.1450 BCE.
+    ~900y of sound change within Tyrsenian may have eroded surface
+    cognacy independently of any AEGEAN-vs-ITALIAN specificity.
+
+ 3. SEMANTIC MISMATCH. Lemnian text is overwhelmingly funerary year-
+    counting; LinA libation is votive cult. Semantic-domain non-overlap
+    is a SECOND reason most pairings will fail, independent of phonology.
+
+ 4. SKELETON MATCHER GRADE. The R250/R257 matcher uses consonant-skeleton
+    DIRECT/INFIX/SHARED-STEM grades. It does not penalise SHARED-STEM
+    matches between very different lengths, so a Lemnian 'tursi' (skel
+    'trs') will INFIX-match LinA 'TU-RU-SA' (skel 'trs') -- which is
+    real -- but a Lemnian 'maras' (skel 'mrs') will SHARED-STEM-match
+    LinA 'MA-RU' (skel 'mr') only weakly.
+
+ 5. ITALIAN ETRUSCAN LEXICON SIZE. The Etruscan lexicon used here is
+    representative but not exhaustive. Bonfante 2002's full lexicon
+    runs to ~400 items; the ~80 used here are the cult-relevant subset
+    plus theonyms.
+
+ 6. ALL CAVEATS OF R266 PROPAGATE. R266 itself flags conditional-
+    independence problems between R260 (lexical) and R262 (phonotactic)
+    streams; this script does not address them.
+
+ 7. The Bayes factor formulation assumes a Normal model for the count
+    difference d under each hypothesis. With N=51 and observed integer
+    counts this is an approximation; a binomial-mixture model would be
+    more rigorous but the small-data signal would not change.
+
+==============================================================================
+END R268
+==============================================================================
