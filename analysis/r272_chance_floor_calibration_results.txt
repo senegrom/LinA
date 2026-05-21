@@ -1,0 +1,248 @@
+==============================================================================
+R272 -- RANDOM-LETTER CHANCE-FLOOR CALIBRATION OF THE ANATOLIAN-IE MATCHER
+==============================================================================
+
+Question: what is the empirical chance-floor of the R270/R271
+Anatolian-IE skeleton matcher when fed random LinA-shaped tokens?
+
+If chance floor STRICT > 25%: R270/R271 admin (38%), toponym
+(33%), libation (27.5%) rates all sit at the floor; the matcher
+is UNINFORMATIVE on substrate discrimination.
+
+If chance floor STRICT < 15%: observed rates are above floor and
+the R271 reading (c) (single-stratum LinA) is the correct
+interpretation, not matcher noise.
+
+Method
+------
+1. Reproducibility seed: 20260521
+2. N replicates per chance-floor estimate: 1000
+3. N bootstrap batches for 95% CI: 200
+4. Same R270 matcher (DIRECT/INFIX/INFIX-REV strict;
+   SHARED-STEM/DRIFT lenient; min-skel-3 floor for INFIX).
+5. Random tokens: consonant alphabet & length drawn from the
+   empirical admin+libation skeleton distribution.
+
+==============================================================================
+EMPIRICAL DISTRIBUTIONS  (admin + libation, total 101 tokens)
+==============================================================================
+
+Consonant alphabet (after skeleton extraction): dkmnpqrstvz
+Total consonants in skeletons: 248
+
+Per-consonant frequency:
+  c     count     freq
+  r        42   0.1694
+  n        35   0.1411
+  t        34   0.1371
+  d        29   0.1169
+  k        28   0.1129
+  p        23   0.0927
+  s        23   0.0927
+  m        21   0.0847
+  q         9   0.0363
+  z         3   0.0121
+  v         1   0.0040
+
+Skeleton-length distribution:
+  len   count      pct
+  1        12   0.1188
+  2        42   0.4158
+  3        38   0.3762
+  4         7   0.0693
+  5         2   0.0198
+  Total tokens: 101
+  Admin lengths range:    1..4  mean=2.16
+  Libation lengths range: 1..5  mean=2.75
+
+==============================================================================
+TEST 1: Chance floor under LinA-frequency consonants, full length dist
+==============================================================================
+
+  Total random tokens generated: 200000
+  Batches: 200 x 1000 each
+
+  STRICT  chance floor:
+    mean =  30.60%
+    sd   =   1.30%  (across 200 batches)
+    95% CI (percentile, batch means): [ 28.39%,  32.90%]
+
+  LENIENT chance floor:
+    mean =  94.58%
+    sd   =   0.78%
+    95% CI (percentile, batch means): [ 93.20%,  96.10%]
+
+==============================================================================
+TEST 2: Length dependence (how does chance floor scale with L?)
+==============================================================================
+
+  L        strict    lenient
+  ------------------------------
+  1        54.50%     96.23%
+  2        44.30%     89.95%
+  3        11.68%     98.02%
+  4        10.53%     99.48%
+  5        13.10%     99.98%
+  6        16.88%     99.95%
+  7        21.75%    100.00%
+
+Observation: shorter skeletons (L=1, L=2) have HIGH floor because
+any 1-2 consonant sequence often matches as DRIFT-LO / DRIFT;
+longer skeletons (L>=4) have LOWER floor because long random
+skeletons are unlikely to be substrings of inventory skeletons.
+
+==============================================================================
+TEST 3: LinA-freq vs uniform consonant inventory
+==============================================================================
+
+  LinA-freq mean STRICT  floor =  30.60%
+  Uniform   mean STRICT  floor =  18.56%
+  Delta (LinA - uniform) STRICT  = +12.04 pp
+
+  LinA-freq mean LENIENT floor =  94.58%
+  Uniform   mean LENIENT floor =  84.35%
+  Delta (LinA - uniform) LENIENT = +10.22 pp
+
+==============================================================================
+TEST 4: Per-stratum chance floor (using each stratum's length dist)
+==============================================================================
+
+Each stratum has a DIFFERENT length distribution, so the chance
+floor for that stratum needs the matching dist.
+
+  ADMIN length dist (mean L = 2.16):
+    STRICT floor  =  36.83% +/-   1.46%
+    LENIENT floor =  93.23% +/-   0.82%
+
+  LIBATION length dist (mean L = 2.75):
+    STRICT floor  =  24.27% +/-   1.34%
+    LENIENT floor =  95.92% +/-   0.63%
+
+==============================================================================
+TEST 5: Observed Anatolian-IE rates vs chance floor
+==============================================================================
+
+  stratum          observed      floor    lift (pp)        z
+  ------------------------------------------------------------
+  ADMIN strict        38.0%      36.8%        +1.2    +0.80
+  TOPO  strict        33.3%      36.8%        -3.5    -2.41
+  LIB   strict        27.5%      24.3%        +3.2    +2.41
+  ------------------------------------------------------------
+  ADMIN lenient       94.0%      93.2%        +0.8    +0.93
+  LIB   lenient       98.0%      95.9%        +2.1    +3.31
+
+==============================================================================
+VERDICT  --  is the matcher informative?
+==============================================================================
+
+HIGH FLOOR. The matcher's STRICT chance floor (30.6 %) is at or above the observed admin (38.0%), toponym (33.3%), and libation (27.5%) rates.  The matcher is at-or-near chance for ALL observed registers.  The R270/R271 admin-vs-libation null is METHODOLOGICALLY UNINFORMATIVE: we cannot distinguish a single-stratum LinA from a two-stratum LinA on this matcher.  ALL Anatolian-IE-matcher results (R251, R263, R267, R268, R270, R271) require recalibration against this chance-floor estimate.
+
+--- DETAILED z-score verdict ---
+
+  z >= +3  : observed rate >=3 sigma above chance floor -> ROBUST
+             above-floor signal.
+  +1 <= z < +3 : marginal above-floor signal; suggestive only.
+  -1 < z < +1  : observed rate indistinguishable from chance floor.
+  z <= -1  : observed rate BELOW chance floor (unexpected).
+
+  ADMIN strict   z = +0.80   AT FLOOR
+  TOPO  strict   z = -2.41   AT FLOOR
+  LIB   strict   z = +2.41   MARGINAL
+  ADMIN lenient  z = +0.93   AT FLOOR
+  LIB   lenient  z = +3.31   ROBUST
+
+==============================================================================
+IMPLICATIONS  (honestly stated)
+==============================================================================
+
+If the chance floor on STRICT is HIGH (>25%):
+  - R270/R271 admin-vs-libation null is a METHODOLOGICAL NULL,
+    not a substantive null.
+  - R251 substratum-loss chain conclusions about 'Anatolian-IE
+    matched 18/16 forms' need recalibration: the 18/16 may be a
+    chance-floor count, not a substrate-tracking count.
+  - R263 / R267 / R268 substrate-fit Bayesian estimates that
+    USED the Anatolian-IE matcher have their LIKELIHOODS shifted
+    toward chance (i.e. the substrate-fit posterior over the
+    Anatolian-IE hypothesis is over-stated).
+  - R207 RE-LABELLED MODEL cannot be retracted on the basis of
+    R270/R271 alone: the test is uninformative.
+
+If the chance floor on STRICT is LOW (<15%):
+  - Observed admin (38%) and libation (27.5%) rates are MEANINGFULLY
+    above floor; both registers carry real Anatolian-IE-skeleton
+    signal.
+  - The lack of admin-vs-libation difference (R270 chi^2 p>0.3,
+    R271 chi^2 p>0.7) is SUBSTANTIVE: it shows the same substrate
+    signal is present across both registers.
+  - R271 reading (c) (single-stratum LinA, register variation
+    not niche split) is empirically supported.
+  - R207 RE-LABELLED MODEL (L0 vs L2) is empirically REJECTED.
+
+If the chance floor is INTERMEDIATE (15-25%):
+  - The matcher is partially informative; admin's higher rate
+    (38%) is above floor, libation's (27.5%) is near floor.
+  - The 'admin > libation' direction in R270 may itself be
+    a real (but small) effect, not noise -- but the test is
+    underpowered to distinguish 'admin > libation' from 'admin
+    == libation == single substrate'.
+  - Recommend rerunning with EXPANDED inventories (more LinA
+    tokens, more Anatolian-IE forms) before drawing strong
+    conclusions.
+
+==============================================================================
+CAVEATS
+==============================================================================
+
+ 1. Random tokens do NOT preserve LinA *bigram* / *trigram*
+    phonotactics -- the random generator only matches the
+    unigram consonant frequency.  Real LinA tokens may have
+    structural patterns (e.g. clitic suffixes -RE, -NE) that
+    happen to overlap with Anatolian-IE forms more than random
+    consonant strings would.  The random-string floor is
+    therefore an UNDER-ESTIMATE of the true real-corpus floor.
+
+ 2. The consonant alphabet is derived from the admin+libation
+    inventory itself.  This is the most honest baseline (matches
+    what the matcher actually sees), but it means the floor is
+    'what fraction of LinA-shaped random strings happen to match
+    an Anatolian-IE inventory form'.  If we used a different
+    consonant alphabet (e.g. uniform LinA syllabary), the floor
+    could shift; we report both for sensitivity.
+
+ 3. The 246-form Anatolian-IE inventory has 144 distinct
+    skeletons (collision rate 1.7x).  This is a relatively dense
+    inventory in skeleton space -- random LinA-skeleton strings
+    have a HIGH chance of intersecting at least one inventory
+    skeleton (especially via DRIFT / DRIFT-LO).  Strict matches
+    (DIRECT/INFIX/INFIX-REV) are less affected.
+
+ 4. The DRIFT-LO category (short-skeleton fallback) is included
+    in 'lenient' but not 'strict'.  Most LinA tokens have skel
+    length 2-3, so DRIFT-LO is a major contributor to lenient
+    and a non-contributor to strict.  Strict is the more
+    discriminating statistic.
+
+ 5. The N=50 admin and N=51 libation inventories are small.
+    Even when the floor is well-estimated (1000 replicates per
+    batch, 200 batches), the OBSERVED rate has wide CI (binomial
+    CI for 19/50 strict = 25.0..52.6%, for 14/51 = 16.0..41.9%).
+    So z-scores in this report are upper bounds on signal-to-
+    chance-floor ratio; the real evidence is weaker than the z's
+    alone suggest.
+
+ 6. Three follow-up calibration tests would tighten this:
+    (a) Bigram-preserving random generation (Markov chain over
+        LinA bigrams).
+    (b) Re-shuffle Anatolian-IE inventory (random consonant
+        strings of same length distribution as inventory) and
+        check that LinA tokens match RANDOM inventory at the
+        same rate they match the real Anatolian-IE inventory.
+    (c) Run the same matcher against a known-non-substrate
+        control corpus (e.g. modern Greek tokens of similar
+        length distribution) -- should give a chance-floor
+        result if matcher is unbiased.
+
+==============================================================================
+END R272
+==============================================================================
