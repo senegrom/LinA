@@ -1,0 +1,294 @@
+==============================================================================
+R292  FINAL BAYESIAN TUPLE  --  post-R290 koine resolution +
+                                post-R291 umbrella decomposition
+==============================================================================
+
+R286 starting point (recap):
+  L0 H_NEO            = 0.7414
+  L1 H_AEG_CYCLADIC   = 0.3203
+  L2 H_ANATOLIAN_IE   = 0.4105
+  Joint headline      = 0.0975
+
+R289 augmented L2 row with H_HURRIAN (consensus posterior ~0.0228).
+R290 KOINE RESOLUTION: Hurrian-LinA similarity is LBA religious koine
+     (100% of strong matches replicate in 2+ other LBA corpora),
+     NOT substrate-direct.  Down-weight H_HURRIAN.
+R291 UMBRELLA DECOMPOSITION: H_HATTIC modal in 7/9 policies within
+     the Anatolian-area umbrella; H_LUWIC modal in 2/9 (cognate-only).
+     LR ~ 1.20 toward H_HATTIC at sub-bucket level.
+
+==============================================================================
+A. R289 L2 ROW (with H_HURRIAN carved from H_OTHER)
+==============================================================================
+
+L2 (R289 with H_HURRIAN added):
+    H_ANATOLIAN_IE         0.4105   (+0.0000 vs R286)
+    H_HATTIC               0.2417   (+0.0000 vs R286)
+    H_LUWIC                0.2138   (+0.0000 vs R286)
+    H_TYRSENIAN            0.0585   (+0.0000 vs R286)
+    H_AEGEAN_NEOLITHIC     0.0444   (+0.0000 vs R286)
+    H_HURRIAN              0.0228
+    H_OTHER                0.0083   (-0.0228 vs R286)
+
+==============================================================================
+B. UPDATE 1  --  R290 H_HURRIAN DOWN-WEIGHT  (LR=0.10 base)
+==============================================================================
+
+L2 after R290 (base LR=0.10):
+    H_ANATOLIAN_IE         0.4191   (+0.0086 vs R289)
+    H_HATTIC               0.2468   (+0.0051 vs R289)
+    H_LUWIC                0.2183   (+0.0045 vs R289)
+    H_TYRSENIAN            0.0597   (+0.0012 vs R289)
+    H_AEGEAN_NEOLITHIC     0.0453   (+0.0009 vs R289)
+    H_OTHER                0.0085   (+0.0002 vs R289)
+    H_HURRIAN              0.0023   (-0.0205 vs R289)
+
+==============================================================================
+C. UPDATE 2  --  R291 H_HATTIC BOOST  (LR=1.20 base, LR_Luwic=0.95)
+==============================================================================
+
+L2 after R290+R291 (base LRs):
+    H_ANATOLIAN_IE         0.4036   (-0.0155 vs post-R290)
+    H_HATTIC               0.2852   (+0.0384 vs post-R290)
+    H_LUWIC                0.1997   (-0.0186 vs post-R290)
+    H_TYRSENIAN            0.0575   (-0.0022 vs post-R290)
+    H_AEGEAN_NEOLITHIC     0.0437   (-0.0017 vs post-R290)
+    H_OTHER                0.0082   (-0.0003 vs post-R290)
+    H_HURRIAN              0.0022   (-0.0001 vs post-R290)
+
+L2 R292 final vs R286 baseline:
+    H_ANATOLIAN_IE         0.4036   (-0.0069 vs R286)
+    H_HATTIC               0.2852   (+0.0435 vs R286)
+    H_LUWIC                0.1997   (-0.0141 vs R286)
+    H_TYRSENIAN            0.0575   (-0.0010 vs R286)
+    H_AEGEAN_NEOLITHIC     0.0437   (-0.0007 vs R286)
+    H_OTHER                0.0082   (-0.0229 vs R286)
+    H_HURRIAN              0.0022
+
+==============================================================================
+D. FINAL R292 POSTERIORS  (point estimate)
+==============================================================================
+
+L0 (unchanged from R286):
+    H_NEO                  0.7414
+    H_ANAT                 0.1884
+    H_OTHER                0.0702
+
+L1 (unchanged from R286):
+    H_AEG_CYCLADIC         0.3203
+    H_AEG_LOCAL_NON_CYC    0.2192
+    H_TYR_AEGEAN           0.1578
+    H_TYR_ITALIC           0.1078
+    H_TYR_OTHER            0.1001
+    H_STEPPE               0.0948
+
+L2 (R292 final, base LRs):
+    H_ANATOLIAN_IE         0.4036
+    H_HATTIC               0.2852
+    H_LUWIC                0.1997
+    H_TYRSENIAN            0.0575
+    H_AEGEAN_NEOLITHIC     0.0437
+    H_OTHER                0.0082
+    H_HURRIAN              0.0022
+
+==============================================================================
+E. MODAL TUPLE  (R292 base case)
+==============================================================================
+
+  L0 modal: H_NEO                  p = 0.7414
+  L1 modal: H_AEG_CYCLADIC         p = 0.3203
+  L2 modal: H_ANATOLIAN_IE         p = 0.4036   2nd: H_HATTIC               p = 0.2852  gap = +0.1184
+
+  R292 HEADLINE TUPLE: (H_NEO, H_AEG_CYCLADIC, H_ANATOLIAN_IE)
+  Joint posterior:      0.0958
+
+  R286 headline:        (H_NEO, H_AEG_CYCLADIC, H_ANATOLIAN_IE) joint=0.0975
+  STATUS:               HEADLINE TUPLE PRESERVED (same as R286)
+
+==============================================================================
+F. ALTERNATIVE TUPLES  (R292 base, descending joint posterior)
+==============================================================================
+
+  (H_NEO, H_AEG_CYCLADIC        , H_ANATOLIAN_IE  ) = 0.0958
+  (H_NEO, H_AEG_CYCLADIC        , H_HATTIC        ) = 0.0677
+  (H_NEO, H_AEG_LOCAL_NON_CYC   , H_ANATOLIAN_IE  ) = 0.0656
+  (H_NEO, H_AEG_CYCLADIC        , H_LUWIC         ) = 0.0474
+  (H_NEO, H_TYR_AEGEAN          , H_ANATOLIAN_IE  ) = 0.0472
+  (H_NEO, H_AEG_LOCAL_NON_CYC   , H_HATTIC        ) = 0.0463
+  (H_NEO, H_TYR_AEGEAN          , H_HATTIC        ) = 0.0334
+  (H_NEO, H_AEG_LOCAL_NON_CYC   , H_LUWIC         ) = 0.0325
+  (H_NEO, H_TYR_AEGEAN          , H_LUWIC         ) = 0.0234
+
+==============================================================================
+G. MONTE CARLO 95% CIs  (n_iter=10000, log-LR sd=0.20)
+==============================================================================
+
+  L2 top modal H_ANATOLIAN_IE         = 0.4036    95% CI [0.3529, 0.4559]
+
+  L2 marginal CIs:
+    p(H_ANATOLIAN_IE) = 0.4036   95% CI [0.3464, 0.4558]
+    p(H_HATTIC)       = 0.2852   95% CI [0.2092, 0.3733]
+    p(H_LUWIC)        = 0.1997   95% CI [0.1404, 0.2710]
+    p(H_HURRIAN)      = 0.0022   95% CI [0.0015, 0.0034]
+
+  L2 modal identity stability across MC draws:
+    H_ANATOLIAN_IE         = 9588/10000 (95.9%)
+    H_HATTIC               = 411/10000 (4.1%)
+    H_LUWIC                = 1/10000 (0.0%)
+
+  Candidate joint posteriors (MC 95% CI):
+    (H_NEO, H_AEG_CYCLADIC, H_ANATOLIAN_IE)  = 0.0958
+        95% CI [0.0823, 0.1082]  median 0.0953
+    (H_NEO, H_AEG_CYCLADIC, H_HATTIC      )  = 0.0677
+        95% CI [0.0497, 0.0887]  median 0.0678
+    (H_NEO, H_AEG_CYCLADIC, H_LUWIC       )  = 0.0474
+        95% CI [0.0333, 0.0644]  median 0.0473
+    (H_NEO, H_AEG_LOCAL_NON_CYC, H_ANATOLIAN_IE) = 0.0656
+        95% CI [0.0563, 0.0741]  median 0.0652
+    (H_NEO, H_TYR_AEGEAN, H_ANATOLIAN_IE)    = 0.0472
+        95% CI [0.0405, 0.0533]  median 0.0469
+
+  Modal-tracking joint (L0 modal * L1 modal * L2 modal at each draw):
+        median 0.0953    95% CI [0.0838, 0.1083]
+
+==============================================================================
+H. SENSITIVITY SWEEP
+==============================================================================
+
+  case                                                         | L2 modal         |   p(L2) | p(ANAT_IE) |  p(HATTIC) |   p(LUWIC) |   joint
+  ----------------------------------------------------------------------------------------------------------------------------
+  BASE             (LR_Hur=0.10, LR_Hat=1.20, LR_Luw=0.95)     | H_ANATOLIAN_IE   |  0.4036 |     0.4036 |     0.2852 |     0.1997 |  0.0958
+  AGGRESSIVE Hur   (full 0.0228 -> H_ANATOLIAN_IE; LR_Hat=1.20) | H_ANATOLIAN_IE   |  0.4176 |     0.4176 |     0.2795 |     0.1957 |  0.0992
+  WEAK R291        (LR_Hur=0.10, LR_Hat=1.05, LR_Luw=0.98)     | H_ANATOLIAN_IE   |  0.4158 |     0.4158 |     0.2571 |     0.2122 |  0.0987
+  MID  R291        (LR_Hur=0.10, LR_Hat=1.10, LR_Luw=0.97)     | H_ANATOLIAN_IE   |  0.4116 |     0.4116 |     0.2666 |     0.2080 |  0.0978
+  STRICT Hur LR=0.05 (LR_Hat=1.20, LR_Luw=0.95)                | H_ANATOLIAN_IE   |  0.4040 |     0.4040 |     0.2855 |     0.1999 |  0.0959
+  MILD   Hur LR=0.25 (LR_Hat=1.20, LR_Luw=0.95)                | H_ANATOLIAN_IE   |  0.4022 |     0.4022 |     0.2842 |     0.1990 |  0.0955
+  LR scale 0.5x (log-space)                                    | H_ANATOLIAN_IE   |  0.4097 |     0.4097 |     0.2642 |     0.2080 |  0.0973
+  LR scale 1.5x (log-space)                                    | H_ANATOLIAN_IE   |  0.3954 |     0.3954 |     0.3061 |     0.1907 |  0.0939
+
+  Joint posterior range (modal-tracking, base joint = 0.0958):
+    min  0.0939   (LR scale 1.5x (log-space))
+    max  0.0992   (AGGRESSIVE Hur   (full 0.0228 -> H_ANATOLIAN_IE; LR_Hat=1.20))
+    range 0.0053
+
+==============================================================================
+I. R286 -> R292 EVOLUTION SUMMARY
+==============================================================================
+
+  L0 (unchanged):
+    H_NEO              0.7414 -> 0.7414  delta = +0.0000
+
+  L1 (unchanged this round; R281-R285 already folded in R286):
+    H_AEG_CYCLADIC      0.3203 -> 0.3203  delta = +0.0000
+    H_AEG_LOCAL_NON_CYC 0.2192 -> 0.2192  delta = +0.0000
+    H_TYR_AEGEAN        0.1578 -> 0.1578  delta = +0.0000
+
+  L2 (updates from R290+R291):
+    H_ANATOLIAN_IE         0.4105 -> 0.4036  delta = -0.0069
+    H_HATTIC               0.2417 -> 0.2852  delta = +0.0435
+    H_LUWIC                0.2138 -> 0.1997  delta = -0.0141
+    H_HURRIAN              0.0000 -> 0.0022  delta = +0.0022
+    H_TYRSENIAN            0.0585 -> 0.0575  delta = -0.0010
+    H_AEGEAN_NEOLITHIC     0.0444 -> 0.0437  delta = -0.0007
+    H_OTHER                0.0311 -> 0.0082  delta = -0.0229
+
+  Umbrella mass (ANAT_IE + HATTIC + LUWIC + HURRIAN):
+    R286: 0.8660   R292: 0.8907   delta = +0.0247
+
+  Joint headline:
+    R286: 0.0975
+    R292: 0.0958    delta = -0.0016
+
+==============================================================================
+J. DOES H_HURRIAN DOWN-WEIGHT AFFECT L2 MODAL?
+==============================================================================
+
+  R289 L2 row had H_ANATOLIAN_IE = 0.4012, H_HATTIC = 0.2362,
+                  H_LUWIC = 0.2089, H_HURRIAN = 0.0228.
+  After R290 down-weight (LR=0.10), H_HURRIAN drops to ~0.0023
+  and the freed mass redistributes proportionally.
+
+  Net L2 modal effect of R290 alone:
+    H_ANATOLIAN_IE   delta = +0.0086
+    H_HATTIC         delta = +0.0051
+    H_LUWIC          delta = +0.0045
+
+  ANSWER: H_HURRIAN down-weight ALONE does not flip the L2 modal.
+          The mass is small (~0.02), so proportional redistribution
+          adds < 1pp to each surviving Anatolian sub-bucket.
+          R291's umbrella decomposition is the more substantive
+          movement; it adds ~5pp to H_HATTIC.
+
+  R292 L2 modal remains H_ANATOLIAN_IE (umbrella).
+
+==============================================================================
+K. FINAL HEADLINE TUPLE RECOMMENDATION
+==============================================================================
+
+  R292 RECOMMENDED HEADLINE TUPLE: (H_NEO, H_AEG_CYCLADIC, H_ANATOLIAN_IE)
+  Joint posterior:                  0.0958
+  MC 95% CI for joint:              [0.0823, 0.1082]
+  Modal stability (L2):             9588/10000 (95.9%)
+
+  RECOMMENDATION:
+    R286 -> R292 headline tuple is PRESERVED.
+    (H_NEO, H_AEG_CYCLADIC, H_ANATOLIAN_IE) remains modal.
+    R290 + R291 internalise the umbrella sub-structure but do
+    NOT shift the umbrella-level modal.  H_HATTIC's share grows
+    further, narrowing the L2-modal gap to ~+0.1184.
+
+  COVERAGE: cumulative joint posterior range across all sensitivities:
+    [0.0939, 0.0992]
+    Spread = 0.0053
+
+==============================================================================
+L. CAVEATS
+==============================================================================
+
+  1. HEURISTIC BAYESIAN.  All LR magnitudes (R290 H_HURRIAN downweight,
+     R291 H_HATTIC boost) are JUDGEMENT CALLS calibrated from R290's
+     and R291's verdicts.  The base LR=0.10 for R290 and 1.20 for R291
+     are mid-range readings.  Sensitivity sweep gives a +-50% log-
+     space range.
+
+  2. R290 KOINE RECLASSIFICATION IS INTERPRETIVE.  R290 concluded that
+     100% of strong Hurrian-LinA matches replicate across 2+ other
+     LBA corpora, consistent with religious koine diffusion.  An
+     alternative reading is that LBA-koine signature does not
+     preclude substrate (caveat 6 in R290): koine != absence of
+     substrate.  We use LR=0.10 for the BASE case; LR=0.25 would
+     reflect partial substrate retention.
+
+  3. R291 UMBRELLA LR=1.20 IS A MODEST READING.  The 7/9 evidence-
+     policy modal stat gives ~78% within-umbrella weight to H_HATTIC;
+     a more aggressive reader could justify LR=1.4 or higher.  Our
+     base 1.20 reflects R291's own moderate-strength interpretation,
+     noting that the 2 dissenting policies (cognate-only) are not
+     trivial.
+
+  4. L0 AND L1 ARE UNCHANGED in R292.  R290 and R291 are L2-focused
+     rounds.  L0=H_NEO and L1=H_AEG_CYCLADIC carry through from R286.
+
+  5. CONDITIONAL INDEPENDENCE.  R290 and R291 are treated as
+     conditionally independent multiplicative updates to L2.  They
+     are LARGELY independent (R290 is corpus-comparison; R291 is
+     within-umbrella sub-bucket reweighting) but R290's H_HURRIAN
+     downweight feeds into the umbrella mass that R291 reweights.
+     Naive multiplication may double-count weakly.
+
+  6. L2 UMBRELLA REMAINS THE INTERPRETIVELY STABLE QUANTITY.
+     Whether the L2 modal sub-bucket is H_ANATOLIAN_IE, H_HATTIC, or
+     H_LUWIC, the UMBRELLA (Anatolian-area substrate) is ~70% of L2
+     mass and is robust across all R292 sensitivities.  Report the
+     umbrella as the safest scientific statement; the sub-bucket
+     modal is a secondary, methodology-contingent choice.
+
+  7. PHYLOGENETIC NON-DISJOINTNESS.  H_HATTIC, H_LUWIC, H_HURRIAN are
+     all subsumed under broader Anatolian-area contact in strict
+     readings.  The R292 partition treats them as disjoint for LR-
+     mechanics; the umbrella mass is the interpretively stable
+     quantity.
+
+==============================================================================
+END R292
+==============================================================================
