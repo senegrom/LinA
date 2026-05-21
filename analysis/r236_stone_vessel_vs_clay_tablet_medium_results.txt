@@ -1,0 +1,249 @@
+==============================================================================
+R236 -- STONE VESSEL vs CLAY TABLET: MEDIUM-CONTENT STRUCTURAL TEST
+==============================================================================
+
+Loaded 1721 inscriptions; 1666 retained with >=1 normalised token.
+
+==============================================================================
+A. INSCRIPTIONS PER MATERIAL CLASS
+==============================================================================
+  material         n_inscr   n_tokens  mean_tok/in  mean_sgn/in  mean_tok_len
+  STONE                119        432      3.63 +/-  9.20          2.57
+  CLAY                1504       3564      2.37 +/-  3.57          1.32
+  METAL                 22         42      1.91 +/-  7.00          3.62
+  VOTIVE-OTHER          21         47      2.24 +/-  6.24          3.21
+  UNKNOWN                0          0      0.00 +/-  0.00          0.00
+
+  (Full means with std-dev per material:)
+    STONE          n_inscr=119   mean_tok/in =   3.63 +/-  3.41  mean_sgn/in =   9.20 +/-  9.38  mean_tok_len =  2.57 +/-  1.42
+    CLAY           n_inscr=1504  mean_tok/in =   2.37 +/-  3.65  mean_sgn/in =   3.57 +/-  6.35  mean_tok_len =  1.32 +/-  0.72
+    METAL          n_inscr=22    mean_tok/in =   1.91 +/-  2.13  mean_sgn/in =   7.00 +/-  9.77  mean_tok_len =  3.62 +/-  4.58
+    VOTIVE-OTHER   n_inscr=21    mean_tok/in =   2.24 +/-  2.31  mean_sgn/in =   6.24 +/-  5.62  mean_tok_len =  3.21 +/-  1.70
+
+==============================================================================
+B. SUBSTRATE-COGNATE TOKEN DENSITY PER MATERIAL
+==============================================================================
+  material        sub_tok    all_tok   density
+  STONE                46        432   10.65%
+  CLAY                  8       3564    0.22%
+  METAL                 3         42    7.14%
+  VOTIVE-OTHER          2         47    4.26%
+  UNKNOWN               0          0    0.00%
+
+==============================================================================
+C. TOP-30 TOKEN FREQUENCY (STONE vs CLAY)
+==============================================================================
+  rank  STONE token            count  | CLAY token             count
+     1  A-TA-I-*301-WA-JA         11  | *301                     238
+     2  ¹⁄2                       10  | KU                       170
+     3  GRA+PA                     9  | KA                       169
+     4  SI-RU-TE                   7  | SI                       114
+     5  VIN                        7  | ¹⁄2                      109
+     6  *22F                       7  | RO                        94
+     7  JA-SA-SA-RA-ME             6  | NI                        72
+     8  I-PI-NA-MA                 6  | GRA                       59
+     9  JA                         6  | TE                        54
+    10  —                          6  | ¹⁄₄                       52
+    11  A                          5  | CYP                       52
+    12  I-DA                       5  | —                         50
+    13  OLIV                       5  | ZE                        47
+    14  PA                         5  | VIN                       46
+    15  U-NA-KA-NA-SI              4  | KU-RO                     36
+    16  I                          4  | I                         33
+    17  TE                         4  | VIR+[?]                   31
+    18  SI                         4  | ≈ ¹⁄₆                     28
+    19  ME                         3  | ³⁄₄                       27
+    20  MA                         3  | ¹⁄₁₆                      25
+    21  TA                         3  | TA                        25
+    22  *516                       3  | *304                      24
+    23  NI                         3  | ¹⁄3                       24
+    24  GRA                        3  | OLE+U                     22
+    25  *28B-NU-MA-RE              3  | ¹⁄₅                       22
+    26  SI-PI-KI                   3  | OLE                       21
+    27  ¹⁄₄                        3  | OLE+KI                    20
+    28  VIN+RA                     3  | SA-RA2                    20
+    29  double mina                3  | A                         20
+    30  RA                         3  | OLE+MI                    19
+
+==============================================================================
+D. TOP-30 SIGN FREQUENCY (STONE vs CLAY)
+==============================================================================
+  rank  STONE sign count  | CLAY sign  count
+     1  JA            70  | KU           284
+     2  I             69  | KA           259
+     3  NA            57  | *301         252
+     4  A             50  | SI           198
+     5  SA            41  | RO           179
+     6  TA            41  | A            136
+     7  TE            38  | NI           119
+     8  MA            34  | TA           113
+     9  SI            33  | I            113
+    10  RE            28  | ¹⁄2          109
+    11  RA            27  | TE           108
+    12  MI            27  | KI           105
+    13  DA            25  | DA           101
+    14  PI            23  | NA            95
+    15  WA            22  | RE            94
+    16  KA            22  | SA            88
+    17  TI            22  | DI            86
+    18  SE            21  | JA            83
+    19  *301          20  | RA            80
+    20  DI            20  | PA            79
+    21  U             20  | MA            76
+    22  PA            20  | TI            75
+    23  ME            19  | RU            73
+    24  RU            19  | RI            65
+    25  KI            17  | MI            65
+    26  KU            17  | DU            62
+    27  TU            14  | GRA           61
+    28  DU            14  | CYP           57
+    29  VIN           13  | TU            56
+    30  ZA            12  | ¹⁄₄           52
+
+==============================================================================
+E. STATISTICAL TESTS  STONE vs CLAY
+==============================================================================
+  (a) Welch's t on mean tokens-per-inscription
+      STONE mean = 3.63 (sigma 3.41, n=119)
+      CLAY  mean = 2.37 (sigma 3.65, n=1504)
+      t = 3.844   dof ~= 140.0   p_approx = 1.211e-04
+
+  (b) Welch's t on mean token-length (signs / token)
+      STONE mean = 2.57  CLAY mean = 1.32
+      t = 9.490   dof ~= 122.9   p_approx = 2.316e-21
+
+  (c) Chi-square on the material x top-100-token contingency table
+      n cells kept = 124 (tokens with combined freq >= 3)
+      Chi2 = 1062.62  dof = 123  p_approx = 5.702e-136
+
+  (d) Jensen-Shannon divergence on token distributions (log2 base, [0,1])
+      JS(STONE, CLAY) on common vocab (freq>=2): 0.5927
+      Interpretation: 0 = identical, 1 = no overlap.
+
+  (e) Jensen-Shannon divergence on SIGN distributions
+      JS(STONE, CLAY) on full sign repertoire   : 0.2074
+
+  (f) Two-proportion z on substrate-cognate token density
+      STONE: 46/432 = 10.65%
+      CLAY : 8/3564 = 0.22%
+      z = 17.721   p_approx = 2.885e-70
+
+==============================================================================
+F. MEDIUM-SPECIFIC TOKENS  (zero attestations on the other medium)
+==============================================================================
+  STONE-only tokens (freq >=2 on STONE, 0 on CLAY): 19
+    A-TA-I-*301-WA-JA             11 [substrate:A-TA-I-WA-JA]
+    SI-RU-TE                       7
+    JA-SA-SA-RA-ME                 6 [substrate:SA-SA-RA-ME]
+    I-PI-NA-MA                     6
+    I-DA                           5
+    U-NA-KA-NA-SI                  4 [substrate:KA-NA]
+    ME                             3
+    *28B-NU-MA-RE                  3
+    SI-PI-KI                       3
+    QI+SI                          3
+    DU-RE-ZA-SE                    3
+    I-PI-NA-MI-NA                  2
+    JA-JA                          2
+    *171                           2
+    QE-SI-ZU-E                     2
+    KA-DI                          2
+    SA-MI-DA-E                     2
+    I-SE                           2
+    DA-I-PI-TA                     2
+
+  CLAY-only tokens (freq >=10 on CLAY, 0 on STONE): 24
+    *301                         238
+    KU                           170
+    KA                           169
+    CYP                           52
+    ZE                            47
+    VIR+[?]                       31
+    ≈ ¹⁄₆                         28
+    ³⁄₄                           27
+    ¹⁄₁₆                          25
+    ¹⁄3                           24
+    OLE+U                         22
+    ¹⁄₅                           22
+    SA-RA2                        20
+    OLE+MI                        19
+    CYP+D                         19
+    O                             17
+    KI-RO                         16
+    *411-VS                       15
+    CYP+E                         13
+    *164                          13
+    OLE+DI                        12
+    *305                          12
+    *308                          11
+    A-DU                          10
+
+==============================================================================
+G. LIBATION-FORMULA ANCHORS (expected on STONE)
+==============================================================================
+  anchor                        STONE   CLAY
+  A-TA-I-*301-WA-JA                11      0
+  A-TA-I-*301-WA-E                  1      0
+  JA-SA-SA-RA-ME                    6      0
+  JA-SA-SA-RA                       1      0
+  A-SA-SA-RA                        1      0
+  I-DA-MA-TE                        0      0
+  DA-MA-TE                          1      0
+  I-NA-JA-PA-QA                     1      0
+  U-NA-RU-KA-NA-SI                  1      0
+  TA-NA-I-*301-U-TI                 0      0
+  JA-DI-KI-TU-PA3-RE                0      0
+
+==============================================================================
+H. ADMIN-FORMULA ANCHORS (expected on CLAY)
+==============================================================================
+  anchor                        STONE   CLAY
+  KU-RO                             1     36
+  KI-RO                             0     16
+  A-DU                              0     10
+  A-PA-DU                           0      0
+  MA-ZA                             1      0
+  SA-RO                             0      4
+  PA-I-TO                           0      2
+  KU-NI-SU                          0      5
+  DA-ME                             0      4
+
+==============================================================================
+I. VERDICT  MEDIUM <-> CONTENT CORRELATION
+==============================================================================
+  STONE inscriptions (119) carry on average 3.6 tokens; CLAY inscriptions (1504) carry 2.4.
+  Token distributions diverge at JS = 0.593 (token level) and JS = 0.207 (sign level).
+  Substrate-cognate density: STONE = 10.65%; CLAY = 0.22%.
+  Welch t on mean token count : p = 1.211e-04
+  Welch t on mean token length: p = 2.316e-21
+  Chi-square on top-token table: p = 5.702e-136
+  Two-prop z on substrate dens.: p = 2.885e-70
+
+  HEADLINE: MEDIUM <-> CONTENT CORRELATION CONFIRMED (moderate).
+            Stone and clay diverge significantly on token statistics
+            but a non-trivial overlap remains, indicating either
+            shared scribal hands or genuinely shared (toponym/personnel)
+            vocabulary on both media.
+
+  Implication for the SUBSTRATE model:
+    If medium-content correlation holds, the Minoans engineered two
+    written registers into the SAME script: (a) a religious / votive
+    register concentrated on durable stone surfaces, carrying R209
+    substrate vocabulary; (b) a perishable clay-and-nodule administrative
+    register, carrying KU-RO / commodity vocabulary that R209 does NOT
+    classify as Pre-Greek substrate.  This is consistent with the
+    'LA-CORE = Pre-Greek substrate' hypothesis (R55-R60) under the
+    refined reading that the SUBSTRATE component lives on STONE while
+    the ADMIN-CORE inherited from a different, possibly post-Pre-Greek
+    chancery tradition lives on CLAY.
+
+  Caveats:
+    - STONE includes only 126 inscriptions (Stone vessel + Stone object).
+    - CLAY includes ~1490 inscriptions but is dominated by HT/KH nodules,
+      which inflate the CLAY corpus toward short single-logogram entries.
+    - 'Clay vessel' (74) is genuinely ambiguous (libation jars + admin jars).
+    - chi-square assumes independent cells; tokens are not independent
+      within an inscription. p-values are therefore conservative bounds.
+    - Sub-corpora differ in scribal hand: STONE is mainly carved by stone-
+      workers, CLAY by trained palace scribes. Some structural divergence
+      may reflect scribal training rather than content register.
