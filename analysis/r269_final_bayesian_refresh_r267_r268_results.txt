@@ -1,0 +1,273 @@
+==============================================================================
+R269  FINAL BAYESIAN TUPLE REFRESH
+       incorporating R267 (Occam: M_SINGLE-H_ANATOLIAN_IE preferred)
+       and R268 (Lemnian STRICT Aegean-Tyrsenian signal)
+==============================================================================
+
+R260 starting point:
+  L0 H_NEO          = 0.7415  (95% CI [0.58, 0.85])
+  L1 H_TYR_GENETIC  = 0.5761  (95% CI [0.46, 0.69])
+  L2 H_HATTIC       = 0.4177  (95% CI [0.27, 0.56])
+  Joint             = 0.1784
+
+R267 Occam verdict (recap):
+  AIC-adjusted log_LR (M_COMPOSITE vs M_SINGLE-H_ANATOLIAN_IE) = -2.28
+  BIC-adjusted log_LR                                          = -0.48
+  -> M_SINGLE-H_ANATOLIAN_IE preferred under strict Occam.
+
+R268 STRICT verdict (recap):
+  Lemnian STRONG = 5/51 (9.8%)   vs  Etruscan STRONG = 1/51 (2.0%)
+  Delta = +7.8pp favouring AEGEAN-Tyrsenian (Lemnian).
+
+==============================================================================
+REPARTITIONED PRIORS (R269)
+==============================================================================
+
+L0 (unchanged from R260):
+    H_NEO                     0.7414
+    H_ANAT                    0.1884
+    H_OTHER                   0.0702
+
+L1 (Tyrsenian split into AEGEAN/ITALIC/OTHER, R260 mass redistributed):
+    H_AEG_LOCAL               0.3155
+    H_TYR_AEGEAN              0.2592
+    H_TYR_ITALIC              0.1728
+    H_TYR_OTHER               0.1440
+    H_STEPPE                  0.1084
+
+L2 (R267-informed: H_ANATOLIAN_IE elevated to par with H_HATTIC):
+    H_ANATOLIAN_IE            0.3000
+    H_HATTIC                  0.3000
+    H_LUWIC                   0.2000
+    H_TYRSENIAN               0.1000
+    H_AEGEAN_NEOLITHIC        0.0500
+    H_OTHER                   0.0500
+
+==============================================================================
+EVIDENCE BLOCKS
+==============================================================================
+
+  R251  layers affected: ['L2']
+        Hit/Luw STRONG -> Anatolian-IE substrate (LR ~2.0)
+  R262  layers affected: ['L2']
+        Phonotactic mass-comp -> Tyrsenian/Aegean-Neo (LR ~1.5)
+  R263  layers affected: ['L2']
+        Luwic vs Hattic head-to-head: Hattic wins THEONYM (LR ~1.5)
+  R264  layers affected: ['L2']
+        Crete-Anatolian toponym suffix -> Anatolian-IE (LR ~1.3)
+  R266  layers affected: ['L2']
+        Joint posterior R260+R262 -> Anatolian-IE/Tyrsenian (LR 1.2/1.0)
+  R268  layers affected: ['L1']
+        Lemnian STRICT > Etruscan: AEGEAN-Tyrsenian (LR ~1.4)
+
+LR POINT ESTIMATES:
+    R251  L2  H_ANATOLIAN_IE            LR = 2.00
+    R251  L2  H_LUWIC                   LR = 2.00
+    R251  L2  H_HATTIC                  LR = 1.15
+    R251  L2  H_TYRSENIAN               LR = 0.90
+    R251  L2  H_AEGEAN_NEOLITHIC        LR = 0.90
+    R251  L2  H_OTHER                   LR = 1.00
+    R262  L2  H_ANATOLIAN_IE            LR = 0.90
+    R262  L2  H_LUWIC                   LR = 0.90
+    R262  L2  H_HATTIC                  LR = 0.95
+    R262  L2  H_TYRSENIAN               LR = 1.50
+    R262  L2  H_AEGEAN_NEOLITHIC        LR = 1.50
+    R262  L2  H_OTHER                   LR = 1.00
+    R263  L2  H_HATTIC                  LR = 1.50
+    R263  L2  H_ANATOLIAN_IE            LR = 0.95
+    R263  L2  H_LUWIC                   LR = 0.95
+    R263  L2  H_TYRSENIAN               LR = 0.85
+    R263  L2  H_AEGEAN_NEOLITHIC        LR = 0.85
+    R263  L2  H_OTHER                   LR = 1.00
+    R264  L2  H_ANATOLIAN_IE            LR = 1.30
+    R264  L2  H_LUWIC                   LR = 1.15
+    R264  L2  H_HATTIC                  LR = 0.95
+    R264  L2  H_TYRSENIAN               LR = 0.90
+    R264  L2  H_AEGEAN_NEOLITHIC        LR = 0.95
+    R264  L2  H_OTHER                   LR = 1.00
+    R266  L2  H_ANATOLIAN_IE            LR = 1.20
+    R266  L2  H_LUWIC                   LR = 1.10
+    R266  L2  H_HATTIC                  LR = 1.00
+    R266  L2  H_TYRSENIAN               LR = 1.00
+    R266  L2  H_AEGEAN_NEOLITHIC        LR = 0.95
+    R266  L2  H_OTHER                   LR = 1.00
+    R268  L1  H_TYR_AEGEAN              LR = 1.40
+    R268  L1  H_TYR_ITALIC              LR = 0.90
+    R268  L1  H_TYR_OTHER               LR = 1.00
+
+==============================================================================
+UPDATED POSTERIORS (point estimate, R269)
+==============================================================================
+
+L0 (substrate macro-area):
+    H_NEO                     0.7414
+    H_ANAT                    0.1884
+    H_OTHER                   0.0702
+
+L1 (genetic / aDNA layer):
+    H_TYR_AEGEAN              0.3341   (++0.0748 vs prior)
+    H_AEG_LOCAL               0.2904   (-0.0251 vs prior)
+    H_TYR_ITALIC              0.1432   (-0.0297 vs prior)
+    H_TYR_OTHER               0.1326   (-0.0115 vs prior)
+    H_STEPPE                  0.0998   (-0.0086 vs prior)
+
+L2 (cult / sub-substrate linguistic):
+    H_ANATOLIAN_IE            0.4201   (++0.1201 vs prior)
+    H_HATTIC                  0.2452   (-0.0548 vs prior)
+    H_LUWIC                   0.2271   (++0.0271 vs prior)
+    H_TYRSENIAN               0.0542   (-0.0458 vs prior)
+    H_AEGEAN_NEOLITHIC        0.0272   (-0.0228 vs prior)
+    H_OTHER                   0.0262   (-0.0238 vs prior)
+
+==============================================================================
+MONTE CARLO 95% CIs  (n_iter = 10000, log-normal LR sd = 0.2)
+==============================================================================
+
+  L0 top   p(H_NEO)           = 0.7414    95% CI [0.7414, 0.7414]
+  L1 top   p(H_TYR_AEGEAN)       = 0.3341    95% CI [0.2901, 0.4264]
+  L2 top   p(H_ANATOLIAN_IE)    = 0.4201    95% CI [0.3116, 0.6523]
+
+  Per-hypothesis marginal CIs (L2):
+    p(H_ANATOLIAN_IE) = 0.4201    95% CI [0.1997, 0.6509]
+    p(H_HATTIC)       = 0.2452    95% CI [0.0986, 0.4625]
+    p(H_LUWIC)        = 0.2271    95% CI [0.0884, 0.4365]
+
+  Per-hypothesis marginal CIs (L1 Tyrsenian split):
+    p(H_TYR_AEGEAN)   = 0.3341    95% CI [0.2485, 0.4264]
+    p(H_TYR_ITALIC)   = 0.1432    95% CI [0.0967, 0.2026]
+
+  Candidate joint posteriors:
+    Joint(H_NEO, H_TYR_GENETIC-aggregate, H_HATTIC)    = 0.1108
+      95% CI [0.0444, 0.2122]   median 0.1063
+    Joint(H_NEO, H_TYR_AEGEAN,    H_ANATOLIAN_IE)      = 0.1041
+      95% CI [0.0471, 0.1717]   median 0.0986
+    Joint(H_NEO, H_TYR_AEGEAN,    H_HATTIC)            = 0.0607
+      95% CI [0.0234, 0.1198]   median 0.0573
+
+  Modal identity stability across MC draws:
+    L0 modal: H_NEO=10000/10000 (100.0%)
+    L1 modal: H_TYR_AEGEAN=7553/10000 (75.5%), H_AEG_LOCAL=2445/10000 (24.4%), H_TYR_ITALIC=2/10000 (0.0%)
+    L2 modal: H_ANATOLIAN_IE=7126/10000 (71.3%), H_HATTIC=1600/10000 (16.0%), H_LUWIC=1273/10000 (12.7%), H_TYRSENIAN=1/10000 (0.0%)
+
+==============================================================================
+HEADLINE TUPLE COMPARISON  (R260 -> R269)
+==============================================================================
+
+  R260 headline tuple : ('H_NEO', 'H_TYR_GENETIC', 'H_HATTIC')
+  R269 headline tuple : ('H_NEO', 'H_TYR_AEGEAN', 'H_ANATOLIAN_IE')
+
+  VERDICT: PIVOT.
+    Layer L0: H_NEO (unchanged)
+    Layer L1: H_TYR_GENETIC -> H_TYR_AEGEAN
+    Layer L2: H_HATTIC -> H_ANATOLIAN_IE
+
+  R260 joint posterior: 0.1784
+  R269 joint (R260 tuple aggregate-Tyrsenian): 0.1108
+  R269 joint (R269 tuple H_TYR_AEGEAN + H_ANATOLIAN_IE): 0.1041
+  Delta vs R260: -0.0744  (-7.44pp)
+
+==============================================================================
+SENSITIVITY SWEEP: uniform LR scale 0.5x..1.5x  (log-space)
+==============================================================================
+
+  Each row applies LR' = exp(log(LR) * scale_factor) to ALL evidence
+  blocks.  scale=1.0 is the point estimate.
+
+   scale |   p(H_NEO) |   p(H_TYR_AEGEAN) |   p(H_ANATOLIAN_IE) |    joint
+  ------------------------------------------------------------------------
+    0.50 |     0.7414 |            0.2953 |              0.3600 |   0.0788
+    0.75 |     0.7414 |            0.3144 |              0.3902 |   0.0910
+    1.00 |     0.7414 |            0.3341 |              0.4201 |   0.1041
+    1.25 |     0.7414 |            0.3543 |              0.4495 |   0.1181
+    1.50 |     0.7414 |            0.3751 |              0.4781 |   0.1330
+
+  Joint posterior range across +-50% sweep: [0.0788, 0.1330]
+
+==============================================================================
+TARGETED SENSITIVITY  (per-block downweight by 50%)
+==============================================================================
+
+  Q: If R267-derived LRs (R251 + R264) are 50% downweighted,
+     does H_HATTIC stay dominant in L2?
+
+  L2 posterior with R251 & R264 LRs at 50% (in log-space):
+    H_ANATOLIAN_IE            0.3425
+    H_HATTIC                  0.3083
+    H_LUWIC                   0.1968
+    H_TYRSENIAN               0.0792
+    H_AEGEAN_NEOLITHIC        0.0386
+    H_OTHER                   0.0345
+  L2 modal under this scenario: H_ANATOLIAN_IE  p = 0.3425
+  -> H_ANATOLIAN_IE remains modal even with R251+R264 downweighted
+     50% in log-space.  Pivot is robust to R267 LR uncertainty.
+
+  Q: If R268 LR is 50% downweighted, does H_TYR_AEGEAN stay top of the Tyrsenian split?
+
+  L1 posterior with R268 LR at 50% (in log-space):
+    H_AEG_LOCAL               0.3038
+    H_TYR_AEGEAN              0.2953
+    H_TYR_ITALIC              0.1579
+    H_TYR_OTHER               0.1387
+    H_STEPPE                  0.1044
+  L1 modal under this scenario: H_AEG_LOCAL  p = 0.3038
+  -> H_TYR_AEGEAN does NOT remain modal under R268 downweighting; new modal H_AEG_LOCAL.
+
+==============================================================================
+HEADLINE TUPLE RECOMMENDATION
+==============================================================================
+
+  RECOMMENDED R269 HEADLINE TUPLE: (H_NEO, H_TYR_AEGEAN, H_ANATOLIAN_IE)
+
+  This is a DOUBLE PIVOT vs R260:
+    L1: H_TYR_GENETIC -> H_TYR_AEGEAN  (R268-informed sub-split)
+    L2: H_HATTIC      -> H_ANATOLIAN_IE (R267 Occam-informed)
+    L0: H_NEO unchanged.
+
+  Joint posterior of recommended tuple: 0.1041
+  95% CI: [0.0471, 0.1717]
+  vs R260's 0.1784  ->  delta = -0.0744
+
+==============================================================================
+CAVEATS
+==============================================================================
+
+  1. The R267 Occam finding is a MODEL-SELECTION statement, not a
+     per-hypothesis LR.  We convert it via an informative prior
+     reassessment of the L2 partition (giving H_ANATOLIAN_IE prior
+     0.30 instead of being implicit in H_LUWIAN/H_HITTITE).  This is
+     a JUDGEMENT CALL.  Alternative readings could keep R260's
+     partition and let LR updates do all the work; under that
+     reading the pivot to H_ANATOLIAN_IE is weaker.
+
+  2. The L1 split of H_TYR_GENETIC into AEGEAN/ITALIC/OTHER is a
+     METHODOLOGICAL REFINEMENT, not new evidence in itself.  R268's
+     STRICT 5-1 Lemnian advantage is genuine new evidence to weight
+     the sub-buckets, but the sub-bucket DEFINITION (45/30/25 prior
+     split) is a choice.
+
+  3. LR estimates throughout are derived from previous analyses
+     (R251-R266) by manual calibration.  The +-50% sensitivity sweep
+     above tests robustness to LR scaling, but does not test
+     mis-specification of WHICH LR to apply.
+
+  4. Independence is assumed across L0/L1/L2.  In reality, L0 (areal),
+     L1 (genetic), L2 (linguistic) are correlated through demic
+     migration processes.  The joint posterior is a CONSERVATIVE
+     upper bound on the actual marginal probability of the tuple.
+
+  5. R267's BIC reading (log_LR_BIC = -0.48) is NEAR PARITY between
+     M_COMPOSITE and M_SINGLE-H_ANATOLIAN_IE.  Only AIC clearly
+     prefers M_SINGLE.  If BIC is preferred, the composite L2
+     reading (Hattic theonyms + Anatolian-IE toponyms + Tyrsenian
+     phonotactic) remains viable as an alternative description.
+
+  6. R268's Lemnian STRICT 5-1 advantage has high sample variance
+     (n=51 LinA tokens, ~30 Lemnian lexemes).  At sigma=2-3 in the
+     R268 Bayes test, P(H_AEGEAN | data) sits in 0.59-0.66 range,
+     i.e. SUGGESTIVE but not decisive.  The L1 modal pivot to
+     H_TYR_AEGEAN is therefore CONDITIONAL on R268's LR being in the
+     1.30-1.50 range (our midpoint 1.40).
+
+==============================================================================
+END R269
+==============================================================================
