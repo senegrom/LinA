@@ -1,0 +1,269 @@
+==============================================================================
+R221  --  GA v3: SUBSTRATE-ANCHORED RANDOM DECIPHERMENT
+==============================================================================
+Generated: 2026-05-21T01:36:34
+
+Anchored signs (frozen) : 51 (R175 doubly anchored set, HIGH-A 16 +
+                          HIGH-B 32 + MED-A 3)
+Un-anchored signs (GA) : 25
+Per-sign genome size   : 76 values (CV-grid + H- + Y- + [LOGO])
+Search space           : 76^25 ~ 1.05e+47
+
+Un-anchored signs in genome:
+  *301, *304, *305, *306, *307, *308, *309, *310, *311, *312, *313, *314, *315, *316, *317, *318, *319, *320, *321, *322, *323, *324, *325, *326, *329
+
+CLEAN-CORE corpus tokens (TOP-50 by freq):
+    1. KU-RO                freq=37
+    2. SA-RA2               freq=20
+    3. KI-RO                freq=16
+    4. A-DU                 freq=10
+    5. KU-PA3-NU            freq=8
+    6. I-RA2                freq=8
+    7. DA-RE                freq=7
+    8. MA-DI                freq=6
+    9. DI-NA-U              freq=6
+   10. SA-RU                freq=6
+   11. KU-NI-SU             freq=5
+   12. DA-KA                freq=5
+   13. KI-RE-TA-NA          freq=4
+   14. SA-MA                freq=4
+   15. JE-DI                freq=4
+   16. QA-*310-I            freq=4
+   17. PA-JA-RE             freq=4
+   18. SA-RO                freq=4
+   19. DA-RI-DA             freq=4
+   20. A-SE                 freq=4
+  ... (50 total in test set)
+
+CLEAN-CORE tokens containing un-anchored sign : 3
+CLEAN-CORE tokens with >=1 un-anchored        : 3 / 50
+
+Note: most CLEAN-CORE top-50 tokens contain NO un-anchored sign (i.e.
+only AB-anchored syllables).  This caps the GA signal: the GA can only
+affect tokens with >=1 un-anchored sign.  Expect weak signal.
+
+==============================================================================
+A.  BASELINES
+==============================================================================
+
+Baseline 1 (anchors-only; un-anchored signs render as [LOGO]):
+  total fitness           : 61.00
+  f_lex                   : 13
+  f_lb_la                 : 14
+  f_substr                : 10
+
+Baseline 2 (random initialisation; n=50 random genomes, no GA):
+  mean fitness            : 62.04
+  std dev                 : 0.82
+  min / max               : 61.00 / 64.00
+
+Chance-baseline lexicon-hits (random genome -> CLEAN-CORE matches):
+  mean hits / 50 tokens   : 14.37
+  std dev                 : 0.98
+  GA fitness will subtract: 14 (rounded mean)
+
+==============================================================================
+B.  GA RUNS
+==============================================================================
+
+Population        : 20
+Generations       : 100
+Mutation rate     : 0.07
+Tournament k      : 3
+Elitism           : top-3
+Independent runs  : 5
+Chance subtract   : 14
+
+--- Run 1/5 (seed=20260521) ---
+  Best fitness         : 50.00
+  Best gen-0 mean      : 48.20
+  Final gen mean       : 49.90
+  Best component break : f_lex=16, f_lb_la=14, f_substr=10
+  Fitness curve (every 20 gens):
+     gen     best     mean    worst
+       0    49.00    48.20    47.00
+      20    50.00    49.90    49.00
+      40    50.00    49.90    49.00
+      60    50.00    49.95    49.00
+      80    50.00    50.00    50.00
+      99    50.00    49.90    49.00
+
+--- Run 2/5 (seed=20260538) ---
+  Best fitness         : 50.00
+  Best gen-0 mean      : 48.30
+  Final gen mean       : 49.90
+  Best component break : f_lex=16, f_lb_la=14, f_substr=10
+  Fitness curve (every 20 gens):
+     gen     best     mean    worst
+       0    50.00    48.30    47.00
+      20    50.00    49.85    49.00
+      40    50.00    49.85    48.00
+      60    50.00    49.80    49.00
+      80    50.00    50.00    50.00
+      99    50.00    49.90    49.00
+
+--- Run 3/5 (seed=20260555) ---
+  Best fitness         : 50.00
+  Best gen-0 mean      : 48.05
+  Final gen mean       : 49.80
+  Best component break : f_lex=16, f_lb_la=14, f_substr=10
+  Fitness curve (every 20 gens):
+     gen     best     mean    worst
+       0    50.00    48.05    47.00
+      20    50.00    49.85    49.00
+      40    50.00    49.90    49.00
+      60    50.00    49.90    49.00
+      80    50.00    49.85    49.00
+      99    50.00    49.80    48.00
+
+--- Run 4/5 (seed=20260572) ---
+  Best fitness         : 50.00
+  Best gen-0 mean      : 47.90
+  Final gen mean       : 49.90
+  Best component break : f_lex=16, f_lb_la=14, f_substr=10
+  Fitness curve (every 20 gens):
+     gen     best     mean    worst
+       0    49.00    47.90    47.00
+      20    50.00    49.85    49.00
+      40    50.00    49.95    49.00
+      60    50.00    49.90    48.00
+      80    50.00    50.00    50.00
+      99    50.00    49.90    49.00
+
+--- Run 5/5 (seed=20260589) ---
+  Best fitness         : 50.00
+  Best gen-0 mean      : 48.15
+  Final gen mean       : 49.70
+  Best component break : f_lex=16, f_lb_la=14, f_substr=10
+  Fitness curve (every 20 gens):
+     gen     best     mean    worst
+       0    49.00    48.15    47.00
+      20    50.00    49.80    49.00
+      40    50.00    49.85    49.00
+      60    50.00    50.00    50.00
+      80    50.00    50.00    50.00
+      99    50.00    49.70    49.00
+
+==============================================================================
+C.  CONVERGENCE ANALYSIS
+==============================================================================
+
+Sign-by-sign convergence across runs (modal value per un-anchored
+sign + agreement count):
+  Sign    Run1  Run2  Run3  Run4  Run5  Modal   Agree/N 
+  ----------------------------------------------------------------------
+  *301    RU    QU    WE    YO    NA    RU      1/5
+  *304    TI    PU    YU    WI    NO    TI      1/5
+  *305    ME    DE    KA    HE    KE    ME      1/5
+  *306    ZO    TE    JO    ZU    MO    ZO      1/5
+  *307    WO    QI    KO    MA    ZU    WO      1/5
+  *308    ME    DO    JO    PI    SA    ME      1/5
+  *309    WO    ME    JO    WU    HU    WO      1/5
+  *310    PA    NE    TE    TA    NA    PA      1/5
+  *311    NU    E     HI    YO    MA    NU      1/5
+  *312    QO    QE    RA    MI    YA    QO      1/5
+  *313    JO    A     MU    HA    TU    JO      1/5
+  *314    ZA    PU    QE    SI    ZI    ZA      1/5
+  *315    QI    SU    KO    NI    HI    QI      1/5
+  *316    ZU    KE    O     NE    NO    ZU      1/5
+  *317    TA    QI    HA    DO    WI    TA      1/5
+  *318    TE    TE    QA    TE    KA    TE      3/5
+  *319    SU    KA    HI    [LOGO]E     SU      1/5
+  *320    KE    DE    PU    ZI    PU    PU      2/5
+  *321    O     HE    YU    HI    DA    O       1/5
+  *322    QA    TO    WO    NO    RO    QA      1/5
+  *323    ZU    RA    A     JU    JO    ZU      1/5
+  *324    TI    WI    I     KU    SU    TI      1/5
+  *325    NU    ME    TE    PU    DA    NU      1/5
+  *326    WI    QI    ZA    YI    YA    WI      1/5
+  *329    ZU    PE    ZE    DA    JA    ZU      1/5
+
+Signs with >=3/5 agreement (CONVERGED) : 0
+Signs with <=2/5 agreement (OSCILLATING): 24
+
+==============================================================================
+D.  BEST GA INDIVIDUAL ACROSS ALL RUNS
+==============================================================================
+
+Best across 5 runs : run 1, fitness 50.00
+Components:
+  f_lex   = 16
+  f_lb_la = 14
+  f_substr= 10
+  chance subtract = 14
+
+Best sign-value table:
+  Sign    Value   
+  --------------------
+  *301    RU      
+  *304    TI      
+  *305    ME      
+  *306    ZO      
+  *307    WO      
+  *308    ME      
+  *309    WO      
+  *310    PA      
+  *311    NU      
+  *312    QO      
+  *313    JO      
+  *314    ZA      
+  *315    QI      
+  *316    ZU      
+  *317    TA      
+  *318    TE      
+  *319    SU      
+  *320    KE      
+  *321    O       
+  *322    QA      
+  *323    ZU      
+  *324    TI      
+  *325    NU      
+  *326    WI      
+  *329    ZU      
+
+Best individual CLEAN-CORE rendering (tokens with un-anchored signs):
+  Token                 Rendering             Match     
+  ------------------------------------------------------------
+  QA-*310-I             qapai                 SEMITIC:karpu(NEAR)
+  *324-DI-RA            tidira                MYC_ADMIN:didoti(NEAR)
+  U-*325-ZA             unuza                 ANATOLIAN:narasi(NEAR)
+
+==============================================================================
+E.  COMPARISON TO BASELINES
+==============================================================================
+
+GA best fitness            : 50.00
+Random-init mean fitness   : 62.04  (sd=0.82)
+Random-init max fitness    : 64.00
+Anchor-only fitness        : 61.00
+
+Two-sigma threshold (rand_mean + 2*rand_sd) : 63.69
+  GA best (50.00) WITHIN random-init distribution.
+
+GA inter-run fitness mean / sd : 50.00 / 0.00
+Sign convergence (>=3/5 runs) : 0/25 signs
+
+==============================================================================
+F.  VERDICT
+==============================================================================
+
+NO_PROGRESS: GA neither exceeds random-init two-sigma threshold
+nor converges across runs.  Information-theoretic ceiling confirmed,
+consistent with R121/R125/R175.  Even with 51-sign substrate-
+anchored seed, the un-anchored LA signs cannot be recovered from
+the small CLEAN-CORE corpus + small candidate lexicons.
+
+HONEST CAVEATS:
+  - Most CLEAN-CORE top-50 tokens contain NO un-anchored sign
+    (3 / 50 contain >=1), so the GA can only influence a fraction
+    of the fitness signal.
+  - Candidate lexicons are tiny (~80 entries total).  Even a perfect
+    decipherment would yield only a small absolute hit count.
+  - Fitness components reward NEAR matches generously; many 'hits'
+    are likely CV-skeleton coincidences (R175 chance-baseline showed
+    14 NEAR hits even with anchors-only).
+  - This is a SEARCH-CEILING test, NOT a decipherment claim.
+
+VERDICT TAG: NO_PROGRESS
+
+END OF R221
