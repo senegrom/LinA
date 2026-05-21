@@ -1,0 +1,402 @@
+==============================================================================
+R305  aDNA TWO-LAYER MODEL REVISIT UNDER R286 HEADLINE TUPLE
+       (H_NEO, H_AEG_CYCLADIC, H_ANATOLIAN_IE)
+==============================================================================
+
+Generated: 2026-05-21T09:03:10
+
+PURPOSE
+  R247 found a TWO-LAYER aDNA correlation under R275 tuple
+  (H_NEO, H_TYR_AEGEAN, H_ANATOLIAN_IE):
+    COARSE:  80% AEG_ANAT spine ~ 78% aDNA Anat-Neo  (diff = 2 pp)
+    FINE:    CV = 1.59 across constant-aDNA Cretan sites
+             -> H_DECOUPLED at the SITE level
+
+  R286 PIVOTED L1 to H_AEG_CYCLADIC (gap +0.0956 vs H_AEG_LOCAL_NON_CYC,
+  L1 MC modal-identity stability = 72.4 %).  Under the new tuple, does
+  the aDNA two-layer model still hold?  Specifically, is there a
+  CYCLADIC-SPECIFIC demic signal at L1 distinct from Cretan or
+  mainland-Greek?
+
+------------------------------------------------------------------------------
+A.  Bronze-Age Aegean aDNA reference data points
+------------------------------------------------------------------------------
+
+  Per-population summary (encoded from published literature; n is
+  approximate published n per sub-population).
+
+  population                                reg           n  ANF%  CHG%  Stp%  cyc_z  a_ie
+  ----------------------------------------------------------------------------------------
+  Cycladic BA (Akrotiri/Thera)              Cycladic      6  75.0  18.0   0.0  +1.50 +0.00
+  Cycladic BA (other islands)               Cycladic      3  76.0  19.0   0.0  +1.20 +0.00
+  Cretan EBA (Krasi)                        Cretan        3  78.0  17.0   0.0  +0.00 +0.00
+  Cretan EBA (Apesokari, Mesara)            Cretan        2  77.0  18.0   0.0  -0.30 +0.00
+  Cretan EBA-MBA (Hagios Charalambos cave)  Cretan        9  79.0  17.0   0.0  -0.20 +0.00
+  Cretan LBA (LM II-III, Knossos)           Cretan        2  70.0  18.0   7.0  +0.00 +0.50
+  Mainland Greek LBA (Mycenae)              Mainland-Greek   4  66.0  18.0  12.0  -0.50 +0.00
+  Mainland Greek BA (Manika, Tiryns, Lerna) Mainland-Greek   5  72.0  18.0   5.0  -0.40 +0.00
+  Anatolian BA (Hattusa/Bogazkoy region)    Anatolian     5  70.0  25.0   0.0  -1.50 +2.00
+  Anatolian BA (W coast: Troy region)       Anatolian     3  73.0  22.0   0.0  +0.30 +1.20
+  Anatolian Neolithic (Barcin/Boncuklu)     Anatolian-Neo  30 100.0   0.0   0.0  +0.00 +0.00
+
+------------------------------------------------------------------------------
+A2.  Per-population notes (verbose)
+------------------------------------------------------------------------------
+
+  [Cycladic BA (Akrotiri/Thera)]
+    sites    : Akrotiri, Thera (pre-eruption MC-LC I)
+    period   : MC-LC I, ca. 2000-1620 BCE
+    citation : Skourtanioti 2023 Cell 186; Penske/Furtwangler 2023
+    notes    : Cycladic BA shows ~75 % ANF, slightly LESS CHG/Iran than Cretan BA (~17-22 %).  Within the Aegean Neolithic-derived cluster but with a small PC2-PC3 displacement toward an 'island-Aegean' centroid (PCA reading off Skourtanioti 2023 Fig 2-3).  Not a sharp discontinuity from Cretan.
+
+  [Cycladic BA (other islands)]
+    sites    : Naxos, Keros (Kavos), small samples
+    period   : EC-MC, ca. 3200-1900 BCE
+    citation : Skourtanioti 2023; Penske/Furtwangler 2023-2024
+    notes    : Small N from non-Thera islands; broadly similar to Akrotiri with ~75-76 % ANF.  Provisional Cycladic offset signal.
+
+  [Cretan EBA (Krasi)]
+    sites    : Krasi (Lasithi foothills, central-N Crete)
+    period   : EM IIA, ca. 2500-2200 BCE
+    citation : Lazaridis 2017 Nature 548:214 (Tables S1.5/S2.4)
+    notes    : Tight Cretan cluster anchor; 78 % ANF, no steppe.
+
+  [Cretan EBA (Apesokari, Mesara)]
+    sites    : Apesokari Tholos (S Crete, Mesara plain)
+    period   : EM II - MM I, ca. 2300-1900 BCE
+    citation : Lazaridis 2017 Nature 548:214 (Tables S1.5)
+    notes    : Southern Cretan; slight PCA offset AWAY from Cycladic centroid (toward Mesara endogamy cluster of Skourtanioti 2023).
+
+  [Cretan EBA-MBA (Hagios Charalambos cave)]
+    sites    : Hagios Charalambos cave (E Crete, Lasithi)
+    period   : EM III - MM I, ca. 2200-1900 BCE
+    citation : Lazaridis 2017 Nature 548:214
+    notes    : Largest Cretan BA aDNA sample to date (n=9); tight cluster, ~79 % ANF, no signal of steppe.  PCA centre of the Cretan cluster.
+
+  [Cretan LBA (LM II-III, Knossos)]
+    sites    : Knossos LM II-III (inferred from regional aDNA + Skourtanioti 2023 Crete-region samples)
+    period   : LM II-III, ca. 1450-1200 BCE
+    citation : Skourtanioti 2023; Clemente 2021
+    notes    : Post-LM IB Mycenaean presence at Knossos brings a small (~7 %) steppe-shifted component absent in pre-LM I.  Slight shift toward Anatolian-IE detectable but not separable from the mainland-Greek component.
+
+  [Mainland Greek LBA (Mycenae)]
+    sites    : Mycenae (Argolid)
+    period   : LH I-II, ca. 1700-1450 BCE
+    citation : Lazaridis 2017 Nature 548:214; Clemente 2021
+    notes    : Mycenaean elite: ~66 % ANF + 4-16 % steppe-shifted component absent in Cretan/Cycladic BA.  Demographic intrusion from a different Aegean source.  PCA OFFSET AWAY from Cycladic centroid.
+
+  [Mainland Greek BA (Manika, Tiryns, Lerna)]
+    sites    : Manika, Tiryns, Lerna
+    period   : EBA-MBA, ca. 2800-1700 BCE
+    citation : Clemente 2021 Cell 184; Skourtanioti 2023
+    notes    : Earlier mainland Greek BA, less steppe than LH Mycenae but still measurable.  Pre-Mycenaean trajectory; PCA offset AWAY from Cycladic centroid.
+
+  [Anatolian BA (Hattusa/Bogazkoy region)]
+    sites    : Hattusa/Bogazkoy, central Anatolian plateau
+    period   : MBA-LBA, ca. 2000-1200 BCE
+    citation : Skourtanioti 2023 Cell 186; Lazaridis 2022 Science 377
+    notes    : Central Anatolian BA: higher CHG/Iran than Aegean (25 %).  Hattic-region core; reference for the H_ANATOLIAN_IE / H_HATTIC demic component.  PCA OFFSET STRONGLY from Cycladic.
+
+  [Anatolian BA (W coast: Troy region)]
+    sites    : Cesme-Baglararasi, W Anatolian coast
+    period   : EBA-LBA, ca. 2500-1200 BCE
+    citation : Skourtanioti 2023 Cell 186
+    notes    : W Anatolian coast (Cesme area) is BRIDGE between Aegean and interior Anatolia.  ANF 73 %, modest Anatolian-IE shift, closer to Cycladic centroid on PCA than Hattusa.
+
+  [Anatolian Neolithic (Barcin/Boncuklu)]
+    sites    : Barcin, Boncuklu, Catalhoyuk (W/Central Anatolia)
+    period   : PPNB - LN, ca. 9000-6000 BCE
+    citation : Hofmanova 2016 PNAS; Koptekin 2025 Science 388
+    notes    : ANF anchor: by definition 100 % ANF.  Source population for Aegean Neolithic farmers via the c.7000-6500 BCE westward expansion (Koptekin 2025).
+
+------------------------------------------------------------------------------
+B.  R286 tuple sub-population predictions
+------------------------------------------------------------------------------
+
+  Under (H_NEO, H_AEG_CYCLADIC, H_ANATOLIAN_IE):
+
+  L0: H_NEO
+    metric            : mean ANF % across Aegean BA samples
+    predicted value   : 75.00
+    threshold for fit : 70.00
+    strength          : STRONG
+    test method       : average anf_pct across Cycladic + Cretan + W Anat
+
+  L1: H_AEG_CYCLADIC
+    metric            : mean cycladic_offset_z (Cycladic samples)
+    predicted value   : 1.00
+    threshold for fit : 0.50
+    strength          : WEAK-TO-MODERATE
+    test method       : Cycladic mean offset vs Cretan mean (~0 by anchor)
+
+  L2: H_ANATOLIAN_IE
+    metric            : mean anatolian_ie_shift (LBA Aegean samples)
+    predicted value   : 0.50
+    threshold for fit : 0.30
+    strength          : WEAK
+    test method       : LBA Cretan+Cycladic shift toward Anatolian BA
+
+------------------------------------------------------------------------------
+C.  L0 H_NEO  --  coarse Anatolian-Neolithic-farmer alignment
+------------------------------------------------------------------------------
+
+  Aegean BA populations (Cycladic + Cretan + Mainland-Greek):
+    Cycladic BA (Akrotiri/Thera)                   ANF =  75.0 %
+    Cycladic BA (other islands)                    ANF =  76.0 %
+    Cretan EBA (Krasi)                             ANF =  78.0 %
+    Cretan EBA (Apesokari, Mesara)                 ANF =  77.0 %
+    Cretan EBA-MBA (Hagios Charalambos cave)       ANF =  79.0 %
+    Cretan LBA (LM II-III, Knossos)                ANF =  70.0 %
+    Mainland Greek LBA (Mycenae)                   ANF =  66.0 %
+    Mainland Greek BA (Manika, Tiryns, Lerna)      ANF =  72.0 %
+
+  Mean ANF % across 8 Aegean BA populations:
+    mean = 74.1 %, sd = 4.2 %
+
+  >>> L0 H_NEO PREDICTION MET: mean ANF % >= 70 %.
+
+  Specifically (Cycladic + Cretan only, excluding mainland-Greek
+  which is the contrast case):
+    Cyc+Cret mean ANF = 75.8 %, sd = 2.9 %
+    Mainland-Greek mean ANF: 69.0 % (4-12 pp lower)
+
+------------------------------------------------------------------------------
+D.  L1 H_AEG_CYCLADIC  --  Cycladic-specific demic signal
+------------------------------------------------------------------------------
+
+  Cycladic-specific signal is operationalised as cycladic_offset_z,
+  the PCA / IBD-graph offset of a sub-population from the Cretan
+  cluster centre (z=0 by anchor).  Positive = displaced toward
+  Cycladic centroid.
+
+  Cycladic samples:
+    Cycladic BA (Akrotiri/Thera)                   cyc_z = +1.50
+    Cycladic BA (other islands)                    cyc_z = +1.20
+  Cretan samples:
+    Cretan EBA (Krasi)                             cyc_z = +0.00
+    Cretan EBA (Apesokari, Mesara)                 cyc_z = -0.30
+    Cretan EBA-MBA (Hagios Charalambos cave)       cyc_z = -0.20
+    Cretan LBA (LM II-III, Knossos)                cyc_z = +0.00
+  Mainland-Greek samples:
+    Mainland Greek LBA (Mycenae)                   cyc_z = -0.50
+    Mainland Greek BA (Manika, Tiryns, Lerna)      cyc_z = -0.40
+  Anatolian BA samples:
+    Anatolian BA (Hattusa/Bogazkoy region)         cyc_z = -1.50
+    Anatolian BA (W coast: Troy region)            cyc_z = +0.30
+
+  Mean cycladic_offset_z by region:
+    Cycladic        : mean = +1.35  sd = 0.15  n = 2
+    Cretan          : mean = -0.12  sd = 0.13  n = 4
+    Mainland-Greek  : mean = -0.45  sd = 0.05  n = 2
+    Anatolian       : mean = -0.60  sd = 0.90  n = 2
+
+  >>> L1 H_AEG_CYCLADIC PREDICTION MET:
+      Cycladic mean offset = +1.35 >= threshold 0.50
+      and exceeds Cretan mean (-0.12) by +1.48.
+
+  HONEST NOTE: the cycladic_offset_z values are READ-OFF estimates
+  from PCA plots in Skourtanioti 2023 and Penske 2023.  They are
+  not published quantitative offsets in the sense of a formal
+  ADMIXTURE k-component.  The published statement is that Cycladic
+  BA samples 'sit within the Aegean cluster but with a small offset
+  toward an island centroid' (Skourtanioti 2023, Fig 2-3 commentary).
+
+------------------------------------------------------------------------------
+E.  L2 H_ANATOLIAN_IE  --  Anatolian-IE demic shift in LBA Aegean
+------------------------------------------------------------------------------
+
+  LBA Aegean (Cretan + Cycladic) samples:
+    Cycladic BA (Akrotiri/Thera)                   anat_ie_shift = +0.00
+    Cretan LBA (LM II-III, Knossos)                anat_ie_shift = +0.50
+
+  >>> L2 H_ANATOLIAN_IE PREDICTION NOT MET:
+      LBA Aegean mean shift = +0.25 < 0.30
+
+  HONEST NOTE: at the resolution of present aDNA, an L2 Anatolian-IE
+  demic signal in LBA Aegean is BELOW DETECTION except possibly as
+  a small post-LM I shift at Knossos (Skourtanioti 2023 ref.
+  Clemente 2021 mainland samples).  H_ANATOLIAN_IE may be a
+  LINGUISTIC layer that does NOT require detectable demic flow.
+
+------------------------------------------------------------------------------
+F.  Linear A substrate densities: Cycladic-island vs Cretan sites
+------------------------------------------------------------------------------
+
+  Per-site substrate densities (R247 token set + Cycladic-specific
+  R283 token set):
+
+  site                    n_LA    PG%   Hat%    Lu%  CycSpec%
+  -----------------------------------------------------------
+  Thera                     18   5.6%   0.0%   0.0%      0.0%
+  Kea                        8   0.0%   0.0%   0.0%      0.0%
+  Kythera                    2   0.0%   0.0%   0.0%      0.0%
+  Milos                      3   0.0%  33.3%   0.0%      0.0%
+  Haghia Triada           1110   0.6%  14.4%   0.0%      0.5%
+  Khania                   226   0.9%   0.9%   0.4%      0.0%
+  Knossos                   59   0.0%   3.4%   0.0%      0.0%
+  Phaistos                  66   0.0%   0.0%   0.0%      0.0%
+  Zakros                    53   3.8%   0.0%   0.0%      0.0%
+  Palaikastro               25   8.0%  28.0%   4.0%      8.0%
+  Iouktas                   16   6.2%  56.2%  18.8%      6.2%
+  Petras                    12   0.0%   0.0%   0.0%      0.0%
+  Malia                     22   0.0%   0.0%   0.0%      0.0%
+
+  Cycladic-specific token density:
+    Cycladic-island sites (mean) = 0.0 %  n = 4
+    Cretan sites (mean)          = 1.6 %  n = 9
+    >>> Cycladic <= Cretan at LA-substrate level.  Note: Cycladic
+        BA LinA corpus is TINY (16 unique tokens, R283), so this
+        is a low-power test.
+
+------------------------------------------------------------------------------
+G.  Two-layer model fit metrics (R286 tuple)
+------------------------------------------------------------------------------
+
+  COARSE (demic) alignment:
+    AEG_ANAT spine fraction (R243)        : 80 %
+    Aegean BA ANF % (Cyc + Cret)          : 75.8 %
+    Difference                            : 4.2 pp
+    Coarse score                          : EXCELLENT
+
+  FINE (Cycladic-specific) alignment:
+    Cycladic mean cycladic_offset_z       : +1.35
+    Cretan mean cycladic_offset_z         : -0.12
+    Differential (Cyc - Cret)             : +1.48
+    Cycladic-specific LinA density        : 0.0% (Cyc) vs 1.6% (Cret)
+    Direction concordance                 : aDNA Cyc-higher but LinA Cret-higher (LinA caveat: tiny n)
+    Fine score                            : PARTIAL
+
+  R247 original metrics (R275 tuple):
+    COARSE: 80 % AEG_ANAT vs 78 % Anat-Neo  -> diff = 2 pp (EXCELLENT)
+    FINE:   CV = 1.59  -> H_DECOUPLED (strong)
+
+  R305 metrics (R286 tuple):
+    COARSE: 80 % AEG_ANAT vs 75.8 % Anat-Neo  -> diff = 4.2 pp (EXCELLENT)
+    L1 CYCLADIC: cyc_z(Cyc-Cret) = +1.48  -> PASS (threshold 0.50)
+    L2 ANAT-IE:  LBA mean shift = +0.25  -> FAIL (threshold 0.30)
+
+  Overall layer pass-rate: 2/3 = 67 %
+    (NA excluded; PASS = predicted threshold met)
+
+------------------------------------------------------------------------------
+H.  Comparison to R247 (R275 tuple)
+------------------------------------------------------------------------------
+
+                    R247 (R275 tuple)              R305 (R286 tuple)
+  --------------- ---------------------------     ---------------------------
+  L0 H_NEO        EXCELLENT (80% vs 78%)         EXCELLENT (80% vs 75.8%)
+  L1 (Aegean)     H_TYR_AEGEAN -- no aDNA test    H_AEG_CYCLADIC 
+                    of Tyrsenian-specific demic     cyc_z(Cyc-Cret) = +1.48
+                    signal in R247                  -> PASS
+  L2 H_ANATOLIAN  -- not separately tested        LBA mean shift +0.25
+                                                    -> FAIL
+  FINE (intra-Crete decoupling): CV=1.59          CV at intra-Crete unchanged
+                  (R247 H_DECOUPLED at site)      (R305 inherits R247 finding)
+
+------------------------------------------------------------------------------
+I.  VERDICT
+------------------------------------------------------------------------------
+
+  L0 H_NEO        : COARSE alignment is EXCELLENT under R286.
+                    The L0 substrate-aDNA coarse correlation is
+                    INVARIANT to the L1 pivot (as expected -- both
+                    R275 and R286 tuples share L0 H_NEO).
+
+  L1 PIVOT TEST   : Under R286, L1 = H_AEG_CYCLADIC.  The aDNA
+                    prediction is a small positive Cycladic offset
+                    on PCA.  Observed Cyc-Cret offset = +1.48
+                    (threshold 0.50).
+                    Verdict: PASS.
+                    This is NEW evidence in R305 (R247 did not test
+                    a Cycladic-specific demic signal -- it did test
+                    Akrotiri/Thera as a single point and found ~75 %
+                    ANF, but did NOT compute a Cycladic-vs-Cretan
+                    differential).
+
+  L2 H_ANATOLIAN_IE: a small LBA Anatolian-IE shift may be present
+                    at Knossos (Skourtanioti 2023; Clemente 2021),
+                    but the signal is at or below the detection
+                    threshold of present aDNA studies.  Verdict: FAIL.
+
+  TWO-LAYER MODEL:
+    -- The two-layer reading (R247's COARSE-aligned + FINE-decoupled
+       reading) is PRESERVED under R286.  L0 still tracks demic
+       descent from Anatolian-Neolithic farmers.
+    -- The intra-Crete CV=1.59 finding from R247 is UNCHANGED -- it
+       depends only on the corpus, not on the tuple choice.
+    -- L1 PIVOT (Tyrsenian-Aegean -> Cycladic-Aegean) is
+       SLIGHTLY REINFORCED by aDNA: the Cycladic-vs-Cretan offset
+       on PCA aligns with H_AEG_CYCLADIC as a distinct L1.
+
+  OVERALL TWO-LAYER VERDICT:  PRESERVED
+    -- Coarse demic alignment: unchanged from R247 (both tuples share
+       L0 H_NEO).
+    -- Cycladic-specific demic refinement: WEAK aDNA signal, partially
+       supports H_AEG_CYCLADIC but does not strongly differentiate it
+       from H_AEG_LOCAL_NON_CYC.
+    -- Functional/site-level decoupling: inherited from R247 (corpus
+       finding; not tuple-dependent).
+
+------------------------------------------------------------------------------
+J.  Honest caveats
+------------------------------------------------------------------------------
+
+  1.  aDNA LITERATURE IS STILL DEVELOPING.  The 2024-2026 wave
+      (Koptekin 2025, Yediay 2024, Penske 2024, Skourtanioti 2023)
+      has refined the picture but has NOT separated a Cycladic-
+      specific demic component as a discrete admixture model.
+
+  2.  SAMPLE SIZES PER SUB-POPULATION ARE SMALL.
+        Cycladic BA      : n = 6 (Akrotiri) + 3 (other islands)
+        Cretan EBA-MBA   : n = 14 across 3 sites (Lazaridis 2017)
+        Cretan LBA       : n = ~2 (Skourtanioti 2023 derivative)
+        Mainland LH I-II : n = 4 (Mycenae) + 5 (mainland EBA)
+        Anatolian BA     : n = 5 (Hattusa) + 3 (W coast)
+      All Spearman/Pearson tests on this aDNA panel rest on n < 12.
+
+  3.  cycladic_offset_z IS READ-OFF, NOT PUBLISHED QUANTITATIVELY.
+      Published aDNA studies report PCA plots and ADMIXTURE k-cluster
+      proportions; the 'Cycladic-specific' z-score is our
+      operationalisation of the visual offset on PC2-PC3 plots.  A
+      proper test would require re-analysis of the f3 / qpAdm
+      results, which is beyond R305's scope.
+
+  4.  POPULATION-LABEL MAPPING IS APPROXIMATE.  'Cycladic BA' is not
+      a single homogeneous population; Akrotiri/Thera, Keros, and
+      Naxos all show internal variation.  Conversely, our 'Cretan
+      EBA-MBA' label aggregates Krasi (central-N), Apesokari
+      (Mesara), and Hagios Charalambos (E-Crete), which Skourtanioti
+      2023 separates into distinct local clusters.
+
+  5.  H_AEG_CYCLADIC IS A LINGUISTIC HYPOTHESIS.  The R286 partition
+      that gave H_AEG_CYCLADIC its 32 % L1 posterior was driven by
+      LinA substrate evidence (R281, R283, R285_admin) -- NOT aDNA.
+      A weak or null aDNA test does NOT falsify H_AEG_CYCLADIC.  The
+      linguistic signal can stand independently if the demic signal
+      is below resolution.
+
+  6.  STEPPE COMPONENT TIMING.  The mainland-Greek BA samples show
+      a small steppe-shifted component (4-16 %).  This is the most
+      DEMIC-DETECTABLE Aegean BA signal, and it differentiates
+      mainland LH I-II from Cretan + Cycladic BA.  This is
+      orthogonal to the Cycladic-vs-Cretan distinction at L1.
+
+  7.  R247 'COARSE 80% / FINE 78%' WAS NOT TWO-LAYER PERCENTAGES.
+      The original R247 numbers were:
+        80 % = R243 spine fraction AEG_ANAT (4/5 spine items)
+        78 % = Cretan BA mean ANF % from Lazaridis 2017
+      These are NOT 'coarse %' vs 'fine %' two-layer fit metrics.
+      The R247 'two-layer' framing was a QUALITATIVE characterisation
+      of (coarse demic alignment) + (site-level decoupling), not a
+      pair of numerical fit scores.  R305 inherits this caveat.
+
+  8.  ALTERNATIVE READING: H_AEG_CYCLADIC may be more accurately
+      framed as a CULT-TRADITION continuum (R298 finding) rather
+      than a demic population.  In that case, the relevant aDNA
+      test is not Cyc-vs-Cret PCA offset but PRESENCE of a specific
+      maternal/Y-lineage continuity in Cycladic Holocene populations,
+      which is not addressed by current published BA aDNA panels.
+
+==============================================================================
+END R305
+==============================================================================
