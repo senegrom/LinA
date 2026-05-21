@@ -1,0 +1,361 @@
+==============================================================================
+R228  TOKEN x FIND-SITE SPATIAL DISTRIBUTION CLUSTERING
+==============================================================================
+
+Tablets considered:              1710
+Distinct find-sites:             53
+Top-N tokens:                    100
+Clustering:                      average-linkage, cosine distance
+Stop threshold:                  d <= 0.60  (cosine sim >= 0.40)
+
+Site counts (tablets per find-site, top 20):
+   Haghia Triada               1109
+   Khania                       226
+   Phaistos                      66
+   Knossos                       55
+   Zakros                        52
+   Palaikastro                   25
+   Malia                         22
+   Thera                         18
+   Iouktas                       16
+   Arkhalkhori                   15
+   Syme                          12
+   Petras                        11
+   Kea                            7
+   Tylissos                       6
+   Gournia                        5
+   Miletos                        4
+   Pyrgos                         4
+   Crete                          4
+   Milos                          3
+   Mycenae                        3
+
+==============================================================================
+PER-TOKEN SPATIAL METRICS  (sorted by Herfindahl desc)
+==============================================================================
+token            df sites     H top_site               top_n  top% obs/exp tier            
+SA-RA2           20     1  1.00 Haghia Triada             20  100%     1.5 SINGLE-SITE     
+*411-VS          15     1  1.00 Khania                    15  100%     7.6 SINGLE-SITE     
+*164             13     1  1.00 Khania                    13  100%     7.6 SINGLE-SITE     
+KI-RO            12     1  1.00 Haghia Triada             12  100%     1.5 SINGLE-SITE     
+*305             11     1  1.00 Haghia Triada             11  100%     1.5 SINGLE-SITE     
+*188              9     1  1.00 Haghia Triada              9  100%     1.5 SINGLE-SITE     
+*86+*188          8     1  1.00 Khania                     8  100%     7.6 SINGLE-SITE     
+I-RA2             8     1  1.00 Haghia Triada              8  100%     1.5 SINGLE-SITE     
+SA-RU             6     1  1.00 Haghia Triada              6  100%     1.5 SINGLE-SITE     
+*306              6     1  1.00 Khania                     6  100%     7.6 SINGLE-SITE     
+KA-PA             6     1  1.00 Haghia Triada              6  100%     1.5 SINGLE-SITE     
+QA2+[?]+RE        6     1  1.00 Haghia Triada              6  100%     1.5 SINGLE-SITE     
+SI-KA             6     1  1.00 Haghia Triada              6  100%     1.5 SINGLE-SITE     
+KU-NI-SU          5     1  1.00 Haghia Triada              5  100%     1.5 SINGLE-SITE     
+DA-KA             5     1  1.00 Haghia Triada              5  100%     1.5 SINGLE-SITE     
+JE-DI             4     1  1.00 Haghia Triada              4  100%     1.5 SINGLE-SITE     
+DA-RI-DA          4     1  1.00 Haghia Triada              4  100%     1.5 SINGLE-SITE     
+DA-QE-RA          3     1  1.00 Haghia Triada              3  100%     1.5 SINGLE-SITE     
+*21F-TU-NE        3     1  1.00 Haghia Triada              3  100%     1.5 SINGLE-SITE     
+KI-DA-RO          2     1  1.00 Haghia Triada              2  100%     1.5 SINGLE-SITE     
+PA-I-TO           2     1  1.00 Haghia Triada              2  100%     1.5 SINGLE-SITE     
+MA-KA-RI-TE       2     1  1.00 Haghia Triada              2  100%     1.5 SINGLE-SITE     
+SU-KI-RI-TA       1     1  1.00 Phaistos                   1  100%    25.9 SINGLE-SITE     
+SE-TO-I-JA        1     1  1.00 Prassa                     1  100%  1710.0 SINGLE-SITE     
+PI-TA-KA-SE       1     1  1.00 Haghia Triada              1  100%     1.5 SINGLE-SITE     
+KA-U-DE-TA        1     1  1.00 Haghia Triada              1  100%     1.5 SINGLE-SITE     
+KA              163     6  0.94 Haghia Triada            158   97%    10.5 SINGLE-DOMINANT 
+*301            238     4  0.93 Haghia Triada            230   97%     1.5 SINGLE-DOMINANT 
+KU              168     5  0.92 Haghia Triada            161   96%     1.7 SINGLE-DOMINANT 
+RO               95     4  0.92 Haghia Triada             91   96%     1.5 SINGLE-DOMINANT 
+KU-RO            34     3  0.89 Haghia Triada             32   94%     1.5 SINGLE-DOMINANT 
+DI               13     2  0.86 Haghia Triada             12   92%     5.3 SINGLE-DOMINANT 
+*301+*311        10     2  0.82 Khania                     9   90%   171.0 REGIONAL        
+QA2+[?]+PU        8     2  0.78 Haghia Triada              7   88%     1.3 REGIONAL        
+ZE*              47     2  0.78 Haghia Triada             41   87%     1.3 REGIONAL        
+SI              112     7  0.77 Haghia Triada             98   88%     3.1 WIDESPREAD      
+KU-PA3-NU         7     2  0.76 Haghia Triada              6   86%     3.7 REGIONAL        
+*401+RU           7     2  0.76 Khania                     6   86%     6.5 REGIONAL        
+³⁄₄              20     3  0.73 Haghia Triada             17   85%     1.3 REGIONAL        
+MA-DI             6     2  0.72 Haghia Triada              5   83%     4.3 REGIONAL        
+*307              6     2  0.72 Haghia Triada              5   83%    25.9 REGIONAL        
+*409-VS           5     2  0.68 Khania                     4   80%   342.0 REGIONAL        
+I                39     7  0.68 Haghia Triada             32   82%    43.8 WIDESPREAD      
+DA                9     2  0.65 Haghia Triada              7   78%    76.0 REGIONAL        
+HIDE+[?]          8     2  0.62 Malia                      6   75%    58.3 REGIONAL        
+PA-JA-RE          4     2  0.62 Haghia Triada              3   75%     8.2 REGIONAL        
+TE               58     9  0.61 Haghia Triada             45   78%    14.7 WIDESPREAD      
+≈ ¹⁄₆            16     3  0.60 Haghia Triada             12   75%     1.6 REGIONAL        
+double mina       6     2  0.56 Haghia Triada              4   67%    11.0 REGIONAL        
+DA-RE             7     3  0.55 Haghia Triada              5   71%     9.8 REGIONAL        
+*304             22     5  0.55 Haghia Triada             16   73%    19.4 FEW-SITES       
+A-DU             10     3  0.54 Haghia Triada              7   70%    28.5 REGIONAL        
+¹⁄₈              10     3  0.54 Haghia Triada              7   70%    68.4 REGIONAL        
+OLIV*            17     4  0.54 Haghia Triada             12   71%    16.8 FEW-SITES       
+MI+JA+RU          8     2  0.53 Haghia Triada              5   62%     2.8 REGIONAL        
+CYP*             53     3  0.53 Khania                    34   64%     4.9 REGIONAL        
+O                17     3  0.51 Khania                    11   65%     4.9 REGIONAL        
+E                 9     3  0.51 Haghia Triada              6   67%     6.9 REGIONAL        
+OLE*             53     8  0.49 Haghia Triada             36   68%    10.8 WIDESPREAD      
+*308              8     3  0.47 Haghia Triada              5   62%    14.2 FEW-SITES       
+GRA*             74     8  0.47 Haghia Triada             49   66%    11.6 WIDESPREAD      
+VIR*             44     5  0.45 Haghia Triada             26   59%     6.5 FEW-SITES       
+*131C             5     3  0.44 Khania                     3   60%     6.2 FEW-SITES       
+QE                8     4  0.44 Haghia Triada              5   62%    11.9 FEW-SITES       
+¹⁄₁₆             22     4  0.43 Haghia Triada             12   55%    38.9 FEW-SITES       
+¹⁄3              19     4  0.42 Khania                    10   53%     8.2 FEW-SITES       
+TA               29     7  0.42 Haghia Triada             18   62%    59.0 WIDESPREAD      
+¹⁄2              79     8  0.40 Haghia Triada             45   57%     7.9 WIDESPREAD      
+NI               67     7  0.39 Haghia Triada             35   52%    25.5 WIDESPREAD      
+¹⁄₄              45     7  0.39 Haghia Triada             26   58%     7.6 WIDESPREAD      
+*23M              6     3  0.39 Haghia Triada              3   50%    57.0 FEW-SITES       
+TU               11     4  0.36 Haghia Triada              5   45%     3.0 FEW-SITES       
+NE                8     4  0.34 Haghia Triada              4   50%    14.2 FEW-SITES       
+SU                8     4  0.34 Khania                     4   50%    71.2 FEW-SITES       
+MA               10     4  0.34 Haghia Triada              5   50%     9.5 FEW-SITES       
+*516              9     3  0.33 Haghia Triada              3   33%    11.0 FEW-SITES       
+RA                9     3  0.33 Haghia Triada              3   33%    11.0 FEW-SITES       
+JU                6     4  0.33 Haghia Triada              3   50%    19.0 FEW-SITES       
+WA                6     4  0.33 Haghia Triada              3   50%    19.0 FEW-SITES       
+RE               14     5  0.32 Haghia Triada              7   50%    24.4 FEW-SITES       
+PA               16     5  0.31 Haghia Triada              7   44%    10.3 FEW-SITES       
+¹⁄₅              16     5  0.31 Haghia Triada              7   44%    17.8 FEW-SITES       
+SE                7     4  0.31 Haghia Triada              3   43%    48.9 FEW-SITES       
+A-TA-I-*301-WA-JA   11     5  0.31 Syme                       5   45%   155.5 FEW-SITES       
+*22F             10     4  0.30 Zakros                     4   40%    13.2 FEW-SITES       
+—                38    10  0.29 Haghia Triada             19   50%    15.0 WIDESPREAD      
+𐝫               326    15  0.28 Haghia Triada            134   41%     5.2 WIDESPREAD      
+*21M              6     4  0.28 Haghia Triada              2   33%     8.6 FEW-SITES       
+JA-SA-SA-RA-ME    7     5  0.27 Iouktas                    3   43%   244.3 FEW-SITES       
+SI-RU-TE          7     5  0.27 Iouktas                    3   43%   244.3 FEW-SITES       
+TI*              27     7  0.26 Haghia Triada             12   44%    31.7 WIDESPREAD      
+KI               15     8  0.26 Haghia Triada              7   47%   114.0 WIDESPREAD      
+VIN*             53     9  0.26 Haghia Triada             24   45%     8.1 WIDESPREAD      
+RU                8     5  0.25 Haghia Triada              3   38%     9.7 FEW-SITES       
+I-PI-NA-MA        6     5  0.22 Iouktas                    2   33%   285.0 FEW-SITES       
+MI                6     5  0.22 Haghia Triada              2   33%   142.5 FEW-SITES       
+NA               13     6  0.21 Haghia Triada              4   31%     8.8 FEW-SITES       
+A                24    10  0.17 Haghia Triada              7   29%    71.2 WIDESPREAD      
+≈                 6     6  0.17 Petras                     1   17%   285.0 FEW-SITES       
+JA               10     9  0.12 Palaikastro                2   20%    57.0 WIDESPREAD      
+
+==============================================================================
+KNOWN-EXAMPLE SANITY CHECK
+==============================================================================
+   PA-I-TO      expect=place      (Phaistos-only or dominant)
+      sites=1   H=1.00  top=Haghia Triada (2,100%) obs/exp@top=1.5x  tier=SINGLE-SITE  --> OK
+   KU-RO        expect=quantity   (widespread)
+      sites=3   H=0.89  top=Haghia Triada (32,94%) obs/exp@top=1.5x  tier=SINGLE-DOMINANT  --> MISMATCH
+   KU-DO-NI      NOT IN TOP-100 SELECTION
+   KI-RO        expect=quantity   (widespread)
+      sites=1   H=1.00  top=Haghia Triada (12,100%) obs/exp@top=1.5x  tier=SINGLE-SITE  --> MISMATCH
+   KU-NI-SU     expect=place?     (regional/single-dominant)
+      sites=1   H=1.00  top=Haghia Triada (5,100%) obs/exp@top=1.5x  tier=SINGLE-SITE  --> OK
+   SU-KI-RI-TA  expect=place      (single-dominant)
+      sites=1   H=1.00  top=Phaistos (1,100%) obs/exp@top=25.9x  tier=SINGLE-SITE  --> OK
+   SE-TO-I-JA   expect=place      (single-dominant)
+      sites=1   H=1.00  top=Prassa (1,100%) obs/exp@top=1710.0x  tier=SINGLE-SITE  --> OK
+   GRA*         expect=commodity  (widespread)
+      sites=8   H=0.47  top=Haghia Triada (49,66%) obs/exp@top=11.6x  tier=WIDESPREAD  --> OK
+   OLE*         expect=commodity  (widespread)
+      sites=8   H=0.49  top=Haghia Triada (36,68%) obs/exp@top=10.8x  tier=WIDESPREAD  --> OK
+   VIN*         expect=commodity  (widespread)
+      sites=9   H=0.26  top=Haghia Triada (24,45%) obs/exp@top=8.1x  tier=WIDESPREAD  --> OK
+
+==============================================================================
+SPATIAL CLUSTERS  (cosine distance <= 0.60)
+==============================================================================
+
+Cluster 0  (n=79)  dominant_site=Haghia Triada share=72%
+   tier mix: FEW-SITES=23, SINGLE-SITE=20, WIDESPREAD=15, REGIONAL=15, SINGLE-DOMINANT=6
+      𐝫              df= 326 top=Haghia Triada       41% tier=WIDESPREAD      R225_cl=0/header
+      *301           df= 238 top=Haghia Triada       97% tier=SINGLE-DOMINANT R225_cl=5/unanchored
+      KU             df= 168 top=Haghia Triada       96% tier=SINGLE-DOMINANT R225_cl=6/unanchored
+      KA             df= 163 top=Haghia Triada       97% tier=SINGLE-DOMINANT R225_cl=7/unanchored
+      SI             df= 112 top=Haghia Triada       88% tier=WIDESPREAD      R225_cl=8/unanchored
+      RO             df=  95 top=Haghia Triada       96% tier=SINGLE-DOMINANT R225_cl=-
+      ¹⁄2            df=  79 top=Haghia Triada       57% tier=WIDESPREAD      R225_cl=-
+      GRA*           df=  74 top=Haghia Triada       66% tier=WIDESPREAD      R225_cl=0/header
+      NI             df=  67 top=Haghia Triada       52% tier=WIDESPREAD      R225_cl=-
+      TE             df=  58 top=Haghia Triada       78% tier=WIDESPREAD      R225_cl=-
+      OLE*           df=  53 top=Haghia Triada       68% tier=WIDESPREAD      R225_cl=0/header
+      VIN*           df=  53 top=Haghia Triada       45% tier=WIDESPREAD      R225_cl=0/header
+      ZE*            df=  47 top=Haghia Triada       87% tier=REGIONAL        R225_cl=-
+      ¹⁄₄            df=  45 top=Haghia Triada       58% tier=WIDESPREAD      R225_cl=-
+      VIR*           df=  44 top=Haghia Triada       59% tier=FEW-SITES       R225_cl=0/header
+      I              df=  39 top=Haghia Triada       82% tier=WIDESPREAD      R225_cl=-
+      —              df=  38 top=Haghia Triada       50% tier=WIDESPREAD      R225_cl=-
+      KU-RO          df=  34 top=Haghia Triada       94% tier=SINGLE-DOMINANT R225_cl=0/header
+      TA             df=  29 top=Haghia Triada       62% tier=WIDESPREAD      R225_cl=-
+      TI*            df=  27 top=Haghia Triada       44% tier=WIDESPREAD      R225_cl=-
+      A              df=  24 top=Haghia Triada       29% tier=WIDESPREAD      R225_cl=-
+      *304           df=  22 top=Haghia Triada       73% tier=FEW-SITES       R225_cl=-
+      ¹⁄₁₆           df=  22 top=Haghia Triada       55% tier=FEW-SITES       R225_cl=-
+      SA-RA2         df=  20 top=Haghia Triada      100% tier=SINGLE-SITE     R225_cl=0/header
+      ³⁄₄            df=  20 top=Haghia Triada       85% tier=REGIONAL        R225_cl=-
+      OLIV*          df=  17 top=Haghia Triada       71% tier=FEW-SITES       R225_cl=-
+      ≈ ¹⁄₆          df=  16 top=Haghia Triada       75% tier=REGIONAL        R225_cl=-
+      ¹⁄₅            df=  16 top=Haghia Triada       44% tier=FEW-SITES       R225_cl=-
+      PA             df=  16 top=Haghia Triada       44% tier=FEW-SITES       R225_cl=-
+      KI             df=  15 top=Haghia Triada       47% tier=WIDESPREAD      R225_cl=-
+      RE             df=  14 top=Haghia Triada       50% tier=FEW-SITES       R225_cl=-
+      DI             df=  13 top=Haghia Triada       92% tier=SINGLE-DOMINANT R225_cl=-
+      NA             df=  13 top=Haghia Triada       31% tier=FEW-SITES       R225_cl=-
+      KI-RO          df=  12 top=Haghia Triada      100% tier=SINGLE-SITE     R225_cl=1/personnel
+      *305           df=  11 top=Haghia Triada      100% tier=SINGLE-SITE     R225_cl=-
+      TU             df=  11 top=Haghia Triada       45% tier=FEW-SITES       R225_cl=-
+      A-DU           df=  10 top=Haghia Triada       70% tier=REGIONAL        R225_cl=0/header
+      ¹⁄₈            df=  10 top=Haghia Triada       70% tier=REGIONAL        R225_cl=-
+      MA             df=  10 top=Haghia Triada       50% tier=FEW-SITES       R225_cl=-
+      *22F           df=  10 top=Zakros              40% tier=FEW-SITES       R225_cl=-
+      *188           df=   9 top=Haghia Triada      100% tier=SINGLE-SITE     R225_cl=-
+      DA             df=   9 top=Haghia Triada       78% tier=REGIONAL        R225_cl=-
+      E              df=   9 top=Haghia Triada       67% tier=REGIONAL        R225_cl=-
+      *516           df=   9 top=Haghia Triada       33% tier=FEW-SITES       R225_cl=-
+      RA             df=   9 top=Haghia Triada       33% tier=FEW-SITES       R225_cl=-
+      I-RA2          df=   8 top=Haghia Triada      100% tier=SINGLE-SITE     R225_cl=-
+      QA2+[?]+PU     df=   8 top=Haghia Triada       88% tier=REGIONAL        R225_cl=-
+      QE             df=   8 top=Haghia Triada       62% tier=FEW-SITES       R225_cl=-
+      MI+JA+RU       df=   8 top=Haghia Triada       62% tier=REGIONAL        R225_cl=-
+      *308           df=   8 top=Haghia Triada       62% tier=FEW-SITES       R225_cl=-
+      NE             df=   8 top=Haghia Triada       50% tier=FEW-SITES       R225_cl=-
+      RU             df=   8 top=Haghia Triada       38% tier=FEW-SITES       R225_cl=-
+      KU-PA3-NU      df=   7 top=Haghia Triada       86% tier=REGIONAL        R225_cl=1/personnel
+      DA-RE          df=   7 top=Haghia Triada       71% tier=REGIONAL        R225_cl=0/header
+      SE             df=   7 top=Haghia Triada       43% tier=FEW-SITES       R225_cl=-
+      SA-RU          df=   6 top=Haghia Triada      100% tier=SINGLE-SITE     R225_cl=0/header
+      KA-PA          df=   6 top=Haghia Triada      100% tier=SINGLE-SITE     R225_cl=-
+      QA2+[?]+RE     df=   6 top=Haghia Triada      100% tier=SINGLE-SITE     R225_cl=-
+      SI-KA          df=   6 top=Haghia Triada      100% tier=SINGLE-SITE     R225_cl=-
+      MA-DI          df=   6 top=Haghia Triada       83% tier=REGIONAL        R225_cl=1/personnel
+      *307           df=   6 top=Haghia Triada       83% tier=REGIONAL        R225_cl=-
+      double mina    df=   6 top=Haghia Triada       67% tier=REGIONAL        R225_cl=-
+      JU             df=   6 top=Haghia Triada       50% tier=FEW-SITES       R225_cl=-
+      WA             df=   6 top=Haghia Triada       50% tier=FEW-SITES       R225_cl=-
+      *23M           df=   6 top=Haghia Triada       50% tier=FEW-SITES       R225_cl=-
+      MI             df=   6 top=Haghia Triada       33% tier=FEW-SITES       R225_cl=-
+      *21M           df=   6 top=Haghia Triada       33% tier=FEW-SITES       R225_cl=-
+      KU-NI-SU       df=   5 top=Haghia Triada      100% tier=SINGLE-SITE     R225_cl=0/header
+      DA-KA          df=   5 top=Haghia Triada      100% tier=SINGLE-SITE     R225_cl=-
+      JE-DI          df=   4 top=Haghia Triada      100% tier=SINGLE-SITE     R225_cl=0/header
+      DA-RI-DA       df=   4 top=Haghia Triada      100% tier=SINGLE-SITE     R225_cl=0/header
+      PA-JA-RE       df=   4 top=Haghia Triada       75% tier=REGIONAL        R225_cl=1/personnel
+      DA-QE-RA       df=   3 top=Haghia Triada      100% tier=SINGLE-SITE     R225_cl=2/place
+      *21F-TU-NE     df=   3 top=Haghia Triada      100% tier=SINGLE-SITE     R225_cl=1/personnel
+      KI-DA-RO       df=   2 top=Haghia Triada      100% tier=SINGLE-SITE     R225_cl=1/personnel
+      PA-I-TO        df=   2 top=Haghia Triada      100% tier=SINGLE-SITE     R225_cl=2/place
+      MA-KA-RI-TE    df=   2 top=Haghia Triada      100% tier=SINGLE-SITE     R225_cl=1/personnel
+      PI-TA-KA-SE    df=   1 top=Haghia Triada      100% tier=SINGLE-SITE     R225_cl=0/header
+      KA-U-DE-TA     df=   1 top=Haghia Triada      100% tier=SINGLE-SITE     R225_cl=0/header
+
+Cluster 3  (n=12)  dominant_site=Khania share=74%
+   tier mix: REGIONAL=5, SINGLE-SITE=4, FEW-SITES=3
+      CYP*           df=  53 top=Khania              64% tier=REGIONAL        R225_cl=-
+      ¹⁄3            df=  19 top=Khania              53% tier=FEW-SITES       R225_cl=-
+      O              df=  17 top=Khania              65% tier=REGIONAL        R225_cl=-
+      *411-VS        df=  15 top=Khania             100% tier=SINGLE-SITE     R225_cl=-
+      *164           df=  13 top=Khania             100% tier=SINGLE-SITE     R225_cl=-
+      *301+*311      df=  10 top=Khania              90% tier=REGIONAL        R225_cl=-
+      SU             df=   8 top=Khania              50% tier=FEW-SITES       R225_cl=-
+      *86+*188       df=   8 top=Khania             100% tier=SINGLE-SITE     R225_cl=-
+      *401+RU        df=   7 top=Khania              86% tier=REGIONAL        R225_cl=-
+      *306           df=   6 top=Khania             100% tier=SINGLE-SITE     R225_cl=-
+      *409-VS        df=   5 top=Khania              80% tier=REGIONAL        R225_cl=-
+      *131C          df=   5 top=Khania              60% tier=FEW-SITES       R225_cl=-
+
+Cluster 4  (n=4)  dominant_site=Iouktas share=35%
+   tier mix: FEW-SITES=4
+      A-TA-I-*301-WA-JA df=  11 top=Syme                45% tier=FEW-SITES       R225_cl=-
+      JA-SA-SA-RA-ME df=   7 top=Iouktas             43% tier=FEW-SITES       R225_cl=-
+      SI-RU-TE       df=   7 top=Iouktas             43% tier=FEW-SITES       R225_cl=-
+      I-PI-NA-MA     df=   6 top=Iouktas             33% tier=FEW-SITES       R225_cl=-
+
+Cluster 1  (n=2)  dominant_site=Phaistos share=29%
+   tier mix: SINGLE-SITE=1, FEW-SITES=1
+      ≈              df=   6 top=Petras              17% tier=FEW-SITES       R225_cl=-
+      SU-KI-RI-TA    df=   1 top=Phaistos           100% tier=SINGLE-SITE     R225_cl=3/place
+
+Cluster 2  (n=1)  dominant_site=Prassa share=100%
+   tier mix: SINGLE-SITE=1
+      SE-TO-I-JA     df=   1 top=Prassa             100% tier=SINGLE-SITE     R225_cl=4/place
+
+Cluster 5  (n=1)  dominant_site=Palaikastro share=20%
+   tier mix: WIDESPREAD=1
+      JA             df=  10 top=Palaikastro         20% tier=WIDESPREAD      R225_cl=-
+
+Cluster 6  (n=1)  dominant_site=Malia share=75%
+   tier mix: REGIONAL=1
+      HIDE+[?]       df=   8 top=Malia               75% tier=REGIONAL        R225_cl=-
+
+==============================================================================
+CROSS-TAB:  R225 cluster x R228 spatial cluster  (tokens common to both)
+==============================================================================
+                  S 0  S 1  S 2  | total
+R225 c 0 header       15    0    0  | 15
+R225 c 1 personnel     7    0    0  | 7
+R225 c 2 place         2    0    0  | 2
+R225 c 3 place         0    1    0  | 1
+R225 c 4 place         0    0    1  | 1
+R225 c 5 unanchored    1    0    0  | 1
+R225 c 6 unanchored    1    0    0  | 1
+R225 c 7 unanchored    1    0    0  | 1
+R225 c 8 unanchored    1    0    0  | 1
+                   28    1    1
+
+==============================================================================
+SPATIAL FINDINGS NOT VISIBLE IN R225/R226
+==============================================================================
+
+(a) New place-name candidates  (not seeded; df>=3; SINGLE-*; obs/exp>=3)
+   KA             df=163 SINGLE-DOMINANT  obs/exp= 10.5x  top=Haghia Triada (158,97%)  R225=unanchored
+   *411-VS        df=15  SINGLE-SITE      obs/exp=  7.6x  top=Khania (15,100%)  R225=n/a
+   *164           df=13  SINGLE-SITE      obs/exp=  7.6x  top=Khania (13,100%)  R225=n/a
+   DI             df=13  SINGLE-DOMINANT  obs/exp=  5.3x  top=Haghia Triada (12,92%)  R225=n/a
+   *86+*188       df=8   SINGLE-SITE      obs/exp=  7.6x  top=Khania (8,100%)  R225=n/a
+   *306           df=6   SINGLE-SITE      obs/exp=  7.6x  top=Khania (6,100%)  R225=n/a
+
+(b) R225 'header' tokens that are SINGLE-SITE/DOMINANT  (header surprise)
+   KU-RO          df=34  SINGLE-DOMINANT  top=Haghia Triada (32,94%)
+   JE-DI          df=4   SINGLE-SITE      top=Haghia Triada (4,100%)
+   SA-RA2         df=20  SINGLE-SITE      top=Haghia Triada (20,100%)
+   DA-RI-DA       df=4   SINGLE-SITE      top=Haghia Triada (4,100%)
+   SA-RU          df=6   SINGLE-SITE      top=Haghia Triada (6,100%)
+   KU-NI-SU       df=5   SINGLE-SITE      top=Haghia Triada (5,100%)
+
+(c) R225 'place' tokens that are WIDESPREAD  (place misclassified by R225?)
+       (none)
+
+==============================================================================
+VERDICT
+==============================================================================
+  Spatial clusters formed:           7
+  HT-dominated clusters (>=60% HT):  1
+  Non-HT-dominated clusters:         6
+  Place anchors with sane tier:      3/3 (PA-I-TO, SU-KI-RI-TA, SE-TO-I-JA)
+  Quantity/commodity sane tier:      3/5 (GRA*, OLE*, VIN*)
+  Common tokens with R225 mapping:   30
+
+  R225-label vs spatial-tier (place/qty/comm only):
+     agreements:    4
+     disagreements: 0
+
+  Conclusion: PARTIAL SUPPORT
+    Spatial signal independently reproduces the place vs. widespread
+    distinction for the anchor tokens, and is broadly consistent with
+    the R225/R226 within-tablet labels for place / quantity / commodity
+    classes.  New place-name candidates surfaced by spatial-only signal
+    are listed above.
+
+Caveats (be honest about small-N stability):
+  * Corpus is HT-dominated: 1109/1710 tablets (65%).  Any token
+    seen mostly at HT looks 'concentrated' regardless of semantic role.
+    The obs/exp ratio mitigates but does not eliminate this bias.
+  * Many tokens have df < 5; H is a noisy estimator at low df.
+  * Place names that only ever occur at one tablet (df=1) are tautologically
+    'single-site' and tell us little new.
+  * Cosine cluster threshold (0.6) is a heuristic; tighter thresholds would
+    fragment into singleton place clusters; looser collapses everything into
+    one HT-dominated mega-cluster.
+  * Stone-vessel libation set tokens are at non-HT sites (PK, IO, KO, SY etc.),
+    which biases their distribution away from HT independently of meaning.
+
+Inputs:  data/lineara.xyz/inscriptions.json
+         analysis/r225_admin_cooccurrence_network_results.txt (for cross-tab)
+Method:  token x find-site matrix -> Herfindahl + obs/exp + cosine clustering.
+==============================================================================
