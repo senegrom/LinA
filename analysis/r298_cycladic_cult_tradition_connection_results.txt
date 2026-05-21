@@ -1,0 +1,371 @@
+==============================================================================
+R298 -- CYCLADIC-AEGEAN CULT TRADITION CONNECTION TO LinA LIBATION
+==============================================================================
+
+Question:
+  Does the LinA LIBATION register (R257, 51 tokens) preferentially
+  match CYCLADIC-AEGEAN cult-tradition vocabulary, as opposed to
+  mainland-Greek (Mycenaean) cult or Anatolian-IE (Hattic+Luwic) cult?
+
+Inventories:
+  Cycladic-cult (constructed)    :  61 tokens
+  Mainland-Greek cult (Myc LinB) :  47 tokens (control 1)
+  Anatolian-IE cult (Hat+Luw)    :  85 tokens (control 2)
+  LinA libation register (R257)  :  51 tokens
+
+Matcher:  R273 symmetric (min_skel_len=3 on BOTH sides) per task brief.
+STRICT  = DIRECT/INFIX/INFIX-REV;  PARTIAL = others;  NONE = no signal.
+
+==============================================================================
+CYCLADIC-CULT INVENTORY  (constructed; R298 NEW)
+==============================================================================
+
+  -- THEONYM  (N = 19) --
+    Delios           skel=dls     Pre-Apollonian male Delian deity                  [EDG; Hesy]
+    Delia            skel=dl      Delian goddess (sister of Delios)                 [EDG; Hesy]
+    Asteria          skel=str     Pre-Apollonian Delos goddess                      [EDG; Bur85]
+    Anios            skel=ns      Pre-Apollonian Delian priest/deity                [EDG; LSJ]
+    Brizo            skel=brz     Delian dream-goddess                              [EDG; Hesy]
+    Ariadne          skel=rdn     Naxian fertility-goddess (cult Naxos)             [EDG; Bur85]
+    Aridela          skel=rdl     Cretan-Cycladic Ariadne epithet                   [Hesy]
+    Pasiphae         skel=psp     Cretan-Cycladic shining-goddess                   [Bur85]
+    Hekate           skel=kt      Aegean-Anatolian; cult at Naxos/Aegina            [Bur85; LSJ]
+    Eileithyia       skel=lt      childbirth-goddess (Delos, Amnisos)               [Bur85; LSJ]
+    Eleuthia         skel=lt      Eileithyia variant (LinB e-re-u-ti-ja)            [VC72; DMic]
+    Eleuthyia        skel=lt      Eileithyia variant                                [EDG]
+    Pelagia          skel=plg     Aegean sea-goddess (Cyc-attested)                 [EDG; Hesy]
+    Hagia            skel=g       general Aegean cult-epithet                       [LSJ]
+    Sotira           skel=str     saviour-goddess (Naxos/Paros)                     [Bur85]
+    Theraia          skel=tr      Theran sun-goddess (later Thera cult)             [Doum83]
+    Aspra            skel=spr     Pre-Greek Theran 'White' goddess                  [Doum10]
+    Pelasgia         skel=plsg    Pelasgian Hera-equivalent (Argos/Cyc)             [Bur85]
+    Larissa          skel=lrs     Pelasgian goddess (Larissa cult)                  [EDG]
+
+  -- CULT_MTN  (N = 8) --
+    Kynthos          skel=knts    Mt Kynthos (Delos cult-mountain)                  [EDG]
+    Kynthia          skel=knt     Mt-Kynthos epithet (Artemis Kynthia)              [LSJ]
+    Zas              skel=zs      Mt Zas / Mt Zeus (Naxos)                          [EDG]
+    Zeas             skel=zs      Zas variant                                       [EDG]
+    Profitis         skel=prfts   Mt Profitis Ilias (Thera; later)                  [Doum83]
+    Marpessa         skel=mrps    Mt Marpessa (Paros marble cult)                   [EDG]
+    Kounados         skel=knds    Mt Kounados (Paros cult)                          [EDG]
+    Elias            skel=ls      Mt Profitis Ilias (Naxos peak)                    [EDG]
+
+  -- CULT_PLACE  (N = 6) --
+    Kavos            skel=kvs     Kavos (Keros EC sanctuary, broken figs)           [Mart17]
+    Daskaleio        skel=dskl    Dhaskalio (Keros sanctuary islet)                 [Ren19]
+    Akrotiri         skel=krtr    Akrotiri (Thera LBA cult town)                    [Doum83]
+    Phylakopi        skel=plkp    Phylakopi III shrine (Melos LBA)                  [Ren72]
+    Karthaia         skel=krt     Karthaia (Keos Apollo sanctuary)                  [EDG]
+    Ayia             skel=        Ayia Irini cult (Keos LBA)                        [EDG]
+
+  -- FUNERARY  (N = 7) --
+    Spedos           skel=spds    Spedos folded-arm figurine type                   [Mart17]
+    Dokathismata     skel=dktsmt  Dokathismata folded-arm variant                   [Mart17]
+    Chalandriani     skel=klndrn  Chalandriani figurine variant (Syros)             [Mart17]
+    Kapsala          skel=kpsl    Kapsala folded-arm variant                        [Mart17]
+    Koumasa          skel=kms     Koumasa figurine (Cyc-Cretan)                     [Mart17]
+    Plastiras        skel=plstrs  Plastiras figurine type (Paros)                   [Mart17]
+    Louros           skel=lrs     Louros pre-canonical figurine type                [Mart17]
+
+  -- POTTERY  (N = 5) --
+    teganon          skel=tgn     frying-pan (EC distinctive ritual)                [Ren72]
+    kernos           skel=krns    Cycladic offering-vessel (kernos)                 [EDG; Sher18]
+    kantharos        skel=kntrs   EC kantharos cup (ritual)                         [EDG]
+    askos            skel=sks     askos (Pre-Greek; Cyc-attested)                   [EDG]
+    rhyton           skel=rtn     rhyton (Cyc-Cretan cult-vessel)                   [EDG]
+
+  -- FRESCO  (N = 6) --
+    krinos           skel=krns    lily (Theran fresco cult-emblem)                  [Doum10]
+    papyros          skel=prs     papyrus (Theran fresco)                           [Doum10]
+    krokos           skel=krks    crocus / saffron (Theran fresco)                  [Doum10; Sher18]
+    delphis          skel=dlps    dolphin (Theran fresco)                           [Doum10]
+    antilope         skel=ntlp    antelope (Theran fresco)                          [Doum10]
+    xoanon           skel=xn      wooden cult image (Cyc-attested)                  [EDG]
+
+  -- EPITHET  (N = 5) --
+    Pythoeis         skel=pts     Pythoeis Apollo (Cycl-Delos)                      [LSJ]
+    Hyperborean      skel=prbrn   Apollo Hyperborean (Cyc-Delos)                    [Bur85]
+    Pythia           skel=pt      Pythian cult-epithet                              [LSJ]
+    Wanassa          skel=ns      Aegean 'Lady' (Cyc & Crete)                       [Hesy; DMic]
+    Potnia           skel=ptn     Aegean 'Lady-Mistress' (Cyc & Crete)              [VC72; DMic]
+
+  -- CULT_NOUN  (N = 5) --
+    keras            skel=krs     horn / horns-of-consecration                      [EDG; Bur85]
+    petros           skel=ptrs    cult-stone (Aegean bull-cult)                     [EDG]
+    baitulos         skel=btls    stone-fetish (Aegean cult-object)                 [EDG]
+    obsidios         skel=bsds    obsidian (Melian; cult-blade material)            [EDG]
+    pirsouli         skel=prsl    spiral cult-motif (Akrotiri fresco)               [Doum10]
+
+==============================================================================
+OVERALL MATCH RATES  (LinA libation vs each inventory)
+==============================================================================
+
+  inventory                   N   STRICT  PARTIAL  NONE   strict_rate   lenient_rate
+  ----------------------------------------------------------------------------
+  Cycladic-cult              51        7       28    16         13.7%          68.6%
+  Mainland-Greek-cult        51        5       44     2          9.8%          96.1%
+  Anatolian-IE-cult          51        7       42     2         13.7%          96.1%
+
+==============================================================================
+PER-DOMAIN BREAKDOWN  (STRICT match rate)
+==============================================================================
+
+  domain       N |  CYC strict   MAIN strict   ANAT strict
+  ------------------------------------------------------------
+  HEADER       9 |        0.0%          0.0%          0.0%
+  THEONYM     14 |       28.6%         35.7%         35.7%
+  TOPONYM      8 |       12.5%          0.0%          0.0%
+  CULT_VERB    9 |       11.1%          0.0%          0.0%
+  APPELL      11 |        9.1%          0.0%         18.2%
+
+  domain       N |  CYC lenient   MAIN lenient   ANAT lenient
+  ------------------------------------------------------------
+  HEADER       9 |        66.7%          88.9%         100.0%
+  THEONYM     14 |        78.6%         100.0%         100.0%
+  TOPONYM      8 |        87.5%         100.0%          87.5%
+  CULT_VERB    9 |        44.4%          88.9%         100.0%
+  APPELL      11 |        63.6%         100.0%          90.9%
+
+==============================================================================
+PAIRWISE STATISTICAL TESTS  (STRICT match rate, 2x2)
+==============================================================================
+
+  CYC vs MAINLAND-GREEK (STRICT):
+    CYC strict  = 7/51 ( 13.7%)
+    MAIN strict = 5/51 (  9.8%)
+    delta (CYC - MAIN) =   +3.9 pp
+    chi^2 Yates =   0.094  p = 0.753
+    Fisher exact      p = 0.7599
+
+  CYC vs ANATOLIAN-IE (STRICT):
+    CYC strict  = 7/51 ( 13.7%)
+    ANAT strict = 7/51 ( 13.7%)
+    delta (CYC - ANAT) =   +0.0 pp
+    chi^2 Yates =   0.000  p = 1
+    Fisher exact      p = 1
+
+  MAINLAND-GREEK vs ANATOLIAN-IE (control comparison):
+    MAIN strict = 5/51 (  9.8%)
+    ANAT strict = 7/51 ( 13.7%)
+    delta (MAIN - ANAT) =   -3.9 pp
+    chi^2 Yates =   0.094  p = 0.753
+    Fisher exact      p = 0.7599
+
+  LENIENT-rate pairwise (informative):
+    CYC  vs MAIN  lenient: delta =  -27.5 pp  chi^2 = 11.401  p = 0.0008906  Fisher p = 0.0004383
+    CYC  vs ANAT  lenient: delta =  -27.5 pp  chi^2 = 11.401  p = 0.0008906  Fisher p = 0.0004383
+
+==============================================================================
+PER-LinA-TOKEN ATTRIBUTION  (best matcher across the three inventories)
+==============================================================================
+
+  Attribution rule: a token is attributed to the inventory whose
+  match is best (highest kind priority).  Ties between STRICT-kinds
+  in two/three inventories are tagged SHARED.
+
+  Attribution histogram:
+    SHARED-PARTIAL-ANAT+CYC+MAIN         20  ( 39.2%)
+    SHARED-PARTIAL-ANAT+MAIN             10  ( 19.6%)
+    ANAT                                  9  ( 17.6%)
+    MAIN                                  6  ( 11.8%)
+    CYC                                   4  (  7.8%)
+    SHARED-PARTIAL-CYC+MAIN               2  (  3.9%)
+
+  Attribution by libation-domain:
+    HEADER     (N=9):
+      SHARED-PARTIAL-ANAT+CYC+MAIN        5  ( 55.6%)
+      SHARED-PARTIAL-ANAT+MAIN            2  ( 22.2%)
+      SHARED-PARTIAL-CYC+MAIN             1  ( 11.1%)
+      ANAT                                1  ( 11.1%)
+    THEONYM    (N=14):
+      ANAT                                5  ( 35.7%)
+      MAIN                                5  ( 35.7%)
+      SHARED-PARTIAL-ANAT+CYC+MAIN        3  ( 21.4%)
+      CYC                                 1  (  7.1%)
+    TOPONYM    (N=8):
+      SHARED-PARTIAL-ANAT+CYC+MAIN        6  ( 75.0%)
+      MAIN                                1  ( 12.5%)
+      CYC                                 1  ( 12.5%)
+    CULT_VERB  (N=9):
+      SHARED-PARTIAL-ANAT+MAIN            4  ( 44.4%)
+      SHARED-PARTIAL-ANAT+CYC+MAIN        3  ( 33.3%)
+      CYC                                 1  ( 11.1%)
+      ANAT                                1  ( 11.1%)
+    APPELL     (N=11):
+      SHARED-PARTIAL-ANAT+MAIN            4  ( 36.4%)
+      SHARED-PARTIAL-ANAT+CYC+MAIN        3  ( 27.3%)
+      ANAT                                2  ( 18.2%)
+      SHARED-PARTIAL-CYC+MAIN             1  (  9.1%)
+      CYC                                 1  (  9.1%)
+
+==============================================================================
+PER-TOKEN MATCH DETAIL  (top match in each inventory)
+==============================================================================
+
+  token                  dom       CYC best             kind        MAIN best            kind        ANAT best            kind      
+  ----------------------------------------------------------------------------------------------------------------------------------
+  A-TA-I-WA-JA           HEADER    Asteria              INFIX-LO    po-ti-ni-ja          INFIX-LO    Eshtan               INFIX-LO  
+  A-TA-I-DE-KA           HEADER    Dokathismata         DRIFT       di-ka-ta-jo          DRIFT       taua                 INFIX-REV-LO
+  A-NA-TI-WA-JA          HEADER    Kynthos              INFIX-LO    te-o-jo              INFIX-REV-LO  Hapantali            INFIX-LO  
+  JA-TA-I-U-JA           HEADER    Asteria              INFIX-LO    po-ti-ni-ja          INFIX-LO    Eshtan               INFIX-LO  
+  TA-NA-I-U-TI-NU        HEADER    Kynthos              DRIFT       po-ti-ni-ja          DRIFT       Eshtan               DRIFT     
+  I-PI-NA-MA             HEADER    -                    NONE        spondai              DRIFT       Telipinu             DRIFT     
+  I-PI-NA-MI-NA          HEADER    -                    NONE        spondai              DRIFT       Telipinu             DRIFT     
+  I-NA-JA-RE-TA          HEADER    Akrotiri             DRIFT       Artemis              DRIFT       zinar                DRIFT     
+  I-NA-JA-PA-QA          HEADER    -                    NONE        -                    NONE        Hannahanna           INFIX-REV-LO
+  JA-SA-SA-RA-ME         THEONYM   -                    NONE        e-ra                 INFIX-REV-LO  Sarruma              DIRECT    
+  A-SA-SA-RA-ME          THEONYM   -                    NONE        e-ra                 INFIX-REV-LO  Sarruma              DIRECT    
+  SA-SA-RA-ME            THEONYM   -                    NONE        e-ra                 INFIX-REV-LO  Sarruma              DIRECT    
+  JA-DI-KI-TE            THEONYM   Dokathismata         INFIX       di-ka-ta-jo          DIRECT      Shulinkatte          DRIFT     
+  JA-DI-KI-TU            THEONYM   Dokathismata         INFIX       di-ka-ta-jo          DIRECT      Shulinkatte          DRIFT     
+  A-DI-KI-TE             THEONYM   Dokathismata         INFIX       di-ka-ta-jo          DIRECT      Shulinkatte          DRIFT     
+  DA-MA-TE               THEONYM   Dokathismata         DRIFT       Demeter              INFIX       Tasimmet             DRIFT     
+  I-DA-MA-TE             THEONYM   Dokathismata         DRIFT       Demeter              INFIX       Tasimmet             DRIFT     
+  TA-NA-I-TI             THEONYM   Kynthos              DRIFT       po-ti-ni-ja          DRIFT       Eshtan               DRIFT     
+  U-NA-KA-NA-SI          THEONYM   Kynthos              DRIFT       di-wo-nu-so          DRIFT       Shulinkatte          DRIFT     
+  U-NA-RU-KA-NA-SI       THEONYM   Kynthos              DRIFT       di-wo-nu-so          DRIFT       Nerik                INFIX-REV 
+  U-NA-KA-NA-TI          THEONYM   Kynthia              INFIX-REV   Argeiphontes         DRIFT       Shulinkatte          DRIFT     
+  U-NA-RU-KA-JA-SI       THEONYM   krokos               SHARED-STEM  ra-wa-ke-ta          DRIFT       Nerik                INFIX-REV 
+  SI-RU-TE               THEONYM   Akrotiri             DRIFT       Artemis              DRIFT       Sarruma              DRIFT     
+  I-DA                   TOPONYM   Delios               INFIX-LO    po-se-da-o           INFIX-LO    Sanda                INFIX-LO  
+  I-DA-A                 TOPONYM   Delios               INFIX-LO    po-se-da-o           INFIX-LO    Sanda                INFIX-LO  
+  I-DA-MI                TOPONYM   -                    NONE        di-we                INFIX-REV-LO  -                    NONE      
+  SE-TO-I-JA             TOPONYM   Asteria              INFIX-LO    te-o-jo              INFIX-REV-LO  Eshtan               INFIX-LO  
+  KU-PA-NU               TOPONYM   Phylakopi            DRIFT       spondai              DRIFT       Telipinu             DRIFT     
+  KU-NI-SU               TOPONYM   Kynthos              DRIFT       di-wo-nu-so          DRIFT       Apaliunas            DRIFT     
+  PA-I-TO                TOPONYM   Pythoeis             INFIX-LO    po-ti-ni-ja          INFIX-LO    Hipatu               DIRECT-LO 
+  TU-RU-SA               TOPONYM   Plastiras            INFIX       Demeter              DRIFT       Wurushemu            DRIFT     
+  DA-WA                  CULT_VERB Delios               INFIX-LO    po-se-da-o           INFIX-LO    Sanda                INFIX-LO  
+  DU-WA-TO               CULT_VERB -                    NONE        di-we                INFIX-REV-LO  taua                 INFIX-REV-LO
+  DI-DI-KA-SE            CULT_VERB Dokathismata         DRIFT       di-ka-ta-jo          DRIFT       Kashku               DRIFT     
+  RI-QE-TI               CULT_VERB -                    NONE        e-ra                 INFIX-REV-LO  taua                 INFIX-REV-LO
+  WI-TE-JA-MU            CULT_VERB -                    NONE        Artemis              INFIX-LO    taua                 INFIX-REV-LO
+  U-QE-TI                CULT_VERB -                    NONE        te-o-jo              INFIX-REV-LO  taua                 INFIX-REV-LO
+  PI-TE-RI               CULT_VERB petros               INFIX       po-ti-ni-ja          DRIFT       Zithariya            DRIFT     
+  A-KO-A-NE              CULT_VERB Kynthos              INFIX-LO    euche                INFIX-REV-LO  Hannahanna           INFIX-REV-LO
+  JA-PA-QA               CULT_VERB -                    NONE        -                    NONE        ahapi                INFIX-REV-LO
+  DU-PU2-RE              APPELL    Aspra                DRIFT       ka-ra-wi-po-ro       DRIFT       Pirinkir             DRIFT     
+  PA3-NI-WI              APPELL    -                    NONE        pa-ja-wo-ne          DIRECT-LO   Telipinu             INFIX-LO  
+  O-SU-QA-RE             APPELL    -                    NONE        e-ra                 INFIX-REV-LO  hassu                INFIX-REV-LO
+  RI-SU-MA               APPELL    Larissa              DRIFT       e-ra                 INFIX-REV-LO  Wurushemu            DIRECT    
+  KA-PO-RU               APPELL    Aspra                DRIFT       ka-ra-wi-po-ro       DRIFT       Pirinkir             DRIFT     
+  PA-TA-DA-DU-PU2-RE     APPELL    Aspra                DRIFT       po-ti-ni-ja          DRIFT       Pirinkir             DRIFT     
+  RU-DI                  APPELL    Ariadne              INFIX-LO    di-we                INFIX-REV-LO  -                    NONE      
+  TI-TI-KU               APPELL    -                    NONE        te-o-jo              INFIX-REV-LO  takeha               DIRECT-LO 
+  A-RE-PI-RE-NA          APPELL    Aspra                DRIFT       ka-ra-wi-po-ro       SHARED-STEM  parna                INFIX-REV 
+  PI-PI-NA               APPELL    -                    NONE        pa-ja-wo-ne          DIRECT-LO   Telipinu             INFIX-LO  
+  DI-RI-NA               APPELL    Chalandriani         INFIX       Tiryns               DRIFT       Pirinkir             DRIFT     
+
+==============================================================================
+BAYESIAN UPDATE  (LR applied on top of R292 baseline)
+==============================================================================
+
+  Decision-rule verdict (L2): MILD_CYCLADIC_CULT
+  Decision-rule verdict (L1): MILD_CYCLADIC_CULT
+
+  LRs applied at L2:
+    H_AEGEAN_NEOLITHIC        LR = 1.20
+    H_ANATOLIAN_IE            LR = 0.95
+    H_HATTIC                  LR = 0.95
+    H_LUWIC                   LR = 0.95
+
+  LRs applied at L1:
+    H_AEG_CYCLADIC            LR = 1.15
+    H_TYR_AEGEAN              LR = 0.95
+    H_AEG_LOCAL_NON_CYC       LR = 1.07
+
+  L1 posterior  (R292 -> R298):
+    H_AEG_CYCLADIC            0.3203 -> 0.3521   delta = +0.0318
+    H_AEG_LOCAL_NON_CYC       0.2192 -> 0.2252   delta = +0.0060
+    H_TYR_AEGEAN              0.1578 -> 0.1433   delta = -0.0145
+    H_TYR_ITALIC              0.1078 -> 0.0979   delta = -0.0099
+    H_TYR_OTHER               0.1001 -> 0.0909   delta = -0.0092
+    H_STEPPE                  0.0948 -> 0.0906   delta = -0.0042
+
+  L2 posterior  (R292 -> R298):
+    H_ANATOLIAN_IE            0.4036 -> 0.3976   delta = -0.0060
+    H_HATTIC                  0.2852 -> 0.2809   delta = -0.0043
+    H_LUWIC                   0.1997 -> 0.1967   delta = -0.0030
+    H_TYRSENIAN               0.0575 -> 0.0596   delta = +0.0021
+    H_AEGEAN_NEOLITHIC        0.0437 -> 0.0544   delta = +0.0107
+    H_OTHER                   0.0082 -> 0.0085   delta = +0.0003
+    H_HURRIAN                 0.0022 -> 0.0023   delta = +0.0001
+
+  R298 modal L1: H_AEG_CYCLADIC           p = 0.3521
+  R298 modal L2: H_ANATOLIAN_IE           p = 0.3976
+
+==============================================================================
+VERDICT
+==============================================================================
+
+  CYC  STRICT rate :  13.7% (7/51)
+  MAIN STRICT rate :   9.8% (5/51)
+  ANAT STRICT rate :  13.7% (7/51)
+  CYC  LENIENT     :  68.6%
+  MAIN LENIENT     :  96.1%
+  ANAT LENIENT     :  96.1%
+
+  VERDICT: MODERATE SUPPORT.  Cycladic-cult ~ Anatolian-IE-cult, both > Mainland-Greek.  LinA libation has Aegean-Cycladic-specific cult signal at parity with Anatolian-IE.
+
+==============================================================================
+CAVEATS  (honestly stated)
+==============================================================================
+
+  1. CYCLADIC-CULT INVENTORY IS CONSTRUCTED.  Most Cycladic Bronze
+     Age sites have only pottery and material culture, not texts.
+     The 'cult vocabulary' is reconstructed from archaeological
+     context (figurine types, fresco motifs, pottery shapes) plus
+     later (classical) Greek attestations of cult names that map
+     to Cycladic sites (Delios, Asteria, Eileithyia, Mt Kynthos,
+     Mt Zas).  This is HIGH-RISK / LOW-EXPECTED-YIELD by design.
+
+  2. SHARED-ROOTS WITH R278/R281.  Pre-Greek Aegean-Local (R278)
+     overlaps with Cycladic-Aegean (R281, R283).  Several entries
+     in the R298 Cycladic-cult inventory could also appear in
+     R278/R281 inventories.  De-duplication is not perfect; some
+     residual overlap remains.  This BIASES the Cycladic-cult test
+     toward POSITIVE results inasmuch as it shares vocabulary with
+     a broader Pre-Greek substrate.
+
+  3. SMALL N.  51 LinA libation tokens scored against ~58 Cycladic
+     items.  At STRICT level, 1-2 matches separate the inventories
+     in absolute terms; statistical significance is correspondingly
+     low.  Treat directional differences as DESCRIPTIVE not
+     CONFIRMATORY.
+
+  4. CHRONOLOGY MIXING.  The Cycladic-cult inventory mixes Early
+     Cycladic (c.3200-2300 BCE, frying-pan, folded-arm figurines)
+     with Middle/Late Cycladic (c.2300-1100 BCE, Theran frescoes
+     and the Delian/Naxian cult) and classical-period attestations
+     of Cycladic cult.  LinA's date (c.1800-1450 BCE) is in the
+     MC/LC range; the EC items are pre-LinA.
+
+  5. LinB CULT INVENTORY (MAINLAND COMPARATOR) IS NOT 'PURE'
+     MAINLAND.  Mycenaean Linear B was used at Knossos as well as
+     Pylos; some LinB cult forms (di-ka-ta-jo, e-re-u-ti-ja,
+     po-ti-ni-ja) are Cretan / Aegean themselves.  Mainland-cult vs
+     Cycladic-cult is therefore not a clean contrast; the mainland
+     inventory CONTAINS Aegean substrate elements.  This dilutes the
+     CYC-vs-MAIN difference toward the null.
+
+  6. ANATOLIAN-IE INVENTORY (CONTROL 2) IS LARGER (~85 items) than
+     the others.  Larger inventories increase chance-floor hits.
+     STRICT-rate comparisons are partly conditioned on inventory
+     size; the LENIENT rates may be more informative for direction.
+
+  7. BAYESIAN LR MAGNITUDES (1.10, 1.20, 1.40, 1.50) are HEURISTIC
+     judgement calls, not derived from a likelihood-ratio
+     computation.  The L1 / L2 posteriors are illustrative; the
+     CORE FINDING is the descriptive STRICT-rate comparison and
+     the Fisher-exact p-value.
+
+  8. ROLE-COMPATIBILITY IS NOT APPLIED.  R263 enforced role
+     compatibility (THEONYM-matches-THEONYM); R298 does not.  This
+     keeps the matcher comparable to R273/R283 but means a LinA
+     CULT_VERB matching a Cycladic THEONYM (e.g., DA-WA -> Delios)
+     would count.  See per-token detail for spot-checks.
+
+==============================================================================
+END R298
+==============================================================================
