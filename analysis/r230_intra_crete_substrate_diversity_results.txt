@@ -1,0 +1,244 @@
+==============================================================================
+R230  INTRA-CRETE SUBSTRATE-DIVERSITY MAP
+==============================================================================
+
+Generated: 2026-05-21T02:08:11
+Inputs   : lineara.xyz/inscriptions.json (1721 records)
+           Substrate cognate set: R158-STRICT (phon>=0.65) + R209.
+
+Total tablets in JSON         : 1718
+  Crete-only tablets          : 1673
+  Off-island tablets          : 45
+  Distinct Cretan find-sites  : 41
+
+------------------------------------------------------------------------------
+A.  Cretan find-site tablet inventory (top-25)
+------------------------------------------------------------------------------
+  rank  site                       tablets   share
+     1  Haghia Triada                 1110   66.3%
+     2  Khania                         226   13.5%
+     3  Phaistos                        66    3.9%
+     4  Knossos                         59    3.5%
+     5  Zakros                          53    3.2%
+     6  Palaikastro                     25    1.5%
+     7  Malia                           22    1.3%
+     8  Iouktas                         16    1.0%
+     9  Arkalochori                     15    0.9%
+    10  Petras                          12    0.7%
+    11  Syme                            12    0.7%
+    12  Tylissos                         6    0.4%
+    13  Gournia                          5    0.3%
+    14  Crete                            4    0.2%
+    15  Pyrgos                           4    0.2%
+    16  Apodoulou                        3    0.2%
+    17  Mokhilos                         3    0.2%
+    18  Psykhro                          3    0.2%
+    19  Vrysinas                         3    0.2%
+    20  Kophinas                         2    0.1%
+    21  Larani                           2    0.1%
+    22  Poros Herakleiou                 2    0.1%
+    23  Zominthos                        2    0.1%
+    24  Armenoi                          1    0.1%
+    25  Fourni                           1    0.1%
+
+  Top-15 chosen for diversity table:
+     1. Haghia Triada             n=1110
+     2. Khania                    n=226
+     3. Knossos                   n=59
+     4. Phaistos                  n=66
+     5. Zakros                    n=53
+     6. Palaikastro               n=25
+     7. Iouktas                   n=16
+     8. Petras                    n=12
+     9. Apodoulou                 n=3
+    10. Kophinas                  n=2
+    11. Psykhro                   n=3
+    12. Troullos                  n=1
+    13. Tylissos                  n=6
+    14. Malia                     n=22
+    15. Arkalochori               n=15
+
+------------------------------------------------------------------------------
+B.  Per-site substrate-cognate DENSITY  (count / tablet, %)
+------------------------------------------------------------------------------
+    Density = sum(cognate-doc-frequency) / tablet-count, in %.
+    NB at sites with few tablets the density is noisy.
+
+  site                      n  Pre-Greek     Hattic    Hittite   Sumerian     Luwian  Cypriot/CM
+  ----------------------------------------------------------------------------------------------
+  Haghia Triada          1110       0.6%      14.4%       0.0%       0.4%       0.0%       0.5%
+  Khania                  226       0.9%       0.9%       0.0%       0.0%       0.4%       0.4%
+  Knossos                  59       0.0%       3.4%       1.7%       0.0%       0.0%       0.0%
+  Phaistos                 66       0.0%       0.0%       0.0%       0.0%       0.0%       1.5%
+  Zakros                   53       3.8%       0.0%       0.0%       0.0%       0.0%       0.0%
+  Palaikastro              25       8.0%      28.0%       0.0%       4.0%       4.0%       4.0%
+  Iouktas                  16       6.2%      56.2%      18.8%       0.0%      18.8%       0.0%
+  Petras                   12       0.0%       0.0%       0.0%       0.0%       0.0%       0.0%
+  Apodoulou                 3       0.0%       0.0%       0.0%       0.0%       0.0%       0.0%
+  Kophinas                  2       0.0%      50.0%      50.0%       0.0%      50.0%       0.0%
+  Psykhro                   3       0.0%      33.3%       0.0%       0.0%       0.0%       0.0%
+  Troullos                  1       0.0%     200.0%     100.0%       0.0%     100.0%       0.0%
+  Tylissos                  6      16.7%       0.0%       0.0%       0.0%       0.0%       0.0%
+  Malia                    22       0.0%       0.0%       0.0%       0.0%       0.0%       0.0%
+  Arkalochori              15      13.3%       0.0%       0.0%       0.0%       0.0%       0.0%
+  ----------------------------------------------------------------------------------------------
+  CRETE corpus mean      1673       1.1%      11.1%       0.5%       0.4%       0.7%       0.5%
+
+------------------------------------------------------------------------------
+C.  Raw cognate counts (document-frequency, count once per tablet)
+------------------------------------------------------------------------------
+  site                      n  Pre-Greek     Hattic    Hittite   Sumerian     Luwian  Cypriot/CM
+  ----------------------------------------------------------------------------------------------
+  Haghia Triada          1110          7        160          0          4          0          5
+  Khania                  226          2          2          0          0          1          1
+  Knossos                  59          0          2          1          0          0          0
+  Phaistos                 66          0          0          0          0          0          1
+  Zakros                   53          2          0          0          0          0          0
+  Palaikastro              25          2          7          0          1          1          1
+  Iouktas                  16          1          9          3          0          3          0
+  Petras                   12          0          0          0          0          0          0
+  Apodoulou                 3          0          0          0          0          0          0
+  Kophinas                  2          0          1          1          0          1          0
+  Psykhro                   3          0          1          0          0          0          0
+  Troullos                  1          0          2          1          0          1          0
+  Tylissos                  6          1          0          0          0          0          0
+  Malia                    22          0          0          0          0          0          0
+  Arkalochori              15          2          0          0          0          0          0
+
+------------------------------------------------------------------------------
+D.  Substrate diversity heatmap  (site x family)
+------------------------------------------------------------------------------
+    Legend (density per tablet):
+      '.'  =   0.0%       ',' = 0.0-0.5%      '-' = 0.5-2%
+      ':'  =  2-5%        '+' = 5-10%         '*' = 10-20%
+      '#'  = >20%
+
+                HAT KHA KNO PHA ZAK PAL IOU PET APO KOP PSY TRO TYL MAL ARK
+    Pre-Greek    -   -   .   .   :   +   +   .   .   .   .   .   *   .   * 
+    Hattic       *   -   :   .   .   #   #   .   .   #   #   #   .   .   . 
+    Hittite      .   .   -   .   .   .   *   .   .   #   .   #   .   .   . 
+    Sumerian     ,   .   .   .   .   :   .   .   .   .   .   .   .   .   . 
+    Luwian       .   ,   .   .   .   :   *   .   .   #   .   #   .   .   . 
+    Cypriot/CM   ,   ,   .   -   .   :   .   .   .   .   .   .   .   .   . 
+
+    Site codes:
+      HAT = Haghia Triada
+      KHA = Khania
+      KNO = Knossos
+      PHA = Phaistos
+      ZAK = Zakros
+      PAL = Palaikastro
+      IOU = Iouktas
+      PET = Petras
+      APO = Apodoulou
+      KOP = Kophinas
+      PSY = Psykhro
+      TRO = Troullos
+      TYL = Tylissos
+      MAL = Malia
+      ARK = Arkalochori
+
+------------------------------------------------------------------------------
+E.  Substrate-diversity index (cross-site spread per family)
+------------------------------------------------------------------------------
+    For each family, treat the top-15 site densities as a
+    distribution and report Shannon entropy H (bits, max=log2(15)
+    = 3.907) and coefficient of variation CV.
+    Low H / high CV  => concentrated at few sites.
+    High H / low CV  => spread across sites.
+
+  family         H (bits)       CV               top-3 site share
+  ----------------------------------------------------------------
+  Pre-Greek         2.307     1.58    77% (Tylissos:16.7%, Arkalochori:13.3%, Palaikastro:8.0%)
+  Hattic            2.115     1.95    79% (Troullos:200.0%, Iouktas:56.2%, Kophinas:50.0%)
+  Hittite           1.387     2.37    99% (Troullos:100.0%, Kophinas:50.0%, Iouktas:18.8%)
+  Sumerian          0.411     3.42   100% (Palaikastro:4.0%, Haghia Triada:0.4%, Khania:0.0%)
+  Luwian            1.470     2.33    97% (Troullos:100.0%, Kophinas:50.0%, Iouktas:18.8%)
+  Cypriot/CM        1.452     2.41    93% (Palaikastro:4.0%, Phaistos:1.5%, Haghia Triada:0.5%)
+
+  Mean H across families (bits)         : 1.524  (39% of H_max = 3.907)
+  Mean CV across families               : 2.35
+
+  Reading:
+    mean_norm  ~ 0.9   - substrate spread is nearly uniform across
+                        the top-15 (R229 is HT-specific).
+    mean_norm  ~ 0.5   - moderate heterogeneity, mixed signature.
+    mean_norm  < 0.5   - substrate strongly localised at a few sites
+                        (R229 generalises).
+
+------------------------------------------------------------------------------
+F.  Per-site substrate signature (dominant family by density)
+------------------------------------------------------------------------------
+  site                      n dominant      density 2nd           density  classification
+  ----------------------------------------------------------------------------------------
+  Haghia Triada          1110 Hattic          14.4% Pre-Greek        0.6%  Hattic-DOMINANT
+  Khania                  226 Pre-Greek        0.9% Hattic           0.9%  no substrate signal
+  Knossos                  59 Hattic           3.4% Hittite          1.7%  Hattic-leaning
+  Phaistos                 66 Cypriot/CM       1.5% Pre-Greek        0.0%  mixed
+  Zakros                   53 Pre-Greek        3.8% Hattic           0.0%  Pre-Greek-leaning
+  Palaikastro              25 Hattic          28.0% Pre-Greek        8.0%  Hattic-DOMINANT
+  Iouktas                  16 Hattic          56.2% Hittite         18.8%  Hattic-DOMINANT
+  Petras                   12 Pre-Greek        0.0% Hattic           0.0%  no substrate signal
+  Apodoulou                 3 Pre-Greek        0.0% Hattic           0.0%  small-N (descriptive only)
+  Kophinas                  2 Hattic          50.0% Hittite         50.0%  small-N (descriptive only)
+  Psykhro                   3 Hattic          33.3% Pre-Greek        0.0%  small-N (descriptive only)
+  Troullos                  1 Hattic         200.0% Hittite        100.0%  small-N (descriptive only)
+  Tylissos                  6 Pre-Greek       16.7% Hattic           0.0%  small-N (descriptive only)
+  Malia                    22 Pre-Greek        0.0% Hattic           0.0%  no substrate signal
+  Arkalochori              15 Pre-Greek       13.3% Hattic           0.0%  Pre-Greek-DOMINANT
+
+  Summary of classifications:
+    small-N                        5
+    Hattic-DOMINANT                3
+    no                             3
+    Hattic-leaning                 1
+    mixed                          1
+    Pre-Greek-leaning              1
+    Pre-Greek-DOMINANT             1
+
+------------------------------------------------------------------------------
+G.  VERDICT  -- intra-Crete substrate diversity hypothesis
+------------------------------------------------------------------------------
+
+  Question: Is R229 a pure HT vs Khania contrast, or does the
+            diversity generalise to other sites?
+
+  Anchor (re-derived from R229 substrate token set):
+    Haghia Triada Hattic density :  14.4%/tablet
+    Khania        Hattic density :   0.9%/tablet
+    Delta (HT - KH)              : +13.5pp
+
+  Of the top-15 sites, 10 have n>=10 tablets (robust slice).
+    With a dominant or leaning signature : 6/10
+    With a clearly DOMINANT family       : 4/10
+
+  Hattic    CV across top-15: 1.95
+  Pre-Greek CV across top-15: 1.58
+  Luwian    CV across top-15: 2.33
+
+  >>> VERDICT:
+  REJECT 'uniform' hypothesis.
+      Substrate composition is HIGHLY HETEROGENEOUS
+      across Crete; R229 generalises beyond HT vs Khania.
+
+------------------------------------------------------------------------------
+H.  Caveats
+------------------------------------------------------------------------------
+  * Sample sizes: HT dominates with 1110 tablets; most other top-15
+    sites have <50, and several sanctuary sites have <10. A 'dominant
+    family' at n<10 is descriptive, not statistical.
+  * Cognate set is small (~40 tokens). High-frequency Hattic 'KA' (163
+    attestations) and 'KA-NA*' dominate the Hattic family count; if
+    'KA' is reclassified as syllabogram-only (cf. R140 caveats), the
+    HT Hattic density falls dramatically and the diversity index drops.
+  * Document-frequency convention: a tablet contributes at most once
+    per token. Multi-occurrence within one tablet is collapsed.
+  * Substrate categories are R158-STRICT (phon>=0.65); some families
+    have only 1-3 type-tokens (Hittite, Sumerian) so their CV is
+    noisy by construction.
+  * Heatmap site codes are illustrative; full site names are listed
+    in panel D.
+
+==============================================================================
+END R230
+==============================================================================
