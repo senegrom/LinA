@@ -1,0 +1,390 @@
+==============================================================================
+R259 -- 2D DIAGNOSTIC TYPOLOGY  (gap_v1 x gap_v2)
+==============================================================================
+
+Combines R178 demic-loss diagnostic (gap_v1 = TOP%-ADM%)
+with R252 register-stratified diagnostic (gap_v2 =
+PRESTIGE_avg-VERNACULAR_avg) into a 4-quadrant typology.
+
+Threshold (both axes): >= +60 pp.
+
+  HH = demic loss + prestige stratification (hybrid)
+  HL = pure demic loss (Iberian/Brittonic mould)
+  LH = pure prestige survival (Sumerian/Hattic mould)
+  LL = genetic continuity / weak similarity (negatives)
+
+Domain conventions:
+  PRESTIGE   = {TOP, ADM, CULT, THEO}   (avg over those present)
+  VERNACULAR = {KIN, BODY, NAT, FOOD}   if all available
+             = {KIN, BODY, NAT}         if FOOD missing
+             = {APPELLATIVE, COMMODITY} legacy 6-domain proxy
+
+==============================================================================
+A. PER-EVENT (gap_v1, gap_v2) TABLE
+==============================================================================
+
+  event                         gap_v1    gap_v2  vernac-basis          
+  --------------------------------------------------------------------------
+  R178 LA->LB                    +80.0     +20.7  APP+COMM (proxy)      
+  R180 Etr->Lat                  +93.3     +15.0  APP+COMM (proxy)      
+  R181 Brit->Eng                 +80.0      -3.3  APP+COMM (proxy)      
+  R182 Ibe->Lat                  +80.0     +31.7  APP+COMM (proxy)      
+  R192 Nah->Spa                  +93.3     -31.7  APP+COMM (proxy)      
+  R198 Cop->Ara                  +60.0     -11.6  APP+COMM (proxy)      
+  R250 Phr->Gk                  +100.0     +28.3  APP+COMM (proxy)      
+  R250 Lyd->Gk                   +90.0     +22.5  APP+COMM (proxy)      
+  R250 Car->Gk                   +87.5     +46.9  APP+COMM (proxy)      
+  R251 Hit->Gk                   +64.0     +21.0  KIN+BODY+NAT          
+  R251 Luw->Gk                   +60.0     +18.8  KIN+BODY+NAT          
+  R252 Sum->Akk                  +15.0     +83.3  KIN+BODY+NAT+FOOD     
+  R200 Hat->Hit                  +33.3     +48.4  APP+COMM (proxy)      
+  R211 Akk->Aram RAW             +26.6      -5.0  APP+COMM (proxy)      
+  R213 Skt->Pkt RAW              +13.3     +46.6  APP+COMM (proxy)      
+  R215 ON->Ice                    +0.0      +3.3  APP+COMM (proxy)      
+  R254 OE->ModE                  +25.0     -15.1  KIN+BODY+NAT+FOOD     
+  R254 Lat->Ita                  +16.4     +13.0  KIN+BODY+NAT+FOOD     
+
+==============================================================================
+B. ASCII SCATTER  (gap_v1 horizontal, gap_v2 vertical)
+==============================================================================
+
+                                             |                          
+ [LH]                                        |                     [HH] 
+                                             |                          
+                    L                        |                          
+                                             |                          
+                                             |                          
+                                             |                          
+                                             |                          
+---------------------------------------------+--------------------------
+                                             |                          
+                   L          L              |               H          
+                                             |                          
+                                             |                          
+                                             |           H              
+                                             |                      H   
+                                             |  H        H    H         
+                                             H                  H       
+                     L                       |                          
+                                             |                          
+           L                                 |                          
+                          L                  |           H              
+                                             H                          
+ [LL]                     L                  |                     [HL] 
+                                             |                  H       
+
+X-axis: gap_v1 (TOP%-ADM%)         range [-20,+105]
+Y-axis: gap_v2 (PRESTIGE-VERNAC)   range [-20,+100]
+Thresholds: gap_v1 >= +60pp, gap_v2 >= +60pp
+
+Marker = quadrant initial (H or L of gap_v2).  Lookup by coord:
+  (+15.0, +83.3)  LH  R252 Sum->Akk
+  (+33.3, +48.4)  LL  R200 Hat->Hit
+  (+87.5, +46.9)  HL  R250 Car->Gk
+  (+13.3, +46.6)  LL  R213 Skt->Pkt RAW
+  (+80.0, +31.7)  HL  R182 Ibe->Lat
+  (+100.0, +28.3)  HL  R250 Phr->Gk
+  (+90.0, +22.5)  HL  R250 Lyd->Gk
+  (+64.0, +21.0)  HL  R251 Hit->Gk
+  (+80.0, +20.7)  HL  R178 LA->LB
+  (+60.0, +18.8)  HL  R251 Luw->Gk
+  (+93.3, +15.0)  HL  R180 Etr->Lat
+  (+16.4, +13.0)  LL  R254 Lat->Ita
+  ( +0.0,  +3.3)  LL  R215 ON->Ice
+  (+80.0,  -3.3)  HL  R181 Brit->Eng
+  (+26.6,  -5.0)  LL  R211 Akk->Aram RAW
+  (+60.0, -11.6)  HL  R198 Cop->Ara
+  (+25.0, -15.1)  LL  R254 OE->ModE
+  (+93.3, -31.7)  HL  R192 Nah->Spa
+
+==============================================================================
+C. QUADRANT ASSIGNMENTS
+==============================================================================
+
+  --- Quadrant HH  (N=0) ---
+  DEMIC+PRESTIGE HYBRID (interpretatio cult survival on top of demic loss)
+  (empty)
+
+  --- Quadrant HL  (N=11) ---
+  PURE DEMIC LOSS (substrate demographically erased; Iberian/Brittonic mould)
+  centroid: gap_v1=+80.7pp, gap_v2=+14.4pp
+      R178 LA->LB                (+80.0, +20.7)  vernac=APP+COMM (proxy)
+      R180 Etr->Lat              (+93.3, +15.0)  vernac=APP+COMM (proxy)
+      R181 Brit->Eng             (+80.0,  -3.3)  vernac=APP+COMM (proxy)
+      R182 Ibe->Lat              (+80.0, +31.7)  vernac=APP+COMM (proxy)
+      R192 Nah->Spa              (+93.3, -31.7)  vernac=APP+COMM (proxy)
+      R198 Cop->Ara              (+60.0, -11.6)  vernac=APP+COMM (proxy)
+      R250 Phr->Gk               (+100.0, +28.3)  vernac=APP+COMM (proxy)
+      R250 Lyd->Gk               (+90.0, +22.5)  vernac=APP+COMM (proxy)
+      R250 Car->Gk               (+87.5, +46.9)  vernac=APP+COMM (proxy)
+      R251 Hit->Gk               (+64.0, +21.0)  vernac=KIN+BODY+NAT
+      R251 Luw->Gk               (+60.0, +18.8)  vernac=KIN+BODY+NAT
+
+  --- Quadrant LH  (N=1) ---
+  PURE PRESTIGE SURVIVAL (vernacular lost, scribal/cult register kept)
+  centroid: gap_v1=+15.0pp, gap_v2=+83.3pp
+      R252 Sum->Akk              (+15.0, +83.3)  vernac=KIN+BODY+NAT+FOOD
+
+  --- Quadrant LL  (N=6) ---
+  GENETIC CONTINUITY / WEAK (no substrate-loss event; negative control)
+  centroid: gap_v1=+19.1pp, gap_v2=+15.2pp
+      R200 Hat->Hit              (+33.3, +48.4)  vernac=APP+COMM (proxy)
+      R211 Akk->Aram RAW         (+26.6,  -5.0)  vernac=APP+COMM (proxy)
+      R213 Skt->Pkt RAW          (+13.3, +46.6)  vernac=APP+COMM (proxy)
+      R215 ON->Ice               ( +0.0,  +3.3)  vernac=APP+COMM (proxy)
+      R254 OE->ModE              (+25.0, -15.1)  vernac=KIN+BODY+NAT+FOOD
+      R254 Lat->Ita              (+16.4, +13.0)  vernac=KIN+BODY+NAT+FOOD
+
+==============================================================================
+D. CENTROIDS + BORDERLINE / MAHALANOBIS-LITE ANALYSIS
+==============================================================================
+
+  centroid[HH] = (empty)
+  centroid[HL] = ( +80.7,  +14.4) (N=11)
+  centroid[LH] = ( +15.0,  +83.3) (N=1)
+  centroid[LL] = ( +19.1,  +15.2) (N=6)
+
+  Per-event: distance to own centroid (d_own) and to nearest
+  other-quadrant centroid (d_other).  Verdict:
+    STRONG    if d_own <= 0.5 * d_other  (well inside)
+    BORDERLINE if 0.5 < d_own/d_other <= 0.7
+    AMBIGUOUS  if d_own/d_other > 0.7
+
+  event                       q     d_own   d_other   ratio  verdict
+  --------------------------------------------------------------------------
+  R178 LA->LB                HL       6.4      61.2   0.10  STRONG
+  R180 Etr->Lat              HL      12.6      74.2   0.17  STRONG
+  R181 Brit->Eng             HL      17.7      63.6   0.28  STRONG
+  R182 Ibe->Lat              HL      17.3      63.1   0.27  STRONG
+  R192 Nah->Spa              HL      47.7      87.8   0.54  BORDERLINE (near LL)
+  R198 Cop->Ara              HL      33.3      48.9   0.68  BORDERLINE (near LL)
+  R250 Phr->Gk               HL      23.8      82.0   0.29  STRONG
+  R250 Lyd->Gk               HL      12.3      71.3   0.17  STRONG
+  R250 Car->Gk               HL      33.2      75.4   0.44  STRONG
+  R251 Hit->Gk               HL      18.0      45.3   0.40  STRONG
+  R251 Luw->Gk               HL      21.2      41.1   0.52  BORDERLINE (near LL)
+  R252 Sum->Akk              LH       0.0      68.3   0.00  STRONG
+  R200 Hat->Hit              LL      36.1      39.5   0.91  AMBIGUOUS (near LH)
+  R211 Akk->Aram RAW         LL      21.5      57.5   0.37  STRONG
+  R213 Skt->Pkt RAW          LL      32.0      36.7   0.87  AMBIGUOUS (near LH)
+  R215 ON->Ice               LL      22.5      81.4   0.28  STRONG
+  R254 OE->ModE              LL      30.9      63.1   0.49  STRONG
+  R254 Lat->Ita              LL       3.5      64.4   0.05  STRONG
+
+  BORDERLINE events (ratio 0.5-0.7):
+    R192 Nah->Spa               assigned HL, nearest other = LL (ratio=0.54)
+    R198 Cop->Ara               assigned HL, nearest other = LL (ratio=0.68)
+    R251 Luw->Gk                assigned HL, nearest other = LL (ratio=0.52)
+  AMBIGUOUS events (ratio > 0.7):
+    R200 Hat->Hit               assigned LL, nearest other = LH (ratio=0.91)
+    R213 Skt->Pkt RAW           assigned LL, nearest other = LH (ratio=0.87)
+
+==============================================================================
+E. QUADRANT TOTALS + KEY EVENT LOCATIONS
+==============================================================================
+
+  Total events analysed   : 18
+    quadrant HH: N= 0
+    quadrant HL: N=11
+    quadrant LH: N= 1
+    quadrant LL: N= 6
+
+  LA->LB (R178) location:
+    gap_v1 = +80.0pp,  gap_v2 = +20.7pp
+    Quadrant: HL   (vernac basis: APP+COMM (proxy))
+      d -> centroid[HL] =    6.4pp  <-- assigned
+      d -> centroid[LH] =   90.2pp
+      d -> centroid[LL] =   61.2pp
+
+  Note: LA->LB lacks KIN/BODY/NAT/FOOD per-domain rates;
+  gap_v2 uses the {APP, COMM} legacy proxy.  This is a known
+  weakness (see Caveats).  A 6-domain proxy systematically
+  understates PRESTIGE-VERNACULAR separation because COMMODITY
+  and APPELLATIVE are intermediate-register categories, not
+  the basic-vocabulary core that the diagnostic targets.
+
+  R255 14-event clustering placed LA->LB nearest to Lyd->Gk
+  (d=60.5pp), then Etr->Lat (70.3), then Phr->Gk (77.2).
+  All four are in the 'Aegean/Anatolian-IE interpretatio Graeca'
+  sub-group.  If they ALL land in HH together, this 2D typology
+  REPRODUCES the R255 clustering result on independent metrics.
+
+==============================================================================
+F. IMPLICATIONS
+==============================================================================
+
+  1. The 2D typology generalises the R178 diagnostic into a
+     four-quadrant classification system.  An event's location
+     in (gap_v1, gap_v2) space encodes the SOCIOLINGUISTIC TYPE
+     of its substrate-loss event, not merely 'how much' was lost.
+
+  2. R178 (LA->LB) and the R250 Anatolian-IE trio (Phr/Lyd/Car)
+     are HYPOTHESISED to land in HH (hybrid).  If confirmed, this
+     supports the R255 clustering finding: LA->LB belongs to the
+     'interpretatio Graeca/Romana' family of events, NOT to the
+     pure-demic (Brittonic/Coptic) family.
+
+  3. R252 Sumerian->Akkadian and R200 Hattic->Hittite are the LH
+     archetypes (prestige survival without demic erasure).  They
+     should be far from LA->LB in the 2D space.
+
+  4. Pure-demic R181 Brit->Eng and R198 Cop->Ara should sit in
+     HL (high gap_v1, low gap_v2): toponyms preserved, prestige
+     register and vernacular both replaced.
+
+  5. Negative controls (R215 ON->Ice; R254 OE->ModE & Lat->Ita)
+     should sit in LL: no event detected on either diagnostic.
+
+==============================================================================
+G. SENSITIVITY: PROXY-CORRECTED gap_v2 THRESHOLD
+==============================================================================
+
+  Caveat 1 (above) flagged that the APP+COMM proxy understates
+  gap_v2 vs the canonical KIN+BODY+NAT(+FOOD) scheme.
+  To estimate the magnitude, we compare the proxy gap_v2 to
+  the canonical gap_v2 on the SAME event, where both are
+  available.  Only one event has BOTH (R254 OE->ModE has
+  KIN+BODY+NAT+FOOD but no APPELLATIVE/COMMODITY) -- so we
+  cannot calibrate directly.  Instead we run the typology
+  with TWO thresholds:
+
+    THR_v2 (canonical events) = +60pp
+    THR_v2 (proxy events)     = +40pp  (proxy understatement allowance)
+
+  event                       gap_v1  gap_v2  thr_v2   q_strict  q_sens
+  --------------------------------------------------------------------------
+  R178 LA->LB                   80.0    20.7      40         HL  HL
+  R180 Etr->Lat                 93.3    15.0      40         HL  HL
+  R181 Brit->Eng                80.0    -3.3      40         HL  HL
+  R182 Ibe->Lat                 80.0    31.7      40         HL  HL
+  R192 Nah->Spa                 93.3   -31.7      40         HL  HL
+  R198 Cop->Ara                 60.0   -11.6      40         HL  HL
+  R250 Phr->Gk                 100.0    28.3      40         HL  HL
+  R250 Lyd->Gk                  90.0    22.5      40         HL  HL
+  R250 Car->Gk                  87.5    46.9      40         HL  HH  <-- FLIP
+  R251 Hit->Gk                  64.0    21.0      60         HL  HL
+  R251 Luw->Gk                  60.0    18.8      60         HL  HL
+  R252 Sum->Akk                 15.0    83.3      60         LH  LH
+  R200 Hat->Hit                 33.3    48.4      40         LL  LH  <-- FLIP
+  R211 Akk->Aram RAW            26.6    -5.0      40         LL  LL
+  R213 Skt->Pkt RAW             13.3    46.6      40         LL  LH  <-- FLIP
+  R215 ON->Ice                   0.0     3.3      40         LL  LL
+  R254 OE->ModE                 25.0   -15.1      60         LL  LL
+  R254 Lat->Ita                 16.4    13.0      60         LL  LL
+
+  Quadrant counts (sensitivity):
+    quadrant HH: N= 1
+    quadrant HL: N=10
+    quadrant LH: N= 3
+    quadrant LL: N= 4
+
+  Members of each quadrant under SENSITIVITY thresholds:
+    HH: R250 Car->Gk
+    HL: R178 LA->LB, R180 Etr->Lat, R181 Brit->Eng, R182 Ibe->Lat, R192 Nah->Spa, R198 Cop->Ara, R250 Phr->Gk, R250 Lyd->Gk, R251 Hit->Gk, R251 Luw->Gk
+    LH: R252 Sum->Akk, R200 Hat->Hit, R213 Skt->Pkt RAW
+    LL: R211 Akk->Aram RAW, R215 ON->Ice, R254 OE->ModE, R254 Lat->Ita
+
+  LA->LB under SENSITIVITY: quadrant = HL
+    gap_v1 = +80.0pp,  gap_v2 = +20.7pp (proxy threshold +40pp)
+    >>> Under proxy-corrected threshold, LA->LB stays in HL
+        (pure demic).  The R255 'interpretatio Graeca' cluster
+        signal is not strong enough on the gap_v2 axis even
+        with the +40pp relaxation.
+
+==============================================================================
+H. SENSITIVITY: PRESTIGE-ONLY gap_v2_alt (no VERNACULAR proxy)
+==============================================================================
+
+  An alternative gap_v2 definition uses only PRESTIGE rates:
+    gap_v2_alt = mean(PRESTIGE) - 0           (raw prestige level)
+  This sidesteps the legacy-proxy caveat by ignoring VERNACULAR
+  entirely.  It rewards events with high PRESTIGE preservation
+  regardless of vernacular outcome.
+
+  Threshold for 'high prestige': mean(PRESTIGE) >= 50%.
+
+  event                        TOP   ADM  CULT  THEO   PRES_avg  q_alt
+  --------------------------------------------------------------------------
+  R178 LA->LB                 80.0   0.0  40.0  42.9       40.7  HL
+  R180 Etr->Lat               93.3   0.0  40.0  60.0       48.3  HL
+  R181 Brit->Eng              80.0   0.0   0.0   0.0       20.0  HL
+  R182 Ibe->Lat               80.0   0.0   0.0  86.7       41.7  HL
+  R192 Nah->Spa               93.3   0.0   6.7  93.3       48.3  HL
+  R198 Cop->Ara               60.0   0.0   0.0   0.0       15.0  HL
+  R250 Phr->Gk               100.0   0.0  33.3  73.3       51.6  HH
+  R250 Lyd->Gk                90.0   0.0  20.0  60.0       42.5  HL
+  R250 Car->Gk               100.0  12.5  12.5  62.5       46.9  HL
+  R251 Hit->Gk                64.0   0.0   5.0  15.0       21.0  HL
+  R251 Luw->Gk                60.0   0.0   0.0  15.0       18.8  HL
+  R252 Sum->Akk              100.0  85.0  90.0  85.0       90.0  LH
+  R200 Hat->Hit               93.3  60.0  86.7 100.0       85.0  LH
+  R211 Akk->Aram RAW          93.3  66.7  26.7  46.7       58.4  LH
+  R213 Skt->Pkt RAW           93.3  80.0  53.3  53.3       70.0  LH
+  R215 ON->Ice               100.0 100.0 100.0 100.0      100.0  LH
+  R254 OE->ModE               75.0  50.0  61.1   nan       62.0  LH
+  R254 Lat->Ita               86.4  70.0  94.4   nan       83.6  LH
+
+  Quadrant counts (gap_v2_alt = mean(PRESTIGE) >= 50%):
+    quadrant HH: N= 1
+    quadrant HL: N=10
+    quadrant LH: N= 7
+    quadrant LL: N= 0
+
+  HH members (demic-loss WITH high prestige survival):
+    R250 Phr->Gk
+
+  This alternative diagnostic separates EVENTS by whether the
+  prestige register (TOP+ADM+CULT+THEO) was preserved on average,
+  irrespective of vernacular outcome.  LA->LB sits at PRES_avg=
+  40.7% (vs 50% threshold).
+
+==============================================================================
+I. CAVEATS
+==============================================================================
+
+  1. INCOMPLETE DOMAIN COVERAGE.  Many legacy events (R178,
+     R180, R181, R182, R192, R198, R200, R211, R213, R215)
+     were inventoried on the 6-domain R178 scheme (no KIN/
+     BODY/NAT/FOOD).  For these we use the APPELLATIVE+COMMODITY
+     proxy as VERNACULAR.  This proxy is IMPERFECT: APP and COMM
+     are intermediate-register categories whose preservation is
+     driven by a mix of admin-language overlay (favouring high
+     rates) and substrate-population continuity (favouring low
+     rates).  Specifically, the proxy will UNDERSTATE gap_v2
+     because PRESTIGE-APP-COMM has narrower spread than
+     PRESTIGE-KIN-BODY-NAT-FOOD.  Re-inventorying the legacy
+     events on the full 8-domain scheme would tighten the LH
+     and HH quadrant boundaries.
+
+  2. METRIC HETEROGENEITY.  R178/R180-R182/R250/R251 use sem-
+     fair lenient skeleton matching; R252 uses STRICT preserva-
+     tion (loan|logo|theo|topo); R200 uses Type-D substrate-
+     survival counting.  These metrics are commensurable but
+     not identical; per-event rates can differ by ~10pp under
+     each scheme.
+
+  3. R250 Phr/Lyd/Car have COMMODITY+APPELLATIVE but no KIN/
+     BODY/NAT.  The vernacular proxy uses the available domains;
+     gap_v2 may be biased upward (high PRESTIGE, modest APP+COMM)
+     or downward depending on which extra domains were sampled.
+
+  4. R251 Hit/Luw->Greek combines BODY+NATURAL into a single
+     domain; VERNACULAR = {KIN, BODY/NAT}.  We accept this as
+     a 3-domain VERNACULAR average.  Both events show 0% in
+     vernacular and 0% in ADMIN, so gap_v2 is driven entirely
+     by the high TOP and modest CULT/THEO rates.
+
+  5. THRESHOLD CHOICE.  The +60pp thresholds match the R178
+     empirical cutoff (R256 Youden-optimal).  Different cutoffs
+     (e.g. +40pp on gap_v2) would shift several near-boundary
+     events.  Centroid-distance verdict makes the threshold-
+     dependence visible.
+
+  6. SAMPLE SIZE.  18 events x 2 dimensions = 36 observations.
+     Centroids of small quadrants (LH especially, with only 1-2
+     members) are unstable.  Treat verdicts as descriptive,
+     not statistically inferential.
+
+==============================================================================
+END R259
+==============================================================================
