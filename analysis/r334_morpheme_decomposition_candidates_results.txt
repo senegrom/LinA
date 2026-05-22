@@ -1,0 +1,714 @@
+==============================================================================
+R334 -- MORPHEME-LEVEL DECOMPOSITION OF LinA COMPOUND TOKENS
+==============================================================================
+
+Question:  do LinA libation + admin tokens decompose into recurring
+           substrings that can be assigned independent translation
+           candidates?
+
+Method:    enumerate all >=2-syllable proper substrings (skeleton
+           length >=3) of each token in the 70+ token inventory;
+           classify substrings appearing in 2+ distinct parent
+           tokens as CANDIDATE MORPHEMES; for each candidate,
+           score R273 symmetric skeleton match (min_skel_len=3)
+           against 5 reference pools (PreGreek, GreekPantheon,
+           LinB, AnatolianIE, CretanSub).
+
+Caveat:    morpheme-boundary identification is INTERPRETIVE.
+           LinA has no attested word-division markers.  A
+           substring appearing in 2+ tokens does NOT prove
+           etymological morpheme identity; it could be:
+             (a) a real morpheme,
+             (b) a syllabographic coincidence,
+             (c) a partial-overlap artefact.
+           We report substrings as CANDIDATE morphemes and offer
+           translation hypotheses for the strongest signals.
+
+==============================================================================
+
+A.  CORPUS FREQUENCY CHECK
+------------------------------------------------------------------------------
+  Admin tablets (HT/ZA/GO 'Tablet'): 209
+  Distinct tokens (full corpus):     1440
+  Distinct tokens (admin only):      709
+  Curated R334 token inventory:      96
+
+  Frequency of curated R334 tokens (full / admin):
+  NB: corpus uses unicode subscripts (PU2 == PU₂, RA2 == RA₂,
+      PA3 == PA₃) -- frequency lookup checks both forms.
+  token                       all    adm  reg   role    
+  A-TA-I-WA-JA                  0      0  LIB   HEADER  
+  A-TA-I-DE-KA                  0      0  LIB   HEADER  
+  A-NA-TI-WA-JA                 0      0  LIB   HEADER  
+  JA-TA-I-U-JA                  0      0  LIB   HEADER  
+  TA-NA-I-U-TI-NU               0      0  LIB   HEADER  
+  I-PI-NA-MA                    6      0  LIB   HEADER  
+  I-PI-NA-MI-NA                 2      0  LIB   HEADER  
+  I-NA-JA-RE-TA                 1      0  LIB   HEADER  
+  I-NA-JA-PA-QA                 1      0  LIB   HEADER  
+  JA-SA-SA-RA-ME                7      0  LIB   THEONYM 
+  A-SA-SA-RA-ME                 1      0  LIB   THEONYM 
+  SA-SA-RA-ME                   2      0  LIB   THEONYM 
+  JA-DI-KI-TE                   0      0  LIB   THEONYM 
+  JA-DI-KI-TU                   1      0  LIB   THEONYM 
+  A-DI-KI-TE                    1      0  LIB   THEONYM 
+  DA-MA-TE                      1      0  LIB   THEONYM 
+  I-DA-MA-TE                    2      0  LIB   THEONYM 
+  TA-NA-I-TI                    0      0  LIB   THEONYM 
+  U-NA-KA-NA-SI                 4      0  LIB   THEONYM 
+  U-NA-RU-KA-NA-SI              1      0  LIB   THEONYM 
+  U-NA-KA-NA-TI                 0      0  LIB   THEONYM 
+  U-NA-RU-KA-JA-SI              1      0  LIB   THEONYM 
+  SI-RU-TE                      7      0  LIB   THEONYM 
+  DA-WA                         1      0  LIB   CULT_V  
+  DU-WA-TO                      1      0  LIB   CULT_V  
+  DI-DI-KA-SE                   1      0  LIB   CULT_V  
+  RI-QE-TI                      0      0  LIB   CULT_V  
+  WI-TE-JA-MU                   1      0  LIB   CULT_V  
+  U-QE-TI                       1      0  LIB   CULT_V  
+  PI-TE-RI                      1      0  LIB   CULT_V  
+  A-KO-A-NE                     1      0  LIB   CULT_V  
+  JA-PA-QA                      1      0  LIB   CULT_V  
+  DU-PU2-RE                     0      0  LIB   APPELL  
+  PA-TA-DA-DU-PU2-RE            1      0  LIB   APPELL  
+  JA-DI-KI-TE-DU-PU2-RE         0      0  LIB   APPELL  
+  DI-RI-NA-DU-PU2-RE            0      0  LIB   APPELL  
+  DI-RI-NA                      2      2  LIB   APPELL  
+  A-RE-PI-RE-NA                 1      0  LIB   APPELL  
+  PI-PI-NA                      0      0  LIB   APPELL  
+  PA3-NI-WI                     1      0  LIB   APPELL  
+  O-SU-QA-RE                    1      0  LIB   APPELL  
+  RI-SU-MA                      2      2  LIB   APPELL  
+  KA-PO-RU                      1      1  LIB   APPELL  
+  RU-DI                         2      1  LIB   APPELL  
+  TI-TI-KU                      2      1  LIB   APPELL  
+  I-DA                          5      0  LIB   TOP     
+  I-DA-A                        1      0  LIB   TOP     
+  I-DA-MI                       1      0  LIB   TOP     
+  SE-TO-I-JA                    1      0  LIB   TOP     
+  KU-PA-NU                      0      0  LIB   TOP     
+  KU-NI-SU                      5      5  LIB   TOP     
+  PA-I-TO                       2      2  LIB   TOP     
+  TU-RU-SA                      1      0  LIB   TOP     
+  KU-RO                        37     35  ADM   CHANC   
+  KI-RO                        16     16  ADM   CHANC   
+  SA-RA2                       20     20  ADM   CHANC   
+  ME-ZA                         2      2  ADM   METRO   
+  SU-KI-RI-TA                   1      0  ADM   TOP     
+  WI-NA-DU                      1      0  ADM   TOP     
+  DI-KI-TE                      0      0  ADM   TOP     
+  KU-PA3-NU                     8      7  ADM   TOP     
+  KI-RE-TA-NA                   4      4  ADM   FEED    
+  KI-RE-TA2                     2      2  ADM   FEED    
+  MA-DI                         6      5  ADM   PN/LIV  
+  MA-KA-RI-TE                   2      2  ADM   TOP/PN  
+  DA-KU-SE-NE                   2      2  ADM   PN      
+  PA-JA-RE                      4      3  ADM   PN      
+  DA-RE                         7      5  ADM   PN      
+  DI-NA-U                       6      5  ADM   ADM_V   
+  TE-TU                         3      3  ADM   ADM_V   
+  RE-ZA                         3      2  ADM   METRO   
+  PA-SE                         2      2  ADM   ADM_V   
+  TA-TI                         2      2  ADM   ADM_V   
+  KA-PA                         6      6  ADM   COMM    
+  SA-RU                         6      6  ADM   ADM_V   
+  SA-SA-ME                      1      1  ADM   COMM    
+  MI-TA                         1      1  ADM   COMM    
+  MI-NU-TE                      4      4  ADM   ADM_V   
+  PA-DE                         3      3  ADM   ADM_V   
+  DA-ME                         4      4  ADM   ADM_V   
+  JE-DI                         4      4  ADM   ADM_V   
+  SI-DA-RE                      2      2  ADM   ADM_V   
+  DA-RI-DA                      4      4  ADM   ADM_V   
+  MA-RU                         1      1  ADM   TEXTILE 
+  MA-RU-ME                      3      3  ADM   TEXTILE 
+  DI-DE-RU                      3      3  ADM   FEED    
+  SI-TU                         2      0  ADM   COMM    
+  MA-NA                         0      0  ADM   ADM_V   
+  TA-MI-NA                      0      0  ADM   ADM_V   
+  SA-RU-MA                      0      0  ADM   PN/EPI  
+  PA-TA-NE                      3      2  ADM   TEXTILE 
+  KA-NA-KO                      0      0  ADM   COMM    
+  PI-TA-JA                      1      1  ADM   PN      
+  KA-SA-RU                      1      1  ADM   PN      
+  A-RA-NA-RE                    1      1  ADM   PN      
+  DA-WI-DA                      0      0  ADM   ADM_V   
+
+==============================================================================
+B.  CANDIDATE MORPHEME ENUMERATION
+------------------------------------------------------------------------------
+  Operational definition:  any contiguous syllable-sequence of length
+  >=2 syllables and consonant-skeleton length >=3 that appears in
+  2+ DISTINCT parent tokens in the R334 inventory.
+
+  Syllabic tokens scanned:                    96
+  Distinct candidate morphemes (syl-level):   73
+  Recurring morphemes (in >=2 parent tokens): 9
+  Distinct candidate morpheme-skeletons:      53
+  Recurring morpheme-skeletons (>=2 parents): 11
+
+  TOP 30 RECURRING MORPHEMES (syllable-string form):
+  morpheme              skel      occ  parents
+  DU-PU2-RE             dpr         3  DI-RI-NA-DU-PU2-RE, JA-DI-KI-TE-DU-PU2-RE, PA-TA-DA-DU-PU...
+  DI-KI-TE              dkt         3  A-DI-KI-TE, JA-DI-KI-TE, JA-DI-KI-TE-DU-PU2-RE
+  SA-RA-ME              srm         3  A-SA-SA-RA-ME, JA-SA-SA-RA-ME, SA-SA-RA-ME
+  SA-SA-RA-ME           srm         2  A-SA-SA-RA-ME, JA-SA-SA-RA-ME
+  U-NA-KA-NA            nkn         2  U-NA-KA-NA-SI, U-NA-KA-NA-TI
+  U-NA-RU-KA            nrk         2  U-NA-RU-KA-JA-SI, U-NA-RU-KA-NA-SI
+  KA-NA-SI              kns         2  U-NA-KA-NA-SI, U-NA-RU-KA-NA-SI
+  NA-KA-NA              nkn         2  U-NA-KA-NA-SI, U-NA-KA-NA-TI
+  NA-RU-KA              nrk         2  U-NA-RU-KA-JA-SI, U-NA-RU-KA-NA-SI
+
+  TOP 30 RECURRING MORPHEME-SKELETONS (consonant-skeleton form):
+  skel        occ  morphemes      parents
+  dkt           4  DI-KI-TE, DI-KI-TU, JA-DI-KI-TE  A-DI-KI-TE, JA-DI-KI-TE, JA-DI-KI-TE-DU-PU2-RE, JA-DI-KI-TU
+  dpr           3  DA-DU-PU2-RE, DU-PU2-RE         DI-RI-NA-DU-PU2-RE, JA-DI-KI-TE-DU-PU2-RE, PA-TA-DA-DU-PU2-RE
+  krt           3  KA-RI-TE, KI-RE-TA, KI-RI-TA    KI-RE-TA-NA, MA-KA-RI-TE, SU-KI-RI-TA
+  srm           3  SA-RA-ME, SA-SA-RA-ME           A-SA-SA-RA-ME, JA-SA-SA-RA-ME, SA-SA-RA-ME
+  tdpr          2  TA-DA-DU-PU2-RE, TE-DU-PU2-RE   JA-DI-KI-TE-DU-PU2-RE, PA-TA-DA-DU-PU2-RE
+  dks           2  DA-KU-SE, DI-KA-SE              DA-KU-SE-NE, DI-DI-KA-SE
+  kns           2  KA-NA-SI                        U-NA-KA-NA-SI, U-NA-RU-KA-NA-SI
+  nkn           2  NA-KA-NA, U-NA-KA-NA            U-NA-KA-NA-SI, U-NA-KA-NA-TI
+  nrk           2  NA-RU-KA, NA-RU-KA-JA, U-NA-RU-KA, U-NA-RU-KA-JA  U-NA-RU-KA-JA-SI, U-NA-RU-KA-NA-SI
+  pnm           2  I-PI-NA-MI, PI-NA-MA, PI-NA-MI  I-PI-NA-MA, I-PI-NA-MI-NA
+  tdp           2  TA-DA-DU-PU2, TE-DU-PU2         JA-DI-KI-TE-DU-PU2-RE, PA-TA-DA-DU-PU2-RE
+
+==============================================================================
+C.  PER-MORPHEME TRANSLATION CANDIDATE HUNT
+------------------------------------------------------------------------------
+  For each recurring morpheme (appearing in 2+ parents),
+  R273 symmetric skeleton matcher (min_skel_len=3) vs 5 ref pools:
+  PreGreek (Beekes), GreekPantheon, LinB (DMic), AnatolianIE,
+  CretanSub (Hesychius + Cretan-dialect glosses).
+
+  All recurring morphemes ranked by tier:
+  morpheme             skel    occ tier   kind        pool         match
+  DU-PU2-RE            dpr       3 TIER1  DIRECT      CretanSub    dipira <Hesy>
+  DI-KI-TE             dkt       3 TIER1  DIRECT      LinB         di-ka-ta-jo <DMic>
+  SA-RA-ME             srm       3 TIER1  DIRECT      AnatolianIE  Sharruma <Mayer80>
+  SA-SA-RA-ME          srm       2 TIER1  DIRECT      AnatolianIE  Sharruma <Mayer80>
+  KA-NA-SI             kns       2 TIER1  DIRECT      CretanSub    knossos <Beek14>
+  U-NA-KA-NA           nkn       2 TIER2  DRIFT       PreGreek     anaks <Beek14>
+  U-NA-RU-KA           nrk       2 TIER2  DRIFT       AnatolianIE  Karkisa <Bryce05>
+  NA-KA-NA             nkn       2 TIER2  DRIFT       PreGreek     anaks <Beek14>
+  NA-RU-KA             nrk       2 TIER2  DRIFT       AnatolianIE  Karkisa <Bryce05>
+
+==============================================================================
+D.  TIER-1 + TIER-2 MORPHEME-LEVEL TRANSLATION CANDIDATES
+------------------------------------------------------------------------------
+  TIER 1 morphemes (STRONG match + literature + occurs 2+ parents):
+    DU-PU2-RE             skel=dpr     occ=3
+        best match: dipira  (DIRECT, pool=CretanSub, src=Hesy)
+        gloss: diphera (Cretan Hesy gloss; double-skin)
+        in parents: DI-RI-NA-DU-PU2-RE, JA-DI-KI-TE-DU-PU2-RE, PA-TA-DA-DU-PU2-RE
+    DI-KI-TE              skel=dkt     occ=3
+        best match: di-ka-ta-jo  (DIRECT, pool=LinB, src=DMic)
+        gloss: Diktaios Zeus
+        in parents: A-DI-KI-TE, JA-DI-KI-TE, JA-DI-KI-TE-DU-PU2-RE
+        also STRONG in:
+          PreGreek       INFIX      diktynna <Beek14>: Cretan Mt Dikte huntress
+          GreekPantheon  INFIX      diktaios <DMic>: Diktaios Zeus (LinB di-ka-ta-jo)
+    SA-RA-ME              skel=srm     occ=3
+        best match: Sharruma  (DIRECT, pool=AnatolianIE, src=Mayer80)
+        gloss: Hurro-Hittite storm-god
+        in parents: A-SA-SA-RA-ME, JA-SA-SA-RA-ME, SA-SA-RA-ME
+    SA-SA-RA-ME           skel=srm     occ=2
+        best match: Sharruma  (DIRECT, pool=AnatolianIE, src=Mayer80)
+        gloss: Hurro-Hittite storm-god
+        in parents: A-SA-SA-RA-ME, JA-SA-SA-RA-ME
+    KA-NA-SI              skel=kns     occ=2
+        best match: knossos  (DIRECT, pool=CretanSub, src=Beek14)
+        gloss: Knossos (Pre-Greek -ssos)
+        in parents: U-NA-KA-NA-SI, U-NA-RU-KA-NA-SI
+        also STRONG in:
+          GreekPantheon  INFIX      velchanos <Bur85>: Cretan Zeus (Phaistos)
+
+  TIER 2 morphemes (STRONG match no lit, OR PARTIAL+lit+2+ parents):
+    U-NA-KA-NA            skel=nkn     occ=2
+        best match: anaks  (DRIFT, pool=PreGreek, src=Beek14)
+        gloss: Lord (anax)
+        in parents: U-NA-KA-NA-SI, U-NA-KA-NA-TI
+    U-NA-RU-KA            skel=nrk     occ=2
+        best match: Karkisa  (DRIFT, pool=AnatolianIE, src=Bryce05)
+        gloss: Hittite Karkesa
+        in parents: U-NA-RU-KA-JA-SI, U-NA-RU-KA-NA-SI
+    NA-KA-NA              skel=nkn     occ=2
+        best match: anaks  (DRIFT, pool=PreGreek, src=Beek14)
+        gloss: Lord (anax)
+        in parents: U-NA-KA-NA-SI, U-NA-KA-NA-TI
+    NA-RU-KA              skel=nrk     occ=2
+        best match: Karkisa  (DRIFT, pool=AnatolianIE, src=Bryce05)
+        gloss: Hittite Karkesa
+        in parents: U-NA-RU-KA-JA-SI, U-NA-RU-KA-NA-SI
+
+==============================================================================
+E.  SPECIFIC PROMPT-MENTIONED MORPHEMES (detailed analysis)
+------------------------------------------------------------------------------
+  These morphemes were explicitly tested per the R334 prompt:
+    DU-PU2-RE  SA-SA-RA  KI-TE-DU-PU2-RE  A-TA-I  I-PI-NA  +MA
+    A-TA  I-WA  WA-JA  JA  NA-MA  I-NA-JA  KA-NA-SI  RA-ME
+
+  --- DU-PU2-RE ---
+    parents: DI-RI-NA-DU-PU2-RE, JA-DI-KI-TE-DU-PU2-RE, PA-TA-DA-DU-PU2-RE (occurs in 3 tokens)
+    skeleton: dpr
+      PreGreek        DRIFT        pirsouli <Marin96/Nik85>: Theran saffron-picking ritual
+      GreekPantheon   DRIFT        aphrodite <Beek14>: Aphrodite
+      LinB            INFIX-REV-LO  o-pe-ro <DMic>: deficit (opheilos)
+      AnatolianIE     DRIFT        parna <Bryce05>: Hittite house
+      CretanSub       DIRECT       dipira <Hesy>: diphera (Cretan Hesy gloss; double-skin)
+
+  --- SA-SA-RA ---
+    (skeleton too short to score: 'sr')
+  --- SA-SA-RA-ME ---
+    parents: A-SA-SA-RA-ME, JA-SA-SA-RA-ME (occurs in 2 tokens)
+    skeleton: srm
+      PreGreek        INFIX-REV-LO  rhea <Beek14>: Rhea, mother of Zeus (Pre-Greek)
+      GreekPantheon   DRIFT        hermes <Beek14>: Hermes
+      LinB            INFIX-REV-LO  me-u-jo <DMic>: smaller (meion)
+      AnatolianIE     DIRECT       Sharruma <Mayer80>: Hurro-Hittite storm-god
+      CretanSub       DRIFT        drimys <Hesy>: drimys (Hesy: sharp; Cretan glossed)
+
+  --- KI-TE-DU-PU2-RE ---
+    parents: JA-DI-KI-TE-DU-PU2-RE (occurs in 1 tokens)
+    skeleton: ktdpr
+      PreGreek        DRIFT        pirsouli <Marin96/Nik85>: Theran saffron-picking ritual
+      GreekPantheon   DRIFT        aphrodite <Beek14>: Aphrodite
+      LinB            DRIFT        di-ka-ta-jo <DMic>: Diktaios Zeus
+      AnatolianIE     DRIFT        parna <Bryce05>: Hittite house
+      CretanSub       INFIX-REV    dipira <Hesy>: diphera (Cretan Hesy gloss; double-skin)
+
+  --- A-TA-I ---
+    (skeleton too short to score: 't')
+  --- I-PI-NA ---
+    (skeleton too short to score: 'pn')
+  --- A-TA ---
+    (skeleton too short to score: 't')
+  --- I-WA ---
+    (skeleton too short to score: '')
+  --- WA-JA ---
+    (skeleton too short to score: '')
+  --- JA-DI-KI-TE ---
+    parents: JA-DI-KI-TE-DU-PU2-RE (occurs in 1 tokens)
+    skeleton: dkt
+      PreGreek        INFIX        diktynna <Beek14>: Cretan Mt Dikte huntress
+      GreekPantheon   INFIX        diktaios <DMic>: Diktaios Zeus (LinB di-ka-ta-jo)
+      LinB            DIRECT       di-ka-ta-jo <DMic>: Diktaios Zeus
+      AnatolianIE     INFIX-REV-LO  Kataha <Bryce05>: Hattic queen-goddess
+      CretanSub       NONE         -
+
+  --- DI-KI-TE ---
+    parents: A-DI-KI-TE, JA-DI-KI-TE, JA-DI-KI-TE-DU-PU2-RE (occurs in 3 tokens)
+    skeleton: dkt
+      PreGreek        INFIX        diktynna <Beek14>: Cretan Mt Dikte huntress
+      GreekPantheon   INFIX        diktaios <DMic>: Diktaios Zeus (LinB di-ka-ta-jo)
+      LinB            DIRECT       di-ka-ta-jo <DMic>: Diktaios Zeus
+      AnatolianIE     INFIX-REV-LO  Kataha <Bryce05>: Hattic queen-goddess
+      CretanSub       NONE         -
+
+  --- DI-RI-NA ---
+    parents: DI-RI-NA-DU-PU2-RE (occurs in 1 tokens)
+    skeleton: drn
+      PreGreek        DRIFT        krinos <Beek14>: krinos/lily (cult flora)
+      GreekPantheon   INFIX-REV-LO  hera <Beek10>: Hera
+      LinB            INFIX-REV-LO  e-ra-wo <DMic>: olive oil
+      AnatolianIE     DRIFT        Tarhunzas <Haw00>: Luwian storm-god
+      CretanSub       DIRECT       doron <Beek10>: doron (gift)
+
+  --- PA-TA-DA ---
+    parents: PA-TA-DA-DU-PU2-RE (occurs in 1 tokens)
+    skeleton: ptd
+      PreGreek        DRIFT        pipituna <DMic/Hesy>: Pipituna (Cretan goddess)
+      GreekPantheon   DRIFT        potnia <DMic>: Potnia (Lady)
+      LinB            DRIFT        po-ti-ni-ja <DMic>: Potnia (Lady)
+      AnatolianIE     INFIX-REV-LO  Hipatu <Mel03>: Luwic Hebat
+      CretanSub       NONE         -
+
+  --- U-NA ---
+    (skeleton too short to score: 'n')
+  --- KA-NA-SI ---
+    parents: U-NA-KA-NA-SI, U-NA-RU-KA-NA-SI (occurs in 2 tokens)
+    skeleton: kns
+      PreGreek        DRIFT        krinos <Beek14>: krinos/lily (cult flora)
+      GreekPantheon   INFIX        velchanos <Bur85>: Cretan Zeus (Phaistos)
+      LinB            DRIFT        ka-na-ko <DMic>: saffron
+      AnatolianIE     INFIX-REV-LO  Hannahanna <Soy04>: Hattic grandmother-goddess
+      CretanSub       DIRECT       knossos <Beek14>: Knossos (Pre-Greek -ssos)
+
+  --- KA-NA ---
+    (skeleton too short to score: 'kn')
+  --- KA-NA-TI ---
+    parents: U-NA-KA-NA-TI (occurs in 1 tokens)
+    skeleton: knt
+      PreGreek        INFIX        hyakinthos <Beek14>: Hyakinthos (Pre-Greek youth)
+      GreekPantheon   DRIFT        velchanos <Bur85>: Cretan Zeus (Phaistos)
+      LinB            DRIFT        ka-na-ko <DMic>: saffron
+      AnatolianIE     DRIFT        Tarhunt <Mel93>: CLuw storm-god
+      CretanSub       DRIFT        pelichana <Beek14>: Cretan toponym (Beek14 -na)
+
+  --- I-NA-JA ---
+    (skeleton too short to score: 'n')
+  --- NA-MA ---
+    (skeleton too short to score: 'nm')
+  --- RE-NA ---
+    (skeleton too short to score: 'rn')
+  --- MA-TE ---
+    (skeleton too short to score: 'mt')
+  --- DA-MA ---
+    (skeleton too short to score: 'dm')
+  --- I-DA ---
+    (skeleton too short to score: 'd')
+  --- RA-ME ---
+    (skeleton too short to score: 'rm')
+  --- PI-RE ---
+    (skeleton too short to score: 'pr')
+  --- DU-PU2 ---
+    (skeleton too short to score: 'dp')
+==============================================================================
+F.  COMPOSITIONAL INTERPRETATION OF MAJOR COMPOUND TOKENS
+------------------------------------------------------------------------------
+  For each major compound, propose a 2-morpheme segmentation
+  and report best-pool matches for each piece.
+
+  JA-DI-KI-TE-DU-PU2-RE
+    register=LIB  role=APPELL  attestation: compound: JA-DI-KI-TE + DU-PU2-RE
+    segmentation: JA-DI-KI-TE + DU-PU2-RE
+      'JA-DI-KI-TE' sk=dkt: STRONG DIRECT -> di-ka-ta-jo <DMic>: Diktaios Zeus
+      'DU-PU2-RE' sk=dpr: STRONG DIRECT -> dipira <Hesy>: diphera (Cretan Hesy gloss; double-skin)
+    segmentation: JA + DI-KI-TE + DU-PU2-RE
+      'JA': skeleton '' (too short)
+      'DI-KI-TE' sk=dkt: STRONG DIRECT -> di-ka-ta-jo <DMic>: Diktaios Zeus
+      'DU-PU2-RE' sk=dpr: STRONG DIRECT -> dipira <Hesy>: diphera (Cretan Hesy gloss; double-skin)
+
+  DI-RI-NA-DU-PU2-RE
+    register=LIB  role=APPELL  attestation: compound: DI-RI-NA + DU-PU2-RE
+    segmentation: DI-RI-NA + DU-PU2-RE
+      'DI-RI-NA' sk=drn: STRONG DIRECT -> doron <Beek10>: doron (gift)
+      'DU-PU2-RE' sk=dpr: STRONG DIRECT -> dipira <Hesy>: diphera (Cretan Hesy gloss; double-skin)
+    segmentation: DI-RI + NA + DU-PU2-RE
+      'DI-RI' sk=dr: partial INFIX-REV-LO -> ide <Beek14>: Mt Ide/Mt Ida (Cretan/Phrygian Pre-Greek)
+      'NA': skeleton 'n' (too short)
+      'DU-PU2-RE' sk=dpr: STRONG DIRECT -> dipira <Hesy>: diphera (Cretan Hesy gloss; double-skin)
+
+  PA-TA-DA-DU-PU2-RE
+    register=LIB  role=APPELL  attestation: compound: PA-TA-DA + DU-PU2-RE
+    segmentation: PA-TA-DA + DU-PU2-RE
+      'PA-TA-DA' sk=ptd: partial DRIFT -> pipituna <DMic/Hesy>: Pipituna (Cretan goddess)
+      'DU-PU2-RE' sk=dpr: STRONG DIRECT -> dipira <Hesy>: diphera (Cretan Hesy gloss; double-skin)
+    segmentation: PA-TA + DA + DU-PU2-RE
+      'PA-TA' sk=pt: partial INFIX-LO -> pipituna <DMic/Hesy>: Pipituna (Cretan goddess)
+      'DA': skeleton 'd' (too short)
+      'DU-PU2-RE' sk=dpr: STRONG DIRECT -> dipira <Hesy>: diphera (Cretan Hesy gloss; double-skin)
+
+  A-TA-I-WA-JA
+    register=LIB  role=HEADER  attestation: primary libation-formula header
+    segmentation: A-TA-I + WA-JA
+      'A-TA-I': skeleton 't' (too short)
+      'WA-JA': skeleton '' (too short)
+    segmentation: A-TA + I-WA-JA
+      'A-TA': skeleton 't' (too short)
+      'I-WA-JA': skeleton '' (too short)
+    segmentation: A-TA + I-WA + JA
+      'A-TA': skeleton 't' (too short)
+      'I-WA': skeleton '' (too short)
+      'JA': skeleton '' (too short)
+    segmentation: A-TA-I + WA + JA
+      'A-TA-I': skeleton 't' (too short)
+      'WA': skeleton '' (too short)
+      'JA': skeleton '' (too short)
+
+  A-NA-TI-WA-JA
+    register=LIB  role=HEADER  attestation: IOZa8 variant header
+    segmentation: A-NA-TI + WA-JA
+      'A-NA-TI' sk=nt: partial INFIX-LO -> hyakinthos <Beek14>: Hyakinthos (Pre-Greek youth)
+      'WA-JA': skeleton '' (too short)
+    segmentation: A + NA-TI + WA-JA
+      'A': skeleton '' (too short)
+      'NA-TI' sk=nt: partial INFIX-LO -> hyakinthos <Beek14>: Hyakinthos (Pre-Greek youth)
+      'WA-JA': skeleton '' (too short)
+    segmentation: A-NA + TI-WA-JA
+      'A-NA': skeleton 'n' (too short)
+      'TI-WA-JA': skeleton 't' (too short)
+
+  JA-TA-I-U-JA
+    register=LIB  role=HEADER  attestation: APZa1 Apodoulou header
+    segmentation: JA + TA-I-U-JA
+      'JA': skeleton '' (too short)
+      'TA-I-U-JA': skeleton 't' (too short)
+    segmentation: JA-TA-I + U-JA
+      'JA-TA-I': skeleton 't' (too short)
+      'U-JA': skeleton '' (too short)
+    segmentation: JA-TA + I-U-JA
+      'JA-TA': skeleton 't' (too short)
+      'I-U-JA': skeleton '' (too short)
+
+  TA-NA-I-U-TI-NU
+    register=LIB  role=HEADER  attestation: IOZa6 Iouktas header
+    segmentation: TA-NA-I + U-TI-NU
+      'TA-NA-I' sk=tn: partial INFIX-LO -> diktynna <Beek14>: Cretan Mt Dikte huntress
+      'U-TI-NU' sk=tn: partial INFIX-LO -> diktynna <Beek14>: Cretan Mt Dikte huntress
+    segmentation: TA-NA + I-U-TI-NU
+      'TA-NA' sk=tn: partial INFIX-LO -> diktynna <Beek14>: Cretan Mt Dikte huntress
+      'I-U-TI-NU' sk=tn: partial INFIX-LO -> diktynna <Beek14>: Cretan Mt Dikte huntress
+    segmentation: TA-NA-I-U + TI-NU
+      'TA-NA-I-U' sk=tn: partial INFIX-LO -> diktynna <Beek14>: Cretan Mt Dikte huntress
+      'TI-NU' sk=tn: partial INFIX-LO -> diktynna <Beek14>: Cretan Mt Dikte huntress
+
+  I-PI-NA-MA
+    register=LIB  role=HEADER  attestation: header/ritual marker
+    segmentation: I-PI-NA + MA
+      'I-PI-NA' sk=pn: partial DIRECT-LO -> paiawon <DMic>: Paiawon (LinB pa-ja-wo-ne)
+      'MA': skeleton 'm' (too short)
+    segmentation: I-PI + NA-MA
+      'I-PI': skeleton 'p' (too short)
+      'NA-MA' sk=nm: partial INFIX-LO -> nymphe <Beek14>: nymphe (youth-goddess)
+    segmentation: I + PI-NA-MA
+      'I': skeleton '' (too short)
+      'PI-NA-MA' sk=pnm: partial DRIFT -> nymphe <Beek14>: nymphe (youth-goddess)
+    segmentation: I-PI-NA-MA-stem + +suffix
+
+  I-PI-NA-MI-NA
+    register=LIB  role=HEADER  attestation: PKZa10/11 Palaikastro variant
+    segmentation: I-PI-NA + MI-NA
+      'I-PI-NA' sk=pn: partial DIRECT-LO -> paiawon <DMic>: Paiawon (LinB pa-ja-wo-ne)
+      'MI-NA' sk=mn: partial INFIX-LO -> daimon <Beek14>: daimon/spirit
+    segmentation: I-PI + NA-MI-NA
+      'I-PI': skeleton 'p' (too short)
+      'NA-MI-NA' sk=nmn: partial DRIFT -> daimon <Beek14>: daimon/spirit
+
+  JA-SA-SA-RA-ME
+    register=LIB  role=THEONYM  attestation: primary divine epithet
+    segmentation: JA + SA-SA-RA-ME
+      'JA': skeleton '' (too short)
+      'SA-SA-RA-ME' sk=srm: STRONG DIRECT -> Sharruma <Mayer80>: Hurro-Hittite storm-god
+    segmentation: JA-SA-SA-RA + ME
+      'JA-SA-SA-RA' sk=sr: partial INFIX-REV-LO -> rhea <Beek14>: Rhea, mother of Zeus (Pre-Greek)
+      'ME': skeleton 'm' (too short)
+    segmentation: JA-SA-SA + RA-ME
+      'JA-SA-SA': skeleton 's' (too short)
+      'RA-ME' sk=rm: partial INFIX-REV-LO -> rhea <Beek14>: Rhea, mother of Zeus (Pre-Greek)
+
+  A-SA-SA-RA-ME
+    register=LIB  role=THEONYM  attestation: initial-vowel variant
+    segmentation: A + SA-SA-RA-ME
+      'A': skeleton '' (too short)
+      'SA-SA-RA-ME' sk=srm: STRONG DIRECT -> Sharruma <Mayer80>: Hurro-Hittite storm-god
+    segmentation: A-SA-SA-RA + ME
+      'A-SA-SA-RA' sk=sr: partial INFIX-REV-LO -> rhea <Beek14>: Rhea, mother of Zeus (Pre-Greek)
+      'ME': skeleton 'm' (too short)
+    segmentation: A-SA-SA + RA-ME
+      'A-SA-SA': skeleton 's' (too short)
+      'RA-ME' sk=rm: partial INFIX-REV-LO -> rhea <Beek14>: Rhea, mother of Zeus (Pre-Greek)
+
+  I-DA-MA-TE
+    register=LIB  role=THEONYM  attestation: Arkhalokhori ARZf1/f2 metal theonym
+    segmentation: I-DA + MA-TE
+      'I-DA': skeleton 'd' (too short)
+      'MA-TE' sk=mt: partial INFIX-LO -> meter <Beek10>: mother-goddess
+    segmentation: I + DA-MA-TE
+      'I': skeleton '' (too short)
+      'DA-MA-TE' sk=dmt: STRONG INFIX -> demeter <Beek14>: Demeter
+
+  U-NA-KA-NA-SI
+    register=LIB  role=THEONYM  attestation: recurring final slot
+    segmentation: U-NA + KA-NA-SI
+      'U-NA': skeleton 'n' (too short)
+      'KA-NA-SI' sk=kns: STRONG DIRECT -> knossos <Beek14>: Knossos (Pre-Greek -ssos)
+    segmentation: U-NA-KA + NA-SI
+      'U-NA-KA' sk=nk: partial INFIX-LO -> anaks <Beek14>: Lord (anax)
+      'NA-SI' sk=ns: partial DIRECT-LO -> wanassa <Hesy/Beek14>: Lady (Pre-Greek; Cypro-Cretan epithet)
+    segmentation: U + NA-KA-NA-SI
+      'U': skeleton '' (too short)
+      'NA-KA-NA-SI' sk=nkns: STRONG INFIX-REV -> knossos <Beek14>: Knossos (Pre-Greek -ssos)
+
+  U-NA-RU-KA-NA-SI
+    register=LIB  role=THEONYM  attestation: IOZa16 variant
+    segmentation: U-NA-RU + KA-NA-SI
+      'U-NA-RU' sk=nr: partial INFIX-REV-LO -> rhea <Beek14>: Rhea, mother of Zeus (Pre-Greek)
+      'KA-NA-SI' sk=kns: STRONG DIRECT -> knossos <Beek14>: Knossos (Pre-Greek -ssos)
+    segmentation: U-NA + RU-KA-NA-SI
+      'U-NA': skeleton 'n' (too short)
+      'RU-KA-NA-SI' sk=rkns: STRONG INFIX-REV -> knossos <Beek14>: Knossos (Pre-Greek -ssos)
+
+  U-NA-KA-NA-TI
+    register=LIB  role=THEONYM  attestation: PKZa11 variant
+    segmentation: U-NA + KA-NA-TI
+      'U-NA': skeleton 'n' (too short)
+      'KA-NA-TI' sk=knt: STRONG INFIX -> hyakinthos <Beek14>: Hyakinthos (Pre-Greek youth)
+    segmentation: U-NA-KA + NA-TI
+      'U-NA-KA' sk=nk: partial INFIX-LO -> anaks <Beek14>: Lord (anax)
+      'NA-TI' sk=nt: partial INFIX-LO -> hyakinthos <Beek14>: Hyakinthos (Pre-Greek youth)
+
+  A-RE-PI-RE-NA
+    register=LIB  role=APPELL  attestation: Areprena; recurring appell
+    segmentation: A-RE + PI-RE-NA
+      'A-RE': skeleton 'r' (too short)
+      'PI-RE-NA' sk=prn: STRONG DIRECT -> parna <Bryce05>: Hittite house
+    segmentation: A-RE-PI + RE-NA
+      'A-RE-PI' sk=rp: partial DIRECT-LO -> europe <Beek14>: Cretan Europe
+      'RE-NA' sk=rn: partial INFIX-LO -> krinos <Beek14>: krinos/lily (cult flora)
+    segmentation: A + RE-PI-RE-NA
+      'A': skeleton '' (too short)
+      'RE-PI-RE-NA' sk=rprn: STRONG INFIX-REV -> parna <Bryce05>: Hittite house
+
+  I-NA-JA-RE-TA
+    register=LIB  role=HEADER  attestation: APZa1 second slot
+    segmentation: I-NA-JA + RE-TA
+      'I-NA-JA': skeleton 'n' (too short)
+      'RE-TA' sk=rt: partial INFIX-LO -> britomartis <Beek14>: Cretan goddess Britomartis
+    segmentation: I-NA + JA-RE-TA
+      'I-NA': skeleton 'n' (too short)
+      'JA-RE-TA' sk=rt: partial INFIX-LO -> britomartis <Beek14>: Cretan goddess Britomartis
+
+  I-NA-JA-PA-QA
+    register=LIB  role=HEADER  attestation: PKZa Palaikastro second slot
+    segmentation: I-NA-JA + PA-QA
+      'I-NA-JA': skeleton 'n' (too short)
+      'PA-QA' sk=pq: partial INFIX-REV-LO -> e-pi-ja <DMic>: epi-(verbal preverb / on/at)
+    segmentation: I-NA + JA-PA-QA
+      'I-NA': skeleton 'n' (too short)
+      'JA-PA-QA' sk=pq: partial INFIX-REV-LO -> e-pi-ja <DMic>: epi-(verbal preverb / on/at)
+
+  DA-RI-DA
+    register=ADM  role=ADM_V  attestation: Darida admin
+    segmentation: DA-RI + DA
+      'DA-RI' sk=dr: partial INFIX-REV-LO -> ide <Beek14>: Mt Ide/Mt Ida (Cretan/Phrygian Pre-Greek)
+      'DA': skeleton 'd' (too short)
+    segmentation: DA + RI-DA
+      'DA': skeleton 'd' (too short)
+      'RI-DA' sk=rd: partial INFIX-REV-LO -> ide <Beek14>: Mt Ide/Mt Ida (Cretan/Phrygian Pre-Greek)
+
+  DI-DI-KA-SE
+    register=LIB  role=CULT_V  attestation: ZAZb3 verbal form
+    segmentation: DI-DI + KA-SE
+      'DI-DI': skeleton 'd' (too short)
+      'KA-SE' sk=ks: partial INFIX-LO -> anaks <Beek14>: Lord (anax)
+    segmentation: DI + DI-KA-SE
+      'DI': skeleton 'd' (too short)
+      'DI-KA-SE' sk=dks: partial DRIFT -> anaks <Beek14>: Lord (anax)
+
+  KU-NI-SU
+    register=LIB  role=TOP  attestation: Kunisu / emmer-wheat
+    segmentation: KU-NI + SU
+      'KU-NI' sk=kn: partial INFIX-LO -> hyakinthos <Beek14>: Hyakinthos (Pre-Greek youth)
+      'SU': skeleton 's' (too short)
+    segmentation: KU + NI-SU
+      'KU': skeleton 'k' (too short)
+      'NI-SU' sk=ns: partial DIRECT-LO -> wanassa <Hesy/Beek14>: Lady (Pre-Greek; Cypro-Cretan epithet)
+
+  KU-PA3-NU
+    register=ADM  role=TOP  attestation: Kupa-nu
+    segmentation: KU-PA3 + NU
+      'KU-PA3' sk=kp: partial DIRECT-LO -> ka-po <DMic>: fruit (karpos)
+      'NU': skeleton 'n' (too short)
+    segmentation: KU + PA3-NU
+      'KU': skeleton 'k' (too short)
+      'PA3-NU' sk=pn: partial DIRECT-LO -> paiawon <DMic>: Paiawon (LinB pa-ja-wo-ne)
+
+==============================================================================
+G.  NEW TIER-1 MORPHEME-LEVEL CANDIDATES (summary)
+------------------------------------------------------------------------------
+  These are morphemes that pass ALL THREE criteria:
+    (i)  STRONG skeleton match (DIRECT or INFIX, both >=3 chars)
+    (ii) Literature-sourced reference match
+    (iii) Occurs in 2+ distinct LinA parent tokens
+
+  5 TIER-1 morpheme-level candidates:
+    DU-PU2-RE (skel=dpr, occ=3):
+      ~  dipira  (diphera (Cretan Hesy gloss; double-skin))
+      [DIRECT, pool=CretanSub, src=Hesy, parents=['DI-RI-NA-DU-PU2-RE', 'JA-DI-KI-TE-DU-PU2-RE', 'PA-TA-DA-DU-PU2-RE']]
+    DI-KI-TE (skel=dkt, occ=3):
+      ~  di-ka-ta-jo  (Diktaios Zeus)
+      [DIRECT, pool=LinB, src=DMic, parents=['A-DI-KI-TE', 'JA-DI-KI-TE', 'JA-DI-KI-TE-DU-PU2-RE']]
+    SA-RA-ME (skel=srm, occ=3):
+      ~  Sharruma  (Hurro-Hittite storm-god)
+      [DIRECT, pool=AnatolianIE, src=Mayer80, parents=['A-SA-SA-RA-ME', 'JA-SA-SA-RA-ME', 'SA-SA-RA-ME']]
+    SA-SA-RA-ME (skel=srm, occ=2):
+      ~  Sharruma  (Hurro-Hittite storm-god)
+      [DIRECT, pool=AnatolianIE, src=Mayer80, parents=['A-SA-SA-RA-ME', 'JA-SA-SA-RA-ME']]
+    KA-NA-SI (skel=kns, occ=2):
+      ~  knossos  (Knossos (Pre-Greek -ssos))
+      [DIRECT, pool=CretanSub, src=Beek14, parents=['U-NA-KA-NA-SI', 'U-NA-RU-KA-NA-SI']]
+
+  ALSO: TIER-2 morpheme-level candidates (STRONG match, no lit OR
+        PARTIAL+lit, occurring in 2+ tokens):
+    U-NA-KA-NA (skel=nkn, occ=2):
+      ~  anaks  (Lord (anax))
+      [DRIFT, pool=PreGreek, src=Beek14]
+    U-NA-RU-KA (skel=nrk, occ=2):
+      ~  Karkisa  (Hittite Karkesa)
+      [DRIFT, pool=AnatolianIE, src=Bryce05]
+    NA-KA-NA (skel=nkn, occ=2):
+      ~  anaks  (Lord (anax))
+      [DRIFT, pool=PreGreek, src=Beek14]
+    NA-RU-KA (skel=nrk, occ=2):
+      ~  Karkisa  (Hittite Karkesa)
+      [DRIFT, pool=AnatolianIE, src=Bryce05]
+
+==============================================================================
+H.  COMPOUND-LEVEL COMPOSITIONAL TRANSLATION PROPOSALS
+------------------------------------------------------------------------------
+  The following compounds can be GIVEN COMPOSITIONAL READINGS
+  if their proposed morpheme decompositions both score STRONG
+  (one is TIER 1/2; the other is at least defensible):
+
+  JA-DI-KI-TE-DU-PU2-RE  (composition score = 6)
+    best segmentation: JA-DI-KI-TE + DU-PU2-RE
+      JA-DI-KI-TE    ~  di-ka-ta-jo    (Diktaios Zeus)  [DIRECT, LinB, DMic]
+      DU-PU2-RE      ~  dipira         (diphera (Cretan Hesy gloss; double-skin))  [DIRECT, CretanSub, Hesy]
+    hypothesised compositional reading:
+      ~ "Diktaios Zeus + diphera (Cretan Hesy gloss; double-skin)"
+
+  DI-RI-NA-DU-PU2-RE  (composition score = 6)
+    best segmentation: DI-RI-NA + DU-PU2-RE
+      DI-RI-NA       ~  doron          (doron (gift))  [DIRECT, CretanSub, Beek10]
+      DU-PU2-RE      ~  dipira         (diphera (Cretan Hesy gloss; double-skin))  [DIRECT, CretanSub, Hesy]
+    hypothesised compositional reading:
+      ~ "doron (gift) + diphera (Cretan Hesy gloss; double-skin)"
+
+  PA-TA-DA-DU-PU2-RE  (composition score = 4)
+    best segmentation: PA-TA-DA + DU-PU2-RE
+      PA-TA-DA       ~  pipituna       (Pipituna (Cretan goddess))  [DRIFT, PreGreek, DMic/Hesy]
+      DU-PU2-RE      ~  dipira         (diphera (Cretan Hesy gloss; double-skin))  [DIRECT, CretanSub, Hesy]
+    hypothesised compositional reading:
+      ~ "Pipituna (Cretan goddess) + diphera (Cretan Hesy gloss; double-skin)"
+
+==============================================================================
+I.  CAVEATS
+------------------------------------------------------------------------------
+  1. Morpheme boundary identification is INTERPRETIVE.  LinA has
+     no attested word-division markers; 'morphemes' here are
+     hypothesised on the basis of substring recurrence alone.
+  2. A substring appearing in 2+ tokens does NOT prove etymological
+     morpheme identity.  Three alternative explanations remain:
+       (a) real morpheme;
+       (b) syllabographic coincidence (same phoneme sequence in
+           unrelated lexemes);
+       (c) partial-overlap artefact (two unrelated long tokens
+           happen to share a 2-3 syllable run).
+  3. The R273 symmetric matcher is FAR more permissive at the
+     morpheme-level than at the whole-token level, because
+     skeleton length is smaller (~3-5 consonants).  TIER-1
+     candidates at the morpheme level should be treated as
+     HYPOTHESES not as decipherments.
+  4. Composition score (Section H) is a heuristic; it does NOT
+     reflect the joint probability of both morpheme readings
+     being correct.
+  5. We have made no attempt to verify allomorphy or sound-law
+     correspondences between proposed morpheme variants
+     (e.g. A- ~ JA- ~ I- prefix alternation in headers).
+  6. LinA remains undeciphered.  These are CANDIDATE morpheme
+     translations; they are decipherment HYPOTHESES, not
+     established readings.
+
+==============================================================================
+J.  REPORT SUMMARY
+------------------------------------------------------------------------------
+  Curated R334 token inventory:        96
+  Syllabic tokens scanned:             96
+  Recurring candidate morphemes:       9
+  Recurring morpheme-skeletons:        11
+  TIER-1 morpheme-level candidates:    5
+  TIER-2 morpheme-level candidates:    4
+  Compositional readings reported:     3
+
+==============================================================================
