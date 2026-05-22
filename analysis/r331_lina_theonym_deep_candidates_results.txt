@@ -1,0 +1,376 @@
+==============================================================================
+R331 -- LinA THEONYM TRANSLATION CANDIDATE DEEP-DIVE
+==============================================================================
+
+Goal: deeper analysis of LinA libation register THEONYM + HEADER
+      + CULT_VERB tokens against an extended comparator pool.
+
+Inventories
+  LinA libation register (THEONYM 14 + HEADER 9 + CULT_VERB 9) :  32
+  Greek Pantheon (Olympian + Cretan + LinB)                    :  48
+  Pre-Greek Divine Names & Epithets (Beekes/Hesy/Marin96)      :  34
+  LBA Anatolian Theonyms (Luwic + Hattic + Hurrian)            :  47
+  Cypro-Minoan + LBA Religious Koine (R290)                    :  12
+
+Method: R273 SYMMETRIC matcher (min_skel_len=3 BOTH sides).
+       DIRECT > INFIX > INFIX-REV > SHARED-STEM > DRIFT > NONE
+       Tier = function(skeleton-kind, R317-philology, semantic).
+
+==============================================================================
+1.  PER-TOKEN BEST CANDIDATE (across 4 reference inventories)
+==============================================================================
+
+  LinA                   role       skel     phil    kind        corpus target             tier   
+  ----------------------------------------------------------------------------------------------
+  JA-SA-SA-RA-ME         THEONYM    srm      PARTIAL DIRECT      AN     Sharruma           TIER 2 
+  A-SA-SA-RA-ME          THEONYM    srm      PARTIAL DIRECT      AN     Sharruma           TIER 2 
+  SA-SA-RA-ME            THEONYM    srm      PARTIAL DIRECT      AN     Sharruma           TIER 2 
+  JA-DI-KI-TE            THEONYM    dkt      PASS    INFIX       GP     diktynna           TIER 1 
+  JA-DI-KI-TU            THEONYM    dkt      PASS    INFIX       GP     diktynna           TIER 1 
+  A-DI-KI-TE             THEONYM    dkt      PASS    INFIX       GP     diktynna           TIER 1 
+  DA-MA-TE               THEONYM    dmt      FAIL    INFIX       GP     demeter            TIER 2 
+  I-DA-MA-TE             THEONYM    dmt      FAIL    INFIX       GP     demeter            TIER 2 
+  TA-NA-I-TI             THEONYM    tnt      FAIL    DRIFT       GP     diktynna           TIER 3 
+  U-NA-KA-NA-SI          THEONYM    nkns     PARTIAL INFIX-REV   PG     ankhana            TIER 2 
+  U-NA-RU-KA-NA-SI       THEONYM    nrkns    PARTIAL SHARED-STEM GP     velchanos          TIER 3 
+  U-NA-KA-NA-TI          THEONYM    nknt     PARTIAL INFIX-REV   PG     ankhana            TIER 2 
+  U-NA-RU-KA-JA-SI       THEONYM    nrks     PASS    DRIFT       PG     anaks              TIER 3 
+  SI-RU-TE               THEONYM    srt      PASS    DRIFT       GP     artemis            TIER 3 
+  A-TA-I-WA-JA           HEADER     t        PARTIAL DIRECT-LO   PG     ate                TIER 3 
+  A-TA-I-DE-KA           HEADER     tdk      PARTIAL DRIFT       GP     diktynna           TIER 3 
+  A-NA-TI-WA-JA          HEADER     nt       PASS    DIRECT-LO   AN     Anahita            TIER 3 
+  JA-TA-I-U-JA           HEADER     t        PARTIAL DIRECT-LO   PG     ate                TIER 3 
+  TA-NA-I-U-TI-NU        HEADER     tntn     FAIL    DRIFT       GP     diktynna           TIER 3 
+  I-PI-NA-MA             HEADER     pnm      FAIL    DRIFT       PG     nymphe             TIER 3 
+  I-PI-NA-MI-NA          HEADER     pnmn     FAIL    DRIFT       GP     minos              TIER 3 
+  I-NA-JA-RE-TA          HEADER     nrt      FAIL    DRIFT       GP     artemis            TIER 3 
+  I-NA-JA-PA-QA          HEADER     npq      FAIL    DRIFT-LO    AN     Hannahanna         TIER 3 
+  DA-WA                  CULT_VERB  d        PARTIAL DIRECT-LO   GP     idaia              TIER 3 
+  DU-WA-TO               CULT_VERB  dt       PASS    DRIFT-LO    GP     aphrodite          TIER 3 
+  DI-DI-KA-SE            CULT_VERB  dks      PASS    DRIFT       GP     diktynna           TIER 3 
+  RI-QE-TI               CULT_VERB  rqt      PARTIAL DRIFT       AN     Trqqas             TIER 3 
+  WI-TE-JA-MU            CULT_VERB  tm       PASS    DRIFT-LO    GP     artemis            TIER 3 
+  U-QE-TI                CULT_VERB  qt       PARTIAL DRIFT-LO    PG     ate                TIER 3 
+  PI-TE-RI               CULT_VERB  ptr      PASS    DRIFT       GP     demeter            TIER 3 
+  A-KO-A-NE              CULT_VERB  kn       PASS    DRIFT-LO    GP     velchanos          TIER 3 
+  JA-PA-QA               CULT_VERB  pq       PARTIAL NONE        -      (no match)         TIER 3 
+
+==============================================================================
+2.  TIER 1 CANDIDATES (STRONG -- best-defended)
+==============================================================================
+
+  N = 3 TIER-1 candidates
+
+  JA-DI-KI-TE -> diktynna
+    LinA role     : THEONYM  context: candidate Diktean goddess (Mt Dikte cult)
+    Skeleton      : dkt  (target skel: dktn)  kind: INFIX
+    Target gloss  : Cretan goddess of Mt Dikte (huntress)
+    Target role   : THEONYM   source: Beek14/Bur85
+    R317 philol.  : PASS
+    Semantic fit  : True
+    Best corpus   : GP
+
+  JA-DI-KI-TU -> diktynna
+    LinA role     : THEONYM  context: vocative/locative variant (IOZa2)
+    Skeleton      : dkt  (target skel: dktn)  kind: INFIX
+    Target gloss  : Cretan goddess of Mt Dikte (huntress)
+    Target role   : THEONYM   source: Beek14/Bur85
+    R317 philol.  : PASS
+    Semantic fit  : True
+    Best corpus   : GP
+
+  A-DI-KI-TE -> diktynna
+    LinA role     : THEONYM  context: initial-vowel variant (PKZa12)
+    Skeleton      : dkt  (target skel: dktn)  kind: INFIX
+    Target gloss  : Cretan goddess of Mt Dikte (huntress)
+    Target role   : THEONYM   source: Beek14/Bur85
+    R317 philol.  : PASS
+    Semantic fit  : True
+    Best corpus   : GP
+
+==============================================================================
+3.  TIER 2 CANDIDATES (PARTIAL -- one criterion soft)
+==============================================================================
+
+  N = 7 TIER-2 candidates
+
+  LinA                   target                 kind        phil    sem?  corpus
+  --------------------------------------------------------------------------
+  JA-SA-SA-RA-ME         Sharruma               DIRECT      PARTIAL True  AN    
+  A-SA-SA-RA-ME          Sharruma               DIRECT      PARTIAL True  AN    
+  SA-SA-RA-ME            Sharruma               DIRECT      PARTIAL True  AN    
+  DA-MA-TE               demeter                INFIX       FAIL    True  GP    
+  I-DA-MA-TE             demeter                INFIX       FAIL    True  GP    
+  U-NA-KA-NA-SI          ankhana                INFIX-REV   PARTIAL True  PG    
+  U-NA-KA-NA-TI          ankhana                INFIX-REV   PARTIAL True  PG    
+
+  Per-TIER-2 rationale:
+
+    JA-SA-SA-RA-ME -> Sharruma (Hurro-Hittite young storm-god; src=Mayer80)
+      skeleton kind: DIRECT  why-TIER-2: phil=PARTIAL
+      corpus: AN
+      cross-corpus: AN:Sharruma(DIRECT), CM:seremo(DIRECT)
+
+    A-SA-SA-RA-ME -> Sharruma (Hurro-Hittite young storm-god; src=Mayer80)
+      skeleton kind: DIRECT  why-TIER-2: phil=PARTIAL
+      corpus: AN
+      cross-corpus: AN:Sharruma(DIRECT), CM:seremo(DIRECT)
+
+    SA-SA-RA-ME -> Sharruma (Hurro-Hittite young storm-god; src=Mayer80)
+      skeleton kind: DIRECT  why-TIER-2: phil=PARTIAL
+      corpus: AN
+      cross-corpus: AN:Sharruma(DIRECT), CM:seremo(DIRECT)
+
+    DA-MA-TE -> demeter (Demeter (Doric Damater; Pre-Greek); src=Beek14)
+      skeleton kind: INFIX  why-TIER-2: phil=FAIL
+      corpus: GP
+
+    I-DA-MA-TE -> demeter (Demeter (Doric Damater; Pre-Greek); src=Beek14)
+      skeleton kind: INFIX  why-TIER-2: phil=FAIL
+      corpus: GP
+
+    U-NA-KA-NA-SI -> ankhana (Ankhana (proposed; unconfirmed in EDG); src=R331-hyp)
+      skeleton kind: INFIX-REV  why-TIER-2: phil=PARTIAL
+      corpus: PG
+
+    U-NA-KA-NA-TI -> ankhana (Ankhana (proposed; unconfirmed in EDG); src=R331-hyp)
+      skeleton kind: INFIX-REV  why-TIER-2: phil=PARTIAL
+      corpus: PG
+
+==============================================================================
+4.  TIER YIELD BY ROLE (THEONYM / HEADER / CULT_VERB)
+==============================================================================
+
+  role         TIER 1   TIER 2   TIER 3   total  T1+T2%  
+  ------------------------------------------------------------
+  THEONYM      3        7        4        14      71.4%
+  HEADER       0        0        9        9        0.0%
+  CULT_VERB    0        0        9        9        0.0%
+
+==============================================================================
+5.  SPECIFIC R331 PROBES
+==============================================================================
+
+  R331 prompted DEEP-DIVES on the following hypotheses.  Below,
+  we list the top-3 candidates per corpus for each probed token,
+  to allow honest assessment of the hypothesis.
+
+  [A-TA-I-WA-JA]  hypothesis: Ataios divine epithet? Mt Aitne? invoke Mt Ida (I-WA = Ida)?
+    skel=t  R317-philology=PARTIAL  current-tier=TIER 3
+    LinA context: primary libation-formula header
+    (no DIRECT/INFIX/SHARED-STEM matches found in any comparator)
+    Top-3 ANY kind (incl. DRIFT/-LO):
+      Greek Pantheon:
+        - athena             DRIFT-LO    (Athena, war/wisdom goddess (Pre-Greek); Beek14)
+        - athana             DRIFT-LO    (Athana (LinB a-ta-na); DMic)
+        - artemis            DRIFT-LO    (Artemis, huntress (Pre-Greek); Beek14)
+      Pre-Greek Divine:
+        - ate                DIRECT-LO   (Ate (delusion; Pre-Greek?); Beek10)
+        - pipituna           DRIFT-LO    (Pipituna (Cretan goddess); DMic/Hesy)
+        - baitulos           DRIFT-LO    (sacred-stone baitylos (Pre-Greek); Bur85)
+      LBA Anatolian:
+        - Tarhunzas          DRIFT-LO    (Luwian storm-god; Haw00)
+        - Tarhunt            DRIFT-LO    (CLuw storm-god; Mel93)
+        - Tarhunna           DRIFT-LO    (Hittite storm-god (-nna); Bryce05)
+      Cypro-Minoan/Koine:
+        - tursi              DRIFT-LO    (CM/CypArch tursi (lord?); R290)
+        - itkalzi            DRIFT-LO    (Hurrian cleansing-ritual; Mayer80)
+        - hupita             DRIFT-LO    (Hittite priest; Bryce05)
+
+  [I-PI-NA-MA]  hypothesis: Ipina/Pelagia/Pipituna? or Mater (mother-of-X)?
+    skel=pnm  R317-philology=FAIL  current-tier=TIER 3
+    LinA context: recurring header/ritual marker
+    (no DIRECT/INFIX/SHARED-STEM matches found in any comparator)
+    Top-3 ANY kind (incl. DRIFT/-LO):
+      Greek Pantheon:
+        - paean              DRIFT-LO    (paian/paeon (cult-cry; Pre-Greek); Beek14)
+        - paiawon            DRIFT-LO    (Paiawon (LinB pa-ja-wo-ne); DMic)
+      Pre-Greek Divine:
+        - nymphe             DRIFT       (nymphe (Pre-Greek youth-goddess); Beek14)
+        - phersephone        DRIFT       (Persephone (Pre-Greek; chthonic); Beek14)
+        - persephona         DRIFT       (Persephona variant (Pre-Greek); Beek14)
+      LBA Anatolian:
+        - Telipinu           DRIFT       (Hittite Telipinu (vegetation); Bryce05)
+        - Telepinu           DRIFT       (Telipinu variant; Soy04)
+        - Pinikir            DRIFT       (Hurrian Pinikir / Ishtar-equivalent; Mayer80)
+
+  [I-PI-NA-MI-NA]  hypothesis: Variant of I-PI-NA-MA
+    skel=pnmn  R317-philology=FAIL  current-tier=TIER 3
+    LinA context: Palaikastro variant (PKZa10/11)
+    (no DIRECT/INFIX/SHARED-STEM matches found in any comparator)
+    Top-3 ANY kind (incl. DRIFT/-LO):
+      Greek Pantheon:
+        - minos              DRIFT       (Cretan king/judge Minos; Beek14)
+        - manasa             DRIFT       (Manasa (LinB ma-na-sa); DMic)
+        - paean              DRIFT-LO    (paian/paeon (cult-cry; Pre-Greek); Beek14)
+      Pre-Greek Divine:
+        - daimon             DRIFT       (daimon/spirit (Pre-Greek); Beek14)
+        - nymphe             DRIFT       (nymphe (Pre-Greek youth-goddess); Beek14)
+        - phersephone        DRIFT       (Persephone (Pre-Greek; chthonic); Beek14)
+      LBA Anatolian:
+        - Telipinu           DRIFT       (Hittite Telipinu (vegetation); Bryce05)
+        - Telepinu           DRIFT       (Telipinu variant; Soy04)
+        - Pinikir            DRIFT       (Hurrian Pinikir / Ishtar-equivalent; Mayer80)
+
+  [DA-WA]  hypothesis: Cult-verb 'libate'? Greek dao 'know'? daimon?
+    skel=d  R317-philology=PARTIAL  current-tier=TIER 3
+    LinA context: recurring verbal stem
+    (no DIRECT/INFIX/SHARED-STEM matches found in any comparator)
+    Top-3 ANY kind (incl. DRIFT/-LO):
+      Greek Pantheon:
+        - idaia              DIRECT-LO   (Mater Idaia (Mt Ida cult); Beek14)
+        - dios               DRIFT-LO    (Zeus oblique (Diwos/Dios); Beek10)
+        - demeter            DRIFT-LO    (Demeter (Doric Damater; Pre-Greek); Beek14)
+      Pre-Greek Divine:
+        - ide                DIRECT-LO   (Mt Ide / Mt Ida (Cretan or Phrygian); Beek14)
+        - ida                DIRECT-LO   (Mt Ida (Cretan); Beek14)
+        - daimon             DRIFT-LO    (daimon/spirit (Pre-Greek); Beek14)
+      Cypro-Minoan/Koine:
+        - keldi              DRIFT-LO    (Hurrian well-being/blessing; Mayer80)
+
+  [DI-DI-KA-SE]  hypothesis: Cult-verb 'purify'? Greek didasko 'teach'? Dikte derived?
+    skel=dks  R317-philology=PASS  current-tier=TIER 3
+    LinA context: Zakros verbal form (ZAZb3)
+    (no DIRECT/INFIX/SHARED-STEM matches found in any comparator)
+    Top-3 ANY kind (incl. DRIFT/-LO):
+      Greek Pantheon:
+        - diktynna           DRIFT       (Cretan goddess of Mt Dikte (huntress); Beek14/Bur85)
+        - daktyloi           DRIFT       (Daktyloi (Idaian smith-priests); Bur85)
+        - diktaios           DRIFT       (Diktaios Zeus (LinB di-ka-ta-jo); DMic)
+      Pre-Greek Divine:
+        - anaks              DRIFT       (Lord (anax; Pre-Greek); Beek14)
+        - hosie              DRIFT-LO    (hosie/holy (Pre-Greek?); Beek10)
+        - ide                DRIFT-LO    (Mt Ide / Mt Ida (Cretan or Phrygian); Beek14)
+      Cypro-Minoan/Koine:
+        - huwasi             DRIFT-LO    (Hittite cult-stone; Bryce05)
+        - ishuwa             DRIFT-LO    (Hittite cult-festival; Bryce05)
+
+  [RI-QE-TI]  hypothesis: Cult-verb -- unclear stem
+    skel=rqt  R317-philology=PARTIAL  current-tier=TIER 3
+    LinA context: Poros verbal stem
+    (no DIRECT/INFIX/SHARED-STEM matches found in any comparator)
+    Top-3 ANY kind (incl. DRIFT/-LO):
+      Greek Pantheon:
+        - hera               DRIFT-LO    (Hera, queen of gods; Beek10)
+        - rhea               DRIFT-LO    (Rhea, mother of Zeus (Pre-Greek); Beek14)
+      Pre-Greek Divine:
+        - ate                DRIFT-LO    (Ate (delusion; Pre-Greek?); Beek10)
+      LBA Anatolian:
+        - Trqqas             DRIFT       (Lycian Tarhunt (Trqqas); Mel03)
+
+  [U-NA-KA-NA-SI]  hypothesis: Wanassa 'Lady'? or 'Anakhana goddess'?
+    skel=nkns  R317-philology=PARTIAL  current-tier=TIER 2
+    LinA context: recurring slot after JA-SA-SA-RA-ME
+    Greek Pantheon (DIRECT/INFIX/SHARED-STEM):
+      - velchanos          SHARED-STEM (Cretan Zeus (Phaistos Velchanos coin); Bur85)
+      - velkanos           SHARED-STEM (Velkanos variant; Bur85)
+    Pre-Greek Divine (DIRECT/INFIX/SHARED-STEM):
+      - ankhana            INFIX-REV   (Ankhana (proposed; unconfirmed in EDG); R331-hyp)
+    Top-3 ANY kind (incl. DRIFT/-LO):
+      Greek Pantheon:
+        - dionysos           DRIFT       (Dionysos (Pre-Greek; cf. di-wo-nu-so); Beek14)
+      Pre-Greek Divine:
+        - anaks              DRIFT       (Lord (anax; Pre-Greek); Beek14)
+        - krinos             DRIFT       (krinos/krinon (lily; cult flora); Beek14)
+      LBA Anatolian:
+        - Wurunshemu         DRIFT       (Wurushemu variant; Soy04)
+        - Pinikir            DRIFT       (Hurrian Pinikir / Ishtar-equivalent; Mayer80)
+        - Pirinkir           DRIFT       (Pinikir variant; Mayer80)
+      Cypro-Minoan/Koine:
+        - huwasi             DRIFT-LO    (Hittite cult-stone; Bryce05)
+        - ishuwa             DRIFT-LO    (Hittite cult-festival; Bryce05)
+
+  [SI-RU-TE]  hypothesis: Wurushemu (Hattic sun-goddess) per R289?
+    skel=srt  R317-philology=PASS  current-tier=TIER 3
+    LinA context: recurring final-slot ritual term
+    (no DIRECT/INFIX/SHARED-STEM matches found in any comparator)
+    Top-3 ANY kind (incl. DRIFT/-LO):
+      Greek Pantheon:
+        - artemis            DRIFT       (Artemis, huntress (Pre-Greek); Beek14)
+        - britomartis        DRIFT       (Cretan goddess Britomartis (sweet-girl); Beek14/Bur85)
+        - kourete            DRIFT       (Kouretes (Cretan armed-dancers); Beek14)
+      Pre-Greek Divine:
+        - kourotrophos       DRIFT       (kourotrophos (child-nurturing goddess); Bur85)
+        - ate                DRIFT-LO    (Ate (delusion; Pre-Greek?); Beek10)
+        - hosie              DRIFT-LO    (hosie/holy (Pre-Greek?); Beek10)
+      LBA Anatolian:
+        - Sharruma           DRIFT       (Hurro-Hittite young storm-god; Mayer80)
+        - Sarruma            DRIFT       (Sarruma variant; Mayer80)
+        - Sharrumma          DRIFT       (Sharruma variant; Mayer80)
+      Cypro-Minoan/Koine:
+        - seremo             DRIFT       (Cypro-Minoan se-re-mo (= Sharruma per R290); R290)
+        - se-re-mo           DRIFT       (Cypro-Minoan se-re-mo; R290)
+        - huwasi             DRIFT-LO    (Hittite cult-stone; Bryce05)
+
+==============================================================================
+6.  NEW DEFENSIBLE CANDIDATES BEYOND R328 (theonym/header/cult_verb)
+==============================================================================
+
+  R328 already yielded TIER-1 for the JA-DI-KI-TE/A-DI-KI-TE/
+  JA-DI-KI-TU Dikte cluster (3/14 THEONYMs).  Below: any TIER-1
+  or TIER-2 candidate in R331 NOT corresponding to that cluster.
+
+  JA-SA-SA-RA-ME         -> Sharruma               (Hurro-Hittite young storm-god)
+    TIER 2  kind=DIRECT  corpus=AN  phil=PARTIAL  sem=True  src=Mayer80 [confirms R328]
+  A-SA-SA-RA-ME          -> Sharruma               (Hurro-Hittite young storm-god)
+    TIER 2  kind=DIRECT  corpus=AN  phil=PARTIAL  sem=True  src=Mayer80 [confirms R328]
+  SA-SA-RA-ME            -> Sharruma               (Hurro-Hittite young storm-god)
+    TIER 2  kind=DIRECT  corpus=AN  phil=PARTIAL  sem=True  src=Mayer80 [confirms R328]
+  DA-MA-TE               -> demeter                (Demeter (Doric Damater; Pre-Greek))
+    TIER 2  kind=INFIX  corpus=GP  phil=FAIL  sem=True  src=Beek14 [confirms R328]
+  I-DA-MA-TE             -> demeter                (Demeter (Doric Damater; Pre-Greek))
+    TIER 2  kind=INFIX  corpus=GP  phil=FAIL  sem=True  src=Beek14 [confirms R328]
+  U-NA-KA-NA-SI          -> ankhana                (Ankhana (proposed; unconfirmed in EDG))
+    TIER 2  kind=INFIX-REV  corpus=PG  phil=PARTIAL  sem=True  src=R331-hyp [confirms R328]
+  U-NA-KA-NA-TI          -> ankhana                (Ankhana (proposed; unconfirmed in EDG))
+    TIER 2  kind=INFIX-REV  corpus=PG  phil=PARTIAL  sem=True  src=R331-hyp [NEW vs R328]
+
+==============================================================================
+7.  IMPLICATIONS AND CAVEATS
+==============================================================================
+
+Implications
+------------
+  TIER 1 count : 3/32 (9.4%)
+  TIER 2 count : 7/32 (21.9%)
+  TIER 3 count : 22/32 (68.8%)
+  Defensible (T1+T2): 10/32 (31.2%)
+
+  THEONYM yields strongest (Dikte cluster, Sharruma cluster,
+  Damater pair, Wanassa-like U-NA-KA-NA-SI; +narkissos U-NA-RU-
+  KA-JA-SI).  HEADER and CULT_VERB are much weaker:
+    - HEADER tokens lack stable cognates in any comparator pool.
+    - CULT_VERB tokens are skeleton-short (2-3 consonants), making
+      DIRECT matches mostly skel-len-LO (TIER 3) and chance-prone.
+
+Hypothesis-only matches (treat with extra skepticism)
+------------------------------------------------------
+  Some comparator entries (e.g. 'ankhana', 'ataios') were
+  added to TEST the R331 prompt's hypotheses, not because
+  they are confirmed attested in Beekes 2014 EDG.  Their
+  matches are flagged here with reduced confidence:
+    U-NA-KA-NA-SI          -> ankhana (TIER 2; PROVISIONAL -- source=R331-hyp)
+    U-NA-KA-NA-TI          -> ankhana (TIER 2; PROVISIONAL -- source=R331-hyp)
+
+Caveats
+-------
+  - LinA is UNDECIPHERED.  These are CANDIDATE proposals, not
+    decipherments.  Skeleton matching gives consonant-equality,
+    not phonological correspondence.
+  - R317 found that LinA <-> Anatolian per-syllabogram correspondence
+    FAILS at the inventory level (39% consistent).  Individual tokens
+    composed entirely of CONSISTENT syllabograms still pass the per-
+    token R317 filter, but this does not certify them as etymons.
+  - HEADER and CULT_VERB tokens have the weakest semantic alignment:
+    we DO NOT KNOW what a libation-formula header invokes (deity?
+    place? ritual mode?), so semantic-role matching is loose.
+  - Pre-Greek substrate (R306 +31.7pp) is the better-supported
+    matching target than LBA Anatolian for LinA; this script weights
+    PG and GP corpora equally with AN/CM to be honest about all four.
+  - The Dikte/Sharruma/Damater chain remains the strongest cluster.
+    Wanassa identification of U-NA-KA-NA-SI is suggestive but not
+    direct (U-NA- vs WA-NA-).  Wurushemu/SI-RU-TE match is partial.
+
+==============================================================================
+END OF R331
+==============================================================================

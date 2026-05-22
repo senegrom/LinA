@@ -1,0 +1,512 @@
+==============================================================================
+R330 -- EXPANDED LinA TOPONYM TRANSLATION CANDIDATE SCAN
+==============================================================================
+
+Goal: extend R328's 32-toponym scan to a 75+-toponym inventory,
+      with an EXPANDED reference corpus combining LinB Cretan +
+      classical Greek geographers + Pre-Greek suffixes + Egyptian
+      Keftiu list.  Apply multi-source attestation as a tier
+      promoter (TIER 1 requires >=2 corroborating sources).
+
+Inventories:
+  LinA toponym tokens                          :  80
+  LinB-attested Cretan toponyms (BO73/DMic)    :  35
+  Classical Greek Cretan (Strabo/StB/Hes)      :  56
+  Pre-Greek toponym suffixes (Beekes 2014)     :  12
+  Egyptian Keftiu (Kom el-Hetan, c.1380 BCE)   :  8
+
+Method:
+  R273 SYMMETRIC matcher (min_skel_len=3 BOTH sides).
+  DIRECT > INFIX > INFIX-REV > SHARED-STEM(>=3) > DRIFT(>=2)
+  Cross-corpus check: count how many of {LinB, Greek, Egy} have a
+  STRONG skeleton-match for the LinA token. >=2 = multi-source.
+
+Tier definitions:
+  TIER 1 = DIRECT/INFIX skel + PASS R317 + sem match
+           + MULTI-SOURCE (>=2 corroborating Cretan corpora)
+  TIER 2 = DIRECT/INFIX skel + (PASS or PARTIAL R317) + sem match
+           + one corroborating source
+           OR DIRECT/INFIX with one criterion soft (single source)
+  TIER 3 = skeleton-only / no match / FAIL philology + no source
+
+==============================================================================
+1.  PER-TOKEN BEST CANDIDATE (across LinB / Greek / Egyptian)
+==============================================================================
+
+  LinA             skel    phil    kind        corp target             n_src tier   
+  ------------------------------------------------------------------------------------------
+  I-DA             d       FAIL    DIRECT-LO   LB   da-wo              0     TIER 3 
+  I-DA-A           d       FAIL    DIRECT-LO   LB   da-wo              0     TIER 3 
+  I-DA-MI          dm      FAIL    DRIFT-LO    LB   da-wo              0     TIER 3 
+  DI-KI-TE         dkt     PASS    DIRECT      LB   di-ka-ta           2     TIER 1 
+  JA-DI-KI-TE      dkt     PASS    DIRECT      LB   di-ka-ta           2     TIER 1 
+  JA-DI-KI-TU      dkt     PASS    DIRECT      LB   di-ka-ta           2     TIER 1 
+  A-DI-KI-TE       dkt     PASS    DIRECT      LB   di-ka-ta           2     TIER 1 
+  SE-TO-I-JA       st      PASS    DIRECT-LO   LB   se-to-i-ja         0     TIER 3 
+  KU-PA-NU         kpn     FAIL    DRIFT       GR   drepanon           0     TIER 3 
+  KU-PA3-NU        kpn     FAIL    DRIFT       GR   drepanon           0     TIER 3 
+  KU-NI-SU         kns     FAIL    DIRECT      LB   ko-no-so           3     TIER 2 
+  PA-I-TO          pt      FAIL    DIRECT-LO   LB   pa-i-to            0     TIER 3 
+  TU-RU-SA         trs     FAIL    DIRECT      LB   tu-ri-so           1     TIER 2 
+  SU-KI-RI-TA      skrt    FAIL    DIRECT      LB   su-ki-ri-ta        1     TIER 2 
+  WI-NA-DU         nd      PASS    DRIFT-LO    LB   da-wo              0     TIER 3 
+  DA-WA            d       PARTIAL DIRECT-LO   LB   da-wo              0     TIER 3 
+  DA-WO            d       FAIL    DIRECT-LO   LB   da-wo              0     TIER 3 
+  KI-RE-TA-NA      krtn    FAIL    SHARED-STEM LB   su-ki-ri-ta        0     TIER 3 
+  KU-RA            kr      PARTIAL DRIFT-LO    LB   su-ki-ri-ta        0     TIER 3 
+  ME-ZA            mz      PASS    NONE        -    (no match)         0     TIER 3 
+  KU-DO-NI         kdn     FAIL    DIRECT      LB   ku-do-ni-ja        2     TIER 2 
+  MA-DI            md      PARTIAL DRIFT-LO    LB   da-wo              0     TIER 3 
+  PA-JA-RE         pr      FAIL    DRIFT-LO    LB   pi-ri-to           0     TIER 3 
+  PA3-NI-NA        pn      FAIL    DIRECT-LO   LB   pa-ja-ne           0     TIER 3 
+  PA3-NI-WI        pn      FAIL    DIRECT-LO   LB   pa-ja-ne           0     TIER 3 
+  A-SI-JA-KA       sk      PASS    DRIFT-LO    LB   su-ki-ri-ta        0     TIER 3 
+  MI-NU-TE         mnt     PASS    DRIFT       LB   a-mi-ni-so         0     TIER 3 
+  KI-RE-TA2        krt     FAIL    INFIX       LB   su-ki-ri-ta        1     TIER 2 
+  MA-KA-RI-TE      mkrt    PARTIAL SHARED-STEM LB   su-ki-ri-ta        0     TIER 3 
+  DA-KU-SE-NE      dksn    FAIL    INFIX-REV   EG   dikys              1     TIER 2 
+  TA-PI-SI-DI      tpsd    PASS    DRIFT       GR   phaistos           0     TIER 3 
+  RA-DA            rd      PARTIAL DRIFT-LO    LB   da-wo              0     TIER 3 
+  PU-RA-A          pr      PASS    DRIFT-LO    LB   pi-ri-to           0     TIER 3 
+  SI-RU-TE-RI      srtr    PASS    DRIFT       LB   tu-ri-so           0     TIER 3 
+  TI-RI-DA         trd     FAIL    DRIFT       LB   tu-ri-so           0     TIER 3 
+  KU-MA-NA         kmn     FAIL    DRIFT       LB   a-mi-ni-so         0     TIER 3 
+  PA-NU            pn      PARTIAL DIRECT-LO   LB   pa-ja-ne           0     TIER 3 
+  RU-MA-A          rm      PASS    DRIFT-LO    LB   su-ri-mo           0     TIER 3 
+  A-PA-I-A         p       PARTIAL DRIFT-LO    LB   pa-i-to            0     TIER 3 
+  RA-DI            rd      PASS    DRIFT-LO    LB   da-wo              0     TIER 3 
+  TU-NI            tn      FAIL    DIRECT-LO   LB   u-ta-no            0     TIER 3 
+  DA-KU-NA         dkn     FAIL    DRIFT       LB   ko-no-so           0     TIER 3 
+  RA-MI-NI         rmn     PARTIAL DRIFT       LB   a-mi-ni-so         0     TIER 3 
+  DA-DU-MI-NE      dmn     PARTIAL DRIFT       LB   a-mi-ni-so         0     TIER 3 
+  PA-SA-RI-JA      psr     FAIL    DRIFT       LB   su-ri-mo           0     TIER 3 
+  U-DI-MI          dm      PARTIAL DRIFT-LO    LB   da-wo              0     TIER 3 
+  RA-JA            r       PASS    DIRECT-LO   LB   e-ra               0     TIER 3 
+  WI-JA-NA         n       PASS    DRIFT-LO    LB   ko-no-so           0     TIER 3 
+  A-KA-NU          kn      PASS    DIRECT-LO   LB   a-ka-no            0     TIER 3 
+  RA-DU            rd      PASS    DRIFT-LO    LB   da-wo              0     TIER 3 
+  A-PA-TA-WA       pt      PARTIAL DIRECT-LO   LB   pa-i-to            0     TIER 3 
+  KU-DO-NI-JA      kdn     FAIL    DIRECT      LB   ku-do-ni-ja        2     TIER 2 
+  TY-LI-SO         tls     UNKNOWN DIRECT      GR   tylissos           1     TIER 3 
+  KY-DO-NI-A       kdn     PARTIAL DIRECT      LB   ku-do-ni-ja        2     TIER 2 
+  A-MI-NI          mn      PARTIAL DRIFT-LO    LB   a-mi-ni-so         0     TIER 3 
+  MA-LI-A          ml      PARTIAL DIRECT-LO   GR   malla              0     TIER 3 
+  TE-KE            tk      PASS    NONE        -    (no match)         0     TIER 3 
+  TE-KI            tk      PASS    NONE        -    (no match)         0     TIER 3 
+  NA-TI            nt      PARTIAL DIRECT-LO   LB   wi-na-to           0     TIER 3 
+  TA-TI            t       PARTIAL DRIFT-LO    LB   pa-i-to            0     TIER 3 
+  KA-NU-TI         knt     PASS    DRIFT       LB   ko-no-so           0     TIER 3 
+  PI-SA            ps      PARTIAL DRIFT-LO    GR   phaistos           0     TIER 3 
+  A-RI-NI-TA       rnt     FAIL    DRIFT       GR   polyrrhenia        0     TIER 3 
+  KI-RI-TA2        krt     FAIL    INFIX       LB   su-ki-ri-ta        1     TIER 2 
+  DA-RI-DA         drd     FAIL    DRIFT       GR   drepanon           0     TIER 3 
+  MA-KA-I-TA       mkt     FAIL    DRIFT       LB   ru-ki-to           0     TIER 3 
+  PA-TA-NE         ptn     FAIL    INFIX       GR   hierapytna         1     TIER 2 
+  KA-RU            kr      PASS    DRIFT-LO    LB   su-ki-ri-ta        0     TIER 3 
+  DI-NA            dn      PARTIAL DRIFT-LO    LB   ku-do-ni-ja        0     TIER 3 
+  KI-RA            kr      PASS    DRIFT-LO    LB   su-ki-ri-ta        0     TIER 3 
+  PA-RA            pr      PARTIAL DRIFT-LO    LB   pi-ri-to           0     TIER 3 
+  RI-KA-TA         rkt     FAIL    DIRECT      LB   ru-ki-to           2     TIER 2 
+  U-TA-NO          tn      FAIL    DIRECT-LO   LB   u-ta-no            0     TIER 3 
+  RU-KI-TO         rkt     PASS    DIRECT      LB   ru-ki-to           2     TIER 1 
+  KU-TA-TO         kt      FAIL    DIRECT-LO   LB   ku-ta-to           0     TIER 3 
+  KA-TA-RA         ktr     PASS    DIRECT      LB   ka-ta-ra           1     TIER 2 
+  RI-JO-NO         rn      FAIL    DIRECT-LO   LB   ri-jo-no           0     TIER 3 
+  RA-SU-TO         rst     PASS    DIRECT      LB   ra-su-to           1     TIER 2 
+  MA-SO-MO         msm     FAIL    DIRECT      LB   ma-so-mo           1     TIER 2 
+  SU-RI-MO         srm     FAIL    DIRECT      LB   su-ri-mo           1     TIER 2 
+
+==============================================================================
+2.  TIER 1 CANDIDATES (STRONG -- multi-source, philology PASS)
+==============================================================================
+
+  N = 5 TIER-1 candidates
+
+  DI-KI-TE -> di-ka-ta
+    LinA context : Mt Dikte (libation, multi-site)
+    LinA skel    : dkt
+    Target gloss : Dikta (LB; Mt Dikte locative)
+    Source(s)    : LinB, Greek (n=2)
+    Skeleton kind: DIRECT  (target skel: dkt)
+    R317 philol. : PASS
+    Cross-corp.  : LinB:di-ka-ta(DIRECT), Greek:dikte(DIRECT)
+
+  JA-DI-KI-TE -> di-ka-ta
+    LinA context : epithet form 'of Dikte'
+    LinA skel    : dkt
+    Target gloss : Dikta (LB; Mt Dikte locative)
+    Source(s)    : LinB, Greek (n=2)
+    Skeleton kind: DIRECT  (target skel: dkt)
+    R317 philol. : PASS
+    Cross-corp.  : LinB:di-ka-ta(DIRECT), Greek:dikte(DIRECT)
+
+  JA-DI-KI-TU -> di-ka-ta
+    LinA context : vocative/locative form (IOZa2)
+    LinA skel    : dkt
+    Target gloss : Dikta (LB; Mt Dikte locative)
+    Source(s)    : LinB, Greek (n=2)
+    Skeleton kind: DIRECT  (target skel: dkt)
+    R317 philol. : PASS
+    Cross-corp.  : LinB:di-ka-ta(DIRECT), Greek:dikte(DIRECT)
+
+  A-DI-KI-TE -> di-ka-ta
+    LinA context : initial-vowel variant (PKZa12)
+    LinA skel    : dkt
+    Target gloss : Dikta (LB; Mt Dikte locative)
+    Source(s)    : LinB, Greek (n=2)
+    Skeleton kind: DIRECT  (target skel: dkt)
+    R317 philol. : PASS
+    Cross-corp.  : LinB:di-ka-ta(DIRECT), Greek:dikte(DIRECT)
+
+  RU-KI-TO -> ru-ki-to
+    LinA context : Lyktos (LB direct)
+    LinA skel    : rkt
+    Target gloss : Lyttos (LB direct)
+    Source(s)    : LinB, Egy (n=2)
+    Skeleton kind: DIRECT  (target skel: rkt)
+    R317 philol. : PASS
+    Cross-corp.  : LinB:ru-ki-to(DIRECT), Egy:rakata(DIRECT)
+
+==============================================================================
+3.  TIER 2 CANDIDATES (PARTIAL -- one criterion soft)
+==============================================================================
+
+  N = 15 TIER-2 candidates
+
+  LinA             target             kind        phil    sem?  corp n_src
+  --------------------------------------------------------------------------
+  KU-NI-SU         ko-no-so           DIRECT      FAIL    True  LB   3    
+  TU-RU-SA         tu-ri-so           DIRECT      FAIL    True  LB   1    
+  SU-KI-RI-TA      su-ki-ri-ta        DIRECT      FAIL    True  LB   1    
+  KU-DO-NI         ku-do-ni-ja        DIRECT      FAIL    True  LB   2    
+  KI-RE-TA2        su-ki-ri-ta        INFIX       FAIL    True  LB   1    
+  DA-KU-SE-NE      dikys              INFIX-REV   FAIL    True  EG   1    
+  KU-DO-NI-JA      ku-do-ni-ja        DIRECT      FAIL    True  LB   2    
+  KY-DO-NI-A       ku-do-ni-ja        DIRECT      PARTIAL True  LB   2    
+  KI-RI-TA2        su-ki-ri-ta        INFIX       FAIL    True  LB   1    
+  PA-TA-NE         hierapytna         INFIX       FAIL    True  GR   1    
+  RI-KA-TA         ru-ki-to           DIRECT      FAIL    True  LB   2    
+  KA-TA-RA         ka-ta-ra           DIRECT      PASS    True  LB   1    
+  RA-SU-TO         ra-su-to           DIRECT      PASS    True  LB   1    
+  MA-SO-MO         ma-so-mo           DIRECT      FAIL    True  LB   1    
+  SU-RI-MO         su-ri-mo           DIRECT      FAIL    True  LB   1    
+
+  Per-token rationale (top 15 TIER-2):
+    KU-NI-SU         -> ko-no-so               (phil=FAIL)
+    TU-RU-SA         -> tu-ri-so               (phil=FAIL, n_src=1)
+    SU-KI-RI-TA      -> su-ki-ri-ta            (phil=FAIL, n_src=1)
+    KU-DO-NI         -> ku-do-ni-ja            (phil=FAIL)
+    KI-RE-TA2        -> su-ki-ri-ta            (phil=FAIL, n_src=1)
+    DA-KU-SE-NE      -> dikys                  (phil=FAIL, n_src=1)
+    KU-DO-NI-JA      -> ku-do-ni-ja            (phil=FAIL)
+    KY-DO-NI-A       -> ku-do-ni-ja            (phil=PARTIAL)
+    KI-RI-TA2        -> su-ki-ri-ta            (phil=FAIL, n_src=1)
+    PA-TA-NE         -> hierapytna             (phil=FAIL, n_src=1)
+    RI-KA-TA         -> ru-ki-to               (phil=FAIL)
+    KA-TA-RA         -> ka-ta-ra               (n_src=1)
+    RA-SU-TO         -> ra-su-to               (n_src=1)
+    MA-SO-MO         -> ma-so-mo               (phil=FAIL, n_src=1)
+    SU-RI-MO         -> su-ri-mo               (phil=FAIL, n_src=1)
+
+==============================================================================
+4.  TIER 3 CANDIDATES (SPECULATIVE -- skeleton-only or no match)
+==============================================================================
+
+  N = 60 TIER-3 candidates total
+    no-match (no STRONG skel candidate)  : 3
+    weak-match (STRONG skel but soft)    : 57
+
+  Examples of TIER-3 with best match (top 15):
+  LinA             target             kind        phil    corp n_src
+  ----------------------------------------------------------------------
+  I-DA             da-wo              DIRECT-LO   FAIL    LB   0    
+  I-DA-A           da-wo              DIRECT-LO   FAIL    LB   0    
+  I-DA-MI          da-wo              DRIFT-LO    FAIL    LB   0    
+  SE-TO-I-JA       se-to-i-ja         DIRECT-LO   PASS    LB   0    
+  KU-PA-NU         drepanon           DRIFT       FAIL    GR   0    
+  KU-PA3-NU        drepanon           DRIFT       FAIL    GR   0    
+  PA-I-TO          pa-i-to            DIRECT-LO   FAIL    LB   0    
+  WI-NA-DU         da-wo              DRIFT-LO    PASS    LB   0    
+  DA-WA            da-wo              DIRECT-LO   PARTIAL LB   0    
+  DA-WO            da-wo              DIRECT-LO   FAIL    LB   0    
+  KI-RE-TA-NA      su-ki-ri-ta        SHARED-STEM FAIL    LB   0    
+  KU-RA            su-ki-ri-ta        DRIFT-LO    PARTIAL LB   0    
+  MA-DI            da-wo              DRIFT-LO    PARTIAL LB   0    
+  PA-JA-RE         pi-ri-to           DRIFT-LO    FAIL    LB   0    
+  PA3-NI-NA        pa-ja-ne           DIRECT-LO   FAIL    LB   0    
+
+  No-match LinA tokens (3 total):
+    ME-ZA, TE-KE, TE-KI
+
+==============================================================================
+5.  MULTI-SOURCE ATTESTATION BREAKDOWN
+==============================================================================
+
+  n_sources  N   TIER 1   TIER 2   TIER 3
+  --------------------------------------------------
+  n=3       1         0       1       0
+  n=2       9         5       4       0
+  n=1       11        0      10       1
+  n=0       59        0       0      59
+
+==============================================================================
+6.  PRE-GREEK SUFFIX CARRIAGE
+==============================================================================
+
+  LinA toponyms with Pre-Greek suffix skel-match: 10
+
+  Top Pre-Greek suffixes carried:
+    -ntha    : 4 LinA toponyms
+    -mna     : 4 LinA toponyms
+    -nda     : 1 LinA toponyms
+    -rna     : 1 LinA toponyms
+
+==============================================================================
+7.  STRONGEST CANDIDATES  (TIER 1 + TIER 2 only)
+==============================================================================
+
+  [TIER 1] DI-KI-TE         -> di-ka-ta           (LB, DIRECT, n_src=2) -- 'Dikta (LB; Mt Dikte locative)'
+  [TIER 1] JA-DI-KI-TE      -> di-ka-ta           (LB, DIRECT, n_src=2) -- 'Dikta (LB; Mt Dikte locative)'
+  [TIER 1] JA-DI-KI-TU      -> di-ka-ta           (LB, DIRECT, n_src=2) -- 'Dikta (LB; Mt Dikte locative)'
+  [TIER 1] A-DI-KI-TE       -> di-ka-ta           (LB, DIRECT, n_src=2) -- 'Dikta (LB; Mt Dikte locative)'
+  [TIER 1] RU-KI-TO         -> ru-ki-to           (LB, DIRECT, n_src=2) -- 'Lyttos (LB direct)'
+  [TIER 2] KU-NI-SU         -> ko-no-so           (LB, DIRECT, n_src=3) -- 'Knossos (LB direct; KN tablets)'
+  [TIER 2] KU-DO-NI         -> ku-do-ni-ja        (LB, DIRECT, n_src=2) -- 'Kydonia (LB direct; KN-D)'
+  [TIER 2] KU-DO-NI-JA      -> ku-do-ni-ja        (LB, DIRECT, n_src=2) -- 'Kydonia (LB direct; KN-D)'
+  [TIER 2] KY-DO-NI-A       -> ku-do-ni-ja        (LB, DIRECT, n_src=2) -- 'Kydonia (LB direct; KN-D)'
+  [TIER 2] RI-KA-TA         -> ru-ki-to           (LB, DIRECT, n_src=2) -- 'Lyttos (LB direct)'
+  [TIER 2] TU-RU-SA         -> tu-ri-so           (LB, DIRECT, n_src=1) -- 'Tylissos (LB direct; KN-D)'
+  [TIER 2] SU-KI-RI-TA      -> su-ki-ri-ta        (LB, DIRECT, n_src=1) -- 'Sybritos (LB direct)'
+  [TIER 2] KA-TA-RA         -> ka-ta-ra           (LB, DIRECT, n_src=1) -- 'Katara (LB direct)'
+  [TIER 2] RA-SU-TO         -> ra-su-to           (LB, DIRECT, n_src=1) -- 'Lasithi (LB)'
+  [TIER 2] MA-SO-MO         -> ma-so-mo           (LB, DIRECT, n_src=1) -- '(unlocated LB Cretan)'
+  [TIER 2] SU-RI-MO         -> su-ri-mo           (LB, DIRECT, n_src=1) -- '(unlocated LB Cretan)'
+  [TIER 2] KI-RE-TA2        -> su-ki-ri-ta        (LB, INFIX, n_src=1) -- 'Sybritos (LB direct)'
+  [TIER 2] KI-RI-TA2        -> su-ki-ri-ta        (LB, INFIX, n_src=1) -- 'Sybritos (LB direct)'
+  [TIER 2] PA-TA-NE         -> hierapytna         (GR, INFIX, n_src=1) -- 'Hierapytna (Strabo 10.4.3)'
+  [TIER 2] DA-KU-SE-NE      -> dikys              (EG, INFIX-REV, n_src=1) -- 'Dikte? (Egy 'Dqys')'
+
+==============================================================================
+8.  AGGREGATE STATISTICS
+==============================================================================
+
+  Total LinA toponyms scanned   : 80
+  TIER 1 (STRONG, multi-source) :   5  (  6.2%)
+  TIER 2 (PARTIAL)              :  15  ( 18.8%)
+  TIER 3 (SPECULATIVE)          :  60  ( 75.0%)
+
+  R317 philology distribution:
+    PASS    :  26 ( 32.5%)
+    PARTIAL :  19 ( 23.8%)
+    FAIL    :  34 ( 42.5%)
+    UNKNOWN :   1 (  1.2%)
+
+==============================================================================
+9.  COMPARISON TO R328
+==============================================================================
+
+  R328 (32 toponyms, broad reference inv 4-corpus):
+    TIER 1 (strict) = 3 (Dikte cluster only)
+    TIER 2          = ~7
+    TIER 3          = ~22
+
+  R330 (this scan; 80 toponyms, expanded Cretan inv 4-corpus):
+    TIER 1 (multi-source) = 5
+    TIER 2                = 15
+    TIER 3                = 60
+
+  R330 expansion adds 2 additional TIER-1 candidates
+  beyond R328's 3 (Dikte-cluster).
+  Total surviving (TIER 1 + TIER 2) = 20.
+
+==============================================================================
+10. SPECIFIC TASK-LISTED CANDIDATES (deep dive)
+==============================================================================
+
+  TU-RU-SA (proposed: Tylissos (Cretan, LinB tu-ri-so) vs Tarsa (Cilician))
+    skel = trs; R317 phil = FAIL
+    LinB    : tu-ri-so (DIRECT) -- 'Tylissos (LB direct; KN-D)'
+    n_sources = 1 (LinB)
+    TIER    : TIER 2
+
+  KU-PA3-NU (proposed: Khania (W Crete LBA) vs Kupanos vase)
+    skel = kpn; R317 phil = FAIL
+    n_sources = 0 (-)
+    TIER    : TIER 3
+
+  SU-KI-RI-TA (proposed: Sybritos (Cretan inland))
+    skel = skrt; R317 phil = FAIL
+    LinB    : su-ki-ri-ta (DIRECT) -- 'Sybritos (LB direct)'
+    n_sources = 1 (LinB)
+    TIER    : TIER 2
+
+  KI-RE-TA-NA (proposed: Kriton? (Cretan ethnonym) / Gortyn)
+    skel = krtn; R317 phil = FAIL
+    n_sources = 0 (-)
+    TIER    : TIER 3
+
+  MA-KA-RI-TE (proposed: Makaria (mythic Cretan name))
+    skel = mkrt; R317 phil = PARTIAL
+    n_sources = 0 (-)
+    TIER    : TIER 3
+
+  DA-KU-SE-NE (proposed: Daskaleion (Akrotiri area))
+    skel = dksn; R317 phil = FAIL
+    Egy     : dikys (INFIX-REV) -- 'Dikte? (Egy 'Dqys')'
+    n_sources = 1 (Egy)
+    TIER    : TIER 2
+
+  TI-RI-DA (proposed: Tirins? / unknown Cretan)
+    skel = trd; R317 phil = FAIL
+    n_sources = 0 (-)
+    TIER    : TIER 3
+
+  KE-RE-TA-NA (proposed: Kre(s)tana / Cretan ethnonym)
+    NOT in current inventory
+
+  PA-I-TO (proposed: Phaistos (LB direct + Egyptian Byschty))
+    skel = pt; R317 phil = FAIL
+    n_sources = 0 (-)
+    TIER    : TIER 3
+
+  KU-NI-SU (proposed: Knossos (disputed Younger vs gazetteer))
+    skel = kns; R317 phil = FAIL
+    LinB    : ko-no-so (DIRECT) -- 'Knossos (LB direct; KN tablets)'
+    Greek   : knossos (DIRECT) -- 'Knossos (Strabo 10.4.7)'
+    Egy     : kunusa (DIRECT) -- 'Knossos (Egy)'
+    n_sources = 3 (LinB, Greek, Egy)
+    TIER    : TIER 2
+
+  WI-NA-DU (proposed: Inatos (LB wi-na-to direct))
+    skel = nd; R317 phil = PASS
+    PG-suff : nda (DIRECT) -- 'Pre-Greek/Carian -nda suffix'
+    n_sources = 0 (-)
+    TIER    : TIER 3
+
+  A-PA-TA-WA (proposed: Aptara/Aptera (LB direct))
+    skel = pt; R317 phil = PARTIAL
+    n_sources = 0 (-)
+    TIER    : TIER 3
+
+  SE-TO-I-JA (proposed: Setoia/Sitia (LB se-to-i-ja))
+    skel = st; R317 phil = PASS
+    n_sources = 0 (-)
+    TIER    : TIER 3
+
+  TY-LI-SO (proposed: Tylissos (Younger/LB tu-ri-so))
+    skel = tls; R317 phil = UNKNOWN
+    Greek   : tylissos (DIRECT) -- 'Tylissos (Strabo 10.4.14)'
+    n_sources = 1 (Greek)
+    TIER    : TIER 3
+
+  KY-DO-NI-A (proposed: Kydonia (Younger/LB ku-do-ni-ja))
+    skel = kdn; R317 phil = PARTIAL
+    LinB    : ku-do-ni-ja (DIRECT) -- 'Kydonia (LB direct; KN-D)'
+    Greek   : kydonia (DIRECT) -- 'Kydonia (Strabo 10.4.13)'
+    n_sources = 2 (LinB, Greek)
+    TIER    : TIER 2
+
+  A-MI-NI (proposed: Amnisos (LB a-mi-ni-so))
+    skel = mn; R317 phil = PARTIAL
+    PG-suff : mna (DIRECT) -- 'Pre-Greek -mna suffix (Rhithymna)'
+    n_sources = 0 (-)
+    TIER    : TIER 3
+
+  MA-LI-A (proposed: Mallia (Younger))
+    skel = ml; R317 phil = PARTIAL
+    n_sources = 0 (-)
+    TIER    : TIER 3
+
+  RI-KA-TA (proposed: Lyktada (Keftiu E6))
+    skel = rkt; R317 phil = FAIL
+    LinB    : ru-ki-to (DIRECT) -- 'Lyttos (LB direct)'
+    Egy     : rakata (DIRECT) -- 'Lyktos/Lyttos (Egy 'Leket')'
+    n_sources = 2 (LinB, Egy)
+    TIER    : TIER 2
+
+  U-TA-NO (proposed: Itanos (LB direct, uncertain))
+    skel = tn; R317 phil = FAIL
+    n_sources = 0 (-)
+    TIER    : TIER 3
+
+  RU-KI-TO (proposed: Lyktos (LB direct))
+    skel = rkt; R317 phil = PASS
+    LinB    : ru-ki-to (DIRECT) -- 'Lyttos (LB direct)'
+    Egy     : rakata (DIRECT) -- 'Lyktos/Lyttos (Egy 'Leket')'
+    n_sources = 2 (LinB, Egy)
+    TIER    : TIER 1
+
+  KU-DO-NI (proposed: Kydonia (Younger))
+    skel = kdn; R317 phil = FAIL
+    LinB    : ku-do-ni-ja (DIRECT) -- 'Kydonia (LB direct; KN-D)'
+    Greek   : kydonia (DIRECT) -- 'Kydonia (Strabo 10.4.13)'
+    n_sources = 2 (LinB, Greek)
+    TIER    : TIER 2
+
+
+==============================================================================
+11. IMPLICATIONS
+==============================================================================
+
+  R330 surviving toponym candidates:
+    TIER 1  : 5 (multi-source, strict)
+    TIER 2  : 15 (single-source or partial)
+    Total   : 20 candidates survive strict discipline.
+
+  How many ADDITIONAL Cretan place-name identifications survive
+  beyond R328's 3 (Dikte-cluster) TIER-1?
+    R330 TIER-1 newly added: 2
+    R330 TIER-2 (beyond R328 ~7): roughly +8
+
+  Pre-Greek suffix carriage:
+    Top: [('ntha', 4), ('mna', 4), ('nda', 1)]
+    Total LinA toponyms with PG-suffix skel: 10
+
+==============================================================================
+12. CAVEATS (HONESTLY STATED)
+==============================================================================
+
+ 1. LinA is UNDECIPHERED. Phonetic readings are inferred from
+    LinB sign overlap (~70 shared signs). Skeleton-match against
+    classical Greek and LinB Cretan toponyms is a HEURISTIC.
+
+ 2. A 'TIER 1' candidate (multi-source attestation + DIRECT skel +
+    PASS philology) is the MOST-DEFENSIBLE proposal we can
+    produce, but it is NOT decipherment. Many Bronze-Age Cretan
+    toponyms have multiple competing identifications in the
+    scholarly literature (e.g., KU-NI-SU = Knossos OR 'emmer wheat'
+    per Younger; KI-RE-TA-NA = Gortyna is only MODERATE confidence).
+
+ 3. The expanded Greek-classical reference set risks PHANTOM
+    matches. Cretan classical names (e.g., Polyrrhenia, Lebena)
+    may have NO Bronze-Age form; matching a LinA token by
+    skeleton-only against a Hellenistic name is not evidence.
+    The multi-source filter (n_sources >= 2) addresses this:
+    a candidate must hit at least 2 of {LinB, Greek, Egyptian}.
+
+ 4. The Egyptian Keftiu list (Kom el-Hetan) is itself disputed
+    (Edel-Goerg 2005 vs Cline-Stannish 2011). Its identifications
+    are by phonetic skeleton-match into Egyptian script, not by
+    direct documentation, so the 'Egyptian' source-check is a
+    THIRD-HAND attestation.
+
+ 5. Pre-Greek suffix carriage (-nthos, -ssos, -nda, -mna) is a
+    SUBSTRATE signal, not a translation. A LinA token ending
+    in -SU is consistent with -ssos, but this does not 'translate'
+    the token; it only identifies the SUBSTRATE STRATUM.
+
+ 6. R317 per-syllabogram consistency PASS removes one obvious
+    disqualifier (multi-valued correspondence) but does not
+    establish cognacy. Many TIER-1 candidates pass philology
+    only because their syllabograms are CONSISTENT singletons
+    in R317, not because their cognate hypothesis is independent.
+
+ 7. The R330 inventory is biased toward CONFIRMED Cretan
+    toponyms with established LinB/Egyptian parallels. The TIER-1
+    counts will be higher than for unselected LinA tokens; this
+    is by design (toponym domain is the most-defensible domain),
+    not a sign of decipherment.
+
+==============================================================================
+END R330
+==============================================================================
