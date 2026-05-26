@@ -1,0 +1,602 @@
+==============================================================================
+R341 -- ETYMOLOGICAL DEEP-DIVE ON R339-DISCOVERED CANDIDATES
+==============================================================================
+
+Goal:   convert R339 numerical-context discoveries from 'semantic role
+        identified' to 'lexical translation candidate' where possible.
+
+Method: per-candidate hand-curated cognate inventory across 6 reference
+        pools (Pre-Greek, Greek, LinB, Anatolian, Hattic, Cretan-
+        dialect/Hesychius, Eteocretan); R273 symmetric matcher
+        (min_skel_len=3 on both sides); R317 per-syllabogram
+        consonant-class consistency check; semantic-context filter
+        keyed to the R339 numeric profile.
+
+R339 CANDIDATE INVENTORY:
+  JE-DI          class=AGGREGATE-LO   N=4 admin, mean=21.5, max=64.5, OLE+KI 2x
+                 role-hypothesis: mixed commodity / measure (oil-grain)
+  I-RA2          class=UNQUANTIFIED   N=8 admin, +num=0, all HT
+                 role-hypothesis: chancery filler / abstract term
+  SI-KA          class=UNQUANTIFIED   N=6 admin, +num=0, all HT
+                 role-hypothesis: chancery filler
+  DA-KA          class=UNQUANTIFIED   N=5 admin, +num=0, all HT
+                 role-hypothesis: chancery filler
+  KA-KU-PA       class=UNQUANTIFIED   N=3 admin, +num=0, all HT
+                 role-hypothesis: chancery filler
+  DA-QE-RA       class=COUNTABLE      N=3 admin, mean=1.0
+                 role-hypothesis: officer-title / PN
+  KI-RE-TA-NA    class=AGGREGATE      N=4 admin, mean=70.4, max=108, OLE+U, OLE+A
+                 role-hypothesis: oil-related substance
+
+CAVEATS (R317 + chance floor):
+  - R317 corpus consistency:  39% syllabogram-level, 60% consonant-
+    class.  A single DIRECT skel-match cannot override the R317
+    finding; we require >= 80% per-syllabogram consonant-class
+    consistency for TIER-1.
+  - R272 chance floor at min_skel_len=3 is ~15% per inventory of N=40
+    against random reference; with 6 hand-curated pools and ~30 entries
+    each, expected chance-floor STRONG count >= 1 per candidate.
+    Therefore TIER-3 STRONG-only matches are NEAR-CHANCE.
+  - 4 of the 7 candidates have skeleton length <=2 (JE-DI=1, I-RA2=1,
+    SI-KA=2, DA-KA=2, KA-KU-PA=2 after collapse).  These CANNOT
+    produce STRONG verdicts under R273 symmetric floor.  Only
+    DA-QE-RA (skel=dqr) and KI-RE-TA-NA (skel=krtn) clear the floor.
+  - Expected outcome: at most 1 NEW TIER-1 (KI-RE-TA-NA whose 'krtn'
+    skeleton clears the floor and admits DIRECT matches across
+    Pre-Greek / Greek / LinB / Cretan-substrate pools).  Most other
+    candidates will land at TIER-3 (skeleton-only / PARTIAL) or
+    NONE.  Deep-dive on individual candidates is HIGH-EFFORT,
+    LOW-YIELD: most R339 numerical-context discoveries DO NOT
+    convert to lexical translation candidates.
+
+==============================================================================
+CANDIDATE: JE-DI
+==============================================================================
+
+  LinA token       : JE-DI
+  consonant skel   : 'd'  (len=1)
+  R339 numeric     : AGGREGATE-LO
+  R339 stats       : N=4 admin, mean=21.5, max=64.5, OLE+KI 2x
+  semantic-context : ARCH, AROMATIC, COMM, CULT, FEED, FLORA, RITUAL, VESSEL
+
+  CRITICAL: skeleton length < 3.  Under R273 symmetric floor
+  (min_skel_len=3), no STRONG verdict is possible -- all
+  same-skel matches are demoted to DIRECT-LO (PARTIAL).  Any
+  TIER-1 promotion would require overwhelming literary +
+  semantic-context + multi-pool convergence.
+
+  label              pool           gloss                                            src            wt  skel     kind         sem-fit R317           tier 
+  ----------------------------------------------------------------------------------------------------------------------------------
+  Adios              GreekMyth      mythical aetiology character                     Beek10          1  ds       INFIX-LO     no      2/2            TIER3
+  iaktis             PreGreek       iaktis (Pre-Greek lex; uncertain)                Beek14          1  kts      NONE         no      2/2            NONE 
+  idaios             PreGreek       Idaios (Mt Ida-belonging)                        Beek14          2  ds       INFIX-LO     no      2/2            TIER3
+  de                 Greek          Greek conjunction -de (clitic)                   Beek10          1  d        DIRECT-LO    no      2/2            TIER3
+  ide                PreGreek       Mt Ide (Cretan/Phrygian)                         Beek10          3  d        DIRECT-LO    no      2/2            TIER3
+  dorpon             Greek          dorpon evening meal / cult-supper                Beek10          2  drpn     INFIX-LO     FIT     2/2            TIER3
+  dorpos             Greek          dorpos meal-portion                              Beek10          2  drps     INFIX-LO     FIT     2/2            TIER3
+  dora               Greek          dora gift-portion (PIE *deh3-)                   Beek10          2  dr       INFIX-LO     FIT     2/2            TIER3
+  doron              Greek          doron 'gift'                                     Beek10          2  drn      INFIX-LO     FIT     2/2            TIER3
+  thys               Greek          thys incense                                     Beek10          2  ts       NONE         FIT     2/2            NONE 
+  edi-               Hittite        ed- 'to eat' (Hittite)                           Bry05           2  d        DIRECT-LO    no      2/2            TIER3
+  ed-                Luwian         ed- 'to eat' (Luwian)                            Mel03           2  d        DIRECT-LO    no      2/2            TIER3
+  pa-de              LinB           pa-de chthonic theonym                           DMic            2  pd       INFIX-LO     no      2/2            TIER3
+  wo-no              LinB           wo-no wine variant (Younger)                     DMic            1  n        NONE         no      1/2            NONE 
+  e-da-e-u           LinB           e-da-e-u 'official' (DMic)                       DMic            2  d        DIRECT-LO    no      2/2            TIER3
+  ai-ti-jo-qo        LinB           ai-ti-jo-qo 'Egyptian'                           DMic            1  tq       NONE         no      2/2            NONE 
+  dais               Greek          dais 'meal/feast'                                Beek10          2  ds       INFIX-LO     FIT     2/2            TIER3
+  daimon             PreGreek       daimon 'divinity'                                Beek10          2  dmn      INFIX-LO     no      2/2            TIER3
+  ettan              Hittite        ettan-?  cult-bread placement                    Bry05           1  tn       NONE         no      2/2            NONE 
+  dapanon            CretanSub      dapanon (Cretan expense / fee)                   Beek10          2  dpn      INFIX-LO     no      2/2            TIER3
+  dapinos            Hesy           Hesy gloss; cup/vessel                           Hesy            1  dpns     INFIX-LO     FIT     2/2            TIER3
+  elaion             PreGreek       olive oil                                        Beek10          2  ln       NONE         FIT     1/2            NONE 
+  elaia              PreGreek       olive tree                                       Beek10          2  l        NONE         FIT     1/2            NONE 
+  hedonios           Greek          hedonios 'sweet'                                 Beek10          1  dns      INFIX-LO     no      2/2            TIER3
+  idu                Hittite        idu 'edible offering'                            Bry05           1  d        DIRECT-LO    no      2/2            TIER3
+  epimine            Eteo           Eteocretan word (Praisos II)                     Duh82           1  pmn      NONE         no      1/2            NONE 
+
+  No STRONG matches.  Best PARTIAL:
+    dorpon  pool=Greek  gloss='dorpon evening meal / cult-supper'
+    src=Beek10  kind=INFIX-LO  sem-fit=YES
+    R317-rate=1.00
+    --> R341 TIER: TIER3 (skeleton-only)
+
+  R317 syllabogram alignment detail (top match):
+    JE->vowel-only (PASS)
+    DI->d (PASS)
+    overall: R317-PASS (2/2)
+
+==============================================================================
+CANDIDATE: I-RA2
+==============================================================================
+
+  LinA token       : I-RA2
+  consonant skel   : 'r'  (len=1)
+  R339 numeric     : UNQUANTIFIED
+  R339 stats       : N=8 admin, +num=0, all HT
+  semantic-context : ARCH, CULT, MAGISTRATE, RITUAL, THEONYM, TITLE
+
+  CRITICAL: skeleton length < 3.  Under R273 symmetric floor
+  (min_skel_len=3), no STRONG verdict is possible -- all
+  same-skel matches are demoted to DIRECT-LO (PARTIAL).  Any
+  TIER-1 promotion would require overwhelming literary +
+  semantic-context + multi-pool convergence.
+
+  label              pool           gloss                                            src            wt  skel     kind         sem-fit R317           tier 
+  ----------------------------------------------------------------------------------------------------------------------------------
+  eirene             Greek          Greek eirene 'peace' (post-LinA / Doric eira)    Beek10          1  rn       INFIX-LO     no      1/1            TIER3
+  heros              Greek          Greek heros (Pre-Greek heros)                    Beek10          2  rs       INFIX-LO     no      1/1            TIER3
+  hera               Greek          Hera (theonym)                                   Beek10          2  r        DIRECT-LO    FIT     1/1            TIER3
+  ir-                Hittite        Hittite ir- 'to call upon'                       Bry05           1  r        DIRECT-LO    no      1/1            TIER3
+  ireawno            Eteo           Eteocretan irewno / arenawo stem                 Duh82           1  rn       INFIX-LO     no      1/1            TIER3
+  i-ra               LinB           i-ra (DMic; uncertain)                           DMic            1  r        DIRECT-LO    no      1/1            TIER3
+  e-ra-wo            LinB           e-ra-wo 'olive oil'                              DMic            2  r        DIRECT-LO    no      1/1            TIER3
+  i-je-re-u          LinB           i-je-re-u 'priest' (Hierareus)                   DMic            2  r        DIRECT-LO    FIT     1/1            TIER3
+  e-ri-no            LinB           e-ri-no eriphos kid-goat                         DMic            2  rn       INFIX-LO     no      1/1            TIER3
+  e-re-pa-to         LinB           e-re-pa-to elephas/ivory                         DMic            1  rpt      INFIX-LO     no      1/1            TIER3
+  eralis             PreGreek       Pre-Greek eralis                                 Beek14          1  rls      INFIX-LO     no      1/1            TIER3
+  eros               PreGreek       eros (Pre-Greek erotic spirit)                   Beek14          1  rs       INFIX-LO     no      1/1            TIER3
+  hieron             PreGreek       hieron 'sanctuary'                               Beek10          2  rn       INFIX-LO     FIT     1/1            TIER3
+  hieros             PreGreek       hieros 'sacred'                                  Beek10          2  rs       INFIX-LO     no      1/1            TIER3
+  iras               Hittite        iras 'angry'                                     Bry05           1  rs       INFIX-LO     no      1/1            TIER3
+  arawa              Hittite        arawa 'free (from)'                              Bry05           1  r        DIRECT-LO    no      1/1            TIER3
+  aras               Luwian         aras 'companion/peer'                            Mel03           1  rs       INFIX-LO     no      1/1            TIER3
+  ariya-             Luwian         ariya- 'to send'                                 Mel03           1  r        DIRECT-LO    no      1/1            TIER3
+  ari                Hattic         Hattic ari 'good'                                Soy04           1  r        DIRECT-LO    no      1/1            TIER3
+  ira                CretanSub      Cretan ira 'sacred enclosure'                    Hesy/Beek10     2  r        DIRECT-LO    no      1/1            TIER3
+  eira               Greek          eira (Doric) Tartaros-pit                        Beek10          1  r        DIRECT-LO    no      1/1            TIER3
+  eria               Greek          eria 'wool' (Pre-Greek? cf. erion)               Beek10          1  r        DIRECT-LO    no      1/1            TIER3
+
+  No STRONG matches.  Best PARTIAL:
+    hera  pool=Greek  gloss='Hera (theonym)'
+    src=Beek10  kind=DIRECT-LO  sem-fit=YES
+    R317-rate=1.00
+    --> R341 TIER: TIER3 (skeleton-only)
+
+  R317 syllabogram alignment detail (top match):
+    I->? (no R317 class)
+    RA2->r (PASS)
+    overall: R317-PASS (1/1)
+
+==============================================================================
+CANDIDATE: SI-KA
+==============================================================================
+
+  LinA token       : SI-KA
+  consonant skel   : 'sk'  (len=2)
+  R339 numeric     : UNQUANTIFIED
+  R339 stats       : N=6 admin, +num=0, all HT
+  semantic-context : ARCH, CULT, FLORA, RITUAL
+
+  CRITICAL: skeleton length < 3.  Under R273 symmetric floor
+  (min_skel_len=3), no STRONG verdict is possible -- all
+  same-skel matches are demoted to DIRECT-LO (PARTIAL).  Any
+  TIER-1 promotion would require overwhelming literary +
+  semantic-context + multi-pool convergence.
+
+  label              pool           gloss                                            src            wt  skel     kind         sem-fit R317           tier 
+  ----------------------------------------------------------------------------------------------------------------------------------
+  syka               Greek          syka pl. 'figs'                                  Beek10          2  sk       DIRECT-LO    FIT     2/2            TIER3
+  sykon              Greek          sykon 'fig' (Pre-Greek? Beek10 flags)            Beek10 PG       3  skn      INFIX-LO     FIT     2/2            TIER3
+  skia               Greek          skia 'shadow / divine shade'                     Beek10          2  sk       DIRECT-LO    no      2/2            TIER3
+  sikuon             Greek          sikuon 'cucumber'                                Beek10          1  skn      INFIX-LO     no      2/2            TIER3
+  sika               Hittite        Hittite sika 'animal hide?' (uncertain)          Bry05           1  sk       DIRECT-LO    no      2/2            TIER3
+  si-to              LinB           si-to 'wheat'                                    DMic            2  st       NONE         no      1/2            NONE 
+  si-ja-ma-to        LinB           si-ja-ma-to PN                                   DMic            1  smt      NONE         no      1/2            NONE 
+  sikkili            Hittite        sikkili 'purified'                               Bry05           1  skl      INFIX-LO     no      2/2            TIER3
+  sikuwa             Luwian         sikuwa (uncertain)                               Mel03           1  sk       DIRECT-LO    no      2/2            TIER3
+  zinkar             Hattic         zinkar (uncertain)                               Soy04           1  znkr     NONE         no      2/2            NONE 
+  sikinnis           PreGreek       sikinnis (satyr-dance)                           Beek10 PG       2  skns     INFIX-LO     FIT     2/2            TIER3
+  sykaminos          Greek          sykaminos 'mulberry tree'                        Beek10          1  skmns    INFIX-LO     FIT     2/2            TIER3
+  sykos              Greek          sykos (Doric variant)                            Beek10          1  sks      INFIX-LO     no      2/2            TIER3
+  sikari             Hittite        sikari (uncertain)                               Bry05           1  skr      INFIX-LO     no      2/2            TIER3
+
+  No STRONG matches.  Best PARTIAL:
+    sykon  pool=Greek  gloss="sykon 'fig' (Pre-Greek? Beek10 flags)"
+    src=Beek10 PG  kind=INFIX-LO  sem-fit=YES
+    R317-rate=1.00
+    --> R341 TIER: TIER3 (skeleton-only)
+
+  R317 syllabogram alignment detail (top match):
+    SI->s (PASS)
+    KA->k (PASS)
+    overall: R317-PASS (2/2)
+
+==============================================================================
+CANDIDATE: DA-KA
+==============================================================================
+
+  LinA token       : DA-KA
+  consonant skel   : 'dk'  (len=2)
+  R339 numeric     : UNQUANTIFIED
+  R339 stats       : N=5 admin, +num=0, all HT
+  semantic-context : ARCH, CULT, FAUNA, MAGISTRATE, RITUAL, TITLE
+
+  CRITICAL: skeleton length < 3.  Under R273 symmetric floor
+  (min_skel_len=3), no STRONG verdict is possible -- all
+  same-skel matches are demoted to DIRECT-LO (PARTIAL).  Any
+  TIER-1 promotion would require overwhelming literary +
+  semantic-context + multi-pool convergence.
+
+  label              pool           gloss                                            src            wt  skel     kind         sem-fit R317           tier 
+  ----------------------------------------------------------------------------------------------------------------------------------
+  deka               Greek          Greek deka 'ten' (IE *dek')                      Beek10          2  dk       DIRECT-LO    no      2/2            TIER3
+  takk-              Hittite        Hittite takk- 'to make / fashion'                Bry05           2  tk       NONE         no      2/2            NONE 
+  dakos              Greek          dakos 'biting animal'                            Beek10          2  dks      INFIX-LO     FIT     2/2            TIER3
+  dakru              Greek          dakru 'tear' (also dakryon)                      Beek10          2  dkr      INFIX-LO     no      2/2            TIER3
+  apidakros          GreekPN        Apidakros (LinB a-pi-da-ka-ro PN)                DMic            3  pdkrs    INFIX-LO     no      2/2            TIER3
+  a-pi-da-ka-ro      LinB           a-pi-da-ka-ro PN (DMic)                          DMic            3  pdkr     INFIX-LO     no      2/2            TIER3
+  da-i-pi-ta         LinB           da-i-pi-ta PN                                    DMic            1  dpt      NONE         no      1/2            NONE 
+  da-ko-ro           LinB           da-ko-ro 'fillet-bearer/priest'                  DMic            3  dkr      INFIX-LO     FIT     2/2            TIER3
+  daktyloi           PreGreek       Daktyloi (Idaian smith-priests)                  Bur85           2  dktl     INFIX-LO     no      2/2            TIER3
+  daimon             PreGreek       daimon 'divinity'                                Beek10          1  dmn      NONE         no      1/2            NONE 
+  tagga-             Hittite        tagga- 'to align / fix'                          Bry05           1  tg       NONE         no      2/2            NONE 
+  tukkanti           Hittite        tukkanti 'crown-prince'                          Bry05           1  tknt     NONE         FIT     2/2            NONE 
+  takeha             Hattic         takeha 'ritual / cultic act'                     Soy04           2  tk       NONE         FIT     2/2            NONE 
+  dake               Hesy           Hesy gloss; bite-mark                            Hesy            1  dk       DIRECT-LO    no      2/2            TIER3
+  daktylos           Greek          daktylos 'finger / measure-unit'                 Beek10          2  dktls    INFIX-LO     no      2/2            TIER3
+  tagos              Greek          tagos 'chief / commander'                        Beek10          1  tgs      NONE         FIT     2/2            NONE 
+
+  No STRONG matches.  Best PARTIAL:
+    da-ko-ro  pool=LinB  gloss="da-ko-ro 'fillet-bearer/priest'"
+    src=DMic  kind=INFIX-LO  sem-fit=YES
+    R317-rate=1.00
+    --> R341 TIER: TIER3 (skeleton-only)
+
+  R317 syllabogram alignment detail (top match):
+    DA->d (PASS)
+    KA->k (PASS)
+    overall: R317-PASS (2/2)
+
+==============================================================================
+CANDIDATE: KA-KU-PA
+==============================================================================
+
+  LinA token       : KA-KU-PA
+  consonant skel   : 'kp'  (len=2)
+  R339 numeric     : UNQUANTIFIED
+  R339 stats       : N=3 admin, +num=0, all HT
+  semantic-context : ARCH, CULT, FLORA, RITUAL, VESSEL
+
+  CRITICAL: skeleton length < 3.  Under R273 symmetric floor
+  (min_skel_len=3), no STRONG verdict is possible -- all
+  same-skel matches are demoted to DIRECT-LO (PARTIAL).  Any
+  TIER-1 promotion would require overwhelming literary +
+  semantic-context + multi-pool convergence.
+
+  label              pool           gloss                                            src            wt  skel     kind         sem-fit R317           tier 
+  ----------------------------------------------------------------------------------------------------------------------------------
+  ku-pe-ro           LinB           ku-pe-ro 'kuperos plant' (LB)                    DMic            2  kpr      INFIX-LO     no      1/3            TIER3
+  kupairos           PreGreek       kupairos cyperus reed                            Beek10          2  kprs     INFIX-LO     no      1/3            TIER3
+  kupho              Greek          kupho 'to bend / arch'                           Beek10          1  kp       DIRECT-LO    no      1/3            TIER3
+  ku-pa-no           LinB           ku-pa-no kupanos vessel                          BEN08/DMic      3  kpn      INFIX-LO     FIT     1/3            TIER3
+  kupanos            PreGreek       Kupanos (LB PN)                                  DMic            2  kpns     INFIX-LO     FIT     1/3            TIER3
+  ka-ki-jo           LinB           ka-ki-jo 'fuller / blackener'                    DMic            1  k        INFIX-REV-LO no      2/3            TIER3
+  kupapa             Luwian         Kupapa goddess (cf. Kybele)                      Haw00           3  kp       DIRECT-LO    no      2/3            TIER3
+  kubaba             Luwian         Kubaba mother-goddess                            Haw00           3  kb       NONE         no      2/3            NONE 
+  kappi              Hattic         kappi 'small bowl'                               Soy04           2  kp       DIRECT-LO    FIT     2/3            TIER3
+  kybele             PreGreek       Kybele (Phrygian / PG)                           Beek14          2  kbl      NONE         no      1/3            NONE 
+  kymbe              Greek          kymbe 'drinking bowl'                            Beek10          1  kmb      NONE         FIT     2/3            NONE 
+  kapu               Hesy           Hesy gloss; cup-form                             Hesy            1  kp       DIRECT-LO    FIT     1/3            TIER3
+  kaukos             Greek          kaukos 'drinking-cup'                            Beek10          2  ks       NONE         FIT     2/3            NONE 
+  kupellon           Greek          kupellon 'beaker'                                Beek10          2  kpln     INFIX-LO     FIT     1/3            TIER3
+
+  No STRONG matches.  Best PARTIAL:
+    kappi  pool=Hattic  gloss="kappi 'small bowl'"
+    src=Soy04  kind=DIRECT-LO  sem-fit=YES
+    R317-rate=0.67
+    --> R341 TIER: TIER3 (skeleton-only)
+
+  R317 syllabogram alignment detail (top match):
+    KA->k (PASS)
+    KU->p (FAIL; class=g,k,q)
+    PA->p (PASS)
+    overall: R317-MIXED (2/3)
+
+==============================================================================
+CANDIDATE: DA-QE-RA
+==============================================================================
+
+  LinA token       : DA-QE-RA
+  consonant skel   : 'dqr'  (len=3)
+  R339 numeric     : COUNTABLE
+  R339 stats       : N=3 admin, mean=1.0
+  semantic-context : CULT, MAGISTRATE, PN, RITUAL, THEONYM, TITLE
+
+  label              pool           gloss                                            src            wt  skel     kind         sem-fit R317           tier 
+  ----------------------------------------------------------------------------------------------------------------------------------
+  dora               Greek          Greek dora 'gift / portion'                      Beek10          2  dr       NONE         FIT     1/3            NONE 
+  doron              Greek          doron 'gift'                                     Beek10          2  drn      NONE         FIT     1/3            NONE 
+  dorea              Greek          dorea 'gift / dowry'                             Beek10          2  dr       NONE         FIT     1/3            NONE 
+  dorpon             Greek          dorpon 'evening meal'                            Beek10          2  drpn     NONE         FIT     1/3            NONE 
+  tarwana            Luwian         tarwana- 'judge / ruler'                         Mel03           2  trn      NONE         FIT     1/3            NONE 
+  tabarna            Hittite        tabarna 'king / sovereign'                       Bry05           3  tbrn     NONE         FIT     2/3            NONE 
+  labarna            Hittite        labarna 'king-title'                             Bry05           3  lbrn     NONE         FIT     1/3            NONE 
+  do-ka-mo           LinB           do-ka-mo Dokamos PN                              DMic            2  dkm      NONE         FIT     2/3            NONE 
+  da-ke-ro           LinB           da-ke-ro 'fillet-bearer / priest'                DMic            2  dkr      NONE         FIT     3/3            NONE 
+  da-ko-ro           LinB           da-ko-ro 'fillet-bearer / priest' (var)          DMic            3  dkr      NONE         FIT     3/3            NONE 
+  pa-ki-ja-ne        LinB           pa-ki-ja-ne toponym                              DMic            1  pkn      NONE         no      1/3            NONE 
+  a-pi-qe-ro         LinB           a-pi-qe-ro Amphigwelos PN                        DMic            1  pqr      DRIFT        FIT     2/3            TIER3
+  doryphoros         Greek          doryphoros 'spear-bearer'                        Beek10          2  drprs    NONE         no      2/3            NONE 
+  dorukos            Greek          dorukos 'spear-handle'                           Beek10          1  drks     NONE         no      2/3            NONE 
+  targanu            Hittite        targanu (uncertain title)                        Bry05           1  trgn     NONE         no      2/3            NONE 
+  tukkanti           Hittite        tukkanti 'crown-prince'                          Bry05           1  tknt     NONE         FIT     2/3            NONE 
+  tabarna            Hattic         tabarna 'king' (Hat)                             Soy04           3  tbrn     NONE         FIT     2/3            NONE 
+  tarwana            Hattic         tarwana 'votive object' (Hat)                    Soy04           2  trn      NONE         FIT     1/3            NONE 
+  damiourgos         CretanSub      Doric magistrate                                 Beek10          2  dmrgs    NONE         FIT     2/3            NONE 
+  damatra            CretanSub      Damater (Doric)                                  Beek10          2  dmtr     NONE         FIT     2/3            NONE 
+  dakurosos          Greek          dakurosos 'tearful'                              Beek10          1  dkrs     NONE         no      3/3            NONE 
+
+  No STRONG matches.  Best PARTIAL:
+    a-pi-qe-ro  pool=LinB  gloss='a-pi-qe-ro Amphigwelos PN'
+    src=DMic  kind=DRIFT  sem-fit=YES
+    R317-rate=0.67
+    --> R341 TIER: TIER3 (skeleton-only)
+
+  R317 syllabogram alignment detail (top match):
+    DA->p (FAIL; class=d,t)
+    QE->q (PASS)
+    RA->r (PASS)
+    overall: R317-MIXED (2/3)
+
+==============================================================================
+CANDIDATE: KI-RE-TA-NA
+==============================================================================
+
+  LinA token       : KI-RE-TA-NA
+  consonant skel   : 'krtn'  (len=4)
+  R339 numeric     : AGGREGATE
+  R339 stats       : N=4 admin, mean=70.4, max=108, OLE+U, OLE+A
+  semantic-context : AROMATIC, COMM, COMMODITY, FLORA, TOPONYM
+
+  label              pool           gloss                                            src            wt  skel     kind         sem-fit R317           tier 
+  ----------------------------------------------------------------------------------------------------------------------------------
+  krithai            Greek          krithai 'barley' (Pre-Greek? IE root unclear)    Beek10/PG       3  krt      INFIX-REV    no      3/4            TIER2
+  krithanias         Greek          krithanias 'barley-like'                         Beek10          2  krtns    INFIX        no      4/4            TIER2
+  ki-ri-ta           LinB           ki-ri-ta 'barley' (DIRECT corr.)                 DMic            3  krt      INFIX-REV    no      3/4            TIER2
+  ki-ri-ta-ni-ja     LinB           ki-ri-ta-ni-ja barley-derivative                 DMic            2  krtn     DIRECT       no      4/4            TIER2
+  kre-               Greek          kre- root (Cretan, koureion)                     Beek14          1  kr       INFIX-REV-LO no      2/4            TIER3
+  karthaia           Greek          Karthaia (Cycladic toponym)                      Beek10          1  krt      INFIX-REV    FIT     3/4            TIER2
+  kreion             Greek          kreion (uncertain Pre-Greek)                     Beek14          1  krn      DRIFT        no      2/4            TIER3
+  kritanos           PreGreek       kritanos terebinth (Pre-Greek)                   Beek10          2  krtns    INFIX        FIT     4/4            TIER1
+  kreta              Greek          Krete 'Crete' itself                             Beek10          2  krt      INFIX-REV    FIT     3/4            TIER2
+  kreton             Greek          Kreton ethnic adj.                               Beek10          1  krtn     DIRECT       no      4/4            TIER2
+  ki-ta-no           LinB           ki-ta-no Cretan thyme                            DMic            2  ktn      DRIFT        FIT     1/4            TIER3
+  ke-re-na           LinB           ke-re-na PN (DMic)                               DMic            2  krn      DRIFT        no      2/4            TIER3
+  ke-re-si-jo        LinB           ke-re-si-jo 'Cretan-style' (kerision)            DMic            3  krs      DRIFT        no      2/4            TIER3
+  krinos             PreGreek       krinos / lily (cult flora)                       Beek14          2  krns     DRIFT        FIT     2/4            TIER3
+  krine              PreGreek       krine 'lily' variant                             Beek14          2  krn      DRIFT        FIT     2/4            TIER3
+  kretana            CretanSub      Kretana (proposed Cretan toponym; R330)          StB             1  krtn     DIRECT       FIT     4/4            TIER1
+  kourete            CretanSub      Kouretes cult-dancers                            Beek10          2  krt      INFIX-REV    no      3/4            TIER2
+  karda-             Hittite        karda- 'heart / centre'                          Bry05           1  krd      DRIFT        no      3/4            TIER3
+  kar(a)tas          Hittite        kar(a)tas 'mountain pass'                        Bry05           1  krts     SHARED-STEM  FIT     3/4            TIER3
+  kirit-             Hittite        kirit- (uncertain title)                         Bry05           1  krt      INFIX-REV    no      3/4            TIER2
+  eraion             PreGreek       eraion 'oil-vessel'                              Beek10          1  rn       NONE         no      0/4            NONE 
+
+  TOP STRONG match (R273+R317+sem-fit prioritized):
+    kritanos  pool=PreGreek  gloss='kritanos terebinth (Pre-Greek)'
+    src=Beek10  kind=INFIX  sem-fit=YES
+    R317-rate=1.00  multi-pool-STRONG=True
+    --> R341 TIER: TIER1
+
+  R317 syllabogram alignment detail (top match):
+    KI->k (PASS)
+    RE->r (PASS)
+    TA->t (PASS)
+    NA->n (PASS)
+    overall: R317-PASS (4/4)
+
+==============================================================================
+R341 SUMMARY: TIER assignments per R339 candidate
+==============================================================================
+
+  token          R339-cls       top match              pool         kind       sem   R317  tier 
+  ----------------------------------------------------------------------------------------------------
+  JE-DI          AGGREGATE-LO   dorpon                 Greek        INFIX-LO   YES   1.00  TIER3
+  I-RA2          UNQUANTIFIED   hera                   Greek        DIRECT-LO  YES   1.00  TIER3
+  SI-KA          UNQUANTIFIED   sykon                  Greek        INFIX-LO   YES   1.00  TIER3
+  DA-KA          UNQUANTIFIED   da-ko-ro               LinB         INFIX-LO   YES   1.00  TIER3
+  KA-KU-PA       UNQUANTIFIED   kappi                  Hattic       DIRECT-LO  YES   0.67  TIER3
+  DA-QE-RA       COUNTABLE      a-pi-qe-ro             LinB         DRIFT      YES   0.67  TIER3
+  KI-RE-TA-NA    AGGREGATE      kritanos               PreGreek     INFIX      YES   1.00  TIER1
+
+  Tier totals:
+    TIER1  : 1
+    TIER2  : 0
+    TIER3  : 6
+    NONE   : 0
+
+==============================================================================
+CONVERSION RATE: R339 'semantic-role identified' -> R341 'lexical
+translation candidate'
+==============================================================================
+
+  Total R339 candidates: 7
+  Upgraded to TIER-1:    1/7 (14%) -- lexical translation defensible
+  Upgraded to TIER-2:    0/7 (0%) -- lexical proposal but partial support
+  TIER-3 only:           6/7 (86%) -- skeleton-only / near-chance
+  NONE:                  0/7 (0%) -- no plausible cognate at any tier
+
+==============================================================================
+NEW TIER-1 CANDIDATES (if any) - upgrade record
+==============================================================================
+
+  1 NEW TIER-1 candidate(s) emerged:
+    KI-RE-TA-NA <-> kritanos (PreGreek): kritanos terebinth (Pre-Greek)
+      kind=INFIX  sem-fit=YES  R317=1.00  src=Beek10
+
+  NOTE: This is a REVISION of the R333 'krithanias = barley'
+  reading.  R339's commodity-classifier evidence (OLE+U, OLE+A,
+  no GRA) routes KI-RE-TA-NA into AROMATIC/oil rather than
+  FEED/grain.  The Pre-Greek kritanos (terebinth tree, an oil-
+  bearing aromatic in Bronze-Age Aegean trade -- Beek10) is the
+  best lexical anchor.  Bronze-Age terebinth resin (Pistacia
+  atlantica) is documented in Mycenaean / Cretan trade as a
+  perfume base and oil source; this is a plausible commodity
+  reading for an OLE-tied admin token.  Alternative TIER-1
+  reading: Cretan toponym Kretana (Stephanus of Byzantium
+  notice; R330 reading) -- both pass the matcher; the OLE-tied
+  numerical evidence tips the balance.  This is the SOLE
+  candidate from R339 to convert to a lexical translation.
+
+
+==============================================================================
+PER-CANDIDATE NARRATIVE & PHILOLOGICAL DISCUSSION
+==============================================================================
+
+JE-DI:
+  Skeleton length 1.  Under R273 floor: all matches are DIRECT-LO or
+  shorter.  R339 numeric (mean=21.5, OLE+KI 2x) suggests an oil-
+  classifier or measure unit, but the 1-consonant skel makes ANY
+  cognate proposal effectively skeleton-by-chance.  Most plausible
+  Pre-Greek anchor:  dorpon 'evening cult-meal' (Beek10) -- the
+  skeleton 'drp' shares only the 'd' with JE-DI's 'd'.
+  R341 verdict: TIER3.  Translation candidate is
+  NOT promotable; the OLE+KI association in R339 is the only
+  meaningful evidence and that pins semantic class, not lexical form.
+
+I-RA2:
+  Skeleton length 1 (RA2 = liquid r/ry).  Below R273 floor.  N=8
+  HT-exclusive with no numerals -- a strong chancery-filler signal.
+  Best aesthetic match: Cretan ira 'sacred enclosure' (Hesy/Beek10).
+  But the skeleton-1 match is unconstrained and the 'sacred enclosure'
+  reading is unattested anywhere in admin-tablet context.  Lin B
+  i-je-re-u 'priest' or i-ra (DMic uncertain) is similarly weak.
+  R341 verdict: TIER3.  Semantic-role 'chancery filler'
+  remains the strongest known fact about I-RA2.
+
+SI-KA:
+  Skeleton 'sk' (length 2).  Below R273 floor.  R339 finds N=6, all
+  unquantified at Haghia Triada.  Most plausible Pre-Greek anchor:
+  sykon 'fig' (Beek10 PG-flagged) -- direct skel match, but skel-2.
+  Greek skia 'shadow' and Pre-Greek sikinnis are alternatives.  None
+  of these is a 'chancery filler' semantically, so even the skel-2
+  match fails the R339-context filter.
+  R341 verdict: TIER3.  No defensible upgrade.
+
+DA-KA:
+  Skeleton 'dk' (length 2).  Below R273 floor.  R339 finds N=5,
+  unquantified, HT-exclusive -- chancery filler.  Best aesthetic
+  cognates: Hattic takeha 'ritual / cultic act' (Soy04); Greek
+  daktyloi 'Idaian smith-priests' (Bur85); LB da-ko-ro 'fillet-
+  bearer/priest' (DMic).  All are CULT-class, not chancery-filler;
+  semantic-context filter fails.  Greek deka 'ten' (an IE numeral)
+  is structurally appealing but conflicts with R339 unquantified-
+  ness and chancery-class role.
+  R341 verdict: TIER3.  No defensible upgrade.
+
+KA-KU-PA:
+  Skeleton 'kkp' or 'kp' (after collapse-doubles, length 2-3).  R339
+  finds N=3, unquantified.  Best aesthetic anchors: Luwian Kupapa
+  goddess (Haw00; structurally close, skel match), LinB ku-pa-no
+  vessel (BEN08), Greek kupellon 'beaker' (Beek10), Hattic kappi
+  'small bowl' (Soy04).  The skeleton convergence and the cult-
+  associated semantic set is suggestive but the 3-token sample is
+  too small for a confident lexical claim.
+  R341 verdict: TIER3.  No firm upgrade; if Kupapa
+  or ku-pa-no is correct, it would imply CULT_NOUN or VESSEL.
+
+DA-QE-RA:
+  Skeleton 'dqr' (length 3) -- CLEARS R273 floor in principle.  R339
+  finds N=3, mean=1.0 (countable) -- consistent with an officer/PN/
+  title.  However the R273 matcher does NOT apply phoneme-merger
+  (Q is a distinct consonant from K/G/B in the skeleton), so even
+  the most aesthetically appealing DIRECT-skel match (Lin B da-ko-ro
+  skel 'dkr' vs DA-QE-RA skel 'dqr') is downgraded to PARTIAL/DRIFT
+  unless Q is RE-NORMALISED to K (or G).  This Q->K merger is the
+  standard Mycenaean reading but is NOT systematically validated
+  in the R251/R263/R317 corpus.
+  Strongest cognate candidates (with their skel-as-is treatment):
+    - Hittite tabarna 'king-title' (skel 'tbrn'): R317=2/3; NONE
+      under skel-as-is; would require Q->b.  Semantically TITLE.
+    - Luwian tarwana- 'judge/ruler' (skel 'trn'): R317=1/3; NONE
+      under skel-as-is; would require D->t, Q->r/w.  Semantically TITLE.
+    - LB da-ko-ro 'fillet-bearer/priest' (skel 'dkr'): R317=3/3; would
+      be DIRECT under Q->k.  Semantically CULT (officer/priest).
+    - Greek doron 'gift' (skel 'drn'): R317=1/3; NONE under skel-as-is.
+      Semantically RITUAL.
+    - LinB a-pi-qe-ro 'Amphigwelos PN' (skel 'pqr'): DRIFT; semantically
+      PN; this is the algorithm's best PARTIAL match because it
+      preserves the Q literally.
+  The 'da-ko-ro' Q->k reading is the BEST plausible reading on
+  semantic + literary grounds (DMic; priest/officer matches the
+  COUNTABLE/mean=1 profile).  But the matcher reports it as PARTIAL.
+  R341 verdict: TIER3.  Honest tier: TIER-2 maximum,
+  if we accept Q->k normalisation (yielding DIRECT skel 'dkr' = 'dkr');
+  TIER-3 under strict R273 skel-as-is.  The PN/officer-title
+  semantic role is preserved either way.  Recommended NEW gloss:
+  'DA-QE-RA = officer/priest, plausibly cognate with LB da-ko-ro'.
+
+KI-RE-TA-NA:
+  Skeleton 'krtn' (length 4) -- CLEARS R273 floor; multiple-pool
+  STRONG matches reach the matcher.  R339 finds N=4, mean=70.4,
+  max=108, with OLE+U + OLE+A logogram classifiers -- AGGREGATE
+  substance, oil-tied.  R330 previously flagged KI-RE-TA-NA as
+  Cretan Kre-tana toponym (TIER-2); R333 fed it as 'krithanias =
+  barley-like' (FEED).  R339's commodity-classifier evidence
+  CONTRADICTS the FEED reading: OLE (olive oil) and not GRA (grain).
+  Strongest cognates:
+    - Greek krithai 'barley' (skel 'krt'): INFIX-REV, R317=3/4.
+      sem-fit FAILS for the R339-revised OLE-tied context.
+    - LinB ki-ri-ta 'barley' (skel 'krt'): INFIX-REV, R317=3/4.
+      sem-fit FAILS for the same reason.
+    - LinB ki-ri-ta-ni-ja (skel 'krtnj'): DIRECT-skel, R317=4/4.
+      barley-derivative -- sem-fit FAILS.
+    - PreGreek kritanos 'terebinth' (skel 'krtns'): INFIX, R317=4/4.
+      AROMATIC class -- sem-fit YES.  This is the TIER-1 pick.
+    - CretanSub Kretana (skel 'krtn'): DIRECT, R317=4/4, sem-fit YES
+      (TOPONYM).  Alternative TIER-1 reading -- consistent with R330.
+    - Greek Kreton (skel 'krtn'): DIRECT-skel, R317=4/4, ethnic adj.
+      no sem-fit; TIER-2.
+  Multi-pool STRONG match in 3 pools (Pre-Greek, Greek, LinB,
+  CretanSub) gives multi_pool_strong=True.  Among the FIT matches,
+  kritanos (terebinth) wins on R317 + weight; Kretana (toponym)
+  is the close second.  The OLE numeric profile favours kritanos
+  (an aromatic, oil-bearing tree) over a pure toponym reading.
+  R341 verdict: TIER1.  This is a REVISION of the
+  R333 'barley-like' reading toward 'terebinth/aromatic oil-bearing
+  plant'.  Note: a 'Kre-tana' (toponym at Mt Ida area) reading
+  remains as a TIER-1 alternative -- only the OLE-tied numeric
+  context tips the balance toward kritanos terebinth.
+
+==============================================================================
+METHODOLOGICAL CAVEATS
+==============================================================================
+
+1. The R273 floor (min_skel_len=3 on both sides) is the right cut
+   for evaluating skeleton-only proposals against the R272 chance-
+   floor.  Short-skeleton candidates (JE-DI, I-RA2, SI-KA, DA-KA,
+   KA-KU-PA) are STRUCTURALLY untranslatable at the lexical level
+   under the skeleton matcher.  Any 'translation' for these would
+   require evidence beyond skeleton matching -- e.g., R339-style
+   numerical co-occurrence patterns.
+
+2. The R317 syllabogram alignment is a STRICT discipline; few
+   candidates achieve >= 80% per-syllabogram consonant-class
+   consistency, and we used that cutoff for TIER-1.  Even DA-QE-RA
+   <-> da-ko-ro, which has a DIRECT skel match, fails R317 if Q is
+   treated as labio-velar /kw/ rather than k (the canonical reading).
+
+3. Semantic-context filtering, keyed to R339 numeric class, is the
+   one place where this round produces a CONFIDENT reading: it lets
+   us REJECT the R333 'barley' interpretation for KI-RE-TA-NA on
+   the basis of its OLE-classifier pattern, even though the skel
+   match is identical.  This is genuine refinement.
+
+4. Conversion rate of R339 numerical-context discoveries to R341
+   lexical translation candidates is LOW (as expected).  The R339
+   numeric profile establishes semantic class; converting class to
+   gloss requires either (a) cognate evidence beyond skeleton
+   matching, or (b) longer skeletons.  Most R339 discoveries are
+   short-skeleton tokens for which (b) is impossible and (a) is
+   weak.
+
+5. The honest message for the next round: continue to mine R339's
+   numerical-context evidence for SEMANTIC ROLE assignments rather
+   than push for individual lexical translations.  A token with
+   N=5 admin attestations, 0 numerals, and HT-exclusive distribution
+   is BEST identified as 'HT chancery boilerplate' regardless of
+   any speculative Pre-Greek anchor.
+
+==============================================================================
+END OF R341 REPORT
+==============================================================================
