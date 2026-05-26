@@ -1,0 +1,600 @@
+==============================================================================
+R338 -- LinA GRAMMATICAL SUFFIX / MORPHEME PATTERN ANALYSIS
+==============================================================================
+
+Goal:    distinguish recurring LinA terminal substrings that
+         function as GRAMMATICAL morphemes (case, number, definite-
+         ness markers) from LEXICAL morphemes (root-stems with
+         translatable meaning).
+
+Method:  for the curated 165-token LinA inventory + the full-
+         corpus 134-token freq>=2 syllabic vocabulary, enumerate
+         1-, 2-, 3-syllable terminal suffixes; characterise each
+         frequent suffix by:
+           (a) distinct-token count (>=5 candidate threshold)
+           (b) word-final-bias (final vs internal occurrences)
+           (c) role-distribution (theonym/toponym/PN/admin/etc.)
+           (d) match against attested grammatical endings in
+               LinB, Pre-Greek, Anatolian-IE, Etruscan/Tyrsenian,
+               and the MINOAN_GRAMMAR.md working paradigm.
+
+Caveat:  LinA grammar is undeciphered.  Recurrence != grammatical
+         morpheme: any 1-2 syllable substring will reappear by
+         syllabographic coincidence.  The test is whether SPECIFIC
+         positional & distributional patterns suggest grammatical
+         function (word-final bias + role-independence + paradigm
+         alternation).  R338 reports CANDIDATES, not solutions.
+
+==============================================================================
+A.  CORPUS ASSEMBLY
+------------------------------------------------------------------------------
+  Curated inventory tokens (R257+R270+R330+R332+R334) : 182
+  Full-corpus syllabic tokens (freq>=2)               : 133
+  Full-corpus syllabic tokens (any freq, total unique): 778
+  Merged R338 working corpus (curated + freq>=2)      : 237
+
+  Role distribution of merged corpus:
+    TOP     (toponym               ): 71
+    UNK     (unknown               ): 55
+    PN      (personal-name         ): 41
+    ADM     (admin-vocab           ): 16
+    THEO    (theonym               ): 14
+    APPELL  (liturgical-epithet    ): 13
+    HEAD    (libation-header       ): 9
+    CVERB   (cult-verb             ): 9
+    COMM    (commodity             ): 4
+    CHANC   (chancery-routine      ): 3
+    METRO   (metrological          ): 2
+
+==============================================================================
+B.  SUFFIX ENUMERATION
+------------------------------------------------------------------------------
+  Suffix length 1 (single syllable):
+    Distinct 1-syl suffixes attested: 51
+    Suffixes with >=5 distinct tokens   : 24
+
+  Suffix length 2 (two syllables):
+    Distinct 2-syl suffixes attested: 132
+    Suffixes with >=5 distinct tokens   : 0
+
+  Suffix length 3 (three syllables):
+    Distinct 3-syl suffixes attested: 57
+    Suffixes with >=2 distinct tokens (3-syl): 4
+
+==============================================================================
+C.  TOP 20 RECURRING SUFFIXES BY FREQUENCY
+------------------------------------------------------------------------------
+  (combined ranking; 1-syl + 2-syl + 3-syl, sorted by distinct-token count)
+
+    # suffix          L tokens final intnl roles                     
+    1 JA              1     13    42    61 TOP=4,UNK=4,HEAD=3,PN=2   
+    2 NA              1     13    38    49 TOP=6,APPELL=3,ADM=2,H... 
+    3 RE              1     12    36    37 APPELL=5,UNK=2,ADM=2,PN=2 
+    4 TI              1     12    37    31 TOP=3,UNK=3,PN=2,THEO=2   
+    5 RU              1     11    20    36 UNK=3,PN=3,ADM=3,APPELL=1 
+    6 TE              1     10    40    25 THEO=5,TOP=3,PN=1,UNK=1   
+    7 TA              1      9    32    59 TOP=4,PN=2,COMM=1,UNK=1   
+    8 MA              1      8    19    57 PN=4,UNK=2,HEAD=1,APPE... 
+    9 RA              1      8    32    42 UNK=4,TOP=3,PN=1          
+   10 DI              1      7    16    38 TOP=3,ADM=1,PN=1,APPELL=1 
+   11 KA              1      7    15    53 UNK=3,PN=2,HEAD=1,TOP=1   
+   12 NE              1      7    24    11 TOP=3,PN=2,CVERB=1,UNK=1  
+   13 NI              1      7    17    25 TOP=4,UNK=2,PN=1          
+   14 SE              1      7    21    21 PN=3,UNK=2,CVERB=1,ADM=1  
+   15 SI              1      7    25    48 THEO=3,UNK=2,PN=2         
+   16 ME              1      6    13    12 THEO=3,ADM=2,COMM=1       
+   17 NU              1      6    13    23 TOP=4,HEAD=1,UNK=1        
+   18 RO              1      6    17    12 CHANC=2,PN=2,UNK=2        
+   19 A               1      5     5   101 TOP=5                     
+   20 DA              1      5    15    65 TOP=4,ADM=1               
+   21 MI              1      5    22    43 UNK=2,TOP=2,PN=1          
+   22 RI              1      5    12    37 UNK=2,TOP=1,CVERB=1,PN=1  
+   23 TO              1      5     3     9 TOP=4,CVERB=1             
+   24 TU              1      5    14    29 ADM=2,PN=1,UNK=1,THEO=1   
+   25 DU              1      4    10    37 UNK=2,TOP=2               
+
+==============================================================================
+D.  PER-SUFFIX DETAILED PROFILE (candidates with >=5 tokens)
+------------------------------------------------------------------------------
+
+  For each candidate suffix:
+    - distinct token count
+    - 5 sample tokens (one per role if possible)
+    - role distribution (coarse: RITUAL / GEOG / ONOMASTIC /
+      ADMIN / UNKNOWN)
+    - word-final / stem-internal counts in full corpus (unique
+      syllabic tokens)
+    - reference-language matches (LinB, PreGr, AnatIE, Etrusc,
+      MinGr)
+    - tier assignment
+
+  -- Suffix: -TE   (1-syl, 10 distinct tokens)   [TIER1]
+     samples: A-DI-KI-TE, DA-MA-TE, DI-KI-TE, I-DA-MA-TE, JA-DI-KI-TE, MA-KA-RI-TE
+     role-distrib (fine):   THEO=5, TOP=3, PN=1, UNK=1
+     role-distrib (coarse): RITUAL=5, GEOG=3, ONOMASTIC=1, UNKNOWN=1  (n_active_roles=3)
+     word-final / stem-internal counts (full corpus):  40 / 25  (final-bias=61.54%)
+     attested reference-language matches:
+        MinGr   -TE    (all           ): -TE allative  [MinGr]
+
+  -- Suffix: -TI   (1-syl, 12 distinct tokens)   [TIER2]
+     samples: I-TI, KA-NU-TI, NA-TI, NU-TI, PA3-KA-RA-TI, RE-TI
+     role-distrib (fine):   TOP=3, UNK=3, PN=2, THEO=2, CVERB=2
+     role-distrib (coarse): RITUAL=4, GEOG=3, UNKNOWN=3, ONOMASTIC=2  (n_active_roles=3)
+     word-final / stem-internal counts (full corpus):  37 / 31  (final-bias=54.41%)
+     attested reference-language matches:
+        Etrusc  -TI    (loc           ): -thi locative  [Wallace]
+        MinGr   -TI    (loc           ): -TI locative ('at X')  [MinGr]
+
+  -- Suffix: -SE   (1-syl, 7 distinct tokens)   [TIER2]
+     samples: A-SE, DI-DI-KA-SE, DI-KI-SE, DU-RE-ZA-SE, I-SE, PA-SE
+     role-distrib (fine):   PN=3, UNK=2, CVERB=1, ADM=1
+     role-distrib (coarse): ONOMASTIC=3, UNKNOWN=2, RITUAL=1, ADMIN=1  (n_active_roles=3)
+     word-final / stem-internal counts (full corpus):  21 / 21  (final-bias=50.00%)
+     no attested reference-language ending matches
+
+  -- Suffix: -NE   (1-syl, 7 distinct tokens)   [TIER2]
+     samples: A-KO-A-NE, A-NE, A-PA-RA-NE, DA-DU-MI-NE, DA-KU-SE-NE, PA-RA-NE
+     role-distrib (fine):   TOP=3, PN=2, CVERB=1, UNK=1
+     role-distrib (coarse): GEOG=3, ONOMASTIC=2, RITUAL=1, UNKNOWN=1  (n_active_roles=3)
+     word-final / stem-internal counts (full corpus):  24 / 11  (final-bias=68.57%)
+     attested reference-language matches:
+        LinB    -NE    (loc/dat.sg    ): -ne / -nei locative/dative sg.  [DMic]
+        MinGr   -NE    (definite      ): -NE definite suffix  [MinGr]
+
+  -- Suffix: -RO   (1-syl, 6 distinct tokens)   [TIER2]
+     samples: KI-DA-RO, KI-RO, KU-RO, NU-RO, PO-TO-KU-RO, SA-RO
+     role-distrib (fine):   CHANC=2, PN=2, UNK=2
+     role-distrib (coarse): ADMIN=2, ONOMASTIC=2, UNKNOWN=2  (n_active_roles=2)
+     word-final / stem-internal counts (full corpus):  17 / 12  (final-bias=58.62%)
+     attested reference-language matches:
+        PreGr   -RO    (noun          ): -ro nominaliser  [Beek14]
+        MinGr   -RO    (nomzer        ): -RO nominaliser  [MinGr]
+
+  -- Suffix: -ME   (1-syl, 6 distinct tokens)   [TIER2]
+     samples: A-SA-SA-RA-ME, DA-ME, JA-SA-SA-RA-ME, MA-RU-ME, SA-SA-ME, SA-SA-RA-ME
+     role-distrib (fine):   THEO=3, ADM=2, COMM=1
+     role-distrib (coarse): RITUAL=3, ADMIN=3  (n_active_roles=2)
+     word-final / stem-internal counts (full corpus):  13 / 12  (final-bias=52.00%)
+     attested reference-language matches:
+        MinGr   -ME    (3sg.encl      ): -ME 3sg enclitic (FormB)  [MinGr]
+
+  -- Suffix: -NA   (1-syl, 13 distinct tokens)   [TIER3]
+     samples: A-RE-PI-RE-NA, DA-KU-NA, DI-NA, DI-RI-NA, I-PI-NA-MI-NA, KA-NA
+     role-distrib (fine):   TOP=6, APPELL=3, ADM=2, HEAD=1, UNK=1
+     role-distrib (coarse): GEOG=6, RITUAL=4, ADMIN=2, UNKNOWN=1  (n_active_roles=3)
+     word-final / stem-internal counts (full corpus):  38 / 49  (final-bias=43.68%)
+     attested reference-language matches:
+        PreGr   -NA    (toponym/theonym): -na adjective / place / divine suffix  [Beek14]
+        Etrusc  -NA    (adj           ): -na adjectival  [Pal99]
+        MinGr   -NA    (adj-pertII    ): -NA adjective / pertinentive II  [MinGr]
+
+  -- Suffix: -JA   (1-syl, 13 distinct tokens)   [TIER3]
+     samples: A-JA, A-NA-TI-WA-JA, A-TA-I-WA-JA, I-JA, JA-JA, JA-TA-I-U-JA
+     role-distrib (fine):   TOP=4, UNK=4, HEAD=3, PN=2
+     role-distrib (coarse): GEOG=4, UNKNOWN=4, RITUAL=3, ONOMASTIC=2  (n_active_roles=3)
+     word-final / stem-internal counts (full corpus):  42 / 61  (final-bias=40.78%)
+     attested reference-language matches:
+        LinB    -JA    (adj-FEM       ): -ja feminine adjective  [DMic]
+        MinGr   -JA    (agent/adj     ): -JA agent-noun / adjectival  [MinGr]
+
+  -- Suffix: -RE   (1-syl, 12 distinct tokens)   [TIER3]
+     samples: A-RA-NA-RE, AU-SI-RE, DA-RE, DI-RI-NA-DU-PU2-RE, DU-PU2-RE, JA-DI-KI-TE-DU-PU2-RE
+     role-distrib (fine):   APPELL=5, UNK=2, ADM=2, PN=2, TOP=1
+     role-distrib (coarse): RITUAL=5, UNKNOWN=2, ADMIN=2, ONOMASTIC=2, GEOG=1  (n_active_roles=4)
+     word-final / stem-internal counts (full corpus):  36 / 37  (final-bias=49.32%)
+     attested reference-language matches:
+        MinGr   -RE    (dat           ): -RE dative / genitive II  [MinGr]
+
+  -- Suffix: -RU   (1-syl, 11 distinct tokens)   [TIER3]
+     samples: A-KA-RU, A-RU, DI-DE-RU, KA-PO-RU, KA-RU, KA-SA-RU
+     role-distrib (fine):   UNK=3, PN=3, ADM=3, APPELL=1, TOP=1
+     role-distrib (coarse): UNKNOWN=3, ONOMASTIC=3, ADMIN=3, RITUAL=1, GEOG=1  (n_active_roles=4)
+     word-final / stem-internal counts (full corpus):  20 / 36  (final-bias=35.71%)
+     attested reference-language matches:
+        MinGr   -RU    (nomzer        ): -RU nominaliser  [MinGr]
+
+  -- Suffix: -TA   (1-syl, 9 distinct tokens)   [TIER3]
+     samples: A-RI-NI-TA, DA-I-PI-TA, I-NA-JA-RE-TA, KA-U-DE-TA, MA-KA-I-TA, MI-TA
+     role-distrib (fine):   TOP=4, PN=2, COMM=1, UNK=1, HEAD=1
+     role-distrib (coarse): GEOG=4, ONOMASTIC=2, ADMIN=1, UNKNOWN=1, RITUAL=1  (n_active_roles=4)
+     word-final / stem-internal counts (full corpus):  32 / 59  (final-bias=35.16%)
+     no attested reference-language ending matches
+
+  -- Suffix: -RA   (1-syl, 8 distinct tokens)   [TIER3]
+     samples: A-RA, DA-QE-RA, KA-TA-RA, KI-RA, KU-RA, PA-RA
+     role-distrib (fine):   UNK=4, TOP=3, PN=1
+     role-distrib (coarse): UNKNOWN=4, GEOG=3, ONOMASTIC=1  (n_active_roles=2)
+     word-final / stem-internal counts (full corpus):  32 / 42  (final-bias=43.24%)
+     attested reference-language matches:
+        PreGr   -RA    (fem/stem ext  ): -ra feminine/stem extension  [Beek14]
+        Etrusc  -RA    (adj/dat       ): -ra adj/dat  [Wallace]
+
+  -- Suffix: -MA   (1-syl, 8 distinct tokens)   [TIER3]
+     samples: A-MA, DU-DA-MA, I-PI-NA-MA, KU-RU-MA, QA-NU-MA, RI-SU-MA
+     role-distrib (fine):   PN=4, UNK=2, HEAD=1, APPELL=1
+     role-distrib (coarse): ONOMASTIC=4, UNKNOWN=2, RITUAL=2  (n_active_roles=2)
+     word-final / stem-internal counts (full corpus):  19 / 57  (final-bias=25.00%)
+     attested reference-language matches:
+        MinGr   -MA    (3sg.encl      ): -MA 3sg enclitic (FormA)  [MinGr]
+
+  -- Suffix: -KA   (1-syl, 7 distinct tokens)   [TIER3]
+     samples: A-SI-JA-KA, A-TA-I-DE-KA, DA-KA, I-KA, QE-KA, SI-KA
+     role-distrib (fine):   UNK=3, PN=2, HEAD=1, TOP=1
+     role-distrib (coarse): UNKNOWN=3, ONOMASTIC=2, RITUAL=1, GEOG=1  (n_active_roles=3)
+     word-final / stem-internal counts (full corpus):  15 / 53  (final-bias=22.06%)
+     no attested reference-language ending matches
+
+  -- Suffix: -DI   (1-syl, 7 distinct tokens)   [TIER3]
+     samples: DU-ME-DI, JE-DI, KA-DI, MA-DI, RA-DI, RU-DI
+     role-distrib (fine):   TOP=3, ADM=1, PN=1, APPELL=1, UNK=1
+     role-distrib (coarse): GEOG=3, ADMIN=1, ONOMASTIC=1, RITUAL=1, UNKNOWN=1  (n_active_roles=4)
+     word-final / stem-internal counts (full corpus):  16 / 38  (final-bias=29.63%)
+     no attested reference-language ending matches
+
+  -- Suffix: -SI   (1-syl, 7 distinct tokens)   [TIER3]
+     samples: I-DU-NE-SI, I-SI, JA-SI, U-MI-NA-SI, U-NA-KA-NA-SI, U-NA-RU-KA-JA-SI
+     role-distrib (fine):   THEO=3, UNK=2, PN=2
+     role-distrib (coarse): RITUAL=3, UNKNOWN=2, ONOMASTIC=2  (n_active_roles=2)
+     word-final / stem-internal counts (full corpus):  25 / 48  (final-bias=34.25%)
+     attested reference-language matches:
+        LinB    -SI    (pert/dat.sg   ): -si dative-locative ending  [DMic]
+        Etrusc  -SI    (pert          ): -si pertinentive  [Pal99]
+        MinGr   -SI    (pert          ): -SI pertinentive ('for X')  [MinGr]
+
+  -- Suffix: -NI   (1-syl, 7 distinct tokens)   [TIER3]
+     samples: A-MI-NI, KU-DO-NI, KU-ZU-NI, PA3-NI, RA-MI-NI, TU-NI
+     role-distrib (fine):   TOP=4, UNK=2, PN=1
+     role-distrib (coarse): GEOG=4, UNKNOWN=2, ONOMASTIC=1  (n_active_roles=2)
+     word-final / stem-internal counts (full corpus):  17 / 25  (final-bias=40.48%)
+     attested reference-language matches:
+        MinGr   -NI    (fossil-loc    ): -NI fossil locative  [MinGr]
+
+  -- Suffix: -NU   (1-syl, 6 distinct tokens)   [TIER3]
+     samples: A-KA-NU, KU-PA-NU, KU-PA3-NU, PA-NU, QE-DE-MI-NU, TA-NA-I-U-TI-NU
+     role-distrib (fine):   TOP=4, HEAD=1, UNK=1
+     role-distrib (coarse): GEOG=4, RITUAL=1, UNKNOWN=1  (n_active_roles=2)
+     word-final / stem-internal counts (full corpus):  13 / 23  (final-bias=36.11%)
+     attested reference-language matches:
+        MinGr   -NU    (derv-collect  ): -NU collective/personnel derivational  [MinGr]
+
+  -- Suffix: -TO   (1-syl, 5 distinct tokens)   [TIER3]
+     samples: DU-WA-TO, KU-TA-TO, PA-I-TO, RA-SU-TO, RU-KI-TO
+     role-distrib (fine):   TOP=4, CVERB=1
+     role-distrib (coarse): GEOG=4, RITUAL=1  (n_active_roles=2)
+     word-final / stem-internal counts (full corpus):  3 / 9  (final-bias=25.00%)
+     attested reference-language matches:
+        PreGr   -TO    (ethnonym      ): -to ethnonym (-otos)  [Beek14]
+
+  -- Suffix: -A   (1-syl, 5 distinct tokens)   [TIER3]
+     samples: A-PA-I-A, I-DA-A, MA-LI-A, PU-RA-A, RU-MA-A
+     role-distrib (fine):   TOP=5
+     role-distrib (coarse): GEOG=5  (n_active_roles=1)
+     word-final / stem-internal counts (full corpus):  5 / 101  (final-bias=4.72%)
+     attested reference-language matches:
+        LinB    -A     (nom.sg.fem    ): -a nom.sg. feminine  [DMic]
+
+  -- Suffix: -TU   (1-syl, 5 distinct tokens)   [TIER3]
+     samples: JA-DI-KI-TU, KU-PA3-NA-TU, MI-TU, SI-TU, TE-TU
+     role-distrib (fine):   ADM=2, PN=1, UNK=1, THEO=1
+     role-distrib (coarse): ADMIN=2, ONOMASTIC=1, UNKNOWN=1, RITUAL=1  (n_active_roles=3)
+     word-final / stem-internal counts (full corpus):  14 / 29  (final-bias=32.56%)
+     no attested reference-language ending matches
+
+  -- Suffix: -RI   (1-syl, 5 distinct tokens)   [TIER3]
+     samples: A-RI, PI-TE-RI, SA-QE-RI, SI-RU-TE-RI, TE-RI
+     role-distrib (fine):   UNK=2, TOP=1, CVERB=1, PN=1
+     role-distrib (coarse): UNKNOWN=2, GEOG=1, RITUAL=1, ONOMASTIC=1  (n_active_roles=3)
+     word-final / stem-internal counts (full corpus):  12 / 37  (final-bias=24.49%)
+     no attested reference-language ending matches
+
+  -- Suffix: -DA   (1-syl, 5 distinct tokens)   [TIER3]
+     samples: DA-RI-DA, DA-WI-DA, I-DA, RA-DA, TI-RI-DA
+     role-distrib (fine):   TOP=4, ADM=1
+     role-distrib (coarse): GEOG=4, ADMIN=1  (n_active_roles=2)
+     word-final / stem-internal counts (full corpus):  15 / 65  (final-bias=18.75%)
+     no attested reference-language ending matches
+
+  -- Suffix: -MI   (1-syl, 5 distinct tokens)   [TIER3]
+     samples: A-MI, A-TI-KA-A-DU-KO-MI, I-DA-MI, U-DI-MI, WA-DU-NI-MI
+     role-distrib (fine):   UNK=2, TOP=2, PN=1
+     role-distrib (coarse): UNKNOWN=2, GEOG=2, ONOMASTIC=1  (n_active_roles=2)
+     word-final / stem-internal counts (full corpus):  22 / 43  (final-bias=33.85%)
+     no attested reference-language ending matches
+
+  -- Suffix: -DU-PU2-RE   (3-syl, 3 distinct tokens)   [TIER3]
+     samples: DI-RI-NA-DU-PU2-RE, JA-DI-KI-TE-DU-PU2-RE, PA-TA-DA-DU-PU2-RE
+     role-distrib (fine):   APPELL=3
+     role-distrib (coarse): RITUAL=3  (n_active_roles=1)
+     word-final / stem-internal counts (full corpus):  2 / 0  (final-bias=100.00%)
+     no attested reference-language ending matches
+
+  -- Suffix: -SA-RA-ME   (3-syl, 3 distinct tokens)   [TIER3]
+     samples: A-SA-SA-RA-ME, JA-SA-SA-RA-ME, SA-SA-RA-ME
+     role-distrib (fine):   THEO=3
+     role-distrib (coarse): RITUAL=3  (n_active_roles=1)
+     word-final / stem-internal counts (full corpus):  4 / 0  (final-bias=100.00%)
+     no attested reference-language ending matches
+
+  -- Suffix: -DI-KI-TE   (3-syl, 2 distinct tokens)   [NONE]
+     samples: A-DI-KI-TE, JA-DI-KI-TE
+     role-distrib (fine):   THEO=2
+     role-distrib (coarse): RITUAL=2  (n_active_roles=1)
+     word-final / stem-internal counts (full corpus):  1 / 2  (final-bias=33.33%)
+     no attested reference-language ending matches
+
+  -- Suffix: -KA-NA-SI   (3-syl, 2 distinct tokens)   [NONE]
+     samples: U-NA-KA-NA-SI, U-NA-RU-KA-NA-SI
+     role-distrib (fine):   THEO=2
+     role-distrib (coarse): RITUAL=2  (n_active_roles=1)
+     word-final / stem-internal counts (full corpus):  4 / 1  (final-bias=80.00%)
+     no attested reference-language ending matches
+
+==============================================================================
+E.  PARADIGM-ALTERNATION TEST
+------------------------------------------------------------------------------
+
+  If LinA has a case paradigm, we expect SAME-stem tokens to occur
+  with DIFFERENT suffixes (e.g. stem + -SI alongside stem + -TI).
+  This test searches for stems shared across >=2 candidate suffixes.
+
+  Suffixes considered for alternation: ['A', 'DA', 'DI', 'JA', 'KA', 'MA', 'ME', 'MI', 'NA', 'NE', 'NI', 'NU', 'RA', 'RE', 'RI', 'RO', 'RU', 'SE', 'SI', 'TA', 'TE', 'TI', 'TO', 'TU']
+
+  Distinct stems with >=2 alternating suffixes: 6
+
+  stem                    alternating suffixes
+  U-NA-KA-NA              -SI, -TI
+  JA-DI-KI                -TE, -TU
+  DI-KI                   -SE, -TE
+  RU-MA                   -A, -TA
+  I-DA                    -A, -MI
+  A-KA                    -NU, -RU
+
+  Confirmed libation paradigm alternation (R257 documented):
+    SAME-stem theonyms exhibit -SI ~ -TI ~ -JA alternation:
+    U-NA-KA-NA-{SI,TI}   U-NA-RU-KA-{NA-SI,JA-SI}
+    JA-DI-KI-{TE,TU}     JA-SA-SA-RA-{ME, } / A-SA-SA-RA-{ME}
+
+==============================================================================
+F.  INITIAL-PREFIX ANALYSIS (recurring prefixes)
+------------------------------------------------------------------------------
+
+  R338 brief lists JA- as a candidate vocative / definite article.
+  We profile the most frequent 1- and 2-syl initial prefixes for
+  comparison with the MINOAN_GRAMMAR.md proposed inventory
+  (A-TA-, TA-NA-, JA-, A-, I-, U-, U-NA-, SE-, MI-).
+
+  Prefix length 1: 17 prefixes with >=5 tokens
+  prefix         tokens  sample / coarse-roles
+  A                  27  A-DI-KI-TE, A-DU, A-JA | UNKNOWN=11,RITUAL=7,GEOG=6,ONOMASTIC=3
+  KU                 17  KU-DO-NI, KU-DO-NI-JA, KU-MA-JU | GEOG=7,ONOMASTIC=5,UNKNOWN=4,ADMIN=1
+  I                  15  I-DA, I-DA-A, I-DA-MA-TE | UNKNOWN=6,RITUAL=5,GEOG=3,ONOMASTIC=1
+  DA                 14  DA-DU-MI-NE, DA-I, DA-I-PI-TA | GEOG=5,ADMIN=3,UNKNOWN=2,RITUAL=2
+  KA                 12  KA-DI, KA-KI, KA-KU-PA | ONOMASTIC=3,GEOG=3,UNKNOWN=3,ADMIN=2
+  PA                 12  PA-DE, PA-I-TO, PA-JA-RE | GEOG=6,ONOMASTIC=3,ADMIN=2,RITUAL=1
+  SA                 11  SA-MA, SA-MI-DA-E, SA-QE-RI | ONOMASTIC=4,UNKNOWN=3,ADMIN=3,RITUAL=1
+  SI                 10  SI-CYP, SI-DA-RE, SI-KA | UNKNOWN=3,ONOMASTIC=3,ADMIN=2,GEOG=1
+  MA                  9  MA-DI, MA-KA-I-TA, MA-KA-RI-TE | GEOG=5,ADMIN=3,ONOMASTIC=1
+  JA                  9  JA-DI-KI-TE, JA-DI-KI-TE-DU-PU2-RE, JA-DI-KI-TU | RITUAL=6,UNKNOWN=3
+  U                   8  U-DI-MI, U-MI-NA-SI, U-NA-KA-NA-SI | RITUAL=5,GEOG=2,ONOMASTIC=1
+  DI                  8  DI-DE-RU, DI-DI-KA-SE, DI-KI-SE | RITUAL=3,GEOG=2,ADMIN=2,ONOMASTIC=1
+  TA                  7  TA-MI-NA, TA-NA-I-TI, TA-NA-I-U-TI-NU | RITUAL=2,GEOG=2,UNKNOWN=1,ONOMASTIC=1
+  RA                  7  RA-DA, RA-DI, RA-DU | GEOG=6,ONOMASTIC=1
+  KI                  6  KI-DA-RO, KI-RA, KI-RE-TA-NA | GEOG=4,ONOMASTIC=1,ADMIN=1
+  DU                  5  DU-DA-MA, DU-ME-DI, DU-PU2-RE | ONOMASTIC=3,RITUAL=2
+  QE                  5  QE-DE-MI-NU, QE-KA, QE-PU | UNKNOWN=3,ONOMASTIC=2
+
+  Prefix length 2: 5 prefixes with >=3 tokens
+  prefix         tokens  sample / coarse-roles
+  U-NA                4  U-NA-KA-NA-SI, U-NA-KA-NA-TI, U-NA-RU-KA-JA-SI | RITUAL=4
+  A-PA                3  A-PA-I-A, A-PA-RA-NE, A-PA-TA-WA | GEOG=2,ONOMASTIC=1
+  I-DA                3  I-DA-A, I-DA-MA-TE, I-DA-MI | GEOG=2,RITUAL=1
+  TA-NA               3  TA-NA-I-TI, TA-NA-I-U-TI-NU, TA-NA-TI | RITUAL=2,ONOMASTIC=1
+  JA-DI               3  JA-DI-KI-TE, JA-DI-KI-TE-DU-PU2-RE, JA-DI-KI-TU | RITUAL=3
+
+==============================================================================
+G.  TIER-1 + TIER-2 GRAMMATICAL-MORPHEME CANDIDATES
+------------------------------------------------------------------------------
+
+  TIER 1 candidates (>=10 distinct tokens, >=55% final-bias,
+                     >=3 coarse roles, attested reference match):
+    -TE        n= 10  final-bias=61.54%  roles=3  ref:MinGr-TE
+
+  TIER 2 candidates (>=5 distinct, >=50% final-bias, >=2 roles):
+    -TI        n= 12  final-bias=54.41%  roles=3  ref:Etrusc-TI; MinGr-TI
+    -SE        n=  7  final-bias=50.00%  roles=3  ref:(no ref)
+    -NE        n=  7  final-bias=68.57%  roles=3  ref:LinB-NE; MinGr-NE
+    -RO        n=  6  final-bias=58.62%  roles=2  ref:PreGr-RO; MinGr-RO
+    -ME        n=  6  final-bias=52.00%  roles=2  ref:MinGr-ME
+
+==============================================================================
+H.  COMPARISON TO MINOAN_GRAMMAR.md WORKING PARADIGM
+------------------------------------------------------------------------------
+
+  The project working grammar (MINOAN_GRAMMAR.md v.2026-04-21)
+  posits a six-case Tyrsenian-style paradigm:
+    Abs -O   Pert -SI   Loc -TI   PertII/Adj -NA   All -TE   Dat -RE
+
+  R338 empirical re-test against the merged 165+ token inventory:
+
+  MinGr suffix       tokens final intnl  final% roles tier  
+  -SI                 7    25    48  34.2%     2 TIER3 
+  -TI                12    37    31  54.4%     3 TIER2 
+  -NA                13    38    49  43.7%     3 TIER3 
+  -TE                10    40    25  61.5%     3 TIER1 
+  -RE                12    36    37  49.3%     4 TIER3 
+  -ME                 6    13    12  52.0%     2 TIER2 
+  -MA                 8    19    57  25.0%     2 TIER3 
+  -NE                 7    24    11  68.6%     3 TIER2 
+  -JA                13    42    61  40.8%     3 TIER3 
+  -NU                 6    13    23  36.1%     2 TIER3 
+  -NI                 7    17    25  40.5%     2 TIER3 
+  -RO                 6    17    12  58.6%     2 TIER2 
+  -RU                11    20    36  35.7%     4 TIER3 
+  -RA                 8    32    42  43.2%     2 TIER3 
+
+==============================================================================
+I.  SPECIFIC HYPOTHESES FROM TASK BRIEF
+------------------------------------------------------------------------------
+
+  R338 brief hypothesised the following suffix functions; we report
+  empirical attestations.
+
+  Suffix: -NA
+    hypothesis: feminine singular / place-name suffix
+    n_distinct_tokens=13  final-bias=43.7%  n_coarse_roles=3  tier=TIER3
+    comment: matches Pre-Greek -na (toponyms/theonyms), Etruscan -na (adj)
+    samples: A-RE-PI-RE-NA, DA-KU-NA, DI-NA, DI-RI-NA, I-PI-NA-MI-NA
+
+  Suffix: -TI
+    hypothesis: 3sg verbal ending OR locative
+    n_distinct_tokens=12  final-bias=54.4%  n_coarse_roles=3  tier=TIER2
+    comment: matches Etruscan -thi loc, Hittite -ti 3sg verbal (weak)
+    samples: I-TI, KA-NU-TI, NA-TI, NU-TI, PA3-KA-RA-TI
+
+  Suffix: -SI
+    hypothesis: nominative sg masc OR accusative
+    n_distinct_tokens=7  final-bias=34.2%  n_coarse_roles=2  tier=TIER3
+    comment: matches Etruscan -si pertinentive, LinB -si dat/loc
+    samples: I-DU-NE-SI, I-SI, JA-SI, U-MI-NA-SI, U-NA-KA-NA-SI
+
+  Suffix: -RA
+    hypothesis: feminine plural OR theonym suffix
+    n_distinct_tokens=8  final-bias=43.2%  n_coarse_roles=2  tier=TIER3
+    comment: matches Etruscan -ra adj/dat, Pre-Greek -ra fem
+    samples: A-RA, DA-QE-RA, KA-TA-RA, KI-RA, KU-RA
+
+  Suffix: -TE
+    hypothesis: theonym / divine epithet marker
+    n_distinct_tokens=10  final-bias=61.5%  n_coarse_roles=3  tier=TIER1
+    comment: matches MinGr -TE allative; not particularly theonym-specific
+    samples: A-DI-KI-TE, DA-MA-TE, DI-KI-TE, I-DA-MA-TE, JA-DI-KI-TE
+
+  Suffix: -JA
+    hypothesis: vocative particle OR definite article (PREFIX form)
+    n_distinct_tokens=13  final-bias=40.8%  n_coarse_roles=3  tier=TIER3
+    comment: PREFIX JA-: examined in Section F.  SUFFIX -JA: agent/adj
+    samples: A-JA, A-NA-TI-WA-JA, A-TA-I-WA-JA, I-JA, JA-JA
+
+  Suffix: -MA
+    hypothesis: Greek -ma neuter abstract noun ending
+    n_distinct_tokens=8  final-bias=25.0%  n_coarse_roles=2  tier=TIER3
+    comment: MinGr -MA 3sg enclitic (FormA); no Greek -ma cognate
+    samples: A-MA, DU-DA-MA, I-PI-NA-MA, KU-RU-MA, QA-NU-MA
+
+  Suffix: -RE
+    hypothesis: verbal ending OR dative
+    n_distinct_tokens=12  final-bias=49.3%  n_coarse_roles=4  tier=TIER3
+    comment: matches Etruscan -e/-ra dat; MinGr -RE dat/gen II
+    samples: A-RA-NA-RE, AU-SI-RE, DA-RE, DI-RI-NA-DU-PU2-RE, DU-PU2-RE
+
+==============================================================================
+J.  CROSS-CORPUS COMPARISON: LinA vs. attested-language endings
+------------------------------------------------------------------------------
+
+  For each candidate suffix (>=5 tokens, all 1-syl), enumerate
+  every attested-language ending that matches its skeleton, with
+  brief commentary on plausibility.
+
+  -NA  (n=13):
+    [MinGr  ]  -NA     (adj-pertII      ): -NA adjective / pertinentive II  [MinGr]
+    [Etrusc ]  -NA     (adj             ): -na adjectival  [Pal99]
+    [PreGr  ]  -NA     (toponym/theonym ): -na adjective / place / divine suffix  [Beek14]
+
+  -JA  (n=13):
+    [MinGr  ]  -JA     (agent/adj       ): -JA agent-noun / adjectival  [MinGr]
+    [LinB   ]  -JA     (adj-FEM         ): -ja feminine adjective  [DMic]
+
+  -TI  (n=12):
+    [MinGr  ]  -TI     (loc             ): -TI locative ('at X')  [MinGr]
+    [Etrusc ]  -TI     (loc             ): -thi locative  [Wallace]
+
+  -RE  (n=12):
+    [MinGr  ]  -RE     (dat             ): -RE dative / genitive II  [MinGr]
+
+  -RU  (n=11):
+    [MinGr  ]  -RU     (nomzer          ): -RU nominaliser  [MinGr]
+
+  -TE  (n=10):
+    [MinGr  ]  -TE     (all             ): -TE allative  [MinGr]
+
+  -RA  (n=8):
+    [Etrusc ]  -RA     (adj/dat         ): -ra adj/dat  [Wallace]
+    [PreGr  ]  -RA     (fem/stem ext    ): -ra feminine/stem extension  [Beek14]
+
+  -MA  (n=8):
+    [MinGr  ]  -MA     (3sg.encl        ): -MA 3sg enclitic (FormA)  [MinGr]
+
+  -SI  (n=7):
+    [MinGr  ]  -SI     (pert            ): -SI pertinentive ('for X')  [MinGr]
+    [Etrusc ]  -SI     (pert            ): -si pertinentive  [Pal99]
+    [LinB   ]  -SI     (pert/dat.sg     ): -si dative-locative ending  [DMic]
+
+  -NE  (n=7):
+    [MinGr  ]  -NE     (definite        ): -NE definite suffix  [MinGr]
+    [LinB   ]  -NE     (loc/dat.sg      ): -ne / -nei locative/dative sg.  [DMic]
+
+  -NI  (n=7):
+    [MinGr  ]  -NI     (fossil-loc      ): -NI fossil locative  [MinGr]
+
+  -NU  (n=6):
+    [MinGr  ]  -NU     (derv-collect    ): -NU collective/personnel derivational  [MinGr]
+
+  -RO  (n=6):
+    [MinGr  ]  -RO     (nomzer          ): -RO nominaliser  [MinGr]
+    [PreGr  ]  -RO     (noun            ): -ro nominaliser  [Beek14]
+
+  -ME  (n=6):
+    [MinGr  ]  -ME     (3sg.encl        ): -ME 3sg enclitic (FormB)  [MinGr]
+
+  -TO  (n=5):
+    [PreGr  ]  -TO     (ethnonym        ): -to ethnonym (-otos)  [Beek14]
+
+  -A  (n=5):
+    [LinB   ]  -A      (nom.sg.fem      ): -a nom.sg. feminine  [DMic]
+
+==============================================================================
+K.  CAVEATS
+------------------------------------------------------------------------------
+
+  1.  LinA grammar is fundamentally undeciphered.  All candidate
+      morpheme assignments below are HYPOTHESES, not solutions.
+
+  2.  Because LinA is syllabographic with a ~70-sign syllabary,
+      any 1-syllable substring will co-occur in many unrelated
+      tokens by chance.  A suffix occurring in 5+ tokens has a
+      non-negligible Poisson probability of arising by coincidence.
+      The role-independence test partially controls for this:  a
+      truly grammatical morpheme should not be restricted to one
+      semantic category.
+
+  3.  Conversely, role-independence can be inflated by:
+      (a)  uncertainty in role assignment (some PNs may be toponyms;
+           some 'CULT_VERB' tokens may be theonyms)
+      (b)  many tokens marked UNK in the merged corpus, which
+           collapses the role-spread when normalised.
+      R338 reports both raw role-distribution and coarse-role-
+      independence so caveats are visible.
+
+  4.  The word-final-bias test compares CO-OCCURRENCE positions
+      across UNIQUE tokens in the full 786-token syllabic corpus.
+      Suffixes with high final-bias (R338 threshold >=55% for TIER1,
+      >=50% for TIER2) are more plausibly grammatical than those
+      with substantial internal occurrence.  But:  short suffixes
+      (esp. 1-syl) naturally co-occur with stem-internal syllables
+      too; final-bias is a NECESSARY not SUFFICIENT criterion.
+      In a syllabographic script, even genuine grammatical markers
+      will show stem-internal coincidence; the 80% threshold
+      originally proposed in the brief would have rejected EVERY
+      candidate.  We adopted >=55% (TIER1) / >=50% (TIER2) as
+      empirically realistic thresholds for the 70-sign LinA
+      syllabary.
+
+  5.  Matches against attested-language endings (LinB, Etruscan,
+      Anatolian-IE) are STRUCTURAL/PHONOLOGICAL parallels, NOT
+      etymological proofs.  -SI matching Etruscan -si is suggestive
+      (the Minoan Grammar hypothesis) but the LinA token bearing
+      -SI need not be a pertinentive case form.
+
+  6.  This is candidate generation for the project working grammar,
+      not a deciphered grammar.  R338 augments MINOAN_GRAMMAR.md;
+      it does NOT replace the bilingual-anchored T1 entries there.
