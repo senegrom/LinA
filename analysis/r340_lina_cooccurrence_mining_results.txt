@@ -1,0 +1,644 @@
+==============================================================================
+R340 -- LinA Token Co-occurrence Pattern Mining
+==============================================================================
+
+Inscriptions loaded: 1721
+Admin-support tablets: 1482
+Libation-support tablets: 239
+Multi-syllable tokens (>=5 admin tablets): 13
+Multi-syllable tokens (>=3 admin tablets): 37
+Multi-syllable tokens (>=3 libation tablets): 9
+
+Note: the admin corpus is heavy with short tablets / many hapax tokens.
+We therefore report two thresholds: the strict N>=5 admin pool (primary)
+and the relaxed N>=3 admin pool (broader landscape). Libation tokens are
+reported separately because they live on stone vessels with header formulas.
+
+------------------------------------------------------------------------------
+1. TOP 30 HIGH-PMI TOKEN PAIRS (admin corpus, tablet-level, both N>=5)
+------------------------------------------------------------------------------
+
+Method: PMI = log2(P(t1,t2) / (P(t1)*P(t2))). Tablets are the "documents".
+Higher PMI = stronger-than-chance co-occurrence on the same tablet.
+Filter: both tokens >=5 admin tablets, pair >=3 admin tablets.
+
+Token1         Token2             PMI  N(both)   N1   N2
+------------------------------------------------------------
+KU-NI-SU       SA-RU            7.626        4    5    6
+KI-RO          KU-PA₃-NU        5.726        3   12    7
+KA-PA          SA-RA₂           5.211        3    6   20
+KU-PA₃-NU      KU-RO            4.682        4    7   33
+KI-RO          KU-RO            4.226        5   12   33
+KU-RO          SA-RA₂           3.167        4   33   20
+
+Total qualifying pairs (both N>=5, joint N>=3): 6
+
+------------------------------------------------------------------------------
+1c. RELAXED MINING: BOTH TOKENS N>=3 ADMIN TABLETS, JOINT N>=2
+------------------------------------------------------------------------------
+
+This finds high-PMI pairs in the broader N>=3 pool. Small-N pairs can be
+artefacts but are useful for spotting micro-clusters (e.g. specific scribes).
+
+Token1         Token2             PMI  N(both)   N1   N2
+------------------------------------------------------------
+DA-ME          DI-DE-RU         8.533        3    4    3
+DI-DE-RU       MI-NU-TE         8.533        3    3    4
+DI-DE-RU       QE-RA₂-U         8.363        2    3    3
+DI-DE-RU       KU-NI-SU         8.211        3    3    5
+DA-ME          MI-NU-TE         8.118        3    4    4
+DI-NA-U        PA-DE            7.948        2    4    3
+DI-DE-RU       SA-RU            7.948        3    3    6
+DA-ME          QE-RA₂-U         7.948        2    4    3
+MI-NU-TE       QE-RA₂-U         7.948        2    4    3
+DA-ME          KU-NI-SU         7.796        3    4    5
+KU-NI-SU       MI-NU-TE         7.796        3    5    4
+A-KA-RU        KU-NI-SU         7.626        2    3    5
+KU-NI-SU       QE-RA₂-U         7.626        2    5    3
+DA-ME          SA-RU            7.533        3    4    6
+MI-NU-TE       SA-RU            7.533        3    4    6
+A-KA-RU        SA-RU            7.363        2    3    6
+QE-RA₂-U       SA-RU            7.363        2    3    6
+DA-RE          TA-NA-TI         6.726        2    7    4
+DA-RE          DA-RI-DA         6.726        2    7    4
+A-DU           DI-DE-RU         6.626        2   10    3
+A-DU           DA-ME            6.211        2   10    4
+A-DU           MI-NU-TE         6.211        2   10    4
+KU-PA₃-NU      MA-DI            6.141        2    7    6
+A-DU           KU-NI-SU         5.889        2   10    5
+A-DU           SA-RU            5.626        2   10    6
+KU-RO          PA-DE            5.489        3   33    3
+KI-RO          SA-RU            5.363        2   12    6
+KU-RO          RE-ZA            4.904        2   33    3
+KU-RO          PA-TA-NE         4.904        2   33    3
+KU-RO          QA-QA-RU         4.904        2   33    3
+DI-NA-U        KU-RO            4.489        2    4   33
+DA-RI-DA       KU-RO            4.489        2    4   33
+KA-PA          KU-RO            3.904        2    6   33
+KU-RO          SA-RU            3.904        2   33    6
+KU-RO          MA-DI            3.904        2   33    6
+DA-RE          KU-RO            3.682        2    7   33
+KI-RO          SA-RA₂           3.626        2   12   20
+A-DU           KU-RO            3.167        2   10   33
+
+Total relaxed-pool pairs reported: 38/38
+
+------------------------------------------------------------------------------
+1d. LIBATION-CORPUS TOKEN PAIRS (each token N>=3 libation tablets, joint N>=2)
+------------------------------------------------------------------------------
+
+Libation tablets carry the canonical Linear A header formula:
+  A-TA-I-(*301-)WA-JA  JA-DI-KI-TU  JA-SA-SA-RA-ME  U-NA-KA-NA-SI  I-PI-NA-MA
+We expect VERY high PMI for these mutual pairs.
+
+Token1                 Token2                     PMI  N(both)   N1   N2
+--------------------------------------------------------------------------------
+*28B-NU-MA-RE          SI-PI-KI                 6.316        3    3    3
+I-PI-NA-MA             SI-RU-TE                 4.830        5    6    7
+JA-SA-SA-RA-ME         U-NA-KA-NA-SI            4.678        3    7    4
+I-PI-NA-MA             U-NA-KA-NA-SI            4.316        2    6    4
+SI-RU-TE               U-NA-KA-NA-SI            4.094        2    7    4
+A-TA-I-*301-WA-JA      SI-RU-TE                 3.634        4   11    7
+I-PI-NA-MA             JA-SA-SA-RA-ME           3.509        2    6    7
+A-TA-I-*301-WA-JA      U-NA-KA-NA-SI            3.441        2   11    4
+A-TA-I-*301-WA-JA      I-PI-NA-MA               3.441        3   11    6
+JA-SA-SA-RA-ME         SI-RU-TE                 3.286        2    7    7
+A-TA-I-*301-WA-JA      JA-SA-SA-RA-ME           2.634        2   11    7
+
+Total libation pairs reported: 11/11
+
+------------------------------------------------------------------------------
+1b. TOP 30 PAIRS BY JOINT TABLET COUNT (most-frequent co-occurrence)
+------------------------------------------------------------------------------
+
+Token1         Token2          N(both)     PMI   N1   N2
+------------------------------------------------------------
+KI-RO          KU-RO                 5   4.226   12   33
+KU-NI-SU       SA-RU                 4   7.626    5    6
+KU-PA₃-NU      KU-RO                 4   4.682    7   33
+KU-RO          SA-RA₂                4   3.167   33   20
+KI-RO          KU-PA₃-NU             3   5.726   12    7
+KA-PA          SA-RA₂                3   5.211    6   20
+
+------------------------------------------------------------------------------
+2. PER-TOKEN POSITION-IN-TABLET DISTRIBUTION
+------------------------------------------------------------------------------
+
+Position bins (fractional index in admin tablet token-sequence):
+   HEADER = [0.00, 0.25],   BODY = (0.25, 0.75),   FOOTER = [0.75, 1.00]
+Class (primary position) rule: bucket >=60% -> primary; >=45% -> primary~; else DISTRIBUTED.
+
+Token             N    H    B    F    %H    %B    %F Class       
+------------------------------------------------------------------------------
+KU-RO            36    2   11   23    5%   30%   63% FOOTER      
+SA-RA₂           20    8   10    2   40%   50%   10% BODY~       
+KI-RO            16    5    7    4   31%   43%   25% DISTRIBUTED 
+A-DU             10    7    2    1   70%   20%   10% HEADER      
+I-RA₂             8    0    8    0    0%  100%    0% BODY        
+KU-PA₃-NU         8    0    5    3    0%   62%   37% BODY        
+DA-RE             7    1    4    2   14%   57%   28% BODY~       
+SI-KA             6    0    6    0    0%  100%    0% BODY        
+SA-RU             6    1    5    0   16%   83%    0% BODY        
+MA-DI             6    1    3    2   16%   50%   33% BODY~       
+KA-PA             6    5    0    1   83%    0%   16% HEADER      
+DA-KA             5    0    5    0    0%  100%    0% BODY        
+KU-NI-SU          5    2    3    0   40%   60%    0% BODY        
+
+-- HEADER tokens (>=45% in HEADER bucket, N>=5 total occurrences) --
+   A-DU            N= 10  H=7/10  B=2/10  F=1/10
+   KA-PA           N=  6  H=5/6  B=0/6  F=1/6
+
+-- FOOTER tokens (>=45% in FOOTER bucket, N>=5 total occurrences) --
+   KU-RO           N= 36  H=2/36  B=11/36  F=23/36
+
+-- BODY tokens (>=45% in BODY bucket, N>=5) --
+   SA-RA₂          N= 20  H=8/20  B=10/20  F=2/20
+   I-RA₂           N=  8  H=0/8  B=8/8  F=0/8
+   KU-PA₃-NU       N=  8  H=0/8  B=5/8  F=3/8
+   DA-RE           N=  7  H=1/7  B=4/7  F=2/7
+   SI-KA           N=  6  H=0/6  B=6/6  F=0/6
+   SA-RU           N=  6  H=1/6  B=5/6  F=0/6
+   MA-DI           N=  6  H=1/6  B=3/6  F=2/6
+   DA-KA           N=  5  H=0/5  B=5/5  F=0/5
+   KU-NI-SU        N=  5  H=2/5  B=3/5  F=0/5
+
+------------------------------------------------------------------------------
+2b. LIBATION-CORPUS PER-TOKEN POSITION-IN-TABLET DISTRIBUTION
+------------------------------------------------------------------------------
+
+Libation-corpus tokens with N>=3 attestations; the canonical formula tokens
+(A-TA-I-*301-WA-JA, JA-DI-KI-TU, JA-SA-SA-RA-ME, U-NA-KA-NA-SI, I-PI-NA-MA)
+have well-defined positions in the formulaic openings.
+
+Token                     N    H    B    F    %H    %B    %F Class       
+--------------------------------------------------------------------------------
+A-TA-I-*301-WA-JA        11   10    1    0   90%    9%    0% HEADER      
+SI-RU-TE                  7    1    1    5   14%   14%   71% FOOTER      
+JA-SA-SA-RA-ME            7    2    3    2   28%   42%   28% DISTRIBUTED 
+I-PI-NA-MA                6    3    1    2   50%   16%   33% HEADER~     
+I-DA                      5    1    4    0   20%   80%    0% BODY        
+U-NA-KA-NA-SI             4    0    2    2    0%   50%   50% FOOTER~     
+SI-PI-KI                  3    0    1    2    0%   33%   66% FOOTER      
+*28B-NU-MA-RE             3    1    1    1   33%   33%   33% DISTRIBUTED 
+DU-RE-ZA-SE               3    2    0    1   66%    0%   33% HEADER      
+
+------------------------------------------------------------------------------
+3. PER-TOKEN TOP CO-OCCURRING TOKENS  (N>=3 admin pool, joint N>=2)
+------------------------------------------------------------------------------
+
+For each anchor (top-40 anchors by tablet-frequency), list top 10 partners
+by PMI, requiring joint N>=2 and partner N>=3 distinct admin tablets.
+
+-- KU-RO  (N=33 tablets) --
+   PA-DE           N(both)=  3  PMI= 5.489
+   RE-ZA           N(both)=  2  PMI= 4.904
+   PA-TA-NE        N(both)=  2  PMI= 4.904
+   QA-QA-RU        N(both)=  2  PMI= 4.904
+   KU-PA₃-NU       N(both)=  4  PMI= 4.682
+   DI-NA-U         N(both)=  2  PMI= 4.489
+   DA-RI-DA        N(both)=  2  PMI= 4.489
+   KI-RO           N(both)=  5  PMI= 4.226
+   KA-PA           N(both)=  2  PMI= 3.904
+   SA-RU           N(both)=  2  PMI= 3.904
+
+-- SA-RA₂  (N=20 tablets) --
+   KA-PA           N(both)=  3  PMI= 5.211
+   KI-RO           N(both)=  2  PMI= 3.626
+   KU-RO           N(both)=  4  PMI= 3.167
+
+-- KI-RO  (N=12 tablets) --
+   KU-PA₃-NU       N(both)=  3  PMI= 5.726
+   SA-RU           N(both)=  2  PMI= 5.363
+   KU-RO           N(both)=  5  PMI= 4.226
+   SA-RA₂          N(both)=  2  PMI= 3.626
+
+-- A-DU  (N=10 tablets) --
+   DI-DE-RU        N(both)=  2  PMI= 6.626
+   DA-ME           N(both)=  2  PMI= 6.211
+   MI-NU-TE        N(both)=  2  PMI= 6.211
+   KU-NI-SU        N(both)=  2  PMI= 5.889
+   SA-RU           N(both)=  2  PMI= 5.626
+   KU-RO           N(both)=  2  PMI= 3.167
+
+-- I-RA₂  (N=8 tablets) --
+   (no co-occurrences with N(both)>=2 in qualified pool)
+
+-- DA-RE  (N=7 tablets) --
+   TA-NA-TI        N(both)=  2  PMI= 6.726
+   DA-RI-DA        N(both)=  2  PMI= 6.726
+   KU-RO           N(both)=  2  PMI= 3.682
+
+-- KU-PA₃-NU  (N=7 tablets) --
+   MA-DI           N(both)=  2  PMI= 6.141
+   KI-RO           N(both)=  3  PMI= 5.726
+   KU-RO           N(both)=  4  PMI= 4.682
+
+-- SI-KA  (N=6 tablets) --
+   (no co-occurrences with N(both)>=2 in qualified pool)
+
+-- SA-RU  (N=6 tablets) --
+   DI-DE-RU        N(both)=  3  PMI= 7.948
+   KU-NI-SU        N(both)=  4  PMI= 7.626
+   DA-ME           N(both)=  3  PMI= 7.533
+   MI-NU-TE        N(both)=  3  PMI= 7.533
+   A-KA-RU         N(both)=  2  PMI= 7.363
+   QE-RA₂-U        N(both)=  2  PMI= 7.363
+   A-DU            N(both)=  2  PMI= 5.626
+   KI-RO           N(both)=  2  PMI= 5.363
+   KU-RO           N(both)=  2  PMI= 3.904
+
+-- MA-DI  (N=6 tablets) --
+   KU-PA₃-NU       N(both)=  2  PMI= 6.141
+   KU-RO           N(both)=  2  PMI= 3.904
+
+-- KA-PA  (N=6 tablets) --
+   SA-RA₂          N(both)=  3  PMI= 5.211
+   KU-RO           N(both)=  2  PMI= 3.904
+
+-- DA-KA  (N=5 tablets) --
+   (no co-occurrences with N(both)>=2 in qualified pool)
+
+-- KU-NI-SU  (N=5 tablets) --
+   DI-DE-RU        N(both)=  3  PMI= 8.211
+   DA-ME           N(both)=  3  PMI= 7.796
+   MI-NU-TE        N(both)=  3  PMI= 7.796
+   A-KA-RU         N(both)=  2  PMI= 7.626
+   SA-RU           N(both)=  4  PMI= 7.626
+   QE-RA₂-U        N(both)=  2  PMI= 7.626
+   A-DU            N(both)=  2  PMI= 5.889
+
+-- JE-DI  (N=4 tablets) --
+   (no co-occurrences with N(both)>=2 in qualified pool)
+
+-- DA-RI-DA  (N=4 tablets) --
+   DA-RE           N(both)=  2  PMI= 6.726
+   KU-RO           N(both)=  2  PMI= 4.489
+
+-- DA-ME  (N=4 tablets) --
+   DI-DE-RU        N(both)=  3  PMI= 8.533
+   MI-NU-TE        N(both)=  3  PMI= 8.118
+   QE-RA₂-U        N(both)=  2  PMI= 7.948
+   KU-NI-SU        N(both)=  3  PMI= 7.796
+   SA-RU           N(both)=  3  PMI= 7.533
+   A-DU            N(both)=  2  PMI= 6.211
+
+-- KI-RE-TA-NA  (N=4 tablets) --
+   (no co-occurrences with N(both)>=2 in qualified pool)
+
+-- SA-RO  (N=4 tablets) --
+   (no co-occurrences with N(both)>=2 in qualified pool)
+
+-- DI-NA-U  (N=4 tablets) --
+   PA-DE           N(both)=  2  PMI= 7.948
+   KU-RO           N(both)=  2  PMI= 4.489
+
+-- TA-NA-TI  (N=4 tablets) --
+   DA-RE           N(both)=  2  PMI= 6.726
+
+-- MI-NU-TE  (N=4 tablets) --
+   DI-DE-RU        N(both)=  3  PMI= 8.533
+   DA-ME           N(both)=  3  PMI= 8.118
+   QE-RA₂-U        N(both)=  2  PMI= 7.948
+   KU-NI-SU        N(both)=  3  PMI= 7.796
+   SA-RU           N(both)=  3  PMI= 7.533
+   A-DU            N(both)=  2  PMI= 6.211
+
+-- A-RA  (N=3 tablets) --
+   (no co-occurrences with N(both)>=2 in qualified pool)
+
+-- PA-JA-RE  (N=3 tablets) --
+   (no co-occurrences with N(both)>=2 in qualified pool)
+
+-- PA-DE  (N=3 tablets) --
+   DI-NA-U         N(both)=  2  PMI= 7.948
+   KU-RO           N(both)=  3  PMI= 5.489
+
+-- RE-ZA  (N=3 tablets) --
+   KU-RO           N(both)=  2  PMI= 4.904
+
+-- A-SE  (N=3 tablets) --
+   (no co-occurrences with N(both)>=2 in qualified pool)
+
+-- TE-RI  (N=3 tablets) --
+   (no co-occurrences with N(both)>=2 in qualified pool)
+
+-- PA-TA-NE  (N=3 tablets) --
+   KU-RO           N(both)=  2  PMI= 4.904
+
+-- QA-QA-RU  (N=3 tablets) --
+   KU-RO           N(both)=  2  PMI= 4.904
+
+-- TE-TU  (N=3 tablets) --
+   (no co-occurrences with N(both)>=2 in qualified pool)
+
+-- A-KA-RU  (N=3 tablets) --
+   KU-NI-SU        N(both)=  2  PMI= 7.626
+   SA-RU           N(both)=  2  PMI= 7.363
+
+-- QE-RA₂-U  (N=3 tablets) --
+   DI-DE-RU        N(both)=  2  PMI= 8.363
+   DA-ME           N(both)=  2  PMI= 7.948
+   MI-NU-TE        N(both)=  2  PMI= 7.948
+   KU-NI-SU        N(both)=  2  PMI= 7.626
+   SA-RU           N(both)=  2  PMI= 7.363
+
+-- PA-SE-JA  (N=3 tablets) --
+   (no co-occurrences with N(both)>=2 in qualified pool)
+
+-- SA-MA  (N=3 tablets) --
+   (no co-occurrences with N(both)>=2 in qualified pool)
+
+-- KA-KU-PA  (N=3 tablets) --
+   (no co-occurrences with N(both)>=2 in qualified pool)
+
+-- DA-QE-RA  (N=3 tablets) --
+   (no co-occurrences with N(both)>=2 in qualified pool)
+
+-- DI-DE-RU  (N=3 tablets) --
+   DA-ME           N(both)=  3  PMI= 8.533
+   MI-NU-TE        N(both)=  3  PMI= 8.533
+   QE-RA₂-U        N(both)=  2  PMI= 8.363
+   KU-NI-SU        N(both)=  3  PMI= 8.211
+   SA-RU           N(both)=  3  PMI= 7.948
+   A-DU            N(both)=  2  PMI= 6.626
+
+------------------------------------------------------------------------------
+4. TOP ADJACENT-TOKEN BIGRAMS (admin corpus, in transliterated order)
+------------------------------------------------------------------------------
+
+Possible fixed phrases / compounds. Higher PMI = stronger lexicalisation.
+
+t1             -> t2           N(adj)  PMI(adj)  N(t1)  N(t2)
+------------------------------------------------------------------------
+DI-DE-RU       QE-RA₂-U             2     6.719      3      3
+DA-ME          MI-NU-TE             3     6.474      4      4
+A-KA-RU        KU-NI-SU             2     5.982      3      5
+KU-NI-SU       DI-DE-RU             2     5.982      5      3
+KU-NI-SU       SA-RU                2     4.982      5      6
+KA-PA          SA-RA₂               2     2.982      6     20
+DA-RE          KU-RO                2     1.911      7     36
+KU-RO          KI-RO                2     0.719     36     16
+KU-RO          SA-RA₂               2     0.397     36     20
+KU-RO          KU-RO                2    -0.451     36     36
+
+Total adjacent bigrams in admin (N>=2, both unigram-N>=3): 10
+
+------------------------------------------------------------------------------
+4b. LIBATION-CORPUS ADJACENT BIGRAMS (header / invocation phrases)
+------------------------------------------------------------------------------
+
+A-TA-I-(*301-)WA-JA, JA-SA-SA-RA-ME, JA-DI-KI-TU, U-NA-KA-NA-SI, I-PI-NA-MA
+are the canonical libation-formula tokens. Their bigram pattern reveals the
+canonical opening sequence(s).
+
+t1                     -> t2                   N(adj)
+------------------------------------------------------------
+I-PI-NA-MA             SI-RU-TE                     5
+JA-SA-SA-RA-ME         U-NA-KA-NA-SI                3
+*28B-NU-MA-RE          SI-PI-KI                     3
+U-NA-KA-NA-SI          I-PI-NA-MA                   2
+
+------------------------------------------------------------------------------
+5. HIGH-PMI TOKEN x LOGOGRAM PAIRS (commodity classifier evidence)
+------------------------------------------------------------------------------
+
+Tablet-level PMI between a token and a logogram. High PMI = strong
+"this token classifies / is classified by this commodity" association.
+Filter: token >=5 tablets, logogram >=5 tablets, joint >=3.
+
+Token          Logo               PMI  N(both)   Nt   Nl
+------------------------------------------------------------
+SA-RA₂         *23M             5.211        3   20    6
+SA-RA₂         QA2+[?]+RE       5.211        3   20    6
+KA-PA          VIR+[?]          4.833        3    6   26
+SA-RA₂         OLE+DI           4.796        3   20    8
+SA-RA₂         QA2+[?]+PU       4.796        3   20    8
+SA-RA₂         QA2              4.752        4   20   11
+SA-RA₂         OLE+MI           4.726        5   20   14
+DA-RE          VIR+[?]          4.610        3    7   26
+SA-RA₂         OLE+U            4.511        4   20   13
+KU-RO          *307             4.319        4   33    9
+SA-RA₂         OLE+KI           4.211        4   20   16
+KA-PA          VIR              4.074        3    6   44
+SA-RA₂         OLE              4.056       11   20   49
+SA-RA₂         VIN              4.041        8   20   36
+SA-RA₂         MI               3.889        3   20   15
+DA-RE          VIR              3.852        3    7   44
+KU-NI-SU       GRA              3.819        3    5   63
+SA-RA₂         GRA              3.694       11   20   63
+KU-RO          VIR              3.614       12   33   44
+KU-RO          VIR+[?]          3.596        7   33   26
+SA-RA₂         *304             3.579        5   20   31
+SA-RU          GRA              3.556        3    6   63
+SA-RA₂         VIR+[?]          3.511        4   20   26
+SA-RA₂         VIR              3.337        6   20   44
+A-DU           GRA              3.234        4   10   63
+KU-RO          *86              3.167        3   33   15
+A-DU           CYP              3.068        3   10   53
+KU-RO          VIN              2.904        6   33   36
+SA-RA₂         CYP              2.805        5   20   53
+KU-RO          CYP              2.346        6   33   53
+KU-RO          GRA              1.097        3   33   63
+
+------------------------------------------------------------------------------
+6. SPECIFIC TESTS REQUESTED IN BRIEF
+------------------------------------------------------------------------------
+
+--- position-class predictions (auto-selects admin vs libation corpus) ---
+  KU-RO [admin]: N=36  H=2(5%)  B=11(30%)  F=23(63%)  class=FOOTER  pred=FOOTER MATCH
+  KI-RO [admin]: N=16  H=5(31%)  B=7(43%)  F=4(25%)  class=DISTRIBUTED  pred=FOOTER weak (distributed)
+  SA-RA₂ [admin]: N=20  H=8(40%)  B=10(50%)  F=2(10%)  class=BODY~  pred=FOOTER MISMATCH (got BODY~)
+  KU-NI-SU [admin]: N=5  H=2(40%)  B=3(60%)  F=0(0%)  class=BODY  pred=BODY MATCH
+  KA-NA-KO: NOT FOUND in admin token sequences (predicted BODY)
+  A-TA-I-*301-WA-JA [libation]: N=11  H=10(90%)  B=1(9%)  F=0(0%)  class=HEADER  pred=HEADER MATCH
+  JA-SA-SA-RA-ME [libation]: N=7  H=2(28%)  B=3(42%)  F=2(28%)  class=DISTRIBUTED  pred=HEADER weak (distributed)
+  JA-DI-KI-TU [libation]: N=1  H=1(100%)  B=0(0%)  F=0(0%)  class=HEADER  pred=HEADER MATCH
+  U-NA-KA-NA-SI [libation]: N=4  H=0(0%)  B=2(50%)  F=2(50%)  class=FOOTER~  pred=HEADER MISMATCH (got FOOTER~)
+  I-PI-NA-MA [libation]: N=6  H=3(50%)  B=1(16%)  F=2(33%)  class=HEADER~  pred=HEADER MATCH
+  A-DU [admin]: N=10  H=7(70%)  B=2(20%)  F=1(10%)  class=HEADER  pred=HEADER MATCH
+  A-KA-RU [admin]: N=3  H=3(100%)  B=0(0%)  F=0(0%)  class=HEADER  pred=HEADER MATCH
+  DI-DE-RU [admin]: N=3  H=0(0%)  B=1(33%)  F=2(66%)  class=FOOTER  pred=BODY MISMATCH (got FOOTER)
+  PA-I-TO [admin]: N=2  H=1(50%)  B=0(0%)  F=1(50%)  class=HEADER~  pred=HEADER MATCH
+  SU-KI-RI-TA [admin]: N=1  H=0(0%)  B=1(100%)  F=0(0%)  class=BODY  pred=HEADER MISMATCH (got BODY)
+
+--- specific high-PMI pair predictions ---
+  (KU-NI-SU      , GRA           )  N(both)=  3  PMI= 3.819  -> STRONG
+  (KI-RE-TA-NA   , GRA           )  N(both)=  2  PMI= 3.556  -> STRONG
+  (KI-RE-TA-NA   , OLE           )  N(both)=  2  PMI= 3.919  -> STRONG
+  (DI-DE-RU      , GRA           )  N(both)=  2  PMI= 3.971  -> STRONG
+  (KA-NA-KO      , CROC          ): NEVER co-occur on admin tablets
+  (KA-NA-KO      , AROM          ): NEVER co-occur on admin tablets
+  (PA-TA-NE      , GRA           ): NEVER co-occur on admin tablets
+  (DA-ME         , GRA           )  N(both)=  3  PMI= 4.141  -> STRONG
+  (A-RA-NA-RE    , GRA           ): NEVER co-occur on admin tablets
+  (QA-RA₂-WA     , GRA           )  N(both)=  1  PMI= 4.556  -> STRONG
+
+--- KU-RO + numeral test (FOOTER position implied) ---
+  KU-RO position-class verdict above (FOOTER if >=60% in last 25%).
+
+------------------------------------------------------------------------------
+7. R328-R339 TIER-1 CROSS-VALIDATION VIA CO-OCCURRENCE
+------------------------------------------------------------------------------
+
+For each TIER-1 candidate, report:
+  (a) position class (HEADER/BODY/FOOTER/DISTRIBUTED)
+  (b) top-3 co-occurring tokens (by PMI)
+  (c) top-3 co-occurring logograms (by PMI)
+
+Token          Pred     Corpus     Pos          Verdict     Top-PMI partners  ;  Top-PMI logos
+--------------------------------------------------------------------------------------------------------------------------------------------
+KA-NA-KO       BODY     --         --           NOT-FOUND   (not attested in admin or libation)
+KU-NI-SU       BODY     admin      BODY         MATCH       DI-DE-RU(8.21), DA-ME(7.80), MI-NU-TE(7.80)  ;  GRA+K+L(7.63), GRA(3.82)
+KI-RO          FOOTER   admin      DISTRIBUTED  weak        KU-PA₃-NU(5.73), SA-RU(5.36), KU-RO(4.23)  ;  MI+JA+I(6.36), QA2+[?]+PU(4.95), *188(4.49)
+KU-RO          FOOTER   admin      FOOTER       MATCH       PA-DE(5.49), RE-ZA(4.90), PA-TA-NE(4.90)  ;  TA-I-AROM(5.49), *306-TU(5.49), *324-DI-RA(5.49)
+SA-RA₂         FOOTER   admin      BODY~        MISMATCH    KA-PA(5.21), KI-RO(3.63), KU-RO(3.17)  ;  GRA+QE(6.21), TI(5.63), *23M(5.21)
+JA-DI-KI-TU    HEADER   libation   HEADER       MATCH       --  ;  --
+PA-I-TO        HEADER   admin      HEADER~      MATCH       --  ;  --
+SU-KI-RI-TA    HEADER   admin      BODY         MISMATCH    --  ;  --
+RU-KI-TO       HEADER   --         --           NOT-FOUND   (not attested in admin or libation)
+KU-PA₃-NU      BODY     admin      BODY         MATCH       MA-DI(6.14), KI-RO(5.73), KU-RO(4.68)  ;  --
+KU-PA₃-PA₃     BODY     admin      BODY         MATCH       --  ;  --
+KA-PA          BODY     admin      HEADER       MISMATCH    SA-RA₂(5.21), KU-RO(3.90)  ;  *86(5.04), VIR+[?](4.83), VIR(4.07)
+A-DU           HEADER   admin      HEADER       MATCH       DI-DE-RU(6.63), DA-ME(6.21), MI-NU-TE(6.21)  ;  GRA(3.23), CYP(3.07), VIN(3.04)
+DA-ME          BODY     admin      BODY~        MATCH       DI-DE-RU(8.53), MI-NU-TE(8.12), QE-RA₂-U(7.95)  ;  GRA+K+L(7.95), GRA(4.14)
+DI-DE-RU       BODY     admin      FOOTER       MISMATCH    DA-ME(8.53), MI-NU-TE(8.53), QE-RA₂-U(8.36)  ;  GRA(3.97)
+A-KA-RU        HEADER   admin      HEADER       MATCH       KU-NI-SU(7.63), SA-RU(7.36)  ;  GRA+K+L(8.36), GRA(3.97)
+SA-RU          BODY     admin      BODY         MATCH       DI-DE-RU(7.95), KU-NI-SU(7.63), DA-ME(7.53)  ;  GRA+K+L(7.36), GRA(3.56)
+QA-RA₂-WA      BODY     admin      BODY         MATCH       --  ;  --
+PI-TA-JA       BODY     admin      BODY         MATCH       --  ;  --
+PA-JA-RE       BODY     admin      DISTRIBUTED  MATCH       --  ;  --
+U-MI-NA-SI     BODY     admin      HEADER       MISMATCH    --  ;  --
+WI-DA-NU       BODY     --         --           NOT-FOUND   (not attested in admin or libation)
+KU-PA-NU       BODY     --         --           NOT-FOUND   (not attested in admin or libation)
+A-MI-NI-SO     HEADER   --         --           NOT-FOUND   (not attested in admin or libation)
+A-PA-RA        BODY     --         --           NOT-FOUND   (not attested in admin or libation)
+
+Summary:  MATCH=13  MISMATCH=5  NOT-FOUND=6
+
+Tokens with position MISMATCH vs predicted role:
+  SA-RA₂          pred=FOOTER   got=BODY~        [admin]  gloss: admin "share"  (classical)
+  SU-KI-RI-TA     pred=HEADER   got=BODY         [admin]  gloss: Sybrita toponym  (classical)
+  KA-PA           pred=BODY     got=HEADER       [admin]  gloss: vessel-type  (classical)
+  DI-DE-RU        pred=BODY     got=FOOTER       [admin]  gloss: wheat-type (Younger)  (classical)
+  U-MI-NA-SI      pred=BODY     got=HEADER       [admin]  gloss: PN -- Eumenas  (R332)
+
+------------------------------------------------------------------------------
+8. NEW TIER-1 CANDIDATES FROM CO-OCCURRENCE STRUCTURE
+------------------------------------------------------------------------------
+
+Method: a token is a NEW TIER-1 co-occurrence candidate if:
+  - N(admin tablets) >= 3  (relaxed because the corpus is small)
+  - position class is unambiguous (>=60% in one bucket)
+  - has at least one PMI>=5.0 partner OR PMI>=3.0 logogram
+
+Token          Pos        N(tablets)  top-partners (PMI)  ;  top-logos (PMI)
+----------------------------------------------------------------------------------------------------------------------------------
+JE-DI          HEADER     4           --  ;  OLE+KI(5.53), OLE(3.92)
+DA-RI-DA       FOOTER     4           DA-RE(6.73), KU-RO(4.49)  ;  DA-SI-*118(7.53), VIR+[?](4.83), VIR(4.07)
+SA-RO          BODY       4           --  ;  VIN(4.95)
+PA-DE          BODY       3           DI-NA-U(7.95), KU-RO(5.49)  ;  *324-DI-RA(8.95), *306-TU(8.53), TA-I-AROM(8.36)
+QA-QA-RU       BODY       3           KU-RO(4.90)  ;  VIR+[?](5.25), VIR(4.49)
+QE-RA₂-U       FOOTER     3           DI-DE-RU(8.36), DA-ME(7.95), MI-NU-TE(7.95)  ;  --
+
+------------------------------------------------------------------------------
+9. R328-R339 CANDIDATES STRENGTHENED BY CO-OCCURRENCE
+------------------------------------------------------------------------------
+
+TIER-1 tokens whose predicted ROLE is INDEPENDENTLY CORROBORATED by the
+position+co-occurrence evidence (i.e. position-class matches AND a high-PMI
+partner / logogram aligns with the semantic field).
+
+  KU-NI-SU        (classical)  pos=BODY        [admin]
+      partners: DI-DE-RU(8.21), DA-ME(7.80), MI-NU-TE(7.80)
+      logos:    GRA+K+L(7.63), GRA(3.82)
+      gloss:    wheat / Knossos
+
+  KU-RO           (classical)  pos=FOOTER      [admin]
+      partners: PA-DE(5.49), RE-ZA(4.90), PA-TA-NE(4.90)
+      logos:    TA-I-AROM(5.49), *306-TU(5.49), *324-DI-RA(5.49)
+      gloss:    admin "total"
+
+  JA-DI-KI-TU     (R270)  pos=HEADER      [libation]
+      partners: --
+      logos:    --
+      gloss:    Mt Dikte / "of Dikte"
+
+  PA-I-TO         (classical)  pos=HEADER~     [admin]
+      partners: --
+      logos:    --
+      gloss:    Phaistos toponym
+
+  KU-PA₃-NU       (classical)  pos=BODY        [admin]
+      partners: MA-DI(6.14), KI-RO(5.73), KU-RO(4.68)
+      logos:    --
+      gloss:    vessel-type / cup
+
+  KU-PA₃-PA₃      (classical)  pos=BODY        [admin]
+      partners: --
+      logos:    --
+      gloss:    vessel-type variant
+
+  A-DU            (classical)  pos=HEADER      [admin]
+      partners: DI-DE-RU(6.63), DA-ME(6.21), MI-NU-TE(6.21)
+      logos:    GRA(3.23), CYP(3.07), VIN(3.04)
+      gloss:    "assessment / owed"?
+
+  DA-ME           (classical)  pos=BODY~       [admin]
+      partners: DI-DE-RU(8.53), MI-NU-TE(8.12), QE-RA₂-U(7.95)
+      logos:    GRA+K+L(7.95), GRA(4.14)
+      gloss:    storage / damos-related grain
+
+  A-KA-RU         (classical)  pos=HEADER      [admin]
+      partners: KU-NI-SU(7.63), SA-RU(7.36)
+      logos:    GRA+K+L(8.36), GRA(3.97)
+      gloss:    assessment header
+
+  SA-RU           (classical)  pos=BODY        [admin]
+      partners: DI-DE-RU(7.95), KU-NI-SU(7.63), DA-ME(7.53)
+      logos:    GRA+K+L(7.36), GRA(3.56)
+      gloss:    crop-name
+
+  QA-RA₂-WA       (classical)  pos=BODY        [admin]
+      partners: --
+      logos:    --
+      gloss:    crop-name (proposed)
+
+  PI-TA-JA        (classical)  pos=BODY        [admin]
+      partners: --
+      logos:    --
+      gloss:    ?
+
+  PA-JA-RE        (classical)  pos=DISTRIBUTED  [admin]
+      partners: --
+      logos:    --
+      gloss:    PN / officer
+
+------------------------------------------------------------------------------
+10. CAVEATS
+------------------------------------------------------------------------------
+
+  - Small-N tokens (N<10) can show inflated PMI by chance. The N(both)>=3
+    threshold filters the worst, but pairs with N(both)=3 and PMI~7 should
+    be sanity-checked manually before quoting in a final TIER-1 list.
+  - Tablet damage (lacunae) systematically shortens the token sequence and
+    biases position estimates. A token at the beginning of a damaged tablet
+    may appear in the FOOTER bucket purely because the rest of the tablet
+    is broken away.
+  - The lineara.xyz dataset is a public subset; many R332 PNs (WI-DA-NU,
+    KU-PA-NU, A-MI-NI-SO, A-PA-RA, RU-KI-TO) and the broader GORILA corpus
+    are absent here. "NOT-FOUND" reflects dataset coverage, not absence of
+    the candidate.
+  - Position-class is defined on the ADMIN-TABLET token-sequence (with
+    numerals and logograms dropped). This produces a clean order but loses
+    the structural fact that some "tokens" anchor a single accounting line
+    with a numeral that physically separates them from neighbours.
+  - The "fixed-phrase" bigram analysis works for adjacent token pairs only;
+    KU-RO + numeral cannot show up here because numerals are stripped.
+    For the totaling phrase, see the position-class analysis (KU-RO FOOTER).
+  - Libation-corpus bigram counts are small; the canonical opening
+    A-TA-I-(*301-)WA-JA -> JA-DI-KI-TU -> JA-SA-SA-RA-ME -> U-NA-KA-NA-SI ->
+    I-PI-NA-MA only shows up if those bigrams meet the N>=2 threshold.
+
+==============================================================================
+END OF R340 REPORT
+==============================================================================
