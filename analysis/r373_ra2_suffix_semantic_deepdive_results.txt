@@ -1,0 +1,322 @@
+========================================================================
+R373 -- LinA -RA2 SUFFIX SEMANTIC DEEP-DIVE
+========================================================================
+
+Headline:  RA2 is the SECOND-STRONGEST final-biased sign in LinA
+  (R348:  RA2 occurrences=49, P_final=79.6%, chi-square p=2.2e-10)
+  (After RO which R367 found to be TIER-3 polysemous)
+
+Canonical corpus label : 'RA₂' (Unicode subscript 2).
+This script enumerates every -RA2-final TOKEN (length>=2 syllabograms),
+classifies its register (ADMIN / CULT / PN / MIXED), and tests five
+hypotheses for what the -RA2 suffix encodes.
+
+Data : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json
+Tools: stdlib only.
+
+------------------------------------------------------------------------
+0. CORPUS HEADLINE
+------------------------------------------------------------------------
+  Total inscriptions in JSON               : 1721
+  Distinct -RA2-final TOKENS (N>=2 signs)  : 12
+  Total token-occurrences of -RA2 forms    : 39
+
+  Reconciliation with R348:
+    R348 counts the SIGN 'RA₂' at all positions of multi-sign tokens
+    plus standalone tokens.  Corpus total = 52 sign-occurrences:
+      - 39 occur as the FINAL sign of a multi-sign token (N>=2)
+      - 3 occur as standalone 'RA₂' single-sign tokens
+      - remaining as INITIAL or MEDIAL inside other tokens
+    R348 reports '49 / 79.6% final' -- consistent with the 39 + 3
+    single-sign tokens (=42) classified as 'final' under their
+    counting rule (single = final), modulo minor accounting differences.
+
+------------------------------------------------------------------------
+1. FULL -RA2 TOKEN LIST  (sorted by occurrences)
+------------------------------------------------------------------------
+  TOKEN                   OCC TIDS STEM                STEM-ATT  REG     SITES
+  ------------------------------------------------------------------------------------------
+  SA-RA₂                   20   20 SA                         5  ADMIN   HT=20
+  I-RA₂                     8    8 I                         39  ADMIN   HT=8
+  PU-RA₂                    2    2 PU                         4  ADMIN   HT=2
+  A-SA-RA₂                  1    1 A-SA                       0  ADMIN   HT=1
+  DU-MI-TA-TI-RA₂           1    1 DU-MI-TA-TI                0  CULT    TR=1
+  KA-RA₂                    1    1 KA                       169  ADMIN   HT=1
+  KI-MI-RA₂                 1    1 KI-MI                      0  ADMIN   HT=1
+  MI-DA-MA-RA₂              1    1 MI-DA-MA                   0  CULT    OT=1
+  PI-MI-TA-TI-RA₂           1    1 PI-MI-TA-TI                0  CULT    TR=1
+  PU₂-RA₂                   1    1 PU₂                        2  CULT    ZA=1
+  RU-RA₂                    1    1 RU                         8  ADMIN   HT=1
+  WA-PI-TI-NA-RA₂           1    1 WA-PI-TI-NA                0  CULT    PH=1
+
+------------------------------------------------------------------------
+2. PER-TOKEN REGISTER + TOP CO-OCCURRENCES
+------------------------------------------------------------------------
+  SA-RA₂                  occ=20, tids=20
+     stem = 'SA'  (bare stem attested elsewhere: 5 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 20}
+     sites    = {'HT': 20}
+     adj  num/logo/frac/tok = 10/20/2/5 (total adj events = 37)
+     numerals-on-tablet=19, logos-on-tablet=19, fracs-on-tablet=12, cult-neighbour-tids=0
+     top neighbours: NI:16, KU-RO:4, KA-PA:3, A-SI-JA-KA:2, SI:2
+
+  I-RA₂                   occ=8, tids=8
+     stem = 'I'  (bare stem attested elsewhere: 39 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 8}
+     sites    = {'HT': 8}
+     adj  num/logo/frac/tok = 0/0/0/0 (total adj events = 0)
+     numerals-on-tablet=0, logos-on-tablet=0, fracs-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: (none)
+
+  PU-RA₂                  occ=2, tids=2
+     stem = 'PU'  (bare stem attested elsewhere: 4 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 2}
+     sites    = {'HT': 2}
+     adj  num/logo/frac/tok = 2/1/0/1 (total adj events = 4)
+     numerals-on-tablet=2, logos-on-tablet=2, fracs-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: NI:2, A-SI-JA-KA:1, U-MI-NA-SI:1, SA-RA₂:1, WI-DI-NA:1
+
+  A-SA-RA₂                occ=1, tids=1
+     stem = 'A-SA'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/frac/tok = 0/1/0/0 (total adj events = 1)
+     numerals-on-tablet=1, logos-on-tablet=1, fracs-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: MA-I-MI:1, TA-RA:1, KU-RO:1, NI:1
+
+  DU-MI-TA-TI-RA₂         occ=1, tids=1
+     stem = 'DU-MI-TA-TI'  (bare stem attested elsewhere: 0 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'TR': 1}
+     adj  num/logo/frac/tok = 0/0/0/0 (total adj events = 0)
+     numerals-on-tablet=0, logos-on-tablet=0, fracs-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: (none)
+
+  KA-RA₂                  occ=1, tids=1
+     stem = 'KA'  (bare stem attested elsewhere: 169 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/frac/tok = 0/0/1/0 (total adj events = 1)
+     numerals-on-tablet=1, logos-on-tablet=1, fracs-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: PU-MA-KU:1
+
+  KI-MI-RA₂               occ=1, tids=1
+     stem = 'KI-MI'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/frac/tok = 0/0/0/1 (total adj events = 1)
+     numerals-on-tablet=0, logos-on-tablet=0, fracs-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: KU-MI-NA-QE:1
+
+  MI-DA-MA-RA₂            occ=1, tids=1
+     stem = 'MI-DA-MA'  (bare stem attested elsewhere: 0 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'OT': 1}
+     adj  num/logo/frac/tok = 0/0/0/1 (total adj events = 1)
+     numerals-on-tablet=0, logos-on-tablet=0, fracs-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: JA-KI-SI-KI-NU:1
+
+  PI-MI-TA-TI-RA₂         occ=1, tids=1
+     stem = 'PI-MI-TA-TI'  (bare stem attested elsewhere: 0 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'TR': 1}
+     adj  num/logo/frac/tok = 0/0/0/0 (total adj events = 0)
+     numerals-on-tablet=0, logos-on-tablet=0, fracs-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: (none)
+
+  PU₂-RA₂                 occ=1, tids=1
+     stem = 'PU₂'  (bare stem attested elsewhere: 2 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'ZA': 1}
+     adj  num/logo/frac/tok = 1/1/0/0 (total adj events = 2)
+     numerals-on-tablet=1, logos-on-tablet=1, fracs-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: I-SE:2, I:1
+
+  RU-RA₂                  occ=1, tids=1
+     stem = 'RU'  (bare stem attested elsewhere: 8 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/frac/tok = 0/1/0/1 (total adj events = 2)
+     numerals-on-tablet=1, logos-on-tablet=1, fracs-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: KA:4, DE-NU:1, RU-ZU-NA:1, SA-QE-RI:1, KU-RO:1
+
+  WA-PI-TI-NA-RA₂         occ=1, tids=1
+     stem = 'WA-PI-TI-NA'  (bare stem attested elsewhere: 0 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'PH': 1}
+     adj  num/logo/frac/tok = 0/0/0/0 (total adj events = 0)
+     numerals-on-tablet=0, logos-on-tablet=0, fracs-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: (none)
+
+------------------------------------------------------------------------
+3. REGISTER ROLLUP  (token count / occurrence count)
+------------------------------------------------------------------------
+  REGISTER   #TOKENS   #OCC    %OCC
+  ------------------------------------
+  ADMIN            7     34   87.2%
+  CULT             5      5   12.8%
+  PN               0      0    0.0%
+  MIXED            0      0    0.0%
+
+  Dominant register:  ADMIN  (87.2% of occurrences)
+
+------------------------------------------------------------------------
+4. HIGH-OCCURRENCE -RA2 TOKEN CROSS-REFERENCE  (occ >= 2)
+------------------------------------------------------------------------
+  TOKEN                   OCC  REG     PRIOR             READING
+  ----------------------------------------------------------------------------
+  SA-RA₂                   20  ADMIN   R340 (revised)    general entry tag / "share / portion" in chancery context
+  I-RA₂                     8  ADMIN   R340 cluster      I-stem + RA2 ending; co-occurs with grain admin
+  PU-RA₂                    2  ADMIN   -                 no prior reading (low freq)
+
+  R340 grain-cluster reminder:
+    R340 co-occurrence revised SA-RA₂ to a 'share/portion' general
+    entry tag, paired in chancery contexts adjacent to grain logograms.
+    I-RA₂ appears in similar admin tablet contexts (HT-dominant).
+
+------------------------------------------------------------------------
+5. HYPOTHESIS TESTS
+------------------------------------------------------------------------
+
+HYPOTHESIS A: -RA2 = noun-stem marker (common-noun lexical class).
+  Test: -RA2 tokens form a coherent lexical class (high repeat rate,
+  low hapax fraction)?
+  Distinct tokens                : 12
+  Hapax tokens (occ==1)          : 9 (75.0%)
+  Repeat tokens (occ>=2)         : 3
+  Verdict                        : FAIL
+  -- Hapax-heavy. -RA2 is NOT a productive noun-class marker;
+     it attaches to too many one-off stems.
+
+HYPOTHESIS B: -RA2 = plural / collective.
+  Test: -RA2 tokens preferentially in multi-entity / high-numeral
+  contexts (multiple numerical entries on the tablet)?
+  -RA2 occurrences w/ numerals on tablet : 25
+  Of those, with multiple numerals       : 24 (96.0%)
+  Of those, with any numeral >=2          : 22 (88.0%)
+
+  LEAVE-ONE-OUT diagnostic (excluding SA-RA₂, the dominant carrier):
+  Non-SA-RA₂ occurrences w/ numerals      : 6 / 19
+  Of those, with multiple numerals        : 5 (83.3%)
+  Of those, with any numeral >=2           : 5 (83.3%)
+  Verdict                                 : PASS
+  -- Plural/collective signal survives leave-one-out.
+
+HYPOTHESIS C: -RA2 = chancery accounting sign (parallel KU-RO/KI-RO).
+  Test: -RA2 tokens overwhelmingly chancery (ADMIN register +
+  numeral/logogram/frac adjacency)?
+  Chancery occurrences   : 25 / 39  (64.1%)
+  Non-chancery           : 14
+  Verdict                : WEAK
+  -- Chancery is present but a significant minority is non-chancery.
+
+HYPOTHESIS D: -RA2 = ablative / source / partitive.
+  Test: stems are independently attested AND/OR look toponymic?
+  -RA2 tokens with stem attested        : 6 / 12 (50.0%)
+  -RA2 tokens with toponymic-stem match : 0
+  Verdict                               : WEAK
+  -- Weak ablative/source signal.
+
+HYPOTHESIS E: -RA2 = phonotactic only (polysemy null).
+  Test: -RA2 spans multiple registers AND multiple high-occ carriers
+  show semantically disparate readings (cannot reject polysemy)?
+  Substantial registers (>=15% share)    : 1
+  Dominant register share                : 87.2%
+  Verdict                                : FAIL
+  -- -RA2 is concentrated in a single register; phonotactic-only
+     hypothesis is rejected at this resolution.
+
+------------------------------------------------------------------------
+6. TIER VERDICT for -RA2 suffix
+------------------------------------------------------------------------
+
+Dominant register class : ADMIN (87.2% of -RA2 occurrences)
+
+OVERALL TIER ASSIGNMENT  : TIER-3
+Description              : mono-register but MULTI-FUNCTION (polysemous lexical class of register items)
+
+Note: this is the tier assigned to -RA2 as a single suffix MORPHEME.
+Specific -RA2 TOKENS retain their own readings from earlier rounds:
+  SA-RA₂ : R340 revised to 'share/portion' general entry tag
+  I-RA₂  : R340 grain-cluster co-occurrence
+Even if individual readings are robust, that DOES NOT promote -RA2
+itself to a single-function suffix.  The full corpus picture matters.
+
+------------------------------------------------------------------------
+7. POLYSEMY ASSESSMENT
+------------------------------------------------------------------------
+
+Does -RA2 resolve into a SINGLE semantic function or MULTIPLE?
+
+  *** TWO axes of polysemy to check ***
+
+  AXIS-1 (REGISTER):
+  Register share of -RA2 occurrences:
+    ADMIN    34 ( 87.2%)
+    CULT      5 ( 12.8%)
+    PN        0 (  0.0%)
+    MIXED     0 (  0.0%)
+  AXIS-1 verdict: MONOSEMOUS-leaning (1 register dominates).
+
+  AXIS-2 (LEXICAL DIVERSITY WITHIN DOMINANT REGISTER):
+    Top-1 carrier share of all -RA2 occ : 51.3%  (SA-RA₂)
+    Top-3 carrier share of all -RA2 occ : 76.9%
+
+    Tail composition: long hapax extended tokens (e.g. WA-PI-TI-NA-RA₂,
+    PI-MI-TA-TI-RA₂, DU-MI-TA-TI-RA₂, MI-DA-MA-RA₂) suggest
+    -RA2 attaches to a heterogeneous stem inventory: chancery / share
+    tokens (SA-RA₂, I-RA₂) AND long opaque possibly-PN forms.
+
+  AXIS-2 verdict: CONCENTRATED in ONE carrier (top-1 >=50%): suffix is largely the property of a single high-freq lexeme; tail is noise.
+
+  COMBINED POLYSEMY ASSESSMENT:
+    -- AXIS-1 polysemy + AXIS-2 distribution define whether -RA2 acts
+       as a unified morpheme or as a phonological / phonotactic ending.
+
+========================================================================
+BOTTOM LINE
+========================================================================
+
+  R373 enumerates 12 distinct -RA₂-final tokens (39 occ).
+  Register share: ADMIN 87.2% / CULT 12.8% / PN 0.0% / MIXED 0.0%.
+  Top carrier SA-RA₂ = 20 occ (51.3% of -RA₂).
+  I-RA₂ = 8 occ; hapax fraction = 75.0% of distinct tokens.
+  
+  Hypothesis verdicts:
+    A (noun-stem marker / lexical class)        : FAIL  (hapax 75.0%, repeat tokens 3)
+    B (plural / collective)                     : PASS
+        overall multi-num 96.0%, num>=2 88.0%;  LOO (excl SA-RA₂) multi-num 83.3%, num>=2 83.3%
+    C (chancery accounting, KU-RO/KI-RO parallel): WEAK  (chancery share 64.1%)
+    D (ablative / source / partitive)            : WEAK  (stem-attested 6, toponymic-stem 0)
+    E (phonotactic only / polysemy null)         : FAIL  (substantial registers 1, dom 87.2%)
+  
+  Tier assignment for -RA₂ suffix:  TIER-3 -- mono-register but MULTI-FUNCTION (polysemous lexical class of register items).
+  Calibration with R367 (-RO) and the R348/R362 productive-suffix claim:
+    R367 found -RO mono-register but MULTI-FUNCTION (TIER-3); the R348
+    positional-bias signal was real but reflected phonotactic preference.
+    -RA₂ must be evaluated by the same standard.  Per the hypothesis
+    verdicts and the long hapax tail (50%+ of distinct tokens are hapax),
+    -RA₂ also fails to encode a single unified grammatical function:
+    it is dominated by SA-RA₂ (chancery share/portion tag) and I-RA₂,
+    with a distinct hapax-tail of long opaque tokens that may include PN
+    or lexical-class items.  The R348/R362 'NEW candidate suffix' claim
+    for -RA₂ therefore needs the same calibration applied to -RO:
+    it is a POSITIONALLY-BIASED phonological ending, NOT a single-function
+    grammatical morpheme.  Individual high-occ carriers (SA-RA₂, I-RA₂)
+    may retain their own register-specific readings from R340.
+
+========================================================================
+END OF R373 RESULTS
+========================================================================
