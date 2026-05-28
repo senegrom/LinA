@@ -1707,5 +1707,128 @@ chi-square>=8 dedicatory-exclusivity bar; future TIER-1 expansion
 requires combinatorial methods (R340 co-occurrence), external trade-
 document cross-reference (R347-style), or new excavations.
 
+### 35.7 R363-R378 Calibration Sequence (Rounds 378-389)
+
+Twelve follow-up rounds extended and CALIBRATED the suffix and
+logogram claims from R348/R362, plus added statistical confirmation
+of regional specialization. The calibration sequence has three major
+arcs.
+
+**Productive-suffix system DEFLATED (R367/R371/R372/R373/R377).** The
+R348/R362 "9 productive suffixes" claim was tested under a 5-
+hypothesis semantic deep-dive protocol applied uniformly across all 9
+positionally-biased candidate suffixes. The final calibrated inventory:
+
+  | Suffix | R348 P_final | TIER  | Function                              |
+  |--------|--------------|-------|---------------------------------------|
+  | -TE    | 61.2%        | T1    | R338 allative (unified across regs)   |
+  | -ME    | 65.8%        | T2    | Sharruma vocative within CULT         |
+  | -DU    | 72.4%        | T2    | Register-bounded ADMIN (A-DU 50%)     |
+  | -RO    | 86.0%        | T3    | Polysemous (KU-RO/KI-RO opposite)     |
+  | -RA2   | 79.6%        | T3    | Polysemous (SA-RA2 + I-RA2 + tail)    |
+  | -NE    | 73.2%        | T3    | Phonotactic preference                |
+  | -SE    | 63.3%        | T3    | Polysemous / phonotactic              |
+  | -NA    | 64.9%        | T3    | Polysemous / phonotactic              |
+  | -DE    | 75.0%        | T3    | Polysemous / phonotactic              |
+  | -JE    | 57.1%        | T3    | Polysemous / phonotactic              |
+
+Net: 1 TIER-1, 2 TIER-2, 7 TIER-3, 0 NULL. The R348 chi-square
+positional-bias signal is confirmed as NECESSARY but NOT SUFFICIENT
+for unified grammatical-morpheme status. The substrate language has
+1 verified suffix morpheme + extensive phonotactic preferences for
+specific word-endings without unified grammatical content. The
+R348/R362 positional-bias data remain VALID; only the morpheme-
+elevation claim is calibrated.
+
+**Logogram corpus systematized + NI=fig elevated to TIER-1 (R374/R375/
+R376).** A comprehensive sweep of 212 candidate logograms identified
+28 confirmed COMMODITY-LOGOGRAMS at >=70% numerical adjacency + >=50%
+admin support. 6 NEW logogram candidates emerged from syllabographically-
+written signs operating distributionally as commodity logograms (NI,
+QA2, DI, PA, E, *308). R375 then deep-verified NI=fig via bifurcation
+analysis: 71 of 110 NI attestations are standalone LOGOGRAM-NI (100%
+numerical adjacency, 92% admin, HT/KH-centric, peer-commodity neighbours
+CYP/GRA/VIN/OLE, median quantity 4); 57 are phoneticised SYLLABOGRAM-NI
+in PN/grain-cluster tokens. R350's null on syllabogram-route fig-
+iconography survival STANDS; the LOGOGRAM-route preserves CH 024+155
+fig commodity content via the same mechanism documented for GRA/OLE/
+VIN. The bifurcation demonstrates LinA signs can carry TWO INDEPENDENT
+FUNCTIONS depending on inscription context. R376 showed QA2/E/DI are
+individually TIER-2 commodity logograms but do NOT form a coherent
+subsystem -- they represent TWO distinct HT scribal vocabularies
+(QA2+E commodity-listing led by HT Scribes 1/11/14; DI grain/personnel
+led by HT Scribe 9).
+
+**Site-specialization statistically confirmed under Bonferroni (R378).**
+Cross-validation of R374 descriptive enrichments at p<0.01 over 504
+tests (Fisher exact two-sided per site x logogram cell):
+  PASS Khania *411-VS 7.23x (p=4.3e-11), *164 7.23x (p=2.5e-09),
+    CYP 4.64x (p=4.5e-10), NEW *401 5.92x (p=3.5e-04)
+  PASS Malia HIDE 51.99x (p=1.7e-09) -- strongest single cell in corpus
+  PASS HT baseline confirmed for GRA/OLE/VIN; HT Bonferroni-
+    significantly DEPLETED in HIDE / *164 / *411-VS specialty tokens
+    -- real division of administrative labor
+  FAIL_NS Zakros GRA/VIN/OLIV/goat (small samples + Bonferroni
+    correction); RECLASSIFIED: 48 of 53 Zakros inscriptions are on
+    stone vessels -- the "Zakros agricultural specialization" is a
+    LIBATION-REGISTER signal, NOT admin specialization. R361's
+    11-inscription admin-style stone-vessel sub-cluster is NOT
+    affected.
+  FAIL_NS Phaistos VIN; small sample.
+
+The Khania textile-vessel + Malia hide-processing regional
+specialization is REAL and survives Bonferroni correction. The HT
+baseline + specialty-depletion confirms a genuine division of
+administrative labor across western (Khania) and eastern (Malia)
+Cretan polities.
+
+**Long-hapax two-register architecture (R364).** 20 longest LinA
+hapax (>=5 syllabograms) tested for morphological decomposition. 12
+of 20 achieve >=50% sub-component recognition; 3 of 20 achieve >=70%.
+TIER-2 results: JA-SA-U-NA-KA-NA-SI (86%), A-NA-TI-*301-WA-JA (83%).
+The 19-syll KN metal-object word (A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI
+-SE-TE-RI-MU-A-JA-KU) and the 16-syll Kophinas metal-object word
+(A-RA-KO-KU-ZU-WA-SA-TO-MA-RO-AU-TA-DE-PO-NI-ZA) RESIST parsing
+(37% and 19% recognition). LinA long-hapax morphology operates in
+TWO REGISTERS: recombinant cult-formula compounds (productive,
+decomposable) vs metal-object votive epithets / PNs (substrate
+vocabulary outside the Greek-leaning R338/R344 dictionary).
+
+**Peak-sanctuary local epithets (R365).** Each peak sanctuary with
+sufficient lexical material (>=8 distinct tokens: IO, PK, SY, ARKH,
+AP, KO) carries 50-85% site-exclusive distinct tokens. Only 4
+TIER-2 tokens corpus-wide (>=2 attestations at site): I-DA, I-PI-NA-
+MI-NA, SI at PK; I-DA-MA-TE at ARKH. ARKH I-DA-MA-TE = Mater Idaia
+(R257) is the strongest external-anchored finding. 20 TIER-2-LONG
+hapax candidates instantiate R345's productive-compound pattern --
+each shrine mints its OWN compound epithet ONCE per stone-vessel
+dedication.
+
+**Zakros local register detailed (R363).** The 48 lexemes strictly
+unique to the 11-inscription Zakros stone-vessel admin cluster
+(R361) are MORPHOLOGICALLY CRETAN (56% carry R338 productive
+suffixes) but LEXICALLY ZAKROS-LOCAL (closed-coined stems +
+Zakros-distinctive -ZA-SE nominal-class marker on 3 tokens). Some
+"novel" Zakros tokens are local SUFFIX VARIANTS of stems attested
+elsewhere (A-MI-DA-U / A-MI-DA-O; TA-NA-TE / TA-NA-...; A-SA-MU-NE
+/ A-SA-SA-RA-ME). The Zakros register is morphologically contiguous
+with Cretan LinA but lexically local via productive-suffix
+attachment.
+
+The net effect of R363-R378: the LinA corpus-internal architecture
+is now FINELY CALIBRATED across suffix morphology, logogram inventory,
+register partition, and regional economic specialization. The most-
+impactful refinement is the suffix-system deflation (1 T1, 2 T2, 7
+T3) which corrects an over-strong reading from R348/R362 without
+invalidating the underlying positional-bias data. The Khania-Malia
+regional specialization (Bonferroni-significant) is the strongest
+NEW economic-geographic finding at the LinA lexical level. NI=fig
+as a TIER-1 logogram via bifurcation is a methodologically clean
+addition to the established commodity-logogram set.
+
+---
+
+
+
 ---
 

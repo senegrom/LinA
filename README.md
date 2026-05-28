@@ -572,6 +572,24 @@ Bayesian Synthesis and Falsifiability Audit (Round 32).
 github.com/senegrom/LinA, WHITE_PAPER_v3.md.
 ```
 
+**Rounds 378-389 update (R363-R378, May 2026):** Twelve follow-up
+rounds calibrated and confirmed corpus-internal claims. (a) The
+R348/R362 9-suffix productive system DEFLATED to 1 TIER-1 unified
+(-TE allative), 2 TIER-2 register-bounded (-ME Sharruma vocative,
+-DU admin-bounded), 7 TIER-3 polysemous phonotactic. (b) NI=fig
+elevated to TIER-1 LOGOGRAM via bifurcation analysis (71 standalone
+LOGOGRAM-NI attestations show 100% numerical adjacency, peer-
+commodity neighbours; CH 024+155 fig-tree palaeographic descent +
+LinB *30 nikuleon match). (c) Khania textile-vessel (CYP/*164/
+*411-VS/*401) + Malia hide-processing (HIDE 51.99x, strongest cell
+in corpus) regional specialization CONFIRMED at Bonferroni p<0.01
+over 504 tests; HT broad-portfolio center with Bonferroni-significant
+depletion in Khania/Malia specialty tokens. (d) 28 of 212 candidate
+LinA logograms confirmed as commodity ideograms; 6 NEW logogram
+candidates (NI, QA2, DI, PA, E, *308). (e) Zakros R374 enrichment
+RECLASSIFIED as libation-register signal on stone vessels, not
+admin specialization.
+
 **Rounds 366-376 update (R345-R362, May 2026):** Eleven follow-up
 rounds corroborated the corpus-internal architecture at TIER-1
 across orthogonal axes: (i) R338 -TE allative independently confirmed

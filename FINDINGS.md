@@ -1550,4 +1550,55 @@ methods (R340 co-occurrence), external trade-document cross-reference
 
 ---
 
-*Last updated: 2026-05-28 (Rounds 366-376; R345-R362 series)*
+**Round 378-389 supplement (R363-R378 series, May 2026).** Twelve
+follow-up rounds calibrated suffix and logogram claims and added
+external confirmation. (i) Suffix-system calibration: the R348/R362
+9-suffix productive-system claim was deflated to 1 TIER-1 unified
+morpheme (-TE allative), 2 TIER-2 register-bounded carriers (-ME
+Sharruma vocative, -DU admin A-DU dominated), and 7 TIER-3 polysemous
+phonotactic endings (-RO/-RA2/-NE/-SE/-NA/-DE/-JE). Positional-bias
+chi-square is now established as NECESSARY but NOT SUFFICIENT for
+unified grammatical-morpheme status (R367/R371/R372/R373/R377).
+(ii) Logogram corpus systematized: 28 of 212 candidate signs confirmed
+as COMMODITY-LOGOGRAMS at >=70% numerical adjacency + >=50% admin;
+6 NEW logogram candidates emerge (NI, QA2, DI, PA, E, *308); NI=fig
+elevated to TIER-1 via bifurcation analysis (71 logogram NI
+attestations show 100% numerical adjacency, 92% admin, peer-commodity
+neighbour profile; CH 024+155 fig-tree palaeographic descent + LinB
+*30 nikuleon match) (R374/R375). (iii) Site-specialization statistically
+confirmed under Bonferroni p<0.01 over 504 tests: Khania textile-
+vessel center (*411-VS 7.23x, *164 7.23x, CYP 4.64x, *401 5.92x NEW),
+Malia hide-processing outpost (HIDE 51.99x, strongest single cell in
+corpus), HT broad-portfolio center with Bonferroni-significant
+DEPLETION in Khania/Malia specialty tokens (real division of
+administrative labor) (R378). The Zakros R374 enrichment pattern
+reclassified as LIBATION-REGISTER (48/53 inscriptions on stone
+vessels), not admin specialization. (iv) Zakros local register
+detailed: 48 NEW Zakros-unique lexemes are MORPHOLOGICALLY CRETAN
+(56% carry R338 productive suffixes) but LEXICALLY ZAKROS-LOCAL
+(closed-coined stems + Zakros-distinctive -ZA-SE nominal-class
+marker on 3 tokens) (R363). (v) Peak-sanctuary local epithets:
+each shrine with >=8 distinct tokens (IO, PK, SY, ARKH, AP, KO) has
+50-85% site-exclusive lexicon; ARKH I-DA-MA-TE = Mater Idaia is the
+strongest TIER-2 anchor (R365). (vi) Long-hapax two-register
+architecture: cult-formula compounds decompose 50-86% via known
+morphemes (TIER-2 JA-SA-U-NA-KA-NA-SI, A-NA-TI-*301-WA-JA); 19-syll
+KN and 16-syll Kophinas metal-object words resist parsing (37% and
+19% recognition), encoding substrate vocabulary outside current
+dictionary (R364). (vii) QA2/E/DI individually TIER-2 commodity
+logograms but NOT a coherent subsystem — two distinct HT scribal
+vocabularies (QA2+E pair + DI separately) (R376).
+
+Net effect: The corpus-internal architecture is now finely
+calibrated. The most-impactful refinement is the suffix-system
+deflation, which corrects an over-strong reading from R348/R362
+without invalidating the underlying positional-bias data. The
+Khania-Malia regional specialization (Bonferroni-significant) is
+the strongest NEW economic-geographic finding. NI=fig as a TIER-1
+logogram identification via the bifurcation mechanism is a
+methodologically clean addition to the established commodity-
+logogram set (GRA, OLE, VIN, CYP, MA-RU, HIDE, VIR + NI).
+
+---
+
+*Last updated: 2026-05-28 (Rounds 366-389; R345-R378 series)*

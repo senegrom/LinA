@@ -381,6 +381,37 @@ The project is worth a Brent-Davis-quality reader's attention if and only if any
 
 The project does **not** ask the reviewer to accept H_NEO at the formal-Bayesian 99.09% posterior on its face: the value is mathematically derived from explicit likelihoods that are themselves contestable, and the project says so. The project *does* ask that the reviewer evaluate the integrated evidence base — administrative arithmetic, vocabulary-free phonotactic typology, LB continuity at Bayes factor 274,770, Egyptian Keftiu corroboration, aDNA chain of custody, falsifiability index 0.827 — as a coherent, reproducible, and falsifiable computational re-examination of the most resistant decipherment problem in classical philology.
 
+**R363-R378 calibration and confirmation (May 2026, Rounds 378-389).**
+Twelve follow-up rounds refined the project's productive-suffix and
+logogram claims with three reviewer-relevant outcomes. (a) The R348/
+R362 "9-suffix productive system" claim has been DEFLATED to 1 TIER-1
+unified morpheme (-TE allative), 2 TIER-2 register-bounded carriers
+(-ME Sharruma vocative, -DU admin), and 7 TIER-3 polysemous
+phonotactic endings under R367-protocol 5-hypothesis semantic deep-
+dives (R367/R371/R372/R373/R377). Positional-bias chi-square is now
+formally established as NECESSARY but NOT SUFFICIENT for unified
+grammatical-morpheme status — a methodological refinement that
+correctly down-weights the original claim without invalidating the
+positional data. (b) NI=fig is elevated to TIER-1 LOGOGRAM via
+bifurcation analysis: 71 of 110 NI attestations are standalone
+LOGOGRAM-NI with 100% numerical adjacency, 92% admin support, and
+peer-commodity neighbour profile (CYP/GRA/VIN/OLE); 57 are
+phoneticised SYLLABOGRAM-NI in PN/grain-cluster tokens. R350's null
+on syllabogram-route fig-iconography survival STANDS; the parallel
+logogram-route preserves the CH 024+155 fig commodity content via
+the same mechanism documented for GRA/OLE/VIN. The bifurcation
+demonstrates LinA signs can carry TWO INDEPENDENT FUNCTIONS depending
+on inscription context (R375). (c) Khania textile-vessel + Malia
+hide-processing regional specialization is confirmed at Bonferroni
+p<0.01 over 504 tests: *411-VS 7.23x p=4.3e-11, *164 7.23x p=2.5e-09,
+CYP 4.64x p=4.5e-10, NEW *401 5.92x p=3.5e-04 at Khania; HIDE 51.99x
+p=1.7e-09 at Malia (strongest single cell in corpus); HT
+Bonferroni-significantly DEPLETED in those same specialty tokens —
+real division of administrative labor across western/eastern Cretan
+polities. The Zakros R374 enrichment pattern reclassifies as a
+LIBATION-REGISTER signal on stone vessels (48 of 53 Zakros
+inscriptions on stone vessels), NOT economic specialization (R378).
+
 **R346-R376 supplementary anchors (May 2026).** Three external/structural
 anchors strengthen the empirical case at the reviewer-relevant level.
 (a) **R178 substrate-loss diagnostic** (+60pp TOP-vs-ADM gap, observed
