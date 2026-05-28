@@ -3,10 +3,38 @@
 ## A Computational Investigation of the Sociolinguistic Architecture of Late Bronze Age Crete
 
 *Author: G. Heise (project lead, computational analysis)*
-*Project period: Rounds 1-327 (2025-2026); definitive snapshot 2026-05-21*
-*Source state documents: STATE_R295.md, STATE_R308.md; final Bayesian refresh R311*
+*Project period: Rounds 1-417 (2025-2026); snapshot 2026-05-21, corrected 2026-05-28 (R410-R417 critical self-audit)*
+*Source state documents: STATE_R295.md, STATE_R308.md, STATE_R417.md; final Bayesian refresh R311, re-synthesis R415*
 
 ---
+
+> **CORRECTION NOTE (R410-R417 critical self-audit, 2026-05-28).** A
+> max-effort internal red-team corrected three headline statistics that
+> earlier drafts of this abstract overstated, and the project endorses the
+> corrections: (1) the **16-event composite "Fisher p = 1.36e-42" is
+> inflated** — the events are not independent (shared matcher, shared
+> Anatolia-Aegean stage), per-event p's are truncated round numbers, and
+> the set includes the event the diagnostic threshold was tuned on; the
+> defensible figure is the project's own **Brown-corrected ~1e-14 (R326)**,
+> or ~1e-4 under fuller independence accounting. (2) The **"ROC AUC = 1.0 /
+> theoretical invariance"** claim is corrected: a held-out test (R417)
+> shows the diagnostic generalizes IN DIRECTION (leave-one-out 20/20;
+> LA→LB correct when held out), but with N=20 perfectly-separable classes
+> AUC=1.0 is a guaranteed small-N separation artifact, the +60pp cut is
+> arbitrary within an empty (27pp,60pp) margin, and separation is
+> one-author-inferred-datapoint fragile — so "perfect classifier" is
+> **retired** in favour of "directionally validated, small-N." (3) The
+> **joint posterior 0.1416 is a sub-15% event driven by analyst-set
+> likelihood ratios** (R415 re-synthesis: ~0.16 after folding R340-R409,
+> with the family-affiliation axis essentially unmoved) — it is a
+> structured subjective hypothesis, not a measured frequency. The
+> program's **descriptive layer** (KU-RO=total arithmetic, the productive-
+> suffix calibration, RU-KI-TO=Lyttos triple-attestation, register
+> architecture, the libation slot grammar, the isolating-typology result)
+> is robust and stands WITHOUT the Bayesian frame; the substrate-
+> **affiliation** inference is the ~16%-posterior hypothesis below and
+> should be read as such. The body text retains the original numbers with
+> these corrections applied inline.
 
 ## Abstract
 
@@ -16,7 +44,7 @@ Linear A (LA) is the undeciphered Bronze Age administrative script of Minoan Cre
 
 ### The Substratum-Loss Diagnostic
 
-The methodological foundation of the project is the **TOP-vs-ADM substratum-loss diagnostic** introduced at R178: a language-shift event in which the substrate population undergoes demic disruption while toponymic vocabulary preserves at high rate produces a characteristic gap between toponymic survival rate (TOP%) and administrative-vocabulary survival rate (ADM%). The diagnostic was developed inductively from the LA→LB transition (ρ = +0.943, gap +80pp) and validated against an expanding cross-cultural control series: 11 events at R210, extended to **16 events across six language families and ~4,500 years** at R276 (composite Fisher p = **1.36e-42**, approximately 10²⁰ stronger than the R210 baseline). The R297 ROC AUC = 1.0 result demonstrates **theoretical invariance under matcher correction**: the diagnostic separates positive demic-disruption cases from negative continuity controls perfectly across the full Bayesian-refresh sequence, and this invariance holds analytically (not merely empirically) under any symmetric matcher reweighting. Demic substrate loss with toponym-preservation is the diagnosing event-type, and its discriminative structure is matcher-independent.
+The methodological foundation of the project is the **TOP-vs-ADM substratum-loss diagnostic** introduced at R178: a language-shift event in which the substrate population undergoes demic disruption while toponymic vocabulary preserves at high rate produces a characteristic gap between toponymic survival rate (TOP%) and administrative-vocabulary survival rate (ADM%). The diagnostic was developed inductively from the LA→LB transition (ρ = +0.943, gap +80pp) and validated against an expanding cross-cultural control series: 11 events at R210, extended to **16 events across six language families and ~4,500 years** at R276 (composite Fisher p = 1.36e-42 as originally reported — but **corrected to the Brown-adjusted ~1e-14 (R326), or ~1e-4 under fuller independence accounting**, per the R410 audit: the events are not independent, so the raw Fisher composite overstates by 30+ orders of magnitude). The R297 ROC AUC = 1.0 result was originally described as theoretical invariance under matcher correction; the **R417 held-out test corrects this** to: the diagnostic generalizes IN DIRECTION (leave-one-out 20/20; LA→LB correctly classified when held out; repeated split-half mean test-AUC 1.0), but the perfect AUC is a guaranteed artifact of N=20 perfectly-separable classes, the +60pp threshold floats within an empty (27pp,60pp) margin, and the separation is sensitive to the 4-of-20 author-inferred control inputs. The diagnostic is **directionally validated at small N**, not a precision-validated perfect classifier. Demic substrate loss with toponym-preservation remains the diagnosing event-type, and the LA→LB case sits unambiguously on the substrate-loss side.
 
 ### The Three-Stratum Linear A Substrate Model
 
@@ -54,7 +82,9 @@ The methodology is heuristically Bayesian throughout. Priors are constructed fro
 
 1. **L2 sub-bucket pick is fundamentally methodology-contingent.** The Anatolian-IE umbrella is 100% stable; the choice between Luwic/Hittite (cognate-favored) and Hattic (phonotactic-favored) is not. R301's LBA religious koine layer absorbs the residual Hurrian-style signal and preserves the umbrella, but the sub-bucket choice should be reported as umbrella-level, not as a specific Anatolian language.
 
-2. **Site-comparison tests are underpowered.** R293, R294, R295, and the R307 KN/PY meta-analysis directionally support the model but operate at N < 60 per stratum and individually fall below conventional significance thresholds. The 16-event composite p = 1.36e-42 carries the load; per-site contrasts are confirmatory at the directional level only.
+2. **Site-comparison tests are underpowered.** R293, R294, R295, and the R307 KN/PY meta-analysis directionally support the model but operate at N < 60 per stratum and individually fall below conventional significance thresholds. The 16-event composite — at its **corrected Brown-adjusted value (~1e-14, not the raw 1.36e-42)** — carries the load; per-site contrasts are confirmatory at the directional level only. Note that under the R410 independence audit even the corrected composite is contingent on the inter-event correlation assumption (R326 used rho=0.5).
+
+4. **Headline statistics were inflated and are corrected (R410-R417).** See the correction note above. The raw Fisher p=1.36e-42 and the "AUC=1.0 perfect classifier" framing were over-claims; the joint posterior is a sub-16% analyst-LR-driven figure. The DESCRIPTIVE findings stand without the probabilistic frame; the AFFILIATION inference is the modest-posterior hypothesis it has always arithmetically been, and should not be stated decisively.
 
 3. **Skeleton matcher chance-floor ~30%.** R272 established that the Anatolian-IE matcher operates at a chance floor of ~30% for LA registers, which shapes sub-bucket inference and means that small Bayesian-refresh shifts at the sub-bucket level should not be over-interpreted.
 
@@ -62,7 +92,7 @@ This is not a phonetic decipherment. The CLEAN-CORE residual non-substrate kerne
 
 ### Conclusion
 
-The final headline tuple is **(L0 = H_NEO, L1 = H_AEG_CYCLADIC, L2 = H_ANATOLIAN_IE umbrella)**, joint posterior **0.1416** (R311; MC 95% CI [0.091, 0.193]). Within this tuple, L0 H_NEO is 100% modal stable across 8 refreshes (R220 → R311); L1 H_AEG_CYCLADIC is 99.5% modal stable post-R286 pivot; L2 H_ANATOLIAN_IE umbrella is 100% modal stable with methodology-contingent sub-bucket identification. Linear A is the epigraphic expression of an **Aegean-Anatolian substrate**: written by Aegean-Neolithic-derived administrators, drawing on a Cycladic-distinctive substrate-population vocabulary, and influenced at the cult-basilect level by the broad Anatolian-area linguistic environment. The Late Bronze Age religious koine that distributes Hurrian-style theonymy across the Eastern Mediterranean (R290, R301) is a **separate layer above** the substrate stratum, not a constituent of it. The substrate population that wrote *i-da-ma-te* on a Cretan Hieroglyphic axe at ~1650 BCE (R206, R208) is the same population whose Cycladic-distinctive lexical-classification signature can still be detected at p = 4.07e-05 against mainland Pre-Greek a millennium later, and whose Anatolian-area cult vocabulary diffused into Mycenaean Linear B at differentially higher rate at Knossos than at Pylos (R304-R305, 15.3% vs 6.8% LA-substrate carry-over).
+The final headline tuple is **(L0 = H_NEO, L1 = H_AEG_CYCLADIC, L2 = H_ANATOLIAN_IE umbrella)**, joint posterior 0.1416 (R311; MC 95% CI [0.091, 0.193]), **updated to ~0.16 at the R415 re-synthesis** and best read as a **sub-16% structured-subjective event** whose value is driven by analyst-set likelihood ratios (R410/R415), not a measured frequency. The R415 fold of all R340-R409 evidence moved this figure only marginally and left the L2 family-affiliation axis byte-for-byte unchanged — the recent program sharpened TYPOLOGY and REGISTER, not affiliation. Within the tuple, modal STABILITY across refreshes is high (L0 100%, L1 99.5%, L2 100% umbrella-level) — but stability under resampling measures robustness of the inference machinery, not correctness of the localization, and the R416 null test specifically downgraded the R403 Theran lexical-exclusivity argument (the surviving L1 support is the -(J)E morphology of R342/R351, χ²=81.33, not the lexical Jaccard). Linear A is the epigraphic expression of an **Aegean-Anatolian substrate**: written by Aegean-Neolithic-derived administrators, drawing on a Cycladic-distinctive substrate-population vocabulary, and influenced at the cult-basilect level by the broad Anatolian-area linguistic environment. The Late Bronze Age religious koine that distributes Hurrian-style theonymy across the Eastern Mediterranean (R290, R301) is a **separate layer above** the substrate stratum, not a constituent of it. The substrate population that wrote *i-da-ma-te* on a Cretan Hieroglyphic axe at ~1650 BCE (R206, R208) is the same population whose Cycladic-distinctive lexical-classification signature can still be detected at p = 4.07e-05 against mainland Pre-Greek a millennium later, and whose Anatolian-area cult vocabulary diffused into Mycenaean Linear B at differentially higher rate at Knossos than at Pylos (R304-R305, 15.3% vs 6.8% LA-substrate carry-over).
 
 ---
 
@@ -76,7 +106,8 @@ The final headline tuple is **(L0 = H_NEO, L1 = H_AEG_CYCLADIC, L2 = H_ANATOLIAN
 - **R220, R249, R260, R269, R275, R286, R292, R311** — Bayesian refreshes; eight-fold replication of headline tuple.
 - **R252, R299, R301, R304, R313, R315, R319** — null contact-language controls (Phoenician, Cypro-Minoan, Egyptian, Levantine).
 - **R263, R267, R272, R277** — cognate-matcher methodology corrections; sub-bucket cognate evidence.
-- **R276** — 16-event composite Fisher p = 1.36e-42; ROC AUC = 1.0 empirical.
+- **R276** — 16-event composite Fisher p = 1.36e-42 (raw; **corrected to Brown-adjusted ~1e-14 at R326 / ~1e-4 under fuller independence accounting, R410**); ROC AUC = 1.0 empirical (**corrected to "directionally validated, small-N separation" at R417**).
+- **R410-R417** — critical self-audit + hardening: chain composite inflated; AUC=1.0 retired (R417 LOO 20/20, directional only); R403 Jaccard downgraded (R416 hapax artifact); R411 isolating-typology; R412 register graph-separation; R413 slot grammar; R415 re-synthesis (~0.16, affiliation unmoved).
 - **R285, R288, R291** — phonotactic methodology; Hattic best-fit at phonotactic level.
 - **R286** — L1 PIVOT to H_AEG_CYCLADIC (split from H_AEG_LOCAL).
 - **R290, R297, R301** — LBA religious koine separation; ROC AUC = 1.0 theoretical invariance proof.

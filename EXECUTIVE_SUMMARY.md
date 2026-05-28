@@ -1,8 +1,22 @@
 # Linear A Decipherment — Executive Summary
 
+> **SUPERSEDED (2026-05-28).** This is a historical R72-era briefing. The
+> project's current authoritative statement is **ABSTRACT.md** + **STATE_R417.md**,
+> which reframe the program as a *probabilistic substrate localization* (3-stratum
+> model, headline tuple joint posterior ~0.16, a sub-16% structured-subjective
+> event) rather than a "decipherment," and which fold in the **R410-R417 critical
+> self-audit**. Headline-statistic corrections that POSTDATE this document and
+> govern over it: the 16-event chain "Fisher p=1.36e-42" is corrected to the
+> Brown-adjusted ~1e-14 (R326/R410); the "ROC AUC=1.0 perfect classifier" is
+> retired in favour of "directionally validated, small-N" (R417); KU-RO=total
+> remains bedrock but its "15.8x" headline overstates (~4-6x scale-aware). The
+> H_NEO posterior figures quoted below (98.6% / 51.1%) are R35/R72-era and are
+> superseded by the R311/R415 three-stratum localization. Read the body below as
+> project HISTORY, not current state.
+
 *A 5-minute briefing on a 30-round, 130-analysis computational decipherment project.*
 
-*Last updated: 2026-05-07 — synthesised from 1,721 inscriptions, 8,600 tokens, 974 word types.*
+*Last updated: 2026-05-07 (R72 state; SUPERSEDED 2026-05-28 — see banner) — synthesised from 1,721 inscriptions, 8,600 tokens, 974 word types.*
 
 ---
 
