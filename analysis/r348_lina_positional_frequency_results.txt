@@ -1,0 +1,221 @@
+========================================================================
+R348 -- LinA SIGN-LEVEL POSITIONAL FREQUENCY ANALYSIS
+========================================================================
+
+Method:
+  For each TOKEN of length N >= 2, count constituent AB-signs by
+  position (INITIAL = i==0, FINAL = i==N-1, else MEDIAL).  Per-sign
+  rates computed corpus-wide.  Chi-square goodness-of-fit against the
+  corpus background positional distribution (df=2), with Bonferroni
+  correction over all tested signs.
+
+Headline metrics
+------------------------------------------------------------------------
+  Total token occurrences (any length)  : 2236
+  Token occurrences with N>=2 signs     : 1089
+  Distinct AB-signs observed            : 59
+  Distinct AB-signs with #tot>=10       : 51
+
+Corpus background positional distribution:
+  INITIAL  :   1089   (34.62%)
+  MEDIAL   :    968   (30.77%)
+  FINAL    :   1089   (34.62%)
+  TOTAL    :   3146
+
+Bonferroni threshold for chi-square (family alpha=0.01):
+  m = 51 tests --> threshold p < 1.961e-04
+
+========================================================================
+TOP 20 STRONGEST-FINAL SIGNS  (candidate suffix elements)
+========================================================================
+  background P_final = 34.62%   (signs with #tot>=10)
+
+  sign    #tot  #init  #med  #fin   P_init   P_med   P_fin
+  ----------------------------------------------------------------
+  RO        86      5     7    74    5.81%   8.14%  86.05%
+  RA₂       49      3     7    39    6.12%  14.29%  79.59%
+  NE        41      4     7    30    9.76%  17.07%  73.17%
+  TA₂       12      3     1     8   25.00%   8.33%  66.67%
+  ME        38      5     8    25   13.16%  21.05%  65.79%
+  TE        85     17    16    52   20.00%  18.82%  61.18%
+  ZA        29      1    11    17    3.45%  37.93%  58.62%
+  JU        21      2     7    12    9.52%  33.33%  57.14%
+  SE        53      9    15    29   16.98%  28.30%  54.72%
+  KE        13      3     3     7   23.08%  23.08%  53.85%
+  TI        83     13    26    44   15.66%  31.33%  53.01%
+  E         17      6     2     9   35.29%  11.76%  52.94%
+  JE        12      5     1     6   41.67%   8.33%  50.00%
+  RE        97     15    34    48   15.46%  35.05%  49.48%
+  RA        93     11    41    41   11.83%  44.09%  44.09%
+  RU        81     15    31    35   18.52%  38.27%  43.21%
+  NU        50      8    21    21   16.00%  42.00%  42.00%
+  TU        47     18    10    19   38.30%  21.28%  40.43%
+  SU        40      8    16    16   20.00%  40.00%  40.00%
+  DE        30      7    11    12   23.33%  36.67%  40.00%
+
+========================================================================
+TOP 20 STRONGEST-INITIAL SIGNS  (candidate prefix / word-class markers)
+========================================================================
+  background P_initial = 34.62%   (signs with #tot>=10)
+
+  sign    #tot  #init  #med  #fin   P_init   P_med   P_fin
+  ----------------------------------------------------------------
+  A        140    125    10     5   89.29%   7.14%   3.57%
+  KU       126     87    28    11   69.05%  22.22%   8.73%
+  QA        30     20     6     4   66.67%  20.00%  13.33%
+  O         12      8     2     2   66.67%  16.67%  16.67%
+  I        114     70    31    13   61.40%  27.19%  11.40%
+  U         51     30     9    12   58.82%  17.65%  23.53%
+  QE        34     20     6     8   58.82%  17.65%  23.53%
+  WI        19     11     1     7   57.89%   5.26%  36.84%
+  PU        15      8     1     6   53.33%   6.67%  40.00%
+  SA       126     58    50    18   46.03%  39.68%  14.29%
+  PA        79     36    19    24   45.57%  24.05%  30.38%
+  DA       115     52    41    22   45.22%  35.65%  19.13%
+  KI        99     44    32    23   44.44%  32.32%  23.23%
+  KO        14      6     6     2   42.86%  42.86%  14.29%
+  JA       129     55    25    49   42.64%  19.38%  37.98%
+  KA       101     43    30    28   42.57%  29.70%  27.72%
+  JE        12      5     1     6   41.67%   8.33%  50.00%
+  SI       101     42    28    31   41.58%  27.72%  30.69%
+  TU        47     18    10    19   38.30%  21.28%  40.43%
+  DU        61     22    19    20   36.07%  31.15%  32.79%
+
+========================================================================
+TOP 20 STRONGEST-MEDIAL SIGNS  (interior-biased; possible stem signs)
+========================================================================
+  background P_medial = 30.77%   (signs with #tot>=10)
+
+  sign    #tot  #init  #med  #fin   P_init   P_med   P_fin
+  ----------------------------------------------------------------
+  NA       128      5    76    47    3.91%  59.38%  36.72%
+  RI        61     10    35    16   16.39%  57.38%  26.23%
+  TO        13      2     7     4   15.38%  53.85%  30.77%
+  NI        55      6    29    20   10.91%  52.73%  36.36%
+  ZU        25      7    12     6   28.00%  48.00%  24.00%
+  PA₃       35      9    16    10   25.71%  45.71%  28.57%
+  RA        93     11    41    41   11.83%  44.09%  44.09%
+  KO        14      6     6     2   42.86%  42.86%  14.29%
+  PI        47     15    20    12   31.91%  42.55%  25.53%
+  NU        50      8    21    21   16.00%  42.00%  42.00%
+  SU        40      8    16    16   20.00%  40.00%  40.00%
+  MI        78     22    31    25   28.21%  39.74%  32.05%
+  SA       126     58    50    18   46.03%  39.68%  14.29%
+  TA       107     29    42    36   27.10%  39.25%  33.64%
+  RU        81     15    31    35   18.52%  38.27%  43.21%
+  ZA        29      1    11    17    3.45%  37.93%  58.62%
+  DE        30      7    11    12   23.33%  36.67%  40.00%
+  DA       115     52    41    22   45.22%  35.65%  19.13%
+  RE        97     15    34    48   15.46%  35.05%  49.48%
+  MA        98     33    34    31   33.67%  34.69%  31.63%
+
+========================================================================
+STRONG POSITIONAL BIAS (>=70% of occurrences, #tot >= 10)
+========================================================================
+
+Strong INITIAL (1 signs):
+  A       P_init=89.29%  (#init=125, #med=10, #fin=5, #tot=140)
+
+Strong FINAL (3 signs):
+  RO      P_fin =86.05%  (#init=5, #med=7, #fin=74, #tot=86)
+  RA₂     P_fin =79.59%  (#init=3, #med=7, #fin=39, #tot=49)
+  NE      P_fin =73.17%  (#init=4, #med=7, #fin=30, #tot=41)
+
+Strong MEDIAL (0 signs):
+  (none)
+
+========================================================================
+CHI-SQUARE SIGNIFICANT SIGNS  (Bonferroni-corrected p < 0.01)
+========================================================================
+  Background dist (INI/MED/FIN) = (34.62%, 30.77%, 34.62%)
+  Bonferroni threshold p < 1.961e-04  (m=51 tested signs)
+
+  sign    #tot  P_init   P_med   P_fin      chi2           p   dominant
+  ------------------------------------------------------------------------
+  A        140  89.29%   7.14%   3.57%    185.26   5.912e-41     INITIAL
+  RO        86   5.81%   8.14%  86.05%    100.64   1.401e-22       FINAL
+  KU       126  69.05%  22.22%   8.73%     70.54   4.822e-16     INITIAL
+  NA       128   3.91%  59.38%  36.72%     69.08   1.001e-15      MEDIAL
+  RA₂       49   6.12%  14.29%  79.59%     44.45   2.223e-10       FINAL
+  I        114  61.40%  27.19%  11.40%     41.85   8.169e-10     INITIAL
+  NE        41   9.76%  17.07%  73.17%     27.43   1.108e-06       FINAL
+  TE        85  20.00%  18.82%  61.18%     26.51   1.751e-06       FINAL
+  SA       126  46.03%  39.68%  14.29%     23.04   9.922e-06     INITIAL
+  RA        93  11.83%  44.09%  44.09%     21.72   1.920e-05      MEDIAL
+  RI        61  16.39%  57.38%  26.23%     21.13   2.585e-05      MEDIAL
+  NI        55  10.91%  52.73%  36.36%     17.60   1.510e-04      MEDIAL
+  (12 signs significant at Bonferroni-corrected alpha=0.01)
+
+========================================================================
+R338 GRAMMATICAL MORPHEME CROSS-REFERENCE
+========================================================================
+
+R338 proposed grammatical suffix set:
+  TIER-1:  -TE (allative)
+  TIER-2:  -TI / -NE / -ME / -RO / -SE
+
+R348 INDEPENDENT TEST: does each sign show final-bias at the AB-sign level?
+
+  sign   tier    #tot  P_init   P_med   P_fin   bg_fin            p  verdict       
+  ----------------------------------------------------------------------------
+  TE     TIER1     85  20.00%  18.82%  61.18%   34.62%    1.751e-06  SUPPORTED [final-biased, sig]
+  ME     TIER2     38  13.16%  21.05%  65.79%   34.62%    2.151e-04  MILD support
+  NE     TIER2     41   9.76%  17.07%  73.17%   34.62%    1.108e-06  CORROBORATED [final-biased, sig]
+  RO     TIER2     86   5.81%   8.14%  86.05%   34.62%    1.401e-22  CORROBORATED [final-biased, sig]
+  SE     TIER2     53  16.98%  28.30%  54.72%   34.62%    3.980e-03  MILD support
+  TI     TIER2     83  15.66%  31.33%  53.01%   34.62%    2.321e-04  MILD support
+
+========================================================================
+R342 THERAN CULT-MORPHEMES -(J)E CROSS-REFERENCE
+========================================================================
+
+R342 proposed Theran cult suffix family: -(J)E in A-JE, A-RE, A-TA-NA-JE, A-RE-SA-NA.
+R348 INDEPENDENT TEST:  is JE final-biased corpus-wide?
+
+  JE      #tot=12  P_init=41.67%  P_med= 8.33%  P_fin=50.00%  (bg_fin=34.62%)   chi-p=2.281e-01   verdict=MILD support
+
+========================================================================
+CORPUS-WIDE FINAL-BIASED CANDIDATES (P_fin>=0.55, Bonferroni-sig)
+========================================================================
+  (signs above background P_fin=34.62%, chi-square sig)
+
+  sign    #tot   P_fin known?   note
+  ------------------------------------------------------------
+  RO        86  86.05%  R338-T2  
+  RA₂       49  79.59%  NEW      <-- new candidate suffix sign
+  NE        41  73.17%  R338-T2  
+  TE        85  61.18%  R338-T1  
+
+========================================================================
+CORPUS-WIDE INITIAL-BIASED CANDIDATES (P_init>=0.55, Bonferroni-sig)
+========================================================================
+  (signs above background P_init=34.62%, chi-square sig)
+
+  sign    #tot  P_init
+  ----------------------------------------
+  A        140  89.29%
+  KU       126  69.05%
+  I        114  61.40%
+
+========================================================================
+VERDICT
+========================================================================
+
+  R348 performs an INDEPENDENT, sign-level statistical test of LinA
+  positional bias.  Headline findings:
+    - R338 -TE allative (TIER-1):  P_fin=61.2% (bg=34.6%), chi-p=1.75e-06 ; CORROBORATED.
+    - R342 -JE cult suffix     :  P_fin=50.0% (bg=34.6%), chi-p=2.28e-01 ; NOT corroborated.
+    - R338 set overall: 3/6 TIER-1/2 morphemes show significant final-bias at sign level.
+      Corroborated: NE (P_fin=73.2%, p=1.11e-06), TE (P_fin=61.2%, p=1.75e-06), RO (P_fin=86.0%, p=1.40e-22)
+    - 1 additional final-biased AB-signs emerge that are NOT in R338/R342:
+        RA₂  P_fin=79.6%, #tot=49 - TIER-3 candidate suffix
+  
+  Tier-tagging:  R348 only confirms POSITIONAL bias, not semantic content.
+  Significant final-bias is a NECESSARY but not SUFFICIENT condition for
+  grammatical-suffix status.  R338's specific morpheme claims (allative,
+  locative, etc.) remain TIER-1/2 based on broader R338 evidence; R348
+  adds INDEPENDENT statistical CORROBORATION at the sign level.
+
+========================================================================
+END OF R348 RESULTS
+========================================================================
