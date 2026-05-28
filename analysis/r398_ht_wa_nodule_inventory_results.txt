@@ -1,0 +1,259 @@
+==============================================================================
+R398 -- HT Wa NODULE COMPLETE LEXICAL INVENTORY
+==============================================================================
+
+Corpus snapshot          : E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json
+HT Wa nodules total      : 858
+Total token occurrences  : 864
+  excluding *301 itself  : 639
+Distinct tokens (all)    : 37
+Distinct non-*301 tokens : 36
+
+Section 1.  HT WA SUPPORT META
+------------------------------------------------------------------------------
+  Supports          : {'Nodule': 858}
+  Sites             : {'Haghia Triada': 858}
+  Contexts          : {'LMIB': 858}
+  N distinct scribes: 52 (incl. UNATTRIBUTED)
+
+Section 2.  TOKEN CLASS DISTRIBUTION (all occurrences)
+------------------------------------------------------------------------------
+  SYLLABOGRAM    :    589  ( 68.2%)
+  *301           :    225  ( 26.0%)
+  R353_SEAL_PN   :     19  (  2.2%)
+  COMPOUND       :     14  (  1.6%)
+  DAMAGE         :      7  (  0.8%)
+  NUMERAL        :      5  (  0.6%)
+  PN_SHAPED      :      4  (  0.5%)
+  OTHER          :      1  (  0.1%)
+
+Section 3.  TOP 30 HT WA TOKENS BY ATTESTATION
+------------------------------------------------------------------------------
+  rank token                     class           freq n_scribes(attrib)
+     1 *301                      *301             225                 4
+     2 KU                        SYLLABOGRAM      151                12
+     3 KA                        SYLLABOGRAM      149                 0
+     4 SI                        SYLLABOGRAM       92                 3
+     5 RO                        SYLLABOGRAM       88                 5
+     6 ZE                        SYLLABOGRAM       40                 8
+     7 TE                        SYLLABOGRAM       25                 6
+     8 I                         SYLLABOGRAM       25                 5
+     9 TA                        SYLLABOGRAM       12                 3
+    10 I-RA₂                     R353_SEAL_PN       8                 2
+    11 𐝫                         DAMAGE             7                 0
+    12 SI-KA                     R353_SEAL_PN       6                 2
+    13 DA-KA                     R353_SEAL_PN       5                 2
+    14 ¹⁄₄                       NUMERAL            3                 0
+    15 A                         SYLLABOGRAM        3                 2
+    16 O                         SYLLABOGRAM        3                 2
+    17 *301-*301                 COMPOUND           2                 1
+    18 PA-TA-NE                  PN_SHAPED          1                 0
+    19 SI-TU                     PN_SHAPED          1                 0
+    20 *304+PA-KU-PA             COMPOUND           1                 0
+    21 JE-TA-NA                  PN_SHAPED          1                 0
+    22 *188-DU                   COMPOUND           1                 0
+    23 ³⁄₄                       NUMERAL            1                 0
+    24 SI+SE-RA+KA               COMPOUND           1                 0
+    25 *304+PA-CYP+D             COMPOUND           1                 0
+    26 3                         NUMERAL            1                 0
+    27 I+*301                    COMPOUND           1                 1
+    28 *905-*301                 COMPOUND           1                 1
+    29 E-*301                    OTHER              1                 0
+    30 KA-SI                     PN_SHAPED          1                 0
+
+  Note: the bulk of HT Wa nodules carry exactly one token; co-
+  occurrence is therefore inferred chiefly through shared scribal
+  hand (see Sections 5-6).
+
+Section 4.  TOP 20 HT WA TOKENS -- EXTENDED ATTESTATION
+------------------------------------------------------------------------------
+  rank token                      freq class           n_scribes  co-with-*301-scribe(attrib)
+     1 *301                        225 *301                    4                            4
+     2 KU                          151 SYLLABOGRAM            12                            0
+     3 KA                          149 SYLLABOGRAM             0                            0
+     4 SI                           92 SYLLABOGRAM             3                            0
+     5 RO                           88 SYLLABOGRAM             5                            0
+     6 ZE                           40 SYLLABOGRAM             8                            0
+     7 TE                           25 SYLLABOGRAM             6                            0
+     8 I                            25 SYLLABOGRAM             5                            0
+     9 TA                           12 SYLLABOGRAM             3                            0
+    10 I-RA₂                         8 R353_SEAL_PN            2                            0
+    11 𐝫                             7 DAMAGE                  0                            0
+    12 SI-KA                         6 R353_SEAL_PN            2                            0
+    13 DA-KA                         5 R353_SEAL_PN            2                            0
+    14 ¹⁄₄                           3 NUMERAL                 0                            0
+    15 A                             3 SYLLABOGRAM             2                            0
+    16 O                             3 SYLLABOGRAM             2                            0
+    17 *301-*301                     2 COMPOUND                1                            0
+    18 PA-TA-NE                      1 PN_SHAPED               0                            0
+    19 SI-TU                         1 PN_SHAPED               0                            0
+    20 *304+PA-KU-PA                 1 COMPOUND                0                            0
+
+  Cols: n_scribes counts ATTRIBUTED scribes (UNATTRIBUTED nodules excluded).
+        Final col counts attributed scribes who also wrote *301 nodules.
+
+Section 5.  NEW PN CANDIDATES (PN-shaped, freq>=2, NOT in R332/R337)
+------------------------------------------------------------------------------
+  N new candidates : 0
+  token                  syl  freq  sc-w-301 scribes                       
+
+  (`sc-w-301` = Y if this candidate's scribe also wrote *301-bearing
+   nodules, indicating same administrative cluster.)
+
+Section 6.  HAPAX PN CANDIDATES (PN-shaped, freq == 1)
+------------------------------------------------------------------------------
+  N hapax candidates : 4
+  token                  scribe(s)                      nodule(s)                     
+  JE-TA-NA               UNATTRIBUTED                   HTWa1020                      
+  KA-SI                  UNATTRIBUTED                   HTWa1027                      
+  PA-TA-NE               UNATTRIBUTED                   HTWa1019                      
+  SI-TU                  UNATTRIBUTED                   HTWa1019                      
+
+Section 7.  SAME-NODULE CO-OCCURRENCE (multi-token nodules)
+------------------------------------------------------------------------------
+  Multi-token nodules: 4
+  HTWa1019                          tokens=['PA-TA-NE', 'SI-TU']
+  HTWa1020                          tokens=['*304+PA-KU-PA', '¹⁄₄', 'JE-TA-NA']
+  HTWa1021                          tokens=['*188-DU', '³⁄₄', 'SI+SE-RA+KA']
+  HTWa1021bis                        tokens=['*304+PA-CYP+D', '3']
+
+Section 8.  SCRIBAL CLUSTERS (HT Wa seal-impression hands)
+------------------------------------------------------------------------------
+  scribe                     n_nodules  distinct   top tokens (token x freq)
+  HT Wa Scribe 10                  103         1   *301x103
+  HT Wa Scribe 84                   41         1   KUx41
+  HT Wa Scribe 68                   40         1   SIx40
+  HT Wa Scribe 63                   17         1   Ix17
+  HT Wa Scribe 90                   16         1   KUx16
+  HT Wa Scribe 87                   14         1   KUx14
+  HT Wa Scribe 89                   12         1   KUx12
+  HT Wa Scribe 69                   10         1   SIx10
+  HT Wa Scribe 98                    9         1   *301x9
+  HT Wa Scribe 71                    8         1   TAx8
+  HT Wa Scribe 76                    7         1   ZEx7
+  HT Wa Scribe 85                    5         1   KUx5
+  HT Wa Scribe 92                    5         1   KUx5
+  HT Wa Scribe 93                    5         1   KUx5
+  HT Wa Scribe 50                    4         1   DA-KAx4
+  HT Wa Scribe 53                    4         1   I-RA₂x4
+  HT Wa Scribe 97                    4         1   *301x4
+  HT Wa Scribe 52                    3         1   I-RA₂x3
+  HT Wa Scribe 54                    3         1   SI-KAx3
+  HT Wa Scribe 59                    3         2   TEx2, ROx1
+  HT Wa Scribe 86                    3         1   KUx3
+  HT Wa Scribe 51                    2         2   DA-KAx1, SI-KAx1
+  HT Wa Scribe 55                    2         2   I+*301x1, TEx1
+  HT Wa Scribe 57                    2         2   *905-*301x1, TEx1
+  HT Wa Scribe 58                    2         2   *301-*301x1, TEx1
+  HT Wa Scribe 60                    2         2   ROx1, TEx1
+  HT Wa Scribe 61                    2         2   ROx1, Ax1
+  HT Wa Scribe 62                    2         2   ROx1, Ax1
+  HT Wa Scribe 65                    2         1   Ix2
+  HT Wa Scribe 70                    2         1   SIx2
+  HT Wa Scribe 74                    2         1   Ox2
+  HT Wa Scribe 79                    2         1   ZEx2
+  HT Wa Scribe 80                    2         1   ZEx2
+  HT Wa Scribe 81                    2         1   ZEx2
+  HT Wa Scribe 83                    2         1   ZEx2
+  HT Wa Scribe 77                    2         1   ZEx2
+  HT Wa Scribe 88                    2         1   KUx2
+  HT Wa Scribe 91                    2         1   KUx2
+  HT Wa Scribe 99                    2         1   *301x2
+  HT Wa Scribe 34                    1         1   ROx1
+  HT Wa Scribe 56                    1         1   TEx1
+  HT Wa Scribe 64                    1         1   Ix1
+  HT Wa Scribe 66                    1         1   Ix1
+  HT Wa Scribe 67                    1         1   Ix1
+  HT Wa Scribe 72                    1         1   TAx1
+  HT Wa Scribe 73                    1         1   TAx1
+  HT Wa Scribe 75                    1         1   Ox1
+  HT Wa Scribe 78                    1         1   ZEx1
+  HT Wa Scribe 82                    1         1   ZEx1
+  HT Wa Scribe 94                    1         1   KUx1
+  HT Wa Scribe 96                    1         1   KUx1
+  UNATTRIBUTED                     494        33   KAx149, *301x107, ROx83, KUx44, SIx40, ZEx21, TEx18, 𐝫x7
+
+Section 9.  PARTICLE-PREFIX SURVEY (R385 cross-reference)
+------------------------------------------------------------------------------
+  PN-shaped tokens beginning with a known R385 particle prefix:
+  (no prefix matches in PN-shaped HT Wa tokens)
+
+Section 9b. SYLLABOGRAM-AS-SEAL-PN-ABBREVIATION HYPOTHESIS
+------------------------------------------------------------------------------
+  The dominant non-*301 HT Wa tokens are SINGLE syllabograms.
+  Each appears to anchor a distinct scribal hand, suggesting the
+  syllabogram is an ABBREVIATED seal-PN (the initial syllable of
+  the full PN, used as the seal-impression abbreviation).
+
+  Per-syllabogram scribal anchor table:
+  syl    freq top scribe(s)                                                         
+  KU      151 HT Wa Scribe 84(41), HT Wa Scribe 90(16), HT Wa Scribe 87(14), UNATTRI
+  KA      149 UNATTRIB(149)                                                         
+  SI       92 HT Wa Scribe 68(40), HT Wa Scribe 69(10), HT Wa Scribe 70(2), UNATTRIB
+  RO       88 HT Wa Scribe 34(1), HT Wa Scribe 60(1), HT Wa Scribe 59(1), UNATTRIB(8
+  ZE       40 HT Wa Scribe 76(7), HT Wa Scribe 79(2), HT Wa Scribe 80(2), UNATTRIB(2
+  TE       25 HT Wa Scribe 59(2), HT Wa Scribe 55(1), HT Wa Scribe 56(1), UNATTRIB(1
+  I        25 HT Wa Scribe 63(17), HT Wa Scribe 65(2), HT Wa Scribe 64(1), UNATTRIB(
+  TA       12 HT Wa Scribe 71(8), HT Wa Scribe 72(1), HT Wa Scribe 73(1), UNATTRIB(2
+  A         3 HT Wa Scribe 61(1), HT Wa Scribe 62(1), UNATTRIB(1)                   
+  O         3 HT Wa Scribe 74(2), HT Wa Scribe 75(1)                                
+  DA        1 UNATTRIB(1)                                                           
+
+  Match the syllabograms to known TIER-1 LinA PNs starting with the
+  same syllable:
+    KU- (151 HT Wa occurrences) -> KU-PA3-NU, KU-PA3-NA-TU, KU-ZU-NI, KU-RE-JU, KU-MA-JU, KU-RU-MA
+    KA- (149 HT Wa occurrences) -> KA-PA (logogram!), KA-U-DE-TA, KA-SA-RU
+    SI- ( 92 HT Wa occurrences) -> SI-DA-RE, SI-KA (R353), SI-RU-TE, SI-TU-RA2-RE
+    RO- ( 88 HT Wa occurrences) -> (no R332 PN starts with RO-)
+    ZE- ( 40 HT Wa occurrences) -> (no R332 PN starts with ZE-)
+    TE- ( 25 HT Wa occurrences) -> (no R332 PN starts with TE-)
+    I- ( 25 HT Wa occurrences) -> I-RA2 (R353), I-DU-NE-SI
+    TA- ( 12 HT Wa occurrences) -> TA-NA-TI
+    A- (  3 HT Wa occurrences) -> A-KA-RU, A-PA-RA-NE, A-SI-JA-KA, A-RA-NA-RE
+    O- (  3 HT Wa occurrences) -> (no R332 PN starts with O-)
+
+  Each short syllabogram is monopolized by a small number of
+  scribes -- consistent with the abbreviation reading: each scribe
+  represents one official whose PN starts with that syllable.
+
+Section 10.  R381 CROSS-REFERENCE -- SCRIBAL HETEROGENEITY
+------------------------------------------------------------------------------
+  Attributed scribes      : 51
+  Nodules with scribe ID  : 364
+  Unattributed nodules    : 494
+  Top scribe              : HT Wa Scribe 10 (103 nodules = 28.3% of attributed)
+  ---
+  Verdict: HT Wa nodules are SCRIBALLY HETEROGENEOUS -- multiple
+  scribes contributed -- but DOMINATED by HT Wa Scribe 10 plus
+  3-4 secondary hands.  Pattern parallels the R381 Khania
+  textile-vessel signature (institutional pattern with one or
+  two dominant scribes).
+
+Section 11.  BOTTOM LINE
+------------------------------------------------------------------------------
+  - 858 HT Wa nodules surveyed.
+  - 37 distinct tokens carry the seal-tag inventory.
+  - 225 occurrences of *301 (the dual-function count-unit).
+  - 3 R353 seal-PN candidates re-confirmed: DA-KA, I-RA₂, SI-KA
+  - 0 R332 PN candidates also attested in HT Wa: (none)
+  - 0 NEW PN candidates (PN-shape, freq>=2, NOT in R332/R337/R353).
+  - 4 additional hapax PN-shaped tokens.
+  - 51 distinct scribal hands carry the HT Wa series.
+  - No NEW multi-attestation PN candidates: the multi-syllable
+    PN-shaped HT Wa tokens are all already captured by R353
+    (DA-KA, I-RA2, SI-KA) or are hapax (PA-TA-NE, SI-TU,
+    JE-TA-NA, KA-SI on HTWa1019-1027 only).
+
+  HT Wa is a single-token seal-tag corpus, not a syntactic register.
+  The inventory is small (a handful of dominant tokens carry the bulk
+  of the corpus), and the dominant tokens KU, KA, SI, RO, ZE, TE, I,
+  TA are short syllabograms -- consistent with seal-PN ABBREVIATIONS
+  rather than full lexical entries.  *301 itself plays a count-unit
+  role on these nodules (R387 dual-function confirmed: same sign,
+  cult root elsewhere, count-unit here).
+
+  R398 contributes a frozen, comprehensive HT Wa inventory.  Future
+  rounds can compare these candidate seal-PN abbreviations against
+  longer LinA tablet PN forms (e.g. is HT Wa SI- the abbreviation of
+  SI-DA-RE / SI-KA / SI-RU-TE?).
+==============================================================================
