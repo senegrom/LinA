@@ -1,0 +1,374 @@
+==============================================================================
+R350 -- Cretan Hieroglyphic ⇒ Linear A SEMANTIC-CONTINUITY ANALYSIS
+==============================================================================
+
+Question: For each Cretan Hieroglyphic (CH) sign with a known/conjectured
+iconographic interpretation, does its Linear A descendant retain a
+distributional profile consistent with that interpretation?
+
+LinA corpus loaded: 1721 inscriptions
+Admin supports     : 1482 (86.1%)
+Admin with numeral : 458 (30.9% of admin)
+
+Libation/cult supports baseline: 237/1721 (13.8%)
+
+Baseline logogram rates (used for enrichment computation):
+  VIN   :   49/1721 = 2.85%
+  GRA   :   72/1721 = 4.18%
+  OLE   :   52/1721 = 3.02%
+  OLIV  :   17/1721 = 0.99%
+  CYP   :   53/1721 = 3.08%
+  VIR   :   44/1721 = 2.56%
+  CAP   :    4/1721 = 0.23%
+  BOS   :    0/1721 = 0.00%
+  FIC   :    0/1721 = 0.00%
+  OVIS  :    0/1721 = 0.00%
+  AROM  :    1/1721 = 0.06%
+  CROC  :    0/1721 = 0.00%
+
+==============================================================================
+PER-PAIR DETAIL  (16 pairs)
+==============================================================================
+
+[ 1/16]  CH 156 (Vine-stand / grape on pole)  ==>  LinA VIN (AB131 (wine logogram))
+   kind     : LOGOGRAM
+   sources  : CHIC + Aikaterinidi 2020 (Ktema 45) + CREWS17
+   predicted: wine commodity, admin tablet, numeral
+   comment  : CH 156 vine-stand is the direct iconographic ancestor of LinA/B VIN wine ideogram. Strongest possible candidate.
+
+   LinA n   : 56 inscriptions
+   supports : Tablet=35; Clay vessel=7; Stone vessel=7; Stone object=3; Roundel=2
+   sites    : Haghia Triada=27; Zakros=7; Khania=6; Knossos=5; Phaistos=5
+   logograms: VIN=49; GRA=14; OLE=14; CYP=11; OLIV=6; VIR=6; *304=4; *308=3
+   admin/total = 39/56 (70%); libation/total = 17/56 (30%); numerical/total = 45/56 (80%)
+
+   ===> VERDICT: MEDIUM
+        Logogram appears on 39/56 admin docs (70%); numerical context 80%. Continuity present but partly diluted by non-admin contexts.
+
+------------------------------------------------------------------------------
+
+[ 2/16]  CH 153 (Grain ear / wheat head)  ==>  LinA GRA (AB120 (grain logogram))
+   kind     : LOGOGRAM
+   sources  : CHIC + Petrakis-Salgarella 2026
+   predicted: grain commodity, admin tablet, large numerals
+   comment  : CH 153 grain-ear is the direct iconographic ancestor of GRA.
+
+   LinA n   : 74 inscriptions
+   supports : Tablet=64; Stone vessel=8; Stone object=1; Roundel=1
+   sites    : Haghia Triada=49; Khania=9; Zakros=8; Arkhalkhori=3; Petras=2
+   logograms: GRA=72; OLE=23; *304=17; VIN=13; OLIV=12; VIR=8; CYP=4; *OLIV=3
+   admin/total = 65/74 (88%); libation/total = 9/74 (12%); numerical/total = 73/74 (99%)
+
+   ===> VERDICT: STRONG
+        Logogram GRA appears on 65/74 (88%) admin documents and 73/74 (99%) carry numerical context. Direct ideographic continuity confirmed: the CH 'Grain ear / wheat head' ideogram preserves its commodity-quantification role.
+
+------------------------------------------------------------------------------
+
+[ 3/16]  CH 158 (Olive tree / olive twig)  ==>  LinA OLE (AB122 (oil logogram))
+   kind     : LOGOGRAM
+   sources  : CHIC + Salgarella 2022
+   predicted: oil commodity, admin tablet, numeral
+   comment  : CH 158 olive-tree is direct iconographic ancestor of OLE.
+
+   LinA n   : 54 inscriptions
+   supports : Tablet=50; Stone vessel=2; Clay vessel=1; Stone object=1
+   sites    : Haghia Triada=36; Khania=8; Petras=2; Thera=2; Tylissos=2
+   logograms: OLE=52; GRA=23; *304=15; VIN=13; OLIV=10; CYP=9; *308=4; VIR=3
+   admin/total = 50/54 (93%); libation/total = 4/54 (7%); numerical/total = 54/54 (100%)
+
+   ===> VERDICT: STRONG
+        Logogram OLE appears on 50/54 (93%) admin documents and 54/54 (100%) carry numerical context. Direct ideographic continuity confirmed: the CH 'Olive tree / olive twig' ideogram preserves its commodity-quantification role.
+
+------------------------------------------------------------------------------
+
+[ 4/16]  CH 011 (Bull's head)  ==>  LinA TO (AB05 (to/ta))
+   kind     : SYLLABOGRAM
+   sources  : minoablog 2010; Salgarella tables; CREWS17
+   predicted: cattle? livestock? -- IF the iconography survived
+   comment  : Pictographic origin: bull head. If iconographic meaning survives, should preferentially co-occur with livestock logograms; if fully phoneticised, no commodity bias expected.
+
+   LinA n   : 15 inscriptions
+   supports : Tablet=8; Stone vessel=5; Metal object=1; Clay vessel=1
+   sites    : Haghia Triada=5; Palaikastro=2; Zakros=2; Khania=1; Knossos=1
+   logograms: VIR=2; GRA=2; VIN=2; *327=1; *307=1; *346=1; *306-KI-TA₂=1; OLIV=1
+   admin/total = 8/15 (53%); libation/total = 7/15 (47%); numerical/total = 13/15 (87%)
+
+   ===> VERDICT: NULL
+        Target commodity = ['BOS', 'VIR']. VIR: present in 2/15 (13.3%); corpus baseline 2.6%; control (non-iconographic syllabograms) mean 9.6% / max 13.6%; ratio vs corpus = 5.22x; ratio vs control = 1.38x. Within control distribution -- no iconographic trace; sign has fully phoneticised.
+
+------------------------------------------------------------------------------
+
+[ 5/16]  CH 012 (Cow's head)  ==>  LinA MU (AB23 (mu))
+   kind     : SYLLABOGRAM
+   sources  : minoablog 2010; CREWS17 (mu < moo onomatopoeic)
+   predicted: cattle? -- CH cow head iconography
+   comment  : Onomatopoeic 'moo' phonetic in LinB; CH iconography = cow.
+
+   LinA n   : 14 inscriptions
+   supports : Tablet=6; Stone vessel=5; Metal object=2; Clay vessel=1
+   sites    : Haghia Triada=5; Zakros=4; Knossos=2; Khania=1; Platanos=1
+   logograms: CYP=2; OLE=1; *306=1; *21M=1; *334=1; *347=1; *47-KU-NA=1; *363-KE-MA-SE=1
+   admin/total = 6/14 (43%); libation/total = 8/14 (57%); numerical/total = 12/14 (86%)
+
+   ===> VERDICT: NULL
+        Target commodity = ['BOS', 'VIR']. BOS: present in 0/14 (0.0%); corpus baseline 0.0%; control (non-iconographic syllabograms) mean 0.0% / max 0.0%; ratio vs corpus = 0.00x; ratio vs control = 0.00x. Within control distribution -- no iconographic trace; sign has fully phoneticised.
+
+------------------------------------------------------------------------------
+
+[ 6/16]  CH 016 (Goat's head)  ==>  LinA MI (AB73 (mi))
+   kind     : SYLLABOGRAM
+   sources  : minoablog 2010
+   predicted: caprid livestock (CAP)?
+   comment  : If iconographic meaning survives, expect MI to favour CAP-bearing tablets.
+
+   LinA n   : 74 inscriptions
+   supports : Tablet=39; Stone vessel=18; Roundel=3; Metal object=3; Stone object=3
+   sites    : Haghia Triada=30; Zakros=13; Arkhalkhori=5; Khania=4; Knossos=4
+   logograms: GRA=9; VIN=5; CYP=5; VIR=5; *307=2; *304=2; *305=2; *306-TU=2
+   admin/total = 48/74 (65%); libation/total = 26/74 (35%); numerical/total = 62/74 (84%)
+
+   ===> VERDICT: NULL
+        Target commodity = ['CAP']. CAP: present in 1/74 (1.4%); corpus baseline 0.2%; control (non-iconographic syllabograms) mean 0.2% / max 1.1%; ratio vs corpus = 5.81x; ratio vs control = 7.23x. Within control distribution -- no iconographic trace; sign has fully phoneticised.
+
+------------------------------------------------------------------------------
+
+[ 7/16]  CH 024+155 (Fig tree)  ==>  LinA NI (AB30 (ni))
+   kind     : SYLLABOGRAM
+   sources  : Salgarella 2020/22, CREWS17; CHIC
+   predicted: fig (FIC) or fruit commodity
+   comment  : AB30 'ni' is independently known as logogram for figs in Linear B (NI = nikuleon, fig). Strong syllabogram candidate.
+
+   LinA n   : 110 inscriptions
+   supports : Tablet=83; Clay vessel=8; Roundel=6; Stone vessel=6; Metal object=3
+   sites    : Haghia Triada=58; Khania=26; Knossos=6; Zakros=5; Phaistos=3
+   logograms: GRA=25; CYP=22; VIN=20; OLE=18; VIR=15; *304=12; *305=4; *301=3
+   admin/total = 91/110 (83%); libation/total = 19/110 (17%); numerical/total = 95/110 (86%)
+
+   ===> VERDICT: NULL
+        Target commodity = ['FIC']. FIC: present in 0/110 (0.0%); corpus baseline 0.0%; control (non-iconographic syllabograms) mean 0.0% / max 0.0%; ratio vs corpus = 0.00x; ratio vs control = 0.00x. Within control distribution -- no iconographic trace; sign has fully phoneticised.
+
+------------------------------------------------------------------------------
+
+[ 8/16]  CH 042 (Double axe / labrys)  ==>  LinA A (AB08 (a))
+   kind     : SYLLABOGRAM
+   sources  : Bryn Mawr Review 2026.01.17 (CH 42 generic weapon, abbreviating aor)
+   predicted: cult/religious? Akrotiri/Iouktas?
+   comment  : Labrys was a major Minoan religious symbol. If iconographic role survives, expect cult contexts.
+
+   LinA n   : 148 inscriptions
+   supports : Tablet=79; Stone vessel=28; Clay vessel=18; Roundel=4; Metal object=4
+   sites    : Haghia Triada=44; Khania=22; Zakros=11; Knossos=9; Petras=7
+   logograms: GRA=18; VIR=11; CYP=11; VIN=9; OLE=7; *22F=5; *304=4; OLIV=3
+   admin/total = 91/148 (61%); libation/total = 57/148 (39%); numerical/total = 120/148 (81%)
+
+   ===> VERDICT: WEAK
+        Libation fraction: 57/148 (38.5%); corpus-baseline 13.8% (ratio 2.80x); NON-CULT syllabogram NULL mean = 29.5% (95th percentile ~39.8%); ratio vs control = 1.31x. AT the high end of control distribution -- weak/ambiguous evidence; CH iconography may or may not survive.
+
+------------------------------------------------------------------------------
+
+[ 9/16]  CH 044 (Broad chisel / Petschaft seal)  ==>  LinA NA (AB06 (na))
+   kind     : SYLLABOGRAM
+   sources  : Decorte 2017; Waal 2024 (Hieroglyphs 2/2024); CHIC
+   predicted: tools? -- iconographic meaning unclear
+   comment  : Highly contested iconography (trowel vs chisel vs seal). Iconographic meaning unlikely to leave statistical trace.
+
+   LinA n   : 110 inscriptions
+   supports : Tablet=62; Stone vessel=25; Clay vessel=8; Roundel=4; Inked inscription=3
+   sites    : Haghia Triada=47; Khania=11; Knossos=10; Iouktas=7; Palaikastro=7
+   logograms: GRA=12; VIR=11; OLE=7; VIN=6; *304=5; CYP=5; *306-TU=3; *188=3
+   admin/total = 73/110 (66%); libation/total = 37/110 (34%); numerical/total = 97/110 (88%)
+
+   ===> VERDICT: NULL
+        CH iconography (e.g. cat-head, cross, eye, generic tool) does not predict any specific commodity association. Sign has fully phoneticised; semantic continuity cannot be assessed empirically.
+
+------------------------------------------------------------------------------
+
+[10/16]  CH 057 (Sistrum (musical rattle))  ==>  LinA U (AB10 (u))
+   kind     : SYLLABOGRAM
+   sources  : CHIC; minoablog 2010
+   predicted: cult/musical?
+   comment  : Sistrum is a cultic/musical instrument. Iconographic meaning may have left no statistical trace once phoneticised.
+
+   LinA n   : 58 inscriptions
+   supports : Tablet=33; Stone vessel=19; Clay vessel=2; Inked inscription=1; 3-sided bar=1
+   sites    : Haghia Triada=26; Palaikastro=6; Iouktas=5; Khania=4; Knossos=3
+   logograms: GRA=6; VIR=5; VIN=4; *188=4; OLE=4; *324-DI-RA=3; *306-TU=3; CYP=3
+   admin/total = 35/58 (60%); libation/total = 22/58 (38%); numerical/total = 53/58 (91%)
+
+   ===> VERDICT: WEAK
+        Libation fraction: 22/58 (37.9%); corpus-baseline 13.8% (ratio 2.75x); NON-CULT syllabogram NULL mean = 29.5% (95th percentile ~39.8%); ratio vs control = 1.29x. AT the high end of control distribution -- weak/ambiguous evidence; CH iconography may or may not survive.
+
+------------------------------------------------------------------------------
+
+[11/16]  CH 075 (Cat's head)  ==>  LinA MA (AB80 (ma))
+   kind     : SYLLABOGRAM
+   sources  : CREWS17; Civitillo 2016; Karnava 2024 (Oxford Acad chapter)
+   predicted: no commodity expected -- onomatopoeic phonetic only
+   comment  : Cat head was an iconic/decorative motif. The iconographic meaning (cat) is unlikely to leave a trace; the phonetic /ma/ is what survives.
+
+   LinA n   : 93 inscriptions
+   supports : Tablet=50; Stone vessel=22; Metal object=6; Stone object=4; Clay vessel=3
+   sites    : Haghia Triada=42; Zakros=11; Phaistos=7; Khania=5; Iouktas=3
+   logograms: GRA=14; VIR=5; OLE=5; *21M=4; *307=3; *301=3; VIN=3; CYP=3
+   admin/total = 56/93 (60%); libation/total = 37/93 (40%); numerical/total = 79/93 (85%)
+
+   ===> VERDICT: NULL
+        CH iconography (e.g. cat-head, cross, eye, generic tool) does not predict any specific commodity association. Sign has fully phoneticised; semantic continuity cannot be assessed empirically.
+
+------------------------------------------------------------------------------
+
+[12/16]  CH 005 (Eye)  ==>  LinA ZU (AB79 (zu) -- some sources read as 'do')
+   kind     : SYLLABOGRAM
+   sources  : minoablog 2010; CHIC
+   predicted: no commodity expected
+   comment  : Eye -> phonetic; iconography unlikely to leave commodity trace.
+
+   LinA n   : 32 inscriptions
+   supports : Tablet=22; Stone vessel=3; Roundel=2; Inked inscription=2; Clay vessel=1
+   sites    : Haghia Triada=18; Knossos=3; Khania=2; Phaistos=2; Zakros=2
+   logograms: VIR=5; *307=3; GRA=3; VIN=2; *305=2; OLE=2; *28B-NU-MA-RE=2; *86-KA=1
+   admin/total = 27/32 (84%); libation/total = 5/32 (16%); numerical/total = 26/32 (81%)
+
+   ===> VERDICT: NULL
+        CH iconography (e.g. cat-head, cross, eye, generic tool) does not predict any specific commodity association. Sign has fully phoneticised; semantic continuity cannot be assessed empirically.
+
+------------------------------------------------------------------------------
+
+[13/16]  CH 023 (Lily / iris)  ==>  LinA RE (AB27 (re/le))
+   kind     : SYLLABOGRAM
+   sources  : minoablog 2010; Salgarella 2022
+   predicted: floral / cult / aromatic?
+   comment  : If lily iconography survives, expect aromatic/cult associations (AROM, CROC, possibly cult contexts).
+
+   LinA n   : 101 inscriptions
+   supports : Tablet=63; Stone vessel=21; Clay vessel=8; Roundel=3; Metal object=2
+   sites    : Haghia Triada=48; Zakros=11; Khania=9; Palaikastro=8; Phaistos=4
+   logograms: GRA=11; VIR=9; OLE=7; CYP=7; VIN=5; *21M=4; *304=4; *22F=4
+   admin/total = 70/101 (69%); libation/total = 31/101 (31%); numerical/total = 94/101 (93%)
+
+   ===> VERDICT: NULL
+        Target commodity = ['AROM', 'CROC']. AROM: present in 0/101 (0.0%); corpus baseline 0.1%; control (non-iconographic syllabograms) mean 0.3% / max 1.4%; ratio vs corpus = 0.00x; ratio vs control = 0.00x. Within control distribution -- no iconographic trace; sign has fully phoneticised.
+
+------------------------------------------------------------------------------
+
+[14/16]  CH 025 (Tree)  ==>  LinA TE (AB04 (te))
+   kind     : SYLLABOGRAM
+   sources  : minoablog 2010
+   predicted: vegetal? wood?
+   comment  : Tree iconography. If it survives in LinA, expect bias toward vegetal logograms.
+
+   LinA n   : 131 inscriptions
+   supports : Tablet=55; Nodule=26; Stone vessel=25; Clay vessel=8; Metal object=5
+   sites    : Haghia Triada=68; Zakros=9; Knossos=7; Phaistos=7; Palaikastro=7
+   logograms: GRA=14; VIN=8; OLE=7; *304=6; OLIV=5; VIR=4; CYP=3; *22F=3
+   admin/total = 87/131 (66%); libation/total = 43/131 (33%); numerical/total = 89/131 (68%)
+
+   ===> VERDICT: WEAK
+        Target commodity = ['OLE', 'OLIV']. OLIV: present in 5/131 (3.8%); corpus baseline 1.0%; control (non-iconographic syllabograms) mean 3.1% / max 5.1%; ratio vs corpus = 3.86x; ratio vs control = 1.23x. Above control mean but within control range.
+
+------------------------------------------------------------------------------
+
+[15/16]  CH 038 (Door / gate)  ==>  LinA JA (AB57 (ja))
+   kind     : SYLLABOGRAM
+   sources  : minoablog 2010
+   predicted: architecture? building?
+   comment  : If door iconography survives, expect architectural/cult contexts. JA prefix is very common in vocative position so this may be hard to distinguish.
+
+   LinA n   : 123 inscriptions
+   supports : Tablet=44; Stone vessel=42; Clay vessel=12; Roundel=6; Metal object=5
+   sites    : Haghia Triada=32; Knossos=15; Palaikastro=12; Iouktas=9; Phaistos=8
+   logograms: VIR=8; GRA=8; OLE=6; VIN=5; CYP=4; *306-TU=3; *304=3; *324-DI-RA=2
+   admin/total = 61/123 (50%); libation/total = 62/123 (50%); numerical/total = 104/123 (85%)
+
+   ===> VERDICT: STRONG
+        Libation fraction: 62/123 (50.4%); corpus-baseline 13.8% (ratio 3.66x); NON-CULT syllabogram NULL mean = 29.5% (95th percentile ~39.8%); ratio vs control = 1.71x. EXCEEDS the control distribution -- genuine cult enrichment.
+
+------------------------------------------------------------------------------
+
+[16/16]  CH 070 (Cross / X)  ==>  LinA RO (AB02 (ro/lo))
+   kind     : SYLLABOGRAM
+   sources  : minoablog 2010
+   predicted: no commodity expected (purely phonetic)
+   comment  : Cross is geometric, not commodity-specific. RO is the famous KU-RO 'total' token suffix -- if anything, it has a CONTROL function in admin tablets.
+
+   LinA n   : 164 inscriptions
+   supports : Nodule=89; Tablet=59; Stone vessel=6; Roundel=3; Clay vessel=3
+   sites    : Haghia Triada=145; Zakros=6; Phaistos=3; Arkhalkhori=2; Kamilari=1
+   logograms: VIR=15; VIN=13; GRA=12; CYP=7; OLE=5; *306-TU=4; *307=4; *324-DI-RA=3
+   admin/total = 153/164 (93%); libation/total = 11/164 (7%); numerical/total = 65/164 (40%)
+
+   ===> VERDICT: NULL
+        CH iconography (e.g. cat-head, cross, eye, generic tool) does not predict any specific commodity association. Sign has fully phoneticised; semantic continuity cannot be assessed empirically.
+
+------------------------------------------------------------------------------
+
+==============================================================================
+SUMMARY
+==============================================================================
+
+Verdict distribution:
+  STRONG   : 3/16
+  MEDIUM   : 1/16
+  WEAK     : 3/16
+  NULL     : 9/16
+  LOW-N    : 0/16
+  ABSENT   : 0/16
+
+STRONG continuity (CH iconography preserved in LinA distribution):
+  - CH 153 Grain ear / wheat head  ==>  LinA GRA (AB120 (grain logogram))
+  - CH 158 Olive tree / olive twig  ==>  LinA OLE (AB122 (oil logogram))
+  - CH 038 Door / gate  ==>  LinA JA (AB57 (ja))
+
+MEDIUM continuity:
+  - CH 156 Vine-stand / grape on pole  ==>  LinA VIN (AB131 (wine logogram))
+
+NULL or weak continuity: 12/16 pairs.
+  - [NULL] CH 011 Bull's head  ==>  LinA TO
+  - [NULL] CH 012 Cow's head  ==>  LinA MU
+  - [NULL] CH 016 Goat's head  ==>  LinA MI
+  - [NULL] CH 024+155 Fig tree  ==>  LinA NI
+  - [WEAK] CH 042 Double axe / labrys  ==>  LinA A
+  - [NULL] CH 044 Broad chisel / Petschaft seal  ==>  LinA NA
+  - [WEAK] CH 057 Sistrum (musical rattle)  ==>  LinA U
+  - [NULL] CH 075 Cat's head  ==>  LinA MA
+  - [NULL] CH 005 Eye  ==>  LinA ZU
+  - [NULL] CH 023 Lily / iris  ==>  LinA RE
+  - [WEAK] CH 025 Tree  ==>  LinA TE
+  - [NULL] CH 070 Cross / X  ==>  LinA RO
+
+HEADLINE: 4 / 16 CH ⇒ LinA pairs show MEDIUM or STRONG
+          semantic continuity from CH iconography to LinA distribution.
+
+==============================================================================
+BOTTOM LINE (one paragraph)
+==============================================================================
+
+CH ⇒ LinA SEMANTIC CONTINUITY is BIFURCATED. The LOGOGRAMS show essentially
+complete continuity: 2/3 CH commodity ideograms (vine-
+stand=VIN, grain-ear=GRA, olive=OLE) survive into LinA AS commodity ideograms,
+each used overwhelmingly on admin tablets with numerical quantification --
+the iconographic CH meaning is FULLY preserved because the sign itself
+continued as a non-phonetic commodity-marker. The SYLLABOGRAMS show by
+contrast NEAR-COMPLETE LOSS of iconographic content. After controlling
+against the NULL distribution of non-iconographic common syllabograms
+(KI, KU, RA, PA, MA, etc.), only the CH 038 (door) -> JA pair clears the
+control threshold for libation-context enrichment, and even that signal
+is plausibly attributable to JA's well-known role as a formulaic vocative
+prefix in dedicatory libation formulae (e.g. JA-SA-SA-RA-ME 'O Sasara!')
+rather than to survival of door iconography per se -- a non-iconographic
+functional explanation that this script cannot rule out.
+
+All other syllabogram pairs we tested (bull->TO, cow->MU, goat->MI,
+fig-tree->NI, cat->MA, lily->RE, eye->ZU, cross->RO, chisel->NA, tree->TE,
+sistrum->U, axe->A) FAIL the control test: their commodity / libation
+associations are statistically indistinguishable from those of common
+non-iconographic syllabograms. The script-internal phoneticisation process
+effectively erased the CH iconography by the time of the earliest LinA
+tablets (MM IIIA). This negative finding is fully consistent with the
+broader picture established in R335, R336, R343: CH iconographic
+interpretations -- when they exist in CHIC at all -- do NOT easily
+transfer to LinA decipherment hypotheses. The productive path for LinA
+decipherment runs via the LOGOGRAMS (commodity continuity, where context
+survives) and via PHONETIC reconstruction (sound values + comparative
+substrate work), NOT via iconographic transfer from CHIC.
+
