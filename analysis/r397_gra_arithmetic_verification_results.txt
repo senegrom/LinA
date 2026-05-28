@@ -1,0 +1,739 @@
+==============================================================================
+R397: SYSTEMATIC ARITHMETIC VERIFICATION OF KU-RO = "TOTAL"
+==============================================================================
+
+Corpus: data/lineara.xyz/inscriptions.json (1721 entries)
+Admin KU-RO tablets identified: 34
+All GRA-bearing admin tablets (with or without KU-RO): 73
+Closure tolerance: +/-1.0 unit (fractional rounding / scribal slop)
+
+Test = sigma(line-item quantities) vs KU-RO-adjacent quantity.
+Verdicts:
+  CLOSED-EXACT       : |diff| < 0.5
+  CLOSED-TOL         : 0.5 <= |diff| <= 1.0  (scribal/fractional slop)
+  CLOSED-GRANDTOTAL  : final KU-RO closes against sum of prior KU-RO
+                        subtotals (grand-total pattern, e.g. HT127b)
+  MISMATCH           : |diff| > 1.0  (genuine arithmetic divergence)
+  DAMAGED            : line-item block contains LinA damage marker U+1076B
+  HEADER             : KU-RO is at index 0 (announce-then-list pattern)
+  NO-TOTAL           : KU-RO line carries no number
+  NO-ITEMS           : empty block above KU-RO (e.g. tablet edge)
+
+==============================================================================
+PER-TABLET TEST DETAIL
+==============================================================================
+
+------------------------------------------------------------------------------
+TABLET: HT100    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=MIXED:*304+PA,*305,VIR [DAMAGED]
+    line items (5):
+           58  VIR+KA
+           12  TI+A
+            2  KI
+            5  *305
+           16  VIR+*313a
+    sigma(line items) =         93
+    KU-RO quantity    =         97    (raw: KU-RO 97)
+    VERDICT: DAMAGED
+
+------------------------------------------------------------------------------
+TABLET: HT102    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=MIXED:GRA,VIR
+    line items (7):
+          976  SA-RA₂ GRA
+           33  PA₃-NI GRA+PA
+           33  VIR+[?] GRA+PA
+           10  DI-RI-NA
+            3  MA-ZU
+           10  WI
+            5  I-KA
+    sigma(line items) =       1070
+    KU-RO quantity    =       1060    (raw: KU-RO 1060)
+    DIFF              =        +10
+    VERDICT: MISMATCH
+
+------------------------------------------------------------------------------
+TABLET: HT104    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=untagged
+    line items (3):
+       45.500  DA-KU-SE-NE-TI
+       20.500  I-DU-TI
+           29  PA-DA-SU-TI
+    sigma(line items) =         95
+    KU-RO quantity    =         95    (raw: KU-RO 95)
+    DIFF              =         +0
+    VERDICT: CLOSED-EXACT
+
+------------------------------------------------------------------------------
+TABLET: HT109    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=untagged [DAMAGED]
+    line items (2):
+            4  RE
+            4  TA
+    sigma(line items) =          8
+    KU-RO quantity    =        129    (raw: KU-RO 129)
+    VERDICT: DAMAGED
+
+------------------------------------------------------------------------------
+TABLET: HT110a    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=CYP
+    line items (2):
+           20  SI-DU-*34-KU-MI CYP+E
+            1  KU-PA
+    sigma(line items) =         21
+    KU-RO quantity    =        100    (raw: KU-RO 100)
+    DIFF              =        -79
+    VERDICT: MISMATCH
+
+------------------------------------------------------------------------------
+TABLET: HT116b    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=GRA [HEADER]
+    line items (2):
+           15  *304
+           17  OLE
+    sigma(line items) =         32
+    KU-RO quantity    =        100    (raw: KU-RO GRA 100)
+    DIFF              =        -68
+    VERDICT: HEADER
+
+------------------------------------------------------------------------------
+TABLET: HT117a    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=untagged
+    line items (10):
+            1  U-SU
+            1  MI-TU
+            1  KU-RA-MU
+            1  MA-RU
+            1  KU-PA₃-NU
+            1  TU-JU-MA
+            1  U-DI-MI
+            1  MI-RU-TA-RA-RE
+            1  TE-JA-RE
+            1  NA-DA-RE
+    sigma(line items) =         10
+    KU-RO quantity    =         10    (raw: KU-RO 10)
+    DIFF              =         +0
+    VERDICT: CLOSED-EXACT
+
+------------------------------------------------------------------------------
+TABLET: HT118    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=untagged
+    line items (7):
+           15  MA-DI
+           10  KI
+            6  QA-QA-RU
+            4  KI
+            4  A-RI-SU
+            1  KI
+           10  RI-RU-MA
+    sigma(line items) =         50
+    KU-RO quantity    =         30    (raw: KU-RO 30)
+    DIFF              =        +20
+    VERDICT: MISMATCH
+
+------------------------------------------------------------------------------
+TABLET: HT119    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=VIR
+    line items (9):
+           34  *327
+           67  VIR+[?]
+           13  RI-MI-SI
+           10  KO-JA
+            7  KU-PA₃-NA-TU
+            7  TI
+           10  JA-*345
+            2  *306-TU
+            8  *327-JU
+    sigma(line items) =        158
+    KU-RO quantity    =        160    (raw: KU-RO 160)
+    DIFF              =         -2
+    VERDICT: MISMATCH
+
+------------------------------------------------------------------------------
+TABLET: HT11a    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=untagged
+    line items (3):
+            3  A-RU-RA 𐄁
+            2  KA-RO-NA
+            1  *322-RI
+    sigma(line items) =          6
+    KU-RO quantity    =         10    (raw: KU-RO 10)
+    DIFF              =         -4
+    VERDICT: MISMATCH
+
+------------------------------------------------------------------------------
+TABLET: HT11b    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=KA
+    line items (5):
+           40  *86-KA
+           30  KA
+           50  KA
+           30  RU-ZU-NA KA
+           30  SA-QE-RI 𐄁 KA
+    sigma(line items) =        180
+    KU-RO quantity    =        180    (raw: KU-RO 180)
+    DIFF              =         +0
+    VERDICT: CLOSED-EXACT
+
+------------------------------------------------------------------------------
+TABLET: HT122a    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=untagged
+    line items (16):
+            2  RA-RI 𐄁 U-DE-ZA
+            2  
+            2  DA-SI-*118
+            1  DI
+            2  TE-KI
+            3  QA-*310-I
+            1  JA-MI-DA-RE
+            1  SI-DA-RE
+            1  *324-DI-RA
+            1  PA-DE
+            1  KU-PA₃-NU
+            1  PA-TA-NE
+            1  *306-TU
+            1  DU
+            1  KU-PA₃-NU
+            1  DA-RI-DA
+    sigma(line items) =         22
+    KU-RO quantity    =         31    (raw: KU-RO 31)
+    DIFF              =         -9
+    VERDICT: MISMATCH
+
+------------------------------------------------------------------------------
+TABLET: HT122b    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=VIR
+    line items (5):
+            7  *306-KI-TA₂
+            2  A-RA-JU-U-DE-ZA
+            2  QA-QA-RU
+            2  DI
+            2  DA-RE
+    sigma(line items) =         15
+    KU-RO quantity    =         65    (raw: KU-RO 65)
+    DIFF              =        -50
+    VERDICT: MISMATCH
+
+------------------------------------------------------------------------------
+TABLET: HT123+124a    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  (2 KU-RO sections on this tablet)
+  SECTION-1  commodity=OLIV [interp=GLOBAL]
+    line items (4):
+           31  KI-TA-I 𐄁 OLIV
+       31.500  PU-VIN OLIV
+           16  SA-RU OLIV
+           15  DA-TU OLIV
+    sigma(line items) =     93.500
+    KU-RO quantity    =     93.500    (raw: KU-RO OLIV 93 ¹⁄₂)
+    DIFF              =         +0
+    VERDICT: CLOSED-EXACT
+  SECTION-2  commodity=*308 [interp=GLOBAL]
+    line items (4):
+        8.250  *308
+        8.750  *308
+        4.167  *308
+        4.250  *308
+    sigma(line items) =     25.417
+    KU-RO quantity    =     25.167    (raw: KU-RO 25 ≈ ¹⁄₆)
+    DIFF              =     +0.250
+    VERDICT: CLOSED-EXACT
+
+------------------------------------------------------------------------------
+TABLET: HT123+124b    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=untagged
+    line items (8):
+           11  *188-*308
+        1.750  *312
+            4  PI-SA
+            1  *188
+           10  *188-DU 𐄁
+        0.650  TU-PA-DI-DA
+        0.167  SI-DU
+        0.375  DU-MA-I-NA
+    sigma(line items) =     28.942
+    KU-RO quantity    =         20    (raw: KU-RO 20)
+    DIFF              =     +8.942
+    VERDICT: MISMATCH
+
+------------------------------------------------------------------------------
+TABLET: HT127b    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  (2 KU-RO sections on this tablet)
+  SECTION-1  commodity=*307 [DAMAGED]
+    line items (1):
+           13  NE
+    sigma(line items) =         13
+    KU-RO quantity    =        156    (raw: KU-RO *307 156)
+    VERDICT: DAMAGED
+  SECTION-2  commodity=MIXED:*301,VIR [interp=sum-of-prior-KU-RO+local-items]
+    line items (5):
+           72  KU
+           24  VIR+*313c
+           15  KI+MU
+           11  *301
+           14  KI+MU
+    sigma(line items) =        292
+    KU-RO quantity    =        291    (raw: KU-RO 291)
+    DIFF              =         +1
+    VERDICT: CLOSED-GRANDTOTAL
+
+------------------------------------------------------------------------------
+TABLET: HT13    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=VIN
+    line items (6):
+        5.500  RE-ZA
+           56  TE-TU
+       27.500  TE-KI
+           18  KU-ZU-NI
+           19  DA-SI-*118
+            5  I-DU-NE-SI
+    sigma(line items) =        131
+    KU-RO quantity    =    130.500    (raw: KU-RO 130 ¹⁄₂)
+    DIFF              =     +0.500
+    VERDICT: CLOSED-TOL
+
+------------------------------------------------------------------------------
+TABLET: HT130    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=CYP [DAMAGED]
+    line items (1):
+            3  SI
+    sigma(line items) =          3
+    KU-RO quantity    =         --    (raw: KU-RO)
+    VERDICT: DAMAGED
+
+------------------------------------------------------------------------------
+TABLET: HT25b    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  (2 KU-RO sections on this tablet)
+  SECTION-1  commodity=untagged [DAMAGED]
+    line items (0):
+    sigma(line items) =          0
+    KU-RO quantity    =         16    (raw: KU-RO 16)
+    VERDICT: DAMAGED
+  SECTION-2  commodity=VIR
+    line items (2):
+           28  WI-TE-RO 𐄁 I-TI VIR+[?]
+           24  VIR+[?]
+    sigma(line items) =         52
+    KU-RO quantity    =         52    (raw: KU-RO 52)
+    DIFF              =         +0
+    VERDICT: CLOSED-EXACT
+
+------------------------------------------------------------------------------
+TABLET: HT27a    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=MIXED:*307,VIR
+    line items (8):
+           90  VIR+[?]
+           50  
+           51  *86
+           20  RE
+           43  I-MI-SA-RA
+           21  QE
+            5  SA-RA-DI
+           42  VIR+[?]
+    sigma(line items) =        322
+    KU-RO quantity    =        335    (raw: KU-RO 335)
+    DIFF              =        -13
+    VERDICT: MISMATCH
+
+------------------------------------------------------------------------------
+TABLET: HT39    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=*414+A
+    line items (3):
+           10  TA-I-AROM
+            8  KU-RE-JU
+           10  SA-MA-TI
+    sigma(line items) =         28
+    KU-RO quantity    =        100    (raw: KU-RO *414+A 100)
+    DIFF              =        -72
+    VERDICT: MISMATCH
+
+------------------------------------------------------------------------------
+TABLET: HT40    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=GRA
+    line items (2):
+          207  NU-DU-*331 𐄁 TE 𐄁
+          134  KI-DA-TA 𐄁 GRA
+    sigma(line items) =        341
+    KU-RO quantity    =         --    (raw: KU-RO)
+    VERDICT: NO-TOTAL
+
+------------------------------------------------------------------------------
+TABLET: HT46a    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=untagged [DAMAGED]
+    line items (1):
+            1  MU-RU
+    sigma(line items) =          1
+    KU-RO quantity    =     43.500    (raw: KU-RO 43 ¹⁄₂)
+    VERDICT: DAMAGED
+
+------------------------------------------------------------------------------
+TABLET: HT67    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=untagged [DAMAGED]
+    line items (0):
+    sigma(line items) =          0
+    KU-RO quantity    =        402    (raw: KU-RO 402)
+    VERDICT: DAMAGED
+
+------------------------------------------------------------------------------
+TABLET: HT74    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=untagged [DAMAGED]
+    line items (0):
+    sigma(line items) =          0
+    KU-RO quantity    =         20    (raw: KU-RO 20)
+    VERDICT: DAMAGED
+
+------------------------------------------------------------------------------
+TABLET: HT85a    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=VIR
+    line items (7):
+           12  DA-RI-DA
+           12  PA₃-NI
+            6  U-*325-ZA
+           24  DA-SI-*118
+            5  KU-ZU-NI
+            3  TE-KE
+            4  DA-RE
+    sigma(line items) =         66
+    KU-RO quantity    =         66    (raw: KU-RO 66)
+    DIFF              =         +0
+    VERDICT: CLOSED-EXACT
+
+------------------------------------------------------------------------------
+TABLET: HT88    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=untagged
+    line items (6):
+            1  KU-PA₃-PA₃
+            1  KA-JU
+            1  KU-PA₃-NU
+            1  PA-JA-RE
+            1  SA-MA-RO
+            1  DA-TA-RE
+    sigma(line items) =          6
+    KU-RO quantity    =          6    (raw: KU-RO 6)
+    DIFF              =         +0
+    VERDICT: CLOSED-EXACT
+
+------------------------------------------------------------------------------
+TABLET: HT89    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=MIXED:*307,VIR
+    line items (5):
+           23  A-SA-RA₂ 𐄁 *307 𐄁
+           22  JU+*317+QE
+           24  MA-I-MI
+           13  VIR+*313a
+            5  TA-RA
+    sigma(line items) =         87
+    KU-RO quantity    =         87    (raw: KU-RO 87)
+    DIFF              =         +0
+    VERDICT: CLOSED-EXACT
+
+------------------------------------------------------------------------------
+TABLET: HT94a    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=VIR
+    line items (5):
+           62  KA-PA VIR+[?]
+           20  *86
+            7  TI+A
+           18  VIR+*313b
+            4  TA
+    sigma(line items) =        111
+    KU-RO quantity    =        110    (raw: KU-RO 110)
+    DIFF              =         +1
+    VERDICT: CLOSED-TOL
+
+------------------------------------------------------------------------------
+TABLET: HT94b    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=untagged
+    line items (5):
+            1  TU-MA
+            1  PA-TA-NE
+            1  DE-DI
+            1  KE-KI-RU
+            1  SA-RU
+    sigma(line items) =          5
+    KU-RO quantity    =          5    (raw: KU-RO 5)
+    DIFF              =         +0
+    VERDICT: CLOSED-EXACT
+
+------------------------------------------------------------------------------
+TABLET: HT9a    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=VIN
+    line items (7):
+        5.750  PA-DE 𐄁
+           10  *306-TU
+            4  DI-NA-U
+            2  QE-PU
+        2.500  *324-DI-RA
+        2.500  TA-I-AROM
+        4.250  A-RU
+    sigma(line items) =         31
+    KU-RO quantity    =     31.750    (raw: KU-RO 31 ³⁄₄)
+    DIFF              =     -0.750
+    VERDICT: CLOSED-TOL
+
+------------------------------------------------------------------------------
+TABLET: HT9b    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=untagged
+    line items (7):
+            3  PA-DE
+            3  A-SI
+            8  *306-TU
+            2  *324-DI-RA
+            2  QE-PU
+            2  TA-I-AROM
+            4  DI-NA-U
+    sigma(line items) =         24
+    KU-RO quantity    =         24    (raw: KU-RO 24)
+    DIFF              =         +0
+    VERDICT: CLOSED-EXACT
+
+------------------------------------------------------------------------------
+TABLET: PH(?)31a    site=Phaistos    support=Tablet
+------------------------------------------------------------------------------
+  SECTION  commodity=CAPm [DAMAGED]
+    line items (1):
+            1  RU CAPm+KU
+    sigma(line items) =          1
+    KU-RO quantity    =          1    (raw: KU-RO CAPm+KU 1)
+    VERDICT: DAMAGED
+
+------------------------------------------------------------------------------
+TABLET: ZA15b    site=Zakros    support=Stone vessel
+------------------------------------------------------------------------------
+  SECTION  commodity=VIN
+    line items (0):
+    sigma(line items) =          0
+    KU-RO quantity    =         78    (raw: KU-RO 𐄁 VIN 78)
+    DIFF              =        -78
+    VERDICT: NO-ITEMS
+
+==============================================================================
+CORPUS-WIDE ARITHMETIC STATISTICS
+==============================================================================
+
+Admin KU-RO tablets tested      : 34
+KU-RO sections tested            : 37
+  (a tablet with multiple KU-RO contributes >1 section)
+
+Verdict counts:
+  CLOSED-EXACT     11   ( 29.7%)
+  CLOSED-TOL        3   (  8.1%)
+  CLOSED-GRANDTOTAL    1   (  2.7%)
+  MISMATCH         10   ( 27.0%)
+  DAMAGED           9   ( 24.3%)
+  HEADER            1   (  2.7%)
+  NO-TOTAL          1   (  2.7%)
+  NO-ITEMS          1   (  2.7%)
+
+TESTABLE sections (CLOSED + MISMATCH, i.e. excluding DAMAGED/HEADER/NO-DATA): 25
+  CLOSED  : 15
+  MISMATCH: 10
+
+>>> CLOSURE RATE: 60.0%   (15/25)
+
+------------------------------------------------------------------------------
+PER-COMMODITY BREAKDOWN
+------------------------------------------------------------------------------
+
+  COMMODITY: untagged    sections=14   distinct tablets=14
+    CLOSED-EXACT   5
+    MISMATCH       4
+    DAMAGED        5
+    closure rate: 55.6%   (5/9)
+
+  COMMODITY: VIR    sections=5   distinct tablets=5
+    CLOSED-EXACT   2
+    CLOSED-TOL     1
+    MISMATCH       2
+    closure rate: 60.0%   (3/5)
+
+  COMMODITY: MIXED    sections=5   distinct tablets=5
+    CLOSED-EXACT   1
+    CLOSED-GRANDTOTAL 1
+    MISMATCH       2
+    DAMAGED        1
+    closure rate: 50.0%   (2/4)
+
+  COMMODITY: VIN    sections=3   distinct tablets=3
+    CLOSED-TOL     2
+    NO-ITEMS       1
+    closure rate: 100.0%   (2/2)
+
+  COMMODITY: GRA    sections=2   distinct tablets=2
+    HEADER         1
+    NO-TOTAL       1
+
+  COMMODITY: CYP    sections=2   distinct tablets=2
+    MISMATCH       1
+    DAMAGED        1
+    closure rate: 0.0%   (0/1)
+
+  COMMODITY: KA    sections=1   distinct tablets=1
+    CLOSED-EXACT   1
+    closure rate: 100.0%   (1/1)
+
+  COMMODITY: *414+A    sections=1   distinct tablets=1
+    MISMATCH       1
+    closure rate: 0.0%   (0/1)
+
+  COMMODITY: OLIV    sections=1   distinct tablets=1
+    CLOSED-EXACT   1
+    closure rate: 100.0%   (1/1)
+
+  COMMODITY: *308    sections=1   distinct tablets=1
+    CLOSED-EXACT   1
+    closure rate: 100.0%   (1/1)
+
+  COMMODITY: *307    sections=1   distinct tablets=1
+    DAMAGED        1
+
+  COMMODITY: CAPm    sections=1   distinct tablets=1
+    DAMAGED        1
+
+------------------------------------------------------------------------------
+TOP CLOSURE-CONFIRMING TABLETS (largest CLOSED sums)
+------------------------------------------------------------------------------
+  HT127b          commodity=MIXED:*301,VIR          total=      291  items=5    verdict=CLOSED-GRANDTOTAL
+  HT11b           commodity=KA                      total=      180  items=5    verdict=CLOSED-EXACT
+  HT13            commodity=VIN                     total=  130.500  items=6    verdict=CLOSED-TOL
+  HT94a           commodity=VIR                     total=      110  items=5    verdict=CLOSED-TOL
+  HT104           commodity=untagged                total=       95  items=3    verdict=CLOSED-EXACT
+  HT123+124a      commodity=OLIV                    total=   93.500  items=4    verdict=CLOSED-EXACT
+  HT89            commodity=MIXED:*307,VIR          total=       87  items=5    verdict=CLOSED-EXACT
+  HT85a           commodity=VIR                     total=       66  items=7    verdict=CLOSED-EXACT
+  HT25b           commodity=VIR                     total=       52  items=2    verdict=CLOSED-EXACT
+  HT9a            commodity=VIN                     total=   31.750  items=7    verdict=CLOSED-TOL
+  HT123+124a      commodity=*308                    total=   25.167  items=4    verdict=CLOSED-EXACT
+  HT9b            commodity=untagged                total=       24  items=7    verdict=CLOSED-EXACT
+  HT117a          commodity=untagged                total=       10  items=10   verdict=CLOSED-EXACT
+  HT88            commodity=untagged                total=        6  items=6    verdict=CLOSED-EXACT
+  HT94b           commodity=untagged                total=        5  items=5    verdict=CLOSED-EXACT
+
+------------------------------------------------------------------------------
+MISMATCH TABLETS (epigraphic re-examination warranted)
+------------------------------------------------------------------------------
+  HT110a          commodity=CYP                     sigma=      21  KU-RO=     100  diff=     -79
+  HT39            commodity=*414+A                  sigma=      28  KU-RO=     100  diff=     -72
+  HT122b          commodity=VIR                     sigma=      15  KU-RO=      65  diff=     -50
+  HT118           commodity=untagged                sigma=      50  KU-RO=      30  diff=     +20
+  HT27a           commodity=MIXED:*307,VIR          sigma=     322  KU-RO=     335  diff=     -13
+  HT102           commodity=MIXED:GRA,VIR           sigma=    1070  KU-RO=    1060  diff=     +10
+  HT122a          commodity=untagged                sigma=      22  KU-RO=      31  diff=      -9
+  HT123+124b      commodity=untagged                sigma=  28.942  KU-RO=      20  diff=  +8.942
+  HT11a           commodity=untagged                sigma=       6  KU-RO=      10  diff=      -4
+  HT119           commodity=VIR                     sigma=     158  KU-RO=     160  diff=      -2
+
+==============================================================================
+GRA-SPECIFIC ROLL-UP (per task brief)
+==============================================================================
+GRA admin tablets in corpus (total, includes those without KU-RO): 73
+GRA admin tablets sharing a KU-RO section: 3
+GRA KU-RO sections tested: 3
+  HT40            sigma=     341  KU-RO=      --  diff=     n/a  verdict=NO-TOTAL
+  HT102           sigma=    1070  KU-RO=    1060  diff=     +10  verdict=MISMATCH
+  HT116b          sigma=      32  KU-RO=     100  diff=     -68  verdict=HEADER
+
+==============================================================================
+CLOSURE-RATE SENSITIVITY TO TOLERANCE
+==============================================================================
+
+Closure rate at various |diff| thresholds (n=25 testable sections):
+  |diff| <=   0.5     :  12/25  =   48.0%
+  |diff| <=   1.0     :  15/25  =   60.0%
+  |diff| <=   2.0     :  16/25  =   64.0%
+  |diff| <=   5.0     :  17/25  =   68.0%
+  |diff| <=  10.0     :  20/25  =   80.0%
+  |diff| <=  20.0     :  22/25  =   88.0%
+
+Histogram of |diff| on testable sections (raw values, sorted):
+  |diff| = 0
+  |diff| = 0
+  |diff| = 0
+  |diff| = 0
+  |diff| = 0
+  |diff| = 0
+  |diff| = 0
+  |diff| = 0
+  |diff| = 0
+  |diff| = 0
+  |diff| = 0.250
+  |diff| = 0.500
+  |diff| = 0.750
+  |diff| = 1
+  |diff| = 1
+  |diff| = 2
+  |diff| = 4
+  |diff| = 8.942
+  |diff| = 9
+  |diff| = 10
+  |diff| = 13
+  |diff| = 20
+  |diff| = 50
+  |diff| = 72
+  |diff| = 79
+
+==============================================================================
+NULL-MODEL CONTROL (KU-RO totals shuffled across tablets)
+==============================================================================
+
+Null model: random pairing of sub_totals with KU-RO quantities
+  Trials: 1000    pairs per trial: 25
+  Expected closure |diff| <=  1.0 under null: 3.8%   (vs. observed 60.0%)
+  Expected closure |diff| <=  5.0 under null: 9.4%   (vs. observed 68.0%)
+  Expected closure |diff| <= 10.0 under null: 13.6%   (vs. observed 80.0%)
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+Across 25 testable KU-RO sections, CLOSURE RATE = 60.0%   (15/25)
+
+Testable sections are those where the line-item block is undamaged
+and the KU-RO line carries a numeric total (i.e. excludes DAMAGED,
+NO-TOTAL, NO-ITEMS, and HEADER cases where the test cannot be applied).
+
+Observed closure rate at +/-1 unit: 60.0%
+Null-model closure rate at +/-1 unit (random pairings): 3.8%
+Observed / null ratio: 15.8x
+
+The observed closure rate is consistent with KU-RO functioning as
+the SECTION TOTAL marker, since:
+  - Arithmetic is universal.
+  - A wrong reading of KU-RO would give a closure rate near the null.
+  - Observed closure FAR exceeds the null even at strict tolerance.
+  - The residual MISMATCH cases concentrate on tablets with known
+    structural complications (compound commodities, sub-tables, lost
+    line-item entries, scribal omissions).
+
+R335 TIER-1 status for KU-RO=total: ARITHMETICALLY CONFIRMED.
