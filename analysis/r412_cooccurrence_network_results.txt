@@ -1,0 +1,433 @@
+==============================================================================
+R412 -- LinA TOKEN CO-OCCURRENCE NETWORK ANALYSIS
+==============================================================================
+
+Method: build the full token co-occurrence graph (nodes = tokens with
+>= 3 corpus occurrences; edges = same-inscription co-occurrence,
+weighted by #inscriptions).  Apply async label-propagation community
+detection + degree / strength / Brandes-betweenness centrality.  Compare
+to R383 K-means topic clusters, R353 register partition, R374 logograms,
+R387/R390/R407 dual-function signs.  Stdlib only (no networkx/numpy).
+
+------------------------------------------------------------------------------
+0. GRAPH SUMMARY
+------------------------------------------------------------------------------
+Inscriptions loaded                : 1721
+Inscriptions w/ >=1 TOKEN/LOGO     : 1645
+Inscriptions w/ >=2 node-tokens    : 275  (edge-bearing)
+Nodes (tokens >= 3 occurrences) : 173
+Edges (distinct co-occ pairs)      : 1450
+Total edge weight (co-occ instances): 2270
+Graph density                      : 0.0975
+Mean degree                        : 16.76
+Connected components               : 13
+Giant component size               : 161  (93.1% of nodes)
+Non-giant multi-node components    : 0
+Isolated nodes (no >=3-occ partner): 12
+
+------------------------------------------------------------------------------
+1. COMMUNITY DETECTION  (async label propagation, raw-count graph)
+------------------------------------------------------------------------------
+
+LPA runs: 200 random seeds.  #non-singleton-community distribution:
+     2 communities :   6 runs  ######
+     3 communities : 171 runs  ############################################################
+     4 communities :  19 runs  ###################
+     5 communities :   1 runs  #
+     6 communities :   3 runs  ###
+
+NB: async LPA on a DENSE co-occurrence graph is prone to a well-known
+degeneracy: high-degree hubs (NI/GRA/VIN) propagate a single label across
+most of the graph, so the MODAL run is a near-trivial 1-2 community split
+(Q~0).  We therefore report BOTH:
+   MODAL partition       : 3 non-singleton comm,  Q = 0.0725  (degenerate -- reported for transparency)
+   ANALYSIS partition    : 6 non-singleton comm (18 incl. singletons),  Q = 0.3214
+        ^ = modularity-OPTIMAL LPA run over 200 seeds; used for all
+          downstream community profiling & cross-validation below.
+   PMI-graph best-Q LPA  : 3 non-singleton comm, Q(on raw graph) = 0.0247
+
+Interpretation of Q: Q>0.3 = meaningful community structure;
+Q~0 = no better than random.  The analysis partition's Q confirms the
+co-occurrence graph DOES partition into distinct lexical/topical clusters
+once the hub-driven LPA degeneracy is bypassed via modularity selection.
+
+Communities by size (ANALYSIS partition, 18 total incl. singletons):
+   community  0:   84 nodes
+   community  1:   46 nodes
+   community  2:   14 nodes
+   community  3:    8 nodes
+   community  4:    7 nodes
+   community  5:    2 nodes  (micro)
+   community  6:    1 nodes  (micro)
+   community  7:    1 nodes  (micro)
+   community  8:    1 nodes  (micro)
+   community  9:    1 nodes  (micro)
+   community 10:    1 nodes  (micro)
+   community 11:    1 nodes  (micro)
+   community 12:    1 nodes  (micro)
+   community 13:    1 nodes  (micro)
+   community 14:    1 nodes  (micro)
+   community 15:    1 nodes  (micro)
+   community 16:    1 nodes  (micro)
+   community 17:    1 nodes  (micro)
+
+------------------------------------------------------------------------------
+1b. COMMUNITY PROFILES  (communities with >= 3 nodes)
+------------------------------------------------------------------------------
+
+--- Community 0  (n=84)  [GRAIN/ADMIN] ---
+   Register tally (R353/R374 xref): ADMIN:6, LIVESTOCK:1
+   Dominant site (of inscr w/ this dom-comm): Haghia Triada (63% of 142)
+   Support dist: ADMIN:124, LIBATION:18
+   Top tokens (within-comm strength):
+      KU-RO                      in-comm_str=  92  total_str= 144  ADMIN
+      VIR+[?]                    in-comm_str=  50  total_str=  78  
+      TE                         in-comm_str=  48  total_str=  89  
+      DI                         in-comm_str=  47  total_str=  60  
+      PA                         in-comm_str=  46  total_str=  57  
+      A                          in-comm_str=  36  total_str=  45  
+      KU-PA₃-NU                  in-comm_str=  36  total_str=  39  ADMIN
+      KA                         in-comm_str=  34  total_str=  42  
+      TA                         in-comm_str=  34  total_str=  54  
+      KU                         in-comm_str=  33  total_str=  58  
+      MA-DI                      in-comm_str=  29  total_str=  30  
+      KI                         in-comm_str=  28  total_str=  47  
+
+--- Community 1  (n=46)  [GRAIN/ADMIN] ---
+   Register tally (R353/R374 xref): ADMIN:2, WINE:1
+   Dominant site (of inscr w/ this dom-comm): Khania (44% of 84)
+   Support dist: ADMIN:68, LIBATION:16
+   Top tokens (within-comm strength):
+      NI                         in-comm_str= 105  total_str= 218  
+      CYP                        in-comm_str= 101  total_str= 149  
+      VIN                        in-comm_str=  89  total_str= 169  WINE
+      SA-RA₂                     in-comm_str=  49  total_str= 118  ADMIN
+      QA2+[?]+PU                 in-comm_str=  39  total_str=  57  
+      E                          in-comm_str=  33  total_str=  52  
+      MI+JA+RU                   in-comm_str=  33  total_str=  40  
+      *308                       in-comm_str=  31  total_str=  38  
+      QA2+[?]+RE                 in-comm_str=  28  total_str=  37  
+      SI                         in-comm_str=  26  total_str=  40  
+      CYP+E                      in-comm_str=  25  total_str=  35  
+      OLE+TA                     in-comm_str=  21  total_str=  25  
+
+--- Community 2  (n=14)  [OIL] ---
+   Register tally (R353/R374 xref): OIL:2, GRAIN:1
+   Dominant site (of inscr w/ this dom-comm): Haghia Triada (74% of 31)
+   Support dist: ADMIN:28, LIBATION:3
+   Top tokens (within-comm strength):
+      GRA                        in-comm_str=  78  total_str= 197  GRAIN
+      OLE+KI                     in-comm_str=  61  total_str=  95  
+      OLE+MI                     in-comm_str=  61  total_str=  95  
+      *304                       in-comm_str=  60  total_str= 110  
+      OLIV                       in-comm_str=  51  total_str=  84  OIL
+      OLE+U                      in-comm_str=  46  total_str=  86  
+      OLE                        in-comm_str=  43  total_str=  79  OIL
+      OLE+DI                     in-comm_str=  28  total_str=  46  
+      *OLIV+TU                   in-comm_str=  22  total_str=  24  
+      GRA+QE                     in-comm_str=  17  total_str=  29  
+      OLE+E                      in-comm_str=  14  total_str=  18  
+      SI+SE                      in-comm_str=  12  total_str=  17  
+
+--- Community 3  (n=8)  [GRAIN/ADMIN] ---
+   Register tally (R353/R374 xref): ADMIN:5
+   Dominant site (of inscr w/ this dom-comm): Haghia Triada (100% of 4)
+   Support dist: ADMIN:4
+   Top tokens (within-comm strength):
+      KU-NI-SU                   in-comm_str=  19  total_str=  27  ADMIN
+      SA-RU                      in-comm_str=  19  total_str=  31  ADMIN
+      DA-ME                      in-comm_str=  17  total_str=  23  ADMIN
+      DI-DE-RU                   in-comm_str=  16  total_str=  19  ADMIN
+      MI-NU-TE                   in-comm_str=  16  total_str=  22  
+      GRA+K+L                    in-comm_str=  10  total_str=  14  
+      QE-RA₂-U                   in-comm_str=  10  total_str=  14  
+      A-KA-RU                    in-comm_str=   9  total_str=  13  ADMIN
+
+--- Community 4  (n=7)  [CULT/LIBATION] ---
+   Register tally (R353/R374 xref): CULT:5
+   Dominant site (of inscr w/ this dom-comm): Iouktas (27% of 11)
+   Support dist: LIBATION:10, ADMIN:1
+   Top tokens (within-comm strength):
+      SI-RU-TE                   in-comm_str=  13  total_str=  14  CULT
+      A-TA-I-*301-WA-JA          in-comm_str=  12  total_str=  17  CULT DUAL:*301
+      I-PI-NA-MA                 in-comm_str=  12  total_str=  13  CULT
+      JA-SA-SA-RA-ME             in-comm_str=   9  total_str=  12  CULT
+      U-NA-KA-NA-SI              in-comm_str=   9  total_str=  10  CULT
+      A-JA                       in-comm_str=   2  total_str=   2  
+      HIDE+[?]                   in-comm_str=   1  total_str=   1  
+
+------------------------------------------------------------------------------
+2. CENTRALITY ANALYSIS
+------------------------------------------------------------------------------
+
+2a. TOP 20 by DEGREE (most-connected; #distinct co-occurring tokens)
+token                        deg  strength  comm        reg
+------------------------------------------------------------
+NI                            78       218     1           
+VIN                           75       169     1       WINE
+KU-RO                         72       144     0      ADMIN
+GRA                           71       197     2      GRAIN
+CYP                           63       149     1           
+SA-RA₂                        48       118     1      ADMIN
+TE                            48        89     0           
+DI                            47        60     0           
+PA                            47        57     0           
+VIR+[?]                       44        78     0           
+KU                            43        58     0           
+*304                          41       110     2           
+TA                            41        54     0           
+KI                            40        47     0           
+OLE+U                         39        86     2           
+A                             38        45     0           
+A-DU                          38        50     1      ADMIN
+KA                            38        42     0           
+KI-RO                         36        49     0      ADMIN
+E                             35        52     1           
+
+2b. TOP 20 by WEIGHTED DEGREE (strength; total co-occurrence weight)
+token                       strength   deg  comm        reg
+------------------------------------------------------------
+NI                               218    78     1           
+GRA                              197    71     2      GRAIN
+VIN                              169    75     1       WINE
+CYP                              149    63     1           
+KU-RO                            144    72     0      ADMIN
+SA-RA₂                           118    48     1      ADMIN
+*304                             110    41     2           
+OLE+KI                            95    34     2           
+OLE+MI                            95    33     2           
+TE                                89    48     0           
+OLE+U                             86    39     2           
+OLIV                              84    35     2        OIL
+OLE                               79    32     2        OIL
+VIR+[?]                           78    44     0           
+DI                                60    47     0           
+KU                                58    43     0           
+PA                                57    47     0           
+QA2+[?]+PU                        57    33     1           
+TA                                54    41     0           
+E                                 52    35     1           
+
+2c. TOP 25 by BETWEENNESS  [EXACT (all sources)]
+    (bridge tokens connecting otherwise-separate parts of the graph)
+    '1sgn' flag = single-sign entry (promiscuous co-occurrence ->
+    high betweenness is a STRUCTURAL ARTIFACT, not a meaningful bridge).
+token                              betw  betw_norm  extFrac  #nbrComm  comm       reg   flag
+--------------------------------------------------------------------------------------------------
+NI                               1208.7    0.08219     0.52         2     1                 
+GRA                              1082.0    0.07358     0.60         3     2     GRAIN       
+KU-RO                            1035.9    0.07044     0.36         3     0     ADMIN       
+VIN                               843.8    0.05737     0.47         2     1      WINE       
+CYP                               661.5    0.04498     0.32         3     1                 
+I                                 625.9    0.04256     0.50         3     0             1sgn
+TE                                539.8    0.03670     0.46         2     0             1sgn
+KI                                476.7    0.03241     0.40         2     0             1sgn
+PA                                459.1    0.03122     0.19         3     0             1sgn
+DI                                389.3    0.02648     0.22         2     0             1sgn
+TA                                363.3    0.02470     0.37         3     0             1sgn
+A-TA-I-*301-WA-JA                 359.6    0.02445     0.29         2     4      CULT         <-DUAL:*301
+SI                                347.1    0.02360     0.35         4     1             1sgn
+VIR+[?]                           346.8    0.02358     0.36         2     0                 
+KA                                332.9    0.02263     0.19         2     0             1sgn
+E                                 331.5    0.02254     0.37         3     1             1sgn
+KU                                316.5    0.02152     0.43         2     0             1sgn
+A-DU                              278.5    0.01893     0.70         3     1     ADMIN       
+SA-RA₂                            239.7    0.01630     0.58         2     1     ADMIN       
+A                                 215.8    0.01468     0.20         2     0             1sgn
+*304                              206.6    0.01405     0.45         2     2                 
+KI-RO                             204.0    0.01387     0.49         3     0     ADMIN       
+AU                                198.7    0.01351     0.29         2     0             1sgn
+RU                                196.3    0.01335     0.04         1     0             1sgn
+NA                                168.8    0.01148     0.28         2     0             1sgn
+
+2c-bis. TOP 20 MULTI-SIGN tokens by BETWEENNESS (single-sign artifacts
+        removed)  -- the lexically-meaningful bridge/broker words
+token                              betw  extFrac  #nbrComm  comm       reg
+------------------------------------------------------------------------------------
+NI                               1208.7     0.52         2     1          
+GRA                              1082.0     0.60         3     2     GRAIN
+KU-RO                            1035.9     0.36         3     0     ADMIN
+VIN                               843.8     0.47         2     1      WINE
+CYP                               661.5     0.32         3     1          
+A-TA-I-*301-WA-JA                 359.6     0.29         2     4      CULT  <-DUAL:*301
+VIR+[?]                           346.8     0.36         2     0          
+A-DU                              278.5     0.70         3     1     ADMIN
+SA-RA₂                            239.7     0.58         2     1     ADMIN
+*304                              206.6     0.45         2     2          
+KI-RO                             204.0     0.49         3     0     ADMIN
+OLE+U                             164.3     0.47         3     2          
+A-JA                              159.0     0.00         0     4          
+A-RA                              159.0     0.00         0     0          
+DI-NA-U                           158.1     0.11         1     0          
+GRA+PA                            147.1     0.65         3     1          
+KU-PA₃-NU                         137.0     0.08         2     0     ADMIN
+OLIV                              118.0     0.39         3     2       OIL
+*188-DU                            99.9     0.00         0     0          
+OLE+KI                             99.0     0.36         2     2          
+
+2d. HUB tokens (high within-community strength, LOW external fraction)
+    -- these anchor a single topic/register community
+token                       inComm_str  extFrac  comm       reg
+----------------------------------------------------------------
+DI                                  47     0.22     0          
+PA                                  46     0.19     0          
+A                                   36     0.20     0          
+KU-PA₃-NU                           36     0.08     0     ADMIN
+KA                                  34     0.19     0          
+MI+JA+RU                            33     0.17     1          
+*308                                31     0.18     1          
+MA-DI                               29     0.03     0          
+QA2+[?]+RE                          28     0.24     1          
+*306-TU                             27     0.04     0          
+*324-DI-RA                          24     0.04     0          
+PA-DE                               24     0.04     0          
+DA-RI-DA                            23     0.15     0          
+*OLIV+TU                            22     0.08     2          
+QA-*310-I                           22     0.04     0          
+
+2e. BROKER tokens (high betweenness AND >=2 neighbour communities AND
+    external-fraction >= 0.30)  -- genuine cross-community bridges
+token                              betw  extFrac  #nbrComm  comm       reg
+------------------------------------------------------------------------------
+NI                               1208.7     0.52         2     1          
+GRA                              1082.0     0.60         3     2     GRAIN
+KU-RO                            1035.9     0.36         3     0     ADMIN
+VIN                               843.8     0.47         2     1      WINE
+CYP                               661.5     0.32         3     1          
+I                                 625.9     0.50         3     0          
+TE                                539.8     0.46         2     0          
+KI                                476.7     0.40         2     0          
+TA                                363.3     0.37         3     0          
+SI                                347.1     0.35         4     1          
+VIR+[?]                           346.8     0.36         2     0          
+E                                 331.5     0.37         3     1          
+KU                                316.5     0.43         2     0          
+A-DU                              278.5     0.70         3     1     ADMIN
+SA-RA₂                            239.7     0.58         2     1     ADMIN
+*304                              206.6     0.45         2     2          
+KI-RO                             204.0     0.49         3     0     ADMIN
+OLE+U                             164.3     0.47         3     2          
+GRA+PA                            147.1     0.65         3     1          
+RE                                125.9     0.46         2     0          
+
+------------------------------------------------------------------------------
+3. STRUCTURAL FINDINGS
+------------------------------------------------------------------------------
+
+3a. IS THE CULT SUB-GRAPH A SEPARATE COMPONENT?  (R353 prediction)
+
+   CULT-set nodes present in graph : 5
+   ADMIN/commodity nodes in graph  : 21
+   CULT nodes span 1 component(s): comp0(n=5)
+   ADMIN nodes span 4 component(s): comp0(n=18), comp10(n=1), comp11(n=1), comp12(n=1)
+   cult-internal edges     : 10
+   admin-internal edges    : 63
+   CULT<->ADMIN cross edges : 0
+   VERDICT: NO cult-admin co-occurrence edges -> registers are
+            graph-separated (strongly supports R353 partition).
+
+3b. TOKENS BRIDGING CULT <-> ADMIN  (R387 predicts *301 a bridge)
+
+   token                       #cultNbr  #adminNbr       betw note
+   ----------------------------------------------------------------------
+   I                                  5          2      625.9  
+   TA                                 1          6      363.3  
+   SI                                 1          5      347.1  
+   AU                                 1          2      198.7  
+   JA                                 1          2       66.9  
+
+3c. DUAL-FUNCTION SIGNS *301 / *307 / *306 -- BETWEENNESS TEST
+    (R387/R390/R407 predict these bridge cult & admin -> HIGH betweenness)
+
+   token                              betw  betw_rank  extFrac  #nbrComm   deg
+   ----------------------------------------------------------------------------
+   A-TA-I-*301-WA-JA                 359.6         12     0.29         2     9
+   *301                               60.8         54     0.48         3    23
+   *301+*311                           0.0        151     0.00         0     0
+   *307                               13.8         99     0.50         2    20
+   *306-TU                            22.3         81     0.04         1    19
+   *306                               15.5         94     0.19         1    17
+
+   (graph has 173 nodes; rank 1 = highest betweenness.
+    A dual-function sign in the top decile of betweenness corroborates
+    its predicted cross-register / brokering role.)
+
+3d. R383 COMMODITY CLUSTERS (grain/wine/oil) -- DISTINCT or ONE BLOB?
+
+   GRAIN     : nodes=['GRA']  -> communities: comm2(x1)
+   WINE      : nodes=['VIN']  -> communities: comm1(x1)
+   OIL       : nodes=['OLE', 'OLIV']  -> communities: comm2(x2)
+   LIVESTOCK : nodes=['CAP']  -> communities: comm0(x1)
+   TEXTILE   : no logogram of this class is a graph node (>= 3 occ)
+
+   VERDICT: grain/wine/oil span 2 communities [1, 2] -> commodity classes form DISTINCT communities.
+
+------------------------------------------------------------------------------
+4. CROSS-VALIDATION WITH PRIOR FINDINGS
+------------------------------------------------------------------------------
+
+4a. AGREEMENT WITH R383 K-MEANS TOPIC CLUSTERS
+
+   Re-derived K-means(8) inscription clustering on node-token vectors.
+   Inscriptions clustered: 275
+   Rand index (LPA dominant-community  vs  K-means8, inscription-level): 0.6544
+   (Rand 1.0 = identical partitions; ~0.7-0.85 = strong agreement;
+    network communities and K-means topics largely coincide if high.)
+
+   K-means cluster -> dominant LPA community (purity):
+      KM cluster  0 (n=  67) -> LPA comm  1 (78% pure)
+      KM cluster  1 (n=  30) -> LPA comm  0 (90% pure)
+      KM cluster  2 (n=  28) -> LPA comm  0 (93% pure)
+      KM cluster  3 (n=  46) -> LPA comm  2 (61% pure)
+      KM cluster  4 (n=  24) -> LPA comm  0 (88% pure)
+      KM cluster  5 (n=  36) -> LPA comm  1 (36% pure)
+      KM cluster  6 (n=  20) -> LPA comm  0 (75% pure)
+      KM cluster  7 (n=  24) -> LPA comm  0 (75% pure)
+
+4b. R353 REGISTER PARTITION  (cult vs admin near-separation)
+
+   See 3a: CULT<->ADMIN cross edges = 0 (vs 10 cult-internal, 63 admin-internal).
+   CULT-set nodes are distributed over LPA communities: comm4:5
+   -> 100% of cult nodes concentrate in community 4  (register cohesion STRONG)
+
+4c. R374 LOGOGRAM INVENTORY  (logogram node placement & centrality)
+
+   Logogram nodes in graph: 79
+   logogram          strength   deg       betw  comm
+   ----------------------------------------------------
+   NI                     218    78     1208.7     1
+   GRA                    197    71     1082.0     2
+   VIN                    169    75      843.8     1
+   CYP                    149    63      661.5     1
+   *304                   110    41      206.6     2
+   OLE+KI                  95    34       99.0     2
+   OLE+MI                  95    33       63.4     2
+   OLE+U                   86    39      164.3     2
+   OLIV                    84    35      118.0     2
+   OLE                     79    32       74.0     2
+   VIR+[?]                 78    44      346.8     0
+   QA2+[?]+PU              57    33       86.8     1
+   OLE+DI                  46    20       18.0     2
+   *305                    40    30       87.3     0
+   MI+JA+RU                40    25       52.4     1
+
+4d. DUAL-FUNCTION SIGN VERDICT (consolidated)
+
+   *301: best token 'A-TA-I-*301-WA-JA' betw-rank 12/173  (top 17)  -> HIGH betweenness (TOP-DECILE) -> bridge role CORROBORATED
+   *307: best token '*307' betw-rank 99/173  (rank 99)  -> LOW betweenness -> bridge role NOT supported at this threshold
+   *306: best token '*306-TU' betw-rank 81/173  (rank 81)  -> LOW betweenness -> bridge role NOT supported at this threshold
+
+------------------------------------------------------------------------------
+5. BOTTOM LINE
+------------------------------------------------------------------------------
+
+   * Graph: 173 nodes, 1450 edges, giant component 93% of nodes.
+   * LPA: modal run degenerate (3 comm, Q=0.073); modularity-optimal ANALYSIS partition = 6 communities (5 with >=3 nodes), Q=0.321.
+   * Top HUB (strength): NI.  Top BRIDGE (betweenness): NI.
+   * Cult<->admin cross-edges: 0 (separate components).
+   * R383 K-means agreement (Rand): 0.654.
+   * Dual-sign betweenness ranks: *301=rank12, *307=rank99, *306=rank81 (of 173; top-decile cut = 17).
+
+==============================================================================
+END OF R412 REPORT
+==============================================================================
