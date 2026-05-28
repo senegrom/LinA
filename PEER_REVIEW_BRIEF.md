@@ -381,6 +381,34 @@ The project is worth a Brent-Davis-quality reader's attention if and only if any
 
 The project does **not** ask the reviewer to accept H_NEO at the formal-Bayesian 99.09% posterior on its face: the value is mathematically derived from explicit likelihoods that are themselves contestable, and the project says so. The project *does* ask that the reviewer evaluate the integrated evidence base — administrative arithmetic, vocabulary-free phonotactic typology, LB continuity at Bayes factor 274,770, Egyptian Keftiu corroboration, aDNA chain of custody, falsifiability index 0.827 — as a coherent, reproducible, and falsifiable computational re-examination of the most resistant decipherment problem in classical philology.
 
+**R410 CRITICAL SELF-AUDIT (May 2026) — reviewer-facing corrections.**
+A max-effort internal red-team re-examined the eight headline claims and
+the project ENDORSES its principal corrections. A reviewer should weight
+these: (1) The **16-event chain Fisher p=1.36e-42 is overstated** — the
+events are not independent (shared matcher and shared Anatolia-Aegean
+stage, conceded in R276's own caveats), the per-event p's are truncated
+round numbers, and the set includes the event the R178 threshold was
+tuned on. The defensible figure is the project's own Brown-corrected
+~1e-14 (R326) or, under fuller independence accounting, ~1e-4; the
+ABSTRACT/STATE should be read as superseded on this point. (2) The R178
+substrate-loss diagnostic's **AUC=1.0 is in-sample** with a Youden-tuned
+threshold; treat it as a descriptive separation on the training set, not
+demonstrated out-of-sample generalization (a held-out test was run in
+R417). (3) **KU-RO=total is bedrock** (mainstream, arithmetic, language-
+independent; 48% of sections close exactly) but its "15.8x null" headline
+overstates — a scale-aware null gives ~4-6x. (4) The 3-stratum joint
+posterior (~0.14, updated to ~0.16 at R415) is a **sub-15% event driven
+by analyst-set likelihood ratios**; it should be read as a structured
+subjective hypothesis, not a measured frequency. (5) The Theran
+H_AEG_CYCLADIC exclusivity rests on n=18 with hapax-fraction 1.0 and a
+clay-vs-stone register confound (tested in R416). The DESCRIPTIVE layer —
+KU-RO arithmetic, the R377 suffix self-correction, RU-KI-TO=Lyttos triple-
+attestation, register architecture, the R413 slot grammar, R411
+isolating-typology, R412 graph-separated registers — is robust and stands
+WITHOUT the Bayesian frame. The substrate-AFFILIATION inference does not.
+R415's honest verdict: 70 rounds of post-R340 evidence sharpen TYPOLOGY
+and REGISTER but barely move AFFILIATION (L2 axis byte-for-byte unchanged).
+
 **R363-R378 calibration and confirmation (May 2026, Rounds 378-389).**
 Twelve follow-up rounds refined the project's productive-suffix and
 logogram claims with three reviewer-relevant outcomes. (a) The R348/

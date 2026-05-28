@@ -572,6 +572,24 @@ Bayesian Synthesis and Falsifiability Audit (Round 32).
 github.com/senegrom/LinA, WHITE_PAPER_v3.md.
 ```
 
+**Rounds 410-415 critical self-audit (May 2026, Opus 4.8):** A max-effort
+internal red-team (R410) corrected several headline framings, and the
+project endorses the corrections. (a) The **16-event chain Fisher
+p=1.36e-42 is overstated** (non-independent tests + truncated p's +
+tuned-event inclusion); the defensible value is the project's own
+Brown-corrected ~1e-14 (R326) or ~1e-4. (b) R178's **AUC=1.0 is in-sample**
+(held-out test in R417). (c) **KU-RO=total is bedrock** but its 15.8x-null
+headline overstates (~4-6x against a scale-aware null). (d) The 3-stratum
+joint posterior (~0.16 after R415) is a sub-16% event driven by analyst-set
+likelihood ratios. (e) H_AEG_CYCLADIC (Thera n=18) is sample-size-fragile
+(null test R416). New methods: R411 types LinA **isolating-leaning, weakly
+inflecting** (information theory, independent of the morphology work); R413
+gives a rigid 7-slot libation slot-grammar (100% coverage); R412 confirms
+graph-separated cult/admin registers. R415's honest verdict: 70 rounds of
+post-R340 evidence sharpen TYPOLOGY/REGISTER but barely move family
+AFFILIATION. The **descriptive layer is robust and stands without the
+Bayesian frame**; the affiliation inference does not.
+
 **Rounds 378-389 update (R363-R378, May 2026):** Twelve follow-up
 rounds calibrated and confirmed corpus-internal claims. (a) The
 R348/R362 9-suffix productive system DEFLATED to 1 TIER-1 unified

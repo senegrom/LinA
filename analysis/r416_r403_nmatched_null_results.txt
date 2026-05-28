@@ -1,0 +1,193 @@
+==============================================================================
+R416 -- R403 N-MATCHED + SUPPORT-MATCHED + WITHIN-CRETE NULL TEST
+==============================================================================
+
+Hardens the R403 claim that Thera/Crete share ~ZERO libation
+vocabulary (observed Jaccard 0.0272) against the R410 audit
+charge that it is a sample-size / hapax artifact + an
+uncontrolled clay-vs-stone register confound.
+
+  seed=416   iterations per null = 1000
+  token extraction: VERBATIM from r403_cretan_theran_cult_differential.py
+
+==============================================================================
+A.  OBSERVED MEASUREMENT (R403 reconstruction)
+------------------------------------------------------------------------------
+  Theran (THE) inscriptions      : 18
+  Cretan-peak (CRP) inscriptions : 84
+  N distinct THE syllabic tokens : 18
+  N distinct CRP syllabic tokens : 133
+  N shared tokens                : 4
+  Shared tokens                  : ['A-NE', 'KI', 'QE', 'TA']
+  OBSERVED Jaccard(THE, CRP)     : 0.0272
+  (R403 reported 0.0272 -> MATCH)
+
+  Theran support composition (raw):
+      9  'Clay vessel'
+      6  'Tablet'
+      1  'Stone object'
+      1  'Loom weight'
+      1  'Triton'
+  Theran support composition (3-class):
+      9  clay
+      6  tablet
+      3  other
+
+  Cretan-peak support composition (raw):
+     50  'Stone vessel'
+     12  'Tablet'
+     10  'Clay vessel'
+      4  'Metal object'
+      3  'Inked inscription'
+      2  'Stone object'
+      2  'clay vessel'
+      1  '4-sided bar'
+  Cretan-peak support composition (3-class):
+     60  other
+     12  clay
+     12  tablet
+
+==============================================================================
+B.  NULL 1 -- SIZE-MATCHED  (THE vs random 18-inscription CRP)
+------------------------------------------------------------------------------
+  Q: where does the THE-vs-FULL-CRP Jaccard sit relative to
+     THE-vs-(random 18 CRP)?  This isolates the effect of
+     comparing an 18-set to a 133-set (full CRP) vs an 18-set
+     to an 18-sized CRP draw.
+
+  Null-1 (THE vs random 18 CRP):
+    n=1000  min=0.0000  median=0.0182  mean=0.0164  max=0.0600  sd=0.0150
+    95% band (p2.5 - p97.5): [0.0000, 0.0465]   IQR (p25-p75): [0.0000, 0.0233]
+
+  OBSERVED (THE vs FULL CRP, n=84) = 0.0272
+    fraction of null <= observed : 0.791
+    fraction of null >= observed : 0.209
+    two-sided empirical p        : 0.418
+    observed inside 95% null band: True
+
+  Interpretation: when CRP is cut to THE's size, the Jaccard
+  RISES (smaller union, similar tiny intersection). The full-CRP
+  0.0272 is DEFLATED by CRP's large type count, not by genuine
+  exclusivity. The size-matched null is the fair yardstick.
+
+==============================================================================
+C.  NULL 2 -- SIZE + SUPPORT-MATCHED  (the register-confound control)
+------------------------------------------------------------------------------
+  Target Theran composition : {'tablet': 6, 'clay': 9, 'other': 3}
+  Achievable from CRP pool  : {'tablet': 6, 'clay': 9, 'other': 3}
+  CRP class pool sizes       : {'other': 60, 'clay': 12, 'tablet': 12}
+  Subsample size per draw    : 18
+
+  Null-2 (THE vs support-matched CRP):
+    n=1000  min=0.0000  median=0.0200  mean=0.0208  max=0.0638  sd=0.0137
+    95% band (p2.5 - p97.5): [0.0000, 0.0465]   IQR (p25-p75): [0.0167, 0.0312]
+
+  OBSERVED (THE vs FULL CRP)   = 0.0272
+    fraction of null <= observed : 0.739
+    fraction of null >= observed : 0.261
+    two-sided empirical p        : 0.522
+    observed inside 95% null band: True
+
+  Compare Null-2 (support-matched) vs Null-1 (size-only):
+    Null-1 median = 0.0182   Null-2 median = 0.0200
+  If the support-matched median is MUCH lower than the size-only
+  median, register (clay vs stone) drives the divergence even
+  WITHIN Crete -- i.e. the Thera/Crete gap is partly a clay-vs-
+  stone artifact, not a demic one.
+
+==============================================================================
+D.  NULL 3 -- WITHIN-CRETE SPLIT-HALF  *** DECISIVE BASELINE ***
+------------------------------------------------------------------------------
+  Jaccard between two random disjoint halves of CRP (~42 vs ~42).
+  This asks: do two Cretan halves -- SAME cult, SAME demic
+  origin -- already produce a low Jaccard purely because the
+  corpus is hapax-dominated? If so, 0.0272 is NOT a demic signal.
+
+  Null-3 (CRP half vs CRP half):
+    n=1000  min=0.0376  median=0.0827  mean=0.0842  max=0.1203  sd=0.0120
+    95% band (p2.5 - p97.5): [0.0602, 0.1053]   IQR (p25-p75): [0.0752, 0.0902]
+
+  OBSERVED Thera/Crete Jaccard = 0.0272
+    fraction of within-Crete halves <= 0.0272 : 0.000
+    fraction of within-Crete halves >= 0.0272 : 1.000
+    two-sided empirical p (vs within-Crete)   : 0.000
+
+  *** Note: split-half uses ~42 vs ~42 inscriptions, far larger
+  than THE's 18, so this is a CONSERVATIVE (high) baseline. The
+  18-vs-18 within-Crete test (Null-3b) is the size-fair version.
+
+==============================================================================
+E.  NULL 3b -- WITHIN-CRETE 18-vs-18  *** SIZE-FAIR DECISIVE TEST ***
+------------------------------------------------------------------------------
+  Jaccard between two DISJOINT random 18-inscription draws
+  from CRP. Both sides Cretan, both sides THE-sized. This is the
+  exact apples-to-apples analogue of the Thera(18)/Crete(18)
+  comparison -- the single most decisive number in this report.
+
+  Null-3b (CRP 18 vs CRP 18, disjoint):
+    n=1000  min=0.0000  median=0.0649  mean=0.0654  max=0.1864  sd=0.0280
+    95% band (p2.5 - p97.5): [0.0147, 0.1216]   IQR (p25-p75): [0.0469, 0.0833]
+  Null-3c (CRP 18 vs CRP 18, independent/overlap):
+    n=1000  min=0.0000  median=0.1694  mean=0.1824  max=0.5490  sd=0.0885
+    95% band (p2.5 - p97.5): [0.0545, 0.3900]   IQR (p25-p75): [0.1154, 0.2330]
+
+  OBSERVED Thera/Crete Jaccard (THE vs FULL CRP) = 0.0272
+
+  Against the 18-vs-18 DISJOINT within-Crete null:
+    fraction of within-Crete 18v18 <= 0.0272 : 0.080
+    fraction of within-Crete 18v18 >= 0.0272 : 0.920
+    two-sided empirical p                     : 0.160
+    observed inside 18v18 95% band            : True
+
+  KEY READOUT: if a large fraction of within-Crete 18-vs-18
+  draws fall AT OR BELOW 0.0272, then two same-culture Cretan
+  samples routinely look as lexically disjoint as Thera/Crete,
+  and the R403 'distinct cult system' claim is NOT supported by
+  the Jaccard number.
+
+==============================================================================
+F.  VERDICT
+------------------------------------------------------------------------------
+
+  Reference numbers:
+    Observed Thera/Crete Jaccard (THE vs full CRP) : 0.0272
+    Null-1  size-matched   median / 95% band : 0.0182 / [0.0000, 0.0465]
+    Null-2  support-matched median / 95% band : 0.0200 / [0.0000, 0.0465]
+    Null-3  within-Crete halves median / band : 0.0827 / [0.0602, 0.1053]
+    Null-3b within-Crete 18v18 median / band  : 0.0649 / [0.0147, 0.1216]
+
+  Decision criteria:
+    Observed BELOW within-Crete 18v18 2.5-pct floor? False
+    Observed INSIDE within-Crete 18v18 95% band?     True
+    >=5% of within-Crete 18v18 draws <= observed?    True  (frac=0.080)
+
+  VERDICT: R403 DOWNGRADED
+
+  Thera/Crete Jaccard falls INSIDE (or above the floor of) the within-Crete
+  18-vs-18 null band: two SAME-CULTURE Cretan samples routinely look as
+  lexically disjoint as Thera vs Crete. The 0.0272 is consistent with a
+  hapax-dominated small-sample artifact, NOT a demonstrated distinct cult
+  lexicon. The QUALITATIVE -(J)E morphological signal (A-JE, A-RE,
+  A-TA-NA-JE, A-RE-SA-NA absent from Crete) may still stand on its own, but
+  the Jaccard EXCLUSIVITY argument for a 'distinct cult system' is not
+  supported by this control.
+
+==============================================================================
+G.  BOTTOM LINE
+------------------------------------------------------------------------------
+
+  Observed Thera/Crete Jaccard = 0.0272 (4 shared tokens, all bare
+  monosyllables: ['A-NE', 'KI', 'QE', 'TA']). The decisive control is the
+  within-Crete 18-vs-18 split (Null-3b): median 0.0649, 95% band [0.0147,
+  0.1216], with 8.0% of same-culture Cretan draws scoring AT OR BELOW the
+  Thera/Crete value. Because the corpus is ~100% hapax, even two halves of
+  the SAME Cretan cult corpus share very few types, so a low Jaccard is the
+  EXPECTED behaviour of small hapax-rich samples and is NOT by itself
+  evidence of a distinct Theran cult lexicon. The honest reading: the R403
+  framing ('ZERO canonical libation tokens shared -> distinct cult system
+  CORROBORATED') OVERSOLD the Jaccard. VERDICT = R403 DOWNGRADED. The
+  independent qualitative finding -- the Theran -(J)E vocative forms are
+  genuinely absent from Crete -- is a separate, stronger line of evidence
+  and is untouched by this size/hapax critique.
+
+==============================================================================

@@ -1601,4 +1601,67 @@ logogram set (GRA, OLE, VIN, CYP, MA-RU, HIDE, VIR + NI).
 
 ---
 
-*Last updated: 2026-05-28 (Rounds 366-389; R345-R378 series)*
+---
+
+**Round 410-415 CRITICAL SELF-AUDIT and high-power re-analysis (R410-R415,
+May 2026).** A max-effort hostile-reviewer pass (R410) plus four new
+methods materially CORRECT the framing of several headline claims. This
+supplement is recorded as a CORRECTION, not a confirmation, and several
+prior statements in this document should be read in its light.
+
+**R410 red-team verdicts (8 headline claims):** (1) KU-RO=total —
+QUALIFIED: the reading is bedrock (mainstream, language-independent,
+48% of sections close EXACTLY) but the "15.8x null" headline is inflated;
+against a scale-aware null the signal is ~3.8-6.4x. (2) 3-stratum joint
+posterior 0.1416 — the value is driven by ANALYST-SET likelihood ratios
+and is a sub-15% event; Monte-Carlo "stability" tests resampling, not
+correctness. (3) R178 +60pp diagnostic — QUALIFIED: the threshold is
+Youden-tuned IN-SAMPLE and AUC=1.0 is an in-sample figure (a held-out
+test, R417, was overdue). (4) **The 16-event chain Fisher p=1.36e-42 is
+INFLATED** — it combines non-independent tests (shared matcher + shared
+Anatolia-Aegean stage, per R276's own caveats) with truncated round-number
+per-event p's and includes the event the threshold was tuned on; the
+program's own Brown correction (R326) already put the defensible value at
+~1e-14, and a fuller independence accounting pushes toward ~1e-4. This is
+the single most overclaimed result in the program; ABSTRACT/STATE lead
+with 1e-42 while FALSIFIERS concedes weaker. (5) TIER-1 translations —
+SHAKY beyond RU-KI-TO=Lyttos (triple-attested) and I-DA=Ida; R317 already
+downgraded the cult cognates. (6) Dual-function *301/*307/*306 — admin
+logogram reading SOUND, but the *306/*307 "cult" roles rest on 1-2 hapax
+and the "triple ligature" on one broken token; R412's network analysis
+independently confirms *301 is a genuine bridge (top-decile betweenness)
+while *307/*306 are NOT bridges. (7) Suffix calibration — SURVIVES; the
+genuine self-correction of R377 is the program's best epistemic moment.
+(8) H_AEG_CYCLADIC (Thera n=18) — SHAKY: "zero shared libation tokens"
+between an 18-token and 133-token corpus is partly a sample-size artifact;
+the n/support-matched null (R416) was overdue.
+
+**R411 information-theoretic typology** independently types LinA as
+ISOLATING-LEANING with weak affixation (no word-boundary entropy spike;
+Zipf/Heaps pass — unambiguously natural language; redundancy R=0.32 far
+above the random floor), corroborating the R338/R377 weak-inflection
+finding by a second method. **R413 libation slot grammar** formalizes the
+pericope as a rigid 7-slot template (100% coverage of 16 attested
+inscriptions; Sharruma the sole detachable interior slot). **R412
+co-occurrence network** confirms R353 register-separation (ZERO cult<->admin
+cross-edges) and R383 topic clusters (Rand 0.65) by independent methods.
+**R415 Bayesian re-synthesis** folds all R340-R409 evidence into the joint
+posterior and reaches the HONEST verdict: the 70-round block moves the
+headline tuple only 0.1416->0.1625 (independence-discounted), leaves the
+L2 family axis BYTE-FOR-BYTE UNCHANGED, and is driven almost entirely by
+one item (R403) that merely deepens an already-modal L1. The recent
+program is a DESCRIPTIVE/TYPOLOGICAL achievement (register architecture,
+administrative arithmetic, weak-inflection typology, Old-Palatial cult
+antiquity) that leaves family-AFFILIATION essentially where R311 left it.
+
+**Net correction:** the program's DESCRIPTIVE layer (KU-RO arithmetic,
+suffix calibration, slot grammar, network structure, RU-KI-TO=Lyttos,
+register architecture) is genuinely robust and stands WITHOUT the Bayesian
+frame. The substrate-AFFILIATION inference is a ~16%-posterior hypothesis
+by the program's own arithmetic and should not be presented in
+decisive-sounding language. The chain-composite headline should be the
+Brown-corrected ~1e-14 (or weaker), not 1e-42.
+
+---
+
+*Last updated: 2026-05-28 (Rounds 410-415; critical self-audit + high-power re-analysis; supersedes earlier headline framing of the chain-composite and AUC claims)*

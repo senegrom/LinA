@@ -1826,6 +1826,67 @@ NEW economic-geographic finding at the LinA lexical level. NI=fig
 as a TIER-1 logogram via bifurcation is a methodologically clean
 addition to the established commodity-logogram set.
 
+### 35.8 Critical Self-Audit and High-Power Re-analysis (R410-R415)
+
+A max-effort hostile-reviewer pass (R410) and four new high-power
+methods (R411-R415) materially CORRECT the framing of several headline
+claims. This section is recorded as a CORRECTION; where it conflicts
+with earlier confident framing elsewhere in this monograph, this
+section governs.
+
+**The chain-composite p=1.36e-42 is INFLATED (the single most
+overclaimed result).** Fisher's method requires independence; the 16
+events share a matcher and a common Anatolia-Aegean stage (conceded in
+R276's own caveats), the per-event p-values are truncated round numbers,
+and the set includes the very event the R178 threshold was tuned on. The
+project's own Brown correction (R326) already gives ~1e-14; a fuller
+independence accounting pushes toward ~1e-4. The Abstract and State
+documents should be read as superseded on this point: the defensible
+headline is the Brown-corrected value, and even that is contingent on the
+rho assumption.
+
+**R178's AUC=1.0 is in-sample.** The +60pp gap threshold was Youden-tuned
+on the same events it is evaluated on; AUC=1.0 demonstrates in-sample
+separability, not out-of-sample generalization (a held-out test was run
+in R417). **KU-RO=total is bedrock** (mainstream, language-independent;
+48% of sections close exactly) but the "15.8x null" headline overstates —
+a scale-aware null gives ~4-6x. **The 3-stratum joint posterior (~0.14,
+~0.16 after R415) is a sub-15% event driven by analyst-set likelihood
+ratios** — a structured subjective hypothesis, not a measured frequency.
+**The Theran H_AEG_CYCLADIC exclusivity** rests on n=18 with hapax-fraction
+1.0 and an uncontrolled clay-vs-stone register confound (tested in R416).
+The **dual-function "triple"** (*301/*307/*306) is downgraded: R412's
+network analysis confirms *301 as a genuine cross-register bridge
+(top-decile betweenness) but finds *307/*306 are NOT bridges, and their
+"cult" roles rest on 1-2 hapax tokens.
+
+**What the new methods add (descriptive, robust).** R411 information-
+theoretic typology independently types LinA as ISOLATING-LEANING with
+weak affixation (no word-boundary entropy spike; Zipf slope -0.67 R^2 0.84
+and Heaps beta 0.84 R^2 0.99 confirm natural language; inventory-normalized
+redundancy R=0.32, far above the random floor 0.14), corroborating the
+R338/R377 weak-inflection finding by a second, independent method. R413
+formalizes the libation pericope as a rigid 7-slot template generating
+100% of 16 attested inscriptions, with the Sharruma vocative the sole
+detachable interior slot and a descending 6-5-5-4-3 syllabic cadence
+(TIER-3). R412 confirms register-separation (zero cult<->admin
+co-occurrence edges) and the R383 topic clusters (Rand 0.65) by network
+methods. R415 folds all R340-R409 evidence into the joint posterior and
+reaches the honest verdict that the 70-round block moves the headline
+tuple only 0.1416->0.1625 and leaves the L2 family axis byte-for-byte
+unchanged.
+
+**Governing synthesis.** The program separates cleanly into two layers.
+The DESCRIPTIVE layer — administrative arithmetic (KU-RO), the productive-
+suffix calibration and its self-correction (R377), the RU-KI-TO=Lyttos
+triple-attestation, the register architecture, the slot grammar, the
+isolating typology — is genuinely robust and stands WITHOUT the Bayesian
+frame. The substrate-AFFILIATION inference is a ~16%-posterior hypothesis
+by the program's own arithmetic and must not be presented in decisive-
+sounding language. The deepest lesson of R410 is a methodological one
+about narrative hardening: error bars must not shrink as rhetoric grows,
+and analyst-set priors must not be presented as measured posteriors.
+
 ---
 
 
