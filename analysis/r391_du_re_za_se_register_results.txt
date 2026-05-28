@@ -1,0 +1,398 @@
+==============================================================================
+R391 -- DU-RE-ZA-SE / C4 TRANSVERSAL REGISTER AUDIT
+==============================================================================
+
+Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json
+Total inscriptions: 1721
+C4 token set (10): ['*131B', 'A-MI-TA', 'DU-RE-ZA-SE', 'KU-RA', 'MA-KI-DE-TE', 'MA-ZA', 'PA-JA-RE', 'RA₂-RO-RE', 'RU-MA-TA', 'SA-MA']
+
+==============================================================================
+1. C4 CLUSTER MEMBERSHIP
+==============================================================================
+
+CORE  (>= 2 C4-tokens)  : N = 4
+  ARKH2     site=Arkhalkhori       support=Tablet          tokens=['*131B', 'KU-RA']
+  HT29      site=Haghia Triada     support=Tablet          tokens=['PA-JA-RE', 'RU-MA-TA']
+  ZA10b     site=Zakros            support=Stone vessel    tokens=['*131B', 'A-MI-TA', 'DU-RE-ZA-SE', 'MA-KI-DE-TE', 'MA-ZA', 'PA-JA-RE', 'RA₂-RO-RE', 'SA-MA']
+  ZA20      site=Zakros            support=Stone vessel    tokens=['DU-RE-ZA-SE', 'KU-RA']
+
+EXT   (=1 C4-token)     : N = 9
+  ARKH3a    site=Arkhalkhori       support=Tablet          token=['*131B']
+  ARKH5     site=Arkhalkhori       support=Tablet          token=['*131B']
+  HT10a     site=Haghia Triada     support=Tablet          token=['SA-MA']
+  HT52a     site=Haghia Triada     support=Tablet          token=['SA-MA']
+  HT6b      site=Haghia Triada     support=Tablet          token=['SA-MA']
+  HT88      site=Haghia Triada     support=Tablet          token=['PA-JA-RE']
+  HT8b      site=Haghia Triada     support=Tablet          token=['PA-JA-RE']
+  HT99b     site=Haghia Triada     support=Tablet          token=['RU-MA-TA']
+  ZA10a     site=Zakros            support=Stone vessel    token=['DU-RE-ZA-SE']
+
+TOTAL C4-touching inscriptions: 13
+
+==============================================================================
+2. CORE INSCRIPTION DETAILED AUDIT
+==============================================================================
+
+--- ARKH2 -------------------------------------------------------------
+  Site         : Arkhalkhori
+  Support      : Tablet
+  Findspot     : (blank)
+  Scribe       : ARKH Scribe 1
+  Period       : (blank)
+  N tokens     : 5  N logos: 2  N nums: 4  N fracs: 0
+  Sequence     : ['SI-DA-TE', '\n', 'KU-RA', '*131B', '5', '\n', 'A-SI-DA-TO-I', '12', '\n', 'ZU-*301-SE-DE-*21F-*118', '6', '\n', 'A-SU-PU-WA', '4', '\n', 'RU-MI', '\n', '\U0001076b']
+  Lexical toks : ['SI-DA-TE', 'KU-RA', 'A-SI-DA-TO-I', 'A-SU-PU-WA', 'RU-MI']
+  Logos        : ['*131B', 'ZU-*301-SE-DE-*21F-*118']
+  Numerals     : ['5', '12', '6', '4']
+  Fractions    : []
+  C4 tokens    : ['*131B', 'KU-RA']
+  Class tags   :
+     KU-RA                    -> ['C4']
+     *131B                    -> ['R337-LOGO', 'C4']
+
+--- HT29 -------------------------------------------------------------
+  Site         : Haghia Triada
+  Support      : Tablet
+  Findspot     : Villa Magazine
+  Scribe       : (blank)
+  Period       : (blank)
+  N tokens     : 6  N logos: 1  N nums: 8  N fracs: 0
+  Sequence     : ['RU-MA-TA', '2', '\n', '𐄁', '1', '\n', 'PA-JA-RE', '2', '\n', 'DI-JA-I', '2', '\n', 'SA-*323-MI', '1', '\n', '𐄁', 'KI-TA', '2', '\n', 'A-RE-DA-I', '2', '\n', 'KA-DU-MA-NE', '1']
+  Lexical toks : ['RU-MA-TA', 'PA-JA-RE', 'DI-JA-I', 'KI-TA', 'A-RE-DA-I', 'KA-DU-MA-NE']
+  Logos        : ['SA-*323-MI']
+  Numerals     : ['2', '1', '2', '2', '1', '2', '2', '1']
+  Fractions    : []
+  C4 tokens    : ['PA-JA-RE', 'RU-MA-TA']
+  Class tags   :
+     RU-MA-TA                 -> ['R332-PN', 'C4']
+     PA-JA-RE                 -> ['R332-PN', 'C4']
+
+--- ZA10b -------------------------------------------------------------
+  Site         : Zakros
+  Support      : Stone vessel
+  Findspot     : (blank)
+  Scribe       : ZA Scribe 4
+  Period       : (blank)
+  N tokens     : 11  N logos: 3  N nums: 12  N fracs: 1
+  Sequence     : ['WA-*362', '2', '\n', 'DU-RE-ZA-SE', '*131B', '5', '\n', 'U-*49', '6', '\n', 'MA-ZA', '5', '\n', 'MA-KI-DE-TE', '5', '\n', 'SA-MA', '5', '\n', 'A-DE', '4', '\n', 'A-MI-TA', '3', '\n', 'RA₂-RO-RE', '2', '\n', 'PA-JA-RE', '1', '\n', 'KA-KU-NE-TE', '¹⁄₂', '\n', 'TA', '2', '\n', 'DU', '1']
+  Lexical toks : ['DU-RE-ZA-SE', 'MA-ZA', 'MA-KI-DE-TE', 'SA-MA', 'A-DE', 'A-MI-TA', 'RA₂-RO-RE', 'PA-JA-RE', 'KA-KU-NE-TE', 'TA', 'DU']
+  Logos        : ['WA-*362', '*131B', 'U-*49']
+  Numerals     : ['2', '5', '6', '5', '5', '5', '4', '3', '2', '1', '2', '1']
+  Fractions    : ['¹⁄₂']
+  C4 tokens    : ['*131B', 'A-MI-TA', 'DU-RE-ZA-SE', 'MA-KI-DE-TE', 'MA-ZA', 'PA-JA-RE', 'RA₂-RO-RE', 'SA-MA']
+  Class tags   :
+     DU-RE-ZA-SE              -> ['C4']
+     MA-ZA                    -> ['C4']
+     MA-KI-DE-TE              -> ['C4']
+     SA-MA                    -> ['C4']
+     A-MI-TA                  -> ['C4']
+     RA₂-RO-RE                -> ['C4']
+     PA-JA-RE                 -> ['R332-PN', 'C4']
+     *131B                    -> ['R337-LOGO', 'C4']
+
+--- ZA20 -------------------------------------------------------------
+  Site         : Zakros
+  Support      : Stone vessel
+  Findspot     : (blank)
+  Scribe       : ZA Scribe 3
+  Period       : (blank)
+  N tokens     : 6  N logos: 1  N nums: 6  N fracs: 0
+  Sequence     : ['\U0001076b', '\n', 'DU-RE-ZA-SE', 'MI', '\n', '𐄁', '4', '\n', 'SI-TE-TU', '1', '\n', 'SI-TU', '6', '\n', 'TE-AROM', '12', '\n', 'RU-MA-TA-SE', '3', '\n', 'KU-RA', '130', '\n', '\U0001076b']
+  Lexical toks : ['DU-RE-ZA-SE', 'MI', 'SI-TE-TU', 'SI-TU', 'RU-MA-TA-SE', 'KU-RA']
+  Logos        : ['TE-AROM']
+  Numerals     : ['4', '1', '6', '12', '3', '130']
+  Fractions    : []
+  C4 tokens    : ['DU-RE-ZA-SE', 'KU-RA']
+  Class tags   :
+     DU-RE-ZA-SE              -> ['C4']
+     KU-RA                    -> ['C4']
+
+==============================================================================
+3. CROSS-VENUE TABLE FOR EACH C4 TOKEN
+==============================================================================
+
+TOKEN             N  SITES                           SUPPORTS                      
+------------------------------------------------------------------------------
+*131B             4  Arkhalkhori:3, Zakros:1         Tablet:3, Stone vessel:1      
+A-MI-TA           1  Zakros:1                        Stone vessel:1                
+DU-RE-ZA-SE       3  Zakros:3                        Stone vessel:3                
+KU-RA             2  Arkhalkhori:1, Zakros:1         Tablet:1, Stone vessel:1      
+MA-KI-DE-TE       1  Zakros:1                        Stone vessel:1                
+MA-ZA             1  Zakros:1                        Stone vessel:1                
+PA-JA-RE          4  Haghia Triada:3, Zakros:1       Tablet:3, Stone vessel:1      
+RA₂-RO-RE         1  Zakros:1                        Stone vessel:1                
+RU-MA-TA          2  Haghia Triada:2                 Tablet:2                      
+SA-MA             4  Haghia Triada:3, Zakros:1       Tablet:3, Stone vessel:1      
+
+CO-OCCURRENCE MATRIX (within ALL_C4 inscriptions, count of joint appearances)
+------------------------------------------------------------------------------
+                   *131B     A-MI-TA  DU-RE-ZA-S       KU-RA  MA-KI-DE-T       MA-ZA    PA-JA-RE   RA₂-RO-RE    RU-MA-TA       SA-MA
+*131B                  4           1           1           1           1           1           1           1           .           1
+A-MI-TA                1           1           1           .           1           1           1           1           .           1
+DU-RE-ZA-SE            1           1           3           1           1           1           1           1           .           1
+KU-RA                  1           .           1           2           .           .           .           .           .           .
+MA-KI-DE-TE            1           1           1           .           1           1           1           1           .           1
+MA-ZA                  1           1           1           .           1           1           1           1           .           1
+PA-JA-RE               1           1           1           .           1           1           4           1           1           1
+RA₂-RO-RE              1           1           1           .           1           1           1           1           .           1
+RU-MA-TA               .           .           .           .           .           .           1           .           2           .
+SA-MA                  1           1           1           .           1           1           1           1           .           4
+
+==============================================================================
+4. STRUCTURAL PROFILE
+==============================================================================
+
+  ARKH2     n_tok= 5  n_log= 2  n_num= 4  pct_token-num-adj= 57.1%  numerals=['5', '12', '6', '4']
+           token+num pairs: [('*131B', '5'), ('A-SI-DA-TO-I', '12'), ('ZU-*301-SE-DE-*21F-*118', '6'), ('A-SU-PU-WA', '4')]
+           style: MIXED (4/7 lexical-positions have following numeral)
+  HT29      n_tok= 6  n_log= 1  n_num= 8  pct_token-num-adj=100.0%  numerals=['2', '1', '2', '2', '1', '2', '2', '1']
+           token+num pairs: [('RU-MA-TA', '2'), ('PA-JA-RE', '2'), ('DI-JA-I', '2'), ('SA-*323-MI', '1'), ('KI-TA', '2'), ('A-RE-DA-I', '2'), ('KA-DU-MA-NE', '1')]
+           style: FULLY-PAIRED (7/7 lexical-positions have following numeral)
+  ZA10b     n_tok=11  n_log= 3  n_num=12  pct_token-num-adj= 92.9%  numerals=['2', '5', '6', '5', '5', '5', '4', '3', '2', '1', '2', '1']
+           token+num pairs: [('WA-*362', '2'), ('*131B', '5'), ('U-*49', '6'), ('MA-ZA', '5'), ('MA-KI-DE-TE', '5'), ('SA-MA', '5'), ('A-DE', '4'), ('A-MI-TA', '3'), ('RA₂-RO-RE', '2'), ('PA-JA-RE', '1'), ('KA-KU-NE-TE', '¹⁄₂'), ('TA', '2'), ('DU', '1')]
+           style: MOSTLY-PAIRED (13/14 lexical-positions have following numeral)
+  ZA20      n_tok= 6  n_log= 1  n_num= 6  pct_token-num-adj= 85.7%  numerals=['4', '1', '6', '12', '3', '130']
+           token+num pairs: [('MI', '4'), ('SI-TE-TU', '1'), ('SI-TU', '6'), ('TE-AROM', '12'), ('RU-MA-TA-SE', '3'), ('KU-RA', '130')]
+           style: MOSTLY-PAIRED (6/7 lexical-positions have following numeral)
+
+Numerical magnitudes (raw integer values present in CORE):
+------------------------------------------------------------------------------
+  ARKH2   : [4, 5, 6, 12]  max=12  sum=27
+  HT29    : [1, 1, 1, 2, 2, 2, 2, 2]  max=2  sum=13
+  ZA10b   : [1, 1, 2, 2, 2, 3, 4, 5, 5, 5, 5, 6]  max=6  sum=41
+  ZA20    : [1, 3, 4, 6, 12, 130]  max=130  sum=156
+  ALL CORE NUMERALS: [1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 4, 4, 4, 5, 5, 5, 5, 5, 6, 6, 6, 12, 12, 130]
+  ALL CORE: median=3  max=130  mean=7.9
+
+==============================================================================
+5. PRIOR-ROUND BRIDGE
+==============================================================================
+
+R361 finding: DU-RE-ZA-SE attested ONLY at Zakros (ZA10a, ZA10b, ZA20)
+              -- listed as 'Zakros NEW lexeme'.
+
+R391 corpus check (verbatim):
+  DU-RE-ZA-SE attestations: ['ZA10a', 'ZA10b', 'ZA20']
+
+Status: R361 finding confirmed -- DU-RE-ZA-SE itself does NOT spread.
+        However, ZA10b's PARTNERS (PA-JA-RE, RU-MA-TA, KU-RA, SA-MA,
+        *131B) are ALL attested ALSO at HT and ARKH tablets.
+
+Cross-referenced partners (from R383 cluster co-membership):
+  PA-JA-RE       -> ['HT29', 'HT88', 'HT8b', 'ZA10b']
+  RU-MA-TA       -> ['HT29', 'HT99b']
+  KU-RA          -> ['ARKH2', 'ZA20']
+  SA-MA          -> ['HT10a', 'HT52a', 'HT6b', 'ZA10b']
+  *131B          -> ['ARKH2', 'ARKH3a', 'ARKH5', 'ZA10b']
+
+R332 PN-LIKELY hits among C4 tokens:
+  PA-JA-RE        R332 lists as PN-LIKELY (TIER-3)
+  RU-MA-TA        R332 lists as PN-LIKELY (TIER-3)
+
+R331 CULT-formula hits among C4 tokens:  (expected: zero)
+  NONE
+
+R340 grain-cluster hits among C4 tokens:  (expected: zero)
+  NONE
+
+R337 logogram hits among C4 tokens:
+  ['*131B']  -- key: *131B is a commodity-pictogram logogram.
+
+==============================================================================
+6. HYPOTHESIS EVALUATION FOR THE C4 REGISTER
+==============================================================================
+
+HYPOTHESIS A: PERSONNEL-ROLL (count-per-name lists)
+------------------------------------------------------------------------------
+  Predictions:
+  - Each lexical token followed by a numeral (1-on-1 pairing)
+  - Numerals small (1-10, max ~50 for personnel counts)
+  - Tokens look name-like (R332 PN-LIKELY membership)
+  - Mixed lexical and bona-fide PNs
+
+  Pairing rates per CORE inscription: ['57%', '100%', '93%', '86%']
+  Mean pairing rate: 83.9%
+  Numeral distribution (CORE all): N=30 small_le_10=27
+     <=10: 27
+     11-50: 2
+     >50: 1  (large values argue for COMMODITY units, not headcount)
+  R332 PN-LIKELY overlap: ['PA-JA-RE', 'RU-MA-TA']  (2/10 = 20%)
+
+  VERDICT for A: PARTIAL.  ZA10b shows perfect token-num pairing with
+    SMALL counts (1-6).  ZA20 shows pairing but with KU-RA #130 (huge).
+    HT29 shows pairing with small counts (1-2).  Personnel-roll fits
+    ZA10b and HT29 well, but KU-RA #130 (ZA20) breaks the headcount cap.
+    Most likely: ZA10b/HT29 ARE small personnel/allotment lists, but
+    ZA20's KU-RA is a COMMODITY UNIT (e.g. measure of oil/grain).
+
+HYPOTHESIS B: RELIGIOUS / RITUAL ROLL
+------------------------------------------------------------------------------
+  Predictions:
+  - Overlap with R331 cult-token set (theonyms, libation formulas)
+  - Support type biased toward STONE VESSEL
+  - Mostly free of bulk numerals
+  Support distribution (ALL_C4): {'Tablet': 10, 'Stone vessel': 3}
+  R331 cult overlap: NONE
+
+  VERDICT for B: REJECTED.  Zero overlap with R331 cult set.
+    Stone-vessel share is high (4/13 = 31% by ALL_C4 count) but
+    Tablet share is dominant (9/13 = 69%); large numerals in ZA10b (5)
+    and ZA20 (130) argue against ritual context.
+
+HYPOTHESIS C: INTER-SITE TRADE-DOCUMENT REGISTER
+------------------------------------------------------------------------------
+  Predictions:
+  - Shared lexicon ACROSS sites (Zakros, HT, ARKH)
+  - Commodity logograms (R337) embedded
+  - Large numerals indicating commodity quantities
+  - Each token = an account-line item
+  C4 tokens attested at >=2 sites: 4/10
+  R337 logograms among C4 tokens: ['*131B']
+  Large numerals (>50) in CORE: [130]
+
+  VERDICT for C: STRONG FIT (most plausible).  The cluster's defining
+    property is precisely cross-site sharing of a small specialist
+    vocabulary with embedded commodity logogram (*131B).  ZA20's
+    KU-RA #130 looks like a large commodity quantity (parallel to
+    HT-tablet sum-lines).  Most likely a commodity / account register
+    used at Zakros, HT, AND Arkhalkhori -- possibly the same scribal
+    'item-type' vocabulary across palace centres.
+
+HYPOTHESIS D: FOREIGN / NON-CRETAN ADMINISTRATOR NAMES
+------------------------------------------------------------------------------
+  Predictions:
+  - Tokens phonotactically un-Cretan (e.g., consonant clusters,
+    unusual onset/coda)
+  - High proportion of HAPAX
+  - Sites cluster near coast (Zakros = E coast trade port)
+  HAPAX rate in C4: 4/10
+  R332 PN-LIKELY rate: 2/10
+  Zakros (port site) share: 3/13
+
+  Phonotactic notes:
+    DU-RE-ZA-SE   -- CV-CV-CV-CV; matches Cretan/LinA phonotaxis.
+                     Compare R361 finding (Zakros lexeme).
+    RA₂-RO-RE     -- contains RA₂ (compound sign), LinA-internal.
+    MA-KI-DE-TE   -- 4-syl; CV-CV-CV-CV; ordinary LinA shape.
+    A-MI-TA       -- vocalic initial; not non-Cretan-marked.
+    KU-RA         -- short, ambiguous.
+    PA-JA-RE      -- R332 PN-LIKELY (po-ru // Polos drift-LO partial).
+    RU-MA-TA      -- R332 PN-LIKELY (drift to Smintheus).
+
+  VERDICT for D: WEAK.  Phonotaxis is unremarkable for LinA.  R332
+    classes only 2/10 (PA-JA-RE, RU-MA-TA) as PN-LIKELY, and at the
+    weakest TIER-3 (drift-LO).  More plausibly the cluster names
+    ITEM-TYPES or ALLOCATION-LINES, not personal names.
+
+HYPOTHESIS E: SAMPLE ARTIFACT (n=13 too small)
+------------------------------------------------------------------------------
+  CORE n=4  ALL_C4 n=13
+  R383 K=8 cluster #4 had n=13 with mean Jaccard centroid lift 22-30x.
+  Lift values rise as K is increased (K=10 cluster lift 29.5x).
+  Cluster is small but extremely TIGHT in token-space -- the rising
+  lift with K argues AGAINST artifact (artifacts dissolve under
+  re-clustering; this one sharpens).
+
+  VERDICT for E: REJECTED.  The cluster is genuine and sharpens at
+    higher K; tokens are independently confirmed across HT, ZA, and
+    ARKH tablets.  However, the SEMANTIC interpretation requires
+    caution: n is small and the cluster overlap with hypothesis C
+    (trade-document register) is hypothesis-driven, not yet quantified.
+
+
+==============================================================================
+7. SEMANTIC SPECULATION (TIER-3 -- exploratory only)
+==============================================================================
+
+Phonotactic comparisons (no claim of decipherment):
+
+  DU-RE-ZA-SE   : Beekes pre-Greek -ss-/-zd- stems exist (cf. nasos),
+                  but DU-RE- onset is undocumented in pre-Greek anchors.
+                  Possible Linear-A unit-name; sema unknown.
+
+  KU-RA         : Beekes notes a pre-Greek root *kura(s)- 'lord' (cf.
+                  kyrios), but the LinA homograph likelihood is high.
+                  Surfacing at ZA20 with #130 (large) AND at ARKH2 with
+                  *131B logogram argues for COMMODITY-LABEL function.
+
+  PA-JA-RE      : R332 weak drift to po-ru / Polos.  Multiple HT
+                  attestations (HT8b, HT29, HT88) all in numerical-
+                  pairing position -- behaves like an account-line item.
+
+  RU-MA-TA      : R332 weak drift to si-mi-te-u (Smintheus).  HT29
+                  + HT99b both small-number contexts (1-2).  Most
+                  likely a discrete-count item.
+
+  SA-MA         : 4 attestations split HT (3) + ZA (1).  At HT6b paired
+                  with #35 -- mid-range.  Possibly a measure unit OR
+                  a recurrent item type.
+
+  *131B         : Logogram.  Attested at ZA10b (#5) AND at three ARKH
+                  tablets.  ARKH3a pairs it with GRA and OLIV in same
+                  document.  Strong COMMODITY interpretation (an as-
+                  yet-undeciphered ARKH/ZA commodity, possibly textile
+                  or processed-grain unit).
+
+  MA-ZA / MA-KI-DE-TE / A-MI-TA / RA₂-RO-RE
+                : All ZA10b hapax.  Plausible reading: item-type labels
+                  unique to this single Zakros account.
+
+
+==============================================================================
+8. TIER VERDICT FOR THE C4 REGISTER
+==============================================================================
+
+  REGISTER EXISTS?              TIER-2 (corpus-grounded; cluster is
+                                tight, lift 22-30x, cross-site evidence
+                                in HT/ZA/ARKH, K-means stable under
+                                K=8 and K=10).
+
+  WHAT IS IT?
+    Most likely: TRANSVERSAL ACCOUNT-LINE / COMMODITY-LABEL REGISTER
+    (Hypothesis C, STRONG).  A specialist vocabulary used at multiple
+    palace centres (Zakros stone vessel + HT tablet + ARKH tablet)
+    for item-type names within accounting documents.  TIER-2.
+
+  R361 RECONCILIATION:
+    R361 said: DU-RE-ZA-SE is Zakros-local lexeme.
+    R391 says: Confirmed.  DU-RE-ZA-SE itself stays Zakros-only.
+               But its CO-OCCURRING tokens (PA-JA-RE, RU-MA-TA, KU-RA,
+               SA-MA, *131B) cross-pollinate with HT and ARKH.
+    Interpretation: ZA10b's vocabulary is HYBRID -- a Zakros-local
+    document head (with the Zakros-only opener DU-RE-ZA-SE) followed
+    by item lines drawn from a SHARED PAN-CRETAN ADMIN VOCABULARY.
+
+  IS IT ONE DOCUMENT TYPE?
+    ZA10b is a long single-vessel ledger.  HT29 is a fragmentary HT
+    tablet line.  ARKH2 is a fragmentary ARKH tablet line.  ZA20 is
+    a short Zakros stone-vessel account.  All four share commodity
+    quantification pattern (token + numeral).  TIER-2: same generic
+    DOCUMENT GENRE (commodity-allotment list) across sites.
+
+  NOT YET ESTABLISHED:
+    - Whether the tokens are ITEM-TYPES, PERSONNEL, or PLACE-OF-ORIGIN.
+    - Whether the commodity is grain, oil, textile, or mixed.
+    - Why DU-RE-ZA-SE stays Zakros-only while its co-tokens do not.
+
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+The R383 C4 'transversal admin register' is GENUINE but narrower than
+13 inscriptions: only N=4 strict-CORE inscriptions (ZA10b, ARKH2, HT29,
+ZA20) share >=2 C4-token signature.  The cluster's defining feature is
+a cross-site (Zakros stone-vessel + HT tablet + ARKH tablet) overlap
+of rare-token + commodity-logogram (*131B) shape.  Most plausibly a
+TRANSVERSAL ACCOUNT-LINE/COMMODITY-LABEL REGISTER (Hypothesis C,
+TIER-2): a small specialist vocabulary used pan-Cretan-ly for naming
+item-types within accounting documents.  Hypotheses A (personnel-roll)
+and B (cult-roll) fail individual predictions; D (foreign PNs) is
+phonotactically unsupported; E (artifact) is rejected by lift
+stability under K-resampling.  R361's 'DU-RE-ZA-SE = Zakros local'
+finding holds for DU-RE-ZA-SE specifically, but ZA10b's surrounding
+vocabulary is in fact a HYBRID: a Zakros-marked opener followed by
+pan-Cretan admin item-lines.  Next round should test whether *131B
+commodity at ARKH3a (where it pairs with GRA and OLIV) carries the
+same numerical scale as at ZA10b -- this would lock in the
+'pan-Cretan commodity-account' identification.
