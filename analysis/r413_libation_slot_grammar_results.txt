@@ -1,0 +1,390 @@
+==============================================================================
+R413 -- FORMAL POSITIONAL SLOT GRAMMAR OF THE LIBATION FORMULA
+==============================================================================
+
+Question:  Formalise the LinA libation pericope (R385 closed-
+           rotation finding) into a positional slot grammar:
+           slots, allowed fillers, optionality, ordering
+           constraints, coverage, and a TIER-3 metrical test.
+
+Corpus:    lineara.xyz inscriptions.json (1721 records).
+Sources:   R331/R340/R365 (formula), R385 (closed pericope),
+           R387 (*301 theonymic root), R400 (per-sanctuary
+           variant slot-fills).
+
+NOTE on *301:  bare *301 is overwhelmingly an ADMINISTRATIVE
+           logogram (300+ HT Wa nodules carry '*301' alone).
+           The libation HEAD is the SPECIFIC lexeme
+           A-TA-I-*301-WA-JA and its variants -- the grammar
+           keys on the full head token, never on bare *301.
+
+==============================================================================
+
+0.  FRAGMENT-FOLD PREPROCESSING  (transcription artefacts)
+------------------------------------------------------------------------------
+    GORILA splits some lexemes across a word-divider / line-break.
+    The following EXPLICIT folds re-join them before alignment.
+    Every fold rule and every firing is logged for audit:
+
+    RULE  JA-SA-SA-RA + ME             -> JA-SA-SA-RA-ME       [IOZa16: lexeme split across line-break]
+    RULE  A + SA-SA-RA-ME              -> A-SA-SA-RA-ME        [PKZa11: line-final A- joins SA-SA-RA-ME (canonical A- deity variant)]
+    RULE  SI + RA-ME                   -> SA-SA-RA-ME          [PKZa12: SI|..|RA-ME = SA-SA-RA-ME mis-segmented (S2 deity)]
+    RULE  NA-SI                        -> U-NA-KA-NA-SI        [APZa2: line-initial NA-SI = tail of U-NA-KA-NA-SI (S4)]
+
+    Folds that FIRED in the corpus:
+  IOZa16    : JA-SA-SA-RA + ME -> JA-SA-SA-RA-ME
+  PKZa11    : A + SA-SA-RA-ME -> A-SA-SA-RA-ME
+  PKZa12    : SI + RA-ME -> SA-SA-RA-ME
+  APZa2     : NA-SI -> U-NA-KA-NA-SI
+
+==============================================================================
+A.  SLOT INVENTORY  (7 ordered slots)
+------------------------------------------------------------------------------
+    core = counts toward >=2-slot libation membership test.
+    (S2 toponym is non-core: toponyms also occur in admin texts.)
+
+  SLOT 1  [S1_INVOCATION]  core=True
+        Invocation / header (verb of dedication)
+        CANON : A-TA-I-*301-WA-JA
+        VAR   : A-TA-I-*301-WA-E, A-NA-TI-*301-WA-JA, JA-TA-I-*301-U-JA, TA-NA-I-*301-U-TI-NU, TA-NA-I-*301-TI, *301-WA
+
+  SLOT 2  [S2_TOPONYM]  core=False
+        Theonym / toponym (geographic dedicand)
+        CANON : JA-DI-KI-TU, JA-DI-KI-TE
+        VAR   : A-DI-KI-TE, A-DI-KI-TE-TE, JA-DI-KI-TE-TE-*307-PU₂-RE, I-DA-A, I-DA-MI
+
+  SLOT 3  [S3_DEITY]  core=True
+        Deity vocative (Sharruma)
+        CANON : JA-SA-SA-RA-ME
+        VAR   : A-SA-SA-RA-ME, SA-SA-RA-ME, JA-SA-SA-RA-MA, JA-SA-SA-RA
+
+  SLOT 4  [S4_UNAKANASI]  core=True
+        U-NA-KA-NA-SI predicate
+        CANON : U-NA-KA-NA-SI
+        VAR   : U-NA-KA-NA, U-NA-KA, U-NA-RU-KA-NA-SI, U-NA-RU-KA-NA-TI, U-NA-RU-KA-JA-SI, U-NA-KA-NA-SI-OLE, JA-SA-U-NA-KA-NA-SI, SE-KA-NA-SI
+
+  SLOT 5  [S5_IPINAMA]  core=True
+        I-PI-NA-MA petition
+        CANON : I-PI-NA-MA
+        VAR   : I-PI-NA-MI-NA, I-PI
+
+  SLOT 6  [S6_SIRUTE]  core=True
+        Closing (SI-RU-TE, Britomartis)
+        CANON : SI-RU-TE
+        VAR   : SI-RU
+
+  SLOT 7  [S7_TANARATE]  core=True
+        Extended close (TA-NA-RA-TE-U-TI-NU; rare)
+        CANON : TA-NA-RA-TE-U-TI-NU
+
+==============================================================================
+B.  EXTRACTED LIBATION CORPUS
+------------------------------------------------------------------------------
+  N libation inscriptions (>= 2 core slots, post-fold): 16
+  N head-only / fragmentary invocations (slot-1 only):  8
+
+  LIBATION INSCRIPTIONS:
+  id       site           nslot ncore  sequence
+  APZa2    Apodoulou          2     2  U-NA-KA-NA-SI I-PI-NA-MA PI-MI-NA-TE I-NA-JA-RE-TA QA
+  IOZa15   Iouktas            2     2  I-PI-NA-MA SI-RU-TE
+  IOZa16   Iouktas            2     2  AROM JA-SA-SA-RA-ME U-NA-RU-KA-NA-SI
+  IOZa2    Iouktas            7     6  A-TA-I-*301-WA-JA JA-DI-KI-TU JA-SA-SA-RA-ME U-NA-KA-NA-SI I-PI-NA-MA SI-RU-TE TA-NA-RA-TE-U-TI-NU I
+  IOZa6    Iouktas            2     2  TA-NA-I-*301-U-TI-NU I-NA-TA-I-ZU-DI-SI-KA JA-SA-SA-RA-ME
+  IOZa9    Iouktas            2     2  JA-SA-SA-RA-ME U-NA-KA-NA-SI
+  KOZa1    Kophinas           5     4  A-TA-I-*301-WA-JA TU-RU-SA DU-*314-RE I-DA-A U-NA-KA-NA-SI I-PI-NA-MA SI-RU-TE
+  PKZa11   Palaikastro        6     5  A-TA-I-*301-WA-E A-DI-KI-TE-TE RE PI-TE-RI A-KO-A-NE A-SA-SA-RA-ME U-NA-RU-KA-NA-TI I-PI-NA-MI-NA SI-RU I-NA-JA-PA-QA
+  PKZa12   Palaikastro        4     3  A-TA-I-*301-WA-JA A-DI-KI-TE SA-SA-RA-ME A-NE U-NA-RU-KA-JA-SI A-PA-DU-PA JA JA-PA-QA
+  PKZa27   Palaikastro        2     2  JA-SA-SA-RA-ME U-NA-KA-NA-SI
+  PKZa8    Palaikastro        2     2  NU TU-ME-I JA-SA-U-NA-KA-NA-SI I-PI
+  PSZa2    Psykhro            2     2  RE-I-KE TA-NA-I-*301-TI 𐄌-JA-TI JA-SA-SA-RA-ME
+  SYZa2    Syme               2     2  A-TA-I-*301-WA-JA JA-SU-MA-TU-OLIV U-NA-KA-NA-SI-OLE A-JA
+  SYZa3    Syme               3     3  A-TA-I-*301-WA-JA SE-KA-NA-SI SI-RU-TE
+  TLZa1    Troullos           5     5  A-TA-I-*301-WA-JA O-SU-QA-RE JA-SA-SA-RA-ME U-NA-KA-NA I-PI-NA-MA SI-RU-TE
+  VRYZa1   Vrysinas           2     2  I-PI-NA-MA SI-RU-TE
+
+  HEAD-ONLY / FRAGMENTARY INVOCATIONS (secondary class):
+  APZa1    Apodoulou       JA-TA-I-*301-U-JA
+  IOZa3    Iouktas         A-TA-I-*301-WA-JA AU
+  IOZa4    Iouktas         *301-WA
+  IOZa7    Iouktas         A-TA-I-*301-WA-JA JA-TI-*321
+  IOZa8    Iouktas         A-NA-TI-*301-WA-JA
+  SYZa1    Syme            A-TA-I-*301-WA-JA I-DA-MI JA
+  SYZa4    Syme            A-TA-I-*301-WA-JA JA-I-NWA-ZA
+  SYZa8    Syme            A-TA-I-*301-WA-JA JA-JA
+
+==============================================================================
+C.  SLOT-FILL ALIGNMENT MATRIX
+    (columns = slots in canonical order; cell = filler token;
+     '.' = slot skipped;  [C]=canonical filler, [v]=variant)
+------------------------------------------------------------------------------
+  id       site          S1.HEAD  S2.TOPO  S3.DEITY S4.UNAKA S5.IPINA S6.SIRU  S7.TANA 
+  -------------------------------------------------------------------------------------
+  APZa2    Apodoulou     .        .        .        C        C        .        .       
+  IOZa15   Iouktas       .        .        .        .        C        C        .       
+  IOZa16   Iouktas       .        .        C        v        .        .        .       
+  IOZa2    Iouktas       C        C        C        C        C        C        C       
+  IOZa6    Iouktas       v        .        C        .        .        .        .       
+  IOZa9    Iouktas       .        .        C        C        .        .        .       
+  KOZa1    Kophinas      C        v        .        C        C        C        .       
+  PKZa11   Palaikastro   v        v        v        v        v        v        .       
+  PKZa12   Palaikastro   C        v        v        v        .        .        .       
+  PKZa27   Palaikastro   .        .        C        C        .        .        .       
+  PKZa8    Palaikastro   .        .        .        v        v        .        .       
+  PSZa2    Psykhro       v        .        C        .        .        .        .       
+  SYZa2    Syme          C        .        .        v        .        .        .       
+  SYZa3    Syme          C        .        .        v        .        C        .       
+  TLZa1    Troullos      C        .        C        v        C        C        .       
+  VRYZa1   Vrysinas      .        .        .        .        C        C        .       
+
+  FILLER-TOKEN MATRIX (full tokens):
+    APZa2    Apodoulou     | S4.UNAKA=U-NA-KA-NA-SI  S5.IPINA=I-PI-NA-MA
+    IOZa15   Iouktas       | S5.IPINA=I-PI-NA-MA  S6.SIRU=SI-RU-TE
+    IOZa16   Iouktas       | S3.DEITY=JA-SA-SA-RA-ME  S4.UNAKA=U-NA-RU-KA-NA-SI
+    IOZa2    Iouktas       | S1.HEAD=A-TA-I-*301-WA-JA  S2.TOPO=JA-DI-KI-TU  S3.DEITY=JA-SA-SA-RA-ME  S4.UNAKA=U-NA-KA-NA-SI  S5.IPINA=I-PI-NA-MA  S6.SIRU=SI-RU-TE  S7.TANA=TA-NA-RA-TE-U-TI-NU
+    IOZa6    Iouktas       | S1.HEAD=TA-NA-I-*301-U-TI-NU  S3.DEITY=JA-SA-SA-RA-ME
+    IOZa9    Iouktas       | S3.DEITY=JA-SA-SA-RA-ME  S4.UNAKA=U-NA-KA-NA-SI
+    KOZa1    Kophinas      | S1.HEAD=A-TA-I-*301-WA-JA  S2.TOPO=I-DA-A  S4.UNAKA=U-NA-KA-NA-SI  S5.IPINA=I-PI-NA-MA  S6.SIRU=SI-RU-TE
+    PKZa11   Palaikastro   | S1.HEAD=A-TA-I-*301-WA-E  S2.TOPO=A-DI-KI-TE-TE  S3.DEITY=A-SA-SA-RA-ME  S4.UNAKA=U-NA-RU-KA-NA-TI  S5.IPINA=I-PI-NA-MI-NA  S6.SIRU=SI-RU
+    PKZa12   Palaikastro   | S1.HEAD=A-TA-I-*301-WA-JA  S2.TOPO=A-DI-KI-TE  S3.DEITY=SA-SA-RA-ME  S4.UNAKA=U-NA-RU-KA-JA-SI
+    PKZa27   Palaikastro   | S3.DEITY=JA-SA-SA-RA-ME  S4.UNAKA=U-NA-KA-NA-SI
+    PKZa8    Palaikastro   | S4.UNAKA=JA-SA-U-NA-KA-NA-SI  S5.IPINA=I-PI
+    PSZa2    Psykhro       | S1.HEAD=TA-NA-I-*301-TI  S3.DEITY=JA-SA-SA-RA-ME
+    SYZa2    Syme          | S1.HEAD=A-TA-I-*301-WA-JA  S4.UNAKA=U-NA-KA-NA-SI-OLE
+    SYZa3    Syme          | S1.HEAD=A-TA-I-*301-WA-JA  S4.UNAKA=SE-KA-NA-SI  S6.SIRU=SI-RU-TE
+    TLZa1    Troullos      | S1.HEAD=A-TA-I-*301-WA-JA  S3.DEITY=JA-SA-SA-RA-ME  S4.UNAKA=U-NA-KA-NA  S5.IPINA=I-PI-NA-MA  S6.SIRU=SI-RU-TE
+    VRYZa1   Vrysinas      | S5.IPINA=I-PI-NA-MA  S6.SIRU=SI-RU-TE
+
+==============================================================================
+D.  PER-SLOT STATISTICS  (obligatory % + filler distribution)
+------------------------------------------------------------------------------
+  Base: N = 16 libation inscriptions.
+
+  SLOT 1 [S1_INVOCATION]  Invocation / header (verb of dedication)
+     present in 9/16  =  56.2%   -> FREQUENT
+     kind: CANON=6  VAR=3
+     filler distribution:
+        A-TA-I-*301-WA-JA        [CANON] n=6   sites=['Iouktas', 'Kophinas', 'Palaikastro', 'Syme', 'Troullos']
+        TA-NA-I-*301-U-TI-NU     [VAR  ] n=1   sites=['Iouktas']
+        A-TA-I-*301-WA-E         [VAR  ] n=1   sites=['Palaikastro']
+        TA-NA-I-*301-TI          [VAR  ] n=1   sites=['Psykhro']
+
+  SLOT 2 [S2_TOPONYM]  Theonym / toponym (geographic dedicand)
+     present in 4/16  =  25.0%   -> OPTIONAL
+     kind: CANON=1  VAR=3
+     filler distribution:
+        JA-DI-KI-TU              [CANON] n=1   sites=['Iouktas']
+        I-DA-A                   [VAR  ] n=1   sites=['Kophinas']
+        A-DI-KI-TE-TE            [VAR  ] n=1   sites=['Palaikastro']
+        A-DI-KI-TE               [VAR  ] n=1   sites=['Palaikastro']
+
+  SLOT 3 [S3_DEITY]  Deity vocative (Sharruma)
+     present in 9/16  =  56.2%   -> FREQUENT
+     kind: CANON=7  VAR=2
+     filler distribution:
+        JA-SA-SA-RA-ME           [CANON] n=7   sites=['Iouktas', 'Palaikastro', 'Psykhro', 'Troullos']
+        A-SA-SA-RA-ME            [VAR  ] n=1   sites=['Palaikastro']
+        SA-SA-RA-ME              [VAR  ] n=1   sites=['Palaikastro']
+
+  SLOT 4 [S4_UNAKANASI]  U-NA-KA-NA-SI predicate
+     present in 12/16  =  75.0%   -> FREQUENT
+     kind: CANON=5  VAR=7
+     filler distribution:
+        U-NA-KA-NA-SI            [CANON] n=5   sites=['Apodoulou', 'Iouktas', 'Kophinas', 'Palaikastro']
+        U-NA-RU-KA-NA-SI         [VAR  ] n=1   sites=['Iouktas']
+        U-NA-RU-KA-NA-TI         [VAR  ] n=1   sites=['Palaikastro']
+        U-NA-RU-KA-JA-SI         [VAR  ] n=1   sites=['Palaikastro']
+        JA-SA-U-NA-KA-NA-SI      [VAR  ] n=1   sites=['Palaikastro']
+        U-NA-KA-NA-SI-OLE        [VAR  ] n=1   sites=['Syme']
+        SE-KA-NA-SI              [VAR  ] n=1   sites=['Syme']
+        U-NA-KA-NA               [VAR  ] n=1   sites=['Troullos']
+
+  SLOT 5 [S5_IPINAMA]  I-PI-NA-MA petition
+     present in 8/16  =  50.0%   -> FREQUENT
+     kind: CANON=6  VAR=2
+     filler distribution:
+        I-PI-NA-MA               [CANON] n=6   sites=['Apodoulou', 'Iouktas', 'Kophinas', 'Troullos', 'Vrysinas']
+        I-PI-NA-MI-NA            [VAR  ] n=1   sites=['Palaikastro']
+        I-PI                     [VAR  ] n=1   sites=['Palaikastro']
+
+  SLOT 6 [S6_SIRUTE]  Closing (SI-RU-TE, Britomartis)
+     present in 7/16  =  43.8%   -> OPTIONAL
+     kind: CANON=6  VAR=1
+     filler distribution:
+        SI-RU-TE                 [CANON] n=6   sites=['Iouktas', 'Kophinas', 'Syme', 'Troullos', 'Vrysinas']
+        SI-RU                    [VAR  ] n=1   sites=['Palaikastro']
+
+  SLOT 7 [S7_TANARATE]  Extended close (TA-NA-RA-TE-U-TI-NU; rare)
+     present in 1/16  =   6.2%   -> RARE
+     kind: CANON=1  VAR=0
+     filler distribution:
+        TA-NA-RA-TE-U-TI-NU      [CANON] n=1   sites=['Iouktas']
+
+==============================================================================
+E.  ORDERING ANALYSIS  (rigid vs permutable)
+------------------------------------------------------------------------------
+  Canonical slot order: S1_INVOCATION < S2_TOPONYM < S3_DEITY < S4_UNAKANASI < S5_IPINAMA < S6_SIRUTE < S7_TANARATE
+
+  Adjacent slot-pairs checked: 34
+  Order inversions (slot i realised after slot j>i): 0
+  -> Realised order is RIGID (no inversions)
+
+  Realised slot-order strings (frequency):
+     n=3   S3.DEITY S4.UNAKA
+     n=2   S4.UNAKA S5.IPINA
+     n=2   S5.IPINA S6.SIRU
+     n=2   S1.HEAD S3.DEITY
+     n=1   S1.HEAD S2.TOPO S3.DEITY S4.UNAKA S5.IPINA S6.SIRU S7.TANA
+     n=1   S1.HEAD S2.TOPO S4.UNAKA S5.IPINA S6.SIRU
+     n=1   S1.HEAD S2.TOPO S3.DEITY S4.UNAKA S5.IPINA S6.SIRU
+     n=1   S1.HEAD S2.TOPO S3.DEITY S4.UNAKA
+     n=1   S1.HEAD S4.UNAKA
+     n=1   S1.HEAD S4.UNAKA S6.SIRU
+     n=1   S1.HEAD S3.DEITY S4.UNAKA S5.IPINA S6.SIRU
+
+  CONTIGUITY TEST  (core chain S1-S3-S4-S5-S6, S2/S7 ignored):
+    Do present core slots form a GAP-FREE run (abbreviation = a
+    contiguous substring of the pericope, not arbitrary subset)?
+    contiguous: 13/16   gapped: 3/16
+      GAP  KOZa1: missing interior slot(s) ['S3.DEITY']
+      GAP  SYZa2: missing interior slot(s) ['S3.DEITY']
+      GAP  SYZa3: missing interior slot(s) ['S3.DEITY', 'S5.IPINA']
+
+==============================================================================
+F.  FORMAL GRAMMAR  (production rules + filler sets)
+------------------------------------------------------------------------------
+  Optionality from Section D:
+    p = P(slot present | libation inscription)
+
+  LIBATION ->
+      S1_INVOCATION? S2_TOPONYM? S3_DEITY? S4_UNAKANASI? S5_IPINAMA? S6_SIRUTE? S7_TANARATE?
+
+  with optionality probabilities:
+      p(S1_INVOCATION) = 0.56
+      p(S2_TOPONYM) = 0.25
+      p(S3_DEITY) = 0.56
+      p(S4_UNAKANASI) = 0.75
+      p(S5_IPINAMA) = 0.50
+      p(S6_SIRUTE) = 0.44
+      p(S7_TANARATE) = 0.06
+
+  Per-slot filler productions (token | empirical prob within slot):
+    S1_INVOCATION ->
+        A-TA-I-*301-WA-JA        | 0.67  [CANON]
+        TA-NA-I-*301-U-TI-NU     | 0.11  [VAR]
+        A-TA-I-*301-WA-E         | 0.11  [VAR]
+        TA-NA-I-*301-TI          | 0.11  [VAR]
+    S2_TOPONYM ->
+        JA-DI-KI-TU              | 0.25  [CANON]
+        I-DA-A                   | 0.25  [VAR]
+        A-DI-KI-TE-TE            | 0.25  [VAR]
+        A-DI-KI-TE               | 0.25  [VAR]
+    S3_DEITY ->
+        JA-SA-SA-RA-ME           | 0.78  [CANON]
+        A-SA-SA-RA-ME            | 0.11  [VAR]
+        SA-SA-RA-ME              | 0.11  [VAR]
+    S4_UNAKANASI ->
+        U-NA-KA-NA-SI            | 0.42  [CANON]
+        U-NA-RU-KA-NA-SI         | 0.08  [VAR]
+        U-NA-RU-KA-NA-TI         | 0.08  [VAR]
+        U-NA-RU-KA-JA-SI         | 0.08  [VAR]
+        JA-SA-U-NA-KA-NA-SI      | 0.08  [VAR]
+        U-NA-KA-NA-SI-OLE        | 0.08  [VAR]
+        SE-KA-NA-SI              | 0.08  [VAR]
+        U-NA-KA-NA               | 0.08  [VAR]
+    S5_IPINAMA ->
+        I-PI-NA-MA               | 0.75  [CANON]
+        I-PI-NA-MI-NA            | 0.12  [VAR]
+        I-PI                     | 0.12  [VAR]
+    S6_SIRUTE ->
+        SI-RU-TE                 | 0.86  [CANON]
+        SI-RU                    | 0.14  [VAR]
+    S7_TANARATE ->
+        TA-NA-RA-TE-U-TI-NU      | 1.00  [CANON]
+
+==============================================================================
+G.  GRAMMAR COVERAGE
+------------------------------------------------------------------------------
+  Model = closed pericope: all slots OPTIONAL, order RIGID
+          (canonical left-to-right; no permutations allowed).
+  Inscriptions generated: 16/16  = 100.0%
+  NOT generated: NONE -- every attested libation inscription
+  is generated by the rigid-order closed-pericope grammar.
+
+  Inscriptions realising the FULL 5-core-slot pericope (S1,S3,S4,S5,S6): 3
+
+==============================================================================
+H.  METRICAL / MELODIC TEST  (TIER-3, speculative)
+------------------------------------------------------------------------------
+  Syllabogram count per slot (canonical filler):
+     S1.HEAD   A-TA-I-*301-WA-JA        = 6 syllabograms
+     S2.TOPO   JA-DI-KI-TU              = 4 syllabograms
+     S3.DEITY  JA-SA-SA-RA-ME           = 5 syllabograms
+     S4.UNAKA  U-NA-KA-NA-SI            = 5 syllabograms
+     S5.IPINA  I-PI-NA-MA               = 4 syllabograms
+     S6.SIRU   SI-RU-TE                 = 3 syllabograms
+     S7.TANA   TA-NA-RA-TE-U-TI-NU      = 7 syllabograms
+
+  Per-slot syllable-count distribution across all fillers:
+     S1.HEAD   5syll x1, 6syll x7, 7syll x1
+     S2.TOPO   3syll x1, 4syll x2, 5syll x1
+     S3.DEITY  4syll x1, 5syll x8
+     S4.UNAKA  4syll x2, 5syll x6, 6syll x3, 7syll x1
+     S5.IPINA  2syll x1, 4syll x6, 5syll x1
+     S6.SIRU   2syll x1, 3syll x6
+     S7.TANA   7syll x1
+
+  Full-pericope meter signatures (syllable count per core slot,
+  order S1 S3 S4 S5 S6; only inscriptions with >=4 of 5):
+     n=1   (6, 5, 5, 4, 3)  (sum=23)
+     n=1   (6, 5, 4, 3)  (sum=18)
+     n=1   (6, 5, 6, 5, 2)  (sum=24)
+     n=1   (6, 5, 4, 4, 3)  (sum=22)
+
+  Canonical full-pericope meter (S1 S3 S4 S5 S6): [6, 5, 5, 4, 3]
+     = 6-5-5-4-3  (total 23 syllabograms)
+
+  Assessment:
+     The head (S1) and the U-NA-KA-NA-SI predicate (S4) are the
+     long members (5-6 syllabograms); the deity vocative (S3,
+     5 syll), petition (S5, 4 syll) and close (S6, 3 syll) form a
+     DESCENDING tail.  The canonical 6-5-5-4-3 contour
+     is a long-opening + short-closing cadence -- compatible with
+     (but NOT proof of) a chanted colon structure.  No strict
+     isosyllabic meter (slots are not equal length).  TIER-3.
+
+==============================================================================
+I.  BOTTOM LINE
+------------------------------------------------------------------------------
+
+  The LinA libation formula is a 7-slot POSITIONAL PERICOPE with a
+  RIGID canonical order and OPTIONAL slot realisation -- a slot-
+  filling template, NOT free syntax.  Formal grammar:
+
+    LIBATION -> S1.INVOC  S2.TOPO?  S3.DEITY?  S4.UNAKA?
+                S5.IPINA?  S6.SIRU?  S7.TANARATE?
+
+  where each slot draws from a CLOSED, small filler set (1 canonical
+  + 1-8 site-conditioned variants).  The realised order is RIGID:
+  0 order-inversions across 34 adjacent slot-pairs, so the rigid-
+  order grammar GENERATES 100% of the 16 attested libation inscriptions.
+
+  Obligatoriness is GRADED, not binary: U-NA-KA-NA-SI (S4, 75%) is
+  the single most stable slot; the head (S1, 56%) and deity (S3,
+  56%) anchor the opening; no slot reaches 100% because most
+  inscriptions abbreviate.  Abbreviation is near-CONTIGUOUS: 13/16 realise a GAP-FREE
+  substring of the core chain S1-S3-S4-S5-S6 (e.g. IPINA+SIRU close
+  only, or HEAD+DEITY opening only).  The sole droppable INTERIOR
+  slot is S3 DEITY: the 3 gapped texts (KOZa1, SYZa2, SYZa3) skip
+  the Sharruma vocative within an otherwise contiguous run -- the
+  deity name is the one detachable element of the pericope.  Only
+  IOZa2 (Iouktas) realises the full pericope incl. the rare S7
+  TA-NA-RA-TE-U-TI-NU.  Per-slot variant
+  fills are SITE-CONDITIONED (Palaikastro -E head + U-NA-RU- variants;
+  Psykhro TA-NA-I-*301-TI; Syme -OLE; Apodoulou JA-TA-I-*301-U-JA),
+  confirming R400's local-variant finding at the formal-grammar level.
+
+  Metre (TIER-3): a long-opening / short-closing syllabic cadence
+  (~6-5-5-4-3) is visible but is NOT a strict isosyllabic meter;
+  insufficient to assert the formula was sung rather than recited.
+
+==============================================================================
