@@ -1,0 +1,278 @@
+==============================================================================
+R421 -- THE LINEAR-B VALUE-TRANSFER AUDIT  (THE PHONETIC FRONTIER)
+==============================================================================
+
+  Granting the LB phonetic values for the ~40-51 palaeographically shared
+  LA/LB signs (GORILA; Ventris-Chadwick 1956; Younger 2003; Salgarella 2020;
+  sign table verbatim from the program's own R321), do any NEW readable
+  substrate words emerge beyond the already-claimed set, under R317
+  strict-philology discipline and the R416 shuffled-lexicon null? Default
+  expectation: mostly NULL.
+
+  seed=421   null draws per length bucket=20000
+  corpus=inscriptions.json   reference lexicons: LB_GREEK=119, PREGREEK_BEEKES=36, AEGEAN_ONOM=22  (total 177 entries)
+
+==============================================================================
+A.  THE TRANSFER:  SHARED SIGN INVENTORY
+------------------------------------------------------------------------------
+  TRANSFER-SECURE signs (CONTINUITY; plain C/V slots) : 42
+    A DA DE DI DU E I JA JE KA KE KI KO KU MA ME MI MU NA NE NI NU O PA PI PO PU RA RE RI RO RU SA SE SI SU TA TE TI TO TU U
+
+  TRANSFER-UNCERTAIN signs (MODIFIED + Greek-specific  : 18
+    palatal RA2/TA2/PA3, labial PU2, affricate Z-, labiovelar Q-,
+    semivowel W-, complex JU/ZU/AU -- LB value is the DISPUTED part):
+    A2 AU JU PA3 PU2 QA QE QI RA2 RA3 TA2 WA WE WI ZA ZE ZO ZU
+
+  NON-SHARED signs (the LA-only A301-A329 syllabograms + the ~60 logograms)
+  carry NO agreed LB value and appear in the corpus as '*NNN' logogram codes
+  or Unicode-block glyphs; any token containing one is NOT readable under
+  the transfer and is classed PARTIAL.
+
+==============================================================================
+B.  TOKEN READABILITY CENSUS  (distinct syllabic tokens)
+------------------------------------------------------------------------------
+  Distinct syllabic tokens parsed              : 850
+    FULLY READABLE under the transfer          : 817  (96.1%)
+      - SECURE   (all signs transfer-secure)   : 604
+      - READABLE (all shared, >=1 uncertain)   : 213
+    PARTIALLY READABLE (>=1 non-shared sign)   : 33  (3.9%)
+
+  NOTE on the high readable fraction: the lineara.xyz transliteration
+  ALREADY encodes the transfer -- shared signs are written with LB values
+  and the LA-only A3xx signs are written as separate '*NNN' logogram codes,
+  which the parser excludes. So 'fully readable' here means 'contains no
+  *NNN / logogram sign', NOT 'every sign's value is epistemically secure'.
+  The TRANSFER-UNCERTAIN flag preserves the real uncertainty inside the
+  readable set.
+
+  Multi-sign readable tokens scored (>=2 signs) : 762
+  length distribution (syllables -> count): 2:279, 3:282, 4:134, 5:42, 6:15, 7:6, 8:2, 9:1, 16:1
+
+==============================================================================
+C.  R416 SHUFFLED-LEXICON NULL  *** THE KEY DISCIPLINE NUMBER ***
+------------------------------------------------------------------------------
+  P(a RANDOM same-length LA token, drawn from the empirical secure-sign
+  frequency distribution, matches SOMETHING in the combined 177-entry
+  reference lexicon). If this is high, a 'match' is worthless.
+
+   n_syl   P_null(LOOSE skeleton)    P_null(STRICT R317)
+       1                   0.0000                 0.0000
+       2                   0.3751                 0.0553
+       3                   0.1253                 0.0052
+       4                   0.0084                 0.0001
+       5                   0.0001                 0.0000
+       6                   0.0000                 0.0000
+       7                   0.0000                 0.0000
+       8                   0.0000                 0.0000
+
+  READOUT: a random 2-syllable LA token matches the lexicon 38% of the time
+  under the LOOSE consonant-skeleton matcher and 6% under STRICT R317. At 3
+  syllables: LOOSE 13%, STRICT 1%. The loose matcher is near-useless (almost
+  any short token 'matches' SOMETHING); STRICT sound-correspondence is what
+  makes a hit informative, and a hit only counts as evidence at lengths
+  where the STRICT null is small.
+
+  MULTIPLE-COMPARISON (Bonferroni) CORRECTION:
+  expected # of CHANCE strict hits across the WHOLE scored corpus =
+  (tokens of length n) x P_null_strict(n).  An isolated hit at a length
+  where >=1 chance hit is already EXPECTED is consistent with noise.
+     n_syl  #tokens  P_null_strict  E[chance hits]
+         2      279         0.0553           15.41
+         3      282         0.0052            1.45
+         4      134         0.0001            0.02
+         5       42         0.0000            0.00
+         6       15         0.0000            0.00
+         7        6         0.0000            0.00
+         8        2         0.0000            0.00
+
+==============================================================================
+D.  TIERED RESULTS  (all multi-sign readable tokens)
+------------------------------------------------------------------------------
+  TIER-1 = strict sound-law hit to a PROPER NAME (toponym/theonym -- the
+           only defensible reading category for an undeciphered substrate)
+           + >=3 syllables + secure signs + per-token strict-null < 0.05
+           + corpus-wide E[chance hits] < 1 at that length (Bonferroni).
+  TIER-2 = strict hit beating the per-token null but failing a TIER-1 gate
+           (len-2 / uncertain-dependent / COMMON-word not a name /
+           E[chance hits] >= 1 at that length).
+  TIER-3 = skeleton-only hit, or strict hit that does NOT beat the null.
+  NULL   = no reference hit at all.
+
+    TIER-1  : 2
+    TIER-2  : 7
+    TIER-3  : 168
+    NULL    : 585
+
+  --- TIER-1 tokens (2) ---
+    SU-KI-RI-TA      = /su-ki-ri-ta/  f=1 sites=['Phaistos'] [ALREADY CLAIMED]
+        strict-hit: LB_GREEK:su-ki-ri-ta  (Sybrita) <NAME>
+        strict-hit: AEGEAN_ONOM:su-ki-ri-ta  (Sybrita (LB su-ki-ri-ta)) <NAME>
+    SE-TO-I-JA       = /se-to-i-ja/  f=1 sites=['Prassa'] [ALREADY CLAIMED]
+        strict-hit: LB_GREEK:se-to-i-ja  (Setoija/Sitia) <NAME>
+        strict-hit: AEGEAN_ONOM:se-to-i-ja  (Setoija/Sitia (LB se-to-i-ja)) <NAME>
+
+  --- TIER-2 tokens (7; showing up to 30 by frequency) ---
+    PA-I-TO          = /pa-i-to/  f=2 n=3 nullS=0.005 {NAME} [CLAIMED]
+        strict-hit: LB_GREEK:pa-i-to  (Phaistos)
+    DA-MA-TE         = /da-ma-te/  f=1 n=3 nullS=0.005 {NAME}
+        strict-hit: AEGEAN_ONOM:da-ma-te  (Damater/Demeter (Greek; LB? da-ma-te debated))
+    MA-TE-RE         = /ma-te-re/  f=1 n=3 nullS=0.005 {common-word}
+        strict-hit: LB_GREEK:ma-te-re  (matrei 'to the Mother')
+    A-TA-NA          = /a-ta-na/  f=1 n=3 nullS=0.005 {NAME}
+        strict-hit: AEGEAN_ONOM:a-ta-na  (Athana (LB a-ta-na-po-ti-ni-ja))
+    A-KI-RO          = /a-ki-ro/  f=1 n=3 nullS=0.005 {common-word}
+        strict-hit: LB_GREEK:a-ke-ro  (angelos 'messenger')
+    DA-NA-TU         = /da-na-tu/  f=1 n=3 nullS=0.005 {common-word}
+        strict-hit: PREGREEK_BEEKES:ta-na-to  (thanatos?)
+    WI-NA-DU         = /wi-na-du/  f=1 n=3 nullS=0.005 {NAME} {unc-dep} [CLAIMED]
+        strict-hit: AEGEAN_ONOM:wi-na-to  (Inatos (LB wi-na-to))
+
+  --- NEW (non-claimed) TIER-1/TIER-2 readings: 5 ---
+    [TIER-2] DA-MA-TE       /da-ma-te/ f=1 -> AEGEAN_ONOM:da-ma-te (Damater/Demeter (Greek; LB? da-ma-te debated)) [NAME]
+    [TIER-2] MA-TE-RE       /ma-te-re/ f=1 -> LB_GREEK:ma-te-re (matrei 'to the Mother') [common-word]
+    [TIER-2] A-TA-NA        /a-ta-na/ f=1 -> AEGEAN_ONOM:a-ta-na (Athana (LB a-ta-na-po-ti-ni-ja)) [NAME]
+    [TIER-2] A-KI-RO        /a-ki-ro/ f=1 -> LB_GREEK:a-ke-ro (angelos 'messenger') [common-word]
+    [TIER-2] DA-NA-TU       /da-na-tu/ f=1 -> PREGREEK_BEEKES:ta-na-to (thanatos?) [common-word]
+
+==============================================================================
+E.  CROSS-CHECK OF THE EXISTING CLAIMED / TIER-1 SET
+------------------------------------------------------------------------------
+  Does the disciplined audit CONFIRM or DOWNGRADE each claim?
+  Grading (non-circular):
+    CONFIRMED       = in corpus + strict-match + secure signs + EITHER an
+                      INDEPENDENT LB-Greek tablet attestation of the name
+                      OR (>=3 syllables AND strict-null < 0.10).
+    HELD w/ CAVEAT  = strict-match but depends on a transfer-UNCERTAIN
+                      sign (the transferred value is itself disputed).
+    DOWNGRADED      = no independent attestation AND (len-2 with high null,
+                      or fails strict match, or absent from the corpus).
+  'indep-LB' below = the reading strict-matches a word in the Mycenaean
+  LB lexicon (independent of the Cretan gazetteer that sourced the claim).
+
+  KU-NI-SU       -> Knossos
+      claimed status   : CONFIRMED   basis: LB ko-no-so
+      in corpus        : True (freq=5)   reading=/ku-ni-su/   signs=SECURE
+      strict-match     : False   indep-LB-attest: False   uncertain-dependent: False
+      strict-null(n=3) : 0.005
+      >>> AUDIT VERDICT: DOWNGRADED (fails strict sound-correspondence to its referent)
+
+  PA-I-TO        -> Phaistos
+      claimed status   : CONFIRMED   basis: LB pa-i-to (direct equation)
+      in corpus        : True (freq=2)   reading=/pa-i-to/   signs=SECURE
+      strict-match     : True   indep-LB-attest: True   uncertain-dependent: False
+      strict-null(n=3) : 0.005
+      >>> AUDIT VERDICT: CONFIRMED (survives strict audit: independent LB attestation)
+
+  SU-KI-RI-TA    -> Sybrita
+      claimed status   : CONFIRMED   basis: LB su-ki-ri-ta (direct equation)
+      in corpus        : True (freq=1)   reading=/su-ki-ri-ta/   signs=SECURE
+      strict-match     : True   indep-LB-attest: True   uncertain-dependent: False
+      strict-null(n=4) : 0.000
+      >>> AUDIT VERDICT: CONFIRMED (survives strict audit: independent LB attestation)
+
+  WI-NA-DU       -> Inatos
+      claimed status   : CONFIRMED   basis: LB wi-na-to
+      in corpus        : True (freq=1)   reading=/wi-na-du/   signs=READABLE
+      strict-match     : True   indep-LB-attest: False   uncertain-dependent: True
+      strict-null(n=3) : 0.005
+      >>> AUDIT VERDICT: HELD w/ CAVEAT (strict match but depends on a transfer-UNCERTAIN sign)
+
+  I-DA           -> Mt Ida
+      claimed status   : CONFIRMED   basis: Faure; I-DA-MA-TE axes
+      in corpus        : True (freq=5)   reading=/i-da/   signs=SECURE
+      strict-match     : True   indep-LB-attest: False   uncertain-dependent: False
+      strict-null(n=2) : 0.055
+      >>> AUDIT VERDICT: DOWNGRADED (strict match but NO independent LB attestation and length-null too high: a chance hit is plausible)
+
+  DA-WA          -> Daos
+      claimed status   : CONFIRMED   basis: LB da-wo
+      in corpus        : True (freq=1)   reading=/da-wa/   signs=READABLE
+      strict-match     : False   indep-LB-attest: False   uncertain-dependent: True
+      strict-null(n=2) : 0.055
+      >>> AUDIT VERDICT: DOWNGRADED (fails strict sound-correspondence to its referent)
+
+  SE-TO-I-JA     -> Setoija/Sitia
+      claimed status   : CONFIRMED   basis: LB se-to-i-ja (direct equation)
+      in corpus        : True (freq=1)   reading=/se-to-i-ja/   signs=SECURE
+      strict-match     : True   indep-LB-attest: True   uncertain-dependent: False
+      strict-null(n=4) : 0.000
+      >>> AUDIT VERDICT: CONFIRMED (survives strict audit: independent LB attestation)
+
+  DI-KI-TE       -> Dikte
+      claimed status   : CONFIRMED   basis: Faure; libation starter
+      in corpus        : False (freq=0)   reading=/di-ki-te/   signs=SECURE
+      strict-match     : False   indep-LB-attest: False   uncertain-dependent: False
+      strict-null(n=3) : 0.005
+      >>> AUDIT VERDICT: DOWNGRADED (not attested as this token in the parsed corpus)
+
+  RU-KI-TO       -> Lyktos
+      claimed status   : TIER-1 anchor   basis: LB ru-ki-to (direct equation)
+      in corpus        : False (freq=0)   reading=/ru-ki-to/   signs=SECURE
+      strict-match     : True   indep-LB-attest: True   uncertain-dependent: False
+      strict-null(n=3) : 0.005
+      >>> AUDIT VERDICT: DOWNGRADED (not attested as this token in the parsed corpus)
+
+  JA-DI-KI-TE    -> ja-Dikte (to Dikte?)
+      claimed status   : TIER-1 anchor   basis: libation; DI-KI-TE+JA-
+      in corpus        : False (freq=0)   reading=/ja-di-ki-te/   signs=SECURE
+      strict-match     : False   indep-LB-attest: False   uncertain-dependent: False
+      strict-null(n=4) : 0.000
+      >>> AUDIT VERDICT: DOWNGRADED (not attested as this token in the parsed corpus)
+
+------------------------------------------------------------------------------
+  THE THREE NAMED ANCHORS (R421 brief):
+    RU-KI-TO    : in_corpus=False freq=0 strict=True uncertain-dep=False
+    I-DA        : in_corpus=True freq=5 strict=True uncertain-dep=False
+    JA-DI-KI-TE : in_corpus=False freq=0 strict=False uncertain-dep=False
+
+==============================================================================
+F.  BOTTOM LINE
+------------------------------------------------------------------------------
+
+  Of 850 distinct LA syllabic tokens, 817 are FULLY READABLE once the LB
+  values are granted for the shared signs (33 contain an LA-only or logogram
+  sign and are only PARTIALLY readable) -- but 'readable' is not
+  'meaningful'. The decisive discipline number is the R416 shuffled-lexicon
+  null: a random 2-syllable LA token already matches the 177-entry reference
+  lexicon 38% of the time under a loose consonant-skeleton matcher and 6%
+  even under strict R317 sound-correspondence; at 3 syllables the strict
+  null is 0.5%, and with ~282 three-syllable tokens that means ~1.5 strict
+  hits are EXPECTED BY CHANCE alone. So a bare skeleton match is worthless
+  and even an isolated strict 3-syllable hapax hit is within noise. Gating
+  on strict sound-laws + a PROPER-NAME requirement (the only defensible
+  reading category for an undeciphered substrate) + per-token null + a
+  Bonferroni expected-chance-hits<1 cut yields 2 TIER-1 and 7 TIER-2 tokens.
+  Of the 5 NEW (non-claimed) hits, 3 are matches to Greek COMMON words (e.g.
+  MA-TE-RE~matrei, A-KI-RO~angelos, DA-NA-TU~thanatos) that are almost
+  certainly chance skeleton coincidences -- LA is not Greek, so a LA token
+  'reading as' an inflected Greek noun is the textbook over-reach; 2 more
+  are cult/theonym forms the program ALREADY treats (A-TA-NA, DA-MA-TE); and
+  only 0 are genuinely fresh PROPER-NAME candidates (none). So the transfer
+  opens essentially NO new readable substrate vocabulary. On the EXISTING
+  anchors the audit is brutal: CONFIRMED = ['PA-I-TO', 'SE-TO-I-JA',
+  'SU-KI-RI-TA'] (each has a DIRECT independent Mycenaean-Greek place-name
+  attestation read with secure signs); HELD-w/-caveat = ['WI-NA-DU'] (strict
+  match but the reading leans on a transfer-UNCERTAIN sign); DOWNGRADED =
+  ['DA-WA', 'DI-KI-TE', 'I-DA', 'JA-DI-KI-TE', 'KU-NI-SU', 'RU-KI-TO'].
+  Critically, the parsed corpus shows RU-KI-TO, DI-KI-TE and JA-DI-KI-TE are
+  NOT attested as clean stand-alone tokens at all: RU-KI-TO is absent from
+  this edition entirely, and 'DI-KI-TE'/'JA-DI-KI-TE' exist only INSIDE
+  longer libation strings (JA-DI-KI-TE-TE-*307-PU2-RE, A-DI-KI-TE-TE) that
+  themselves contain an LA-only sign (*307) and an uncertain sign (PU2) --
+  so the tidy 'to Dikte' reading is an ANALYST SEGMENTATION of a
+  partly-unreadable cult formula, not an independent toponym attestation.
+  I-DA strict-matches Ida but is only 2 syllables where the strict null is
+  6% (near-chance) and leans on the I-DA-MA-TE compound. THE HONEST VERDICT:
+  granting the LB transfer, the phonetic frontier is REAL but EXHAUSTED --
+  it re-derives a small closed set of LB-attested Cretan place-names
+  (Phaistos, Sybrita, Setoija, +the externally-anchored Lyktos reading) and
+  delivers NO defensible NEW substrate words that beat the within-corpus
+  null under strict philology. Even RU-KI-TO and I-DA, the two readings R410
+  treated as least shaky, are weaker than advertised once corpus attestation
+  and length-null are demanded. A rigorous NULL is the correct, publishable
+  result here -- the disciplined audit refuses to manufacture readings the
+  data do not support.
+
+==============================================================================
+END R421
+==============================================================================
