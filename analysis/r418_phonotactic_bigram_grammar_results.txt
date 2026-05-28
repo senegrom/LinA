@@ -1,0 +1,254 @@
+==============================================================================
+R418 -- PHONOTACTIC CONSTRAINT GRAMMAR OF LINEAR A
+==============================================================================
+
+Method: extract the ADMITTED-vs-FORBIDDEN within-token sign-bigram
+inventory (the discrete combinatorial / phonotactic grammar) with no
+phonetic values, no vocabulary, no glosses.  A natural language has
+STRUCTURED GAPS -- adjacencies that SHOULD occur under free combination
+but are categorically absent; a free code does not.  The decisive test
+is a WITHIN-DATA shuffled null (same unigram freqs, randomised order):
+does LinA have MORE high-expected structural gaps than its own letter
+frequencies force?  (R416 baseline discipline.)  Stdlib only.
+
+------------------------------------------------------------------------------
+0. CORPUS BASIS
+------------------------------------------------------------------------------
+  inscriptions.json records              : 1721
+  TOKEN occurrences (syllabic words)     : 2236
+  ... of which >=2 signs (have bigrams)  : 1106
+  distinct signs (LinA inventory)        : 67
+  ordered SIGN x SIGN matrix cells       : 4489
+  within-token adjacency tokens (bigram occ) : 2133
+  DISTINCT within-token bigram types     : 876
+  expected-count threshold for 'high-exp': E >= 3.0
+  shuffled-null replicates               : 1000
+
+------------------------------------------------------------------------------
+1. ADMITTED BIGRAM INVENTORY  (count >= 1)
+------------------------------------------------------------------------------
+  observed (admitted) ordered bigram TYPES : 876
+  of 67x67 = 4489 possible ordered cells => matrix fill = 19.5%
+  bigram types seen exactly once (hapax)   : 468 (53.4% of observed types)
+
+  Top 25 ADMITTED bigrams by frequency:
+    bigram        count
+    KU-RO            39
+    SA-RA₂           21
+    SA-RA            21
+    TA-NA            19
+    JA-SA            18
+    KI-RO            17
+    A-DU             17
+    A-TA             17
+    SA-SA            16
+    TA-I             16
+    KU-PA₃           14
+    WA-JA            14
+    NA-SI            14
+    KA-NA            13
+    *301-WA          13
+    RA-ME            13
+    U-NA             13
+    I-DA             13
+    DI-NA            12
+    DA-RE            12
+    I-*301           12
+    MI-NA            11
+    I-PI             11
+    A-RA             10
+    KU-PA            10
+
+------------------------------------------------------------------------------
+2. STRUCTURAL GAPS  (FORBIDDEN: high-expected, ZERO observed)
+------------------------------------------------------------------------------
+  A structural gap = ordered pair (a,b) with observed count 0 whose
+  independence-expected count  E = p(a)*p(b)*N_pairs  is >= 3.0.
+  These are pairs that SHOULD recur if signs combined freely but DON'T.
+
+  HIGH-EXPECTED ordered pairs (E >= 3.0)   : 64
+  ... of which are STRUCTURAL GAPS (0 obs)   : 18
+  STRUCTURAL-GAP RATE                        : 0.2812 (28.1% of high-expected pairs are forbidden)
+
+  Top 20 FORBIDDEN high-expected sign-pairs (highest expected, 0 seen):
+    forbidden     E[count]   note
+    A-A               4.70   self-pair
+    JA-A              4.36   
+    KU-A              3.89   
+    I-A               3.89   
+    SA-A              3.89   
+    JA-NA             3.73   
+    TA-A              3.68   
+    KU-JA             3.61   
+    NA-KU             3.33   
+    NA-SA             3.33   
+    DA-JA             3.30   
+    KU-I              3.23   
+    KU-SA             3.23   
+    I-I               3.23   self-pair
+    SA-KU             3.23   
+    MA-A              3.12   
+    KI-A              3.06   
+    TA-KU             3.05   
+
+------------------------------------------------------------------------------
+3. POSITION-CONDITIONED PHONOTACTICS
+------------------------------------------------------------------------------
+  Within-token adjacencies bucketed by position of the adjacency:
+    INITIAL = token's first  adjacency (sign1->sign2)
+    MEDIAL  = interior adjacencies
+    FINAL   = token's last   adjacency (signN-1->signN)
+  (A 2-sign token's single adjacency is both initial and final.)
+
+  INITIAL:  1106 occ,  526 distinct types
+  MEDIAL :   414 occ,  254 distinct types
+  FINAL  :  1106 occ,  568 distinct types
+
+  bigrams attested ONLY token-initially (never medial/final): 149
+  bigrams attested ONLY token-finally   (never medial/initial): 194
+  -> position-specific admission = a positional phonotactic constraint
+     (an adjacency legal at one token edge but not the other).
+
+  Top 10 INITIAL-position bigrams:
+    KU-RO           37
+    SA-RA₂          20
+    JA-SA           18
+    A-TA            17
+    KI-RO           16
+    A-DU            14
+    KU-PA₃          13
+    U-NA            12
+    I-DA            11
+    A-RA            10
+
+  Top 10 FINAL-position bigrams:
+    KU-RO           39
+    SA-RA₂          21
+    KI-RO           17
+    NA-SI           13
+    WA-JA           13
+    RA-ME           12
+    DA-RE           11
+    A-DU            10
+    PA₃-NU           8
+    I-RA₂            8
+
+------------------------------------------------------------------------------
+4. NATURAL-LANGUAGE TEST -- structural-gap rate vs SHUFFLED NULL
+------------------------------------------------------------------------------
+  Null: pool all signs in >=2-sign tokens, SHUFFLE, re-deal into tokens
+  of the SAME lengths, recompute within-token bigrams, measure the gap
+  rate against the SAME high-expected reference set.  This preserves the
+  exact unigram frequencies and the per-token slot counts; it destroys
+  only WHICH sign sits next to WHICH.  If LinA's observed gap rate sits
+  ABOVE the null band, LinA forbids MORE adjacencies than its letter
+  frequencies alone force -> a genuine combinatorial phonotactic grammar.
+
+  observed structural-gap rate          : 0.2812
+  shuffled-null mean +- sd              : 0.0315 +- 0.0218
+  shuffled-null 95% band [2.5%,97.5%]   : [0.0000, 0.0781]
+  shuffled-null min / max               : 0.0000 / 0.1094
+  observed vs null  z-score             : +11.45
+  one-sided p (null >= observed)        : 0.0010
+
+  VERDICT: observed gap rate is ABOVE the null 95% band and the
+  upper-tail p < 0.05 -> SIGNIFICANT excess of forbidden adjacencies.
+  LinA has a STRUCTURED PHONOTACTIC GRAMMAR beyond unigram frequency.
+
+  NOTE (R416 discipline): the RAW gap count is NOT itself evidence --
+  rare signs trivially miss some neighbours by chance, and the shuffled
+  null already contains exactly that chance effect.  Only the EXCESS
+  over the null counts as grammar.
+
+------------------------------------------------------------------------------
+5. VOWEL / CONSONANT-CLASS STRUCTURE  (agreed AB sign values)
+------------------------------------------------------------------------------
+  Using the agreed AB syllabary values (la_core_phonotactic_signature
+  SYLLABLE_MAP).  Signs without an agreed value (e.g. *301) are excluded
+  from THIS section only; Secs 1-4 are value-agnostic.
+
+  inventory signs with an agreed AB value : 56 / 67
+  vowel buckets present (a/e/i/o/u)        : a:1355, e:423, i:752, o:133, u:516
+
+  VOWEL-HARMONY TEST
+  ------------------
+  Among within-token adjacencies where BOTH signs carry an agreed vowel,
+  fraction whose vowels MATCH (a-a / e-e / ...).  A Turkic-style vowel
+  harmony would push this WELL ABOVE the order-randomised null.
+
+  adjacencies with both vowels known      : 2048
+  observed vowel-MATCH rate               : 0.2798
+  shuffled-null mean +- sd                : 0.2834 +- 0.0095
+  shuffled-null 95% band                  : [0.2649, 0.3023]
+  observed vs null z                      : -0.38
+  one-sided p (null >= obs, harmony)      : 0.6424
+  one-sided p (null <= obs, DISharmony)   : 0.3596
+
+  -> NO vowel harmony or anti-harmony: the vowel-match rate is
+     WITHIN the order-randomised null band.  Adjacent-sign vowels
+     combine as their frequencies predict; no harmony constraint.
+
+  CONSONANT-CLASS CO-OCCURRENCE (onset C of sign a -> onset C of sign b)
+  --------------------------------------------------------------------
+  Top 15 ordered onset-consonant adjacencies (pure-vowel signs excluded):
+    c1->c2      count
+    k->r          105
+    s->r           76
+    d->r           50
+    t->n           44
+    r->t           43
+    n->t           40
+    k->p           36
+    k->n           36
+    r->m           33
+    p->n           31
+    d->n           29
+    d->k           29
+    m->t           28
+    j->s           28
+    m->r           26
+
+  same-consonant adjacencies (c->c)       : 112 / 1638 = 6.8%
+
+==============================================================================
+6. VERDICT -- DOES LINA HAVE A STRUCTURED PHONOTACTIC GRAMMAR?
+==============================================================================
+
+  (a) Matrix sparsity: only 19.5% of the 67x67 ordered cells are filled.  Sparsity ALONE
+      is not grammar (a small corpus is sparse by accident), which is
+      exactly why the shuffled null is the arbiter.
+  (b) Structural-gap rate 0.281 vs shuffled-null [0.000,0.078] (z=+11.45, p=0.001):
+      SIGNIFICANT excess of forbidden adjacencies -> a real combinatorial
+      phonotactic grammar beyond unigram frequency.
+  (c) Vowel harmony: tested -- see Sec.5 verdict.
+
+  Relationship to R411: R411 typed LinA isolating-leaning from ENTROPY.
+  This round asked the orthogonal question -- is the redundancy carried
+  by CATEGORICAL adjacency bans (a discrete grammar) or merely by graded
+  frequency preferences?  The shuffled-null result above answers that
+  directly and is the load-bearing finding of R418.
+
+==============================================================================
+7. BOTTOM LINE
+==============================================================================
+
+  Linear A's within-token sign adjacency is governed by a DISCRETE
+  PHONOTACTIC GRAMMAR.  Of 64 ordered sign-pairs that SHOULD
+  recur under free combination (expected >= 3.0), 18 are categorically
+  ABSENT -- a structural-gap rate of 28.1%, SIGNIFICANTLY
+  above the order-randomised null (3.2% +- 2.2%, z=+11.45, p=0.001).
+  That excess of FORBIDDEN adjacencies is the fingerprint of a real
+  combinatorial sound-pattern, not a free code: it is structure that
+  unigram frequency alone cannot produce.  This SHARPENS R411's
+  entropy verdict: LinA's redundancy is (at least partly) categorical
+  -- there are adjacencies the language simply does not allow --
+  which is what a natural-language phonotactics looks like and what a
+  random/heraldic code does not.
+
+  Vowel harmony: observed match rate 0.280; the order-
+  randomised null verdict is reported in Sec.5 (NOT claimed unless it
+  beats the null).
+
+==============================================================================
+END R418
+==============================================================================
