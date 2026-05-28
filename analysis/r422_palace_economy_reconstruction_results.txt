@@ -1,0 +1,324 @@
+==============================================================================
+R422 -- QUANTITATIVE PALACE-ECONOMY RECONSTRUCTION (Linear A archives)
+==============================================================================
+
+Corpus: data/lineara.xyz/inscriptions.json  (1721 inscriptions)
+Commodity (logogram->numeral) entries extracted: 499
+Distinct commodity classes counted: 11
+
+METHOD: each commodity ideogram (GRA, OLE, OLIV, VIN, NI/FIC, VIR,
+  CYP/AROM, HIDE, TELA/*164, livestock *21-*23/BOS/OVIS/CAP/SUS, *30x) is
+  read together with the numeral run immediately following it (integer +
+  trailing fraction sign(s)).  Subtype suffixes (OLE+U, GRA+L4, CYP+E ...)
+  roll up to the base commodity.  Totals are in RECORDED UNITS.
+
+  >>> UNIT CAVEAT: the absolute value of one recorded LinA unit is UNKNOWN
+      (the fraction system is only partly pinned, cf. R419; there is no
+      bilingual).  RECORDED UNITS are the primary quantity.  Litre/kg
+      ranges below are an ANALOGY to conventional Linear B metrology
+      (Ventris-Chadwick / Palaima) and are NOT a Linear A result.
+
+  LinB-analogy major units used (literature range):
+    dry (GRA / *30x / OLIV-as-dry): 96-120 L per unit
+    liquid (OLE / VIN):             28.8-36 L per unit
+
+==============================================================================
+1.  CORPUS-WIDE PER-COMMODITY RECORDED TOTALS (all sites)
+==============================================================================
+
+Commodity class                rec.units  entries  mean/entry
+------------------------------------------------------------------------------
+GRA (grain/wheat)               5,054.61       89        56.8
+HIDE (hides)                       2,446       11       222.4
+VIR (personnel)                 1,521.12       34        44.7
+OLE (oil)                         724.78      105         6.9
+OTHER (*30x commodity)            577.28       56        10.3
+VIN (wine)                        511.51       36        14.2
+FIG (NI/FIC fig)                  391.71       51         7.7
+OLIV (olives)                     326.12       22        14.8
+LIVESTOCK                         281.12       32         8.8
+CYP (Cyperus/aromatic)            142.14       60         2.4
+TELA (textile)                         4        3         1.3
+------------------------------------------------------------------------------
+TOTAL (all commodities)        11,980.40      499
+
+Commodity entries with NO numeral (class markers / broken): 185
+    VIN (wine)                   26
+    CYP (Cyperus/aromatic)       24
+    FIG (NI/FIC fig)             24
+    OTHER (*30x commodity)       21
+    OLE (oil)                    21
+    VIR (personnel)              20
+    GRA (grain/wheat)            19
+    TELA (textile)               13
+    LIVESTOCK                    11
+    HIDE (hides)                 3
+    OLIV (olives)                2
+    AROM (aromatic/spice)        1
+Commodity entries lost to damage marker (U+1076B): 7
+    CYP (Cyperus/aromatic)       2
+    OLE (oil)                    2
+    OTHER (*30x commodity)       1
+    HIDE (hides)                 1
+    FIG (NI/FIC fig)             1
+
+==============================================================================
+2.  HAGIA TRIADA (HT) PER-COMMODITY RECORDED TOTALS
+    (HT = dominant archive; LinB-analogy volume range shown, flagged)
+==============================================================================
+
+Commodity class              HT rec.units  entries   LinB-analogy volume (L) [flag]
+------------------------------------------------------------------------------
+GRA (grain/wheat)                4,598.36       64   441,443-551,804 L (dry)       
+VIR (personnel)                  1,052.12       22   1,052.12 persons (count)      
+OLE (oil)                          447.46       83   12,887-16,109 L (liq)         
+OTHER (*30x commodity)             526.33       41   50,528-63,160 L (dry)         
+VIN (wine)                         201.85       21   5,813-7,266 L (liq)           
+FIG (NI/FIC fig)                   314.38       32   (unit n/a)                    
+OLIV (olives)                      266.67       15   25,600-32,000 L (dry)         
+LIVESTOCK                           74.12        9   74.12 head (count)            
+CYP (Cyperus/aromatic)              70.67       13   (unit n/a)                    
+TELA (textile)                          4        3   (unit n/a)                    
+------------------------------------------------------------------------------
+HT TOTAL (recorded units)        7,555.97
+
+HT staple headline (ANALOGY-DEPENDENT -- see unit caveat):
+  GRA grain : 4,598.36 recorded units
+            ~ 441,443-551,804 L  (~339.9-424.9 tonnes wheat)
+  OLE oil   : 447.46 recorded units
+            ~ 12,887-16,109 L
+
+==============================================================================
+3.  ECONOMIC COMMODITY-MIX PROFILE PER CENTRE
+    (% of a centre's TOTAL recorded units, by commodity class)
+    NB: mixes count units across DIFFERENT physical measures, so this is a
+    book-keeping-volume profile, not a value/calorie profile.
+==============================================================================
+
+--- HT  (total recorded units = 7,555.97) ---
+    GRA (grain/wheat)             4,598.36   60.9%  ####################
+    VIR (personnel)               1,052.12   13.9%  #####
+    OTHER (*30x commodity)          526.33    7.0%  ##
+    OLE (oil)                       447.46    5.9%  ##
+    FIG (NI/FIC fig)                314.38    4.2%  #
+    OLIV (olives)                   266.67    3.5%  #
+    VIN (wine)                      201.85    2.7%  #
+    LIVESTOCK                        74.12    1.0%  
+    CYP (Cyperus/aromatic)           70.67    0.9%  
+    TELA (textile)                       4    0.1%  
+
+--- KH  (total recorded units = 555.22) ---
+    VIR (personnel)                    244   43.9%  ###############
+    GRA (grain/wheat)               177.50   32.0%  ###########
+    CYP (Cyperus/aromatic)           71.30   12.8%  ####
+    FIG (NI/FIC fig)                 30.33    5.5%  ##
+    OTHER (*30x commodity)           14.75    2.7%  #
+    OLE (oil)                        12.17    2.2%  #
+    VIN (wine)                        3.17    0.6%  
+    LIVESTOCK                            2    0.4%  
+
+--- ZA  (total recorded units = 672.50) ---
+    VIN (wine)                         285   42.4%  ##############
+    GRA (grain/wheat)               147.25   21.9%  #######
+    LIVESTOCK                          125   18.6%  ######
+    OLIV (olives)                    52.25    7.8%  ###
+    FIG (NI/FIC fig)                    43    6.4%  ##
+    OTHER (*30x commodity)              20    3.0%  #
+
+--- PH  (total recorded units = 61.67) ---
+    VIR (personnel)                     21   34.1%  ###########
+    LIVESTOCK                           21   34.1%  ###########
+    OTHER (*30x commodity)              14   22.7%  ########
+    VIN (wine)                        3.50    5.7%  ##
+    FIG (NI/FIC fig)                     2    3.2%  #
+    CYP (Cyperus/aromatic)            0.17    0.3%  
+
+--- KN  (total recorded units = 125) ---
+    OLE (oil)                          100   80.0%  ###########################
+    VIN (wine)                          17   13.6%  #####
+    GRA (grain/wheat)                    5    4.0%  #
+    FIG (NI/FIC fig)                     2    1.6%  #
+    LIVESTOCK                            1    0.8%  
+
+--- MA  (total recorded units = 2,450) ---
+    HIDE (hides)                     2,446   99.8%  #################################
+    GRA (grain/wheat)                    4    0.2%  
+
+--- TY  (total recorded units = 247.15) ---
+    OLE (oil)                       161.15   65.2%  ######################
+    VIR (personnel)                     82   33.2%  ###########
+    OLIV (olives)                        4    1.6%  #
+
+--- PE  (total recorded units = 186) ---
+    VIR (personnel)                    122   65.6%  ######################
+    GRA (grain/wheat)                62.50   33.6%  ###########
+    OTHER (*30x commodity)            1.50    0.8%  
+
+--- ARKH  (total recorded units = 68.40) ---
+    GRA (grain/wheat)                   60   87.7%  #############################
+    OLE (oil)                            4    5.8%  ##
+    OLIV (olives)                     3.20    4.7%  ##
+    VIN (wine)                           1    1.5%  
+    OTHER (*30x commodity)            0.20    0.3%  
+
+--- TH  (total recorded units = 53) ---
+    LIVESTOCK                           53  100.0%  #################################
+
+Side-by-side staple share (% of each centre's recorded units):
+
+class                              HT       KH       ZA       PH       KN       MA       TY       PE     ARKH       TH
+----------------------------------------------------------------------------------------------------------------------
+GRA (grain/wheat)               60.9%    32.0%    21.9%        -     4.0%     0.2%        -    33.6%    87.7%        -
+HIDE (hides)                        -        -        -        -        -    99.8%        -        -        -        -
+VIR (personnel)                 13.9%    43.9%        -    34.1%        -        -    33.2%    65.6%        -        -
+OLE (oil)                        5.9%     2.2%        -        -    80.0%        -    65.2%        -     5.8%        -
+OTHER (*30x commodity)           7.0%     2.7%     3.0%    22.7%        -        -        -     0.8%     0.3%        -
+VIN (wine)                       2.7%     0.6%    42.4%     5.7%    13.6%        -        -        -     1.5%        -
+FIG (NI/FIC fig)                 4.2%     5.5%     6.4%     3.2%     1.6%        -        -        -        -        -
+OLIV (olives)                    3.5%        -     7.8%        -        -        -     1.6%        -     4.7%        -
+LIVESTOCK                        1.0%     0.4%    18.6%    34.1%     0.8%        -        -        -        -   100.0%
+CYP (Cyperus/aromatic)           0.9%    12.8%        -     0.3%        -        -        -        -        -        -
+TELA (textile)                   0.1%        -        -        -        -        -        -        -        -        -
+
+==============================================================================
+4.  PERSONNEL (VIR / workforce) TRACKED BY THE ARCHIVES
+==============================================================================
+
+Total VIR (person-units) recorded across the whole corpus: 1,521.12  (34 entries)
+
+Per-site VIR person-units:
+  site       persons  entries
+  HT        1,052.12       22
+  KH             244        7
+  TY              82        1
+  PE             122        2
+  PH              21        2
+
+Interpretation: this is the cumulative count of person-units WRITTEN DOWN
+in the surviving tablets (work-gangs, rations recipients, dependent
+labour).  It is a LOWER BOUND on the administered labour force at any one
+time (entries from different tablets/seasons are NOT necessarily distinct
+people, and most of the archive is lost), but it sets the order of
+magnitude of the workforce the palace book-kept: low hundreds, not
+thousands, of person-units in the extant record.
+
+==============================================================================
+5.  LARGEST SINGLE-ENTRY TRANSACTIONS IN THE CORPUS (top 20)
+    (single commodity+numeral entries -- biggest deliveries/inventories)
+==============================================================================
+
+  rank        qty  commodity                 site  tablet    token         
+------------------------------------------------------------------------------
+  1           976  GRA (grain/wheat)         HT    HT102     GRA           
+  2           941  HIDE (hides)              MA    MA6a      HIDE+[?]      
+  3           680  GRA (grain/wheat)         HT    HT92      GRA           
+  4           620  HIDE (hides)              MA    MA6b      HIDE+[?]      
+  5           570  GRA (grain/wheat)         HT    HT15      GRA+L4+L4     
+  6           235  VIR (personnel)           HT    HT105     VIR+[?]       
+  7           234  VIR (personnel)           HT    HT105     VIR+[?]       
+  8           233  HIDE (hides)              MA    MA6c      HIDE+[?]      
+  9           230  GRA (grain/wheat)         HT    HT22      GRA+L2        
+  10          207  GRA (grain/wheat)         HT    HT40      GRA           
+  11          201  GRA (grain/wheat)         HT    HT52b     GRA           
+  12          200  GRA (grain/wheat)         HT    HT34      GRA           
+  13          200  HIDE (hides)              MA    MA6d      HIDE+[?]      
+  14          161  GRA (grain/wheat)         HT    HT21      GRA           
+  15          156  OTHER (*30x commodity)    HT    HT127b    *307          
+  16          140  VIR (personnel)           KH    KH25      VIR+[?]       
+  17          134  GRA (grain/wheat)         HT    HT40      GRA           
+  18          123  HIDE (hides)              MA    MA4b      HIDE+[?]      
+  19          120  HIDE (hides)              MA    MA4a      HIDE+L        
+  20          104  VIN (wine)                ZA    ZA4b      VIN           
+
+(These are RAW single line-entry magnitudes.  The very largest grain
+figures -- HT GRA in the high hundreds -- come from the bulk-staple
+tablets HT and dominate the recorded-unit totals.)
+
+==============================================================================
+6.  KU-RO SECTION-TOTAL CROSS-CHECK (informational; NOT added to above)
+==============================================================================
+
+Sum of all KU-RO-adjacent section totals: 3,631.92 recorded units across 29 KU-RO sections.
+This is the scribes' OWN running total of accounted quantities (R397).
+It overlaps the commodity totals in Section 1 (the same line items are
+summed under their commodity AND under KU-RO), so it is reported only as
+an independent confirmation of the accounting volume's order of magnitude.
+
+Per-site KU-RO totals:
+    HT          3,631.92
+
+==============================================================================
+7.  ARCHAEOLOGICAL SANITY-CHECK vs KNOWN HT STORAGE SCALE
+==============================================================================
+
+Archaeology (WebSearch, May 2026):
+  * The HT Villa Reale had THREE large storage magazines; Linear A tablets
+    were found in the magazines, in one case INSIDE two pithoi (Wikipedia,
+    'Hagia Triada'; minoancrete.com).  Pithoi were integral to storage.
+  * Large Minoan storage pithoi run ~1,300-1,430 L each (volume studies
+    cited in Ventris-Chadwick; worldhistory.org Knossos magazines).
+  * Knossos-type magazine rows held order ~400 pithoi (comparandum);
+    HT's three magazines are smaller -- plausibly a few tens of pithoi.
+
+Recorded HT staples vs storage (ANALOGY-DEPENDENT volumes):
+  HT GRA recorded : 4,598.36 units ~ 441,443-551,804 L
+      => 315.3-394.1 pithoi of ~1,400 L
+  HT OLE recorded : 447.46 units ~ 12,887-16,109 L
+      => 9.2-11.5 pithoi of ~1,400 L
+
+VERDICT:
+  GRA: ~315-394 pithoi -- large but within a Knossos-scale magazine row; PLAUSIBLE for a peak ledger.
+  OLE: ~9-12 pithoi-equivalents -- COMFORTABLY within a few-tens-of-pithoi magazine; PLAUSIBLE.
+
+Reading: HT's recorded GRA (~315-394 large-pithoi-equivalents) EXCEEDS the
+plausible simultaneous grain stock of a three-magazine villa (order tens of
+pithoi), so the grain ledger is best read as an accumulated multi-season
+FLOW (deliveries/disbursements over time), NOT a single-moment granary
+stock.  HT's recorded OLE (~9-12 pithoi-equivalents) by contrast fits
+comfortably as a stock within the magazines.  Both are the RIGHT ORDER OF
+MAGNITUDE for a second-order Minoan centre -- neither implausibly tiny nor
+impossibly vast.  (All volume figures depend on the unproven LinB-unit
+analogy; the recorded-unit totals are the primary result.)
+
+==============================================================================
+8.  BOTTOM LINE
+==============================================================================
+
+Across 1721 inscriptions, R422 extracted 499 commodity
+(ideogram+quantity) entries totalling 11,980.40 RECORDED
+UNITS of accounted goods.  Hagia Triada alone accounts for 7,555.97 units (63% of the corpus volume) -- it is overwhelmingly the dominant archive.
+
+HT's recorded economy is GRAIN-DOMINATED: GRA = 61% of
+HT recorded units, with oil (OLE 6%), the *30x dry
+commodities, figs, wine and olives making up most of the rest; livestock
+is numerically small in unit terms.  The other centres show the R378
+specialization signal in their recorded-unit mix: KH is personnel- and
+aromatic(CYP)-heavy, ZA is wine/grain/livestock, MA is almost wholly
+HIDE, and KN/TY are oil-dominated.
+
+Personnel: the archives book-keep ~1,521.12 VIR person-units
+in total (1,052.12 at HT
+alone).  As a cumulative count over many tablets/seasons this over-counts a
+single-moment workforce, but it sets the labour scale at order ~10^3
+person-units administered -- consistent with a few hundred dependent
+workers per accounting cycle.  The largest single entries are bulk HT GRA
+deliveries approaching ~1,000 units and Malia HIDE consignments of similar
+size.
+
+Under the (unproven) Linear B metrological analogy, HT's recorded OIL is a
+few-thousand litres (~10 pithoi, a credible stock), while HT's recorded
+GRAIN is far larger (~hundreds of tonnes / hundreds of pithoi) and so is
+best read as accumulated multi-season THROUGHPUT, not a single-moment
+granary stock.  PRIMARY RESULT IS IN RECORDED UNITS; absolute volumes
+remain analogy-dependent and must not be over-read.
+
+BOTTOM LINE: the Linear A corpus is the account-book of a real, grain-
+centred redistributive palace economy of modest (second-order) scale,
+centred on Hagia Triada (~63% of all recorded units), tracking bulk staples
+(grain >> oil > wine/olive/fig), secondary commodities, livestock and on
+the order of a thousand person-units -- with each outlying centre showing
+its own commodity specialization (Malia hides, Zakros wine/livestock,
+Khania personnel/aromatics).  The magnitudes are quantitatively coherent
+with the known Minoan storage archaeology once the grain figures are read
+as recorded throughput rather than instantaneous stock.
+
