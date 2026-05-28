@@ -1,0 +1,1292 @@
+========================================================================
+R377 -- LinA BATCH SUFFIX CALIBRATION  (-SE, -NA, -DE, -JE, -DU)
+========================================================================
+
+Goal: calibrate the FINAL 5 candidate productive suffixes from
+R348's 9-suffix system under the R367-protocol.  After R377, the
+9-suffix productive-system claim is fully calibrated.
+
+Data : E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json
+Tools: stdlib only.  Python 3.14.
+
+Corpus: 1721 inscriptions, 2236 token occurrences, 838 distinct tokens.
+
+------------------------------------------------------------------------
+PRIOR-CALIBRATED SUFFIXES  (R338/R367/R371/R372/R373 verdicts)
+------------------------------------------------------------------------
+  Suffix   R348 P_fin  TIER  Function                                
+  -----------------------------------------------------------------
+  -TE      61.2%       T1    R338 allative (unified)                 
+  -RO      86.0%       T3    polysemous (R367)                       
+  -RA2     79.6%       T3    polysemous (R373)                       
+  -NE      73.2%       T3    phonotactic preference (R371)           
+  -ME      65.8%       T2    Sharruma vocative (R372)                
+
+
+========================================================================
+SUFFIX -SE  (R377)
+========================================================================
+  R348 prior (sign-level, all positions): n=49, P_final=63.3%, chi-square p=~1e-04
+
+------------------------------------------------------------------------
+  0.  CORPUS HEADLINE for -SE
+------------------------------------------------------------------------
+  Distinct -SE-final TOKENS (N>=2 signs) : 21
+  Total token-occurrences of -SE forms    : 29
+
+------------------------------------------------------------------------
+  1.  FULL -SE TOKEN LIST (sorted by occurrences)
+------------------------------------------------------------------------
+  TOKEN                     OCC TIDS STEM                STEM-ATT  REG     SITES
+  --------------------------------------------------------------------------------------------
+  A-SE                        4    4 A                         25  ADMIN   HT=3, ZA=1
+  DU-RE-ZA-SE                 3    3 DU-RE-ZA                   1  CULT    ZA=3
+  DI-KI-SE                    2    2 DI-KI                      1  ADMIN   HT=2
+  I-SE                        2    1 I                         39  CULT    ZA=2
+  PA-SE                       2    2 PA                        16  ADMIN   HT=2
+  A-NA-NU-SI-JA-SE            1    1 A-NA-NU-SI-JA              0  CULT    HT=1
+  A-SA-SU-MA-I-SE             1    1 A-SA-SU-MA-I               0  ADMIN   GO=1
+  DI-DI-KA-SE                 1    1 DI-DI-KA                   0  CULT    ZA=1
+  JA-PA-RA-JA-SE              1    1 JA-PA-RA-JA                0  CULT    OT=1
+  MA-KA-I-SE                  1    1 MA-KA-I                    0  CULT    ZA=1
+  MI-ZA-SE                    1    1 MI-ZA                      0  CULT    ZA=1
+  NU-SE                       1    1 NU                         3  PN      KN=1
+  O-TA-NI-ZA-SE               1    1 O-TA-NI-ZA                 0  CULT    ZA=1
+  PI-TA-KA-SE                 1    1 PI-TA-KA                   0  ADMIN   HT=1
+  RA-KI-NI-SE                 1    1 RA-KI-NI                   0  CULT    OT=1
+  RA-TI-SE                    1    1 RA-TI                      0  ADMIN   HT=1
+  RE-DI-SE                    1    1 RE-DI                      0  ADMIN   HT=1
+  RU-MA-TA-SE                 1    1 RU-MA-TA                   2  CULT    ZA=1
+  TU-ME-SE                    1    1 TU-ME                      1  CULT    ZA=1
+  TU-MI-TI-ZA-SE              1    1 TU-MI-TI-ZA                0  CULT    ZA=1
+  U-TA-I-SE                   1    1 U-TA-I                     0  ADMIN   KH=1
+
+------------------------------------------------------------------------
+  2.  PER-TOKEN REGISTER + TOP CO-OCCURRENCES
+------------------------------------------------------------------------
+  A-SE                      occ=4, tids=4
+     stem = 'A'  (bare stem attested elsewhere: 25 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 3, 'CULT': 1}
+     sites    = {'HT': 3, 'ZA': 1}
+     adj  num/logo/tok/frac/other = 1/4/1/0/0  (all=6)
+     numerals-on-tablet=4, logos-on-tablet=4, cult-neighbour-tids=0
+     top neighbours: PA₃-NI-NA:2, RI-SU-MA:1, KI:1, GRA-PA₃:1, DI-RI-NA:1
+
+  DU-RE-ZA-SE               occ=3, tids=3
+     stem = 'DU-RE-ZA'  (bare stem attested elsewhere: 1 occurrences)
+     register = CULT
+     supports = {'CULT': 3}
+     sites    = {'ZA': 3}
+     adj  num/logo/tok/frac/other = 3/1/1/0/0  (all=5)
+     numerals-on-tablet=3, logos-on-tablet=2, cult-neighbour-tids=0
+     top neighbours: TA-NA-TE:1, PA:1, A-KU-MI-NA:1, A-TA-NA-TE:1, A-MI-DA-U:1
+
+  DI-KI-SE                  occ=2, tids=2
+     stem = 'DI-KI'  (bare stem attested elsewhere: 1 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 2}
+     sites    = {'HT': 2}
+     adj  num/logo/tok/frac/other = 4/0/0/0/0  (all=4)
+     numerals-on-tablet=2, logos-on-tablet=2, cult-neighbour-tids=0
+     top neighbours: MA-KA-RI-TE:1, PI-TA-KE-SI:1, JA-RE-MI:1, QE-SU-PU:1, KU-RU-KU:1
+
+  I-SE                      occ=2, tids=1
+     stem = 'I'  (bare stem attested elsewhere: 39 occurrences)
+     register = CULT
+     supports = {'CULT': 2}
+     sites    = {'ZA': 2}
+     adj  num/logo/tok/frac/other = 4/2/0/0/0  (all=6)
+     numerals-on-tablet=2, logos-on-tablet=2, cult-neighbour-tids=0
+     top neighbours: I:2, PU₂-RA₂:2
+
+  PA-SE                     occ=2, tids=2
+     stem = 'PA'  (bare stem attested elsewhere: 16 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 2}
+     sites    = {'HT': 2}
+     adj  num/logo/tok/frac/other = 0/2/1/0/0  (all=3)
+     numerals-on-tablet=2, logos-on-tablet=2, cult-neighbour-tids=0
+     top neighbours: SA:4, RE:3, SA-RA₂:1, NI:1, MI-DA:1
+
+  A-NA-NU-SI-JA-SE          occ=1, tids=1
+     stem = 'A-NA-NU-SI-JA'  (bare stem attested elsewhere: 0 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 0/0/0/0/0  (all=0)
+     numerals-on-tablet=0, logos-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: (none)
+
+  A-SA-SU-MA-I-SE           occ=1, tids=1
+     stem = 'A-SA-SU-MA-I'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'GO': 1}
+     adj  num/logo/tok/frac/other = 0/0/0/0/0  (all=0)
+     numerals-on-tablet=0, logos-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: (none)
+
+  DI-DI-KA-SE               occ=1, tids=1
+     stem = 'DI-DI-KA'  (bare stem attested elsewhere: 0 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'ZA': 1}
+     adj  num/logo/tok/frac/other = 1/0/1/0/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: A-SA-MU-NE:1, A-SE:1, A-RE-PI-RE-NA:1, TI-TI-KU:1
+
+  JA-PA-RA-JA-SE            occ=1, tids=1
+     stem = 'JA-PA-RA-JA'  (bare stem attested elsewhere: 0 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'OT': 1}
+     adj  num/logo/tok/frac/other = 0/0/0/0/0  (all=0)
+     numerals-on-tablet=0, logos-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: (none)
+
+  MA-KA-I-SE                occ=1, tids=1
+     stem = 'MA-KA-I'  (bare stem attested elsewhere: 0 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'ZA': 1}
+     adj  num/logo/tok/frac/other = 1/0/0/1/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: KI-RA:1, A-TA-RE:1, NI:1, KU-TU-KO-RE:1, A-RI-NI-TA:1
+
+  MI-ZA-SE                  occ=1, tids=1
+     stem = 'MI-ZA'  (bare stem attested elsewhere: 0 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'ZA': 1}
+     adj  num/logo/tok/frac/other = 1/0/1/0/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: SA-VIN:1, QE-SI-ZU-E:1, I-TI-NI-SA:1, ME-VIN:1, *28B-NU-MA-RE:1
+
+  NU-SE                     occ=1, tids=1
+     stem = 'NU'  (bare stem attested elsewhere: 3 occurrences)
+     register = PN
+     supports = {'ADMIN': 1}
+     sites    = {'KN': 1}
+     adj  num/logo/tok/frac/other = 0/0/1/0/0  (all=1)
+     numerals-on-tablet=0, logos-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: QA-KI:1
+
+  O-TA-NI-ZA-SE             occ=1, tids=1
+     stem = 'O-TA-NI-ZA'  (bare stem attested elsewhere: 0 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'ZA': 1}
+     adj  num/logo/tok/frac/other = 2/0/0/0/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: VIN-SU:1, KI-NI-MA:1, SA-MI-DA-E:1
+
+  PI-TA-KA-SE               occ=1, tids=1
+     stem = 'PI-TA-KA'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 0/0/1/0/0  (all=1)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: TE:1
+
+  RA-KI-NI-SE               occ=1, tids=1
+     stem = 'RA-KI-NI'  (bare stem attested elsewhere: 0 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'OT': 1}
+     adj  num/logo/tok/frac/other = 0/0/0/0/0  (all=0)
+     numerals-on-tablet=0, logos-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: (none)
+
+  RA-TI-SE                  occ=1, tids=1
+     stem = 'RA-TI'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 1/0/0/1/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: WA-DU-NI-MI:1, MA-RI-RE-I:1, DU-DA-MA:1, DA-KI:1, SA-MA:1
+
+  RE-DI-SE                  occ=1, tids=1
+     stem = 'RE-DI'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 2/0/0/0/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: KI-KI-RA-JA:1, KI-RE-TA₂:1, QE-KA:1, PA:1, TE-TU:1
+
+  RU-MA-TA-SE               occ=1, tids=1
+     stem = 'RU-MA-TA'  (bare stem attested elsewhere: 2 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'ZA': 1}
+     adj  num/logo/tok/frac/other = 2/0/0/0/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: DU-RE-ZA-SE:1, MI:1, SI-TE-TU:1, SI-TU:1, KU-RA:1
+
+  TU-ME-SE                  occ=1, tids=1
+     stem = 'TU-ME'  (bare stem attested elsewhere: 1 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'ZA': 1}
+     adj  num/logo/tok/frac/other = 2/0/0/0/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: E:1, PI:1, SE:1, JA-TO-JA:1, A-TI-RU:1
+
+  TU-MI-TI-ZA-SE            occ=1, tids=1
+     stem = 'TU-MI-TI-ZA'  (bare stem attested elsewhere: 0 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'ZA': 1}
+     adj  num/logo/tok/frac/other = 2/0/0/0/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: ME-KI-DI:1, QA-TI-JU:1, KU-PI:1, PA-NU-QE:1, JA-WI:1
+
+  U-TA-I-SE                 occ=1, tids=1
+     stem = 'U-TA-I'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'KH': 1}
+     adj  num/logo/tok/frac/other = 0/1/0/0/0  (all=1)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: PA-NA-TU:1, SI:1
+
+------------------------------------------------------------------------
+  3.  REGISTER ROLLUP for -SE
+------------------------------------------------------------------------
+  REGISTER   #TOKENS   #OCC    %OCC
+  ------------------------------------
+  ADMIN            8     13   44.8%
+  CULT            12     15   51.7%
+  PN               1      1    3.4%
+  MIXED            0      0    0.0%
+
+------------------------------------------------------------------------
+  4.  CROSS-REFERENCE -- R331 cult / R337 logo / R332 PN / R338 allative
+------------------------------------------------------------------------
+
+  Summary tag-counts: R331-CULT=0/29, R337-LOGO=0/29, R332-PN=0/29, R338-ALL=0/29, R341/R329-LEX=0/29
+
+------------------------------------------------------------------------
+  5.  HYPOTHESIS TESTS (R367-protocol)
+------------------------------------------------------------------------
+  HYP A : Lexical-class marker (productive noun-suffix)
+     Verdict : WEAK
+     Detail  : 8/21 tokens have stem attested as standalone elsewhere (38.1%)
+  HYP B : Grammatical case marker (locative / allative / etc.)
+     Verdict : FAIL
+     Detail  : 0/21 tokens have toponym/allative/cult-place co-occurrence (0.0%)
+  HYP C : PN / patronymic marker (hapax + seal/nodule)
+     Verdict : WEAK
+     Detail  : 16/21 tokens are hapax (single-occ, single-tablet, 76.2%); 1 only on seal/nodule (4.8%); PN-register share = 3.4%
+  HYP D : Particle / coordinator (tok-tok adjacency)
+     Verdict : FAIL
+     Detail  : 2/17 tokens have tok_adj-dominant + low-num pattern (11.8%)
+  HYP E : Phonotactic preference only (polysemous)
+     Verdict : PASS
+     Detail  : 2 registers carry >=15%; top in-CULT carrier share = 20.0%
+
+------------------------------------------------------------------------
+  6.  CARRIER-TOKEN DOMINANCE + TIER VERDICT for -SE
+------------------------------------------------------------------------
+  Dominant register     : CULT (51.7% of -SE occ)
+  Top carrier token     : A-SE (13.8% of -SE occ)
+
+  Carrier-dominance check (does ANY single token carry >50% of total occ?)
+  Answer: NO (top carrier = A-SE at 13.8%)
+
+  OVERALL TIER ASSIGNMENT : TIER-3
+  Description             : polysemous / phonotactic preference (no unified function)
+
+
+========================================================================
+SUFFIX -NA  (R377)
+========================================================================
+  R348 prior (sign-level, all positions): n=74, P_final=64.9%, chi-square p=~3e-06
+
+------------------------------------------------------------------------
+  0.  CORPUS HEADLINE for -NA
+------------------------------------------------------------------------
+  Distinct -NA-final TOKENS (N>=2 signs) : 38
+  Total token-occurrences of -NA forms    : 47
+
+------------------------------------------------------------------------
+  1.  FULL -NA TOKEN LIST (sorted by occurrences)
+------------------------------------------------------------------------
+  TOKEN                     OCC TIDS STEM                STEM-ATT  REG     SITES
+  --------------------------------------------------------------------------------------------
+  KI-RE-TA-NA                 4    4 KI-RE-TA                   0  ADMIN   HT=4
+  PA₃-NI-NA                   3    2 PA₃-NI                     2  ADMIN   HT=3
+  DI-NA                       2    2 DI                        16  ADMIN   HT=1, KH=1
+  DI-RI-NA                    2    2 DI-RI                      0  ADMIN   HT=2
+  I-PI-NA-MI-NA               2    2 I-PI-NA-MI                 0  CULT    PK=2
+  KA-NA                       2    2 KA                       169  ADMIN   HT=2
+  A-DU-KU-MI-NA               1    1 A-DU-KU-MI                 0  CULT    ZA=1
+  A-DU-NI-TA-NA               1    1 A-DU-NI-TA                 0  ADMIN   OT=1
+  A-KU-MI-NA                  1    1 A-KU-MI                    0  CULT    ZA=1
+  A-NA                        1    1 A                         25  ADMIN   HT=1
+  A-RE-PI-RE-NA               1    1 A-RE-PI-RE                 0  CULT    ZA=1
+  A-RE-SA-NA                  1    1 A-RE-SA                    0  CULT    AK=1
+  A-TA-NA                     1    1 A-TA                       1  CULT    ZA=1
+  DA-KU-NA                    1    1 DA-KU                      1  ADMIN   HT=1
+  DI-RA-DI-NA                 1    1 DI-RA-DI                   0  ADMIN   PH=1
+  DI-RE-DI-NA                 1    1 DI-RE-DI                   0  ADMIN   HT=1
+  DU-MA-I-NA                  1    1 DU-MA-I                    0  ADMIN   HT=1
+  DU-PA₃-NA                   1    1 DU-PA₃                     0  ADMIN   HT=1
+  I-KU-RI-NA                  1    1 I-KU-RI                    0  ADMIN   HT=1
+  I-NA                        1    1 I                         39  CULT    PE=1
+  JE-TA-NA                    1    1 JE-TA                      0  PN      HT=1
+  KA-RO-NA                    1    1 KA-RO                      0  ADMIN   HT=1
+  KI-KI-NA                    1    1 KI-KI                      0  ADMIN   HT=1
+  KU-ZU-NA                    1    1 KU-ZU                      0  ADMIN   HT=1
+  MI-KI-SE-NA                 1    1 MI-KI-SE                   0  ADMIN   HT=1
+  MI-NA                       1    1 MI                         6  ADMIN   KH=1
+  NE-MI-NA                    1    1 NE-MI                      1  ADMIN   HT=1
+  O-KA-MI-ZA-SI-I-NA          1    1 O-KA-MI-ZA-SI-I            0  ADMIN   PK=1
+  RU-NA                       1    1 RU                         8  ADMIN   KN=1
+  RU-ZU-NA                    1    1 RU-ZU                      0  ADMIN   HT=1
+  SI-NA                       1    1 SI                       118  ADMIN   KH=1
+  TA-NU-NI-KI-NA              1    1 TA-NU-NI-KI                0  CULT    OT=1
+  TA-RI-NA                    1    1 TA-RI                      0  ADMIN   HT=1
+  TI-NA                       1    1 TI                        12  ADMIN   PH=1
+  U-KA-RE-A-SE-SI-NA          1    1 U-KA-RE-A-SE-SI            0  ADMIN   PE=1
+  U-NA-KA-NA                  1    1 U-NA-KA                    1  CULT    OT=1
+  U-NA-NA                     1    1 U-NA                       0  ADMIN   OT=1
+  WI-DI-NA                    1    1 WI-DI                      0  ADMIN   HT=1
+
+------------------------------------------------------------------------
+  2.  PER-TOKEN REGISTER + TOP CO-OCCURRENCES
+------------------------------------------------------------------------
+  KI-RE-TA-NA               occ=4, tids=4
+     stem = 'KI-RE-TA'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 4}
+     sites    = {'HT': 4}
+     adj  num/logo/tok/frac/other = 2/3/0/2/0  (all=7)
+     numerals-on-tablet=4, logos-on-tablet=4, cult-neighbour-tids=0
+     top neighbours: A-KA-RU:1, JE-DI:1, PA₃-KA-RA-TI:1, PA:1, SI-KI-RA:1
+
+  PA₃-NI-NA                 occ=3, tids=2
+     stem = 'PA₃-NI'  (bare stem attested elsewhere: 2 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 3}
+     sites    = {'HT': 3}
+     adj  num/logo/tok/frac/other = 4/0/4/0/0  (all=8)
+     numerals-on-tablet=3, logos-on-tablet=2, cult-neighbour-tids=0
+     top neighbours: GRA-PA₃:2, DI-RI-NA:2, KI-DI-NI:2, A-SE:2, SA-RA₂:2
+
+  DI-NA                     occ=2, tids=2
+     stem = 'DI'  (bare stem attested elsewhere: 16 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 2}
+     sites    = {'HT': 1, 'KH': 1}
+     adj  num/logo/tok/frac/other = 3/0/1/0/0  (all=4)
+     numerals-on-tablet=2, logos-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: DI:2, MA:1, QE-RA₂-JA:1, MU-RU:1, RU:1
+
+  DI-RI-NA                  occ=2, tids=2
+     stem = 'DI-RI'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 2}
+     sites    = {'HT': 2}
+     adj  num/logo/tok/frac/other = 3/1/0/0/0  (all=4)
+     numerals-on-tablet=2, logos-on-tablet=2, cult-neighbour-tids=0
+     top neighbours: PA₃-NI-NA:2, SA-RA₂:2, GRA-PA₃:1, KI-DI-NI:1, A-SE:1
+
+  I-PI-NA-MI-NA             occ=2, tids=2
+     stem = 'I-PI-NA-MI'  (bare stem attested elsewhere: 0 occurrences)
+     register = CULT
+     supports = {'CULT': 2}
+     sites    = {'PK': 2}
+     adj  num/logo/tok/frac/other = 0/0/4/0/0  (all=4)
+     numerals-on-tablet=0, logos-on-tablet=1, cult-neighbour-tids=1
+     top neighbours: SI:2, A-DI-KI-TE-TE:1, RE:1, PI-TE-RI:1, A-KO-A-NE:1
+
+  KA-NA                     occ=2, tids=2
+     stem = 'KA'  (bare stem attested elsewhere: 169 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 2}
+     sites    = {'HT': 2}
+     adj  num/logo/tok/frac/other = 0/1/2/0/0  (all=3)
+     numerals-on-tablet=2, logos-on-tablet=2, cult-neighbour-tids=0
+     top neighbours: E:1, SA-SA-ME:1, KO-RU:1, TI-DA-TA:1, PI-SA:1
+
+  A-DU-KU-MI-NA             occ=1, tids=1
+     stem = 'A-DU-KU-MI'  (bare stem attested elsewhere: 0 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'ZA': 1}
+     adj  num/logo/tok/frac/other = 2/0/0/0/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: TA-NA-TE:1, PA:1, A-KU-MI-NA:1, A-TA-NA-TE:1, A-MI-DA-U:1
+
+  A-DU-NI-TA-NA             occ=1, tids=1
+     stem = 'A-DU-NI-TA'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'OT': 1}
+     adj  num/logo/tok/frac/other = 1/0/0/0/0  (all=1)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: A-DA-RO:1, A:1
+
+  A-KU-MI-NA                occ=1, tids=1
+     stem = 'A-KU-MI'  (bare stem attested elsewhere: 0 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'ZA': 1}
+     adj  num/logo/tok/frac/other = 2/0/0/0/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: TA-NA-TE:1, PA:1, A-TA-NA-TE:1, A-MI-DA-U:1, A-DU-KU-MI-NA:1
+
+  A-NA                      occ=1, tids=1
+     stem = 'A'  (bare stem attested elsewhere: 25 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 1/1/0/0/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: DA-NA-SI:1, U:1, SI-DI-JA:1, PI:1
+
+  A-RE-PI-RE-NA             occ=1, tids=1
+     stem = 'A-RE-PI-RE'  (bare stem attested elsewhere: 0 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'ZA': 1}
+     adj  num/logo/tok/frac/other = 0/1/1/0/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: DI-DI-KA-SE:1, A-SA-MU-NE:1, A-SE:1, TI-TI-KU:1
+
+  A-RE-SA-NA                occ=1, tids=1
+     stem = 'A-RE-SA'  (bare stem attested elsewhere: 0 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'AK': 1}
+     adj  num/logo/tok/frac/other = 0/0/0/0/0  (all=0)
+     numerals-on-tablet=0, logos-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: (none)
+
+  A-TA-NA                   occ=1, tids=1
+     stem = 'A-TA'  (bare stem attested elsewhere: 1 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'ZA': 1}
+     adj  num/logo/tok/frac/other = 1/1/0/0/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: NU-TI:1, ZA:1, RA:1, RO-SI-RA:1, MA-JU:1
+
+  DA-KU-NA                  occ=1, tids=1
+     stem = 'DA-KU'  (bare stem attested elsewhere: 1 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 2/0/0/0/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: DA-KU-SE-NE:2, U-TA₂:1, NI:1, PA₃:1, KI-RA:1
+
+  DI-RA-DI-NA               occ=1, tids=1
+     stem = 'DI-RA-DI'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'PH': 1}
+     adj  num/logo/tok/frac/other = 0/1/0/0/0  (all=1)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: JA:1
+
+  DI-RE-DI-NA               occ=1, tids=1
+     stem = 'DI-RE-DI'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 0/0/0/2/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: DE:1, TU:1, TA-NA-TI:1, RO-KE:1
+
+  DU-MA-I-NA                occ=1, tids=1
+     stem = 'DU-MA-I'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 0/0/0/2/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: TI-DA-TA:1, PI-SA:1, TU-PA-DI-DA:1, KA-NA:1, SI-DU:1
+
+  DU-PA₃-NA                 occ=1, tids=1
+     stem = 'DU-PA₃'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 1/0/0/1/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: RU:1, PA-RA-NE:1, TI-NU-JA:1, NU-WI:1, KU-RU-MA:1
+
+  I-KU-RI-NA                occ=1, tids=1
+     stem = 'I-KU-RI'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 0/0/1/0/0  (all=1)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: NI:2, SA-RA₂:1, SI-RU-MA-RI-TA₂:1
+
+  I-NA                      occ=1, tids=1
+     stem = 'I'  (bare stem attested elsewhere: 39 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'PE': 1}
+     adj  num/logo/tok/frac/other = 0/0/1/0/0  (all=1)
+     numerals-on-tablet=0, logos-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: TE:1, TA-NA-MA-JE:1
+
+  JE-TA-NA                  occ=1, tids=1
+     stem = 'JE-TA'  (bare stem attested elsewhere: 0 occurrences)
+     register = PN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 0/0/0/1/0  (all=1)
+     numerals-on-tablet=0, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: (none)
+
+  KA-RO-NA                  occ=1, tids=1
+     stem = 'KA-RO'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 2/0/0/0/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: A-RU-RA:1, KU-RO:1, A-SU-JA:1, TA₂:1
+
+  KI-KI-NA                  occ=1, tids=1
+     stem = 'KI-KI'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 1/0/1/0/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: A-DU:1, RE-ZA:1, NI:1, KI-RO:1, KU-PA₃-PA₃:1
+
+  KU-ZU-NA                  occ=1, tids=1
+     stem = 'KU-ZU'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 0/0/1/0/0  (all=1)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: NA:1, RU-MA:1
+
+  MI-KI-SE-NA               occ=1, tids=1
+     stem = 'MI-KI-SE'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 2/0/0/0/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: TA-TI:1
+
+  MI-NA                     occ=1, tids=1
+     stem = 'MI'  (bare stem attested elsewhere: 6 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'KH': 1}
+     adj  num/logo/tok/frac/other = 0/0/1/0/0  (all=1)
+     numerals-on-tablet=0, logos-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: PA-TA:1, A-RA:1, PA-DA-NI:1
+
+  NE-MI-NA                  occ=1, tids=1
+     stem = 'NE-MI'  (bare stem attested elsewhere: 1 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 1/0/0/0/0  (all=1)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: MI-TU:1, MI-KA:1, MI:1
+
+  O-KA-MI-ZA-SI-I-NA        occ=1, tids=1
+     stem = 'O-KA-MI-ZA-SI-I'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'PK': 1}
+     adj  num/logo/tok/frac/other = 2/0/0/0/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: SI:1, NE-TI:1, KA-QA:1, A-DU-ZA:1, TA₂-TA-RE:1
+
+  RU-NA                     occ=1, tids=1
+     stem = 'RU'  (bare stem attested elsewhere: 8 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'KN': 1}
+     adj  num/logo/tok/frac/other = 1/0/0/0/0  (all=1)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: (none)
+
+  RU-ZU-NA                  occ=1, tids=1
+     stem = 'RU-ZU'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 1/0/1/0/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: KA:4, DE-NU:1, RU-RA₂:1, SA-QE-RI:1, KU-RO:1
+
+  SI-NA                     occ=1, tids=1
+     stem = 'SI'  (bare stem attested elsewhere: 118 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'KH': 1}
+     adj  num/logo/tok/frac/other = 0/0/0/0/0  (all=0)
+     numerals-on-tablet=0, logos-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: (none)
+
+  TA-NU-NI-KI-NA            occ=1, tids=1
+     stem = 'TA-NU-NI-KI'  (bare stem attested elsewhere: 0 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'OT': 1}
+     adj  num/logo/tok/frac/other = 0/0/2/0/0  (all=2)
+     numerals-on-tablet=0, logos-on-tablet=0, cult-neighbour-tids=1
+     top neighbours: TA:1, WI-TE-JA-MU:1, U-QE-TI:1, JA-SA-SA-RA-ME:1, NI-NU-NI:1
+
+  TA-RI-NA                  occ=1, tids=1
+     stem = 'TA-RI'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 2/0/0/0/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: U-TI:1, DA-RE:1, KA-SA-RU:1, TA-NA-TI:1
+
+  TI-NA                     occ=1, tids=1
+     stem = 'TI'  (bare stem attested elsewhere: 12 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'PH': 1}
+     adj  num/logo/tok/frac/other = 0/1/0/0/0  (all=1)
+     numerals-on-tablet=0, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: (none)
+
+  U-KA-RE-A-SE-SI-NA        occ=1, tids=1
+     stem = 'U-KA-RE-A-SE-SI'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'PE': 1}
+     adj  num/logo/tok/frac/other = 0/0/1/0/0  (all=1)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: KU-PA-RI:1, E-KA:1
+
+  U-NA-KA-NA                occ=1, tids=1
+     stem = 'U-NA-KA'  (bare stem attested elsewhere: 1 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'OT': 1}
+     adj  num/logo/tok/frac/other = 0/0/2/0/0  (all=2)
+     numerals-on-tablet=0, logos-on-tablet=0, cult-neighbour-tids=1
+     top neighbours: A-TA-I-*301-WA-JA:1, O-SU-QA-RE:1, JA-SA-SA-RA-ME:1, I-PI-NA-MA:1, SI-RU-TE:1
+
+  U-NA-NA                   occ=1, tids=1
+     stem = 'U-NA'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'OT': 1}
+     adj  num/logo/tok/frac/other = 1/0/0/0/0  (all=1)
+     numerals-on-tablet=1, logos-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: JA-MA-U-TI:1
+
+  WI-DI-NA                  occ=1, tids=1
+     stem = 'WI-DI'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 1/1/0/0/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: NI:2, A-SI-JA-KA:1, U-MI-NA-SI:1, SA-RA₂:1, PU-RA₂:1
+
+------------------------------------------------------------------------
+  3.  REGISTER ROLLUP for -NA
+------------------------------------------------------------------------
+  REGISTER   #TOKENS   #OCC    %OCC
+  ------------------------------------
+  ADMIN           28     36   76.6%
+  CULT             9     10   21.3%
+  PN               1      1    2.1%
+  MIXED            0      0    0.0%
+
+------------------------------------------------------------------------
+  4.  CROSS-REFERENCE -- R331 cult / R337 logo / R332 PN / R338 allative
+------------------------------------------------------------------------
+  KI-RE-TA-NA               occ=4    tags=R341-LEX
+  A-RE-SA-NA                occ=1    tags=R331-CULT
+
+  Summary tag-counts: R331-CULT=1/47, R337-LOGO=0/47, R332-PN=0/47, R338-ALL=0/47, R341/R329-LEX=4/47
+
+------------------------------------------------------------------------
+  5.  HYPOTHESIS TESTS (R367-protocol)
+------------------------------------------------------------------------
+  HYP A : Lexical-class marker (productive noun-suffix)
+     Verdict : WEAK
+     Detail  : 13/38 tokens have stem attested as standalone elsewhere (34.2%)
+  HYP B : Grammatical case marker (locative / allative / etc.)
+     Verdict : FAIL
+     Detail  : 3/38 tokens have toponym/allative/cult-place co-occurrence (7.9%)
+  HYP C : PN / patronymic marker (hapax + seal/nodule)
+     Verdict : WEAK
+     Detail  : 32/38 tokens are hapax (single-occ, single-tablet, 84.2%); 1 only on seal/nodule (2.6%); PN-register share = 2.1%
+  HYP D : Particle / coordinator (tok-tok adjacency)
+     Verdict : FAIL
+     Detail  : 9/36 tokens have tok_adj-dominant + low-num pattern (25.0%)
+  HYP E : Phonotactic preference only (polysemous)
+     Verdict : PASS
+     Detail  : 2 registers carry >=15%; top in-ADMIN carrier share = 11.1%
+
+------------------------------------------------------------------------
+  6.  CARRIER-TOKEN DOMINANCE + TIER VERDICT for -NA
+------------------------------------------------------------------------
+  Dominant register     : ADMIN (76.6% of -NA occ)
+  Top carrier token     : KI-RE-TA-NA (8.5% of -NA occ)
+
+  Carrier-dominance check (does ANY single token carry >50% of total occ?)
+  Answer: NO (top carrier = KI-RE-TA-NA at 8.5%)
+
+  OVERALL TIER ASSIGNMENT : TIER-3
+  Description             : polysemous / phonotactic preference (no unified function)
+
+
+========================================================================
+SUFFIX -DE  (R377)
+========================================================================
+  R348 prior (sign-level, all positions): n=16, P_final=75.0%, chi-square p=~6e-04
+
+------------------------------------------------------------------------
+  0.  CORPUS HEADLINE for -DE
+------------------------------------------------------------------------
+  Distinct -DE-final TOKENS (N>=2 signs) : 10
+  Total token-occurrences of -DE forms    : 12
+
+------------------------------------------------------------------------
+  1.  FULL -DE TOKEN LIST (sorted by occurrences)
+------------------------------------------------------------------------
+  TOKEN                     OCC TIDS STEM                STEM-ATT  REG     SITES
+  --------------------------------------------------------------------------------------------
+  PA-DE                       3    3 PA                        16  ADMIN   HT=3
+  A-DE                        1    1 A                         25  CULT    ZA=1
+  A-TA-DE                     1    1 A-TA                       1  CULT    OT=1
+  DI-DE                       1    1 DI                        16  ADMIN   HT=1
+  I-DE                        1    1 I                         39  CULT    ZA=1
+  MA-RE-RI-MI-DE              1    1 MA-RE-RI-MI                0  ADMIN   PH=1
+  PA-RI-DE                    1    1 PA-RI                      0  ADMIN   KH=1
+  PU-DE                       1    1 PU                         4  ADMIN   KH=1
+  RA-RI-DE                    1    1 RA-RI                      1  ADMIN   HT=1
+  SE-WA-AU-DE                 1    1 SE-WA-AU                   0  ADMIN   ZA=1
+
+------------------------------------------------------------------------
+  2.  PER-TOKEN REGISTER + TOP CO-OCCURRENCES
+------------------------------------------------------------------------
+  PA-DE                     occ=3, tids=3
+     stem = 'PA'  (bare stem attested elsewhere: 16 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 3}
+     sites    = {'HT': 3}
+     adj  num/logo/tok/frac/other = 4/2/0/0/0  (all=6)
+     numerals-on-tablet=3, logos-on-tablet=3, cult-neighbour-tids=0
+     top neighbours: KU-RO:3, DI-NA-U:2, QE-PU:2, KU-PA₃-NU:2, SA-RO:1
+
+  A-DE                      occ=1, tids=1
+     stem = 'A'  (bare stem attested elsewhere: 25 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'ZA': 1}
+     adj  num/logo/tok/frac/other = 2/0/0/0/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: DU-RE-ZA-SE:1, MA-ZA:1, MA-KI-DE-TE:1, SA-MA:1, A-MI-TA:1
+
+  A-TA-DE                   occ=1, tids=1
+     stem = 'A-TA'  (bare stem attested elsewhere: 1 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'OT': 1}
+     adj  num/logo/tok/frac/other = 0/0/1/0/0  (all=1)
+     numerals-on-tablet=0, logos-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: A-MA-WA-SI:1, KA-NI-JA-MI:1, I-JA:1, QA-KI-SE-NU-TI:1
+
+  DI-DE                     occ=1, tids=1
+     stem = 'DI'  (bare stem attested elsewhere: 16 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 1/0/0/0/0  (all=1)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: A-KA-RU:1, KU-NI-SU:1, SA-RU:1
+
+  I-DE                      occ=1, tids=1
+     stem = 'I'  (bare stem attested elsewhere: 39 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'ZA': 1}
+     adj  num/logo/tok/frac/other = 1/0/1/0/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: E-TO-RI:1, RA:1, KU-PA:1
+
+  MA-RE-RI-MI-DE            occ=1, tids=1
+     stem = 'MA-RE-RI-MI'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'PH': 1}
+     adj  num/logo/tok/frac/other = 0/0/0/1/0  (all=1)
+     numerals-on-tablet=0, logos-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: TI:1
+
+  PA-RI-DE                  occ=1, tids=1
+     stem = 'PA-RI'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'KH': 1}
+     adj  num/logo/tok/frac/other = 0/1/0/0/0  (all=1)
+     numerals-on-tablet=0, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: KU-KA:1
+
+  PU-DE                     occ=1, tids=1
+     stem = 'PU'  (bare stem attested elsewhere: 4 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'KH': 1}
+     adj  num/logo/tok/frac/other = 2/0/0/0/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: QA-NU-MA:1, NI:1
+
+  RA-RI-DE                  occ=1, tids=1
+     stem = 'RA-RI'  (bare stem attested elsewhere: 1 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 0/0/1/0/0  (all=1)
+     numerals-on-tablet=1, logos-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: WI-SA:1, O:1
+
+  SE-WA-AU-DE               occ=1, tids=1
+     stem = 'SE-WA-AU'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'ZA': 1}
+     adj  num/logo/tok/frac/other = 0/0/1/0/0  (all=1)
+     numerals-on-tablet=0, logos-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: ME-MI-JA-RU:1
+
+------------------------------------------------------------------------
+  3.  REGISTER ROLLUP for -DE
+------------------------------------------------------------------------
+  REGISTER   #TOKENS   #OCC    %OCC
+  ------------------------------------
+  ADMIN            7      9   75.0%
+  CULT             3      3   25.0%
+  PN               0      0    0.0%
+  MIXED            0      0    0.0%
+
+------------------------------------------------------------------------
+  4.  CROSS-REFERENCE -- R331 cult / R337 logo / R332 PN / R338 allative
+------------------------------------------------------------------------
+  PA-DE                     occ=3    tags=R331-CULT
+
+  Summary tag-counts: R331-CULT=3/12, R337-LOGO=0/12, R332-PN=0/12, R338-ALL=0/12, R341/R329-LEX=0/12
+
+------------------------------------------------------------------------
+  5.  HYPOTHESIS TESTS (R367-protocol)
+------------------------------------------------------------------------
+  HYP A : Lexical-class marker (productive noun-suffix)
+     Verdict : PASS
+     Detail  : 7/10 tokens have stem attested as standalone elsewhere (70.0%)
+  HYP B : Grammatical case marker (locative / allative / etc.)
+     Verdict : FAIL
+     Detail  : 1/10 tokens have toponym/allative/cult-place co-occurrence (10.0%)
+  HYP C : PN / patronymic marker (hapax + seal/nodule)
+     Verdict : WEAK
+     Detail  : 9/10 tokens are hapax (single-occ, single-tablet, 90.0%); 0 only on seal/nodule (0.0%); PN-register share = 0.0%
+  HYP D : Particle / coordinator (tok-tok adjacency)
+     Verdict : WEAK
+     Detail  : 3/10 tokens have tok_adj-dominant + low-num pattern (30.0%)
+  HYP E : Phonotactic preference only (polysemous)
+     Verdict : PASS
+     Detail  : 2 registers carry >=15%; top in-ADMIN carrier share = 33.3%
+
+------------------------------------------------------------------------
+  6.  CARRIER-TOKEN DOMINANCE + TIER VERDICT for -DE
+------------------------------------------------------------------------
+  Dominant register     : ADMIN (75.0% of -DE occ)
+  Top carrier token     : PA-DE (25.0% of -DE occ)
+
+  Carrier-dominance check (does ANY single token carry >50% of total occ?)
+  Answer: NO (top carrier = PA-DE at 25.0%)
+
+  OVERALL TIER ASSIGNMENT : TIER-3
+  Description             : polysemous / phonotactic preference (no unified function)
+
+
+========================================================================
+SUFFIX -JE  (R377)
+========================================================================
+  R348 prior (sign-level, all positions): n=14, P_final=57.1%, chi-square p=~weak
+
+------------------------------------------------------------------------
+  0.  CORPUS HEADLINE for -JE
+------------------------------------------------------------------------
+  Distinct -JE-final TOKENS (N>=2 signs) : 6
+  Total token-occurrences of -JE forms    : 6
+
+------------------------------------------------------------------------
+  1.  FULL -JE TOKEN LIST (sorted by occurrences)
+------------------------------------------------------------------------
+  TOKEN                     OCC TIDS STEM                STEM-ATT  REG     SITES
+  --------------------------------------------------------------------------------------------
+  A-JE                        1    1 A                         25  CULT    AK=1
+  A-TA-NA-JE                  1    1 A-TA-NA                    1  CULT    AK=1
+  KA-JE                       1    1 KA                       169  ADMIN   KN=1
+  RI-TA-JE                    1    1 RI-TA                      0  ADMIN   KH=1
+  SE-JE                       1    1 SE                         7  CULT    OT=1
+  TA-NA-MA-JE                 1    1 TA-NA-MA                   0  CULT    PE=1
+
+------------------------------------------------------------------------
+  2.  PER-TOKEN REGISTER + TOP CO-OCCURRENCES
+------------------------------------------------------------------------
+  A-JE                      occ=1, tids=1
+     stem = 'A'  (bare stem attested elsewhere: 25 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'AK': 1}
+     adj  num/logo/tok/frac/other = 0/0/0/0/0  (all=0)
+     numerals-on-tablet=0, logos-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: (none)
+
+  A-TA-NA-JE                occ=1, tids=1
+     stem = 'A-TA-NA'  (bare stem attested elsewhere: 1 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'AK': 1}
+     adj  num/logo/tok/frac/other = 0/0/0/0/0  (all=0)
+     numerals-on-tablet=0, logos-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: (none)
+
+  KA-JE                     occ=1, tids=1
+     stem = 'KA'  (bare stem attested elsewhere: 169 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'KN': 1}
+     adj  num/logo/tok/frac/other = 1/0/0/0/0  (all=1)
+     numerals-on-tablet=1, logos-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: SU-JU-TA:1
+
+  RI-TA-JE                  occ=1, tids=1
+     stem = 'RI-TA'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'KH': 1}
+     adj  num/logo/tok/frac/other = 0/1/0/1/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: DI-SI:1, TE-NU-RE:1, KI-SA-NE:1, MU:1, PA:1
+
+  SE-JE                     occ=1, tids=1
+     stem = 'SE'  (bare stem attested elsewhere: 7 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'OT': 1}
+     adj  num/logo/tok/frac/other = 0/0/1/0/0  (all=1)
+     numerals-on-tablet=0, logos-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: MI:1, RI-DA-U:1
+
+  TA-NA-MA-JE               occ=1, tids=1
+     stem = 'TA-NA-MA'  (bare stem attested elsewhere: 0 occurrences)
+     register = CULT
+     supports = {'CULT': 1}
+     sites    = {'PE': 1}
+     adj  num/logo/tok/frac/other = 0/0/1/0/0  (all=1)
+     numerals-on-tablet=0, logos-on-tablet=0, cult-neighbour-tids=0
+     top neighbours: I-NA:1, TE:1
+
+------------------------------------------------------------------------
+  3.  REGISTER ROLLUP for -JE
+------------------------------------------------------------------------
+  REGISTER   #TOKENS   #OCC    %OCC
+  ------------------------------------
+  ADMIN            2      2   33.3%
+  CULT             4      4   66.7%
+  PN               0      0    0.0%
+  MIXED            0      0    0.0%
+
+------------------------------------------------------------------------
+  4.  CROSS-REFERENCE -- R331 cult / R337 logo / R332 PN / R338 allative
+------------------------------------------------------------------------
+  A-JE                      occ=1    tags=R331-CULT
+  A-TA-NA-JE                occ=1    tags=R331-CULT
+
+  Summary tag-counts: R331-CULT=2/6, R337-LOGO=0/6, R332-PN=0/6, R338-ALL=0/6, R341/R329-LEX=0/6
+
+------------------------------------------------------------------------
+  5.  HYPOTHESIS TESTS (R367-protocol)
+------------------------------------------------------------------------
+  HYP A : Lexical-class marker (productive noun-suffix)
+     Verdict : PASS
+     Detail  : 4/6 tokens have stem attested as standalone elsewhere (66.7%)
+  HYP B : Grammatical case marker (locative / allative / etc.)
+     Verdict : FAIL
+     Detail  : 0/6 tokens have toponym/allative/cult-place co-occurrence (0.0%)
+  HYP C : PN / patronymic marker (hapax + seal/nodule)
+     Verdict : WEAK
+     Detail  : 6/6 tokens are hapax (single-occ, single-tablet, 100.0%); 0 only on seal/nodule (0.0%); PN-register share = 0.0%
+  HYP D : Particle / coordinator (tok-tok adjacency)
+     Verdict : WEAK
+     Detail  : 2/4 tokens have tok_adj-dominant + low-num pattern (50.0%)
+  HYP E : Phonotactic preference only (polysemous)
+     Verdict : PASS
+     Detail  : 2 registers carry >=15%; top in-CULT carrier share = 25.0%
+
+------------------------------------------------------------------------
+  6.  CARRIER-TOKEN DOMINANCE + TIER VERDICT for -JE
+------------------------------------------------------------------------
+  Dominant register     : CULT (66.7% of -JE occ)
+  Top carrier token     : A-JE (16.7% of -JE occ)
+
+  Carrier-dominance check (does ANY single token carry >50% of total occ?)
+  Answer: NO (top carrier = A-JE at 16.7%)
+
+  OVERALL TIER ASSIGNMENT : TIER-3
+  Description             : polysemous / phonotactic preference (no unified function)
+
+
+========================================================================
+SUFFIX -DU  (R377)
+========================================================================
+  R348 prior (sign-level, all positions): n=29, P_final=72.4%, chi-square p=~5e-04
+
+------------------------------------------------------------------------
+  0.  CORPUS HEADLINE for -DU
+------------------------------------------------------------------------
+  Distinct -DU-final TOKENS (N>=2 signs) : 10
+  Total token-occurrences of -DU forms    : 20
+
+------------------------------------------------------------------------
+  1.  FULL -DU TOKEN LIST (sorted by occurrences)
+------------------------------------------------------------------------
+  TOKEN                     OCC TIDS STEM                STEM-ATT  REG     SITES
+  --------------------------------------------------------------------------------------------
+  A-DU                       10   10 A                         25  ADMIN   HT=7, KH=2, TY=1
+  ZU-DU                       2    2 ZU                         5  ADMIN   HT=2
+  A-PU₂-NA-DU                 1    1 A-PU₂-NA                   0  ADMIN   HT=1
+  MA-SI-DU                    1    1 MA-SI                      1  ADMIN   HT=1
+  QE-TI-RA-DU                 1    1 QE-TI-RA                   0  ADMIN   HT=1
+  RA₂-DU                      1    1 RA₂                        3  ADMIN   HT=1
+  SI-DU                       1    1 SI                       118  ADMIN   HT=1
+  SU-DU                       1    1 SU                         8  ADMIN   HT=1
+  WI-DU                       1    1 WI                         2  ADMIN   HT=1
+  WI-NA-DU                    1    1 WI-NA                      0  ADMIN   KH=1
+
+------------------------------------------------------------------------
+  2.  PER-TOKEN REGISTER + TOP CO-OCCURRENCES
+------------------------------------------------------------------------
+  A-DU                      occ=10, tids=10
+     stem = 'A'  (bare stem attested elsewhere: 25 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 10}
+     sites    = {'HT': 7, 'KH': 2, 'TY': 1}
+     adj  num/logo/tok/frac/other = 1/5/6/1/0  (all=13)
+     numerals-on-tablet=9, logos-on-tablet=9, cult-neighbour-tids=0
+     top neighbours: NI:3, KU-RO:2, KU-NI-SU:2, SA-RU:2, DI-DE-RU:2
+
+  ZU-DU                     occ=2, tids=2
+     stem = 'ZU'  (bare stem attested elsewhere: 5 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 2}
+     sites    = {'HT': 2}
+     adj  num/logo/tok/frac/other = 3/0/0/1/0  (all=4)
+     numerals-on-tablet=2, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: KU-ME-TA:1, SI:1, RU-MA-TA:1
+
+  A-PU₂-NA-DU               occ=1, tids=1
+     stem = 'A-PU₂-NA'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 1/1/0/0/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: PU-VIN:1, TE:1
+
+  MA-SI-DU                  occ=1, tids=1
+     stem = 'MA-SI'  (bare stem attested elsewhere: 1 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 0/1/0/0/0  (all=1)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: I:1
+
+  QE-TI-RA-DU               occ=1, tids=1
+     stem = 'QE-TI-RA'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 0/1/0/0/0  (all=1)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: U-KI:1
+
+  RA₂-DU                    occ=1, tids=1
+     stem = 'RA₂'  (bare stem attested elsewhere: 3 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 0/0/1/0/0  (all=1)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: KI:2, TA-NA-TI:1, RI:1, SU-KI:1, TI-DU-NI:1
+
+  SI-DU                     occ=1, tids=1
+     stem = 'SI'  (bare stem attested elsewhere: 118 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 0/0/1/1/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: TI-DA-TA:1, PI-SA:1, TU-PA-DI-DA:1, KA-NA:1, DU-MA-I-NA:1
+
+  SU-DU                     occ=1, tids=1
+     stem = 'SU'  (bare stem attested elsewhere: 8 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 1/0/1/0/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: TA:1, TE:1, SA-RO:1, KU:1, RE-TU:1
+
+  WI-DU                     occ=1, tids=1
+     stem = 'WI'  (bare stem attested elsewhere: 2 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'HT': 1}
+     adj  num/logo/tok/frac/other = 2/0/0/0/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: MA-SI:1
+
+  WI-NA-DU                  occ=1, tids=1
+     stem = 'WI-NA'  (bare stem attested elsewhere: 0 occurrences)
+     register = ADMIN
+     supports = {'ADMIN': 1}
+     sites    = {'KH': 1}
+     adj  num/logo/tok/frac/other = 1/1/0/0/0  (all=2)
+     numerals-on-tablet=1, logos-on-tablet=1, cult-neighbour-tids=0
+     top neighbours: A-DA-KI-SI-KA:1, A-RA-U-DA:1, WI-SA-SA-NE:1, KU-PA-ZU:1, NI:1
+
+------------------------------------------------------------------------
+  3.  REGISTER ROLLUP for -DU
+------------------------------------------------------------------------
+  REGISTER   #TOKENS   #OCC    %OCC
+  ------------------------------------
+  ADMIN           10     20  100.0%
+  CULT             0      0    0.0%
+  PN               0      0    0.0%
+  MIXED            0      0    0.0%
+
+------------------------------------------------------------------------
+  4.  CROSS-REFERENCE -- R331 cult / R337 logo / R332 PN / R338 allative
+------------------------------------------------------------------------
+  WI-NA-DU                  occ=1    tags=R332-PN
+
+  Summary tag-counts: R331-CULT=0/20, R337-LOGO=0/20, R332-PN=1/20, R338-ALL=0/20, R341/R329-LEX=0/20
+
+------------------------------------------------------------------------
+  5.  HYPOTHESIS TESTS (R367-protocol)
+------------------------------------------------------------------------
+  HYP A : Lexical-class marker (productive noun-suffix)
+     Verdict : PASS
+     Detail  : 7/10 tokens have stem attested as standalone elsewhere (70.0%)
+  HYP B : Grammatical case marker (locative / allative / etc.)
+     Verdict : FAIL
+     Detail  : 1/10 tokens have toponym/allative/cult-place co-occurrence (10.0%)
+  HYP C : PN / patronymic marker (hapax + seal/nodule)
+     Verdict : WEAK
+     Detail  : 8/10 tokens are hapax (single-occ, single-tablet, 80.0%); 0 only on seal/nodule (0.0%); PN-register share = 0.0%
+  HYP D : Particle / coordinator (tok-tok adjacency)
+     Verdict : FAIL
+     Detail  : 1/10 tokens have tok_adj-dominant + low-num pattern (10.0%)
+  HYP E : Phonotactic preference only (polysemous)
+     Verdict : WEAK
+     Detail  : 1 registers carry >=15%; top in-ADMIN carrier share = 50.0%
+
+------------------------------------------------------------------------
+  6.  CARRIER-TOKEN DOMINANCE + TIER VERDICT for -DU
+------------------------------------------------------------------------
+  Dominant register     : ADMIN (100.0% of -DU occ)
+  Top carrier token     : A-DU (50.0% of -DU occ)
+
+  Carrier-dominance check (does ANY single token carry >50% of total occ?)
+  Answer: NO (top carrier = A-DU at 50.0%)
+
+  OVERALL TIER ASSIGNMENT : TIER-2
+  Description             : register-bounded with partial function monosemy (single-carrier dominance within one register)
+
+
+========================================================================
+CONSOLIDATED 9-SUFFIX CALIBRATION TABLE
+========================================================================
+After R377, all 9 R348-candidate productive suffixes are calibrated.
+
+  Suffix   R348 P_fin  TIER  Function                                      
+  ----------------------------------------------------------------------
+  -TE      61.2%       T1    R338 allative (unified)                       
+  -RO      86.0%       T3    polysemous (R367)                             
+  -RA2     79.6%       T3    polysemous (R373)                             
+  -NE      73.2%       T3    phonotactic preference (R371)                 
+  -ME      65.8%       T2    Sharruma vocative (R372)                      
+  -SE      63.3%       T3    polysemous / phonotactic (cult-dominant)      
+  -NA      64.9%       T3    polysemous / phonotactic (admin-dominant)     
+  -DE      75.0%       T3    polysemous / phonotactic (admin-dominant)     
+  -JE      57.1%       T3    polysemous / phonotactic (cult-dominant)      
+  -DU      72.4%       T2    register-bounded admin (carrier: A-DU)        
+
+------------------------------------------------------------------------
+METHODOLOGICAL FINDING
+------------------------------------------------------------------------
+
+After R377, the 9-suffix productive-system claim from R348/R362 has
+been fully calibrated under the R367-protocol.  The verdicts are:
+
+  TIER-1 (unified morpheme)            : 1 / 9
+  TIER-2 (register-bounded)            : 2 / 9
+  TIER-3 (polysemous / phonotactic)    : 7 / 9
+  NULL   (insufficient data)           : 0 / 9
+
+  Interpretation:
+    -- Of 9 candidate suffixes flagged by R348 positional bias,
+       only 1 carry a UNIFIED grammatical morpheme function.
+    -- 2 are register-bounded (a single carrier dominates
+       within one register but the suffix is not productive across
+       the lexicon).
+    -- 7 are polysemous: the positional bias reflects
+       phonotactic preferences of the substrate language, not a
+       unified morphological function.
+
+    This calibrates the R348 chi-square finding as NECESSARY BUT NOT
+    SUFFICIENT evidence for grammatical-suffix status.  The 'productive
+    suffix' claim must be qualified: LinA has a small set of unified
+    morphemes (notably -TE allative, R338) and a much larger set of
+    phonologically-loaded endings that DO NOT carry a unified function.
+
+========================================================================
+BOTTOM LINE
+========================================================================
+
+  -SE   n= 29, dom=CULT (51.7%), carrier=A-SE (13.8%), --> TIER-3
+  -NA   n= 47, dom=ADMIN (76.6%), carrier=KI-RE-TA-NA (8.5%), --> TIER-3
+  -DE   n= 12, dom=ADMIN (75.0%), carrier=PA-DE (25.0%), --> TIER-3
+  -JE   n=  6, dom=CULT (66.7%), carrier=A-JE (16.7%), --> TIER-3
+  -DU   n= 20, dom=ADMIN (100.0%), carrier=A-DU (50.0%), --> TIER-2
+
+  Across all 9 R348 candidates after R377:
+    TIER-1 = 1    TIER-2 = 2    TIER-3 = 7    NULL = 0
+
+  The productive-suffix inventory of LinA, as definitively calibrated
+  by R338/R367/R371/R372/R373/R377, comprises a small core of unified
+  morphemes embedded in a larger phonotactically-biased lexicon.
+  Positional final-bias at the sign level (R348 chi-square) flags
+  suffix CANDIDATES but does not establish suffix STATUS.  Suffix
+  status requires (a) register monosemy and (b) carrier-token
+  dominance with a coherent semantic function across the carrier
+  set.  Only -TE meets both criteria across the full inventory.
+
+========================================================================
+END OF R377 RESULTS
+========================================================================
