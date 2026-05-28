@@ -1,0 +1,259 @@
+R353 -- LinA SEAL vs TABLET REGISTER PARTITION
+==============================================================================
+
+Input : data/lineara.xyz/inscriptions.json
+Total inscriptions in corpus      : 1721
+Total token attestations          : 2236
+
+Inscriptions per support category :
+  TABLET       inscriptions=  421    token_attestations= 1105
+  SEAL         inscriptions=  898    token_attestations=  631
+  DEDICATORY   inscriptions=  251    token_attestations=  443
+  NODULE       inscriptions=  151    token_attestations=   57
+  OTHER        inscriptions=    0    token_attestations=    0
+
+SUPPORT MAP USED
+  TABLET      : Tablet | Lames (short thin tablet) | 3-sided bar | 4-sided bar
+  SEAL        : Nodule | Sealing      (clay sealings = seal-stamp impressions)
+  DEDICATORY  : Stone vessel | Stone object | Clay vessel | Architecture |
+                Triton | Loom weight | ivory object | Metal object |
+                Inked inscription | Graffito | Label
+  NODULE      : Roundel  (accounting tag class)
+  OTHER       : (missing/unknown)
+
+Background token-attestation proportions:
+  p(SEAL)       = 0.2822
+  p(DEDICATORY) = 0.1981
+  p(TABLET)     = 0.4942
+  p(NODULE)     = 0.0255
+
+==============================================================================
+A. SEAL-EXCLUSIVE TOKENS  (>=2 attestations, ALL on Nodule/Sealing)
+==============================================================================
+These are TIER-1 candidates for PN/title/short-formula vocabulary.
+
+Count: 3 seal-exclusive tokens (with >=2 attestations)
+
+TOKEN               OCC      chi2       p_raw      p_bonf  IN-R331/R340/R342?  SAMPLE TIDS
+--------------------------------------------------------------------------------------------------------------
+I-RA₂                 8     20.35   6.454e-06   1.872e-04                      HTWa1006 / HTWa1007 / HTWa1008
+SI-KA                 6     15.26   9.361e-05   2.715e-03                      HTWa1014 / HTWa1015 / HTWa1016
+DA-KA                 5     12.72   3.622e-04   1.050e-02                      HTWa1001 / HTWa1002 / HTWa1003
+
+==============================================================================
+B. DEDICATORY-EXCLUSIVE TOKENS  (>=2 attestations, ALL on dedicatory)
+==============================================================================
+These are TIER-1 candidates for cult-context (theonym/votive/formula).
+
+Count: 26 dedicatory-exclusive tokens (with >=2 attestations)
+
+TOKEN                     OCC      chi2       p_raw      p_bonf  IN-R331/R340/R342?
+------------------------------------------------------------------------------------------
+A-TA-I-*301-WA-JA          11     44.52   2.516e-11   7.296e-10  R331,R340
+SI-RU-TE                    7     28.33   1.022e-07   2.964e-06  R331
+JA-SA-SA-RA-ME              7     28.33   1.022e-07   2.964e-06  R331,R340
+I-PI-NA-MA                  6     24.28   8.311e-07   2.410e-05  R331,R340
+I-DA                        5     20.24   6.842e-06   1.984e-04  
+U-NA-KA-NA-SI               4     16.19   5.731e-05   1.662e-03  R331,R340
+SI-PI-KI                    3     12.14   4.929e-04   1.430e-02  
+*28B-NU-MA-RE               3     12.14   4.929e-04   1.430e-02  
+DU-RE-ZA-SE                 3     12.14   4.929e-04   1.430e-02  
+ME                          3     12.14   4.929e-04   1.430e-02  
+QE-SI-ZU-E                  2      8.09   4.439e-03   1.287e-01  
+I-JA                        2      8.09   4.439e-03   1.287e-01  
+SA-MI-DA-E                  2      8.09   4.439e-03   1.287e-01  
+SA-SA-RA-ME                 2      8.09   4.439e-03   1.287e-01  R331
+RE-JA                       2      8.09   4.439e-03   1.287e-01  
+I-SE                        2      8.09   4.439e-03   1.287e-01  
+NU-RO                       2      8.09   4.439e-03   1.287e-01  
+SI-TE                       2      8.09   4.439e-03   1.287e-01  
+KA-DI                       2      8.09   4.439e-03   1.287e-01  
+DA-I-PI-TA                  2      8.09   4.439e-03   1.287e-01  
+A-NE                        2      8.09   4.439e-03   1.287e-01  
+I-PI-NA-MI-NA               2      8.09   4.439e-03   1.287e-01  R331
+JA-JA                       2      8.09   4.439e-03   1.287e-01  
+JA-SI                       2      8.09   4.439e-03   1.287e-01  
+I-DA-MA-TE                  2      8.09   4.439e-03   1.287e-01  R331
+PU₂                         2      8.09   4.439e-03   1.287e-01  
+
+Cross-reference summary:
+  dedicatory-exclusive tokens that are ALSO in R331: 8/26
+  dedicatory-exclusive tokens that are ALSO in R340: 4/26
+  dedicatory-exclusive tokens that are ALSO in R342: 0/26
+  dedicatory-exclusive tokens that are ALSO in R331/R340/R342 union: 8/26
+
+==============================================================================
+C. TABLET-EXCLUSIVE TOKENS  (>=5 attestations, ALL on tablets)
+==============================================================================
+These are TIER-1 candidates for admin/grain/accounting vocabulary.
+
+Count: 12 tablet-exclusive tokens (with >=5 attestations)
+
+TOKEN                     OCC   IN-R337/R340-ADMIN?
+----------------------------------------------------------------------
+SA-RA₂                     20   YES
+KI-RO                      16   YES
+A-DU                       10   
+KU-PA₃-NU                   8   YES
+DA-RE                       7   YES
+MA-DI                       6   
+KA-PA                       6   YES
+SA-RU                       6   YES
+PA₃                         5   
+KU-NI-SU                    5   YES
+SA                          5   
+ZU                          5   
+
+  tablet-exclusive tokens ALSO in R337/R340 admin-grain set: 7/12
+
+==============================================================================
+D. NODULE/ROUNDEL-EXCLUSIVE TOKENS  (>=2 attestations, ALL on Roundels)
+==============================================================================
+Roundels are accounting tags. These are admin counters/labels.
+
+Count: 5 roundel-exclusive tokens
+
+  ZU-DI-RA                    2
+  A-TI-KA-A-DU-KO-MI          2
+  QI                          2
+  TA-NI-KA                    2
+  WA-DI-NI                    2
+
+==============================================================================
+E. CROSS-REGISTER TOKENS  (>=5, in 2+ of TABLET/SEAL/DEDIC/NODULE)
+==============================================================================
+These are CORE LEXICAL items: common nouns or common syllabographic readings.
+
+Count: 33 cross-register tokens
+
+TOKEN                     OCC  TABLET  SEAL  DEDIC  NODULE  OTHER  CATS
+------------------------------------------------------------------------------------------
+KU                        170      18   151      0       1      0  NODULE,SEAL,TABLET
+KA                        169      17   150      1       1      0  DEDICATORY,NODULE,SEAL,TABLET
+SI                        118      20    93      5       0      0  DEDICATORY,SEAL,TABLET
+RO                         95       2    91      1       1      0  DEDICATORY,NODULE,SEAL,TABLET
+NI                         76      68     0      8       0      0  DEDICATORY,TABLET
+TE                         58      25    27      5       1      0  DEDICATORY,NODULE,SEAL,TABLET
+ZE                         47       1    46      0       0      0  SEAL,TABLET
+I                          39       8    25      6       0      0  DEDICATORY,SEAL,TABLET
+KU-RO                      37      36     0      1       0      0  DEDICATORY,TABLET
+TA                         29      13    12      4       0      0  DEDICATORY,SEAL,TABLET
+A                          25      15     3      7       0      0  DEDICATORY,SEAL,TABLET
+KI                         19      15     0      4       0      0  DEDICATORY,TABLET
+O                          17       2     3      0      12      0  NODULE,SEAL,TABLET
+DI                         16      15     0      1       0      0  DEDICATORY,TABLET
+PA                         16      11     0      5       0      0  DEDICATORY,TABLET
+RE                         16      14     0      2       0      0  DEDICATORY,TABLET
+NA                         13       9     0      2       2      0  DEDICATORY,NODULE,TABLET
+TI                         12       8     0      2       2      0  DEDICATORY,NODULE,TABLET
+MA                         11       8     0      3       0      0  DEDICATORY,TABLET
+JA                         11       4     0      7       0      0  DEDICATORY,TABLET
+TU                         11      10     0      1       0      0  DEDICATORY,TABLET
+E                          10       9     0      1       0      0  DEDICATORY,TABLET
+DA                          9       4     1      4       0      0  DEDICATORY,SEAL,TABLET
+RA                          9       6     0      3       0      0  DEDICATORY,TABLET
+RU                          8       6     0      2       0      0  DEDICATORY,TABLET
+QE                          8       7     0      1       0      0  DEDICATORY,TABLET
+SU                          8       6     0      2       0      0  DEDICATORY,TABLET
+NE                          8       7     0      1       0      0  DEDICATORY,TABLET
+SE                          7       4     0      1       2      0  DEDICATORY,NODULE,TABLET
+DI-NA-U                     6       5     0      1       0      0  DEDICATORY,TABLET
+WA                          6       2     0      2       2      0  DEDICATORY,NODULE,TABLET
+JU                          6       4     0      2       0      0  DEDICATORY,TABLET
+MI                          6       3     1      2       0      0  DEDICATORY,SEAL,TABLET
+
+==============================================================================
+F. R331 / R340 / R342 CULT-CONTEXT TOKEN CLUSTERING
+==============================================================================
+For each cult-context candidate (theonym/header/cult-verb/Akrotiri-(J)E),
+show category breakdown.  Hypothesis: these tokens should cluster
+AWAY from TABLET, towards DEDICATORY (cult artifacts).
+
+TOKEN                    SRC             OCC  TAB  SEAL  DED  ROU  OTH   DOMINANT_CAT
+----------------------------------------------------------------------------------------------------
+A-DI-KI-TE               R331              1    0     0    1    0    0   DEDICATORY
+A-JE                     R342              1    0     0    1    0    0   DEDICATORY
+A-KO-A-NE                R331              1    0     0    1    0    0   DEDICATORY
+A-NA-TI-*301-WA-JA       R331              1    0     0    1    0    0   DEDICATORY
+A-RE                     R342              1    0     0    1    0    0   DEDICATORY
+A-RE-SA-NA               R342              1    0     0    1    0    0   DEDICATORY
+A-SA-SA-RA-ME            R331              1    0     0    1    0    0   DEDICATORY
+A-TA-I-*301-WA-JA        R331|R340        11    0     0   11    0    0   DEDICATORY
+A-TA-I-DE-KA                               -  -    -    -    -    -   NOT-ATTESTED
+A-TA-NA-JE               R342              1    0     0    1    0    0   DEDICATORY
+DA-MA-TE                 R331              1    0     0    1    0    0   DEDICATORY
+DA-WA                    R331              1    0     0    1    0    0   DEDICATORY
+DI-DI-KA-SE              R331              1    0     0    1    0    0   DEDICATORY
+DU-WA-TO                 R331              1    0     0    1    0    0   DEDICATORY
+I-DA-MA-TE               R331              2    0     0    2    0    0   DEDICATORY
+I-KI-RU-QE               R342              1    0     0    1    0    0   DEDICATORY
+I-NA-JA-PA-QA            R331              1    0     0    1    0    0   DEDICATORY
+I-NA-JA-RE-TA            R331              1    0     0    1    0    0   DEDICATORY
+I-PI-NA-MA               R331|R340         6    0     0    6    0    0   DEDICATORY
+I-PI-NA-MI-NA            R331              2    0     0    2    0    0   DEDICATORY
+JA-DI-KI-TE                                -  -    -    -    -    -   NOT-ATTESTED
+JA-DI-KI-TU              R331|R340         1    0     0    1    0    0   DEDICATORY
+JA-PA-QA                 R331              1    0     0    1    0    0   DEDICATORY
+JA-SA-SA-RA-ME           R331|R340         7    0     0    7    0    0   DEDICATORY
+JA-TA-I-U-JA                               -  -    -    -    -    -   NOT-ATTESTED
+KA-A-SI-TE               R342              1    0     0    1    0    0   DEDICATORY
+PI-TE-RI                 R331              1    0     0    1    0    0   DEDICATORY
+QI-VIN+TE                                  -  -    -    -    -    -   NOT-ATTESTED
+RE-SA                    R342              1    0     0    1    0    0   DEDICATORY
+RI-QE-TI                                   -  -    -    -    -    -   NOT-ATTESTED
+SA-SA-RA-ME              R331              2    0     0    2    0    0   DEDICATORY
+SI-NI                    R342              1    0     0    1    0    0   DEDICATORY
+SI-RU-TE                 R331              7    0     0    7    0    0   DEDICATORY
+TA-NA-I-*301-U-TI-NU     R331              1    0     0    1    0    0   DEDICATORY
+TA-NA-I-TI                                 -  -    -    -    -    -   NOT-ATTESTED
+TE-ME-DA-I               R342              1    1     0    0    0    0   TABLET
+U-NA-KA-NA-SI            R331|R340         4    0     0    4    0    0   DEDICATORY
+U-NA-KA-NA-TI                              -  -    -    -    -    -   NOT-ATTESTED
+U-NA-RU-KA-JA-SI         R331              1    0     0    1    0    0   DEDICATORY
+U-NA-RU-KA-NA-SI         R331              1    0     0    1    0    0   DEDICATORY
+U-QE-TI                  R331              1    0     0    1    0    0   DEDICATORY
+WI-TE-JA-MU              R331              1    0     0    1    0    0   DEDICATORY
+
+Cult-context clustering verdict:
+  R331/R340/R342 cult tokens attested in corpus     : 35/42
+  Of attested cult tokens, DEDICATORY-dominant      : 34
+  Of attested cult tokens, TABLET-dominant          : 1
+
+==============================================================================
+G. STATISTICAL SUMMARY
+==============================================================================
+Chi-square one-category test, Bonferroni N = 29
+
+Seal-exclusive tokens (>=2):              3
+  Significant at p_bonf < 0.05:           3
+
+Dedicatory-exclusive tokens (>=2):         26
+  Significant at p_bonf < 0.05:           10
+
+Tablet-exclusive tokens (>=5):                 12
+Cross-register tokens (>=5, 2+ cats):     33
+
+==============================================================================
+H. BOTTOM LINE
+==============================================================================
+Hypothesis (R353): tokens partition by support type, with seal-
+exclusive vocabulary = PN/title, and dedicatory-exclusive = cult.
+
+  -- 3 seal-exclusive (>=2 occ) tokens isolated
+  -- 26 dedicatory-exclusive (>=2 occ) tokens isolated
+  -- 12 tablet-exclusive (>=5 occ) tokens isolated
+  -- 33 cross-register (>=5 occ, 2+ cats) tokens isolated
+
+  R331/R340/R342 cult overlap with DEDICATORY-EXCLUSIVE: 8/26 = 30.8%
+
+Caveats:
+  * Single-occurrence tokens excluded (>=2 threshold) to mitigate hapax noise.
+  * "SEAL" category here = clay sealing artifacts (Nodule + Sealing); the
+    LinA corpus has NO "Seal/Signet" support label, so these are
+    seal-IMPRESSED objects, not seals themselves.
+  * Nodule corpus is short (~1 token/inscription average) -- many seal-
+    exclusive tokens are likely PN-fragments rather than full formulae.
+  * Bonferroni correction is conservative; uncorrected p-values are also
+    reported so a parent analysis can re-rank.
+  * Roundels (NODULE category) are counted separately because they are
+    structurally distinct: numerical accounting tags rather than seals.
