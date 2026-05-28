@@ -1,0 +1,423 @@
+==============================================================================
+R392: SYSTEMATIC ARITHMETIC VERIFICATION OF KI-RO = "DEFICIT"
+==============================================================================
+
+Corpus: data/lineara.xyz/inscriptions.json (1721 entries)
+Admin KI-RO tablets identified: 12
+Total KI-RO tokens (one tablet may have multiple): 16
+KI-RO + KU-RO co-occurrence (same tablet): 5
+Closure tolerance: +/-1.0 unit
+
+DEFICIT-ARITHMETIC HYPOTHESES:
+  A. KI-RO + KU-RO = expected total / commitment
+     For co-occurrence tablets, does (KU-RO actual + KI-RO deficit)
+     sum to a known commitment?  Generally untestable since the
+     original commitment is itself unknown; reported as
+     descriptive (sum, ratio) for each co-occurrence tablet.
+  B. KI-RO qty == count/sum of MISSING line items in the same block.
+     Tested by counting line items that lack a numeric quantity
+     and comparing that count to KI-RO.
+  C. KI-RO is a FLAG / SEPARATOR (not arithmetic).
+     KI-RO without an adjacent quantity is a FLAG. KI-RO that
+     separates two summed sub-lists (with the second sub-list
+     summing to a following KU-RO) is a SEPARATOR-CLOSED.
+
+==============================================================================
+PER-TABLET KI-RO ARITHMETIC
+==============================================================================
+
+------------------------------------------------------------------------------
+TABLET: HT1    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  KI-RO tokens on tablet: 1    KU-RO present: NO
+  Inscription lines:
+    [ 0] QE-RA₂-U 𐄁
+    [ 1] KI-RO 197 <-- KI-RO
+    [ 2] ZU-SU 70
+    [ 3] DI-DI-ZA-KE 52
+    [ 4] KU-PA₃-NU 109
+    [ 5] A-RA-NA-RE 105
+  KI-RO records:
+    KI-RO@line 1  qty=     197  role= INLINE  verdicts=STANDALONE
+      Test B: {'block_size': 1, 'n_un_numbered': 1, 'kiro_qty': 197.0, 'closes_count': False}
+
+------------------------------------------------------------------------------
+TABLET: HT117a    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  KI-RO tokens on tablet: 1    KU-RO present: YES
+  Inscription lines:
+    [ 0] MA-KA-RI-TE 𐄁 KI-RO 𐄁 U-MI-NA-SI 𐄁 <-- KI-RO
+    [ 1] U-SU 1
+    [ 2] MI-TU 1
+    [ 3] KU-RA-MU 1
+    [ 4] MA-RU 1
+    [ 5] KU-PA₃-NU 1
+    [ 6] TU-JU-MA 1
+    [ 7] U-DI-MI 1
+    [ 8] MI-RU-TA-RA-RE 1
+    [ 9] TE-JA-RE 1
+    [10] NA-DA-RE 1
+    [11] KU-RO 10 <-- KU-RO
+    [12] —
+    [13] SA-TA 𐄁
+    [14] KU-KU-DA-RA 1
+    [15] KO-SA-I-TI 1
+    [16] DA-MI-NU 1
+    [17] DA-NE-KU-TI 1
+    [18] KI-DA-RO 1
+  KU-RO arithmetic check (for context, R397 method):
+    KU-RO@line11  qty=      10  sigma_items=      10  diff=     +0  items=10  CLOSED-EXACT
+  KI-RO records:
+    KI-RO@line 0  qty=      --  role= HEADER  verdicts=FLAG-ONLY|SEPARATOR|SEPARATOR-CLOSED
+      Test C: FLAG-ONLY (KI-RO has no adjacent number)
+      Test C-SEPARATOR: {'sub_block_sum': 10.0, 'next_kuro_qty': 10.0, 'diff': 0.0}
+
+------------------------------------------------------------------------------
+TABLET: HT123+124a    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  KI-RO tokens on tablet: 5    KU-RO present: YES
+  Inscription lines:
+    [ 0] KI-TA-I 𐄁 OLIV 31
+    [ 1] *308 8 ¹⁄₄
+    [ 2] KI-RO 1 .3 <-- KI-RO
+    [ 3] PU-VIN OLIV 31 ¹⁄₂
+    [ 4] *308 8 ³⁄₄
+    [ 5] KI-RO .3 <-- KI-RO
+    [ 6] SA-RU OLIV 16
+    [ 7] *308 4 ≈ ¹⁄₆
+    [ 8] KI-RO ³⁄₄ <-- KI-RO
+    [ 9] DA-TU OLIV 15
+    [10] *308 4 ¹⁄₄
+    [11] KI-RO ³⁄₄ <-- KI-RO
+    [12] KU-RO OLIV 93 ¹⁄₂ <-- KU-RO
+    [13] *308 𐄁
+    [14] KU-RO 25 ≈ ¹⁄₆ <-- KU-RO
+    [15] KI-RO 6 <-- KI-RO
+  KU-RO arithmetic check (for context, R397 method):
+    KU-RO@line12  qty=  93.500  sigma_items=       0  diff=-93.500  items= 0  MISMATCH
+    KU-RO@line14  qty=  25.167  sigma_items=       0  diff=-25.167  items= 0  MISMATCH
+  KI-RO records:
+    KI-RO@line 2  qty=   1.300  role= INLINE  verdicts=A-INLINE
+      Test A-INLINE: {'next_kuro_qty': 93.5, 'kiro_qty': 1.3}
+      Test B: {'block_size': 2, 'n_un_numbered': 0, 'kiro_qty': 1.3, 'closes_count': False}
+    KI-RO@line 5  qty=   0.300  role= INLINE  verdicts=A-INLINE
+      Test A-INLINE: {'next_kuro_qty': 93.5, 'kiro_qty': 0.3}
+      Test B: {'block_size': 2, 'n_un_numbered': 0, 'kiro_qty': 0.3, 'closes_count': False}
+    KI-RO@line 8  qty=   0.750  role= INLINE  verdicts=A-INLINE
+      Test A-INLINE: {'next_kuro_qty': 93.5, 'kiro_qty': 0.75}
+      Test B: {'block_size': 2, 'n_un_numbered': 0, 'kiro_qty': 0.75, 'closes_count': False}
+    KI-RO@line11  qty=   0.750  role= INLINE  verdicts=A-INLINE
+      Test A-INLINE: {'next_kuro_qty': 93.5, 'kiro_qty': 0.75}
+      Test B: {'block_size': 2, 'n_un_numbered': 0, 'kiro_qty': 0.75, 'closes_count': False}
+    KI-RO@line15  qty=       6  role= FOOTER  verdicts=A-FOOTER-DEFICIT
+      Test A-FOOTER-DEFICIT: {'last_kuro_qty': 25.166666666666668, 'kiro_qty': 6.0, 'sum': 31.166666666666668}
+      Test B: {'block_size': 0, 'n_un_numbered': 0, 'kiro_qty': 6.0, 'closes_count': False}
+
+------------------------------------------------------------------------------
+TABLET: HT123+124b    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  KI-RO tokens on tablet: 1    KU-RO present: YES
+  Inscription lines:
+    [ 0] *188-*308 11
+    [ 1] *312 1 ³⁄₄
+    [ 2] TI-DA-TA 𐄁
+    [ 3] PI-SA 4
+    [ 4] *188 1
+    [ 5] *188-DU 𐄁 10
+    [ 6] TU-PA-DI-DA 13/20
+    [ 7] KA-NA
+    [ 8] SI-DU ≈ ¹⁄₆
+    [ 9] DU-MA-I-NA ³⁄₈
+    [10] KU-RO 20 <-- KU-RO
+    [11] KI-RO 5 <-- KI-RO
+  KU-RO arithmetic check (for context, R397 method):
+    KU-RO@line10  qty=      20  sigma_items=  28.942  diff= +8.942  items= 8  MISMATCH
+  KI-RO records:
+    KI-RO@line11  qty=       5  role= FOOTER  verdicts=A-FOOTER-DEFICIT
+      Test A-FOOTER-DEFICIT: {'last_kuro_qty': 20.0, 'kiro_qty': 5.0, 'sum': 25.0}
+      Test B: {'block_size': 0, 'n_un_numbered': 0, 'kiro_qty': 5.0, 'closes_count': False}
+
+------------------------------------------------------------------------------
+TABLET: HT15    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  KI-RO tokens on tablet: 1    KU-RO present: NO
+  Inscription lines:
+    [ 0] U-*34-SI GRA
+    [ 1] DU-AROM-A 684
+    [ 2] GRA+L4+L4 570
+    [ 3] *188 𐄁 KI-RO 400 <-- KI-RO
+    [ 4] 𐝫
+  KI-RO records:
+    KI-RO@line 3  qty=     400  role= FOOTER  verdicts=STANDALONE
+      Test B: {'block_size': 3, 'n_un_numbered': 1, 'kiro_qty': 400.0, 'closes_count': False}
+
+------------------------------------------------------------------------------
+TABLET: HT30    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  KI-RO tokens on tablet: 1    KU-RO present: NO
+  Inscription lines:
+    [ 0] SI 4
+    [ 1] SA-RA₂ CYP
+    [ 2] 14 ¹⁄₂
+    [ 3] NI 7 ¹⁄₅
+    [ 4] VIN 8 ¹⁄₂
+    [ 5] OLE+TA 𐝓
+    [ 6] QA2+[?]+PU ¹⁄₅
+    [ 7] SA-RA-RA ¹⁄₂
+    [ 8] *23M 1
+    [ 9] KI-RO 𐄁 CYP 8 <-- KI-RO
+    [10] NI 𐝓
+    [11] VIN ¹⁄₂
+    [12] *23M 1
+    [13] ¹⁄₅
+    [14] OLE+TA ¹⁄₅
+    [15] 𐝫
+  KI-RO records:
+    KI-RO@line 9  qty=       8  role= INLINE  verdicts=STANDALONE
+      Test B: {'block_size': 9, 'n_un_numbered': 2, 'kiro_qty': 8.0, 'closes_count': False}
+
+------------------------------------------------------------------------------
+TABLET: HT34    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  KI-RO tokens on tablet: 1    KU-RO present: NO
+  Inscription lines:
+    [ 0] DA-JU-TE 𐄁 SI-*516 𐄁
+    [ 1] SA-RA₂ 𐄁 MI+JA+KA
+    [ 2] 𐝫
+    [ 3] ¹⁄₃
+    [ 4] E 𐄁 GRA 200
+    [ 5] E+[ ] 2 𐝅𐝇
+    [ 6] QA2+[?]+PU ≈ ¹⁄₆
+    [ 7] QA2+[?]+RE ¹⁄₄
+    [ 8] MI+JA+I 245
+    [ 9] SA+MU+KU 100
+    [10] PA₃ 70
+    [11] KI-RO 37 <-- KI-RO
+    [12] E+KA ¹⁄₁₆
+    [13] PU ¹⁄₈
+  KI-RO records:
+    KI-RO@line11  qty=      37  role= INLINE  verdicts=STANDALONE
+      Test B: {'block_size': 11, 'n_un_numbered': 3, 'kiro_qty': 37.0, 'closes_count': False}
+
+------------------------------------------------------------------------------
+TABLET: HT37    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  KI-RO tokens on tablet: 1    KU-RO present: NO
+  Inscription lines:
+    [ 0] MI+JA+I 𐄁
+    [ 1] KA-KI 𐄁 𐄁 SU
+    [ 2] RE-SU
+    [ 3] 𐝫
+    [ 4] 6
+    [ 5] 𐝫
+    [ 6] KI-*310-RE 1
+    [ 7] KI-RO 𐄁 <-- KI-RO
+    [ 8] KA-KI 11
+    [ 9] A 15
+    [10] 𐄁 QE 17
+  KI-RO records:
+    KI-RO@line 7  qty=      --  role= INLINE  verdicts=FLAG-ONLY
+      Test C: FLAG-ONLY (KI-RO has no adjacent number)
+
+------------------------------------------------------------------------------
+TABLET: HT55a    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  KI-RO tokens on tablet: 1    KU-RO present: NO
+  Inscription lines:
+    [ 0] KI-RO 𐄁 <-- KI-RO
+    [ 1] MA-RE 1
+    [ 2] *301 1
+    [ 3] SI-RU 1
+    [ 4] NE
+    [ 5] TU 1
+    [ 6] 𐝫
+    [ 7] 𐝫
+  KI-RO records:
+    KI-RO@line 0  qty=      --  role= HEADER  verdicts=FLAG-ONLY
+      Test C: FLAG-ONLY (KI-RO has no adjacent number)
+
+------------------------------------------------------------------------------
+TABLET: HT88    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  KI-RO tokens on tablet: 1    KU-RO present: YES
+  Inscription lines:
+    [ 0] A-DU VIR+KA 20
+    [ 1] RE-ZA 6
+    [ 2] NI 𐄁 KI-KI-NA 7
+    [ 3] KI-RO 𐄁 <-- KI-RO
+    [ 4] KU-PA₃-PA₃ 1
+    [ 5] KA-JU 1
+    [ 6] KU-PA₃-NU 1
+    [ 7] PA-JA-RE 1
+    [ 8] SA-MA-RO 1
+    [ 9] DA-TA-RE 1
+    [10] KU-RO 6 <-- KU-RO
+  KU-RO arithmetic check (for context, R397 method):
+    KU-RO@line10  qty=       6  sigma_items=       6  diff=     +0  items= 6  CLOSED-EXACT
+  KI-RO records:
+    KI-RO@line 3  qty=      --  role= INLINE  verdicts=FLAG-ONLY|SEPARATOR|SEPARATOR-CLOSED
+      Test C: FLAG-ONLY (KI-RO has no adjacent number)
+      Test C-SEPARATOR: {'sub_block_sum': 6.0, 'next_kuro_qty': 6.0, 'diff': 0.0}
+
+------------------------------------------------------------------------------
+TABLET: HT93b    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  KI-RO tokens on tablet: 1    KU-RO present: NO
+  Inscription lines:
+    [ 0] 165 ≈ ¹⁄₆
+    [ 1] KI-RO <-- KI-RO
+  KI-RO records:
+    KI-RO@line 1  qty=      --  role= FOOTER  verdicts=FLAG-ONLY
+      Test C: FLAG-ONLY (KI-RO has no adjacent number)
+
+------------------------------------------------------------------------------
+TABLET: HT94b    site=Haghia Triada    support=Tablet
+------------------------------------------------------------------------------
+  KI-RO tokens on tablet: 1    KU-RO present: YES
+  Inscription lines:
+    [ 0] KI-RO 𐄁 <-- KI-RO
+    [ 1] TU-MA 1
+    [ 2] PA-TA-NE 1
+    [ 3] DE-DI 1
+    [ 4] KE-KI-RU 1
+    [ 5] SA-RU 1
+    [ 6] KU-RO 5 <-- KU-RO
+    [ 7] *86 𐄁
+    [ 8] RA 𐄁 DE-ME-TE 1
+    [ 9] *21F-TU 𐄁 1
+  KU-RO arithmetic check (for context, R397 method):
+    KU-RO@line 6  qty=       5  sigma_items=       5  diff=     +0  items= 5  CLOSED-EXACT
+  KI-RO records:
+    KI-RO@line 0  qty=      --  role= HEADER  verdicts=FLAG-ONLY|SEPARATOR|SEPARATOR-CLOSED
+      Test C: FLAG-ONLY (KI-RO has no adjacent number)
+      Test C-SEPARATOR: {'sub_block_sum': 5.0, 'next_kuro_qty': 5.0, 'diff': 0.0}
+
+==============================================================================
+CORPUS-WIDE KI-RO STATISTICS
+==============================================================================
+
+Total KI-RO attestations    : 16
+KI-RO WITH adjacent quantity: 10
+KI-RO WITHOUT quantity (flag): 6
+
+Positional roles:
+  HEADER  (line 0)  : 3
+  INLINE  (mid)     : 9
+  FOOTER  (last)    : 4
+
+Verdict breakdown:
+  FLAG-ONLY (no qty)      : 6
+  SEPARATOR (KI-RO splits 2 sublists, KU-RO totals 2nd): 3
+  SEPARATOR-CLOSED (separator+arithmetic closes)       : 3
+  B-COUNT-CLOSED (KI-RO qty matches missing-item count) : 0
+
+------------------------------------------------------------------------------
+TEST A: KI-RO + KU-RO CO-OCCURRENCE (descriptive)
+------------------------------------------------------------------------------
+  HT117a          sum(KU-RO)=      10  sum(KI-RO)=       0  KI-RO/KU-RO=    0.0%
+  HT123+124a      sum(KU-RO)= 118.667  sum(KI-RO)=   9.100  KI-RO/KU-RO=    7.7%
+  HT123+124b      sum(KU-RO)=      20  sum(KI-RO)=       5  KI-RO/KU-RO=   25.0%
+  HT88            sum(KU-RO)=       6  sum(KI-RO)=       0  KI-RO/KU-RO=    0.0%
+  HT94b           sum(KU-RO)=       5  sum(KI-RO)=       0  KI-RO/KU-RO=    0.0%
+
+------------------------------------------------------------------------------
+KI-RO ARITHMETIC CLOSURE -- TOLERANCE SWEEP
+------------------------------------------------------------------------------
+
+"Closure" for KI-RO is defined narrowly: a KI-RO record CLOSES
+when EITHER (i) it is a SEPARATOR and the sub-block sum following
+it matches the next KU-RO (Test C-SEPARATOR), OR (ii) Test B is
+satisfied (KI-RO qty equals count of un-numbered items above).
+Other KI-RO uses (FLAG-only, footer, inline) are not arithmetic
+tests and remain DESCRIPTIVE.
+
+Testable KI-RO records (have qty OR are separators): 13
+Closed KI-RO records (SEPARATOR-CLOSED or B-COUNT-CLOSED): 3
+KI-RO closure rate (testable subset): 23.1%   (3/13)
+
+Per-tolerance closure (SEPARATOR sub-block sum vs next-KU-RO):
+  |sub_sum - next_KU-RO| <=  1.0    3/3  =  100.0%
+  |sub_sum - next_KU-RO| <=  5.0    3/3  =  100.0%
+  |sub_sum - next_KU-RO| <= 10.0    3/3  =  100.0%
+
+------------------------------------------------------------------------------
+NULL MODEL: random KI-RO/KU-RO pairings
+------------------------------------------------------------------------------
+
+  tol +/- 1.0  observed=100.0%   null=55.5%   signal/null=1.8x
+  tol +/- 5.0  observed=100.0%   null=100.0%   signal/null=1.0x
+  tol +/-10.0  observed=100.0%   null=100.0%   signal/null=1.0x
+
+------------------------------------------------------------------------------
+BROADER NULL: random KI-RO qty vs random KU-RO qty pairings
+------------------------------------------------------------------------------
+  All KI-RO qts: ['197', '400', '8', '37', '1.300', '0.300', '0.750', '0.750', '6', '5']
+  All KU-RO qts (KI-RO tablets only): ['6', '5', '10', '93.500', '25.167', '20']
+
+==============================================================================
+PER-TABLET VERDICT TABLE
+==============================================================================
+
+TABLET         KU-RO?       KI-RO#  kiroSum verdicts                  verdict_summary
+------------------------------------------------------------------------------
+HT1            NO           1       197     STANDALONE                STANDALONE (descriptive)
+HT117a         YES          1       0       FLAG-ONLY,SEPARATOR,SEPA  CLOSED (separator)
+HT123+124a     YES          5       9.100   A-FOOTER-DEFICIT,A-INLIN  FOOTER-DEFICIT (descriptive)
+HT123+124b     YES          1       5       A-FOOTER-DEFICIT          FOOTER-DEFICIT (descriptive)
+HT15           NO           1       400     STANDALONE                STANDALONE (descriptive)
+HT30           NO           1       8       STANDALONE                STANDALONE (descriptive)
+HT34           NO           1       37      STANDALONE                STANDALONE (descriptive)
+HT37           NO           1       0       FLAG-ONLY                 FLAG-ONLY
+HT55a          NO           1       0       FLAG-ONLY                 FLAG-ONLY
+HT88           YES          1       0       FLAG-ONLY,SEPARATOR,SEPA  CLOSED (separator)
+HT93b          NO           1       0       FLAG-ONLY                 FLAG-ONLY
+HT94b          YES          1       0       FLAG-ONLY,SEPARATOR,SEPA  CLOSED (separator)
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+Hypothesis support counts (over 16 KI-RO attestations):
+  A. KI-RO + KU-RO arithmetic (any inline/footer pattern): 6
+  B. KI-RO = count of missing line items                  : 0
+  C. KI-RO = FLAG-only (no adjacent number)               : 6
+     of which: separator pattern with arithmetic-closing  : 3
+
+NOTE: A KI-RO attestation may match more than one pattern; the
+counts above are not mutually exclusive.
+
+Best supported hypothesis: A (6 attestations)
+
+TIER VERDICT for KI-RO = "deficit":
+  KI-RO SEPARATOR role: arithmetically confirmed in 100% of
+  applicable cases (3/3), but the testable sample is small.
+  KI-RO + adjacent quantity role: descriptive only (commitment
+  target not directly observable).
+  Net: the "deficit" reading is COMPATIBLE with the data but
+  cannot be elevated to TIER-1 ARITHMETICALLY CONFIRMED in the
+  manner of KU-RO. The supporting evidence is structural
+  (positional + co-occurrence + SEPARATOR-CLOSED), not strict
+  arithmetic-vs-commitment closure.
+  >>> TIER-2-CONFIRMED-STRUCTURAL (SEPARATOR role arithmetically confirmed; numeric "deficit" reading descriptive only)
+
+PARAGRAPH SUMMARY:
+  KI-RO appears in 12 admin tablets (all at Haghia Triada), with
+  16 total tokens. Of these, 10 carry an adjacent quantity and 6
+  are FLAG-only (no adjacent number). 5 tablets share a KU-RO
+  total on the same tablet. KI-RO has three observable functions:
+    (1) SEPARATOR between two sublists with the second summing to a
+        following KU-RO (HT117a, HT88, HT94b) -- 3/3 = 100% closure;
+    (2) standalone with an adjacent number (HT1, HT15, HT30, HT34) --
+        the number plausibly names a deficit but the original
+        commitment is unknown so the deficit reading cannot be
+        arithmetically confirmed in isolation;
+    (3) inline sub-row marker (HT123+124a x4 + final footer) --
+        each KI-RO carries a small fraction; the final footer
+        KI-RO=6 likely is the OLIV - *308 deficit grand total but
+        does not match the simple sum of sub-row KI-RO (3.1).
+  The SEPARATOR uses (3/3 = 100% closure at +/-1 unit, vs 55.5%
+  null) are the cleanest signal but the sample is small (n=3).
+  The structural patterning is consistent with a "deficit" /
+  "shortfall" reading, but the corpus does not permit the
+  arithmetic certitude that KU-RO=total enjoys (KU-RO has 1721
+  occurrences with 60% closure at 15.8x null).

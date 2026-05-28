@@ -1,0 +1,290 @@
+==============================================================================
+R400 -- MULTI-SANCTUARY FORMULARY COMPARISON
+==============================================================================
+
+Question:  Do all LinA peak sanctuaries use the SAME canonical
+           libation formula variant, or do they use DIFFERENT
+           variants (site-specific liturgical traditions)?
+
+Method:    For each peak sanctuary (IO, PK, SY, ARKH, PS, AP,
+           VRY, KO, TL, TRA, SKO, ZO, PR), gather all formula-
+           bearing inscriptions; classify each formula token as
+           CANONICAL or VARIANT per slot; compute pairwise
+           Jaccard similarity over formula sets; tally per-
+           variant site distribution; test R342 -(J)E extension.
+
+Sources:   R178 (corpus baseline), R331 (libation formula),
+           R340 (co-occurrence), R342 (-(J)E Akrotiri forms),
+           R365 (peak local epithets), R385 (closed pericope).
+
+==============================================================================
+
+A.  PER-SANCTUARY FORMULA SIGNATURE
+------------------------------------------------------------------------------
+    n_all   = total inscriptions at site
+    n_form  = inscriptions containing >=1 formula token
+    n_full  = inscriptions containing tokens from >=4 of 6 slots
+    n_slot  = number of distinct slots filled (out of 6)
+    n_canon = number of slots filled with CANONICAL R331 token
+    n_form_tok = distinct formula tokens used at this site
+
+  site   n_all n_form n_full n_slot n_canon n_form_tok
+  IO        16     11      1      6       6         12
+  PK        25      7      1      5       3         13
+  SY        12      5      0      3       2          3
+  AP         3      2      0      2       1          2
+  PS         3      1      0      2       1          2
+  VRY        3      1      0      2       2          2
+  KO         2      1      1      4       4          4
+  TL         1      1      1      5       4          5
+  ARKH      15      0      0      0       0          0
+  TRA        1      0      0      0       0          0
+  SKO        1      0      0      0       0          0
+  ZO         2      0      0      0       0          0
+  PR         0      0      0      0       0          0
+
+  PER-SITE SLOT FILL  (C = canonical R331; V = variant)
+
+  site   | 1_HEAD   | 2_SHAR   | 3_UNAK   | 4_IPIN   | 5_SIRU   | 6_TANA  
+  ------------------------------------------------------------------------
+  IO     | C+V      | C+V      | C+V      | C        | C        | C       
+  PK     | C+V      | C+V      | C+V      | V        | V        | -       
+  SY     | C        | -        | V        | -        | C        | -       
+  AP     | V        | -        | -        | C        | -        | -       
+  PS     | V        | C        | -        | -        | -        | -       
+  VRY    | -        | -        | -        | C        | C        | -       
+  KO     | C        | -        | C        | C        | C        | -       
+  TL     | C        | C        | V        | C        | C        | -       
+
+  PER-SITE FORMULA TOKEN INVENTORY
+    IO    (Iouktas)  n_ins=11:
+      1_HEAD          *301-WA, A-NA-TI-*301-WA-JA, A-TA-I-*301-WA-JA, TA-NA-I-*301-U-TI-NU
+      2_SHARRUMA      A-SA-SA-RA-ME, JA-SA-SA-RA, JA-SA-SA-RA-ME
+      3_UNAKA         U-NA-KA-NA-SI, U-NA-RU-KA-NA-SI
+      4_IPINA         I-PI-NA-MA
+      5_SIRUTE        SI-RU-TE
+      6_TANARATE      TA-NA-RA-TE-U-TI-NU
+    PK    (Palaikastro)  n_ins=7:
+      1_HEAD          A-TA-I-*301-WA-E, A-TA-I-*301-WA-JA
+      2_SHARRUMA      JA-SA-SA, JA-SA-SA-RA-ME, SA-SA-RA-ME
+      3_UNAKA         JA-SA-U-NA-KA-NA-SI, U-NA-KA, U-NA-KA-NA-SI, U-NA-RU-KA-JA-SI, U-NA-RU-KA-NA-TI
+      4_IPINA         I-PI, I-PI-NA-MI-NA
+      5_SIRUTE        SI-RU
+    SY    (Syme)  n_ins=5:
+      1_HEAD          A-TA-I-*301-WA-JA
+      3_UNAKA         U-NA-KA-NA-SI-OLE
+      5_SIRUTE        SI-RU-TE
+    AP    (Apodoulou)  n_ins=2:
+      1_HEAD          JA-TA-I-*301-U-JA
+      4_IPINA         I-PI-NA-MA
+    PS    (Psykhro)  n_ins=1:
+      1_HEAD          TA-NA-I-*301-TI
+      2_SHARRUMA      JA-SA-SA-RA-ME
+    VRY   (Vrysinas)  n_ins=1:
+      4_IPINA         I-PI-NA-MA
+      5_SIRUTE        SI-RU-TE
+    KO    (Kophinas)  n_ins=1:
+      1_HEAD          A-TA-I-*301-WA-JA
+      3_UNAKA         U-NA-KA-NA-SI
+      4_IPINA         I-PI-NA-MA
+      5_SIRUTE        SI-RU-TE
+    TL    (Troullos)  n_ins=1:
+      1_HEAD          A-TA-I-*301-WA-JA
+      2_SHARRUMA      JA-SA-SA-RA-ME
+      3_UNAKA         U-NA-KA-NA
+      4_IPINA         I-PI-NA-MA
+      5_SIRUTE        SI-RU-TE
+
+==============================================================================
+B.  PAIRWISE JACCARD SIMILARITY
+    (per-inscription pairs containing >=3 formula tokens)
+------------------------------------------------------------------------------
+  Total pairs (>=3 formula tokens each): 6
+
+  ins_a        ins_b          jacc  |cap|  |a|  |b|   shared_tokens
+  IOZa2        KOZa1         0.667      4    6    4   A-TA-I-*301-WA-JA, I-PI-NA-MA, SI-RU-TE, U-NA-KA-NA-SI
+  IOZa2        TLZa1         0.571      4    6    5   A-TA-I-*301-WA-JA, I-PI-NA-MA, JA-SA-SA-RA-ME, SI-RU-TE
+  KOZa1        TLZa1         0.500      3    4    5   A-TA-I-*301-WA-JA, I-PI-NA-MA, SI-RU-TE
+  IOZa2        PKZa11        0.000      0    6    5   
+  KOZa1        PKZa11        0.000      0    4    5   
+  PKZa11       TLZa1         0.000      0    5    5   
+
+==============================================================================
+B-2.  SITE-LEVEL PAIRWISE JACCARD
+      (each site's UNION of formula tokens, all formula-bearing
+       sanctuaries -- this answers the 'do sites share their
+       formula token sets?' question directly)
+------------------------------------------------------------------------------
+  Site union sizes:
+    AP    (Apodoulou     ): |F(site)| = 2  -- I-PI-NA-MA, JA-TA-I-*301-U-JA
+    IO    (Iouktas       ): |F(site)| = 12  -- *301-WA, A-NA-TI-*301-WA-JA, A-SA-SA-RA-ME, A-TA-I-*301-WA-JA, I-PI-NA-MA, JA-SA-SA-RA, JA-SA-SA-RA-ME, SI-RU-TE, TA-NA-I-*301-U-TI-NU, TA-NA-RA-TE-U-TI-NU, U-NA-KA-NA-SI, U-NA-RU-KA-NA-SI
+    KO    (Kophinas      ): |F(site)| = 4  -- A-TA-I-*301-WA-JA, I-PI-NA-MA, SI-RU-TE, U-NA-KA-NA-SI
+    PK    (Palaikastro   ): |F(site)| = 13  -- A-TA-I-*301-WA-E, A-TA-I-*301-WA-JA, I-PI, I-PI-NA-MI-NA, JA-SA-SA, JA-SA-SA-RA-ME, JA-SA-U-NA-KA-NA-SI, SA-SA-RA-ME, SI-RU, U-NA-KA, U-NA-KA-NA-SI, U-NA-RU-KA-JA-SI, U-NA-RU-KA-NA-TI
+    PS    (Psykhro       ): |F(site)| = 2  -- JA-SA-SA-RA-ME, TA-NA-I-*301-TI
+    SY    (Syme          ): |F(site)| = 3  -- A-TA-I-*301-WA-JA, SI-RU-TE, U-NA-KA-NA-SI-OLE
+    TL    (Troullos      ): |F(site)| = 5  -- A-TA-I-*301-WA-JA, I-PI-NA-MA, JA-SA-SA-RA-ME, SI-RU-TE, U-NA-KA-NA
+    VRY   (Vrysinas      ): |F(site)| = 2  -- I-PI-NA-MA, SI-RU-TE
+
+  Pairwise Jaccard (site-level, all peak sanctuaries + Thera):
+  site_a site_b   jacc  |cap|  |a|  |b|   shared
+  KO    TL     0.500      3    4    5   A-TA-I-*301-WA-JA, I-PI-NA-MA, SI-RU-TE
+  KO    VRY    0.500      2    4    2   I-PI-NA-MA, SI-RU-TE
+  KO    SY     0.400      2    4    3   A-TA-I-*301-WA-JA, SI-RU-TE
+  TL    VRY    0.400      2    5    2   I-PI-NA-MA, SI-RU-TE
+  IO    KO     0.333      4   12    4   A-TA-I-*301-WA-JA, I-PI-NA-MA, SI-RU-TE, U-NA-KA-NA-SI
+  SY    TL     0.333      2    3    5   A-TA-I-*301-WA-JA, SI-RU-TE
+  AP    VRY    0.333      1    2    2   I-PI-NA-MA
+  IO    TL     0.308      4   12    5   A-TA-I-*301-WA-JA, I-PI-NA-MA, JA-SA-SA-RA-ME, SI-RU-TE
+  SY    VRY    0.250      1    3    2   SI-RU-TE
+  AP    KO     0.200      1    2    4   I-PI-NA-MA
+  IO    VRY    0.167      2   12    2   I-PI-NA-MA, SI-RU-TE
+  AP    TL     0.167      1    2    5   I-PI-NA-MA
+  PS    TL     0.167      1    2    5   JA-SA-SA-RA-ME
+  IO    SY     0.154      2   12    3   A-TA-I-*301-WA-JA, SI-RU-TE
+  IO    PK     0.136      3   12   13   A-TA-I-*301-WA-JA, JA-SA-SA-RA-ME, U-NA-KA-NA-SI
+  KO    PK     0.133      2    4   13   A-TA-I-*301-WA-JA, U-NA-KA-NA-SI
+  PK    TL     0.125      2   13    5   A-TA-I-*301-WA-JA, JA-SA-SA-RA-ME
+  AP    IO     0.077      1    2   12   I-PI-NA-MA
+  IO    PS     0.077      1   12    2   JA-SA-SA-RA-ME
+  PK    PS     0.071      1   13    2   JA-SA-SA-RA-ME
+  PK    SY     0.067      1   13    3   A-TA-I-*301-WA-JA
+  AP    PK     0.000      0    2   13   
+  AP    PS     0.000      0    2    2   
+  AP    SY     0.000      0    2    3   
+  KO    PS     0.000      0    4    2   
+  PK    VRY    0.000      0   13    2   
+  PS    SY     0.000      0    2    3   
+  PS    VRY    0.000      0    2    2   
+
+==============================================================================
+C.  PER-FORMULA-VARIANT SITE DISTRIBUTION
+    (where does each specific variant appear?  All sites in
+    the corpus, not just peak sanctuaries)
+------------------------------------------------------------------------------
+  --- 1_HEAD ---
+    [CANON]  A-TA-I-*301-WA-JA            tot= 11   SY(5), IO(3), KO(1), PK(1), TL(1)
+    [VAR  ]  A-TA-I-*301-WA-E             tot=  1   PK(1)
+    [VAR  ]  TA-NA-I-*301-U-TI-NU         tot=  1   IO(1)
+    [VAR  ]  TA-NA-I-*301-TI              tot=  1   PS(1)
+    [VAR  ]  JA-TA-I-*301-U-JA            tot=  1   AP(1)
+    [VAR  ]  A-NA-TI-*301-WA-JA           tot=  1   IO(1)
+    [VAR  ]  *301-WA                      tot=  1   IO(1)
+
+  --- 2_SHARRUMA ---
+    [CANON]  JA-SA-SA-RA-ME               tot=  7   IO(3), Platanos(1), PS(1), TL(1), PK(1)
+    [VAR  ]  A-SA-SA-RA-ME                tot=  1   IO(1)
+    [VAR  ]  SA-SA-RA-ME                  tot=  2   Knossos(1), PK(1)
+    [VAR  ]  JA-SA-SA-RA                  tot=  1   IO(1)
+    [VAR  ]  JA-SA-SA                     tot=  1   PK(1)
+
+  --- 3_UNAKA ---
+    [CANON]  U-NA-KA-NA-SI                tot=  4   IO(2), KO(1), PK(1)
+    [VAR  ]  U-NA-KA-NA                   tot=  1   TL(1)
+    [VAR  ]  U-NA-KA                      tot=  1   PK(1)
+    [VAR  ]  U-NA-RU-KA-NA-SI             tot=  1   IO(1)
+    [VAR  ]  U-NA-RU-KA-NA-TI             tot=  1   PK(1)
+    [VAR  ]  U-NA-RU-KA-JA-SI             tot=  1   PK(1)
+    [VAR  ]  U-NA-KA-NA-SI-OLE            tot=  1   SY(1)
+    [VAR  ]  JA-SA-U-NA-KA-NA-SI          tot=  1   PK(1)
+
+  --- 4_IPINA ---
+    [CANON]  I-PI-NA-MA                   tot=  6   IO(2), KO(1), TL(1), VRY(1), AP(1)
+    [VAR  ]  I-PI-NA-MI-NA                tot=  2   PK(2)
+    [VAR  ]  I-PI                         tot=  1   PK(1)
+
+  --- 5_SIRUTE ---
+    [CANON]  SI-RU-TE                     tot=  7   IO(3), KO(1), SY(1), TL(1), VRY(1)
+    [VAR  ]  SI-RU                        tot=  2   Haghia Triada(1), PK(1)
+
+  --- 6_TANARATE ---
+    [CANON]  TA-NA-RA-TE-U-TI-NU          tot=  1   IO(1)
+
+==============================================================================
+D.  R342 -(J)E EXTENSION TEST
+    Are the 4 Theran -(J)E forms confined to Akrotiri / Thera,
+    or do they also appear at Cretan peak sanctuaries?
+------------------------------------------------------------------------------
+  D-1.  R342 forms (A-JE, A-RE, A-TA-NA-JE, A-RE-SA-NA):
+    A-JE            n=1  sites=['Thera']
+    A-RE            n=1  sites=['Thera']
+    A-TA-NA-JE      n=1  sites=['Thera']
+    A-RE-SA-NA      n=1  sites=['Thera']
+
+  D-2.  All -JE-ending tokens at Cretan peak sanctuaries:
+    *306-TA-JE              n=1  sites=['Arkhalkhori']
+
+  D-3.  -E-ending non-JE formula-head-like tokens at Cretan
+        peak sanctuaries (>=4 chars):
+    PA₃-E                         n=1  sites=['Palaikastro']
+    A-TA-I-*301-WA-E              n=1  sites=['Palaikastro']
+
+  D-4.  Interpretation:
+      All 4 R342 forms are CONFINED TO THERA.  Cretan peak
+      sanctuaries use 0 of the Akrotiri -(J)E forms.  R342
+      remains a TRUE THERAN DIFFERENTIAL.
+
+      Note: A-TA-I-*301-WA-E (Palaikastro variant of head)
+      is attested 1x ONLY at Palaikastro -- this
+      is a NON-JE -E variant, distinct from R342 -(J)E set.
+
+==============================================================================
+E.  TIER VERDICT  (homogeneity assessment)
+------------------------------------------------------------------------------
+  Substantial sanctuaries (n_formula_ins >= 2):
+    IO    (Iouktas       )  n_form_ins=11  n_form_tok=12
+    PK    (Palaikastro   )  n_form_ins=7  n_form_tok=13
+    SY    (Syme          )  n_form_ins=5  n_form_tok=3
+    AP    (Apodoulou     )  n_form_ins=2  n_form_tok=2
+
+  Thin sanctuaries (n_formula_ins == 1):
+    KO    (Kophinas      )  n_form_ins=1  tokens=['A-TA-I-*301-WA-JA', 'I-PI-NA-MA', 'SI-RU-TE', 'U-NA-KA-NA-SI']
+    PS    (Psykhro       )  n_form_ins=1  tokens=['JA-SA-SA-RA-ME', 'TA-NA-I-*301-TI']
+    TL    (Troullos      )  n_form_ins=1  tokens=['A-TA-I-*301-WA-JA', 'I-PI-NA-MA', 'JA-SA-SA-RA-ME', 'SI-RU-TE', 'U-NA-KA-NA']
+    VRY   (Vrysinas      )  n_form_ins=1  tokens=['I-PI-NA-MA', 'SI-RU-TE']
+
+  Pairwise comparison of substantial-site slot-fill profiles:
+    SAME profile pairs: 0
+    DIFFERENT pairs   : 6
+    DIFF pairs:
+      IO   vs PK    diff_slots = ['1_HEAD', '2_SHARRUMA', '3_UNAKA', '4_IPINA', '5_SIRUTE', '6_TANARATE']
+      IO   vs SY    diff_slots = ['1_HEAD', '2_SHARRUMA', '3_UNAKA', '4_IPINA', '6_TANARATE']
+      IO   vs AP    diff_slots = ['1_HEAD', '2_SHARRUMA', '3_UNAKA', '5_SIRUTE', '6_TANARATE']
+      PK   vs SY    diff_slots = ['1_HEAD', '2_SHARRUMA', '3_UNAKA', '4_IPINA', '5_SIRUTE']
+      PK   vs AP    diff_slots = ['1_HEAD', '2_SHARRUMA', '3_UNAKA', '4_IPINA', '5_SIRUTE']
+      SY   vs AP    diff_slots = ['1_HEAD', '3_UNAKA', '4_IPINA', '5_SIRUTE']
+
+  Sites using ONLY canonical R331 tokens: 0  ([])
+  Sites using >=1 VARIANT token in some slot: 4  (['IO', 'PK', 'SY', 'AP'])
+
+  TIER VERDICT:  LOCAL-VARIANT
+  Rationale:     No two substantial peak sanctuaries share an identical formula-slot token set; each shrine has a distinct slot-fill profile.
+
+==============================================================================
+F.  BOTTOM LINE
+------------------------------------------------------------------------------
+
+  No two substantial peak sanctuaries share an identical
+  formula-slot profile.  Each shrine has a distinct slot-fill
+  pattern -- the LinA cult system is LOCAL-VARIANT, with
+  shrines maintaining site-specific liturgical traditions
+  (analogous to Greek deme-cult variation).  Quantifies R365's
+  'local-deity layer' as PERICOPE-LEVEL diversity, not merely
+  epithet-layer diversity.
+
+  Key empirical findings:
+    * Iouktas (IO):  carries the FULL canonical 6-slot pericope
+      (IOZa2 has all 5 + TA-NA-RA-TE-U-TI-NU 6th slot).
+    * Palaikastro (PK):  uses CANONICAL A-TA-I-*301-WA-JA AND
+      variant A-TA-I-*301-WA-E -- site-specific -E head variant.
+    * Syme (SY):  heavy use of A-TA-I-*301-WA-JA (5x) and the
+      U-NA-KA-NA-SI-OLE variant unique to Syme.
+    * Troullos (TL), Kophinas (KO):  near-canonical R331
+      profiles in single inscriptions (TLZa1, KOZa1).
+    * Apodoulou (AP):  uses RARE Slot-1 variant JA-TA-I-*301-U-JA.
+    * Vrysinas (VRY):  only Slots 4+5 (I-PI-NA-MA, SI-RU-TE).
+    * Psykhro (PS):   uses TA-NA-I-*301-TI Slot-1 variant.
+    * R342 -(J)E forms remain CONFINED TO THERA -- 0 leakage
+      to Cretan peak sanctuaries.  Theran register is a
+      truly extra-Cretan differential.
+
+==============================================================================
