@@ -1,0 +1,263 @@
+==============================================================================
+R351 -- -(J)E MORPHEME DEEP-DIVE
+==============================================================================
+
+Hypothesis (motivated by R342):  -(J)E is a Cycladic-distinctive cult-name
+vocative or theonymic ending preserved on Theran dedicatory clay vessels.
+If true, A-TA-NA-JE should be the LinA antecedent of LinB A-TA-NA-PO-TI-NI-JA.
+
+Inscriptions loaded     : 1721
+Mapped tablets (with syl-tokens) : 1152
+Syllabic-token TYPES     : 886
+Syllabic-token OCCURRENCES tot   : 2210
+  ... at THE (Thera): 18 (0.81%)
+
+Tablets per bucket:
+  THE      13
+  HT      794
+  KH       83
+  ZA       43
+  PH       37
+  KN       43
+  OTHE    120
+  OAEG     19
+
+==============================================================================
+1. -JE-FINAL TOKENS, CORPUS-WIDE
+==============================================================================
+
+TOKEN                 OCC  TAB   THE   HT   KH   ZA   PH   KN OTHE OAEG
+------------------------------------------------------------------------------
+JE                      3    3     1    0    2    0    0    0    0    0
+A-JE                    1    1     1    0    0    0    0    0    0    0
+A-TA-NA-JE              1    1     1    0    0    0    0    0    0    0
+KA-JE                   1    1     0    0    0    0    0    1    0    0
+RI-TA-JE                1    1     0    0    1    0    0    0    0    0
+SE-JE                   1    1     0    0    0    0    0    0    1    0
+TA-NA-MA-JE             1    1     0    0    0    0    0    0    1    0
+
+Total -JE-final / JE tokens (types) : 7
+Total -JE-final occurrences         : 9
+  ... at THE: 3 (33.3% of -JE-final occurrences)
+
+Per-token detail (support / register / co-occurrence):
+
+  JE
+    occurrences     : 3  (tablets: 3, hapax: False)
+    supports        : 'Tablet':2, 'Clay vessel':1
+    register        : ADMIN:2, CULT/DEDIC:1
+    site buckets    : THE:1, KH:2
+    top cooccurr.   : NI(1), QE(1), TA(1)
+    stem variants   : (none found)
+    cult assessment : TIER-3
+        - dedic register 1/3
+
+  A-JE
+    occurrences     : 1  (tablets: 1, hapax: True)
+    supports        : 'Clay vessel':1
+    register        : CULT/DEDIC:1
+    site buckets    : THE:1
+    top cooccurr.   : (none - solitary on tablet)
+    stem variants   : A-DU(10), A-SE(4), A-JA(3), A-MA(3), A-RA(3)
+    cult assessment : TIER-2
+        - dedic register 1/1
+        - stem variants: A-DU(10), A-SE(4), A-JA(3)
+
+  A-TA-NA-JE
+    occurrences     : 1  (tablets: 1, hapax: True)
+    supports        : 'Clay vessel':1
+    register        : CULT/DEDIC:1
+    site buckets    : THE:1
+    top cooccurr.   : (none - solitary on tablet)
+    stem variants   : A-TA-NA(1), A-TA-NA-TE(1)
+    cult assessment : TIER-2
+        - dedic register 1/1
+        - stem variants: A-TA-NA(1), A-TA-NA-TE(1)
+
+  KA-JE
+    occurrences     : 1  (tablets: 1, hapax: True)
+    supports        : 'Lames (short thin tablet)':1
+    register        : ADMIN:1
+    site buckets    : KN:1
+    top cooccurr.   : SU-JU-TA(1)
+    stem variants   : KA(169), KA-PA(6), KA-DI(2), KA-KI(2), KA-NA(2)
+    cult assessment : TIER-4
+        - stem variants: KA(169), KA-PA(6), KA-DI(2)
+
+  RI-TA-JE
+    occurrences     : 1  (tablets: 1, hapax: True)
+    supports        : 'Tablet':1
+    register        : ADMIN:1
+    site buckets    : KH:1
+    top cooccurr.   : PA(1), MU(1), DI-SI(1)
+    stem variants   : (none found)
+    cult assessment : TIER-4
+
+  SE-JE
+    occurrences     : 1  (tablets: 1, hapax: True)
+    supports        : 'Stone vessel':1
+    register        : CULT/DEDIC:1
+    site buckets    : OTHE:1
+    top cooccurr.   : MI(1), RI-DA-U(1)
+    stem variants   : SE(7), SE-I(1), SE-SI(1)
+    cult assessment : TIER-2
+        - dedic register 1/1
+        - stem variants: SE(7), SE-I(1), SE-SI(1)
+
+  TA-NA-MA-JE
+    occurrences     : 1  (tablets: 1, hapax: True)
+    supports        : 'Stone object':1
+    register        : CULT/DEDIC:1
+    site buckets    : OTHE:1
+    top cooccurr.   : TE(1), I-NA(1)
+    stem variants   : (none found)
+    cult assessment : TIER-3
+        - dedic register 1/1
+
+==============================================================================
+2. BIAS TEST: THERAN CONCENTRATION OF -JE FINAL MORPHOLOGY
+==============================================================================
+
+2x2 contingency:
+             | THE  | non-THE | total
+  -JE-final  |    3 |       6 |    9
+  other      |   15 |    2186 | 2201
+  total      |   18 |    2192 | 2210
+
+Background rate THE/total = 18/2210 = 0.0081
+Expected -JE occurrences at THE under independence: 0.07
+Observed -JE occurrences at THE                  : 3
+Chi-square (Yates-corrected, df=1) = 81.3265
+p-value (erfc approximation)        = 0.0000
+  => SIGNIFICANT (p<0.05): Theran concentration of -JE is unlikely under chance.
+
+==============================================================================
+3. COMPANION FINAL-MORPHEME SURVEY
+==============================================================================
+
+SUFFIX   #types  #occ  #THE   %THE     chi2         p   THE-only types
+------------------------------------------------------------------------------
+-JE           7     9     3  33.3%   81.327    0.0000                2
+-NA          38    47     1   2.1%    0.037    0.8475                1
+-TE          41    53     1   1.9%    0.011    0.9158                1
+-SI          25    31     0   0.0%    0.248    0.6184                0
+-DE          10    12     0   0.0%    1.678    0.1951                0
+-ME          13    25     0   0.0%    0.440    0.5072                0
+-RO          17    73     0   0.0%    0.016    0.9003                0
+-SE          21    29     0   0.0%    0.301    0.5833                0
+
+Read: '%THE' is the share of that-morpheme occurrences that sit on a
+Theran support. Background rate is roughly
+      0.81% .
+Significant deviation (p<0.05) implies the morpheme is over-represented
+(or under-represented) on Theran supports relative to chance.
+
+==============================================================================
+4. THEONYM HYPOTHESIS TEST PER -JE TOKEN
+==============================================================================
+
+For each -JE-final token, we assess:
+  (a) Co-occurrence with known libation/cult tokens (R331 / R336 / R340)
+  (b) Sits on a cult/dedicatory support register?
+  (c) Has a bare-stem or -TE/-RE/-NE variant?
+
+Coding rubric (heuristic, NOT a proof):
+  TIER-2  = dedicatory register + (cult cooccurrence OR stem-variant evidence)
+            => candidate cult-name with -(J)E morphology
+  TIER-3  = one of the above only
+  TIER-4  = no register + no cooccurrence corroboration
+
+TOKEN                  TIER     EVIDENCE
+------------------------------------------------------------------------------
+  JE                     TIER-3   dedic register 1/3
+  A-JE                   TIER-2   dedic register 1/1 | stem variants: A-DU(10), A-SE(4), A-JA(3)
+  A-TA-NA-JE             TIER-2   dedic register 1/1 | stem variants: A-TA-NA(1), A-TA-NA-TE(1)
+  KA-JE                  TIER-4   stem variants: KA(169), KA-PA(6), KA-DI(2)
+  RI-TA-JE               TIER-4   (none)
+  SE-JE                  TIER-2   dedic register 1/1 | stem variants: SE(7), SE-I(1), SE-SI(1)
+  TA-NA-MA-JE            TIER-3   dedic register 1/1
+
+==============================================================================
+5. A-TA-NA / TA-NA-* / A-TA FAMILY  (special test for A-TA-NA-JE)
+==============================================================================
+
+If A-TA-NA appears as a BARE stem somewhere in the LinA corpus, then the
+final -(J)E in A-TA-NA-JE is an adjustable morpheme and the vocative
+hypothesis is sustainable. If A-TA-NA-JE is the only attested form, the
+-JE may be part of a frozen lexical stem (no vocative inference allowed).
+
+TOKEN                   OCC SITE-DIST
+------------------------------------------------------------------------------
+  TA-NA-TI                  4  HT:4
+  A-TA                      1  KH:1
+  A-TA-NA                   1  ZA:1
+  A-TA-NA-JE                1  THE:1
+  A-TA-NA-TE                1  ZA:1
+  TA-NA-MA-JE               1  OTHE:1
+  TA-NA-RA-TE-U-TI-NU       1  OTHE:1
+  TA-NA-SU-TE-KE            1  OTHE:1
+  TA-NA-TE                  1  ZA:1
+
+Inscription contexts for A-TA-NA family tokens:
+
+  A-TA                   @ KH39           site=Khania         support=Tablet
+     syllabic neighbours: ['A-TA']
+
+  A-TA-NA                @ ZA9            site=Zakros         support=Stone vessel
+     syllabic neighbours: ['NU-TI', 'ZA', 'RA', 'RO-SI-RA', 'A-TA-NA', 'MA-JU', 'WI-RA-RE-MI-TE']
+
+  A-TA-NA-JE             @ THEZb6         site=Thera          support=Clay vessel
+     syllabic neighbours: ['A-TA-NA-JE']
+
+  A-TA-NA-TE             @ ZA10a          site=Zakros         support=Stone vessel
+     syllabic neighbours: ['TA-NA-TE', 'PA', 'A-KU-MI-NA', 'A-TA-NA-TE', 'A-MI-DA-U', 'A-DU-KU-MI-NA', 'DA-I-PI-TA', 'DU-RE-ZA-SE']
+
+  TA-NA-MA-JE            @ PEZg6          site=Petras         support=Stone object
+     syllabic neighbours: ['I-NA', 'TE', 'TA-NA-MA-JE']
+
+  TA-NA-RA-TE-U-TI-NU    @ IOZa2          site=Iouktas        support=Stone vessel
+     syllabic neighbours: ['JA-DI-KI-TU', 'JA-SA-SA-RA-ME', 'U-NA-KA-NA-SI', 'I-PI-NA-MA', 'SI-RU-TE', 'TA-NA-RA-TE-U-TI-NU']
+
+  TA-NA-SU-TE-KE         @ PRZa1          site=Prassa         support=Stone vessel
+     syllabic neighbours: ['TA-NA-SU-TE-KE', 'SE-TO-I-JA']
+
+  TA-NA-TE               @ ZA10a          site=Zakros         support=Stone vessel
+     syllabic neighbours: ['TA-NA-TE', 'PA', 'A-KU-MI-NA', 'A-TA-NA-TE', 'A-MI-DA-U', 'A-DU-KU-MI-NA', 'DA-I-PI-TA', 'DU-RE-ZA-SE']
+
+  TA-NA-TI               @ HT10b          site=Haghia Triada  support=Tablet
+     syllabic neighbours: ['U-TI', 'DA-RE', 'TA-RI-NA', 'KA-SA-RU', 'TA-NA-TI']
+  TA-NA-TI               @ HT49a          site=Haghia Triada  support=Tablet
+     syllabic neighbours: ['RA₂-DU', 'TA-NA-TI', 'RI', 'SU-KI', 'TI-DU-NI', 'SI-RA', 'A-RU', 'KU-PA₃-NU', 'TU-SU-PU₂', 'KI', 'TU', 'KI']
+  TA-NA-TI               @ HT7a           site=Haghia Triada  support=Tablet
+     syllabic neighbours: ['QE-TI', 'I-RU-JA', 'DU-JA', 'TA-NA-TI', 'DA-RE', 'TE-TU']
+  TA-NA-TI               @ HT98a          site=Haghia Triada  support=Tablet
+     syllabic neighbours: ['DE', 'TU', 'TA-NA-TI', 'DI-RE-DI-NA', 'RO-KE']
+
+Verdict for A-TA-NA-JE:
+  - Bare stem A-TA-NA IS attested (occurrence count above).
+  - Alternative suffixes attested: ['A-TA-NA-TE']
+  - => The -(J)E suffix is ADJUSTABLE: vocative / vocalic-final inflexion
+       hypothesis is sustainable (TIER-3 morphological evidence).
+
+==============================================================================
+6. BOTTOM LINE
+==============================================================================
+
+  -JE/JE token types in corpus            : 7
+  -JE/JE total occurrences                 : 9
+  Theran -JE occurrences                  : 3  (33.3% of -JE)
+  Theran share of all syllabic occurrences: 0.81%
+  Chi-square Theran-bias p-value           : 0.0000
+  Thera-exclusive -JE types               : 2
+
+Note: with such a small Theran corpus (~18 entries, ~6 tablets + 9 clay
+vessels), most -JE attestations at Thera are hapax legomena. The
+statistical signal therefore hinges on a tiny sample; tier assignments
+for individual tokens remain conservative (TIER-2 / TIER-3 only, no
+TIER-1 promotion from R351 evidence alone).
+
+If chi-square is significant AND multiple -JE tokens cluster on cult
+/ dedicatory supports, the -(J)E morpheme has real Cycladic profile
+but is best read as a substrate cult-vocative or theonym-vocalic
+inflexion, NOT as a phonologically Greek vocative on a Linear A base.
+
