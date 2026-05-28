@@ -1,0 +1,395 @@
+==============================================================================
+R415  FORMAL BAYESIAN RE-SYNTHESIS  --  folding R340-R409 into the joint
+==============================================================================
+
+Starting prior = R311 final point posteriors (latest documented joint,
+reaffirmed at R326; no Bayesian refresh ran between R311 and R415).
+
+  L0 H_NEO            = 0.7680
+  L1 H_AEG_CYCLADIC   = 0.4567
+  L2 H_ANATOLIAN_IE   = 0.4036
+  R311 headline joint = 0.1416
+
+CENTRAL POSITION (pre-registered): most R340-R409 findings bear on
+REGISTER ARCHITECTURE and TYPOLOGY, which constrain language-TYPE but
+are only WEAKLY diagnostic of language-FAMILY AFFILIATION.  Five of the
+eight LRs are therefore 1.00 on the affiliation axes BY DESIGN.
+
+==============================================================================
+A. THE EIGHT EVIDENCE ITEMS  (likelihood ratios + justification)
+==============================================================================
+
+  E1 R397  KU-RO=total arithmetic closure (60% vs 3.8% null, 15.8x)
+      LR = 1.00  on ALL affiliation axes
+        - Bears on: FOUNDATIONAL assumption (admin tablets ARE accounting).
+        - Accounting is a cultural-administrative UNIVERSAL -- near-certain
+        - under EVERY affiliation hypothesis.  Confirms register FUNCTION,
+        - not language FAMILY.  Non-diagnostic of affiliation => LR=1.00.
+        - (Records a foundational-confidence bump qualitatively only.)
+
+  E2 R403  H_AEG_CYCLADIC lexical exclusivity (Thera vs Crete)
+      LR = 1.20  toward H_AEG_CYCLADIC vs H_AEG_LOCAL_NON_CYC (L1)
+        - 0 shared canonical libation tokens; Jaccard 0.027; -(J)E suffix
+        - Theran-exclusive; sign-cosine 0.612.  DIRECTLY affiliation-relevant
+        - at L1: a distinct Theran/Cycladic layer not reducible to Cretan
+        - stock.  THE ONLY genuinely affiliation-moving item.  Modest (1.20)
+        - because (i) tiny Theran corpus N=18, (ii) hapax-dominated dedica-
+        - tions may mask overlap, (iii) cosine 0.612 = same phonology limits
+        - divergence.  Applied with reciprocal down-weight on LOCAL_NON_CYC.
+
+  E3 R399  Old-Palatial cult (SYZa1 MM IIIB canonical formula)
+      LR = 1.05  on L0 H_NEO
+        - Cult lexicon present from ~MM IIIB (~250yr pre-LM IB).  Bears on
+        - cult-system antiquity -> supports the L0 H_NEO old-settled-substrate
+        - reading.  Weakly diagnostic: an old in-situ cult is MORE likely
+        - under an old substrate but not impossible under H_ANAT.  CORRELATED
+        - with E4 (same stability claim) -> pooled in independence audit.
+
+  E4 R386  LinA stable MM IIB -> LM IB (no diachronic evolution)
+      LR = 1.08  on L0 H_NEO (naive)
+        - Sign system, syllabic structure, productive morphology all already
+        - operative in PE1/PE2.  Long in-situ stability favours an OLD
+        - (Neolithic) substrate over a recent intrusive language.  HEAVILY
+        - CORRELATED with E3 -> the two are pooled (geometric mean ~1.065,
+        - applied once) in the independence-discounted run.
+
+  E5 R377/R388  Suffix calibration (only -TE TIER-1 unified)
+      LR = 1.00  on affiliation axes
+        - Of 11 candidate suffixes only -TE is a unified morpheme; weak
+        - inflection.  Constrains TYPOLOGY (agglutinative/isolating, NOT
+        - richly-fusional IE) -- a language-TYPE fact.  Near-neutral on
+        - FAMILY: the L2 umbrella (Anatolian IE) is agglutinating-leaning,
+        - and the attested forms are an ADMIN ACROLECT (register), so
+        - inflectional poverty may be register-driven => LR=1.00.
+
+  E6 R387/R390/R407  Dual-function sign class (*301/*307/*306)
+      LR = 1.00  on ALL affiliation axes
+        - LinA-internal innovations, NO CH ancestor, NO LinB descendant;
+        - KH19 triple ligature confirms scribal class-recognition.  This is
+        - SCRIPT-INTERNAL register architecture -- how the WRITING SYSTEM
+        - encodes registers, not which language family it writes.  Essentially
+        - zero affiliation diagnosticity => LR=1.00.  (ONE finding split over
+        - 3 rounds -> collapsed to a single item in the independence audit.)
+
+  E7 R347  RU-KI-TO=Lyttos triple-attestation (LinA+LinB+Egyptian)
+      LR = 1.03  on L0 H_NEO
+        - Toponym continuity LinA->LinB->Greek + Kom el-Hetan.  Consistent
+        - with R178 substrate-loss model, BUT a place-NAME is the most
+        - family-agnostic lexical class -- toponyms survive complete language
+        - replacement routinely.  Match is semantic/geographic, not a Cretan
+        - WORD in the Egyptian text.  Mild substrate-loss confirmation => 1.03.
+
+  E8 R378  Khania/Malia regional commodity specialization (Bonferroni)
+      LR = 1.00  on ALL affiliation axes
+        - Robust economic-geographic signal in the logogram inventory,
+        - survives admin-only cross-validation.  A REGISTER / economic-
+        - organisation fact -- true of any literate palatial economy
+        - regardless of the scribes' language family => LR=1.00.
+
+  COUNT: 5 of 8 LRs = 1.00 (typology/register, non-diagnostic of family).
+         Only E2 (L1) is materially affiliation-moving; E3/E4/E7 give
+         small L0 nudges via stability + toponym-continuity.
+
+==============================================================================
+B. SEQUENTIAL UPDATE TRACE  (naive: 8 items as independent updates)
+==============================================================================
+
+Affiliation-moving updates only (the five LR=1.00 items leave the
+posteriors unchanged and are omitted from the trace).
+
+Step 1.  E3 (R399) on L0: LR=1.05 toward H_NEO (cult antiquity).
+  L0 after E3:
+    H_NEO                  0.7766   (+0.0086 vs R311)
+    H_ANAT                 0.1627   (-0.0062 vs R311)
+    H_OTHER                0.0607   (-0.0023 vs R311)
+
+Step 2.  E4 (R386) on L0: LR=1.08 toward H_NEO (language stability).
+  L0 after E4:
+    H_NEO                  0.7897   (+0.0131 vs post-E3)
+    H_ANAT                 0.1532   (-0.0095 vs post-E3)
+    H_OTHER                0.0571   (-0.0035 vs post-E3)
+
+Step 3.  E7 (R347) on L0: LR=1.03 toward H_NEO (toponym-continuity).
+  L0 after E7:
+    H_NEO                  0.7945   (+0.0049 vs post-E4)
+    H_ANAT                 0.1497   (-0.0035 vs post-E4)
+    H_OTHER                0.0558   (-0.0013 vs post-E4)
+
+Step 4.  E2 (R403) on L1: LR=1.20 toward H_AEG_CYCLADIC
+         (reciprocal down-weight on H_AEG_LOCAL_NON_CYC).
+  L1 after E2:
+    H_AEG_CYCLADIC         0.5136   (+0.0569 vs R311)
+    H_TYR_AEGEAN           0.1277   (-0.0086 vs R311)
+    H_AEG_LOCAL_NON_CYC    0.1137   (-0.0319 vs R311)
+    H_TYR_ITALIC           0.0872   (-0.0059 vs R311)
+    H_TYR_OTHER            0.0810   (-0.0054 vs R311)
+    H_STEPPE               0.0768   (-0.0051 vs R311)
+
+Step 5.  L2 unchanged (no R340-R409 item bears on L2 affiliation;
+         dual-function + typology findings are register/script-internal).
+
+==============================================================================
+C. FINAL R415 POSTERIORS  (naive base case)
+==============================================================================
+
+L0 (R415 naive):
+    H_NEO                  0.7945   (+0.0265 vs R311)
+    H_ANAT                 0.1497   (-0.0193 vs R311)
+    H_OTHER                0.0558   (-0.0072 vs R311)
+
+L1 (R415 naive):
+    H_AEG_CYCLADIC         0.5136   (+0.0569 vs R311)
+    H_TYR_AEGEAN           0.1277   (-0.0086 vs R311)
+    H_AEG_LOCAL_NON_CYC    0.1137   (-0.0319 vs R311)
+    H_TYR_ITALIC           0.0872   (-0.0059 vs R311)
+    H_TYR_OTHER            0.0810   (-0.0054 vs R311)
+    H_STEPPE               0.0768   (-0.0051 vs R311)
+
+L2 (R415 naive, unchanged):
+    H_ANATOLIAN_IE         0.4036   (+0.0000 vs R311)
+    H_HATTIC               0.2852   (+0.0000 vs R311)
+    H_LUWIC                0.1997   (+0.0000 vs R311)
+    H_TYRSENIAN            0.0575   (+0.0000 vs R311)
+    H_AEGEAN_NEOLITHIC     0.0437   (+0.0000 vs R311)
+    H_OTHER                0.0082   (+0.0000 vs R311)
+    H_HURRIAN              0.0022   (+0.0000 vs R311)
+
+==============================================================================
+D. MODAL TUPLE  (R415 naive base case)
+==============================================================================
+
+  L0 modal: H_NEO                  p = 0.7945
+  L1 modal: H_AEG_CYCLADIC         p = 0.5136   2nd: H_TYR_AEGEAN           p = 0.1277  gap = +0.3859
+  L2 modal: H_ANATOLIAN_IE         p = 0.4036   2nd: H_HATTIC               p = 0.2852  gap = +0.1184
+
+  R415 HEADLINE TUPLE: (H_NEO, H_AEG_CYCLADIC, H_ANATOLIAN_IE)
+  Joint posterior (naive):          0.1647
+  Joint posterior (indep-discount): 0.1625
+
+  R311 headline joint:              0.1416
+  R311 -> R415 delta (naive):       +0.0231
+  R311 -> R415 delta (discounted):  +0.0210
+  STATUS:                           HEADLINE TUPLE PRESERVED (same as R311)
+
+==============================================================================
+E. PER-AXIS MARGINALS  --  BEFORE (R311) vs AFTER (R415)
+==============================================================================
+
+  L0 (substrate base):
+    H_NEO                  R311 0.7680 -> naive 0.7945 (d +0.0265) | disc 0.7841 (d +0.0161)
+    H_ANAT                 R311 0.1690 -> naive 0.1497 (d -0.0193) | disc 0.1573 (d -0.0117)
+    H_OTHER                R311 0.0630 -> naive 0.0558 (d -0.0072) | disc 0.0586 (d -0.0044)
+
+  L1 (Aegean/Cycladic layer):
+    H_AEG_CYCLADIC         R311 0.4567 -> naive 0.5136 (d +0.0569) | disc 0.5136 (d +0.0569)
+    H_AEG_LOCAL_NON_CYC    R311 0.1456 -> naive 0.1137 (d -0.0319) | disc 0.1137 (d -0.0319)
+    H_TYR_AEGEAN           R311 0.1363 -> naive 0.1277 (d -0.0086) | disc 0.1277 (d -0.0086)
+    H_TYR_ITALIC           R311 0.0931 -> naive 0.0872 (d -0.0059) | disc 0.0872 (d -0.0059)
+    H_TYR_OTHER            R311 0.0864 -> naive 0.0810 (d -0.0054) | disc 0.0810 (d -0.0054)
+    H_STEPPE               R311 0.0819 -> naive 0.0768 (d -0.0051) | disc 0.0768 (d -0.0051)
+
+  L2 (Anatolian-area umbrella; UNCHANGED this round):
+    H_ANATOLIAN_IE         R311 0.4036 -> R415 0.4036 (d +0.0000)
+    H_HATTIC               R311 0.2852 -> R415 0.2852 (d +0.0000)
+    H_LUWIC                R311 0.1997 -> R415 0.1997 (d +0.0000)
+    H_TYRSENIAN            R311 0.0575 -> R415 0.0575 (d +0.0000)
+    H_AEGEAN_NEOLITHIC     R311 0.0437 -> R415 0.0437 (d +0.0000)
+    H_OTHER                R311 0.0082 -> R415 0.0082 (d +0.0000)
+    H_HURRIAN              R311 0.0022 -> R415 0.0022 (d +0.0000)
+
+==============================================================================
+F. INDEPENDENCE AUDIT  (naive vs correlation-discounted)
+==============================================================================
+
+  Correlation structure among the 8 items:
+    * E3 (R399 cult antiquity) and E4 (R386 language stability) are the
+      SAME stability claim, two facets.  Naive multiplication double-
+      counts.  Pool -> geometric mean sqrt(1.05*1.08) = 1.0649, applied ONCE.
+    * E6 (R387/R390/R407) is already ONE finding split over 3 rounds;
+      LR=1.00 so collapsing is numerically inert, recorded for honesty.
+    * E1/E5/E8 are LR=1.00 -> no double-count.
+    * E2 (L1) and E7 (L0) are on different axes, ~independent of stability.
+
+  Naive joint headline       : 0.1647
+  Discounted joint headline  : 0.1625
+  Discount effect            : -0.0022
+
+  L0 H_NEO:  R311 0.7680 -> naive 0.7945 -> disc 0.7841
+  (The discount pulls L0 H_NEO back toward the prior because the pooled
+   stability LR (~1.065) is smaller than the naive product 1.05*1.08.)
+
+==============================================================================
+G. SENSITIVITY ANALYSIS
+==============================================================================
+
+  G1. Named cases:
+  case                                                    |  p(NEO) |  p(CYC) | p(ANAT_IE) |   joint
+  ------------------------------------------------------------------------------------------------
+  BASE NAIVE (E2=1.20,E3=1.05,E4=1.08,E7=1.03; E1/E5/E6/E8=1.00) |  0.7945 |  0.5136 |     0.4036 |  0.1647
+  INDEP-DISCOUNTED (E3+E4 pooled -> 1.065 once)           |  0.7841 |  0.5136 |     0.4036 |  0.1625
+  TYPOLOGY-LEAK (E1/E5/E6/E8 each +1.10 on NEO)           |  0.8499 |  0.5136 |     0.4036 |  0.1762
+  E2 R403 WEAK (LR=0.60 -> i.e. CYC vs LOC ~1.0x)         |  0.7945 |  0.2997 |     0.4036 |  0.0961
+  E2 R403 STRONG (LR=2.40)                                |  0.7945 |  0.7051 |     0.4036 |  0.2261
+  ALL LRs 0.5x                                            |  0.3259 |  0.2997 |     0.4036 |  0.0394
+  ALL LRs 2.0x                                            |  0.9687 |  0.7051 |     0.4036 |  0.2756
+
+  G2. Headline-tuple joint range:
+    min   0.0394   (ALL LRs 0.5x)
+    max   0.2756   (ALL LRs 2.0x)
+    range 0.2362
+
+  G3. All-LRs-simultaneous extremes ([0.5x, 2.0x] on E2,E3,E4,E7):
+    all 0.5x : joint = 0.0394
+    all 2.0x : joint = 0.2756
+    spread   : 0.2362
+
+  G4. One-at-a-time influence (swing each LR 0.5x -> 2.0x, others at base):
+  item         |  joint@0.5x |  joint@2.0x |   |swing|
+  ----------------------------------------------------
+  E2_R403      |      0.0961 |      0.2261 |    0.1300
+  E3_R399      |      0.1366 |      0.1835 |    0.0469
+  E4_R386      |      0.1366 |      0.1835 |    0.0469
+  E7_R347      |      0.1366 |      0.1835 |    0.0469
+
+  MOST INFLUENTIAL ITEM: E2_R403  (|swing| = 0.1300)
+  -> This is E2 (R403), the only item carrying a non-trivial,
+     genuinely affiliation-relevant LR.  Every other item moves the
+     headline joint by a small amount or (for the five LR=1.0 items)
+     not at all.
+
+==============================================================================
+H. MONTE CARLO 95% CIs  (n_iter=10000, log-LR sd=0.20; naive base)
+==============================================================================
+
+  Marginal CIs:
+    p(H_NEO)              = 0.7945   95% CI [0.6646, 0.8843]
+    p(H_AEG_CYCLADIC)     = 0.5136   95% CI [0.3927, 0.6288]
+    p(H_AEG_LOCAL_NON_CYC)= 0.1137   95% CI [0.0634, 0.1881]
+    p(H_ANATOLIAN_IE)     = 0.4036   95% CI [0.4036, 0.4036]  (fixed; no L2 update)
+
+  Modal identity stability across MC draws:
+    L0 modal:
+      H_NEO                  = 10000/10000 (100.0%)
+    L1 modal:
+      H_AEG_CYCLADIC         = 9999/10000 (100.0%)
+      H_AEG_LOCAL_NON_CYC    = 1/10000 (0.0%)
+    L2 modal:
+      H_ANATOLIAN_IE         = 10000/10000 (100.0%)
+
+  Joint posterior CIs:
+    (H_NEO, H_AEG_CYCLADIC, H_ANATOLIAN_IE) = 0.1647
+        95% CI [0.1200, 0.2073]  median 0.1629
+    (H_NEO, H_AEG_CYCLADIC, H_HATTIC      ) = 0.1164
+        95% CI [0.0848, 0.1465]
+    (H_NEO, H_AEG_LOCAL_NON_CYC, H_ANATOLIAN_IE) = 0.0365
+        95% CI [0.0199, 0.0610]
+
+==============================================================================
+I. R311 -> R415 EVOLUTION SUMMARY
+==============================================================================
+
+  Headline joint (NEO, CYC, ANAT_IE):
+    R311           : 0.1416
+    R415 naive     : 0.1647   delta = +0.0231
+    R415 discounted: 0.1625   delta = +0.0210
+
+  CYC vs LOCAL_NON_CYC gap (L1):
+    R311: +0.3111
+    R415: +0.3999    delta = +0.0888
+
+  HONEST READING OF THE MOVEMENT:
+    * L2 (the family-affiliation umbrella) is COMPLETELY UNCHANGED:
+      no R340-R409 item bears on L2 affiliation.  The whole 70-round
+      block contributes ZERO to the L2 axis.
+    * L0 H_NEO rises modestly via three weak stability/toponym nudges
+      (0.7680 -> 0.7945 naive, 0.7841 discounted).
+    * L1 H_AEG_CYCLADIC rises via the one genuinely affiliation-
+      relevant item E2/R403 (0.4567 -> 0.5136).
+    * The headline joint moves only because L0 and L1 each tick up a
+      little; the FAMILY question (L2) does not move at all.
+
+==============================================================================
+J. HONEST VERDICT
+==============================================================================
+
+  Does the R340-R409 evidence MATERIALLY change the substrate-
+  AFFILIATION posterior, or does it mostly refine the TYPOLOGY/REGISTER
+  picture while leaving affiliation roughly where R311 left it?
+
+  ANSWER: The latter.  The 70-round block is dominated by
+  register-architecture and typology findings (E1, E5, E6, E8 =
+  LR 1.00; E3/E4/E7 = weak L0 nudges).  These SHARPEN the language-
+  TYPE and register picture enormously -- LinA is now demonstrably an
+  administrative-accounting acrolect with a calibrated suffix system,
+  a three-member dual-function sign class, regional economic
+  specialization, and a cult lexicon stable since the Old-Palatial
+  period -- but NONE of that discriminates between language FAMILIES.
+
+  The ONE materially affiliation-moving item is R403 (E2), which
+  corroborates the L1 H_AEG_CYCLADIC trichotomy (Theran cult layer
+  distinct from Cretan).  It is also the single most influential item
+  in the sensitivity analysis -- but it moves an axis that R311 had
+  already settled (L1 CYCLADIC was modal at 0.4567).  It deepens an
+  existing finding rather than redirecting the family question.
+
+  Net: headline joint 0.1416 -> 0.1647 (naive) / 0.1625 (discounted).
+  The modal tuple (H_NEO, H_AEG_CYCLADIC, H_ANATOLIAN_IE) is
+  PRESERVED.  The L2 family umbrella is byte-for-byte unchanged.
+
+  BOTTOM LINE
+  -----------
+  The R340-R409 evidence is large in volume but narrow in kind: it is
+  overwhelmingly about HOW Linear A was used (register, administration,
+  script-internal architecture) and WHAT TYPE of language it encodes
+  (weakly-inflecting, stable, in-situ), not WHICH FAMILY it belongs to.
+  Accordingly the substrate-AFFILIATION posterior barely moves: the L2
+  Anatolian-area umbrella is untouched, L0 H_NEO ticks up a little on
+  stability grounds, and L1 H_AEG_CYCLADIC is reinforced by the single
+  cross-axis finding (R403).  The headline joint rises from ~0.142 to
+  0.165 (naive) / 0.163 (discounted) -- a refinement,
+  not a re-direction.  The intellectually honest summary is that
+  R340-R409 SHARPENS THE LANGUAGE-TYPE AND REGISTER ARCHITECTURE while
+  LEAVING THE FAMILY-AFFILIATION POSTERIOR ESSENTIALLY WHERE R311 LEFT
+  IT.  Register and typology are weakly diagnostic of affiliation, and
+  the arithmetic reflects exactly that.
+
+==============================================================================
+K. CAVEATS
+==============================================================================
+
+  1. HEURISTIC BAYESIAN.  All LR magnitudes are JUDGEMENT CALLS
+     calibrated from the individual round verdicts.  The deliberate
+     choice to set FIVE of eight LRs to 1.00 is the analytically honest
+     encoding of 'typology/register is weakly diagnostic of family' --
+     it is not an omission.  The TYPOLOGY-LEAK variant (G1) tests what
+     happens if those five DID each carry a small LR=1.10 toward NEO;
+     even then the joint only reaches 0.1762.
+
+  2. E2 (R403) IS THE LOAD-BEARING ITEM and rests on a TINY Theran
+     corpus (N=18).  The WEAK variant (CYC-vs-LOC LR ~ 1.0) is included
+     precisely because the small-N caveat could justify near-zero
+     affiliation force.  Sign-cosine 0.612 shows the phonological
+     inventory is shared, capping how far the layers truly diverge.
+
+  3. L2 UNCHANGED.  No R340-R409 finding bears on the Anatolian-area
+     umbrella.  The dual-function-sign and suffix-calibration work is
+     about LinA's own register system, not about which family supplied
+     the substrate.  Whether the L2 modal is H_ANATOLIAN_IE, H_HATTIC,
+     or H_LUWIC remains methodology-contingent; the umbrella mass
+     (~70%) is carried forward unchanged from R311/R292.
+
+  4. STABILITY != ANTIQUITY-OF-ARRIVAL.  E3/E4 argue that LinA was
+     stable MM IIB -> LM IB.  We read that as MILD support for an old
+     in-situ (Neolithic) substrate (LR 1.05-1.08), but a language that
+     ARRIVED earlier (e.g. an EBA Anatolian intrusion) could also be
+     stable across this window.  Hence the small LRs and the pooling.
+
+  5. CONDITIONAL INDEPENDENCE.  E3+E4 are explicitly pooled.  Residual
+     coupling remains (E2 and E3/E4 both ultimately touch the
+     Aegean/Minoan cultural complex), so even the discounted joint may
+     modestly over-count.  The discounted figure is the more defensible
+     headline.
+
+==============================================================================
+END R415
+==============================================================================
