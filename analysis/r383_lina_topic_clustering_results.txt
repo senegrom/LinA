@@ -1,0 +1,1313 @@
+========================================================================
+R383 -- LinA LATENT TOPIC CLUSTERING within the >=3-distinct-token corpus
+========================================================================
+
+Corpus            : data/lineara.xyz/inscriptions.json (1721 inscriptions)
+Retained (>=3 tok): 295
+Vocab (>=2 attest): 237
+
+Methodology
+-----------
+ - rows = inscriptions, cols = vocab tokens
+ - Jaccard similarity over presence-only token sets
+ - HIERARCHICAL agglomerative clustering, COMPLETE linkage
+   (Lance-Williams MAX update; avoids the chaining of avg-link)
+   snapshot at K in [6,7,8,9,10]
+ - K-MEANS analog on binary token-vectors with cosine, K=8 
+   (best of 10 k-means++-init restarts).  Also K=6 and K=10.
+ - per-cluster: size, top over-represented tokens (lift*coverage),
+   site / support distribution, mean length, mean num-adj rate
+ - topic labels via canonical seed sets:
+     CULT/LIBATION   (R331 R340 R342)
+     GRAIN/ADMIN     (R337 R340 grain-cluster)
+     OLIVE-OIL       (OLE OLIV + KU-RO total)
+     LIVESTOCK       (BOS OVIS CAP SUS EQU)
+     TEXTILE         (TEL TELA LANA *164)
+     WINE            (VIN)
+     STONE-VESSEL    (*411-VS *400-VS ...)
+
+
+========================================================================
+  HAC COMPLETE-LINK  K = 6
+========================================================================
+
+--- Cluster 0  (n=284) ---
+  Proposed topic   : OLIVE-OIL admin ration+GRAIN/ADMIN stockpile+WINE record
+  Top site         : Haghia Triada  (54%)
+  Site dist (top5) : Haghia Triada:152, Khania:40, Zakros:17, Phaistos:11, Knossos:10
+  Support dist (top3): Tablet:223,Stone vessel:39,4-sided bar:4
+  Mean inscription length         : 7.11 tokens
+  Mean numerical-adjacency rate   : 52.7%
+  Top 15 over-represented tokens (lift*cov ranked):
+      NI                            docs=  53  cluster_p=0.187  bg_p=0.180  lift=1.04
+      GRA                           docs=  42  cluster_p=0.148  bg_p=0.146  lift=1.01
+      CYP                           docs=  32  cluster_p=0.113  bg_p=0.108  lift=1.04
+      KU-RO                         docs=  31  cluster_p=0.109  bg_p=0.108  lift=1.01
+      VIN                           docs=  31  cluster_p=0.109  bg_p=0.112  lift=0.98
+      TE                            docs=  25  cluster_p=0.088  bg_p=0.085  lift=1.04
+      VIR+[?]                       docs=  20  cluster_p=0.070  bg_p=0.068  lift=1.04
+      SA-RA₂                        docs=  19  cluster_p=0.067  bg_p=0.064  lift=1.04
+      *304                          docs=  19  cluster_p=0.067  bg_p=0.068  lift=0.99
+      OLE                           docs=  17  cluster_p=0.060  bg_p=0.058  lift=1.04
+      PA                            docs=  16  cluster_p=0.056  bg_p=0.054  lift=1.04
+      TA                            docs=  15  cluster_p=0.053  bg_p=0.051  lift=1.04
+      SI                            docs=  15  cluster_p=0.053  bg_p=0.051  lift=1.04
+      KU                            docs=  14  cluster_p=0.049  bg_p=0.047  lift=1.04
+      OLE+MI                        docs=  14  cluster_p=0.049  bg_p=0.047  lift=1.04
+
+--- Cluster 1  (n=4) ---
+  Proposed topic   : OLIVE-OIL commodity
+  Top site         : Zakros  (100%)
+  Site dist (top5) : Zakros:4
+  Support dist (top3): Stone vessel:4
+  Mean inscription length         : 9.75 tokens
+  Mean numerical-adjacency rate   : 47.8%
+  Top 15 over-represented tokens (lift*cov ranked):
+      GRA+PA                        docs=   4  cluster_p=1.000  bg_p=0.037  lift=26.82
+      KU-PA                         docs=   2  cluster_p=0.500  bg_p=0.014  lift=36.87
+      *516                          docs=   2  cluster_p=0.500  bg_p=0.024  lift=21.07
+      OLIV                          docs=   3  cluster_p=0.750  bg_p=0.054  lift=13.83
+      *171                          docs=   1  cluster_p=0.250  bg_p=0.007  lift=36.87
+      JU                            docs=   1  cluster_p=0.250  bg_p=0.017  lift=14.75
+      RA                            docs=   1  cluster_p=0.250  bg_p=0.027  lift=9.22
+      I                             docs=   1  cluster_p=0.250  bg_p=0.037  lift=6.70
+      OLE+KI                        docs=   1  cluster_p=0.250  bg_p=0.051  lift=4.92
+      *304                          docs=   1  cluster_p=0.250  bg_p=0.068  lift=3.69
+      VIN                           docs=   1  cluster_p=0.250  bg_p=0.112  lift=2.23
+      GRA                           docs=   1  cluster_p=0.250  bg_p=0.146  lift=1.72
+
+--- Cluster 2  (n=3) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Zakros  (100%)
+  Site dist (top5) : Zakros:3
+  Support dist (top3): Stone vessel:3
+  Mean inscription length         : 8.67 tokens
+  Mean numerical-adjacency rate   : 85.4%
+  Top 15 over-represented tokens (lift*cov ranked):
+      SI-PI-KI                      docs=   3  cluster_p=1.000  bg_p=0.010  lift=98.33
+      *28B-NU-MA-RE                 docs=   3  cluster_p=1.000  bg_p=0.010  lift=98.33
+      QE-SI-ZU-E                    docs=   2  cluster_p=0.667  bg_p=0.007  lift=98.33
+      SA-MI-DA-E                    docs=   1  cluster_p=0.333  bg_p=0.007  lift=49.17
+      MA-KA-I-TA                    docs=   1  cluster_p=0.333  bg_p=0.007  lift=49.17
+      KA-DI                         docs=   1  cluster_p=0.333  bg_p=0.007  lift=49.17
+      SE                            docs=   1  cluster_p=0.333  bg_p=0.010  lift=32.78
+      PI                            docs=   1  cluster_p=0.333  bg_p=0.010  lift=32.78
+      E                             docs=   1  cluster_p=0.333  bg_p=0.024  lift=14.05
+
+--- Cluster 3  (n=2) ---
+  Proposed topic   : WINE record
+  Top site         : Zakros  (100%)
+  Site dist (top5) : Zakros:2
+  Support dist (top3): Stone vessel:2
+  Mean inscription length         : 6.50 tokens
+  Mean numerical-adjacency rate   : 55.0%
+  Top 15 over-represented tokens (lift*cov ranked):
+      VIN+RA                        docs=   2  cluster_p=1.000  bg_p=0.010  lift=98.33
+      KA-DI                         docs=   1  cluster_p=0.500  bg_p=0.007  lift=73.75
+      GRA+PA                        docs=   1  cluster_p=0.500  bg_p=0.037  lift=13.41
+      KU-RO                         docs=   1  cluster_p=0.500  bg_p=0.108  lift=4.61
+      VIN                           docs=   1  cluster_p=0.500  bg_p=0.112  lift=4.47
+
+--- Cluster 4  (n=1) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Zakros  (100%)
+  Site dist (top5) : Zakros:1
+  Support dist (top3): Stone vessel:1
+  Mean inscription length         : 3.00 tokens
+  Mean numerical-adjacency rate   : 66.7%
+  Top 15 over-represented tokens (lift*cov ranked):
+
+--- Cluster 5  (n=1) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Zakros  (100%)
+  Site dist (top5) : Zakros:1
+  Support dist (top3): Stone vessel:1
+  Mean inscription length         : 3.00 tokens
+  Mean numerical-adjacency rate   : 0.0%
+  Top 15 over-represented tokens (lift*cov ranked):
+
+  ===> single-site-dominated (>=85% top site): 5/6
+  ===> cross-site clusters: 1/6
+
+========================================================================
+  HAC COMPLETE-LINK  K = 7
+========================================================================
+
+--- Cluster 0  (n=283) ---
+  Proposed topic   : OLIVE-OIL admin ration+GRAIN/ADMIN stockpile+WINE record
+  Top site         : Haghia Triada  (54%)
+  Site dist (top5) : Haghia Triada:152, Khania:40, Zakros:17, Phaistos:11, Knossos:10
+  Support dist (top3): Tablet:223,Stone vessel:38,4-sided bar:4
+  Mean inscription length         : 7.13 tokens
+  Mean numerical-adjacency rate   : 52.9%
+  Top 15 over-represented tokens (lift*cov ranked):
+      NI                            docs=  53  cluster_p=0.187  bg_p=0.180  lift=1.04
+      GRA                           docs=  42  cluster_p=0.148  bg_p=0.146  lift=1.02
+      CYP                           docs=  32  cluster_p=0.113  bg_p=0.108  lift=1.04
+      KU-RO                         docs=  31  cluster_p=0.110  bg_p=0.108  lift=1.01
+      VIN                           docs=  31  cluster_p=0.110  bg_p=0.112  lift=0.98
+      TE                            docs=  25  cluster_p=0.088  bg_p=0.085  lift=1.04
+      VIR+[?]                       docs=  20  cluster_p=0.071  bg_p=0.068  lift=1.04
+      SA-RA₂                        docs=  19  cluster_p=0.067  bg_p=0.064  lift=1.04
+      *304                          docs=  19  cluster_p=0.067  bg_p=0.068  lift=0.99
+      OLE                           docs=  17  cluster_p=0.060  bg_p=0.058  lift=1.04
+      PA                            docs=  16  cluster_p=0.057  bg_p=0.054  lift=1.04
+      TA                            docs=  15  cluster_p=0.053  bg_p=0.051  lift=1.04
+      SI                            docs=  15  cluster_p=0.053  bg_p=0.051  lift=1.04
+      KU                            docs=  14  cluster_p=0.049  bg_p=0.047  lift=1.04
+      OLE+MI                        docs=  14  cluster_p=0.049  bg_p=0.047  lift=1.04
+
+--- Cluster 2  (n=4) ---
+  Proposed topic   : OLIVE-OIL commodity
+  Top site         : Zakros  (100%)
+  Site dist (top5) : Zakros:4
+  Support dist (top3): Stone vessel:4
+  Mean inscription length         : 9.75 tokens
+  Mean numerical-adjacency rate   : 47.8%
+  Top 15 over-represented tokens (lift*cov ranked):
+      GRA+PA                        docs=   4  cluster_p=1.000  bg_p=0.037  lift=26.82
+      KU-PA                         docs=   2  cluster_p=0.500  bg_p=0.014  lift=36.87
+      *516                          docs=   2  cluster_p=0.500  bg_p=0.024  lift=21.07
+      OLIV                          docs=   3  cluster_p=0.750  bg_p=0.054  lift=13.83
+      *171                          docs=   1  cluster_p=0.250  bg_p=0.007  lift=36.87
+      JU                            docs=   1  cluster_p=0.250  bg_p=0.017  lift=14.75
+      RA                            docs=   1  cluster_p=0.250  bg_p=0.027  lift=9.22
+      I                             docs=   1  cluster_p=0.250  bg_p=0.037  lift=6.70
+      OLE+KI                        docs=   1  cluster_p=0.250  bg_p=0.051  lift=4.92
+      *304                          docs=   1  cluster_p=0.250  bg_p=0.068  lift=3.69
+      VIN                           docs=   1  cluster_p=0.250  bg_p=0.112  lift=2.23
+      GRA                           docs=   1  cluster_p=0.250  bg_p=0.146  lift=1.72
+
+--- Cluster 3  (n=3) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Zakros  (100%)
+  Site dist (top5) : Zakros:3
+  Support dist (top3): Stone vessel:3
+  Mean inscription length         : 8.67 tokens
+  Mean numerical-adjacency rate   : 85.4%
+  Top 15 over-represented tokens (lift*cov ranked):
+      SI-PI-KI                      docs=   3  cluster_p=1.000  bg_p=0.010  lift=98.33
+      *28B-NU-MA-RE                 docs=   3  cluster_p=1.000  bg_p=0.010  lift=98.33
+      QE-SI-ZU-E                    docs=   2  cluster_p=0.667  bg_p=0.007  lift=98.33
+      SA-MI-DA-E                    docs=   1  cluster_p=0.333  bg_p=0.007  lift=49.17
+      MA-KA-I-TA                    docs=   1  cluster_p=0.333  bg_p=0.007  lift=49.17
+      KA-DI                         docs=   1  cluster_p=0.333  bg_p=0.007  lift=49.17
+      SE                            docs=   1  cluster_p=0.333  bg_p=0.010  lift=32.78
+      PI                            docs=   1  cluster_p=0.333  bg_p=0.010  lift=32.78
+      E                             docs=   1  cluster_p=0.333  bg_p=0.024  lift=14.05
+
+--- Cluster 4  (n=2) ---
+  Proposed topic   : WINE record
+  Top site         : Zakros  (100%)
+  Site dist (top5) : Zakros:2
+  Support dist (top3): Stone vessel:2
+  Mean inscription length         : 6.50 tokens
+  Mean numerical-adjacency rate   : 55.0%
+  Top 15 over-represented tokens (lift*cov ranked):
+      VIN+RA                        docs=   2  cluster_p=1.000  bg_p=0.010  lift=98.33
+      KA-DI                         docs=   1  cluster_p=0.500  bg_p=0.007  lift=73.75
+      GRA+PA                        docs=   1  cluster_p=0.500  bg_p=0.037  lift=13.41
+      KU-RO                         docs=   1  cluster_p=0.500  bg_p=0.108  lift=4.61
+      VIN                           docs=   1  cluster_p=0.500  bg_p=0.112  lift=4.47
+
+--- Cluster 1  (n=1) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Prassa  (100%)
+  Site dist (top5) : Prassa:1
+  Support dist (top3): Stone vessel:1
+  Mean inscription length         : 3.00 tokens
+  Mean numerical-adjacency rate   : 0.0%
+  Top 15 over-represented tokens (lift*cov ranked):
+
+--- Cluster 5  (n=1) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Zakros  (100%)
+  Site dist (top5) : Zakros:1
+  Support dist (top3): Stone vessel:1
+  Mean inscription length         : 3.00 tokens
+  Mean numerical-adjacency rate   : 66.7%
+  Top 15 over-represented tokens (lift*cov ranked):
+
+--- Cluster 6  (n=1) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Zakros  (100%)
+  Site dist (top5) : Zakros:1
+  Support dist (top3): Stone vessel:1
+  Mean inscription length         : 3.00 tokens
+  Mean numerical-adjacency rate   : 0.0%
+  Top 15 over-represented tokens (lift*cov ranked):
+
+  ===> single-site-dominated (>=85% top site): 6/7
+  ===> cross-site clusters: 1/7
+
+========================================================================
+  HAC COMPLETE-LINK  K = 8
+========================================================================
+
+--- Cluster 0  (n=282) ---
+  Proposed topic   : OLIVE-OIL admin ration+GRAIN/ADMIN stockpile+WINE record
+  Top site         : Haghia Triada  (54%)
+  Site dist (top5) : Haghia Triada:152, Khania:40, Zakros:17, Phaistos:11, Knossos:10
+  Support dist (top3): Tablet:223,Stone vessel:37,4-sided bar:4
+  Mean inscription length         : 7.13 tokens
+  Mean numerical-adjacency rate   : 53.1%
+  Top 15 over-represented tokens (lift*cov ranked):
+      NI                            docs=  53  cluster_p=0.188  bg_p=0.180  lift=1.05
+      GRA                           docs=  42  cluster_p=0.149  bg_p=0.146  lift=1.02
+      CYP                           docs=  32  cluster_p=0.113  bg_p=0.108  lift=1.05
+      KU-RO                         docs=  31  cluster_p=0.110  bg_p=0.108  lift=1.01
+      VIN                           docs=  31  cluster_p=0.110  bg_p=0.112  lift=0.98
+      TE                            docs=  25  cluster_p=0.089  bg_p=0.085  lift=1.05
+      VIR+[?]                       docs=  20  cluster_p=0.071  bg_p=0.068  lift=1.05
+      SA-RA₂                        docs=  19  cluster_p=0.067  bg_p=0.064  lift=1.05
+      *304                          docs=  19  cluster_p=0.067  bg_p=0.068  lift=0.99
+      OLE                           docs=  17  cluster_p=0.060  bg_p=0.058  lift=1.05
+      PA                            docs=  16  cluster_p=0.057  bg_p=0.054  lift=1.05
+      TA                            docs=  15  cluster_p=0.053  bg_p=0.051  lift=1.05
+      SI                            docs=  15  cluster_p=0.053  bg_p=0.051  lift=1.05
+      KU                            docs=  14  cluster_p=0.050  bg_p=0.047  lift=1.05
+      OLE+MI                        docs=  14  cluster_p=0.050  bg_p=0.047  lift=1.05
+
+--- Cluster 3  (n=4) ---
+  Proposed topic   : OLIVE-OIL commodity
+  Top site         : Zakros  (100%)
+  Site dist (top5) : Zakros:4
+  Support dist (top3): Stone vessel:4
+  Mean inscription length         : 9.75 tokens
+  Mean numerical-adjacency rate   : 47.8%
+  Top 15 over-represented tokens (lift*cov ranked):
+      GRA+PA                        docs=   4  cluster_p=1.000  bg_p=0.037  lift=26.82
+      KU-PA                         docs=   2  cluster_p=0.500  bg_p=0.014  lift=36.87
+      *516                          docs=   2  cluster_p=0.500  bg_p=0.024  lift=21.07
+      OLIV                          docs=   3  cluster_p=0.750  bg_p=0.054  lift=13.83
+      *171                          docs=   1  cluster_p=0.250  bg_p=0.007  lift=36.87
+      JU                            docs=   1  cluster_p=0.250  bg_p=0.017  lift=14.75
+      RA                            docs=   1  cluster_p=0.250  bg_p=0.027  lift=9.22
+      I                             docs=   1  cluster_p=0.250  bg_p=0.037  lift=6.70
+      OLE+KI                        docs=   1  cluster_p=0.250  bg_p=0.051  lift=4.92
+      *304                          docs=   1  cluster_p=0.250  bg_p=0.068  lift=3.69
+      VIN                           docs=   1  cluster_p=0.250  bg_p=0.112  lift=2.23
+      GRA                           docs=   1  cluster_p=0.250  bg_p=0.146  lift=1.72
+
+--- Cluster 4  (n=3) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Zakros  (100%)
+  Site dist (top5) : Zakros:3
+  Support dist (top3): Stone vessel:3
+  Mean inscription length         : 8.67 tokens
+  Mean numerical-adjacency rate   : 85.4%
+  Top 15 over-represented tokens (lift*cov ranked):
+      SI-PI-KI                      docs=   3  cluster_p=1.000  bg_p=0.010  lift=98.33
+      *28B-NU-MA-RE                 docs=   3  cluster_p=1.000  bg_p=0.010  lift=98.33
+      QE-SI-ZU-E                    docs=   2  cluster_p=0.667  bg_p=0.007  lift=98.33
+      SA-MI-DA-E                    docs=   1  cluster_p=0.333  bg_p=0.007  lift=49.17
+      MA-KA-I-TA                    docs=   1  cluster_p=0.333  bg_p=0.007  lift=49.17
+      KA-DI                         docs=   1  cluster_p=0.333  bg_p=0.007  lift=49.17
+      SE                            docs=   1  cluster_p=0.333  bg_p=0.010  lift=32.78
+      PI                            docs=   1  cluster_p=0.333  bg_p=0.010  lift=32.78
+      E                             docs=   1  cluster_p=0.333  bg_p=0.024  lift=14.05
+
+--- Cluster 5  (n=2) ---
+  Proposed topic   : WINE record
+  Top site         : Zakros  (100%)
+  Site dist (top5) : Zakros:2
+  Support dist (top3): Stone vessel:2
+  Mean inscription length         : 6.50 tokens
+  Mean numerical-adjacency rate   : 55.0%
+  Top 15 over-represented tokens (lift*cov ranked):
+      VIN+RA                        docs=   2  cluster_p=1.000  bg_p=0.010  lift=98.33
+      KA-DI                         docs=   1  cluster_p=0.500  bg_p=0.007  lift=73.75
+      GRA+PA                        docs=   1  cluster_p=0.500  bg_p=0.037  lift=13.41
+      KU-RO                         docs=   1  cluster_p=0.500  bg_p=0.108  lift=4.61
+      VIN                           docs=   1  cluster_p=0.500  bg_p=0.112  lift=4.47
+
+--- Cluster 1  (n=1) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Palaikastro  (100%)
+  Site dist (top5) : Palaikastro:1
+  Support dist (top3): Stone vessel:1
+  Mean inscription length         : 6.00 tokens
+  Mean numerical-adjacency rate   : 0.0%
+  Top 15 over-represented tokens (lift*cov ranked):
+      NU                            docs=   1  cluster_p=1.000  bg_p=0.007  lift=147.50
+
+--- Cluster 2  (n=1) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Prassa  (100%)
+  Site dist (top5) : Prassa:1
+  Support dist (top3): Stone vessel:1
+  Mean inscription length         : 3.00 tokens
+  Mean numerical-adjacency rate   : 0.0%
+  Top 15 over-represented tokens (lift*cov ranked):
+
+--- Cluster 6  (n=1) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Zakros  (100%)
+  Site dist (top5) : Zakros:1
+  Support dist (top3): Stone vessel:1
+  Mean inscription length         : 3.00 tokens
+  Mean numerical-adjacency rate   : 66.7%
+  Top 15 over-represented tokens (lift*cov ranked):
+
+--- Cluster 7  (n=1) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Zakros  (100%)
+  Site dist (top5) : Zakros:1
+  Support dist (top3): Stone vessel:1
+  Mean inscription length         : 3.00 tokens
+  Mean numerical-adjacency rate   : 0.0%
+  Top 15 over-represented tokens (lift*cov ranked):
+
+  ===> single-site-dominated (>=85% top site): 7/8
+  ===> cross-site clusters: 1/8
+
+========================================================================
+  HAC COMPLETE-LINK  K = 9
+========================================================================
+
+--- Cluster 0  (n=281) ---
+  Proposed topic   : OLIVE-OIL admin ration+GRAIN/ADMIN stockpile+WINE record
+  Top site         : Haghia Triada  (54%)
+  Site dist (top5) : Haghia Triada:152, Khania:40, Zakros:17, Phaistos:11, Knossos:10
+  Support dist (top3): Tablet:223,Stone vessel:36,4-sided bar:4
+  Mean inscription length         : 7.15 tokens
+  Mean numerical-adjacency rate   : 53.3%
+  Top 15 over-represented tokens (lift*cov ranked):
+      NI                            docs=  53  cluster_p=0.189  bg_p=0.180  lift=1.05
+      GRA                           docs=  42  cluster_p=0.149  bg_p=0.146  lift=1.03
+      CYP                           docs=  32  cluster_p=0.114  bg_p=0.108  lift=1.05
+      KU-RO                         docs=  31  cluster_p=0.110  bg_p=0.108  lift=1.02
+      VIN                           docs=  31  cluster_p=0.110  bg_p=0.112  lift=0.99
+      TE                            docs=  25  cluster_p=0.089  bg_p=0.085  lift=1.05
+      VIR+[?]                       docs=  20  cluster_p=0.071  bg_p=0.068  lift=1.05
+      SA-RA₂                        docs=  19  cluster_p=0.068  bg_p=0.064  lift=1.05
+      *304                          docs=  19  cluster_p=0.068  bg_p=0.068  lift=1.00
+      OLE                           docs=  17  cluster_p=0.060  bg_p=0.058  lift=1.05
+      PA                            docs=  16  cluster_p=0.057  bg_p=0.054  lift=1.05
+      TA                            docs=  15  cluster_p=0.053  bg_p=0.051  lift=1.05
+      SI                            docs=  15  cluster_p=0.053  bg_p=0.051  lift=1.05
+      KU                            docs=  14  cluster_p=0.050  bg_p=0.047  lift=1.05
+      OLE+MI                        docs=  14  cluster_p=0.050  bg_p=0.047  lift=1.05
+
+--- Cluster 4  (n=4) ---
+  Proposed topic   : OLIVE-OIL commodity
+  Top site         : Zakros  (100%)
+  Site dist (top5) : Zakros:4
+  Support dist (top3): Stone vessel:4
+  Mean inscription length         : 9.75 tokens
+  Mean numerical-adjacency rate   : 47.8%
+  Top 15 over-represented tokens (lift*cov ranked):
+      GRA+PA                        docs=   4  cluster_p=1.000  bg_p=0.037  lift=26.82
+      KU-PA                         docs=   2  cluster_p=0.500  bg_p=0.014  lift=36.87
+      *516                          docs=   2  cluster_p=0.500  bg_p=0.024  lift=21.07
+      OLIV                          docs=   3  cluster_p=0.750  bg_p=0.054  lift=13.83
+      *171                          docs=   1  cluster_p=0.250  bg_p=0.007  lift=36.87
+      JU                            docs=   1  cluster_p=0.250  bg_p=0.017  lift=14.75
+      RA                            docs=   1  cluster_p=0.250  bg_p=0.027  lift=9.22
+      I                             docs=   1  cluster_p=0.250  bg_p=0.037  lift=6.70
+      OLE+KI                        docs=   1  cluster_p=0.250  bg_p=0.051  lift=4.92
+      *304                          docs=   1  cluster_p=0.250  bg_p=0.068  lift=3.69
+      VIN                           docs=   1  cluster_p=0.250  bg_p=0.112  lift=2.23
+      GRA                           docs=   1  cluster_p=0.250  bg_p=0.146  lift=1.72
+
+--- Cluster 5  (n=3) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Zakros  (100%)
+  Site dist (top5) : Zakros:3
+  Support dist (top3): Stone vessel:3
+  Mean inscription length         : 8.67 tokens
+  Mean numerical-adjacency rate   : 85.4%
+  Top 15 over-represented tokens (lift*cov ranked):
+      SI-PI-KI                      docs=   3  cluster_p=1.000  bg_p=0.010  lift=98.33
+      *28B-NU-MA-RE                 docs=   3  cluster_p=1.000  bg_p=0.010  lift=98.33
+      QE-SI-ZU-E                    docs=   2  cluster_p=0.667  bg_p=0.007  lift=98.33
+      SA-MI-DA-E                    docs=   1  cluster_p=0.333  bg_p=0.007  lift=49.17
+      MA-KA-I-TA                    docs=   1  cluster_p=0.333  bg_p=0.007  lift=49.17
+      KA-DI                         docs=   1  cluster_p=0.333  bg_p=0.007  lift=49.17
+      SE                            docs=   1  cluster_p=0.333  bg_p=0.010  lift=32.78
+      PI                            docs=   1  cluster_p=0.333  bg_p=0.010  lift=32.78
+      E                             docs=   1  cluster_p=0.333  bg_p=0.024  lift=14.05
+
+--- Cluster 6  (n=2) ---
+  Proposed topic   : WINE record
+  Top site         : Zakros  (100%)
+  Site dist (top5) : Zakros:2
+  Support dist (top3): Stone vessel:2
+  Mean inscription length         : 6.50 tokens
+  Mean numerical-adjacency rate   : 55.0%
+  Top 15 over-represented tokens (lift*cov ranked):
+      VIN+RA                        docs=   2  cluster_p=1.000  bg_p=0.010  lift=98.33
+      KA-DI                         docs=   1  cluster_p=0.500  bg_p=0.007  lift=73.75
+      GRA+PA                        docs=   1  cluster_p=0.500  bg_p=0.037  lift=13.41
+      KU-RO                         docs=   1  cluster_p=0.500  bg_p=0.108  lift=4.61
+      VIN                           docs=   1  cluster_p=0.500  bg_p=0.112  lift=4.47
+
+--- Cluster 1  (n=1) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Palaikastro  (100%)
+  Site dist (top5) : Palaikastro:1
+  Support dist (top3): Stone vessel:1
+  Mean inscription length         : 3.00 tokens
+  Mean numerical-adjacency rate   : 0.0%
+  Top 15 over-represented tokens (lift*cov ranked):
+
+--- Cluster 2  (n=1) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Palaikastro  (100%)
+  Site dist (top5) : Palaikastro:1
+  Support dist (top3): Stone vessel:1
+  Mean inscription length         : 6.00 tokens
+  Mean numerical-adjacency rate   : 0.0%
+  Top 15 over-represented tokens (lift*cov ranked):
+      NU                            docs=   1  cluster_p=1.000  bg_p=0.007  lift=147.50
+
+--- Cluster 3  (n=1) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Prassa  (100%)
+  Site dist (top5) : Prassa:1
+  Support dist (top3): Stone vessel:1
+  Mean inscription length         : 3.00 tokens
+  Mean numerical-adjacency rate   : 0.0%
+  Top 15 over-represented tokens (lift*cov ranked):
+
+--- Cluster 7  (n=1) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Zakros  (100%)
+  Site dist (top5) : Zakros:1
+  Support dist (top3): Stone vessel:1
+  Mean inscription length         : 3.00 tokens
+  Mean numerical-adjacency rate   : 66.7%
+  Top 15 over-represented tokens (lift*cov ranked):
+
+--- Cluster 8  (n=1) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Zakros  (100%)
+  Site dist (top5) : Zakros:1
+  Support dist (top3): Stone vessel:1
+  Mean inscription length         : 3.00 tokens
+  Mean numerical-adjacency rate   : 0.0%
+  Top 15 over-represented tokens (lift*cov ranked):
+
+  ===> single-site-dominated (>=85% top site): 8/9
+  ===> cross-site clusters: 1/9
+
+========================================================================
+  HAC COMPLETE-LINK  K = 10
+========================================================================
+
+--- Cluster 0  (n=276) ---
+  Proposed topic   : OLIVE-OIL admin ration+GRAIN/ADMIN stockpile+WINE record
+  Top site         : Haghia Triada  (55%)
+  Site dist (top5) : Haghia Triada:152, Khania:40, Zakros:17, Phaistos:11, Knossos:10
+  Support dist (top3): Tablet:223,Stone vessel:31,4-sided bar:4
+  Mean inscription length         : 7.20 tokens
+  Mean numerical-adjacency rate   : 54.3%
+  Top 15 over-represented tokens (lift*cov ranked):
+      NI                            docs=  53  cluster_p=0.192  bg_p=0.180  lift=1.07
+      GRA                           docs=  42  cluster_p=0.152  bg_p=0.146  lift=1.04
+      CYP                           docs=  32  cluster_p=0.116  bg_p=0.108  lift=1.07
+      KU-RO                         docs=  31  cluster_p=0.112  bg_p=0.108  lift=1.04
+      VIN                           docs=  31  cluster_p=0.112  bg_p=0.112  lift=1.00
+      TE                            docs=  25  cluster_p=0.091  bg_p=0.085  lift=1.07
+      VIR+[?]                       docs=  20  cluster_p=0.072  bg_p=0.068  lift=1.07
+      SA-RA₂                        docs=  19  cluster_p=0.069  bg_p=0.064  lift=1.07
+      *304                          docs=  19  cluster_p=0.069  bg_p=0.068  lift=1.02
+      OLE                           docs=  17  cluster_p=0.062  bg_p=0.058  lift=1.07
+      PA                            docs=  16  cluster_p=0.058  bg_p=0.054  lift=1.07
+      TA                            docs=  15  cluster_p=0.054  bg_p=0.051  lift=1.07
+      KU                            docs=  14  cluster_p=0.051  bg_p=0.047  lift=1.07
+      OLE+MI                        docs=  14  cluster_p=0.051  bg_p=0.047  lift=1.07
+      SI                            docs=  14  cluster_p=0.051  bg_p=0.051  lift=1.00
+
+--- Cluster 1  (n=5) ---
+  Proposed topic   : CULT/LIBATION dedicatory
+  Top site         : Syme  (80%)
+  Site dist (top5) : Syme:4, Palaikastro:1
+  Support dist (top3): Stone vessel:5
+  Mean inscription length         : 4.20 tokens
+  Mean numerical-adjacency rate   : 0.0%
+  Top 15 over-represented tokens (lift*cov ranked):
+      A-TA-I-*301-WA-JA             docs=   5  cluster_p=1.000  bg_p=0.027  lift=36.87
+      JA                            docs=   2  cluster_p=0.400  bg_p=0.017  lift=23.60
+      SI-RU-TE                      docs=   1  cluster_p=0.200  bg_p=0.014  lift=14.75
+      SI                            docs=   1  cluster_p=0.200  bg_p=0.051  lift=3.93
+
+--- Cluster 5  (n=4) ---
+  Proposed topic   : OLIVE-OIL commodity
+  Top site         : Zakros  (100%)
+  Site dist (top5) : Zakros:4
+  Support dist (top3): Stone vessel:4
+  Mean inscription length         : 9.75 tokens
+  Mean numerical-adjacency rate   : 47.8%
+  Top 15 over-represented tokens (lift*cov ranked):
+      GRA+PA                        docs=   4  cluster_p=1.000  bg_p=0.037  lift=26.82
+      KU-PA                         docs=   2  cluster_p=0.500  bg_p=0.014  lift=36.87
+      *516                          docs=   2  cluster_p=0.500  bg_p=0.024  lift=21.07
+      OLIV                          docs=   3  cluster_p=0.750  bg_p=0.054  lift=13.83
+      *171                          docs=   1  cluster_p=0.250  bg_p=0.007  lift=36.87
+      JU                            docs=   1  cluster_p=0.250  bg_p=0.017  lift=14.75
+      RA                            docs=   1  cluster_p=0.250  bg_p=0.027  lift=9.22
+      I                             docs=   1  cluster_p=0.250  bg_p=0.037  lift=6.70
+      OLE+KI                        docs=   1  cluster_p=0.250  bg_p=0.051  lift=4.92
+      *304                          docs=   1  cluster_p=0.250  bg_p=0.068  lift=3.69
+      VIN                           docs=   1  cluster_p=0.250  bg_p=0.112  lift=2.23
+      GRA                           docs=   1  cluster_p=0.250  bg_p=0.146  lift=1.72
+
+--- Cluster 6  (n=3) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Zakros  (100%)
+  Site dist (top5) : Zakros:3
+  Support dist (top3): Stone vessel:3
+  Mean inscription length         : 8.67 tokens
+  Mean numerical-adjacency rate   : 85.4%
+  Top 15 over-represented tokens (lift*cov ranked):
+      SI-PI-KI                      docs=   3  cluster_p=1.000  bg_p=0.010  lift=98.33
+      *28B-NU-MA-RE                 docs=   3  cluster_p=1.000  bg_p=0.010  lift=98.33
+      QE-SI-ZU-E                    docs=   2  cluster_p=0.667  bg_p=0.007  lift=98.33
+      SA-MI-DA-E                    docs=   1  cluster_p=0.333  bg_p=0.007  lift=49.17
+      MA-KA-I-TA                    docs=   1  cluster_p=0.333  bg_p=0.007  lift=49.17
+      KA-DI                         docs=   1  cluster_p=0.333  bg_p=0.007  lift=49.17
+      SE                            docs=   1  cluster_p=0.333  bg_p=0.010  lift=32.78
+      PI                            docs=   1  cluster_p=0.333  bg_p=0.010  lift=32.78
+      E                             docs=   1  cluster_p=0.333  bg_p=0.024  lift=14.05
+
+--- Cluster 7  (n=2) ---
+  Proposed topic   : WINE record
+  Top site         : Zakros  (100%)
+  Site dist (top5) : Zakros:2
+  Support dist (top3): Stone vessel:2
+  Mean inscription length         : 6.50 tokens
+  Mean numerical-adjacency rate   : 55.0%
+  Top 15 over-represented tokens (lift*cov ranked):
+      VIN+RA                        docs=   2  cluster_p=1.000  bg_p=0.010  lift=98.33
+      KA-DI                         docs=   1  cluster_p=0.500  bg_p=0.007  lift=73.75
+      GRA+PA                        docs=   1  cluster_p=0.500  bg_p=0.037  lift=13.41
+      KU-RO                         docs=   1  cluster_p=0.500  bg_p=0.108  lift=4.61
+      VIN                           docs=   1  cluster_p=0.500  bg_p=0.112  lift=4.47
+
+--- Cluster 2  (n=1) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Palaikastro  (100%)
+  Site dist (top5) : Palaikastro:1
+  Support dist (top3): Stone vessel:1
+  Mean inscription length         : 3.00 tokens
+  Mean numerical-adjacency rate   : 0.0%
+  Top 15 over-represented tokens (lift*cov ranked):
+
+--- Cluster 3  (n=1) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Palaikastro  (100%)
+  Site dist (top5) : Palaikastro:1
+  Support dist (top3): Stone vessel:1
+  Mean inscription length         : 6.00 tokens
+  Mean numerical-adjacency rate   : 0.0%
+  Top 15 over-represented tokens (lift*cov ranked):
+      NU                            docs=   1  cluster_p=1.000  bg_p=0.007  lift=147.50
+
+--- Cluster 4  (n=1) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Prassa  (100%)
+  Site dist (top5) : Prassa:1
+  Support dist (top3): Stone vessel:1
+  Mean inscription length         : 3.00 tokens
+  Mean numerical-adjacency rate   : 0.0%
+  Top 15 over-represented tokens (lift*cov ranked):
+
+--- Cluster 8  (n=1) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Zakros  (100%)
+  Site dist (top5) : Zakros:1
+  Support dist (top3): Stone vessel:1
+  Mean inscription length         : 3.00 tokens
+  Mean numerical-adjacency rate   : 66.7%
+  Top 15 over-represented tokens (lift*cov ranked):
+
+--- Cluster 9  (n=1) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Zakros  (100%)
+  Site dist (top5) : Zakros:1
+  Support dist (top3): Stone vessel:1
+  Mean inscription length         : 3.00 tokens
+  Mean numerical-adjacency rate   : 0.0%
+  Top 15 over-represented tokens (lift*cov ranked):
+
+  ===> single-site-dominated (>=85% top site): 8/10
+  ===> cross-site clusters: 2/10
+
+========================================================================
+  CROSS-VALIDATION: K-MEANS COSINE-DISTANCE
+========================================================================
+
+========================================================================
+  KMEANS COSINE  K=6  K = 6
+========================================================================
+
+--- Cluster 0  (n=120) ---
+  Proposed topic   : WINE record
+  Top site         : Haghia Triada  (42%)
+  Site dist (top5) : Haghia Triada:51, Khania:30, Zakros:13, Knossos:7, Phaistos:6
+  Support dist (top3): Tablet:93,Stone vessel:16,Clay vessel:3
+  Mean inscription length         : 6.99 tokens
+  Mean numerical-adjacency rate   : 54.9%
+  Top 15 over-represented tokens (lift*cov ranked):
+      CYP                           docs=  30  cluster_p=0.250  bg_p=0.108  lift=2.30
+      NI                            docs=  35  cluster_p=0.292  bg_p=0.180  lift=1.62
+      KU-RO                         docs=  21  cluster_p=0.175  bg_p=0.108  lift=1.61
+      VIR+[?]                       docs=  15  cluster_p=0.125  bg_p=0.068  lift=1.84
+      VIN                           docs=  19  cluster_p=0.158  bg_p=0.112  lift=1.42
+      SI                            docs=  11  cluster_p=0.092  bg_p=0.051  lift=1.80
+      CYP+E                         docs=   7  cluster_p=0.058  bg_p=0.027  lift=2.15
+      QA2+[?]+PU                    docs=   7  cluster_p=0.058  bg_p=0.027  lift=2.15
+      *308                          docs=   6  cluster_p=0.050  bg_p=0.020  lift=2.46
+      *306                          docs=   5  cluster_p=0.042  bg_p=0.017  lift=2.46
+      SA-RU                         docs=   5  cluster_p=0.042  bg_p=0.020  lift=2.05
+      A-DU                          docs=   6  cluster_p=0.050  bg_p=0.031  lift=1.64
+      OLE+RI                        docs=   4  cluster_p=0.033  bg_p=0.014  lift=2.46
+      E                             docs=   5  cluster_p=0.042  bg_p=0.024  lift=1.76
+      SA-RA₂                        docs=   8  cluster_p=0.067  bg_p=0.064  lift=1.04
+
+--- Cluster 5  (n=63) ---
+  Proposed topic   : OLIVE-OIL commodity+WINE record
+  Top site         : Haghia Triada  (73%)
+  Site dist (top5) : Haghia Triada:46, Zakros:4, Arkhalkhori:3, Khania:3, Palaikastro:2
+  Support dist (top3): Tablet:55,Stone vessel:6,Stone object:1
+  Mean inscription length         : 8.56 tokens
+  Mean numerical-adjacency rate   : 54.4%
+  Top 15 over-represented tokens (lift*cov ranked):
+      GRA                           docs=  42  cluster_p=0.667  bg_p=0.146  lift=4.57
+      TE                            docs=  19  cluster_p=0.302  bg_p=0.085  lift=3.56
+      OLE+KI                        docs=  14  cluster_p=0.222  bg_p=0.051  lift=4.37
+      OLIV                          docs=  14  cluster_p=0.222  bg_p=0.054  lift=4.10
+      OLE+MI                        docs=  13  cluster_p=0.206  bg_p=0.047  lift=4.35
+      OLE                           docs=  14  cluster_p=0.222  bg_p=0.058  lift=3.86
+      OLE+U                         docs=  12  cluster_p=0.190  bg_p=0.044  lift=4.32
+      *304                          docs=  14  cluster_p=0.222  bg_p=0.068  lift=3.28
+      VIN                           docs=  14  cluster_p=0.222  bg_p=0.112  lift=1.99
+      NI                            docs=  17  cluster_p=0.270  bg_p=0.180  lift=1.50
+      SA-RA₂                        docs=  10  cluster_p=0.159  bg_p=0.064  lift=2.46
+      OLE+DI                        docs=   6  cluster_p=0.095  bg_p=0.024  lift=4.01
+      SA-RO                         docs=   4  cluster_p=0.063  bg_p=0.014  lift=4.68
+      OLE+E                         docs=   4  cluster_p=0.063  bg_p=0.014  lift=4.68
+      *OLIV+TU                      docs=   3  cluster_p=0.048  bg_p=0.010  lift=4.68
+
+--- Cluster 2  (n=44) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Haghia Triada  (57%)
+  Site dist (top5) : Haghia Triada:25, Zakros:7, Malia:3, Phaistos:3, Knossos:2
+  Support dist (top3): Tablet:30,Stone vessel:9,4-sided bar:3
+  Mean inscription length         : 7.05 tokens
+  Mean numerical-adjacency rate   : 60.4%
+  Top 15 over-represented tokens (lift*cov ranked):
+      PA                            docs=  13  cluster_p=0.295  bg_p=0.054  lift=5.45
+      *305                          docs=   8  cluster_p=0.182  bg_p=0.034  lift=5.36
+      RU                            docs=   6  cluster_p=0.136  bg_p=0.024  lift=5.75
+      NA                            docs=   6  cluster_p=0.136  bg_p=0.027  lift=5.03
+      *22F                          docs=   5  cluster_p=0.114  bg_p=0.024  lift=4.79
+      A                             docs=   6  cluster_p=0.136  bg_p=0.037  lift=3.66
+      *21M                          docs=   4  cluster_p=0.091  bg_p=0.017  lift=5.36
+      MA-DI                         docs=   4  cluster_p=0.091  bg_p=0.017  lift=5.36
+      *21F                          docs=   3  cluster_p=0.068  bg_p=0.010  lift=6.70
+      *412+E                        docs=   3  cluster_p=0.068  bg_p=0.010  lift=6.70
+      KU-PA₃-NU                     docs=   4  cluster_p=0.091  bg_p=0.024  lift=3.83
+      DI                            docs=   5  cluster_p=0.114  bg_p=0.037  lift=3.05
+      QA-*310-I                     docs=   3  cluster_p=0.068  bg_p=0.014  lift=5.03
+      DI-NA-U                       docs=   3  cluster_p=0.068  bg_p=0.014  lift=5.03
+      I-JA                          docs=   2  cluster_p=0.045  bg_p=0.007  lift=6.70
+
+--- Cluster 3  (n=26) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Haghia Triada  (58%)
+  Site dist (top5) : Haghia Triada:15, Khania:4, Arkhalkhori:2, Zakros:2, Iouktas:1
+  Support dist (top3): Tablet:21,Stone vessel:3,3-sided bar:1
+  Mean inscription length         : 6.77 tokens
+  Mean numerical-adjacency rate   : 52.9%
+  Top 15 over-represented tokens (lift*cov ranked):
+      KI                            docs=   8  cluster_p=0.308  bg_p=0.037  lift=8.25
+      TA-NA-TI                      docs=   4  cluster_p=0.154  bg_p=0.014  lift=11.35
+      NE                            docs=   4  cluster_p=0.154  bg_p=0.017  lift=9.08
+      A-RA                          docs=   3  cluster_p=0.115  bg_p=0.010  lift=11.35
+      DA-RE                         docs=   4  cluster_p=0.154  bg_p=0.020  lift=7.56
+      KU                            docs=   6  cluster_p=0.231  bg_p=0.047  lift=4.86
+      *21F-TU-NE                    docs=   2  cluster_p=0.077  bg_p=0.007  lift=11.35
+      DI-KI-SE                      docs=   2  cluster_p=0.077  bg_p=0.007  lift=11.35
+      KU-RE-JU                      docs=   2  cluster_p=0.077  bg_p=0.007  lift=11.35
+      AU                            docs=   2  cluster_p=0.077  bg_p=0.007  lift=11.35
+      *301                          docs=   3  cluster_p=0.115  bg_p=0.020  lift=5.67
+      TI                            docs=   3  cluster_p=0.115  bg_p=0.020  lift=5.67
+      ME                            docs=   2  cluster_p=0.077  bg_p=0.010  lift=7.56
+      *131C                         docs=   2  cluster_p=0.077  bg_p=0.014  lift=5.67
+      TU                            docs=   3  cluster_p=0.115  bg_p=0.034  lift=3.40
+
+--- Cluster 4  (n=26) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Haghia Triada  (46%)
+  Site dist (top5) : Haghia Triada:12, Arkhalkhori:3, Khania:2, Phaistos:2, Zakros:2
+  Support dist (top3): Tablet:21,Stone vessel:4,Stone object:1
+  Mean inscription length         : 6.00 tokens
+  Mean numerical-adjacency rate   : 55.0%
+  Top 15 over-represented tokens (lift*cov ranked):
+      TA                            docs=  10  cluster_p=0.385  bg_p=0.051  lift=7.56
+      U                             docs=   4  cluster_p=0.154  bg_p=0.014  lift=11.35
+      RE                            docs=   6  cluster_p=0.231  bg_p=0.044  lift=5.24
+      MI                            docs=   3  cluster_p=0.115  bg_p=0.014  lift=8.51
+      PA-JA-RE                      docs=   3  cluster_p=0.115  bg_p=0.014  lift=8.51
+      KU-RA                         docs=   2  cluster_p=0.077  bg_p=0.007  lift=11.35
+      U-*49                         docs=   2  cluster_p=0.077  bg_p=0.007  lift=11.35
+      RU-MA-TA                      docs=   2  cluster_p=0.077  bg_p=0.007  lift=11.35
+      PI                            docs=   2  cluster_p=0.077  bg_p=0.010  lift=7.56
+      *560                          docs=   2  cluster_p=0.077  bg_p=0.010  lift=7.56
+      DU                            docs=   2  cluster_p=0.077  bg_p=0.010  lift=7.56
+      PU                            docs=   2  cluster_p=0.077  bg_p=0.010  lift=7.56
+      DU-RE-ZA-SE                   docs=   2  cluster_p=0.077  bg_p=0.010  lift=7.56
+      *131B                         docs=   2  cluster_p=0.077  bg_p=0.014  lift=5.67
+      SA-MA                         docs=   2  cluster_p=0.077  bg_p=0.014  lift=5.67
+
+--- Cluster 1  (n=16) ---
+  Proposed topic   : CULT/LIBATION dedicatory
+  Top site         : Syme  (25%)
+  Site dist (top5) : Syme:4, Haghia Triada:3, Iouktas:2, Palaikastro:2, Apodoulou:1
+  Support dist (top3): Stone vessel:12,Tablet:3,Metal object:1
+  Mean inscription length         : 5.25 tokens
+  Mean numerical-adjacency rate   : 8.3%
+  Top 15 over-represented tokens (lift*cov ranked):
+      A-TA-I-*301-WA-JA             docs=   8  cluster_p=0.500  bg_p=0.027  lift=18.44
+      JA-SA-SA-RA-ME                docs=   5  cluster_p=0.312  bg_p=0.017  lift=18.44
+      I-PI-NA-MA                    docs=   4  cluster_p=0.250  bg_p=0.014  lift=18.44
+      SI-RU-TE                      docs=   4  cluster_p=0.250  bg_p=0.014  lift=18.44
+      I                             docs=   6  cluster_p=0.375  bg_p=0.037  lift=10.06
+      U-NA-KA-NA-SI                 docs=   2  cluster_p=0.125  bg_p=0.007  lift=18.44
+      JA                            docs=   2  cluster_p=0.125  bg_p=0.017  lift=7.37
+      QA                            docs=   1  cluster_p=0.062  bg_p=0.007  lift=9.22
+      PA-RA-NE                      docs=   1  cluster_p=0.062  bg_p=0.007  lift=9.22
+      RI-SU-MA                      docs=   1  cluster_p=0.062  bg_p=0.007  lift=9.22
+      SU                            docs=   1  cluster_p=0.062  bg_p=0.017  lift=3.69
+      QE                            docs=   1  cluster_p=0.062  bg_p=0.024  lift=2.63
+      GRA+PA                        docs=   1  cluster_p=0.062  bg_p=0.037  lift=1.68
+      SI                            docs=   1  cluster_p=0.062  bg_p=0.051  lift=1.23
+      TA                            docs=   1  cluster_p=0.062  bg_p=0.051  lift=1.23
+
+  ===> single-site-dominated (>=85% top site): 0/6
+  ===> cross-site clusters: 6/6
+
+========================================================================
+  KMEANS COSINE  K=8  K = 8
+========================================================================
+
+--- Cluster 0  (n=93) ---
+  Proposed topic   : GRAIN/ADMIN stockpile
+  Top site         : Haghia Triada  (47%)
+  Site dist (top5) : Haghia Triada:44, Khania:16, Zakros:10, Phaistos:6, Knossos:5
+  Support dist (top3): Tablet:73,Stone vessel:13,Inked inscription:2
+  Mean inscription length         : 6.91 tokens
+  Mean numerical-adjacency rate   : 53.4%
+  Top 15 over-represented tokens (lift*cov ranked):
+      VIR+[?]                       docs=  14  cluster_p=0.151  bg_p=0.068  lift=2.22
+      SI                            docs=  11  cluster_p=0.118  bg_p=0.051  lift=2.33
+      KU-RO                         docs=  15  cluster_p=0.161  bg_p=0.108  lift=1.49
+      SA-RU                         docs=   6  cluster_p=0.065  bg_p=0.020  lift=3.17
+      KU-NI-SU                      docs=   5  cluster_p=0.054  bg_p=0.017  lift=3.17
+      MI-NU-TE                      docs=   4  cluster_p=0.043  bg_p=0.014  lift=3.17
+      DA-RI-DA                      docs=   4  cluster_p=0.043  bg_p=0.014  lift=3.17
+      DA-ME                         docs=   4  cluster_p=0.043  bg_p=0.014  lift=3.17
+      JE-DI                         docs=   4  cluster_p=0.043  bg_p=0.014  lift=3.17
+      CYP                           docs=  11  cluster_p=0.118  bg_p=0.108  lift=1.09
+      KA                            docs=   6  cluster_p=0.065  bg_p=0.037  lift=1.73
+      KI-RO                         docs=   6  cluster_p=0.065  bg_p=0.037  lift=1.73
+      GRA+PA                        docs=   6  cluster_p=0.065  bg_p=0.037  lift=1.73
+      QE-RA₂-U                      docs=   3  cluster_p=0.032  bg_p=0.010  lift=3.17
+      GRA+K+L                       docs=   3  cluster_p=0.032  bg_p=0.010  lift=3.17
+
+--- Cluster 6  (n=61) ---
+  Proposed topic   : GRAIN/ADMIN stockpile+WINE record
+  Top site         : Haghia Triada  (59%)
+  Site dist (top5) : Haghia Triada:36, Khania:15, Zakros:5, Knossos:2, Crete:1
+  Support dist (top3): Tablet:52,Stone vessel:5,Clay vessel:2
+  Mean inscription length         : 7.79 tokens
+  Mean numerical-adjacency rate   : 61.7%
+  Top 15 over-represented tokens (lift*cov ranked):
+      NI                            docs=  49  cluster_p=0.803  bg_p=0.180  lift=4.47
+      VIN                           docs=  27  cluster_p=0.443  bg_p=0.112  lift=3.96
+      CYP                           docs=  17  cluster_p=0.279  bg_p=0.108  lift=2.57
+      GRA                           docs=  16  cluster_p=0.262  bg_p=0.146  lift=1.80
+      SA-RA₂                        docs=  10  cluster_p=0.164  bg_p=0.064  lift=2.55
+      CYP+E                         docs=   6  cluster_p=0.098  bg_p=0.027  lift=3.63
+      OLE+RI                        docs=   4  cluster_p=0.066  bg_p=0.014  lift=4.84
+      E                             docs=   5  cluster_p=0.082  bg_p=0.024  lift=3.45
+      OLE+DI                        docs=   5  cluster_p=0.082  bg_p=0.024  lift=3.45
+      *304                          docs=   8  cluster_p=0.131  bg_p=0.068  lift=1.93
+      QA2+[?]+PU                    docs=   5  cluster_p=0.082  bg_p=0.027  lift=3.02
+      *23M                          docs=   3  cluster_p=0.049  bg_p=0.010  lift=4.84
+      OLE                           docs=   7  cluster_p=0.115  bg_p=0.058  lift=1.99
+      GRA+QE                        docs=   3  cluster_p=0.049  bg_p=0.014  lift=3.63
+      OLE+TA                        docs=   3  cluster_p=0.049  bg_p=0.014  lift=3.63
+
+--- Cluster 5  (n=43) ---
+  Proposed topic   : OLIVE-OIL commodity
+  Top site         : Haghia Triada  (65%)
+  Site dist (top5) : Haghia Triada:28, Arkhalkhori:3, Zakros:3, Knossos:2, Palaikastro:2
+  Support dist (top3): Tablet:36,Stone vessel:5,Stone object:1
+  Mean inscription length         : 7.47 tokens
+  Mean numerical-adjacency rate   : 49.0%
+  Top 15 over-represented tokens (lift*cov ranked):
+      TE                            docs=  20  cluster_p=0.465  bg_p=0.085  lift=5.49
+      GRA                           docs=  23  cluster_p=0.535  bg_p=0.146  lift=3.67
+      OLIV                          docs=  11  cluster_p=0.256  bg_p=0.054  lift=4.72
+      OLE+MI                        docs=  10  cluster_p=0.233  bg_p=0.047  lift=4.90
+      OLE                           docs=  10  cluster_p=0.233  bg_p=0.058  lift=4.04
+      OLE+KI                        docs=   8  cluster_p=0.186  bg_p=0.051  lift=3.66
+      SA-RO                         docs=   4  cluster_p=0.093  bg_p=0.014  lift=6.86
+      OLE+E                         docs=   4  cluster_p=0.093  bg_p=0.014  lift=6.86
+      OLE+U                         docs=   7  cluster_p=0.163  bg_p=0.044  lift=3.69
+      *304                          docs=   8  cluster_p=0.186  bg_p=0.068  lift=2.74
+      *OLIV+TU                      docs=   3  cluster_p=0.070  bg_p=0.010  lift=6.86
+      SI+SE                         docs=   2  cluster_p=0.047  bg_p=0.007  lift=6.86
+      SA-RA                         docs=   2  cluster_p=0.047  bg_p=0.007  lift=6.86
+      NU                            docs=   2  cluster_p=0.047  bg_p=0.007  lift=6.86
+      KU                            docs=   5  cluster_p=0.116  bg_p=0.047  lift=2.45
+
+--- Cluster 3  (n=30) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Haghia Triada  (50%)
+  Site dist (top5) : Haghia Triada:15, Zakros:5, Malia:3, Phaistos:2, Arkhalkhori:1
+  Support dist (top3): Tablet:18,Stone vessel:7,4-sided bar:3
+  Mean inscription length         : 7.10 tokens
+  Mean numerical-adjacency rate   : 55.8%
+  Top 15 over-represented tokens (lift*cov ranked):
+      RU                            docs=   6  cluster_p=0.200  bg_p=0.024  lift=8.43
+      *305                          docs=   6  cluster_p=0.200  bg_p=0.034  lift=5.90
+      *22F                          docs=   5  cluster_p=0.167  bg_p=0.024  lift=7.02
+      PA₃                           docs=   4  cluster_p=0.133  bg_p=0.017  lift=7.87
+      NA                            docs=   5  cluster_p=0.167  bg_p=0.027  lift=6.15
+      *21F                          docs=   3  cluster_p=0.100  bg_p=0.010  lift=9.83
+      *412+E                        docs=   3  cluster_p=0.100  bg_p=0.010  lift=9.83
+      A                             docs=   5  cluster_p=0.167  bg_p=0.037  lift=4.47
+      PA                            docs=   6  cluster_p=0.200  bg_p=0.054  lift=3.69
+      I-JA                          docs=   2  cluster_p=0.067  bg_p=0.007  lift=9.83
+      *904                          docs=   2  cluster_p=0.067  bg_p=0.007  lift=9.83
+      E+KA                          docs=   2  cluster_p=0.067  bg_p=0.007  lift=9.83
+      MI+JA+KA                      docs=   2  cluster_p=0.067  bg_p=0.007  lift=9.83
+      MI+JA+I                       docs=   2  cluster_p=0.067  bg_p=0.007  lift=9.83
+      *659                          docs=   2  cluster_p=0.067  bg_p=0.007  lift=9.83
+
+--- Cluster 7  (n=22) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Haghia Triada  (41%)
+  Site dist (top5) : Haghia Triada:9, Khania:5, Arkhalkhori:2, Phaistos:2, Gournia:1
+  Support dist (top3): Tablet:19,Stone vessel:1,Metal object:1
+  Mean inscription length         : 7.77 tokens
+  Mean numerical-adjacency rate   : 53.6%
+  Top 15 over-represented tokens (lift*cov ranked):
+      TA                            docs=  12  cluster_p=0.545  bg_p=0.051  lift=10.73
+      RE                            docs=  11  cluster_p=0.500  bg_p=0.044  lift=11.35
+      CYP+D                         docs=   3  cluster_p=0.136  bg_p=0.020  lift=6.70
+      *560                          docs=   2  cluster_p=0.091  bg_p=0.010  lift=8.94
+      *131C                         docs=   2  cluster_p=0.091  bg_p=0.014  lift=6.70
+      A                             docs=   3  cluster_p=0.136  bg_p=0.037  lift=3.66
+      DI                            docs=   3  cluster_p=0.136  bg_p=0.037  lift=3.66
+      JU                            docs=   2  cluster_p=0.091  bg_p=0.017  lift=5.36
+      ZU                            docs=   2  cluster_p=0.091  bg_p=0.017  lift=5.36
+      CYP                           docs=   4  cluster_p=0.182  bg_p=0.108  lift=1.68
+      QA2+[?]+PU                    docs=   2  cluster_p=0.091  bg_p=0.027  lift=3.35
+      MI+JA+RU                      docs=   2  cluster_p=0.091  bg_p=0.027  lift=3.35
+      MA                            docs=   2  cluster_p=0.091  bg_p=0.027  lift=3.35
+      TI+A                          docs=   1  cluster_p=0.045  bg_p=0.007  lift=6.70
+      VIR+*313b                     docs=   1  cluster_p=0.045  bg_p=0.007  lift=6.70
+
+--- Cluster 2  (n=21) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Haghia Triada  (57%)
+  Site dist (top5) : Haghia Triada:12, Arkhalkhori:2, Khania:2, Zakros:2, Iouktas:1
+  Support dist (top3): Tablet:16,Stone vessel:3,3-sided bar:1
+  Mean inscription length         : 6.57 tokens
+  Mean numerical-adjacency rate   : 51.5%
+  Top 15 over-represented tokens (lift*cov ranked):
+      KI                            docs=   8  cluster_p=0.381  bg_p=0.037  lift=10.22
+      NE                            docs=   4  cluster_p=0.190  bg_p=0.017  lift=11.24
+      A-RA                          docs=   3  cluster_p=0.143  bg_p=0.010  lift=14.05
+      TA-NA-TI                      docs=   3  cluster_p=0.143  bg_p=0.014  lift=10.54
+      *21F-TU-NE                    docs=   2  cluster_p=0.095  bg_p=0.007  lift=14.05
+      DI-KI-SE                      docs=   2  cluster_p=0.095  bg_p=0.007  lift=14.05
+      AU                            docs=   2  cluster_p=0.095  bg_p=0.007  lift=14.05
+      TI                            docs=   3  cluster_p=0.143  bg_p=0.020  lift=7.02
+      ME                            docs=   2  cluster_p=0.095  bg_p=0.010  lift=9.37
+      KU                            docs=   4  cluster_p=0.190  bg_p=0.047  lift=4.01
+      TU                            docs=   3  cluster_p=0.143  bg_p=0.034  lift=4.21
+      *307                          docs=   2  cluster_p=0.095  bg_p=0.017  lift=5.62
+      DA-RE                         docs=   2  cluster_p=0.095  bg_p=0.020  lift=4.68
+      *301                          docs=   2  cluster_p=0.095  bg_p=0.020  lift=4.68
+      *516                          docs=   2  cluster_p=0.095  bg_p=0.024  lift=4.01
+
+--- Cluster 4  (n=13) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Haghia Triada  (62%)
+  Site dist (top5) : Haghia Triada:8, Zakros:3, Arkhalkhori:1, Larani:1
+  Support dist (top3): Tablet:9,Stone vessel:4
+  Mean inscription length         : 6.62 tokens
+  Mean numerical-adjacency rate   : 63.7%
+  Top 15 over-represented tokens (lift*cov ranked):
+      DU-RE-ZA-SE                   docs=   3  cluster_p=0.231  bg_p=0.010  lift=22.69
+      U                             docs=   3  cluster_p=0.231  bg_p=0.014  lift=17.02
+      MI                            docs=   3  cluster_p=0.231  bg_p=0.014  lift=17.02
+      PA-JA-RE                      docs=   3  cluster_p=0.231  bg_p=0.014  lift=17.02
+      KU-RA                         docs=   2  cluster_p=0.154  bg_p=0.007  lift=22.69
+      U-*49                         docs=   2  cluster_p=0.154  bg_p=0.007  lift=22.69
+      RU-MA-TA                      docs=   2  cluster_p=0.154  bg_p=0.007  lift=22.69
+      PI                            docs=   2  cluster_p=0.154  bg_p=0.010  lift=15.13
+      DU                            docs=   2  cluster_p=0.154  bg_p=0.010  lift=15.13
+      *131B                         docs=   2  cluster_p=0.154  bg_p=0.014  lift=11.35
+      SA-MA                         docs=   2  cluster_p=0.154  bg_p=0.014  lift=11.35
+      MI-TU                         docs=   1  cluster_p=0.077  bg_p=0.007  lift=11.35
+      KI-DA-RO                      docs=   1  cluster_p=0.077  bg_p=0.007  lift=11.35
+      KU-PA₃-NA-TU                  docs=   1  cluster_p=0.077  bg_p=0.007  lift=11.35
+      SA                            docs=   1  cluster_p=0.077  bg_p=0.007  lift=11.35
+
+--- Cluster 1  (n=12) ---
+  Proposed topic   : CULT/LIBATION dedicatory
+  Top site         : Syme  (33%)
+  Site dist (top5) : Syme:4, Iouktas:2, Palaikastro:2, Apodoulou:1, Kophinas:1
+  Support dist (top3): Stone vessel:12
+  Mean inscription length         : 4.75 tokens
+  Mean numerical-adjacency rate   : 0.0%
+  Top 15 over-represented tokens (lift*cov ranked):
+      A-TA-I-*301-WA-JA             docs=   8  cluster_p=0.667  bg_p=0.027  lift=24.58
+      I-PI-NA-MA                    docs=   4  cluster_p=0.333  bg_p=0.014  lift=24.58
+      SI-RU-TE                      docs=   4  cluster_p=0.333  bg_p=0.014  lift=24.58
+      JA-SA-SA-RA-ME                docs=   4  cluster_p=0.333  bg_p=0.017  lift=19.67
+      U-NA-KA-NA-SI                 docs=   2  cluster_p=0.167  bg_p=0.007  lift=24.58
+      JA                            docs=   2  cluster_p=0.167  bg_p=0.017  lift=9.83
+      QA                            docs=   1  cluster_p=0.083  bg_p=0.007  lift=12.29
+      I                             docs=   2  cluster_p=0.167  bg_p=0.037  lift=4.47
+      SI                            docs=   1  cluster_p=0.083  bg_p=0.051  lift=1.64
+
+  ===> single-site-dominated (>=85% top site): 0/8
+  ===> cross-site clusters: 8/8
+
+========================================================================
+  KMEANS COSINE  K=10  K = 10
+========================================================================
+
+--- Cluster 0  (n=85) ---
+  Proposed topic   : GRAIN/ADMIN stockpile
+  Top site         : Haghia Triada  (38%)
+  Site dist (top5) : Haghia Triada:32, Khania:17, Zakros:11, Malia:7, Knossos:5
+  Support dist (top3): Tablet:59,Stone vessel:14,4-sided bar:4
+  Mean inscription length         : 6.26 tokens
+  Mean numerical-adjacency rate   : 54.4%
+  Top 15 over-represented tokens (lift*cov ranked):
+      SI                            docs=  11  cluster_p=0.129  bg_p=0.051  lift=2.55
+      SA-RU                         docs=   5  cluster_p=0.059  bg_p=0.020  lift=2.89
+      PA                            docs=   8  cluster_p=0.094  bg_p=0.054  lift=1.74
+      CYP                           docs=  11  cluster_p=0.129  bg_p=0.108  lift=1.19
+      KU-PA₃-NU                     docs=   5  cluster_p=0.059  bg_p=0.024  lift=2.48
+      RU                            docs=   5  cluster_p=0.059  bg_p=0.024  lift=2.48
+      KI-RO                         docs=   6  cluster_p=0.071  bg_p=0.037  lift=1.89
+      KU-NI-SU                      docs=   4  cluster_p=0.047  bg_p=0.017  lift=2.78
+      KU-RO                         docs=  10  cluster_p=0.118  bg_p=0.108  lift=1.08
+      GRA+K+L                       docs=   3  cluster_p=0.035  bg_p=0.010  lift=3.47
+      *412+E                        docs=   3  cluster_p=0.035  bg_p=0.010  lift=3.47
+      SI-PI-KI                      docs=   3  cluster_p=0.035  bg_p=0.010  lift=3.47
+      *28B-NU-MA-RE                 docs=   3  cluster_p=0.035  bg_p=0.010  lift=3.47
+      TI                            docs=   4  cluster_p=0.047  bg_p=0.020  lift=2.31
+      DA                            docs=   3  cluster_p=0.035  bg_p=0.014  lift=2.60
+
+--- Cluster 6  (n=45) ---
+  Proposed topic   : WINE record
+  Top site         : Haghia Triada  (47%)
+  Site dist (top5) : Haghia Triada:21, Khania:14, Zakros:5, Knossos:2, Crete:1
+  Support dist (top3): Tablet:36,Stone vessel:5,Clay vessel:2
+  Mean inscription length         : 7.16 tokens
+  Mean numerical-adjacency rate   : 60.5%
+  Top 15 over-represented tokens (lift*cov ranked):
+      NI                            docs=  35  cluster_p=0.778  bg_p=0.180  lift=4.33
+      VIN                           docs=  22  cluster_p=0.489  bg_p=0.112  lift=4.37
+      CYP                           docs=  15  cluster_p=0.333  bg_p=0.108  lift=3.07
+      CYP+E                         docs=   6  cluster_p=0.133  bg_p=0.027  lift=4.92
+      OLE+RI                        docs=   4  cluster_p=0.089  bg_p=0.014  lift=6.56
+      QA2+[?]+PU                    docs=   5  cluster_p=0.111  bg_p=0.027  lift=4.10
+      *23M                          docs=   3  cluster_p=0.067  bg_p=0.010  lift=6.56
+      SA-RA₂                        docs=   7  cluster_p=0.156  bg_p=0.064  lift=2.42
+      E                             docs=   4  cluster_p=0.089  bg_p=0.024  lift=3.75
+      VIR+*313a                     docs=   2  cluster_p=0.044  bg_p=0.007  lift=6.56
+      KI-RA                         docs=   2  cluster_p=0.044  bg_p=0.007  lift=6.56
+      KI-RI-TA₂                     docs=   2  cluster_p=0.044  bg_p=0.007  lift=6.56
+      GRA+F                         docs=   2  cluster_p=0.044  bg_p=0.007  lift=6.56
+      SI-CYP                        docs=   2  cluster_p=0.044  bg_p=0.007  lift=6.56
+      TI-TI-KU                      docs=   2  cluster_p=0.044  bg_p=0.007  lift=6.56
+
+--- Cluster 9  (n=39) ---
+  Proposed topic   : OLIVE-OIL commodity
+  Top site         : Haghia Triada  (72%)
+  Site dist (top5) : Haghia Triada:28, Zakros:4, Arkhalkhori:2, Khania:2, Tylissos:2
+  Support dist (top3): Tablet:35,Stone vessel:4
+  Mean inscription length         : 8.92 tokens
+  Mean numerical-adjacency rate   : 60.3%
+  Top 15 over-represented tokens (lift*cov ranked):
+      GRA                           docs=  32  cluster_p=0.821  bg_p=0.146  lift=5.63
+      OLE+KI                        docs=  13  cluster_p=0.333  bg_p=0.051  lift=6.56
+      OLE+MI                        docs=  11  cluster_p=0.282  bg_p=0.047  lift=5.94
+      *304                          docs=  13  cluster_p=0.333  bg_p=0.068  lift=4.92
+      OLE+U                         docs=  10  cluster_p=0.256  bg_p=0.044  lift=5.82
+      OLIV                          docs=  11  cluster_p=0.282  bg_p=0.054  lift=5.20
+      OLE                           docs=  11  cluster_p=0.282  bg_p=0.058  lift=4.89
+      OLE+DI                        docs=   5  cluster_p=0.128  bg_p=0.024  lift=5.40
+      *OLIV+TU                      docs=   3  cluster_p=0.077  bg_p=0.010  lift=7.56
+      GRA+QE                        docs=   3  cluster_p=0.077  bg_p=0.014  lift=5.67
+      OLE+E                         docs=   3  cluster_p=0.077  bg_p=0.014  lift=5.67
+      I-QA-*118                     docs=   2  cluster_p=0.051  bg_p=0.007  lift=7.56
+      U-*34-SI                      docs=   2  cluster_p=0.051  bg_p=0.007  lift=7.56
+      PA-SE                         docs=   2  cluster_p=0.051  bg_p=0.007  lift=7.56
+      A-PA-RA-NE                    docs=   2  cluster_p=0.051  bg_p=0.007  lift=7.56
+
+--- Cluster 7  (n=30) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Haghia Triada  (67%)
+  Site dist (top5) : Haghia Triada:20, Khania:3, Phaistos:3, Arkhalkhori:1, Petras:1
+  Support dist (top3): Tablet:29,Stone object:1
+  Mean inscription length         : 7.83 tokens
+  Mean numerical-adjacency rate   : 63.6%
+  Top 15 over-represented tokens (lift*cov ranked):
+      VIR+[?]                       docs=  18  cluster_p=0.600  bg_p=0.068  lift=8.85
+      TA                            docs=  11  cluster_p=0.367  bg_p=0.051  lift=7.21
+      DA-RE                         docs=   4  cluster_p=0.133  bg_p=0.020  lift=6.56
+      DI-RI-NA                      docs=   2  cluster_p=0.067  bg_p=0.007  lift=9.83
+      PA₃-NI                        docs=   2  cluster_p=0.067  bg_p=0.007  lift=9.83
+      *327                          docs=   2  cluster_p=0.067  bg_p=0.007  lift=9.83
+      *406VAS+KE                    docs=   2  cluster_p=0.067  bg_p=0.007  lift=9.83
+      TA-TI                         docs=   2  cluster_p=0.067  bg_p=0.007  lift=9.83
+      *307+*387                     docs=   2  cluster_p=0.067  bg_p=0.007  lift=9.83
+      JU                            docs=   3  cluster_p=0.100  bg_p=0.017  lift=5.90
+      KU-RO                         docs=   7  cluster_p=0.233  bg_p=0.108  lift=2.15
+      KA-PA                         docs=   3  cluster_p=0.100  bg_p=0.020  lift=4.92
+      QA-QA-RU                      docs=   2  cluster_p=0.067  bg_p=0.010  lift=6.56
+      *560                          docs=   2  cluster_p=0.067  bg_p=0.010  lift=6.56
+      RE                            docs=   4  cluster_p=0.133  bg_p=0.044  lift=3.03
+
+--- Cluster 5  (n=23) ---
+  Proposed topic   : WINE record
+  Top site         : Haghia Triada  (65%)
+  Site dist (top5) : Haghia Triada:15, Arkhalkhori:2, Palaikastro:2, Knossos:1, Petras:1
+  Support dist (top3): Tablet:18,Stone vessel:3,Stone object:1
+  Mean inscription length         : 6.39 tokens
+  Mean numerical-adjacency rate   : 39.8%
+  Top 15 over-represented tokens (lift*cov ranked):
+      TE                            docs=  21  cluster_p=0.913  bg_p=0.085  lift=10.77
+      SA-RO                         docs=   4  cluster_p=0.174  bg_p=0.014  lift=12.83
+      SA-RA                         docs=   2  cluster_p=0.087  bg_p=0.007  lift=12.83
+      NU                            docs=   2  cluster_p=0.087  bg_p=0.007  lift=12.83
+      KU                            docs=   5  cluster_p=0.217  bg_p=0.047  lift=4.58
+      VIN                           docs=   5  cluster_p=0.217  bg_p=0.112  lift=1.94
+      KU-RO                         docs=   4  cluster_p=0.174  bg_p=0.108  lift=1.60
+      TE-KI                         docs=   1  cluster_p=0.043  bg_p=0.007  lift=6.41
+      KU-ZU-NI                      docs=   1  cluster_p=0.043  bg_p=0.007  lift=6.41
+      SI-DA-RE                      docs=   1  cluster_p=0.043  bg_p=0.007  lift=6.41
+      SI+SE                         docs=   1  cluster_p=0.043  bg_p=0.007  lift=6.41
+      DA-QE-RA                      docs=   1  cluster_p=0.043  bg_p=0.007  lift=6.41
+      A-RU                          docs=   1  cluster_p=0.043  bg_p=0.007  lift=6.41
+      QE-PU                         docs=   1  cluster_p=0.043  bg_p=0.007  lift=6.41
+      I-DA                          docs=   1  cluster_p=0.043  bg_p=0.007  lift=6.41
+
+--- Cluster 3  (n=20) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Haghia Triada  (55%)
+  Site dist (top5) : Haghia Triada:11, Phaistos:2, Zakros:2, Arkhalkhori:1, Crete:1
+  Support dist (top3): Tablet:14,Stone vessel:4,Metal object:1
+  Mean inscription length         : 7.75 tokens
+  Mean numerical-adjacency rate   : 46.1%
+  Top 15 over-represented tokens (lift*cov ranked):
+      *305                          docs=   6  cluster_p=0.300  bg_p=0.034  lift=8.85
+      *22F                          docs=   5  cluster_p=0.250  bg_p=0.024  lift=10.54
+      PA₃                           docs=   4  cluster_p=0.200  bg_p=0.017  lift=11.80
+      NA                            docs=   5  cluster_p=0.250  bg_p=0.027  lift=9.22
+      *21F                          docs=   3  cluster_p=0.150  bg_p=0.010  lift=14.75
+      I-JA                          docs=   2  cluster_p=0.100  bg_p=0.007  lift=14.75
+      *904                          docs=   2  cluster_p=0.100  bg_p=0.007  lift=14.75
+      E+KA                          docs=   2  cluster_p=0.100  bg_p=0.007  lift=14.75
+      MI+JA+KA                      docs=   2  cluster_p=0.100  bg_p=0.007  lift=14.75
+      MI+JA+I                       docs=   2  cluster_p=0.100  bg_p=0.007  lift=14.75
+      AU-SI-RE                      docs=   2  cluster_p=0.100  bg_p=0.007  lift=14.75
+      *22M                          docs=   2  cluster_p=0.100  bg_p=0.007  lift=14.75
+      *21M                          docs=   3  cluster_p=0.150  bg_p=0.017  lift=8.85
+      A                             docs=   4  cluster_p=0.200  bg_p=0.037  lift=5.36
+      QA2+[?]+RE+PU                 docs=   2  cluster_p=0.100  bg_p=0.010  lift=9.83
+
+--- Cluster 1  (n=15) ---
+  Proposed topic   : CULT/LIBATION dedicatory
+  Top site         : Syme  (27%)
+  Site dist (top5) : Syme:4, Haghia Triada:2, Iouktas:2, Palaikastro:2, Apodoulou:1
+  Support dist (top3): Stone vessel:12,Tablet:2,Metal object:1
+  Mean inscription length         : 5.33 tokens
+  Mean numerical-adjacency rate   : 5.6%
+  Top 15 over-represented tokens (lift*cov ranked):
+      A-TA-I-*301-WA-JA             docs=   8  cluster_p=0.533  bg_p=0.027  lift=19.67
+      JA-SA-SA-RA-ME                docs=   5  cluster_p=0.333  bg_p=0.017  lift=19.67
+      I-PI-NA-MA                    docs=   4  cluster_p=0.267  bg_p=0.014  lift=19.67
+      SI-RU-TE                      docs=   4  cluster_p=0.267  bg_p=0.014  lift=19.67
+      I                             docs=   5  cluster_p=0.333  bg_p=0.037  lift=8.94
+      U-NA-KA-NA-SI                 docs=   2  cluster_p=0.133  bg_p=0.007  lift=19.67
+      JA                            docs=   2  cluster_p=0.133  bg_p=0.017  lift=7.87
+      QA                            docs=   1  cluster_p=0.067  bg_p=0.007  lift=9.83
+      PA-RA-NE                      docs=   1  cluster_p=0.067  bg_p=0.007  lift=9.83
+      RI-SU-MA                      docs=   1  cluster_p=0.067  bg_p=0.007  lift=9.83
+      SU                            docs=   1  cluster_p=0.067  bg_p=0.017  lift=3.93
+      GRA+PA                        docs=   1  cluster_p=0.067  bg_p=0.037  lift=1.79
+      SI                            docs=   1  cluster_p=0.067  bg_p=0.051  lift=1.31
+      TA                            docs=   1  cluster_p=0.067  bg_p=0.051  lift=1.31
+
+--- Cluster 2  (n=15) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Haghia Triada  (60%)
+  Site dist (top5) : Haghia Triada:9, Khania:2, Zakros:2, Arkhalkhori:1, Iouktas:1
+  Support dist (top3): Tablet:12,Stone vessel:3
+  Mean inscription length         : 7.33 tokens
+  Mean numerical-adjacency rate   : 42.7%
+  Top 15 over-represented tokens (lift*cov ranked):
+      KI                            docs=   8  cluster_p=0.533  bg_p=0.037  lift=14.30
+      NE                            docs=   4  cluster_p=0.267  bg_p=0.017  lift=15.73
+      A-RA                          docs=   3  cluster_p=0.200  bg_p=0.010  lift=19.67
+      *21F-TU-NE                    docs=   2  cluster_p=0.133  bg_p=0.007  lift=19.67
+      DI-KI-SE                      docs=   2  cluster_p=0.133  bg_p=0.007  lift=19.67
+      AU                            docs=   2  cluster_p=0.133  bg_p=0.007  lift=19.67
+      ME                            docs=   2  cluster_p=0.133  bg_p=0.010  lift=13.11
+      *301                          docs=   2  cluster_p=0.133  bg_p=0.020  lift=6.56
+      *516                          docs=   2  cluster_p=0.133  bg_p=0.024  lift=5.62
+      QA                            docs=   1  cluster_p=0.067  bg_p=0.007  lift=9.83
+      KU-RE-JU                      docs=   1  cluster_p=0.067  bg_p=0.007  lift=9.83
+      KI+MU                         docs=   1  cluster_p=0.067  bg_p=0.007  lift=9.83
+      A-RU                          docs=   1  cluster_p=0.067  bg_p=0.007  lift=9.83
+      SI-RU                         docs=   1  cluster_p=0.067  bg_p=0.007  lift=9.83
+      RI-SU-MA                      docs=   1  cluster_p=0.067  bg_p=0.007  lift=9.83
+
+--- Cluster 8  (n=13) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Haghia Triada  (69%)
+  Site dist (top5) : Haghia Triada:9, Arkhalkhori:1, Gournia:1, Khania:1, Palaikastro:1
+  Support dist (top3): Tablet:12,Stone vessel:1
+  Mean inscription length         : 8.23 tokens
+  Mean numerical-adjacency rate   : 52.1%
+  Top 15 over-represented tokens (lift*cov ranked):
+      RE                            docs=   8  cluster_p=0.615  bg_p=0.044  lift=13.96
+      U                             docs=   4  cluster_p=0.308  bg_p=0.014  lift=22.69
+      *307                          docs=   3  cluster_p=0.231  bg_p=0.017  lift=13.62
+      PI                            docs=   2  cluster_p=0.154  bg_p=0.010  lift=15.13
+      QE                            docs=   2  cluster_p=0.154  bg_p=0.024  lift=6.48
+      MA                            docs=   2  cluster_p=0.154  bg_p=0.027  lift=5.67
+      U-*49                         docs=   1  cluster_p=0.077  bg_p=0.007  lift=11.35
+      KI-DA-RO                      docs=   1  cluster_p=0.077  bg_p=0.007  lift=11.35
+      KU-PA₃-NA-TU                  docs=   1  cluster_p=0.077  bg_p=0.007  lift=11.35
+      SA                            docs=   1  cluster_p=0.077  bg_p=0.007  lift=11.35
+      PI-SA                         docs=   1  cluster_p=0.077  bg_p=0.007  lift=11.35
+      *334                          docs=   1  cluster_p=0.077  bg_p=0.007  lift=11.35
+      SI-RU                         docs=   1  cluster_p=0.077  bg_p=0.007  lift=11.35
+      *318                          docs=   1  cluster_p=0.077  bg_p=0.010  lift=7.56
+      DU                            docs=   1  cluster_p=0.077  bg_p=0.010  lift=7.56
+
+--- Cluster 4  (n=10) ---
+  Proposed topic   : MIXED/UNCLEAR
+  Top site         : Haghia Triada  (50%)
+  Site dist (top5) : Haghia Triada:5, Zakros:3, Arkhalkhori:1, Larani:1
+  Support dist (top3): Tablet:6,Stone vessel:4
+  Mean inscription length         : 6.80 tokens
+  Mean numerical-adjacency rate   : 76.1%
+  Top 15 over-represented tokens (lift*cov ranked):
+      DU-RE-ZA-SE                   docs=   3  cluster_p=0.300  bg_p=0.010  lift=29.50
+      MI                            docs=   3  cluster_p=0.300  bg_p=0.014  lift=22.12
+      PA-JA-RE                      docs=   3  cluster_p=0.300  bg_p=0.014  lift=22.12
+      KU-RA                         docs=   2  cluster_p=0.200  bg_p=0.007  lift=29.50
+      RU-MA-TA                      docs=   2  cluster_p=0.200  bg_p=0.007  lift=29.50
+      *131B                         docs=   2  cluster_p=0.200  bg_p=0.014  lift=14.75
+      SA-MA                         docs=   2  cluster_p=0.200  bg_p=0.014  lift=14.75
+      MI-TU                         docs=   1  cluster_p=0.100  bg_p=0.007  lift=14.75
+      PA₃-NI-NA                     docs=   1  cluster_p=0.100  bg_p=0.007  lift=14.75
+      WA-DU-NI-MI                   docs=   1  cluster_p=0.100  bg_p=0.007  lift=14.75
+      ZU-DU                         docs=   1  cluster_p=0.100  bg_p=0.007  lift=14.75
+      DA-I-PI-TA                    docs=   1  cluster_p=0.100  bg_p=0.007  lift=14.75
+      U-*49                         docs=   1  cluster_p=0.100  bg_p=0.007  lift=14.75
+      DU                            docs=   1  cluster_p=0.100  bg_p=0.010  lift=9.83
+      QA-*310-I                     docs=   1  cluster_p=0.100  bg_p=0.014  lift=7.37
+
+  ===> single-site-dominated (>=85% top site): 0/10
+  ===> cross-site clusters: 10/10
+
+========================================================================
+  HAC-vs-KMEANS AGREEMENT (K=8)
+========================================================================
+
+  pair-total: 43365
+  pairs co-clustered by HAC : 39631
+  pairs co-clustered by KM  : 8031
+  pairs co-clustered by both: 7085
+  Rand index               : 0.2277
+
+  Best K-means overlap per HAC cluster:
+      HAC cluster 0 (n=282) -> KM cluster 0 (overlap=85, 30% of HAC cluster)
+      HAC cluster 1 (n=1) -> KM cluster 5 (overlap=1, 100% of HAC cluster)
+      HAC cluster 2 (n=1) -> KM cluster 0 (overlap=1, 100% of HAC cluster)
+      HAC cluster 3 (n=4) -> KM cluster 5 (overlap=2, 50% of HAC cluster)
+      HAC cluster 4 (n=3) -> KM cluster 0 (overlap=3, 100% of HAC cluster)
+      HAC cluster 5 (n=2) -> KM cluster 0 (overlap=1, 50% of HAC cluster)
+      HAC cluster 6 (n=1) -> KM cluster 0 (overlap=1, 100% of HAC cluster)
+      HAC cluster 7 (n=1) -> KM cluster 0 (overlap=1, 100% of HAC cluster)
+
+========================================================================
+  CROSS-CLUSTER SUMMARY (HAC COMPLETE-LINK, K=8)
+========================================================================
+  C 0  n= 282  OLIVE-OIL admin ration+GRAIN/ADMIN stockpile+WINE record top_site=Haghia Triada(54%) len=7.1 adj=53%
+  C 3  n=   4  OLIVE-OIL commodity                                     top_site=Zakros(100%) len=9.8 adj=48%
+  C 4  n=   3  MIXED/UNCLEAR                                           top_site=Zakros(100%) len=8.7 adj=85%
+  C 5  n=   2  WINE record                                             top_site=Zakros(100%) len=6.5 adj=55%
+  C 1  n=   1  MIXED/UNCLEAR                                           top_site=Palaikastro(100%) len=6.0 adj=0%
+  C 2  n=   1  MIXED/UNCLEAR                                           top_site=Prassa(100%) len=3.0 adj=0%
+  C 6  n=   1  MIXED/UNCLEAR                                           top_site=Zakros(100%) len=3.0 adj=67%
+  C 7  n=   1  MIXED/UNCLEAR                                           top_site=Zakros(100%) len=3.0 adj=0%
+
+  --- HAC K = 6 summary ---
+  C 0  n= 284  OLIVE-OIL admin ration+GRAIN/ADMIN stockpile+WINE record top_site=Haghia Triada(54%) len=7.1 adj=53%
+  C 1  n=   4  OLIVE-OIL commodity                                     top_site=Zakros(100%) len=9.8 adj=48%
+  C 2  n=   3  MIXED/UNCLEAR                                           top_site=Zakros(100%) len=8.7 adj=85%
+  C 3  n=   2  WINE record                                             top_site=Zakros(100%) len=6.5 adj=55%
+  C 4  n=   1  MIXED/UNCLEAR                                           top_site=Zakros(100%) len=3.0 adj=67%
+  C 5  n=   1  MIXED/UNCLEAR                                           top_site=Zakros(100%) len=3.0 adj=0%
+
+  --- HAC K = 10 summary ---
+  C 0  n= 276  OLIVE-OIL admin ration+GRAIN/ADMIN stockpile+WINE record top_site=Haghia Triada(55%) len=7.2 adj=54%
+  C 1  n=   5  CULT/LIBATION dedicatory                                top_site=Syme(80%) len=4.2 adj=0%
+  C 5  n=   4  OLIVE-OIL commodity                                     top_site=Zakros(100%) len=9.8 adj=48%
+  C 6  n=   3  MIXED/UNCLEAR                                           top_site=Zakros(100%) len=8.7 adj=85%
+  C 7  n=   2  WINE record                                             top_site=Zakros(100%) len=6.5 adj=55%
+  C 2  n=   1  MIXED/UNCLEAR                                           top_site=Palaikastro(100%) len=3.0 adj=0%
+  C 3  n=   1  MIXED/UNCLEAR                                           top_site=Palaikastro(100%) len=6.0 adj=0%
+  C 4  n=   1  MIXED/UNCLEAR                                           top_site=Prassa(100%) len=3.0 adj=0%
+  C 8  n=   1  MIXED/UNCLEAR                                           top_site=Zakros(100%) len=3.0 adj=67%
+  C 9  n=   1  MIXED/UNCLEAR                                           top_site=Zakros(100%) len=3.0 adj=0%
+
+========================================================================
+  CROSS-CLUSTER SUMMARY (K-MEANS, K=8)
+========================================================================
+  C 0  n=  93  GRAIN/ADMIN stockpile                                   top_site=Haghia Triada(47%) len=6.9 adj=53%
+  C 6  n=  61  GRAIN/ADMIN stockpile+WINE record                       top_site=Haghia Triada(59%) len=7.8 adj=62%
+  C 5  n=  43  OLIVE-OIL commodity                                     top_site=Haghia Triada(65%) len=7.5 adj=49%
+  C 3  n=  30  MIXED/UNCLEAR                                           top_site=Haghia Triada(50%) len=7.1 adj=56%
+  C 7  n=  22  MIXED/UNCLEAR                                           top_site=Haghia Triada(41%) len=7.8 adj=54%
+  C 2  n=  21  MIXED/UNCLEAR                                           top_site=Haghia Triada(57%) len=6.6 adj=52%
+  C 4  n=  13  MIXED/UNCLEAR                                           top_site=Haghia Triada(62%) len=6.6 adj=64%
+  C 1  n=  12  CULT/LIBATION dedicatory                                top_site=Syme(33%) len=4.8 adj=0%
+
+  --- KMEANS K = 6 summary ---
+  C 0  n= 120  WINE record                                             top_site=Haghia Triada(42%) len=7.0 adj=55%
+  C 5  n=  63  OLIVE-OIL commodity+WINE record                         top_site=Haghia Triada(73%) len=8.6 adj=54%
+  C 2  n=  44  MIXED/UNCLEAR                                           top_site=Haghia Triada(57%) len=7.0 adj=60%
+  C 3  n=  26  MIXED/UNCLEAR                                           top_site=Haghia Triada(58%) len=6.8 adj=53%
+  C 4  n=  26  MIXED/UNCLEAR                                           top_site=Haghia Triada(46%) len=6.0 adj=55%
+  C 1  n=  16  CULT/LIBATION dedicatory                                top_site=Syme(25%) len=5.2 adj=8%
+
+  --- KMEANS K = 10 summary ---
+  C 0  n=  85  GRAIN/ADMIN stockpile                                   top_site=Haghia Triada(38%) len=6.3 adj=54%
+  C 6  n=  45  WINE record                                             top_site=Haghia Triada(47%) len=7.2 adj=60%
+  C 9  n=  39  OLIVE-OIL commodity                                     top_site=Haghia Triada(72%) len=8.9 adj=60%
+  C 7  n=  30  MIXED/UNCLEAR                                           top_site=Haghia Triada(67%) len=7.8 adj=64%
+  C 5  n=  23  WINE record                                             top_site=Haghia Triada(65%) len=6.4 adj=40%
+  C 3  n=  20  MIXED/UNCLEAR                                           top_site=Haghia Triada(55%) len=7.8 adj=46%
+  C 1  n=  15  CULT/LIBATION dedicatory                                top_site=Syme(27%) len=5.3 adj=6%
+  C 2  n=  15  MIXED/UNCLEAR                                           top_site=Haghia Triada(60%) len=7.3 adj=43%
+  C 8  n=  13  MIXED/UNCLEAR                                           top_site=Haghia Triada(69%) len=8.2 adj=52%
+  C 4  n=  10  MIXED/UNCLEAR                                           top_site=Haghia Triada(50%) len=6.8 adj=76%
