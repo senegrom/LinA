@@ -1,0 +1,402 @@
+==============================================================================
+R410 -- CRITICAL META-AUDIT (RED TEAM)
+Skeptical re-examination of the Linear A substrate-localization program
+Auditor mandate: find what is OVERCLAIMED, CIRCULAR, or STATISTICALLY FRAGILE.
+==============================================================================
+
+Documents read in full or in relevant part:
+  ABSTRACT.md (whole), FALSIFIERS.md (whole), STATE_R325.md (whole),
+  FINDINGS.md (exec summary R40-53, honest-limitations, calibrated-confidence,
+    TIER-1 round summaries R345-R389), PEER_REVIEW_BRIEF.md (headers + key lines).
+Result files read: r397 (KU-RO arithmetic), r403 (Cretan-Theran differential),
+  r377 (suffix calibration), r387 (*301), r407 (*306), r276 (16-event chain),
+  r326 (Brown mega-composite), r346 (substrate-loss comparator benchmark).
+Independent re-check: analysis/r410_audit_probe.py (KU-RO null sensitivity,
+  Theran corpus size, *301 register split) -- run, results inline below.
+
+==============================================================================
+0.  THE ONE STRUCTURAL PROBLEM THAT COLOURS EVERYTHING
+==============================================================================
+
+There are TWO programs in this repository wearing one name, and the public
+documents quietly swap between them:
+
+  PROGRAM A (FINDINGS.md, R40-R53, ~mid-project): cautious. States plainly
+    that lexical cognates "do NOT exceed chance" (Etruscan 24/88, p=0.85),
+    Swadesh 0/149, sound-correspondence rules fail Ringe/Bomhard, genetic
+    affiliation REJECTED, and H_NEO is "an EXTRAORDINARY claim ... unprovable
+    by standard linguistic tools." The credible set was {H_NEO, H_TYR,
+    H_Isolate} with P(H_NEO) 95% CI = [0.048%, 100%]. Confidence table caps
+    H_NEO at 6-7/10 and most lexical cognates at 3/10.
+
+  PROGRAM B (ABSTRACT.md, STATE_R325.md, R220+): confident. H_NEO at fixed
+    posterior 0.7681, "100% modal stable," "most secure single claim";
+    headline tuple joint posterior 0.1416; chain composite p=1.36e-42;
+    AUC=1.0; "16 well-attested events."
+
+These are not refinements of each other -- they are different epistemic
+postures. Program B's numbers (0.7681, 0.4567, 0.4036) are presented as
+measured quantities but are the OUTPUT of a Bayesian apparatus whose priors
+and likelihood weights were set by the analyst. The R311 "lift" of L1 from
+0.32 to 0.4567 is driven by hand-assigned likelihood ratios (LR=1.30 aDNA,
+LR=1.27 Cretan-continuity) -- i.e. the posterior moved because the analyst
+chose those LRs, not because a new measurement forced it. Program A's honest
+[0.048%, 100%] envelope never appears in the ABSTRACT. A hostile reviewer
+reads this as the model HARDENING over rounds without commensurate new
+evidence: the error bars shrank as the rhetoric grew.
+
+This is the single most important meta-finding. Everything below inherits it.
+
+==============================================================================
+1.  KU-RO = TOTAL  (R397: 60% closure @ +/-1, "15.8x null")
+==============================================================================
+
+VERDICT: QUALIFIED (true claim, inflated statistic).
+
+The READING is almost certainly correct -- KU-RO = "total" is in fact the
+ONE part of this program that mainstream Aegean scholarship already accepts
+(Schoep, Younger, GORILA), independent of any of the substrate machinery.
+That external consensus, not the null ratio, is why it survives.
+
+But the R397 statistic is oversold on two axes:
+
+(a) NULL MODEL IS TOO WEAK. R397's null is "randomly pair KU-RO totals with
+    subtotals across tablets" -> 3.8% expected closure -> 15.8x. I re-ran
+    this (r410_audit_probe.py) on R397's own 24 testable pairs:
+       observed closure @ +/-1            : 58.3% (matches R397's ~60%)
+       null A (R397 random pairing)        :  4.0%   ratio 14.5x
+       null B (scale-aware uniform +/-50%) :  9.2%   ratio  6.4x
+       null C (within-factor-2 shuffle)    : 15.4%   ratio  3.8x
+    A competent forger who merely knew the ORDER OF MAGNITUDE of each total
+    would close ~15% of sections by luck. Against that honest null the
+    effect is ~3.8x, not 15.8x. The 15.8x figure is real but trades on a
+    null that does not know the numbers' scale. Report ~4x.
+
+(b) 60% IS LOW FOR AN ARITHMETIC CLAIM, NOT HIGH. If KU-RO truly means
+    "total," undamaged sections should close at ~100%. The brief's instinct
+    is right: 40% non-closure (10/25 MISMATCH, diffs up to -79) is the
+    substantive issue. R397 sweeps these into "structural complications,"
+    but several mismatches (HT110a -79, HT39 -72, HT122b -50) are NOT near
+    +/-1 and are quietly relabelled HEADER / sub-table rather than counted
+    as failures. The +/-1 tolerance itself is honest and well-motivated
+    (fractions, scribal slop) and the sensitivity table is commendably
+    shown -- but note 48% close EXACTLY (|diff|<0.5) and the jump to 60% is
+    bought by the tolerance band. The claim "ARITHMETICALLY CONFIRMED" is
+    fair for KU-RO-as-total; the "15.8x" is the marketing.
+
+==============================================================================
+2.  3-STRATUM SUBSTRATE MODEL + joint posterior 0.1416
+==============================================================================
+
+VERDICT: CIRCULAR / encodes priors (the posterior is not a measurement).
+
+The Bayesian machinery is measuring the analyst's prior structure far more
+than it is measuring the corpus. Evidence:
+
+  - The joint posterior 0.1416 is the product of three marginal posteriors
+    (0.77 x 0.46 x 0.40 ~ 0.14). Two of the three factors sit near or below
+    0.46 -- i.e. the model is MORE LIKELY THAN NOT WRONG about L1 and about
+    L2 individually, and the "headline tuple" is a <15% event. Presented as
+    an achievement, 0.1416 is actually a statement that the specific tuple
+    is improbable; it reads as impressive only against an unstated large
+    hypothesis space.
+  - The "headline tuple HAS drifted": R220 (H_NEO, H_TYR_GENETIC, H_HATTIC)
+    -> R269 double pivot -> R286 (H_NEO, H_AEG_CYCLADIC, H_ANATOLIAN_IE).
+    Two of three slots changed identity. STATE_R325 frames this as
+    "two pivots, one stable final tuple," but a skeptic sees a moving target
+    that settled where the most recent priors pointed.
+  - MC "stability" 100%/99.5%/100% measures robustness to RESAMPLING THE
+    SAME LIKELIHOODS (log-LR sd=0.20); it does NOT measure robustness to the
+    likelihoods being wrong. High MC stability with analyst-set LRs is
+    near-tautological and should not be cited as empirical confirmation.
+  - FINDINGS.md Program A explicitly says the same underlying question
+    yields P(H_NEO) anywhere in [0.048%, 100%] under strict-vs-loose coding.
+    That envelope is the honest uncertainty; 0.1416 +/- a narrow CI is not.
+
+The 3-stratum ARCHITECTURE (admin acrolect / substrate / cult overlay) is a
+reasonable sociolinguistic frame. The NUMBERS attached to it are priors in
+posterior's clothing.
+
+==============================================================================
+3.  R178 SUBSTRATUM-LOSS DIAGNOSTIC (+60pp gap; chi2 p=0.0005); R346 benchmark
+==============================================================================
+
+VERDICT: QUALIFIED (real pattern; threshold post-hoc; comparators soft).
+
+  - THRESHOLD IS POST-HOC. R256 finds +60pp is "Youden-optimal" on the SAME
+    11+9 event set used to motivate it. A threshold tuned to perfectly
+    separate the training set and then reported as a "perfect classifier"
+    (AUC=1.0) on that training set is circular. AUC=1.0 "theoretical
+    invariance" (R297) is an in-sample / analytic property of a monotone
+    score with a tuned cut -- it is NOT out-of-sample validation.
+  - chi2 p=0.0005 rests on TOPONYM n=5, THEONYM n=7. With cell counts that
+    small the p-value is fragile and the exact test is doing heavy lifting.
+  - R346 COMPARATORS ARE NOT CHERRY-PICKED IN THE BIASING DIRECTION (good:
+    Sumerian-Akkadian and Norman-English are included precisely as cases the
+    diagnostic should and does FAIL). That is genuinely to the program's
+    credit. HOWEVER, the audit's own confidence is MEDIUM and it admits the
+    "60-90pp" gaps for Hattic / Coptic / Pictish are AUTHOR-INFERRED from
+    qualitative statements ("admin lost, toponym preserved") with NO
+    published %-rates and NO statistical test. Only Iberian-Latin and R178
+    itself are actually quantified. So "within normal range" is true but
+    soft: R178 is being benchmarked against gaps that were eyeballed, not
+    measured. The benchmark cannot bear the weight of "validated."
+
+The substratum-loss SHAPE (toponyms sticky, admin replaced) is a genuine and
+well-known typological fact. The specific +60pp number and AUC=1.0 are
+in-sample artifacts dressed as out-of-sample validation.
+
+==============================================================================
+4.  CHAIN-COMPOSITE FISHER p = 1.36e-42 (R276, 16 events)
+==============================================================================
+
+VERDICT: INFLATED (independence violated; Fisher composite invalid as stated).
+
+This is the most statistically indefensible headline in the program, and the
+program's OWN files say so:
+
+  - The 16 events are NOT independent. R276's own Caveat 1 lists the
+    dependence: shared skeleton-matcher methodology, shared lenient scoring,
+    AND shared areal/chronological structure (R178 LA->LB, R251 Hittite,
+    R251 Luwian, R250 Phrygian/Lydian/Carian all sit in the SAME
+    Anatolia-Aegean stage). A Fisher composite of correlated tests is not
+    just weaker -- it is the WRONG estimator; its stated p is meaningless.
+  - The per-event p-values are SUSPICIOUSLY ROUND: 3.0e-05, 5.0e-04,
+    5.0e-05, 5.0e-04, 2.0e-04, ... These are truncated/hand-set boundary
+    values from R210, not measured tail probabilities (R276 admits "R210
+    truncated several p's at 5e-05/1e-04 boundaries"). Feeding tidy round
+    p's into Fisher manufactures precision that the underlying tests never had.
+  - R178 itself is in the chain, and R178 is the event the diagnostic was
+    DESIGNED to fit. Section G drops it (p still ~1e-39) but the other 15
+    remain methodologically entangled.
+  - HOW MUCH DOES BROWN RESCUE? R326's Brown-1975 correction at rho=0.5
+    gives df_eff~3.76 and p=3.58e-14; at rho=0.7, p=3.4e-11. And the
+    "STRICT-CORE" subset (drop the T1 self-composite) collapses to Fisher
+    p=7e-09, Brown p=4.3e-05. The R328 substrate meta lands at ~1e-4 under
+    Brown. So the DEFENSIBLE range is p ~ 1e-4 to 1e-11, NOT 1e-42. The
+    1.36e-42 figure overstates the true evidence by ~30+ orders of magnitude.
+    FALSIFIERS.md Claim 6 honestly concedes "treat 1.36e-42 as the upper
+    bound and 1e-4 as the dependence-corrected lower bound" -- but the
+    ABSTRACT and STATE_R325 still lead with 1.36e-42 as THE headline.
+
+The pattern is real and survives at p~1e-4 (well-supported). The 1.36e-42
+banner is an independence-inflation artifact and should be retired.
+
+==============================================================================
+5.  TIER-1 TRANSLATION CANDIDATES (RU-KI-TO=Lyttos, KA-NA-KO=saffron, Dikte ...)
+==============================================================================
+
+VERDICT: SHAKY overall, with ONE genuine survivor.
+
+  - RU-KI-TO = Lyttos (R347): SURVIVES. Triple attestation (LinA RU-KI-TO +
+    LinB ru-ki-to + Egyptian Kom el-Hetan rkt) is a real external anchor and
+    a hostile philologist would likely grant it. This is the strongest
+    single lexical ID in the program. Note it is essentially a PLACENAME
+    read through LinB phonetic values -- it inherits the LinB grid, it does
+    not independently decipher LinA.
+  - The program's OWN R317 audit GUTS most of the rest: specific
+    LinA-Anatolian cognates (KU-NI-SU=Kaunos, JA-SA-SA-RA-ME=Sarruma,
+    DA-MA-TE=Demeter, A-PA-NI=Apaliunas) FAIL per-syllabogram
+    sound-correspondence at 39% consistency -> DOWNGRADED to "skeleton
+    match." FINDINGS.md Program A already said lexical cognates don't beat
+    chance (p=0.85) and Swadesh=0/149. So most "TIER-1 IDs" are skeleton
+    matches dressed up.
+  - R355: an explicit etymological deep-dive over 18 candidates "returned
+    only 1 TIER-1 (I-DA Mt Ida, already known)" -- i.e. the program itself
+    found the well dry. That is honest and corroborates the skeptical read.
+  - The "Dikte cluster," KA-NA-KO=saffron, etc. rest on phonetic plausibility
+    + semantic guesswork without bilingual control. A hostile reviewer keeps
+    RU-KI-TO and I-DA(=Ida), is sympathetic to KU-RO/KI-RO (admin, language-
+    independent), and rejects the cult-name etymologies as unfalsifiable.
+
+So of "~16 TIER-1 IDs," roughly 1-2 lexical ones (RU-KI-TO; I-DA) plus the
+admin operators survive a hostile read. The rest are skeleton-coincidence.
+
+==============================================================================
+6.  DUAL-FUNCTION SIGN CLASS (*301 / *307 / *306; R387/R390/R407)
+==============================================================================
+
+VERDICT: SHAKY, with a CIRCULAR sub-claim.
+
+  - THE DUAL-FUNCTION OBSERVATION IS PARTLY SOUND. I confirmed *301's raw
+    distribution (r410_audit_probe.py): 288 inscriptions, 238 standalone,
+    50 compound, 235 on nodules. So "*301 is overwhelmingly an admin nodule
+    tag AND also appears in cult compounds" is a real descriptive fact.
+  - BUT "*301 = FIXED THEONYMIC ROOT" IS CIRCULAR. *301 is declared a cult/
+    theonym sign because it sits in the A-TA-I-_-WA-JA libation formula; the
+    formula is declared cultic partly because it contains signs like *301 and
+    JA-SA-SA-RA-ME. The "zero alternation" argument (no other sign fills the
+    slot) is equally consistent with *301 being a LOGOGRAM embedded in a
+    fixed phrase, a ligature, or an abbreviation -- "invariant medial sign"
+    does not entail "divine name." Calling it a theonym root imports a
+    meaning the data cannot supply (LinA is undeciphered; we cannot read
+    A-TA-I-*301-WA-JA).
+  - *307 (15 inscriptions) and *306 (21 inscriptions, 2 cult) are THIN.
+    *306's "cult role" rests on TWO single-token inked inscriptions
+    (*306-TA-JE at Arkhalkhori + Fourni). Two hapax-like dedications is not
+    a "stable cult anchor"; calling a 2/21 split "genuinely dual-function"
+    and a "systematic triple" is over-reading.
+  - KH19 *306-VIR+*307 "TRIPLE LIGATURE smoking gun": this is ONE broken/
+    rare token on ONE Khania tablet. Building an "architectural class of
+    register-spanning signs" on a single ligature (plus KH42 *307+*301[,
+    also broken, also lone) is exactly the kind of n=1 over-interpretation a
+    red team flags. The admin-logogram reading of all three is well
+    supported; the cult-theonym and "systematic class" superstructure is not.
+
+==============================================================================
+7.  SUFFIX CALIBRATION (R377/R388: 9-11 candidates -> 1 T1 + 1-2 T2 + rest T3)
+==============================================================================
+
+VERDICT: SURVIVES (this is the program's best methodological moment).
+
+This is genuine, trustworthy self-correction and the audit should say so
+plainly. R377 took five candidate "productive suffixes" that an earlier round
+(R348/R362) had counted toward a "9-suffix productive system" and, under a
+pre-registered 5-hypothesis protocol (R367), demoted -SE/-NA/-DE/-JE all to
+TIER-3 ("polysemous / phonotactic preference"), with explicit pass/fail per
+hypothesis and a carrier-dominance check. The deflation REDUCED a headline
+claim. Indicators it is honest rather than convenient:
+  - The protocol is fixed in advance and applied uniformly; the same machine
+    that could have rubber-stamped the suffixes instead failed four of five.
+  - It contradicts the program's own prior round (R348) -- self-correction
+    against sunk cost.
+  - The surviving -TE allative (TIER-1) is independently corroborated by
+    positional chi2 (R348 p=1.8e-06), so the deflation is selective, not
+    nihilistic.
+WHERE IT STOPS SHORT: even the survivors are register-bounded
+form-distribution facts, not demonstrated grammatical morphemes (LinA is
+undeciphered; "-TE allative" is a hypothesis labelled TIER-1). And the
+calibration leans on a 38% "stem attested standalone" bar that is itself a
+judgement call. But as an instance of the PROGRAM POLICING ITSELF, R377 is
+the most credible thing in the repository. It did not stop at a convenient
+point; it stopped at TIER-3 for the weak ones.
+
+==============================================================================
+8.  H_AEG_CYCLADIC (R403: zero canonical libation tokens shared Thera/Crete)
+==============================================================================
+
+VERDICT: SHAKY (n too small; register confound acknowledged not controlled).
+
+  - CORPUS IS TINY AND HAPAX-SATURATED. I confirmed (r410_audit_probe.py):
+    Thera = exactly 18 inscriptions (support split matches R403 exactly:
+    9 clay vessel, 6 tablet, 1 stone, 1 loom weight, 1 triton). Of those 18,
+    only 1 carries >=2 multi-sign syllabic tokens, and there are just 11
+    distinct multi-sign syllabic TYPES across the ENTIRE Theran corpus.
+    R403's own hapax fraction for Thera = 1.000 (every token a hapax). You
+    cannot establish a "structurally distinct cult system" from 11 hapax
+    types. "Zero shared canonical libation tokens" is nearly guaranteed when
+    one side has ~11 types, almost all singletons -- it is an artifact of
+    sample size, not a demonstrated liturgical difference.
+  - REGISTER CONFOUND IS NAMED, NOT CONTROLLED. R403 itself lists the
+    confound (Theran: 9 clay vessels + 6 tablets; Cretan-peak: 50 STONE
+    vessels) and even concedes in its caveats "(i) Theran corpus is TINY;
+    (ii) hapax-dominated dedicatory texts may mask true lexical overlap."
+    The "control" is a sign-frequency cosine of 0.61 -- which actually shows
+    the PHONOLOGY is shared and cuts AGAINST a deep difference. The lexical
+    non-overlap (Jaccard 0.027) is exactly what small-n + different support
+    type + all-hapax predicts under the NULL of "same system, different
+    objects." HB ("different cult system") is scored the winner by a
+    heuristic point system (HB 50 vs HA 8.2), not by a test that controls n
+    or support.
+  - The "-(J)E exclusive to Thera (3 types vs 0)" is 3 tokens. Three.
+
+The honest reading: Thera looks lexically different because it is 18 tiny
+hapax-dominated dedications on clay, compared with 84 stone-vessel peak texts.
+The "different cult system" / H_AEG_CYCLADIC corroboration is not supported at
+the stated strength; it is underpowered to the point of being uninformative.
+
+==============================================================================
+SUMMARY TABLE
+==============================================================================
+
+  # Claim                              Verdict
+  -- ----------------------------------- ----------------------------------
+  1  KU-RO = total (15.8x null)          QUALIFIED (true; ratio ~4x honest)
+  2  3-stratum, joint posterior 0.1416   CIRCULAR (posterior encodes priors)
+  3  R178 +60pp diagnostic / R346 bench  QUALIFIED (post-hoc cut; soft bench)
+  4  Chain Fisher p=1.36e-42 (16 events) INFLATED (non-indep; true ~1e-4..-11)
+  5  TIER-1 translations                 SHAKY (RU-KI-TO + I-DA survive; rest skeleton)
+  6  Dual-function *301/*307/*306        SHAKY + CIRCULAR theonym sub-claim
+  7  Suffix calibration (deflation)      SURVIVES (genuine self-correction)
+  8  H_AEG_CYCLADIC (Thera n=18)         SHAKY (underpowered; confound uncontrolled)
+
+==============================================================================
+(a)  SINGLE MOST OVERCLAIMED RESULT
+==============================================================================
+
+The 16-event chain composite Fisher p = 1.36e-42 (R276), as carried into
+ABSTRACT.md and STATE_R325 as a headline. It is a Fisher combination of
+demonstrably non-independent tests (shared matcher + shared Anatolia-Aegean
+areal stage, admitted in R276's own caveats) built on truncated round-number
+per-event p-values, one of which (R178) is the event the method was tuned on.
+The program's own R326 Brown correction and R328 meta put the defensible
+value at ~1e-4 to ~1e-11. Leading with 1e-42 overstates the evidence by
+~30 orders of magnitude. (The companion AUC=1.0 "theoretical invariance" is
+the same overclaim in classifier form: an in-sample property of a tuned cut,
+presented as validation.)
+
+==============================================================================
+(b)  SINGLE MOST ROBUST RESULT
+==============================================================================
+
+KU-RO = "total" (with the admin-arithmetic complex: KI-RO, the section-total
+template, the metrological fractions). It is the one claim that (i) is
+independently accepted by mainstream Aegean scholarship, (ii) is
+language-identity-INDEPENDENT (arithmetic closes regardless of what language
+LinA is), and (iii) survives a hostile null: even against a scale-aware null
+that knows the magnitudes, section closure beats chance ~4x, and 48% of
+testable sections close EXACTLY. The R397 "15.8x" is inflated, but the
+underlying reading is the bedrock the rest of the program should be measured
+against. Runner-up: the R377 suffix DEFLATION, as the best demonstration that
+the program can falsify its own prior claims.
+
+==============================================================================
+(c)  THREE THINGS TO HARDEN THE WEAKEST CLAIMS
+==============================================================================
+
+1. RETIRE p=1.36e-42 AND AUC=1.0 AS HEADLINES; LEAD WITH THE BROWN-CORRECTED
+   NUMBER. Replace the chain headline everywhere (ABSTRACT, STATE) with the
+   dependence-corrected figure (state it as p ~ 1e-4, "well-supported," with
+   the 1e-11 upper-confidence and 1e-42 independence-bound in a footnote).
+   Recompute per-event p-values as ACTUAL tail probabilities (no 5e-05
+   truncation) and report the Brown rho you actually believe. Then do the
+   out-of-sample test the AUC claim is missing: tune the +60pp cut on HALF
+   the events and test on the held-out half.
+
+2. RE-RUN EVERY "DIFFERENT SYSTEM / DISTINCT STRATUM" CLAIM WITH AN n- AND
+   SUPPORT-MATCHED NULL. For H_AEG_CYCLADIC (R403) specifically: subsample
+   the 84 Cretan-peak texts down to 18, matched on support type (clay vs
+   stone), 1000x, and ask whether Jaccard 0.027 and "zero shared libation
+   tokens" fall outside the resulting null band. They almost certainly will
+   not. Until that test is run, downgrade H_AEG_CYCLADIC's "CORROBORATED" to
+   "NOT TESTABLE AT CURRENT n." Apply the same magnitude-aware null (this
+   audit's null B/C) as the STANDARD null for KU-RO and any future
+   arithmetic claim, and quote the ~4x figure.
+
+3. RECONCILE THE TWO PROGRAMS AND STOP CITING PRIORS AS POSTERIORS.
+   Publish ONE confidence statement. Either keep Program A's honest envelope
+   (P(H_NEO) in [0.05%, 100%]; lexical cognates at chance; genetic
+   affiliation rejected) or justify, with NEW evidence rather than new LR
+   choices, the jump to Program B's 0.7681. State explicitly that the
+   0.1416 joint posterior is conditional on analyst-set priors/LRs, report
+   a prior-sensitivity sweep over those LRs (not just MC resampling at fixed
+   LR), and separate the DESCRIPTIVE findings that stand without the Bayesian
+   frame (KU-RO arithmetic, suffix distributions, *301 nodule-vs-compound
+   counts, RU-KI-TO) from the INFERENTIAL substrate-identity claims that do
+   not. The descriptive layer is publishable; the substrate-identity layer
+   is a hypothesis with <15% posterior by the program's own arithmetic.
+
+==============================================================================
+APPENDIX: numbers independently reproduced in r410_audit_probe.py
+==============================================================================
+  KU-RO closure @ +/-1 on R397's 24 testable pairs : 58.3% (R397 reports ~60%)
+    null A random-pairing  4.0% (14.5x) ; null B scale-aware 9.2% (6.4x)
+    null C factor-2 shuffle 15.4% (3.8x)
+  Thera inscriptions (site=='Thera')               : 18  (R403: 18) [EXACT MATCH]
+    Theran with >=2 multi-sign syllabic tokens     : 1
+    distinct multi-sign syllabic types (all Thera) : 11
+  *301 inscriptions                                : 288 (R387: 288) [MATCH]
+    standalone 238 / compound 50 / on nodules 235  (R387: 238 / 50 / 230)
+==============================================================================
+END R410
+==============================================================================
