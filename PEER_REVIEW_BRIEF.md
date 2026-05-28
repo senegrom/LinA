@@ -381,6 +381,33 @@ The project is worth a Brent-Davis-quality reader's attention if and only if any
 
 The project does **not** ask the reviewer to accept H_NEO at the formal-Bayesian 99.09% posterior on its face: the value is mathematically derived from explicit likelihoods that are themselves contestable, and the project says so. The project *does* ask that the reviewer evaluate the integrated evidence base — administrative arithmetic, vocabulary-free phonotactic typology, LB continuity at Bayes factor 274,770, Egyptian Keftiu corroboration, aDNA chain of custody, falsifiability index 0.827 — as a coherent, reproducible, and falsifiable computational re-examination of the most resistant decipherment problem in classical philology.
 
+**R346-R376 supplementary anchors (May 2026).** Three external/structural
+anchors strengthen the empirical case at the reviewer-relevant level.
+(a) **R178 substrate-loss diagnostic** (+60pp TOP-vs-ADM gap, observed
+80pp, chi^2 p=0.0005) sits WITHIN THE PUBLISHED EMPIRICAL RANGE of
+comparable substrate-replacement events (Iberian-Latin ~98pp,
+Hattic-Hittite/Coptic-Arabic/Pictish-Gaelic ~60-90pp; Sumerian-Akkadian
+and Norman-English correctly FAIL the diagnostic as negative controls);
+R178 is methodologically conservative and is the ONLY substrate-loss
+test in the surveyed 2020-2026 literature to report formal chi-square +
+Spearman rho + corpus N + semantic-fairness stratification. (b) **RU-KI-TO
+= Lyttos** is now TRIPLE-ATTESTED across LinA + Linear B (ru-ki-to) +
+Egyptian Kom el-Hetan (rkt/Leket, c. 1390 BCE; Edel-Goerg 2005,
+Cline-Stannish 2011 JAEI 3.2), the strongest external anchor in the
+LinA decipherment programme. Kom el-Hetan hit-rate is 2/5 on its
+Cretan-section toponyms (RU-KI-TO + U-MI-NA-SI Amnisos). (c) **Corpus-
+internal architecture** now corroborated across multiple orthogonal
+axes: R348 positional-bias chi-square independently confirms R338 -TE
+allative (p=1.8e-06) and surfaces -RO at p=1.4e-22; R362 confirms a
+productive 9-suffix system across 28 variant families; R353 confirms
+near-PERFECT register partition (34/35 R331+R340+R342 cult tokens are
+DEDICATORY-dominant with ZERO tablet attestations); R354+R361 discover
+a Zakros-local administrative documentary tradition (11 stone vessels,
+0% cult-formula overlap, 48 NEW unique lexemes). The corpus is no
+longer a black box — its register, morphological, and scribal-
+tradition architecture is now quantitatively mapped at TIER-1
+confidence.
+
 ---
 
 ### References (selection)

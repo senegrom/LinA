@@ -572,6 +572,22 @@ Bayesian Synthesis and Falsifiability Audit (Round 32).
 github.com/senegrom/LinA, WHITE_PAPER_v3.md.
 ```
 
+**Rounds 366-376 update (R345-R362, May 2026):** Eleven follow-up
+rounds corroborated the corpus-internal architecture at TIER-1
+across orthogonal axes: (i) R338 -TE allative independently confirmed
+by R348 positional-bias chi-square (p=1.8e-06) and -RO emerges as
+strongest suffix-marker at p=1.4e-22; (ii) R362 confirmed a productive
+9-suffix system across 28 variant families; (iii) R353 confirmed near-
+perfect register partition (34/35 cult-tokens DEDICATORY-dominant
+with ZERO tablet attestations); (iv) R354+R361 discovered a Zakros-
+LOCAL administrative documentary tradition (11 stone vessels with
+0% cult-formula, 48 NEW unique lexemes); (v) R346 benchmarked the
+R178 +60pp substrate-loss threshold as WITHIN NORMAL RANGE versus
+Iberian-Latin/Hattic/Coptic/Pictish published comparators; (vi) R347
+anchored RU-KI-TO=Lyttos via TRIPLE attestation (LinA + LinB +
+Egyptian Kom el-Hetan, c. 1390 BCE); (vii) R350 confirmed CH->LinA
+semantic continuity for LOGOGRAMS but NULL for all syllabograms tested.
+
 ---
 
 ## License and contact

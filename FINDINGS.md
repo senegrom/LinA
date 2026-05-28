@@ -1503,4 +1503,51 @@ any specific known family is REJECTED**.
 
 ---
 
-*Last updated: 2026-05-02 (Rounds 28-30)*
+**Round 366-376 supplement (R345-R362 series, May 2026).** Eleven
+follow-up rounds extended the substrate decipherment program along
+orthogonal corpus-structural axes. (i) R348 positional-frequency
+chi-square INDEPENDENTLY CORROBORATED R338 -TE allative suffix at
+p=1.8e-06 and surfaced -RO as the SINGLE STRONGEST suffix-marker
+sign (P_final=86.0%, p=1.4e-22); (ii) R362 confirmed LinA has a
+PRODUCTIVE FINAL-SYLLABLE SUFFIX SYSTEM with 28 variant families and
+9 productive suffix signs each attaching to >=4 distinct stems;
+(iii) R353 confirmed near-PERFECT REGISTER PARTITION: 34/35 R331+R340
++R342 cult-context tokens are DEDICATORY-dominant with ZERO tablet
+attestations; (iv) R345 found LinA hapax fraction = 0.788 above the
+natural-language Zipf band, with TWO PRODUCTIVE CORES (admin PN-
+listing tablets, cult compound-formation on votive stone vessels)
+and ONE NON-PRODUCTIVE PERIPHERY (nodules at hapax_frac 0.17);
+(v) R354+R361 DISCOVERED a Zakros-local administrative documentary
+tradition (11 stone vessels carrying admin-style multi-entry lists,
+0% cult-formula overlap, 48 NEW Zakros-unique lexemes); (vi) R346
+benchmarked the R178 +60pp substrate-loss threshold as WITHIN NORMAL
+RANGE versus Iberian-Latin (~98pp), Hattic-Hittite (~60-90pp),
+Coptic-Arabic (~60-90pp), Pictish-Gaelic (~70-90pp); (vii) R347 anchored
+RU-KI-TO=Lyttos via THREE-WAY ATTESTATION (LinA + LinB ru-ki-to +
+Egyptian Kom el-Hetan rkt, c. 1390 BCE); (viii) R349 ran a
+LinA-LinB shared-sign diachronic distributional sensitivity test
+(1 MEDIUM pass for MA-RU wool; NO TIER-1 falsifications); (ix) R350
+confirmed CH->LinA semantic continuity for LOGOGRAMS (GRA, OLE, VIN
+each STRONG/MEDIUM) but NULL for all 13 syllabograms tested
+(consistent with the standard model: LinA syllabograms are
+functionally arbitrary regardless of CH iconographic origin); (x) R351
+QUANTITATIVELY CORROBORATED R342 Akrotiri -(J)E Theran cult morphology
+(chi^2 p<0.0001, specific to -(J)E; A-TA-NA-JE shown to be morphologically
+variable via Zakros bare A-TA-NA + variant A-TA-NA-TE); (xi) R355
+etymological deep-dive on 18 new R353 dedicatory-exclusive candidates
+returned only 1 TIER-1 (I-DA Mt Ida, already R208) plus a Zakros
+votive cluster (SI-PI-KI / *28B-NU-MA-RE / QE-SI-ZU-E / KA-DI /
+DA-I-PI-TA) that converges with R361's Zakros-local register isolation.
+Net effect: corpus-internal architecture (register partition,
+morphological productivity, hapax-driven productive cores, Zakros local
+register, peak-sanctuary local epithets) is now TIER-1 corroborated
+across multiple orthogonal axes. External anchor (RU-KI-TO triple-
+attested) added. Single-token etymological identification appears to
+have REACHED THE LIMITS of corpus-internal methods at the chi-square>=8
+exclusivity bar; future TIER-1 expansion requires combinatorial
+methods (R340 co-occurrence), external trade-document cross-reference
+(R347), or new excavations.
+
+---
+
+*Last updated: 2026-05-28 (Rounds 366-376; R345-R362 series)*
