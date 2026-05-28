@@ -1,0 +1,586 @@
+==============================================================================
+R414 -- SYSTEMATIC SWEEP FOR THE DUAL-FUNCTION SIGN CLASS
+==============================================================================
+
+Corpus: 1721 inscriptions (lineara.xyz)
+Distinct tokens: 1436
+Candidate signs tested: 188
+   *NNN logogram-class candidates: 132
+   AB syllabary candidates (occur standalone): 56
+
+Dual-function diagnostic definitions:
+  LOGOGRAM-role  = standalone occurrences; the GENUINE-logogram signal is a
+                   high numeral-adjacency RATE (sign behaves as a discrete
+                   count-unit, not a syllable incidentally before a number).
+  SYLLABOGRAM-role = appearances inside a GENUINE phonetic multi-sign word
+                   (all constituents syllabary; NO embedded commodity logo,
+                   NO numeral).  Guards against tokenization artifacts.
+  ADMIN-strict   = admin inscriptions where the sign is solo/head/numeral-adj
+                   (or is a *NNN sign) -- functions logographically there.
+  CULT-strict    = cult inscriptions (cult support and/or canonical libation
+                   lexeme, R331/R340) where the sign is solo/head (or a *NNN
+                   sign) -- NOT merely a phonetic syllable buried in a word.
+
+CALIBRATED thresholds (tuned to reproduce the known members, NOT the whole
+frequent syllabary -- see CLASSIFICATION comment in source):
+  Class A (bifurcating syllabogram): logo_numadj>=4 AND numadj_rate>=0.30 AND syllabogram_word>=3.
+  Class B (register-spanner): admin_strict>=2 AND cult_strict>=2.
+
+For contrast, the NAIVE >=2/>=2 thresholds (frequency-driven, uncalibrated)
+flag 61 Class-A and 65 Class-B signs -- i.e. most of the
+frequent syllabary.  The calibrated counts below are the meaningful result.
+
+==============================================================================
+A.  CLASS A -- BIFURCATING SYLLABOGRAMS (syllabogram + commodity logogram)
+==============================================================================
+
+Members found: 20
+
+sign   #ins logoSA numadj  rate ligHd SYLL score  star
+--------------------------------------------------------------
+NI      112     76     55  0.72     6   51    51    AB
+DI       94     16     14  0.88    16   78    14    AB
+RE      113     16     11  0.69    11   97    11    AB
+KI      118     19     10  0.53    25   99    10    AB
+PA      103     16      9  0.56    28   84     9    AB
+E        46     10      8  0.80    22   17     8    AB
+*305     19     12      9  0.75     0    8     8  *NNN
+*304     38     25     24  0.96     5    7     7  *NNN
+TU       67     11      7  0.64     7   52     7    AB
+TI       90     12      7  0.58     2   83     7    AB
+SU       52      8      6  0.75     3   42     6    AB
+MA       96     11      6  0.55     1  103     6    AB
+SA      110      5      5  1.00     7   92     5    AB
+WA       48      6      5  0.83     3   37     5    AB
+*306     21      7      5  0.71     2   11     5  *NNN
+QE       52      8      5  0.62     8   34     5    AB
+DU       71      4      4  1.00     2   63     4    AB
+ZU       32      5      4  0.80     0   26     4    AB
+NA      114     13      4  0.31    10  118     4    AB
+*312      9      4      4  1.00     1    3     3  *NNN
+
+Per-member evidence (syllabogram-word examples / logogram examples):
+  NI:
+     SYLL words: [('HT6b', 'WA-DU-NI-MI'), ('HT10a', 'KU-NI-SU'), ('HT13', 'KU-ZU-NI'), ('HT23b', 'NI-RA'), ('HT25a', 'RU-NI'), ('HT25a', 'A-RI-NI-TA')]
+     LOGO uses : [('HT6a', 'NI', '15'), ('HT6a', 'NI', '15'), ('HT6b', 'PA₃-NI-NA', '(ligature)'), ('HT12', 'NI', '1')]
+  DI:
+     SYLL words: [('HT1', 'DI-DI-ZA-KE'), ('HT3', 'DI-NA'), ('HT3', 'MA-DI'), ('HT4', 'TA-PI-SI-DI'), ('HT8a', 'JE-DI'), ('HT9a', 'DI-NA-U')]
+     LOGO uses : [('HT3', 'DI', '2'), ('HT3', 'DI', 'KU-PA₃-NU'), ('HT12', 'OLE+DI', '(ligature)'), ('HT14', 'OLE+DI', '(ligature)')]
+  RE:
+     SYLL words: [('HT1', 'A-RA-NA-RE'), ('HT2', 'KI-RE-TA-NA'), ('HT4', '*306-TI-KA-A-RE'), ('HT4', 'PA-RE'), ('HT6b', 'MA-RI-RE-I'), ('HT7a', 'DA-RE')]
+     LOGO uses : [('HT12', 'QA2+[?]+PU+RE', '(ligature)'), ('HT23a', 'QA2+[?]+RE', '(ligature)'), ('HT23a', 'QA2+[?]+RE+PU', '(ligature)'), ('HT23b', 'QA2+[?]+RE', '(ligature)')]
+  KI:
+     SYLL words: [('HT1', 'KI-RO'), ('HT2', 'KI-RE-TA-NA'), ('HT6b', 'DA-KI'), ('HT8a', 'SI-KI-RA'), ('HT8a', 'KI-RE-TA-NA'), ('HT13', 'TE-KI')]
+     LOGO uses : [('HT8a', 'OLE+KI', '(ligature)'), ('HT18', 'OLE+KI', '(ligature)'), ('HT28a', 'OLE+KI', '(ligature)'), ('HT42+59', 'OLE+KI', '(ligature)')]
+  PA:
+     SYLL words: [('HT4', 'PA-RE'), ('HT6a', 'KA-PA'), ('HT6a', 'KA-PA-QE'), ('HT8b', 'KA-PA'), ('HT8b', 'PA-JA-RE'), ('HT9a', 'PA-DE')]
+     LOGO uses : [('HT8a', 'PA', '3'), ('HT25a', 'PA', '1'), ('HT43', 'GRA+PA', '(ligature)'), ('HT85b', 'PA', '1')]
+  E:
+     SYLL words: [('HT33', 'E+KA'), ('HT34', 'E+KA'), ('KEZb4', 'JA-SI-E'), ('KH7a', 'E-NA-SI'), ('KH7a', 'KO-E'), ('KH10', 'A-KI-PI-E-TE')]
+     LOGO uses : [('HT2', 'OLE+E', '(ligature)'), ('HT12', 'E', '30'), ('HT12', 'CYP+E', '(ligature)'), ('HT21', 'OLE+E', '(ligature)')]
+  *305:
+     SYLL words: [('HT9b', 'KA-*305'), ('HT10a', '*305-RU'), ('HT27a', 'KU-*305'), ('HT146', 'RI-*305'), ('KH7a', 'SE-*305'), ('PE2', 'RU-PI-*305-MI')]
+     LOGO uses : [('HT33', '*305', '90'), ('HT45a', '*305', '2'), ('HT45a', '*305', '2'), ('HT45b', '*305', '7')]
+  *304:
+     SYLL words: [('HT100', '*304+PA'), ('HT127a', '*304+PA-DA-*47-KU'), ('HTWa1020', '*304+PA-KU-PA'), ('KH7b', '*304+PA'), ('KH9', 'SI+TA2-*304'), ('KH73', '*304+PA')]
+     LOGO uses : [('HT12', '*304', '5'), ('HT14', '*304', '9'), ('HT14', '*304', '6'), ('HT18', '*304', '3')]
+  TU:
+     SYLL words: [('HT7a', 'TE-TU'), ('HT7b', '*21F-TU-NE'), ('HT12', 'QE-TU-NE'), ('HT13', 'TE-TU'), ('HT23a', '*21F-RI-TU-QA'), ('HT25a', 'TU-QE-NU')]
+     LOGO uses : [('HT23a', 'OLE+TU', '(ligature)'), ('HT28a', 'OLE+TU', '(ligature)'), ('HT47a', 'KU-PA₃-NA-TU', '(ligature)'), ('HT49a', 'TU', '4')]
+  TI:
+     SYLL words: [('HT4', '*306-TI-KA-A-RE'), ('HT6b', 'RA-TI-SE'), ('HT7a', 'QE-TI'), ('HT7a', 'TA-NA-TI'), ('HT10b', 'U-TI'), ('HT10b', 'TA-NA-TI')]
+     LOGO uses : [('HT8a', 'PA₃-KA-RA-TI', '(ligature)'), ('HT119', 'TI', '7'), ('HT154.', 'TI', '100'), ('MA2b', 'TI', '1')]
+  SU:
+     SYLL words: [('HT1', 'ZU-SU'), ('HT10a', 'KU-NI-SU'), ('HT11a', 'A-SU-JA'), ('HT20', 'PA-RO-SU'), ('HT31', '*415-VS-SU-PU'), ('HT32', 'SU-RE')]
+     LOGO uses : [('HT31', '*815-SU-PA₃-RA', '(ligature)'), ('HT115a', 'SU', '2'), ('KH11', 'SU', '3'), ('KH22', 'SU', '7')]
+  MA:
+     SYLL words: [('HT3', 'MA-DI'), ('HT5', 'MA-SI'), ('HT6b', 'MA-RI-RE-I'), ('HT6b', 'DU-DA-MA'), ('HT6b', 'SA-MA'), ('HT10a', 'SA-MA')]
+     LOGO uses : [('HT110b', 'MA', '5'), ('HT110b', 'MA', '2'), ('HT146', 'MA', '30'), ('KH61', 'MA', '¹⁄₃')]
+  SA:
+     SYLL words: [('HT6b', 'SA-MA'), ('HT9a', 'SA-RO'), ('HT10a', 'SA-MA'), ('HT10b', 'KA-SA-RU'), ('HT11b', 'SA-QE-RI'), ('HT16', 'SA-PO')]
+     LOGO uses : [('HT27b', 'SA', '7'), ('HT27b', 'SA', '1'), ('HT27b', 'SA', '4'), ('HT27b', 'SA', '4')]
+  WA:
+     SYLL words: [('HT6b', 'WA-DU-NI-MI'), ('HT9b', 'WA-JA-PI'), ('HT36', 'DU-ZU-WA'), ('HT85b', 'WA-DU-NI-MI'), ('HT128a', 'WA-TU-MA-RE'), ('HTWc3006', 'WA-O-MI')]
+     LOGO uses : [('HT16', 'WA', '¹⁄₃'), ('HT20', 'WA', '¹⁄₄'), ('HT27b', 'VIN+WA', '(ligature)'), ('HT27b', 'VIN+WA', '(ligature)')]
+  *306:
+     SYLL words: [('HT4', '*306-TI-KA-A-RE'), ('HT9a', '*306-TU'), ('HT9b', '*306-TU'), ('HT115b', '*306-TU-JA'), ('HT115b', '*306+MI'), ('HT119', '*306-TU')]
+     LOGO uses : [('KH2', '*306-CYP+E', '(ligature)'), ('KH4', '*306', '4'), ('KH6', '*306', '1'), ('KH11', '*306', '4')]
+  QE:
+     SYLL words: [('HT6a', 'KA-PA-QE'), ('HT6a', 'DA-QE-RA'), ('HT6a', 'QE-PI-TA'), ('HT7a', 'QE-TI'), ('HT9a', 'QE-PU'), ('HT9b', 'QE-PU')]
+     LOGO uses : [('HT18', 'GRA+QE', '(ligature)'), ('HT27a', 'QE', '21'), ('HT28a', 'GRA+QE', '(ligature)'), ('HT33', 'PA3+QE', '(ligature)')]
+  DU:
+     SYLL words: [('HT4', 'DU-RI-TE'), ('HT5', 'WI-DU'), ('HT6b', 'WA-DU-NI-MI'), ('HT6b', 'DU-DA-MA'), ('HT7a', 'DU-JA'), ('HT13', 'I-DU-NE-SI')]
+     LOGO uses : [('HT15', 'DU-AROM-A', '(ligature)'), ('HT47a', 'DU', '20'), ('HT115b', 'DU-PA₃-NA', '(ligature)'), ('HT122a', 'DU', '1')]
+  ZU:
+     SYLL words: [('HT1', 'ZU-SU'), ('HT11b', 'RU-ZU-NA'), ('HT13', 'KU-ZU-NI'), ('HT26b', 'KA-U-ZU-NI'), ('HT36', 'DU-ZU-WA'), ('HT51b', 'ZU-DU')]
+     LOGO uses : [('HT63', 'ZU', '2'), ('HT79+83', 'ZU', '3'), ('HT97a', 'ZU', '5'), ('KH91', 'ZU', '≈ ¹⁄₆')]
+  NA:
+     SYLL words: [('HT1', 'A-RA-NA-RE'), ('HT2', 'KI-RE-TA-NA'), ('HT3', 'DI-NA'), ('HT7a', 'TA-NA-TI'), ('HT8a', 'KI-RE-TA-NA'), ('HT9a', 'DI-NA-U')]
+     LOGO uses : [('HT6b', 'PA₃-NI-NA', '(ligature)'), ('HT47a', 'KU-PA₃-NA-TU', '(ligature)'), ('HT64', 'NA', '2'), ('HT93a', 'PA₃-NI-NA', '(ligature)')]
+  *312:
+     SYLL words: [('HT10b', '*312-TA'), ('HT26a', '*312-TE-TE'), ('HT78', 'MU-*312')]
+     LOGO uses : [('HT38', 'TELA+*312', '(ligature)'), ('HT49a', '*312', '1'), ('HT123+124b', '*312', '1'), ('KH8', '*312', '1')]
+
+==============================================================================
+B.  CLASS B -- REGISTER-SPANNING SIGNS (admin count-unit + cult dedicatory)
+==============================================================================
+
+Members found: 40
+
+sign   #ins admS cltS admAll cltAll numadj score  star
+------------------------------------------------------------
+*301    288  265   24    265     24      6    24  *NNN
+PA3      39   31   10     35     10      1    10    AB
+*118     24   19    9     19      9      3     9  *NNN
+NI      112   49    7     94     23     55     7    AB
+PA      103   23    6     84     25      9     6    AB
+*22F     11    7    5      7      5     11     5  *NNN
+KA      272   18    5    248     28     11     5    AB
+NA      114   10    5     74     43      4     5    AB
+*21F     22   20    4     20      4      2     4  *NNN
+*305     19   18    4     18      4      9     4  *NNN
+KU      269   22    4    255     19     10     4    AB
+TU       67   11    4     50     22      7     4    AB
+DU       71    4    4     53     20      4     4    AB
+*306     21   19    3     19      3      5     3  *NNN
+*307     15   14    3     14      3      3     3  *NNN
+*325      4    3    3      3      3      0     3  *NNN
+SI      216   12    3    173     49     12     3    AB
+TE      136   13    3     92     49     10     3    AB
+I       160   12    3    107     57      4     3    AB
+TA      146   18    3    101     46      8     3    AB
+DI       94   22    3     75     24     14     3    AB
+RE      113   16    3     80     40     11     3    AB
+MA       96    3    3     58     38      6     3    AB
+E        46   23    3     36      8      8     3    AB
+SU       52    6    3     40     13      6     3    AB
+SA      110    7    3     75     40      5     3    AB
+NU       54    9    3     30     24      3     3    AB
+*304     38   38    2     38      2     24     2  *NNN
+*188     26   25    2     25      2      2     2  *NNN
+*86      23   22    2     22      2      2     2  *NNN
+*310     10    9    2      9      2      1     2  *NNN
+*28B      5    2    3      2      3      0     2  *NNN
+*131B     4    3    2      3      2      4     2  *NNN
+KI      118   22    2     86     39     10     2    AB
+TI       90    5    2     54     36      7     2    AB
+JA      139    5    2     72     66      1     2    AB
+RA      103    9    2     70     36      3     2    AB
+SE       63    3    2     41     22      3     2    AB
+WA       48    6    2     22     25      5     2    AB
+PU       31   13    2     27      6      2     2    AB
+
+Per-member cult-context examples (cult_strict / cult_all):
+  *301: cult_strict=24 cult_all=24 admin_strict=265  examples=[('HT10a', 'Tablet'), ('IOZa2', 'Stone vessel'), ('IOZa3', 'Stone vessel'), ('IOZa4', 'Stone vessel'), ('IOZa6', 'Stone vessel'), ('IOZa7', 'Stone vessel')]
+  PA3: cult_strict=10 cult_all=10 admin_strict=31  examples=[('HT47a', 'Tablet'), ('HT85a', 'Tablet'), ('HT93a', 'Tablet'), ('HT117a', 'Tablet'), ('HT122a', 'Tablet'), ('PH6', 'Tablet')]
+  *118: cult_strict=9 cult_all=9 admin_strict=19  examples=[('HT12', 'Tablet'), ('HT85a', 'Tablet'), ('HT122a', 'Tablet'), ('KNZa19', 'Stone vessel'), ('SIZg1', 'Stone object'), ('ZA5a', 'Stone vessel')]
+  NI: cult_strict=7 cult_all=23 admin_strict=49  examples=[('HT12', 'Tablet'), ('HT27a', 'Tablet'), ('HT85a', 'Tablet'), ('HT93a', 'Tablet'), ('SYZa4', 'Stone vessel'), ('ZA1a', 'Stone vessel')]
+  PA: cult_strict=6 cult_all=25 admin_strict=23  examples=[('HT93a', 'Tablet'), ('ZA10a', 'Stone vessel'), ('ZA12a', 'Stone vessel'), ('ZA12b', 'Stone vessel'), ('ZA16', 'Stone vessel'), ('ZA21a', 'Stone vessel')]
+  *22F: cult_strict=5 cult_all=5 admin_strict=7  examples=[('PH(?)31b', 'Tablet'), ('ZA9', 'Stone vessel'), ('ZA22', 'Stone vessel'), ('ZA26a', 'Stone vessel'), ('ZA26b', 'Stone vessel')]
+  KA: cult_strict=5 cult_all=28 admin_strict=18  examples=[('HT93a', 'Tablet'), ('KNZb56', 'Clay vessel'), ('PEZb3', 'Clay vessel'), ('SYZa2', 'Stone vessel'), ('GO2r', 'Tablet')]
+  NA: cult_strict=5 cult_all=43 admin_strict=10  examples=[('HT47a', 'Tablet'), ('HT93a', 'Tablet'), ('PEZb3', 'Clay vessel'), ('SYZa2', 'Stone vessel'), ('APZa2', 'Stone vessel')]
+  *21F: cult_strict=4 cult_all=4 admin_strict=20  examples=[('PH(?)31b', 'Tablet'), ('ZA5a', 'Stone vessel'), ('ZA14', 'Stone vessel'), ('ARKH2', 'Tablet')]
+  *305: cult_strict=4 cult_all=4 admin_strict=18  examples=[('HT10a', 'Tablet'), ('HT27a', 'Tablet'), ('HT41a', 'Tablet'), ('PHZb48', 'Clay vessel')]
+  KU: cult_strict=4 cult_all=19 admin_strict=22  examples=[('HT47a', 'Tablet'), ('HT117a', 'Tablet'), ('HT122a', 'Tablet'), ('APZa2', 'Stone vessel')]
+  TU: cult_strict=4 cult_all=22 admin_strict=11  examples=[('HT47a', 'Tablet'), ('SYZa2', 'Stone vessel'), ('ZA12b', 'Stone vessel'), ('APZa2', 'Stone vessel')]
+  DU: cult_strict=4 cult_all=20 admin_strict=4  examples=[('HT47a', 'Tablet'), ('HT122a', 'Tablet'), ('ZA10b', 'Stone vessel'), ('ZA31', 'Stone vessel')]
+  *306: cult_strict=3 cult_all=3 admin_strict=19  examples=[('HT122a', 'Tablet'), ('ARKHZc8', 'Inked inscription'), ('FOZc1', 'Inked inscription')]
+  *307: cult_strict=3 cult_all=3 admin_strict=14  examples=[('HT27a', 'Tablet'), ('HT85a', 'Tablet'), ('PKZa8', 'Stone vessel')]
+  *325: cult_strict=3 cult_all=3 admin_strict=3  examples=[('HT10a', 'Tablet'), ('HT85a', 'Tablet'), ('POZc1', 'Inked inscription')]
+  SI: cult_strict=3 cult_all=49 admin_strict=12  examples=[('PEZb3', 'Clay vessel'), ('SYZa2', 'Stone vessel'), ('GO2r', 'Tablet')]
+  TE: cult_strict=3 cult_all=49 admin_strict=13  examples=[('KNZb34', 'Clay vessel'), ('ZA21a', 'Stone vessel'), ('APZa2', 'Stone vessel')]
+  I: cult_strict=3 cult_all=57 admin_strict=12  examples=[('HT93a', 'Tablet'), ('PH6', 'Tablet'), ('APZa2', 'Stone vessel')]
+  TA: cult_strict=3 cult_all=46 admin_strict=18  examples=[('PEZb3', 'Clay vessel'), ('THEZg5', 'Stone object'), ('ZA10b', 'Stone vessel')]
+  DI: cult_strict=3 cult_all=24 admin_strict=22  examples=[('HT12', 'Tablet'), ('HT122a', 'Tablet'), ('PKZb26', 'Clay vessel')]
+  RE: cult_strict=3 cult_all=40 admin_strict=16  examples=[('HT12', 'Tablet'), ('HT27a', 'Tablet'), ('HT27b', 'Tablet')]
+  MA: cult_strict=3 cult_all=38 admin_strict=3  examples=[('SYZa2', 'Stone vessel'), ('THEZg5', 'Stone object'), ('ZA29', 'Stone vessel')]
+  E: cult_strict=3 cult_all=8 admin_strict=23  examples=[('HT12', 'Tablet'), ('KYZg1', 'Stone object'), ('PKZa8', 'Stone vessel')]
+  SU: cult_strict=3 cult_all=13 admin_strict=6  examples=[('SYZa2', 'Stone vessel'), ('ZA5a', 'Stone vessel'), ('ZA16', 'Stone vessel')]
+  SA: cult_strict=3 cult_all=40 admin_strict=7  examples=[('HT27b', 'Tablet'), ('PH6', 'Tablet'), ('ZA15a', 'Stone vessel')]
+  NU: cult_strict=3 cult_all=24 admin_strict=9  examples=[('HT117a', 'Tablet'), ('HT122a', 'Tablet'), ('PKZa8', 'Stone vessel')]
+  *304: cult_strict=2 cult_all=2 admin_strict=38  examples=[('HT12', 'Tablet'), ('HT41a', 'Tablet')]
+  *188: cult_strict=2 cult_all=2 admin_strict=25  examples=[('HT123+124b', 'Tablet'), ('PSIZa1', 'Stone vessel')]
+  *86: cult_strict=2 cult_all=2 admin_strict=22  examples=[('HT27a', 'Tablet'), ('MILZb4', 'Clay vessel')]
+  *310: cult_strict=2 cult_all=2 admin_strict=9  examples=[('HT27a', 'Tablet'), ('HT122a', 'Tablet')]
+  *28B: cult_strict=3 cult_all=3 admin_strict=2  examples=[('ZA4a', 'Stone vessel'), ('ZA5b', 'Stone vessel'), ('ZA15a', 'Stone vessel')]
+  *131B: cult_strict=2 cult_all=2 admin_strict=3  examples=[('ZA10b', 'Stone vessel'), ('ARKH2', 'Tablet')]
+  KI: cult_strict=2 cult_all=39 admin_strict=22  examples=[('PEZb3', 'Clay vessel'), ('ZA21b', 'Stone vessel')]
+  TI: cult_strict=2 cult_all=36 admin_strict=5  examples=[('ZA12a', 'Stone vessel'), ('ZA12b', 'Stone vessel')]
+  JA: cult_strict=2 cult_all=66 admin_strict=5  examples=[('PEZb3', 'Clay vessel'), ('SYZa2', 'Stone vessel')]
+  RA: cult_strict=2 cult_all=36 admin_strict=9  examples=[('KEZb5', 'Clay vessel'), ('PEZb3', 'Clay vessel')]
+  SE: cult_strict=2 cult_all=22 admin_strict=3  examples=[('PEZb3', 'Clay vessel'), ('ZA4a', 'Stone vessel')]
+  WA: cult_strict=2 cult_all=25 admin_strict=6  examples=[('HT27b', 'Tablet'), ('ZAZg34', 'Stone vessel')]
+  PU: cult_strict=2 cult_all=6 admin_strict=13  examples=[('HT12', 'Tablet'), ('THEZg5', 'Stone object')]
+
+==============================================================================
+C.  KNOWN-MEMBER CONFIRMATION
+==============================================================================
+
+Class A known members (NI, DI, E, QA2, PA):
+  NI   : numadj= 55 rate=0.72 syll= 51 | adminS= 49 cultS=  7  -> CONFIRMED A
+  DI   : numadj= 14 rate=0.88 syll= 78 | adminS= 22 cultS=  3  -> CONFIRMED A
+  E    : numadj=  8 rate=0.80 syll= 17 | adminS= 23 cultS=  3  -> CONFIRMED A
+  QA2  : NOT in candidate set (never appears standalone -- e.g. QA2
+         is a metrogram attested only inside ligatures; cannot be
+         tested by the standalone-numeral-adjacency diagnostic).
+  PA   : numadj=  9 rate=0.56 syll= 84 | adminS= 23 cultS=  6  -> CONFIRMED A
+
+Class B known members (*301, *307, *306):
+  *301 : adminS=265 cultS= 24 (cult_all=24) numadj=  6 syll= 36  -> CONFIRMED B
+  *307 : adminS= 14 cultS=  3 (cult_all=3) numadj=  3 syll=  0  -> CONFIRMED B
+  *306 : adminS= 19 cultS=  3 (cult_all=3) numadj=  5 syll= 11  -> CONFIRMED B (also Class A)
+
+==============================================================================
+D.  NEW DUAL-FUNCTION MEMBERS (beyond NI/DI/E/QA2/PA/*301/*307/*306)
+==============================================================================
+
+NEW Class A candidates (15):
+  RE     numadj= 11 rate=0.69 syll= 97 (AB, score 11)
+        SYLL: [('HT1', 'A-RA-NA-RE'), ('HT2', 'KI-RE-TA-NA'), ('HT4', '*306-TI-KA-A-RE'), ('HT4', 'PA-RE'), ('HT6b', 'MA-RI-RE-I'), ('HT7a', 'DA-RE')]
+        LOGO: [('HT12', 'QA2+[?]+PU+RE', '(ligature)'), ('HT23a', 'QA2+[?]+RE', '(ligature)'), ('HT23a', 'QA2+[?]+RE+PU', '(ligature)'), ('HT23b', 'QA2+[?]+RE', '(ligature)')]
+  KI     numadj= 10 rate=0.53 syll= 99 (AB, score 10)
+        SYLL: [('HT1', 'KI-RO'), ('HT2', 'KI-RE-TA-NA'), ('HT6b', 'DA-KI'), ('HT8a', 'SI-KI-RA'), ('HT8a', 'KI-RE-TA-NA'), ('HT13', 'TE-KI')]
+        LOGO: [('HT8a', 'OLE+KI', '(ligature)'), ('HT18', 'OLE+KI', '(ligature)'), ('HT28a', 'OLE+KI', '(ligature)'), ('HT42+59', 'OLE+KI', '(ligature)')]
+  *305   numadj=  9 rate=0.75 syll=  8 (*NNN, score 8)
+        SYLL: [('HT9b', 'KA-*305'), ('HT10a', '*305-RU'), ('HT27a', 'KU-*305'), ('HT146', 'RI-*305'), ('KH7a', 'SE-*305'), ('PE2', 'RU-PI-*305-MI')]
+        LOGO: [('HT33', '*305', '90'), ('HT45a', '*305', '2'), ('HT45a', '*305', '2'), ('HT45b', '*305', '7')]
+  *304   numadj= 24 rate=0.96 syll=  7 (*NNN, score 7)
+        SYLL: [('HT100', '*304+PA'), ('HT127a', '*304+PA-DA-*47-KU'), ('HTWa1020', '*304+PA-KU-PA'), ('KH7b', '*304+PA'), ('KH9', 'SI+TA2-*304'), ('KH73', '*304+PA')]
+        LOGO: [('HT12', '*304', '5'), ('HT14', '*304', '9'), ('HT14', '*304', '6'), ('HT18', '*304', '3')]
+  TU     numadj=  7 rate=0.64 syll= 52 (AB, score 7)
+        SYLL: [('HT7a', 'TE-TU'), ('HT7b', '*21F-TU-NE'), ('HT12', 'QE-TU-NE'), ('HT13', 'TE-TU'), ('HT23a', '*21F-RI-TU-QA'), ('HT25a', 'TU-QE-NU')]
+        LOGO: [('HT23a', 'OLE+TU', '(ligature)'), ('HT28a', 'OLE+TU', '(ligature)'), ('HT47a', 'KU-PA₃-NA-TU', '(ligature)'), ('HT49a', 'TU', '4')]
+  TI     numadj=  7 rate=0.58 syll= 83 (AB, score 7)
+        SYLL: [('HT4', '*306-TI-KA-A-RE'), ('HT6b', 'RA-TI-SE'), ('HT7a', 'QE-TI'), ('HT7a', 'TA-NA-TI'), ('HT10b', 'U-TI'), ('HT10b', 'TA-NA-TI')]
+        LOGO: [('HT8a', 'PA₃-KA-RA-TI', '(ligature)'), ('HT119', 'TI', '7'), ('HT154.', 'TI', '100'), ('MA2b', 'TI', '1')]
+  SU     numadj=  6 rate=0.75 syll= 42 (AB, score 6)
+        SYLL: [('HT1', 'ZU-SU'), ('HT10a', 'KU-NI-SU'), ('HT11a', 'A-SU-JA'), ('HT20', 'PA-RO-SU'), ('HT31', '*415-VS-SU-PU'), ('HT32', 'SU-RE')]
+        LOGO: [('HT31', '*815-SU-PA₃-RA', '(ligature)'), ('HT115a', 'SU', '2'), ('KH11', 'SU', '3'), ('KH22', 'SU', '7')]
+  MA     numadj=  6 rate=0.55 syll=103 (AB, score 6)
+        SYLL: [('HT3', 'MA-DI'), ('HT5', 'MA-SI'), ('HT6b', 'MA-RI-RE-I'), ('HT6b', 'DU-DA-MA'), ('HT6b', 'SA-MA'), ('HT10a', 'SA-MA')]
+        LOGO: [('HT110b', 'MA', '5'), ('HT110b', 'MA', '2'), ('HT146', 'MA', '30'), ('KH61', 'MA', '¹⁄₃')]
+  SA     numadj=  5 rate=1.00 syll= 92 (AB, score 5)
+        SYLL: [('HT6b', 'SA-MA'), ('HT9a', 'SA-RO'), ('HT10a', 'SA-MA'), ('HT10b', 'KA-SA-RU'), ('HT11b', 'SA-QE-RI'), ('HT16', 'SA-PO')]
+        LOGO: [('HT27b', 'SA', '7'), ('HT27b', 'SA', '1'), ('HT27b', 'SA', '4'), ('HT27b', 'SA', '4')]
+  WA     numadj=  5 rate=0.83 syll= 37 (AB, score 5)
+        SYLL: [('HT6b', 'WA-DU-NI-MI'), ('HT9b', 'WA-JA-PI'), ('HT36', 'DU-ZU-WA'), ('HT85b', 'WA-DU-NI-MI'), ('HT128a', 'WA-TU-MA-RE'), ('HTWc3006', 'WA-O-MI')]
+        LOGO: [('HT16', 'WA', '¹⁄₃'), ('HT20', 'WA', '¹⁄₄'), ('HT27b', 'VIN+WA', '(ligature)'), ('HT27b', 'VIN+WA', '(ligature)')]
+  QE     numadj=  5 rate=0.62 syll= 34 (AB, score 5)
+        SYLL: [('HT6a', 'KA-PA-QE'), ('HT6a', 'DA-QE-RA'), ('HT6a', 'QE-PI-TA'), ('HT7a', 'QE-TI'), ('HT9a', 'QE-PU'), ('HT9b', 'QE-PU')]
+        LOGO: [('HT18', 'GRA+QE', '(ligature)'), ('HT27a', 'QE', '21'), ('HT28a', 'GRA+QE', '(ligature)'), ('HT33', 'PA3+QE', '(ligature)')]
+  DU     numadj=  4 rate=1.00 syll= 63 (AB, score 4)
+        SYLL: [('HT4', 'DU-RI-TE'), ('HT5', 'WI-DU'), ('HT6b', 'WA-DU-NI-MI'), ('HT6b', 'DU-DA-MA'), ('HT7a', 'DU-JA'), ('HT13', 'I-DU-NE-SI')]
+        LOGO: [('HT15', 'DU-AROM-A', '(ligature)'), ('HT47a', 'DU', '20'), ('HT115b', 'DU-PA₃-NA', '(ligature)'), ('HT122a', 'DU', '1')]
+  ZU     numadj=  4 rate=0.80 syll= 26 (AB, score 4)
+        SYLL: [('HT1', 'ZU-SU'), ('HT11b', 'RU-ZU-NA'), ('HT13', 'KU-ZU-NI'), ('HT26b', 'KA-U-ZU-NI'), ('HT36', 'DU-ZU-WA'), ('HT51b', 'ZU-DU')]
+        LOGO: [('HT63', 'ZU', '2'), ('HT79+83', 'ZU', '3'), ('HT97a', 'ZU', '5'), ('KH91', 'ZU', '≈ ¹⁄₆')]
+  NA     numadj=  4 rate=0.31 syll=118 (AB, score 4)
+        SYLL: [('HT1', 'A-RA-NA-RE'), ('HT2', 'KI-RE-TA-NA'), ('HT3', 'DI-NA'), ('HT7a', 'TA-NA-TI'), ('HT8a', 'KI-RE-TA-NA'), ('HT9a', 'DI-NA-U')]
+        LOGO: [('HT6b', 'PA₃-NI-NA', '(ligature)'), ('HT47a', 'KU-PA₃-NA-TU', '(ligature)'), ('HT64', 'NA', '2'), ('HT93a', 'PA₃-NI-NA', '(ligature)')]
+  *312   numadj=  4 rate=1.00 syll=  3 (*NNN, score 3)
+        SYLL: [('HT10b', '*312-TA'), ('HT26a', '*312-TE-TE'), ('HT78', 'MU-*312')]
+        LOGO: [('HT38', 'TELA+*312', '(ligature)'), ('HT49a', '*312', '1'), ('HT123+124b', '*312', '1'), ('KH8', '*312', '1')]
+
+NEW Class B candidates (33):
+  PA3    adminS= 31 cultS= 10 (cult_all=10, AB, score 10)
+        cult_ex: [('HT47a', 'Tablet'), ('HT85a', 'Tablet'), ('HT93a', 'Tablet'), ('HT117a', 'Tablet'), ('HT122a', 'Tablet'), ('PH6', 'Tablet')]
+  *118   adminS= 19 cultS=  9 (cult_all=9, *NNN, score 9)
+        cult_ex: [('HT12', 'Tablet'), ('HT85a', 'Tablet'), ('HT122a', 'Tablet'), ('KNZa19', 'Stone vessel'), ('SIZg1', 'Stone object'), ('ZA5a', 'Stone vessel')]
+  *22F   adminS=  7 cultS=  5 (cult_all=5, *NNN, score 5)
+        cult_ex: [('PH(?)31b', 'Tablet'), ('ZA9', 'Stone vessel'), ('ZA22', 'Stone vessel'), ('ZA26a', 'Stone vessel'), ('ZA26b', 'Stone vessel')]
+  KA     adminS= 18 cultS=  5 (cult_all=28, AB, score 5)
+        cult_ex: [('HT93a', 'Tablet'), ('KNZb56', 'Clay vessel'), ('PEZb3', 'Clay vessel'), ('SYZa2', 'Stone vessel'), ('GO2r', 'Tablet')]
+  NA     adminS= 10 cultS=  5 (cult_all=43, AB, score 5)
+        cult_ex: [('HT47a', 'Tablet'), ('HT93a', 'Tablet'), ('PEZb3', 'Clay vessel'), ('SYZa2', 'Stone vessel'), ('APZa2', 'Stone vessel')]
+  *21F   adminS= 20 cultS=  4 (cult_all=4, *NNN, score 4)
+        cult_ex: [('PH(?)31b', 'Tablet'), ('ZA5a', 'Stone vessel'), ('ZA14', 'Stone vessel'), ('ARKH2', 'Tablet')]
+  *305   adminS= 18 cultS=  4 (cult_all=4, *NNN, score 4)
+        cult_ex: [('HT10a', 'Tablet'), ('HT27a', 'Tablet'), ('HT41a', 'Tablet'), ('PHZb48', 'Clay vessel')]
+  KU     adminS= 22 cultS=  4 (cult_all=19, AB, score 4)
+        cult_ex: [('HT47a', 'Tablet'), ('HT117a', 'Tablet'), ('HT122a', 'Tablet'), ('APZa2', 'Stone vessel')]
+  TU     adminS= 11 cultS=  4 (cult_all=22, AB, score 4)
+        cult_ex: [('HT47a', 'Tablet'), ('SYZa2', 'Stone vessel'), ('ZA12b', 'Stone vessel'), ('APZa2', 'Stone vessel')]
+  DU     adminS=  4 cultS=  4 (cult_all=20, AB, score 4)
+        cult_ex: [('HT47a', 'Tablet'), ('HT122a', 'Tablet'), ('ZA10b', 'Stone vessel'), ('ZA31', 'Stone vessel')]
+  *325   adminS=  3 cultS=  3 (cult_all=3, *NNN, score 3)
+        cult_ex: [('HT10a', 'Tablet'), ('HT85a', 'Tablet'), ('POZc1', 'Inked inscription')]
+  SI     adminS= 12 cultS=  3 (cult_all=49, AB, score 3)
+        cult_ex: [('PEZb3', 'Clay vessel'), ('SYZa2', 'Stone vessel'), ('GO2r', 'Tablet')]
+  TE     adminS= 13 cultS=  3 (cult_all=49, AB, score 3)
+        cult_ex: [('KNZb34', 'Clay vessel'), ('ZA21a', 'Stone vessel'), ('APZa2', 'Stone vessel')]
+  I      adminS= 12 cultS=  3 (cult_all=57, AB, score 3)
+        cult_ex: [('HT93a', 'Tablet'), ('PH6', 'Tablet'), ('APZa2', 'Stone vessel')]
+  TA     adminS= 18 cultS=  3 (cult_all=46, AB, score 3)
+        cult_ex: [('PEZb3', 'Clay vessel'), ('THEZg5', 'Stone object'), ('ZA10b', 'Stone vessel')]
+  RE     adminS= 16 cultS=  3 (cult_all=40, AB, score 3)
+        cult_ex: [('HT12', 'Tablet'), ('HT27a', 'Tablet'), ('HT27b', 'Tablet')]
+  MA     adminS=  3 cultS=  3 (cult_all=38, AB, score 3)
+        cult_ex: [('SYZa2', 'Stone vessel'), ('THEZg5', 'Stone object'), ('ZA29', 'Stone vessel')]
+  SU     adminS=  6 cultS=  3 (cult_all=13, AB, score 3)
+        cult_ex: [('SYZa2', 'Stone vessel'), ('ZA5a', 'Stone vessel'), ('ZA16', 'Stone vessel')]
+  SA     adminS=  7 cultS=  3 (cult_all=40, AB, score 3)
+        cult_ex: [('HT27b', 'Tablet'), ('PH6', 'Tablet'), ('ZA15a', 'Stone vessel')]
+  NU     adminS=  9 cultS=  3 (cult_all=24, AB, score 3)
+        cult_ex: [('HT117a', 'Tablet'), ('HT122a', 'Tablet'), ('PKZa8', 'Stone vessel')]
+  *304   adminS= 38 cultS=  2 (cult_all=2, *NNN, score 2)
+        cult_ex: [('HT12', 'Tablet'), ('HT41a', 'Tablet')]
+  *188   adminS= 25 cultS=  2 (cult_all=2, *NNN, score 2)
+        cult_ex: [('HT123+124b', 'Tablet'), ('PSIZa1', 'Stone vessel')]
+  *86    adminS= 22 cultS=  2 (cult_all=2, *NNN, score 2)
+        cult_ex: [('HT27a', 'Tablet'), ('MILZb4', 'Clay vessel')]
+  *310   adminS=  9 cultS=  2 (cult_all=2, *NNN, score 2)
+        cult_ex: [('HT27a', 'Tablet'), ('HT122a', 'Tablet')]
+  *28B   adminS=  2 cultS=  3 (cult_all=3, *NNN, score 2)
+        cult_ex: [('ZA4a', 'Stone vessel'), ('ZA5b', 'Stone vessel'), ('ZA15a', 'Stone vessel')]
+  *131B  adminS=  3 cultS=  2 (cult_all=2, *NNN, score 2)
+        cult_ex: [('ZA10b', 'Stone vessel'), ('ARKH2', 'Tablet')]
+  KI     adminS= 22 cultS=  2 (cult_all=39, AB, score 2)
+        cult_ex: [('PEZb3', 'Clay vessel'), ('ZA21b', 'Stone vessel')]
+  TI     adminS=  5 cultS=  2 (cult_all=36, AB, score 2)
+        cult_ex: [('ZA12a', 'Stone vessel'), ('ZA12b', 'Stone vessel')]
+  JA     adminS=  5 cultS=  2 (cult_all=66, AB, score 2)
+        cult_ex: [('PEZb3', 'Clay vessel'), ('SYZa2', 'Stone vessel')]
+  RA     adminS=  9 cultS=  2 (cult_all=36, AB, score 2)
+        cult_ex: [('KEZb5', 'Clay vessel'), ('PEZb3', 'Clay vessel')]
+  SE     adminS=  3 cultS=  2 (cult_all=22, AB, score 2)
+        cult_ex: [('PEZb3', 'Clay vessel'), ('ZA4a', 'Stone vessel')]
+  WA     adminS=  6 cultS=  2 (cult_all=25, AB, score 2)
+        cult_ex: [('HT27b', 'Tablet'), ('ZAZg34', 'Stone vessel')]
+  PU     adminS= 13 cultS=  2 (cult_all=6, AB, score 2)
+        cult_ex: [('HT12', 'Tablet'), ('THEZg5', 'Stone object')]
+
+==============================================================================
+E.  LIGATURE NETWORK (X+Y compound logograms)
+==============================================================================
+
+Distinct '+' ligature tokens: 142
+Total ligature-token attestations: 439
+
+Top ligature tokens:
+     31  VIR+[?]
+     22  OLE+U
+     21  OLE+KI
+     19  OLE+MI
+     19  GRA+PA
+     19  CYP+D
+     13  CYP+E
+     12  OLE+DI
+     10  *301+*311
+      9  *401+RU
+      9  HIDE+[?]
+      8  QA2+[?]+PU
+      8  MI+JA+RU
+      8  OLE+TA
+      8  VIR+KA
+      8  *86+*188
+      7  GRA+KU
+      6  QA2+[?]+RE
+      5  OLE+NE
+      4  OLE+E
+      4  GRA+QE
+      4  OLE+RI
+      4  QA2+[?]+RE+PU
+      4  VIR+*313b
+      4  VIN+RA
+      3  *86+'*188'
+      3  OLE+TU
+      3  KI+MU
+      3  MI+JA+I
+      3  SI+SE
+      3  *OLIV+TU
+      3  *304+[ ]
+      3  GRA+K+L
+      3  I-GRA+PA
+      3  *304+PA
+      3  GRA+F
+      3  *304+PA-CYP+D
+      3  *401+[ ]
+      3  *401+RO
+      3  *412+E
+
+Ligature-FORMING signs (appear as a constituent of >=2 distinct '+' ligatures):
+sign     #distinct_ligs  #attest
+------------------------------------
+GRA                  17       52
+OLE                  16      107
+VIR                  15       58
+MI                   10       39
+SI                    9       13
+PA                    9       34
+JA                    8       18
+KU                    8       16
+KA                    8       17
+*304                  8       15
+HIDE                  8       17
+E                     7       26
+KI                    7       30
+QE                    7       10
+VIN                   7       11
+CYP                   6       38
+DA                    6        7
+SE                    6        8
+RO                    6       10
+A                     5        7
+RE                    5       13
+SA                    5        5
+*307                  5        7
+*301                  5       16
+*188                  4       15
+I                     4       10
+QA2                   4       19
+*401                  4       17
+RA                    4        7
+TE                    4        4
+B                     4        6
+RU                    3       18
+DI                    3       14
+PU                    3       13
+L2                    3        5
+TU                    3        7
+ME                    3        3
+TA                    3       10
+*414                  3        3
+F                     3        5
+L                     3        5
+*306                  3        3
+D                     3       23
+U                     2       23
+*86                   2       11
+*330                  2        2
+MU                    2        4
+*387                  2        3
+TELA                  2        2
+QIf                   2        3
+K                     2        4
+TI                    2        3
+WI                    2        2
+SU                    2        2
+QI                    2        4
+
+Cross-reference: are dual-function members also ligature-formers?
+   *118    : 1 distinct '+' ligatures  -> 1 ligature
+   *131B   : 0 distinct '+' ligatures  -> no ligatures
+   *188    : 4 distinct '+' ligatures  -> LIGATURE-FORMER
+   *21F    : 0 distinct '+' ligatures  -> no ligatures
+   *22F    : 0 distinct '+' ligatures  -> no ligatures
+   *28B    : 0 distinct '+' ligatures  -> no ligatures
+   *301    : 5 distinct '+' ligatures  -> LIGATURE-FORMER
+   *304    : 8 distinct '+' ligatures  -> LIGATURE-FORMER
+   *305    : 0 distinct '+' ligatures  -> no ligatures
+   *306    : 3 distinct '+' ligatures  -> LIGATURE-FORMER
+   *307    : 5 distinct '+' ligatures  -> LIGATURE-FORMER
+   *310    : 0 distinct '+' ligatures  -> no ligatures
+   *312    : 1 distinct '+' ligatures  -> 1 ligature
+   *325    : 0 distinct '+' ligatures  -> no ligatures
+   *86     : 2 distinct '+' ligatures  -> LIGATURE-FORMER
+   DI      : 3 distinct '+' ligatures  -> LIGATURE-FORMER
+   DU      : 1 distinct '+' ligatures  -> 1 ligature
+   E       : 7 distinct '+' ligatures  -> LIGATURE-FORMER
+   I       : 4 distinct '+' ligatures  -> LIGATURE-FORMER
+   JA      : 8 distinct '+' ligatures  -> LIGATURE-FORMER
+   KA      : 8 distinct '+' ligatures  -> LIGATURE-FORMER
+   KI      : 7 distinct '+' ligatures  -> LIGATURE-FORMER
+   KU      : 8 distinct '+' ligatures  -> LIGATURE-FORMER
+   MA      : 0 distinct '+' ligatures  -> no ligatures
+   NA      : 1 distinct '+' ligatures  -> 1 ligature
+   NI      : 1 distinct '+' ligatures  -> 1 ligature
+   NU      : 0 distinct '+' ligatures  -> no ligatures
+   PA      : 9 distinct '+' ligatures  -> LIGATURE-FORMER
+   PA3     : 1 distinct '+' ligatures  -> 1 ligature
+   PU      : 3 distinct '+' ligatures  -> LIGATURE-FORMER
+   QE      : 7 distinct '+' ligatures  -> LIGATURE-FORMER
+   RA      : 4 distinct '+' ligatures  -> LIGATURE-FORMER
+   RE      : 5 distinct '+' ligatures  -> LIGATURE-FORMER
+   SA      : 5 distinct '+' ligatures  -> LIGATURE-FORMER
+   SE      : 6 distinct '+' ligatures  -> LIGATURE-FORMER
+   SI      : 9 distinct '+' ligatures  -> LIGATURE-FORMER
+   SU      : 2 distinct '+' ligatures  -> LIGATURE-FORMER
+   TA      : 3 distinct '+' ligatures  -> LIGATURE-FORMER
+   TE      : 4 distinct '+' ligatures  -> LIGATURE-FORMER
+   TI      : 2 distinct '+' ligatures  -> LIGATURE-FORMER
+   TU      : 3 distinct '+' ligatures  -> LIGATURE-FORMER
+   WA      : 1 distinct '+' ligatures  -> 1 ligature
+   ZU      : 0 distinct '+' ligatures  -> no ligatures
+
+The KH19 triple ligature *306-VIR+*307 (Class B exemplar):
+   *306-VIR+*307  (inscriptions: ['KH19'])
+   *301+*311  (inscriptions: ['KHWc2046', 'KHWc2047', 'KHWc2048', 'KHWc2049', 'KHWc2050', 'KHWc2051', 'KHWc2052', 'KHWc2053', 'KHWc2113', 'ARMZg1'])
+   *306-VIR+*307  (inscriptions: ['KH19'])
+   *307+*301[  (inscriptions: ['KH42'])
+   DA+*301  (inscriptions: ['KH18'])
+   I+*301  (inscriptions: ['HTWa1022', 'KN2'])
+   MI+*301  (inscriptions: ['KHWc2064', 'KHWc2099'])
+
+==============================================================================
+F.  ARCHITECTURE SYNTHESIS
+==============================================================================
+
+CALIBRATED dual-function membership:
+  Class A members (syllabogram/logogram bifurcators): 20
+  Class B members (admin/cult register-spanners):     40
+  Signs in BOTH classes:                              17
+  Total distinct dual-function signs:                 43
+  Candidate signs tested:                             188
+  Fraction of candidates that are dual-function:      22.9%
+
+NAIVE (uncalibrated >=2/>=2) membership for comparison: 72 signs (38% of candidates).
+  The calibration removes 29 frequency-artifact 'members' --
+  signs that merely sit near numerals or inside cult-text words by chance.
+
+Frequency context (total standalone+*NNN attestations per candidate):
+Distribution of candidate total-frequency:
+   freq >=50  :   7 candidates
+   freq 20-49 :  11 candidates
+   freq 10-19 :  20 candidates
+   freq 5-9   :  29 candidates
+   freq <5    : 121 candidates
+
+Dual-function membership by sign type:
+   *NNN (innovated logogram-class) members: 15
+        *118, *131B, *188, *21F, *22F, *28B, *301, *304, *305, *306, *307, *310, *312, *325, *86
+   AB syllabary members:                    28
+        DI, DU, E, I, JA, KA, KI, KU, MA, NA, NI, NU, PA, PA3, PU, QE, RA, RE, SA, SE, SI, SU, TA, TE, TI, TU, WA, ZU
+
+STRONG-signal members (Class A score>=8 in numadj&syll, or Class B
+admin&cult strict score>=5) -- the robust dual-function core:
+   13 signs: *118, *22F, *301, *305, DI, E, KA, KI, NA, NI, PA, PA3, RE
+
+RARE vs PERVASIVE assessment:
+   Calibrated dual-function signs: 43/188 (22.9% of candidates).
+   Robust STRONG core:             13/188 (6.9% of candidates).
+
+   The DUAL CAPACITY (a sign able to act both phonetically/in cult AND as a
+   count-unit/commodity logogram) is a STRUCTURAL property latent in much of
+   the syllabary -- LinA signs are not rigidly partitioned into 'phonetic'
+   vs 'logographic'.  But signs that ACTIVELY and ROBUSTLY exercise both
+   roles are a MINORITY sub-class (~13 signs), and the register-
+   spanning admin/cult *NNN type (Class B core: *301/*306/*307 + a few count-
+   unit *NNN) is genuinely RARE.  So: the MECHANISM is pervasive (built into
+   the script's design), but strong dual-function EXEMPLARS are a small,
+   named, identifiable class -- the handful the program has been tracking.
+
+==============================================================================
+G.  BOTTOM LINE
+==============================================================================
+
+Class A (20): NI, DI, RE, KI, PA, E, *305, *304, TU, TI, SU, MA, SA, WA, *306, QE, DU, ZU, NA, *312
+Class B (40): *301, PA3, *118, NI, PA, *22F, KA, NA, *21F, *305, KU, TU, DU, *306, *307, *325, SI, TE, I, TA, DI, RE, MA, E, SU, SA, NU, *304, *188, *86, *310, *28B, *131B, KI, TI, JA, RA, SE, WA, PU
+
+Known members all confirmed:
+  Class A: NI, DI, E, PA all CONFIRMED (high numeral-adjacency rate + strong
+           syllabogram role).  QA2 untestable (never standalone -- a
+           ligature-only metrogram).
+  Class B: *301, *307, *306 all CONFIRMED (admin+cult strict).  *306 is
+           additionally Class A (it carries phonetic value in *306-TI-KA-A-RE
+           while count-unit logographic in KH admin).
+
+The dual-function sign-class is therefore LARGER than the originally named
+members but NOT pervasive across the whole syllabary once frequency artifacts
+are removed.  Its robust core is the *NNN innovated logogram-class (the
+register-spanners *301/*306/*307 plus count-unit *NNN such as *304/*305/
+*118/*22F/*21F) together with a small set of genuinely-bifurcating AB signs
+(NI, DI, E, PA, and a tail of count-unit-capable syllabograms).  *306, *307,
+*301, *304, *188, *86 are also LIGATURE-FORMERS, and the KH19 *306-VIR+*307
+triple ligature shows the Class B core signs stacking together -- evidence
+scribes treated them as one classifier system.
+
