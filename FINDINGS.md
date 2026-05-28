@@ -1615,9 +1615,17 @@ QUALIFIED: the reading is bedrock (mainstream, language-independent,
 against a scale-aware null the signal is ~3.8-6.4x. (2) 3-stratum joint
 posterior 0.1416 — the value is driven by ANALYST-SET likelihood ratios
 and is a sub-15% event; Monte-Carlo "stability" tests resampling, not
-correctness. (3) R178 +60pp diagnostic — QUALIFIED: the threshold is
-Youden-tuned IN-SAMPLE and AUC=1.0 is an in-sample figure (a held-out
-test, R417, was overdue). (4) **The 16-event chain Fisher p=1.36e-42 is
+correctness. (3) R178 +60pp diagnostic — QUALIFIED: the held-out test
+(R417) shows it DOES generalize IN DIRECTION (leave-one-out 20/20;
+LA->LB classified correctly when held out; repeated split-half mean
+test-AUC 1.0), so it is NOT a pure in-sample artifact — but the
+"AUC=1.0 / perfect classifier" headline must be RETIRED: with N=20
+perfectly-separable classes a Youden-tuned monotone score is
+GUARANTEED to read 1.0, the +60pp cut floats anywhere in the empty
+(27pp, 60pp) margin, and the separation is one-data-point fragile
+(re-coding a single author-inferred control drops AUC to 0.99 / LOO
+to 0.85; 4 of 20 events are soft/author-inferred per R346).
+(4) **The 16-event chain Fisher p=1.36e-42 is
 INFLATED** — it combines non-independent tests (shared matcher + shared
 Anatolia-Aegean stage, per R276's own caveats) with truncated round-number
 per-event p's and includes the event the threshold was tuned on; the
@@ -1632,9 +1640,17 @@ and the "triple ligature" on one broken token; R412's network analysis
 independently confirms *301 is a genuine bridge (top-decile betweenness)
 while *307/*306 are NOT bridges. (7) Suffix calibration — SURVIVES; the
 genuine self-correction of R377 is the program's best epistemic moment.
-(8) H_AEG_CYCLADIC (Thera n=18) — SHAKY: "zero shared libation tokens"
-between an 18-token and 133-token corpus is partly a sample-size artifact;
-the n/support-matched null (R416) was overdue.
+(8) H_AEG_CYCLADIC (Thera n=18) — SHAKY, and the R403 Jaccard argument is
+now DOWNGRADED: the n/support-matched null (R416) shows that two halves of
+the SAME Cretan cult corpus, sampled at Thera's size, routinely look as
+lexically disjoint as Thera-vs-Crete (8% of within-Crete 18-vs-18 draws
+fall at/below the observed Jaccard 0.0272; observed sits INSIDE the 95%
+null band). The "zero shared libation tokens" framing was a hapax/sample-
+size artifact, NOT demic evidence. IMPORTANT: this touches ONLY the R403
+lexical-exclusivity argument; the INDEPENDENT -(J)E morphological signal
+(R342/R351: A-JE, A-RE, A-TA-NA-JE, A-RE-SA-NA genuinely absent from Crete,
+chi^2=81.33, p<0.0001) is a separate, stronger line UNTOUCHED by the
+sample-size problem and remains the actual support for L1 H_AEG_CYCLADIC.
 
 **R411 information-theoretic typology** independently types LinA as
 ISOLATING-LEANING with weak affixation (no word-boundary entropy spike;
