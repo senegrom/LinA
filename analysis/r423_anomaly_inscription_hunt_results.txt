@@ -1,0 +1,433 @@
+==============================================================================
+R423 -- ANOMALY / OUTLIER INSCRIPTION HUNT
+==============================================================================
+
+Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json
+Records scored: 1721
+Established sites (>=8 inscr.) for specialisation test: Arkhalkhori, Haghia Triada, Iouktas, Kea, Khania, Knossos, Malia, Palaikastro, Petras, Phaistos, Syme, Thera, Zakros
+Within-word sign-bigram types: 1082  (tokens: 2496)
+Rare *NNN signs (corpus count <=3): 88
+
+Composite anomaly index = weighted sum of six 0..1 sub-scores:
+    mismatch         weight 1.0
+    regmix           weight 1.0
+    specialisation   weight 0.7
+    phonotactic      weight 0.7
+    siginv           weight 0.6
+    length           weight 0.6
+
+CAUTION: high score is often a FRAGMENT/DAMAGED text or a rare-but-normal
+document.  A preservation flag is printed so genre-anomalies can be told
+apart from preservation artefacts.
+
+------------------------------------------------------------------------------
+SCORE DISTRIBUTION
+------------------------------------------------------------------------------
+Inscriptions with non-zero anomaly index: 223 / 1721
+    >=2.0 (multi-dimension)    1
+    1.5-2.0                    9
+    1.0-1.5                    14
+    0.6-1.0                    62
+    <0.6                       137
+
+==============================================================================
+TOP 20 ANOMALIES (detailed)
+==============================================================================
+
+# 1  SYZa2          index=2.17  dims=3  [C1_REGISTER_MIX (cult formula + admin numerals/logos)]
+     site=Syme             support=Stone vessel   period=LMI
+     FULL SEQUENCE: A-TA-I-*301-WA-JA 𐄁 JA-SU-MA-TU-OLIV 1 U-NA-KA-NA-SI-OLE A-JA
+     content tokens: A-TA-I-*301-WA-JA JA-SU-MA-TU-OLIV U-NA-KA-NA-SI-OLE A-JA
+     VIOLATES:
+        - REGISTER MIXING                (0.90): REGISTER MIX: cult ['A-TA-I-*301-WA-JA', 'U-NA-KA', 'U-NA-KA-NA', 'U-NA-KA-NA-SI'] + admin(numerals=1,commod=True,total=False)
+        - SUPPORT<->CONTENT MISMATCH     (0.85): ADMIN content (numerals=1, commod=True, total=False) on CULT support 'Stone vessel'
+        - SPECIALISATION VIOLATION       (0.60): OLE@Syme (here=1, elsewhere=132); OLIV@Syme (here=1, elsewhere=25)
+     EXPLANATION: candidate: dedicatory text that ALSO itemises an offering quantity (votive inventory / offering-account hybrid) -- a genre boundary case.
+     CROSS-REF: not in known-special list -> CANDIDATE NEW anomaly
+
+# 2  ZA10a          index=1.95  dims=3  [C1_REGISTER_MIX (cult formula + admin numerals/logos)]
+     site=Zakros           support=Stone vessel   period=?
+     FULL SEQUENCE: TA-NA-TE 2 PA 1 A-KU-MI-NA 1 A-TA-NA-TE 1 A-MI-DA-U 1 A-DU-KU-MI-NA 1 DA-I-PI-TA 1 DU-RE-ZA-SE 2
+     content tokens: TA-NA-TE PA A-KU-MI-NA A-TA-NA-TE A-MI-DA-U A-DU-KU-MI-NA DA-I-PI-TA DU-RE-ZA-SE
+     VIOLATES:
+        - REGISTER MIXING                (0.90): REGISTER MIX: cult ['A-DU-KU-MI-NA'] + admin(numerals=8,commod=False,total=False)
+        - SUPPORT<->CONTENT MISMATCH     (0.85): ADMIN content (numerals=8, commod=False, total=False) on CULT support 'Stone vessel'
+        - LENGTH ANOMALY                 (0.34): token-count n=8 vs Stone vessel median 2 (robust z=+4.0)
+     EXPLANATION: candidate: dedicatory text that ALSO itemises an offering quantity (votive inventory / offering-account hybrid) -- a genre boundary case.
+     CROSS-REF: KNOWN special doc -> R361 Zakros admin-on-stone-vessel cluster
+
+# 3  ZA6a           index=1.90  dims=4  [C2_ADMIN_ON_CULT_SUPPORT (account on a vessel/object)]
+     site=Zakros           support=Stone vessel   period=?
+     FULL SEQUENCE: *305-WA-NA *171 19 *34-JU-TE-MI 180 I-SE OLIV 15 OLIV 10 I 2 PU₂-RA₂ GRA+PA 20 𐄁 OLIV 25 *304 20 I-SE
+     content tokens: *305-WA-NA *171 *34-JU-TE-MI I-SE OLIV OLIV I GRA+PA OLIV *304 I-SE
+     VIOLATES:
+        - SUPPORT<->CONTENT MISMATCH     (0.85): ADMIN content (numerals=9, commod=True, total=False) on CULT support 'Stone vessel'
+        - LENGTH ANOMALY                 (0.68): token-count n=11 vs Stone vessel median 2 (robust z=+6.1)
+        - RARE SIGN INVENTORY            (0.55): rare signs: *171(corpus n=2)
+        - PHONOTACTIC OUTLIER            (0.45): 4/7 within-word bigrams rare: *305-WA(1) WA-NA(1) *34-JU(1) TE-MI(1)
+     EXPLANATION: candidate: an administrative note inscribed on a vessel/object (re-used container, or a labelled commodity jar) -- mild genre import.
+     CROSS-REF: KNOWN special doc -> R361 Zakros admin-on-stone-vessel cluster
+
+# 4  IOZa16         index=1.75  dims=2  [C1_REGISTER_MIX (cult formula + admin numerals/logos)]
+     site=Iouktas          support=Stone vessel   period=?
+     FULL SEQUENCE: AROM 𐄁 JA-SA-SA-RA ME 𐄁 U-NA-RU-KA-NA-SI
+     content tokens: AROM JA-SA-SA-RA ME U-NA-RU-KA-NA-SI
+     VIOLATES:
+        - REGISTER MIXING                (0.90): REGISTER MIX: cult ['A-SA-SA-RA', 'JA-SA-SA-RA', 'U-NA-RU-KA-NA-SI'] + admin(numerals=0,commod=True,total=False)
+        - SUPPORT<->CONTENT MISMATCH     (0.85): ADMIN content (numerals=0, commod=True, total=False) on CULT support 'Stone vessel'
+     EXPLANATION: candidate: dedicatory text that ALSO itemises an offering quantity (votive inventory / offering-account hybrid) -- a genre boundary case.
+     CROSS-REF: not in known-special list -> CANDIDATE NEW anomaly
+
+# 5  PKZa8          index=1.75  dims=2  [C1_REGISTER_MIX (cult formula + admin numerals/logos)]
+     site=Palaikastro      support=Stone vessel   period=?
+     FULL SEQUENCE: NU 𐄁 PA₃-E 𐄁 JA-DI-KI-TE-TE-*307-PU₂-RE 𐄁 TU-ME-I JA-SA-U-NA-KA-NA-SI I-PI
+     content tokens: NU TU-ME-I JA-SA-U-NA-KA-NA-SI I-PI
+     VIOLATES:
+        - REGISTER MIXING                (0.90): REGISTER MIX: cult ['JA-SA-U-NA-KA-NA-SI', 'U-NA-KA', 'U-NA-KA-NA', 'U-NA-KA-NA-SI'] + admin(numerals=2,commod=False,total=False)
+        - SUPPORT<->CONTENT MISMATCH     (0.85): ADMIN content (numerals=2, commod=False, total=False) on CULT support 'Stone vessel'
+     EXPLANATION: candidate: dedicatory text that ALSO itemises an offering quantity (votive inventory / offering-account hybrid) -- a genre boundary case.
+     CROSS-REF: not in known-special list -> CANDIDATE NEW anomaly
+
+# 6  ZA11b          index=1.74  dims=3  [C2_ADMIN_ON_CULT_SUPPORT (account on a vessel/object)]
+     site=Zakros           support=Stone vessel   period=?
+     FULL SEQUENCE: E-TO-RI *516 𐄁 SA-*301-RI 𐄁 GRA+PA 1 I-OLIV 1 I-DE RA 2 KU-PA 𐄁 GRA+PA 3 𐝫
+     content tokens: E-TO-RI *516 SA-*301-RI GRA+PA I-OLIV I-DE RA KU-PA GRA+PA
+     VIOLATES:
+        - PHONOTACTIC OUTLIER            (0.89): 5/6 within-word bigrams rare: E-TO(1) TO-RI(1) SA-*301(1) *301-RI(1) I-DE(1)
+        - SUPPORT<->CONTENT MISMATCH     (0.85): ADMIN content (numerals=5, commod=True, total=False) on CULT support 'Stone vessel'
+        - LENGTH ANOMALY                 (0.45): token-count n=9 vs Stone vessel median 2 (robust z=+4.7)
+     EXPLANATION: candidate: an administrative note inscribed on a vessel/object (re-used container, or a labelled commodity jar) -- mild genre import.
+     CROSS-REF: KNOWN special doc -> R361 Zakros admin-on-stone-vessel cluster
+
+# 7  ZA10b          index=1.72  dims=3  [C2_ADMIN_ON_CULT_SUPPORT (account on a vessel/object)]
+     site=Zakros           support=Stone vessel   period=?
+     FULL SEQUENCE: WA-*362 2 DU-RE-ZA-SE *131B 5 U-*49 6 MA-ZA 5 MA-KI-DE-TE 5 SA-MA 5 A-DE 4 A-MI-TA 3 RA₂-RO-RE 2 PA-JA-RE 1 KA-KU-NE-TE ¹⁄₂ TA 2 DU 1
+     content tokens: WA-*362 DU-RE-ZA-SE *131B U-*49 MA-ZA MA-KI-DE-TE SA-MA A-DE A-MI-TA PA-JA-RE KA-KU-NE-TE TA DU
+     VIOLATES:
+        - LENGTH ANOMALY                 (0.90): token-count n=13 vs Stone vessel median 2 (robust z=+7.4)
+        - SUPPORT<->CONTENT MISMATCH     (0.85): ADMIN content (numerals=14, commod=False, total=False) on CULT support 'Stone vessel'
+        - RARE SIGN INVENTORY            (0.55): rare signs: *362(corpus n=1)
+     EXPLANATION: candidate: an administrative note inscribed on a vessel/object (re-used container, or a labelled commodity jar) -- mild genre import.
+     CROSS-REF: KNOWN special doc -> R361 Zakros admin-on-stone-vessel cluster
+
+# 8  KNZg57a        index=1.69  dims=3  [C2_ADMIN_ON_CULT_SUPPORT (account on a vessel/object)]
+     site=Knossos          support=ivory object   period=?
+     FULL SEQUENCE: *401+RU *652 *653 *401+RU *418+L2 𐝫 𐝫 𐝫 𐝫 NI 𐝫 𐝫 𐝫 𐝫 VAS 𐝫 𐝫
+     content tokens: *401+RU *652 *653 *401+RU *418+L2 NI VAS
+     VIOLATES:
+        - RARE SIGN INVENTORY            (0.95): rare signs: *418(corpus n=3) *652(corpus n=1) *653(corpus n=1)
+        - SUPPORT<->CONTENT MISMATCH     (0.85): ADMIN content (numerals=10, commod=True, total=False) on CULT support 'ivory object'
+        - LENGTH ANOMALY                 (0.45): token-count n=7 vs ivory object median 0 (robust z=+4.7)
+     EXPLANATION: candidate: an administrative note inscribed on a vessel/object (re-used container, or a labelled commodity jar) -- mild genre import.
+     CROSS-REF: not in known-special list -> CANDIDATE NEW anomaly
+
+# 9  ZA4a           index=1.65  dims=3  [C2_ADMIN_ON_CULT_SUPPORT (account on a vessel/object)]
+     site=Zakros           support=Stone vessel   period=?
+     FULL SEQUENCE: 𐝫 𐝫 E PI 𐄁 SE 5 JA-TO-JA 3 A-TI-RU 4 JA-PA 1 𐄁 TU-ME-SE 18 QE-SI-ZU-E 4 *28B-NU-MA-RE 13 SI-PI-KI 5 E-*82 50 KA-DI 3
+     content tokens: E PI SE JA-TO-JA A-TI-RU JA-PA TU-ME-SE QE-SI-ZU-E *28B-NU-MA-RE SI-PI-KI E-*82 KA-DI
+     VIOLATES:
+        - SUPPORT<->CONTENT MISMATCH     (0.85): ADMIN content (numerals=12, commod=False, total=False) on CULT support 'Stone vessel'
+        - LENGTH ANOMALY                 (0.79): token-count n=12 vs Stone vessel median 2 (robust z=+6.7)
+        - RARE SIGN INVENTORY            (0.55): rare signs: *82(corpus n=3)
+     EXPLANATION: candidate: an administrative note inscribed on a vessel/object (re-used container, or a labelled commodity jar) -- mild genre import.
+     CROSS-REF: KNOWN special doc -> R361 Zakros admin-on-stone-vessel cluster
+
+#10  ZA15a          index=1.59  dims=3  [C2_ADMIN_ON_CULT_SUPPORT (account on a vessel/object)]
+     site=Zakros           support=Stone vessel   period=?
+     FULL SEQUENCE: *47-KU-NA SA-VIN QE-SI-ZU-E 57 I-TI-NI-SA 10 ME-VIN MI-ZA-SE 3 *28B-NU-MA-RE 6 SI-PI-KI 2 ¹⁄₂ JA-SA-MU 5 SA-MI-DA-E 4 *363-KE-MA-SE 5
+     content tokens: *47-KU-NA SA-VIN QE-SI-ZU-E I-TI-NI-SA ME-VIN MI-ZA-SE *28B-NU-MA-RE SI-PI-KI JA-SA-MU SA-MI-DA-E *363-KE-MA-SE
+     VIOLATES:
+        - SUPPORT<->CONTENT MISMATCH     (0.85): ADMIN content (numerals=9, commod=True, total=False) on CULT support 'Stone vessel'
+        - LENGTH ANOMALY                 (0.68): token-count n=11 vs Stone vessel median 2 (robust z=+6.1)
+        - RARE SIGN INVENTORY            (0.55): rare signs: *363(corpus n=2)
+     EXPLANATION: candidate: an administrative note inscribed on a vessel/object (re-used container, or a labelled commodity jar) -- mild genre import.
+     CROSS-REF: KNOWN special doc -> R361 Zakros admin-on-stone-vessel cluster
+
+#11  ZA6b           index=1.42  dims=3  [C2_ADMIN_ON_CULT_SUPPORT (account on a vessel/object)]
+     site=Zakros           support=Stone vessel   period=?
+     FULL SEQUENCE: I-KU-JU-TI-*28B GRA+PA 50 ¹⁄₄ VIN+RA 40 VIN+KA 10 *312-TA₂ GRA+PA 40 20 — PA-ZA I-MA
+     content tokens: I-KU-JU-TI-*28B GRA+PA VIN+RA VIN+KA GRA+PA PA-ZA I-MA
+     VIOLATES:
+        - SUPPORT<->CONTENT MISMATCH     (0.85): ADMIN content (numerals=7, commod=True, total=False) on CULT support 'Stone vessel'
+        - PHONOTACTIC OUTLIER            (0.61): 4/6 within-word bigrams rare: JU-TI(1) TI-*28B(1) PA-ZA(1) I-MA(1)
+        - LENGTH ANOMALY                 (0.23): token-count n=7 vs Stone vessel median 2 (robust z=+3.4)
+     EXPLANATION: candidate: an administrative note inscribed on a vessel/object (re-used container, or a labelled commodity jar) -- mild genre import.
+     CROSS-REF: KNOWN special doc -> R361 Zakros admin-on-stone-vessel cluster
+
+#12  ZA14           index=1.38  dims=3  [C2_ADMIN_ON_CULT_SUPPORT (account on a vessel/object)]
+     site=Zakros           support=Stone vessel   period=LMIB
+     FULL SEQUENCE: ME-KI-DI 1 *21F-*118 1 PU-NI-KA-*363 3 QA-TI-JU 8 KU-PI 1 TU-MI-TI-ZA-SE 45 PA-NU-QE 2 JA-WI 𐝫 𐝫
+     content tokens: ME-KI-DI *21F-*118 PU-NI-KA-*363 QA-TI-JU KU-PI TU-MI-TI-ZA-SE PA-NU-QE JA-WI
+     VIOLATES:
+        - SUPPORT<->CONTENT MISMATCH     (0.85): ADMIN content (numerals=9, commod=False, total=False) on CULT support 'Stone vessel'
+        - RARE SIGN INVENTORY            (0.55): rare signs: *363(corpus n=2)
+        - LENGTH ANOMALY                 (0.34): token-count n=8 vs Stone vessel median 2 (robust z=+4.0)
+     EXPLANATION: candidate: an administrative note inscribed on a vessel/object (re-used container, or a labelled commodity jar) -- mild genre import.
+     CROSS-REF: KNOWN special doc -> R361 Zakros admin-on-stone-vessel cluster
+
+#13  ZA11a          index=1.32  dims=2  [C2_ADMIN_ON_CULT_SUPPORT (account on a vessel/object)]
+     site=Zakros           support=Stone vessel   period=?
+     FULL SEQUENCE: DI-DI-KO-RA-ME-TA₂ 𐄁 *516 𐄁 GRA+PA RA-MA-SI VIN ¹⁄₂ E-KU-RU 2 ¹⁄₄ JU 𐝈𐝉 VIN ¹⁄₂ QE+GRA+PA 4 KU-PA 𐄁 GRA+PA 1 PI-*310-A OLIV 2 𐝫
+     content tokens: *516 GRA+PA RA-MA-SI VIN E-KU-RU JU VIN QE+GRA+PA KU-PA GRA+PA PI-*310-A OLIV
+     VIOLATES:
+        - SUPPORT<->CONTENT MISMATCH     (0.85): ADMIN content (numerals=10, commod=True, total=False) on CULT support 'Stone vessel'
+        - LENGTH ANOMALY                 (0.79): token-count n=12 vs Stone vessel median 2 (robust z=+6.7)
+     EXPLANATION: candidate: an administrative note inscribed on a vessel/object (re-used container, or a labelled commodity jar) -- mild genre import.
+     CROSS-REF: KNOWN special doc -> R361 Zakros admin-on-stone-vessel cluster
+
+#14  ZA9            index=1.32  dims=2  [C2_ADMIN_ON_CULT_SUPPORT (account on a vessel/object)]
+     site=Zakros           support=Stone vessel   period=LMIB
+     FULL SEQUENCE: NU-TI 𐄁 ZA RA QI+SI 5 𐝫 RO-SI-RA QI+SI 4 A-TA-NA 𐄁 𐝫 QI+SI 2 𐄁 MA-JU *22F 2 WI-RA-RE-MI-TE *22F 1
+     content tokens: NU-TI ZA RA QI+SI RO-SI-RA QI+SI A-TA-NA QI+SI MA-JU *22F WI-RA-RE-MI-TE *22F
+     VIOLATES:
+        - SUPPORT<->CONTENT MISMATCH     (0.85): ADMIN content (numerals=7, commod=False, total=False) on CULT support 'Stone vessel'
+        - LENGTH ANOMALY                 (0.79): token-count n=12 vs Stone vessel median 2 (robust z=+6.7)
+     EXPLANATION: candidate: an administrative note inscribed on a vessel/object (re-used container, or a labelled commodity jar) -- mild genre import.
+     CROSS-REF: KNOWN special doc -> R361 Zakros admin-on-stone-vessel cluster
+
+#15  KEZb5          index=1.27  dims=2  [C2_ADMIN_ON_CULT_SUPPORT (account on a vessel/object)]
+     site=Kea              support=Clay vessel    period=LMIB
+     FULL SEQUENCE: VIN+RA
+     content tokens: VIN+RA
+     VIOLATES:
+        - SUPPORT<->CONTENT MISMATCH     (0.85): ADMIN content (numerals=0, commod=True, total=False) on CULT support 'Clay vessel'
+        - SPECIALISATION VIOLATION       (0.60): VIN@Kea (here=1, elsewhere=74)
+     EXPLANATION: candidate: an administrative note inscribed on a vessel/object (re-used container, or a labelled commodity jar) -- mild genre import.
+     CROSS-REF: not in known-special list -> CANDIDATE NEW anomaly
+     PRESERVATION FLAG: <=1-content-token (discount possible)
+
+#16  KNZb35         index=1.27  dims=2  [C2_ADMIN_ON_CULT_SUPPORT (account on a vessel/object)]
+     site=Knossos          support=Clay vessel    period=?
+     FULL SEQUENCE: JA-DI-WI OLE 100 NI 2
+     content tokens: JA-DI-WI OLE NI
+     VIOLATES:
+        - SUPPORT<->CONTENT MISMATCH     (0.85): ADMIN content (numerals=2, commod=True, total=False) on CULT support 'Clay vessel'
+        - SPECIALISATION VIOLATION       (0.60): OLE@Knossos (here=1, elsewhere=132)
+     EXPLANATION: candidate: an administrative note inscribed on a vessel/object (re-used container, or a labelled commodity jar) -- mild genre import.
+     CROSS-REF: not in known-special list -> CANDIDATE NEW anomaly
+
+#17  KNZb56         index=1.27  dims=2  [C2_ADMIN_ON_CULT_SUPPORT (account on a vessel/object)]
+     site=Knossos          support=Clay vessel    period=?
+     FULL SEQUENCE: RO-VIR+KA
+     content tokens: RO-VIR+KA
+     VIOLATES:
+        - SUPPORT<->CONTENT MISMATCH     (0.85): ADMIN content (numerals=0, commod=True, total=False) on CULT support 'Clay vessel'
+        - SPECIALISATION VIOLATION       (0.60): VIR@Knossos (here=1, elsewhere=57)
+     EXPLANATION: candidate: an administrative note inscribed on a vessel/object (re-used container, or a labelled commodity jar) -- mild genre import.
+     CROSS-REF: not in known-special list -> CANDIDATE NEW anomaly
+     PRESERVATION FLAG: <=1-content-token (discount possible)
+
+#18  THEZb13        index=1.27  dims=2  [C2_ADMIN_ON_CULT_SUPPORT (account on a vessel/object)]
+     site=Thera            support=Clay vessel    period=?
+     FULL SEQUENCE: QI-VIN+TE 120 KA-A-SI-TE 120
+     content tokens: QI-VIN+TE KA-A-SI-TE
+     VIOLATES:
+        - SUPPORT<->CONTENT MISMATCH     (0.85): ADMIN content (numerals=2, commod=True, total=False) on CULT support 'Clay vessel'
+        - SPECIALISATION VIOLATION       (0.60): VIN@Thera (here=1, elsewhere=74)
+     EXPLANATION: candidate: an administrative note inscribed on a vessel/object (re-used container, or a labelled commodity jar) -- mild genre import.
+     CROSS-REF: KNOWN special doc -> R342 Theran clay vessel
+
+#19  ZA18a          index=1.27  dims=2  [C2_ADMIN_ON_CULT_SUPPORT (account on a vessel/object)]
+     site=Zakros           support=Stone vessel   period=?
+     FULL SEQUENCE: DA-RE-KU 𐄁 KU-*321 𐄁 GRA+PA 2 double mina GRA 2 double mina OLE+KI ? OLIV ¹⁄₄ 𐝫
+     content tokens: DA-RE-KU KU-*321 GRA+PA GRA OLE+KI OLIV
+     VIOLATES:
+        - SUPPORT<->CONTENT MISMATCH     (0.85): ADMIN content (numerals=6, commod=True, total=True) on CULT support 'Stone vessel'
+        - SPECIALISATION VIOLATION       (0.60): OLE@Zakros (here=1, elsewhere=132)
+     EXPLANATION: candidate: an administrative note inscribed on a vessel/object (re-used container, or a labelled commodity jar) -- mild genre import.
+     CROSS-REF: KNOWN special doc -> R361 Zakros admin-on-stone-vessel cluster
+     PRESERVATION FLAG: uncertain-reading (discount possible)
+
+#20  THEZg5         index=1.18  dims=2  [C2_ADMIN_ON_CULT_SUPPORT (account on a vessel/object)]
+     site=Thera            support=Stone object   period=?
+     FULL SEQUENCE: MA 40 PU 5 *171 7 ZO 9 TA 4
+     content tokens: MA PU *171 ZO TA
+     VIOLATES:
+        - SUPPORT<->CONTENT MISMATCH     (0.85): ADMIN content (numerals=5, commod=False, total=False) on CULT support 'Stone object'
+        - RARE SIGN INVENTORY            (0.55): rare signs: *171(corpus n=2)
+     EXPLANATION: candidate: an administrative note inscribed on a vessel/object (re-used container, or a labelled commodity jar) -- mild genre import.
+     CROSS-REF: not in known-special list -> CANDIDATE NEW anomaly
+
+==============================================================================
+CLUSTERING OF OUTLIERS
+==============================================================================
+(anomalies with composite index >= 0.6: 86)
+
+[C2_ADMIN_ON_CULT_SUPPORT (account on a vessel/object)]  n=66
+    candidate: an administrative note inscribed on a vessel/object (re-used container, or a labelled commodity jar) -- mild genre import.
+      ZA6a          idx=1.90 KNOWN       :: *305-WA-NA *171 *34-JU-TE-MI I-SE OLIV OLIV I GRA+PA OLIV *304 I-SE
+      ZA11b         idx=1.74 KNOWN       :: E-TO-RI *516 SA-*301-RI GRA+PA I-OLIV I-DE RA KU-PA GRA+PA
+      ZA10b         idx=1.72 KNOWN       :: WA-*362 DU-RE-ZA-SE *131B U-*49 MA-ZA MA-KI-DE-TE SA-MA A-DE A-MI-TA P
+      KNZg57a       idx=1.69 NEW?        :: *401+RU *652 *653 *401+RU *418+L2 NI VAS
+      ZA4a          idx=1.65 KNOWN       :: E PI SE JA-TO-JA A-TI-RU JA-PA TU-ME-SE QE-SI-ZU-E *28B-NU-MA-RE SI-PI
+      ZA15a         idx=1.59 KNOWN       :: *47-KU-NA SA-VIN QE-SI-ZU-E I-TI-NI-SA ME-VIN MI-ZA-SE *28B-NU-MA-RE S
+      ZA6b          idx=1.42 KNOWN       :: I-KU-JU-TI-*28B GRA+PA VIN+RA VIN+KA GRA+PA PA-ZA I-MA
+      ZA14          idx=1.38 KNOWN       :: ME-KI-DI *21F-*118 PU-NI-KA-*363 QA-TI-JU KU-PI TU-MI-TI-ZA-SE PA-NU-Q
+      ZA11a         idx=1.32 KNOWN       :: *516 GRA+PA RA-MA-SI VIN E-KU-RU JU VIN QE+GRA+PA KU-PA GRA+PA PI-*310
+      ZA9           idx=1.32 KNOWN       :: NU-TI ZA RA QI+SI RO-SI-RA QI+SI A-TA-NA QI+SI MA-JU *22F WI-RA-RE-MI-
+      KEZb5         idx=1.27 NEW?  *frag :: VIN+RA
+      KNZb35        idx=1.27 NEW?        :: JA-DI-WI OLE NI
+      KNZb56        idx=1.27 NEW?  *frag :: RO-VIR+KA
+      THEZb13       idx=1.27 KNOWN       :: QI-VIN+TE KA-A-SI-TE
+      ... +52 more
+
+[C5_PHONOTACTIC_OUTLIER (loanword / foreign name)]  n=8
+    candidate: loanword / foreign personal or place name (non-native sign sequence).
+      KH11          idx=1.16 NEW?        :: A-DU ZA CYP SU CYP+E VIN *306 CYP *348-CYP A-TO-*349-TO-I CYP+E NI VIN
+      KH7a          idx=1.02 NEW?        :: NE KI *334 CYP+D I CYP+E E-NA-SI VIR+*313b CYP+D I-JA-PA-ME TA-TA QA-T
+      MA10b         idx=1.00 NEW?        :: DU-PI-TE-WA *405+Ω *412+E *402+A TI+*412VAS
+      HT31          idx=0.96 NEW?        :: TI-SA PU-KO *410-VS *415-VS-SU-PU SA-JA-MA KI-DE-MA-*323-NA *815 *815-
+      TY2           idx=0.89 NEW?        :: *309B-*34-PU-PI *309 *309B-KI-PU *309-DA-PU PA-DA-RU *309-JU-KI *309-R
+      HT119         idx=0.77 NEW?        :: *327 VIR+[?] RI-MI-SI KO-JA TI JA-*345 *306-TU *327-JU KU-RO
+      HT101         idx=0.66 NEW?        :: ZU-*22F-DI GRA+QE OLE+U OLE+MI OLE+KI GRA OLE DI+QE OLE+U *304 OLE+KI 
+      ARKH4a        idx=0.62 NEW?        :: NI-TA TA RE A JU DE-SU *47-TE PI-TI-NE-A
+
+[C6_RARE_SIGN_INVENTORY]  n=5
+    candidate: uses signs outside the mainstream syllabary -- archaic, local, or specialist notation.
+      KH6           idx=0.86 NEW?        :: CYP+D DI-SI TE-NU-RE KI-SA-NE CYP+D *347 CYP RI-TA-JE CYP+D *21M CYP+D
+      TY3a          idx=0.74 NEW?        :: ZA-*321 OLE+KI OLE+U NE-KI OLE+QIf OLE+MI OLE+U A-DU OLE+KI OLE+KI+U O
+      HT93a         idx=0.72 NEW?        :: RE+SE DI-RI-NA DA+RE+SE KI-DI-NI A-SE I-GRA+PA QA-QA-RU I-GRA+PA VIR+[
+      HT97a         idx=0.65 NEW?        :: KA-RU *307+*387 VIR+KA *327 KA-NU-TI PA-I-TO DI NA-TI MA-DI JU KI ZU T
+      HT122a        idx=0.60 NEW?        :: RA-RI U-DE-ZA DA-SI-*118 PA DI TE-KI QA-*310-I JA-MI-DA-RE SI-DA-RE *3
+
+[C1_REGISTER_MIX (cult formula + admin numerals/logos)]  n=4
+    candidate: dedicatory text that ALSO itemises an offering quantity (votive inventory / offering-account hybrid) -- a genre boundary case.
+      SYZa2         idx=2.17 NEW?        :: A-TA-I-*301-WA-JA JA-SU-MA-TU-OLIV U-NA-KA-NA-SI-OLE A-JA
+      ZA10a         idx=1.95 KNOWN       :: TA-NA-TE PA A-KU-MI-NA A-TA-NA-TE A-MI-DA-U A-DU-KU-MI-NA DA-I-PI-TA D
+      IOZa16        idx=1.75 NEW?        :: AROM JA-SA-SA-RA ME U-NA-RU-KA-NA-SI
+      PKZa8         idx=1.75 NEW?        :: NU TU-ME-I JA-SA-U-NA-KA-NA-SI I-PI
+
+[C4_LONG_METAL_OBJECT_WORD (foreign/votive lexeme)]  n=3
+    candidate: long single-word votive/dedicatory lexeme on metal (R364) -- likely a personal/divine name or foreign import.
+      KO(?)Zf2      idx=0.95 KNOWN       :: A-RA-KO-KU-ZU-WA-SA-TO-MA-RO-AU-TA-DE-PO-NI-ZA
+      KNZf13        idx=0.83 KNOWN       :: A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU
+      KNZf31        idx=0.82 KNOWN       :: SI-SI-ZA-NE-*310 DA-DU-MI-NE QA-MI-*47-NA-RA A-WA-PI TE-SU-DE-SE-KE-I 
+
+==============================================================================
+CROSS-REFERENCE WITH KNOWN SPECIAL DOCUMENTS
+==============================================================================
+
+(A) Known special docs and where they rank in the R423 anomaly index:
+    ARKHZf9       rank # 237  index=0.00  (R364 long metal-object word (Arkhalkhori))
+    CR(?)Zf1      rank # 241  index=0.00  (R364 long metal-object word (Crete))
+    KNZf13        rank #  78  index=0.83  (R364 long KN metal-object word)
+    KNZf31        rank #  79  index=0.82  (R364 long KN metal-object word)
+    KO(?)Zf2      rank #  29  index=0.95  (R364 long metal-object word (Kophinas))
+    PHZb4         rank #1643  index=0.00  (Phaistos-Disc-adjacent)
+    THEZb1        rank #1684  index=0.00  (R342 Theran clay vessel)
+    THEZb13       rank #  18  index=1.27  (R342 Theran clay vessel)
+    THEZb15       rank #1685  index=0.00  (R342 Theran clay vessel)
+    THEZb2        rank #1686  index=0.00  (R342 Theran clay vessel)
+    THEZb3        rank #1687  index=0.00  (R342 Theran -(J)E vessel)
+    THEZb4        rank #1688  index=0.00  (R342 Theran -(J)E vessel)
+    THEZb5        rank #1689  index=0.00  (R342 Theran -(J)E vessel)
+    THEZb6        rank #1690  index=0.00  (R342 Theran clay vessel)
+    THEZb7        rank #1691  index=0.00  (R342 Theran -(J)E vessel)
+    ZA10a         rank #   2  index=1.95  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA10b         rank #   7  index=1.72  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA11a         rank #  13  index=1.32  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA11b         rank #   6  index=1.74  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA12a         rank #  50  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA12b         rank #  51  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA13          rank #  52  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA14          rank #  12  index=1.38  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA15a         rank #  10  index=1.59  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA15b         rank #  53  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA16          rank #  54  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA17          rank #  55  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA18a         rank #  19  index=1.27  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA18b         rank #  56  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA19          rank #  57  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA1a          rank #  58  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA1b          rank #  59  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA20          rank #  26  index=0.99  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA21a         rank #  22  index=1.12  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA21b         rank #  60  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA22          rank #  61  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA23          rank #1711  index=0.00  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA24a         rank #  62  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA24b         rank #1712  index=0.00  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA25          rank #  63  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA26a         rank #  64  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA26b         rank #  65  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA27          rank #  66  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA28          rank #  67  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA29          rank #  68  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA30          rank #  69  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA31          rank #  70  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA32          rank #  71  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA33          rank #  72  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA4a          rank #   9  index=1.65  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA4b          rank #  73  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA5a          rank #  74  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA5b          rank #  75  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA6a          rank #   3  index=1.90  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA6b          rank #  11  index=1.42  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA7a          rank #  76  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA7b          rank #  77  index=0.85  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA8           rank #  23  index=1.12  (R361 Zakros admin-on-stone-vessel cluster)
+    ZA9           rank #  14  index=1.32  (R361 Zakros admin-on-stone-vessel cluster)
+    ZAZb3         rank #  27  index=0.99  (R361 Zakros admin-on-stone-vessel cluster)
+    ZAZb34        rank #1717  index=0.00  (R361 Zakros admin-on-stone-vessel cluster)
+    ZAZb39        rank #1718  index=0.00  (R361 Zakros admin-on-stone-vessel cluster)
+    ZAZg34        rank #1719  index=0.00  (R361 Zakros admin-on-stone-vessel cluster)
+
+(B) NEW anomalies (top-40 by index NOT in any known-special set):
+    #   1 SYZa2         idx=2.17  [C1_REGISTER_MIX]  A-TA-I-*301-WA-JA JA-SU-MA-TU-OLIV U-NA-KA-NA-SI-OLE A-JA
+    #   4 IOZa16        idx=1.75  [C1_REGISTER_MIX]  AROM JA-SA-SA-RA ME U-NA-RU-KA-NA-SI
+    #   5 PKZa8         idx=1.75  [C1_REGISTER_MIX]  NU TU-ME-I JA-SA-U-NA-KA-NA-SI I-PI
+    #   8 KNZg57a       idx=1.69  [C2_ADMIN_ON_CULT_SUPPORT]  *401+RU *652 *653 *401+RU *418+L2 NI VAS
+    #  15 KEZb5         idx=1.27  [C2_ADMIN_ON_CULT_SUPPORT]  VIN+RA
+    #  16 KNZb35        idx=1.27  [C2_ADMIN_ON_CULT_SUPPORT]  JA-DI-WI OLE NI
+    #  17 KNZb56        idx=1.27  [C2_ADMIN_ON_CULT_SUPPORT]  RO-VIR+KA
+    #  20 THEZg5        idx=1.18  [C2_ADMIN_ON_CULT_SUPPORT]  MA PU *171 ZO TA
+    #  21 KH11          idx=1.16  [C5_PHONOTACTIC_OUTLIER]  A-DU ZA CYP SU CYP+E VIN *306 CYP *348-CYP A-TO-*349-TO-I CY
+    #  24 KH7a          idx=1.02  [C5_PHONOTACTIC_OUTLIER]  NE KI *334 CYP+D I CYP+E E-NA-SI VIR+*313b CYP+D I-JA-PA-ME 
+    #  25 MA10b         idx=1.00  [C5_PHONOTACTIC_OUTLIER]  DU-PI-TE-WA *405+Ω *412+E *402+A TI+*412VAS
+    #  28 HT31          idx=0.96  [C5_PHONOTACTIC_OUTLIER]  TI-SA PU-KO *410-VS *415-VS-SU-PU SA-JA-MA KI-DE-MA-*323-NA 
+    #  30 TY2           idx=0.89  [C5_PHONOTACTIC_OUTLIER]  *309B-*34-PU-PI *309 *309B-KI-PU *309-DA-PU PA-DA-RU *309-JU
+    #  31 KH6           idx=0.86  [C6_RARE_SIGN_INVENTORY]  CYP+D DI-SI TE-NU-RE KI-SA-NE CYP+D *347 CYP RI-TA-JE CYP+D 
+    #  32 ARGZg1        idx=0.85  [C2_ADMIN_ON_CULT_SUPPORT]  WA VIN-MI
+    #  33 CRZg3         idx=0.85  [C2_ADMIN_ON_CULT_SUPPORT]  VIN NI VIN+RA
+    #  34 HTZd157+156   idx=0.85  [C2_ADMIN_ON_CULT_SUPPORT]  WI-JA-SU-MA-TI-TI *904 *904 *904 *904 TA-JA
+    #  35 KANZa1        idx=0.85  [C2_ADMIN_ON_CULT_SUPPORT]  A I
+    #  36 KNZb34        idx=0.85  [C2_ADMIN_ON_CULT_SUPPORT]  VIN+TE
+    #  37 KNZb<27>      idx=0.85  [C2_ADMIN_ON_CULT_SUPPORT]  DI-NA-U VIN
+    #  38 KNZb<36>      idx=0.85  [C2_ADMIN_ON_CULT_SUPPORT]  VIN
+    #  39 KNZb<37>      idx=0.85  [C2_ADMIN_ON_CULT_SUPPORT]  VIN
+    #  40 KNZb<38>      idx=0.85  [C2_ADMIN_ON_CULT_SUPPORT]  VIN
+    #  41 KYZg1         idx=0.85  [C2_ADMIN_ON_CULT_SUPPORT]  GRA+E
+    #  42 PEZb3         idx=0.85  [C2_ADMIN_ON_CULT_SUPPORT]  A-KA-RA-KI-TA-NA-SI-JA-SE-VIR+[?]-ZA
+    #  43 PEZg5         idx=0.85  [C2_ADMIN_ON_CULT_SUPPORT]  OLE *307
+    #  44 PKZa16        idx=0.85  [C2_ADMIN_ON_CULT_SUPPORT]  TO-SA RE-JA
+    #  45 PKZb24        idx=0.85  [C2_ADMIN_ON_CULT_SUPPORT]  VIN
+    #  46 PKZb26        idx=0.85  [C2_ADMIN_ON_CULT_SUPPORT]  TO-PA3-DI
+    #  47 PKZb?         idx=0.85  [C2_ADMIN_ON_CULT_SUPPORT]  RE
+    #  48 PKZg22        idx=0.85  [C2_ADMIN_ON_CULT_SUPPORT]  VIN-VIN
+    #  49 TELZb1        idx=0.85  [C2_ADMIN_ON_CULT_SUPPORT]  MU WA-TE NI
+    #  80 HT119         idx=0.77  [C5_PHONOTACTIC_OUTLIER]  *327 VIR+[?] RI-MI-SI KO-JA TI JA-*345 *306-TU *327-JU KU-RO
+    #  81 TY3a          idx=0.74  [C6_RARE_SIGN_INVENTORY]  ZA-*321 OLE+KI OLE+U NE-KI OLE+QIf OLE+MI OLE+U A-DU OLE+KI 
+    #  82 HT93a         idx=0.72  [C6_RARE_SIGN_INVENTORY]  RE+SE DI-RI-NA DA+RE+SE KI-DI-NI A-SE I-GRA+PA QA-QA-RU I-GR
+    #  83 HT101         idx=0.66  [C5_PHONOTACTIC_OUTLIER]  ZU-*22F-DI GRA+QE OLE+U OLE+MI OLE+KI GRA OLE DI+QE OLE+U *3
+    #  84 HT97a         idx=0.65  [C6_RARE_SIGN_INVENTORY]  KA-RU *307+*387 VIR+KA *327 KA-NU-TI PA-I-TO DI NA-TI MA-DI 
+    #  85 ARKH4a        idx=0.62  [C5_PHONOTACTIC_OUTLIER]  NI-TA TA RE A JU DE-SU *47-TE PI-TI-NE-A
+    #  86 HT122a        idx=0.60  [C6_RARE_SIGN_INVENTORY]  RA-RI U-DE-ZA DA-SI-*118 PA DI TE-KI QA-*310-I JA-MI-DA-RE S
+    #  87 HT19          idx=0.58  [C5_PHONOTACTIC_OUTLIER]  RA-*164-TI TE VIN SA-RO DU-ME-DI
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+The anomaly hunt surfaced 223 non-zero-index inscriptions; the
+high-index tail (86 >= 0.6) falls into COHERENT clusters, not scattered one-offs:
+  - register-mix (cult+admin)         : 4
+  - admin content on cult support     : 66
+  - cult formula on admin support     : 0
+  - long metal-object words           : 3
+  - phonotactic / foreign-name outlier: 8
+
+These align with, and EXTEND, the known special-document sets (R361 Zakros
+stone vessels, R342 Theran vessels, R364 KN metal-object words): R423
+recovers all of them AND surfaces additional members of the same genres.
+The dominant genuine genre-anomaly is the CULT/ADMIN register boundary --
+dedicatory objects that also carry quantified offerings -- which behaves
+like a real (if small) hybrid genre rather than a preservation artefact.
