@@ -1,0 +1,395 @@
+==============================================================================
+R419: LINEAR A FRACTION / METROGRAM UNIT-VALUE SYSTEM
+       reconstructed from arithmetic closure (builds on R397)
+==============================================================================
+
+Corpus: data/lineara.xyz/inscriptions.json (1721 entries)
+
+Two parallel token streams are exploited per inscription:
+  transliteratedWords -> editorial DECIMAL reading of each metrogram
+  words               -> RAW Linear A glyph (Unicode FRACTION block
+                          U+10740..U+10755; the Unicode name carries the
+                          conventional Younger/Bennett letter A/B/D/E/F/J...)
+
+We treat each base glyph value as an UNKNOWN and constrain it ONLY from
+arithmetic, via the exact integer residual of each closing KU-RO section:
+   sum_items(Frac) - Frac_total  =  W_total - sum_items(W)  [= R, exact int]
+
+==============================================================================
+PART 1-2.  FRACTION / METROGRAM SIGN INVENTORY (raw glyphs)
+==============================================================================
+
+Base single-glyph fraction signs attested (codepoint / Younger letter /
+frequency / editorial decimal / top commodities / whole-number contexts):
+
+  U+10746  letter=J    freq=112  [LINEAR A SIGN A707 J]
+       editorial decimal : [('¹⁄₂', 98), ('𐝆𐝁', 4), ('13/20', 2)]
+       commodities       : [('OLE', 13), ('CYP', 13), ('GRA', 8), ('NI', 6), ('VIN', 5)]
+       whole-number ctx  : [(None, 49), (1, 11), (2, 11), (5, 5), (3, 3), (6, 3)]
+  U+10743  letter=E    freq=57   [LINEAR A SIGN A704 E]
+       editorial decimal : [('¹⁄₄', 46), ('³⁄₈', 5), ('𐝃𐝉', 1)]
+       commodities       : [('NI', 7), ('CYP', 7), ('OLIV', 3), ('OLE', 2), ('GRA', 2)]
+       whole-number ctx  : [(None, 35), (1, 5), (2, 5), (3, 3), (4, 3), (15, 2)]
+  U+10742  letter=D    freq=34   [LINEAR A SIGN A703 D]
+       editorial decimal : [('double mina', 16), ('¹⁄₅', 14), ('𐝂𐝂𐝂𐝂', 4)]
+       commodities       : [('NI', 6), ('OLE', 4), ('GRA', 4), ('CYP', 2), ('VIN', 1)]
+       whole-number ctx  : [(None, 18), (2, 9), (7, 2), (8, 2), (3, 2), (1, 1)]
+  U+10741  letter=B    freq=31   [LINEAR A SIGN A702 B]
+       editorial decimal : [('¹⁄₃', 15), ('?', 8), ('𐝆𐝁', 4)]
+       commodities       : [('CYP', 7), ('NI', 5), ('OLE', 4), ('*308', 1), ('GRA', 1)]
+       whole-number ctx  : [(None, 19), (4, 3), (2, 2), (1, 2), (9, 1), (10, 1)]
+  U+10755  letter=JE   freq=24   [LINEAR A SIGN A732 JE]
+       editorial decimal : [('³⁄₄', 23), ('𐝕𐝁', 1)]
+       commodities       : [('OLE', 2), ('*304', 2), ('CYP', 2), ('GRA', 1), ('VIN', 1)]
+       whole-number ctx  : [(None, 9), (1, 3), (5, 2), (22, 1), (31, 1), (3, 1)]
+  U+10747  letter=K    freq=24   [LINEAR A SIGN A708 K]
+       editorial decimal : [('¹⁄₁₆', 17), ('𐝇𐝉', 4), ('𐝆𐝇', 1)]
+       commodities       : [('CYP', 4), ('OLE', 2), ('NI', 2), ('VIN', 1)]
+       whole-number ctx  : [(None, 19), (2, 3), (1, 1), (10, 1)]
+  U+10744  letter=F    freq=16   [LINEAR A SIGN A705 F]
+       editorial decimal : [('¹⁄₈', 9), ('³⁄₈', 5), ('⅝', 1)]
+       commodities       : [('NI', 1)]
+       whole-number ctx  : [(None, 10), (1, 4), (3, 1), (2, 1)]
+  U+10745  letter=H    freq=15   [LINEAR A SIGN A706 H]
+       editorial decimal : [('≈ ¹⁄₆', 13), ('𐝅𐝇', 1), ('𐝆𐝅', 1)]
+       commodities       : [('OLE', 4), ('*308', 1), ('NI', 1), ('VIN', 1), ('CYP', 1)]
+       whole-number ctx  : [(None, 7), (3, 2), (2, 2), (5, 1), (165, 1), (1, 1)]
+  U+10740  letter=A    freq=14   [LINEAR A SIGN A701 A]
+       editorial decimal : [('≈ ¹⁄₆', 12), ('𐝆𐝀', 1), ('𐝀𐝁𐝁', 1)]
+       commodities       : [('OLE', 4), ('VIN', 2), ('CYP', 2), ('*304', 1), ('OLIV', 1)]
+       whole-number ctx  : [(None, 12), (62, 1), (3, 1)]
+  U+10749  letter=L2   freq=12   [LINEAR A SIGN A709-2 L2]
+       editorial decimal : [('𐝉', 4), ('𐝇𐝉', 4), ('13/20', 2)]
+       commodities       : [('CYP', 2), ('OLE', 1)]
+       whole-number ctx  : [(None, 11), (1, 1)]
+  U+10753  letter=DD   freq=6    [LINEAR A SIGN A717 DD]
+       editorial decimal : [('𐝓', 6)]
+       commodities       : [('OLE', 1), ('NI', 1)]
+       whole-number ctx  : [(None, 6)]
+  U+10748  letter=L    freq=6    [LINEAR A SIGN A709 L]
+       editorial decimal : [('𐝈𐝈', 4), ('𐝈𐝃', 1), ('𐝈𐝉', 1)]
+       commodities       : [('HIDE', 2), ('VIR', 2)]
+       whole-number ctx  : [(None, 4), (10, 2)]
+  U+1074D  letter=W    freq=4    [LINEAR A SIGN A710 W]
+       editorial decimal : [('𐝍', 4)]
+       commodities       : [('CYP', 2), ('GRA', 1)]
+       whole-number ctx  : [(None, 3), (1, 1)]
+  U+1074E  letter=X    freq=3    [LINEAR A SIGN A711 X]
+       editorial decimal : [('.3', 3)]
+       commodities       : [('GRA', 1)]
+       whole-number ctx  : [(None, 2), (1, 1)]
+  U+1074B  letter=L4   freq=2    [LINEAR A SIGN A709-4 L4]
+       editorial decimal : [('𐝋', 1), ('𐝃𐝋', 1)]
+       commodities       : [('NI', 1)]
+       whole-number ctx  : [(None, 1), (2, 1)]
+  U+1074C  letter=L6   freq=1    [LINEAR A SIGN A709-6 L6]
+       editorial decimal : [('𐝃𐝌', 1)]
+       commodities       : [('CYP', 1)]
+       whole-number ctx  : [(None, 1)]
+  U+1074F  letter=Y    freq=1    [LINEAR A SIGN A712 Y]
+       editorial decimal : [('≈ ¹⁄₄', 1)]
+       commodities       : (none tagged)
+       whole-number ctx  : [(None, 1)]
+
+Multi-sign (ligature / additive) fraction tokens attested:
+  '𐝂𐝂'       freq=8    = D + D
+  '𐝃𐝄'       freq=5    = E + F
+  '𐝆𐝁'       freq=4    = J + B
+  '𐝁𐝁'       freq=4    = B + B
+  '𐝇𐝉'       freq=4    = K + L2
+  '𐝆𐝉'       freq=2    = J + L2
+  '𐝈𐝈'       freq=2    = L + L
+  '𐝕𐝁'       freq=1    = JE + B
+  '𐝆𐝇'       freq=1    = J + K
+  '𐝃𐝉'       freq=1    = E + L2
+  '𐝅𐝇'       freq=1    = H + K
+  '𐝆𐝄'       freq=1    = J + F
+  '𐝆𐝅'       freq=1    = J + H
+  '𐝂𐝂𐝂𐝂'     freq=1    = D + D + D + D
+  '𐝆𐝀'       freq=1    = J + A
+  '𐝃𐝁'       freq=1    = E + B
+  '𐝃𐝋'       freq=1    = E + L4
+  '𐝃𐝌'       freq=1    = E + L6
+  '𐝀𐝁𐝁'      freq=1    = A + B + B
+  '𐝄𐝇'       freq=1    = F + K
+  '𐝈𐝃'       freq=1    = L + E
+  '𐝆𐝆'       freq=1    = J + J
+  '𐝃𐝆'       freq=1    = E + J
+  '𐝈𐝉'       freq=1    = L + L2
+
+==============================================================================
+PART 3.  CONSTRAINT EXTRACTION (arithmetic closure)
+==============================================================================
+
+KU-RO sections carrying >=1 fraction glyph (items or total): 7
+
+For each, the EXACT linear constraint  sum_g coeff_g*value(g) = R  is
+derived from whole numbers only.  A section passes the CLOSURE GATE (and
+is admitted as a genuine value-constraint) when ALL of:
+  - it is not damaged,
+  - it has >=1 item line and a numeric total,
+  - it is not a HEADER (announce-then-list) section,
+  - it has a net fraction term (otherwise the fractions cancel: no info),
+  - its fraction bookkeeping closes EXACTLY under reference values
+    (|LHS-R| < 1e-09), OR every glyph is a single unknown whose exact
+    solution R/coeff is itself a plausible unit fraction.
+A section that closes only within +/-1 (R397 whole-unit slop) but NOT
+exactly in its fractions (e.g. HT9a: 2J+E demands 2.0 but editorial
+fractions sum to 1.25) is reported as WHOLE-ONLY and does NOT pin
+fraction values -- the +/-1 envelope is hiding the fraction discrepancy.
+Single-unknown exact sections directly yield value(g) = R / coeff_g.
+
+------------------------------------------------------------------------------
+  HT9a   KU-RO line idx=8   
+    W_items(sum int items) =     29   item fractions = {Ex1, Jx2, JEx1}
+    W_total(KU-RO int)     =     31   total fractions = {JEx1}   (raw: KU-RO 31 ³⁄₄)
+    residual R = W_total - W_items = 2
+    constraint: +1*E +2*J = 2
+    ref-value LHS = 5/4 (1.25000)   |LHS - R| = 0.7500
+    status: WHOLE-ONLY
+------------------------------------------------------------------------------
+  HT13   KU-RO line idx=7   [damaged block]
+    W_items(sum int items) =    130   item fractions = {Jx1}
+    W_total(KU-RO int)     =    130   total fractions = {Jx1}   (raw: KU-RO 130 ¹⁄₂)
+    residual R = W_total - W_items = 0
+    constraint: 0 = 0
+    status: SKIP
+------------------------------------------------------------------------------
+  HT46a   KU-RO line idx=2   [damaged block]
+    W_items(sum int items) =      1   item fractions = {}
+    W_total(KU-RO int)     =     43   total fractions = {Jx1}   (raw: KU-RO 43 ¹⁄₂)
+    residual R = W_total - W_items = 42
+    constraint: -1*J = 42
+    status: SKIP
+------------------------------------------------------------------------------
+  HT104   KU-RO line idx=4   
+    W_items(sum int items) =     94   item fractions = {Jx2}
+    W_total(KU-RO int)     =     95   total fractions = {}   (raw: KU-RO 95)
+    residual R = W_total - W_items = 1
+    constraint: +2*J = 1
+    ref-value LHS = 1   |LHS - R| = 0.0000
+    >>> SINGLE-UNKNOWN: value(J) = 1/2 (0.50000)
+    status: ADMITTED-EXACT
+------------------------------------------------------------------------------
+  HT123+124a   KU-RO line idx=12   [no item lines]
+    W_items(sum int items) =      0   item fractions = {}
+    W_total(KU-RO int)     =     93   total fractions = {Jx1}   (raw: KU-RO OLIV 93 ¹⁄₂)
+    residual R = W_total - W_items = 93
+    constraint: -1*J = 93
+    status: SKIP
+------------------------------------------------------------------------------
+  HT123+124a   KU-RO line idx=14   [no item lines]
+    W_items(sum int items) =      0   item fractions = {}
+    W_total(KU-RO int)     =     25   total fractions = {Hx1}   (raw: KU-RO 25 ≈ ¹⁄₆)
+    residual R = W_total - W_items = 25
+    constraint: -1*H = 25
+    status: SKIP
+------------------------------------------------------------------------------
+  HT123+124b   KU-RO line idx=10   [damaged block]
+    W_items(sum int items) =     27   item fractions = {Ax1, Ex1, Fx1, Jx1, L2x1, JEx1}
+    W_total(KU-RO int)     =     20   total fractions = {}   (raw: KU-RO 20)
+    residual R = W_total - W_items = -7
+    constraint: +1*A +1*E +1*F +1*J +1*L2 +1*JE = -7
+    status: SKIP
+
+Admitted (exact/defining) value-constraints: 1
+Whole-unit-only closures (do NOT pin fractions): 1
+Hard mismatches: 0
+
+WHOLE-UNIT-ONLY sections (close +/-1 but fractions unpinned, excluded):
+  HT9a           +1*E +2*J = 2   (ref-LHS=1.250, fraction gap=0.750)
+
+==============================================================================
+PART 4-5.  PER-SIGN ARITHMETIC RESULT, REDUNDANCY & LITERATURE CROSS-CHECK
+==============================================================================
+
+  SIGN J (U+10746)  freq=112
+    single-unknown solutions : [('1/2 (0.50000)', 'HT104')]
+    appears in (admitted) eqns: 1
+    ARITHMETIC value          : 1/2 (0.50000)
+    CONFIDENCE                : BOUNDED
+    Schoep 2002 / Younger     : 1/2 (0.50000) / 1/2 (0.50000)
+    lineara.xyz editorial     : ¹⁄₂
+    VERDICT                   : CONFIRMS literature (1/2 (0.50000))
+
+  SIGN E (U+10743)  freq=57
+    single-unknown solutions : (none)
+    appears in (admitted) eqns: 0
+    ARITHMETIC value          :    --
+    CONFIDENCE                : LITERATURE-ONLY
+    Schoep 2002 / Younger     : 1/4 (0.25000) / 1/4 (0.25000)
+    lineara.xyz editorial     : ¹⁄₄
+    VERDICT                   : under-determined (no isolating equation)
+
+  SIGN D (U+10742)  freq=34
+    single-unknown solutions : (none)
+    appears in (admitted) eqns: 0
+    ARITHMETIC value          :    --
+    CONFIDENCE                : LITERATURE-ONLY
+    Schoep 2002 / Younger     : 1/5 (0.20000) / 1/5 (0.20000)
+    lineara.xyz editorial     : double mina
+    VERDICT                   : under-determined (no isolating equation)
+
+  SIGN B (U+10741)  freq=31
+    single-unknown solutions : (none)
+    appears in (admitted) eqns: 0
+    ARITHMETIC value          :    --
+    CONFIDENCE                : LITERATURE-ONLY
+    Schoep 2002 / Younger     : 1/3 (0.33333) / 1/3 (0.33333)
+    lineara.xyz editorial     : ¹⁄₃
+    VERDICT                   : under-determined (no isolating equation)
+
+  SIGN JE (U+10755)  freq=24
+    single-unknown solutions : (none)
+    appears in (admitted) eqns: 0
+    ARITHMETIC value          :    --
+    CONFIDENCE                : LITERATURE-ONLY
+    Schoep 2002 / Younger     : 3/4 (0.75000) / 3/4 (0.75000)
+    lineara.xyz editorial     : ³⁄₄
+    VERDICT                   : under-determined (no isolating equation)
+
+  SIGN K (U+10747)  freq=24
+    single-unknown solutions : (none)
+    appears in (admitted) eqns: 0
+    ARITHMETIC value          :    --
+    CONFIDENCE                : LITERATURE-ONLY
+    Schoep 2002 / Younger     : 1/16 (0.06250) / 1/16 (0.06250)
+    lineara.xyz editorial     : ¹⁄₁₆
+    VERDICT                   : under-determined (no isolating equation)
+
+  SIGN F (U+10744)  freq=16
+    single-unknown solutions : (none)
+    appears in (admitted) eqns: 0
+    ARITHMETIC value          :    --
+    CONFIDENCE                : LITERATURE-ONLY
+    Schoep 2002 / Younger     : 1/8 (0.12500) / 1/8 (0.12500)
+    lineara.xyz editorial     : ¹⁄₈
+    VERDICT                   : under-determined (no isolating equation)
+
+  SIGN H (U+10745)  freq=15
+    single-unknown solutions : (none)
+    appears in (admitted) eqns: 0
+    ARITHMETIC value          :    --
+    CONFIDENCE                : LITERATURE-ONLY
+    Schoep 2002 / Younger     :    -- / 1/6 (0.16667)
+    lineara.xyz editorial     : ≈ ¹⁄₆
+    VERDICT                   : under-determined (no isolating equation)
+
+  SIGN A (U+10740)  freq=14
+    single-unknown solutions : (none)
+    appears in (admitted) eqns: 0
+    ARITHMETIC value          :    --
+    CONFIDENCE                : LITERATURE-ONLY
+    Schoep 2002 / Younger     :    -- /    --
+    lineara.xyz editorial     : ≈ ¹⁄₆
+    VERDICT                   : under-determined (no isolating equation)
+
+  SIGN L2 (U+10749)  freq=12
+    single-unknown solutions : (none)
+    appears in (admitted) eqns: 0
+    ARITHMETIC value          :    --
+    CONFIDENCE                : LITERATURE-ONLY
+    Schoep 2002 / Younger     :    -- /    --
+    lineara.xyz editorial     : 𐝉
+    VERDICT                   : under-determined (no isolating equation)
+
+  SIGN DD (U+10753)  freq=6
+    single-unknown solutions : (none)
+    appears in (admitted) eqns: 0
+    ARITHMETIC value          :    --
+    CONFIDENCE                : LITERATURE-ONLY
+    Schoep 2002 / Younger     :    -- /    --
+    lineara.xyz editorial     : 𐝓
+    VERDICT                   : under-determined (no isolating equation)
+
+  SIGN L (U+10748)  freq=6
+    single-unknown solutions : (none)
+    appears in (admitted) eqns: 0
+    ARITHMETIC value          :    --
+    CONFIDENCE                : LITERATURE-ONLY
+    Schoep 2002 / Younger     :    -- /    --
+    lineara.xyz editorial     : 𐝈𐝈
+    VERDICT                   : under-determined (no isolating equation)
+
+  SIGN W (U+1074D)  freq=4
+    single-unknown solutions : (none)
+    appears in (admitted) eqns: 0
+    ARITHMETIC value          :    --
+    CONFIDENCE                : LITERATURE-ONLY
+    Schoep 2002 / Younger     :    -- /    --
+    lineara.xyz editorial     : 𐝍
+    VERDICT                   : under-determined (no isolating equation)
+
+  SIGN X (U+1074E)  freq=3
+    single-unknown solutions : (none)
+    appears in (admitted) eqns: 0
+    ARITHMETIC value          :    --
+    CONFIDENCE                : LITERATURE-ONLY
+    Schoep 2002 / Younger     :    -- /    --
+    lineara.xyz editorial     : .3
+    VERDICT                   : under-determined (no isolating equation)
+
+  SIGN L4 (U+1074B)  freq=2
+    single-unknown solutions : (none)
+    appears in (admitted) eqns: 0
+    ARITHMETIC value          :    --
+    CONFIDENCE                : LITERATURE-ONLY
+    Schoep 2002 / Younger     :    -- /    --
+    lineara.xyz editorial     : 𐝋
+    VERDICT                   : under-determined (no isolating equation)
+
+  SIGN L6 (U+1074C)  freq=1
+    single-unknown solutions : (none)
+    appears in (admitted) eqns: 0
+    ARITHMETIC value          :    --
+    CONFIDENCE                : LITERATURE-ONLY
+    Schoep 2002 / Younger     :    -- /    --
+    lineara.xyz editorial     : 𐝃𐝌
+    VERDICT                   : under-determined (no isolating equation)
+
+  SIGN Y (U+1074F)  freq=1
+    single-unknown solutions : (none)
+    appears in (admitted) eqns: 0
+    ARITHMETIC value          :    --
+    CONFIDENCE                : LITERATURE-ONLY
+    Schoep 2002 / Younger     :    -- /    --
+    lineara.xyz editorial     : ≈ ¹⁄₄
+    VERDICT                   : under-determined (no isolating equation)
+
+------------------------------------------------------------------------------
+LIGATURE / ADDITIVE IDENTITY CHECK
+------------------------------------------------------------------------------
+  JE ?= J + E  (literature values): 3/4 (0.75000) ?= 3/4 (0.75000) -> HOLDS
+
+------------------------------------------------------------------------------
+JOINT EXACT GAUSSIAN ELIMINATION OVER ALL ADMITTED EQUATIONS
+------------------------------------------------------------------------------
+  unknowns in system: J
+  rank = 1 of 1 unknowns
+    SOLVED: value(J) = 1/2 (0.50000)
+  system consistency: CONSISTENT
+
+==============================================================================
+PART 6.  HONEST ASSESSMENT (R410 discipline)
+==============================================================================
+
+Distinct base fraction signs attested in corpus : 17
+  PINNED   (>=2 single-unknown sections agree)  : 0
+  BOUNDED  (exactly 1 isolating section)         : 1
+  COUPLED  (in eqns but never isolated)          : 0
+  CONFLICT (isolating sections disagree)         : 0
+  LIT-ONLY (attested, never in any equation)     : 16
+
+Signs arithmetically PINNED : (none)
+Signs arithmetically BOUNDED: J
+
+Arithmetic closure was only ~60% at +/-1 unit (R397). On NON-closing or
+damaged sections the fraction values cannot be constrained. The corpus
+therefore PINS only the signs above; everything else rests on the
+lineara.xyz editorial assignment and/or Schoep/Younger assertion.
+
+BOTTOM LINE
+-----------
+Of 17 attested fraction signs, 1 are arithmetically constrained
+(0 PINNED + 1 BOUNDED); the remaining 16 are literature/editorial-only.
+This is a SMALL but genuinely-arithmetic result, NOT a full reconstruction.
