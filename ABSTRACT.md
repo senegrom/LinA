@@ -29,12 +29,32 @@
 > with the family-affiliation axis essentially unmoved) — it is a
 > structured subjective hypothesis, not a measured frequency. The
 > program's **descriptive layer** (KU-RO=total arithmetic, the productive-
-> suffix calibration, RU-KI-TO=Lyttos triple-attestation, register
-> architecture, the libation slot grammar, the isolating-typology result)
-> is robust and stands WITHOUT the Bayesian frame; the substrate-
-> **affiliation** inference is the ~16%-posterior hypothesis below and
-> should be read as such. The body text retains the original numbers with
-> these corrections applied inline.
+> suffix calibration, register architecture, the libation slot grammar, the
+> isolating-typology result, and the corpus-internal toponym anchors
+> PA-I-TO=Phaistos / SE-TO-I-JA=Setoia / SU-KI-RI-TA=Sybrita) is robust and
+> stands WITHOUT the Bayesian frame; the substrate-**affiliation** inference
+> is the ~16%-posterior hypothesis below and should be read as such. The
+> body text retains the original numbers with these corrections applied
+> inline.
+>
+> **(4) Toponym-anchor correction (R421/R424).** A corpus-attestation probe
+> over all 1,721 lineara.xyz records shows that **RU-KI-TO is ABSENT from
+> the working corpus** — its LA leg is in the broader GORILA edition, not
+> the edition the analysis pipeline uses, so the R347 "triple attestation"
+> (LinB ru-ki-to + Egyptian rkt are real external legs) is **not
+> corpus-internally verifiable here** and RU-KI-TO is demoted from "the
+> strongest anchor" to "GORILA + external only." Likewise "JA-DI-KI-TE / to
+> Dikte" is **analyst segmentation of cult-formula strings** (bare forms
+> 0×; only A-DI-KI-TE 1× and JA-DI-KI-TU 1×, inside libation compounds with
+> LA-only *307). The genuinely corpus-internal-secure toponyms — exact
+> standalone tokens WITH independent LinB place-name attestation — are
+> **PA-I-TO (2×), SE-TO-I-JA (1×), SU-KI-RI-TA (1×)** (the Egyptian-Keftiu
+> matches). I-DA (5×) and I-DA-MA-TE (2×) stand as genuine standalone
+> tokens, with a 2-syllable chance-match caveat on I-DA. The disciplined
+> LinB-value-transfer audit (R421) found the phonetic frontier **real but
+> EXHAUSTED**: granting the transfer, it re-derives this small closed set
+> of LB-attested place-names and yields ZERO new substrate words beating
+> the within-corpus null under strict philology.
 
 ## Abstract
 

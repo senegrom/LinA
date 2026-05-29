@@ -1633,8 +1633,15 @@ program's own Brown correction (R326) already put the defensible value at
 ~1e-14, and a fuller independence accounting pushes toward ~1e-4. This is
 the single most overclaimed result in the program; ABSTRACT/STATE lead
 with 1e-42 while FALSIFIERS concedes weaker. (5) TIER-1 translations —
-SHAKY beyond RU-KI-TO=Lyttos (triple-attested) and I-DA=Ida; R317 already
-downgraded the cult cognates. (6) Dual-function *301/*307/*306 — admin
+SHAKY; R317 already downgraded the cult cognates, and R421/R424 (corpus-
+attestation probe) further corrected the toponym set: the corpus-INTERNAL-
+secure anchors are PA-I-TO=Phaistos / SE-TO-I-JA=Setoia / SU-KI-RI-TA=Sybrita
+(exact standalone + LinB attestation), NOT RU-KI-TO (ABSENT from the working
+lineara.xyz corpus, GORILA + external-only) or "Dikte" (cult-string
+segmentation: bare 0×, A-DI-KI-TE 1×, JA-DI-KI-TU 1×). I-DA (5×) + I-DA-MA-TE
+(2×) stand with a 2-syll chance caveat. The R421 LinB-transfer audit found
+the phonetic frontier real but EXHAUSTED (0 new readings beat the null).
+(6) Dual-function *301/*307/*306 — admin
 logogram reading SOUND, but the *306/*307 "cult" roles rest on 1-2 hapax
 and the "triple ligature" on one broken token; R412's network analysis
 independently confirms *301 is a genuine bridge (top-decile betweenness)
@@ -1671,13 +1678,46 @@ administrative arithmetic, weak-inflection typology, Old-Palatial cult
 antiquity) that leaves family-AFFILIATION essentially where R311 left it.
 
 **Net correction:** the program's DESCRIPTIVE layer (KU-RO arithmetic,
-suffix calibration, slot grammar, network structure, RU-KI-TO=Lyttos,
-register architecture) is genuinely robust and stands WITHOUT the Bayesian
-frame. The substrate-AFFILIATION inference is a ~16%-posterior hypothesis
+suffix calibration, slot grammar, network structure, the corpus-internal
+toponym anchors PA-I-TO/SE-TO-I-JA/SU-KI-RI-TA, register architecture) is
+genuinely robust and stands WITHOUT the Bayesian frame. The substrate-AFFILIATION inference is a ~16%-posterior hypothesis
 by the program's own arithmetic and should not be presented in
 decisive-sounding language. The chain-composite headline should be the
 Brown-corrected ~1e-14 (or weaker), not 1e-42.
 
 ---
 
-*Last updated: 2026-05-28 (Rounds 410-415; critical self-audit + high-power re-analysis; supersedes earlier headline framing of the chain-composite and AUC claims)*
+**Round 418-423 discovery batch (May 2026), built on the descriptive layer,
+all carrying the R416 within-corpus-null discipline.** (i) R418 phonotactic
+grammar: LinA has a CATEGORICAL within-token sign-adjacency constraint
+system (28% structural-gap rate vs 3.2% shuffled null, z=+11.45; survives
+stripping the pure-vowel orthographic rule; NO vowel harmony) — sharpens
+R411's isolating typology by showing the redundancy is categorical, not
+merely graded. (ii) R419 fraction reconstruction (honest null): corpus
+arithmetic pins only J=1/2 (HT104); the other ~16 fraction signs are
+literature-only — the ±1 closure tolerance that makes KU-RO robust is
+exactly what blocks fraction-pinning. (iii) R420 scribal stylometry: a
+DOCUMENT-CLASS-stratified administration (nodule-taggers vs tablet-
+accountants, Gini 0.60); only 7 individual-scribe specializations survive
+the within-scribe null — commodity specialization is an office/site-level
+division of labour. (iv) R421 LinB-transfer phonetic frontier (honest
+null): 96% of tokens "readable" but the skeleton-match null is high and
+ZERO new substrate readings beat it under strict philology. (v) R424
+corpus-attestation probe CORRECTED the toponym anchors (see the R410
+claim-5 correction above): RU-KI-TO is absent from the working corpus;
+PA-I-TO / SE-TO-I-JA / SU-KI-RI-TA are the corpus-internal-secure anchors.
+(vi) R422 palace economy: grain-centred redistributive economy (HT = 63%
+of recorded volume; ~10^3 person-units; magnitudes coherent as multi-season
+throughput, units-recorded with analogy-dependent volume caveat). (vii) R423
+anomaly hunt: R353's register partition is ASYMMETRIC — admin leaks onto
+cult vessels (66 cases) but cult liturgy never onto admin supports (0); plus
+a new Knossos ivory admin object (KNZg57a). Net: the descriptive layer is
+further corroborated (phonotactic grammar, scribal org, palace economy,
+asymmetric register), two honest nulls bound the limits (fraction system not
+arithmetically reconstructable; LinB-transfer frontier exhausted), and the
+flagship toponym anchor was corrected (RU-KI-TO -> PA-I-TO/SE-TO-I-JA/
+SU-KI-RI-TA).
+
+---
+
+*Last updated: 2026-05-29 (Rounds 410-423; critical self-audit + high-power re-analysis + discovery batch; supersedes earlier headline framing of the chain-composite, AUC, and RU-KI-TO-anchor claims)*

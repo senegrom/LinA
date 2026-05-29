@@ -62,7 +62,11 @@ two hardening rounds (R416-R417) corrected the following:
 
 **SURVIVES robustly:**
 - The R377 productive-suffix calibration (self-correction: only -TE TIER-1).
-- RU-KI-TO=Lyttos (triple-attested LinA+LinB+Egyptian) and I-DA=Ida.
+- Corpus-internal toponym anchors PA-I-TO=Phaistos / SE-TO-I-JA=Setoia /
+  SU-KI-RI-TA=Sybrita (exact standalone + LinB attestation). [R421/R424
+  correction: RU-KI-TO is ABSENT from the working corpus (GORILA-only);
+  "JA-DI-KI-TE/Dikte" is cult-string segmentation. I-DA 5x + I-DA-MA-TE 2x
+  stand with a 2-syll chance caveat.]
 - Register architecture (R353), confirmed by R412 network (zero cult↔admin
   cross-edges).
 
@@ -113,9 +117,18 @@ in the specialty tokens. Zakros enrichment reclassified as libation-register
 Old-Palatial, not a Neopalatial innovation (R399: SYZa1 canonical formula
 at MM IIIB, ~250 yr pre-HT).
 
-**External anchor.** RU-KI-TO=Lyttos triple-attested (LinA + LinB ru-ki-to +
-Egyptian Kom el-Hetan rkt, c. 1390 BCE) — the strongest external anchor in
-the program (R347).
+**External anchor (corrected R421/R424).** The corpus-INTERNAL toponym
+anchors are PA-I-TO (Phaistos, 2× exact), SE-TO-I-JA (Setoia, 1×),
+SU-KI-RI-TA (Sybrita, 1×) — each an exact standalone token with independent
+LinB place-name attestation (the Egyptian-Keftiu matches). RU-KI-TO=Lyttos
+has real EXTERNAL legs (LinB ru-ki-to + Egyptian Kom el-Hetan rkt, c. 1390
+BCE) but is ABSENT from the working lineara.xyz corpus (GORILA-only), so it
+is demoted from "strongest anchor" to "external/GORILA, not corpus-
+internally verifiable here." "JA-DI-KI-TE/Dikte" is analyst segmentation of
+cult-formula strings (bare 0×; A-DI-KI-TE 1×, JA-DI-KI-TU 1×, inside
+libation compounds with LA-only *307). The R421 LinB-value-transfer audit
+found the phonetic frontier real but EXHAUSTED (0 new readings beating the
+within-corpus null under strict philology).
 
 ---
 
@@ -150,12 +163,41 @@ methodology-contingent (R272 ~30% matcher chance-floor).
 
 ---
 
-## 6. Open frontiers (R418-R423 batch, in progress)
+## 6. R418-R423 discovery batch (complete) — all built on the descriptive layer
 
-R418 phonotactic bigram grammar; R419 fraction-system arithmetic
-reconstruction; R420 scribal-hand stylometry / org structure; R421
-LinB-value-transfer phonetic audit (disciplined, null expected); R422
-palace-economy quantitative reconstruction; R423 anomaly/outlier hunt.
+All six carried the R416 within-corpus-null discipline; two were honest
+nulls (R419, R421).
+
+- **R418 phonotactic grammar:** LA has a CATEGORICAL within-token sign-
+  adjacency constraint system (structural-gap rate 28% vs a 3.2% shuffled
+  null, z=+11.45; survives stripping the pure-vowel orthographic rule at
+  18%/z=+5.92). NO vowel harmony (within null). Sharpens R411's isolating
+  typology: the redundancy is categorical, not merely graded.
+- **R419 fraction reconstruction (honest null):** corpus arithmetic pins
+  only J=1/2 (HT104); the other ~16 fraction signs are LITERATURE-ONLY. The
+  ±1 closure tolerance that makes KU-RO robust is exactly what prevents
+  fraction-pinning. The fraction system is NOT reconstructable from the
+  present corpus.
+- **R420 scribal stylometry:** the administration is a DOCUMENT-CLASS-
+  stratified apparatus (nodule-taggers vs tablet-accountants; Gini 0.60;
+  HT Wa Scribe 10 = 22% of HT). Only 7 individual-scribe specializations
+  survive the within-scribe null; commodity specialization is an
+  OFFICE/SITE-level division of labour (Khania textile office = 3+ hands).
+- **R421 LinB-transfer phonetic frontier (honest null):** 96% of tokens
+  "readable" under the transfer, but the skeleton-match null is high (5.5%
+  strict at 2-syll; ~1.5 strict 3-syll hits expected by chance) and ZERO
+  new substrate readings beat it under strict philology. Corpus-attestation
+  probe (R424) corrected the toponym anchors (see §3/§4).
+- **R422 palace economy:** a grain-centred redistributive economy — HT =
+  63% of recorded volume; commodity mix GRA 61% > VIR 14% > oil/wine/olive/
+  fig; ~10^3 person-units tracked; magnitudes archaeologically coherent as
+  multi-season THROUGHPUT (units recorded; litre/tonne figures analogy-
+  dependent, R419 caveat).
+- **R423 anomaly hunt:** R353's register partition is ASYMMETRIC — admin
+  content leaks onto cult vessels (66 cases) but cult liturgy NEVER onto
+  admin supports (0); the cult register is the more protected one. Recovers
+  all known special-document sets + a new Knossos ivory admin object
+  (KNZg57a) and a KN labelled-jar microgenre.
 
 ---
 

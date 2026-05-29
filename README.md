@@ -590,6 +590,22 @@ post-R340 evidence sharpen TYPOLOGY/REGISTER but barely move family
 AFFILIATION. The **descriptive layer is robust and stands without the
 Bayesian frame**; the affiliation inference does not.
 
+**Rounds 418-424 discovery batch + toponym-anchor correction (May 2026):**
+Built on the descriptive layer, all carrying the within-corpus-null
+discipline. R418: LinA has a categorical phonotactic sign-adjacency grammar
+(z=+11.45 vs null; no vowel harmony). R419 (honest null): only J=½ is
+arithmetically pinned; the fraction system is not reconstructable from the
+corpus. R420: a document-class-stratified administration (nodule-taggers vs
+tablet-accountants; 7 scribe specializations survive the null). R421 (honest
+null): the LinB-transfer phonetic frontier is real but exhausted — zero new
+readings beat the skeleton-match null. **R424 corrected the toponym anchors:
+RU-KI-TO is absent from the working corpus (GORILA + external-only); the
+corpus-internal-secure anchors are PA-I-TO=Phaistos / SE-TO-I-JA=Setoia /
+SU-KI-RI-TA=Sybrita; "Dikte" is cult-string segmentation.** R422: a grain-
+centred redistributive palace economy (HT = 63% of recorded volume). R423:
+R353's register partition is asymmetric — admin leaks onto cult vessels but
+not vice versa.
+
 **Rounds 378-389 update (R363-R378, May 2026):** Twelve follow-up
 rounds calibrated and confirmed corpus-internal claims. (a) The
 R348/R362 9-suffix productive system DEFLATED to 1 TIER-1 unified

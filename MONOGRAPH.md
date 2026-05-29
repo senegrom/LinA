@@ -1887,6 +1887,52 @@ sounding language. The deepest lesson of R410 is a methodological one
 about narrative hardening: error bars must not shrink as rhetoric grows,
 and analyst-set priors must not be presented as measured posteriors.
 
+### 35.9 R418-R423 Discovery Batch + Toponym-Anchor Correction (R424)
+
+Six follow-up rounds, all built on the audit-survived descriptive layer
+and all carrying the R416 within-corpus-null discipline; two were honest
+nulls. **R418** showed LinA has a CATEGORICAL within-token sign-adjacency
+constraint grammar (28% structural-gap rate vs a 3.2% shuffled null,
+z=+11.45; survives stripping the pure-vowel orthographic rule; no vowel
+harmony), sharpening R411's isolating typology — the redundancy is
+categorical, not merely graded. **R419** (honest null) found corpus
+arithmetic pins only J=1/2 (HT104); the other ~16 fraction signs are
+literature-only, because the ±1 closure tolerance that makes KU-RO robust
+is exactly what blocks fraction-pinning — the fraction system is not
+reconstructable from the present corpus. **R420** found the administration
+is document-class-stratified (nodule-taggers vs tablet-accountants, Gini
+0.60); only 7 individual-scribe specializations survive the within-scribe
+null, so commodity specialization is an office/site-level division of
+labour. **R421** (honest null) found the LinB-value-transfer phonetic
+frontier real but EXHAUSTED: 96% of tokens "readable" but a high skeleton-
+match null and zero new substrate readings beating it under strict
+philology. **R422** reconstructed a grain-centred redistributive economy
+(HT = 63% of recorded volume; ~10^3 person-units; magnitudes coherent as
+multi-season throughput, with the volume figures analogy-dependent per
+R419). **R423** found R353's register partition is ASYMMETRIC — admin
+content leaks onto cult vessels (66 cases) but cult liturgy never onto
+admin supports (0); the cult register is the more protected one — plus a
+new Knossos ivory admin object (KNZg57a).
+
+**Toponym-anchor correction (R424, corpus-attestation probe over all 1,721
+lineara.xyz records).** This corrects an over-claim that had survived into
+the abstract. **RU-KI-TO is ABSENT from the working corpus** — its LA leg is
+in the broader GORILA edition, not the edition the analysis pipeline uses,
+so the R347 "triple attestation" (the LinB ru-ki-to and Egyptian rkt legs
+are genuine external attestations) is not corpus-internally verifiable here,
+and RU-KI-TO is demoted from "the strongest anchor" to "external/GORILA-
+only." "JA-DI-KI-TE / to Dikte" is analyst segmentation of cult-formula
+strings (bare forms 0×; only A-DI-KI-TE 1× and JA-DI-KI-TU 1×, inside
+libation compounds with the LA-only sign *307). The genuinely corpus-
+internal-secure toponyms — exact standalone tokens with independent LinB
+place-name attestation — are PA-I-TO (Phaistos, 2×), SE-TO-I-JA (Setoia,
+1×), and SU-KI-RI-TA (Sybrita, 1×), which were always the Egyptian-Keftiu-
+list matches. I-DA (5×) and I-DA-MA-TE (2×) stand as genuine standalone
+tokens, with a 2-syllable chance-match caveat on I-DA. This correction was
+reached by VERIFYING R421's downgrade claim against the corpus rather than
+relaying it — and it confirmed the downgrade while refining the I-DA part,
+reinforcing the R410 lesson that even the flagship anchor deserves a check.
+
 ---
 
 
