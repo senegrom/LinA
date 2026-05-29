@@ -1,0 +1,281 @@
+==============================================================================
+R432 -- HAPAX vs RECURRING PHONOTACTICS: IS THE ONOMASTIC LAYER
+        PHONOTACTICALLY DISTINGUISHABLE FROM THE LEXICAL LAYER?
+==============================================================================
+
+Hypothesis (R345 x R418): HAPAX types (corpus count==1) are largely the
+ONOMASTICON (personal names); RECURRING types (count>=3) are common
+nouns / admin terms / cult vocabulary.  If PNs follow different
+phonotactics (longer, wider inventory, rarer clusters, less inflected),
+the phonotactic signature can SEPARATE the two layers with no glosses.
+
+CRITICAL CONTROL (R416): hapax are rare BY DEFINITION, so naive
+differences are frequency artefacts.  Every metric is tested against
+TWO nulls: NULL-A (random relabel of the pooled type set, preserving
+class sizes) and NULL-B (the EQUAL-N gap control: subsample BOTH classes
+to the smaller class size and recompute the gap, holding type-count
+fixed).  Only differences beating BOTH nulls are reported as genuine
+phonotactic-class signal.  Bigram rarity / forbidden-bigram fraction are
+scored against the full corpus grammar with LEAVE-ONE-OUT (each token
+held out of its own evaluation) so the test is symmetric & non-vacuous.
+
+Sources: R345, R418, R338/R348, R364, R416, R317/R421.  Stdlib only.
+
+------------------------------------------------------------------------------
+0. PARTITION OF SYLLABOGRAPHIC TYPES
+------------------------------------------------------------------------------
+  distinct syllabic+syllabic_mixed TYPES : 963
+  HAPAX  (corpus count == 1)             : 759
+  MIDDLE (count == 2, EXCLUDED)          : 91
+  RECURRING (count >= 3)                 : 113
+  hapax fraction (of all types)          : 0.788
+  total sign occurrences (all syllabic)  : 5094
+  distinct signs in corpus               : 122
+  distinct within-token bigram types     : 1094
+  rare-sign threshold (corpus freq <= )  : 1  (25th pct of sign freq)
+  null replicates per test               : 1000
+
+------------------------------------------------------------------------------
+1. PHONOTACTIC SIGNATURE -- HAPAX vs RECURRING  (raw)
+------------------------------------------------------------------------------
+  metric                                   HAPAX   RECURRING     h - r
+  N (types)                                  759         113       646
+  mean token length (signs)               3.2187      1.9204    1.2984
+  median token length                     3.0000      2.0000    1.0000
+  distinct signs used                        115          65        50
+  sign type-token ratio                   0.0471      0.2995   -0.2525
+  frac final-sign in {TE,RO,NE,SE}        0.1159      0.1150    0.0009
+  frac final-sign in 8-suffix set         0.2885      0.2212    0.0673
+  mean bigram rarity (surprisal)          7.3596      7.1483    0.2113
+  frac forbidden (unseen) bigrams         0.3818      0.2596    0.1222
+  frac tokens w/ >=1 forbidden bg         0.5989      0.4000    0.1989
+  frac rare signs (load)                  0.0127      0.0000    0.0127
+  mean sign surprisal                     4.1211      4.1561   -0.0351
+
+  Length distribution (signs per token), share within class:
+     len    HAPAX%    RECUR%
+       1       0.8      46.9
+       2      29.0      23.9
+       3      40.2      23.0
+       4      18.2       3.5
+       5       7.1       1.8
+       6       2.9       0.9
+       7       0.8       0.0
+       8       0.5       0.0
+       9       0.1       0.0
+      10       0.1       0.0
+      16       0.1       0.0
+      19       0.1       0.0
+
+------------------------------------------------------------------------------
+2. STATISTICAL TESTS  (every scalar metric vs NULL-A and NULL-B)
+------------------------------------------------------------------------------
+  NULL-A: random relabel of the pooled (hapax+recurring) type set into
+          groups of the SAME sizes; recompute GAP=metric(h)-metric(r),
+          1000x.  Two-sided p = frac |null gap| >= |observed gap|.
+          Tests whether the gap exceeds a random split of the SAME pool.
+  NULL-B (size control): the DECISIVE control.  Hold N FIXED at
+          k = min(N_hapax, N_recurring) = 113 and recompute the GAP
+          between EQUAL-SIZED random subsamples of the two REAL classes,
+          1000x.  If this equal-N gap CI still excludes 0 (same sign as
+          observed), the difference is a genuine CLASS effect; if it
+          collapses across 0, the full-data gap was a TYPE-COUNT artefact
+          (hapax simply has ~7x more types -> wider inventory by count).
+
+  metric                    obs gap    A:p  | equal-N gap CI [2.5,97.5]     B:p   verdict
+  mean token length           1.298  0.001  | [+1.088,+1.531] mu=+1.298   0.002   GENUINE
+  median token length         1.000  0.003  | [+1.000,+1.000] mu=+1.000   0.002   GENUINE
+  sign type-token ratio      -0.252  0.001  | [-0.136,-0.089] mu=-0.113   0.002   GENUINE
+  frac final {TE,RO,NE,SE}    0.001  1.000  | [-0.053,+0.053] mu=+0.001   1.000        ns
+  frac final 8-suffix         0.067  0.147  | [-0.009,+0.150] mu=+0.069   0.106        ns
+  mean bigram rarity          0.211  0.005  | [+0.091,+0.324] mu=+0.211   0.002   GENUINE
+  frac forbidden bigrams      0.122  0.004  | [+0.057,+0.187] mu=+0.122   0.002   GENUINE
+  frac tok w/ forbidden       0.199  0.001  | [+0.122,+0.279] mu=+0.199   0.002   GENUINE
+  frac rare signs             0.013  0.071  | [+0.003,+0.025] mu=+0.012   0.032    B-only
+  mean sign surprisal        -0.035  0.589  | [-0.138,+0.065] mu=-0.035   0.513        ns
+
+  verdict key: GENUINE = full-data gap beats label-shuffle AND the
+    equal-N gap CI excludes 0 with the same sign (real CLASS effect, not
+    a type-count artefact).  size-art = beats label-shuffle but the
+    equal-N gap collapses across 0 -> the apparent difference was driven
+    by hapax having more types, NOT by phonotactic class.  B-only =
+    equal-N effect without a label-shuffle effect (rare).  ns = neither.
+  NOTE: obs gap and equal-N mu can DIFFER in magnitude because the
+    full-data recurring metric uses all 113 types while the equal-N gap
+    subsamples both classes to k; the SIGN and CI-vs-0 are what matter.
+
+------------------------------------------------------------------------------
+3. INITIAL-SIGN and FINAL-SIGN DISTRIBUTION
+------------------------------------------------------------------------------
+  Initial sign = first sign of the type; share within class.
+  (R348 found A-/KU-/I- initial bias for the corpus as a whole.)
+
+  INITIAL      HAPAX n / %        RECUR n / %
+  A            97 /  12.8          9 /   8.0
+  JA           44 /   5.8          3 /   2.7
+  I            39 /   5.1          4 /   3.5
+  DA           26 /   3.4          7 /   6.2
+  KA           28 /   3.7          3 /   2.7
+  U            25 /   3.3          4 /   3.5
+  KU           21 /   2.8          5 /   4.4
+  TA           23 /   3.0          3 /   2.7
+  DU           21 /   2.8          2 /   1.8
+  MA           20 /   2.6          3 /   2.7
+  SA           18 /   2.4          5 /   4.4
+  SI           19 /   2.5          4 /   3.5
+  KI           18 /   2.4          3 /   2.7
+  PA           16 /   2.1          5 /   4.4
+
+  FINAL        HAPAX n / %        RECUR n / %   (suffix?)
+  JA           42 /   5.5          4 /   3.5            
+  NA           38 /   5.0          3 /   2.7      SUFFIX
+  RE           37 /   4.9          4 /   3.5      SUFFIX
+  TE           38 /   5.0          3 /   2.7      SUFFIX
+  TI           34 /   4.5          2 /   1.8      SUFFIX
+  RA           29 /   3.8          4 /   3.5            
+  TA           28 /   3.7          1 /   0.9            
+  MI           24 /   3.2          1 /   0.9            
+  SI           22 /   2.9          3 /   2.7      SUFFIX
+  NE           21 /   2.8          3 /   2.7      SUFFIX
+  SE           18 /   2.4          3 /   2.7      SUFFIX
+  KI           17 /   2.2          2 /   1.8            
+  MA           15 /   2.0          4 /   3.5            
+  KA           15 /   2.0          3 /   2.7            
+  DA           14 /   1.8          3 /   2.7            
+  RU           12 /   1.6          5 /   4.4            
+
+  HAPAX end in productive suffix {TE,RO,NE,SE} : 11.6%
+  RECUR end in productive suffix {TE,RO,NE,SE} : 11.5%
+  HAPAX end in 8-suffix set : 28.9%   RECUR : 22.1%
+  PN-not-inflected prediction: hapax should carry suffixes LESS.
+    -> direction: hapax MORE than recurring (core);  see Sec.2 for significance.
+
+------------------------------------------------------------------------------
+4. CULT-CONTEXT vs ADMIN-CONTEXT HAPAX  (R345 / R364)
+------------------------------------------------------------------------------
+  Hapax split by the context of their UNIQUE inscription:
+    CULT  = host inscription contains a R331/R340 cult-formula token
+    ADMIN = host inscription has a numeral AND an admin logogram
+  (a hapax can satisfy both; counted in each).  Prediction: long cult
+  COMPOUNDS (R364) vs short admin PNs -> different length / suffix.
+
+  CULT-context hapax   : 40
+  ADMIN-context hapax  : 227
+  neither (unmarked)   : 492
+
+  metric                            CULT-hap ADMIN-hap   neither
+  mean length                          4.250     2.969     3.250
+  frac suffix {TE,RO,NE,SE}            0.150     0.079     0.130
+  frac 8-suffix                        0.400     0.247     0.299
+  mean bigram rarity                   6.921     7.388     7.383
+  frac forbidden bigrams               0.215     0.400     0.394
+  frac rare signs                      0.012     0.010     0.014
+
+  CULT vs ADMIN hapax mean-length gap : +1.281 signs
+    permutation two-sided p             : 0.0010  (SIGNIFICANT)
+  CULT vs ADMIN suffix-rate gap       : +0.071
+    permutation two-sided p             : 0.2198  (ns)
+
+  Longest CULT-context hapax (compound candidates, R364):
+    I-NA-TA-I-ZU-DI-SI-KA        8 signs
+    I-KU-PA₃-NA-TU-NA-TE         7 signs
+    TA-NA-I-*301-U-TI-NU         7 signs
+    TA-NA-RA-TE-U-TI-NU          7 signs
+    A-TA-I-*301-WA-E             6 signs
+    U-NA-KA-NA-SI-OLE            6 signs
+    U-NA-RU-KA-JA-SI             6 signs
+    U-NA-RU-KA-NA-TI             6 signs
+    A-DI-KI-TE-TE                5 signs
+    A-SA-SA-RA-ME                5 signs
+  Shortest ADMIN-context hapax (PN candidates):
+    KO                           1 signs
+    A-DA                         2 signs
+    A-I                          2 signs
+    A-SI                         2 signs
+    A-TA                         2 signs
+    DA-PA₃                       2 signs
+    DA-TU                        2 signs
+    DE-DI                        2 signs
+    DE-NU                        2 signs
+    DI-DE                        2 signs
+
+------------------------------------------------------------------------------
+5. CLASSIFIER FEASIBILITY -- can phonotactics separate PN from lexical?
+------------------------------------------------------------------------------
+  Feature score (higher = more name-like / less lexical):
+    pn_score = 0.6*length + 1.0*bigram_rarity + 1.0*sign_surprisal
+               - 2.0*(ends in productive suffix)
+  LABELLED SUBSET for evaluation (proxy ground truth from context, NOT
+  a circular use of frequency):
+    POSITIVE (likely-PN)      = ADMIN-context hapax that do NOT end in a
+       productive suffix and are NOT in the cult set  (one-off receipt
+       payer names on admin tablets, R345).
+    NEGATIVE (likely-lexical) = RECURRING types (count>=3) that DO end in
+       a productive suffix OR are in the cult/chancery set (KU-RO,KI-RO,
+       SA-RA2,...) -- repeatedly-used inflected common vocabulary.
+  This labelling uses CONTEXT + morphology, deliberately orthogonal to
+  the pn_score features' core (rarity), though length/suffix overlap is
+  unavoidable; treat the accuracy as a FEASIBILITY upper-rough estimate.
+
+  labelled POSITIVE (likely-PN)      : 171
+  labelled NEGATIVE (likely-lexical) : 29
+
+  best balanced-accuracy threshold    : pn_score >= 11.519
+  TPR (PN recall) / TNR (lexical rec) : 0.930 / 0.759
+  balanced accuracy                   : 0.844
+  plain accuracy                      : 0.905
+  ROC-AUC (rank separation)           : 0.908
+
+  Single-feature ROC-AUC (which feature carries the separation):
+    length only             : 0.578
+    suffix-absence only     : 0.931  (NOTE: also a label crit.)
+    bigram-rarity only      : 0.807
+    sign-surprisal only     : 0.689
+    combined pn_score       : 0.908
+    pn_score WITHOUT suffix : 0.753  <- non-circular estimate
+
+  The suffix-absence feature doubles as a NEGATIVE-class label
+  criterion, so its AUC and the full pn_score AUC are partly circular.
+  The honest feasibility number is the SUFFIX-FREE pn_score AUC (0.75),
+  which rests only on length + bigram-rarity + sign-surprisal.
+  -> FEASIBLE: even without the (circular) suffix feature, the
+     phonotactic-only score separates labelled PN vs lexical with
+     AUC 0.75 (>0.70).  A simple stdlib rule can strip
+     likely-PNs from substrate-vocabulary analyses.
+
+==============================================================================
+6. BOTTOM LINE -- IS THE ONOMASTIC LAYER PHONOTACTICALLY DISTINGUISHABLE?
+==============================================================================
+
+  Metrics with GENUINE hapax-vs-recurring difference (beat BOTH nulls):
+    + mean token length
+    + median token length
+    + sign type-token ratio
+    + mean bigram rarity
+    + frac forbidden bigrams
+    + frac tok w/ forbidden
+
+  Metrics that LOOK different but are FREQUENCY/SIZE ARTEFACTS
+  (beat label-shuffle but NOT the size-matched control):
+    (none)
+
+  Targeted predictions:
+    (P1) PNs longer    -> mean length: hapax 3.22 vs recur 1.92; verdict GENUINE.
+    (P2) PNs less inflected -> suffix {TE,RO,NE,SE}: hapax 11.6% vs recur 11.5%; direction OPPOSITE (more), verdict ns.
+    (P3) PNs more forbidden clusters -> forbidden-bigram frac: hapax 38.2% vs recur 26.0%; verdict GENUINE.
+    (P4) PNs wider inventory / more rare signs -> frac rare signs: hapax 1.3% vs recur 0.0%; verdict B-only.
+
+  SYNTHESIS:
+  The hapax (hypothesised onomasticon) and recurring (hypothesised
+  lexicon) layers ARE phonotactically distinguishable: 6
+  metrics show a difference that survives BOTH the label-shuffle and
+  the size-matched control, so they are NOT mere frequency artefacts.
+  This supports the R345 reading that the low-frequency tail is
+  largely a foreign-PN onomasticon obeying different phonotactics,
+  and the classifier (Sec.5) shows a simple stdlib score can
+  operationally separate the layers well enough to down-weight
+  likely-PNs in substrate-vocabulary work (R317/R421 over-reach).
+
+==============================================================================
+END R432
+==============================================================================
