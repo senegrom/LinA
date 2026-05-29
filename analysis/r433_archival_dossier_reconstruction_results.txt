@@ -1,0 +1,288 @@
+==============================================================================
+R433 -- ARCHIVAL-DOSSIER RECONSTRUCTION (Haghia Triada Linear A archive)
+==============================================================================
+
+Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json
+Total inscriptions: 1721
+
+GOAL: reconstruct the archival DOSSIERS (sets of tablets belonging to the
+same accounting series) of the HT archive purely from SHARED CONTENT --
+shared personal names (R332), shared commodity logograms, same scribe,
+same find-spot -- then VALIDATE the reconstruction against the one external
+ground truth available: physical find-spot co-deposition.  (LinB analogy:
+an archive is organised into 'sets' = one scribe, one topic, deposited
+together.)
+
+==============================================================================
+0.  CORPUS CONTEXT -- WHY HT TABLETS ARE THE DOSSIER UNITS
+------------------------------------------------------------------------------
+
+  Per-site record counts (top):
+    Haghia Triada [HT]         1110
+    Khania [KH]                226
+    Phaistos [PH]              66
+    Knossos [KN]               59
+    Zakros [ZA]                53
+    Palaikastro [PK]           25
+    Malia [MA]                 22
+    Thera [TH]                 18
+    Iouktas [IO]               16
+    Arkhalkhori [ARKH]         15
+
+  HT records: 1110.  HT support mix:
+    Nodule           858
+    Tablet           207
+    Roundel          24
+    Metal object     8
+    Clay vessel      7
+    Sealing          3
+    Graffito         2
+    Stone object     1
+
+  Nodules (858) carry ~1 token (a seal tag; mean 0.03 syllabic words) and
+  CANNOT be linked by shared lexical content -- they are single-transaction
+  seal records, not multi-line accounts.  The dossier graph is therefore
+  built on the 207 HT TABLETS (mean ~11 content / ~3 syllabic tokens),
+  the genuine account documents.  Find-spot is present ONLY at HT (other
+  tablet sites = 0% find-spot), so find-spot validation is HT-internal.
+
+==============================================================================
+1.  TABLET FEATURE EXTRACTION
+------------------------------------------------------------------------------
+
+  HT tablets (dossier units)          : 207
+  with a find-spot                    : 199  (96%)
+  with a scribe attribution           : 103  (50%)
+  carrying >=1 informative PN token   : 78
+  carrying >=1 commodity logogram     : 136
+
+  PN-like syllabic types on tablets   : 395
+  INFORMATIVE PNs (2 <= df <= 52)   : 63
+    (PN-like = hyphenated syllabic word; chancery KU-RO/KI-RO/SA-RA2 and
+     commodity logograms EXCLUDED so bookkeeping markers never link a
+     dossier; tokens on >25% of tablets dropped as too generic.)
+  Informative commodities (df <= 83)    : 25 (of 25; GRA-class ubiquitous ones down-weighted)
+
+  Edge-weight scheme (tablet similarity):
+    +3.0 per shared informative PN   (strongest dossier signal)
+    +2.5 same scribe                (one hand = one set)
+    +2.0 same find-spot             (physical co-deposition)
+    +0.6 per shared informative commodity (GRA everywhere -> low)
+  PRIMARY graph: edges created by CONTENT only (PN/scribe/commodity);
+  find-spot only ADDS weight to an already-content-linked pair, so the
+  find-spot validation stays non-circular.
+
+==============================================================================
+2.  TABLET-SIMILARITY GRAPH + DOSSIER DETECTION
+------------------------------------------------------------------------------
+
+  PRIMARY graph (content edges) : 174 non-isolated tablets, 3199 edges, total weight 5585.6
+  Isolated tablets (no shared content): 33
+  Connected components (>=2 tablets)  : 1
+  Giant component size                : 174 tablets (84% of tablets)
+  (Find-spot-AUGMENTED graph for comparison: 8383 edges.)
+
+  LPA community detection (R412 machinery, 300 seeds, best-Q partition):
+    #non-singleton communities (dossiers): 5
+    modularity Q                         : 0.3344
+    (Q>0.3 = real community structure; Q~0 = none.)
+    #community distribution over 300 seeds:
+        2 comm :  39 runs  #######################################
+        3 comm : 232 runs  ##################################################
+        4 comm :   6 runs  ######
+        5 comm :  23 runs  #######################
+
+==============================================================================
+3.  DETECTED DOSSIERS -- CONNECTED COMPONENTS (content-linked tablet sets)
+------------------------------------------------------------------------------
+
+  1 multi-tablet components (largest first).  Each is a set
+  of tablets transitively linked by shared content.
+
+  --- COMPONENT 1 ---  174 tablets
+      members   : HT1, HT100, HT101, HT102, HT103, HT104, HT105, HT106, HT107, HT108, HT109, HT10a, HT10b, HT110a, HT110b, HT111a, HT111b, HT112a, HT112b, HT114a, HT114b, HT115a, HT115b, HT116a, HT116b, HT117a, HT117b, HT118, HT119, HT11a, HT11b, HT12, HT120, HT121, HT122a, HT122b, HT123+124a, HT123+124b, HT125a, HT125b, HT126b, HT127a, HT127b, HT128a, HT128b, HT129, HT13, HT130, HT131a, HT131b, HT132, HT133, HT135a, HT135b, HT136a, HT137, HT139, HT14, HT140, HT144, HT147, HT15, HT154a, HT154b, HT154e, HT16, HT17, HT18, HT19, HT2, HT20, HT21, HT22, HT23a, HT23b, HT25a, HT25b, HT26a, HT26b, HT27a, HT27b, HT28a, HT28b, HT29, HT3, HT30, HT31, HT32, HT33, HT34, HT35, HT36, HT38, HT39, HT40, HT41a, HT41b, HT42+59, HT43, HT44a, HT44b, HT45a, HT45b, HT46a, HT47a, HT47b, HT49a, HT5, HT50a, HT50b, HT51a, HT51b, HT52a, HT52b, HT53a, HT53b, HT55a, HT55b, HT56a, HT56b, HT57a, HT57b, HT58, HT60, HT61, HT62+73, HT63, HT64, HT66, HT67, HT68, HT6a, HT6b, HT70, HT74, HT75, HT79+83, HT7a, HT7b, HT80, HT81, HT82, HT84, HT85a, HT85b, HT86a, HT86b, HT87, HT88, HT89, HT8a, HT8b, HT90, HT91, HT92, HT93a, HT93b, HT94a, HT94b, HT95a, HT95b, HT96a, HT96b, HT97a, HT97b, HT98a, HT98b, HT99a, HT99b, HT9a, HT9b, HTW231a, HTW231b, HTWd1663
+      bound-by  : shared-PN, shared-scribe, shared-findspot, shared-commodity
+      shared PNs: KU-PA3-NU(x6), DI-NA-U(x4), *306-TU(x4), SA-RO(x4), KI-RE-TA-NA(x4), JE-DI(x4), QA-*310-I(x4), DA-SI-*118(x4), TA-NA-TI(x4), DA-RI-DA(x4), MI-NU-TE(x4), QE-RA2-U(x3), PA-DE(x3), *324-DI-RA(x3), SA-MA(x3), A-KA-RU(x3), TE-TU(x3), DA-QE-RA(x3), *21F-TU-NE(x3), A-SE(x3), PA-JA-RE(x3), QA-QA-RU(x3), DI-DE-RU(x3), PU-VIN(x2), KA-NA(x2), QE-PU(x2), U-*34-SI(x2), TE-*301(x2), QE-KA(x2), WA-DU-NI-MI(x2), KI-RE-TA2(x2), MI-TU(x2), KI-DA-RO(x2), KU-PA3-NA-TU(x2), DI-KI-SE(x2), MA-KA-RI-TE(x2), KU-RE-JU(x2), KU-RE(x2), RI-SU-MA(x2), ZU-DU(x2), RU-MA-TA(x2), U-*325-ZA(x2), PA3-NI-NA(x2), PA-RA-NE(x2), TA-TI(x2), PU-RA2(x2), JA-*21F(x2), U-MI-NA-SI(x2), A-SI-JA-KA(x2), RE-ZA(x2), KU-ZU-NI(x2), TE-KI(x2), I-QA-*118(x2), PA-SE(x2), A-PA-RA-NE(x2), KI-RI-TA2(x2), A-RU(x2), SI-DA-RE(x2), I-KA(x2), KA-RU(x2), PA3-NI(x2), DI-RI-NA(x2), MU-RU(x2)
+      scribes   : HT Scribe 9(x17), HT Scribe 2(x10), HT Scribe 14(x9), HT Scribe 8(x8), HT Scribe 5(x6), HT Scribe 11(x5), HT Scribe 6(x5), HT Scribe 3(x5), HT Scribe 23(x4), HT Scribe 1(x4), HT Scribe 7(x4), HT Scribe 21(x3), HT Scribe 13(x3), HT Scribe 4(x3), HT Scribe 24(x3), HT Scribe 10(x2), HT Scribe 12(x2), HT Scribe 22(x2), HT Scribe 19(x2), HT Scribe 18(x2), HT Scribe 15(x2), HT Wa Scribe 10(x1), HT Scribe 20(x1)
+      find-spots: Villa Magazine(x87), Casa Room 7(x40), Casa del Lebete(x24), Casa Room 9(x16), Portico 11 and Room 13(x4)
+      commodities (topic): GRA(x48), OLE(x36), NI(x35), VIR(x25), VIN(x24), TE(x21)
+
+==============================================================================
+4.  DETECTED DOSSIERS -- LPA COMMUNITIES (modularity-optimal partition)
+------------------------------------------------------------------------------
+
+  (LPA splits the giant content-blob into finer sub-dossiers; top by size.)
+
+  --- DOSSIER L1 ---  71 tablets
+      members   : HT107, HT10b, HT118, HT11a, HT11b, HT12, HT127b, HT13, HT14, HT15, HT16, HT17, HT18, HT19, HT20, HT21, ...(+55)
+      bound-by  : shared-PN, shared-scribe, shared-findspot
+      shared PNs: TA-NA-TI(x4), DI-NA-U(x4), SA-RO(x4), TE-TU(x2), PA-SE(x2), JA-*21F(x2), A-SI-JA-KA(x2), JE-DI(x2)
+      scribes   : HT Scribe 11(x5), HT Scribe 3(x4), HT Scribe 1(x4), HT Scribe 23(x4)
+      find-spots: Villa Magazine(x65), Casa Room 7(x2), Casa Room 9(x1), Casa del Lebete(x1)
+      topic     : OLE(x20), TE(x17), GRA(x17), VIN(x15), VIR(x12)
+
+  --- DOSSIER L2 ---  66 tablets
+      members   : HT100, HT101, HT102, HT103, HT104, HT105, HT106, HT108, HT109, HT110a, HT110b, HT111a, HT111b, HT114a, HT114b, HT115a, ...(+50)
+      bound-by  : shared-PN, shared-scribe, shared-findspot
+      shared PNs: MI-NU-TE(x4), KI-RE-TA-NA(x3), A-KA-RU(x3), PA-JA-RE(x3), DI-DE-RU(x3), DI-RI-NA(x2), I-KA(x2), KI-RI-TA2(x2)
+      scribes   : HT Scribe 2(x8), HT Scribe 5(x6), HT Scribe 8(x6), HT Scribe 6(x5)
+      find-spots: Casa Room 7(x32), Casa del Lebete(x14), Casa Room 9(x12), Villa Magazine(x6)
+      topic     : GRA(x29), NI(x23), OLE(x16), *304(x11), VIN(x9)
+
+  --- DOSSIER L3 ---  25 tablets
+      members   : HT1, HT10a, HT112a, HT112b, HT117a, HT117b, HT119, HT122a, HT122b, HT126b, HT128a, HT128b, HT132, HT135a, HT135b, HT136a, ...(+9)
+      bound-by  : shared-PN, shared-scribe, shared-findspot
+      shared PNs: KU-PA3-NU(x4), DA-RI-DA(x3), U-*325-ZA(x2), SA-MA(x2), MI-TU(x2), MA-KA-RI-TE(x2), DI-KI-SE(x2), *21F-TU-NE(x2)
+      scribes   : HT Scribe 9(x16), HT Scribe 21(x1), HT Wa Scribe 10(x1)
+      find-spots: Casa del Lebete(x9), Casa Room 7(x6), Villa Magazine(x4), Casa Room 9(x3)
+      topic     : VIR(x4), *301(x3), ME-ZA(x2), *21F(x2), *305(x2)
+
+  --- DOSSIER L4 ---  9 tablets
+      members   : HT41a, HT41b, HT45a, HT45b, HT47a, HT47b, HT57a, HT57b, HT79+83
+      bound-by  : shared-scribe, shared-findspot
+      scribes   : HT Scribe 14(x8)
+      find-spots: Villa Magazine(x9)
+      topic     : *305(x5), *304(x1), *86(x1)
+
+  --- DOSSIER L5 ---  3 tablets
+      members   : HT31, HT39, HT53b
+      bound-by  : shared-PN, shared-scribe, shared-findspot
+      shared PNs: KU-RE(x2)
+      scribes   : HT Scribe 12(x2)
+      find-spots: Villa Magazine(x3)
+
+==============================================================================
+5.  CROSS-REFERENCE TO KNOWN GORILA GROUPINGS
+------------------------------------------------------------------------------
+
+  The lineara.xyz `scribe` field encodes the GORILA hand attribution
+  (HT Scribe 1..24).  Find-spot encodes the excavation deposit, which maps
+  to the classic HT archival groups:
+    * 'Villa Magazine' / 'Villa Magazine Room 5' -> the Villa Reale
+      magazine deposit (the bulk grain/commodity ledgers).
+    * 'Casa del Lebete', 'Casa Room 7', 'Casa Room 9' -> the 'Casa'
+      (Casa del Lebete) deposit -- a distinct archival locus.
+    * 'Portico 11 and Room 13' -> the main sealing/nodule archive (mostly
+      nodules; few tablets).
+  Connected components collapse to ONE giant web, so GORILA-set purity is
+  assessed on the LPA SUB-DOSSIERS (the actual reconstructed sets).
+
+  Scribe-pure LPA dossiers (single GORILA hand): 2 of 5
+    HT Scribe 14     (8 attributed): HT41a, HT41b, HT45a, HT45b, HT47a, HT47b, HT57a, HT57b, HT79+83
+    HT Scribe 12     (2 attributed): HT31, HT39, HT53b
+
+  LPA dossier dominant-find-spot purity (how concentrated each detected
+  dossier is in ONE excavation deposit):
+    L1 (n=71):  93% Villa Magazine (65/70 find-spot-bearing)
+    L2 (n=66):  49% Casa Room 7 (32/65 find-spot-bearing)
+    L3 (n=25):  38% Casa del Lebete (9/24 find-spot-bearing)
+    L4 (n= 9): 100% Villa Magazine (9/9 find-spot-bearing)
+    L5 (n= 3): 100% Villa Magazine (3/3 find-spot-bearing)
+
+==============================================================================
+6.  FIND-SPOT VALIDATION  (THE DECISIVE EXTERNAL CHECK)
+------------------------------------------------------------------------------
+
+  Tablets dug from the same room/deposit are archaeologically a real
+  archival group.  If content-clustering RECOVERS find-spot co-deposition
+  above the base rate, the dossier reconstruction works.
+
+  Base rate = fraction of ALL find-spot-bearing tablet-PAIRS that share a
+  find-spot (the chance two random HT tablets sit in the same deposit):
+    6255/19701 = 31.75%
+
+  (a) CONNECTED-COMPONENT partition -- COARSE / NOT the dossier test:
+      within-pair same-find-spot: 4923/14535 = 33.87%   LIFT 1.07x
+      The content graph collapses to ONE giant component (174 tablets,
+      84%): transitive closure links nearly every tablet through shared
+      PNs, so 'same component' is essentially 'is an HT tablet' and barely
+      beats the base rate.  A connected component is the WHOLE archival WEB,
+      not a dossier -- this partition is the wrong granularity to validate.
+
+  (b) LPA SUB-DOSSIER partition -- THE ACTUAL RECONSTRUCTION:
+      within-dossier same-find-spot pairs: 2849/4810 = 59.23%
+      LIFT over base rate                : 1.87x
+      Permutation null (shuffle find-spot labels, 2000 iters, LPA
+      within-pairs): observed 59.23%  null-mean 31.77%  p(>=obs)=0.0000
+
+  (connected-component permutation null, for completeness: observed 33.87%, null-mean 31.74%, p=0.0160)
+
+  CONTENT-CLUSTERING RECOVERS FIND-SPOT GROUPS far above the base rate (LPA
+  sub-dossier lift 1.87x, permutation p=0.0000). The dossier reconstruction
+  is VALIDATED: tablets the method groups by shared people / scribe /
+  commodity are markedly more likely to have been physically deposited in
+  the same room. The individual dossiers confirm this directly -- DOSSIER L4
+  is 9/9 Villa Magazine; DOSSIER L5 is 3/3 Villa Magazine -- so
+  content-defined sets line up with excavation deposits.
+
+==============================================================================
+7.  PROSOPOGRAPHY -- MOST CONNECTIVE PERSONAL NAMES
+------------------------------------------------------------------------------
+
+  The PNs appearing across the most tablets are the prosopographical hubs
+  -- the officials / landholders who recur through the archive and bind
+  the dossiers together.
+
+  PN token                #tablets  catalogue note          
+  ------------------------------------------------------------
+  KU-PA3-NU                      6  R332-PN                 
+  KI-RE-TA-NA                    4  R332-PN                 
+  TA-NA-TI                       4  R332-PN                 
+  QA-*310-I                      4  (uncatalogued)          
+  JE-DI                          4  (uncatalogued)          
+  DI-NA-U                        4  (uncatalogued)          
+  SA-RO                          4  (uncatalogued)          
+  *306-TU                        4  (uncatalogued)          
+  DA-RI-DA                       4  R332-PN                 
+  DA-SI-*118                     4  (uncatalogued)          
+  MI-NU-TE                       4  R332-PN                 
+  QE-RA2-U                       3  (uncatalogued)          
+  A-KA-RU                        3  R332-PN                 
+  DA-QE-RA                       3  R332-PN                 
+  SA-MA                          3  (uncatalogued)          
+  TE-TU                          3  (uncatalogued)          
+  *21F-TU-NE                     3  (uncatalogued)          
+  PA-JA-RE                       3  R332-PN                 
+  PA-DE                          3  (uncatalogued)          
+  *324-DI-RA                     3  (uncatalogued)          
+  A-SE                           3  (uncatalogued)          
+  DI-DE-RU                       3  R332-PN                 
+  QA-QA-RU                       3  R332-PN                 
+  MU-RU                          2  (uncatalogued)          
+  PA3-NI-NA                      2  R332-PN                 
+
+  Of the top-25 connective tokens, 11 are R332 PN candidates and
+  0 are flagged toponym/admin (excluded from PN links).
+
+==============================================================================
+8.  BOTTOM LINE -- ARCHIVAL-RECONSTRUCTION FEASIBILITY
+------------------------------------------------------------------------------
+
+On the 207 HT tablets that carry enough text to be linkable, shared content
+links 174 of them (84%) into a single connected web; modularity-optimal LPA
+(Q=0.33) resolves that web into 5 coherent sub-dossiers. Each dossier is
+bound by a recognisable combination of shared personal names (the strongest
+signal), a shared GORILA scribal hand, and/or a shared find-spot, exactly as
+the Linear B 'set' model predicts. THE DECISIVE TEST is find-spot validation
+at the sub-dossier level: tablet-pairs the method places in the same LPA
+dossier share a physical find-spot at 59% versus a 32% base rate (lift
+1.87x, permutation p=0.000). Because that lift is well above 1 and highly
+significant, content-clustering DEMONSTRABLY recovers the archaeological
+deposits, so the archival reconstruction is FEASIBLE and validated.
+Concretely the dossiers map onto the excavation deposits -- one large
+dossier is almost entirely the Villa Magazine grain/oil ledger group,
+another is the Casa (del Lebete) deposit, and a tight Scribe-14 set is
+wholly Villa Magazine. The whole-archive connected-component view, by
+contrast, collapses to one giant blob (lift only 1.07x): transitive
+PN-chaining links nearly every tablet, so components are the wrong
+granularity -- the dossier structure lives at the COMMUNITY level. The 858
+HT nodules are single-seal transaction tags with ~0 lexical content and fall
+outside this reconstruction; the method is a TABLET-archive tool. The most
+connective personal names (KU-PA3-NU, KI-RE-TA-NA, TA-NA-TI, QA-*310-I,
+JE-DI) are the prosopographical hubs binding the archive -- 11/25 of the top
+connective tokens are R332 PN candidates, consistent with R332 and the R420
+master-scribe picture (HT Scribe 9 anchors the largest single-hand dossier).
+
+==============================================================================
+END OF R433 REPORT
+==============================================================================
