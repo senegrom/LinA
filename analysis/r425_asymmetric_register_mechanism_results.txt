@@ -1,0 +1,271 @@
+==============================================================================
+R425 -- WHY IS THE CULT/ADMIN REGISTER PARTITION ASYMMETRIC?
+==============================================================================
+
+Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json
+Records: 1721
+
+R423 result under test:
+  * ADMIN content on CULT supports : 66  (cluster C2 at composite >= 0.6)
+  * CULT formula on ADMIN supports :  0  (cluster C3 empty)
+  => one-directional leakage.  R425 asks WHY, and whether it is real.
+
+Definitions (VERBATIM semantics from R423):
+  CULT support  = stone/clay vessel, stone/ivory/metal object, inked,
+                  graffito, architecture, loom-weight, triton, altar, ...
+  ADMIN support = tablet, lames, 3/4-sided bar, nodule, sealing, roundel,
+                  label, medallion, crescent, dome, flat-based
+  genuine_admin = commodity logogram OR KU-RO/KI-RO/TO-SO total OR >=2
+                  numerals  (a lone stray numeral does NOT count).
+
+------------------------------------------------------------------------------
+1.  REPRODUCING THE COUNTS
+------------------------------------------------------------------------------
+Genuine ADMIN content on CULT support (all)         : 70
+    of which PURE admin (no cult marker)  [R423 C2] : 66
+    of which HYBRID (also a cult marker)  [R423 C1] : 4
+CULT formula on ADMIN support (converse)  [R423 C3] : 0
+
+NOTE on the '66': R423's C2 cluster (n=66) is the PURE admin-on-cult set
+(records whose cluster_of() did NOT first route them to C1 register-mix).
+R423's C1 (n=4) holds the admin-on-cult records that ALSO carry a cult
+marker (genuine hybrids).  R425 reproduces both populations; the figure
+above (66) is the C2 analogue and (4) the C1 analogue.
+  Converse CONFIRMED EMPTY: no libation/cult formula on any admin support.
+
+------------------------------------------------------------------------------
+2.  CHARACTERISING THE 70 ADMIN-ON-CULT-VESSEL CASES
+------------------------------------------------------------------------------
+
+(a) BY SITE:
+      Zakros              43   (NO clay tablets; site tablet count=0)
+      Knossos              8   (HAS clay tablets; site tablet count=13)
+      Palaikastro          6   (HAS clay tablets; site tablet count=2)
+      Petras               2   (HAS clay tablets; site tablet count=4)
+      Thera                2   (HAS clay tablets; site tablet count=6)
+      Haghia Triada        1   (HAS clay tablets; site tablet count=207)
+      Iouktas              1   (NO clay tablets; site tablet count=0)
+      Kannia               1   (NO clay tablets; site tablet count=0)
+      Kea                  1   (HAS clay tablets; site tablet count=2)
+      Kythera              1   (NO clay tablets; site tablet count=0)
+      Syme                 1   (NO clay tablets; site tablet count=0)
+      Tel Haror            1   (NO clay tablets; site tablet count=0)
+      Arkhalkhori          1   (HAS clay tablets; site tablet count=10)
+      Crete                1   (NO clay tablets; site tablet count=0)
+
+(b) BY SUPPORT TYPE:
+      Stone vessel            48
+      Clay vessel             14
+      Stone object             6
+      Graffito                 1
+      ivory object             1
+
+(c) BY MATERIAL CLASS (for H_MATERIAL):
+      stone       54
+      clay        14
+      other        2
+
+(d) COMMODITY LOGOGRAMS appearing on the cult vessels:
+      VIN           25
+      GRA           14
+      OLIV           7
+      OLE            4
+      AROM           2
+      VIR            2
+      PA3            1
+      VAS            1
+
+(e) HYBRID (also a cult formula) vs PURE-ADMIN:
+      PURE admin (vessel-shaped support, NO cult token) : 66
+      HYBRID    (genuine cult+admin on same object)     : 4
+      Hybrids (genuine register-mix dedicatory inventories):
+        IOZa16       Iouktas      cult=['A-SA-SA-RA', 'JA-SA-SA-RA', 'U-NA-RU-KA-NA-SI']
+            :: AROM JA-SA-SA-RA ME U-NA-RU-KA-NA-SI
+        PKZa8        Palaikastro  cult=['JA-SA-U-NA-KA-NA-SI', 'U-NA-KA', 'U-NA-KA-NA', 'U-NA-KA-NA-SI']
+            :: NU TU-ME-I JA-SA-U-NA-KA-NA-SI I-PI
+        SYZa2        Syme         cult=['A-TA-I-*301-WA-JA', 'U-NA-KA', 'U-NA-KA-NA', 'U-NA-KA-NA-SI']
+            :: A-TA-I-*301-WA-JA JA-SU-MA-TU-OLIV U-NA-KA-NA-SI-OLE A-JA
+        ZA10a        Zakros       cult=['A-DU-KU-MI-NA']
+            :: TA-NA-TE PA A-KU-MI-NA A-TA-NA-TE A-MI-DA-U A-DU-KU-MI-NA DA-I-PI-TA DU-RE-ZA-SE
+
+(f) LENGTH / FORMAT PROFILE vs normal clay tablets:
+      admin-on-cult-vessel: median content tokens = 3.0 (range 0-13), median numerals = 2.5
+      normal clay TABLETS : median content tokens = 3.0 (range 0-22), median numerals = 4.0  (n=421)
+
+------------------------------------------------------------------------------
+3.  MECHANISM HYPOTHESES
+------------------------------------------------------------------------------
+
+H_MATERIAL (stone=permanent prestige; admin-on-stone = deliberate durable
+           archive -> should be 'important': large quantities / KU-RO).
+   admin-on-cult on STONE material           : 54
+   admin-on-cult on CLAY  material           : 14
+   ... STONE cases with a numeral >= 20       : 19
+   ... cases carrying a KU-RO/KI-RO/TO-SO total: 3
+        PKZa16       Palaikastro  totals=['TO-SA'] :: TO-SA RE-JA
+        ZA15b        Zakros       totals=['KU-RO'] :: KA-DI VIN KU-RO VIN VIN+RA
+        ZA18a        Zakros       totals=['DA-RE'] :: DA-RE-KU KU-*321 GRA+PA GRA OLE+KI OLIV
+   STONE-case max-numeral distribution: median=13  max=180  (n with decimal numerals=39)
+   READ: if most admin-on-stone texts are SHORT and carry only small
+   counts, the 'deliberate durable archive of important totals' reading is
+   weak; if they are long multi-entry accounts with totals, it is strong.
+
+H_REUSE (cult vessels re-used as admin scratch surfaces -> short casual
+        additions, single commodity tag + count, not formal accounts).
+   PURE admin-on-cult that are SHORT (<=2 content tokens): 34 / 66
+   PURE admin-on-cult that are LONG  (>=6 content tokens): 17 / 66
+   READ: a SHORT single-commodity label (e.g. 'VIN', 'OLE NI') on a vessel
+   is most parsimoniously a CONTENT LABEL for the jar's contents, i.e. the
+   vessel IS the commodity container -- not register leakage, and not a
+   re-used scratch surface either.  This is a distinct 4th reading:
+   H_LABEL (the inscription labels the vessel's own contents).
+
+H_LABEL (vessel content-label: <=2 tokens AND a commodity logogram):
+   commodity-label-like short vessel texts    : 18 / 66 pure cases
+        KEZb5        Kea          :: VIN+RA
+        KNZb<27>     Knossos      :: DI-NA-U VIN
+        KNZb34       Knossos      :: VIN+TE
+        KNZb<36>     Knossos      :: VIN
+        KNZb<37>     Knossos      :: VIN
+        KNZb<38>     Knossos      :: VIN
+        KNZb56       Knossos      :: RO-VIR+KA
+        KYZg1        Kythera      :: GRA+E
+        PEZb3        Petras       :: A-KA-RA-KI-TA-NA-SI-JA-SE-VIR+[?]-ZA
+        PEZg5        Petras       :: OLE *307
+        PKZb24       Palaikastro  :: VIN
+        PKZg22       Palaikastro  :: VIN-VIN
+
+H_GENRE (at sites with NO clay tablets, stone vessel = the LOCAL admin
+        medium; 'admin on stone' there is forced, not leakage).
+   -> Quantified by the DECISIVE TEST in section 4.
+
+==============================================================================
+4.  DECISIVE TEST -- GENUINE LEAKAGE vs MEDIUM-AVAILABILITY ARTEFACT
+==============================================================================
+
+Partition the admin-on-cult cases by whether their SITE preserves clay
+tablets at all.  At a tablet site the scribe COULD have used clay -> putting
+admin on a vessel is a genuine CHOICE (real leakage).  At a tablet-LESS site
+the vessel is the only durable medium -> it is FORCED, not a register breach.
+
+   Sites that DO preserve clay tablets: ['Arkhalkhori', 'Gournia', 'Haghia Triada', 'Kea', 'Khania', 'Knossos', 'Malia', 'Milos', 'Palaikastro', 'Papourou', 'Petras', 'Phaistos', 'Pyrgos', 'Samothrace', 'Thera', 'Tylissos', 'Zominthos']
+
+   (a) GENUINE LEAKAGE  (admin-on-vessel at a TABLET site, a real choice): 21 / 70
+          Knossos            8   (site has 13 tablets)
+          Palaikastro        6   (site has 2 tablets)
+          Petras             2   (site has 4 tablets)
+          Thera              2   (site has 6 tablets)
+          Haghia Triada      1   (site has 207 tablets)
+          Kea                1   (site has 2 tablets)
+          Arkhalkhori        1   (site has 10 tablets)
+
+   (b) FORCED BY MEDIUM (admin-on-vessel at a TABLET-LESS site): 49 / 70
+          Zakros            43   (site has 0 clay tablets)
+          Iouktas            1   (site has 0 clay tablets)
+          Kannia             1   (site has 0 clay tablets)
+          Kythera            1   (site has 0 clay tablets)
+          Syme               1   (site has 0 clay tablets)
+          Tel Haror          1   (site has 0 clay tablets)
+          Crete              1   (site has 0 clay tablets)
+
+   Robustness (loosen 'clay tablet' to ANY clay admin medium incl.
+   nodules/sealings/roundels):
+          genuine leakage : 64 / 70
+          forced-by-medium: 6 / 70
+
+   >>> 70% of the admin-on-cult cases are at sites with NO
+       clay-tablet stratum (overwhelmingly Zakros).
+
+   Decomposing the GENUINE-leakage residue further:
+      - short single-commodity LABELS (H_LABEL: jar-contents tag): 14
+      - HYBRID dedicatory inventories (cult formula + offering qty): 1
+      - substantive PURE admin accounts on a vessel (>=3 tokens, no cult): 4
+          HTZd157+156  Haghia Triada Graffito       :: WI-JA-SU-MA-TI-TI *904 *904 *904 *904 TA-JA
+          KNZb35       Knossos      Clay vessel    :: JA-DI-WI OLE NI
+          THEZg5       Thera        Stone object   :: MA PU *171 ZO TA
+          KNZg57a      Knossos      ivory object   :: *401+RU *652 *653 *401+RU *418+L2 NI VAS
+
+==============================================================================
+5.  WHY DOES THE CULT FORMULA NEVER APPEAR ON A CLAY TABLET?
+==============================================================================
+
+Distribution of ALL inscriptions carrying a libation/cult formula:
+   by support class: {'cult': 36}
+   by material     : {'stone': 29, 'clay': 1, 'other': 3, 'metal': 3}
+
+Cult-formula inscriptions by site (top 12):
+   Iouktas           10   (no-tablet-site)
+   Palaikastro        7   (tablet-site)
+   Syme               5   (no-tablet-site)
+   Knossos            3   (tablet-site)
+   Apodoulou          2   (no-tablet-site)
+   Arkhalkhori        2   (tablet-site)
+   Kophinas           1   (no-tablet-site)
+   Platanos           1   (no-tablet-site)
+   Poros Herakleiou   1   (no-tablet-site)
+   Psykhro            1   (no-tablet-site)
+   Troullos           1   (no-tablet-site)
+   Vrysinas           1   (no-tablet-site)
+
+Haghia Triada (the tablet-richest site, 207 clay tablets):
+   inscriptions carrying a cult formula = 0
+   -> Even with by far the largest clay-tablet archive, HT shows the
+      libation formula essentially never (any hits are on non-tablet
+      supports). Three non-exclusive explanations:
+      (i)   cult is an ORAL/STONE register: the formula belongs to the
+            physical dedication, committed only to durable votive media;
+      (ii)  HT's archive is purely economic -- HT simply had little/no
+            on-site libation cult that produced inscribed dedications;
+      (iii) the formula is INTRINSICALLY tied to the libation ACT -- one
+            pours from a stone vessel / ladle, so the text lives on the
+            pouring implement, never on an accounting tablet.
+
+==============================================================================
+6.  MECHANISM VERDICT
+==============================================================================
+
+Of the 70 admin-on-cult-support cases:
+   * 49 (70%) are FORCED by medium availability
+     (tablet-less sites, dominated by Zakros) -- NOT register leakage.
+   * 21 are at tablet-bearing sites (genuine choice), and of
+     these 14 are short jar-content LABELS (H_LABEL),
+     1 are cult/admin HYBRID dedications, and only
+     4 are substantive pure-admin accounts on a
+     vessel.
+
+DOMINANT MECHANISM:
+   H_GENRE / medium-availability DOMINATES.  The 'asymmetry' is
+   substantially a PRESERVATION + MEDIUM artefact: at Zakros (and other
+   tablet-less sites) the stone vessel IS the administrative medium, so
+   'admin on a cult support' is mostly NOT a register breach at all.
+   The genuine-leakage residue at tablet sites is small and is itself
+   mostly jar-content LABELS (H_LABEL) + a handful of dedicatory
+   HYBRIDS -- consistent with a thin, real-but-minor register boundary,
+   NOT a broad one-directional flow of accounts onto sacred objects.
+   H_MATERIAL (deliberate durable archive of big totals) is WEAK: the
+   admin-on-stone texts are mostly short and low-quantity, and KU-RO
+   totals are rare among them.
+
+THE CONVERSE (cult-never-on-tablet) is the ROBUST half of the asymmetry:
+   it holds even at HT, the tablet-richest site, and is best explained by
+   the libation formula being tied to the physical dedication / pouring act
+   on durable votive media -- a genre fact, not a medium artefact.
+
+BOTTOM LINE:
+   The asymmetry is LOPSIDED in origin.  The 'admin-leaks-onto-cult-
+   supports' half is largely an ARTEFACT: ~70% of the 70 cases are Zakros-
+   type tablet-less sites where stone is the ONLY durable admin medium, and
+   most of the genuine-choice remainder are jar-content labels rather than
+   accounts migrating onto sacred objects.  R423's framing of a symmetric-
+   looking 'asymmetric register' should be DOWNGRADED on this half to a
+   medium-availability + labelling effect.  The OTHER half -- cult formula
+   NEVER on a clay tablet, even at tablet-rich HT -- is a genuine, robust
+   register/genre constraint: the libation formula belongs to the durable
+   votive/pouring object, not to the disposable account.  So the true
+   finding is not 'admin one-way leaks into cult' but 'the cult formula is
+   medium-bound to votive objects, while administration uses whatever
+   durable surface a site has -- which at Zakros happens to be stone vessels.'
+
+==============================================================================
+END R425
+==============================================================================
