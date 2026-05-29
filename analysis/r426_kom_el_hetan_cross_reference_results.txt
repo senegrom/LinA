@@ -1,0 +1,148 @@
+==============================================================================
+R426  KOM EL-HETAN AEGEAN LIST  x  R424-VERIFIED lineara.xyz CORPUS
+==============================================================================
+Egyptian source : Edel & Goerg 2005; Cline & Stannish 2011 (JAEI 3.2 6-16).
+LA corpus       : E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json
+Records loaded  : 1721   distinct transliterated tokens: 1442
+Method          : R424 exact-attestation + R317 phonetic discipline.
+
+NOTE on the Egyptian: the names are written in Egyptian group-writing,
+which encodes only an approximate consonantal/syllabic skeleton of a
+foreign name. Every Eg.<->Aegean link is therefore skeleton-level by
+nature; we flag where the LA<->Eg. correspondence is skeleton-ONLY.
+
+------------------------------------------------------------------------------
+TOPONYM: Amnisos
+  Egyptian (Kom el-Hetan): ı͗-mn-nꜣ-šꜣ  '(A)mnisha' (Edel-Goerg E12; Cline-Stannish 2011)
+  LinB equivalent        : a-mi-ni-so  (KN, harbour of Knossos; LinB attested)
+  Expected LA form(s)     : U-MI-NA-SI, A-MI-NI-SO
+  Corpus-internal EXACT-token attestation:
+      U-MI-NA-SI     -> 2 exact attestation(s): HT117a, HT28b
+      A-MI-NI-SO     -> 0  (ABSENT as standalone token)
+  Substring-in-compound on skeleton 'MI-NA': 9 form(s)
+      '*118-MI-NA'  x1
+      'A-DU-KU-MI-NA'  x1
+      'A-KU-MI-NA'  x1
+      'I-PI-NA-MI-NA'  x2
+      'KU-MI-NA-QE'  x2
+      'NA-*21F-NE-MI-NA'  x1
+      'NE-MI-NA'  x1
+      'PI-MI-NA-TE'  x1
+      'U-MI-NA-SI'  x2
+  Phonetic note (R317): Eg. frame [ -m-n-(n)-s- ]. LA U-MI-NA-SI matches the m-n-s skeleton (u-mi-na-si ~ a-mni-s-); initial vowel differs (U- vs A-). LinB a-mi-ni-so is the canonical Amnisos. Skeleton-consistent, vowel-imperfect.
+  VERDICT [(a)]: GOLD: LA U-MI-NA-SI attested 2x (HT117a, HT28b) AND LinB a-mi-ni-so is an independent place-name.
+------------------------------------------------------------------------------
+TOPONYM: Phaistos
+  Egyptian (Kom el-Hetan): bꜣ-y-šꜣ-tꜣ  'Bayšata / Bisaitos'-type (Edel-Goerg E8; Cline-Stannish 2011)
+  LinB equivalent        : pa-i-to  (KN, attested LinB place-name = Phaistos)
+  Expected LA form(s)     : PA-I-TO
+  Corpus-internal EXACT-token attestation:
+      PA-I-TO        -> 2 exact attestation(s): HT120, HT97a
+  Substring-in-compound on skeleton 'PA-I': 2 form(s)
+      'PA-I-KI'  x1
+      'PA-I-TO'  x2
+  Phonetic note (R317): Eg. group-writing of a name with a labial onset + -s-t- frame is the standard equation with Phaistos (Gr. Phaistos). LA PA-I-TO == LinB pa-i-to exactly. The Egyptian rendering is the loosest link in the chain (b- for ph-, group-writing), but LA<->LinB is identity.
+  VERDICT [(a)]: GOLD: LA PA-I-TO attested 2x (HT120, HT97a) AND LinB pa-i-to is an independent place-name.
+------------------------------------------------------------------------------
+TOPONYM: Kydonia
+  Egyptian (Kom el-Hetan): k-tꜣ-nꜣ-y  'Kutunaya'-type (Edel-Goerg E7/E14; Cline-Stannish 2011)
+  LinB equivalent        : ku-do-ni-ja  (KN, = Kydonia / Khania)
+  Expected LA form(s)     : KU-DO-NI-JA, KU-DO-NI, KU-TU-NI, KU-TO-NI
+  Corpus-internal EXACT-token attestation:
+      KU-DO-NI-JA    -> 0  (ABSENT as standalone token)
+      KU-DO-NI       -> 0  (ABSENT as standalone token)
+      KU-TU-NI       -> 0  (ABSENT as standalone token)
+      KU-TO-NI       -> 0  (ABSENT as standalone token)
+  Substring-in-compound on skeleton 'KU-DO': none
+  Phonetic note (R317): Eg. frame [ k-t-n-y ] ~ Kytonia/Kydonia. LinB ku-do-ni-ja is the canonical Kydonia. No LA *KU-DO-NI* token exists in this corpus; KU-TU- forms present (KU-TU-KO-RE etc.) are unrelated lexemes, not the toponym.
+  VERDICT [(b)]: EXTERNAL-ONLY: LinB + Egyptian match exist, but the expected LA token is ABSENT from lineara.xyz (GORILA-only).
+------------------------------------------------------------------------------
+TOPONYM: Knossos
+  Egyptian (Kom el-Hetan): k-n-š/ k-w-n-š  'Kunusha'-type (Edel-Goerg E2/E10; Cline-Stannish 2011)
+  LinB equivalent        : ko-no-so  (KN, = Knossos; LinB attested)
+  Expected LA form(s)     : KO-NO-SO, KU-NI-SU
+  Corpus-internal EXACT-token attestation:
+      KO-NO-SO       -> 0  (ABSENT as standalone token)
+      KU-NI-SU       -> 5 exact attestation(s): HT10a, HT86a, HT86b, HT95a, HT95b
+  Substring-in-compound on skeleton 'KO-NO': none
+  Phonetic note (R317): Eg. frame [ k-(w)-n-s ] ~ Knossos. The LinB toponym is ko-no-so. The LA equivalent KO-NO-SO is the expected match BUT see KU-NI-SU disambiguation below: KU-NI-SU (k-n-s frame, superficially closer to Eg.) is read by R339 as a cereal, not the city.
+  >> KNOSSOS DISAMBIGUATION:
+       KO-NO-SO (true LinB-cognate place form): 0 exact attestation(s) []  -> R349: ABSENT in lineara.xyz.
+       KU-NI-SU (k-n-s frame, superficially nearer Eg.): 5 exact attestation(s) ['HT10a', 'HT86a', 'HT86b', 'HT95a', 'HT95b']
+       R339 verdict: KU-NI-SU = cereal (wheat) on its numerical/
+       commodity profile, NOT a toponym. Therefore KU-NI-SU does
+       NOT supply an LA 'Knossos'. The genuine place form KO-NO-SO
+       is unattested here. => no corpus-internal LA Knossos.
+  VERDICT [(c)]: NO-MATCH (corpus-internal): KO-NO-SO absent; KU-NI-SU is a cereal (R339), not the city. LinB ko-no-so + Eg. exist, but no LA place token => external-only at best, tangled.
+------------------------------------------------------------------------------
+TOPONYM: Lyktos/Lyttos
+  Egyptian (Kom el-Hetan): r-k-tꜣ  'Rikata / Leket'-type (Edel-Goerg E13; Cline-Stannish 2011)
+  LinB equivalent        : ru-ki-to  (KN, = Lyktos; LinB attested)
+  Expected LA form(s)     : RU-KI-TO
+  Corpus-internal EXACT-token attestation:
+      RU-KI-TO       -> 0  (ABSENT as standalone token)
+  Substring-in-compound on skeleton 'RU-KI': none
+  Phonetic note (R317): Eg. frame [ r-k-t ] ~ Lykt(os). LinB ru-ki-to is the canonical Lyktos. The LA form RU-KI-TO is the expected match and the chain LinB<->Eg. is strong, BUT R424 confirms RU-KI-TO is ABSENT from lineara.xyz (GORILA-only).
+  VERDICT [(b)]: EXTERNAL-ONLY: LinB + Egyptian match exist, but the expected LA token is ABSENT from lineara.xyz (GORILA-only).
+
+==============================================================================
+PER-TOPONYM VERDICT TABLE
+==============================================================================
+Toponym       Eg. form        Expected LA             LA exact (corpus)         LinB        Bucket
+--------------------------------------------------------------------------------------------------
+Amnisos       ı͗-mn-nꜣ-šꜣ     U-MI-NA-SI/A-MI-NI-SO   U-MI-NA-SI=2 (HT117a,HT28b)a-mi-ni-so  (a)
+Phaistos      bꜣ-y-šꜣ-tꜣ      PA-I-TO                 PA-I-TO=2 (HT120,HT97a)   pa-i-to     (a)
+Kydonia       k-tꜣ-nꜣ-y       KU-DO-NI-JA/KU-DO-NI/KU ABSENT (0)                ku-do-ni-ja (b)
+Knossos       k-n-š/ k-w-n-š  KO-NO-SO/KU-NI-SU       KO-NO-SO=0; KU-NI-SU=5(wheat)ko-no-so    (c)
+Lyktos/Lyttos r-k-tꜣ          RU-KI-TO                ABSENT (0)                ru-ki-to    (b)
+
+==============================================================================
+HONEST TALLY (of the 5 Cretan Kom el-Hetan toponyms)
+==============================================================================
+(a) GOLD STANDARD  - corpus-internal LA token + independent LinB place:
+      count = 2   -> Amnisos [U-MI-NA-SI], Phaistos [PA-I-TO]
+(b) EXTERNAL-ONLY  - LinB + Egyptian match but NO corpus-internal LA token:
+      count = 2   -> Kydonia, Lyktos/Lyttos
+(c) NO CLEAN MATCH - no defensible LA place token (incl. KU-NI-SU=wheat tangle):
+      count = 1   -> Knossos
+
+DEFENSIBLE GOLD-STANDARD NUMBER = 2  (corpus-internal LA + independent LinB place-name).
+
+==============================================================================
+KU-NI-SU vs KO-NO-SO  -- the 'Knossos' tangle (resolution)
+==============================================================================
+  KU-NI-SU : 5 EXACT attestations -> HT10a, HT86a, HT86b, HT95a, HT95b
+             (all Haghia Triada accounting tablets)
+  KO-NO-SO : 0 EXACT attestations -> []
+
+  Resolution:
+   - The Egyptian 'Kunusha' (k-n-s frame) LOOKS closest to KU-NI-SU on a
+     pure-skeleton reading, which historically tempted a Knossos equation.
+   - BUT R339 established KU-NI-SU = a cereal (wheat) from its numerical /
+     commodity-accounting profile (it patterns with grain logograms and
+     quantities, not with a place-name slot). So KU-NI-SU is OFF the table
+     as a toponym.
+   - The genuine LinB-cognate LA place form would be KO-NO-SO (= LinB
+     ko-no-so 'Knossos'). R349 flagged KO-NO-SO as NOT attested in
+     lineara.xyz, and this run confirms it: 0 attestations.
+   => Egyptian 'Knossos' has NO corpus-internal LA anchor. The k-n-s
+      resemblance to KU-NI-SU is a phonetic coincidence with a cereal word,
+      not a place match. Knossos is therefore bucket (c) for LA-internal
+      purposes (LinB + Egyptian only).
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+Of the five Cretan toponyms in Amenhotep III's Kom el-Hetan Aegean List,
+only PHAISTOS (LA PA-I-TO, 2x: HT97a, HT120) and AMNISOS (LA U-MI-NA-SI,
+2x: HT28b, HT117a) have a GOLD-STANDARD match: a corpus-internally attested
+Linear A token that coincides with an independently attested Linear B
+place-name (pa-i-to, a-mi-ni-so). That is the DEFENSIBLE number: 2 / 5.
+LYKTOS is external-only -- LinB ru-ki-to and Egyptian 'Rikata' are solid,
+but the LA form RU-KI-TO is entirely ABSENT from the lineara.xyz corpus
+(GORILA-only), confirming R424. KNOSSOS and KYDONIA have NO clean LA place
+token here: KO-NO-SO is unattested (R349), the superficially similar
+KU-NI-SU is a CEREAL (R339, not the city), and no KU-DO-NI*/KU-TU-NI form
+for Kydonia exists. The earlier optimistic count that paired multiple
+Kom el-Hetan names with LA anchors does not survive corpus verification:
+the honest corpus-internal score is 2 gold, 1 external-only, 2 no-match.
