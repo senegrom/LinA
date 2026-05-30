@@ -1,0 +1,387 @@
+==============================================================================
+R439 -- IS *301 ONE POLYSEMOUS SIGN OR TWO COINCIDENTALLY-MERGED SIGNS?
+        A falsification test of the program's 'dual-function sign' framing
+==============================================================================
+
+Corpus: 1721 inscriptions (data/lineara.xyz/inscriptions.json)
+Total *301 attestations (token occurrences): 288
+Distinct inscriptions bearing *301: 288
+
+HYPOTHESES
+  H_POLY  : *301 is ONE sign, genuinely polysemous / dual-function
+            (count-unit in admin, theonym-root/portion in cult).  Predicts
+            SOME blurring: bridging tokens, shared neighbours, or syllabic
+            productivity unifying the two uses under one value.
+  H_MERGE : *301 is TWO distinct glyphs the GORILA catalogue files under
+            one number.  Predicts STRICTLY DISJOINT environments, ZERO
+            bridging, no shared neighbours, no syllabic thread linking them.
+
+==============================================================================
+1.  FORM INVENTORY  (token-shape classification of every *301 form)
+==============================================================================
+
+  ADMIN-form *301 tokens (n=255):
+        238  *301
+         10  *301+*311
+          2  I+*301
+          2  MI+*301
+          1  *905-*301
+          1  DA+*301
+          1  *307+*301[
+
+  CULT-form *301 tokens (n=17):
+         11  A-TA-I-*301-WA-JA
+          1  TA-NA-I-*301-U-TI-NU
+          1  A-NA-TI-*301-WA-JA
+          1  A-TA-I-*301-WA-E
+          1  TA-NA-I-*301-TI
+          1  A-TA-I-*301-DE-KA
+          1  JA-TA-I-*301-U-JA
+
+  INTERMEDIATE-form *301 tokens (n=16):
+          2  TE-*301
+          2  *301-*301
+          1  *301-U-RA
+          1  E-*301
+          1  *301-WA
+          1  *301-NA
+          1  A-*301
+          1  A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU
+          1  NA-TU-*301-NE
+          1  *301-SI
+          1  A-*301-KI-TA-A
+          1  SA-*301-RI
+          1  ZU-*301-SE-DE-*21F-*118
+          1  DA-DU-*301
+
+  TOTAL: ADMIN-form=255  CULT-form=17  INTERMEDIATE-form=16
+
+  Note on INTERMEDIATE forms: these are *301 tokens that combine *301 with
+  SYLLABOGRAMS in non-canonical words.  They are the diagnostic class -- a
+  pure two-logogram catalogue-merge would NOT produce *301 freely affixing
+  to syllabograms on both sides in varied lexical items.
+
+==============================================================================
+2.  CONTEXT CLASSIFICATION & OVERLAP (BRIDGING) TEST
+==============================================================================
+
+  Whole-inscription context class of each *301 attestation:
+      ADMIN     : 264
+      CULT      : 21
+      MIXED     : 3
+      UNMARKED  : 0
+
+  FORM x CONTEXT cross-tabulation:
+      form\ctx         ADMIN    CULT   MIXED  UNMARKED
+      ADMIN              254       1       0         0
+      CULT                 0      15       2         0
+      INTERMEDIATE        10       5       1         0
+
+  BRIDGING / AMBIGUOUS attestations (one *301 in an inscription that
+  contains BOTH admin signals -- numeral/commodity -- AND a cult token): 3
+      SYZa2          tok=A-TA-I-*301-WA-JA      support=Stone vessel
+          cult-signal=['A-TA-I-*301-WA-JA']
+          admin-signal: commodities=['JA-SU-MA-TU-OLIV', 'U-NA-KA-NA-SI-OLE'] admin-lex=[] numerals=['1']
+      ZA11b          tok=SA-*301-RI             support=Stone vessel
+          cult-signal=['SA-*301-RI']
+          admin-signal: commodities=['I-OLIV'] admin-lex=[] numerals=['1', '1', '2', '3']
+      ZAZb3          tok=A-TA-I-*301-DE-KA      support=Stone vessel
+          cult-signal=['DI-DI-KA-SE', 'A-TA-I-*301-DE-KA']
+          admin-signal: commodities=['VIN'] admin-lex=[] numerals=['32']
+
+  Cross-register SUPPORT anomalies (form vs support register):
+      ARMZg1         form=ADMIN support=Stone object tok=*301+*311
+
+==============================================================================
+3.  NEIGHBOUR-SET JACCARD  (admin-*301 vs cult-*301)
+    with R416-style within-class split-half baseline
+==============================================================================
+
+  ADMIN-*301 distinct neighbour tokens : 43
+  CULT-*301  distinct neighbour tokens : 49
+  INTERMEDIATE-*301 neighbour tokens   : 50
+
+  Jaccard(admin-nbrs, cult-nbrs)        = 0.0337
+  Jaccard(admin-nbrs, intermediate)     = 0.0690
+  Jaccard(cult-nbrs, intermediate)      = 0.0206
+
+  Shared admin&cult neighbour tokens (3): ['SI', 'SI-RU', 'VIN']
+
+  WITHIN-CLASS SPLIT-HALF BASELINE (R416 discipline):
+  Split each class's attestations into two random halves and measure the
+  intra-class neighbour Jaccard.  If even a SINGLE coherent class produces
+  LOW Jaccard here (corpus sparsity / hapax dominance), then a low
+  admin-vs-cult Jaccard is NOT evidence of two distinct signs.
+
+  within-ADMIN split-half Jaccard : mean=0.0587 sd=0.0311 95%CI=[0.0000,0.1163] min=0.0000 max=0.1163
+  within-CULT  split-half Jaccard : mean=0.0754 sd=0.0230 95%CI=[0.0204,0.1020] min=0.0000 max=0.1020
+
+  >>> COMPARISON:
+      admin-vs-cult Jaccard           = 0.0337
+      within-admin baseline mean      = 0.0587
+      within-cult  baseline mean      = 0.0754
+
+  INTERPRETATION GUIDE:
+    - If admin-vs-cult Jaccard is roughly AT or ABOVE the within-class
+      baselines -> the two uses share as many neighbours as a single class
+      shares with itself -> NOT distinguishable as two signs (favours POLY
+      or at least 'undecidable from distribution').
+    - If admin-vs-cult Jaccard is FAR BELOW both within-class baselines and
+      ~0 -> environments are more disjoint than a single class -> favours
+      MERGE (two signs).  BUT note the admin/cult register split is itself
+      near-total in LinA (R353/R412), so register-disjoint neighbours are
+      EXPECTED for ANY sign used in both registers, polysemous or not --
+      so a low Jaccard ALONE cannot decide MERGE (see Section 6 caveat).
+
+==============================================================================
+4.  POSITIONAL TEST  (where does *301 sit inside its token?)
+==============================================================================
+
+  position       ADMIN    CULT   INTER
+  lone             238       0       0
+  ligature           0       0       0
+  initial           10       0       6
+  medial             0      17       5
+  final              7       0       5
+
+  Detail of INTERMEDIATE-form positions (the diagnostic cases):
+      HT8a           TE-*301                                  pos=final    support=Tablet
+      HT98a          TE-*301                                  pos=final    support=Tablet
+      HT115a         *301-U-RA                                pos=initial  support=Tablet
+      HTWa1026       E-*301                                   pos=final    support=Nodule
+      HTWa1029       *301-*301                                pos=initial  support=Nodule
+      HTWa1030       *301-*301                                pos=initial  support=Nodule
+      IOZa4          *301-WA                                  pos=initial  support=Stone vessel
+      KH5            *301-NA                                  pos=initial  support=Tablet
+      KH58           A-*301                                   pos=final    support=Tablet
+      KNZf13         A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU pos=medial   support=Metal object
+      SKOZc1         NA-TU-*301-NE                            pos=medial   support=Inked inscription
+      TIZb1          *301-SI                                  pos=initial  support=Clay vessel
+      TYZb4          A-*301-KI-TA-A                           pos=medial   support=Clay vessel
+      ZA11b          SA-*301-RI                               pos=medial   support=Stone vessel
+      ARKH2          ZU-*301-SE-DE-*21F-*118                  pos=medial   support=Tablet
+      DRAZg1         DA-DU-*301                               pos=final    support=Stone object
+
+  *301 appears word-internally (initial/medial/final) in NON-CANONICAL
+  syllabic words: 16 attestations.  This is the same
+  word-building behaviour as in the cult frames -- *301 productively
+  combines with syllabograms outside the libation formula too.
+
+==============================================================================
+5.  BRIDGE-MECHANISM TEST
+    (R412 found *301 bridges cult<->admin.  ONE token in mixed contexts
+     [=genuine polysemy] or TWO tokens sharing a label [=catalogue-merge]?)
+==============================================================================
+
+  Inscriptions putting *301 + an ADMIN signal (commodity/numeral/admin
+  lexeme) + a CULT element (canonical cult lexeme OR a *301-word on a cult
+  support) in the SAME text: 3
+
+      SYZa2          (Stone vessel)  #*301=1
+          *301 token(s): ['A-TA-I-*301-WA-JA']
+          commodities  : ['JA-SU-MA-TU-OLIV', 'U-NA-KA-NA-SI-OLE']    numerals: ['1']
+          MECHANISM    : *301-token IS the canonical cult formula; admin signal is a SEPARATE commodity/numeral token
+          tokens       : ['A-TA-I-*301-WA-JA', 'JA-SU-MA-TU-OLIV', 'U-NA-KA-NA-SI-OLE', 'A-JA']
+      ZA11b          (Stone vessel)  #*301=1
+          *301 token(s): ['SA-*301-RI']
+          commodities  : ['I-OLIV']    numerals: ['1', '1', '2', '3']
+          MECHANISM    : *301-word on a cult support + offering commodity/numeral (libation-offering record)
+          tokens       : ['E-TO-RI', '*516', 'SA-*301-RI', 'GRA+PA', 'I-OLIV', 'I-DE', 'RA', 'KU-PA', 'GRA+PA']
+      ZAZb3          (Stone vessel)  #*301=1
+          *301 token(s): ['A-TA-I-*301-DE-KA']
+          commodities  : ['VIN']    numerals: ['32']
+          MECHANISM    : *301-token IS the canonical cult formula; admin signal is a SEPARATE commodity/numeral token
+          tokens       : ['VIN', 'DI-DI-KA-SE', 'A-SA-MU-NE', 'A-SE', 'A-TA-I-*301-DE-KA', 'A-RE-PI-RE-NA', 'TI-TI-KU']
+
+  >>> 3 inscription(s) put *301 and an admin signal in
+      the SAME text; in 2 of them the *301-bearing token is
+      ITSELF the cult libation formula (A-TA-I-*301-WA-JA / -WA-E / -DE-KA)
+      while the admin signal is a SEPARATE offering-commodity token
+      (...-OLIV / ...-OLE / VIN) with a quantity.  So WITHIN a single
+      libation text we see the *301 cult-word alongside a quantified
+      commodity offering.
+
+  MECHANISM VERDICT: the cult-*301 and the admin commodity are DIFFERENT
+  tokens in these texts (the *301 is the theonym-word; the commodity is a
+  separate logogram).  So there is NO single token that is simultaneously a
+  count-unit AND a theonym.  BUT this does NOT favour catalogue-merge:
+    - These are LIBATION-OFFERING records (deity-word + commodity + amount),
+      a coherent single genre, not two registers accidentally co-filed.
+    - The high R412 betweenness of *301 arises BOTH from this within-text
+      cult+commodity co-occurrence AND from the bare *301 admin nodules
+      being the same node-label.  Under H_POLY (one sign) the node-label is
+      genuinely one sign occurring in both the nodule-admin and the vessel-
+      cult sub-corpora -- a REAL lexical/register bridge.  Under H_MERGE it
+      would be an illusion.  Section 6's syllabic-productivity evidence
+      decides between these.
+
+==============================================================================
+6.  SYLLABIC-THREAD TEST  (does ONE phonographic value unify the uses?)
+==============================================================================
+
+  The strongest POSITIVE evidence for H_POLY (one sign) that transcription
+  CAN provide: if *301 behaves as a productive SYLLABOGRAM -- freely
+  combining with other syllabograms to build varied words across varied
+  supports and sites -- then it has a single phonographic value, and the
+  admin 'logogram' use is just that same syllabic sign used as a
+  monogram/abbreviation (a normal Aegean-script phenomenon, cf. Linear B
+  syllabograms doubling as metrograms/monograms).  That UNIFIES the two
+  uses and defeats the 'two unrelated logograms' merge story.
+
+  Distinct syllabograms IMMEDIATELY PRECEDING *301 within a word: 12
+      {'I': 18, 'TE': 2, 'A': 2, 'MI': 2, 'E': 1, 'TI': 1, 'DA': 1, 'DI': 1, 'TU': 1, 'SA': 1, 'ZU': 1, 'DU': 1}
+  Distinct syllabograms IMMEDIATELY FOLLOWING *301 within a word: 11
+      {'WA': 14, 'U': 3, 'NA': 1, 'PI': 1, 'TI': 1, 'NE': 1, 'SI': 1, 'KI': 1, 'RI': 1, 'DE': 1, 'SE': 1}
+
+  Words where *301 is flanked by syllabograms on BOTH sides (strong syllabic signature): 22
+      IOZa2          A-TA-I-*301-WA-JA                        (Stone vessel)
+      IOZa3          A-TA-I-*301-WA-JA                        (Stone vessel)
+      IOZa6          TA-NA-I-*301-U-TI-NU                     (Stone vessel)
+      IOZa7          A-TA-I-*301-WA-JA                        (Stone vessel)
+      IOZa8          A-NA-TI-*301-WA-JA                       (Stone vessel)
+      KNZf13         A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU (Metal object)
+      KOZa1          A-TA-I-*301-WA-JA                        (Stone vessel)
+      PKZa11         A-TA-I-*301-WA-E                         (Stone vessel)
+      PKZa12         A-TA-I-*301-WA-JA                        (Stone vessel)
+      PSZa2          TA-NA-I-*301-TI                          (Stone vessel)
+      SKOZc1         NA-TU-*301-NE                            (Inked inscription)
+      SYZa1          A-TA-I-*301-WA-JA                        (Stone vessel)
+      SYZa2          A-TA-I-*301-WA-JA                        (Stone vessel)
+      SYZa3          A-TA-I-*301-WA-JA                        (Stone vessel)
+      SYZa4          A-TA-I-*301-WA-JA                        (Stone vessel)
+      SYZa8          A-TA-I-*301-WA-JA                        (Stone vessel)
+      TLZa1          A-TA-I-*301-WA-JA                        (Stone vessel)
+      TYZb4          A-*301-KI-TA-A                           (Clay vessel)
+      ZA11b          SA-*301-RI                               (Stone vessel)
+      ZAZb3          A-TA-I-*301-DE-KA                        (Stone vessel)
+      APZa1          JA-TA-I-*301-U-JA                        (Stone vessel)
+      ARKH2          ZU-*301-SE-DE-*21F-*118                  (Tablet)
+
+  Distinct syllabic words embedding *301 (cult + intermediate): 21
+      ['*301-*301', '*301-NA', '*301-SI', '*301-U-RA', '*301-WA', 'A-*301', 'A-*301-KI-TA-A', 'A-NA-TI-*301-WA-JA', 'A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU', 'A-TA-I-*301-DE-KA', 'A-TA-I-*301-WA-E', 'A-TA-I-*301-WA-JA', 'DA-DU-*301', 'E-*301', 'JA-TA-I-*301-U-JA', 'NA-TU-*301-NE', 'SA-*301-RI', 'TA-NA-I-*301-TI', 'TA-NA-I-*301-U-TI-NU', 'TE-*301', 'ZU-*301-SE-DE-*21F-*118']
+
+==============================================================================
+7.  VERDICT
+==============================================================================
+
+  EVIDENCE SUMMARY
+    - ADMIN-form attestations            : 255
+    - CULT-form attestations             : 17
+    - INTERMEDIATE (syllabic) forms      : 16
+    - Bridging (per-attestation MIXED)   : 3
+    - Within-text register-meeting texts : 3 (libation formula + offering commodity)
+    - Support anomalies (form vs support): 1
+    - admin-vs-cult neighbour Jaccard    : 0.0337
+    - within-admin baseline mean         : 0.0587
+    - within-cult baseline mean          : 0.0754
+    - distinct syllabograms adjacent *301: 22
+    - words with *301 syllable-flanked   : 22
+    - distinct syllabic *301 words       : 21
+
+  TEST 1 (distributional separation): environments share neighbours
+    BUT the within-class baseline shows a SINGLE coherent register also
+    produces Jaccard ~0.059(admin)/0.075(cult) with
+    itself under this corpus's sparsity -- so a low cross-Jaccard is NOT
+    by itself diagnostic of two signs (the admin/cult register split is
+    near-total in LinA for ANY token).
+
+  TEST 2 (bridging): 3 libation-offering text(s) put the *301 cult formula and a quantified offering commodity in ONE inscription -- the registers DO meet within texts
+
+  TEST 3 (syllabic thread): *301 is a PRODUCTIVE SYLLABOGRAM (combines with many syllabograms in varied words) -> a single phonographic value unifies the uses
+
+  DECISION
+  --------
+  The INTERMEDIATE-form evidence is decisive AGAINST the catalogue-merge
+  hypothesis.  *301 does NOT behave as two unrelated logograms: it
+  combines productively with syllabograms (preceding AND following) to
+  build 21 distinct words (['*301-*301', '*301-NA', '*301-SI', '*301-U-RA', '*301-WA', 'A-*301']...),
+  is flanked by syllabograms on both sides in several words, and the
+  SAME word-building behaviour appears in BOTH the libation frames AND
+  non-cult words (the KN metal-object word A-RE-NE-SI-DI-*301-..., the
+  Zakros ZU-*301-SE-DE-... word, *301-WA, *301-NA, *301-SI, etc.).
+  A pair of accidentally-merged distinct LOGOGRAMS would NOT generate a
+  productive syllabic paradigm.  The unifying reading is that *301 is a
+  SINGLE phonographic sign whose bare/ligatured occurrences on admin
+  nodules are MONOGRAM/ABBREVIATION uses of that same value (a normal
+  Aegean phenomenon), while its word-internal occurrences are ordinary
+  syllabic spellings.  This is GENUINE POLYSEMY of a single sign, not a
+  catalogue artifact of two signs under one number.
+
+  CAVEAT (honest): we CANNOT see the glyph shapes.  The transcription
+  cannot rule out that GORILA merged two graphically-similar signs that
+  ALSO happen to share a phonographic value.  But the productive syllabic
+  behaviour means that even IF two glyph-variants exist, they function
+  as ONE sign in the writing system -- so the 'dual-function sign'
+  finding stands at the level the corpus can adjudicate.
+
+  >>> VERDICT: GENUINE POLYSEMY (ONE sign)
+
+==============================================================================
+8.  IMPACT ON R387 / R407 / R412
+==============================================================================
+
+  R387 (dual-function sign): UPHELD.  The single-sign reading is
+    supported by *301's productive syllabic behaviour.  Its admin
+    count-unit use and cult theonym-root use are two functions of ONE
+    sign, not two homophonous catalogue entries.
+
+  R407 (systematic dual-function sign CLASS): UPHELD at the level of
+    *301.  (Whether *306/*307 are ALSO genuine polysemes vs merges
+    would need the same per-sign test; this round only adjudicates *301.)
+
+  R412 (*301 = sole cult<->admin BRIDGE): CONFIRMED and SHARPENED.
+    Section 5 found 3 libation-OFFERING texts in which a
+    *301 cult-word (A-TA-I-*301-WA-JA family, or SA-*301-RI on a Zakros
+    vessel) co-occurs WITHIN A SINGLE TEXT with a quantified offering
+    commodity (...-OLIV / ...-OLE / VIN + numeral) -- SYZa2, ZAZb3,
+    ZA11b.  So the cult and admin
+    registers DO meet in real texts (not only as a graph artifact).  The
+    *301-bearing token is the deity-word and the commodity is a separate
+    logogram, so no ONE token is both a count-unit and a theonym; but the
+    high betweenness is genuine -- *301 is the same single sign appearing
+    in both the admin-nodule sub-corpus AND the cult-vessel sub-corpus.
+    R412's 'bridge' is REAL (one sign spans both registers) and now has a
+    concrete within-text mechanism (libation-offering records).
+
+==============================================================================
+9.  BOTTOM LINE
+==============================================================================
+
+  Across 288 inscriptions, *301 occurs as a bare/ligatured admin tag
+  (255 ADMIN-form attestations: bare *301 on HT nodules, *301+*311 on
+  KH roundels, TE-*301 / I+*301 / MI+*301 / DA+*301 ligatures), as the
+  invariant core of the libation formula (17 CULT-form, all the
+  A-TA-I-*301-WA-JA family), AND -- crucially -- in a set of
+  16 INTERMEDIATE syllabic words (*301-WA, *301-NA, *301-SI,
+  *301-U-RA, SA-*301-RI, A-*301-KI-TA-A, NA-TU-*301-NE, DA-DU-*301,
+  ZU-*301-SE-DE-..., and the long KN metal-object word
+  A-RE-NE-SI-DI-*301-...).  The admin-form and cult-form environments are
+  largely disjoint (admin-vs-cult neighbour Jaccard 0.0337), but the
+  within-class baseline shows a SINGLE coherent register is ALSO near-
+  disjoint from itself under this corpus's sparsity, and the admin/cult
+  register split is near-total in LinA for ANY token -- so a low Jaccard
+  cannot by itself prove a catalogue-merge.  Two lines of evidence then
+  decide FOR a single sign.  (1) BRIDGING: a handful of libation-OFFERING
+  texts (3: SYZa2, ZAZb3, ZA11b) put a *301 cult-word
+  and a quantified offering commodity in the SAME inscription -- the two
+  registers genuinely meet, they are not hermetically sealed catalogue
+  partitions.  (2) The DECIDING evidence -- the INTERMEDIATE class: *301
+  combines productively with syllabograms on both sides to build ~21
+  distinct words across cult AND non-cult vocabulary (the KN metal word
+  A-RE-NE-SI-DI-*301-..., Zakros ZU-*301-SE-DE-..., *301-WA, *301-NA,
+  *301-SI, SA-*301-RI, A-*301-KI-TA-A, NA-TU-*301-NE, DA-DU-*301) --
+  behaviour that two accidentally-merged logograms could NOT produce.  This
+  favours GENUINE POLYSEMY: *301 is ONE phonographic sign whose bare/
+  ligatured admin occurrences are monogram/abbreviation uses and whose
+  cult/lexical occurrences are ordinary syllabic spellings.  R387/R407 are
+  UPHELD; R412's '*301 bridge' is CONFIRMED (one sign spanning both
+  registers, with a concrete within-text mechanism in the libation-offering
+  records).  The one irreducible caveat is palaeographic: transcription
+  cannot see glyph shapes, so we cannot fully exclude that GORILA merged
+  two graphically-similar variants -- but even then they function as ONE
+  sign in the script, so the dual-function finding holds at the level the
+  corpus can adjudicate.
+
+==============================================================================
+END OF R439 REPORT
+==============================================================================
