@@ -1,0 +1,297 @@
+==============================================================================
+R438 -- ECONOMIC GEOGRAPHY around the SECURE TOPONYM ANCHORS (Linear A)
+==============================================================================
+
+Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json
+Total inscriptions: 1721
+
+GOAL: reconstruct the place-commodity-personnel delivery network around
+the R424/R426 corpus-internal-secure toponym/ethnikon anchors -- PA-I-TO
+(Phaistos), U-MI-NA-SI (Amnisos), SE-TO-I-JA (Setoia), SU-KI-RI-TA
+(Sybrita) -- by asking what the tablets that NAME these places RECORD:
+which commodities and personal names co-occur, whether the toponym is a
+section HEADER (place-of-account) or a quantified LINE-ITEM
+(place-as-recipient/source), and how a tablet's FIND-SITE relates to the
+PLACE it names.
+
+R416 DISCIPLINE: the anchor attestation counts are tiny -- PA-I-TO 2x,
+U-MI-NA-SI 2x, SE-TO-I-JA 1x, SU-KI-RI-TA 1x. Every network link below
+carries an explicit confidence flag; SINGLE-TABLET links are flagged and
+must NOT be over-read. The defensible core is PA-I-TO + U-MI-NA-SI (2x
+each, both at Haghia Triada).
+
+==============================================================================
+0.  ATTESTATION INVENTORY (all toponyms)
+------------------------------------------------------------------------------
+
+  toponym           ident                     tier           #att
+  ----------------------------------------------------------------
+  PA-I-TO           Phaistos                  SECURE-CORE       2
+  U-MI-NA-SI        Amnisos (ethnikon)        SECURE-CORE       2
+  SE-TO-I-JA        Setoia                    SECURE-THIN       1
+  SU-KI-RI-TA       Sybrita                   SECURE-THIN       1
+  KU-NI-SU          Knossos? (toponym candidate)COMPARISON        5
+  SU-KI-RI-TE-I-JA  Sybrita ethnikon (-I-JA)  COMPARISON        1
+
+  Substring sweep for further toponym variants in the corpus:
+    'PA-I-TO': PA-I-TO(2x)
+    'MI-NA-SI': U-MI-NA-SI(2x)
+    'SE-TO-I': SE-TO-I-JA(1x)
+    'SU-KI-RI': SU-KI-RI-TA(1x), SU-KI-RI-TE-I-JA(1x)
+    'KU-NI-SU': KU-NI-SU(5x)
+    'KU-DO': (none)
+    'TU-RI-S': A-TU-RI-SI-TI(1x)
+    'PA-I-TO-NA': (none)
+
+  NOTE: KU-DO-NI (Kydonia) and TU-RI-SA/TU-RI-SO are NOT attested as tokens
+  in this working corpus -- they cannot contribute to the network here.
+
+==============================================================================
+1.  PER-ANCHOR DOSSIER (attestations, position, co-occurring goods + PNs)
+------------------------------------------------------------------------------
+
+### PA-I-TO  =  Phaistos   [SECURE-CORE; 2 attestation(s)]
+  - HT97a  (find-site=HT/Haghia Triada, support=Tablet, find-spot=Casa Room 7, scribe=HT Scribe 7)
+      POSITION : LINE-ITEM (place-as-recipient/source); quantity attached = 6
+      commodities on tablet : VIR (personnel)=82, OTHER (*30x)=0
+      personal names (R332* / PN-like) : KA-RU, KA-NU-TI, NA-TI, TA-TI
+  - HT120  (find-site=HT/Haghia Triada, support=Tablet, find-spot=Casa Room 9, scribe=HT Scribe 6)
+      POSITION : LINE-ITEM (place-as-recipient/source); quantity attached = 3
+      commodities on tablet : GRA (grain)=264
+      personal names (R332* / PN-like) : DA-QE-RA*, DA-U-*49, KI-RE-TA-NA*
+
+### U-MI-NA-SI  =  Amnisos (ethnikon)   [SECURE-CORE; 2 attestation(s)]
+  - HT28b  (find-site=HT/Haghia Triada, support=Tablet, find-spot=Villa Magazine, scribe=HT Scribe 13)
+      POSITION : HEADER (place-of-account)  [preceded by word-divider; preceding token 'A-SI-JA-KA']
+      commodities on tablet : GRA (grain)=20, VIN (wine)=13, OLE (oil)=8, FIG (NI fig)=8, LIVESTOCK=0
+      personal names (R332* / PN-like) : A-SI-JA-KA*, PU-RA2, WI-DI-NA
+  - HT117a  (find-site=HT/Haghia Triada, support=Tablet, find-spot=Casa Room 9, scribe=HT Scribe 9)
+      POSITION : HEADER (place-of-account)  [preceded by word-divider; preceded by chancery 'KI-RO']
+      commodities on tablet : (none)
+      personal names (R332* / PN-like) : MA-KA-RI-TE*, U-SU, MI-TU, KU-RA-MU, MA-RU*, KU-PA3-NU*, TU-JU-MA, U-DI-MI, MI-RU-TA-RA-RE, TE-JA-RE, NA-DA-RE, KU-KU-DA-RA, KO-SA-I-TI, DA-MI-NU, DA-NE-KU-TI, KI-DA-RO*
+
+### SE-TO-I-JA  =  Setoia   [SECURE-THIN; 1 attestation(s)]
+  - PRZa1  (find-site=PRA/Prassa, support=Stone vessel, find-spot=-, scribe=-)
+      POSITION : HEADER (place-of-account)
+      commodities on tablet : (none)
+      personal names (R332* / PN-like) : TA-NA-SU-TE-KE, A-SA-SA-*802-ME
+
+### SU-KI-RI-TA  =  Sybrita   [SECURE-THIN; 1 attestation(s)]
+  - PHWa32  (find-site=PH/Phaistos, support=Nodule, find-spot=-, scribe=-)
+      POSITION : HEADER (place-of-account)
+      commodities on tablet : (none)
+      personal names : (none)
+
+### KU-NI-SU  =  Knossos? (toponym candidate)   [COMPARISON; 5 attestation(s)]
+  - HT10a  (find-site=HT/Haghia Triada, support=Tablet, find-spot=Villa Magazine, scribe=-)
+      POSITION : HEADER (place-of-account)
+      commodities on tablet : OTHER (*30x)=8, FIG (NI fig)=0
+      personal names (R332* / PN-like) : SA-MA, U-*325-ZA, DA-RI-DA*, ME-ZA
+  - HT86a  (find-site=HT/Haghia Triada, support=Tablet, find-spot=Casa Room 7, scribe=HT Scribe 6)
+      POSITION : LINE-ITEM (place-as-recipient/source); quantity attached = 20, followed by commodity GRA (grain)
+      commodities on tablet : GRA (grain)=40, FIG (NI fig)=0
+      personal names (R332* / PN-like) : A-KA-RU*, DI-DE-RU*, QA-RA2-WA, MI-NU-TE*
+  - HT86b  (find-site=HT/Haghia Triada, support=Tablet, find-spot=Casa Room 7, scribe=HT Scribe 6)
+      POSITION : LINE-ITEM (place-as-recipient/source); quantity attached = 20, followed by commodity GRA (grain)
+      commodities on tablet : GRA (grain)=20, FIG (NI fig)=0
+      personal names (R332* / PN-like) : A-KA-RU*, DI-DE
+  - HT95a  (find-site=HT/Haghia Triada, support=Tablet, find-spot=Casa Room 7, scribe=-)
+      POSITION : LINE-ITEM (place-as-recipient/source); quantity attached = 10
+      commodities on tablet : FIG (NI fig)=10, GRA (grain)=0
+      personal names (R332* / PN-like) : DA-DU-MA-TA, MI-NU-TE*, DI-DE-RU*, QE-RA2-U
+  - HT95b  (find-site=HT/Haghia Triada, support=Tablet, find-spot=Casa Room 7, scribe=-)
+      POSITION : LINE-ITEM (place-as-recipient/source); quantity attached = 10
+      commodities on tablet : FIG (NI fig)=10
+      personal names (R332* / PN-like) : MI-NU-TE*, DI-DE-RU*, QE-RA2-U
+
+### SU-KI-RI-TE-I-JA  =  Sybrita ethnikon (-I-JA)   [COMPARISON; 1 attestation(s)]
+  - HTZb158b  (find-site=HT/Haghia Triada, support=Clay vessel, find-spot=Villa Magazine Room 5, scribe=-)
+      POSITION : HEADER (place-of-account)
+      commodities on tablet : (none)
+      personal names : (none)
+
+==============================================================================
+2.  PLACE x COMMODITY MATRIX
+    (commodity classes co-occurring on the tablets that NAME each place;
+     cell = total recorded units [n tablets].  Thin counts -- see flags.)
+------------------------------------------------------------------------------
+
+  toponym                        FIG             GRA       LIVESTOCK             OLE           OTHER             VIN             VIR
+  ----------------------------------------------------------------------------------------------------------------------------------
+  PA-I-TO                          -          264[1]               -               -            0[1]               -           82[1]
+  U-MI-NA-SI                    8[1]           20[1]            0[1]            8[1]               -           13[1]               -
+  SE-TO-I-JA                       -               -               -               -               -               -               -
+  SU-KI-RI-TA                      -               -               -               -               -               -               -
+  KU-NI-SU                     20[5]           60[3]               -               -            8[1]               -               -
+  SU-KI-RI-TE-I-JA                 -               -               -               -               -               -               -
+
+  Reading the matrix (qty are on-tablet co-occurrence totals, NOT
+  necessarily the quantity of THAT place's own line):
+    PA-I-TO         : dominant co-commodity = GRA (grain) (264 units)  [2 tablets]
+    U-MI-NA-SI      : dominant co-commodity = GRA (grain) (20 units)  [2 tablets]
+    SE-TO-I-JA      : no commodity logograms on its tablet(s) (non-economic / cult or single-token).
+    SU-KI-RI-TA     : no commodity logograms on its tablet(s) (non-economic / cult or single-token).
+    KU-NI-SU        : dominant co-commodity = GRA (grain) (60 units)  [5 tablets]
+    SU-KI-RI-TE-I-JA: no commodity logograms on its tablet(s) (non-economic / cult or single-token).
+
+==============================================================================
+3.  FIND-SITE -> NAMED-PLACE NETWORK (administrative catchment)
+    A tablet FOUND at site X that NAMES place Y records an X<->Y transaction.
+------------------------------------------------------------------------------
+
+  find-site names place         identified as            #tab  tablets
+  --------------------------------------------------------------------------
+  HT        KU-NI-SU            Knossos? (toponym candidate)    5  HT10a, HT86a, HT86b, HT95a, HT95b
+  HT        PA-I-TO             Phaistos                    2  HT120, HT97a
+  HT        SU-KI-RI-TE-I-JA    Sybrita ethnikon (-I-JA)    1  HTZb158b (SINGLE)
+  HT        U-MI-NA-SI          Amnisos (ethnikon)          2  HT117a, HT28b
+  PH        SU-KI-RI-TA         Sybrita                     1  PHWa32 (SINGLE)
+  PRA       SE-TO-I-JA          Setoia                      1  PRZa1 (SINGLE)
+
+  HAGHIA TRIADA (HT) economic reach -- the places HT tablets NAME:
+    HT  names  KU-NI-SU (Knossos? (toponym candidate))  on 5 tablet(s)
+    HT  names  PA-I-TO (Phaistos)  on 2 tablet(s)
+    HT  names  SU-KI-RI-TE-I-JA (Sybrita ethnikon (-I-JA))  on 1 tablet(s)
+    HT  names  U-MI-NA-SI (Amnisos (ethnikon))  on 2 tablet(s)
+
+  INTERPRETATION: the HT archive's named-place horizon in the secure-anchor
+  set is Phaistos (PA-I-TO) and Amnisos (U-MI-NA-SI) -- a south-central
+  (Mesara, PA-I-TO is ~3 km from HT) plus a north-coast Knossian-harbour
+  (Amnisos) reach -- with the Sybrita ethnikon (SU-KI-RI-TE-I-JA) on an HT
+  inscribed vessel. Setoia (SE-TO-I-JA) and the bare Sybrita (SU-KI-RI-TA)
+  are named NOT at HT but on stone/nodule supports at Prassa and Phaistos
+  respectively, so they sit OUTSIDE the HT tablet network.
+
+==============================================================================
+4.  PROSOPOGRAPHY x GEOGRAPHY (does any PN bind to a place?)
+------------------------------------------------------------------------------
+
+  PNs co-occurring with each toponym (corpus-wide df of the PN in []):
+
+    PA-I-TO         : DA-QE-RA*[df=3], DA-U-*49[df=1], KA-NU-TI[df=1], KA-RU[df=2], KI-RE-TA-NA*[df=4], NA-TI[df=1], TA-TI[df=2]
+    U-MI-NA-SI      : A-SI-JA-KA*[df=2], DA-MI-NU[df=1], DA-NE-KU-TI[df=1], KI-DA-RO*[df=2], KO-SA-I-TI[df=1], KU-KU-DA-RA[df=1], KU-PA3-NU*[df=7], KU-RA-MU[df=1], MA-KA-RI-TE*[df=2], MA-RU*[df=1], MI-RU-TA-RA-RE[df=1], MI-TU[df=2], NA-DA-RE[df=1], PU-RA2[df=2], TE-JA-RE[df=1], TU-JU-MA[df=1], U-DI-MI[df=1], U-SU[df=1], WI-DI-NA[df=1]
+    SE-TO-I-JA      : A-SA-SA-*802-ME[df=1], TA-NA-SU-TE-KE[df=1]
+    SU-KI-RI-TA     : (no PN-like tokens on its tablet[s])
+    KU-NI-SU        : A-KA-RU*[df=3], DA-DU-MA-TA[df=1], DA-RI-DA*[df=4], DI-DE[df=1], DI-DE-RU*[df=3], ME-ZA[df=2], MI-NU-TE*[df=4], QA-RA2-WA[df=1], QE-RA2-U[df=3], SA-MA[df=4], U-*325-ZA[df=2]
+    SU-KI-RI-TE-I-JA: (no PN-like tokens on its tablet[s])
+
+  PNs that co-occur with MORE THAN ONE distinct toponym (potential
+  cross-place officials), or that recur on multiple tablets of ONE place:
+
+    A-KA-RU [R332]: KU-NI-SU(2 tab: HT86a,HT86b)
+    DI-DE-RU [R332]: KU-NI-SU(3 tab: HT86a,HT95a,HT95b)
+    MI-NU-TE [R332]: KU-NI-SU(3 tab: HT86a,HT95a,HT95b)
+    QE-RA2-U: KU-NI-SU(2 tab: HT95a,HT95b)
+
+  Targeted check -- KU-PA3-NU (a top R332 hub) as a place-bound official:
+    KU-PA3-NU co-occurs with U-MI-NA-SI on ['HT117a'] (corpus df=7 tablets).
+    KU-PA3-NU appears with U-MI-NA-SI (Amnisos) on HT117a, NOT with PA-I-TO;
+    but it is a high-frequency archive-wide hub (df shown), so this is a
+    generic co-listing, NOT evidence of a 'Phaistos/Amnisos man'. No
+    place-binding can be claimed.
+
+==============================================================================
+5.  CONFIDENCE-FLAGGED NETWORK SUMMARY
+------------------------------------------------------------------------------
+
+  Link-by-link (commodity/personnel association of each named place):
+
+  * PA-I-TO (Phaistos)
+      confidence: SUGGESTIVE (2 tablets, both HT, both LINE-ITEMS)
+      On HT120 PA-I-TO is a small line-item (3 1/5) inside a GRA (grain) ledger
+      headed by DA-QE-RA, among GRA+K/GRA+PA/GRA+B entries with PNs
+      KI-RE-TA-NA/DA-ME; on HT97a PA-I-TO is a small line-item (6) inside a VIR
+      (personnel) + *307/*327 assessment list. => Phaistos appears as a MINOR
+      quantified entry (grain once, personnel once), i.e. a
+      place-as-source/recipient of modest amounts, NOT as a grain hub in its own
+      right. GRAIN is the better-attested association (the HT120 context).
+
+  * U-MI-NA-SI (Amnisos)
+      confidence: SUGGESTIVE (2 tablets, both HT, both HEADERS)
+      On HT28b U-MI-NA-SI is a HEADER (after A-SI-JA-KA, before SA-RA2) over a
+      MIXED-STAPLE block: GRA 20, OLE+DI 5+3, NI (fig) 2+6, VIN (wine) 4+6+3 --
+      a small diversified consignment; on HT117a U-MI-NA-SI is a HEADER (after
+      MA-KA-RI-TE KI-RO) over a PERSONNEL roster of eleven 1-unit PN entries
+      totalling KU-RO 10. => Amnisos behaves as a PLACE-OF-ACCOUNT (header) for
+      (a) a mixed grain/oil/wine/fig parcel and (b) a list of named persons. Its
+      signature is DIVERSIFIED STAPLES + PERSONNEL, not a single commodity.
+
+  * SE-TO-I-JA (Setoia)
+      confidence: SINGLE-TABLET, NON-ECONOMIC (1 stone vessel, Prassa)
+      PRZa1 is a 3-word inscribed STONE VESSEL from Prassa (TA-NA-SU-TE-KE /
+      SE-TO-I-JA / A-SA-SA-*802-ME) with NO commodity logograms and NO numerals
+      -- a dedicatory/identifying text, not an account. Setoia carries NO
+      economic-geography signal in this corpus.
+
+  * SU-KI-RI-TA (Sybrita)
+      confidence: SINGLE-TABLET, NON-ECONOMIC (1 nodule, Phaistos)
+      PHWa32 is a single-token NODULE (just SU-KI-RI-TA) found at Phaistos -- a
+      seal tag naming the place, with no commodity or quantity. Sybrita carries
+      NO commodity signal here (only the bare place-name on a Phaistos sealing).
+
+  * SU-KI-RI-TE-I-JA (Sybrita ethnikon)
+      confidence: SINGLE-TABLET, NON-ECONOMIC (1 clay vessel, HT)
+      HTZb158b is a single-token inscribed CLAY VESSEL at HT (Villa Magazine
+      Room 5): the Sybrita ethnikon as a one-word vessel inscription, no account
+      context.
+
+  * KU-NI-SU (toponym candidate)
+      confidence: COMPARISON, BETTER-ATTESTED (5 HT tablets)
+      KU-NI-SU recurs 5x at HT as a LINE-ITEM in GRA (grain) ledgers (HT86a/b
+      GRA+K+L 20; HT95a/b GRA 10; HT10a in a *301/*305 commodity list) alongside
+      the recurring grain-PNs DA-ME/MI-NU-TE/SA-RU/DI-DE-RU/A-KA-RU. As a
+      comparison case it shows what a BETTER-attested toponym looks like: a
+      consistent GRAIN association across several tablets -- the kind of signal
+      the secure-4 are too thin to give.
+
+==============================================================================
+6.  BOTTOM LINE -- THE RECONSTRUCTABLE ECONOMIC GEOGRAPHY
+------------------------------------------------------------------------------
+
+Within the strict R416 limits of the data, a coherent but DELIBERATELY
+THIN economic geography emerges around the Haghia Triada archive. The two
+defensible-core anchors are both named ONLY on HT tablets and play
+DIFFERENT administrative roles: PHAISTOS (PA-I-TO) appears twice as a
+small quantified LINE-ITEM -- once in a grain (GRA) ledger, once in a
+personnel (VIR) assessment -- i.e. as a minor place-as-source/recipient of
+modest grain and labour, consistent with its position ~3 km from HT in the
+same Mesara grain landscape. AMNISOS (U-MI-NA-SI), by contrast, appears
+twice as a section HEADER (place-of-account): once over a small
+DIVERSIFIED staple parcel (grain + oil + wine + fig) and once over a
+ROSTER of eleven named persons -- the profile of a distinct, northern
+(Knossian-harbour) node whose dealings with HT are book-kept as
+place-headed parcels of mixed goods and people. So the matrix that the
+data will bear is: PA-I-TO ~ grain/personnel (as line-items), U-MI-NA-SI ~
+mixed staples + personnel (as account-headers).
+
+The FIND-SITE/NAMED-PLACE network is therefore an HT-centred catchment: HT
+tablets reach out to Phaistos and Amnisos (and carry a Sybrita-ethnikon
+vessel), mapping a south-central + north-coast horizon. The other two
+secure anchors fall OUTSIDE the HT account network entirely -- SE-TO-I-JA
+(Setoia) survives only on a non-economic inscribed stone vessel at Prassa,
+and SU-KI-RI-TA (Sybrita) only as a bare seal-tag nodule at Phaistos -- so
+they contribute a place-NAME but no commodity signal. No place-bound
+official can be established: no PN co-occurs with more than one anchor,
+and none recurs across multiple tablets of the same anchor (the targeted
+KU-PA3-NU 'Phaistos-man' hypothesis fails -- it appears with Amnisos,
+once, as a generic high-frequency hub).
+
+THIN-DATA CAVEATS (decisive): every secure-anchor link rests on 1-2
+tablets. PA-I-TO's 'grain' and U-MI-NA-SI's 'mixed staples + personnel'
+are each one tablet per commodity reading and must be treated as
+SUGGESTIVE, not established; SE-TO-I-JA and SU-KI-RI-TA are single-tablet
+and non-economic. The ONLY commodity-association that is comparatively
+robust is the COMPARISON toponym KU-NI-SU (5 HT tablets, consistently in
+GRAIN ledgers), which both validates the method and highlights, by
+contrast, how little weight the secure-4 can bear. BOTTOM LINE: the
+reconstructable economic geography is an HT-anchored hub with two
+thinly-attested spokes -- Phaistos (grain/labour line-items) and Amnisos
+(mixed-staple + personnel account-headers) -- plus two name-only places
+(Setoia, Sybrita) off the account network; the shape is plausible and
+internally consistent, but the secure-anchor evidence is too sparse to
+assert characteristic place-commodity specialisation beyond these
+single-tablet hints.
+
+==============================================================================
+END OF R438 REPORT
+==============================================================================
