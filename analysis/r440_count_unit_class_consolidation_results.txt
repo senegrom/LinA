@@ -1,0 +1,399 @@
+==============================================================================
+R440 -- CONSOLIDATION OF THE COUNT-UNIT *NNN DUAL-FUNCTION SIGN CLASS
+==============================================================================
+
+Corpus: 1721 inscriptions (lineara.xyz inscriptions.json)
+Distinct *NNN signs in corpus: 132
+Count-unit candidates tested (named + any *NNN standalone-near-numeral or
+  >=2 standalone): 48
+
+CLASS DEFINITION / MEMBERSHIP CRITERION
+  A *NNN sign is a CONFIRMED count-unit-dual-function member iff:
+    (a) STANDALONE count-unit uses (tok=='*NNN' + adjacent numeral) >= 2, AND
+    (b) WORD-BUILDING uses (syllabic hyphen-word OR '+' ligature)      >= 2.
+  PURE-COUNT-UNIT = meets (a) not (b)  [commodity/measure logogram].
+  WORD-SIGN       = meets (b) not (a)  [lexical sign that only grazes numerals].
+  Numeral guard (R439): U+1076B damage marker EXCLUDED; subscript-bearing
+  syllabograms (PA3, SA-RA2) are NOT numerals (Latin-letter tokens never are).
+
+==============================================================================
+1.  DUAL-FUNCTION PROFILE  (every count-unit candidate)
+==============================================================================
+
+sign    #ins   SA SA+num SYLwd  LIG   WB cmdH  adm cult  class            str
+------------------------------------------------------------------------------
+*304      38   25     24     1   15   16    1   38    0  CONFIRMED        16
+*305      19   12      9     8    0    8    0   18    1  CONFIRMED        8
+*301     288  238      6    31   16   47    0  264   23  CONFIRMED        6
+*306      21    7      5    11    3   14    0   19    2  CONFIRMED        5
+*312       9    4      4     4    1    5    0    9    0  CONFIRMED        4
+*118      24    3      3    17    1   18    0   20    4  CONFIRMED        3
+*316       5    4      3     0    2    2    0    5    0  CONFIRMED        2
+*188      28    9      2     6   15   21    0   27    1  CONFIRMED        2
+*86       23    4      2     8   11   19    0   22    1  CONFIRMED        2
+*21F      22    4      2    15    0   15    0   21    1  CONFIRMED        2
+*307      15    6      2     1    7    8    1   14    1  CONFIRMED        2
+*309       1    2      2     4    0    4    0    1    0  CONFIRMED        2
+*317       4    2      2     1    1    2    0    4    0  CONFIRMED        2
+*22F      11   14     11     1    0    1    0    7    4  PURE-COUNT-UNIT  1
+*308      10   12      9     1    0    1    0    9    0  PURE-COUNT-UNIT  1
+*21M       6    8      6     0    0    0    0    6    0  PURE-COUNT-UNIT  0
+*23M       6    7      6     0    0    0    0    6    0  PURE-COUNT-UNIT  0
+*904       3    5      5     1    0    1    0    1    2  PURE-COUNT-UNIT  1
+*131B      4    4      4     0    0    0    0    3    1  PURE-COUNT-UNIT  0
+*131C      5    6      3     0    0    0    0    5    0  PURE-COUNT-UNIT  0
+*22M       2    3      3     1    0    1    0    1    1  PURE-COUNT-UNIT  1
+*327       2    2      2     1    0    1    0    2    0  PURE-COUNT-UNIT  1
+*659       2    2      2     0    0    0    0    2    0  PURE-COUNT-UNIT  0
+*171       2    2      2     0    0    0    0    1    1  PURE-COUNT-UNIT  0
+*334       2    2      2     0    0    0    0    2    0  PURE-COUNT-UNIT  0
+*311      10    0      0     0   10   10    0    9    1  WORD-SIGN        0
+*310      10    1      1     9    0    9    0    9    0  WORD-SIGN        1
+*47        9    2      0     6    1    7    0    7    1  WORD-SIGN        0
+*815       1    1      1     3    0    3    0    1    0  WORD-SIGN        1
+*164      15   13      0     2    0    2    0   14    1  WORD-SIGN        0
+*516      10    9      1     1    0    1    0    9    1  MARGINAL         1
+*318       5    3      0     0    1    1    0    5    0  MARGINAL         0
+*560       4    3      0     1    0    1    0    4    0  MARGINAL         0
+*322       4    3      0     1    0    1    0    4    0  MARGINAL         0
+*82        3    2      0     1    0    1    0    2    1  MARGINAL         0
+*326       3    3      0     0    0    0    0    3    0  MARGINAL         0
+*336       2    2      1     0    0    0    0    2    0  MARGINAL         0
+*335       2    2      1     0    0    0    0    2    0  MARGINAL         0
+*370       2    2      1     0    0    0    0    2    0  MARGINAL         0
+*338       2    2      0     0    0    0    0    2    0  MARGINAL         0
+*339       2    1      1     0    1    1    0    2    0  MARGINAL         1
+*332       1    1      1     0    0    0    0    1    0  MARGINAL         0
+*801       1    1      1     0    0    0    0    1    0  MARGINAL         0
+*648       1    1      1     0    0    0    0    1    0  MARGINAL         0
+*557       1    1      1     0    0    0    0    1    0  MARGINAL         0
+*556       1    1      1     0    0    0    0    1    0  MARGINAL         0
+*343       1    1      1     0    0    0    0    1    0  MARGINAL         0
+*315       1    1      1     0    0    0    0    1    0  MARGINAL         0
+
+  Legend: SA=standalone, SA+num=standalone+adjacent numeral (count-unit),
+  SYLwd=syllabic hyphen-word, LIG='+' ligature, WB=word-building (SYLwd+LIG),
+  cmdH=commodity-host token, adm/cult=distinct admin/cult inscriptions, str=min(SA+num,WB).
+
+==============================================================================
+2.  CONFIRMED CLASS ROSTER  (both criteria met; ranked by strength)
+==============================================================================
+
+Confirmed members: 13
+
+  *304    strength=16  [SA+num=24, WB=16 (SYL 1 + LIG 15)]  LinA-innov(*300+)
+        count-unit ex : [('HT12', '5'), ('HT14', '9'), ('HT14', '6'), ('HT18', '3'), ('HT21', '7')]
+        word-build ex : [('PH14a', 'JA-*304')]
+        ligature ex   : [('HT33', '*401+*304'), ('HT82', '*304+[ ]'), ('HT100', '*304+PA'), ('HT127a', '*304+PA-DA-*47-KU'), ('HTWa1020', '*304+PA-KU-PA'), ('HTWa1021bis', '*304+PA-CYP+D')]
+
+  *305    strength=8  [SA+num=9, WB=8 (SYL 8 + LIG 0)]  LinA-innov(*300+)
+        count-unit ex : [('HT33', '90'), ('HT45a', '2'), ('HT45a', '2'), ('HT45b', '7'), ('HT57b', '8')]
+        word-build ex : [('HT9b', 'KA-*305'), ('HT10a', '*305-RU'), ('HT27a', 'KU-*305'), ('HT146', 'RI-*305'), ('KH7a', 'SE-*305')]
+        cult ctx      : [('PHZb48', 'Clay vessel')]
+
+  *301    strength=6  [SA+num=6, WB=47 (SYL 31 + LIG 16)]  LinA-innov(*300+)
+        count-unit ex : [('HT10a', '6'), ('HT55a', '1'), ('HT110b', '³⁄4'), ('HT127b', '11'), ('KH11', '1')]
+        word-build ex : [('HT8a', 'TE-*301'), ('HT98a', 'TE-*301'), ('HT115a', '*301-U-RA'), ('HTWa1026', 'E-*301'), ('IOZa2', 'A-TA-I-*301-WA-JA')]
+        ligature ex   : [('HTWa1022', 'I+*301'), ('KH18', 'DA+*301'), ('KH42', '*307+*301['), ('KHWc2046', '*301+*311'), ('KHWc2047', '*301+*311'), ('KHWc2048', '*301+*311')]
+        cult ctx      : [('IOZa2', 'Stone vessel'), ('IOZa3', 'Stone vessel'), ('IOZa4', 'Stone vessel'), ('IOZa6', 'Stone vessel'), ('IOZa7', 'Stone vessel')]
+
+  *306    strength=5  [SA+num=5, WB=14 (SYL 11 + LIG 3)]  LinA-innov(*300+)
+        count-unit ex : [('KH4', '4'), ('KH6', '1'), ('KH11', '4'), ('KH11', '1'), ('KH87', '¹⁄2')]
+        word-build ex : [('HT4', '*306-TI-KA-A-RE'), ('HT9a', '*306-TU'), ('HT9b', '*306-TU'), ('HT115b', '*306-TU-JA'), ('HT119', '*306-TU')]
+        ligature ex   : [('HT115b', '*306+MI'), ('KH2', '*306-CYP+E'), ('KH19', '*306-VIR+*307')]
+        cult ctx      : [('ARKHZc8', 'Inked inscription'), ('FOZc1', 'Inked inscription')]
+
+  *312    strength=4  [SA+num=4, WB=5 (SYL 4 + LIG 1)]  LinA-innov(*300+)
+        count-unit ex : [('HT49a', '1'), ('HT123+124b', '1'), ('KH8', '1'), ('ARKH3a', '2')]
+        word-build ex : [('HT10b', '*312-TA'), ('HT26a', '*312-TE-TE'), ('HT78', 'MU-*312'), ('ZA6b', '*312-TA2')]
+        ligature ex   : [('HT38', 'TELA+*312')]
+
+  *118    strength=3  [SA+num=3, WB=18 (SYL 17 + LIG 1)]  shared-syllabary(*NN)
+        count-unit ex : [('HT12', '5'), ('HT24b', '1'), ('KN2', '3')]
+        word-build ex : [('HT13', 'DA-SI-*118'), ('HT44a', 'I-QA-*118'), ('HT70', 'QA-*118-SA'), ('HT85a', 'DA-SI-*118'), ('HT96b', 'QA-*118-RA-RE')]
+        ligature ex   : [('HT24b', 'SI+ME-KI-*118')]
+        cult ctx      : [('KNZa19', 'Stone vessel'), ('SIZg1', 'Stone object'), ('ZA14', 'Stone vessel'), ('ZA21a', 'Stone vessel')]
+
+  *316    strength=2  [SA+num=3, WB=2 (SYL 0 + LIG 2)]  LinA-innov(*300+)
+        count-unit ex : [('KH91', '1'), ('PH1a', '1'), ('PH8b', '1')]
+        word-build ex : []
+        ligature ex   : [('KHWa1001', '*316+KI'), ('KHWa1002', '*316+KI')]
+
+  *188    strength=2  [SA+num=2, WB=21 (SYL 6 + LIG 15)]  shared-syllabary(*NN)
+        count-unit ex : [('HT103', '13'), ('HT123+124b', '1')]
+        word-build ex : [('HT8b', 'SU-PU2-*188'), ('HT8b', 'PA3-*188'), ('HT123+124b', '*188-DU'), ('HTWa1021', '*188-DU'), ('HTWeWc3020', '*188-DU')]
+        ligature ex   : [('HT8b', "*86+'*188'"), ('HT16', '*188+KU'), ('HT20', '*188+KU'), ('KHWc2056', '*337+*188'), ('KHWc2057', '*337+*188'), ('KHWc2058', '*86+*188')]
+        cult ctx      : [('PSIZa1', 'Stone vessel')]
+
+  *86     strength=2  [SA+num=2, WB=19 (SYL 8 + LIG 11)]  shared-syllabary(*NN)
+        count-unit ex : [('HT27a', '51'), ('HT94a', '20')]
+        word-build ex : [('HT11b', '*86-KA'), ('HT140', '*86-SI-NI'), ('HT140', '*86-SI-*118-KA'), ('KHWa1013', '*86-RO'), ('KHWa1014', '*86-RO')]
+        ligature ex   : [('HT8b', "*86+'*188'"), ('KHWc2058', '*86+*188'), ('KHWc2092', '*86+*188'), ('KHWc2091', '*86+*188'), ('KHWc2059', '*86+*188'), ('KHWc2060', '*86+*188')]
+        cult ctx      : [('MILZb4', 'Clay vessel')]
+
+  *21F    strength=2  [SA+num=2, WB=15 (SYL 15 + LIG 0)]  shared-syllabary(*NN)
+        count-unit ex : [('PH(?)31a', '3'), ('PH(?)31b', '1')]
+        word-build ex : [('HT7b', '*21F-TU-NE'), ('HT23a', '*21F-RI-TU-QA'), ('HT26a', 'U-NU-*21F'), ('HT28a', 'JA-*21F'), ('HT28b', 'JA-*21F')]
+        cult ctx      : [('ZA14', 'Stone vessel')]
+
+  *307    strength=2  [SA+num=2, WB=8 (SYL 1 + LIG 7)]  LinA-innov(*300+)
+        count-unit ex : [('HT127b', '156'), ('PEZg5', '1')]
+        word-build ex : [('PKZa8', 'JA-DI-KI-TE-TE-*307-PU2-RE')]
+        ligature ex   : [('HT36', '*307+*387-GRA+QE'), ('HT85a', '*307+*387'), ('HT97a', '*307+*387'), ('KH9', 'VIR+*307'), ('KH14', 'VIR+*307'), ('KH19', '*306-VIR+*307')]
+        cult ctx      : [('PKZa8', 'Stone vessel')]
+
+  *309    strength=2  [SA+num=2, WB=4 (SYL 4 + LIG 0)]  LinA-innov(*300+)
+        count-unit ex : [('TY2', '290'), ('TY2', '6')]
+        word-build ex : [('TY2', '*309-DA-PU'), ('TY2', '*309-JU-KI'), ('TY2', '*309-RI-JU'), ('TY2', '*309-RI-WA-JU')]
+
+  *317    strength=2  [SA+num=2, WB=2 (SYL 1 + LIG 1)]  LinA-innov(*300+)
+        count-unit ex : [('ARKH3a', '2'), ('ARKH3a', '2')]
+        word-build ex : [('PH9a', '*317-QE-*353')]
+        ligature ex   : [('HT89', 'JU+*317+QE')]
+
+Known-member confirmation (R387/R390/R407/R435):
+  *301: SA+num=6 WB=47 -> CONFIRMED
+  *306: SA+num=5 WB=14 -> CONFIRMED
+  *307: SA+num=2 WB=8 -> CONFIRMED
+  *310: SA+num=1 WB=9 -> WORD-SIGN
+
+==============================================================================
+3.  R414-FLAGGED CANDIDATES -- PASS vs FAIL
+==============================================================================
+
+R414 flagged *304/*305/*312/*118/*22F/*21F/*188/*86 (+*301/*306/*307).
+Re-tested against the strict both-criteria definition:
+
+  *301   : SA+num= 6 WB=47 (SYL 31, LIG 16, cmdH 0) -> CONFIRMED member
+  *304   : SA+num=24 WB=16 (SYL 1, LIG 15, cmdH 1) -> CONFIRMED member
+  *305   : SA+num= 9 WB= 8 (SYL 8, LIG 0, cmdH 0) -> CONFIRMED member
+  *306   : SA+num= 5 WB=14 (SYL 11, LIG 3, cmdH 0) -> CONFIRMED member
+  *307   : SA+num= 2 WB= 8 (SYL 1, LIG 7, cmdH 1) -> CONFIRMED member
+  *312   : SA+num= 4 WB= 5 (SYL 4, LIG 1, cmdH 0) -> CONFIRMED member
+  *118   : SA+num= 3 WB=18 (SYL 17, LIG 1, cmdH 0) -> CONFIRMED member
+  *22F   : SA+num=11 WB= 1 (SYL 1, LIG 0, cmdH 0) -> FAILS (b): pure count-unit / commodity logogram
+  *21F   : SA+num= 2 WB=15 (SYL 15, LIG 0, cmdH 0) -> CONFIRMED member
+  *188   : SA+num= 2 WB=21 (SYL 6, LIG 15, cmdH 0) -> CONFIRMED member
+  *86    : SA+num= 2 WB=19 (SYL 8, LIG 11, cmdH 0) -> CONFIRMED member
+
+Note: *304 and *22F are the clearest PURE count-units -- high numeral
+adjacency, (almost) no syllabic word-building.  *304's non-standalone uses
+are commodity ligatures (*304+PA, *304+PA-CYP+D), not phonetic words.
+
+==============================================================================
+4.  SHARED-PROPERTY MATRIX  (confirmed members)
+==============================================================================
+
+Properties:
+  INNOV = LinA innovation (number >=300; no CH ancestor, no LinB descendant,
+          per R387/R390/R407).  *NN signs (<300) are inherited shared-
+          syllabary stock WITH CH ancestry / LinB continuation.
+  LIG   = ligature-forming (appears in >=1 distinct '+' ligature, R428).
+  ADMIN%= fraction of register-marked attestations that are ADMIN context.
+
+sign     INNOV #lig  LIG admin cult ADMIN% register-lean 
+----------------------------------------------------------------------
+*304       YES    8  YES    38    0   1.00 ADMIN-only    
+*305       YES    0   no    18    1   0.95 admin-dom     
+*301       YES    5  YES   264   23   0.92 admin-dom     
+*306       YES    3  YES    19    2   0.90 admin-dom     
+*312       YES    1  YES     9    0   1.00 ADMIN-only    
+*118        no    1  YES    20    4   0.83 admin-dom     
+*316       YES    1  YES     5    0   1.00 ADMIN-only    
+*188        no    4  YES    27    1   0.96 admin-dom     
+*86         no    2  YES    22    1   0.96 admin-dom     
+*21F        no    0   no    21    1   0.95 admin-dom     
+*307       YES    5  YES    14    1   0.93 admin-dom     
+*309       YES    0   no     1    0   1.00 ADMIN-only    
+*317       YES    1  YES     4    0   1.00 ADMIN-only    
+
+Aggregate over confirmed members:
+  LinA innovations (*300+):        9/13
+  inherited shared-syllabary(*NN): 4/13
+  ligature-forming:                10/13
+  admin-only (no cult attest):     5/13
+
+INTERPRETATION: 'no CH ancestor' is NOT a class-wide shared property -- it
+splits the class.  The *300-series core (*301/*305/*306/*309/*312) are LinA
+innovations; the *NN members (*86/*118/*188/*21F) are inherited stock.  What
+IS shared: (i) the dual capacity (count-unit + word-building) BY DEFINITION,
+(ii) near-universal ligature participation, (iii) an admin-context centre of
+gravity (the count-unit role lives on HT/KH ledgers).  So the class is
+defined FUNCTIONALLY (dual role + ligature + admin anchor), not by a shared
+graphic origin.
+
+==============================================================================
+5.  LIGATURE GRAMMAR  (R428 follow-up: heads vs adjuncts; stacking)
+==============================================================================
+
+All '+' ligatures involving a count-unit-class sign (base / adjunct / prefix):
+token                      n  head            adjuncts        prefix
+--------------------------------------------------------------------------
+*301+*311                 10  *301            *311            -
+*86+*188                   8  *86             *188            -
+*86+'*188'                 3  *86             *188            -
+*304+[ ]                   3  *304            -               -
+*304+PA                    3  *304            PA              -
+*304+PA-CYP+D              3  *304            PA+D            -
+*188+KU                    2  *188            KU              -
+*401+*304                  2  *401            *304            -
+*307+*387                  2  *307            *387            -
+I+*301                     2  I               *301            -
+VIR+*307                   2  VIR             *307            -
+*316+KI                    2  *316            KI              -
+*337+*188                  2  *337            *188            -
+MI+*301                    2  MI              *301            -
+*307+*387-GRA+QE           1  *307            *387+QE         -
+TELA+*312                  1  TELA            *312            -
+JU+*317+QE                 1  JU              *317+QE         -
+*306+MI                    1  *306            MI              -
+*304+PA-DA-*47-KU          1  *304            PA              -
+*304+PA-KU-PA              1  *304            PA              -
+*306-CYP+E                 1  CYP             E               *306
+DA+*301                    1  DA              *301            -
+*306-VIR+*307              1  VIR             *307            *306
+*307+*301[                 1  *307            *301            -
+
+Role tallies (attestation-weighted) for count-unit-class signs in ligatures:
+  as HEAD (base, modified/counted): {'*86': 11, '*304': 11, '*301': 10, '*307': 4, '*188': 2, '*316': 2, '*306': 1}
+  as ADJUNCT (modifier stacked on): {'*188': 13, '*311': 10, '*301': 6, '*387': 3, '*307': 3, '*304': 2, '*312': 1, '*317': 1}
+  as PREFIX (phonetic head-prefix): {'*306': 2}
+
+HEADS vs ADJUNCTS:
+  signs acting as HEAD only   : ['*306', '*316', '*86']
+  signs acting as ADJUNCT only: ['*311', '*312', '*317', '*387']
+  signs acting as BOTH        : ['*188', '*301', '*304', '*307']
+
+Key stacking patterns:
+  *301+*311              (n=10, inscr=['ARMZg1', 'KHWc2046', 'KHWc2047', 'KHWc2048', 'KHWc2049', 'KHWc2050', 'KHWc2051', 'KHWc2052', 'KHWc2053', 'KHWc2113']): head=*301 + adj=['*311']
+  *86+*188               (n=8, inscr=['KHWc2058', 'KHWc2059', 'KHWc2060', 'KHWc2061', 'KHWc2062', 'KHWc2091', 'KHWc2092', 'KHWc2109']): head=*86 + adj=['*188']
+  *188+KU                (n=2, inscr=['HT16', 'HT20']): head=*188 + adj=['KU']
+  *401+*304              (n=2, inscr=['HT33', 'KH12']): head=*401 + adj=['*304']
+  *307+*387              (n=2, inscr=['HT85a', 'HT97a']): head=*307 + adj=['*387']
+  VIR+*307               (n=2, inscr=['KH14', 'KH9']): head=VIR + adj=['*307']
+  *316+KI                (n=2, inscr=['KHWa1001', 'KHWa1002']): head=*316 + adj=['KI']
+  *337+*188              (n=2, inscr=['KHWc2056', 'KHWc2057']): head=*337 + adj=['*188']
+  *306-VIR+*307          (n=1, inscr=['KH19']): head=VIR + adj=['*307'] prefix=['*306']
+
+Reading:
+  - VIR ('man'/personnel) is the dominant HEAD that count-unit signs attach
+    to as ADJUNCTS (VIR+*307; *306-VIR+*307 stacks *306 as prefix + *307 as
+    adjunct onto VIR) -- the count-unit signs CLASSIFY/sub-categorise people.
+  - The count-unit signs also ligature WITH EACH OTHER (*301+*311, *86+*188,
+    *307+*387, *401+*304) -- a self-contained count-unit sub-grammar where
+    one count-unit is HEAD and another is ADJUNCT (e.g. *86 head + *188 adj,
+    *301 head + *311 adj).  *311 and *188 are predominantly ADJUNCTS; *301,
+    *86, *307, *306 act as HEADS or prefixes.
+  - Commodity bases (CYP, GRA, OLE, TELA) take count-unit signs occasionally
+    (TELA+*312, CYP+D-*304+PA) but the commodity-adjunct module (R428) is
+    largely DISJOINT from the *NNN core -- two stacking systems.
+
+==============================================================================
+6.  TIER-3 SEMANTIC HYPOTHESIS  (determinative / measure-unit / transaction)
+==============================================================================
+
+Three hypotheses for what the count-unit signs ENCODE:
+  (M) MEASURE/UNIT     -- graded units of measure (sign in the QUANTITY slot:
+                          sign + numeral), different units per commodity.
+  (T) TRANSACTION-TYPE -- markers of a transaction/record category (debit,
+                          allocation, deficit), positionally a line-item tag.
+  (D) DETERMINATIVE    -- a classifier that ATTACHES to and classifies a
+                          following/preceding noun (commodity/person), like
+                          cuneiform/Egyptian determinatives, in a CONSISTENT
+                          position relative to what it classifies.
+
+Positional test per confirmed member (whole-token adjacency + word-position):
+sign    preNUM preCOM postCOM | wPRE wSUF wMED  nWd
+----------------------------------------------------------------
+*304        24      1       0 |    1    1    0    2
+*305         9      0       0 |    2    5    1    8
+*301         6      0       0 |    6    6   22   34
+*306         5      0       0 |   10    3    0   13
+*312         4      0       0 |    3    1    0    4
+*118         3      0       0 |    2   17    3   22
+*316         3      0       1 |    0    0    0    0
+*188         2      1       0 |    6    2    0    8
+*86          2      0       0 |    7    2    0    9
+*21F         2      0       0 |    9    4    5   18
+*307         2      0       1 |    0    1    1    2
+*309         2      0       0 |    4    0    0    4
+*317         2      0       0 |    1    1    0    2
+
+Totals: preNUM=66  preCOMMOD=2  postCOMMOD=2
+        word-prefix=51  word-suffix=43  word-medial=32
+
+EVIDENCE READ-OUT:
+  - Standalone count-unit signs OVERWHELMINGLY precede a NUMERAL (66 preNUM) and only rarely sit immediately before/after a bare
+  commodity logogram (2 preCOMMOD / 2 postCOMMOD).
+    -> the dominant token-level behaviour is the QUANTITY slot (MEASURE/UNIT),
+       NOT consistent attachment to a classified noun (DETERMINATIVE).
+  - Word-internal position is NOT positionally fixed: members occur as word-
+    PREFIX (51), SUFFIX (43) AND MEDIAL (32).  A true
+    determinative is positionally CONSISTENT (always pre- or always post-);
+    these signs are not -- they behave like ordinary syllabograms inside
+    words (free position), which is the WORD-BUILDING (phonographic) role,
+    not a determinative role.
+
+DETERMINATIVE HYPOTHESIS -- VERDICT: REJECTED (as the primary function).
+  The count-unit signs do NOT show the consistent-position-relative-to-the-
+  classified-noun signature of a determinative.  Their standalone use is a
+  quantity-slot count-unit (sign+numeral), and their word-internal use is
+  free-position phonographic word-building -- two DIFFERENT roles of one
+  sign (polysemy), not a single classifier role.  The ONLY determinative-
+  like behaviour is in LIGATURE (VIR+*307, *306-VIR+*307), where a count-
+  unit sign attaches to VIR to sub-classify personnel -- but that is a
+  LIGATURE-internal classifier, graphically fused, not a free determinative.
+
+MEASURE/UNIT vs TRANSACTION-TYPE:
+  - The high preNUM rate + the per-commodity ligature specialisation
+    (*304+PA on CYP at HT; *306 on CYP/VIR at KH; OLE-class adjuncts in R428)
+    favour a GRADED MEASURE/COUNT-UNIT system: different *NNN units are
+    counted against different commodity/personnel classes.
+  - A pure TRANSACTION-TYPE reading (debit/credit tag) is weaker: the signs
+    are not confined to header/total positions and they carry quantities
+    themselves.  Some (KI-RO/KU-RO are NOT *NNN) handle transaction logic;
+    the *NNN count-units handle the COUNTED-OBJECT classification + amount.
+
+TIER-3 BEST READING: a GRADED COUNT-UNIT / MEASURE-CLASSIFIER system -- each
+*NNN count-unit names the UNIT/CATEGORY in which a particular commodity or
+personnel class is enumerated (a 'counted-in-units-of-X' classifier that
+occupies the quantity slot), NOT a free-standing noun-determinative.  The
+same glyphs double as phonographic syllabograms in lexical words (genuine
+polysemy, per R439), which is why they also build cult/lexical vocabulary.
+
+==============================================================================
+7.  BOTTOM LINE
+==============================================================================
+
+CONFIRMED count-unit-dual-function class (13 signs, strength in
+  parens = min(count-unit, word-building)): *304(16), *305(8), *301(6), *306(5), *312(4), *118(3), *316(2), *188(2), *86(2), *21F(2), *307(2), *309(2), *317(2)
+
+PURE count-units (count-unit only, FAIL word-building): *22F, *308, *21M, *23M, *904, *131B, *131C, *22M, *327, *659, *171, *334
+WORD-SIGNS (word-building only, FAIL standalone count-unit): *311, *310, *47, *815, *164
+
+The COUNT-UNIT *NNN dual-function class is now a coherent, criterion-defined
+set.  Its confirmed core -- *301, *306 (and *305, *118, *21F, *188, *86,
+*312, *309 where they clear both bars) -- are signs that scribes used BOTH
+as quantified ledger count-units (sign + numeral on HT/KH tablets) AND as
+word-building elements in syllabic/cult/lexical tokens, with heavy ligature
+participation.  The class is NOT unified by a shared graphic origin: the
+*300-series members are LinA innovations (no CH ancestor / no LinB
+descendant, per R387/R390/R407) while *86/*118/*188/*21F are inherited
+shared-syllabary stock.  It IS unified FUNCTIONALLY: dual count-unit + word-
+building capacity, near-universal ligature-forming, and an administrative
+centre of gravity.  In the ligature grammar, VIR is the dominant HEAD that
+count-unit signs sub-classify as ADJUNCTS, and the count-unit signs stack
+with EACH OTHER (*301+*311, *86+*188, *307+*387) in a self-contained sub-
+grammar where *311/*188 are adjuncts and *301/*86/*306/*307 are heads/
+prefixes.  TIER-3: the determinative hypothesis is REJECTED as the primary
+function -- the signs sit in the QUANTITY slot (precede numerals) and take
+FREE word-internal position, not the fixed position of a noun-determinative;
+their best reading is a GRADED COUNT-UNIT / MEASURE-CLASSIFIER system (each
+sign = the unit/category a commodity or personnel class is counted in), with
+the SAME glyphs doubling as phonographic syllabograms (genuine polysemy,
+R439).  Determinative-like classification survives only LIGATURE-internally
+(count-unit + VIR), as a graphically-fused personnel sub-classifier.
+
+==============================================================================
+END OF R440 REPORT
+==============================================================================
