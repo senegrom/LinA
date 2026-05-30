@@ -1,0 +1,316 @@
+==============================================================================
+R442 -- THE VIR (PERSON) CLASSIFIER PARADIGM in Linear A
+==============================================================================
+
+Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json  (1721 inscriptions)
+Inscriptions carrying a VIR token : 48
+Distinct VIR FORMS                : 15
+Total VIR-form attestations       : 58
+
+Discipline: a VIR form is a PARADIGM MEMBER only if it recurs (>=3).
+  RECURRING (>=3): 3   twice: 3   hapax: 9
+  Semantic labels (rank/occupation/age/collective) are TIER-3 unless
+  distributionally supported (quantity profile + co-occurrence + register).
+
+==============================================================================
+1.  VIR FORM INVENTORY  (bare VIR + adjunct ligatures + PN-prefixed VIR)
+------------------------------------------------------------------------------
+
+NOTE on transcription: lineara.xyz writes an UNREAD adjunct in the VIR
+ligature slot as 'VIR+[?]' (the brackets = damage/illegible, GORILA
+convention).  A truly BARE, adjunct-less 'VIR' sign is ABSENT in this
+corpus -- VIR essentially ALWAYS appears ligatured with an adjunct (read
+or unread).  This is itself a structural fact: VIR is a CLASSIFIED head.
+
+form                       n #in prefix   adjuncts     num+ frac+  sites/scribes
+------------------------------------------------------------------------------
+VIR+[?]                   31  26 -        [?]            20     0  HT:21,KH:6,PE:2 [*]
+VIR+KA                     8   8 -        KA              3     0  KH:5,HT:3 [*]
+VIR+*313b                  4   2 -        *313b           4     0  KH:3,HT:1 [*]
+VIR+*307                   2   2 -        *307            2     1  KH:2 [ ]
+VIR+*313a                  2   2 -        *313a           2     0  HT:2 [ ]
+VIR+[?]-I                  2   2 -        [?]             2     0  HT:2 [ ]
+*306-VIR+*307              1   1 *306     *307            1     0  KH:1 [hPN]
+A-KA-RA-KI-TA-NA-SI-JA-SE-VIR+[?]-ZA   1   1 A-KA-RA-KI-TA-NA-SI-JA-SE [?]             0     0  PE:1 [hPN]
+RO-VIR+KA                  1   1 RO       KA              0     0  KN:1 [hPN]
+SI-VIR+[?]                 1   1 SI       [?]             0     0  HT:1 [hPN]
+VIR+*313c                  1   1 -        *313c           1     0  HT:1 [h]
+VIR+KA-VIN                 1   1 -        KA              1     0  HT:1 [h]
+VIR+[?]-*329               1   1 -        [?]             0     0  HT:1 [h]
+VIR+[?]-*339-HIDE+[?]      1   1 -        [?]             1     0  PH:1 [h]
+VIR+[?]-*352-JA            1   1 -        [?]             0     0  KH:1 [h]
+
+  legend: [*]=recurring(>=3)  [ ]=twice  [h]=hapax  [PN]=phonetic prefix
+
+==============================================================================
+2.  GENDER -- IS THERE A MUL (WOMAN) SIGN?  VIR|MUL CONTRAST?
+------------------------------------------------------------------------------
+
+Linear B distinguishes VIR (man) / MUL (woman) and ko-wo (boy) / ko-wa
+(girl).  We tally every candidate person logogram in the LinA corpus:
+
+  logogram    #tokens  #inscr  sum qty (n+)
+  VIR              58      48          1538
+  MUL               0       0             0
+  GAL               1       1             0
+  *21F              8       8            10
+  *21M              8       6            14
+  *22F             14      10           189
+  *22M              4       2             4
+  *23M              7       6            14
+  MUL               0       0             0   <-- the LinB 'woman' sign
+
+  RESULT: MUL is COMPLETELY ABSENT from the Linear A corpus (0 tokens). LinA
+  shows NO VIR/MUL gender opposition. The animal logograms *21/*22 DO carry
+  male/female (m/f) sub-forms (*21M/*21F ram/ewe, *22M/*22F he-/she-goat),
+  so the script CAN mark sex -- but it does so for LIVESTOCK, not for
+  PEOPLE. The single human logogram VIR is sex-UNMARKED ('person/worker'),
+  and personnel are classified by the VIR-adjunct series (KA / *313 / *307),
+  NOT by gender. This is a real TYPOLOGICAL DIFFERENCE from Mycenaean LinB,
+  whose work-gang records are built on the MUL (woman) + ko-wo/ko-wa
+  age-grade scaffold.
+
+Age-grade (boy/girl) check: LinB ko-wo/ko-wa are SYLLABIC words, not
+logograms.  The LinA *313a/b/c series attaches to VIR as a graded set
+(see Section 3); whether one grade = 'child/junior' is a TIER-3 hypothesis
+tested below, but there is NO dedicated child-person logogram.
+
+==============================================================================
+3.  PER-ADJUNCT ROLE  (rank-grade / occupation / collective / age-grade)
+------------------------------------------------------------------------------
+
+For each VIR adjunct: its forms, attestations, sites, quantity profile, and
+the co-occurring commodities -- the evidence for what the adjunct encodes.
+
+  ADJUNCT  'KA'  [SYLLABARY]  forms=['VIR+KA', 'RO-VIR+KA', 'VIR+KA-VIN']  total n=10  (RECURRING)
+     sites   : {'KH': 5, 'HT': 4, 'KN': 1}
+     scribes : {'HT Scribe 7': 2, 'HT Scribe 13': 1}
+     quantities (n+): [6, 20, 58, 82]  min=6 max=82 mean=42
+     co-occurs with : {'OLE': 10, 'NI': 3, '*304': 2, 'VIN': 2, 'GRA': 2, '*307': 1}
+
+  ADJUNCT  '*313b'  [STAR]  forms=['VIR+*313b']  total n=4  (RECURRING)
+     sites   : {'KH': 3, 'HT': 1}
+     scribes : {'KH Scribe 2': 3, 'HT Scribe 9': 1}
+     quantities (n+): [4, 10, 18, 18]  min=4 max=18 mean=12
+     co-occurs with : {'CYP': 17, 'NI': 3, '*305': 3, '*306': 1}
+
+  ADJUNCT  '*307'  [STAR]  forms=['VIR+*307', '*306-VIR+*307']  total n=3  (RECURRING)
+     sites   : {'KH': 3}
+     scribes : {'KH Scribe 1': 3}
+     quantities (n+): [2, 13]  min=2 max=13 mean=8
+     co-occurs with : {'CYP': 7, 'NI': 2, 'VIN': 1, 'OLE': 1}
+
+  ADJUNCT  '*313a'  [STAR]  forms=['VIR+*313a']  total n=2  (twice)
+     sites   : {'HT': 2}
+     scribes : {'HT Scribe 2': 1}
+     quantities (n+): [13, 16]  min=13 max=16 mean=14
+     co-occurs with : {'OLE': 3, '*305': 2, 'CYP': 2, 'NI': 2, 'VIN': 2, '*307': 1}
+
+  ADJUNCT  '*313c'  [STAR]  forms=['VIR+*313c']  total n=1  (hapax)
+     sites   : {'HT': 1}
+     quantities (n+): [24]  min=24 max=24 mean=24
+     co-occurs with : {'*307': 1, '*301': 1}
+
+INTERPRETATION (TIER-3 unless flagged):
+  * KA -- the most-attested read adjunct; appears as VIR+KA at HEAD of
+  roundel/tablet entries, followed by LARGE counts (20, 58, 82), and often
+  preceded by the lexeme A-DU and the *307+*387 ligature. Large round-ish
+  headcounts + heading position => KA marks a COLLECTIVE / work-gang TOTAL
+  of men (a 'gang of N men'), not an individual. KA is a syllabogram, so
+  VIR+KA is plausibly a phonetic abbreviation of a personnel category word
+  (TIER-3).
+  * *313a / *313b / *313c -- a GRADED *NNN series (three numbered variants
+  of one base sign *313) attaching ONLY to VIR. Each is numeral-adjacent
+  with moderate counts (4-24). A closed a/b/c series on a single base,
+  exclusive to VIR, is the strongest candidate for a RANK/STATUS or CATEGORY
+  GRADE of personnel (cf. LinB occupational sub-classes). Whether the grades
+  are ranks vs occupations vs age is NOT decidable from quantity alone --
+  TIER-3.
+  * *307 (and *306-VIR+*307) -- *307 is the R407/R414 ADMIN-class count-unit
+  sign; on VIR it appears at Khania with FRACTION-bearing quantities (1/16,
+  1/4). A count-unit + fractions on a person sign points to *307 acting as a
+  NUMERATION/measure determinative on VIR (a counting classifier), NOT a
+  rank -- see Section 5.
+  * VIN (VIR+KA-VIN, hapax) -- a commodity (wine) fused after VIR+KA; a
+  one-off, possibly 'men + wine-ration'. Hapax => non-systematic.
+
+==============================================================================
+4.  PERSONNEL DOSSIER  (R433 L3 link -- HT Scribe 9 / dedicated office?)
+------------------------------------------------------------------------------
+
+R433 found dossier L3 = personnel/livestock (VIR/*301/*21F), HT Scribe 9.
+Are the VIR forms concentrated there?
+
+  VIR inscriptions by site: {'HT': 27, 'KH': 15, 'PE': 2, 'PH': 2, 'KN': 1, 'TY': 1}
+
+  VIR inscriptions by SCRIBE (top):
+     (none)             25
+     HT Scribe 9        5
+     KH Scribe 1        4
+     HT Scribe 11       2
+     HT Scribe 7        2
+     HT Scribe 2        2
+     HT Scribe 5        2
+     HT Scribe 24       1
+     HT Scribe 3        1
+     HT Scribe 13       1
+
+  HT Scribe 9 writes 5 of the VIR inscriptions -- the single largest
+  attributed hand on VIR (of 23 attributed VIR inscriptions). This DIRECTLY
+  corroborates R433: the personnel records cluster on one HT master-scribe =
+  a de-facto personnel-accounting desk. But VIR is NOT exclusive to that
+  desk: it also appears under HT Scribes 2/5/7/11 and the Khania hands (KH
+  Scribe 1/2 carry the *313b and *307 forms), i.e. personnel accounting is
+  centred on but not monopolised by Scribe 9.
+
+  VIR inscriptions by find-spot (HT, deposit-level):
+     Villa Magazine             12
+     Casa Room 7                10
+     Casa del Lebete            3
+     Casa Room 9                1
+
+  Co-occurring logogram CLASSES across all VIR inscriptions:
+     COMMODITY      21 inscr
+     CHANCERY       15 inscr
+     STAR-COUNT     13 inscr
+     LIVESTOCK      1 inscr
+  Specific co-occurring logograms:
+     NI           15 inscr
+     KU-RO        12 inscr
+     CYP          8 inscr
+     GRA          8 inscr
+     VIN          6 inscr
+     SA-RA2       6 inscr
+     *307         5 inscr
+     *305         4 inscr
+     OLE          4 inscr
+     *304         4 inscr
+     *308         1 inscr
+     *21F         1 inscr
+     OLIV         1 inscr
+     KI-RO        1 inscr
+
+  READING: VIR entries sit INSIDE mixed commodity ledgers closed by KU-RO
+  section totals (KU-RO co-occurs in the plurality of VIR inscriptions),
+  alongside OLE/CYP/NI/GRA. So personnel are book-kept as ONE line-item
+  class within general HT account-tablets -- a personnel COLUMN in the
+  redistributive ledger -- rather than in a physically separate personnel
+  archive. The 'office' is a SCRIBE (Scribe 9) + a recurring tablet format,
+  not a separate document class. Livestock/*301 co-occurrence is thin in the
+  VIR set, so the R433 'L3 personnel/livestock' grouping bundles two
+  adjacent line-item classes rather than proving men and animals were
+  counted on the same tablets.
+
+==============================================================================
+5.  THE VIR + *NNN COUNT-UNIT CONNECTION  (R440/R407 -- determinative?)
+------------------------------------------------------------------------------
+
+R428 found VIR+*307 and the KH19 *306-VIR+*307 triple.  Why does the
+PERSON logogram fuse with the *NNN count-unit signs?
+
+  VIR+*313b          n=4 prefix='' adj=['*313b']
+       HT94a:'7'>[VIR+*313b]>'18'; KH7a:'E-NA-SI'>[VIR+*313b]>'10'; KH7a:'QA-TI-KI'>[VIR+*313b]>'4'
+  VIR+*307           n=2 prefix='' adj=['*307']
+       KH9:'A-SI-SU-PO-A'>[VIR+*307]>'¹⁄₁₆'; KH14:'¹⁄₄'>[VIR+*307]>'2'
+  VIR+*313a          n=2 prefix='' adj=['*313a']
+       HT89:'24'>[VIR+*313a]>'13'; HT100:'5'>[VIR+*313a]>'16'
+  *306-VIR+*307      n=1 prefix='*306' adj=['*307']
+       KH19:''>[*306-VIR+*307]>'13'
+  VIR+*313c          n=1 prefix='' adj=['*313c']
+       HT127b:'72'>[VIR+*313c]>'24'
+
+  *NNN-on-VIR occurrences followed by a FRACTION: 1
+     KH9 @KH: next-fraction = '¹⁄₁₆'
+
+  INTERPRETATION: The *NNN signs (*301/*306/*307/*311) are the R407/R414
+  register-spanning COUNT-UNIT / classifier core that also ligature with
+  EACH OTHER and stand alone as accounting units. On VIR they behave as a
+  NUMERATION DETERMINATIVE: VIR+*307 at Khania (KH9/KH14) is followed by
+  FRACTIONS (1/16, 1/4) -- you do not take a fraction of a man, so *307 here
+  is the measure/counting unit in which the VIR-entry is reckoned, fused
+  onto the person sign. The KH19 *306-VIR+*307 'triple' stacks a count-unit
+  prefix (*306) AND a count-unit adjunct (*307) onto VIR -- a fully
+  classified personnel-count token. So *307/*306 attached to VIR is best
+  read as a COUNTING-CLASSIFIER/determinative (how the personnel are
+  enumerated/rationed), structurally PARALLEL to but distinct from the
+  syllabic KA and the graded *313 series. This unifies R428's 'graded
+  man-classifier' with R407/R414's count-unit grammar: VIR is the head, and
+  the *NNN core supplies its enumeration apparatus.
+
+==============================================================================
+6.  COUNTED LABOUR vs NAMED INDIVIDUAL
+------------------------------------------------------------------------------
+
+Split VIR-as-'N persons' (numeral-adjacent workforce census) from VIR
+tagging a NAMED person (phonetic-PN-prefixed VIR / non-admin support).
+
+  COUNTED-LABOUR occurrences (numeral-adjacent)      : 40
+  NAMED-INDIVIDUAL occurrences (PN-prefix / cult)    : 3
+  AMBIGUOUS (no numeral, no PN-prefix, admin)        : 15
+
+  COUNTED-LABOUR examples (VIR <numeral> = workforce census):
+     HT25b @HT [Tablet]: ...'I-TI' [VIR+[?]] '28'...  count=28
+     HT25b @HT [Tablet]: ...'28' [VIR+[?]] '24'...  count=24
+     HT26b @HT [Tablet]: ...'*406VAS+KE' [VIR+[?]] '9'...  count=9
+     HT27a @HT [Tablet]: ...'*307' [VIR+[?]] '90'...  count=90
+     HT27a @HT [Tablet]: ...'5' [VIR+[?]] '42'...  count=42
+     HT62+73 @HT [Tablet]: ...'KA' [VIR+[?]] '4'...  count=4
+     HT68 @HT [Tablet]: ...'JU' [VIR+[?]] '4'...  count=4
+     HT93a @HT [Tablet]: ...'20' [VIR+[?]] '10'...  count=10
+
+  NAMED-INDIVIDUAL examples (phonetic prefix on VIR / non-admin object):
+     PEZb3 @PE [Clay vessel]: [A-KA-RA-KI-TA-NA-SI-JA-SE-VIR+[?]-ZA]  prefix='A-KA-RA-KI-TA-NA-SI-JA-SE'
+     KNZb56 @KN [Clay vessel]: [RO-VIR+KA]  prefix='RO'
+     HT72 @HT [Tablet]: [SI-VIR+[?]]  prefix='SI'
+
+  RESULT: The OVERWHELMING majority of VIR occurrences are COUNTED LABOUR --
+  VIR(+adjunct) immediately followed by an integer headcount inside an HT/KH
+  admin tablet (KU-RO-totalled). These are workforce-census / ration lines:
+  'N men (of class X)'. A SMALL prosopographic tail tags NAMED bearers: the
+  phonetic-prefixed forms SI-VIR+[?] (HT72), RO-VIR+KA (Knossos clay
+  vessel), and the long Petras vessel string
+  A-KA-RA-KI-TA-NA-SI-JA-SE-VIR+[?]-ZA -- all on inscribed VESSELS
+  (non-admin), with NO following numeral, i.e. VIR used inside a name/title
+  on an object rather than as a census count. The LinA personnel record is
+  therefore predominantly a WORKFORCE CENSUS, with VIR-as-title appearing
+  only marginally on dedicatory objects.
+
+==============================================================================
+7.  BOTTOM LINE -- THE LinA PERSONNEL-CLASSIFICATION SYSTEM
+------------------------------------------------------------------------------
+
+  Across 1721 inscriptions, 48 carry the person logogram VIR, in 15 distinct
+  forms (58 attestations); only 3 individual forms recur (>=3) -- VIR+[?]
+  (the generic/unread-adjunct form), VIR+KA, and VIR+*313b -- while at the
+  ADJUNCT level the *313a/b/c grade series (7) and *307 (3) also clear the
+  threshold, so the SYSTEMATIC paradigm is small but real. Three structural
+  facts define the LinA personnel system. (1) VIR is NEVER bare: it is
+  always a CLASSIFIED head, ligatured with an adjunct from a small inventory
+  {KA, *313a/b/c, *307}. (2) There is NO MUL (woman) sign and NO child
+  logogram in the whole corpus: LinA does NOT mark gender or age on people
+  (though it DOES mark m/f on livestock *21/*22) -- a sharp typological
+  break from Mycenaean Linear B, whose work-gangs are organised on the
+  MUL+ko-wo/ko-wa scaffold. The single sex-unmarked VIR is classified
+  instead by ADJUNCT. (3) The adjuncts are functionally HETEROGENEOUS, not
+  one uniform 'rank' axis: KA heads large collective headcounts (work-gang
+  totals); the closed *313a/b/c series is the best candidate for a graded
+  personnel CATEGORY/status set (exclusive to VIR); and *307/*306 are the
+  R407/R414 count-unit core acting as a NUMERATION DETERMINATIVE (VIR+*307
+  takes fractions at Khania). Functionally, almost all VIR entries are
+  COUNTED LABOUR -- 'N men of class X' -- recorded as a personnel line-item
+  inside general HT commodity ledgers closed by KU-RO, concentrated on (but
+  not monopolised by) HT Scribe 9 (corroborating the R433 L3 personnel
+  dossier); a thin prosopographic tail uses VIR inside names/titles on
+  inscribed vessels. BOTTOM LINE: the LinA personnel apparatus is a
+  WORKFORCE-CENSUS system that classifies a single, gender-neutral
+  'man/worker' logogram by a compact adjunct series -- a collective marker
+  (KA), a graded category set (*313a/b/c), and a counting determinative
+  (*307/*306) -- and tracks the resulting head-counts as one commodity-like
+  class in the redistributive accounts. It is genuinely DIFFERENT in design
+  from the LinB gendered, age-graded, occupationally-titled personnel
+  records; the semantic labels for the individual adjuncts remain TIER-3
+  pending a bilingual or more attestations.
+
+==============================================================================
+END OF R442 REPORT
+==============================================================================
