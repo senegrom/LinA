@@ -1,0 +1,201 @@
+==============================================================================
+R444 -- THE ONOMASTIC FRACTION OF THE LINEAR A LEXICON
+        (how much 'vocabulary' is actually NAMES -> the decipherment ceiling)
+==============================================================================
+
+Method: take the R432 SUFFIX-FREE phonotactic personal-name score
+(AUC ~0.75 on a context-labelled set), classify EVERY syllabic token TYPE
+in the corpus as NAME-LIKE vs LEXICAL at the R432 balanced-accuracy
+threshold, then PREVALENCE-CORRECT the raw positive rate with the
+labelled-set confusion rates (Rogan-Gladen) to estimate the TRUE
+onomastic fraction with a bootstrap CI.
+
+    pn_score = 0.6*length(signs) + 1.0*bigram_rarity + 1.0*sign_surprisal
+    (R418 within-token bigram grammar, add-one smoothed, leave-one-out;
+     NO suffix term -- R432 found suffixes do NOT discriminate.)
+
+WHY: names are not translatable as words.  The genuinely-LEXICAL core
+(common nouns / admin terms / cult vocabulary) is the real decipherment
+target; the ~16-20 TIER-1/2 IDs should be set against the LEXICAL-CORE
+size, not the raw type count.  Toponyms + theonyms are names too and
+score PN-like -- the 'lexical core' excludes proper nouns of ALL kinds.
+
+DISCIPLINE (R416): AUC 0.75 -> this is an ESTIMATE with a WIDE CI, not a
+census.  Everything below is a calibrated RANGE.
+
+Sources: R432, R434, R418, R345, R416, R317/R421.  Stdlib only.
+
+------------------------------------------------------------------------------
+0. R432/R434 CLASSIFIER REPRODUCTION CHECK
+------------------------------------------------------------------------------
+  corpus inscriptions                    : 1721
+  syllabic+mixed TYPES (scoring universe): 963
+  distinct logogram TYPES (context only) : 235
+  => total unique forms (syl + logogram) : 1198
+  HAPAX (==1) / MIDDLE (==2) / RECUR(>=3): 759 / 91 / 113
+  hapax fraction of all types            : 0.788  (R345: 0.788)
+  distinct within-token bigram types     : 1094
+  total sign occurrences (token-wtd)     : 5094
+  labelled POSITIVE (likely-PN)          : 171
+  labelled NEGATIVE (likely-lexical)     : 29
+  SUFFIX-FREE pn_score ROC-AUC           : 0.753  (R432/R434 = 0.753)
+  balanced-acc threshold (name-like >=)  : 12.840  (R434 = 12.840)
+    TPR (sensitivity) / TNR (specificity): 0.684 / 0.759
+    => FPR (1-specificity)               : 0.241
+  reproduction                           : OK -- identical to R432/R434
+
+  The classifier is the EXACT R432/R434 estimator.  The labelled set is
+  reproduced from CONTEXT (admin-hapax non-suffix = likely-PN; recurring
+  suffixed/cult/chancery = likely-lexical), so TPR/TNR are the empirical
+  confusion rates used for the prevalence correction below.
+
+------------------------------------------------------------------------------
+1. RAW ONOMASTIC FRACTION OF THE TYPE INVENTORY (uncorrected)
+------------------------------------------------------------------------------
+  At the balanced-accuracy threshold, a type is NAME-LIKE iff its
+  suffix-free pn_score >= 12.840.
+
+  ALL syllabic types :  577 / 963  name-like  -> raw onomastic frac = 0.599
+  HAPAX  (count==1)  :  511 / 759  name-like  -> raw frac = 0.673
+  MIDDLE (count==2)  :   38 / 91   name-like  -> raw frac = 0.418
+  RECUR  (count>=3)  :   28 / 113  name-like  -> raw frac = 0.248
+
+  NOTE: the RAW fraction is BIASED because the test is imperfect (it
+  mislabels some lexical types as name-like at rate FPR and misses some
+  names at rate 1-TPR).  Section 2 corrects this.  The raw number is the
+  classifier's positive rate, NOT the true onomastic share.
+
+------------------------------------------------------------------------------
+2. CALIBRATED (PREVALENCE-CORRECTED) ONOMASTIC FRACTION
+------------------------------------------------------------------------------
+  Rogan-Gladen correction:  pi = (p_obs - FPR) / (TPR - FPR),
+    with TPR = 0.684, TNR = 0.759, FPR = 0.241.
+  95% CI by nonparametric bootstrap (N=2000) jointly resampling the
+  labelled set (calibration uncertainty in TPR/FPR) AND the corpus positive
+  count (sampling uncertainty), propagated through the correction.
+
+  partition              raw frac  corrected  95% CI            
+  ALL types                 0.599      0.808   [0.621, 0.972]
+  HAPAX (==1)               0.673      0.975   [0.816, 1.000]
+  RECUR (>=3)               0.248      0.014   [0.000, 0.315]
+
+  Threshold-sensitivity (the estimate is a RANGE, not a point):
+    threshold choice             thr    raw   TPR   TNR  corrected
+    balanced-acc (primary)     12.84  0.599  0.68  0.76      0.808
+    class-mean midpoint        11.90  0.818  0.88  0.41      0.782
+    threshold - 1.0            11.84  0.829  0.91  0.41      0.744
+    threshold + 1.0            13.84  0.296  0.36  0.86      0.722
+
+  READOUT: the calibrated onomastic fraction of the WHOLE type inventory
+  is ~0.81 (95% CI 0.62-0.97).  At AUC 0.75 the
+  correction is large and the CI WIDE -- the defensible claim is
+  'a clear MAJORITY -- roughly two-thirds to nearly all (point ~81%,
+  CI ~62%-97%)', not a precise figure.
+
+  CALIBRATION CONFOUND (stated up front).  The labelled POSITIVES are all
+  ADMIN-context HAPAX and the NEGATIVES are all RECURRING (suffixed/cult/
+  chancery).  So TPR is effectively a hapax-stratum sensitivity and TNR a
+  recurring-stratum specificity.  Applying the SAME (TPR,TNR) to the
+  per-stratum rates in Sec.3 is therefore partly MECHANICAL (it will push
+  hapax toward 'all names' and recurring toward 'all lexical' almost by
+  construction).  The HONEST headline figure is the ALL-types number here
+  (~81%); the stratified split is a DIRECTION (hapax >> recurring), not
+  two independent point estimates.  The threshold-sensitivity rows above
+  bound the ALL figure at ~72%-81% across reasonable cut-points.
+
+------------------------------------------------------------------------------
+3. ONOMASTIC FRACTION BY FREQUENCY: HAPAX TAIL vs RECURRING CORE
+------------------------------------------------------------------------------
+  R432 finding: hapax are LONGER + phonotactically ROUGHER (name-like);
+  recurring are SHORTER (lexical-like).  Prediction: the hapax tail is
+  the ONOMASTICON, the recurring core is the genuinely-lexical vocabulary.
+
+  HAPAX onomastic fraction (corrected)   : 0.975  [0.816, 1.000]
+    => the HAPAX ONOMASTICON              : ~740 of 759 hapax types are names
+  RECUR onomastic fraction (corrected)   : 0.014  [0.000, 0.315]
+    => RECUR lexical fraction            : 0.986
+    => the RECURRING LEXICAL CORE        : ~111 of 113 recurring types are lexical
+
+  CONFIRMED DIRECTION: hapax are MORE onomastic (0.98) than
+  recurring (0.01) -- consistent with R432/R345.  The
+  low-frequency tail carries most of the names; the repeated core
+  is where the translatable vocabulary concentrates.
+
+  CAUTION: a recurring type scoring lexical is NOT proven lexical -- a
+  frequently-attested PLACE or DEITY name (e.g. a major toponym) recurs
+  AND is a proper noun.  The recurring 'lexical core' count is an UPPER
+  bound on translatable common vocabulary; some recurring types are
+  high-frequency proper names (major place/divine names).
+
+------------------------------------------------------------------------------
+4. DECIPHERMENT-CEILING IMPLICATION
+------------------------------------------------------------------------------
+  Syllabic type inventory                : 963
+  Estimated ONOMASTIC (names) types      : ~778  [598, 937]
+  Estimated LEXICAL (translatable) types : ~185  [26, 365]
+
+  Counting ALL unique forms (syllabic 963 + logogram 235 = 1198):
+    logograms are commodity/administrative SIGNS (not 'words' to translate
+    in the lexical sense; many already have ID'd referents), so the
+    syllabic-type lexical core is the relevant translatable target.
+
+  TIER-1/2 secure identifications (~16-20, midpoint 18):
+    18 IDs / ~185 lexical-core types = 9.7% of the translatable core
+    (vs 1.9% of the raw 963-type inventory).
+    Lower-bound view: even at the WIDEST lexical core (~365 types),
+    18 IDs = 4.9%; at the NARROWEST (~26) = 67.9%.
+
+  IMPLICATION: the raw 963 syllabic types (or ~1198 'unique forms'
+  counting logograms; the often-quoted ~1300-1400 figure additionally
+  counts sign/ligature variants) OVERSTATE the decipherment target.
+  After removing the
+  estimated onomastic layer, the translatable LEXICAL core is only
+  ~185 types (CI ~26-365).  The ~18 TIER-1/2 IDs therefore
+  cover a SMALL but non-trivial slice (~10%) of the genuinely-lexical
+  vocabulary -- a materially higher coverage than the raw-inventory
+  denominator would suggest, because much of the inventory is unglossable
+  names.
+
+==============================================================================
+5. BOTTOM LINE -- HOW MUCH OF THE LINEAR A LEXICON IS NAMES?
+==============================================================================
+
+  Calibrated onomastic fraction of the syllabic type inventory:
+    ~81%  (95% CI 62%-97%).
+  Hapax tail   : ~98% names (the ONOMASTICON, ~740 of 759 types).
+  Recurring core: ~1% names => ~99% LEXICAL (~111 of 113 types).
+  Translatable LEXICAL core (whole inventory): ~185 types (CI ~26-365).
+
+  SYNTHESIS:
+  By the R432 phonotactic classifier, a CLEAR MAJORITY of the Linear A
+  syllabic type inventory is ONOMASTIC -- point estimate ~81%, CI
+  62%-97% -- i.e. roughly two-thirds to nearly all of the
+  'vocabulary' is names: personal names plus the proper-noun toponyms/
+  theonyms the classifier (correctly) reads as name-like.  The onomastic
+  load is CONCENTRATED in the hapax tail, exactly as R345/R432 predicted
+  (the corrected hapax/recurring split is steep -- though partly mechanical,
+  see the Sec.2 calibration-confound note -- the RAW gradient
+  67% hapax vs 25% recurring is itself decisive).
+  The genuinely-LEXICAL, translatable target is therefore much smaller
+  than the raw type count: ~185 syllabic types (CI ~26-365),
+  not ~960.  Against that smaller denominator the ~18 TIER-1/2 IDs
+  represent ~10% of the decipherable vocabulary (vs ~2% of the raw
+  inventory) -- a materially higher, though still modest, coverage; most of
+  the lexical core remains unread.
+
+  HONEST CAVEAT (R416): the classifier is AUC 0.75 -- an ESTIMATE, not a
+  census.  The prevalence correction is LARGE and the CI WIDE; the labelled
+  set is small (171 PN / 29 lexical) and stratum-confounded (positives all
+  hapax, negatives all recurring).  The DEFENSIBLE claim is a RANGE -- 'a
+  clear majority, roughly two-thirds to nearly all of the type inventory is
+  names' -- not a precise percentage.  The QUALITATIVE conclusion (names
+  dominate the type inventory; the translatable lexical core is a minority
+  of it -- on the order of one-to-two hundred syllabic types; the hapax
+  tail is the onomasticon) is robust to threshold choice and holds even on
+  the RAW (uncorrected) rates; the exact numbers are not robust.  'Lexical
+  core' excludes proper nouns of ALL kinds (PNs, toponyms, theonyms), so it
+  is the common-noun / appellative / admin-term layer only.
+
+==============================================================================
+END R444
+==============================================================================
