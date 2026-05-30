@@ -117,10 +117,12 @@ in the specialty tokens. Zakros enrichment reclassified as libation-register
 Old-Palatial, not a Neopalatial innovation (R399: SYZa1 canonical formula
 at MM IIIB, ~250 yr pre-HT).
 
-**External anchor (corrected R421/R424).** The corpus-INTERNAL toponym
-anchors are PA-I-TO (Phaistos, 2× exact), SE-TO-I-JA (Setoia, 1×),
-SU-KI-RI-TA (Sybrita, 1×) — each an exact standalone token with independent
-LinB place-name attestation (the Egyptian-Keftiu matches). RU-KI-TO=Lyttos
+**External anchor (corrected R421/R424/R426).** The corpus-INTERNAL toponym/
+ethnikon anchors are PA-I-TO (Phaistos, 2×), U-MI-NA-SI (Amnisos, 2×, HT28b/
+HT117a — added R426), SE-TO-I-JA (Setoia, 1×), SU-KI-RI-TA (Sybrita, 1×) —
+each an exact standalone token with independent LinB place-name attestation
+(the Egyptian-Keftiu matches; PA-I-TO + U-MI-NA-SI are the 2/5 gold-standard
+Kom el-Hetan matches per R426). RU-KI-TO=Lyttos
 has real EXTERNAL legs (LinB ru-ki-to + Egyptian Kom el-Hetan rkt, c. 1390
 BCE) but is ABSENT from the working lineara.xyz corpus (GORILA-only), so it
 is demoted from "strongest anchor" to "external/GORILA, not corpus-
@@ -198,6 +200,38 @@ nulls (R419, R421).
   admin supports (0); the cult register is the more protected one. Recovers
   all known special-document sets + a new Knossos ivory admin object
   (KNZg57a) and a KN labelled-jar microgenre.
+
+## 7. R425-R433 discovery batch (complete) — refinements + positives
+
+- **R425 asymmetric-register mechanism (REFINES R423):** the asymmetry is
+  HALF artifact — ~70% of the "admin-on-cult-vessel" cases are Zakros (and
+  other tablet-less sites) where stone is the ONLY admin medium, not a
+  register choice. The ROBUST half is the converse: the libation formula is
+  MEDIUM-BOUND to votive vessels (0 cult formulae on 207 HT tablets). True
+  finding: cult is vessel-bound; admin uses whatever durable surface a site
+  preserves.
+- **R426 Kom el-Hetan cross-reference:** 2/5 Cretan toponyms GOLD (PA-I-TO,
+  U-MI-NA-SI — corpus-internal + LinB + Egyptian); RU-KI-TO external-only;
+  Knossos blocked by the KU-NI-SU=wheat collision. U-MI-NA-SI added to the
+  secure anchor set.
+- **R428 ligature catalogue:** TWO modules — a commodity module (SUBTYPE-
+  dominant, richest on OLE; thin shared GORILA-letter measure overlay) and a
+  self-contained *NNN core (*301/*306/*307/*311+VIR, stacking register-
+  spanners, e.g. KH19 triple ligature). 42/142 ligatures recur.
+- **R431 quantity naturalness (POSITIVE):** the numerals carry the FULL
+  genuine-accounting signature (5/5) — round-number bias on bulk staples
+  (GRA 34.5% vs livestock 6.5%), measure-only fractions (11.7x, p=0.0002),
+  Benford-like leading-1, no ritual spikes. Orthogonal to R397; both confirm
+  genuine economic data WITHOUT any language-identity claim.
+- **R432 hapax-vs-recurring phonotactics (POSITIVE, with a fix):** the
+  onomastic layer IS phonotactically separable (classifier AUC ~0.75-0.81)
+  — driven by LENGTH + non-native bigrams, NOT suffix-absence (hapax inflect
+  at the same rate, so the "foreign onomasticon" reading softens). Gives an
+  operational tool to down-weight likely-PNs (the R317/R421 over-reach fix).
+- **R433 archival dossier reconstruction (POSITIVE, validated):** content-
+  defined HT dossiers RECOVER the physical find-spot deposits (1.87x lift,
+  p<0.001, LPA-community level); 5 dossiers; prosopographical hubs
+  KU-PA3-NU/KI-RE-TA-NA/TA-NA-TI/QA-*310-I/JE-DI (5 new PN candidates).
 
 ---
 

@@ -1720,4 +1720,37 @@ SU-KI-RI-TA).
 
 ---
 
-*Last updated: 2026-05-29 (Rounds 410-423; critical self-audit + high-power re-analysis + discovery batch; supersedes earlier headline framing of the chain-composite, AUC, and RU-KI-TO-anchor claims)*
+**Round 425-433 discovery batch (May 2026) — 2 refinements + 3 positives,
+all with within-corpus-null discipline.** (i) R425 REFINES R423's asymmetric-
+register finding: it is HALF artifact — ~70% of "admin-on-cult-vessel" cases
+are Zakros (and other tablet-less sites) where stone is the ONLY admin
+medium; the robust half is the converse, that the libation formula is
+MEDIUM-BOUND to votive vessels (0 cult formulae on 207 HT tablets). Cult is
+vessel-bound; admin uses whatever durable surface survives. (ii) R426 Kom
+el-Hetan cross-reference: 2/5 Cretan toponyms are GOLD (PA-I-TO=Phaistos,
+U-MI-NA-SI=Amnisos — corpus-internal + LinB + Egyptian); RU-KI-TO external-
+only; Knossos blocked by the KU-NI-SU=wheat collision. **U-MI-NA-SI joins the
+secure anchor set: PA-I-TO / U-MI-NA-SI / SE-TO-I-JA / SU-KI-RI-TA.** (iii)
+R428 ligature catalogue: TWO modules — a commodity module (subtype-dominant,
+richest on OLE; thin shared GORILA-letter measure overlay) and a self-
+contained *NNN core (*301/*306/*307/*311+VIR, e.g. KH19 triple ligature);
+42/142 recur. (iv) R431 quantity naturalness (POSITIVE): the numerals carry
+the full genuine-accounting signature (5/5 — round-number bias on bulk
+staples, measure-only fractions 11.7x p=0.0002, Benford-like leading-1, no
+ritual spikes), orthogonal to R397; both confirm genuine economic data
+without any language-identity claim. (v) R432 hapax phonotactics (POSITIVE):
+the onomastic layer IS phonotactically separable (classifier AUC ~0.75-0.81),
+driven by length + non-native bigrams NOT suffix-absence (hapax inflect at
+the same rate) — an operational tool to down-weight likely-PNs (the R317/
+R421 over-reach fix). (vi) R433 archival reconstruction (POSITIVE, VALIDATED):
+content-defined HT dossiers recover the physical find-spot deposits (1.87x
+lift, p<0.001); 5 dossiers + prosopographical hubs (5 new PN candidates).
+Net: the descriptive layer is further corroborated (genuine-accounting
+numerals, ligature modules, separable onomastic layer, validated archival
+reconstruction); R425 refines R423 (half medium-artifact); R426 corrects the
+toponym anchors. Two agents (R431, R432) caught and fixed their own artifacts
+before reporting.
+
+---
+
+*Last updated: 2026-05-29 (Rounds 410-433; critical self-audit + high-power re-analysis + 2 discovery batches; supersedes earlier headline framing of the chain-composite, AUC, and RU-KI-TO-anchor claims)*

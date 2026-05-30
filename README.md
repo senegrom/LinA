@@ -606,6 +606,20 @@ centred redistributive palace economy (HT = 63% of recorded volume). R423:
 R353's register partition is asymmetric — admin leaks onto cult vessels but
 not vice versa.
 
+**Rounds 425-433 (May 2026) — 2 refinements + 3 positives:** R425 refines
+R423 — the register asymmetry is half artifact (~70% of admin-on-cult-vessel
+cases are Zakros, which has no clay tablets), the robust half being that the
+libation formula is medium-bound to votive vessels. R426: 2/5 Kom el-Hetan
+Cretan toponyms are gold-standard (PA-I-TO, U-MI-NA-SI — the latter added to
+the secure anchor set: PA-I-TO / U-MI-NA-SI / SE-TO-I-JA / SU-KI-RI-TA).
+R428: the ligature system is two modules (commodity-subtype + *NNN classifier
+core). R431 (positive): the numerals carry the full genuine-accounting
+signature (round bulk estimates, measure-only fractions, Benford-like) —
+orthogonal to R397. R432 (positive): the onomastic layer is phonotactically
+separable (AUC ~0.75), giving a tool to down-weight likely-PNs. R433
+(positive, validated): content-defined HT dossiers recover the physical
+find-spot deposits (1.87x, p<0.001).
+
 **Rounds 378-389 update (R363-R378, May 2026):** Twelve follow-up
 rounds calibrated and confirmed corpus-internal claims. (a) The
 R348/R362 9-suffix productive system DEFLATED to 1 TIER-1 unified

@@ -46,10 +46,11 @@
 > strongest anchor" to "GORILA + external only." Likewise "JA-DI-KI-TE / to
 > Dikte" is **analyst segmentation of cult-formula strings** (bare forms
 > 0×; only A-DI-KI-TE 1× and JA-DI-KI-TU 1×, inside libation compounds with
-> LA-only *307). The genuinely corpus-internal-secure toponyms — exact
-> standalone tokens WITH independent LinB place-name attestation — are
-> **PA-I-TO (2×), SE-TO-I-JA (1×), SU-KI-RI-TA (1×)** (the Egyptian-Keftiu
-> matches). I-DA (5×) and I-DA-MA-TE (2×) stand as genuine standalone
+> LA-only *307). The genuinely corpus-internal-secure toponyms/ethnika —
+> exact standalone tokens WITH independent LinB place-name attestation — are
+> **PA-I-TO (Phaistos, 2×), U-MI-NA-SI (Amnisos, 2×; added R426), SE-TO-I-JA
+> (Setoia, 1×), SU-KI-RI-TA (Sybrita, 1×)** (the Egyptian-Keftiu matches;
+> PA-I-TO + U-MI-NA-SI are the 2/5 gold-standard Kom el-Hetan matches). I-DA (5×) and I-DA-MA-TE (2×) stand as genuine standalone
 > tokens, with a 2-syllable chance-match caveat on I-DA. The disciplined
 > LinB-value-transfer audit (R421) found the phonetic frontier **real but
 > EXHAUSTED**: granting the transfer, it re-derives this small closed set
