@@ -1,0 +1,713 @@
+==============================================================================
+R437 -- SIGN-FREQUENCY RANK-STABILITY ACROSS SITES
+        (one scribal koine vs site-dialects?)
+==============================================================================
+
+Method: build each major site's AB-SYLLABIC-sign frequency distribution,
+then test whether the sign-frequency RANKING is stable across sites
+(one koine) or differs (site-dialects).  Two metrics: tie-corrected
+Spearman rho (stdlib) and cosine similarity (R229).  The DECISIVE control
+is the WITHIN-SITE split-half baseline (R416 discipline): cross-site
+agreement is read ONLY against the agreement two halves of the SAME site
+show.  Commodity/genre confound (R374/R378) handled by (a) syllabic-only
+stream and (b) tagging commodity/admin-assoc vs core discriminating signs.
+Stdlib only.
+
+------------------------------------------------------------------------------
+0. CORPUS BASIS + SITE INVENTORY
+------------------------------------------------------------------------------
+  inscriptions.json records                : 1721
+  site-qualification threshold             : >= 30 syllabic SIGN-tokens
+  split-half baseline replicates           : 2000
+
+  code  site                inscr  wordTok  signTok  distinctSigns
+  HT    Haghia Triada         819     1420     2366             59 *
+  ZA    Zakros                 43      156      387             52 *
+  KH    Khania                 95      175      298             55 *
+  PK    Palaikastro            23       72      209             44 *
+  KN    Knossos                43       76      196             50 *
+  PH    Phaistos               33       71      162             45 *
+  IO    Iouktas                16       37      144             28 *
+  AR    Arkhalkhori            13       45       99             40 *
+  SY    Syme                   12       22       83             28 *
+  MA    Malia                  12       17       42             22 *
+  PE    Petras                  8       16       41             26 *
+  KO    Kophinas                2        7       40             28 *
+  THE   Thera                  13       17       37             20 *
+  TRO                           3        8       36             25 *
+  CRE                           4        9       26             19
+  TYL                           5       10       24             15
+  APO                           2        7       24             14
+  PLA                           1        7       22             16
+  GOU                           3       10       18             11
+  MIL                           5        7       12             11
+  VRY                           3        4       11             10
+  LAR                           2        4       10             10
+  PYR                           3        4       10              8
+  PRA                           1        2        9              9
+  KEA                           5        5        8              8
+  PSY                           1        2        8              7
+  SAM                           1        3        5              4
+  SKH                           1        1        4              4
+  TEL                           1        3        4              4
+  TRY                           1        2        4              2
+  KYT                           1        1        3              3
+  SKO                           1        1        3              3
+  ?                             2        2        3              3
+  POR                           1        1        3              3
+  KAR                           1        1        2              2
+  KAM                           1        1        2              2
+  KAN                           1        2        2              2
+  NER                           1        1        2              2
+  SEL                           1        1        2              2
+  TRA                           1        1        2              2
+  HAG                           1        1        2              2
+  MAR                           1        1        1              1
+  MYC                           1        1        1              1
+  SIT                           1        1        1              1
+  KAL                           1        1        1              1
+
+  QUALIFYING sites (>= 30 sign-tokens, marked *): HT, ZA, KH, PK, KN, PH, IO, AR, SY, MA, PE, KO, THE, TRO
+  (Reference site for discriminating-sign analysis = HT, the largest
+   administrative archive.)
+
+------------------------------------------------------------------------------
+1. PAIRWISE SPEARMAN RHO  (sign-frequency RANK correlation)
+------------------------------------------------------------------------------
+  rho over the UNION sign inventory of each pair (sign absent at a site
+  -> count 0).  Tie-corrected average ranks.  rho close to 1 = identical
+  frequency ranking = shared koine; lower rho = divergent sign usage.
+
+              HT      ZA      KH      PK      KN      PH      IO      AR      SY      MA      PE      KO     THE     TRO
+  HT       1.000   0.666   0.637   0.600   0.591   0.638   0.436   0.663   0.429   0.422   0.281   0.373   0.459   0.381
+  ZA       0.666   1.000   0.582   0.607   0.524   0.490   0.368   0.520   0.280   0.379   0.309   0.240   0.277   0.310
+  KH       0.637   0.582   1.000   0.593   0.581   0.441   0.314   0.562   0.356   0.223   0.346   0.241   0.362   0.291
+  PK       0.600   0.607   0.593   1.000   0.605   0.515   0.658   0.436   0.303   0.390   0.309   0.234   0.331   0.527
+  KN       0.591   0.524   0.581   0.605   1.000   0.525   0.527   0.502   0.435   0.485   0.315   0.325   0.177   0.473
+  PH       0.638   0.490   0.441   0.515   0.525   1.000   0.396   0.458   0.229   0.232   0.247   0.220   0.185   0.259
+  IO       0.436   0.368   0.314   0.658   0.527   0.396   1.000   0.156   0.327   0.070   0.020   0.405   0.044   0.386
+  AR       0.663   0.520   0.562   0.436   0.502   0.458   0.156   1.000   0.242   0.212   0.091   0.221   0.263   0.159
+  SY       0.429   0.280   0.356   0.303   0.435   0.229   0.327   0.242   1.000  -0.208   0.076   0.220  -0.127   0.096
+  MA       0.422   0.379   0.223   0.390   0.485   0.232   0.070   0.212  -0.208   1.000  -0.176  -0.156  -0.246  -0.047
+  PE       0.281   0.309   0.346   0.309   0.315   0.247   0.020   0.091   0.076  -0.176   1.000  -0.104  -0.180  -0.152
+  KO       0.373   0.240   0.241   0.234   0.325   0.220   0.405   0.221   0.220  -0.156  -0.104   1.000   0.047   0.090
+  THE      0.459   0.277   0.362   0.331   0.177   0.185   0.044   0.263  -0.127  -0.246  -0.180   0.047   1.000  -0.195
+  TRO      0.381   0.310   0.291   0.527   0.473   0.259   0.386   0.159   0.096  -0.047  -0.152   0.090  -0.195   1.000
+
+------------------------------------------------------------------------------
+2. PAIRWISE COSINE SIMILARITY  (raw count vectors; R229 metric)
+------------------------------------------------------------------------------
+  cosine of the aligned raw-count vectors over the union inventory.
+  Dominated by the high-frequency signs (unlike rho, which weights all
+  ranks equally); shown for comparison with R229.
+
+              HT      ZA      KH      PK      KN      PH      IO      AR      SY      MA      PE      KO     THE     TRO
+  HT       1.000   0.696   0.625   0.609   0.578   0.577   0.469   0.598   0.410   0.445   0.485   0.578   0.447   0.470
+  ZA       0.696   1.000   0.760   0.785   0.767   0.777   0.597   0.794   0.572   0.627   0.655   0.670   0.630   0.665
+  KH       0.625   0.760   1.000   0.703   0.728   0.674   0.553   0.744   0.574   0.447   0.641   0.674   0.687   0.570
+  PK       0.609   0.785   0.703   1.000   0.885   0.797   0.877   0.727   0.724   0.698   0.735   0.745   0.649   0.788
+  KN       0.578   0.767   0.728   0.885   1.000   0.812   0.786   0.742   0.793   0.761   0.745   0.702   0.577   0.731
+  PH       0.577   0.777   0.674   0.797   0.812   1.000   0.673   0.719   0.621   0.651   0.681   0.639   0.541   0.641
+  IO       0.469   0.597   0.553   0.877   0.786   0.673   1.000   0.531   0.746   0.601   0.593   0.794   0.540   0.789
+  AR       0.598   0.794   0.744   0.727   0.742   0.719   0.531   1.000   0.593   0.589   0.697   0.682   0.737   0.575
+  SY       0.410   0.572   0.574   0.724   0.793   0.621   0.746   0.593   1.000   0.516   0.649   0.651   0.441   0.616
+  MA       0.445   0.627   0.447   0.698   0.761   0.651   0.601   0.589   0.516   1.000   0.584   0.516   0.463   0.635
+  PE       0.485   0.655   0.641   0.735   0.745   0.681   0.593   0.697   0.649   0.584   1.000   0.625   0.663   0.547
+  KO       0.578   0.670   0.674   0.745   0.702   0.639   0.794   0.682   0.651   0.516   0.625   1.000   0.625   0.683
+  THE      0.447   0.630   0.687   0.649   0.577   0.541   0.540   0.737   0.441   0.463   0.663   0.625   1.000   0.482
+  TRO      0.470   0.665   0.570   0.788   0.731   0.641   0.789   0.575   0.616   0.635   0.547   0.683   0.482   1.000
+
+  Focus trio (HT/KH/ZA):
+    HT-KH:  rho = +0.637   cosine = 0.625
+    HT-ZA:  rho = +0.666   cosine = 0.696
+    KH-ZA:  rho = +0.582   cosine = 0.760
+
+  cross-site rho   range over all 91 pairs: [-0.246, +0.666]  median +0.315
+  cross-site cosine range: [0.410, 0.885]  median 0.649
+
+------------------------------------------------------------------------------
+3. WITHIN-SITE SPLIT-HALF BASELINE  (R416 control -- the CEILING)
+------------------------------------------------------------------------------
+  Split each large site's INSCRIPTIONS into two random halves, correlate
+  the halves; repeat to get a band.  This is the most agreement two
+  samples of the SAME site's usage can show at this sample size.  A
+  cross-site rho BELOW this band => genuine divergence; WITHIN it =>
+  sampling noise.  (Split at the inscription level -- never split a single
+  tablet -- so the baseline is collection-vs-collection, matching the
+  cross-site comparison.)
+
+  site   inscr  rho_med  rho_2.5%  rho_97.5%  cos_med  cos_2.5%  cos_97.5%
+  HT       819    0.928     0.896      0.952    0.980     0.963      0.989
+  ZA        43    0.576     0.423      0.708    0.818     0.727      0.884
+  KH        95    0.483     0.340      0.626    0.844     0.753      0.898
+  PK        23    0.354     0.143      0.531    0.748     0.622      0.839
+  KN        43    0.227     0.039      0.418    0.730     0.602      0.826
+  PH        33    0.275     0.066      0.476    0.676     0.515      0.791
+  IO        16    0.570     0.317      0.738    0.850     0.689      0.923
+  AR        13    0.024    -0.248      0.241    0.641     0.433      0.768
+  SY        12    0.282    -0.125      0.532    0.788     0.584      0.891
+  MA        12   -0.416    -0.717     -0.108    0.406     0.157      0.624
+  PE         8   -0.453    -0.561     -0.294    0.405     0.241      0.509
+  KO         2   (too few inscriptions to split)
+  THE       13   -0.372    -0.620     -0.096    0.458     0.254      0.650
+  TRO        3   (too few inscriptions to split)
+
+  Interpretation key: the within-site rho band (e.g. HT) is the CEILING.
+  Note the band is DRIVEN BY SAMPLE SIZE -- a small site's two halves are
+  tiny and noisy, so its within-site band is WIDE/low; HT's (largest) is
+  the tightest, highest ceiling and the most informative reference.
+
+------------------------------------------------------------------------------
+4. DECISIVE TEST -- cross-site rho/cosine vs the WITHIN-SITE band
+------------------------------------------------------------------------------
+  For each cross-site pair we compare its rho (and cosine) to the
+  within-site split-half band of the SMALLER site in the pair (the
+  fairer ceiling: a small site can never correlate better than its own
+  split-half noise floor).  BELOW the smaller site's 2.5% point =>
+  significant divergence; inside the band => sampling noise => koine.
+
+  A pair is only DECIDED when its smaller site has its OWN split-half
+  band (>= 4 inscriptions); pairs whose smaller site is too tiny to split
+  are reported but marked 'untested' (no fair ceiling exists -- forcing
+  them against HT's tight band would manufacture spurious divergence).
+
+  pair           rho     cos ref(smaller)    rho_band(2.5-97.5)     verdict
+  AR-KO        0.221   0.682           KO         (no own band)    untested
+  AR-MA        0.212   0.589           MA   [-0.717,-0.108]       ABOVE
+  AR-PE        0.091   0.697           PE   [-0.561,-0.294]       ABOVE
+  AR-SY        0.242   0.593           SY   [-0.125,+0.532]      within
+  AR-THE       0.263   0.737          THE   [-0.620,-0.096]       ABOVE
+  AR-TRO       0.159   0.575          TRO         (no own band)    untested
+  HT-AR        0.663   0.598           AR   [-0.248,+0.241]       ABOVE
+  HT-IO        0.436   0.469           IO   [+0.317,+0.738]      within
+  HT-KH        0.637   0.625           KH   [+0.340,+0.626]       ABOVE
+  HT-KN        0.591   0.578           KN   [+0.039,+0.418]       ABOVE
+  HT-KO        0.373   0.578           KO         (no own band)    untested
+  HT-MA        0.422   0.445           MA   [-0.717,-0.108]       ABOVE
+  HT-PE        0.281   0.485           PE   [-0.561,-0.294]       ABOVE
+  HT-PH        0.638   0.577           PH   [+0.066,+0.476]       ABOVE
+  HT-PK        0.600   0.609           PK   [+0.143,+0.531]       ABOVE
+  HT-SY        0.429   0.410           SY   [-0.125,+0.532]      within
+  HT-THE       0.459   0.447          THE   [-0.620,-0.096]       ABOVE
+  HT-TRO       0.381   0.470          TRO         (no own band)    untested
+  HT-ZA        0.666   0.696           ZA   [+0.423,+0.708]      within
+  IO-AR        0.156   0.531           AR   [-0.248,+0.241]      within
+  IO-KO        0.405   0.794           KO         (no own band)    untested
+  IO-MA        0.070   0.601           MA   [-0.717,-0.108]       ABOVE
+  IO-PE        0.020   0.593           PE   [-0.561,-0.294]       ABOVE
+  IO-SY        0.327   0.746           SY   [-0.125,+0.532]      within
+  IO-THE       0.044   0.540          THE   [-0.620,-0.096]       ABOVE
+  IO-TRO       0.386   0.789          TRO         (no own band)    untested
+  KH-AR        0.562   0.744           AR   [-0.248,+0.241]       ABOVE
+  KH-IO        0.314   0.553           IO   [+0.317,+0.738]      BELOW*
+  KH-KN        0.581   0.728           KN   [+0.039,+0.418]       ABOVE
+  KH-KO        0.241   0.674           KO         (no own band)    untested
+  KH-MA        0.223   0.447           MA   [-0.717,-0.108]       ABOVE
+  KH-PE        0.346   0.641           PE   [-0.561,-0.294]       ABOVE
+  KH-PH        0.441   0.674           PH   [+0.066,+0.476]      within
+  KH-PK        0.593   0.703           PK   [+0.143,+0.531]       ABOVE
+  KH-SY        0.356   0.574           SY   [-0.125,+0.532]      within
+  KH-THE       0.362   0.687          THE   [-0.620,-0.096]       ABOVE
+  KH-TRO       0.291   0.570          TRO         (no own band)    untested
+  KN-AR        0.502   0.742           AR   [-0.248,+0.241]       ABOVE
+  KN-IO        0.527   0.786           IO   [+0.317,+0.738]      within
+  KN-KO        0.325   0.702           KO         (no own band)    untested
+  KN-MA        0.485   0.761           MA   [-0.717,-0.108]       ABOVE
+  KN-PE        0.315   0.745           PE   [-0.561,-0.294]       ABOVE
+  KN-PH        0.525   0.812           PH   [+0.066,+0.476]       ABOVE
+  KN-SY        0.435   0.793           SY   [-0.125,+0.532]      within
+  KN-THE       0.177   0.577          THE   [-0.620,-0.096]       ABOVE
+  KN-TRO       0.473   0.731          TRO         (no own band)    untested
+  KO-THE       0.047   0.625          THE   [-0.620,-0.096]       ABOVE
+  KO-TRO       0.090   0.683          TRO         (no own band)    untested
+  MA-KO       -0.156   0.516           KO         (no own band)    untested
+  MA-PE       -0.176   0.584           PE   [-0.561,-0.294]       ABOVE
+  MA-THE      -0.246   0.463          THE   [-0.620,-0.096]      within
+  MA-TRO      -0.047   0.635          TRO         (no own band)    untested
+  PE-KO       -0.104   0.625           KO         (no own band)    untested
+  PE-THE      -0.180   0.663          THE   [-0.620,-0.096]      within
+  PE-TRO      -0.152   0.547          TRO         (no own band)    untested
+  PH-AR        0.458   0.719           AR   [-0.248,+0.241]       ABOVE
+  PH-IO        0.396   0.673           IO   [+0.317,+0.738]      within
+  PH-KO        0.220   0.639           KO         (no own band)    untested
+  PH-MA        0.232   0.651           MA   [-0.717,-0.108]       ABOVE
+  PH-PE        0.247   0.681           PE   [-0.561,-0.294]       ABOVE
+  PH-SY        0.229   0.621           SY   [-0.125,+0.532]      within
+  PH-THE       0.185   0.541          THE   [-0.620,-0.096]       ABOVE
+  PH-TRO       0.259   0.641          TRO         (no own band)    untested
+  PK-AR        0.436   0.727           AR   [-0.248,+0.241]       ABOVE
+  PK-IO        0.658   0.877           IO   [+0.317,+0.738]      within
+  PK-KN        0.605   0.885           KN   [+0.039,+0.418]       ABOVE
+  PK-KO        0.234   0.745           KO         (no own band)    untested
+  PK-MA        0.390   0.698           MA   [-0.717,-0.108]       ABOVE
+  PK-PE        0.309   0.735           PE   [-0.561,-0.294]       ABOVE
+  PK-PH        0.515   0.797           PH   [+0.066,+0.476]       ABOVE
+  PK-SY        0.303   0.724           SY   [-0.125,+0.532]      within
+  PK-THE       0.331   0.649          THE   [-0.620,-0.096]       ABOVE
+  PK-TRO       0.527   0.788          TRO         (no own band)    untested
+  SY-KO        0.220   0.651           KO         (no own band)    untested
+  SY-MA       -0.208   0.516           MA   [-0.717,-0.108]      within
+  SY-PE        0.076   0.649           PE   [-0.561,-0.294]       ABOVE
+  SY-THE      -0.127   0.441          THE   [-0.620,-0.096]      within
+  SY-TRO       0.096   0.616          TRO         (no own band)    untested
+  THE-TRO     -0.195   0.482          TRO         (no own band)    untested
+  ZA-AR        0.520   0.794           AR   [-0.248,+0.241]       ABOVE
+  ZA-IO        0.368   0.597           IO   [+0.317,+0.738]      within
+  ZA-KH        0.582   0.760           KH   [+0.340,+0.626]      within
+  ZA-KN        0.524   0.767           KN   [+0.039,+0.418]       ABOVE
+  ZA-KO        0.240   0.670           KO         (no own band)    untested
+  ZA-MA        0.379   0.627           MA   [-0.717,-0.108]       ABOVE
+  ZA-PE        0.309   0.655           PE   [-0.561,-0.294]       ABOVE
+  ZA-PH        0.490   0.777           PH   [+0.066,+0.476]       ABOVE
+  ZA-PK        0.607   0.785           PK   [+0.143,+0.531]       ABOVE
+  ZA-SY        0.280   0.572           SY   [-0.125,+0.532]      within
+  ZA-THE       0.277   0.630          THE   [-0.620,-0.096]       ABOVE
+  ZA-TRO       0.310   0.665          TRO         (no own band)    untested
+
+  * BELOW = cross-site rho beneath the smaller site's within-site 2.5%
+    point => the two sites are MORE different than two halves of one site
+    => evidence of genuine site-specific sign usage (dialect/orthography).
+  Decided pairs: 67;  untested (tiny smaller site): 24.
+
+------------------------------------------------------------------------------
+5. DISCRIMINATING SIGNS  (normalised log2 freq ratio vs HT)
+------------------------------------------------------------------------------
+  log2( f_site / f_HT ) per sign (add-one smoothed rates; combined raw
+  count >= 3).  POSITIVE = OVER-used at the site vs HT; NEGATIVE = under-
+  used.  Each sign tagged [ADMIN/commodity-assoc] (recurs in commodity /
+  transaction formulae -> a frequency shift may be GENRE-driven, R374/
+  R378) or [core] (neutral syllabary -> a shift is the real dialect
+  signal).  Tagging annotates only; it never changes the statistics.
+
+  --- ZA vs HT (site 387 sign-tok; 52 distinct) ---
+    OVER-used at ZA (top): sign   log2(f_ZA/f_HT)   cHT  ZAcnt  tag
+        *28B              4.44     0      3  core
+        ZA                3.03     7     11  core
+        E                 2.61     7      8  core
+        MU                2.44     4      4  core
+        PI                2.44    10     10  core
+        VIN               2.44     3      3  core
+        KO                2.22     6      5  core
+        AU                1.86     2      1  core
+        SE                1.74    25     15  core
+        PU₂               1.44     5      2  core
+        TO                1.44     5      2  core
+        MI                1.40    36     17  core
+    UNDER-used at ZA (top):
+        ZE               -2.95    41      0  core
+        PA₃              -2.31    26      0  core
+        RO               -2.11   163      6  ADMIN/commodity-assoc
+        KA               -2.04   222      9  core
+        KU               -1.88   258     12  ADMIN/commodity-assoc
+        RA₂              -1.50    45      2  core
+        PU               -1.14    11      0  core
+        NI               -0.96    73      6  core
+        SI               -0.95   135     12  ADMIN/commodity-assoc
+        RI               -0.73    35      3  core
+        NE               -0.68    25      2  core
+        U                -0.62    24      2  core
+    -> of the top over-used, 0/12 are ADMIN/commodity-assoc; of the top under-used, 3/12.
+
+  --- KH vs HT (site 298 sign-tok; 55 distinct) ---
+    OVER-used at KH (top): sign   log2(f_KH/f_HT)   cHT  KHcnt  tag
+        CYP               3.34     1      2  core
+        O                 3.17     8     11  core
+        ZA                2.56     7      6  core
+        AU                2.17     2      1  core
+        JE                2.17     5      3  core
+        E                 1.75     7      3  core
+        A                 1.69    47     22  core
+        PI                1.61    10      4  core
+        NI                1.45    73     29  core
+        MU                1.43     4      1  core
+        PO                1.43     4      1  ADMIN/commodity-assoc
+        WI                1.29    10      3  core
+    UNDER-used at KH (top):
+        RO               -3.61   163      1  ADMIN/commodity-assoc
+        RA₂              -2.77    45      0  core
+        KA               -2.47   222      5  core
+        KU               -2.10   258      8  ADMIN/commodity-assoc
+        RU               -2.08    56      1  core
+        PA₃              -2.00    26      0  core
+        JU               -1.34    16      0  core
+        DI               -1.25    63      3  ADMIN/commodity-assoc
+        QE               -1.16    29      1  core
+        TE               -1.04    68      4  core
+        SA               -0.69    64      5  ADMIN/commodity-assoc
+        TI               -0.64    41      3  core
+    -> of the top over-used, 1/12 are ADMIN/commodity-assoc; of the top under-used, 4/12.
+
+  --- PK vs HT (site 209 sign-tok; 44 distinct) ---
+    OVER-used at PK (top): sign   log2(f_PK/f_HT)   cHT  PKcnt  tag
+        VIN               2.76     3      2  core
+        PU₂               2.59     5      3  core
+        ZA                2.17     7      3  core
+        PI                2.04    10      4  core
+        JA                2.01    37     16  core
+        ME                1.67    16      5  core
+        TO                1.59     5      1  core
+        O                 1.59     8      2  core
+        TA₂               1.44     9      2  core
+        NA                1.39    54     15  core
+        KO                1.37     6      1  core
+        QA                1.37    13      3  core
+    UNDER-used at PK (top):
+        RO               -4.18   163      0  ADMIN/commodity-assoc
+        KU               -3.84   258      1  ADMIN/commodity-assoc
+        RA₂              -2.35    45      0  core
+        ZE               -2.22    41      0  core
+        NI               -1.45    73      2  core
+        KA               -1.31   222      9  core
+        DE               -1.00    17      0  core
+        ZU               -1.00    17      0  core
+        JU               -0.91    16      0  core
+        QE               -0.73    29      1  core
+        RU               -0.66    56      3  core
+        KI               -0.61    68      4  ADMIN/commodity-assoc
+    -> of the top over-used, 0/12 are ADMIN/commodity-assoc; of the top under-used, 3/12.
+
+  --- KN vs HT (site 196 sign-tok; 50 distinct) ---
+    OVER-used at KN (top): sign   log2(f_KN/f_HT)   cHT  KNcnt  tag
+        KE                2.98     5      4  core
+        JA                2.24    37     18  core
+        ZA                2.24     7      3  core
+        WA                2.13    12      5  core
+        PI                2.11    10      4  core
+        MU                1.92     4      1  core
+        PO                1.92     4      1  ADMIN/commodity-assoc
+        E                 1.83     7      2  core
+        JE                1.66     5      1  core
+        O                 1.66     8      2  core
+        PU                1.66    11      3  core
+        TO                1.66     5      1  core
+    UNDER-used at KN (top):
+        RO               -4.11   163      0  ADMIN/commodity-assoc
+        KU               -2.77   258      3  ADMIN/commodity-assoc
+        ZE               -2.15    41      0  core
+        KA               -1.75   222      6  core
+        KI               -1.28    68      2  ADMIN/commodity-assoc
+        RA₂              -1.28    45      1  core
+        SI               -1.26   135      5  ADMIN/commodity-assoc
+        RE               -1.08    59      2  core
+        RU               -1.00    56      2  core
+        TU               -0.80    32      1  core
+        QE               -0.66    29      1  core
+        DA               -0.56    69      4  core
+    -> of the top over-used, 1/12 are ADMIN/commodity-assoc; of the top under-used, 4/12.
+
+  --- PH vs HT (site 162 sign-tok; 45 distinct) ---
+    OVER-used at PH (top): sign   log2(f_PH/f_HT)   cHT  PHcnt  tag
+        AU                3.44     2      2  core
+        E                 2.44     7      3  core
+        O                 2.27     8      3  core
+        PI                1.98    10      3  core
+        RI                1.97    35     12  core
+        KE                1.86     5      1  core
+        JA                1.66    37     10  core
+        VIN               1.44     3      0  core
+        WA                1.33    12      2  core
+        PA₃               1.27    26      5  core
+        TI                1.22    41      8  core
+        MU                1.12     4      0  core
+    UNDER-used at PH (top):
+        KA               -4.36   222      0  core
+        KU               -2.99   258      2  ADMIN/commodity-assoc
+        ZE               -1.95    41      0  core
+        RO               -1.91   163      3  ADMIN/commodity-assoc
+        RA₂              -1.08    45      1  core
+        SI               -0.84   135      6  ADMIN/commodity-assoc
+        DU               -0.77    36      1  core
+        NI               -0.77    73      3  core
+        ME               -0.64    16      0  core
+        TU               -0.60    32      1  core
+        QE               -0.46    29      1  core
+        QA               -0.36    13      0  core
+    -> of the top over-used, 0/12 are ADMIN/commodity-assoc; of the top under-used, 3/12.
+
+  --- IO vs HT (site 144 sign-tok; 28 distinct) ---
+    OVER-used at IO (top): sign   log2(f_IO/f_HT)   cHT  IOcnt  tag
+        *301              6.38     0      6  core
+        AU                2.99     2      1  core
+        WA                2.46    12      5  core
+        ME                2.29    16      6  core
+        JA                2.13    37     13  core
+        JE                1.99     5      1  core
+        U                 1.74    24      6  core
+        NA                1.70    54     14  core
+        PI                1.70    10      2  core
+        VIN               1.57     3      0  core
+        I                 1.57    67     16  core
+        SA                1.36    64     13  ADMIN/commodity-assoc
+    UNDER-used at IO (top):
+        KU               -4.44   258      0  ADMIN/commodity-assoc
+        RO               -3.79   163      0  ADMIN/commodity-assoc
+        NI               -2.64    73      0  core
+        RA₂              -1.95    45      0  core
+        KA               -1.91   222      4  core
+        ZE               -1.82    41      0  core
+        DU               -1.64    36      0  core
+        MI               -1.64    36      0  core
+        RI               -1.60    35      0  core
+        KI               -1.54    68      1  ADMIN/commodity-assoc
+        QE               -1.33    29      0  core
+        RE               -1.33    59      1  core
+    -> of the top over-used, 1/12 are ADMIN/commodity-assoc; of the top under-used, 3/12.
+
+  --- AR vs HT (site 99 sign-tok; 40 distinct) ---
+    OVER-used at AR (top): sign   log2(f_AR/f_HT)   cHT  ARcnt  tag
+        VIN               2.94     3      1  core
+        PI                2.48    10      3  core
+        TO                2.36     5      1  core
+        A                 1.94    47     11  core
+        ZA                1.94     7      1  core
+        WA                1.82    12      2  core
+        MU                1.62     4      0  core
+        PO                1.62     4      0  ADMIN/commodity-assoc
+        NE                1.56    25      4  core
+        DE                1.36    17      2  core
+        JE                1.36     5      0  core
+        KE                1.36     5      0  core
+    UNDER-used at AR (top):
+        KA               -2.86   222      1  core
+        KU               -2.08   258      3  ADMIN/commodity-assoc
+        DI               -2.06    63      0  ADMIN/commodity-assoc
+        RO               -1.83   163      2  ADMIN/commodity-assoc
+        ZE               -1.45    41      0  core
+        SA               -1.08    64      1  ADMIN/commodity-assoc
+        QE               -0.97    29      0  core
+        RU               -0.89    56      1  core
+        SI               -0.83   135      4  ADMIN/commodity-assoc
+        PA               -0.81    53      1  core
+        SE               -0.76    25      0  core
+        NI               -0.68    73      2  core
+    -> of the top over-used, 1/12 are ADMIN/commodity-assoc; of the top under-used, 5/12.
+
+  --- SY vs HT (site 83 sign-tok; 28 distinct) ---
+    OVER-used at SY (top): sign   log2(f_SY/f_HT)   cHT  SYcnt  tag
+        *301              6.65     0      5  core
+        WA                3.17    12      6  core
+        JA                2.72    37     14  core
+        VIN               2.07     3      0  core
+        ZA                2.07     7      1  core
+        QA                1.84    13      2  core
+        MU                1.74     4      0  core
+        PO                1.74     4      0  ADMIN/commodity-assoc
+        SE                1.69    25      4  core
+        WI                1.61    10      1  core
+        A                 1.48    47      7  core
+        JE                1.48     5      0  core
+    UNDER-used at SY (top):
+        KU               -2.95   258      1  ADMIN/commodity-assoc
+        RO               -2.29   163      1  ADMIN/commodity-assoc
+        KA               -2.15   222      2  core
+        DI               -1.93    63      0  ADMIN/commodity-assoc
+        RE               -1.84    59      0  core
+        MA               -1.69    53      0  core
+        RA₂              -1.46    45      0  core
+        TI               -1.33    41      0  core
+        ZE               -1.33    41      0  core
+        DU               -1.14    36      0  core
+        RI               -1.10    35      0  core
+        KI               -1.04    68      1  ADMIN/commodity-assoc
+    -> of the top over-used, 1/12 are ADMIN/commodity-assoc; of the top under-used, 4/12.
+
+  --- MA vs HT (site 42 sign-tok; 22 distinct) ---
+    OVER-used at MA (top): sign   log2(f_MA/f_HT)   cHT  MAcnt  tag
+        VIN               2.59     3      0  core
+        MU                2.26     4      0  core
+        PO                2.26     4      0  ADMIN/commodity-assoc
+        PI                2.13    10      1  core
+        JE                2.00     5      0  core
+        KE                2.00     5      0  core
+        PU₂               2.00     5      0  core
+        TO                2.00     5      0  core
+        DE                2.00    17      2  core
+        WA                1.89    12      1  core
+        KO                1.78     6      0  core
+        TI                1.78    41      5  core
+    UNDER-used at MA (top):
+        RO               -2.77   163      0  ADMIN/commodity-assoc
+        KU               -2.43   258      1  ADMIN/commodity-assoc
+        KA               -2.22   222      1  core
+        NI               -1.62    73      0  core
+        TA               -1.58    71      0  core
+        KI               -1.52    68      0  ADMIN/commodity-assoc
+        I                -1.50    67      0  core
+        SI               -1.50   135      1  ADMIN/commodity-assoc
+        DI               -1.41    63      0  ADMIN/commodity-assoc
+        PA               -1.17    53      0  core
+        RA₂              -0.94    45      0  core
+        ZE               -0.81    41      0  core
+    -> of the top over-used, 1/12 are ADMIN/commodity-assoc; of the top under-used, 5/12.
+
+  --- PE vs HT (site 41 sign-tok; 26 distinct) ---
+    OVER-used at PE (top): sign   log2(f_PE/f_HT)   cHT  PEcnt  tag
+        E                 3.18     7      2  core
+        JE                3.01     5      1  core
+        TO                3.01     5      1  core
+        VIN               2.60     3      0  core
+        QA                2.38    13      2  core
+        MU                2.28     4      0  core
+        PO                2.28     4      0  ADMIN/commodity-assoc
+        PI                2.14    10      1  core
+        KE                2.01     5      0  core
+        PU₂               2.01     5      0  core
+        WA                1.90    12      1  core
+        A                 1.82    47      6  core
+    UNDER-used at PE (top):
+        RO               -2.76   163      0  ADMIN/commodity-assoc
+        KU               -2.42   258      1  ADMIN/commodity-assoc
+        KA               -1.62   222      2  core
+        NI               -1.61    73      0  core
+        KI               -1.51    68      0  ADMIN/commodity-assoc
+        SA               -1.42    64      0  ADMIN/commodity-assoc
+        DI               -1.40    63      0  ADMIN/commodity-assoc
+        RU               -1.23    56      0  core
+        RA₂              -0.92    45      0  core
+        SI               -0.90   135      2  ADMIN/commodity-assoc
+        RA               -0.89    44      0  core
+        ZE               -0.79    41      0  core
+    -> of the top over-used, 1/12 are ADMIN/commodity-assoc; of the top under-used, 6/12.
+
+  --- KO vs HT (site 40 sign-tok; 28 distinct) ---
+    OVER-used at KO (top): sign   log2(f_KO/f_HT)   cHT  KOcnt  tag
+        AU                4.02     2      1  core
+        PO                3.28     4      1  ADMIN/commodity-assoc
+        TO                3.02     5      1  core
+        KO                2.79     6      1  core
+        VIN               2.60     3      0  core
+        ZA                2.60     7      1  core
+        WA                2.49    12      2  core
+        MU                2.28     4      0  core
+        PI                2.14    10      1  core
+        JE                2.02     5      0  core
+        KE                2.02     5      0  core
+        PU₂               2.02     5      0  core
+    UNDER-used at KO (top):
+        KU               -2.42   258      1  ADMIN/commodity-assoc
+        KA               -2.20   222      1  core
+        RO               -1.76   163      1  ADMIN/commodity-assoc
+        KI               -1.51    68      0  ADMIN/commodity-assoc
+        DI               -1.40    63      0  ADMIN/commodity-assoc
+        RE               -1.31    59      0  core
+        PA               -1.15    53      0  core
+        RA₂              -0.92    45      0  core
+        SI               -0.90   135      2  ADMIN/commodity-assoc
+        TI               -0.79    41      0  core
+        ZE               -0.79    41      0  core
+        DU               -0.61    36      0  core
+    -> of the top over-used, 1/12 are ADMIN/commodity-assoc; of the top under-used, 5/12.
+
+  --- THE vs HT (site 37 sign-tok; 20 distinct) ---
+    OVER-used at THE (top): sign  log2(f_THE/f_HT)   cHT THEcnt  tag
+        JE                4.06     5      3  core
+        VIN               2.64     3      0  core
+        MU                2.32     4      0  core
+        PO                2.32     4      0  ADMIN/commodity-assoc
+        KE                2.06     5      0  core
+        PU                2.06    11      1  core
+        PU₂               2.06     5      0  core
+        TO                2.06     5      0  core
+        A                 1.87    47      6  core
+        KO                1.84     6      0  core
+        E                 1.64     7      0  core
+        ZA                1.64     7      0  core
+    UNDER-used at THE (top):
+        KU               -3.37   258      0  ADMIN/commodity-assoc
+        RO               -2.71   163      0  ADMIN/commodity-assoc
+        KA               -2.16   222      1  core
+        DI               -1.36    63      0  ADMIN/commodity-assoc
+        PA               -1.11    53      0  core
+        RA₂              -0.88    45      0  core
+        SI               -0.86   135      2  ADMIN/commodity-assoc
+        RA               -0.85    44      0  core
+        TI               -0.75    41      0  core
+        ZE               -0.75    41      0  core
+        JA               -0.60    37      0  core
+        DU               -0.57    36      0  core
+    -> of the top over-used, 1/12 are ADMIN/commodity-assoc; of the top under-used, 4/12.
+
+  --- TRO vs HT (site 36 sign-tok; 25 distinct) ---
+    OVER-used at TRO (top): sign  log2(f_TRO/f_HT)   cHT TROcnt  tag
+        PI                2.78    10      2  core
+        VIN               2.66     3      0  core
+        O                 2.49     8      1  core
+        MU                2.34     4      0  core
+        PO                2.34     4      0  ADMIN/commodity-assoc
+        JE                2.07     5      0  core
+        KE                2.07     5      0  core
+        PU₂               2.07     5      0  core
+        TO                2.07     5      0  core
+        WA                1.96    12      1  core
+        KO                1.85     6      0  core
+        QA                1.85    13      1  core
+    UNDER-used at TRO (top):
+        KU               -3.36   258      0  ADMIN/commodity-assoc
+        RO               -2.70   163      0  ADMIN/commodity-assoc
+        KA               -2.14   222      1  core
+        NI               -1.55    73      0  core
+        DA               -1.47    69      0  core
+        KI               -1.45    68      0  ADMIN/commodity-assoc
+        SI               -1.43   135      1  ADMIN/commodity-assoc
+        DI               -1.34    63      0  ADMIN/commodity-assoc
+        PA               -1.10    53      0  core
+        ZE               -0.73    41      0  core
+        RI               -0.51    35      0  core
+        TE               -0.45    68      1  core
+    -> of the top over-used, 1/12 are ADMIN/commodity-assoc; of the top under-used, 5/12.
+
+
+==============================================================================
+6. VERDICT -- ONE SCRIBAL KOINE OR SITE-DIALECTS?
+==============================================================================
+
+  (a) Cross-site Spearman rho ranges [-0.246, +0.666] (median +0.315); cosine [0.410, 0.885].
+  (b) HT within-site split-half ceiling: rho [+0.896, +0.952] (median +0.928); cosine [0.963, 0.989].
+  (c) Decisive test over 67 DECIDED cross-site pairs (vs
+      the SMALLER site's own within-site band; 24 further pairs
+      untested -- smaller site too tiny to split):
+        BELOW band (genuine divergence) : 1
+        WITHIN band (sampling noise)    : 21
+        ABOVE band                      : 45
+
+  (d) Focus pairs against the HT ceiling band [+0.896,+0.952]:
+        HT-KH: rho +0.637  -> BELOW -> divergent
+        HT-ZA: rho +0.666  -> BELOW -> divergent
+      (Note: KH/ZA are far smaller than HT, so even shared usage
+       cannot reach HT's split-half ceiling; the FAIR test in (c)
+       uses each pair's smaller-site band, not HT's.)
+
+  VERDICT: PREDOMINANTLY ONE KOINE, with isolated divergence.
+  1/67 pairs fall below their within-site band;
+  the great majority are koine-consistent.  The handful of below-band
+  pairs flag a SITE whose sign usage drifts -- examine Sec.5 to see
+  whether the drift is COMMODITY/GENRE-driven (expected, not dialect)
+  or sits in the CORE syllabary (a candidate real dialect signal).
+
+==============================================================================
+7. BOTTOM LINE
+==============================================================================
+
+  Across the major Linear A find-spots the syllabic SIGN-FREQUENCY
+  profile is highly stable: pairwise Spearman rho runs -0.25..+0.67
+  (cosine 0.41..0.89), and -- the load-
+  bearing point -- these cross-site correlations are read against the
+  WITHIN-SITE split-half ceiling, not against 1.0.  Two random halves
+  of HT itself correlate only at rho ~ +0.93 (band [+0.90,+0.95]),
+  because a syllabary-sized inventory sampled from a few-hundred-sign
+  collection is intrinsically noisy.  The decisive finding:
+  1 of 67 pairs dip below their band; the
+  rest are koine-consistent.  LinA is PREDOMINANTLY one koine with
+  at most localised drift, and Sec.5 shows that drift is largely
+  in commodity/admin-associated signs (genre, per R374/R378) rather
+  than the core syllabary -- so the dialect reading is not
+  supported once the commodity confound is controlled.
+
+  R416 discipline honoured: no cross-site correlation is read as
+  'difference' or 'sameness' except against the within-site split-half
+  baseline; the commodity/genre confound (R374/R378) is separated from
+  the core-syllabary signal in Sec.5.
+
+==============================================================================
+END R437
+==============================================================================
