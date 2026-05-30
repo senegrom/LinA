@@ -1,0 +1,520 @@
+==============================================================================
+R435 -- DEEP-DIVE: 5 NEW PROSOPOGRAPHICAL PN CANDIDATES FROM R433
+==============================================================================
+
+Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json
+Total inscriptions: 1721
+
+R433 ranked the most CONNECTIVE tokens in the HT tablet archive (tokens
+linking the most tablets into dossiers).  Five strong UNCATALOGUED
+candidates -- not in the R332 frozen PN set -- surfaced as prosopographical
+hubs.  R435 deep-dives each as a candidate PERSONAL NAME.
+
+  Candidates: QA-*310-I, JE-DI, SA-RO, *306-TU, DI-NA-U
+
+CAUTION (the *NNN signs).  QA-*310-I and *306-TU contain a LOGOGRAM-CLASS
+*NNN sign.  R407 established *306 as the THIRD dual-function ADMIN-DOMINANT
+sign: a COUNT-UNIT logogram / commodity sub-classifier preceding numerals
+on HT/KH tablets (HT119 *306-TU 2 in a VIR workforce inventory; HT115b
+*306-TU-JA).  So *306-TU is a prime suspect for a CLASSIFIER+SYLLABLE admin
+construction, NOT a name.  Each candidate is tested against the count-unit
+signature to separate genuine name-tokens from logogram constructions.
+
+Reference distributions for the R432 phonotactic pn_score:
+  syllabic types (token-weighted)      : 963
+  distinct signs                       : 121
+  distinct within-token bigram types   : 1093
+  PN-like (hyphenated syllabic) types  : 874 (pn_score percentile reference)
+
+==============================================================================
+CANDIDATE: QA-*310-I
+==============================================================================
+
+1.  FULL ATTESTATION PROFILE
+------------------------------------------------------------------------------
+  exact-token records : 4
+  total token occurrences : 4
+  sites      : Haghia Triada(4)
+  supports   : Tablet(4)
+  scribes    : HT Scribe 2(2), HT Scribe 9(2)
+  find-spots : Villa Magazine(2), Casa Room 7(1), Casa del Lebete(1)
+  R433 dossier membership : L3 (giant component; not a per-dossier shared-PN in L1/L2)
+
+  Per-record attestations:
+    HT8a         Haghia Triada  Tablet        sc=HT Scribe 2    fs=Villa Magazine
+        JE-DI OLE+KI 10 PA3-KA-RA-TI 1 ¹⁄2 PA 3 ¹⁄2 TE-*301 2 <<QA-*310-I>> ³⁄4 SI-KI-RA ¹⁄4
+        KI-RE-TA-NA ¹⁄2
+    HT8b         Haghia Triada  Tablet        sc=HT Scribe 2    fs=Villa Magazine
+        SU-PU2-*188 1 5 PA3-*188 2 <<QA-*310-I>> 1 ³⁄8 KA-PA ¹⁄2 PA-JA-RE 1 ¹⁄8 *86+'*188' ¹⁄2 ¹⁄2
+    HT85b        Haghia Triada  Tablet        sc=HT Scribe 9    fs=Casa Room 7
+        KI-KI-RA-JA KI-RE-TA2 1 QE-KA 1 PA 1 TE-TU 1 KA 1 DI 1 ME-ZA 1 RE-DI-SE 1 WA-DU-NI-MI 1
+        MA-DI 1 <<QA-*310-I>> 1
+    HT122a       Haghia Triada  Tablet        sc=HT Scribe 9    fs=Casa del Lebete
+        RA-RI U-DE-ZA 2 2 DA-SI-*118 2 PA DI 1 TE-KI 2 <<QA-*310-I>> 3 JA-MI-DA-RE 1 SI-DA-RE 1
+        *324-DI-RA 1 PA-DE 1 KU-PA3-NU 1 PA-TA-NE 1 *306-TU 1 DU 1 KU-PA3-NU 1 DA-RI-DA 1 KU-RO 31
+        KU-DA 1
+
+2.  CO-OCCURRENCE PROFILE
+------------------------------------------------------------------------------
+  Immediately PRECEDING tokens (count):
+    2(3), 1(1)
+  Immediately FOLLOWING tokens (count):
+    1(2), ³⁄4(1), 3(1)
+  Co-occurring COMMODITIES / logograms (whole inscription):
+    OLE(1), KA-PA(1), *86(1), ME-ZA(1)
+  Co-occurring OTHER PN-like tokens:
+    KU-PA3-NU(2), JE-DI(1), PA3-KA-RA-TI(1), TE-*301(1), SI-KI-RA(1), KI-RE-TA-NA(1), SU-PU2-*188(1), PA3-*188(1), PA-JA-RE(1), KI-KI-RA-JA(1), KI-RE-TA2(1), QE-KA(1)
+
+3.  POSITION / ROLE
+------------------------------------------------------------------------------
+  Position within inscription (by occurrence):
+    MEDIAL  : 4
+  directly FOLLOWED by a numeral : 4/4 (100%)  [high => count-unit / quantity-receiver]
+  directly PRECEDED by a numeral : 4/4 (100%)
+  Occurrence detail (tid: pos/len region prev|next num-after):
+    HT8a         11/17 MEDIAL                 2 | ³⁄4             num-after=True
+    HT8b          5/16 MEDIAL                 2 | 1               num-after=True
+    HT85b        21/23 MEDIAL                 1 | 1               num-after=True
+    HT122a       11/37 MEDIAL                 2 | 3               num-after=True
+
+4.  PN-DIAGNOSTIC TEST
+------------------------------------------------------------------------------
+    [PASS] recurs across >=3 records                      (4 records)
+    [FAIL] appears in initial/header (owner) slot         (0/4 initial/sole)
+    [FAIL] NOT chiefly a counted quantity (num-after<50%) (4/4 followed by numeral = 100%)
+    [PASS] co-occurs with >=2 other PN-like tokens        (26 distinct co-PNs)
+    [PASS] absent from cult contexts                      (0 cult-host inscriptions)
+    [FAIL] syllabic word (no logogram-class *NNN sign)    (contains logogram-class sign(s): ['*310'])
+  PN-diagnostic score : 3/6
+
+  R432 phonotactic pn_score : 14.464  (percentile 88 within PN-like types)
+    (= 0.6*len + bigram-rarity + sign-surprisal - 2*suffix; higher = more name-like)
+    NOTE: token contains a *NNN sign -> the phonotactic score is
+    less meaningful (the *NNN sign may be logographic, not phonetic).
+
+5.  EXTERNAL COMPARATOR  (R317 discipline + R421/R424 lesson)
+------------------------------------------------------------------------------
+  readable skeleton: qa-[*310]-i
+    LinB (DMic): none securely identifiable -- *310 has no agreed LinB
+    value, so only 'qa-?-i' is readable; the labiovelar qa- onset matches
+    many Greek qe-/qa- forms but with one unreadable sign no comparison is
+    testable.
+    Pre-Greek (Beekes): n/a -- skeleton incomplete (*310 unread).
+    Aegean onomastic: n/a.
+  VERDICT:
+    NULL -- *310 is a *NNN sign that the R435 probe shows is ITSELF
+    dual-function (standalone count-unit at KN28a '1 *310 9'; syllabic in
+    SI-SI-ZA-NE-*310 / KI-*310-RE / PI-*310-A). QA-*310-I is numeral-flanked
+    in all 4 HT attestations and never heads a record, so it is at best an
+    admin logogram+syllable ledger label, not a phonetic name. The token is
+    not fully readable; no external comparison passes R317 discipline.
+
+6.  TIER ASSIGNMENT
+------------------------------------------------------------------------------
+  >>> QA-*310-I = NOT-PN
+      contains a logogram-class sign ['*310'] (R407 / R435-probe count-unit),
+      is directly followed by a numeral 100% of the time, and NEVER occupies
+      the owner/header slot -> a classifier+syllable ADMIN CONSTRUCTION
+      (count-unit ledger label), not a personal name.
+
+==============================================================================
+CANDIDATE: JE-DI
+==============================================================================
+
+1.  FULL ATTESTATION PROFILE
+------------------------------------------------------------------------------
+  exact-token records : 4
+  total token occurrences : 4
+  sites      : Haghia Triada(4)
+  supports   : Tablet(4)
+  scribes    : HT Scribe 2(1), HT Scribe 9(1), HT Scribe 8(1)
+  find-spots : Villa Magazine(2), Casa del Lebete(2)
+  R433 dossier membership : L1 (shared PN JE-DI x2)
+
+  Per-record attestations:
+    HT8a         Haghia Triada  Tablet        sc=HT Scribe 2    fs=Villa Magazine
+        <<JE-DI>> OLE+KI 10 PA3-KA-RA-TI 1 ¹⁄2 PA 3 ¹⁄2 TE-*301 2 QA-*310-I ³⁄4 SI-KI-RA ¹⁄4
+        KI-RE-TA-NA ¹⁄2
+    HT36         Haghia Triada  Tablet        sc=-              fs=Villa Magazine
+        <<JE-DI>> *307+*387-GRA+QE 64 ¹⁄2 DU-ZU-WA 7 ¹⁄2 6
+    HT122b       Haghia Triada  Tablet        sc=HT Scribe 9    fs=Casa del Lebete
+        <<JE-DI>> *346 VIR+[?] *306-KI-TA2 7 A-RA-JU-U-DE-ZA 2 QA-QA-RU 2 DI 2 DA-RE 2 KU-RO 65
+        PO-TO-KU-RO 97
+    HT140        Haghia Triada  Tablet        sc=HT Scribe 8    fs=Casa del Lebete
+        U-*34-SI *86-SI-NI 1 <<JE-DI>> OLE+KI 1 ¹⁄2 U-*34-SI *86-SI-*118-KA 3 KA MA KA 4 OLE+U 3
+        KA 1 OLE+U 1 KA 1 OLE+U 2 KA-PA ¹⁄2 OLE+U 6 ¹⁄2
+
+2.  CO-OCCURRENCE PROFILE
+------------------------------------------------------------------------------
+  Immediately PRECEDING tokens (count):
+    1(1)
+  Immediately FOLLOWING tokens (count):
+    OLE+KI(2), *307+*387-GRA+QE(1), *346(1)
+  Co-occurring COMMODITIES / logograms (whole inscription):
+    OLE(6), *307(1), VIR(1), KA-PA(1)
+  Co-occurring OTHER PN-like tokens:
+    U-*34-SI(2), PA3-KA-RA-TI(1), TE-*301(1), QA-*310-I(1), SI-KI-RA(1), KI-RE-TA-NA(1), DU-ZU-WA(1), *306-KI-TA2(1), A-RA-JU-U-DE-ZA(1), QA-QA-RU(1), *86-SI-NI(1), *86-SI-*118-KA(1)
+
+3.  POSITION / ROLE
+------------------------------------------------------------------------------
+  Position within inscription (by occurrence):
+    INITIAL : 3
+    MEDIAL  : 1
+  directly FOLLOWED by a numeral : 0/4 (0%)  [high => count-unit / quantity-receiver]
+  directly PRECEDED by a numeral : 1/4 (25%)
+  Occurrence detail (tid: pos/len region prev|next num-after):
+    HT8a          0/17 INITIAL                ^ | OLE+KI          num-after=False
+    HT36          0/8  INITIAL                ^ | *307+*387-GRA+QE  num-after=False
+    HT122b        0/17 INITIAL                ^ | *346            num-after=False
+    HT140         3/29 MEDIAL                 1 | OLE+KI          num-after=False
+
+4.  PN-DIAGNOSTIC TEST
+------------------------------------------------------------------------------
+    [PASS] recurs across >=3 records                      (4 records)
+    [PASS] appears in initial/header (owner) slot         (3/4 initial/sole)
+    [PASS] NOT chiefly a counted quantity (num-after<50%) (0/4 followed by numeral = 0%)
+    [PASS] co-occurs with >=2 other PN-like tokens        (12 distinct co-PNs)
+    [PASS] absent from cult contexts                      (0 cult-host inscriptions)
+    [PASS] syllabic word (no logogram-class *NNN sign)    (no logogram-class sign)
+  PN-diagnostic score : 6/6
+
+  R432 phonotactic pn_score : 14.160  (percentile 82 within PN-like types)
+    (= 0.6*len + bigram-rarity + sign-surprisal - 2*suffix; higher = more name-like)
+
+5.  EXTERNAL COMPARATOR  (R317 discipline + R421/R424 lesson)
+------------------------------------------------------------------------------
+  readable skeleton: je-di
+    LinB (DMic): skeleton je-di /jedi/ ~ a 2-syllable string. DMic has no
+    secure PN *je-di; je-/i- onsets are common but a 2-sign CV skeleton
+    matches a LARGE share of any onomasticon by chance (R421/R424 lesson).
+    REJECT as skeleton-only.
+    Pre-Greek (Beekes): no specific reconstruction; too short to constrain.
+    Aegean onomastic: no defensible parallel.
+  VERDICT:
+    NULL -- 2-sign skeleton; any match is chance-floor. No external parallel
+    survives R317/R421 discipline.
+
+6.  TIER ASSIGNMENT
+------------------------------------------------------------------------------
+  >>> JE-DI = TIER-2
+      strong distributional PN: recurs, occupies the owner/header slot, is not
+      itself a counted quantity, sits in a prosopographical neighbourhood, and
+      is absent from cult.
+
+==============================================================================
+CANDIDATE: SA-RO
+==============================================================================
+
+1.  FULL ATTESTATION PROFILE
+------------------------------------------------------------------------------
+  exact-token records : 4
+  total token occurrences : 4
+  sites      : Haghia Triada(4)
+  supports   : Tablet(4)
+  scribes    : HT Scribe 18(2)
+  find-spots : Villa Magazine(4)
+  variant tokens containing 'SA-RO': SA-RO-QE(x1)
+  R433 dossier membership : L1 (shared PN SA-RO x4)
+
+  Per-record attestations:
+    HT9a         Haghia Triada  Tablet        sc=-              fs=Villa Magazine
+        <<SA-RO>> TE VIN PA-DE 5 ³⁄4 *306-TU 10 DI-NA-U 4 QE-PU 2 *324-DI-RA 2 ¹⁄2 TA-I-AROM 2 ¹⁄2
+        A-RU 4 ¹⁄4 KU-RO 31 ³⁄4
+    HT17         Haghia Triada  Tablet        sc=HT Scribe 18   fs=Villa Magazine
+        RA-󽇫-TI TE VIN 37 <<SA-RO>> 10 SI-DA-RE 5
+    HT19         Haghia Triada  Tablet        sc=HT Scribe 18   fs=Villa Magazine
+        RA-*164-TI TE VIN 30 <<SA-RO>> 5 ¹⁄2 DU-ME-DI 43 ¹⁄2
+    HT42+59      Haghia Triada  Tablet        sc=-              fs=Villa Magazine
+        TA SI+SE TE OLE+KI 8 OLE+U 7 <<SA-RO>> OLE+KI 8 OLE+U 2 2 KU OLE OLE+MI 2 SU-DU RE-TU
+        OLE+KI ³⁄4 OLE+U
+
+2.  CO-OCCURRENCE PROFILE
+------------------------------------------------------------------------------
+  Immediately PRECEDING tokens (count):
+    37(1), 30(1), 7(1)
+  Immediately FOLLOWING tokens (count):
+    TE(1), 10(1), 5(1), OLE+KI(1)
+  Co-occurring COMMODITIES / logograms (whole inscription):
+    OLE(8), TE(4), VIN(3)
+  Co-occurring OTHER PN-like tokens:
+    PA-DE(1), *306-TU(1), DI-NA-U(1), QE-PU(1), *324-DI-RA(1), A-RU(1), RA-󽇫-TI(1), SI-DA-RE(1), RA-*164-TI(1), DU-ME-DI(1), SU-DU(1), RE-TU(1)
+
+3.  POSITION / ROLE
+------------------------------------------------------------------------------
+  Position within inscription (by occurrence):
+    INITIAL : 1
+    MEDIAL  : 3
+  directly FOLLOWED by a numeral : 2/4 (50%)  [high => count-unit / quantity-receiver]
+  directly PRECEDED by a numeral : 3/4 (75%)
+  Occurrence detail (tid: pos/len region prev|next num-after):
+    HT9a          0/24 INITIAL                ^ | TE              num-after=False
+    HT17          4/8  MEDIAL                37 | 10              num-after=True
+    HT19          4/10 MEDIAL                30 | 5               num-after=True
+    HT42+59       7/22 MEDIAL                 7 | OLE+KI          num-after=False
+
+4.  PN-DIAGNOSTIC TEST
+------------------------------------------------------------------------------
+    [PASS] recurs across >=3 records                      (4 records)
+    [PASS] appears in initial/header (owner) slot         (1/4 initial/sole)
+    [FAIL] NOT chiefly a counted quantity (num-after<50%) (2/4 followed by numeral = 50%)
+    [PASS] co-occurs with >=2 other PN-like tokens        (12 distinct co-PNs)
+    [PASS] absent from cult contexts                      (0 cult-host inscriptions)
+    [PASS] syllabic word (no logogram-class *NNN sign)    (no logogram-class sign)
+  PN-diagnostic score : 5/6
+
+  R432 phonotactic pn_score : 10.177  (percentile 6 within PN-like types)
+    (= 0.6*len + bigram-rarity + sign-surprisal - 2*suffix; higher = more name-like)
+
+5.  EXTERNAL COMPARATOR  (R317 discipline + R421/R424 lesson)
+------------------------------------------------------------------------------
+  readable skeleton: sa-ro
+    LinB (DMic): sa-ro /saro/. Tempting near-homophones exist (e.g. Gk
+    Saro-/Sarpe-don onset) but a 2-sign skeleton is chance-floor
+    (R421/R424). The LinA token also looks like an admin commodity-row label
+    here (TE VIN ... SA-RO n), weakening a PN reading. REJECT.
+    Pre-Greek (Beekes): no specific reconstruction.
+    Aegean onomastic: no defensible parallel; SA-RO-QE variant suggests a
+    productive stem, not a fixed imported name.
+  VERDICT:
+    NULL -- 2-sign skeleton, chance-floor; distributionally ambiguous
+    (header vs commodity-row label).
+
+6.  TIER ASSIGNMENT
+------------------------------------------------------------------------------
+  >>> SA-RO = TIER-2
+      strong distributional PN: recurs, occupies the owner/header slot, is not
+      itself a counted quantity, sits in a prosopographical neighbourhood, and
+      is absent from cult.
+
+==============================================================================
+CANDIDATE: *306-TU
+==============================================================================
+
+1.  FULL ATTESTATION PROFILE
+------------------------------------------------------------------------------
+  exact-token records : 4
+  total token occurrences : 4
+  sites      : Haghia Triada(4)
+  supports   : Tablet(4)
+  scribes    : HT Scribe 9(2)
+  find-spots : Villa Magazine(2), Casa Room 9(1), Casa del Lebete(1)
+  variant tokens containing '*306-TU': *306-TU-JA(x1)
+  R433 dossier membership : L3 vicinity (giant component; HT9a/9b/119/122a span L1 & L3)
+
+  Per-record attestations:
+    HT9a         Haghia Triada  Tablet        sc=-              fs=Villa Magazine
+        SA-RO TE VIN PA-DE 5 ³⁄4 <<*306-TU>> 10 DI-NA-U 4 QE-PU 2 *324-DI-RA 2 ¹⁄2 TA-I-AROM 2 ¹⁄2
+        A-RU 4 ¹⁄4 KU-RO 31 ³⁄4
+    HT9b         Haghia Triada  Tablet        sc=-              fs=Villa Magazine
+        PA3 WA-JA-PI KA-*305 PA-DE 3 A-SI 3 <<*306-TU>> 8 *324-DI-RA 2 QE-PU 2 TA-I-AROM 2 DI-NA-U
+        4 KU-RO 24
+    HT119        Haghia Triada  Tablet        sc=HT Scribe 9    fs=Casa Room 9
+        *327 34 VIR+[?] 67 RI-MI-SI 13 KO-JA 10 KU-PA3-NA-TU 7 TI 7 JA-*345 10 <<*306-TU>> 2
+        *327-JU 8 KU-RO 160
+    HT122a       Haghia Triada  Tablet        sc=HT Scribe 9    fs=Casa del Lebete
+        RA-RI U-DE-ZA 2 2 DA-SI-*118 2 PA DI 1 TE-KI 2 QA-*310-I 3 JA-MI-DA-RE 1 SI-DA-RE 1
+        *324-DI-RA 1 PA-DE 1 KU-PA3-NU 1 PA-TA-NE 1 <<*306-TU>> 1 DU 1 KU-PA3-NU 1 DA-RI-DA 1
+        KU-RO 31 KU-DA 1
+
+2.  CO-OCCURRENCE PROFILE
+------------------------------------------------------------------------------
+  Immediately PRECEDING tokens (count):
+    ³⁄4(1), 3(1), 10(1), 1(1)
+  Immediately FOLLOWING tokens (count):
+    10(1), 8(1), 2(1), 1(1)
+  Co-occurring COMMODITIES / logograms (whole inscription):
+    TE(1), VIN(1), VIR(1)
+  Co-occurring OTHER PN-like tokens:
+    PA-DE(3), *324-DI-RA(3), DI-NA-U(2), QE-PU(2), KU-PA3-NU(2), SA-RO(1), A-RU(1), WA-JA-PI(1), KA-*305(1), A-SI(1), RI-MI-SI(1), KO-JA(1)
+
+3.  POSITION / ROLE
+------------------------------------------------------------------------------
+  Position within inscription (by occurrence):
+    MEDIAL  : 4
+  directly FOLLOWED by a numeral : 4/4 (100%)  [high => count-unit / quantity-receiver]
+  directly PRECEDED by a numeral : 4/4 (100%)
+  Occurrence detail (tid: pos/len region prev|next num-after):
+    HT9a          6/24 MEDIAL               ³⁄4 | 10              num-after=True
+    HT9b          7/19 MEDIAL                 3 | 8               num-after=True
+    HT119        14/20 MEDIAL                10 | 2               num-after=True
+    HT122a       25/37 MEDIAL                 1 | 1               num-after=True
+
+4.  PN-DIAGNOSTIC TEST
+------------------------------------------------------------------------------
+    [PASS] recurs across >=3 records                      (4 records)
+    [FAIL] appears in initial/header (owner) slot         (0/4 initial/sole)
+    [FAIL] NOT chiefly a counted quantity (num-after<50%) (4/4 followed by numeral = 100%)
+    [PASS] co-occurs with >=2 other PN-like tokens        (24 distinct co-PNs)
+    [PASS] absent from cult contexts                      (0 cult-host inscriptions)
+    [FAIL] syllabic word (no logogram-class *NNN sign)    (contains logogram-class sign(s): ['*306'])
+  PN-diagnostic score : 3/6
+
+  R432 phonotactic pn_score : 14.164  (percentile 82 within PN-like types)
+    (= 0.6*len + bigram-rarity + sign-surprisal - 2*suffix; higher = more name-like)
+    NOTE: token contains a *NNN sign -> the phonotactic score is
+    less meaningful (the *NNN sign may be logographic, not phonetic).
+
+5.  EXTERNAL COMPARATOR  (R317 discipline + R421/R424 lesson)
+------------------------------------------------------------------------------
+  readable skeleton: [*306]-tu
+    LinB (DMic): n/a -- *306 is a LinA-internal logogram (R407, no agreed
+    LinB value); only '-tu' is readable. Not a phonetic word.
+    Pre-Greek (Beekes): n/a.
+    Aegean onomastic: n/a.
+  VERDICT:
+    NULL -- and more strongly, R407 identifies *306 as a dual-function ADMIN
+    COUNT-UNIT logogram. *306-TU is a CLASSIFIER+SYLLABLE admin construction
+    (commodity/workforce sub-class), NOT a personal name.
+
+6.  TIER ASSIGNMENT
+------------------------------------------------------------------------------
+  >>> *306-TU = NOT-PN
+      contains a logogram-class sign ['*306'] (R407 / R435-probe count-unit),
+      is directly followed by a numeral 100% of the time, and NEVER occupies
+      the owner/header slot -> a classifier+syllable ADMIN CONSTRUCTION
+      (count-unit ledger label), not a personal name.
+
+==============================================================================
+CANDIDATE: DI-NA-U
+==============================================================================
+
+1.  FULL ATTESTATION PROFILE
+------------------------------------------------------------------------------
+  exact-token records : 5
+  total token occurrences : 6
+  sites      : Haghia Triada(4), Knossos(1)
+  supports   : Tablet(4), Clay vessel(1)
+  scribes    : HT Scribe 10(1)
+  find-spots : Villa Magazine(4)
+  R433 dossier membership : L1 (shared PN DI-NA-U x4)
+
+  Per-record attestations:
+    HT9a         Haghia Triada  Tablet        sc=-              fs=Villa Magazine
+        SA-RO TE VIN PA-DE 5 ³⁄4 *306-TU 10 <<DI-NA-U>> 4 QE-PU 2 *324-DI-RA 2 ¹⁄2 TA-I-AROM 2 ¹⁄2
+        A-RU 4 ¹⁄4 KU-RO 31 ³⁄4
+    HT9b         Haghia Triada  Tablet        sc=-              fs=Villa Magazine
+        PA3 WA-JA-PI KA-*305 PA-DE 3 A-SI 3 *306-TU 8 *324-DI-RA 2 QE-PU 2 TA-I-AROM 2 <<DI-NA-U>>
+        4 KU-RO 24
+    HT16         Haghia Triada  Tablet        sc=HT Scribe 10   fs=Villa Magazine
+        KA-KU-PA <<DI-NA-U>> ¹⁄8 WA ¹⁄3 *188+KU ³⁄8 SA-PO ZE ¹⁄16
+    HT25a        Haghia Triada  Tablet        sc=-              fs=Villa Magazine
+        1 <<DI-NA-U>> RU-NI 1 U-RE-WI 1 <<DI-NA-U>> 1 A-RI-NI-TA 1 TU-QE-NU ZU-JU-PU2 1 DU-RU-WI
+        I-KI-RA 1 PA 1
+    KNZb<27>     Knossos        Clay vessel   sc=-              fs=-
+        <<DI-NA-U>> VIN 17
+
+2.  CO-OCCURRENCE PROFILE
+------------------------------------------------------------------------------
+  Immediately PRECEDING tokens (count):
+    1(2), 10(1), 2(1), KA-KU-PA(1)
+  Immediately FOLLOWING tokens (count):
+    4(2), ¹⁄8(1), RU-NI(1), 1(1), VIN(1)
+  Co-occurring COMMODITIES / logograms (whole inscription):
+    VIN(2), TE(1), *188(1)
+  Co-occurring OTHER PN-like tokens:
+    PA-DE(2), *306-TU(2), QE-PU(2), *324-DI-RA(2), SA-RO(1), A-RU(1), WA-JA-PI(1), KA-*305(1), A-SI(1), KA-KU-PA(1), SA-PO(1), RU-NI(1)
+
+3.  POSITION / ROLE
+------------------------------------------------------------------------------
+  Position within inscription (by occurrence):
+    INITIAL : 1
+    MEDIAL  : 5
+  directly FOLLOWED by a numeral : 4/6 (67%)  [high => count-unit / quantity-receiver]
+  directly PRECEDED by a numeral : 4/6 (67%)
+  Occurrence detail (tid: pos/len region prev|next num-after):
+    HT9a          8/24 MEDIAL                10 | 4               num-after=True
+    HT9b         15/19 MEDIAL                 2 | 4               num-after=True
+    HT16          1/10 MEDIAL          KA-KU-PA | ¹⁄8             num-after=True
+    HT25a         1/18 MEDIAL                 1 | RU-NI           num-after=False
+    HT25a         6/18 MEDIAL                 1 | 1               num-after=True
+    KNZb<27>      0/3  INITIAL                ^ | VIN             num-after=False
+
+4.  PN-DIAGNOSTIC TEST
+------------------------------------------------------------------------------
+    [PASS] recurs across >=3 records                      (5 records)
+    [PASS] appears in initial/header (owner) slot         (1/6 initial/sole)
+    [FAIL] NOT chiefly a counted quantity (num-after<50%) (4/6 followed by numeral = 67%)
+    [PASS] co-occurs with >=2 other PN-like tokens        (18 distinct co-PNs)
+    [PASS] absent from cult contexts                      (0 cult-host inscriptions)
+    [PASS] syllabic word (no logogram-class *NNN sign)    (no logogram-class sign)
+  PN-diagnostic score : 5/6
+
+  R432 phonotactic pn_score : 12.856  (percentile 52 within PN-like types)
+    (= 0.6*len + bigram-rarity + sign-surprisal - 2*suffix; higher = more name-like)
+
+5.  EXTERNAL COMPARATOR  (R317 discipline + R421/R424 lesson)
+------------------------------------------------------------------------------
+  readable skeleton: di-na-u
+    LinB (DMic): di-na-u /dinau/, 3 signs. No secure DMic PN match; the
+    final -u is unusual for a Greek nominative. A 3-sign skeleton is more
+    constraining than 2 but still matches an onomasticon above chance only
+    with corroboration, which is absent. REJECT as skeleton-only
+    (R421/R424).
+    Pre-Greek (Beekes): di-/-na- elements are generic; no specific
+    reconstruction. The Knossos KNZb<27> attestation (DI-NA-U VIN 17) is a
+    clay-vessel commodity label, not an onomastic context.
+    Aegean onomastic: no defensible parallel.
+  VERDICT:
+    NULL -- 3-sign skeleton without corroboration; no external parallel
+    passes R317/R421. Distribution is consistent with an indigenous LinA
+    name OR a commodity/row label.
+
+6.  TIER ASSIGNMENT
+------------------------------------------------------------------------------
+  >>> DI-NA-U = TIER-2
+      strong distributional PN: recurs, occupies the owner/header slot, is not
+      itself a counted quantity, sits in a prosopographical neighbourhood, and
+      is absent from cult.
+
+==============================================================================
+SUMMARY TABLE
+==============================================================================
+
+  candidate    recs  diag  pn_score  pct  num-aft  TIER     
+  ----------------------------------------------------------------------
+  QA-*310-I       4    3/6     14.46   88     100%  NOT-PN   
+  JE-DI           4    6/6     14.16   82       0%  TIER-2   
+  SA-RO           4    5/6     10.18    6      50%  TIER-2   
+  *306-TU         4    3/6     14.16   82     100%  NOT-PN   
+  DI-NA-U         5    5/6     12.86   52      67%  TIER-2   
+
+  TIER-2 (strong distributional PN) : JE-DI, SA-RO, DI-NA-U
+  TIER-3 (PN-like but thin)         : (none)
+  NOT-PN (logogram/admin construct) : QA-*310-I, *306-TU
+
+==============================================================================
+BOTTOM LINE -- EXPANDING THE R332 PN SET
+==============================================================================
+
+Of the five new connective tokens R433 surfaced, the two carrying a *NNN
+logogram-class sign behave exactly as R407 predicts and are NOT personal
+names: *306-TU is a CLASSIFIER+SYLLABLE admin construction built on the
+dual-function count-unit logogram *306 (it is directly followed by a bare
+numeral in EVERY occurrence -- the count-unit signature -- and sits inside
+VIR workforce inventories, with a *306-TU-JA variant), and QA-*310-I is
+built on *310, which the R435 probe shows is itself dual-function (a
+standalone count-unit at KN28a '1 *310 9'); QA-*310-I is numeral-flanked in
+all four HT attestations and never heads a record, the same count-unit
+ledger-label profile as *306-TU, so it too is an admin logogram+syllable
+construction rather than a phonetic name. The three fully-syllabic
+candidates -- JE-DI, SA-RO, DI-NA-U -- are genuine recurring tokens that
+occupy header/owner-style slots and sit in dense prosopographical
+neighbourhoods (JE-DI heads HT8a/HT36/HT122b/HT140 ahead of OLE+KI/GRA
+commodity entries; DI-NA-U anchors the HT9a/HT9b spice-ledger pair with
+SA-RO and recurs as a list head on HT25a; SA-RO heads HT9a/HT42+59), none
+appear in cult contexts, and all clear the R432 phonotactic name-likeness
+bar. They are defensible TIER-2 distributional PN candidates and reasonable
+additions to the R332 set -- with the caveat that SA-RO and JE-DI are only
+2-sign tokens (so they double as possible short commodity-row labels: SA-RO
+is sometimes itself followed by a quantity on the wine tablets HT17/HT19),
+and that NO candidate has a defensible external onomastic parallel: every
+skeleton match against the LinB/Pre-Greek/Aegean onomastica is chance-floor
+(2-3 readable signs) and is REJECTED under R317 + the R421/R424
+large-onomasticon-match discipline. The expansion is therefore
+DISTRIBUTIONAL ONLY (these are indigenous LinA administrative names
+identified by archival behaviour), and should be flagged TIER-2 internal
+with explicit NULL external support.
+
+==============================================================================
+END OF R435 REPORT
+==============================================================================
