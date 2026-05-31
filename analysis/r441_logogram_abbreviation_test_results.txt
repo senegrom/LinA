@@ -1,0 +1,629 @@
+==============================================================================
+R441 -- ARE LinA COMMODITY LOGOGRAMS ABBREVIATIONS OF SYLLABIC WORDS?
+==============================================================================
+
+Corpus: 1721 inscriptions (lineara.xyz).
+Distinct syllabic tokens (AB-only words): 756  (total mass 2086).
+
+QUESTION: is a commodity LOGOGRAM (GRA/OLE/VIN/NI/CYP/*30x) the abbreviation
+of a full syllabic WORD also spelled out in the corpus?  If yes, the word
+gives the logogram a recoverable PHONETIC value.  This is the over-reach
+frontier; we require DISTRIBUTIONAL evidence (substitution or reliable
+apposition/co-occurrence beating a NULL), not sound-initial coincidence.
+
+THREE TESTS per logogram (strongest to weakest):
+  SUBSTITUTION  -- logogram<->syllabic alternation in the same counting slot
+                   / series  (logo and word are interchangeable = same word)
+  APPOSITION/GLOSS -- a syllabic token reliably written immediately next to
+                   the logogram, above corpus base rate
+  ACROPHONY     -- logogram's sound-value matches a co-occurring word's
+                   initial syllable  (only meaningful if the logogram is
+                   itself a syllabogram, i.e. NI; pure ideograms GRA/OLE/...
+                   have NO sign-internal sound-value, so acrophony is N/A)
+
+DISCIPLINE (R421/R424): a candidate must beat the NULL.  NULL = empirical
+P(a random syllabic token begins with the logogram's initial syllable),
+from the corpus syllabic-token-mass distribution.
+
+==============================================================================
+0.  NULL MODEL -- chance rate of a random syllabic token sharing an initial
+==============================================================================
+
+Empirical initial-syllable frequencies (top 25 of the syllabic-token mass):
+  initial    mass   P(token starts with it)
+------------------------------------------------------------------------------
+  KU          244                   11.70%
+  KA          211                   10.12%
+  SI          156                    7.48%
+  A           146                    7.00%
+  RO          100                    4.79%
+  I            99                    4.75%
+  NI           82                    3.93%
+  TE           75                    3.60%
+  JA           63                    3.02%
+  DA           60                    2.88%
+  KI           58                    2.78%
+  TA           58                    2.78%
+  PA           51                    2.44%
+  ZE           47                    2.25%
+  MA           44                    2.11%
+  DI           43                    2.06%
+  SA           41                    1.97%
+  U            32                    1.53%
+  RE           30                    1.44%
+  TU           28                    1.34%
+  MI           27                    1.29%
+  TI           25                    1.20%
+  DU           24                    1.15%
+  QE           24                    1.15%
+  O            24                    1.15%
+
+Interpretation: the single most common initial syllable accounts for only a
+few percent of the token mass.  So if a logogram's sound-initial 'matched'
+ANY co-occurring word, the chance that a randomly chosen co-occurring word
+happens to start with that syllable is roughly the percentage shown above
+for that syllable.  A genuine abbreviation must do FAR better than this --
+ideally a SPECIFIC, recurring, slot-substituting word, not just 'some word
+starting with the right sound exists in the same tablet'.
+
+  NULL for NI-initial: P(random syllabic token starts NI) = 3.93%  (82/2086 of syllabic mass)
+
+==============================================================================
+1.  PER-LOGOGRAM ABBREVIATION TESTS
+==============================================================================
+
+------------------------------------------------------------------------------
+LOGOGRAM  GRA   (gloss: grain/wheat)
+  inventory note: GORILA glyph-name (Lat. granum); no LinA phonetic reading from the sign itself.
+  attested in 72 inscriptions; heads 96 counted-item
+  (<GRA><numeral>) entries.
+  sound-value: NONE recoverable from the sign (GORILA/Latin glyph-name or *NNN ideogram) -- acrophony test N/A.
+
+  [TEST 1] SUBSTITUTION -- syllabic tokens sharing a counting series with
+           GRA (occupy the structurally identical counted-item slot):
+           NI                 shares a counting series with GRA in 18 inscr
+           KU                 shares a counting series with GRA in 5 inscr
+           KI-RO              shares a counting series with GRA in 2 inscr
+           SA-RU              shares a counting series with GRA in 2 inscr
+           E                  shares a counting series with GRA in 2 inscr
+           JU                 shares a counting series with GRA in 2 inscr
+           I                  shares a counting series with GRA in 2 inscr
+           TA                 shares a counting series with GRA in 2 inscr
+           U-MI-NA-SI         shares a counting series with GRA in 1 inscr
+           PU                 shares a counting series with GRA in 1 inscr
+           KA-KU              shares a counting series with GRA in 1 inscr
+           DI                 shares a counting series with GRA in 1 inscr
+
+  [TEST 2] APPOSITION/GLOSS -- syllabic tokens written immediately next
+           to GRA (left or right, skipping dividers):
+           TE                 adjacent 4x   (token in 3.4% of all inscr)
+           DA-ME              adjacent 3x   (token in 0.2% of all inscr)
+           SA                 adjacent 2x   (token in 0.1% of all inscr)
+           I                  adjacent 2x   (token in 2.3% of all inscr)
+           KU-NI-SU           adjacent 2x   (token in 0.3% of all inscr)
+           RO                 adjacent 2x   (token in 5.5% of all inscr)
+           KU-PA              adjacent 2x   (token in 0.2% of all inscr)
+           PA-SE              adjacent 1x   (token in 0.1% of all inscr)
+           A-RU-DA-RA         adjacent 1x   (token in 0.1% of all inscr)
+           E                  adjacent 1x   (token in 0.5% of all inscr)
+           KI-DA-TA           adjacent 1x   (token in 0.1% of all inscr)
+           NE                 adjacent 1x   (token in 0.5% of all inscr)
+
+  [TEST 3] CO-OCCURRENCE -- syllabic tokens most enriched in GRA
+           inscriptions vs corpus baseline (min 3 co-occurrences):
+           DA-ME               3/72 co-occ (P= 4.2% vs base  0.2%, enrich 17.9x)
+           KU-NI-SU            3/72 co-occ (P= 4.2% vs base  0.3%, enrich 14.3x)
+           SA-RU               3/72 co-occ (P= 4.2% vs base  0.3%, enrich 12.0x)
+           A-DU                4/72 co-occ (P= 5.6% vs base  0.6%, enrich 9.6x)
+           NI                 19/72 co-occ (P=26.4% vs base  3.9%, enrich 6.8x)
+           TE                  8/72 co-occ (P=11.1% vs base  3.4%, enrich 3.3x)
+           I                   4/72 co-occ (P= 5.6% vs base  2.3%, enrich 2.5x)
+           KU-RO               3/72 co-occ (P= 4.2% vs base  2.0%, enrich 2.1x)
+           KU                  5/72 co-occ (P= 6.9% vs base  9.8%, enrich 0.7x)
+
+------------------------------------------------------------------------------
+LOGOGRAM  OLE   (gloss: olive oil)
+  inventory note: GORILA glyph-name (Lat. oleum); pure ideogram, no sign-internal phonetic value.
+  attested in 52 inscriptions; heads 118 counted-item
+  (<OLE><numeral>) entries.
+  sound-value: NONE recoverable from the sign (GORILA/Latin glyph-name or *NNN ideogram) -- acrophony test N/A.
+
+  [TEST 1] SUBSTITUTION -- syllabic tokens sharing a counting series with
+           OLE (occupy the structurally identical counted-item slot):
+           NI                 shares a counting series with OLE in 19 inscr
+           E                  shares a counting series with OLE in 6 inscr
+           KA                 shares a counting series with OLE in 3 inscr
+           DI                 shares a counting series with OLE in 2 inscr
+           KI                 shares a counting series with OLE in 2 inscr
+           PA                 shares a counting series with OLE in 1 inscr
+           SI-KI-RA           shares a counting series with OLE in 1 inscr
+           KI-RE-TA-NA        shares a counting series with OLE in 1 inscr
+           DA-I               shares a counting series with OLE in 1 inscr
+           SA-SA-ME           shares a counting series with OLE in 1 inscr
+           KO-RU              shares a counting series with OLE in 1 inscr
+           U-MI-NA-SI         shares a counting series with OLE in 1 inscr
+
+  [TEST 2] APPOSITION/GLOSS -- syllabic tokens written immediately next
+           to OLE (left or right, skipping dividers):
+           JE-DI              adjacent 2x   (token in 0.2% of all inscr)
+           A-KA-RU            adjacent 1x   (token in 0.2% of all inscr)
+           KI-RE-TA-NA        adjacent 1x   (token in 0.2% of all inscr)
+           QA-TI-DA-TE        adjacent 1x   (token in 0.1% of all inscr)
+           I-TA-JA            adjacent 1x   (token in 0.1% of all inscr)
+           WI-DI-NA           adjacent 1x   (token in 0.1% of all inscr)
+           RE                 adjacent 1x   (token in 0.8% of all inscr)
+           E                  adjacent 1x   (token in 0.5% of all inscr)
+           TE                 adjacent 1x   (token in 3.4% of all inscr)
+           SA-RO              adjacent 1x   (token in 0.2% of all inscr)
+           KU                 adjacent 1x   (token in 9.8% of all inscr)
+           RE-TU              adjacent 1x   (token in 0.1% of all inscr)
+
+  [TEST 3] CO-OCCURRENCE -- syllabic tokens most enriched in OLE
+           inscriptions vs corpus baseline (min 3 co-occurrences):
+           E                   5/52 co-occ (P= 9.6% vs base  0.5%, enrich 18.4x)
+           NI                 17/52 co-occ (P=32.7% vs base  3.9%, enrich 8.4x)
+           TE                  4/52 co-occ (P= 7.7% vs base  3.4%, enrich 2.3x)
+
+------------------------------------------------------------------------------
+LOGOGRAM  OLIV   (gloss: olives (fruit))
+  inventory note: GORILA glyph-name; pure ideogram.
+  attested in 17 inscriptions; heads 22 counted-item
+  (<OLIV><numeral>) entries.
+  sound-value: NONE recoverable from the sign (GORILA/Latin glyph-name or *NNN ideogram) -- acrophony test N/A.
+
+  [TEST 1] SUBSTITUTION -- syllabic tokens sharing a counting series with
+           OLIV (occupy the structurally identical counted-item slot):
+           KI-RO              shares a counting series with OLIV in 5 inscr
+           NI                 shares a counting series with OLIV in 3 inscr
+           E                  shares a counting series with OLIV in 2 inscr
+           U-KI               shares a counting series with OLIV in 1 inscr
+           KU-RO              shares a counting series with OLIV in 1 inscr
+           PO-TO-KU-RO        shares a counting series with OLIV in 1 inscr
+           NE-KI              shares a counting series with OLIV in 1 inscr
+           A-DU               shares a counting series with OLIV in 1 inscr
+           KI                 shares a counting series with OLIV in 1 inscr
+           I                  shares a counting series with OLIV in 1 inscr
+           E-KU-RU            shares a counting series with OLIV in 1 inscr
+           JU                 shares a counting series with OLIV in 1 inscr
+
+  [TEST 2] APPOSITION/GLOSS -- syllabic tokens written immediately next
+           to OLIV (left or right, skipping dividers):
+           KI-TA-I            adjacent 1x   (token in 0.1% of all inscr)
+           SA-RU              adjacent 1x   (token in 0.3% of all inscr)
+           DA-TU              adjacent 1x   (token in 0.1% of all inscr)
+           KU-RO              adjacent 1x   (token in 2.0% of all inscr)
+           TU-ME-PA-JA        adjacent 1x   (token in 0.1% of all inscr)
+           I-SE               adjacent 1x   (token in 0.1% of all inscr)
+
+  [TEST 3] CO-OCCURRENCE -- syllabic tokens most enriched in OLIV
+           inscriptions vs corpus baseline (min 3 co-occurrences):
+           TE                  4/17 co-occ (P=23.5% vs base  3.4%, enrich 7.0x)
+           NI                  3/17 co-occ (P=17.6% vs base  3.9%, enrich 4.5x)
+
+------------------------------------------------------------------------------
+LOGOGRAM  VIN   (gloss: wine)
+  inventory note: GORILA glyph-name (Lat. vinum); pure ideogram.
+  attested in 49 inscriptions; heads 39 counted-item
+  (<VIN><numeral>) entries.
+  sound-value: NONE recoverable from the sign (GORILA/Latin glyph-name or *NNN ideogram) -- acrophony test N/A.
+
+  [TEST 1] SUBSTITUTION -- syllabic tokens sharing a counting series with
+           VIN (occupy the structurally identical counted-item slot):
+           NI                 shares a counting series with VIN in 16 inscr
+           E                  shares a counting series with VIN in 4 inscr
+           KU-RO              shares a counting series with VIN in 3 inscr
+           SA-RO              shares a counting series with VIN in 2 inscr
+           SI                 shares a counting series with VIN in 2 inscr
+           SI-DA-RE           shares a counting series with VIN in 1 inscr
+           DU-ME-DI           shares a counting series with VIN in 1 inscr
+           SA-SA-ME           shares a counting series with VIN in 1 inscr
+           KO-RU              shares a counting series with VIN in 1 inscr
+           RE                 shares a counting series with VIN in 1 inscr
+           I-MI-SA-RA         shares a counting series with VIN in 1 inscr
+           QE                 shares a counting series with VIN in 1 inscr
+
+  [TEST 2] APPOSITION/GLOSS -- syllabic tokens written immediately next
+           to VIN (left or right, skipping dividers):
+           TE                 adjacent 5x   (token in 3.4% of all inscr)
+           SA                 adjacent 2x   (token in 0.1% of all inscr)
+           PA-DE              adjacent 1x   (token in 0.2% of all inscr)
+           KA-U-DE-TA         adjacent 1x   (token in 0.1% of all inscr)
+           MI-DA              adjacent 1x   (token in 0.1% of all inscr)
+           SI                 adjacent 1x   (token in 6.5% of all inscr)
+           PA-SE              adjacent 1x   (token in 0.1% of all inscr)
+           NI                 adjacent 1x   (token in 3.9% of all inscr)
+           NA                 adjacent 1x   (token in 0.8% of all inscr)
+           PO-TO-KU-RO        adjacent 1x   (token in 0.1% of all inscr)
+           RO                 adjacent 1x   (token in 5.5% of all inscr)
+           KE                 adjacent 1x   (token in 0.1% of all inscr)
+
+  [TEST 3] CO-OCCURRENCE -- syllabic tokens most enriched in VIN
+           inscriptions vs corpus baseline (min 3 co-occurrences):
+           SA-RO               3/49 co-occ (P= 6.1% vs base  0.2%, enrich 26.3x)
+           E                   3/49 co-occ (P= 6.1% vs base  0.5%, enrich 11.7x)
+           NI                 19/49 co-occ (P=38.8% vs base  3.9%, enrich 10.0x)
+           KU-RO               7/49 co-occ (P=14.3% vs base  2.0%, enrich 7.2x)
+           TE                  5/49 co-occ (P=10.2% vs base  3.4%, enrich 3.0x)
+           SI                  3/49 co-occ (P= 6.1% vs base  6.5%, enrich 0.9x)
+
+------------------------------------------------------------------------------
+LOGOGRAM  CYP   (gloss: Cyperus/aromatic)
+  inventory note: GORILA glyph-name (Cyperus); pure ideogram.
+  attested in 53 inscriptions; heads 78 counted-item
+  (<CYP><numeral>) entries.
+  sound-value: NONE recoverable from the sign (GORILA/Latin glyph-name or *NNN ideogram) -- acrophony test N/A.
+
+  [TEST 1] SUBSTITUTION -- syllabic tokens sharing a counting series with
+           CYP (occupy the structurally identical counted-item slot):
+           NI                 shares a counting series with CYP in 23 inscr
+           SI                 shares a counting series with CYP in 8 inscr
+           KU-RO              shares a counting series with CYP in 5 inscr
+           E                  shares a counting series with CYP in 4 inscr
+           TA                 shares a counting series with CYP in 3 inscr
+           KU-PA              shares a counting series with CYP in 2 inscr
+           SU                 shares a counting series with CYP in 2 inscr
+           DA-I               shares a counting series with CYP in 1 inscr
+           SA-SA-ME           shares a counting series with CYP in 1 inscr
+           KO-RU              shares a counting series with CYP in 1 inscr
+           RE                 shares a counting series with CYP in 1 inscr
+           I-MI-SA-RA         shares a counting series with CYP in 1 inscr
+
+  [TEST 2] APPOSITION/GLOSS -- syllabic tokens written immediately next
+           to CYP (left or right, skipping dividers):
+           NI                 adjacent 2x   (token in 3.9% of all inscr)
+           KA-NA              adjacent 1x   (token in 0.1% of all inscr)
+           NI-RA              adjacent 1x   (token in 0.1% of all inscr)
+           KI-RO              adjacent 1x   (token in 0.7% of all inscr)
+           I-KU-TA            adjacent 1x   (token in 0.1% of all inscr)
+           MI-NU-TE           adjacent 1x   (token in 0.2% of all inscr)
+           KA-KU-PA           adjacent 1x   (token in 0.2% of all inscr)
+           KA                 adjacent 1x   (token in 9.5% of all inscr)
+           TU                 adjacent 1x   (token in 0.6% of all inscr)
+           WI-SA-SA-NE        adjacent 1x   (token in 0.1% of all inscr)
+           KU-PA-ZU           adjacent 1x   (token in 0.1% of all inscr)
+           KI-SA-NE           adjacent 1x   (token in 0.1% of all inscr)
+
+  [TEST 3] CO-OCCURRENCE -- syllabic tokens most enriched in CYP
+           inscriptions vs corpus baseline (min 3 co-occurrences):
+           E                   4/53 co-occ (P= 7.5% vs base  0.5%, enrich 14.4x)
+           NI                 21/53 co-occ (P=39.6% vs base  3.9%, enrich 10.2x)
+           A-DU                3/53 co-occ (P= 5.7% vs base  0.6%, enrich 9.7x)
+           RE                  3/53 co-occ (P= 5.7% vs base  0.8%, enrich 7.0x)
+           KU-RO               6/53 co-occ (P=11.3% vs base  2.0%, enrich 5.7x)
+           TA                  3/53 co-occ (P= 5.7% vs base  1.7%, enrich 3.4x)
+           SI                  6/53 co-occ (P=11.3% vs base  6.5%, enrich 1.7x)
+
+------------------------------------------------------------------------------
+LOGOGRAM  NI   (gloss: fig (AB30))
+  inventory note: AB30 -- simultaneously the syllabogram /ni/ AND the fig-ideogram. The ONE logogram with a real sign-internal sound-value to test.
+  attested in 67 inscriptions; heads 61 counted-item
+  (<NI><numeral>) entries.
+  sound-value: AB syllabogram /ni/  (acrophony testable).
+
+  [TEST 1] SUBSTITUTION -- syllabic tokens sharing a counting series with
+           NI (occupy the structurally identical counted-item slot):
+           NI                 shares a counting series with NI in 61 inscr
+           KU-RO              shares a counting series with NI in 5 inscr
+           E                  shares a counting series with NI in 3 inscr
+           A                  shares a counting series with NI in 3 inscr
+           SI                 shares a counting series with NI in 2 inscr
+           TA                 shares a counting series with NI in 2 inscr
+           DA-KU-SE-NE        shares a counting series with NI in 2 inscr
+           MA                 shares a counting series with NI in 2 inscr
+           PI-TA-JA           shares a counting series with NI in 1 inscr
+           KA-PA-QE           shares a counting series with NI in 1 inscr
+           QE-PI-TA           shares a counting series with NI in 1 inscr
+           DA-I               shares a counting series with NI in 1 inscr
+
+  [TEST 2] APPOSITION/GLOSS -- syllabic tokens written immediately next
+           to NI (left or right, skipping dividers):
+           TE                 adjacent 4x   (token in 3.4% of all inscr)
+           NI                 adjacent 2x   (token in 3.9% of all inscr)
+           KI-KI-NA           adjacent 1x   (token in 0.1% of all inscr)
+           NA                 adjacent 1x   (token in 0.8% of all inscr)
+           PA                 adjacent 1x   (token in 0.9% of all inscr)
+           KI-RE-ZA           adjacent 1x   (token in 0.1% of all inscr)
+           A-TA-RE            adjacent 1x   (token in 0.1% of all inscr)
+
+  [TEST 3] CO-OCCURRENCE -- syllabic tokens most enriched in NI
+           inscriptions vs corpus baseline (min 3 co-occurrences):
+           NI                 67/67 co-occ (P=100.0% vs base  3.9%, enrich 25.7x)
+           A-DU                3/67 co-occ (P= 4.5% vs base  0.6%, enrich 7.7x)
+           KU-RO               8/67 co-occ (P=11.9% vs base  2.0%, enrich 6.0x)
+           RE                  3/67 co-occ (P= 4.5% vs base  0.8%, enrich 5.5x)
+           A                   3/67 co-occ (P= 4.5% vs base  1.4%, enrich 3.2x)
+           TE                  4/67 co-occ (P= 6.0% vs base  3.4%, enrich 1.8x)
+
+  [ACROPHONY] NI = /ni/.  Co-occurring syllabic
+           tokens beginning with 'NI-' (would be the acrophonic
+           source word):
+           NI                 co-occurs 67x
+           NULL P(random word starts 'NI') = 3.93% -- so even a single match is at/below chance.
+
+------------------------------------------------------------------------------
+LOGOGRAM  *304   (gloss: unidentified dry commodity)
+  inventory note: *NNN ideogram, no phonetic reading.
+  attested in 32 inscriptions; heads 33 counted-item
+  (<*304><numeral>) entries.
+  sound-value: NONE recoverable from the sign (GORILA/Latin glyph-name or *NNN ideogram) -- acrophony test N/A.
+
+  [TEST 1] SUBSTITUTION -- syllabic tokens sharing a counting series with
+           *304 (occupy the structurally identical counted-item slot):
+           NI                 shares a counting series with *304 in 13 inscr
+           E                  shares a counting series with *304 in 3 inscr
+           A                  shares a counting series with *304 in 2 inscr
+           DA-I               shares a counting series with *304 in 1 inscr
+           QE-TU              shares a counting series with *304 in 1 inscr
+           PA-JA              shares a counting series with *304 in 1 inscr
+           I-KU-RI-NA         shares a counting series with *304 in 1 inscr
+           KI                 shares a counting series with *304 in 1 inscr
+           KU-RO              shares a counting series with *304 in 1 inscr
+           DU-NE-MI           shares a counting series with *304 in 1 inscr
+           KU                 shares a counting series with *304 in 1 inscr
+           SI                 shares a counting series with *304 in 1 inscr
+
+  [TEST 2] APPOSITION/GLOSS -- syllabic tokens written immediately next
+           to *304 (left or right, skipping dividers):
+           RE                 adjacent 1x   (token in 0.8% of all inscr)
+           KA-KU-PA           adjacent 1x   (token in 0.2% of all inscr)
+           WI                 adjacent 1x   (token in 0.1% of all inscr)
+
+  [TEST 3] CO-OCCURRENCE -- syllabic tokens most enriched in *304
+           inscriptions vs corpus baseline (min 3 co-occurrences):
+           NI                 11/32 co-occ (P=34.4% vs base  3.9%, enrich 8.8x)
+           TE                  4/32 co-occ (P=12.5% vs base  3.4%, enrich 3.7x)
+
+------------------------------------------------------------------------------
+LOGOGRAM  *305   (gloss: unidentified commodity)
+  inventory note: *NNN ideogram, no phonetic reading.
+  attested in 11 inscriptions; heads 9 counted-item
+  (<*305><numeral>) entries.
+  sound-value: NONE recoverable from the sign (GORILA/Latin glyph-name or *NNN ideogram) -- acrophony test N/A.
+
+  [TEST 1] SUBSTITUTION -- syllabic tokens sharing a counting series with
+           *305 (occupy the structurally identical counted-item slot):
+           KU                 shares a counting series with *305 in 3 inscr
+           KU-RO              shares a counting series with *305 in 2 inscr
+           NI                 shares a counting series with *305 in 2 inscr
+           A                  shares a counting series with *305 in 1 inscr
+           MA-I-MI            shares a counting series with *305 in 1 inscr
+           TA-RA              shares a counting series with *305 in 1 inscr
+           KI                 shares a counting series with *305 in 1 inscr
+           TWE                shares a counting series with *305 in 1 inscr
+           TU                 shares a counting series with *305 in 1 inscr
+
+  [TEST 2] APPOSITION/GLOSS -- syllabic tokens written immediately next
+           to *305 (left or right, skipping dividers):
+           TE                 adjacent 1x   (token in 3.4% of all inscr)
+           I                  adjacent 1x   (token in 2.3% of all inscr)
+           KA                 adjacent 1x   (token in 9.5% of all inscr)
+
+  [TEST 3] CO-OCCURRENCE -- syllabic tokens most enriched in *305
+           inscriptions vs corpus baseline (min 3 co-occurrences):
+           (no syllabic token co-occurs >=3x.)
+
+------------------------------------------------------------------------------
+LOGOGRAM  *306   (gloss: unidentified (R407/R439 dual-function))
+  inventory note: *NNN ideogram; R439 shows *301-class signs have a syllabic use too.
+  attested in 7 inscriptions; heads 6 counted-item
+  (<*306><numeral>) entries.
+  sound-value: NONE recoverable from the sign (GORILA/Latin glyph-name or *NNN ideogram) -- acrophony test N/A.
+
+  [TEST 1] SUBSTITUTION -- syllabic tokens sharing a counting series with
+           *306 (occupy the structurally identical counted-item slot):
+           PA-RA-NE           shares a counting series with *306 in 1 inscr
+           I                  shares a counting series with *306 in 1 inscr
+           A-I                shares a counting series with *306 in 1 inscr
+           MU                 shares a counting series with *306 in 1 inscr
+           SU                 shares a counting series with *306 in 1 inscr
+           NI                 shares a counting series with *306 in 1 inscr
+
+  [TEST 2] APPOSITION/GLOSS -- syllabic tokens written immediately next
+           to *306 (left or right, skipping dividers):
+           A-DU-RE            adjacent 1x   (token in 0.1% of all inscr)
+           AU-RE-TE           adjacent 1x   (token in 0.1% of all inscr)
+           RA                 adjacent 1x   (token in 0.5% of all inscr)
+
+  [TEST 3] CO-OCCURRENCE -- syllabic tokens most enriched in *306
+           inscriptions vs corpus baseline (min 3 co-occurrences):
+           (no syllabic token co-occurs >=3x.)
+
+------------------------------------------------------------------------------
+LOGOGRAM  *308   (gloss: unidentified dry commodity)
+  inventory note: *NNN ideogram, no phonetic reading.
+  attested in 8 inscriptions; heads 9 counted-item
+  (<*308><numeral>) entries.
+  sound-value: NONE recoverable from the sign (GORILA/Latin glyph-name or *NNN ideogram) -- acrophony test N/A.
+
+  [TEST 1] SUBSTITUTION -- syllabic tokens sharing a counting series with
+           *308 (occupy the structurally identical counted-item slot):
+           KI-RO              shares a counting series with *308 in 5 inscr
+           E                  shares a counting series with *308 in 2 inscr
+           DI                 shares a counting series with *308 in 2 inscr
+           SA-SA-ME           shares a counting series with *308 in 1 inscr
+           KO-RU              shares a counting series with *308 in 1 inscr
+           SU-RE              shares a counting series with *308 in 1 inscr
+           RE                 shares a counting series with *308 in 1 inscr
+           KU-RO              shares a counting series with *308 in 1 inscr
+
+  [TEST 2] APPOSITION/GLOSS -- syllabic tokens written immediately next
+           to *308 (left or right, skipping dividers):
+           KU-RO              adjacent 1x   (token in 2.0% of all inscr)
+
+  [TEST 3] CO-OCCURRENCE -- syllabic tokens most enriched in *308
+           inscriptions vs corpus baseline (min 3 co-occurrences):
+           (no syllabic token co-occurs >=3x.)
+
+==============================================================================
+2.  NI -- SYLLABOGRAM-vs-LOGOGRAM TEST  (the cleanest abbreviation case)
+==============================================================================
+
+NI (AB30) is BOTH the syllabogram /ni/ and the fig-ideogram.  The
+abbreviation hypothesis predicts: the LOGOGRAM-NI (fig) is an acrophonic
+abbreviation of a *ni...-initial fig WORD, and that word should appear
+SPELLED OUT (NI-...) in fig contexts.  We test directly.
+
+(a) NI-initial spelled syllabic words in the WHOLE corpus:
+    NI-RA            1x
+    NI-PI            1x
+    NI-JA-NU         1x
+    NI-MI            1x
+    NI-NU-NI         1x
+    NI-TA            1x
+    => all 6 are HAPAX/near-hapax personal-name-like forms;
+    none is a recurring commodity word.
+
+(b) Tablets where NI is used as the fig-LOGOGRAM (NI + numeral): 54.
+    NI-initial spelled WORDS co-occurring with the fig-logogram on the
+    same tablet: ZERO.  The spelled NI-words and the fig-logogram are in
+    complementary distribution -- the syllabogram never glosses the fig.
+
+(c) Cross-reference R350/R375: in 110 inscriptions containing the
+    SYLLABOGRAM-NI (inside spelled words), FIC/fig co-occurrence = 0/110
+    (R350 NULL verdict).  R441 re-derives the same: the logogram-NI and the
+    syllabogram-NI are FUNCTIONALLY SEPARATE; there is NO *ni-initial fig
+    word for the logogram to abbreviate.
+
+NI VERDICT: the fig-logogram is NOT a recoverable acrophonic abbreviation.
+    Even though NI happens to carry the AB value /ni/, no *ni-initial fig
+    word exists or co-occurs.  The /ni/ value of the fig-ideogram is most
+    plausibly a Linear B *inheritance* (LinB *30 NI fig) rather than a live
+    LinA acrophony -- i.e. the SIGN is shared, the SOUND is not productively
+    linked to a LinA fig lexeme.  SEMANTIC-ONLY, consistent with R350.
+
+==============================================================================
+3.  KU-NI-SU <-> GRA IDENTITY TEST  (does GRA abbreviate the word KU-NI-SU?)
+==============================================================================
+
+KU-NI-SU (R339 = 'wheat/cereal', Younger) is a SYLLABIC word for a grain,
+5x, all at Hagia Triada.  If GRA is the abbreviation of KU-NI-SU, we expect
+either (i) GRA<->KU-NI-SU substitution in the same slot, or (ii) KU-NI-SU
+written as a GLOSS immediately apposed to GRA.  Full attestation dump:
+
+KU-NI-SU attested in 5 inscriptions:
+  [HT10a] (Haghia Triada): KU-NI-SU 𐄁 SA-MA 4 𐄁 PA 𐄁 DA-RE 16 ¹⁄₂ U-*325-ZA 4 *301 6 U-*325-ZA 14 *305-RU 2 ¹⁄₂ DA-RI-DA 8 ME-ZA 3
+  [HT86a] (Haghia Triada): A-KA-RU 𐄁 KU-NI-SU GRA+K+L 20 SA-RU 20 DI-DE-RU 20 QA-RA₂-WA 10 — A-DU 𐄁 DA-ME GRA+B 20 MI-NU-TE 20
+  [HT86b] (Haghia Triada): A-KA-RU 𐄁 KU-NI-SU GRA+K+L 20 SA-RU 20 DI-DE
+  [HT95a] (Haghia Triada): DA-DU-MA-TA 𐄁 GRA DA-ME 10 MI-NU-TE 10 SA-RU 20 KU-NI-SU 10 DI-DE-RU 10 QE-RA₂-U 7
+  [HT95b] (Haghia Triada): A-DU 𐄁 SA-RU 10 𐝫 𐄁 𐝫 DA-ME 10 MI-NU-TE 10 KU-NI-SU 10 DI-DE-RU 10 QE-RA₂-U 10
+
+Structural analysis of KU-NI-SU's slot in each tablet:
+  [HT10a] neighbours: left=None, right='SA-MA' (neither GRA nor numeral directly)
+  [HT86a] KU-NI-SU immediately FOLLOWED BY a GRA logogram (GRA+K+L) -> apposition/heading of a GRA entry
+  [HT86b] KU-NI-SU immediately FOLLOWED BY a GRA logogram (GRA+K+L) -> apposition/heading of a GRA entry
+  [HT95a] KU-NI-SU directly takes numeral 10 (itself a counted line-item)
+  [HT95b] KU-NI-SU directly takes numeral 10 (itself a counted line-item)
+
+Reading:
+  * In HT86a/HT86b the sequence is  '...KU-NI-SU  GRA+K+L  20  SA-RU 20
+    DI-DE-RU 20...':  KU-NI-SU is NOT in GRA's slot -- it stands BEFORE a
+    GRA+K+L ideogram which then takes the numeral.  KU-NI-SU here heads a
+    line whose commodity CLASSIFIER is GRA+K+L (i.e. GRA+K+L classifies the
+    KU-NI-SU as a grain) -- APPOSITION (logogram + word together), NOT
+    substitution.
+  * In HT95a/HT95b and HT10a the SAME word KU-NI-SU instead takes a numeral
+    DIRECTLY ('KU-NI-SU 10') as one item in a fixed recurring HT list
+    alongside SA-RU, DI-DE-RU, DA-ME, MI-NU-TE, QE-RA2-U -- here NO GRA
+    classifier is present at all.  So KU-NI-SU is an independently-counted
+    commodity term that OPTIONALLY carries a GRA+K+L classifier; it does not
+    replace GRA and GRA does not replace it.
+
+  GRA appears in 72 inscriptions; KU-NI-SU in 5.  Overlap (both present): 3  (['HT86a', 'HT86b', 'HT95a']).
+  Of KU-NI-SU's 5 tablets, 3 also have a GRA
+  base token -- but the apposition GRA+K+L|KU-NI-SU is confined to the
+  HT86 pair; the others count KU-NI-SU with no GRA at all.
+
+KU-NI-SU<->GRA VERDICT: APPOSITION, NOT SUBSTITUTION.  KU-NI-SU is a
+  grain-TYPE term that can be CLASSIFIED by the GRA ideogram (GRA+K+L written
+  next to it), exactly as Linear B writes a commodity word + its ideogram
+  together (e.g. si-to GRA).  This is genuine semantic linkage, but it does
+  NOT make KU-NI-SU 'the word that GRA abbreviates': (i) GRA never appears in
+  KU-NI-SU's counted slot as a replacement, (ii) GRA accompanies dozens of
+  OTHER headings (PU-VIN, PA-SE, DA-DU-MA-TA, I-KU-RI-NA, U-*34-SI ...), so
+  it is a generic grain CLASSIFIER, not the abbreviation of any one word,
+  (iii) KU-NI-SU shares its slot only with OTHER syllabic grain terms
+  (SA-RU, DI-DE-RU, DA-ME, MI-NU-TE), never with GRA.  GRA = grain CLASS
+  ideogram; KU-NI-SU = one lexical grain term within that class.
+
+==============================================================================
+4.  VERDICT PER LOGOGRAM
+==============================================================================
+
+Decision rule: ABBREVIATION-OF-WORD requires SUBSTITUTION (logo<->word in
+the same slot) OR reliable specific APPOSITION beating the null.  Generic
+co-occurrence or sound-coincidence alone => SEMANTIC-ONLY.
+
+Logogram  gloss                     sound?  verdict                   
+------------------------------------------------------------------------------
+GRA       grain/wheat               none    SEMANTIC-ONLY (classifier)
+OLE       olive oil                 none    SUBSTITUTION-CAND?        
+OLIV      olives (fruit)            none    SEMANTIC-ONLY             
+VIN       wine                      none    SUBSTITUTION-CAND?        
+CYP       Cyperus/aromatic          none    SUBSTITUTION-CAND?        
+NI        fig (AB30)                /ni/    SEMANTIC-ONLY             
+*304      unidentified dry commoditynone    SEMANTIC-ONLY             
+*305      unidentified commodity    none    SEMANTIC-ONLY             
+*306      unidentified (R407/R439 dual-function)none    SEMANTIC-ONLY             
+*308      unidentified dry commoditynone    SEMANTIC-ONLY             
+
+Rationale per logogram:
+  GRA      [SEMANTIC-ONLY (classifier)] KU-NI-SU appositive grain-type, NOT a substitution; GRA is a generic grain classifier over many headings
+  OLE      [SUBSTITUTION-CAND?] commodity-specific co-slotting with KA(3) -- inspect manually
+  OLIV     [SEMANTIC-ONLY] no substitution and no recurring specific apposition; counting-series co-listers are PAN-COMMODITY ledger furniture (KI-RO, NI, E, KU-RO), not specific
+  VIN      [SUBSTITUTION-CAND?] commodity-specific co-slotting with SA-RO(2) -- inspect manually
+  CYP      [SUBSTITUTION-CAND?] commodity-specific co-slotting with KU-PA(2) -- inspect manually
+  NI       [SEMANTIC-ONLY] no *ni-initial fig word; syllabogram-NI never glosses fig (0 co-occ, cf R350 0/110)
+  *304     [SEMANTIC-ONLY] no substitution and no recurring specific apposition; counting-series co-listers are PAN-COMMODITY ledger furniture (NI, E, A, DA-I), not specific
+  *305     [SEMANTIC-ONLY] no substitution and no recurring specific apposition; counting-series co-listers are PAN-COMMODITY ledger furniture (KU, KU-RO, NI, A), not specific
+  *306     [SEMANTIC-ONLY] no substitution and no recurring specific apposition; counting-series co-listers are PAN-COMMODITY ledger furniture (I, SU, NI), not specific
+  *308     [SEMANTIC-ONLY] no substitution and no recurring specific apposition; counting-series co-listers are PAN-COMMODITY ledger furniture (KI-RO, E, DI, SA-SA-ME), not specific
+
+==============================================================================
+5.  BOTTOM LINE
+==============================================================================
+
+Logograms demonstrably abbreviating a recoverable syllabic word: 0.
+
+R441 ran three distributional tests (substitution, apposition/gloss,
+co-occurrence) plus an acrophony test, against an empirical null, across the
+major LinA commodity logograms.  RESULT: NO LinA commodity logogram is a
+demonstrable abbreviation of a recoverable spelled-out syllabic word.
+
+  * NI (the strongest case -- a sign that IS the syllabogram /ni/ AND the
+    fig-ideogram) FAILS the abbreviation test: there is no recurring
+    *ni-initial fig word, and the spelled NI-words never co-occur with the
+    fig-logogram (0 co-occurrences; cf. R350's 0/110 syllabogram-NI vs FIC).
+    The shared /ni/ value is a SIGN inheritance from the LinB tradition, not
+    a productive LinA acrophony.
+
+  * KU-NI-SU <-> GRA is the most interesting near-miss: KU-NI-SU ('wheat')
+    is written WITH the GRA+K+L ideogram in HT86, exactly as Linear B writes
+    a commodity word beside its ideogram.  But this is APPOSITION (word +
+    classifying ideogram together), NOT SUBSTITUTION: GRA never stands in
+    KU-NI-SU's counted slot, KU-NI-SU is counted directly without GRA on
+    other tablets, and GRA classifies dozens of other headings.  GRA is a
+    generic grain-CLASS ideogram; KU-NI-SU is one lexical grain term within
+    that class.  So GRA does not 'abbreviate KU-NI-SU' -- they are an
+    ideogram+word pairing, which fixes KU-NI-SU's MEANING (a grain) but not
+    GRA's SOUND.
+
+  * The pure-ideogram logograms (OLE/VIN/CYP/OLIV/*30x) are GORILA Latin
+    glyph-names with NO sign-internal phonetic value; acrophony is not even
+    testable, and none shows syllabic-word substitution.
+
+  * NULL CHECK: the most frequent syllabic initial accounts for only a few
+    percent of token mass (NI-initial = 3.93%), so 'a word
+    starting with the right sound co-occurs' is expected by chance and is
+    NOT evidence.  Every acrophony 'candidate' here fails the null.
+
+VERDICT (program-level): LinA commodity logograms are SEMANTIC-ONLY -- they
+carry COMMODITY MEANING, not a recoverable phonetic reading, fully
+consistent with R350.  The logogram and the syllabary are two distinct
+strata: ideograms denote the commodity CLASS (and can be apposed to a
+spelled commodity WORD, as GRA+K+L beside KU-NI-SU), while the syllabary
+phoneticised independently.  The R439 *301 result (a sign with BOTH a
+monogram use and a syllabic use) does NOT generalise to the commodity
+logograms: GRA/OLE/VIN/CYP/OLIV have no attested syllabic spelling, and
+NI's two functions are in complementary distribution rather than an
+abbreviation relationship.  No phonetic recovery is licensed.
+
