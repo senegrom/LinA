@@ -1,0 +1,454 @@
+==============================================================================
+R517 -- NON-LINEAR-B COMPARAND PHONETIC-READING TESTS vs THE SKELETON-
+MATCH NULL  (Anatolian/Luwian | Semitic | Hurrian)
+==============================================================================
+
+  PROPOSE-AND-FALSIFY. R508 tested LINEAR-B-TRANSFER readings (Greek /
+  Pre-Greek / Aegean comparands) and found 0/26 beat the R421 skeleton-match
+  null. R517 extends the falsification record to the THREE
+  substrate-candidate families the literature floats for Linear A --
+  Anatolian/Luwian, Semitic, Hurrian. For a curated set of opaque,
+  recurring, fully-readable LA words, PROPOSE the phonetic reading via the
+  standard AB sound-values and TEST it, FAMILY BY FAMILY, against the single
+  best CITED lexeme from that family's standard lexicon, under the
+  skeleton-match null (per-comparand + per-family pooled + corpus-wide
+  look-elsewhere). STRONG PRIOR: NULL -- 0 per family expected.
+
+  THE CRUX (held absolutely): a single word-reading that beats the null is a
+  COINCIDENCE-VS-NULL result for THAT WORD, NOT evidence for substrate
+  affiliation. It does NOT move the ~16% posterior, does NOT favour any
+  stratum (L0/L1/L2), and is NOT aggregated into an affiliation claim (R491:
+  that inference is prior-dominated / over-leaned). Word-reading tests and
+  the affiliation question are RIGIDLY separate; this file makes NO
+  affiliation claim. Comparands are CITED (source on every entry); none is
+  fabricated. FAMILY SYMMETRY: all three families get the same candidates
+  and the same gates -- if one gets a chance hit so will the others, and all
+  are reported, none cherry-picked.
+
+  FAITHFUL RENDERING (no matcher tuning): the AB syllabary is open-syllable
+  and lacks signs for /h/, independent /y/, and emphatics, so a proposed
+  reading is only what AB CAN write. Every comparand is expressed in the
+  open-syllable CV-skeleton a genuine AB transfer would produce (glides as
+  j/w; codas/clusters resolved as LB renders them), with a note on any
+  dropped phoneme. Comparands whose ONSET is unrepresentable in AB (initial
+  h-/y-) are marked STRUCTURALLY UNMATCHABLE rather than silently scored
+  NULL. The r421 CONS_CLASS/VOWEL_CLASS matcher and the null are imported
+  UNCHANGED (same as R508); they are NOT widened for these families.
+
+  seed=517   null draws per length bucket=40000   method imported VERBATIM from r421_linb_value_transfer_audit.py
+  comparand lexica (cited): ANATOLIAN=18 (Kloekhorst 2008; Melchert 1993; Laroche 1966), SEMITIC=16 (CAD; Huehnergard 2011; DUL 2003), HURRIAN=17 (Laroche 1980 GLH; Wegner 2007)
+
+==============================================================================
+A.  THE SKELETON-MATCH NULL, PER FAMILY  *** MANDATORY DISCIPLINE # ***
+------------------------------------------------------------------------------
+  Per-family POOLED null = P(a RANDOM same-length LA token, drawn from the
+  empirical secure-sign distribution, matches ANY entry of that family at
+  that length). Computed with the r421 matcher. E[>=1 chance STRICT] =
+  look-elsewhere over the count of opaque same-length words.
+
+  [ANATOLIAN]  (truly-matchable entries: 16 of 18; 2 excluded as STRUCTURALLY UNMATCHABLE -- initial h-/y- or coda/cluster AB cannot render, so they can NEVER be hit and add 0 to every null)
+     n_syl  #opaque  P_null(LOOSE)  P_null(STRICT)  E[>=1 chance STRICT]
+         2      279         0.1310          0.0162                 0.990
+         3      282         0.0038          0.0003                 0.088
+         4      134         0.0000          0.0000                 0.000
+         5       42         0.0000          0.0000                 0.000
+
+  [SEMITIC]  (truly-matchable entries: 15 of 16; 1 excluded as STRUCTURALLY UNMATCHABLE -- initial h-/y- or coda/cluster AB cannot render, so they can NEVER be hit and add 0 to every null)
+     n_syl  #opaque  P_null(LOOSE)  P_null(STRICT)  E[>=1 chance STRICT]
+         2      279         0.0911          0.0147                 0.984
+         3      282         0.0092          0.0004                 0.113
+         4      134         0.0000          0.0000                 0.000
+         5       42         0.0000          0.0000                 0.000
+
+  [HURRIAN]  (truly-matchable entries: 14 of 17; 3 excluded as STRUCTURALLY UNMATCHABLE -- initial h-/y- or coda/cluster AB cannot render, so they can NEVER be hit and add 0 to every null)
+     n_syl  #opaque  P_null(LOOSE)  P_null(STRICT)  E[>=1 chance STRICT]
+         2      279         0.0960          0.0119                 0.964
+         3      282         0.0080          0.0003                 0.088
+         4      134         0.0000          0.0000                 0.000
+         5       42         0.0000          0.0000                 0.000
+
+  READOUT: even pooling a whole family's lexicon, the STRICT same-length
+  null is small at 3+ syllables, but at 2 syllables it is non-trivial and --
+  across the ~279 two-syllable opaque LA words -- >=1 chance STRICT hit is
+  EXPECTED. So only a STRICT match at length>=3, to a PROPER NAME, with
+  secure signs and a small null, can count, and even then it is a single
+  SPECULATIVE coincidence-vs-null, NEVER a decipherment and NEVER an
+  affiliation signal.
+
+==============================================================================
+B.  PER-CANDIDATE x FAMILY PROPOSE-AND-FALSIFY TESTS
+------------------------------------------------------------------------------
+  Each opaque LA word, its AB-transfer reading, then the best CITED
+  comparand in EACH family with match quality, per-comparand null,
+  per-family pooled null, look-elsewhere, gates, and verdict.
+
+  JA-SA-SA-RA-ME   /ja-sa-sa-ra-me/  f=7 sites=5 n=5 signs=SECURE
+      attested at: Iouktas, Palaikastro, Platanos, Psykhro, Troullos
+      [ANATOLIAN] comparand: (none) -- no 5-syllable Anatolian comparand
+                  >>> NULL  (no cited comparand in this family)
+      [SEMITIC  ] comparand: (none) -- no 5-syllable Semitic comparand (JA-SA-SA-RA is the LA libation theonym itself; not externally attested)
+                  >>> NULL  (no cited comparand in this family)
+      [HURRIAN  ] comparand: (none) -- no 5-syllable Hurrian comparand
+                  >>> NULL  (no cited comparand in this family)
+
+  I-PI-NA-MA       /i-pi-na-ma/  f=6 sites=5 n=4 signs=SECURE
+      attested at: Apodoulou, Iouktas, Kophinas, Troullos, Vrysinas
+      [ANATOLIAN] comparand: (none) -- no firm 4-syll Anatolian comparand
+                  >>> NULL  (no cited comparand in this family)
+      [SEMITIC  ] comparand: (none) -- no firm 4-syll Semitic comparand
+                  >>> NULL  (no cited comparand in this family)
+      [HURRIAN  ] -> /u-mi-ni/  [COMMON]  omini/umini 'land' (Hurrian; -na-ma vs -mi-ni ordering -- naive guess)
+                  cite: Laroche 1980 GLH s.v. omini
+                  match: NO MATCH    per-comparand null LOOSE=0.0004 STRICT=0.0000
+                  per-family pooled null LOOSE=0.0000 STRICT=0.0000   E[>=1 chance STRICT]=0.000
+                  gates 5/7: {strict_match=N, proper_name=N, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+                  >>> NULL  (no match even at the loose skeleton level (comparand does not fit the transferred reading))
+
+  SI-RU-TE         /si-ru-te/  f=7 sites=5 n=3 signs=SECURE
+      attested at: Iouktas, Kophinas, Syme, Troullos, Vrysinas
+      [ANATOLIAN] comparand: (none) -- no firm Anatolian comparand
+                  >>> NULL  (no cited comparand in this family)
+      [SEMITIC  ] comparand: (none) -- no firm Semitic comparand
+                  >>> NULL  (no cited comparand in this family)
+      [HURRIAN  ] -> /se-ri/  [NAME]  Sheri (Teshub's bull; 2 vs 3 syll -- skeleton FAILS on length, naive guess)
+                  cite: Laroche 1980 GLH s.v. Seri
+                  match: NO MATCH    per-comparand null LOOSE=0.0178 STRICT=0.0036
+                  per-family pooled null LOOSE=0.0080 STRICT=0.0003   E[>=1 chance STRICT]=0.088
+                  gates 6/7: {strict_match=N, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+                  >>> NULL  (no match even at the loose skeleton level (comparand does not fit the transferred reading))
+
+  U-NA-KA-NA-SI    /u-na-ka-na-si/  f=4 sites=3 n=5 signs=SECURE
+      attested at: Iouktas, Kophinas, Palaikastro
+      [ANATOLIAN] comparand: (none) -- no 5-syll Anatolian comparand
+                  >>> NULL  (no cited comparand in this family)
+      [SEMITIC  ] comparand: (none) -- no 5-syll Semitic comparand
+                  >>> NULL  (no cited comparand in this family)
+      [HURRIAN  ] comparand: (none) -- no 5-syll Hurrian comparand
+                  >>> NULL  (no cited comparand in this family)
+
+  KU-RO            /ku-ro/  f=37 sites=3 n=2 signs=SECURE
+      attested at: Haghia Triada, Phaistos, Zakros
+      [ANATOLIAN] comparand: (none) -- no Anatolian comparand for the 'total' header
+                  >>> NULL  (no cited comparand in this family)
+      [SEMITIC  ] -> /ka-ru/  [COMMON]  karum 'quay/colony' (Akk.; -m dropped) -- COMMON, vowel mismatch ku vs ka
+                  cite: CAD K s.v. karu
+                  match: LOOSE-only    per-comparand null LOOSE=0.0251 STRICT=0.0053
+                  per-family pooled null LOOSE=0.0911 STRICT=0.0147   E[>=1 chance STRICT]=0.984
+                  gates 4/7: {strict_match=N, proper_name=N, secure_signs=Y, length>=3=N, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+                  >>> NULL  (skeleton-only match (vowels free); fails strict sound-correspondence -- exactly what the null predicts)
+      [HURRIAN  ] comparand: (none) -- no Hurrian comparand
+                  >>> NULL  (no cited comparand in this family)
+
+  SA-RA2           /sa-ra2/  f=20 sites=1 n=2 signs=READABLE  [transfer-UNCERTAIN sign]
+      attested at: Haghia Triada
+      [ANATOLIAN] comparand: (none) -- no Anatolian comparand
+                  >>> NULL  (no cited comparand in this family)
+      [SEMITIC  ] -> /se-sa-ma/  [COMMON]  sasamu 'sesame' -- skeleton FAILS (2 vs 3 syll); naive grain-loan guess
+                  cite: CAD S s.v. samassammu
+                  match: NO MATCH    per-comparand null LOOSE=0.0013 STRICT=0.0001
+                  per-family pooled null LOOSE=0.0911 STRICT=0.0147   E[>=1 chance STRICT]=0.984
+                  gates 3/7: {strict_match=N, proper_name=N, secure_signs=N, length>=3=N, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+                  >>> NULL  (no match even at the loose skeleton level (comparand does not fit the transferred reading))
+      [HURRIAN  ] comparand: (none) -- no Hurrian comparand
+                  >>> NULL  (no cited comparand in this family)
+
+  A-DU             /a-du/  f=10 sites=3 n=2 signs=SECURE
+      attested at: Haghia Triada, Khania, Tylissos
+      [ANATOLIAN] comparand: (none) -- no Anatolian comparand
+                  >>> NULL  (no cited comparand in this family)
+      [SEMITIC  ] comparand: (none) -- no Semitic comparand (admin term)
+                  >>> NULL  (no cited comparand in this family)
+      [HURRIAN  ] comparand: (none) -- no Hurrian comparand (admin term)
+                  >>> NULL  (no cited comparand in this family)
+
+  KU-PA3-NU        /ku-pa3-nu/  f=8 sites=2 n=3 signs=READABLE  [transfer-UNCERTAIN sign]
+      attested at: Haghia Triada, Phaistos
+      [ANATOLIAN] -> /ku-pa-pa/  [NAME]  Kubaba (goddess) -- skeleton FAILS (final -nu vs -pa); naive theonym guess
+                  cite: Laroche 1960; Hawkins 1981
+                  match: NO MATCH    per-comparand null LOOSE=0.0007 STRICT=0.0000
+                  per-family pooled null LOOSE=0.0038 STRICT=0.0003   E[>=1 chance STRICT]=0.088
+                  gates 5/7: {strict_match=N, proper_name=Y, secure_signs=N, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+                  >>> NULL  (no match even at the loose skeleton level (comparand does not fit the transferred reading))
+      [SEMITIC  ] comparand: (none) -- no firm Semitic comparand
+                  >>> NULL  (no cited comparand in this family)
+      [HURRIAN  ] -> /ku-ma-ri/  [NAME]  Kumarbi -- skeleton FAILS (medial/final differ); naive theonym guess
+                  cite: Laroche 1980 GLH
+                  match: NO MATCH    per-comparand null LOOSE=0.0017 STRICT=0.0001
+                  per-family pooled null LOOSE=0.0080 STRICT=0.0003   E[>=1 chance STRICT]=0.088
+                  gates 5/7: {strict_match=N, proper_name=Y, secure_signs=N, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+                  >>> NULL  (no match even at the loose skeleton level (comparand does not fit the transferred reading))
+
+  KA-PA            /ka-pa/  f=6 sites=1 n=2 signs=SECURE
+      attested at: Haghia Triada
+      [ANATOLIAN] comparand: (none) -- no Anatolian comparand
+                  >>> NULL  (no cited comparand in this family)
+      [SEMITIC  ] -> /ka-na/  [COMMON]  qanu 'reed' (q->k) -- COMMON, final -pa vs -na mismatch
+                  cite: CAD Q s.v. qanu
+                  match: NO MATCH    per-comparand null LOOSE=0.0177 STRICT=0.0029
+                  per-family pooled null LOOSE=0.0911 STRICT=0.0147   E[>=1 chance STRICT]=0.984
+                  gates 4/7: {strict_match=N, proper_name=N, secure_signs=Y, length>=3=N, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+                  >>> NULL  (no match even at the loose skeleton level (comparand does not fit the transferred reading))
+      [HURRIAN  ] comparand: (none) -- no Hurrian comparand
+                  >>> NULL  (no cited comparand in this family)
+
+  DA-RE            /da-re/  f=7 sites=3 n=2 signs=SECURE
+      attested at: Haghia Triada, Khania, Palaikastro
+      [ANATOLIAN] -> /ta-ru/  [NAME]  Tarhu(nt) (Storm-god) -- vowel mismatch e vs u; naive theonym guess
+                  cite: Kloekhorst 2008
+                  match: LOOSE-only    per-comparand null LOOSE=0.0263 STRICT=0.0043
+                  per-family pooled null LOOSE=0.1310 STRICT=0.0162   E[>=1 chance STRICT]=0.990
+                  gates 5/7: {strict_match=N, proper_name=Y, secure_signs=Y, length>=3=N, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+                  >>> NULL  (skeleton-only match (vowels free); fails strict sound-correspondence -- exactly what the null predicts)
+      [SEMITIC  ] comparand: (none) -- no firm Semitic comparand
+                  >>> NULL  (no cited comparand in this family)
+      [HURRIAN  ] comparand: (none) -- no firm Hurrian comparand
+                  >>> NULL  (no cited comparand in this family)
+
+  MA-DI            /ma-di/  f=6 sites=2 n=2 signs=SECURE
+      attested at: Haghia Triada, Phaistos
+      [ANATOLIAN] comparand: (none) -- no Anatolian comparand
+                  >>> NULL  (no cited comparand in this family)
+      [SEMITIC  ] comparand: (none) -- no Semitic comparand
+                  >>> NULL  (no cited comparand in this family)
+      [HURRIAN  ] comparand: (none) -- no Hurrian comparand
+                  >>> NULL  (no cited comparand in this family)
+
+  TA-NA-TI         /ta-na-ti/  f=4 sites=1 n=3 signs=SECURE
+      attested at: Haghia Triada
+      [ANATOLIAN] -> /ti-wa-ta/  [NAME]  Tiwata (Sun-god) -- skeleton FAILS (order); naive guess
+                  cite: Melchert 1993
+                  match: NO MATCH    per-comparand null LOOSE=0.0003 STRICT=0.0001
+                  per-family pooled null LOOSE=0.0038 STRICT=0.0003   E[>=1 chance STRICT]=0.088
+                  gates 6/7: {strict_match=N, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+                  >>> NULL  (no match even at the loose skeleton level (comparand does not fit the transferred reading))
+      [SEMITIC  ] -> /a-na-ta/  [NAME]  Anat (goddess) -- skeleton FAILS (3-syll align ta-na-ti vs a-na-ta differs at edges); naive theonym guess
+                  cite: DUL s.v. 'nt
+                  match: NO MATCH    per-comparand null LOOSE=0.0017 STRICT=0.0001
+                  per-family pooled null LOOSE=0.0092 STRICT=0.0004   E[>=1 chance STRICT]=0.113
+                  gates 6/7: {strict_match=N, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+                  >>> NULL  (no match even at the loose skeleton level (comparand does not fit the transferred reading))
+      [HURRIAN  ] comparand: (none) -- no firm Hurrian comparand
+                  >>> NULL  (no cited comparand in this family)
+
+  A-KA-RU          /a-ka-ru/  f=3 sites=1 n=3 signs=SECURE
+      attested at: Haghia Triada
+      [ANATOLIAN] -> /a-ru-na/  [COMMON]  aruna- 'sea' -- skeleton FAILS (order a-ka-ru vs a-ru-na); COMMON, naive guess
+                  cite: Kloekhorst 2008 s.v. aruna-
+                  match: NO MATCH    per-comparand null LOOSE=0.0011 STRICT=0.0001
+                  per-family pooled null LOOSE=0.0038 STRICT=0.0003   E[>=1 chance STRICT]=0.088
+                  gates 5/7: {strict_match=N, proper_name=N, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+                  >>> NULL  (no match even at the loose skeleton level (comparand does not fit the transferred reading))
+      [SEMITIC  ] -> /ka-ru/  [COMMON]  karum 'colony' -- skeleton FAILS (2 vs 3 syll); COMMON guess
+                  cite: CAD K s.v. karu
+                  match: NO MATCH    per-comparand null LOOSE=0.0255 STRICT=0.0050
+                  per-family pooled null LOOSE=0.0092 STRICT=0.0004   E[>=1 chance STRICT]=0.113
+                  gates 5/7: {strict_match=N, proper_name=N, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+                  >>> NULL  (no match even at the loose skeleton level (comparand does not fit the transferred reading))
+      [HURRIAN  ] comparand: (none) -- no firm Hurrian comparand
+                  >>> NULL  (no cited comparand in this family)
+
+  DA-RI-DA         /da-ri-da/  f=4 sites=1 n=3 signs=SECURE
+      attested at: Haghia Triada
+      [ANATOLIAN] comparand: (none) -- no firm Anatolian comparand
+                  >>> NULL  (no cited comparand in this family)
+      [SEMITIC  ] -> /da-ga-na/  [NAME]  Dagan -- skeleton FAILS (-ri- vs -ga-, -da vs -na); naive theonym guess
+                  cite: DUL s.v. dgn
+                  match: NO MATCH    per-comparand null LOOSE=0.0042 STRICT=0.0002
+                  per-family pooled null LOOSE=0.0092 STRICT=0.0004   E[>=1 chance STRICT]=0.113
+                  gates 6/7: {strict_match=N, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+                  >>> NULL  (no match even at the loose skeleton level (comparand does not fit the transferred reading))
+      [HURRIAN  ] comparand: (none) -- no firm Hurrian comparand
+                  >>> NULL  (no cited comparand in this family)
+
+  KI-RE-TA-NA      /ki-re-ta-na/  f=4 sites=1 n=4 signs=SECURE
+      attested at: Haghia Triada
+      [ANATOLIAN] comparand: (none) -- no firm 4-syll Anatolian comparand
+                  >>> NULL  (no cited comparand in this family)
+      [SEMITIC  ] comparand: (none) -- no firm 4-syll Semitic comparand
+                  >>> NULL  (no cited comparand in this family)
+      [HURRIAN  ] comparand: (none) -- no firm 4-syll Hurrian comparand
+                  >>> NULL  (no cited comparand in this family)
+
+  A-RI-NI-TA       /a-ri-ni-ta/  f=2 sites=2 n=4 signs=SECURE
+      attested at: Haghia Triada, Zakros
+      [ANATOLIAN] -> /a-ru-na/  [COMMON]  aruna- 'sea' -- 3 vs 4 syll, skeleton FAILS; COMMON
+                  cite: Kloekhorst 2008
+                  match: NO MATCH    per-comparand null LOOSE=0.0013 STRICT=0.0001
+                  per-family pooled null LOOSE=0.0000 STRICT=0.0000   E[>=1 chance STRICT]=0.000
+                  gates 5/7: {strict_match=N, proper_name=N, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+                  >>> NULL  (no match even at the loose skeleton level (comparand does not fit the transferred reading))
+      [SEMITIC  ] comparand: (none) -- no firm 4-syll Semitic comparand
+                  >>> NULL  (no cited comparand in this family)
+      [HURRIAN  ] -> /u-mi-ni/  [COMMON]  omini 'land' -- 3 vs 4 syll, skeleton FAILS; COMMON
+                  cite: Laroche 1980 GLH
+                  match: NO MATCH    per-comparand null LOOSE=0.0006 STRICT=0.0000
+                  per-family pooled null LOOSE=0.0000 STRICT=0.0000   E[>=1 chance STRICT]=0.000
+                  gates 5/7: {strict_match=N, proper_name=N, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+                  >>> NULL  (no match even at the loose skeleton level (comparand does not fit the transferred reading))
+
+  MA-KA-RI-TE      /ma-ka-ri-te/  f=2 sites=1 n=4 signs=SECURE
+      attested at: Haghia Triada
+      [ANATOLIAN] comparand: (none) -- no firm 4-syll Anatolian comparand
+                  >>> NULL  (no cited comparand in this family)
+      [SEMITIC  ] -> /ma-li-ku/  [COMMON]  malik 'king' -- 3 vs 4 syll, skeleton FAILS; COMMON/divine
+                  cite: Huehnergard 2011
+                  match: NO MATCH    per-comparand null LOOSE=0.0019 STRICT=0.0000
+                  per-family pooled null LOOSE=0.0000 STRICT=0.0000   E[>=1 chance STRICT]=0.000
+                  gates 5/7: {strict_match=N, proper_name=N, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+                  >>> NULL  (no match even at the loose skeleton level (comparand does not fit the transferred reading))
+      [HURRIAN  ] -> /ku-ma-ri/  [NAME]  Kumarbi -- 3 vs 4 syll, skeleton FAILS; naive guess
+                  cite: Laroche 1980 GLH
+                  match: NO MATCH    per-comparand null LOOSE=0.0020 STRICT=0.0001
+                  per-family pooled null LOOSE=0.0000 STRICT=0.0000   E[>=1 chance STRICT]=0.000
+                  gates 6/7: {strict_match=N, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+                  >>> NULL  (no match even at the loose skeleton level (comparand does not fit the transferred reading))
+
+  SA-MA            /sa-ma/  f=4 sites=2 n=2 signs=SECURE
+      attested at: Haghia Triada, Zakros
+      [ANATOLIAN] -> /sa-ta/  [NAME]  Santa (god) -- final -ma vs -ta mismatch; naive guess
+                  cite: Kloekhorst 2008 s.v. Santa-
+                  match: NO MATCH    per-comparand null LOOSE=0.0252 STRICT=0.0021
+                  per-family pooled null LOOSE=0.1310 STRICT=0.0162   E[>=1 chance STRICT]=0.990
+                  gates 5/7: {strict_match=N, proper_name=Y, secure_signs=Y, length>=3=N, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+                  >>> NULL  (no match even at the loose skeleton level (comparand does not fit the transferred reading))
+      [SEMITIC  ] -> /sa-ma/  [COMMON]  sama/samu 'sky' or Shamash -- EXACT skeleton; 2-syll high null; COMMON/divine
+                  cite: CAD S s.v. samu
+                  match: STRICT+LOOSE    per-comparand null LOOSE=0.0078 STRICT=0.0011
+                  per-family pooled null LOOSE=0.0911 STRICT=0.0147   E[>=1 chance STRICT]=0.984
+                  gates 5/7: {strict_match=Y, proper_name=N, secure_signs=Y, length>=3=N, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+                  >>> NULL  (strict match but FAILS gate(s): proper_name, length>=3)
+      [HURRIAN  ] comparand: (none) -- no firm Hurrian comparand
+                  >>> NULL  (no cited comparand in this family)
+
+  MI-NU-TE         /mi-nu-te/  f=4 sites=1 n=3 signs=SECURE
+      attested at: Haghia Triada
+      [ANATOLIAN] comparand: (none) -- no firm Anatolian comparand
+                  >>> NULL  (no cited comparand in this family)
+      [SEMITIC  ] -> /ma-na/  [COMMON]  manu/mina (weight) -- skeleton FAILS (vowels/len); COMMON
+                  cite: CAD M s.v. manu
+                  match: NO MATCH    per-comparand null LOOSE=0.0056 STRICT=0.0009
+                  per-family pooled null LOOSE=0.0092 STRICT=0.0004   E[>=1 chance STRICT]=0.113
+                  gates 5/7: {strict_match=N, proper_name=N, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+                  >>> NULL  (no match even at the loose skeleton level (comparand does not fit the transferred reading))
+      [HURRIAN  ] -> /u-mi-ni/  [COMMON]  omini 'land' -- order differs, skeleton FAILS; COMMON
+                  cite: Laroche 1980 GLH
+                  match: NO MATCH    per-comparand null LOOSE=0.0008 STRICT=0.0000
+                  per-family pooled null LOOSE=0.0080 STRICT=0.0003   E[>=1 chance STRICT]=0.088
+                  gates 5/7: {strict_match=N, proper_name=N, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+                  >>> NULL  (no match even at the loose skeleton level (comparand does not fit the transferred reading))
+
+  TI-TI-KU         /ti-ti-ku/  f=2 sites=2 n=3 signs=SECURE
+      attested at: Haghia Triada, Zakros
+      [ANATOLIAN] -> /tu-tu/  [NAME]  Tudhaliya? (reduplicative truncation) -- vowel mismatch, speculative; naive guess
+                  cite: Laroche 1966 NH (speculative)
+                  match: NO MATCH    per-comparand null LOOSE=0.0364 STRICT=0.0011
+                  per-family pooled null LOOSE=0.0038 STRICT=0.0003   E[>=1 chance STRICT]=0.088
+                  gates 6/7: {strict_match=N, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+                  >>> NULL  (no match even at the loose skeleton level (comparand does not fit the transferred reading))
+      [SEMITIC  ] comparand: (none) -- no firm Semitic comparand
+                  >>> NULL  (no cited comparand in this family)
+      [HURRIAN  ] -> /ti-sa/  [COMMON]  tisa 'heart'? -- final -ku vs -sa, COMMON; weak
+                  cite: Laroche 1980 GLH
+                  match: NO MATCH    per-comparand null LOOSE=0.0255 STRICT=0.0031
+                  per-family pooled null LOOSE=0.0080 STRICT=0.0003   E[>=1 chance STRICT]=0.088
+                  gates 5/7: {strict_match=N, proper_name=N, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+                  >>> NULL  (no match even at the loose skeleton level (comparand does not fit the transferred reading))
+
+  KU-NI-SU         /ku-ni-su/  f=5 sites=1 n=3 signs=SECURE
+      attested at: Haghia Triada
+      [ANATOLIAN] -> /ne-sa/  [NAME]  Nesa (city) -- 3 vs 2 syll, skeleton FAILS; naive toponym guess
+                  cite: Kloekhorst 2008
+                  match: NO MATCH    per-comparand null LOOSE=0.0113 STRICT=0.0014
+                  per-family pooled null LOOSE=0.0038 STRICT=0.0003   E[>=1 chance STRICT]=0.088
+                  gates 6/7: {strict_match=N, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+                  >>> NULL  (no match even at the loose skeleton level (comparand does not fit the transferred reading))
+      [SEMITIC  ] -> /ku-na/  [COMMON]  kunu? 'be firm' -- 3 vs 2 syll, FAILS; COMMON
+                  cite: CAD K
+                  match: NO MATCH    per-comparand null LOOSE=0.0163 STRICT=0.0027
+                  per-family pooled null LOOSE=0.0092 STRICT=0.0004   E[>=1 chance STRICT]=0.113
+                  gates 5/7: {strict_match=N, proper_name=N, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+                  >>> NULL  (no match even at the loose skeleton level (comparand does not fit the transferred reading))
+      [HURRIAN  ] -> /ku-ma-ri/  [NAME]  Kumarbi -- skeleton FAILS; naive guess
+                  cite: Laroche 1980 GLH
+                  match: NO MATCH    per-comparand null LOOSE=0.0018 STRICT=0.0001
+                  per-family pooled null LOOSE=0.0080 STRICT=0.0003   E[>=1 chance STRICT]=0.088
+                  gates 6/7: {strict_match=N, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+                  >>> NULL  (no match even at the loose skeleton level (comparand does not fit the transferred reading))
+
+  I-RA2            /i-ra2/  f=8 sites=1 n=2 signs=READABLE  [transfer-UNCERTAIN sign]
+      attested at: Haghia Triada
+      [ANATOLIAN] -> /ru-wa/  [NAME]  Ruwa/Runtiya -- onset i- vs ru-, FAILS; naive guess
+                  cite: Hawkins 2000
+                  match: NO MATCH    per-comparand null LOOSE=0.0019 STRICT=0.0004
+                  per-family pooled null LOOSE=0.1310 STRICT=0.0162   E[>=1 chance STRICT]=0.990
+                  gates 4/7: {strict_match=N, proper_name=Y, secure_signs=N, length>=3=N, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+                  >>> NULL  (no match even at the loose skeleton level (comparand does not fit the transferred reading))
+      [SEMITIC  ] comparand: (none) -- no firm Semitic comparand
+                  >>> NULL  (no cited comparand in this family)
+      [HURRIAN  ] comparand: (none) -- no firm Hurrian comparand
+                  >>> NULL  (no cited comparand in this family)
+
+==============================================================================
+C.  PER-FAMILY SUMMARY  (the honest counts)
+------------------------------------------------------------------------------
+  candidates (opaque LA words) tested            : 22
+  family x candidate cells                       : 66
+
+  family       BEATS  strict-gated  loose-only  no-match  no-comp  unmatch
+  ANATOLIAN        0             0           1         8       13        0
+  SEMITIC          0             1           1         8       12        0
+  HURRIAN          0             0           0         8       14        0
+
+  TOTAL cells BEATING the skeleton-match null     : 0
+
+  BEATS-NULL candidates: NONE in ANY family.  Every proposed non-LinB
+  reading is consistent with the skeleton-match null -- the same NULL
+  result R508 found for the LinB transfer, now confirmed across all
+  three substrate-candidate families.
+
+  Strict-match-but-gated cells (strict sound-match present but a gate
+  fails -> still NULL; listed for full symmetry across families):
+    [SEMITIC] SA-MA /sa-ma/~/sa-ma/ [COMMON] -- failed: proper_name, length>=3
+
+==============================================================================
+D.  BOTTOM LINE
+------------------------------------------------------------------------------
+
+  R517 extended the R508 falsification record from the Linear-B transfer to
+  the THREE substrate-candidate families -- Anatolian/Luwian, Semitic,
+  Hurrian -- by PROPOSING an AB-transfer phonetic reading for 22 curated
+  opaque, recurring, fully-readable Linear A words and testing each, FAMILY
+  BY FAMILY (66 cells), against the single best CITED lexeme from each
+  family's standard lexicon (Kloekhorst 2008 / Melchert 1993 / Laroche 1966
+  for Anatolian; CAD / Huehnergard 2011 / DUL 2003 for Semitic; Laroche 1980
+  GLH / Wegner 2007 for Hurrian). Every match was tested against the
+  MANDATORY R421 skeleton-match null -- per-comparand, per-family pooled,
+  and corpus-wide look-elsewhere -- recomputed with 40000 draws/length and
+  imported VERBATIM from the proven r421 method (matcher UNCHANGED, not
+  widened for these families). RESULT: ANATOLIAN 0, SEMITIC 0, HURRIAN 0
+  cells beat the null (TOTAL 0). The pattern is exactly R508's and R421's:
+  proposed readings either fail even the loose consonant skeleton (a length
+  or consonant mismatch -- e.g. a 3-syllable LA admin word cannot be a
+  2-syllable theonym, or an order/edge mismatch like TA-NA-TI vs
+  Anat/Tiwata), are skeleton-only coincidences that fail strict
+  sound-correspondence, have a comparand that is STRUCTURALLY UNMATCHABLE
+  because AB cannot render an initial h-/y- (the h-initial theonyms Hapalla,
+  Hadad, Hebat, hurri sit in the cited lexica but are excluded from the
+  pooled null -- no AB transfer can reach them), or -- at best -- are
+  isolated 2-syllable strict hits (e.g. SA-MA ~ Semitic sama 'sky'/Shamash)
+  at a length where >=1 chance STRICT hit is already EXPECTED across the
+  ~279 two-syllable opaque words, hence a chance coincidence, not evidence.
+  Many genuinely opaque admin and libation-formula words (KU-RO, A-DU,
+  MA-DI, JA-SA-SA-RA-ME, U-NA-KA-NA-SI, KI-RE-TA-NA) have NO cited comparand
+  in any family at all -- inventing one would be the precise over-reach this
+  round guards against. CRUCIALLY, the result is FAMILY-SYMMETRIC: no family
+  out-scores the others, exactly as a null predicts. HONEST VERDICT:
+  granting the AB sound-values opens NO defensible substrate reading in
+  Anatolian, Semitic, OR Hurrian beyond chance. Per the absolute affiliation
+  firewall, NONE of this moves the ~16% substrate posterior, favours NO
+  stratum (L0/L1/L2), and is NOT aggregated into any affiliation claim. A
+  rigorous, family-symmetric NULL is the correct, publishable result.
+
+==============================================================================
+END R517
+==============================================================================
