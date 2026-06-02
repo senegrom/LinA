@@ -1,0 +1,460 @@
+==============================================================================
+R496 -- SIGN-COLLOCATION n-GRAM NETWORK (recurrent substrings / morphemes)
+==============================================================================
+
+Descriptive only.  NO phonetic value is assigned to any collocation; these
+are SIGN-sequences, not morphemes-with-meaning.  Separate from the ~16%
+substrate-affiliation question.  Distinct from R418 (forbidden-adjacency
+grammar) and R463 (global MI/entropy): here we rank the PRESENT sequences
+by association strength and name the high-lift collocations themselves.
+
+------------------------------------------------------------------------------
+0. STREAM CONSTRUCTION  (tokenizer; R418/R411 idiom; R464 pitfall guarded)
+------------------------------------------------------------------------------
+  inscription records (dict)              : 1721
+  records contributing >=1 token section  : 1191
+  entry classification (all fields)        : {'SEP': 3278, 'TOKEN': 2237, 'INT': 1369, 'LOGO': 1365, 'FRAC': 329, 'OTHER': 23}
+
+  EXCLUDED from the syllabic n-gram stream (reported separately, not as
+  collocations): LOGO (commodity logograms, *NNN, +-ligatures, []),
+  INT (integers / Linear-A number glyphs), FRAC (fraction glyphs),
+  SEP (separators / word-dividers / newlines).
+  R464 GUARD: subscript syllables (RA2, PA3, PU2 ...) are SYLLABLES, kept;
+  ASCII-digit variants (TO-PA3-DI) also kept as syllables, never numerals.
+  Subscripts normalised to ASCII so RA2 and RA₂ are ONE sign.
+
+  within-token sign positions (unigram stream length) : 4355
+  distinct signs                                       : 65
+  top 12 signs : ['KU:296', 'KA:270', 'SI:219', 'RO:181', 'A:177', 'I:165', 'JA:152', 'TA:148', 'NA:143', 'TE:143', 'NI:131', 'SA:131']
+
+  ADJACENCY REGIMES (both reported):
+    (A) WITHIN-WORD bigram positions  : 2118  (distinct types 874)
+        WITHIN-WORD trigram positions : 1012  (distinct types 745)
+    (B) ACROSS-WORD boundary bigrams  : 36  (distinct types 34)  [token|token only, breaks at sep/logo/num]
+        token-sections total 2201; SINGLE-token sections 2173 (98.7%) -- section-length dist {1: 2173, 2: 23, 3: 4, 6: 1}
+        => across-word adjacency is INTRINSICALLY rare: the tabular ledger
+        puts ~1 syllabic word per cell (word then numeral/logogram, which
+        breaks the section).  The multi-token runs are mostly CULT libation
+        inscriptions where formula words run consecutively (a register tell).
+
+  MIN_COUNT (collocation gate) = 5   WATCH_MIN (hedged watch-list) = 3
+  Z_GATE (network edge, vs shuffle) = 3.0   N_SHUFFLE = 2000
+
+  shuffle-null targets: 228 bigrams + 51 trigrams (count >= 3)
+
+==============================================================================
+1. TOP WITHIN-WORD SIGN BIGRAMS  (count >= MIN_COUNT; ranked by LIFT)
+==============================================================================
+   lift   = obs/expected (independence);  PMI = log2(lift)
+   LLR    = signed Dunning G^2;  shuffle: null mean/sd, z, emp p (>=obs)
+   [collocation = count>=5 AND shuffle z>=3.0]
+
+  bigram     cnt     exp    lift    PMI      LLR  null_mu       z    emp_p
+  ------------------------------------------------------------------------
+  PA3-NU       8    0.26   30.65   4.94     39.3     0.27   15.24   0.0005  <-EDGE
+  RA-ME       13    0.47   27.84   4.80     61.5     0.45   18.74   0.0005  <-EDGE
+  SA-RA2      21    0.76   27.61   4.79     99.1     0.79   22.74   0.0005  <-EDGE
+  ZA-SE        6    0.22   27.14   4.76     28.1     0.22   12.18   0.0005  <-EDGE
+  RE-ZA        9    0.43   21.05   4.40     37.7     0.40   13.58   0.0005  <-EDGE
+  TU-ME        5    0.27   18.83   4.23     19.9     0.27    9.24   0.0005  <-EDGE
+  WA-JA       14    0.75   18.74   4.23     55.6     0.73   15.98   0.0005  <-EDGE
+  MI-NU        8    0.53   14.96   3.90     28.4     0.54   10.14   0.0005  <-EDGE
+  I-WA        12    0.81   14.80   3.89     42.4     0.82   12.82   0.0005  <-EDGE
+  U-NA        13    0.89   14.54   3.86     45.5     0.87   13.32   0.0005  <-EDGE
+  SA-RA       21    1.49   14.07   3.81     72.2     1.50   16.33   0.0005  <-EDGE
+  A-DU        17    1.28   13.23   3.73     56.5     1.30   13.93   0.0005  <-EDGE
+  I-PI        11    0.94   11.71   3.55     34.0     0.94   10.46   0.0005  <-EDGE
+  KU-PA3      14    1.36   10.33   3.37     40.2     1.33   11.12   0.0005  <-EDGE
+  PA3-NI       6    0.60   10.00   3.32     16.8     0.59    7.07   0.0005  <-EDGE
+  PI-NA        8    0.81    9.82   3.30     22.2     0.80    8.02   0.0005  <-EDGE
+  PI-TA        8    0.84    9.49   3.25     21.7     0.82    7.94   0.0005  <-EDGE
+  RA-NE        5    0.56    8.96   3.16     13.1     0.58    5.83   0.0010  <-EDGE
+  NU-MA        6    0.71    8.42   3.07     15.0     0.70    6.41   0.0005  <-EDGE
+  I-RA2        8    0.96    8.35   3.06     19.9     0.95    7.21   0.0005  <-EDGE
+  SA-SA       16    1.92    8.35   3.06     39.8     1.96   10.19   0.0005  <-EDGE
+  U-TI         5    0.61    8.24   3.04     12.3     0.61    5.72   0.0010  <-EDGE
+  MI-NA       11    1.34    8.20   3.04     27.0     1.35    8.55   0.0005  <-EDGE
+  JA-SA       18    2.22    8.09   3.02     43.8     2.17   10.77   0.0005  <-EDGE
+  RU-MA        9    1.11    8.09   3.02     21.9     1.12    7.69   0.0005  <-EDGE
+  TA-NA       19    2.36    8.04   3.01     46.1     2.36   11.38   0.0005  <-EDGE
+  PA-SE        5    0.64    7.85   2.97     11.9     0.66    5.44   0.0010  <-EDGE
+  MI-DA        9    1.16    7.74   2.95     21.2     1.17    7.34   0.0005  <-EDGE
+  DI-NA       12    1.56    7.67   2.94     28.1     1.55    8.47   0.0005  <-EDGE
+  DA-RE       12    1.61    7.47   2.90     27.5     1.59    8.36   0.0005  <-EDGE
+
+==============================================================================
+2. TOP WITHIN-WORD SIGN BIGRAMS  (count >= MIN_COUNT; ranked by shuffle z)
+==============================================================================
+  bigram     cnt     exp    lift    PMI      LLR  null_mu       z    emp_p
+  ------------------------------------------------------------------------
+  SA-RA2      21    0.76   27.61   4.79     99.1     0.79   22.74   0.0005  <-EDGE
+  RA-ME       13    0.47   27.84   4.80     61.5     0.45   18.74   0.0005  <-EDGE
+  SA-RA       21    1.49   14.07   3.81     72.2     1.50   16.33   0.0005  <-EDGE
+  WA-JA       14    0.75   18.74   4.23     55.6     0.73   15.98   0.0005  <-EDGE
+  PA3-NU       8    0.26   30.65   4.94     39.3     0.27   15.24   0.0005  <-EDGE
+  KU-RO       39    5.98    6.52   2.70     80.7     5.93   13.97   0.0005  <-EDGE
+  A-DU        17    1.28   13.23   3.73     56.5     1.30   13.93   0.0005  <-EDGE
+  RE-ZA        9    0.43   21.05   4.40     37.7     0.40   13.58   0.0005  <-EDGE
+  U-NA        13    0.89   14.54   3.86     45.5     0.87   13.32   0.0005  <-EDGE
+  I-WA        12    0.81   14.80   3.89     42.4     0.82   12.82   0.0005  <-EDGE
+  ZA-SE        6    0.22   27.14   4.76     28.1     0.22   12.18   0.0005  <-EDGE
+  TA-NA       19    2.36    8.04   3.01     46.1     2.36   11.38   0.0005  <-EDGE
+  KU-PA3      14    1.36   10.33   3.37     40.2     1.33   11.12   0.0005  <-EDGE
+  JA-SA       18    2.22    8.09   3.02     43.8     2.17   10.77   0.0005  <-EDGE
+  I-PI        11    0.94   11.71   3.55     34.0     0.94   10.46   0.0005  <-EDGE
+  SA-SA       16    1.92    8.35   3.06     39.8     1.96   10.19   0.0005  <-EDGE
+  MI-NU        8    0.53   14.96   3.90     28.4     0.54   10.14   0.0005  <-EDGE
+  KI-RO       17    2.39    7.13   2.83     37.6     2.38    9.53   0.0005  <-EDGE
+  TU-ME        5    0.27   18.83   4.23     19.9     0.27    9.24   0.0005  <-EDGE
+  MI-NA       11    1.34    8.20   3.04     27.0     1.35    8.55   0.0005  <-EDGE
+  DI-NA       12    1.56    7.67   2.94     28.1     1.55    8.47   0.0005  <-EDGE
+  DA-RE       12    1.61    7.47   2.90     27.5     1.59    8.36   0.0005  <-EDGE
+  A-TA        17    2.93    5.81   2.54     31.8     2.94    8.17   0.0005  <-EDGE
+  TA-I        16    2.73    5.87   2.55     30.2     2.69    8.12   0.0005  <-EDGE
+  PI-NA        8    0.81    9.82   3.30     22.2     0.80    8.02   0.0005  <-EDGE
+  PI-TA        8    0.84    9.49   3.25     21.7     0.82    7.94   0.0005  <-EDGE
+  RU-MA        9    1.11    8.09   3.02     21.9     1.12    7.69   0.0005  <-EDGE
+  MI-DA        9    1.16    7.74   2.95     21.2     1.17    7.34   0.0005  <-EDGE
+  I-RA2        8    0.96    8.35   3.06     19.9     0.95    7.21   0.0005  <-EDGE
+  PA3-NI       6    0.60   10.00   3.32     16.8     0.59    7.07   0.0005  <-EDGE
+
+==============================================================================
+3. TOP WITHIN-WORD SIGN TRIGRAMS  (count >= MIN_COUNT; ranked by LIFT)
+==============================================================================
+   (trigram lift vs full independence; shuffle z/p preserve unigram+lengths)
+
+  trigram        cnt     exp     lift    PMI  null_mu       z    emp_p
+  --------------------------------------------------------------------
+  SA-RA-ME        11   0.007  1638.78  10.68    0.008  123.39   0.0005  <-MODULE
+  KU-PA3-NU        8   0.008   943.89   9.88    0.009   87.05   0.0005  <-MODULE
+  I-WA-JA         12   0.014   887.53   9.79    0.011  112.44   0.0005  <-MODULE
+  TA-I-WA         11   0.013   835.56   9.71    0.013   95.20   0.0005  <-MODULE
+  DI-NA-U          6   0.010   624.00   9.29    0.006   77.62   0.0005  <-MODULE
+  SA-SA-RA        13   0.021   606.16   9.24    0.017  100.43   0.0005  <-MODULE
+  PI-NA-MA         6   0.010   599.53   9.23    0.006   74.58   0.0005  <-MODULE
+  I-PI-NA          8   0.015   542.61   9.08    0.015   65.69   0.0005  <-MODULE
+  JA-SA-SA        10   0.032   312.89   8.29    0.033   56.21   0.0005  <-MODULE
+  U-NA-KA          8   0.026   301.99   8.24    0.030   45.58   0.0005  <-MODULE
+  KU-NI-SU         5   0.023   219.26   7.78    0.023   33.20   0.0005  <-MODULE
+  A-TA-I          11   0.053   207.71   7.70    0.047   51.19   0.0005  <-MODULE
+  SI-RU-TE         7   0.034   204.98   7.68    0.035   36.82   0.0005  <-MODULE
+  NA-KA-NA         7   0.068   103.48   6.69    0.067   26.68   0.0005  <-MODULE
+  KA-NA-SI         8   0.104    77.22   6.27    0.107   23.80   0.0005  <-MODULE
+
+==============================================================================
+4. SMALL-N WATCH-LIST  (WATCH_MIN <= count < MIN_COUNT)  -- HEDGED
+==============================================================================
+   These do NOT clear the hapax-inflation guard and are NOT claimed as
+   collocations.  Shown only so the reader sees what the gate excludes.
+   High lift here is EXPECTED for rare signs and is NOT evidence.
+
+  BIGRAMS:
+  bigram     cnt     exp    lift    PMI      LLR  null_mu       z    emp_p
+  QA-QA        4    0.11   34.98   5.13     20.7     0.11   12.05   0.0005
+  PU2-RE       4    0.16   25.73   4.69     18.3     0.15   10.22   0.0005
+  JE-DI        4    0.16   24.37   4.61     17.9     0.15    9.77   0.0005
+  RI-TA2       3    0.10   28.89   4.85     14.4     0.11    8.82   0.0005
+  QE-RA2       4    0.24   16.40   4.04     14.9     0.26    7.27   0.0005
+  QA-RU        4    0.32   12.58   3.65     12.9     0.32    6.62   0.0010
+  U-DE         3    0.20   14.99   3.91     10.6     0.18    6.47   0.0020
+  RE-TA2       3    0.19   15.44   3.95     10.8     0.20    6.37   0.0020
+  QA-TI        4    0.35   11.54   3.53     12.3     0.35    6.26   0.0005
+  DI-DE        4    0.35   11.42   3.51     12.2     0.36    6.09   0.0015
+  WA-PI        3    0.25   11.97   3.58      9.4     0.26    5.42   0.0015
+  DE-MI        3    0.30    9.99   3.32      8.4     0.30    4.90   0.0055
+
+  TRIGRAMS:
+  trigram        cnt     exp     lift    PMI  null_mu       z    emp_p
+  DU-RE-ZA         4   0.003  1312.08  10.36    0.002   89.49   0.0005
+  PA-RA-NE         4   0.006   687.58   9.43    0.003   80.05   0.0005
+  QA-QA-RU         3   0.001  2686.68  11.39    0.002   77.48   0.0005
+  QE-RA2-U         3   0.001  2002.00  10.97    0.002   67.10   0.0005
+  RE-ZA-SE         3   0.003  1066.06  10.06    0.002   67.10   0.0005
+  U-TI-NU          3   0.004   790.81   9.63    0.003   54.80   0.0005
+  PA3-NA-TU        3   0.004   720.04   9.49    0.004   50.74   0.0005
+  DI-DE-RU         3   0.003   877.28   9.78    0.004   50.74   0.0005
+  MI-NU-TE         4   0.008   476.82   8.90    0.006   49.70   0.0005
+  PA-SE-JA         3   0.011   282.61   8.14    0.005   42.46   0.0005
+  MA-RU-ME         3   0.005   599.12   9.23    0.006   38.77   0.0005
+  DA-QE-RA         3   0.007   460.93   8.85    0.006   37.25   0.0005
+  U-NA-RU          3   0.009   343.55   8.42    0.009   32.59   0.0005
+  DA-RI-DA         4   0.012   342.46   8.42    0.017   31.27   0.0005
+  NU-MA-RE         3   0.009   330.64   8.37    0.009   30.83   0.0005
+
+==============================================================================
+5. ACROSS-WORD BOUNDARY BIGRAMS  (last sign of tok_i + first of tok_i+1)
+==============================================================================
+   Separate regime: only token|token adjacency (breaks at sep/logo/num).
+   These are NOT morpheme-internal; high lift here = formulaic word ORDER
+   (e.g. a fixed sequence of whole words), not a bound morpheme.
+
+  bnd-bigram cnt     exp    lift    PMI      LLR
+  ----------------------------------------------
+  (none reach MIN_COUNT)
+
+==============================================================================
+6. COLLOCATION NETWORK  (signs=nodes; strong within-word bigram=edge)
+==============================================================================
+   edge gate: count>=5 AND shuffle z>=3.0
+
+  total strong directed edges: 74
+
+  edges (a -> b), ranked by z:
+      SA -> RA2   count= 21  z= 22.74
+      RA -> ME    count= 13  z= 18.74
+      SA -> RA    count= 21  z= 16.33
+      WA -> JA    count= 14  z= 15.98
+     PA3 -> NU    count=  8  z= 15.24
+      KU -> RO    count= 39  z= 13.97
+       A -> DU    count= 17  z= 13.93
+      RE -> ZA    count=  9  z= 13.58
+       U -> NA    count= 13  z= 13.32
+       I -> WA    count= 12  z= 12.82
+      ZA -> SE    count=  6  z= 12.18
+      TA -> NA    count= 19  z= 11.38
+      KU -> PA3   count= 14  z= 11.12
+      JA -> SA    count= 18  z= 10.77
+       I -> PI    count= 11  z= 10.46
+      SA -> SA    count= 16  z= 10.19
+      MI -> NU    count=  8  z= 10.14
+      KI -> RO    count= 17  z=  9.53
+      TU -> ME    count=  5  z=  9.24
+      MI -> NA    count= 11  z=  8.55
+      DI -> NA    count= 12  z=  8.47
+      DA -> RE    count= 12  z=  8.36
+       A -> TA    count= 17  z=  8.17
+      TA -> I     count= 16  z=  8.12
+      PI -> NA    count=  8  z=  8.02
+      PI -> TA    count=  8  z=  7.94
+      RU -> MA    count=  9  z=  7.69
+      MI -> DA    count=  9  z=  7.34
+       I -> RA2   count=  8  z=  7.21
+     PA3 -> NI    count=  6  z=  7.07
+       I -> DA    count= 13  z=  6.99
+      NU -> MA    count=  6  z=  6.41
+       A -> RI    count=  8  z=  6.18
+      DI -> KI    count=  8  z=  5.91
+      PA -> RA    count=  7  z=  5.89
+      RA -> NE    count=  5  z=  5.83
+      MA -> RU    count=  7  z=  5.81
+      NA -> SI    count= 14  z=  5.73
+       U -> TI    count=  5  z=  5.72
+       A -> RA    count= 10  z=  5.55
+       A -> SE    count=  7  z=  5.54
+      SI -> RU    count= 10  z=  5.51
+      PA -> SE    count=  5  z=  5.44
+      NA -> U     count=  6  z=  5.41
+      NA -> TU    count=  6  z=  5.34
+      JA -> RE    count=  9  z=  5.10
+      PA -> JA    count=  8  z=  5.01
+      SA -> RU    count=  7  z=  4.95
+      NI -> SU    count=  5  z=  4.94
+      KI -> RI    count=  5  z=  4.68
+      RU -> TE    count=  7  z=  4.67
+      DU -> RE    count=  5  z=  4.60
+      KI -> RE    count=  7  z=  4.56
+      RI -> DA    count=  5  z=  4.52
+      NU -> TE    count=  5  z=  4.45
+      MA -> DI    count=  6  z=  4.30
+      KA -> NA    count= 13  z=  4.28
+      NA -> TI    count=  7  z=  4.24
+      KI -> RA    count=  6  z=  4.04
+      DA -> RA    count=  6  z=  4.02
+      KU -> ZU    count=  5  z=  4.02
+      KU -> PA    count= 10  z=  3.99
+      NA -> MA    count=  7  z=  3.88
+      RI -> JA    count=  5  z=  3.86
+      TI -> TI    count=  5  z=  3.86
+      MA -> RE    count=  6  z=  3.83
+       I -> SE    count=  5  z=  3.71
+      JA -> PA    count=  6  z=  3.61
+      PA -> TA    count=  6  z=  3.56
+      SA -> MA    count=  6  z=  3.47
+       I -> NA    count=  8  z=  3.42
+      MI -> TA    count=  5  z=  3.21
+       I -> JA    count=  8  z=  3.10
+       A -> PA    count=  6  z=  3.08
+
+  nodes participating in >=1 strong edge: 37
+  highest-degree HUB signs (out+in):
+      NA  total_deg=12  (out=5, in=7)
+       I  total_deg=8  (out=7, in=1)
+      RA  total_deg=7  (out=2, in=5)
+      SA  total_deg=7  (out=5, in=2)
+      PA  total_deg=7  (out=4, in=3)
+      MA  total_deg=7  (out=3, in=4)
+      JA  total_deg=7  (out=3, in=4)
+      TA  total_deg=6  (out=2, in=4)
+      RE  total_deg=6  (out=1, in=5)
+       A  total_deg=6  (out=6, in=0)
+
+  connected components (undirected) over strong edges: 1
+    component 1 (size 37): ['A', 'DA', 'DI', 'DU', 'I', 'JA', 'KA', 'KI', 'KU', 'MA', 'ME', 'MI', 'NA', 'NE', 'NI', 'NU', 'PA', 'PA3', 'PI', 'RA', 'RA2', 'RE', 'RI', 'RO', 'RU', 'SA', 'SE', 'SI', 'SU', 'TA', 'TE', 'TI', 'TU', 'U', 'WA', 'ZA', 'ZU']
+
+  RECURRENT MULTI-SIGN MODULES (a->b->c chains of strong edges that ALSO
+  occur as an attested within-word trigram, count>=3):
+    A-TA-I   trigram count=11  trigram lift=207.7
+    A-TA-NA   trigram count=3  trigram lift=65.4
+    DI-NA-U   trigram count=6  trigram lift=624.0
+    DU-RE-ZA   trigram count=4  trigram lift=1312.1
+    I-PI-NA   trigram count=8  trigram lift=542.6
+    I-WA-JA   trigram count=12  trigram lift=887.5
+    JA-SA-SA   trigram count=10  trigram lift=312.9
+    KA-NA-SI   trigram count=8  trigram lift=77.2
+    KU-PA3-NU   trigram count=8  trigram lift=943.9
+    MI-NU-TE   trigram count=4  trigram lift=476.8
+    NU-MA-RE   trigram count=3  trigram lift=330.6
+    PA-JA-RE   trigram count=4  trigram lift=194.9
+    PA-RA-NE   trigram count=4  trigram lift=687.6
+    PI-NA-MA   trigram count=6  trigram lift=599.5
+    RE-ZA-SE   trigram count=3  trigram lift=1066.1
+    SA-RA-ME   trigram count=11  trigram lift=1638.8
+    SA-SA-RA   trigram count=13  trigram lift=606.2
+    SI-RU-TE   trigram count=7  trigram lift=205.0
+    TA-I-WA   trigram count=11  trigram lift=835.6
+    TA-NA-TI   trigram count=4  trigram lift=159.0
+
+  FREQUENT WHOLE SYLLABIC TOKENS (count>=5) -- the empirical fixed-string
+  inventory the n-gram modules are drawn from (token = a full word):
+    KU-RO              37
+    SA-RA2             20
+    KI-RO              16
+    A-TA-I-WA-JA       11
+    A-DU               10
+    KU-PA3-NU          8
+    I-RA2              8
+    DA-RE              7
+    JA-SA-SA-RA-ME     7
+    SI-RU-TE           7
+    MA-DI              6
+    KA-PA              6
+    DI-NA-U            6
+    SA-RU              6
+    SI-KA              6
+    I-PI-NA-MA         6
+    KU-NI-SU           5
+    DA-KA              5
+    I-DA               5
+    KI-RE-TA-NA        4
+    SA-MA              4
+    TA-NA-TI           4
+    JE-DI              4
+    PA-JA-RE           4
+    SA-RO              4
+
+==============================================================================
+7. REGISTER SPLIT  (ADMIN vs CULT)  -- do modules cluster by register?
+==============================================================================
+  records by register (token-bearing): {'ADMIN': 989, 'CULT': 202}
+
+  --- ADMIN: 3082 sign positions, 1293 bigram positions ---
+    top bigrams (count>=5, by lift):
+      PA3-NU     count=  8  lift= 53.97  PMI= 5.75
+      SA-RA2     count= 21  lift= 41.92  PMI= 5.39
+      MI-NU      count=  8  lift= 34.92  PMI= 5.13
+      RE-ZA      count=  5  lift= 26.67  PMI= 4.74
+      A-DU       count= 14  lift= 21.42  PMI= 4.42
+      PI-TA      count=  5  lift= 16.86  PMI= 4.08
+      PA-SE      count=  5  lift= 15.00  PMI= 3.91
+      I-RA2      count=  8  lift= 14.20  PMI= 3.83
+      NA-U       count=  5  lift= 13.91  PMI= 3.80
+      DI-NA      count= 11  lift= 13.65  PMI= 3.77
+      A-SE       count=  6  lift= 13.23  PMI= 3.73
+      RU-MA      count=  8  lift= 12.53  PMI= 3.65
+      NU-TE      count=  5  lift= 12.23  PMI= 3.61
+      PA-JA      count=  7  lift= 11.52  PMI= 3.53
+      NA-TU      count=  5  lift= 11.48  PMI= 3.52
+
+  --- CULT: 1273 sign positions, 825 bigram positions ---
+    top bigrams (count>=5, by lift):
+      RA-ME      count= 13  lift= 30.54  PMI= 4.93
+      ZA-SE      count=  6  lift= 28.33  PMI= 4.82
+      U-NA       count= 12  lift= 16.27  PMI= 4.02
+      SA-RA      count= 16  lift= 16.22  PMI= 4.02
+      SI-RU      count=  8  lift= 14.01  PMI= 3.81
+      DI-KI      count=  5  lift= 13.64  PMI= 3.77
+      RU-TE      count=  7  lift= 12.02  PMI= 3.59
+      I-WA       count= 12  lift= 11.64  PMI= 3.54
+      KA-NA      count= 10  lift= 11.55  PMI= 3.53
+      SA-SA      count= 14  lift= 10.57  PMI= 3.40
+      WA-JA      count= 13  lift= 10.51  PMI= 3.39
+      I-PI       count= 11  lift=  9.93  PMI= 3.31
+      NA-KA      count=  8  lift=  9.24  PMI= 3.21
+      I-DA       count= 12  lift=  8.73  PMI= 3.13
+      PI-NA      count=  8  lift=  8.60  PMI= 3.10
+
+==============================================================================
+8. RECOVERY CHECK  (do data-driven top collocations recover known strings?)
+==============================================================================
+   NOT re-derived: we only ASK whether the unsupervised high-lift inventory
+   contains the bigrams that make up the known fixed strings.  Phonetic
+   values are NOT used or claimed.
+
+  CHANCERY OPERATORS (decomposed to constituent within-word bigrams):
+    [A-DU] whole-token count=10
+        bigrams:
+    A-DU     : count= 17 lift= 13.23 PMI= 3.73 z=+13.93 p=0.0005  [PASS]
+    [KI-RO] whole-token count=16
+        bigrams:
+    KI-RO     : count= 17 lift=  7.13 PMI= 2.83 z=+9.53 p=0.0005  [PASS]
+    [KU-RO] whole-token count=37
+        bigrams:
+    KU-RO     : count= 39 lift=  6.52 PMI= 2.70 z=+13.97 p=0.0005  [PASS]
+    [PO-TO] whole-token count=0
+        bigrams:
+    PO-TO     : count=  2 lift=159.91 PMI= 7.32 z=n/a (count<WATCH_MIN)  [below-gate]
+    [PO-TO-KU-RO] whole-token count=2
+        bigrams:
+    PO-TO     : count=  2 lift=159.91 PMI= 7.32 z=n/a (count<WATCH_MIN)  [below-gate]
+    TO-KU     : count=  2 lift=  4.32 PMI= 2.11 z=n/a (count<WATCH_MIN)  [below-gate]
+    KU-RO     : count= 39 lift=  6.52 PMI= 2.70 z=+13.97 p=0.0005  [PASS]
+    [SA-RA2] whole-token count=20
+        bigrams:
+    SA-RA2    : count= 21 lift= 27.61 PMI= 4.79 z=+22.74 p=0.0005  [PASS]
+
+  LIBATION-FORMULA MARKERS (constituent within-word bigrams):
+    A-TA-I         : 2/2 constituent bigrams attested, 2 clear the collocation gate
+    TA-NA-I        : 2/2 constituent bigrams attested, 1 clear the collocation gate
+    JA-SA-SA-RA    : 3/3 constituent bigrams attested, 3 clear the collocation gate
+    A-SA-SA-RA     : 3/3 constituent bigrams attested, 2 clear the collocation gate
+    SA-SA-RA       : 2/2 constituent bigrams attested, 2 clear the collocation gate
+    U-NA-KA-NA     : 3/3 constituent bigrams attested, 2 clear the collocation gate
+    U-NA-RU-KA     : 3/3 constituent bigrams attested, 1 clear the collocation gate
+    I-PI-NA-MA     : 3/3 constituent bigrams attested, 3 clear the collocation gate
+    SI-RU-TE       : 2/2 constituent bigrams attested, 2 clear the collocation gate
+    A-DI-KI-TE     : 3/3 constituent bigrams attested, 1 clear the collocation gate
+    DU-PU2-RE      : 2/2 constituent bigrams attested, 0 clear the collocation gate
+    I-DA-MA-TE     : 3/3 constituent bigrams attested, 1 clear the collocation gate
+    DA-MA-TE       : 2/2 constituent bigrams attested, 0 clear the collocation gate
+    TA-NA-SU-TE    : 3/3 constituent bigrams attested, 1 clear the collocation gate
+
+  R461 NAME-AFFIX FAMILIES (do their edge signs appear in high-lift pairs?):
+    prefix family A-/I- and suffix family -RE/-TE/-NE are POSITIONAL edge
+    effects (R461), not necessarily high-LIFT adjacencies; we report the
+    strongest within-word bigram each affix sign participates in.
+    A   : best pair A-DU     count=17 lift=13.23 PMI=3.73  (n pairs>=MIN with A: 12)
+    I   : best pair I-WA     count=12 lift=14.80 PMI=3.89  (n pairs>=MIN with I: 12)
+    RE  : best pair RE-ZA    count=9 lift=21.05 PMI=4.40  (n pairs>=MIN with RE: 9)
+    TE  : best pair NU-TE    count=5 lift=5.49 PMI=2.46  (n pairs>=MIN with TE: 4)
+    NE  : best pair RA-NE    count=5 lift=8.96 PMI=3.16  (n pairs>=MIN with NE: 1)
+
+==============================================================================
+9. SELF-CORRECTION / CAVEATS
+==============================================================================
+  * HAPAX INFLATION guarded: MIN_COUNT=5 gate on every reported
+    collocation; the small-N watch-list (Sec.4) is shown but NOT claimed.
+    High lift at count<MIN is expected for rare signs and is not evidence.
+  * R464 numeral pitfall guarded: subscript/ASCII-digit syllables kept as
+    signs; *NNN / +-ligatures / number glyphs / fractions EXCLUDED from the
+    syllabic stream (logogram leakage checked -- see entry classification).
+  * SHUFFLE NULL preserves exact unigram frequencies AND token lengths,
+    randomising only order (R416 within-data discipline): only counts above
+    the shuffled band (z>=3.0) become network edges.  Nulls reported per
+    row (null_mu / z / emp_p).
+  * WITHIN-WORD vs ACROSS-WORD reported SEPARATELY (Sec.1-4 vs Sec.5):
+    within-word pairs are morpheme-candidate adjacencies; across-word pairs
+    are word-ORDER formulae, a different object.
+  * Trigram sparsity is real (small corpus): few clear MIN_COUNT; the
+    network is predominantly 2-sign modules.  Small-N hedged throughout.
+  * DESCRIPTIVE: no phonetic value assigned to any collocation; separate
+    from the ~16% affiliation hypothesis.
