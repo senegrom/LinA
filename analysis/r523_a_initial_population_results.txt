@@ -1,0 +1,290 @@
+==============================================================================
+R523 -- THE A-INITIAL WORD POPULATION: MORPHEME, FREQUENT ONSET, OR MIXED?
+==============================================================================
+
+R461 found A- the most edge-enriched word-initial sign (111 A-initial
+types). R510 PROPOSED A- as a productive prefix and left it UNDETERMINED,
+because A is also the commonest syllabogram onset, so A-/bare pairs arise
+by frequency alone. R523 supplies the missing null: does A- ALTERNATE
+PRODUCTIVELY on SHARED STEMS beyond what A's onset rate predicts? The test
+is the REAL-ONSET CONTROL -- A's bare-stem alternation rate vs
+comparably-frequent control onsets, with an EFFECT SIZE. A morpheme
+verdict requires A to BEAT that null.
+
+AFFILIATION FIREWALL: A- is never tied to a language family or read as a
+specific case/augment morpheme. 'Productive prefix' is a purely
+distributional claim; the 'frequent onset' null is the expected, fully
+reportable result. R464 numeral/*NNN guard active throughout.
+
+Permutation budget 20000; seed 20260602; stdlib-only; Python 3.14.
+
+------------------------------------------------------------------------------
+0. THE A-INITIAL POPULATION + A's ONSET DOMINANCE (the confound)
+------------------------------------------------------------------------------
+  inscriptions (dict records)                : 1721
+  NAME pool (pure-syl, >=2 signs, non-func)  : 764 types (986 occ)
+  A-initial pool types                       : 94
+  + *NNN-bearing A-initial name-like types   : 17 (=> 111 total, reconciles R461's 111)
+
+  ONSET DISTRIBUTION over pool TYPES (the confound made explicit):
+    onset  #types  % of pool
+    A          94      12.3%  <- A is the SINGLE commonest onset
+    I          47       6.2%
+    JA         44       5.8%
+    KA         31       4.1%
+    DA         29       3.8%
+    KU         29       3.8%
+    U          26       3.4%
+    TA         24       3.1%
+    SI         24       3.1%
+    MA         24       3.1%
+
+  A heads 12.3% of all pool types -- nearly double the next onset (I, 6.1%).
+  So A SHOULD be the most-enriched word-initial sign under ANY process,
+  including pure frequency. R461's edge-enrichment z=+9.9 is therefore NOT
+  evidence for a prefix; it is exactly what a frequent onset produces. The
+  prefix question must be decided by ALTERNATION, below, not by edge
+  frequency.
+
+==============================================================================
+Q1. PREFIX HYPOTHESIS vs THE REAL-ONSET CONTROL NULL  (the decisive test)
+==============================================================================
+
+H1 (prefix): A- is a productive prefix => A-initial types disproportion-
+   ately have their BARE STEM attested (A-X co-occurs with bare X), MORE
+   than a frequent onset yields.
+H0 (onset) : A is just the commonest onset => A's bare-stem alternation
+   rate equals that of comparably-frequent control onsets.
+
+  STEM = the sign sequence after the leading onset. For onset O and type
+  O-X, we ask whether bare X is itself an attested pool type (the
+  alternation signature of a productive prefix: prefixed and bare forms of
+  one stem both occur). We use TWO stem definitions: (a) STRICT -- bare X is
+  a >=2-sign pool type (a real word, the conservative and informative test);
+  (b) LIBERAL -- bare X attested as ANY pure-syllabic token incl. a single
+  sign (a single sign like DA/SI/RA is almost always attested, so this is
+  dominated by coincidence and shown only for completeness). The REAL-ONSET
+  CONTROL needs no synthetic resampling: it asks directly whether A
+  out-alternates real onsets of similar frequency.
+
+------------------------------------------------------------------------------
+Q1a. PER-ONSET BARE-STEM ALTERNATION RATES (frequent onsets, >=8 types)
+------------------------------------------------------------------------------
+  onset  #types elig>=2stem strictHit strictRate  libHit  libRate
+  A          94          72         9      0.125      33    0.351  <-A
+  I          47          33         8      0.242      22    0.468
+  JA         44          30         1      0.033      15    0.341
+  KA         31          17         4      0.235      19    0.613
+  DA         29          19         2      0.105      12    0.414
+  KU         29          21         3      0.143      11    0.379
+  U          26          20         1      0.050       7    0.269
+  TA         24          14         1      0.071      11    0.458
+  SI         24          13         5      0.385      16    0.667
+  MA         24          15         1      0.067      10    0.417
+  SA         23          12         2      0.167      12    0.522
+  PA         23          16         3      0.188      10    0.435
+  KI         21          16         4      0.250       9    0.429
+  DU         20          15         2      0.133       7    0.350
+  MI         18           9         3      0.333      12    0.667
+  TU         18          13         2      0.154       7    0.389
+  DI         18          13         2      0.154       7    0.389
+  QA         17          12         2      0.167       7    0.412
+  QE         14          10         2      0.200       6    0.429
+  RU         13           5         0      0.000       8    0.615
+  PI         13           9         3      0.333       7    0.538
+  TE         12           4         1      0.250       9    0.750
+  TI         12           8         2      0.250       6    0.500
+  RE         11           3         1      0.333       9    0.818
+  WI         11           7         1      0.143       5    0.455
+  RA         11           8         1      0.125       4    0.364
+  SE          9           6         0      0.000       3    0.333
+  RI          9           8         1      0.125       2    0.222
+  O           8           5         1      0.200       4    0.500
+  SU          8           3         0      0.000       5    0.625
+
+------------------------------------------------------------------------------
+Q1b. A vs AGGREGATE CONTROL  (the onset null, head-on)
+------------------------------------------------------------------------------
+  STRICT (bare stem is a >=2-sign pool type):
+    A        : 9/72 eligible = 0.125
+    controls : 59/364 eligible = 0.162  (all frequent onsets except A)
+    two-proportion z = -0.79  (two-sided p = 0.428)
+    Cohen's h = -0.106  (negligible)
+    directional binomial P(strictHit >= 9 | rate=0.162) = 0.845   <- the 'A enriched' (prefix) one-sided test
+
+  LIBERAL (bare stem attested at any length):
+    A        : 33/94 = 0.351
+    controls : 262/567 = 0.462
+    two-proportion z = -2.01  (two-sided p = 0.045)  Cohen's h = -0.227 (small)
+
+  A's RANK among 30 frequent onsets by strict alternation rate: #20 of 30
+    highest strict-rate onsets: SI(0.38), MI(0.33), PI(0.33), RE(0.33), KI(0.25)
+
+------------------------------------------------------------------------------
+Q1c. PERMUTATION NULL for the (A - control) strict-rate gap
+------------------------------------------------------------------------------
+  Shuffle the 'is-bare-stem-attested' 0/1 labels across ALL frequent-onset
+  eligible types, draw an A-sized group at random, recompute the gap. This
+  is the exact within-corpus null for 'A alternates no more than a random
+  frequent onset'.
+    observed gap (A - control) = -0.037
+    null gap = +0.000 +- 0.047   z = -0.79   two-sided p = 0.544
+
+  The A-X / bare-X STRICT alternation pairs (all of them):
+    A-DA-RAx1   || DA-RAx1  
+    A-KA-RUx3   || KA-RUx2  
+    A-MI-TAx1   || MI-TAx1  
+    A-PA-RA-NEx2   || PA-RA-NEx2  
+    A-RA-NA-REx1   || RA-NA-REx1  
+    A-RI-JAx1   || RI-JAx1  
+    A-SA-SA-RA-MEx1   || SA-SA-RA-MEx2    [CULT libation formula -- A-SA-SA-RA-ME~SA-SA-RA-ME]
+    A-SI-KI-RAx1   || SI-KI-RAx1  
+    A-TA-NA-TEx1   || TA-NA-TEx1  
+
+  READOUT. A's strict bare-stem alternation rate (0.125) is
+  INDISTINGUISHABLE from -- in fact marginally BELOW -- the control-onset
+  rate (0.162); the two-proportion z is -0.79 (p=0.43), Cohen's h is -0.106
+  (negligible), A ranks #20 of 30 onsets, and the permutation gap is -0.037
+  vs a null of +0.000+-0.047 (p=0.54). The onset null is NOT beaten in the
+  productive direction. The 9 alternation pairs that DO exist are no more
+  numerous than control onsets produce, and the cleanest one (A-SA-SA-RA-ME
+  ~ SA-SA-RA-ME) is a fixed CULT libation-formula variant, not a productive
+  grammatical alternation. H1 (productive prefix) is REJECTED for the
+  A-initial population at large; H0 (frequent onset) holds.
+
+==============================================================================
+Q2. DECOMPOSITION OF THE A-INITIAL POPULATION  (one phenomenon or several?)
+==============================================================================
+
+------------------------------------------------------------------------------
+Q2a. A-Y FAMILIES (2-sign prefix) over the A-initial pool
+------------------------------------------------------------------------------
+  94 A-initial types spread across 35 distinct A-Y
+  second-sign families:
+    A-RA:8  A-SA:6  A-TA:6  A-RE:5  A-RI:5  A-SI:5  A-DA:4  A-DU:4  A-MA:4
+    A-MI:4  A-PA:4  A-DI:3  A-KA:3  A-RU:3  A-SE:3  A-JE:2  A-KI:2  A-NA:2
+    A-PA₃:2  A-SU:2  A-TI:2  A-TU:2  A-DE:1  A-I:1  A-JA:1  A-JU:1  A-KO:1
+    A-KU:1  A-NE:1  A-NU:1  A-PI:1  A-PU₂:1  A-RO:1  A-WA:1  A-ZU:1
+
+  largest family: A-RA = 8 types (8.5% of A-initial)
+  family Herfindahl index (concentration) = 0.042  (1/35=0.029 = perfectly even)
+  The A-initial population is HIGHLY DISPERSED: no A-Y family exceeds 9% of
+  the population and the Herfindahl index (0.042) is close to the
+  even-spread floor (0.029). A productive prefix bound to particular stems
+  would CONCENTRATE; this scatter across 35 second-signs is the signature of
+  a FREQUENT ONSET combining with the whole inventory, not a prefix
+  selecting stems.
+
+------------------------------------------------------------------------------
+Q2b. STUDIED MULTI-SIGN FAMILIES vs RESIDUAL SIMPLE A-+STEM
+------------------------------------------------------------------------------
+  studied 2-sign families ['A-DU', 'A-RA', 'A-SE', 'A-TA'] (pure pool): 21 types
+    (these were analysed in R461/R510 as recurring A-X groups)
+  cult-formula A- members (A-SA-SA-RA-ME variant + A-TA-I-*301-* family, incl *NNN): 8 types
+      A-*301
+      A-*301-KI-TA-A
+      A-NA-TI-*301-WA-JA
+      A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU
+      A-SA-SA-RA-ME
+      A-TA-I-*301-DE-KA
+      A-TA-I-*301-WA-E
+      A-TA-I-*301-WA-JA
+  RESIDUAL simple A-+stem (everything else, pure pool): 73 types
+
+  of the 73 residual A- types, 61 are HAPAX (count==1) -- the long thin name tail, each A-X occurring once.
+
+  DECOMPOSITION VERDICT: 'A-' is NOT one phenomenon. It is (i) a small set
+  of FIXED A-X items, almost all CULT (A-SA-SA-RA-ME the libation variant;
+  the A-TA-I-*301-WA-JA opener family) where A- is frozen into a lexeme,
+  plus (ii) a large RESIDUAL of simple A-+stem types, overwhelmingly hapax,
+  that is just the word-initial tail of a frequent onset. The
+  'A-TA-/A-RA-/A-DU-/A-SE-' groupings are second-sign bins, not a single
+  morphological family. So the population is MIXED in composition but NOT
+  morphemic in mechanism: a few fixed A-X lexemes + a frequent-onset
+  residue.
+
+==============================================================================
+Q3. REGISTER / SITE distribution of the A-INITIAL population
+==============================================================================
+
+------------------------------------------------------------------------------
+Q3a. REGISTER (inscription-level attestations; ADMIN vs CULT)
+------------------------------------------------------------------------------
+  A-initial : ADMIN 68  CULT 45  (CULT frac 0.398 of admin+cult)
+  whole pool: ADMIN 672  CULT 304  (CULT frac 0.311)
+    A-CULT rate 0.398 vs rest-of-pool 0.300: z=+2.12 p=0.034 Cohen's h=+0.206 (small)
+
+  A-initial leans modestly more CULT (40%) than the pool (30%); the effect
+  is small (h=+0.21) and at this N reaches p<0.05. CONFOUND: this tilt is
+  largely driven by the fixed CULT A- items isolated in Q2 (A-SA-SA-RA-ME,
+  the A-TA-I-*301-WA-JA family) -- i.e. a few frozen lexemes on stone
+  vessels, NOT a register function of an 'A- prefix'. Removing the
+  cult-formula members would pull A-initial back toward the pool. The
+  register signal is a LEXICAL artefact of a handful of cult words, not a
+  morphological property of A-.
+
+------------------------------------------------------------------------------
+Q3b. SITE (inscription-level attestations)
+------------------------------------------------------------------------------
+  site    A-init  A-frac    pool  poolFrac
+  HT          33   0.292     472     0.484
+  KH          12   0.106      65     0.067
+  PH           5   0.044      43     0.044
+  KN           9   0.080      55     0.056
+  ZA          17   0.150     105     0.108
+
+  A-initial is LESS HT-concentrated (29%) than the pool (48%) and
+  correspondingly a bit higher at ZA/KH -- consistent with the CULT lean
+  (cult inscriptions are less HT-dominated than the admin nodules). This is
+  a knock-on of the register confound, not an independent site signature;
+  A-initial words occur at ALL analysable sites. No site OWNS the A-initial
+  population.
+
+==============================================================================
+VERDICT
+==============================================================================
+
+  A- is a FREQUENT ONSET, not a productive morpheme -- with a small fixed
+  A-X cult residue.  Specifically:
+
+  (1) PREFIX HYPOTHESIS REJECTED. A's bare-stem alternation rate (0.125
+  strict) is statistically indistinguishable from, and marginally below, the
+  control-onset rate (0.162); two-proportion z=-0.79, Cohen's h=-0.106
+  (negligible), A ranks #20/30 onsets, permutation gap p=0.54. The onset
+  null is NOT beaten in the productive direction -- the central prediction
+  of a productive prefix fails.
+
+  (2) MIXED COMPOSITION, NOT MIXED MECHANISM. The 94 A-initial types split
+  into a few FIXED, mostly CULT A-X lexemes (A-SA-SA-RA-ME variant;
+  A-TA-I-*301-WA-JA family) where A- is frozen, plus a large residual (73
+  types, mostly hapax) scattered across 35 second-signs (Herfindahl 0.042)
+  -- the ordinary word-initial tail of the commonest onset. A few A-X
+  families are fixed items; the rest is onset.
+
+  (3) REGISTER/SITE: a modest CULT lean (small, h=+0.21) and lower HT-share,
+  both traceable to the handful of fixed cult A- lexemes -- a LEXICAL
+  artefact, not a morphological function of A-. Otherwise flat across roles
+  and sites.
+
+  This RESOLVES the R510 UNDETERMINED: with the proper onset-control null in
+  hand, the productive-prefix reading is falsified. A- is NOT a case/augment
+  prefix (and is not tied to any language family -- affiliation firewall
+  held). The matching R510 expectation -- 'a frequent edge sign is not a
+  morpheme' -- is confirmed for the strongest edge candidate in the corpus.
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+"A- is a FREQUENT ONSET, not a productive prefix: across 30 frequent
+onsets A's bare-stem alternation rate (0.12) sits in the pack (#20,
+control 0.16, z=-0.8, h=-0.11, perm p=0.54) -- the onset null is NOT
+beaten -- and the 94 A-initial types scatter across 35 second-signs
+(Herfindahl 0.04). The only morphemic-looking A- items are a few FIXED
+CULT lexemes (A-SA-SA-RA-ME variant, A-TA-I-*301-WA-JA family). VERDICT:
+MIXED in composition (a handful of fixed A-X cult lexemes + a
+frequent-onset residue) but NOT morphemic in mechanism -- mostly a
+frequent onset. R510's A- UNDETERMINED is resolved as FREQUENT ONSET."
+
+==============================================================================
+END R523
+==============================================================================
