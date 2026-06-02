@@ -1,0 +1,402 @@
+==============================================================================
+R518 -- LIBATION-FORMULA WORDS AS THEONYM / LITURGICAL HYPOTHESES
+        vs THE SKELETON-MATCH NULL
+==============================================================================
+
+  PROPOSE-AND-FALSIFY (affiliation-sensitive). The LinA libation pericope
+  words -- JA-SA-SA-RA-ME (the classic 'goddess name'), the opener
+  A-TA-I-*301-WA-JA, the predicate U-NA-KA-NA-SI, the petition I-PI-NA-MA,
+  the close SI-RU-TE, and their variants -- are each given specific THEONYM
+  / EPITHET / DEDICATION-VERB / PETITION reading hypotheses, paired with the
+  single best CITED comparand from the religious-vocabulary literature
+  (Near-Eastern / Anatolian / Aegean theonyms + liturgical terms), and
+  TESTED against the R421 SKELETON-MATCH NULL: how often does a RANDOM
+  same-length LA word (empirical secure-sign distribution) match the
+  comparand (per-target) or the pooled religious+Greek lexicon (any target)
+  equally well? A reading is SUPPORTED only if it beats the null on every
+  gate.
+
+  STRONG PRIOR: NULL. R462 established these as slot-fixed FORMULA words
+  whose FUNCTION (formula position) is known but whose READING is not. The
+  slot STRUCTURE (R462) is SEPARATE from any READING tested here and is
+  unchanged.
+
+  AFFILIATION FIREWALL (absolute): a theonym/liturgical reading that beats
+  the null is a SINGLE-CANDIDATE coincidence-vs-null result, NOT affiliation
+  evidence and NOT a decipherment; it is flagged SPECULATIVE and does NOT
+  move the ~16% substrate posterior. Comparands are CITED (external); the LA
+  token is never its own source. R464 + subscript guard: the opener carries
+  the UNREAD LA-only logogram *301 (so it is NOT readable and is a built-in
+  NULL); PU2/PA3/RA2 are LEXEME signs (never numerals), inherited via the
+  R421 parser.
+
+  seed=518   null draws per length bucket=40000   method imported VERBATIM from r421_linb_value_transfer_audit.py
+  pooled comparand lexicon: R421 LB_GREEK=119 + PREGREEK_BEEKES=36 + AEGEAN_ONOM=22 + R518 RELIGIOUS_REFS=33 (total 210)
+
+==============================================================================
+A.  THE SKELETON-MATCH NULL  *** THE MANDATORY DISCIPLINE NUMBER ***
+------------------------------------------------------------------------------
+  POOLED null = P(a RANDOM same-length LA token matches ANY entry in the
+  pooled comparand lexicon = R421 Greek/Pre-Greek/Aegean PLUS the cited
+  religious comparands). This is R421's null_match_rate over the augmented
+  pool, recomputed with 40000 draws. If this is high, a 'match to a god' is
+  worthless.
+
+   n_syl  #opaque tokens  P_null(LOOSE)  P_null(STRICT)  E[>=1 chance STRICT]
+       2             279         0.4114          0.0622                 1.000
+       3             282         0.1465          0.0063                 0.832
+       4             134         0.0097          0.0001                 0.013
+       5              42         0.0002          0.0000                 0.000
+       6              15         0.0000          0.0000                 0.000
+       7               6         0.0000          0.0000                 0.000
+
+  READOUT: under the LOOSE consonant-skeleton matcher a random short LA
+  token matches the pooled lexicon a large fraction of the time; even under
+  STRICT R317 sound-correspondence the 2-3 syllable null is non-trivial, and
+  across the dozens of opaque words at each short length >=1 chance STRICT
+  hit is often EXPECTED. So a bare match to a theonym is not evidence; only
+  a STRICT match at a length where chance is small, to a PROPER NAME, with
+  secure signs, can count -- and even then it is a single SPECULATIVE
+  candidate, never a decipherment, and is firewalled from the affiliation
+  posterior.
+
+==============================================================================
+B.  PER-CANDIDATE PROPOSE-AND-FALSIFY TESTS
+------------------------------------------------------------------------------
+  For each libation-formula word: hypothesis type, proposed reading,
+  best CITED religious comparand, match quality (strict/loose), the
+  per-comparand null, the pooled null, the cited religious comparands it
+  collides with, and the verdict.  Comparands are EXTERNAL (cited).
+
+  JA-SA-SA-RA-ME         [THEONYM]  /ja-sa-sa-ra-me/
+      attestation : f=7 sites=5 n=5 signs=SECURE
+      attested at : Iouktas, Palaikastro, Platanos, Psykhro, Troullos
+      PROPOSED READING -> comparand /a-si-ra-ta?/  [NAME]
+      comparand gloss : Asherah/Asratum (W-Sem. goddess) -- the classic JA-SA-SA-RA-ME=goddess reading; -ME read as a case ending
+      cite            : Gordon 1966/1981; Best & Woudhuizen 1989
+      match quality   : NO MATCH
+      per-comparand null  (this target) : LOOSE=0.0003  STRICT=0.0000
+      pooled-lexicon null (any target)  : LOOSE=0.0002  STRICT=0.0000
+      E[>=1 chance STRICT hit among same-length opaque words] : 0.000
+      gates passed    : 6/8  {strict_match=N, external_non_circular=N, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+      >>> VERDICT: NULL  (no match even at the loose skeleton level (the proposed comparand does not fit the transferred reading))
+
+  JA-SA-SA-RA-ME         [THEONYM]  /ja-sa-sa-ra-me/
+      attestation : f=7 sites=5 n=5 signs=SECURE
+      attested at : Iouktas, Palaikastro, Platanos, Psykhro, Troullos
+      PROPOSED READING -> comparand /i-sa-ra?/  [NAME]
+      comparand gloss : Ishara (Hurrian/Syrian goddess) -- alternative Anatolian theonym reading
+      cite            : van Gessel 1998 (divine onomasticon)
+      match quality   : NO MATCH
+      per-comparand null  (this target) : LOOSE=0.0021  STRICT=0.0000
+      pooled-lexicon null (any target)  : LOOSE=0.0002  STRICT=0.0000
+      E[>=1 chance STRICT hit among same-length opaque words] : 0.000
+      gates passed    : 6/8  {strict_match=N, external_non_circular=N, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+      >>> VERDICT: NULL  (no match even at the loose skeleton level (the proposed comparand does not fit the transferred reading))
+
+  A-SA-SA-RA-ME          [THEONYM]  /a-sa-sa-ra-me/
+      attestation : f=1 sites=1 n=5 signs=SECURE
+      attested at : Iouktas
+      PROPOSED READING -> comparand /a-sa-ra-ta?/  [NAME]
+      comparand gloss : Athirat/Asherah (A- variant of the deity vocative)
+      cite            : Gordon 1981; Ugaritic atrt
+      match quality   : NO MATCH
+      per-comparand null  (this target) : LOOSE=0.0003  STRICT=0.0000
+      pooled-lexicon null (any target)  : LOOSE=0.0002  STRICT=0.0000
+      E[>=1 chance STRICT hit among same-length opaque words] : 0.000
+      gates passed    : 6/8  {strict_match=N, external_non_circular=N, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+      >>> VERDICT: NULL  (no match even at the loose skeleton level (the proposed comparand does not fit the transferred reading))
+
+  SA-SA-RA-ME            [THEONYM]  /sa-sa-ra-me/
+      attestation : f=2 sites=2 n=4 signs=SECURE
+      attested at : Knossos, Palaikastro
+      PROPOSED READING -> comparand /a-se-ra?/  [NAME]
+      comparand gloss : Asherah short form (SA-SA-RA-ME bare-stem variant)
+      cite            : Gordon 1966 (Semitic LA)
+      match quality   : NO MATCH
+      per-comparand null  (this target) : LOOSE=0.0019  STRICT=0.0001
+      pooled-lexicon null (any target)  : LOOSE=0.0097  STRICT=0.0001
+      E[>=1 chance STRICT hit among same-length opaque words] : 0.013
+      gates passed    : 6/8  {strict_match=N, external_non_circular=N, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+      >>> VERDICT: NULL  (no match even at the loose skeleton level (the proposed comparand does not fit the transferred reading))
+
+  JA-SA-SA-RA            [THEONYM]  /ja-sa-sa-ra/
+      attestation : f=1 sites=1 n=4 signs=SECURE
+      attested at : Iouktas
+      PROPOSED READING -> comparand /a-si-ra-ta?/  [NAME]
+      comparand gloss : Asherah stem without -ME (the deity name proper)
+      cite            : Gordon 1981; Best & Woudhuizen 1989
+      match quality   : NO MATCH
+      per-comparand null  (this target) : LOOSE=0.0003  STRICT=0.0000
+      pooled-lexicon null (any target)  : LOOSE=0.0097  STRICT=0.0001
+      E[>=1 chance STRICT hit among same-length opaque words] : 0.013
+      gates passed    : 6/8  {strict_match=N, external_non_circular=N, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+      >>> VERDICT: NULL  (no match even at the loose skeleton level (the proposed comparand does not fit the transferred reading))
+
+  JA-SA-SA-RA-MA         [EPITHET]  /ja-sa-sa-ra-ma/
+      attestation : f=1 sites=1 n=5 signs=SECURE
+      attested at : Knossos
+      PROPOSED COMPARAND: (none) -- MA-final variant; no distinct external comparand beyond the Asherah line already tested (a vowel-variant of the same stem)
+      cite        : Younger LA Texts (formula word, not glossed)
+      >>> VERDICT: NULL  (NO external religious comparand honestly exists (formula word listed but not glossed in the literature))
+
+  A-TA-I-*301-WA-JA      [OPENER-VERB]  (UNREADABLE: *301)
+      attestation : f=11 sites=5 n=0 signs=UNREADABLE(*)  [*301 UNREAD]
+      attested at : Iouktas, Kophinas, Palaikastro, Syme, Troullos
+      PROPOSED COMPARAND: (none) -- invocation/opening formula; NOT fully readable -- contains the LA-only UNREAD logogram *301, so no complete phonetic reading exists and any theonym/verb reading would have to GUESS the *301 value
+      cite        : Younger/Davis (formula opener); *301 unread (GORILA)
+      >>> VERDICT: NULL  (token is NOT fully readable -- contains the UNREAD LA-only logogram *301; a theonym/verb reading would have to GUESS the *301 value (the over-reach this round guards against))
+
+  A-NA-TI-*301-WA-JA     [OPENER-VERB]  (UNREADABLE: *301)
+      attestation : f=1 sites=1 n=0 signs=UNREADABLE(*)  [*301 UNREAD]
+      attested at : Iouktas
+      PROPOSED COMPARAND: (none) -- opener variant; same *301 unread-logogram block -> not readable
+      cite        : Younger LA Texts (opener variant); *301 unread
+      >>> VERDICT: NULL  (token is NOT fully readable -- contains the UNREAD LA-only logogram *301; a theonym/verb reading would have to GUESS the *301 value (the over-reach this round guards against))
+
+  JA-TA-I-*301-U-JA      [OPENER-VERB]  (UNREADABLE: *301)
+      attestation : f=1 sites=1 n=0 signs=UNREADABLE(*)  [*301 UNREAD]
+      attested at : Apodoulou
+      PROPOSED COMPARAND: (none) -- opener variant; same *301 block -> not readable
+      cite        : Younger LA Texts (opener variant); *301 unread
+      >>> VERDICT: NULL  (token is NOT fully readable -- contains the UNREAD LA-only logogram *301; a theonym/verb reading would have to GUESS the *301 value (the over-reach this round guards against))
+
+  U-NA-KA-NA-SI          [DEDICATION-VERB]  /u-na-ka-na-si/
+      attestation : f=4 sites=3 n=5 signs=SECURE
+      attested at : Iouktas, Kophinas, Palaikastro
+      PROPOSED COMPARAND: (none) -- libation predicate; Younger lists as a formula word with NO external lexeme.  (A Sem. *naqa 'pour' has been floated for the -NA-KA- core but is not a defensible whole-word comparand)
+      cite        : Younger LA Texts (formula predicate, not glossed)
+      >>> VERDICT: NULL  (NO external religious comparand honestly exists (formula word listed but not glossed in the literature))
+
+  U-NA-KA-NA-SI          [DEDICATION-VERB]  /u-na-ka-na-si/
+      attestation : f=4 sites=3 n=5 signs=SECURE
+      attested at : Iouktas, Kophinas, Palaikastro
+      PROPOSED READING -> comparand /na-ka?/  [COMMON]
+      comparand gloss : Sem. *naqa 'pour a libation' mapped onto the -NA-KA- core -- the cult-verb over-reach (length mismatch: 5-syl word vs 2-syl root)
+      cite            : Gordon-school Semitic cult-verb (speculative)
+      match quality   : NO MATCH
+      per-comparand null  (this target) : LOOSE=0.0158  STRICT=0.0022
+      pooled-lexicon null (any target)  : LOOSE=0.0002  STRICT=0.0000
+      E[>=1 chance STRICT hit among same-length opaque words] : 0.000
+      gates passed    : 6/8  {strict_match=N, external_non_circular=Y, proper_name=N, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+      >>> VERDICT: NULL  (no match even at the loose skeleton level (the proposed comparand does not fit the transferred reading))
+
+  U-NA-RU-KA-NA-TI       [DEDICATION-VERB]  /u-na-ru-ka-na-ti/
+      attestation : f=1 sites=1 n=6 signs=SECURE
+      attested at : Palaikastro
+      PROPOSED COMPARAND: (none) -- fuller predicate variant; no external lexeme
+      cite        : Younger LA Texts (formula predicate)
+      >>> VERDICT: NULL  (NO external religious comparand honestly exists (formula word listed but not glossed in the literature))
+
+  I-PI-NA-MA             [PETITION]  /i-pi-na-ma/
+      attestation : f=6 sites=5 n=4 signs=SECURE
+      attested at : Apodoulou, Iouktas, Kophinas, Troullos, Vrysinas
+      PROPOSED COMPARAND: (none) -- petition slot; Younger lists as a formula word, NO external lexeme proposed
+      cite        : Younger LA Texts (formula word, not glossed)
+      >>> VERDICT: NULL  (NO external religious comparand honestly exists (formula word listed but not glossed in the literature))
+
+  I-PI-NA-MI-NA          [PETITION]  /i-pi-na-mi-na/
+      attestation : f=2 sites=1 n=5 signs=SECURE
+      attested at : Palaikastro
+      PROPOSED COMPARAND: (none) -- petition variant; no external lexeme
+      cite        : Younger LA Texts (formula variant)
+      >>> VERDICT: NULL  (NO external religious comparand honestly exists (formula word listed but not glossed in the literature))
+
+  SI-RU-TE               [PETITION]  /si-ru-te/
+      attestation : f=7 sites=5 n=3 signs=SECURE
+      attested at : Iouktas, Kophinas, Syme, Troullos, Vrysinas
+      PROPOSED COMPARAND: (none) -- canonical close; Davis lists as a formula word, NOT glossed -- the honest position
+      cite        : Davis 2014; Younger LA Texts
+      >>> VERDICT: NULL  (NO external religious comparand honestly exists (formula word listed but not glossed in the literature))
+
+  SI-RU-TE               [PETITION]  /si-ru-te/
+      attestation : f=7 sites=5 n=3 signs=SECURE
+      attested at : Iouktas, Kophinas, Syme, Troullos, Vrysinas
+      PROPOSED READING -> comparand /si-ra?/  [COMMON]
+      comparand gloss : Sem. *sir 'song/praise' read into the SI-RU- close -- Gordon's liturgical over-reach (a cult common-word, vowel/length stretch)
+      cite            : Gordon 1981 (Semitic *sir 'song')
+      match quality   : NO MATCH
+      per-comparand null  (this target) : LOOSE=0.0168  STRICT=0.0020
+      pooled-lexicon null (any target)  : LOOSE=0.1465  STRICT=0.0063
+      E[>=1 chance STRICT hit among same-length opaque words] : 0.832
+      gates passed    : 6/8  {strict_match=N, external_non_circular=Y, proper_name=N, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+      >>> VERDICT: NULL  (no match even at the loose skeleton level (the proposed comparand does not fit the transferred reading))
+
+  SI-RU                  [PETITION]  /si-ru/
+      attestation : f=2 sites=2 n=2 signs=SECURE
+      attested at : Haghia Triada, Palaikastro
+      PROPOSED READING -> comparand /si-ra?/  [COMMON]
+      comparand gloss : Sem. *sir 'song' on the abbreviated close SI-RU (2-syll, high null)
+      cite            : Gordon 1981
+      match quality   : LOOSE-only
+      per-comparand null  (this target) : LOOSE=0.0170  STRICT=0.0018
+      pooled-lexicon null (any target)  : LOOSE=0.4114  STRICT=0.0622
+      E[>=1 chance STRICT hit among same-length opaque words] : 1.000
+      religious comparands LOOSE-collided : si-ra
+      gates passed    : 4/8  {strict_match=N, external_non_circular=Y, proper_name=N, secure_signs=Y, length>=3=N, pc_strict_null<0.01=Y, pool_strict_null<0.05=N, E[chance]<1=Y}
+      >>> VERDICT: NULL  (skeleton-only match (vowels free); does NOT survive strict sound-correspondence -- exactly what the null predicts)
+
+  JA-DI-KI-TU            [TOPONYM-THEONYM]  /ja-di-ki-tu/
+      attestation : f=1 sites=1 n=4 signs=SECURE
+      attested at : Iouktas
+      PROPOSED READING -> comparand /di-ka-ta?/  [NAME]
+      comparand gloss : (to) Dikte, the sacred mountain (LB di-ka-ta-de) -- the program's own JA-DI-KI-T- = Dikte segmentation, re-tested; DOWNGRADED by R421
+      cite            : Faure 1989; LB di-ka-ta-de; R421 audit
+      match quality   : NO MATCH
+      per-comparand null  (this target) : LOOSE=0.0065  STRICT=0.0003
+      pooled-lexicon null (any target)  : LOOSE=0.0097  STRICT=0.0001
+      E[>=1 chance STRICT hit among same-length opaque words] : 0.013
+      gates passed    : 7/8  {strict_match=N, external_non_circular=Y, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+      >>> VERDICT: NULL  (no match even at the loose skeleton level (the proposed comparand does not fit the transferred reading))
+
+  A-DI-KI-TE             [TOPONYM-THEONYM]  /a-di-ki-te/
+      attestation : f=1 sites=1 n=4 signs=SECURE
+      attested at : Palaikastro
+      PROPOSED READING -> comparand /di-ka-ta?/  [NAME]
+      comparand gloss : (to) Dikte variant A-DI-KI-TE
+      cite            : Faure 1989; LB di-ka-ta; R421 audit
+      match quality   : NO MATCH
+      per-comparand null  (this target) : LOOSE=0.0071  STRICT=0.0005
+      pooled-lexicon null (any target)  : LOOSE=0.0097  STRICT=0.0001
+      E[>=1 chance STRICT hit among same-length opaque words] : 0.013
+      gates passed    : 7/8  {strict_match=N, external_non_circular=Y, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+      >>> VERDICT: NULL  (no match even at the loose skeleton level (the proposed comparand does not fit the transferred reading))
+
+  JA-DI-KI-TE            [TOPONYM-THEONYM]  /ja-di-ki-te/
+      attestation : f=0 sites=0 n=4 signs=SECURE
+      PROPOSED READING -> comparand /di-ka-ta-jo?/  [NAME]
+      comparand gloss : Diktaios 'of Dikte' (LB di-ka-ta-jo) -- the adjectival dedicand
+      cite            : LB di-ka-ta-jo; R421 audit
+      match quality   : NO MATCH
+      per-comparand null  (this target) : LOOSE=0.0002  STRICT=0.0000
+      pooled-lexicon null (any target)  : LOOSE=0.0097  STRICT=0.0001
+      E[>=1 chance STRICT hit among same-length opaque words] : 0.013
+      gates passed    : 7/8  {strict_match=N, external_non_circular=Y, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+      >>> VERDICT: NULL  (no match even at the loose skeleton level (the proposed comparand does not fit the transferred reading))
+
+  I-DA-MA-TE             [TOPONYM-THEONYM]  /i-da-ma-te/
+      attestation : f=2 sites=1 n=4 signs=SECURE
+      attested at : Arkhalkhori
+      PROPOSED READING -> comparand /i-da-ma-te?/  [NAME]
+      comparand gloss : Ida-Mater / Mother of Ida (the Idaian Mother-goddess; Arkalochori axes) -- a near-self comparand (Ida + mater), so the 'match' is the analyst's own segmentation, not external evidence
+      cite            : Duhoux 1989; Arkalochori axes (ARZf1/2)
+      match quality   : STRICT+LOOSE
+      per-comparand null  (this target) : LOOSE=0.0003  STRICT=0.0000
+      pooled-lexicon null (any target)  : LOOSE=0.0097  STRICT=0.0001
+      E[>=1 chance STRICT hit among same-length opaque words] : 0.013
+      gates passed    : 7/8  {strict_match=Y, external_non_circular=N, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+      >>> VERDICT: NULL  (strict match but CIRCULAR -- comparand IS the token's own LB reading (self-match) (not external evidence; R421 anti-circularity rule))
+
+  DA-MA-TE               [THEONYM]  /da-ma-te/
+      attestation : f=1 sites=1 n=3 signs=SECURE
+      attested at : Kythera
+      PROPOSED READING -> comparand /da-ma-te?/  [NAME]
+      comparand gloss : Damater/Demeter (KYZa2 Kythera) -- 3-syll Greek theonym, exact transfer
+      cite            : Duhoux 1998; LB da-ma-te (debated)
+      match quality   : STRICT+LOOSE
+      per-comparand null  (this target) : LOOSE=0.0020  STRICT=0.0002
+      pooled-lexicon null (any target)  : LOOSE=0.1465  STRICT=0.0063
+      E[>=1 chance STRICT hit among same-length opaque words] : 0.832
+      religious comparands STRICT-collided: da-ma-te(Damater/Demeter)
+      gates passed    : 7/8  {strict_match=Y, external_non_circular=N, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+      >>> VERDICT: NULL  (strict match but CIRCULAR -- comparand IS the token's own LB reading (self-match) (not external evidence; R421 anti-circularity rule))
+
+  TA-NA-RA-TE-U-TI-NU    [PETITION]  /ta-na-ra-te-u-ti-nu/
+      attestation : f=1 sites=1 n=7 signs=SECURE
+      attested at : Iouktas
+      PROPOSED COMPARAND: (none) -- rare extended close; no external lexeme (long, opaque)
+      cite        : Younger LA Texts (rare formula extension)
+      >>> VERDICT: NULL  (NO external religious comparand honestly exists (formula word listed but not glossed in the literature))
+
+  DU-PU2-RE              [EPITHET]  /du-pu2-re/
+      attestation : f=0 sites=0 n=3 signs=READABLE  [transfer-UNCERTAIN sign]
+      PROPOSED READING -> comparand /da-pu2-ri-to?/  [COMMON]
+      comparand gloss : dapu2ritojo/labyrinth-(lord)? (LB da-pu2-ri-to-jo 'of the labyrinth') -- the 'lord of the labyrinth' epithet over-reach; PU2 is a LEXEME sign (subscript guard), reading leans on it
+      cite            : LB da-pu2-ri-to-jo (Knossos); transfer-UNCERTAIN PU2
+      match quality   : NO MATCH
+      per-comparand null  (this target) : LOOSE=0.0003  STRICT=0.0000
+      pooled-lexicon null (any target)  : LOOSE=0.1465  STRICT=0.0063
+      E[>=1 chance STRICT hit among same-length opaque words] : 0.832
+      gates passed    : 5/8  {strict_match=N, external_non_circular=Y, proper_name=N, secure_signs=N, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+      >>> VERDICT: NULL  (no match even at the loose skeleton level (the proposed comparand does not fit the transferred reading))
+
+  PU2-RE                 [EPITHET]  /pu2-re/
+      attestation : f=1 sites=1 n=2 signs=READABLE  [transfer-UNCERTAIN sign]
+      attested at : Palaikastro
+      PROPOSED COMPARAND: (none) -- abbreviated -PU2-RE element; no external whole-word comparand; PU2 LEXEME sign (subscript guard)
+      cite        : Younger LA Texts (formula element); transfer-UNCERTAIN PU2
+      >>> VERDICT: NULL  (NO external religious comparand honestly exists (formula word listed but not glossed in the literature))
+
+==============================================================================
+C.  SUMMARY
+------------------------------------------------------------------------------
+  candidates (word x hypothesis) tested          : 25
+  SUPPORTED (beat the skeleton-match null)       : 0
+  NULL -- strict match but CIRCULAR (self/LA-src) : 2
+  NULL -- strict match but a gate failed         : 0
+  NULL -- skeleton-only (fails strict)           : 1
+  NULL -- no match even loose                    : 11
+  NULL -- no external comparand exists           : 8
+  NULL -- UNREADABLE (*301 unread logogram)      : 3
+
+  SUPPORTED candidates: NONE.  Every proposed theonym/liturgical
+  reading is consistent with the skeleton-match null -- as the
+  STRONG PRIOR predicted.
+
+  CIRCULAR strict-match NULLs (pass the sound-law BY CONSTRUCTION;
+  the comparand is the token's own reading or a LA-derived cult form,
+  NOT external evidence -- R421 anti-circularity rule):
+    I-DA-MA-TE             /i-da-ma-te/~/i-da-ma-te/ [NAME] -- comparand IS the token's own LB reading (self-match)
+    DA-MA-TE               /da-ma-te/~/da-ma-te/ [NAME] -- comparand IS the token's own LB reading (self-match)
+
+
+==============================================================================
+D.  BOTTOM LINE
+------------------------------------------------------------------------------
+
+  R518 tested 25 libation-formula word x theonym/liturgical hypothesis pairs
+  (10 proper-name=theonym/toponym comparands, 4 dedication-verb / epithet /
+  'song' common-word comparands, 8 formula words for which NO external
+  religious comparand honestly exists, and 3 opener variants that are NOT
+  readable because they carry the unread LA-only logogram *301). Every
+  proposed match was tested against the mandatory R421 skeleton-match null
+  -- the probability that a RANDOM same-length LA word matches the comparand
+  (per-target) or the pooled religious+Greek lexicon (any target) equally
+  well -- recomputed with 40000 draws per length and imported VERBATIM from
+  the proven r421 method, with the cited Near-Eastern/Anatolian/Aegean
+  theonym + liturgical comparands ADDED to the pool so the null is not too
+  easy to beat. RESULT: 0 of 25 candidates beat the skeleton-match null on
+  all gates. The classic JA-SA-SA-RA-ME = Asherah/Ishara theonym reading
+  does NOT survive: under strict R317 sound-correspondence the 5-syllable
+  /ja-sa-sa-ra-me/ does not map onto a-si-ra-ta / i-sa-ra (length and
+  consonant-slot mismatch), so the famous 'goddess name' is, on this test, a
+  skeleton resemblance, not a sound-law match. 1 candidate is a
+  SKELETON-ONLY coincidence (SI-RU~si-ra): sharing a consonant skeleton with
+  the comparand but FAILING strict sound-correspondence, the chance hit the
+  loose null predicts. 11 fail even the loose skeleton
+  (JA-SA-SA-RA-ME~a-si-ra-ta, JA-SA-SA-RA-ME~i-sa-ra,
+  A-SA-SA-RA-ME~a-sa-ra-ta, SA-SA-RA-ME~a-se-ra, JA-SA-SA-RA~a-si-ra-ta,
+  U-NA-KA-NA-SI~na-ka). The only readings that strict-match are CIRCULAR (2:
+  I-DA-MA-TE~i-da-ma-te, DA-MA-TE~da-ma-te) -- the comparand is the LA
+  token's OWN reading (I-DA-MA-TE = Ida+Mater) or a cult form like
+  da-ma-te=Demeter that is itself derived FROM Linear A and that R421
+  deliberately quarantines; they pass the sound-law BY CONSTRUCTION and are
+  NOT external evidence (an honest decipherment cannot count a token
+  matching itself). The 8 genuinely opaque formula words (I-PI-NA-MA,
+  I-PI-NA-MI-NA, JA-SA-SA-RA-MA, PU2-RE, SI-RU-TE, TA-NA-RA-TE-U-TI-NU,
+  U-NA-KA-NA-SI, U-NA-RU-KA-NA-TI) have NO defensible external comparand --
+  inventing one is the precise over-reach this round guards against -- and
+  the opener family (A-NA-TI-*301-WA-JA, A-TA-I-*301-WA-JA,
+  JA-TA-I-*301-U-JA) cannot even be read because of the unread *301. HONEST
+  VERDICT: NONE of the libation-formula words yields a defensible theonym or
+  liturgical reading that beats the skeleton-match null. What is ESTABLISHED
+  (R462) is their FUNCTION -- fixed slots in a rigid dedicatory pericope;
+  their READING remains genuinely unknown. Any single near-chance hit would
+  at most be a SPECULATIVE, single-candidate coincidence, NOT a
+  decipherment, and -- per the absolute affiliation firewall -- does NOT
+  move the ~16% substrate posterior. A rigorous NULL is the correct,
+  publishable result.
+
+==============================================================================
+END R518
+==============================================================================
