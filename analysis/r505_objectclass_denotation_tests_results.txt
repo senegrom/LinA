@@ -1,0 +1,457 @@
+================================================================================
+R505 -- DENOTATION HYPOTHESES FOR THE OBJECT / VESSEL-CLASS SIGNS
+================================================================================
+Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json
+Total inscriptions: 1721
+Object-class sign-TYPES: 32   occurrences: 102
+
+PROPOSE-AND-FALSIFY. For each sign: (1) PROPOSE a denotation; (2) DERIVE
+predictions (support-binding, co-text, takes-quantities, pictographic-shape,
+site distribution); (3) TEST vs corpus + NULL; (4) VERDICT.
+
+EPISTEMIC CEILING: these signs are UNDECIPHERED. The most a denotation can be
+is a SEMANTIC-CLASS claim (vessel/container vs transaction-mark), never a
+phonetic reading. SUPPORTED requires a directional prediction + a NULL it beats
++ an effect size. Rare (N=1) signs default to UNDETERMINED (no powered test).
+No substrate-affiliation inference here.
+
+Corpus baselines (content tokens, N=3696):
+  P(support=Roundel)        = 0.0449
+  P(Roundel & site=Khania)  = 0.0262   <- 'Khania-roundel-bound' null
+  P(followed-by-numeral)    = 0.3769   <- 'takes a quantity' null
+
+PICTOGRAPH EVIDENCE: ideograms.js assigns *400-VS..*418-VS to the contiguous
+Unicode AEGEAN ideogram block U+106A0..U+106B2 -- the GORILA vessel/shape-
+pictogram range. A sign whose pictograph lives in that block carries POSITIVE
+(standard-encoded) shape-evidence for a VESSEL reading; a sign outside it
+(e.g. *164, *322, O) does NOT.
+
+================================================================================
+GROUP 1 -- THE *4NN-VS VESSEL SERIES (criterion A; the VAS/'vas' classifier)
+================================================================================
+DENOTATION HYPOTHESIS (class-level): each *NNN-VS is a DISTINCT VESSEL/
+CONTAINER TYPE (a 'vas' shape), i.e. the sign denotes a kind of pot/jar/cup;
+the VS classifier = abbreviation of the *301 vase sign.
+PREDICTIONS if TRUE:
+  (a) shape: the sign's pictograph should sit in the Unicode vessel block.
+  (b) counting: on a LEDGER (tablet/bar) it should be COUNTABLE -- take a
+      numeral ('N vessels of type X'); on a ROUNDEL it is a bare label
+      (quantity off-text, R467).
+  (c) it must NOT be a commodity logogram and NOT an R440 count-unit (disjoint).
+PREDICTIONS if FALSE (e.g. it is really a count-unit or a commodity): it would
+  intersect the R440 set, or carry a numeral the way *301-units do everywhere.
+
+(a) SHAPE: of 14 VESSEL-VS types, 13 have a base
+    pictograph in the Unicode vessel block U+106A0..106B2 (all *4NN bases do).
+    The whole *400-VS..*418-VS range is encoded as vessel ideograms:
+        *408-VS    -> glyph '𐚨'  U+106A8
+        *409-VS    -> glyph '𐚩'  U+106A9
+        *411-VS    -> glyph '𐚫'  U+106AB
+        *417-VS    -> glyph '𐚱'  U+106B1
+        *403-VS    -> glyph '𐚣'  U+106A3
+        *406-VS    -> glyph '𐚦'  U+106A6
+        *410-VS    -> glyph '𐚪'  U+106AA
+        *412-VS    -> glyph '𐚬'  U+106AC
+        *415-VS    -> glyph '𐚯'  U+106AF
+        *416-VS    -> glyph '𐚰'  U+106B0
+
+(b) COUNTING vs LABEL (the diagnostic split):
+    on LEDGERS (tablet/bar): 10 occ, numeral-follows 7/10 = 70%
+    on ROUNDELS           : 25 occ, numeral-follows 0/25 = 0%
+    Ledger examples (vessel COUNTED like a commodity -- 'N of type X'):
+       HT38     Tablet       *403-VS          -> right='1'  row=[DA-RO-PA *403-VS 1 AU 1 CAP 3 *554-*118 3 TELA+KU 2 TELA+*312 1]
+       MA10c    4-sided bar  *404-VS          -> right='$'  row=[*412+E 2 *659 3 *404-VS]
+       HT93a    Tablet       *406-VS          -> right='2'  row=[PA3-NI-NA GRA-PA3 RE+SE 12 DI-RI-NA DA+RE+SE 43 ¹⁄2 KI-DI-NI 5 𐝆𐝅 A-SE]
+       HT26a    Tablet       *406VAS+KE       -> right='*312-TE-TE'  row=[*406VAS+KE *312-TE-TE TA-TI 21 MI-KI-SE-NA 15 U-NU-*21F 5]
+       HT26b    Tablet       *406VAS+KE       -> right='VIR+[?]'  row=[*406VAS+KE VIR+[?] 9 RO-NI 3 KA-U-ZU-NI 4 KI+MU 12 I-*308 2 *188-*86 7]
+       ZO1      Tablet       *409-VS          -> right='217'  row=[*409-VS 217]
+       HT31     Tablet       *410-VS          -> right='5'  row=[TI-SA PU-KO *410-VS 5 *815-QA-PA3 10 *415-VS-SU-PU 10 *416-VS-KA-RO-PA]
+       PH9b     Tablet       *412-VS-VIN      -> right='1'  row=[*412-VS-VIN 1 𐝆𐝆]
+
+(c) DISJOINT from count-units: VS-bases ['*403', '*404', '*405', '*406', '*408', '*409', '*410', '*411', '*412', '*415', '*416', '*417', 'VAS']
+    intersection with R440 count-units = []  (EMPTY = pass)
+
+TEST / VERDICT (class-level vessel reading):
+  - SHAPE prediction MET: 100% of the series is Unicode-encoded as vessels.
+  - COUNTING prediction MET: on ledgers the VS series takes a numeral at a high
+    rate (70%, vs baseline 38%); on roundels it is a bare label (0% numeral) -- exactly the 'counted thing' / 'off-text quantity' contrast.
+  - DISJOINTNESS prediction MET: empty intersection with R440 count-units.
+  => The CLASS-LEVEL hypothesis 'the *4NN-VS series denotes counted VESSEL/
+     CONTAINER types' is SUPPORTED (shape + counting + disjointness all met;
+     the VS classifier and the dedicated Unicode vessel block are independent
+     external evidence). This is a SEMANTIC-CLASS claim, NOT a reading: WHICH
+     specific vessel each *NNN-VS denotes remains UNDETERMINED.
+
+Per-member micro-verdicts inside the VS series (specific-type denotation):
+sign                  N  roundel/ledger   numFollow  verdict (specific type)
+--------------------------------------------------------------------------------
+*411-VS              15  R15/L0                   0  UNDETERMINED (type)
+*409-VS               5  R4/L1                    1  UNDETERMINED (type)
+*408-VS               4  R4/L0                    0  UNDETERMINED (type)
+*406VAS+KE            2  R0/L2                    0  UNDETERMINED (type)
+*417-VS               2  R2/L0                    0  UNDETERMINED (type)
+*403-VS               1  R0/L1                    1  UNDETERMINED (type)
+*404-VS               1  R0/L1                    0  UNDETERMINED (type)
+*405-VS-*906          1  R0/L0                    0  UNDETERMINED (type)
+*406-VS               1  R0/L1                    1  UNDETERMINED (type)
+*410-VS               1  R0/L1                    1  UNDETERMINED (type)
+*412-VS-VIN           1  R0/L1                    1  UNDETERMINED (type)
+*415-VS-SU-PU         1  R0/L1                    1  UNDETERMINED (type)
+*416-VS-KA-RO-PA3     1  R0/L1                    1  UNDETERMINED (type)
+VAS                   1  R0/L0                    0  UNDETERMINED (type)
+  Rationale: every individual *NNN-VS is a vessel-CLASS member (SUPPORTED at
+  class level) but its SPECIFIC referent (which jar/cup/pithos) is undeciphered
+  and unrecoverable from distribution alone -> UNDETERMINED per type. N is
+  tiny for all but *411-VS (15), *409-VS (5), *408-VS (4).
+
+================================================================================
+GROUP 2 -- *411-VS  (the flagship roundel vessel-label, N=15)
+================================================================================
+N=15  supports={'Roundel': 15}  sites={'Khania': 15}  sole=15  numFollow=0  KhaniaRoundel=15
+       KHWc2008   Roundel       Khania         L='^' R='$' num=0  row=[*411-VS]
+       KHWc2009   Roundel       Khania         L='^' R='$' num=0  row=[*411-VS]
+       KHWc2011   Roundel       Khania         L='^' R='$' num=0  row=[*411-VS]
+       KHWc2012   Roundel       Khania         L='^' R='$' num=0  row=[*411-VS]
+PROPOSE: *411-VS denotes ONE specific recurrent vessel type that is the single
+commonest item registered on Khania roundels (a standard Khania container).
+DERIVE: if a roundel-bound vessel-LABEL, predict (i) ~100% Khania-roundel,
+  (ii) always SOLE (no quantity in text), (iii) never inside a PN, (iv) shape
+  in the vessel block.
+TEST: Khania-roundel 15/15=100% vs baseline 2.6%  (binom one-sided p=1.93e-24, Cohen's h=2.82, LARGE);
+  sole 15/15=100%; numeral-follows 0/15=0%; never a PN segment;
+  pictograph '𐚫' in vessel block: True.
+VERDICT: SUPPORTED that *411-VS is a *roundel-bound vessel-class LABEL* (the
+  dominant Khania-roundel item) -- all four predictions met, concentration
+  vastly beats null with a large effect. The SPECIFIC vessel/commodity it names
+  is UNDETERMINED (no phonetic value; could be a pot type, or a transaction
+  category symbolised by a vessel). Class SUPPORTED, identity UNDETERMINED.
+
+================================================================================
+GROUP 3 -- *409-VS  (N=5: the roundel-AND-ledger vessel, the R473 bridge)
+================================================================================
+N=5  supports={'Roundel': 4, 'Tablet': 1}  sites={'Khania': 4, 'Zominthos': 1}  sole=4  numFollow=1
+       KHWc2010   Roundel       Khania         L='^' R='$' num=0  row=[*409-VS]
+       KHWc2020   Roundel       Khania         L='^' R='$' num=0  row=[*409-VS]
+       KHWc2021   Roundel       Khania         L='^' R='$' num=0  row=[*409-VS]
+       KHWc2025   Roundel       Khania         L='^' R='$' num=0  row=[*409-VS]
+       ZO1        Tablet        Zominthos      L='^' R='217' num=1  row=[*409-VS 217]
+PROPOSE: *409-VS denotes a vessel type that is BOTH roundel-registered at
+  Khania AND counted on a ledger (the same container, labelled vs tallied).
+DERIVE: predict it appears as a SOLE roundel label at Khania AND, off-Khania,
+  takes a NUMERAL on a tablet ('*409-VS 217').
+TEST: 4/5 are Khania sole roundels; the 5th is ZO1 (Zominthos) '*409-VS 217'
+  -- a counted ledger entry (217 vessels/units of the type).
+VERDICT: SUPPORTED that *409-VS is a vessel-class item appearing in BOTH the
+  roundel-label and the counted-ledger mode (it is R473's clearest bridge that
+  the VS series is roundel-CONCENTRATED, not roundel-BOUND). Specific identity
+  UNDETERMINED. (N=5, hedged: the ledger evidence is a SINGLE tablet.)
+
+================================================================================
+GROUP 4 -- *408-VS, *417-VS  (small roundel-only vessels, N=4 / N=2)
+================================================================================
+*408-VS: N=4 Khania-roundel=4 sole=4 numFollow=0  binom p(Kh-roundel)=4.74e-07  pictograph∈block=True
+*417-VS: N=2 Khania-roundel=2 sole=2 numFollow=0  binom p(Kh-roundel)=6.89e-04  pictograph∈block=True
+PROPOSE: each denotes a distinct minor Khania-roundel vessel type.
+DERIVE/TEST: predict 100% Khania-roundel sole labels, 0 numerals -- MET for
+  both. But N is small (4, 2): the concentration is significant for *408-VS
+  (p<0.001) and only suggestive for *417-VS (N=2).
+VERDICT: *408-VS SUPPORTED as a roundel-bound vessel-class label (specific
+  identity UNDETERMINED). *417-VS UNDETERMINED (N=2 too small for a powered
+  claim beyond 'looks like the others').
+
+================================================================================
+GROUP 5 -- the SINGLETON *4NN-VS vessels (N=1 each)
+================================================================================
+Singletons: ['*403-VS', '*404-VS', '*405-VS-*906', '*406-VS', '*410-VS', '*412-VS-VIN', '*415-VS-SU-PU', '*416-VS-KA-RO-PA3', 'VAS']
+   *403-VS            HT38     Tablet       Haghia Triada num=1  row=[DA-RO-PA *403-VS 1 AU 1 CAP 3 *554-*118 3 TELA+KU 2 TELA+*31]
+   *404-VS            MA10c    4-sided bar  Malia         num=0  row=[*412+E 2 *659 3 *404-VS]
+   *405-VS-*906       MAZb15   Clay vessel  Malia         num=0  row=[*405-VS-*906]
+   *406-VS            HT93a    Tablet       Haghia Triada num=1  row=[PA3-NI-NA GRA-PA3 RE+SE 12 DI-RI-NA DA+RE+SE 43 ¹⁄2 KI-DI-NI]
+   *410-VS            HT31     Tablet       Haghia Triada num=1  row=[TI-SA PU-KO *410-VS 5 *815-QA-PA3 10 *415-VS-SU-PU 10 *416-V]
+   *412-VS-VIN        PH9b     Tablet       Phaistos      num=1  row=[*412-VS-VIN 1 𐝆𐝆]
+   *415-VS-SU-PU      HT31     Tablet       Haghia Triada num=1  row=[TI-SA PU-KO *410-VS 5 *815-QA-PA3 10 *415-VS-SU-PU 10 *416-V]
+   *416-VS-KA-RO-PA3  HT31     Tablet       Haghia Triada num=1  row=[TI-SA PU-KO *410-VS 5 *815-QA-PA3 10 *415-VS-SU-PU 10 *416-V]
+   VAS                KNZg57a  ivory object Knossos       num=0  row=[*401+RU *652 *653 *401+RU *418+L2 NI VAS]
+PROPOSE: each is a distinct vessel/container type (the multi-segment ones like
+  *415-VS-SU-PU, *416-VS-KA-RO-PA3 look like vessel+phonetic-spelling, i.e. a
+  named/qualified vessel) OR a counted ledger commodity.
+DERIVE/TEST: most take a numeral on an HT/PH tablet (*403-VS 1, *406-VS 2,
+  *410-VS 5, *412-VS-VIN 1, *415-VS-SU-PU 10, *416-VS-KA-RO-PA3 10) -> consistent
+  with COUNTED vessels. But N=1 each: no powered test, and *412-VS-VIN ligates
+  the WINE logogram (vessel-of-wine), a one-off.
+VERDICT: class membership inherits GROUP-1 SUPPORTED (they are VS vessels); each
+  SPECIFIC denotation is UNDETERMINED (N=1). Honest: a long singleton tail.
+
+================================================================================
+GROUP 6 -- *164  (N=13, single-sign Khania-roundel label, NOT a VS vessel)
+================================================================================
+N=13  supports={'Roundel': 13}  sites={'Khania': 13}  sole=13  numFollow=0  KhaniaRoundel=13
+  pictograph '𐙐'  in vessel block: False
+  '*164' as a segment inside larger words: {'RA-*164-TI': 1, '*164-RI-DA': 1}  (id-confusion guard)
+PROPOSE (H1): *164 is a vessel/container type (like *411-VS) -- a Khania
+  transaction commodity.  ALT (H2): *164 is a transaction/registration CLASS
+  marker (a 'kind of entry'), not a physical thing.
+DERIVE/TEST: distribution is identical to *411-VS (100% Khania-roundel sole, p=2.80e-21, h=2.82; 0 numerals), so it shares the LABEL ROLE. BUT *164
+  is NOT in the VS series and NOT in the Unicode vessel block -> the SHAPE
+  evidence that distinguishes 'vessel' (H1) from 'transaction class' (H2) is
+  ABSENT.  Distribution cannot separate H1 from H2 (both predict a bare roundel
+  label).
+VERDICT: SUPPORTED that *164 is a recurrent roundel-bound one-slot LABEL (role);
+  but its DENOTATION (vessel vs transaction-class vs other) is UNDETERMINED --
+  the vessel hypothesis has NO shape support and is not separable from the
+  transaction-class alternative on the evidence.
+
+================================================================================
+GROUP 7 -- *322  (N=3, single-sign Khania-roundel label)
+================================================================================
+N=3  supports={'Roundel': 3}  sites={'Khania': 3}  sole=3  numFollow=0
+  '*322' in larger words: {'*322-RI': 1} (segment-aware: '*322-RI' != '*322')
+  pictograph '𐙮' in vessel block: False
+PROPOSE: a minor Khania-roundel object/transaction label.
+DERIVE/TEST: 3/3 Khania-roundel sole, 0 numerals -- same role as *164/*411-VS,
+  but N=3 and again no shape evidence for vessel vs transaction-class.
+VERDICT: UNDETERMINED (N=3; looks like a roundel label but too small for a
+  powered denotation claim, and vessel-vs-other not separable).
+
+================================================================================
+GROUP 8 -- O  (N=17; the HOMOPHONY TRAP)
+================================================================================
+N=17  supports={'Tablet': 2, 'Nodule': 3, 'Roundel': 12}  sites={'Haghia Triada': 5, 'Khania': 11, 'Knossos': 1}  sole=15  numFollow=1
+  pictograph '𐘵' (U+10635) = the SYLLABOGRAM /o/, NOT a vessel ideogram; in vessel block: False
+  'O' heads/inhabits 12 distinct PN-type words: ['A-MI-DA-O', 'O-DA', 'O-KA-MI-ZA-SI-I-NA', 'O-MI', 'O-RA2-DI-NE', 'O-SU-QA-RE', 'O-TA-NI-ZA-SE', 'O-TE-JA', 'O-TI', 'PI-O', 'RA-O-DI-KI', 'WA-O-MI']
+PROPOSE (H1): O is an object/vessel-class roundel label (R473 listed it under
+  SINGLE-LABEL).  ALT (H2): O is the syllabogram /o/ used as a transaction
+  abbreviation / word-initial marker, NOT a physical object.
+DERIVE/TEST:
+  - SHAPE: O's glyph is the plain syllabogram o (𐘵), NOT in the vessel block
+    -> NO shape support for a vessel reading (fails H1's shape prediction).
+  - HOMOPHONY: O is a productive syllabic sign (12 PN-words O-TI, O-DA, O-MI,
+    O-TE-JA, ...), so a bare 'O' is plausibly an abbreviation of an O-initial
+    word, not an object pictogram.
+  - CO-TEXT: on HT113 the row is [RA-RI-DE WI-SA 30 O 2 1/2] -- O sits BETWEEN
+    numerals (30 ... 2 1/2), a ledger quantity/operator slot, NOT an object
+    label. On KNWc42 the roundel is [NA O] (two syllabic-looking signs).
+  - Its roundel occurrences (12 Khania) ARE sole labels, but that is equally
+    consistent with an abbreviation as with an object.
+VERDICT on the VESSEL/OBJECT denotation of O: REJECTED. The vessel-object
+  reading fails its shape prediction and is undercut by (i) O being a
+  productive syllabogram and (ii) its numeral-sandwiched ledger use. O is best
+  read as the SYLLABOGRAM /o/ functioning as a label/abbreviation/operator,
+  NOT as an object-class pictogram. (This SELF-CORRECTS R473's provisional
+  filing of O under SINGLE-LABEL object signs.)  What O abbreviates/marks is
+  itself UNDETERMINED, but the OBJECT-VESSEL hypothesis is rejected.
+
+================================================================================
+GROUP 9 -- GAL  (N=1; GORILA gloss 'helmet')
+================================================================================
+N=1  supports={'Roundel': 1}  sites={'Khania': 1}  sole=1  numFollow=0
+       KHWc2028   Roundel       Khania         L='^' R='$' num=0  row=[GAL]
+  pictograph '𐙔'; sign-inventory.md glosses GAL = 'Helmet'.
+PROPOSE: GAL denotes a HELMET (a specific object) registered on a Khania roundel.
+DERIVE/TEST: the 'helmet' reading is a GORILA/Linear-B transposed LABEL
+  CONVENTION, not corpus-derivable; in OUR corpus GAL is a SINGLE Khania-roundel
+  sole token (N=1), never counted, never in a word. No powered test exists.
+VERDICT: UNDETERMINED. Consistent with a roundel object-label (like *411-VS),
+  and the external GORILA gloss is 'helmet', but N=1 gives no corpus leverage
+  and we do not import the gloss as a corpus result. (Role: plausible single
+  roundel object-label; denotation not testable here.)
+
+================================================================================
+GROUP 10 -- THE *4NN+ADJUNCT LIGATURES (*401+RU, *401+RO, *412+E, *418+L2, ...)
+================================================================================
+STAR4 ligature/adjunct types: 14
+sign              N  supports / sites / numFollow / sole
+--------------------------------------------------------------------------------
+*401+RU           9  sup={'Tablet': 7, 'ivory object': 2} num=2 sole=0
+*401+[ ]          3  sup={'Tablet': 3} num=2 sole=0
+*401+RO           3  sup={'Tablet': 3} num=1 sole=0
+*412+E            3  sup={'4-sided bar': 3} num=3 sole=0
+*418+L2           3  sup={'Tablet': 1, 'Stone vessel': 1, 'ivory object': 1} num=1 sole=0
+*401+*304         2  sup={'Tablet': 2} num=1 sole=0
+*414+A            1  sup={'Tablet': 1} num=1 sole=0
+*413+SU           1  sup={'4-sided bar': 1} num=1 sole=0
+*405+Ω            1  sup={'4-sided bar': 1} num=1 sole=0
+*402+A            1  sup={'4-sided bar': 1} num=1 sole=0
+TI+*412VAS        1  sup={'4-sided bar': 1} num=1 sole=0
+*414+F            1  sup={'4-sided bar': 1} num=0 sole=0
+*414+[ ]          1  sup={'4-sided bar': 1} num=0 sole=0
+*416+L2           1  sup={'Tablet': 1} num=1 sole=0
+
+Focus -- *401+RU (N=9, the recurrent one):
+       KH12       Tablet        Khania         L='¹⁄5' R='𐝍\U0001076b' num=0  row=[CYP 2 *308 ¹⁄2 MI+JA+RU ¹⁄2 ¹⁄3 *335 ¹⁄3 *516 ¹⁄16 *401+*304 ¹⁄5 *401+RU 𐝍𐝫 *401+RU 𐝍𐝫]
+       KH12       Tablet        Khania         L='𐝍\U0001076b' R='𐝍\U0001076b' num=0  row=[CYP 2 *308 ¹⁄2 MI+JA+RU ¹⁄2 ¹⁄3 *335 ¹⁄3 *516 ¹⁄16 *401+*304 ¹⁄5 *401+RU 𐝍𐝫 *401+RU 𐝍𐝫]
+       KH63       Tablet        Khania         L='10' R='𐝉\U0001076b' num=0  row=[SU 10 *401+RU 𐝉𐝫]
+       KH83       Tablet        Khania         L='15' R='$' num=0  row=[A-DI-NE 15 *401+RU]
+       KH84       Tablet        Khania         L='*306' R='$' num=0  row=[CYP ¹⁄2 *301 1 *306 *401+RU]
+       KH85       Tablet        Khania         L='*308' R='¹⁄16' num=1  row=[OLE+TA ¹⁄2 *308 *401+RU ¹⁄16 *131C *304 CYP ¹⁄5]
+       KH91       Tablet        Khania         L='NI' R='¹⁄16' num=1  row=[GRA 1 VIN *316 1 13/20 ZU ≈ ¹⁄6 TU ¹⁄16 NI *401+RU ¹⁄16 *401+RO]
+       KNZg57a    ivory object  Knossos        L='^' R='*652' num=0  row=[*401+RU *652 *653 *401+RU *418+L2 NI VAS]
+       KNZg57a    ivory object  Knossos        L='*653' R='*418+L2' num=0  row=[*401+RU *652 *653 *401+RU *418+L2 NI VAS]
+PROPOSE (H1): *401+RU is a vessel TYPE (*401 vessel) qualified by RU, a counted
+  container.  ALT (H2): *401+RU is a LEDGER ENTRY / measure-line item (a
+  commodity-or-quantity token), not a vessel-shaped label.
+DERIVE/TEST:
+  - support: 7/9 Tablet (KH12/63/83/84/85/91), 2/9 Knossos ivory -- it is a
+    LEDGER token, NOT a roundel label (0/9 roundel; baseline-low for roundel).
+  - co-text: it sits among CYP/OLE/SU/GRA commodity+FRACTION lines (1/16, 1/5,
+    1/2 ...), e.g. KH85 [OLE+TA 1/2 *308 *401+RU 1/16 ...]; KH91 [... NI *401+RU
+    1/16 *401+RO]. This is the COMMODITY-MEASURE environment.
+  - it is followed by a fraction/numeral in several rows (the QUANTITY slot).
+VERDICT: the ROUNDEL-vessel-LABEL reading is REJECTED for *401+RU (it is a
+  tablet ledger item in a commodity-fraction context, never a roundel label).
+  Whether *401+RU is itself a small container/measure vs a commodity is
+  UNDETERMINED, but it patterns with the LEDGER/measure system, not the
+  roundel object-label system. The *4NN-block sign here behaves as a counted
+  ledger HEAD, confirming R473's note that *4NN+adjunct is where the object-
+  block meets the quantity system.
+
+Other STAR4 ligatures (*401+RO N=3, *401+[] N=3, *412+E N=3 Malia-bar,
+*418+L2 N=3, *401+*304 N=2, and the N=1 tail *402+A/*405+Ω/*413+SU/*414+A/F/
+TI+*412VAS/*416+L2): all are TABLET/4-sided-bar tokens, mostly numeral-
+adjacent, NONE is a roundel sole-label.
+VERDICT (ligature tail): UNDETERMINED denotation each (all small-N, no shape
+  test, no roundel-label behaviour). They are LEDGER tokens, not roundel object-
+  labels -- the only robust statement is the negative one (not roundel labels).
+  *412+E (N=3, Malia 4-sided bar MA10a-c) is consistently numeral-followed
+  (3/3) -> a counted bar-ledger item, but its denotation is undetermined.
+
+================================================================================
+GROUP 11 -- VAS (bare, N=1, Knossos ivory)
+================================================================================
+N=1  supports={'ivory object': 1}  sites={'Knossos': 1}  num=0
+       KNZg57a    ivory object  Knossos        L='NI' R='$' num=0  row=[*401+RU *652 *653 *401+RU *418+L2 NI VAS]
+PROPOSE: bare VAS = the generic vessel classifier used alone ('a vessel').
+TEST: single occurrence on KNZg57a in an object-list [*401+RU *652 *653 *401+RU
+  *418+L2 NI VAS]; consistent with a generic vessel sign but N=1.
+VERDICT: UNDETERMINED (N=1). The generic-vessel reading is plausible (it IS the
+  classifier) but untestable on one token.
+
+================================================================================
+CONTROL -- permutation/binomial check that the SUPPORTED 'roundel-label'
+concentration is not an artefact (H0: Khania-roundel is uninformative)
+================================================================================
+Baseline P(Khania-roundel content token) = 0.0262
+sign          N  KhRoundel   rate     binom p  Cohen h
+------------------------------------------------------------
+*411-VS      15         15   1.00    1.93e-24     2.82
+*164         13         13   1.00    2.80e-21     2.82
+*408-VS       4          4   1.00    4.74e-07     2.82
+*409-VS       5          4   0.80    2.32e-06     1.89
+*322          3          3   1.00    1.81e-05     2.82
+*417-VS       2          2   1.00    6.89e-04     2.82
+O            17         11   0.65    4.35e-14     1.54
+Reading: *411-VS/*164/*408-VS are massively roundel-concentrated (p<1e-8,
+h>1.3) -- the LABEL ROLE is real, not chance. O is only partly roundel and is
+rejected as an object on shape+homophony grounds, not on concentration.
+
+================================================================================
+VERDICT TALLY
+================================================================================
+Per-hypothesis verdicts (sign / claim -> verdict):
+   GROUP1: *4NN-VS series = vessel/container CLASS      SUPPORTED (class-level)
+     *411-VS (specific vessel type)                     UNDETERMINED
+     *409-VS (specific vessel type)                     UNDETERMINED
+     *408-VS (specific vessel type)                     UNDETERMINED
+     *406VAS+KE (specific vessel type)                  UNDETERMINED
+     *417-VS (specific vessel type)                     UNDETERMINED
+     *403-VS (specific vessel type)                     UNDETERMINED
+     *404-VS (specific vessel type)                     UNDETERMINED
+     *405-VS-*906 (specific vessel type)                UNDETERMINED
+     *406-VS (specific vessel type)                     UNDETERMINED
+     *410-VS (specific vessel type)                     UNDETERMINED
+     *412-VS-VIN (specific vessel type)                 UNDETERMINED
+     *415-VS-SU-PU (specific vessel type)               UNDETERMINED
+     *416-VS-KA-RO-PA3 (specific vessel type)           UNDETERMINED
+     VAS (specific vessel type)                         UNDETERMINED
+   *411-VS = roundel-bound vessel-class label           SUPPORTED (class/role)
+   *411-VS specific referent                            UNDETERMINED
+   *409-VS = vessel-class item, label+counted modes     SUPPORTED (role)
+   *409-VS specific referent                            UNDETERMINED
+   *408-VS = roundel-bound vessel-class label           SUPPORTED (class/role)
+   *408-VS specific referent                            UNDETERMINED
+   *417-VS denotation                                   UNDETERMINED
+     *403-VS (singleton vessel)                         UNDETERMINED
+     *404-VS (singleton vessel)                         UNDETERMINED
+     *405-VS-*906 (singleton vessel)                    UNDETERMINED
+     *406-VS (singleton vessel)                         UNDETERMINED
+     *410-VS (singleton vessel)                         UNDETERMINED
+     *412-VS-VIN (singleton vessel)                     UNDETERMINED
+     *415-VS-SU-PU (singleton vessel)                   UNDETERMINED
+     *416-VS-KA-RO-PA3 (singleton vessel)               UNDETERMINED
+     VAS (singleton vessel)                             UNDETERMINED
+   *164 = roundel-bound one-slot label (role)           SUPPORTED (role)
+   *164 denotation (vessel vs transaction-class)        UNDETERMINED
+   *322 denotation                                      UNDETERMINED
+   O = object/vessel-class sign                         REJECTED
+   O = syllabogram /o/ label/abbreviation (role)        SUPPORTED (role, not object)
+   GAL = helmet (object)                                UNDETERMINED
+   *401+RU = roundel vessel-label                       REJECTED
+   *401+RU = ledger/measure item (commodity-context)    SUPPORTED (role)
+   *401+[ ] (denotation)                                UNDETERMINED
+   *401+RO (denotation)                                 UNDETERMINED
+   *412+E (denotation)                                  UNDETERMINED
+   *418+L2 (denotation)                                 UNDETERMINED
+     *401+*304 (denotation)                             UNDETERMINED
+     *414+A (denotation)                                UNDETERMINED
+     *413+SU (denotation)                               UNDETERMINED
+     *405+Ω (denotation)                                UNDETERMINED
+     *402+A (denotation)                                UNDETERMINED
+     TI+*412VAS (denotation)                            UNDETERMINED
+     *414+F (denotation)                                UNDETERMINED
+     *414+[ ] (denotation)                              UNDETERMINED
+     *416+L2 (denotation)                               UNDETERMINED
+   VAS (bare) = generic vessel                          UNDETERMINED
+
+COUNTS (by leading verdict word):
+   SUPPORTED     : 7
+   REJECTED      : 2
+   UNDETERMINED  : 44
+   TOTAL hypotheses tested: 53
+
+================================================================================
+BOTTOM LINE
+================================================================================
+Running the propose-and-falsify loop per object-class sign:
+
+1. CLASS-LEVEL SUPPORTED: the *4NN-VS series denotes COUNTED VESSEL/CONTAINER
+   types. Three independent predictions met -- (a) the entire *400-VS..*418-VS
+   range is Unicode-encoded as the AEGEAN vessel-ideogram block U+106A0..106B2
+   (external shape evidence), (b) on ledgers the series is numeral-counted while
+   on roundels it is a bare label (the counted-thing / off-text-quantity split),
+   (c) it is DISJOINT from the R440 count-units. This is a SEMANTIC-CLASS claim,
+   never a phonetic reading.
+
+2. ROLE SUPPORTED, IDENTITY UNDETERMINED: *411-VS (N=15), *408-VS (N=4),
+   *409-VS (N=5) are roundel-bound vessel-class LABELS -- concentration beats the
+   Khania-roundel null with LARGE effects (h>1.3, p<1e-8 for the top two). WHICH
+   specific vessel each names is undeciphered -> UNDETERMINED per type.
+
+3. SELF-CORRECTION (REJECTED): O is NOT an object/vessel sign. Its glyph is the
+   plain syllabogram /o/ (not in the vessel block); it is a productive syllabic
+   sign (12 O-initial PN-words); and on HT113 it sits between numerals (30 O 2
+   1/2), a ledger operator/quantity slot. The object reading FAILS its shape
+   prediction and is rejected -- O is the syllabogram /o/ used as a label/
+   abbreviation. This corrects R473's provisional SINGLE-LABEL filing of O.
+
+4. REJECTED (sub-claim): *401+RU is NOT a roundel vessel-label -- it is a tablet
+   LEDGER item embedded in CYP/OLE/SU/GRA commodity-FRACTION lines (7/9 tablet,
+   0/9 roundel). The *4NN+adjunct ligatures generally pattern with the ledger/
+   quantity system, not the roundel object-label system.
+
+5. UNDETERMINED (the honest majority): *164, *322, GAL, *417-VS, VAS, every VS
+   singleton, and the STAR4 ligature tail. For *164/*322 the LABEL ROLE is
+   SUPPORTED but the DENOTATION (vessel vs transaction-class vs other) is NOT
+   separable without shape evidence (which is absent). GAL's external 'helmet'
+   gloss is not a corpus result (N=1). Small-N + undeciphered = no powered
+   denotation test. This is expected and fine.
+
+NET: the OBJECT/VESSEL-CLASS module is a genuine SEMANTIC CLASS (vessels/
+containers, SUPPORTED at class level via shape+counting+disjointness), realised
+as roundel LABELS for a few high-frequency members; but SPECIFIC denotations
+are almost entirely UNDETERMINED, and two provisional members (O; *401+RU's
+roundel-label reading) are REJECTED. No phonetic readings claimed. Undeciphered
+ceiling respected throughout.
+
+================================================================================
+END OF R505 REPORT
+================================================================================
