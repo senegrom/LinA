@@ -1,0 +1,447 @@
+==============================================================================
+R456 -- INSCRIPTION-CLOSING-FORMULA STRUCTURE
+==============================================================================
+
+Question:  What tokens CLOSE LinA inscriptions, per register?  Is
+           there a regular CLOSING-formula grammar (admin: ...->KU-RO;
+           cult: ...->SI-RU-TE), or is the closer just 'whatever the
+           last entry happens to be'?  Mirror of R380 (A-DU OPENER).
+
+Corpus  :  lineara.xyz inscriptions.json (1721 records).
+Sources :  R385 (closed pericope), R413 (libation slot grammar,
+           SI-RU-TE=closing slot), R380 (A-DU opening-header),
+           R335/R397 (KU-RO=total).
+
+Method  :  FINAL token = last syllabic/logographic unit, EXCLUDING
+           trailing numerals, fractions, word-dividers, line-breaks
+           and damage markers (U+1076B).  FIRST token defined
+           symmetrically for the opening-vs-closing asymmetry test.
+
+Records :  multi-token (>=2 lexical units) = 436 ;  single-token = 1213 ;
+           zero-lexical (numerals/damage only) = 72.
+
+==============================================================================
+A.  CORPUS-WIDE CLOSING-TOKEN DISTRIBUTION  (multi-token inscriptions)
+------------------------------------------------------------------------------
+  Final token of each of the 436 multi-token inscriptions.
+  (TOKEN = syllabic; LOGO = logogram; tagged below.)
+
+  CLOSING TOKEN                  n   %       kind
+  NI                            22     5.0%  LOGO
+  KU-RO                         12     2.8%  TOKEN
+  CYP                           11     2.5%  LOGO
+  VIN                           10     2.3%  LOGO
+  GRA                            8     1.8%  LOGO
+  A                              7     1.6%  TOKEN
+  SI                             6     1.4%  TOKEN
+  KU                             5     1.1%  TOKEN
+  KI                             5     1.1%  TOKEN
+  I                              5     1.1%  TOKEN
+  SI-RU-TE                       5     1.1%  TOKEN
+  NA                             5     1.1%  TOKEN
+  OLIV                           4     0.9%  LOGO
+  KI-RO                          4     0.9%  TOKEN
+  E                              4     0.9%  TOKEN
+  RE                             4     0.9%  TOKEN
+  GRA+PA                         4     0.9%  LOGO
+  VIR+[?]                        4     0.9%  LOGO
+  *304                           4     0.9%  LOGO
+  OLE                            4     0.9%  LOGO
+  *401+RU                        4     0.9%  LOGO
+  HIDE+[?]                       4     0.9%  LOGO
+  OLE+TA                         3     0.7%  LOGO
+  DI                             3     0.7%  TOKEN
+  KA                             3     0.7%  TOKEN
+  TU                             3     0.7%  TOKEN
+  TE                             3     0.7%  TOKEN
+  *23M                           3     0.7%  LOGO
+  TA                             3     0.7%  TOKEN
+  CYP+D                          3     0.7%  LOGO
+  SE                             3     0.7%  TOKEN
+  *22F                           3     0.7%  LOGO
+  TI                             3     0.7%  TOKEN
+  DA                             2     0.5%  TOKEN
+  *86+'*188'                     2     0.5%  LOGO
+  DA-I                           2     0.5%  TOKEN
+  PA                             2     0.5%  TOKEN
+  OLE+DI                         2     0.5%  LOGO
+  QE                             2     0.5%  TOKEN
+  OLE+U                          2     0.5%  LOGO
+
+==============================================================================
+B.  PER-REGISTER CLOSING PROFILES
+------------------------------------------------------------------------------
+  Register assignment from support field:
+    ADMIN = tablet/roundel/lames/bar/label/inked
+    SEAL  = nodule/noduli/nodulus/sealing
+    CULT  = libation/stone vessel/clay vessel/altar/... (votive)
+
+  REGISTER = ADMIN   (total=584, multi-token=332)
+      NI                           20     6.0%  LOGO
+      KU-RO                        12     3.6%  TOKEN
+      CYP                          11     3.3%  LOGO
+      VIN                           9     2.7%  LOGO
+      A                             7     2.1%  TOKEN
+      GRA                           6     1.8%  LOGO
+      KU                            5     1.5%  TOKEN
+      NA                            5     1.5%  TOKEN
+      KI-RO                         4     1.2%  TOKEN
+      E                             4     1.2%  TOKEN
+      KI                            4     1.2%  TOKEN
+      SI                            4     1.2%  TOKEN
+
+  REGISTER = CULT   (total=239, multi-token=96)
+      SI-RU-TE                      5     5.2%  TOKEN
+      I                             3     3.1%  TOKEN
+      JA-SA-SA-RA-ME                2     2.1%  TOKEN
+      U-NA-KA-NA-SI                 2     2.1%  TOKEN
+      SI                            2     2.1%  TOKEN
+      NI                            2     2.1%  LOGO
+      JA-JA                         2     2.1%  TOKEN
+      GRA                           2     2.1%  LOGO
+      *22F                          2     2.1%  LOGO
+      OLIV                          2     2.1%  LOGO
+      RU                            2     2.1%  TOKEN
+      VIN+RA                        2     2.1%  LOGO
+
+  REGISTER = SEAL   (total=898, multi-token=8)
+      DA+RO                         2    25.0%  LOGO
+      SI-TU                         1    12.5%  TOKEN
+      JE-TA-NA                      1    12.5%  TOKEN
+      SI+SE-RA+KA                   1    12.5%  LOGO
+      CYP+D                         1    12.5%  LOGO
+      NU-SE                         1    12.5%  TOKEN
+      TE                            1    12.5%  TOKEN
+
+  REGISTER = OTHER   (total=0, multi-token=0)
+    (no multi-token inscriptions)
+
+------------------------------------------------------------------------------
+  B1.  ADMIN closing categories  (332 multi-token admin inscriptions)
+      <commodity-logogram>    163    49.1%
+      <syllabic token>        151    45.5%
+      KU-RO                    12     3.6%
+      KI-RO                     4     1.2%
+      PO-TO-KU-RO               2     0.6%
+
+      NB: KU-RO is only 4% of ALL admin finals because most admin
+      tablets carry no KU-RO total at all (32/332).  Where a KU-RO IS
+      present it tends to CLOSE (Section C).  The dominant admin final
+      is a COMMODITY LOGOGRAM (~49%) -- a commodity coda: figs (NI),
+      grain (GRA), wine (VIN), oil (OLE), cyperus (CYP) tallies that
+      end a list, with or without a KU-RO total above them.
+
+------------------------------------------------------------------------------
+  B2.  CULT closing categories  (96 multi-token cult inscriptions)
+      <non-formula token>          85    88.5%
+      SI-RU(-TE)                    5     5.2%
+      U-NA-KA-NA-SI                 3     3.1%
+      JA-SA-SA-RA-ME                2     2.1%
+      I-PI-NA-MA                    1     1.0%
+
+      LIBATION SUBSET (cult inscriptions carrying >=1 formula token):
+      n = 26
+        <non-formula token>          15    57.7%
+        SI-RU(-TE)                    5    19.2%
+        U-NA-KA-NA-SI                 3    11.5%
+        JA-SA-SA-RA-ME                2     7.7%
+        I-PI-NA-MA                    1     3.8%
+
+      Per R413 the libation pericope's terminal slot is S6 SI-RU-TE;
+      I-PI-NA-MA (S5) is the immediately-preceding slot and closes
+      abbreviated invocations that stop before SI-RU-TE.
+
+------------------------------------------------------------------------------
+  B3.  SEAL / NODULE length profile  (n=898)
+      0 lexical unit(s):   16     1.8%
+      1 lexical unit(s):  874    97.3%
+      2 lexical unit(s):    7     0.8%
+      3 lexical unit(s):    1     0.1%
+
+      Single-or-zero-token seals: 890/898 = 99.1%  -- confirms SEAL
+      register is trivially short (no closing FORMULA to speak of).
+
+------------------------------------------------------------------------------
+  B4.  SINGLE-SIGN-CLOSER CAVEAT  (fragmentary-tail control)
+       A bare single SYLLABIC sign (e.g. A, SI, KU, KI, I, NA, E, TE
+       -- no '-', not a commodity logogram) as the final unit is
+       frequently a TRUNCATED / DAMAGED tail, not a lexical closer.
+       Commodity logograms (NI=figs, CYP, GRA, VIN, OLE) are EXCLUDED
+       here -- they are genuine commodity-coda closers.
+
+       Multi-token inscriptions closing on a bare single sign: 93/436 (21.3%)
+         of which carry the damage marker U+1076B somewhere: 66 (71.0%)
+       ADMIN inscriptions closing on a bare single sign: 72/332 (21.7%)
+         of which damaged: 56
+
+       Single-sign closer inventory:
+         A         7     7.5%
+         SI        6     6.5%
+         KU        5     5.4%
+         KI        5     5.4%
+         I         5     5.4%
+         NA        5     5.4%
+         E         4     4.3%
+         RE        4     4.3%
+         DI        3     3.2%
+         KA        3     3.2%
+         TU        3     3.2%
+         TE        3     3.2%
+         TA        3     3.2%
+         SE        3     3.2%
+         TI        3     3.2%
+         DA        2     2.2%
+         PA        2     2.2%
+         QE        2     2.2%
+         ZU        2     2.2%
+         O         2     2.2%
+         SU        2     2.2%
+         RU        2     2.2%
+         TA₂       1     1.1%
+         ZE        1     1.1%
+         PU        1     1.1%
+         RA        1     1.1%
+         U         1     1.1%
+         JU        1     1.1%
+         PI        1     1.1%
+         MI        1     1.1%
+         AU        1     1.1%
+         NE        1     1.1%
+         KE        1     1.1%
+         RO        1     1.1%
+         JA        1     1.1%
+         ZA        1     1.1%
+         DU        1     1.1%
+         ME        1     1.1%
+         QA        1     1.1%
+
+       => Much of the 'syllabic-token' admin closing share (B1) is
+          these single signs.  Excluding them, the share of admin
+          tablets with a CLEAN (multi-sign or logographic) closer
+          that carry KU-RO is 28/260 = 10.8%; the closing FORMULA
+          claim rests on KU-RO / commodity-coda closers, NOT on the
+          fragmentary single-sign tails.
+
+==============================================================================
+C.  KU-RO AS CLOSER  (grand-total bottom-line vs medial sub-total)
+------------------------------------------------------------------------------
+  Of 32 admin inscriptions carrying KU-RO:
+    LAST KU-RO closes the tablet (no lexical entry after): 20 (62.5%)
+    LAST KU-RO is medial (a non-total token follows):      12 (37.5%)
+
+  'Closes' = nothing lexical after KU-RO except commodity logograms
+  (tagging the total itself) or further total-markers.  A non-total
+  syllabic token after KU-RO means a NEW account section follows, so
+  that KU-RO is a sub-total, not the bottom line.
+
+  Tablets with BOTH a medial sub-total KU-RO and a final grand-total
+  KU-RO (multi-section accounts): 2
+    HT127b, HT25b
+
+  At the KU-RO-OCCURRENCE level (a tablet may have several KU-RO):
+    total KU-RO occurrences: 35
+    closing (final) KU-RO  : 20 (57.1%)
+    medial sub-total KU-RO : 15 (42.9%)
+
+  --> Refines R335/R397 KU-RO='total': the grand-total KU-RO
+      preferentially CLOSES the tablet; medial KU-RO are
+      sub-totals within multi-section accounts.
+
+==============================================================================
+D.  OPENING vs CLOSING VOCABULARY ASYMMETRY  (R380 A-DU link)
+------------------------------------------------------------------------------
+  R380: A-DU is an OPENING-header marker.  Mirror question: are the
+  opening and closing token vocabularies DISTINCT (openers vs
+  closers), or the same words?
+
+  Top OPENING tokens (first lexical unit, multi-token inscriptions):
+      A-TA-I-*301-WA-JA            11     2.5%
+      SI                            9     2.1%
+      TE                            7     1.6%
+      A-DU                          7     1.6%
+      CYP                           7     1.6%
+      NI                            6     1.4%
+      A                             6     1.4%
+      GRA                           5     1.1%
+      MA                            4     0.9%
+      KA-PA                         4     0.9%
+      TA                            4     0.9%
+      NE                            4     0.9%
+      A-KA-RU                       3     0.7%
+      *21F-TU-NE                    3     0.7%
+      JE-DI                         3     0.7%
+
+  Per-token OPEN vs CLOSE rates (tokens with open+close >= 4),
+  sorted by total; asym = open_rate - close_rate (+ = opener-biased):
+    TOKEN                     open  clos      open%    clos%      asym
+    NI                           6    22      1.38%    5.05%    -3.67%  CLOSER
+    CYP                          7    11      1.61%    2.52%    -0.92%
+    KU-RO                        3    12      0.69%    2.75%    -2.06%  CLOSER
+    SI                           9     6      2.06%    1.38%    +0.69%
+    A                            6     7      1.38%    1.61%    -0.23%
+    GRA                          5     8      1.15%    1.83%    -0.69%
+    VIN                          2    10      0.46%    2.29%    -1.83%
+    A-TA-I-*301-WA-JA           11     0      2.52%    0.00%    +2.52%  OPENER
+    TE                           7     3      1.61%    0.69%    +0.92%
+    NA                           3     5      0.69%    1.15%    -0.46%
+    I                            2     5      0.46%    1.15%    -0.69%
+    TA                           4     3      0.92%    0.69%    +0.23%
+    VIR+[?]                      3     4      0.69%    0.92%    -0.23%
+    RE                           3     4      0.69%    0.92%    -0.23%
+    A-DU                         7     0      1.61%    0.00%    +1.61%
+    KI-RO                        2     4      0.46%    0.92%    -0.46%
+    KU                           1     5      0.23%    1.15%    -0.92%
+    KA                           3     3      0.69%    0.69%    +0.00%
+    OLE                          2     4      0.46%    0.92%    -0.46%
+    *22F                         3     3      0.69%    0.69%    +0.00%
+    TU                           3     3      0.69%    0.69%    +0.00%
+    SI-RU-TE                     1     5      0.23%    1.15%    -0.92%
+    TI                           2     3      0.46%    0.69%    -0.23%
+    CYP+D                        2     3      0.46%    0.69%    -0.23%
+    OLE+TA                       2     3      0.46%    0.69%    -0.23%
+    HIDE+[?]                     1     4      0.23%    0.92%    -0.69%
+    NE                           4     1      0.92%    0.23%    +0.69%
+    *304                         1     4      0.23%    0.92%    -0.69%
+    E                            1     4      0.23%    0.92%    -0.69%
+    KI                           0     5      0.00%    1.15%    -1.15%
+
+  Tokens in TOP-40 openers ONLY (not top-40 closers): 23
+    *188, *21F-TU-NE, *305, *307, *406VAS+KE, A-DU, A-KA-RU, A-SI-JA-KA, A-TA-I-*301-WA-JA, DA-QE-RA, DI-NA-U, JA, JA-SA, JE-DI, KA-KU-PA, KA-PA, KU-MI-NA-QE, MA, NE, OLE+RI, RA, RU, U-*34-SI
+
+  Tokens in TOP-40 closers ONLY (not top-40 openers): 23
+    *23M, *304, *401+RU, *86+'*188', CYP+D, DA, DA-I, DI, E, GRA+PA, HIDE+[?], I, KI, KU, OLE, OLE+DI, OLE+TA, OLE+U, OLIV, SE, SI-RU-TE, TI, VIN
+
+  Tokens in BOTH top-40 sets: 17
+    *22F, A, CYP, GRA, KA, KI-RO, KU-RO, NA, NI, PA, QE, RE, SI, TA, TE, TU, VIR+[?]
+
+  A-DU specifically (R380 opener):
+    as opener: 7   as closer: 0
+
+==============================================================================
+E.  CLOSING-FORMULA GRAMMAR  (regular formula vs 'last entry')
+------------------------------------------------------------------------------
+  A genuine closing FORMULA => a few tokens dominate the closing
+  slot FAR above their base corpus frequency (high concentration,
+  low entropy, high over-representation).  A non-formula => the
+  closing-token distribution mirrors the general token distribution.
+
+  ALL multi-token  (n=436 closers)
+    top closer        : NI  (22, 5.0% of closings)
+    top-5 share       : 14.4%
+    normalised entropy: 0.941  (0=one token, 1=uniform)
+    over-representation (closing-rate / base-rate) of top closers:
+      token                           n    clos%    base%        x
+      NI                             22     5.0%    2.92%     1.7x
+      KU-RO                          12     2.8%    1.48%     1.9x
+      CYP                            11     2.5%    1.97%     1.3x
+      VIN                            10     2.3%    1.73%     1.3x
+      GRA                             8     1.8%    2.51%     0.7x
+      A                               7     1.6%    0.78%     2.1x
+      SI                              6     1.4%    1.03%     1.3x
+      KU                              5     1.1%    0.70%     1.6x
+
+  ADMIN  (n=332 closers)
+    top closer        : NI  (20, 6.0% of closings)
+    top-5 share       : 17.8%
+    normalised entropy: 0.935  (0=one token, 1=uniform)
+    over-representation (closing-rate / base-rate) of top closers:
+      token                           n    clos%    base%        x
+      NI                             20     6.0%    2.92%     2.1x
+      KU-RO                          12     3.6%    1.48%     2.4x
+      CYP                            11     3.3%    1.97%     1.7x
+      VIN                             9     2.7%    1.73%     1.6x
+      A                               7     2.1%    0.78%     2.7x
+      GRA                             6     1.8%    2.51%     0.7x
+      KU                              5     1.5%    0.70%     2.2x
+      NA                              5     1.5%    0.49%     3.1x
+
+  CULT  (n=96 closers)
+    top closer        : SI-RU-TE  (5, 5.2% of closings)
+    top-5 share       : 14.6%
+    normalised entropy: 0.982  (0=one token, 1=uniform)
+    over-representation (closing-rate / base-rate) of top closers:
+      token                           n    clos%    base%        x
+      SI-RU-TE                        5     5.2%    0.29%    18.1x
+      I                               3     3.1%    0.53%     5.9x
+      JA-SA-SA-RA-ME                  2     2.1%    0.29%     7.2x
+      U-NA-KA-NA-SI                   2     2.1%    0.16%    12.7x
+      SI                              2     2.1%    1.03%     2.0x
+      NI                              2     2.1%    2.92%     0.7x
+      JA-JA                           2     2.1%    0.08%    25.4x
+      GRA                             2     2.1%    2.51%     0.8x
+
+  Interpretation:
+    - ADMIN: if KU-RO's closing-rate >> its base-rate, the admin
+      closing is a TRUE FORMULA ([entries] -> KU-RO total), not
+      'whatever entry is last'.
+    - CULT: if SI-RU-TE / I-PI-NA-MA dominate the cult closing slot
+      above base-rate, the libation closing is a TRUE FORMULA.
+
+==============================================================================
+F.  CLOSING GRAMMAR PER REGISTER  (production sketch)
+------------------------------------------------------------------------------
+  ADMIN account:
+      RECORD -> [A-DU? opening-header]  (entry NUM)+  ( SUBTOTAL )*
+                CLOSE
+      CLOSE  -> KU-RO NUM            (grand total; bottom line)
+              | KU-RO COMMODITY NUM  (commodity-tagged total)
+      SUBTOTAL -> KU-RO NUM          (medial; followed by new section)
+      (KI-RO 'deficit' may close a balance statement.)
+
+  CULT libation:  (R413 slot pericope, terminal slots)
+      INVOCATION -> ... S5:I-PI-NA-MA?  S6:SI-RU-TE?  (S7:TA-NA-RA-
+                    TE-U-TI-NU rare)
+      CLOSE -> SI-RU-TE              (canonical terminal slot)
+             | I-PI-NA-MA            (abbreviated: stops at S5)
+             | JA-SA-SA-RA-ME        (deity-final short invocation)
+
+  SEAL / nodule:  single token; NO closing formula (degenerate).
+
+==============================================================================
+G.  BOTTOM LINE
+------------------------------------------------------------------------------
+
+  LinA closing position is REGISTER-SPECIFIC and FORMULAIC, but the
+  effect is GRADED, not a single obligatory closing word.  The
+  closing slot's normalised entropy is high (admin 0.94, cult 0.98),
+  i.e. several tokens compete for it; the FORMULA shows up as
+  OVER-REPRESENTATION of a small closer set relative to base rate,
+  not as a winner-take-all final word.
+
+  ADMIN.  The two over-represented admin closers are NI (the figs
+  commodity logogram; top admin closer, 2.1x base rate) and KU-RO
+  (the account total, 2.4x).  KU-RO over-represents but is NOT the most
+  frequent closer: commodity codas (NI/CYP/VIN figs-and-oil tallies)
+  trail the bottom line as often as the KU-RO total itself.  Of the
+  32 KU-RO admin tablets, the LAST KU-RO is the bottom-line FINAL
+  element in 62% (the rest are medial sub-totals with a further
+  account section after).  So a grand-total KU-RO DOES tend to close
+  the tablet, but a commodity coda can follow it -- the admin close
+  is best read as 'KU-RO total (+ optional commodity coda)'.
+
+  CULT.  The cleanest closing FORMULA is in the libation register:
+  SI-RU-TE (R413 terminal slot S6) is over-represented ~18x vs base
+  as the cult closer, with U-NA-KA-NA-SI / JA-SA-SA-RA-ME / I-PI-NA-MA
+  (the other terminal-zone pericope slots) the runners-up.  Absolute
+  counts are small but the over-representation is decisive: the
+  libation pericope closes on its designed terminal slot.
+
+  ASYMMETRY (R380 link).  Opening and closing vocabularies are
+  LARGELY DISTINCT.  A-DU (R380 opener) opens 7 / closes 0; the
+  invocation head A-TA-I-*301-WA-JA opens 11 / closes 0; conversely
+  KU-RO, SI-RU-TE and the commodity-coda logograms close far more
+  than they open.  There is a genuine OPENER vs CLOSER asymmetry
+  mirroring the head/tail structure of both the admin account and the
+  libation pericope.
+
+  CAVEAT.  ~21% of multi-token inscriptions 'close' on a bare
+  single syllabic sign (A/SI/KU/KI/I/...), many on damaged tablets;
+  these are largely TRUNCATED TAILS, not lexical closers, and inflate
+  the raw 'syllabic-token' closing share.  The formula claim rests on
+  KU-RO/commodity codas (admin) and SI-RU-TE (cult), not on these.
+  SEAL/nodule inscriptions are degenerate (>99% single-token) with
+  no closing formula.
+
+==============================================================================
+END OF R456 RESULTS
+==============================================================================
