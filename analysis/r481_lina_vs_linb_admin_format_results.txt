@@ -1,0 +1,370 @@
+==============================================================================
+R481 -- LINEAR A vs LINEAR B ADMINISTRATIVE-FORMAT COMPARISON
+==============================================================================
+
+Corpus (LinA, COMPUTED here)  : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json
+  records (dict values)       : 1721
+LinB side                     : EXTERNAL / CITED -- every LinB fact is marked
+                                [LinB-EXTERNAL]; the repo has NO LinB sign
+                                stream (R463), so no LinB statistic is computed.
+DISCIPLINE: descriptive script-administrative comparison ONLY. The
+  administrative-continuity question is kept SEPARATE from the linguistic
+  substrate-affiliation inference (~16% posterior). No phonetic reading of
+  LinA. R464 numeral guard active.
+
+
+==============================================================================
+0.  LINA CORPUS CENSUS  [COMPUTED]
+==============================================================================
+Support types (top 12):
+   Nodule                         886
+   Tablet                         393
+   Roundel                        151
+   Stone vessel                   107
+   Clay vessel                     74
+   Metal object                    23
+   Stone object                    19
+   Lames (short thin tablet)       18
+   Sealing                         12
+   Inked inscription                9
+   Architecture                     6
+   3-sided bar                      5
+
+  ACCOUNT supports (tablet/lames/bar)  : 421
+  SEALING supports (nodule/roundel/seal): 1049
+  top sites: Haghia Triada=1110, Khania=226, Phaistos=66, Knossos=59, Zakros=53
+
+  READING: the LinA corpus is a SEALING + ACCOUNT + CULT system on clay
+  tablets, sealed nodules/roundels, and stone/clay cult vessels. The
+  multi-line ACCOUNT documents (the bookkeeping format compared below) live
+  on the ~420 tablet/bar supports; the WHO/WHAT sealings live on the
+  ~1050 nodule/roundel supports. (Genre detail in Section 6; cf. R476.)
+
+==============================================================================
+1.  ENTRY / LINE FORMAT
+==============================================================================
+LinA  [COMPUTED]  (account supports; R464-guarded; reproduces R478):
+   content lines analysed              : 2271
+   QUANTIFIED ledger lines (carry NUM) : 1310
+   numeral CLOSES the entry (tail)     : 1298/1310 = 99.1%
+   non-numeral HEAD opens the entry    : 1140/1310 = 87.0%
+   line-initial TOTAL/operator lines   : 82/82 (separate object, not a within-entry slot)
+
+   => LinA ENTRY = a RIGID-ORDER, OPTIONAL-FILL positional template
+        PN  <  CLF  <  COM  <  NUM      (WHO < count-unit < WHAT < HOW-MUCH)
+      derived (not assumed) from 92-100% one-directional slot-pair
+      precedences; order-consistency C=0.992 vs permutation null 0.50
+      (p~0, N=915 multi-slot entries) [R478]. The NUMERAL is the one
+      OBLIGATORY slot and essentially always LAST; the COMMODITY is
+      routinely factored to a section HEADER (so a body line shows PN-NUM or
+      COM-NUM); the *NNN CLF is genuinely OPTIONAL/RARE (~12%) and PREFIXES
+      the commodity when present. [R478]
+
+   LinB  [LinB-EXTERNAL]: the standard Mycenaean ledger line is
+        MAN'S-NAME (or place) + IDEOGRAM + NUMERAL
+      with the same WHO/place -> WHAT(ideogram) -> HOW-MUCH(numeral) order
+      and the numeral last; commodity ideograms likewise often head a column
+      or paragraph and are inherited by the entries beneath. (Ventris-Chadwick
+      'Documents in Mycenaean Greek'; standard Pylos/Knossos series.)
+   COMPARISON: same ordered triad and same numeral-last rule; LinA's
+      explicit *NNN count-unit CLASSIFIER slot prefixing the commodity is the
+      one extra LinA element -- LinB instead carries metrical-unit and
+      measure information in the ideogram/metrogram apparatus.
+   VERDICT: CONTINUITY (entry skeleton WHO->WHAT->NUM identical), with a
+      LinA classifier-prefix nuance.
+
+==============================================================================
+2.  TOTALING / OPERATORS  (the bookkeeping closed class)
+==============================================================================
+LinA chancery operators  [COMPUTED]  (reproduces R477):
+  operator        #docs   #occ  line-init   gloss (editors', used descriptively)
+  KU-RO              34     37         37   total
+  PO-TO-KU-RO         2      2          2   grand total
+  KI-RO              12     16         14   owed/deficit
+  SA-RA₂             20     20         20   (commodity-disbursement header; untranslated)
+  A-DU               10     10         10   assessment? (operator/toponym AMBIGUOUS)
+
+  LinB total word TO-SO in this LinA corpus: 0 occurrences (ABSENT, confirms R477).
+  (TO-SA hits: 1 -> [('PKZa16', 'TO-SA', 'Stone vessel')]; the lone TO-SA is a syllabic
+   sequence on a Palaikastro CULT stone vessel, NOT the LinB total word on
+   an administrative tablet -- so the LinB total LEXEME is genuinely absent
+   from the LinA admin corpus. No phonetic equation of LinA TO-SA with LinB
+   to-so is asserted.)
+
+  LinA operator MAP (R477/R459, descriptive):
+     A-DU?  ... document OPENER / header ('assessment?'; OPERATOR-vs-TOPONYM AMBIGUOUS -- a NULL)
+     SA-RA2 ... commodity-DISBURSEMENT header  (SA-RA2 + COMMODITY + qty)
+     <rows> ... PN + commodity + numeral ledger body
+     KI-RO  ... DEFICIT / 'owed' lines; a KI-RO arrears sub-list NESTS its own KU-RO
+     KU-RO  ... section SUBTOTAL / 'total'
+     PO-TO-KU-RO . GRAND total of the KU-RO subtotals ('grand total'; apex)
+  Arithmetic (R459): KU-RO closes against sum(entries) on ~61.5% of undamaged
+  testable sections (the rest are table-format / damaged), and the two-level
+  nest (PO-TO-KU-RO = sum of KU-RO) closes to within one unit on the ~2
+  testable tablets. KI-RO is a deficit term realised as its own sub-account /
+  ledger line, NOT a single balancing addend.
+
+  LinB operators  [LinB-EXTERNAL]:
+     to-so / to-sa ........ 'so much' grand-total word (masc./fem. agreement)
+     o-pe-ro (ophelos) .... DEFICIT / 'owed', the standard arrears term
+     ki-ri-jo / o-pe-ro-sa  deficit notations on personnel/commodity series
+     a-pu-do-si ........... 'delivery / payment rendered' (what was actually paid in)
+     o-no, a-ko-ra etc. ... transaction-type headers (purchase / collection)
+  COMPARISON of inventories:
+     * a dedicated TOTAL word        : LinA KU-RO   <-> LinB to-so/to-sa   -> MATCH (concept)
+     * a dedicated DEFICIT mechanism : LinA KI-RO   <-> LinB o-pe-ro        -> MATCH (concept)
+     * a two-level GRAND total       : LinA PO-TO-KU-RO (= 'great KU-RO')   ~ LinB to-so apex -> MATCH
+     * delivery-vs-assessment split  : LinA A-DU 'assessment?' (header) + delivered rows
+                                       <-> LinB a-pu-do-si 'delivery' vs assessed target -> PARALLEL
+       (the actual LinA WORDS differ from the LinB words -- continuity is in
+        the FUNCTIONAL SLOTS of the bookkeeping grammar, NOT in vocabulary,
+        and the LinA words are NOT read phonetically here.)
+  VERDICT: CONTINUITY at the level of the OPERATOR INVENTORY -- both systems
+     have total / grand-total / deficit / delivery operators occupying the
+     same structural slots -- but with DIFFERENT lexical realisations
+     (KU-RO != to-so), so this is a shared bookkeeping GRAMMAR, not a shared
+     vocabulary. [DESCRIPTIVE]
+
+==============================================================================
+3.  SEALING SYSTEMS  (WHO vs WHAT)
+==============================================================================
+  NODULE (HT Wa, WHO)      N= 886  sole-token  99.2%  commodity   0.1%  PN/word   2.9%  numeral   0.8%
+  ROUNDEL (KH Wc, WHAT)    N= 151  sole-token  79.5%  commodity  29.8%  PN/word  17.9%  numeral   4.6%
+  TABLET (ref)             N= 393  sole-token   6.9%  commodity  47.6%  PN/word  63.6%  numeral  79.6%
+
+  LinA  [COMPUTED]  (reproduces R450/R464/R467):
+    TWO distinct sealing instruments, opposite informational payloads:
+      * HT-Wa NODULE  = WHO  : a single PERSON / identity tag (syllabogram or
+        PN-shape seal-abbreviation + the count-unit *301); ~99% one-token,
+        commodity-free, numeral-free. Block-ordered per-tag dossiers, each
+        worked by dedicated hand(s). [R464]
+      * KH-Wc ROUNDEL = WHAT : a single COMMODITY / vessel-class logogram
+        (the -VS vessel series, *164 textile, VIR+KA personnel); ~75% one-
+        token, ~81% logograms, almost no PN, no written numeral -- a
+        commodity RECEIPT. [R450/R467]
+    [CAVEAT: HT-Wa catalogue contiguity is partly editorial -- single
+     findspot, no independent find-axis -- but the HAND-PURITY signal is an
+     independent ancient signal. R464.]
+
+  LinB  [LinB-EXTERNAL]: Mycenaean palaces likewise used sealed clay
+    DOCUMENTS -- inscribed nodules/sealings and (esp. at Thebes/Pylos)
+    noduli/labels -- to tag commodities and parties moving through the
+    archive, feeding the parchment/tablet accounts; quantity on the LinA-type
+    roundel is conventionally read as the SEAL-IMPRESSION count round the rim
+    (an Aegean-admin prior the transliteration cannot confirm).
+  COMPARISON: the SEALED-CLAY tagging practice is shared (administrative-
+    tradition continuity); the specific LinA WHO-nodule / WHAT-roundel
+    DIVISION OF LABOUR is a LinA-side structural finding -- whether LinB
+    preserves exactly this two-instrument split is a LinB-internal question
+    NOT computed here.
+  VERDICT: CONTINUITY (sealed-clay tag practice) with the LinA WHO/WHAT
+     two-system articulation reported as a COMPUTED-LinA refinement.
+
+==============================================================================
+4.  METROLOGY  (fraction / capacity systems)  -- known DIVERGENCE
+==============================================================================
+LinA fraction-sign usage  [COMPUTED]  (reproduces R451):
+   DRY commodities (GRA/OLIV/FIG/NI) fraction-sign set size : 13
+   LIQUID commodities (OLE/VIN)      fraction-sign set size : 10
+   shared signs : 9   DRY-only : 4   LIQUID-only : 1
+   Jaccard(dry, liquid) = 0.643   (1.0 = identical sets; high => ONE shared system)
+
+   MEASURE commodities fractional : 107/322 = 33.2%
+   COUNT commodities  fractional  : 4/59 = 6.8%
+
+   => LinA metrology is a SINGLE UNIVERSAL fraction system: every MEASURED
+      bulk commodity (grain, oil, wine, olives, figs, Cyperus, the *30x
+      staples) draws from ONE shared, J-dominant fraction inventory. A
+      frequency-controlled permutation test finds NO departure from one
+      baseline (p=0.46) and NO fraction sign is robustly confined to a single
+      commodity. The one sharp, value-free split is MEASURE-vs-COUNT:
+      fractions live on measured produce and are ~absent from head-counts.
+      [R451; only J=1/2 is arithmetically pinned -- R419/R468 -- so this is a
+      value-free structural result.]
+
+   LinB  [LinB-EXTERNAL]: Mycenaean metrology uses DISTINCT, NON-
+      interconvertible capacity systems for DRY measure (grain -- GRA, units
+      conventionally V/T/...) and LIQUID measure (oil OLE and wine VIN, a
+      separate liquid series), plus a separate weight system (L/M/N/P) and a
+      separate textile/skin reckoning. (Standard Mycenaean metrology, Ventris-
+      Chadwick / Melena.)
+   COMPARISON: this is the SHARPEST DIVERGENCE in the whole comparison. LinB
+      PARTITIONS dry vs liquid capacity; LinA does NOT -- its dry and liquid
+      commodities SHARE one fraction inventory (Jaccard ~0.5-0.64). If LinB
+      inherited the LinA apparatus, the dry/liquid SPLIT is a Mycenaean
+      REFORM/elaboration, not an inheritance.
+   VERDICT: DIVERGENCE (LinA single universal fractions  vs  LinB split
+      dry/liquid capacity systems). The MEASURE-vs-COUNT reservation of
+      fractions is, by contrast, shared. [DESCRIPTIVE]
+
+==============================================================================
+5.  COMMODITY LOGOGRAMS + BETWEEN-COMMODITY ORDER
+==============================================================================
+LinA  [COMPUTED]  (reproduces R449's grain-first finding):
+   multi-commodity tablets (>=2 commodity classes) : 73
+   (this count is lower than R449's 98 because here the commodity_base
+    lexicon is the NAMED-logogram set and EXCLUDES the *NNN star-
+    commodities like *30x/*308 that R449 rolled in; the HEADER ranking
+    below is unchanged in shape -- GRA then CYP lead.)
+   commodity in the HEADER (first-occurrence) slot, top 8:
+      GRA    27
+      CYP    18
+      VIR    10
+      OLE    9
+      NI     5
+      VIN    2
+      CAP    1
+      OLIV   1
+
+   => There is NO single global total order; the corpus splits into TWO
+      near-disjoint ledger populations, each with its own canonical, topic-led
+      mini-sequence: an AGRICULTURAL ledger headed by GRA (GRA < OLE < OLIV,
+      GRA < *30x, GRA < FIG < VIN) and an AROMATIC ledger headed by CYP
+      (CYP < FIG, CYP < VIN). 4 Holm-significant + 9 raw-significant directed
+      precedences out of 34 pairs; GRA leads the agricultural chain. [R449]
+
+   LinB  [LinB-EXTERNAL]: Mycenaean shares the SAME core ideogram set (GRA
+      grain, OLE oil, VIN wine, OLIV olives, NI figs, VIR/MUL people, OVIS/
+      CAP/SUS/BOS livestock, TELA/LANA textiles) and the GRAIN-FIRST scribal
+      convention, keeping SEPARATE ordered series for different commodity
+      groups (e.g. Pylos Es/Ma; Knossos F/E grain, Fh oil, Da-Dg sheep).
+   COMPARISON: the shared ideogram inventory and the grain-first agricultural
+      sequence (GRA < OLE, OLE < OLIV, OLE < VIN, FIG < VIN) MATCH the LinB
+      convention; both scripts run personnel/textile/livestock on their OWN
+      series. One thin LinA divergence: the LinA wine/olive sub-order (OLIV
+      last, VIN after oil/fig) differs from the usual LinB grain>oil>wine.
+   VERDICT: CONTINUITY (shared ideogram set + grain-first, per-group ordered
+      series), with a minor wine/olive sub-order divergence. [DESCRIPTIVE;
+      extends R449/R321.]
+
+==============================================================================
+6.  GENDER  (people vs livestock)  -- DIVERGENCE
+==============================================================================
+LinA  [COMPUTED]  (reproduces R442/R479; syllabic *21/*22 uses excluded):
+   VIR (man/person) logogram tokens : 58
+   MUL (woman) logogram tokens      : 0   <-- the LinB 'woman' sign
+   livestock sex-marked logogram tokens (*21/*22/*23 F vs M): F=18  M=18
+
+   => LinA marks SEX on LIVESTOCK, NOT on PEOPLE. A single sex-UNMARKED human
+      logogram VIR (classified instead by an adjunct series KA / *313a-c /
+      *307); MUL (woman) and any child logogram are COMPLETELY ABSENT
+      (0 tokens). Yet sex IS marked -- by dedicated female vs male SIGNS at
+      consecutive ideogram codepoints (*21F/*21M, *22F/*22M, *23M) -- on the
+      counted livestock families, and those sexed head-counts are quantified
+      (PH31a/b, ZA22). The script CAN mark sex; it does so for animals, not
+      people. [R442/R479]
+
+   LinB  [LinB-EXTERNAL]: Mycenaean personnel accounting is built on a
+      GENDERED + age-graded human scaffold -- VIR (man) vs MUL (woman),
+      ko-wo (boy) vs ko-wa (girl), and gendered collective terms (ki-ri-jo-te
+      etc.) -- the backbone of the Pylos Aa/Ab/Ad women-and-children
+      work-gang series.
+   COMPARISON: a SHARP TYPOLOGICAL DIVERGENCE. LinB foregrounds human gender/
+      age (MUL + ko-wo/ko-wa); LinA has NO MUL and NO child sign and leaves
+      its single human logogram sex-unmarked, putting its sex distinction on
+      LIVESTOCK instead.
+   VERDICT: DIVERGENCE (gender on personnel is a LinB feature absent in LinA;
+      LinA puts sex on livestock). [DESCRIPTIVE; reproduces R442/R479.]
+
+==============================================================================
+7.  GENRE / DOCUMENT-CLASS INVENTORY
+==============================================================================
+LinA  [COMPUTED]  (coarse top-level buckets; reproduces R476):
+   SEALING (WHO/WHAT tag)                      1049  (61.0%)
+   ACCOUNT (ledger/roster/arrears/muster)       329  (19.1%)
+   LIBATION / CULT                              248  (14.4%)
+   account-support, no clear cue                 92  (5.3%)
+   other / label                                  3  (0.2%)
+
+   => R476 fine typology: SEALINGS (WHO-name, identity-category tag, WHAT-
+      commodity) ~60%, economic ACCOUNTS (LEDGER, NAMED_ALLOC, ARREARS,
+      MUSTER, TOTAL_ONLY) ~17%, CULT/LIBATION ~14%, UNCLASSIFIABLE ~9%.
+
+   LinB  [LinB-EXTERNAL]: the Mycenaean archives are organised into lettered
+      DOCUMENT SERIES by topic -- e.g. Pylos: A- personnel (Aa/Ab/Ad), E- land
+      tenure (Eb/Ep/En), Ma taxation, Es landholdings, Sa chariots/wheels, Ta
+      furniture inventories, Jn bronze, Un offerings; Knossos: D- sheep, F-
+      grain, Fh oil, Sc chariots, etc. -- a richer, more DIFFERENTIATED genre
+      system than LinA's, including land-tenure and offering CADASTRES with
+      little LinA analogue.
+   COMPARISON: the SHARED genres are the commodity LEDGER, the personnel
+      ROSTER/muster, the deficit/arrears account, and the totalled tally.
+      LinB ADDS document classes with no clear LinA counterpart (notably the
+      E- LAND-TENURE / cadastral series and elaborate Ta/Un inventory-and-
+      offering series). LinA's CULT/LIBATION register is on a DIFFERENT medium
+      (stone/clay vessels) and is not the LinB tablet genre.
+   VERDICT: PARTIAL CONTINUITY -- the economic-account genres are shared; LinB
+      ELABORATES the document-class system (land tenure, richer inventories)
+      beyond what LinA attests. [DESCRIPTIVE; extends R476.]
+
+==============================================================================
+8.  CONTINUITY vs DIVERGENCE LEDGER  (COMPUTED-LinA | CITED-LinB)
+==============================================================================
+  FEATURE                        | VERDICT
+  --------------------------------------------------------------------------
+  ENTRY/LINE format              | CONTINUITY (+ LinA classifier-prefix nuance)
+  Commodity factored to header   | CONTINUITY
+  TOTAL operator                 | CONTINUITY (function; different word)
+  GRAND total (two-level)        | CONTINUITY (function)
+  DEFICIT mechanism              | CONTINUITY (function; different word)
+  DELIVERY vs assessment         | PARALLEL (LinA A-DU is a NULL: operator-vs-toponym)
+  SEALING -- practice            | CONTINUITY (sealed-clay tagging)
+  SEALING -- WHO/WHAT split      | COMPUTED-LinA refinement
+  METROLOGY                      | DIVERGENCE (sharpest)
+  Fractions: measure vs count    | CONTINUITY
+  COMMODITY ideogram set         | CONTINUITY
+  COMMODITY order                | CONTINUITY (+ minor wine/olive sub-order diff)
+  GENDER on people               | DIVERGENCE
+  SEX on livestock               | CONTINUITY (script can mark sex)
+  DOCUMENT genres                | PARTIAL (LinB elaborates: land tenure, cadastres)
+  SIGN-LEVEL syllabary           | CONTINUITY (script-level)
+  --------------------------------------------------------------------------
+  tally: CONTINUITY=11  DIVERGENCE=2  PARTIAL/PARALLEL=2  COMPUTED-LinA-refinement=1
+
+  Full COMPUTED-LinA evidence (with corpus statistics + round numbers) is in
+  Sections 1-7 above; the LinB column is ENTIRELY [LinB-EXTERNAL] and is not
+  computed in this repo. Verdicts are FIRM for the entry template, operator
+  inventory, metrology divergence, commodity set/order, and gender divergence
+  (all rest on robust LinA statistics + well-established LinB facts). The
+  delivery/assessment row is IMPRESSIONISTIC (A-DU is a documented NULL --
+  operator-vs-toponym unresolved, R477). The WHO/WHAT sealing split is a
+  COMPUTED-LinA refinement whose LinB mirror is not tested here.
+
+==============================================================================
+9.  BOTTOM LINE
+==============================================================================
+
+  The Linear A and Linear B ADMINISTRATIVE FORMATS are the SAME bookkeeping
+  system with Mycenaean-era REFORMS. Computed fresh from the LinA corpus and
+  set against the standard (external, flagged) LinB facts, the two scripts
+  share: (1) the ENTRY skeleton -- a rigid WHO -> [count-unit] -> WHAT(ideogram)
+  -> HOW-MUCH(numeral) line with the numeral last and the commodity routinely
+  factored to a column header [R478]; (2) the OPERATOR inventory -- a dedicated
+  TOTAL (LinA KU-RO ~ LinB to-so), a two-level GRAND total (PO-TO-KU-RO ~ to-so
+  apex), and a DEFICIT term (KI-RO ~ o-pe-ro), occupying the same structural
+  slots though realised by DIFFERENT words [R477/R459]; (3) the sealed-clay
+  TAGGING practice that feeds the account archive [R450/R464/R467]; (4) the
+  shared COMMODITY ideogram set and the grain-first, per-group ordered series
+  [R449]; and (5) at the sign level, ~61.5% syllabary continuity [R321]. The
+  DIVERGENCES are specific and Mycenaean-side: LinB PARTITIONS metrology into
+  separate dry (grain) and liquid (oil/wine) capacity systems whereas LinA uses
+  ONE universal fraction inventory shared across dry and liquid commodities
+  (the sharpest divergence) [R451]; LinB foregrounds HUMAN gender/age (VIR/MUL,
+  ko-wo/ko-wa) on personnel whereas LinA leaves its single human logogram
+  sex-UNMARKED and puts sex on LIVESTOCK instead [R442/R479]; and LinB
+  ELABORATES the document-class system with series (notably LAND-TENURE E-) that
+  LinA does not attest [R476]. Net: LinA -> LinB is administrative CONTINUITY
+  with a small, coherent set of Mycenaean reforms -- a split capacity metrology,
+  gendered personnel, and an expanded genre repertoire -- grafted onto an
+  inherited LinA accounting grammar (entry template, total/deficit operators,
+  sealing, grain-first commodity order). CRITICAL FIREWALL: this is a DESCRIPTIVE
+  finding about a shared SCRIPT-ADMINISTRATIVE tradition; it says NOTHING about
+  what LANGUAGE Linear A encodes -- the linguistic substrate-affiliation
+  question (~16% posterior) is untouched and must not be conflated with this
+  administrative continuity. Every LinB comparand here is EXTERNAL/CITED, not
+  computed in this repo (R463); every LinA figure is computed above with its
+  round number.
+
+==============================================================================
+END OF R481 REPORT
+==============================================================================
