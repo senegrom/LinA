@@ -438,9 +438,75 @@ is untouched at ~16%; the onomastic morphology is pan-Cretan with the -(J)E
 signal re-seated more cleanly; and the toponym gazetteer is corrected
 (SE-TO-I-JA = Prassa cult vessel, not an HT admin toponym).
 
+## 11. R476-R480 synthesis batch (complete) — the system assembled
+
+This batch consolidates the descriptive program into one coherent picture and
+closes the commodity-subsystem series.
+- **R476 document-genre typology (capstone):** a transparent rule-based
+  classifier over all 1721 inscriptions yields 12 functional genres + an
+  honest UNCLASSIFIABLE. SEAL_TAG 854, LIBATION 238, LEDGER 191,
+  UNCLASSIFIABLE 154, SEAL_WHAT 123, NAMED_ALLOC 77, SEAL_WHO 45, MUSTER 17,
+  MIXED 11 (= the R469 KI-RO arrears+ledger tablets), + small classes. 91%
+  get a positive genre, but the WHO/WHAT sealing split is SUPPORT-keyed, so
+  the honest token-level semantic-transparency share is ~59%; on the ~421
+  genuine multi-entry ACCOUNT tablets (where text discriminates) the economic
+  typology is 71% clean / 29% opaque. The corpus = a palace ECONOMY (HT
+  account spine) wrapped in two SEALING subsystems (HT-nodule WHO /
+  Khania-roundel WHAT) + a pan-Aegean CULT register. Corroborates R464/R467/R469.
+- **R477 chancery closed-class census:** the admin operator vocabulary is a
+  small FUNCTIONAL set (~5), not a formal one — the operators are all
+  name-shaped (the "non-name/non-commodity/non-numeral" residual is empty), so
+  role/slot + gloss is the discriminator. SECURE: KU-RO "total" (34 docs),
+  SA-RA2 (20 docs; line-initial commodity-disbursement header, 18/20 followed
+  by a commodity), KI-RO "owed" (12 docs), PO-TO-KU-RO "grand total" (2 docs).
+  Hierarchy: SA-RA2 feeds quantities -> KU-RO subtotals -> PO-TO-KU-RO apex;
+  KI-RO arrears nest their own KU-RO. A-DU "assessment?" (10 docs) is the
+  principal NULL — operator-vs-toponym UNRESOLVED (multi-site + productive
+  base). TO-SO absent.
+- **R478 admin entry-line template:** the within-entry slot grammar is a RIGID
+  PN < CLF < COM < NUM template (order DERIVED, all 6 pair-precedences
+  92-100% one-directional; consistency C=0.992 vs permutation null ~0.50,
+  p=5e-5, N=915 multi-slot entries). The numeral is the sole obligatory slot
+  (last 99.4%); a head opens 85.6% of lines (PN or COM, the other hoisted to a
+  section header); the *NNN classifier is optional and prefixes the commodity.
+  Invariant across genre. This is the admin analogue of R462's libation
+  pericope — BOTH registers are rigidly slot-ordered (admin shorter/flatter).
+- **R479 livestock subsystem + M/F system:** the SMALLEST commodity subsystem
+  (27/1721 docs, 1.6%; ~282 head, ~10x below oil). OVIS/SUS/EQU absent; counted
+  livestock = the *21/*22/*23 sex-marked sign families. Sex is encoded by SIGN
+  CHOICE (distinct consecutive ideogram codepoints, e.g. *21F U+10610 / *21M
+  U+10611), systematic and quantified. CONFIRMS R442 (MUL/REC absent; sex on
+  livestock, not people). The big *22F figures sit on Zakros cult vessels
+  (admin/cult split flagged).
+- **R480 textile subsystem (NULL + correction):** no populated textile
+  subsystem — TELA on a single tablet (HT38, two one-off ligatures), *164
+  ("textile?" per the DB) = 13 bare single-sign Khania roundels + wool ma-ru
+  on 4 docs. Volume 3-4 orders of magnitude below grain/oil, below CYP.
+  CORRECTS the R378/R457 "Khania textile hub" claim: *164 is 100% Khania but
+  Khania owns 67% of roundels, so the enrichment collapses x7.6 (p~3e-12) ->
+  x1.5 (p~0.004) under a roundel baseline — modest, largely a sealing-centre
+  artefact. Closes the commodity series: grain/oil/aromatic real; textile not.
+
+Net: the program now reads as one ASSEMBLED system — a palace economy (the HT
+account spine) with a rigidly slot-ordered ledger-entry grammar (R478) and a
+~5-operator chancery (R477), wrapped in two sealing subsystems (HT-nodule WHO
+/ Khania-roundel WHAT, R476 capstone) and a rigidly-ordered cult register
+(R462). The commodity-subsystem series is closed (grain R445 / oil R448 /
+aromatic R457 real; livestock R479 a minor 1.6% subsystem; textile R480 a
+NULL), and two more claims are corrected (the Khania textile-hub downgraded to
+a roundel-baseline artefact; A-DU left open as operator-vs-toponym). Both
+administrative registers are now shown to share the same design principle:
+rigid positional slot templates. Affiliation remains untouched at ~16%.
+
 ---
 
-*Authoritative as of git round R475 (commit chain through 934e9f7;
+*Authoritative as of git round R480 (commit chain through e1639f1;
+supersedes the R475/R452/R417 chain references below). Descriptive findings
+are robust; the affiliation inference is a ~16%-posterior hypothesis. This
+document governs over EXECUTIVE_SUMMARY.md (R72-era, superseded) and the
+pre-audit headline framing in STATE_R325 and earlier.
+
+(prior footer:) Authoritative as of git round R475 (commit chain through 934e9f7;
 supersedes the R452/R417 chain references below). Descriptive findings are
 robust; the affiliation inference is a ~16%-posterior hypothesis. This
 document governs over EXECUTIVE_SUMMARY.md (R72-era, superseded) and the

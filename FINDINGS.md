@@ -1849,6 +1849,33 @@ is at PRASSA on a cult vessel (ethnikon-shaped), not Haghia Triada, with
 RU-KI-TO/KO-NO-SO re-confirmed absent; R465 — logogram adjunction is
 base-specific sub-typing, not a shared quality system (no base open-productive).
 
+**Round 476-480 synthesis batch (June 2026) — the system assembled.** R476
+(capstone): a transparent classifier over all 1721 inscriptions yields 12
+functional genres (SEAL_TAG 854, LIBATION 238, LEDGER 191, UNCLASSIFIABLE 154,
+SEAL_WHAT 123, NAMED_ALLOC 77, ...); 91% positive but the WHO/WHAT split is
+support-keyed so honest token-level semantic transparency is ~59% (71% clean on
+the ~421 real account tablets) — the corpus = a palace ECONOMY (HT account
+spine) + two SEALING subsystems (HT-nodule WHO / Khania-roundel WHAT) + a cult
+register (corroborates R464/R467/R469). R477 — the chancery closed class is a
+small FUNCTIONAL set (~5: KU-RO/SA-RA2/KI-RO/PO-TO-KU-RO secure, A-DU
+operator-vs-toponym UNRESOLVED), defined by role/slot not spelling (operators
+are name-shaped); hierarchy SA-RA2 -> KU-RO -> PO-TO-KU-RO, KI-RO arrears nest
+own KU-RO; TO-SO absent. R478 — the admin ledger entry is a RIGID PN<CLF<COM<NUM
+template (order derived; C=0.992 vs null 0.50, p=5e-5; numeral obligatory+last;
+invariant across genre), the within-entry analogue of R462's libation pericope —
+BOTH registers are rigid positional slot-templates. R479 — livestock is the
+SMALLEST subsystem (1.6%, ~282 head, ~10x below oil); OVIS/SUS absent; sex
+encoded by distinct ideogram codepoint on the *21/*22 caprid families,
+systematic+quantified; confirms R442 (sex on livestock, not people). R480 — a
+disciplined NULL: no populated textile subsystem (TELA on 1 tablet; *164
+"textile?" = 13 bare Khania roundels), and CORRECTS the R378/R457 Khania
+textile-hub claim (enrichment collapses x7.6->x1.5 under a roundel baseline, a
+sealing-centre artefact). Closes the commodity series: grain/oil/aromatic real,
+livestock minor, textile not. Net: the program reads as one assembled system —
+a palace economy (rigid ledger-entry grammar + ~5-operator chancery) wrapped in
+two sealing subsystems and a rigid cult register; both admin registers share
+the same design (positional slot templates); affiliation untouched at ~16%.
+
 ---
 
-*Last updated: 2026-06-02 (Rounds 410-475; critical self-audit + high-power re-analysis + 5 discovery batches; supersedes earlier headline framing of the chain-composite, AUC, and RU-KI-TO-anchor claims; R446 corrects the R444 lexical-core denominator; R453 corrects the R446 *324-DI-RA chancery framing; R466 corrects the SE-TO-I-JA anchor to a Prassa cult vessel; R461 re-seats the -(J)E signal as a minor subset of a broad final-E class)*
+*Last updated: 2026-06-02 (Rounds 410-480; critical self-audit + high-power re-analysis + 6 discovery batches; supersedes earlier headline framing of the chain-composite, AUC, and RU-KI-TO-anchor claims; R446 corrects the R444 lexical-core denominator; R453 corrects the R446 *324-DI-RA chancery framing; R466 corrects the SE-TO-I-JA anchor to a Prassa cult vessel; R461 re-seats the -(J)E signal as a minor subset of a broad final-E class; R480 corrects the R378/R457 Khania-textile-hub claim to a roundel-baseline artefact)*
