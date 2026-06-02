@@ -652,9 +652,73 @@ script whose LANGUAGE is mostly un-understood (~6% of word-types securely read)
 and whose substrate AFFILIATION remains an explicitly-flagged ~16%-posterior
 hypothesis. This is a natural completion point for the descriptive program.
 
+## 15. R491-R494 three-directions probe (complete)
+
+After the descriptive program reached completion, a single wave probed all
+three forward directions at once.
+
+- **R491 affiliation falsification audit (Direction 1 — the key result):** the
+  ~16% posterior was stress-tested rather than re-run. R415's published sweep
+  varied only its four folded likelihood ratios (which move the joint just
+  +0.02); **~86% of the ~0.16 is the R311 PRIOR, which was never stress-tested**
+  — and that prior is dominated by P(L2=H_ANATOLIAN_IE)=0.40, sitting only ~10
+  points above its own matcher's 30.6% chance floor (R272). Varying all seven
+  analyst-set numbers gives a defensible range [0.01, 0.31] (Monte-Carlo 95%
+  [0.07, 0.23], median 0.136); collapse L2's signal to chance and the headline
+  falls to ~0.07. Leg-by-leg: the STRONGEST leg (L0=H_NEO) is robust only
+  because it rests on external aDNA — it is NOT corpus-falsifiable and is barely
+  a *language* claim; the WEAKEST/least-falsifiable is L2 (near floor, propped
+  by the R290/R301 koine auxiliary that explains away Hurrian); and the ONLY
+  corpus-internally falsifiable leg (L1) is the one the program's own R416/R461
+  testing has already partially weakened. So the inference is only PARTIALLY
+  falsifiable, and ~16% is a defensible-to-GENEROUS order of magnitude that must
+  stay a structured-subjective RANGE, never a hardened point. (One self-
+  corrected overreach: E2 is an R415 LR, not an unvaried prior.)
+- **R492 standalone write-up (Direction 2):** drafted `PAPER_admin_system.md` —
+  a 10-section self-contained synthesis of the robust administrative system,
+  every figure traced to a committed round, the descriptive/affiliation firewall
+  explicit, the fragile headlines (R489 CIs) kept honest. A review-ready paper.
+- **R493 structural-absences / negative space (Direction 3a):** inverting
+  R481/R488, the surviving LinA administration is a NARROWER, movable-goods-
+  focused bureaucracy than LinB — it tracks commodities + people + arrears +
+  sealings + a cult register, but shows little/no trace of five LinB categories:
+  land-tenure/cadastral records (0 ki-ti-me-na/ka-ma/o-na-to), transaction-
+  direction morphology (0 o-pe-ro/a-pu-do-si; deficit is the single lexeme
+  KI-RO), gendered+age-graded personnel (MUL=0, ko-wo/ko-wa=0; sex is on
+  livestock instead), the ta-ra-si-ja work-assignment + military/industrial
+  series (0), and deity-offering ledgers (cult is a vessel FORMULA, not an
+  offering account). Argument-from-absence is GRADED: 5 STRUCTURAL gaps vs
+  SAMPLE-confounded military-industrial gaps (the corpus is ~64% one site's HT
+  LM IB destruction deposit) — no absence asserted as categorical.
+- **R494 scribal-hand archive demographics (Direction 3b):** the surviving
+  archive is kept by a FLOOR of ~100 distinct hands (the `scribe` field, 34%
+  coverage, HT/nodule-biased), output steeply concentrated (Gini 0.60; the
+  nodule master HT Wa Scribe 10 alone = 18%, top-10 = 51%), HT holding ~75 of
+  101; three document-class registers (nodule-taggers / roundel-scribes /
+  tablet-accountants). As the personnel complement to R474 (~1453 counted VIR)
+  and R475 (O(10^3) economy): ~1 administrator per ~10 administered — a small
+  palace/regional, not imperial, bureaucracy. Commodity specialization is
+  office/site-level not individual (re-verified vs a fresh null, confirming
+  R420; 3 apparent Wa "*301-specialists" self-corrected as seal-tag genre).
+
+Net: of the three forward directions, (1) the AFFILIATION inference is honestly
+re-bounded to a prior-dominated range [0.05-0.30] whose load-bearing assumption
+is the barely-above-chance L2 prior and whose only falsifiable leg is already
+weakening — i.e. the descriptive program should NOT lean on it; (2) the
+descriptive system is now WRITTEN UP as a standalone paper; and (3) further
+descriptive mining still yields real structure (the negative-space scope
+profile + the ~100-hand archive demographics), though the high-value frontier
+is otherwise thin. Affiliation remains a flagged ~16% (now [0.05-0.30]) range.
+
 ---
 
-*Authoritative as of git round R490 (commit chain through 662983a;
+*Authoritative as of git round R494 (commit chain through 358ebc3;
+supersedes the R490/R487/R484/R480/R475/R452/R417 chain references below).
+The R491 audit re-bounds the affiliation posterior to a prior-dominated
+[0.05-0.30] range. Descriptive findings are robust (with R489 confidence
+bounds); the affiliation inference is a ~16%-posterior (range) hypothesis.
+
+(prior footer:) Authoritative as of git round R490 (commit chain through 662983a;
 supersedes the R487/R484/R480/R475/R452/R417 chain references below).
 Descriptive findings are robust (with R489 confidence bounds); the affiliation
 inference is a ~16%-posterior hypothesis.

@@ -27,7 +27,16 @@
 > **joint posterior 0.1416 is a sub-15% event driven by analyst-set
 > likelihood ratios** (R415 re-synthesis: ~0.16 after folding R340-R409,
 > with the family-affiliation axis essentially unmoved) — it is a
-> structured subjective hypothesis, not a measured frequency. The
+> structured subjective hypothesis, not a measured frequency. **R491
+> falsification audit (June 2026) re-bounds it to a PRIOR-DOMINATED RANGE:**
+> ~86% of the ~0.16 is the R311 prior (the four R415 LRs move the joint only
+> +0.02); varying all seven analyst-set numbers gives [0.01, 0.31] (MC 95%
+> [0.07, 0.23]), and the load-bearing assumption is P(L2=H_ANATOLIAN_IE)=0.40
+> sitting only ~10 points above its own 30.6% chance floor — collapse L2's
+> signal and the headline falls to ~0.07. Only the L1 leg is corpus-internally
+> falsifiable (and R416/R461 already partially weakened it); L0=H_NEO is robust
+> only by being aDNA-anchored (not corpus-falsifiable). So ~16% is
+> defensible-to-GENEROUS and must stay a range, never a hardened point. The
 > program's **descriptive layer** (KU-RO=total arithmetic, the productive-
 > suffix calibration, register architecture, the libation slot grammar, the
 > isolating-typology result, and the corpus-internal toponym anchors

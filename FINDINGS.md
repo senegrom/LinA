@@ -1950,6 +1950,28 @@ administrative SYSTEM on a pronounceable script whose LANGUAGE is mostly
 un-understood (~6% of types read) and whose AFFILIATION stays a ~16% hypothesis.
 A natural completion point for the descriptive program.
 
+**Round 491-494 three-directions probe (June 2026).** A single wave tested all
+three forward directions. R491 (affiliation): stress-testing the ~16% posterior
+shows ~86% of it is the R311 PRIOR (R415 varied only its 4 LRs, which move the
+joint +0.02); varying all 7 analyst numbers gives a defensible [0.01,0.31]
+range (MC 95% [0.07,0.23]), load-bearing on P(L2=Anatolian_IE)=0.40 a mere ~10
+points above its 30.6% chance floor (collapse it -> ~0.07); the strongest leg
+(L0) is robust only by being aDNA-anchored/not-corpus-falsifiable, the only
+falsifiable leg (L1) is the one R416/R461 already weakened -> ~16% is
+defensible-to-generous and must stay a range. R492 (write-up): drafted
+PAPER_admin_system.md, a review-ready standalone synthesis. R493 (negative
+space): LinA is a NARROWER movable-goods+people+arrears+sealing bureaucracy than
+LinB -- 0 land-tenure lexemes, 0 o-pe-ro/a-pu-do-si direction morphology,
+MUL/ko-wo/ko-wa=0, 0 ta-ra-si-ja/military series, cult-as-vessel-formula not
+deity-ledger; graded (5 structural gaps vs HT-sample-confounded military ones).
+R494 (scribal demographics): a FLOOR of ~100 distinct hands (Gini 0.60, HT ~75,
+nodule master alone 18%), ~1 administrator per ~10 administered -- a small
+palace/regional bureaucracy; specialization office-level not individual
+(confirms R420 vs a fresh null). Net: the affiliation inference is honestly
+re-bounded to a prior-dominated [0.05-0.30] range (lean on it LESS, not more);
+the descriptive system is now written up; further mining still yields real
+structure (scope profile + archive demographics).
+
 ---
 
-*Last updated: 2026-06-02 (Rounds 410-490; critical self-audit + high-power re-analysis + 9 discovery batches; supersedes earlier headline framing of the chain-composite, AUC, and RU-KI-TO-anchor claims; R446 corrects the R444 lexical-core denominator; R453 corrects the R446 *324-DI-RA chancery framing; R466 corrects the SE-TO-I-JA anchor to a Prassa cult vessel; R461 re-seats the -(J)E signal as a minor subset of a broad final-E class; R480 corrects the R378/R457 Khania-textile-hub claim to a roundel-baseline artefact; R481 frames LinA->LinB as administrative continuity-with-reforms, firewalled from the linguistic-affiliation question; R485 shows the entry-template generalises out-of-sample at 99% while document-level structure does not; R489 gives bootstrap CIs that flag the KU-RO closure rate and commodity-basket modularity as the fragile headlines; R490 scores corpus coverage at ~6% types read / 72% function-assigned / 22% opaque)*
+*Last updated: 2026-06-02 (Rounds 410-494; critical self-audit + high-power re-analysis + 9 discovery batches; supersedes earlier headline framing of the chain-composite, AUC, and RU-KI-TO-anchor claims; R446 corrects the R444 lexical-core denominator; R453 corrects the R446 *324-DI-RA chancery framing; R466 corrects the SE-TO-I-JA anchor to a Prassa cult vessel; R461 re-seats the -(J)E signal as a minor subset of a broad final-E class; R480 corrects the R378/R457 Khania-textile-hub claim to a roundel-baseline artefact; R481 frames LinA->LinB as administrative continuity-with-reforms, firewalled from the linguistic-affiliation question; R485 shows the entry-template generalises out-of-sample at 99% while document-level structure does not; R489 gives bootstrap CIs that flag the KU-RO closure rate and commodity-basket modularity as the fragile headlines; R490 scores corpus coverage at ~6% types read / 72% function-assigned / 22% opaque; R491 re-bounds the affiliation posterior to a prior-dominated [0.05-0.30] range and flags it as defensible-to-generous, to be leaned on LESS not more)*
