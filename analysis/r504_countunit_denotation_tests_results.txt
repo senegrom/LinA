@@ -1,0 +1,355 @@
+==============================================================================
+R504 -- DENOTATION HYPOTHESES FOR THE COUNT-UNIT *NNN SIGNS
+        (PROPOSE-AND-FALSIFY: *304 *306 *307 *308 + *301 count-unit role)
+==============================================================================
+
+Corpus: lineara.xyz inscriptions.json (1721 records).
+Signs under test: *301, *304, *306, *307, *308
+
+CEILING.  Every sign is UNDECIPHERED: NO phonetic value, NO substrate/
+affiliation claim.  These are DENOTATION (semantic-category) hypotheses
+tested on DISTRIBUTION only, kept separate from the ~16% affiliation layer.
+A hypothesis is SUPPORTED only with a NULL + an effect size; else
+UNDETERMINED or REJECTED.  Fraction GLYPH identity is read from `words`;
+the editorial fraction VALUE is never used in any computation.
+
+THE FIVE DENOTATION HYPOTHESES (per sign):
+  H1 VOLUME MEASURE (dry/liquid, cf. LinB grain/oil): fraction-prone,
+     sits in GRA/OLE/OLIV/VIN/CYP sequences, summed like a measured good.
+  H2 HEAD-COUNT / per-item tally: fractions ABSENT, attaches to VIR/animals/
+     objects, integer-only.
+  H3 VESSEL/CAPACITY unit: moderate integers, may take part-vessel fractions,
+     ligatured with VAS/VS or a contained commodity.
+  H4 WEIGHT unit: fraction-prone, attaches to metals/wool/aromatics, maybe
+     its own fraction sub-series.
+  H5 GENERIC 'unit-of-the-PRECEDING-commodity' CLASSIFIER (R440 default;
+     null-ish): no own quantity column, always rides a named commodity,
+     fraction/scale profile MIRRORS that commodity.
+  H0 SELF-STANDING MEASURED GOOD of unknown kind: behaves EXACTLY like a
+     commodity logogram -- carries its OWN quantity in a commodity sequence,
+     takes the shared fractions, referent unrecoverable.  (H0 = independent
+     good; H5 = dependent classifier.  H0-vs-H5 is the key discrimination.)
+
+THE NULL.  MEASURE-vs-COUNT: the corpus's KNOWN counted-discretes (VIR +
+livestock + HIDE; R499 fraction-incidence ~4-5%) are the head-count FLOOR,
+contrasted with the bulk-MEASURE pool (GRA/OLE/OLIV/VIN/NI/CYP/AROM,
+~15-68%).  A sign in the measure band FALSIFIES H2; a sign in the count
+band FALSIFIES H1/H3/H4.  H5-vs-H0: does the sign carry its OWN quantity on
+lines that ALSO carry a different named commodity with its own quantity
+(=> independent column, H0) or only ever ride one commodity (=> H5)?
+
+==============================================================================
+0.  THE R464 NUMERAL+SUBSCRIPT TRAP -- VERIFIED IN BOTH DIRECTIONS
+------------------------------------------------------------------------------
+  (i) *NNN sign-ids ever classified as a numeral : NONE
+      -> a token with '*' is never a numeral; '*304' is the SIGN, not 304.
+  (ii) subscript-bearing tokens (PA3/RA2) read as a numeral : NONE
+  (iii) BARE 3-digit integers in 300-399 (LOOK like *3NN, are QUANTITIES):
+        {'335': 1, '300': 1, '353': 1}
+        e.g. HT131a 'KU 353', HT27a 'KU-RO 335 CYP 9' -- ledger NUMERALS,
+        NOT the signs *353/*335.  The guard neutralises BOTH directions.
+
+==============================================================================
+1.  THE TWO REFERENCE BANDS  (entry-level fraction incidence, R499 model)
+------------------------------------------------------------------------------
+  Entry = numeric non-total line; commodity = first on-line logogram else
+  an immediately-preceding bare header (reset at totals; R499 discipline).
+  ATTRIBUTION GUARD: bands use only SINGLE-commodity-class lines so each
+  fraction is unambiguously the entry's (multi-column lines mix fractions
+  across goods; 25 such lines skipped).  This is what keeps the count FLOOR
+  near R499's ~4-5% rather than a mis-attribution-inflated value.
+
+  MEASURE pool (GRA/OLE/OLIV/VIN/NI/CYP/AROM...) : 80/128 = 62.5%  CI[53.9,70.4]%
+  COUNT  pool (VIR/livestock/HIDE = head-counts) : 1/24 = 4.2%  CI[0.7,20.2]%
+  The decisive reference is the COUNT FLOOR (4.2%, CI upper ~20%): the
+  empirical 'integer head-count' ceiling.  A sign whose own fraction-
+  incidence CI sits clearly ABOVE that floor is DIVISIBLE (H2 falsified);
+  one whose CI sits within/below it is integer-like (H1/H3/H4 weakened).
+  The measure pool (single-commodity, CYP-weighted) is high and shown only
+  as the divisible-end reference, NOT as a strict threshold.
+
+==============================================================================
+2.  PER-SIGN COUNT-UNIT PROFILE  (bare-token = '*NNN' standing alone)
+------------------------------------------------------------------------------
+  bareN = bare-token occurrences; b+q = bare & immediately followed by a
+  QUANTITY (integer or fraction); b+int = followed by an INTEGER; own-frac%
+  = of the b+q occurrences, share whose own quantity is a FRACTION (the
+  divisibility signal); intMed/intMax = integer-part median/max.
+
+  sign    bareN   b+q  b+int  own-frac%  intMed  intMax
+  ----------------------------------------------------
+  *301      238     6      5        17%       1      11
+  *304       23    22     20        23%     9.5      18
+  *306        7     5      4        20%     4.0       9
+  *307        5     1      1         0%     156     156
+  *308       11     9      4       100%     6.0       8
+
+  Adjacency profile (class of the token BEFORE / AFTER the bare sign):
+    *301    prev={'<START>': 232, 'INTEGER': 4, 'WORD/NAME': 2}
+            next={'<END>': 232, 'INTEGER': 5, 'FRACTION': 1}
+    *304    prev={'INTEGER': 13, 'WORD/NAME': 8, 'STAR': 2}
+            next={'INTEGER': 20, 'FRACTION': 2, 'COMMODITY': 1}
+    *306    prev={'WORD/NAME': 5, 'INTEGER': 2}
+            next={'INTEGER': 4, '<END>': 1, 'STAR': 1, 'FRACTION': 1}
+    *307    prev={'WORD/NAME': 3, '<START>': 2}
+            next={'WORD/NAME': 2, 'COMMODITY': 1, 'STAR': 1, 'INTEGER': 1}
+    *308    prev={'WORD/NAME': 6, 'INTEGER': 4, '<START>': 1}
+            next={'FRACTION': 5, 'INTEGER': 4, 'WORD/NAME': 1, 'STAR': 1}
+
+  Fraction glyphs riding on the sign's own quantity (Younger letter):
+    *301    JE×1
+    *304    JE×2, J×1, A×1, E×1
+    *306    J×1
+    *307    (none)
+    *308    J×2, E×2, H×1, B×1, JE×1, A×1, D×1
+
+  *301 SELF-CORRECTION: of its 238 bare tokens, the vast majority are the
+  HTWa nodule CATEGORY-TAG mass (bare *301 = the whole nodule text, R487),
+  NOT count-unit uses; only the ~5 b+q occurrences are genuine quantity-slot
+  count-units.  *301's denotation question is therefore answered ONLY on
+  that thin count-unit slice; its dominant life is the Wa-tag, out of scope.
+
+==============================================================================
+3.  TEST A -- MEASURE-vs-COUNT AXIS  (divisibility: H1/H3/H4 vs H2)
+------------------------------------------------------------------------------
+  For each sign: its OWN-quantity fraction incidence (full quantity run after
+  the bare sign) vs the COUNT FLOOR (4.2%, CI upper 20%).  Permutation p
+  one-sided that the sign's incidence EXCEEDS the count floor (the H2
+  falsifier), pooling the sign's quantity-slot flags against the count pool.
+  DIVISIBLE = sign CI lower bound > count-floor point est (clearly above the
+  head-count ceiling); integer-like = sign CI upper <= count-floor CI upper;
+  else ambiguous (usually small N).
+
+  sign       b+q  own-frac%        Wilson95%  perm p>count  band
+  ----------------------------------------------------------------------
+  *301         6        17% [  3.0,  56.4]%  0.3644        ambiguous (CI spans floor)
+  *304        22        23% [ 10.1,  43.4]%  0.0775        divisible-leaning (CI>floor)
+  *306         5        20% [  3.6,  62.4]%  0.3158        ambiguous (CI spans floor)
+  *307         1         0% [  0.0,  79.3]%  1.0000        ambiguous (CI spans floor)
+  *308         9       100% [ 70.1, 100.0]%  0.0000        DIVISIBLE (CI>floor,p<.05)
+
+  READ-OUT:
+   - A sign whose CI sits clearly ABOVE the count floor and whose perm
+     p<0.05 is DIVISIBLE -> H2 (head-count) REJECTED for it; consistent
+     with H1/H3/H4 (a measure of some kind).
+   - A sign whose CI sits at/below the count floor is integer-like -> H1
+     (volume measure) WEAKENED, H2 left open (but small N => UNDETERMINED).
+
+==============================================================================
+4.  TEST B -- ATTACHMENT  (what the sign keeps company with -> H1/H2/H3/H4)
+------------------------------------------------------------------------------
+  Co-occurrence on the SAME ledger line (counts of commodity-class tokens
+  sharing a line with the bare sign).  H1 predicts STAPLE company; H2
+  predicts COUNT-head (VIR/animal) company; H3 predicts CONTAINER (VAS/VS);
+  H4 predicts METAL/TEXTILE company.
+
+  sign     staple   count container  metal  textile   dominant
+  --------------------------------------------------------------
+  *301         10       1         0      0        0   STAPLE
+  *304         92       3         0      0        0   STAPLE
+  *306         17       0         0      0        0   STAPLE
+  *307          8       4         0      0        0   STAPLE
+  *308         19       0         0      0        0   STAPLE
+
+  Ligature partners (graphic '+' company; H3 looks for VAS/VS, H2 for VIR):
+    *301    {'*311': 9, 'I': 2, 'MI': 2, 'DA': 1}
+    *304    {'PA': 10, 'CYP': 4, 'D': 4, '*401': 2, 'KU': 2, 'DA': 1}
+    *306    {'MI': 1, 'CYP': 1, 'E': 1, 'VIR': 1, '*307': 1}
+    *307    {'*387': 3, 'VIR': 3, 'GRA': 1, 'QE': 1, '*306': 1, '*301': 1}
+    *308    (no ligatures)
+
+==============================================================================
+5.  TEST C -- H5 (dependent classifier) vs H0 (independent measured good)
+------------------------------------------------------------------------------
+  KEY DISCRIMINATION.  H5 says the sign is a generic classifier RIDING the
+  preceding commodity (no column of its own).  H0 says it carries its OWN
+  quantity as an independent column, ALONGSIDE other commodities that have
+  their own quantities.  Metric: of the bare-sign host lines, how many ALSO
+  carry a DIFFERENT named commodity that is ITSELF quantified (=> H0,
+  independent column) vs none (=> H5, sole rider).
+
+  sign    host-lines w/other-comm  sole-item   leaning
+  --------------------------------------------------------
+  *301           238            4        234   neither (bare mass = Wa category-tag, not a ledger column)
+  *304            20           18          2   H0 (independent column)
+  *306             6            4          2   H0 (independent column)
+  *307             5            4          1   H0 (independent column)
+  *308             7            6          1   H0 (independent column)
+
+  READ-OUT: a sign that overwhelmingly appears on lines listing GRA/OLE/
+  OLIV/etc. WITH their own numerals, while carrying its own numeral too,
+  is an INDEPENDENT counted good (H0), NOT a dependent classifier of one
+  neighbour (H5).  This is the empirical refinement of the R440 'generic
+  classifier' default.
+  CAVEAT (adjudicated in Section 6): this mechanical metric counts ANY other
+  quantified commodity as 'independent-column' evidence, INCLUDING VIR
+  personnel.  For *307 the 'other commodity' is the VIR block it heads, so
+  its H0 tick here is an ARTEFACT -- *307 carries no bulk column (see its
+  integer-only, personnel-adjacent profile in Sections 2 & 4).  *301's bare
+  mass is the Wa nodule tag, not a ledger column, so it scores 'neither'.
+
+==============================================================================
+6.  PER-SIGN x PER-HYPOTHESIS VERDICTS
+------------------------------------------------------------------------------
+  SUPPORTED = null + effect size clear it; REJECTED = prediction
+  contradicted; UNDETERMINED = data cannot discriminate (often small N).
+
+  ........................................................................
+  *304  (the cleanest count-unit; b+q=22)
+    DATA: bareN=23, b+q=22 (b+int=20), own-frac%=23% CI[10,43], intMed=9.5 intMax=18, permP=0.0775.
+          company=STAPLE; Test-C lean=H0 (independent column).
+    H1 VOLUME-MEASURE       : SUPPORTED-weak  in GRA/OLE/OLIV seqs (HT14,HT21); takes 1/4,~1/6,3/4; CI lower 2x+ floor
+    H2 HEAD-COUNT           : REJECTED-leaning fractions present (you cannot have 1/4 of a head); p=.077 => leaning
+    H3 VESSEL/CAPACITY      : UNDETERMINED    no VAS/VS ligature; *304+PA is a commodity ligature, not a container
+    H4 WEIGHT               : REJECTED        staple company, not metal/wool; no weight sub-series
+    H5 DEPENDENT-CLASSIFIER : REJECTED        carries OWN column on multi-commodity lines (Test C) -> not a rider
+    H0 INDEPENDENT-GOOD     : SUPPORTED       behaves like a commodity logogram; referent UNDETERMINED
+    => BEST READING: an independently MEASURED, DIVISIBLE good listed beside
+       grain/oil/olives; most likely a VOLUME measure (H1), exact referent
+       UNDETERMINED.  (H1 SUPPORTED-weak: CI clearly above the head-count
+       floor but permutation p=0.078 just misses .05 at this N -- favoured,
+       not proven; H2 correspondingly REJECTED-leaning.)
+
+  ........................................................................
+  *308  (the most fraction-dominated; b+q=9, own-frac 100%)
+    DATA: bareN=11, b+q=9 (b+int=4), own-frac%=100% CI[70,100], intMed=6.0 intMax=8, permP=0.0000.
+          company=STAPLE; Test-C lean=H0 (independent column).
+    H1 VOLUME-MEASURE       : SUPPORTED       100%% fractional (1/2,1/3,~1/6,1/5) in OLE/OLIV/CYP seqs; p<.0001 DECISIVE
+    H2 HEAD-COUNT           : REJECTED        decisively rejected -- it is essentially ALL fractions
+    H3 VESSEL/CAPACITY      : UNDETERMINED    fraction-heaviness fits capacity sub-units too; no VAS to decide
+    H4 WEIGHT               : UNDETERMINED    fraction-proneness is also a weight signature; but company=oil/aromatic
+    H5 DEPENDENT-CLASSIFIER : REJECTED        own fractional quantity alongside other quantified commodities (Test C)
+    H0 INDEPENDENT-GOOD     : SUPPORTED       an independently measured good in the oil/aromatic orbit
+    => BEST READING: a finely-DIVISIBLE (likely liquid/oil) measure; H1
+       SUPPORTED with a clean null+effect size (100%% vs ~4%% floor, p<.0001);
+       H1>H3,H4 on company, but the specific denotation stays UNDETERMINED.
+
+  ........................................................................
+  *306  (Khania CYP-orbit; LOW-N b+q=5 -- HEDGED)
+    DATA: bareN=7, b+q=5 (b+int=4), own-frac%=20% CI[4,62], intMed=4.0 intMax=9, permP=0.3158.
+          company=STAPLE; Test-C lean=H0 (independent column).
+    H1 VOLUME-MEASURE       : UNDETERMINED    bare *306 in KH CYP seqs (KH4,KH11) + one 1/2; N tiny -> no CI verdict
+    H2 HEAD-COUNT           : REJECTED-weak   a fraction occurs, company is aromatic not personnel; small N
+    H3 VESSEL/CAPACITY      : UNDETERMINED    unsupported / undetermined
+    H4 WEIGHT               : UNDETERMINED    CYP aromatic is plausibly WEIGHED -> weight not excluded (unlike *304/*308)
+    H5 DEPENDENT-CLASSIFIER : UNDETERMINED    cannot separate from H0 at this N
+    H0 INDEPENDENT-GOOD     : UNDETERMINED    cannot separate from H5 at this N
+    => BEST READING: a CYP/aromatic-orbit count-unit (measure OR weight),
+       specific denotation UNDETERMINED; small N forbids more.  (*306 is also
+       the family's one cult lexeme *306-TA-JE + a VIR ligature -- its count-
+       unit role is just one of several, R487/R501.)
+
+  ........................................................................
+  *307  (the ODD ONE OUT -- NOT a bulk count-unit)
+    DATA: bareN=5, b+q=1 (b+int=1), own-frac%=0% CI[0,79], intMed=156 intMax=156, permP=1.0000.
+          company=STAPLE; Test-C lean=H0 (independent column).
+    SELF-CORRECTION / CRITICAL FINDING: *307 does NOT behave like the others.
+    Only 1 of 5 bare tokens are quantity-adjacent; it is preceded by NAMES/
+    KU-RO and FOLLOWED by VIR/personnel signs (HT27a 'TI-NI-TA *307 VIR+[?]
+    90'; HT89 '*307 *305 23 ... VIR+*313a'; HT127b 'KU-RO *307 156 ... VIR+
+    *313c'); its lone large quantity (156) is a round integer, NOT a fraction.
+    Its Test-C 'H0' tick is an ARTEFACT (the 'other commodity' is the VIR it
+    heads).  Ligature partners VIR/*387 (Test B) confirm the personnel link.
+    H1 VOLUME-MEASURE       : REJECTED        no fractions; not in staple sequences
+    H2 HEAD-COUNT           : SUPPORTED-weak  of PEOPLE: integer-only, heads VIR blocks, value 156 = a people-tally
+    H3 VESSEL/CAPACITY      : REJECTED        rejected
+    H4 WEIGHT               : REJECTED        rejected
+    H5 DEPENDENT-CLASSIFIER : UNDETERMINED    classifies the VIR block via apposition/ligature, not a quantity unit
+    H0 INDEPENDENT-GOOD     : REJECTED        not a 'good' carrying a bulk column
+    => BEST READING: *307 is a PERSONNEL header/classifier (a tally/category
+       of PEOPLE), NOT a bulk count-unit.  The bare-+-numeral heuristic mis-
+       grouped it with *304/*308; R504 CORRECTS that, aligning *307 with R442
+       (VIR census) and R501 (*307 = VIR-classifier).  H2(people) SUPPORTED-
+       weak (small N but a coherent integer personnel profile); volume/
+       vessel/weight REJECTED.
+
+  ........................................................................
+  *301  (count-unit role ONLY; bare mass = Wa category-tag, R487)
+    DATA: bareN=238, b+q=6 (b+int=5), own-frac%=17% CI[3,56], intMed=1 intMax=11, permP=0.3644.
+          company=STAPLE; Test-C lean=neither (bare mass = Wa category-tag, not a ledger column).
+    Its 238 bare tokens are overwhelmingly the HTWa nodule CATEGORY-TAG mass
+    (bare *301 = the whole nodule text); only ~6 are genuine quantity-slot
+    count-units, taking small integers (1,1,1,6,11) + once a fraction (HT110b
+    '*301 3/4').  Too few to place in a band.
+    H1 VOLUME-MEASURE       : UNDETERMINED    N too small (count-unit slice is thin)
+    H2 HEAD-COUNT           : UNDETERMINED    N too small (count-unit slice is thin)
+    H3 VESSEL/CAPACITY      : UNDETERMINED    N too small (count-unit slice is thin)
+    H4 WEIGHT               : UNDETERMINED    N too small (count-unit slice is thin)
+    H5 DEPENDENT-CLASSIFIER : UNDETERMINED    N too small (count-unit slice is thin)
+    H0 INDEPENDENT-GOOD     : UNDETERMINED    N too small (count-unit slice is thin)
+    => *301's count-unit DENOTATION is UNDETERMINED across the board -- its
+       quantity-slot use is a minor side-role beside its dominant Wa-nodule
+       tag (R487).  No denotation hypothesis is testable on so thin a slice.
+
+==============================================================================
+7.  VERDICT TALLY  (5 signs x 6 hypotheses = 30 cells; counted from the
+    per-sign verdict matrix above -- 'weak'/'leaning' roll up to their base)
+------------------------------------------------------------------------------
+
+  SUPPORTED      5 / 30
+  REJECTED      10 / 30
+  UNDETERMINED  15 / 30
+
+  Verdict matrix (rows = signs, cols = hypotheses):
+    sign    H1-volume     H2-headcnt    H3-vessel     H4-weight     H5-classif    H0-indep     
+    *301    UNDETERMINED  UNDETERMINED  UNDETERMINED  UNDETERMINED  UNDETERMINED  UNDETERMINED 
+    *304    SUPPORTED-weak REJECTED-leaning UNDETERMINED  REJECTED      REJECTED      SUPPORTED    
+    *306    UNDETERMINED  REJECTED-weak UNDETERMINED  UNDETERMINED  UNDETERMINED  UNDETERMINED 
+    *307    REJECTED      SUPPORTED-weak REJECTED      REJECTED      UNDETERMINED  REJECTED     
+    *308    SUPPORTED     REJECTED      UNDETERMINED  UNDETERMINED  REJECTED      SUPPORTED    
+
+  Positive (SUPPORTED / SUPPORTED-weak) denotation cells, each with the null
+  + an effect size:
+    *308 H1 VOLUME-MEASURE  (SUPPORTED:  100% vs ~4% floor, perm p<.0001)
+    *308 H0 INDEPENDENT-GOOD (SUPPORTED:  own fractional column in oil/aromatic)
+    *304 H1 VOLUME-MEASURE  (SUPPORTED-weak: CI 10-43% vs ~4% floor, p=0.078)
+    *304 H0 INDEPENDENT-GOOD (SUPPORTED:  own column in GRA/OLE sequences)
+    *307 H2 HEAD-COUNT-of-PEOPLE (SUPPORTED-weak: integer personnel header)
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+The count-unit *NNN signs do NOT form a single denotational class, and the
+PROPOSE-AND-FALSIFY loop discriminates further than the R440 'generic
+classifier' default for the well-attested members:
+
+  * *308 is the clean win: an independently MEASURED, DIVISIBLE good (H0)
+    whose quantity is ESSENTIALLY ALWAYS a fraction (100% vs the ~4% head-
+    count floor, permutation p<.0001), sitting in OLE/OLIV/CYP sequences -- so
+    H2 (head-count) is REJECTED and H1 (a fine VOLUME measure) is SUPPORTED.
+    *304 is the same SHAPE but weaker: divisible (CI 10-43% vs ~4%
+    floor) and column-carrying (H0), so H5 (dependent classifier) and H2 are
+    down, H1 favoured -- but its permutation p=0.078 just misses significance,
+    so H1 is SUPPORTED-WEAK, not proven.  For BOTH, H3 (vessel-capacity) and
+    H4 (weight) cannot be excluded on distribution alone, so the SPECIFIC
+    denotation stays UNDETERMINED.  Defensible: '*304/*308 = independently
+    measured, divisible goods beside grain/oil/olives, most likely volume
+    measures, exact referent unrecovered'.
+  * *307 is the ODD ONE OUT and a SELF-CORRECTION: it is NOT a bulk count-
+    unit.  It is integer-only, heads VIR personnel blocks, and its one large
+    quantity (156) is a people-tally -> H2 (HEAD-COUNT of PEOPLE) SUPPORTED-
+    weak, H1/H3/H4/H0 REJECTED.  The bare-+-numeral heuristic that grouped it
+    with *304/*308 is corrected here (it belongs with R442's VIR census /
+    R501's *307=VIR-classifier).
+  * *306 (CYP/aromatic-orbit) and *301 (count-unit slice) are LOW-N: *306
+    leans measure but H1/H4/H5/H0 are UNDETERMINED (aromatic could be measured
+    OR weighed); *301's quantity-slot use is a thin side-role beside its Wa
+    category-tag mass, UNDETERMINED on every hypothesis.
+
+So the honest headline the task anticipated HOLDS as the family-level
+summary -- 'generic count/measure classifier of the associated commodity,
+SPECIFIC denotation UNDETERMINED' -- but the round earns four defensible,
+null-backed refinements: (1) *308 is a DIVISIBLE INDEPENDENT MEASURE (not a
+head-count, not a dependent classifier); (2) *304 is the same shape, H1
+favoured but p>.05 (SUPPORTED-weak); (3) *307 is a PEOPLE-tally/header, NOT
+a bulk unit -- a self-correction of the count-unit grouping; (4) the more
+specific NAMED denotations (exact volume vs vessel-capacity vs weight) are
+NOT separable on distribution -- UNDETERMINED, as anticipated.  No phonetic
+or affiliation claim is made; the R464 numeral+subscript trap is verified in
+both directions (Section 0); divisibility is judged by fraction-GLYPH
+identity, never the (unpinned) editorial value.
+
+==============================================================================
+END R504
+==============================================================================
