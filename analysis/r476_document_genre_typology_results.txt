@@ -1,0 +1,297 @@
+==============================================================================
+R476 -- WHOLE-CORPUS DOCUMENT-GENRE TYPOLOGY  (integrative synthesis)
+==============================================================================
+
+Corpus: lineara.xyz inscriptions.json  (1721 records, dict).
+A transparent, rule-based classifier assigns EVERY inscription one
+functional DOCUMENT-GENRE, synthesising the program's piecemeal function
+findings (KU-RO ledgers, KI-RO arrears, named-allocation rosters, VIR
+musters, KH-roundel/HT-nodule sealings, Z-series libation).  Robust
+DESCRIPTIVE layer only: labels are FUNCTIONAL/structural, built from
+token features + the editors' established control-word readings the
+program USES (KU-RO=total, KI-RO=owed).  NO phonetic decipherment, NO
+substrate-affiliation claim.  A large honest UNCLASSIFIABLE share is
+expected -- we do NOT force-fit fragments into genres.
+
+NUMERAL BUG GUARD (R464): a quantity must be a bare decimal / slash- or
+Aegean-fraction with NO letters and NO '*'.  Subscript digits inside
+syllabograms (the '2' in I-RA2, '3' in KU-PA3-NU) and ASCII digits in
+*NNN sign-ids (*301, *188) are therefore NOT counted as numerals.
+
+SCOPE: this round owns the DOCUMENT-level genre.  The within-line entry
+TEMPLATE (concurrent R478) and the function-word LEXICON (R477) are NOT
+addressed here.
+
+==============================================================================
+GENRE VOCABULARY (and the rule that defines each)
+==============================================================================
+
+  LEDGER          quantified multi-entry account (head+numeral; often KU-RO-totalled)
+  NAMED_ALLOC     >=2 named recipients each w/ quantified entries (assessment)
+  ARREARS         KI-RO deficit / amount-owed list or line
+  MUSTER          VIR personnel headcount(s), anonymous workforce census
+  SEAL_WHO        nodule sealing: PERSONAL-NAME tag (WHO; R464)
+  SEAL_TAG        nodule sealing: single-sign/*NNN identity-category tag (WHO system; R464)
+  SEAL_WHAT       roundel/sealing: COMMODITY / object-class sign (WHAT; R467)
+  SEAL_OTHER      sealing on a non-WHO/WHAT support, uninterpreted tag
+  LIBATION        cult / libation inscription (Z-series / formula token)
+  TOTAL_ONLY      total/summary marker with little other content
+  LABEL_TAG       tiny non-sealing label/tag on a minor support
+  MIXED           satisfies >=2 independent genre signatures
+  UNCLASSIFIABLE  empty / fragmentary / single opaque token, no cue
+
+CLASSIFIER PRECEDENCE (for the PRIMARY label when several admin
+signatures co-occur): ARREARS > NAMED_ALLOC > MUSTER > LEDGER >
+SEAL_WHO > SEAL_WHAT > SEAL_TAG > SEAL_OTHER > LIBATION > TOTAL_ONLY
+> LABEL_TAG.
+LEDGER is the GENERIC account; NAMED_ALLOC / MUSTER REFINE it (a named
+or personnel ledger is still a ledger, so that is NOT 'mixed').  A doc
+is tagged MIXED only when it carries TWO INDEPENDENT signatures: arrears
+AND a contribution/ledger roster, or an admin signature AND a
+cult/sealing one.
+
+==============================================================================
+1.  OVERALL GENRE DISTRIBUTION  (N=1721)
+==============================================================================
+
+  genre                N        %   description
+  --------------------------------------------------------------------------
+  LEDGER             191    11.1%   quantified multi-entry account (head+numeral; often KU-RO-totalled)
+  NAMED_ALLOC         77     4.5%   >=2 named recipients each w/ quantified entries (assessment)
+  ARREARS              1     0.1%   KI-RO deficit / amount-owed list or line
+  MUSTER              17     1.0%   VIR personnel headcount(s), anonymous workforce census
+  SEAL_WHO            45     2.6%   nodule sealing: PERSONAL-NAME tag (WHO; R464)
+  SEAL_TAG           854    49.6%   nodule sealing: single-sign/*NNN identity-category tag (WHO system; R464)
+  SEAL_WHAT          123     7.1%   roundel/sealing: COMMODITY / object-class sign (WHAT; R467)
+  SEAL_OTHER           5     0.3%   sealing on a non-WHO/WHAT support, uninterpreted tag
+  LIBATION           238    13.8%   cult / libation inscription (Z-series / formula token)
+  TOTAL_ONLY           2     0.1%   total/summary marker with little other content
+  LABEL_TAG            3     0.2%   tiny non-sealing label/tag on a minor support
+  MIXED               11     0.6%   satisfies >=2 independent genre signatures
+  UNCLASSIFIABLE     154     8.9%   empty / fragmentary / single opaque token, no cue
+  --------------------------------------------------------------------------
+  TOTAL             1721   100.0%
+
+  FUNCTIONALLY ASSIGNED (a positive genre)   : 1567 / 1721  (91.1%)
+  UNCLASSIFIABLE (empty / fragment / opaque) : 154 / 1721  (8.9%)
+
+  HONESTY ON 'CLEAN' vs 'OPAQUE': a positive FUNCTIONAL genre is not the
+  same as a semantically transparent reading.  Two large buckets are
+  functionally assigned (by SUPPORT) but semantically OPEN at the token
+  level:
+    SEAL_TAG  = 854 (49.6%)  single-sign/*NNN nodule identity-category
+                tags (WHO system per R464, but name-vs-category unknown)
+    SEAL_OTHER= 5 (0.3%)  uninterpreted sealing tags on odd supports
+  Pooling UNCLASSIFIABLE + SEAL_OTHER, the share with NO functional genre
+  at all is 159 (9.2%).  Adding the semantically-open SEAL_TAG, the share
+  whose individual TOKEN is not semantically resolved is 1013 (58.9%).
+
+  NOTE the corpus is DOMINATED by single-tag SEALINGS (886 HT Wa nodules
+  + 150 KH/HT roundels + 12 Wb sealings = ~61% of all records), so the
+  sealing genres are large by construction AND strongly support-keyed;
+  the multi-line ACCOUNT genres (LEDGER/NAMED_ALLOC/ARREARS/MUSTER) live
+  almost entirely on the ~420 tablet/lames/bar supports, where the
+  classifier's real text-discriminating work happens (Section 6).
+
+==============================================================================
+2.  MIXED documents (two independent signatures) -- breakdown
+==============================================================================
+
+  N(MIXED) = 11.  Component pairs:
+     ARREARS+LEDGER               6
+     ARREARS+NAMED_ALLOC          5
+
+  MIXED examples (id : components):
+     HT1            ARREARS+LEDGER   [carries KI-RO (deficit/owed)]
+     HT15           ARREARS+LEDGER   [carries KI-RO (deficit/owed)]
+     HT30           ARREARS+LEDGER   [carries KI-RO (deficit/owed)]
+     HT34           ARREARS+LEDGER   [carries KI-RO (deficit/owed)]
+     HT37           ARREARS+LEDGER   [carries KI-RO (deficit/owed)]
+     HT55a          ARREARS+NAMED_ALLOC   [carries KI-RO (deficit/owed)]
+     HT88           ARREARS+NAMED_ALLOC   [carries KI-RO (deficit/owed)]
+     HT94b          ARREARS+NAMED_ALLOC   [carries KI-RO (deficit/owed)]
+     HT117a         ARREARS+LEDGER   [carries KI-RO (deficit/owed)]
+     HT123+124a     ARREARS+NAMED_ALLOC   [carries KI-RO (deficit/owed)]
+     HT123+124b     ARREARS+NAMED_ALLOC   [carries KI-RO (deficit/owed)]
+
+==============================================================================
+3.  GENRE x SUPPORT
+==============================================================================
+
+  Nodule                       N=886   SEAL_TAG=854, SEAL_WHO=23, UNCLASSIFIABLE=8, SEAL_WHAT=1
+  Tablet                       N=393   LEDGER=183, UNCLASSIFIABLE=103, NAMED_ALLOC=77, MUSTER=16, MIXED=11
+  Roundel                      N=151   SEAL_WHAT=121, SEAL_WHO=21, UNCLASSIFIABLE=9
+  Stone vessel                 N=107   LIBATION=102, UNCLASSIFIABLE=5
+  Clay vessel                  N=74    LIBATION=72, UNCLASSIFIABLE=2
+  Metal object                 N=23    LIBATION=22, UNCLASSIFIABLE=1
+  Stone object                 N=19    LIBATION=19
+  Lames (short thin tablet)    N=18    UNCLASSIFIABLE=15, LEDGER=2, MUSTER=1
+  Sealing                      N=12    SEAL_OTHER=5, UNCLASSIFIABLE=5, SEAL_WHAT=1, SEAL_WHO=1
+  Inked inscription            N=9     LIBATION=9
+  Architecture                 N=6     LIBATION=6
+  3-sided bar                  N=5     UNCLASSIFIABLE=3, LEDGER=2
+  4-sided bar                  N=5     LEDGER=4, UNCLASSIFIABLE=1
+  Graffito                     N=3     LIBATION=3
+  Label                        N=3     LABEL_TAG=3
+  ivory object                 N=3     UNCLASSIFIABLE=2, LIBATION=1
+  clay vessel                  N=2     LIBATION=2
+  Loom weight                  N=1     LIBATION=1
+  Triton                       N=1     LIBATION=1
+
+==============================================================================
+4.  GENRE x SITE  (sites with N>=5; smaller sites pooled)
+==============================================================================
+
+  Haghia Triada        N=1110  SEAL_TAG=829, LEDGER=93, NAMED_ALLOC=61, UNCLASSIFIABLE=39, SEAL_WHO=34, LIBATION=17
+  Khania               N=226   SEAL_WHAT=95, LEDGER=55, UNCLASSIFIABLE=42, SEAL_TAG=19, NAMED_ALLOC=9, MUSTER=4
+  Phaistos             N=66    UNCLASSIFIABLE=34, LEDGER=11, SEAL_WHAT=7, LIBATION=4, MUSTER=2, LABEL_TAG=2
+  Knossos              N=59    LIBATION=31, UNCLASSIFIABLE=10, LEDGER=7, SEAL_WHO=4, SEAL_WHAT=4, SEAL_TAG=2
+  Zakros               N=53    LIBATION=45, UNCLASSIFIABLE=3, SEAL_TAG=2, SEAL_OTHER=1, SEAL_WHO=1, LABEL_TAG=1
+  Palaikastro          N=25    LIBATION=23, LEDGER=2
+  Malia                N=22    LEDGER=9, UNCLASSIFIABLE=8, LIBATION=3, SEAL_WHAT=2
+  Thera                N=18    LIBATION=12, UNCLASSIFIABLE=4, LEDGER=2
+  Iouktas              N=16    LIBATION=16
+  Arkhalkhori          N=15    LEDGER=7, LIBATION=5, NAMED_ALLOC=2, UNCLASSIFIABLE=1
+  Petras               N=12    LIBATION=7, LEDGER=2, UNCLASSIFIABLE=2, NAMED_ALLOC=1
+  Syme                 N=12    LIBATION=12
+  Kea                  N=8     LIBATION=5, UNCLASSIFIABLE=2, SEAL_WHAT=1
+  Tylissos             N=6     NAMED_ALLOC=2, LIBATION=2, MUSTER=1, SEAL_WHAT=1
+  Gournia              N=5     LEDGER=2, SEAL_WHAT=2, SEAL_WHO=1
+  (38 small sites)     N=68    LIBATION=55, UNCLASSIFIABLE=9, SEAL_WHO=2, SEAL_TAG=1, LEDGER=1
+
+  READING: HT carries the entire economic-account spine (LEDGER /
+  NAMED_ALLOC / ARREARS / MUSTER) PLUS the 858-nodule WHO-sealing
+  archive; Khania is roundel-WHAT-sealing dominant; the libation genre
+  is the pan-Aegean one, spread across many small cult sites (Iouktas,
+  Palaikastro, Knossos, Syme, Thera...).
+
+==============================================================================
+5.  PER-GENRE EXEMPLARS  (up to 12 ids each; admin genres listed fully
+    where small)
+==============================================================================
+
+  LEDGER          (N=191): ARKH1a, ARKH1b, ARKH2, ARKH3b, ARKH4a, ARKH4b, ARKH7, GO2r, GO2v, HT101, HT104, HT106  (+179 more)
+  NAMED_ALLOC     (N=77): ARKH3a, ARKH5, HT102, HT103, HT108, HT10a, HT111a, HT115a, HT115b, HT116a, HT117b, HT118  (+65 more)
+  ARREARS         (N=1): HT93b
+  MUSTER          (N=17): HT100, HT105, HT127b, HT128b, HT66, HT68, HT72, HT7a, HT84, HT94a, KH14, KH25  (+5 more)
+  SEAL_WHO        (N=45): GOWc1a, HTWa1001, HTWa1002, HTWa1003, HTWa1004, HTWa1005, HTWa1006, HTWa1007, HTWa1008, HTWa1009, HTWa1010, HTWa1011  (+33 more)
+  SEAL_TAG        (N=854): HTWa1021, HTWa1021bis, HTWa1022, HTWa1023, HTWa1024, HTWa1025, HTWa1026, HTWa1029, HTWa1030, HTWa1031, HTWa1032, HTWa1033  (+842 more)
+  SEAL_WHAT       (N=123): GOWc1b, GOWc3, HTWb229, HTWc3009, HTWc3010, HTWc3013, HTWc3014, HTWc3015, HTWc3017, HTWc3019, HTWc3022(?), HTWc<3018>  (+111 more)
+  SEAL_OTHER      (N=5): HTWb2001, HTWb2002, KNWb50, PHWb36, ZAWb37
+  LIBATION        (N=238): ANZb1, APZa1, APZa2, APZa<3>, ARGZg1, ARKHZc8, ARKHZf9, ARMZg1, ARZf1, ARZf2, CR(?)Zf1, CRZf5  (+226 more)
+  TOTAL_ONLY      (N=2): HT74, HT97b
+  LABEL_TAG       (N=3): PH10, PH25, ZAZg35
+  MIXED           (N=11): HT1, HT117a, HT123+124a, HT123+124b, HT15, HT30, HT34, HT37, HT55a, HT88, HT94b
+  UNCLASSIFIABLE  (N=154): ARKH6, HT112a, HT114b, HT136b, HT142, HT144, HT154b, HT154g, HT154ja, HT154jb, HT154k, HT154l  (+142 more)
+
+==============================================================================
+6.  THE ECONOMIC SPINE  (ACCOUNT supports: Tablet / Lames / bar only)
+==============================================================================
+
+  Account documents: 421.  Genre split AMONG accounts:
+     LEDGER           191  (45.4%)
+     UNCLASSIFIABLE   122  (29.0%)
+     NAMED_ALLOC       77  (18.3%)
+     MUSTER            17  (4.0%)
+     MIXED             11  (2.6%)
+     TOTAL_ONLY         2  (0.5%)
+     ARREARS            1  (0.2%)
+
+  This is the administratively meaningful denominator: of the 421 genuine
+  multi-entry ACCOUNT documents, 299 (71.0%) receive a positive economic
+  genre and only 122 (29.0%) are opaque/fragmentary.
+
+==============================================================================
+7.  SEALING SYSTEM  (WHO vs WHAT)  -- Nodule / Roundel / Sealing
+==============================================================================
+
+  Sealing documents: 1049.  Genre split:
+     SEAL_TAG         854  (81.4%)
+     SEAL_WHAT        123  (11.7%)
+     SEAL_WHO          45  (4.3%)
+     UNCLASSIFIABLE    22  (2.1%)
+     SEAL_OTHER         5  (0.5%)
+
+  Nodule     (N=886): SEAL_TAG=854, SEAL_WHO=23, UNCLASSIFIABLE=8, SEAL_WHAT=1
+  Roundel    (N=151): SEAL_WHAT=121, SEAL_WHO=21, UNCLASSIFIABLE=9
+  Sealing    (N=12): SEAL_OTHER=5, UNCLASSIFIABLE=5, SEAL_WHAT=1, SEAL_WHO=1
+
+  WHO (SEAL_WHO) vs WHAT (SEAL_WHAT) by site (corroborates R464/R467):
+  site                    WHO     WHAT
+  Khania                    1       95
+  Haghia Triada            34       11
+  Phaistos                  2        7
+  Knossos                   4        4
+  Gournia                   1        2
+  Malia                     0        2
+  Samothrace                1        0
+  Pyrgos                    1        0
+
+==============================================================================
+8.  SELF-AUDIT  (artifacts watched, limits stated)
+==============================================================================
+
+  (a) SUPPORT-DRIVEN PRIORS.  The sealing and libation genres are
+      heavily support-determined (a Wa nodule is a WHO-sealing, a
+      Z-series vessel is cult) -- so those buckets partly RE-STATE the
+      support typology rather than discovering genre from text.  This is
+      legitimate (support IS a primary functional cue) but means the
+      classifier's genuine WORK is concentrated on the ACCOUNT supports,
+      where text features do the discriminating (Section 6).
+  (b) NUMERAL PITFALL re-audited (R464): integer detection via
+      isdecimal() on bare tokens + explicit '*' and alpha rejection;
+      no subscript-syllabogram or *NNN sign-id is mis-read as a count.
+  (c) FRAGMENTARY docs are NOT forced: a damaged account with no clean
+      signature is UNCLASSIFIABLE, not back-filled into LEDGER.
+  (d) SEAL_TAG is the honest 'functionally placed, semantically open'
+      bucket: a Wa-nodule single-sign/*NNN tag IS assigned to the WHO/
+      identity sealing SYSTEM (R464) but its token meaning (a personal
+      name vs an abbreviation/category) is left OPEN -- not claimed.
+      SEAL_OTHER (5) is reserved for sealings on supports the R464/R467
+      WHO/WHAT axis does not type.  Section 1 pools these to report the
+      true opaque share both ways.
+  (e) NAMED_ALLOC vs LEDGER is a REFINEMENT, not a partition: every
+      NAMED_ALLOC doc is also a ledger; we surface the more specific
+      label.  The MUSTER/NAMED_ALLOC boundary (VIR-roster vs VIR-census)
+      follows R442/R454: a VIR account with >=2 named quantified
+      recipients is NAMED_ALLOC, otherwise MUSTER.
+  (f) The PN-shape filter is conservative (hyphenated AB-syllabic, >=2
+      units; chancery KU-RO/KI-RO/SA-RA2/A-DU, secure toponyms PA-I-TO/
+      SU-KI-RI-TA/SE-TO-I-JA/I-DA, and libation-formula tokens excluded).
+      It MISSES single-sign names, so SEAL_WHO (name-shaped tag) is a
+      LOWER bound and the single-sign bulk falls to SEAL_TAG -- which
+      R464 showed are CATEGORY tags in the bulk and NAME-shaped only at
+      the archive head (so SEAL_TAG honestly straddles name/category).
+  (g) COMMODITY-vs-NAME guard: a token is read as a commodity only when
+      it is a bare logogram or a '+'/'*' compound; a hyphenated syllabic
+      word that merely STARTS with KU-/NI- (e.g. KU-PA3-NU) is NOT mis-
+      read as the commodity KU/NI -- a bug found and fixed this round.
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+A transparent rule-based classifier sorts all 1721 LinA inscriptions into
+12 functional document-genres + an honest UNCLASSIFIABLE bucket.  The
+corpus is overwhelmingly a SEALING + ACCOUNT + CULT system: 1027 (60%)
+single-tag SEALINGS (WHO-name=45, identity-category-tag=854, WHAT-commodity
+=123, opaque=5), 299 (17%) economic ACCOUNT documents (LEDGER=191,
+NAMED_ALLOC=77, ARREARS=1, MUSTER=17, TOTAL_ONLY=2, MIXED=11), and
+238 (14%) CULT/LIBATION inscriptions; 3 (0%) LABEL/TAG and 154
+(9%) UNCLASSIFIABLE (empty/fragmentary).  91% receive a positive
+FUNCTIONAL genre, but the WHO/WHAT split is heavily SUPPORT-keyed (a Wa
+nodule's function is read off the support, not the token -- R464/R467),
+so the honest semantic-transparency figure is lower: the single-sign
+nodule TAGS (854) stay name-vs-category-ambiguous, and restricted to the
+~421 genuine multi-entry ACCOUNT tablets -- where text features actually
+discriminate -- the economic typology is 71% clean (122 opaque).
+ENTIRELY descriptive -- NO phonetic or affiliation claim.  The synthesis
+shows the program's piecemeal functions cohere into ONE administrative
+system: a palace ECONOMY (HT account spine -- commodity ledgers, named
+assessment rosters, KI-RO arrears, VIR musters) wrapped in two SEALING
+subsystems (HT-nodule WHO/identity / Khania-roundel WHAT/commodity) and a
+pan-Aegean CULT register (Z-series libation).
+
+==============================================================================
+END OF R476 RESULTS
+==============================================================================
