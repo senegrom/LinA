@@ -1,0 +1,322 @@
+==============================================================================
+R502 -- LIBATION-FORMULA GEOGRAPHIC VARIATION (cult-register dialect geography)
+==============================================================================
+
+DESCRIPTIVE module. The formula 'words' are SIGN-SEQUENCES in fixed
+slots; LinA is NOT read phonetically and NO theonym/Semitic/phonetic
+reading is asserted. The reported '-(J)E / -SE endings' are treated as
+orthographic SIGN-GROUP TAILS, not morphemes. The libation corpus is
+SMALL (N=34) and many records are fragmentary; EVERY site-local claim
+is tested against a null and HEDGED HARD for small-N and damage.
+
+Corpus: lineara.xyz inscriptions.json (1721 records).
+Selection + slot inventory inherited VERBATIM from R462/R413 (cited).
+
+==============================================================================
+A.  THE LIBATION SUB-CORPUS  (R462 selection, re-derived)
+------------------------------------------------------------------------------
+  PRIMARY = GORILA Z-series (ID infix Z[a-g]) AND >=1 formula token.
+  Two firewalls (exact-token; Z-series gate) exclude the HT admin
+  substring artefacts (HT55a/HT90/HT115a). This reproduces R462's set.
+
+  N_primary = 34   (alignable >=2-core: 16 ; fragmentary/single: 18)
+
+  Context: the full Z (votive/religious) series has 205 records across
+  many sites; only 34 carry a recognised FORMULA token. Z-series sites
+  with NO formula token (e.g. Thera THEZb*, Zakros ZAZb* vessel texts,
+  Kea, Miletos, Mycenae) are NOT in the formula corpus -- a key fact for
+  the dialect-geography test in Section E.
+
+  PER-SITE N (primary corpus), with region and fragmentary share:
+  site          region                             Nall Nmlt Nfrg   slots attested
+  Iouktas       N-central Crete (Knossos hinterland)   12    5    7   S1.HEAD S2.TOPO S3.DEITY S4.UNAKA S5.IPINA S6.SIRU S7.TANA
+  Palaikastro   E Crete (Siteia)                      8    4    4   S1.HEAD S2.TOPO S3.DEITY S4.UNAKA S5.IPINA S6.SIRU
+  Syme          SE Crete (Viannos/Syme)               5    2    3   S1.HEAD S2.TOPO S4.UNAKA S6.SIRU
+  Apodoulou     S-central Crete (Mesara/Ida)          2    1    1   S1.HEAD S4.UNAKA S5.IPINA
+  Knossos       N-central Crete (Knossos hinterland)    2    0    2   S3.DEITY
+  Kophinas      S-central Crete (Mesara/Ida)          1    1    0   S1.HEAD S2.TOPO S4.UNAKA S5.IPINA S6.SIRU
+  Platanos      S-central Crete (Mesara/Ida)          1    0    1   S3.DEITY
+  Psykhro       E-central Crete (Lasithi/Dikte)       1    1    0   S1.HEAD S3.DEITY
+  Troullos      N-central Crete (Knossos hinterland)    1    1    0   S1.HEAD S3.DEITY S4.UNAKA S5.IPINA S6.SIRU
+  Vrysinas      W Crete (Rethymnon)                   1    1    0   S5.IPINA S6.SIRU
+
+  -> The formula corpus is overwhelmingly CRETAN and concentrated at a
+     few sanctuaries: Iouktas (peak sanctuary), Palaikastro, Syme. Every
+     other site contributes 1-2 inscriptions. ANY 'site-local' pattern
+     below therefore rests on 1-3 texts and is reported as such.
+
+==============================================================================
+B.  ALIGNABLE RECORDS  (>=2 core slots; slot content interpretable)
+------------------------------------------------------------------------------
+  id        site          ctx      nc  cleaned token sequence
+  IOZa2     Iouktas                 6  A-TA-I-*301-WA-JA JA-DI-KI-TU JA-SA-SA-RA-ME U-NA-KA-NA-SI I-PI-NA-MA SI-RU-TE TA-NA-RA-TE-U-TI-NU I
+  PKZa11    Palaikastro             5  A-TA-I-*301-WA-E A-DI-KI-TE-TE RE PI-TE-RI A-KO-A-NE A-SA-SA-RA-ME U-NA-RU-KA-NA-TI I-PI-NA-MI-NA SI-RU I-NA-JA-PA-QA
+  TLZa1     Troullos                5  A-TA-I-*301-WA-JA O-SU-QA-RE JA-SA-SA-RA-ME U-NA-KA-NA I-PI-NA-MA SI-RU-TE
+  KOZa1     Kophinas                4  A-TA-I-*301-WA-JA TU-RU-SA DU-*314-RE I-DA-A U-NA-KA-NA-SI I-PI-NA-MA SI-RU-TE
+  PKZa12    Palaikastro             3  A-TA-I-*301-WA-JA A-DI-KI-TE SA-SA-RA-ME A-NE U-NA-RU-KA-JA-SI A-PA-DU-PA JA JA-PA-QA
+  SYZa3     Syme          LMIA      3  A-TA-I-*301-WA-JA SE-KA-NA-SI SI-RU-TE
+  APZa2     Apodoulou               2  U-NA-KA-NA-SI I-PI-NA-MA I-KU-PA₃-NA-TU-NA-TE PI-MI-NA-TE I-NA-JA-RE-TA QA
+  IOZa15    Iouktas                 2  I-PI-NA-MA SI-RU-TE
+  IOZa16    Iouktas                 2  AROM JA-SA-SA-RA-ME U-NA-RU-KA-NA-SI
+  IOZa6     Iouktas       LMIA      2  TA-NA-I-*301-U-TI-NU I-NA-TA-I-ZU-DI-SI-KA JA-SA-SA-RA-ME
+  IOZa9     Iouktas                 2  JA-SA-SA-RA-ME U-NA-KA-NA-SI
+  PKZa27    Palaikastro             2  JA-SA-SA-RA-ME U-NA-KA-NA-SI
+  PKZa8     Palaikastro             2  NU PA₃-E JA-DI-KI-TE-TE-*307-PU₂-RE TU-ME-I JA-SA-U-NA-KA-NA-SI I-PI
+  PSZa2     Psykhro                 2  RE-I-KE TA-NA-I-*301-TI 𐄌-JA-TI JA-SA-SA-RA-ME
+  SYZa2     Syme          LMI       2  A-TA-I-*301-WA-JA JA-SU-MA-TU-OLIV U-NA-KA-NA-SI-OLE A-JA
+  VRYZa1    Vrysinas                2  I-PI-NA-MA SI-RU-TE
+
+  Fragmentary / single-tag records (reported, NOT used for slot geography):
+  APZa1     Apodoulou     [S1.HEAD]  JA-TA-I-*301-U-JA
+  IOZa12    Iouktas       [S3.DEITY]  JA-SA-SA-RA-ME I-TI
+  IOZa14    Iouktas       [S6.SIRU]  SI-RU-TE I-DI
+  IOZa3     Iouktas       [S1.HEAD]  A-TA-I-*301-WA-JA AU
+  IOZa4     Iouktas       [S1.HEAD]  *301-WA
+  IOZa7     Iouktas       [S1.HEAD]  A-TA-I-*301-WA-JA JA-TI-*321
+  IOZa8     Iouktas       [S1.HEAD]  A-NA-TI-*301-WA-JA
+  IOZb10    Iouktas       [S3.DEITY]  A-SA-SA-RA-ME
+  KHZc106   Knossos       [S3.DEITY]  SA-SA-RA-ME
+  KNZa10    Knossos       [S3.DEITY]  TA-NU-MU-TI JA-SA-SA-RA-MA NA DA-WA DU-WA-TO I-JA
+  PKZa10    Palaikastro   [S5.IPINA]  SI I-PI-NA-MI-NA SI
+  PKZa15    Palaikastro   [(non-core)]  JA-DI-KI-TE-TE-DU-PU₂-RE
+  PKZa20    Palaikastro   [S4.UNAKA]  U-NA-KA
+  PKZa4     Palaikastro   [S3.DEITY]  A-SA-SA-RA
+  PLZf1     Platanos      [S3.DEITY]  TA WI-TE-JA-MU U-QE-TI JA-SA-SA-RA-ME TA-NU-NI-KI-NA NI-NU-NI I
+  SYZa1     Syme          [S1.HEAD]  A-TA-I-*301-WA-JA I-DA-MI JA
+  SYZa4     Syme          [S1.HEAD]  A-TA-I-*301-WA-JA JA-I-NWA-ZA PA₃-NI-WI
+  SYZa8     Syme          [S1.HEAD]  A-TA-I-*301-WA-JA JA-JA
+
+==============================================================================
+C.  SITE x SLOT-FILLER MATRIX  (from the 16 alignable records)
+------------------------------------------------------------------------------
+  Each cell = filler(s) of that slot attested at that site (count).
+  Built on the alignable set so cells reflect interpretable formula
+  content, not fragments. Sites with only fragmentary records are absent.
+
+  Apodoulou  [region: S-central Crete (Mesara/Ida)]
+     S4.UNAKA  U-NA-KA-NA-SI(1)
+     S5.IPINA  I-PI-NA-MA(1)
+
+  Iouktas  [region: N-central Crete (Knossos hinterland)]
+     S1.HEAD   A-TA-I-*301-WA-JA(1), TA-NA-I-*301-U-TI-NU(1)
+     S2.TOPO   JA-DI-KI-TU(1)
+     S3.DEITY  JA-SA-SA-RA-ME(4)
+     S4.UNAKA  U-NA-KA-NA-SI(2), U-NA-RU-KA-NA-SI(1)
+     S5.IPINA  I-PI-NA-MA(2)
+     S6.SIRU   SI-RU-TE(2)
+     S7.TANA   TA-NA-RA-TE-U-TI-NU(1)
+
+  Kophinas  [region: S-central Crete (Mesara/Ida)]
+     S1.HEAD   A-TA-I-*301-WA-JA(1)
+     S2.TOPO   I-DA-A(1)
+     S4.UNAKA  U-NA-KA-NA-SI(1)
+     S5.IPINA  I-PI-NA-MA(1)
+     S6.SIRU   SI-RU-TE(1)
+
+  Palaikastro  [region: E Crete (Siteia)]
+     S1.HEAD   A-TA-I-*301-WA-E(1), A-TA-I-*301-WA-JA(1)
+     S2.TOPO   A-DI-KI-TE-TE(1), A-DI-KI-TE(1), JA-DI-KI-TE-TE-*307-PU2-RE(1)
+     S3.DEITY  A-SA-SA-RA-ME(1), SA-SA-RA-ME(1), JA-SA-SA-RA-ME(1)
+     S4.UNAKA  U-NA-RU-KA-NA-TI(1), U-NA-RU-KA-JA-SI(1), U-NA-KA-NA-SI(1), JA-SA-U-NA-KA-NA-SI(1)
+     S5.IPINA  I-PI-NA-MI-NA(1), I-PI(1)
+     S6.SIRU   SI-RU(1)
+
+  Psykhro  [region: E-central Crete (Lasithi/Dikte)]
+     S1.HEAD   TA-NA-I-*301-TI(1)
+     S3.DEITY  JA-SA-SA-RA-ME(1)
+
+  Syme  [region: SE Crete (Viannos/Syme)]
+     S1.HEAD   A-TA-I-*301-WA-JA(2)
+     S4.UNAKA  SE-KA-NA-SI(1), U-NA-KA-NA-SI-OLE(1)
+     S6.SIRU   SI-RU-TE(1)
+
+  Troullos  [region: N-central Crete (Knossos hinterland)]
+     S1.HEAD   A-TA-I-*301-WA-JA(1)
+     S3.DEITY  JA-SA-SA-RA-ME(1)
+     S4.UNAKA  U-NA-KA-NA(1)
+     S5.IPINA  I-PI-NA-MA(1)
+     S6.SIRU   SI-RU-TE(1)
+
+  Vrysinas  [region: W Crete (Rethymnon)]
+     S5.IPINA  I-PI-NA-MA(1)
+     S6.SIRU   SI-RU-TE(1)
+
+==============================================================================
+D.  PAN-CRETAN CORE  vs  SITE-LOCAL VARIANTS
+------------------------------------------------------------------------------
+  PAN-CRETAN = filler attested at >= 2 DISTINCT find-sites (the shared
+  formula core). SITE-LOCAL = filler seen at a single site (in this
+  small corpus, almost always = attested ONCE -- so 'local' here means
+  'unique-to-one-site IN N=16', NOT a demonstrated regionalism).
+
+  PAN-CRETAN fillers (shared core):
+     S1.HEAD   A-TA-I-*301-WA-JA          sites={Iouktas, Kophinas, Palaikastro, Syme, Troullos}
+     S3.DEITY  JA-SA-SA-RA-ME             sites={Iouktas, Palaikastro, Psykhro, Troullos}
+     S4.UNAKA  U-NA-KA-NA-SI              sites={Apodoulou, Iouktas, Kophinas, Palaikastro}
+     S5.IPINA  I-PI-NA-MA                 sites={Apodoulou, Iouktas, Kophinas, Troullos, Vrysinas}
+     S6.SIRU   SI-RU-TE                   sites={Iouktas, Kophinas, Syme, Troullos, Vrysinas}
+
+  SITE-LOCAL fillers (single-site in this corpus; HEDGE small-N):
+     Iouktas       S1.HEAD:TA-NA-I-*301-U-TI-NU(x1); S2.TOPO:JA-DI-KI-TU(x1); S4.UNAKA:U-NA-RU-KA-NA-SI(x1); S7.TANA:TA-NA-RA-TE-U-TI-NU(x1)
+     Kophinas      S2.TOPO:I-DA-A(x1)
+     Palaikastro   S1.HEAD:A-TA-I-*301-WA-E(x1); S2.TOPO:A-DI-KI-TE(x1); S2.TOPO:A-DI-KI-TE-TE(x1); S2.TOPO:JA-DI-KI-TE-TE-*307-PU2-RE(x1); S3.DEITY:A-SA-SA-RA-ME(x1); S3.DEITY:SA-SA-RA-ME(x1); S4.UNAKA:JA-SA-U-NA-KA-NA-SI(x1); S4.UNAKA:U-NA-RU-KA-JA-SI(x1); S4.UNAKA:U-NA-RU-KA-NA-TI(x1); S5.IPINA:I-PI(x1); S5.IPINA:I-PI-NA-MI-NA(x1); S6.SIRU:SI-RU(x1)
+     Psykhro       S1.HEAD:TA-NA-I-*301-TI(x1)
+     Syme          S4.UNAKA:SE-KA-NA-SI(x1); S4.UNAKA:U-NA-KA-NA-SI-OLE(x1)
+     Troullos      S4.UNAKA:U-NA-KA-NA(x1)
+
+  READING: the PAN-CRETAN set IS the shared formula skeleton -- the
+  canonical head A-TA-I-*301-WA-JA, deity JA-SA-SA-RA-ME, predicate
+  U-NA-KA-NA-SI, petition I-PI-NA-MA, close SI-RU-TE recur at MULTIPLE
+  sanctuaries. The 'site-local' column is dominated by hapax fillers
+  (attested once); only a few sites show a REPEATED local variant
+  (see Section E), and even those rest on 1-2 inscriptions.
+
+==============================================================================
+E.  CULT-REGISTER DIALECT-GEOGRAPHY TESTS  (two claims, two nulls)
+------------------------------------------------------------------------------
+
+  (3a) FORMULA-SLOT FILLER CLUSTERING
+  ----------------------------------
+  Q: within a slot, does the choice of FILLER track the find-SITE
+     (same site -> same local variant) beyond chance?
+  Statistic: same-site inscription-pairs (realising the slot) that
+  SHARE a filler. Null: permute filler labels across the slot's
+  inscriptions (sites fixed), 50000 draws. p = P(null agreement >= obs).
+
+  slot         n sites fillrs  obsAgr nullMean        p  verdict
+  S1.HEAD      9     6      4       1     1.25   0.9069  n.s.
+  S2.TOPO      5     3      5       0     0.00   1.0000  n.s.
+  S3.DEITY     9     4      3       6     5.25   0.5013  n.s.
+  S4.UNAKA    12     6      8       1     1.51   0.8741  n.s.
+  S5.IPINA     8     6      3       1     1.07   0.8572  n.s.
+  S6.SIRU      7     6      2       1     0.72   0.7164  n.s.
+  S7.TANA      1     1      1       0        -        -  NON-TESTABLE (no same-site pair)
+
+  POOLED over testable slots {S1.HEAD, S2.TOPO, S3.DEITY, S4.UNAKA, S5.IPINA, S6.SIRU}:
+     obs same-site agreement = 10  (same-site pairs = 28)
+     null mean = 9.79   p = P(null >= obs) = 0.5335  (50000 draws)
+     -> NO detectable site signal at this N.
+
+  CAVEAT: 'same-site pairs' are FEW because most sites contribute one
+  alignable text. The only sites with >=2 alignable records are
+  Iouktas, Palaikastro, Syme. So this test essentially asks: do REPEAT
+  visits to the SAME sanctuary reuse the SAME filler? -- the honest
+  ceiling of a dialect-geography claim in this corpus.
+
+  Qualitative site-conditioned filler notes (descriptive, all small-N):
+     HEAD (S1) by site:
+        Iouktas       A-TA-I-*301-WA-JA(1), TA-NA-I-*301-U-TI-NU(1)
+        Kophinas      A-TA-I-*301-WA-JA(1)
+        Palaikastro   A-TA-I-*301-WA-E(1), A-TA-I-*301-WA-JA(1)
+        Psykhro       TA-NA-I-*301-TI(1)
+        Syme          A-TA-I-*301-WA-JA(2)
+        Troullos      A-TA-I-*301-WA-JA(1)
+     PREDICATE (S4) by site:
+        Apodoulou     U-NA-KA-NA-SI(1)
+        Iouktas       U-NA-KA-NA-SI(2), U-NA-RU-KA-NA-SI(1)
+        Kophinas      U-NA-KA-NA-SI(1)
+        Palaikastro   U-NA-RU-KA-NA-TI(1), U-NA-RU-KA-JA-SI(1), U-NA-KA-NA-SI(1), JA-SA-U-NA-KA-NA-SI(1)
+        Syme          SE-KA-NA-SI(1), U-NA-KA-NA-SI-OLE(1)
+        Troullos      U-NA-KA-NA(1)
+     - Palaikastro: the ONLY site with the -E head (A-TA-I-*301-WA-E,
+       PKZa11) and with U-NA-RU- predicates (U-NA-RU-KA-NA-TI,
+       U-NA-RU-KA-JA-SI). This is a DESCRIPTIVE concentration -- the
+       formal cluster test above does NOT certify it (n.s.) -- and
+       N(Palaikastro alignable)=4, so it is at most a thin local
+       tendency, not a proven rule. (U-NA-RU- also occurs once at
+       Iouktas, so it is not strictly Palaikastro-exclusive.)
+     - Psykhro & Iouktas: the TA-NA-I-*301- head variant
+       (TA-NA-I-*301-TI / TA-NA-I-*301-U-TI-NU) -- 1 record each.
+     - Syme: commodity-ligatured predicate (U-NA-KA-NA-SI-OLE) and
+       SE-KA-NA-SI -- offering-substance fusion local to Syme; 1 each.
+
+  (3b) THE REPORTED -(J)E / -SE TAIL ENDINGS
+  ------------------------------------------
+  Q: do tokens ending -JE / -SE / -E cluster by site across the WHOLE
+     Z-series, and are they INSIDE the formula or a general vessel-
+     inscription phenomenon? (Tails are orthographic, NOT morphemes.)
+  Null: draw the same number of tokens at random from all 371 Z-series
+  lexical tokens; p = P(null max single-site count >= observed).
+
+  tail    n  inForm outForm  topSite         share        p  verdict
+  -JE     7       0       7  Thera             43%   0.2304  n.s. (small-N)
+  -SE     6       0       6  Syme              33%   0.6996  n.s. (small-N)
+  -E      3       1       2  Palaikastro       67%   0.2196  n.s. (small-N)
+
+  Per-tail detail (every attestation; FORM=is a formula filler):
+     tail -JE  (n=7; by site: Thera(3), Petras(1), Arkhalkhori(1), Fourni(1), Larani(1))
+        PEZg6     Petras        TA-NA-MA-JE            (non-formula token)
+        THEZb5    Thera         JE                     (non-formula token)
+        THEZb7    Thera         A-JE                   (non-formula token)
+        ARKHZc8   Arkhalkhori   *306-TA-JE             (non-formula token)
+        FOZc1     Fourni        *306-TA-JE             (non-formula token)
+        THEZb6    Thera         A-TA-NA-JE             (non-formula token)
+        LACHZa1   Larani        SE-JE                  (non-formula token)
+     tail -SE  (n=6; by site: Syme(2), Zakros(2), Haghia Triada(1), Psykhro(1))
+        HTZb159   Haghia Triada A-NA-NU-SI-JA-SE       (non-formula token)
+        PSIZa1    Psykhro       *188-DU-SE             (non-formula token)
+        SYZb7     Syme          RA-KI-NI-SE            (non-formula token)
+        SYZa9     Syme          JA-PA-RA-JA-SE         (non-formula token)
+        ZAZb3     Zakros        DI-DI-KA-SE            (non-formula token)
+        ZAZb3     Zakros        A-SE                   (non-formula token)
+     tail -E  (n=3; by site: Palaikastro(2), Kea(1))
+        KEZb4     Kea           JA-SI-E                (non-formula token)
+        PKZa8     Palaikastro   PA₃-E                  (non-formula token)
+        PKZa11    Palaikastro   A-TA-I-*301-WA-E       FORMULA-FILLER
+
+  INTERPRETATION (3b): the famous '-(J)E' tail is NOT a feature of the
+  libation FORMULA -- nearly every -JE token sits on a NON-formula
+  Z-series vessel inscription (Thera THEZb5 JE / THEZb6 A-TA-NA-JE /
+  THEZb7 A-JE; Arkhalkhori, Fourni, Petras, Larani), and Thera carries
+  NO formula token at all. '-SE' likewise sits on non-formula or
+  borderline-admin vessels (ZAZb3 DI-DI-KA-SE/A-SE -- the Zakros vessel
+  R462 EXCLUDED for its ledger structure; Syme, HT, Psykhro). The ONLY
+  tail that touches the formula is '-E' on the Palaikastro head
+  A-TA-I-*301-WA-E (PKZa8 PA3-E is a non-slot token). So the reported
+  Theran/Zakros endings are a GENERAL Z-series vessel-text phenomenon,
+  not a cult-FORMULA dialect; and even as raw tails the per-tail N (=6,
+  6, 3) and the permutation p-values do not clear a small-N null except
+  trivially. NO phonetic/morphological reading is made.
+
+==============================================================================
+F.  BOTTOM LINE
+------------------------------------------------------------------------------
+
+  The libation FORMULA CORE is PAN-CRETAN. The canonical head
+  A-TA-I-*301-WA-JA, deity vocative JA-SA-SA-RA-ME, predicate
+  U-NA-KA-NA-SI, petition I-PI-NA-MA and close SI-RU-TE each recur at
+  MULTIPLE sanctuaries (Iouktas, Palaikastro, Syme, Kophinas, Troullos,
+  Psykhro, Vrysinas, ...); they are the shared skeleton, not local
+  property. Against that backdrop the GEOGRAPHIC signal is WEAK and
+  concentrated in ONE site:
+     - PALAIKASTRO is the one site that DESCRIPTIVELY concentrates a
+       distinct profile -- the -E head A-TA-I-*301-WA-E and the U-NA-RU-
+       predicate family (U-NA-RU-KA-NA-TI, U-NA-RU-KA-JA-SI; U-NA-RU-
+       KA-NA-SI also at Iouktas) -- but the formal site-cluster test
+       does NOT clear chance (pooled p=0.53), so this is a THIN local
+       tendency on a handful of texts, NOT a demonstrated rule.
+     - Psykhro/Iouktas TA-NA-I-*301- head and Syme's offering-ligature
+       predicate are SINGLE-RECORD curiosities, indistinguishable from
+       small-N noise.
+     - The formula-slot filler-clustering test is essentially
+       'do repeat visits to one sanctuary reuse one variant?'; pooled
+       p = 0.533 (obs same-site agreement 10 vs null 9.8) -- NOT distinguishable from chance at this N.
+
+  The reported Theran -(J)E and Zakros -SE 'endings' do NOT belong to
+  the cult formula at all: Thera and Zakros contribute ZERO formula
+  tokens; their -(J)E / -SE tails sit on ordinary (or borderline-admin)
+  Z-series vessel inscriptions, and -JE is spread across several sites
+  (not Thera-exclusive). Treated honestly as orthographic tails they
+  are small-N (n=6/6/3) and do not clear a base-rate null. So they are a
+  GENERAL votive-vessel-text phenomenon, NOT a libation-formula dialect.
+
+  DISCIPLINED SUMMARY: the formula core is PAN-CRETAN; only PALAIKASTRO
+  shows a weak, repeated local variant set (-E head + U-NA-RU-
+  predicate); everything else -- including the celebrated Theran/Zakros
+  endings -- is single-record, fragmentary, or off-formula, i.e. small-N
+  noise rather than demonstrated cult-dialect geography. The corpus
+  (N=34 formula texts; most sites 1-2 records) is simply too small and
+  too fragmentary to resolve a regional cult dialect beyond this. NO
+  phonetic or theonymic claim is made; the variants are sign-sequences.
+
+==============================================================================
