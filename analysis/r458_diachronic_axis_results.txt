@@ -1,0 +1,262 @@
+==============================================================================
+R458 -- THE DIACHRONIC AXIS OF THE LINEAR A CORPUS
+==============================================================================
+
+ROBUST DESCRIPTIVE LAYER ONLY (administration / arithmetic / structure /
+commodity mix).  No phonetic reading; no substrate-affiliation inference.
+KU-RO='total' and commodity-logogram identities are TIER-1 (prior rounds).
+
+Corpus: 1721 inscription records (lineara.xyz).
+
+------------------------------------------------------------------------------
+PARTITION (site-as-date proxy -- STATED ASSUMPTION, imperfect)
+------------------------------------------------------------------------------
+  EARLY = Phaistos + Petras (MM II temple-repository horizon)
+  LATE  = Haghia Triada + Zakros + Khania (LM IB administrative bulk)
+  OTHER = all other sites (Knossos, peak sanctuaries, Cycladic, ...) -- EXCLUDED
+
+  EARLY:   78 records   LATE: 1389 records   OTHER/excluded:  254
+
+  EARLY by site:  Phaistos=66, Petras=12
+  LATE  by site:  Haghia Triada=1110, Khania=226, Zakros=53
+
+  CONTEXT cross-check (archaeological phase field, where populated):
+    EARLY: (none)=45, MMII=25, LMIB=5, MMIII=3
+    LATE: LMIB=1294, (none)=89, LMIIIA=3, Geometric=1, MMIII=1, LMIA=1
+    EARLY records w/ context: 33 ; of those MM* = 28 (85%)
+    LATE  records w/ context: 1300 ; of those LM* = 1298 (100%)
+    => site proxy and context field AGREE where both exist (Phaistos=MM,
+       HT/ZA/KH=LM); but most early records have EMPTY context, so the
+       proxy is doing the dating work, not the field.
+
+------------------------------------------------------------------------------
+CONFOUND #1: SUPPORT-TYPE MIX (the biggest one)
+------------------------------------------------------------------------------
+  Support distribution within each period (record counts):
+    EARLY: Tablet=35, Lames (short thin tablet)=14, Roundel=9, Clay vessel=8, Sealing=5, Stone object=2, Label=2, Nodule=2
+    LATE: Nodule=880, Tablet=311, Roundel=126, Stone vessel=48, Clay vessel=8, Metal object=8, Sealing=4, Graffito=2
+  Register distribution (record counts):
+    EARLY: ADMIN=61, CULT=10, SEAL=7
+    LATE: SEAL=884, ADMIN=438, CULT=67
+
+  >> EARLY is overwhelmingly TABLETS; LATE adds a huge HT NODULE corpus.
+     A naive early/late contrast would partly re-measure the tablet-vs-
+     nodule genre split.  We therefore run a TABLET-ONLY control below.
+
+  TABLET-only ADMIN subset:  EARLY=49  LATE=311
+  LATE-tablet by site: Haghia Triada=207, Khania=104
+  >> TRANSPARENCY: Zakros contributes 0 ADMIN tablets (its corpus is
+     nodules/roundels/vessels, not tablets). So the TABLET-controlled
+     EARLY-vs-LATE contrast is effectively (Phaistos+Petras) vs (HT+Khania).
+     This means the contrast is doubly confounded: time AND the specific
+     two late sites. We lean on Section D to disentangle place from time.
+
+==============================================================================
+SECTION A -- INVENTORY DRIFT (type/token, hapax, early/late-only types)
+==============================================================================
+
+Tokens here = SYLLABIC word-tokens (names/lexemes), excluding logograms,
+numerals, fractions, dividers.  Subscripts normalised (RA2==RA₂).
+
+  group             recs   tokens   types     TTR  hapax   hapax%
+  EARLY               78       84      69   0.821     59     85.5
+  LATE              1389     1678     552   0.329    402     72.8
+  EARLY-tablet        49       64      55   0.859     46     83.6
+  LATE-tablet        311      854     438   0.513    316     72.1
+
+  NOTE: TTR and hapax% are sample-size dependent (smaller corpus -> higher
+  TTR). EARLY has far fewer tokens, so a higher raw TTR is EXPECTED and is
+  NOT evidence of drift. We therefore RAREFY: subsample the larger group
+  to the smaller group's token count and report mean TTR/hapax over draws.
+
+  RAREFIED to N=84 tokens (EARLY size):
+    EARLY          types=  69  TTR=0.821  hapax-frac=0.855
+    LATE           types=  52.8  TTR=0.628  hapax-frac=0.815   (mean over 400 subsamples)
+
+  RAREFIED to N=64 tokens (EARLY-tablet size):
+    EARLY-tablet   types=  55  TTR=0.859  hapax-frac=0.836
+    LATE-tablet    types=  55.0  TTR=0.860  hapax-frac=0.883   (mean over 400 subsamples)
+
+  Word-type overlap EARLY vs LATE:  Jaccard=0.033
+    shared types        = 20
+    EARLY-only types     = 49  (of 69 early types)
+    LATE-only types      = 532  (of 552 late types)
+    NOTE: low Jaccard is the DEFAULT for sparse name-heavy corpora with
+    little token overlap (R444: ~80% of LinA types are names/hapax). Most
+    'early-only' types are simply EARLY hapax that never had a chance to
+    recur. Diagnostic value is low; we report it, we don't over-read it.
+
+    Top shared types (attested both periods), by combined freq:
+      SI(E2/L109), RO(E1/L94), TE(E4/L47), KU-RO(E1/L36), TA(E2/L24), A(E4/L14), PA(E2/L13), TU(E1/L10), NA(E2/L6), KU-PA3-NU(E1/L7), TI(E3/L4), RU(E1/L6), NE(E1/L6), MA-DI(E1/L5), JA(E1/L3), A-RI(E2/L1), QI(E1/L1), TE-RI(E1/L1), A-MI(E1/L1), PA-RA(E1/L1)
+
+==============================================================================
+SECTION B -- STRUCTURE DRIFT (openers, closers, KU-RO, dividers, support)
+==============================================================================
+
+B1. KU-RO ('total') USAGE -- per ADMIN-TABLET (support-controlled)
+
+  EARLY-tablet   tablets=  49  with-KU-RO=  1 (  2.0%)  KU-RO occ=   1  final/grand-total=1 (100% of occ)
+  LATE-tablet    tablets= 311  with-KU-RO= 32 ( 10.3%)  KU-RO occ=  35  final/grand-total=20 (57% of occ)
+  EARLY-LATE KU-RO-presence rate diff = -8.2 pp  z=-1.86  p=0.0629  Cohen-h=-0.37
+  PERMUTATION null (tablet labels shuffled, 10000x): obs=-8.2pp  perm-mean=-0.09pp  perm-sd=4.37pp  p_perm=0.0996
+
+B2. OPENER tokens (first lexical unit) -- ADMIN tablets
+
+  EARLY-tablet openers (n=43): TE(2), U-KA-RE-A-SE-SI-NA(1), RU-PI-*305-MI(1), GRA-TI-E(1), OLE-*307(1), DI-RA-DI-NA(1), NA(1), A-SE-TU-*21F(1), *556(1), ]MI+JA(1)
+  LATE-tablet  openers (n=288): CYP(11), NI(9), A-DU(7), GRA(6), SI(5), KA-PA(4), KU-RO(4), A-KA-RU(3), MA(3), *21F-TU-NE(3)
+  opener-distribution chi2=3.18 dof=2 p=0.2041 (pooled small cells); J(opener-types)=0.030
+
+B3. CLOSER tokens (final lexical unit) -- ADMIN tablets
+
+  EARLY-tablet closers (n=43): NI(2), GRA+PA(1), TO-*49-RE(1), GRA-TI-E(1), OLE-*307(1), ≈ ¹⁄6(1), SE-SA-PA3(1), PA(1), SI(1), I-DA-PA3-I-SA-RI(1)
+  LATE-tablet  closers (n=288): NI(21), CYP(14), KU-RO(13), VIN(9), GRA(6), A(6), KI(5), OLE(5), KI-RO(4), KU(4)
+  closer-distribution chi2=5.24 dof=4 p=0.2639; J(closer-types)=0.041
+  closer is a TOTAL-marker (KU-RO/KI-RO/PO-TO-KU-RO): EARLY 0/43=0%  LATE 19/288=7%
+
+B4. WORD-DIVIDER (𐄁) density -- per ADMIN tablet
+
+  Density = #dividers / (#word-tokens + #dividers) within a tablet,
+  i.e. how often scribes wrote an explicit divider vs juxtaposition.
+  EARLY-tablet: total dividers=7 words=64  dividers/word=0.109  mean per-tablet density=0.058 (n=26)
+  LATE-tablet : total dividers=265 words=854  dividers/word=0.310  mean per-tablet density=0.191 (n=241)
+  KS on per-tablet divider density: D=0.808 p=<1e-12
+  corpus-level divider-share two-prop: diff=-13.8pp z=-2.69 p=0.0072
+
+  WITHIN-LATE control (is divider density TIME or PLACE?): HT vs Khania tablets
+    HT-tablet    : dividers/word=0.316  mean density=0.213 (n=178)
+    Khania-tablet: dividers/word=0.278  mean density=0.127 (n=63)
+    KS HT vs Khania divider density: D=0.393 p=6.29e-07
+    >> If HT and Khania (both LATE) already differ strongly, divider density
+       is partly a SITE/scribal convention, weakening the diachronic reading.
+
+==============================================================================
+SECTION C -- COMMODITY-MIX DRIFT (logogram frequencies, early -> late)
+==============================================================================
+
+Commodity = LOGO tokens canonicalised to base class (GRA+PA->GRA, CYP+D->CYP,
+VIR+[?]->VIR, NI->FIC).  *NNN unidentified logograms excluded. We compare on
+ADMIN tablets (support-controlled) AND on the full period for completeness.
+
+  --- ADMIN-TABLET: EARLY 16 commodity-tokens, LATE 438 ---
+  commodity   E count     E %  L count     L %  L/E ratio
+  OLE               1    6.2%      106   24.2%       3.87
+  GRA               3   18.8%       87   19.9%       1.06
+  CYP               1    6.2%       81   18.5%       2.96
+  FIC               2   12.5%       66   15.1%       1.21
+  VIR               4   25.0%       40    9.1%       0.37
+  VIN               1    6.2%       38    8.7%       1.39
+  OLIV              0    0.0%       17    3.9%  late-only
+  CAP               2   12.5%        1    0.2%       0.02
+  TELA              0    0.0%        2    0.5%  late-only
+  HIDE              2   12.5%        0    0.0%       0.00
+  ASYMPTOTIC chi2=19.78 dof=6 p=0.0030 (2x10 pooled to expected>=1)
+  >>> WARNING: with EARLY N=16 commodity tokens this asymptotic p is
+      UNTRUSTWORTHY. The 'early-heavy' commodities are SINGLE-DOCUMENT
+      artifacts: CAP (both tokens = one goat-ledger tablet PH(?)31a),
+      HIDE (two single-token Lames fragments PH13a/PH15b). See the
+      token-level permutation null below for the honest test.
+
+  --- FULL-PERIOD: EARLY 22 commodity-tokens, LATE 484 ---
+  commodity   E count     E %  L count     L %  L/E ratio
+  OLE               2    9.1%      107   22.1%       2.43
+  GRA               3   13.6%       99   20.5%       1.50
+  CYP               1    4.5%       85   17.6%       3.86
+  FIC               2    9.1%       69   14.3%       1.57
+  VIN               5   22.7%       48    9.9%       0.44
+  VIR               4   18.2%       49   10.1%       0.56
+  OLIV              0    0.0%       22    4.5%  late-only
+  CAP               2    9.1%        3    0.6%       0.07
+  HIDE              3   13.6%        0    0.0%       0.00
+  TELA              0    0.0%        2    0.4%  late-only
+  ASYMPTOTIC chi2=19.03 dof=6 p=0.0041 (2x10 pooled to expected>=1)
+
+  HONEST PERMUTATION NULL on the commodity-mix chi2 statistic itself
+  (ADMIN tablets; EARLY/LATE labels shuffled at the tablet level). The
+  asymptotic chi2 above is invalid at this N; this resampled p is valid.
+    obs chi2=19.78  perm-mean=12.28  perm-sd=8.61  p_perm=0.1587
+    (sanity: perm-sd>0 => non-degenerate: OK)
+
+  PERMUTATION null on GRA-share-of-commodities (ADMIN tablets, labels shuffled):
+    obs(GRA-share E-L)=-1.1pp  perm-mean=+0.14pp  perm-sd=9.69pp  p_perm=0.9110
+    (sanity: perm-sd>0 => null non-degenerate: OK)
+
+==============================================================================
+SECTION D -- IS IT TIME OR PLACE?  Within-LATE site heterogeneity yardstick
+==============================================================================
+
+If late sites differ from EACH OTHER as much as EARLY differs from LATE,
+the 'diachronic' signal is really geographic. We compare commodity-mix
+chi2 / Jaccard for (a) EARLY vs LATE, (b) HT vs ZA, (c) HT vs KH, (d) ZA vs KH.
+(ADMIN tablets only.)
+
+  pair                   n1/n2  comm-chi2  dof         p  J(comm)  J(opener)  J(closer)
+  EARLY vs LATE         49/311      19.78    6    0.0030    0.700      0.030      0.041
+  HT vs ZA               207/0       0.00    0    1.0000    0.000      0.000      0.000
+  HT vs KH             207/104     147.92    7    <1e-12    0.667      0.081      0.117
+  ZA vs KH               0/104       0.00    0    1.0000    0.000      0.000      0.000
+
+  Per-site commodity profile (ADMIN tablets, % of commodity tokens):
+    HT             (n_comm= 311): OLE=31%, GRA=24%, FIC=13%, VIR=10%, VIN=10%, OLIV=5%
+    ZA             (n_comm=   0): (none)
+    KH             (n_comm= 127): CYP=51%, FIC=20%, GRA=9%, OLE=8%, VIR=7%, VIN=6%
+    EARLY(PH+PE)   (n_comm=  16): VIR=25%, GRA=19%, FIC=12%, HIDE=12%, CAP=12%, OLE=6%
+
+  >>> KEY RESULT: HT-vs-Khania commodity chi2 = 147.9, which is FAR LARGER
+      than the EARLY-vs-LATE chi2 = 19.8. Two contemporary LATE sites differ
+      in commodity-mix MORE than early differs from late. This is consistent
+      with the known SITE SPECIALISATION (R457: Khania=aromatic/CYP hub 51%,
+      HT=oil/grain staple) -- i.e. the commodity signal is dominated by PLACE
+      (regional economic role), not by TIME. A diachronic commodity trend
+      cannot be isolated from the place effect with this corpus.
+
+==============================================================================
+SECTION E -- DRIFT vs STABILITY SCORECARD (tablet-controlled where possible)
+==============================================================================
+
+  Axis                          | verdict       | key number
+  ------------------------------+---------------+---------------------------
+  Verdicts use the VALID test for each row (permutation where the
+  asymptotic chi2 is invalid at small N). 'survives place test?' asks
+  whether the EARLY-vs-LATE effect exceeds the within-LATE (HT-vs-KH) effect.
+
+  A. commodity-mix (tablet)     | FLAT/null     | perm p=0.1587 (asymp chi2=19.8 p=0.0030 INVALID at N=16)
+     -> survives place test?    | NO            | HT-vs-KH chi2=148 >> EARLY-vs-LATE chi2=20
+  B. opener vocab (tablet)      | FLAT/null     | chi2=3.2 dof=2 p=0.2041
+  B. closer vocab (tablet)      | FLAT/null     | chi2=5.2 dof=4 p=0.2639
+  B. KU-RO presence rate (tab)  | FLAT/null     | rate 2.0% E vs 10.3% L, perm p~0.10 (NS)
+  B. divider density (tablet)   | DRIFT         | KS D=0.808 p=<1e-12
+     -> survives place test?    | PARTLY        | HT-vs-KH KS D=0.393 p=6.29e-07 (late sites also differ)
+
+  READING:
+   * COMMODITY mix:  the asymptotic chi2 'DRIFT' is a STATISTICAL ARTIFACT
+     of N=16 early commodity tokens (CAP/HIDE = 2-3 single Phaistos docs).
+     The honest permutation null is NON-significant; and two contemporary
+     late sites differ MORE than early-vs-late. Commodity 'drift' = PLACE +
+     small-sample noise, NOT a diachronic trend.  ==> NULL (corpus too thin).
+   * OPENER / CLOSER vocabulary:  genuinely FLAT (no significant shift). The
+     closer slot is a commodity/total coda in BOTH periods (NI/GRA/KU-RO);
+     the admin closing grammar is stable early->late. ROBUST NULL.
+   * KU-RO total-marker:  present in both periods (the one early KU-RO,
+     PH(?)31a, is a genuine grand-total). Rate looks higher late (10% vs 2%)
+     but permutation p~0.10 (NS) and the early tablet sample is tiny. The
+     TOTALING CONVENTION ITSELF IS ATTESTED EARLY (MM) -> a TIER-1 structural
+     continuity: accounting with explicit totals predates the LM IB bulk.
+   * WORD-DIVIDER density:  the ONE axis with a strong, resampled signal
+     (early ~0.11 dividers/word vs late ~0.31; KS p<1e-12). Verified REAL,
+     not a parser artifact: the raw glyph-field (transcription) shows the
+     same ~3x gap (divider/glyph 0.030 early vs 0.092 late), and dividers
+     are standalone tokens (0 embedded) in both. Early Phaistos/Petras
+     tablets separate entries mostly by line-break+numeral; explicit 𐄁
+     word-dividers become common in the LM IB HT bulk. BUT HT and Khania
+     (both LATE) ALSO differ (KS p~1e-6), so this is partly scribal/regional
+     habit. Flag as SUGGESTIVE diachronic increase in divider use, not a
+     clean law -- the cleanest single early->late structural change found.
+
+  Caveats stamped on EVERY row:
+   - EARLY n is small (49 Phaistos+Petras tablets, 64 word-tokens, 16
+     commodity tokens); confidence intervals are wide -- hedge hard.
+   - site=date proxy: Zakros has 0 tablets, so 'LATE tablets' = HT+Khania;
+     EARLY-vs-LATE is confounded with the specific late sites AND with time.
+   - support matched (tablets only) to neutralise the HT-nodule genre; the
+     larger full-period commodity gap in Section C is mostly that genre mix.
+
