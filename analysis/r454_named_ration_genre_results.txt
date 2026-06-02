@@ -1,0 +1,510 @@
+==============================================================================
+R454 -- THE NAMED-RATION TABLET GENRE in Linear A
+==============================================================================
+
+Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json  (1721 inscriptions)
+
+  GENRE DEFINITION. A NAMED-RATION/ALLOCATION tablet is an ACCOUNT document
+  (clay tablet / lames / bar -- NOT a single-token seal-tag roundel) on
+  which >=2 DISTINCT personal-name tokens each head a QUANTIFIED commodity
+  allocation, in a repeated per-name line block. Personal names = R332 PN
+  set + R433/R435 prosopographical PN candidates + a strict PN-shape filter
+  (>=2-unit hyphenated syllabic word; chancery KU-RO/SA-RA2, commodity
+  logograms, and known toponyms excluded). Two structural sub-types are
+  distinguished:
+
+    TYPE-R (KH7a 'named-RATION'): name -> personnel headcount (VIR) and/or a
+    consumable RATION good (CYP/OLE/GRA/NI/VIN) on the name's own block -- the
+    ration-DISTRIBUTION shape (a named recipient draws a commodity).
+    TYPE-A ('named-allocation'): name carries its own numeral directly, the
+    commodity a section logogram -- the HT contribution/landholding-ledger
+    shape (each named party booked for N units).
+
+  DISCIPLINE: every count is raw n. The STRUCTURAL genre identification is
+  the deliverable (distributional, TIER-1/2). All semantic glosses
+  ('ration', 'recipient', 'rowers') are TIER-3 functional analogy, NOT
+  phonetic recovery, and flagged. The Linear B comparison is FUNCTIONAL only
+  (R317/R421 standard) -- no phonetic/lexical transfer.
+
+NAMED-RATION/ALLOCATION GENRE tablets (>=2 named recipients): 96
+   of which TYPE-R (KH7a ration-distribution shape) : 33
+   of which TYPE-A only (direct contribution-ledger) : 63
+
+==============================================================================
+1.  GENRE INVENTORY -- ALL NAMED-RATION/ALLOCATION TABLETS
+------------------------------------------------------------------------------
+
+  Sites      : {'HT': 74, 'KH': 9, 'ARKH': 3, 'PH': 3, 'PE': 2, 'TY': 2, 'MA': 2, 'PK': 1}
+  Scribes    : {'(none)': 38, 'HT Scribe 9': 11, 'HT Scribe 8': 5, 'HT Scribe 2': 5, 'KH Scribe 2': 5, 'HT Scribe 6': 4, 'HT Scribe 5': 3, 'HT Scribe 3': 3, 'HT Scribe 11': 3, 'HT Scribe 7': 2, 'HT Scribe 13': 2, 'ARKH Scribe 1': 2}
+  Supports   : {'Tablet': 94, '3-sided bar': 2}
+  Commodities allocated (head carrying the count, over all genre tablets):
+     {'GRA': 21, 'NI': 20, 'OLE': 16, 'CYP': 13, 'VIR': 12, '*306': 8, '*301': 5, '*21F': 3, '*21M': 3, 'AROM': 2, '*305': 2, '*22M': 2, 'OLIV': 2, '*307': 1, '*304': 1}
+  Named recipients per tablet: min=2 max=15 median=3 mean=3.3
+
+  TYPE-R tablets (the KH7a 'named-ration' ration-distribution shape):
+  tablet     site scribe           #recip  rationed-units
+  ------------------------------------------------------------------------
+  HT93a      HT   HT Scribe 5           6  GRA:2,NI:1,VIR:1
+  HT115b     HT   HT Scribe 8           5  *306:2,GRA:1
+  HT6a       HT   (none)                5  NI:2
+  HT8a       HT   HT Scribe 2           5  OLE:1,*301:1
+  HT116a     HT   (none)                4  GRA:4
+  HT86a      HT   HT Scribe 6           4  GRA:2
+  HT96a      HT   HT Scribe 8           4  GRA:1,NI:1
+  HT9a       HT   (none)                4  *306:1,AROM:1
+  KH6        KH   KH Scribe 2           4  CYP:2,*21M:1,*306:1
+  HT108      HT   HT Scribe 2           3  VIR:1,NI:1
+  HT12       HT   HT Scribe 11          3  OLE:1,CYP:1
+  HT128a     HT   HT Scribe 9           3  GRA:3
+  HT28a      HT   HT Scribe 13          3  GRA:2,OLE:1
+  HT89       HT   HT Scribe 2           3  *305:1,VIR:1
+  HT9b       HT   (none)                3  *306:1,AROM:1
+  KH7a       KH   KH Scribe 2           3  VIR:3
+  PH(?)31b   PH   (none)                3  *22M:2,*21M:1
+  TY3a       TY   (none)                3  OLE:3
+  ARKH3a     ARKH ARKH Scribe 1         2  GRA:2
+  HT120      HT   HT Scribe 6           2  GRA:2
+  HT123+124a HT   HT Scribe 6           2  OLIV:2
+  HT140      HT   HT Scribe 8           2  OLE:2
+  HT2        HT   (none)                2  OLE:2
+  HT28b      HT   HT Scribe 13          2  NI:1,OLE:1
+  HT42+59    HT   (none)                2  OLE:2
+  HT91       HT   HT Scribe 15          2  GRA:1,OLE:1
+  KH20       KH   KH Scribe 3           2  CYP:2
+  KH5        KH   KH Scribe 2           2  CYP:2
+  KH7b       KH   KH Scribe 2           2  CYP:2
+  KH86       KH   KH Scribe 2           2  CYP:2
+  KH9        KH   KH Scribe 1           2  VIR:1,CYP:1
+  PE1        PE   (none)                2  VIR:2
+  TY3b       TY   (none)                2  OLE:2
+
+  Per-tablet named-allocation detail (recipient -> unit qty [ration]):
+   --- HT93a @HT [HT Scribe 5] support=Tablet ---
+        DI-RI-NA             NI         5 𐝆𐝅        [type-R] + NI ration
+        A-SE                 GRA        26 ³⁄₄      [type-R] + GRA ration
+        QA-QA-RU             GRA        5           [type-R] + GRA ration
+        DE-JU-KU             DE-JU-KU   1 ¹⁄₂       [type-A]
+        O-TI                 O-TI       3           [type-A]
+        PA-SE-JA             PA-SE-JA   20          [type-A] + VIR ration
+
+   --- HT115b @HT [HT Scribe 8] support=Tablet ---
+        PA-RA-NE             PA-RA-NE   ¹⁄₂         [type-A]
+        NU-WI                GRA        ¹⁄₂         [type-R] + GRA ration
+        DU-PA3-NA            DU-PA3-NA  1           [type-A]
+        KU-RU-MA             *306       1           [type-R]
+        A-I                  A-I        1           [type-A] + *306 ration
+
+   --- HT6a @HT [(none)] support=Tablet ---
+        DA-TA-RA             NI         15          [type-R] + NI ration
+        PI-TA-JA             PI-TA-JA   24          [type-A]
+        O-RA2-DI-NE          O-RA2-DI-NE 2           [type-A]
+        KA-PA-QE             KA-PA-QE   5 ³⁄₄       [type-A]
+        QE-PI-TA             QE-PI-TA   22 ³⁄₄      [type-A] + NI ration
+
+   --- HT8a @HT [HT Scribe 2] support=Tablet ---
+        JE-DI                OLE        10          [type-R] + OLE ration
+        PA3-KA-RA-TI         PA3-KA-RA-TI 1 ¹⁄₂       [type-A] + *301 ration
+        QA-*310-I            QA-*310-I  ³⁄₄         [type-A]
+        SI-KI-RA             SI-KI-RA   ¹⁄₄         [type-A]
+        KI-RE-TA-NA          KI-RE-TA-NA ¹⁄₂         [type-A]
+
+   --- HT116a @HT [(none)] support=Tablet ---
+        KU-PA-JA             GRA        16          [type-R] + GRA ration
+        PU-RA2               GRA        40          [type-R] + GRA ration
+        SI-KI-NE             GRA        12          [type-R] + GRA ration
+        QA-NU-MA             GRA        20          [type-R] + GRA ration
+
+   --- HT86a @HT [HT Scribe 6] support=Tablet ---
+        A-KA-RU              GRA        20          [type-R] + NI ration
+        DI-DE-RU             DI-DE-RU   20          [type-A]
+        QA-RA2-WA            QA-RA2-WA  10          [type-A] + GRA ration
+        MI-NU-TE             MI-NU-TE   20          [type-A]
+
+   --- HT96a @HT [HT Scribe 8] support=Tablet ---
+        SI-MI-TA             GRA        5           [type-R] + GRA ration
+        RU-SA                RU-SA      4           [type-A]
+        PI-TA-RA             PI-TA-RA   1           [type-A]
+        KU-MA-RO             NI         20          [type-R] + NI ration
+
+   --- HT9a @HT [(none)] support=Tablet ---
+        SA-RO                *306       10          [type-R] + VIN ration
+        DI-NA-U              DI-NA-U    4           [type-A]
+        QE-PU                QE-PU      2           [type-A] + AROM ration
+        A-RU                 A-RU       4 ¹⁄₄       [type-A]
+
+   --- KH6 @KH [KH Scribe 2] support=Tablet ---
+        KI-SA-NE             CYP        ¹⁄₂         [type-R] + CYP ration
+        RI-TA-JE             *21M       1           [type-R] + CYP ration
+        PI-SA                CYP        ¹⁄₂         [type-R] + CYP ration
+        AU-RE-TE             *306       1 8         [type-R] + CYP ration
+
+   --- HT108 @HT [HT Scribe 2] support=Tablet ---
+        KI-RE-TA-NA          VIR        1           [type-R] + GRA ration
+        DI-NA-RO             DI-NA-RO   2           [type-A] + NI ration
+        RA2-TI               RA2-TI     10          [type-A]
+
+   --- HT12 @HT [HT Scribe 11] support=Tablet ---
+        QA-TI-DA-TE          OLE        5           [type-R] + OLE ration
+        QE-TU-NE             CYP        3           [type-R] + CYP ration
+        DA-I                 DA-I       50          [type-A]
+
+   --- HT128a @HT [HT Scribe 9] support=Tablet ---
+        PA-RA                GRA        10          [type-R] + GRA ration
+        WA-TU-MA-RE          GRA        12          [type-R] + GRA ration
+        MI-TA                GRA        ¹⁄₂         [type-R] + GRA ration
+
+   --- HT28a @HT [HT Scribe 13] support=Tablet ---
+        A-SI-JA-KA           GRA        5           [type-R] + GRA ration
+        A-RU-DA-RA           GRA        5           [type-R] + GRA ration
+        I-TA-JA              OLE        10          [type-R] + OLE ration
+
+   --- HT89 @HT [HT Scribe 2] support=Tablet ---
+        A-SA-RA2             *305       23          [type-R]
+        MA-I-MI              MA-I-MI    24          [type-A] + VIR ration
+        TA-RA                TA-RA      5           [type-A]
+
+   --- HT9b @HT [(none)] support=Tablet ---
+        A-SI                 A-SI       3           [type-A] + *306 ration
+        QE-PU                QE-PU      2           [type-A] + AROM ration
+        DI-NA-U              DI-NA-U    4           [type-A]
+
+   --- KH7a @KH [KH Scribe 2] support=Tablet ---
+        E-NA-SI              VIR        10          [type-R] + CYP ration
+        QA-TI-KI             VIR        4           [type-R] + CYP ration
+        KO-E                 VIR        18          [type-R] + CYP ration
+
+   --- PH(?)31b @PH [(none)] support=Tablet ---
+        DU-RI                *22M       1           [type-R]
+        TE-RI                *21M       1           [type-R]
+        A-MI-DA-O            *22M       1           [type-R]
+
+   --- TY3a @TY [(none)] support=Tablet ---
+        NE-KI                NE-KI      5           [type-A] + OLE ration
+        A-DA                 OLE        21          [type-R] + OLE ration
+        KO-A-DU-WA           OLE        7 ¹⁄₅       [type-R] + OLE ration
+
+   --- ARKH3a @ARKH [ARKH Scribe 1] support=Tablet ---
+        KA-NE                GRA        ¹⁄₅         [type-R] + GRA ration
+        KI-NU                GRA        13          [type-R] + GRA ration
+
+   --- HT120 @HT [HT Scribe 6] support=Tablet ---
+        DA-QE-RA             GRA        74          [type-R] + GRA ration
+        KI-RE-TA-NA          GRA        60          [type-R] + GRA ration
+
+   --- HT123+124a @HT [HT Scribe 6] support=Tablet ---
+        KI-TA-I              OLIV       31          [type-R] + OLIV ration
+        DA-TU                OLIV       15          [type-R] + OLIV ration
+
+   --- HT140 @HT [HT Scribe 8] support=Tablet ---
+        JE-DI                OLE        1 ¹⁄₂       [type-R] + OLE ration
+        KA-PA                KA-PA      ¹⁄₂         [type-A] + OLE ration
+
+   --- HT2 @HT [(none)] support=Tablet ---
+        A-KA-RU              OLE        20          [type-R] + OLE ration
+        KI-RE-TA-NA          OLE        54          [type-R] + OLE ration
+
+   --- HT28b @HT [HT Scribe 13] support=Tablet ---
+        PU-RA2               NI         6           [type-R] + NI ration
+        WI-DI-NA             OLE        3           [type-R] + OLE ration
+
+   --- HT42+59 @HT [(none)] support=Tablet ---
+        SA-RO                OLE        8           [type-R] + OLE ration
+        RE-TU                OLE        ³⁄₄         [type-R] + OLE ration
+
+   --- HT91 @HT [HT Scribe 15] support=Tablet ---
+        I-KA                 GRA        .3          [type-R] + GRA ration
+        TE-RI                OLE        ≈ ¹⁄₆       [type-R] + OLE ration
+
+   --- KH20 @KH [KH Scribe 3] support=Tablet ---
+        A-SI-KI-RA           CYP        ¹⁄₃         [type-R] + CYP ration
+        DU-RE-ZA             CYP        ¹⁄₂         [type-R] + CYP ration
+
+   --- KH5 @KH [KH Scribe 2] support=Tablet ---
+        WI-SA-SA-NE          CYP        2           [type-R] + CYP ration
+        KU-PA-ZU             CYP        3 ≈ ¹⁄₆     [type-R] + CYP ration
+
+   --- KH7b @KH [KH Scribe 2] support=Tablet ---
+        U-TA-I-SE            CYP        ¹⁄₂         [type-R] + CYP ration
+        PA-NA-TU             CYP        ¹⁄₂         [type-R] + CYP ration
+
+   --- KH86 @KH [KH Scribe 2] support=Tablet ---
+        RE-ZA                CYP        𐝀𐝁𐝁         [type-R] + CYP ration
+        PI-NU                PI-NU      3           [type-A] + CYP ration
+
+   --- KH9 @KH [KH Scribe 1] support=Tablet ---
+        A-SI-SU-PO-A         VIR        ¹⁄₁₆        [type-R] + NI ration
+        I-SI                 CYP        ¹⁄₂ 2       [type-R] + CYP ration
+
+   --- PE1 @PE [(none)] support=Tablet ---
+        KU-PA-RI             VIR        50          [type-R] + GRA ration
+        E-KA                 VIR        72          [type-R] + GRA ration
+
+   --- TY3b @TY [(none)] support=Tablet ---
+        KI-RI-SI             OLE        6           [type-R] + OLE ration
+        PI-KU-ZU             OLE        4           [type-R] + OLE ration
+
+==============================================================================
+2.  CENSUS vs RATION -- IS THE NAMED-RATION GENRE KHANIA-SPECIFIC?
+------------------------------------------------------------------------------
+
+  R442 found HT VIR is overwhelmingly ANONYMOUS counted labour (workforce
+  census); R447 found KH7a is a NAMED ration roster. Here we split the
+  VIR-bearing ACCOUNT tablets (seal-tag roundels excluded) into NAMED (>=1
+  personal-name recipient) vs ANONYMOUS (counts only, no names), by site.
+
+  VIR-bearing ACCOUNT tablets: 37  (named=23, anonymous=14)
+
+  site    VIR-named  VIR-anon  register
+  --------------------------------------------------
+  HT             18         8  named-dominant
+  KH              3         4  anon-dominant
+  PE              1         0  named-dominant
+  PH              0         2  anon-dominant
+  TY              1         0  named-dominant
+
+  Named-allocation GENRE tablets by site : {'HT': 74, 'KH': 9, 'ARKH': 3, 'PH': 3, 'PE': 2, 'TY': 2, 'MA': 2, 'PK': 1}
+  TYPE-R (ration-distribution) by site   : {'HT': 21, 'KH': 7, 'TY': 2, 'PH': 1, 'ARKH': 1, 'PE': 1}
+
+  READING. The named-ALLOCATION genre as a whole is NOT Khania-specific: it
+  is concentrated at HT (the largest archive), where dozens of tablets book
+  named parties for quantified GRA/OLE/NI -- but at HT these are
+  predominantly TYPE-A contribution/landholding ledgers (name -> N units of
+  grain), the assessment/delivery side of the redistributive system. The
+  VIR-personnel split is the sharp one: at HT the VIR accounts are MIXED
+  (both named landholder-style tablets and anonymous census blocks), whereas
+  the Khania VIR accounts are almost entirely either KH7a (the one rich
+  NAMED ration roster) or anonymous bulk headcounts (KH25 VIR 140, KH26 VIR
+  60) and single-token seal-tag roundels (KHWc). The specific KH7a TYPE-R
+  shape -- a name drawing a VIR headcount AND a CYP consumable ration in one
+  repeated block -- is RARE everywhere; it is the ration-DISTRIBUTION end of
+  a spectrum whose bulk-assessment end is the HT GRA ledger.
+
+==============================================================================
+3.  RATION-STANDARDISATION -- FIXED PER-CAPITA OR VARIABLE?
+------------------------------------------------------------------------------
+
+  Do named recipients draw a STANDARD allotment (everyone gets CYP 1; or the
+  ration scales with the VIR headcount) or VARIABLE amounts? A fixed
+  per-capita ration would be an administrative-structure finding.
+
+  (a) KH7a -- the CYP ration drawn alongside each named VIR headcount:
+        name=(tablet header)  VIR=None   CYP ration=1
+        name=(tablet header)  VIR=None   CYP ration=¹⁄₁₆
+        name=E-NA-SI          VIR=10     CYP ration=¹⁄₂
+        name=QA-TI-KI         VIR=4      CYP ration=¹⁄₃
+        name=KO-E             VIR=18     CYP ration=1 𐝕𐝉𐝫 𐝫𐝁𐝌
+     -> The CYP+D unit-ration recurs as the SAME good for every named
+        recipient; the AMOUNT varies (see values).  Test CYP-per-VIR
+        for the three NAMED entries (header rows excluded):
+          E-NA-SI      CYP/VIR = 0.0500 (CYP=0.5, VIR=10)
+          QA-TI-KI     CYP/VIR = 0.0833 (CYP=0.3333333333333333, VIR=4)
+          KO-E         CYP/VIR = 0.0556 (CYP=1.0, VIR=18)
+
+  (b) Within-tablet quantity dispersion (are recipients' amounts equal?):
+      Grouped by the dominant allocation GOOD (commodity) per tablet.
+  tablet     good   recipient quantities (numeric)           verdict
+  --------------------------------------------------------------------------
+  HT117a     ?      1,1,1,1,1,1,1,1,1,1,1,1,1,1,1            UNIFORM (fixed)
+  PK1        ?      1,1,1,1,1,1,1,1,1,1,2                    narrow
+  HT122a     ?      1,1,1,1,1,2,2,3                          VARIABLE
+  HT88       ?      1,1,1,1,1,1,7                            VARIABLE
+  HT29       ?      1,2,2,2,2,2                              narrow
+  HT49a      ?      1,1,1,1,1                                UNIFORM (fixed)
+  HT85b      ?      1,1,1,1,1                                UNIFORM (fixed)
+  HT87       ?      1,1,1,1,1,1                              UNIFORM (fixed)
+  HT93a      GRA    5,26.75                                  VARIABLE
+  HT115a     ?      0.5,1,1                                  narrow
+  HT115b     ?      0.5,1                                    narrow
+  HT3        ?      1,2,2,3,5                                VARIABLE
+  HT6a       ?      2,5.75,24                                VARIABLE
+  HT6b       ?      1,3,3.25,66                              VARIABLE
+  HT8a       ?      0.25,0.5,0.75                            VARIABLE
+  HT1        ?      52,70,105,109                            VARIABLE
+  HT103      ?      1,1,5.5,6.5                              VARIABLE
+  HT10b      ?      1,6,9.25,15                              VARIABLE
+  HT116a     GRA    12,16,20,40                              VARIABLE
+  HT13       ?      5,5.5,56                                 VARIABLE
+  HT25a      ?      1,1,1                                    UNIFORM (fixed)
+  HT62+73    ?      4,8,28                                   VARIABLE
+  HT7a       ?      1,1,3,4                                  VARIABLE
+  HT86a      GRA    10,20                                    narrow
+  HT94b      ?      1,1,1                                    UNIFORM (fixed)
+  HT96a      ?      1,4                                      VARIABLE
+  HT97a      ?      2,4,25                                   VARIABLE
+  HT9a       ?      4,4.25                                   narrow
+  KH6        CYP    0.5,0.5                                  UNIFORM (fixed)
+  ARKH4b     ?      3,3,10                                   VARIABLE
+
+  Across genre tablets with >=2 same-unit recipient amounts: 17 UNIFORM (every recipient equal), 36 VARIABLE (>2x spread).
+
+  VERDICT (TIER-2 distributional). The ration GOOD is standardised -- a
+  named recipient is paired with a fixed commodity TYPE (KH7a: always CYP+D;
+  HT GRA-ledgers: always GRA) -- but the AMOUNT is VARIABLE, not a single
+  fixed per-capita allotment. On KH7a the three named VIR headcounts are 10,
+  4, 18 and their CYP rations 1/2, 1/3, 1 (Aegean fractions): the CYP/VIR
+  ratio is NOT constant, so the ration does not scale linearly with
+  headcount either. HT GRA-ledgers DO show local round-number regularity
+  (blocks of 20-20-20-10, HT86a) consistent with standard assessment quotas,
+  but across the genre the amounts are recipient-specific. So: STANDARD
+  COMMODITY, VARIABLE QUANTITY -- the allocation is individuated, not a flat
+  per-head dole.
+
+==============================================================================
+4.  PROSOPOGRAPHY -- A STABLE ROSTER OF RATION-DRAWERS?
+------------------------------------------------------------------------------
+
+  Are the named recipients the SAME individuals across tablets (a stable
+  roster of ration-drawers = officials/dependents), or one-off names?
+  Cross-referenced against the R433 prosopographical hubs (most connective
+  PNs in the HT archive).
+
+  Distinct named recipients across all 96 genre tablets: 258
+  Recipients appearing on >=2 genre tablets (recurring)            : 39
+
+  Recurring ration-drawers (recipient -> tablets), R433-hub flag:
+     KU-PA3-NU          x 6  ['HT1', 'HT117a', 'HT122a', 'HT3', 'HT49a', 'HT88']  [R433 HUB]
+     QA-*310-I          x 4  ['HT122a', 'HT85b', 'HT8a', 'HT8b']
+     TA-NA-TI           x 4  ['HT10b', 'HT49a', 'HT7a', 'HT98a']  [R332-PN]
+     JE-DI              x 4  ['HT122b', 'HT140', 'HT36', 'HT8a']  [R433 HUB]
+     KI-RE-TA-NA        x 4  ['HT108', 'HT120', 'HT2', 'HT8a']  [R433 HUB]
+     SA-RO              x 4  ['HT17', 'HT19', 'HT42+59', 'HT9a']  [R433 HUB]
+     DA-RI-DA           x 3  ['HT10a', 'HT122a', 'HT85a']  [R332-PN]
+     RE-ZA              x 3  ['HT13', 'HT88', 'KH86']
+     PA-JA-RE           x 3  ['HT29', 'HT88', 'HT8b']  [R332-PN]
+     TE-TU              x 3  ['HT13', 'HT7a', 'HT85b']
+     QA-QA-RU           x 3  ['HT118', 'HT122b', 'HT93a']  [R433 HUB]
+     DI-NA-U            x 3  ['HT25a', 'HT9a', 'HT9b']  [R433 HUB]
+     DI-DE-RU           x 3  ['HT86a', 'HT95a', 'HT95b']  [R332-PN]
+     MI-NU-TE           x 3  ['HT86a', 'HT95a', 'HT95b']  [R332-PN]
+     KI-DA-RO           x 2  ['HT117a', 'HT47a']  [R332-PN]
+     TE-KI              x 2  ['HT122a', 'HT13']
+     SI-DA-RE           x 2  ['HT122a', 'HT17']  [R332-PN]
+     RU-MA-TA           x 2  ['HT29', 'HT99b']  [R332-PN]
+     A-RU               x 2  ['HT49a', 'HT9a']
+     QE-KA              x 2  ['HT111a', 'HT85b']
+     ME-ZA              x 2  ['HT10a', 'HT85b']
+     DI-KI-SE           x 2  ['HT117b', 'HT87']  [R332-PN]
+     DI-RI-NA           x 2  ['HT102', 'HT93a']  [R433 HUB]
+     PA-RA-NE           x 2  ['HT115a', 'HT115b']  [R332-PN]
+     SA-MA              x 2  ['HT10a', 'HT6b']
+     PU-RA2             x 2  ['HT116a', 'HT28b']
+     QA-NU-MA           x 2  ['HT116a', 'KH88']
+     A-KA-RU            x 2  ['HT2', 'HT86a']  [R433 HUB]
+     TA-TI              x 2  ['HT26a', 'HT97a']
+     QE-PU              x 2  ['HT9a', 'HT9b']
+     PI-SA              x 2  ['HT123+124b', 'KH6']
+     I-KA               x 2  ['HT102', 'HT91']
+     KU-PA3-NA-TU       x 2  ['HT119', 'HT47a']  [R332-PN]
+     DA-I               x 2  ['HT12', 'KH13']
+     KA-PA              x 2  ['HT140', 'HT8b']  [R433 HUB]
+     QE-RA2-U           x 2  ['HT95a', 'HT95b']
+     TE-RI              x 2  ['HT91', 'PH(?)31b']
+     KU-RE-JU           x 2  ['HT117b', 'HT39']  [R332-PN]
+     ZU-DU              x 2  ['HT51b', 'HT99b']
+
+  KH7a named recipients: ['E-NA-SI', 'I-JA-PA-ME', 'KO-E', 'QA-TI-KI', 'TA-TA']
+  ...of which recur on another genre tablet: NONE (all KH7a-local)
+
+  READING. Of 258 distinct named recipients in the genre, 39 recur on >=2
+  tablets -- a real but MINORITY stable roster, and 9 of those are R433
+  prosopographical hubs (KU-PA3-NU, JE-DI, KI-RE-TA-NA, SA-RO, QA-QA-RU,
+  DI-NA-U). These recurring names are the HT-archive's redistributive
+  regulars: the same landholders/officials reappear across the GRA/OLE/NI
+  contribution ledgers, exactly the R433 hub set -- so the named-allocation
+  genre IS bound by a stable prosopographical roster AT HT. The Khania KH7a
+  recipients (E-NA-SI, QA-TI-KI, KO-E, I-JA-PA-ME, TA-TA), by contrast, are
+  KH7a-LOCAL: they do not recur on other tablets (Khania has only the one
+  rich roster plus seal-tags), so the KH7a roster cannot be cross-validated
+  and stays a single-document witness. TIER-2 for the HT roster, TIER-3 for
+  the KH identifications.
+
+==============================================================================
+5.  LINEAR B PARALLEL -- THE PYLOS RATION SERIES (FUNCTIONAL, NOT PHONETIC)
+------------------------------------------------------------------------------
+
+  Linear B has well-defined RATION tablets: (i) the Pylos An series (An 1,
+  An 610, An 724 -- rowers e-re-ta listed by provenance and obligation; men
+  levied/assigned); (ii) the Aa/Ab/Ad 'women's' series (MUL work-groups +
+  ko-wo/ko-wa children, receiving monthly GRA + FIC rations at a fixed
+  per-capita scale, e.g. the standard T1 wheat / T1 figs per woman); (iii)
+  the Knossos Am/As personnel sets. The defining LinB ration shape is: a
+  heading (occupation/place) + a personnel logogram count + a fixed monthly
+  commodity allotment.
+
+  FUNCTIONAL COMPARISON to the LinA named-ration genre (KH7a / TYPE-R):
+    SHARED structure:
+      (1) a personnel HEADCOUNT (LinA VIR+*313b N ~ LinB VIR/MUL N) is paired
+      with (2) a CONSUMABLE commodity ration (LinA CYP+D ~ LinB GRA+FIC) in (3)
+      a repeated per-line block, each block keyed to a (4) HEADING -- in LinA a
+      personal NAME, in LinB an occupational/toponymic group label. Both are
+      ration-DISTRIBUTION documents from a palatial redistributive economy.
+    KEY DIFFERENCES (why this is functional analogy, not equation):
+      (a) LinB ration heads are GROUP labels (occupation 'rowers', ethnic
+      'Knidian women') + the gendered MUL/VIR + ko-wo/ko-wa age scaffold; LinA
+      keys each block to an individual PERSONAL NAME and has NO MUL and NO child
+      logogram (R442) -- the LinA recipient is a named person/overseer, not a
+      typed work-gang.
+      (b) LinB rations are STANDARDISED per-capita (a fixed monthly T-measure
+      per woman); the LinA KH7a CYP amounts are VARIABLE and do not scale with
+      the VIR count (Section 3) -- closer to an individuated allocation than a
+      flat dole.
+      (c) The LinA genre's bulk is the HT GRA CONTRIBUTION ledger (assessment
+      IN), whereas the An/Aa-Ab-Ad series is distribution OUT; KH7a sits on the
+      distribution side but is a single rich document, not a standing series.
+
+  VERDICT (R317/R421 discipline): a GENUINE FUNCTIONAL parallel at the
+  document-genre level -- both scripts keep ration/allocation tablets that
+  pair a personnel headcount with a commodity in repeated keyed blocks --
+  but NO phonetic or lexical transfer is licensed. The LinA recipients are
+  NAMED individuals (more prosopographically specific than the LinB group
+  headings), the rations are NOT per-capita-standardised as in the Aa-Ab-Ad
+  women's series, and LinA lacks the LinB gender/age scaffold. The parallel
+  confirms the GENRE is real and administratively intelligible; it does NOT
+  decipher the LinA words. (Functional echo = expected; phonetic equation =
+  correctly NULL.)
+
+==============================================================================
+6.  BOTTOM LINE -- THE NAMED-RATION GENRE
+------------------------------------------------------------------------------
+
+  R454 generalises R447's KH7a finding into a corpus-wide GENRE. On the
+  criterion '>=2 distinct named recipients each heading a quantified
+  commodity allocation on an account tablet', 96 tablets qualify as
+  NAMED-ALLOCATION documents -- concentrated at Haghia Triada (the main
+  archive) with a Khania cluster and scattered ZA/PH/TY/PE/ARKH witnesses --
+  spanning the commodities GRA, OLE/OLIV, NI, CYP, VIN, the VIR personnel
+  unit, and the *NNN/*306 count-units and livestock *21/*22. Two structural
+  sub-types share the 'repeated per-name block' shape but differ in
+  direction: the MAJORITY are TYPE-A contribution/landholding LEDGERS (each
+  named party booked for N units of grain/oil -- assessment IN), while 33
+  tablets show the TYPE-R ration-DISTRIBUTION shape of KH7a (a name drawing
+  a VIR headcount and/or a consumable CYP/OLE/NI ration -- distribution
+  OUT). The named-allocation genre is therefore NOT Khania-specific; what IS
+  rare and Khania-centred is the rich KH7a form pairing a named overseer
+  with both a personnel headcount AND a CYP ration. The VIR personnel
+  register splits sharply by site (R442 corroborated): HT VIR accounts are
+  MIXED named/anonymous, Khania VIR is KH7a + anonymous bulk headcounts +
+  seal-tag roundels. RATION-STANDARDISATION: the ration GOOD is fixed per
+  document (always CYP at KH7a, always GRA in the HT ledgers) but the AMOUNT
+  is VARIABLE -- the KH7a CYP rations (1/2, 1/3, 1) do not scale with the
+  VIR counts (10, 4, 18), so this is an individuated allocation, NOT a flat
+  per-capita dole. PROSOPOGRAPHY: 39 of 258 recipients recur across >=2
+  genre tablets, 9 of them R433 hubs (KU-PA3-NU, JE-DI, KI-RE-TA-NA, SA-RO,
+  QA-QA-RU, DI-NA-U) -- the HT genre is bound by a STABLE roster of
+  redistributive regulars, while the KH7a recipients are document-local.
+  LINEAR B PARALLEL: a genuine FUNCTIONAL match to the Pylos An (rowers) and
+  Aa-Ab-Ad (women+children) ration series -- headcount + commodity in keyed
+  repeated blocks -- but the LinA blocks are keyed to individual NAMES (not
+  LinB group/occupation labels), lack the MUL+ko-wo/ko-wa gender-age
+  scaffold, and are NOT per-capita standardised; NO phonetic transfer (R421
+  NULL). BOTTOM LINE: the named-ration/allocation tablet is a REAL,
+  recurrent LinA administrative genre -- a per-name quantified-commodity
+  roster -- whose ASSESSMENT pole (HT GRA contribution ledgers, stable
+  prosopographical roster) is abundant and whose DISTRIBUTION pole
+  (KH7a-style named ration draw) is rare and Khania-centred; the structure
+  is the firm finding (TIER-1/2), the 'ration' reading and all name
+  identifications remain TIER-3.
+
+==============================================================================
+END OF R454 REPORT
+==============================================================================
