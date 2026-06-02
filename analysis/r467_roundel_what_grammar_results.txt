@@ -1,0 +1,224 @@
+==============================================================================
+R467 — THE ROUNDEL WHAT-GRAMMAR  (mirror of R464 nodule WHO-grammar)
+==============================================================================
+Corpus: E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json
+Total inscriptions: 1721
+
+------------------------------------------------------------------------------
+1. ROUNDEL SUB-CORPUS SELECTION (support type == 'Roundel')
+------------------------------------------------------------------------------
+Support-type vocabulary (full census):
+   Nodule                         886  <== NODULE
+   Tablet                         393
+   Roundel                        151  <== ROUNDEL
+   Stone vessel                   107
+   Clay vessel                     74
+   Metal object                    23
+   Stone object                    19
+   Lames (short thin tablet)       18
+   Sealing                         12
+   Inked inscription                9
+   Architecture                     6
+   3-sided bar                      5
+   4-sided bar                      5
+   Graffito                         3
+   Label                            3
+   ivory object                     3
+   clay vessel                      2
+   Loom weight                      1
+   Triton                           1
+
+N(roundels) = 151   N(nodules) = 886   N(tablets) = 393   N(sealings) = 12
+HONESTY: roundels are a SMALL corpus (151). All rates below are hedged accordingly.
+
+Roundels by SITE:
+   Khania                101  (67%)
+   Haghia Triada          24  (16%)
+   Knossos                 8  (5%)
+   Phaistos                8  (5%)
+   Gournia                 3  (2%)
+   Malia                   2  (1%)
+   Kea                     1  (1%)
+   Petras                  1  (1%)
+   Pyrgos                  1  (1%)
+   Tylissos                1  (1%)
+   Zakros                  1  (1%)
+  -> Khania dominates (the classic roundel locus) but roundels occur at 11 sites.
+
+------------------------------------------------------------------------------
+2. INTERNAL GRAMMAR OF A ROUNDEL
+------------------------------------------------------------------------------
+Token-count distribution (content tokens, dividers stripped):
+   0 content-token(s):    9 roundels  (6%)
+   1 content-token(s):  114 roundels  (75%)
+   2 content-token(s):   25 roundels  (17%)
+   3 content-token(s):    3 roundels  (2%)
+
+Mean content tokens / roundel : 1.15
+Median content tokens         : 1
+Sole-token rate               : 75.5%   (a roundel typically carries ONE token)
+Commodity-logogram present    : 13.2%  (strict GORILA lexicon)
+Any logogram/sign present     : 93.4%  (broad: caps/*NNN, no syllabic word)
+Numeral present               : 4.6%
+Multi-sign word (PN) present  : 23.8%
+  sole token IS a commodity   : 7.9%
+  sole token IS a PN/word     : 9.9%
+
+WHAT a roundel carries (distinct sole-token inventory, top 25):
+   '*411-VS'         15   [*NNN-sign]
+   '*164'            13   [*NNN-sign]
+   'O'               11   [single-sign]
+   '*301+*311'        9   [*NNN-sign]
+   '*86+*188'         8   [*NNN-sign]
+   'VIR+KA'           5   [COMMODITY]
+   '*409-VS'          4   [*NNN-sign]
+   '*408-VS'          4   [*NNN-sign]
+   '*322'             3   [*NNN-sign]
+   'VIR+[?]'          2   [COMMODITY]
+   '*417-VS'          2   [*NNN-sign]
+   '*805-MI'          2   [*NNN-sign]
+   '*337+*188'        2   [*NNN-sign]
+   'MI+*301'          2   [single-sign]
+   '*516'             2   [*NNN-sign]
+   '*338'             2   [*NNN-sign]
+   'QI'               2   [single-sign]
+   'PA-SE-JA'         1   [PN/word]
+   'KA-RE-RO'         1   [PN/word]
+   'WA-DI-NI'         1   [PN/word]
+   '*333-DI-NA-SU-KA'   1   [*NNN-sign]
+   'ZU-DI-RA'         1   [PN/word]
+   '*188'             1   [*NNN-sign]
+   '¹⁄₅'              1   [single-sign]
+   'KA-NA-NI-TI'      1   [PN/word]
+
+------------------------------------------------------------------------------
+3. ROUNDEL vs NODULE CONTRAST (same features) + TABLET reference
+------------------------------------------------------------------------------
+Feature                                  ROUNDEL    NODULE    TABLET
+Commodity-logogram present (strict)        13.2%      0.1%     47.1%
+Any logogram/sign present (broad)          93.4%     98.8%     91.9%
+Numeral present                             4.6%      0.8%     77.1%
+Multi-sign word / PN present               23.8%      3.7%     63.9%
+Sole-token (single token) rate             75.5%     98.3%     13.5%
+Mean content tokens                         1.15      1.00      8.66
+
+Roundel-vs-Nodule: effect size (Cohen's h) + permutation null
+(H0: support-type label is uninformative for the feature; 20k label permutations)
+Feature                                    R%     N%       h      perm p
+Commodity-logogram present              13.2    0.1    0.68     0.00005  ***
+Any logogram/sign present               93.4   98.8   -0.30     0.00010  ***
+Numeral present                          4.6    0.8    0.26     0.00130  **
+Multi-sign word / PN present            23.8    3.7    0.63     0.00005  ***
+Sole-token rate                         75.5   98.3   -0.77     0.00005  ***
+
+Reading: Cohen's h ~0.2 small, ~0.5 medium, ~0.8 large.
+The contrast is asymmetric: NODULES carry a PN/word at very high rate (WHO),
+ROUNDELS lean to bare logograms/object-class signs (WHAT). CRUCIAL CORRECTION:
+NUMERALS are NOT a roundel feature in the text -- they live on TABLETS. A
+roundel's quantity is the count of SEAL IMPRESSIONS on the rim (physical, not
+transliterated), so 'commodity + written quantity' does NOT describe roundels.
+
+------------------------------------------------------------------------------
+4. ROUNDEL SUB-STRUCTURE: do roundels cluster by SITE and by COMMODITY?
+------------------------------------------------------------------------------
+
+[KHANIA roundels]  N=101
+   sole-token rate       94.1%
+   commodity present      9.9%
+   any logogram/sign     95.0%
+   PN/word present        5.9%
+   numeral present        0.0%
+   mean content tokens  0.96
+
+[HAGHIA TRIADA roundels]  N=24
+   sole-token rate       29.2%
+   commodity present     20.8%
+   any logogram/sign     91.7%
+   PN/word present       75.0%
+   numeral present        8.3%
+   mean content tokens  1.58
+
+[OTHER-site roundels]  N=26
+   sole-token rate       46.2%
+   commodity present     19.2%
+   any logogram/sign     88.5%
+   PN/word present       46.2%
+   numeral present       19.2%
+   mean content tokens  1.46
+
+KEY SUB-STRUCTURE FINDING: roundels are NOT homogeneous across sites.
+Khania roundels are bare object/commodity-class signs (the *4NN-VS series,
+VIR+KA, *164, *322, O, GAL...) -- the WHAT. HT (Wc) roundels instead carry
+PN-like syllabic words (PA-SE-JA, TA-NI-KA, ZU-DI-RA) -- more WHO-like, i.e.
+the HT roundel behaves more like an HT nodule than like a Khania roundel.
+
+Khania roundel sole-token inventory (the WHAT vocabulary):
+   '*411-VS'       15  [*NNN-sign]
+   '*164'          13  [*NNN-sign]
+   'O'             11  [single-sign]
+   '*301+*311'      9  [*NNN-sign]
+   '*86+*188'       8  [*NNN-sign]
+   'VIR+KA'         5  [COMMODITY]
+   '*409-VS'        4  [*NNN-sign]
+   '*408-VS'        4  [*NNN-sign]
+   '*322'           3  [*NNN-sign]
+   '*417-VS'        2  [*NNN-sign]
+   '*805-MI'        2  [*NNN-sign]
+   '*337+*188'      2  [*NNN-sign]
+   'MI+*301'        2  [single-sign]
+   '*516'           2  [*NNN-sign]
+   '*338'           2  [*NNN-sign]
+   'VIR+[?]'        1  [COMMODITY]
+   'KA-NA-NI-TI'    1  [PN/word]
+   'GAL'            1  [COMMODITY]
+   'CAP'            1  [COMMODITY]
+   '*805-*351'      1  [*NNN-sign]
+   '*23M'           1  [*NNN-sign]
+   "*86+'*188'"     1  [*NNN-sign]
+   'VIR+[?]-*352-JA'   1  [COMMODITY]
+   'QI'             1  [single-sign]
+   '*810-PI-KA'     1  [*NNN-sign]
+   'WA'             1  [single-sign]
+
+------------------------------------------------------------------------------
+5. ROUNDEL FORMULA / SLOT ORDER
+------------------------------------------------------------------------------
+Slot-class SEQUENCES across roundels (content tokens only):
+   STAR                           68  (45%)
+   SIGN                           19  (13%)
+   WORD                           15  (10%)
+   COMM                           11  (7%)
+   WORD SIGN                       5  (3%)
+   WORD WORD                       5  (3%)
+   WORD STAR                       5  (3%)
+   WORD COMM                       2  (1%)
+   STAR NUM                        2  (1%)
+   WORD NUM                        1  (1%)
+   WORD WORD COMM                  1  (1%)
+   SIGN COMM                       1  (1%)
+   SIGN NUM                        1  (1%)
+   NUM                             1  (1%)
+   COMM STAR                       1  (1%)
+   SIGN SIGN                       1  (1%)
+   WORD COMM NUM                   1  (1%)
+   COMM NUM NUM                    1  (1%)
+   SIGN WORD                       1  (1%)
+
+There is NO 'COMMODITY NUM MARK' formula. The dominant pattern is a SINGLE slot
+(one WORD, one COMM/STAR/SIGN). Multi-token roundels are rare and heterogeneous
+(typically WORD+WORD or WORD+SIGN), not commodity+quantity. So the roundel
+'grammar' is essentially a ONE-SLOT label, whose filler is the transaction
+referent; the quantity is off-text (rim seal impressions).
+
+==============================================================================
+SUMMARY TABLE (for quoting)
+==============================================================================
+                             ROUNDEL    NODULE    TABLET
+N                                151       886       393
+sole-token %                   75.5%     98.3%     13.5%
+commodity %                    13.2%      0.1%     47.1%
+any-logogram %                 93.4%     98.8%     91.9%
+PN/word %                      23.8%      3.7%     63.9%
+numeral %                       4.6%      0.8%     77.1%
+mean tokens                     1.15      1.00      8.66
+==============================================================================
