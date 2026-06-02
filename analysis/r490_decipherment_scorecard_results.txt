@@ -1,0 +1,300 @@
+==============================================================================
+R490 -- THE LINEAR A CORPUS-COVERAGE DECIPHERMENT SCORECARD
+==============================================================================
+
+  ONE audited metric of how much of Linear A this program can ACCOUNT FOR,
+  partitioned into three honest tiers at four granularities. Every unit (sign
+  / word-type / running token / document) is sorted into exactly one tier by a
+  DOCUMENTED rule. Tier order is READ > FUNCTION > OPAQUE (no
+  double-counting).
+
+  TIER (A) READ              = a defensible PHONETIC and/or SEMANTIC value
+                               (KU-RO='total'; GRA/OLE/VIN/NI/CYP commodity
+                               logograms; secure toponyms PA-I-TO etc.;
+                               the divine title JA-SA-SA-RA-ME).
+  TIER (B) FUNCTION-ASSIGNED = an administrative ROLE / SLOT recovered but
+                               NO value (personal-name SLOTS; Wa-nodule
+                               WHO/category tags; roundel WHAT signs; *NNN
+                               COUNT-UNITS; chancery operators by functional
+                               gloss only -- SA-RA2, A-DU).
+  TIER (C) OPAQUE            = neither value nor function (the ~10 residual
+                               TIER-3 lexical slots; the hapax name tail;
+                               undeciphered *NNN; empty/damaged documents).
+
+  DISCIPLINE (post-audit). This is the ROBUST DESCRIPTIVE layer: 'securely
+  read' means the STANDARD SCHOLARLY readings, NOT any substrate /
+  language-affiliation claim (that inference sits at ~16% posterior and is
+  kept entirely separate). READ vs FUNCTION-ASSIGNED is the load-bearing
+  distinction: we do NOT count a function label (PN-slot, category-tag,
+  count-unit) or a speculative gloss ('squill?') as a reading. The expected
+  honest shape -- a MODEST read fraction, a LARGE function-assigned middle
+  (LinA is mostly an administrative onomasticon), and a real opaque tail -- is
+  exactly what we find.
+
+  R464 NUMERAL GUARD: a quantity is a bare decimal/fraction with NO letters
+  and NO '*'; subscript digits inside syllabograms (the '2' in I-RA2) and
+  ASCII digits inside *NNN ids (*301) are NOT numerals.
+
+Corpus: E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json
+Records: 1721   (all carry transliteratedWords)
+R476 genre classifier imported: True
+
+==============================================================================
+1.  SIGN LEVEL   (the R486 inventory: syllabograms / logograms / *NNN)
+==============================================================================
+
+  CRITERION:
+    SYLLABOGRAM -> READ      : carries a standard AB CV SOUND-VALUE (the
+                               descriptive scaffold transferred from Linear
+                               B; a phonographic value, not a substrate
+                               claim).  [Sensitivity below if transfer
+                               declined.]
+    LOGOGRAM    -> READ      : head is a commodity/object-class sign whose
+                               DEPICTED REFERENT is the value (R337); else
+                  FUNCTION   : occupies a logogram slot, referent not
+                               securely identified.
+    *NNN        -> FUNCTION  : a count-unit / sex+species classifier (role
+                               recovered, referent unknown); else
+                  OPAQUE     : undeciphered, no catalogued referent.
+
+  population     distinct    READ    FUNC  OPAQUE      occ
+  ----------------------------------------------------------------------
+  SYLLABOGRAM          59      59       0       0     4777
+  LOGOGRAM            129      61      68       0      733
+  *NNN (STAR)         117       0      24      93      747
+  ----------------------------------------------------------------------
+  TOTAL signs         305     120      92      93
+
+  SIGN-tier shares (of 305 distinct signs):
+     READ       120  (39.3%)  = 59 syllabograms + 61 commodity logograms
+     FUNCTION    92  (30.2%)  = 68 logogram-slots + 24 *NNN count-units/classifiers
+     OPAQUE      93  (30.5%)  = 93 undeciphered *NNN
+
+  *NNN catalogued as ideographs in ideograms.js: 103 / 117 (annotation only; not used to reclassify).
+  Commodity-logogram READ heads attested: AROM, CAP, CAPm, CYP, GAL, GRA, HIDE, OLE, OLIV, TELA, VAS, VIN, VINb, VIR, VS
+
+  NOTE on the syllabary: a CV sound-value is a PHONETIC reading, so the 59
+  attested syllabograms are READ at the sign level. But a sound-value is NOT a
+  lexical translation -- spelling out a word phonetically does not tell you
+  what it MEANS. That is why the SIGN-level read share is high while the
+  TYPE/TOKEN read share (which needs MEANING) is low: the program can
+  pronounce most of LinA but understands a minority of it.
+
+==============================================================================
+2.  TYPE LEVEL   (distinct word-types: read / function / opaque)
+==============================================================================
+
+  CRITERION (tier order READ > FUNCTION > OPAQUE; each type one tier):
+    READ     : in the curated value-set (chancery total-words; secure
+               toponyms; cult titles) OR a commodity/object logogram.
+    FUNCTION : a chancery OPERATOR by functional gloss (SA-RA2/A-DU); a
+               cult-register formula word; a *NNN count-unit; OR a
+               PERSONAL-NAME-SHAPED token in an owner/contributor slot.
+    OPAQUE   : neither -- residual lexical slots, the hapax name tail,
+               undeciphered *NNN.
+
+  Distinct lexical-candidate word-types (excl. numerals/structural): 1252
+  tier           types        %
+  ------------------------------
+  READ              81     6.5%
+  FUNCTION         897    71.6%
+  OPAQUE           274    21.9%
+
+  Of the 897 FUNCTION-assigned types, 731 are PERSONAL-NAME SLOTS
+  (name-shaped owner/contributor tokens -- role known, value NOT) -- the
+  large administrative onomasticon that R444 estimated at ~81% of types.
+
+  READ word-types (81) in full:
+      GRA(62)  VIN(53)  CYP(52)  KU-RO(37)  VIR+[?](31)  OLIV(24)  OLE(22)  OLE+U(22)
+      OLE+KI(21)  CYP+D(19)  GRA+PA(19)  OLE+MI(19)  KI-RO(16)  CYP+E(13)  OLE+DI(12)
+      HIDE+[?](9)  OLE+TA(8)  VIR+KA(8)  JA-SA-SA-RA-ME(7)  GRA+KU(7)  I-DA(5)  CAP(5)
+      OLE+NE(5)  OLE+E(4)  OLE+RI(4)  GRA+QE(4)  VIR+*313b(4)  VIN+RA(4)  GRA+F(3)
+      GRA+K+L(3)  OLE+TU(3)  PA-I-TO(2)  VIR+*307(2)  I-DA-MA-TE(2)  OLE+QIf(2)  HIDE+B(2)
+      U-MI-NA-SI(2)  GRA+E(2)  GRA+B(2)  VIN+WA(2)  CAPm+KU(2)  PO-TO-KU-RO(2)
+      VIR+[?]-I(2)  SA-SA-RA-ME(2)  VIR+*313a(2)  OLE+A(2)  HIDE+L(1)  VAS(1)  GRA+DA(1)
+      VINb+WI(1)  SE-TO-I-JA(1)  GRA+H(1)  VIN+KA(1)  HIDE+SA+L(1)  VIN+SA(1)
+      OLE+QE+DI(1)  OLE+KI+U(1)  GAL(1)  CYP+D-*304+PA(1)  GRA+QIf(1)  OLE+KI+ME(1)
+      TELA+*312(1)  SU-KI-RI-TA(1)  DA-MA-TE(1)  VIN+TE(1)  AROM(1)  TELA+KU(1)
+      VIR+[?]-*329(1)  GRA+BOSm(1)  VIR+[?]-*352-JA(1)  CYP+K(1)  VIR+KA-VIN(1)
+      HIDE+SA+B(1)  HIDE+[?]-*328(1)  VIR+[?]-*339-HIDE+[?](1)  SU-KI-RI-TE-I-JA(1)
+      A-SA-SA-RA-ME(1)  OLE+RA(1)  VIR+*313c(1)  GRA+L4+L4(1)  GRA+L2(1)
+
+  Breakdown of READ types by kind:
+     chancery total-words : 3   (KU-RO, KI-RO, PO-TO-KU-RO)
+     secure toponyms      : 6   (I-DA, PA-I-TO, U-MI-NA-SI, SE-TO-I-JA, SU-KI-RI-TA, SU-KI-RI-TE-I-JA)
+     cult divine titles   : 5   (JA-SA-SA-RA-ME, I-DA-MA-TE, SA-SA-RA-ME, DA-MA-TE, A-SA-SA-RA-ME)
+     commodity logograms  : 67   (incl. +classifier compound forms)
+
+  READ-MEANINGS vs READ-GRAPHEMES (deflating classifier-variant spelling):
+     the 67 commodity-logogram TYPES are graphic variants (OLE+U, OLE+KI,
+     OLE+MI ...) of just 14 commodity CLASSES: AROM, CAP, CAPm, CYP, GAL, GRA, HIDE, OLE, OLIV, TELA, VAS, VIN, VINb, VIR.
+     Collapsed, the program reads ~28 DISTINCT MEANINGS = 14 lexical
+     (chancery/toponym/title) + 14 commodity classes.  Either way a small set.
+
+  SENSITIVITY -- speculative/moderate single-word glosses (NOT counted as
+  READ): 18 attested types carry a Tier-3/4 guess (e.g. KU-NI-SU 'wheat?',
+  PA-TA-NE 'dish?', SI-KA 'inscribed?').  Treated as FUNCTION/OPAQUE here;
+  if admitted as 'loose reads' the READ-type count would rise by up to
+  18 (to 99), still a small minority.  Listed:
+      KA-PA(6)  SI-KA(6)  KU-NI-SU(5)  KI-RE-TA-NA(4)  MA-RU-ME(3)  PA-TA-NE(3)  MU-RU(2)
+      KA-NA(2)  SI-KI-RA(1)  KO-RU(1)  MA-RU(1)  A-I(1)  PU-KO(1)  KU-RU-KU(1)  A-TA(1)
+      PA-RE(1)  A-TA-RE(1)  A-TA-NA(1)
+
+  OPAQUE-type composition (274):
+     syllabic/lexical forms built on an undeciphered *NNN : 159
+        (TE-*301, *324-DI-RA, *21F-TU-NE ... -- a name-/word-shaped token
+         whose *NNN core carries no recovered value -> opaque as a lexeme)
+     bare single SYLLABOGRAMS used as standalone tokens   : 56
+        (PA, RO, TE ... -- phonetically READable at the sign level but
+         carry NO recovered lexical value or admin function as a word)
+     bare undeciphered *NNN (no catalogued referent)      : 52
+     other (damaged / mixed-glyph / garbled tokens)       : 7
+
+==============================================================================
+3.  TOKEN LEVEL   (running-text occurrences: what % of text in each tier)
+==============================================================================
+
+  CRITERION: each content-token occurrence inherits its word-type's tier.
+  NUMERALS (quantities) are reported as a SEPARATE transparent class -- a
+  number IS read (it is a value) but it is not lexical; we show the split
+  both with and without numerals so neither inflates the lexical read share.
+
+  Content-token occurrences (non-structural)        : 5315
+     of which NUMERALS (quantities; transparent)    : 1705  (32.1%)
+     of which LEXICAL/LOGO/STAR content tokens       : 3610  (67.9%)
+
+  (a) Among LEXICAL content tokens (numerals excluded; denom 3610):
+      tier           tokens        %
+      ------------------------------
+      READ              570    15.8%
+      FUNCTION         1631    45.2%
+      OPAQUE           1409    39.0%
+
+  (b) Among ALL content tokens (numerals counted as a 4th 'quantity' class; denom 5315):
+      READ (lexical)          570    10.7%
+      QUANTITY (numeral)     1705    32.1%
+      FUNCTION               1631    30.7%
+      OPAQUE                 1409    26.5%
+      READ + QUANTITY        2275    42.8%
+
+  The TOKEN-level READ share is higher than the TYPE-level one because the
+  read items are HIGH-FREQUENCY (the commodity logograms GRA/OLE/VIN/NI/CYP
+  and KU-RO recur constantly), whereas the function-assigned names are mostly
+  low-frequency. Even so, the function-assigned tokens (names + count-units +
+  operators) dominate running lexical text, and a real opaque slice remains.
+
+==============================================================================
+4.  DOCUMENT LEVEL   (per R476 genre: what % of documents fully accounted)
+==============================================================================
+
+  CRITERION:
+    READ-DOC     : EVERY non-numeral content token is READ-tier (a fully
+                   transparent document; numerals don't block it).
+    FUNCTION-DOC : receives a positive functional GENRE (R476) but is not
+                   fully READ -- structure/role understood (ledger, sealing,
+                   libation) though some name/category tokens stay unread.
+    OPAQUE-DOC   : UNCLASSIFIABLE (empty / fragmentary / single opaque tok).
+
+  tier              docs        %
+  --------------------------------
+  READ-DOC            59     3.4%
+  FUNCTION-DOC      1518    88.2%
+  OPAQUE-DOC         144     8.4%
+
+  Underlying R476 genre distribution (function-doc detail):
+     SEAL_TAG           854  (49.6%)  READ-eligible
+     LIBATION           238  (13.8%)  READ-eligible
+     LEDGER             191  (11.1%)  READ-eligible
+     UNCLASSIFIABLE     154  ( 8.9%)  (opaque bucket)
+     SEAL_WHAT          123  ( 7.1%)  READ-eligible
+     NAMED_ALLOC         77  ( 4.5%)  READ-eligible
+     SEAL_WHO            45  ( 2.6%)  READ-eligible
+     MUSTER              17  ( 1.0%)  READ-eligible
+     MIXED               11  ( 0.6%)  READ-eligible
+     SEAL_OTHER           5  ( 0.3%)  READ-eligible
+     LABEL_TAG            3  ( 0.2%)  READ-eligible
+     TOTAL_ONLY           2  ( 0.1%)  READ-eligible
+     ARREARS              1  ( 0.1%)  READ-eligible
+
+  Almost every document receives a positive functional GENRE (a ledger, a
+  sealing, a libation), so the FUNCTION-DOC share is very high. But
+  'functionally assigned' is NOT 'fully read': the corpus is dominated by
+  single-tag WHO/identity nodules (SEAL_TAG) whose individual tag stays
+  name-vs-category-ambiguous, and by ledgers full of unread personal names.
+  The fully-READ documents are the few whose entire content is commodity
+  logograms + totals + numerals -- a small minority. The honest DOCUMENT
+  headline is therefore the SAME shape: most docs are function-placed, few are
+  fully read, a real fragmentary tail is opaque.
+
+==============================================================================
+5.  HEADLINE SCORECARD  (the one-line summary at every granularity)
+==============================================================================
+
+  granularity       N            READ        FUNCTION        OPAQUE
+  ----------------------------------------------------------------------
+  SIGN            305       120 (39%)        92 (30%)      93 (30%)
+  TYPE           1252         81 (6%)       897 (72%)     274 (22%)
+  TOKEN(lex)     3610       570 (16%)      1631 (45%)    1409 (39%)
+  DOCUMENT       1721         59 (3%)      1518 (88%)      144 (8%)
+  ----------------------------------------------------------------------
+  (SIGN READ counts the syllabary's phonographic sound-values; the lexical
+   TYPE/TOKEN tiers require MEANING, hence the much lower read share there.
+   TOKEN(lex) excludes numerals -- adding them, READ+QUANTITY = 43% of all content.)
+
+==============================================================================
+6.  CROSS-CHECK against the established prior-round counts
+==============================================================================
+
+  Fresh R490 re-derivation vs the inherited reference numbers:
+     SIGN inventory (R486)   : syll 59 (R486=59), logo 129 (R486=129), *NNN 117 (R486=117)
+     onomastic load (R444)   : PN-slot types 731 of 1252 = 58% (R444 est ~81% of the
+                               syllabic inventory are names -- same shape;
+                               R490 counts ATTESTED PN-shaped types, R444
+                               prevalence-corrected the whole inventory)
+     chancery operators(R477): READ total-words 3, FUNCTION operators 2 (SA-RA2/A-DU present)
+     opaque frontier (R483)  : the ~10 TIER-3 residual lexical slots fall
+                               in OPAQUE (or FUNCTION where slot-placed);
+                               they are a subset of the OPAQUE type tail.
+
+  The R446 'lexical core' (~48 recurring multi-sign appellatives, 4 read) is a
+  DIFFERENT, narrower denominator than R490's full type universe: it excludes
+  single signs AND the whole hapax name tail. R490's TYPE tier is the WHOLE
+  attested word-type inventory, so its READ% is lower and its FUNCTION%
+  (dominated by the name tail) is higher -- both views are consistent: a few
+  dozen read appellatives, a few read toponyms/titles, swamped by an
+  onomasticon.
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+  Across 1252 distinct Linear A word-types, the program SECURELY READS 81 (6%)
+  -- the commodity logograms (GRA/OLE/VIN/NI/CYP), the chancery total-words
+  (KU-RO/KI-RO/PO-TO-KU-RO), the secure toponyms (PA-I-TO, SU-KI-RI-TA,
+  U-MI-NA-SI) and a handful of cult titles (JA-SA-SA-RA-ME, I-DA-MA-TE) --
+  which collapse to only ~28 DISTINCT MEANINGS once the 67 commodity-logogram
+  graphic variants are folded into their 14 commodity classes;
+  FUNCTION-ASSIGNS 897 (72%) -- overwhelmingly the 731 personal-name SLOTS
+  plus the *NNN count-units and the SA-RA2/A-DU operators, whose ROLE is known
+  but whose value is not; and leaves 274 (22%) OPAQUE. In RUNNING LEXICAL TEXT
+  the read items, being high-frequency, carry 16% of tokens, function-assigned
+  45%, opaque 39% (numerals, separately, are 32% of all content and are
+  transparent quantities). At the SIGN level the picture inverts: 39% of
+  distinct signs are READ because the 59-sign syllabary carries standard CV
+  SOUND-values and most commodity logograms have depicted referents -- the
+  program can largely PRONOUNCE Linear A while UNDERSTANDING a minority of its
+  words. At the DOCUMENT level 88% receive a positive functional genre but
+  only 3% are FULLY READ and 8% are opaque/fragmentary. The shape is the
+  honest expected one -- a modest securely-read core, a large
+  function-assigned administrative middle (LinA is a palace onomasticon), and
+  a real opaque tail -- and 'read' here means the standard scholarly readings
+  only, never a function label or a substrate/affiliation claim.
+
+  HEADLINE (TYPE level, the honest lexical figure):
+     6% of word-types securely READ, 72% FUNCTION-assigned, 22% OPAQUE.
+  HEADLINE (TOKEN level, running lexical text):
+     16% of lexical tokens securely READ, 45% FUNCTION-assigned, 39% OPAQUE.
+
+==============================================================================
+END OF R490 SCORECARD
+==============================================================================
