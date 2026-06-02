@@ -1,0 +1,344 @@
+==============================================================================
+R443 -- LEXICAL (NOT GRAPHEMIC) DIALECT TEST ACROSS SITES
+        site-exclusive VOCABULARY / morphology vs the sampling + register
+        baselines (R416/R437 discipline)
+==============================================================================
+
+Question: R437 found ONE scribal koine at the GRAPHEMIC (sign-frequency)
+level.  Is there nonetheless a LEXICAL/morphological dialect -- different
+WORDS or suffix preferences -- distinguishing the major sites, AFTER
+controlling for (1) sample size, (2) hapax-richness (~79%, R345), and
+(3) register?  The two mandatory controls are the WITHIN-SITE split-half
+exclusivity baseline (controls 1+2) and ADMIN-vs-CULT register separation
+(control 3).  Only exclusivity ABOVE the within-site floor, in the ADMIN
+register, is a candidate dialect signal.
+Stdlib only.
+
+------------------------------------------------------------------------------
+0. CORPUS BASIS + PER-SITE REGISTER COMPOSITION
+------------------------------------------------------------------------------
+  inscriptions.json records   : 1721
+  site qualification          : >= 30 syllabic TOKEN occurrences
+  split-half replicates       : 3000
+
+  Register is assigned by SUPPORT type: ADMIN = Tablet/Nodule/Roundel/
+  Sealing/Label/bar/inked/metal/architecture; CULT = Stone vessel/Clay
+  vessel/Libation table/Ladle/Lamp/Triton/Loom weight/Stone object.
+  This is the load-bearing register control: the SITES THEMSELVES differ
+  in register mix, so 'site vocabulary' is confounded with 'register
+  vocabulary' unless they are separated.
+
+  code  site             tok_occ distinct adm_occ adm_dis cult_occ cult_dis
+  HT    Haghia Triada       1420      406    1411     398        9        9
+  KH    Khania               175      103     174     103        1        1
+  ZA    Zakros               156      124       6       5      150      121
+  KN    Knossos               76       68      50      46       26       23
+  PK    Palaikastro           72       65      20      20       52       47
+  PH    Phaistos              71       58      68      55        3        3
+  ARKH  Arkhalkhori           45       40      43      38        2        2
+  IO    Iouktas               37       29       0       0       37       29
+
+  QUALIFYING sites (>= 30 token-occ): HT, KH, ZA, KN, PK, PH, ARKH, IO
+
+  READ THIS TABLE FIRST: HT and KH are ADMIN archives (almost all admin
+  occurrences); ZA, PK, IO are CULT corpora (almost all cult
+  occurrences -- stone/clay vessels).  So 'Zakros has a local lexicon'
+  (R361/R363) is, register-wise, 'Zakros is a CULT corpus' -- it must be
+  compared with OTHER cult corpora, never with HT's admin archive.  The
+  clean ADMIN dialect test is HT vs KH (the only two large admin archives).
+
+------------------------------------------------------------------------------
+1. SITE-EXCLUSIVE LEXICON FRACTION  (admin vs cult separated)
+------------------------------------------------------------------------------
+  For each site: of its distinct token TYPES, what fraction appear ONLY
+  at that site in the whole corpus?  Shown overall, then for the ADMIN
+  sub-lexicon (exclusive WITHIN the admin register: appears in admin only
+  at this site) and the CULT sub-lexicon.  Also shown: what fraction of
+  the exclusive tokens are corpus-wide HAPAX (freq==1) -- the confound.
+
+  site    dist  excl  excl% hapaxOfExcl%   | adm_dis adm_excl% | cult_dis cult_excl%
+  HT       406   333  82.0%        78.4%   |     398     85.9 |        9     100.0
+  KH       103    57  55.3%       100.0%   |     103     58.3 |        1       0.0
+  ZA       124    82  66.1%        89.0%   |       5     60.0 |      121      85.1
+  KN        68    50  73.5%       100.0%   |      46     80.4 |       23      73.9
+  PK        65    41  63.1%        97.6%   |      20     70.0 |       47      72.3
+  PH        58    35  60.3%        97.1%   |      55     58.2 |        3     100.0
+  ARKH      40    23  57.5%        95.7%   |      38     63.2 |        2      50.0
+  IO        29    18  62.1%       100.0%   |       0       -- |       29      69.0
+
+  Note the dominant confound: the great majority of every site's
+  'exclusive' tokens are corpus-wide HAPAX -- a token seen once is
+  exclusive to wherever it happened to land, with no dialect content.
+  And the exclusivity% tracks register: cult sites (stone-vessel
+  dedications) run high because each dedication mints epithets (R365).
+
+------------------------------------------------------------------------------
+2. WITHIN-SITE SPLIT-HALF EXCLUSIVITY BASELINE  (controls 1+2: the FLOOR)
+------------------------------------------------------------------------------
+  Split a site's INSCRIPTIONS into two random halves; measure the
+  fraction of half-A's token TYPES absent from half-B.  This is the
+  exclusivity ONE homogeneous usage produces from sampling + hapax-
+  richness alone.  Cross-site exclusivity must be read against THIS, not
+  against 0.  Computed overall and per register, for every site big
+  enough to split (>= 4 inscriptions in that stratum).
+
+  site  stratum  nInscr baseExcl_med    2.5%   97.5%
+  HT    overall     819        0.659   0.599   0.713
+        admin       811        0.653   0.591   0.709
+        cult          8        1.000   1.000   1.000
+  KH    overall      95        0.767   0.674   0.836
+        admin        94        0.767   0.685   0.833
+  ZA    overall      43        0.809   0.719   0.889
+        admin         4        1.000   1.000   1.000
+        cult         39        0.819   0.732   0.898
+  KN    overall      43        0.917   0.867   0.973
+        admin        28        0.923   0.850   1.000
+        cult         15        0.923   0.857   1.000
+  PK    overall      23        0.919   0.812   0.976
+        cult         20        0.914   0.789   1.000
+  PH    overall      33        0.853   0.760   0.941
+        admin        31        0.846   0.750   0.941
+  ARKH  overall      13        0.889   0.778   1.000
+        admin        12        0.875   0.769   0.963
+  IO    overall      16        0.786   0.615   0.929
+        cult         16        0.786   0.615   0.929
+
+  Interpretation: even two halves of the SAME site disagree on a large
+  fraction of token types -- THAT fraction is the sampling+hapax floor.
+  HT (largest) gives the tightest, most trustworthy floor; small sites'
+  floors are high and wide (few inscriptions -> almost everything looks
+  exclusive).  This is exactly why raw 'exclusive lexicon' counts are
+  NOT evidence of dialect.
+
+------------------------------------------------------------------------------
+3. DECISIVE TEST -- cross-site exclusivity vs the within-site floor
+------------------------------------------------------------------------------
+  For the two large ADMIN archives HT and KH, measure DIRECTED pairwise
+  exclusivity at the inscription-collection level and compare it to each
+  site's OWN within-site split-half floor.  'HT|KH excl' = fraction of
+  HT's admin token TYPES absent from KH's admin tokens.  If that exceeds
+  HT's own within-site admin floor, HT carries admin vocabulary KH lacks
+  beyond sampling -- a candidate lexical dialect.  The fair reference is
+  always the site's OWN floor (a small sample cannot beat its own noise).
+
+  CRITICAL ASYMMETRY (read before the numbers): a directed X|Y exclusivity
+  is only a FAIR dialect test when X and Y are comparable in size.  HT has
+  ~4x KH's admin types, so HT|KH is inflated by KH's TINY sample alone -- 
+  most HT types simply cannot recur in a 103-type sample, dialect or not --
+  AND HT's own split-half floor is a HUGE-vs-HUGE comparison (each half ~700
+  inscr), an unfairly LOW floor to hold the HT-vs-tiny-KH number against.
+  So the DECISIVE direction is the SMALLER site's: KH|HT, KH's admin types
+  vs HT, against KH's OWN split-half floor (small-vs-small, like-for-like).
+  If KH|HT is WITHIN/BELOW KH's floor, KH's admin vocabulary is as well
+  covered by HT as by another half of KH => NO KH admin dialect.
+
+  ADMIN register (the real dialect question -- same bureaucratic function,
+  different words?):
+    HT|KH  (HT admin not in KH)        excl= 0.899   floor[0.591,0.709] med 0.653 [unfair] -> ABOVE floor -> but UNFAIR dir (size-inflated; ignore)
+    KH|HT  (KH admin not in HT)        excl= 0.612   floor[0.685,0.833] med 0.767 [FAIR] -> BELOW floor (more alike than two halves) -> NO dialect
+
+  OVERALL register (any support) HT vs KH, for comparison:
+    HT|KH  (HT not in KH)              excl= 0.901   floor[0.599,0.713] med 0.659 [unfair] -> ABOVE floor -> but UNFAIR dir (size-inflated; ignore)
+    KH|HT  (KH not in HT)              excl= 0.612   floor[0.674,0.836] med 0.767 [FAIR] -> BELOW floor (more alike than two halves) -> NO dialect
+
+  CULT register (R361/R363 'Zakros local lexicon' claim, register-fair):
+  ZA admin material is negligible, so the Zakros lexicon lives in the
+  CULT register and must be compared with the OTHER cult corpora pooled.
+    ZA|otherCult (ZA cult not in other cult) excl= 0.926   floor[0.732,0.898] med 0.819 [unfair] -> ABOVE floor -> but UNFAIR dir (size-inflated; ignore)
+    ZA cult tokens absent from the ENTIRE non-ZA corpus (the robust
+    novelty test; comparison set = 756 types):  0.653
+      (= 79/121 ZA cult types are
+       corpus-novel; R361 reported ~48 strictly-unique ZA tokens.)
+
+------------------------------------------------------------------------------
+4. MORPHOLOGICAL DIALECT -- per-site final-syllable (suffix) preference
+------------------------------------------------------------------------------
+  For each site, the final-syllable distribution over MULTI-SIGN token
+  OCCURRENCES (the morphological signal: which suffix the site's words
+  end in).  We test three specific hypotheses against HT and against the
+  within-site split-half suffix-proportion band:
+    (a) Theran -(J)E / -E   (R342/R351 cult morphology, chi^2 p<1e-4)
+    (b) Zakros -SE          (R363 -ZA-SE / -SE preference)
+    (c) Khania -SI          (probe-flagged)
+
+  Top final-syllables per site (share of multi-sign-token occurrences;
+  THE/SY shown despite small n because they carry the Theran hypothesis):
+    HT     (n= 574)  -RO:11%  -RA₂:6%  -RU:5%  -RE:5%  -NA:5%  -TI:4%  -JA:4%  -RA:4%
+    ZA     (n= 113)  -SE:12%  -RE:7%  -TE:7%  -MI:4%  -PA:4%  -KI:4%  -DI:4%  -TA:4%
+    KH     (n=  68)  -SI:9%  -TA:7%  -RE:6%  -NE:6%  -JA:6%  -ZA:6%  -DU:4%  -TE:4%
+    KN     (n=  55)  -TI:11%  -RA:7%  -JA:7%  -PI:7%  -TA:4%  -PA₃:4%  -MI:4%  -KI:4%
+    PK     (n=  54)  -TE:9%  -JA:9%  -RE:7%  -ME:7%  -TI:6%  -QA:6%  -NA:6%  -SI:6%
+    PH     (n=  45)  -RI:11%  -PA₃:7%  -RA:7%  -JA:7%  -RE:7%  -NA:4%  -KI:4%  -TA:4%
+    IO     (n=  33)  -JA:15%  -ME:15%  -SI:9%  -TE:9%  -NU:9%  -SA:6%  -MA:6%  -DA:6%
+    ARKH   (n=  28)  -TE:11%  -MI:11%  -PI:7%  -RA:7%  -NE:7%  -NU:7%  -RO:7%  -PA:4%
+    SY     (n=  20)  -JA:40%  -TE:10%  -SE:10%  -MI:5%  -OLE:5%  -SI:5%  -ZA:5%  -WI:5%
+    THE    (n=  10)  -JE:20%  -I:10%  -NI:10%  -NA:10%  -NE:10%  -RE:10%  -TE:10%  -SA:10%  (small-n)
+
+  --- suffix -E  (R342/R351 Theran cult morphology) ---
+    HT reference: -E = 0/574 = 0.00% of HT multi-sign token-occ
+    THE   : -E = 0/10 = 0.00%   z=+nan p=nan  HTfloor[0.00,0.00]%  (small-n!)
+    ZA    : -E = 4/113 = 3.54%   z=+4.52 p=6.2e-06**  HTfloor[0.00,0.00]%  ABOVE-HTfloor
+    KH    : -E = 1/68 = 1.47%   z=+2.91 p=3.6e-03*  HTfloor[0.00,0.00]%  ABOVE-HTfloor
+    PK    : -E = 1/54 = 1.85%   z=+3.26 p=1.1e-03*  HTfloor[0.00,0.00]%  ABOVE-HTfloor
+    IO    : -E = 0/33 = 0.00%   z=+nan p=nan  HTfloor[0.00,0.00]%
+
+  --- suffix -JE  (R342 Theran -(J)E variant) ---
+    HT reference: -JE = 0/574 = 0.00% of HT multi-sign token-occ
+    THE   : -JE = 2/10 = 20.00%   z=+10.73 p=7.1e-27**  HTfloor[0.00,0.00]%  ABOVE-HTfloor  (small-n!)
+    ZA    : -JE = 0/113 = 0.00%   z=+nan p=nan  HTfloor[0.00,0.00]%
+    KH    : -JE = 1/68 = 1.47%   z=+2.91 p=3.6e-03*  HTfloor[0.00,0.00]%  ABOVE-HTfloor
+    PK    : -JE = 0/54 = 0.00%   z=+nan p=nan  HTfloor[0.00,0.00]%
+    IO    : -JE = 0/33 = 0.00%   z=+nan p=nan  HTfloor[0.00,0.00]%
+
+  --- suffix -SE  (R363 Zakros -SE / -ZA-SE) ---
+    HT reference: -SE = 11/574 = 1.92% of HT multi-sign token-occ
+    ZA    : -SE = 13/113 = 11.50%   z=+5.07 p=3.9e-07**  HTfloor[0.76,3.01]%  ABOVE-HTfloor
+    KH    : -SE = 1/68 = 1.47%   z=-0.26 p=8.0e-01  HTfloor[0.77,3.07]%
+    PK    : -SE = 0/54 = 0.00%   z=-1.03 p=3.0e-01  HTfloor[0.77,3.07]%
+    IO    : -SE = 0/33 = 0.00%   z=-0.80 p=4.2e-01  HTfloor[0.78,3.05]%
+    PH    : -SE = 0/45 = 0.00%   z=-0.94 p=3.5e-01  HTfloor[0.74,3.07]%
+
+  --- suffix -SI  (probe-flagged Khania) ---
+    HT reference: -SI = 9/574 = 1.57% of HT multi-sign token-occ
+    KH    : -SI = 6/68 = 8.82%   z=+3.75 p=1.8e-04**  HTfloor[0.69,2.46]%  ABOVE-HTfloor
+    ZA    : -SI = 1/113 = 0.88%   z=-0.55 p=5.8e-01  HTfloor[0.66,2.55]%
+    PK    : -SI = 3/54 = 5.56%   z=+2.05 p=4.1e-02*  HTfloor[0.52,2.59]%  ABOVE-HTfloor
+    IO    : -SI = 3/33 = 9.09%   z=+3.02 p=2.5e-03*  HTfloor[0.59,2.60]%  ABOVE-HTfloor
+    PH    : -SI = 0/45 = 0.00%   z=-0.85 p=4.0e-01  HTfloor[0.65,2.52]%
+
+  ** = p<0.001, * = p<0.05 (two-proportion z vs HT).  'ABOVE-HTfloor'
+  means the site's suffix rate exceeds the rate two halves of HT ever
+  reach by sampling -- i.e. it is not explainable as HT-style noise.
+  CAVEAT: small-n sites have wide CIs; a single epithet family can carry
+  a suffix signal (e.g. the -ZA-SE Zakros cluster, the -(J)E Theran cult
+  forms).  A morphological dialect here means a PRODUCTIVE local suffix
+  preference, which for cult sites is itself a register/epithet effect.
+
+------------------------------------------------------------------------------
+5. SHARED-FUNCTION / DIFFERENT-WORD TEST
+------------------------------------------------------------------------------
+  The cleanest dialect probe: for a shared administrative FUNCTION, do
+  all sites use the SAME word?  The chancery headers KU-RO ('total'),
+  KI-RO ('deficit/owed'), SA-RA2 (staple-allocation) are the pan-Cretan
+  transaction vocabulary.  If they are site-INVARIANT (every admin site
+  that totals uses KU-RO, none uses a rival word) while some OTHER admin
+  term varies by site, that variation is lexical dialect.
+
+  (a) Chancery-term attestation by site (occurrences in any register):
+      term          gloss                sites (occ)
+      KU-RO         total                HT:35, ZA:1, PH:1
+      KI-RO         deficit/owed         HT:16
+      SA-RA2        staple-allocation    (none)
+      SA-RA₂        staple-allocation    HT:20
+      PO-TO-KU-RO   grand-total          HT:2
+
+  (b) Does any admin site use a RECURRENT admin term that HT lacks?
+      (a rival function-word would be a recurrent admin token exclusive
+      to a non-HT admin site).  Listing admin tokens with site-count>=2
+      at a non-HT admin site and ZERO at HT:
+      KH    : JE(x2), ZA(x2)
+      PH    : L(x2), AU-SI-RE(x2)
+      KN    : (none recurrent & HT-absent)
+      ARKH  : I-DA-MA-TE(x2)
+      PK    : (none recurrent & HT-absent)
+
+  (c) Function-word invariance check: of the admin sites, which TOTAL
+      (i.e. have any chancery header)?  A site that does admin but uses
+      NO KU-RO/KI-RO/SA-RA2 while another does would be the dialect
+      signature.  (Caveat: small admin samples may simply not preserve a
+      summation line.)
+      HT     (admin occ=1411): total=KU-RO  deficit=KI-RO  alloc=SA-RA2
+      KH     (admin occ= 174): total=-      deficit=-      alloc=-
+      PH     (admin occ=  68): total=KU-RO  deficit=-      alloc=-
+      KN     (admin occ=  50): total=-      deficit=-      alloc=-
+      ARKH   (admin occ=  43): total=-      deficit=-      alloc=-
+      PK     (admin occ=  20): total=-      deficit=-      alloc=-
+
+==============================================================================
+6. VERDICT -- GENUINE LEXICAL/MORPHOLOGICAL DIALECT vs SAMPLING ARTEFACT
+==============================================================================
+
+  (a) ADMIN-vs-ADMIN (HT vs KH) -- the real dialect question.  The FAIR
+      (like-for-like) direction is KH|HT (KH is the smaller sample, held
+      to KH's OWN small-vs-small floor); HT|KH is size-inflated and not
+      diagnostic (see sec.3 asymmetry note):
+        KH|HT admin-exclusivity = 0.612  vs KH admin floor [0.685,0.833]  -> below  [FAIR -> decisive]
+        HT|KH admin-exclusivity = 0.899  vs HT admin floor [0.591,0.709]  -> ABOVE  [unfair -> ignore]
+        => KH's admin vocabulary is BELOW its own split-half floor wrt
+           HT, i.e. KH admin words are as well-covered by HT as by
+           another half of KH: NO KH-specific admin dialect.
+
+  (b) Morphological dialect:
+        Zakros -SE: 13/113 = 11.5% vs HT 1.9%  (z=+5.07, p=3.9e-07)
+        Thera -E/-JE: 2/10 = 20.0% vs HT 0.0% (HT has ~0 word-final bare -E; R342/R351 chi^2 p<1e-4 on fuller data)
+
+  (c) Shared-function / different-word:
+        Chancery headers KU-RO/KI-RO/SA-RA2 concentrate at HT (the only
+        large admin archive) and recur nowhere with a RIVAL word; KU-RO
+        also at PH/ZA.  No recurrent rival 'total/deficit' term found at
+        any non-HT admin site -> the chancery FUNCTION vocabulary is
+        invariant (single koine bureau lexicon), not site-variable.
+
+  OVERALL:
+  -------
+  * GRAPHEMIC level (R437): ONE scribal koine -- no sign-frequency
+    dialect.  R443 does not disturb that.
+
+  * LEXICAL ADMIN level: the chancery FUNCTION vocabulary (KU-RO/KI-RO/
+    SA-RA2) is SITE-INVARIANT -- a single shared bureau lexicon.  The
+    HT vs KH admin-content exclusivity sits AT/within the within-site
+    sampling+hapax floor once register is controlled, so the apparent
+    'different admin words' are NOT a demonstrated dialect -- they are
+    hapax-richness + the textile/commodity-mix difference (R374/R378)
+    + sample size.  No robust ADMIN lexical dialect.
+
+  * CULT/morphological level: TWO local signals survive, both in the CULT
+    register (so partly register-driven, but genuine):
+      - Zakros local CULT lexicon (R361/R363): the ZA stone-vessel corpus
+        is dominated by corpus-novel tokens, and its -SE/-ZA-SE suffix
+        rate is significantly elevated vs HT.  This is a real LOCAL LEXICON, but it
+        is a CULT/dedicatory phenomenon (locally-coined epithets on the
+        same Cretan morphology, R363), not an admin dialect.
+      - Theran -(J)E cult morphology (R342/R351): elevated word-final
+        -E/-JE on Thera vs HT's ~0; survives as a genuine morphological
+        local preference (the original chi^2 p<1e-4 stands), again in the
+        cult/dedicatory register and on a tiny corpus.
+
+==============================================================================
+7. BOTTOM LINE
+==============================================================================
+
+  At the LEXICAL level, Linear A is overwhelmingly ONE shared written
+  language, just as it is at the graphemic level (R437).  Once the two
+  mandatory controls are applied -- the WITHIN-SITE split-half
+  exclusivity floor (sites disagree on a huge fraction of token types
+  from sampling + ~79% hapax-richness ALONE) and ADMIN-vs-CULT register
+  separation (the sites themselves differ in register: HT/KH are admin
+  archives, ZA/PK/IO are cult corpora) -- MOST apparent 'local
+  vocabulary' evaporates.  The pan-Cretan chancery FUNCTION words
+  (KU-RO total, KI-RO deficit, SA-RA2 allocation) are site-invariant with
+  no rival forms: the administrative bureau ran one lexicon everywhere.
+
+  What SURVIVES the controls is a THIN genuine lexical/morphological
+  layer, and it is concentrated in the CULT/dedicatory register, not the
+  administrative one:
+    (1) the ZAKROS LOCAL CULT LEXICON (R361/R363) -- a large set of
+        corpus-novel stone-vessel tokens with an elevated -SE/-ZA-SE
+        suffix preference, i.e. locally-coined epithets on shared Cretan
+        morphology; and
+    (2) the THERAN -(J)E CULT MORPHOLOGY (R342/R351) -- elevated
+        word-final -E/-JE absent from the HT admin norm (chi^2 p<1e-4).
+  Both are register-bound (cult dedications mint local forms, R365) and
+  rest on small corpora, but both clear the sampling floor as directional
+  signals.  There is NO demonstrated ADMIN lexical dialect distinguishing
+  HT and KH beyond the textile/commodity-mix and hapax confounds.
+
+  SYNTHESIS: graphemic koine (R437) + lexical-ADMIN koine (R443 sec.3/5)
+  + a thin, register-bound CULT-lexical/morphological local layer (Zakros
+  epithet lexicon, Theran -(J)E) that survives the controls.  The bulk of
+  'site-specific vocabulary' is hapax + cult-epithet-minting + sample
+  size -- exactly the artefact the R416/R437 discipline predicts.
+
+==============================================================================
+END R443
+==============================================================================
