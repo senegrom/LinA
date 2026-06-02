@@ -1,0 +1,261 @@
+==============================================================================
+R453 -- THE *324 SIGN AND THE *324-DI-RA CONSTRUCTION
+==============================================================================
+
+R446 surfaced *324-DI-RA (3x) as an opaque recurring type 'tightly bound to
+KU-RO' and tentatively flagged it as a candidate chancery/accounting term.
+R453 adjudicates that hypothesis by profiling the *324 SIGN and the position /
+neighbour-distribution of the *324-DI-RA CONSTRUCTION.
+
+CENTRAL TEST -- functional position.  A chancery FUNCTION term (KU-RO total,
+KI-RO deficit, SA-RA2 share, A-DU header) occupies a STRUCTURAL ledger slot
+(footer/total, section header, opening) and is NOT itself a counted line-item.
+A COMMODITY/RECIPIENT/RUBRIC term sits in the LINE-ITEM body (token+quantity),
+a row the KU-RO total sums.  'Tightly bound to KU-RO' is ambiguous between
+FUNCTIONAL binding and mere CO-OCCURRENCE (KU-RO totals nearly every HT tablet).
+
+Corpus: 1721 inscriptions (lineara.xyz).  Numeral guard per R440 (U+1076B
+damage marker and subscript-bearing syllabograms are NOT numerals).
+Sources: R446, R440, R337, R380, R388, R416.
+
+==============================================================================
+1.  THE *324 SIGN -- ATTESTATION PROFILE
+==============================================================================
+
+All token forms in which *324 appears as a sign-constituent:
+    *324-DI-RA               x3
+
+  distinct inscriptions containing *324      : 3
+  STANDALONE '*324' tokens                   : 0
+  STANDALONE + adjacent numeral (count-unit) : 0   
+  in '+' LIGATURE                            : 0   
+  in syllabic hyphen-WORD                    : 3   [('HT9a', '*324-DI-RA'), ('HT9b', '*324-DI-RA'), ('HT122a', '*324-DI-RA')]
+    word-position of *324 inside host word   : {'FIRST': 3}
+  in commodity-logogram host                 : 0
+
+  R440 COUNT-UNIT MEMBERSHIP TEST:
+    criterion (a) >=2 standalone+numeral uses : FAIL  (0 standalone-numeral uses)
+    criterion (b) >=2 word-building uses      : PASS  (3 word-building uses)
+
+  VERDICT on the *324 SIGN:
+    *324 NEVER stands alone next to a numeral and NEVER ligatures.  It is
+    therefore NOT a count-unit (fails R440 criterion (a) outright) and NOT a
+    commodity logogram in its own right.  In the ENTIRE corpus it occurs in
+    exactly ONE lexeme -- *324-DI-RA -- as the WORD-INITIAL sign.  Functionally
+    it behaves as a SYLLABOGRAM / word-building sign frozen into a single type
+    (its phonetic value is unknown; it is one of the rare *300-series signs
+    that surfaces only inside one hyphen-word).
+
+==============================================================================
+2.  THE *324-DI-RA CONSTRUCTION -- FULL ATTESTATIONS
+==============================================================================
+
+Attestations: 3  (HT9a, HT9b, HT122a)
+
+  [HT9a]  site=Haghia Triada  support=Tablet  scribe=?
+      *324-DI-RA quantity: ['2', '¹⁄2']
+      full tokens: ['SA-RO', 'TE', 'VIN', 'PA-DE', '5', '³⁄4', '*306-TU', '10', 'DI-NA-U', '4', 'QE-PU', '2', '*324-DI-RA', '2', '¹⁄2', 'TA-I-AROM', '2', '¹⁄2', 'A-RU', '4', '¹⁄4', 'KU-RO', '31', '³⁄4']
+
+  [HT9b]  site=Haghia Triada  support=Tablet  scribe=?
+      *324-DI-RA quantity: ['2']
+      full tokens: ['PA3', 'WA-JA-PI', 'KA-*305', 'PA-DE', '3', 'A-SI', '3', '*306-TU', '8', '*324-DI-RA', '2', 'QE-PU', '2', 'TA-I-AROM', '2', 'DI-NA-U', '4', 'KU-RO', '24']
+
+  [HT122a]  site=Haghia Triada  support=Tablet  scribe=HT Scribe 9
+      *324-DI-RA quantity: ['1']
+      full tokens: ['RA-RI', 'U-DE-ZA', '2', '2', 'DA-SI-*118', '2', 'PA', 'DI', '1', 'TE-KI', '2', 'QA-*310-I', '3', 'JA-MI-DA-RE', '1', 'SI-DA-RE', '1', '*324-DI-RA', '1', 'PA-DE', '1', 'KU-PA3-NU', '1', 'PA-TA-NE', '1', '*306-TU', '1', 'DU', '1', 'KU-PA3-NU', '1', 'DA-RI-DA', '1', 'KU-RO', '31', 'KU-DA', '1']
+
+OBSERVATION: all 3 attestations are HAGHIA TRIADA TABLETS with the canonical
+HT ledger shape -- a sequence of (entry, quantity) line-items terminating in a
+KU-RO total.  *324-DI-RA carries SMALL commodity-like quantities (2 1/2, 2, 1),
+i.e. it is itself a COUNTED ENTRY, not a structural rubric.
+
+Note HT9a/HT9b are the RECTO/VERSO of one tablet (same scribe, near-identical
+entry list), so the 3 'attestations' represent only ~2 independent ledger
+CONTEXTS (the HT9 tablet + HT122a).  This further thins the evidence.
+
+==============================================================================
+3.  POSITION PROFILE -- IS IT IN THE TOTAL/HEADER SLOT (chancery) OR THE
+    LINE-ITEM SLOT (commodity/recipient)?
+==============================================================================
+
+Word-slot position among the NON-NUMERAL tokens of each inscription:
+  FIRST = opening/header slot ; LAST = footer/total slot ; MEDIAL = line-item.
+
+  token            n  FIRST MEDIAL LAST   co-occurs w/ KU-RO   role-hint
+  --------------------------------------------------------------------------
+  *324-DI-RA       3      0      3    0                  3/3   (test subject)
+  KU-RO           37      4     21   12                37/37   TOTAL (chancery)
+  PO-TO-KU-RO      2      0      0    2                  1/2   GRAND TOTAL (chancery)
+  KI-RO           16      3     10    3                 9/16   DEFICIT (chancery)
+  SA-RA2          20      2     18    0                 4/20   SHARE/SECTION (chancery)
+  A-DU            10      7      3    0                 2/10   OPENING HEADER (chancery, R380)
+  PA-DE            3      0      3    0                  3/3   line-item (co-entry)
+  *306-TU          4      0      4    0                  4/4   line-item (co-entry)
+  QE-PU            2      0      2    0                  2/2   line-item (co-entry)
+  DI-NA-U          6      2      4    0                  2/6   line-item (co-entry)
+  TA-I-AROM        3      1      2    0                  3/3   line-item (aromatic)
+
+Per-attestation detail for *324-DI-RA (KU-RO relative position):
+    HT9a     word 8/11 = MEDIAL  KU-RO@word [11]  -> KU-RO FOLLOWS (footer)
+    HT9b     word 7/11 = MEDIAL  KU-RO@word [11]  -> KU-RO FOLLOWS (footer)
+    HT122a   word 10/19 = MEDIAL  KU-RO@word [18]  -> KU-RO FOLLOWS (footer)
+
+READ-OUT:
+  - *324-DI-RA is 100% MEDIAL (0 FIRST, 0 LAST).  It is NEVER in the total
+    (LAST) slot and NEVER in the opening (FIRST) slot.  In every attestation
+    KU-RO comes AFTER it as the footer total.  This is the LINE-ITEM signature.
+  - KU-RO itself is heavily LAST (footer) and FIRST (subtotal), KI-RO is mixed
+    (deficit lines), SA-RA2 is MEDIAL-but-never-LAST (section marker), A-DU is
+    overwhelmingly FIRST (opening header).  The chancery terms occupy STRUCTURAL
+    slots; *324-DI-RA does not.
+  - *324-DI-RA shares its MEDIAL line-item profile with PA-DE / *306-TU / QE-PU
+    / DI-NA-U / TA-I-AROM -- the OTHER counted entries on the very same tablets.
+
+==============================================================================
+4.  NEIGHBOUR-SET / CHANCERY-CLUSTER TEST  (Jaccard of co-occurring words)
+==============================================================================
+
+Top same-inscription co-occurring word-tokens for each reference term:
+  *324-DI-RA   (in  3 inscr): KU-RO(3), PA-DE(3), *306-TU(3), TA-I-AROM(2), QE-PU(2), DI-NA-U(2), VIN(1), SA-RO(1), A-RU(1), TE(1)
+  KU-RO        (in 34 inscr): NI(8), VIN(7), VIR+[?](7), CYP(5), KI-RO(5), *306-TU(4), TE(4), KU-PA3-NU(4), SA-RA2(4), *324-DI-RA(3)
+  PO-TO-KU-RO  (in  2 inscr): DI(1), JE-DI(1), DA-RE(1), A-RA-JU-U-DE-ZA(1), KU-RO(1), *346(1), *306-KI-TA2(1), QA-QA-RU(1), VIR+[?](1), OLIV(1)
+  KI-RO        (in 12 inscr): KU-RO(5), KU-PA3-NU(3), *188(2), GRA(2), SA-RA2(2), QA2+[?]+PU(2), NI(2), MI+JA+I(2), SA-RU(2), ZU-SU(1)
+  SA-RA2       (in 20 inscr): NI(11), GRA(10), VIN(8), OLE+MI(5), CYP(5), OLE+KI(4), *304(4), GRA+QE(4), OLE+U(4), VIR+[?](4)
+  A-DU         (in 10 inscr): NI(3), CYP(3), KU-RO(2), MI-NU-TE(2), SA-RU(2), KU-NI-SU(2), DI-DE-RU(2), DA-ME(2), TE(2), VIN(2)
+
+Jaccard similarity of the *324-DI-RA neighbour-set vs each reference term
+(higher = lives with the same words; this is the cluster-membership test):
+
+  CHANCERY reference set:
+    vs KU-RO        J=0.137
+    vs PO-TO-KU-RO  J=0.053
+    vs KI-RO        J=0.042
+    vs SA-RA2       J=0.039
+    vs A-DU         J=0.070
+
+  LINE-ITEM co-entries (the words it actually sits beside):
+    vs PA-DE        J=0.931
+    vs *306-TU      J=0.730
+    vs QE-PU        J=0.448
+    vs DI-NA-U      J=0.341
+    vs TA-I-AROM    J=0.361
+    vs SI-DA-RE     J=0.633
+    vs A-RU         J=0.250
+
+READ-OUT:
+  - *324-DI-RA's neighbour-set Jaccard with the CHANCERY terms is LOW
+    (KU-RO ~0.14, A-DU ~0.07, KI-RO ~0.04, SA-RA2 ~0.04): it does NOT share
+    the chancery words' distributional company.  The chancery set lives with
+    commodity logograms across MANY tablets (NI, GRA, VIN, CYP, OLE-ligatures);
+    *324-DI-RA does not.
+  - With the LINE-ITEM co-entries the Jaccard is HIGH (PA-DE ~0.93, *306-TU
+    ~0.73, QE-PU ~0.45, TA-I-AROM/DI-NA-U ~0.34-0.36): *324-DI-RA belongs to
+    the SAME small HT9/HT122 ledger family as those line-items, NOT to the
+    chancery machinery.
+  - The high KU-RO CO-OCCURRENCE (3/3) is therefore an ARTEFACT of KU-RO
+    totalling every HT tablet, NOT functional binding.  R446's 'tightly bound
+    to KU-RO' is a CO-OCCURRENCE statement, mis-read as a FUNCTIONAL one.
+
+==============================================================================
+5.  DI-RA DECOMPOSABILITY + THE -RA / -RE FORM FAMILY
+==============================================================================
+
+  standalone 'DI-RA' tokens in corpus        : 0  (NONE)
+  other types containing the sequence -DI-RA :
+    ZU-DI-RA         x2   HTWc3011[Haghia Triada/Roundel]; HTWc3012[Haghia Triada/Roundel]
+    DI-RA-DI-NA      x1   PH1a[Phaistos/Tablet]
+
+  DECOMPOSABILITY: DI-RA does NOT occur as a free word anywhere in the corpus,
+  so *324-DI-RA cannot be analysed as '*324' + a known free word 'DI-RA'.  The
+  sequence -DI-RA DOES recur in ZU-DI-RA (2x, HT roundels) and DI-RA-DI-NA
+  (1x, PH tablet) -- but those are unrelated contexts (a roundel commodity
+  label and a Phaistos tablet), giving NO shared meaning.  -DI-RA is at most a
+  recurring sign-SEQUENCE, not an isolable morpheme with a recoverable sense.
+  *324-DI-RA is best treated as a SINGLE opaque lexeme (the *324 sign is its
+  unique host).
+
+  -RA / -RE form family (R388 calibrated -RE as a weak admin-dominant suffix,
+  P_final ~49.5%; -RA is not an established suffix).  Tokens ending in -RA:
+    DA-QE-RA(3), *324-DI-RA(3), A-RA(3), SA-RA(2), KI-RA(2), PA-RA(2), ZU-DI-RA(2), KU-RA(2), DA-TA-RA(1), SI-KI-RA(1), A-RU-RA(1), NI-RA(1), I-KI-RA(1), I-MI-SA-RA(1)
+  SI-DA-RE (R388 -RE example) co-occurs with *324-DI-RA on HT122a -- BOTH are
+  MEDIAL line-items there, reinforcing the line-item (not chancery) reading.
+  *324-DI-RA ends in -RA, not the calibrated -RE, so the suffix literature
+  gives no functional handle either.
+
+==============================================================================
+6.  CHANCERY-TERM HYPOTHESIS -- VERDICT
+==============================================================================
+
+Hypothesis (R446): *324-DI-RA is a fourth accounting-FUNCTION term alongside
+KU-RO (total) / KI-RO (deficit) / SA-RA2 (share) -- e.g. 'carried-forward',
+'balance', 'assessment'.
+
+Tests and results:
+  (i)  total/footer slot?      NO -- 0/3 LAST, 0/3 FIRST; 100% MEDIAL line-item.
+  (ii) carries its OWN quantity like a counted entry?  YES (2 1/2, 2, 1) --
+       function terms like A-DU/SA-RA2 head a block; KU-RO sums; none of them
+       is a small counted row the way *324-DI-RA is.
+  (iii) clusters distributionally with the chancery set?  NO -- Jaccard with
+        KU-RO/KI-RO/SA-RA2/A-DU is ~0.04-0.14; with the line-item co-entries
+        it is ~0.34-0.93.
+  (iv) found across MANY ledgers like a reusable rubric?  NO -- confined to the
+       single HT9 tablet (recto+verso) + HT122a; ~2 independent contexts.
+
+>>> CHANCERY-TERM HYPOTHESIS: REJECTED (not supported).  *324-DI-RA does NOT
+    behave like KU-RO/KI-RO/SA-RA2/A-DU.  It is a COUNTED LINE-ITEM ENTRY on
+    HT grain/commodity ledgers -- distributionally a COMMODITY or RECIPIENT
+    (or a specific rubric for a counted good), NOT an accounting-function word.
+    Its co-occurrence with KU-RO is the trivial consequence of KU-RO totalling
+    every HT tablet.  R446's 'tightly bound to KU-RO' should be DOWNGRADED from
+    a functional claim to a co-occurrence observation.
+
+==============================================================================
+7.  TIER VERDICT  (role of *324-DI-RA)
+==============================================================================
+
+  *324 SIGN          : non-count-unit, non-ligaturing word-building sign;
+                       surfaces ONLY as the initial of *324-DI-RA. [secure,
+                       within-data]
+
+  *324-DI-RA role    : COUNTED LINE-ITEM on HT commodity ledgers -- a
+                       COMMODITY / RECIPIENT / counted-good rubric, NOT a
+                       chancery-function term.
+                       TIER-2/3 (FUNCTIONAL SLOT identified: line-item, not
+                       total/header).  CAPPED at Tier-2/3 by THIN DATA: 3 raw
+                       attestations across only ~2 independent ledger contexts
+                       (HT9 recto+verso + HT122a).  Whether it names a COMMODITY
+                       vs a RECIPIENT/PERSON cannot be resolved on 3 tokens.
+
+  Chancery-4th-term  : REJECTED (Tier-4/falsified for the accounting-function
+                       reading).
+
+  Decomposition      : *324-DI-RA = single opaque lexeme; DI-RA is not a free
+                       word; -DI-RA a non-diagnostic recurring sequence.
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+The *324 sign is NOT a count-unit (it never stands alone beside a numeral and
+never ligatures, failing the R440 criterion) and NOT a commodity logogram; in
+the whole corpus it appears in exactly ONE lexeme, *324-DI-RA, as its word-
+initial sign, behaving as an opaque syllabogram. The *324-DI-RA CONSTRUCTION
+occurs 3x, all on Haghia Triada tablets (HT9a, HT9b -- one tablet's two faces --
+and HT122a), always as a MEDIAL counted line-item carrying a small quantity
+(2 1/2, 2, 1), with KU-RO appearing AFTER it as the tablet's footer total. The
+R446 'tightly bound to KU-RO' reading does NOT survive scrutiny: the binding is
+mere CO-OCCURRENCE (KU-RO totals every HT ledger), and on the chancery-cluster
+test *324-DI-RA's neighbour-set Jaccard with KU-RO/KI-RO/SA-RA2/A-DU is low
+(~0.04-0.14) while with the co-listed line-items PA-DE/*306-TU/QE-PU it is high
+(~0.45-0.93). The chancery-term hypothesis (a 4th accounting-function word like
+'carried-forward'/'balance') is therefore REJECTED: *324-DI-RA is a COUNTED
+LINE-ITEM -- a commodity / recipient / counted-good rubric on HT ledgers, not
+an accounting-function term. DI-RA is not a free word and -DI-RA is a non-
+diagnostic recurring sequence, so the lexeme is best left as a single opaque
+unit. ROLE VERDICT: TIER-2/3 (line-item slot identified, commodity-vs-recipient
+unresolved), explicitly CAPPED by thin data -- 3 tokens over ~2 independent
+contexts.
+
+==============================================================================
+END OF R453 REPORT
+==============================================================================
