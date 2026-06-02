@@ -292,6 +292,46 @@ target is CONCRETE and SMALL (~48 recurring lexical types, 8% read), and
 the LinA-vs-LinB picture is mixed continuity (shared grain-first order +
 logogram set; divergent metrology + no-gender-on-people + no-perfumery).
 
+## 9. R452-R457 discovery batch (complete) — frontier + structure
+
+- **R452 opaque-target deep-dive:** of R446's 14 opaque recurring lexical
+  targets, 6 get a TIER-2 administrative-ROLE verdict by function-recovery
+  (I-RA2 = seal-tag PN; *324-DI-RA/PA-DE/U-*325-ZA/TE-TU = HT commodity-
+  ledger entries; SI-PI-KI = Zakros quantified cult offering); 8 stay
+  TIER-3. Frontier shrinks from "14 unread words" to "8 unresolved slots."
+  ZERO external parallels (function-recovery, not phonetics; R350/R441).
+- **R453 *324-DI-RA:** CORRECTS R446 — it is a medial COUNTED LINE-ITEM,
+  NOT a chancery term (the "KU-RO binding" was trivial — KU-RO totals every
+  HT tablet); chancery-4th-term hypothesis rejected on position +
+  neighbour-cluster.
+- **R454 named-allocation genre:** 96 tablets, HT-dominant (not KH-specific);
+  two poles of ONE redistributive apparatus — an assessment pole (HT GRA
+  contribution ledgers, stable 39-name roster incl. 9 R433 hubs) and a rare
+  Khania distribution pole (KH7a named ration draw). Standard commodity /
+  variable amount (individuated, not flat dole). LinB An-series functional
+  parallel, NULL phonetic.
+- **R455 DA- prefix:** NULL — DA- is a frequent stem-initial, NOT a prefix
+  (z=-0.37/-0.67 vs the KU-/A-/SI-/KI- control panel; role-heterogeneous).
+  Consistent with the isolating-leaning weak-prefixal typology (R411).
+- **R456 closing-formula:** register-specific graded closers — cult closes
+  on SI-RU-TE (18x over base = the libation pericope's terminal slot);
+  admin closes on a commodity coda +/- KU-RO (the grand-total KU-RO is final
+  on 62.5% of its tablets, refining R335/R397); confirmed OPENER/CLOSER
+  ASYMMETRY (A-DU/A-TA-I-*301-WA-JA open but never close).
+- **R457 CYP aromatic subsystem:** the third commodity domain — a small
+  high-value specialty register (sole aromatic ideogram CYP, sub-typed
+  CYP+D/CYP+E, most-fractional commodity, own ledger CYP>FIG>VIN). Khania
+  enrichment is by INCIDENCE not volume; Khania = aromatic/luxury/textile
+  hub vs HT's bulk grain-and-oil machine. KU-PA3-NU = the PN Kupanos, NOT
+  ku-pa-ro (R441-disciplined NULL).
+
+Net: the opaque lexical frontier is now ~8 unresolved slots (the rest
+role-assigned); the administrative-genre map adds the named-allocation
+apparatus (assessment + distribution poles) and the third commodity domain
+(aromatics, Khania-centred); the closing-formula + opener/closer asymmetry
+complete the inscription-structure grammar; and DA- is confirmed NOT a
+prefix (isolating-leaning typology holds).
+
 ---
 
 *Authoritative as of git round R452 (commit chain through fcb4111;

@@ -1784,6 +1784,32 @@ is shared. Net: the administrative architecture is finely mapped, the
 lexical target is concrete and small (~48 types), and LinA-vs-LinB is mixed
 continuity (shared order + logograms; divergent metrology, gender, perfumery).
 
+**Round 452-457 discovery batch (May 2026) — frontier + structure.** (i)
+R452: of R446's 14 opaque recurring lexical targets, 6 get a TIER-2
+administrative-ROLE verdict by function-recovery (I-RA2 seal-tag PN;
+*324-DI-RA/PA-DE/U-*325-ZA/TE-TU HT commodity-ledger entries; SI-PI-KI
+Zakros cult offering), shrinking the frontier from 14 unread words to 8
+unresolved slots; zero external parallels (function-recovery, not phonetics).
+(ii) R453: *324-DI-RA is a counted line-item, NOT a chancery term (corrects
+R446; the KU-RO "binding" was trivial). (iii) R454: the named-allocation
+tablet is a real recurrent genre (96 tablets, HT-dominant) — two poles of
+one redistributive apparatus (HT GRA assessment ledgers with a stable
+39-name roster + a rare Khania KH7a distribution pole); standard commodity/
+variable amount; LinB An-series functional parallel, NULL phonetic. (iv)
+R455: DA- is NOT a prefix (NULL; a frequent stem-initial, z=-0.37/-0.67 vs
+control initials) — consistent with the isolating-leaning typology. (v)
+R456: register-specific closing formulae — cult closes on SI-RU-TE (18x over
+base), admin on a commodity coda +/- KU-RO (final on 62.5% of KU-RO tablets);
+confirmed opener/closer asymmetry (A-DU/A-TA-I-*301-WA-JA open but never
+close). (vi) R457: the CYP/Cyperus aromatic subsystem (third commodity domain
+after grain/oil) — a small high-value specialty register heading its own
+ledger (CYP>FIG>VIN); Khania = aromatic/luxury/textile hub (enrichment by
+incidence, not volume) vs HT's bulk grain-and-oil machine; KU-PA3-NU = the
+PN Kupanos, not ku-pa-ro. Net: the opaque lexical frontier is now ~8
+unresolved slots; the administrative-genre map gains the named-allocation
+apparatus + the aromatic domain; inscription-structure grammar gains the
+closing formula + opener/closer asymmetry; DA- confirmed not a prefix.
+
 ---
 
-*Last updated: 2026-05-31 (Rounds 410-452; critical self-audit + high-power re-analysis + 3 discovery batches; supersedes earlier headline framing of the chain-composite, AUC, and RU-KI-TO-anchor claims; R446 corrects the R444 lexical-core denominator and flags the PN-classifier as a length-proxy)*
+*Last updated: 2026-05-31 (Rounds 410-459; critical self-audit + high-power re-analysis + 4 discovery batches; supersedes earlier headline framing of the chain-composite, AUC, and RU-KI-TO-anchor claims; R446 corrects the R444 lexical-core denominator and flags the PN-classifier as a length-proxy; R453 corrects the R446 *324-DI-RA chancery framing)*
