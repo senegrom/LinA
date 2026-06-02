@@ -572,6 +572,29 @@ Bayesian Synthesis and Falsifiability Audit (Round 32).
 github.com/senegrom/LinA, WHITE_PAPER_v3.md.
 ```
 
+**Rounds 434-489 administrative-system synthesis (June 2026, Opus 4.8):**
+A long arc that assembled the descriptive layer into one coherent picture
+(full detail in STATE_R417.md §8-12, FINDINGS.md, dashboard_v3.html;
+MONOGRAPH.md §35.10). A whole-corpus genre classifier (R476) shows the corpus
+is a palace ECONOMY (the HT account spine) wrapped in two SEALING subsystems —
+the HT nodule = person/WHO, the Khania roundel = commodity/WHAT (R450) — and a
+CULT register. Both administrative registers obey rigid positional slot
+templates: the libation pericope (R462, C=1.0) and the ledger entry
+PN<CLF<COM<NUM (R478, C=0.992); the chancery is a ~5-operator functional
+closed class (KU-RO/PO-TO-KU-RO/KI-RO/SA-RA2/A-DU; R477). The commodity ladder
+is complete (grain > oil > wine ≈ figs ≈ olives > Cyperus/aromatics >
+livestock > textile=NULL; R445/R448/R457/R470/R479/R480/R484); integers are
+additive Aegean (R475), only J=½ pinned among fractions (R468). A LinA-vs-LinB
+admin-format comparison (R481) finds the SAME bookkeeping system with specific
+Mycenaean reforms (split metrology; human gender) — a SCRIPT-ADMINISTRATIVE
+continuity that is explicitly **firewalled** from the linguistic-affiliation
+question (still a ~16%-posterior hypothesis, untouched). Two more corrections:
+the SE-TO-I-JA anchor is a Prassa cult-vessel ethnikon, not an HT admin
+toponym (R466); the "Khania textile hub" collapses under a roundel baseline
+(R480). The opaque lexical frontier is now precisely diagnosed at ~10 slots,
+blocked by LinA's own name-shaped slot grammar, with zero phonetic value
+recovered — consistent with the R350/R441 function-not-phonetics ceiling.
+
 **Rounds 410-415 critical self-audit (May 2026, Opus 4.8):** A max-effort
 internal red-team (R410) corrected several headline framings, and the
 project endorses the corrections. (a) The **16-event chain Fisher

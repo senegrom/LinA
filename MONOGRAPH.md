@@ -1933,6 +1933,92 @@ reached by VERIFYING R421's downgrade claim against the corpus rather than
 relaying it — and it confirmed the downgrade while refining the I-DA part,
 reinforcing the R410 lesson that even the flagship anchor deserves a check.
 
+### 35.10 R425-R484 Administrative-System Synthesis Arc
+
+Roughly sixty further rounds (git rounds ~425-489), run under Opus 4.8 with
+the audit discipline as a standing constraint, assembled the descriptive
+layer into a single coherent picture of the Linear A administrative system.
+They are summarized here; the round-by-round detail lives in STATE_R417.md
+(sections 8-12), FINDINGS.md, and dashboard_v3.html.
+
+**The document-genre map and the two sealing systems.** A transparent
+rule-based classifier over all 1,721 inscriptions (R476) resolves the corpus
+into ~12 functional genres: it is a palace ECONOMY (the Hagia Triada account
+spine — commodity ledgers, named-allocation/assessment rosters, KI-RO arrears
+lists, VIR personnel musters) wrapped in two SEALING subsystems and a
+pan-Aegean CULT register. The two sealing systems were characterized from the
+inside: the HT nodule (the "Wa" series) encodes the person/WHO and the Khania
+roundel encodes the commodity-or-object/WHAT (R450). The whole 858-nodule HT
+Wa archive is block-structured — identical tags occupy contiguous catalogue
+runs (29 runs vs a shuffle null of 720±10, z=-69) worked by dedicated scribal
+hands (z=-20) — i.e. per-tag sealing dossiers, though the large blocks are
+single-sign per-CATEGORY tags and only the multi-sign head (DA-KA / I-RA2 /
+SI-KA) is per-PERSON (R460/R464). The roundel is a one-slot label whose
+quantity is carried OFF-text as rim seal-impressions, not as written numerals
+(R467); a distinct, Unicode/GORILA-validated object/vessel-class sign module
+(*4NN-VS) fills many of them, disjoint from the count-unit class (R473).
+
+**Two rigid slot grammars.** Both registers obey rigid positional templates.
+The libation/cult pericope has a canonical, near-invariant order
+(A-TA-I-*301-WA-JA < toponym < deity < U-NA-KA-NA-SI < I-PI-NA-MA < SI-RU-TE;
+order-consistency C=1.0 vs a 0.5 null, p=5e-5) realised in heavily abbreviated
+optional fills and firewalled from administration (R462). The administrative
+ledger entry has the parallel rigid order PN < CLF < COM < NUM (order derived,
+C=0.992 vs 0.50 null, p=5e-5), the numeral the sole obligatory final slot, the
+classifier optional and commodity-prefixing, invariant across genre (R478) —
+the within-entry analogue of the libation pericope. The chancery "grammatical"
+vocabulary is a small FUNCTIONAL closed class of ~5 operators — KU-RO total,
+PO-TO-KU-RO grand total, KI-RO deficit/owed, SA-RA2 commodity-disbursement
+header, and the ambiguous A-DU — defined by role/slot, since the operators are
+all formally name-shaped (R477); their arithmetic was tested (PO-TO-KU-RO
+nests subtotals to within one unit; KU-RO=Σentries closes ~61.5%; KI-RO is a
+structurally-realised deficit, not a flat balancing addend — R459/R469).
+
+**The commodity ladder, metrology and scale.** The commodity-subsystem series
+is now complete and ranked: grain (bulk) > oil > wine ≈ figs ≈ olives
+(secondary staples, ledger-borne, basket-bridging) > Cyperus/aromatics
+(a small Khania-centred specialty register) > livestock (a 1.6% subsystem, sex
+marked on caprids by distinct ideogram codepoints but never on people) >
+textile (a NULL — woven cloth is a single-document hapax). Commodity
+co-occurrence forms a soft staple-core/aromatic-core split (modularity Q=0.21)
+bridged by figs and wine (R445/R448/R457/R470/R479/R480/R484). The integer
+notation is a purely additive Aegean system (99.6% glyph/editor match) and the
+surviving economy administers O(10^4) bulk staples and ~10^3 personnel at
+palace/regional scale — but absolute unit sizes are not known, so every figure
+is relative (R475); on the fractions, corpus arithmetic still pins only J=1/2,
+all other signs underdetermined (R468, confirming R419).
+
+**People, places, time, typology, and the LinB comparison.** The named-agent
+network on the ledgers is a shallow, fragmented star around ~10 general-
+principal hubs with no commodity specialization (R471); the counted VIR
+workforce is ~1,538 person-units at estate/workshop scale, its *313 labels
+per-document not co-tiered (R442/R474). The administratively-used toponyms are
+a HT-centred handful (PA-I-TO, U-MI-NA-SI, SU-KI-RI-TA) with no reach network,
+and the SE-TO-I-JA anchor was corrected to a Prassa cult-vessel ethnikon
+(R466). Name-formation morphology is pan-Cretan and productive (A-, U-NA-,
+JA-SA-; a broad word-final -E class, of which the substrate-relevant -(J)E is
+a real but minor subset) with no site-local onomastic signature (R461). The
+corpus is diachronically FLAT (R458) and information-theoretically constrained
+(within-word mutual information +0.60 bits over a frequency-matched shuffle,
+z=+37 — R463), corroborating the isolating-leaning/phonotactic typology. Each
+site is a distinct archive (HT account-spine, Khania WHAT+aromatic specialist,
+Zakros/sanctuaries cult-vessel, Malia leather niche, early Phaistos — R482). A
+systematic LinA-vs-LinB administrative-format comparison (R481) finds the two
+scripts share the SAME bookkeeping system (16-feature tally: 11 continuity, 2
+divergence), the divergences being specific Mycenaean reforms — LinB's split
+dry/liquid metrology vs LinA's single universal fraction system, and LinB's
+human gender-marking vs LinA's gender-on-livestock. This is the decisive
+methodological point of the arc: LinA->LinB ADMINISTRATIVE continuity is a
+fact about a shared SCRIPT-ADMINISTRATIVE TRADITION and says nothing about
+what LANGUAGE Linear A encodes — it must not be conflated with the substrate-
+affiliation inference, which remains an explicitly-flagged ~16%-posterior
+hypothesis, untouched by this entire descriptive arc. The opaque lexical
+frontier is now precisely diagnosed at ~10 unresolved slots, blocked not by
+missing tools but by LinA's own name-shaped slot grammar (a quantified
+name-shaped entry head is equally a contributor name or a hoisted commodity),
+with zero phonetic value recovered (R452/R483) — fully consistent with the
+R350/R441 ceiling: this program recovers FUNCTION, not phonetic readings.
+
 ---
 
 
