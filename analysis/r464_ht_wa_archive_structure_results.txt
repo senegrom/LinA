@@ -1,0 +1,219 @@
+==============================================================================
+R464 -- HT Wa NODULE ARCHIVE: CONTIGUOUS SINGLE-TAG DEDICATED-HAND BLOCKS?
+        does the whole archive replicate the R460 I-RA2 block pattern?
+==============================================================================
+
+Corpus       : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json
+Inscriptions : 1721
+RNG seed     : 464   shuffles per null: 20000
+DISCIPLINE   : descriptive archive structure ONLY. NO phonetic reading.
+               'these tags are names' is OFF-LIMITS except flagged spec.
+               Block structure is descriptive; small blocks hedged.
+
+==============================================================================
+0.  ARCHIVE CENSUS
+------------------------------------------------------------------------------
+  HT Wa nodules (HTWa* records) : 858
+  supports : {'Nodule': 858}
+  sites    : {'Haghia Triada': 858}
+  periods  : {None: 858}
+
+  CATALOGUE-NUMBER AUDIT
+    parseable HTWa<number> ids : 858 / 858
+    unparseable ids            : []
+    number range               : 1001 .. 1861
+    duplicate numbers (bis etc): [1021]  (e.g. HTWa1021 + HTWa1021bis share 1021)
+
+  distinct tag-tokens (incl. compounds) : 32
+  distinct scribal hands                : 51
+  nodules with an attributed hand       : 364 / 858 (42.4%)
+  *** SMALL-N WARNING: many tags are hapax/few-token blocks; the big
+      signal rests on a handful of large blocks (*301, KU, KA, SI, RO).
+
+==============================================================================
+1.  ONE-TAG-PER-NODULE / UNQUANTIFIED / COMMODITY-FREE RATES
+------------------------------------------------------------------------------
+  exactly ONE content token (sole tag)  : 854/858 (99.5%)
+  empty / illegible (0 tokens)          : 0/858
+  multi-token (>1 token)                : 4/858 -> ['HTWa1019', 'HTWa1020', 'HTWa1021', 'HTWa1021bis']
+  records carrying a genuine NUMERAL/fraction : 5/858 (0.6%)  -> ['HTWa1020', 'HTWa1021', 'HTWa1021bis', 'HTWa1023', 'HTWa1024']
+    (numeral detector self-corrected: subscript syllabogram digits e.g.
+     I-RA2's '2', and *NNN logogram-ID digits, are NOT counted as quantities)
+  records carrying ANY commodity logogram     : 2/858 (0.2%)  -> ['HTWa1020', 'HTWa1021bis']
+
+  READING: 99.5% of HT Wa nodules bear a SINGLE tag; 99.8% carry NO
+  commodity logogram and 99.4% carry NO numeral. EVERY numeral- or
+  commodity-bearing record falls in ONE short transition zone (HTWa1019-1024).
+  This generalises the I-RA2 profile (sole tag, unquantified, commodity-free)
+  to essentially the whole archive.
+
+==============================================================================
+2.  CATALOGUE-ORDERED BLOCK MAP  +  GLOBAL CONTIGUITY STATISTIC
+------------------------------------------------------------------------------
+  Collapse maximal runs of identical adjacent tags (catalogue order).
+  A 'block' = a maximal contiguous run of one tag-token.
+
+  DA-KA                    ids 1001-1005    n=   5  hands={'HT Wa Scribe 50': 4, 'HT Wa Scribe 51': 1}
+  I-RA₂                    ids 1006-1013    n=   8  hands={'HT Wa Scribe 52': 3, 'HT Wa Scribe 53': 4}
+  SI-KA                    ids 1014-1018    n=   5  hands={'HT Wa Scribe 54': 3, 'HT Wa Scribe 51': 1}
+  PA-TA-NE|SI-TU           ids 1019         n=   1  hands={}
+  *304+PA-KU-PA|¹⁄₄|JE-TA-NA ids 1020         n=   1  hands={}
+  *188-DU|𐄁|³⁄₄|SI+SE-RA+KA ids 1021         n=   1  hands={}
+  *304+PA-CYP+D|3          ids 1021         n=   1  hands={}
+  I+*301                   ids 1022         n=   1  hands={'HT Wa Scribe 55': 1}
+  ¹⁄₄                      ids 1023-1024    n=   2  hands={}
+  *905-*301                ids 1025         n=   1  hands={'HT Wa Scribe 57': 1}
+  E-*301                   ids 1026         n=   1  hands={}
+  KA-SI                    ids 1027         n=   1  hands={}
+  SI-KA                    ids 1028         n=   1  hands={}
+  *301-*301                ids 1029-1030    n=   2  hands={'HT Wa Scribe 58': 1}
+  DA                       ids 1031         n=   1  hands={}
+  RO                       ids 1032-1121    n=  88  hands={'HT Wa Scribe 34': 1, 'HT Wa Scribe 60': 1, 'HT Wa Scribe 59': 1, 'HT Wa Scribe 61': 1, 'HT Wa Scribe 62': 1}
+  TE                       ids 1122-1146    n=  25  hands={'HT Wa Scribe 55': 1, 'HT Wa Scribe 56': 1, 'HT Wa Scribe 57': 1, 'HT Wa Scribe 58': 1, 'HT Wa Scribe 59': 2, 'HT Wa Scribe 60': 1}
+  A                        ids 1147-1149    n=   3  hands={'HT Wa Scribe 61': 1, 'HT Wa Scribe 62': 1}
+  I                        ids 1150-1174    n=  25  hands={'HT Wa Scribe 63': 17, 'HT Wa Scribe 64': 1, 'HT Wa Scribe 65': 2, 'HT Wa Scribe 66': 1, 'HT Wa Scribe 67': 1}
+  SI                       ids 1175-1266    n=  92  hands={'HT Wa Scribe 68': 40, 'HT Wa Scribe 69': 10, 'HT Wa Scribe 70': 2}
+  TA                       ids 1267-1278    n=  12  hands={'HT Wa Scribe 71': 8, 'HT Wa Scribe 72': 1, 'HT Wa Scribe 73': 1}
+  O                        ids 1279-1281    n=   3  hands={'HT Wa Scribe 74': 2, 'HT Wa Scribe 75': 1}
+  ZE                       ids 1282-1321    n=  40  hands={'HT Wa Scribe 76': 7, 'HT Wa Scribe 79': 2, 'HT Wa Scribe 78': 1, 'HT Wa Scribe 80': 2, 'HT Wa Scribe 81': 2, 'HT Wa Scribe 82': 1, 'HT Wa Scribe 83': 2, 'HT Wa Scribe 77': 2}
+  KA                       ids 1322-1470    n= 149  hands={}
+  KU                       ids 1471-1622    n= 151  hands={'HT Wa Scribe 84': 41, 'HT Wa Scribe 85': 5, 'HT Wa Scribe 86': 3, 'HT Wa Scribe 87': 14, 'HT Wa Scribe 88': 2, 'HT Wa Scribe 89': 12, 'HT Wa Scribe 90': 16, 'HT Wa Scribe 91': 2, 'HT Wa Scribe 92': 5, 'HT Wa Scribe 93': 5, 'HT Wa Scribe 94': 1, 'HT Wa Scribe 96': 1}
+  *301                     ids 1623-1848    n= 225  hands={'HT Wa Scribe 10': 103, 'HT Wa Scribe 97': 4, 'HT Wa Scribe 99': 2, 'HT Wa Scribe 98': 9}
+  *365                     ids 1849         n=   1  hands={}
+  *366                     ids 1850         n=   1  hands={}
+  *367                     ids 1851         n=   1  hands={}
+  *368                     ids 1852         n=   1  hands={}
+  *369                     ids 1853         n=   1  hands={}
+  *370                     ids 1854         n=   1  hands={}
+  𐝫                        ids 1855-1861    n=   7  hands={}
+
+  CONTIGUITY (single-token stream, n=854, 28 tag-types):
+    observed maximal runs            : 29
+    minimum possible (perfect blocks): 28
+    maximum possible (full scatter)  : 854
+    mean run length                  : 29.45
+    CONTIGUITY INDEX (1=blocks,0=scatter) = 0.9988
+    tags occupying >1 run (not contiguous): {'SI-KA': 2}
+    -> 27/28 tag-types are PERFECTLY contiguous.
+
+  *** ORDERING-ARTIFACT CAVEAT (read before over-interpreting contiguity):
+      All 858 Wa nodules share ONE findspot {'Portico 11 and Room 13'} and ONE context
+      {'LMIB'}. The dataset gives NO independent find-axis (excavation lot,
+      box, layer) to prove the HTWa<number> sequence is the ANCIENT deposit
+      order. The contiguity above is therefore a property of the GORILA/
+      lineara.xyz CATALOGUE numbering; if the editors sorted same-tag
+      sealings together, contiguity is partly EDITORIAL, not purely ancient.
+      -> The contiguity claim is reported as 'the published catalogue is
+         block-ordered'; the ANCIENT-deposit reading is a (plausible but
+         unproven) inference. NOTE: the HAND-PURITY result (Section 3) is
+         NOT subject to this confound -- scribal hands are an independent
+         ancient signal, and no big-block hand is impure regardless of order.
+
+==============================================================================
+3.  PER-HAND TAG PURITY  (does each hand write only one tag-token?)
+------------------------------------------------------------------------------
+  attributed hands                 : 51
+  hands writing exactly ONE tag    : 43/51 (84.3%)
+  mean per-hand tag-entropy (bits) : 0.1553  (0 = perfectly pure)
+  nodule-weighted mean entropy     : 0.0460
+
+  IMPURE HANDS (>1 tag) -- confined to head/seams, or roaming the bulk?
+    HT Wa Scribe 59        tags={'RO': 1, 'TE': 2}  catalog=1045..1145  blocks=[15, 16] adjacent=True head-region=True single-stray=True
+    HT Wa Scribe 51        tags={'DA-KA': 1, 'SI-KA': 1}  catalog=1005..1017  blocks=[0, 2] adjacent=False head-region=True single-stray=True
+    HT Wa Scribe 55        tags={'I+*301': 1, 'TE': 1}  catalog=1022..1122  blocks=[7, 16] adjacent=False head-region=True single-stray=True
+    HT Wa Scribe 57        tags={'*905-*301': 1, 'TE': 1}  catalog=1025..1125  blocks=[9, 16] adjacent=False head-region=True single-stray=True
+    HT Wa Scribe 58        tags={'*301-*301': 1, 'TE': 1}  catalog=1030..1130  blocks=[13, 16] adjacent=False head-region=True single-stray=True
+    HT Wa Scribe 60        tags={'RO': 1, 'TE': 1}  catalog=1041..1141  blocks=[15, 16] adjacent=True head-region=True single-stray=True
+    HT Wa Scribe 61        tags={'RO': 1, 'A': 1}  catalog=1047..1147  blocks=[15, 17] adjacent=False head-region=True single-stray=True
+    HT Wa Scribe 62        tags={'RO': 1, 'A': 1}  catalog=1048..1148  blocks=[15, 17] adjacent=False head-region=True single-stray=True
+
+  -> impure hands: 8.  ADJACENT-block straddlers: 2/8.
+     Confined to the catalogue HEAD/seam region (n<=~1150): 8/8.
+     Impurity is a SINGLE stray nodule (not an even split): 8/8.
+     READING: NO impure hand reaches into the big single-sign bulk (SI/KA/KU/*301,
+     n>1150); all 'mixing' is a 1-off pickup at the RO/TE/A seam or in the
+     messy 1019-1031 transition. The bulk blocks have STRICTLY pure hands.
+
+  PER-BLOCK hand dedication (attributed nodules only):
+  tag                     #att  #hands  top-hand-share
+    DA-KA                      5       2  0.80
+    I-RA₂                      7       2  0.57
+    SI-KA                      4       2  0.75
+    I+*301                     1       1  1.00
+    *905-*301                  1       1  1.00
+    *301-*301                  1       1  1.00
+    RO                         5       5  0.20
+    TE                         7       6  0.29
+    A                          2       2  0.50
+    I                         22       5  0.77
+    SI                        52       3  0.77
+    TA                        10       3  0.80
+    O                          3       2  0.67
+    ZE                        19       8  0.37
+    KU                       107      12  0.38
+    *301                     118       4  0.87
+
+  NOTE/ASYMMETRY: large blocks with ZERO attributed hands: ['KA', '\U0001076b']
+  (e.g. KA, n=149, has NO scribal attribution in the data -- a coverage
+   gap, not evidence of mixing; treat hand-purity as conditional on
+   the 364-nodule attributed subset.)
+
+==============================================================================
+4.  NULL MODELS  (is the block structure beyond chance?)
+------------------------------------------------------------------------------
+  (a) TAG-CONTIGUITY null (shuffle tags over 854 positions):
+      observed runs            : 29
+      null runs  mean+-sd      : 720.3 +- 10.0
+      null runs  min..max      : 678..764
+      z (obs vs null)          : -68.8  (large negative = far blockier)
+      p(null runs <= observed) : 5e-05  (< 5.0e-05 reported as < 1/20000)
+      DEGENERACY CHECK: null spans 678..764 (sd=10.0>0) and is FAR above obs=29 -> null is non-degenerate.
+
+  (b) HAND-PURITY null (shuffle 364 hand labels, tags fixed):
+      observed mean per-hand entropy : 0.1553 bits
+      null mean entropy  mean+-sd    : 1.0111 +- 0.0427
+      null entropy  min..max         : 0.839..1.160
+      z (obs vs null)                : -20.0  (large negative = far purer)
+      p(null entropy <= observed)    : 5e-05
+      DEGENERACY CHECK: null entropy spans 0.84..1.16 (sd=0.043>0); obs=0.155 sits at/below the null minimum.
+
+==============================================================================
+5.  PICTURE / VERDICT
+------------------------------------------------------------------------------
+  The HT Wa archive (N=858 nodules, 28 single-tag types,
+  51 hands) is organised as a SEQUENCE OF CONTIGUOUS,
+  SINGLE-TAG BLOCKS, each worked by a small dedicated hand-set:
+    * 100% of nodules bear exactly ONE tag; 100% carry no commodity; 99% no numeral.
+    * Contiguity index = 0.999 (1=perfect blocks); 27/28 tags perfectly contiguous;
+      observed 29 runs vs null 720+-10  (z=-69, p=5e-05).
+      [CAVEAT: single findspot/context -> contiguity is of the CATALOGUE
+       numbering; ancient-deposit-order reading is plausible but unproven.]
+    * 43/51 attributed hands write ONE tag only; mean hand-entropy 0.155 bits vs null 1.01 (z=-20, p=5e-05).
+    * The 8 'impure' hands are ALL confined to the catalogue HEAD/seam
+      region (8/8, n<=~1150); each is a SINGLE stray pickup
+      (8/8); NONE reaches the big single-sign bulk. The few
+      multi-token / quantified / commodity records cluster in ONE short
+      transition zone (HTWa1019-1024). I-RA2 (1006-1013) is NOT special:
+      it is one block among 13 blocks of n>=5 (8 of n>=20) built the same way.
+    * CAVEAT: the largest single-sign tags (*301 n=225, KU 151, KA 149,
+      SI 92, RO 88) are SINGLE SIGNS -- under R460 these behave as
+      classifier/abbreviation 'count-unit' tags, NOT multi-sign names.
+      Multi-sign name-shaped blocks (DA-KA, I-RA2, SI-KA) are the SMALL
+      head of the catalogue (HTWa1001-1018). So the archive is block-
+      structured throughout, but only the head blocks are name-SHAPED;
+      the bulk are single-sign category tags. The block grammar is the
+      same; the tag SEMANTICS differ between head (names?) and bulk
+      (categories). 'per-PERSON dossiers' is secure ONLY for the multi-
+      sign head; the bulk is 'per-CATEGORY sealing dossiers'.
+
+  CEILING: 'the published HT Wa catalogue is block-ordered into per-TAG
+  sealing dossiers, each worked by dedicated administrative hand(s).' The
+  HAND-PURITY half (independent of numbering) is SECURE; the contiguity
+  half is secure FOR THE CATALOGUE and a plausible-but-unproven proxy for
+  ancient deposit order (single findspot, no independent find-axis). Whether
+  a given tag is a personal name (multi-sign head) or a commodity/category
+  classifier (single-sign bulk) is a SEPARATE, off-limits-phonetic question.
+
+==============================================================================
+END R464
+==============================================================================
