@@ -1,0 +1,361 @@
+==============================================================================
+R508 -- LINEAR-B-TRANSFER PHONETIC-READING TESTS vs THE SKELETON-MATCH NULL
+==============================================================================
+
+  PROPOSE-AND-FALSIFY. For a curated set of OPAQUE but recurring /
+  structurally-interesting Linear A words, PROPOSE the phonetic reading via
+  the standard AB sound-values transferred from Linear B, attach the single
+  best CITED external comparand (LB lexeme / Aegean toponym or theonym /
+  Greek-Anatolian-Semitic item), and TEST that match against the R421
+  SKELETON-MATCH NULL: how often does a RANDOM same-length LA word
+  (empirical secure-sign distribution) match the lexicon equally well? A
+  reading is SUPPORTED only if it beats the null on every gate. STRONG
+  PRIOR: NULL (R421 found the transfer frontier real but EXHAUSTED -- 0 new
+  substrate readings beat this null).
+
+  AFFILIATION FIREWALL (absolute): a reading that beats the null is STILL
+  NOT evidence for substrate affiliation (the ~16% posterior) and is NOT
+  used to move it. Descriptive phonetic-match testing and affiliation
+  inference are kept rigidly separate. No narrative hardening; the honest
+  count is reported. R464 numeral/subscript guard inherited via the R421
+  parser (PU2/PA3/RA2 are LEXEME signs).
+
+  seed=508   null draws per length bucket=40000   method imported VERBATIM from r421_linb_value_transfer_audit.py
+  pooled comparand lexicon: LB_GREEK=119, PREGREEK_BEEKES=36, AEGEAN_ONOM=22 (total 177)
+
+==============================================================================
+A.  THE SKELETON-MATCH NULL  *** THE MANDATORY DISCIPLINE NUMBER ***
+------------------------------------------------------------------------------
+  POOLED null = P(a RANDOM same-length LA token matches ANY entry in the
+  pooled comparand lexicon). This is R421's null_match_rate, recomputed with
+  40000 draws. If this is high, a 'match' is worthless.
+
+   n_syl  #opaque tokens  P_null(LOOSE)  P_null(STRICT)  E[>=1 chance STRICT]
+       2             279         0.3769          0.0532                 1.000
+       3             282         0.1297          0.0055                 0.790
+       4             134         0.0079          0.0000                 0.000
+       5              42         0.0001          0.0000                 0.000
+
+  READOUT: under the LOOSE consonant-skeleton matcher a random short LA
+  token matches the lexicon a large fraction of the time; even under STRICT
+  R317 sound-correspondence the 2-3 syllable null is non-trivial, and across
+  the dozens of opaque words at each length >=1 chance STRICT hit is often
+  EXPECTED. So a bare match is not evidence; only a STRICT match at a length
+  where chance is small, to a PROPER NAME, with secure signs, can count --
+  and even then it is a single SPECULATIVE candidate, never a decipherment.
+
+==============================================================================
+B.  PER-CANDIDATE PROPOSE-AND-FALSIFY TESTS
+------------------------------------------------------------------------------
+  For each opaque word: proposed reading, best cited comparand, match
+  quality (strict/loose), per-comparand null, pooled null, and verdict.
+  Comparands are EXTERNAL (cited); the LA token is never its own source.
+
+  SA-RA2          /sa-ra2/   f=20 sites=1 n=2 signs=READABLE  [transfer-UNCERTAIN sign]
+      attested at: Haghia Triada
+      PROPOSED COMPARAND: (none) -- no external lexeme: SA-RA2 is an HT grain/ration HEADER, Pre-Greek, no Greek/LB cognate proposed
+      cite: Duhoux 1989; Schoep 2002 (commodity term, not a name)
+      >>> VERDICT: NULL  (NO external comparand proposed (admin/formula term with no cited Greek/LB/toponym cognate))
+
+  A-DU            /a-du/   f=10 sites=3 n=2 signs=SECURE
+      attested at: Haghia Triada, Khania, Tylissos
+      PROPOSED COMPARAND: (none) -- no external lexeme: A-DU is an HT transactional/heading term
+      cite: Schoep 2002 (admin term)
+      >>> VERDICT: NULL  (NO external comparand proposed (admin/formula term with no cited Greek/LB/toponym cognate))
+
+  KU-PA3-NU       /ku-pa3-nu/   f=8 sites=2 n=3 signs=READABLE  [transfer-UNCERTAIN sign]
+      attested at: Haghia Triada, Phaistos
+      PROPOSED READING -> comparand /ku-pa-ri-so?/  [COMMON]
+      comparand gloss : kyparissos 'cypress' (Pre-Greek -ss-) -- skeleton FAILS (3 vs 4 syll); offered only as the naive guess
+      cite            : Beekes 2010 EDG s.v. kyparissos
+      match quality   : NO MATCH
+      per-comparand null  (this target) : LOOSE=0.0001  STRICT=0.0000
+      pooled-lexicon null (any target)  : LOOSE=0.1297  STRICT=0.0055
+      E[>=1 chance STRICT hit among same-length opaque words] : 0.790
+      gates passed    : 4/7  {strict_match=N, proper_name=N, secure_signs=N, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+      >>> VERDICT: NULL  (no match even at the loose skeleton level (the proposed comparand does not fit the transferred reading))
+
+  I-RA2           /i-ra2/   f=8 sites=1 n=2 signs=READABLE  [transfer-UNCERTAIN sign]
+      attested at: Haghia Triada
+      PROPOSED READING -> comparand /e-ra/  [NAME]
+      comparand gloss : Hera (LB e-ra) -- the obvious 2-syll transfer guess
+      cite            : Ventris-Chadwick 1956; DMic. s.v. e-ra
+      match quality   : STRICT+LOOSE
+      per-comparand null  (this target) : LOOSE=0.0143  STRICT=0.0016
+      pooled-lexicon null (any target)  : LOOSE=0.3769  STRICT=0.0532
+      E[>=1 chance STRICT hit among same-length opaque words] : 1.000
+      gates passed    : 4/7  {strict_match=Y, proper_name=Y, secure_signs=N, length>=3=N, pc_strict_null<0.01=Y, pool_strict_null<0.05=N, E[chance]<1=Y}
+      >>> VERDICT: NULL  (strict match but FAILS gate(s): secure_signs, length>=3, pool_strict_null<0.05)
+
+  DA-RE           /da-re/   f=7 sites=3 n=2 signs=SECURE
+      attested at: Haghia Triada, Khania, Palaikastro
+      PROPOSED READING -> comparand /da-re-u?/  [NAME]
+      comparand gloss : no secure comparand; cf. ?Dareus (Anatolian PN) -- weak
+      cite            : speculative onomastic (no firm attestation)
+      match quality   : NO MATCH
+      per-comparand null  (this target) : LOOSE=0.0028  STRICT=0.0001
+      pooled-lexicon null (any target)  : LOOSE=0.3769  STRICT=0.0532
+      E[>=1 chance STRICT hit among same-length opaque words] : 1.000
+      gates passed    : 4/7  {strict_match=N, proper_name=Y, secure_signs=Y, length>=3=N, pc_strict_null<0.01=Y, pool_strict_null<0.05=N, E[chance]<1=Y}
+      >>> VERDICT: NULL  (no match even at the loose skeleton level (the proposed comparand does not fit the transferred reading))
+
+  MA-DI           /ma-di/   f=6 sites=2 n=2 signs=SECURE
+      attested at: Haghia Triada, Phaistos
+      PROPOSED COMPARAND: (none) -- no external lexeme proposed for HT MA-DI
+      cite: Schoep 2002 (admin term)
+      >>> VERDICT: NULL  (NO external comparand proposed (admin/formula term with no cited Greek/LB/toponym cognate))
+
+  KA-PA           /ka-pa/   f=6 sites=1 n=2 signs=SECURE
+      attested at: Haghia Triada
+      PROPOSED READING -> comparand /ka-ma?/  [COMMON]
+      comparand gloss : kama 'plot of land' (LB ka-ma) -- COMMON-word transfer
+      cite            : DMic. s.v. ka-ma
+      match quality   : NO MATCH
+      per-comparand null  (this target) : LOOSE=0.0106  STRICT=0.0018
+      pooled-lexicon null (any target)  : LOOSE=0.3769  STRICT=0.0532
+      E[>=1 chance STRICT hit among same-length opaque words] : 1.000
+      gates passed    : 3/7  {strict_match=N, proper_name=N, secure_signs=Y, length>=3=N, pc_strict_null<0.01=Y, pool_strict_null<0.05=N, E[chance]<1=Y}
+      >>> VERDICT: NULL  (no match even at the loose skeleton level (the proposed comparand does not fit the transferred reading))
+
+  SI-RU-TE        /si-ru-te/   f=7 sites=5 n=3 signs=SECURE
+      attested at: Iouktas, Kophinas, Syme, Troullos, Vrysinas
+      PROPOSED COMPARAND: (none) -- libation formula slot; no external lexeme (Davis 2014 lists as a formula word, not glossed)
+      cite: Davis 2014; Younger LA Texts (formula word)
+      >>> VERDICT: NULL  (NO external comparand proposed (admin/formula term with no cited Greek/LB/toponym cognate))
+
+  I-PI-NA-MA      /i-pi-na-ma/   f=6 sites=5 n=4 signs=SECURE
+      attested at: Apodoulou, Iouktas, Kophinas, Troullos, Vrysinas
+      PROPOSED COMPARAND: (none) -- libation formula head; no external lexeme proposed
+      cite: Younger LA Texts (formula word)
+      >>> VERDICT: NULL  (NO external comparand proposed (admin/formula term with no cited Greek/LB/toponym cognate))
+
+  U-NA-KA-NA-SI   /u-na-ka-na-si/   f=4 sites=3 n=5 signs=SECURE
+      attested at: Iouktas, Kophinas, Palaikastro
+      PROPOSED COMPARAND: (none) -- libation predicate (U-NA-RU-KA-NA-TI family); no external lexeme
+      cite: Younger LA Texts (formula word)
+      >>> VERDICT: NULL  (NO external comparand proposed (admin/formula term with no cited Greek/LB/toponym cognate))
+
+  PA-JA-RE        /pa-ja-re/   f=4 sites=2 n=3 signs=SECURE
+      attested at: Haghia Triada, Zakros
+      PROPOSED READING -> comparand /pa-ja-wo?/  [NAME]
+      comparand gloss : Paiawon 'Paean' (LB pa-ja-wo) -- skeleton FAILS (final -re vs -wo); naive theonym guess
+      cite            : DMic. s.v. pa-ja-wo (Paean)
+      match quality   : NO MATCH
+      per-comparand null  (this target) : LOOSE=0.0000  STRICT=0.0000
+      pooled-lexicon null (any target)  : LOOSE=0.1297  STRICT=0.0055
+      E[>=1 chance STRICT hit among same-length opaque words] : 0.790
+      gates passed    : 6/7  {strict_match=N, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+      >>> VERDICT: NULL  (no match even at the loose skeleton level (the proposed comparand does not fit the transferred reading))
+
+  KI-RE-TA-NA     /ki-re-ta-na/   f=4 sites=1 n=4 signs=SECURE
+      attested at: Haghia Triada
+      PROPOSED COMPARAND: (none) -- Younger notes a possible ethnic/PN but offers NO firm external comparand
+      cite: Younger LA Texts (provisional, ungloss.)
+      >>> VERDICT: NULL  (NO external comparand proposed (admin/formula term with no cited Greek/LB/toponym cognate))
+
+  KI-RE-TA2       /ki-re-ta2/   f=2 sites=1 n=3 signs=READABLE  [transfer-UNCERTAIN sign]
+      attested at: Haghia Triada
+      PROPOSED READING -> comparand /ko-re-te?/  [COMMON]
+      comparand gloss : koreter 'governor' (LB ko-re-te) -- COMMON title transfer; vowel mismatch
+      cite            : DMic. s.v. ko-re-te
+      match quality   : LOOSE-only
+      per-comparand null  (this target) : LOOSE=0.0053  STRICT=0.0002
+      pooled-lexicon null (any target)  : LOOSE=0.1297  STRICT=0.0055
+      E[>=1 chance STRICT hit among same-length opaque words] : 0.790
+      gates passed    : 4/7  {strict_match=N, proper_name=N, secure_signs=N, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+      >>> VERDICT: NULL  (skeleton-only match (vowels free); does NOT survive strict sound-correspondence -- exactly what the null predicts)
+
+  KI-RI-TA2       /ki-ri-ta2/   f=2 sites=1 n=3 signs=READABLE  [transfer-UNCERTAIN sign]
+      attested at: Haghia Triada
+      PROPOSED READING -> comparand /ko-ri-to?/  [NAME]
+      comparand gloss : Korinthos (Pre-Greek; LB ko-ri-to) -- skeleton FAILS (3 vs >=3 with -nthos); naive toponym guess
+      cite            : Beekes 2010 EDG; DMic. s.v. ko-ri-to
+      match quality   : LOOSE-only
+      per-comparand null  (this target) : LOOSE=0.0049  STRICT=0.0001
+      pooled-lexicon null (any target)  : LOOSE=0.1297  STRICT=0.0055
+      E[>=1 chance STRICT hit among same-length opaque words] : 0.790
+      gates passed    : 5/7  {strict_match=N, proper_name=Y, secure_signs=N, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+      >>> VERDICT: NULL  (skeleton-only match (vowels free); does NOT survive strict sound-correspondence -- exactly what the null predicts)
+
+  DA-KU-SE-NE     /da-ku-se-ne/   f=2 sites=1 n=4 signs=SECURE
+      attested at: Haghia Triada
+      PROPOSED COMPARAND: (none) -- Younger lists as a PN but with NO external comparand
+      cite: Younger LA Texts (provisional PN, ungloss.)
+      >>> VERDICT: NULL  (NO external comparand proposed (admin/formula term with no cited Greek/LB/toponym cognate))
+
+  MA-KA-RI-TE     /ma-ka-ri-te/   f=2 sites=1 n=4 signs=SECURE
+      attested at: Haghia Triada
+      PROPOSED READING -> comparand /ma-ka-ro?/  [COMMON]
+      comparand gloss : makar/makarios 'blessed' (cf. LB? Makar) -- COMMON-word transfer; weak
+      cite            : Beekes 2010 EDG s.v. makar
+      match quality   : NO MATCH
+      per-comparand null  (this target) : LOOSE=0.0014  STRICT=0.0001
+      pooled-lexicon null (any target)  : LOOSE=0.0079  STRICT=0.0000
+      E[>=1 chance STRICT hit among same-length opaque words] : 0.000
+      gates passed    : 5/7  {strict_match=N, proper_name=N, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+      >>> VERDICT: NULL  (no match even at the loose skeleton level (the proposed comparand does not fit the transferred reading))
+
+  DA-RI-DA        /da-ri-da/   f=4 sites=1 n=3 signs=SECURE
+      attested at: Haghia Triada
+      PROPOSED READING -> comparand /ti-ri-to?/  [NAME]
+      comparand gloss : Tylissos? (LB ti-ri-to) -- vowel-skeleton stretch; naive toponym guess
+      cite            : DMic. s.v. ti-ri-to (Tylissos?)
+      match quality   : LOOSE-only
+      per-comparand null  (this target) : LOOSE=0.0049  STRICT=0.0001
+      pooled-lexicon null (any target)  : LOOSE=0.1297  STRICT=0.0055
+      E[>=1 chance STRICT hit among same-length opaque words] : 0.790
+      gates passed    : 6/7  {strict_match=N, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+      >>> VERDICT: NULL  (skeleton-only match (vowels free); does NOT survive strict sound-correspondence -- exactly what the null predicts)
+
+  TA-NA-TI        /ta-na-ti/   f=4 sites=1 n=3 signs=SECURE
+      attested at: Haghia Triada
+      PROPOSED READING -> comparand /ta-na-to?/  [COMMON]
+      comparand gloss : thanatos 'death' (Pre-Greek/Greek) -- COMMON-word transfer; the textbook over-reach
+      cite            : Beekes 2010 EDG s.v. thanatos
+      match quality   : LOOSE-only
+      per-comparand null  (this target) : LOOSE=0.0029  STRICT=0.0001
+      pooled-lexicon null (any target)  : LOOSE=0.1297  STRICT=0.0055
+      E[>=1 chance STRICT hit among same-length opaque words] : 0.790
+      gates passed    : 5/7  {strict_match=N, proper_name=N, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+      >>> VERDICT: NULL  (skeleton-only match (vowels free); does NOT survive strict sound-correspondence -- exactly what the null predicts)
+
+  A-KA-RU         /a-ka-ru/   f=3 sites=1 n=3 signs=SECURE
+      attested at: Haghia Triada
+      PROPOSED READING -> comparand /a-ke-ro?/  [COMMON]
+      comparand gloss : angelos 'messenger' (LB a-ke-ro) -- COMMON-word; vowel mismatch
+      cite            : DMic. s.v. a-ke-ro
+      match quality   : LOOSE-only
+      per-comparand null  (this target) : LOOSE=0.0028  STRICT=0.0001
+      pooled-lexicon null (any target)  : LOOSE=0.1297  STRICT=0.0055
+      E[>=1 chance STRICT hit among same-length opaque words] : 0.790
+      gates passed    : 5/7  {strict_match=N, proper_name=N, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+      >>> VERDICT: NULL  (skeleton-only match (vowels free); does NOT survive strict sound-correspondence -- exactly what the null predicts)
+
+  DI-NA-U         /di-na-u/   f=6 sites=2 n=3 signs=SECURE
+      attested at: Haghia Triada, Knossos
+      PROPOSED COMPARAND: (none) -- no external lexeme proposed (HT/Knossos admin token)
+      cite: Schoep 2002 (admin term)
+      >>> VERDICT: NULL  (NO external comparand proposed (admin/formula term with no cited Greek/LB/toponym cognate))
+
+  KU-NI-SU        /ku-ni-su/   f=5 sites=1 n=3 signs=SECURE
+      attested at: Haghia Triada
+      PROPOSED READING -> comparand /ko-no-so?/  [NAME]
+      comparand gloss : Knossos (LB ko-no-so) -- the program's OWN claim KU-NI-SU=Knossos, re-tested here; DOWNGRADED by R421
+      cite            : Ventris-Chadwick 1956 (ko-no-so); R421 audit
+      match quality   : LOOSE-only
+      per-comparand null  (this target) : LOOSE=0.0024  STRICT=0.0000
+      pooled-lexicon null (any target)  : LOOSE=0.1297  STRICT=0.0055
+      E[>=1 chance STRICT hit among same-length opaque words] : 0.790
+      gates passed    : 6/7  {strict_match=N, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+      >>> VERDICT: NULL  (skeleton-only match (vowels free); does NOT survive strict sound-correspondence -- exactly what the null predicts)
+
+  TI-TI-KU        /ti-ti-ku/   f=2 sites=2 n=3 signs=SECURE
+      attested at: Haghia Triada, Zakros
+      PROPOSED COMPARAND: (none) -- no external lexeme; reduplicative-looking PN?
+      cite: Younger LA Texts (provisional, ungloss.)
+      >>> VERDICT: NULL  (NO external comparand proposed (admin/formula term with no cited Greek/LB/toponym cognate))
+
+  A-RI-NI-TA      /a-ri-ni-ta/   f=2 sites=2 n=4 signs=SECURE
+      attested at: Haghia Triada, Zakros
+      PROPOSED READING -> comparand /a-mi-ni-so?/  [NAME]
+      comparand gloss : Amnisos (LB a-mi-ni-so) -- skeleton FAILS (-ri-ni-ta vs -mi-ni-so); naive toponym guess
+      cite            : DMic. s.v. a-mi-ni-so (Amnisos)
+      match quality   : NO MATCH
+      per-comparand null  (this target) : LOOSE=0.0001  STRICT=0.0000
+      pooled-lexicon null (any target)  : LOOSE=0.0079  STRICT=0.0000
+      E[>=1 chance STRICT hit among same-length opaque words] : 0.000
+      gates passed    : 6/7  {strict_match=N, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y}
+      >>> VERDICT: NULL  (no match even at the loose skeleton level (the proposed comparand does not fit the transferred reading))
+
+  MA-KA-I-TA      /ma-ka-i-ta/   f=2 sites=2 n=4 signs=SECURE
+      attested at: Palaikastro, Zakros
+      PROPOSED COMPARAND: (none) -- no external lexeme proposed
+      cite: Younger LA Texts (provisional, ungloss.)
+      >>> VERDICT: NULL  (NO external comparand proposed (admin/formula term with no cited Greek/LB/toponym cognate))
+
+  PA-DE           /pa-de/   f=3 sites=1 n=2 signs=SECURE
+      attested at: Haghia Triada
+      PROPOSED READING -> comparand /pa-de/  [NAME]
+      comparand gloss : Pade (LB Cretan theonym) -- EXACT transfer; but 2-syll, high null
+      cite            : DMic. s.v. pa-de (Cretan theonym)
+      match quality   : STRICT+LOOSE
+      per-comparand null  (this target) : LOOSE=0.0114  STRICT=0.0030
+      pooled-lexicon null (any target)  : LOOSE=0.3769  STRICT=0.0532
+      E[>=1 chance STRICT hit among same-length opaque words] : 1.000
+      gates passed    : 5/7  {strict_match=Y, proper_name=Y, secure_signs=Y, length>=3=N, pc_strict_null<0.01=Y, pool_strict_null<0.05=N, E[chance]<1=Y}
+      >>> VERDICT: NULL  (strict match but FAILS gate(s): length>=3, pool_strict_null<0.05)
+
+  PI-SA           /pi-sa/   f=2 sites=2 n=2 signs=SECURE
+      attested at: Haghia Triada, Khania
+      PROPOSED READING -> comparand /pi-sa/  [NAME]
+      comparand gloss : Pisa (Greek toponym) -- EXACT transfer; 2-syll high null
+      cite            : Greek geog.; DMic. s.v. pi-sa
+      match quality   : STRICT+LOOSE
+      per-comparand null  (this target) : LOOSE=0.0084  STRICT=0.0008
+      pooled-lexicon null (any target)  : LOOSE=0.3769  STRICT=0.0532
+      E[>=1 chance STRICT hit among same-length opaque words] : 1.000
+      gates passed    : 5/7  {strict_match=Y, proper_name=Y, secure_signs=Y, length>=3=N, pc_strict_null<0.01=Y, pool_strict_null<0.05=N, E[chance]<1=Y}
+      >>> VERDICT: NULL  (strict match but FAILS gate(s): length>=3, pool_strict_null<0.05)
+
+==============================================================================
+C.  SUMMARY
+------------------------------------------------------------------------------
+  candidates tested                              : 26
+  SUPPORTED (beat the skeleton-match null)       : 0
+  NULL -- strict match but a gate failed         : 3
+  NULL -- skeleton-only (fails strict)           : 6
+  NULL -- no match even loose                    : 6
+  NULL -- no external comparand exists           : 11
+
+  SUPPORTED candidates: NONE.  Every proposed reading is consistent
+  with the skeleton-match null -- as R421 predicted.
+
+  Strict-match-but-gated NULLs (why each is still not evidence):
+    I-RA2          /i-ra2/~/e-ra/ [NAME] -- failed: secure_signs, length>=3, pool_strict_null<0.05
+    PA-DE          /pa-de/~/pa-de/ [NAME] -- failed: length>=3, pool_strict_null<0.05
+    PI-SA          /pi-sa/~/pi-sa/ [NAME] -- failed: length>=3, pool_strict_null<0.05
+
+==============================================================================
+D.  BOTTOM LINE
+------------------------------------------------------------------------------
+
+  R508 re-tested 26 curated OPAQUE but recurring / structurally-interesting
+  Linear A words by PROPOSING a specific LB-transfer phonetic reading for
+  each and pairing it with the single best CITED external comparand a
+  transfer would offer (9 proper-name comparands, 6 Greek/other common-word
+  comparands, 11 words for which NO external comparand honestly exists).
+  Each match was tested against the mandatory R421 skeleton-match null --
+  the probability that a RANDOM same-length LA word matches the comparand
+  (per-target) or the pooled lexicon (any target) equally well -- recomputed
+  here with 40000 draws per length and imported VERBATIM from the proven
+  r421 method. RESULT: 0 of 26 candidates beat the skeleton-match null on
+  all gates. The pattern is exactly R421's. 6 candidates are SKELETON-ONLY
+  coincidences (KI-RE-TA2~ko-re-te, KI-RI-TA2~ko-ri-to, DA-RI-DA~ti-ri-to,
+  TA-NA-TI~ta-na-to, A-KA-RU~a-ke-ro, KU-NI-SU~ko-no-so): they share the
+  consonant skeleton with their comparand but FAIL strict
+  sound-correspondence (a vowel- or consonant-class violation), precisely
+  the chance hit the loose null predicts at ~13% for 3-syllable tokens. 6
+  fail even the loose skeleton (KU-PA3-NU~ku-pa-ri-so, DA-RE~da-re-u,
+  KA-PA~ka-ma, PA-JA-RE~pa-ja-wo, MA-KA-RI-TE~ma-ka-ro,
+  A-RI-NI-TA~a-mi-ni-so) -- a length or consonant mismatch (e.g. a
+  3-syllable LA word cannot be a 4-syllable -nthos/-ssos toponym). 3 DO
+  strict-match their comparand (I-RA2, PA-DE, PI-SA) but are only 2
+  syllables, where the pooled strict null is ~5% and >=1 chance strict hit
+  is EXPECTED among the ~279 two-syllable opaque words, so each is a chance
+  coincidence not evidence; notably the program's own KU-NI-SU=Knossos is
+  NOT among them -- it fails strict sound-correspondence (NI vs NO),
+  reconfirming R421's DOWNGRADE. The 11 genuinely opaque admin and
+  libation-formula words (SA-RA2, A-DU, MA-DI, SI-RU-TE, I-PI-NA-MA,
+  U-NA-KA-NA-SI, KI-RE-TA-NA, DA-KU-SE-NE, DI-NA-U, TI-TI-KU) have NO
+  external comparand at all -- inventing one would be the precise over-reach
+  this round guards against. HONEST VERDICT: granting the LB transfer opens
+  NO defensible NEW substrate reading; the phonetic frontier remains REAL
+  but EXHAUSTED. Any single 2-syllable strict hit (I-RA2, PA-DE, PI-SA)
+  would at most be a SPECULATIVE, single-candidate coincidence, NOT a
+  decipherment, and -- per the absolute affiliation firewall -- does NOT
+  move the ~16% substrate posterior. A rigorous NULL is the correct,
+  publishable result.
+
+==============================================================================
+END R508
+==============================================================================
