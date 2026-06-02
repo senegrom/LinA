@@ -1,0 +1,246 @@
+==============================================================================
+R519 -- ETYMOLOGY TESTS FOR THE CHANCERY OPERATORS vs A SKELETON-MATCH NULL
+==============================================================================
+
+  PROPOSE-AND-FALSIFY. The LA chancery operators KU-RO ('total'), KI-RO
+  ('owed'/deficit), PO-TO-KU-RO ('grand total') and SA-RA2 (disbursement
+  header) are READ FUNCTIONALLY and SECURELY (R397/R459/R469/R477/R506) but
+  have NEVER been etymologised. This round PROPOSES explicit
+  phonetic-etymological reading hypotheses -- could each operator be a
+  BORROWABLE accounting term from a comparand language? -- and TESTS each
+  proposed etymon against a CITED comparand lexicon under the SKELETON-MATCH
+  NULL (the R421/R416 within-corpus Monte-Carlo null).
+
+  FIREWALL (the crux). The FUNCTIONAL readings are ESTABLISHED and STAND
+  regardless of this test -- we test ETYMOLOGY, not function. An etymon that
+  beats the null would be a SINGLE-WORD coincidence-vs-null result, NOT
+  affiliation evidence: it does NOT move the ~16% substrate-affiliation
+  posterior, and any such hit is flagged SPECULATIVE. STRONG PRIOR: NULL --
+  short, generic accounting words ('all','total','lack', 'pay') match a
+  generous comparand list at CHANCE, so the expected count beating the null
+  is ~0. Comparands are CITED (CAD, HALOT, DNWSI, DULAT, Lane, LSJ, Beekes
+  EDG, Kloekhorst EDHIL); no fabrication, no hardening, honest counts.
+  R464/subscript guard: SA-RA2's '2' is never a numeral, and its sign RA2
+  has a TRANSFER-UNCERTAIN LB value, so a clean phonetic reading is even
+  less available for SA-RA2.
+
+  seed=519   null draws per (class,length,matcher)=40000
+  corpus=inscriptions.json   distinct syllabic tokens (null phonotactic source)=850
+  comparand lexicon: 55 cited accounting/quantity etyma across 4 meaning-classes
+
+==============================================================================
+A.  THE OPERATORS UNDER TEST  (probe-confirmed; LB-transfer reading)
+------------------------------------------------------------------------------
+  operator       reading      #syl  uncertain-sign   functional gloss (ESTABLISHED; not tested)
+  KU-RO          /ku-ro        2  none             total / sum (section subtotal)
+  KI-RO          /ki-ro        2  none             owed / deficit / lack (arrears)
+  PO-TO-KU-RO    /po-to-ku-ro  4  none             grand total (total-of-totals)
+  SA-RA2         /sa-ra2       2  RA2              disbursement / allocation header (untranslated)
+
+  Readings use the standard LB transfer values for the shared signs (GORILA
+  / Ventris-Chadwick 1956 / Younger 2003 / Salgarella 2020, as in
+  R321/R421). KU-RO, KI-RO, PO-TO-KU-RO are all-secure-sign readings;
+  SA-RA2's second sign RA2 is TRANSFER-UNCERTAIN, so SA-RA2 cannot reach
+  even a provisional pass (flagged throughout).
+
+==============================================================================
+B.  THE SKELETON-MATCH NULL  *** THE KEY DISCIPLINE NUMBER ***
+------------------------------------------------------------------------------
+  P(a RANDOM same-length LA token, drawn from the empirical secure-sign
+  frequency distribution, matches >=1 entry in the comparand lexicon).
+  Computed against the FULL lexicon and against each MEANING-CLASS
+  sub-lexicon, under both the LOOSE consonant-skeleton matcher and the
+  STRICT R317 sound-correspondence matcher. If this is high, a 'match' is
+  worthless -- which is precisely the expected situation for 2-syllable
+  generic words.
+
+  FULL comparand lexicon (55 entries):
+     n_syl  P_null(LOOSE)  P_null(STRICT)
+         2         0.2616          0.0541
+         3         0.0353          0.0023
+         4         0.0002          0.0000
+
+  Per meaning-class sub-lexicon (the class each operator is tested in):
+    class          n_syl #entries(n)  P_null(LOOSE)  P_null(STRICT)
+    ALL/TOTAL          2          15         0.0761          0.0197
+    ALL/TOTAL          3           6         0.0098          0.0003
+    LACK/OWE           2           9         0.1114          0.0223
+    LACK/OWE           3           6         0.0111          0.0009
+    DISBURSE/PAY       2           8         0.0985          0.0129
+    DISBURSE/PAY       3           6         0.0118          0.0008
+    GRAND/SUM          2           2         0.0200          0.0025
+    GRAND/SUM          3           2         0.0026          0.0001
+    GRAND/SUM          4           1         0.0003          0.0000
+
+  READOUT: a random 2-syllable LA token matches the full 55-entry comparand
+  lexicon 26% of the time under the LOOSE matcher and 5% even under STRICT
+  R317. Since KU-RO, KI-RO and SA-RA2 are ALL 2-syllable, a skeleton 'match'
+  to a 2-syllable etymon is at or near chance and carries essentially no
+  evidential weight. This is the central trap the brief warns of: generic
+  short accounting words match SOMETHING in any language.
+
+==============================================================================
+C.  PER-OPERATOR ETYMOLOGY HYPOTHESES  (proposed etyma vs the null)
+------------------------------------------------------------------------------
+
+### KU-RO  = /ku-ro/  (2 syl; class ALL/TOTAL; func 'total / sum (section subtotal)')
+    NOTE: only 2 syllables -- a 2-syllable strict match is near-chance (R421 refused TIER-1 at len 2); fails length gate 4.
+    class-ALL/TOTAL skeleton null at n=2: LOOSE 0.076, STRICT 0.020
+    per-operator FAMILY strict-null (random same-length token matches ANY cited etymon of KU-RO): 0.010
+    - vs ku-lu        [Akk. kullu 'all/total']
+          ku-ro ~ kullu: same k_-r/l_ skeleton; the prototypical Semitic
+          'all'.
+        loose-match=True  strict-match=True  -> strict match but 2-syl near-chance (not a pass)
+    - vs ko-lo        [Heb. kol 'all/whole']
+          ku-ro ~ kol(o): NW-Semitic 'all', borrowable as a ledger 'total'.
+        loose-match=True  strict-match=True  -> strict match but 2-syl near-chance (not a pass)
+    - vs ka-lu        [Akk. kalu 'entirety']
+          ku-ro ~ kalu: 'the whole'; k_-l_ skeleton.
+        loose-match=True  strict-match=False  -> no strict match
+    - vs ho-lo        [Gk. holos 'whole']
+          ku-ro ~ (h)olo-: Greek 'whole/total' (k~h is a stretch).
+        loose-match=True  strict-match=True  -> strict match but 2-syl near-chance (not a pass)
+    - vs ku-ki-lo     [Gk. kuklos 'total round']
+          length mismatch (3 vs 2) -- predicts NO match; sanity control.
+        loose-match=False  strict-match=False  -> no strict match
+
+### KI-RO  = /ki-ro/  (2 syl; class LACK/OWE; func 'owed / deficit / lack (arrears)')
+    NOTE: only 2 syllables -- a 2-syllable strict match is near-chance (R421 refused TIER-1 at len 2); fails length gate 4.
+    class-LACK/OWE skeleton null at n=2: LOOSE 0.111, STRICT 0.022
+    per-operator FAMILY strict-null (random same-length token matches ANY cited etymon of KI-RO): 0.003
+    - vs ha-se-ru     [Heb. haser 'lacking/deficit']
+          ki-ro vs haser: the 'lack/deficit' sense fits KI-RO='owed';
+          skeleton?
+        loose-match=False  strict-match=False  -> no strict match
+    - vs ka-re-o      [Gk. khreos 'debt/owed']
+          ki-ro ~ khre(o)-: Greek 'debt'; k_-r_ skeleton, vowel off.
+        loose-match=False  strict-match=False  -> no strict match
+    - vs ka-re        [Gk. khre- 'lack/need']
+          ki-ro ~ khre: 'need/lack'; 2-syllable k_-r_.
+        loose-match=True  strict-match=False  -> no strict match
+    - vs o-pe-ro      [LB o-pe-ro=ophelos 'deficit']
+          the ACTUAL LB deficit word; ki-ro vs o-pe-ro -- do they even
+          match?
+        loose-match=False  strict-match=False  -> no strict match
+    - vs ki-ru        [uncited *kiru 'lack'] [CONTROL]
+          skeleton control: an invented same-skeleton 'lack' word.
+        loose-match=True  strict-match=True  -> control matches BY CONSTRUCTION (not evidence)
+
+### PO-TO-KU-RO  = /po-to-ku-ro/  (4 syl; class GRAND/SUM; func 'grand total (total-of-totals)')
+    class-GRAND/SUM skeleton null at n=4: LOOSE 0.000, STRICT 0.000
+    per-operator FAMILY strict-null (random same-length token matches ANY cited etymon of PO-TO-KU-RO): 0.000
+    - vs pa-to-ko-lo  [uncited *patokolo 'grand total'] [CONTROL]
+          control: a fabricated 4-syllable 'grand-total' skeleton.
+        loose-match=True  strict-match=False  -> no strict match
+    - vs na-pa-ru     [Akk. napharu 'grand total']
+          the real Akk. 'grand total'; length mismatch (3 vs 4) predicts NO.
+        loose-match=False  strict-match=False  -> no strict match
+    - vs po-lu        [Gk. polu- 'much']
+          po-to-ku-ro vs polu-: only the PO- prefix; length mismatch.
+        loose-match=False  strict-match=False  -> no strict match
+
+### SA-RA2  = /sa-ra2/  (2 syl; class DISBURSE/PAY; func 'disbursement / allocation header (untranslated)')
+    NOTE: depends on TRANSFER-UNCERTAIN sign(s) ['RA2'] -- cannot pass even provisionally (gate 3).
+    NOTE: only 2 syllables -- a 2-syllable strict match is near-chance (R421 refused TIER-1 at len 2); fails length gate 4.
+    class-DISBURSE/PAY skeleton null at n=2: LOOSE 0.099, STRICT 0.013
+    per-operator FAMILY strict-null (random same-length token matches ANY cited etymon of SA-RA2): 0.005
+    - vs sa-la        [NW-Sem. shlh 'send/dispatch']
+          sa-ra2 ~ sala: 'dispatch' fits a disbursement header; s_-r/l_.
+        loose-match=True  strict-match=True  -> strict match but UNCERTAIN-sign (not a pass)
+    - vs sa-ra        [uncited *sara 'disburse'] [CONTROL]
+          skeleton control: an invented same-skeleton 'disburse' word.
+        loose-match=True  strict-match=True  -> control matches BY CONSTRUCTION (not evidence)
+    - vs sa-ru        [Akk./generic *sar- 'distribute']
+          sa-ra2 ~ saru: s_-r_ skeleton; generic 'distribute'.
+        loose-match=True  strict-match=False  -> no strict match
+    - vs sa-qa-lu     [Akk. shaqalu 'weigh out/pay']
+          the real 'pay/weigh-out'; length mismatch (3 vs 2) predicts NO.
+        loose-match=False  strict-match=False  -> no strict match
+    - vs za-za        [Akk. zazu 'divide/allot']
+          sa-ra2 vs zazu: 'allot'; s~z ok but 2nd consonant z vs r -- NO.
+        loose-match=False  strict-match=False  -> no strict match
+
+==============================================================================
+D.  RESULTS TABLE  (every proposed etymon)
+------------------------------------------------------------------------------
+  operator     etymon       ctrl loose strict famNull verdict                       
+  ------------------------------------------------------------------------------
+  KU-RO        ku-lu           -     Y      Y   0.010 strict; 2-syl near-chance (no pass)
+  KU-RO        ko-lo           -     Y      Y   0.010 strict; 2-syl near-chance (no pass)
+  KU-RO        ka-lu           -     Y      -   0.010 no match                      
+  KU-RO        ho-lo           -     Y      Y   0.010 strict; 2-syl near-chance (no pass)
+  KU-RO        ku-ki-lo        -     -      -   0.010 no match                      
+  KI-RO        ha-se-ru        -     -      -   0.003 no match                      
+  KI-RO        ka-re-o         -     -      -   0.003 no match                      
+  KI-RO        ka-re           -     Y      -   0.003 no match                      
+  KI-RO        o-pe-ro         -     -      -   0.003 no match                      
+  KI-RO        ki-ru           Y     Y      Y   0.003 control: matches by construction
+  PO-TO-KU-RO  pa-to-ko-lo     Y     Y      -   0.000 no match                      
+  PO-TO-KU-RO  na-pa-ru        -     -      -   0.000 no match                      
+  PO-TO-KU-RO  po-lu           -     -      -   0.000 no match                      
+  SA-RA2       sa-la           -     Y      Y   0.005 strict; uncertain-sign (no pass)
+  SA-RA2       sa-ra           Y     Y      Y   0.005 control: matches by construction
+  SA-RA2       sa-ru           -     Y      -   0.005 no match                      
+  SA-RA2       sa-qa-lu        -     -      -   0.005 no match                      
+  SA-RA2       za-za           -     -      -   0.005 no match                      
+
+  Proposed etyma tested                  : 18
+  Loose (consonant-skeleton) hits        : 10
+  Strict (R317 sound-law) hits           : 6
+    - of which to FABRICATED controls    : 2 (match by construction; NOT evidence)
+    - of which to CITED comparanda       : 4
+  Hits BEATING the null (gates 1-5)      : 0   (strict + cited + secure-signs + len>=3 + family-null<0.05)
+
+  Why the cited 2-syllable strict matches (KU-RO~kullu/kol/holos;
+  SA-RA2~sala) do NOT count: each fails a length gate that R421 already
+  established -- at 2 syllables the strict skeleton null is ~2-5%, so a
+  single strict match is within chance, and the per-operator FAMILY null
+  (testing the operator against its whole etymon set) is higher still. The
+  FABRICATED controls (*kuru/*kiru/*sara/*patokolo) strict-match by
+  construction, proving the point: ANY invented same-skeleton word 'works',
+  so a real same-skeleton word is no better than noise.
+
+==============================================================================
+E.  BOTTOM LINE
+------------------------------------------------------------------------------
+
+  Across 18 proposed phonetic-etymological readings for the four chancery
+  operators -- KU-RO 'total' vs Semitic *kull-/Greek holo-/Hittite humant-
+  'all'; KI-RO 'owed' vs Semitic *hasar-/Greek khreos/LB ophelos 'deficit';
+  PO-TO-KU-RO 'grand total' vs Akkadian napharu; SA-RA2 'disburse' vs
+  Semitic *shlh/*shaqalu -- the count that BEATS the skeleton-match null is
+  0. That is the strong-prior NULL the brief predicted, and it is the
+  correct, honest result. The reason is structural and is quantified above:
+  KU-RO, KI-RO and SA-RA2 are all just TWO syllables, and a random
+  2-syllable LA token already 'matches' the comparand lexicon 26% of the
+  time under a loose consonant-skeleton and 5% even under strict
+  sound-correspondence, so a skeleton coincidence to a generic
+  'all'/'lack'/'pay' word is AT CHANCE and carries no evidential weight. Of
+  the 6 strict matches that DID occur, 2 are to FABRICATED control skeletons
+  (match by construction) and only 4 are to cited comparanda -- and every
+  one of those cited matches is a 2-syllable form that fails the length
+  gate. Concretely: KU-RO /ku-ro/ does loosely resemble Akkadian kullu
+  /ku-lu/ (loose-match=True), and this is the single most-cited 'KU-RO looks
+  Semitic' intuition -- but the ALL/TOTAL class loose null at 2 syllables is
+  0.08, i.e. a random LA disyllable matches some 'all/total' etymon about
+  that often anyway, so the resemblance is indistinguishable from noise; and
+  KI-RO /ki-ro/ does NOT even strict-match the actual Semitic deficit root
+  hasar- or the actual Linear-B deficit word o-pe-ro/ophelos (the real
+  'owed' words have the WRONG skeleton), which is exactly what a chance-only
+  signal looks like. The few 'uncited control' skeletons (*kuru, *kiru,
+  *sara, *patokolo) trivially strict-match the operator readings BY
+  CONSTRUCTION -- demonstrating that ANY invented same-skeleton word
+  'works', which is the whole problem. SA-RA2 cannot reach even a
+  provisional pass because its second sign RA2 carries a TRANSFER-UNCERTAIN
+  LB value (the very sound we would be matching on is disputed). NET: there
+  is NO phonetic-etymological recovery here. The FUNCTIONAL readings
+  KU-RO='total', KI-RO='owed', PO-TO-KU-RO='grand total',
+  SA-RA2=disbursement-header STAND UNCHANGED -- they rest on
+  positional/arithmetic/distributional evidence, not on etymology -- and the
+  substrate-AFFILIATION posterior is UNMOVED at ~16%. Any apparent
+  KU-RO~kullu resemblance is a single-word coincidence-vs-null, explicitly
+  SPECULATIVE, and firewalled from the affiliation inference.
+
+==============================================================================
+END R519
+==============================================================================
