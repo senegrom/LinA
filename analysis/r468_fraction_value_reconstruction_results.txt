@@ -1,0 +1,173 @@
+==============================================================================
+R468 -- RECONSTRUCTING LINEAR A FRACTION-SIGN VALUES FROM ARITHMETIC
+==============================================================================
+
+Corpus: lineara.xyz inscriptions.json (1721 records).
+
+METHOD.  The corpus `words` field preserves each LinA fraction sign as a
+distinct Unicode codepoint (block U+10740..U+1075F); U+1076B is a damage
+marker (stripped).  Each SINGLE sign is an UNKNOWN named by its codepoint
+-- the editor's decimal reading is NOT used to set values (only compared
+at the end, flagged external).  Aegean integer codepoints decode exactly
+(verified), so the integer backbone is trusted.  Compound (multi-sign)
+tokens are treated as ADDITIVE (sum of component signs) -- validated by
+the only two ligatures the editor priced: 𐝃𐝄=3/8=1/4+1/8, 𐝆𐝄=5/8=1/2+1/8.
+
+Each fraction-bearing KU-RO section gives ONE linear equation
+   Σ_sign (entry_count - kuro_count)·val(sign) = (KU-RO_int - Σ entry_int) = R.
+J=1/2 is the only fixed anchor (R419/R451).  We grid-search rational
+values per sign and let the corpus VOTE: a value's support = number of
+INDEPENDENT equations it closes EXACTLY; confidence = margin over the
+runner-up.  KU-RO closure is imperfect (R459 ~61.5%), so we do NOT force
+100% and we report NULL / underdetermined signs prominently.
+
+==============================================================================
+HARVESTED FRACTION-BEARING EQUATIONS
+==============================================================================
+
+5 admin KU-RO sections carry >=1 fraction sign and a non-cancelling
+sign combination (sections where signs cancel exactly contribute no
+value information and are excluded from voting).
+
+tablet       mode    R      dmg   net sign coeffs (entry-KU-RO)
+HT104        local   1      ok    {U+10746:+2}
+HT123+124b   local   -7     DMG   {U+10755:+1, U+10746:+1, U+10749:+1, U+10740:+1, U+10743:+1, U+10744:+1}  [compound]
+HT13         local   0      DMG   {U+10746:+1}
+HT46a        local   42     DMG   {U+10746:-1}
+HT9a         local   2      ok    {U+10746:+2, U+10743:+1}
+
+==============================================================================
+STEP 1 -- DIRECT SINGLE-SIGN SOLVES (equation isolates one sign)
+==============================================================================
+
+With J=1/2 substituted, any equation reducing to c.val(X)=k pins X=k/c.
+These are the cleanest constraints.  (Damaged equations flagged.)
+
+sign           value      from       R / coeffs
+U+10743        1          HT9a       R=2 {U+10746:+2, U+10743:+1}  <-- OUT OF (0,1): scribal slop / not a clean pin
+
+==============================================================================
+STEP 2 -- GRID-SEARCH VOTE (value closing the most equations)
+==============================================================================
+
+For each sign we test every candidate rational in (0,1) (denominators
+2,3,4,5,6,7,8,9,10,12,16,20,24).  For a candidate we hold J=1/2 and, for
+every OTHER sign in a shared equation, plug in the EDITOR value ONLY to
+break multi-sign coupling -- BUT we tag any equation that needed a non-J
+external value as 'coupled' so its vote is weaker than a clean isolate.
+We report, per sign: #equations, the best value, #closed-exact, and the
+margin (closed_best - closed_runner_up).
+
+sign           #eq   #dmg  #iso   data-val  editor    status
+U+10746        5     3     3      1/2       1/2       ANCHOR
+U+10743        2     1     1      --        1/4       NOT-CLOSED
+U+10755        1     1     0      --        3/4       UNDETERMINED
+U+10749        1     1     0      --        (none)    UNDETERMINED
+U+10740        1     1     0      --        1/6       UNDETERMINED
+U+10744        1     1     0      --        1/8       UNDETERMINED
+
+Per-sign reasoning:
+  U+10746      ANCHOR        fixed a priori (R419/R451)  [matches editor]
+  U+10743      NOT-CLOSED    isolated by HT9a but forces value=1 (out of (0,1)) -> that section does not close (the known scribal-slop near-miss); no valid pin
+  U+10755      UNDETERMINED  only damaged equations (no clean constraint)
+  U+10749      UNDETERMINED  only damaged equations (no clean constraint)
+  U+10740      UNDETERMINED  only damaged equations (no clean constraint)
+  U+10744      UNDETERMINED  only damaged equations (no clean constraint)
+
+==============================================================================
+STEP 3 -- CROSS-CONSISTENCY OF THE J ANCHOR (sanity)
+==============================================================================
+
+J (U+10746) appears in 5 fraction equations.
+Of these, 3 isolate J alone (Σ c·J = R => J = R/c):
+   HT13         coeff(J)=+1  R=0  => J=0  [DMG]  <-- != 1/2
+   HT46a        coeff(J)=-1  R=42  => J=-42  [DMG]  <-- != 1/2
+   HT104        coeff(J)=+2  R=1  => J=1/2
+
+J-isolating equations giving exactly 1/2:  1 / 3 overall;  1 / 1 among
+the UNDAMAGED isolating equations.  The split is the real story: every
+J-isolating equation that is NOT damage-corrupted gives exactly 1/2
+(HT104: 2.J=1).  The two that disagree (HT13 J=0, HT46a J=-42) are BOTH
+damage-truncated -- HT46a has lost all but one entry (entry_int=1 vs
+KU-RO 43), HT13 carries one extra half on the entry side -- so they are
+scribal-slop / lacuna artifacts, NOT evidence against J=1/2.  Among clean
+data J=1/2 is unanimous (though only N=1, so 'confirmed not contradicted'
+rather than 'massively corroborated').
+
+==============================================================================
+STEP 4 -- ADDITIVITY EVIDENCE (compound = sum of components)
+==============================================================================
+
+Only two compound tokens carry a precomposed editor value; both are
+EXACTLY additive, which is why we adopt the additive model:
+   𐝃𐝄 (U+10743+U+10744) read 3/8  = 1/4 + 1/8  ✓
+   𐝆𐝄 (U+10746+U+10744) read 5/8  = 1/2 + 1/8  ✓ (uses J=1/2 -> pins 𐝄=1/8)
+If we ACCEPT additivity + J=1/2, the second ligature alone pins
+   val(U+10744) = 5/8 - 1/2 = 1/8   (matches editor).
+This is an INTERNAL corpus constraint (not a KU-RO closure) and is the
+single strongest non-J recovery available; flagged as additivity-dependent.
+
+==============================================================================
+STEP 5 -- DEGENERACY: WHY THE NON-J SIGNS ARE NOT RECOVERABLE
+==============================================================================
+
+A sign's value is recoverable only if some equation pins it once J=1/2 is
+substituted.  We list each non-J sign, the equations it occurs in, and the
+reduced constraint (after J-substitution) to show explicitly why it fails.
+
+U+10743      (editor 1/4):
+   HT9a         +1*val(U+10743) = 1  [ok]  -> would force 1 OUT of (0,1): section does NOT close
+   HT123+124b   +1*val(U+10755) + +1*val(U+10749) + +1*val(U+10740) + +1*val(U+10743) + +1*val(U+10744) = -15/2  [DMG]  -> 5 unknown signs coupled (cannot separate)
+
+U+10755      (editor 3/4):
+   HT123+124b   +1*val(U+10755) + +1*val(U+10749) + +1*val(U+10740) + +1*val(U+10743) + +1*val(U+10744) = -15/2  [DMG]  -> 5 unknown signs coupled (cannot separate)
+
+U+10749      (editor none):
+   HT123+124b   +1*val(U+10755) + +1*val(U+10749) + +1*val(U+10740) + +1*val(U+10743) + +1*val(U+10744) = -15/2  [DMG]  -> 5 unknown signs coupled (cannot separate)
+
+U+10740      (editor 1/6):
+   HT123+124b   +1*val(U+10755) + +1*val(U+10749) + +1*val(U+10740) + +1*val(U+10743) + +1*val(U+10744) = -15/2  [DMG]  -> 5 unknown signs coupled (cannot separate)
+
+U+10744      (editor 1/8):
+   HT123+124b   +1*val(U+10755) + +1*val(U+10749) + +1*val(U+10740) + +1*val(U+10743) + +1*val(U+10744) = -15/2  [DMG]  -> 5 unknown signs coupled (cannot separate)
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+Fraction-bearing KU-RO equations in the whole admin corpus: 5 (only 2
+undamaged).  This is a SMALL, NOISY system -- the headline finding is how
+LITTLE the arithmetic pins, consistent with R459's imperfect closure.
+
+With J=1/2 as the sole anchor:
+  * J (U+10746) is re-confirmed, properly read: among the UNDAMAGED
+    J-isolating equations it is 1/1 exactly 1/2 (HT104: 2.J=1).  Counting
+    the damaged ones too it is 1/3, but the two disagreements (HT13,
+    HT46a) are lacuna/slop artifacts, not counter-evidence.
+  * The ONLY other sign recoverable to a unique value from corpus-internal
+    arithmetic is U+10744 (editor 1/8), and ONLY via the additive ligature
+    𐝆𐝄=5/8 together with J=1/2 (5/8-1/2=1/8).  No INDEPENDENT KU-RO
+    closure equation isolates it.
+  * Every other sign is NOT-CLOSED / BOUNDED / UNDETERMINED from
+    arithmetic: 5 signs.  U+10743 (editor 1/4) is even isolated by one
+    UNDAMAGED equation (HT9a) but that section does NOT close -- it forces
+    1/4 -> 1, the textbook half-unit HT9a discrepancy (entries 31 1/4 vs
+    KU-RO 31 3/4) -- so it is a NON-pin, not a confirmation.  The rest
+    appear only in the single damaged 5-sign HT123+124b equation, which
+    couples them inseparably (rank-1 system, 5 unknowns: fully degenerate).
+
+Comparison to the published/editor values (EXTERNAL): the lineara.xyz
+editor's decimal readings (1/4, 3/4, 1/3, 1/5, 1/16, ~1/6, 1/8, ...) are
+the standard literature attributions.  The corpus arithmetic CORROBORATES
+J=1/2 and is CONSISTENT with 1/8 for U+10744, but does NOT independently
+confirm the others -- they rest on epigraphic/comparative argument, not on
+recoverable LinA arithmetic at this corpus size.
+
+VERDICT: at this corpus size only J=1/2 is arithmetically PINNED; U+10744
+=1/8 is recoverable only under the (corpus-validated) additivity rule;
+the remaining ~15 fraction signs are arithmetically UNDERDETERMINED.  This
+is the robust descriptive metrology layer -- no phonetic / substrate claim.
+
+==============================================================================
+END OF R468 RESULTS
+==============================================================================
