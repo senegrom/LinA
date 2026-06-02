@@ -1,0 +1,258 @@
+==============================================================================
+R450 -- COMPARATIVE SEALING SYSTEMS:
+        KHANIA ROUNDEL (Wc) vs HAGHIA-TRIADA NODULE (Wa)
+==============================================================================
+
+Corpus snapshot           : E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json
+Total inscriptions        : 1721
+KH roundel corpus (KHWc*) : 101
+HT Wa nodule corpus       : 858
+
+Roundels and single-hole nodules are DIFFERENT sealing instruments.
+This round asks whether the Linear A data shows the expected
+functional split: roundel = commodity RECEIPT; nodule = party/
+transaction IDENTIFICATION tag.
+
+==============================================================================
+1.  THE TWO CORPORA -- COMPOSITION
+------------------------------------------------------------------------------
+
+  KH ROUNDEL corpus
+    documents              : 101
+    supports               : {'Roundel': 101}
+    contexts               : {'(none)': 16, 'LMIB': 83, 'LMIIIA': 1, 'Geometric': 1}
+    distinct tokens        : 27
+    distinct scribal hands : 8 (+71 unattributed docs)
+
+  HT Wa NODULE corpus
+    documents              : 858
+    supports               : {'Nodule': 858}
+    distinct tokens        : 37
+    distinct scribal hands : 51 (+494 unattributed docs)
+
+  -> The nodule corpus is ~8.5x larger (HT central palace) but the
+     roundel corpus is the dominant Khania instrument (101 of 226
+     Khania inscriptions are roundels).
+
+==============================================================================
+2.  STRUCTURAL COMPARISON
+------------------------------------------------------------------------------
+
+2a. TOKENS-PER-DOCUMENT
+  n_tokens      KH roundels    HT Wa nodules
+  1                     100              854
+  2                       1                2
+  3                       0                2
+
+  Single-token documents : roundels 99.0% | nodules 99.5%
+  -> BOTH instruments are essentially ONE-SIGN records.  Neither
+     roundel nor nodule carries 'more content': they are atomic
+     bureaucratic tokens, not running text.  (Contrast: HT/KH
+     TABLETS carry multi-token commodity ledgers.)
+
+2b. TOKEN-CLASS PROFILE (by token occurrence)
+  class                   KH roundel           HT Wa nodule
+  LOGOGRAM          83 ( 81.4%)        239 ( 27.7%)
+  SYLLABOGRAM       13 ( 12.7%)        589 ( 68.2%)
+  PN_SHAPED          1 (  1.0%)         23 (  2.7%)
+  NUMERAL            0 (  0.0%)          5 (  0.6%)
+  DAMAGE             5 (  4.9%)          7 (  0.8%)
+  OTHER              0 (  0.0%)          1 (  0.1%)
+  TOTAL            102                864
+
+  *** THE CENTRAL CONTRAST ***
+  KH roundel  is dominated by LOGOGRAMS (commodity/vessel/personnel
+              signs).  Almost no PN material.
+  HT Wa nodule is dominated by SYLLABOGRAMS + PN-shaped tokens
+              (seal-PN abbreviations + full PNs).  Its LOGOGRAM share
+              is almost entirely the count-unit *301.
+
+==============================================================================
+3.  TOKEN INVENTORIES
+------------------------------------------------------------------------------
+
+3a. KH ROUNDEL -- full token inventory (commodity/vessel signs)
+  token                  freq class       
+  '*411-VS'                15 LOGOGRAM    
+  '*164'                   13 LOGOGRAM    
+  'O'                      11 SYLLABOGRAM 
+  '*301+*311'               9 LOGOGRAM    
+  '*86+*188'                8 LOGOGRAM    
+  '\U0001076b'              5 DAMAGE      
+  'VIR+KA'                  5 LOGOGRAM    
+  '*409-VS'                 4 LOGOGRAM    
+  '*408-VS'                 4 LOGOGRAM    
+  '*322'                    3 LOGOGRAM    
+  'VIR+[?]'                 2 LOGOGRAM    
+  '*417-VS'                 2 LOGOGRAM    
+  '*805-MI'                 2 LOGOGRAM    
+  '*337+*188'               2 LOGOGRAM    
+  'MI+*301'                 2 LOGOGRAM    
+  '*516'                    2 LOGOGRAM    
+  '*338'                    2 LOGOGRAM    
+  "*86+'*188'"              2 LOGOGRAM    
+  'KA-NA-NI-TI'             1 PN_SHAPED   
+  'GAL'                     1 LOGOGRAM    
+  'CAP'                     1 LOGOGRAM    
+  '*805-*351'               1 LOGOGRAM    
+  '*23M'                    1 LOGOGRAM    
+  'VIR+[?]-*352-JA'         1 LOGOGRAM    
+  'QI'                      1 SYLLABOGRAM 
+  '*810-PI-KA'              1 LOGOGRAM    
+  'WA'                      1 SYLLABOGRAM 
+
+3b. HT Wa NODULE -- top-20 token inventory (count-unit + seal-PNs)
+  token                  freq class       
+  '*301'                  225 LOGOGRAM    
+  'KU'                    151 SYLLABOGRAM 
+  'KA'                    149 SYLLABOGRAM 
+  'SI'                     92 SYLLABOGRAM 
+  'RO'                     88 SYLLABOGRAM 
+  'ZE'                     40 SYLLABOGRAM 
+  'TE'                     25 SYLLABOGRAM 
+  'I'                      25 SYLLABOGRAM 
+  'TA'                     12 SYLLABOGRAM 
+  'I-RA₂'                   8 PN_SHAPED   
+  '\U0001076b'              7 DAMAGE      
+  'SI-KA'                   6 PN_SHAPED   
+  'DA-KA'                   5 PN_SHAPED   
+  '¹⁄₄'                     3 NUMERAL     
+  'A'                       3 SYLLABOGRAM 
+  'O'                       3 SYLLABOGRAM 
+  '*301-*301'               2 LOGOGRAM    
+  'PA-TA-NE'                1 PN_SHAPED   
+  'SI-TU'                   1 PN_SHAPED   
+  '*304+PA-KU-PA'           1 LOGOGRAM    
+  (+ 17 further distinct tokens)
+
+==============================================================================
+4.  FUNCTION INFERENCE  (grounded in the data above)
+------------------------------------------------------------------------------
+
+4a. COMMODITY-LOGOGRAM vs PN-TAG share (token occurrences)
+  corpus             logogram%    PN-tag%   numeral%
+  KH roundel             81.4%      13.7%       0.0%
+  HT Wa nodule           27.7%      70.8%       0.6%
+
+  HT Wa logogram occurrences that are the *301 count-unit: 225/239 (94%).
+  -> The nodule 'logogram' share is NOT commodities: it is the *301
+     count-tag.  Strip *301 and the nodule is almost purely PN-tag.
+
+4b. THE ROUNDEL QUANTITY CONVENTION (caveat, not over-claimed)
+  Roundels carrying an inscribed NUMERAL : 0/101
+  Nodules  carrying an inscribed NUMERAL : 5/858
+  In the Linear B roundel system the commodity QUANTITY is encoded by
+  the NUMBER OF SEAL IMPRESSIONS round the disc's edge, NOT by a
+  written numeral.  lineara.xyz transliteration does not record
+  impression counts, so the near-total ABSENCE of inscribed numerals
+  on KH roundels is CONSISTENT WITH (not evidence against) the
+  receipt reading.  We therefore rest the function inference on the
+  commodity-sign vs PN-tag contrast (4a), which the data does show,
+  and treat the quantity-by-impression claim as an Aegean-admin prior
+  the data neither confirms nor refutes at the transliteration level.
+
+4c. FUNCTIONAL READING
+  The data supports the instrument-function split. A KH Wc roundel is a single
+  COMMODITY/VESSEL LOGOGRAM (*411-VS, *164, *409-VS, VIR+KA, *301+*311 ...)
+  with no PN and no written numeral -- the profile of a COMMODITY RECEIPT
+  (which commodity; how many = the impression count). An HT Wa nodule is a
+  single SYLLABOGRAM or PN-shaped token (KU/KA/SI/RO seal-abbreviations +
+  I-RA2/SI-KA/DA-KA full PNs) carrying the count-unit *301 -- the profile of
+  an IDENTIFICATION tag (who is responsible / which transaction). The two
+  instruments do DIFFERENT administrative jobs, exactly as the
+  roundel-vs-nodule distinction in Aegean sealing predicts.
+
+==============================================================================
+5.  THE KHANIA TEXTILE/VESSEL SIGNATURE (R378/R381 link)
+------------------------------------------------------------------------------
+
+  Support map of the 4 R378 signature logograms (+VIR) at Khania:
+  logogram    Tablet  Roundel  Nodule   other
+  *411-VS          0       15       0       0
+  *164             0       13       0       0
+  CYP             34        0       0       0
+  *401             9        0       0       0
+  VIR              6        8       0       0
+
+  Vessel (-VS) logogram occurrences on roundels   : 25
+  Textile (*164) logogram occurrences on roundels : 13
+  Personnel (VIR+) logogram occurrences on roundels: 8
+  Combined vessel+textile+personnel share          : 45% of roundel tokens
+
+  *411-VS and *164 are EXCLUSIVELY roundel-borne; CYP and *401 are EXCLUSIVELY
+  tablet-borne. The KH ROUNDEL instrument is thus specifically a VESSEL +
+  TEXTILE + PERSONNEL receipt apparatus: the -VS vessel series, the *164
+  textile sign and the VIR personnel sign carry the bulk of the roundel
+  inventory. This is a different commodity world from HT's nodule-and-tablet
+  system, whose nodules tag persons against a grain/oil/wine ledger register.
+  Khania books incoming textiles and vessels on roundels; HT tags deliveries
+  and documents with named-responsibility nodules.
+
+==============================================================================
+6.  SCRIBAL-OFFICE COMPARISON
+------------------------------------------------------------------------------
+
+6a. KH ROUNDEL OFFICE -- hands and their commodity signature
+  scribe                 roundels  top tokens
+  KH Wc Scribe 59               3  Ox3
+  KH Wc Scribe 60               4  Ox4
+  KH Wc Scribe 53               2  *417-VSx2
+  KH Wc Scribe 54              11  *411-VSx11
+  KH Wc Scribe 55               4  *164x4
+  KH Wc Scribe 56               2  *805-MIx2
+  KH Wc Scribe 57               2  *337+*188x2
+  KH Wc Scribe 58               2  *338x2
+  (unattributed)               71  *164x9, *301+*311x9, *86+*188x8, 𐝫x5, VIR+KAx5
+
+  KH roundel distinct attributed hands : 8
+  KH roundel leading hand              : KH Wc Scribe 54 (11/30 attributed = 37%)
+  -> Wc Scribe 54 = *411-VS specialist (vessel); Wc Scribe 55 = *164
+     specialist (textile).  ONE-SIGN-PER-SCRIBE: each roundel hand
+     works a single commodity sign -- a tightly specialized roundel
+     office, exactly the R381 institutional pattern.
+
+6b. HT Wa NODULE OFFICE
+  HT Wa distinct attributed hands : 51
+  HT Wa leading hand              : HT Wa Scribe 10 (103/364 attributed = 28%)
+  Top 6 HT Wa nodule hands:
+    HT Wa Scribe 10           103 nodules  | *301x103
+    HT Wa Scribe 84            41 nodules  | KUx41
+    HT Wa Scribe 68            40 nodules  | SIx40
+    HT Wa Scribe 63            17 nodules  | Ix17
+    HT Wa Scribe 90            16 nodules  | KUx16
+    HT Wa Scribe 87            14 nodules  | KUx14
+
+  Organizationally the two offices contrast in SCALE but rhyme in STRUCTURE.
+  The KH roundel office is a small bench of single-sign specialists (Wc
+  53-60), each hand effectively dedicated to one commodity sign. The HT Wa
+  nodule office is far larger (dozens of hands) with a dominant master-scribe;
+  per R398, HT Wa Scribe 10 carries ~28% of the full 858-nodule series (in the
+  attributed subset captured by this loader the leading hand is the one shown
+  above). Both are document-class-specialized benches, but the roundel office
+  is a boutique textile/vessel receipt unit while the nodule office is the
+  high-volume tagging arm of the central HT archive.
+
+==============================================================================
+7.  BOTTOM LINE
+------------------------------------------------------------------------------
+
+Linear A preserves TWO distinct sealing systems that the data cleanly
+separates. The KHANIA Wc ROUNDEL (101 discs, 8 specialist hands) is a
+single-sign COMMODITY apparatus: 81% of its tokens are
+commodity/vessel/personnel LOGOGRAMS (the -VS vessel series, *164 textile,
+VIR personnel), with effectively no PNs and no written numerals -- the
+signature of a RECEIPT for a commodity (quantity carried, in the Aegean
+model, by the impression count the transliteration does not record). The
+HAGHIA TRIADA Wa NODULE (858 tags) is the mirror image: 71% of its tokens
+are SYLLABOGRAM / PN-shaped seal-abbreviations (KU/KA/SI/RO +
+I-RA2/SI-KA/DA-KA), plus the count-unit *301 -- the signature of an
+IDENTIFICATION tag naming the party responsible for a delivery or document.
+The KH roundel is specifically a TEXTILE/VESSEL receipt instrument
+(R378/R381: *411-VS and *164 are roundel-exclusive), worked by a boutique
+bench of one-sign specialists (Wc 54 = vessel, Wc 55 = textile); the HT
+nodule is the high-volume named-responsibility tagging arm of the grain/oil
+central archive, dominated by master-scribe HT Wa Scribe 10. Same medium
+(sealed clay), opposite informational payloads: COMMODITY-WHAT (roundel)
+versus PERSON-WHO (nodule).
+
+==============================================================================
