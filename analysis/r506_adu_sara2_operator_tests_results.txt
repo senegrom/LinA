@@ -1,0 +1,266 @@
+==============================================================================
+R506 -- OPERATOR-MEANING HYPOTHESES for SA-RA2 and A-DU (PROPOSE-AND-FALSIFY)
+==============================================================================
+
+Corpus: E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 inscriptions)
+
+  AIM. R477 inventoried the Linear A chancery operators DESCRIPTIVELY and
+  left SA-RA2 and A-DU unresolved in MEANING. Here each is given explicit
+  MEANING hypotheses; from each hypothesis we DERIVE arithmetic + positional
+  + co-text PREDICTIONS, then TEST them, returning SUPPORTED / REJECTED /
+  UNDETERMINED with a null + effect size.
+
+  DISCIPLINE (crux). KU-RO='total', PO-TO-KU-RO='grand total', KI-RO='owed'
+  are ESTABLISHED editor readings, USED here as fixed anchors. The SA-RA2
+  and A-DU meanings are the TESTED HYPOTHESES -- nothing is assumed;
+  verdicts are earned against nulls. NO phonetic/etymological claim;
+  'disbursement', 'assessment', 'toponym' label an administrative SLOT, not
+  a sound. Undeciphered ceiling; affiliation firewall; small-N hard-hedged,
+  not narrative-hardened. R464 numeral guard: '*'=logogram id (never a
+  quantity); SA-RA2's subscript-2 is a syllabogram disambiguator and is
+  NEVER stripped or read as a numeral (the R500 trap).
+
+==============================================================================
+0.  SPELLING CONFIRMATION  (the exact tokens under test)
+------------------------------------------------------------------------------
+
+  SA-RA family (kept SEPARATE -- only the subscript-2 form is under test):
+      'SA-RA'          x2   (norm=SA-RA)
+      'SA-RA-DI'       x1   (norm=SA-RA-DI)
+      'SA-RA-ME'       x1   (norm=SA-RA-ME)
+      'SA-RA-RA'       x1   (norm=SA-RA-RA)
+      'SA-RA₂'         x20  (norm=SA-RA2)  <== UNDER TEST (subscript-2)
+  A-DU family (the bare form is under test; the rest are the derivatives):
+      'A-DU'           x10   <== UNDER TEST
+      'A-DU-KU-MI-NA'  x1    (derivative)
+      'A-DU-NI-TA-NA'  x1    (derivative)
+      'A-DU-RE'        x1    (derivative)
+      'A-DU-ZA'        x1    (derivative)
+
+  Under test: SA-RA2 (subscript-2) on 20 docs; A-DU (bare) on 10 docs.
+
+==============================================================================
+PART 1.  SA-RA2  --  meaning hypotheses
+------------------------------------------------------------------------------
+
+  PROFILE (re-derived).  N=20 occ on 20 docs; all Haghia Triada.
+    line-initial            : 20/20
+    right = commodity/logo  : 18/20
+    right = numeral         : 1/20
+    right = nothing (bare)  : 1/20
+    doc-MEDIAL              : 17/20 ;  doc-FINAL (closing): 1/20
+    on religious supports   : 0/20
+    co-hosts a KU-RO total  : 4 docs  ['HT100', 'HT102', 'HT130', 'HT94a']
+
+  --- H-S1: SA-RA2 = a TOTAL / SUBTOTAL (like KU-RO) ---
+    PREDICTIONS if true: (a) SA-RA2 should CLOSE the block it totals
+    (doc-final / after its entries), like KU-RO; (b) it should be followed by
+    a NUMERAL (the total), not by a fresh COMMODITY; (c) on a doc that already
+    has KU-RO it should not ALSO appear as a second, redundant total AFTER the
+    KU-RO; (d) where it does carry a numeral, that numeral should EQUAL the
+    sum of the entries it governs.
+    test(b) right-neighbour is a NUMERAL: 1/20  (a COMMODITY 18/20) -- a total is followed by its number, NOT a fresh commodity.
+    test(a) closes the doc (doc-final): 1/20 ; doc-medial 17/20 -- a total closes its block.
+    test(c) appears AFTER the KU-RO line on co-host docs: 2/4 (per-doc below):
+        HT100    n=13  SA-RA2@[7]  KU-RO@[6]  -> SA-RA2 AFTER KU-RO
+        HT102    n= 9  SA-RA2@[1]  KU-RO@[8]  -> SA-RA2 before/around
+        HT130    n= 7  SA-RA2@[1]  KU-RO@[3]  -> SA-RA2 before/around
+        HT94a    n=14  SA-RA2@[6]  KU-RO@[5]  -> SA-RA2 AFTER KU-RO
+    test(d) arithmetic on the ONE bare-numeral doc HT93a: SA-RA2=20.0 vs sum of the other entry-numerals=139.0 -> NOT a total (just one entry among many)
+    NULL/effect: under uniform line placement SA-RA2 would close ~2.4/19 multi-line docs; OBSERVED closing = 1.  It is a MEDIAL header, not a closing total.
+    VERDICT H-S1: REJECTED.  SA-RA2 is followed by a COMMODITY (18/20), not a total numeral (1/20); it almost never closes (1/20); on HT94a & HT100 it appears AFTER the KU-RO total (a total does not follow the total); and the one bare-numeral case (HT93a SA-RA2 20) is NOT the tablet's sum (entries total 139.0, and 20 simply matches an ordinary entry line PA-SE-JA 20).
+
+  --- H-S2: SA-RA2 = a COMMODITY-DISBURSEMENT HEADER (R477 working reading) ---
+    PREDICTIONS if true: (a) line-initial; (b) immediately followed by a
+    COMMODITY logogram + a quantity ('SA-RA2 GRA 10'); (c) line-MEDIAL within
+    the tablet (an internal disbursement line), rarely closing; (d) compatible
+    with -- and INDEPENDENT of -- a KU-RO elsewhere (it can even sit after the
+    section total as a separate allocation).
+    test(a) line-initial                       : 20/20
+    test(b) right = COMMODITY logogram          : 18/20 (top: GRA/CYP/OLE/*308/VIR...)
+    test(c) doc-medial (internal), not closing  : 17/20 medial, 1/20 final
+    test(d) sits AFTER a KU-RO on a co-host doc  : 2/4 co-host docs (HT94a/HT100) -- independent of the total.
+    NULL/effect: baseline P(a line-initial token on an HT tablet is followed by a commodity) = 198/1788 = 0.111.  SA-RA2 hits 18/20.  P(>=18 | null) = 9.55e-16 -- far above baseline.
+    VERDICT H-S2: SUPPORTED.  All four predictions hold: SA-RA2 is line-initial 20/20, followed by a commodity 18/20 (vs a 0.11 baseline; p=9.5e-16), sits doc-medial 17/20, and is independent of the KU-RO total (it can follow it).  This is the best-supported reading: a line-initial header that introduces a quantified COMMODITY ALLOCATION into the ledger.
+
+  --- H-S3: SA-RA2 = a 'TO-BE-ALLOCATED' / FORWARD-feeding quantity ---
+    A finer variant of H-S2: not just a header but a quantity that FEEDS
+    FORWARD -- its commodity+number should relate to the entries BELOW it
+    (e.g. SA-RA2 GRA 20 then sub-entries summing to 20). PREDICTION: on docs
+    where SA-RA2 GRA N is followed by further same-commodity sub-lines, N >=
+    (sum of the sub-lines), or N is partitioned below.
+    docs with SA-RA2 <num> followed by >=2 sub-entry numerals:
+        HT100    SA-RA2-line=5.0  sub-entries(5) sum=9.75  -> SA-RA2<sub-sum
+        HT101    SA-RA2-line=41.0  sub-entries(9) sum=45.0  -> SA-RA2<sub-sum
+        HT102    SA-RA2-line=976.0  sub-entries(6) sum=94.0  -> SA-RA2>=sub-sum
+        HT114a   SA-RA2-line=10.0  sub-entries(4) sum=12.0  -> SA-RA2<sub-sum
+        HT121    SA-RA2-line=5.0  sub-entries(4) sum=12.0  -> SA-RA2<sub-sum
+        HT28a    SA-RA2-line=1.0  sub-entries(7) sum=31.0  -> SA-RA2<sub-sum
+        HT28b    SA-RA2-line=20.0  sub-entries(8) sum=29.25  -> SA-RA2<sub-sum
+        HT32     SA-RA2-line=0.5  sub-entries(7) sum=333.0  -> SA-RA2<sub-sum
+        HT90     SA-RA2-line=20.0  sub-entries(6) sum=17.0  -> SA-RA2>=sub-sum
+        HT93a    SA-RA2-line=20.0  sub-entries(9) sum=53.0  -> SA-RA2<sub-sum
+        HT94a    SA-RA2-line=5.0  sub-entries(5) sum=30.2  -> SA-RA2<sub-sum
+        HT99a    SA-RA2-line=4.0  sub-entries(2) sum=5.0  -> SA-RA2<sub-sum
+    -> only 2/12 have the SA-RA2 line >= the sub-entry sum; in 10/12 the SA-RA2 quantity is SMALLER than the numerals below it, and the sub-lines are DIFFERENT commodities (GRA then NI/OLE/VIN), so the SA-RA2 number neither CAPS nor PARTITIONS into the entries below.
+    VERDICT H-S3: REJECTED as a distinct ARITHMETIC claim (collapses into H-S2).  The feed-forward prediction was that the SA-RA2 quantity should CAP or PARTITION the entries below it; in fact the SA-RA2 line-value is SMALLER than the sum of the numerals below it on 10/12 docs, and those lines carry DIFFERENT commodities (SA-RA2 GRA N, then NI / OLE / VIN sub-lines), so there is neither a cap nor a partition.  There is therefore NO arithmetic evidence for a 'to-be-allocated' forward-feed beyond the plain commodity-header of H-S2; the SA-RA2 line is best read as just ITS OWN commodity allocation, one entry among the tablet's commodity lines (N small -- hedged).
+
+  --- H-S4: SA-RA2 = an OFFERING / cult term ---
+    PREDICTION if true: SA-RA2 should occur on RELIGIOUS supports (stone
+    vessels, libation tables) or in the libation register, not (or not only)
+    the HT bookkeeping tablets.
+    test: SA-RA2 on religious supports = 0/20 ; on Tablets = 20/20 ; non-HT = 0/20.
+    VERDICT H-S4: REJECTED.  SA-RA2 is 0/20 on religious supports and 20/20 on HT administrative TABLETS; it is a bookkeeping term, not a cult/offering word.  (NOTE the look-alikes: SA-RA-ME, JA-SA-SA-RA-ME 'this dedication' ARE cult words -- but they are DIFFERENT tokens; SA-RA2's subscript-2 keeps it firmly separate, per the R464/R500 guard.)
+
+==============================================================================
+PART 2.  A-DU  --  OPERATOR vs TOPONYM
+------------------------------------------------------------------------------
+
+  PROFILE (re-derived).  N=10 occ on 10 docs.
+    sites                       : {'Haghia Triada': 7, 'Khania': 2, 'Tylissos': 1}
+    line-initial                : 10/10
+    doc-INITIAL / standalone    : 7/10
+    right = numeral (total)     : 0/10
+    co-hosts KU-RO              : 2 docs  ['HT85a', 'HT88']
+    productive derivatives      : ['A-DU-RE', 'A-DU-ZA', 'A-DU-KU-MI-NA', 'A-DU-NI-TA-NA']
+
+  --- H-A-OP: A-DU = an OPERATOR ('assessment' header) ---
+    PREDICTIONS if true: (a) line-initial & doc-initial far above chance (a
+    document OPENER); (b) it heads the R454 ASSESSMENT/named-allocation genre
+    -- opens a repeated per-NAME quantified roster; (c) like KU-RO it can TAKE
+    a total (a numeral relating to the entries); (d) it is a function word, so
+    it should NOT be productively suffixed into place-name derivatives.
+    test(a) doc-initial/standalone: 7/10 observed vs ~2.6 expected under a uniform line-null (z=4.03) -- A-DU is a document OPENER.
+    test(b) opens a per-NAME roster (>=2 distinct PN-heads below A-DU): 5/10 docs:
+        HT133    A-DU@line 0  PN-heads-below=0  
+        HT85a    A-DU@line 0  PN-heads-below=5  ['DA-RE', 'DA-RI-DA', 'KU-ZU-NI', 'PA3-NI', 'TE-KE']
+        HT86a    A-DU@line 5  PN-heads-below=2  ['DA-ME', 'MI-NU-TE']
+        HT88     A-DU@line 0  PN-heads-below=7  ['DA-TA-RE', 'KA-JU', 'KU-PA3-NU', 'KU-PA3-PA3', 'PA-JA-RE']
+        HT92     A-DU@line 1  PN-heads-below=0  
+        HT95b    A-DU@line 0  PN-heads-below=6  ['DA-ME', 'DI-DE-RU', 'KU-NI-SU', 'MI-NU-TE', 'QE-RA2-U']
+        HT99a    A-DU@line 0  PN-heads-below=0  
+        KH11     A-DU@line 0  PN-heads-below=0  
+        KH23     A-DU@line 0  PN-heads-below=0  
+        TY3a     A-DU@line 6  PN-heads-below=2  ['A-DA', 'KO-A-DU-WA']
+    test(c) takes a numeral as a TOTAL (numeral immediately right): 0/10
+    test(d) productive place-name derivatives exist: 4 (A-DU-RE/-ZA/-KU-MI-NA/-NI-TA-NA) -- a function word should have 0.
+    VERDICT H-A-OP: PARTLY SUPPORTED (header role) / FAILS on two sub-claims. A-DU IS a document opener (doc-initial 7/10, z=4.0) and DOES open the R454 assessment roster on 5/10 docs (HT85a/HT88/HT95b head 5-7 named contributors).  BUT it NEVER takes a total (numeral-right 0/10), so the 'assessment-TOTAL' sub-reading FAILS; and a pure function word should have NO place-name derivatives, whereas A-DU has FOUR (test(d) fails for the operator reading).
+
+  --- H-A-TOP: A-DU = a TOPONYM (place-name) ---
+    PREDICTIONS if true: (a) MULTI-SITE attestation (a place named across
+    archives), unlike the all-HT operators; (b) a PRODUCTIVE base --
+    derivatives A-DU-RE / -ZA / -KU-MI-NA / -NI-TA-NA, each heading a
+    quantified entry at a DIFFERENT site, like a place-name + a locative /
+    derivational suffix; (c) it should pattern like the other tablet toponyms
+    (PA-I-TO, KU-NI-SU) as a section/heading LABEL, NOT a total.
+    test(a) multi-site: {'Haghia Triada': 7, 'Khania': 2, 'Tylissos': 1}  (non-HT docs = 3) -- the other operators are all-HT (SA-RA2 0, KI-RO 0, PO-TO-KU-RO 0; KU-RO 2 spillover).
+    test(b) productive derivatives, each a hapax at a different site heading a quantity:
+        A-DU-RE        ['KH4'] @['Khan']   line: A-DU-RE
+        A-DU-ZA        ['PK1'] @['Pala']   line: A-DU-ZA 1
+        A-DU-KU-MI-NA  ['ZA10a'] @['Zakr']   line: A-DU-KU-MI-NA 1
+        A-DU-NI-TA-NA  ['ARKH5'] @['Arkh']   line: A-DU-NI-TA-NA 41
+        COMPARE: PA-I-TO derivatives=0, KU-NI-SU derivatives=0, SA-RA2=0, KU-RO=0, KI-RO=0.  A productive base of 4 is unusual for BOTH a toponym
+        (these particular toponyms are unproductive) AND an operator.
+    test(c) takes a total: 0/10 (a heading-label does not) -- consistent.
+    VERDICT H-A-TOP: SUPPORTED but NOT EXCLUSIVELY.  A-DU is the ONLY chancery candidate attested at multiple archives (HT/KH/TY; 3 non-HT docs), and its base is PRODUCTIVE -- A-DU-RE (KH), A-DU-ZA (PK), A-DU-KU-MI-NA (ZA), A-DU-NI-TA-NA (ARKH), each a hapax heading a quantified entry at a different site, exactly the morphology of a place-name + locative/derivational suffix.  It takes no total (consistent with a label, not an operator).  These are strong toponym signals -- but they do not, by themselves, EXCLUDE a header-operator that happens to be place-derived.
+
+  --- A-DU: ATTEMPTED RESOLUTION ---
+    The two readings make DIFFERENT predictions on only a few points, and the
+    data SPLIT them: (i) doc-opener + opens an assessment roster =
+    OPERATOR-like; (ii) multi-site + 4 productive locative derivatives + takes
+    no total = TOPONYM-like. Crucially they are NOT mutually exclusive: a
+    tablet can open 'A-DU(-place): nameA N, nameB N ...' = 'assessment/account
+    OF/AT A-DU', so the SAME token can be a place that also functions as a
+    document heading. The decisive operator-only prediction (A-DU takes a
+    numeric TOTAL like KU-RO) FAILS (0/10). The decisive toponym prediction
+    (productive locative derivatives at multiple sites) HOLDS (4/4). The
+    balance therefore TILTS toward A-DU being a TOPONYM / place-heading rather
+    than an abstract bookkeeping operator -- but the two are entangled and the
+    editor gloss 'assessment?' is itself flagged with a query.
+    RESOLUTION: A-DU operator-vs-toponym TILTS TOWARD TOPONYM (place-heading), NOT fully resolved.  Evidence FOR toponym (multi-site; 4 productive locative derivatives; takes no total) outweighs the operator-specific evidence (which reduces to a doc-opener role that a place-heading equally explains, while the operator-only 'takes a total' prediction fails).  The honest verdict: A-DU is most likely a TOPONYM used as a document/section HEADING ('the account at/of A-DU'), which is WHY it looked like an 'assessment' operator; OPERATOR-as-function-word is DISFAVOURED but the place-heading straddles both categories, so UNDETERMINED-leaning-toponym is the disciplined call.
+
+==============================================================================
+3.  VERDICT TALLY
+------------------------------------------------------------------------------
+
+  item     hypothesis                             verdict                   
+  --------------------------------------------------------------------------
+  SA-RA2   H-S1 total/subtotal                    REJECTED                  
+  SA-RA2   H-S2 commodity-disbursement header     SUPPORTED                 
+  SA-RA2   H-S3 to-be-allocated/forward-feeding   REJECTED (as arithmetic)  
+  SA-RA2   H-S4 offering/cult                     REJECTED                  
+  A-DU     H-A-OP operator/assessment-header      PARTLY SUPPORTED          
+  A-DU     H-A-TOP toponym                        SUPPORTED (but not exclusively)
+  A-DU     OPERATOR vs TOPONYM (resolution)       TILTS TOPONYM (not resolved)
+
+  Tally by leading verdict word: {'REJECTED': 3, 'SUPPORTED': 2, 'PARTLY': 1, 'TILTS': 1}
+
+  [REJECTED] SA-RA2 / H-S1 total/subtotal -- right=commodity 18/20 not numeral; closes only 1/20; follows (not closes) KU-RO on HT94a/HT100; HT93a 20 != entry-sum 139.0
+  [SUPPORTED] SA-RA2 / H-S2 commodity-disbursement header -- line-initial 20/20; right=commodity 18/20 (baseline 0.11, p=9.5e-16); medial 17/20; independent of KU-RO
+  [REJECTED (as arithmetic)] SA-RA2 / H-S3 to-be-allocated/forward-feeding -- SA-RA2 line-value is SMALLER than the sub-entry sum on 10/12 docs and sub-lines are different commodities -> no cap, no partition; reduces to the H-S2 header
+  [REJECTED] SA-RA2 / H-S4 offering/cult -- 0/20 on religious supports; 20/20 on HT bookkeeping tablets
+  [PARTLY SUPPORTED] A-DU / H-A-OP operator/assessment-header -- doc-initial 7/10 z=4.0 and opens a per-name roster on 5/10 (header OK); BUT takes a total 0/10 and HAS 4 productive derivatives (toponym-like)
+  [SUPPORTED (but not exclusively)] A-DU / H-A-TOP toponym -- multi-site (3 non-HT docs, unique among operators); 4 productive derivatives each a hapax at a different site heading a quantity; takes no total -- all toponym-consistent
+  [TILTS TOPONYM (not resolved)] A-DU / OPERATOR vs TOPONYM (resolution) -- operator-only total test FAILS 0/10; toponym derivative test HOLDS 4/4; but header-use and place-heading are compatible -> not fully resolved
+
+==============================================================================
+4.  BOTTOM LINE
+------------------------------------------------------------------------------
+
+  SA-RA2. Of four meaning hypotheses, the COMMODITY-DISBURSEMENT HEADER
+  (H-S2) is SUPPORTED and the other three are not. SA-RA2 is line-initial
+  20/20 and followed by a COMMODITY logogram 18/20 (GRA, CYP, OLE, *308,
+  VIR...) -- far above the ~baseline rate at which an HT line-initial token
+  is followed by a commodity -- sits doc-MEDIAL 17/20, and is INDEPENDENT of
+  the KU-RO total (on HT94a and HT100 it appears AFTER the KU-RO line). That
+  kills the TOTAL/SUBTOTAL reading (H-S1 REJECTED: a total is followed by
+  its number and closes its block, and the one bare-numeral case HT93a
+  'SA-RA2 20' is not the tablet's sum, just one ordinary entry). The
+  OFFERING/cult reading is REJECTED (0/20 on religious supports; 20/20 on HT
+  bookkeeping tablets) -- and the cult look-alikes SA-RA-ME / JA-SA-SA-RA-ME
+  are kept firmly separate by the protected subscript-2. The finer
+  'to-be-allocated' feed-forward variant (H-S3) is REJECTED as a separate
+  arithmetic claim: the SA-RA2 quantity is usually SMALLER than the sum of
+  the numerals below it (10/12 docs) and the sub-lines are different
+  commodities, so it neither caps nor partitions them -- H-S3 collapses into
+  the plain H-S2 header. NET: SA-RA2 = a line-initial
+  COMMODITY-DISBURSEMENT/ALLOCATION HEADER (a transaction marker that books
+  a quantified commodity into the ledger), NOT a total and NOT a cult word
+  -- a FUNCTIONAL slot label, no phonetic claim.
+
+  A-DU. Tested as OPERATOR ('assessment' header) vs TOPONYM. The data SPLIT
+  and then tilt: A-DU IS a document opener (doc-initial 7/10, z=4.0 vs a
+  positional null) and DOES open the R454 assessment/named-allocation roster
+  on several HT docs (HT85a/HT88/HT95b head 5-7 named contributors), so the
+  HEADER role is real (H-A-OP PARTLY SUPPORTED). But the two
+  operator-SPECIFIC predictions FAIL: A-DU never takes a numeric TOTAL
+  (0/10, unlike KU-RO), and a pure function word should have NO place-name
+  derivatives, whereas A-DU has FOUR productive locative-looking derivatives
+  (A-DU-RE/-ZA/-KU-MI-NA/-NI-TA-NA), each a hapax heading a quantity at a
+  DIFFERENT archive (KH/PK/ZA/ARKH). Combined with A-DU being the ONLY
+  chancery candidate attested multi-site (HT/KH/TY), the TOPONYM reading
+  (H-A-TOP) is SUPPORTED. Because a place-name used as a document HEADING
+  ('the account at/of A-DU') reproduces the opener+roster pattern WITHOUT
+  being an abstract operator, the operator-as-function-word reading is
+  DISFAVOURED. RESOLUTION: A-DU operator-vs-toponym TILTS TOWARD TOPONYM
+  (place used as a section/document heading) but is NOT fully resolved --
+  the header use straddles both categories. The editors' 'assessment?'
+  (already queried) is best read as 'the (assessment-genre) account headed
+  by the place A-DU', which is exactly why it looked operator-like. No
+  phonetic claim; affiliation firewall intact.
+
+  DISCIPLINE CHECK. KU-RO/KI-RO/PO-TO-KU-RO used only as fixed anchors;
+  SA-RA2 and A-DU meanings were the tested hypotheses and each verdict has a
+  null + effect size. Small-N items (SA-RA2-after-KU-RO on 2 docs;
+  A-DU+KU-RO on 2 docs; A-DU 10 docs total) are flagged and NOT hardened.
+  The R464/R500 subscript trap is guarded: SA-RA2's '2' is never a numeral,
+  and the SA-RA / SA-RA-ME / JA-SA-SA-RA-ME look-alikes are held separate.
+  Verdict tally: SA-RA2 = 1 SUPPORTED (commodity-disbursement header), 3
+  NOT-supported (H-S1 total REJECTED, H-S4 cult REJECTED, H-S3 forward-feed
+  REJECTED-as-arithmetic/collapses into H-S2); A-DU = header role supported
+  but operator-as-function-word DISFAVOURED, toponym SUPPORTED, overall
+  TILTS TOPONYM / not fully resolved.
+
+==============================================================================
+END OF R506 REPORT
+==============================================================================
