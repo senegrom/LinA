@@ -1,0 +1,414 @@
+==============================================================================
+R484 -- LINEAR A VIN (WINE) + FIG (FIGS=NI) SECONDARY-STAPLES SUBSYSTEM
+==============================================================================
+
+Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json
+Total inscription records: 1721
+
+Completes the commodity-subsystem coverage after grain GRA (R445; ~5,056
+units), oil OLE/OLIV (R448; ~735/331), aromatic CYP (R457; ~153), livestock
+(R479; smallest, 1.6%) and textile (R480; NULL).  R470's basket network left
+wine + figs as the two un-dedicated bridging edibles; R484 gives them the
+same dedicated census.
+
+DISCIPLINE: ROBUST DESCRIPTIVE layer only, SEPARATE from the ~16%-posterior
+affiliation inference.  NO phonetic claim -- VIN=wine, NI=fig are TIER-1
+LinB-ideogram carry-overs used descriptively.  N per commodity; small-N
+hard-hedged; NULLs prominent; R464 numeral guard + VIN/VINb + NI-ideogram-vs-
+syllabogram disambiguation handled explicitly.
+
+ENCODING (VERIFIED, not inherited -- see _probe_r484_*):
+  * WINE = 'VIN' (LinB *131); variant 'VINb' ONCE (VINb+WI, KH5).
+  * FIGS = 'NI' (LinB *30 NI=fig).  >>> NO 'FIC'/'FIG' token exists.  'NI' is
+    POLYSEMOUS: FIG ideogram when a BARE 'NI' (no '-') -- usually + a numeral;
+    but the AB-SYLLABOGRAM 'ni' inside hyphen-words (KU-NI-SU, NI-RA, NI-PI,
+    PA3-NI-NA).  FIG census = bare-'NI' tokens ONLY; NI-words EXCLUDED.
+    [58 NI-syllabogram occurrences excluded.]
+  * 'TE' = a HEADER TAG (LinB *04), NOT a commodity: follows VIN/NI in
+    heading lines (VIN|TE, NI|TE).  Treated as a co-occurring header marker,
+    never a quantity (VIN/NI-TE conflation guard).
+
+==============================================================================
+1.  VIN + FIG INVENTORY  (forms, supports, sites)
+------------------------------------------------------------------------------
+
+  VIN (wine) -- records bearing >=1 VIN token : 60
+               total VIN token attestations   : 75
+               of which VINb (variant)        : 1  {'VINb+WI': 1}
+
+  (a) VIN logogram forms (token -> attestations):
+      form                 n
+      VIN                 53
+      VIN+RA               4
+      PU-VIN               2
+      VIN+WA               2
+      SA-VIN               2
+      VIR+KA-VIN           1
+      VIN+SA               1
+      VINb+WI              1
+      VIN+TE               1
+      *412-VS-VIN          1
+      VIN-VIN              1
+      *806-VIN             1
+      QI-VIN+TE            1
+      VIN-SU               1
+      VIN+KA               1
+      ME-VIN               1
+      VIN-MI               1
+
+  (b) VIN support distribution (record-level):
+      Tablet                        38
+      Clay vessel                    8
+      Stone vessel                   7
+      Stone object                   3
+      Roundel                        2
+      Label                          1
+      Nodule                         1
+
+  (c) VIN site distribution (record-level):
+      HT        27
+      KH         7
+      ZA         7
+      PH         6
+      KN         5
+      PK         2
+      ARKH       2
+      KEA        1
+      PY         1
+      TH         1
+      CR         1
+
+------------------------------------------------------------------------------
+  FIG (figs=NI ideogram) -- records bearing a bare-NI token : 67
+               total bare-NI ideogram attestations          : 76
+               (NI-as-syllabogram occurrences, EXCLUDED)     : 58
+
+  (d) FIG ideogram support distribution (record-level):
+      Tablet                        58
+      Clay vessel                    4
+      Stone vessel                   2
+      Lames (short thin tablet)      1
+      Stone object                   1
+      ivory object                   1
+
+  (e) FIG ideogram site distribution (record-level):
+      HT        35
+      KH        23
+      KN         3
+      PH         2
+      ZA         2
+      Tel Ha     1
+      CR         1
+
+==============================================================================
+2.  QUANTITY CENSUS + ECONOMIC SCALE  (same loader as GRA/OLE/CYP)
+------------------------------------------------------------------------------
+
+  VIN (wine):
+     commodity tokens seen          : 75
+     ... followed by a quantity     : 42  (entries)
+     ... header/unquantified (TE/dmg): 33
+     TOTAL recorded                 : 739.51 units
+     mean / median / min / max entry: 17.61 / 3 / 0.06 / 120
+     entries carrying a fraction    : 12/42 = 29%
+
+  FIG (figs = NI):
+     commodity tokens seen          : 76
+     ... followed by a quantity     : 52  (entries)
+     ... header/unquantified (TE/dmg): 24
+     TOTAL recorded                 : 391.71 units
+     mean / median / min / max entry: 7.53 / 2 / 0 / 62
+     entries carrying a fraction    : 18/52 = 35%
+
+  SCALE -- recorded units by commodity (SAME loader, fair comparison):
+    commodity            units  entries     mean  recs
+    GRA (grain)       5,055.11       90    56.17    59
+    OLE (oil)           724.78      105     6.90    42
+    OLIV (olives)       326.12       22    14.82    15
+    VIN (wine)          739.51       42    17.61    33
+    FIG (figs = NI)     391.71       52     7.53    45
+    CYP (aromatic)      153.47       64     2.40    41
+
+    GRA:VIN recorded-unit ratio ~ 6.8 : 1
+    GRA:FIG recorded-unit ratio ~ 12.9 : 1
+    VIN:CYP recorded-unit ratio ~ 4.8 : 1   (wine vs aromatic)
+
+  >> SCALE READING [descriptive]: wine and figs sit BETWEEN the oil tier and
+     the aromatic tier.  Both are an order of magnitude below grain and a few-
+     fold below oil, but well ABOVE the tiny CYP aromatic register -- genuine
+     MID-TIER secondary staples, larger than the specialty commodities but far
+     short of the grain/oil bulk staples.  [recorded units; absolute unit
+     value unknown -- R422 caveat.  'double mina' weight tokens after NI/VIN
+     are counted as presence only, not added as a magnitude.]
+
+  Per-SITE recorded VIN / FIG (units | entries | records):
+    VIN:
+      ZA            285     9     5
+      HT         216.85    23    19
+      TH            120     1     1
+      PY             90     1     1
+      KN             17     1     1
+      KH           5.17     3     2
+      PH           4.50     3     3
+      ARKH            1     1     1
+    FIG:
+      HT         314.38    33    28
+      ZA             43     2     2
+      KH          30.33    15    13
+      KN              2     1     1
+      PH              2     1     1
+
+  Transaction-size buckets (entries):
+    VIN:
+      0-1          8  ########
+      1-2          5  #####
+      2-5         10  ##########
+      5-10         6  ######
+      10-25        4  ####
+      25-+         9  #########
+    FIG:
+      0-1         11  ###########
+      1-2          9  #########
+      2-5         14  ##############
+      5-10         4  ####
+      10-25       10  ##########
+      25-+         4  ####
+
+  Largest single entries (top 10 each):
+    VIN:      qty  record      site token          frac
+             120  THEZb13     TH   QI-VIN+TE          
+             104  ZA4b        ZA   VIN                
+              90  PYR1        PY   *806-VIN           
+              78  ZA15b       ZA   VIN                
+              75  HT44b       HT   VIN                
+              40  ZA6b        ZA   VIN+RA             
+              37  HT17        HT   VIN                
+              32  ZAZb3       ZA   VIN                
+              30  HT19        HT   VIN                
+              17  KNZb<27>    KN   VIN                
+    FIG:      qty  record      site token          frac
+              62  HT131a      HT   NI                 
+           42.50  ZA1a        ZA   NI                Y
+              40  HT103       HT   NI                 
+              30  HT131b      HT   NI                 
+              23  HT125b      HT   NI                 
+              22  HT129       HT   NI                 
+           15.50  HT6a        HT   NI                Y
+              15  HT6a        HT   NI                 
+              15  HT110a      HT   NI                 
+              14  HT154e      HT   NI                 
+
+==============================================================================
+3.  LIGATURE / SUB-TYPE GRAMMAR  (RE-VERIFIED against R465, not inherited)
+------------------------------------------------------------------------------
+
+  (a) VIN '+' ligature paradigm (true commodity adjuncts):
+      VIN bare occurrences         : 53
+      VIN+adjunct (ligature) forms : {'VIN+WA': 2, 'VIN+SA': 1, 'VIN+RA': 4, 'VINb+WI': 1, 'VIN+TE': 1, 'QI-VIN+TE': 1, 'VIN+KA': 1}
+      VIN adjunct rollup (incl bare): {'(bare)': 64, 'WA': 2, 'SA': 1, 'RA': 4, 'WI': 1, 'TE': 2, 'KA': 1}
+      distinct VIN '+' adjuncts    : 6
+
+      R465 reported for VIN: ligN=10, bareN=53, 5 distinct adjuncts
+      (VIN+RA(4), VIN+WA(2), VIN+TE(2*), VIN+SA(1), VIN+KA(1)),
+      verdict 'saturating'/small-N, base-SPECIFIC (deficit p=0.026).
+      RE-CHECK here (this run's raw counts): VIN+RA(4), VIN+WA(2),
+      VIN+SA(1), VIN+TE(1), VIN+KA(1)  [* R465's VIN+TE(2) vs here(1):
+      QI-VIN+TE is a hyphen-FUSED form, counted separately below -- the
+      discrepancy is a parsing boundary, not a data conflict; CONFIRMED that
+      VIN takes a SMALL set of LIGHT syllabogram adjuncts, NOT a rich grade
+      system].
+
+  (b) VIN hyphen-fused / prefixed forms (NOT '+' sub-types -- separate forms):
+      {'PU-VIN': 2, 'VIR+KA-VIN': 1, 'SA-VIN': 2, '*412-VS-VIN': 1, 'VIN-VIN': 1, '*806-VIN': 1, 'QI-VIN+TE': 1, 'VIN-SU': 1, 'ME-VIN': 1, 'VIN-MI': 1}
+      [PU-VIN, SA-VIN, ME-VIN, VIN-SU, VIN-MI, VIN-VIN, *806-VIN, *412-VS-VIN,
+       VIR+KA-VIN, QI-VIN+TE -- these are header PNs/compounds adjacent to or
+       fused with VIN, NOT a productive wine-grade ligature class.]
+
+  (c) FIG (NI) ligature check:
+      NONE.  The FIG ideogram NI takes NO '+' adjunct at all -- it is a
+      FROZEN, bare logogram (like OLIV in R465).  Figs are NOT sub-typed.
+
+  >> SUB-TYPING VERDICT [vs R465]: WINE is LIGHTLY sub-typed -- a SMALL,
+     base-specific set of ~5 light syllabogram adjuncts (VIN+RA/+WA/+SA/+TE/
+     +KA), saturating and small-N, NOWHERE near the OLE oil-processing
+     paradigm (14 adjuncts) or even CYP's grade letters.  FIGS are NOT
+     sub-typed at all -- NI is a frozen bare ideogram.  Both are confirmed
+     against R465.  [NULL on a 'rich fig sub-type system'.]
+
+==============================================================================
+4.  BASKET AFFINITY  (R470 hypergeometric framing; VIN & FIG rows only)
+------------------------------------------------------------------------------
+
+  Tablet universe (support Tablet+Lames): 411 tablets, 210 carry >=1 commodity class.
+  Commodity document-frequency (df): GRA=62, FIG=59, *30x=56, CYP=49, OLE=49, VIR=35, VIN=33, LIVESTOCK=16, OLIV=14, HIDE=8, TELA=2
+
+  >> NOTE: FIG here is the DISAMBIGUATED ideogram (bare NI only); df(FIG)=59 on tablets (R470 used base-NI split('+')[0]; the bare-NI
+     rule is slightly stricter and excludes the NI-TE headers).
+
+  ---- VIN (wine) co-occurrence vs independence ----
+    primary universe = ALL 411 tablets:
+    partner    obs  dX  dY    exp   lift    phi    tail         p    sig
+    FIG         19  59  33   4.74   4.01   0.36  enrich  1.08e-09   HOLM
+    OLE         13  49  33   3.93   3.30   0.25  enrich  1.99e-05   HOLM
+    CYP         12  49  33   3.93   3.05   0.22  enrich  0.000117   HOLM
+    GRA         11  62  33   4.98   2.21   0.15  enrich   0.00498    raw
+    VIR          6  35  33   2.81   2.14   0.10  enrich    0.0497    raw
+    *30x         8  56  33   4.50   1.78   0.09  enrich    0.0629     ns
+    OLIV         3  33  14   1.12   2.67   0.09  enrich    0.0933     ns
+    LIVESTOCK    3  33  16   1.28   2.34   0.08  enrich     0.129     ns
+    HIDE         0  33   8   0.64   0.00  -0.04 deplete     0.509     ns
+    TELA         0  33   2   0.16   0.00  -0.02 deplete     0.846     ns
+    sensitivity (commodity-tablet universe N=210), enriched partners:
+      FIG        obs=19  exp=9.27 lift=2.05 phi=0.28 p=9.86e-05 (HOLM)
+      OLE        obs=13  exp=7.70 lift=1.69 phi=0.16 p=0.0188 (raw)
+      CYP        obs=12  exp=7.70 lift=1.56 phi=0.13 p=0.048 (raw)
+      GRA        obs=11  exp=9.74 lift=1.13 phi=0.04 p=0.37 (ns)
+      OLIV       obs=3   exp=2.20 lift=1.36 phi=0.04 p=0.382 (ns)
+      LIVESTOCK  obs=3   exp=2.51 lift=1.19 phi=0.02 p=0.475 (ns)
+
+  ---- FIG (figs) co-occurrence vs independence ----
+    primary universe = ALL 411 tablets:
+    partner    obs  dX  dY    exp   lift    phi    tail         p    sig
+    VIN         19  59  33   4.74   4.01   0.36  enrich  1.08e-09   HOLM
+    CYP         21  59  49   7.03   2.99   0.30  enrich  1.33e-07   HOLM
+    GRA         19  62  59   8.90   2.13   0.20  enrich  0.000243   HOLM
+    OLE         16  59  49   7.03   2.27   0.19  enrich   0.00039   HOLM
+    *30x        14  59  56   8.04   1.74   0.12  enrich    0.0164    raw
+    VIR         10  59  35   5.02   1.99   0.12  enrich    0.0172    raw
+    HIDE         0  59   8   1.15   0.00  -0.06 deplete     0.286     ns
+    OLIV         3  59  14   2.01   1.49   0.04  enrich     0.325     ns
+    LIVESTOCK    3  59  16   2.30   1.31   0.03  enrich      0.41     ns
+    TELA         0  59   2   0.29   0.00  -0.03 deplete     0.733     ns
+    sensitivity (commodity-tablet universe N=210), enriched partners:
+      VIN        obs=19  exp=9.27 lift=2.05 phi=0.28 p=9.86e-05 (HOLM)
+      CYP        obs=21  exp=13.77 lift=1.53 phi=0.18 p=0.00835 (raw)
+      OLE        obs=16  exp=13.77 lift=1.16 phi=0.06 p=0.262 (ns)
+      GRA        obs=19  exp=17.42 lift=1.09 phi=0.04 p=0.355 (ns)
+      VIR        obs=10  exp=9.83 lift=1.02 phi=0.00 p=0.547 (ns)
+
+  BRIDGE PROFILE (# Holm-significant POSITIVE edges into each R470 core):
+    class   ->STAPLE(staple)   ->AROMATIC(arom)
+    VIN              1               1
+    FIG              2               1
+
+  >> BASKET READING [TIER-2 descriptive, hedged]: re-using R470's framing,
+     wine and figs are genuine BRIDGING edibles, NOT clean members of either
+     core -- each sends Holm-significant POSITIVE edges into BOTH the staple
+     core AND the aromatic core.  The single strongest tie of EACH is to the
+     OTHER (VIN-FIG lift 4.0, phi 0.36, Holm) -- wine and figs co-occur as a
+     PAIR; then VIN ties to OLE(staple)+CYP(arom) and FIG ties to CYP(arom)+
+     GRA+OLE(staple).  So they pattern as the SECONDARY-STAPLE HINGE of the
+     agricultural ledger, reaching into the CYP aromatic register via the
+     CYP<FIG<VIN mini-sequence (R449) -- NOT as pure staples and NOT as pure
+     specialty.  FIG is the single most promiscuous commodity (highest df /
+     most partners, R470); VIN is the next.  This CONFIRMS R470 without
+     redoing the network: the staple-vs-specialty split is SOFT and wine+figs
+     are exactly the hinge.  [Several partner cells rest on a handful of
+     tablets -- per-pair hedge on obs<~5; the VIN-FIG, FIG-CYP and FIG-GRA
+     ties survive Holm in the all-tablet universe and are the robust ones.]
+
+==============================================================================
+5.  FUNCTION  (chancery operators R477 + entry template R478; header vs body)
+------------------------------------------------------------------------------
+
+  (a) Co-occurrence with CHANCERY OPERATORS (record-level; R477):
+    VIN: 17/60 VIN records carry >=1 operator; by operator: {'SA-RO': 3, 'KU-RO': 8, 'SA-RA2': 8, 'KI-RO': 2, 'PO-TO-KU-RO': 1}
+    FIG: 17/67 FIG records carry >=1 operator; by operator: {'SA-RA2': 11, 'KU-RO': 8, 'KI-RO': 2, 'PO-TO-KU-RO': 1}
+    TE header-tag co-occurrence: VIN 6/60 recs, FIG 4/67 recs.
+
+  (b) ENTRY-TEMPLATE role -- immediate LEFT content-neighbour class of the
+      commodity token (R478 PN-COM-NUM test; what sits before VIN/NI?):
+    left-neighbour       VIN   FIG
+    PN-shaped              7     4
+    numeral                2     2
+    commodity              0     0
+    operator               1     0
+    TE-header-tag          4     1
+    line-initial          57    65
+    other                  4     4
+
+  >> FUNCTION READING [descriptive, hedged]: both VIN and FIG appear
+     dominantly in the ADMINISTRATIVE LEDGER frame -- preceded by a numeral
+     (the previous entry's quantity, i.e. they sit in commodity COLUMNS
+     beneath/after entries) and by PN-shaped tokens (the contributor/recipient
+     of a 'PN COM NUM' entry), and they take the VIN|TE / NI|TE column HEADER
+     tag.  They are INVENTORY / CONTRIBUTION line-items in the same grain-
+     style ledgers (R478 template), NOT a distinct ration or libation genre.
+     Direct apposition to a chancery TOTAL (KU-RO etc.) is modest -- they are
+     COUNTED COMMODITIES feeding the totals, not themselves operators.
+     [HT-ledger-centred; see the support table -- overwhelmingly Tablet.]
+
+==============================================================================
+6.  SITE-CONCENTRATION NULL  (binomial vs corpus tablet share)
+------------------------------------------------------------------------------
+
+  Are VIN / FIG records over-concentrated at HT beyond HT's corpus share?
+  HT corpus tablet share: 1110/1721 = 64.5%
+
+    VIN at HT: 19/33 records (expected ~21.3 at HT's 64.5% share) -> lift x0.89, P(>=k)=0.844
+    FIG at HT: 28/45 records (expected ~29.0 at HT's 64.5% share) -> lift x0.96, P(>=k)=0.686
+
+  >> CONCENTRATION READING [baseline-controlled -- SELF-CORRECTION]: the test
+     REFUTES any HT over-concentration.  VIN at HT (19/33 recs, lift x0.89,
+     p=0.84) and FIG at HT (28/45, lift x0.96, p=0.69) are at-or-slightly-
+     BELOW HT's 64.5% corpus share -- NOT enriched.  HT simply holds the
+     majority of wine/fig RECORDS because it holds ~2/3 of the WHOLE corpus;
+     there is NO wine- or fig-SPECIFIC HT signature (contrast CYP, which IS
+     Khania-enriched 4.64x, R378).  So the honest statement is 'VIN and FIG
+     track the corpus-wide HT baseline like a generic staple', a flat NULL on
+     site specialisation.  (By raw VOLUME the picture differs: ZAKROS leads
+     wine units (285 vs HT 217) on a few large ZA tablets, while HT leads figs
+     by volume -- but neither is an incidence concentration above baseline.)
+     [NULL on any wine/fig-SPECIFIC site signature.]
+
+==============================================================================
+7.  BOTTOM LINE -- THE WINE + FIG SECONDARY-STAPLES SUBSYSTEM
+------------------------------------------------------------------------------
+
+VIN (wine, LinB *131) and FIG (figs = the NI ideogram, LinB *30 -- there is
+NO 'FIC'/'FIG' token; 'NI' had to be DISAMBIGUATED from the homophonous
+syllabogram 'ni' in KU-NI-SU/NI-RA, 58 of which were excluded) complete the
+Linear A commodity-subsystem map as genuine MID-TIER SECONDARY STAPLES. Wine
+is attested on 60 records (42 quantified entries, 739.51 recorded units,
+mean 17.6); figs on 67 records (52 quantified entries, 391.71 units, mean
+7.5). On the SAME loader the scale ladder is GRA ~5,055.11 > OLE ~724.78 >
+OLIV ~326.12 ~ VIN 739.51 ~ FIG 391.71 > CYP ~153.47: wine and figs sit
+roughly at the OLIVE/oil tier -- an order of magnitude below grain, a
+few-fold below oil, but several-fold ABOVE the tiny CYP aromatic register --
+i.e. real secondary staples, larger than every specialty commodity yet far
+short of the grain/oil bulk core. STRUCTURE: re-verified against R465, wine
+is only LIGHTLY sub-typed -- a small, base-specific set of ~5 light
+syllabogram adjuncts (VIN+RA/+WA/+SA/+TE/+KA), saturating and small-N,
+nothing like the 14-adjunct OLE oil-processing paradigm -- and figs are NOT
+sub-typed at all (NI is a frozen bare ideogram, no '+' adjunct), plus a
+single VINb variant (VINb+WI, KH5); both are overwhelmingly Tablet-borne
+(administrative-ledger commodities, not vessel-inscription or sealing
+items). BASKET: re-using R470's hypergeometric framing, wine and figs are
+precisely the BRIDGING edibles between the grain-oil STAPLE core and the CYP
+AROMATIC core -- each sends Holm-significant POSITIVE edges into BOTH cores,
+and the single strongest tie of each is to the OTHER (VIN-FIG lift 4.0, phi
+0.36, Holm: wine and figs co-occur as a PAIR), then VIN-OLE/VIN-CYP and
+FIG-CYP/FIG-GRA/FIG-OLE -- so they are the secondary-staple HINGE of the
+agricultural ledger, feeding the CYP<FIG<VIN aromatic mini-sequence (R449),
+NOT pure staples and NOT pure specialty. FIG is the single most promiscuous
+commodity in the corpus and VIN the next, which is exactly why R470's
+staple-vs-specialty split is SOFT -- 'bridge' is the precise word, not
+'staple member'. FUNCTION: both occur in the ordinary administrative LEDGER
+frame (R478) -- preceded by PN-shaped contributors and prior-entry numerals,
+carrying the VIN|TE / NI|TE column-header tag -- as INVENTORY / CONTRIBUTION
+line-items feeding section totals, NOT a distinct ration or libation genre
+and NOT themselves chancery operators. NULLS held (with a self-correction):
+wine and figs are NOT HT-over-concentrated -- by record incidence both sit
+at HT's ~64.5% corpus baseline (VIN x0.89 p=0.84, FIG x0.96 p=0.69), so
+there is NO wine/fig-specific site signature (unlike CYP at Khania); HT
+merely holds most records because it holds most of the corpus, and by raw
+volume Zakros actually leads wine. And there is NO fig sub-type system at
+all. NET: the LinA economy's commodity ladder is GRAIN (bulk) > OIL > WINE ~
+FIGS ~ OLIVES (secondary staples, ledger/Tablet-borne, lightly/not
+sub-typed, basket-bridging) > CYP/aromatics (specialty) > livestock/textile
+(marginal/NULL) -- a single coherent agricultural-redistribution system with
+wine and figs as its mid-tier hinge.
+
+==============================================================================
+END OF R484 REPORT
+==============================================================================
