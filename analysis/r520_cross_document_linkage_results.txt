@@ -1,0 +1,301 @@
+==============================================================================
+R520 -- CROSS-DOCUMENT RECORD LINKAGE: ASSESSMENT -> DELIVERY FLOW?
+==============================================================================
+
+Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json  (1721 inscriptions)
+
+  QUESTION. R454 reconstructed a redistributive apparatus with an ASSESSMENT
+  pole (HT GRA/OLE/NI contribution ledgers) and a DISTRIBUTION pole
+  (KH7a-style named ration draws), plus a ~39-name recurring roster (R433
+  named the connective HUBS). R520 tests EMPIRICALLY whether a transaction
+  can be tracked ACROSS documents: do the SAME personal names (+/- the same
+  commodity, +/- a related quantity) recur on DIFFERENT tablets MORE than a
+  permutation null predicts -- and do any names bridge the assessment pole
+  to a delivery/arrears document?
+
+  DISCIPLINE. Descriptive only; affiliation firewall (sign-sequences in
+  personal-name SLOTS; no phonetic readings, no ethnic ascriptions). A
+  linkage claim needs a permutation NULL + an effect SIZE, never raw
+  recurrence. HAPAX names cannot link (excluded from the linkable
+  population, stated). R464 numeral+subscript guard ON. Self-corrections:
+  the >=2-unit + non-toponym PN filter stops a common short token counting
+  as a 'match'; the R471 name-individuation problem (repeated names crossing
+  sites) is controlled by a degree-preserving null AND an HT-only re-run;
+  the commodity test is reported as a TIGHTENING LADDER so
+  ubiquity-inflation is visible. If linkage does not beat the null, that is
+  the reported result.
+
+==============================================================================
+0.  THE LINKABLE POPULATION  (TABLET-class accounts; named agents)
+------------------------------------------------------------------------------
+
+  Account (TABLET-class) documents               : 421
+  ... carrying >= 1 named-agent token            : 224
+  Distinct named-agent token TYPES               : 448
+  ... HAPAX (on exactly 1 tablet -- CANNOT LINK) : 385 (86% of types)
+  ... LINKABLE (on >= 2 tablets)                 : 63 (14% of types)
+  Name-bearing tablets by support : {'Tablet': 210, 'Lames (short thin tablet)': 8, '3-sided bar': 5, '4-sided bar': 1}
+  Name-bearing tablets by site    : {'HT': 133, 'KH': 34, 'PH': 20, 'KN': 9, 'ARKH': 9, 'MA': 7, 'TY': 3, 'PE': 2}
+
+  HONEST NULL FRAMING UP FRONT. Linkage is only possible through the 63
+  names that recur on >= 2 tablets; the 385 hapax names (86% of the
+  population) carry NO cross-document information by construction.
+  Everything below is measured against a permutation null that holds each
+  name's document frequency fixed, so 'frequent names recur' is NOT mistaken
+  for a transaction signal.
+
+==============================================================================
+1.  CROSS-DOCUMENT LINKAGE vs DEGREE-PRESERVING PERMUTATION NULL
+------------------------------------------------------------------------------
+
+  NULL. A bipartite name<->document incidence is rewired with
+  degree-preserving double edge swaps (B=2000): every name keeps its exact
+  document count and every tablet keeps its exact name-slot count, so the
+  only thing destroyed is WHICH specific tablets a name sits on. Each
+  statistic is recomputed on every rewired graph. Commodity/quantity are
+  held on the DOCUMENT: a permuted name inherits the goods of whatever
+  tablet it lands on (the realistic 'name lands on a ledger' process).
+  Effect size z = (obs - null_mean)/null_sd; empirical one-sided p = (#null
+  >= obs + 1)/(B + 1).
+
+  Statistics -- a TIGHTENING LADDER (each = #cross-document match pairs).
+  As the 'same commodity' criterion is tightened, the apparent signal melts:
+    PN-match       : doc-pairs sharing a NAME                 (sum C(df,2))
+    PN+comm VOCAB  : name's two docs both merely CONTAIN the same good
+                     (loosest; inflated by GRA/NI/OLE ubiquity)
+    PN+comm LOOSE  : name shares a doc's NAME-HEADED good (but maybe headed
+                     by ANOTHER name on that multi-name tablet)
+    PN+comm EXACT  : the NAME ITSELF heads the same good on >=2 docs
+                     (the honest 'same party, same commodity' linkage)
+    PN+comm+qty    : EXACT-style match with near-equal QUANTITY (<=15%)
+
+  statistic        null model    obs  null_mu     sd      z         p       rng
+  --------------------------------------------------------------------------
+  PN-match         deg-presv     161    161.0   0.00    n/a  1.00e+00 [161,161]
+  PN+comm VOCAB    deg-presv      73     29.6   7.08   6.13  5.00e-04   [11,63]
+  PN+comm LOOSE    deg-presv      22     11.1   3.63   2.99  7.00e-03    [2,26]
+  PN+comm EXACT    slot-shuffle    5      2.4   1.52   1.71  9.06e-02    [0,10]
+  PN+comm+qty      deg-presv       3      1.0   1.01   1.94  8.00e-02     [0,6]
+
+  The 5 EXACT cross-document PN+commodity matches in full
+  (the NAME itself heads the same good on >=2 distinct documents):
+      A-KA-RU          NI     ['HT86a', 'HT86b']   <- paired sheets a/b of ONE tablet (not two independent docs)
+      JE-DI            OLE    ['HT140', 'HT8a']
+      KA-PA            VIR    ['HT105', 'HT94a']
+      MI-NU-TE         NI     ['HT95a', 'HT95b']   <- paired sheets a/b of ONE tablet (not two independent docs)
+      QE-PU            AROM   ['HT9a', 'HT9b']   <- paired sheets a/b of ONE tablet (not two independent docs)
+
+  READING -- the apparent commodity signal MELTS as the criterion tightens,
+  and this is the central result. PN-match is INVARIANT under
+  degree-preserving rewiring (z=0 by construction) -- bare recurrence is NOT
+  evidence. VOCAB looks hugely significant (z~6) but is an ARTEFACT of
+  commodity ubiquity: GRA/NI/OLE sit on most HT tablets, so any two tablets
+  sharing a name almost automatically 'share a commodity' (probe: HT28a has
+  8 commodities present, 3 name-headed). LOOSE (z~3) still leaks because on
+  a multi-name tablet it credits every name with every name-headed good. The
+  EXACT test -- the NAME ITSELF heading the same good on two documents, with
+  a slot-shuffle null that holds each name's allocation count and each
+  slot's (doc, commodity) fixed -- gives only 5 matches (null 2.4, z=1.71,
+  p=0.091): NOT significant. Worse for the flow hypothesis, the EXACT
+  matches are almost all PAIRED/ADJACENT sheets of ONE accounting act
+  (HT86a+b, HT95a+b, HT9a+b) -- a single document physically split across
+  recto/verso, not a transaction tracked between two independent ledgers;
+  only JE-DI(OLE, HT8a/HT140) links two genuinely distinct documents. At the
+  strict, honest level the cross-document commodity-coherence signal is
+  NULL.
+
+==============================================================================
+2.  CROSS-SITE CONTROL (R471: repeated names crossing sites)
+------------------------------------------------------------------------------
+
+  Repeated names (on >= 2 tablets)                 : 63
+  ... that span >= 2 SITES (observed)              : 13 (21%)
+  ... SITE-BLIND null expectation (rewiring)       : mean 36.5 (58%)  sd 3.43  range [26,47]
+  z = -6.85   one-sided p (obs >= null) = 1.000
+
+  READING -- IMPORTANT DIRECTION. R471 reported that ~35% of repeated names
+  cross sites as an OBSERVATIONAL fraction; the degree-preserving SITE-BLIND
+  null here puts the chance fraction much HIGHER (~58%), because the null
+  reshuffles names across all sites freely. The OBSERVED cross-site rate
+  (21%) is therefore FAR BELOW chance (z=-6.8): names are strongly
+  SITE-FAITHFUL -- a repeated name overwhelmingly stays within ONE archive.
+  That is itself a real (negative-direction) signal, and it cuts against
+  cross-site individuation: the few names that DO straddle sites (KU-PA3-NU
+  HT/PH, RE-ZA HT/KH, and short 2-unit tokens A-RA / DI-NA / KU-PA at HT+KH)
+  are most parsimoniously two same-shaped tokens, not one travelling person
+  -- exactly the R503/R471 individuation problem. Hence the linkage analysis
+  is ALSO run HT-only (Section 3): a genuinely tracked transaction must stay
+  inside the one archive whose tablets were physically co-deposited.
+
+==============================================================================
+3.  HT-ONLY LINKAGE  (the one archive with real co-deposition)
+------------------------------------------------------------------------------
+
+  HT name-bearing tablets: 133   (name<->doc edges: 382)
+
+  (PN+comm here is the LOOSE name-headed-set model; the EXACT slot-shuffle
+   test of Section 1 is the strict one.)
+  statistic          observed null_mean  null_sd      z         p  null_range
+  --------------------------------------------------------------------------
+  PN-match                136     136.0     0.00    n/a  1.00e+00   [136,136]
+  PN+comm LOOSE            22      12.7     3.89   2.40  2.00e-02      [2,27]
+  PN+comm+qty               3       0.9     0.95   2.15  5.45e-02       [0,6]
+
+  READING. Restricting to HT removes cross-site ambiguity (HT is ~60% of
+  name-bearing tablets). Even here the LOOSE PN+commodity barely clears
+  p<0.05 and shrinks toward the null relative to the corpus-wide value, and
+  the strict EXACT matches (Section 1) are the SAME HT recto/verso pairs. So
+  HT-internally too, 'a named party recurs on tablets booking the same good'
+  is carried by paired sheets of single accounting acts, not by independent
+  documents -- no clean within-archive flow signal survives.
+
+==============================================================================
+4.  ASSESSMENT -> DELIVERY CHAINS  (the transaction-flow test)
+------------------------------------------------------------------------------
+
+  Name-bearing tablets by administrative POLE:
+    {'PLAIN': 130, 'ASSESSMENT': 55, 'DELIVERY': 34, 'BOTH': 5}
+    ASSESSMENT = a name heads a quantified GRA/OLE/NI/FIC/VIN/AROM directly
+                 (contribution-ledger shape), no KI-RO marker.
+    DELIVERY   = carries a KI-RO arrears/'owed' marker OR a TYPE-R ration
+                 shape (name -> VIR headcount and/or CYP consumable).
+    BOTH       = both signatures on one tablet.
+
+  BRIDGING names (appear on an ASSESSMENT tablet AND a DELIVERY tablet):
+    observed = 31   null mean 35.1  sd 2.84  range [25,44]
+    z = -1.43   one-sided p (obs >= null) = 0.956
+
+  Of the 31 bridging names: 6 are R433 hubs, 10 are R332 PN candidates,
+  15 are on the recurring roster (>= 2 tablets).
+    R433-hub bridges : ['DI-RI-NA', 'JE-DI', 'KA-PA', 'KI-RE-TA-NA', 'KU-PA3-NU', 'QA-QA-RU']
+    R332-PN bridges  : ['DA-RI-DA', 'DI-RI-NA', 'KA-PA', 'KI-RE-TA-NA', 'KU-PA3-NU', 'MI-NU-TE', 'PA-JA-RE', 'QA-QA-RU', 'TA-NA-TI', 'U-MI-NA-SI']
+
+  BRIDGE DOSSIERS (name -> assessment docs | delivery docs | commodities),
+  recurring bridges first (df = #tablets):
+  name                df  assessment-docs / delivery-docs / commodities
+  --------------------------------------------------------------------------
+  KU-PA3-NU            7  A=['HT49a', 'HT88']
+                          D=['HT1', 'HT117a', 'HT88']
+                          comm=['*306']
+  KA-PA                6  A=['HT140', 'HT6a']
+                          D=['HT105', 'HT94a']
+                          comm=['OLE', 'VIR']
+  DA-RI-DA             4  A=['HT85a', 'HT93a']
+                          D=['HT93a']
+                          comm=['NI', 'VS']
+  JE-DI                4  A=['HT140', 'HT8a']
+                          D=['HT122b']
+                          comm=['*307', 'OLE', 'VIR']
+  KI-RE-TA-NA          4  A=['HT108', 'HT120', 'HT2', 'HT8a']
+                          D=['HT108']
+                          comm=['GRA', 'OLE', 'VIR']
+  MI-NU-TE             4  A=['HT86a', 'HT95a', 'HT95b']
+                          D=['HT106']
+                          comm=['CYP', 'NI']
+  TA-NA-TI             4  A=['HT49a']
+                          D=['HT7a']
+                          comm=[]
+  A-SE                 3  A=['HT93a']
+                          D=['HT93a']
+                          comm=['GRA']
+  PA-JA-RE             3  A=['HT88']
+                          D=['HT88']
+                          comm=['*86']
+  QA-QA-RU             3  A=['HT93a']
+                          D=['HT122b', 'HT93a']
+                          comm=['GRA']
+  QE-RA2-U             3  A=['HT95a', 'HT95b']
+                          D=['HT1']
+                          comm=[]
+  RE-ZA                3  A=['HT13', 'HT88']
+                          D=['HT88', 'KH86']
+                          comm=['CYP', 'NI']
+  TE-TU                3  A=['HT13', 'HT85b']
+                          D=['HT7a']
+                          comm=[]
+  DI-RI-NA             2  A=['HT93a']
+                          D=['HT93a']
+                          comm=['NI']
+  U-MI-NA-SI           2  A=['HT28b']
+                          D=['HT117a']
+                          comm=[]
+  DA-TA-RE             1  A=['HT88']
+                          D=['HT88']
+                          comm=[]
+  DA-TU                1  A=['HT123+124a']
+                          D=['HT123+124a']
+                          comm=['OLIV']
+  DE-JU-KU             1  A=['HT93a']
+                          D=['HT93a']
+                          comm=[]
+  DI-NA-RO             1  A=['HT108']
+                          D=['HT108']
+                          comm=['NI']
+  KA-JU                1  A=['HT88']
+                          D=['HT88']
+                          comm=[]
+
+  Recurring bridges (df >= 2)                          : 15
+  ... assessment & delivery on DIFFERENT docs (lenient): 12
+      ['DA-RI-DA', 'JE-DI', 'KA-PA', 'KI-RE-TA-NA', 'KU-PA3-NU', 'MI-NU-TE', 'QA-QA-RU', 'QE-RA2-U', 'RE-ZA', 'TA-NA-TI', 'TE-TU', 'U-MI-NA-SI']
+  ... STRICT flow (an assessment-ONLY doc AND a delivery-ONLY doc): 9
+      ['JE-DI', 'KA-PA', 'KU-PA3-NU', 'MI-NU-TE', 'QE-RA2-U', 'RE-ZA', 'TA-NA-TI', 'TE-TU', 'U-MI-NA-SI']
+
+  The bridge count does NOT beat the permutation null (z<0 above): with 55
+  assessment + 39 delivery/arrears tablets and the same name-frequency
+  vector, ~as many names land on both pole-types by chance reassignment as
+  are observed -- so bridging per se is expected, not designed. What is
+  INTERPRETABLE is WHICH names bridge: the lenient/strict single-party flows
+  are dominated by the R433 HUBS and R332 PN candidates (KU-PA3-NU, KA-PA,
+  KI-RE-TA-NA, DA-RI-DA, QA-QA-RU, MI-NU-TE, JE-DI), the very agents
+  R433/R454 already flagged as the redistributive regulars. So the
+  cross-pole linkage that exists is a HUB phenomenon -- a small core of
+  principals booked on both contribution ledgers and reckoning/ arrears
+  tablets -- not a broad, individually-traceable transaction web.
+
+==============================================================================
+5.  BOTTOM LINE -- TRANSACTION FLOW OR INDEPENDENT SNAPSHOTS?
+------------------------------------------------------------------------------
+
+  R520 turns the static R454 apparatus into an empirical transaction-FLOW
+  test. The linkable population is small and ambiguity-dominated: of 448
+  named-agent types on 224 TABLET-class accounts, 86% are HAPAX (cannot
+  link); only 63 recur on >= 2 tablets. The result is a TIGHTENING LADDER on
+  which the apparent linkage melts. (1) Bare PN-recurrence is NOT evidence:
+  the PN-match count is fixed by the degree sequence (z=0 by construction).
+  (2) Commodity-coherence is mostly a COUNTING ARTEFACT. The loose 'both
+  tablets merely CONTAIN the same good' measure looks overwhelming (obs 73
+  vs null 30, z=6) but is inflated by GRA/NI/OLE ubiquity; tightening to 'a
+  name-headed good somewhere on both' still leaks on multi-name tablets (obs
+  22, z=3.0); the EXACT test -- the NAME ITSELF heading the same good on two
+  documents, slot-shuffle null -- gives only 5 matches (null 2.4, z=1.71,
+  p=0.091): NOT significant. And those 5 are almost all PAIRED recto/verso
+  sheets of ONE tablet (HT86a+b, HT95a+b, HT9a+b); only JE-DI(OLE) links two
+  genuinely distinct documents. Near-equal-QUANTITY re-booking is 3
+  (p=0.08). (3) The R471 cross-site control reproduces with the RIGHT
+  direction: only 21% of repeated names cross sites vs a site-blind null of
+  ~58% (z=-6.8) -- names are strongly SITE-FAITHFUL, and the handful that
+  straddle sites read as same-shaped tokens, not one traveller. (4)
+  ASSESSMENT->DELIVERY: 55 assessment ledgers + 39 delivery/arrears(KI-RO)/
+  ration tablets; 31 names bridge the poles but this does NOT beat the null
+  (null 35, z=-1.4, p=0.96) -- bridging is expected from the marginals. The
+  one INTERPRETABLE residue is the IDENTITY of the bridges: the 9 strict /
+  12 lenient single-party flows are dominated by R433 HUBS and R332 names
+  (DA-RI-DA, JE-DI, KA-PA, KI-RE-TA-NA, KU-PA3-NU, MI-NU-TE...; 6 R433 hubs)
+  -- the agents R433/R454 already named as the redistributive regulars.
+  VERDICT: LARGELY NULL at the strict transaction level -- the only robust
+  cross-document structure is HUB recurrence already established by
+  R433/R454; the archive reads as a set of largely INDEPENDENT snapshots.
+  Concretely: the Linear A tablet archive behaves much more like a set of
+  largely INDEPENDENT account SNAPSHOTS than like a ledger system in which
+  individual transactions are traceable from assessment to delivery. The
+  only cross-document structure that survives the null is the recurrence of
+  a SMALL CORE OF HIGH-ATTESTATION PRINCIPALS across both contribution and
+  reckoning tablets -- real and cross-pole, but a RE-CONFIRMATION of the
+  R433/R454 hub roster, not a newly recovered traceable-flow layer. All
+  readings TIER-2 distributional; names stay sign-sequences in slots (no
+  phonetic/ethnic content).
+
+==============================================================================
+END OF R520 REPORT
+==============================================================================
