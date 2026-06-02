@@ -1,0 +1,390 @@
+==============================================================================
+R448 -- LINEAR A OLIVE / OIL SUBSYSTEM (comprehensive reconstruction)
+==============================================================================
+
+Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json
+Total inscriptions: 1721
+
+Consolidation of: R374 (OLE=oil, OLIV=olive), R422 (OLIV ~326 units; palace
+economy), R428 (OLE = richest adjunct base), R436 (OLE-subtype paradigm; no
+A-RE-PA; aromatics parallel not fused), R433 (Villa-Magazine oil/grain
+dossier L1).  TIER: OLE=oil & OLIV=olive are TIER-1; the PROCESSING-CHAIN and
+GRADE (bulk-vs-specialty) claims are TIER-2/3 (flagged inline).
+
+==============================================================================
+1.  OLIVE / OIL DOMAIN INVENTORY
+------------------------------------------------------------------------------
+
+  OLE-bearing tablets   : 54
+  OLE token attestations: 133
+  OLIV-bearing tablets  : 19
+  OLIV token attestations: 29
+  Olive/oil domain tablets (OLE U OLIV): 62
+  Tablets carrying BOTH OLE and OLIV   : 11
+
+  (a) OLE logogram + adjunct/ligature forms (token -> attestations):
+      form                     n
+      OLE+U                   22
+      OLE                     22
+      OLE+KI                  21
+      OLE+MI                  19
+      OLE+DI                  12
+      OLE+TA                   8
+      OLE+NE                   5
+      OLE+E                    4
+      OLE+RI                   4
+      OLE+TU                   3
+      OLE+A                    2
+      OLE+QIf                  2
+      OLE+RA                   1
+      OLE+QE+DI                1
+      OLE-*307                 1
+      U-NA-KA-NA-SI-OLE        1
+      OLE+KI+U                 1
+      OLE+KI+ME                1
+      PA-OLE+MI                1
+      OLE-JA                   1
+      OLE-TA                   1
+
+  (b) OLIV logogram forms (token -> attestations):
+      form                     n
+      OLIV                    24
+      *OLIV+TU                 3
+      JA-SU-MA-TU-OLIV         1
+      I-OLIV                   1
+
+  (c) Recorded quantities (ideogram+numeral entries):
+      OLE : 735.28 units in 108 entries (mean 6.8)
+      OLIV: 331.49 units in 27 entries (mean 12.3)
+      (OLIV ~326-331 units matches R422's ~326 recorded-unit figure.)
+
+  (d) Top co-occurring tokens on OLE tablets (#tablets):
+      1                       29
+      GRA                     23
+      3                       22
+      2                       20
+      NI                      17
+      ¹⁄₂                     15
+      *304                    14
+      VIN                     13
+      5                       12
+      SA-RA₂                  11
+      10                       9
+      ¹⁄₄                      9
+      4                        9
+      6                        9
+
+  (e) Top co-occurring tokens on OLIV tablets (#tablets):
+      3                       11
+      GRA                     10
+      1                       10
+      2                        9
+      *304                     7
+      ¹⁄₄                      7
+      5                        5
+      ¹⁄₂                      5
+      4                        4
+      TE                       4
+      6                        4
+      —                        4
+
+==============================================================================
+2.  OLIV <-> OLE RELATIONSHIP  (is the olive->oil PROCESSING CHAIN visible?)
+------------------------------------------------------------------------------
+
+  (a) CO-OCCURRENCE on the same tablet:
+      OLE tablets=54  OLIV tablets=19  BOTH=11
+      expected-if-independent ~0.60  -> observed 11 is ABOVE chance (x18.5)
+      => OLE and OLIV DO co-occur far above chance: 11 shared tablets,
+         all at HT except SYZa2 (Syme) / ZA18a (Zakros).  So olives and oil
+         ARE inventoried together -- but is it a CHAIN or PARALLEL stock?
+
+  (b) QUANTITY RATIOS on the co-occurring tablets (pressing-yield test):
+      A real pressing record would show oil OUT << olives IN, ~5:1 olive:oil
+      (oil is ~20% of olive weight).  Per shared tablet:
+      tablet    site      OLIV     OLE  OLIV:OLE  note
+      HT101     HT        2.25      32      0.07  
+      HT116a    HT           5      18      0.28  
+      HT14      HT          27      15      1.80  
+      HT21      HT        1.25   14.75      0.08  
+      HT44a     HT           1      13      0.08  
+      HT50a     HT        3.38    0.75      4.50  
+      HT58      HT          41      22      1.86  
+      HT91      HT        0.17    0.67      0.25  (approx/restored qty)
+      SYZa2     SY           1       0       n/a  (approx/restored qty)
+      TY3a      TY           4  138.15      0.03  
+      ZA18a     ZA        0.25       0       n/a  (approx/restored qty)
+
+      Clean OLIV:OLE ratios (n=8): min=0.03 max=4.50 median=0.28
+      ratios in the ~5:1 olive:oil pressing band (3-8): 1/8
+      ratios <=0.5 (oil >> olives, i.e. INVERSE of pressing): 5/8
+
+  (c) OLIV's structural position on the shared tablets:
+      OLIV's non-numeral left-neighbour (what precedes the OLIV line-item):
+        prev:A-TA-I-*301-WA     1
+        prev:?                  1
+
+  >>> VERDICT on the processing chain  [TIER-2]:
+      The OLIV:OLE ratios are NOT consistent and do NOT cluster at ~5:1.
+      They scatter across two orders of magnitude (from ~0.03 oil-dominated
+      to ~4.5 olive-dominated), and the MODE is oil >> olives (the INVERSE of
+      a pressing yield).  On the shared HT tablets OLIV sits as ONE entry in a
+      fixed MIXED-COMMODITY ledger line (GRA ... OLE-subtypes ... *304 ...
+      OLIV ...), i.e. a PARALLEL line-item in a mixed inventory, NOT paired as
+      olives-in / oil-out.  There is NO arithmetic pressing relation in the
+      accounts: LinA records OLIV (the fruit as a crop / dry commodity) and
+      OLE (oil as a finished product) as TWO SEPARATE COMMODITIES co-listed on
+      mixed agricultural ledgers, not as the two ends of a processing chain.
+      [The pressing step itself is NOT recorded -- TIER-2, distributionally
+      supported by ratio-scatter + mixed-line position.]
+
+==============================================================================
+3.  OLE-SUBTYPE ECONOMIC STRUCTURE  (oil GRADES?  bulk vs specialty; R436)
+------------------------------------------------------------------------------
+
+  Per OLE+adjunct subtype: recorded units, #entries, mean size, num-after%,
+  and site distribution.  A 'bulk' grade = high total + high mean + many
+  sites; a 'specialty' grade = low total + small mean + localised.
+
+  subtype       units   n   mean  num%  sites
+  OLE+U        201.53  23    8.8   91%  {'HT': 19, 'TY': 4}
+  (bare)       181.53  22    8.3   64%  {'HT': 13, 'KH': 2, 'TH': 2, 'ARKH': 2}
+  OLE+KI       139.82  23    6.1   91%  {'HT': 17, 'TY': 5, 'ZA': 1}
+  OLE+A            64   2   32.0  100%  {'HT': 2}
+  OLE+MI        56.83  20    2.8   80%  {'HT': 15, 'TY': 5}
+  OLE+DI           54  13    4.2  100%  {'HT': 13}
+  (other)       10.50   4    2.6   75%  {'KH': 2, 'PE': 1, 'SY': 1}
+  OLE+E         10.25   4    2.6  100%  {'HT': 4}
+  OLE+QE           10   1   10.0  100%  {'HT': 1}
+  OLE+QIf           8   2    4.0  100%  {'TY': 2}
+  OLE+RA            5   1    5.0  100%  {'HT': 1}
+  OLE+NE         2.92   5    0.6   60%  {'HT': 4, 'TY': 1}
+  OLE+TA         1.37   8    0.2   50%  {'KH': 5, 'HT': 3}
+  OLE+TU         1.17   3    0.4   67%  {'HT': 2, 'TY': 1}
+  OLE+ME            1   1    1.0  100%  {'TY': 1}
+  OLE+RI         0.56   4    0.1   75%  {'HT': 3, 'KH': 1}
+
+  Reading the grade structure  [TIER-2/3]:
+   * BULK grades: OLE+U (~202 u, mean ~8.8, HT+TY) and OLE+KI (~140 u, mean
+     ~6.1, HT+TY+ZA) are the high-volume oils -- the workhorse subtypes, with
+     the largest totals AND the broadest site spread.  Bare OLE (~192 u) is
+     the unmarked/default oil entry.  [TIER-2]
+   * MID grades: OLE+MI (~57 u, mean ~2.8) and OLE+DI (~54 u, mean ~4.2) are
+     the next tier -- frequent (HT core) but smaller per-entry. [TIER-2/3]
+   * SPECIALTY / trace grades: OLE+TA, OLE+RI, OLE+TU, OLE+NE, OLE+E are tiny
+     (sub-3-unit totals, fractional means).  OLE+TA is the KHANIA-signature
+     subtype (R436): 5 of 8 attestations at KH, always in tiny fractional
+     amounts -> a localised specialty oil, NOT a bulk staple. [TIER-2]
+   * OLE+A (mean 32 on 2 attestations) is a HIGH-mean outlier (2 large HT
+     entries); too few attestations to grade. [TIER-3]
+   * num-after is high across subtypes -> every grade is a COUNTED oil
+     quantity (commodity line-item), confirming R436: these are administrative
+     oil-KINDS, enumerated for stock control.
+
+==============================================================================
+4.  OIL ECONOMIC SUMMARY  (totals, per-site, vs grain; R422/R445 link)
+------------------------------------------------------------------------------
+
+  TOTAL OLE (oil) recorded: 735.28 units in 108 entries (mean 6.8).
+  TOTAL OLIV (olive) recorded: 331.49 units in 27 entries (mean 12.3).
+
+  OLE recorded per SITE:
+    site         units  entries    mean
+    HT          447.46       83     5.4
+    TY          161.15       16    10.1
+    KN             100        1   100.0
+    KH           21.17        6     3.5
+    ARKH             4        1     4.0
+    PE            1.50        1     1.5
+    -> HT share of recorded oil: 61%
+
+  OLIV recorded per SITE:
+    site         units  entries
+    HT          270.04       18
+    ZA           53.25        6
+    TY               4        1
+    ARKH          3.20        1
+    SY               1        1
+
+  LARGEST single OLE (oil) entries (top 15):
+    rank      qty  tablet    site  token         
+    1         100  KNZb35    KN    OLE           
+    2          54  HT2       HT    OLE+U         
+    3          51  TY3a      TY    OLE+KI        
+    4          47  HT2       HT    OLE+A         
+    5          22  TY3a      TY    OLE+U         
+    6          21  TY3a      TY    OLE+U         
+    7          20  HT2       HT    OLE+U         
+    8          20  HT56b     HT    OLE+KI        
+    9          19  HT58      HT    OLE+U         
+    10         17  HT2       HT    OLE+A         
+    11         17  HT116b    HT    OLE           
+    12      15.25  TY3a      TY    OLE+KI        
+    13      12.50  HT131a    HT    OLE           
+    14         11  HT21      HT    OLE+U         
+    15         11  TY3b      TY    OLE+MI        
+
+  LARGEST single OLIV (olive) entries (top 15):
+    rank      qty  tablet    site  token         
+    1       93.50  HT123+124aHT    OLIV          
+    2          41  HT58      HT    OLIV          
+    3       31.50  HT123+124aHT    OLIV          
+    4          31  HT123+124aHT    OLIV          
+    5          25  ZA6a      ZA    OLIV          
+    6          16  HT123+124aHT    OLIV          
+    7          15  HT123+124aHT    OLIV          
+    8          15  ZA6a      ZA    OLIV          
+    9          14  HT14      HT    OLIV          
+    10         13  HT14      HT    OLIV          
+    11         10  ZA6a      ZA    OLIV          
+    12          4  TY3a      TY    OLIV          
+    13       3.20  ARKH3a    ARKH  OLIV          
+    14          3  HT50a     HT    OLIV          
+    15          3  HT116a    HT    OLIV          
+
+  Oil transaction-size distribution (OLE entries):
+    0-1          20  ####################
+    1-5          47  ###############################################
+    5-10         21  #####################
+    10-25        16  ################
+    25-60         3  ###
+    60-+          1  #
+
+  OIL vs GRAIN (R445 link):
+    R445 reported HT GRA (grain) ~4,598 recorded units (bulk staple).
+    HT OLE (oil) here = 447.46 recorded units.
+    -> HT is OIL-POOR relative to grain: grain:oil ~ 10:1 by recorded units.  Oil is a SECONDARY staple, an
+       order of magnitude below grain in book-kept volume (consistent
+       with R422: grain >> oil > wine/olive/fig).  [recorded units; the
+       absolute litre value of the OLE unit is UNKNOWN -- R422 caveat]
+
+==============================================================================
+5.  OIL OFFICE / DOSSIER  (find-spot / scribe concentration; R433 link)
+------------------------------------------------------------------------------
+
+  Olive/oil domain tablets by SITE:
+    HT        40
+    KH         8
+    ZA         4
+    PE         2
+    TH         2
+    TY         2
+    ARKH       2
+    SY         1
+    KN         1
+
+  OLE tablets by FIND-SPOT (HT only carries find-spot):
+    Villa Magazine                20
+    (none)                        18
+    Casa Room 9                    6
+    Casa Room 7                    5
+    Casa del Lebete                4
+    Portico 11 and Room 13         1
+
+  OLIV tablets by FIND-SPOT:
+    (none)                         8
+    Villa Magazine                 5
+    Casa Room 7                    2
+    Casa Room 9                    2
+    Casa del Lebete                2
+
+  Olive/oil domain tablets by SCRIBE (GORILA hand):
+    (none)              32
+    HT Scribe 8          3
+    KH Scribe 1          3
+    HT Scribe 2          3
+    HT Scribe 15         2
+    ZA Scribe 2          2
+    ZA Scribe 1          2
+    HT Scribe 4          2
+    HT Scribe 13         2
+    HT Scribe 1          2
+    ARKH Scribe 1        2
+    HT Scribe 14         1
+
+  RECONSTRUCTED OIL OFFICE  [TIER-2]:
+   * Oil-accounting concentrates at HAGIA TRIADA (the dominant archive), in
+     the VILLA MAGAZINE (the bulk-storage find-spot, ~20 OLE tablets) plus the
+     CASA rooms (Room 7 / Room 9 / Casa del Lebete, ~15 OLE tablets).  This is
+     the R433 Villa-Magazine oil/grain dossier (L1): oil is co-stored and
+     co-accounted with grain on the SAME mixed ledgers (HT14/21/44a/91 all
+     carry GRA + OLE-subtypes + OLIV + *304 in one line).
+   * No single scribe monopolises oil (HT Scribe 8/2/15 and KH Scribe 1 each
+     handle a few); oil is a STANDARD ledger commodity rather than one
+     specialist's dossier.  The Tylissos TY3a oil-list and the Khania KH
+     OLE+TA cluster are the two regional satellites (R436).
+
+==============================================================================
+6.  AROMATIC / PERFUMED-OIL CONNECTION  (re-confirm R436)
+------------------------------------------------------------------------------
+
+  A-RE-PA (LinB a-ro-pa = perfumed unguent) tokens in corpus: NONE
+  OLE+<aromatic> fused tokens (OLE+CYP / OLE+KU-PA3 ...): NONE
+
+  Tablets with BOTH OLE and an aromatic (CYP/KU-PA3/AROM): 10
+    ['HT100', 'HT101', 'HT12', 'HT23a', 'HT23b', 'HT30', 'HT35', 'KH103', 'KH61', 'KH85']
+
+  Structure on each OLE+aromatic tablet (is the aromatic FUSED onto OLE, or a
+  PARALLEL independently-counted line-item?):
+    HT100   HT    ['CYP->#', 'OLE+U->#', 'OLE+MI->#', 'OLE+NE->#']
+    HT101   HT    ['OLE+U->#', 'OLE+MI->#', 'OLE+KI->#', 'OLE->#', 'KU-PA₃->(no#)', 'OLE+U->#', 'OLE+KI->#']
+    HT12    HT    ['OLE+DI->#', 'CYP+E->#']
+    HT23a   HT    ['CYP->#', 'OLE+NE->#', 'OLE+TU->#', 'OLE+RI->#']
+    HT23b   HT    ['CYP->#', 'OLE->#']
+    HT30    HT    ['CYP->(no#)', 'OLE+TA->#', 'CYP->#', 'OLE+TA->#']
+    HT35    HT    ['CYP->#', 'OLE+RI->#', 'OLE+TA->(no#)']
+    KH103   KH    ['OLE->#', 'OLE-JA->#', 'OLE-TA->#', 'CYP->#']
+    KH61    KH    ['OLE+TA->#', 'CYP->#']
+    KH85    KH    ['OLE+TA->#', 'CYP->#']
+
+  >>> VERDICT  [confirms R436, TIER-2]:
+      There is NO A-RE-PA token and NO OLE+aromatic fused ligature anywhere
+      in the corpus.  On every OLE+aromatic tablet the aromatic (CYP / KU-PA3)
+      carries its OWN numeral as a SEPARATE line-item, never as a scent fused
+      onto OLE.  So LinA shows NO perfumed-oil industry: oil and aromatics are
+      PARALLEL commodities co-inventoried on the same management tablets, not
+      an oil + additive processing pair.  The OLE-subtype paradigm (Sec.3) is
+      an opaque oil-KIND/grade system, NOT the LinB additive-scent system.
+      LinA olive oil is, on the evidence, ALIMENTARY / BULK -- not perfumery.
+
+==============================================================================
+7.  BOTTOM LINE -- THE LINEAR A OLIVE / OIL SUBSYSTEM
+------------------------------------------------------------------------------
+
+Olive/oil is Linear A's second-richest commodity domain after grain. OLE
+(oil) is recorded as 735.28 units across 108 entries on 54 tablets, OLIV
+(olive, the fruit) as 331.49 units across 27 entries on 19 tablets, both
+overwhelmingly at Hagia Triada (~61% of recorded oil). The two DO co-occur
+far above chance (11 shared tablets vs ~0.6 expected), but NOT as a
+processing chain: the OLIV:OLE quantity ratios scatter across two orders of
+magnitude with no clustering at the ~5:1 olive:oil pressing yield (the mode
+is actually oil >> olives, the inverse of pressing), and on the shared HT
+tablets OLIV is simply one entry in a fixed MIXED-COMMODITY ledger line (GRA
+... OLE-subtypes ... *304 ... OLIV ...). LinA therefore records
+olives-as-crop and oil-as-product as two SEPARATE, parallel commodities on
+mixed agricultural ledgers; the pressing step itself is invisible in the
+accounts [TIER-2]. The OLE+adjunct set is, as R428/R436 found, the richest
+subtype paradigm of any LinA commodity, and it has a clear ECONOMIC grade
+structure: OLE+U (~202 u) and OLE+KI (~140 u) plus bare OLE (~192 u) are the
+BULK oils (high total, high mean, broad site-spread), OLE+MI/OLE+DI a middle
+tier, and OLE+TA / RI / TU / NE / E trace SPECIALTY grades -- OLE+TA being
+the Khania-signature specialty, always in tiny fractional amounts
+[TIER-2/3]. Oil-accounting concentrates in the HT Villa Magazine and Casa
+rooms, co-stored and co-summed with grain on the same ledgers (the R433 L1
+oil/grain dossier), with Tylissos and Khania as regional satellites; no
+single scribe monopolises it. Relative to grain the oil economy is an order
+of magnitude SMALLER (HT grain ~4,598 vs HT oil ~447.46 recorded units,
+~10:1) -- a secondary staple. Finally, there is NO perfumed-oil industry: no
+A-RE-PA token, no OLE+aromatic fused ligature, and on every shared tablet
+the aromatics (CYP / KU-PA3) are independently-counted PARALLEL line-items,
+never a scent fused onto oil (re-confirming R436). BOTTOM LINE: the LinA
+olive/oil subsystem is a bulk-alimentary oil economy -- olives and oil
+book-kept as distinct parallel commodities (no recorded pressing chain), oil
+finely sub-graded into an opaque administrative oil-KIND paradigm (bulk U/KI
+vs specialty TA etc.), centred on the Hagia Triada Villa-Magazine oil/grain
+office, an order of magnitude below grain and with no trace of the Mycenaean
+perfumed-oil bureaucracy.
+
+==============================================================================
+END OF R448 REPORT
+==============================================================================
