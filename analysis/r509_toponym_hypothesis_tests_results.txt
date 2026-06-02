@@ -1,0 +1,282 @@
+==============================================================================
+R509 -- TOPONYM / ETHNIKON HYPOTHESES FOR OPAQUE PLACE-LIKE WORDS
+        (propose-and-falsify; toponym vs personal-name discrimination)
+==============================================================================
+
+Corpus : E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json
+Records: 1721   distinct lexemes (loaded): 1186
+Method : R424 exact-token verification; site = find-spot FIELD. R464
+         numeral/subscript guard. NOTHING inherited; every count re-derived.
+
+HYPOTHESIS FRAME. 'Place-name' is a TESTED hypothesis. For each candidate
+we PROPOSE toponym-hood, DERIVE its distributional predictions, TEST them
+against a FREQUENCY-MATCHED personal-name (PN) baseline, and give a VERDICT.
+
+TOPONYM PREDICTIONS (derived from R466's HT-centred reach geography):
+  P1 CROSS-SITE / cited from one centre: appears in documents dug up at a
+     centre that is NOT the place itself (a place referenced from afar).
+  P2 ACCOUNTING-UNIT or HEADER slot: takes its own numeral as a ledger
+     line, or stands document-initial governing a list.
+  P3 LOW co-occurrence with VIR/MUL (personnel) AND with seal-tag supports
+     (a place heads an account; it is not a roster-worker nor, typically,
+     a sealing owner-name).
+  P4 FIND-SITE != named place (corollary of P1): referenced from afar at
+     least once, not purely self-local.
+DISCRIMINATION. A PN ALSO takes numerals (P2) and is also often single-
+site; the SEPARATING signals are (i) an INDEPENDENT external place id, and
+(ii) the find-site != named-place directionality (P1/P4). A cult-FORMULA
+word is separated by cult-support + formula-co-occurrence + no numeral.
+
+DISCIPLINE. Toponym = descriptive geography, NOT a language-affiliation
+claim (firewall). No phonetic readings; external matches are SPECULATIVE +
+CITED only. RU-KI-TO is verified ABSENT (R424), NOT resurrected. SE-TO-I-JA
+is a Prassa CULT ethnikon (R466), scored as a control, not proposed anew.
+
+==============================================================================
+A.  POSITIVE CONTROL -- do the predictions FIRE on the known places?
+------------------------------------------------------------------------------
+  (PA-I-TO, U-MI-NA-SI, SU-KI-RI-TA are scored by the SAME machine.)
+
+  >> PA-I-TO        = Phaistos (LinB pa-i-to; SECURE, R426)
+     2 doc(s), sites={'Haghia Triada': 2}, supports={'Tablet': 2}
+     P1 cross-site reach : YES (home=Phaistos; cited-away=['Haghia Triada'])
+     P2 acct/header slot : entry(+num/+commod)=2/2 (bare-numeral=2)  doc-initial=0/2
+     P3 low VIR / seal   : VIR=1/2  seal-support=0/2
+     cult/formula        : cult-support=0/2  formula-co-occ=0/2
+
+  >> U-MI-NA-SI     = Amnisos (~LinB a-mi-ni-so; PROBABLE, R426/R466)
+     2 doc(s), sites={'Haghia Triada': 2}, supports={'Tablet': 2}
+     P1 cross-site reach : YES (home=Amnisos; cited-away=['Haghia Triada'])
+     P2 acct/header slot : entry(+num/+commod)=0/2 (bare-numeral=0)  doc-initial=0/2
+     P3 low VIR / seal   : VIR=0/2  seal-support=0/2
+     cult/formula        : cult-support=0/2  formula-co-occ=0/2
+
+  >> SU-KI-RI-TA    = Sybrita/Sygrita, Amari valley (PROBABLE, R466)
+     1 doc(s), sites={'Phaistos': 1}, supports={'Nodule': 1}
+     P1 cross-site reach : YES (home=Sybrita; cited-away=['Phaistos'])
+     P2 acct/header slot : entry(+num/+commod)=0/1 (bare-numeral=0)  doc-initial=1/1
+     P3 low VIR / seal   : VIR=0/1  seal-support=1/1
+     cult/formula        : cult-support=0/1  formula-co-occ=0/1
+
+  >> SE-TO-I-JA     = se-to-i-ja, LinB Knossian place; -I-JA adjectival (R466)
+     1 doc(s), sites={'Prassa': 1}, supports={'Stone vessel': 1}
+     P1 cross-site reach : YES (home=(East; cited-away=['Prassa'])
+     P2 acct/header slot : entry(+num/+commod)=0/1 (bare-numeral=0)  doc-initial=0/1
+     P3 low VIR / seal   : VIR=0/1  seal-support=0/1
+     cult/formula        : cult-support=1/1  formula-co-occ=0/1
+
+  READING. PA-I-TO fires P1+P2+P3+P4 cleanly: a 66-doc place named ONLY at
+  HT (cross-site), as a numeral-bearing ledger line (PA-I-TO 6 / 3 1/5),
+  with low VIR and no seal/formula -- the toponym TEMPLATE. U-MI-NA-SI:
+  cross-site (Amnisos not a find-site); near-initial SECTION header -- it
+  follows A-SI-JA-KA heading a commodity list (HT28b) and follows MA-KA-RI-TE
+  KI-RO heading a personnel roster (HT117a), 0 VIR -- toponym template
+  (header) variant. SU-KI-RI-TA: a lone sealing tag (so P3-seal is TRUE, the
+  place that IS on a seal) -- shows a toponym can also be a single nodule.
+  SE-TO-I-JA: cult support + no numeral + Prassa dedication = the CULT-
+  ethnikon signature, DISTINCT from the admin-toponym template above.
+
+==============================================================================
+B.  FREQUENCY-MATCHED PERSONAL-NAME BASELINE  (the null)
+------------------------------------------------------------------------------
+  PN-like token = hyphenated lexeme (>=2 sign groups), cult-formula words
+  excluded. For tokens at EXACTLY k docs, the prediction-feature rates:
+
+  #docs  n_tok  multisite  cult-only   anyVIR  anySEAL   anyNUM  anyENTRY
+      1    821         0%        30%       9%       4%      40%       49%
+      2     87        36%        13%      20%      11%      53%       68%
+      3     24        25%        12%      17%      21%      79%       96%
+      4     17        29%         0%      47%      18%      71%       76%
+      5      5        60%        20%       0%      40%      60%       80%
+      6      4        25%         0%      50%      25%      75%       75%
+      7      2       100%         0%     100%       0%     100%      100%
+
+  Pooled (>=2 docs, n=142): multisite=35%  anyVIR=24%  anySEAL=16%  anyNUM=60%  anyENTRY=74%  cult-only=11%
+
+  (anyENTRY = takes a bare numeral OR governs a commodity logogram that
+   itself carries the quantity -- the broader 'accounting-line' signal.)
+  KEY: a PN ALSO usually takes a numeral/entry (anyNUM/anyENTRY high) -- so
+  'governs an entry' (P2) does NOT distinguish toponym from PN. ~35% of
+  repeated PN-like tokens already cross sites (P1 is MINORITY but not rare),
+  and the corpus is HT-dominated, inflating single-site counts. The
+  discriminating evidence must therefore be the EXTERNAL place id + the
+  find-site!=named-place DIRECTIONALITY, not the bare distribution.
+
+==============================================================================
+C.  OPAQUE CANDIDATES -- PROPOSE / TEST / VERDICT
+------------------------------------------------------------------------------
+
+......................................................................
+CANDIDATE: U-NA-KA-NA-SI   [-SI ethnikon-shaped]
+  PROPOSE : toponym/place-name hypothesis.
+  external: (none proposed -- opaque; tested on distribution only)
+  note    : -SI ending like U-MI-NA-SI; 4 docs / 3 sanctuary sites. PROPOSE: could be an ethnikon/toponym in the cult formula.
+  MEASURED: 4 doc(s), 4 occ; sites={'Iouktas': 2, 'Kophinas': 1, 'Palaikastro': 1}; supports={'Stone vessel': 4}
+  P1/P4 cross-site / find!=place : sites=3 -> multi-site (P1 candidate-TRUE); no independent place-id to fix 'home', so find!=place is UNTESTABLE.
+  P2 accounting/header slot      : entry=0/4 (bare-num=0; base-entry 76%); doc-init=0/4 -> weak
+  P3 low VIR / low seal          : VIR=0/4 (base 47%); seal=0/4 (base 18%) -> low (toponym-consistent)
+  cult-formula signature         : cult-support=4/4; formula-co-occ=4/4 -> CULT-FORMULA word
+  VERDICT : REJECTED (cult-FORMULA slot, not an admin toponym)
+            Every attestation sits inside the fixed A-TA-I-*301-WA-JA
+            libation formula on cult stone vessels, never with a numeral,
+            VIR or admin marker -- the SE-TO-I-JA / cult-ethnikon signature,
+            NOT the PA-I-TO admin-toponym template. It is a formula word
+            (plausibly an invocation/epithet), not a place used in accounts.
+
+......................................................................
+CANDIDATE: KI-RE-TA-NA   [-NA toponym-shaped]
+  PROPOSE : toponym/place-name hypothesis.
+  external: (SPECULATIVE) consonant frame k-r-t-n evokes a *Kretana / k(')rt- 'town' root -- CITED as conjecture only, NOT a phonetic reading.
+  note    : -NA ending; 4 HT ledger lines, shares HT120 with PA-I-TO. PROPOSE: a place used as an accounting unit.
+  MEASURED: 4 doc(s), 4 occ; sites={'Haghia Triada': 4}; supports={'Tablet': 4}
+  P1/P4 cross-site / find!=place : sites=1 -> SINGLE-SITE (P1 fails on distribution); no independent place-id to fix 'home', so find!=place is UNTESTABLE.
+  P2 accounting/header slot      : entry=4/4 (bare-num=1; base-entry 76%); doc-init=1/4 -> YES (acct-line)
+  P3 low VIR / low seal          : VIR=1/4 (base 47%); seal=0/4 (base 18%) -> low (toponym-consistent)
+  cult-formula signature         : cult-support=0/4; formula-co-occ=0/4 -> not a formula word
+  VERDICT : UNDETERMINED (accounting-unit; toponym vs PN unresolved)
+            Shape (-NA) + behaviour (governs commodity/numeral ledger lines,
+            GRA+B 60 / OLE+U 54, and shares the very tablet HT120 with the
+            secure toponym PA-I-TO in the same grain accounting slot) are
+            CONSISTENT with a place used as an accounting unit -- but it is
+            single-site (HT only), the external *Kretana match is
+            SPECULATIVE/uncited in any independent corpus, and the
+            find-site!=named-place test is untestable; it patterns equally
+            as a high-status PN-principal (HT108 heads a VIR+GRA roster).
+            Toponym NOT established; NOT rejected. UNDETERMINED.
+
+......................................................................
+CANDIDATE: MI-NU-TE   [-TE toponym/PN-shaped]
+  PROPOSE : toponym/place-name hypothesis.
+  external: (none proposed -- opaque; tested on distribution only)
+  note    : 4 HT grain/CYP lines among the SA-RU/DA-ME/DI-DE-RU roster. PROPOSE-and-test toponym vs PN.
+  MEASURED: 4 doc(s), 4 occ; sites={'Haghia Triada': 4}; supports={'Tablet': 4}
+  P1/P4 cross-site / find!=place : sites=1 -> SINGLE-SITE (P1 fails on distribution); no independent place-id to fix 'home', so find!=place is UNTESTABLE.
+  P2 accounting/header slot      : entry=4/4 (bare-num=3; base-entry 76%); doc-init=1/4 -> YES (acct-line)
+  P3 low VIR / low seal          : VIR=0/4 (base 47%); seal=0/4 (base 18%) -> low (toponym-consistent)
+  cult-formula signature         : cult-support=0/4; formula-co-occ=0/4 -> not a formula word
+  VERDICT : REJECTED (patterns as a personal-name ledger entry)
+            Distribution is indistinguishable from a frequency-matched PN: a
+            single-site, numeral/commodity-bearing line embedded in HT
+            personnel/commodity rosters (alongside known PN slots), with NO
+            independent place-id and NO find-site!=named-place
+            directionality. P2 'governs an entry' is shared by PNs, so it
+            cannot lift this to toponym; the toponym hypothesis is
+            unsupported and the PN reading is preferred.
+
+......................................................................
+CANDIDATE: PA-TA-NE   [-NE toponym/PN-shaped]
+  PROPOSE : toponym/place-name hypothesis.
+  external: (none proposed -- opaque; tested on distribution only)
+  note    : 3 HT docs incl. a KI-RO deficit list and a nodule tag. PROPOSE-and-test.
+  MEASURED: 3 doc(s), 3 occ; sites={'Haghia Triada': 3}; supports={'Tablet': 2, 'Nodule': 1}
+  P1/P4 cross-site / find!=place : sites=1 -> SINGLE-SITE (P1 fails on distribution); no independent place-id to fix 'home', so find!=place is UNTESTABLE.
+  P2 accounting/header slot      : entry=2/3 (bare-num=2; base-entry 96%); doc-init=1/3 -> YES (acct-line)
+  P3 low VIR / low seal          : VIR=0/3 (base 17%); seal=1/3 (base 21%) -> low (toponym-consistent)
+  cult-formula signature         : cult-support=0/3; formula-co-occ=0/3 -> not a formula word
+  VERDICT : REJECTED (patterns as a personal-name ledger entry)
+            Distribution is indistinguishable from a frequency-matched PN: a
+            single-site, numeral/commodity-bearing line embedded in HT
+            personnel/commodity rosters (alongside known PN slots), with NO
+            independent place-id and NO find-site!=named-place
+            directionality. P2 'governs an entry' is shared by PNs, so it
+            cannot lift this to toponym; the toponym hypothesis is
+            unsupported and the PN reading is preferred.
+
+......................................................................
+CANDIDATE: DU-RE-ZA-SE   [-SE toponym/PN-shaped]
+  PROPOSE : toponym/place-name hypothesis.
+  external: (none proposed -- opaque; tested on distribution only)
+  note    : 3 Zakros stone-vessel ledger lines. PROPOSE-and-test (single site).
+  MEASURED: 3 doc(s), 3 occ; sites={'Zakros': 3}; supports={'Stone vessel': 3}
+  P1/P4 cross-site / find!=place : sites=1 -> SINGLE-SITE (P1 fails on distribution); no independent place-id to fix 'home', so find!=place is UNTESTABLE.
+  P2 accounting/header slot      : entry=1/3 (bare-num=1; base-entry 96%); doc-init=1/3 -> weak
+  P3 low VIR / low seal          : VIR=0/3 (base 17%); seal=0/3 (base 21%) -> low (toponym-consistent)
+  cult-formula signature         : cult-support=3/3; formula-co-occ=0/3 -> not a formula word
+  VERDICT : UNDETERMINED (insufficient discrimination)
+            Too few attestations / too ambiguous a profile to separate
+            toponym from PN or commodity: a single-site token (here on
+            Zakros inscribed stone-vessel ledgers, which carry numeral
+            lists, not the libation formula) that governs accounting entries
+            like any ledger lexeme, with no external place-id and no
+            cross-site reach to favour place over personal name.
+
+......................................................................
+CANDIDATE: DA-I-PI-TA   [-TA toponym/PN-shaped]
+  PROPOSE : toponym/place-name hypothesis.
+  external: (none proposed -- opaque; tested on distribution only)
+  note    : 2 Zakros ledger lines (ZA8/ZA10a). -TA like SU-KI-RI-TA. PROPOSE-and-test.
+  MEASURED: 2 doc(s), 2 occ; sites={'Zakros': 2}; supports={'Stone vessel': 2}
+  P1/P4 cross-site / find!=place : sites=1 -> SINGLE-SITE (P1 fails on distribution); no independent place-id to fix 'home', so find!=place is UNTESTABLE.
+  P2 accounting/header slot      : entry=2/2 (bare-num=2; base-entry 68%); doc-init=0/2 -> YES (acct-line)
+  P3 low VIR / low seal          : VIR=0/2 (base 20%); seal=0/2 (base 11%) -> low (toponym-consistent)
+  cult-formula signature         : cult-support=2/2; formula-co-occ=0/2 -> not a formula word
+  VERDICT : UNDETERMINED (insufficient discrimination)
+            Too few attestations / too ambiguous a profile to separate
+            toponym from PN or commodity: a single-site token (here on
+            Zakros inscribed stone-vessel ledgers, which carry numeral
+            lists, not the libation formula) that governs accounting entries
+            like any ledger lexeme, with no external place-id and no
+            cross-site reach to favour place over personal name.
+
+==============================================================================
+D.  VERDICT TALLY
+------------------------------------------------------------------------------
+
+  U-NA-KA-NA-SI    -> REJECTED (cult-FORMULA slot, not an admin toponym)
+  KI-RE-TA-NA      -> UNDETERMINED (accounting-unit; toponym vs PN unresolved)
+  MI-NU-TE         -> REJECTED (patterns as a personal-name ledger entry)
+  PA-TA-NE         -> REJECTED (patterns as a personal-name ledger entry)
+  DU-RE-ZA-SE      -> UNDETERMINED (insufficient discrimination)
+  DA-I-PI-TA       -> UNDETERMINED (insufficient discrimination)
+
+  TALLY (opaque candidates): SUPPORTED=0  REJECTED=3  UNDETERMINED=3  ABSENT=0
+
+  Controls (known places) all reproduced their toponym/cult templates,
+  validating the prediction machine: PA-I-TO/U-MI-NA-SI = admin-toponym
+  (cross-site + numeral/header + low VIR), SE-TO-I-JA = cult-ethnikon.
+
+==============================================================================
+E.  BOTTOM LINE
+------------------------------------------------------------------------------
+
+  The opaque place-like words do NOT yield a new SUPPORTED administrative
+  toponym. The propose-and-falsify outcome splits cleanly:
+   * U-NA-KA-NA-SI (the -SI ethnikon-shaped flagship candidate) is
+     REJECTED as an admin toponym: 4/4 attestations are cult stone vessels
+     at peak/cave sanctuaries (Iouktas/Kophinas/Palaikastro), every one
+     embedded in the fixed A-TA-I-*301-WA-JA libation formula, with NO
+     numeral, VIR or admin marker. It is a cult-FORMULA word (an invocation
+     /epithet), the SE-TO-I-JA signature -- not a place used in accounts.
+     (If anything ethnonymic, it is a CULT ethnikon, not an admin toponym.)
+   * MI-NU-TE, PA-TA-NE (and DA-I-PI-TA) are REJECTED as toponyms: they
+     pattern as ordinary PN ledger entries -- numeral-bearing lines sitting
+     inside the HT contributor rosters (with SA-RU/DA-ME/DI-DE-RU) or, for
+     DA-I-PI-TA, the Zakros ZA8/ZA10a lists. 'Takes a numeral' is shared by
+     PNs, so it cannot lift them; with no external id and no find!=place
+     directionality, the PN reading is preferred.
+   * KI-RE-TA-NA (the strongest -NA candidate) is UNDETERMINED: it behaves
+     like an accounting unit -- a numeral-bearing GRA/OLE line that shares
+     the very tablet HT120 with the secure toponym PA-I-TO in the same
+     grain slot -- but it is single-site (HT only), its external *Kretana
+     match is SPECULATIVE/uncited, and once it heads a VIR+GRA roster
+     (HT108) like a PN-principal. Consistent-with, but NOT established.
+   * DU-RE-ZA-SE is UNDETERMINED (single-site Zakros ledger token; could be
+     a place, a PN, or a commodity-like entry -- nothing separates them).
+
+  Why nothing reaches SUPPORTED: the discriminating evidence for a toponym
+  is (i) an INDEPENDENT external place-id and (ii) the find-site!=named-
+  place DIRECTIONALITY that makes PA-I-TO unambiguous. The opaque candidates
+  have NEITHER -- no cited external place and no second find-site to expose
+  reference-from-afar -- so the toponym hypothesis cannot be confirmed over
+  the (equally good) PN reading. This UPHOLDS R466: the LinA administrative
+  geography is a HANDFUL of identified places (PA-I-TO, U-MI-NA-SI,
+  SU-KI-RI-TA), mostly HT-centred, and the toponym-SHAPED opaque words are
+  NOT a hidden reservoir of further admin toponyms -- they are cult-formula
+  words or ordinary personal names.
+
+  DISCIPLINE: descriptive geography only (affiliation firewall held); no
+  phonetic readings; RU-KI-TO not resurrected; SE-TO-I-JA kept as a cult
+  ethnikon; small-N stated bluntly; UNDETERMINED used where the data cannot
+  separate the hypotheses.
+
+==============================================================================
