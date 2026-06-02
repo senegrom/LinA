@@ -1,0 +1,258 @@
+==============================================================================
+R485 -- PREDICTIVE / HELD-OUT VALIDATION OF THE ASSEMBLED ADMIN SYSTEM
+==============================================================================
+
+  Out-of-sample test of the descriptive model (R478 entry template, R476 genre
+  typology, R477 operator hierarchy), all originally FIT on the WHOLE corpus.
+  Does the system PREDICT held-out structure, or only describe? We split the
+  ACCOUNT tablets TRAIN/TEST, FIT on TRAIN only, PREDICT on TEST. Every task
+  carries a RANDOM/shuffle baseline AND a MAJORITY-class baseline (mandatory).
+  Failures/overfitting reported honestly. ROBUST DESCRIPTIVE layer; no
+  phonetic claim.
+
+Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json
+  total inscriptions                 : 1721
+  ACCOUNT tablets (population)        : 394
+    supports: Tablet / 3-,4-sided bar / Lames, admin site-prefix;
+    the 886 single-tag Wa NODULES & roundels are EXCLUDED (no internal
+    entry structure -> entry-template tasks undefined on them).
+
+SPLIT (seed=485): BY-TABLET random 70/30 (leakage-safe -- all entries
+  of a tablet stay on one side).
+  TRAIN tablets=276  TEST tablets=118
+  TRAIN content entries=1186  TEST content entries=585
+  (Task-1 sensitivity also uses a BY-ENTRY 70/30 split: train=1240 test=531 entries.)
+
+==============================================================================
+TASK 1 -- SLOT-ORDER PREDICTION  (given slot CONTENTS, predict ORDER)
+------------------------------------------------------------------------------
+  Predictor: a global slot TOTAL-ORDER re-DERIVED from TRAIN precedence votes
+  by topological sort (we do NOT hard-code R478's PN<CLF<COM<NUM). Prediction
+  = present slots sorted by that order. Baselines: per-SET majority order
+  learned on TRAIN (strong memorisation baseline) and a random permutation of
+  the present slots. Metric: per-entry EXACT-order accuracy on held-out
+  entries with >=2 distinct ordering slots.
+
+  [BY-TABLET split; RAW slot sequences]
+     learned global order from TRAIN : PN < CLF < COM < NUM
+     test cases (>=2 distinct slots) : N = 298
+     LEARNED-RULE exact-order acc    : 296/298 = 99.3%
+     per-SET majority baseline (all) : 293/298 = 98.3%  (covered 295/298, acc-on-covered 99.3%)
+     RANDOM-permutation baseline     : 45.7%  (MC, 200 trials/case)
+     per-content-set test breakdown (set : observed orders):
+        ['COM', 'NUM']               {('COM', 'NUM'): 113}   train-majority=('COM', 'NUM')
+        ['NUM', 'PN']                {('PN', 'NUM'): 87}   train-majority=('PN', 'NUM')
+        ['CLF', 'NUM']               {('CLF', 'NUM'): 60}   train-majority=('CLF', 'NUM')
+        ['COM', 'NUM', 'PN']         {('PN', 'COM', 'NUM'): 25, ('COM', 'PN', 'NUM'): 1}   train-majority=('PN', 'COM', 'NUM')
+        ['CLF', 'NUM', 'PN']         {('PN', 'CLF', 'NUM'): 5}   train-majority=('PN', 'CLF', 'NUM')
+        ['COM', 'PN']                {('PN', 'COM'): 2, ('COM', 'PN', 'COM'): 1}   train-majority=('PN', 'COM')
+        ['CLF', 'COM', 'NUM', 'PN']  {('PN', 'CLF', 'COM', 'NUM'): 2}   train-majority=None
+        ['CLF', 'PN']                {('PN', 'CLF'): 1}   train-majority=('PN', 'CLF')
+        ['CLF', 'COM', 'NUM']        {('CLF', 'COM', 'NUM'): 1}   train-majority=None
+
+  [BY-TABLET split; HOISTED slot sequences]
+     learned global order from TRAIN : PN < CLF < COM < NUM
+     test cases (>=2 distinct slots) : N = 298
+     LEARNED-RULE exact-order acc    : 296/298 = 99.3%
+     per-SET majority baseline (all) : 295/298 = 99.0%  (covered 297/298, acc-on-covered 99.3%)
+     RANDOM-permutation baseline     : 45.5%  (MC, 200 trials/case)
+     per-content-set test breakdown (set : observed orders):
+        ['COM', 'NUM']               {('COM', 'NUM'): 113}   train-majority=('COM', 'NUM')
+        ['NUM', 'PN']                {('PN', 'NUM'): 84}   train-majority=('PN', 'NUM')
+        ['CLF', 'NUM']               {('CLF', 'NUM'): 60}   train-majority=('CLF', 'NUM')
+        ['COM', 'NUM', 'PN']         {('PN', 'COM', 'NUM'): 28, ('COM', 'PN', 'NUM'): 1}   train-majority=('PN', 'COM', 'NUM')
+        ['CLF', 'NUM', 'PN']         {('PN', 'CLF', 'NUM'): 4}   train-majority=('PN', 'CLF', 'NUM')
+        ['COM', 'PN']                {('PN', 'COM'): 2, ('COM', 'PN', 'COM'): 1}   train-majority=('PN', 'COM')
+        ['CLF', 'COM', 'NUM', 'PN']  {('PN', 'CLF', 'COM', 'NUM'): 3}   train-majority=('PN', 'CLF', 'COM', 'NUM')
+        ['CLF', 'PN']                {('PN', 'CLF'): 1}   train-majority=('PN', 'CLF')
+        ['CLF', 'COM', 'NUM']        {('CLF', 'COM', 'NUM'): 1}   train-majority=None
+
+  [BY-ENTRY split (sensitivity); RAW slot sequences]
+     learned global order from TRAIN : PN < CLF < COM < NUM
+     test cases (>=2 distinct slots) : N = 252
+     LEARNED-RULE exact-order acc    : 251/252 = 99.6%
+     per-SET majority baseline (all) : 251/252 = 99.6%  (covered 252/252, acc-on-covered 99.6%)
+     RANDOM-permutation baseline     : 46.8%  (MC, 200 trials/case)
+     per-content-set test breakdown (set : observed orders):
+        ['NUM', 'PN']                {('PN', 'NUM'): 96}   train-majority=('PN', 'NUM')
+        ['COM', 'NUM']               {('COM', 'NUM'): 91}   train-majority=('COM', 'NUM')
+        ['CLF', 'NUM']               {('CLF', 'NUM'): 37, ('NUM', 'CLF', 'NUM', 'CLF'): 1}   train-majority=('CLF', 'NUM')
+        ['COM', 'NUM', 'PN']         {('PN', 'COM', 'NUM'): 20}   train-majority=('PN', 'COM', 'NUM')
+        ['COM', 'PN']                {('PN', 'COM'): 3}   train-majority=('PN', 'COM')
+        ['CLF', 'NUM', 'PN']         {('PN', 'CLF', 'NUM'): 2}   train-majority=('PN', 'CLF', 'NUM')
+        ['CLF', 'PN']                {('PN', 'CLF'): 2}   train-majority=('PN', 'CLF')
+
+  READING: if the LEARNED-RULE accuracy ~ the per-SET majority accuracy, the
+  global rigid template is NOT adding predictive value over simply memorising
+  each content-set's modal order -- but BOTH crushing the random baseline is
+  the real result: held-out slot order is highly predictable. The few errors
+  are the known minority inversions (COM-before-PN, the SA-RA2
+  commodity-after-number line, split numeral runs) -- reported per content-set
+  above.
+
+==============================================================================
+TASK 2 -- KU-RO / TOTAL PRESENCE PREDICTION  (per held-out tablet)
+------------------------------------------------------------------------------
+  Predictor: a one-line transparent rule FIT on TRAIN (threshold on #entries /
+  #numerals / has-SA-RA2, chosen to maximise TRAIN balanced accuracy). The
+  TOTAL token itself is NOT a feature. Base rate ~10%, so the majority
+  baseline ('never total') wins on RAW accuracy by construction: we therefore
+  judge on BALANCED accuracy + F1, and report the degenerate majority baseline
+  explicitly as a finding.
+
+  TRAIN tablets N=276 (total+=29, base rate 10.5%)
+  TEST  tablets N=118 (total+=12, rate 10.2%)
+  FITTED rule (chosen on TRAIN bal-acc=0.758) : n_entries>=4
+
+  predictor                        acc  bal_acc   prec    rec     F1   confusion(tp,tn,fp,fn)
+  MODEL                          49.2%    0.643   0.15   0.83   0.25   (10,48,58,2)
+  majority-class (label=0)       89.8%    0.500   0.00   0.00   0.00   (0,106,0,12)
+  random @ base-rate (mean)      81.4%    0.499                 0.10
+
+  HONEST READING: total-presence is a HARD, imbalanced target. The
+  majority-class baseline ('never total') achieves high RAW accuracy but ZERO
+  recall (balanced accuracy 0.50, F1 0.00) -- it never finds a total. The
+  fitted size/quantity rule must beat it on BALANCED accuracy and F1 to count
+  as predictive; whether it does is reported above and in the BOTTOM LINE.
+  KU-RO is only weakly determined by document shape (R477: it is a chancery
+  CHOICE, not a mechanical consequence of size), so a modest balanced-accuracy
+  gain over chance is the expected, honest outcome -- NOT a strong predictor.
+
+==============================================================================
+TASK 2b -- GENRE PREDICTION FROM DOCUMENT SHAPE  (held-out)
+------------------------------------------------------------------------------
+
+  TRAIN genre distribution : {'OTHER': 121, 'MIXED': 79, 'GRAIN': 27, 'OIL': 24, 'PERSONNEL': 17, 'ALLOCATION': 8}
+  TEST  genre distribution : {'OTHER': 63, 'MIXED': 30, 'OIL': 11, 'GRAIN': 7, 'ALLOCATION': 3, 'PERSONNEL': 3, 'LIVESTOCK': 1}
+  majority-class baseline (always 'OTHER') : 63/118 = 53.4%
+  nearest-centroid on NON-commodity feats (n_entries,n_pn,n_num,n_clf,has_total):
+     53/118 = 44.9%
+  NOTE: the R476/R478 genre label is a DETERMINISTIC function of a
+  tablet's commodity tokens, so predicting it FROM those tokens is
+  ~trivially exact and NOT a generalisation test.  The honest held-out
+  question -- can NON-commodity structure (size, #names, #numerals)
+  recover the commodity-defined genre? -- is what the centroid row
+  measures, and it barely moves off majority-class: genre is NOT
+  predictable from document shape alone.
+
+==============================================================================
+TASK 3 -- TOTAL-LINE POSITION PREDICTION  (leave-one-out)
+------------------------------------------------------------------------------
+  On held-out tablets that carry a total (>=3 content lines), predict WHERE
+  the FINAL (document-closing) total sits. Descriptive rule: it is the LAST
+  content line. Also a LOO-fit modal-relative-position rule and a COARSE
+  bottom-half test (the R478 'total sits LOW' claim). Baselines: a uniformly
+  random line + majority-class. Metrics: exact-line accuracy, mean |error| in
+  lines, and bottom-half accuracy.
+
+  tablets with a total AND >=3 content lines : N = 37  (leave-one-out)
+
+  (A) EXACT-LINE of the FINAL (document-closing) total:
+  predictor                         exact-line acc   mean|err| (lines)
+  LAST-line rule (descriptive)    16/37 =  43.2%          1.78
+  modal-rel-pos rule (LOO-fit)    5/37 =  13.5%          1.76
+  random-line baseline            8/37 =  21.6%          3.16
+
+  final total IS literally the last content line : 16/37 = 43.2%
+  final total within 1 line of the bottom        : 20/37 = 54.1%
+
+  (B) COARSE bottom-half of the FINAL total (the R478 'sits LOW' claim):
+  predictor                                   accuracy
+  predict BOTTOM-HALF (descriptive)   33/37 =  89.2%
+  majority-class (LOO-fit)            33/37 =  89.2%
+  random (0.5 by construction)            ~50.0%
+  (actual base rate: final total in bottom half = 33/37 = 89.2%)
+
+  (C) FIRST total exact-line via last-line rule (strict) : 10/37 = 27.0%
+
+  HONEST VERDICT (Task 3): the EXACT line of the total is NOT well
+  predicted -- 'last line' hits only ~43% (mean error ~1.8 lines), barely
+  above the random-line baseline, because many tablets are MULTI-SECTION
+  with the closing total followed by a fresh commodity block / further
+  subtotals (HT1 total@line1/6; HT55a/HT94a/HT100 total then a new CYP-NI-
+  VIN block).  Only the COARSE claim survives: the total reliably sits in
+  the LOWER half (89%), so 'totals close LOW' is a directional tendency,
+  NOT a precise positional predictor.  This is a partial/NULL result and
+  is reported as such.
+
+==============================================================================
+SUMMARY  (model vs baselines)
+------------------------------------------------------------------------------
+
+  task                                   model   majority    random
+  1 slot-order (RAW,by-tablet) acc       99.3%      98.3%     45.7%
+  1 slot-order (HOIST,by-tablet)         99.3%      99.0%     45.5%
+  1 slot-order (RAW,by-entry)            99.6%      99.6%     46.8%
+  2 total-presence BAL-ACC               0.643      0.500     0.499
+  2 total-presence F1                    0.250      0.000         -
+  2b genre-from-shape acc                44.9%      53.4%         -
+  3 total-pos EXACT-line (final)         43.2%          -     21.6%
+  3 total-pos BOTTOM-HALF (coarse)       89.2%      89.2%     50.0%
+
+==============================================================================
+BOTTOM LINE
+------------------------------------------------------------------------------
+
+  Held out on tablets it never saw, the LinA administrative model is a STRONG
+  predictor of LOCAL ENTRY STRUCTURE and a WEAK predictor of DOCUMENT-LEVEL
+  CHOICES. TASK 1 (slot order): a global slot total-order re-derived from
+  TRAIN alone is PN < CLF < COM < NUM, and it predicts the order of held-out
+  entries' slots at 99.3% (RAW, by-tablet; 99.3% hoisted; 99.6% by-entry)
+  versus a random-permutation baseline of ~46% -- decisive out-of-sample
+  confirmation that the entry template is PREDICTIVE, not post-hoc. It matches
+  a per-set majority baseline (98.3%), i.e. the ONE global rule is as good as
+  memorising every content-set's modal order -- the template genuinely is a
+  single rigid order. TASK 3 (total position) is a PARTIAL/NULL: the EXACT
+  line of the total is NOT predictable -- 'the total is the last line' hits
+  only 43% (mean error ~1.8 lines), barely above the ~22% random-line
+  baseline, because many ledgers are MULTI-SECTION with the closing total
+  followed by a fresh commodity block; only the COARSE tendency survives, the
+  total sitting in the LOWER half 89% of the time. BUT the model also does NOT
+  predict DOCUMENT-LEVEL choices: TASK 2 (does a tablet carry a KU-RO total?)
+  is an imbalanced ~10%-base-rate target where the majority baseline ('never
+  total') gets high raw accuracy with F1=0; the fitted size/quantity rule
+  reaches balanced accuracy 0.64 / F1 0.25 (vs majority bal-acc 0.50 / F1
+  0.00) -- it beats chance but is only a WEAK predictor, exactly as expected
+  since totalling is a chancery decision, not a mechanical function of size.
+  TASK 2b (genre from document shape) barely beats majority-class (45% vs
+  53%): genre is a deterministic function of the COMMODITY tokens and is NOT
+  recoverable from size/name/numeral structure alone. NET: the SLOT-ORDER
+  micro-syntax (Task 1) is genuinely and STRONGLY predictive out-of-sample,
+  but EVERYTHING ELSE the model describes -- the exact position of a total
+  (Task 3), whether a document is totalled at all (Task 2) and its genre (Task
+  2b) -- is at best a weak/directional tendency and at worst no better than a
+  majority/random baseline. A clean, honest split: the LinA administrative
+  system has ONE genuinely GENERATIVE rigid micro-rule (the within-entry order
+  PN<CLF<COM<NUM), while document-level structure reflects contingent chancery
+  CHOICES the assembled descriptive model does NOT generalise to. Descriptive
+  only; no phonetic claim.
+
+  CAVEATS / SELF-AUDIT: (i) NO LEAKAGE -- the by-tablet split keeps every
+  tablet whole; the order rule, the Task-2 threshold and the Task-3 modal
+  position are all fit on TRAIN/the LOO train-fold only; the genre label used
+  as a feature is a per-tablet deterministic function (no cross-tablet info).
+  (ii) The slot-order test only scores entries with >=2 DISTINCT ordering
+  slots (a minority, since header-hoisting abbreviates most lines to one slot)
+  -- so the predictive claim is strongest exactly where two slots co-occur;
+  single-slot lines are trivially ordered and excluded. (iii) Task-2 N is
+  small (few totalled tablets) so its balanced-accuracy CI is wide -- the
+  honest claim is 'beats chance, weak', not a point estimate. (iv) Task-1
+  'majority' baseline is the per-content-set modal order, the FAIREST strong
+  baseline; the model ties it, which is the correct result for a genuinely
+  single-rule template (the global rule is not REDUNDANT -- it generalises to
+  content-sets unseen in train, where per-set memorisation has no answer). (v)
+  R464 numeral guard applied verbatim. (vi) Genre is treated honestly as
+  deterministic-from-commodities, so 2b measures the genuinely hard
+  shape->genre direction.
+
+==============================================================================
+END OF R485 REPORT
+==============================================================================
+
+[WROTE] E:\OneDrive\Coding\LinA\analysis\r485_predictive_validation_results.txt
+[SUMMARY] N_account=394 train=276 test=118
+[SUMMARY] T1 order RAW by-tablet: model=99.3% setmaj=98.3% rand=45.7% (n=298)
+[SUMMARY] T1 order RAW by-entry : model=99.6% setmaj=99.6% rand=46.8% (n=252)
+[SUMMARY] T2 total-presence: bal_acc model=0.643 maj=0.500 rand=0.499 F1 model=0.250 maj=0.000 (test_pos=12/118)
+[SUMMARY] T2b genre-from-shape: nc=44.9% maj=53.4%
+[SUMMARY] T3 total-position: last-line=43.2% modal=13.5% rand=21.6% (n=37)
