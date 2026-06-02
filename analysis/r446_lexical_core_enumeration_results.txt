@@ -1,0 +1,295 @@
+================================================================================
+R446 -- THE LINEAR A LEXICAL CORE, ENUMERATED
+        (making R444's abstract estimate concrete: the decipherment target list)
+================================================================================
+
+R444 estimated ~81% of the LinA syllabic type inventory is ONOMASTIC and
+the translatable LEXICAL core is ~185 types (CI ~26-365), concentrated in
+the RECURRING (count>=3) stratum.  R446 ENUMERATES that stratum, strips the
+proper-name layer, classifies the remainder by SEMANTIC DOMAIN, measures
+coverage against the consolidated glossary, and emits the OPAQUE TARGET
+LIST -- the recurring, lexical, register-placed but UNREAD types.
+
+DATA-HYGIENE CORRECTION (this round): the R444 'syllabic type' universe
+counts bare commodity LOGOGRAMS (GRA, VIN, CYP, OLIV, OLE, CAP), bare
+MEASURE LETTERS (L, T, V, Z) and bare SINGLE SYLLABOGRAMS (KU, KA, SI ...)
+as 'syllabic'.  None are translatable LEXICAL WORDS (logograms have
+depicted referents per R337; single signs are letters / unit marks per
+R440).  The genuine candidate LEXICAL CORE is the MULTI-SIGN (>=2 signs)
+recurring stratum.  Single-sign types are reported and excluded.
+
+DISCIPLINE (R416): 'lexical core' depends on (i) the R432 PN-classifier
+(AUC 0.75), (ii) the count>=3 cutoff, (iii) the single-sign exclusion.
+All three sensitivities are reported.  This is a calibrated RANGE, not a
+census.  PN-score alone is NOT used to remove names (at AUC 0.75 it
+misclassifies known cult/commodity words); a CURATED proper-name set is
+used for the defensible cut, with the PN-score shown for sensitivity.
+
+Sources: R444, R432, R340, R331, R337, comprehensive_glossary, R345, R416.
+
+--------------------------------------------------------------------------------
+0. STRATUM SIZES + CLASSIFIER REPRODUCTION
+--------------------------------------------------------------------------------
+  corpus inscriptions                       : 1721
+  syllabic+mixed TYPES (R444 universe)      : 963
+  RECURRING (count>=3)                      : 113
+    of which SINGLE-sign (excluded)         : 53   (bare logograms/letters 7, single syllabograms 46)
+    of which MULTI-sign (candidate core)    : 60
+  count==2 stratum (sensitivity)            : 91  (multi-sign 84)
+  R444 balanced-acc threshold (name >=)     : 12.840  (R444=12.840)
+    TPR / TNR at threshold                  : 0.684 / 0.759   (R444 = 0.684 / 0.759)
+    labelled POS / NEG                       : 171 / 29   (R444 = 171 / 29)
+    reproduction                             : OK -- matches R444
+
+--------------------------------------------------------------------------------
+1. THE MULTI-SIGN RECURRING STRATUM  (the candidate lexical/onomastic core)
+--------------------------------------------------------------------------------
+  Every recurring (count>=3) MULTI-sign type, with count, register
+  (a=admin-context, c=cult-context), PN-score (higher = more name-like;
+  >=12.84 = classifier 'name-like'), curated-PN flag, and domain.
+
+  type                 cnt  reg      pn  PN? domain                sites
+  ------------------------------------------------------------------------------------------------
+  KU-RO                 37    a  11.37      CHANCERY              HT,PH,ZA      
+  SA-RA₂                20    a  12.79      CHANCERY              HT            
+  KI-RO                 16    a  12.22      CHANCERY              HT            
+  A-TA-I-*301-WA-JA     11    c  13.89*     CULT-FORMULA          IO,Kop,Pal+   
+  A-DU                  10    a  11.05      CHANCERY              HT,KH,TY      
+  KU-PA₃-NU              8    a  13.02* PN  (removed-PN)          HT,PH         
+  I-RA₂                  8       13.35*     UNCLASSIFIED-LEXICAL  HT            
+  DA-RE                  7    a  11.28  PN  (removed-PN)          HT,KH,Pal     
+  JA-SA-SA-RA-ME         7    c  12.61      CULT-FORMULA          IO,Pal,Pla+   
+  SI-RU-TE               7    c  12.84      CULT-FORMULA          IO,Kop,SY+    
+  MA-DI                  6    a  13.22* PN  (removed-PN)          HT,PH         
+  KA-PA                  6    a  12.12      COMMODITY             HT            
+  DI-NA-U                6    a  12.86* PN  (removed-PN)          HT,KN         
+  SA-RU                  6    a  12.52      GRAIN-CLUSTER         HT            
+  SI-KA                  6       11.29      UNCLASSIFIED-LEXICAL  HT            
+  I-PI-NA-MA             6    c  13.03*     CULT-FORMULA          Apo,IO,Kop+   
+  KU-NI-SU               5    a  12.97*     COMMODITY             HT            
+  DA-KA                  5       11.97      CHANCERY              HT            
+  I-DA                   5       10.67  PN  (removed-PN)          Ner,Pal,ZA    
+  KI-RE-TA-NA            4    a  12.55      COMMODITY             HT            
+  SA-MA                  4    a  11.99  PN  (removed-PN)          HT,ZA         
+  TA-NA-TI               4    a  11.49  PN  (removed-PN)          HT            
+  JE-DI                  4    a  14.16*     CHANCERY              HT            
+  QA-*310-I              4    a  14.46*     UNCLASSIFIED-LEXICAL  HT            
+  PA-JA-RE               4    a  11.90  PN  (removed-PN)          HT,ZA         
+  SA-RO                  4    a  12.18  PN  (removed-PN)          HT            
+  DA-RI-DA               4    a  13.27* PN  (removed-PN)          HT            
+  DA-SI-*118             4    a  13.61*     GRAIN-CLUSTER         HT            
+  A-SE                   4    a  11.59      UNCLASSIFIED-LEXICAL  HT,ZA         
+  DA-ME                  4    a  13.59*     GRAIN-CLUSTER         HT            
+  MI-NU-TE               4    a  12.83      GRAIN-CLUSTER         HT            
+  KU-PA                  4    a  10.69      CHANCERY              HT,KH,ZA      
+  U-NA-KA-NA-SI          4    c  12.50      CULT-FORMULA          IO,Kop,Pal    
+  JA-SA                  4       10.22      UNCLASSIFIED-LEXICAL  IO,MA,PH+     
+  QE-RA₂-U               3       14.19*     GRAIN-CLUSTER         HT            
+  A-KA-RU                3    a  12.29      GRAIN-CLUSTER         HT            
+  DA-QE-RA               3    a  14.04*     CHANCERY              HT            
+  PA₃-NI-NA              3    a  13.27*     UNCLASSIFIED-LEXICAL  HT            
+  TE-TU                  3    a  12.62      UNCLASSIFIED-LEXICAL  HT            
+  *21F-TU-NE             3       14.58*     CHANCERY              HT            
+  PA-DE                  3    a  13.84*     UNCLASSIFIED-LEXICAL  HT            
+  *324-DI-RA             3    a  14.25*     UNCLASSIFIED-LEXICAL  HT            
+  TA-I-AROM              3    a  12.88*     COMMODITY             HT            
+  U-*325-ZA              3    a  14.98*     UNCLASSIFIED-LEXICAL  HT            
+  RE-ZA                  3    a  11.76      UNCLASSIFIED-LEXICAL  HT,KH         
+  U-*34-SI               3    a  14.59*     UNCLASSIFIED-LEXICAL  HT            
+  KA-KU-PA               3       11.57      COMMODITY             HT            
+  MA-RU-ME               3       13.38*     COMMODITY             HT            
+  DI-DE-RU               3    a  13.93*     GRAIN-CLUSTER         HT            
+  A-RA                   3       10.84      UNCLASSIFIED-LEXICAL  AK,HT,KH      
+  TE-RI                  3    a  12.17      UNCLASSIFIED-LEXICAL  AK,HT,PH      
+  QA-QA-RU               3    a  13.82* PN  (removed-PN)          HT            
+  PA-SE-JA               3    a  13.01* PN  (removed-PN)          HT            
+  PA-TA-NE               3    a  12.80      COMMODITY             HT            
+  A-RI                   3       11.34      UNCLASSIFIED-LEXICAL  HT,PH         
+  A-MA                   3       11.52      UNCLASSIFIED-LEXICAL  HSt,MA,ZA     
+  A-JA                   3   ac  11.65      CULT-FORMULA          MA,PE,SY      
+  *28B-NU-MA-RE          3       14.39*     CULT-FORMULA          ZA            
+  SI-PI-KI               3       13.75*     UNCLASSIFIED-LEXICAL  ZA            
+  DU-RE-ZA-SE            3       13.42*     UNCLASSIFIED-LEXICAL  ZA            
+
+  ('*' after pn-score = classifier flags it name-like at the R444 threshold.)
+
+--------------------------------------------------------------------------------
+2. REMOVING THE PROPER-NAME LAYER
+--------------------------------------------------------------------------------
+  DEFENSIBLE cut = curated proper-name set (glossary toponyms/theonyms/
+  officials + R332 personal names).  Theonyms that live INSIDE the libation
+  formulas are kept as CULT vocabulary (that formulaic lexicon is a
+  decipherment target), so only PERSONAL/PLACE/officer names are removed.
+
+  multi-sign recurring types                : 60
+  curated proper names removed              : 12
+    KU-PA₃-NU, DA-RE, MA-DI, DI-NA-U, I-DA, SA-MA, TA-NA-TI, PA-JA-RE, SA-RO, DA-RI-DA, QA-QA-RU, PA-SE-JA
+  => LEXICAL CORE (recurring, multi-sign)   : 48
+
+  SENSITIVITY -- raw PN-score cut (NOT used for the headline; AUC 0.75):
+    multi-sign types scoring name-like (>=12.84) : 28
+    NOTE: the PN-score flags known CULT/COMMODITY words (DI-DE-RU,
+    KU-NI-SU, I-PI-NA-MA, DA-ME ...) as 'name-like' -- it is a phonotactic
+    LENGTH/RARITY proxy, not a semantic test.  Using it to define the
+    lexical core would WRONGLY discard real vocabulary.  This is exactly
+    the AUC-0.75 imprecision R444 warned about.
+
+--------------------------------------------------------------------------------
+3. SEMANTIC-DOMAIN BREAKDOWN OF THE LEXICAL CORE
+--------------------------------------------------------------------------------
+  CHANCERY                 9
+      KU-RO(37)  SA-RA₂(20)  KI-RO(16)  A-DU(10)  DA-KA(5)  JE-DI(4)  KU-PA(4)
+      DA-QE-RA(3)  *21F-TU-NE(3)
+  COMMODITY                7
+      KA-PA(6)  KU-NI-SU(5)  KI-RE-TA-NA(4)  TA-I-AROM(3)  KA-KU-PA(3)  MA-RU-ME(3)
+      PA-TA-NE(3)
+  CULT-FORMULA             7
+      A-TA-I-*301-WA-JA(11)  JA-SA-SA-RA-ME(7)  SI-RU-TE(7)  I-PI-NA-MA(6)
+      U-NA-KA-NA-SI(4)  A-JA(3)  *28B-NU-MA-RE(3)
+  GRAIN-CLUSTER            7
+      SA-RU(6)  DA-SI-*118(4)  DA-ME(4)  MI-NU-TE(4)  QE-RA₂-U(3)  A-KA-RU(3)  DI-DE-RU(3)
+  UNCLASSIFIED-LEXICAL    18
+      I-RA₂(8)  SI-KA(6)  QA-*310-I(4)  A-SE(4)  JA-SA(4)  PA₃-NI-NA(3)  TE-TU(3)
+      PA-DE(3)  *324-DI-RA(3)  U-*325-ZA(3)  RE-ZA(3)  U-*34-SI(3)  A-RA(3)  TE-RI(3)
+      A-RI(3)  A-MA(3)  SI-PI-KI(3)  DU-RE-ZA-SE(3)
+
+  TOTAL lexical core                         : 48
+
+  Domain notes:
+   - CHANCERY: the accounting machinery (KU-RO total, KI-RO deficit,
+     SA-RA2 share, A-DU header, ...).  Functionally placed; partly read.
+   - COMMODITY: syllabic words naming/qualifying commodities (distinct
+     from the commodity LOGOGRAMS, which are excluded as non-lexical).
+   - CULT-FORMULA: the libation-register invocation lexicon.
+   - GRAIN-CLUSTER: the R340 high-PMI grain-accounting micro-cluster.
+   - UNCLASSIFIED-LEXICAL: recurring + lexical but NO domain -> the genuine
+     OPAQUE core; the real decipherment frontier (Sec.5).
+
+--------------------------------------------------------------------------------
+4. COVERAGE ASSESSMENT  (decipherment-progress metric)
+--------------------------------------------------------------------------------
+  Cross-reference of the lexical core against the consolidated glossary
+  (comprehensive_glossary.py).  TIER-1/2 = Confirmed + High confidence;
+  'any reading' additionally counts Moderate/Speculative/Functional glosses.
+
+  lexical core size                         : 48
+  with a TIER-1/2 reading (Confirmed/High)  : 4   (8%)
+      KU-RO               37x  [Confirmed]  total
+      KI-RO               16x  [Confirmed]  deficit/owed
+      JA-SA-SA-RA-ME       7x  [Confirmed]  the Lady (divine title)
+      KU-NI-SU             5x  [Confirmed]  Knossos / wheat
+  with ANY glossed reading (incl. Tier 3-5) : 14   (29%)
+  domain-PLACED but UNREAD (function known) : 17   (35%)
+  UNCLASSIFIED-OPAQUE (no domain, no gloss) : 17   (35%)
+
+  DECIPHERMENT-PROGRESS READOUT:
+    TIER-1/2 coverage of the lexical core   = 4/48 = 8%
+    ANY-reading coverage                    = 14/48 = 29%
+    fully OPAQUE remainder                  = 17/48 = 35%
+    (vs the raw 963-type inventory, against which 13 confirmed readings
+     are only 1.3% -- the lexical-core denominator is the honest one.)
+
+--------------------------------------------------------------------------------
+5. THE OPAQUE TARGET LIST  (highest-value decipherment targets)
+--------------------------------------------------------------------------------
+  Recurring (count>=3), multi-sign, NOT a curated proper name, NO domain
+  assigned, NO glossed reading.  Ranked by frequency.  These are where
+  future effort has the highest expected value: they recur (so they are
+  likely appellatives, not one-off names), they are register-placed, and
+  they are genuinely UNREAD.
+
+  rank  type               cnt  reg      pn  sites           top co-occurrences
+  ------------------------------------------------------------------------------------------------
+     1  I-RA₂                8        13.35  HT              --
+     2  A-SE                 4    a   11.59  HT,ZA           RI-SU-MA(1), KI(1), KI-DI-NI(1)
+     3  JA-SA                4        10.22  IO,MA,PH+       SA-RA-ME(1), I-TI(1), TI(1)
+     4  QA-*310-I            4    a   14.46  HT              PA(3), DI(2), PA₃-KA-RA-TI(1)
+     5  *324-DI-RA           3    a   14.25  HT              PA-DE(3), KU-RO(3), DI-NA-U(2)
+     6  A-MA                 3        11.52  HSt,MA,ZA       QE-DE-MI-NU(1)
+     7  A-RA                 3        10.84  AK,HT,KH        PI-TA-KE-SI(1), JA-RE-MI(1), *21F-TU-NE(1)
+     8  A-RI                 3        11.34  HT,PH           RU-DI(1), I-ZU-RI-NI-TA(1), I-NA-WA(1)
+     9  DU-RE-ZA-SE          3        13.42  ZA              A-KU-MI-NA(1), A-TA-NA-TE(1), A-MI-DA-U(1)
+    10  PA-DE                3    a   13.84  HT              *324-DI-RA(3), KU-RO(3), DI-NA-U(2)
+    11  PA₃-NI-NA            3    a   13.27  HT              DU-DA-MA(1), SA-MA(1), RA-TI-SE(1)
+    12  RE-ZA                3    a   11.76  HT,KH           KU-RO(2), TE-TU(1), I-DU-NE-SI(1)
+    13  SI-PI-KI             3        13.75  ZA              *28B-NU-MA-RE(3), QE-SI-ZU-E(2), JA-PA(1)
+    14  TE-RI                3    a   12.17  AK,HT,PH        I-KA(1), E(1), OLIV(1)
+    15  TE-TU                3    a   12.62  HT              DA-RE(1), DU-JA(1), TA-NA-TI(1)
+    16  U-*325-ZA            3    a   14.98  HT              DA-RI-DA(2), DA-RE(2), SA-MA(1)
+    17  U-*34-SI             3    a   14.59  HT              DU-AROM-A(1), GRA(1), KI-RO(1)
+
+  => 17 fully-opaque recurring lexical targets.
+
+--------------------------------------------------------------------------------
+6. HONEST FRAMING -- SENSITIVITY OF 'LEXICAL CORE'
+--------------------------------------------------------------------------------
+  The lexical-core size moves with three analyst choices:
+
+  (a) SINGLE-SIGN exclusion.  Including single signs (R444's literal
+      universe) would add 53 types (7 bare logograms/
+      letters + 46 single syllabograms), inflating the recurring
+      'core' from 48 to ~101 -- but those are not
+      translatable WORDS.  Excluding them is the defensible choice.
+
+  (b) count>=3 CUTOFF.  Dropping to count>=2 adds the count==2 multi-sign
+      stratum (+81 non-PN multi-sign types), widening the candidate
+      core to ~129.  Some count==2 types are surely lexical; some
+      recurring 'lexical' types are surely still names.  The cutoff is a
+      convenience, not a natural boundary.
+
+  (c) PN REMOVAL.  The curated cut removes 12 names; the raw PN-score
+      would remove 28 (but wrongly, including cult/commodity words).
+      True PN content of the lexical core is uncertain at AUC 0.75; some
+      of the UNCLASSIFIED-OPAQUE list are probably recurring personal/place
+      names we cannot yet distinguish from appellatives.
+
+  RANGE STATEMENT (the defensible claim):
+    Recurring lexical core      ~ 48 types
+                                  (plausible band ~38-129
+                                   under cutoff/PN sensitivity).
+    Already TIER-1/2 read       ~ 4 types (8% of core).
+    Domain-placed (function)    ~ 31 types total are
+                                  function-or-gloss-anchored.
+    Fully opaque frontier       ~ 17 types (35% of core).
+
+================================================================================
+7. BOTTOM LINE -- THE TRUE STATE + REMAINING TARGET OF LinA LEXICAL DECIPHERMENT
+================================================================================
+
+  Of the 113 recurring (count>=3) syllabic types, 53 are single
+  signs (bare logograms / measure letters / single syllabograms -- not
+  lexical words), leaving 60 MULTI-sign recurring types.  Removing
+  12 curated proper names yields a RECURRING LEXICAL CORE of ~48
+  types -- the concrete, enumerable realisation of R444's abstract estimate.
+  (R444's ~185 point was a prevalence-corrected projection over the WHOLE
+  963-type inventory with a wide CI; the directly-enumerable recurring core
+  is the tighter, harder number: ~48 types.)
+
+  Domain split of that core:
+    CHANCERY                 9
+    COMMODITY                7
+    CULT-FORMULA             7
+    GRAIN-CLUSTER            7
+    UNCLASSIFIED-LEXICAL    18
+
+  COVERAGE: 4 of ~48 (8%) carry a TIER-1/2 reading; 14 (29%)
+  carry ANY gloss; ~17 (35%) are FULLY OPAQUE (no domain, no
+  reading).  The honest decipherment-progress figure is therefore ~8%
+  of the genuinely-lexical recurring core securely read -- far higher than
+  the 1% the raw 963-type inventory would suggest, because most of the
+  inventory is unglossable names; but a clear MAJORITY of the lexical core
+  remains either function-only or fully opaque.
+
+  THE REMAINING TARGET is concrete and SHORT: the ~17-type opaque list in
+  Sec.5 (headed by the recurring admin/grain words and the unattached
+  recurring forms), plus the function-placed-but-unglossed rubrics in
+  CHANCERY/GRAIN-CLUSTER.  This is a few DOZEN forms, not a thousand -- a
+  tractable, enumerable frontier.  HONEST CAVEAT (R416): the boundary is
+  soft (AUC 0.75 + cutoff), some opaque targets are surely still names, and
+  'reading' a CHANCERY/GRAIN rubric may mean recovering its FUNCTION, not a
+  phonetic gloss -- LinA's lexical decipherment is mostly SEMANTIC-slot
+  recovery, not sound-value translation (R350/R441).
+
+================================================================================
+END R446
+================================================================================
