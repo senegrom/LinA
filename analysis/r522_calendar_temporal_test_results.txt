@@ -1,0 +1,350 @@
+
+==============================================================================
+R522 -- CALENDAR / TEMPORAL-MARKER FALSIFICATION TEST (Linear A)
+==============================================================================
+
+Corpus (LinA, COMPUTED here): E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json
+  records (dict values)      : 1721
+  records with a token seq   : 1674
+  distinct tokens            : 1436
+LinB side                    : EXTERNAL / CITED -- me-no, the month-list,
+  za-we-te/pe-ru-si-nu-wo are all [LinB-EXTERNAL]; NO LinB statistic is
+  computed (repo has no LinB sign stream, R463).
+
+DISCIPLINE: DESCRIPTIVE scope test, firewalled from the ~16% substrate-
+  affiliation inference. No phonetic reading of LinA (shape searches are
+  NULL tests, chance matches reported as NON-equations). R464 numeral
+  guard active. Argument-from-absence GRADED, never binary. A temporal
+  claim would need null-rejection + effect size + a temporal reading of
+  the slot. STRONG PRIOR: NULL (LinA is a snapshot destruction archive).
+
+==============================================================================
+T0.  SAMPLING FRAME  [COMPUTED]  -- bounds every absence claim
+==============================================================================
+Support distribution (top 10):
+   Nodule                         886  (51.5%)
+   Tablet                         393  (22.8%)
+   Roundel                        151  (8.8%)
+   Stone vessel                   107  (6.2%)
+   Clay vessel                     74  (4.3%)
+   Metal object                    23  (1.3%)
+   Stone object                    19  (1.1%)
+   Lames (short thin tablet)       18  (1.0%)
+   Sealing                         12  (0.7%)
+   Inked inscription                9  (0.5%)
+
+   ACCOUNT supports (tablet/lames/bar)   :  416  (24.2%)
+   SEALING supports (nodule/roundel/seal): 1049  (61.0%)
+
+Site concentration (top 6):
+   Haghia Triada               1110  (64.5%)
+   Khania                       226  (13.1%)
+   Phaistos                      66  (3.8%)
+   Knossos                       59  (3.4%)
+   Zakros                        53  (3.1%)
+   Palaikastro                   25  (1.5%)
+
+WHY THIS BOUNDS THE TEST.  A calendar/dating apparatus would ride on
+MULTI-LINE ACCOUNT documents (the genre LinB month-tablets belong to).
+Only ~416 LinA records (24%) are account supports; ~1049 (61%) are
+single-tag SEALINGS; ~64% of the whole corpus is one site (Haghia
+Triada) from its LM IB destruction horizon -- a single clay snapshot,
+not a time series. So a clean absence is at best [STRUCTURAL] for the
+account genre and [SAMPLE] for everything else; never proof of a living
+administration with no calendar.
+
+==============================================================================
+T1.  LinB MONTH-WORD SHAPE in LinA  (phonetic-shape NULL test)
+==============================================================================
+CITED [LinB-EXTERNAL]: month is written me-no (gen. menos); month-names
+  form a closed ~12-item list each heading an offering tablet; 'this/last
+  year' = za-we-te / pe-ru-si-nu-wo.
+
+LinA search [COMPUTED] -- tokens whose NORMALISED shape contains the LinB
+  temporal lexeme shapes (NOT a reading; a hit would be a NON-equation):
+   ME-NO (month, gen.)    : 0 tokens (NONE attested)
+   ME-NA (month, var.)    : 0 tokens (NONE attested)
+   ZA-WE-TE (this year)   : 0 tokens (NONE attested)
+   PE-RU-SI (last year)   : 0 tokens (NONE attested)
+
+RESULT: ZERO LinA tokens of any LinB temporal-lexeme shape.  No me-no,
+  no za-we-te, no pe-ru-si-nu-wo equivalent.  The LinB month/year
+  vocabulary has NO phonetic-shape counterpart in LinA.  (Argument-
+  from-absence, but a clean zero, not a partial.)
+
+==============================================================================
+T2.  DOCUMENT-INITIAL ('date-slot') TOKEN INVENTORY  [COMPUTED]
+==============================================================================
+A calendar header would be a recurring NON-operator, NON-commodity, NON-
+numeric token in the document-initial slot.  Top openers, classified:
+
+  token                   opens    tot   docs  class
+  '*301'                    232    238    238  LOGOGRAM/*id
+  'KA'                      154    169    163  1-SIGN
+  'KU'                      154    170    168  1-SIGN
+  'SI'                      102    118    112  1-SIGN
+  'RO'                       91     95     95  1-SIGN
+  'ZE'                       46     47     47  1-SIGN
+  'TE'                       35     58     58  1-SIGN
+  'I'                        27     39     39  1-SIGN
+  'TA'                       18     29     29  1-SIGN
+  'O'                        15     17     17  1-SIGN
+  '*411-VS'                  15     15     15  LOGOGRAM/*id
+  '*164'                     13     13     13  LOGOGRAM/*id
+  'VIN'                      12     53     45  LOGOGRAM/*id
+  'A'                        11     25     24  1-SIGN
+  'A-TA-I-*301-WA-JA'        11     11     11  LOGOGRAM/*id
+  '*301+*311'                10     10     10  LOGOGRAM/*id
+  'NI'                        8     76     67  LOGOGRAM/*id
+  'I-RA₂'                     8      8      8  WORD
+  '*86+*188'                  8      8      8  LOGOGRAM/*id
+  'A-DU'                      7     10     10  WORD
+  'CYP'                       7     52     41  LOGOGRAM/*id
+  '1'                         6    310    139  NUMERAL
+  'JA'                        6     11     10  1-SIGN
+  'VIR+KA'                    6      8      8  LOGOGRAM/*id
+  'SI-KA'                     6      6      6  WORD
+  'GRA'                       5     62     48  LOGOGRAM/*id
+  '*188'                      5      9      9  LOGOGRAM/*id
+  '*22F'                      5     14     10  LOGOGRAM/*id
+
+RESIDUAL openers (class=WORD, i.e. multi-sign, non-operator, non-
+commodity, non-numeric) ranked by #docs headed -- the calendar candidates:
+   'I-RA₂'                  opens=8   totalocc=8    open_share=1.00
+   'A-DU'                   opens=7   totalocc=10   open_share=0.70
+   'SI-KA'                  opens=6   totalocc=6    open_share=1.00
+   'DA-KA'                  opens=5   totalocc=5    open_share=1.00
+   'KA-PA'                  opens=4   totalocc=6    open_share=0.67
+   'JA-SA'                  opens=4   totalocc=4    open_share=1.00
+   'I-DA'                   opens=4   totalocc=5    open_share=0.80
+   'A-KA-RU'                opens=3   totalocc=3    open_share=1.00
+   'JE-DI'                  opens=3   totalocc=4    open_share=0.75
+   'KA-KU-PA'               opens=3   totalocc=3    open_share=1.00
+   'A-MA'                   opens=3   totalocc=3    open_share=1.00
+   'A-SI-JA-KA'             opens=2   totalocc=2    open_share=1.00
+   'KU-MI-NA-QE'            opens=2   totalocc=2    open_share=1.00
+   'DA-QE-RA'               opens=2   totalocc=3    open_share=0.67
+   'KA-RU'                  opens=2   totalocc=2    open_share=1.00
+   'A-SE'                   opens=2   totalocc=4    open_share=0.50
+   'KI-RI-TA₂'              opens=2   totalocc=2    open_share=1.00
+   'PA-SE-JA'               opens=2   totalocc=3    open_share=0.67
+   'TA-NI-KA'               opens=2   totalocc=2    open_share=1.00
+   'WA-DI-NI'               opens=2   totalocc=2    open_share=1.00
+
+OBSERVATION.  The two WORD-class openers that recur across several docs are
+  'A-TA-I-*301-WA-JA' (the well-known LinA LIBATION / dedicatory cult
+  formula, GORILA Za-series -- a religious invocation on stone vessels) and
+  'A-DU' (the HT account/transaction HEADING word) -- both tested in T3 and
+  both NON-temporal. Every other high-frequency opener is a 1-SIGN sealing
+  tag, a commodity logogram, or a numeral. The remaining WORD-class openers
+  are rare names (I-RA2, SI-KA, DA-KA, ...) heading 1-few docs each, with no
+  closed-set/month-list structure (T4) and no me-no shape (T1).
+
+==============================================================================
+T3.  NULL MODEL #1 -- DATE-SLOT CONCENTRATION (Monte-Carlo)
+==============================================================================
+For a token attested n times, OBS = fraction of occurrences in the
+document-initial slot.  NULL: place each occurrence at a uniform-random
+position within its OWN document (preserving per-doc length); p = P(null
+>= obs).  A genuine date-slot marker should sit FAR above its null.
+
+CRITICAL GUARD (R464-style artifact control).  A ONE-TOKEN document's only
+token is necessarily its 'opener' -- so single-sign sealing tags score
+obs~1.0 but their null is ALSO ~1.0 (p~1): the concentration is an
+artifact of one-token docs, NOT a date slot.  Tokens whose openings are
+mostly one-token docs are flagged [SEALING-TAG ARTIFACT] and EXCLUDED
+from the temporal candidate pool.
+
+  token                        n slot0 obs_frac null_frac  p(>=obs)  verdict
+  '*301'                     238   232    0.975    0.977    1.0000  [SEALING-TAG ARTIFACT]
+  'KA'                       169   154    0.911    0.905    0.3196  [SEALING-TAG ARTIFACT]
+  'KU'                       170   154    0.906    0.912    0.9047  [SEALING-TAG ARTIFACT]
+  'SI'                       118   102    0.864    0.824    0.0131  [SEALING-TAG ARTIFACT]
+  'RO'                        95    91    0.958    0.968    1.0000  [SEALING-TAG ARTIFACT]
+  'ZE'                        47    46    0.979    0.981    1.0000  [SEALING-TAG ARTIFACT]
+  'TE'                        58    35    0.603    0.578    0.2936  [SEALING-TAG ARTIFACT]
+  'I'                         39    27    0.692    0.720    0.9104  [SEALING-TAG ARTIFACT]
+  'TA'                        29    18    0.621    0.540    0.0738  [SEALING-TAG ARTIFACT]
+  'O'                         17    15    0.882    0.922    1.0000  [SEALING-TAG ARTIFACT]
+  '*411-VS'                   15    15    1.000    1.000    1.0000  [SEALING-TAG ARTIFACT]
+  '*164'                      13    13    1.000    1.000    1.0000  [SEALING-TAG ARTIFACT]
+  'VIN'                       53    12    0.226    0.230    0.6140  [SEALING-TAG ARTIFACT]
+  'A'                         25    11    0.440    0.385    0.2754  [SEALING-TAG ARTIFACT]
+  'A-TA-I-*301-WA-JA'         11    11    1.000    0.296    0.0000  CONCENTRATED (inspect interpretation)
+  '*301+*311'                 10    10    1.000    1.000    1.0000  [SEALING-TAG ARTIFACT]
+  'NI'                        76     8    0.105    0.152    0.9478  at/near null
+  'I-RA₂'                      8     8    1.000    1.000    1.0000  [SEALING-TAG ARTIFACT]
+  '*86+*188'                   8     8    1.000    1.000    1.0000  [SEALING-TAG ARTIFACT]
+  'CYP'                       52     7    0.135    0.137    0.5942  at/near null
+  'A-DU'                      10     7    0.700    0.132    0.0000  CONCENTRATED (inspect interpretation)
+  'JA'                        11     6    0.545    0.450    0.3021  [SEALING-TAG ARTIFACT]
+  'VIR+KA'                     8     6    0.750    0.639    0.1102  [SEALING-TAG ARTIFACT]
+  'SI-KA'                      6     6    1.000    1.000    1.0000  [SEALING-TAG ARTIFACT]
+  'VIR+[?]'                   31     5    0.161    0.181    0.7323  at/near null
+  'GRA'                       62     5    0.081    0.110    0.8555  at/near null
+  '*188'                       9     5    0.556    0.402    0.1828  at/near null
+  '*22F'                      14     5    0.357    0.165    0.0478  at/near null
+  'DA-KA'                      5     5    1.000    1.000    1.0000  [SEALING-TAG ARTIFACT]
+  '*409-VS'                    5     5    1.000    0.900    0.4976  [SEALING-TAG ARTIFACT]
+
+Tokens passing the concentration test (p<0.01 AND obs-null>=0.30, NOT a
+one-token-doc artifact):
+   'A-TA-I-*301-WA-JA'      obs_frac=1.000 null=0.296 p=0.0000
+   'A-DU'                   obs_frac=0.700 null=0.132 p=0.0000
+
+   --> INTERPRETATION CHECK.  Concentration alone is NOT a calendar;
+   the slot must be TEMPORAL.  See T-interp below for each.
+
+==============================================================================
+T3b. INTERPRETATION of the concentrated (non-artifact) openers
+==============================================================================
+Two openers clear the null (p<0.001, obs-null>=0.30, NOT one-token-doc
+artifacts).  Both are document-TYPE headers -- one cult, one administrative
+-- and NEITHER is temporal.  Each is interpreted below.
+
+(1) 'A-TA-I-*301-WA-JA': n=11, slot0=11, obs_frac=1.000, null=0.295, p=0.0000
+  -> STRONGLY date-slot-concentrated (obs 1.0 vs null 0.30).
+  -> It is the LinA LIBATION / dedicatory formula (GORILA Za-series stone
+     vessels: A-TA-I-*301-WA-JA then JA-SA-SA-RA-ME / U-NA-KA-NA-SI /
+     I-PI-NA-MA / SI-RU-TE).  A CULT INVOCATION header, not a date --
+     semantically the opposite of a temporal marker.
+
+(2) 'A-DU': n=10, slot0=7, obs_frac=0.700, null=0.130, p=0.0000
+  -> date-slot-concentrated (obs 0.70 vs null 0.13) and on ACCOUNT
+     tablets (10/10 occurrences on Tablets: HT85/88/92/95/99/133, KH11/23,
+     TY3, ...).  BUT it is the known HT ADMINISTRATIVE / transaction
+     HEADING word: A-DU then a DIFFERENT commodity+quantity list each time
+     (A-DU GRA 680; A-DU SA-RU 10 DA-ME 10 ...; A-DU CYP 4 NI 4 VIN 1).
+  -> It heads a TRANSACTION/account, not a date: it has NO fixed sibling
+     set, NO ordinal/'month N' frame, NO me-no shape.  PRESENT-but-NON-
+     TEMPORAL (an account-type header, like KU-RO is a summation word).
+
+CONCLUSION of T3b.  The date-slot null correctly surfaces the TWO real LinA
+document-initial formulae -- the libation invocation and the A-DU account
+header -- and the test's value is that NEITHER is temporal.  LinA DOES
+front-load fixed headers; it just never front-loads a DATE.
+
+==============================================================================
+T4.  NULL MODEL #2 -- CLOSED-SET / MONTH-LIST TEST
+==============================================================================
+A month-list is (a) a SMALL set of related tokens, (b) near-MUTUALLY-
+EXCLUSIVE across documents (a doc headed by month-i rarely also carries
+month-j), (c) each heading a BLOCK of documents.  The leading openers
+{KA,KU,SI,RO,ZE,TE,TA} are a small set that each head many docs and are
+near-mutually-exclusive -- SUPERFICIALLY month-list-like.  We test whether
+that exclusivity is calendrical or a one-tag-per-sealing artifact.
+
+  token  ndocs  heads  1-token-docs  on-Nodule  on-Account
+  KA       163    154           151        150          11
+  KU       168    154           153        151          15
+  SI       112    102            93         92          15
+  RO        95     91            91         89           2
+  ZE        47     46            46         46           1
+  TE        58     35            29         26          25
+  TA        29     18            14         12          13
+
+  pairwise within-doc co-occurrence (a month-list shows ~0 by exclusivity;
+  so does a one-tag-per-sealing system):
+     KA    & KU    : 2
+     KA    & SI    : 1
+     KA    & TE    : 1
+     KA    & TA    : 1
+     KU    & SI    : 1
+     KU    & TE    : 4
+     KU    & TA    : 3
+     TE    & TA    : 1
+     (all other pairs: 0; max pairwise co-occurrence = 4)
+
+DISCRIMINATION.  The exclusivity is REAL but the explanation is the NULL,
+not a calendar, because of three facts the month-list hypothesis fails:
+  (1) These are SINGLE SIGNS (1-SIGN class), not month-NAMES.  A LinB month
+      list is multi-syllable words (de-u-ki-jo-jo, ka-ra-e-ri-jo); a one-
+      sign tag carries no name.
+  (2) They sit on NODULES (sealings), each the WHOLE document (1-token-
+      docs above), NOT as headers ON dated account tablets.  A sealing
+      bears ONE identifying sign -> automatic mutual exclusivity, the same
+      pattern a workshop/official/commodity tag would give.
+  (3) They do NOT co-occur with ordinals in a 'month N' frame on the few
+      account docs they head (T5).  A calendar entry pairs the month-name
+      with a position/number; these do not.
+  => The closed-set look is a SEALING-TAG artifact (one sign per nodule),
+     already the standard reading (GORILA 'one-sign' HT Wa noduli). NOT a
+     month-list.  NULL upheld.
+
+==============================================================================
+T5.  ORDINAL-IN-TEMPORAL-SLOT TEST  ('month N' / 'year N' shape)
+==============================================================================
+A dating formula often pairs a temporal word with a LOW ordinal ('month
+3').  Test: among ACCOUNT documents, which non-numeric opener X is
+immediately followed by a numeral n (X then n)?  A recurring X with a
+SMALL n across many docs would be the dating-slot candidate.
+
+  X-then-numeral on ACCOUNT docs (top), with the numerals seen:
+   'CYP'                  count=7   numerals=['6', '2', '¹⁄₂', '𐝍', '4', '𐝍', '¹⁄₂']  [opener-class=LOGOGRAM/*id]
+   'SI'                   count=4   numerals=['4', '3', '6', '4']  [opener-class=1-SIGN]
+   'KU-RO'                count=3   numerals=['16', '402', '20']  [opener-class=OPERATOR]
+   'NI'                   count=3   numerals=['62', '30', '14']  [opener-class=LOGOGRAM/*id]
+   '*22F'                 count=3   numerals=['30', '1', '2']  [opener-class=LOGOGRAM/*id]
+   'CYP+D'                count=3   numerals=['¹⁄₂', '1', '¹⁄₂']  [opener-class=LOGOGRAM/*id]
+   '*401+[ ]'             count=3   numerals=['5', '¹⁄₂', '𐝉\U0001076b']  [opener-class=LOGOGRAM/*id]
+   'HIDE+[?]'             count=3   numerals=['941', '620', '200']  [opener-class=LOGOGRAM/*id]
+   'GRA'                  count=2   numerals=['¹⁄₄', '1']  [opener-class=LOGOGRAM/*id]
+   'TE'                   count=2   numerals=['1', '𐝊\U0001076b']  [opener-class=1-SIGN]
+   '*305'                 count=2   numerals=['8', '3']  [opener-class=LOGOGRAM/*id]
+   'OLE+RI'               count=2   numerals=['¹⁄₁₆', '𐝉\U0001076b']  [opener-class=LOGOGRAM/*id]
+   'RE'                   count=2   numerals=['4', '10']  [opener-class=1-SIGN]
+   'NA'                   count=2   numerals=['2', '1']  [opener-class=1-SIGN]
+   'SU'                   count=2   numerals=['12', '10']  [opener-class=1-SIGN]
+
+OBSERVATION.  Every recurring 'X then n' opener on account docs is a
+COMMODITY logogram (CYP, VIN, GRA, NI, OLE+RI) or an operator (KU-RO) or a
+1-SIGN tag -- i.e. the numeral is a QUANTITY of a commodity, not an
+ordinal dating a document.  No non-commodity word recurs with a small
+ordinal in a header.  The 'month N' shape is ABSENT.
+
+==============================================================================
+VERDICT
+==============================================================================
+Question: does Linear A record any CALENDAR / TEMPORAL apparatus
+(month-names, year/dating formulae, a date-like recurring header slot)?
+
+Finding (all COMPUTED on 1721 records):
+  T1  LinB month/year SHAPE (me-no, za-we-te, pe-ru-si-nu-wo) : 0 tokens.
+  T2  Residual WORD-class openers heading documents          : the two
+      that recur most are the LIBATION formula A-TA-I-*301-WA-JA and the
+      A-DU account header (both non-temporal; see T3); the rest are rare
+      one-/few-doc names.
+  T3  Date-slot concentration above null (non-artifact)      : exactly two
+      openers (libation formula A-TA-I-*301-WA-JA; account header A-DU),
+      BOTH non-temporal; every other concentrated opener is a one-token
+      sealing-tag artifact (null ~= obs).
+  T4  Closed-set/month-list test                             : the small
+      mutually-exclusive opener set {KA,KU,SI,RO,ZE,TE,TA} is SINGLE-SIGN
+      sealing tags (one sign per nodule), NOT month-names; null upheld.
+  T5  Ordinal-in-temporal-slot ('month N')                   : 0; every
+      X-then-numeral header is commodity+quantity, not date+ordinal.
+
+VERDICT: NULL.  No calendar, no month-list, no year/dating formula, no
+  date-like header slot.  The one strongly date-slot-concentrated header
+  is a religious LIBATION formula, semantically the opposite of a date.
+  LinA DOES use fixed document-initial formulae and one-sign sealing tags
+  -- it simply never uses them to mark TIME.
+
+EFFECT SIZE / null framing.  For the candidate sealing-tag/commodity
+  openers the observed date-slot concentration EQUALS the Monte-Carlo null
+  (p ~ 0.3-1.0 for *301, KA, KU, ...), i.e. ZERO excess signal. The only
+  two p<0.001 openers are document-TYPE headers (cult libation formula;
+  A-DU account header) -- both NON-temporal. There is no token of any
+  temporal character to fit a calendar to.
+
+HEDGE (argument-from-absence, GRADED).  This is [STRUCTURAL] for the
+  account genre -- we DO have ~416 account documents carrying the KU-RO/
+  KI-RO operator apparatus, and a dating slot could have ridden there but
+  does not -- and [SAMPLE] otherwise: the corpus is small (~1721 records),
+  ~64% one site (Haghia Triada), almost all a single LM IB destruction
+  deposit -- a clay SNAPSHOT, not a time series, with month-tablets (if
+  any existed) plausibly on lost perishable media or at unexcavated
+  palaces. So: NO POSITIVE evidence of LinA temporal apparatus, and the
+  account-genre absence is informative; but non-existence is NOT proven.
+  This completes the R493 negative-space picture (land-tenure / gendered
+  personnel / ta-ra-si-ja / NOW calendar all absent from LinA admin).
