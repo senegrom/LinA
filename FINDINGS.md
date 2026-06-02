@@ -1876,6 +1876,34 @@ a palace economy (rigid ledger-entry grammar + ~5-operator chancery) wrapped in
 two sealing subsystems and a rigid cult register; both admin registers share
 the same design (positional slot templates); affiliation untouched at ~16%.
 
+**Round 481-484 comparative/closure batch (June 2026).** R481 — a systematic
+LinA-vs-LinB administrative-format comparison (LinA computed fresh, LinB
+cited/flagged) finds CONTINUITY with specific Mycenaean reforms: 16-feature
+tally 11 continuity (entry skeleton, total/grand-total/deficit operator slots,
+sealed-clay tagging, shared ideograms + grain-first order, ~61.5% syllabary
+continuity), 2 divergence (LinB's dry/liquid metrology split vs LinA's single
+universal fraction system; LinB human gender vs LinA's gender-on-livestock), 2
+partial — with the CRITICAL firewall that this is a script-administrative-
+tradition finding, NOT a linguistic-affiliation claim (the ~16% posterior is
+untouched). R482 — per-site archive profiles (baselined): the corpus is a few
+functionally distinct archives — HT (64.5%) the palace account spine + WHO-
+nodule sealing + chancery (it IS the baseline), Khania the roundel-WHAT +
+aromatic-CYP specialist (11.2x), Zakros/sanctuaries cult-vessel archives, Malia
+a HIDE/leather niche, Phaistos the early horizon (cloth re-confirmed a 1-doc
+NULL). R483 — re-attacking the residual opaque lexical slots with the assembled
+system map reclassifies 1 of 11 (SI-KA -> SEAL_WHO, an HT-Wa identity-tag
+series) and leaves 10, but now NAMES the obstacle precisely (chiefly slot-
+ambiguity from the R477 name/operator shape-collision + R478 commodity header-
+hoisting); honest frontier ~10 slots, blocked by slot grammar not tooling; zero
+phonetic value. R484 — wine (~740 u) and figs (FIG = the NI ideogram, no FIC
+token; ~392 u) complete the commodity series as mid-tier secondary staples at
+the oil/olive tier and the basket BRIDGES between the staple and aromatic cores
+(confirming R470's soft split); lightly/not sub-typed; HT-concentration NULL
+(self-corrected). Net: comparative/closure layer in place — LinA->LinB
+administrative continuity-with-reforms (firewalled), distinct site-archives, a
+precisely-diagnosed ~10-slot lexical frontier, and a COMPLETE commodity ladder
+(grain > oil > wine ~ figs ~ olives > aromatics > livestock/textile).
+
 ---
 
-*Last updated: 2026-06-02 (Rounds 410-480; critical self-audit + high-power re-analysis + 6 discovery batches; supersedes earlier headline framing of the chain-composite, AUC, and RU-KI-TO-anchor claims; R446 corrects the R444 lexical-core denominator; R453 corrects the R446 *324-DI-RA chancery framing; R466 corrects the SE-TO-I-JA anchor to a Prassa cult vessel; R461 re-seats the -(J)E signal as a minor subset of a broad final-E class; R480 corrects the R378/R457 Khania-textile-hub claim to a roundel-baseline artefact)*
+*Last updated: 2026-06-02 (Rounds 410-484; critical self-audit + high-power re-analysis + 7 discovery batches; supersedes earlier headline framing of the chain-composite, AUC, and RU-KI-TO-anchor claims; R446 corrects the R444 lexical-core denominator; R453 corrects the R446 *324-DI-RA chancery framing; R466 corrects the SE-TO-I-JA anchor to a Prassa cult vessel; R461 re-seats the -(J)E signal as a minor subset of a broad final-E class; R480 corrects the R378/R457 Khania-textile-hub claim to a roundel-baseline artefact; R481 frames LinA->LinB as administrative continuity-with-reforms, firewalled from the linguistic-affiliation question)*

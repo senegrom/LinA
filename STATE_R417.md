@@ -498,9 +498,69 @@ a roundel-baseline artefact; A-DU left open as operator-vs-toponym). Both
 administrative registers are now shown to share the same design principle:
 rigid positional slot templates. Affiliation remains untouched at ~16%.
 
+## 12. R481-R484 comparative/closure batch (complete)
+
+- **R481 LinA-vs-LinB administrative-format comparison:** LinA->LinB is
+  administrative CONTINUITY with specific Mycenaean reforms. 16-feature tally:
+  CONTINUITY 11 (entry skeleton WHO->[clf]->WHAT->NUM; total/grand-total/
+  deficit operator slots; sealed-clay tagging; shared ideogram set + grain-
+  first order; ~61.5% syllabary continuity), DIVERGENCE 2 (LinB splits
+  metrology into dry/liquid vs LinA's ONE universal fraction system, the
+  sharpest divergence; LinB foregrounds HUMAN gender vs LinA's no-MUL/
+  gender-on-livestock), PARTIAL 2, LinA-refinement 1. CRITICAL FIREWALL: this
+  is a SCRIPT-ADMINISTRATIVE-tradition finding, NOT a linguistic-affiliation
+  claim — the ~16% substrate posterior is untouched and must not be conflated.
+  COMPUTED-LinA (reproduces prior rounds) vs CITED-LinB firewall enforced.
+- **R482 per-site archive profiles:** the corpus is not one archive but a few
+  functionally distinct site-archives (baselined, effect sizes). Haghia Triada
+  (64.5%) IS the palace account spine (the whole economic series + the
+  858-nodule WHO sealing archive + the KU-RO chancery; being most of the
+  corpus its enrichments are ~1x = the baseline). Khania = the roundel-WHAT
+  specialist + aromatic CYP hub (11.2x, p<1e-12). Zakros + the peak/cave
+  sanctuaries = cult/libation-vessel archives (cult-register 7-8x; their
+  GRA/VIN ride on libation vessels, not ledgers). Malia = a tiny HIDE/leather-
+  ledger niche; Phaistos = the early account horizon. (HIDE split from textile
+  re-confirms woven cloth is a 1-doc hapax = NULL, corroborating R480.)
+- **R483 TIER-3 opaque re-attack:** with the assembled system map, 1 of 11
+  residual opaque slots reclassifies — SI-KA -> TIER-2 SEAL_WHO (6/6 SOLE
+  HT-Wa identity-tags, parallel to I-RA2) — and 10 persist, but the new tools
+  NAME the obstacle precisely instead of "ambiguous": chiefly SLOT-AMBIGUITY
+  (R477's name/operator shape-collision + R478's commodity header-hoisting put
+  a name-shaped quantified head equally as a contributor PN or a hoisted
+  commodity, with nothing on-line to break the tie), plus REGISTER-SPREAD
+  (A-SE/JA-SA span admin + cult) and corrected small-N (2-doc). The honest
+  lexical frontier is ~10 slots, blocked by LinA's own slot grammar, not by
+  missing tools. Function-recovery only; zero phonetic value (R350/R441).
+- **R484 wine+fig subsystem (commodity-series closure):** VIN (wine, ~740 u,
+  42 entries) and FIG (figs = the NI ideogram, LinB *30 — there is NO FIC/FIG
+  token; NI disambiguated from the homophonous syllabogram, 58 excluded; ~392
+  u) are mid-tier SECONDARY STAPLES at the oil/olive tier (an order below
+  grain, a few-fold below oil, several-fold above CYP). Re-verified vs R465:
+  VIN lightly sub-typed (~5 base-specific syllabogram adjuncts), FIG frozen.
+  Per R470's framing they are the BRIDGE edibles between the staple and
+  aromatic cores (strongest tie VIN-FIG, lift 4.0). Ordinary PN-COM-NUM ledger
+  line-items (R478), Tablet-borne. SELF-CORRECTION: HT over-concentration
+  REFUTED (wine/figs sit at HT's 64.5% baseline; no site signature) — a NULL.
+
+Net: the comparative/closure layer is in place. LinA->LinB is administrative
+continuity-with-reforms (firewalled from the linguistic-affiliation question);
+the corpus is a set of functionally distinct site-archives (HT account spine /
+Khania WHAT+aromatic specialist / cult-vessel sanctuaries / Malia leather
+niche / early Phaistos); the opaque lexical frontier is precisely diagnosed at
+~10 slot-grammar-blocked slots; and the commodity ladder is COMPLETE — grain
+(bulk) > oil > wine ~ figs ~ olives (secondary staples, ledger-borne,
+basket-bridging) > CYP/aromatics (specialty) > livestock/textile
+(marginal/NULL). Affiliation remains untouched at ~16%.
+
 ---
 
-*Authoritative as of git round R480 (commit chain through e1639f1;
+*Authoritative as of git round R484 (commit chain through cb02063;
+supersedes the R480/R475/R452/R417 chain references below). Descriptive
+findings are robust; the affiliation inference is a ~16%-posterior hypothesis.
+This document governs over EXECUTIVE_SUMMARY.md (R72-era, superseded) and the
+pre-audit headline framing in STATE_R325 and earlier.
+
+(prior footer:) Authoritative as of git round R480 (commit chain through e1639f1;
 supersedes the R475/R452/R417 chain references below). Descriptive findings
 are robust; the affiliation inference is a ~16%-posterior hypothesis. This
 document governs over EXECUTIVE_SUMMARY.md (R72-era, superseded) and the
