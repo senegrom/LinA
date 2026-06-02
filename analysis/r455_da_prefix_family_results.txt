@@ -1,0 +1,264 @@
+================================================================================
+R455 -- IS DA- A PRODUCTIVE PREFIX, OR JUST A COMMON STEM-INITIAL?
+================================================================================
+
+Many recurring LinA tokens start with DA- (DA-RE, DA-ME, DA-RI-DA,
+DA-QE-RA, DA-DU-MA-TA, DA-KA, DA-WA, DA-I-PI-TA, DA-MA-TE ...).  This
+LOOKS like a morphological family.  R455 tests whether DA- is a GENUINE
+PREFIX (separable, semantically coherent, register-clustered) or merely
+what DA's high sign-frequency produces by chance.
+
+DECISIVE TEST = CONTROL-INITIALS BASELINE (R416 within-data discipline).
+We do NOT read a raw 'stripped-remainder-attested' rate as a prefix.  A
+prefix claim REQUIRES DA- to BEAT what arbitrary common initials
+(KU-/A-/SI-/KI- + the full panel) already yield by chance.  Any common
+initial scores some 'remainder attested' hits because short remainders
+are themselves common standalone tokens and the corpus is small.
+
+Sources: R418 (loader/phonotactics), R446 (role sets/register tagger),
+R332 (PN list), R340/R445 (grain cluster, DA-ME), R317 (Demeter
+DOWNGRADE), R416 (baseline discipline).  Stdlib only.
+
+--------------------------------------------------------------------------------
+0. CORPUS BASIS
+--------------------------------------------------------------------------------
+  inscriptions                              : 1721
+  syllabic-word TYPES                       : 838
+  ... MULTI-sign (>=2) TYPES                : 780
+  total syllabogram-sign occurrences        : 4369
+  DA overall sign-occurrence share          : 124/4369 = 2.84%
+  DA as INITIAL sign of multi-types         : 31 (4.0% of multi-types)
+
+--------------------------------------------------------------------------------
+1. DA-INITIAL MULTI-SIGN INVENTORY
+--------------------------------------------------------------------------------
+  All DA-initial types with >=2 signs.  reg: a=admin-context,
+  c=cult-context (inferred per inscription).  role from R446/R332/R340
+  cross-ref.  rem = DA-stripped remainder; rem? = remainder attested as a
+  standalone token (with its standalone count).
+
+  type             cnt reg role      rem          rem?  rem_cnt  sites
+  --------------------------------------------------------------------------------------------
+  DA-RE              7 a   PN        RE           yes        16  Hag,Kha,Pal
+  DA-KA              5 -   chancery  KA           yes       169  Hag
+  DA-ME              4 a   grain     ME           yes         3  Hag
+  DA-RI-DA           4 a   PN        RI-DA        no          0  Hag
+  DA-QE-RA           3 a   chancery  QE-RA        no          0  Hag
+  DA-I               2 a   other     I            yes        39  Hag,Kha
+  DA-I-PI-TA         2 c   other     I-PI-TA      no          0  Zak
+  DA-KU-SE-NE        2 a   other     KU-SE-NE     no          0  Hag
+  DA-DA              1 c   other     DA           yes         9  Iou
+  DA-DU-MA-TA        1 a   other     DU-MA-TA     no          0  Hag
+  DA-DU-MI-NE        1 c   other     DU-MI-NE     no          0  Kno
+  DA-JU-TE           1 a   other     JU-TE        no          0  Hag
+  DA-KI              1 -   other     KI           yes        19  Hag
+  DA-KU              1 c   other     KU           yes       170  Sel
+  DA-KU-NA           1 a   other     KU-NA        no          0  Hag
+  DA-KU-SE-NE-TI     1 a   other     KU-SE-NE-TI  no          0  Hag
+  DA-MA-TE           1 c   cult      MA-TE        no          0  Kyt
+  DA-MI-NU           1 -   other     MI-NU        no          0  Hag
+  DA-NA-SI           1 a   other     NA-SI        yes         1  Hag
+  DA-NA-TU           1 -   other     NA-TU        no          0  Ark
+  DA-NE-KU-TI        1 -   other     NE-KU-TI     no          0  Hag
+  DA-PA₃             1 a   other     PA₃          yes         5  Hag
+  DA-RA              1 a   other     RA           yes         9  Pha
+  DA-RE-KU           1 ac  other     RE-KU        no          0  Zak
+  DA-RO-PA           1 a   other     RO-PA        no          0  Hag
+  DA-RU-NE-TE        1 a   other     RU-NE-TE     no          0  Hag
+  DA-SE-RA-TE        1 c   other     SE-RA-TE     no          0  Sym
+  DA-TA-RA           1 a   other     TA-RA        yes         1  Hag
+  DA-TA-RE           1 a   other     TA-RE        no          0  Hag
+  DA-TU              1 a   other     TU           yes        11  Hag
+  DA-WA              1 c   other     WA           yes         6  Kno
+
+  DA-initial multi-sign TYPES               : 31
+  DA-initial multi-sign OCCURRENCES         : 52
+
+--------------------------------------------------------------------------------
+2. PREFIX TEST
+--------------------------------------------------------------------------------
+
+  2a. SEPARABILITY -- does stripping DA- leave an attested bare word?
+  ----------------------------------------------------------------------
+    DA-X with remainder attested (ANY rem len) : 13/31 = 42%
+    DA-X with remainder attested (rem >=2 sgn) : 2/20 = 10%   <-- the non-trivial morphological case
+
+    NOTE: a 2-sign DA-X strips to a SINGLE sign X, which is 'attested' as
+    a standalone token almost automatically (single syllabograms occur as
+    labels/abbreviations/unit marks).  So the ANY-length rate is inflated
+    by the short tokens; the rem>=2 rate is the honest separability test.
+
+  2b. WITHIN-CORPUS NULL for the DA-initial COUNT
+  ----------------------------------------------------------------------
+    Under a null where a multi-type's FIRST sign is drawn ~ overall
+    sign-occurrence frequency, how many multi-types SHOULD start with DA?
+
+    observed DA-initial multi-types           : 31
+    expected under unigram-first null          : 22.1 +- 4.6
+    z-score                                    : +1.91
+    -> DA-initial COUNT is consistent with its sign frequency (no
+       special tendency to occupy the initial slot).
+
+  2c. CONTROL-INITIALS BASELINE  (THE DECISIVE COMPARISON)
+  ----------------------------------------------------------------------
+    For DA and each control/panel initial: #multi-types, remainder-
+    attested rate (ANY rem; and rem>=2 signs), and count-vs-unigram z.
+    DA- is a PREFIX only if it is an OUTLIER ABOVE this distribution.
+
+    MANDATED CONTROLS (KU-, A-, SI-, KI-):
+    init  types remAtt%(any)  remAtt%(>=2)  count-z
+    DA       31          42%           10%     1.91  <== DA
+    KU       31          42%           14%    -3.11
+    A        97          35%           15%    11.88
+    SI       24          62%           38%    -2.48
+    KI       22          45%           25%     0.21
+
+    FULL COMMON-INITIAL PANEL (initials beginning >=8 multi-types),
+    sorted by #types:
+    init  types remAtt%(any)  remAtt%(>=2)  count-z
+    A        97          35%           15%    11.88
+    I        47          47%           24%     3.29
+    JA       44          34%            3%     3.29
+    KA       32          59%           28%    -2.41
+    KU       31          42%           14%    -3.11
+    DA       31          42%           10%     1.91  <== DA
+    U        26          27%            5%     5.09
+    TA       25          44%            7%    -0.28
+    SI       24          62%           38%    -2.48
+    MA       24          42%            7%     0.91
+    SA       24          50%           17%     0.13
+    PA       23          43%           19%     1.48
+    KI       22          45%           25%     0.21
+    DU       20          35%           13%     2.48
+    DI       18          39%           15%     0.17
+    TU       18          39%           15%     2.39
+    MI       18          67%           33%     0.78
+    QA       17          41%           17%     4.74
+    QE       14          43%           20%     2.39
+    PI       14          50%           30%     1.63
+    RU       13          62%            0%    -0.73
+    TE       12          75%           25%    -2.72
+    TI       12          50%           25%    -1.29
+    WI       11          45%           14%     3.75
+    RA       11          36%           12%    -1.71
+    RE       11          82%           33%    -2.16
+    RI        9          22%           12%    -0.63
+    SE        9          33%            0%    -0.53
+    O         8          50%           20%     1.24
+    SU        8          62%            0%    -0.20
+
+    DA- vs the control/panel distribution of remainder-attested rates:
+      panel size (other initials)             : 29
+      DA remAtt% (any rem)  = 42%  | panel mean 47% +- 14%  (DA z=-0.37, pctile 40)
+      DA remAtt% (rem>=2)   = 10%  | panel mean 17% +- 10%  (DA z=-0.67, pctile 24)
+
+    -> DA's remainder-attested rate sits WITHIN the control
+       distribution (NOT an outlier).  By the mandated baseline, DA-
+       behaves like an ordinary common initial, NOT a distinctive
+       prefix.  KU-/A-/SI-/KI- and the rest produce the same kind of
+       'stripped remainder attested' hits purely from sign frequency
+       + the small-corpus re-use of short standalone tokens.
+
+--------------------------------------------------------------------------------
+3. SEMANTIC / REGISTER COHERENCE OF THE DA-SET
+--------------------------------------------------------------------------------
+  REGISTER split of DA-initial types (a type may be both):
+    admin-context     : 19/31  (61%)
+    cult-context      : 8/31  (26%)
+    neither           : 5/31  (16%)
+
+  ROLE split (R446/R332/R340 cross-ref):
+    other       25   DA-I(2), DA-I-PI-TA(2), DA-KU-SE-NE(2), DA-DA(1), DA-DU-MA-TA(1), DA-DU-MI-NE(1), DA-JU-TE(1), DA-KI(1)
+    PN           2   DA-RE(7), DA-RI-DA(4)
+    chancery     2   DA-KA(5), DA-QE-RA(3)
+    grain        1   DA-ME(4)
+    cult         1   DA-MA-TE(1)
+
+  vs CORPUS-WIDE multi-type register mix:
+    admin-context     : 444/780  (57%)
+    cult-context      : 217/780  (28%)
+
+  DA-set is 61% admin vs corpus 57% admin.
+  -> DA-tokens are NOT register-clustered beyond the corpus mix;
+     they are scattered like any frequent initial sign.
+
+  Roles present in the DA-set span PN (DA-RE, DA-RI-DA), chancery
+  (DA-KA, DA-QE-RA), grain (DA-ME), cult (DA-MA-TE) and a large 'other'
+  residue.  A SINGLE morphological class would not straddle personal
+  names, accounting headers, a grain rubric AND a theonym; this role
+  HETEROGENEITY is the signature of a shared INITIAL SIGN, not a shared
+  prefix-morpheme.
+
+--------------------------------------------------------------------------------
+4. DA-MA / DA-MA-TE CONNECTION  (disciplined -- R317 DOWNGRADE)
+--------------------------------------------------------------------------------
+  Forms beginning DA-MA:
+    DA-MA-TE           1x  role=cult  sites=['Kythera']
+
+  All forms CONTAINING DA-MA (any position):
+    I-DA-MA-TE         2x  role=cult
+    DU-DA-MA           1x  role=other
+    DA-MA-TE           1x  role=cult
+    MI-DA-MA-RA₂       1x  role=other
+
+  DA-ME (grain cluster, R340/R445)            : attested 4x
+
+  Assessment.  The DA-MA evidence is THIN: DA-MA-TE (1x, Kythera stone
+  vessel) and I-DA-MA-TE (the Mt-Ida theonym).  R317 DOWNGRADED the
+  DA-MA-TE=Demeter cognate, so DA-MA-TE is NOT a secure mother-goddess
+  reading and cannot anchor a 'DA-MA root'.  DA-ME (grain) shares only
+  the DA-M onset with DA-MA-TE; DA + ME (a common suffix-ish sign) need
+  not be DA-MA + anything.  There is NO productive DA-MA paradigm here --
+  just two rare forms that happen to share two signs, one of them a
+  downgraded theonym.  Treating DA-MA as a root would over-read a
+  two-token coincidence (R416).
+
+================================================================================
+5. VERDICT
+================================================================================
+
+  N DA-initial multi-sign types : 31  (52 occurrences)
+  Register: ~61% admin (HT-tablet sampling), 8 cult, 5 neither.
+
+  PREFIX-TEST SCORECARD (against the mandated baseline):
+    separability (rem>=2 attested)   DA 10%  vs panel mean 17% (z=-0.67)
+    separability (any rem attested)  DA 42%  vs panel mean 47% (z=-0.37)
+    count vs unigram-first null      z = +1.91  (DA occupies the initial slot slightly more than freq forces)
+    semantic coherence               role-HETEROGENEOUS (PN+chancery+grain+cult+other)
+
+  VERDICT: DA- is a FREQUENT STEM-INITIAL (the null).
+
+  DA- does NOT behave as a separable, semantically-coherent prefix.
+  Its stripped-remainder-attested rate is INSIDE the control-initials
+  distribution (it does not beat KU-/A-/SI-/KI- or the broader
+  panel); its initial-slot count is ~ what DA's sign frequency forces;
+  and its members are role-heterogeneous (personal names, accounting
+  headers, a grain rubric, a downgraded theonym).  The DA-cluster is
+  an artefact of DA being a COMMON SIGN, not a morphological class.
+
+================================================================================
+6. BOTTOM LINE
+================================================================================
+
+  The DA-initial cluster (31 multi-sign types, 52 occurrences) is NOT a
+  productive prefix family.  It FAILS the decisive control-initials test:
+  DA's DA-stripped-remainder-attested rate (42% any / 10% for
+  multi-sign remainders) is ordinary -- it sits squarely inside the
+  distribution that KU-, A-, SI-, KI- and every other common initial
+  produce by chance (panel mean ~47% any / ~17% multi; DA z=-0.37/-0.67).
+  DA occupies the word-initial slot about as often as its overall sign
+  frequency dictates (count z=+1.91), and the DA-tokens are role-
+  HETEROGENEOUS -- spanning personal names (DA-RE, DA-RI-DA), accounting
+  headers (DA-KA, DA-QE-RA), a grain rubric (DA-ME) and a (downgraded)
+  theonym (DA-MA-TE) -- with no single coherent semantics.  The apparent
+  DA-MA 'root' rests on just two rare forms sharing two signs, one of
+  them R317's downgraded Demeter cognate, and cannot be sustained.  In
+  short: DA- is a FREQUENT STEM-INITIAL, the expected consequence of DA
+  being one of the commonest LinA signs -- NOT a separable morphological
+  prefix.  This is the honest, baseline-respecting null result (R416);
+  the 'DA- family' is an eye-of-the-beholder pattern in a small corpus
+  that re-uses a handful of high-frequency signs.
+
+================================================================================
+END R455
+================================================================================
