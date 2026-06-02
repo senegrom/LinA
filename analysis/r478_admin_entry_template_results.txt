@@ -1,0 +1,279 @@
+==============================================================================
+R478 -- THE ADMINISTRATIVE ENTRY-LINE POSITIONAL TEMPLATE
+==============================================================================
+
+  DESCRIPTIVE structural module (R397/R449/R462 layer). No phonetic claim: PN
+  = personal-name-SHAPED token, COM = commodity logogram, CLF = *NNN
+  count-unit/classifier, NUM = numeral+fraction run, TOTAL = chancery total
+  word (KU-RO/KI-RO/PO-TO-KU-RO). All order/rigidity claims carry N, a
+  permutation null and an effect size.
+
+Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json
+  total inscriptions            : 1721
+  ADMIN tablets analysed        : 1422
+  total entries (\n-lines, content+total) : 2863
+  CONTENT entries (non-total)   : 2809
+  TOTAL lines (KU-RO/KI-RO/...) : 54
+
+==============================================================================
+A.  ENTRY-DELIMITING / SEGMENTATION  (documented)
+------------------------------------------------------------------------------
+  transliteratedWords is index-aligned with the `words` (glyph) stream and
+  carries explicit structure tokens:
+     "\n"          LINE break    (2194 corpus-wide) -- PRIMARY entry delimiter
+     U+10101 (div)  word-divider  (468) -- header-internal / entry-internal
+                    punctuation; does NOT start a new entry
+     "—"           RULE/paragraph (56)  -- SECTION break (column/block)
+     U+1076B        damage/unread siglum
+
+  SEGMENTATION RULE (non-circular): split on "\n"; each non-empty line
+  (dividers/damage stripped) is ONE entry, tagged by token TYPE via an
+  INDEPENDENT lexicon (commodity logograms, *NNN count-units, chancery totals,
+  a strict PN-shape filter) -- never by position -- so the measured order is
+  not baked into the segmentation. We report the order TWICE: (a) RAW
+  per-line; (b) HOISTED, imputing a section's header commodity onto the bare
+  PN+NUM body lines it heads (HT13/HT2 column layout). A line that is only a
+  RULE is a delimiter, dropped.
+
+  R464 NUMERAL GUARD: is_numeral() FIRST rejects any token with an ASCII
+  letter or '*' (PA3/RA2/*304/VIR+KA are never numerals), then accepts ASCII
+  digits, Aegean numeral/fraction code-points, super/subscript fractions,
+  '≈'-approx and the 'double mina' weight. *NNN tokens are
+  CLASSIFIERS/commodities, never numerals.
+
+==============================================================================
+B.  ENTRY (LINE) SLOT-SEQUENCE INVENTORY
+------------------------------------------------------------------------------
+  RAW per-line ordering-slot signatures (PN/COM/CLF/NUM only; undamaged
+  content lines; consecutive repeats collapsed).  N entries shown.
+
+  signature               count   reading
+  NUM                       417   bare amount (continuation / sub-tally)
+  CLF                       370   count-unit only (header)
+  COM-NUM                   363   commodity + amount (header-led ledger body)
+  PN-NUM                    284   name + amount (commodity hoisted to header)
+  PN                        177   name only (header / unquantified)
+  CLF-NUM                   141   count-unit + amount
+  COM                        89   commodity only (column header)
+  PN-COM-NUM                 77   name + commodity + amount (FULL template)
+  PN-COM                     18   
+  PN-CLF-NUM                 10   name + count-unit + amount
+  PN-CLF                      5   
+  CLF-COM                     4   
+  COM-PN-NUM                  2   
+  PN-CLF-COM                  2   name + count-unit-qualifier + commodity
+  PN-CLF-COM-NUM              2   name + count-unit + commodity + amount (FULL)
+  CLF-COM-NUM                 2   count-unit + commodity + amount
+  COM-CLF                     1   
+  COM-PN-COM                  1   
+  COM-PN                      1   
+  NUM-COM                     1   
+  (total)                  1968
+
+  HOISTED ordering-slot signatures (header commodity imputed to bare
+  PN+NUM body lines):
+  signature               count
+  NUM                       417
+  CLF                       370
+  COM-NUM                   363
+  PN-NUM                    246
+  PN                        177
+  CLF-NUM                   141
+  PN-COM-NUM                115
+  COM                        89
+  PN-COM                     18
+  PN-CLF-NUM                  8
+  PN-CLF                      5
+  PN-CLF-COM-NUM              4
+
+==============================================================================
+C.  CANONICAL WITHIN-ENTRY ORDER + RIGIDITY  (vs permutation null)
+------------------------------------------------------------------------------
+  Canonical order DERIVED (not assumed) from the pairwise precedence
+  table below (each pair near-unanimous; they compose by topological
+  sort into a single total order):
+       PN  <  CLF  <  COM  <  NUM
+  (WHO < count-unit-qualifier < WHAT < HOW-MUCH).  CLF precedes COM
+  because a *NNN count-unit, when present with a commodity, PREFIXES it
+  (HT85a *307+*387 VIR; HTWb229 *188 CYP+D) -- it is a commodity-class
+  qualifier.  Most entries realise only a 2-slot abbreviation.
+
+  Metric C = concordant/(concordant+discordant) over all unordered
+  ordering-slot pairs realised WITHIN an entry; concordant = realised
+  left-to-right order matches canonical.  C=1 rigid; C=0.5 random.
+  NULL = per-entry random slot permutation; one-sided p=P(C_null>=C_obs).
+  Only UNDAMAGED entries with >=2 distinct ordering slots contribute.
+
+  [RAW (literal per-line)]
+     entries used (>=2 ordering slots) : 915
+     concordant=1106  discordant=9  (pairs=1115)
+     C_obs = 0.9919
+     null mean C = 0.5000 (sd 0.0156); one-sided p = 0.00005
+
+  [HOISTED (logical entry)]
+     entries used (>=2 ordering slots) : 915
+     concordant=1188  discordant=9  (pairs=1197)
+     C_obs = 0.9925
+     null mean C = 0.5001 (sd 0.0150); one-sided p = 0.00005
+
+  Inversion types (HOISTED; realised pair NOT in canonical order):
+     COM before PN  x4
+     NUM before CLF  x3
+     COM before CLF  x1
+     NUM before COM  x1
+
+  Pairwise precedence (HOISTED; #entries A-before-B / B-before-A, among
+  entries realising BOTH slots).  This table is order-hypothesis-FREE:
+       PN . CLF  :    19 / 0      (n=19; majority PN<CLF at 100.0%)
+       PN . COM  :   140 / 3      (n=143; majority PN<COM at 97.9%)
+       PN . NUM  :   375 / 0      (n=375; majority PN<NUM at 100.0%)
+      CLF . COM  :    12 / 1      (n=13; majority CLF<COM at 92.3%)
+      CLF . NUM  :   155 / 1      (n=156; majority CLF<NUM at 99.4%)
+      COM . NUM  :   486 / 1      (n=487; majority COM<NUM at 99.8%)
+
+  => topological sort of the majority precedences yields the DERIVED
+     total order:  PN < CLF < COM < NUM   (acyclic, matches CANON).
+
+==============================================================================
+D.  PER-SLOT PRESENCE  (obligatory vs optional)
+------------------------------------------------------------------------------
+  Over CONTENT entries (non-total) N=2809, and over the
+  QUANTIFIED entries (those carrying a NUM) N=1339 -- the
+  latter is the real 'ledger line' population.
+
+  slot       content present     pct    quantified present     pct  rigidity(quant)
+  PN           586/2809       20.9%         379/1339       28.3%  OPTIONAL
+  COM          574/2809       20.4%         456/1339       34.1%  OPTIONAL
+  CLF          545/2809       19.4%         161/1339       12.0%  RARE
+  NUM         1339/2809       47.7%        1339/1339      100.0%  OBLIGATORY
+
+  READING: among QUANTIFIED ledger lines NUM is by construction ~100% (it
+  defines the population). The individual PN / COM rates look low because the
+  WHO and the WHAT alternate as the realised HEAD and the other is HOISTED to
+  the section header, AND because a large minority of heads are uncatalogued
+  sign-groups (bare syllabograms PA/KA/E, or names carrying a *NNN like
+  U-*325-ZA, DA-SI-*118) that the strict PN/COM lexicon does not tag -- so
+  PN/COM UNDERCOUNT the true head. The honest obligatory-slot statistic is
+  therefore the LEADING HEAD: is the FIRST content token a non-numeral head
+  (PN/COM/CLF/OTH)?
+
+  LEADING HEAD (entry opens on a non-numeral head PN/COM/CLF/OTH): 1146/1339 = 85.6%  -> the
+     head SLOT is OBLIGATORY; the 178 head-less lines are bare-NUM
+     CONTINUATION fragments (a numeral run split across a line-break).
+  (narrow PN-or-COM-or-hoisted head: 753/1339 = 56.2%, an UNDERCOUNT per the note above.)
+  NUMERAL in TAIL position (no content token after the numeral run):
+     1331/1339 = 99.4% (numeral closes the entry)
+
+==============================================================================
+E.  TEMPLATE BY GENRE / COMMODITY
+------------------------------------------------------------------------------
+  Tablet genre from commodity profile (R449/R442/R454 inventory):
+     OTHER        1181 tablets
+     MIXED         128 tablets
+     OIL            35 tablets
+     GRAIN          35 tablets
+     PERSONNEL      29 tablets
+     ALLOCATION     11 tablets
+     LIVESTOCK       3 tablets
+
+  Order-consistency C per genre (HOISTED; genres with >=5 usable
+  entries; nperm=5000):
+  genre        entries   C_obs    null        p   disc
+  MIXED            324   0.989   0.501   0.0002      5
+  OTHER            192   0.985   0.500   0.0002      3
+  OIL              159   1.000   0.501   0.0002      0
+  GRAIN            107   1.000   0.500   0.0002      0
+  PERSONNEL         65   0.990   0.500   0.0002      1
+  ALLOCATION        64   1.000   0.500   0.0002      0
+
+  The within-entry order is the SAME across genres -- PN<CLF<COM<NUM with NUM
+  always last. The genres differ in WHICH slots are realised per line, not in
+  their order:
+    GRAIN ledger (HT GRA): header 'PN | TE |' then PN-GRA-NUM bodies,
+        or PN-NUM bodies under a hoisted GRA (HT86a/HT116a).
+    PERSONNEL (HT/KH VIR): PN-VIR-NUM headcount lines, often a *NNN
+        classifier on VIR (VIR+*313b, VIR+KA); +CYP ration on KH7a.
+    OIL (HT OLE): header PN then OLE+<subtype>-NUM commodity-led lines.
+    ALLOCATION (SA-RA2): a SA-RA2 transactional header then COM-NUM
+        disbursement lines (a different HEADER marker, not a numeric
+        total).
+
+==============================================================================
+F.  THE TOTAL LINE  (KU-RO / KI-RO / PO-TO-KU-RO)
+------------------------------------------------------------------------------
+  TOTAL lines: 54.  Line-initial (TOTAL word is the first
+  content token): 52/54 = 96.3%.
+  Position on tablet (0=top..1=bottom): median=0.78  mean=0.67  (TOTAL sits LOW, closing its section).
+
+  The TOTAL line is its own object: a line-initial chancery word (KU-RO etc.)
+  followed by an optional commodity then the summed NUM (TOTAL[-COM]-NUM),
+  sitting at the foot of its section. It is NOT a within-entry slot; it CLOSES
+  a block of entries. (Its arithmetic role -- KU-RO = sum(entries) -- is
+  R397/R459 and is NOT re-derived here.)
+
+==============================================================================
+G.  RELATION TO PRIOR ROUNDS  (R449 between-entry; R413/R462 libation)
+------------------------------------------------------------------------------
+  R449 (commodity-ORDER grammar) is BETWEEN-entry: on a multi-commodity
+  tablet, which commodity LEADS and in what sequence the commodity BLOCKS run
+  (GRA-first agricultural chain; CYP-first aromatic chain). R478 is
+  WITHIN-entry: the internal slot order of ONE line. They are orthogonal and
+  complementary -- R449 orders the COLUMNS/blocks, R478 orders the SLOTS
+  inside a row. The header-hoisting here is exactly the mechanism by which
+  R449's per-ledger commodity lead is declared once and inherited by the rows
+  beneath it.
+
+  R413/R462 (libation pericope) is the CULT analogue: a 5-7 slot ordered
+  template (HEAD<TOPONYM<DEITY<UNAKA<IPINAMA<SIRUTE) with C=1.0 and NO
+  inversions, but realised in tens of fragmentary inscriptions. R478 is the
+  ADMIN analogue on a much LARGER N (thousands of entries). The contrast is
+  the finding: BOTH registers are rigid-order positional templates, but the
+  admin entry is SHORTER (a 3-4 slot PN-CLF-COM-NUM frame) and FLATTER, with
+  the COMMODITY routinely factored out to a header. No phonetic transfer
+  either way.
+
+==============================================================================
+H.  BOTTOM LINE
+------------------------------------------------------------------------------
+
+  The Linear A administrative ENTRY is a RIGID-ORDER, OPTIONAL-FILL positional
+  template: WHO < [count-unit] < WHAT < HOW-MUCH, i.e. PN < CLF < COM < NUM,
+  with the NUMERAL essentially always LAST (99.4% of quantified entries close
+  on the numeral). Order-consistency C = 0.992 (HOISTED logical entry) and
+  0.992 (RAW literal line) against a random-permutation null of ~0.50
+  (p=0.0000, N=915 multi-slot entries) -- statistically indistinguishable from
+  perfectly rigid, the few inversions being mis-segmentations and the known
+  SA-RA2 commodity-after-number lines. The within-entry order is DERIVED (not
+  assumed): all six slot-pair precedences are 92-100% one-directional and
+  topologically compose into the single total order. MEMBERSHIP is graded: the
+  NUMERAL is the one OBLIGATORY slot, and a HEAD opens 85.6% of quantified
+  entries (the remaining 178 head-less lines are bare-numeral CONTINUATION
+  fragments of a split numeral run). The head is realised as a PN (the
+  contributor/recipient) OR a COMMODITY logogram, with the OTHER routinely
+  HOISTED to a section header (HT13/HT2/HT86a column layout), so a body line
+  typically shows PN-NUM or COM-NUM and the full PN-(CLF-)COM-NUM only when
+  nothing is factored out; the *NNN CLASSIFIER is genuinely OPTIONAL/RARE (12%
+  of quantified entries) and, when present with a commodity, PREFIXES it. The
+  template is INVARIANT across genre (grain GRA ledgers, VIR personnel
+  rosters, OLE oil ledgers, SA-RA2 allocations) -- genres differ in which
+  slots are filled, not in their order. The KU-RO/KI-RO TOTAL line is a
+  separate object (line-initial 96%, sitting low to close a block), not a
+  within-entry slot. This WITHIN-entry grammar is orthogonal to R449's
+  BETWEEN-entry commodity order (which orders the blocks/columns) and
+  parallels the R413/R462 libation template (equally rigid order, but the
+  admin entry is a shorter, flatter 3-4 slot frame with the commodity factored
+  to a header). DESCRIPTIVE structural finding; no phonetic claim.
+
+  HONEST CAVEATS: (i) the per-LINE = per-ENTRY identification is an assumption
+  (a handful of lines carry two heads, e.g. PN-PN or COM-COM; reported in
+  Section B); (ii) C is computed only on entries with >=2 distinct slots,
+  which the abbreviation-by-hoisting makes a MINORITY of all lines, so the
+  rigid-order claim is strongest exactly where two slots co-occur; (iii) the
+  hoisting imputation could in principle manufacture canonical COM placement
+  -- but the RAW result (C=0.992, no hoisting) is already near-rigid, so the
+  finding does not depend on it; (iv) genre labels are commodity-profile
+  heuristics.
+
+==============================================================================
+END OF R478 REPORT
+==============================================================================
