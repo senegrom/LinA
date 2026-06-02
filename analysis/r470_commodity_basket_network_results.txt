@@ -1,0 +1,424 @@
+==============================================================================
+R470 -- COMMODITY x COMMODITY CO-OCCURRENCE / ECONOMIC-BASKET NETWORK
+==============================================================================
+
+ROBUST DESCRIPTIVE structural layer ONLY (administrative/scribal practice).
+NO phonetic reading; NO substrate-affiliation inference. Commodity-logogram
+identities are TIER-1 from prior rounds + Linear B carry-over.
+
+SCOPE FIREWALL: DOCUMENTS = TABLETS ONLY (support in {Tablet, Lames}).
+  Roundels/nodules/sealings EXCLUDED (sealing corpus owned by R467).
+  COMMODITY x COMMODITY only; person-x-commodity specialisation owned by
+  R471 and NOT analysed here (VIR kept as a commodity-class node only).
+
+Corpus file: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json
+Total inscription records: 1721
+TABLET documents (Tablet+Lames): 411
+  ... of which carry >=1 commodity logogram: 210
+
+Commodity classification is a POSITIVE WHITELIST on tok.split('+')[0]
+(subtypes roll up: OLE+U->OLE, CYP+D->CYP, *304->*30x, VINb->VIN, ...).
+This structurally avoids the R464 logogram/numeral/subscript-digit/'*NNN'-id
+confusion: a token is a commodity IFF its base is whitelisted.
+
+  *30x restricted to *304-*308 (R449). Deliberately EXCLUDED *30x-like
+  tokens seen on tablets (e.g. *301 polysemous sign, *309 cluster-head): 33 tokens, 23 distinct.
+    '*301'(7), '*306-TU'(4), '*309'(2), '*306-TI-KA-A-RE'(1), '*305-RU'(1), '*301-U-RA'(1), '*306-TU-JA'(1), '*306-KI-TA₂'(1), '*306-CYP+E'(1), '*301-NA'(1)
+  Ambiguous COMPOUND tokens dropped (stem present but base not whitelisted,
+  e.g. '*306-CYP','*304-CYP','GRA+BOSm'): 15 tokens, 13 distinct (each rare; conservative drop).
+    '*21F-TU-NE'(3), '*21F-RI-TU-QA'(1), 'NI-RA'(1), '*21F-JA-DU'(1), 'GRA-PA₃'(1), '*21F-TU'(1), '*21F-*118'(1), 'GRA-TI-E'(1), 'OLE-*307'(1), 'NI-MI'(1), 'NI-TA'(1), 'OLE-JA'(1)
+
+==============================================================================
+0.  COMMODITY DOCUMENT FREQUENCY (df = #tablets bearing the class)
+------------------------------------------------------------------------------
+
+  one vote per tablet (SET membership; a repetitive ledger counts once).
+  class         df   %tab   gloss
+  GRA           62  15.1%   grain/wheat
+  FIG           59  14.4%   fig (NI/FIC)
+  *30x          56  13.6%   dry commodity *304-8
+  CYP           49  11.9%   Cyperus/aromatic
+  OLE           49  11.9%   oil
+  VIR           35   8.5%   personnel (man/woman)
+  VIN           33   8.0%   wine
+  LIVESTOCK     16   3.9%   livestock (*2x/BOS/OVIS/CAP/SUS)
+  OLIV          14   3.4%   olives
+  HIDE           8   1.9%   hides
+  TELA           2   0.5%   textile/cloth (*164/LANA)
+
+  #tablets with k distinct commodity classes:
+    0 classes:  201 tablets   (single-/zero-commodity)
+    1 classes:  119 tablets   (single-/zero-commodity)
+    2 classes:   49 tablets
+    3 classes:   15 tablets
+    4 classes:   17 tablets
+    5 classes:    7 tablets
+    6 classes:    3 tablets
+
+  >> Most commodities are SPARSE and most tablets are single-commodity or
+     commodity-free. This is the backdrop for the null: with low df, the
+     EXPECTED co-occurrence of most pairs is well below 1, so even 1-2 joint
+     documents can look 'enriched' -- hence the hard hedging below.
+
+==============================================================================
+1.  CO-OCCURRENCE MATRIX  (#tablets bearing BOTH; one vote per tablet)
+------------------------------------------------------------------------------
+
+  Diagonal = df (parenthesised). Symmetric.
+
+              GRA    FIG   *30x    CYP    OLE    VIR    VIN  LIVES   OLIV   HIDE   TELA
+  GRA        (62)     19     17      4     22      7     11      3      9      .      .
+  FIG          19   (59)     14     21     16     10     19      3      3      .      .
+  *30x         17     14   (56)     14     18      9      8      4      7      .      .
+  CYP           4     21     14   (49)      9      8     12      2      .      .      .
+  OLE          22     16     18      9   (49)      3     13      3      9      .      .
+  VIR           7     10      9      8      3   (35)      6      .      1      .      .
+  VIN          11     19      8     12     13      6   (33)      3      3      .      .
+  LIVESTOCK      3      3      4      2      3      .      3   (16)      .      .      1
+  OLIV          9      3      7      .      9      1      3      .   (14)      .      .
+  HIDE          .      .      .      .      .      .      .      .      .    (8)      .
+  TELA          .      .      .      .      .      .      .      1      .      .    (2)
+
+==============================================================================
+2.  INDEPENDENCE NULL + EFFECT SIZES  (primary universe = ALL 411 tablets)
+------------------------------------------------------------------------------
+
+  For each pair: obs=co-occurrence, exp=df(X)*df(Y)/N (independence),
+  lift=obs/exp, phi=Pearson r (signed effect), PMI=log2(obs*N/(dX*dY)),
+  p=one-sided hypergeometric tail (enrich:P[K>=obs] / deplete:P[K<=obs]),
+  sig: HOLM** = survives Holm-Bonferroni across all pairs; raw* = p<0.05.
+
+  pair             obs  dX  dY    exp   lift    phi    PMI    tail          p      sig
+  FIG/VIN           19  59  33   4.74   4.01   0.36   2.00  enrich   1.08e-09   HOLM**
+  GRA/OLE           22  62  49   7.39   2.98   0.31   1.57  enrich   5.94e-08   HOLM**
+  FIG/CYP           21  59  49   7.03   2.99   0.30   1.58  enrich   1.33e-07   HOLM**
+  OLE/OLIV           9  49  14   1.67   5.39   0.30   2.43  enrich   3.04e-06   HOLM**
+  *30x/OLE          18  56  49   6.68   2.70   0.25   1.43  enrich    9.4e-06   HOLM**
+  OLE/VIN           13  49  33   3.93   3.30   0.25   1.72  enrich   1.99e-05   HOLM**
+  GRA/OLIV           9  62  14   2.11   4.26   0.26   2.09  enrich   2.56e-05   HOLM**
+  CYP/VIN           12  49  33   3.93   3.05   0.22   1.61  enrich   0.000117   HOLM**
+  GRA/FIG           19  62  59   8.90   2.13   0.20   1.09  enrich   0.000243   HOLM**
+  FIG/OLE           16  59  49   7.03   2.27   0.19   1.19  enrich    0.00039   HOLM**
+  *30x/OLIV          7  56  14   1.91   3.67   0.20   1.88  enrich   0.000972   HOLM**
+  GRA/*30x          17  62  56   8.45   2.01   0.17   1.01  enrich    0.00129     raw*
+  *30x/CYP          14  56  49   6.68   2.10   0.16   1.07  enrich    0.00254     raw*
+  GRA/VIN           11  62  33   4.98   2.21   0.15   1.14  enrich    0.00498     raw*
+  FIG/*30x          14  59  56   8.04   1.74   0.12   0.80  enrich     0.0164     raw*
+  FIG/VIR           10  59  35   5.02   1.99   0.12   0.99  enrich     0.0172     raw*
+  *30x/VIR           9  56  35   4.77   1.89   0.11   0.92  enrich     0.0341     raw*
+  CYP/VIR            8  49  35   4.17   1.92   0.10   0.94  enrich     0.0425     raw*
+  VIR/VIN            6  35  33   2.81   2.14   0.10   1.09  enrich     0.0497     raw*
+  *30x/VIN           8  56  33   4.50   1.78   0.09   0.83  enrich     0.0629       ns
+  LIVESTOCK/TELA     1  16   2   0.08  12.84   0.17   3.68  enrich     0.0764       ns
+  VIN/OLIV           3  33  14   1.12   2.67   0.09   1.42  enrich     0.0933       ns
+  GRA/CYP            4  62  49   7.39   0.54  -0.07  -0.89 deplete      0.105       ns
+  CYP/OLE            9  49  49   5.84   1.54   0.07   0.62  enrich      0.109       ns
+  VIN/LIVESTOCK      3  33  16   1.28   2.34   0.08   1.22  enrich      0.129       ns
+  *30x/LIVESTOCK     4  56  16   2.18   1.83   0.07   0.88  enrich       0.16       ns
+  CYP/OLIV           0  49  14   1.67   0.00  -0.07   -inf deplete      0.164       ns
+  VIR/LIVESTOCK      0  35  16   1.36   0.00  -0.06   -inf deplete      0.234       ns
+  GRA/VIR            7  62  35   5.28   1.33   0.04   0.41  enrich      0.263       ns
+  GRA/HIDE           0  62   8   1.21   0.00  -0.06   -inf deplete      0.267       ns
+  FIG/HIDE           0  59   8   1.15   0.00  -0.06   -inf deplete      0.286       ns
+  OLE/LIVESTOCK      3  49  16   1.91   1.57   0.04   0.65  enrich      0.295       ns
+  *30x/HIDE          0  56   8   1.09   0.00  -0.06   -inf deplete      0.306       ns
+  FIG/OLIV           3  59  14   2.01   1.49   0.04   0.58  enrich      0.325       ns
+  CYP/HIDE           0  49   8   0.95   0.00  -0.05   -inf deplete      0.359       ns
+  OLE/HIDE           0  49   8   0.95   0.00  -0.05   -inf deplete      0.359       ns
+  OLE/VIR            3  49  35   4.17   0.72  -0.03  -0.48 deplete      0.377       ns
+  FIG/LIVESTOCK      3  59  16   2.30   1.31   0.03   0.39  enrich       0.41       ns
+  GRA/LIVESTOCK      3  62  16   2.41   1.24   0.02   0.31  enrich      0.444       ns
+  VIR/HIDE           0  35   8   0.68   0.00  -0.04   -inf deplete      0.488       ns
+  VIN/HIDE           0  33   8   0.64   0.00  -0.04   -inf deplete      0.509       ns
+  LIVESTOCK/OLIV     0  16  14   0.55   0.00  -0.04   -inf deplete      0.568       ns
+  CYP/LIVESTOCK      2  49  16   1.91   1.05   0.00   0.07  enrich      0.589       ns
+  VIR/OLIV           1  35  14   1.19   0.84  -0.01  -0.25 deplete      0.662       ns
+  GRA/TELA           0  62   2   0.30   0.00  -0.03   -inf deplete      0.721       ns
+  LIVESTOCK/HIDE     0  16   8   0.31   0.00  -0.03   -inf deplete      0.726       ns
+  FIG/TELA           0  59   2   0.29   0.00  -0.03   -inf deplete      0.733       ns
+  *30x/TELA          0  56   2   0.27   0.00  -0.03   -inf deplete      0.746       ns
+  OLIV/HIDE          0  14   8   0.27   0.00  -0.03   -inf deplete      0.756       ns
+  CYP/TELA           0  49   2   0.24   0.00  -0.03   -inf deplete      0.776       ns
+  OLE/TELA           0  49   2   0.24   0.00  -0.03   -inf deplete      0.776       ns
+  VIR/TELA           0  35   2   0.17   0.00  -0.02   -inf deplete      0.837       ns
+  VIN/TELA           0  33   2   0.16   0.00  -0.02   -inf deplete      0.846       ns
+  OLIV/TELA          0  14   2   0.07   0.00  -0.01   -inf deplete      0.933       ns
+  HIDE/TELA          0   8   2   0.04   0.00  -0.01   -inf deplete      0.961       ns
+
+  Pairs: 55. Holm-significant: 11 (11 enriched, 0 depleted). Raw p<0.05: 19.
+
+==============================================================================
+2b. SENSITIVITY: null universe = COMMODITY-bearing tablets only (210)
+------------------------------------------------------------------------------
+
+  Shrinking the universe to commodity-bearing tablets raises every df-based
+  expectation; pairs that remain enriched here are the robust ones.
+
+  pair             obs    exp   lift    phi          p      sig
+  GRA/CYP            4  14.47   0.28  -0.26   6.14e-05   HOLM**
+  FIG/VIN           19   9.27   2.05   0.28   9.86e-05   HOLM**
+  OLE/OLIV           9   3.27   2.76   0.26    0.00083   HOLM**
+  GRA/OLIV           9   4.13   2.18   0.20    0.00568     raw*
+  GRA/OLE           22  14.47   1.52   0.19    0.00683     raw*
+  FIG/CYP           21  13.77   1.53   0.18    0.00835     raw*
+  OLE/VIR            3   8.17   0.37  -0.16     0.0152     raw*
+  OLE/VIN           13   7.70   1.69   0.16     0.0188     raw*
+  CYP/OLIV           0   3.27   0.00  -0.15     0.0211     raw*
+  *30x/OLIV          7   3.73   1.88   0.14     0.0469     raw*
+  VIR/LIVESTOCK      0   2.67   0.00  -0.13     0.0479     raw*
+  CYP/VIN           12   7.70   1.56   0.13      0.048     raw*
+  *30x/OLE          18  13.07   1.38   0.13     0.0531       ns
+  GRA/HIDE           0   2.36   0.00  -0.13     0.0575       ns
+  FIG/HIDE           0   2.25   0.00  -0.12     0.0677       ns
+  *30x/HIDE          0   2.13   0.00  -0.12     0.0796       ns
+  CYP/HIDE           0   1.87   0.00  -0.11      0.114       ns
+  OLE/HIDE           0   1.87   0.00  -0.11      0.114       ns
+  GRA/VIR            7  10.33   0.68  -0.09      0.124       ns
+  LIVESTOCK/TELA     1   0.15   6.56   0.16      0.147       ns
+  VIR/HIDE           0   1.33   0.00  -0.09      0.226       ns
+  CYP/OLE            9  11.43   0.79  -0.06      0.231       ns
+  CYP/LIVESTOCK      2   3.73   0.54  -0.07      0.231       ns
+  VIN/HIDE           0   1.26   0.00  -0.09      0.248       ns
+  (showing top 24 by p; Holm-sig under this universe: 3)
+
+==============================================================================
+3.  NULL SANITY CHECKS  (is the independence null non-degenerate?)
+------------------------------------------------------------------------------
+
+  Observed total co-occurrence mass (sum over pairs of obs): 311
+  Closed-form expected under independence (all-tablet universe): 156.4
+  Monte-Carlo permutation mean total (N=2000 shuffles): 156.5 +/- 10.7 (sd)
+  => closed-form and Monte-Carlo agree (sanity OK). Observed total 311 is ABOVE the null expectation by +154.6 (+14.4 sd) -- the corpus is
+     MORE clustered than chance, 
+     confirming the null is NON-DEGENERATE (it predicts a definite, non-zero,
+     non-saturated mass that differs from the data).
+
+  Permutation p-values for the headline (Holm-enriched) pairs -- a second,
+  assumption-light null (shuffle each commodity's incidence vector):
+    pair             obs perm_mean  perm_sd      z   p_perm   p_hyper
+    FIG/VIN           19      4.76     1.98    7.2   0.0005  1.08e-09
+    GRA/OLE           22      7.34     2.37    6.2   0.0005  5.94e-08
+    FIG/CYP           21      7.02     2.28    6.1   0.0005  1.33e-07
+    OLE/OLIV           9      1.65     1.20    6.1   0.0005  3.04e-06
+    *30x/OLE          18      6.79     2.25    5.0   0.0005   9.4e-06
+    OLE/VIN           13      3.94     1.81    5.0   0.0005  1.99e-05
+    GRA/OLIV           9      2.10     1.31    5.3   0.0005  2.56e-05
+    CYP/VIN           12      3.97     1.80    4.5   0.0005  0.000117
+    GRA/FIG           19      8.92     2.60    3.9   0.0005  0.000243
+    FIG/OLE           16      7.04     2.38    3.8   0.0010   0.00039
+    *30x/OLIV          7      1.87     1.25    4.1   0.0010  0.000972
+  (p_perm and p_hyper should broadly agree; both are one-sided enrichment.)
+
+==============================================================================
+4.  BASKET STRUCTURE  (clustering on the significant positive-association graph)
+------------------------------------------------------------------------------
+
+  Significant edge set = Holm-significant ENRICHED pairs with phi>0 (primary
+  null). These are the defensible 'genuine basket' co-occurrences:
+           FIG -- VIN         obs=19  lift=4.01  phi=0.36  p=1.08e-09
+           GRA -- OLE         obs=22  lift=2.98  phi=0.31  p=5.94e-08
+           OLE -- OLIV        obs=9   lift=5.39  phi=0.30  p=3.04e-06
+           FIG -- CYP         obs=21  lift=2.99  phi=0.30  p=1.33e-07
+           GRA -- OLIV        obs=9   lift=4.26  phi=0.26  p=2.56e-05
+           OLE -- VIN         obs=13  lift=3.30  phi=0.25  p=1.99e-05
+          *30x -- OLE         obs=18  lift=2.70  phi=0.25  p=9.4e-06
+           CYP -- VIN         obs=12  lift=3.05  phi=0.22  p=0.000117
+          *30x -- OLIV        obs=7   lift=3.67  phi=0.20  p=0.000972
+           GRA -- FIG         obs=19  lift=2.13  phi=0.20  p=0.000243
+           FIG -- OLE         obs=16  lift=2.27  phi=0.19  p=0.00039
+
+  (a) GREEDY MODULARITY communities (Clauset-Newman-Moore, weighted by obs):
+      basket 1: {*30x, GRA, OLE, OLIV}
+      basket 2: {CYP, FIG, VIN}
+      modularity Q = 0.206  (Q>~0.3 => meaningful community split)
+
+  (b) AGGLOMERATIVE HIERARCHICAL CLUSTERING (average linkage,
+      distance = 1 - max(0,phi); over classes with df>=2 that co-occur):
+      classes in tree: GRA, FIG, *30x, CYP, OLE, VIR, VIN, LIVESTOCK, OLIV, TELA
+      merge sequence (closest first; smaller dist = stronger association):
+        merge @ d=0.636: FIG + VIN  -> {FIG, VIN}
+        merge @ d=0.694: GRA + OLE  -> {GRA, OLE}
+        merge @ d=0.719: (GRA+OLE) + OLIV  -> {GRA, OLE, OLIV}
+        merge @ d=0.739: (FIG+VIN) + CYP  -> {CYP, FIG, VIN}
+        merge @ d=0.795: ((GRA+OLE)+OLIV) + *30x  -> {*30x, GRA, OLE, OLIV}
+        merge @ d=0.833: LIVESTOCK + TELA  -> {LIVESTOCK, TELA}
+        merge @ d=0.886: (((GRA+OLE)+OLIV)+*30x) + ((FIG+VIN)+CYP)  -> {*30x, CYP, FIG, GRA, OLE, OLIV, VIN}
+        merge @ d=0.932: ((((GRA+OLE)+OLIV)+*30x)+((FIG+VIN)+CYP)) + VIR  -> {*30x, CYP, FIG, GRA, OLE, OLIV, VIN, VIR}
+        merge @ d=0.985: (((((GRA+OLE)+OLIV)+*30x)+((FIG+VIN)+CYP))+VIR) + (LIVESTOCK+TELA)  -> {*30x, CYP, FIG, GRA, LIVESTOCK, OLE, OLIV, TELA, VIN, VIR}
+
+  CROSS-CHECK: the two methods are reported together; agreement on a
+  staple block and an aromatic block is the robust signal, the rest is thin.
+
+==============================================================================
+4c. BRIDGE NODES + THE GRA/CYP ANTI-ASSOCIATION (do NOT over-clean the split)
+------------------------------------------------------------------------------
+
+  Reference baskets (from modularity, minus FIG which we test as a bridge):
+     STAPLE   = {*30x, GRA, OLE, OLIV}
+     AROMATIC = {CYP, VIN} (+FIG under modularity)
+
+  For each commodity: # Holm-significant POSITIVE edges into each basket
+  (a clean member edges into ONE basket; a BRIDGE edges into both):
+    class        ->STAPLE  ->AROMATIC   verdict
+    GRA                 2           0   staple
+    FIG                 2           2   BRIDGE (both baskets)
+    *30x                2           0   staple
+    CYP                 0           1   aromatic
+    OLE                 3           1   BRIDGE (both baskets)
+    VIN                 1           1   BRIDGE (both baskets)
+    OLIV                3           0   staple
+
+  >> SELF-CORRECTION: the split is SOFT, not clean. THREE commodities bridge
+     the two baskets -- FIG (figs: GRA/OLE staple ties AND CYP/VIN aromatic
+     ties; df=59, the most promiscuous sign), OLE (oil: mostly staple but with
+     an OLE/VIN aromatic tie) and VIN (wine: ties to both OLE and CYP). The
+     only CLEAN basket members are GRA, *30x and OLIV (pure staple) and CYP
+     (pure aromatic). Consistently, the modularity Q is only ~0.21 -- BELOW
+     the ~0.3 'meaningful community' rule of thumb -- so the data support a
+     STAPLE CORE (GRA-*30x-OLIV-OLE) and an AROMATIC CORE (CYP) with figs/
+     wine/oil as shared edibles BETWEEN them, NOT two crisply separable
+     baskets. The two CORES are nonetheless real (GRA & CYP anti-associate).
+
+  GRA/CYP -- the two basket HEADS -- anti-association (universe-dependent):
+    all-tablet universe (N=411):     obs=4 exp=7.39 lift=0.54 phi=-0.07 p=0.105 (ns)
+    commodity-tablet universe (N=210): obs=4 exp=14.47 lift=0.28 phi=-0.26 p=6.14e-05 (Holm)
+  >> HONEST READING: GRA and CYP co-occur LESS than independence predicts in
+     BOTH universes (lift<1, phi<0), but the depletion is only Holm-
+     SIGNIFICANT once the universe is restricted to commodity-bearing tablets
+     (where the many commodity-free tablets no longer dilute the contrast).
+     So the grain-vs-Cyperus DIVIDE is real and directionally robust, but its
+     formal significance is universe-conditional -- state it as 'GRA and CYP
+     ledgers are largely SEPARATE populations' (R449), not as a hard
+     corpus-wide significant repulsion.
+
+==============================================================================
+5.  SITE OVERLAY  (HT bulk vs KH luxury, per R457) -- secondary to corpus-wide
+------------------------------------------------------------------------------
+
+  ---- HAGHIA TRIADA (HT): 207 tablets ----
+  commodity df: GRA=48, *30x=39, OLE=36, FIG=35, VIR=25, VIN=24, CYP=14, OLIV=12, LIVESTOCK=10, TELA=2
+  top co-occurring pairs (obs>0), by lift then obs:
+    pair             obs  dX  dY    exp   lift   p_enrich
+    LIVESTOCK/TELA     1  10   2   0.10  10.35     0.0945
+    VIN/CYP            8  24  14   1.62   4.93   1.93e-05
+    OLE/OLIV           8  36  12   2.09   3.83    0.00012
+    FIG/CYP            9  35  14   2.37   3.80   4.66e-05
+    FIG/VIN           14  35  24   4.06   3.45   7.86e-07
+    *30x/OLIV          7  39  12   2.26   3.10    0.00196
+    GRA/OLIV           8  48  12   2.78   2.88    0.00116
+    OLE/VIN           11  36  24   4.17   2.64   0.000501
+    VIN/LIVESTOCK      3  24  10   1.16   2.59     0.0953
+    *30x/OLE          17  39  36   6.78   2.51    1.3e-05
+    OLE/CYP            6  36  14   2.43   2.46     0.0192
+    GRA/OLE           20  48  36   8.35   2.40   2.85e-06
+    VIR/CYP            4  25  14   1.69   2.37     0.0719
+    OLE/FIG           14  36  35   6.09   2.30   0.000382
+
+  ---- KHANIA (KH): 104 tablets ----
+  commodity df: CYP=34, FIG=22, *30x=13, GRA=9, OLE=8, VIN=7, VIR=6, LIVESTOCK=2
+  top co-occurring pairs (obs>0), by lift then obs:
+    pair             obs  dX  dY    exp   lift   p_enrich
+    *30x/LIVESTOCK     2  13   2   0.25   8.00     0.0146
+    FIG/VIN            5  22   7   1.48   3.38    0.00441
+    FIG/VIR            4  22   6   1.27   3.15     0.0175
+    VIN/VIR            1   7   6   0.40   2.48      0.349
+    FIG/GRA            4  22   9   1.90   2.10      0.092
+    CYP/VIR            4  34   6   1.96   2.04     0.0875
+    GRA/VIR            1   9   6   0.52   1.93      0.427
+    CYP/*30x           8  34  13   4.25   1.88     0.0225
+    OLE/VIN            1   8   7   0.54   1.86      0.439
+    CYP/VIN            4  34   7   2.29   1.75      0.156
+    CYP/FIG           12  34  22   7.19   1.67     0.0152
+    GRA/VIN            1   9   7   0.61   1.65       0.48
+    CYP/LIVESTOCK      1  34   2   0.65   1.53      0.549
+    GRA/OLE            1   9   8   0.69   1.44      0.528
+
+  INTERPRETATION (hedged): the site-conditioned baskets should echo R457 --
+  HT carrying the bulk grain/oil/dry-commodity associations, KH the
+  CYP-aromatic + textile/personnel associations. With KH's small tablet N,
+  KH pair counts are tiny; read directionally only.
+
+==============================================================================
+6.  ARTIFACT WATCH  (self-correction)
+------------------------------------------------------------------------------
+
+  Largest tablets by #distinct commodity classes (could a single big ledger
+  dominate? -- mitigated by one-vote-per-tablet SET membership):
+    HT28a     HT    classes=6  {*30x, FIG, GRA, OLE, VIN, VIR}
+    HT91      HT    classes=6  {*30x, FIG, GRA, OLE, OLIV, VIN}
+    HT100     HT    classes=6  {*30x, CYP, FIG, OLE, VIN, VIR}
+    HT27a     HT    classes=5  {*30x, CYP, FIG, VIN, VIR}
+    HT30      HT    classes=5  {CYP, FIG, LIVESTOCK, OLE, VIN}
+    HT44a     HT    classes=5  {FIG, GRA, OLE, OLIV, VIN}
+    HT89      HT    classes=5  {*30x, CYP, FIG, VIN, VIR}
+    HT114a    HT    classes=5  {FIG, GRA, LIVESTOCK, OLE, VIN}
+
+  Largest tablets by #commodity TOKENS (repetition does NOT inflate the
+  binary matrix, but listed for transparency):
+    HT116a    HT    commodity-tokens=14  classes=4
+    TY3a      TY    commodity-tokens=14  classes=2
+    HT28a     HT    commodity-tokens=13  classes=6
+    HT14      HT    commodity-tokens=10  classes=4
+    HT30      HT    commodity-tokens=10  classes=5
+    HT100     HT    commodity-tokens=10  classes=6
+
+  Checks performed and passed:
+   - logogram/numeral confusion: AVOIDED by positive whitelist (R464 lesson).
+   - variant conflation: subtypes rolled to base; VINb added; *301/*309
+     excluded from *30x; ambiguous compounds dropped (counts logged above).
+   - single-tablet domination: binary one-vote-per-tablet membership.
+   - null degeneracy: closed-form == Monte-Carlo; null != observed (Sec 3).
+
+==============================================================================
+7.  BOTTOM LINE
+------------------------------------------------------------------------------
+
+Over the 411-tablet Linear A corpus (support Tablet+Lames;
+roundels/nodules/sealings excluded), 210 tablets carry at least one
+commodity logogram and 320 of all tablets are commodity-free or
+single-commodity, so the commodity-by-commodity co-occurrence space is
+intrinsically SPARSE. Building the binary (one-vote-per-tablet)
+co-occurrence matrix over 11 rolled-up commodity classes and testing every
+pair against an INDEPENDENCE null (hypergeometric, given each commodity's
+document frequency; Holm-corrected; cross-validated by a 2000-shuffle
+permutation null that agrees with the closed-form and confirms the null is
+non-degenerate) yields a SMALL set of genuinely over-represented pairings
+rather than a densely connected economic web. The robust baskets are: (i) a
+BULK-STAPLE / AGRICULTURAL basket built on GRA-OLE-*30x-OLIV (grain, oil,
+the *304-8 dry commodity, olives) -- the same grain-and-oil machine
+R445/R448/R449 found, here the densest positive-association block; and (ii)
+an AROMATIC/SPECIALTY basket built on CYP-VIN with FIG attached (Cyperus,
+wine, figs, personnel) -- the R457 luxury register. The split is SOFT, not
+clean: THREE edibles BRIDGE the two baskets -- FIG (figs; df=59, the most
+promiscuous sign, with Holm-significant ties to GRA/OLE AND to CYP/VIN), OLE
+(oil) and VIN (wine) -- so the only CLEAN members are GRA/*30x/OLIV (staple)
+and CYP (aromatic), and the modularity Q is only ~0.21, BELOW the ~0.3
+meaningful-community rule of thumb. The defensible picture is a STAPLE CORE
+(GRA-*30x-OLIV-OLE) and an AROMATIC CORE (CYP) with figs/wine/oil as shared
+edibles BETWEEN them, not two crisply separable baskets. GRA and CYP, the
+two core heads, are LARGELY SEPARATE populations (R449): they co-occur LESS
+than independence predicts in both universes (lift~0.3-0.5, phi<0), but this
+depletion is only Holm-SIGNIFICANT once the universe is restricted to
+commodity-bearing tablets -- a universe-conditional anti-association, best
+stated as a genuine grain-vs-Cyperus divide rather than a hard corpus-wide
+repulsion. LIVESTOCK, HIDE and TELA (animals, hides, cloth) are too sparse
+and too segregated to form a statistically supported animal/textile basket
+on tablets -- a disciplined NULL result: the corpus does NOT show a rich
+many-commodity basket structure, only a soft staple-vs-aromatic split plus
+an anti-correlated core divide. Greedy modularity and average-linkage
+hierarchical clustering AGREE on the staple/aromatic split but with weak
+separation (modularity Q=0.21, below ~0.3). SITE OVERLAY reproduces R457: HT
+carries the bulk grain/oil/*30x associations; KH's (small) tablet set is
+dominated by CYP-FIG-VIR aromatic/personnel co-occurrences -- the basket
+geography is real but the KH counts are tiny and read directionally only.
+CONCLUSION: Linear A tablet bookkeeping is organised around TWO commodity
+cores -- a grain-oil staple core and a Cyperus aromatic/specialty core,
+whose heads (GRA, CYP) anti-associate -- linked by a few shared edibles
+(figs, wine, oil) rather than partitioned into crisp baskets, with the
+remaining commodities (livestock, hides, cloth) too sparse to cluster; a
+robust but appropriately HEDGED DESCRIPTIVE / administrative-structure
+finding (no phonetic or affiliation claim).
+
+==============================================================================
+END OF R470 REPORT
+==============================================================================
