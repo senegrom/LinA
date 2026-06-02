@@ -1,0 +1,392 @@
+==============================================================================
+R483 -- RE-ATTACK ON THE RESIDUAL TIER-3 OPAQUE LEXICAL SLOTS
+        with the assembled-system context (R464/R476/R477/R478)
+==============================================================================
+
+  R446 emitted an 18-type FULLY-OPAQUE lexical target list; R452 deep-dived 14
+  and function-classified 6 to TIER-2, leaving ~8 TIER-3. R483 re-attacks the
+  residue with the system map built since R452: the whole-corpus
+  document-GENRE typology (R476), the rigid admin entry-line TEMPLATE
+  PN<CLF<COM<NUM (R478), the chancery closed-class OPERATORS (R477), and both
+  characterized SEALING subsystems (R464/R467). CEILING (R350/R441):
+  FUNCTION-recovery ONLY -- which GENRE, which entry SLOT, what co-text -- NO
+  phonetic reading, NO external parallel. A disciplined NULL ('persists; here
+  is the precise obstacle') is a full result.
+
+  DISCIPLINE (post-audit). ROBUST DESCRIPTIVE layer, separate from the
+  ~16%-posterior affiliation inference. N is reported as DISTINCT DOCUMENTS
+  (not occurrences); small-N is hard-hedged. Two artifacts are SELF-CORRECTED
+  in-line: (i) R446's '3x' counts are OCCURRENCES -- four targets are on only
+  2 documents; (ii) R478's tok_type mis-tags PA3-NI-NA as a commodity because
+  'NI' is a commodity sign-name (the R476 commodity-vs-name bug) -- PA3-NI-NA
+  is a curated R332 personal name and is overridden to PN. The R464 numeral
+  guard is applied throughout.
+
+Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json  (1721 dict records)
+
+==============================================================================
+0.  RE-DERIVED OPAQUE SET  (fresh; doc-freq, R464-guarded) + DISPOSITION
+------------------------------------------------------------------------------
+  Re-derivation rule (independent of R446): a candidate is a RECURRING (>=2
+  docs) MULTI-sign syllabic-ish token that is NOT a numeral, NOT a
+  '+'-ligature/'*'-only logogram, and NOT purely structural. We then tag
+  R446's 18-type UNCLASSIFIED-LEXICAL set with its CURRENT disposition:
+  securely role-classified earlier (R452 TIER-2 / R435 count-unit), or still
+  UNRESOLVED (the R483 residue).
+
+  token          docs  occ  disposition           sites
+  ----------------------------------------------------------------------
+  I-RA2             8    8  R452 TIER-2 (role)    Hag:8
+  SI-KA             6    6  >> R483 RESIDUE       Hag:6
+  QA-*310-I         4    4  R435 count-unit (excl.)Hag:4
+  A-SE              4    4  >> R483 RESIDUE       Hag:3,Zak:1
+  JA-SA             4    4  >> R483 RESIDUE       Iou:1,Mal:1,Pha:1,Sam:1
+  TE-TU             3    3  R452 TIER-2 (role)    Hag:3
+  PA-DE             3    3  R452 TIER-2 (role)    Hag:3
+  *324-DI-RA        3    3  R452 TIER-2 (role)    Hag:3
+  RE-ZA             3    3  >> R483 RESIDUE       Hag:2,Kha:1
+  A-RA              3    3  >> R483 RESIDUE       Hag:1,Kha:1,Ark:1
+  TE-RI             3    3  >> R483 RESIDUE       Hag:1,Pha:1,Ark:1
+  A-MA              3    3  >> R483 RESIDUE       Mal:1,Zak:1,Hag:1
+  SI-PI-KI          3    3  R452 TIER-2 (role)    Zak:3
+  DU-RE-ZA-SE       3    3  >> R483 RESIDUE       Zak:3
+  PA3-NI-NA         2    3  >> R483 RESIDUE       Hag:2
+  U-*325-ZA         2    3  R452 TIER-2 (role)    Hag:2
+  U-*34-SI          2    3  >> R483 RESIDUE       Hag:2
+  A-RI              2    3  >> R483 RESIDUE       Hag:1,Pha:1
+
+  RESIDUE assembled for R483 (11):
+     R452 TIER-3 persisters (8) : A-SE, JA-SA, U-*34-SI, PA3-NI-NA, TE-RI, RE-ZA, A-RA, A-RI
+     R452-OMITTED opaque    (2) : A-MA, DU-RE-ZA-SE (recurring & opaque, but not in R452's 14)
+     never deep-dived       (1) : SI-KA (R446-opaque; R477 flagged it a sealing-nodule tag)
+
+  SELF-CORRECTION on N (the R464-discipline note applied to attestation
+  counts): R446 ranked by OCCURRENCES. Re-counted by DISTINCT DOCUMENTS,
+  PA3-NI-NA (HT93a x2 + HT6b -> 2 docs), U-*34-SI (HT140 x2 + HT15 -> 2 docs),
+  A-RI (PH6 x2 + HT141 -> 2 docs) and U-*325-ZA (HT10a x2 -> 2 docs) each sit
+  on only 2 documents. A token repeated WITHIN one tablet is one
+  administrative act, not independent evidence; these are small-N (TOO-FEW)
+  regardless of other cues.
+
+==============================================================================
+1.  PER-TOKEN RE-ATTACK  (genre / slot / co-text -> verdict)
+------------------------------------------------------------------------------
+
+==============================================================================
+TOKEN: A-SE    (4 docs / 4 occ)    PN-shaped, off-limits-phonetic
+==============================================================================
+  [HT81] Haghia Triada/Tablet  genre=UNCLASSIFIABLE
+      slot-seq=PN-OTH-NUM  self=PN  numeral-adj=False  follows-with=OTH
+      line: A-SE:PN MI+JA+RU:OTH ≈ ¹⁄₆:NUM
+  [HT93a] Haghia Triada/Tablet  genre=NAMED_ALLOC
+      slot-seq=PN-COM-NUM-NUM  self=PN  numeral-adj=False  follows-with=COM
+      doc-chancery=['SA-RA2']
+      line: A-SE:PN I-GRA+PA:COM 26:NUM ³⁄₄:NUM
+  [HT132] Haghia Triada/Tablet  genre=NAMED_ALLOC
+      slot-seq=PN-CLF-NUM  self=PN  numeral-adj=False  follows-with=CLF
+      line: A-SE:PN *904:CLF 5:NUM
+  [ZAZb3] Zakros/Stone vess  genre=LIBATION
+      slot-seq=PN-PN-PN  self=PN  numeral-adj=False
+      doc-libation=['A-SA-MU-NE', 'A-TA-I-*301-DE-KA', 'DI-DI-KA-SE']
+      line: DI-DI-KA-SE:PN A-SA-MU-NE:PN A-SE:PN
+  R476 genres : {'UNCLASSIFIABLE': 1, 'NAMED_ALLOC': 2, 'LIBATION': 1}
+  R478 head   : self-slot Counter({'PN': 4}); numeral-adjacent 0/4
+  >>> VERDICT
+      TIER     : TIER-3-PERSISTS
+      ROLE     : REGISTER-SPREAD (admin head AND cult-formula companion)
+      OBSTACLE : REGISTER-SPREAD, SLOT-AMBIG
+                 - REGISTER-SPREAD: attested across incompatible REGISTERS (admin ledger AND cult/libation), so no single function holds
+                 - SLOT-AMBIG: entry-HEAD slot but PN-vs-COMMODITY tie unbroken (name-shaped head, no logogram/formula to decide; R477 crux + R478 hoisting)
+      EVIDENCE : 4 docs / 4 occ; genres={'UNCLASSIFIABLE': 1, 'NAMED_ALLOC': 2, 'LIBATION': 1}; quant 0/4; admin 2, cult 1, seal 0
+
+==============================================================================
+TOKEN: JA-SA    (4 docs / 4 occ)    PN-shaped, off-limits-phonetic
+==============================================================================
+  [IOZa12] Iouktas/Stone vess  genre=LIBATION
+      slot-seq=PN  self=PN  numeral-adj=False
+      doc-libation=['SA-RA-ME']
+      line: JA-SA:PN
+  [MAZb8] Malia/Clay vesse  genre=LIBATION
+      slot-seq=PN  self=PN  numeral-adj=False
+      line: JA-SA:PN
+  [PH16b] Phaistos/Lames (sho  genre=UNCLASSIFIABLE
+      slot-seq=PN  self=PN  numeral-adj=False
+      line: JA-SA:PN
+  [SAMWa1] Samothrace/Nodule  genre=SEAL_WHO
+      slot-seq=PN-PN-OTH-NUM-NUM  self=PN  numeral-adj=False  follows-with=PN
+      line: JA-SA:PN SA-RA:PN TE:OTH 10:NUM ¹⁄₁₆:NUM
+  R476 genres : {'LIBATION': 2, 'UNCLASSIFIABLE': 1, 'SEAL_WHO': 1}
+  R478 head   : self-slot Counter({'PN': 4}); numeral-adjacent 0/4
+  >>> VERDICT
+      TIER     : TIER-3-PERSISTS
+      ROLE     : CULT-REGISTER term (libation context)
+      OBSTACLE : SLOT-AMBIG
+                 - SLOT-AMBIG: entry-HEAD slot but PN-vs-COMMODITY tie unbroken (name-shaped head, no logogram/formula to decide; R477 crux + R478 hoisting)
+      EVIDENCE : 4 docs / 4 occ; genres={'LIBATION': 2, 'UNCLASSIFIABLE': 1, 'SEAL_WHO': 1}; quant 0/4; admin 0, cult 2, seal 1
+
+==============================================================================
+TOKEN: U-*34-SI    (2 docs / 3 occ)    PN-shaped, off-limits-phonetic
+==============================================================================
+  [HT15] Haghia Triada/Tablet  genre=MIXED/ARREARS+LEDGER
+      slot-seq=OTH-COM  self=OTH  numeral-adj=False  follows-with=COM
+      doc-chancery=['KI-RO']
+      line: U-*34-SI:OTH GRA:COM
+  [HT140] Haghia Triada/Tablet  genre=NAMED_ALLOC
+      slot-seq=OTH  self=OTH  numeral-adj=False
+      line: U-*34-SI:OTH
+  [HT140] Haghia Triada/Tablet  genre=NAMED_ALLOC
+      slot-seq=OTH  self=OTH  numeral-adj=False
+      line: U-*34-SI:OTH
+  R476 genres : {'MIXED': 1, 'NAMED_ALLOC': 2}
+  R478 head   : self-slot Counter({'OTH': 3}); numeral-adjacent 0/3
+  >>> VERDICT
+      TIER     : TIER-3-PERSISTS
+      ROLE     : ENTRY/SECTION HEAD (PN-or-section-header; tie open)
+      OBSTACLE : TOO-FEW, SLOT-AMBIG, NO-NUM-ADJ
+                 - TOO-FEW: attested on <3 distinct DOCUMENTS (small-N; R446's count was OCCURRENCES, not documents)
+                 - SLOT-AMBIG: entry-HEAD slot but PN-vs-COMMODITY tie unbroken (name-shaped head, no logogram/formula to decide; R477 crux + R478 hoisting)
+                 - NO-NUM-ADJ: never numeral-adjacent and not in a sealing/total/formula slot -> neither a counted entry nor a placed operator
+      EVIDENCE : 2 docs / 3 occ; genres={'MIXED': 1, 'NAMED_ALLOC': 2}; quant 0/3; admin 3, cult 0, seal 0
+
+==============================================================================
+TOKEN: PA3-NI-NA    (2 docs / 3 occ)    PN-shaped, off-limits-phonetic
+==============================================================================
+  [HT6b] Haghia Triada/Tablet  genre=LEDGER
+      slot-seq=PN-NUM-NUM  self=PN(corrected from COM)  numeral-adj=True
+      line: PA₃-NI-NA:PN(corrected from COM) 17:NUM ¹⁄₂:NUM
+  [HT93a] Haghia Triada/Tablet  genre=NAMED_ALLOC
+      slot-seq=PN-COM-OTH-NUM  self=PN(corrected from COM)  numeral-adj=False  follows-with=COM
+      doc-chancery=['SA-RA2']
+      line: PA₃-NI-NA:PN(corrected from COM) GRA-PA₃:COM RE+SE:OTH 12:NUM
+  [HT93a] Haghia Triada/Tablet  genre=NAMED_ALLOC
+      slot-seq=PN  self=PN(corrected from COM)  numeral-adj=False
+      doc-chancery=['SA-RA2']
+      line: PA₃-NI-NA:PN(corrected from COM)
+  R476 genres : {'LEDGER': 1, 'NAMED_ALLOC': 2}
+  R478 head   : self-slot Counter({'PN(corrected from COM)': 3}); numeral-adjacent 1/3
+  >>> VERDICT
+      TIER     : TIER-3-PERSISTS
+      ROLE     : quantified ENTRY-HEAD (PN-or-commodity; tie open)
+      OBSTACLE : TOO-FEW, SLOT-AMBIG
+                 - TOO-FEW: attested on <3 distinct DOCUMENTS (small-N; R446's count was OCCURRENCES, not documents)
+                 - SLOT-AMBIG: entry-HEAD slot but PN-vs-COMMODITY tie unbroken (name-shaped head, no logogram/formula to decide; R477 crux + R478 hoisting)
+      EVIDENCE : 2 docs / 3 occ; genres={'LEDGER': 1, 'NAMED_ALLOC': 2}; quant 1/3; admin 3, cult 0, seal 0
+
+==============================================================================
+TOKEN: TE-RI    (3 docs / 3 occ)    PN-shaped, off-limits-phonetic
+==============================================================================
+  [HT91] Haghia Triada/Tablet  genre=NAMED_ALLOC
+      slot-seq=PN-COM-NUM  self=PN  numeral-adj=False  follows-with=COM
+      line: TE-RI:PN OLE+MI:COM ≈ ¹⁄₆:NUM
+  [PH(?)31b] Phaistos/Tablet  genre=NAMED_ALLOC
+      slot-seq=PN-OTH  self=PN  numeral-adj=False  follows-with=OTH
+      line: TE-RI:PN *21M:OTH
+  [ARKH6] Arkhalkhori/Tablet  genre=UNCLASSIFIABLE
+      slot-seq=PN  self=PN  numeral-adj=False
+      line: TE-RI:PN
+  R476 genres : {'NAMED_ALLOC': 2, 'UNCLASSIFIABLE': 1}
+  R478 head   : self-slot Counter({'PN': 3}); numeral-adjacent 0/3
+  >>> VERDICT
+      TIER     : TIER-3-PERSISTS
+      ROLE     : ENTRY/SECTION HEAD (PN-or-section-header; tie open)
+      OBSTACLE : SLOT-AMBIG, NO-NUM-ADJ
+                 - SLOT-AMBIG: entry-HEAD slot but PN-vs-COMMODITY tie unbroken (name-shaped head, no logogram/formula to decide; R477 crux + R478 hoisting)
+                 - NO-NUM-ADJ: never numeral-adjacent and not in a sealing/total/formula slot -> neither a counted entry nor a placed operator
+      EVIDENCE : 3 docs / 3 occ; genres={'NAMED_ALLOC': 2, 'UNCLASSIFIABLE': 1}; quant 0/3; admin 2, cult 0, seal 0
+
+==============================================================================
+TOKEN: RE-ZA    (3 docs / 3 occ)    PN-shaped, off-limits-phonetic
+==============================================================================
+  [HT13] Haghia Triada/Tablet  genre=NAMED_ALLOC
+      slot-seq=PN-NUM-NUM  self=PN  numeral-adj=True
+      doc-chancery=['KU-RO']
+      line: RE-ZA:PN 5:NUM ¹⁄₂:NUM
+  [HT88] Haghia Triada/Tablet  genre=MIXED/ARREARS+NAMED_ALLOC
+      slot-seq=PN-NUM  self=PN  numeral-adj=True
+      doc-chancery=['A-DU', 'KI-RO', 'KU-RO']
+      line: RE-ZA:PN 6:NUM
+  [KH86] Khania/Tablet  genre=NAMED_ALLOC
+      slot-seq=PN-COM  self=PN  numeral-adj=False  follows-with=COM
+      line: RE-ZA:PN CYP:COM
+  R476 genres : {'NAMED_ALLOC': 2, 'MIXED': 1}
+  R478 head   : self-slot Counter({'PN': 3}); numeral-adjacent 2/3
+  >>> VERDICT
+      TIER     : TIER-3-PERSISTS
+      ROLE     : quantified ENTRY-HEAD (PN-or-commodity; tie open)
+      OBSTACLE : SLOT-AMBIG
+                 - SLOT-AMBIG: entry-HEAD slot but PN-vs-COMMODITY tie unbroken (name-shaped head, no logogram/formula to decide; R477 crux + R478 hoisting)
+      EVIDENCE : 3 docs / 3 occ; genres={'NAMED_ALLOC': 2, 'MIXED': 1}; quant 2/3; admin 3, cult 0, seal 0
+
+==============================================================================
+TOKEN: A-RA    (3 docs / 3 occ)    PN-shaped, off-limits-phonetic
+==============================================================================
+  [HT87] Haghia Triada/Tablet  genre=LEDGER
+      slot-seq=PN-PN-NUM  self=PN  numeral-adj=False  follows-with=PN
+      line: A-RA:PN A-TU:PN 1:NUM
+  [KH79+89] Khania/Tablet  genre=UNCLASSIFIABLE
+      slot-seq=PN-PN  self=PN  numeral-adj=False
+      line: PA-TA:PN A-RA:PN
+  [ARKH1a] Arkhalkhori/Tablet  genre=LEDGER
+      slot-seq=PN  self=PN  numeral-adj=False
+      line: A-RA:PN
+  R476 genres : {'LEDGER': 2, 'UNCLASSIFIABLE': 1}
+  R478 head   : self-slot Counter({'PN': 3}); numeral-adjacent 0/3
+  >>> VERDICT
+      TIER     : TIER-3-PERSISTS
+      ROLE     : ENTRY/SECTION HEAD (PN-or-section-header; tie open)
+      OBSTACLE : SLOT-AMBIG, NO-NUM-ADJ
+                 - SLOT-AMBIG: entry-HEAD slot but PN-vs-COMMODITY tie unbroken (name-shaped head, no logogram/formula to decide; R477 crux + R478 hoisting)
+                 - NO-NUM-ADJ: never numeral-adjacent and not in a sealing/total/formula slot -> neither a counted entry nor a placed operator
+      EVIDENCE : 3 docs / 3 occ; genres={'LEDGER': 2, 'UNCLASSIFIABLE': 1}; quant 0/3; admin 2, cult 0, seal 0
+
+==============================================================================
+TOKEN: A-RI    (2 docs / 3 occ)    PN-shaped, off-limits-phonetic
+==============================================================================
+  [HT141] Haghia Triada/Tablet  genre=LEDGER
+      slot-seq=PN  self=PN  numeral-adj=False
+      line: A-RI:PN
+  [PH6] Phaistos/Tablet  genre=UNCLASSIFIABLE
+      slot-seq=PN  self=PN  numeral-adj=False
+      line: A-RI:PN
+  [PH6] Phaistos/Tablet  genre=UNCLASSIFIABLE
+      slot-seq=PN  self=PN  numeral-adj=False
+      line: A-RI:PN
+  R476 genres : {'LEDGER': 1, 'UNCLASSIFIABLE': 2}
+  R478 head   : self-slot Counter({'PN': 3}); numeral-adjacent 0/3
+  >>> VERDICT
+      TIER     : TIER-3-PERSISTS
+      ROLE     : ENTRY/SECTION HEAD (PN-or-section-header; tie open)
+      OBSTACLE : TOO-FEW, SLOT-AMBIG, NO-NUM-ADJ
+                 - TOO-FEW: attested on <3 distinct DOCUMENTS (small-N; R446's count was OCCURRENCES, not documents)
+                 - SLOT-AMBIG: entry-HEAD slot but PN-vs-COMMODITY tie unbroken (name-shaped head, no logogram/formula to decide; R477 crux + R478 hoisting)
+                 - NO-NUM-ADJ: never numeral-adjacent and not in a sealing/total/formula slot -> neither a counted entry nor a placed operator
+      EVIDENCE : 2 docs / 3 occ; genres={'LEDGER': 1, 'UNCLASSIFIABLE': 2}; quant 0/3; admin 1, cult 0, seal 0
+
+==============================================================================
+TOKEN: A-MA    (3 docs / 3 occ)    PN-shaped, off-limits-phonetic
+==============================================================================
+  [MA1b] Malia/3-sided ba  genre=UNCLASSIFIABLE
+      slot-seq=PN-CLF  self=PN  numeral-adj=False  follows-with=CLF
+      line: A-MA:PN *47:CLF
+  [ZA7b] Zakros/Stone vess  genre=LIBATION
+      slot-seq=PN  self=PN  numeral-adj=False
+      line: A-MA:PN
+  [HSZg1] Haghios Stehanos/Stone obje  genre=LIBATION
+      slot-seq=PN  self=PN  numeral-adj=False
+      line: A-MA:PN
+  R476 genres : {'UNCLASSIFIABLE': 1, 'LIBATION': 2}
+  R478 head   : self-slot Counter({'PN': 3}); numeral-adjacent 0/3
+  >>> VERDICT
+      TIER     : TIER-3-PERSISTS
+      ROLE     : CULT-REGISTER term (libation context)
+      OBSTACLE : SLOT-AMBIG
+                 - SLOT-AMBIG: entry-HEAD slot but PN-vs-COMMODITY tie unbroken (name-shaped head, no logogram/formula to decide; R477 crux + R478 hoisting)
+      EVIDENCE : 3 docs / 3 occ; genres={'UNCLASSIFIABLE': 1, 'LIBATION': 2}; quant 0/3; admin 0, cult 2, seal 0
+
+==============================================================================
+TOKEN: DU-RE-ZA-SE    (3 docs / 3 occ)    PN-shaped, off-limits-phonetic
+==============================================================================
+  [ZA10a] Zakros/Stone vess  genre=LIBATION
+      slot-seq=PN-NUM  self=PN  numeral-adj=True
+      line: DU-RE-ZA-SE:PN 2:NUM
+  [ZA10b] Zakros/Stone vess  genre=LIBATION
+      slot-seq=PN-OTH-NUM  self=PN  numeral-adj=False  follows-with=OTH
+      line: DU-RE-ZA-SE:PN *131B:OTH 5:NUM
+  [ZA20] Zakros/Stone vess  genre=LIBATION
+      slot-seq=PN-OTH  self=PN  numeral-adj=False  follows-with=OTH
+      line: DU-RE-ZA-SE:PN MI:OTH
+  R476 genres : {'LIBATION': 3}
+  R478 head   : self-slot Counter({'PN': 3}); numeral-adjacent 1/3
+  >>> VERDICT
+      TIER     : TIER-3-PERSISTS
+      ROLE     : CULT-REGISTER term (libation context)
+      OBSTACLE : SLOT-AMBIG
+                 - SLOT-AMBIG: entry-HEAD slot but PN-vs-COMMODITY tie unbroken (name-shaped head, no logogram/formula to decide; R477 crux + R478 hoisting)
+      EVIDENCE : 3 docs / 3 occ; genres={'LIBATION': 3}; quant 1/3; admin 0, cult 3, seal 0
+
+==============================================================================
+TOKEN: SI-KA    (6 docs / 6 occ)    PN-shaped, off-limits-phonetic
+==============================================================================
+  [HTWa1014] Haghia Triada/Nodule  genre=SEAL_WHO
+      slot-seq=OTH  self=OTH  numeral-adj=False
+      line: SI-KA:OTH
+  [HTWa1015] Haghia Triada/Nodule  genre=SEAL_WHO
+      slot-seq=OTH  self=OTH  numeral-adj=False
+      line: SI-KA:OTH
+  [HTWa1016] Haghia Triada/Nodule  genre=SEAL_WHO
+      slot-seq=OTH  self=OTH  numeral-adj=False
+      line: SI-KA:OTH
+  [HTWa1017] Haghia Triada/Nodule  genre=SEAL_WHO
+      slot-seq=OTH  self=OTH  numeral-adj=False
+      line: SI-KA:OTH
+  [HTWa1018] Haghia Triada/Nodule  genre=SEAL_WHO
+      slot-seq=OTH  self=OTH  numeral-adj=False
+      line: SI-KA:OTH
+  [HTWa1028] Haghia Triada/Nodule  genre=SEAL_WHO
+      slot-seq=OTH  self=OTH  numeral-adj=False
+      line: SI-KA:OTH
+  R476 genres : {'SEAL_WHO': 6}
+  R478 head   : self-slot Counter({'OTH': 6}); numeral-adjacent 0/6
+  >>> VERDICT
+      TIER     : TIER-2
+      ROLE     : SEAL-TAG / WHO-identity (R464/R476)
+      EVIDENCE : 6/6 SOLE single-tag HT-Wa NODULES (R476 genre=SEAL_WHO), a per-identity sealing series exactly like I-RA2 -- the WHO/identity subsystem, not a ledger lexeme
+
+==============================================================================
+2.  SUMMARY -- VERDICT TABLE
+==============================================================================
+  token         docs  tier              role/obstacle
+  ------------------------------------------------------------------------
+  A-SE             4  TIER-3-PERSISTS   REGISTER-SPREAD (admin head AND cult-formula c
+  JA-SA            4  TIER-3-PERSISTS   CULT-REGISTER term (libation context)  [SLOT-A
+  U-*34-SI         2  TIER-3-PERSISTS   ENTRY/SECTION HEAD (PN-or-section-header; tie 
+  PA3-NI-NA        2  TIER-3-PERSISTS   quantified ENTRY-HEAD (PN-or-commodity; tie op
+  TE-RI            3  TIER-3-PERSISTS   ENTRY/SECTION HEAD (PN-or-section-header; tie 
+  RE-ZA            3  TIER-3-PERSISTS   quantified ENTRY-HEAD (PN-or-commodity; tie op
+  A-RA             3  TIER-3-PERSISTS   ENTRY/SECTION HEAD (PN-or-section-header; tie 
+  A-RI             2  TIER-3-PERSISTS   ENTRY/SECTION HEAD (PN-or-section-header; tie 
+  A-MA             3  TIER-3-PERSISTS   CULT-REGISTER term (libation context)  [SLOT-A
+  DU-RE-ZA-SE      3  TIER-3-PERSISTS   CULT-REGISTER term (libation context)  [SLOT-A
+  SI-KA            6  TIER-2            SEAL-TAG / WHO-identity (R464/R476)
+
+  RECLASSIFIED to TIER-2 (function recovered) : 1/11
+  TIER-3 PERSISTS                             : 10/11
+
+  Obstacle distribution (TIER-3 persisters):
+     SLOT-AMBIG       10   entry-HEAD slot but PN-vs-COMMODITY tie unbroken (name-shaped head, no logogram/formula to decide; R477 crux + R478 hoisting)
+     NO-NUM-ADJ        4   never numeral-adjacent and not in a sealing/total/formula slot -> neither a counted entry nor a placed operator
+     TOO-FEW           3   attested on <3 distinct DOCUMENTS (small-N; R446's count was OCCURRENCES, not documents)
+     REGISTER-SPREAD   1   attested across incompatible REGISTERS (admin ledger AND cult/libation), so no single function holds
+
+==============================================================================
+3.  BOTTOM LINE
+==============================================================================
+
+  Re-attacking the 11 residual opaque slots with the assembled system map
+  reclassifies 1 to TIER-2 and leaves 10 TIER-3. The single clean WIN is
+  SI-KA: the new SEALING typology (R464/R476) shows SI-KA is 6/6 SOLE
+  single-tag HT-Wa NODULES (genre SEAL_WHO), a per-identity sealing series
+  exactly parallel to I-RA2 -- so it leaves the lexical frontier entirely and
+  joins the WHO/identity subsystem (a function R446 could not see without the
+  sealing tool). The remaining slots PERSIST, and the new tools now name the
+  obstacle PRECISELY rather than just 'ambiguous': (a) SLOT-AMBIGUITY is the
+  dominant blocker -- R478 confirms these tokens sit in the entry-HEAD slot
+  and several are numeral-adjacent counted entries (RE-ZA, DU-RE-ZA-SE,
+  PA3-NI-NA), but R477's crux (operators and names share the AB-syllabic
+  shape) plus R478's commodity header-HOISTING mean a name-shaped quantified
+  head is equally a contributor PERSONAL NAME or a hoisted COMMODITY, with no
+  logogram or formula on the line to break the tie; (b) REGISTER-SPREAD blocks
+  A-SE and JA-SA -- R476 puts A-SE in HT NAMED_ALLOC ledgers AND in the Zakros
+  ZAZb3 LIBATION formula, and JA-SA across LIBATION vessels, a SEAL_WHO nodule
+  and a Lames, so no one function holds; (c) TOO-FEW (only 2 distinct
+  documents) independently caps PA3-NI-NA, U-*34-SI and A-RI once R446's
+  occurrence-count is corrected to a document-count. Net: the system map MOVED
+  one slot off the list and SHARPENED the diagnosis for the rest, but
+  recovered NO new phonetic value -- consistent with R350/R441's ceiling. The
+  honest residual frontier is ~10 genuinely unresolved slots, blocked not by
+  missing tools but by the structural fact that LinA writes contributor names,
+  hoisted commodities and chancery operators in the SAME name-shaped slot.
+
+==============================================================================
+END OF R483 REPORT
+==============================================================================
