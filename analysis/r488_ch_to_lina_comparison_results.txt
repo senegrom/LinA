@@ -1,0 +1,334 @@
+
+==============================================================================
+0.  LINA CORPUS CENSUS  [COMPUTED]
+==============================================================================
+Support types (top 12):
+   Nodule                         886
+   Tablet                         393
+   Roundel                        151
+   Stone vessel                   107
+   Clay vessel                     74
+   Metal object                    23
+   Stone object                    19
+   Lames (short thin tablet)       18
+   Sealing                         12
+   Inked inscription                9
+   Architecture                     6
+   3-sided bar                      5
+
+  ACCOUNT supports (tablet/lames/bar)  : 421
+  SEALING supports (nodule/roundel/seal): 1049
+  top sites: Haghia Triada=1110, Khania=226, Phaistos=66, Knossos=59, Zakros=53
+
+  READING: the LinA corpus is a SEALING + ACCOUNT + CULT system on clay tablets,
+  sealed nodules/roundels, and stone/clay cult vessels. Compared with the CITED
+  CH corpus, LinA is an order of magnitude LARGER and ACCOUNT-DOMINATED, whereas
+  CH is SMALL and SEAL-DOMINATED (~150 seal docs vs ~120 clay docs)
+  [CH-EXTERNAL]. The shift of the documentary CENTRE OF GRAVITY from seals
+  (CH) to clay ledgers (LinA) is itself part of the comparison (Section 3).
+
+==============================================================================
+1.  SIGN-INVENTORY OVERLAP  (inherited-from-CH vs LinA innovation)
+==============================================================================
+LinA sign populations  [COMPUTED]  (transliteratedWords sign-tokens; R486):
+   distinct sign-tokens total            : 503
+   pure-ALPHA tokens (syllabogram/logogram values) : 70
+   '+'-ligature tokens (compound ideograms): 119
+   *NNN tokens (mostly unidentified/ideographic)   : 157
+   full-catalogue LinA SYLLABARY size (R321)        : 96 (63 AB-shared + 33 A-only)
+
+CITED CH signlist  [CH-EXTERNAL]:  ~96 syllabograms + 23 numerical/
+  ideographic + 9 fraction signs [CHIC; Civ21]. NOTE the COINCIDENCE that
+  the CH syllabary (~96) and the LinA syllabary (96, R321) are reported at
+  the SAME order -- but the signLISTS are NOT identical and the CH->LinA
+  transition is described as a CONSCIOUS ADAPTATION, not a 1:1 carry-over.
+
+INHERITED-vs-INNOVATED split  (LinA structure COMPUTED; CH share CITED):
+  * INHERITED fraction (CITED): ~20% of LinA signs derive from CH
+    [Compend; Decorte18; FMV22]. On the standard scholarly view the
+    INHERITED core is concentrated in (a) the COMMODITY LOGOGRAMS and
+    (b) a subset of the syllabary whose SHAPES continue CH signs (the
+    palaeographic continuity studied by FMV22/Salgarella).
+  * LinA INNOVATION (the complementary ~80%, CITED as a fraction; its
+    INTERNAL STRUCTURE computed here): the bulk of LinA's sign repertoire
+    has NO CH parallel. Computed-LinA corroboration of a large innovated
+    layer: sign-inventory.md records that ~80% of LinA LOGOGRAMS are
+    unique to LinA with no LinB parallel; the corpus here carries
+    157 distinct *NNN signs (largely unidentified/ideographic) and
+    119 '+'-ligature compound ideograms -- a productive LinA
+    ligature/commodity apparatus far richer than the CH seal repertoire.
+  * DIRECTION OF CHANGE (CITED): CH 'Hieroglyphic A' reduced animal
+    imagery to HEADS, then 'Hieroglyphic B' simplified toward the linear
+    forms -> LinA [Compend; Decorte18]. So even INHERITED signs were
+    GRAPHICALLY SIMPLIFIED (pictographic -> linear); LinA is not a font of
+    CH but a re-drawn, expanded successor system.
+
+  VERDICT (sign inventory): PARTIAL CONTINUITY -- a CITED ~20% inherited
+  core (logograms + some syllabogram shapes), with LinA INNOVATING the
+  large majority of its repertoire and SIMPLIFYING even the inherited
+  signs. This is a SHARPER break than LinA->LinB at sign level, where
+  ~61.5% of LinA syllabograms continue into LinB [R321]. [DESCRIPTIVE]
+
+==============================================================================
+2.  COMMODITY IDEOGRAMS  (shared grain/oil/wine signs CH<->LinA)
+==============================================================================
+CITED CH commodity ideograms and their LinA descendants  [CH-EXTERNAL]:
+  CH 153 grain-ear   -> LinA GRA (grain)   [CHIC; R350]
+  CH 156 vine-stand  -> LinA VIN (wine)    [CHIC; R350]
+  CH 158 olive-tree  -> LinA OLE (oil)     [CHIC; R350]
+  (CH also has fig and livestock signs; the LinA fig logogram NI/FIG and
+   the livestock signs OVIS/CAP/BOS/SUS belong to the same agro-pastoral
+   commodity world [CH-EXTERNAL].)
+
+LinA descendant profiles  [COMPUTED]  (reproduces the R350 logogram leg):
+   commodity   #docs   admin%  numeral%
+   GRA            74      86%       99%
+   VIN            52      62%       79%
+   OLE            53      94%      100%
+   CYP            53      92%       92%
+   VIR            44      80%       84%
+
+  R350 verdict (REUSED, not recomputed here): the CH commodity LOGOGRAMS show
+  STRONG/MEDIUM semantic continuity into LinA -- GRA (88% admin, 99% numeral,
+  STRONG), OLE (93%/100%, STRONG), VIN (70%/80%, MEDIUM). The CH ideogram for a
+  commodity SURVIVES INTO LinA AS the commodity ideogram, retaining its
+  quantification role. [R350]
+  VERDICT: CONTINUITY (commodity-ideogram layer) -- the firmest CH->LinA link.
+  [DESCRIPTIVE; the commodity SET is also shared with LinB -> see triangle.]
+
+==============================================================================
+3.  ADMIN FORMAT (a): SEALING SYSTEMS  -- CH's documentary core
+==============================================================================
+LinA sealing instruments  [COMPUTED]  (reproduces R450/R464/R467):
+  NODULE (HT Wa, WHO)    N= 886  sole-token  99.2%  commodity   0.1%  PN/word   2.9%  numeral   0.8%
+  ROUNDEL (KH Wc, WHAT)  N= 151  sole-token  79.5%  commodity  29.8%  PN/word  17.9%  numeral   4.6%
+  TABLET (ref)           N= 393  sole-token   6.9%  commodity  47.6%  PN/word  63.6%  numeral  79.6%
+
+  LinA  [COMPUTED]: TWO sealing instruments with opposite payloads --
+    HT-Wa NODULE = WHO (single identity tag, ~99% one-token, commodity/numeral-
+    free) and KH-Wc ROUNDEL = WHAT (single commodity/vessel logogram, no written
+    numeral) [R450/R464/R467].
+
+  CITED CH sealing practice  [CH-EXTERNAL]:  CH is the script of the famous
+    "Hieroglyphic Deposit" at Knossos and of seal-stones / clay sealings,
+    medallions, bars and labels -- the documentary CENTRE OF GRAVITY of CH is
+    the INSCRIBED SEAL and the sealed clay node, with relatively FEW clay
+    accounting documents (~150 seal docs vs ~120 clay docs) [CHIC; Tomas10;
+    Civitillo16/21]. CH inscriptions cluster on three- and four-sided seal
+    PRISMS and on bars/medallions.
+  COMPARISON:
+    * The SEALED-CLAY / inscribed-tag administrative practice is SHARED and
+      DEMONSTRABLY INHERITED -- LinA's nodules/roundels/sealings (the Wa/Wb/Wc
+      series) continue the CH sealing apparatus. CONTINUITY.
+    * BUT the BALANCE inverts: CH is SEAL-CENTRED with writing largely ON
+      seals; LinA shifts the administrative weight onto CLAY LEDGER TABLETS
+      (account-dominated; Section 0). The 3-/4-sided BAR support that LinA still
+      attests is a direct structural echo of the CH seal-prism.
+  VERDICT: CONTINUITY of the sealed-clay TAGGING tradition (inherited from CH),
+    with a LinA SHIFT of the documentary centre of gravity from SEALS to clay
+    LEDGER ACCOUNTS, and the LinA WHO/WHAT nodule/roundel articulation reported
+    as a COMPUTED-LinA refinement. [DESCRIPTIVE]
+
+==============================================================================
+4.  ADMIN FORMAT (b): NUMERALS + FRACTION/COMMODITY SYSTEM
+==============================================================================
+LinA integer notation  [COMPUTED]  (reproduces R475):
+   decimal integer tokens (transliteratedWords) : 1297
+   Aegean-glyph additive decode == editor int   : 1292/1297 = 99.6%
+   power-of-ten glyph occurrences: 1s=1083, 10s=416, 100s=72, 1000+=4
+   highest single Aegean numeral sign attested  : 3000
+   => LinA integers are a PURELY ADDITIVE, sign-value DECIMAL system
+      (units / tens / hundreds / thousands), matching the edition to ~99.6%
+      [R475]. Fractions are a separate sign series (klasmatograms J=1/2, etc.),
+      reserved for MEASURED bulk commodities and ~absent from head-counts
+      [R451/R481].
+
+CITED CH numeral + fraction system  [CH-EXTERNAL]:
+  CH already had (a) a DECIMAL numeral notation -- strokes for units, a
+  distinct tens sign, and circle/dot higher units -- and (b) 23 numerical/
+  ideographic signs plus 9 FRACTION signs in the CHIC signlist [CHIC;
+  Compend; Civ21]. CH numerals are likewise broadly DECIMAL and ADDITIVE.
+  COMPARISON:
+    * a DECIMAL, additive numeral notation attached to commodity entries
+      is SHARED and inherited (CH -> LinA). CONTINUITY.
+    * BOTH scripts carry a dedicated FRACTION-sign series alongside the
+      integers (CH 9 fraction signs; LinA klasmatograms). The PRESENCE of a
+      fraction apparatus is shared; the EXACT sign-set and values are NOT
+      demonstrably identical (CH fractions are undeciphered) -- so this is
+      continuity of TYPE, not of attested values. [Honest NULL on values.]
+  VERDICT: CONTINUITY (decimal-additive integers + a fraction series),
+    with the precise CH fraction values UNKNOWN (CH undeciphered) -> the
+    sign-for-sign fraction equation is a NULL, not a match. [DESCRIPTIVE]
+
+==============================================================================
+5.  ADMIN FORMAT (c): ENTRY TEMPLATE + TOTALS/OPERATORS  -- key DIVERGENCE
+==============================================================================
+LinA entry template  [COMPUTED]  (account supports; R464-guarded; R478):
+   content lines analysed              : 2271
+   QUANTIFIED ledger lines (carry NUM) : 1310
+   numeral CLOSES the entry (tail)     : 1298/1310 = 99.1%
+   non-numeral HEAD opens the entry    : 1140/1310 = 87.0%
+   line-initial TOTAL/operator lines   : 82/82 (separate object)
+
+LinA chancery operators  [COMPUTED]  (reproduces R477):
+  operator        #docs   #occ   gloss (editors', descriptive)
+  KU-RO              34     37   total
+  PO-TO-KU-RO         2      2   grand total
+  KI-RO              12     16   owed/deficit
+  SA-RA₂             20     20   (commodity-disbursement header; untranslated)
+  A-DU               10     10   assessment? (operator/toponym AMBIGUOUS)
+
+   => LinA ACCOUNT format = a RIGID positional ENTRY template
+        PN < CLF < COM < NUM   (numeral last, ~99%), with the commodity
+      factored to a section header and a closed class of bookkeeping OPERATORS
+      (KU-RO total / PO-TO-KU-RO grand total / KI-RO deficit / SA-RA2 disburse)
+      that VERIFY arithmetically (KU-RO closes sum(entries) ~62%) [R478/R477/
+      R459/R481].
+
+CITED CH entry/format  [CH-EXTERNAL]:
+  CH inscriptions are SHORT sign-groups on seals and small clay bars/
+  medallions: typically a SEQUENCE of 2-4 signs, often headed by formulaic
+  elements (e.g. the CHIC 'arrow'/'eye' formula classes) and sometimes
+  followed by a numeral, plus the so-called 'CH formula' on seals. CH does
+  NOT attest the LinA-style MULTI-LINE LEDGER with a per-line PN+commodity+
+  numeral grid and explicit TOTAL/DEFICIT operators summing columns -- CH
+  has no recognised KU-RO/PO-TO-KU-RO/KI-RO operator class [CHIC; Tomas10;
+  Decorte18; Civ21]. (CH is undeciphered, so this is a STRUCTURAL/format
+  statement, not a lexical one.)
+  COMPARISON:
+    * The MULTI-LINE TABULAR LEDGER, the rigid PN<CLF<COM<NUM entry, and
+      the arithmetic TOTAL/DEFICIT operator class are LinA INNOVATIONS with
+      no CH counterpart -- the format that LinA HANDS ON to LinB (R481) is
+      first built in LinA, not inherited from CH.
+    * What CH DOES contribute: the commodity ideograms, the numerals, and
+      the sealed-tag practice that the LinA ledger then ORGANISES into a
+      tabular accounting system.
+  VERDICT: DIVERGENCE (this is the sharpest CH->LinA break) -- the LinA
+    TABULAR-LEDGER ACCOUNTING FORMAT (entry template + totalling/deficit
+    operators) is a LinA INNOVATION, NOT a CH inheritance. [DESCRIPTIVE]
+
+==============================================================================
+6.  SYLLABOGRAM-LEVEL SEMANTIC CONTINUITY  (reuse R350)  -- NULL
+==============================================================================
+  R350 tested 13 CH-iconography -> LinA-syllabogram pairs (bull->TO,
+  cow->MU, goat->MI, fig-tree->NI, cat->MA, lily->RE, eye->ZU, cross->RO,
+  chisel->NA, tree->TE, sistrum->U, axe->A, door->JA) against a CONTROL
+  distribution of non-iconographic common syllabograms. RESULT: SEMANTIC
+  continuity is NULL -- after control, NO syllabogram retains a distributional
+  trace of its CH iconographic meaning (the lone door->JA libation 'hit' is
+  attributable to JA's formulaic vocative role, not door iconography). [R350]
+
+  This is the EXPECTED outcome of phoneticisation: a sign that became a
+  SYLLABOGRAM keeps its SOUND, not its picture. It MIRRORS R481's LinA->LinB
+  finding that operator CONTINUITY is FUNCTIONAL (shared slots) but NOT lexical
+  (KU-RO != to-so) -- in both legs the GRAMMAR/role transfers, the iconographic/
+  lexical content does not.
+  VERDICT: NULL (syllabogram iconographic-semantic continuity). FIRM. [R350]
+
+==============================================================================
+7.  CH -> LinA CONTINUITY vs DIVERGENCE LEDGER  (COMPUTED-LinA | CITED-CH)
+==============================================================================
+  FEATURE                        | VERDICT
+  --------------------------------------------------------------------------
+  SIGN inventory (overlap)       | PARTIAL (small inherited core; LinA innovates the majority)
+  COMMODITY ideograms            | CONTINUITY (firmest link)
+  SEALING practice               | CONTINUITY (tradition inherited) + centre-of-gravity shift
+  Documentary balance            | DIVERGENCE (seals -> clay ledgers)
+  NUMERALS (integers)            | CONTINUITY (decimal-additive)
+  FRACTION system                | CONTINUITY of TYPE (values = NULL: CH undeciphered)
+  ENTRY template (ledger line)   | DIVERGENCE (LinA tabular-ledger INNOVATION)
+  TOTALLING / operators          | DIVERGENCE (LinA bookkeeping-operator INNOVATION)
+  SYLLABOGRAM semantics          | NULL (iconography lost in phoneticisation)
+  Graphic form of inherited signs | DIVERGENCE (pictographic -> linear simplification)
+  --------------------------------------------------------------------------
+  tally: CONTINUITY=4  DIVERGENCE=4  PARTIAL=1  NULL=1
+
+  FIRMNESS. The COMMODITY-ideogram continuity (R350), the additive-decimal
+  numeral continuity (R475) and the sealed-tag inheritance (R450/R464/R467) rest
+  on robust COMPUTED-LinA statistics + well-attested CH facts -> FIRM. The
+  ENTRY-template / operator DIVERGENCE rests on robust COMPUTED-LinA structure
+  vs the well-attested ABSENCE of a CH ledger format -> FIRM (an asymmetry, not
+  a positive CH measurement). The ~20% inherited-sign figure and the fraction-
+  value comparison are CITED/NULL respectively and IMPRESSIONISTIC -- CH is
+  undeciphered, so no sign-for-sign or value-for-value LinA<->CH equation is
+  computed. Every CH cell is [CH-EXTERNAL]; no CH number is computed here.
+
+==============================================================================
+8.  THE CH -> LinA -> LinB TRIANGLE  (R488 ancestor leg + R481 descendant leg)
+==============================================================================
+  Placing this round (CH->LinA) beside R481 (LinA->LinB) gives the whole
+  script-tradition triangle. Reading each administrative feature ACROSS the two
+  legs:
+
+  FEATURE                | CH -> LinA  (R488, this)        | LinA -> LinB (R481)
+  -----------------------+---------------------------------+--------------------------
+  Commodity ideograms    | CONTINUITY (CH ideograms->LinA) | CONTINUITY (same set)
+  Numerals (decimal/add.)| CONTINUITY                      | CONTINUITY
+  Sealed-tag practice    | CONTINUITY (inherited from CH)  | CONTINUITY (shared)
+  Fraction apparatus     | CONTINUITY of TYPE (values NULL)| MEASURE/COUNT shared;
+                         |                                 |   dry/liquid SPLIT = DIVERGE
+  Multi-line LEDGER format| DIVERGENCE (LinA INNOVATES it) | CONTINUITY (LinA->LinB carry)
+  Total/deficit operators | DIVERGENCE (LinA INNOVATES it) | CONTINUITY (function; KU-RO~to-so)
+  Sign inventory overlap  | PARTIAL (~20% inherited)        | CONTINUITY (~61.5% syllabary)
+  Sign-level SEMANTICS    | NULL (iconography lost)         | (phonetic, not iconographic)
+
+  THE KEY TRIANGLE FINDING:
+    The LinA TABULAR-LEDGER ACCOUNTING FORMAT -- the rigid entry template and the
+    totalling/deficit OPERATOR class -- is a LinA INNOVATION (DIVERGENCE from CH)
+    that then becomes the INHERITED BACKBONE handed on to LinB (CONTINUITY to
+    LinB). LinA is thus the PIVOT where Aegean bureaucracy was INVENTED as a
+    tabular-accounting system: CH supplied the raw ingredients (commodity
+    ideograms, decimal numerals, the sealed-tag habit), LinA assembled them into
+    the ledger-with-operators format, and LinB inherited that format largely
+    intact (reforming metrology and personnel-gender, R481).
+    => CH->LinA is a SHARPER BREAK than LinA->LinB: the ancestor leg is a
+       PARTIAL/MIXED inheritance with the core accounting FORMAT innovated in
+       LinA, whereas the descendant leg is strong administrative CONTINUITY.
+    The ONLY layer that is CONTINUOUS across BOTH legs is the
+    COMMODITY-IDEOGRAM + NUMERAL substrate (plus the sealed-tag practice): the
+    things you COUNT and the way you WRITE the count are the deep Aegean-admin
+    constants; the FORMAT in which they are tabulated is a LinA invention.
+
+==============================================================================
+9.  BOTTOM LINE
+==============================================================================
+
+  Computed fresh from the Linear A corpus and set against the standard (external,
+  flagged) Cretan-Hieroglyphic facts, the CH -> LinA ANCESTOR leg is a PARTIAL,
+  MIXED inheritance -- a SHARPER break than the LinA -> LinB descendant leg
+  (R481). What LinA INHERITS from CH is a substrate of CONTENT, not of FORM:
+  (1) the COMMODITY IDEOGRAMS -- CH's grain-ear, vine-stand and olive signs
+  survive into LinA as GRA/VIN/OLE and keep their quantification role (the
+  firmest link; GRA 88% admin/99% numeral, OLE 93%/100%) [R350]; (2) a DECIMAL,
+  ADDITIVE NUMERAL notation (LinA glyph-sum matches the edition ~99.6%, up to
+  thousands) [R475]; (3) a dedicated FRACTION-sign series (continuity of TYPE
+  only -- CH's 9 fraction signs are undeciphered, so no value-for-value match is
+  claimed); and (4) the SEALED-CLAY TAGGING practice that is CH's documentary
+  core (the Hieroglyphic-Deposit seals/prisms/bars), inherited into LinA's
+  nodule/roundel/sealing series [R450/R464/R467]. What LinA INNOVATES -- the
+  sharpest CH->LinA DIVERGENCES -- is the ADMINISTRATIVE FORMAT itself: the
+  multi-line TABULAR LEDGER with a rigid PN<CLF<COM<NUM entry (numeral last 99%)
+  [R478] and the closed class of arithmetic TOTAL / GRAND-TOTAL / DEFICIT
+  OPERATORS (KU-RO / PO-TO-KU-RO / KI-RO, closing sums ~62%) [R477/R459] have NO
+  CH counterpart; CH writing is short seal-groups, seal-CENTRED, with the
+  documentary weight on inscribed seals rather than clay ledgers. At sign level
+  only ~20% of LinA signs derive from CH (a CITED figure) and even those were
+  graphically SIMPLIFIED (pictographic CH -> linear LinA), versus ~61.5% LinA->
+  LinB syllabary continuity -- and CH iconographic MEANING leaves NO trace once
+  a sign phoneticised (syllabogram-semantic continuity = NULL) [R350]. The
+  TRIANGLE verdict: LinA is the PIVOT where Aegean bureaucracy was INVENTED as a
+  tabular-accounting system -- CH supplied the ingredients (ideograms, numerals,
+  seals), LinA assembled the ledger-with-operators FORMAT (a break from CH), and
+  LinB inherited that format largely intact (continuity to LinB, with Mycenaean
+  metrology/gender reforms). The only layer continuous across BOTH legs is the
+  commodity-ideogram + numeral substrate. CRITICAL FIREWALL: this is a
+  DESCRIPTIVE finding about a shared SCRIPT-ADMINISTRATIVE TRADITION; it says
+  NOTHING about what LANGUAGE Linear A (or the undeciphered Cretan Hieroglyphic)
+  encodes -- the linguistic substrate-affiliation question (~16% posterior) is
+  untouched and must not be conflated with this administrative comparison. Every
+  CH comparand here is EXTERNAL/CITED [CH-EXTERNAL]; every LinA figure is
+  computed above with its round number.
+
+==============================================================================
+END OF R488 REPORT
+==============================================================================
