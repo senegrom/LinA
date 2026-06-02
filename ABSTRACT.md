@@ -56,6 +56,16 @@
 > EXHAUSTED**: granting the transfer, it re-derives this small closed set
 > of LB-attested place-names and yields ZERO new substrate words beating
 > the within-corpus null under strict philology.
+>
+> **R466 gazetteer refinement (June 2026):** SE-TO-I-JA is attested on a
+> *Prassa* stone (cult) vessel and is ethnikon-shaped (the -I-JA), so it is a
+> place-name/ethnikon but NOT a Haghia-Triada *administrative* toponym as the
+> earlier framing implied. The administratively-used places reduce to a
+> HT-centred handful — PA-I-TO (Phaistos) + U-MI-NA-SI (Amnisos), both cited
+> at HT, plus SU-KI-RI-TA (Sybrita) on a Phaistos nodule — with no reach
+> network (the cross-site citation rate ~34% is the minority but not
+> anomalous); RU-KI-TO and KO-NO-SO are re-confirmed ABSENT and KU-NI-SU is a
+> cereal, not Knossos.
 
 ## Abstract
 

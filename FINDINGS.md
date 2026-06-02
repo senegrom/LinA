@@ -1810,6 +1810,45 @@ unresolved slots; the administrative-genre map gains the named-allocation
 apparatus + the aromatic domain; inscription-structure grammar gains the
 closing formula + opener/closer asymmetry; DA- confirmed not a prefix.
 
+**Round 458-475 high-power re-analysis wave (June 2026) — 18 rounds.**
+*Diachrony/typology:* R458 — the corpus is diachronically FLAT (early
+Phaistos/Petras vs late HT/ZA/KH); the apparent commodity "drift" is small-N
++ PLACE, not time (NULL = continuity; KU-RO totaling already in MM). R463 —
+information-theoretic pass: within-word adjacent MI +0.60 bits over a
+frequency-matched shuffle null (z=+37), corroborating the isolating-leaning
+(R411)/phonotactic (R418) picture; LinB comparison NULL-by-absence.
+*Sealing systems (both sides characterized from inside, refining R450):*
+R460 upholds I-RA2 as a seal-tag PN (dedicated-hand block); R464 — the whole
+858-nodule HT Wa archive is block-structured per-tag dossiers (contiguity
+z=-69, hand-purity z=-20), but the big blocks are SINGLE-SIGN per-CATEGORY
+tags, only the multi-sign head is per-PERSON; R467 — the KH roundel is a
+one-slot WHAT-label whose quantity is OFF-text (seal impressions, not
+numerals), the split sharpest as Khania-roundel-WHAT vs HT-nodule-WHO; R473 —
+a distinct object/vessel-class module (*4NN-VS series), Unicode/GORILA-
+validated, disjoint from the R440 count-units, roundel-concentrated not
+roundel-bound. *Arithmetic/metrology (honest limits):* R459 — PO-TO-KU-RO
+nests within 1 unit (N~2), KU-RO=Sum(entries) replicates at 61.5%, KI-RO
+balance fails (structural deficit); R468 — only the J=1/2 fraction is
+arithmetically pinned, all other ~15 underdetermined; R475 — additive Aegean
+integers (99.6% glyph/editor match), a palace-scale economy (O(10^4) staples,
+~10^3 personnel) in RELATIVE units (sizes unknown). *Genre/economy:* R472 —
+recto-verso is NULL (no detail/total face split; HT122 cross-fold total
+unique); R469 — KI-RO arrears is a small HT-only subsystem (~6 forms,
+sub-list arithmetic 2/2 exact, the shortfall CYCLE a NULL); R470 — soft
+commodity baskets (staple + aromatic cores, Q=0.21, figs/wine/oil bridge);
+R471 — a shallow named-agent star of ~10 general-principal hubs (specialization
+absent), flagging A-DU/DA-RE/DA-ME/PA3-NI as likely toponyms; R474 — a ~1538
+person-unit estate-scale VIR workforce (corroborates R442; *313 per-document
+per R447; MUL absent). *Onomastics/religion/geography (corrections):* R461 —
+pan-Cretan productive affixes (A-/U-NA-/JA-SA-; broad final-E z=+6.7) with
+the narrow -(J)E a real-but-minor subset (z=+2.4), NO site-local name
+signature; R462 — the libation pericope has RIGID canonical order (C=1.0,
+p=5e-5) with optional fills, firewalled from admin; R466 — only ~3 HT-centred
+admin toponyms (reach-network NULL), and CORRECTS the anchor set: SE-TO-I-JA
+is at PRASSA on a cult vessel (ethnikon-shaped), not Haghia Triada, with
+RU-KI-TO/KO-NO-SO re-confirmed absent; R465 — logogram adjunction is
+base-specific sub-typing, not a shared quality system (no base open-productive).
+
 ---
 
-*Last updated: 2026-05-31 (Rounds 410-459; critical self-audit + high-power re-analysis + 4 discovery batches; supersedes earlier headline framing of the chain-composite, AUC, and RU-KI-TO-anchor claims; R446 corrects the R444 lexical-core denominator and flags the PN-classifier as a length-proxy; R453 corrects the R446 *324-DI-RA chancery framing)*
+*Last updated: 2026-06-02 (Rounds 410-475; critical self-audit + high-power re-analysis + 5 discovery batches; supersedes earlier headline framing of the chain-composite, AUC, and RU-KI-TO-anchor claims; R446 corrects the R444 lexical-core denominator; R453 corrects the R446 *324-DI-RA chancery framing; R466 corrects the SE-TO-I-JA anchor to a Prassa cult vessel; R461 re-seats the -(J)E signal as a minor subset of a broad final-E class)*

@@ -332,13 +332,119 @@ apparatus (assessment + distribution poles) and the third commodity domain
 complete the inscription-structure grammar; and DA- is confirmed NOT a
 prefix (isolating-leaning typology holds).
 
+## 10. R458-R475 high-power re-analysis wave (complete) — 18 rounds
+
+**Diachrony & typology (the corpus is structurally STABLE):**
+- **R458 diachronic axis:** corpus is diachronically FLAT (early Phaistos/
+  Petras vs late HT/ZA/KH). Inventory/TTR/opener/closer vocab stable once
+  rarefied; KU-RO totaling already attested in MM. The apparent commodity
+  "drift" is small-N + PLACE (site specialization), not time (HT-vs-Khania
+  chi2=148 >> early-vs-late chi2=20). Only suggestive change: ~3x rise in
+  word-divider density (partly scribal). NULL = continuity, not change.
+- **R463 information-theoretic typology:** within-word adjacent MI=1.37 bits,
+  +0.60 over a frequency-matched shuffle null (z=+37); H1(MM)=5.36/5.88;
+  entropy rate ~4.3 bits/sign; word-type Zipf ~-1.0, Heaps b~0.8.
+  Corroborates the isolating-leaning (R411) + phonotactic (R418) picture by
+  a new method. LinB comparison NULL-by-absence (no LinB sign stream in repo).
+
+**Both sealing systems now characterized from the INSIDE (refines R450):**
+- **R460 I-RA2:** UPHELD as a seal-tag PN — 100% HT-Wa-nodule-internal, 8/8
+  sole token, commodity-agnostic, a contiguous dedicated-2-hand block.
+- **R464 HT Wa archive:** the WHOLE 858-nodule series is block-structured
+  (tag-contiguity 29 runs vs null 720+-10, z=-69; hand-purity 0.155 bits vs
+  1.01, z=-20) — per-tag dossiers by dedicated hands. KEY refinement: the big
+  blocks are SINGLE-SIGN classifier tags (per-CATEGORY); only the multi-sign
+  head (DA-KA/I-RA2/SI-KA) is per-PERSON. Caveat: single findspot, so
+  contiguity = catalogue order (ancient-deposit unproven); hand-purity is
+  confound-free.
+- **R467 KH roundel WHAT-grammar:** roundel = one-slot label; CONFIRMS the
+  WHAT/WHO contrast (PN 23.8% roundel vs 3.7% nodule, h=0.63) but REFINES
+  R450 — quantity is OFF-text (rim seal impressions), not numerals (4.6%
+  roundel vs 77.1% tablet). HT Wc roundels carry PNs (75%), so the split is
+  sharpest as Khania-roundel-WHAT vs HT-nodule-WHO, not pan-Cretan.
+- **R473 object/vessel-class signs:** a distinct roundel-centred WHICH-thing
+  module (*4NN-VS series, *164, *322, O, GAL), externally validated against
+  the Unicode/GORILA ideogram block; sign-stock DISJOINT from the R440
+  count-units; roundel-CONCENTRATED but not roundel-bound (same signs head
+  counted ledger lines on HT/ZO/PH tablets). Small: 32 types, 14 attested >=2x.
+
+**Arithmetic & metrology (firmed, with honest LIMITS):**
+- **R459 two-level totals:** PO-TO-KU-RO grand-total nests to within 1 unit
+  (N~2, HT122/HT127); KU-RO=Sum(entries) replicates at 61.5% (matches R397's
+  60%); KI-RO flat balance fails 0/4 — the deficit is realised structurally.
+- **R468 fraction-value reconstruction:** the `words` field encodes each
+  fraction sign as a distinct Unicode codepoint; only J=1/2 is arithmetically
+  PINNED, U+10744=1/8 via additivity, all other ~15 signs UNDERDETERMINED
+  (published per-sign values are external/epigraphic, not LinA-arithmetic).
+- **R475 integer notation + scale:** purely additive Aegean system (99.6%
+  glyph/editor match); the surviving economy administers O(10^4) bulk staples
+  + ~10^3 personnel at palace/regional scale; round-number preference (+3.6s
+  x5, +5.5s x10). UNIT SIZES NOT KNOWN — every figure order-of-magnitude/
+  relative only.
+
+**Genre / structure / economy map filled:**
+- **R472 recto-verso:** NULL — no functional a/b detail-vs-totals split
+  (totals not on side b, perm-p~0.7); the a>b size gap is editorial
+  cataloguing; HT122's cross-fold grand total is UNIQUE; 56/71 are one list
+  continued across the fold.
+- **R469 KI-RO arrears subsystem:** 16 occ / 12 HT tablets, ~6 structural
+  forms; sub-list arrears arithmetic 2/2 EXACT, but the assessed-delivered-
+  shortfall CYCLE is a NULL; contributor==debtor only suggestive (3/17).
+- **R470 commodity-basket network:** a STAPLE core (GRA-*30x-OLIV-OLE) + an
+  AROMATIC core (CYP), but a SOFT split (modularity Q=0.21) — figs/wine/oil
+  BRIDGE the cores; GRA/CYP anti-associate; livestock/hides/cloth too sparse
+  (NULL). Site overlay reproduces HT-bulk vs KH-aromatic.
+- **R471 named-agent prosopography:** a shallow FRAGMENTED star around ~10
+  hubs (KU-PA3-NU, KA-PA...); specialization weak/absent (mixed portfolios =
+  general redistributive principals, not commodity specialists); independently
+  re-derives the R433 hub core; flags A-DU/DA-RE/DA-ME/PA3-NI as likely
+  TOPONYMS, not PNs.
+- **R474 VIR workforce:** ~1538 counted person-units / 26 docs (CORROBORATES
+  R442's figure, reconciliation-verified); estate/workshop scale; *313 labels
+  per-document not co-tiered (confirms R447); MUL absence re-confirmed; no
+  ration-per-worker link.
+
+**Onomastics, religion & geography (with CORRECTIONS):**
+- **R461 name-formation morphology:** pan-Cretan productive affixes (A-
+  z=+9.9; U-NA-/JA-SA-/A-TA-; broad word-final -E class z=+6.7) with the
+  narrow -(J)E ending a real-but-MINOR subset (z=+2.4) — a cleaner
+  within-pool re-seating of the R342/R351 final-E signal (whose chi2=81.33 is
+  a different sign-context test). NO site-local name signature (apparent
+  partitioning is a genre/commodity confound; name stock is pan-Cretan).
+- **R462 libation pericope:** RIGID canonical order (consistency C=1.0 vs
+  null 0.5, p=5e-5; A-TA-I-*301-WA-JA < toponym < deity < U-NA-KA-NA-SI <
+  I-PI-NA-MA < SI-RU-TE) with graded OPTIONAL fills; cleanly firewalled from
+  admin (0/6 formula tokens in 1474 admin supports).
+- **R466 toponym gazetteer:** only ~3 administratively-used places, HT-centred
+  (the reach-network is a NULL). CORRECTION: SE-TO-I-JA is at PRASSA on a
+  stone CULT vessel (ethnikon-shaped), NOT Haghia Triada as earlier framed;
+  RU-KI-TO/KO-NO-SO re-confirmed ABSENT; KU-NI-SU = a cereal, not Knossos.
+- **R465 logogram ligature grammar:** adjunction is base-specific sub-typing,
+  NOT a shared cross-commodity quality system; no base is open-productive
+  (the "general quality marker" hypothesis is REJECTED; only OLE/GRA/VIR/CYP/
+  HIDE ligature at all, the rest frozen).
+
+Net: the descriptive program is now broad and deep. Both sealing systems are
+characterized from the inside (nodule WHO = block-ordered per-category/
+per-person dossiers; roundel WHAT = one-slot labels with off-text quantity;
+plus a distinct object-class module). The arithmetic/metrology layer is firmed
+with honest limits (additive integers solid at 99.6%, only the J=1/2 fraction
+arithmetically pinned, a palace-scale economy in relative units). The genre
+map is filled (soft commodity baskets, a small HT-only arrears subsystem, a
+shallow named-agent star of general principals, a ~1.5k estate-scale VIR
+workforce, recto-verso = continuation not function). The corpus is
+diachronically STABLE and information-theoretically constrained. Affiliation
+is untouched at ~16%; the onomastic morphology is pan-Cretan with the -(J)E
+signal re-seated more cleanly; and the toponym gazetteer is corrected
+(SE-TO-I-JA = Prassa cult vessel, not an HT admin toponym).
+
 ---
 
-*Authoritative as of git round R452 (commit chain through fcb4111;
-supersedes the R417 chain reference below). Descriptive findings are robust;
-the affiliation inference is a ~16%-posterior hypothesis. This document
-governs over EXECUTIVE_SUMMARY.md (R72-era, superseded) and the pre-audit
-headline framing in STATE_R325 and earlier.
+*Authoritative as of git round R475 (commit chain through 934e9f7;
+supersedes the R452/R417 chain references below). Descriptive findings are
+robust; the affiliation inference is a ~16%-posterior hypothesis. This
+document governs over EXECUTIVE_SUMMARY.md (R72-era, superseded) and the
+pre-audit headline framing in STATE_R325 and earlier.
 
 (original footer:) Authoritative as of git round R417 (commit chain through efa5e33).
 Descriptive findings are robust; the affiliation inference is a ~16%-
