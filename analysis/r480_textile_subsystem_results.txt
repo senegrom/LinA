@@ -1,0 +1,241 @@
+==============================================================================
+R480 -- THE LINEAR A TEXTILE / CLOTH (TELA / *164) SUBSYSTEM
+==============================================================================
+
+Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json
+Records: 1721 dict-records.  Roundels in corpus: 151.
+
+Dedicated individual-commodity pass on TEXTILES, after grain (R445), oil
+(R448) and the CYP/aromatic register (R457).  R470's basket network found
+TEXTILE too SPARSE to cluster (TELA on 2 tablets).  R480 asks whether a
+textile subsystem emerges or it is a disciplined NULL.
+
+*** HEADLINE / N UP FRONT (hedge hard): the textile IDEOGRAM is essentially
+    ABSENT.  TELA proper occurs on 1 tablet (2 tokens).  The
+    candidate cloth sign *164 occurs 15x, of which 13 are bare
+    single-sign KHANIA ROUNDELS (no numeral) the DB glosses 'textile?'.  The
+    wool word MA-RU appears as a handful of syllabic lexemes.  There is NO
+    quantified textile ledger; the 'subsystem' is a NULL at the ideogram level
+    and a SMALL, roundel-confounded *164 signature at Khania. ***
+
+==============================================================================
+0.  HOW CLOTH SIGNS ARE ENCODED  (verified on raw transliteratedWords/words)
+------------------------------------------------------------------------------
+
+  rec['transliteratedWords'] = token list; rec['words'] = the glyph string;
+  rec['site'] = provenance; rec['support'] = document type; rec['translated-
+  Words'] sometimes carries the DB's tentative gloss.
+
+  FOUR distinct textile encodings (none is a populated quantified ledger):
+   (A) TELA  -- GORILA cloth IDEOGRAM.  Tokens here: TELA+KU(1), TELA+*312(1).
+       Glyph: the TELA picture; ligatured forms TELA+KU (glyph U+10644+...) ,
+       TELA+*312.  bareN=0 -- it NEVER appears un-ligatured in this corpus.
+   (B) *164 -- glyph U+10650.  DB glosses KHWc2036 translatedWords=['textile?']
+       (note the '?': the database itself is unsure).  R378 reported *164 as a
+       Khania-enriched 'textile' signature.  Two USES: (b1) LOGOGRAPHIC -- the
+       whole token is '*164' (13x, all bare single-sign roundels, NO
+       numeral); (b2) SYLLABIC -- the sign inside a word: RA-*164-TI, *164-RI-DA.
+   (C) MA-RU -- LinB wool word ma-ru = 'wool' (TIER-3 LinB carry-over gloss).
+       Syllabic lexemes only: MA-RU-ME(3), KI-MA-RU(1), MA-RU(1), TI-MA-RU-WI-TE(1), MA-RU-A(1).
+   (D) ABSENT: no LANA (wool ideogram), no *54, no *158/*160/*166 cloth signs.
+       The only cloth-range star-signs in the corpus are *82,*86,*118,*131,
+       *164; only *164 has any textile reading.
+
+  ARTEFACT GUARD (R464): '*164' the SIGN is distinguished from a '*NNN' numeral
+  by the is_numeral() '*'-and-Latin guard; subscripts are normalised before any
+  digit test; a single-sign roundel is correctly read as carrying NO numeral.
+
+==============================================================================
+1.  TEXTILE CENSUS  (the three layers, with sites / supports / quantities)
+------------------------------------------------------------------------------
+
+  (A) TELA IDEOGRAM -- the cloth picture (bare or ligatured):
+      attestations: 2 tokens on 1 document(s).
+      id        site support   token            qty frac
+      HT38      HT   Tablet    TELA+KU            2     
+      HT38      HT   Tablet    TELA+*312          1     
+      adjunct rollup: {'KU': 1, '*312': 1}
+
+  (B) *164 SIGN -- logographic (roundel) vs syllabic (in-word):
+      (b1) LOGOGRAPHIC '*164' tokens: 13
+           by support : {'Roundel': 13}
+           by site    : {'KH': 13}
+           carrying a following numeral: 0 / 13
+           (single-sign roundels encode the commodity by the SEAL/roundel
+            itself; the numeral is the count of impressions, not a written
+            figure in the token stream -- so 0 written quantities is EXPECTED.)
+      (b2) SYLLABIC *164-in-word tokens: 2
+           HT19      HT   Tablet        RA-*164-TI
+           THEZg15   TH   Loom weight   *164-RI-DA
+
+  (C) MA-RU WOOL LEXEMES (LinB ma-ru = wool; TIER-3 phonetic gloss):
+      attestations: 7 tokens on 4 document(s).
+      id        site support       token           qty(next)
+      HT24a     HT   Tablet        KI-MA-RU                6
+      HT24a     HT   Tablet        MA-RU-ME            19.50
+      HT24a     HT   Tablet        MA-RU-ME                6
+      HT24a     HT   Tablet        MA-RU-ME               --
+      HT117a    HT   Tablet        MA-RU                   1
+      PYR1      PY   Tablet        TI-MA-RU-WI-TE         --
+      TYZg1     TY   Stone object  MA-RU-A                --
+
+==============================================================================
+2.  SCALE -- textile vs grain / oil / aromatic  (same numeral-run loader)
+------------------------------------------------------------------------------
+
+  Recorded units / entries / tablets by commodity (fair comparison):
+    commodity                  units  entries  tablets
+    GRA (grain)             5,099.26       92       60
+    OLE (oil)               1,064.78      111       44
+    CYP (aromatic)            172.75       69       45
+    TELA (cloth ideogram)          3        2        1
+    MA-RU (wool lexeme)        32.50        4        4
+    *164 (roundel sign)            0        0       13   (no written quantities)
+
+  The textile IDEOGRAM records ~3 units across 2 entries -- against
+  grain's 5,099.26 and oil's 1,064.78, textile is
+  three-to-four ORDERS OF MAGNITUDE smaller.  Even the CYP aromatic specialty
+  (the previously SMALLEST subsystem, ~172.75 units / 69 entries)
+  dwarfs textile.  There is no quantified textile ledger to speak of.
+
+==============================================================================
+3.  THE 'KHANIA TEXTILE HUB' CLAIM (R378/R457) -- with a PROPER baseline
+------------------------------------------------------------------------------
+
+  *164 logographic occurrences  : 13  (of which on roundels: 13)
+  ... at Khania                 : 13  (= 100% of all *164)
+
+  Corpus denominators:
+    Khania documents            : 226 / 1721 (13%)
+    Khania roundels             : 101 / 151 all roundels (67% of the roundel corpus)
+
+  (i) NAIVE baseline (vs uniform document share, the R378-style test):
+      expected *164 at KH ~ 1.71; observed 13 -> x7.6
+      hypergeometric enrichment p = 2.54e-12  (LOOKS significant)
+
+  (ii) HONEST baseline (vs ROUNDEL share -- controls for 'KH is the roundel
+       site'): *164 is a ROUNDEL phenomenon, and Khania owns 67% of all roundels.
+      expected *164-roundels at KH ~ 8.70; observed 13 -> x1.50
+      hypergeometric enrichment p (roundel baseline) = 0.004  (significant)
+
+  >>> VERDICT [WEAK; largely roundel-confounded -- self-correction]:
+      *164 IS 100% Khania -- but Khania already supplies ~67% of the corpus's
+      roundels, and *164 is exclusively a single-sign roundel.  Conditioning
+      on the right denominator (roundels, not all documents) COLLAPSES the
+      naive enrichment from x7.6 (p~3e-12) to x1.50 (p~0.004).
+      I will NOT over-claim: at x1.5 the roundel-baseline tail is still
+      nominally significant (p=0.004, uncorrected, single test), so *164 is
+      MODESTLY over-represented at Khania even among roundels -- but the bulk
+      of the apparent 'textile hub' signal (the jump from ~1.7 to 13 expected
+      docs) is an ARTEFACT of Khania being the roundel-sealing centre, NOT a
+      textile-specific concentration.  Honest statement: Khania's roundel
+      administration carries a small *164 ('textile?') series of 13 roundels,
+      slightly above even its own roundel share -- real but modest, an order of
+      magnitude weaker than the document-baseline number implies, and resting
+      on the DB's hedged 'textile?' gloss.  N=13 single-sign roundels is NOT a
+      'textile hub'.
+
+==============================================================================
+4.  CLOTH TYPES / SUB-TYPING  (re-verified against R465, not inherited)
+------------------------------------------------------------------------------
+
+  Does TELA take sub-type adjuncts (cloth grades/kinds) like CYP+D/E (R457)?
+  TELA ligature forms attested: {'TELA+KU': 1, 'TELA+*312': 1}
+  -> TELA+KU and TELA+*312 -- TWO forms, ONE attestation each, on ONE tablet
+     (HT38).  This is EXACTLY R465's finding (TELA ligN=2, bareN=0, verdict
+     'too-small-N').  TWO singletons are NOT a sub-type paradigm: there is no
+     repeated cloth-grade series (contrast CYP+D x20 / CYP+E x14 at Khania,
+     R457).  TELA+KU's adjunct KU is a syllabogram (a processing/quality
+     abbreviation per the R465 family-(ii) reading); TELA+*312 fuses a star-
+     sign.  Both are family-(i/ii) adjuncts in the R465 grammar, but at N=1
+     each they carry NO distributional weight.  CLOTH SUB-TYPING: NULL.
+
+==============================================================================
+5.  FUNCTION -- production / tribute / luxury?  (co-occurrence, the few docs)
+------------------------------------------------------------------------------
+
+  The textile material is too thin for a distributional function test; we read
+  the actual documents:
+
+  (a) HT38 (the ONLY TELA-ideogram tablet, Haghia Triada) -- full content:
+      ['DA-RO-PA', '*403-VS', '1', 'AU', '1', 'CAP', '3', '*554-*118', '3', 'TELA+KU', '2', 'TELA+*312', '1']
+      A MIXED commodity list: a vessel (*403-VS), livestock (pig/CAP), an
+      *NNN dry-commodity (*554-*118), then TELA+KU 2 and TELA+*312 1 as the
+      LAST two line-items.  TELA here is a minor entry in an HT mixed-goods
+      tablet -- a PRODUCTION/inventory line, not its own register.
+
+  (b) The wool documents (MA-RU lexemes):
+      HT117a    ['MA-KA-RI-TE', 'KI-RO', 'U-MI-NA-SI', 'U-SU', '1', 'MI-TU', '1', 'KU-RA-MU', '1', 'MA-RU', '1', 'KU-PA₃-NU', '1', 'TU-JU-MA', '1', 'U-DI-MI', '1', 'MI-RU-TA-RA-RE', '1', 'TE-JA-RE', '1', 'NA-DA-RE', '1', 'KU-RO', '10', 'SA-TA', 'KU-KU-DA-RA', '1', 'KO-SA-I-TI', '1', 'DA-MI-NU', '1', 'DA-NE-KU-TI', '1', 'KI-DA-RO', '1']
+      HT24a     ['KU-PA₃-RI-JA', 'KI-MA-RU', '6', 'MA-RU-ME', '10', '9', '¹⁄₂', 'MA-RU-ME', '6', 'PA-SA-RI-JA', 'MA-RU-ME', 'RU-I-KO', '*560']
+      PYR1      ['TI-MA-RU-WI-TE', '*806-VIN', '90']
+      TYZg1     ['MA-RU-A']
+      HT24a is the clearest WOOL record: KU-PA3-RI-JA + KI-MA-RU 6, MA-RU-ME
+      10 / 9.5 / 6 with numerals -- a list of wool(-worker?) entries by
+      person/place (KU-PA3-RI-JA, PA-SA-RI-JA = PN/toponyms).  This is the
+      closest thing to a textile-PRODUCTION ledger, but it is LEXICAL (ma-ru
+      words), not the TELA ideogram, and sits on ONE HT tablet.
+
+  (c) *164 roundels (Khania): single-sign roundels are TRANSACTION TOKENS -- a
+      roundel records a quantity of a commodity handed over/received, the
+      commodity named by the single sign (*164='textile?').  So *164 functions
+      as a COMMODITY-IN-CIRCULATION marker in Khania's sealing administration,
+      consistent with cloth as a TRADED/redistributed good there -- but the
+      reading rests on the DB's tentative 'textile?' gloss for *164, NOT on any
+      internal LinA evidence (no co-text, no numeral, no ligature).
+
+  CO-OCCURRENCE with PNs / commodities: TELA co-occurs (HT38) with VS/CAP/SUS/
+  *NNN -- the mixed-inventory basket, NOT a textile-specific cluster (R470
+  already found TELA does not cluster).  The wool lexemes co-occur with PNs
+  (KU-PA3-RI-JA etc.) on HT24a -- a personnel/produce list.  No tribute
+  vocabulary (no KU-RO total dedicated to cloth; HT117a's MA-RU is one name in
+  a long KI-RO/KU-RO personnel list, i.e. MA-RU there is a PERSON-name, not
+  wool).
+
+==============================================================================
+6.  BOTTOM LINE -- THE TEXTILE 'SUBSYSTEM' IS A DISCIPLINED NULL
+------------------------------------------------------------------------------
+
+The dedicated textile pass returns a DISCIPLINED NULL: Linear A has no
+populated textile subsystem comparable to grain, oil or even the small CYP
+aromatic register. The cloth IDEOGRAM TELA occurs on a SINGLE tablet (HT38,
+Haghia Triada) as two one-off ligatures, TELA+KU (2) and TELA+*312 (1), with
+bareN=0 -- exactly R465's ligN=2 finding -- so there is NO TELA ledger and
+NO cloth sub-type paradigm (two singletons are not the CYP+D/CYP+E-style
+graded series of R457; CLOTH-SUB-TYPING = NULL). The only other textile
+material is the star-sign *164, which the database itself glosses
+tentatively as 'textile?': it appears 15x, of which 13 are BARE single-sign
+Khania roundels (carrying NO written numeral) and the rest are the sign used
+phonographically inside words (RA-*164-TI, *164-RI-DA) -- a
+logographic/syllabic homophony split (cf. R439 *301), not a quantified
+commodity. In recorded VOLUME textile is three-to-four orders of magnitude
+below grain and oil and below even CYP; there is essentially nothing to
+weigh. The much-cited 'Khania textile hub' (R378/R457) DOES NOT SURVIVE a
+proper baseline: *164 is 100% Khania, but Khania already supplies ~67% of
+the corpus's roundels and *164 is exclusively a single-sign roundel, so
+conditioning on the ROUNDEL denominator (not on all documents) COLLAPSES the
+enrichment from x7.6 (document-baseline p~3e-12) to x1.5 (roundel-baseline
+p~0.004); *164 stays only MODESTLY over-represented at Khania even among
+roundels, so the bulk of the apparent 'hub' signal is an ARTEFACT of Khania
+being the roundel-sealing centre rather than a textile-specific
+concentration. The closest thing to textile PRODUCTION is lexical, not
+ideographic: the LinB wool word ma-ru (MA-RU/MA-RU-ME/KI-MA-RU) on HT24a, a
+short list of wool(-worker) entries by person/place on ONE HT tablet (and
+one MA-RU on HT117a is itself a PERSON-name in a personnel list, not wool).
+FUNCTIONALLY, what little exists points two ways -- TELA and ma-ru as MINOR
+line-items in HT mixed-inventory/personnel ledgers (production/inventory),
+and *164 as a commodity-in-circulation token in Khania's roundel-sealing
+administration (redistribution/trade) -- but both readings are thin and the
+Khania-trade one leans entirely on the DB's hedged 'textile?' gloss for
+*164. BOTTOM LINE: TELA/cloth is attested only a handful of times (TELA
+ideogram on 1 tablet; *164 on 13 Khania roundels; ma-ru lexemes on 4
+documents, only ONE (HT24a) a substantive wool record), far too few for a
+subsystem, and the Khania textile-hub claim rests on those 13 single-sign
+roundels and dissolves into Khania's general roundel dominance once
+baselined. Textiles in this corpus are a NULL at the ideogram level and a
+small, roundel-confounded, DB-tentative *164 signature at Khania -- valuable
+as a clean negative result that closes the commodity-subsystem series
+(grain/oil/aromatic = real subsystems; textile = not).
+
+==============================================================================
+END OF R480 REPORT
+==============================================================================
