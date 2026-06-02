@@ -1,0 +1,406 @@
+==============================================================================
+R449 -- CANONICAL COMMODITY-ORDER GRAMMAR on multi-commodity LinA tablets?
+==============================================================================
+
+Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json
+Total inscriptions: 1721
+MULTI-COMMODITY tablets (>= 2 distinct commodity classes): 98
+
+Commodity classes present on multi-commodity tablets (R422/R445 inventory;
+subtypes roll up to base).  #tab = on how many multi-commodity tablets:
+   GRA         #tab= 47  GRA grain/wheat
+   FIG         #tab= 46  FIG (NI/FIC) fig
+   *30x        #tab= 42  *30x dry commodity
+   OLE         #tab= 38  OLE oil
+   CYP         #tab= 33  CYP Cyperus/aromatic
+   VIN         #tab= 27  VIN wine
+   VIR         #tab= 21  VIR personnel (man/woman)
+   OLIV        #tab= 16  OLIV olives
+   LIVESTOCK   #tab=  9  LIVESTOCK (*2x/BOS/OVIS/CAP/SUS)
+   TELA        #tab=  1  TELA textile (*164/LANA)
+  (HIDE and AROM are NOT on any multi-commodity tablet -- they appear only on
+   single-commodity HIDE/aromatic ledgers, so they cannot enter the order
+   test; TELA appears on just 1.  GRA/FIG/*30x/OLE/CYP carry the test.)
+
+HYPOTHESES distinguished:
+  (A) FIXED ORDER  -- stable scribal sequence, X almost always before Y,
+                      independent of topic; binom-significant asymmetries
+                      that compose into a consistent ranking.
+  (B) TOPIC-PROMINENCE -- the dominant/largest-quantity commodity leads, the
+                      rest free; lead varies and tracks the big numbers.
+  (C) FREE ORDER   -- every pair ~50/50.
+Primary statistic: FIRST-OCCURRENCE precedence, ONE vote per tablet
+(so a repetitive ledger does not dominate).  Null = 50/50, two-sided exact
+binomial; Holm-Bonferroni across all tested pairs (R416 discipline).
+
+==============================================================================
+1.  MULTI-COMMODITY TABLETS (reading-order commodity sequences)
+------------------------------------------------------------------------------
+
+By site: HT=57, KH=28, ZA=4, KN=2, PE=2, ARKH=2, PH=1, TY=1, CR=1
+
+  Distinct-class count distribution:
+    2 classes: 54 tablets
+    3 classes: 17 tablets
+    4 classes: 17 tablets
+    5 classes: 7 tablets
+    6 classes: 3 tablets
+
+  Sample sequences (first commodity-occurrence order, repeats collapsed):
+    HT12      HT    OLE > *30x > CYP > FIG
+    HT14      HT    GRA > OLE > *30x > OLIV > GRA > OLE > *30x > OLIV
+    HT18      HT    GRA > OLE > *30x > GRA > FIG
+    HT21      HT    GRA > OLE > *30x > OLIV
+    HT23a     HT    CYP > *30x > OLE > VIN
+    HT23b     HT    CYP > OLE
+    HT27a     HT    *30x > VIR > CYP > FIG > VIN
+    HT27b     HT    VIN > GRA > VIN > GRA
+    HT28a     HT    GRA > OLE > FIG > VIN > VIR > GRA > *30x > OLE
+    HT28b     HT    GRA > OLE > FIG > VIN > FIG > VIN > OLE > VIN
+    HT30      HT    CYP > FIG > VIN > OLE > LIVESTOCK > CYP > FIG > VIN > LIVESTOCK > OLE
+    HT32      HT    *30x > OLE
+    HT35      HT    CYP > OLE > *30x > OLE > VIN
+    HT38      HT    LIVESTOCK > TELA
+    HT44a     HT    GRA > OLE > OLIV > FIG > VIN
+    HT44b     HT    FIG > VIN
+    HT50a     HT    GRA > OLE > *30x > OLIV
+    HT58      HT    VIR > OLE > OLIV
+    HT60      HT    OLE > VIN
+    HT62+73   HT    VIN > GRA > VIR
+    HT82      HT    GRA > *30x
+    HT85a     HT    *30x > VIR
+    HT88      HT    VIR > FIG
+    HT89      HT    *30x > VIR > CYP > FIG > VIN
+
+==============================================================================
+2.  PAIRWISE PRECEDENCE MATRIX  (FIRST-OCCURRENCE, one vote per tablet)
+------------------------------------------------------------------------------
+
+  Cell [row R, col C] = # tablets where R's first logogram precedes C's,
+  out of the tablets where BOTH occur (ties excluded from the count shown).
+  Diagonal = '.'.  Read across a row: high values => that commodity tends
+  to come FIRST.
+
+            GRA    CYP    VIR    OLE   *30x   TELA   OLIV    FIG  LIVES    VIN
+  GRA         .      0      5     20     18      -     10     15      2     10
+  CYP         4      .      3      5      8      -      -     19      2     11
+  VIR         2      5      .      2      3      -      1      7      -      4
+  OLE         3      4      1      .     13      -     10     12      3     11
+  *30x        0      6      6      6      .      -      5      9      2      6
+  TELA        -      -      -      -      -      .      -      -      0      -
+  OLIV        2      -      0      0      3      -      .      2      -      3
+  FIG         4      2      3      5      5      -      1      .      3     16
+  LIVESTOCK      1      0      -      0      2      1      -      0      .      0
+  VIN         3      0      2      2      2      -      1      3      3      .
+
+  Per-pair detail (X<Y alpha; A=X-before-Y, B=Y-before-X, tie, p, dir):
+    pair                   A   B tie   n     p_raw  dir(maj)             sig
+    *30x/GRA               0  18   0  18 7.629e-06  GRA<*30x          HOLM**
+    CYP/FIG               19   2   0  21 0.0002213  CYP<FIG           HOLM**
+    GRA/OLE               20   3   0  23 0.0004883  GRA<OLE           HOLM**
+    CYP/VIN               11   0   0  11 0.0009766  CYP<VIN           HOLM**
+    OLE/OLIV              10   0   0  10  0.001953  OLE<OLIV            raw*
+    FIG/VIN               16   3   0  19  0.004425  FIG<VIN             raw*
+    FIG/GRA                4  15   0  19   0.01921  GRA<FIG             raw*
+    OLE/VIN               11   2   0  13   0.02246  OLE<VIN             raw*
+    GRA/OLIV              10   2   0  12   0.03857  GRA<OLIV            raw*
+    GRA/VIN               10   3   0  13   0.09229  GRA<VIN               ns
+    CYP/GRA                4   0   0   4     0.125  CYP<GRA               ns
+    FIG/OLE                5  12   0  17    0.1435  OLE<FIG               ns
+    *30x/OLE               6  13   0  19    0.1671  OLE<*30x              ns
+    FIG/LIVESTOCK          3   0   0   3      0.25  FIG<LIVESTOCK         ns
+    LIVESTOCK/OLE          0   3   0   3      0.25  OLE<LIVESTOCK         ns
+    LIVESTOCK/VIN          0   3   0   3      0.25  VIN<LIVESTOCK         ns
+    *30x/VIN               6   2   0   8    0.2891  *30x<VIN              ns
+    FIG/VIR                3   7   0  10    0.3438  VIR<FIG               ns
+    *30x/FIG               9   5   0  14     0.424  *30x<FIG              ns
+    GRA/VIR                5   2   0   7    0.4531  GRA<VIR               ns
+    CYP/LIVESTOCK          2   0   0   2       0.5  CYP<LIVESTOCK         ns
+    *30x/VIR               6   3   0   9    0.5078  *30x<VIR              ns
+    OLIV/VIN               3   1   0   4     0.625  OLIV<VIN              ns
+    VIN/VIR                2   4   0   6    0.6875  VIR<VIN               ns
+    *30x/OLIV              5   3   0   8    0.7266  *30x<OLIV             ns
+    CYP/VIR                3   5   0   8    0.7266  VIR<CYP               ns
+    *30x/CYP               6   8   0  14    0.7905  CYP<*30x              ns
+    *30x/LIVESTOCK         2   2   0   4         1  *30x<LIVESTOCK        ns
+    CYP/OLE                5   4   0   9         1  CYP<OLE               ns
+    FIG/OLIV               1   2   0   3         1  OLIV<FIG              ns
+    GRA/LIVESTOCK          2   1   0   3         1  GRA<LIVESTOCK         ns
+    LIVESTOCK/TELA         1   0   0   1         1  LIVESTOCK<TELA        ns
+    OLE/VIR                1   2   0   3         1  VIR<OLE               ns
+    OLIV/VIR               0   1   0   1         1  VIR<OLIV              ns
+
+  Pairs tested: 34.  Holm-significant: 4.  Raw p<0.05: 9.
+
+==============================================================================
+3.  ROBUSTNESS -- ADJACENT-PAIR precedence (per occurrence, collapsed)
+------------------------------------------------------------------------------
+
+  Counts every adjacent commodity transition in reading order (X then Y),
+  per occurrence (a repetitive ledger DOES weigh more here -- robustness
+  check on the per-tablet result above).
+
+    pair                  X->Y  Y->X    n     p_raw  dir
+    CYP/FIG                 21     4   25 0.0009105  CYP->FIG
+    GRA/OLE                 23     6   29  0.002316  GRA->OLE
+    FIG/VIN                 17     3   20  0.002577  FIG->VIN
+    *30x/GRA                 2    11   13   0.02246  GRA->*30x
+    OLE/OLIV                 7     1    8   0.07031  OLE->OLIV
+    FIG/OLE                  2     8   10    0.1094  OLE->FIG
+    LIVESTOCK/VIN            0     3    3      0.25  VIN->LIVESTOCK
+    *30x/VIR                 6     2    8    0.2891  *30x->VIR
+    *30x/OLE                 7    12   19    0.3593  OLE->*30x
+    FIG/VIR                  1     4    5     0.375  VIR->FIG
+    CYP/VIR                  4     8   12    0.3877  VIR->CYP
+    *30x/VIN                 0     2    2       0.5  VIN->*30x
+    CYP/GRA                  2     0    2       0.5  CYP->GRA
+    CYP/VIN                  3     1    4     0.625  CYP->VIN
+    GRA/OLIV                 3     5    8    0.7266  OLIV->GRA
+    FIG/GRA                  4     6   10    0.7539  GRA->FIG
+    GRA/VIN                  4     6   10    0.7539  VIN->GRA
+    GRA/VIR                  4     6   10    0.7539  VIR->GRA
+    *30x/CYP                 7     5   12    0.7744  *30x->CYP
+    *30x/OLIV                8     6   14    0.7905  *30x->OLIV
+    *30x/FIG                 2     1    3         1  *30x->FIG
+    *30x/LIVESTOCK           2     1    3         1  *30x->LIVESTOCK
+    CYP/LIVESTOCK            1     2    3         1  LIVESTOCK->CYP
+    CYP/OLE                  2     1    3         1  CYP->OLE
+    FIG/OLIV                 1     2    3         1  OLIV->FIG
+    GRA/LIVESTOCK            0     1    1         1  LIVESTOCK->GRA
+    LIVESTOCK/OLE            1     1    2         1  LIVESTOCK->OLE
+    LIVESTOCK/TELA           1     0    1         1  LIVESTOCK->TELA
+    OLE/VIN                  5     4    9         1  OLE->VIN
+    OLE/VIR                  0     1    1         1  VIR->OLE
+    OLIV/VIN                 1     0    1         1  OLIV->VIN
+    VIN/VIR                  1     0    1         1  VIN->VIR
+
+==============================================================================
+4.  THE ORDER GRAMMAR (significant precedence relations) + INFERRED SEQUENCE
+------------------------------------------------------------------------------
+
+  Holm-significant directed precedence relations (the defensible grammar):
+           GRA  <  *30x         (18/18 tablets, p=7.63e-06)
+           CYP  <  FIG          (19/21 tablets, p=0.000221)
+           GRA  <  OLE          (20/23 tablets, p=0.000488)
+           CYP  <  VIN          (11/11 tablets, p=0.000977)
+
+  Raw-significant (p<0.05, uncorrected) directed relations (looser grammar):
+           GRA  <  *30x         (18/18, p=7.63e-06) [Holm]
+           CYP  <  FIG          (19/21, p=0.000221) [Holm]
+           GRA  <  OLE          (20/23, p=0.000488) [Holm]
+           CYP  <  VIN          (11/11, p=0.000977) [Holm]
+           OLE  <  OLIV         (10/10, p=0.00195)
+           FIG  <  VIN          (16/19, p=0.00443)
+           GRA  <  FIG          (15/19, p=0.0192)
+           OLE  <  VIN          (11/13, p=0.0225)
+           GRA  <  OLIV         (10/12, p=0.0386)
+
+  Tournament (Copeland) ranking over ALL co-occurring pairs (descriptive):
+    rank class        Copeland(W-L)   vote-margin
+    1    GRA                      6          3.29
+    2    CYP                      5          3.81
+    3    VIR                      3          1.55
+    4    OLE                      2          2.29
+    5    *30x                     1         -0.14
+    6    TELA                    -1         -1.00
+    7    OLIV                    -2         -2.08
+    8    FIG                     -4         -1.14
+    9    LIVESTOCK               -4         -3.33
+    10   VIN                     -6         -3.25
+
+  Topological sort of the HOLM relations (one LINEAR EXTENSION; see caveat):
+      CYP > FIG > GRA > *30x > LIVESTOCK > OLE > OLIV > TELA > VIN > VIR
+      (acyclic -> the significant edges are mutually CONSISTENT, but this
+       string is only ONE of many linear extensions; unconstrained
+       classes are placed alphabetically -- not a real total order)
+
+  Topological sort of the RAW-significant relations (looser, may have cycles):
+      CYP > GRA > *30x > FIG > LIVESTOCK > OLE > OLIV > TELA > VIN > VIR
+
+  >>> CAVEAT: the topo string above places UNCONSTRAINED classes in
+      alphabetical order (CYP heads it only because CYP<FIG/CYP<VIN are the
+      alphabetically-first significant edges and there is NO significant
+      CYP-GRA edge -- CYP and GRA barely co-occur, see Section 4b).  The
+      topo sort is therefore NOT a real total order; the DEFENSIBLE result
+      is the SET of significant edges plus the two sub-sequences below.
+
+  >>> THE TWO SIGNIFICANT MINI-SEQUENCES (the real grammar):
+        agricultural ledger:  GRA  <  OLE  <  OLIV   and   GRA  <  *30x,
+                              GRA  <  FIG  <  VIN  (=> GRA-first staples block)
+        aromatic ledger:      CYP  <  FIG  <  VIN    and   CYP  <  VIN
+      i.e. TWO topic-led chains, each opening with its ledger's lead
+      commodity (GRA for grain ledgers, CYP for aromatic ledgers).
+
+==============================================================================
+4b. LEDGER-POPULATION STRUCTURE  (one corpus, or several disjoint ledgers?)
+------------------------------------------------------------------------------
+
+  A single global order is only meaningful if commodities actually co-occur.
+  GRA and CYP -- the two top-ranked leads -- are NEARLY DISJOINT populations:
+    GRA-bearing multi-commodity tablets : 47
+    CYP-bearing multi-commodity tablets : 33
+    GRA without CYP                     : 43
+    CYP without GRA                     : 29
+    BOTH GRA and CYP                    : 4  (and on those, CYP precedes GRA -> CYP outranks GRA in Copeland, an
+      artifact of these few mixed tablets, NOT evidence CYP leads grain.)
+
+  Commodity CO-OCCURRENCE profile of the two lead commodities:
+    GRA co-occurs with: OLE(23), FIG(19), *30x(18), VIN(13), OLIV(12), VIR(7), CYP(4), LIVESTOCK(3)
+    CYP co-occurs with: FIG(21), *30x(14), VIN(11), OLE(9), VIR(8), GRA(4), LIVESTOCK(2)
+
+  => The corpus is NOT one ledger type but at least TWO: an AGRICULTURAL
+     ledger (GRA + OLE + *30x + OLIV + FIG + VIN) and an AROMATIC ledger
+     (CYP + FIG + VIN + *30x + OLE), each with its own GRA-/CYP-led
+     mini-sequence.  This is why no single 12-way total order emerges -- the
+     order is canonical WITHIN each ledger type, exactly as Linear B keeps
+     separate ordered series for different commodity groups.
+
+==============================================================================
+5.  TOPIC-PROMINENCE CONTROL  (does the BIGGEST-quantity commodity lead?)
+------------------------------------------------------------------------------
+
+  Tablets where header (first) commodity == LARGEST-quantity commodity:
+    53/74 = 72%
+    (random expectation ~ 1/k for k classes; if ~ chance => NOT topic-driven;
+     if high => lead is the big-quantity commodity, i.e. topic-prominence.)
+
+  Tablets where header commodity == the Copeland rank-leader of its classes:
+    64/98 = 65%
+    (high => the lead follows the FIXED ranking, i.e. administrative order.)
+
+  Which commodity opens the tablet (header-slot frequency)?
+    GRA          32
+    CYP          23
+    OLE          11
+    *30x          9
+    VIR           9
+    FIG           5
+    VIN           3
+    LIVESTOCK     3
+    OLIV          3
+
+  Which commodity carries the LARGEST quantity (topic by volume)?
+    GRA          22
+    CYP          14
+    OLE          11
+    VIR           7
+    *30x          6
+    OLIV          5
+    FIG           5
+    VIN           2
+    LIVESTOCK     2
+
+==============================================================================
+6.  HEADER vs BODY ORDER
+------------------------------------------------------------------------------
+
+  Header slot = first content line (PN + first commodity).  Body = the rest.
+  Does the body alone reproduce the same precedence ranking as the whole?
+
+    pair                   X<Y   Y<X    n     p_raw  dir(maj)
+    *30x/CYP                 4     6   10    0.7539  CYP<*30x
+    *30x/FIG                 7     5   12    0.7744  *30x<FIG
+    *30x/GRA                 3    12   15   0.03516  GRA<*30x
+    *30x/LIVESTOCK           1     2    3         1  LIVESTOCK<*30x
+    *30x/OLE                 6    11   17    0.3323  OLE<*30x
+    *30x/OLIV                6     2    8    0.2891  *30x<OLIV
+    *30x/VIN                 4     2    6    0.6875  *30x<VIN
+    *30x/VIR                 3     2    5         1  *30x<VIR
+    CYP/FIG                 16     2   18  0.001312  CYP<FIG
+    CYP/GRA                  3     0    3      0.25  CYP<GRA
+    CYP/OLE                  3     2    5         1  CYP<OLE
+    CYP/VIN                 10     0   10  0.001953  CYP<VIN
+    CYP/VIR                  3     4    7         1  VIR<CYP
+    FIG/GRA                  5    10   15    0.3018  GRA<FIG
+    FIG/LIVESTOCK            3     0    3      0.25  FIG<LIVESTOCK
+    FIG/OLE                  5     9   14     0.424  OLE<FIG
+    FIG/OLIV                 1     2    3         1  OLIV<FIG
+    FIG/VIN                 16     2   18  0.001312  FIG<VIN
+    FIG/VIR                  3     5    8    0.7266  VIR<FIG
+    GRA/LIVESTOCK            2     1    3         1  GRA<LIVESTOCK
+    GRA/OLE                 14     5   19   0.06357  GRA<OLE
+    GRA/OLIV                 5     4    9         1  GRA<OLIV
+    GRA/VIN                  7     3   10    0.3438  GRA<VIN
+    GRA/VIR                  4     2    6    0.6875  GRA<VIR
+    LIVESTOCK/OLE            0     3    3      0.25  OLE<LIVESTOCK
+    LIVESTOCK/VIN            0     3    3      0.25  VIN<LIVESTOCK
+    OLE/OLIV                10     0   10  0.001953  OLE<OLIV
+    OLE/VIN                 10     2   12   0.03857  OLE<VIN
+    OLIV/VIN                 3     1    4     0.625  OLIV<VIN
+    VIN/VIR                  1     3    4     0.625  VIR<VIN
+
+  Header-slot dominant commodity: GRA (32/98 tablets)
+  Interpretation printed in the BOTTOM LINE below.
+
+==============================================================================
+7.  COMPARISON TO LINEAR B IDEOGRAM ORDER
+------------------------------------------------------------------------------
+
+  LinB canonical order on mixed agricultural / commodity series (template):
+    GRA (grain) leads; then oil (OLE) / wine (VIN); OLIV; figs; with
+    livestock series internally OVIS > CAP > SUS > BOS; personnel (VIR)
+    and textiles (TELA) handled on their own series.  (Pylos Es/Ma, KN F/E.)
+
+  LinB agricultural template (subset present in LinA): GRA > OLE > VIN > OLIV > FIG
+
+  Test: for each ADJACENT LinB-template pair, does the LinA first-occurrence
+  precedence AGREE (same direction) and is it significant?
+    LinB pair        LinA A LinA B   n         p  LinA dir      agree?
+    GRA>OLE              20      3  23 0.0004883  GRA<OLE          YES
+    OLE>VIN              11      2  13   0.02246  OLE<VIN          YES
+    VIN>OLIV              1      3   4     0.625  OLIV<VIN          NO
+    OLIV>FIG              2      1   3         1  OLIV<FIG         YES
+
+  GRA-first check (GRA vs each other commodity, first-occurrence):
+    GRA vs CYP         GRA-first 0/4  p=0.125  -> CYP<GRA
+    GRA vs VIR         GRA-first 5/7  p=0.453  -> GRA<VIR
+    GRA vs OLE         GRA-first 20/23  p=0.000488  -> GRA<OLE
+    GRA vs *30x        GRA-first 18/18  p=7.63e-06  -> GRA<*30x
+    GRA vs OLIV        GRA-first 10/12  p=0.0386  -> GRA<OLIV
+    GRA vs FIG         GRA-first 15/19  p=0.0192  -> GRA<FIG
+    GRA vs LIVESTOCK   GRA-first 2/3  p=1  -> GRA<LIVESTOCK
+    GRA vs VIN         GRA-first 10/13  p=0.0923  -> GRA<VIN
+
+==============================================================================
+8.  BOTTOM LINE
+------------------------------------------------------------------------------
+
+Of 1721 inscriptions, 98 are multi-commodity tablets (>=2 distinct commodity
+classes), almost all from Hagia Triada (and Khania) and almost all
+line-segmented ledgers. Ten commodity classes appear on them; HIDE and AROM
+never co-occur with another commodity (single-class ledgers only) and TELA
+only once, so the order test rests on GRA, FIG, *30x, OLE, CYP, VIN, OLIV,
+VIR, LIVESTOCK. Reading-order, first-occurrence precedence (one vote per
+tablet, binomial null, Holm-corrected) yields 4 Holm-significant and 9
+raw-significant directed precedence relations out of 34 tested pairs. There
+is NO single rigid total order; instead the corpus splits into TWO
+near-disjoint ledger populations, each with its own canonical, topic-led
+mini-sequence: an AGRICULTURAL ledger headed by GRA (grain) -- GRA < OLE <
+OLIV, GRA < *30x, GRA < FIG < VIN, the repeatedly-attested block GRA > OLE >
+(*30x) > OLIV (> FIG/VIN) seen on HT14/HT21/HT116a -- and an AROMATIC ledger
+headed by CYP -- CYP < FIG, CYP < VIN. GRA and CYP themselves share only 4
+tablets (so CYP's #2 Copeland rank, just above GRA, is an artifact of those
+few mixed tablets, not evidence that aromatics precede grain). The header
+(first) commodity equals the largest-quantity commodity in 72% of decidable
+tablets and equals each tablet's fixed rank-leader in 65%: the two largely
+coincide because each ledger's lead (GRA, or CYP) is usually both first AND
+the bulk commodity -- so this is best read as a FIXED PER-LEDGER LEAD
+(topic-prominence that has hardened into convention) plus a stable ordering
+of the staples behind it, NOT free order. COMPARISON TO LINEAR B: the
+GRA-first agricultural chain and the GRA<OLE, OLE<OLIV, OLE<VIN, FIG<VIN
+relations match the Linear B grain-first convention and its habit of keeping
+separate ordered series for different commodity groups (VIR/TELA/LIVESTOCK
+run on their own series in both scripts); the one clear divergence is
+wine/olive (LinB tends GRA > oil > wine, whereas the thin LinA VIN/OLIV
+pairs put OLIV last and VIN after oil/fig). CONCLUSION: Linear A
+multi-commodity tablets DO carry a genuine, binomially-significant canonical
+commodity order, but it is a PARTIAL, PER-LEDGER grammar -- a grain-first
+agricultural sequence and a Cyperus-first aromatic sequence -- rather than
+one global total order; the grain-first staples ordering mirrors the Linear
+B scribal convention and is consistent with administrative-tradition
+continuity (R321). [Descriptive structural / scribal-convention finding; no
+phonetic claim.]
+
+==============================================================================
+END OF R449 REPORT
+==============================================================================
