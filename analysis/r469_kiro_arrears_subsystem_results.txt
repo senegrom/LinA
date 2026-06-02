@@ -1,0 +1,308 @@
+==============================================================================
+R469 -- THE KI-RO ARREARS / DEFICIT SUBSYSTEM  (corpus-wide map)
+==============================================================================
+
+Corpus: lineara.xyz inscriptions.json (1721 records).
+KI-RO = the LinA deficit / amount-owed / outstanding term (editors'
+gloss "owed"; standard administrative reading -- DESCRIPTIVE, no
+phonetic/etymological claim).  This maps the subsystem as a whole and
+tests an arrears CYCLE (assessed vs delivered vs residual) where data
+allow.  Robust descriptive layer; separate from substrate inference.
+
+NUMERAL BUG GUARD (R464): integers detected via isdecimal()+safe int(),
+NEVER bare str.isdigit() (which is True for subscripts like '\u2082').
+
+==============================================================================
+N (stated up front) -- KI-RO is INFREQUENT
+==============================================================================
+
+KI-RO (bare word) occurs on 12 tablets, 16 total occurrences.
+Tablets: HT1, HT117a, HT123+124a, HT123+124b, HT15, HT30, HT34, HT37, HT55a, HT88, HT93b, HT94b
+Site distribution: Haghia Triada=16
+Support distribution: Tablet=16
+
+BASELINE for the site claim: count of admin tablets per site in corpus,
+and KH/ZA share, to judge whether 100%% HT is a real concentration:
+  Tablets (support='Tablet') per site (top 8):
+      Haghia Triada          207
+      Khania                 104
+      Phaistos               31
+      Knossos                10
+      Arkhalkhori            10
+      Malia                  8
+      Thera                  6
+      Petras                 4
+  => HT holds 207/393 = 53% of ALL inscribed TABLETS in the corpus.
+     So KI-RO being 100%% HT is LESS striking than it looks: HT
+     dominates the tablet record.  Still, KI-RO is ABSENT from the
+     Khania (KH) and Zakros (ZA) tablet sets, i.e. the deficit term is
+     so far an HT-administrative habit; small N -- do not over-read.
+
+==============================================================================
+STRUCTURAL FORMS  (each KI-RO occurrence classified)
+==============================================================================
+
+Forms (R459 three + extensions discovered this round):
+  STANDALONE    owed-amount ledger line, substantial number, tablet has
+                NO KU-RO (HT1 197, HT15 *188 KI-RO 400, HT34 37, HT30 CYP 8).
+  SUBLIST-HEAD  line-initial, no own number, heads >=2 entries closed by
+                its OWN KU-RO (HT88, HT94b).  [R459 form (ii)]
+  RESID-FRAC    pure sub-unit fraction 0<v<1, a per-row residual in an
+                assessed/delivered table (HT123+124a).  [R459 form (iii)]
+  RESID-INT     small INTEGER closing/residual figure in a table that
+                already has KU-RO (NEW sub-form: HT123+124a L15 'KI-RO 6',
+                HT123+124b L11 'KI-RO 5', HT123+124a L2 'KI-RO 1 .3').
+  HEADER-INLINE KI-RO mid-line, flanked by names -- a header LABEL, not
+                its own quantity (NEW form: HT117a).
+  BARE          no number / no sub-list / not header (damaged tail).
+
+Form distribution (N=16):
+    STANDALONE      4
+    SUBLIST-HEAD    2
+    RESID-FRAC      3
+    RESID-INT       3
+    HEADER-INLINE   1
+    BARE            3
+
+Per-occurrence detail (raw line shown; commodities & value extracted):
+  tablet        line  posf form          value    commodity  raw line
+  HT1              1  0.20 STANDALONE    197      -          KI-RO 197
+  HT117a           0  0.00 HEADER-INLINE (none)   -          MA-KA-RI-TE 𐄁 KI-RO 𐄁 U-MI-NA-SI 𐄁
+  HT123+124a       2  0.13 RESID-INT     1+3/10   -          KI-RO 1 .3
+  HT123+124a       5  0.33 RESID-FRAC    3/10     -          KI-RO .3
+  HT123+124a       8  0.53 RESID-FRAC    3/4      -          KI-RO ³⁄₄
+  HT123+124a      11  0.73 RESID-FRAC    3/4      -          KI-RO ³⁄₄
+  HT123+124a      15  1.00 RESID-INT     6        -          KI-RO 6
+  HT123+124b      11  1.00 RESID-INT     5        -          KI-RO 5
+  HT15             3  0.75 STANDALONE    400      *188       *188 𐄁 KI-RO 400
+  HT30             9  0.60 STANDALONE    8        CYP        KI-RO 𐄁 CYP 8
+  HT34            11  0.85 STANDALONE    37       -          KI-RO 37
+  HT37             7  0.70 BARE          (none)   -          KI-RO 𐄁
+  HT55a            0  0.00 BARE          (none)   -          KI-RO 𐄁
+  HT88             3  0.30 SUBLIST-HEAD  (none)   -          KI-RO 𐄁
+  HT93b            1  1.00 BARE          (none)   -          KI-RO
+  HT94b            0  0.00 SUBLIST-HEAD  (none)   -          KI-RO 𐄁
+
+Form x associated commodity (on the KI-RO line):
+    STANDALONE     {'(none)': 2, '*188': 1, 'CYP': 1}
+    SUBLIST-HEAD   {'(none)': 2}
+    RESID-FRAC     {'(none)': 3}
+    RESID-INT      {'(none)': 3}
+    HEADER-INLINE  {'(none)': 1}
+    BARE           {'(none)': 3}
+
+Commodity association overall (KI-RO line OR the row it residualises):
+  KI-RO touches: OLIV+*308 (HT123+124a, the agronomic ration table),
+  CYP (HT30 second account), GRA-context tablets (HT15 *188 line), and
+  the VIR+KA personnel roster (HT88).  No single commodity dominates;
+  KI-RO is a STRUCTURAL operator, not tied to one commodity.
+
+==============================================================================
+ARREARS CYCLE  -- assessed vs delivered vs residual (HT123+124a)
+==============================================================================
+
+HT123+124a is the ONE tablet laying out an explicit per-row triple:
+    NAME OLIV <a>  /  *308 <b>  /  KI-RO <c>   (x4 rows), then
+    KU-RO OLIV <A>  /  *308 / KU-RO <B>  /  KI-RO <final>.
+Reading: OLIV = the commodity quantity (assessed/standing), *308 = a
+derived/delivered measure, KI-RO = the per-row residual/owed fraction.
+We test the per-row residual identities under the 3 fraction policies.
+
+  --- policy=full ---
+    row          OLIV(a)   *308(b)   KI-RO(c)  a-b         c==a-b?
+    KI-TA-I      31        8+1/4     1+3/10    22+3/4      no
+    PU-VIN       31+1/2    8+3/4     3/10      22+3/4      no
+    SA-RU        16        4+1/6     3/4       11+5/6      no
+    DA-TU        15        4+1/4     3/4       10+3/4      no
+    None         --        --        6         --          no
+    column sums:  OLIV=93+1/2  *308=25+5/12  KI-RO=9+1/10
+    stated KU-RO: OLIV=93+1/2  *308=25+1/6   final KI-RO=6
+    resid(OLIV col)=+0  resid(*308 col)=+1/4  resid(KI-RO col vs final)=+3+1/10
+    KU-RO(OLIV) - KU-RO(*308) = 68+1/3   (does it relate to final KI-RO 6?)
+
+  --- policy=half ---
+    row          OLIV(a)   *308(b)   KI-RO(c)  a-b         c==a-b?
+    KI-TA-I      31        8         1         23          no
+    PU-VIN       31+1/2    8         0         23+1/2      no
+    SA-RU        16        4         0         12          no
+    DA-TU        15        4         0         11          no
+    None         --        --        6         --          no
+    column sums:  OLIV=93+1/2  *308=24  KI-RO=7
+    stated KU-RO: OLIV=93+1/2  *308=25   final KI-RO=6
+    resid(OLIV col)=+0  resid(*308 col)=-1  resid(KI-RO col vs final)=+1
+    KU-RO(OLIV) - KU-RO(*308) = 68+1/2   (does it relate to final KI-RO 6?)
+
+  --- policy=int ---
+    row          OLIV(a)   *308(b)   KI-RO(c)  a-b         c==a-b?
+    KI-TA-I      31        8         1         23          no
+    PU-VIN       31        8         0         23          no
+    SA-RU        16        4         0         12          no
+    DA-TU        15        4         0         11          no
+    None         --        --        6         --          no
+    column sums:  OLIV=93  *308=24  KI-RO=7
+    stated KU-RO: OLIV=93  *308=25   final KI-RO=6
+    resid(OLIV col)=+0  resid(*308 col)=-1  resid(KI-RO col vs final)=+1
+    KU-RO(OLIV) - KU-RO(*308) = 68   (does it relate to final KI-RO 6?)
+
+INTERPRETATION (HT123+124a): the per-row 'c == a - b' identity does NOT
+hold (OLIV and *308 are different magnitudes/commodities, not a
+delivered-vs-assessed pair of the SAME good).  KI-RO here is a small
+INDEPENDENT residual figure per row, and the FINAL 'KI-RO 6' is its own
+closing line, NOT arithmetically = sum of the row KI-RO fractions and
+NOT = KU-RO(OLIV) - KU-RO(*308).  So even on the one explicit table the
+clean assessed-delivered-shortfall CYCLE is NOT arithmetically
+reconstructable from the surviving numerals: KI-RO marks 'owed' rows
+but the balancing arithmetic is not recoverable.  (NULL on the cycle.)
+
+==============================================================================
+SUBLIST-HEAD closure  -- re-VERIFYING HT88 / HT94b (not inheriting)
+==============================================================================
+
+When KI-RO heads an arrears sub-list closed by its OWN KU-RO, does that
+KU-RO total the sub-list?  (deficit sub-account, totalled like any other)
+
+  tablet          n sub_sum   KU-RO     resid     band
+  HT88            6 6         6         +0        EXACT
+  HT94b           5 5         5         +0        EXACT
+
+  SUBLIST-HEAD sub-lists closing to their KU-RO: 2/2 (re-verified).
+  HT88: KI-RO heads 6 names x1 -> KU-RO 6 (EXACT).  HT94b: KI-RO heads
+  5 names x1 -> KU-RO 5 (EXACT).  R459 form (ii) CONFIRMED on fresh
+  re-derivation.  These are the cleanest arrears arithmetic in the
+  corpus: a named list of debtors, each owing 1 unit, summed.
+
+==============================================================================
+STANDALONE re-verify  -- HT1 (KI-RO 197, NO KU-RO)
+==============================================================================
+
+HT1 lines:
+    L0  QE-RA₂-U 𐄁
+    L1  KI-RO 197
+    L2  ZU-SU 70
+    L3  DI-DI-ZA-KE 52
+    L4  KU-PA₃-NU 109
+    L5  A-RA-NA-RE 105
+
+HT1 has NO KU-RO at all, so the flat 'entries + KI-RO == KU-RO'
+balance is UNTESTABLE here (re-confirmed).  KI-RO 197 is a ledger
+line: the amount associated with QE-RA2-U (the name immediately
+above), with the remaining names (ZU-SU 70, DI-DI-ZA-KE 52,
+KU-PA3-NU 109, A-RA-NA-RE 105) as separate amounts.  Do the four
+trailing amounts relate to 197 or to each other?
+    trailing amounts: ['70', '52', '109', '105']   sum=336
+    KI-RO value = 197;  197 vs sum(trailing)=336  -> diff -139
+  => 197 != 70+52+109+105 (=336); 197 is NOT a total of the others.
+  Consistent with KI-RO 197 being QE-RA2-U's OWED amount standing
+  alongside (not summing) the other named amounts.  STANDALONE form
+  CONFIRMED; no balancing arithmetic intended.
+
+==============================================================================
+CONTRIBUTOR == DEBTOR ?   (tie to R454 assessment apparatus / R433 hubs)
+==============================================================================
+
+Debtor names (NAME tokens appearing in KI-RO arrears contexts): 17 types.
+Contributor-pole proxy (NAME tokens on HT GRA-bearing tablets): 103 types.
+Overlap (a name that is BOTH a contributor and appears in arrears): 3.
+  Overlapping names: QE-RA₂-U, SA-RU, U-MI-NA-SI
+
+Debtor names by KI-RO tablet:
+    HT1           A-RA-NA-RE, DI-DI-ZA-KE, KU-PA₃-NU, QE-RA₂-U, ZU-SU
+    HT117a        MA-KA-RI-TE, U-MI-NA-SI
+    HT88          DA-TA-RE, KA-JU, KU-PA₃-NU, KU-PA₃-PA₃, PA-JA-RE, SA-MA-RO
+    HT94b         DE-DI, KE-KI-RU, PA-TA-NE, SA-RU, TU-MA
+
+Most frequent debtor-context names (do the R433 hubs recur as debtors?):
+    KU-PA₃-NU        x2
+    MA-KA-RI-TE      x1
+    U-MI-NA-SI       x1  <-- also contributor
+    KU-PA₃-PA₃       x1
+    KA-JU            x1
+    PA-JA-RE         x1
+    SA-MA-RO         x1
+    DA-TA-RE         x1
+    TU-MA            x1
+    PA-TA-NE         x1
+    DE-DI            x1
+    KE-KI-RU         x1
+    SA-RU            x1  <-- also contributor
+    QE-RA₂-U         x1  <-- also contributor
+    ZU-SU            x1
+
+INTERPRETATION: THREE debtor names are verified ALSO on GRA contribution
+tablets -- QE-RA2-U (HT95a), SA-RU (HT86a/HT86b/HT95a), U-MI-NA-SI
+(HT28b) -- i.e. some of the SAME persons/places that contribute grain
+also carry deficits, consistent with one redistributive accounting
+population (R454/R433).  KU-PA3-NU is the most RECURRENT debtor-context
+name (HT1, HT88, HT117a) and a frequent administrative name elsewhere,
+but it does NOT co-occur with GRA, so it is NOT a verified grain
+contributor (self-correction: an earlier draft mis-stated this).  The
+overlap set is SMALL (3 of 17 debtor types) and the 'contributor' proxy
+is coarse (any NAME on a GRA tablet), so the contributor==debtor link is
+SUGGESTIVE, NOT quantitative.  Hard-hedge: N(debtor)=17 types, overlap=3.
+
+==============================================================================
+SIBLING DEFICIT/OPERATOR VOCABULARY near KI-RO (excl. KU-RO totaling)
+==============================================================================
+
+Tokens recurring in the KI-RO line +/-1 window (numerals/commodities/
+dividers/KU-RO excluded), ranked; looking for a co-patterning arrears word:
+    *308               x4
+    OLIV               x4
+    NI                 x2
+    QE-RA₂-U           x1
+    ZU-SU              x1
+    MA-KA-RI-TE        x1
+    U-MI-NA-SI         x1
+    U-SU               x1
+    PU-VIN             x1
+    SA-RU              x1
+    DA-TU              x1
+    GRA+L4+L4          x1
+    *188               x1
+    *23M               x1
+    CYP                x1
+    𐝓                  x1
+    PA₃                x1
+    E+KA               x1
+    KI-*310-RE         x1
+    KA-KI              x1
+
+FINDING: no NON-name lexical sibling recurs with KI-RO more than once
+except structural neighbours.  The notable repeated NAME is KU-PA3-NU
+(see above).  The editors gloss A-DU (HT88 L0) as 'assessment?' -- the
+ONE token that, if its gloss holds, would be the assessment-pole partner
+of KI-RO 'owed', but A-DU co-occurs with KI-RO only on HT88 (N=1), so it
+is a lead, not an established arrears sibling.  No robust KI-RO sibling
+term emerges -- the deficit subsystem is carried by KI-RO + KU-RO alone.
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+KI-RO ('owed'/deficit) is ATTESTED ON 12 HT TABLETS, 16 OCCURRENCES --
+a small, HT-only subsystem (absent at KH/ZA; but HT holds ~53% of all
+tablets, so the site skew is partly a sampling effect).  It is NOT one
+arithmetic object: it splits into 4 STANDALONE owed-amount ledger lines
+(HT1 197, HT15 400, HT34 37, HT30 CYP 8 -- tablets with no KU-RO),
+2 SUBLIST-HEADs of arrears name-lists closed by their own KU-RO (HT88,
+HT94b -- both EXACT on fresh re-derivation), 3 per-row fractional
+RESID-FRAC + 3 closing RESID-INT figures in the HT123+124 table,
+1 inline HEADER label (HT117a), and 3 BARE/damaged tails.  R459's three
+forms REPLICATE and refine into ~6 sub-forms on a fresh census.  The
+clean assessed-delivered-shortfall CYCLE is NOT arithmetically
+reconstructable even on HT123+124a (the per-row 'OLIV - *308 = KI-RO'
+identity fails; final KI-RO 6 is an independent closing figure).  The
+ONLY exact arrears arithmetic is the SUBLIST-HEAD form (KI-RO heads N
+debtors x1 -> KU-RO N: 2/2 EXACT).  Contributor==debtor is SUGGESTED by
+3 debtor names verified on GRA ledgers (QE-RA2-U, SA-RU, U-MI-NA-SI)
+out of 17 debtor types -- suggestive, NOT quantitative.  No robust
+lexical SIBLING of KI-RO emerges (A-DU 'assessment?' is a single-tablet
+lead).  Net: a disciplined PARTIAL -- the arrears MAP is robust and
+descriptive; the balancing CYCLE is mostly a NULL.
+
+ALL DESCRIPTIVE/ADMINISTRATIVE; no phonetic claim; separate from the
+substrate-affiliation inference.  Small N throughout -- hedged.
+
+==============================================================================
+END OF R469 RESULTS
+==============================================================================
