@@ -1,0 +1,216 @@
+==============================================================================
+R486 -- LINEAR A SYLLABARY CV-GRID COVERAGE + HOMOPHONE/VARIANT INVENTORY
+==============================================================================
+
+Descriptive artifact. AB transliteration values = standard scholarly scaffold
+(conventional CV readings transferred from Linear B). NO new phonetic-value or
+substrate claims are made from this grid. Complements R411/R418/R463 (does not
+redo them): this is the inventory/grid layer they presupposed.
+
+Corpus : data/lineara.xyz/inscriptions.json
+Records: 1721  (1712 carry transliteratedWords)
+Sign-list metadata cross-ref: data/lineara.xyz/ideograms.js (592 glyph->value rows)
+Canonical CV grid scaffold   : sign-inventory.md (Younger AB values + *NNN codes)
+Full-catalogue size (R321)   : 96 LA syllabograms (63 AB-shared + 33 A-only)
+
+------------------------------------------------------------------------------
+1. THE THREE SIGN POPULATIONS (token occurrences in the corpus)
+------------------------------------------------------------------------------
+SYLLABOGRAM    distinct=  59  occurrences=  4777
+LOGOGRAM       distinct= 129  occurrences=   733
+STAR           distinct= 117  occurrences=   747
+   .................. (the following are NOT signs; reported for completeness)
+NUMERAL        distinct= 123  occurrences=  1297
+FRACTION       distinct=  58  occurrences=   409
+SEP/EMPTY      distinct=   8  occurrences=  3276
+ALPHA_OTHER    distinct=   0  occurrences=     0
+OTHER          distinct=   9  occurrences=    19
+
+STAR population = the *NNN tokens. Of these, the share also catalogued as
+IDEOGRAMS in ideograms.js (commodity/object signs, e.g. *118 weight, *164,
+*301, *304-*371 series) vs not catalogued:
+   *NNN catalogued as ideogram (metadata): distinct=103 occ=711
+   *NNN NOT in ideogram metadata          : distinct=14 occ=36
+   -> the *NNN population is overwhelmingly UNIDENTIFIED/IDEOGRAPHIC, NOT syllabic;
+      it is kept OUT of the syllabary. (*301 alone = 274 occ, the single most
+      frequent *NNN; treated descriptively, no phonetic value asserted -- cf R439.)
+
+If *NNN and logograms had been (wrongly) folded into the syllabary, the count
+would balloon to 305 distinct tokens. Held apart, the SYLLABARY proper is:
+
+------------------------------------------------------------------------------
+2. SYLLABARY INVENTORY (attested distinct syllabograms, by AB value)
+------------------------------------------------------------------------------
+Distinct syllabograms attested in corpus : 59
+Total syllabogram occurrences            : 4777
+(Full standard LA syllabary catalogue     : 96 signs, R321 -- so the corpus
+ attests 59 of the catalogued syllabograms; the rest are rare/unattested here.)
+
+rank  value  AB      count   bar
+----  -----  -----   -----   ---
+   1  KU     *81       307   ############################################################
+   2  KA     *77       284   ########################################################
+   3  SI     *41       240   ###############################################
+   4  A      *08       202   #######################################
+   5  I      *28       192   ######################################
+   6  RO     *02       187   #####################################
+   7  JA     *57       169   #################################
+   8  TA     *59       165   ################################
+   9  NA     *06       158   ###############################
+  10  TE     *04       156   ##############################
+  11  SA     *31       139   ###########################
+  12  DA     *01       138   ###########################
+  13  NI     *30       135   ##########################
+  14  KI     *67       129   #########################
+  15  RE     *27       125   ########################
+  16  MA     *80       119   #######################
+  17  RA     *60       116   #######################
+  18  TI     *37       111   ######################
+  19  DI     *07       109   #####################
+  20  PA     *03       102   ####################
+  21  MI     *73        96   ###################
+  22  RU     *26        93   ##################
+  23  DU     *51        78   ###############
+  24  RI     *53        77   ###############
+  25  TU     *69        73   ##############
+  26  U      *10        68   #############
+  27  SE     *09        67   #############
+  28  NU     *55        60   ############
+  29  PI     *39        58   ###########
+  30  NE     *24        58   ###########
+  31  SU     *58        55   ###########
+  32  RA2    *76        52   ##########
+  33  WA     *54        48   #########
+  34  ZE     *74        47   #########
+  35  QE     *78        46   #########
+  36  PA3    *56b       45   #########
+  37  QA     *16        45   #########
+  38  ME     *13        43   ########
+  39  ZA     *17        40   ########
+  40  JU     *65        36   #######
+  41  DE     *45        35   #######
+  42  ZU     *79        32   ######
+  43  E      *38        32   ######
+  44  O      *61        29   ######
+  45  PU     *50        24   #####
+  46  WI     *40        22   ####
+  47  JE     *46        17   ###
+  48  TA2    *66        17   ###
+  49  TO     *05        17   ###
+  50  KE     *44        16   ###
+  51  MU     *23        15   ###
+  52  KO     *70        15   ###
+  53  PU2    *29        14   ###
+  54  PO     *11         8   ##
+  55  AU     *85         8   ##
+  56  QI     *21         3   #
+  57  TWE    *87         2   #
+  58  ZO     *20         2   #
+  59  NWA    *48         1   #
+
+------------------------------------------------------------------------------
+3. CV-GRID MAP  (attested cell -> count;  '----'=LinB-grid gap;  '.MISS.'=grid
+   slot exists in scaffold but UNATTESTED in this corpus)
+------------------------------------------------------------------------------
+              -a        -e        -i        -o        -u
+  (V)      A:202      E:32     I:192      O:29      U:68
+   d-     DA:138     DE:35    DI:109      ----     DU:78
+   j-     JA:169     JE:17      ----      ----     JU:36
+   k-     KA:284     KE:16    KI:129     KO:15    KU:307
+   m-     MA:119     ME:43     MI:96      ----     MU:15
+   n-     NA:158     NE:58    NI:135      ----     NU:60
+   p-     PA:102      ----     PI:58      PO:8     PU:24
+   q-      QA:45     QE:46      QI:3      ----      ----
+   r-     RA:116    RE:125     RI:77    RO:187     RU:93
+   s-     SA:139     SE:67    SI:240      ----     SU:55
+   t-     TA:165    TE:156    TI:111     TO:17     TU:73
+   w-      WA:48      ----     WI:22      ----      ----
+   z-      ZA:40     ZE:47      ----      ZO:2     ZU:32
+
+Core grid slots in scaffold (5 vowels x 13 rows = 65): filled-in-scaffold=52, LinB gaps=13
+  of the 52 scaffold slots: ATTESTED in corpus=52, unattested(.MISS)=0
+
+GRID SHAPE (descriptive):
+  * Clean 5-vowel (a/e/i/o/u) CV system. Vowel-only row complete (A E I O U all attested).
+  * FULL consonant series (all 5 vowels present in scaffold AND all attested here):
+      (V), k-, r-, t-
+  * DEFECTIVE series in the standard scaffold (missing vowel slots = LinB-grid gaps):
+      d-   missing -o
+      j-   missing -i/-o
+      m-   missing -o
+      n-   missing -o
+      p-   missing -e
+      q-   missing -o/-u
+      s-   missing -o
+      w-   missing -e/-o/-u
+      z-   missing -i
+  Gap inventory (NULLs): do, ji, jo, mo, no, pe, qo, qu, so, we, wo, wu, zi.
+  These are the STANDARD Linear-A/B CV-grid gaps; reported as NULLs -- no phonemic
+  inference is drawn from them. Note ZU and QI ARE attested in this corpus and so
+  fill cells that the conservative Younger grid (sign-inventory.md) lists as gaps;
+  flagged as a corpus<->reference discrepancy, descriptive only.
+
+------------------------------------------------------------------------------
+4. HOMOPHONE / VARIANT (subscript-numbered) SIGN FAMILIES
+------------------------------------------------------------------------------
+Subscript '2/3' signs are distinct graphemes conventionally read as homophones/
+variants of a base CV value. Below: base count vs variant count (corpus occ).
+Self-correction guard: variants are tallied SEPARATELY from their base, never merged.
+
+family          base               variant   var/base%
+------          ----               -------   ---------
+RA/RA2        RA=116                RA2=52       44.8%
+PA/PA3        PA=102                PA3=45       44.1%
+              PA=102                 PA2=0        0.0%
+TA/TA2        TA=165                TA2=17       10.3%
+PU/PU2         PU=24                PU2=14       58.3%
+PI/PI2         PI=58                 PI2=0        0.0%
+A/A2           A=202                  A2=0        0.0%
+
+Attested variant signs: RA2, PA3, TA2, PU2
+Pattern: each attested '2/3' variant is RARER than its base (10-58% of base freq),
+consistent with specialised/conditioned use rather than a free allograph. RA2 is the
+strongest variant (most frequent), PA3 follows; PA2/PI2/A2 are absent or marginal in
+this corpus. AU/TWE/NWA are not '2/3' homophones but distinct complex-onset/diphthong
+signs (rare: AU/TWE/NWA each <10 occ).
+
+------------------------------------------------------------------------------
+5. FUNCTIONAL LOAD (workhorses vs the long tail)
+------------------------------------------------------------------------------
+  50% of syllabogram tokens carried by the top 13 of 59 signs (51.7% with 13).
+  80% of syllabogram tokens carried by the top 27 of 59 signs (80.3% with 27).
+  90% of syllabogram tokens carried by the top 36 of 59 signs (90.1% with 36).
+
+  Top-10 workhorses: KU, KA, SI, A, I, RO, JA, TA, NA, TE
+     -> 2060 occ = 43.1% of all syllabogram tokens.
+  Long tail: 4 signs occur <=3 times; 1 are hapax (exactly 1).
+     hapax/rare set: QI, TWE, ZO, NWA
+  Shape: a steep Zipfian profile -- a compact core (13 signs for 50% of tokens)
+  does most of the lexical work, with a thin tail of rare/variant signs.
+  (Consistent with the open-syllabary CV system used by R411/R418/R463; not re-derived.)
+
+------------------------------------------------------------------------------
+6. RELATION TO PRIOR ROUNDS (complement, not re-run)
+------------------------------------------------------------------------------
+  R411 (info-theoretic typology, isolating-leaning) and R463 (info-theory) consumed
+    the SIGN STREAM; R486 supplies the underlying INVENTORY they assumed.
+  R418 (phonotactic bigram grammar) operated on CV adjacency; R486 gives the cell
+    census (which CV units exist) without re-testing adjacency.
+  R321 fixed the full-catalogue syllabary size (96); R486 reports the CORPUS-ATTESTED
+    subset and its grid coverage. R439 cautioned on *301 polysemy; R486 keeps *301 in
+    the *NNN (non-syllabic) population and asserts no value for it.
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+Linear A (lineara.xyz, 1721 records) attests 59 distinct AB syllabograms
+(4777 occurrences) -- 52 core CV cells (ALL 52 non-gap grid slots
+attested) plus 7 supplementary/variant signs (RA2 PA3 TA2 PU2 AU TWE NWA).
+It is a near-complete, clean 5-vowel (a/e/i/o/u) CV system: the vowel row is
+complete, d/k/m/n/p/r/s/t are full or near-full series, and j/q/w/z are DEFECTIVE
+exactly at the standard Linear-A/B gaps (ji/jo, qo/qu, we/wo/wu, zi). Homophone
+'2/3' variants (RA2, PA3, TA2, PU2) are real distinct signs but each rarer than its
+base (~10-58%), i.e. specialised not free allographs. A compact core of 13 signs
+carries ~50% and 36 signs ~90% of syllabogram tokens (steep Zipfian). Logograms
+(129 distinct) and *NNN unidentified/ideographic signs (117 distinct, *301-led)
+are held cleanly apart from the syllabary; numerals/fractions excluded (R464 guard).
