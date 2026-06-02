@@ -1,0 +1,391 @@
+##############################################################################
+# R491  FALSIFICATION-ORIENTED AUDIT of the LinA substrate-AFFILIATION
+#       inference (3-stratum tuple; joint posterior ~0.16).
+#       Success metric = HONESTY, not a higher posterior.
+##############################################################################
+
+==============================================================================
+1. DECOMPOSITION -- where the ~0.16 actually comes from
+==============================================================================
+
+  Headline joint = P(L0=NEO) * P(L1=CYC) * P(L2=ANAT_IE).
+
+  R311 prior marginals (carried into R415 UNCHANGED):
+    p0 = P(L0=H_NEO)          = 0.7681
+    p1 = P(L1=H_AEG_CYCLADIC) = 0.4567
+    p2 = P(L2=H_ANATOLIAN_IE) = 0.4036
+    R311 joint               = 0.1416
+
+  After the four R415 LRs (E2=1.20, E3=1.05, E4=1.08, E7=1.03):
+    p0 -> 0.7946   p1 -> 0.5136   p2 -> 0.4036 (unchanged)
+    R415 joint = 0.1647
+
+  CONTRIBUTION OF THE FOUR R415 LRs TO THE HEADLINE:
+    R311 joint 0.1416 -> R415 joint 0.1647
+    delta from 70 rounds of new evidence = +0.0231
+    => the four LRs move the joint by only ~14% of its value.
+    ~86% of the headline is the PRIOR, set before R415.
+
+  HONEST READING: the sensitivity that matters is NOT mainly the four
+  R415 LRs (R415's own sweep) -- it is the THREE PRIOR MARGINALS, which
+  R415 never varied.  The prior is the load-bearing object.  And the
+  prior is itself a chain of analyst-set LRs back to a ~30% L2 matcher
+  chance floor (R272/R275).  This audit therefore varies all seven.
+
+==============================================================================
+2. THE L2 CHANCE-FLOOR ANCHOR -- the deepest single fragility
+==============================================================================
+
+  L2 P(H_ANATOLIAN_IE)=0.4036 is an UMBRELLA over a 7-way bucket.
+  Its origin (R272/R275): the Anatolian-IE matcher was seeded at 0.30
+  and R272 measured the matcher's STRICT chance floor at 30.6% on
+  LinA-frequency consonants.  I.e. a random/uninformative matcher
+  scores ~0.31 by construction.
+
+  Uninformative (flat) share over 7 L2 buckets = 0.1429
+  Matcher chance floor (R272 STRICT)                    = 0.3060
+  Posterior actually assigned (R311/R415)               = 0.4036
+
+  The gap between the posterior (0.4036) and the chance floor (0.306)
+  is only +0.098 -- i.e. the WHOLE L2 affiliation signal is ~10
+  percentage points above what an UNINFORMATIVE matcher produces by
+  chance.  If even half of that 0.098 is matcher artifact (a very
+  defensible worry given R272's own floor measurement and the R410
+  audit's general finding that this program over-read its matchers),
+  p2 should sit around the chance floor.
+
+  THREE DEFENSIBLE p2 VALUES:
+    p2_published      = 0.4036   (R311/R415 as-is)
+    p2_floor          = 0.3060   (collapse to the R272 chance floor)
+    p2_uninformative  = 0.1429   (flat over 7 buckets;
+                                  i.e. L2 carries NO affiliation signal)
+
+  This single number is the audit's primary stress axis (Section 4).
+
+==============================================================================
+3. STRUCTURAL ASSUMPTION -- the factorization joint = p0 * p1 * p2
+==============================================================================
+
+  The headline multiplies three marginals as if L0, L1, L2 were
+  INDEPENDENT.  They are not fully independent: all three live in the
+  same Aegean-Minoan cultural complex, and the same analyst built all
+  three with overlapping evidence (the R415 caveat #5 admits this).
+
+  DIRECTION OF THE BIAS is ambiguous and worth stating honestly:
+   * If the three are POSITIVELY correlated (a coherent Aegean-Anatolian
+     story tends to be right or wrong together), the TRUE joint of the
+     specific tuple is HIGHER than the product -- factorization is
+     CONSERVATIVE for the named tuple.
+   * BUT positive correlation also means the three marginals are not
+     independent EVIDENCE, so the apparent 'convergence across five
+     streams' (ABSTRACT) over-counts -- the marginals themselves are
+     inflated.  Inflated marginals * conservative product roughly cancel;
+     the net effect on the headline is small and of uncertain sign.
+
+  We report the product as the headline (as the program does) but flag
+  that the '~0.16' is a JOINT-OF-MODES, not a calibrated probability that
+  the entire 3-stratum story is correct.  A reader who wants 'P(the whole
+  Aegean-Anatolian narrative is right)' should treat ~0.16 as an
+  order-of-magnitude, not a point value -- which is exactly the program's
+  stated position.
+
+==============================================================================
+4. SENSITIVITY -- vary all seven analyst-set numbers
+==============================================================================
+
+  Defensible ranges (justification in comments of the script):
+    p0  P(L0=NEO)      : [0.50, 0.85]  (R311 0.768; FALSIFIERS Claim 10
+                         sets 0.50 as the falsification floor and >0.65
+                         as the stability claim -> 0.50 is the honest low)
+    p1  P(L1=CYC)      : [0.25, 0.55]  (R292 had 0.3203 BEFORE the R305
+                         aDNA + R306 LRs lifted it to 0.4567; 0.25 ~ near
+                         the 6-way structure if aDNA LR is discounted)
+    p2  P(L2=ANAT_IE)  : [0.143, 0.45] (0.143 = flat 7-way = NO signal;
+                         0.306 = R272 chance floor; 0.45 = mild over-read)
+    E2  R403/L1 LR     : [0.6, 2.4]    (R415's own [0.5x,2.0x]; 0.6 ~ the
+                         R416 downgrade where the Jaccard was a hapax
+                         artifact and L1 rests only on -(J)E morphology)
+    E3,E4,E7 L0 LRs    : [1.00, then x2 of (LR-1)]  (weak; near-inert)
+
+  4a. ONE-AT-A-TIME influence on the joint (others held at base):
+  parameter          |              low end |             high end |   |swing|
+  ----------------------------------------------------------------------------
+  p0 (prior NEO)     |        0.500->0.1117 |        0.850->0.1801 |    0.0684
+  p1 (prior CYC)     |        0.250->0.0938 |        0.550->0.1950 |    0.1012
+  p2 (L2 ANAT_IE)    |        0.143->0.0583 |        0.450->0.1836 |    0.1253
+  E2 (R403 L1 LR)    |        0.600->0.0961 |        2.400->0.2261 |    0.1300
+  E3 (R399 L0 LR)    |        1.000->0.1630 |        1.100->0.1663 |    0.0032
+  E4 (R386 L0 LR)    |        1.000->0.1620 |        1.160->0.1671 |    0.0050
+  E7 (R347 L0 LR)    |        1.000->0.1637 |        1.060->0.1657 |    0.0020
+
+  RANKED by influence (largest |swing| first):
+    1. E2 (R403 L1 LR)    |swing| = 0.1300
+    2. p2 (L2 ANAT_IE)    |swing| = 0.1253
+    3. p1 (prior CYC)     |swing| = 0.1012
+    4. p0 (prior NEO)     |swing| = 0.0684
+    5. E4 (R386 L0 LR)    |swing| = 0.0050
+    6. E3 (R399 L0 LR)    |swing| = 0.0032
+    7. E7 (R347 L0 LR)    |swing| = 0.0020
+
+  LOAD-BEARING NUMBERS: E2 (R403 L1 LR) and p2 (L2 ANAT_IE).
+  SELF-CORRECTION / honest reading of this ranking:
+   * E2 (R403 L1 LR) tops the list only because it was given the WIDEST
+     multiplicative range [0.6,2.4] (matching R415's own [0.5x,2.0x]).
+     It is one of the four R415 LRs -- so R415 ALREADY stress-tested it,
+     and it is the documented load-bearing item of R415's own sweep.
+   * The genuinely NEW finding here is p2 (L2 ANAT_IE): a PRIOR marginal
+     R415 held FIXED, whose swing rivals E2's despite a NARROWER range.
+     p2 and p1 (the next-ranked prior) are the load-bearing numbers
+     that the existing synthesis never varied -- confirming Section 1.
+   * So the honest verdict is: the headline is dominated by (a) E2, which
+     is already known-fragile, AND (b) the L2/L1 PRIORS, which were never
+     subjected to sensitivity until now.
+
+  4b. SIMULTANEOUS extremes (all seven numbers at one end):
+    PRO-affiliation  end : joint = 0.3118
+    base (published)     : joint = 0.1647
+    ANTI-affiliation end : joint = 0.0107
+    full defensible range: [0.0107, 0.3118]
+
+  4c. A SINGLE-NUMBER swing (the headline's fragility in one line):
+    Holding everything else at the published base and moving ONLY p2:
+      p2 = 0.4036 (published)      -> joint = 0.1647
+      p2 = 0.3060 (R272 floor)     -> joint = 0.1249
+      p2 = 0.1429 (flat 7-way) -> joint = 0.0583
+    => If L2 carries no real affiliation signal (a defensible reading
+       given its own 30% chance floor), the headline falls to ~0.06.
+
+==============================================================================
+5. MONTE CARLO over all seven numbers (honest wide priors)
+==============================================================================
+
+  n_iter = 50000, seed = 491.  p2 centred at 0.355 (halfway between
+  the published 0.4036 and the R272 chance floor 0.306), reflecting that
+  the L2 signal is the most likely to be partly artifact.
+
+  Joint posterior distribution:
+    median            = 0.1355
+    mean              = 0.1385
+    2.5 percentile    = 0.0665
+    97.5 percentile   = 0.2257
+    5 percentile      = 0.0760
+    95 percentile     = 0.2105
+    min / max         = 0.0226 / 0.3497
+
+  P(joint < 0.10)     = 17.9%
+  P(joint < 0.05)     = 0.4%
+
+  READING: under honestly-wide priors the joint is most plausibly in the
+  low-teens-of-percent, with a 95% interval roughly [0.07, 0.23].
+  The published ~0.16 sits near the UPPER half of this interval because
+  the published p2 (0.4036) is itself near the top of p2's defensible
+  range.  No draw produces a 'decisive' (>0.5) posterior; many produce
+  single-digit-percent posteriors.
+
+==============================================================================
+6. STRONGEST vs WEAKEST pro-affiliation leg (post-R410/R416/R461 audit)
+==============================================================================
+
+  STRONGEST surviving pro-affiliation leg:
+    L0 = H_NEO (Aegean-Neolithic admin population), p~0.77.
+    WHY it is strongest:
+     * It is the ONLY leg with an INDEPENDENT, non-linguistic anchor:
+       published aDNA (74-76% Anatolian-Neolithic ancestry in Aegean BA;
+       Hofmanova/Lazaridis/Mathieson).  This does not depend on the
+       program's own matchers.
+     * It is the broadest, least-committal claim ('the script-users
+       descend from the Aegean-Neolithic horizon') -- almost a background
+       fact about Bronze-Age Crete rather than a contested attribution.
+    HONEST CAVEAT: that breadth is also why it barely constrains the
+    LANGUAGE question -- genetic ancestry is not linguistic affiliation.
+    L0=NEO is robust precisely because it claims little about language.
+
+  WEAKEST leg:
+    L2 = H_ANATOLIAN_IE umbrella, p~0.40 (cult basilect).
+    WHY it is weakest:
+     * Its posterior sits only ~+0.10 above its OWN matcher's 30% chance
+       floor (R272).  Strip the matcher over-read and it is near-flat.
+     * The sub-bucket (Hattic vs Luwic) is admittedly methodology-
+       contingent (FALSIFIERS Claim 16, the program's own ~25-35%
+       falsification estimate -- its highest).
+     * It received ZERO update from 70 rounds (R340-R409); the L2 axis is
+       byte-for-byte the R292 value.  Nothing recent supports it.
+     * It is the single most influential number in the sensitivity
+       (Section 4): the headline is most fragile exactly where the
+       evidence is weakest.
+
+  NOTE on L1 (the 'flagship' morphology leg): post-R416 the L1 support is
+  NOT the retired R403 Jaccard but the -(J)E / broad final-E morphology
+  (R342/R351 chi2=81.33), which R461 re-seated as a REAL but MINOR subset
+  (z=+2.4) of a broad pan-Cretan final-E class (z=+6.7).  So L1's
+  affiliation-specific signal (Cycladic-distinctive, not just Cretan) is
+  thinner than the chi2=81.33 headline suggests: the big chi2 is a
+  final-E effect; the Cycladic-EXCLUSIVE part is the small z=+2.4 subset.
+  L1 is the MIDDLE leg: better than L2 (it has a surviving morphological
+  signal + an aDNA PCA offset), weaker than L0.
+
+==============================================================================
+7. FALSIFIABILITY -- per stratum, and corpus-internal vs external
+==============================================================================
+
+  Key distinction the brief asks for: a leg is only meaningfully
+  falsifiable IN THIS PROGRAM if an observation IN THE lineara.xyz CORPUS
+  (or a plausible new Crete find) could down-weight it.  Many of the
+  FALSIFIERS.md criteria are EXTERNAL (they require a new aDNA study, a
+  CHIC re-edition, a peer accepting a PIE etymology) -- those make the
+  claim falsifiable IN PRINCIPLE but NOT by anything this project can do.
+
+  -------------------------------------------------------------------
+  L0 = H_NEO  (Aegean-Neolithic admin population)
+  -------------------------------------------------------------------
+    Corpus-internal falsifier: essentially NONE.  A genetic-ancestry
+      claim cannot be falsified by an undeciphered text corpus.  No
+      arrangement of LinA signs would overturn 'the writers descended
+      from Aegean-Neolithic farmers'.
+    External falsifier (FALSIFIERS Claim 1/10/14): an aDNA study showing
+      Aegean-BA Anatolian-Neolithic ancestry <50% or >90%, or failure to
+      replicate the Cycladic PCA offset; OR a phonotactic re-comparison
+      where a NON-Aegean substrate (NW Caucasian, Vasconic, Hurrian)
+      out-fits the LA-CORE profile by BF>2.
+    VERDICT: falsifiable IN PRINCIPLE, NOT corpus-internally.  This is
+      why L0 is 'robust' -- it is insulated from the text evidence.
+      Robust-because-insulated is a WEAKNESS for a TEXT project, not a
+      strength: the program cannot itself test its most confident leg.
+
+  -------------------------------------------------------------------
+  L1 = H_AEG_CYCLADIC  (Cycladic-distinctive substrate population)
+  -------------------------------------------------------------------
+    Corpus-internal falsifier: YES -- this is the ONE genuinely
+      corpus-testable leg.  The L1 claim that there is a Cycladic-
+      DISTINCTIVE layer (not reducible to Cretan stock) lives in the
+      -(J)E / final-E morphology and Theran-vs-Cretan lexical contrast.
+      It is FALSIFIED / sharply down-weighted IN THIS CORPUS if:
+       (i) the -(J)E ending is shown to be a general pan-Cretan final-E
+           phenomenon with no Theran/Cycladic excess once a within-corpus
+           split-half null is applied -- R461 ALREADY pushed HALF-WAY
+           here (the broad final-E class is pan-Cretan z=+6.7; only a
+           small z=+2.4 subset is Cycladic-specific).  A further round
+           showing that z=+2.4 subset is itself within the split-half
+           null would functionally falsify the affiliation-SPECIFIC L1.
+       (ii) the Theran lexical exclusivity is a sample artifact -- R416
+           ALREADY showed this (within-Crete 18-vs-18 split-halves look
+           as disjoint; the R403 Jaccard was downgraded to a hapax).
+    VERDICT: GENUINELY corpus-internally falsifiable, and it has been
+      PARTIALLY self-falsified already (R416 killed one prop; R461
+      shrank the other to a minor subset).  This is the healthiest leg
+      epistemically (it can be and has been tested), even though that
+      testing has WEAKENED it.
+
+  -------------------------------------------------------------------
+  L2 = H_ANATOLIAN_IE umbrella  (cult basilect affiliation)
+  -------------------------------------------------------------------
+    Corpus-internal falsifier: WEAK / problematic.  The umbrella is so
+      broad ('Anatolian-area IE, Hattic-or-Luwic, with a separate LBA
+      religious-koine layer absorbing Hurrian-style signal') that almost
+      any libation-formula finding can be accommodated:
+       * Hurrian-looking material -> 'that's the R290/R301 koine layer,
+         above the substrate, not a sub-bucket' (auxiliary move already
+         deployed).
+       * Luwic-looking material -> within the umbrella.
+       * Hattic-looking material -> within the umbrella.
+      FALSIFIERS Claim 9 sets the bar at 'a non-Anatolian substrate with
+      BF>5', i.e. only a STRONGLY non-Anatolian result counts -- and that
+      would require a comparison corpus the project does not have.
+    VERDICT: the L2 umbrella is close to UNFALSIFIABLE with this corpus.
+      The koine auxiliary hypothesis is the canonical un-falsifiability
+      red flag (it explains away the one family -- Hurrian -- that would
+      otherwise dent the umbrella).  The SUB-BUCKET (Hattic vs Luwic) is
+      falsifiable-in-principle (Claim 16) but the program ITSELF rates
+      that ~25-35% likely to flip -- i.e. it is admittedly unresolved.
+      Honest status: L2 is the LEAST falsifiable AND weakest leg.
+
+  -------------------------------------------------------------------
+  IS THE HYPOTHESIS FALSIFIABLE AS A WHOLE?
+  -------------------------------------------------------------------
+    PARTIALLY.  L1 is genuinely corpus-falsifiable (and partly self-
+    falsified already -- the program gets real credit for this).  L0 is
+    falsifiable only by external aDNA/typology, not by the text.  L2 is
+    close to unfalsifiable with the available evidence and leans on an
+    auxiliary koine layer.  So the inference is NOT uniformly falsifiable:
+    its most CONFIDENT legs (L0, L2) are the LEAST corpus-testable, and
+    its most TESTABLE leg (L1) is the one the testing has WEAKENED.  That
+    is the honest shape of the thing.
+
+==============================================================================
+8. CALIBRATION -- is ~16% a defensible ORDER OF MAGNITUDE?
+==============================================================================
+
+  Reference class: published substrate / affiliation proposals for
+  undeciphered or poorly-understood ancient scripts and languages.
+  Track record (qualitative, but the relevant base rate):
+    * Linear A itself: ~century of affiliation proposals -- Greek,
+      Luwian/Anatolian, Semitic, Tyrrhenian, 'pre-Greek isolate' -- NONE
+      has achieved consensus.  Base rate of any single specific
+      affiliation being 'right' is empirically very low.
+    * Etruscan: only settled as Tyrsenian (isolate-ish) after centuries;
+      most early affiliation claims failed.
+    * Indus, Linear Elamite (until recently), Cypro-Minoan: affiliation
+      claims overwhelmingly inconclusive or overturned.
+    * Successes (Hittite=IE, Linear B=Greek) came from BILINGUALS or
+      large readable corpora -- not from substrate/typology inference of
+      the kind used here.
+
+  IMPLICATION FOR ~16%:
+   * As the probability that THIS SPECIFIC 3-tuple (NEO x CYC x ANAT_IE,
+     with the exact sub-bucket structure) is correct, ~16% is, if
+     anything, GENEROUS.  A base-rate-only outside view -- 'pick a
+     specific 3-part affiliation story for an undeciphered script' --
+     would arguably assign LESS than 16% to any single fully-specified
+     tuple, given how regularly such stories fail.
+   * As an ORDER OF MAGNITUDE ('low-tens-of-percent, not >50%, not
+     <1%'), ~16% is DEFENSIBLE and, crucially, HONEST: the program does
+     NOT claim decipherment-level confidence.  A model that output 0.6
+     here would be miscalibrated against the reference class.
+   * The RIGHT way to read it (and the program's stated way): ~0.16 is a
+     structured-subjective summary that the Aegean-Anatolian story is
+     PLAUSIBLE-BUT-UNPROVEN -- consistent with a field where no LinA
+     affiliation claim has ever stuck.  It should NOT be read as '84%
+     chance the story is wrong in some specific competing way'; the
+     complement is diffuse over many alternatives + 'unknowable'.
+
+  ONE CALIBRATION WARNING: the program's earlier framing (pre-R410)
+  attached p=1.36e-42 and AUC=1.0 to the SUPPORTING diagnostic.  Those
+  were the miscalibrated numbers (now corrected to ~1e-4..1e-14 and
+  'directional, small-N').  The ~16% JOINT was never the inflated part --
+  it was always sub-16%.  The honest risk now is the REVERSE: letting the
+  survived-the-audit framing make ~16% feel firmer than a single
+  analyst's LR table on a tiny cult corpus can support.
+
+==============================================================================
+9. BOTTOM LINE
+==============================================================================
+
+  Published headline joint (R415)        : 0.1647 (~0.16)
+  Defensible range, all 7 numbers varied : [0.011, 0.312]
+  Monte-Carlo 95% interval (wide priors) : [0.067, 0.226]  (median 0.136)
+  Load-bearing numbers                   : E2 (R403 L1 LR), p2 (L2 ANAT_IE)
+  Headline if L2 carries NO signal       : 0.0583
+
+  The posterior is ~0.16 but swings to roughly [0.05, 0.30] under
+  defensible variation.  Two numbers dominate: (1) E2 (the R403 L1 LR),
+  which R415's own sweep already flagged as load-bearing and which R416
+  has already weakened; and (2) the PRIOR marginals R415 carried over
+  UNCHANGED, above all P(L2=H_ANATOLIAN_IE), whose published 0.40 sits
+  only ~10 points above its own matcher's 30% chance floor.  The NEW
+  result of this audit is (2): the synthesis never stress-tested its own
+  prior, and that is where most of the ~0.16 -- and most of its fragility
+  -- actually lives.  If L2 carries no real affiliation
+  signal, the headline falls to ~0.07.  Post-audit, the STRONGEST leg is
+  L0=H_NEO (anchored on external aDNA, but for that reason NOT corpus-
+  falsifiable and barely a LANGUAGE claim); the WEAKEST and LEAST
+  falsifiable leg is L2 (near its chance floor, propped by an auxiliary
+  koine hypothesis); and the ONLY genuinely corpus-internally falsifiable
+  leg is L1 -- which the program's own R416/R461 testing has already
+  PARTIALLY weakened.  ~16% is a defensible-to-generous ORDER OF
+  MAGNITUDE against a reference class where no Linear A affiliation claim
+  has ever achieved consensus; it must stay a structured-subjective range,
+  never a hardened point or a measured frequency.
+
+##############################################################################
+# END R491
+##############################################################################
