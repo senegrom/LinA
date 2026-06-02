@@ -1904,6 +1904,27 @@ administrative continuity-with-reforms (firewalled), distinct site-archives, a
 precisely-diagnosed ~10-slot lexical frontier, and a COMPLETE commodity ladder
 (grain > oil > wine ~ figs ~ olives > aromatics > livestock/textile).
 
+**Round 485-487 validation + inventory batch (June 2026).** R485 (rigor
+milestone) — held-out predictive test of the whole-corpus-fit admin model
+(394 account tablets, leakage-safe 70/30, all rules re-fit on TRAIN only,
+random + majority baselines): the slot-order template PN<CLF<COM<NUM PREDICTS
+held-out entry order at 99.3-99.6% vs ~46% random, so R478 is a genuinely
+GENERATIVE micro-rule, not post-hoc description — while KU-RO presence (weak,
+bal-acc 0.64), genre-from-shape (NULL, 45%<53% majority) and total-position
+(NULL, 43% vs 22%) do NOT generalise: one rigid micro-syntax + a layer of
+contingent chancery choices. R486 — the syllabary inventory as a clean artifact:
+59 syllabograms fill all 52 non-gap cells of a clean 5-vowel CV grid (defective
+exactly at the standard LinB gaps), separated from 129 logograms + 117 *NNN
+signs; homophone variants real but rarer than their base; steep Zipfian load;
+ZU/QI flagged as attested where the conservative grid lists gaps. R487 — the
+flagship *301 mapped end-to-end: 288 attestations, 5 register-conditioned
+functions (80% Wa category-tag / 7% ledger ligature / 6% libation / 3.5%
+count-unit / 3% syllabic), R439 genuine-polysemy UPHELD (the syllabic
+word-building is the only genuinely cross-register function). Net: a VALIDATION
++ INVENTORY layer — the entry-template micro-syntax genuinely generalises
+out-of-sample, the syllabary is a near-complete 5-vowel CV grid, and the pivot
+sign *301 resolves into 5 register-separated functions; affiliation untouched.
+
 ---
 
-*Last updated: 2026-06-02 (Rounds 410-484; critical self-audit + high-power re-analysis + 7 discovery batches; supersedes earlier headline framing of the chain-composite, AUC, and RU-KI-TO-anchor claims; R446 corrects the R444 lexical-core denominator; R453 corrects the R446 *324-DI-RA chancery framing; R466 corrects the SE-TO-I-JA anchor to a Prassa cult vessel; R461 re-seats the -(J)E signal as a minor subset of a broad final-E class; R480 corrects the R378/R457 Khania-textile-hub claim to a roundel-baseline artefact; R481 frames LinA->LinB as administrative continuity-with-reforms, firewalled from the linguistic-affiliation question)*
+*Last updated: 2026-06-02 (Rounds 410-487; critical self-audit + high-power re-analysis + 8 discovery batches; supersedes earlier headline framing of the chain-composite, AUC, and RU-KI-TO-anchor claims; R446 corrects the R444 lexical-core denominator; R453 corrects the R446 *324-DI-RA chancery framing; R466 corrects the SE-TO-I-JA anchor to a Prassa cult vessel; R461 re-seats the -(J)E signal as a minor subset of a broad final-E class; R480 corrects the R378/R457 Khania-textile-hub claim to a roundel-baseline artefact; R481 frames LinA->LinB as administrative continuity-with-reforms, firewalled from the linguistic-affiliation question; R485 shows the entry-template generalises out-of-sample at 99% while document-level structure does not)*

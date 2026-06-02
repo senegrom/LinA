@@ -552,9 +552,61 @@ niche / early Phaistos); the opaque lexical frontier is precisely diagnosed at
 basket-bridging) > CYP/aromatics (specialty) > livestock/textile
 (marginal/NULL). Affiliation remains untouched at ~16%.
 
+## 13. R485-R487 validation + inventory batch (complete)
+
+- **R485 held-out predictive validation (the rigor milestone):** the
+  whole-corpus-fit admin model was tested OUT-OF-SAMPLE (394 account tablets,
+  leakage-safe by-tablet 70/30 split, seed=485, all rules re-fit on TRAIN
+  only, mandatory random + majority baselines). The slot-order template
+  re-derived from TRAIN alone (PN<CLF<COM<NUM) PREDICTS held-out entry order
+  at 99.3% (by-tablet) / 99.6% (by-entry) vs a ~46% random baseline — so R478
+  is a genuinely GENERATIVE micro-rule, not post-hoc description. Everything
+  above the entry line FAILS to generalise: KU-RO/total presence is weak
+  (bal-acc 0.64 / F1 0.25 over a 0.50/0.00 majority), genre-from-document-shape
+  is a NULL (45% < 53% majority), and exact total-position is a NULL (43% vs
+  22% random; only the coarse "sits low" tendency survives, = majority). Clean
+  honest split: ONE rigid generative micro-syntax (slot order) + a layer of
+  CONTINGENT chancery choices (totalling, genre, placement) the descriptive
+  model does NOT predict. Self-corrected an early Task-3 overstatement. This
+  directly serves the anti-narrative-hardening discipline.
+- **R486 syllabary CV-grid inventory:** the sign inventory serialised as a
+  clean artifact — 59 syllabograms (4777 occ) filling all 52 non-gap cells of
+  a clean 5-vowel a/e/i/o/u CV grid (j/q/w/z defective exactly at the standard
+  LinB gaps), cleanly separated from 129 logograms and 117 *NNN unidentified/
+  ideographic signs (*301-led; numerals/fractions excluded, R464 guard).
+  Homophone "2/3" variants (RA2/PA3/TA2/PU2) are real but each rarer than the
+  base (specialised, not free allographs); steep Zipfian load (13 signs ~50%,
+  36 signs ~90%). Flags ZU/QI as corpus-attested cells the conservative
+  Younger grid lists as gaps. AB values used as the standard descriptive
+  scaffold only — no new phonetic-value or substrate claim.
+- **R487 *301 flagship consolidated profile:** the corpus's pivot sign mapped
+  end-to-end — 288 attestations, 5 register-conditioned functions: 80%
+  HT-Wa-nodule CATEGORY TAG (the R464 block), 7% ledger/commodity LIGATURE
+  (KH *301+*311), 6% LIBATION element (A-TA-I-*301-WA-JA, R462), 3.5%
+  COUNT-UNIT (R440), 3% productive SYLLABIC in-word. The four admin/cult roles
+  are each single-register (no inscription mixes two); only the SYLLABIC
+  function genuinely crosses registers — exactly as a phonographic value
+  should — which re-verifies R439's GENUINE-POLYSEMY verdict (one sign building
+  words with 22 distinct adjacent syllabograms). *301 alone among the *30x
+  family spans all four functions at scale. FUNCTION-recovery only; *301
+  remains undeciphered.
+
+Net: the program now has a VALIDATION + INVENTORY layer on top of the assembled
+system. The entry-template micro-syntax is shown to genuinely GENERALISE
+out-of-sample (R485) while document-level structure is honestly shown
+contingent; the syllabary is a clean near-complete 5-vowel CV grid (R486); and
+the flagship *301 is resolved into 5 register-separated functions (R487). The
+descriptive program is now broad, deep, internally cross-checked, AND
+out-of-sample validated where validation is possible. Affiliation remains an
+explicitly-flagged ~16%-posterior hypothesis, untouched by any of this.
+
 ---
 
-*Authoritative as of git round R484 (commit chain through cb02063;
+*Authoritative as of git round R487 (commit chain through 817d4dd;
+supersedes the R484/R480/R475/R452/R417 chain references below). Descriptive
+findings are robust; the affiliation inference is a ~16%-posterior hypothesis.
+
+(prior footer:) Authoritative as of git round R484 (commit chain through cb02063;
 supersedes the R480/R475/R452/R417 chain references below). Descriptive
 findings are robust; the affiliation inference is a ~16%-posterior hypothesis.
 This document governs over EXECUTIVE_SUMMARY.md (R72-era, superseded) and the
