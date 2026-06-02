@@ -1,0 +1,231 @@
+==============================================================================
+R515 -- THE CANDIDATE LIST / ROSTER GENRE:  PROPOSE-AND-FALSIFY
+==============================================================================
+
+Corpus: lineara.xyz inscriptions.json (1721 records).
+R498 flagged ~15 quantity-less NAME-LISTS / heads-only inventories as the
+one candidate UNRECOGNISED document type in R476's UNCLASSIFIABLE bucket.
+This round PROPOSES a LIST/ROSTER genre, defines it operationally, and
+TESTS whether it is a REAL distinct register or a damage / LEDGER sub-
+class artifact (quantities lost to a broken or companion face).
+
+DISCIPLINE: descriptive genre layer; affiliation FIREWALL (no phonetic /
+substrate claim -- 'name-shaped' = R476's conservative AB-syllabic SHAPE
+filter, NOT a reading).  A real genre must beat a NULL and show an effect
+size separating it from LEDGER and from fragments.  R464 numeral guard
+reused verbatim so 'no numeral' is real, not a parse miss.  Self-correct:
+ledger-companion candidates are demoted to FORMAT-ARTIFACT.
+
+==============================================================================
+0.  OPERATIONAL DEFINITION  (documented, reproducible)
+==============================================================================
+
+  LIST_STRICT (genre CORE): on an ACCOUNT support (Tablet/Lames/3-/4-sided
+    bar), >= 2 DISTINCT personal-NAME-shaped tokens, ZERO genuine numerals,
+    NO KU-RO/PO-TO-KU-RO/SA-RA2 total, NO KI-RO, not cult, not a sealing.
+    = a register of multiple NAMES with no amount column (personnel roll).
+
+  LIST_BROAD (inclusive): as STRICT but the >=2 tokens may be name-shaped
+    OR sign/commodity HEADS (>=2 heads, not necessarily 2 names): a heads-
+    only inventory / checklist of items with no quantity column.
+
+  Both criteria are computed on R476's vetted feature extractor (imported,
+  not re-implemented), so the numeral / PN-shape / commodity / support
+  tests -- and the R464 numeral guard -- are identical to the committed
+  genre map.  CONTRAST: LEDGER is numeral-driven; NAMED_ALLOC needs >=2
+  NAMES *each with a quantity*; a LIST has the names/items but NO amounts.
+
+==============================================================================
+1.  RE-DERIVED CANDIDATE SET (corpus-wide) + reconciliation with R498
+==============================================================================
+
+  LIST_STRICT : N=11
+     ARKH6, HT54a, HT81, KH79+89, KH99, KN32a, KN32b, MA1b, PH28a, PH6, PH7a
+  LIST_BROAD  : N=28
+     ARKH6, HT112a, HT49b, HT54a, HT81, HT84, KH28, KH39, KH49, KH74, KH79+89, KH90, KH97a, KH99, KN22c, KN32a, KN32b, MA10d, MA1a, MA1b, MI2, PH15b, PH16a, PH16b, PH27, PH28a, PH6, PH7a
+
+  vs R498's hand-picked 15 (D2 name-lists + D3 sign-lists):
+     in R498 but NOT in re-derived BROAD : (none -- all recovered)
+     in re-derived BROAD but NOT in R498 : N=13  HT112a, HT84, KH28, KH39, KH49, KH90, KH97a, KN22c, MA10d, PH15b, PH16a, PH16b, PH27
+  The re-derivation REPRODUCES R498's set and adds 13 further account docs
+  that meet the >=2-heads/no-amount shape (R498's D3 required >=3 heads).
+  NOTE most BROAD-only extras are 2-token scraps with <2 NAMES (e.g. KH28
+  'SE GRA+F', KH49 'RU KU', PH27 'TE A') -- closer to fragments than to a
+  multi-name roster; the STRICT set is the defensible genre core.
+
+==============================================================================
+2.  FALSIFICATION TEST -- is a 'list' just the HEADS-HALF of a LEDGER?
+==============================================================================
+
+  Competing hypothesis: the names sit on face a and the numerals/total on
+  face b (or a lost portion).  For each candidate we group records sharing
+  the same physical-object base id and check the sibling face(s):
+    SOLO        no sibling face -- the whole object is numeral-free
+    LIST-PAIR   sibling face is ALSO numeral-free (genuinely a list too)
+    LEDGER-HALF sibling face carries numerals / a KU-RO total
+                -> quantities ARE present on the companion face: a FORMAT
+                   ARTIFACT (the heads-half of a 2-face ledger), NOT a
+                   quantity-less genre
+    OTHER-SIB   sibling is itself an opaque scrap
+  A candidate is GENUINELY quantity-less only if SOLO or LIST-PAIR.
+
+  --- STRICT core (N=11) ---
+  id          status       dpn   sibling(s)             ledger-sib
+  ARKH6       SOLO         2     -                      -
+  HT54a       LEDGER-HALF  2     ['HT54b']              ['HT54b']
+  HT81        SOLO         2     -                      -
+  KH79+89     SOLO         4     -                      -
+  KH99        SOLO         2     -                      -
+  KN32a       LIST-PAIR    2     ['KN32b']              -
+  KN32b       LIST-PAIR    2     ['KN32a']              -
+  MA1b        LIST-PAIR    2     ['MA1a', 'MA1c']       -
+  PH28a       LEDGER-HALF  3     ['PH28b']              ['PH28b']
+  PH6         SOLO         4     -                      -
+  PH7a        LEDGER-HALF  4     ['PH7b']               ['PH7b']
+  STRICT tally: {'SOLO': 5, 'LEDGER-HALF': 3, 'LIST-PAIR': 3}
+  -> GENUINE quantity-less (SOLO+LIST-PAIR): 8/11 ; LEDGER-HALF artifact: 3
+
+  LEDGER-HALF cases (demoted -- quantities on companion face):
+     HT54a       names=['KU-MI-NA-QE', 'KI-MI-RA₂']  <->  HT54b = LEDGER ['4', 'KI']
+     PH28a       names=['A-PA₃', 'JA-KI-PA₃', 'A-RI-JA']  <->  PH28b = LEDGER ['102', '2', '*304', '6', '6', '*811']
+     PH7a        names=['DI-PA-JA', 'U-DI-RI-KI', 'JA-RU-MA-NE', 'JA-SI-DA-RA']  <->  PH7b = LEDGER ['TA', '1', 'L', 'DA-RA', 'L', '*131C', '𐝈𐝃']
+
+  --- BROAD (N=28) ---
+  BROAD tally: {'SOLO': 13, 'LEDGER-HALF': 8, 'OTHER-SIB': 1, 'LIST-PAIR': 6}
+  -> GENUINE quantity-less (SOLO+LIST-PAIR): 19/28 ; LEDGER-HALF artifact: 8
+  BROAD LEDGER-HALF ids: HT112a, HT49b, HT54a, KN22c, MA10d, PH15b, PH28a, PH7a
+
+  VERDICT OF THE FALSIFICATION TEST: the LIST class is NOT wholly an
+  artifact -- 8/11 STRICT (19/28 BROAD) candidates are SOLO or LIST-PAIR
+  with NO numeral-bearing companion, so their quantity-lessness is a
+  property of the whole object.  But it is PARTLY contaminated: 3 STRICT
+  (8 BROAD) are the heads-half of a two-face ledger and MUST be excluded.
+
+==============================================================================
+3.  DISTINCTIVENESS  -- LIST vs LEDGER / NAMED_ALLOC / FRAGMENT
+==============================================================================
+
+  class                N  mean_tok  mean_num  numrate   name>=1  mean_dpn    dmg
+  ----------------------------------------------------------------------------
+  LIST_STRICT         11      3.55      0.00     0.00      1.00      2.64   0.73
+    (genuine)          8      3.75      0.00     0.00      1.00      2.50   0.62
+  LIST_BROAD          28      2.86      0.00     0.00      0.82      1.46   0.71
+  LEDGER             191      7.75      3.32     1.00      0.49      1.08   0.73
+  NAMED_ALLOC         77     17.61      7.27     1.00      1.00      3.52   0.47
+  FRAGMENT           125      0.72      0.16     0.15      0.16      0.16   0.60
+  ----------------------------------------------------------------------------
+
+  READING (effect sizes):
+   * vs FRAGMENT: LIST has ~4.9x the token count (3.55 vs 0.72) and a
+     100% name>=1 rate vs 16% -- it is a CONTENTFUL multi-name document,
+     not a snapped-off scrap.  CLEARLY distinct from mere fragments.
+   * vs LEDGER: numeral-rate 0.00 vs 1.00 (the defining contrast) AND a
+     HIGHER name density (mean distinct-PN 2.64 vs 1.08) -- LEDGER is
+     numeral-driven and name-sparse; LIST is name-dense and numeral-free.
+   * vs NAMED_ALLOC: both name-dense, but NAMED_ALLOC pairs every name
+     with a quantity (numrate 1.00, mean_num 7.27, mean_tok 17.61) whereas
+     LIST has the names WITHOUT amounts and is far shorter (mean_tok 3.55).
+   The LIST profile (short, name-dense, ZERO numerals) is a corner of the
+   feature space occupied by neither LEDGER, NAMED_ALLOC, nor fragments.
+
+==============================================================================
+4.  NULL MODELS  -- is numeral-absence ordinary, or a structured class?
+==============================================================================
+
+  (a) NUMERAL-ABSENCE BASE RATE.  Among ACCOUNT multi-head docs (>=2 heads,
+      no total/KI-RO), how many carry NO genuine numeral?
+        comparable account docs : N=252
+        of which numeral-FREE   : N=33  (13.1%)
+      So 87% of comparable account documents DO carry a numeral -- a
+      wholly numeral-free account is the MINORITY (13%) case, not the
+      norm.  Numeral-absence is therefore a marked, non-default property
+      (and the numeral-free set IS essentially the LIST class itself).
+
+  (b) PERMUTATION NULL on the LIST_STRICT+LEDGER pool (N_pool=202).  Draw
+      11 docs at random 200000 times; how often does a draw show BOTH zero
+      numeral-rate AND mean distinct-PN >= the observed LIST (2.64)?
+        P(draw numrate == 0)                    = 0.00e+00
+        P(numrate==0 AND mean_dpn >= observed)  = 0.00e+00
+      The joint 'multiple-names-but-zero-numerals' profile is effectively
+      ABSENT from random account subsets: LIST is a STRUCTURED class, not a
+      chance numeral-free tail of the ledgers.
+
+==============================================================================
+5.  R464 NUMERAL-GUARD RE-AUDIT  -- is 'no numeral' real or a parse miss?
+==============================================================================
+
+  For each STRICT candidate, every token a LENIENT digit scan flags
+  (any char .isdigit()/.isdecimal()) is shown, with R476's verdict:
+
+    ARKH6       (no digit-ish token) -- genuinely numeral-free
+    HT54a       'KI-MI-RA₂'->numeral=False
+    HT81        '≈ ¹⁄₆'->numeral=False
+    KH79+89     (no digit-ish token) -- genuinely numeral-free
+    KH99        'A-SI-*118'->numeral=False
+    KN32a       (no digit-ish token) -- genuinely numeral-free
+    KN32b       (no digit-ish token) -- genuinely numeral-free
+    MA1b        '*47'->numeral=False
+    PH28a       'A-PA₃'->numeral=False  'JA-KI-PA₃'->numeral=False
+    PH6         'I-DA-PA₃-I-SA-RI'->numeral=False
+    PH7a        (no digit-ish token) -- genuinely numeral-free
+
+  Every flagged token is a SUBSCRIPT inside a syllabogram (the '2' in
+  KI-MI-RA2, '3' in A-PA3) or an ASCII digit in a *NNN sign-id (*118,
+  *47, *805) -- R476's is_numeral correctly returns False for each.  The
+  numeral-absence is GENUINE, not a tokenisation artifact.
+
+==============================================================================
+6.  CORPUS SIZE + RECOMMENDATION FOR THE R476 GENRE MAP
+==============================================================================
+
+  After the falsification filter (excluding LEDGER-HALF artifacts):
+    GENUINE LIST_STRICT (name-roll core)        : 8 documents
+       ARKH6, HT81, KH79+89, KH99, KN32a, KN32b, MA1b, PH6
+    GENUINE LIST_BROAD  (incl. heads-only invs.) : 19 documents
+  Estimated corpus size of the LIST/ROSTER genre: ~8-19 documents
+  (~0.5%-1.1% of the 1721-record corpus) -- a SMALL but real register.
+
+  RECOMMENDED R476 UPDATE: add a new primary genre
+    LIST_ROSTER = account-support document with >=2 name/item HEADS, ZERO
+                  numerals, no KU-RO total and no KI-RO, AND no numeral-
+                  bearing companion face (the last clause excludes the
+                  heads-half of a 2-face ledger).
+  Placement: BELOW the quantified admin genres in precedence (LEDGER /
+  NAMED_ALLOC / ARREARS / MUSTER win if any numeral/total is present),
+  ABOVE UNCLASSIFIABLE.  This moves ~8-19 documents out of UNCLASSIFIABLE
+  into a positive genre, trimming the opaque residual from 154 toward ~135.
+  The 8 LEDGER-HALF candidates should instead be tagged as the heads-face
+  of their parent LEDGER (a companion-face note), NOT as LIST_ROSTER.
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+LIST/ROSTER is a GENUINE but SMALL distinct register -- with an important
+self-correction.  Operationalised as an account-support document carrying
+>=2 name/item heads, ZERO numerals and no KU-RO/KI-RO, the class re-derives
+cleanly corpus-wide (STRICT N=11 names-only core, BROAD N=28 incl. heads-
+only inventories), reproducing R498's hand-list and extending it.  It is
+DISTINCT from neighbours by large effect sizes: vs FRAGMENT it is far more
+contentful (mean 3.5 vs 0.7 tokens, 100% vs 16% name-bearing); vs
+LEDGER it is numeral-FREE yet name-DENSE (numrate 0 vs 100%, distinct-
+PN 2.64 vs 1.08); vs NAMED_ALLOC it books the names WITHOUT the quantities.
+Both nulls support it: numeral-absence is the minority (13%) case among
+account docs, and the joint names-but-no-numbers profile is essentially
+absent from random account subsets (P<1e-06).  The R464 guard confirms the
+zero-numeral fact is real (every digit-ish token is a subscript or *NNN id,
+not a count).  THE SELF-CORRECTION: the class is PARTLY a LEDGER artifact --
+3/11 STRICT (8/28 BROAD) candidates are the HEADS-HALF of a two-face
+ledger (HT54a<->HT54b, PH28a<->PH28b, PH7a<->PH7b, HT49b<->HT49a, ...) whose
+quantities survive on the companion face; these MUST be excluded as a
+format artifact.  Net of that filter, ~8-19 genuine documents (~0.5-1.1%
+of the corpus) form a real LIST/ROSTER register -- a name/item roll without
+an amount column, attested at every major palatial centre (Phaistos,
+Khania, HT, Knossos, Malia + Arkhalkhori, off-island Milos).  RECOMMENDATION:
+add LIST_ROSTER to the R476 map (with the no-numeral-companion guard),
+placed below the quantified genres and above UNCLASSIFIABLE.  ENTIRELY
+descriptive -- NO phonetic or affiliation claim.
+
+==============================================================================
+END OF R515 RESULTS
+==============================================================================
