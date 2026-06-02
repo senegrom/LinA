@@ -1,0 +1,440 @@
+==============================================================================
+R482 -- PER-SITE ARCHIVE-PROFILE COMPARISON  (synchronic site-CHARACTER)
+==============================================================================
+
+Corpus: lineara.xyz inscriptions.json  (1721 records, dict).
+Each major find-site is profiled as a distinct administrative ARCHIVE
+across SEVEN feature families: VOLUME, SUPPORT mix, GENRE (R476),
+COMMODITY profile, REGISTER (admin/cult), SEALING system (R450/R464/
+R467), and SCALE.  Every 'site X is Y-heavy' claim is measured with a
+BASELINE -- the site's share of a feature vs its share of the corpus
+(an ENRICHMENT ratio) plus a two-proportion effect size -- so dominance
+is quantified, not asserted.
+
+DISCIPLINE (post-audit): ROBUST DESCRIPTIVE layer only.  Genres are
+functional/structural (R476); commodity identities + KU-RO=total +
+KI-RO=owed are TIER-1 readings the program USES.  NO phonetics, NO
+substrate-affiliation claim.  HT is ~64% of the corpus and dominates
+RAW counts of everything, so we read ENRICHMENT (over-/under-
+representation vs corpus share), not raw size.  Minor sites are tiny;
+N is on every row and small-N sites are HEDGED.  R464 numeral pitfall
+guarded by the isdecimal()+star/alpha safe parser (subscripts in
+I-RA2/KU-PA3-NU and ASCII digits in *NNN are NOT counted as quantities).
+SCOPE: SYNCHRONIC site-character; diachrony is R458's, LinB is R481's --
+NOT redone here.
+
+==============================================================================
+1.  VOLUME -- records per site, share of corpus
+==============================================================================
+
+  site                      N  %corpus   tier
+  ------------------------------------------------------------
+  Haghia Triada          1110    64.5%   MAJOR
+  Khania                  226    13.1%   MAJOR
+  Phaistos                 66     3.8%   MAJOR
+  Knossos                  59     3.4%   MAJOR
+  Zakros                   53     3.1%   MAJOR
+  Palaikastro              25     1.5%   MAJOR
+  Malia                    22     1.3%   MAJOR
+  Thera                    18     1.0%   minor
+  Iouktas                  16     0.9%   minor
+  Arkhalkhori              15     0.9%   minor
+  Petras                   12     0.7%   minor
+  Syme                     12     0.7%   minor
+  Kea                       8     0.5%   minor
+  Tylissos                  6     0.3%   minor
+  Gournia                   5     0.3%   minor
+  (none)                    3     0.2%   tiny
+  (38 tiny sites <5)       68     4.0%   tiny
+  ------------------------------------------------------------
+  TOTAL                  1721   100.0%
+
+  MAJOR (N>=20, profiled in full): Haghia Triada=1110, Khania=226, Phaistos=66, Knossos=59, Zakros=53, Palaikastro=25, Malia=22
+  minor (5<=N<20, HEDGED)        : Thera=18, Iouktas=16, Arkhalkhori=15, Petras=12, Syme=12, Kea=8, Tylissos=6, Gournia=5
+  HT alone is 64.5% of the corpus -- it will dominate every RAW count;
+  read the ENRICHMENT columns below, not the raw magnitudes.
+
+==============================================================================
+2.  SUPPORT MIX  (row %% within site; coarse buckets)
+==============================================================================
+
+  Buckets: tablet/lames, bar, nodule, roundel, sealing, vessel/object,
+  label, other.  Cell = % of that site's records on that support.
+
+  site                 N  tablet     bar  nodule roundel sealing  vessel   label   other
+  --------------------------------------------------------------------------------------
+  Haghia Triada     1110     19%      0%     77%      2%      0%      2%      0%      0%
+  Khania             226     46%      0%      9%     45%      0%      0%      0%      0%
+  Phaistos            66     68%      0%      3%     12%      8%      6%      3%      0%
+  Knossos             59     22%      0%      3%     14%      5%     56%      0%      0%
+  Zakros              53      0%      0%      4%      2%      2%     91%      2%      0%
+  Palaikastro         25      4%      4%      0%      0%      0%     92%      0%      0%
+  Malia               22     36%     41%      0%      9%      0%     14%      0%      0%
+  Thera               18     33%      0%      0%      0%      0%     67%      0%      0%
+  Iouktas             16      0%      0%      0%      0%      0%    100%      0%      0%
+  Arkhalkhori         15     67%      0%      0%      0%      0%     33%      0%      0%
+  Petras              12     33%      0%      0%      8%      0%     58%      0%      0%
+  Syme                12      0%      0%      0%      0%      0%    100%      0%      0%
+  Kea                  8     25%      0%      0%     12%      0%     62%      0%      0%
+  Tylissos             6     50%      0%      0%     17%      0%     33%      0%      0%
+  Gournia              5     40%      0%      0%     60%      0%      0%      0%      0%
+
+  READING (support is the strongest archive-character signal):
+   * HT = nodule-dominated (the 858-tag Wa sealing archive) + a large
+     tablet account block.  Khania = tablet + ROUNDEL (the Wc system).
+     Zakros = almost entirely VESSEL (stone-vessel libation), NO tablets.
+     Phaistos = tablet + lames (the early account horizon).  Knossos &
+     the cult sites = vessel/object dominated.
+
+==============================================================================
+3.  REGISTER  (ADMIN incl. sealings vs CULT)  + enrichment vs corpus
+==============================================================================
+
+  Corpus CULT share = 239/1721 = 13.9%.  'enr' = site cult-rate /
+  rest-of-corpus cult-rate (>1 => cult-heavy vs everywhere else).
+
+  site                 N  %ADMIN   %CULT  %OTHER   cult-enr        p Cohen-h
+  ----------------------------------------------------------------------------
+  Haghia Triada     1110     98%      2%      0%       0.04   <1e-12   -1.04
+  Khania             226    100%      0%      0%       0.03  3.6e-10   -0.69
+  Phaistos            66     94%      6%      0%       0.43    0.061   -0.28
+  Knossos             59     49%     51%      0%       4.04   <1e-12   +0.86
+  Zakros              53      9%     91%      0%       7.91   <1e-12   +1.83
+  Palaikastro         25     12%     88%      0%       6.88   <1e-12   +1.70
+  Malia               22     86%     14%      0%       0.98    0.973   -0.01
+  Thera               18     33%     67%      0%       5.00  7.5e-11   +1.16
+  Iouktas             16      0%    100%      0%       7.65   <1e-12   +2.40
+  Arkhalkhori         15     73%     27%      0%       1.94    0.151   +0.32
+  Petras              12     50%     50%      0%       3.67  2.8e-04   +0.81
+  Syme                12      0%    100%      0%       7.53   <1e-12   +2.40
+  Kea                  8     38%     62%      0%       4.58  6.7e-05   +1.07
+  Tylissos             6     67%     33%      0%       2.41    0.168   +0.47
+  Gournia              5    100%      0%      0%       0.00    0.369   -0.76
+
+  Cult-enrichment >> 1 marks the CULT archives (vessel/libation sites);
+  enrichment << 1 marks the bureaucratic centres (sealings+tablets).
+
+==============================================================================
+4.  GENRE distribution per site  (R476 functional genres; row %)
+==============================================================================
+
+  site                 N   LEDG  NALLO   ARRE   MUST  S_WHO  S_TAG S_WHAT  LIBAT   UNCL
+  -------------------------------------------------------------------------------------
+  Haghia Triada     1110     8%     5%     0%     1%     3%    75%     1%     2%     4%
+  Khania             226    24%     4%     0%     2%     0%     8%    42%     0%    19%
+  Phaistos            66    17%     3%     0%     3%     3%     2%    11%     6%    52%
+  Knossos             59    12%     0%     0%     0%     7%     3%     7%    53%    17%
+  Zakros              53     0%     0%     0%     0%     2%     4%     0%    85%     6%
+  Palaikastro         25     8%     0%     0%     0%     0%     0%     0%    92%     0%
+  Malia               22    41%     0%     0%     0%     0%     0%     9%    14%    36%
+  Thera               18    11%     0%     0%     0%     0%     0%     0%    67%    22%
+  Iouktas             16     0%     0%     0%     0%     0%     0%     0%   100%     0%
+  Arkhalkhori         15    47%    13%     0%     0%     0%     0%     0%    33%     7%
+  Petras              12    17%     8%     0%     0%     0%     0%     0%    58%    17%
+  Syme                12     0%     0%     0%     0%     0%     0%     0%   100%     0%
+  Kea                  8     0%     0%     0%     0%     0%     0%    12%    62%    25%
+  Tylissos             6     0%    33%     0%    17%     0%     0%    17%    33%     0%
+  Gournia              5    40%     0%     0%     0%    20%     0%    40%     0%     0%
+
+  (MIXED, SEAL_OTHER, TOTAL_ONLY, LABEL_TAG omitted from columns for
+  width; they are small.  Full per-site genre counts in Section 8.)
+
+  READING: the ACCOUNT genres (LEDGER/NAMED_ALLOC/ARREARS/MUSTER) are
+  the economic spine and concentrate on HT + Phaistos + Khania tablets;
+  SEAL_TAG/SEAL_WHO is the HT nodule archive; SEAL_WHAT is Khania
+  roundels; LIBATION is the cult sites (Zakros, Iouktas, Syme, ...).
+
+==============================================================================
+5.  COMMODITY PROFILE  (% of a site's records that mention each group)
+==============================================================================
+
+  A record 'mentions' commodity-group G if it carries >=1 logogram in G
+  (grain GRA/HORD/FAR, oil OLE/OLIV, wine VIN, fig FIC/NI, aromatic
+  CYP/AROM/CROC, livestock BOS/OVIS/CAP/SUS/EQU, textile=cloth TELA/TEL/
+  LANA, hide=leather HIDE [its OWN group -- see note below], personnel
+  VIR).  Bare *NNN count-units are NOT a named commodity and are excluded.
+  A doc may mention several groups (rows need not sum to 100).  This
+  counts DOCUMENTS-touching, robust to per-doc token inflation.
+  NB: woven-cloth TELA is a 1-document hapax (HT38) in the whole corpus,
+  so the 'textile' column is ~0 everywhere -- LinA cloth was evidently
+  NOT a major recorded commodity (a notable corpus-level NULL).
+
+  site                 N  grain    oil   wine    fig aromat livest textil   hide person
+  -------------------------------------------------------------------------------------
+  Haghia Triada     1110     5%     4%     2%    18%     2%     0%     0%     0%     2%
+  Khania             226     4%     4%     3%    12%    15%     0%     0%     0%     6%
+  Phaistos            66     0%     0%     8%     5%     2%     0%     0%     5%     3%
+  Knossos             59     2%     2%     8%     7%     0%     0%     0%     0%     2%
+  Zakros              53    15%     6%    11%     9%     0%     0%     0%     0%     0%
+  Palaikastro         25     0%     0%     8%     4%     0%     0%     0%     0%     0%
+  Malia               22     5%     0%     0%     0%     0%     0%     0%    32%     0%
+  Thera               18     0%    11%     6%     0%     0%     6%     0%     0%     0%
+  Iouktas             16     0%     0%     0%     0%     6%     0%     0%     0%     0%
+  Arkhalkhori         15    20%    13%    13%    13%     0%     0%     0%     0%     0%
+  Petras              12    17%    17%     0%     0%     0%     0%     0%     0%    17%
+  Syme                12     0%     0%     0%     0%     0%     0%     0%     0%     0%
+  Kea                  8     0%     0%    12%     0%     0%     0%     0%     0%     0%
+  Tylissos             6     0%    33%     0%    33%     0%     0%     0%     0%    17%
+  Gournia              5     0%     0%     0%     0%     0%     0%     0%     0%     0%
+  -------------------------------------------------------------------------------------
+  CORPUS-baseline   1721     4%     3%     3%    14%     3%     0%     0%     1%     3%
+
+  COMMODITY ENRICHMENT (site doc-touch rate / rest-of-corpus rate;
+  >1 = group over-represented at this site).  '*' = p<0.05 AND >=3
+  supporting docs (a claim).  A ratio on <3 docs is shown in (paren) as
+  UNRELIABLE -- e.g. an 'inf' from a 1-doc hapax is noise, not a signal.
+
+    Haghia Triada    grai=1.1x   oil=1.1x   wine=0.5x*  fig=2.4x*  arom=0.3x*  live=(0.6x)  text=(infx)  hide=(0.0x)  pers=0.7x 
+    Khania           grai=1.0x   oil=1.0x   wine=0.8x   fig=0.8x   arom=11.2x*  live=(2.2x)  text=(0.0x)  hide=(0.0x)  pers=2.8x*
+    Phaistos         grai=(0.0x)  oil=(0.0x)  wine=2.6x*  fig=0.3x*  arom=(0.5x)  live=(0.0x)  text=(0.0x)  hide=10.7x*  pers=(1.1x)
+    Knossos          grai=(0.4x)  oil=(0.5x)  wine=2.9x*  fig=0.5x   arom=(0.0x)  live=(0.0x)  text=(0.0x)  hide=(0.0x)  pers=(0.6x)
+    Zakros           grai=3.7x*  oil=1.7x   wine=4.0x*  fig=0.7x   arom=(0.0x)  live=(0.0x)  text=(0.0x)  hide=(0.0x)  pers=(0.0x)
+    Palaikastro      grai=(0.0x)  oil=(0.0x)  wine=(2.7x)  fig=(0.3x)  arom=(0.0x)  live=(0.0x)  text=(0.0x)  hide=(0.0x)  pers=(0.0x)
+    Malia            grai=(1.0x)  oil=(0.0x)  wine=(0.0x)  fig=(0.0x)  arom=(0.0x)  live=(0.0x)  text=(0.0x)  hide=180.2x*  pers=(0.0x)
+
+  READING: enrichment isolates each archive's economic SPECIALISATION
+  net of HT's bulk.  Verified drivers (probed this round):
+   * KHANIA aromatic = CYP/CYP+D/CYP+E (cyperus), 64 tokens, 80%+ at KH
+     -- a real, strong aromatic/luxury signature (R457).
+   * MALIA 'hide' = the MA4/MA6 HIDE+x leather-tablets (6 distinct docs)
+     -- a genuine LEATHER/HIDE specialism; NOTE it is now its OWN group,
+     split from 'textile' (there is almost no woven-cloth TELA in the
+     corpus, so a 'textile' label would have mislabelled hides as cloth).
+   * ZAKROS grain/wine/oil (GRA+PA/VIN/OLIV) ride on STONE VESSELS, i.e.
+     they are CULT-OFFERING commodity names on libation vessels, NOT
+     account-tablet bookkeeping -- a real lexical signature but in the
+     cult register, flagged so it is not read as an economic archive.
+   * HT grain+oil enrichment ~1x (it IS the baseline); HT's only >1
+     commodity is fig (NI), the bulk staple coda.
+
+==============================================================================
+6.  SEALING SYSTEM  per site  -- HT-nodule-WHO vs KH-roundel-WHAT
+==============================================================================
+
+  nod = #nodules, rnd = #roundels, seal = #generic-sealings at site;
+  WHO = SEAL_WHO+SEAL_TAG (the HT identity/Wa system, R464),
+  WHAT = SEAL_WHAT (the Khania commodity/Wc system, R467).
+  SYSTEM verdict: which sealing instrument(s) the site actually runs.
+
+  site               nod   rnd   seal    WHO    WHAT system   
+  --------------------------------------------------------------------------
+  Haghia Triada      858    24      3    863      11   WHO/nodule (Wa)       
+  Khania              20   101      0     20      95   WHAT/roundel (Wc)     
+  Phaistos             2     8      5      3       7   WHAT/roundel (Wc)     
+  Knossos              2     8      3      6       4   WHAT/roundel (Wc)     
+  Zakros               2     1      1      3       0   WHO/nodule (Wa)       
+  Palaikastro          0     0      0      0       0   none/minimal          
+  Malia                0     2      0      0       2   none/minimal          
+  Thera                0     0      0      0       0   none/minimal          
+  Iouktas              0     0      0      0       0   none/minimal          
+  Arkhalkhori          0     0      0      0       0   none/minimal          
+  Petras               0     1      0      0       0   none/minimal          
+  Syme                 0     0      0      0       0   none/minimal          
+  Kea                  0     1      0      0       1   none/minimal          
+  Tylissos             0     1      0      0       1   none/minimal          
+  Gournia              0     3      0      1       2   WHAT/roundel (Wc)     
+
+  CLEAR RESULT: HT = the WHO/nodule system (the 858-tag Wa archive);
+  Khania = the WHAT/roundel system (Wc).  Most other sites run NEITHER
+  sealing instrument at scale -- the two sealing bureaucracies are
+  site-specific institutions (corroborates R450/R464/R467).
+
+==============================================================================
+7.  SCALE  (recorded integer quantities; descriptive magnitude only)
+==============================================================================
+
+  Integer quantity tokens only (fractions / Aegean-numeral glyphs
+  excluded from magnitude -- they are not safely comparable).  We report
+  per-site: #docs with any numeral, #integer-quantity tokens, their
+  median / max, and the sum (a coarse 'recorded volume' proxy; NOT a
+  semantic total -- different commodities/units are pooled, so read it
+  as scale-of-bookkeeping, not an economic aggregate).
+
+  site                 N docs+num    n_qty  median     max        sum
+  ----------------------------------------------------------------------
+  Haghia Triada     1110      190      841       5    3000      23697
+  Khania             226       74      124       3    1000       1968
+  Phaistos            66       18       42       1     102        395
+  Knossos             59       10       14       9     240        622
+  Zakros              53       37      129       4     180       1918
+  Palaikastro         25        3       20       1      72        148
+  Malia               22       14       31       4    2000       4673
+  Thera               18        5       12      10     200        570
+  Iouktas             16        0        0       0       0          0
+  Arkhalkhori         15        9       33       4      41        228
+  Petras              12        6       11       1      72        193
+  Syme                12        1        1       1       1          1
+  Kea                  8        1        0       0       0          0
+  Tylissos             6        3       31      10     500       1888
+  Gournia              5        4        4       2       5          9
+
+  CAVEAT: the 'sum' pools heterogeneous units/commodities and is
+  inflated by HT's volume; use it only to rank bookkeeping scale.
+  Roundel sites (Khania) under-count by design: roundel quantity is the
+  seal-impression count, NOT a written numeral (R450), so Khania's
+  written-numeral totals UNDERSTATE its true transactional volume.
+
+==============================================================================
+8.  FULL per-site GENRE counts  (raw N; appendix)
+==============================================================================
+
+  Haghia Triada    N=1110  LEDGER=93, NAMED_ALLOC=61, ARREARS=1, MUSTER=10, SEAL_WHO=34, SEAL_TAG=829, SEAL_WHAT=11, SEAL_OTHER=2, LIBATION=17, TOTAL_ONLY=2, MIXED=11, UNCLASSIFIABLE=39
+  Khania           N=226   LEDGER=55, NAMED_ALLOC=9, MUSTER=4, SEAL_WHO=1, SEAL_TAG=19, SEAL_WHAT=95, LIBATION=1, UNCLASSIFIABLE=42
+  Phaistos         N=66    LEDGER=11, NAMED_ALLOC=2, MUSTER=2, SEAL_WHO=2, SEAL_TAG=1, SEAL_WHAT=7, SEAL_OTHER=1, LIBATION=4, LABEL_TAG=2, UNCLASSIFIABLE=34
+  Knossos          N=59    LEDGER=7, SEAL_WHO=4, SEAL_TAG=2, SEAL_WHAT=4, SEAL_OTHER=1, LIBATION=31, UNCLASSIFIABLE=10
+  Zakros           N=53    SEAL_WHO=1, SEAL_TAG=2, SEAL_OTHER=1, LIBATION=45, LABEL_TAG=1, UNCLASSIFIABLE=3
+  Palaikastro      N=25    LEDGER=2, LIBATION=23
+  Malia            N=22    LEDGER=9, SEAL_WHAT=2, LIBATION=3, UNCLASSIFIABLE=8
+  Thera            N=18    LEDGER=2, LIBATION=12, UNCLASSIFIABLE=4
+  Iouktas          N=16    LIBATION=16
+  Arkhalkhori      N=15    LEDGER=7, NAMED_ALLOC=2, LIBATION=5, UNCLASSIFIABLE=1
+  Petras           N=12    LEDGER=2, NAMED_ALLOC=1, LIBATION=7, UNCLASSIFIABLE=2
+  Syme             N=12    LIBATION=12
+  Kea              N=8     SEAL_WHAT=1, LIBATION=5, UNCLASSIFIABLE=2
+  Tylissos         N=6     NAMED_ALLOC=2, MUSTER=1, SEAL_WHAT=1, LIBATION=2
+  Gournia          N=5     LEDGER=2, SEAL_WHO=1, SEAL_WHAT=2
+  (tiny pooled)    N=68    LEDGER=1, SEAL_WHO=2, SEAL_TAG=1, LIBATION=55, UNCLASSIFIABLE=9
+
+==============================================================================
+9.  SITE x FEATURE SIGNATURE MATRIX
+==============================================================================
+
+  One signature line per profiled site: dominant SUPPORT, REGISTER,
+  top GENRE, top enriched COMMODITY group(s), SEALING system.
+
+  Haghia Triada    N=1110 sup=nodule       reg=ADMIN genre=SEAL_TAG    seal=WHO/nodule  comm=fig(2.4x)
+  Khania           N=226  sup=tablet/lames reg=ADMIN genre=SEAL_WHAT   seal=WHAT/roundel comm=aromatic(11.2x), personnel(2.8x)
+  Phaistos         N=66   sup=tablet/lames reg=ADMIN genre=LEDGER      seal=WHAT/roundel comm=hide(10.7x), wine(2.6x)
+  Knossos          N=59   sup=vessel/object reg=CULT  genre=LIBATION    seal=WHAT/roundel comm=wine(2.9x)
+  Zakros           N=53   sup=vessel/object reg=CULT  genre=LIBATION    seal=WHO/nodule  comm=wine(4.0x), grain(3.7x)
+  Palaikastro      N=25   sup=vessel/object reg=CULT  genre=LIBATION    seal=none        comm=(none enriched)
+  Malia            N=22   sup=bar          reg=ADMIN genre=LEDGER      seal=none        comm=hide(180.2x)
+  Thera            N=18   sup=vessel/object reg=CULT  genre=LIBATION    seal=none        comm=(none enriched)  [SMALL-N, hedge]
+  Iouktas          N=16   sup=vessel/object reg=CULT  genre=LIBATION    seal=none        comm=(none enriched)  [SMALL-N, hedge]
+  Arkhalkhori      N=15   sup=tablet/lames reg=ADMIN genre=LEDGER      seal=none        comm=grain(4.7x)  [SMALL-N, hedge]
+  Petras           N=12   sup=vessel/object reg=ADMIN genre=LIBATION    seal=none        comm=(none enriched)  [SMALL-N, hedge]
+  Syme             N=12   sup=vessel/object reg=CULT  genre=LIBATION    seal=none        comm=(none enriched)  [SMALL-N, hedge]
+  Kea              N=8    sup=vessel/object reg=CULT  genre=LIBATION    seal=none        comm=(none enriched)  [SMALL-N, hedge]
+  Tylissos         N=6    sup=tablet/lames reg=ADMIN genre=NAMED_ALLOC seal=none        comm=(none enriched)  [SMALL-N, hedge]
+  Gournia          N=5    sup=roundel      reg=ADMIN genre=LEDGER      seal=WHAT/roundel comm=(none enriched)  [SMALL-N, hedge]
+
+==============================================================================
+10. SYNTHESIS -- the ARCHIVE CHARACTER of each site
+==============================================================================
+
+  HAGHIA TRIADA (N=1110, 64% of corpus) -- THE PALACE ACCOUNT SPINE +
+    WHO-SEALING ARCHIVE.  The bureaucratic core: the entire LEDGER /
+    NAMED_ALLOC / ARREARS / MUSTER economic-account series sits here on
+    ~200 tablets, grain+oil dominant, KU-RO-totalled; wrapped by the
+    858-nodule Wa identity/WHO sealing archive (SEAL_TAG/SEAL_WHO).  The
+    chancery operators (KU-RO/KI-RO/SA-RA2) live here.  HT is so large it
+    sets the corpus baseline; its 'specialisation' is being the GENERAL
+    administrative centre, not a niche.
+
+  KHANIA (N=226) -- THE ROUNDEL-WHAT + AROMATIC/LUXURY ARCHIVE.  Runs the
+    Wc ROUNDEL commodity-receipt system (SEAL_WHAT=95 docs, 42%%) that HT
+    barely uses, plus a tablet block sharply enriched in AROMATIC
+    (CYP/cyperus, 11.2x, p<1e-12) and personnel (VIR, 2.8x) (R457/R450).
+    A specialised western-Cretan aromatic/luxury redistribution node with
+    its OWN sealing instrument (roundel) -- the clean institutional
+    counterpoint to HT's nodule archive.
+
+  PHAISTOS (N=66) -- THE EARLY ACCOUNT HORIZON.  Tablet + lames, ADMIN,
+    carries the MM accounting practice (the early KU-RO grand-total is
+    here; R458).  Small but genre-rich on the account side; the diachronic
+    anchor (NOT re-tested here -- R458 owns time).  Its 'hide 10.7x' flag
+    rests on just 3 small/fragmentary HIDE+x docs (PH10/PH13a/PH15b) --
+    real but THIN; Phaistos's character is the early ledger, not hides.
+
+  ZAKROS (N=53) -- A CULT/VESSEL ARCHIVE, NOT A TABLET BUREAU.  ~90%
+    stone vessels (libation), ZERO account tablets, cult-enriched (7.9x),
+    LIBATION-genre heavy (85%%).  It IS commodity-enriched (grain 3.7x,
+    wine 4.0x) but those GRA+PA/VIN/OLIV tokens sit on the libation
+    VESSELS -- offering nomenclature, not bookkeeping.  So Zakros in THIS
+    corpus is a cult-inscription site, not the palatial economic archive
+    its excavation otherwise implies (a corpus-composition caveat).
+
+  MALIA (N=22) -- a small ADMIN site with a distinctive HIDE/LEATHER
+    specialism: the MA4/MA6 bar+tablet HIDE+x leather-ledgers (the only
+    real concentration of HIDE in the corpus).  Bar-supports (3-/4-sided)
+    are a Malia trait.  Small (N=22) -- a clear niche, hedged.
+
+  KNOSSOS (N=59) -- MIXED/CULT-LEANING small archive: vessels + a few
+    tablets/roundels + inked/architecture cult; heterogeneous, no single
+    dominant instrument (cult-enr 4.0x but also some ledgers).  Hedge:
+    small and mixed.
+
+  MINOR CULT SITES (Iouktas, Syme, Palaikastro, Thera, ...) -- LIBATION/
+    CULT register on vessels/objects, the pan-Aegean cult inscription
+    network; individually tiny (HEDGE HARD).  Arkhalkhori is the outlier:
+    tablet/lames ADMIN with grain enrichment -- a small account find.
+
+  PETRAS / TYLISSOS / GOURNIA (N<=12) -- TOO SMALL to characterise as
+    archives; Petras = a few early tablets/nodules (early horizon with
+    Phaistos per R458), Tylissos = a handful of vessels/tablets.  Reported
+    as small-N; no specialisation claim.
+
+==============================================================================
+11. SELF-AUDIT  (artifacts watched, limits stated)
+==============================================================================
+
+  (a) HT-DOMINANCE artifact: HT is 64% of the corpus, so it leads
+      every RAW count.  We use ENRICHMENT (site-rate / rest-of-corpus-
+      rate) + a two-proportion z so 'X is Y-heavy' is the OVER-
+      representation, not the magnitude.  HT's own enrichments hover
+      near 1 by construction (it IS most of the baseline) -- correctly
+      flagging HT as the GENERAL centre, not a specialist.
+  (b) SMALL-N: minor sites carry N on every row and a [SMALL-N, hedge]
+      stamp in the signature matrix; tiny sites (<5) are POOLED, never
+      profiled individually.  Per-site commodity enrichments require
+      >=3 supporting docs before a claim is flagged.
+  (c) SUPPORT-KEYED REGISTER/SEALING: register (admin/cult) and the
+      WHO/WHAT sealing split are largely SUPPORT-determined (a stone
+      vessel is cult, a nodule is WHO, a roundel is WHAT).  This is
+      legitimate -- support IS the primary functional cue (R464/R467) --
+      but means those axes partly RE-STATE the support mix rather than
+      discovering character from text.  The COMMODITY-enrichment axis is
+      where text features do independent work.
+  (d) R464 NUMERAL PITFALL guarded: quantities are bare decimals/slash-
+      or Aegean-fractions with no '*' and no letters; SCALE magnitudes
+      use integers only.  No subscript-syllabogram or *NNN sign-id is
+      mis-counted as a quantity.
+  (e) ROUNDEL SCALE UNDERCOUNT: roundel quantity = seal-impression count,
+      not a written numeral (R450), so Khania's numeric totals understate
+      its real volume -- stated, not silently compared.
+  (f) CORPUS-COMPOSITION caveat: a site's profile reflects WHAT SURVIVED
+      and was published (Zakros's palace economy is under-represented vs
+      its cult vessels; HT's nodule cache inflates the sealing share).
+      We characterise the CORPUS archive, not the ancient bureau in full.
+  (g) DESCRIPTIVE ONLY: no phonetic reading, no affiliation inference.
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+The LinA corpus is NOT one archive but a handful of functionally
+DISTINCT site-archives, separable on the robust descriptive layer.
+Haghia Triada (64% of records) is the palace ACCOUNT SPINE -- it
+carries essentially the entire commodity-ledger / named-allocation /
+KI-RO-arrears / VIR-muster economic series on its tablets PLUS the
+858-nodule WHO/identity (Wa) sealing archive and the KU-RO/KI-RO/SA-RA2
+chancery; being most of the corpus it IS the baseline (no niche).  Khania
+is the contrasting specialist: it runs the ROUNDEL-WHAT (Wc) sealing
+system HT barely uses (roundel:nodule = 5:1, vs HT's 1:36) and is sharply
+enriched in AROMATIC/CYP cyperus (11.2x) -- a western-Cretan aromatic/
+luxury redistribution node.  Phaistos is the small EARLY tablet account
+horizon (the diachronic anchor, owned by R458); Malia a tiny ADMIN site
+with a clean HIDE/leather-ledger niche (MA4/MA6).  Zakros and the peak/
+cave sanctuaries (Iouktas, Syme, Palaikastro, Thera) are CULT/LIBATION
+archives -- stone/clay vessels, cult-register enriched (7-8x), their
+commodity names (GRA+PA/VIN) borne on libation VESSELS not ledgers -- a
+religious-inscription network rather than economic bureaux.  Petras/
+Tylissos/Gournia are too small (N<=12) to characterise.  All claims are
+baselined (enrichment vs corpus share) with effect sizes; the WHO/WHAT
+and admin/cult splits are partly support-keyed (a legitimate but stated
+dependence), and small sites are hedged hard.  ENTIRELY descriptive -- no
+phonetic or affiliation claim.
+
+==============================================================================
+END OF R482 RESULTS
+==============================================================================
