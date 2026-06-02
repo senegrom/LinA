@@ -1,0 +1,319 @@
+==============================================================================
+R463 -- INFORMATION-THEORETIC TYPOLOGY OF THE LINEAR A SIGN/WORD STREAM
+==============================================================================
+
+A descriptive information-theoretic pass with a POSITIONAL-SHUFFLE null,
+MILLER-MADOW bias correction, an entropy-RATE estimate, and Zipf /
+Zipf-Mandelbrot / Heaps fits on BOTH the sign and word-type streams.
+Cross-checks the isolating-leaning (R411) / phonotactic (R418) picture
+by a new methodology; does NOT re-derive those verdicts. Stdlib only.
+A NULL result (LinA unremarkable vs shuffle) is reported as a finding.
+
+------------------------------------------------------------------------------
+0. TOKENIZATION + CORPUS BASIS  (state N prominently)
+------------------------------------------------------------------------------
+  Source field: record['transliteratedWords'] (GORILA/Younger).
+  Word boundary = U+10101 divider OR newline. Within a word, '-' joins
+  syllabogram signs. Subscript variants normalised (RA-with-subscript-2
+  -> 'RA2'); RA and RA2 remain DISTINCT signs.
+
+  WORD-CLASS split of all content tokens (how we route each token):
+    SYL   :   2396   syllabic words -> SIGN stream + word-type stream
+    LOGO  :   1199   logograms/commodity + standalone *NNN + '+' compounds -> full stream only
+    NUM   :   1690   integers + fractions -> bucketed '<NUM>' in full stream
+    RAW   :      0   untransliterated raw glyphs -> '<RAW>', excluded from signs
+    OTHER :     30   unclassified -> '<OTH>'
+    SEP   :   3286   structural separators (boundaries) -> dropped
+    (content tokens, excl. SEP = 5315)
+
+  TWO STREAMS analysed:
+   (A) SYLLABIC SIGN stream  -- the phonological signal: syllabogram
+       signs from SYL words only. Logograms/numerals/raw glyphs are
+       EXCLUDED (mixing them would corrupt the phonotactic statistics --
+       an explicit task warning; verified by probe: bare GRA/VIN/CYP/OLE/
+       OLIV/CAP/GAL/VAS are commodity logograms and VS/L are logogram
+       modifiers, all dropped from the sign stream).
+       HEADLINE definition EXCLUDES interior undeciphered *NNN signs:
+       ~50% of *NNN are hapaxes, so keeping them inflates H1 via the tail
+       (the 'hapax inflation' the program audit flagged). A *NNN-INCLUDED
+       variant is reported in Sec.1b as a sensitivity check; it does NOT
+       change any qualitative conclusion. (This headline is also directly
+       comparable to R411, which likewise excluded interior *NNN.)
+   (B) FULL WORD-TYPE stream -- every content word token (SYL word,
+       logogram, '<NUM>'), used for word-type Zipf + Heaps.
+
+  N (records iterated)                 : 1721
+  N (records with transliteration)     : 1712
+  N (SYL word occurrences)             : 2396
+  N (SIGN tokens, syllabic stream)     : 4700   <- entropy/MI N
+  N (distinct signs = inventory)       : 59
+  N (within-word adjacent sign pairs)  : 2304
+  N (full content word tokens)         : 5315
+  N (SYL word types)                   : 975
+  N (full word types)                  : 1240
+  H_max = log2(inventory)              : 5.8826 bits/sign
+
+  signs-per-SYL-word distribution (morphological-length proxy):
+     1 signs :  1190  ########################################################
+     2 signs :   553  ##########################
+     3 signs :   379  #################
+     4 signs :   175  ########
+     5 signs :    68  ###
+     6 signs :    16  
+     7 signs :     9  
+     8 signs :     2  
+     9 signs :     2  
+    16 signs :     1  
+    18 signs :     1  
+    mean signs/SYL-word = 1.962
+    NOTE: 2 word(s) of >=10 signs (likely scriptio-continua
+          mis-segmentation, e.g. a run-together inscription); kept as-is,
+          negligible weight (2/2396 words).
+
+------------------------------------------------------------------------------
+1. SYLLABIC SIGN-STREAM ENTROPY  (unigram H1; Miller-Madow corrected)
+------------------------------------------------------------------------------
+  N signs = 4700, K = 59 distinct signs.
+  H1 plug-in (ML)            : 5.3556 bits/sign
+  H1 Miller-Madow corrected  : 5.3645 bits/sign  (+0.0089 bias add-back)
+  H_max = log2(59)           : 5.8826 bits/sign
+  unigram redundancy 1-H1/H_max (MM) : 0.0881
+  BIAS DIRECTION: plug-in entropy is biased DOWNWARD at finite N;
+  Miller-Madow adds (K-1)/(2N ln2) back. The correction is tiny here
+  (0.0089 bits) because N>>K, so H1 is well estimated.
+
+  1b. SENSITIVITY -- WITH interior *NNN signs kept (variant, not headline):
+      N signs = 4902, K = 113 (54 are *NNN, of which 27 hapax).
+      H1 = 5.5857 (MM 5.6022) bits/sign   [headline H1 = 5.3556]
+      within-word H(next|prev) = 3.9527; MI = 1.6759 bits
+      => keeping *NNN raises H1 by ~+0.230 bits (tail/
+      hapax inflation) but leaves the MI / constraint picture unchanged.
+      The headline EXCLUDES *NNN to avoid that inflation. SELF-CORRECTED.
+
+------------------------------------------------------------------------------
+2. ADJACENT CONDITIONAL ENTROPY  H(s_next | s_prev)  and  MI I(prev;next)
+------------------------------------------------------------------------------
+  Reported TWO ways:
+   (i) WITHIN-WORD pairs only  -- the clean phonotactic signal (no
+       cross-boundary transitions). This is the principled stream for
+       a phonotactics question.
+   (ii) FLAT stream  -- signs concatenated across word boundaries
+       (R411-comparable; mixes within-word and boundary transitions).
+
+  (i)  WITHIN-WORD   N pairs = 2304
+       H(next|prev) plug-in : 4.0170  | Miller-Madow : 4.2925 bits
+       MI I(prev;next) plug-in : 1.3747 | Miller-Madow : 1.1161 bits
+       context-singleton fraction = 1.8%
+
+  (ii) FLAT          N pairs = 4699
+       H(next|prev) plug-in : 4.2644  | Miller-Madow : 4.4885 bits
+       MI I(prev;next) plug-in : 1.0909 | Miller-Madow : 0.8757 bits
+       context-singleton fraction = 1.7%
+       (RECONCILES with R411: R411 flat H1=5.3812 vs ours H1=5.3556
+        -- a near-exact match validating the pipeline. R411's flat H2/MI
+        (H2=4.1469, MI=1.2340) differ slightly because R411's inventory
+        still carried a few commodity logograms + extra *NNN; our cleaner
+        59-sign stream shifts them marginally. No conflict.)
+
+  BIAS DIRECTION: plug-in H(Y|X) is biased DOWN, plug-in MI biased UP
+  at finite N. Miller-Madow values above are the corrected ones. We
+  ALSO lean on the shuffle null (Sec.3), which is the cleanest control.
+
+------------------------------------------------------------------------------
+3. POSITIONAL-SHUFFLE NULL  (mandatory control; frequency-matched)
+------------------------------------------------------------------------------
+  200 replicates. The null permutes the EXACT multiset of signs
+  (preserving unigram frequencies) and re-segments into the SAME word-
+  length template, destroying ALL sequential structure. Any gap between
+  the REAL value and the null band is genuine sequential constraint,
+  not a frequency artefact. We report the gap and a z-score.
+
+  NOTE: the null MI is NOT 0. Permuting within a fixed word-length
+  template leaves the EMPIRICAL difference between first- and second-
+  position sign marginals intact, and with many short (1-2 sign) words
+  that positional asymmetry alone yields a positive 'baseline' MI. THAT
+  is precisely the frequency artefact we must subtract: only the GAP
+  (real - null), not the raw MI, measures genuine sequential constraint.
+
+  [WITHIN-WORD]
+    H(next|prev): real = 4.0170   null = 4.5670 +/- 0.0186 [4.5116,4.6138]
+                  gap (real-null) = -0.5500 bits   z = -29.56
+    MI I(prev;next): real = 1.3747   null = 0.7794 +/- 0.0162 [0.7327,0.8167]
+                  gap (real-null) = +0.5953 bits   z = +36.72
+
+  [FLAT]
+    H(next|prev): real = 4.2644   null = 4.9116 +/- 0.0091 [4.8870,4.9392]
+                  gap (real-null) = -0.6471 bits   z = -70.78
+    MI I(prev;next): real = 1.0909   null = 0.4440 +/- 0.0091 [0.4162,0.4684]
+                  gap (real-null) = +0.6469 bits   z = +70.77
+
+  READ: a LARGE NEGATIVE H-gap + LARGE POSITIVE MI-gap (real >> null)
+  = genuine adjacent-position sequential constraint. A gap of ~0 = NULL
+  (the apparent structure is a frequency artefact). The within-word MI
+  GAP is the cleanest phonotactic-constraint statistic -- the headline.
+  Here the real within-word MI (1.37 bits) is ~0.78 bits inflated by the
+  positional-frequency baseline; the genuine constraint is the ~0.60-bit
+  gap above the null, which is large and highly significant (z~+37).
+
+------------------------------------------------------------------------------
+4. BLOCK-ENTROPY / ENTROPY-RATE ESTIMATE  (flat syllabic sign stream)
+------------------------------------------------------------------------------
+  H_n = entropy of the length-n block distribution (bits/block).
+  Per-symbol increments F_n = H_n - H_{n-1} -> entropy rate h as n grows.
+  H_n/n is the naive rate; F_n converges faster. FINITE-N CAVEAT: at
+  n>=3 most blocks are unique, so F_n is pushed DOWN by sparsity and
+  OVERSTATES convergence. The robust quantities are F_1, F_2 and the
+  qualitative monotone decrease; we do NOT trust the absolute high-n h.
+
+    n   H_n(block)   H_n/n     F_n=H_n-H_{n-1}   #blocks  #distinct
+    1      5.3556   5.3556      +5.3556          4700       59
+    2      9.6201   4.8100      +4.2645          4699     1519
+    3     11.0558   3.6853      +1.4357          4698     3529
+    4     11.2812   2.8203      +0.2254          4697     3915
+    5     11.3574   2.2715      +0.0763          4696     4028
+    6     11.4012   1.9002      +0.0437          4695     4086
+
+  Per-symbol increment series F_2..F_n: +4.264, +1.436, +0.225, +0.076, +0.044
+  Increments DECREASE monotonically -> finite-entropy-rate (linguistic/
+  Markov-like) generator, NOT an i.i.d. source (which would keep F_n=H1).
+  ROBUST entropy-rate bracket: h in [F_2, F_1] = [4.264, 5.356]
+  bits/sign (the true rate lies at or below F_2; high-n F_n are sparsity-
+  biased and only LOWER-bound-ish). We quote F_2 ~= within-word/flat
+  H(next|prev) as the defensible entropy-rate estimate at this N.
+
+------------------------------------------------------------------------------
+5. ZIPF / ZIPF-MANDELBROT  (sign-frequency AND word-type-frequency)
+------------------------------------------------------------------------------
+  (a) SIGN-frequency rank curve  (small inventory => short curve):
+      Zipf:           slope b = -1.1133  R^2 = 0.6236  (K=59 signs)
+      Zipf-Mandelbrot: s = 2.9759  q = 20.00  R^2 = 0.7833
+      (A syllabary's sign inventory is small and bounded; the sign-rank
+       curve is NOT expected to be cleanly Zipfian -- this is a phoneme-
+       like inventory, not a word lexicon. Reported for completeness.)
+
+  (b) FULL word-type rank curve:  V = 1240 types, hapax = 921 (74.3% of types)
+      Zipf (all ranks):        b = -0.7537  R^2 = 0.8735
+      Zipf (hapax-trimmed >=2): b = -1.0087  R^2 = 0.9801  (n=319)
+      Zipf-Mandelbrot:          s = 0.7537  q = 0.00  R^2 = 0.8735
+
+  (b) SYLLABIC word-type rank curve:  V = 975 types, hapax = 775 (79.5% of types)
+      Zipf (all ranks):        b = -0.6222  R^2 = 0.8200
+      Zipf (hapax-trimmed >=2): b = -0.9416  R^2 = 0.9711  (n=200)
+      Zipf-Mandelbrot:          s = 0.6222  q = 0.00  R^2 = 0.8200
+
+  ARTEFACT GUARD: the all-rank Zipf slope on a hapax-heavy corpus is
+  dragged toward the flat freq=1 tail (biases |b| DOWN). The hapax-
+  trimmed slope and the Mandelbrot fit (offset q absorbs the head) are
+  the more faithful estimates of the head law. Natural-language b ~ -1.
+
+------------------------------------------------------------------------------
+6. HEAPS' LAW  (type-token growth exponent beta)
+------------------------------------------------------------------------------
+  FULL stream:      beta = +0.8101  R^2 = 0.9979   (V=1240 types, N=5315 tokens)
+  SYLLABIC stream:  beta = +0.8577  R^2 = 0.9931   (V=975 types, N=2396 tokens)
+  Natural-language beta ~ 0.4-0.6; a SMALL, open, NAME-rich corpus runs
+  HIGH (less type-reuse). A non-linguistic fixed code would SATURATE
+  (beta -> 0). LinA's high beta is consistent with the corpus being
+  dominated by proper names / one-off administrative entries.
+
+------------------------------------------------------------------------------
+7. LINEAR B COMPARISON  (FLAGGED: external / mostly uncomputed here)
+------------------------------------------------------------------------------
+  The repo contains NO running LinB sign/token STREAM -- only curated
+  KN+PY word-LISTS (place/deity/admin lexemes) used elsewhere for
+  lexical comparison. We therefore CANNOT compute LinB conditional
+  entropy / MI / entropy rate on this machine. Two partial moves:
+
+  (a) INTERNAL weak orientation on the curated LinB word-list
+      (N_words=118, N_signs=412, K=57 signs)
+      -- a TINY non-sequential sample; H1 here is upward-biased by small
+      N and the list is hand-picked, so treat as orientation ONLY:
+      LinB sign H1 plug-in = 5.5049, Miller-Madow = 5.6030 bits/sign (vs LinA H1_MM = 5.3645)
+      LinB Heaps beta (word-list) = +0.9970 (R^2=1.000)
+      NO LinB conditional entropy / MI / entropy rate: NOT COMPUTABLE
+      (no sequence). This row is NOT used for any verdict.
+
+  (b) PUBLISHED EXTERNAL anchors (cited, FLAGGED external/uncomputed):
+      - Linear B is a Greek syllabary (Ventris 1952); structurally a
+        near-twin script to LinA (~70% shared signs/values). Its sign-
+        stream conditional entropy falls in the natural-language band in
+        the script-entropy literature (e.g. Rao et al. 2009, Science 324,
+        on Indus vs linguistic/non-linguistic controls, which include
+        a Linear-B/Old-Tamil-type linguistic reference). [EXTERNAL]
+      - English CHARACTER entropy rate ~1.0-1.5 bits/char (Shannon 1951;
+        Cover & King 1978) -- a LOOSE order-of-magnitude anchor, NOT a
+        like-for-like syllabary comparison. [EXTERNAL]
+      These are context only; no LinA conclusion rests on them.
+
+==============================================================================
+8. SYNTHESIS  (cross-check of the isolating-leaning / phonotactic picture)
+==============================================================================
+
+  ROBUST DESCRIPTIVE FINDINGS (frequencies + sequence; not affiliation):
+   * Sign inventory K=59; H1(MM)=5.365 bits/sign; H_max=5.883;
+     unigram redundancy 0.088. A bounded phoneme-like inventory.
+   * Within-word H(next|prev)=4.017 (MM 4.293) << H1 -- adjacent
+     signs ARE constrained; raw within-word MI=1.375 bits (but ~
+     0.78 of that is positional-frequency baseline -- see gap).
+   * SHUFFLE NULL: within-word MI null = 0.779+/-0.016;
+     real-null MI gap = +0.595 bits (z=+36.7) <- the
+     genuine constraint signal (frequency artefact subtracted).
+     within-word H(next|prev) gap = -0.550 (z=-29.6).
+     => The sequential constraint is REAL and well beyond the
+        frequency-matched null (not a hapax/frequency artefact).
+   * Entropy rate h ~ F_2 ~ 4.264 bits/sign (robust bracket [4.26,5.36] bits/sign);
+     high-n block rates are sparsity-biased and NOT trusted (a known
+     small-N pitfall; flagged, not leaned on).
+   * Zipf word-type slope (hapax-trimmed) ~ -1.01;
+     Heaps beta(full)=+0.81. Approximately natural-language-like, with
+     a HIGH Heaps beta + heavy hapax tail = small, name-rich, formulaic
+     administrative corpus (expected; not anomalous).
+
+  CROSS-CHECK OF THE EXISTING PICTURE (NOT a re-derivation):
+   * Isolating-leaning (R411): an isolating profile predicts MODEST
+     within-word constraint (short words, little affixal 'glue') yet
+     clearly NON-random sequencing (phonotactics). That is exactly what
+     we see: short words (mean 1.96 signs), real but bounded
+     within-word MI, and a strong shuffle gap. CONSISTENT.
+   * Phonotactic grammar (R418): the LARGE within-word MI gap over the
+     shuffle null is the information-theoretic SIGNATURE of a real
+     adjacency grammar (some sign pairs licensed, others suppressed).
+     The descriptive numbers CORROBORATE a phonotactic constraint layer
+     by an independent route.
+   * What the numbers do NOT show: no pathological H1 (=> no fusional/
+     portmanteau profile); no deep within-word entropy collapse (=> no
+     heavy agglutination). Both NEGATIVE findings agree with R411.
+
+  HONEST LIMITS / NULLS:
+   * No LinB sequence => the cross-script comparison is EXTERNAL/cited
+     only; we make NO computed LinA-vs-LinB entropy claim.
+   * High-order entropy (n>=3) is NOT estimable at N(signs)=4700 (block
+     sparsity); we report only the robust F_1/F_2 layer.
+   * The Zipf/Heaps fits describe a small formulaic corpus; they confirm
+     'natural-language-like' but cannot type the morphology by themselves.
+   * ALL of the above is a STRUCTURAL/STATISTICAL description. It does
+     NOT, and cannot, identify a language family or substrate.
+
+==============================================================================
+9. BOTTOM LINE
+==============================================================================
+
+  On N=4700 syllabogram signs (K=59 distinct; 2396 syllabic words; 1240 full
+  word-types), Linear A's sign stream carries GENUINE, frequency-independent
+  sequential structure: unigram H1(MM)=5.36 bits/sign against H_max=5.88,
+  and a within-word adjacent MI of 1.37 bits that sits +0.60 bits ABOVE a
+  frequency-matched positional-shuffle null (z=+37) -- so the constraint is
+  real, not a hapax/frequency artefact. The entropy rate is ~4.3 bits/sign
+  (F_2; higher-order block rates are sparsity-biased and not trusted at this
+  N), and the word-type Zipf (hapax-trimmed slope ~-1.0) / Heaps (beta~0.8)
+  fits are natural-language-like for a small, name-rich, formulaic
+  administrative corpus. These DESCRIPTIVE numbers independently CORROBORATE
+  the existing isolating-leaning (R411) and phonotactic-grammar (R418)
+  picture -- short words, real-but-bounded within-word constraint, no
+  fusional H1 spike, no deep agglutinative collapse -- WITHOUT re-deriving
+  it. The Linear B cross-check is NULL-by-absence: no LinB sequence exists
+  in the repo, so that comparison stays external/cited and uncomputed.
+
+==============================================================================
+END R463
+==============================================================================

@@ -1,0 +1,228 @@
+N records: 1721
+
+Total token occurrences (raw transliteratedWords): 8601
+Distinct raw tokens: 1442
+
+--- Non-alphabetic / structural tokens (with codepoints) ---
+  freq= 2194  repr='\n'                            cps=[U+000A]
+  freq=  552  repr='\U0001076b'                    cps=[U+1076B]
+  freq=  468  repr='𐄁'                             cps=[U+10101]
+  freq=  310  repr='1'                             cps=[U+0031]
+  freq=  238  repr='*301'                          cps=[U+002A U+0033 U+0030 U+0031]
+  freq=  158  repr='2'                             cps=[U+0032]
+  freq=  120  repr='¹⁄₂'                           cps=[U+00B9 U+2044 U+2082]
+  freq=  101  repr='3'                             cps=[U+0033]
+  freq=   81  repr='5'                             cps=[U+0035]
+  freq=   78  repr='4'                             cps=[U+0034]
+  freq=   70  repr='10'                            cps=[U+0031 U+0030]
+  freq=   59  repr='6'                             cps=[U+0036]
+  freq=   56  repr='¹⁄₄'                           cps=[U+00B9 U+2044 U+2084]
+  freq=   56  repr='—'                             cps=[U+2014]
+  freq=   40  repr='20'                            cps=[U+0032 U+0030]
+  freq=   30  repr='7'                             cps=[U+0037]
+  freq=   28  repr='≈ ¹⁄₆'                         cps=[U+2248 U+0020 U+00B9 U+2044 U+2086]
+  freq=   27  repr='³⁄₄'                           cps=[U+00B3 U+2044 U+2084]
+  freq=   26  repr='¹⁄₁₆'                          cps=[U+00B9 U+2044 U+2081 U+2086]
+  freq=   25  repr='8'                             cps=[U+0038]
+  freq=   25  repr='*304'                          cps=[U+002A U+0033 U+0030 U+0034]
+  freq=   24  repr='¹⁄₃'                           cps=[U+00B9 U+2044 U+2083]
+  freq=   22  repr='¹⁄₅'                           cps=[U+00B9 U+2044 U+2085]
+  freq=   21  repr='30'                            cps=[U+0033 U+0030]
+  freq=   18  repr='15'                            cps=[U+0031 U+0035]
+  freq=   16  repr='12'                            cps=[U+0031 U+0032]
+  freq=   15  repr='40'                            cps=[U+0034 U+0030]
+  freq=   13  repr='*164'                          cps=[U+002A U+0031 U+0036 U+0034]
+  freq=   12  repr='*308'                          cps=[U+002A U+0033 U+0030 U+0038]
+  freq=   12  repr='*305'                          cps=[U+002A U+0033 U+0030 U+0035]
+  freq=   12  repr='100'                           cps=[U+0031 U+0030 U+0030]
+  freq=   11  repr='¹⁄₈'                           cps=[U+00B9 U+2044 U+2088]
+  freq=   11  repr='13'                            cps=[U+0031 U+0033]
+  freq=   10  repr='17'                            cps=[U+0031 U+0037]
+  freq=   10  repr='9'                             cps=[U+0039]
+  freq=   10  repr='11'                            cps=[U+0031 U+0031]
+  freq=   10  repr='*301+*311'                     cps=[U+002A U+0033 U+0030 U+0031 U+002B U+002A U+0033 U+0031 U+0031]
+  freq=    9  repr='14'                            cps=[U+0031 U+0034]
+  freq=    9  repr='*188'                          cps=[U+002A U+0031 U+0038 U+0038]
+  freq=    9  repr='*516'                          cps=[U+002A U+0035 U+0031 U+0036]
+  freq=    8  repr='16'                            cps=[U+0031 U+0036]
+
+--- Specific known structural tokens ---
+  probe='\n' -> freq in tokens = 2194
+  probe='𐄁' -> freq in tokens = 468
+  probe='𐄁' -> freq in tokens = 468
+
+--- Numeral-like tokens (digits, slashes, fraction chars) ---
+  freq=  310  repr='1'                 cps=[U+0031]
+  freq=  158  repr='2'                 cps=[U+0032]
+  freq=  120  repr='¹⁄₂'               cps=[U+00B9 U+2044 U+2082]
+  freq=  101  repr='3'                 cps=[U+0033]
+  freq=   81  repr='5'                 cps=[U+0035]
+  freq=   78  repr='4'                 cps=[U+0034]
+  freq=   70  repr='10'                cps=[U+0031 U+0030]
+  freq=   59  repr='6'                 cps=[U+0036]
+  freq=   56  repr='¹⁄₄'               cps=[U+00B9 U+2044 U+2084]
+  freq=   40  repr='20'                cps=[U+0032 U+0030]
+  freq=   30  repr='7'                 cps=[U+0037]
+  freq=   28  repr='≈ ¹⁄₆'             cps=[U+2248 U+0020 U+00B9 U+2044 U+2086]
+  freq=   27  repr='³⁄₄'               cps=[U+00B3 U+2044 U+2084]
+  freq=   26  repr='¹⁄₁₆'              cps=[U+00B9 U+2044 U+2081 U+2086]
+  freq=   25  repr='8'                 cps=[U+0038]
+  freq=   24  repr='¹⁄₃'               cps=[U+00B9 U+2044 U+2083]
+  freq=   22  repr='¹⁄₅'               cps=[U+00B9 U+2044 U+2085]
+  freq=   21  repr='30'                cps=[U+0033 U+0030]
+  freq=   18  repr='15'                cps=[U+0031 U+0035]
+  freq=   16  repr='12'                cps=[U+0031 U+0032]
+  freq=   15  repr='40'                cps=[U+0034 U+0030]
+  freq=   12  repr='100'               cps=[U+0031 U+0030 U+0030]
+  freq=   11  repr='¹⁄₈'               cps=[U+00B9 U+2044 U+2088]
+  freq=   11  repr='13'                cps=[U+0031 U+0033]
+  freq=   10  repr='17'                cps=[U+0031 U+0037]
+  freq=   10  repr='9'                 cps=[U+0039]
+  freq=   10  repr='11'                cps=[U+0031 U+0031]
+  freq=    9  repr='14'                cps=[U+0031 U+0034]
+  freq=    8  repr='16'                cps=[U+0031 U+0036]
+  freq=    8  repr='18'                cps=[U+0031 U+0038]
+  total numeral-like token TYPES: 136 occurrences: 1624
+
+--- Uppercase 'logogram-ish' tokens (top 60 by freq) ---
+  freq=  170  'KU'
+  freq=  169  'KA'
+  freq=  118  'SI'
+  freq=   95  'RO'
+  freq=   76  'NI'
+  freq=   62  'GRA'
+  freq=   58  'TE'
+  freq=   53  'VIN'
+  freq=   52  'CYP'
+  freq=   47  'ZE'
+  freq=   39  'I'
+  freq=   37  'KU-RO'
+  freq=   31  'VIR+[?]'
+  freq=   29  'TA'
+  freq=   25  'A'
+  freq=   24  'OLIV'
+  freq=   22  'OLE+U'
+  freq=   22  'OLE'
+  freq=   21  'OLE+KI'
+  freq=   20  'SA-RA₂'
+  freq=   19  'OLE+MI'
+  freq=   19  'GRA+PA'
+  freq=   19  'KI'
+  freq=   19  'CYP+D'
+  freq=   17  'O'
+  freq=   16  'KI-RO'
+  freq=   16  'DI'
+  freq=   16  'PA'
+  freq=   16  'RE'
+  freq=   15  '*411-VS'
+  freq=   14  '*22F'
+  freq=   13  'CYP+E'
+  freq=   13  'NA'
+  freq=   12  'OLE+DI'
+  freq=   12  'TI'
+  freq=   11  'MA'
+  freq=   11  'JA'
+  freq=   11  'TU'
+  freq=   11  'A-TA-I-*301-WA-JA'
+  freq=   10  'E'
+  freq=   10  'A-DU'
+  freq=    9  'DA'
+  freq=    9  'RA'
+  freq=    9  '*401+RU'
+  freq=    9  'HIDE+[?]'
+  freq=    8  'KU-PA₃-NU'
+  freq=    8  'RU'
+  freq=    8  'QA2+[?]+PU'
+  freq=    8  '*21M'
+  freq=    8  'MI+JA+RU'
+  freq=    8  'QE'
+  freq=    8  'OLE+TA'
+  freq=    8  'SU'
+  freq=    8  'NE'
+  freq=    8  'VIR+KA'
+  freq=    8  'I-RA₂'
+  freq=    7  'DA-RE'
+  freq=    7  '*23M'
+  freq=    7  'SE'
+  freq=    7  'GRA+KU'
+  total logogram-ish TYPES: 1156
+
+--- Tokens containing '*' (top 40) ---
+  freq=  238  '*301'
+  freq=   25  '*304'
+  freq=   15  '*411-VS'
+  freq=   14  '*22F'
+  freq=   13  '*164'
+  freq=   12  '*308'
+  freq=   12  '*305'
+  freq=   11  'A-TA-I-*301-WA-JA'
+  freq=   10  '*301+*311'
+  freq=    9  '*188'
+  freq=    9  '*516'
+  freq=    9  '*401+RU'
+  freq=    8  '*21M'
+  freq=    8  '*86+*188'
+  freq=    7  '*23M'
+  freq=    7  '*306'
+  freq=    6  '*307'
+  freq=    6  '*131C'
+  freq=    5  '*904'
+  freq=    5  '*409-VS'
+  freq=    4  'QA-*310-I'
+  freq=    4  '*306-TU'
+  freq=    4  'DA-SI-*118'
+  freq=    4  '*86'
+  freq=    4  '*312'
+  freq=    4  'VIR+*313b'
+  freq=    4  '*21F'
+  freq=    4  '*316'
+  freq=    4  '*86-RO'
+  freq=    4  '*408-VS'
+  freq=    4  '*131B'
+  freq=    3  '*21F-TU-NE'
+  freq=    3  "*86+'*188'"
+  freq=    3  '*324-DI-RA'
+  freq=    3  'U-*325-ZA'
+  freq=    3  '*560'
+  freq=    3  '*118'
+  freq=    3  'U-*34-SI'
+  freq=    3  '*326'
+  freq=    3  '*318'
+  total '*'-containing TYPES: 308
+
+--- Sample 'clean' multi-syllable words ---
+  'QE-RA₂-U'  (units=['QE', 'RA₂', 'U'])
+  'KI-RO'  (units=['KI', 'RO'])
+  'ZU-SU'  (units=['ZU', 'SU'])
+  'DI-DI-ZA-KE'  (units=['DI', 'DI', 'ZA', 'KE'])
+  'KU-PA₃-NU'  (units=['KU', 'PA₃', 'NU'])
+  'A-RA-NA-RE'  (units=['A', 'RA', 'NA', 'RE'])
+  'A-KA-RU'  (units=['A', 'KA', 'RU'])
+  'KI-RE-TA-NA'  (units=['KI', 'RE', 'TA', 'NA'])
+  'DI-NA'  (units=['DI', 'NA'])
+  'QE-RA₂-JA'  (units=['QE', 'RA₂', 'JA'])
+  'MU-RU'  (units=['MU', 'RU'])
+  'SI-TU-RA₂-RE'  (units=['SI', 'TU', 'RA₂', 'RE'])
+  'MA-DI'  (units=['MA', 'DI'])
+  'DU-RI-TE'  (units=['DU', 'RI', 'TE'])
+  'PA-RE'  (units=['PA', 'RE'])
+  'TA-PI-SI-DI'  (units=['TA', 'PI', 'SI', 'DI'])
+  'MA-SI'  (units=['MA', 'SI'])
+  'WI-DU'  (units=['WI', 'DU'])
+  'KA-PA'  (units=['KA', 'PA'])
+  'DA-TA-RA'  (units=['DA', 'TA', 'RA'])
+  'PI-TA-JA'  (units=['PI', 'TA', 'JA'])
+  'O-RA₂-DI-NE'  (units=['O', 'RA₂', 'DI', 'NE'])
+  'KA-PA-QE'  (units=['KA', 'PA', 'QE'])
+  'DA-QE-RA'  (units=['DA', 'QE', 'RA'])
+  'QE-PI-TA'  (units=['QE', 'PI', 'TA'])
+  total clean-syllabic word TYPES: 850  occurrences: 2452
+  clean-syllabic word length (in syllabograms) distribution: {1: 67, 2: 292, 3: 287, 4: 135, 5: 43, 6: 16, 7: 6, 8: 2, 9: 1, 16: 1}
+
+--- Two full transliteratedWords sequences ---
+  [HT1] (Tablet):
+    ['QE-RA₂-U', '𐄁', '\n', 'KI-RO', '197', '\n', 'ZU-SU', '70', '\n', 'DI-DI-ZA-KE', '52', '\n', 'KU-PA₃-NU', '109', '\n', 'A-RA-NA-RE', '105']
+  [HT2] (Tablet):
+    ['A-KA-RU', '𐄁', 'OLE+U', '20', '\n', 'OLE+A', '17', '\n', 'OLE+E', '3', '\n', 'KI-RE-TA-NA', 'OLE+U', '54', '\n', 'OLE+A', '47', '\n', '1']
+  [HT3] (Tablet):
+    ['\U0001076b', '\n', 'MA', '\n', 'DI-NA', '2', '\n', 'QE-RA₂-JA', '\n', '2', '\n', 'DI', '2', '\n', '4', '\n', 'MU-RU', '1', '\n', 'RU', '\n', 'SI-TU-RA₂-RE', '5', '\n', 'DI', '\n', 'KU-PA₃-NU', '3', '\n', 'MA-DI']
