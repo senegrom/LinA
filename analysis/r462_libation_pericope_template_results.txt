@@ -1,0 +1,314 @@
+==============================================================================
+R462 -- THE LIBATION / CULT PERICOPE AS AN ORDERED SLOT TEMPLATE
+==============================================================================
+
+DESCRIPTIVE module. The formula 'words' are SIGN-SEQUENCES in fixed
+slots; LinA is NOT read phonetically here and NO theonym/Semitic
+reading is asserted. Sample sizes are SMALL and many inscriptions
+are fragmentary -- all order/rigidity claims are tested against a
+random-permutation null and hedged for small-N / damage.
+
+Corpus: lineara.xyz inscriptions.json (1721 records).
+Slot inventory + fragment-fold table INHERITED from R413 (cited).
+
+==============================================================================
+A.  SELECTION CRITERION  (documented + auditable)
+------------------------------------------------------------------------------
+  PRIMARY libation corpus = inscriptions that BOTH
+    (i)  are in the GORILA 'Z' religious/votive series
+         (ID infix Z[a-g]: Za stone vessel, Zb clay vessel,
+          Zc inked, Zf metal, ...), AND
+    (ii) contain >= 1 token from the R413 formula slot-inventory.
+
+  This DELIBERATELY EXCLUDES substring-match artefacts on ADMIN
+  tablets. TWO firewalls do the work:
+
+  FIREWALL 1 -- exact-token (not substring): a careless PREFIX search
+  ('SI-RU', '*301-U', 'JA-SA-SA-RA') hits these NON-Z admin texts that
+  carry NO exact formula token, so the exact-token rule rejects them:
+    REJECTED HT115a   [Tablet] Haghia Triada  *47-NU-RA-JA I GRA+BOSm RI-TA-MA-NU-WI *301-U-RA NA-*21F-NE-MI-NA SE-K
+             (commodity=GRA+BOSm; numeral; match was a sub-word prefix, e.g. SI-RU- in SI-RU-MA-RI-TA2)
+    REJECTED HT90     [Tablet] Haghia Triada  I-KU-RI-NA SA-RA₂ GRA NI OLE+DI SI-RU-MA-RI-TA₂ GRA NI OLE+MI *304
+             (commodity=GRA,NI,OLE+DI,GRA; numeral; match was a sub-word prefix, e.g. SI-RU- in SI-RU-MA-RI-TA2)
+
+  FIREWALL 2 -- Z-series gate: NON-Z records that DO carry an exact
+  formula token are still excluded as admin/other-register:
+    EXCLUDED HT55a    [Tablet] Haghia Triada  KI-RO MA-RE *301 SI-RU NE TU
+             (NOT Z-series; KU/KI-RO=KI-RO; numeral; SI-RU here is a homophonous admin lexeme + numeral)
+
+  -> The three Haghia-Triada admin hits a naive search returns
+     (HT55a KI-RO ledger; HT90 commodity tablet w/ name SI-RU-MA-
+     RI-TA2; HT115a *301-U-RA commodity) are ALL excluded -- HT90 and
+     HT115a by FIREWALL 1, HT55a by FIREWALL 2. The two gates are the
+     register firewall.
+
+  Support-type cross-tab of the PRIMARY corpus (N=34):
+      31  Stone vessel
+       1  Clay vessel
+       1  Inked inscription
+       1  Metal object
+
+  Split of the primary corpus:
+     MULTI-SLOT pericope set (>=2 core slots, ALIGNED below): 16
+     SINGLE-SLOT / head-only / fragmentary (reported only):    18
+
+  NOTE: 'single-slot' records are FRAGMENTS or abbreviated tags, NOT
+  evidence of a one-word formula; they are excluded from alignment to
+  avoid fragmentary texts faking 'missing slots'.
+
+  Sites represented (primary corpus):
+     Iouktas(12), Palaikastro(8), Syme(5), Apodoulou(2), Knossos(2), Kophinas(1), Platanos(1), Psykhro(1), Troullos(1), Vrysinas(1)
+
+==============================================================================
+B.  MULTI-SLOT PERICOPE CORPUS  (the alignable set)
+------------------------------------------------------------------------------
+  N = 16 inscriptions with >= 2 core formula slots.
+  id       site           ctx     ncore  cleaned token sequence
+  IOZa2    Iouktas                    6  A-TA-I-*301-WA-JA JA-DI-KI-TU JA-SA-SA-RA-ME U-NA-KA-NA-SI I-PI-NA-MA SI-RU-TE TA-NA-RA-TE-U-TI-NU I
+  PKZa11   Palaikastro                5  A-TA-I-*301-WA-E A-DI-KI-TE-TE RE PI-TE-RI A-KO-A-NE A-SA-SA-RA-ME U-NA-RU-KA-NA-TI I-PI-NA-MI-NA SI-RU I-NA-JA-PA-QA
+  TLZa1    Troullos                   5  A-TA-I-*301-WA-JA O-SU-QA-RE JA-SA-SA-RA-ME U-NA-KA-NA I-PI-NA-MA SI-RU-TE
+  KOZa1    Kophinas                   4  A-TA-I-*301-WA-JA TU-RU-SA DU-*314-RE I-DA-A U-NA-KA-NA-SI I-PI-NA-MA SI-RU-TE
+  PKZa12   Palaikastro                3  A-TA-I-*301-WA-JA A-DI-KI-TE SA-SA-RA-ME A-NE U-NA-RU-KA-JA-SI A-PA-DU-PA JA JA-PA-QA
+  SYZa3    Syme           LMIA        3  A-TA-I-*301-WA-JA SE-KA-NA-SI SI-RU-TE
+  APZa2    Apodoulou                  2  U-NA-KA-NA-SI I-PI-NA-MA I-KU-PA₃-NA-TU-NA-TE PI-MI-NA-TE I-NA-JA-RE-TA QA
+  IOZa15   Iouktas                    2  I-PI-NA-MA SI-RU-TE
+  IOZa16   Iouktas                    2  AROM JA-SA-SA-RA-ME U-NA-RU-KA-NA-SI
+  IOZa6    Iouktas        LMIA        2  TA-NA-I-*301-U-TI-NU I-NA-TA-I-ZU-DI-SI-KA JA-SA-SA-RA-ME
+  IOZa9    Iouktas                    2  JA-SA-SA-RA-ME U-NA-KA-NA-SI
+  PKZa27   Palaikastro                2  JA-SA-SA-RA-ME U-NA-KA-NA-SI
+  PKZa8    Palaikastro                2  NU PA₃-E JA-DI-KI-TE-TE-*307-PU₂-RE TU-ME-I JA-SA-U-NA-KA-NA-SI I-PI
+  PSZa2    Psykhro                    2  RE-I-KE TA-NA-I-*301-TI 𐄌-JA-TI JA-SA-SA-RA-ME
+  SYZa2    Syme           LMI         2  A-TA-I-*301-WA-JA JA-SU-MA-TU-OLIV U-NA-KA-NA-SI-OLE A-JA
+  VRYZa1   Vrysinas                   2  I-PI-NA-MA SI-RU-TE
+
+  Fragment-folds that fired (R413 table):
+  IOZa12    : JA-SA + SA-RA-ME -> JA-SA-SA-RA-ME
+  IOZa16    : JA-SA-SA-RA + ME -> JA-SA-SA-RA-ME
+  PKZa11    : A + SA-SA-RA-ME -> A-SA-SA-RA-ME
+  PKZa12    : SI + RA-ME -> SA-SA-RA-ME
+  APZa2     : NA-SI -> U-NA-KA-NA-SI
+
+  SINGLE-SLOT / FRAGMENTARY (secondary; not aligned):
+  APZa1    Apodoulou      [S1.HEAD]  JA-TA-I-*301-U-JA
+  IOZa12   Iouktas        [S3.DEITY]  JA-SA-SA-RA-ME I-TI
+  IOZa14   Iouktas        [S6.SIRU]  SI-RU-TE I-DI
+  IOZa3    Iouktas        [S1.HEAD]  A-TA-I-*301-WA-JA AU
+  IOZa4    Iouktas        [S1.HEAD]  *301-WA
+  IOZa7    Iouktas        [S1.HEAD]  A-TA-I-*301-WA-JA JA-TI-*321
+  IOZa8    Iouktas        [S1.HEAD]  A-NA-TI-*301-WA-JA
+  IOZb10   Iouktas        [S3.DEITY]  A-SA-SA-RA-ME
+  KHZc106  Knossos        [S3.DEITY]  SA-SA-RA-ME
+  KNZa10   Knossos        [S3.DEITY]  TA-NU-MU-TI JA-SA-SA-RA-MA NA DA-WA DU-WA-TO I-JA
+  PKZa10   Palaikastro    [S5.IPINA]  SI I-PI-NA-MI-NA SI
+  PKZa15   Palaikastro    [(non-core only)]  JA-DI-KI-TE-TE-DU-PU₂-RE
+  PKZa20   Palaikastro    [S4.UNAKA]  U-NA-KA
+  PKZa4    Palaikastro    [S3.DEITY]  A-SA-SA-RA
+  PLZf1    Platanos       [S3.DEITY]  TA WI-TE-JA-MU U-QE-TI JA-SA-SA-RA-ME TA-NU-NI-KI-NA NI-NU-NI I
+  SYZa1    Syme           [S1.HEAD]  A-TA-I-*301-WA-JA I-DA-MI JA
+  SYZa4    Syme           [S1.HEAD]  A-TA-I-*301-WA-JA JA-I-NWA-ZA PA₃-NI-WI
+  SYZa8    Syme           [S1.HEAD]  A-TA-I-*301-WA-JA JA-JA
+
+==============================================================================
+C.  CONSENSUS ORDERED SLOT TEMPLATE
+------------------------------------------------------------------------------
+  Canonical slot order (R413 inventory, index order):
+     S1.HEAD  <  S2.TOPO  <  S3.DEITY  <  S4.UNAKA  <  S5.IPINA  <  S6.SIRU  <  S7.TANA
+
+  Fully-canonical realisation (IOZa2, Iouktas -- the type specimen):
+     A-TA-I-*301-WA-JA  JA-DI-KI-TU  JA-SA-SA-RA-ME  U-NA-KA-NA-SI  I-PI-NA-MA  SI-RU-TE  [+ S7 TA-NA-RA-TE-U-TI-NU]
+
+  Realised slot-order strings across the aligned corpus (freq):
+     n=3   S3.DEITY S4.UNAKA
+     n=2   S5.IPINA S6.SIRU
+     n=2   S1.HEAD S3.DEITY
+     n=1   S1.HEAD S2.TOPO S3.DEITY S4.UNAKA S5.IPINA S6.SIRU S7.TANA
+     n=1   S1.HEAD S2.TOPO S3.DEITY S4.UNAKA S5.IPINA S6.SIRU
+     n=1   S1.HEAD S3.DEITY S4.UNAKA S5.IPINA S6.SIRU
+     n=1   S1.HEAD S2.TOPO S4.UNAKA S5.IPINA S6.SIRU
+     n=1   S1.HEAD S2.TOPO S3.DEITY S4.UNAKA
+     n=1   S1.HEAD S4.UNAKA S6.SIRU
+     n=1   S4.UNAKA S5.IPINA
+     n=1   S2.TOPO S4.UNAKA S5.IPINA
+     n=1   S1.HEAD S4.UNAKA
+
+==============================================================================
+D.  ORDER RIGIDITY  (consistency metric vs random-permutation null)
+------------------------------------------------------------------------------
+  Metric C = concordant / (concordant + discordant) over ALL
+  unordered slot-pairs realised within an inscription; a pair is
+  concordant if its left-to-right order matches the canonical order.
+  C=1 perfectly rigid; C=0.5 random; C=0 reversed.
+
+  Observed:  concordant=77  discordant=0  (pairs=77)
+  C_obs   = 1.0000
+  NULL (random slot permutations, 20000 draws over 16 multi-slot texts):
+     null mean C = 0.5002  (sd 0.0748)
+     one-sided p = P(C_null >= C_obs) = 0.00005
+  ORDER INVERSIONS: NONE -- every realised pair is canonical.
+
+  Adjacent / anchor slot-pair concordance (correct / both-present):
+     S1.HEAD   < S3.DEITY  : 6/6  (100%)
+     S3.DEITY  < S4.UNAKA  : 7/7  (100%)
+     S4.UNAKA  < S5.IPINA  : 6/6  (100%)
+     S5.IPINA  < S6.SIRU   : 6/6  (100%)
+     S1.HEAD   < S2.TOPO   : 4/4  (100%)
+     S2.TOPO   < S3.DEITY  : 3/3  (100%)
+     S1.HEAD   < S6.SIRU   : 5/5  (100%)
+     S3.DEITY  < S6.SIRU   : 3/3  (100%)
+
+  CONTIGUITY (core chain S1-S3-S4-S5-S6): is each abbreviation a
+  GAP-FREE substring (not an arbitrary subset)?
+     contiguous 13/16   gapped 3/16
+       GAP KOZa1: skips interior ['S3.DEITY']
+       GAP SYZa3: skips interior ['S3.DEITY', 'S5.IPINA']
+       GAP SYZa2: skips interior ['S3.DEITY']
+
+==============================================================================
+E.  PER-SLOT RIGIDITY  (obligatory / frequent / optional / rare)
+------------------------------------------------------------------------------
+  Base N = 16 aligned inscriptions.
+
+  SLOT 1 S1.HEAD   Invocation / header (A-TA-I-*301-WA-JA)
+     present 9/16 =  56.2%  -> FREQUENT   (CANON 6 / VAR 3)
+        A-TA-I-*301-WA-JA          [CANON] n=6  sites=['Iouktas', 'Kophinas', 'Palaikastro', 'Syme', 'Troullos']
+        A-TA-I-*301-WA-E           [VAR  ] n=1  sites=['Palaikastro']
+        TA-NA-I-*301-U-TI-NU       [VAR  ] n=1  sites=['Iouktas']
+        TA-NA-I-*301-TI            [VAR  ] n=1  sites=['Psykhro']
+
+  SLOT 2 S2.TOPO   Theonym / toponym (geographic dedicand: Dikte/Ida)
+     present 5/16 =  31.2%  -> OPTIONAL   (CANON 1 / VAR 4)
+        JA-DI-KI-TU                [CANON] n=1  sites=['Iouktas']
+        A-DI-KI-TE-TE              [VAR  ] n=1  sites=['Palaikastro']
+        I-DA-A                     [VAR  ] n=1  sites=['Kophinas']
+        A-DI-KI-TE                 [VAR  ] n=1  sites=['Palaikastro']
+        JA-DI-KI-TE-TE-*307-PU2-RE [VAR  ] n=1  sites=['Palaikastro']
+
+  SLOT 3 S3.DEITY  Deity vocative (JA-SA-SA-RA-ME family)
+     present 9/16 =  56.2%  -> FREQUENT   (CANON 7 / VAR 2)
+        JA-SA-SA-RA-ME             [CANON] n=7  sites=['Iouktas', 'Palaikastro', 'Psykhro', 'Troullos']
+        A-SA-SA-RA-ME              [VAR  ] n=1  sites=['Palaikastro']
+        SA-SA-RA-ME                [VAR  ] n=1  sites=['Palaikastro']
+
+  SLOT 4 S4.UNAKA  U-NA-KA-NA-SI predicate
+     present 12/16 =  75.0%  -> FREQUENT   (CANON 5 / VAR 7)
+        U-NA-KA-NA-SI              [CANON] n=5  sites=['Apodoulou', 'Iouktas', 'Kophinas', 'Palaikastro']
+        U-NA-RU-KA-NA-TI           [VAR  ] n=1  sites=['Palaikastro']
+        U-NA-KA-NA                 [VAR  ] n=1  sites=['Troullos']
+        U-NA-RU-KA-JA-SI           [VAR  ] n=1  sites=['Palaikastro']
+        SE-KA-NA-SI                [VAR  ] n=1  sites=['Syme']
+        U-NA-RU-KA-NA-SI           [VAR  ] n=1  sites=['Iouktas']
+        JA-SA-U-NA-KA-NA-SI        [VAR  ] n=1  sites=['Palaikastro']
+        U-NA-KA-NA-SI-OLE          [VAR  ] n=1  sites=['Syme']
+
+  SLOT 5 S5.IPINA  I-PI-NA-MA petition
+     present 8/16 =  50.0%  -> FREQUENT   (CANON 6 / VAR 2)
+        I-PI-NA-MA                 [CANON] n=6  sites=['Apodoulou', 'Iouktas', 'Kophinas', 'Troullos', 'Vrysinas']
+        I-PI-NA-MI-NA              [VAR  ] n=1  sites=['Palaikastro']
+        I-PI                       [VAR  ] n=1  sites=['Palaikastro']
+
+  SLOT 6 S6.SIRU   Closing (SI-RU-TE)
+     present 7/16 =  43.8%  -> OPTIONAL   (CANON 6 / VAR 1)
+        SI-RU-TE                   [CANON] n=6  sites=['Iouktas', 'Kophinas', 'Syme', 'Troullos', 'Vrysinas']
+        SI-RU                      [VAR  ] n=1  sites=['Palaikastro']
+
+  SLOT 7 S7.TANA   Extended close (TA-NA-RA-TE-U-TI-NU; rare)
+     present 1/16 =   6.2%  -> RARE   (CANON 1 / VAR 0)
+        TA-NA-RA-TE-U-TI-NU        [CANON] n=1  sites=['Iouktas']
+
+==============================================================================
+F.  VARIANT FAMILIES
+------------------------------------------------------------------------------
+  Structural families (by which part of the pericope is realised):
+     A. LONG/FULL pericope (>=4 of 5 core slots)
+        n=4: IOZa2, PKZa11, TLZa1, KOZa1
+     B. OPENING-only (head[+toponym/deity], no I-PI/SI-RU close)
+        n=4: PKZa12, IOZa6, PSZa2, SYZa2
+     C. CLOSING-only (I-PI-NA-MA / SI-RU-TE, no head)
+        n=4: APZa2, IOZa15, PKZa8, VRYZa1
+     D. OPEN+CLOSE bracket (head ... close, slim middle)
+        n=1: SYZa3
+     E. MIDDLE-only (deity/unaka, no head & no close)
+        n=3: IOZa16, IOZa9, PKZa27
+
+  SITE-CONDITIONED head (S1) variants:
+     Iouktas        A-TA-I-*301-WA-JA(1), TA-NA-I-*301-U-TI-NU(1)
+     Kophinas       A-TA-I-*301-WA-JA(1)
+     Palaikastro    A-TA-I-*301-WA-E(1), A-TA-I-*301-WA-JA(1)
+     Psykhro        TA-NA-I-*301-TI(1)
+     Syme           A-TA-I-*301-WA-JA(2)
+     Troullos       A-TA-I-*301-WA-JA(1)
+
+  SITE-CONDITIONED predicate (S4 U-NA-KA-NA-SI) variants:
+     Apodoulou      U-NA-KA-NA-SI(1)
+     Iouktas        U-NA-KA-NA-SI(2), U-NA-RU-KA-NA-SI(1)
+     Kophinas       U-NA-KA-NA-SI(1)
+     Palaikastro    U-NA-RU-KA-NA-TI(1), U-NA-RU-KA-JA-SI(1), U-NA-KA-NA-SI(1), JA-SA-U-NA-KA-NA-SI(1)
+     Syme           SE-KA-NA-SI(1), U-NA-KA-NA-SI-OLE(1)
+     Troullos       U-NA-KA-NA(1)
+
+==============================================================================
+G.  REGISTER SEPARATION FROM ADMINISTRATION  (bidirectional)
+------------------------------------------------------------------------------
+  (a) Do the 6 CANONICAL formula tokens appear in ADMIN supports
+      (Tablet/Roundel/Nodule/Sealing/bar/...; N=1474)?
+        A-TA-I-*301-WA-JA      in admin: 0
+        I-PI-NA-MA             in admin: 0
+        JA-DI-KI-TU            in admin: 0
+        JA-SA-SA-RA-ME         in admin: 0
+        SI-RU-TE               in admin: 0
+        U-NA-KA-NA-SI          in admin: 0
+     -> ZERO canonical formula tokens occur in any admin ledger.
+
+  (b) Do ADMIN total-markers / commodities appear in the Z-series
+      libation corpus (N=34)?
+        KU-RO/KI-RO/PO-TO-KU-RO present: NONE
+        commodity logogram present: [('IOZa16', ['AROM'])]
+        numeral present: ['PKZa11', 'PLZf1', 'SYZa2']
+
+  INTERPRETATION: the ledger total-markers (KU-RO/KI-RO/PO-TO-KU-RO)
+  are WHOLLY ABSENT from the libation corpus. The only standalone
+  commodity logogram is AROM (aromatics) opening IOZa16 -- the OFFERED
+  SUBSTANCE of a dedication, not a tally. A handful of formula words
+  carry a commodity sign LIGATURED as a suffix (SYZa2: JA-SU-MA-TU-
+  OLIV and U-NA-KA-NA-SI-OLE, i.e. an oil-offering marker fused onto
+  the head/predicate) -- again offering-substance, not accounting.
+  The few stray numerals (e.g. SYZa2 'OLIV 1') quantify an OFFERING,
+  with no KU-RO summation. (ZAZb3 'VIN 32 ... A-TA-I-*301-DE-KA' is a
+  borderline Zakros admin/votive vessel; it is EXCLUDED here because
+  its head A-TA-I-*301-DE-KA is not a recognised formula filler and it
+  has full ledger structure.) Net: the two registers share
+  essentially NO lexical material -- formula tokens never tally goods,
+  KU-RO never closes a libation.
+
+==============================================================================
+H.  BOTTOM LINE
+------------------------------------------------------------------------------
+
+  The LinA libation/sanctuary formula is a RIGID-ORDER, OPTIONAL-FILL
+  POSITIONAL TEMPLATE (a slot-filling pericope, NOT free syntax), but
+  it is realised in HEAVILY ABBREVIATED form: of 34 Z-series formula
+  inscriptions only 16 carry >=2 core slots and just a handful run the
+  full pericope. ORDER is the strong, robust finding:
+     order-consistency C = 1.000 (vs null mean 0.500, p=0.0000);
+     0 inversions in 77 slot-pairs.
+  Within the small alignable set the canonical order
+  HEAD < TOPONYM < DEITY < UNAKA < IPINAMA < SIRUTE is respected
+  essentially without inversion, and abbreviations are CONTIGUOUS
+  substrings (13/16 gap-free). RIGIDITY of MEMBERSHIP is
+  graded, not binary: NO slot is obligatory (every full text can drop
+  any element); the head A-TA-I-*301-WA-JA, the deity vocative
+  JA-SA-SA-RA-ME and U-NA-KA-NA-SI are the most stable, and SI-RU-TE
+  is the canonical CLOSE. Each slot draws from a SMALL closed filler
+  set with SITE-CONDITIONED variants (Palaikastro -E head + U-NA-RU-;
+  Psykhro/Iouktas TA-NA-I-*301-; Syme commodity-bearing). The register
+  is cleanly SEPARATED from administration: canonical formula tokens
+  never appear in HT/ZA ledgers and KU-RO/KI-RO totals never appear in
+  the formula.
+
+  HONEST NULL (upheld in part): because the corpus is SMALL and
+  fragmentary, the positional fixity of the MIDDLE slots rests on very
+  few co-occurrences; the firmly-anchored claims are the A-TA-I-*301-
+  WA-JA OPEN and the SI-RU-TE CLOSE plus the global rigid ordering. The
+  interior order is consistent wherever attested but THINLY witnessed.
+
+==============================================================================
