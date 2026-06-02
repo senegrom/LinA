@@ -1,0 +1,262 @@
+==============================================================================
+R489 -- ROBUSTNESS / SENSITIVITY AUDIT OF THE HEADLINE DESCRIPTIVE STATS
+==============================================================================
+
+Each headline number is RE-DERIVED FRESH from the corpus, then resampled
+(bootstrap / jackknife, stdlib only). Point estimate + 95%% CI (or jackknife
+SE) + a VERDICT (ROBUST / MODERATE / FRAGILE-SMALL-N) per target. Honest
+fragility flags are the POINT; N and the RNG seed are stated everywhere.
+This is a RIGOR layer over the ROBUST-DESCRIPTIVE findings -- NO phonetic
+claim, kept separate from the ~16%%-posterior affiliation inference.
+
+Corpus  : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Global seed = 489. Bootstrap B = 5000 (heavy targets 2000). Null-z replicates = 12.
+R464 NUMERAL GUARD applied in every numeral test (ASCII-letter/'*' tokens
+are sign-names, never numerals; subscript digits + *NNN ids excluded).
+
+==============================================================================
+TARGET 1.  KU-RO CLOSURE RATE  (R397/R459 ~61.5%) -- bootstrap over tablets
+==============================================================================
+
+  Re-derived FRESH: R459 single-level STRUCTURAL read, fraction policy
+  'full'. A KU-RO section is TESTABLE iff undamaged and the KU-RO carries a
+  numeral (excludes DAMAGED/HEADER/NO-TOTAL/NO-ITEMS). CLOSED = EXACT or
+  NEAR-FRAC (|residual|<=1 unit). Rate = CLOSED / TESTABLE.
+  Resampling UNIT = the TABLET (cluster bootstrap): KU-RO sections on one
+  tablet are not independent, so we resample whole tablets and pool their
+  sections. Seed=489, B=5000.
+
+  Re-derived point estimate:
+    tablets contributing testable KU-RO sections : 25
+    testable sections (pooled)                   : 26
+    CLOSED sections (pooled)                      : 16
+    >>> CLOSURE RATE = 61.5%  (16/26)
+    (published R459 STRUCTURAL/full headline ~61.5%; re-derivation AGREES)
+
+  CLUSTER BOOTSTRAP over tablets (ratio of pooled closed/testable):
+    point=61.5385%  95% CI [40.7407, 80.7692]%  (boot mean 61.4637%, sd 9.8621)  n=25
+    jackknife SE (leave-one-tablet-out) = 9.9920%
+    VERDICT: FRAGILE / SMALL-N (wide CI)
+    [SMALL-N: the famous 61.5% rests on only 26 testable sections from 25
+     tablets, so the bootstrap CI is WIDE (~+/-20 points). The DIRECTION is
+     nonetheless secure -- even the lower bound (~41%%) is far above the
+     R397 random-pairing null (a few %%), so KU-RO closes FAR more than
+     chance; but the precise closure RATE is not tightly pinned. This is an
+     honest down-grade: the point value is reproducible, the CI is wide.]
+
+==============================================================================
+TARGET 2.  LIBATION PERICOPE ORDER-CONSISTENCY C  (R462 ~1.0)
+==============================================================================
+
+  Re-derived FRESH: Z-series formula inscriptions with >=2 CORE slots
+  realised (R462 'multi' set). C = concordant/(concordant+discordant) over
+  all within-inscription slot pairs vs the canonical order. Resampling
+  UNIT = the INSCRIPTION (each contributes a set of slot pairs); ratio-
+  aware cluster bootstrap. Seed=489, B=5000.
+
+  Re-derived point estimate:
+    multi-slot Z-series inscriptions (>=2 core)   : 16
+    inscriptions contributing >=1 slot-pair       : 16
+    concordant / discordant pairs                 : 77 / 0
+    total ordered pairs                           : 77
+    >>> C = 1.0000
+    (published R462 headline C=1.0; re-derivation AGREES)
+
+  CLUSTER BOOTSTRAP over inscriptions (pooled concordant/total):
+    point=1.0000  [DEGENERATE: all 5000 resamples identical = 1.0000]  n=16
+    NOTE: C=1.0 with ZERO discordant pairs in the data -> EVERY bootstrap
+    resample also has zero inversions, so the percentile CI is the
+    degenerate point [1.0,1.0]. This is HONEST: there is no inversion to
+    resample. The fragility here is SMALL-N (few inscriptions/pairs),
+    NOT instability of the value.
+
+  SHRINKING-N / PERTURBATION PROBE (the honest small-N fragility):
+    total ordered pairs = 77. A SINGLE inversion would drop C to 0.9870;
+    two inversions -> 0.9740. So although C is exactly 1.0, it rests on only
+    77 pairs from 16 inscriptions: the value is BRITTLE to a single re-
+    segmentation/fold decision, even though it is resampling-stable.
+    Subsample C (mean over 400 draws of m inscriptions, seed=489):
+      m=3  inscriptions : mean C=1.0000  (min 1.000) over 400 non-empty draws
+      m=5  inscriptions : mean C=1.0000  (min 1.000) over 400 non-empty draws
+      m=8  inscriptions : mean C=1.0000  (min 1.000) over 400 non-empty draws
+      m=16 inscriptions : mean C=1.0000  (min 1.000) over 400 non-empty draws
+
+    VERDICT: ROBUST-IN-VALUE but SMALL-N: C is exactly 1.0 and resampling-stable (no inversions to resample), yet rests on only 77 pairs from 16 inscriptions -- the CLAIM 'perfectly rigid order' is well-supported in-sample but THIN (a single fold/segmentation flip moves it). Flag: SMALL-N.
+
+==============================================================================
+TARGET 3.  ADMIN ENTRY-TEMPLATE ORDER-CONSISTENCY C  (R478 ~0.992)
+==============================================================================
+
+  Re-derived FRESH: RAW (literal, NO hoisting) within-entry slot order
+  PN<CLF<COM<NUM over UNDAMAGED content entries with >=2 distinct ordering
+  slots. C = concordant/(concordant+discordant). We resample TWO ways:
+   (a) ENTRY bootstrap (resample contributing entries i.i.d.) -- the naive
+       view; (b) CLUSTER bootstrap over TABLETS (entries within a tablet
+       are not independent) -- the honest view. Seed=489, B=5000.
+  We use RAW (not HOISTED) because hoisting could manufacture canonical COM
+  placement; RAW is the conservative statistic to stress-test.
+
+  Re-derived point estimate (RAW read):
+    tablets contributing                          : 271
+    contributing entries (>=2 ordering slots)     : 915
+    concordant / discordant pairs                 : 1106 / 9
+    >>> C(RAW) = 0.9919   (1106/1115 pairs)
+    (published R478 HOISTED headline C~0.992; RAW is the conservative
+     control. Re-derived RAW C = 0.9919.)
+
+  (a) ENTRY bootstrap (i.i.d. over entries):
+      point=0.9919  95% CI [0.9843, 0.9974]  (boot mean 0.9920, sd 0.0035)  n=915
+  (b) CLUSTER bootstrap over tablets (the honest CI):
+      point=0.9919  95% CI [0.9842, 0.9975]  (boot mean 0.9918, sd 0.0035)  n=271
+      jackknife SE (leave-one-tablet-out) = 0.0034
+
+      VERDICT: ROBUST (tight CI, far above the C=0.5 random-order null)
+      [Large N (915 entries) -> the i.i.d. and cluster CIs are both narrow
+       and sit far above the C=0.5 random-order null; the few discordant
+       pairs are the known SA-RA2 commodity-after-number lines / mis-segs.]
+
+==============================================================================
+TARGET 4.  HT-Wa BLOCK STRUCTURE  (R464: contiguity z~-69, hand-purity z~-20)
+==============================================================================
+
+  These z-scores come from SHUFFLE NULLS (not bootstraps of a sample): the
+  archive is a FIXED population, so 'CI' = STABILITY of the z across re-
+  seeded null runs (Monte-Carlo error), which is the right robustness
+  question here. We re-run each null 12 times with different seeds and
+  report mean +/- sd of z (and min/max). We GUARD the R464 numeral pitfall
+  exactly as the source (subscript digits + *NNN ids are NOT numerals).
+
+  CONTIGUITY (single-token stream): n=854 positions, 28 tag-types.
+    observed runs = 29 (min possible 28). contiguity index = 0.9988
+    contiguity z over 12 re-seeded nulls: mean=-68.58 sd=0.41 [min -69.40, max -68.09]
+    (published ~-69; large NEGATIVE z = far blockier than chance)
+    *** ORDERING CAVEAT (from R464, carried): the Wa nodules share ONE
+    findspot/context, so contiguity is of the CATALOGUE numbering; the
+    ancient-deposit reading is plausible-but-unproven. The z is statistically
+    stable but this confound is a STRUCTURAL (not resampling) limitation.
+
+  HAND PURITY: 364 attributed nodules; observed mean per-hand entropy = 0.1553 bits.
+    hand-purity z over 12 re-seeded nulls: mean=-19.98 sd=0.10 [min -20.20, max -19.84]
+    (published ~-20; large NEGATIVE z = far purer than chance. This half is
+    NOT subject to the ordering confound -- scribal hands are an independent
+    ancient signal.)
+
+    VERDICT (contiguity z): ROBUST -- stable across seeds (Monte-Carlo sd=0.41),
+      but CAVEATED by the catalogue-order confound (structural, not statistical).
+    VERDICT (hand-purity z): ROBUST -- stable AND confound-free; the SECURE half.
+
+==============================================================================
+TARGET 5.  WITHIN-WORD ADJACENT MI GAP  (R463: +0.60 bits, z~+37)
+==============================================================================
+
+  Re-derived FRESH: headline syllabic words (interior *NNN EXCLUDED to
+  avoid hapax inflation, per R463). Raw within-word MI = I(prev;next) over
+  within-word adjacent sign pairs. The HEADLINE is the GAP = raw MI minus
+  the positional-shuffle null mean MI. We bootstrap/jackknife the MI over
+  WORDS (the natural unit), and separately quantify the null's stability.
+  Seed=489, B=2000 (heavy).
+
+  Re-derived point estimates:
+    syllabic word occurrences (headline)          : 2396
+    within-word adjacent sign pairs               : 2304
+    raw within-word MI                            : 1.3747 bits
+    positional-shuffle null mean MI (300 shuffles): 0.7789 bits (sd 0.0178)
+    >>> MI GAP (real - null) = 0.5958 bits   (z = 33.6)
+    (published R463 headline gap ~+0.60 bits, z~+37; re-derivation AGREES)
+
+  (a) NAIVE word-bootstrap of raw MI (B=2000) -- KNOWN UPWARD-BIASED:
+      point=1.3747  95% CI [1.5989, 1.7451]  (boot mean 1.6691, sd 0.0371)  n=2396
+      *** ARTIFACT: boot mean (1.669) >> point (1.375); the CI does NOT even
+      contain the point. CAUSE: resampling-with-replacement DUPLICATES words,
+      inflating the plug-in MI (recurring identical pairs => spurious
+      dependence). The naive bootstrap is therefore NOT trustworthy for an
+      entropy/MI estimator -- we SELF-CORRECT and use the jackknife below.
+
+  (b) DELETE-1 JACKKNIFE of raw MI over 2396 words (the trustworthy SE):
+      point=1.3747 bits  jackknife SE=0.0410  ->  ~95% CI [1.2942, 1.4551]
+      (jackknife does NOT duplicate words, so it is not subject to the
+       bootstrap's MI inflation; this CI is centred on the point estimate.)
+
+  (c) GAP = raw MI - null mean = 0.5958 bits.
+      Combining the jackknife SE of the raw MI (0.0410) with the null's MC sd
+      (0.0178) in quadrature -> gap SE=0.0447, ~95% CI [0.5082, 0.6835].
+      The null mean MI is 0.779 (300 shuffles, sd 0.0178) and is NOT zero -- the
+      positional-frequency baseline; only the GAP measures real constraint.
+
+    VERDICT: ROBUST (jackknife gap CI entirely positive and well clear of 0; the raw MI is large-N and tightly estimated)
+    [SELF-CORRECTED: the naive word-bootstrap is upward-biased for MI; the
+     DELETE-1 JACKKNIFE is the trustworthy uncertainty and confirms the gap
+     is ~0.60 +/- 0.04 bits, robustly > 0. The published z~+37 is a NULL-
+     stability z (gap / null sd); our re-derived gap (0.60, z=34) agrees.]
+
+==============================================================================
+TARGET 6.  COMMODITY-BASKET MODULARITY Q  (R470 ~0.21) + edge phi
+==============================================================================
+
+  Re-derived FRESH: tablet documents (Tablet+Lames), binary one-vote-per-
+  tablet commodity sets. Holm-significant ENRICHED phi>0 edges -> greedy
+  modularity (Clauset-Newman-Moore). Q and edge phi are CLUSTER-bootstrapped
+  over TABLETS (the document is the unit). Seed=489, B=2000.
+
+  Re-derived point estimates:
+    tablet documents                              : 411
+    Holm-significant enriched phi>0 edges         : 11
+    >>> modularity Q = 0.2060  (R470 headline ~0.21; AGREES)
+    headline edge phi (signed effect sizes):
+       phi(GRA,OLE) = +0.306
+       phi(GRA,*30x) = +0.169
+       phi(OLE,*30x) = +0.248
+       phi(OLIV,*30x) = +0.199
+       phi(CYP,VIN) = +0.223
+       phi(CYP,FIG) = +0.299
+       phi(FIG,GRA) = +0.196
+       phi(FIG,OLE) = +0.192
+
+  CLUSTER BOOTSTRAP over tablets -- modularity Q (B=2000):
+    point=0.2060  95% CI [0.0390, 0.4669]  (boot mean 0.2022, sd 0.1095)  n=411
+    fraction of resamples with Q >= 0.30 (the 'meaningful community' rule):
+       18.0% (and 7 resamples gave NO significant edges -> Q undefined/0)
+
+  CLUSTER BOOTSTRAP over tablets -- headline edge phi (B=2000):
+    phi(GRA,OLE): point=0.306  95% CI [0.176, 0.425]  (sd 0.065)
+    phi(CYP,FIG): point=0.299  95% CI [0.174, 0.428]  (sd 0.064)
+    phi(GRA,CYP): point=-0.071  95% CI [-0.140, 0.016]  (sd 0.039)
+
+    VERDICT (Q): FRAGILE/WIDE -- Q's bootstrap CI is wide and straddles well below the 0.30 'meaningful community' threshold; the staple/aromatic split is SOFT, exactly as R470 hedged. The Q point (~0.21) is NOT a robust community structure.
+    [Consistent with R470's own self-correction: Q~0.21 < 0.30 => soft split.
+     The bootstrap CONFIRMS the fragility -- the basket structure is the
+     LEAST robust of the six headline numbers. Individual strong edges (e.g.
+     GRA/OLE, CYP/FIG) are tighter than Q itself.]
+
+==============================================================================
+SUMMARY -- WHICH HEADLINE CLAIMS ARE RESAMPLING-STABLE?
+==============================================================================
+
+  headline statistic               point [95% CI]               verdict
+  --------------------------------------------------------------------------
+  KU-RO closure rate               61.5% [40.7, 80.8]           FRAGILE / SMALL-N
+  Libation order C                 1.000 [no inversions]        ROBUST-VALUE / SMALL-N
+  Admin entry C (RAW)              0.992 [0.984, 0.998]         ROBUST
+  HT-Wa contiguity z               -69 +/- 0.41 (MC)            ROBUST (catalogue caveat)
+  HT-Wa hand-purity z              -20.0 +/- 0.10 (MC)          ROBUST (confound-free)
+  Within-word MI gap (bits)        0.60 [0.51, 0.68] (jack)     ROBUST
+  Commodity-basket Q               0.21 [0.04, 0.47]            FRAGILE / WIDE
+
+  Resampling-STABLE (tight CI, far from null): admin entry C, the HT-Wa
+  hand-purity z, and the within-word MI gap. Resampling-stable in VALUE but
+  resting on SMALL N: the libation C (=1.0, no inversions to resample, but
+  only 77 pairs/16 inscriptions) and the HT-Wa contiguity z (stable, but
+  catalogue-order-confounded). WIDE / FRAGILE: the KU-RO closure rate (only
+  26 testable sections -> CI ~+/-20 pts, though direction is secure) and the
+  commodity-basket modularity Q (CI straddles well below the 0.30 threshold).
+
+  READING (one line): KU-RO closure 62% [41-81%] (small-N, wide but
+  far above the chance-pairing null), libation C=1.0 (robust-in-value, small-N)
+  and admin C 0.992 [0.984-0.998] robust at >0.95, HT-Wa hand-purity z=-20 and
+  the within-word MI gap 0.60 [0.51-0.68] bits (jackknife) ROBUST, BUT the
+  commodity-basket Q=0.21 has a WIDE CI [0.04-0.47] straddling well below the
+  0.30 community threshold -- the LEAST resampling-stable headline (soft split).
+
+==============================================================================
+END OF R489 ROBUSTNESS AUDIT
+==============================================================================
