@@ -1,0 +1,568 @@
+==============================================================================
+WHY-IT-FELL-THROUGH for every UNCLASSIFIABLE with n_tok>=2
+==============================================================================
+
+[HT46b] n_tok=3 lines=4 dmg=True site=Haghia Triada sup=Tablet
+   toks=['16', '¹⁄₂', '6']
+   n_num=3 n_pn=0 distinct_pn=0 pn_toks=[] sign_units=[] commod=[] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: no commodity/PN/sign-unit head
+     - NAMED_ALLOC fail: distinct_pn=0 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[HT49b] n_tok=4 lines=7 dmg=True site=Haghia Triada sup=Tablet
+   toks=['KU', 'I-KI', 'TA', 'KA']
+   n_num=0 n_pn=1 distinct_pn=1 pn_toks=['I-KI'] sign_units=['TA', 'KA'] commod=['KU'] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: distinct_pn=1 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[HT54a] n_tok=2 lines=5 dmg=True site=Haghia Triada sup=Tablet
+   toks=['KU-MI-NA-QE', 'KI-MI-RA₂']
+   n_num=0 n_pn=2 distinct_pn=2 pn_toks=['KU-MI-NA-QE', 'KI-MI-RA₂'] sign_units=[] commod=[] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: no commodity/VIR
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[HT81] n_tok=6 lines=4 dmg=True site=Haghia Triada sup=Tablet
+   toks=['A-SE', 'MI+JA+RU', '≈ ¹⁄₆', 'RI-SU-MA', '𐝋', 'KI']
+   n_num=0 n_pn=2 distinct_pn=2 pn_toks=['A-SE', 'RI-SU-MA'] sign_units=['KI'] commod=[] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: no commodity/VIR
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[HT112a] n_tok=2 lines=4 dmg=True site=Haghia Triada sup=Tablet
+   toks=['*21F', 'TU-PA']
+   n_num=0 n_pn=1 distinct_pn=1 pn_toks=['TU-PA'] sign_units=[] commod=['*21F'] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: distinct_pn=1 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[HT114b] n_tok=2 lines=1 dmg=False site=Haghia Triada sup=Tablet
+   toks=['SA-VIN', '9']
+   n_num=1 n_pn=0 distinct_pn=0 pn_toks=[] sign_units=[] commod=[] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: too few tok/lines, no commodity/PN/sign-unit head
+     - NAMED_ALLOC fail: distinct_pn=0 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[HT154g] n_tok=2 lines=2 dmg=True site=Haghia Triada sup=Tablet
+   toks=['6', '¹⁄₂']
+   n_num=2 n_pn=0 distinct_pn=0 pn_toks=[] sign_units=[] commod=[] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: no commodity/PN/sign-unit head
+     - NAMED_ALLOC fail: distinct_pn=0 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[KH23] n_tok=2 lines=3 dmg=True site=Khania sup=Tablet
+   toks=['A-DU', 'CYP']
+   n_num=0 n_pn=0 distinct_pn=0 pn_toks=[] sign_units=[] commod=['CYP'] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: distinct_pn=0 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[KH28] n_tok=2 lines=3 dmg=True site=Khania sup=Tablet
+   toks=['SE', 'GRA+F']
+   n_num=0 n_pn=0 distinct_pn=0 pn_toks=[] sign_units=['SE'] commod=['GRA'] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: distinct_pn=0 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[KH32] n_tok=2 lines=3 dmg=True site=Khania sup=Tablet
+   toks=['I-*331', '5']
+   n_num=1 n_pn=0 distinct_pn=0 pn_toks=[] sign_units=[] commod=[] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: no commodity/PN/sign-unit head
+     - NAMED_ALLOC fail: distinct_pn=0 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[KH39] n_tok=2 lines=3 dmg=True site=Khania sup=Tablet
+   toks=['A-TA', 'OLE+TA']
+   n_num=0 n_pn=1 distinct_pn=1 pn_toks=['A-TA'] sign_units=[] commod=['OLE'] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: distinct_pn=1 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[KH49] n_tok=2 lines=4 dmg=True site=Khania sup=Tablet
+   toks=['RU', 'KU']
+   n_num=0 n_pn=0 distinct_pn=0 pn_toks=[] sign_units=['RU'] commod=['KU'] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: distinct_pn=0 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[KH53] n_tok=2 lines=3 dmg=True site=Khania sup=Tablet
+   toks=['A-ME-AROM', 'NE']
+   n_num=0 n_pn=0 distinct_pn=0 pn_toks=[] sign_units=['NE'] commod=[] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: distinct_pn=0 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[KH74] n_tok=3 lines=3 dmg=True site=Khania sup=Tablet
+   toks=['SI', 'JA-DA-SU', 'SI-*805-MI']
+   n_num=0 n_pn=1 distinct_pn=1 pn_toks=['JA-DA-SU'] sign_units=['SI'] commod=[] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: distinct_pn=1 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[KH77] n_tok=2 lines=2 dmg=True site=Khania sup=Tablet
+   toks=['CYP', '𐝍']
+   n_num=0 n_pn=0 distinct_pn=0 pn_toks=[] sign_units=[] commod=['CYP'] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: distinct_pn=0 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[KH79+89] n_tok=4 lines=4 dmg=True site=Khania sup=Tablet
+   toks=['MI-NA', 'PA-TA', 'A-RA', 'PA-DA-NI']
+   n_num=0 n_pn=4 distinct_pn=4 pn_toks=['MI-NA', 'PA-TA', 'A-RA', 'PA-DA-NI'] sign_units=[] commod=[] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: no commodity/VIR
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[KH81] n_tok=4 lines=6 dmg=True site=Khania sup=Tablet
+   toks=['5', 'MI+JA+I', '1000', '3']
+   n_num=3 n_pn=0 distinct_pn=0 pn_toks=[] sign_units=[] commod=[] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: no commodity/PN/sign-unit head
+     - NAMED_ALLOC fail: distinct_pn=0 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[KH90] n_tok=2 lines=5 dmg=True site=Khania sup=Tablet
+   toks=['JA', 'MA-TA-RI-TA']
+   n_num=0 n_pn=1 distinct_pn=1 pn_toks=['MA-TA-RI-TA'] sign_units=['JA'] commod=[] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: distinct_pn=1 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[KH97a] n_tok=2 lines=3 dmg=True site=Khania sup=Tablet
+   toks=['RE-A-JA', 'NA']
+   n_num=0 n_pn=1 distinct_pn=1 pn_toks=['RE-A-JA'] sign_units=['NA'] commod=[] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: distinct_pn=1 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[KH99] n_tok=3 lines=3 dmg=False site=Khania sup=Tablet
+   toks=['PA-RI-DE', 'A-SI-*118', 'KU-KA']
+   n_num=0 n_pn=2 distinct_pn=2 pn_toks=['PA-RI-DE', 'KU-KA'] sign_units=[] commod=[] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: no commodity/VIR
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[KN22b] n_tok=2 lines=1 dmg=False site=Knossos sup=Lames (short thin tablet)
+   toks=['PO-DI-PA₃', '110']
+   n_num=1 n_pn=1 distinct_pn=1 pn_toks=['PO-DI-PA₃'] sign_units=[] commod=[] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: too few tok/lines
+     - NAMED_ALLOC fail: distinct_pn=1 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[KN22c] n_tok=2 lines=2 dmg=True site=Knossos sup=Lames (short thin tablet)
+   toks=['MA-SU-MI', 'NA']
+   n_num=0 n_pn=1 distinct_pn=1 pn_toks=['MA-SU-MI'] sign_units=['NA'] commod=[] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: distinct_pn=1 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[KN32a] n_tok=2 lines=4 dmg=True site=Knossos sup=Tablet
+   toks=['A-PA', 'A-KA-TA']
+   n_num=0 n_pn=2 distinct_pn=2 pn_toks=['A-PA', 'A-KA-TA'] sign_units=[] commod=[] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: no commodity/VIR
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[KN32b] n_tok=4 lines=6 dmg=True site=Knossos sup=Tablet
+   toks=['TE', 'SA-PU', 'PA', 'JA-SU']
+   n_num=0 n_pn=2 distinct_pn=2 pn_toks=['SA-PU', 'JA-SU'] sign_units=['TE', 'PA'] commod=[] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: no commodity/VIR
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[MA1a] n_tok=3 lines=2 dmg=False site=Malia sup=3-sided bar
+   toks=['*903-I-DU-WI', '*47', 'QE-DE-MI-NU']
+   n_num=0 n_pn=1 distinct_pn=1 pn_toks=['QE-DE-MI-NU'] sign_units=['*903-I-DU-WI', '*47'] commod=['*903', '*47'] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: distinct_pn=1 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[MA1b] n_tok=3 lines=2 dmg=False site=Malia sup=3-sided bar
+   toks=['A-MA', '*47', 'QE-DE-MI-NU']
+   n_num=0 n_pn=2 distinct_pn=2 pn_toks=['A-MA', 'QE-DE-MI-NU'] sign_units=['*47'] commod=['*47'] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: no commodity/VIR
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[MA2a] n_tok=2 lines=1 dmg=False site=Malia sup=3-sided bar
+   toks=['DU-RA', '5']
+   n_num=1 n_pn=1 distinct_pn=1 pn_toks=['DU-RA'] sign_units=[] commod=[] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: too few tok/lines
+     - NAMED_ALLOC fail: distinct_pn=1 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[MA6b] n_tok=2 lines=1 dmg=False site=Malia sup=Tablet
+   toks=['HIDE+[?]', '620']
+   n_num=1 n_pn=0 distinct_pn=0 pn_toks=[] sign_units=[] commod=['HIDE'] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: too few tok/lines
+     - NAMED_ALLOC fail: distinct_pn=0 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[MA6d] n_tok=2 lines=1 dmg=False site=Malia sup=Tablet
+   toks=['HIDE+[?]', '200']
+   n_num=1 n_pn=0 distinct_pn=0 pn_toks=[] sign_units=[] commod=['HIDE'] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: too few tok/lines
+     - NAMED_ALLOC fail: distinct_pn=0 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[MA10d] n_tok=2 lines=2 dmg=False site=Malia sup=4-sided bar
+   toks=['*414+F', '*414+[ ]']
+   n_num=0 n_pn=0 distinct_pn=0 pn_toks=[] sign_units=['*414+F', '*414+[ ]'] commod=['*414', '*414'] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: distinct_pn=0 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[MI2] n_tok=4 lines=5 dmg=True site=Milos sup=Tablet
+   toks=['PU', 'DU-KA', '*401+RO', 'KA']
+   n_num=0 n_pn=1 distinct_pn=1 pn_toks=['DU-KA'] sign_units=['PU', 'KA'] commod=['*401'] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: distinct_pn=1 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[PA1] n_tok=2 lines=1 dmg=False site=Papourou sup=Tablet
+   toks=['A-KU-JU-PA-*118', '35']
+   n_num=1 n_pn=0 distinct_pn=0 pn_toks=[] sign_units=[] commod=['KU'] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: too few tok/lines
+     - NAMED_ALLOC fail: distinct_pn=0 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[PEWs] n_tok=2 lines=1 dmg=False site=Petras sup=Tablet
+   toks=['GRA-TI-E', '1']
+   n_num=1 n_pn=0 distinct_pn=0 pn_toks=[] sign_units=[] commod=['GRA'] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: too few tok/lines
+     - NAMED_ALLOC fail: distinct_pn=0 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[PH6] n_tok=5 lines=5 dmg=False site=Phaistos sup=Tablet
+   toks=['I-NA-WA', 'A-RI', 'I-ZU-RI-NI-TA', 'A-RI', 'I-DA-PA₃-I-SA-RI']
+   n_num=0 n_pn=5 distinct_pn=4 pn_toks=['I-NA-WA', 'A-RI', 'I-ZU-RI-NI-TA', 'A-RI', 'I-DA-PA₃-I-SA-RI'] sign_units=[] commod=[] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: no commodity/VIR
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[PH7a] n_tok=4 lines=5 dmg=True site=Phaistos sup=Tablet
+   toks=['DI-PA-JA', 'U-DI-RI-KI', 'JA-RU-MA-NE', 'JA-SI-DA-RA']
+   n_num=0 n_pn=4 distinct_pn=4 pn_toks=['DI-PA-JA', 'U-DI-RI-KI', 'JA-RU-MA-NE', 'JA-SI-DA-RA'] sign_units=[] commod=[] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: no commodity/VIR
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[PH9a] n_tok=2 lines=1 dmg=False site=Phaistos sup=Tablet
+   toks=['*317-QE-*353', '≈ ¹⁄₄']
+   n_num=0 n_pn=0 distinct_pn=0 pn_toks=[] sign_units=['*317-QE-*353'] commod=['*317'] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral, too few tok/lines
+     - NAMED_ALLOC fail: distinct_pn=0 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[PH14a] n_tok=2 lines=1 dmg=False site=Phaistos sup=Lames (short thin tablet)
+   toks=['JA-*304', 'NI']
+   n_num=0 n_pn=0 distinct_pn=0 pn_toks=[] sign_units=[] commod=['NI'] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral, too few tok/lines
+     - NAMED_ALLOC fail: distinct_pn=0 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[PH15b] n_tok=2 lines=1 dmg=False site=Phaistos sup=Lames (short thin tablet)
+   toks=['*357', 'HIDE+[?]']
+   n_num=0 n_pn=0 distinct_pn=0 pn_toks=[] sign_units=['*357'] commod=['*357', 'HIDE'] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral, too few tok/lines
+     - NAMED_ALLOC fail: distinct_pn=0 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[PH16a] n_tok=2 lines=3 dmg=False site=Phaistos sup=Lames (short thin tablet)
+   toks=['TI-NA', '*358-NI']
+   n_num=0 n_pn=1 distinct_pn=1 pn_toks=['TI-NA'] sign_units=['*358-NI'] commod=['*358'] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: distinct_pn=1 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[PH16b] n_tok=2 lines=3 dmg=False site=Phaistos sup=Lames (short thin tablet)
+   toks=['JA-SA', 'TI']
+   n_num=0 n_pn=1 distinct_pn=1 pn_toks=['JA-SA'] sign_units=['TI'] commod=[] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: distinct_pn=1 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[PH27] n_tok=2 lines=4 dmg=True site=Phaistos sup=Tablet
+   toks=['TE', 'A']
+   n_num=0 n_pn=0 distinct_pn=0 pn_toks=[] sign_units=['TE', 'A'] commod=[] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: distinct_pn=0 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[PH28a] n_tok=3 lines=4 dmg=True site=Phaistos sup=Tablet
+   toks=['A-PA₃', 'JA-KI-PA₃', 'A-RI-JA']
+   n_num=0 n_pn=3 distinct_pn=3 pn_toks=['A-PA₃', 'JA-KI-PA₃', 'A-RI-JA'] sign_units=[] commod=[] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: no commodity/VIR
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[PYR2] n_tok=2 lines=1 dmg=False site=Pyrgos sup=Lames (short thin tablet)
+   toks=['*304', '¹⁄₂']
+   n_num=1 n_pn=0 distinct_pn=0 pn_toks=[] sign_units=[] commod=['*304'] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: too few tok/lines
+     - NAMED_ALLOC fail: distinct_pn=0 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[ARKH6] n_tok=3 lines=3 dmg=True site=Arkhalkhori sup=Tablet
+   toks=['DA-NA-TU', 'KU', 'TE-RI']
+   n_num=0 n_pn=2 distinct_pn=2 pn_toks=['DA-NA-TU', 'TE-RI'] sign_units=[] commod=['KU'] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: NO numeral
+     - NAMED_ALLOC fail: no numeral
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+[ZO1] n_tok=2 lines=1 dmg=False site=Zominthos sup=Tablet
+   toks=['*409-VS', '217']
+   n_num=1 n_pn=0 distinct_pn=0 pn_toks=[] sign_units=[] commod=['*409'] has_total=False has_kiro=False has_vir=False has_lib=False
+     - LEDGER fail: too few tok/lines
+     - NAMED_ALLOC fail: distinct_pn=0 (<2)
+     - no KI-RO (arrears)
+     - no VIR (muster)
+     - no KU-RO/total
+     - no libation token
+
+==============================================================================
+SINGLE-TOKEN (n_tok==1) UNCLASSIFIABLE -- what is the lone token?
+==============================================================================
+count=58
+  HT47b          site=Haghia Triada    sup=Tablet                 dmg=True  tok=['RA-NA-RE']
+  HT75           site=Haghia Triada    sup=Tablet                 dmg=True  tok=['KA-RU']
+  HT78           site=Haghia Triada    sup=Tablet                 dmg=True  tok=['MU-*312']
+  HT80           site=Haghia Triada    sup=Tablet                 dmg=True  tok=['JU-RA']
+  HT136b         site=Haghia Triada    sup=Tablet                 dmg=True  tok=['24']
+  HT144          site=Haghia Triada    sup=Tablet                 dmg=True  tok=['O']
+  HT154b         site=Haghia Triada    sup=Tablet                 dmg=False tok=['GRA']
+  HT154ja        site=Haghia Triada    sup=Tablet                 dmg=True  tok=['NU-TE']
+  HT154k         site=Haghia Triada    sup=Tablet                 dmg=True  tok=['2']
+  HT154l         site=Haghia Triada    sup=Tablet                 dmg=True  tok=['2']
+  HTW231a        site=Haghia Triada    sup=Tablet                 dmg=False tok=['OLIV']
+  HTW231b        site=Haghia Triada    sup=Tablet                 dmg=False tok=['*188']
+  HTW231d        site=Haghia Triada    sup=Tablet                 dmg=False tok=['None']
+  HTW231e        site=Haghia Triada    sup=Tablet                 dmg=False tok=['None']
+  HTW231f        site=Haghia Triada    sup=Tablet                 dmg=False tok=['None']
+  HTWd1617       site=Haghia Triada    sup=Tablet                 dmg=False tok=['KU']
+  HTWd1663       site=Haghia Triada    sup=Tablet                 dmg=False tok=['*301']
+  KE1            site=Kea              sup=Tablet                 dmg=True  tok=['KA-SA']
+  KH40           site=Khania           sup=Tablet                 dmg=True  tok=['SI-NA']
+  KH42           site=Khania           sup=Tablet                 dmg=True  tok=['*307+*301[']
+  KH44           site=Khania           sup=Tablet                 dmg=True  tok=['*335']
+  KH45           site=Khania           sup=Tablet                 dmg=True  tok=['A']
+  KH46           site=Khania           sup=Tablet                 dmg=True  tok=['VIN']
+  KH52           site=Khania           sup=Tablet                 dmg=True  tok=['TA-U']
+  KH62           site=Khania           sup=Tablet                 dmg=True  tok=['MA']
+  KH64           site=Khania           sup=Tablet                 dmg=True  tok=['TA']
+  KH65           site=Khania           sup=Tablet                 dmg=True  tok=['NI']
+  KH66           site=Khania           sup=Tablet                 dmg=True  tok=['30']
+  KH67           site=Khania           sup=Tablet                 dmg=True  tok=['1']
+  KH68+71        site=Khania           sup=Tablet                 dmg=True  tok=['*401+[ ]']
+  KH78           site=Khania           sup=Tablet                 dmg=True  tok=['30']
+  KH97b          site=Khania           sup=Tablet                 dmg=True  tok=['SE-I']
+  KN49           site=Knossos          sup=Tablet                 dmg=False tok=['L']
+  MA1c           site=Malia            sup=Tablet                 dmg=False tok=['TI']
+  MA9            site=Malia            sup=Tablet                 dmg=False tok=['2000']
+  PH11           site=Phaistos         sup=Tablet                 dmg=False tok=['|||||||||||||']
+  PH12b          site=Phaistos         sup=Lames (short thin tablet) dmg=True  tok=['¹⁄₄']
+  PH12c          site=Phaistos         sup=Lames (short thin tablet) dmg=False tok=['TE']
+  PH13a          site=Phaistos         sup=Lames (short thin tablet) dmg=True  tok=['HIDE+[?]-*328']
+  PH13b          site=Phaistos         sup=Lames (short thin tablet) dmg=False tok=['*356']
+  PH13c          site=Phaistos         sup=Lames (short thin tablet) dmg=True  tok=['TE-ZU']
+  PH14b          site=Phaistos         sup=Lames (short thin tablet) dmg=False tok=['A-MI']
+  PH17a          site=Phaistos         sup=Lames (short thin tablet) dmg=False tok=['*359']
+  PH17b          site=Phaistos         sup=Lames (short thin tablet) dmg=False tok=['*360']
+  PH18a          site=Phaistos         sup=Tablet                 dmg=True  tok=['WI-JA']
+  PH19           site=Phaistos         sup=Tablet                 dmg=True  tok=['PI-O']
+  PH24           site=Phaistos         sup=Tablet                 dmg=False tok=['RO-E']
+  PH26           site=Phaistos         sup=Tablet                 dmg=True  tok=['*314']
+  PHWg45         site=Phaistos         sup=Tablet                 dmg=False tok=['E-TA₂-QE']
+  PHWy42         site=Phaistos         sup=Tablet                 dmg=False tok=['VIN']
+  SAMWe4         site=Samothrace       sup=Tablet                 dmg=False tok=['*800']
+  THEfr.1        site=Thera            sup=Tablet                 dmg=False tok=['KI']
+  THEfr.2        site=Thera            sup=Tablet                 dmg=False tok=['OLE']
+  THEfr.3        site=Thera            sup=Tablet                 dmg=False tok=['OLE']
+  THEtab.5       site=Thera            sup=Tablet                 dmg=False tok=['TE-ME-DA-I']
+  KH102          site=Khania           sup=Tablet                 dmg=False tok=['A-MI']
+  PH54           site=Phaistos         sup=Tablet                 dmg=False tok=['I-SA-RI-KE']
+  KH105          site=Khania           sup=Tablet                 dmg=False tok=['DE-KI-TI']
+
+==============================================================================
+TWO-TOKEN (n_tok==2) UNCLASSIFIABLE
+==============================================================================
+count=30
+  HT54a          site=Haghia Triada    sup=Tablet               dmg=True  toks=['KU-MI-NA-QE', 'KI-MI-RA₂']
+  HT112a         site=Haghia Triada    sup=Tablet               dmg=True  toks=['*21F', 'TU-PA']
+  HT114b         site=Haghia Triada    sup=Tablet               dmg=False toks=['SA-VIN', '9']
+  HT154g         site=Haghia Triada    sup=Tablet               dmg=True  toks=['6', '¹⁄₂']
+  KH23           site=Khania           sup=Tablet               dmg=True  toks=['A-DU', 'CYP']
+  KH28           site=Khania           sup=Tablet               dmg=True  toks=['SE', 'GRA+F']
+  KH32           site=Khania           sup=Tablet               dmg=True  toks=['I-*331', '5']
+  KH39           site=Khania           sup=Tablet               dmg=True  toks=['A-TA', 'OLE+TA']
+  KH49           site=Khania           sup=Tablet               dmg=True  toks=['RU', 'KU']
+  KH53           site=Khania           sup=Tablet               dmg=True  toks=['A-ME-AROM', 'NE']
+  KH77           site=Khania           sup=Tablet               dmg=True  toks=['CYP', '𐝍']
+  KH90           site=Khania           sup=Tablet               dmg=True  toks=['JA', 'MA-TA-RI-TA']
+  KH97a          site=Khania           sup=Tablet               dmg=True  toks=['RE-A-JA', 'NA']
+  KN22b          site=Knossos          sup=Lames (short thin tablet) dmg=False toks=['PO-DI-PA₃', '110']
+  KN22c          site=Knossos          sup=Lames (short thin tablet) dmg=True  toks=['MA-SU-MI', 'NA']
+  KN32a          site=Knossos          sup=Tablet               dmg=True  toks=['A-PA', 'A-KA-TA']
+  MA2a           site=Malia            sup=3-sided bar          dmg=False toks=['DU-RA', '5']
+  MA6b           site=Malia            sup=Tablet               dmg=False toks=['HIDE+[?]', '620']
+  MA6d           site=Malia            sup=Tablet               dmg=False toks=['HIDE+[?]', '200']
+  MA10d          site=Malia            sup=4-sided bar          dmg=False toks=['*414+F', '*414+[ ]']
+  PA1            site=Papourou         sup=Tablet               dmg=False toks=['A-KU-JU-PA-*118', '35']
+  PEWs           site=Petras           sup=Tablet               dmg=False toks=['GRA-TI-E', '1']
+  PH9a           site=Phaistos         sup=Tablet               dmg=False toks=['*317-QE-*353', '≈ ¹⁄₄']
+  PH14a          site=Phaistos         sup=Lames (short thin tablet) dmg=False toks=['JA-*304', 'NI']
+  PH15b          site=Phaistos         sup=Lames (short thin tablet) dmg=False toks=['*357', 'HIDE+[?]']
+  PH16a          site=Phaistos         sup=Lames (short thin tablet) dmg=False toks=['TI-NA', '*358-NI']
+  PH16b          site=Phaistos         sup=Lames (short thin tablet) dmg=False toks=['JA-SA', 'TI']
+  PH27           site=Phaistos         sup=Tablet               dmg=True  toks=['TE', 'A']
+  PYR2           site=Pyrgos           sup=Lames (short thin tablet) dmg=False toks=['*304', '¹⁄₂']
+  ZO1            site=Zominthos        sup=Tablet               dmg=False toks=['*409-VS', '217']
+
+==============================================================================
+EMPTY (n_tok==0) UNCLASSIFIABLE -- confirm pure damage/empty
+==============================================================================
+count=51
+  truly empty tw=[]: 9
+  only damage+sep   : 42
+    HT41b          sup=Tablet               tw=['\U0001076b', '\n', '\U0001076b', '\n', '—']
+    HT142          sup=Tablet               tw=['\U0001076b', '\n', '\U0001076b', '\n', '\U0001076b', '\n', '\U0001076b', '\n', '\U0001076b']
+    HT154jb        sup=Tablet               tw=['\U0001076b', '\n', '\U0001076b', '\n', '\U0001076b']
+    HT154m         sup=Tablet               tw=['\U0001076b', '\n', '\U0001076b']
+    HTW231c        sup=Tablet               tw=['\U0001076b', '𐄁', '\U0001076b']
+    HTWa1855       sup=Nodule               tw=['\U0001076b']
+    HTWa1856       sup=Nodule               tw=['\U0001076b']
+    HTWa1857       sup=Nodule               tw=['\U0001076b']
+    HTWa1858       sup=Nodule               tw=['\U0001076b']
+    HTWa1859       sup=Nodule               tw=['\U0001076b']
