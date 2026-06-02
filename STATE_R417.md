@@ -783,9 +783,76 @@ cult-dialect geography; R498: add a LIST/ROSTER genre). The high-value
 descriptive frontier is now genuinely worked out. Affiliation untouched
 ([0.05-0.30] range, R491).
 
+## 17. R503-R511 hypothesis-driven decipherment batch (complete) — 9 propose-and-test rounds
+
+A directed effort to SUGGEST MEANINGS and FALSIFY them: each round proposes
+specific candidate readings/denotations and tests every one against a
+within-corpus null, reporting PASS/REJECT/UNDETERMINED. The batch produces a
+sharp, decisive DICHOTOMY (see Net).
+
+CLASS/FUNCTION/METROLOGY hypotheses that PASSED a null (genuine refinements):
+- **R505:** the *4NN-VS series = a counted VESSEL/CONTAINER class (3
+  independent predictions incl. the Unicode vessel-ideogram block); 7
+  class/role-level SUPPORTED, specific identities UNDETERMINED. CORRECTION: O
+  is NOT an object sign (it is the syllabogram /o/), fixing an R473 inclusion.
+- **R504:** the count-unit class SPLITS — *308 (and weakly *304) are DIVISIBLE
+  independent MEASURES (100% / ~25% fractional vs a 4% count floor), while
+  *307 is a HEAD-COUNT OF PEOPLE, not a bulk unit (realigns *307 with the
+  R442/R501 VIR-classifier). Finer denotation (volume vs capacity vs weight)
+  NOT separable on distribution.
+- **R506:** SA-RA2 = a commodity-DISBURSEMENT HEADER (the only one of four
+  hypotheses to pass; total/cult/forward-feed REJECTED). A-DU TILTS TOPONYM
+  (operator-specific "takes a total" fails 0/10; 4 productive locative
+  derivatives) — refining the R477 operator-vs-toponym ambiguity.
+- **R507:** ligature-additivity pins THREE fraction signs beyond J — 1/8
+  (U+10744, firm), 1/4 (U+10743) and a NEW 3/20 (U+10749), both weak/N=1; pure
+  KU-RO closure still pins only J (R468 upheld).
+- **R511:** OLE adjuncts carry a PROCESSING/SCALE axis (bulk OLE+U/KI/MI/DI vs
+  trace OLE+TA/RI/NE/TU co-occurring with aromatics; survives within HT,
+  p=1e-4), and CYP+D vs CYP+E is a genuine SUB-TYPE partition. The precise axis
+  stays opaque (R436/R441); no shared cross-commodity quality scale (R465).
+- **R510:** of the productive affixes only -TE clears the grammatical-function
+  bar (re-verifying R338); the "productive prefix" reading of U-NA-/JA-SA-/
+  A-TA- is FALSIFIED (they are bound cult-formula formants); -NA-SI/-(J)E/A-
+  stay UNDETERMINED (the -(J)E NOT hardened — the R491 over-leaned leg).
+
+SPECIFIC PHONETIC/SEMANTIC READINGS that FAILED the null (the honest wall):
+- **R503:** 0/10 opaque recurring words get a SUPPORTED meaning vs a
+  frequency-matched null (only the SI-KA control passes, borderline) — the
+  null PROVES R483's obstacle: a name-shaped quantified head is statistically
+  indistinguishable from the baseline.
+- **R508:** 0/26 LinB-transfer phonetic readings beat the R421 skeleton-match
+  null (KU-NI-SU=Knossos again fails strict) — the phonetic frontier stays
+  REAL but EXHAUSTED.
+- **R509:** 0 new administrative toponyms (3 REJECTED, 3 UNDETERMINED) — the
+  positive-control anchors reproduce their templates, but distribution alone
+  cannot discriminate place from PN; upholds R466.
+
+Net: the propose-and-test exercise yields a DECISIVE DICHOTOMY that is itself
+the strongest validation of the program's epistemic position. Where the target
+is CLASS-LEVEL FUNCTION, METROLOGY, or SUB-TYPING, hypotheses can be proposed
+AND pass a null (vessel-class, measure-vs-count split, disbursement-header,
+3 more fractions, OLE bulk/trace, CYP sub-types, the -TE allative) — these are
+genuine incremental gains. But EVERY attempt at a specific PHONETIC or LEXICAL
+reading of an opaque item FAILS its null (0/10 word-meanings, 0/26 phonetic
+readings, 0 new toponyms, productive-prefix morphemes falsified). FUNCTION is
+recoverable and even class-level meaning is testable; the specific LANGUAGE is
+not. No proposed reading touched the affiliation posterior (firewall held), and
+several rounds self-corrected (O, *307, U-NA-/JA-SA-/A-TA-, GRA+PA). This is
+the empirical confirmation of "function recovered, language mostly not."
+
 ---
 
-*Authoritative as of git round R502 (commit chain through 724ea2a;
+*Authoritative as of git round R511 (commit chain through 0a3b654;
+supersedes the R502/R494/R490/R487/R484/R480/R475/R452/R417 chain references
+below). The R491 audit re-bounds the affiliation posterior to a prior-dominated
+[0.05-0.30] range; the R503-R511 propose-and-test batch confirms function/class
+hypotheses are testable-and-sometimes-passing while every specific phonetic/
+lexical reading fails its null. Descriptive findings are robust (with R489
+confidence bounds); the affiliation inference is a ~16%-posterior (range)
+hypothesis.
+
+(prior footer:) Authoritative as of git round R502 (commit chain through 724ea2a;
 supersedes the R494/R490/R487/R484/R480/R475/R452/R417 chain references below).
 The R491 audit re-bounds the affiliation posterior to a prior-dominated
 [0.05-0.30] range. Descriptive findings are robust (with R489 confidence
