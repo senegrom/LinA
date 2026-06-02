@@ -1,0 +1,280 @@
+==============================================================================
+R459 -- THE TWO-LEVEL TOTAL HIERARCHY  (hard arithmetic verification)
+==============================================================================
+
+Corpus : lineara.xyz inscriptions.json (1721 records).
+Tests  : (A) PO-TO-KU-RO == sum(KU-RO subtotals)?   [grand-total nesting]
+         (B) KU-RO == sum(preceding entry numerals)? [R397 re-verify]
+         (C) KI-RO arithmetic role (deficit / balancing term).
+
+FRACTION PARSING (R419/R451: only J=1/2 is arithmetically PINNED):
+  policy 'full' : editorial fraction value as written (1/4 -> 1/4).
+  policy 'half' : trust ONLY J=1/2; drop every other fraction (-> int).
+  policy 'int'  : drop ALL fractions; integer backbone only.
+  Quantities parsed as EXACT fractions.Fraction.  '~' (approx) markers
+  noted.  Residual r = computed_sum - stated_total.
+  Bands:  EXACT (r==0) | NEAR-FRAC (0<|r|<=1) | MISMATCH (|r|>1).
+
+==============================================================================
+(A)  PO-TO-KU-RO  NESTING ARITHMETIC   (grand-total = sum of subtotals)
+==============================================================================
+
+PO-TO-KU-RO occurs on 2 tablet(s) in the whole corpus: HT122b, HT131b
+=> the nesting test is intrinsically SMALL-N.  We report every case in
+   full and refuse to over-generalise.
+
+------------------------------------------------------------------------------
+PO-TO-KU-RO TABLET: HT122b   site=Haghia Triada   support=Tablet
+  (sided tablet; partner side(s) pulled in for subtotals: HT122a)
+  PO-TO-KU-RO value (full policy) = 97
+  KU-RO subtotals found:
+      HT122b       KU-RO = 65
+      HT122a       KU-RO = 31
+  sum(KU-RO subtotals) = 96
+  per-policy residual (sum_subtotals - PO-TO-KU-RO):
+      full  : sub_sum=96        poto=97        residual=-1        -> NEAR-FRAC
+      half  : sub_sum=96        poto=97        residual=-1        -> NEAR-FRAC
+      int   : sub_sum=96        poto=97        residual=-1        -> NEAR-FRAC
+
+------------------------------------------------------------------------------
+PO-TO-KU-RO TABLET: HT131b   site=Haghia Triada   support=Tablet
+  (sided tablet; partner side(s) pulled in for subtotals: HT131a)
+  PO-TO-KU-RO value (full policy) = 451+1/2
+  (no KU-RO subtotals on this tablet or its partner side)
+  per-policy residual (sum_subtotals - PO-TO-KU-RO):
+      full  : sub_sum=  --      poto=451+1/2   residual=n/a       -> NO-SUBTOTALS
+      half  : sub_sum=  --      poto=451+1/2   residual=n/a       -> NO-SUBTOTALS
+      int   : sub_sum=  --      poto=451       residual=n/a       -> NO-SUBTOTALS
+
+==============================================================================
+(B)  SINGLE-LEVEL  KU-RO == sum(entries)   (R397 re-verification)
+==============================================================================
+
+TWO reads are reported per KU-RO section:
+  LOCAL      = sum of numeric entry lines in the immediately preceding
+               block (strictest, no structural assumptions).
+  STRUCTURAL = R397-style: commodity-tagged KU-RO sums its COLUMN
+               across the tablet (table layout, e.g. HT123+124a);
+               a final KU-RO on a multi-KU-RO tablet may close as a
+               GRAND total = (prior KU-RO subtotals + local entries)
+               -- the two-level nest via KU-RO (e.g. HT127b).
+
+Closure rate = EXACT+NEAR-FRAC among undamaged testable sections
+  (testable excludes HEADER / NO-TOTAL / NO-ITEMS / DAMAGED):
+
+  policy | LOCAL (strict)               | STRUCTURAL (R397-style)     
+         |   EXA  NEAR   MIS   rate% |   EXA  NEAR   MIS   rate%
+  full   |     9     3    16   50.0% |    11     5    14   61.5%
+  half   |     9     3    16   50.0% |    11     5    14   61.5%
+  int    |     9     2    17   45.8% |    11     4    15   57.7%
+
+  (testable n: local=24, structural=26 for the 'full' policy)
+
+Full-policy STRUCTURAL verdict breakdown (all section categories):
+    EXACT      : 11
+    NEAR-FRAC  : 5
+    MISMATCH   : 14
+    HEADER     : 1
+    NO-ITEMS   : 3
+    NO-TOTAL   : 2
+    (DAMAGED-block sections, excluded from testable: 8)
+
+Residual distribution on testable sections (full policy, STRUCTURAL):
+    |r| 0        : 11
+    |r| (0,1/2]  : 2
+    |r| (1/2,1]  : 3
+    |r| (1,2]    : 1
+    |r| (2,5]    : 1
+    |r| >5       : 8
+
+------------------------------------------------------------------------------
+Per-section detail (full policy; one line per KU-RO section).
+  model: local | column (commodity-column sum) | grand (subtotals+entries)
+  tablet        comm   model    n sum       KU-RO     r(struct) r(local)  verdict
+  HT100         -      local    5 93        97        -4        -4        MISMATCH  [DMG]
+  HT102         -      local    7 1070      1060      +10       +10       MISMATCH
+  HT104         -      local    3 95        95        +0        +0        EXACT
+  HT109         -      local    2 8         129       -121      -121      MISMATCH  [DMG]
+  HT110a        -      local    2 21        100       -79       -79       MISMATCH
+  HT116b        GRA    local    0   --      100       n/a       n/a       HEADER  [HDR]
+  HT117a        -      local   10 10        10        +0        +0        EXACT
+  HT118         -      local    7 50        30        +20       +20       MISMATCH
+  HT119         -      local    9 158       160       -2        -2        MISMATCH
+  HT11a         -      local    3 6         10        -4        -4        MISMATCH
+  HT11b         -      local    5 180       180       +0        +0        EXACT
+  HT122a        -      local   16 22        31        -9        -9        MISMATCH
+  HT122b        -      local    5 15        65        -50       -50       MISMATCH
+  HT123+124a    OLIV   column   4 93+1/2    93+1/2    +0        n/a       EXACT
+  HT123+124a    *308   column   4 25+5/12   25+1/6    +1/4      n/a       NEAR-FRAC
+  HT123+124b    -      local    8 28+113/120 20        +8+113/120 +8+113/120 MISMATCH
+  HT127b        *307   local    1 13        156       -143      -143      MISMATCH  [DMG]
+  HT127b        -      grand    5 292       291       +1        -155      NEAR-FRAC
+  HT13          -      local    6 131       130+1/2   +1/2      +1/2      NEAR-FRAC
+  HT25b         -      local    0   --      16        n/a       n/a       NO-ITEMS  [DMG]
+  HT25b         -      local    2 52        52        +0        +0        EXACT
+  HT27a         -      local    8 322       335       -13       -13       MISMATCH
+  HT39          *414+A local    3 28        100       -72       -72       MISMATCH
+  HT46a         -      local    1 1         43+1/2    -42+1/2   -42+1/2   MISMATCH  [DMG]
+  HT67          -      local    0   --      402       n/a       n/a       NO-ITEMS  [DMG]
+  HT74          -      local    0   --      20        n/a       n/a       NO-ITEMS  [DMG]
+  HT85a         -      local    7 66        66        +0        +0        EXACT
+  HT88          -      local    6 6         6         +0        +0        EXACT
+  HT89          -      local    5 87        87        +0        +0        EXACT
+  HT94a         -      local    5 111       110       +1        +1        NEAR-FRAC
+  HT94b         -      local    5 5         5         +0        +0        EXACT
+  HT9a          -      local    7 31        31+3/4    -3/4      -3/4      NEAR-FRAC
+  HT9b          -      local    7 24        24        +0        +0        EXACT
+  PH(?)31a      CAPm   column   1 1         1         +0        +4        EXACT
+
+Undamaged MISMATCH sections that resist BOTH reads (full policy) --
+candidates for epigraphic re-examination / structural complication:
+  HT110a        comm=-       model=local  sum=21        KU-RO=100       resid=-79      
+        entries: CYP=20 KU-PA=1
+  HT39          comm=*414+A  model=local  sum=28        KU-RO=100       resid=-72      
+        entries: TA-I-AROM=10 KU-RE-JU=8 SA-MA-TI=10
+  HT122b        comm=-       model=local  sum=15        KU-RO=65        resid=-50      
+        entries: *306=7 A-RA-JU-U-DE-ZA=2 QA-QA-RU=2 DI=2 DA-RE=2
+  HT118         comm=-       model=local  sum=50        KU-RO=30        resid=+20      
+        entries: MA-DI=15 KI=10 QA-QA-RU=6 KI=4 A-RI-SU=4 KI=1 RI-RU-MA=10
+  HT27a         comm=-       model=local  sum=322       KU-RO=335       resid=-13      
+        entries: VIR=90 50=50 *86=51 RE=20 I-MI-SA-RA=43 QE=21 SA-RA-DI=5 VIR=42
+  HT102         comm=-       model=local  sum=1070      KU-RO=1060      resid=+10      
+        entries: GRA=976 GRA=33 VIR=33 DI-RI-NA=10 MA-ZU=3 WI=10 I-KA=5
+  HT122a        comm=-       model=local  sum=22        KU-RO=31        resid=-9       
+        entries: RA-RI=2 2=2 DA-SI-*118=2 DI=1 TE-KI=2 QA-*310-I=3 JA-MI-DA-RE=1 SI-DA-RE=1 *324=1 PA-DE=1 KU-PA₃-NU=1 PA-TA-NE=1 *306=1 DU=1 KU-PA₃-NU=1 DA-RI-DA=1
+  HT123+124b    comm=-       model=local  sum=28+113/120 KU-RO=20        resid=+8+113/120
+        entries: *188=11 *312=1+3/4 PI-SA=4 *188=1 *188=10 TU-PA-DI-DA=13/20 SI-DU=1/6 DU-MA-I-NA=3/8
+  HT11a         comm=-       model=local  sum=6         KU-RO=10        resid=-4       
+        entries: A-RU-RA=3 KA-RO-NA=2 *322=1
+  HT119         comm=-       model=local  sum=158       KU-RO=160       resid=-2       
+        entries: *327=34 VIR=67 RI-MI-SI=13 KO-JA=10 KU-PA₃-NA-TU=7 TI=7 JA-*345=10 *306=2 *327=8
+
+==============================================================================
+(C)  KI-RO  ARITHMETIC ROLE   (deficit / amount-owed / balancing term)
+==============================================================================
+
+KI-RO occurs on 12 tablet(s): HT1, HT15, HT30, HT34, HT37, HT55a, HT88, HT93b, HT94b, HT117a, HT123+124a, HT123+124b
+Total KI-RO occurrences: 16   (line-initial: 14 = 88%)
+
+Positional distribution (fraction of tablet, 0=top .. 1=bottom):
+  min=0.00  median=0.60  max=1.00  mean=0.51
+
+KI-RO-adjacent value:  10/16 occurrences carry a number;
+    7 carry a value >= 1 (substantial owed/outstanding amount:
+      HT1=197, HT15=400, HT34=37, HT30=CYP 8, ...),
+    3 carry a pure sub-unit fraction 0<v<1 (small per-row residual:
+      the HT123+124a OLIV/*308 table), and
+    6 carry NO number (KI-RO heads a following sub-list instead).
+  => KI-RO is NOT a single arithmetic object; it has DISTINCT modes.
+
+KI-RO occurrence MODES (heuristic classification):
+    HEADER-LIST   4  -- line-initial, no own number, heads a list of
+                       entries (HT88, HT94b, HT117a, HT55a).
+    OWED-AMOUNT   7  -- carries a number >= 1 (a standalone balance line).
+    FRAC-RESID    3  -- carries a sub-unit fraction (table residual column).
+    BARE          2  -- no number, no following list (often damaged tail).
+
+Per-occurrence detail:
+  tablet         line   posf mode         value     raw line
+  HT1               1   0.20 OWED-AMOUNT  197       KI-RO 197
+  HT117a            0   0.00 BARE         (none)    MA-KA-RI-TE 𐄁 KI-RO 𐄁 U-MI-NA-SI 𐄁
+  HT123+124a        2   0.13 OWED-AMOUNT  1+3/10    KI-RO 1 .3
+  HT123+124a        5   0.33 FRAC-RESID   3/10      KI-RO .3
+  HT123+124a        8   0.53 FRAC-RESID   3/4       KI-RO ³⁄₄
+  HT123+124a       11   0.73 FRAC-RESID   3/4       KI-RO ³⁄₄
+  HT123+124a       15   1.00 OWED-AMOUNT  6         KI-RO 6
+  HT123+124b       11   1.00 OWED-AMOUNT  5         KI-RO 5
+  HT15              3   0.75 OWED-AMOUNT  400       *188 𐄁 KI-RO 400
+  HT30              9   0.60 OWED-AMOUNT  8         KI-RO 𐄁 CYP 8
+  HT34             11   0.85 OWED-AMOUNT  37        KI-RO 37
+  HT37              7   0.70 HEADER-LIST  (none)    KI-RO 𐄁
+  HT55a             0   0.00 HEADER-LIST  (none)    KI-RO 𐄁
+  HT88              3   0.30 HEADER-LIST  (none)    KI-RO 𐄁
+  HT93b             1   1.00 BARE         (none)    KI-RO
+  HT94b             0   0.00 HEADER-LIST  (none)    KI-RO 𐄁
+
+------------------------------------------------------------------------------
+KI-RO TEST 1 -- HEADER-LIST sublist totals to its own KU-RO?
+  When KI-RO heads a sub-list of 'owed' entries that is itself closed
+  by a KU-RO, does that KU-RO total the KI-RO sublist?  (HT88: KI-RO
+  heads 6 names x1; the section KU-RO=6.)  This is the deficit-
+  sub-account reading: a block of arrears, sub-totalled like any other.
+
+  tablet           n sub_sum   KU-RO     resid     band
+  HT88             6 6         6         +0        EXACT
+  HT94b            5 5         5         +0        EXACT
+
+  HEADER-LIST sublists closing (EXACT/NEAR-FRAC) to their KU-RO: 2/2
+
+------------------------------------------------------------------------------
+KI-RO TEST 2 -- flat balance:  entries + KI-RO  vs  KU-RO ?
+  H_balance:  sum(entries) + sum(KI-RO) == KU-RO  (KI-RO fills the gap)
+  on single-KU-RO tablets.  Residual WITHOUT vs WITH KI-RO added in.
+
+  tablet        KU-RO     entries   KI-RO     r(ent only)  r(ent+KIRO) 
+  HT117a        10        15        0         +5           +5           MISMATCH
+  HT123+124b    20        28+113/120 5         +8+113/120   +13+113/120  MISMATCH
+  HT88          6         39        0         +33          +33          MISMATCH
+  HT94b         5         7         0         +2           +2           MISMATCH
+
+  Tablets where adding KI-RO IMPROVES closure to KU-RO: 0/4
+  This FLAT-balance model mostly FAILS, and that failure is
+  INFORMATIVE: where KI-RO heads its own arrears sub-list (Test 1) or
+  stands alone as an owed amount (HT1: KI-RO 197 with no KU-RO at all),
+  it is NOT a single addend that completes the section total.  The
+  canonical 'owed' tablet HT1 has KI-RO but NO KU-RO, so the flat
+  balance is untestable there -- KI-RO 197 is the amount QE-RA2-U owes,
+  a ledger line, not a balancing remainder.
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+(A) NESTING.  PO-TO-KU-RO appears on only TWO tablets corpus-wide
+    (HT122b, HT131b); just ONE (HT122b) carries BOTH KU-RO subtotals
+    AND a PO-TO-KU-RO, so the two-level nesting test is genuinely N=1.
+    On HT122 (sides a+b): KU-RO(a)=65 + KU-RO(b)=31 = 96 vs
+    PO-TO-KU-RO=97  ->  residual -1  (NEAR-FRAC, off by one unit).
+    HT131b's PO-TO-KU-RO (451 1/2) has NO surviving KU-RO subtotals
+    (its entry block is damage-truncated), so it is not a nesting test.
+    A SECOND, KU-RO-expressed two-level nest survives on HT127b: a
+    subtotal KU-RO(*307)=156 then five entries summing 136 then a grand
+    KU-RO=291; 156+136=292, i.e. the grand total = subtotal + new entries
+    to within ONE unit (caught by the STRUCTURAL 'grand' model in (B)).
+    VERDICT: the two-level hierarchy is CONSISTENT with the data -- both
+    surviving nestable tablets (HT122 via PO-TO-KU-RO, HT127b via a
+    second KU-RO) close to within one unit -- but with only ~2 testable
+    cases it is CORROBORATED, NOT statistically established.
+
+(B) SINGLE-LEVEL.  R397 REPLICATES on the current corpus.  Under the
+    STRICT-local read (no structural assumptions) KU-RO closes against
+    sum(entries) on 12/24 undamaged testable sections = 50.0%; under the
+    R397-style STRUCTURAL read (commodity-column + grand-total layouts)
+    it rises to 16/26 = 61.5%.  The gap is exactly the known table-format
+    and multi-section tablets (HT123+124a, HT127b, ...), not arithmetic
+    failure.  Closure is ROBUST to the fraction policy (structural):
+    full=61.5%  half=61.5%  int=57.7%  -- the closure is carried by the
+    INTEGER backbone; fraction-value choice (the R419 unpinned issue)
+    moves only a few NEAR-FRAC<->EXACT borderline sections.
+
+(C) KI-RO.  KI-RO sits LOW on the tablet (median pos 0.60) and is
+    line-initial 88% of the time, but it is NOT one arithmetic object.
+    It has at least three modes: (i) an OWED-AMOUNT ledger line carrying
+    a substantial number (HT1 KI-RO 197 -- a person's debt, on a tablet
+    with NO KU-RO at all); (ii) a HEADER for an arrears SUB-LIST that is
+    sub-totalled by its own KU-RO (HT88: KI-RO heads 6 names, KU-RO=6;
+    2/2 such sublists close); (iii) a per-row fractional RESIDUAL column
+    in a delivered-vs-assessed table (HT123+124a OLIV/*308).  The FLAT
+    'entries + KI-RO == KU-RO' balance mostly FAILS (0/4) -- which is
+    itself the finding: KI-RO is a DEFICIT / amount-owed term realised
+    structurally (its own sub-account or ledger line), not a single
+    addend that closes the section sum.  Consistent with the standard
+    'deficit' reading; DESCRIPTIVE, no phonetic claim.  (N is small;
+    most KI-RO tablets are damaged -- hedge accordingly.)
+
+All three results sit in the ROBUST DESCRIPTIVE arithmetic layer
+(R397/R335/R431); none touches the substrate-affiliation inference.
+
+==============================================================================
+END OF R459 RESULTS
+==============================================================================
