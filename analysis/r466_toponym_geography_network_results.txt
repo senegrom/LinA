@@ -1,0 +1,314 @@
+==============================================================================
+R466 -- TOPONYM GAZETTEER + ADMINISTRATIVE-GEOGRAPHY CITATION NETWORK
+==============================================================================
+
+Corpus : E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json
+Records: 1721   distinct tokens: 1442   distinct lexemes: 1193
+Method : R424 exact-token verification; site = `site` field (find-spot).
+
+TWO STRICTLY SEPARATED PRODUCTS:
+  (1) GAZETTEER  -- descriptive, robust: every attestation + co-text.
+  (2) CITATION NETWORK -- site x toponym; LOCAL vs CROSS-SITE reach.
+Substrate-affiliation inference (~16% posterior) is OUT OF SCOPE.
+NO phonetic etymology is built. Name-affix morphology is R461's remit;
+ethnikon (-IJA) forms appear here only to keep ETHNIKON != TOPONYM.
+
+==============================================================================
+A.  FIND-SITE ENCODING  (audited)
+------------------------------------------------------------------------------
+  Each record carries an explicit `site` field (the excavation find-
+  spot) AND an ID whose alphabetic prefix encodes the same site
+  (HT=Haghia Triada, PH=Phaistos, ZA=Zakros, KH=Khania, KN=Knossos,
+  PK=Palaikastro, IO=Iouktas, SY=Syme, AR=Arkhalkhori, ...; a trailing
+  'W'/'Z' marks sub-series, e.g. HTW/HTZ are still Haghia Triada).
+  We use the `site` FIELD as authoritative. Prefix<->site is consistent
+  except one ambiguous record (KHZ-prefixed split Khania/Knossos),
+  which does not touch any toponym attestation below.
+  CAUTION: `site` is the FIND-SPOT, not necessarily the place NAMED.
+
+  Distinct find-sites: 53. Top find-sites by record count:
+      1110  Haghia Triada
+       226  Khania
+        66  Phaistos
+        59  Knossos
+        53  Zakros
+        25  Palaikastro
+        22  Malia
+        18  Thera
+        16  Iouktas
+        15  Arkhalkhori
+        12  Petras
+        12  Syme
+
+==============================================================================
+B.  GAZETTEER  (corpus-verified attestations + co-text)
+------------------------------------------------------------------------------
+  Confidence tags: SECURE (LA token == independent LinB place);
+  PROBABLE (attested; standard id but weaker/indirect link, or an
+  ETHNIKON of a secure place); CONJECTURAL (cult-string; not counted).
+  kind: TOPONYM (place proper) vs ETHNIKON (-IJA derived 'of-place').
+
+  >> PA-I-TO   = Phaistos   [TOPONYM; SECURE]
+     basis: LA PA-I-TO == LinB pa-i-to (Phaistos), exact (R426 gold).
+     EXACT attestations: 2 occurrence(s) in 2 inscription(s); find-sites=['Haghia Triada']
+        - HT120     [Tablet       ] Haghia Triada  x1  ctx=LMIB  {NUM; COMMOD:GRA+B,GRA+K+L,GRA+PA}
+            pos: line6-initial, +numeral(entry)
+            text: DA-QE-RA 𐄁 / DA-ME GRA+K+L 74 / GRA+PA 62 𐝆𐝀 / DA-U-*49 𐄁 I-GRA+PA 20 / KI-RE-TA-NA GRA+B 60 / GRA+PA 48 / <<PA-I-TO>> 3 ¹⁄₅
+        - HT97a     [Tablet       ] Haghia Triada  x1  ctx=LMIB  {NUM; COMMOD:*307+*387,VIR+KA}
+            pos: line3-initial, +numeral(entry)
+            text: KA-RU 𐄁 *307+*387 𐄁 VIR+KA 82 / *327 33 / KA-NU-TI 25 / <<PA-I-TO>> 6 / DI 4 / NA-TI 4 / MA-DI 5 / JU 15 / KI 3 / ZU 5 / TA-TI 2 / DE 𐄁 / / 3 A 5 𐝫
+
+  >> U-MI-NA-SI   = Amnisos   [TOPONYM; PROBABLE]
+     basis: skeleton m-n-s ~ LinB a-mi-ni-so (Amnisos), harbour of Knossos; initial U- vs A- imperfect (R426).
+     EXACT attestations: 2 occurrence(s) in 2 inscription(s); find-sites=['Haghia Triada']
+        - HT117a    [Tablet       ] Haghia Triada  x1  ctx=LMIB  {NUM; ADMIN:KI-RO,KU-RO}
+            pos: line0 mid
+            text: MA-KA-RI-TE 𐄁 KI-RO 𐄁 <<U-MI-NA-SI>> 𐄁 / U-SU 1 / MI-TU 1 / KU-RA-MU 1 / MA-RU 1 / KU-PA₃-NU 1 / TU-JU-MA 1 / U-DI-MI 1 / MI-RU-TA-RA-RE 1 / TE-JA-RE 1 / NA-DA-RE 1 / KU-RO 10 / — / SA-TA 𐄁 / KU-KU-DA-RA 1 / KO-SA-I-TI 1 / DA-MI-NU 1 / DA-NE-KU-TI 1 / KI-DA-RO 1
+        - HT28b     [Tablet       ] Haghia Triada  x1  ctx=LMIB  {NUM; COMMOD:GRA,NI,OLE+DI,VIN}
+            pos: line0 mid
+            text: A-SI-JA-KA 𐄁 <<U-MI-NA-SI>> 𐄁 / SA-RA₂ GRA 20 / OLE+DI 5 / NI 2 / VIN 4 / PU-RA₂ NI 6 / JA-*21F VIN 6 / WI-DI-NA OLE+DI 3 / VIN 3 / ¹⁄₄
+
+  >> SU-KI-RI-TA   = Sybrita   [TOPONYM; PROBABLE]
+     basis: standardly equated with Sybrita (LinB su-ki-ri-ta); single tag.
+     EXACT attestations: 1 occurrence(s) in 1 inscription(s); find-sites=['Phaistos']
+        - PHWa32    [Nodule       ] Phaistos       x1  ctx=MMIII  
+            pos: DOC-HEAD
+            text: <<SU-KI-RI-TA>>
+
+  >> SU-KI-RI-TE-I-JA   = Sybrita (ethnikon)   [ETHNIKON; PROBABLE]
+     basis: -(T)E-I-JA adjectival of SU-KI-RI-TA ('Sybritan'); kept distinct from the bare toponym.
+     EXACT attestations: 1 occurrence(s) in 1 inscription(s); find-sites=['Haghia Triada']
+        - HTZb158b  [Clay vessel  ] Haghia Triada  x1  ctx=LMIB  
+            pos: DOC-HEAD
+            text: <<SU-KI-RI-TE-I-JA>>
+
+  >> SE-TO-I-JA   = Setoia   [ETHNIKON/TOPONYM; PROBABLE]
+     basis: se-to-i-ja, a LinB Knossian place-name; the -I-JA shape is adjectival, so SE-TO-I-JA may itself be an ethnikon/derived place form. Appears in a CULT (Za) text, not an admin ledger.
+     EXACT attestations: 1 occurrence(s) in 1 inscription(s); find-sites=['Prassa']
+        - PRZa1     [Stone vessel ] Prassa         x1  ctx=LMIA  
+            pos: line1-initial
+            text: TA-NA-SU-TE-KE / <<SE-TO-I-JA>> / A-SA-SA-*802-ME
+
+==============================================================================
+C.  ETHNIKON vs TOPONYM  (self-correction guard)
+------------------------------------------------------------------------------
+  Two of the five gazetteer forms carry the adjectival -I-JA shape and
+  must NOT be counted as bare place-tokens:
+    * SU-KI-RI-TE-I-JA = 'Sybritan' (ethnikon of SU-KI-RI-TA = Sybrita).
+    * SE-TO-I-JA       = se-to-i-ja; the -I-JA is adjectival, so this is
+                         most likely an ethnikon/derived place form, and
+                         it occurs in a CULT (Za) inscription, not a
+                         ledger -- so it is NOT an administrative entry.
+  BARE administrative toponyms in ledgers: PA-I-TO, U-MI-NA-SI (and the
+  isolated nodule tag SU-KI-RI-TA). This distinction is enforced in the
+  citation-network counts below.
+
+==============================================================================
+D.  NEGATIVE CONTROLS  (verified absent / mis-identified)
+------------------------------------------------------------------------------
+  RU-KI-TO     exact=0 ids=[]   Lyktos -- MUST be ABSENT (R424); not resurrected.
+  KO-NO-SO     exact=0 ids=[]   Knossos place form -- absent (R349).
+  KU-NI-SU     exact=5 ids=['HT10a', 'HT86a', 'HT86b', 'HT95a', 'HT95b']   k-n-s frame but read as a CEREAL (R339), NOT Knossos.
+  -> RU-KI-TO and KO-NO-SO are ABSENT; KU-NI-SU is present but is a
+     CEREAL (R339), NOT a toponym. None enters the gazetteer.
+
+==============================================================================
+E.  CONJECTURAL CULT-STRING TOPONYM SLOT  (Dikte / Ida) -- HEDGED
+------------------------------------------------------------------------------
+  The libation/cult formula has a geographic-dedicand slot (R462 S2).
+  Its standard (BUT CONTESTED) readings are DI-KI-TE ~ Mt Dikte and
+  I-DA(-MA-TE) ~ Mt Ida / 'Ida-mater'. These are SEGMENTATION-dependent
+  cult epithets, NOT administrative place-entries; they are reported
+  here for completeness and are NOT counted as secure toponyms.
+  The segmentation (where the name starts/ends inside the running cult
+  string, and whether JA-/A- is a prefix) is itself disputed -- hence
+  CONJECTURAL.
+
+  DI-KI-TE (~Dikte?)
+      A-DI-KI-TE                     x1   ids=['PKZa12'] sites=['Palaikastro']
+      A-DI-KI-TE-TE                  x1   ids=['PKZa11'] sites=['Palaikastro']
+      JA-DI-KI-TE-TE-*307-PU₂-RE     x1   ids=['PKZa8'] sites=['Palaikastro']
+      JA-DI-KI-TE-TE-DU-PU₂-RE       x1   ids=['PKZa15'] sites=['Palaikastro']
+      JA-DI-KI-TU                    x1   ids=['IOZa2'] sites=['Iouktas']
+      -> family find-sites: {'Palaikastro': 4, 'Iouktas': 1}
+
+  I-DA (~Ida / Ida-mater?)
+      I-DA                           x5   ids=['NEZa1', 'PKZa17', 'PKZa18', 'ZA21b', 'ZA24a'] sites=['Nerokurou', 'Palaikastro', 'Zakros']
+      I-DA-A                         x1   ids=['KOZa1'] sites=['Kophinas']
+      I-DA-DA                        x1   ids=['CRZg4'] sites=['Crete']
+      I-DA-MA-TE                     x2   ids=['ARZf1', 'ARZf2'] sites=['Arkhalkhori']
+      I-DA-MI                        x1   ids=['SYZa1'] sites=['Syme']
+      I-DA-PA₃-I-SA-RI               x1   ids=['PH6'] sites=['Phaistos']
+      -> family find-sites: {'Nerokurou': 1, 'Palaikastro': 2, 'Zakros': 2, 'Kophinas': 1, 'Crete': 1, 'Arkhalkhori': 2, 'Syme': 1, 'Phaistos': 1}
+
+  NOTE: DI-KI-TE forms are ALL from Palaikastro (East-Crete sanctuary)
+  -- i.e. LOCAL to one cult centre. I-DA forms are more dispersed
+  (Zakros, Palaikastro, Nerokurou, Kophinas, Syme, Arkhalkhori,
+  Phaistos, Crete) but several are short/uncertain (I-DA alone) and
+  I-DA-MA-TE (Arkhalkhori, on bronze double-axes) is the famous but
+  segmentation-fragile 'Ida-mater' dedication. None is an admin entry.
+
+==============================================================================
+F.  ADMINISTRATIVE-GEOGRAPHY CITATION NETWORK  (site x toponym)
+------------------------------------------------------------------------------
+  For each gazetteer place: which FIND-SITES' documents cite it, and
+  is each citation LOCAL (find-site == the place's own location) or
+  CROSS-SITE (named in a document dug up at a DIFFERENT centre =
+  administrative reach / a place referenced from afar)?
+
+  TOPONYM           kind      home (geog.)  cited at find-site(s)         reach
+  ----------------- --------- ------------- ----------------------------- -----
+  PA-I-TO           TOPONYM   Phaistos      Haghia Triada                 CROSS-SITE
+  U-MI-NA-SI        TOPONYM   Amnisos       Haghia Triada                 CROSS (home not a find-site here)
+  SU-KI-RI-TA       TOPONYM   Sybrita       Phaistos                      CROSS (home not a find-site here)
+  SU-KI-RI-TE-I-JA  ETHNIKON  Sybrita       Haghia Triada                 CROSS (home not a find-site here)
+  SE-TO-I-JA        ETHNIKON/ Setoia        Prassa                        CROSS (home not a find-site here)
+
+  READING:
+   * PA-I-TO (Phaistos): Phaistos IS a major find-site (66 records),
+     yet PA-I-TO is cited ONLY at Haghia Triada (HT97a, HT120) and NOT
+     in any Phaistos document => a genuine CROSS-SITE citation: HT names
+     Phaistos from ~35 km away. Administrative reach: CONFIRMED (1 place).
+   * U-MI-NA-SI (Amnisos): Amnisos is not itself an excavation find-site
+     in this corpus; it is cited at Haghia Triada (HT28b, HT117a). HT
+     naming the Knossos-region harbour = inter-regional citation.
+   * SU-KI-RI-TA (Sybrita): no Sybrita find-site here; cited once on a
+     Phaistos nodule (a sealing tag). SU-KI-RI-TE-I-JA (ethnikon) once at
+     Haghia Triada. Cross-site by default (home absent), but EACH is a
+     single isolated token -- minimal evidence.
+   * SE-TO-I-JA: a CULT-text form at Prassa, not an administrative entry.
+
+==============================================================================
+G.  SITE x TOPONYM CITATION MATRIX  (occurrence counts)
+------------------------------------------------------------------------------
+  find-site             PA-I-TO   U-MI-NA-SI  SU-KI-RI-TA SU-KI-RI-TE-   SE-TO-I-JA
+  ---------------------------------------------------------------------------------
+  Haghia Triada               2            2            .            1            .
+  Phaistos                    .            .            1            .            .
+  Prassa                      .            .            .            .            1
+
+  (rows = excavation find-site of the citing document; columns = place
+   named. A toponym confined to its own row would be LOCAL; values off
+   the diagonal are cross-site citations. Here every secure ledger
+   toponym sits in the Haghia-Triada row, naming places ELSEWHERE.)
+
+==============================================================================
+H.  TOPONYM FUNCTION  (positional characterisation)
+------------------------------------------------------------------------------
+  Per attestation: does the place-name behave like a HEADER (document/
+  section-initial, governing what follows), a LIST-ENTRY (mid-document,
+  followed by its own numeral like any accounting line), an ISOLATED TAG
+  (a sealing/nodule bearing only the name), or a CULT-SLOT filler?
+
+   PA-I-TO            HT120     [Tablet       ] -> LIST-ENTRY (+numeral)
+   PA-I-TO            HT97a     [Tablet       ] -> LIST-ENTRY (+numeral)
+   U-MI-NA-SI         HT117a    [Tablet       ] -> mid-list lexeme
+   U-MI-NA-SI         HT28b     [Tablet       ] -> mid-list lexeme
+   SU-KI-RI-TA        PHWa32    [Nodule       ] -> ISOLATED-TAG (sealing)
+   SU-KI-RI-TE-I-JA   HTZb158b  [Clay vessel  ] -> CULT-context form
+   SE-TO-I-JA         PRZa1     [Stone vessel ] -> CULT-context form
+
+  Tally of roles across all gazetteer attestations:
+        2  LIST-ENTRY (+numeral)
+        2  mid-list lexeme
+        2  CULT-context form
+        1  ISOLATED-TAG (sealing)
+
+  INTERPRETATION: the BARE ledger toponyms are NOT document headers --
+  PA-I-TO appears as ONE accounting LIST-ENTRY among personnel/commodity
+  lines (HT97a: 'PA-I-TO 6'; HT120: 'PA-I-TO 3 1/5'), i.e. a place used
+  as an ACCOUNTING UNIT receiving/contributing a quantity, NOT a heading.
+  U-MI-NA-SI is borderline-HEADER: in HT28b it stands at the document
+  head (A-SI-JA-KA U-MI-NA-SI |) governing a commodity list, and in
+  HT117a it follows MA-KA-RI-TE KI-RO ('deficit') heading a personnel
+  roster -- so it can introduce a section (place-of-account). Net:
+  toponyms behave as ACCOUNTING UNITS, occasionally section-introductory,
+  NOT as origin/destination flow-headers of the LinB 'a-mi-ni-so-de'
+  allative type (no directional morphology is visible).
+
+==============================================================================
+I.  BASELINE  -- is CROSS-SITE citation special?
+------------------------------------------------------------------------------
+  To judge whether 'a toponym is cited cross-site' is notable, measure
+  the cross-site rate of ORDINARY PN-like lexemes (multi-sign tokens,
+  >=2 inscriptions, excluding commodities/admin-markers/formula words).
+
+  PN-like lexemes attested in >=2 inscriptions : 143
+  ... of which appear at >=2 distinct find-sites: 49 (34.3%)
+  Most cross-site PN-like tokens (token, #inscr, #sites):
+      JA-SA                  inscr=4   sites=4
+      A-DU                   inscr=10  sites=3
+      DA-RE                  inscr=7   sites=3
+      I-DA                   inscr=5   sites=3
+      KU-PA                  inscr=4   sites=3
+      A-RA                   inscr=3   sites=3
+      TE-RI                  inscr=3   sites=3
+      A-MA                   inscr=3   sites=3
+      A-JA                   inscr=3   sites=3
+      KU-PA₃-NU              inscr=7   sites=2
+      MA-DI                  inscr=6   sites=2
+      DI-NA-U                inscr=5   sites=2
+      *409-VS                inscr=5   sites=2
+      SA-MA                  inscr=4   sites=2
+      PA-JA-RE               inscr=4   sites=2
+
+  -> Among repeated PN-like tokens, the MAJORITY (65.7%)
+     stay at a single find-site; 34.3% reach a 2nd site.
+     So cross-site citation is the MINORITY case but NOT rare -- the
+     corpus is dominated by one huge centre (Haghia Triada, 1110 records)
+     which inflates single-site counts. Against that baseline, PA-I-TO
+     being named at HT while ABSENT from Phaistos's own 66 documents is
+     a real reach signal, but NOT a statistical outlier -- 34% of
+     repeated lexemes already cross sites, so a toponym doing so is
+     unremarkable on its own; what matters is the DIRECTION (HT names
+     a place that has its own archive yet never self-names there).
+     CAVEAT: the baseline mixes true PNs with common lexemes; it sets
+     a floor, not a clean null, and the toponym N (2-3 tokens) is far
+     too small for a significance test. The reach finding is DESCRIPTIVE.
+
+==============================================================================
+J.  BOTTOM LINE
+------------------------------------------------------------------------------
+
+  The LinA administrative geography is a HANDFUL of places, MOSTLY
+  cited from a single centre -- the disciplined NULL largely HOLDS.
+  VERIFIED gazetteer (no inherited counts):
+     PA-I-TO   = Phaistos  [SECURE]   2x, HT97a + HT120 (both HT tablets)
+     U-MI-NA-SI= Amnisos   [PROBABLE] 2x, HT28b + HT117a (both HT tablets)
+     SU-KI-RI-TA= Sybrita  [PROBABLE] 1x, PHWa32 (Phaistos nodule tag)
+     SU-KI-RI-TE-I-JA (Sybrita ethnikon) 1x, HTZb158b (HT clay vessel)
+     SE-TO-I-JA = Setoia   [PROBABLE/ethnikon] 1x, PRZa1 (Prassa CULT
+                  vessel -- NOT an administrative ledger entry)
+  RU-KI-TO (Lyktos) and KO-NO-SO (Knossos) are ABSENT; KU-NI-SU is a
+  cereal, not Knossos. The Dikte/Ida cult-slot (DI-KI-TE all-Palaikastro;
+  I-DA dispersed incl. I-DA-MA-TE Arkhalkhori) is reported CONJECTURAL
+  and NOT counted -- segmentation-fragile cult epithets, not entries.
+
+  CITATION NETWORK: there is NO multi-centre toponym web. EVERY secure
+  administrative toponym sits in the HAGHIA-TRIADA row of the site x
+  toponym matrix, naming places ELSEWHERE (Phaistos, Amnisos). The one
+  clean CROSS-SITE/reach result is PA-I-TO: Phaistos is itself a 66-
+  document find-site yet its name appears ONLY at HT and NEVER in its
+  own archive -- HT references Phaistos from afar. U-MI-NA-SI and
+  SU-KI-RI-TA also point to non-local places but each is a lone token.
+  Against the baseline (~34% of repeated PN-like lexemes ALREADY reach a
+  2nd site), a toponym crossing sites is NOT itself anomalous; what is
+  notable is the DIRECTIONALITY (HT names Phaistos, which keeps its own
+  archive yet never self-names). The evidence base is TINY (a single-
+  digit number of place-tokens), so the 'administrative reach' claim is
+  DESCRIPTIVE, not a quantified network.
+
+  FUNCTION: toponyms behave as ACCOUNTING UNITS (a place taking a
+  numeral in a list -- PA-I-TO 6), occasionally as a SECTION-INTRODUCING
+  header (U-MI-NA-SI at a document head over a commodity list), and once
+  as an isolated SEALING TAG (SU-KI-RI-TA nodule). No directional/
+  allative 'origin->destination' flow morphology is visible.
+
+  COUNTS: 1 SECURE + 4 PROBABLE gazetteer forms (of which 2 are ethnikon-shaped); 3 distinct underlying PLACES used
+  administratively (Phaistos, Amnisos, Sybrita) + 1 cult-text place
+  (Setoia). Toponyms are too FEW and (bar Phaistos@HT) too tied to one
+  centre to constitute a 'reach network'; the gazetteer is the robust
+  product, the citation 'network' is essentially HT -> {Phaistos,
+  Amnisos, Sybrita} plus local cult name-dropping.
+
+==============================================================================
