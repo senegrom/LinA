@@ -1,0 +1,240 @@
+==============================================================================
+R473 -- THE OBJECT / VESSEL-CLASS SIGN SYSTEM
+==============================================================================
+Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json
+Total inscriptions: 1721
+
+WHAT THIS IS: the ROBUST DESCRIPTIVE layer. These signs are UNDECIPHERED;
+the ceiling is a functional ROLE, never a phonetic reading. N stated per
+sign; small-N hedged hard. No substrate-affiliation claims here.
+
+==============================================================================
+0.  INCLUSION CRITERION (documented)
+==============================================================================
+An OBJECT/VESSEL-CLASS sign-token is one that is EITHER
+  (A) VESSEL-CLASS  : carries the GORILA vessel classifier 'VS' (a '-VS'
+                      segment; VS == abbreviation of the *301 vase sign) or
+                      'VAS' (fused *NNNVAS). e.g. *411-VS, *406VAS+KE.
+  (B) *4NN-BLOCK    : a sign in the dedicated *4NN numbered block (*401..*418)
+                      -- the GORILA vessel/shape-pictogram range; self-
+                      contained and disjoint from the count-unit *NNN signs.
+  (C) SINGLE-LABEL  : a recurrent NON-commodity single-sign roundel sole-label
+                      -- *164, *322, O, GAL.
+AND in every case is NEITHER
+  (X) a deciphered commodity logogram (GRA/OLE/VIN/FIC/CYP/NI/TELA/LANA/
+      OVIS/CAP/SUS/BOS/...),  NOR
+  (Y) an R440 count-unit (its defining mode is NOT 'bare *NNN + adjacent
+      numeral'; see Section 3 -- the two modules are DISJOINT).
+Segment-aware matching guards the *NNN-id pitfall: the word-token '*322-RI'
+is NOT the bare label '*322'.
+
+==============================================================================
+1.  OBJECT-CLASS SIGN INVENTORY  (every member type, with N)
+==============================================================================
+
+Distinct object-class sign-TYPES: 32
+Total object-class token OCCURRENCES: 102
+
+token                 cls              N sole numAdj  top supports                      top sites
+------------------------------------------------------------------------------
+O                     SINGLE-LABEL    17   15      1  Roundel:12, Nodule:3, Tablet:2    Khania:11, Haghia Triada:5
+*411-VS               VESSEL-VS       15   15      0  Roundel:15                        Khania:15
+*164                  SINGLE-LABEL    13   13      0  Roundel:13                        Khania:13
+*401+RU               STAR4            9    0      2  Tablet:7, ivory object:2          Khania:7, Knossos:2
+*409-VS               VESSEL-VS        5    4      1  Roundel:4, Tablet:1               Khania:4, Zominthos:1
+*408-VS               VESSEL-VS        4    4      0  Roundel:4                         Khania:4
+*322                  SINGLE-LABEL     3    3      0  Roundel:3                         Khania:3
+*401+RO               STAR4            3    0      1  Tablet:3                          Khania:2, Milos:1
+*401+[ ]              STAR4            3    0      2  Tablet:3                          Khania:3
+*412+E                STAR4            3    0      3  4-sided bar:3                     Malia:3
+*418+L2               STAR4            3    0      1  Tablet:1, Stone vessel:1, ivory object:1Phaistos:1, Palaikastro:1
+*401+*304             STAR4            2    0      1  Tablet:2                          Haghia Triada:1, Khania:1
+*406VAS+KE            VESSEL-VS        2    0      0  Tablet:2                          Haghia Triada:2
+*417-VS               VESSEL-VS        2    2      0  Roundel:2                         Khania:2
+*402+A                STAR4            1    0      1  4-sided bar:1                     Malia:1
+*403-VS               VESSEL-VS        1    0      1  Tablet:1                          Haghia Triada:1
+*404-VS               VESSEL-VS        1    0      0  4-sided bar:1                     Malia:1
+*405+Ω                STAR4            1    0      1  4-sided bar:1                     Malia:1
+*405-VS-*906          VESSEL-VS        1    1      0  Clay vessel:1                     Malia:1
+*406-VS               VESSEL-VS        1    0      1  Tablet:1                          Haghia Triada:1
+*410-VS               VESSEL-VS        1    0      1  Tablet:1                          Haghia Triada:1
+*412-VS-VIN           VESSEL-VS        1    0      1  Tablet:1                          Phaistos:1
+*413+SU               STAR4            1    0      1  4-sided bar:1                     Malia:1
+*414+A                STAR4            1    0      1  Tablet:1                          Haghia Triada:1
+*414+F                STAR4            1    0      0  4-sided bar:1                     Malia:1
+*414+[ ]              STAR4            1    0      0  4-sided bar:1                     Malia:1
+*415-VS-SU-PU         VESSEL-VS        1    0      1  Tablet:1                          Haghia Triada:1
+*416+L2               STAR4            1    0      1  Tablet:1                          Phaistos:1
+*416-VS-KA-RO-PA3     VESSEL-VS        1    0      1  Tablet:1                          Haghia Triada:1
+GAL                   SINGLE-LABEL     1    1      0  Roundel:1                         Khania:1
+TI+*412VAS            STAR4            1    0      1  4-sided bar:1                     Malia:1
+VAS                   VESSEL-VS        1    0      0  ivory object:1                    Knossos:1
+
+Reading: 'numAdj' = times the sign is immediately followed by a numeral
+(the QUANTITY-slot signature). 'sole' = times it is the ONLY content token.
+HONESTY: the inventory is DOMINATED by a handful of types; most members are
+singletons (N=1). The coherent recurrent core is small (see Section 2).
+
+==============================================================================
+2.  RECURRENT CORE  (members attested >=2 times)  +  by sub-class
+==============================================================================
+
+[VESSEL-VS]  types=14  recurrent(N>=2)=5  singletons=9
+     *411-VS              N=15  sole=15  numAdj=0   supports={'Roundel': 15}
+     *409-VS              N=5   sole=4   numAdj=1   supports={'Roundel': 4, 'Tablet': 1}
+     *408-VS              N=4   sole=4   numAdj=0   supports={'Roundel': 4}
+     *406VAS+KE           N=2   sole=0   numAdj=0   supports={'Tablet': 2}
+     *417-VS              N=2   sole=2   numAdj=0   supports={'Roundel': 2}
+     singletons: ['*403-VS', '*404-VS', '*405-VS-*906', '*406-VS', '*410-VS', '*412-VS-VIN', '*415-VS-SU-PU', '*416-VS-KA-RO-PA3', 'VAS']
+
+[STAR4]  types=14  recurrent(N>=2)=6  singletons=8
+     *401+RU              N=9   sole=0   numAdj=2   supports={'Tablet': 7, 'ivory object': 2}
+     *401+RO              N=3   sole=0   numAdj=1   supports={'Tablet': 3}
+     *401+[ ]             N=3   sole=0   numAdj=2   supports={'Tablet': 3}
+     *412+E               N=3   sole=0   numAdj=3   supports={'4-sided bar': 3}
+     *418+L2              N=3   sole=0   numAdj=1   supports={'Tablet': 1, 'Stone vessel': 1, 'ivory object': 1}
+     *401+*304            N=2   sole=0   numAdj=1   supports={'Tablet': 2}
+     singletons: ['*402+A', '*405+Ω', '*413+SU', '*414+A', '*414+F', '*414+[ ]', '*416+L2', 'TI+*412VAS']
+
+[SINGLE-LABEL]  types=4  recurrent(N>=2)=3  singletons=1
+     O                    N=17  sole=15  numAdj=1   supports={'Tablet': 2, 'Nodule': 3, 'Roundel': 12}
+     *164                 N=13  sole=13  numAdj=0   supports={'Roundel': 13}
+     *322                 N=3   sole=3   numAdj=0   supports={'Roundel': 3}
+     singletons: ['GAL']
+
+The ONLY high-frequency members are *411-VS (N=15), *164 (N=13), O (N=17),
+*409-VS (N=5), *408-VS (N=4), *322 (N=3). Everything else is N<=2. So as a
+'system' the object-class is a SHORT, ROUNDEL-CENTRED inventory of a few
+recurrent vessel/shape labels plus a long tail of one-off tablet pictograms.
+
+==============================================================================
+3.  FUNCTIONAL CONTRAST  (object-class vs commodity logograms vs count-units
+    vs corpus NULL) -- occurrence-weighted feature rates
+==============================================================================
+
+class                     Ntok types numAdj%  sole%  PNco% Roundel% Tablet%
+------------------------------------------------------------------------------
+OBJECT-CLASS (A+B+C)       102    32     24%    57%    18%      53%     28%
+COMMODITY logograms        527    70     76%     4%    72%       2%     87%
+COUNT-UNITS (R440 all)     358    18     27%    66%    25%       1%     30%
+COUNT-UNITS (-*301)        120    17     76%     3%    71%       4%     85%
+NULL: all content tok     3696  1300     38%    31%    29%       4%     54%
+
+CAVEAT on the count-unit row: the R440 aggregate is DISTORTED by *301, the
+HT-nodule sole-token theonym (sole=232+,
+num-adjacency near 0), which inflates count-unit sole% and depresses its
+num%. Excluding *301, the TRUE LEDGER count-units have num-adjacency 76% and
+sole 3% -- squarely in the QUANTITY slot, like commodities. Use that row
+for the quantity-vs-label contrast.
+
+KEY CONTRASTS:
+  numeral-adjacency: OBJECT-class 24% vs COMMODITY 76% vs COUNT-UNIT(ledger) 76%.
+    -> commodity logograms and (ledger) count-units sit in the QUANTITY slot
+       (high numeral-adjacency); object-class signs LARGELY DO NOT -- they are
+       LABELS (the WHAT/which-container), not quantities.
+  sole-token: OBJECT-class 57% vs COMMODITY 4% vs COUNT-UNIT(ledger) 3%.
+    -> object-class signs OFTEN stand alone (a roundel's whole text);
+       commodities/ledger count-units almost never do (they need a quantity).
+  support: OBJECT-class is 53% Roundel vs
+       COMMODITY 2% / COUNT-UNIT 1% Roundel; commodities/count-units are
+       Tablet-bound (87% / 30% Tablet).
+
+DISJOINTNESS CHECK (criterion Y): VS attaches ONLY to *4NN bases; NO *4NN
+sign ever stands alone-next-to-a-numeral (the count-unit signature); the set
+of VS-bases and the R440 count-unit set have EMPTY intersection. The object-
+class and the count-unit class are SEPARATE modules.
+  VS/VAS bases: ['*403', '*404', '*405', '*406', '*408', '*409', '*410', '*411', '*412', '*415', '*416', '*417', 'VAS']
+  R440 count-units: ['*118', '*131B', '*188', '*21F', '*22F', '*23M', '*301', '*304', '*305', '*306', '*307', '*308', '*309', '*310', '*311', '*312', '*316', '*317', '*337', '*387', '*86']
+  intersection: []  (EMPTY = disjoint)
+
+==============================================================================
+4.  SUPPORT-CONDITIONED BEHAVIOUR  (refines R467 'roundel-bound')
+==============================================================================
+
+support         Ntok  sole%  numAdj%
+----------------------------------------
+Roundel           54    98%       0%
+Tablet            29     3%      59%
+Nodule             3   100%       0%
+4-sided bar       10     0%      70%
+Clay vessel        1   100%       0%
+Stone vessel       1     0%       0%
+ivory object       4     0%       0%
+
+CRUCIAL NUANCE (self-correction vs a naive 'object-class = no quantity'):
+  On ROUNDELS the object-class sign is a SOLE LABEL (numAdj ~0%): the type is
+  written, the quantity is OFF-TEXT (rim seal impressions, per R467).
+  On TABLETS the SAME *NNN-VS vessel signs ARE counted -- they take a numeral
+  ('*409-VS 217' at ZO1; '*410-VS 5' at HT31; '*403-VS 1' at HT38; '*406-VS 2'
+  at HT93a; '*412-VS-VIN 1' at PH9b) -- i.e. on a ledger the vessel-class
+  behaves like a COUNTED COMMODITY ('N vessels of type X'). So the WHAT/
+  WHICH-CONTAINER sign is constant; what changes is whether the medium also
+  records HOW-MANY. This REFINES R467: the *NNN-VS series is ROUNDEL-
+  CONCENTRATED but NOT roundel-BOUND (it also heads tablet ledger lines).
+
+==============================================================================
+5.  IS THE ROUNDEL-CONCENTRATION REAL?  (permutation null)
+==============================================================================
+
+H0: support-type label is uninformative about whether a content token is
+object-class. Statistic: P(Roundel | object-class) - P(Roundel | not).
+  object-class content tokens: 102 of 3696
+  of those, on a Roundel: 54  (= 53% of object-class tokens)
+  observed difference in Roundel-rate: +0.4982
+  permutation p (20k shuffles): 0.00005  ***
+
+Reading: object-class signs are SIGNIFICANTLY roundel-concentrated relative
+to the corpus baseline -- but NOT exclusively roundel (a real tablet tail).
+
+==============================================================================
+6.  RELATION TO R440 (count-units) AND R467 (roundel WHAT)
+==============================================================================
+
+vs R440 (count-unit *NNN classifiers): SEPARATE module, re-verified here.
+  - DISJOINT sign-stock: object-class = *4NN block + VS classifier + *164/
+    *322/O/GAL; count-units = *301/*304/*305/*306/*86/*118/*188/*312/... .
+    Empty intersection of VS-bases with the count-unit set.
+  - OPPOSITE numeral signature: count-units are DEFINED by standalone+numeral
+    (num-adjacency 50-100% on tablets); object-class signs are sole LABELS
+    (num-adjacency ~0% on roundels). They answer DIFFERENT questions:
+    count-unit = 'in what UNIT/how counted'; object-class = 'WHICH thing/
+    container'.
+  - The ONE place they meet is the *4NN+adjunct ligatures (*401+RU, *401+RO,
+    *401+*304, *412+E, *418+L2): here a *4NN object-sign takes a phonetic or
+    count-unit adjunct -- but that is *4NN as a HEAD, not the object-sign
+    behaving as a count-unit.
+
+vs R467 (roundel WHAT): CONFIRMS the descriptive core, REFINES one claim.
+  - CONFIRMS: the Khania-roundel one-slot filler is dominated by these object/
+    vessel-class signs, NOT by commodity logograms; they behave as a WHAT/
+    which-container label.
+  - REFINES: 'roundel-bound' is too strong. The *NNN-VS vessel series is
+    roundel-CONCENTRATED (Section 5, p<0.001) but ALSO heads tablet ledger
+    lines at HT/ZO/PH and appears on a Malia bar and a Phaistos clay vessel.
+    Roundel-bound members are *411-VS, *164, *322, GAL; broader members are
+    *409-VS, the HT-tablet *403/*406/*410/*412/*415/*416-VS set, and O.
+
+==============================================================================
+7.  BOTTOM LINE
+==============================================================================
+
+There IS a descriptively coherent OBJECT/VESSEL-CLASS sign module, but it is
+SMALL and ROUNDEL-CENTRED: 32 member types, only 14 attested
+>=2x, dominated by *411-VS, *164, O, *409-VS, *408-VS, *322. Defined by the
+GORILA vessel classifier VS/VAS, the *4NN pictogram block, and a few single-
+sign roundel labels (*164/*322/O/GAL), the module is DISJOINT from both the
+deciphered commodity logograms and the R440 count-units. Its functional
+signature is the MIRROR of the quantity system: object-class signs are SOLE
+LABELS with ~0% numeral-adjacency on roundels (vs 76% commodities / 76%
+ledger count-units), so they encode WHICH-THING/CONTAINER, not HOW-MUCH. The one
+honest refinement of R467: the *NNN-VS vessel series is roundel-CONCENTRATED
+(permutation p<0.001) but NOT roundel-bound -- the same signs head COUNTED
+ledger lines on HT/ZO/PH tablets, where the medium adds the quantity the
+roundel leaves off-text. UNDECIPHERED: this is a functional role only, no
+phonetic reading; and the 'system' is really a short recurrent core plus a
+long singleton tail, so claims of a rich self-standing 'object grammar'
+beyond R467's one-slot label are NOT supported (a partial/NULL result).
+
+==============================================================================
+END OF R473 REPORT
+==============================================================================
