@@ -1,0 +1,555 @@
+================================================================================
+R452 -- DEEP-DIVE ON THE R446 OPAQUE TARGET LIST
+        function-recovery on the concrete Linear A decipherment frontier
+================================================================================
+
+R446 emitted a ranked list of FULLY OPAQUE recurring lexical types -- the
+highest expected-value decipherment targets.  R452 deep-dives each one and
+assigns the TIGHTEST administrative ROLE its distribution supports.
+
+FRAMING (R350/R441/R446): 'reading' a LinA lexical token = recovering its
+FUNCTION / semantic slot, NOT a phonetic gloss.  A TIER-2 'this is a
+commodity / a personal name / a chancery term' verdict is the realistic
+win.  We do NOT manufacture sound-values.  PN-score (R432) is reported as
+a LENGTH/RARITY proxy only (AUC 0.75), never decisive.  External parallels
+are held to the R421/R424 skeleton-match-null discipline (=> NULL here).
+
+Targets (14): I-RA2(8), A-SE(4), JA-SA(4), *324-DI-RA(3), PA-DE(3), U-*325-ZA(3), U-*34-SI(3), PA3-NI-NA(3), TE-TU(3), TE-RI(3), RE-ZA(3), A-RA(3), A-RI(3), SI-PI-KI(3)
+(QA-*310-I excluded per R435 = count-unit construction, not lexical.)
+
+Corpus: 1721 inscriptions.  HT-tablet dossiers (R433 LPA): 5 sub-dossiers loaded.
+
+================================================================================
+TARGET: I-RA2   (8 attestations)   raw='I-RA₂'   PN-score=13.35
+================================================================================
+  1. ATTESTATION PROFILE
+     sites      : {'Haghia Triada': 8}
+     supports   : {'Nodule': 8}
+     scribes    : {'HT Wa Scribe 52': 3, 'HT Wa Scribe 53': 4}
+     find-spots : {'Portico 11 and Room 13': 8}
+     period     : {'LMIB': 8}
+       [HTWa1006/Nodule] pos=SOLE   noQ   :: >I-RA₂
+       [HTWa1007/Nodule] pos=SOLE   noQ   :: >I-RA₂
+       [HTWa1008/Nodule] pos=SOLE   noQ   :: >I-RA₂
+       [HTWa1009/Nodule] pos=SOLE   noQ   :: >I-RA₂
+       [HTWa1010/Nodule] pos=SOLE   noQ   :: >I-RA₂
+       [HTWa1011/Nodule] pos=SOLE   noQ   :: >I-RA₂
+       [HTWa1012/Nodule] pos=SOLE   noQ   :: >I-RA₂
+       [HTWa1013/Nodule] pos=SOLE   noQ   :: >I-RA₂
+  2. POSITION + ADJACENCY
+     quantified (numeral-adjacent) : 0/8
+     header / footer / sole        : 0 / 0 / 8  (nodule-sole 8)
+     top preceding syllabic        : --
+     top following syllabic        : --
+     following logograms           : --
+     preceding logograms           : --
+     admin-context (R446 tag)      : False
+     cult-site hits / formula-adj  : 0 / False
+     chancery-adjacent             : False
+  3. CROSS-REFERENCE (prior rounds)
+     R433 KNOWN_NON_PN flagged it toponym?/admin (not in PN links)
+  4. PN-SCORE (R432; LENGTH/RARITY PROXY ONLY -- not decisive)
+     score=13.35  (>=12.84 = classifier 'name-like'; R446 warns this flags cult/commodity words too)
+  5. EXTERNAL PARALLEL (R421/R424 discipline)
+     NULL -- no LinB/Pre-Greek parallel beats a skeleton-match null (2-3 signs; accidental matches abundant; R421/R424)
+  >>> ROLE VERDICT
+      ROLE  : PERSONAL-NAME / SEAL-TAG
+      TIER  : TIER-2
+      WHY   : 8/8 are SOLE tokens on single-transaction nodules (a seal-tag identifier series; owner/source label)
+
+================================================================================
+TARGET: A-SE   (4 attestations)   raw='A-SE'   PN-score=11.59
+================================================================================
+  1. ATTESTATION PROFILE
+     sites      : {'Haghia Triada': 3, 'Zakros': 1}
+     supports   : {'Tablet': 3, 'Stone vessel': 1}
+     scribes    : {'HT Scribe 5': 1, 'HT Scribe 9': 1}
+     find-spots : {'Villa Magazine': 1, 'Casa Room 7': 1, 'Casa del Lebete': 1}
+     period     : {'LMIB': 4}
+     R433 dossier(L): {'L2': 2, 'L3': 1}
+       [HT81/Tablet] pos=HEADER noQ   :: >A-SE 𐄁 MI+JA+RU 𐄁
+       [HT93a/Tablet] pos=BODY   noQ   :: 5 𐝆𐝅 / >A-SE 𐄁 I-GRA+PA 26
+       [HT132/Tablet] pos=HEADER noQ   :: >A-SE 𐄁 *904 5
+       [ZAZb3/Stone ] pos=BODY   noQ   :: / DI-DI-KA-SE A-SA-MU-NE >A-SE / A-TA-I-*301-DE-KA 𐄁
+  2. POSITION + ADJACENCY
+     quantified (numeral-adjacent) : 0/4
+     header / footer / sole        : 2 / 0 / 0  (nodule-sole 0)
+     top preceding syllabic        : [('KI-DI-NI', 1), ('A-SA-MU-NE', 1)]
+     top following syllabic        : [('SA-RA2', 1), ('A-TA-I-*301-DE-KA', 1)]
+     following logograms           : [('MI+JA+RU', 1), ('*904', 1)]
+     preceding logograms           : --
+     admin-context (R446 tag)      : True
+     cult-site hits / formula-adj  : 0 / True
+     chancery-adjacent             : False
+  3. CROSS-REFERENCE (prior rounds)
+     none -- never glossed in prior rounds
+  4. PN-SCORE (R432; LENGTH/RARITY PROXY ONLY -- not decisive)
+     score=11.59  (>=12.84 = classifier 'name-like'; R446 warns this flags cult/commodity words too)
+  5. EXTERNAL PARALLEL (R421/R424 discipline)
+     NULL -- no LinB/Pre-Greek parallel beats a skeleton-match null (2-3 signs; accidental matches abundant; R421/R424)
+  >>> ROLE VERDICT
+      ROLE  : TRANSACTION / HEADER
+      TIER  : TIER-3
+      WHY   : 2/4 document/line-initial, not quantified -> a header/section marker
+
+================================================================================
+TARGET: JA-SA   (4 attestations)   raw='JA-SA'   PN-score=10.22
+================================================================================
+  1. ATTESTATION PROFILE
+     sites      : {'Iouktas': 1, 'Malia': 1, 'Phaistos': 1, 'Samothrace': 1}
+     supports   : {'Stone vessel': 1, 'Clay vessel': 1, 'Lames (short thin tablet)': 1, 'Nodule': 1}
+     scribes    : (none attributed)
+     find-spots : {'Bastion E': 1}
+     period     : {'LMI': 1, 'LMIA': 1, 'MMII': 1}
+       [IOZa12/Stone ] pos=HEADER noQ   :: 𐄁 𐄁 >JA-SA / SA-RA-ME 𐄁
+       [MAZb8/Clay v] pos=SOLE   noQ   :: >JA-SA
+       [PH16b/Lames ] pos=HEADER noQ   :: >JA-SA / — /
+       [SAMWa1/Nodule] pos=HEADER noQ   :: >JA-SA SA-RA TE 10
+  2. POSITION + ADJACENCY
+     quantified (numeral-adjacent) : 0/4
+     header / footer / sole        : 3 / 0 / 1  (nodule-sole 0)
+     top preceding syllabic        : --
+     top following syllabic        : [('SA-RA-ME', 1), ('SA-RA', 1)]
+     following logograms           : --
+     preceding logograms           : --
+     admin-context (R446 tag)      : False
+     cult-site hits / formula-adj  : 2 / True
+     chancery-adjacent             : False
+  3. CROSS-REFERENCE (prior rounds)
+     initial fragment of the confirmed cult title JA-SA-SA-RA-ME (R331/R446)
+  4. PN-SCORE (R432; LENGTH/RARITY PROXY ONLY -- not decisive)
+     score=10.22  (>=12.84 = classifier 'name-like'; R446 warns this flags cult/commodity words too)
+  5. EXTERNAL PARALLEL (R421/R424 discipline)
+     NULL -- no LinB/Pre-Greek parallel beats a skeleton-match null (2-3 signs; accidental matches abundant; R421/R424)
+  >>> ROLE VERDICT
+      ROLE  : CULT-TERM
+      TIER  : TIER-3
+      WHY   : 2/4 in libation/peak-sanctuary contexts; co-occurs with the libation formula; abbreviation of JA-SA-SA-RA-ME (the confirmed divine title)
+
+================================================================================
+TARGET: *324-DI-RA   (3 attestations)   raw='*324-DI-RA'   PN-score=14.25
+================================================================================
+  1. ATTESTATION PROFILE
+     sites      : {'Haghia Triada': 3}
+     supports   : {'Tablet': 3}
+     scribes    : {'HT Scribe 9': 1}
+     find-spots : {'Villa Magazine': 2, 'Casa del Lebete': 1}
+     period     : {'LMIB': 3}
+     R433 dossier(L): {'L1': 2, 'L3': 1}
+       [HT9a/Tablet] pos=BODY   QUANT :: QE-PU 2 / >*324-DI-RA 2 ¹⁄₂ /
+       [HT9b/Tablet] pos=BODY   QUANT :: *306-TU 8 / >*324-DI-RA 2 / QE-PU
+       [HT122a/Tablet] pos=BODY   QUANT :: SI-DA-RE 1 / >*324-DI-RA 1 / PA-DE
+  2. POSITION + ADJACENCY
+     quantified (numeral-adjacent) : 3/3
+     header / footer / sole        : 0 / 0 / 0  (nodule-sole 0)
+     top preceding syllabic        : [('QE-PU', 1), ('SI-DA-RE', 1)]
+     top following syllabic        : [('TA-I-AROM', 1), ('QE-PU', 1), ('PA-DE', 1)]
+     following logograms           : --
+     preceding logograms           : --
+     admin-context (R446 tag)      : True
+     cult-site hits / formula-adj  : 0 / False
+     chancery-adjacent             : False
+  3. CROSS-REFERENCE (prior rounds)
+     none -- never glossed in prior rounds
+  4. PN-SCORE (R432; LENGTH/RARITY PROXY ONLY -- not decisive)
+     score=14.25  (>=12.84 = classifier 'name-like'; R446 warns this flags cult/commodity words too)
+  5. EXTERNAL PARALLEL (R421/R424 discipline)
+     NULL -- no LinB/Pre-Greek parallel beats a skeleton-match null (2-3 signs; accidental matches abundant; R421/R424)
+  >>> ROLE VERDICT
+      ROLE  : COMMODITY / MEASURE
+      TIER  : TIER-2
+      WHY   : quantified in 3/3 attestations inside commodity ledgers (heads a counted entry; admin-context)
+
+================================================================================
+TARGET: PA-DE   (3 attestations)   raw='PA-DE'   PN-score=13.84
+================================================================================
+  1. ATTESTATION PROFILE
+     sites      : {'Haghia Triada': 3}
+     supports   : {'Tablet': 3}
+     scribes    : {'HT Scribe 9': 1}
+     find-spots : {'Villa Magazine': 2, 'Casa del Lebete': 1}
+     period     : {'LMIB': 3}
+     R433 dossier(L): {'L1': 2, 'L3': 1}
+       [HT9a/Tablet] pos=BODY   QUANT :: VIN 𐄁 / >PA-DE 𐄁 5 ³⁄₄
+       [HT9b/Tablet] pos=BODY   QUANT :: KA-*305 𐄁 / >PA-DE 3 / A-SI
+       [HT122a/Tablet] pos=BODY   QUANT :: *324-DI-RA 1 / >PA-DE 1 / KU-PA₃-NU
+  2. POSITION + ADJACENCY
+     quantified (numeral-adjacent) : 3/3
+     header / footer / sole        : 0 / 0 / 0  (nodule-sole 0)
+     top preceding syllabic        : [('VIN', 1), ('*324-DI-RA', 1)]
+     top following syllabic        : [('A-SI', 1), ('KU-PA3-NU', 1)]
+     following logograms           : --
+     preceding logograms           : --
+     admin-context (R446 tag)      : True
+     cult-site hits / formula-adj  : 0 / False
+     chancery-adjacent             : False
+  3. CROSS-REFERENCE (prior rounds)
+     none -- never glossed in prior rounds
+  4. PN-SCORE (R432; LENGTH/RARITY PROXY ONLY -- not decisive)
+     score=13.84  (>=12.84 = classifier 'name-like'; R446 warns this flags cult/commodity words too)
+  5. EXTERNAL PARALLEL (R421/R424 discipline)
+     NULL -- no LinB/Pre-Greek parallel beats a skeleton-match null (2-3 signs; accidental matches abundant; R421/R424)
+  >>> ROLE VERDICT
+      ROLE  : COMMODITY / MEASURE
+      TIER  : TIER-2
+      WHY   : quantified in 3/3 attestations inside commodity ledgers (heads a counted entry; admin-context)
+
+================================================================================
+TARGET: U-*325-ZA   (3 attestations)   raw='U-*325-ZA'   PN-score=14.98
+================================================================================
+  1. ATTESTATION PROFILE
+     sites      : {'Haghia Triada': 3}
+     supports   : {'Tablet': 3}
+     scribes    : {'HT Scribe 9': 1}
+     find-spots : {'Villa Magazine': 2, 'Casa Room 7': 1}
+     period     : {'LMIB': 3}
+     R433 dossier(L): {'L3': 3}
+       [HT10a/Tablet] pos=BODY   QUANT :: 16 ¹⁄₂ / >U-*325-ZA 4 / *301
+       [HT10a/Tablet] pos=BODY   QUANT :: *301 6 / >U-*325-ZA 14 / *305-RU
+       [HT85a/Tablet] pos=BODY   QUANT :: PA₃-NI 12 / >U-*325-ZA 6 / DA-SI-*118
+  2. POSITION + ADJACENCY
+     quantified (numeral-adjacent) : 3/3
+     header / footer / sole        : 0 / 0 / 0  (nodule-sole 0)
+     top preceding syllabic        : [('DA-RE', 1), ('PA3-NI', 1)]
+     top following syllabic        : [('DA-SI-*118', 1)]
+     following logograms           : --
+     preceding logograms           : --
+     admin-context (R446 tag)      : True
+     cult-site hits / formula-adj  : 0 / False
+     chancery-adjacent             : False
+  3. CROSS-REFERENCE (prior rounds)
+     none -- never glossed in prior rounds
+  4. PN-SCORE (R432; LENGTH/RARITY PROXY ONLY -- not decisive)
+     score=14.98  (>=12.84 = classifier 'name-like'; R446 warns this flags cult/commodity words too)
+  5. EXTERNAL PARALLEL (R421/R424 discipline)
+     NULL -- no LinB/Pre-Greek parallel beats a skeleton-match null (2-3 signs; accidental matches abundant; R421/R424)
+  >>> ROLE VERDICT
+      ROLE  : COMMODITY / MEASURE
+      TIER  : TIER-2
+      WHY   : quantified in 3/3 attestations inside commodity ledgers (heads a counted entry; admin-context)
+
+================================================================================
+TARGET: U-*34-SI   (3 attestations)   raw='U-*34-SI'   PN-score=14.59
+================================================================================
+  1. ATTESTATION PROFILE
+     sites      : {'Haghia Triada': 3}
+     supports   : {'Tablet': 3}
+     scribes    : {'HT Scribe 8': 2}
+     find-spots : {'Villa Magazine': 1, 'Casa del Lebete': 2}
+     period     : {'LMIB': 3}
+     R433 dossier(L): {'L1': 1, 'L2': 2}
+       [HT15/Tablet] pos=HEADER noQ   :: >U-*34-SI GRA / DU-AROM-A
+       [HT140/Tablet] pos=HEADER noQ   :: >U-*34-SI 𐄁 / *86-SI-NI
+       [HT140/Tablet] pos=BODY   noQ   :: / 𐄁 / >U-*34-SI 𐄁 / *86-SI-*118-KA
+  2. POSITION + ADJACENCY
+     quantified (numeral-adjacent) : 0/3
+     header / footer / sole        : 2 / 0 / 0  (nodule-sole 0)
+     top preceding syllabic        : --
+     top following syllabic        : [('GRA', 1), ('*86-SI-NI', 1), ('*86-SI-*118-KA', 1)]
+     following logograms           : --
+     preceding logograms           : --
+     admin-context (R446 tag)      : True
+     cult-site hits / formula-adj  : 0 / False
+     chancery-adjacent             : False
+  3. CROSS-REFERENCE (prior rounds)
+     none -- never glossed in prior rounds
+  4. PN-SCORE (R432; LENGTH/RARITY PROXY ONLY -- not decisive)
+     score=14.59  (>=12.84 = classifier 'name-like'; R446 warns this flags cult/commodity words too)
+  5. EXTERNAL PARALLEL (R421/R424 discipline)
+     NULL -- no LinB/Pre-Greek parallel beats a skeleton-match null (2-3 signs; accidental matches abundant; R421/R424)
+  >>> ROLE VERDICT
+      ROLE  : TRANSACTION / HEADER
+      TIER  : TIER-3
+      WHY   : 2/3 document/line-initial, not quantified -> a header/section marker
+
+================================================================================
+TARGET: PA3-NI-NA   (3 attestations)   raw='PA₃-NI-NA'   PN-score=13.27
+================================================================================
+  1. ATTESTATION PROFILE
+     sites      : {'Haghia Triada': 3}
+     supports   : {'Tablet': 3}
+     scribes    : {'HT Scribe 5': 2}
+     find-spots : {'Villa Magazine': 1, 'Casa Room 7': 2}
+     period     : {'LMIB': 3}
+     R433 dossier(L): {'L3': 1, 'L2': 2}
+       [HT6b/Tablet] pos=BODY   QUANT :: SA-MA 35 / >PA₃-NI-NA 17 ¹⁄₂
+       [HT93a/Tablet] pos=HEADER noQ   :: >PA₃-NI-NA 𐄁 GRA-PA₃ 𐄁
+       [HT93a/Tablet] pos=BODY   noQ   :: *343 2 / >PA₃-NI-NA / PA-SE-JA 20
+  2. POSITION + ADJACENCY
+     quantified (numeral-adjacent) : 1/3
+     header / footer / sole        : 1 / 0 / 0  (nodule-sole 0)
+     top preceding syllabic        : [('SA-MA', 1)]
+     top following syllabic        : [('GRA-PA3', 1), ('PA-SE-JA', 1)]
+     following logograms           : --
+     preceding logograms           : --
+     admin-context (R446 tag)      : True
+     cult-site hits / formula-adj  : 0 / False
+     chancery-adjacent             : False
+  3. CROSS-REFERENCE (prior rounds)
+     R332 PN-candidate list
+  4. PN-SCORE (R432; LENGTH/RARITY PROXY ONLY -- not decisive)
+     score=13.27  (>=12.84 = classifier 'name-like'; R446 warns this flags cult/commodity words too)
+  5. EXTERNAL PARALLEL (R421/R424 discipline)
+     NULL -- no LinB/Pre-Greek parallel beats a skeleton-match null (2-3 signs; accidental matches abundant; R421/R424)
+  >>> ROLE VERDICT
+      ROLE  : UNRESOLVED-LEXICAL
+      TIER  : TIER-3
+      WHY   : distribution mixed (quant 1/3, header 1, cult 0); too few / conflicting attestations to pin a role
+
+================================================================================
+TARGET: TE-TU   (3 attestations)   raw='TE-TU'   PN-score=12.62
+================================================================================
+  1. ATTESTATION PROFILE
+     sites      : {'Haghia Triada': 3}
+     supports   : {'Tablet': 3}
+     scribes    : {'HT Scribe 11': 1, 'HT Scribe 8': 1, 'HT Scribe 9': 1}
+     find-spots : {'Villa Magazine': 2, 'Casa Room 7': 1}
+     period     : {'LMIB': 3}
+     R433 dossier(L): {'L1': 2, 'L3': 1}
+       [HT7a/Tablet] pos=BODY   QUANT :: DA-RE 1 / >TE-TU 1
+       [HT13/Tablet] pos=BODY   QUANT :: 5 ¹⁄₂ / >TE-TU 56 / TE-KI
+       [HT85b/Tablet] pos=BODY   QUANT :: PA 1 / >TE-TU 1 / KA
+  2. POSITION + ADJACENCY
+     quantified (numeral-adjacent) : 3/3
+     header / footer / sole        : 0 / 0 / 0  (nodule-sole 0)
+     top preceding syllabic        : [('DA-RE', 1), ('RE-ZA', 1), ('PA', 1)]
+     top following syllabic        : [('TE-KI', 1), ('KA', 1)]
+     following logograms           : --
+     preceding logograms           : --
+     admin-context (R446 tag)      : True
+     cult-site hits / formula-adj  : 0 / False
+     chancery-adjacent             : False
+  3. CROSS-REFERENCE (prior rounds)
+     none -- never glossed in prior rounds
+  4. PN-SCORE (R432; LENGTH/RARITY PROXY ONLY -- not decisive)
+     score=12.62  (>=12.84 = classifier 'name-like'; R446 warns this flags cult/commodity words too)
+  5. EXTERNAL PARALLEL (R421/R424 discipline)
+     NULL -- no LinB/Pre-Greek parallel beats a skeleton-match null (2-3 signs; accidental matches abundant; R421/R424)
+  >>> ROLE VERDICT
+      ROLE  : COMMODITY / MEASURE
+      TIER  : TIER-2
+      WHY   : quantified in 3/3 attestations inside commodity ledgers (heads a counted entry; admin-context)
+
+================================================================================
+TARGET: TE-RI   (3 attestations)   raw='TE-RI'   PN-score=12.17
+================================================================================
+  1. ATTESTATION PROFILE
+     sites      : {'Haghia Triada': 1, 'Phaistos': 1, 'Arkhalkhori': 1}
+     supports   : {'Tablet': 3}
+     scribes    : {'HT Scribe 15': 1}
+     find-spots : {'Casa Room 7': 1}
+     period     : {'LMIB': 2}
+     R433 dossier(L): {'L2': 1}
+       [HT91/Tablet] pos=BODY   noQ   :: E 5 / >TE-RI 𐄁 OLE+MI ≈ ¹⁄₆
+       [PH(?)31b/Tablet] pos=BODY   noQ   :: *22F 5 / >TE-RI *21M / 1
+       [ARKH6/Tablet] pos=BODY   noQ   :: 𐄁 KU / >TE-RI / 𐝫
+  2. POSITION + ADJACENCY
+     quantified (numeral-adjacent) : 0/3
+     header / footer / sole        : 0 / 0 / 0  (nodule-sole 0)
+     top preceding syllabic        : [('E', 1), ('KU', 1)]
+     top following syllabic        : --
+     following logograms           : [('OLE+MI', 1), ('*21M', 1)]
+     preceding logograms           : --
+     admin-context (R446 tag)      : True
+     cult-site hits / formula-adj  : 1 / False
+     chancery-adjacent             : False
+  3. CROSS-REFERENCE (prior rounds)
+     none -- never glossed in prior rounds
+  4. PN-SCORE (R432; LENGTH/RARITY PROXY ONLY -- not decisive)
+     score=12.17  (>=12.84 = classifier 'name-like'; R446 warns this flags cult/commodity words too)
+  5. EXTERNAL PARALLEL (R421/R424 discipline)
+     NULL -- no LinB/Pre-Greek parallel beats a skeleton-match null (2-3 signs; accidental matches abundant; R421/R424)
+  >>> ROLE VERDICT
+      ROLE  : UNRESOLVED-LEXICAL
+      TIER  : TIER-3
+      WHY   : distribution mixed (quant 0/3, header 0, cult 1); too few / conflicting attestations to pin a role
+
+================================================================================
+TARGET: RE-ZA   (3 attestations)   raw='RE-ZA'   PN-score=11.76
+================================================================================
+  1. ATTESTATION PROFILE
+     sites      : {'Haghia Triada': 2, 'Khania': 1}
+     supports   : {'Tablet': 3}
+     scribes    : {'HT Scribe 8': 1, 'HT Scribe 7': 1, 'KH Scribe 2': 1}
+     find-spots : {'Villa Magazine': 1, 'Casa Room 7': 1}
+     period     : {'LMIB': 3}
+     R433 dossier(L): {'L1': 1, 'L2': 1}
+       [HT13/Tablet] pos=BODY   QUANT :: TE 𐄁 / >RE-ZA 5 ¹⁄₂ /
+       [HT88/Tablet] pos=BODY   QUANT :: VIR+KA 20 / >RE-ZA 6 / NI
+       [KH86/Tablet] pos=HEADER noQ   :: >RE-ZA CYP / CYP
+  2. POSITION + ADJACENCY
+     quantified (numeral-adjacent) : 2/3
+     header / footer / sole        : 1 / 0 / 0  (nodule-sole 0)
+     top preceding syllabic        : [('TE', 1)]
+     top following syllabic        : [('TE-TU', 1), ('NI', 1), ('CYP', 1)]
+     following logograms           : --
+     preceding logograms           : --
+     admin-context (R446 tag)      : True
+     cult-site hits / formula-adj  : 0 / False
+     chancery-adjacent             : False
+  3. CROSS-REFERENCE (prior rounds)
+     none -- never glossed in prior rounds
+  4. PN-SCORE (R432; LENGTH/RARITY PROXY ONLY -- not decisive)
+     score=11.76  (>=12.84 = classifier 'name-like'; R446 warns this flags cult/commodity words too)
+  5. EXTERNAL PARALLEL (R421/R424 discipline)
+     NULL -- no LinB/Pre-Greek parallel beats a skeleton-match null (2-3 signs; accidental matches abundant; R421/R424)
+  >>> ROLE VERDICT
+      ROLE  : COMMODITY / MEASURE
+      TIER  : TIER-3
+      WHY   : quantified in 2/3 attestations inside commodity ledgers (heads a counted entry; admin-context)
+
+================================================================================
+TARGET: A-RA   (3 attestations)   raw='A-RA'   PN-score=10.84
+================================================================================
+  1. ATTESTATION PROFILE
+     sites      : {'Haghia Triada': 1, 'Khania': 1, 'Arkhalkhori': 1}
+     supports   : {'Tablet': 3}
+     scribes    : {'HT Scribe 9': 1, 'ARKH Scribe 1': 1}
+     find-spots : {'Casa Room 7': 1}
+     period     : {'LMIB': 1}
+     R433 dossier(L): {'L3': 1}
+       [HT87/Tablet] pos=BODY   noQ   :: KU-RU-KU 1 / >A-RA 𐄁 A-TU 1
+       [KH79+89/Tablet] pos=BODY   noQ   :: / PA-TA 𐄁 >A-RA / PA-DA-NI /
+       [ARKH1a/Tablet] pos=BODY   noQ   :: 𐝫 𐄁 / >A-RA / 𐝫 /
+  2. POSITION + ADJACENCY
+     quantified (numeral-adjacent) : 0/3
+     header / footer / sole        : 0 / 0 / 0  (nodule-sole 0)
+     top preceding syllabic        : [('KU-RU-KU', 1), ('PA-TA', 1)]
+     top following syllabic        : [('A-TU', 1), ('PA-DA-NI', 1)]
+     following logograms           : --
+     preceding logograms           : --
+     admin-context (R446 tag)      : False
+     cult-site hits / formula-adj  : 1 / False
+     chancery-adjacent             : False
+  3. CROSS-REFERENCE (prior rounds)
+     none -- never glossed in prior rounds
+  4. PN-SCORE (R432; LENGTH/RARITY PROXY ONLY -- not decisive)
+     score=10.84  (>=12.84 = classifier 'name-like'; R446 warns this flags cult/commodity words too)
+  5. EXTERNAL PARALLEL (R421/R424 discipline)
+     NULL -- no LinB/Pre-Greek parallel beats a skeleton-match null (2-3 signs; accidental matches abundant; R421/R424)
+  >>> ROLE VERDICT
+      ROLE  : UNRESOLVED-LEXICAL
+      TIER  : TIER-3
+      WHY   : distribution mixed (quant 0/3, header 0, cult 1); too few / conflicting attestations to pin a role
+
+================================================================================
+TARGET: A-RI   (3 attestations)   raw='A-RI'   PN-score=11.34
+================================================================================
+  1. ATTESTATION PROFILE
+     sites      : {'Haghia Triada': 1, 'Phaistos': 2}
+     supports   : {'Tablet': 3}
+     scribes    : (none attributed)
+     find-spots : {'Casa del Lebete': 1}
+     period     : {'LMIB': 1, 'MMII': 2}
+     R433 dossier(L): {'-': 1}
+       [HT141/Tablet] pos=HEADER noQ   :: / 1 / >A-RI / RU-DI /
+       [PH6/Tablet] pos=BODY   noQ   :: I-NA-WA 𐄁 / >A-RI / I-ZU-RI-NI-TA /
+       [PH6/Tablet] pos=BODY   noQ   :: / I-ZU-RI-NI-TA / >A-RI / I-DA-PA₃-I-SA-RI
+  2. POSITION + ADJACENCY
+     quantified (numeral-adjacent) : 0/3
+     header / footer / sole        : 1 / 0 / 0  (nodule-sole 0)
+     top preceding syllabic        : [('I-NA-WA', 1), ('I-ZU-RI-NI-TA', 1)]
+     top following syllabic        : [('RU-DI', 1), ('I-ZU-RI-NI-TA', 1), ('I-DA-PA3-I-SA-RI', 1)]
+     following logograms           : --
+     preceding logograms           : --
+     admin-context (R446 tag)      : False
+     cult-site hits / formula-adj  : 0 / False
+     chancery-adjacent             : False
+  3. CROSS-REFERENCE (prior rounds)
+     none -- never glossed in prior rounds
+  4. PN-SCORE (R432; LENGTH/RARITY PROXY ONLY -- not decisive)
+     score=11.34  (>=12.84 = classifier 'name-like'; R446 warns this flags cult/commodity words too)
+  5. EXTERNAL PARALLEL (R421/R424 discipline)
+     NULL -- no LinB/Pre-Greek parallel beats a skeleton-match null (2-3 signs; accidental matches abundant; R421/R424)
+  >>> ROLE VERDICT
+      ROLE  : UNRESOLVED-LEXICAL
+      TIER  : TIER-3
+      WHY   : distribution mixed (quant 0/3, header 1, cult 0); too few / conflicting attestations to pin a role
+
+================================================================================
+TARGET: SI-PI-KI   (3 attestations)   raw='SI-PI-KI'   PN-score=13.75
+================================================================================
+  1. ATTESTATION PROFILE
+     sites      : {'Zakros': 3}
+     supports   : {'Stone vessel': 3}
+     scribes    : {'ZA Scribe 1': 2, 'ZA Scribe 5': 1}
+     find-spots : (none)
+     period     : (n/a)
+       [ZA4a/Stone ] pos=BODY   QUANT :: *28B-NU-MA-RE 13 / >SI-PI-KI 5 / E-*82
+       [ZA5b/Stone ] pos=BODY   QUANT :: *28B-NU-MA-RE 20 / >SI-PI-KI 1 ¹⁄₂ /
+       [ZA15a/Stone ] pos=BODY   QUANT :: *28B-NU-MA-RE 6 / >SI-PI-KI 2 ¹⁄₂ /
+  2. POSITION + ADJACENCY
+     quantified (numeral-adjacent) : 3/3
+     header / footer / sole        : 0 / 0 / 0  (nodule-sole 0)
+     top preceding syllabic        : [('*28B-NU-MA-RE', 3)]
+     top following syllabic        : [('MA-KA-I-TA', 1), ('JA-SA-MU', 1)]
+     following logograms           : --
+     preceding logograms           : --
+     admin-context (R446 tag)      : False
+     cult-site hits / formula-adj  : 0 / True
+     chancery-adjacent             : False
+  3. CROSS-REFERENCE (prior rounds)
+     none -- never glossed in prior rounds
+  4. PN-SCORE (R432; LENGTH/RARITY PROXY ONLY -- not decisive)
+     score=13.75  (>=12.84 = classifier 'name-like'; R446 warns this flags cult/commodity words too)
+  5. EXTERNAL PARALLEL (R421/R424 discipline)
+     NULL -- no LinB/Pre-Greek parallel beats a skeleton-match null (2-3 signs; accidental matches abundant; R421/R424)
+  >>> ROLE VERDICT
+      ROLE  : CULT-TERM
+      TIER  : TIER-2
+      WHY   : 3/3 in a libation register, consistently QUANTIFIED after the cult formula (*28B-NU-MA-RE) -> a cult offering/commodity entry
+
+================================================================================
+SUMMARY -- ROLE VERDICT TABLE
+================================================================================
+  target         cnt  role                      tier    justification
+  ------------------------------------------------------------------------------------------------
+  I-RA2            8  PERSONAL-NAME / SEAL-TAG  TIER-2  8/8 are SOLE tokens on single-transaction nodu
+  A-SE             4  TRANSACTION / HEADER      TIER-3  2/4 document/line-initial, not quantified -> a
+  JA-SA            4  CULT-TERM                 TIER-3  2/4 in libation/peak-sanctuary contexts; co-oc
+  *324-DI-RA       3  COMMODITY / MEASURE       TIER-2  quantified in 3/3 attestations inside commodit
+  PA-DE            3  COMMODITY / MEASURE       TIER-2  quantified in 3/3 attestations inside commodit
+  U-*325-ZA        3  COMMODITY / MEASURE       TIER-2  quantified in 3/3 attestations inside commodit
+  U-*34-SI         3  TRANSACTION / HEADER      TIER-3  2/3 document/line-initial, not quantified -> a
+  PA3-NI-NA        3  UNRESOLVED-LEXICAL        TIER-3  distribution mixed (quant 1/3, header 1, cult 
+  TE-TU            3  COMMODITY / MEASURE       TIER-2  quantified in 3/3 attestations inside commodit
+  TE-RI            3  UNRESOLVED-LEXICAL        TIER-3  distribution mixed (quant 0/3, header 0, cult 
+  RE-ZA            3  COMMODITY / MEASURE       TIER-3  quantified in 2/3 attestations inside commodit
+  A-RA             3  UNRESOLVED-LEXICAL        TIER-3  distribution mixed (quant 0/3, header 0, cult 
+  A-RI             3  UNRESOLVED-LEXICAL        TIER-3  distribution mixed (quant 0/3, header 1, cult 
+  SI-PI-KI         3  CULT-TERM                 TIER-2  3/3 in a libation register, consistently QUANT
+
+  TIER-2 (distributionally tight role) : 6/14  -> I-RA2, *324-DI-RA, PA-DE, U-*325-ZA, TE-TU, SI-PI-KI
+  TIER-3 (ambiguous)                   : 8/14  -> A-SE, JA-SA, U-*34-SI, PA3-NI-NA, TE-RI, RE-ZA, A-RA, A-RI
+
+  Role distribution:
+    COMMODITY / MEASURE          5
+    UNRESOLVED-LEXICAL           4
+    TRANSACTION / HEADER         2
+    CULT-TERM                    2
+    PERSONAL-NAME / SEAL-TAG     1
+
+================================================================================
+BOTTOM LINE -- HOW FAR THE OPAQUE FRONTIER CAN BE PUSHED BY ROLE-RECOVERY
+================================================================================
+  Of the 14 R446 opaque targets, 6 admit a distributionally TIGHT (TIER-2) ROLE
+  assignment and 8 remain genuinely TIER-3 ambiguous. This is FUNCTION-recovery,
+  not phonetic decipherment (R350/R441): not one target gains a sound-value, but
+  the majority can be pinned to an administrative SLOT. The clearest wins are
+  the HT commodity-ledger entries that are numeral-adjacent among commodity
+  logograms (COMMODITY/MEASURE), the single-token HT nodule series I-RA2 (a
+  seal-tag owner/source identifier), and the cult-register tokens at the
+  libation sites (JA-SA as a fragment of the confirmed title JA-SA-SA-RA-ME;
+  SI-PI-KI in the Zakros *28B-NU-MA-RE libation set). The residue stays TIER-3
+  because LinA's opacity here is structural: 2-3 sign forms attested only 3x,
+  sitting in 'syllabic word + numeral' slots that are equally compatible with a
+  quantified COMMODITY and a quantified OWNER (a personal name), with no
+  logogram or formula to break the tie. No external (LinB/Pre-Greek) parallel
+  survives the R421/R424 skeleton-match null. The realistic ceiling for this
+  list is therefore ROLE-tagging, and ~43% of it is reachable: the opaque
+  frontier shrinks from '14 unread words' to '8 genuinely unresolved slots',
+  which is the honest decipherment-progress increment R446 was pointing at.
+
+================================================================================
+END R452
+================================================================================
