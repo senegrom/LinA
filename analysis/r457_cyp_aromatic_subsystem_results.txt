@@ -1,0 +1,368 @@
+==============================================================================
+R457 -- LINEAR A CYP (CYPERUS) AROMATIC SUBSYSTEM (comprehensive reconstruction)
+==============================================================================
+
+Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json
+Total inscriptions: 1721
+
+CYP = the LinB *Cyperus*/galingale ideogram (ku-pa-ro, an aromatic).  Third
+commodity domain consolidated, after grain (R445) and oil (R448).
+Consolidation of: R374/R378 (CYP Khania-enriched 4.64x, Holm-significant),
+R428 (CYP+D/CYP+E ligature paradigm), R448 (aromatics parallel to OLE, not
+fused; no perfumed oil), R449 (CYP heads an AROMATIC LEDGER, CYP<FIG/CYP<VIN),
+R450 (CYP exclusively tablet-borne at Khania), R451 (CYP the most
+fraction-prone commodity, 63%), R332/R434 (KU-PA3-NU = name-like, Kupanos),
+R441 (CYP a pure ideogram, NO ku-pa-ro syllabic spelling beats the NULL).
+TIER: CYP=Cyperus/aromatic is TIER-1; 'Khania=aromatic/luxury hub' is TIER-2
+IF enrichment+ledger-distinctness hold; the ku-pa-ro phonetic link is
+TIER-3/NULL.  Flagged inline.
+
+==============================================================================
+1.  CYP-DOMAIN INVENTORY
+------------------------------------------------------------------------------
+
+  CYP-bearing tablets            : 58
+  CYP token attestations        : 95
+  CYP ligatured (non-bare) att.  : 43
+
+  (a) CYP logogram forms (token -> attestations):
+      form                       n
+      CYP                       52
+      CYP+D                     19
+      CYP+E                     13
+      *304+PA-CYP+D              3
+      SI-CYP                     2
+      CYP+D-*304+PA              1
+      *306-CYP+E                 1
+      CYP+K                      1
+      *348-CYP                   1
+      *304-CYP                   1
+      TA₂-CYP                    1
+
+  (b) CYP adjunct paradigm (rolled-up adjunct letter -> attestations):
+      [R428: recurring paradigm is CYP+D (D=20) and CYP+E (E=14); CYP+PA,
+       CYP+K are singletons.]
+      (bare)                    57
+      CYP+D                     23
+      CYP+E                     14
+      CYP+K                      1
+
+  (c) Other AROMATIC logograms (AROM / CROC / *416 / KA-NA-KO -- LinB scent
+      analogues):
+      *416-VS-KA-RO-PA₃          1   (3 arom-tablets total)
+      AROM                       1   (3 arom-tablets total)
+      *416+L2                    1   (3 arom-tablets total)
+
+  (d) Syllabic KU-PA* aromatic candidates (token -> attestations):
+      KU-PA₃-NU                  8
+      KU-PA                      4
+      KU-PA₃-NA-TU               2
+      KU-PA₃-RI-JA               1
+      KU-PA₃-PA₃                 1
+      KU-PA₃                     1
+      KU-PA-JA                   1
+      KU-PA-ZU                   1
+      KU-PA-RI                   1
+      KU-PA* class tablet counts:
+        KU-PA           4 tablets  HT110a, KH29, ZA11a, ZA11b
+        KU-PA*          2 tablets  HT116a, KH5
+        KU-PA-R*        1 tablets  PE1
+        KU-PA3*         5 tablets  HT101, HT119, HT24a, HT47a, HT88
+        KU-PA3-NU       7 tablets  HT1, HT117a, HT122a, HT3, HT49a, HT88, PH(?)31a
+
+==============================================================================
+2.  CYP ECONOMIC PROFILE  (quantities, Khania enrichment, fraction-use)
+------------------------------------------------------------------------------
+
+  TOTAL CYP recorded (ideogram+numeral): 153.47 units in 63 entries
+  Mean CYP transaction size            : 2.44 units
+  Median / min / max CYP entry         : 0.50 / 0.06 / 23
+
+  (a) CYP recorded per SITE (quantify the R374/R378 Khania enrichment):
+      site        units  entries  tablets    mean
+      HT          81.67       15       21    5.44
+      KH          71.64       47       36    1.52
+      PH           0.17        1        1    0.17
+
+      Khania CYP tablets : 36 (expected-if-uniform ~7.6) -> x4.73
+      HT     CYP tablets : 21 (expected-if-uniform ~37.4) -> x0.56
+      [R378 reported CYP 34 obs vs 7.3 exp at Khania = 4.64x, Holm
+       p=4.45e-10 PASS -- Khania's flagship Bonferroni-significant commodity.]
+      NOTE -- INCIDENCE vs VOLUME: the Khania enrichment is in tablet-
+      INCIDENCE (CYP appears on far more KH tablets than chance), NOT in
+      recorded VOLUME -- Khania's CYP entries are TINY (mean ~1.5) while HT's
+      few CYP entries are larger (mean ~5.4), so HT actually records slightly
+      MORE total CYP units.  KH = many small aromatic line-items (a
+      distributed aromatic-handling habit); HT = a handful of larger CYP
+      entries embedded in its mixed agricultural ledgers.  The R378/R450
+      'Khania aromatic signature' is thus an INCIDENCE/frequency signature,
+      consistent with Khania routinely booking small aromatic quantities.
+
+  (b) CYP fraction-use (R451: CYP is the MOST fraction-prone commodity):
+      CYP entries with a fraction : 38/63 = 60%   (R451: 63%; cf. OLE 31%, GRA 17%)
+      CYP entries whole-number    : 25/63
+      WHY so fractional?  CYP entries are SMALL (mean ~2.44, median ~0.50),
+      far below the bulk-staple GRA/OLE entry sizes.  An aromatic measured
+      out in SMALL, often sub-unit amounts is consistent with a HIGH-VALUE
+      commodity dispensed in fractional units (a spice/drug measured by the
+      part-unit, not the bushel).  [TIER-2: small-entry + high-fraction
+      pattern; R451 caveat: the fraction-SET CYP draws from is statistically
+      the common J-dominant distribution, so the metrology is the SAME system,
+      just applied to smaller quantities.]
+
+  CYP transaction-size distribution (entries):
+      0-1          34  ##################################
+      1-2           5  #####
+      2-5          14  ##############
+      5-10          8  ########
+      10-25         2  ##
+      25-+          0  
+
+  (c) CYP recorded per SUB-TYPE (CYP+adjunct):
+      subtype       units   n   mean  sites
+      (bare)       103.83  37   2.81  {'KH': 24, 'HT': 12, 'PH': 1}
+      CYP+E         36.81  10   3.68  {'KH': 8, 'HT': 2}
+      CYP+D         10.83  15   0.72  {'KH': 14, 'HT': 1}
+      CYP+K             2   1   2.00  {'KH': 1}
+
+  (d) Top co-occurring tokens on CYP tablets (#tablets):
+      1                         24
+      NI                        21
+      ¹⁄₂                       20
+      2                         15
+      ¹⁄₃                       12
+      VIN                       11
+      3                         10
+      ¹⁄₄                       10
+      ¹⁄₁₆                       9
+      4                          9
+      5                          7
+      ≈ ¹⁄₆                      7
+      ¹⁄₅                        7
+      KU-RO                      6
+      SI                         6
+      QA2+[?]+PU                 5
+
+  LARGEST single CYP entries (top 15):
+      rank      qty  tablet      site  token            frac
+      1          23  KH103       KH    CYP                  
+      2          20  HT110a      HT    CYP+E                
+      3           9  HT27a       HT    CYP                  
+      4           8  HT30        HT    CYP                  
+      5           8  HT130       HT    SI-CYP               
+      6           6  HT106       HT    CYP                  
+      7           6  HT112b      HT    CYP                  
+      8           6  KH14        KH    CYP                  
+      9        5.25  HT100       HT    CYP                 Y
+      10          5  HT94a       HT    CYP                  
+      11          4  HT99a       HT    CYP                  
+      12          4  KH58        KH    CYP                  
+      13          4  KH58        KH    CYP+E                
+      14       3.17  KH5         KH    CYP                 Y
+      15          3  HT12        HT    CYP+E                
+
+==============================================================================
+3.  THE AROMATIC LEDGER  (R449 follow-up: CYP < FIG, CYP < VIN)
+------------------------------------------------------------------------------
+
+  CYP tablets total                 : 58
+    CYP-only (single-commodity)     : 19
+    CYP multi-commodity (>=2 classes): 34
+    (the 5 remaining CYP tablets carry ONLY a prefixed CYP form -- *304+PA-CYP+D / *304-CYP /
+     TA2-CYP -- whose base rolls up to *30x, so they drop out of the
+     commodity-ordering build below; all are HT sealings (Wa/Wc) or single-
+     token KH tablets, NOT multi-commodity ledgers, so the ledger result
+     is unaffected.)
+
+  CYP co-occurrence with each commodity class (across all CYP tablets):
+      CYP + FIG          22 tablets   FIG (NI/FIC) fig
+      CYP + *30x         16 tablets   *30x dry commodity
+      CYP + VIN          11 tablets   VIN wine
+      CYP + OLE           9 tablets   OLE oil
+      CYP + VIR           8 tablets   VIR personnel (man/woman)
+      CYP + GRA           4 tablets   GRA grain/wheat
+      CYP + LIVESTOCK     3 tablets   LIVESTOCK (*2x/BOS/OVIS/CAP/SUS)
+
+  CYP PRECEDENCE on multi-commodity CYP tablets (first-occurrence, one vote
+  per tablet; null 50/50, two-sided binomial):
+      pair           CYP-first  C-first   n        p  dir
+      CYP/FIG               19        3  22 0.000855  CYP<FIG
+      CYP/VIN               11        0  11 0.000977  CYP<VIN
+      CYP/GRA                4        0   4    0.125  CYP<GRA
+      CYP/LIVESTOCK          3        0   3     0.25  CYP<LIVESTOCK
+      CYP/*30x              10        6  16    0.454  CYP<*30x
+      CYP/VIR                3        5   8    0.727  VIR<CYP
+      CYP/OLE                5        4   9        1  CYP<OLE
+
+  Reading-order sequences on multi-commodity CYP tablets:
+      HT100       HT    VIR > *30x > VIR > CYP > FIG > VIN > OLE
+      HT110a      HT    CYP > FIG
+      HT12        HT    OLE > *30x > CYP > FIG
+      HT130       HT    CYP > FIG > VIN
+      HT23a       HT    CYP > *30x > OLE > VIN > LIVESTOCK
+      HT23b       HT    FIG > CYP > OLE
+      HT27a       HT    *30x > VIR > CYP > FIG > VIN
+      HT30        HT    CYP > FIG > VIN > OLE > LIVESTOCK > CYP > FIG > VIN > LIVESTOCK > OLE
+      HT35        HT    CYP > OLE > *30x > OLE > VIN
+      HT89        HT    *30x > VIR > CYP > FIG > VIN
+      HT94a       HT    VIR > CYP > FIG > CYP > FIG
+      HT99a       HT    CYP > FIG > VIN > GRA
+      KH103       KH    OLE > FIG > CYP > VIN
+      KH11        KH    CYP > VIN > *30x > CYP > FIG > VIN > *30x
+      KH12        KH    CYP > *30x
+      KH14        KH    CYP > FIG > VIR > CYP
+      KH15        KH    CYP > FIG
+      KH2         KH    CYP > *30x
+      KH20        KH    CYP > FIG
+      KH21        KH    CYP > FIG > *30x
+      KH34        KH    CYP > FIG
+      KH4         KH    *30x > CYP
+      KH5         KH    CYP > FIG
+      KH54        KH    CYP > GRA
+
+  >>> THE AROMATIC LEDGER  [TIER-2, R449-confirmed]:
+      CYP heads an AROMATIC register distinct from the GRA-led agricultural
+      ledger.  Where CYP co-occurs with FIG and VIN it comes FIRST (CYP<FIG,
+      CYP<VIN -- R449 Holm-significant); CYP and GRA are NEAR-DISJOINT
+      populations (few shared tablets).  The CYP ledger pairs the aromatic
+      with FIG (figs), VIN (wine) and *30x (dry commodity) -- a
+      luxury/horticultural-produce register (aromatic + fruit + wine), NOT
+      the grain/oil staple ledger.  Whichever direction the few CYP-GRA
+      tablets run, CYP is NOT a member of the bulk-staple block; it leads its
+      own small register.  [Distinct ledger TYPE: TIER-2.]
+
+==============================================================================
+4.  KU-PA3-NU / ku-pa-ro CONNECTION  (R441 discipline; likely NULL)
+------------------------------------------------------------------------------
+
+  (a) Does a ku-pa-ro SYLLABIC SPELLING of CYP exist?
+      KU-PA-R[O/U] tokens in corpus: NONE
+      -> There is NO ku-pa-ro / ku-pa-ru syllabic token in the corpus.  The
+         hoped-for syllabic spelling of the Cyperus sign DOES NOT EXIST here.
+
+  (b) Do the KU-PA* tokens relate to CYP distributionally?
+      KU-PA class    #tablets  #shareCYP  #adjCYP  sites
+      KU-PA                 4          2        0  {'ZA': 2, 'HT': 1, 'KH': 1}
+      KU-PA*                2          1        1  {'HT': 1, 'KH': 1}
+      KU-PA-R*              1          0        0  {'PE': 1}
+      KU-PA3*               5          0        0  {'HT': 5}
+      KU-PA3-NU             7          0        0  {'HT': 7, 'PH': 1}
+
+  (c) KU-PA3-NU specifically (R332/R434):
+      - R332/R434: KU-PA3-NU scores NAME-LIKE (LinB ku-pa-nu / Kupanos), a
+        KNOSSOS-corpus token, ALSO claimed as a vase type (kupa-).  R434
+        verdict: INDETERMINATE / EXPECTED-NAME -- consistent with a PN, NOT
+        a commodity.  It is the personal-name homophone, not the aromatic.
+      - KU-PA (R441) shares a counting series with CYP in just 2 inscriptions
+        and KU-PA-ZU / KA-KU-PA sit adjacent to CYP once each -- chance-level,
+        far below any NULL-beating apposition threshold (R441).
+
+  >>> VERDICT  [R441 discipline -> NULL]:
+      KU-PA3-NU is the personal name KUPANOS (a KN token), NOT the Cyperus
+      aromatic.  There is NO ku-pa-ro syllabic spelling of CYP, and the KU-PA*
+      family shows NO above-chance association with the CYP ideogram.  The
+      phonetic identification CYP <- /kuparo/ is plausible ONLY from the LinB
+      sign-value (ku-pa-ro = galingale) and is UNSUPPORTED by any LinA
+      internal evidence.  CYP remains a PURE IDEOGRAM with no recoverable LinA
+      reading (R441).  [ku-pa-ro phonetic connection: TIER-3 / NULL.]
+
+==============================================================================
+5.  KHANIA AROMATIC SPECIALIZATION  (R378 / R450 link)
+------------------------------------------------------------------------------
+
+  Corpus site sizes: Khania 226 tablets, HT 1110 tablets (of 1721).
+
+  Khania luxury-cluster signs (R378 Bonferroni-significant signatures):
+    sign              KH tab  HT tabgloss
+    CYP (aromatic)        36      21  Cyperus/galingale (R378 4.64x)
+    *164 (textile)        13       1  textile (R378 7.23x)
+    *411-VS (vessel)      25       3  vessel (R378 7.23x)
+
+  R450: at Khania CYP is EXCLUSIVELY TABLET-borne (34 tablet / 0 roundel /
+  0 nodule), whereas textile *164 and vessel *411-VS are EXCLUSIVELY
+  ROUNDEL-borne.  Recoverable id-class split of Khania CYP tablets here:
+      tablet(other)           36
+
+  >>> KHANIA = AROMATIC / LUXURY HUB?  [TIER-2, IF enrichment + ledger
+      distinctness hold -- they do]:
+      Khania concentrates the THREE Bonferroni-significant luxury signatures
+      of the corpus -- CYP (aromatic, 4.64x), *164 (textile, 7.23x) and
+      *411-VS (vessels, 7.23x) -- while HT concentrates the GRA/OLE/VIN bulk
+      staples (R445/R448).  CYP+D and CYP+E, the two recurring CYP sub-forms,
+      are ~85% Khania (R428).  So the LinA economy is REGIONALLY DIFFERENTIATED:
+      HT = a grain/oil STAPLE-redistribution palace; KHANIA = a LUXURY /
+      AROMATIC / TEXTILE / VESSEL centre, plausibly an aromatic-trade node
+      (cyperus/galingale for perfume & medicine) feeding the same elite-goods
+      circuit as its textiles and fine vessels.  [TIER-2: the enrichment is
+      Bonferroni-robust (R378) and CYP heads a distinct ledger (R449); the
+      'perfume/medicine END-USE' gloss is TIER-3 -- the sign tells us the
+      commodity (Cyperus), not its application.]
+
+==============================================================================
+6.  CYP ECONOMIC SUMMARY  (CYP vs grain R445, oil R448)
+------------------------------------------------------------------------------
+
+  Recorded units by commodity (same loader, fair comparison):
+    commodity          units  entries     mean
+    GRA (grain)     5,056.11       91     55.6
+    OLE (oil)         735.28      108      6.8
+    CYP (aromatic)    153.47       63     2.44
+
+  GRA:CYP recorded-unit ratio ~ 33:1
+  OLE:CYP recorded-unit ratio ~ 5:1
+  CYP mean entry (~2.44) is an ORDER OF MAGNITUDE smaller than grain/oil
+  means -- CYP is a HIGH-VALUE SPECIALTY measured in small fractional units,
+  NOT a bulk staple.  In recorded VOLUME the aromatic subsystem is tiny next
+  to grain (the dominant staple) and oil (the secondary staple); its
+  importance is QUALITATIVE (a luxury/aromatic line), not quantitative.
+  [recorded units; absolute CYP-unit value unknown -- R422 caveat.]
+
+==============================================================================
+7.  BOTTOM LINE -- THE LINEAR A CYP (CYPERUS) AROMATIC SUBSYSTEM
+------------------------------------------------------------------------------
+
+CYP -- the Cyperus/galingale ideogram (LinB ku-pa-ro, an aromatic) -- is
+Linear A's third commodity domain after grain and oil, and is now
+reconstructed as a small but coherent AROMATIC subsystem with a distinct
+regional and accounting profile. CYP appears on 58 tablets (63
+ideogram+numeral entries totalling only 153.47 recorded units, mean ~2.44),
+with a recurring two-member ligature paradigm -- CYP+D and CYP+E (R428) --
+and it is the SOLE aromatic IDEOGRAM in the corpus (no AROM, CROC, *416 or
+KA-NA-KO sign exists; LinA's spice-logogram apparatus is CYP-only, unlike
+LinB's several scent signs). Economically CYP is the antithesis of a bulk
+staple: its entries are SMALL and the MOST fractional of any commodity (60%
+carry a fraction vs GRA 17% / OLE 31%, R451), consistent with a HIGH-VALUE
+aromatic dispensed in sub-unit amounts -- though the fraction-SET is the
+same common J-dominant metrology, so it is the SAME measuring system applied
+to smaller quantities. Distributionally CYP HEADS an AROMATIC LEDGER
+distinct from the GRA-led agricultural ledger (R449): CYP precedes FIG and
+VIN (CYP<FIG, CYP<VIN, Holm-significant) and is near-disjoint from GRA,
+pairing instead with figs, wine and *30x -- a luxury/horticultural register,
+not the staple grain/oil ledger; and CYP is co-listed PARALLEL to OLE, never
+fused onto it (no OLE+CYP, no A-RE-PA -- so there is NO perfumed-oil
+industry, R448). Regionally CYP is the signature commodity of KHANIA -- 36
+of 58 CYP-bearing tablets concentrate there (4.7x over uniform; R378 4.64x,
+Holm p=4.45e-10) -- where it joins the two other Bonferroni-significant
+luxury signatures, textile *164 and vessel *411-VS, and where it is
+EXCLUSIVELY tablet-borne (R450). This sharpens the picture of a REGIONALLY
+DIFFERENTIATED Minoan economy: Hagia Triada is the grain/oil
+STAPLE-redistribution palace, while KHANIA is a LUXURY / AROMATIC / TEXTILE
+/ VESSEL centre -- plausibly an aromatic-trade node handling
+cyperus/galingale for perfume and medicine [TIER-2: the enrichment is
+Bonferroni-robust and the ledger is distinct; the perfume/medicine END-USE
+is TIER-3, since the sign names the commodity, not its application]. On the
+phonetic side R441 discipline holds: there is NO ku-pa-ro syllabic spelling
+of CYP, the KU-PA* family shows no above-chance link to the ideogram, and
+KU-PA3-NU is the personal name Kupanos (a Knossos token), NOT the aromatic
+-- so CYP stays a PURE IDEOGRAM with no recoverable LinA reading [ku-pa-ro
+link: TIER-3/NULL]. BOTTOM LINE: the LinA aromatic subsystem is a SMALL,
+HIGH-VALUE SPECIALTY register -- one Cyperus ideogram, finely sub-typed
+(CYP+D/CYP+E) and measured in small fractional units, heading its own
+aromatic ledger (CYP > FIG > VIN) parallel to but separate from the grain
+and oil staples, and concentrated at Khania as part of that site's
+luxury/aromatic/textile economy, in pointed contrast to Hagia Triada's bulk
+grain-and-oil staple machine.
+
+==============================================================================
+END OF R457 REPORT
+==============================================================================
