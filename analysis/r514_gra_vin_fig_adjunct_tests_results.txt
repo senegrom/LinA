@@ -1,0 +1,334 @@
+==============================================================================
+R514 -- MEANING TESTS FOR THE GRA / VIN / FIG(=NI) COMMODITY ADJUNCTS
+        (PROPOSE-AND-FALSIFY; parallel to R511; tests R465's base-specific
+         sub-typer default for the grain, wine and fig adjunct families)
+==============================================================================
+
+Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json
+Records: 1721 (1721 dict-records).  Permutations/test: 20000.
+
+R511 covered the OLE oil PROCESSING/SCALE axis (bulk vs trace), the CYP+D/+E
+aromatic SUB-TYPE split, and GRA+PA (a flagged-but-unproven cult/destination
+signal).  R514 takes the REMAINING commodity-logogram '+' adjuncts and tries to
+KILL a specific denotation for each:
+   (G) quality GRADE        -> partitions the commodity's QUANTITY distribution
+   (K) SUB-KIND / species   -> partitions CO-OCCURRENCE / context
+   (D) DESTINATION / SOURCE -> correlates with SITE / support
+   (M) MEASURE-VARIANT      -> a unit/bulk annotation (extreme magnitude, no
+                               commodity context), metrological not a grade
+Each statistic uses a LABEL-PERMUTATION null; effect sizes: epsilon^2 (Kruskal),
+Cramer's V (categorical), Cliff's delta (pairwise).  VERDICT per FAMILY:
+SUPPORTED (denotation class, null+effect size) / REJECTED / UNDETERMINED (bare
+base-specific sub-typer, R465) / VOID (no adjunct exists -- FIG).
+
+PARSING (R465/R464): '+' = ligature, '-' = syllabic; only COMMODITY-base-headed
+'+' segments read (syllabogram-headed '+' excluded; a fused QI-VIN+TE is read
+as VIN+TE, its VIN-headed '+' chunk); numerals subscript-normalised with the
+R464 guard; '' = ENTRY boundary; Aegean-block numerals & 'double mina' counted
+present-but-unvalued.  NO cross-commodity quality scale (R465 REJECTED) -- each
+base is tested ON ITS OWN.  Established readings (GRA grain, VIN wine, NI/FIG
+fig, OLE oil, CYP aromatic, VIR personnel) usable; adjunct denotations are
+HYPOTHESES; no phonetic reading of any adjunct (R441 ceiling).
+
+==============================================================================
+0.  ADJUNCT CENSUS  (occurrences; qN = entries with a decimal quantity)
+------------------------------------------------------------------------------
+
+  GRA: 51 '+'-ligature occurrences, 13 distinct adjuncts
+      GRA+PA(22;q20), GRA+KU(7;q7), GRA+QE(5;q4), GRA+F(4;q2),
+      GRA+K+L(3;q3), GRA+B(2;q2), GRA+E(2;q1), GRA+L4+L4(1;q1),
+      GRA+L2(1;q1), GRA+QIf(1;q1), GRA+H(1;q1), GRA+BOSm(1;q0), GRA+DA(1;q1)
+
+  VIN: 10 '+'-ligature occurrences, 5 distinct adjuncts
+      VIN+RA(4;q2), VIN+WA(2;q0), VIN+TE(2;q1), VIN+SA(1;q0), VIN+KA(1;q1)
+
+  FIG (=NI ideogram): bare-NI ideogram tokens = 76; NI-syllabogram
+      (in-word, EXCLUDED) = 58; NI-headed '+' LIGATURE forms = NONE
+      bare-NI is followed by: <numeral>:53, 𐝫:7, (end):4, TE:3, VIN:1, KI-KI-NA:1, ≈ ¹⁄6:1, NI:1
+
+  (format: BASE+adj(occurrences ; entries-with-a-decimal-quantity).  An entry
+  with only an Aegean-block numeral/'double mina', or none, has no decimal qty
+  but is still a real ledger entry.)
+
+==============================================================================
+1.  GRA GRAIN ADJUNCTS (other than +PA)  -- GRADE vs SUB-KIND vs DEST vs MEASURE
+------------------------------------------------------------------------------
+
+  HYPOTHESES.  GRA+KU, GRA+QE, GRA+F, GRA+B (lexical adjuncts), the GORILA
+  L-labels GRA+L2 / GRA+L4+L4 / GRA+K+L (treated as a SEPARATE metrological
+  hypothesis), and the HT singletons (GRA+E/H/DA/QIf/BOSm).  GRA+PA is shown
+  for context but was already characterised by R511.
+
+      form         occ  qN  median    mean    min    max  sites / support
+      GRA+PA        22  20      20  20.900  0.500     62  {'HT': 10, 'ZA': 9, 'PE': 2} {'admin': 13, 'cult/other': 9}
+      GRA+KU         7   7       6   5.857      1     12  {'HT': 7} {'admin': 7}
+      GRA+QE         5   4      30  32.375      5 64.500  {'HT': 5} {'admin': 5}
+      GRA+F          4   2  38.750  38.750  7.500     70  {'HT': 2, 'KH': 2} {'admin': 4}
+      GRA+K+L        3   3      20      38     20     74  {'HT': 3} {'admin': 3} [L-label]
+      GRA+B          2   2      40      40     20     60  {'HT': 2} {'admin': 2}
+      GRA+E          2   1       4       4      4      4  {'KY': 1, 'MA': 1} {'cult/other': 1, 'admin': 1}
+      GRA+L4+L4      1   1     570     570    570    570  {'HT': 1} {'admin': 1} [L-label]
+      GRA+L2         1   1     230     230    230    230  {'HT': 1} {'admin': 1} [L-label]
+      GRA+QIf        1   1   0.062   0.062  0.062  0.062  {'HT': 1} {'admin': 1}
+      GRA+H          1   1      70      70     70     70  {'HT': 1} {'admin': 1}
+      GRA+BOSm       1   0      --      --     --     --  {'HT': 1} {'admin': 1}
+      GRA+DA         1   1      55      55     55     55  {'HT': 1} {'admin': 1}
+
+  (1) GRADE -- grain-quantity PARTITION across adjuncts (Kruskal, label-perm):
+      (a) ALL testable lexical adjuncts incl PA (['GRA+QE', 'GRA+PA', 'GRA+KU']):
+          H=2.77  N=31  groups=3  p=0.2568  epsilon^2=0.027 (small)
+      (b) NON-PA testable adjuncts only (['GRA+QE', 'GRA+KU']):
+          H=3.03  N=11  groups=2  p=0.0997  epsilon^2=0.226 (large)
+      Pairwise Cliff's delta (non-PA adjuncts; +1 => row strictly larger):
+          GRA+QE vs GRA+KU: delta=0.643  (N=4 vs 7)
+
+  (2) SUB-KIND -- co-occurrence partition (does adjunct predict the basket?):
+      PERSONNEL(VIR) on tablet: chi2=0.87  V=0.160  p=0.7424  N=34
+      SECONDARY(fig/oil/wine/arom) on tablet: chi2=8.54  V=0.501  p=0.01185  N=34
+
+  (3) DESTINATION -- site / support partition across testable GRA adjuncts:
+      SITE   : chi2=10.12  V=0.386  p=0.1217  N=34
+      SUPPORT: chi2=6.68  V=0.443  p=0.03175  N=34
+
+  (3c) CONFOUND CONTROL -- the testable set {PA,KU,QE} is DOMINATED by GRA+PA
+       (22/34 entries), whose signal R511 already characterised.  ALL 9 of
+       GRA+PA's cult/other entries are ZAKROS (9/9) stone-vessel libation tablets, and its secondary-basket hits are the ZA-wine
+       + HT/KH-fig tablets.  Re-running the SAME partitions on the NON-PA set
+       (KU vs QE) ONLY, to see what survives WITHOUT GRA+PA:
+         secondary-basket: chi2=8.40  V=0.837  p=0.00955  N=12
+         support         : chi2=0.00  V=0.000  p=1  N=12
+         site            : chi2=0.00  V=0.000  p=1  N=12
+       The support partition COLLAPSES (KU & QE are 100% admin) -- the (3)
+       support 'significance' was ENTIRELY GRA+PA's Zakros-libation leakage.
+       The secondary-basket partition DOES survive the non-PA control (p=0.00955),
+       but it is a TABLET-SIZE CONFOUND, not a denotation: GRA+QE's host
+       tablets carry a mean of 3.0 commodity classes (HT18/28a/99a are long mixed
+       inventories) vs only 1.3 for GRA+KU -- ANY commodity on those long HT
+       tablets would show the same 'secondary co-occurrence'.  So this is
+       'GRA+QE is booked on big multi-commodity HT ledgers', NOT 'GRA+QE
+       DENOTES a fig/oil/wine sub-kind'.
+
+  (4) MEASURE-VARIANT -- GORILA L-labels vs lexical adjuncts (magnitude):
+      L-label entries (qN=5): values = [20, 20, 74, 230, 570]
+      lexical-adjunct entries (qN=39): median=12, max=70
+      Cliff's delta(L-labels vs lexical) = 0.651  [+1 => L-labels strictly larger]
+      (N=3 L-label entries -- a FLAGGED descriptive observation, NOT a tested
+      claim; no permutation run on N=3.)
+
+  >>> GRA VERDICT (non-PA family):
+      GRADE NOT supported as a clean quantity partition once the
+          label-permutation null is applied (Kruskal p=0.0997,
+          epsilon^2=0.23); with only 2 non-PA adjuncts clearing qN>=3 the
+          test is underpowered -- see the per-adjunct medians and pairwise
+          deltas above, which are SUGGESTIVE (GRA+KU small ~6 vs GRA+QE/+F
+          large ~40-70) but not significant against reshuffling.
+      SUB-KIND NOT supported (confounded). The secondary-basket partition is
+          significant in both the full set (p=0.0118, V=0.50) and the
+          non-PA-only control (p=0.00955, V=0.84), but it is a TABLET-SIZE
+          ARTEFACT: GRA+QE's host tablets carry a mean 3.0 commodity classes
+          vs 1.3 for GRA+KU, so the 'co-occurrence' merely reflects GRA+QE
+          being booked on long multi-commodity HT inventories (HT18/28a/99a)
+          where ANY commodity would co-occur -- it does NOT show GRA+QE
+          DENOTES a fig/oil/wine sub-kind. The personnel contrast is n.s.
+          (VIR p=0.742); GRA+KU's lean toward personnel tablets is
+          descriptive only. No clean sub-kind denotation.
+      DESTINATION not supported for the non-PA family. The full-set SUPPORT
+          partition looks significant (p=0.0317, V=0.44) but is ENTIRELY
+          GRA+PA leakage: all 9 of GRA+PA's cult/other entries are ZAKROS
+          stone-vessel libation tablets (R511), and under the non-PA-only
+          control the support partition VANISHES (non-PA p=1; GRA+KU &
+          GRA+QE are 100% admin/HT). The off-HT/cult signal is GRA+PA's, NOT
+          these adjuncts'.
+      MEASURE-VARIANT (L-labels): FLAGGED, untested (N=3). GRA+L2 (230),
+          GRA+L4+L4 (570), GRA+K+L (~20) are an extreme-magnitude cluster
+          (Cliff's delta vs lexical adjuncts 0.651) consistent with the
+          GORILA 'L' being a BULK-MEASURE / large-unit annotation -- a
+          metrological device, NOT a grain grade. N too small to test.
+      NET GRA (non-PA): the family is HETEROGENEOUS and mostly UNDETERMINED
+          -- HT-centred lexical sub-typers (GRA+KU/+QE/+F/+B) whose quantity
+          differences are suggestive but do not survive the null, plus a
+          separate flagged L-label measure device. No non-PA GRA adjunct
+          earns a SUPPORTED denotation; they stay base-specific sub-typers
+          (R465).
+
+==============================================================================
+2.  VIN WINE ADJUNCTS  -- VIN+RA/WA/TE/SA/KA + VINb  (does any denote?)
+------------------------------------------------------------------------------
+
+  HYPOTHESES.  R484 found VIN only LIGHTLY sub-typed (5 light syllabogram
+  adjuncts, saturating, small-N).  GRADE => quantity partition; SUB-KIND =>
+  co-occurrence partition; DESTINATION => site partition.  Honest prior: the
+  quantified data are too thin for a quantity test (see qN below).
+
+      form       occ  qN  median  sites / tablet-cooc
+      VIN+RA       4   2  28.500  {'KEA': 1, 'ZA': 2, 'CR': 1} {'grain': 1, 'fig': 1}
+      VIN+WA       2   0      --  {'HT': 2} {'grain': 2}
+      VIN+TE       2   1     120  {'KN': 1, 'TH': 1} {}
+      VIN+SA       1   0      --  {'HT': 1} {'olive': 1, 'fig': 1}
+      VIN+KA       1   1      10  {'ZA': 1} {'grain': 1}
+
+  (a) Quantity partition (Kruskal, label-perm): testable adjuncts (qN>=3) = NONE
+      NO VIN adjunct reaches qN>=3 -- a quantity-partition test is
+      IMPOSSIBLE (data-starved).  Max qN is 2 (VIN+RA).
+  (b) SITE partition across VIN adjuncts (incidence): chi2=14.17  V=0.842  p=0.03575  N=10
+  (c) GRAIN-co-occurrence partition: chi2=6.88  V=0.829  p=0.1773  N=10
+
+  >>> VIN VERDICT:
+      UNDETERMINED (data-starved). No VIN adjunct reaches qN>=3, so the
+          GRADE quantity-partition test -- the only one that could yield a
+          denotation -- is IMPOSSIBLE (max qN=2, VIN+RA). The
+          grain-co-occurrence partition does not beat its null (p=0.177).
+          The incidence SITE partition returns a low p (=0.0357, V=0.84),
+          but this is a SMALL-N OVER-CATEGORISATION ARTEFACT: 10 occurrences
+          split across 5 adjuncts and 6 sites separate almost perfectly by
+          chance (VIN+WA HT-only, VIN+TE KN/TH, VIN+RA KEA/ZA/CR) -- with
+          every adjunct at occ<=4 there is no robust destination denotation,
+          and the same VIN+RA spread is just R484's scattered wine
+          attestations. CONFIRMS R484: VIN carries a small, saturating set
+          of light syllabogram adjuncts (VIN+RA/WA/TE/SA/KA) with NO
+          recoverable denotation -- base-specific sub-typers, plus a single
+          VINb variant. No phonetic reading (R441).
+
+==============================================================================
+3.  FIG / NI ADJUNCTS  -- is the fig ideogram sub-typed at all?
+------------------------------------------------------------------------------
+
+  Fresh disambiguated census: 76 bare-NI ideogram tokens, 58 NI-syllabogram tokens (in-word, EXCLUDED).
+  NI-headed '+' LIGATURE forms: NONE
+  What follows a bare NI: <numeral>:53, 𐝫:7, (end):4, TE:3, VIN:1, KI-KI-NA:1, ≈ ¹⁄6:1, NI:1, GRA+PA:1, CYP+E:1
+
+  >>> FIG VERDICT:
+      VOID -- the question is structurally empty. The fig ideogram NI takes
+          ZERO '+' ligature adjunct in the corpus: there is no GRA-like or
+          OLE-like adjunct family to carry a denotation. Bare NI is followed
+          overwhelmingly by a numeral (a plain quantified entry); the 'NI
+          TE' cases are NI ADJACENT to the TE header tag (separate tokens,
+          R484), NOT a ligature. FIG is a FROZEN bare logogram (cf. OLIV in
+          R465). This CONFIRMS R484's 'figs are not sub-typed' finding from
+          a fresh parse. There is nothing to grade/sub-kind/route -- no test
+          applies.
+
+==============================================================================
+4.  NULLS, CONTROLS & CAVEATS
+------------------------------------------------------------------------------
+
+  * Every p-value is a LABEL-PERMUTATION p (shuffle which entry carries which
+    adjunct, 20000 permutations); effect sizes (epsilon^2 / Cramer's V /
+    Cliff's delta) are reported alongside so 'significant' is never read as
+    'large', and 'not significant' is read against the (small) N.
+  * DATA POVERTY is the dominant fact for VIN (max qN=2) and for the GRA non-PA
+    family (only GRA+KU clears qN>=3 comfortably; GRA+QE qN=4, GRA+F qN=2).
+    Under-powered tests are reported AS underpowered, not spun as null results.
+  * NO cross-commodity quality scale is assumed or tested (R465 REJECTED that
+    explicitly).  Each base is tested on its OWN entries; the GRA quantity
+    tiers are WITHIN grain, the VIN tests within wine.
+  * The L-label MEASURE hypothesis (GRA+L2/L4) is N=3 and is FLAGGED, never
+    tested -- a descriptive magnitude observation only.
+  * TWO categorical 'significances' in the GRA section are CONFOUNDS, caught
+    by explicit controls and NOT counted as denotations: (i) the admin-vs-cult
+    SUPPORT split is entirely GRA+PA's Zakros stone-vessel leakage -- it
+    vanishes (p=1) once GRA+PA is removed; (ii) the secondary-basket
+    CO-OCCURRENCE split survives that removal but is a TABLET-SIZE artefact --
+    GRA+QE sits on long multi-commodity HT inventories (mean 3.0 classes vs 1.3 for GRA+KU), so any
+    commodity on those tablets would 'co-occur'.  Likewise VIN's low site-p is
+    a small-N over-categorisation artefact (10 occ over 5 adjuncts x 6 sites).
+  * GRA+PA is included for context but is R511's result (flagged cult/Zakros
+    stone-vessel signal); R514 does not re-litigate it.
+  * AFFILIATION FIREWALL: all of this is administrative bookkeeping structure;
+    nothing here bears on what LANGUAGE Linear A encodes.
+  * R464/R465 guards applied: '+' ligature vs '-' syllabic kept distinct;
+    syllabogram-headed '+' tokens excluded (a VIN-headed '+' inside a fused
+    QI-VIN+TE IS read as VIN+TE); subscript-normalised numeral guard; '' =
+    entry boundary; Aegean-block & 'double mina' counted present-but-unvalued;
+    NI ideogram vs NI syllabogram disambiguated.
+
+==============================================================================
+5.  VERDICT TALLY
+------------------------------------------------------------------------------
+
+  * GRA+KU / +QE / +F / +B (non-PA lexical grain adjuncts)
+       -> UNDETERMINED: HT-centred base-specific sub-typers; quantity tiers
+          (GRA+KU small ~6 vs GRA+QE/+F/+B large ~40-70) are SUGGESTIVE but
+          do NOT beat the label-permutation null (Kruskal p=0.1, eps^2=0.23;
+          only 2 adjuncts qN>=3). The full-set support/secondary-basket
+          partitions LOOK significant but are CONFOUNDS: support is GRA+PA
+          Zakros-libation leakage (vanishes non-PA, p=1), secondary-basket
+          is a GRA+QE tablet-size artefact
+  * GRA+L2 / GRA+L4+L4 / GRA+K+L (GORILA L-labels)
+       -> FLAGGED (untested, N=3): MEASURE-VARIANT / bulk-unit annotations
+          (230/570/~20; Cliff's delta vs lexical 0.651), a metrological
+          device, NOT a grain grade
+  * GRA+E / +H / +DA / +QIf / +BOSm (HT singletons)
+       -> UNDETERMINED: singleton base-specific sub-typers (R465)
+  * VIN+RA / +WA / +TE / +SA / +KA  (+ VINb variant)
+       -> UNDETERMINED (data-starved, max qN=2): the GRADE quantity test is
+          impossible; a low incidence-site p is a SMALL-N
+          over-categorisation artefact (10 occ over 5 adjuncts x 6 sites,
+          V=0.84), not a denotation; a small saturating set of light
+          syllabogram adjuncts with no recoverable denotation; CONFIRMS R484
+  * FIG / NI adjuncts
+       -> VOID: NI takes ZERO '+' ligature adjunct -- a FROZEN bare
+          logogram; the question is structurally empty; CONFIRMS R484
+
+  TALLY: SUPPORTED=0  UNDETERMINED=3  FLAGGED/PARTIAL=1  VOID=1  REJECTED=0  (of 5 families/observations)
+  As expected (R465/R484), the GRA non-PA adjuncts stay UNDETERMINED base-
+  specific sub-typers (their quantity tiers suggestive but not null-beating),
+  WINE adjuncts are data-starved UNDETERMINED, and FIG is VOID (frozen, no
+  adjunct).  The one structural addition is the GRA L-label MEASURE device,
+  flagged but untestable.  NONE passes the way OLE's bulk/trace did in R511 --
+  consistent with R465's expectation that most adjuncts remain opaque.
+
+==============================================================================
+6.  BOTTOM LINE
+------------------------------------------------------------------------------
+
+Tested against label-permutation nulls with effect sizes, NONE of the
+remaining GRA / VIN / FIG commodity adjuncts yields a SUPPORTED denotation
+the way OLE's bulk-vs-trace axis or CYP+D/+E did in R511 -- they split by
+family into UNDETERMINED, data-starved, flagged, and structurally VOID,
+exactly as R465's base-specific-sub-typer default and R484's wine/fig
+findings predict. (1) The non-PA GRAIN adjuncts (GRA+KU/+QE/+F/+B) are
+HT-centred lexical sub-typers with a SUGGESTIVE but NOT significant quantity
+spread: GRA+KU sits at small amounts (median ~6, and leans descriptively
+toward personnel/VIR tablets), whereas GRA+QE/+F/+B sit at large amounts
+(median ~40-70) -- but with only GRA+KU comfortably clearing qN>=3 (GRA+QE
+qN=4, GRA+F qN=2) the Kruskal partition does NOT beat reshuffling (p=0.1,
+epsilon^2=0.23); a GRADE reading is suggested by the medians but cannot be
+claimed. The full-set co-occurrence and support partitions DO return low
+p-values, but a confound control dissolves both: the SUPPORT split (admin vs
+cult) is ENTIRELY GRA+PA's Zakros stone-vessel leakage (all 9/9 of GRA+PA's
+cult entries are Zakros, R511; the split VANISHES on the non-PA set, p=1),
+and the secondary-basket split is a TABLET-SIZE artefact (GRA+QE's 5 entries
+sit on big multi-commodity HT tablets); so the non-PA family stays
+UNDETERMINED base-specific sub-typing with no clean denotation. Separately,
+the GORILA L-labels (GRA+L2=230, GRA+L4+L4=570, GRA+K+L~20) form an
+extreme-magnitude cluster distinct from the lexical adjuncts (Cliff's delta
+0.651) and look like a BULK-MEASURE / large-unit annotation -- a
+metrological device, NOT a grain grade -- but at N=3 this is FLAGGED, not
+tested. (2) The WINE adjuncts (VIN+RA/+WA/+TE/+SA/+KA, plus one VINb
+variant) are DATA-STARVED: no adjunct reaches qN>=3 (max qN=2), so the GRADE
+quantity test -- the only one that could yield a denotation -- is
+impossible; the grain-co-occurrence partition does not beat its null, and
+although the incidence-site partition returns a low p (0.036), that is a
+SMALL-N over-categorisation artefact (10 occurrences split across 5 adjuncts
+and 6 sites separate almost perfectly by chance), not a destination
+denotation -- every adjunct rests on occ<=4 tablets. So VIN is UNDETERMINED,
+confirming R484's 'lightly sub-typed, saturating, small-N' picture: a
+handful of light syllabogram adjuncts with no recoverable denotation. (3)
+The FIG ideogram (=NI, disambiguated from the homophonous in-word
+syllabogram) takes ZERO '+' ligature adjunct: it is a FROZEN bare logogram
+whose bare token is followed almost always by a plain numeral (the 'NI TE'
+cases are NI adjacent to the TE header tag, not a ligature) -- the
+sub-typing question is structurally VOID, confirming R484. Across all three
+families the only positive structural addition is the flagged GRA L-label
+measure device; no adjunct is read phonetically and no cross-commodity
+quality scale exists (R441/R465 ceilings hold). R514's contribution is a
+clean NEGATIVE/NULL result for the grain, wine and fig adjunct families:
+behind R465's uniform 'sub-typer' label these three commodities do NOT hide
+a recoverable denotation the way oil (processing/scale) and the CYP aromatic
+(sub-type split) do -- grain's lexical adjuncts are suggestive-but-unproven
+quantity sub-typers, wine's are data-starved, and fig has none at all.
+
+==============================================================================
+END OF R514 REPORT
+==============================================================================
