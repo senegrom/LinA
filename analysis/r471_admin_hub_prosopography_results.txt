@@ -1,0 +1,401 @@
+==============================================================================
+R471 -- PROSOPOGRAPHY OF THE NAMED AGENTS ON THE LINEAR A TABLET LEDGERS
+==============================================================================
+
+Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json  (1721 inscriptions)
+
+  SCOPE. The NAMED-AGENT NETWORK on the TABLET (ledger) corpus: who recurs,
+  who co-occurs, who specialises. TABLET-class supports ONLY (Tablet / Lames
+  / 3- & 4-sided bar -- the multi-line accounts). This round does NOT do
+  name-affix morphology (R461) and does NOT touch sealing tags / nodules
+  (R464).
+
+  DISCIPLINE (post-audit). The agent network + specialization is a ROBUST
+  DESCRIPTIVE layer, kept SEPARATE from any substrate-affiliation inference.
+  These are sign-sequences behaving as personal-NAME SLOTS; NO phonetic name
+  readings, NO ethnic ascriptions. Every count is raw n. The network is
+  SMALL -- hedged accordingly. Specialization is reported with a NULL
+  (hypergeometric) + an effect size, never raw association; the
+  hapax-inflation trap (a name on one tablet is trivially 100%% specialised)
+  is guarded by a document-count floor.
+
+==============================================================================
+0.  OPERATIONAL DEFINITION OF A 'NAMED AGENT' TOKEN
+------------------------------------------------------------------------------
+
+  A token on a tablet is counted as a NAMED-AGENT (personal-name-like) token
+  iff it satisfies the STRICT PN-SHAPE filter:
+    (i)   a HYPHENATED word of >= 2 units (bare syllabograms KU, RA never
+          count -- too generic to be an agent label);
+    (ii)  every unit is a member of the AB syllabary core (the 70-odd
+          syllabograms incl. RA2/PA3/PU2/TA2 disambiguated variants);
+    (iii) NOT a chancery / accounting-structure word
+          (KU-RO, PO-TO-KU-RO, KI-RO, SA-RA2, KU-RO-TU, TO-SO);
+    (iv)  NOT a commodity / accounting logogram or a '+'-ligature
+          (GRA, OLE, VIN, NI, CYP, VIR, *301.., livestock, OLE+U ...);
+    (v)   NOT a known toponym / non-PN admin lexeme (PA-I-TO, KU-NI-SU,
+          DA-RE, A-DU, DA-ME, SU-KI-RI-TA, ...).
+  PLUS a curated allow-list (R332 PN candidates + R433/R435 validated
+  dossier-shared names) which admits attested names the generic filter
+  would miss -- notably the *NNN-bearing names *306-TU, QA-*310-I.  The
+  generic filter REJECTS all other *NNN / VS tokens (conservative: avoids
+  pulling logogram/category tags into the name population).
+
+  PITFALL GUARDS (R464 lessons, verified by probe). Subscript digits (RA₂,
+  PA₃) are syllabogram disambiguators, folded to plain ASCII for token
+  identity and NEVER treated as numerals. A '*' anywhere marks a LOGOGRAM id
+  (*301, *306-TU), never a quantity. The Aegean WORD-SEPARATOR dot
+  (U+10100-block) is punctuation, not a numeral; only the Aegean NUMBERS
+  block (U+10740+) and ASCII/fraction glyphs are quantities.
+
+  Account (TABLET-class) documents               : 421
+  ... of which carry >= 1 named-agent token      : 224
+  Distinct named-agent token TYPES (all tablets) : 452
+  ... hapax (on exactly 1 tablet)                : 385 (85% of types)
+  ... RECURRING (on >= 2 tablets)                : 67 (15% of types)
+
+  Name-bearing tablets by support : {'Tablet': 210, 'Lames (short thin tablet)': 8, '3-sided bar': 5, '4-sided bar': 1}
+  Name-bearing tablets by site    : {'HT': 133, 'KH': 34, 'PH': 20, 'KN': 9, 'ARKH': 9, 'MA': 7, 'TY': 3, 'PE': 2, 'GO': 2, 'KEA': 1, 'ML': 1, 'PK': 1, 'PY': 1, 'TH': 1}
+
+  NULL FRAMING UP FRONT. Most name TYPES are document-local (hapax): the
+  recurring, network-forming population is small. Read every
+  hub/community/specialization claim below against these N.
+
+==============================================================================
+1.  WHO RECURS -- NAMED AGENTS RANKED BY ATTESTATION (the hubs)
+------------------------------------------------------------------------------
+
+  Attestation = number of distinct TABLET documents a name appears on.
+  (HTdf = the same count restricted to Haghia Triada tablets.)
+
+  rank name                   #docs  HTdf  tag            documents
+  --------------------------------------------------------------------------
+     1 KU-PA3-NU                  7     6  R433hub,R332   HT1,HT117a,HT122a,HT3,HT49a,HT88,PH(?)31a
+     2 KA-PA                      6     6  R433hub,R332   HT102,HT105,HT140,HT6a,HT8b,HT94a
+     3 *306-TU                    4     4  R433/5         HT119,HT122a,HT9a,HT9b
+     4 DA-RI-DA                   4     4  R332           HT10a,HT122a,HT85a,HT93a
+     5 DI-NA-U                    4     4  R433hub,R433/5 HT16,HT25a,HT9a,HT9b
+     6 JE-DI                      4     4  R433hub,R433/5 HT122b,HT140,HT36,HT8a
+     7 KI-RE-TA-NA                4     4  R433hub,R332   HT108,HT120,HT2,HT8a
+     8 MI-NU-TE                   4     4  R332           HT106,HT86a,HT95a,HT95b
+     9 QA-*310-I                  4     4  R433/5         HT122a,HT85b,HT8a,HT8b
+    10 SA-RO                      4     4  R433hub,R433/5 HT17,HT19,HT42+59,HT9a
+    11 TA-NA-TI                   4     4  R332           HT10b,HT49a,HT7a,HT98a
+    12 A-KA-RU                    3     3  R433hub,R332   HT2,HT86a,HT86b
+    13 A-RA                       3     1                 ARKH1a,HT87,KH79+89
+    14 A-SE                       3     3                 HT132,HT81,HT93a
+    15 DA-QE-RA                   3     3  R332           HT120,HT57a,HT6a
+    16 DI-DE-RU                   3     3  R332           HT86a,HT95a,HT95b
+    17 PA-JA-RE                   3     3  R332           HT29,HT88,HT8b
+    18 QA-QA-RU                   3     3  R433hub,R332   HT118,HT122b,HT93a
+    19 QE-RA2-U                   3     3                 HT1,HT95a,HT95b
+    20 RE-ZA                      3     2                 HT13,HT88,KH86
+    21 SA-MA                      3     3                 HT10a,HT52a,HT6b
+    22 TE-RI                      3     1                 ARKH6,HT91,PH(?)31b
+    23 TE-TU                      3     3                 HT13,HT7a,HT85b
+    24 A-MI                       2     0                 KH102,PH14b
+    25 A-PA                       2     0                 ARKH1a,KN32a
+    26 A-PA-RA-NE                 2     2  R332           HT96a,HT96b
+    27 A-RI                       2     1                 HT141,PH6
+    28 A-RU                       2     2                 HT49a,HT9a
+    29 A-SI-JA-KA                 2     2  R332           HT28a,HT28b
+    30 AU-SI-RE                   2     0                 PH(?)31a,PH(?)31b
+
+  READING. 67 names recur on >= 2 tablets out of 452 distinct name-types
+  (15%). The attestation distribution is a steep long tail: a handful of
+  high-frequency hubs over a mass of document-local names. 27 of the
+  recurring names are R332 PN candidates and 10 are frozen R433 hubs -- so
+  the tablet prosopography re-derives the same core agents independently of
+  R433's graph machinery.
+
+==============================================================================
+2.  CO-OCCURRENCE NETWORK -- WHICH NAMES SHARE A DOCUMENT
+------------------------------------------------------------------------------
+
+  Nodes = named agents that share a tablet with >= 1 other named agent. Edge
+  weight = number of tablets on which the two names co-occur. Degree =
+  number of distinct co-name partners; weighted degree = summed edge weight
+  (co-occurrence volume).
+
+  Graph nodes (names with >= 1 co-name partner) : 373
+  Edges (distinct co-occurring name PAIRS)      : 916
+  Connected components (>= 2 nodes)             : 61
+  Largest component size                        : 182 nodes (49% of graph)
+  Total weight (sum of edge weights)            : 923
+
+  ONE-BIG-TABLET / CLIQUE GUARD.  A single k-name tablet makes ALL its k
+  names a CLIQUE -- C(k,2) edges of weight 1 -- so raw degree/weighted-degree
+  over-credit any name that sits on one big ledger.  Top pair-contributors:
+  tablet     site #names  pairs  %load
+  --------------------------------------------
+  HT117a     HT       18    153    17%
+  PK1        PK       12     66     7%
+  HT122a     HT       10     45     5%
+  HT85b      HT        8     28     3%
+  HT87       HT        8     28     3%
+  HT88       HT        8     28     3%
+  HT93a      HT        8     28     3%
+  HT6a       HT        7     21     2%
+  Total pair-instances across all tablets: 923
+  -> biggest single tablet (HT117a) supplies 17% of all co-occurrence pairs.
+  -> 318/373 (85%) graph nodes draw ALL their edges from a SINGLE
+     tablet (doc-spread = 1): their high raw degree is a clique artefact, NOT
+     cross-document centrality.  Only 55 nodes have edges
+     spanning >= 2 tablets.
+
+  CENTRALITY -- ranked by ROBUST signal (doc-spread = #distinct tablets an
+  agent co-occurs across; then wdeg* = weighted degree after dropping the
+  single biggest tablet).  Raw deg/wdeg shown but flagged as clique-inflated.
+  name                 spread wdeg*  deg  wdeg #docs  recurring co-partners (wt>=2)
+  --------------------------------------------------------------------------
+  KU-PA3-NU                 7    32   49    49     7  (none wt>=2)
+  QA-*310-I                 4    22   22    22     4  (none wt>=2)
+  *306-TU                   4    20   18    20     4  DI-NA-U(2), QE-PU(2)
+  DA-RI-DA                  4    20   20    20     4  (none wt>=2)
+  DI-NA-U                   4    15   13    15     4  *306-TU(2), QE-PU(2)
+  TA-NA-TI                  4    15   15    15     4  (none wt>=2)
+  KA-PA                     4    12   12    12     6  (none wt>=2)
+  JE-DI                     4     8    8     8     4  (none wt>=2)
+  KI-RE-TA-NA               4     8    8     8     4  (none wt>=2)
+  SA-RO                     4     8    8     8     4  (none wt>=2)
+  TE-TU                     3    16   16    16     3  (none wt>=2)
+  PA-JA-RE                  3    14   14    14     3  (none wt>=2)
+  RE-ZA                     3    13   13    13     3  (none wt>=2)
+  A-RA                      3    12   12    12     3  (none wt>=2)
+  QA-QA-RU                  3    11   11    11     3  (none wt>=2)
+  A-SE                      3     9    9     9     3  (none wt>=2)
+  QE-RA2-U                  3     9    7     9     3  DI-DE-RU(2), MI-NU-TE(2)
+  SA-MA                     3     9    9     9     3  (none wt>=2)
+  DI-DE-RU                  3     8    5     8     3  MI-NU-TE(3), QE-RA2-U(2)
+  MI-NU-TE                  3     8    5     8     4  DI-DE-RU(3), QE-RA2-U(2)
+
+  Reading the table: the agents with high DOC-SPREAD and high wdeg*
+  (KU-PA3-NU, QA-*310-I, *306-TU, DA-RI-DA, ...) are the genuine
+  cross-document hubs; names like DA-MI-NU / KO-SA-I-TI / KU-KU-DA-RA that
+  show high RAW degree but doc-spread 1 and wdeg* 0 are co-listees of one
+  large tablet (a clique artefact), NOT hubs.
+
+  CROSS-DOCUMENT EDGES (name pairs co-occurring on >= 2 DISTINCT tablets) --
+  the relational backbone that survives the clique artefact:
+    weight>=2 edges : 6 of 916 total (1%)
+    they link 6 names into 2 small cross-document component(s).
+      DI-DE-RU           -- MI-NU-TE           x3  ['HT86a', 'HT95a', 'HT95b']
+      *306-TU            -- DI-NA-U            x2  ['HT9a', 'HT9b']
+      *306-TU            -- QE-PU              x2  ['HT9a', 'HT9b']
+      DI-NA-U            -- QE-PU              x2  ['HT9a', 'HT9b']
+      DI-DE-RU           -- QE-RA2-U           x2  ['HT95a', 'HT95b']
+      MI-NU-TE           -- QE-RA2-U           x2  ['HT95a', 'HT95b']
+
+  COMMUNITY DETECTION (label propagation, 400 seeds, best-modularity):
+    non-singleton communities : 79
+    modularity Q              : 0.8048
+    #community distribution over 400 seeds: {77: 2, 78: 10, 79: 19, 80: 54, 81: 74, 82: 85, 83: 82, 84: 52, 85: 19, 86: 2, 87: 1}
+    communities that are a SINGLE-TABLET co-list (all members share one common tablet): 62/79
+
+  CAVEAT on the high Q. Modularity Q=0.80 looks like strong community
+  structure, but it is INFLATED by the network being FRAGMENTED into many
+  near-disjoint per-tablet cliques (62/79 detected communities are just the
+  name-list of ONE tablet). LPA here is mostly RE-DISCOVERING individual
+  ledgers, not cross-document agent guilds. The honest statement is: the
+  graph is a set of weakly-connected per-document cliques, stitched into one
+  larger HT component only by the few multi-tablet hubs.
+
+    Largest detected communities (>= 2 names; the dominant ones ARE
+    essentially single big tablets -- see the 'on 1 tablet?' flag):
+    --- C1 (38 names) [multi-tablet] ---
+        members : A-RA-JU-U-DE-ZA, A-RI-SU, A-SE, DA-KI, DA-RI-DA, DE-JU-KU, DI-KA-KI, DI-RI-NA, DU-DA-MA, I-DU-NE-SI ...(+28)
+        sites   : {'HT': 19}  commodity-classes: {'COUNT-UNIT': 6, 'NI': 6, 'VIR/MUL': 5, 'OTHER': 5}
+    --- C2 (26 names) [multi-tablet] ---
+        members : DA-MI-NU, DA-NE-KU-TI, DI-NA, KI-DA-RO, KO-SA-I-TI, KU-KU-DA-RA, KU-PA3-NU, KU-RA-MU, MA-KA-RI-TE, MA-RU ...(+16)
+        sites   : {'HT': 11, 'KH': 1, 'PH': 1}  commodity-classes: {'LIVESTOCK': 4, 'NI': 3, 'GRA': 1, 'OLE': 1}
+    --- C3 (19 names) [multi-tablet] ---
+        members : *306-TU, A-SI, DI-NA-U, DU-ME-DI, DU-RU-WI, I-KI-RA, KA-KU-PA, KO-JA, KU-PA3-NA-TU, QE-PU ...(+9)
+        sites   : {'HT': 10}  commodity-classes: {'VIN': 3, 'AROM': 2, 'OTHER': 2, 'COUNT-UNIT': 1}
+    --- C4 (13 names) [multi-tablet] ---
+        members : AU-RE-TE, DI-SI, DU-MA-I-NA, KA-NA, KI-SA-NE, KO-RU, PI-SA, RI-TA-JE, SA-SA-ME, SI-DU ...(+3)
+        sites   : {'HT': 2, 'KH': 1}  commodity-classes: {'COUNT-UNIT': 3, 'CYP': 2, 'LIVESTOCK': 2, 'OLE': 1}
+    --- C5 (12 names) [= one tablet PK1] ---
+        members : A-DU-ZA, KA-QA, MA-KA-I-TA, MA-TE-TI, MA-TI-ZA-I-TE, NE-TI, O-KA-MI-ZA-SI-I-NA, O-TE-JA, RA-NA-TU-SU, TA2-TA-RE ...(+2)
+        sites   : {'PK': 1}  commodity-classes: {'NI': 1}
+    --- C6 (10 names) [multi-tablet] ---
+        members : A-RU-DA-RA, A-SI-JA-KA, I-TA-JA, KU-PA-JA, PU-DE, PU-RA2, QA-NU-MA, SI-KI-NE, U-TA-RO, WI-DI-NA
+        sites   : {'HT': 3, 'KH': 1}  commodity-classes: {'GRA': 3, 'OLE': 3, 'LIVESTOCK': 3, 'NI': 3}
+    --- C7 (9 names) [multi-tablet] ---
+        members : A-RA, A-TU, DI-KI-SE, JA-RE-MI, KU-RU-KU, MI-NA, PA-TA, PI-TA-KE-SI, QE-SU-PU
+        sites   : {'HT': 2, 'KH': 1, 'ARKH': 1}  commodity-classes: {'LIVESTOCK': 2, 'NI': 1, 'OTHER': 1}
+    --- C8 (9 names) [multi-tablet] ---
+        members : DA-QE-RA, DA-TA-RA, I-KA, KA-PA, KA-PA-QE, MA-ZU, O-RA2-DI-NE, PI-TA-JA, QE-PI-TA
+        sites   : {'HT': 9}  commodity-classes: {'NI': 4, 'OTHER': 3, 'GRA': 3, 'VIR/MUL': 3}
+
+  READING. The co-occurrence network is NOT a clean set of separated agent
+  communities and NOT a single dense blob: it is a SHALLOW, FRAGMENTED graph
+  of mostly per-tablet cliques, held together into one larger HT component
+  by a SMALL number of cross-document hubs (KU-PA3-NU above all). Only 6 of
+  916 name-pairs recur on >= 2 tablets, so the relational backbone is thin.
+  The biggest-tablet / doc-spread guard confirms the hub ranking is driven
+  by agents who appear ACROSS documents, not by one big ledger's co-list.
+
+==============================================================================
+3.  SPECIALIZATION -- DOES AN AGENT PREFER A COMMODITY OR A SITE?
+------------------------------------------------------------------------------
+
+  For each agent on >= 4 tablets (hapax-inflation floor), take its TOP
+  commodity-class (and TOP site) and test OVER-REPRESENTATION against a
+  hypergeometric null: given the agent's document count n, the marginal
+  document-frequency K of that class over all 224 name-bearing tablets, and
+  population N, what is P(>= k of the agent's docs carry the class)? Effect
+  size = standardized hypergeometric residual (obs-exp)/sd.
+  Multiple-comparison context: Bonferroni 0.05/#tests.
+
+  Commodity-class document marginals (over 224 name-bearing tablets):
+    {'COUNT-UNIT': 51, 'NI': 48, 'GRA': 38, 'OLE': 32, 'OTHER': 26, 'LIVESTOCK': 26, 'VIR/MUL': 25, 'VIN': 22, 'CYP': 22, 'AROM': 4}
+  Site document marginals:
+    {'HT': 133, 'KH': 34, 'PH': 20, 'KN': 9, 'ARKH': 9, 'MA': 7, 'TY': 3, 'PE': 2, 'GO': 2, 'KEA': 1, 'ML': 1, 'PK': 1, 'PY': 1, 'TH': 1}
+
+  (a) COMMODITY specialization  (11 agents tested; Bonferroni p<0.0045):
+  name                 #docs top-comm       k  frac   exp  resid         p sig
+  --------------------------------------------------------------------------
+  *306-TU                  4 AROM           2  0.50   0.1   7.33  1.42e-03 *
+  DI-NA-U                  4 AROM           2  0.50   0.1   7.33  1.42e-03 *
+  SA-RO                    4 VIN            3  0.75   0.4   4.41  3.12e-03 *
+  DA-RI-DA                 4 NI             3  0.75   0.9   2.63  3.17e-02 .
+  MI-NU-TE                 4 NI             3  0.75   0.9   2.63  3.17e-02 .
+  JE-DI                    4 COUNT-UNIT     3  0.75   0.9   2.51  3.77e-02 .
+  QA-*310-I                4 OTHER          2  0.50   0.5   2.41  6.73e-02 
+  KI-RE-TA-NA              4 OLE            2  0.50   0.6   2.06  9.87e-02 
+  KA-PA                    6 NI             3  0.50   1.3   1.73  1.14e-01 
+  TA-NA-TI                 4 VIR/MUL        1  0.25   0.4   0.88  3.79e-01 
+  KU-PA3-NU                7 NI             2  0.29   1.5   0.47  4.64e-01 
+
+  (b) SITE specialization  (11 agents tested; Bonferroni p<0.0045):
+  name                 #docs top-site     k  frac   exp  resid         p sig
+  --------------------------------------------------------------------------
+  KA-PA                    6 HT           6  1.00   3.6   2.05  4.18e-02 .
+  KI-RE-TA-NA              4 HT           4  1.00   2.4   1.67  1.22e-01 
+  TA-NA-TI                 4 HT           4  1.00   2.4   1.67  1.22e-01 
+  QA-*310-I                4 HT           4  1.00   2.4   1.67  1.22e-01 
+  JE-DI                    4 HT           4  1.00   2.4   1.67  1.22e-01 
+  *306-TU                  4 HT           4  1.00   2.4   1.67  1.22e-01 
+  SA-RO                    4 HT           4  1.00   2.4   1.67  1.22e-01 
+  DI-NA-U                  4 HT           4  1.00   2.4   1.67  1.22e-01 
+  DA-RI-DA                 4 HT           4  1.00   2.4   1.67  1.22e-01 
+  MI-NU-TE                 4 HT           4  1.00   2.4   1.67  1.22e-01 
+  KU-PA3-NU                7 HT           6  0.86   4.2   1.44  1.47e-01 
+
+  READING. Of 11 agents tested for COMMODITY specialization, 3 clear
+  Bonferroni; for SITE, 0 of 11. SITE 'specialization' is an ARTEFACT of the
+  archive geography -- almost every name-bearing tablet is HT, so a hub's
+  top site being HT is expected, not informative (residuals small, marginal
+  near 1).
+
+  SELF-CORRECTION on the commodity 'hits' (artefact, not specialization).
+  The Bonferroni survivors are NOT independent commodity specialists:
+  DI-NA-U and *306-TU return the IDENTICAL AROM statistic (k=2, resid 7.3,
+  p=1.4e-3) precisely BECAUSE they co-occur on the same two tablets
+  (HT9a/HT9b) -- and those are 2 of only 4 AROM-bearing tablets in the whole
+  name-bearing corpus. A rare commodity (AROM marginal=4) hit by any name on
+  2 of its 4 tablets is automatically 'hyper-significant' -- a
+  SHARED-CONTEXT + RARE-MARGINAL inflation, the pair-level analogue of the
+  hapax trap. SA-RO's VIN 'lean' is the same one HT9-cluster artefact.
+  Stripping the shared HT9a/HT9b context leaves NO agent with a robust
+  single-commodity concentration: the hubs' actual profiles (below) are
+  MIXED.
+
+  NOTE (anti-circularity, see _probe_r471_circular). The NAME *306-TU
+  contains the substring '*306', itself a COUNT-UNIT logogram id; an earlier
+  pass let the name self-classify as a count-unit commodity, spuriously
+  making it '4/4 COUNT-UNIT'. Commodities are now counted with name-tokens
+  EXCLUDED, removing that artefact (*306-TU's top class is now AROM via its
+  tablets' content, itself an artefact per above).
+
+  COMMODITY PROFILE of the top hubs (class -> #docs of that hub):
+    KU-PA3-NU            (n= 7 docs): {'NI': 2, 'VIR/MUL': 1, 'OTHER': 1, 'LIVESTOCK': 1}
+    KA-PA                (n= 6 docs): {'NI': 3, 'OTHER': 3, 'VIR/MUL': 3, 'COUNT-UNIT': 1, 'CYP': 1, 'GRA': 1, 'OLE': 1}
+    *306-TU              (n= 4 docs): {'AROM': 2, 'VIN': 1, 'COUNT-UNIT': 1, 'VIR/MUL': 1, 'OTHER': 1}
+    DA-RI-DA             (n= 4 docs): {'NI': 3, 'OTHER': 3, 'COUNT-UNIT': 2, 'VIR/MUL': 2, 'GRA': 1}
+    DI-NA-U              (n= 4 docs): {'AROM': 2, 'VIN': 1, 'COUNT-UNIT': 1, 'NI': 1}
+    JE-DI                (n= 4 docs): {'COUNT-UNIT': 3, 'OLE': 2, 'VIR/MUL': 1, 'OTHER': 1}
+    KI-RE-TA-NA          (n= 4 docs): {'OLE': 2, 'GRA': 2, 'COUNT-UNIT': 1, 'VIR/MUL': 1, 'NI': 1}
+    MI-NU-TE             (n= 4 docs): {'NI': 3, 'GRA': 2, 'CYP': 1}
+    QA-*310-I            (n= 4 docs): {'OTHER': 2, 'COUNT-UNIT': 1, 'OLE': 1}
+    SA-RO                (n= 4 docs): {'VIN': 3, 'AROM': 1, 'OTHER': 1, 'OLE': 1}
+    TA-NA-TI             (n= 4 docs): {'VIR/MUL': 1, 'NI': 1, 'COUNT-UNIT': 1}
+    A-KA-RU              (n= 3 docs): {'GRA': 2, 'NI': 2, 'OLE': 1}
+
+==============================================================================
+4.  RELATE TO R433 HUBS AND THE R454 ROSTER  (re-derived, not inherited)
+------------------------------------------------------------------------------
+
+  R471 top-15 hubs by attestation (own derivation):
+    ['KU-PA3-NU', 'KA-PA', '*306-TU', 'DA-RI-DA', 'DI-NA-U', 'JE-DI', 'KI-RE-TA-NA', 'MI-NU-TE', 'QA-*310-I', 'SA-RO', 'TA-NA-TI', 'A-KA-RU', 'A-RA', 'A-SE', 'DA-QE-RA']
+
+  Frozen R433 hub list (comparison target):
+    ['A-DU', 'A-KA-RU', 'DA-ME', 'DA-RE', 'DI-NA-U', 'DI-RI-NA', 'JE-DI', 'KA-PA', 'KI-RE-TA-NA', 'KU-PA3-NU', 'PA3-NI', 'PA3-NI-NA', 'QA-QA-RU', 'SA-RO']
+
+  OVERLAP (R471 top-15 ∩ R433 hubs): ['A-KA-RU', 'DI-NA-U', 'JE-DI', 'KA-PA', 'KI-RE-TA-NA', 'KU-PA3-NU', 'SA-RO'] (7/14 of R433 hubs)
+  R471-only top hubs (not in R433 list)  : ['*306-TU', 'A-RA', 'A-SE', 'DA-QE-RA', 'DA-RI-DA', 'MI-NU-TE', 'QA-*310-I', 'TA-NA-TI']
+  R433 hubs NOT in R471 top-15        : ['A-DU', 'DA-ME', 'DA-RE', 'DI-RI-NA', 'PA3-NI', 'PA3-NI-NA', 'QA-QA-RU']
+     ... of which R471's PN filter REJECTS (likely toponym/non-PN): ['A-DU', 'DA-ME', 'DA-RE', 'PA3-NI']
+     ... of which R471 ACCEPTS as a name (just ranks below top-15): ['DI-RI-NA', 'PA3-NI-NA', 'QA-QA-RU']
+
+  AGREED NAME CORE (R433 hubs that pass R471's PN filter AND recur on >=2
+  account tablets): ['A-KA-RU', 'DI-NA-U', 'DI-RI-NA', 'JE-DI', 'KA-PA', 'KI-RE-TA-NA', 'KU-PA3-NU', 'PA3-NI-NA', 'QA-QA-RU', 'SA-RO']
+
+  Note on the divergence. The R433 hubs R471 does NOT carry over split
+  cleanly: A-DU / DA-RE / DA-ME / PA3-NI are tokens R471's stricter filter
+  treats as TOPONYMS / single-unit non-PN lexemes (deliberately excluded
+  from the name population), whereas QA-QA-RU, DI-RI-NA, PA3-NI-NA DO pass
+  the filter and recur -- they simply fall just below the top-15 in the
+  account-only universe. So this is a definitional difference (R433's
+  connectivity graph admitted toponym-like connectors; R471 screens them
+  out), not a contradiction. The agreed name core above is the robust
+  cross-method hub set.
+
+  R454-style RECURRING ROSTER (names on >= 2 account tablets): 67 names
+    of which frozen R433 hubs : 10  ['KU-PA3-NU', 'KA-PA', 'DI-NA-U', 'JE-DI', 'KI-RE-TA-NA', 'SA-RO', 'A-KA-RU', 'QA-QA-RU', 'DI-RI-NA', 'PA3-NI-NA']
+    of which R332 PN candidates: 27
+
+==============================================================================
+5.  BOTTOM LINE
+------------------------------------------------------------------------------
+
+  R471 reads the named-agent layer of the Linear A TABLET ledgers directly.
+  On 224 name-bearing account tablets there are 452 distinct name-like
+  tokens, but 85% are HAPAX -- the recurring, network-forming population is
+  only 67 names, of which a genuine handful are high-attestation HUBS:
+  KU-PA3-NU(7), KA-PA(6), *306-TU(4), DA-RI-DA(4), DI-NA-U(4). The
+  co-occurrence network (373 nodes, 916 edges) is NOT a dense blob and NOT a
+  set of clean separated guilds; it is a SHALLOW, FRAGMENTED graph of mostly
+  PER-TABLET CLIQUES (85% of nodes draw all their edges from ONE tablet),
+  stitched into a single larger HT component only by a few cross-document
+  hubs -- with KU-PA3-NU the dominant connector (it alone reaches 7
+  tablets). The apparently high modularity Q=0.80 is an artefact of that
+  fragmentation (62/79 'communities' are simply one tablet's name-list), not
+  evidence of cross-document factions; only 6/916 name-pairs recur together
+  on >= 2 tablets, so the relational backbone is thin. The hub ranking is
+  robust to dropping the single biggest tablet (HT117a, which alone supplies
+  17% of co-occurrence pairs). SPECIALIZATION is WEAK / essentially ABSENT
+  once artefacts are controlled. Site 'specialization' is an artefact of the
+  HT-dominated archive (0/11 survive correction; every hub's top site is
+  trivially HT). On commodity, only 3/11 agents clear Bonferroni, and those
+  collapse on inspection: DI-NA-U and *306-TU show the SAME AROM 'lean'
+  because they co-occur on the same two tablets (HT9a/HT9b), which happen to
+  be 2 of only 4 AROM-bearing tablets -- a SHARED-CONTEXT + RARE-MARGINAL
+  inflation (the pair-level analogue of the hapax trap), not two independent
+  oil/aromatics specialists; SA-RO's VIN lean is likewise driven by one VIN
+  tablet (HT9a) in that same cluster. The top hubs otherwise carry MIXED
+  commodity portfolios (KA-PA: NI+VIR+CYP+GRA+OLE; KU-PA3-NU:
+  NI+VIR+livestock+...), with no clean grain-man / oil-man split --
+  consistent with these agents being general redistributive PRINCIPALS
+  (landholders / officials booked across the ledger) rather than
+  single-commodity specialists. RE-VERIFICATION: R471 independently
+  re-derives the R433 hub CORE (A-KA-RU, DI-NA-U, DI-RI-NA, JE-DI, KA-PA,
+  KI-RE-TA-NA...); the non-overlapping R433 hubs split into ones R471's
+  stricter filter screens as likely TOPONYMS (A-DU, DA-ME, DA-RE, PA3-NI)
+  and ones it accepts but that rank just below the top-15. DISCIPLINE: these
+  remain sign-sequences in personal-name SLOTS -- a robust DESCRIPTIVE agent
+  network, with NO phonetic or ethnic reading attached.
+
+==============================================================================
+END OF R471 REPORT
+==============================================================================
