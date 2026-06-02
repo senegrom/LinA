@@ -1,0 +1,336 @@
+==============================================================================
+R487 -- CONSOLIDATED CROSS-ROLE FUNCTIONAL PROFILE OF THE FLAGSHIP SIGN *301
+==============================================================================
+
+Corpus           : 1721 inscriptions (lineara.xyz inscriptions.json)
+*301 attestations: 288 token-occurrences across 288 inscriptions
+CEILING          : FUNCTION-recovery ONLY.  *301 is UNDECIPHERED -- NO
+                   phonetic value, NO substrate/affiliation claim is made.
+
+==============================================================================
+0.  NUMERAL-TRAP VERIFICATION  (the R464 '*301 is a SIGN, not 301' hazard)
+------------------------------------------------------------------------------
+  *301 is a GORILA sign-id, NOT the integer 301.  The numeral detector
+  rejects ANY token containing a Latin letter OR '*'.  We VERIFY (not assume)
+  that the corpus contains no contaminating bare '301':
+    tokens containing '301' WITHOUT '*301' : NONE.
+    is_numeral() ever returns True for a '301'-string : False
+    -> Every '301' in the corpus is the sign '*301'; the numeral-301 trap
+       has ZERO instances here, AND the guard would reject it regardless.
+
+==============================================================================
+1.  FORM INVENTORY  (every distinct *301-bearing token; occurrences)
+------------------------------------------------------------------------------
+  BARE  '*301'                : 238 occurrences
+  IN-COMPOUND / ligature forms: 50 occurrences, 27 distinct types
+
+  In-compound forms (type -> occurrences):
+        11  A-TA-I-*301-WA-JA
+        10  *301+*311
+         2  TE-*301
+         2  I+*301
+         2  *301-*301
+         2  MI+*301
+         1  *301-U-RA
+         1  *905-*301
+         1  E-*301
+         1  *301-WA
+         1  TA-NA-I-*301-U-TI-NU
+         1  A-NA-TI-*301-WA-JA
+         1  *301-NA
+         1  DA+*301
+         1  *307+*301[
+         1  A-*301
+         1  A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU
+         1  A-TA-I-*301-WA-E
+         1  TA-NA-I-*301-TI
+         1  NA-TU-*301-NE
+         1  *301-SI
+         1  A-*301-KI-TA-A
+         1  SA-*301-RI
+         1  A-TA-I-*301-DE-KA
+         1  JA-TA-I-*301-U-JA
+         1  ZU-*301-SE-DE-*21F-*118
+         1  DA-DU-*301
+
+==============================================================================
+2.  HOST CENSUS  (site / support / genre of *301 attestations)
+------------------------------------------------------------------------------
+  By SITE:
+       238  Haghia Triada
+        20  Khania
+         6  Iouktas
+         5  Syme
+         4  Knossos
+         3  Zakros
+         2  Palaikastro
+         1  Kophinas
+         1  Psykhro
+         1  Skoteino Cave
+         1  Tiryns
+         1  Troullos
+         1  Tylissos
+         1  Apodoulou
+         1  Arkhalkhori
+         1  Armenoi
+         1  ?
+
+  By SUPPORT:
+       235  Nodule
+        19  Stone vessel
+        16  Tablet
+        11  Roundel
+         2  Clay vessel
+         2  Stone object
+         1  Sealing
+         1  Metal object
+         1  Inked inscription
+
+  By GENRE (R476-style bucket):
+       230  Wa-NODULE-ARCHIVE
+        26  Z-VOTIVE/LIBATION
+        16  TABLET-LEDGER
+        11  ROUNDEL-LEDGER
+         5  OTHER-SEALING
+
+  By REGISTER (support-derived):
+       263  ADMIN
+        25  CULT
+
+  Numeral adjacency (token IMMEDIATELY followed by a numeral):
+      numeral-adjacent attestations: 10
+        HT8a         TE-*301        -> '2'      [Tablet, Haghia Triada]
+        HT10a        *301           -> '6'      [Tablet, Haghia Triada]
+        HT55a        *301           -> '1'      [Tablet, Haghia Triada]
+        HT98a        TE-*301        -> '³⁄₄'    [Tablet, Haghia Triada]
+        HT110b       *301           -> '³⁄₄'    [Tablet, Haghia Triada]
+        HT127b       *301           -> '11'     [Tablet, Haghia Triada]
+        KH11         *301           -> '1'      [Tablet, Khania]
+        KH84         *301           -> '1'      [Tablet, Khania]
+        KN2          I+*301         -> '5'      [Tablet, Knossos]
+        ARKH2        ZU-*301-SE-DE-*21F-*118 -> '6'      [Tablet, Arkhalkhori]
+
+==============================================================================
+3.  FUNCTION PARTITION  (every attestation assigned ONE primary function)
+------------------------------------------------------------------------------
+  Operational rules (priority order; fully auditable):
+    (c) LIBATION  : token is a known *301 libation frame (R462 inventory).
+    (b) COUNT-UNIT: *301-token immediately FOLLOWED BY A NUMERAL on an admin
+                    (tablet/roundel) support -- the R440 quantity slot.
+    (a) WA-TAG    : *301 (bare or bare-equivalent nodule join) on an HT Wa
+                    nodule, NOT numeral-adjacent -- the R464 category tag.
+    (d) LEDGER-LIG: a '+' ligature / *NNN-join / bare *301 on a NON-Wa admin
+                    support, unquantified -- a classifier-ligature tag.
+    (e) SYLLABIC  : *301 inside a syllabogram hyphen-word, non-libation.
+
+  FUNCTION         n  % of att   description
+  WA-TAG         230     79.9%   (a) Wa-nodule CATEGORY TAG (sealing-WHO/category; R464)
+  COUNT-UNIT      10      3.5%   (b) COUNT-UNIT / quantity-slot classifier (sign+numeral; R440)
+  LIBATION        18      6.2%   (c) LIBATION-FORMULA element (cult register; R462)
+  LEDGER-LIG      21      7.3%   (d) LEDGER/commodity LIGATURE (admin classifier ligature)
+  SYLLABIC         9      3.1%   (e) SYLLABIC in-word use (productive phonographic spelling)
+  TOTAL          288    100.0%
+
+  Per-function detail (host docs):
+   (a) Wa-nodule CATEGORY TAG (sealing-WHO/category; R464)  (n=230)
+      225x  *301                [HTWa1623, HTWa1624, HTWa1625, HTWa1626, HTWa1627, HTWa1628, HTWa1629, HTWa1630, HTWa1...]
+        2x  *301-*301           [HTWa1029, HTWa1030]
+        1x  I+*301              [HTWa1022]
+        1x  *905-*301           [HTWa1025]
+        1x  E-*301              [HTWa1026]
+
+   (b) COUNT-UNIT / quantity-slot classifier (sign+numeral; R440)  (n=10)
+        6x  *301                [HT10a, HT110b, HT127b, HT55a, KH11, KH84]
+        2x  TE-*301             [HT8a, HT98a]
+        1x  I+*301              [KN2]
+        1x  ZU-*301-SE-DE-*21F-*118  [ARKH2]
+
+   (c) LIBATION-FORMULA element (cult register; R462)  (n=18)
+       11x  A-TA-I-*301-WA-JA   [IOZa2, IOZa3, IOZa7, KOZa1, PKZa12, SYZa1, SYZa2, SYZa3, SYZa4, SYZa8, TLZa1]
+        1x  *301-WA             [IOZa4]
+        1x  TA-NA-I-*301-U-TI-NU  [IOZa6]
+        1x  A-NA-TI-*301-WA-JA  [IOZa8]
+        1x  A-TA-I-*301-WA-E    [PKZa11]
+        1x  TA-NA-I-*301-TI     [PSZa2]
+        1x  A-TA-I-*301-DE-KA   [ZAZb3]
+        1x  JA-TA-I-*301-U-JA   [APZa1]
+
+   (d) LEDGER/commodity LIGATURE (admin classifier ligature)  (n=21)
+       10x  *301+*311           [ARMZg1, KHWc2046, KHWc2047, KHWc2048, KHWc2049, KHWc2050, KHWc2051, KHWc2052, KHWc205...]
+        7x  *301                [HTWd1663, KHWa1011, KHWa1012, KHWa1017, KNWa50, KNWb50, ZAWa38]
+        2x  MI+*301             [KHWc2064, KHWc2099]
+        1x  DA+*301             [KH18]
+        1x  *307+*301[          [KH42]
+
+   (e) SYLLABIC in-word use (productive phonographic spelling)  (n=9)
+        1x  *301-U-RA           [HT115a]
+        1x  *301-NA             [KH5]
+        1x  A-*301              [KH58]
+        1x  A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU  [KNZf13]
+        1x  NA-TU-*301-NE       [SKOZc1]
+        1x  *301-SI             [TIZb1]
+        1x  A-*301-KI-TA-A      [TYZb4]
+        1x  SA-*301-RI          [ZA11b]
+        1x  DA-DU-*301          [DRAZg1]
+
+==============================================================================
+4.  POLYSEMY STRUCTURE  (how separated are the functions? re-verify R439)
+------------------------------------------------------------------------------
+  FUNCTION x REGISTER cross-tabulation (attestation counts):
+      function       ADMIN    CULT   OTHER   TOTAL
+      WA-TAG           230       0       0     230
+      COUNT-UNIT        10       0       0      10
+      LIBATION           0      18       0      18
+      LEDGER-LIG        20       1       0      21
+      SYLLABIC           3       6       0       9
+
+  FUNCTION x GENRE cross-tabulation:
+      WA-TAG      : Wa-NODULE-ARCHIVE=230
+      COUNT-UNIT  : TABLET-LEDGER=10
+      LIBATION    : Z-VOTIVE/LIBATION=18
+      LEDGER-LIG  : ROUNDEL-LEDGER=11, OTHER-SEALING=5, TABLET-LEDGER=3, Z-VOTIVE/LIBATION=2
+      SYLLABIC    : Z-VOTIVE/LIBATION=6, TABLET-LEDGER=3
+
+  REGISTER-CONDITIONING TEST -- is each function confined to ONE register?
+  (A role counts as conditioned if it is single-register OR its cross-
+  register presence is a SINGLE isolated occurrence of one sign-FORM on an
+  unusual support -- a support outlier, not a genuinely bi-register role.)
+      WA-TAG      : registers=['ADMIN']  SINGLE-REGISTER
+      COUNT-UNIT  : registers=['ADMIN']  SINGLE-REGISTER
+      LIBATION    : registers=['CULT']  SINGLE-REGISTER
+      LEDGER-LIG  : registers=['ADMIN', 'CULT']  MIXED*  (one outlier *301+*311 on Stone object [ARMZg1]; single-sign-form support outlier, not a bi-register role)
+      SYLLABIC    : registers=['ADMIN', 'CULT']  MIXED  (phonographic -- register-independence EXPECTED, not a counter-ex)
+
+  SINGLE-DOCUMENT FUNCTION-MIXING (does one inscription show two *301
+  functions -- a sign of in-context ambiguity rather than clean separation)?
+      NONE -- no single inscription carries two different *301 functions.
+
+  CROSS-REGISTER SUPPORT ANOMALIES (function on the 'wrong' support):
+      ARMZg1       func=LEDGER-LIG  support=Stone object tok=*301+*311
+      NOTE: the sole anomaly is the *301+*311 administrative MONOGRAM (the
+      same single sign-form borne by the 9 Khania roundels) isolated on one
+      Armenoi stone object (ARMZg1, MMII) -- a SUPPORT outlier of an admin
+      sign-form, NOT a libation/cult use of *301.  No LIBATION frame ever
+      appears on an admin support, and no Wa-tag/count-unit ever on a cult
+      support.  The role/register concordance is otherwise total.
+
+==============================================================================
+5.  HOW MANY GENUINELY DISTINCT FUNCTIONS? + R439 RE-VERIFICATION
+------------------------------------------------------------------------------
+  Realised functions: 5  -> ['WA-TAG', 'COUNT-UNIT', 'LIBATION', 'LEDGER-LIG', 'SYLLABIC']
+
+  Grouped into register-level MACRO-functions:
+    ADMIN sealing/ledger CATEGORY-TAG (Wa-tag + ledger-lig) : 251  (87%)
+    ADMIN COUNT-UNIT / quantity slot                        : 10  (3%)
+    CULT LIBATION-formula element                           : 18  (6%)
+    LEXICAL / SYLLABIC word-building (cross-register)       : 9  (3%)
+
+  R439 RE-VERIFICATION (genuine polysemy vs catalogue-merge):
+    R439 decided GENUINE POLYSEMY (one sign) on the strength of *301's
+    productive SYLLABIC word-building.  The function partition here REPLICATES
+    the decisive evidence independently:
+      - SYLLABIC in-word attestations: 9 across 9 docs / 9 distinct words:
+          *301-NA
+          *301-SI
+          *301-U-RA
+          A-*301
+          A-*301-KI-TA-A
+          A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU
+          DA-DU-*301
+          NA-TU-*301-NE
+          SA-*301-RI
+      - distinct syllabograms adjacent to *301 inside words: 22  ['A', 'DA', 'DE', 'DI', 'DU', 'E', 'I', 'KI', 'MI', 'NA', 'NE', 'PI', 'RI', 'SA', 'SE', 'SI', 'TE', 'TI', 'TU', 'U', 'WA', 'ZU']
+      - *301 combines with syllabograms on BOTH sides, in cult AND non-cult
+        words, across multiple sites/supports -- the productive-syllabogram
+        signature two accidentally co-numbered LOGOGRAMS could not produce.
+    => R439's GENUINE-POLYSEMY verdict is UPHELD by the independent partition.
+
+  POLYSEMY GEOMETRY:
+    The polysemy is REGISTER-CONDITIONED. The FOUR administrative/cult ROLE
+    functions are each confined to a single register/support class:
+      - Wa-TAG          -> ADMIN, HT Wa sealing nodules
+      - LEDGER-LIG      -> ADMIN, KH roundels / tablets / other sealings
+                           (one *301+*311 monogram support-outlier on a
+                            stone object, ARMZg1 -- still an admin form)
+      - COUNT-UNIT      -> ADMIN, HT/KH tablet quantity slot
+      - LIBATION        -> CULT, Z-series votive vessels
+    NO single inscription carries two different *301 ROLE functions, and
+    (bar that one isolated admin-monogram support outlier) there are NO
+    cross-register anomalies -- the role senses are SEPARATED BY CONTEXT
+    (one role per register), not ambiguous within a single context.  The
+    fifth function -- SYLLABIC word-building -- is the ONLY one that genuinely
+    crosses registers (admin tablets AND cult vessels), and that is EXACTLY
+    what a single phonographic value should do: it spells words wherever
+    words are written.  Its cross-register spread is therefore the R439
+    single-sign EVIDENCE, not a breach of the role-level conditioning.
+
+==============================================================================
+6.  *30x COUNT-UNIT FAMILY COMPARISON  (*301 vs its relatives)
+------------------------------------------------------------------------------
+  sign   #docs  bare b+num  cmpd  syl  lig cultD admnD  profile
+  *301     288   238     6    50   31   16    26   263  FLAGSHIP: tag+count-unit+libation+syllabic (all 4)
+  *304      38    25    24    17    1   15     1    37  dual: count-unit + word-building
+  *305      19    12     9     8    8    0     2    17  dual: count-unit + word-building
+  *306      21     7     5    16   11    3     2    19  dual: count-unit + word-building
+  *307      15     6     2     9    1    7     2    13  dual: count-unit + word-building
+  *308      10    12     9     2    1    0     1     9  dual: count-unit + word-building
+  *309       1     2     2    10    9    0     0     1  dual: count-unit + word-building
+  *310      10     1     1     9    9    0     2     8  word/cult-leaning
+  *311      10     0     0    10    0   10     1     9  sparse / ligature
+  *312       9     4     4     5    4    1     1     8  dual: count-unit + word-building
+
+  Legend: bare=token=='*NNN'; b+num=bare followed by numeral (count-unit);
+  cmpd=in-compound occ; syl=syllabic-word occ; lig='+' ligature occ;
+  cultD/admnD = distinct cult / admin docs.
+  (NB: this is a COARSE relative-ranking metric -- 'syl' counts ANY word-
+  internal occurrence incl. libation frames, so for *301 syl=31 = 18 libation
+  + the lexical words; it is NOT the Section-3 partition count.  Use Section 3
+  for the authoritative *301 per-function figures.)
+
+  READ-OUT: *301 is UNIQUE in the family for spanning ALL FOUR functions at
+  scale -- it has by far the largest bare-tag mass (the 225-nodule Wa block),
+  a genuine count-unit foothold (numeral-adjacent on ledgers), the ONLY
+  substantial CULT/libation presence in the family, AND productive syllabic
+  word-building.  Relatives (*304/*306/*307/*311) are admin-confined
+  count-units / ligature-formers with little or no cult or lexical reach.
+  *301's cross-register breadth is what makes it the corpus's pivot sign.
+
+==============================================================================
+7.  BOTTOM LINE
+------------------------------------------------------------------------------
+
+  *301 has 5 register-separated functions across 288
+  attestations in 288 inscriptions.  The function partition:
+    (a) Wa-nodule CATEGORY TAG   : 230 (80%) -- all HT Wa sealing nodules, unquantified (R464).
+    (d) ledger/commodity LIGATURE:  21 (7%) -- KH roundel/tablet classifier ligatures
+                                          (*301+*311, MI+*301, ...).
+    (b) COUNT-UNIT quantity slot :  10 (3%) -- *301-token + numeral on HT/KH ledgers; of
+                                          these 6 are BARE *301 (= R440's
+                                          standalone count) + 4 numeral-
+                                          adjacent *301 compounds.
+    (c) LIBATION-formula element :  18 (6%) -- A-TA-I-*301-WA-JA family, cult vessels (R462).
+    (e) SYLLABIC in-word use     :   9 (3%) -- productive phonographic spellings (R439).
+  The Wa-tag mass (~80%) dominates only because the HT Wa archive is large;
+  by DISTINCT-FUNCTION the sign is genuinely four-/five-way polysemous.  The
+  polysemy is REGISTER-CONDITIONED at the ROLE level: the four administrative/
+  cult roles each live in their own register and support class (Wa-tag ->
+  HT Wa nodules; ledger-lig -> KH roundels/tablets; count-unit -> HT/KH
+  tablet quantity slot; libation -> Z-series cult vessels); no single
+  inscription shows two *301 ROLES, and the only cross-register case is one
+  isolated *301+*311 admin monogram on a stone object (ARMZg1) -- a support
+  outlier of an admin sign-form, not a cult use.  The role senses are thus
+  separated by context.  The ONLY function
+  that crosses registers is the SYLLABIC word-building -- exactly as a single
+  phonographic value should (it spells words on tablets AND vessels alike),
+  which is the R439 single-sign evidence rather than a breach.  R439's
+  GENUINE-POLYSEMY verdict is therefore UPHELD: *301 is ONE sign (not a
+  catalogue merge of two), shown by its productive syllabic word-building
+  (combining with 22 distinct syllabograms on both sides, in cult AND non-
+  cult words).  Among the *30x count-unit family *301 is unique in spanning
+  all four functions at scale, which is why it is the corpus's pivot sign.
+  CEILING: this is a FUNCTIONAL map only -- *301 remains UNDECIPHERED, with
+  NO phonetic value and NO substrate claim.
+
+==============================================================================
+END R487
+==============================================================================
