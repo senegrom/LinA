@@ -1,0 +1,403 @@
+==============================================================================
+R503 -- PROPOSE-AND-FALSIFY: MEANING/FUNCTION HYPOTHESES FOR THE RESIDUAL
+        OPAQUE RECURRING WORDS, TESTED AGAINST A FREQUENCY-MATCHED NULL
+==============================================================================
+
+  R483 re-derived the residual TIER-3 opaque recurring words and named the
+  OBSTACLE blocking each. R503 takes the SAME set one disciplined step
+  further: for each word it (1) PROPOSES the single best-supported candidate
+  FUNCTION (a class label, never a phonetic reading) from its corpus
+  distribution + co-text + R478 entry-slot + R476 genre + register; (2)
+  DERIVES a falsifiable PREDICTION; (3) TESTS it against a WITHIN-CORPUS NULL
+  -- does the word match the proposed class BETTER than a random multi-sign
+  word of the SAME document-frequency? -- and (4) returns a VERDICT: SUPPORTED
+  (beats null, p<0.05, effect size stated) / REJECTED (no better than the
+  null) / UNDETERMINED (too few docs, or signal too weak to separate from the
+  baseline).
+
+  STRONG PRIOR (R483/R350/R441): these words RESIST classification; we EXPECT
+  mostly UNDETERMINED/REJECTED, and that honest null is the deliverable.
+  FIREWALL: a SUPPORTED class is a TESTED FUNCTION hypothesis, never an
+  established reading -- the ceiling is function-recovery. NO
+  phonetic/etymological claim is made, and NOTHING here touches the ~16%
+  substrate-affiliation posterior. The R464 numeral guard (subscripts in
+  PA3/RA2 and *NNN-ids are NOT numerals) is applied via R478.is_numeral. N =
+  DISTINCT DOCUMENTS.
+
+Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json  (1721 dict records)
+
+==============================================================================
+0.  CLASS VOCABULARY (function labels) + ANCHOR SANITY CHECK
+------------------------------------------------------------------------------
+  Three candidate FUNCTION classes, each NAMED by a KNOWN-function anchor set
+  and SCORED by a transparent composite of the features that separate that
+  anchor set from the corpus background. The statistical NULL for a word is
+  NOT these anchors but the FREQUENCY-MATCHED pool of all recurring multi-sign
+  words at the word's document-frequency (anchors excluded), so 'beats the
+  null' means 'looks more like class C than a random word of the same
+  frequency does'.
+
+  NULL BAND. The freq-matched pool starts at the word's document-freq +/-1 and
+  WIDENS until it holds >=30 words (a permutation p over a 6-word pool floors
+  near 0.14 however extreme the word, so an adaptive band is needed for the
+  test to have power). The realised band and pool-size are reported with every
+  word.
+
+  CULT      cult / LIBATION-register term (libation documents; not numeral-adjacent)
+            score = f_cult - f_admin - 0.5*f_numadj
+            prediction: occurs predominantly on LIBATION documents and is (almost) never immediately followed by a numeral; spread across cult sites.
+  ADMIN_PN  quantified administrative CONTRIBUTOR name (account doc, entry-head, numeral-adjacent, name-shaped)
+            score = f_admin * f_numadj * [is_pn_shape]
+            prediction: occurs on quantified ACCOUNT documents, HEADS its entry, and is IMMEDIATELY FOLLOWED BY A NUMERAL (a counted contributor entry).
+  SEAL_WHO  single-tag sealing-nodule identity tag (WHO/identity subsystem; R464/R476)
+            score = f_sole_nodule
+            prediction: occurs as the SOLE content tag on sealing NODULES (a per-identity single-tag series), not in ledgers or cult formulae.
+
+  Anchor scores (the score SEPARATES known members from background?):
+  class    anchor               ndoc  score_C   key features
+  CULT     JA-SA-SA-RA-ME          7     1.00   cult=100% admin=0% numadj=0% sole_nod=0%
+  CULT     A-TA-I-*301-WA-JA      11     1.00   cult=100% admin=0% numadj=0% sole_nod=0%
+  CULT     U-NA-KA-NA-SI           4     1.00   cult=100% admin=0% numadj=0% sole_nod=0%
+  CULT     I-PI-NA-MA              6     1.00   cult=100% admin=0% numadj=0% sole_nod=0%
+  CULT     SI-RU-TE                7     1.00   cult=100% admin=0% numadj=0% sole_nod=0%
+  ADMIN_PN KU-PA3-NU               7     0.88   cult=0% admin=100% numadj=88% sole_nod=0%
+  ADMIN_PN DA-RE                   7     0.86   cult=0% admin=100% numadj=86% sole_nod=0%
+  ADMIN_PN TA-NA-TI                4     1.00   cult=0% admin=100% numadj=100% sole_nod=0%
+  ADMIN_PN DI-DE-RU                3     1.00   cult=0% admin=100% numadj=100% sole_nod=0%
+  ADMIN_PN KI-RE-TA-NA             4     0.25   cult=0% admin=100% numadj=25% sole_nod=0%
+  ADMIN_PN MI-NU-TE                4     0.75   cult=0% admin=100% numadj=75% sole_nod=0%
+  ADMIN_PN DA-RI-DA                4     0.75   cult=0% admin=100% numadj=75% sole_nod=0%
+  ADMIN_PN KA-PA                   6     0.33   cult=0% admin=100% numadj=33% sole_nod=0%
+  SEAL_WHO I-RA2                   8     1.00   cult=0% admin=0% numadj=0% sole_nod=100%
+  SEAL_WHO DA-KA                   5     1.00   cult=0% admin=0% numadj=0% sole_nod=100%
+
+  Read: CULT anchors score high-positive on the CULT formula (cult~100%, admin
+  0, numadj 0); ADMIN_PN anchors score high on ADMIN_PN (admin 100% AND
+  numeral-adjacent AND name-shaped); SEAL_WHO anchors score ~1 on SEAL_WHO
+  (sole on nodules). The scores are therefore valid class detectors, which is
+  what makes the freq-matched null interpretable.
+
+==============================================================================
+0b.  RE-DERIVED OPAQUE SET (fresh; doc-freq, R464-guarded)
+------------------------------------------------------------------------------
+  token          docs  occ   genres
+  A-SE              4    4   {'UNCLASSIFIABLE': 1, 'NAMED_ALLOC': 2, 'LIBATION': 1}
+  A-RA              3    3   {'LEDGER': 2, 'UNCLASSIFIABLE': 1}
+  RE-ZA             3    3   {'NAMED_ALLOC': 2, 'MIXED': 1}
+  TE-RI             3    3   {'NAMED_ALLOC': 2, 'UNCLASSIFIABLE': 1}
+  DU-RE-ZA-SE       3    3   {'LIBATION': 3}
+  PA3-NI-NA         2    3   {'LEDGER': 1, 'NAMED_ALLOC': 2}
+  U-*34-SI          2    3   {'MIXED': 1, 'NAMED_ALLOC': 2}
+  A-RI              2    3   {'LEDGER': 1, 'UNCLASSIFIABLE': 2}
+  A-MA              3    3   {'UNCLASSIFIABLE': 1, 'LIBATION': 2}
+  JA-SA             4    4   {'LIBATION': 2, 'UNCLASSIFIABLE': 1, 'SEAL_WHO': 1}
+  SI-KA             6    6   {'SEAL_WHO': 6}
+
+  This matches R483's re-derivation exactly. 10 are the TIER-3 persisters
+  (A-SE, A-RA, RE-ZA, TE-RI, DU-RE-ZA-SE, PA3-NI-NA, U-*34-SI, A-RI, A-MA,
+  JA-SA); SI-KA is included as the R483 TIER-2 SEAL_WHO control (it should
+  PASS the SEAL_WHO test, validating the framework).
+
+==============================================================================
+1.  PER-WORD  PROPOSE -> PREDICT -> TEST (freq-matched null) -> VERDICT
+==============================================================================
+
+==============================================================================
+WORD: A-SE    (4 docs / 4 occ)    off-limits-phonetic
+==============================================================================
+  [HT81] UNCLASSIFIABLE
+      line: A-SE | MI+JA+RU | ≈ ¹⁄₆
+  [HT93a] NAMED_ALLOC
+      line: A-SE | I-GRA+PA | 26 | ³⁄₄
+  [HT132] NAMED_ALLOC
+      line: A-SE | *904 | 5
+  [ZAZb3] LIBATION
+      line: DI-DI-KA-SE | A-SA-MU-NE | A-SE
+  features: cult=25% admin=50% seal=0% | numeral-adj=0% head=75% sole-nodule=0% | sites=2 pn-shape=True slot={'PN': 4}
+
+  (1) PROPOSE  : ADMIN_PN  -- quantified administrative CONTRIBUTOR name (account doc, entry-head, numeral-adjacent, name-shaped)
+      rationale: best-of-three by score (weak): CULT=-0.25, ADMIN_PN=+0.00, SEAL_WHO=+0.00
+  (2) PREDICT  : occurs on quantified ACCOUNT documents, HEADS its entry, and is IMMEDIATELY FOLLOWED BY A NUMERAL (a counted contributor entry).
+  (3) TEST     : score_ADMIN_PN(w) = +0.000  vs FREQ-MATCHED null over 38 words at doc-freq 3-5
+               : null mean +0.216 (sd 0.336); one-sided p=1.000; z=-0.64; 0th percentile
+  (4) VERDICT  : REJECTED
+      score +0.00 is NOT above the frequency-matched null mean (+0.22); the proposed class is no better than a random word of this frequency (p=1.000, 0th pct)
+
+==============================================================================
+WORD: A-RA    (3 docs / 3 occ)    off-limits-phonetic
+==============================================================================
+  [HT87] LEDGER
+      line: A-RA | A-TU | 1
+  [KH79+89] UNCLASSIFIABLE
+      line: PA-TA | A-RA
+  [ARKH1a] LEDGER
+      line: A-RA
+  features: cult=0% admin=67% seal=0% | numeral-adj=0% head=67% sole-nodule=0% | sites=3 pn-shape=True slot={'PN': 3}
+
+  (1) PROPOSE  : ADMIN_PN  -- quantified administrative CONTRIBUTOR name (account doc, entry-head, numeral-adjacent, name-shaped)
+      rationale: best-of-three by score (weak): CULT=-0.67, ADMIN_PN=+0.00, SEAL_WHO=+0.00
+  (2) PREDICT  : occurs on quantified ACCOUNT documents, HEADS its entry, and is IMMEDIATELY FOLLOWED BY A NUMERAL (a counted contributor entry).
+  (3) TEST     : score_ADMIN_PN(w) = +0.000  vs FREQ-MATCHED null over 124 words at doc-freq 2-4
+               : null mean +0.252 (sd 0.379); one-sided p=1.000; z=-0.66; 0th percentile
+  (4) VERDICT  : REJECTED
+      score +0.00 is NOT above the frequency-matched null mean (+0.25); the proposed class is no better than a random word of this frequency (p=1.000, 0th pct)
+
+==============================================================================
+WORD: RE-ZA    (3 docs / 3 occ)    off-limits-phonetic
+==============================================================================
+  [HT13] NAMED_ALLOC
+      line: RE-ZA | 5 | ¹⁄₂
+  [HT88] MIXED/ARREARS+NAMED_ALLOC
+      line: RE-ZA | 6
+  [KH86] NAMED_ALLOC
+      line: RE-ZA | CYP
+  features: cult=0% admin=100% seal=0% | numeral-adj=67% head=100% sole-nodule=0% | sites=2 pn-shape=True slot={'PN': 3}
+
+  (1) PROPOSE  : ADMIN_PN  -- quantified administrative CONTRIBUTOR name (account doc, entry-head, numeral-adjacent, name-shaped)
+      rationale: admin 100%, numeral-adjacent 67%, name-shaped
+  (2) PREDICT  : occurs on quantified ACCOUNT documents, HEADS its entry, and is IMMEDIATELY FOLLOWED BY A NUMERAL (a counted contributor entry).
+  (3) TEST     : score_ADMIN_PN(w) = +0.667  vs FREQ-MATCHED null over 124 words at doc-freq 2-4
+               : null mean +0.247 (sd 0.378); one-sided p=0.192; z=+1.11; 81th percentile
+  (4) VERDICT  : UNDETERMINED
+      score +0.67 above null mean +0.25 but not significantly (p=0.192 >= 0.05, z=+1.11, 81th pct of 124-word pool) -- signal too weak to separate the class from the freq-matched baseline
+
+==============================================================================
+WORD: TE-RI    (3 docs / 3 occ)    off-limits-phonetic
+==============================================================================
+  [HT91] NAMED_ALLOC
+      line: TE-RI | OLE+MI | ≈ ¹⁄₆
+  [PH(?)31b] NAMED_ALLOC
+      line: TE-RI | *21M
+  [ARKH6] UNCLASSIFIABLE
+      line: TE-RI
+  features: cult=0% admin=67% seal=0% | numeral-adj=0% head=100% sole-nodule=0% | sites=3 pn-shape=True slot={'PN': 3}
+
+  (1) PROPOSE  : ADMIN_PN  -- quantified administrative CONTRIBUTOR name (account doc, entry-head, numeral-adjacent, name-shaped)
+      rationale: best-of-three by score (weak): CULT=-0.67, ADMIN_PN=+0.00, SEAL_WHO=+0.00
+  (2) PREDICT  : occurs on quantified ACCOUNT documents, HEADS its entry, and is IMMEDIATELY FOLLOWED BY A NUMERAL (a counted contributor entry).
+  (3) TEST     : score_ADMIN_PN(w) = +0.000  vs FREQ-MATCHED null over 124 words at doc-freq 2-4
+               : null mean +0.252 (sd 0.379); one-sided p=1.000; z=-0.66; 0th percentile
+  (4) VERDICT  : REJECTED
+      score +0.00 is NOT above the frequency-matched null mean (+0.25); the proposed class is no better than a random word of this frequency (p=1.000, 0th pct)
+
+==============================================================================
+WORD: DU-RE-ZA-SE    (3 docs / 3 occ)    off-limits-phonetic
+==============================================================================
+  [ZA10a] LIBATION
+      line: DU-RE-ZA-SE | 2
+  [ZA10b] LIBATION
+      line: DU-RE-ZA-SE | *131B | 5
+  [ZA20] LIBATION
+      line: DU-RE-ZA-SE | MI
+  features: cult=100% admin=0% seal=0% | numeral-adj=33% head=100% sole-nodule=0% | sites=1 pn-shape=True slot={'PN': 3}
+
+  (1) PROPOSE  : CULT  -- cult / LIBATION-register term (libation documents; not numeral-adjacent)
+      rationale: on LIBATION docs 100%, admin 0%, numeral-adjacent 33%
+  (2) PREDICT  : occurs predominantly on LIBATION documents and is (almost) never immediately followed by a numeral; spread across cult sites.
+  (3) TEST     : score_CULT(w) = +0.833  vs FREQ-MATCHED null over 124 words at doc-freq 2-4
+               : null mean -0.621 (sd 0.817); one-sided p=0.096; z=+1.78; 91th percentile
+  (4) VERDICT  : UNDETERMINED
+      score +0.83 above null mean -0.62 but not significantly (p=0.096 >= 0.05, z=+1.78, 91th pct of 124-word pool) -- signal too weak to separate the class from the freq-matched baseline
+
+==============================================================================
+WORD: PA3-NI-NA    (2 docs / 3 occ)    off-limits-phonetic
+==============================================================================
+  [HT6b] LEDGER
+      line: PA₃-NI-NA | 17 | ¹⁄₂
+  [HT93a] NAMED_ALLOC
+      line: PA₃-NI-NA | GRA-PA₃ | RE+SE | 12
+  [HT93a] NAMED_ALLOC
+      line: PA₃-NI-NA
+  features: cult=0% admin=100% seal=0% | numeral-adj=33% head=100% sole-nodule=0% | sites=1 pn-shape=True slot={'COM': 3}
+
+  (1) PROPOSE  : ADMIN_PN  -- quantified administrative CONTRIBUTOR name (account doc, entry-head, numeral-adjacent, name-shaped)
+      rationale: best-of-three by score (weak): CULT=-1.17, ADMIN_PN=+0.33, SEAL_WHO=+0.00
+  (2) PREDICT  : occurs on quantified ACCOUNT documents, HEADS its entry, and is IMMEDIATELY FOLLOWED BY A NUMERAL (a counted contributor entry).
+  (3) TEST     : score_ADMIN_PN(w) = +0.333  vs FREQ-MATCHED null over 929 words at doc-freq 1-3
+               : null mean +0.207 (sd 0.399); one-sided p=0.214; z=+0.32; 79th percentile
+  (4) VERDICT  : UNDETERMINED
+      only 2 distinct documents (small-N; 3 occ on 2 tablets is not 3 independent observations) -- cannot beat null with confidence even though score=+0.33 (null mean +0.21, p=0.214)
+
+==============================================================================
+WORD: U-*34-SI    (2 docs / 3 occ)    off-limits-phonetic
+==============================================================================
+  [HT15] MIXED/ARREARS+LEDGER
+      line: U-*34-SI | GRA
+  [HT140] NAMED_ALLOC
+      line: U-*34-SI
+  [HT140] NAMED_ALLOC
+      line: U-*34-SI
+  features: cult=0% admin=100% seal=0% | numeral-adj=0% head=100% sole-nodule=0% | sites=1 pn-shape=False slot={'OTH': 3}
+
+  (1) PROPOSE  : ADMIN_PN  -- quantified administrative CONTRIBUTOR name (account doc, entry-head, numeral-adjacent, name-shaped)
+      rationale: best-of-three by score (weak): CULT=-1.00, ADMIN_PN=+0.00, SEAL_WHO=+0.00
+  (2) PREDICT  : occurs on quantified ACCOUNT documents, HEADS its entry, and is IMMEDIATELY FOLLOWED BY A NUMERAL (a counted contributor entry).
+  (3) TEST     : score_ADMIN_PN(w) = +0.000  vs FREQ-MATCHED null over 929 words at doc-freq 1-3
+               : null mean +0.208 (sd 0.399); one-sided p=1.000; z=-0.52; 0th percentile
+  (4) VERDICT  : UNDETERMINED
+      only 2 distinct documents (small-N; 3 occ on 2 tablets is not 3 independent observations) -- cannot beat null with confidence even though score=+0.00 (null mean +0.21, p=1.000)
+
+==============================================================================
+WORD: A-RI    (2 docs / 3 occ)    off-limits-phonetic
+==============================================================================
+  [HT141] LEDGER
+      line: A-RI
+  [PH6] UNCLASSIFIABLE
+      line: A-RI
+  [PH6] UNCLASSIFIABLE
+      line: A-RI
+  features: cult=0% admin=50% seal=0% | numeral-adj=0% head=100% sole-nodule=0% | sites=2 pn-shape=True slot={'PN': 3}
+
+  (1) PROPOSE  : ADMIN_PN  -- quantified administrative CONTRIBUTOR name (account doc, entry-head, numeral-adjacent, name-shaped)
+      rationale: best-of-three by score (weak): CULT=-0.50, ADMIN_PN=+0.00, SEAL_WHO=+0.00
+  (2) PREDICT  : occurs on quantified ACCOUNT documents, HEADS its entry, and is IMMEDIATELY FOLLOWED BY A NUMERAL (a counted contributor entry).
+  (3) TEST     : score_ADMIN_PN(w) = +0.000  vs FREQ-MATCHED null over 929 words at doc-freq 1-3
+               : null mean +0.208 (sd 0.399); one-sided p=1.000; z=-0.52; 0th percentile
+  (4) VERDICT  : UNDETERMINED
+      only 2 distinct documents (small-N; 3 occ on 2 tablets is not 3 independent observations) -- cannot beat null with confidence even though score=+0.00 (null mean +0.21, p=1.000)
+
+==============================================================================
+WORD: A-MA    (3 docs / 3 occ)    off-limits-phonetic
+==============================================================================
+  [MA1b] UNCLASSIFIABLE
+      line: A-MA | *47
+  [ZA7b] LIBATION
+      line: A-MA
+  [HSZg1] LIBATION
+      line: A-MA
+  features: cult=67% admin=0% seal=0% | numeral-adj=0% head=100% sole-nodule=0% | sites=3 pn-shape=True slot={'PN': 3}
+
+  (1) PROPOSE  : CULT  -- cult / LIBATION-register term (libation documents; not numeral-adjacent)
+      rationale: on LIBATION docs 67%, admin 0%, numeral-adjacent 0%
+  (2) PREDICT  : occurs predominantly on LIBATION documents and is (almost) never immediately followed by a numeral; spread across cult sites.
+  (3) TEST     : score_CULT(w) = +0.667  vs FREQ-MATCHED null over 124 words at doc-freq 2-4
+               : null mean -0.620 (sd 0.819); one-sided p=0.120; z=+1.57; 89th percentile
+  (4) VERDICT  : UNDETERMINED
+      score +0.67 above null mean -0.62 but not significantly (p=0.120 >= 0.05, z=+1.57, 89th pct of 124-word pool) -- signal too weak to separate the class from the freq-matched baseline
+
+==============================================================================
+WORD: JA-SA    (4 docs / 4 occ)    off-limits-phonetic
+==============================================================================
+  [IOZa12] LIBATION
+      line: JA-SA
+  [MAZb8] LIBATION
+      line: JA-SA
+  [PH16b] UNCLASSIFIABLE
+      line: JA-SA
+  [SAMWa1] SEAL_WHO
+      line: JA-SA | SA-RA | TE | 10 | ¹⁄₁₆
+  features: cult=50% admin=0% seal=25% | numeral-adj=0% head=100% sole-nodule=0% | sites=4 pn-shape=True slot={'PN': 4}
+
+  (1) PROPOSE  : CULT  -- cult / LIBATION-register term (libation documents; not numeral-adjacent)
+      rationale: on LIBATION docs 50%, admin 0%, numeral-adjacent 0%
+  (2) PREDICT  : occurs predominantly on LIBATION documents and is (almost) never immediately followed by a numeral; spread across cult sites.
+  (3) TEST     : score_CULT(w) = +0.500  vs FREQ-MATCHED null over 38 words at doc-freq 3-5
+               : null mean -0.671 (sd 0.745); one-sided p=0.154; z=+1.57; 87th percentile
+  (4) VERDICT  : UNDETERMINED
+      score +0.50 above null mean -0.67 but not significantly (p=0.154 >= 0.05, z=+1.57, 87th pct of 38-word pool) -- signal too weak to separate the class from the freq-matched baseline
+
+==============================================================================
+WORD: SI-KA    (6 docs / 6 occ)    off-limits-phonetic
+==============================================================================
+  [HTWa1014] SEAL_WHO
+      line: SI-KA
+  [HTWa1015] SEAL_WHO
+      line: SI-KA
+  [HTWa1016] SEAL_WHO
+      line: SI-KA
+  [HTWa1017] SEAL_WHO
+      line: SI-KA
+  [HTWa1018] SEAL_WHO
+      line: SI-KA
+  [HTWa1028] SEAL_WHO
+      line: SI-KA
+  features: cult=0% admin=0% seal=100% | numeral-adj=0% head=100% sole-nodule=100% | sites=1 pn-shape=False slot={'OTH': 6}
+
+  (1) PROPOSE  : SEAL_WHO  -- single-tag sealing-nodule identity tag (WHO/identity subsystem; R464/R476)
+      rationale: sole tag on sealing nodules (100% of docs); seal genre 100%
+  (2) PREDICT  : occurs as the SOLE content tag on sealing NODULES (a per-identity single-tag series), not in ledgers or cult formulae.
+  (3) TEST     : score_SEAL_WHO(w) = +1.000  vs FREQ-MATCHED null over 41 words at doc-freq 3-9
+               : null mean +0.024 (sd 0.154); one-sided p=0.048; z=+6.32; 98th percentile
+  (4) VERDICT  : SUPPORTED
+      score +1.00 beats frequency-matched null (mean +0.02, sd 0.15); one-sided p=0.048, z=+6.32, 98th percentile of the 41-word freq-matched pool
+
+==============================================================================
+2.  SUMMARY -- PROPOSED CLASS, TEST, VERDICT
+==============================================================================
+  word          docs  proposed    score   null      p  verdict
+  --------------------------------------------------------------------------
+  A-SE             4  ADMIN_PN     0.00   0.22  1.000  REJECTED
+  A-RA             3  ADMIN_PN     0.00   0.25  1.000  REJECTED
+  RE-ZA            3  ADMIN_PN     0.67   0.25  0.192  UNDETERMINED
+  TE-RI            3  ADMIN_PN     0.00   0.25  1.000  REJECTED
+  DU-RE-ZA-SE      3  CULT         0.83  -0.62  0.096  UNDETERMINED
+  PA3-NI-NA        2  ADMIN_PN     0.33   0.21  0.214  UNDETERMINED
+  U-*34-SI         2  ADMIN_PN     0.00   0.21  1.000  UNDETERMINED
+  A-RI             2  ADMIN_PN     0.00   0.21  1.000  UNDETERMINED
+  A-MA             3  CULT         0.67  -0.62  0.120  UNDETERMINED
+  JA-SA            4  CULT         0.50  -0.67  0.154  UNDETERMINED
+  SI-KA            6  SEAL_WHO     1.00   0.02  0.048  SUPPORTED
+
+  PASS/REJECT/UNDETERMINED TALLY:
+     SUPPORTED    : 1
+     REJECTED     : 3
+     UNDETERMINED : 7
+     (total       : 11)
+
+     SUPPORTED    : SI-KA
+     REJECTED     : A-SE, A-RA, TE-RI
+     UNDETERMINED : RE-ZA, DU-RE-ZA-SE, PA3-NI-NA, U-*34-SI, A-RI, A-MA, JA-SA
+
+  Excluding the SI-KA framework-control, the 10 genuine opaque residue: SUPPORTED=0, REJECTED=3, UNDETERMINED=7.
+
+==============================================================================
+2b.  ROBUSTNESS + CALIBRATION  (is the one PASS real, and is the test fair?)
+------------------------------------------------------------------------------
+  POSITIVE CONTROL: SI-KA (the R483 TIER-2 SEAL_WHO word) PASSES (p=0.048, z=+6.3, 98th pct over a 41-word pool), confirming the test has power and is not rigged to always fail.  Calibration: the textbook SEAL_WHO anchor I-RA2, scored the same way, lands p=0.067 (borderline) -- so the SEAL_WHO signal is GENUINE but the small absolute sealing-tag counts keep even a clear member NEAR the 0.05 boundary.  SI-KA's PASS is therefore real but BORDERLINE; it should be read as 'distributionally a sealing-identity tag, like I-RA2', not as a strong effect.
+  Robustness of SI-KA to the pool-size rule: p ranges 0.143 (a too-small
+  6-word +/-1 pool, underpowered) -> 0.048 (the >=30-word adaptive pool) ->
+  0.023 (a 132-word +/-4 pool); the only other words sharing SI-KA's maximal
+  sole-on-nodule score in its band are *86-RO and *301-*301, themselves
+  single-sign/*NNN SEALING tags -- i.e. SI-KA scores high ONLY alongside other
+  members of the very class proposed for it, which is the correct behaviour.
+
+  Why the CULT words (A-MA, JA-SA, DU-RE-ZA-SE) do NOT pass despite sitting at
+  the 87-91st percentile: their cult-register score is high, but at doc-freq
+  2-4 the freq-matched pool already contains several genuine cult/toponym
+  words (I-DA, SE-TO-I-JA, ...) and small-N words that happen to avoid admin,
+  so a one-sided p<0.05 is not reached. Honest verdict: SUGGESTIVE
+  cult-register membership, not established.
+
+==============================================================================
+3.  BOTTOM LINE
+==============================================================================
+
+  PROPOSE-AND-FALSIFY on the 10 residual opaque recurring words (plus SI-KA as
+  a framework control) yields, against a FREQUENCY-MATCHED within-corpus null:
+  SUPPORTED 1, REJECTED 3, UNDETERMINED 7 -- and the ONE SUPPORTED is SI-KA,
+  the R483-already-classified control, so the 10 GENUINE opaque targets score
+  SUPPORTED=0, REJECTED=3, UNDETERMINED=7. No word's PROPOSED MEANING is an
+  established reading -- each verdict is a TESTED FUNCTION-class hypothesis
+  (the R350/R441 ceiling), and NOTHING here touches the ~16% affiliation
+  posterior. The only hypothesis that BEATS a random word of its frequency is
+  a REGISTER membership, not a gloss: SI-KA as a sealing-identity tag
+  (p=0.048, z=+6.3) -- and even that is BORDERLINE (the textbook anchor I-RA2
+  calibrates to p~0.07), so it should be read as 'distributionally like the
+  I-RA2 WHO-tags', not a strong effect. The CULT-register hypothesis for A-MA
+  / JA-SA / DU-RE-ZA-SE is SUGGESTIVE (87-91st percentile) but does NOT clear
+  p<0.05 -- UNDETERMINED, not supported. The proposed CONTRIBUTOR-NAME
+  (ADMIN_PN) reading for the quantified ledger heads (RE-ZA, PA3-NI-NA, ...)
+  is REJECTED or UNDETERMINED in every case: a name-shaped numeral-adjacent
+  head is statistically indistinguishable from the frequency-matched baseline,
+  because the baseline at this frequency IS dominated by exactly such heads
+  (R444: ~81% of LinA types are names) AND because a hoisted commodity
+  occupies the same slot (R478) -- so 'contributor name' cannot be told apart
+  from 'hoisted commodity' or 'any other head' by distribution alone. This is
+  the honest, expected outcome: the residue resists MEANING recovery for the
+  same structural reason R483 found it resists function classification, and
+  the frequency-matched null now PROVES the obstacle is real rather than
+  merely asserting it. We manufacture NO meaning.
+
+==============================================================================
+END OF R503 REPORT
+==============================================================================
