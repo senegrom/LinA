@@ -710,10 +710,83 @@ descriptive mining still yields real structure (the negative-space scope
 profile + the ~100-hand archive demographics), though the high-value frontier
 is otherwise thin. Affiliation remains a flagged ~16% (now [0.05-0.30]) range.
 
+## 16. R495-R502 fine-grained descriptive mining batch (complete) — 8 rounds
+
+A wide Direction-3 wave on eight fresh, mutually-independent angles. Most
+confirm/refine the assembled picture; several are honest NULLs or corrections.
+
+- **R495 punctuation/layout grammar:** a three-tier layout system — the
+  editorial line-break delimits ledger ENTRIES (90% WORD-group->quantity
+  shaped), the U+10101 word-dot is an OPTIONAL within-line item-divider
+  (genuinely boundary-placed, 96.8% word-adjacent vs 58.8% random, but marks
+  only ~37% of word|word boundaries, so scribal not obligatory; densest on
+  cult vessels 0.18, near-absent on nodules 0.004), and the em-dash flags
+  lacunae. U+1076B is a ruling-line render artifact to EXCLUDE. R458's early->
+  late divider rise survives (~2.4-2.7x) but is partly site/scribal (HT!=KH).
+- **R496 sign-collocation n-gram network:** the unsupervised top sign
+  bigrams/trigrams (lift/PMI/LLR vs a 2000x unigram-shuffle null, min-count 5)
+  RECOVER the libation pericope (SA-SA-RA, I-PI-NA-MA, U-NA-KA-NA, SI-RU-TE,
+  A-TA-I-WA-JA) and the chancery operators (SA-RA2 z=+23, KU-RO z=+14, KI-RO,
+  A-DU) with no phonetics — a clean cross-check of the known fixed strings.
+  Modules are mostly 2-sign (isolating-leaning); ADMIN/CULT split cleanly;
+  across-word bigrams near-absent (the one-word-per-ledger-cell tabular format).
+- **R497 hapax characterization:** 83% of syllabic word-types (642/775) are
+  HAPAX, carrying 59% of tokens. Vs recurring types the tail is longer, uses
+  rarer signs, and is PN-shaped at a higher rate within every length bucket
+  (the length-robust discriminator, widening to +56pts at >=5 signs). It is an
+  OPEN ONOMASTIC class (R444/R490 FUNCTION tier), inherently hapax-rich — NOT a
+  long opaque-lexical tail, so it does NOT raise the lexical ceiling; more
+  tablets mostly add more hapax NAMES. Hedged against the hapax-inflation trap.
+- **R498 anomalous-document audit:** of R476's 154 UNCLASSIFIABLE, 84% (129)
+  are fragments; only 25 are genuinely anomalous. The one candidate
+  UNRECOGNISED type is ~15 quantity-less NAME-LISTS / heads-only inventories (a
+  roster booking names/items with no amounts: PH6/PH7a/KH79+89/KN32b...).
+  Off-island residuals are fragmentary, not alien-format. Recommends a
+  LIST/ROSTER genre + a single-line-account refinement to R476.
+- **R499 per-commodity fractionality:** the measure-vs-count divide is sharp at
+  the per-commodity level (measures 37% fractional vs known counts 4%, 8.9x,
+  p<1e-4) and GRADED within measures — CYP aromatic most fraction-prone (68%,
+  mostly bare fractions) vs grain least (15%, most round-numbered): coarse
+  whole-unit staple accounting vs fine sub-unit dosing of a precious good. The
+  fraction GLYPHS are shared across commodities (re-confirms R451's single
+  system). Self-corrected: *NNN sign-ids are measured referents, not counts.
+- **R500 cross-register lexical sharing:** only 81/1296 word-types (6.2%) are
+  shared across the admin/cult registers — 0.52x a frequency-matched null
+  (z=-9.4), i.e. they share LESS than chance, confirming R412 at the type
+  level. The crossing vocabulary is only chancery operators + commodity
+  logograms + single signs (the libation formula NEVER crosses); the leakage
+  is 25:1 ADMIN->CULT, so admin tablets are the lexically SEALED register and
+  cult vessels the PERMEABLE one (refines the R423/R425 asymmetry). No genuine
+  register-neutral content lexeme exists.
+- **R501 second-tier *NNN sign profiles:** the next-most-frequent undeciphered
+  signs after *301 are functionally STRATIFIED — pure count-units (*304 the
+  cleanest, *308/*305/*312/*306), bound ligature-formers (*311 only ever
+  *301+*311; *401/*86/*188), sealing category-tags (*164/*411-VS), and syllabic
+  builders (*310/*34/*118). Each *30x relative is a strict SUBSET of *301's
+  roles, confirming *301 as the unique cross-register pivot.
+- **R502 libation-formula geography (a CORRECTION):** the formula CORE is
+  pan-Cretan (the 5 canonical fillers recur across sanctuaries); only
+  Palaikastro shows a weak local tendency that does NOT clear chance (p=0.53).
+  The much-cited Theran -(J)E / Zakros -SE "cult-dialect endings" are
+  OFF-FORMULA (0/7 -JE, 0/6 -SE tokens inside the formula; on ordinary/
+  borderline-admin vessels) and clear no base-rate null — so there is NO
+  resolvable cult-dialect geography, partially correcting the R443
+  cult-dialect-layer framing.
+
+Net: the fine-grained mining confirms the assembled system from new angles
+(R496's unsupervised recovery of the known formulae; R495's layout grammar;
+R501's *301-pivot stratification; R499's per-commodity metrology), tightens two
+register results (R500: admin is the sealed register, cult permeable; R412
+holds at type level), reframes the hapax tail as an open onomasticon that does
+NOT raise the decipherment ceiling (R497), and lands two corrections (R502: no
+cult-dialect geography; R498: add a LIST/ROSTER genre). The high-value
+descriptive frontier is now genuinely worked out. Affiliation untouched
+([0.05-0.30] range, R491).
+
 ---
 
-*Authoritative as of git round R494 (commit chain through 358ebc3;
-supersedes the R490/R487/R484/R480/R475/R452/R417 chain references below).
+*Authoritative as of git round R502 (commit chain through 724ea2a;
+supersedes the R494/R490/R487/R484/R480/R475/R452/R417 chain references below).
 The R491 audit re-bounds the affiliation posterior to a prior-dominated
 [0.05-0.30] range. Descriptive findings are robust (with R489 confidence
 bounds); the affiliation inference is a ~16%-posterior (range) hypothesis.

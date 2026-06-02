@@ -1972,6 +1972,32 @@ re-bounded to a prior-dominated [0.05-0.30] range (lean on it LESS, not more);
 the descriptive system is now written up; further mining still yields real
 structure (scope profile + archive demographics).
 
+**Round 495-502 fine-grained descriptive mining batch (June 2026) — 8 rounds.**
+A wide Direction-3 wave. R495: a three-tier layout grammar (editorial line-break
+= ledger ENTRY; the U+10101 dot = an OPTIONAL item-divider, scribal not
+obligatory; em-dash = lacuna; U+1076B a ruling artifact to exclude). R496: the
+unsupervised top sign-collocations RECOVER the libation pericope + chancery
+operators (SA-RA2 z=+23, KU-RO z=+14) with no phonetics — a clean cross-check;
+mostly 2-sign modules (isolating-leaning). R497: 83% of syllabic word-types are
+hapax, an OPEN ONOMASTIC class (PN-shaped at a higher rate in every length
+bucket) that does NOT raise the lexical ceiling — more tablets mostly add hapax
+names. R498: 84% of R476's unclassifiable are fragments; the one candidate
+missing type is ~15 quantity-less name-lists (a LIST/ROSTER genre). R499: the
+measure-vs-count fractionality divide is sharp (37% vs 4%, 8.9x, p<1e-4) and
+graded — CYP fine-fraction (68%) vs grain coarse-round (15%) — on a SHARED
+glyph inventory (re-confirms R451). R500: only 6.2% of word-types cross the
+admin/cult registers, 0.52x a null (z=-9.4, LESS than chance, confirming R412);
+leakage is 25:1 ADMIN->CULT, so admin is the SEALED register and cult the
+PERMEABLE one (refines R423/R425). R501: the second-tier *NNN signs are
+functionally stratified SUBSETS of the *301 pivot (count-units / category-tags /
+ligature-formers / syllabic builders). R502 (correction): the libation-formula
+core is pan-Cretan with NO resolvable cult-dialect geography — Palaikastro's
+local tendency doesn't clear chance (p=0.53) and the reported Theran -(J)E /
+Zakros -SE endings are OFF-FORMULA, partially correcting the R443 framing. Net:
+the mining confirms the system from new angles, tightens the register results,
+reframes the hapax tail as a ceiling-neutral onomasticon, and lands two
+corrections — the high-value descriptive frontier is now worked out.
+
 ---
 
-*Last updated: 2026-06-02 (Rounds 410-494; critical self-audit + high-power re-analysis + 9 discovery batches; supersedes earlier headline framing of the chain-composite, AUC, and RU-KI-TO-anchor claims; R446 corrects the R444 lexical-core denominator; R453 corrects the R446 *324-DI-RA chancery framing; R466 corrects the SE-TO-I-JA anchor to a Prassa cult vessel; R461 re-seats the -(J)E signal as a minor subset of a broad final-E class; R480 corrects the R378/R457 Khania-textile-hub claim to a roundel-baseline artefact; R481 frames LinA->LinB as administrative continuity-with-reforms, firewalled from the linguistic-affiliation question; R485 shows the entry-template generalises out-of-sample at 99% while document-level structure does not; R489 gives bootstrap CIs that flag the KU-RO closure rate and commodity-basket modularity as the fragile headlines; R490 scores corpus coverage at ~6% types read / 72% function-assigned / 22% opaque; R491 re-bounds the affiliation posterior to a prior-dominated [0.05-0.30] range and flags it as defensible-to-generous, to be leaned on LESS not more)*
+*Last updated: 2026-06-02 (Rounds 410-502; critical self-audit + high-power re-analysis + 9 discovery batches; supersedes earlier headline framing of the chain-composite, AUC, and RU-KI-TO-anchor claims; R446 corrects the R444 lexical-core denominator; R453 corrects the R446 *324-DI-RA chancery framing; R466 corrects the SE-TO-I-JA anchor to a Prassa cult vessel; R461 re-seats the -(J)E signal as a minor subset of a broad final-E class; R480 corrects the R378/R457 Khania-textile-hub claim to a roundel-baseline artefact; R481 frames LinA->LinB as administrative continuity-with-reforms, firewalled from the linguistic-affiliation question; R485 shows the entry-template generalises out-of-sample at 99% while document-level structure does not; R489 gives bootstrap CIs that flag the KU-RO closure rate and commodity-basket modularity as the fragile headlines; R490 scores corpus coverage at ~6% types read / 72% function-assigned / 22% opaque; R491 re-bounds the affiliation posterior to a prior-dominated [0.05-0.30] range and flags it as defensible-to-generous, to be leaned on LESS not more; R500 shows admin is the lexically sealed register and cult the permeable one; R502 finds NO resolvable cult-dialect geography, partially correcting the R443 cult-dialect-layer framing)*
