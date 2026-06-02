@@ -2025,6 +2025,31 @@ attempt at a specific phonetic/lexical reading of an opaque item fails its null.
 hypothesis-testing. No proposed reading moved the affiliation posterior
 (firewall held); several rounds self-corrected (O, *307, U-NA-/JA-SA-/A-TA-).
 
+**Round 512-519 hypothesis-driven decipherment batch 2 (June 2026) — the
+dichotomy deepens; phonetic frontier tested to exhaustion.** More class/function
+PASSES: R512 — *131C/*316 are further divisible MEASURES (the *308-class grows),
+*312/*118 weak, *305 the integer-only *308-mirror (held UNDETERMINED at N=9, not
+hardened), *22F a head-count; R513 — KA = collective/gang-total (heads section
+7/10, Fisher p=0.0098), *313a/b/c = per-document occupation class (confirms
+R447/R474), *306 NOT a VIR adjunct but a count-unit (self-correction); R515 —
+LIST/ROSTER is a genuine small register (~8-19 docs) once companion-face ledger
+artifacts (3/11) are filtered (recommends an R476 LIST_ROSTER genre + guard).
+More NULLS (the phonetic/denotation frontier, now exhausted): R514 — GRA/VIN/FIG
+adjuncts all UNDETERMINED/VOID (two spurious GRA signals caught as confounds; NI
+takes zero adjuncts); R516 — 0/11 Wa category-tags get a denotation (seal-tag and
+ledger scribes near-disjoint, no bridge); R517 — 0/0/0 across Anatolian/Semitic/
+Hurrian (family-symmetric, extends R508 to all substrate-candidate families);
+R518 — 0/25 libation theonyms (JA-SA-SA-RA-ME=Asherah fails strict; Demeter
+matches are circular, quarantined); R519 — 0/18 operator etymologies (the famous
+"KU-RO ~ Semitic *kull- 'all'" is at chance). Net: the class/metrology side
+gained two more measures + the VIR-adjunct functions + a confirmed LIST/ROSTER
+genre, while the phonetic/lexical/denotation side returned NULL across LinB +
+Anatolian + Semitic + Hurrian transfer, theonyms, operator etymologies,
+commodity-adjuncts, and sealing-tags — the two most-cited specific "readings"
+(KU-RO=Semitic 'all'; JA-SA-SA-RA-ME=Asherah) both fail strict correspondence at
+chance. The specific language of the opaque lexicon is not recoverable by any
+tested route on the present corpus; the affiliation firewall held absolutely.
+
 ---
 
-*Last updated: 2026-06-02 (Rounds 410-511; critical self-audit + high-power re-analysis + 9 discovery batches; supersedes earlier headline framing of the chain-composite, AUC, and RU-KI-TO-anchor claims; R446 corrects the R444 lexical-core denominator; R453 corrects the R446 *324-DI-RA chancery framing; R466 corrects the SE-TO-I-JA anchor to a Prassa cult vessel; R461 re-seats the -(J)E signal as a minor subset of a broad final-E class; R480 corrects the R378/R457 Khania-textile-hub claim to a roundel-baseline artefact; R481 frames LinA->LinB as administrative continuity-with-reforms, firewalled from the linguistic-affiliation question; R485 shows the entry-template generalises out-of-sample at 99% while document-level structure does not; R489 gives bootstrap CIs that flag the KU-RO closure rate and commodity-basket modularity as the fragile headlines; R490 scores corpus coverage at ~6% types read / 72% function-assigned / 22% opaque; R491 re-bounds the affiliation posterior to a prior-dominated [0.05-0.30] range and flags it as defensible-to-generous, to be leaned on LESS not more; R500 shows admin is the lexically sealed register and cult the permeable one; R502 finds NO resolvable cult-dialect geography, partially correcting the R443 cult-dialect-layer framing; the R503-R511 propose-and-test batch demonstrates a sharp dichotomy -- class/function/metrology hypotheses are testable and sometimes pass (vessel-class, measure/count split, SA-RA2 header, 3 more fractions, OLE bulk/trace, -TE) while every specific phonetic/lexical reading of an opaque item fails its null (0/10 word-meanings, 0/26 phonetic readings, 0 new toponyms))*
+*Last updated: 2026-06-02 (Rounds 410-519; critical self-audit + high-power re-analysis + 9 discovery batches; supersedes earlier headline framing of the chain-composite, AUC, and RU-KI-TO-anchor claims; R446 corrects the R444 lexical-core denominator; R453 corrects the R446 *324-DI-RA chancery framing; R466 corrects the SE-TO-I-JA anchor to a Prassa cult vessel; R461 re-seats the -(J)E signal as a minor subset of a broad final-E class; R480 corrects the R378/R457 Khania-textile-hub claim to a roundel-baseline artefact; R481 frames LinA->LinB as administrative continuity-with-reforms, firewalled from the linguistic-affiliation question; R485 shows the entry-template generalises out-of-sample at 99% while document-level structure does not; R489 gives bootstrap CIs that flag the KU-RO closure rate and commodity-basket modularity as the fragile headlines; R490 scores corpus coverage at ~6% types read / 72% function-assigned / 22% opaque; R491 re-bounds the affiliation posterior to a prior-dominated [0.05-0.30] range and flags it as defensible-to-generous, to be leaned on LESS not more; R500 shows admin is the lexically sealed register and cult the permeable one; R502 finds NO resolvable cult-dialect geography, partially correcting the R443 cult-dialect-layer framing; the R503-R511 propose-and-test batch demonstrates a sharp dichotomy -- class/function/metrology hypotheses are testable and sometimes pass (vessel-class, measure/count split, SA-RA2 header, 3 more fractions, OLE bulk/trace, -TE) while every specific phonetic/lexical reading of an opaque item fails its null (0/10 word-meanings, 0/26 phonetic readings, 0 new toponyms); the R512-R519 batch 2 deepens it -- 2 more divisible measures + VIR-adjunct functions + a LIST/ROSTER genre pass, while the phonetic frontier returns NULL to EXHAUSTION across LinB+Anatolian+Semitic+Hurrian transfer, theonyms (Asherah fails strict), and operator etymologies (KU-RO=Semitic 'all' at chance))*

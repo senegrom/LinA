@@ -841,9 +841,77 @@ not. No proposed reading touched the affiliation posterior (firewall held), and
 several rounds self-corrected (O, *307, U-NA-/JA-SA-/A-TA-, GRA+PA). This is
 the empirical confirmation of "function recovered, language mostly not."
 
+## 18. R512-R519 hypothesis-driven decipherment batch 2 (complete) — the dichotomy DEEPENS
+
+A second propose-and-test wave (the user's "do all 3": more class/function
+tests + more phonetic tests + the paper fold). It both extends the class-level
+gains and tests-to-exhaustion the phonetic frontier across all comparand
+families.
+
+MORE CLASS/FUNCTION/METROLOGY PASSES (the testable-and-sometimes-passing side):
+- **R512 (count-units pt2):** *131C and *316 are further DIVISIBLE MEASURES
+  (p<0.05 above the head-count floor; the *308-class grows); *312/*118 weak
+  measures. *305 is the integer-only MIRROR-IMAGE of *308 (leans head-count but
+  held formally UNDETERMINED at N=9 — not hardened). *22F = a livestock/
+  personnel HEAD-COUNT (self-correction). 6 SUPPORTED / 12 REJECTED / 42
+  UNDETERMINED over 60 cells.
+- **R513 (VIR adjuncts):** KA = a collective/gang-total marker (SUPPORTED-weak;
+  heads its section 7/10, Fisher p=0.0098); *313a/b/c = per-document
+  occupation/function class (confirms R447/R474 by rejecting the rank-ladder
+  and quantity-band nulls); *306 is NOT a VIR adjunct but a bulk count-unit
+  (self-correction). All TIER-3 sign-functions.
+- **R515 (LIST/ROSTER genre):** a genuine but small distinct register (~8-19
+  docs, ~0.5-1.1%), distinct from FRAGMENT/LEDGER/NAMED_ALLOC by large effect
+  sizes — but 3/11 strict candidates are the heads-half of a two-face ledger
+  (companion-face artifact, filtered). Recommends adding LIST_ROSTER to the
+  R476 map with a no-numeral-companion guard.
+
+MORE NULLS (the phonetic/denotation frontier, now tested to EXHAUSTION):
+- **R514 (GRA/VIN/FIG adjuncts):** all UNDETERMINED/VOID — no OLE-like
+  denotation; two spurious GRA categorical signals caught as confounds
+  (GRA+PA Zakros leakage; GRA+QE tablet-size); NI takes zero adjuncts. Confirms
+  R465/R484.
+- **R516 (Wa category-tags):** 0/11 tags get a supported external denotation;
+  commodity-class REJECTED; the seal-tag and ledger scribe cohorts are
+  near-disjoint (1 shared hand of 51), so no bridge carries a denotation onto
+  the sealing — UNDETERMINED at the one-sign information floor.
+- **R517 (non-LinB comparands):** 0/0/0 across Anatolian/Luwian, Semitic,
+  Hurrian (66 cells) — a clean, family-symmetric NULL extending R508's
+  LinB-transfer result to all three substrate-candidate families.
+- **R518 (libation theonyms):** 0/25 — JA-SA-SA-RA-ME=Asherah/Ishara FAILS
+  strict sound-correspondence (skeleton resemblance only); the only strict hits
+  (I-DA-MA-TE/DA-MA-TE~Demeter) are CIRCULAR LA-derived self-matches, quarantined.
+- **R519 (operator etymologies):** 0/18 — the textbook "KU-RO ~ Semitic *kull-
+  'all'" resemblance is AT CHANCE (2-syllable, indistinguishable from the
+  ~8% ALL/TOTAL-class null); KI-RO doesn't even strict-match the Semitic deficit
+  root. Functional readings stand on positional/arithmetic evidence regardless.
+
+Net: the dichotomy of section 17 DEEPENS and the phonetic side is now tested to
+EXHAUSTION. The class/metrology side gained two more divisible measures, the
+VIR-adjunct functions, and a confirmed (small) LIST/ROSTER genre; the
+phonetic/lexical/denotation side returned NULL across LinB + Anatolian +
+Semitic + Hurrian transfer (R508+R517), theonym readings (R518), operator
+etymologies (R519), commodity-adjunct denotations (R514), and sealing-tag
+denotations (R516) — the two most-cited specific "readings" in the field
+(KU-RO=Semitic 'all'; JA-SA-SA-RA-ME=Asherah) both fail strict correspondence
+at chance. No proposed reading moved the affiliation posterior (firewall held
+absolutely); self-corrections recurred (*306, *22F, *305-not-hardened, the GRA
+confounds, the Demeter circularity). The specific LANGUAGE of the opaque
+lexicon is, on the present corpus, not recoverable by any tested route.
+
 ---
 
-*Authoritative as of git round R511 (commit chain through 0a3b654;
+*Authoritative as of git round R519 (commit chain through 68270aa;
+supersedes the R511/R502/R494/R490/R487/R484/R480/R475/R452/R417 chain
+references below). The R491 audit re-bounds the affiliation posterior to a
+prior-dominated [0.05-0.30] range; the R503-R519 propose-and-test batches
+confirm function/class/metrology hypotheses are testable-and-sometimes-passing
+while every specific phonetic/lexical reading fails its null across LinB +
+Anatolian + Semitic + Hurrian. Descriptive findings are robust (with R489
+confidence bounds); the affiliation inference is a ~16%-posterior (range)
+hypothesis.
+
+(prior footer:) Authoritative as of git round R511 (commit chain through 0a3b654;
 supersedes the R502/R494/R490/R487/R484/R480/R475/R452/R417 chain references
 below). The R491 audit re-bounds the affiliation posterior to a prior-dominated
 [0.05-0.30] range; the R503-R511 propose-and-test batch confirms function/class
