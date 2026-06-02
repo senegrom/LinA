@@ -1,0 +1,351 @@
+==============================================================================
+R445 -- LINEAR A GRAIN-ACCOUNTING SUBSYSTEM (comprehensive reconstruction)
+==============================================================================
+
+Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json
+Total inscriptions: 1721
+
+Consolidation of: R374 (GRA = top commodity), R339 (KU-NI-SU = wheat term),
+R340 (grain-accounting cluster), R333 (KI-RE-TA* = barley), R397 (KU-RO
+arithmetic), R422 (HT grain dominance), R428/R436 (GRA-adjunct sub-classes),
+R433 (Casa grain/fig dossier).  TIER: GRA=grain & KU-RO=total are TIER-1;
+cereal-taxonomy & cluster-token roles are TIER-2/3 (flagged inline).
+
+==============================================================================
+1.  GRAIN-DOMAIN INVENTORY  (the full grain vocabulary map)
+------------------------------------------------------------------------------
+
+  GRA-bearing tablets                 : 74
+  GRA token attestations              : 110
+  Grain-domain tablets (GRA U cluster U barley): 83
+
+  (a) GRA logogram + adjunct ligatures (token form -> attestations):
+      form                n   role
+      GRA                62   bare grain ideogram (R374 top commodity)
+      GRA+PA             19   PA-adjunct sub-class (most frequent ligature; R428/R436)
+      GRA+KU              7   KU-adjunct sub-class
+      GRA+QE              4   QE-adjunct sub-class
+      GRA+K+L             3   double-classifier sub-class (in KU-NI-SU grain lists)
+      GRA+F               3   F-adjunct sub-class
+      GRA+B               2   B-adjunct sub-class (in DA-ME grain lists)
+      GRA+E               2   E-adjunct sub-class
+      GRA+L4+L4           1   GRA sub-class / qualified-grain ligature (TIER-2/3)
+      GRA+L2              1   GRA sub-class / qualified-grain ligature (TIER-2/3)
+      GRA+QIf             1   GRA sub-class / qualified-grain ligature (TIER-2/3)
+      GRA-PA₃             1   GRA sub-class / qualified-grain ligature (TIER-2/3)
+      GRA+H               1   H-adjunct sub-class (HT108 grain heap, qty 70)
+      GRA+BOSm            1   GRA sub-class / qualified-grain ligature (TIER-2/3)
+      GRA+DA              1   GRA sub-class / qualified-grain ligature (TIER-2/3)
+      GRA-TI-E            1   GRA sub-class / qualified-grain ligature (TIER-2/3)
+
+  (b) R340 grain-accounting cluster tokens (#tablets, all HT):
+      DI-DE-RU      3 tablets  HT86a, HT95a, HT95b
+      DA-ME         4 tablets  HT120, HT86a, HT95a, HT95b
+      MI-NU-TE      4 tablets  HT106, HT86a, HT95a, HT95b
+      QE-RA₂-U      3 tablets  HT1, HT95a, HT95b
+      KU-NI-SU      5 tablets  HT10a, HT86a, HT86b, HT95a, HT95b
+      SA-RU         6 tablets  HT123+124a, HT86a, HT86b, HT94b, HT95a, HT95b
+      A-KA-RU       3 tablets  HT2, HT86a, HT86b
+
+  (c) Barley terms (R333: KI-RE-TA* -> LinB ki-ri-ta = barley/krithai):
+      KI-RE-TA₂       2 tablets  HT129, HT85b
+      KI-RE-TA-NA     4 tablets  HT108, HT120, HT2, HT8a
+
+  (d) KU-NI-SU (R339 = wheat term; Younger): 5 tablets, all HT, MID-RANGE qty.
+
+==============================================================================
+2.  CEREAL TAXONOMY  (GRA vs KU-NI-SU vs barley vs GRA-adjuncts)
+------------------------------------------------------------------------------
+
+  Distributional facts:
+   * GRA is the GENERIC grain ideogram (62 bare + 48 ligatured = 110 att.).
+     It is what carries the QUANTITY on grain line-items.
+   * GRA-adjunct ligatures (GRA+PA, GRA+K+L, GRA+B, GRA+H, GRA+KU, GRA+QE,
+     GRA+F, GRA+E ...) attach a CLASSIFIER syllabogram to the grain sign.
+     They occur in the SAME line-item slot as bare GRA and take a numeral,
+     so they are SUB-CLASSES of grain (variety / quality / processing state /
+     destination), NOT separate commodities.  [TIER-2]
+   * KU-NI-SU is a SYLLABIC grain WORD (not an ideogram).  On HT86a/b it sits
+     as a line-head label IMMEDIATELY followed by 'GRA+K+L 20' -- i.e. the
+     word names the grain entered under the GRA ideogram.  Younger reads it
+     'wheat' (also a Knossos-place homophone).  [grain term: TIER-2]
+   * KI-RE-TA2 / KI-RE-TA-NA = barley (ki-ri-ta / krithai, R333).  KI-RE-TA-NA
+     heads GRA lines on HT120 (GRA+B 60) and HT108 (GRA+H 70) and an OLE line
+     on HT2 -- a barley LABEL attached to GRA entries.  [barley term: TIER-2]
+
+  >>> CEREAL TAXONOMY (reconstructed):
+        GRA  = grain (generic ideogram; the quantified unit)
+          |-- GRA+PA / GRA+K+L / GRA+B / GRA+H / GRA+KU / GRA+QE / GRA+F ...
+          |     = grain SUB-CLASSES (variety/quality/processing) [TIER-2]
+          |-- named in syllables by:
+          |     KU-NI-SU   -> 'wheat'-type grain word           [TIER-2]
+          |     KI-RE-TA(2/-NA) -> 'barley' (krithai)           [TIER-2]
+          |     DI-DE-RU   -> a further grain-type word (Younger: wheat-type) [TIER-3]
+  There is NO separate HORDEUM/barley LOGOGRAM in the corpus: barley is
+  written as a syllabic WORD (KI-RE-TA*) attached to the generic GRA sign,
+  exactly as wheat (KU-NI-SU) is.  So the LinA grain system marks cereal KIND
+  by syllabic word + GRA-adjunct classifier, not by distinct logograms.
+  [Whether the GRA+X classifiers encode VARIETY vs PROCESSING vs DESTINATION
+   is not distributionally decidable here -> TIER-3.]
+
+==============================================================================
+3.  GRAIN-CLUSTER-TOKEN ROLES  (R340 cluster, decided distributionally)
+------------------------------------------------------------------------------
+
+  For each token: n=attestations, +num%=immediately followed by a numeral,
+  head%=tablet-initial, +GRA=immediately precedes a GRA ideogram, qty=mean
+  quantity when quantified.  Role assigned from position.
+
+  token        n  +num%  head%  +GRA  meanQ  ROLE
+  --------------------------------------------------------------------------
+  DI-DE-RU     3   100%     0%     0   13.3  LINE-ITEM RUBRIC (grain sub-category)
+  DA-ME        4    50%     0%     2   10.0  MIXED / line-item label
+  MI-NU-TE     4    75%    25%     0   13.3  LINE-ITEM RUBRIC (grain sub-category)
+  QE-RA₂-U     3    67%    33%     0    8.5  LINE-ITEM RUBRIC (grain sub-category)
+  KU-NI-SU     5    40%    20%     2   10.0  MIXED / line-item label
+  SA-RU        6    83%     0%     0   14.2  LINE-ITEM RUBRIC (grain sub-category)
+  A-KA-RU      3     0%   100%     0    0.0  SECTION-HEADER (PN/heading)
+
+  Role detail (each TIER-2/3 -- small N, HT-internal):
+    DI-DE-RU    LINE-ITEM RUBRIC (grain sub-category)
+        consistently followed by a quantity -> quantified grain line-item label; TIER-2
+        co-occurs: DA-ME(x3), MI-NU-TE(x3), KU-NI-SU(x3), SA-RU(x3), QE-RA₂-U(x2), A-KA-RU(x1)
+    DA-ME       MIXED / line-item label
+        mixed position; behaves as a quantified body label; TIER-3
+        co-occurs: DI-DE-RU(x3), MI-NU-TE(x3), KU-NI-SU(x3), SA-RU(x3), GRA+K+L(x2), GRA+B(x2)
+    MI-NU-TE    LINE-ITEM RUBRIC (grain sub-category)
+        appears at line-head followed by its own quantity -> a grain accounting sub-category / sub-type taking a quota; TIER-2
+        co-occurs: DI-DE-RU(x3), DA-ME(x3), KU-NI-SU(x3), SA-RU(x3), QE-RA₂-U(x2), A-KA-RU(x1)
+    QE-RA₂-U    LINE-ITEM RUBRIC (grain sub-category)
+        appears at line-head followed by its own quantity -> a grain accounting sub-category / sub-type taking a quota; TIER-2
+        co-occurs: DI-DE-RU(x2), DA-ME(x2), MI-NU-TE(x2), KU-NI-SU(x2), SA-RU(x2), KI-RO(x1)
+    KU-NI-SU    MIXED / line-item label
+        mixed position; behaves as a quantified body label; TIER-3
+        co-occurs: SA-RU(x4), DI-DE-RU(x3), DA-ME(x3), MI-NU-TE(x3), A-KA-RU(x2), GRA+K+L(x2)
+    SA-RU       LINE-ITEM RUBRIC (grain sub-category)
+        consistently followed by a quantity -> quantified grain line-item label; TIER-2
+        co-occurs: KU-NI-SU(x4), DI-DE-RU(x3), DA-ME(x3), MI-NU-TE(x3), A-KA-RU(x2), GRA+K+L(x2)
+    A-KA-RU     SECTION-HEADER (PN/heading)
+        tablet-initial, NOT directly quantified -> heads a grain section (transaction owner / rubric); TIER-3
+        co-occurs: KU-NI-SU(x2), SA-RU(x2), GRA+K+L(x2), DI-DE-RU(x1), DA-ME(x1), MI-NU-TE(x1)
+
+  SYNTHESIS of cluster-token roles:
+   * KU-NI-SU, SA-RU, DI-DE-RU, DA-ME, MI-NU-TE, QE-RA2-U are LINE-ITEM
+     RUBRICS: each sits at a line-head and takes its own grain quantity
+     (HT95a/b list six of them in a fixed order, each = 10; HT86a/b the same
+     at 20).  They are best read as grain ACCOUNTING SUB-CATEGORIES or
+     allocation rubrics (sub-types / quota-lines), NOT toponyms and NOT
+     personnel -- they are never preceded by a quantity and rarely head a
+     whole tablet.  [TIER-2]  (KU-NI-SU & DI-DE-RU additionally have lexical
+     'wheat'-type readings; SA-RU/DA-ME/MI-NU-TE/QE-RA2-U remain opaque.)
+   * A-KA-RU is the ODD ONE OUT: it is TABLET-INITIAL on every attestation
+     (HT2, HT86a, HT86b) and is NOT itself quantified -> it HEADS a section
+     (a transaction-owner / heading rubric), not a line-item.  [TIER-3]
+     (On HT2 it heads an OIL list, not grain, confirming it is a heading
+      word that can scope either commodity, i.e. NOT a grain sub-type.)
+   * The recurring tablet-initial words A-DU / DA-DU-MA-TA / DA-QE-RA on the
+     same ledgers play the same SECTION-HEADER role (PN / heading).
+
+==============================================================================
+4.  GRAIN-TABLET KU-RO ARITHMETIC  (R397 closure test, grain subset)
+------------------------------------------------------------------------------
+
+  Grain tablets carrying KU-RO : 5
+  KU-RO sections tested        : 6
+    CLOSED-EXACT     1   (17%)
+    MISMATCH         1   (17%)
+    HEADER           1   (17%)
+    NO-TOTAL         1   (17%)
+    NO-ITEMS         2   (33%)
+
+  >>> GRAIN-TABLET CLOSURE RATE: 50.0%   (CLOSED 1 / testable 2)
+      (testable = CLOSED + MISMATCH; excludes DAMAGED/HEADER/NO-DATA.)
+
+  Per-section detail (grain KU-RO tablets):
+    tablet            KU-RO    sigma     diff  verdict
+    HT102             1,060    1,070       10  MISMATCH
+    HT116b              100       32      -68  HEADER
+    HT123+124a        93.50        0   -93.50  NO-ITEMS
+    HT123+124a        25.17        0   -25.17  NO-ITEMS
+    HT40                 --      341      n/a  NO-TOTAL
+    HT94b                 5        5        0  CLOSED-EXACT
+
+  Note: GRAIN ARITHMETIC IS STRUCTURALLY THIN, and this is itself a finding.
+  The pure grain-CLUSTER ledgers (HT86a/b, HT95a/b) carry NO KU-RO -- they
+  are open allocation lists, not summed accounts.  The bulk grain tablets'
+  KU-RO usually totals a MIXED column, not GRA alone: HT102 KU-RO 1060 sums
+  GRA 976 + the GRA+PA / DI-RI-NA / MA-ZU / WI / I-KA lines (sigma 1070,
+  diff +10 -- one un-itemised entry); HT123+124a totals OLIV (its SA-RU lines
+  are OLIV, not grain).  R397's own GRA-TAGGED KU-RO sections are HEADER +
+  NO-TOTAL (untestable), and corpus-wide R397 closure is 60% (15/25).  So
+  grain quantities are summed UNDER MIXED commodity totals rather than in
+  pure-GRA KU-RO lines: KU-RO=total holds, but grain rarely totals ALONE.
+
+==============================================================================
+5.  GRAIN DOSSIER / ACCOUNTING OFFICE  (R433 link)
+------------------------------------------------------------------------------
+
+  Grain-domain tablets by SITE:
+    HT        58
+    KH         9
+    ZA         8
+    ARKH       3
+    PE         2
+    Kyther     1
+    KN         1
+    MA         1
+
+  Grain-domain tablets by FIND-SPOT (HT only carries find-spot):
+    (none)                        25
+    Villa Magazine                19
+    Casa Room 7                   18
+    Casa del Lebete               10
+    Casa Room 9                    9
+    Portico 11 and Room 13         2
+
+  Grain-domain tablets by SCRIBE (GORILA hand):
+    (none)              29
+    HT Scribe 2          7
+    KH Scribe 1          6
+    HT Scribe 6          4
+    ZA Scribe 1          4
+    HT Scribe 8          4
+    HT Scribe 9          4
+    ZA Scribe 2          3
+    HT Scribe 5          3
+    HT Scribe 15         2
+    ARKH Scribe 1        2
+    HT Scribe 4          2
+
+  R340 grain-CLUSTER tablets specifically -- find-spot concentration:
+    Casa Room 7                    6
+    Portico 11 and Room 13         2
+    Casa del Lebete                1
+    Casa Room 9                    1
+    Villa Magazine                 1
+  R340 grain-CLUSTER tablets -- scribe:
+    HT Scribe 6          4
+    (none)               4
+    HT Scribe 21         1
+    HT Scribe 9          1
+    HT Scribe 19         1
+
+  RECONSTRUCTED GRAIN OFFICE:
+   * The DETAILED grain-allocation ledgers (the R340 cluster: HT86a/b,
+     HT95a/b, HT120, HT106, HT2 ...) cluster in the CASA deposit (Casa
+     Room 7 / Casa del Lebete / Casa Room 9) and are dominated by ONE hand,
+     HT Scribe 6 (HT86a/b, HT120, HT123+124a).  This is the R433 'Casa
+     grain/fig' dossier (L2): a single scribe's grain sub-allocation series.
+   * The BULK grain ledgers (large GRA quantities, e.g. HT102 GRA 976,
+     HT43, HT8a) sit in the Villa Magazine -- the main storage archive.
+   * So the grain subsystem is bipartite: a Villa-Magazine BULK-STORAGE
+     ledger group, and a Casa DETAILED-ALLOCATION dossier kept by Scribe 6.
+     [structurally supported; TIER-2]
+
+==============================================================================
+6.  GRAIN ECONOMIC SUMMARY  (R422 link; recorded units)
+------------------------------------------------------------------------------
+
+  TOTAL GRA recorded (all forms, all sites): 5,056.11 units
+  GRA accounting entries (ideogram+numeral): 91
+  Mean grain transaction size              : 55.6 units
+
+  GRA recorded per SITE:
+    site         units  entries    mean
+    HT        4,598.36       64    71.8
+    KH             178        9    19.8
+    ZA          147.25        9    16.4
+    PE           63.50        3    21.2
+    ARKH            60        4    15.0
+    KN               5        1     5.0
+    MA               4        1     4.0
+    -> HT share of recorded grain: 91%  (R422: HT grain-dominated)
+
+  GRA recorded per SUB-TYPE (ligature form):
+    form                 units  entries
+    GRA               3,382.30       50
+    GRA+L4+L4              570        1
+    GRA+PA              366.25       17
+    GRA+L2                 230        1
+    GRA+K+L                114        3
+    GRA+B                   80        2
+    GRA+F                77.50        2
+    GRA+H                   70        1
+    GRA+QE                  65        3
+    GRA+DA                  55        1
+    GRA+KU                  41        7
+    GRA+E                    4        1
+    GRA-TI-E                 1        1
+    GRA+QIf               0.06        1
+
+  LARGEST single grain entries (top 20):
+    rank      qty  tablet        site  token         
+    1         976  HT102         HT    GRA           
+    2         680  HT92          HT    GRA           
+    3         570  HT15          HT    GRA+L4+L4     
+    4         230  HT22          HT    GRA+L2        
+    5         207  HT40          HT    GRA           
+    6         201  HT52b         HT    GRA           
+    7         200  HT34          HT    GRA           
+    8         161  HT21          HT    GRA           
+    9         134  HT40          HT    GRA           
+    10        100  HT116b        HT    GRA           
+    11         90  KH10          KH    GRA           
+    12         74  HT120         HT    GRA+K+L       
+    13         70  HT108         HT    GRA+H         
+    14         70  KH1           KH    GRA+F         
+    15         62  HT120         HT    GRA+PA        
+    16         60  HT120         HT    GRA+B         
+    17         58  HT131a        HT    GRA           
+    18         55  HT133         HT    GRA+DA        
+    19      50.25  ZA6b          ZA    GRA+PA        
+    20         48  HT120         HT    GRA+PA        
+
+  Transaction-size distribution (GRA entries):
+    0-5          25  #########################
+    5-20         23  #######################
+    20-50        24  ########################
+    50-100        9  #########
+    100-500       7  #######
+    500-+         3  ###
+
+==============================================================================
+7.  BOTTOM LINE -- THE LINEAR A GRAIN-ACCOUNTING SUBSYSTEM
+------------------------------------------------------------------------------
+
+Grain is Linear A's most robust commodity domain and its accounting
+subsystem can now be reconstructed end-to-end. The GENERIC grain ideogram
+GRA (110 attestations on 74 tablets, the top commodity) is the quantified
+unit; cereal KIND is marked not by separate logograms but by (a) syllabic
+grain WORDS -- KU-NI-SU ('wheat'-type, R339) and KI-RE-TA2/-NA
+('barley'/krithai, R333) -- and (b) GRA-ADJUNCT CLASSIFIERS (GRA+PA,
+GRA+K+L, GRA+B, GRA+H, GRA+KU ...), which occupy the same line slot as bare
+GRA and so are grain SUB-CLASSES (variety/quality/processing) rather than
+distinct commodities. There is NO HORDEUM logogram: barley is a word, not a
+sign. The R340 grain-cluster tokens are accounting structure, not cereals:
+KU-NI-SU / SA-RU / DI-DE-RU / DA-ME / MI-NU-TE / QE-RA2-U are LINE-ITEM
+RUBRICS (each line-head takes its own quota -- HT95a/b list six in fixed
+order at 10 units, HT86a/b at 20), while A-KA-RU (and A-DU / DA-DU-MA-TA /
+DA-QE-RA) are SECTION HEADERS (PN/heading words, tablet-initial,
+unquantified, scoping a whole list). Grain arithmetic is structurally thin
+-- the detailed grain ledgers are UNSUMMED allocation lists, and bulk-grain
+KU-RO totals usually sum a MIXED column (HT102 KU-RO 1060 = GRA 976 + five
+further lines), so grain is summed under mixed totals rather than in
+pure-GRA KU-RO lines (R397 corpus closure 60%); KU-RO=total holds (R397
+TIER-1) but grain rarely totals ALONE. The subsystem is bipartite and
+archival: a CASA dossier of detailed grain-allocation ledgers kept by a
+single hand (HT Scribe 6 -- the R433 Casa grain/fig set), and a VILLA
+MAGAZINE group of bulk-storage ledgers (HT102 GRA 976 the largest single
+entry). Economically, 5,056.11 recorded grain-units flow through the corpus,
+~91% of them at Hagia Triada, with a strongly right-skewed transaction
+distribution (many small 10-20-unit allocation lines plus a few
+hundred-to-thousand-unit bulk deliveries). BOTTOM LINE: the LinA grain
+subsystem is a two-tier redistributive grain economy -- bulk intake/storage
+at the Villa Magazine and fine-grained sub-allocation in the Casa office --
+recording wheat and barley (and finer GRA sub-classes) as
+syllabically-named, quantitatively-summed GRA entries, centred
+overwhelmingly on Hagia Triada.
+
+==============================================================================
+END OF R445 REPORT
+==============================================================================
