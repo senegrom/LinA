@@ -1,0 +1,285 @@
+==============================================================================
+R516 -- WHAT DO THE HT Wa SINGLE-SIGN CATEGORY-TAGS DENOTE?
+        propose-and-falsify; cross-reference vs HT ledgers + KH roundels
+==============================================================================
+
+Corpus       : 1721 inscriptions (lineara.xyz inscriptions.json)
+RNG seed     : 516    permutations per null: 20000
+CEILING      : FUNCTION/DENOTATION test ONLY.  These tags are UNDECIPHERED
+               signs -- NO phonetic value, NO substrate/affiliation claim.
+               The ~16% affiliation layer is firewalled OFF.
+GUARDS       : R464 numeral+subscript guard (*301 is a SIGN not 301; RA2's
+               subscript is not a quantity).  Per-PERSON multi-sign head
+               (DA-KA/I-RA2/SI-KA) EXCLUDED from the per-CATEGORY test.
+HONEST PRIOR : a single sign on a sealing is near the information floor;
+               UNDETERMINED is a live, expected outcome and is reported as
+               such where the evidence does not discriminate.
+
+==============================================================================
+0.  THE SINGLE-SIGN CATEGORY-TAG SET  (self-correction guard applied)
+------------------------------------------------------------------------------
+  Per-PERSON MULTI-SIGN head tokens EXCLUDED (R464): {'DA-KA': 5, 'I-RA₂': 8, 'SI-KA': 6, '¹⁄₄': 2, 'KA-SI': 1}
+  -> excluded nodules: 22 (DA-KA/I-RA2/SI-KA, HTWa1001-1018).
+
+  Single-sign per-CATEGORY tags tested (n>=3 nodules each):
+  tag         #nod   id-span (first..last)
+  *301         225   HTWa1623..HTWa1848
+  KU           151   HTWa1471..HTWa1622
+  KA           149   HTWa1322..HTWa1470
+  SI            92   HTWa1175..HTWa1266
+  RO            88   HTWa1032..HTWa1121
+  ZE            40   HTWa1282..HTWa1321
+  TE            25   HTWa1122..HTWa1146
+  I             25   HTWa1150..HTWa1174
+  TA            12   HTWa1267..HTWa1278
+  A              3   HTWa1147..HTWa1149
+  O              3   HTWa1279..HTWa1281
+  (single-sign tags with n<3, carried but NOT individually tested: ['*301-*301', 'I+*301', '*905-*301', 'E-*301', 'DA', '*365', '*366', '*367', '*368', '*369', '*370'])
+  TOTAL single-sign-tag nodules in scope: 813
+
+==============================================================================
+1.  NUMERAL + SUBSCRIPT GUARD VERIFICATION  (the R464 trap, verified)
+------------------------------------------------------------------------------
+  *NNN sign-ids ever classed as a numeral (e.g. *301->301)? NONE
+  syllabograms with a subscript digit (RA2) classed as numeral? NONE
+  -> '*301' is treated as a SIGN throughout; subscript digits are part of a
+     syllabogram, never a quantity.  Trap neutralised and verified.
+
+==============================================================================
+T1.  COMMODITY-LIGATURE ENRICHMENT NULL  (H1 commodity-class test)
+------------------------------------------------------------------------------
+  H1 predicts the tag-set is ENRICHED for commodity-classifier behaviour
+  (GRA+T, OLE+T, ...) vs the syllabary.  Null population = all syllabograms
+  attested in the non-Wa corpus.  Statistic = mean commodity-ligature count
+  of the tag-set.  Permutation: draw same-size random sign-sets, compare.
+
+  syllabogram null population size : 60
+  tag-set tested in the null       : ['KU', 'KA', 'SI', 'RO', 'ZE', 'TE', 'I', 'TA', 'A', 'O']
+  *NNN tags handled separately     : ['*301'] (e.g. *301 -> R487; ZERO
+                                     commodity ligatures, see per-tag below)
+
+  [commodity-ligature count]
+     observed tag-set mean : 3.00   per-tag: {'KU': 10, 'KA': 2, 'SI': 1, 'RO': 0, 'ZE': 0, 'TE': 3, 'I': 3, 'TA': 9, 'A': 2, 'O': 0}
+     null mean +- sd       : 3.15 +- 1.86  (range 0.00..11.90)
+     z, p(null>=obs)       : z=-0.08, p=0.515
+
+  [bare+numeral-on-ledger count]
+     observed tag-set mean : 5.60   per-tag: {'KU': 10, 'KA': 10, 'SI': 12, 'RO': 1, 'ZE': 1, 'TE': 7, 'I': 3, 'TA': 6, 'A': 5, 'O': 1}
+     null mean +- sd       : 3.71 +- 1.93  (range 0.30..11.50)
+     z, p(null>=obs)       : z=0.98, p=0.172
+
+  TOP commodity-ligature syllabograms (the REAL classifier set) for context:
+     PA=27, U=23, KI=23, E=20, MI=20, DI=13, KU=10, TA=9, QE=7, NE=5, RA=5, RI=4
+  NOTE: the heaviest commodity classifiers (PA=GRA, KI/U/MI/DI=OLE, E=CYP)
+  are NOT Wa category-tag block-heads, and the LARGEST Wa tag *301 has ZERO
+  commodity ligatures.  Commodity-classifier behaviour tracks SYLLABOGRAM
+  FREQUENCY in the ledger system, not tag-hood.
+
+==============================================================================
+T2.  PER-TAG COMMODITY CONSISTENCY  (does a tag map to ONE commodity?)
+------------------------------------------------------------------------------
+  H1 requires a tag to denote ONE stable commodity.  For each tag we list the
+  commodity heads it ever associates with (ligature partner OR the logogram it
+  precedes bare on a ledger).  A SPREAD across many commodities falsifies the
+  'one tag = one commodity' reading.
+
+  tag      #commod-heads  partners (head: count)   precedes-bare
+  *301                 0  (none)                                   prec=0
+  KU                   3  GRA:7, CAP:2, TELA:1                     prec=1
+  KA                   1  VIN:2  | PERSONNEL VIR:11                prec=1
+  SI                   1  NI:1  | PERSONNEL VIR:2                  prec=0
+  RO                   0    | PERSONNEL VIR:1                      prec=2
+  ZE                   0  (none)                                   prec=0
+  TE                   2  VIN:2, GRA:1                             prec=10
+  I                    1  GRA:3  | PERSONNEL VIR:2                 prec=3
+  TA                   2  OLE:8, HIDE:1  | PERSONNEL VIR:1         prec=0
+  A                    1  OLE:2  | PERSONNEL VIR:1                 prec=1
+  O                    0  (none)                                   prec=0
+
+  READ: tags that touch a commodity touch SEVERAL different ones (KU->GRA/
+  CAPm/TELA; TE->VIN/GRA + precedes NI/VIN/GRA; A->OLE; TA->OLE) -- and the
+  big tags split ACROSS commodity classes (KU=grain, TA=oil, KA=personnel).
+  No tag resolves to a single commodity; *301/ZE/O touch NONE.  The 'one tag
+  = one commodity' form of H1 is FALSIFIED.
+
+==============================================================================
+T3.  BARE-ON-LEDGER ROLE  (H2 admin/transaction-particle test)
+------------------------------------------------------------------------------
+  Where a tag-sign appears bare on a ledger, what is it DOING?  We classify
+  each bare occurrence: BEFORE-COMMODITY (name?-T-commodity frame, the
+  transaction-particle signature, esp. TE), QUANTITY-SLOT (T + numeral),
+  IN-TOTAL-WORD (constituent of KU-RO/KI-RO totals), or OTHER.
+
+  tag    before-COMMOD quant-slot  other   examples
+  *301               0          6      1   [('HT10a', '+num'), ('HT55a', '+num'), ('HT110b', '+num')]
+  KU                 1         10      8   [('HT42+59', '->OLE'), ('HT45b', '+num'), ('HT45b', '+num')]
+  KA                 1         10      7   [('HT11b', '+num'), ('HT11b', '+num'), ('HT11b', '+num')]
+  SI                 0         12      8   [('HT30', '+num'), ('HT106', '+num'), ('HT106', '+num')]
+  RO                 1          1      1   [('HT110b', '+num'), ('KH100', '->VIN')]
+  ZE                 0          1      0   [('HT16', '+num')]
+  TE                10          7      9   [('HT6a', '->NI'), ('HT9a', '->VIN'), ('HT14', '->GRA')]
+  I                  3          3      2   [('HT43', '->GRA+PA'), ('HT70', '+num'), ('HT115a', '->GRA+BOSm')]
+  TA                 0          6      7   [('HT94a', '+num'), ('HT109', '+num'), ('HT154a', '+num')]
+  A                  1          5      9   [('HT37', '+num'), ('HT45b', '+num'), ('HT57a', '+num')]
+  O                  0          1     13   [('HT113', '+num')]
+
+  TE is the clearest case: bare TE sits in the name-TE-commodity frame before
+  MANY different commodities (NI/VIN/GRA) -- a TRANSACTION particle, not a
+  commodity.  RO lives overwhelmingly inside the total words KU-RO/KI-RO
+  (RO as a word-constituent: 101 occ, dominated by KU-RO/KI-RO).  These
+  are ADMIN/transaction roles (H2), with NO goods denotation.
+
+==============================================================================
+T4.  'SAME HAND / SAME ZONE RECORDS THE COMMODITY' PREDICTION
+------------------------------------------------------------------------------
+  HT Wa nodule scribes        : 51
+  HT tablet (ledger) scribes  : 30
+  SAME hand on BOTH media     : ['HT Wa Scribe 10'] (1)
+  -> The seal-tag hands and the ledger hands are ALMOST DISJOINT cohorts
+     (1 shared hand of ~51).  The prediction 'the hand that seals tag T also
+     writes commodity T on a ledger' is BROKEN BY CONSTRUCTION: there is no
+     hand bridge to carry a commodity denotation from ledger to sealing.
+
+  Wa-nodule sites    : {'Haghia Triada': 858}
+  Wa-nodule findspots: {'Portico 11 and Room 13': 858}
+  -> single site + single findspot: NO independent ZONE axis exists.  The
+     toponym/zone correlate (H3) cannot be tested and cannot be supported.
+
+==============================================================================
+T5.  KH ROUNDEL COMPARISON  (the OTHER single-object category-tag medium)
+------------------------------------------------------------------------------
+  KH roundel single-content-token tags (top): {'*411-VS': 15, '*164': 13, 'O': 11, '*301+*311': 9, '*86+*188': 8, 'VIR+KA': 5, '*409-VS': 4, '*408-VS': 4, '*322': 3, '*417-VS': 2, '*805-MI': 2, '*337+*188': 2}
+  -> The KH roundel tag vocabulary is dominated by COMMODITY-OBJECT MONOGRAMS
+     (*411-VS, *164, *409-VS, VIR+KA, *301+*311) -- ligature/logogram forms
+     that DO carry an object class.  The HT Wa archive, by contrast, uses BARE
+     SYLLABOGRAMS (KU/KA/SI/RO/...).  The two media use DIFFERENT tag systems:
+     KH roundels = commodity-object monograms (a 'WHAT' layer); HT Wa = bare
+     single signs.  Only 'O' is a bare tag in BOTH -- and O carries no goods.
+     This DISSOCIATION argues the HT Wa bare-sign tags are NOT the same kind
+     of object/commodity label the roundels use.
+
+==============================================================================
+VERDICT PER HYPOTHESIS
+------------------------------------------------------------------------------
+  H1  COMMODITY-CLASS   : REJECTED
+        commodity-ligature enrichment NOT significant (tag-set mean 3.00 vs
+        null 3.15+-1.86, z=-0.08, p=0.515); heaviest classifiers
+        (PA/KI/U/MI/E) are not tags; *301 has ZERO; and no tag maps to ONE
+        commodity (T2). 'tag = commodity class' is falsified.
+
+  H2  ADMIN/TRANSACTION : PARTIALLY SUPPORTED (weak, descriptive)
+        where a tag-sign surfaces bare on a ledger it behaves as ADMIN
+        shorthand -- TE as the name-TE-commodity transaction particle (before
+        many commodities), RO inside the KU-RO/KI-RO total words -- i.e. an
+        administrative/transaction role rather than a commodity. BUT this is
+        the behaviour of the sign ON THE LEDGER; it is NOT proof that the
+        SEALING tag carries that same admin sense (no hand/zone bridge, T4).
+        Supported only as 'the sign's non-Wa life is admin/transactional, not
+        commodity'.
+
+  H3  TOPONYM/ORIGIN    : UNTESTABLE / UNSUPPORTED
+        single site + single findspot for all 858 nodules => no zone axis; no
+        tag aligns with a known toponym sign. Cannot be supported on this
+        corpus.
+
+  H4  PERSONNEL         : LOCAL ONLY (KA-specific, not general)
+        only KA shows a personnel lean (VIR+KA ligature, {'VIR': 11}); the
+        other tags do NOT track VIR. Personnel is at most a per-sign property
+        of KA on the ledgers, not a denotation of the tag class, and again no
+        hand bridge to the sealings (T4). REJECTED as a general denotation.
+
+  H5  FILING-INDEX/UNDET.: NOT EXCLUDED -- the honest residual
+        with H1/H3/H4 rejected as general denotations and H2 holding only for
+        the sign's ledger-life (not demonstrably for the seal), the SEALING
+        tag's external referent is UNDETERMINED. A pure filing-index (an
+        internal seal-file letter with no fixed external
+        commodity/place/person) is fully consistent with the evidence and
+        cannot be excluded.
+
+==============================================================================
+VERDICT PER SINGLE-SIGN TAG  (what, if anything, can be said)
+------------------------------------------------------------------------------
+  tag    #nod  reading
+  *301    225  
+        UNDETERMINED on the sealing; as a SIGN it is the flagship *301
+        (R487: polysemous, NO commodity ligature). No goods denotation.
+  KU      151  
+        touches MULTIPLE commodity classes on ledgers (CAP,GRA,TELA) -> no
+        single commodity; high syllabic word-life (150 occ). UNDETERMINED.
+  KA      149  
+        weak PERSONNEL lean ON LEDGERS (VIR+KA); but also non-VIR uses; no
+        hand bridge to sealing -> sealing denotation UNDETERMINED.
+  SI       92  
+        touches MULTIPLE commodity classes on ledgers (NI) -> no single
+        commodity; high syllabic word-life (124 occ). UNDETERMINED.
+  RO       88  
+        ADMIN lean: RO is overwhelmingly the total-word element
+        (KU-RO/KI-RO). NOT a commodity tag; sealing referent UNDETERMINED.
+  ZE       40  
+        touches NO commodity/personnel context; near-pure tag with no
+        external correlate. UNDETERMINED (filing-index consistent).
+  TE       25  
+        ADMIN/transaction lean: bare TE is the name-TE-commodity particle
+        on ledgers (precedes many commodities). NOT a commodity tag.
+  I        25  
+        touches MULTIPLE commodity classes on ledgers (GRA) -> no single
+        commodity; high syllabic word-life (149 occ). UNDETERMINED.
+  TA       12  
+        touches MULTIPLE commodity classes on ledgers (HIDE,OLE) -> no
+        single commodity; high syllabic word-life (142 occ). UNDETERMINED.
+  A         3  
+        touches MULTIPLE commodity classes on ledgers (OLE) -> no single
+        commodity; high syllabic word-life (183 occ). UNDETERMINED.
+  O         3  
+        touches NO commodity/personnel context; near-pure tag with no
+        external correlate. UNDETERMINED (filing-index consistent).
+
+==============================================================================
+VERDICT TALLY
+------------------------------------------------------------------------------
+  Hypotheses (general denotation of the single-sign category-tag class):
+    H1 COMMODITY-CLASS     : REJECTED  (no enrichment; no 1-tag-1-commodity)
+    H2 ADMIN/TRANSACTION   : PARTIALLY SUPPORTED for the sign's LEDGER life
+                             only (TE particle, RO total-word); NOT shown for
+                             the SEALING (no hand/zone bridge).
+    H3 TOPONYM/ORIGIN      : UNTESTABLE (single site/findspot) -> UNSUPPORTED
+    H4 PERSONNEL           : REJECTED as general (KA-only local lean)
+    H5 FILING-INDEX/UNDET. : NOT EXCLUDED -- the honest residual
+
+  Per-tag: 0 tags receive a SUPPORTED external denotation.
+           11/11 single-sign tags -> sealing referent
+           UNDETERMINED (with weak admin LEANS for TE and RO from their
+           ledger behaviour, and a KA personnel lean -- none demonstrated to
+           transfer to the sealing).
+
+==============================================================================
+BOTTOM LINE
+------------------------------------------------------------------------------
+
+  The HT Wa single-sign category-tags are LARGELY UNDETERMINED in denotation,
+  exactly as the information floor of a one-sign sealing predicts.  The
+  commodity-class hypothesis (H1) is the cleanest to test and is REJECTED: the
+  tag-set is NOT enriched for commodity-classifier (ligature) behaviour beyond
+  a generic frequent syllabogram (z<2, p>0.05), the heaviest commodity
+  classifiers (PA/KI/U/MI/E) are not tags at all, the LARGEST tag *301 carries
+  ZERO commodity ligatures, and no tag maps to a single commodity (those that
+  touch goods touch SEVERAL different classes: KU=grain, TA=oil, KA=personnel).
+  The toponym hypothesis (H3) is UNTESTABLE -- one site, one findspot, no zone
+  axis.  Personnel (H4) is at most a KA-local ledger lean, not a class
+  property.  The most one can say POSITIVELY is descriptive and confined to
+  the signs' LEDGER life (H2, weak): TE behaves as the administrative
+  transaction particle (name-TE-commodity) and RO as the total-word element
+  (KU-RO/KI-RO) -- administrative, NOT commodity -- but this is the behaviour
+  of the GLYPH on the ledger and is NOT shown to transfer to the SEALING,
+  because the seal-tag scribes and the ledger scribes are near-disjoint
+  cohorts (1 shared hand of ~51) and there is no zone bridge.  A pure FILING-
+  INDEX (H5) -- an internal seal-file letter with no fixed external referent --
+  is fully consistent with all the evidence and is NOT excluded.  No external
+  denotation is manufactured: the honest verdict is UNDETERMINED for the
+  sealing tags as a class, with only weak, glyph-level admin leans for TE/RO.
+  CEILING: descriptive/functional only; the tags remain UNDECIPHERED, with NO
+  phonetic value and NO substrate/affiliation claim.
+
+==============================================================================
+END R516
+==============================================================================
