@@ -1,0 +1,455 @@
+==============================================================================
+R461 -- ONOMASTIC NAME-FORMATION MORPHOLOGY + SITE-CLUSTERING
+==============================================================================
+
+Q1 productive word-edge affixes (prefixes/suffixes) in the NAME pool,
+   tested vs a within-corpus unigram positional null; the -(J)E ending
+   re-located and quantified cleanly.
+Q2 do affixes / name TYPES cluster by site, or is the stock pan-Cretan?
+   contingency + permutation nulls, EFFECT SIZES (Cramer's V, residuals,
+   Jaccard with a hapax guard).
+Q3 affiliation read-out kept DESCRIPTIVE; substrate-L1 link flagged as
+   ~16%-posterior speculation only.
+
+NAME POOL (operational, documented): pure-syllabic, MULTI-sign (>=2),
+NOT a known function/chancery word (KU-RO/PO-TO-KU-RO/KI-RO/SA-RA2/A-DU
+/JE-DI/KU-PA/PO-TO/...).  Logograms, ligatures, the word-divider, metro-
+grams, fractions and numerals are EXCLUDED by the pure-syllabic filter.
+*NNN-bearing name-like tokens are INCLUDED but flagged; an edge sign is
+counted only when that edge position is a real syllabogram.  R444: ~81%
+of this pool is onomastic; the HAPAX subset is ~98% onomastic and is the
+sensitivity stratum.  We do NOT phonotactically gate membership (that
+would be circular).
+
+Permutation budget: edge null 20000, site nulls 20000; seed 20260602.
+
+------------------------------------------------------------------------------
+0. POOL SIZES
+------------------------------------------------------------------------------
+  inscriptions (dict records)                : 1721
+  pure-syllabic TYPES (all)                  : 839
+  ... single-sign (excluded from pool)       : 64
+  NAME pool (pure-syl, >=2 signs, non-func)  : 763 types
+  ... + *NNN name-like tokens (flagged)      : 183 types
+  => FULL NAME POOL                          : 946 types (1232 token occ)
+      HAPAX (count==1)                       : 800 types
+      MIDDLE (count==2)                      : 88 types
+      RECUR (count>=3)                       : 58 types
+  function words removed from pool           : ['A-DU', 'DA-KA', 'DA-QE-RA', 'JE-DI', 'KA-U-DE-TA', 'KI-RO', 'KU-PA', 'KU-RO', 'MA-KA-RI-TE', 'PI-TA-KA-SE', 'PO-TO', 'PO-TO-KU-RO', 'SA-RA2']
+
+  NB 183 *NNN-tokens are in the pool; edges that fall on
+  a *NNN position are not counted as affixes (reported per-table).
+
+==============================================================================
+Q1. PRODUCTIVE WORD-EDGE AFFIXES (vs within-corpus unigram null)
+==============================================================================
+
+Method: for k in {1,2}, rank the k-sign INITIAL and FINAL sequences by
+#TYPES carrying them in the FULL pool; for the top candidates, a Monte-
+Carlo positional null resamples every type's signs i.i.d. from the pool
+unigram distribution (per-type LENGTH fixed) and recounts the edge.
+ENRICHMENT z = (obs - null_mean)/null_sd; two-sided permutation p.  A
+frequent sign sits at edges a lot BY DEFAULT -- only an edge count ABOVE
+the null is evidence of a productive affix.  We report on POOL-ALL and
+re-check the winners on POOL-HAPAX (the ~98%-name stratum).
+
+------------------------------------------------------------------------------
+Q1 :: EDGE AFFIXES on POOL-ALL  (N=946 types)
+------------------------------------------------------------------------------
+
+  1-sign SUFFIX (word-final)  -- 879 types with a real 1-sign final edge; 57 distinct edges
+    edge           #types  null_mu  null_sd       z    p_perm  enrich_x
+    JA                 47     42.3     6.34   +0.74    0.5052      1.11
+    NA                 45     39.2     6.16   +0.95    0.3858      1.15
+    RE                 44     29.4     5.35   +2.74    0.0125      1.50  *
+    TE                 42     26.6     5.07   +3.05    0.0041      1.58  **
+    TI                 40     30.1     5.38   +1.85    0.0893      1.33
+    RA                 36     29.4     5.33   +1.24    0.2516      1.23
+    TA                 32     36.4     5.87   -0.75    0.5167      0.88
+    MI                 29     27.0     5.15   +0.40    0.7407      1.08
+    SI                 28     30.8     5.47   -0.51    0.6899      0.91
+    NE                 27     14.4     3.76   +3.35    0.0029      1.87  **
+    SE                 22     16.4     4.02   +1.39    0.2146      1.34
+    RU                 21     21.0     4.48   -0.00    1.0000      1.00
+
+  1-sign PREFIX (word-initial)  -- 856 types with a real 1-sign initial edge; 57 distinct edges
+    edge           #types  null_mu  null_sd       z    p_perm  enrich_x
+    A                 111     45.8     6.61   +9.86    0.0000      2.42  **
+    I                  52     36.0     5.88   +2.72    0.0142      1.45  *
+    JA                 50     42.3     6.38   +1.20    0.2641      1.18
+    DA                 34     31.8     5.57   +0.39    0.7382      1.07
+    KA                 34     27.2     5.13   +1.33    0.2179      1.25
+    KU                 31     24.8     4.90   +1.27    0.2461      1.25
+    U                  30     16.5     4.06   +3.33    0.0029      1.82  **
+    SI                 28     30.9     5.47   -0.52    0.6898      0.91
+    TA                 26     36.3     5.91   -1.74    0.0894      0.72
+    SA                 25     28.7     5.24   -0.71    0.5481      0.87
+    KI                 24     28.0     5.27   -0.76    0.5190      0.86
+    MA                 24     28.4     5.24   -0.84    0.4678      0.85
+
+  2-sign SUFFIX (word-final)  -- 821 types with a real 2-sign final edge; 596 distinct edges
+    edge           #types  null_mu  null_sd       z    p_perm  enrich_x
+    NA-SI               9      1.2     1.08   +7.26    0.0000      7.64  **
+    MI-NA               7      1.0     1.01   +5.89    0.0004      6.80  **
+    DA-RA               6      0.9     0.94   +5.39    0.0009      6.60  **
+    RI-JA               5      0.9     0.94   +4.34    0.0043      5.52  **
+    RA-ME               5      0.3     0.51   +9.35    0.0000     19.21  **
+    TA-NA               4      1.4     1.18   +2.21    0.1031      2.85
+    NI-TA               4      0.6     0.75   +4.56    0.0049      7.08  **
+    SA-RA               4      0.8     0.91   +3.51    0.0200      4.89  *
+    I-SE                4      0.6     0.76   +4.52    0.0060      7.04  **
+    RE-ZA               4      0.3     0.53   +7.01    0.0003     14.27  **
+    KI-RA               4      0.8     0.89   +3.57    0.0170      4.95  *
+    NA-TE               4      1.0     1.01   +2.95    0.0417      3.95  *
+
+  2-sign PREFIX (word-initial)  -- 802 types with a real 2-sign initial edge; 534 distinct edges
+    edge           #types  null_mu  null_sd       z    p_perm  enrich_x
+    A-TA               10      1.6     1.26   +6.65    0.0000      6.21  **
+    JA-SA               9      1.2     1.09   +7.17    0.0000      7.62  **
+    U-NA                9      0.6     0.79  +10.57    0.0000     14.31  **
+    A-RA                8      1.3     1.15   +5.79    0.0000      6.09  **
+    A-SA                7      1.3     1.13   +5.06    0.0009      5.48  **
+    TA-NA               7      1.4     1.18   +4.76    0.0012      5.03  **
+    A-RE                6      1.3     1.14   +4.10    0.0045      4.56  **
+    A-SI                6      1.4     1.18   +3.94    0.0060      4.37  **
+    I-DA                6      1.1     1.05   +4.65    0.0019      5.39  **
+    I-NA                6      1.4     1.17   +3.97    0.0061      4.38  **
+    A-DA                5      1.4     1.20   +2.97    0.0313      3.50  *
+    A-RI                5      1.0     0.98   +4.14    0.0051      5.20  **
+
+------------------------------------------------------------------------------
+Q1 :: EDGE AFFIXES on POOL-HAPAX (~98% names)  (N=800 types)
+------------------------------------------------------------------------------
+
+  1-sign SUFFIX (word-final)  -- 740 types with a real 1-sign final edge; 57 distinct edges
+    edge           #types  null_mu  null_sd       z    p_perm  enrich_x
+    JA                 41     37.0     5.92   +0.67    0.5440      1.11
+    NA                 39     33.1     5.65   +1.04    0.3375      1.18
+    RE                 38     24.3     4.86   +2.83    0.0098      1.57  *
+    TE                 38     23.3     4.75   +3.10    0.0053      1.63  **
+    TI                 35     26.7     5.06   +1.64    0.1313      1.31
+    RA                 29     25.0     4.95   +0.81    0.4627      1.16
+    TA                 28     31.8     5.54   -0.68    0.5671      0.88
+    MI                 25     22.6     4.66   +0.52    0.6512      1.11
+    SI                 23     24.3     4.83   -0.26    0.8982      0.95
+    NE                 21     12.0     3.47   +2.59    0.0227      1.75  *
+    SE                 17     13.7     3.66   +0.91    0.4307      1.24
+    KI                 17     24.3     4.85   -1.51    0.1511      0.70
+
+  1-sign PREFIX (word-initial)  -- 724 types with a real 1-sign initial edge; 57 distinct edges
+    edge           #types  null_mu  null_sd       z    p_perm  enrich_x
+    A                  96     39.3     6.13   +9.24    0.0000      2.44  **
+    JA                 45     37.0     5.86   +1.37    0.1988      1.22
+    I                  41     29.4     5.31   +2.18    0.0476      1.39  *
+    KA                 28     21.5     4.60   +1.41    0.2034      1.30
+    DA                 27     26.8     5.07   +0.05    1.0000      1.01
+    U                  25     13.7     3.69   +3.06    0.0070      1.82  **
+    KU                 23     20.5     4.49   +0.56    0.6294      1.12
+    TA                 23     31.8     5.52   -1.60    0.1224      0.72
+    MA                 21     24.0     4.83   -0.61    0.6238      0.88
+    DU                 20     17.1     4.10   +0.70    0.5468      1.17
+    QA                 20      9.9     3.15   +3.20    0.0052      2.02  **
+    SI                 20     24.3     4.85   -0.88    0.4460      0.82
+
+  2-sign SUFFIX (word-final)  -- 693 types with a real 2-sign final edge; 530 distinct edges
+    edge           #types  null_mu  null_sd       z    p_perm  enrich_x
+    NA-SI               7      0.9     0.96   +6.34    0.0003      7.59  **
+    MI-NA               6      0.9     0.93   +5.54    0.0005      6.92  **
+    DA-RA               6      0.8     0.88   +5.95    0.0004      7.80  **
+    RI-JA               5      0.8     0.91   +4.61    0.0030      6.07  **
+    NA-TE               4      0.9     0.93   +3.32    0.0236      4.47  *
+    TA-RE               4      0.9     0.94   +3.31    0.0237      4.48  *
+    PA-JA               4      0.7     0.82   +4.06    0.0094      5.95  **
+    PU₂-RE              4      0.1     0.34  +11.53    0.0001     34.92  **
+    SA-NE               4      0.3     0.57   +6.43    0.0006     12.22  **
+
+  2-sign PREFIX (word-initial)  -- 676 types with a real 2-sign initial edge; 477 distinct edges
+    edge           #types  null_mu  null_sd       z    p_perm  enrich_x
+    A-TA                9      1.4     1.20   +6.31    0.0001      6.22  **
+    U-NA                8      0.5     0.73  +10.28    0.0000     15.20  **
+    A-RA                7      1.1     1.07   +5.49    0.0003      6.18  **
+    A-SA                7      1.1     1.04   +5.72    0.0006      6.55  **
+    JA-SA               7      1.0     1.00   +5.97    0.0002      6.91  **
+    A-RE                6      1.1     1.06   +4.61    0.0027      5.42  **
+    I-NA                6      1.1     1.06   +4.62    0.0014      5.33  **
+    TA-NA               6      1.2     1.10   +4.35    0.0026      4.97  **
+    A-DA                5      1.2     1.12   +3.39    0.0166      4.10  *
+    A-SI                5      1.1     1.05   +3.72    0.0117      4.54  *
+    I-KU                5      0.7     0.84   +5.15    0.0020      7.20  **
+    JA-DI               5      0.8     0.89   +4.74    0.0015      6.25  **
+
+------------------------------------------------------------------------------
+Q1b. THE -(J)E ENDING, RE-LOCATED AND QUANTIFIED CLEANLY
+------------------------------------------------------------------------------
+R342/R351 flagged word-final -(J)E (e.g. -JE, and a broader final-E
+class) as the strongest substrate-affiliation cue.  Here we quantify it
+WITHIN the name pool against the unigram null, two ways:
+  (i)  final single sign == JE   (the narrow -JE ending)
+  (ii) final single sign vowel-quality E (JE, RE, ME, NE, SE, TE, DE,
+       KE, PE, QE, WE, ZE, E, A2->no): the broad 'ends in -E' class.
+
+  [POOL-ALL] narrow -JE final: 7/879 edged types (0.8%); unigram-null exp 2.9 (p_class 0.3%), z=+2.39
+  [POOL-HAPAX] narrow -JE final: 6/740 edged types (0.8%); unigram-null exp 2.5 (p_class 0.3%), z=+2.18
+  [POOL-RECUR] narrow -JE final: 0/56 edged types (0.0%); unigram-null exp 0.0 (p_class 0.0%), z=+0.00
+
+  [POOL-ALL] broad -E final : 190/879 edged types (21.6%); unigram-null exp 121.2 (p_class 13.8%), z=+6.73
+  [POOL-HAPAX] broad -E final : 160/740 edged types (21.6%); unigram-null exp 101.9 (p_class 13.8%), z=+6.20
+  [POOL-RECUR] broad -E final : 13/56 edged types (23.2%); unigram-null exp 8.3 (p_class 14.8%), z=+1.78
+
+  -JE-final name types (n=7): site = dominant site group
+    *306-TA-JE           x2   [OTHER:1,OTHER:1]
+    A-JE                 x1   [OTHER:1]
+    A-TA-NA-JE           x1   [OTHER:1]
+    KA-JE                x1   [KN:1]
+    RI-TA-JE             x1   [KH:1]
+    SE-JE                x1   [OTHER:1]
+    TA-NA-MA-JE          x1   [OTHER:1]
+
+  READOUT: the unigram null already EXPECTS many -E finals because
+  E-vowel syllabograms are common; the honest test is whether final-E is
+  ENRICHED above that (z).  The narrow -JE ending is rarer and its z is
+  the cleaner affiliation-relevant figure.  See Q3 for the (flagged)
+  substrate interpretation; R342/R351's chi-square=81.33 was computed on
+  a DIFFERENT (sign-context) contingency, not directly comparable to
+  this within-pool edge enrichment -- we report both framings, not one
+  inflated number.
+
+==============================================================================
+Q2. SITE-CLUSTERING OF NAMING TRADITIONS
+==============================================================================
+
+------------------------------------------------------------------------------
+Q2.0  POOL DISTRIBUTION BY SITE
+------------------------------------------------------------------------------
+  site     #types(primary)   #type-occ
+  HT                   427         572
+  KH                    80         114
+  PH                    45          53
+  KN                    59          60
+  ZA                    97         125
+  OTHER                238         296
+  TOTAL                946        1220
+
+  CONFOUND stated up front: HT dominates the corpus (1110/1721 inscr).
+  Any 'HT-enriched' affix is partly a sampling artefact; the permutation
+  nulls below PRESERVE the site marginals, so they test for clustering
+  ABOVE the sample-size imbalance.
+
+------------------------------------------------------------------------------
+Q2a. AFFIX x SITE CONTINGENCY  (do edge-affixes localise to a site?)
+------------------------------------------------------------------------------
+For each leading 1-sign edge affix we cross-tabulate (has affix vs not) x
+site over the pool TYPES (each type -> its primary site), chi-square with
+a PERMUTATION reference (site labels shuffled, marginals fixed), Cramer's
+V, and the largest standardized residual (which site drives it).
+
+  affix      #types    chi2 dof   p_perm  CramV  top-residual cell
+  JA  -fin       47     2.5   5   0.7894   0.05  ZA r=-1.3 (obs 2 exp 4.8)
+  NA  -fin       45     1.7   5   0.8856   0.04  OTHER r=-0.7 (obs 9 exp 11.3)
+  RE  -fin       44     0.9   5   0.9695   0.03  OTHER r=-0.6 (obs 9 exp 11.1)
+  TE  -fin       42    16.8   5   0.0072   0.13  OTHER r=+2.9 (obs 20 exp 10.6)
+  TI  -fin       40    11.5   5   0.0433   0.11  KN r=+2.2 (obs 6 exp 2.5)
+  RA  -fin       36    11.0   5   0.0495   0.11  KN r=+1.8 (obs 5 exp 2.2)
+  TA  -fin       32     4.1   5   0.5374   0.07  KH r=+1.4 (obs 5 exp 2.7)
+  MI  -fin       29     5.6   5   0.3404   0.08  ZA r=+1.8 (obs 6 exp 3.0)
+  A  -ini       111    27.5   5   0.0001   0.17  HT r=-3.4 (obs 26 exp 50.1)
+  I  -ini        52     9.9   5   0.0749   0.10  HT r=-1.7 (obs 15 exp 23.5)
+  JA  -ini       50    53.8   5   0.0000   0.24  KN r=+4.5 (obs 11 exp 3.1)
+  DA  -ini       34     7.2   5   0.1999   0.09  HT r=+1.7 (obs 22 exp 15.3)
+  KA  -ini       34     4.0   5   0.5598   0.06  OTHER r=-1.2 (obs 5 exp 8.6)
+  KU  -ini       31    14.0   5   0.0182   0.12  HT r=+2.4 (obs 23 exp 14.0)
+  U  -ini        30     4.9   5   0.4208   0.07  OTHER r=+1.6 (obs 12 exp 7.5)
+  SI  -ini       28     2.4   5   0.8010   0.05  HT r=+0.9 (obs 16 exp 12.6)
+
+  Interpretation: small Cramer's V (<~0.1) = negligible association even
+  if p is small (large N makes tiny effects 'significant').  A LOCAL
+  onomastic signature needs BOTH p_perm small AND a non-trivial V with a
+  large residual at one site.
+
+------------------------------------------------------------------------------
+Q2b. NAME-TYPE SHARING ACROSS SITES  (Jaccard, hapax-inflation guarded)
+------------------------------------------------------------------------------
+Pairwise Jaccard of the name-TYPE sets attested at each site pair.  The
+prior audit DOWNGRADED a Jaccard inflated by hapaxes, so we report FOUR
+views: (A) all pool types, (B) RECUR-only (count>=3; hapaxes removed),
+(C) a TOKEN-SHUFFLE permutation effect size (site labels permuted across
+token-occurrences; per-site totals + per-type counts preserved), run on
+the full pool, the RECUR set, AND a confound-controlled RECUR putative-
+NAME subset (commodity/cult/support vocabulary removed).
+
+  (A) ALL pool types -- pairwise Jaccard (|shared| / |union|):
+       HT           KH           PH           KN           ZA        OTHER
+    HT       --     0.016(8)  0.011(5)  0.002(1)  0.021(11)  0.009(6)
+    KH    0.016(8)     --     0.007(1)  0.000(0)  0.005(1)  0.012(4)
+    PH    0.011(5)  0.007(1)     --     0.000(0)  0.000(0)  0.007(2)
+    KN    0.002(1)  0.000(0)  0.000(0)     --     0.000(0)  0.013(4)
+    ZA    0.021(11)  0.005(1)  0.000(0)  0.000(0)     --     0.014(5)
+    OTHER  0.009(6)  0.012(4)  0.007(2)  0.013(4)  0.014(5)     --   
+
+  (B) RECUR-only types (count>=3; hapax tail removed):
+       HT           KH           PH           ZA        OTHER
+    HT       --     0.065(3)  0.095(4)  0.064(3)  0.059(3)
+    KH    0.065(3)     --     0.000(0)  0.062(1)  0.167(3)
+    PH    0.095(4)  0.000(0)     --     0.000(0)  0.125(2)
+    ZA    0.064(3)  0.062(1)  0.000(0)     --     0.100(2)
+    OTHER  0.059(3)  0.167(3)  0.125(2)  0.100(2)     --   
+
+  (C) TOKEN-SHUFFLE null for mean pairwise cross-site Jaccard across
+      ['HT', 'KH', 'ZA', 'PH', 'KN'].  Site labels permuted across token-occurrences
+      (per-site token totals + per-type token counts preserved); the
+      observed value is the multi-site attestation Jaccard of views
+      (A)/(B).  This is the honest pan-Cretan test.
+
+    ALL pool types   : obs J=0.0061  null=0.0353+-0.0040  z=-7.27  p=0.0000   (N=714 types, 924 tok)
+    RECUR types only : obs J=0.0311  null=0.1228+-0.0136  z=-6.75  p=0.0000   (N=52 types, 198 tok)
+
+    RECUR putative-NAME : obs J=0.0451  null=0.1141+-0.0167  z=-4.14  p=0.0000   (N=35 types, 118 tok)
+        (RECUR minus R446 commodity/grain/cult-formula lexical core and
+         minus *NNN-VS support tags -- isolates names from genre vocab)
+
+    INTERPRETATION:
+    - RECUR (all): sharing BELOW null (z=-6.75) -- recurring
+      forms are MORE site-partitioned than a shared-stock null.
+    - RECUR putative-NAME: STILL below null (z=-4.14, p=0.000)
+      after removing commodity/cult/support vocabulary.  TAKEN AT FACE
+      VALUE this says recurring names are more site-bound than chance
+      -- BUT the token-shuffle null is TOO LIBERAL here and this is
+      almost certainly a CONFOUND, not a local-onomasticon discovery:
+        (i) it treats a name's N occurrences as N independent draws,
+            but they are mostly WITHIN-ARCHIVE repetition (one local
+            individual listed several times in a single HT/ZA dossier
+            = ~1 naming event, not N exchangeable tokens);
+        (ii) an ADMINISTRATIVE corpus is site-internal by nature -- HT
+            scribes record HT people, ZA scribes ZA people -- so a
+            recurring name sits at one site EVEN UNDER a fully pan-
+            Cretan name-FORMATION system applied to locally-recorded
+            individuals.  'Recorded at one site' != 'a distinct local
+            naming tradition';
+        (iii) N is tiny (35 types, 118 tok) and the signal is carried
+            by a few single-site forms (Q2c: *86-RO/SI-PI-KI/DU-RE-
+            ZA-SE at ZA, DA-RI-DA/SI-KA at HT), several of which may
+            still be lexical/opaque rather than personal names.
+      So the DESCRIPTIVE fact is 'recurring forms are recorded within-
+      site' (expected for an archive); it does NOT license a claim of
+      site-specific onomastica.  Direct evidence for a PAN-CRETAN name
+      STOCK is the affix-level result: the productive word-edge
+      affixes (A-, U-, -NE/-TE/-RE, the 2-sign families) appear at ALL
+      analysable sites and show only WEAK site association (Q2a
+      Cramer's V mostly <0.1) -- a shared name-FORMATION system.
+
+  NB hapax types (800 of 946) sit at one site by construction and CANNOT
+  be shared, so the full-pool J is near-zero TRIVIALLY (dominated by
+  unshareable singletons).  The RECUR rows are the informative tests; the
+  RECUR-putative-NAME row is the confound-controlled headline.  This
+  token-shuffle replaces an earlier degenerate primary-site permutation
+  (one site per type forces J=0); it is the corrected null.
+
+------------------------------------------------------------------------------
+Q2c. SITE-ENRICHED INDIVIDUAL NAME TYPES (Fisher, recurring types only)
+------------------------------------------------------------------------------
+For each RECUR type (count>=3, so enrichment is testable) we test its
+token distribution: is it concentrated at one site beyond that site's
+share of pool tokens?  2x2 Fisher (this-type-at-site vs pool-at-site).
+Reported only where two-sided p<0.05; this catches genuine local names.
+
+  type              site   occ@site  tot  enrich   fisher_p  kind
+  *411-VS           KH           15   15    10.7     0.0000  SUPPORT
+  A-TA-I-*301-WA-JA OTHER        11   11     4.1     0.0000  LEXICAL
+  JA-SA-SA-RA-ME    OTHER         7    7     4.1     0.0000  LEXICAL
+  SI-RU-TE          OTHER         7    7     4.1     0.0000  LEXICAL
+  *408-VS           KH            4    4    10.7     0.0001  SUPPORT
+  *86-RO            KH            4    4    10.7     0.0001  name?
+  I-PI-NA-MA        OTHER         6    6     4.1     0.0002  LEXICAL
+  *409-VS           KH            4    5     8.6     0.0003  SUPPORT
+  *28B-NU-MA-RE     ZA            3    3     9.8     0.0011  name?
+  DU-RE-ZA-SE       ZA            3    3     9.8     0.0011  name?
+  SI-PI-KI          ZA            3    3     9.8     0.0011  name?
+  I-RA₂             HT            8    8     2.1     0.0023  LEXICAL
+  U-NA-KA-NA-SI     OTHER         4    4     4.1     0.0034  LEXICAL
+  KA-PA             HT            6    6     2.1     0.0105  LEXICAL
+  SA-RU             HT            6    6     2.1     0.0105  LEXICAL
+  SI-KA             HT            6    6     2.1     0.0105  name?
+  A-JA              OTHER         3    3     4.1     0.0142  name?
+  KU-NI-SU          HT            5    5     2.1     0.0224  LEXICAL
+  *21F-*118         ZA            2    3     6.5     0.0292  name?
+  JA-SA             OTHER         3    4     3.1     0.0465  name?
+  *306-TU           HT            4    4     2.1     0.0481  name?
+  DA-ME             HT            4    4     2.1     0.0481  LEXICAL
+  DA-RI-DA          HT            4    4     2.1     0.0481  name?
+  DA-SI-*118        HT            4    4     2.1     0.0481  LEXICAL
+  KI-RE-TA-NA       HT            4    4     2.1     0.0481  LEXICAL
+
+  Of the 25 site-concentrated recurring forms, 15 are tagged LEXICAL/SUPPORT (commodity/grain/cult/vase) and
+  10 are putative names ('name?').  The strongest NON-HT
+  concentrations (*411-VS/*408-VS/*86-RO at KH; *28B-NU-MA-RE/
+  DU-RE-ZA-SE/SI-PI-KI at ZA) are mostly support tags or genre
+  vocabulary, NOT clearly personal names -- consistent with the Q2b
+  control: the site-partition signal is largely a GENRE/commodity
+  effect, with only a thin residue of genuinely site-local names.
+
+  CAVEAT: with HT supplying most tokens, 'HT-enriched' is the easy
+  direction; the informative hits are NON-HT concentrations (KH/ZA/PH).
+  Hapax types are excluded here (untestable, and the source of the prior
+  Jaccard inflation).  The 'kind' column flags commodity/cult/support
+  vocabulary so the genre confound is visible per-row.
+
+==============================================================================
+Q3. AFFILIATION READ-OUT  (DESCRIPTIVE facts vs ~16%-posterior
+    substrate speculation -- kept strictly separate)
+==============================================================================
+
+DESCRIPTIVE (robust, this round):
+  - The pool's word-FINAL inventory is dominated by a small set of CV
+    signs; some are ENRICHED at the final edge above the unigram null
+    (see Q1 z-scores), others are not.  Word-INITIAL position shows its
+    own enriched signs.  These are sign-sequence regularities, NOT
+    reconstructed morphemes -- we do not read LinA phonetically.
+  - The narrow -JE ending is a real but MINORITY word-final pattern; its
+    enrichment z (Q1b) is the clean within-pool figure, distinct from
+    R342/R351's sign-context chi-square=81.33 (a different test).
+  - Site clustering: affix x site associations are WEAK (Cramer's V
+    mostly <0.1, a few <=0.25 driven by single cells, e.g. JA- initial
+    at KN).  The recurring-FORM set is more site-partitioned than a
+    token-shuffle null, but that signal is largely a GENRE/commodity
+    effect (site-bound commodity/grain rubrics, cult formulae, vase
+    tags); the confound-controlled recurring-NAME subset is the honest
+    onomastic readout (see Q2b RECUR-putative-NAME row).  The hapax NAME
+    tail is unshareable by construction, so direct name-sharing across
+    sites is largely untestable -- the defensible statement is that there
+    is NO strong site-local PERSONAL-NAME signature beyond a thin residue
+    and the genre/commodity vocabulary that genuinely localises.
+
+SPECULATIVE AFFILIATION (FLAGGED -- ~16% posterior, OFF the descriptive
+record):
+  IF a word-final affix family (e.g. final -E / -JE) is genuinely
+  productive AND were a inherited morpheme of the substrate L1, that
+  would be consistent with (but does NOT establish) a non-Greek, possibly
+  Anatolian/'Eteocretan' affiliation.  This is explicitly a ~16%-
+  posterior conjecture: a productive name-suffix is equally compatible
+  with an isolate or any L1, and 'the affix is morpheme X of language Y'
+  is OFF-LIMITS without phonetic readings we do not have.
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+  NAME POOL = 946 multi-sign syllabic non-function types (800 hapax).
+  Most edge-ENRICHED single-sign affixes (z vs unigram null, POOL-ALL):
+    word-FINAL  : -NE (z=+3.5, 27/14x); -TE (z=+3.0, 42/27x); -RE (z=+2.8, 44/29x); -TI (z=+1.9, 40/30x); -RA (z=+1.2, 36/29x)
+    word-INITIAL: A- (z=+10.0, 111/46x); U- (z=+3.4, 30/16x); I- (z=+2.7, 52/36x); KA- (z=+1.3, 34/27x); KU- (z=+1.2, 31/25x)
+  -JE ending: 7 pool types carry it (narrow, z~+2.4); the broad
+    final-E class is the strong, clean enrichment (190/879 types, 22%,
+    z~+6.7 vs unigram null).
+  Site clustering (token-shuffle Jaccard null, RECUR types, ['HT', 'KH', 'ZA', 'PH', 'KN']):
+    full RECUR set        obs=0.031 null=0.123 z=-6.75 p=0.000  (BELOW null = partitioned)
+    RECUR putative-NAME   obs=0.045 null=0.114 z=-4.14 p=0.000  (confound-controlled)
+    => the partition is largely a GENRE/commodity effect; affix x site
+       Cramer's V all <~0.25 (mostly <0.1).  No strong PERSONAL-NAME
+       site signature; hapax names unshareable by construction.
+
+  This file's numbers are the descriptive layer; the substrate-L1
+  interpretation is the flagged ~16%-posterior speculation in Q3.
+
+==============================================================================
+END R461
+==============================================================================
