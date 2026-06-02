@@ -1,0 +1,550 @@
+==============================================================================
+R477 -- THE LINEAR A CHANCERY CLOSED-CLASS FUNCTION-WORD INVENTORY
+==============================================================================
+
+Corpus: E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 inscriptions)
+
+  SCOPE. A LEXICAL CENSUS of the small closed class of recurring NON-name,
+  NON-commodity, NON-numeral OPERATOR words that carry the administration's
+  bookkeeping grammar on the LinA tablets (KU-RO 'total', PO-TO-KU-RO 'grand
+  total', KI-RO 'owed', SA-RA2, A-DU 'assessment?'). Built as a SYSTEM:
+  inclusion criterion, per-candidate profile, operator-relation map, and an
+  operator-vs-name/toponym/religious decision per candidate. The positional
+  entry-TEMPLATE (R478) and document-GENRE classification (R476) are OUT of
+  scope.
+
+  DISCIPLINE (post-audit). ROBUST DESCRIPTIVE layer, kept SEPARATE from the
+  ~16%-posterior substrate-affiliation inference. The administrative
+  readings (KU-RO='total' etc., the editors' glosses) are USED
+  descriptively; NO phonetic / etymological claim is made about any
+  operator. N is stated per candidate and small-N is hard-hedged; NULLs /
+  ambiguities -- above all A-DU operator-vs-toponym -- are reported
+  prominently. Numeral parsing guards the R464 subscript-digit hazard
+  ('*'=logogram id, subscripts are not numerals).
+
+==============================================================================
+0.  INCLUSION CRITERION  (and why the closed class is a FUNCTIONAL set)
+------------------------------------------------------------------------------
+
+  CRUX FINDING (discovery probe). When the whole corpus is filtered for
+  tokens that are NEITHER name-like, NOR commodity logograms, NOR numerals,
+  the RESIDUAL recurring set is essentially EMPTY (only editorial
+  fraction-readings like 'double mina', '.3', '13/20'). The chancery
+  operators do NOT fall out as residuals: KU-RO, PO-TO-KU-RO, KI-RO, SA-RA2
+  and A-DU are all FORMALLY AB-syllabic words that PASS the R471
+  personal-name SHAPE filter. Token shape therefore CANNOT separate
+  operators from personal names -- the closed class is a FUNCTIONAL set,
+  defined by ROLE.
+
+  A token is admitted to the chancery closed class iff ALL hold:
+    (i)   it RECURS (>= 2 documents);
+    (ii)  it is AB-syllabic (the operators are name-shaped -- not a logogram,
+          not a numeral, not a '+' ligature / '*NNN' id);
+    (iii) it occupies the structural OPERATOR slot on the TABLET ledgers --
+          LINE-INITIAL, introducing or closing a quantity / commodity column
+          (a header or a total) -- and is NOT itself the head of a quantified
+          PERSONAL entry (a 'NAME + commodity + numeral' ledger row);
+    (iv)  it is NOT confined to RELIGIOUS supports (the libation formula is a
+          SEPARATE closed class) nor to SEALING NODULES (single-word tags).
+  Plus the editors' English GLOSS is used as corroborating evidence where it
+  exists ('total' / 'grand total' / 'owed' / 'assessment?').
+
+  This criterion is deliberately CONSERVATIVE on slot: a token that sits in
+  the doc-medial entry-line slot followed by a quantity -- exactly like a
+  contributor NAME -- is classified NAME/TOPONYM, NOT operator, even if
+  frequent. That is the test that separates the R471 toponym flags (DA-RE /
+  DA-ME / MA-DI / PA3-NI) from the true operators.
+
+==============================================================================
+1.  THE CANDIDATE INVENTORY, RANKED BY ATTESTATION
+------------------------------------------------------------------------------
+
+  token            #docs  #occ  verdict                    gloss
+  --------------------------------------------------------------------------
+  KU-RO               34    37  OPERATOR                   "total"
+  SA-RA₂              20    20  OPERATOR                   (none)
+  KI-RO               12    16  OPERATOR                   "owed"
+  A-DU                10    10  OPERATOR / TOPONYM (AMBIGUOUS) "assessment"?
+  I-RA₂                8     8  SEALING-TAG                (none)
+  DA-RE                7     7  NAME / TOPONYM             (none)
+  JA-SA-SA-RA-ME       7     7  RELIGIOUS                  this dedication
+  SI-RU-TE             7     7  RELIGIOUS                  divine
+  MA-DI                6     6  NAME / TOPONYM             (none)
+  SI-KA                6     6  SEALING-TAG                (none)
+  I-PI-NA-MA           6     6  RELIGIOUS                  a favour
+  DA-ME                4     4  NAME / TOPONYM             (none)
+  U-NA-KA-NA-SI        4     4  RELIGIOUS                  requesting
+  PO-TO-KU-RO          2     2  OPERATOR                   "grand total"
+  PA₃-NI               2     2  NAME / TOPONYM             (none)
+  SA-RA                2     2  UNDETERMINED               (none)
+
+  READING. Five tokens form the SECURE / candidate chancery core (KU-RO >>
+  SA-RA2 > KI-RO > A-DU >> PO-TO-KU-RO by attestation). The tier-B tokens
+  (DA-RE/DA-ME/MA-DI/PA3-NI/SA-RA) and tier-R tokens (JA-SA-SA-RA-ME etc.)
+  are shown for explicit adjudication and are NOT part of the chancery class
+  (see section 4). TO-SO -- a Linear B total word -- is ABSENT from this
+  LinA corpus (checked: 0 occurrences).
+
+==============================================================================
+2.  PER-CANDIDATE PROFILES  (attestation, sites, supports, slot, neighbours)
+------------------------------------------------------------------------------
+
+--- TIER A: established / candidate operators ---
+
+### KU-RO   (N=37 occ on 34 docs)   VERDICT: OPERATOR
+    editors' gloss : {'"total"': 37}
+    sites          : {'Haghia Triada': 35, 'Phaistos': 1, 'Zakros': 1}
+    supports       : {'Tablet': 36, 'Stone vessel': 1}
+    doc-slot       : {'DOC-MEDIAL': 21, 'DOC-FINAL': 12, 'DOC-INITIAL': 3, 'STANDALONE': 1}
+    line-position  : {'LINE-INIT': 37}
+    right-neighbour: commodity 6/37, numeral 29/37 ; top: {'31': 2, '10': 2, '$': 2, '20': 2, '24': 1}
+    left-neighbour : top {'^': 37}
+    line carries a numeral 35/37 ; a commodity 6/37
+    on a doc that also has KU-RO: 37/37
+      decision: gloss {'"total"': 37}; 37/37 line-initial total/deficit operator
+    attestations (tid | slot | line-pos | line):
+      HT9a         DOC-FINAL   LINE-INIT  | KU-RO 31 ³⁄₄
+      HT9b         DOC-FINAL   LINE-INIT  | KU-RO 24
+      HT11a        DOC-MEDIAL  LINE-INIT  | KU-RO 10
+      HT11b        DOC-FINAL   LINE-INIT  | KU-RO 180
+      HT13         DOC-FINAL   LINE-INIT  | KU-RO 130 ¹⁄₂
+      HT25b        DOC-INITIAL LINE-INIT  | KU-RO 16
+      HT25b        DOC-FINAL   LINE-INIT  | KU-RO 52
+      HT27a        DOC-MEDIAL  LINE-INIT  | KU-RO 335
+      HT39         DOC-MEDIAL  LINE-INIT  | KU-RO *414+A 100
+      HT40         DOC-MEDIAL  LINE-INIT  | KU-RO
+      ... (+27 more)
+
+### PO-TO-KU-RO   (N=2 occ on 2 docs)   VERDICT: OPERATOR
+    editors' gloss : {'"grand total"': 2}
+    sites          : {'Haghia Triada': 2}
+    supports       : {'Tablet': 2}
+    doc-slot       : {'DOC-FINAL': 2}
+    line-position  : {'LINE-INIT': 2}
+    right-neighbour: commodity 0/2, numeral 2/2 ; top: {'97': 1, '451': 1}
+    left-neighbour : top {'^': 2}
+    line carries a numeral 2/2 ; a commodity 0/2
+    on a doc that also has KU-RO: 1/2
+      decision: gloss {'"grand total"': 2}; 2/2 line-initial total/deficit
+      operator
+    attestations (tid | slot | line-pos | line):
+      HT122b       DOC-FINAL   LINE-INIT  | PO-TO-KU-RO 97
+      HT131b       DOC-FINAL   LINE-INIT  | PO-TO-KU-RO 451 ¹⁄₂
+
+### KI-RO   (N=16 occ on 12 docs)   VERDICT: OPERATOR
+    editors' gloss : {'"owed"': 16}
+    sites          : {'Haghia Triada': 16}
+    supports       : {'Tablet': 16}
+    doc-slot       : {'DOC-MEDIAL': 9, 'DOC-FINAL': 4, 'DOC-INITIAL': 3}
+    line-position  : {'LINE-INIT': 14, 'LINE-MED': 2}
+    right-neighbour: commodity 1/16, numeral 8/16 ; top: {'$': 5, '³⁄₄': 2, '197': 1, '400': 1, 'CYP': 1}
+    left-neighbour : top {'^': 14, '*188': 1, 'MA-KA-RI-TE': 1}
+    line carries a numeral 9/16 ; a commodity 2/16
+    on a doc that also has KU-RO: 9/16
+      decision: gloss {'"owed"': 16}; 14/16 line-initial total/deficit operator
+    attestations (tid | slot | line-pos | line):
+      HT1          DOC-MEDIAL  LINE-INIT  | KI-RO 197
+      HT15         DOC-FINAL   LINE-MED   | *188 KI-RO 400
+      HT30         DOC-MEDIAL  LINE-INIT  | KI-RO CYP 8
+      HT34         DOC-MEDIAL  LINE-INIT  | KI-RO 37
+      HT37         DOC-MEDIAL  LINE-INIT  | KI-RO
+      HT55a        DOC-INITIAL LINE-INIT  | KI-RO
+      HT88         DOC-MEDIAL  LINE-INIT  | KI-RO
+      HT93b        DOC-FINAL   LINE-INIT  | KI-RO
+      HT94b        DOC-INITIAL LINE-INIT  | KI-RO
+      HT117a       DOC-INITIAL LINE-MED   | MA-KA-RI-TE KI-RO U-MI-NA-SI
+      ... (+6 more)
+
+### SA-RA₂   (N=20 occ on 20 docs)   VERDICT: OPERATOR
+    editors' gloss : (untranslated / blank)
+    sites          : {'Haghia Triada': 20}
+    supports       : {'Tablet': 20}
+    doc-slot       : {'DOC-MEDIAL': 17, 'DOC-INITIAL': 1, 'STANDALONE': 1, 'DOC-FINAL': 1}
+    line-position  : {'LINE-INIT': 20}
+    right-neighbour: commodity 18/20, numeral 1/20 ; top: {'GRA': 8, 'CYP': 5, 'OLE+DI': 1, '*308': 1, '*401+*304': 1}
+    left-neighbour : top {'^': 20}
+    line carries a numeral 15/20 ; a commodity 18/20
+    on a doc that also has KU-RO: 4/20
+      decision: 20/20 line-initial; right-neighbour a commodity 18/20, a numeral
+      1/20; never heads a personal entry; untranslated chancery term
+    attestations (tid | slot | line-pos | line):
+      HT18         DOC-MEDIAL  LINE-INIT  | SA-RA₂ GRA 10
+      HT28a        DOC-MEDIAL  LINE-INIT  | SA-RA₂ OLE+DI 1
+      HT28b        DOC-MEDIAL  LINE-INIT  | SA-RA₂ GRA 20
+      HT30         DOC-MEDIAL  LINE-INIT  | SA-RA₂ CYP
+      HT32         DOC-MEDIAL  LINE-INIT  | SA-RA₂ *308 ¹⁄₂
+      HT33         DOC-INITIAL LINE-INIT  | SA-RA₂ *401+*304
+      HT34         DOC-MEDIAL  LINE-INIT  | SA-RA₂ MI+JA+KA
+      HT90         DOC-MEDIAL  LINE-INIT  | SA-RA₂ GRA 20
+      HT93a        DOC-MEDIAL  LINE-INIT  | SA-RA₂ 20
+      HT94a        DOC-MEDIAL  LINE-INIT  | SA-RA₂ CYP 5
+      ... (+10 more)
+
+### A-DU   (N=10 occ on 10 docs)   VERDICT: OPERATOR / TOPONYM (AMBIGUOUS)
+    editors' gloss : {'"assessment"?': 10}
+    sites          : {'Haghia Triada': 7, 'Khania': 2, 'Tylissos': 1}
+    supports       : {'Tablet': 10}
+    doc-slot       : {'DOC-INITIAL': 6, 'DOC-MEDIAL': 3, 'STANDALONE': 1}
+    line-position  : {'LINE-INIT': 10}
+    right-neighbour: commodity 4/10, numeral 0/10 ; top: {'$': 4, '*307+*387': 1, 'VIR+KA': 1, 'GRA': 1, 'TE': 1}
+    left-neighbour : top {'^': 10}
+    line carries a numeral 5/10 ; a commodity 6/10
+    on a doc that also has KU-RO: 2/10
+      decision: header slot (7/10 doc-initial), gloss 'assessment?'; BUT
+      multi-site ({'Haghia Triada': 7, 'Khania': 2, 'Tylissos': 1}), productive
+      base (A-DU-RE/-ZA/-KU-MI-NA) -> could be a toponym; R471 flags it
+    attestations (tid | slot | line-pos | line):
+      HT85a        DOC-INITIAL LINE-INIT  | A-DU *307+*387 VIR+[?]
+      HT86a        DOC-MEDIAL  LINE-INIT  | A-DU
+      HT88         DOC-INITIAL LINE-INIT  | A-DU VIR+KA 20
+      HT92         DOC-MEDIAL  LINE-INIT  | A-DU GRA 680
+      HT95b        DOC-INITIAL LINE-INIT  | A-DU
+      HT99a        DOC-INITIAL LINE-INIT  | A-DU
+      HT133        STANDALONE  LINE-INIT  | A-DU TE GRA+DA 55
+      KH11         DOC-INITIAL LINE-INIT  | A-DU ZA CYP ¹⁄₁₆
+      KH23         DOC-INITIAL LINE-INIT  | A-DU
+      TY3a         DOC-MEDIAL  LINE-INIT  | A-DU OLE+KI 51
+
+--- TIER B: R471 toponym FLAGS + frequent name-shaped look-alikes ---
+    (adjudicated operator-vs-name/toponym; NOT part of the chancery class)
+
+### DA-RE   (N=7 occ on 7 docs)   VERDICT: NAME / TOPONYM
+    editors' gloss : (untranslated / blank)
+    sites          : {'Haghia Triada': 5, 'Palaikastro': 1, 'Khania': 1}
+    supports       : {'Tablet': 6, '4-sided bar': 1}
+    doc-slot       : {'DOC-MEDIAL': 6, 'DOC-FINAL': 1}
+    line-position  : {'LINE-INIT': 7}
+    right-neighbour: commodity 1/7, numeral 6/7 ; top: {'2': 2, '1': 1, '16': 1, '4': 1, '72': 1}
+    left-neighbour : top {'^': 7}
+    line carries a numeral 6/7 ; a commodity 1/7
+    on a doc that also has KU-RO: 2/7
+      decision: 6/7 in doc-medial entry-line slot (NAME+qty/commodity), no
+      operator gloss -> a ledger ENTRY head, not an operator
+    attestations (tid | slot | line-pos | line):
+      HT7a         DOC-MEDIAL  LINE-INIT  | DA-RE 1
+      HT10a        DOC-MEDIAL  LINE-INIT  | DA-RE 16 ¹⁄₂
+      HT10b        DOC-MEDIAL  LINE-INIT  | DA-RE 2
+      HT85a        DOC-MEDIAL  LINE-INIT  | DA-RE 4
+      HT122b       DOC-MEDIAL  LINE-INIT  | DA-RE 2
+      PK3          DOC-MEDIAL  LINE-INIT  | DA-RE 72
+      KH104        DOC-FINAL   LINE-INIT  | DA-RE GRA
+
+### DA-ME   (N=4 occ on 4 docs)   VERDICT: NAME / TOPONYM
+    editors' gloss : (untranslated / blank)
+    sites          : {'Haghia Triada': 4}
+    supports       : {'Tablet': 4}
+    doc-slot       : {'DOC-MEDIAL': 4}
+    line-position  : {'LINE-INIT': 4}
+    right-neighbour: commodity 2/4, numeral 2/4 ; top: {'10': 2, 'GRA+B': 1, 'GRA+K+L': 1}
+    left-neighbour : top {'^': 4}
+    line carries a numeral 4/4 ; a commodity 2/4
+    on a doc that also has KU-RO: 0/4
+      decision: 4/4 in doc-medial entry-line slot (NAME+qty/commodity), no
+      operator gloss -> a ledger ENTRY head, not an operator
+    attestations (tid | slot | line-pos | line):
+      HT86a        DOC-MEDIAL  LINE-INIT  | DA-ME GRA+B 20
+      HT95a        DOC-MEDIAL  LINE-INIT  | DA-ME 10
+      HT95b        DOC-MEDIAL  LINE-INIT  | DA-ME 10
+      HT120        DOC-MEDIAL  LINE-INIT  | DA-ME GRA+K+L 74
+
+### MA-DI   (N=6 occ on 6 docs)   VERDICT: NAME / TOPONYM
+    editors' gloss : (untranslated / blank)
+    sites          : {'Haghia Triada': 5, 'Phaistos': 1}
+    supports       : {'Tablet': 6}
+    doc-slot       : {'DOC-MEDIAL': 6}
+    line-position  : {'LINE-INIT': 6}
+    right-neighbour: commodity 1/6, numeral 5/6 ; top: {'2': 1, '4': 1, '1': 1, '5': 1, '15': 1}
+    left-neighbour : top {'^': 6}
+    line carries a numeral 6/6 ; a commodity 1/6
+    on a doc that also has KU-RO: 2/6
+      decision: 6/6 in doc-medial entry-line slot (NAME+qty/commodity), no
+      operator gloss -> a ledger ENTRY head, not an operator
+    attestations (tid | slot | line-pos | line):
+      HT3          DOC-MEDIAL  LINE-INIT  | MA-DI 2
+      HT69         DOC-MEDIAL  LINE-INIT  | MA-DI 4
+      HT85b        DOC-MEDIAL  LINE-INIT  | MA-DI 1
+      HT97a        DOC-MEDIAL  LINE-INIT  | MA-DI 5
+      HT118        DOC-MEDIAL  LINE-INIT  | MA-DI 15
+      PH(?)31a     DOC-MEDIAL  LINE-INIT  | MA-DI *21M 1
+
+### PA₃-NI   (N=2 occ on 2 docs)   VERDICT: NAME / TOPONYM
+    editors' gloss : (untranslated / blank)
+    sites          : {'Haghia Triada': 2}
+    supports       : {'Tablet': 2}
+    doc-slot       : {'DOC-MEDIAL': 2}
+    line-position  : {'LINE-INIT': 2}
+    right-neighbour: commodity 1/2, numeral 1/2 ; top: {'12': 1, 'GRA+PA': 1}
+    left-neighbour : top {'^': 2}
+    line carries a numeral 2/2 ; a commodity 2/2
+    on a doc that also has KU-RO: 2/2
+      decision: 2/2 in doc-medial entry-line slot (NAME+qty/commodity), no
+      operator gloss -> a ledger ENTRY head, not an operator
+    attestations (tid | slot | line-pos | line):
+      HT85a        DOC-MEDIAL  LINE-INIT  | PA₃-NI 12
+      HT102        DOC-MEDIAL  LINE-INIT  | PA₃-NI GRA+PA 33
+
+### SA-RA   (N=2 occ on 2 docs)   VERDICT: UNDETERMINED
+    editors' gloss : (untranslated / blank)
+    sites          : {'Haghia Triada': 1, 'Samothrace': 1}
+    supports       : {'Tablet': 1, 'Nodule': 1}
+    doc-slot       : {'DOC-INITIAL': 1, 'STANDALONE': 1}
+    line-position  : {'LINE-INIT': 1, 'LINE-MED': 1}
+    right-neighbour: commodity 0/2, numeral 0/2 ; top: {'TE': 2}
+    left-neighbour : top {'^': 1, 'JA-SA': 1}
+    line carries a numeral 1/2 ; a commodity 1/2
+    on a doc that also has KU-RO: 0/2
+      decision: mixed profile; N=2, hedge
+    attestations (tid | slot | line-pos | line):
+      HT62+73      DOC-INITIAL LINE-INIT  | SA-RA TE VIN
+      SAMWa1       STANDALONE  LINE-MED   | JA-SA SA-RA TE 10 ¹⁄₁₆
+
+--- TIER R: religious / sealing look-alikes (excluded from chancery) ---
+
+### JA-SA-SA-RA-ME   (N=7 occ on 7 docs)   VERDICT: RELIGIOUS
+    editors' gloss : {'this dedication': 7}
+    sites          : {'Iouktas': 3, 'Platanos': 1, 'Psykhro': 1, 'Troullos': 1, 'Palaikastro': 1}
+    supports       : {'Stone vessel': 6, 'Metal object': 1}
+    doc-slot       : {'DOC-INITIAL': 3, 'STANDALONE': 2, 'DOC-FINAL': 1, 'DOC-MEDIAL': 1}
+    line-position  : {'LINE-INIT': 3, 'LINE-MED': 2, 'LINE-FINAL': 2}
+    right-neighbour: commodity 1/7, numeral 0/7 ; top: {'$': 5, 'U-NA-KA-NA-SI': 1, 'TA-NU-NI-KI-NA': 1}
+    left-neighbour : top {'^': 3, 'JA-DI-KI-TU': 1, 'I-NA-TA-I-ZU-DI-SI-KA': 1, 'U-QE-TI': 1}
+    line carries a numeral 1/7 ; a commodity 4/7
+    on a doc that also has KU-RO: 0/7
+      decision: 7/7 on religious supports (libation formula, not chancery)
+    attestations (tid | slot | line-pos | line):
+      IOZa2        DOC-INITIAL LINE-MED   | A-TA-I-*301-WA-JA JA-DI-KI-TU JA-SA-SA-RA-ME U-NA-KA-NA-SI I
+      IOZa6        STANDALONE  LINE-FINAL | TA-NA-I-*301-U-TI-NU I-NA-TA-I-ZU-DI-SI-KA JA-SA-SA-RA-ME
+      IOZa9        DOC-INITIAL LINE-INIT  | JA-SA-SA-RA-ME
+      PLZf1        STANDALONE  LINE-MED   | TA WI-TE-JA-MU U-QE-TI JA-SA-SA-RA-ME TA-NU-NI-KI-NA NI-NU-N
+      PSZa2        DOC-FINAL   LINE-FINAL | TA-NA-I-*301-TI 𐄌-JA-TI JA-SA-SA-RA-ME
+      TLZa1        DOC-MEDIAL  LINE-INIT  | JA-SA-SA-RA-ME
+      PKZa27       DOC-INITIAL LINE-INIT  | JA-SA-SA-RA-ME
+
+### I-RA₂   (N=8 occ on 8 docs)   VERDICT: SEALING-TAG
+    editors' gloss : (untranslated / blank)
+    sites          : {'Haghia Triada': 8}
+    supports       : {'Nodule': 8}
+    doc-slot       : {'STANDALONE': 8}
+    line-position  : {'LINE-INIT': 8}
+    right-neighbour: commodity 0/8, numeral 0/8 ; top: {'$': 8}
+    left-neighbour : top {'^': 8}
+    line carries a numeral 0/8 ; a commodity 0/8
+    on a doc that also has KU-RO: 0/8
+      decision: 8/8 standalone single-word nodule tags (not a ledger operator)
+    attestations (tid | slot | line-pos | line):
+      HTWa1006     STANDALONE  LINE-INIT  | I-RA₂
+      HTWa1007     STANDALONE  LINE-INIT  | I-RA₂
+      HTWa1008     STANDALONE  LINE-INIT  | I-RA₂
+      HTWa1009     STANDALONE  LINE-INIT  | I-RA₂
+      HTWa1010     STANDALONE  LINE-INIT  | I-RA₂
+      HTWa1011     STANDALONE  LINE-INIT  | I-RA₂
+      HTWa1012     STANDALONE  LINE-INIT  | I-RA₂
+      HTWa1013     STANDALONE  LINE-INIT  | I-RA₂
+
+### SI-KA   (N=6 occ on 6 docs)   VERDICT: SEALING-TAG
+    editors' gloss : (untranslated / blank)
+    sites          : {'Haghia Triada': 6}
+    supports       : {'Nodule': 6}
+    doc-slot       : {'STANDALONE': 6}
+    line-position  : {'LINE-INIT': 6}
+    right-neighbour: commodity 0/6, numeral 0/6 ; top: {'$': 6}
+    left-neighbour : top {'^': 6}
+    line carries a numeral 0/6 ; a commodity 0/6
+    on a doc that also has KU-RO: 0/6
+      decision: 6/6 standalone single-word nodule tags (not a ledger operator)
+    attestations (tid | slot | line-pos | line):
+      HTWa1014     STANDALONE  LINE-INIT  | SI-KA
+      HTWa1015     STANDALONE  LINE-INIT  | SI-KA
+      HTWa1016     STANDALONE  LINE-INIT  | SI-KA
+      HTWa1017     STANDALONE  LINE-INIT  | SI-KA
+      HTWa1018     STANDALONE  LINE-INIT  | SI-KA
+      HTWa1028     STANDALONE  LINE-INIT  | SI-KA
+
+### SI-RU-TE   (N=7 occ on 7 docs)   VERDICT: RELIGIOUS
+    editors' gloss : {'divine': 7}
+    sites          : {'Iouktas': 3, 'Kophinas': 1, 'Syme': 1, 'Troullos': 1, 'Vrysinas': 1}
+    supports       : {'Stone vessel': 7}
+    doc-slot       : {'DOC-FINAL': 4, 'STANDALONE': 3}
+    line-position  : {'LINE-FINAL': 4, 'LINE-INIT': 3}
+    right-neighbour: commodity 0/7, numeral 0/7 ; top: {'$': 5, 'TA-NA-RA-TE-U-TI-NU': 1, 'I-DI': 1}
+    left-neighbour : top {'^': 3, 'I-PI-NA-MA': 3, 'SE-KA-NA-SI': 1}
+    line carries a numeral 0/7 ; a commodity 1/7
+    on a doc that also has KU-RO: 0/7
+      decision: 7/7 on religious supports (libation formula, not chancery)
+    attestations (tid | slot | line-pos | line):
+      IOZa2        DOC-FINAL   LINE-INIT  | SI-RU-TE TA-NA-RA-TE-U-TI-NU I
+      IOZa14       STANDALONE  LINE-INIT  | SI-RU-TE I-DI
+      IOZa15       STANDALONE  LINE-FINAL | I-PI-NA-MA SI-RU-TE
+      KOZa1        DOC-FINAL   LINE-FINAL | I-PI-NA-MA SI-RU-TE
+      SYZa3        STANDALONE  LINE-FINAL | A-TA-I-*301-WA-JA SE-KA-NA-SI SI-RU-TE
+      TLZa1        DOC-FINAL   LINE-FINAL | U-NA-KA-NA I-PI-NA-MA SI-RU-TE
+      VRYZa1       DOC-FINAL   LINE-INIT  | SI-RU-TE
+
+### I-PI-NA-MA   (N=6 occ on 6 docs)   VERDICT: RELIGIOUS
+    editors' gloss : {'a favour': 6}
+    sites          : {'Iouktas': 2, 'Kophinas': 1, 'Troullos': 1, 'Vrysinas': 1, 'Apodoulou': 1}
+    supports       : {'Stone vessel': 6}
+    doc-slot       : {'DOC-INITIAL': 3, 'DOC-FINAL': 2, 'STANDALONE': 1}
+    line-position  : {'LINE-INIT': 3, 'LINE-MED': 2, 'LINE-FINAL': 1}
+    right-neighbour: commodity 0/6, numeral 0/6 ; top: {'SI-RU-TE': 3, '$': 2, 'I-KU-PA₃-NA-TU-NA-TE': 1}
+    left-neighbour : top {'^': 3, 'U-NA-KA-NA-SI': 1, 'U-NA-KA-NA': 1, 'NA-SI': 1}
+    line carries a numeral 0/6 ; a commodity 1/6
+    on a doc that also has KU-RO: 0/6
+      decision: 6/6 on religious supports (libation formula, not chancery)
+    attestations (tid | slot | line-pos | line):
+      IOZa2        DOC-INITIAL LINE-FINAL | A-TA-I-*301-WA-JA JA-DI-KI-TU JA-SA-SA-RA-ME U-NA-KA-NA-SI I
+      IOZa15       STANDALONE  LINE-INIT  | I-PI-NA-MA SI-RU-TE
+      KOZa1        DOC-FINAL   LINE-INIT  | I-PI-NA-MA SI-RU-TE
+      TLZa1        DOC-FINAL   LINE-MED   | U-NA-KA-NA I-PI-NA-MA SI-RU-TE
+      VRYZa1       DOC-INITIAL LINE-INIT  | I-PI-NA-MA
+      APZa2        DOC-INITIAL LINE-MED   | NA-SI I-PI-NA-MA I-KU-PA₃-NA-TU-NA-TE
+
+### U-NA-KA-NA-SI   (N=4 occ on 4 docs)   VERDICT: RELIGIOUS
+    editors' gloss : {'requesting': 4}
+    sites          : {'Iouktas': 2, 'Kophinas': 1, 'Palaikastro': 1}
+    supports       : {'Stone vessel': 4}
+    doc-slot       : {'DOC-FINAL': 2, 'DOC-INITIAL': 1, 'DOC-MEDIAL': 1}
+    line-position  : {'LINE-INIT': 3, 'LINE-MED': 1}
+    right-neighbour: commodity 0/4, numeral 0/4 ; top: {'$': 3, 'I-PI-NA-MA': 1}
+    left-neighbour : top {'^': 3, 'JA-SA-SA-RA-ME': 1}
+    line carries a numeral 0/4 ; a commodity 1/4
+    on a doc that also has KU-RO: 0/4
+      decision: 4/4 on religious supports (libation formula, not chancery)
+    attestations (tid | slot | line-pos | line):
+      IOZa2        DOC-INITIAL LINE-MED   | A-TA-I-*301-WA-JA JA-DI-KI-TU JA-SA-SA-RA-ME U-NA-KA-NA-SI I
+      IOZa9        DOC-FINAL   LINE-INIT  | U-NA-KA-NA-SI
+      KOZa1        DOC-MEDIAL  LINE-INIT  | U-NA-KA-NA-SI
+      PKZa27       DOC-FINAL   LINE-INIT  | U-NA-KA-NA-SI
+
+==============================================================================
+3.  OPERATOR-RELATION MAP  (how the secure operators relate)
+------------------------------------------------------------------------------
+
+  Co-occurrence among the five tier-A operators (shared documents):
+      KI-RO          + KU-RO          : 5 doc(s)
+      KU-RO          + SA-RA₂         : 4 doc(s)
+      KI-RO          + SA-RA₂         : 2 doc(s)
+      A-DU           + KU-RO          : 2 doc(s)
+      A-DU           + KI-RO          : 1 doc(s)
+      A-DU           + SA-RA₂         : 1 doc(s)
+      KU-RO          + PO-TO-KU-RO    : 1 doc(s)
+
+  PO-TO-KU-RO ('grand total'):
+      HT122b     co-hosts KU-RO subtotal(s): YES
+      HT131b     co-hosts KU-RO subtotal(s): no
+  RELATION: PO-TO-KU-RO is the apex total-of-totals; on HT122b it sits
+  DOC-FINAL after the KU-RO subtotals and (R459) numerically tops them
+  (within one unit). HT131b's PO-TO-KU-RO has no surviving KU-RO subtotals
+  (damaged). PO-TO-KU-RO DOMINATES KU-RO in the total hierarchy.
+
+  KI-RO ('owed' / deficit):  12 docs; 5 ALSO carry their own KU-RO.
+      KI-RO+KU-RO docs: ['HT88', 'HT94b', 'HT117a', 'HT123+124a', 'HT123+124b']
+  RELATION: KI-RO is the deficit operator. On its arrears SUB-LIST form
+  (HT88, HT94b) KI-RO heads a list of debtors that is closed by its OWN
+  KU-RO subtotal (R469: a deficit sub-account, totalled like any other
+  section). Elsewhere it is a standalone owed-amount ledger line (HT1 KI-RO
+  197, no KU-RO at all). So KI-RO sub-lists NEST a KU-RO inside the arrears
+  block.
+
+  SA-RA2:  20 docs; 4 co-host a KU-RO total.
+      SA-RA2+KU-RO docs: ['HT94a', 'HT100', 'HT102', 'HT130']
+  RELATION: SA-RA2 is a LINE-INITIAL commodity-DISBURSEMENT header -- almost
+  always 'SA-RA2 <COMMODITY> <numeral>' (GRA, CYP, OLE, *308, VIR ...). It
+  introduces a quantified commodity allocation; only a minority of its
+  documents also carry a KU-RO, so it is a transaction/disbursement marker
+  that FEEDS quantities into the ledger rather than a total itself. It is
+  the one secure operator the editors leave UNTRANSLATED.
+
+  A-DU ('assessment'?):  10 docs across 3 sites; 2 co-host KU-RO.
+  RELATION (HEDGED): A-DU is the most DOC-INITIAL operator (a document
+  OPENER / header) and is glossed 'assessment?'. But unlike the other four
+  it is MULTI-SITE (HT, KH, TY) and the base is PRODUCTIVE (A-DU-RE,
+  A-DU-ZA, A-DU-KU-MI-NA, A-DU-NI-TA-NA -- each a hapax at a different
+  site), which is more typical of a TOPONYM than a pure function word. Its
+  operator status is therefore the principal NULL/ambiguity of this census.
+
+  THE MAP (compact):
+      A-DU?  ......  document OPENER / header  ('assessment?'; ambiguous: poss. toponym)
+      SA-RA2 ......  commodity-disbursement header  (SA-RA2 + COMMODITY + qty)
+      <entries> ...  NAME + commodity + numeral rows  (the ledger body; R478 territory)
+      KI-RO  ......  deficit lines / arrears sub-lists  (a KI-RO sub-list nests its own KU-RO)
+      KU-RO  ......  section SUBTOTAL / total  ('total')
+      PO-TO-KU-RO .  GRAND total of the KU-RO subtotals  ('grand total'; apex)
+
+==============================================================================
+4.  DECISION PER CANDIDATE  (operator / name / toponym / religious / undet.)
+------------------------------------------------------------------------------
+
+  token            verdict                        rationale
+  --------------------------------------------------------------------------
+  KU-RO            OPERATOR                       gloss {'"total"': 37}; 37/37 line-initial total/deficit oper
+  SA-RA₂           OPERATOR                       20/20 line-initial; right-neighbour a commodity 18/20, a num
+  KI-RO            OPERATOR                       gloss {'"owed"': 16}; 14/16 line-initial total/deficit opera
+  A-DU             OPERATOR / TOPONYM (AMBIGUOUS) header slot (7/10 doc-initial), gloss 'assessment?'; BUT mul
+  I-RA₂            SEALING-TAG                    8/8 standalone single-word nodule tags (not a ledger operato
+  DA-RE            NAME / TOPONYM                 6/7 in doc-medial entry-line slot (NAME+qty/commodity), no o
+  JA-SA-SA-RA-ME   RELIGIOUS                      7/7 on religious supports (libation formula, not chancery)
+  SI-RU-TE         RELIGIOUS                      7/7 on religious supports (libation formula, not chancery)
+  MA-DI            NAME / TOPONYM                 6/6 in doc-medial entry-line slot (NAME+qty/commodity), no o
+  SI-KA            SEALING-TAG                    6/6 standalone single-word nodule tags (not a ledger operato
+  I-PI-NA-MA       RELIGIOUS                      6/6 on religious supports (libation formula, not chancery)
+  DA-ME            NAME / TOPONYM                 4/4 in doc-medial entry-line slot (NAME+qty/commodity), no o
+  U-NA-KA-NA-SI    RELIGIOUS                      4/4 on religious supports (libation formula, not chancery)
+  PO-TO-KU-RO      OPERATOR                       gloss {'"grand total"': 2}; 2/2 line-initial total/deficit o
+  PA₃-NI           NAME / TOPONYM                 2/2 in doc-medial entry-line slot (NAME+qty/commodity), no o
+  SA-RA            UNDETERMINED                   mixed profile; N=2, hedge
+
+  SECURE OPERATORS (chancery closed class) : ['KU-RO', 'PO-TO-KU-RO', 'KI-RO', 'SA-RA₂']
+  AMBIGUOUS / UNDETERMINED                 : ['A-DU', 'SA-RA']
+  NAME / TOPONYM (excluded; entry-line slot): ['DA-RE', 'DA-ME', 'MA-DI', 'PA₃-NI']
+  RELIGIOUS / SEALING (excluded)           : ['JA-SA-SA-RA-ME', 'I-RA₂', 'SI-KA', 'SI-RU-TE', 'I-PI-NA-MA', 'U-NA-KA-NA-SI']
+
+  CROSS-CHECK against the R471 toponym flags (A-DU / DA-RE / DA-ME /
+  PA3-NI). DA-RE, DA-ME, MA-DI and PA3-NI all sit in the doc-MEDIAL
+  entry-line slot ('TOKEN + commodity/numeral'), identical to a contributor
+  NAME row, and carry NO operator gloss -> they are ledger ENTRY heads
+  (names / toponyms), NOT chancery operators. This CONFIRMS R471's exclusion
+  of them from the name-distinct operator class while keeping them OUT of
+  the operator set here. A-DU alone among the flags has a header slot + an
+  administrative gloss, hence its OPERATOR/TOPONYM ambiguity is genuine and
+  unresolved.
+
+  SA-RA (no subscript, N=2) is a distinct, rare token (HT62+73 'SA-RA TE
+  VIN'; SAMWa1 'JA-SA SA-RA TE') and must NOT be conflated with SA-RA2
+  (subscript 2, N=20): different spelling, different (sparser) profile; left
+  UNDETERMINED. The libation set (JA-SA-SA-RA-ME 'this dedication',
+  SI-RU-TE, I-PI-NA-MA, U-NA-KA-NA-SI) is a SEPARATE religious closed class
+  on stone/metal dedicatory objects -- excluded here. I-RA2 and SI-KA are
+  single-word HT NODULE tags (the HTWa sealing series), not ledger
+  operators.
+
+==============================================================================
+5.  BOTTOM LINE
+------------------------------------------------------------------------------
+
+  The Linear A chancery closed class is SMALL: a functional set of ~4 SECURE
+  operators plus 1 ambiguous, all FORMALLY name-shaped (so undetectable by
+  spelling -- the class is defined by ROLE/SLOT + the editors'
+  administrative gloss). The secure members, by attestation, are KU-RO
+  'total' (34 docs), SA-RA2 (a line-initial commodity-DISBURSEMENT header,
+  20 docs, untranslated), KI-RO 'owed'/deficit (12 docs), and PO-TO-KU-RO
+  'grand total' (2 docs, the apex total-of-totals). They form a coherent
+  TOTAL HIERARCHY: SA-RA2 introduces quantified commodity allocations into
+  the ledger body; KU-RO subtotals a section; PO-TO-KU-RO tops the KU-RO
+  subtotals; KI-RO marks deficits, and a KI-RO arrears sub-list NESTS its
+  own KU-RO. A-DU 'assessment?' (10 docs) is the document-OPENER header but
+  is the principal NULL: it is MULTI-SITE with a PRODUCTIVE base
+  (A-DU-RE/-ZA/-KU-MI-NA), so OPERATOR-vs-TOPONYM is genuinely UNRESOLVED
+  (R471 flags it). The other R471 flags -- DA-RE, DA-ME, MA-DI, PA3-NI --
+  are NOT operators: they sit in the doc-medial NAME-entry slot (TOKEN +
+  commodity + numeral) with no operator gloss, i.e. contributor
+  names/toponyms. The libation-formula words (JA-SA-SA-RA-ME 'this
+  dedication', SI-RU-TE, I-PI-NA-MA, U-NA-KA-NA-SI) are a SEPARATE religious
+  closed class, and I-RA2 / SI-KA are sealing-nodule tags -- all excluded.
+  TO-SO (Linear B 'so much') is ABSENT. Net: the chancery closed class is
+  KU-RO / PO-TO-KU-RO / KI-RO / SA-RA2 (secure) + A-DU (ambiguous) -- about
+  5 items, HT-centred, with no phonetic claim attached.
+
+==============================================================================
+END OF R477 REPORT
+==============================================================================
