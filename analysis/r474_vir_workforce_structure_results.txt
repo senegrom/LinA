@@ -1,0 +1,332 @@
+==============================================================================
+R474 -- THE VIR PERSONNEL / WORKFORCE STRUCTURE (LinA labour-economy)
+==============================================================================
+
+Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json
+  inscriptions (dict records)        : 1721
+  VIR-bearing inscriptions           : 48
+  VIR occurrences (tokens)           : 58
+  distinct VIR forms                 : 15
+
+HEADCOUNT GUARDS (R464 self-defence) -- a VIR headcount counts ONLY IF the
+token IMMEDIATELY after VIR is a plain ASCII / Aegean-block INTEGER; never a
+'*NNN' sign-id, a subscript inside a sign-name, the U+1076B damage mark, or a
+fraction.  Reconciliation of the 58 VIR occurrences:
+  occurrences with a guarded INTEGER headcount : 36
+  occurrences whose next token is a FRACTION    : 1  (recorded, NOT summed as integers)
+  occurrences whose next token is DAMAGE U+1076B: 2  (excluded)
+  occurrences with NO adjacent integer (sign/PN/none/end): 19
+  -> 36 + 1 + 2 + 19 = 58  (checks out)
+
+R464 trap CAUGHT in the data: HT122b reads VIR+[?] then '*306-KI-TA2' (a
+SIGN token, NOT a count) then '7'; the guard correctly does NOT read 306 or
+the subscript 2 as a headcount, and does NOT auto-attribute the non-adjacent
+'7'.  KH9 reads VIR+*307 then '1/16' (a fraction, not 1).  Both handled.
+
+==============================================================================
+1.  VIR CENSUS  (every occurrence: form, headcount, document, site, label)
+------------------------------------------------------------------------------
+
+id          site support   VIR-form                head label    prev>VIR>next
+------------------------------------------------------------------------------
+HT100       HT   Tablet    VIR+KA                    58 -        ''>VIR>'58'
+HT100       HT   Tablet    VIR+*313a                 16 *313a    '5'>VIR>'16'
+HT102       HT   Tablet    VIR+[?]                    - [?]      '33'>VIR>'GRA+PA'
+HT105       HT   Tablet    VIR+[?]                  234 [?]      '\U0001076b'>VIR>'234'
+HT105       HT   Tablet    VIR+[?]                  235 [?]      'SA-RA₂'>VIR>'235'
+HT108       HT   Tablet    VIR+[?]                    1 [?]      'KI-RE-TA-NA'>VIR>'1'
+HT119       HT   Tablet    VIR+[?]                   67 [?]      '34'>VIR>'67'
+HT11a       HT   Tablet    VIR+[?]-I                  3 [?]      '1'>VIR>'3'
+HT122b      HT   Tablet    VIR+[?]                    - [?]      '*346'>VIR>'*306-KI-TA₂'
+HT127b      HT   Tablet    VIR+*313c                 24 *313c    '72'>VIR>'24'
+HT128b      HT   Tablet    VIR+[?]-*329               - *329     '6'>VIR>'GRA+KU'
+HT25b       HT   Tablet    VIR+[?]                   28 [?]      'I-TI'>VIR>'28'
+HT25b       HT   Tablet    VIR+[?]                   24 [?]      '28'>VIR>'24'
+HT26b       HT   Tablet    VIR+[?]                    9 [?]      '*406VAS+KE'>VIR>'9'
+HT27a       HT   Tablet    VIR+[?]                   90 [?]      '*307'>VIR>'90'
+HT27a       HT   Tablet    VIR+[?]                   42 [?]      '5'>VIR>'42'
+HT28a       HT   Tablet    VIR+KA-VIN                 6 -        '3'>VIR>'6'
+HT58        HT   Tablet    VIR+[?]                    - [?]      'QE-TI-RA-DU'>VIR>'OLE+U'
+HT62+73     HT   Tablet    VIR+[?]                    4 [?]      'KA'>VIR>'4'
+HT66        HT   Tablet    VIR+[?]                    - [?]      'ZU'>VIR>'DI'
+HT68        HT   Tablet    VIR+[?]                    4 [?]      'JU'>VIR>'4'
+HT72        HT   Tablet    SI-VIR+[?]               dmg [?]      ''>VIR>'\U0001076b'
+HT7a        HT   Tablet    VIR+[?]                    - [?]      'QE-TI'>VIR>'I-RU-JA'
+HT84        HT   Tablet    VIR+[?]                  dmg [?]      'NU-TI'>VIR>'\U0001076b'
+HT85a       HT   Tablet    VIR+[?]                    - [?]      '*307+*387'>VIR>'DA-RI-DA'
+HT88        HT   Tablet    VIR+KA                    20 -        'A-DU'>VIR>'20'
+HT89        HT   Tablet    VIR+*313a                 13 *313a    '24'>VIR>'13'
+HT93a       HT   Tablet    VIR+[?]-I                  6 [?]      '5'>VIR>'6'
+HT93a       HT   Tablet    VIR+[?]                   10 [?]      '20'>VIR>'10'
+HT94a       HT   Tablet    VIR+[?]                   62 [?]      'KA-PA'>VIR>'62'
+HT94a       HT   Tablet    VIR+*313b                 18 *313b    '7'>VIR>'18'
+HT97a       HT   Tablet    VIR+KA                    82 -        '*307+*387'>VIR>'82'
+HTWc3022(?) HT   Roundel   VIR+[?]                    - [?]      ''>VIR>''
+KH14        KH   Tablet    VIR+*307                   2 *307     '¹⁄₄'>VIR>'2'
+KH19        KH   Tablet    *306-VIR+*307             13 *307     ''>VIR>'13'
+KH25        KH   Tablet    VIR+[?]                  140 [?]      ''>VIR>'140'
+KH25        KH   Tablet    VIR+[?]                   10 [?]      '140'>VIR>'10'
+KH26        KH   Tablet    VIR+[?]                   60 [?]      '\U0001076b'>VIR>'60'
+KH7a        KH   Tablet    VIR+*313b                 10 *313b    'E-NA-SI'>VIR>'10'
+KH7a        KH   Tablet    VIR+*313b                  4 *313b    'QA-TI-KI'>VIR>'4'
+KH7a        KH   Tablet    VIR+*313b                 18 *313b    'KO-E'>VIR>'18'
+KH8         KH   Tablet    VIR+[?]                    - [?]      '¹⁄₄'>VIR>'NI'
+KH9         KH   Tablet    VIR+*307                frac *307     'A-SI-SU-PO-A'>VIR>'¹⁄₁₆'
+KHWc2004    KH   Roundel   VIR+[?]                    - [?]      ''>VIR>''
+KHWc2029    KH   Roundel   VIR+KA                     - -        ''>VIR>''
+KHWc2030    KH   Roundel   VIR+KA                     - -        ''>VIR>''
+KHWc2031    KH   Roundel   VIR+KA                     - -        ''>VIR>''
+KHWc2032    KH   Roundel   VIR+KA                     - -        ''>VIR>''
+KHWc2100    KH   Roundel   VIR+[?]-*352-JA            - *352     ''>VIR>''
+KHWc2106    KH   Roundel   VIR+KA                     - -        ''>VIR>''
+KHWc2117    KH   Roundel   VIR+[?]                    - [?]      ''>VIR>"*86+'*188'"
+KNZb56      KN   Clay vess RO-VIR+KA                  - -        ''>VIR>''
+PE1         PE   Tablet    VIR+[?]                   50 [?]      'KU-PA-RI'>VIR>'50'
+PE1         PE   Tablet    VIR+[?]                   72 [?]      'E-KA'>VIR>'72'
+PEZb3       PE   Clay vess A-KA-RA-KI-TA-NA-SI-JA     - [?]      ''>VIR>''
+PH12a       PH   Lames (sh VIR+[?]-*339-HIDE+[?]     10 *339     ''>VIR>'10'
+PH8a        PH   Tablet    VIR+[?]                   11 [?]      '—'>VIR>'11'
+TY2         TY   Tablet    VIR+[?]                   82 [?]      '6'>VIR>'82'
+
+==============================================================================
+2.  WORKFORCE SCALE  (group sizes, musters, personnel-documents)
+------------------------------------------------------------------------------
+
+Total COUNTED VIR head (sum of 36 guarded headcounts): 1538
+  This REPRODUCES R442's VIR figure (1538) EXACTLY -- same 36 
+  contributing entries. R442's VIR total was already a strict VIR-only,
+  immediate-next-integer sum (its person_qty['VIR'] used the same guard),
+  so R474 CORROBORATES it rather than correcting it. (R442's 1538 is the
+  VIR column only; the larger pooled figures in older rounds that summed
+  across all person/animal logograms are a separate, looser quantity.)
+
+Group-size (per-entry headcount) distribution over 36 counted entries:
+  min=1  median=18  mean=42.7  max=235
+  full sorted list: [1, 2, 3, 4, 4, 4, 6, 6, 9, 10, 10, 10, 10, 11, 13, 13, 16, 18, 18, 20, 24, 24, 28, 42, 50, 58, 60, 62, 67, 72, 82, 82, 90, 140, 234, 235]
+  size bands: 1-5:6, 6-10:7, 11-25:9, 26-50:3, 51-100:8, >100:3
+
+PERSONNEL-DOCUMENTS (>=1 guarded VIR headcount): 26 of 48 VIR-bearing inscriptions
+  per-document VIR head (largest musters first):
+  id          site #VIRocc  sum head
+  HT105       HT         2       469
+  KH25        KH         2       150
+  HT27a       HT         2       132
+  PE1         PE         2       122
+  HT97a       HT         1        82
+  TY2         TY         1        82
+  HT94a       HT         2        80
+  HT100       HT         2        74
+  HT119       HT         1        67
+  KH26        KH         1        60
+  HT25b       HT         2        52
+  KH7a        KH         3        32
+  HT127b      HT         1        24
+  HT88        HT         1        20
+  HT93a       HT         2        16
+  HT89        HT         1        13
+  KH19        KH         1        13
+  PH8a        PH         1        11
+  PH12a       PH         1        10
+  HT26b       HT         1         9
+  HT28a       HT         1         6
+  HT62+73     HT         1         4
+  HT68        HT         1         4
+  HT11a       HT         1         3
+  KH14        KH         1         2
+  HT108       HT         1         1
+
+  per-document head: min=1 median=22 max=469
+
+ROBUSTNESS of the total (small-N caveats):
+  - the two HT105 entries alone (234+235=469) are 30% of the 1538 total; remove HT105 and the total drops to 1069. The figure is dominated by a handful of large entries.
+  - PH12a's '10' follows VIR+[?]-*339-HIDE+[?] (VIR FUSED with HIDE): it may
+    count hides, not men -- an AMBIGUOUS headcount included here but flagged.
+  - 19 VIR occurrences have NO recoverable count (roundel labels, damaged
+    numerals, name/title use), so 1538 is a FLOOR on counted entries, not a
+    population estimate.
+
+  SCALE READING: the entire LinA corpus book-keeps ~1538 counted VIR-persons
+  across just 26 personnel-documents and 36 counted entries -- a SMALL
+  administrative footprint. Typical group size is modest (median 18); the
+  largest single musters are the HT105 pair (234 + 235) and the KH25 / HT27a
+  entries (140 / 90). These are the scale of estate / workshop work-gangs
+  and ration-lists, NOT a state army roll. N is small: treat the total as an
+  order-of-magnitude (low hundreds of person-units), not a precise
+  population, since damaged numerals and the roundel labels carry no
+  recoverable count.
+
+==============================================================================
+3.  THE *313 / OCCUPATION-LABEL SYSTEM  (re-verify R447: per-doc vs co-tier)
+------------------------------------------------------------------------------
+
+(a) Is *313 tied to VIR specifically, or broader?
+    ALL *313-bearing tokens in the corpus:
+        4  VIR+*313b           inscr=['HT94a', 'KH7a']
+        2  VIR+*313a           inscr=['HT100', 'HT89']
+        1  VIR+*313c           inscr=['HT127b']
+    -> every *313 token in the corpus is a VIR+*313x ligature; *313 occurs
+       ONLY on VIR (never bare, never on another logogram). It is a
+       VIR-EXCLUSIVE adjunct, as R442/R447 found.
+
+(b) How many DISTINCT *313 labels per document, and do they CO-TIER
+    (partition one tablet's workforce into ranks on the same tablet)?
+
+    documents carrying a *313 label: ['HT100', 'HT127b', 'HT89', 'HT94a', 'KH7a']
+      HT100   : distinct *313 grades on THIS tablet = ['a']  (counts {'a': 1})
+      HT127b  : distinct *313 grades on THIS tablet = ['c']  (counts {'c': 1})
+      HT89    : distinct *313 grades on THIS tablet = ['a']  (counts {'a': 1})
+      HT94a   : distinct *313 grades on THIS tablet = ['b']  (counts {'b': 1})
+      KH7a    : distinct *313 grades on THIS tablet = ['b']  (counts {'b': 3})
+
+    RESULT (R447 CONFIRMED): NO single document carries more than ONE *313
+    grade. *313a appears only on HT89/HT100; *313b only on HT94a/KH7a; *313c
+    only (once) on HT127b. The grades NEVER co-occur on the same tablet, so
+    they do NOT partition a single workforce into co-present ranks -- they are
+    PER-DOCUMENT category labels (each tablet uses at most one), exactly as
+    R447 stated. With a total of 7 *313 attestations across 5 documents, the
+    'graded a/b/c rank system' reading is NOT supported: it is a thin,
+    document-local labelling.
+
+(c) Broader label inventory on VIR (all read adjuncts, R465-aware):
+    VIR occurrences with an UNREAD '[?]' adjunct slot : 38 (R465: this is the editorial unread marker, NOT a label)
+    distinct READ adjuncts on VIR: {'I': 2, 'KA': 10, 'VIN': 1, '*313a': 2, '*313b': 4, '*313c': 1, '*329': 1, '*307': 3, '*352': 1, 'JA': 1, 'ZA': 1, '*339': 1, 'HIDE': 1}
+      KA         n=10  docs=['HT100', 'HT28a', 'HT88', 'HT97a', 'KHWc2029', 'KHWc2030', 'KHWc2031', 'KHWc2032', 'KHWc2106', 'KNZb56']
+      *313b      n= 4  docs=['HT94a', 'KH7a']
+      *307       n= 3  docs=['KH14', 'KH19', 'KH9']
+      I          n= 2  docs=['HT11a', 'HT93a']
+      *313a      n= 2  docs=['HT100', 'HT89']
+      VIN        n= 1  docs=['HT28a']
+      *313c      n= 1  docs=['HT127b']
+      *329       n= 1  docs=['HT128b']
+      *352       n= 1  docs=['KHWc2100']
+      JA         n= 1  docs=['KHWc2100']
+      ZA         n= 1  docs=['PEZb3']
+      *339       n= 1  docs=['PH12a']
+      HIDE       n= 1  docs=['PH12a']
+
+    LABELS-PER-DOCUMENT: across all VIR-bearing documents, the number of
+    DISTINCT read VIR-adjunct labels per document is almost always 0 (the slot
+    is unread '[?]') or 1; no document stacks a paradigm of co-present VIR
+    labels. The label system is SPARSE and PER-DOCUMENT, not a tablet-internal
+    rank grid.
+
+==============================================================================
+4.  GENRE -- PERSONNEL-DOCUMENT vs COMMODITY-LEDGER; rations-FOR-workers?
+------------------------------------------------------------------------------
+
+VIR-bearing inscriptions, document-level co-presence (of 48):
+  also carry a COMMODITY logogram (VIN/GRA/OLE/CYP/NI/...): 25
+  also carry a LIVESTOCK logogram (*21/*22/BOS/OVIS/...)  : 1
+  also carry a CHANCERY total (KU-RO/KI-RO/SA-RA2)        : 15
+  PERSONNEL-ONLY (no commodity/livestock; chancery ok)    : 23
+
+  specific commodity logograms co-occurring with VIR (doc-level):
+     NI       20
+     CYP      19
+     GRA      15
+     OLE      14
+     VIN      6
+     *307     5
+     *305     4
+     *304     4
+     *309     2
+     *308     1
+     *301     1
+     *306     1
+
+  VIR by support: {'Roundel': 9, 'Tablet': 36, 'Clay vessel': 2, 'Lames (short thin tablet)': 1}
+
+  GENRE READING: VIR is NOT a separate document genre. 25/48 VIR-bearing
+  documents ALSO carry commodity logograms and 15/48 carry KU-RO-type
+  section totals: VIR entries are line-items embedded in the SAME mixed
+  account-tablets that list GRA/OLE/CYP/NI/wine, summed by the same chancery
+  apparatus. Only 23 VIR documents are personnel-ONLY (and these are mostly
+  the single-token Khania/HT ROUNDELS, which record one transaction each).
+  LIVESTOCK co-occurs with VIR in only 1 document(s), so the R433
+  'personnel/livestock dossier' bundling is THIN at the document level --
+  men and animals are rarely on the same tablet.
+
+  RATIONS-FOR-WORKERS? The co-presence of VIR with GRA/OLE/wine on one
+  tablet is SUGGESTIVE of provisioning, but it is NOT demonstrable that any
+  specific commodity quantity is a ration FOR the counted men: the tablets
+  are mixed ledgers and the commodity lines have their OWN counts/units. The
+  one direct fusion -- VIR+KA-VIN at HT28a ('men' + wine) -- is a single
+  hapax. NULL/PARTIAL: a structural 'ration-per-worker' link is NOT
+  established; personnel and commodities co-RESIDE in the ledger without a
+  recoverable per-capita allocation.
+
+==============================================================================
+5.  BASELINES + NULL RE-VERIFICATIONS
+------------------------------------------------------------------------------
+
+(a) 'VIR concentrates at HT' -- vs the corpus site baseline:
+    site  VIRinscr  %ofVIR corpusInscr %ofCorpus  enrichment
+    HT          27   56.2%        1110     64.5%   x0.87
+    KH          15   31.2%         226     13.1%   x2.38
+    PH           2    4.2%          66      3.8%   x1.09
+    PE           2    4.2%          12      0.7%   x5.98
+    KN           1    2.1%          59      3.4%   x0.61
+    TY           1    2.1%           6      0.3%   x5.98
+
+  BASELINE READING: HT dominates the VIR record, but HT also dominates the
+  whole corpus, so the question is enrichment. VIR's share at HT is close to
+  HT's corpus share (low enrichment), whereas Khania (KH) is markedly
+  OVER-represented in VIR relative to its corpus share -- driven by the KH
+  roundels (VIR+KA sealings) and the *307/*313b tablets. So 'personnel
+  accounting is an HT thing' is only half-true: HT supplies the volume, but
+  KH is proportionally the more VIR-intensive site. Both are admin centres;
+  VIR is essentially absent from the rest of the corpus.
+
+(b) MUL (woman) re-verification on the CURRENT corpus (R442):
+    person-logogram token counts:
+      VIR      tokens=  58  inscr=48
+      MUL      tokens=   0  inscr=0
+      GAL      tokens=   1  inscr=1
+      *21F     tokens=   8  inscr=8
+      *21M     tokens=   8  inscr=6
+      *22F     tokens=  14  inscr=10
+      *22M     tokens=   4  inscr=2
+      *23M     tokens=   7  inscr=6
+
+  CONFIRMED (R442): MUL is COMPLETELY ABSENT (0 tokens) on the current
+  corpus. There is no VIR/MUL gender opposition. Sex IS marked on livestock
+  (*21M/*21F, *22M/*22F appear) but NOT on people; the single human logogram
+  VIR is gender-neutral. R442's central typological claim holds.
+
+(c) '*313 partitions the workforce' -- baseline / NULL:
+  With 7 *313 attestations in 5 documents and at most ONE grade per document
+  (Section 3b), a within-tablet rank partition is not observed. Under any
+  reasonable null (labels scattered across documents), seeing the three
+  grades NEVER share a tablet is exactly what 'per-document label, not
+  co-tier' predicts. The co-tiering hypothesis is REJECTED on this corpus;
+  R447 stands.
+
+==============================================================================
+6.  BOTTOM LINE
+------------------------------------------------------------------------------
+
+  The LinA VIR workforce record is a SMALL, descriptively-robust labour
+  census: 48 VIR-bearing inscriptions, 58 VIR occurrences in 15 forms, of
+  which 36 carry a guarded integer headcount summing to ~1538 counted
+  person-units (R464-guarded; this REPRODUCES R442's VIR figure of 1538
+  exactly, corroborating it). Counted labour is spread over only 26
+  personnel-documents; typical group size is modest (median 18), the largest
+  musters being HT105 (234+235) and KH25/HT27a (140/90) -- estate/workshop
+  work-gang scale, not a state army. The *313a/b/c labels are VIR-EXCLUSIVE,
+  total just 7 attestations in 5 documents, and NEVER co-occur on one
+  tablet: they are per-document category labels, NOT a co-tiered rank grid
+  (R447 CONFIRMED, co-tiering REJECTED). VIR is not a separate genre --
+  25/48 of its documents are mixed ledgers also carrying commodities and
+  KU-RO totals, so personnel are one line-item class inside the
+  redistributive accounts; a structural ration-per-worker link is NOT
+  demonstrable (only the HT28a VIR+KA-VIN hapax fuses men with a commodity).
+  MUL (woman) remains COMPLETELY ABSENT (0 tokens) -- gender is marked on
+  livestock, never on people (R442 CONFIRMED). On site baseline, HT supplies
+  the volume but is not enriched, while Khania is proportionally the more
+  VIR-intensive centre. All semantic readings of the labels (KA, *313x) stay
+  TIER-3 sign-functions, not read words; no phonetic or affiliation claim is
+  made.
+
+==============================================================================
+END OF R474 REPORT
+==============================================================================
