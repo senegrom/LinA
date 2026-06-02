@@ -1,0 +1,312 @@
+==============================================================================
+R521 -- COMBINATORIAL STRUCTURE OF THE LINEAR A FRACTION SYSTEM
+==============================================================================
+
+Corpus: lineara.xyz inscriptions.json (1721 records).
+
+R468/R507 pinned the VALUES (J=1/2 anchor; U+10744=1/8 firm; U+10743=1/4
+and U+10749=3/20 weak, all via ligature-additivity).  R451 found a single
+universal sign-set.  This round maps the SYSTEM the COMBINATIONS describe:
+the additive ligatures, their base, which signs combine, and whether the
+set is a regular series or ad hoc.  Pure internal metrology -- glyph
+identity from the raw `words` stream; editor decimals external; no new
+value asserted; only J=1/2 + R507's {1/8,1/4,3/20} used as anchors.
+
+==============================================================================
+1.  FULL COMBINATION INVENTORY (single + multi-sign)
+==============================================================================
+
+Every distinct fraction-sign combination attested anywhere in the corpus,
+read from the raw glyph stream (damage stripped).  'priced' = the editorial
+decimal of the combination is a genuine rational in (0,1).
+
+Distinct single signs: 17   |   distinct multi-sign combinations: 31
+   of the multi-sign: 6 homogeneous doublings, 25 heterogeneous;
+   PRICED (genuine additive rational): 3 combinations.
+
+--- SINGLE SIGNS (by frequency) ---
+sign         n     undmg  editor    modal decimal(s)
+U+10746      122   100    1/2       '¹⁄₂' x120, '*905-*301' x1
+U+10743      57    47     1/4       '¹⁄₄' x56, 'E-*301' x1
+U+10755      28    24     3/4       '³⁄₄' x27, 'SE-JE' x1
+U+10747      27    18     1/16      '¹⁄₁₆' x26, '*405-VS-*906' x1
+U+10741      24    15     1/3       '¹⁄₃' x24
+U+10742      22    14     1/5       '¹⁄₅' x22
+U+10745      14    13     1/6       '≈ ¹⁄₆' x14
+U+10749      14    4      (none)    '𐝉\U0001076b' x5, '𐝉' x4
+U+10740      14    12     1/6       '≈ ¹⁄₆' x14
+U+10744      11    9      1/8       '¹⁄₈' x11
+U+10753      6     6      (none)    '𐝓' x6
+U+1074D      6     4      (none)    '𐝍' x4, '𐝍\U0001076b' x2
+U+1074E      4     3      3/10      '.3' x4
+U+10748      3     0      (none)    'L' x3
+U+1074B      2     1      (none)    '𐝋' x1, '\U0001076b𐝋' x1
+U+1074A      2     0      (none)    '𐝊\U0001076b' x2
+U+1074F      1     1      1/4       '≈ ¹⁄₄' x1
+
+--- MULTI-SIGN COMBINATIONS (by frequency) ---
+combination                    n    undmg kind    priced modal decimal
+U+10742+U+10742                8    8     double  --     'double mina'
+U+10743+U+10744                5    5     hetero  3/8    '³⁄₈'
+U+10747+U+10749                5    4     hetero  --     '𐝇𐝉'
+U+10741+U+10741                4    4     double  --     '?'
+U+10746+U+10741                4    4     hetero  --     '𐝆𐝁'
+U+10743+U+10743                3    0     double  --     '\U0001076b𐝃𐝃\U0001076b'
+U+10743+U+10749                3    1     hetero  --     '𐝃𐝉'
+U+10755+U+10749                3    0     hetero  --     '𐝕𐝉\U0001076b'
+U+10746+U+10746                2    1     double  --     '𐝆𐝆'
+U+10746+U+10749                2    2     hetero  13/20  '13/20'
+U+10748+U+10748                2    2     double  --     '𐝈𐝈'
+U+10740+U+10741+U+10741        1    1     hetero  --     '𐝀𐝁𐝁'
+U+10741+U+1074C                1    0     hetero  --     '\U0001076b𐝁𐝌'
+U+10742+U+10742+U+10742+U+10742 1    1     double  --     '𐝂𐝂𐝂𐝂'
+U+10743+U+10741                1    1     hetero  --     '𐝃𐝁'
+U+10743+U+10746                1    1     hetero  --     '𐝃𐝆'
+U+10743+U+1074B                1    1     hetero  --     '𐝃𐝋'
+U+10743+U+1074C                1    1     hetero  --     '𐝃𐝌'
+U+10743+U+1074F+U+1074F+U+1074F 1    0     hetero  --     '𐝃𐝏𐝏𐝏\U0001076b'
+U+10744+U+10747                1    1     hetero  --     '𐝄𐝇'
+U+10744+U+10749                1    0     hetero  --     '\U0001076b𐝄𐝉\U0001076b'
+U+10745+U+10747                1    1     hetero  --     '𐝅𐝇'
+U+10746+U+10740                1    1     hetero  --     '𐝆𐝀'
+U+10746+U+10744                1    1     hetero  5/8    '⅝'
+U+10746+U+10745                1    1     hetero  --     '𐝆𐝅'
+U+10746+U+10747                1    1     hetero  --     '𐝆𐝇'
+U+10748+U+10740+U+10740        1    0     hetero  --     '\U0001076b𐝈𐝀𐝀'
+U+10748+U+10743                1    1     hetero  --     '𐝈𐝃'
+U+10748+U+10749                1    1     hetero  --     '𐝈𐝉'
+U+10749+U+1074B                1    0     hetero  --     '𐝉𐝋\U0001076b'
+U+10755+U+10741                1    1     hetero  --     '𐝕𐝁'
+
+==============================================================================
+2.  ADMITTED ADDITIVE LIGATURES vs NON-ADDITIVE COMBINATIONS
+==============================================================================
+
+The 31 multi-sign combinations split sharply by whether the editor priced
+the COMBINATION with a genuine fraction.  Only the priced ones are evidence
+for an additive sub-unit system; the rest carry no fraction sum.
+
+(a) PRICED ADDITIVE LIGATURES (the entire additive evidence base):
+combination                    value   undmg tablets
+U+10743+U+10744                3/8     5     HT123+124b,HT16,HT50a,HT8b,HTZd157+156
+U+10746+U+10744                5/8     1     HT51b
+U+10746+U+10749                13/20   2     HT123+124b,KH91
+
+Each priced ligature, decomposed under J=1/2 + R507's secure singles:
+   U+10743+U+10744                priced 3/8     = 1/4 + 1/8 = 3/8  (additive: YES)
+   U+10746+U+10744                priced 5/8     = 1/2 + 1/8 = 5/8  (additive: YES)
+   U+10746+U+10749                priced 13/20   = 1/2 + 3/20 = 13/20  (additive: YES)
+
+(b) NON-ADDITIVE multi-sign combinations (carry NO fraction sum):
+    These do NOT contribute to the additive system.  Reasons:
+    * heterogeneous, glyph-echo decimal (no precomposed price): 22 combination(s)
+        U+10747+U+10749                n=5
+        U+10746+U+10741                n=4
+        U+10743+U+10749                n=3
+        U+10755+U+10749                n=3
+        U+10740+U+10741+U+10741        n=1
+        U+10741+U+1074C                n=1
+        U+10743+U+10741                n=1
+        U+10743+U+10746                n=1
+        U+10743+U+1074B                n=1
+        U+10743+U+1074C                n=1
+        U+10743+U+1074F+U+1074F+U+1074F n=1
+        U+10744+U+10747                n=1
+        U+10744+U+10749                n=1
+        U+10745+U+10747                n=1
+        U+10746+U+10740                n=1
+        U+10746+U+10745                n=1
+        U+10746+U+10747                n=1
+        U+10748+U+10740+U+10740        n=1
+        U+10748+U+10743                n=1
+        U+10748+U+10749                n=1
+        U+10749+U+1074B                n=1
+        U+10755+U+10741                n=1
+    * homogeneous doubling, glyph-echo decimal (no precomposed price): 4 combination(s)
+        U+10743+U+10743                n=3
+        U+10746+U+10746                n=2
+        U+10748+U+10748                n=2
+        U+10742+U+10742+U+10742+U+10742 n=1
+    * WEIGHT label ('double mina' -- the doubled U+10742 is a mina, not a fraction): 1 combination(s)
+        U+10742+U+10742                n=8
+    * query '?' (editor gives no reading): 1 combination(s)
+        U+10741+U+10741                n=4
+
+==============================================================================
+3.  IS THERE A COHERENT BASE / REGULAR SERIES?
+==============================================================================
+
+Take the corpus-internally secure single values {J=1/2, U+10744=1/8,
+U+10743=1/4, U+10749=3/20} together with the three priced ligature
+rationals {3/8, 5/8, 13/20}.  Do they sit on a single sub-unit grid?
+
+LCM of all denominators = 40.  Every secure/priced value on the /40 grid:
+   1/8     =  5/40
+   3/20    =  6/40
+   1/4     = 10/40
+   3/8     = 15/40
+   1/2     = 20/40
+   5/8     = 25/40
+   13/20   = 26/40
+
+OBSERVATIONS:
+  * BINARY HALVING SPINE present and secure: 1/2 -> 1/4 -> 1/8 are exactly
+    20/40, 10/40, 5/40 on the /40 grid -- a clean successive-halving series (each the
+    half of the previous).  The editor adds 1/16 (1 step further) but
+    1/16 (U+10747) is NOT corpus-secure (R507: zero equations).
+  * Extending the spine: editor 1/16 = 2/40 would continue the halving;
+    3/4 = 30/40 = 1/2+1/4 would be its additive top.  Both editor-only.
+  * The 3/20 sign (U+10749) and its ligature 13/20 = 1/2 + 3/20 introduce
+    a /20 (i.e. /40) refinement OFF the binary spine -- the only non-binary
+    secure value.  It is what forces the common base from 8 up to 40.
+  * ADDITIVE BUILD of the priced ligatures from the spine + 3/20:
+        3/8  = 1/4 + 1/8           (= 15/40, two spine signs)
+        5/8  = 1/2 + 1/8           (= 25/40, J + spine)
+        13/20 = 1/2 + 3/20         (= 26/40, J + the /20 sign)
+    Every priced ligature is J or a spine-sign PLUS one smaller sign --
+    there is no priced ligature that is NOT J-or-1/4 plus a tail.
+
+RANGE of the securely/priced-attested fractions:
+   largest priced ligature value : 13/20   (= 26/40)
+   smallest secure single value  : 1/8   (= 5/40)
+   (editor's full single-sign range runs 1/16 .. 3/4, but only the four
+    above are corpus-internally secured.)
+
+==============================================================================
+4.  WHICH SIGNS COMBINE WITH WHICH -- THE PRIMARY SET
+==============================================================================
+
+Co-occurrence within multi-sign tokens (distinct signs only; doublings
+excluded, since X+X is repetition not combination).  Degree = number of
+distinct partner signs.
+
+sign         degree  combines with
+U+10743=1/4  8       U+10741, U+10744, U+10746, U+10748, U+10749, U+1074B, U+1074C, U+1074F
+U+10746=1/2  7       U+10740, U+10741, U+10743, U+10744, U+10745, U+10747, U+10749
+U+10749      7       U+10743, U+10744, U+10746, U+10747, U+10748, U+1074B, U+10755
+U+10741=1/3  5       U+10740, U+10743, U+10746, U+1074C, U+10755
+U+10747=1/16 4       U+10744, U+10745, U+10746, U+10749
+U+10744=1/8  4       U+10743, U+10746, U+10747, U+10749
+U+10740=1/6  3       U+10741, U+10746, U+10748
+U+10748      3       U+10740, U+10743, U+10749
+U+10755=3/4  2       U+10741, U+10749
+U+10745=1/6  2       U+10746, U+10747
+U+1074B      2       U+10743, U+10749
+U+1074C      2       U+10741, U+10743
+U+1074F=1/4  1       U+10743
+
+Most frequent heterogeneous PAIRS (n = token attestations):
+   U+10743    + U+10744    : 5   priced
+   U+10747    + U+10749    : 5   
+   U+10741    + U+10746    : 4   
+   U+10743    + U+10749    : 3   
+   U+10749    + U+10755    : 3   
+   U+10746    + U+10749    : 2   priced
+   U+10741    + U+10755    : 1   
+   U+10746    + U+10747    : 1   
+   U+10749    + U+1074B    : 1   
+   U+10745    + U+10747    : 1   
+   U+10744    + U+10746    : 1   priced
+   U+10745    + U+10746    : 1   
+
+PRIMARY SET.  The high-degree hubs are U+10743 (1/4; degree 8), U+10746
+(J=1/2; degree 7) and U+10749 (3/20; degree 7).  But degree counts ALL
+co-occurrences including non-additive glyph-echoes.  Restricting to the
+PRICED ligatures, the additive builders are exactly:
+   U+10744    (1/8) appears in 2 of the 3 priced ligatures
+   U+10746    (1/2) appears in 2 of the 3 priced ligatures
+   U+10743    (1/4) appears in 1 of the 3 priced ligatures
+   U+10749    (3/20) appears in 1 of the 3 priced ligatures
+   => the PRIMARY additive set is {J=1/2, U+10744=1/8, U+10743=1/4,
+      U+10749=3/20}: J and 1/8 are the recurring tails, 1/4 and 3/20 the
+      partners.  Every priced compound is built from these four signs.
+
+ABSENT / unattested combinations of note:
+  * NO priced ligature mixes the binary spine with the /20 sign other than
+    via J (e.g. 1/4+3/20, 1/8+3/20 occur as glyph-echo tokens U+10743+U+10749
+    n=3 and U+10744+U+10749 n=1 but are NEVER priced -- the editor declined a
+    rational, so they are not admitted additive forms).
+  * NO ligature stacks three DISTINCT fraction signs with a price (all
+    priced forms are 2-sign).  Triples that occur (e.g. U+10740+U+10741+
+    U+10741) are doubling-bearing glyph-echoes, unpriced.
+  * U+10742 (1/5) combines with NOTHING heterogeneously -- it only ever
+    doubles/quadruples (the 'double mina' weight); it is OUTSIDE the
+    additive fraction combinatorics entirely.
+
+==============================================================================
+5.  DOUBLINGS -- A SEPARATE (NON-FRACTION) PHENOMENON
+==============================================================================
+
+Homogeneous doublings X+X are structurally distinct from additive
+ligatures and must not be read as fraction sums:
+doubling                       n    2*value editor decimal
+U+10742+U+10742                8    2/5     'double mina'
+U+10741+U+10741                4    2/3     '?'
+U+10743+U+10743                3    1/2     '\U0001076b𐝃𐝃\U0001076b'
+U+10746+U+10746                2    1       '𐝆𐝆'
+U+10748+U+10748                2    ?       '𐝈𐝈'
+U+10742+U+10742+U+10742+U+10742 1    4/5     '𐝂𐝂𐝂𐝂'
+
+Tell-tales that doublings are NOT additive fractions:
+  * U+10746+U+10746 would sum to 2*(1/2)=1 -- NOT a proper fraction; the
+    editor renders it as a glyph-echo, not '1'.  A fraction system does not
+    write 1 as J+J.
+  * U+10742+U+10742 is explicitly priced 'double mina' (x8) -- a WEIGHT
+    UNIT doubled, the clearest proof that repetition here is a count of
+    units, not 1/5+1/5=2/5.  U+10742+U+10742+U+10742+U+10742 = 'four minas'.
+  * U+10743+U+10743 (=2/4=1/2=J) and U+10741+U+10741 (queried '?') are
+    likewise unpriced.  Doublings express MULTIPLICITY of a unit, parallel
+    to repeated integer strokes, not addition of sub-fractions.
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+INVENTORY.  The corpus has 48 distinct fraction-sign combinations: 17 single
+signs and 31 multi-sign tokens (61 total multi-sign attestations).  Of the
+multi-sign tokens, 6 are homogeneous DOUBLINGS (X+X, incl. the 'double
+mina' weight) and 25 are heterogeneous -- but only 3 combinations in the
+ENTIRE corpus carry a genuine additive price: 3/8 (=1/4+1/8, x5), 5/8
+(=1/2+1/8, x1), 13/20 (=1/2+3/20, x2).  THAT IS THE WHOLE ADDITIVE LIGATURE
+EVIDENCE BASE -- three sums on eight tablets.
+
+STRUCTURE.  As far as the secure data reach, the system is COHERENT but
+THIN.  The four corpus-secure values and the three priced ligatures all sit
+exactly on a single /40 grid (1/8=5/40, 3/20=6/40, 1/4=10/40, 3/8=15/40,
+1/2=20/40, 5/8=25/40, 13/20=26/40).  Its backbone is a clean BINARY-HALVING
+SPINE 1/2 -> 1/4 -> 1/8 (4/8,2/8,1/8), and every priced compound is J-or-a-
+spine-sign PLUS one smaller sign (additive, never subtractive, never >1).
+The PRIMARY set is {J=1/2, 1/8, 1/4, 3/20}: J and 1/8 are the recurring
+addends, and the sole NON-binary element 3/20 is exactly what lifts the
+common base from 8 to 40.  No priced ligature stacks 3 distinct signs; the
+largest priced fraction is 13/20, the smallest secure single 1/8.
+
+HONEST LIMITS.  The additive sub-unit SYSTEM is NOT reconstructable in full
+beyond {J + 1/8} and these three sums.  ~10 of the 17 single signs (1/16,
+1/3, 1/5, 1/6, 3/10, ...) never enter a priced ligature or a closing
+equation at all, so whether they belong to the same regular series or are
+oddments is undecidable from the corpus -- their denominators (3,5,6,10)
+do NOT fit the binary spine and would each enlarge the base differently
+(LCM(2,3,4,5,6,8,16) = 240), which is exactly what an AD-HOC accretion, not
+a designed regular system, would look like.  And the many heterogeneous
+glyph-echo combinations (e.g. U+10747+U+10749 x5, U+10755+U+10749 x3) show
+signs DO get juxtaposed without any admitted additive value -- so the
+'system' is really {a regular binary spine + a /20 refinement, joined
+additively via J} riding on a larger, irregular, mostly-unpriced sign set.
+
+RELATION TO R451 (not redone): R451's single universal sign-set is
+consistent with this -- there is ONE combinatorial system (no commodity-
+specific ligature inventory; the priced ligatures attach to *188, OLIV,
+KU, *904, *316 indifferently, dry and liquid alike).  The internal
+combinatorics add that within that single set, only a small binary core
+(J,1/4,1/8) + one /20 sign demonstrably combines by ADDITION.
+
+VERDICT: a COHERENT but SPARSE additive system -- a binary-halving spine
+{1/2,1/4,1/8} plus a single /20 refinement (3/20), all summing additively
+through J on a common /40 grid; firm only for {J,1/8} and these three
+ligatures; the base and the status of the ~10 other single signs are NOT
+reconstructable.  Descriptive metrology only; no phonetic/affiliation claim.
+
+==============================================================================
+END OF R521 RESULTS
+==============================================================================
