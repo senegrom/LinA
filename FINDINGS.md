@@ -1753,4 +1753,37 @@ before reporting.
 
 ---
 
-*Last updated: 2026-05-29 (Rounds 410-433; critical self-audit + high-power re-analysis + 2 discovery batches; supersedes earlier headline framing of the chain-composite, AUC, and RU-KI-TO-anchor claims)*
+**Round 440-451 discovery batch (May 2026) — administrative structure + the
+concrete decipherment target.** (i) R440: 13 confirmed count-unit *NNN
+dual-function signs form a graded MEASURE-CLASSIFIER system, not a
+determinative; corrects R435 (*310 is a word-sign) and R407/R414
+(no-CH-ancestor is not class-wide). (ii) R441: commodity logograms are
+SEMANTIC-ONLY (no recoverable syllabic abbreviation; confirms R350;
+KU-NI-SU<->GRA is apposition not substitution). (iii) R442: the personnel
+system is a workforce census with **NO gender marking on people** (MUL
+absent — LinA genders livestock, not people; a sharp break from LinB);
+VIR is classified by adjunct (KA collective / *313a-c graded / *307-*306
+counting determinative). (iv) R443: a LEXICAL-ADMIN KOINE (no admin dialect
+HT/KH; chancery terms site-invariant) + only a thin cult-dialect layer
+(Zakros -SE, Theran -(J)E) — with R437, LinA is overwhelmingly one written
+language. (v) R444+R446: ~81% of syllabic types are onomastic; the recurring
+LEXICAL core is concretely ~48 multi-sign types (R446 corrects R444's
+denominator, which included single-sign logograms), of which 8% are
+securely read and 35% fully opaque — and R446 flags that the R432/R434/R444
+PN-classifier is a length/rarity PROXY (misclassifies known cult/commodity
+words), to be used for sensitivity only. (vi) R445+R448: grain = two-tier HT
+economy with cereal kind by word+classifier; oil = bulk-alimentary, no
+pressing chain, no perfumery, ~10x below grain. (vii) R447: the *313a/b/c
+grades are per-document occupation labels, not a co-tiered rank. (viii)
+R449: a real but PARTIAL per-ledger commodity-order grammar (grain-first +
+Cyperus-first), mirroring the LinB convention (R321 continuity). (ix) R450:
+two sealing systems — KH roundel = commodity-WHAT, HT nodule = person-WHO.
+(x) R451: a SINGLE UNIVERSAL fraction system (no dry/liquid split; only the
+measure-vs-count divide), DIVERGING from LinB even as the grain-first order
+is shared. Net: the administrative architecture is finely mapped, the
+lexical target is concrete and small (~48 types), and LinA-vs-LinB is mixed
+continuity (shared order + logograms; divergent metrology, gender, perfumery).
+
+---
+
+*Last updated: 2026-05-31 (Rounds 410-452; critical self-audit + high-power re-analysis + 3 discovery batches; supersedes earlier headline framing of the chain-composite, AUC, and RU-KI-TO-anchor claims; R446 corrects the R444 lexical-core denominator and flags the PN-classifier as a length-proxy)*

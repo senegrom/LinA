@@ -233,9 +233,74 @@ nulls (R419, R421).
   p<0.001, LPA-community level); 5 dossiers; prosopographical hubs
   KU-PA3-NU/KI-RE-TA-NA/TA-NA-TI/QA-*310-I/JE-DI (5 new PN candidates).
 
+## 8. R440-R451 discovery batch (complete) — structure + the decipherment target
+
+Structural consolidations + the concrete lexical target; two internal
+corrections.
+
+- **R440 count-unit class:** 13 confirmed *NNN dual-function signs
+  (*304/*305/*301/*306 strongest); a graded MEASURE-CLASSIFIER system,
+  NOT a determinative (signs sit in the quantity slot, 66x before numerals
+  vs 2x before commodities). CORRECTS R435 (*310 is a word-sign, fails the
+  count-unit bar) and R407/R414 ("no-CH-ancestor" is NOT class-wide: 9
+  innovation / 4 inherited).
+- **R441 logogram-abbreviation:** NULL — no commodity logogram abbreviates
+  a recoverable syllabic word; SEMANTIC-ONLY (confirms R350). KU-NI-SU<->GRA
+  is apposition (fixes meaning) not substitution (no sound). The R439 *301
+  polysemy does NOT generalize to commodity logograms.
+- **R442 VIR personnel:** workforce-census apparatus; **MUL (woman) ABSENT
+  — LinA marks gender on livestock but NOT on people** (sharp break from
+  LinB). VIR classified by adjunct (KA=collective; *313a/b/c=graded
+  category; *307/*306=counting determinative).
+- **R443 lexical dialect:** LEXICAL-ADMIN KOINE (no admin dialect HT/KH once
+  within-site floor + register split applied; chancery KU-RO/KI-RO/SA-RA2
+  site-invariant) + only a THIN cult-dialect layer surviving (Zakros -SE,
+  Theran -(J)E). With R437 (graphemic koine): LinA is overwhelmingly one
+  written language.
+- **R444 / R446 onomastic fraction + lexical core:** ~81% of syllabic types
+  are onomastic (R444). R446 makes it concrete AND corrects R444's
+  denominator: the recurring LEXICAL core is ~48 multi-sign types (R444's
+  ~113/~185 silently included single-sign logograms/measure-letters/bare
+  syllabograms). Coverage: 8% TIER-1/2 read, 35% fully opaque. Top opaque
+  targets: I-RA2, A-SE, JA-SA, *324-DI-RA, PA-DE, U-*325-ZA... IMPORTANT
+  CAVEAT (R446): the R432/R434/R444 PN-classifier is a LENGTH/RARITY PROXY
+  that misclassifies known cult/commodity words as "name-like" — use it for
+  sensitivity, not as a true onomastic classifier.
+- **R445 grain / R448 oil:** grain = two-tier HT economy (Villa Magazine
+  bulk + Casa allocation), cereal kind by WORD+CLASSIFIER not separate
+  logograms; grain rarely totals alone (allocation lists). Oil = bulk-
+  alimentary, NO pressing chain (OLIV/OLE parallel commodities), NO
+  perfumery (A-RE-PA absent), ~10x below grain.
+- **R447 *313 grades:** per-document/per-scribe occupation labels, NOT a
+  co-tiered rank hierarchy (never co-occur). HT89 KU-RO closes exactly.
+- **R449 commodity-order grammar:** a REAL but PARTIAL per-ledger order
+  (grain-first agricultural + Cyperus-first aromatic), mirroring the LinB
+  grain-first convention (R321 continuity).
+- **R450 sealing systems:** KH roundel = COMMODITY-WHAT (81% logograms,
+  textile/vessel, one-sign specialists) vs HT nodule = PERSON-WHO (71%
+  PN-tags + *301). The Aegean roundel/nodule functional split borne out by
+  the LinA data.
+- **R451 metrology:** a SINGLE UNIVERSAL fraction system — NO dry/liquid
+  split, NO commodity-specific unit (permutation p=0.46); only the
+  measure-vs-count divide survives (R431). DIVERGES from LinB (which
+  partitions dry/liquid), even as the grain-first order is shared (R449).
+
+Net: the LinA administrative architecture is now finely mapped (count-unit
+classifiers, personnel census, two sealing systems, commodity-order
+grammar, single metrology, grain+oil subsystems), the lexical decipherment
+target is CONCRETE and SMALL (~48 recurring lexical types, 8% read), and
+the LinA-vs-LinB picture is mixed continuity (shared grain-first order +
+logogram set; divergent metrology + no-gender-on-people + no-perfumery).
+
 ---
 
-*Authoritative as of git round R417 (commit chain through efa5e33).
+*Authoritative as of git round R452 (commit chain through fcb4111;
+supersedes the R417 chain reference below). Descriptive findings are robust;
+the affiliation inference is a ~16%-posterior hypothesis. This document
+governs over EXECUTIVE_SUMMARY.md (R72-era, superseded) and the pre-audit
+headline framing in STATE_R325 and earlier.
+
+(original footer:) Authoritative as of git round R417 (commit chain through efa5e33).
 Descriptive findings are robust; the affiliation inference is a ~16%-
 posterior hypothesis. This document governs over EXECUTIVE_SUMMARY.md
 (R72-era, superseded) and the pre-audit headline framing in STATE_R325
