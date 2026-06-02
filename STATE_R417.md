@@ -899,9 +899,72 @@ absolutely); self-corrections recurred (*306, *22F, *305-not-hardened, the GRA
 confounds, the Demeter circularity). The specific LANGUAGE of the opaque
 lexicon is, on the present corpus, not recoverable by any tested route.
 
+## 19. R520-R525 structural-probe batch (complete) — mostly NULL/confirmation
+
+A further structural/distributional wave. It returned predominantly disciplined
+NULLs and confirmations — itself the signal that the descriptive frontier is
+worked out — plus one positive metrological characterization and three useful
+resolutions/refinements.
+
+- **R521 (fraction-system combinatorics) — POSITIVE characterization:** the
+  fraction system is COHERENT but SPARSE — a binary-halving spine {1/2,1/4,1/8}
+  plus the non-binary 3/20, all sitting on one /40 grid; but only THREE
+  genuinely-priced additive ligatures exist corpus-wide, so beyond {J+1/8+spine
+  +3/20} the base is NOT reconstructable (a regular core riding on irregular,
+  mostly-unpriced accretion). Doublings firewalled out as unit-multiplicity.
+- **R523 (A-initial population) — RESOLVES the R510 UNDETERMINED:** A- is a
+  FREQUENT ONSET, not a productive prefix — the prefix hypothesis is rejected
+  (A's bare-stem alternation rate 0.125 is below comparable control onsets, the
+  onset null is not beaten, A ranks #20/30). Only a few fixed cult lexemes
+  (A-SA-SA-RA-ME, A-TA-I-*301-WA-JA) look morphemic. Confirms R510's
+  "frequent edge sign != morpheme" for the corpus's strongest edge candidate.
+- **R525 (entry ordering) — NO entry-sort:** within a multi-entry tablet the
+  entry SEQUENCE is not quantity-sorted (REJECTED), not roster-ordered (the
+  R454 roster is a stable SET, not a stable ORDER — a refinement), and
+  personnel/commodity blocking is underpowered; the one regularity is a
+  moderate, layout-driven commodity-contiguity that follows R449's grain-lead
+  (68%), not an independent sort.
+- **R520 (cross-document record linkage) — NULL:** strict transaction-flow
+  linkage collapses to the null (5 matches, p=0.09, 4/5 recto/verso of one
+  tablet; an inflated first-draft z=6.17 was self-corrected as a
+  commodity-ubiquity artifact). Names are site-faithful (cross-site "matches"
+  are same-shaped tokens, not travellers). The tablet archive reads as largely
+  INDEPENDENT SNAPSHOTS; the only surviving cross-document structure is HUB
+  recurrence (re-confirms R433/R454, not a new traceable-flow layer).
+- **R524 (site sign repertoires) — PAN-CRETAN:** with HT at ~64.5% of tokens,
+  every apparent site-only sign is tested against a sampling null; 0/59 signs
+  are beyond-sampling site-restricted. Real frequency SKEWS exist (Khania NI/O,
+  Zakros cult vocab) but that is sign-USAGE on one shared inventory, not
+  different alphabets.
+- **R522 (calendar/temporal markers) — NULL:** no month-list, no dating slot,
+  no temporal apparatus (0 LinB month/year shapes; the only document-initial
+  formulae beating the null are the libation invocation + the A-DU account
+  header, both non-temporal) — completes the R493 negative-space picture
+  (LinA also lacks a calendar, graded STRUCTURAL/SAMPLE).
+
+Net: this wave found NO hidden additional structure — the corpus is
+structurally STABLE and SHARED (a pan-Cretan syllabary, no calendar, no
+traceable cross-document transaction-flow, no entry-sort, A- not a morpheme),
+with the one positive being the fraction system's binary-spine-on-/40-grid
+characterization and three clean resolutions (A- = onset; the R454 roster is a
+set not an order; the archive is independent snapshots). The repeated
+disciplined NULLs are the empirical confirmation that the descriptive program
+is comprehensive — further probes return "no more structure," not new finds.
+Affiliation untouched ([0.05-0.30], R491).
+
 ---
 
-*Authoritative as of git round R519 (commit chain through 68270aa;
+*Authoritative as of git round R525 (commit chain through 49c1685;
+supersedes the R519/R511/R502/R494/R490/R487/R484/R480/R475/R452/R417 chain
+references below). The R491 audit re-bounds the affiliation posterior to a
+prior-dominated [0.05-0.30] range; the R503-R519 propose-and-test batches
+confirm function/class/metrology hypotheses are testable-and-sometimes-passing
+while every specific phonetic/lexical reading fails its null; the R520-R525
+structural probes return mostly NULL/confirmation (no hidden additional
+structure). Descriptive findings are robust (with R489 confidence bounds); the
+affiliation inference is a ~16%-posterior (range) hypothesis.
+
+(prior footer:) Authoritative as of git round R519 (commit chain through 68270aa;
 supersedes the R511/R502/R494/R490/R487/R484/R480/R475/R452/R417 chain
 references below). The R491 audit re-bounds the affiliation posterior to a
 prior-dominated [0.05-0.30] range; the R503-R519 propose-and-test batches
