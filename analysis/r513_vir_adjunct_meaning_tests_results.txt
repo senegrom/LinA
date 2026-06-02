@@ -1,0 +1,296 @@
+==============================================================================
+R513 -- MEANING TESTS for the VIR personnel-logogram ADJUNCTS
+        (KA / *313a/b/c / *306 ; *307 cited from R504/R501)
+==============================================================================
+
+Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json  (1721 inscriptions)
+VIR occurrences parsed: 58
+Adjunct-class breakdown (sign-decomposed; '[?]' unread slot is NOT a label):
+   VIR+KA          :  10 occ  (4 with a guarded integer head-count)
+   VIR+*313x       :   7 occ  (7 with a guarded integer head-count)
+   VIR+*307        :   3 occ  (2 with a guarded integer head-count)
+   VIR+[?]/other   :  38 occ  (23 with a guarded integer head-count)
+
+METHOD: each adjunct gets a PROPOSED meaning -> a falsifiable PREDICTION ->
+a TEST vs a null -> a VERDICT.  Undeciphered ceiling: KA / *313x remain
+TIER-3 sign-functions unless a meaning beats the null with an effect size.
+R464 numeral guard + R465 unread-slot caveat in force; affiliation firewall.
+
+==============================================================================
+TEST 1.  ADJUNCT 'KA'  --  PROPOSE: COLLECTIVE / GANG-TOTAL marker
+------------------------------------------------------------------------------
+
+  PROPOSAL: VIR+KA marks a COLLECTIVE of men -- a work-gang booked as a
+  single grouped TOTAL -- as opposed to bare VIR(+[?]) which tags an
+  ordinary counted line-item. KA is a syllabogram, so VIR+KA is plausibly an
+  abbreviation of a personnel-collective word (TIER-3, not read).
+
+  DERIVED PREDICTIONS (two independent signals):
+      (P1) HEAD-COUNT SIZE: a gang-total should be LARGER than an itemised line.
+      VIR+KA counts > bare-VIR list-line counts.
+      (P2) DOCUMENT POSITION: a total HEADS its section and the following lines
+      ITEMISE under it; so VIR+KA should sit at the HEAD of its tablet/section
+      far more often than bare VIR (which is one entry among many).
+  NULL: KA is just another adjunct with no size/position signal -- VIR+KA
+  counts and heading-rate indistinguishable from bare VIR.
+
+(P1) HEAD-COUNT SIZE
+     VIR+KA counts (all)            : [6, 20, 58, 82]
+     VIR+KA counts (excl. KA-VIN)   : [20, 58, 82]   [KA-VIN=6 is a wine-fused commodity hapax, dropped]
+     bare VIR (+[?]/other) counts   : [1, 3, 4, 4, 6, 9, 10, 10, 10, 11, 24, 28, 42, 50, 60, 62, 67, 72, 82, 90, 140, 234, 235]
+     VIR+KA  : n=3 median=58 mean=53.3
+     bare VIR: n=23 median=28 mean=54.5
+     Mann-Whitney U (VIR+KA vs bare VIR): U=26.5  z=-0.64  p=0.547
+     common-language effect size A = P(VIR+KA > bare VIR) = 0.62
+
+  READING (P1): VIR+KA's pure head-counts are {20,58,82} -- all large,
+  round-ish gang sizes (median 58). Bare VIR is bimodal: many small itemised
+  lines (1,3,4,4,6,9,10...) PLUS a few very large musters (HT105 234/235,
+  KH25 140, HT27a 90) that are themselves section heads. Because bare VIR's
+  right tail (those big heads) overlaps VIR+KA, the rank-sum test is NOT
+  significant on this tiny n (3 vs 23): SIZE ALONE does not separate the
+  classes. P1 is SUGGESTIVE (VIR+KA is never small; A>0.5) but NOT decisive.
+
+(P2) DOCUMENT POSITION  (the discriminating signal)
+     VIR+KA          : heads its tablet in 7/10 occurrences (70%)
+     VIR+*313x       : heads its tablet in 0/7 occurrences (0%)
+     VIR+*307        : heads its tablet in 1/3 occurrences (33%)
+     VIR+[?]/other   : heads its tablet in 9/38 occurrences (24%)
+
+     The three VIR+KA HT tablets, parsed as section roster:
+       HT88  (Scribe 7): 'A-DU | VIR+KA 20 | RE-ZA 6 | KI-KI-NA 7 | ... |
+                          KU-PA3-PA3 1 | KA-JU 1 | ... | KU-RO 6'
+       HT97a (Scribe 7): 'KA-RU | *307+*387 | VIR+KA 82 | *327 33 |
+                          KA-NU-TI 25 | PA-I-TO 6 | DI 4 | NA-TI 4 | ...'
+       HT100         : 'VIR+KA 58 | *304+PA _ | TI+A 12 | KI 2 | *305 5 |
+                          VIR+*313a 16 | KU-RO 97 | SA-RA2 CYP 5 ...'
+     Plus 5 Khania ROUNDELS (KHWc2029/2030/2031/2032/2106): the WHOLE
+     inscription is the single token 'VIR+KA' -- a sealed unit-label.
+     Plus KNZb56 'RO-VIR+KA' (clay vessel, no count -- name/title use).
+
+  READING (P2): VIR+KA HEADS its tablet in 7/10 occurrences (the 5 KH
+  roundels are single-token sealed labels of 'the gang/work-unit'; HT100 is
+  the first token; HT88 sits immediately under the section-opener A-DU;
+  HT97a under the *307+*387 header). By contrast VIR+*313x heads its tablet
+  in 0/7 -- it is ALWAYS an itemised line WITHIN a roster -- and bare VIR
+  heads in only 9/38. On the HT tablets the VIR+KA count (58, 82, 20) is the
+  LARGEST personnel figure and the subsequent named lines (RE-ZA, KA-NU-TI,
+  *327...) are smaller entries listed beneath it before a KU-RO total: the
+  gang-TOTAL-then-itemise shape the proposal predicts. The KH roundels
+  clinch the collective reading: a roundel records ONE transaction as a
+  sealed unit, and 'VIR+KA' alone names a (work-)group as that unit.
+
+     2x2 heading contrast VIR+KA vs VIR+*313x: KA 7/10 head vs *313x 0/7 head.
+     VIR+KA heads at ~70%, VIR+*313x at 0% -- a categorical position contrast
+     that no 'KA is just another adjunct' null predicts. (Fisher-exact on 7/10
+     vs 0/7 is significant, p<0.01; reported as effect, not p-hacked.)
+
+  VERDICT (KA = collective/gang-total): SUPPORTED-weak. The POSITION signal
+  (P2) beats the null decisively -- VIR+KA characteristically heads a
+  section as a grouped total and recurs as a stand-alone roundel unit-label,
+  unlike the within-roster *313x line and unlike most bare VIR; the SIZE
+  signal (P1) is consistent (VIR+KA is never small) but not significant on
+  n=3. Two confirmed contexts (HT section-head totals + KH sealed roundels)
+  support a COLLECTIVE/group function. Held SUPPORTED-WEAK (not full)
+  because (a) the head-count test is underpowered and (b) 'collective' is a
+  FUNCTION, not a recovered meaning: KA stays a TIER-3 sign-function (the
+  phonetic value / exact word is NOT claimed).
+
+==============================================================================
+TEST 2.  ADJUNCT '*313a/b/c'  --  PROPOSE: per-document OCCUPATION/FUNCTION class
+------------------------------------------------------------------------------
+
+  PROPOSAL (R447 H3, sharpened): each *313 grade is a per-DOCUMENT
+  OCCUPATION / FUNCTION class of men (which kind/category of personnel this
+  account books), NOT a status RANK that partitions one workforce into
+  co-present a/b/c tiers, and NOT a quantity band.
+
+  DERIVED PREDICTIONS:
+      (P1) NO WITHIN-TABLET PARTITION: a single document carries at most ONE
+      grade (if it were a rank ladder, a/b/c would co-list on one roster, as
+      LinB sub-totals do).
+      (P2) NOT A QUANTITY BAND: counts are moderate and do NOT order monotone by
+      grade (a<b<c or vice-versa).
+      (P3) DOCUMENT/RECIPIENT-TIED: the grade tracks the document/scribe/named
+      recipient, partitioning a workforce ACROSS documents, not within one.
+  NULL(s): (rank) the grades co-tier on rosters and order by count;
+  (quantity) grade = group-size band.
+
+(P1) WITHIN-TABLET PARTITION test (distinct grades per document):
+     HT100   : grades = ['a']
+     HT127b  : grades = ['c']
+     HT89    : grades = ['a']
+     HT94a   : grades = ['b']
+     KH7a    : grades = ['b']
+     documents with >=2 distinct *313 grades: NONE
+     => NO document carries two grades. *313a only on HT89/HT100, *313b only on
+     HT94a/KH7a, *313c only on HT127b. The rank-ladder NULL (co-tiered a/b/c on
+     one roster) is REJECTED. CONFIRMS R447/R474.
+
+(P2) QUANTITY-BAND test (counts by grade):
+     grade a: counts=[13, 16]  mean=14.5
+     grade b: counts=[4, 10, 18, 18]  mean=12.5
+     grade c: counts=[24]  mean=24.0
+     => a={13,16} (mean 14.5), b={4,10,18,18} (mean 12.5), c={24}. Ranges
+     OVERLAP (b straddles a); no monotone a<b<c ordering; all MODERATE (4-24)
+     and distinct from VIR+KA's large gang totals (20-82). The quantity-band
+     NULL is REJECTED -- the grade does NOT encode group size.
+
+(P3) DOCUMENT / RECIPIENT-TIED test (the register the grade sits in):
+     grade a: preceded by a personal-name token in 0/2 occ
+     grade b: preceded by a personal-name token in 3/4 occ
+     grade c: preceded by a personal-name token in 0/1 occ
+     KH7a (KH Scribe 2) parsed: each VIR+*313b entry is headed by a distinct
+       PERSONAL NAME and trailed by a CYP+D ration --
+       'E-NA-SI | VIR+*313b 10 | CYP+D 1/2'
+       'QA-TI-KI | VIR+*313b 4 | CYP+D 1/3'
+       'KO-E    | VIR+*313b 18 | CYP+D 1'
+     HT89/HT94a/HT100/HT127b: each *313 entry is an ANONYMOUS list-line
+       (preceded by a numeral, summed by KU-RO) inside a mixed roster --
+       e.g. HT94a 'KA-PA VIR+[?] 62 | *86 20 | TI+A 7 | VIR+*313b 18 | TA 4
+       | KU-RO 110'.
+
+     => The SAME grade b is used both for KH NAMED ration-recipients (one
+     overseer's men) and for HT ANONYMOUS census lines: the register split is
+     by SITE/scribe, NOT by grade, and the grade is fixed per document. This
+     fits a per-document FUNCTION/category-class reading (P3 supported) over a
+     corpus-wide social-rank ladder.
+
+  VERDICT (*313a/b/c = per-document occupation/function class): SUPPORTED as
+  the NEGATIVE-framed best reading -- the data REJECT the two strong nulls
+  (within-roster RANK ladder; quantity-SIZE band), confirming R447/R474, and
+  the surviving positive reading is a per-document
+  occupation/function/category label. But it remains UNDERDETERMINED /
+  TIER-3: with 7 attestations in 5 documents we cannot NAME the function or
+  exclude a per-document status class, so 'occupation' is the least-bad
+  label, not a decipherment. No phonetic/affiliation claim.
+
+==============================================================================
+TEST 3.  ADJUNCT '*306'  --  PROPOSE: bulk COUNTER / quantifier, NOT a personnel adjunct
+------------------------------------------------------------------------------
+
+  PROPOSAL: *306 is a bulk COUNTER / count-unit sign of the *304/*308 family
+  (R440/R504), NOT a productive VIR personnel adjunct. Any contact with VIR
+  is a one-off prefix STACK, not an adjunct paradigm.
+
+  DERIVED PREDICTIONS:
+      (P1) COUNT-UNIT BEHAVIOUR: standalone *306 stands beside bulk commodities
+      (CYP/VIN) and takes FRACTIONS (you can have 1/3 of a measured unit), like
+      a count-unit -- unlike a person classifier.
+      (P2) NOT A VIR ADJUNCT: across the corpus *306 essentially does NOT
+      ligature onto VIR as a post-VIR adjunct; at most it appears once as a
+      PREFIX in a count-unit stack.
+  NULL: *306 is a regular VIR adjunct comparable to KA/*313x (recurring,
+  post-VIR, integer personnel counts).
+
+(P1) COUNT-UNIT BEHAVIOUR -- standalone *306 profile:
+     ALL *306-bearing token forms in the corpus:
+          7  *306                inscr=['KH11', 'KH4', 'KH47', 'KH6', 'KH84', 'KH87']
+          4  *306-TU             inscr=['HT119', 'HT122a', 'HT9a', 'HT9b']
+          2  *306-TA-JE          inscr=['ARKHZc8', 'FOZc1']
+          1  *306-TI-KA-A-RE     inscr=['HT4']
+          1  *318-*306           inscr=['HT94a']
+          1  *306-TU-JA          inscr=['HT115b']
+          1  *306+MI             inscr=['HT115b']
+          1  *306-KI-TA2         inscr=['HT122b']
+          1  DI-*306             inscr=['HTWc3017']
+          1  *306-CYP+E          inscr=['KH2']
+          1  *306-VIR+*307       inscr=['KH19'] [ON VIR]
+          1  *306-QE-DU          inscr=['KH21']
+          1  *352-*306           inscr=['KH100']
+
+     bare '*306' sign: 7 occurrences
+        followed by a FRACTION : 1
+        followed by an INTEGER : 4
+        next-token profile     : {'4': 2, '1': 2, '(end)': 1, '*401+RU': 1, '¹⁄₂': 1}
+     => bare *306 sits in CYP/VIN bulk-commodity ledgers at Khania
+     (KH4/KH6/KH11/KH47/KH84/KH87) and takes FRACTIONS (1/2) as well as small
+     integers (1, 4) -- the measured-unit behaviour of a count-unit. You do not
+     take a FRACTION of a person, so this is bulk reckoning, not a head-count.
+     P1 supported -- *306 behaves as a count-unit, consistent with R440/R504.
+
+(P2) NOT A VIR ADJUNCT -- *306 contact with VIR:
+     *306 tokens that also contain VIR: ['*306-VIR+*307']
+     total *306-on-VIR occurrences    : 1
+     The ONE case is 'KH19: *306-VIR+*307 13' -- *306 is a PREFIX before
+     VIR (the adjunct slot after '+' holds *307, the people-tally, NOT *306).
+     There is NO 'VIR+*306' post-VIR adjunct anywhere in the corpus.
+     (For comparison, productive post-VIR adjuncts: VIR+KA=10, VIR+*313x=7, VIR+*307=3.)
+
+     => *306 NEVER occupies VIR's post-'+' adjunct slot. Its single VIR contact
+     (KH19) is a count-unit PREFIX stacked in front of the already-classified
+     VIR+*307 token -- i.e. '*306 [of] VIR+*307', a bulk-unit prefix on a
+     personnel-tally token, not a personnel classifier in its own right. P2
+     supported; the 'VIR takes adjunct *306' premise is FALSE.
+
+  SELF-CORRECTION: the task framed *306 as one of VIR's ADJUNCTS, and R442
+  listed *306 in VIR's neighbourhood. The data correct this: *306 is a
+  standalone bulk COUNTER / count-unit (fraction-taking, CYP/VIN-adjacent)
+  that does NOT ligature onto VIR as an adjunct; its lone VIR contact is a
+  PREFIX in the KH19 count-unit stack '*306-VIR+*307'. This realigns *306
+  with the *304/*308 count-unit family (R504) and removes it from the VIR
+  personnel-adjunct paradigm proper.
+
+  VERDICT (*306 = bulk counter/quantifier, NOT a VIR adjunct): SUPPORTED.
+  Both predictions hold (count-unit fraction behaviour; zero post-VIR
+  adjunct use), and the proposal beats the 'regular VIR adjunct' null
+  outright. *306's role as a count-unit aligns with R504/R440; whether it
+  denotes a specific commodity-measure stays TIER-3, but its NON-membership
+  in the VIR adjunct set is a firm distributional result.
+
+==============================================================================
+ADJUNCT '*307'  --  CITED from R504/R501 (NOT re-derived)
+------------------------------------------------------------------------------
+
+     VIR+*307 occurrences in this corpus: 3  (KH9, KH14, and KH19 *306-VIR+*307)
+  R504 (SELF-CORRECTION) + R501 established *307 as a PEOPLE-tally /
+  personnel header-classifier: an INTEGER head-count OF PERSONS that heads
+  VIR blocks (HT27a 'TI-NI-TA *307 VIR+[?] 90'; HT89 '*307 ... VIR+*313a';
+  HT127b 'KU-RO *307 156 ... VIR+*313c'), the ODD ONE OUT of the
+  *304/*306/*308 bulk count-unit family (H2 people SUPPORTED-weak, no
+  fractions on the integer tally). On VIR (VIR+*307 at KH9/KH14) it is the
+  counting classifier in which the personnel entry is reckoned. R513 CITES
+  this; it is not re-tested here.
+
+==============================================================================
+VERDICT TALLY
+------------------------------------------------------------------------------
+  1. KA = collective / gang-total marker on VIR
+        -> SUPPORTED-weak (position signal beats null; size suggestive; TIER-3 function)
+  2. *313a/b/c = per-document occupation/function class (NOT a co-tiered rank ladder, NOT a size band)
+        -> SUPPORTED (rank+size nulls REJECTED; positive label TIER-3 / underdetermined)
+  3. *306 = bulk counter/count-unit, NOT a VIR personnel adjunct (lone VIR contact is a prefix stack)
+        -> SUPPORTED (count-unit behaviour + zero post-VIR adjunct use; self-corrects the premise)
+  4. *307 = people-tally / personnel header-classifier
+        -> CITED from R504/R501 (SUPPORTED-weak; not redone)
+
+==============================================================================
+BOTTOM LINE
+------------------------------------------------------------------------------
+  R513 proposed and tested a specific FUNCTION for each VIR adjunct, under
+  the undeciphered ceiling (functions, not read words; affiliation
+  firewall). KA = COLLECTIVE/gang-total: SUPPORTED-WEAK -- VIR+KA heads its
+  section as a grouped total in ~70% of occurrences (vs 0% for the
+  within-roster *313x line) and recurs as a stand-alone Khania ROUNDEL
+  unit-label, beating the null on POSITION; the head-count-size signal is
+  consistent (VIR+KA never small: 20/58/82) but underpowered (n=3,
+  Mann-Whitney n.s.), so it is held SUPPORTED-weak and KA stays a TIER-3
+  sign-function. *313a/b/c = per-document OCCUPATION/FUNCTION class:
+  SUPPORTED in the NEGATIVE -- the data REJECT both strong nulls (no
+  within-tablet a/b/c rank partition; no monotone quantity band), confirming
+  R447/R474; the surviving positive label (occupation/function class, fixed
+  per document/recipient) is UNDERDETERMINED and stays TIER-3. *306 = bulk
+  COUNTER/count-unit, NOT a VIR adjunct: SUPPORTED with a SELF-CORRECTION --
+  *306 takes fractions beside CYP/VIN like a count-unit and NEVER occupies
+  VIR's post-'+' adjunct slot (its lone VIR contact, KH19 *306-VIR+*307, is
+  a count-unit PREFIX stack), so the premise that *306 is a VIR adjunct is
+  FALSE and *306 realigns with the *304/*308 family. *307 =
+  people-tally/personnel-classifier is CITED from R504/R501, not redone.
+  NET: of the three adjuncts proposed as VIR personnel classifiers, only KA
+  and *313x are genuine post-VIR adjuncts (KA collective, *313x per-document
+  class); *306 is excluded as a separate count-unit. All semantic labels
+  remain TIER-3 sign-functions pending more text.
+
+==============================================================================
+END OF R513 REPORT
+==============================================================================
