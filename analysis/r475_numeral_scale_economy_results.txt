@@ -1,0 +1,448 @@
+==============================================================================
+R475 -- LINEAR A INTEGER NOTATION + SCALE OF THE ECONOMY
+==============================================================================
+
+Corpus: lineara.xyz inscriptions.json (1721 records).
+
+*** UNIT-SIZE CAVEAT (read first) ***************************************
+Linear A absolute unit sizes are NOT securely known: we do not know how
+many litres '1 OLE' or how many kg '1 GRA' denotes.  EVERY scale figure
+below is in NOTATIONAL UNITS (the integers the scribes wrote) and is
+ORDER-OF-MAGNITUDE / RELATIVE only (R451/R468: only relative values are
+secure).  Real-world tonnage is given ONCE, late, as a flagged aside.
+*************************************************************************
+
+==============================================================================
+PART 1 -- INTEGER NOTATION (encoding, additivity, repertoire)
+==============================================================================
+
+ENCODING.  Integers appear in TWO parallel streams:
+  - transliteratedWords : editor DECIMAL strings ('197','70','52', ...).
+  - words               : Aegean NUMBER codepoints U+10107..U+1012A,
+    purely ADDITIVE (units U+10107-0F=1..9; tens U+10110-18=10..90;
+    hundreds U+10119-21=100..900; thousands U+10122-2A=1000..9000).
+
+ADDITIVE CROSS-CHECK (Aegean-glyph additive decode vs editor integer):
+  decimal-integer tw tokens ............... 1297
+  glyph additive-decode == editor integer . 1292  (99.6%)
+  glyph decode disagrees .................. 5  (0.4%)
+  glyph not all-Aegean-num ................ 0
+  (records with tw/words length mismatch, skipped: 1)
+
+  => the LinA integer system is CONFIRMED ADDITIVE and the integer
+     backbone matches the edition to 99.6%.  The 5 disagreements are all
+     small known editorial reconstructions (glyph-sum vs edited value):
+       HT107      editor=84    glyph-sum=86     (Delta=+2)
+       HT127b     editor=291   glyph-sum=292    (Delta=+1)
+       HT131b     editor=451   glyph-sum=452    (Delta=+1)  [damaged glyph]
+       HT67       editor=402   glyph-sum=420    (Delta=+18)  [damaged glyph]
+       TY2        editor=82    glyph-sum=84     (Delta=+2)
+
+ATTESTED SIGN REPERTOIRE (which powers of ten actually occur):
+  units 1-9          : 9/9 distinct signs attested, 1086 occurrences
+  tens 10-90         : 9/9 distinct signs attested, 417 occurrences
+  hundreds 100-900   : 7/9 distinct signs attested, 72 occurrences
+  thousands 1000+    : 3/9 distinct signs attested, 4 occurrences
+  highest single Aegean numeral sign attested: 3000
+  per-sign occurrence count (value: n):
+    1:337  2:199  3:133  4:107  5:120  6:78  7:55  8:41  9:16  10:170  
+    20:85  30:46  40:36  50:23  60:24  70:13  80:9  90:11  100:41  200:16  
+    300:3  400:5  500:2  600:3  900:2  1000:2  2000:1  3000:1  
+
+==============================================================================
+HARVEST SUMMARY (administrative supports only)
+==============================================================================
+
+Administrative records scanned ........ 1442
+Quantified ENTRY lines (non-total) .... 1089
+  attributed by on-line commodity ..... 493
+  attributed by bare-header carry ..... 160
+  left untagged (no commodity cue) .... 436
+  multi-commodity (ambiguous) lines ... 16  (first commodity used)
+  carry a numeric-damage marker ....... 268  (24.6%)
+Commodity-tagged KU-RO totals ......... 13
+Untagged/MIXED KU-RO grand totals ..... 21  (EXCLUDED from per-commodity
+                                            scale; e.g. HT102 1060, a
+                                            grain-led tablet total)
+  commodity-tagged KU-RO with damage .. 3  (23.1%)
+
+ATTRIBUTION DISCIPLINE.  Commodity = first logogram ON the line, else a
+commodity from an IMMEDIATELY-preceding bare header (reset at every total
+line); NO tablet-wide sticky carry (that over-attributed HT102's grain
+grand total to VIR personnel in an earlier pass).  KU-RO totals without
+their own commodity are treated as MIXED grand totals and excluded from
+per-commodity scale.
+
+NOTE on damage: a line is flagged 'damaged' only if a NUMERIC glyph on it
+carries the U+1076B uncertainty marker; the integer VALUE is still the
+editor's best read.  We report damaged shares but do NOT drop the values
+(dropping them would bias scale DOWNWARD).  Sensitivity: clean-only sums
+are given alongside.
+
+==============================================================================
+PART 2 -- MAGNITUDE DISTRIBUTION OF QUANTIFIED ENTRIES
+==============================================================================
+
+ALL quantified entries (every commodity, notational units):
+  n=1089  min=1  median=4  mean=26.3  p90=40  p99=400  max=3000
+  magnitude histogram (entry count by size band):
+    1           278  ############################################################
+    2-4         286  ############################################################
+    5-9         169  ############################################################
+    10-19       144  ############################################################
+    20-49       115  #########################################################
+    50-99        47  #######################
+    100-199      22  ###########
+    200-499      18  #########
+    500+         10  #####
+
+  => TYPICAL entry is SMALL (median 4 units); the distribution is
+     heavy-tailed -- a few large entries dominate the totals (see Part 3).
+
+PER-COMMODITY entry magnitude (sorted by #entries):
+  commodity            n   min  median    mean     max  entry-sum
+  (untagged)         436     1     3.0    18.4    2000  8007
+  OLE oil            105     1       4    10.7     108  1119
+  GRA grain           91     1      12    60.8     976  5536
+  FIG figs(NI)        46     1     5.0    19.0     400  876
+  VIN wine            45     1       5    12.4      75  559
+  VIR men             40     1    12.0    36.3     235  1453
+  CYP cyperus/spic    37     1       3     5.5      32  203
+  *304 vessel/obje    27     1       3     9.8     116  264
+  *307 vessel/obje    17     3      20    24.4      82  414
+  *21F vessel/obje    16     1     1.0     2.6      10  41
+  OLIV olives/oil     15     1       4    11.9      41  179
+  *306 vessel/obje    14     1     2.0     4.0      13  56
+  KU                  12     1    14.0    45.3     353  544
+  *305 vessel/obje    11     1       3    11.5      90  127
+  *516 vessel/obje    11     1      10    21.5     100  237
+  HIDE hides          11     4     120   222.4     941  2446
+  *301 vessel/obje     9     1       1     2.8      11  25
+  *312 vessel/obje     8     1     3.5     6.5      21  52
+  *318 vessel/obje     8     1     2.0    10.9      62  87
+  *22F vessel/obje     8     1     1.5     8.5      30  68
+  *86 vessel/objec     7     1       3    16.9      51  118
+  *188 vessel/obje     7     1      11    64.7     400  453
+  *23M vessel/obje     6     1     2.0     2.3       5  14
+  *401 vessel/obje     5     1       3    22.0     100  110
+  *21M vessel/obje     5     1       1     2.8       6  14
+  *309 vessel/obje     5     6     100   113.2     290  566
+  *815 vessel/obje     4    10   350.0   927.5    3000  3710
+  *346 vessel/obje     4     2     2.0     2.0       2  8
+  *308 vessel/obje     4     4     6.0     6.0       8  24
+  *412 vessel/obje     4     1     2.5     2.5       4  10
+  *324 vessel/obje     3     1       2     1.7       2  5
+  *560 vessel/obje     3     1       2     2.7       5  8
+  *410 vessel/obje     3     5      10    15.0      30  45
+  *327 vessel/obje     3     8      33    25.0      34  75
+  *316 vessel/obje     3     1       1     1.0       1  3
+  *309B vessel/obj     3    50     250   266.7     500  800
+  *131B vessel/obj     3     2       5     4.3       6  13
+  *118 vessel/obje     2     1     2.0     2.0       3  4
+  *416 vessel/obje     2     7     8.5     8.5      10  17
+  TELA cloth           2     1     1.5     1.5       2  3
+  *323 vessel/obje     2     1     1.0     1.0       1  2
+  *OLIV vessel/obj     2     1     1.5     1.5       2  3
+  *47 vessel/objec     2     2     3.5     3.5       5  7
+  *334 vessel/obje     2     1     2.5     2.5       4  5
+  *131C vessel/obj     2     1     1.0     1.0       1  2
+  *659 vessel/obje     2     3     3.5     3.5       4  7
+  *22M vessel/obje     2     1     1.0     1.0       1  2
+  *309C vessel/obj     2    17    23.5    23.5      30  47
+  *317 vessel/obje     2     2     2.0     2.0       2  4
+  *322 vessel/obje     1     1       1     1.0       1  1
+  *330 vessel/obje     1   113     113   113.0     113  113
+  *539 vessel/obje     1     1       1     1.0       1  1
+  *406VAS vessel/o     1     9       9     9.0       9  9
+  *415 vessel/obje     1    10      10    10.0      10  10
+  *341 vessel/obje     1   100     100   100.0     100  100
+  *403 vessel/obje     1     1       1     1.0       1  1
+  CAP goats            1     3       3     3.0       3  3
+  *554 vessel/obje     1     3       3     3.0       3  3
+  *370 vessel/obje     1     1       1     1.0       1  1
+  *28B vessel/obje     1     6       6     6.0       6  6
+  *406 vessel/obje     1     2       2     2.0       2  2
+  *343 vessel/obje     1     2       2     2.0       2  2
+  *332 vessel/obje     1     7       7     7.0       7  7
+  *648 vessel/obje     1     3       3     3.0       3  3
+  *904 vessel/obje     1     5       5     5.0       5  5
+  *336 vessel/obje     1     2       2     2.0       2  2
+  *315 vessel/obje     1     1       1     1.0       1  1
+  *310 vessel/obje     1     9       9     9.0       9  9
+  *413 vessel/obje     1     2       2     2.0       2  2
+  *405 vessel/obje     1     1       1     1.0       1  1
+  *402 vessel/obje     1     2       2     2.0       2  2
+  *556 vessel/obje     1     1       1     1.0       1  1
+  *557 vessel/obje     1     1       1     1.0       1  1
+  *418 vessel/obje     1     1       1     1.0       1  1
+  CAPm                 1     1       1     1.0       1  1
+
+LARGEST SINGLE QUANTIFIED ENTRIES (top 15, notational units):
+  tablet     commodity           value  site           dmg
+  HT31       *815 vessel/object     3000  Haghia Triada  
+  MA9        (untagged)           2000  Malia          DMG
+  KH81       (untagged)           1000  Khania         DMG
+  HT102      GRA grain             976  Haghia Triada  
+  MA6a       HIDE hides            941  Malia          
+  HT15       GRA grain             684  Haghia Triada  
+  HT92       GRA grain             680  Haghia Triada  
+  MA6b       HIDE hides            620  Malia          DMG
+  HT15       GRA grain             570  Haghia Triada  
+  TY2        *309B vessel/object      500  Tylissos       
+  HT15       *188 vessel/object      400  Haghia Triada  
+  HT31       *815 vessel/object      400  Haghia Triada  
+  HT67       FIG figs(NI)          400  Haghia Triada  DMG
+  HT131a     KU                    353  Haghia Triada  DMG
+  HT31       *815 vessel/object      300  Haghia Triada  
+
+LARGEST KU-RO TOTALS (top 15, notational units):
+  tablet     commodity           value  site           dmg
+  HT27a      *307 vessel/object      335  Haghia Triada  
+  HT127b     *307 vessel/object      156  Haghia Triada  
+  HT13       VIN wine              130  Haghia Triada  
+  HT39       *414 vessel/object      100  Haghia Triada  
+  HT116b     GRA grain             100  Haghia Triada  DMG
+  HT100      *304 vessel/object       97  Haghia Triada  
+  HT123+124a OLIV olives/oil        93  Haghia Triada  
+  HT85a      *307 vessel/object       66  Haghia Triada  DMG
+  HT122b     *346 vessel/object       65  Haghia Triada  
+  HT9a       VIN wine               31  Haghia Triada  
+  HT118      *516 vessel/object       30  Haghia Triada  
+  HT123+124a *308 vessel/object       25  Haghia Triada  DMG
+  PH(?)31a   CAPm                    1  Phaistos       
+
+==============================================================================
+PART 3 -- SCALE OF THE SURVIVING ECONOMY (per commodity)
+==============================================================================
+
+DOUBLE-COUNTING GUARD.  Adding an entry AND the KU-RO that totals it would
+double count.  We give TWO scale measures per commodity:
+  (a) ENTRIES-ONLY  = sum of non-total numeric lines tagged to the
+      commodity (ignores KU-RO).  Over-counts when a tablet lists items
+      AND repeats them in a KU-RO (rare across-tablet) but never mixes
+      the two on one tablet.
+  (b) KU-RO-PREFERRED = per (tablet, commodity): if a KU-RO total exists
+      use it (it already sums that tablet's entries, R397), else use the
+      entry-sum.  This is the de-duplicated, best scale estimate.
+Neither is a literal volume (UNIT-SIZE CAVEAT).  Damaged-inclusive and
+clean-only variants are both shown.
+
+  commodity         entries-all entries-clean KUROpref-all KUROpref-cln  order
+  (untagged)               8007         3614         8007         2794  O(10^3)
+  GRA grain                5536         4872         5636         3847  O(10^3)
+  *815 vessel/obje         3710         3710         3710         3710  O(10^3)
+  HIDE hides               2446         1302         2446         1302  O(10^3)
+  VIR men                  1453         1183         1453         1111  O(10^3)
+  OLE oil                  1119          842         1119          566  O(10^3)
+  FIG figs(NI)              876          338          876          335  O(10^2)
+  *309B vessel/obj          800          800          800          800  O(10^2)
+  *307 vessel/obje          414          324          766          660  O(10^2)
+  VIN wine                  559          478          573          497  O(10^2)
+  *309 vessel/obje          566          560          566            0  O(10^2)
+  KU                        544          130          544          130  O(10^2)
+  *188 vessel/obje          453          435          453          435  O(10^2)
+  *304 vessel/obje          264          144          347          227  O(10^2)
+  *516 vessel/obje          237           90          217           70  O(10^2)
+  CYP cyperus/spic          203          112          203          101  O(10^2)
+  OLIV olives/oil           179          174          179          174  O(10^2)
+  *305 vessel/obje          127          122          127          119  O(10^2)
+  *86 vessel/objec          118          115          118          112  O(10^2)
+  *330 vessel/obje          113          113          113          113  O(10^2)
+  *401 vessel/obje          110          101          110            0  O(10^2)
+  *341 vessel/obje          100          100          100          100  O(10^2)
+  *414 vessel/obje            0            0          100          100  O(10^2)
+  *318 vessel/obje           87           21           87           20  O(10^1)
+  *327 vessel/obje           75           75           75           75  O(10^1)
+  *22F vessel/obje           68           36           68           34  O(10^1)
+  *346 vessel/obje            8            8           65           65  O(10^1)
+  *306 vessel/obje           56           36           56           36  O(10^1)
+  *312 vessel/obje           52           45           52            9  O(10^1)
+  *309C vessel/obj           47           30           47            0  O(10^1)
+  *410 vessel/obje           45            0           45            0  O(10^1)
+  *21F vessel/obje           41           37           41           37  O(10^1)
+  *301 vessel/obje           25           25           25           25  O(10^1)
+  *308 vessel/obje           24           24           25            0  O(10^1)
+  *416 vessel/obje           17           17           17           17  O(10^1)
+  *23M vessel/obje           14           13           14           12  O(10^1)
+  *21M vessel/obje           14           13           14           13  O(10^1)
+  *131B vessel/obj           13           11           13           11  O(10^1)
+  *415 vessel/obje           10           10           10           10  O(10^1)
+  *412 vessel/obje           10           10           10           10  O(10^1)
+  *406VAS vessel/o            9            9            9            9  O(10^0)
+  *310 vessel/obje            9            0            9            0  O(10^0)
+  *560 vessel/obje            8            7            8            7  O(10^0)
+  *659 vessel/obje            7            3            7            3  O(10^0)
+  *332 vessel/obje            7            7            7            7  O(10^0)
+  *47 vessel/objec            7            7            7            7  O(10^0)
+  *28B vessel/obje            6            6            6            6  O(10^0)
+  *904 vessel/obje            5            5            5            5  O(10^0)
+  *334 vessel/obje            5            5            5            5  O(10^0)
+  *324 vessel/obje            5            5            5            5  O(10^0)
+  *118 vessel/obje            4            4            4            4  O(10^0)
+  *317 vessel/obje            4            4            4            4  O(10^0)
+  *648 vessel/obje            3            0            3            0  O(10^0)
+  *316 vessel/obje            3            3            3            3  O(10^0)
+  CAP goats                   3            3            3            3  O(10^0)
+  *554 vessel/obje            3            3            3            3  O(10^0)
+  TELA cloth                  3            3            3            3  O(10^0)
+  *OLIV vessel/obj            3            3            3            3  O(10^0)
+  *343 vessel/obje            2            2            2            2  O(10^0)
+  *413 vessel/obje            2            2            2            2  O(10^0)
+  *402 vessel/obje            2            2            2            2  O(10^0)
+  *131C vessel/obj            2            2            2            2  O(10^0)
+  *406 vessel/obje            2            2            2            2  O(10^0)
+  *323 vessel/obje            2            2            2            2  O(10^0)
+  *336 vessel/obje            2            2            2            2  O(10^0)
+  *22M vessel/obje            2            1            2            0  O(10^0)
+  *370 vessel/obje            1            1            1            1  O(10^0)
+  *557 vessel/obje            1            1            1            1  O(10^0)
+  *418 vessel/obje            1            1            1            1  O(10^0)
+  CAPm                        1            1            1            1  O(10^0)
+  *405 vessel/obje            1            1            1            1  O(10^0)
+  *315 vessel/obje            1            0            1            0  O(10^0)
+  *322 vessel/obje            1            1            1            1  O(10^0)
+  *403 vessel/obje            1            1            1            1  O(10^0)
+  *539 vessel/obje            1            1            1            1  O(10^0)
+  *556 vessel/obje            1            1            1            1  O(10^0)
+
+  (KU-RO-preferred per-commodity tablet counts -- how many tablet
+   sub-accounts used a KU-RO total vs fell back to entry lines:)
+    (untagged)       KU-RO-totalled tablets=0  entry-only tablets=165
+    GRA grain        KU-RO-totalled tablets=1  entry-only tablets=52
+    *815 vessel/obje KU-RO-totalled tablets=0  entry-only tablets=1
+    HIDE hides       KU-RO-totalled tablets=0  entry-only tablets=6
+    VIR men          KU-RO-totalled tablets=0  entry-only tablets=26
+    OLE oil          KU-RO-totalled tablets=0  entry-only tablets=38
+    FIG figs(NI)     KU-RO-totalled tablets=0  entry-only tablets=41
+    *309B vessel/obj KU-RO-totalled tablets=0  entry-only tablets=1
+    *307 vessel/obje KU-RO-totalled tablets=3  entry-only tablets=4
+    VIN wine         KU-RO-totalled tablets=2  entry-only tablets=23
+    *309 vessel/obje KU-RO-totalled tablets=0  entry-only tablets=1
+    KU               KU-RO-totalled tablets=0  entry-only tablets=10
+
+HEADLINE ORDER-OF-MAGNITUDE (KU-RO-preferred, notational units):
+  GRA grain .......   5636   O(10^3)
+  OLE oil .........   1119   O(10^3)
+  OLIV olives/oil .    179   O(10^2)
+  VIN wine ........    573   O(10^2)
+  FIG figs (NI) ...    876   O(10^2)
+  CYP spice .......    203   O(10^2)
+  VIR personnel ...   1453   O(10^3)
+
+  livestock (CAP/BOS/OVIS/SUS/MUL) combined ... 3   O(10^0)
+
+CLASS-LEVEL SCALE (KU-RO-preferred, notational units):
+  bulk STAPLES (grain/oil/wine/figs/spice) ....   8586   O(10^3)
+  PERSONNEL (VIR+MUL) .........................   1453   O(10^3)
+  livestock ..................................      3   O(10^0)
+  VESSELS/OBJECTS (*NNN ideograms, incl. HT31    8304   O(10^3)
+    *815 series) -- a COUNT of discrete items, NOT a bulk measure;
+    kept separate so it does not corrupt the staple-volume figures.
+  untagged numeric entries ...................   8007   O(10^3)
+
+  CAVEAT on the single largest number in the corpus: the 3000 on HT31
+  (Aegean sign U+10124) is a count of *815 VESSELS in a pottery
+  inventory, NOT 3000 units of any staple -- a reminder that magnitude
+  must be read together with the commodity class.
+
+  COMPLETENESS caveat: 436 entries (~27% of the mass) are UNTAGGED -- the
+  number survives but its commodity does not (personnel/owner-name rows
+  with a bare count, unrecognised ligatures like KH81 'MI+JA+I 1000', or
+  fragments like MA9 '2000').  These are NOT added to any staple total, so
+  the per-commodity figures are LOWER bounds on what was once recorded.
+
+==============================================================================
+PART 4 -- NUMERAL STRUCTURE (round-number + first-digit), with NULLS
+==============================================================================
+
+Structure tested on 821 UNDAMAGED entry values (damaged excluded so the
+digit/round patterns reflect what scribes WROTE, not lacuna guesses).
+
+ROUND-NUMBER PREFERENCE (multiples of 5 and of 10):
+  observed multiples of  5 : 205/821 = 25.0%
+    magnitude-matched NULL : 20.0%  (expected ~164 counts, SD ~11)
+    excess over null (z)   : +3.6 sigma
+  observed multiples of 10 : 129/821 = 15.7%
+    magnitude-matched NULL : 10.0%  (expected ~82 counts, SD ~9)
+    excess over null (z)   : +5.5 sigma
+
+  Interpretation: a POSITIVE z means scribes wrote round numbers MORE
+  often than size-matched random integers -- a human round-number
+  preference (and/or genuinely round assessed quotas).  We report the
+  effect descriptively; it is consistent with R431's 'genuine accounting'
+  signature (NOT a re-run of it).
+
+FIRST-DIGIT distribution vs Benford expectation (N=821):
+  digit  observed   obs%    Benford%   uniform%
+    1       356    43.4     30.1       11.1
+    2       153    18.6     17.6       11.1
+    3        87    10.6     12.5       11.1
+    4        62     7.6      9.7       11.1
+    5        62     7.6      7.9       11.1
+    6        43     5.2      6.7       11.1
+    7        27     3.3      5.8       11.1
+    8        20     2.4      5.1       11.1
+    9        11     1.3      4.6       11.1
+  chi-square vs Benford : 96.7   vs uniform : 1026.1   (df=8; crit~15.5 @5%)
+
+  Benford is only loosely expected for administrative counts spanning a
+  couple of orders of magnitude; we report it descriptively.  The leading
+  digit is STRONGLY low-biased (1 = 43%, monotone decreasing to 9), in
+  the Benford DIRECTION but EVEN STEEPER than Benford (digit-1 share 43%
+  vs Benford's 30%), so neither Benford nor uniform FITS (both chi-sq
+  exceed the 5% critical value); the over-concentration on 1-2 reflects the
+  small typical entry size (median 4) and round low quotas, NOT a Benford
+  law per se.  Descriptive only -- consistent with real tallies, not proof.
+
+==============================================================================
+PART 5 -- A CAUTIOUS REAL-WORLD SENSE (flagged, NOT load-bearing)
+==============================================================================
+
+If -- and ONLY if -- one adopts the common scholarly GUESS that the LinA
+dry unit is comparable to the Linear B 'major' dry measure (often taken
+near ~96 litres, itself debated), then GRA grain at 5636 notational units
+would be very roughly O(10^3) such units, i.e. order ~10^5 litres of grain.
+This is a ONE-significant-figure, unit-assumption-dependent illustration
+ONLY.  The LinA unit is NOT securely known and may differ from LinB; the
+DEFENSIBLE statement is the order-of-magnitude in NOTATIONAL units above.
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+NOTATION.  LinA writes integers in an ADDITIVE Aegean system (units, tens,
+hundreds, thousands; codepoints U+10107..U+1012A).  The glyph additive
+decode matches the editor integers on 1292/1297 decimal tokens (99.6%); the 5
+misses are small editorial reconstructions.  Repertoire attested: all 9
+units, all 9 tens, 7/9 hundreds, and thousands up to a single 3000 sign.
+
+DISTRIBUTION.  The TYPICAL quantified entry is SMALL (median 4 units,
+mean 26.3) with a heavy tail: 500+ entries are rare and dominate sums.
+Largest single entry: *815 vessel/object 3000 on HT31; largest KU-RO total: *307 vessel/object 335 on HT27a.
+
+SCALE (notational units, KU-RO-preferred, de-duplicated; UNIT SIZE UNKNOWN):
+  grain GRA ~ 5636 (O(10^3)), oil OLE ~ 1119 + OLIV ~ 179 (O(10^3)), wine VIN ~ 573,
+  figs FIG(NI) ~ 876, spice CYP ~ 203, personnel VIR+MUL ~ 1453 people (O(10^3)).
+  (personnel figure uses CONSERVATIVE attribution: HT102's grain-led
+  grand total KU-RO 1060 is treated as a MIXED total, not 1060 men.)
+  => the surviving corpus administers O(10^3) units of grain, O(10^3) of
+     oil, and ~10^3 (=1453, low O(10^3), attribution-sensitive) people --
+     a PALACE/REGIONAL, not imperial, scale.  Bulk staples total ~8586,
+     personnel ~1453, vessels/objects ~8304 (the last a discrete item count,
+     incl. HT31's 3000 cups, kept separate from bulk measures).
+
+STRUCTURE.  Round numbers (mult. of 5/10) occur ABOVE a magnitude-matched
+null (+3.6 sigma for x5, +5.5 for x10), and the leading digit is strongly
+low-biased (digit 1 ~43%, steeper than Benford) -- both consistent with
+the heavy small-entry tail and R431's genuine-accounting signature.
+
+NULLS / DAMAGE.  Round-number and Benford claims are stated against
+explicit nulls (size-matched uniform; Benford+uniform chi-square).  24.6%
+of entry lines carry a numeric-damage marker; values are kept (dropping
+them biases scale down) and clean-only sums are reported alongside.  This
+is the ROBUST DESCRIPTIVE metrology layer -- no phonetic / substrate claim,
+and absolute unit sizes remain UNKNOWN (only relative scale is secure).
+
+==============================================================================
+END OF R475 RESULTS
+==============================================================================
