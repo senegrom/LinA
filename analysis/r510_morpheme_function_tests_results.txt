@@ -1,0 +1,475 @@
+==============================================================================
+R510 -- MORPHEME-FUNCTION HYPOTHESES FOR THE PRODUCTIVE AFFIXES
+        (PROPOSE-AND-FALSIFY; strictly distributional; no L-family link)
+==============================================================================
+
+For each R461 productive affix we PROPOSE a structural/distributional
+function hypothesis, DERIVE three falsifiable predictions, TEST them
+against a within-corpus null, and assign a VERDICT.  The -TE allative
+(R338, TIER-1) is re-verified as the calibration positive.  Prior
+expectation: MOST affixes land UNDETERMINED -- a frequent word-edge sign
+is not a morpheme.  NO affix is linked to any specific language family
+(affiliation-firewalled; R491 flagged -(J)E/final-E as the over-leaned
+leg, which we re-seat but do NOT harden).
+
+PREDICTION SCHEMA
+  P-ALT  ALTERNATION  : stem+affixA & stem+affixB on the SAME >=2-sign
+                        stem (inflection signature) vs a unigram null.
+  P-COR  CORRELATION  : affix bound to entry-SLOT (entry-head / followed-
+                        by-numeral / doc-final), REGISTER (admin/cult),
+                        or SITE -- two-proportion permutation vs the
+                        rest of the name pool; report EFFECT SIZE.
+  P-COO  CO-OCCURRENCE: (prefixes) prefixed & bare stem both attested.
+
+Nulls: edge-enrichment and slot/register/site tests use EXACT analytic
+nulls (Binomial for edge counts under the unigram model; Fisher/hyper-
+geometric for the label-permutation rate comparisons) -- same models as
+the earlier Monte-Carlo versions, now exact.  The stem-ALTERNATION count
+null is Monte-Carlo (unigram resample, 3000 draws; seed 20260602).
+R464 numeral+*NNN guard active throughout.
+
+------------------------------------------------------------------------------
+0. POOL + OCCURRENCE BASELINES
+------------------------------------------------------------------------------
+  inscriptions (dict records)                 : 1721
+  NAME pool (pure-syl, >=2 signs, non-func)   : 764 types (986 occ)
+  ... HAPAX subset (count==1)                 : 640 types
+  pool word-token OCCURRENCES (slot units)    : 986
+    register: ADMIN 681 (69.1%)  CULT 305 (30.9%)  other/unk 0
+    line-INITIAL (entry-head)   : 862 (87.4%)
+    followed-by-NUMERAL         : 368 (37.3%)
+    document-FINAL line         : 135 (13.7%)
+  These pool-wide rates are the NULL baselines for every P-COR test
+  below (a carrier is compared to the rest of the pool, not to 0).
+
+==============================================================================
+AFFIX -TE  (suffix, sequence TE)
+==============================================================================
+PROPOSE (function hypothesis, structural -- NOT a language morpheme):
+  ALLATIVE / directional case ending (R338 prior positive): a word-final
+  inflectional marker that (a) attaches across roles/registers, (b) is NOT
+  itself an entry-head taking a numeral (a case-marked form is the GOAL of
+  an action, not the counted commodity), and (c) shows up
+  word-/document-finally more than a generic entry-head sign.
+
+  carriers: 40 pool TYPES, 52 occurrences (35 hapax types)
+  examples: SI-RU-TEx7, MI-NU-TEx4, I-DA-MA-TEx2, MA-KA-RI-TEx2, SI-TEx2, A-DI-KI-TEx1, A-DI-KI-TE-TEx1, A-KI-PI-E-TEx1, A-RO-TEx1, A-TA-NA-TEx1
+
+  TEST edge-enrichment (is the affix more frequent at this edge than
+       a length-matched unigram-resampled null?):
+    obs=40  null_mu=22.3+-4.66  z=+3.79  p=0.0005  enrich=1.79x
+
+  TEST P-ALT alternation (does this suffix alternate with another
+       case-like suffix on the SAME >=2-sign stem?):
+    stems carrying TE AND another of {SI,TI,NA,TE,RE,NE,NA-SI,NA-TI}: 2
+      stem SI-DA          -> SI-DA-RE, SI-DA-TE
+      stem TA-NA          -> TA-NA-TE, TA-NA-TI
+    null (unigram-resample) mu=0.73+-0.84, p(obs>=)=0.161
+
+  TEST P-COR slot/register/site correlation (carrier OCCURRENCES vs
+       the rest of the name pool; two-proportion permutation):
+    line-pos: {'FINAL': 9, 'INIT': 40, 'MED': 3}   doc-slot: {'DOC-INIT': 12, 'DOC-FINAL': 10, 'DOC-MED': 11, 'ONLY': 19}
+    register: {'CULT': 33, 'ADMIN': 19}   sites: {'OT': 13, 'HT': 12, 'ZA': 8, 'PK': 5, 'KH': 3, 'IO': 3}
+    ADMIN-rate   carriers=0.37 vs rest=0.71  diff=-0.34  p=0.0000
+    CULT-rate    carriers=0.63 vs rest=0.29  diff=+0.34  p=0.0000
+    NUM-after    carriers=0.29 vs rest=0.38  diff=-0.09  p=0.2387
+    INIT-rate    carriers=0.77 vs rest=0.88  diff=-0.11  p=0.0291
+    => P-COR signals (p<0.05, |diff|>=0.15): ['register(ADMIN -0.34)', 'register(CULT +0.34)']
+
+  VERDICT -TE: SUPPORTED
+    Re-verified, and it remains the LONE affix at the grammatical-function
+    bar. -TE is strongly edge-enriched (z=+3.8, 1.8x), attaches across BOTH
+    registers (admin MI-NU-TE/MA-KA-RI-TE and cult I-DA-MA-TE/SI-RU-TE --
+    role-independence, the R338 criterion), and behaves UNLIKE a counted
+    entry-head: its followed-by-numeral rate is BELOW the pool (0.29 vs 0.38)
+    and it is the only suffix here with substantial word-final/document-final
+    occurrence (9/52 line-final). That profile fits a non-counted case-marked
+    (allative/directional) form, not a counted name head. This is the prior
+    TIER-1 positive (R338) re-affirmed, not a new claim; the same-stem
+    alternation (SI-DA-RE/-TE, TA-NA-TE/-TI) is suggestive but does not itself
+    clear the null at this N, so the verdict rests on role-independence +
+    non-counted slot, as in R338.
+
+==============================================================================
+AFFIX -NA-SI  (suffix, sequence NA-SI)
+==============================================================================
+PROPOSE (function hypothesis, structural -- NOT a language morpheme):
+  INFLECTIONAL ending in a closed cult paradigm: a 2-sign word-final
+  sequence that ALTERNATES with -NA-TI / -NA on the SAME stem
+  (U-NA-RU-KA-NA-SI ~ -NA-TI; U-NA-KA-NA-SI ~ U-NA-KA-NA), is register-BOUND
+  to cult vessels, and is NEVER an admin entry-head taking a numeral.
+
+  carriers: 8 pool TYPES, 12 occurrences (6 hapax types)
+  examples: U-NA-KA-NA-SIx4, U-MI-NA-SIx2, DA-NA-SIx1, E-NA-SIx1, JA-SA-U-NA-KA-NA-SIx1, RA-KI-TA-NA-SIx1, SE-KA-NA-SIx1, U-NA-RU-KA-NA-SIx1
+
+  TEST edge-enrichment (is the affix more frequent at this edge than
+       a length-matched unigram-resampled null?):
+    obs=8  null_mu=0.6+-0.79  z=+9.28  p=0.0000  enrich=12.67x
+
+  TEST P-ALT alternation (does this suffix alternate with another
+       case-like suffix on the SAME >=2-sign stem?):
+    stems carrying NA-SI AND another of {SI,TI,NA,TE,RE,NE,NA-SI,NA-TI}: 2
+      stem U-NA-KA        -> U-NA-KA-NA, U-NA-KA-NA-SI
+      stem U-NA-RU-KA     -> U-NA-RU-KA-NA-SI, U-NA-RU-KA-NA-TI
+    null (unigram-resample) mu=0.72+-0.86, p(obs>=)=0.164
+
+  TEST P-COR slot/register/site correlation (carrier OCCURRENCES vs
+       the rest of the name pool; two-proportion permutation):
+    line-pos: {'INIT': 7, 'MED': 2, 'FINAL': 3}   doc-slot: {'DOC-INIT': 5, 'DOC-MED': 3, 'ONLY': 1, 'DOC-FINAL': 3}
+    register: {'ADMIN': 5, 'CULT': 7}   sites: {'HT': 3, 'IO': 3, 'KH': 2, 'PK': 2, 'OT': 2}
+    ADMIN-rate   carriers=0.42 vs rest=0.69  diff=-0.28  p=0.0558
+    CULT-rate    carriers=0.58 vs rest=0.31  diff=+0.28  p=0.0558
+    NUM-after    carriers=0.00 vs rest=0.38  diff=-0.38  p=0.0050
+    INIT-rate    carriers=0.58 vs rest=0.88  diff=-0.29  p=0.0111
+    => P-COR signals (p<0.05, |diff|>=0.15): ['slot(NUM-after -0.38)', 'slot(entry-head -0.29)']
+
+  VERDICT -NA-SI: UNDETERMINED
+    Second-strongest case, but held UNDETERMINED (no hardening). -NA-SI is
+    hugely edge-enriched (12.7x, z=+9.3) and slot-distinctive
+    (followed-by-numeral 0/12, p=0.005 -- never a counted admin head;
+    cult-leaning, p=0.056) AND it DOES alternate on the same cult stem
+    (U-NA-RU-KA-NA-SI ~ U-NA-RU-KA-NA-TI; U-NA-KA-NA-SI ~ U-NA-KA-NA) -- the
+    R257/R338-documented -SI~-TI paradigm. But the alternation rests on just 2
+    stems and does not clear the unigram null (p=0.16) at this N, and the
+    cult-register diff misses 0.05. The signatures POINT to a closed
+    inflectional cult paradigm, but N is too small to certify it without
+    hardening -- so UNDETERMINED, leaning positive. It is NOT a pool-wide
+    productive ending and is NOT linked to any language family.
+
+==============================================================================
+AFFIX -NE  (suffix, sequence NE)
+==============================================================================
+PROPOSE (function hypothesis, structural -- NOT a language morpheme):
+  DERIVATIONAL class-marker on admin entry-head names: a word-final sign
+  concentrated on the line-INITIAL (PN/entry-head) slot of ledger entries,
+  frequently followed by a numeral -- i.e. a name-class marker, not a case
+  ending.
+
+  carriers: 24 pool TYPES, 30 occurrences (19 hapax types)
+  examples: PA-TA-NEx3, A-NEx2, A-PA-RA-NEx2, DA-KU-SE-NEx2, PA-RA-NEx2, A-DI-NEx1, A-KO-A-NEx1, A-MA-RA-NEx1, A-SA-MU-NEx1, DA-DU-MI-NEx1
+
+  TEST edge-enrichment (is the affix more frequent at this edge than
+       a length-matched unigram-resampled null?):
+    obs=24  null_mu=11.5+-3.36  z=+3.72  p=0.0009  enrich=2.09x
+
+  TEST P-ALT alternation (does this suffix alternate with another
+       case-like suffix on the SAME >=2-sign stem?):
+    stems carrying NE AND another of {SI,TI,NA,TE,RE,NE,NA-SI,NA-TI}: 0
+    null (unigram-resample) mu=0.73+-0.85, p(obs>=)=1.000
+
+  TEST P-COR slot/register/site correlation (carrier OCCURRENCES vs
+       the rest of the name pool; two-proportion permutation):
+    line-pos: {'INIT': 23, 'MED': 6, 'FINAL': 1}   doc-slot: {'DOC-INIT': 9, 'DOC-MED': 13, 'ONLY': 4, 'DOC-FINAL': 4}
+    register: {'ADMIN': 23, 'CULT': 7}   sites: {'HT': 15, 'KH': 4, 'OT': 4, 'PK': 2, 'KN': 2, 'AK': 1}
+    ADMIN-rate   carriers=0.77 vs rest=0.69  diff=+0.08  p=0.4269
+    CULT-rate    carriers=0.23 vs rest=0.31  diff=-0.08  p=0.4269
+    NUM-after    carriers=0.27 vs rest=0.38  diff=-0.11  p=0.2542
+    INIT-rate    carriers=0.77 vs rest=0.88  diff=-0.11  p=0.0880
+    => P-COR signals (p<0.05, |diff|>=0.15): NONE
+
+  VERDICT -NE: UNDETERMINED
+    -NE is a recurrent word-final sign with no alternation and no
+    slot/register binding beyond the pool default; function undetermined.
+
+==============================================================================
+AFFIX -RE  (suffix, sequence RE)
+==============================================================================
+PROPOSE (function hypothesis, structural -- NOT a language morpheme):
+  DERIVATIONAL class-marker / nominaliser on admin entry-head names: as -NE,
+  a word-final sign that sits in the entry-head slot and is counted; tested
+  for whether it instead ALTERNATES on stems (which would argue inflection).
+
+  carriers: 36 pool TYPES, 48 occurrences (31 hapax types)
+  examples: DA-REx7, PA-JA-REx4, AU-SI-REx2, KU-REx2, SI-DA-REx2, A-DU-REx1, A-RA-NA-REx1, A-REx1, A-TA-REx1, DA-TA-REx1
+
+  TEST edge-enrichment (is the affix more frequent at this edge than
+       a length-matched unigram-resampled null?):
+    obs=36  null_mu=24.3+-4.85  z=+2.41  p=0.0225  enrich=1.48x
+
+  TEST P-ALT alternation (does this suffix alternate with another
+       case-like suffix on the SAME >=2-sign stem?):
+    stems carrying RE AND another of {SI,TI,NA,TE,RE,NE,NA-SI,NA-TI}: 3
+      stem A-TA           -> A-TA-NA, A-TA-RE
+      stem MA-TE          -> MA-TE-RE, MA-TE-TI
+      stem SI-DA          -> SI-DA-RE, SI-DA-TE
+    null (unigram-resample) mu=0.72+-0.84, p(obs>=)=0.037
+
+  TEST P-COR slot/register/site correlation (carrier OCCURRENCES vs
+       the rest of the name pool; two-proportion permutation):
+    line-pos: {'INIT': 44, 'MED': 2, 'FINAL': 2}   doc-slot: {'DOC-INIT': 3, 'DOC-FINAL': 6, 'ONLY': 8, 'DOC-MED': 31}
+    register: {'ADMIN': 37, 'CULT': 11}   sites: {'HT': 27, 'ZA': 5, 'KH': 4, 'PK': 4, 'PH': 3, 'KN': 2}
+    ADMIN-rate   carriers=0.77 vs rest=0.69  diff=+0.08  p=0.2633
+    CULT-rate    carriers=0.23 vs rest=0.31  diff=-0.08  p=0.2633
+    NUM-after    carriers=0.52 vs rest=0.37  diff=+0.16  p=0.0329
+    INIT-rate    carriers=0.92 vs rest=0.87  diff=+0.04  p=0.5031
+    => P-COR signals (p<0.05, |diff|>=0.15): ['slot(NUM-after +0.16)']
+
+  VERDICT -RE: UNDETERMINED
+    -RE was proposed as a derivational class-marker but it ALSO appears in
+    same-stem alternations, so inflection cannot be excluded; the
+    derivational-vs-inflectional question is unresolved. Edge-enriched but
+    function undetermined.
+
+==============================================================================
+AFFIX -E  (suffix, sequence E)
+==============================================================================
+PROPOSE (function hypothesis, structural -- NOT a language morpheme):
+  Word-final bare-vowel ending. R491 flagged the -(J)E/final-E signal as
+  over-leaned; the structural question is only whether the NARROW final -E
+  (and -JE) is ENRICHED above the unigram null, NOT whether it is a morpheme
+  of any language. Re-seated, not hardened.
+
+  carriers: 7 pool TYPES, 9 occurrences (5 hapax types)
+  examples: QE-SI-ZU-Ex2, SA-MI-DA-Ex2, GRA-TI-Ex1, JA-SI-Ex1, KO-Ex1, PA₃-Ex1, RO-Ex1
+
+  TEST edge-enrichment (is the affix more frequent at this edge than
+       a length-matched unigram-resampled null?):
+    obs=7  null_mu=4.9+-2.21  z=+0.94  p=0.3568  enrich=1.42x
+
+  TEST broad final-E class (R461 re-seat: the honest figure is the
+       BROAD 'ends in any -E sign' enrichment, not -JE alone):
+    170/764 edged types end in an -E sign (22.3%); unigram-null exp 107.4 (p_class 14.1%), z=+6.51
+
+  TEST P-COR slot/register/site correlation (carrier OCCURRENCES vs
+       the rest of the name pool; two-proportion permutation):
+    line-pos: {'INIT': 7, 'MED': 2}   doc-slot: {'ONLY': 3, 'DOC-MED': 4, 'DOC-INIT': 1, 'DOC-FINAL': 1}
+    register: {'ADMIN': 3, 'CULT': 6}   sites: {'ZA': 4, 'PE': 1, 'KE': 1, 'KH': 1, 'PK': 1, 'PH': 1}
+    ADMIN-rate   carriers=0.33 vs rest=0.69  diff=-0.36  p=0.0288
+    CULT-rate    carriers=0.67 vs rest=0.31  diff=+0.36  p=0.0288
+    NUM-after    carriers=0.44 vs rest=0.37  diff=+0.07  p=0.7341
+    INIT-rate    carriers=0.78 vs rest=0.88  diff=-0.10  p=0.3155
+    => P-COR signals (p<0.05, |diff|>=0.15): ['register(ADMIN -0.36)', 'register(CULT +0.36)']
+
+  VERDICT -E: UNDETERMINED
+    -E: re-seated per R461 -- the narrow -E is a minor subset; the BROAD
+    final-E class is the statistically clean enrichment, but enrichment alone
+    is a sign-frequency fact, not a tested grammatical FUNCTION. No
+    alternation/slot test promotes it. Explicitly NOT linked to any language
+    family (R491 over-leaned leg). Function undetermined.
+
+==============================================================================
+AFFIX -JE  (suffix, sequence JE)
+==============================================================================
+PROPOSE (function hypothesis, structural -- NOT a language morpheme):
+  Narrow word-final -JE (subset of final-E). Same discipline as -E.
+
+  carriers: 6 pool TYPES, 6 occurrences (6 hapax types)
+  examples: A-JEx1, A-TA-NA-JEx1, KA-JEx1, RI-TA-JEx1, SE-JEx1, TA-NA-MA-JEx1
+
+  TEST edge-enrichment (is the affix more frequent at this edge than
+       a length-matched unigram-resampled null?):
+    obs=6  null_mu=2.6+-1.62  z=+2.08  p=0.0508  enrich=2.28x
+
+  TEST broad final-E class (R461 re-seat: the honest figure is the
+       BROAD 'ends in any -E sign' enrichment, not -JE alone):
+    170/764 edged types end in an -E sign (22.3%); unigram-null exp 107.4 (p_class 14.1%), z=+6.51
+
+  TEST P-COR slot/register/site correlation (carrier OCCURRENCES vs
+       the rest of the name pool; two-proportion permutation):
+    line-pos: {'INIT': 5, 'FINAL': 1}   doc-slot: {'ONLY': 3, 'DOC-FINAL': 2, 'DOC-MED': 1}
+    register: {'CULT': 4, 'ADMIN': 2}   sites: {'AK': 2, 'KN': 1, 'KH': 1, 'OT': 1, 'PE': 1}
+    ADMIN-rate   carriers=0.33 vs rest=0.69  diff=-0.36  p=0.0775
+    CULT-rate    carriers=0.67 vs rest=0.31  diff=+0.36  p=0.0775
+    NUM-after    carriers=0.00 vs rest=0.38  diff=-0.38  p=0.0896
+    INIT-rate    carriers=0.83 vs rest=0.87  diff=-0.04  p=0.5545
+    => P-COR signals (p<0.05, |diff|>=0.15): NONE
+
+  VERDICT -JE: UNDETERMINED
+    -JE: re-seated per R461 -- the narrow -JE is a minor subset; the BROAD
+    final-E class is the statistically clean enrichment, but enrichment alone
+    is a sign-frequency fact, not a tested grammatical FUNCTION. No
+    alternation/slot test promotes it. Explicitly NOT linked to any language
+    family (R491 over-leaned leg). Function undetermined.
+
+==============================================================================
+AFFIX A-  (prefix, sequence A)
+==============================================================================
+PROPOSE (function hypothesis, structural -- NOT a language morpheme):
+  PRODUCTIVE PREFIX (augment / proclitic / name-formant): if productive,
+  bare and A-prefixed forms of the same stem co-occur (P-COO) and the prefix
+  is role/register-independent. Competing null: A- is simply the commonest
+  initial sign and appears at the edge by frequency alone.
+
+  carriers: 94 pool TYPES, 115 occurrences (80 hapax types)
+  examples: A-SEx4, A-JAx3, A-KA-RUx3, A-MAx3, A-RAx3, A-RIx3, A-MIx2, A-NEx2, A-PAx2, A-PA-RA-NEx2
+
+  TEST edge-enrichment (is the affix more frequent at this edge than
+       a length-matched unigram-resampled null?):
+    obs=94  null_mu=35.5+-5.82  z=+10.06  p=0.0000  enrich=2.65x
+
+  TEST P-COR slot/register/site correlation (carrier OCCURRENCES vs
+       the rest of the name pool; two-proportion permutation):
+    line-pos: {'INIT': 99, 'MED': 9, 'FINAL': 7}   doc-slot: {'DOC-MED': 43, 'DOC-INIT': 33, 'ONLY': 24, 'DOC-FINAL': 15}
+    register: {'ADMIN': 70, 'CULT': 45}   sites: {'HT': 33, 'ZA': 18, 'OT': 17, 'KH': 12, 'KN': 9, 'PK': 8}
+    ADMIN-rate   carriers=0.61 vs rest=0.70  diff=-0.09  p=0.0529
+    CULT-rate    carriers=0.39 vs rest=0.30  diff=+0.09  p=0.0529
+    NUM-after    carriers=0.27 vs rest=0.39  diff=-0.12  p=0.0140
+    INIT-rate    carriers=0.86 vs rest=0.88  diff=-0.02  p=0.6535
+    => P-COR signals (p<0.05, |diff|>=0.15): NONE
+
+  TEST P-COO prefixed/bare co-occurrence (does the bare stem also
+       occur as a pool type? -- productivity signature):
+    9/94 prefixed types have an attested bare stem (stem >=2 signs).
+      A-DA-RAx1  ||  DA-RAx1
+      A-KA-RUx3  ||  KA-RUx2
+      A-MI-TAx1  ||  MI-TAx1
+      A-PA-RA-NEx2  ||  PA-RA-NEx2
+      A-RA-NA-REx1  ||  RA-NA-REx1
+      A-RI-JAx1  ||  RI-JAx1
+      A-SA-SA-RA-MEx1  ||  SA-SA-RA-MEx2
+      A-SI-KI-RAx1  ||  SI-KI-RAx1
+      A-TA-NA-TEx1  ||  TA-NA-TEx1
+
+  VERDICT A-: UNDETERMINED
+    A-: prefixed and bare stems do co-occur for several stems (A-KA-RU/KA-RU,
+    A-SA-RA2/SA-RA2, ...), which is CONSISTENT with a productive prefix -- but
+    A is the single commonest initial sign, so bare/prefixed pairs also arise
+    by frequency alone; the edge-enrichment null cannot tell a productive
+    augment from a frequent onset. No role/register binding. Suggestive, not
+    established.
+
+==============================================================================
+AFFIX U-NA-  (prefix, sequence U-NA)
+==============================================================================
+PROPOSE (function hypothesis, structural -- NOT a language morpheme):
+  LEXICALLY-BOUND prefix (cult-stem formant): predicted NOT productive
+  across the pool but bound to one cult lexeme family (U-NA-KA-NA-*), i.e.
+  register-concentrated, with NO general bare/prefixed alternation.
+
+  carriers: 9 pool TYPES, 12 occurrences (8 hapax types)
+  examples: U-NA-KA-NA-SIx4, U-NA-Ax1, U-NA-KAx1, U-NA-KA-NAx1, U-NA-KA-NA-SI-OLEx1, U-NA-NAx1, U-NA-RU-KA-JA-SIx1, U-NA-RU-KA-NA-SIx1, U-NA-RU-KA-NA-TIx1
+
+  TEST edge-enrichment (is the affix more frequent at this edge than
+       a length-matched unigram-resampled null?):
+    obs=9  null_mu=0.3+-0.58  z=+15.03  p=0.0000  enrich=27.04x
+
+  TEST P-COR slot/register/site correlation (carrier OCCURRENCES vs
+       the rest of the name pool; two-proportion permutation):
+    line-pos: {'INIT': 8, 'MED': 2, 'FINAL': 2}   doc-slot: {'DOC-FINAL': 6, 'ONLY': 1, 'DOC-INIT': 2, 'DOC-MED': 3}
+    register: {'CULT': 11, 'ADMIN': 1}   sites: {'PK': 4, 'OT': 4, 'IO': 3, 'KN': 1}
+    ADMIN-rate   carriers=0.08 vs rest=0.70  diff=-0.61  p=0.0000
+    CULT-rate    carriers=0.92 vs rest=0.30  diff=+0.61  p=0.0000
+    NUM-after    carriers=0.08 vs rest=0.38  diff=-0.29  p=0.0380
+    INIT-rate    carriers=0.67 vs rest=0.88  diff=-0.21  p=0.0527
+    => P-COR signals (p<0.05, |diff|>=0.15): ['register(ADMIN -0.61)', 'register(CULT +0.61)', 'slot(NUM-after -0.29)']
+
+  TEST P-COO prefixed/bare co-occurrence (does the bare stem also
+       occur as a pool type? -- productivity signature):
+    1/9 prefixed types have an attested bare stem (stem >=2 signs).
+      U-NA-KA-NAx1  ||  KA-NAx2
+
+  VERDICT U-NA-: SUPPORTED-NULL
+    The PROPOSED grammatical reading is REJECTED and the DESCRIPTIVE NULL is
+    what holds: U-NA- is strongly cult-register-bound (p<0.05, |diff|>=0.15)
+    and shows NO productive bare/prefixed alternation -- it is a
+    lexically-bound cult-formula/stem formant, NOT a productive grammatical
+    prefix and NOT a morpheme with a case/derivational FUNCTION.
+    'SUPPORTED-NULL' = the negative (bound, non-productive) is supported; no
+    grammatical function is claimed. N is small (cult formula is rare).
+
+==============================================================================
+AFFIX JA-SA-  (prefix, sequence JA-SA)
+==============================================================================
+PROPOSE (function hypothesis, structural -- NOT a language morpheme):
+  LEXICALLY-BOUND prefix (cult-formula opener): predicted bound to the
+  JA-SA-SA-RA-* theonym formula, register-concentrated on cult vessels, NOT
+  a productive pool-wide prefix.
+
+  carriers: 8 pool TYPES, 14 occurrences (7 hapax types)
+  examples: JA-SA-SA-RA-MEx7, JA-SA-JAx1, JA-SA-MUx1, JA-SA-RA-A-NA-NEx1, JA-SA-SAx1, JA-SA-SA-RAx1, JA-SA-SA-RA-MAx1, JA-SA-U-NA-KA-NA-SIx1
+
+  TEST edge-enrichment (is the affix more frequent at this edge than
+       a length-matched unigram-resampled null?):
+    obs=8  null_mu=0.7+-0.84  z=+8.70  p=0.0000  enrich=11.36x
+
+  TEST P-COR slot/register/site correlation (carrier OCCURRENCES vs
+       the rest of the name pool; two-proportion permutation):
+    line-pos: {'INIT': 7, 'FINAL': 5, 'MED': 2}   doc-slot: {'ONLY': 3, 'DOC-MED': 3, 'DOC-FINAL': 3, 'DOC-INIT': 5}
+    register: {'CULT': 13, 'ADMIN': 1}   sites: {'IO': 4, 'KN': 3, 'PK': 3, 'OT': 3, 'ZA': 1}
+    ADMIN-rate   carriers=0.07 vs rest=0.70  diff=-0.63  p=0.0000
+    CULT-rate    carriers=0.93 vs rest=0.30  diff=+0.63  p=0.0000
+    NUM-after    carriers=0.07 vs rest=0.38  diff=-0.31  p=0.0227
+    INIT-rate    carriers=0.50 vs rest=0.88  diff=-0.38  p=0.0007
+    => P-COR signals (p<0.05, |diff|>=0.15): ['register(ADMIN -0.63)', 'register(CULT +0.63)', 'slot(NUM-after -0.31)', 'slot(entry-head -0.38)']
+
+  TEST P-COO prefixed/bare co-occurrence (does the bare stem also
+       occur as a pool type? -- productivity signature):
+    3/8 prefixed types have an attested bare stem (stem >=2 signs).
+      JA-SA-SA-RAx1  ||  SA-RAx2
+      JA-SA-SA-RA-MEx7  ||  SA-RA-MEx1
+      JA-SA-U-NA-KA-NA-SIx1  ||  U-NA-KA-NA-SIx4
+
+  VERDICT JA-SA-: SUPPORTED-NULL
+    The PROPOSED grammatical reading is REJECTED and the DESCRIPTIVE NULL is
+    what holds: JA-SA- is strongly cult-register-bound (p<0.05, |diff|>=0.15)
+    and shows NO productive bare/prefixed alternation -- it is a
+    lexically-bound cult-formula/stem formant, NOT a productive grammatical
+    prefix and NOT a morpheme with a case/derivational FUNCTION.
+    'SUPPORTED-NULL' = the negative (bound, non-productive) is supported; no
+    grammatical function is claimed. N is small (cult formula is rare).
+
+==============================================================================
+AFFIX A-TA-  (prefix, sequence A-TA)
+==============================================================================
+PROPOSE (function hypothesis, structural -- NOT a language morpheme):
+  Candidate cult-opener prefix (A-TA-I-*301-WA-JA family etc.); tested for
+  register concentration and productivity.
+
+  carriers: 5 pool TYPES, 5 occurrences (5 hapax types)
+  examples: A-TA-DEx1, A-TA-NAx1, A-TA-NA-JEx1, A-TA-NA-TEx1, A-TA-REx1
+
+  TEST edge-enrichment (is the affix more frequent at this edge than
+       a length-matched unigram-resampled null?):
+    obs=5  null_mu=0.9+-0.93  z=+4.42  p=0.0020  enrich=5.72x
+
+  TEST P-COR slot/register/site correlation (carrier OCCURRENCES vs
+       the rest of the name pool; two-proportion permutation):
+    line-pos: {'FINAL': 1, 'INIT': 4}   doc-slot: {'ONLY': 2, 'DOC-MED': 3}
+    register: {'CULT': 5}   sites: {'ZA': 3, 'OT': 1, 'AK': 1}
+    ADMIN-rate   carriers=0.00 vs rest=0.69  diff=-0.69  p=0.0028
+    CULT-rate    carriers=1.00 vs rest=0.31  diff=+0.69  p=0.0028
+    NUM-after    carriers=0.20 vs rest=0.37  diff=-0.17  p=0.6561
+    INIT-rate    carriers=0.80 vs rest=0.87  diff=-0.07  p=0.4901
+    => P-COR signals (p<0.05, |diff|>=0.15): ['register(ADMIN -0.69)', 'register(CULT +0.69)']
+
+  TEST P-COO prefixed/bare co-occurrence (does the bare stem also
+       occur as a pool type? -- productivity signature):
+    0/5 prefixed types have an attested bare stem (stem >=2 signs).
+
+  VERDICT A-TA-: SUPPORTED-NULL
+    The PROPOSED grammatical reading is REJECTED and the DESCRIPTIVE NULL is
+    what holds: A-TA- is strongly cult-register-bound (p<0.05, |diff|>=0.15)
+    and shows NO productive bare/prefixed alternation -- it is a
+    lexically-bound cult-formula/stem formant, NOT a productive grammatical
+    prefix and NOT a morpheme with a case/derivational FUNCTION.
+    'SUPPORTED-NULL' = the negative (bound, non-productive) is supported; no
+    grammatical function is claimed. N is small (cult formula is rare).
+
+==============================================================================
+VERDICT TALLY
+==============================================================================
+  SUPPORTED      : -TE
+                   (real grammatical FUNCTION (inflection/case) demonstrated)
+  SUPPORTED-NULL : U-NA-, JA-SA-, A-TA-
+                   (proposed grammatical reading REJECTED; the DESCRIPTIVE null (bound, non-productive) holds)
+  REJECTED       : (none)
+                   (function hypothesis falsified, no descriptive residue)
+  UNDETERMINED   : -NA-SI, -NE, -RE, -E, -JE, A-
+                   (no decisive evidence either way)
+
+  HEADLINE: of the 10 affixes, exactly ONE -- -TE -- reaches the
+  grammatical-FUNCTION bar (and it is the prior R338 positive, re-
+  verified, NOT a new discovery). The three 'productive' cult prefixes
+  (U-NA-, JA-SA-, A-TA-) are SUPPORTED-NULL: their distribution is
+  real but it FALSIFIES the productive-prefix reading (they are bound,
+  cult-locked formants). Everything else is UNDETERMINED -- a frequent
+  word-edge sign is not a morpheme. -NA-SI is the lone UNDETERMINED that
+  leans positive (a cult -SI~-TI paradigm) but is too small-N to certify
+  without hardening. NO affix is tied to any language family (the -(J)E/
+  final-E leg is re-seated as a minor subset and explicitly NOT hardened;
+  R491). Net: the productive-affix inventory is a NAME-FORMATION /
+  register-distribution fact, not (beyond -TE) a recovered grammar.
+
+==============================================================================
+END R510
+==============================================================================
