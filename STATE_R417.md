@@ -600,9 +600,66 @@ descriptive program is now broad, deep, internally cross-checked, AND
 out-of-sample validated where validation is possible. Affiliation remains an
 explicitly-flagged ~16%-posterior hypothesis, untouched by any of this.
 
+## 14. R488-R490 triangulation + robustness + scorecard batch (complete)
+
+- **R488 CH -> LinA (the ancestor leg; completes the CH->LinA->LinB triangle
+  with R481):** CH -> LinA is a PARTIAL/MIXED inheritance and a SHARPER break
+  than LinA->LinB. LinA inherits CONTENT from Cretan Hieroglyphic — the
+  commodity ideograms (R350), decimal-additive numerals (R475, 99.6% glyph/
+  editor), a fraction-sign series (TYPE only; CH values undeciphered = NULL),
+  and the sealed-tag practice (R450/R464/R467) — but INNOVATES the
+  administrative FORMAT: the multi-line tabular ledger with the rigid
+  PN<CLF<COM<NUM entry (R478) and the total/grand-total/deficit OPERATOR class
+  (KU-RO/PO-TO-KU-RO/KI-RO, R477/R459) have no CH counterpart. Sign overlap
+  ~20% (graphically simplified); syllabogram-semantic continuity NULL (R350).
+  Triangle verdict: LinA is the PIVOT where Aegean tabular bureaucracy was
+  invented (CH supplied ingredients; LinA built the ledger-with-operators; LinB
+  inherited it largely intact). Firewalled from the affiliation question; CH
+  facts CITED (no CH corpus in repo, verified).
+- **R489 robustness/sensitivity audit (bootstrap CIs on the headlines):** all
+  six headline point estimates reproduce their published figures; resampling
+  (seed=489) then separates ROBUST from FRAGILE. ROBUST: admin entry-template
+  order-consistency C=0.992 [0.984-0.998]; HT-Wa hand-purity z=-20.0±0.10 (the
+  block-structure result free of the catalogue-order confound); within-word MI
+  gap 0.60 [0.51-0.68] bits. ROBUST-IN-VALUE-but-SMALL-N: libation C=1.0 (77
+  pairs / 16 inscriptions; one inversion would drop it to 0.987). FRAGILE/WIDE
+  (honest flags): KU-RO closure rate 61.5% [41-81%] (only 26 testable
+  sections; direction secure but the rate is imprecise) and commodity-basket
+  modularity Q=0.21 [0.04-0.47] (straddles below the 0.30 community threshold;
+  the least resampling-stable headline, confirming R470's own soft-split
+  hedge). HT-Wa contiguity z=-69 is stable but catalogue-order-confounded (as
+  R464 already flagged). Self-corrected a naive-bootstrap MI inflation
+  (used delete-1 jackknife).
+- **R490 corpus-coverage decipherment scorecard:** one audited READ /
+  FUNCTION-ASSIGNED / OPAQUE partition at four granularities (re-derived
+  fresh; SIGN inventory reproduces R486 exactly). TYPE 1252: 6% READ / 72%
+  FUNCTION / 22% OPAQUE; lexical TOKEN 3610: 16% / 45% / 39%; DOCUMENT 1721:
+  3% fully read / 88% functionally-genre'd / 8% fragmentary; SIGN 305: 39% /
+  30% / 30%. The 81 READ types collapse to ~28 distinct MEANINGS (14 lexical +
+  14 commodity classes); 731 of the 897 FUNCTION types are personal-name
+  slots. The SIGN row INVERTS the rest: the program can largely PRONOUNCE
+  Linear A (the 59-sign CV syllabary carries standard sound-values) while
+  UNDERSTANDING only a minority of its words. "READ" = standard scholarly
+  readings only, never a function label or an affiliation claim.
+
+Net: the program is now triangulated, robustness-bounded, and coverage-scored.
+The script-tradition triangle is closed (CH ancestor -> LinA pivot -> LinB
+descendant); the headline descriptive numbers have CIs that honestly separate
+the robust (entry-template C, hand-purity z, MI gap) from the fragile (KU-RO
+closure rate, basket modularity); and the overall position is quantified — a
+largely-recovered ADMINISTRATIVE SYSTEM (function-level) on a PRONOUNCEABLE
+script whose LANGUAGE is mostly un-understood (~6% of word-types securely read)
+and whose substrate AFFILIATION remains an explicitly-flagged ~16%-posterior
+hypothesis. This is a natural completion point for the descriptive program.
+
 ---
 
-*Authoritative as of git round R487 (commit chain through 817d4dd;
+*Authoritative as of git round R490 (commit chain through 662983a;
+supersedes the R487/R484/R480/R475/R452/R417 chain references below).
+Descriptive findings are robust (with R489 confidence bounds); the affiliation
+inference is a ~16%-posterior hypothesis.
+
+(prior footer:) Authoritative as of git round R487 (commit chain through 817d4dd;
 supersedes the R484/R480/R475/R452/R417 chain references below). Descriptive
 findings are robust; the affiliation inference is a ~16%-posterior hypothesis.
 

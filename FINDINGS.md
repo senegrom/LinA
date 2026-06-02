@@ -1925,6 +1925,31 @@ word-building is the only genuinely cross-register function). Net: a VALIDATION
 out-of-sample, the syllabary is a near-complete 5-vowel CV grid, and the pivot
 sign *301 resolves into 5 register-separated functions; affiliation untouched.
 
+**Round 488-490 triangulation + robustness + scorecard batch (June 2026).**
+R488 — the CH -> LinA ancestor leg completes the CH->LinA->LinB script-tradition
+triangle (mirrors R481): CH -> LinA is a SHARPER break than LinA -> LinB — LinA
+inherits CONTENT (commodity ideograms, decimal-additive numerals, fraction-sign
+TYPE, sealed-tag practice) but INNOVATES the tabular ledger format + the
+total/deficit operator class, making LinA the PIVOT where Aegean tabular
+bureaucracy was invented (CH facts cited; firewalled from affiliation). R489 —
+a bootstrap/jackknife robustness audit (seed=489) reproduces all six headline
+point estimates and puts CIs on them: ROBUST = admin entry-template C=0.992
+[0.984-0.998], HT-Wa hand-purity z=-20, within-word MI gap 0.60 [0.51-0.68];
+FRAGILE/WIDE = KU-RO closure rate 61.5% [41-81%] (small-N, direction secure)
+and commodity-basket modularity Q=0.21 [0.04-0.47] (least stable, confirming
+R470's soft-split hedge); libation C=1.0 robust-in-value but small-N (16
+inscriptions); a self-corrected MI-bootstrap artifact. R490 — an audited
+coverage scorecard: of 1252 word-types 6% are securely READ (~28 distinct
+meanings), 72% FUNCTION-ASSIGNED (mostly the 731 personal-name slots), 22%
+OPAQUE; 16% of lexical tokens read; at the SIGN level it inverts (39% read) —
+the program can largely PRONOUNCE Linear A (the CV syllabary) while
+UNDERSTANDING a minority of its words. Net: the script-tradition triangle is
+closed, the headline numbers are CI-bounded (robust vs fragile honestly
+separated), and the overall position is quantified — a largely-recovered
+administrative SYSTEM on a pronounceable script whose LANGUAGE is mostly
+un-understood (~6% of types read) and whose AFFILIATION stays a ~16% hypothesis.
+A natural completion point for the descriptive program.
+
 ---
 
-*Last updated: 2026-06-02 (Rounds 410-487; critical self-audit + high-power re-analysis + 8 discovery batches; supersedes earlier headline framing of the chain-composite, AUC, and RU-KI-TO-anchor claims; R446 corrects the R444 lexical-core denominator; R453 corrects the R446 *324-DI-RA chancery framing; R466 corrects the SE-TO-I-JA anchor to a Prassa cult vessel; R461 re-seats the -(J)E signal as a minor subset of a broad final-E class; R480 corrects the R378/R457 Khania-textile-hub claim to a roundel-baseline artefact; R481 frames LinA->LinB as administrative continuity-with-reforms, firewalled from the linguistic-affiliation question; R485 shows the entry-template generalises out-of-sample at 99% while document-level structure does not)*
+*Last updated: 2026-06-02 (Rounds 410-490; critical self-audit + high-power re-analysis + 9 discovery batches; supersedes earlier headline framing of the chain-composite, AUC, and RU-KI-TO-anchor claims; R446 corrects the R444 lexical-core denominator; R453 corrects the R446 *324-DI-RA chancery framing; R466 corrects the SE-TO-I-JA anchor to a Prassa cult vessel; R461 re-seats the -(J)E signal as a minor subset of a broad final-E class; R480 corrects the R378/R457 Khania-textile-hub claim to a roundel-baseline artefact; R481 frames LinA->LinB as administrative continuity-with-reforms, firewalled from the linguistic-affiliation question; R485 shows the entry-template generalises out-of-sample at 99% while document-level structure does not; R489 gives bootstrap CIs that flag the KU-RO closure rate and commodity-basket modularity as the fragile headlines; R490 scores corpus coverage at ~6% types read / 72% function-assigned / 22% opaque)*
