@@ -1,0 +1,203 @@
+==============================================================================
+R507 -- PER-SIGN FRACTION-VALUE HYPOTHESES (beyond J=1/2)
+==============================================================================
+
+Corpus: lineara.xyz inscriptions.json (1721 records).
+
+R468 used only KU-RO closure equations and pinned NOTHING beyond J=1/2.
+R507 adds LIGATURE-ADDITIVITY relations -- internal equations from multi-
+sign fraction tokens whose COMBINATION the editor priced with a precomposed
+rational -- and runs a per-sign value search on the COMBINED system with
+J=1/2 the only prior anchor.  A sign is PINNED only when one rational value
+closes strictly MORE relations than its nearest competitor by margin
+>=1, with at least one undamaged relation among those closed.
+
+DISCIPLINE: every value (class is read on the RAW `words` glyph, damage
+stripped first); the editor reading is only ONE candidate and must win the
+margin test.  A ligature's precomposed decimal is admitted ONLY when it is
+a genuine rational fraction -- WEIGHT labels ('double mina' for the doubled
+U+10742), glyph-echoes and '?' are DROPPED and cannot vote.
+
+==============================================================================
+CONSTRAINT INVENTORY
+==============================================================================
+
+(K) KU-RO closure equations  Σ(entry-kuro)*val = R  [R468 harvest]:
+src           dmg     R     net sign coeffs (entry-KU-RO)
+HT104         ok      1     {U+10746:+2}
+HT123+124b    DMG     -7    {U+10755:+1, U+10746:+1, U+10749:+1, U+10740:+1, U+10743:+1, U+10744:+1}
+HT13          DMG     0     {U+10746:+1}
+HT46a         DMG     42    {U+10746:-1}
+HT9a          ok      2     {U+10746:+2, U+10743:+1}
+
+(L) Ligature-additivity equations  Σ count*val = editor_precomposed_value:
+value   dmg       token coeffs   [attestations]
+13/20   ok        {U+10746:+1, U+10749:+1}   x2 (HT123+124b,KH91)
+3/8     ok        {U+10743:+1, U+10744:+1}   x5 (HT123+124b,HT16,HT50a,HT8b,HTZd157+156)
+5/8     ok        {U+10746:+1, U+10744:+1}   x1 (HT51b)
+
+Note on rejected ligatures: U+10742+U+10742 occurs 8x but its decimal is
+'double mina' (a WEIGHT, the mina, doubled) -- NOT an additive fraction --
+so it is excluded; the many glyph-echo / '?' compounds likewise give no
+price and are excluded (see probe _probe_r507_frac_align.py).
+
+==============================================================================
+STEP 1 -- DETERMINISTIC PROPAGATION (J anchor + undamaged relations)
+==============================================================================
+
+Starting from J=1/2, repeatedly solve any UNDAMAGED relation that reduces
+to a single unknown.  Each newly fixed sign and the relation that fixed it:
+
+  sign       value    via    relation
+  U+10746    1/2      prior  R419/R451 anchor (asserted)
+  U+10744    1/8      LIG    HT51b {U+10746:+1, U+10744:+1} = 5/8  
+  U+10749    3/20     LIG    HT123+124b+KH91 {U+10746:+1, U+10749:+1} = 13/20  
+  U+10743    1/4      LIG    HT123+124b+HT16+HT50a+HT8b+HTZd157+156 {U+10743:+1, U+10744:+1} = 3/8  
+
+Consistency of the propagated assignment against every relation it can
+evaluate (residual 0 = closes; non-zero = does not close that section):
+  src           kind  resid   note
+  HT104         KURO  0       CLOSES
+  HT123+124b    KURO  --      (unassigned signs remain)
+  HT13          KURO  1/2     resid=1/2 (does NOT close)
+  HT46a         KURO  -85/2   resid=-85/2 (does NOT close)
+  HT9a          KURO  -3/4    resid=-3/4 (does NOT close)
+  HT123+124b+HT16+HT50a+HT8b+HTZd157+156 LIG   0       CLOSES
+  HT123+124b+KH91 LIG   0       CLOSES
+  HT51b         LIG   0       CLOSES
+
+==============================================================================
+STEP 2 -- PER-SIGN VALUE SEARCH (margin test on combined system)
+==============================================================================
+
+For each sign s (J fixed) we set every OTHER sign to its propagated value
+where known (else its editor value, flagged 'coupled'); then for each
+candidate rational v we count the relations containing s that close
+EXACTLY.  PINNED needs a unique best v beating the runner-up by margin
+>=1 with an undamaged closed relation; PINNED(N=1) = one undamaged
+closing relation, unique best; else UNDETERMINED (with the reason).
+
+sign         #rel  #und  best-val  editor    margin  status
+U+10746      7     4     1/2       1/2       --      ANCHOR
+U+10744      3     2     1/8       1/8       2       PINNED
+U+10743      3     2     1/4       1/4       1       PINNED(N=1)
+U+10749      2     1     3/20      (none)    1       PINNED(N=1)
+U+10755      1     0     --        3/4       0       UNDETERMINED
+U+10740      1     0     --        1/6       0       UNDETERMINED
+
+Per-sign reasoning (relations the sign participates in, and the verdict):
+  U+10746    ANCHOR        fixed a priori (R419/R451)  [matches editor]
+       KURO  HT9a          {U+10746:+2, U+10743:+1} = 2 
+       KURO  HT13          {U+10746:+1} = 0 [DMG]
+       KURO  HT46a         {U+10746:-1} = 42 [DMG]
+       KURO  HT104         {U+10746:+2} = 1 
+       KURO  HT123+124b    {U+10755:+1, U+10746:+1, U+10749:+1, U+10740:+1, U+10743:+1, U+10744:+1} = -7 [DMG]
+       LIG   HT51b         {U+10746:+1, U+10744:+1} = 5/8 
+       LIG   HT123+124b+KH91 {U+10746:+1, U+10749:+1} = 13/20 
+  U+10744    PINNED        closes 2 relations (>=1 undamaged), beats runner-up by 2  [matches editor]
+       KURO  HT123+124b    {U+10755:+1, U+10746:+1, U+10749:+1, U+10740:+1, U+10743:+1, U+10744:+1} = -7 [DMG]
+       LIG   HT123+124b+HT16+HT50a+HT8b+HTZd157+156 {U+10743:+1, U+10744:+1} = 3/8 
+       LIG   HT51b         {U+10746:+1, U+10744:+1} = 5/8 
+  U+10743    PINNED(N=1)   closes 1 undamaged relation, unique best (margin 1) -- determined, uncorroborated  [matches editor]
+       KURO  HT9a          {U+10746:+2, U+10743:+1} = 2 
+       KURO  HT123+124b    {U+10755:+1, U+10746:+1, U+10749:+1, U+10740:+1, U+10743:+1, U+10744:+1} = -7 [DMG]
+       LIG   HT123+124b+HT16+HT50a+HT8b+HTZd157+156 {U+10743:+1, U+10744:+1} = 3/8 
+  U+10749    PINNED(N=1)   closes 1 undamaged relation, unique best (margin 1) -- determined, uncorroborated
+       KURO  HT123+124b    {U+10755:+1, U+10746:+1, U+10749:+1, U+10740:+1, U+10743:+1, U+10744:+1} = -7 [DMG]
+       LIG   HT123+124b+KH91 {U+10746:+1, U+10749:+1} = 13/20 
+  U+10755    UNDETERMINED  appears only in DAMAGED relations
+       KURO  HT123+124b    {U+10755:+1, U+10746:+1, U+10749:+1, U+10740:+1, U+10743:+1, U+10744:+1} = -7 [DMG]
+  U+10740    UNDETERMINED  appears only in DAMAGED relations
+       KURO  HT123+124b    {U+10755:+1, U+10746:+1, U+10749:+1, U+10740:+1, U+10743:+1, U+10744:+1} = -7 [DMG]
+
+==============================================================================
+STEP 3 -- ADDITIVE DERIVATIONS (how the ligatures + J pin signs)
+==============================================================================
+
+With J=1/2 fixed, the three admissible ligature equations form a small
+solvable chain:
+   (a) U+10746 + U+10744 = 5/8   ->  U+10744 = 5/8 - 1/2 = 1/8
+   (b) U+10743 + U+10744 = 3/8   ->  U+10743 = 3/8 - 1/8 = 1/4   (uses a)
+   (c) U+10746 + U+10749 = 13/20 ->  U+10749 = 13/20 - 1/2 = 3/20
+Each derived value is then checked against EVERY other relation (Step 1
+consistency table) and against the per-sign margin test (Step 2).
+
+  U+10744    propagated value = 1/8     (matches editor 1/8)
+  U+10743    propagated value = 1/4     (matches editor 1/4)
+  U+10749    propagated value = 3/20    (editor gives no value)
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+Constraint supply: 5 KU-RO closure equations (2 undamaged) + 3 ligature-
+additivity equations (the only multi-sign tokens the editor priced with a
+genuine rational).  Combined system, J=1/2 the sole prior anchor.
+
+PINNED beyond J (closed >=2 relations, undamaged support, margin>=1):
+   U+10744    = 1/8     (editor 1/8; closes 2 relations (>=1 undamaged), beats runner-up by 2)
+
+PINNED(N=1) (one undamaged closing relation, unique best -- weak):
+   U+10743    = 1/4     (editor 1/4)
+   U+10749    = 3/20    (editor none)
+
+Per-sign equation counts (KU-RO + ligature, undamaged in parens):
+   U+10746     KU-RO=5  LIG=2  total=7 (undamaged=4)
+   U+10743     KU-RO=2  LIG=1  total=3 (undamaged=2)
+   U+10744     KU-RO=1  LIG=2  total=3 (undamaged=2)
+   U+10749     KU-RO=1  LIG=1  total=2 (undamaged=1)
+   U+10755     KU-RO=1  LIG=0  total=1 (undamaged=0)
+   U+10740     KU-RO=1  LIG=0  total=1 (undamaged=0)
+
+UNDETERMINED (and why), among signs appearing in >=1 relation: 2 signs.
+   U+10755    appears only in DAMAGED relations
+   U+10740    appears only in DAMAGED relations
+
+Attested single fraction signs with ZERO equations (neither a KU-RO
+closure nor a priced ligature ever constrains them): 11 of the 17 attested
+single signs.  These are UNDETERMINED by definition (no constraint):
+   U+10747    freq=27  editor=1/16
+   U+10741    freq=24  editor=1/3
+   U+10742    freq=22  editor=1/5
+   U+10745    freq=14  editor=1/6
+   U+10753    freq=6   editor=(none)
+   U+1074D    freq=6   editor=(none)
+   U+1074E    freq=4   editor=3/10
+   U+10748    freq=3   editor=(none)
+   U+1074B    freq=2   editor=(none)
+   U+1074A    freq=2   editor=(none)
+   U+1074F    freq=1   editor=1/4
+
+VERDICT.  Adding the ligature-additivity layer to the KU-RO closure system
+recovers, beyond J=1/2, the values on the small additive chain anchored by
+J, but the three are NOT equally strong and the margin test separates them:
+  * U+10744 = 1/8 is PINNED: it sits on TWO undamaged ligature families
+    (3/8 = 1/4+1/8 on five tablets, 5/8 = 1/2+1/8 on HT51b) so its best
+    value closes 2 relations and beats the field by margin 2.
+  * U+10743 = 1/4 and U+10749 = 3/20 are only PINNED(N=1): each rests on a
+    SINGLE ligature family (3/8, resp. 13/20) -- a unique best value but
+    one closing relation, so determined-yet-uncorroborated.  U+10749=3/20
+    is the genuinely new datum (the editor gives it no standalone reading);
+    it follows ONLY if the editor's 13/20 compound price is accepted.
+ALL THREE REST ON the additivity assumption + J=1/2; NONE is an independent
+KU-RO closure -- pure closure still pins only J, exactly as R468 found
+(the only undamaged closures are HT104 2J=1 and the non-closing HT9a).
+
+Everything else is UNDETERMINED from corpus arithmetic: U+10755 (3/4) and
+U+10740 (~1/6) appear ONLY in the single damaged 6-sign HT123+124b closure
+(degenerate, no value isolable); and 11 of the 17 attested single signs --
+including the reasonably frequent U+10747 (1/16, x27), U+10741 (1/3, x24)
+and U+10742 (1/5, x22) -- never enter ANY equation at all (they occur only
+as stand-alone quantities on items without a checkable total or price).
+Their editor readings rest on epigraphic/comparative argument, NOT on
+recoverable LinA arithmetic.  NB U+10742's doubled form is the WEIGHT
+'double mina', so even its '1/5' fraction reading is contextually fragile.
+
+Honest headline: the ADDITIVE LIGATURES extend the pinned set from {J=1/2}
+to {J=1/2, U+10744=1/8} firmly and {U+10743=1/4, U+10749=3/20} weakly
+(N=1, additivity-dependent); pure KU-RO closure still pins ONLY J.  Robust
+descriptive metrology; no phonetic or affiliation claim.
+
+==============================================================================
+END OF R507 RESULTS
+==============================================================================
