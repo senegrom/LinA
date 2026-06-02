@@ -1,0 +1,265 @@
+==============================================================================
+R460 -- I-RA2 AS A SEAL-TAG PERSONAL NAME ACROSS THE HT Wa-NODULE SERIES
+        positional + distributional test of the R452 seal-tag-PN verdict
+==============================================================================
+
+Corpus      : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json
+Inscriptions: 1721
+Target      : raw='I-RA₂'  (normalised label 'I-RA2')
+EXCLUDED distractors (NOT counted): KI-MI-RA2, PI-MI-TA-TI-RA2,
+   DU-MI-TA-TI-RA2 (RA2-FINAL), SA-RA2 (chancery term, separate), RA2-initial.
+DISCIPLINE  : descriptive function-recovery; NO phonetic reading; small-N hedged.
+
+==============================================================================
+0.  ENCODING & EXCLUSION AUDIT
+------------------------------------------------------------------------------
+  Exact token 'I-RA₂' raw occurrences in corpus : 8
+  Tokens normalising to contain 'RA2' (family, FYI): 21 types
+  Of those, the ones we DELIBERATELY EXCLUDE as not-I-RA2:
+     SA-RA₂                 x20   [chancery SA-RA2 term]
+     QE-RA₂-U               x3    [RA2-internal (different word)]
+     RA₂                    x3    [bare RA2 sign]
+     PU-RA₂                 x2    [RA2-final (different word)]
+     QE-RA₂-JA              x1    [RA2-internal (different word)]
+     SI-TU-RA₂-RE           x1    [RA2-internal (different word)]
+     O-RA₂-DI-NE            x1    [RA2-internal (different word)]
+     RU-RA₂                 x1    [RA2-final (different word)]
+     RA₂-DU                 x1    [RA2-initial]
+     KI-MI-RA₂              x1    [RA2-final (different word)]
+     QA-RA₂-WA              x1    [RA2-internal (different word)]
+     A-SA-RA₂               x1    [RA2-final (different word)]
+     RA₂-TI                 x1    [RA2-initial]
+     KA-RA₂                 x1    [RA2-final (different word)]
+     WA-PI-TI-NA-RA₂        x1    [RA2-final (different word)]
+     PI-MI-TA-TI-RA₂        x1    [RA2-final (different word)]
+     DU-MI-TA-TI-RA₂        x1    [RA2-final (different word)]
+     PU₂-RA₂                x1    [RA2-final (different word)]
+     RA₂-RO-RE              x1    [RA2-initial]
+     MI-DA-MA-RA₂           x1    [RA2-final (different word)]
+  -> Only 'I-RA₂' (x8) is the target. No I-RA (un-subscripted) token exists.
+
+==============================================================================
+1.  COMPLETE I-RA2 ATTESTATION MAP  (every occurrence, support, co-text, position)
+------------------------------------------------------------------------------
+  ATTESTATION COUNT (state up front): 8 occurrences on 8 records.
+  *** SMALL-N: N=8. All distributional claims below are hedged and
+      benchmarked against sibling tokens + a control set (Sections 4-5). ***
+
+  id           support  site           scribe                 findspot                   co-text (full seq)
+  HTWa1006     Nodule   Haghia Triada  HT Wa Scribe 52        Portico 11 and Room 13     I-RA₂
+  HTWa1007     Nodule   Haghia Triada  (none)                 Portico 11 and Room 13     I-RA₂
+  HTWa1008     Nodule   Haghia Triada  HT Wa Scribe 53        Portico 11 and Room 13     I-RA₂
+  HTWa1009     Nodule   Haghia Triada  HT Wa Scribe 53        Portico 11 and Room 13     I-RA₂
+  HTWa1010     Nodule   Haghia Triada  HT Wa Scribe 53        Portico 11 and Room 13     I-RA₂
+  HTWa1011     Nodule   Haghia Triada  HT Wa Scribe 52        Portico 11 and Room 13     I-RA₂
+  HTWa1012     Nodule   Haghia Triada  HT Wa Scribe 52        Portico 11 and Room 13     I-RA₂
+  HTWa1013     Nodule   Haghia Triada  HT Wa Scribe 53        Portico 11 and Room 13     I-RA₂
+
+  POSITION / CO-TEXT SUMMARY
+    sole token on its inscription (whole record == I-RA2) : 8 / 8
+    numeral-adjacent / quantified                         : 0 / 8
+    co-occurs with any commodity logogram/*NNN            : 0 / 8
+    other syllabic tokens sharing a record                : {} (none)
+    supports                                              : {'Nodule': 8}
+    sites                                                 : {'Haghia Triada': 8}
+    periods                                               : {'LMIB': 8}
+    findspots                                             : {'Portico 11 and Room 13': 8}
+
+  Attestations OUTSIDE the HT Wa-nodule series: 0  (none)
+  => I-RA2 is 8/8 HT Wa-nodule-internal.
+
+==============================================================================
+2.  SINGLE-ADMINISTRATOR-HAND / SINGLE-TRANSACTION-STREAM TEST
+------------------------------------------------------------------------------
+  Question: is I-RA2 concentrated in a sub-series consistent with ONE
+  administrator / one transaction-stream (supports a single owner), or spread
+  evenly across the archive (argues against a single individual)?
+
+  Scribal hands writing I-RA2:
+     HT Wa Scribe 53        4
+     HT Wa Scribe 52        3
+     (unattributed)         1
+  Distinct ATTRIBUTED hands: 2  (of 51 hands in the 858-nodule series)
+
+  Are those hands DEDICATED (do they write only I-RA2)?
+     HT Wa Scribe 52        nodules=['HTWa1006', 'HTWa1011', 'HTWa1012']  tokens={'I-RA₂': 3}  I-RA2-purity=100%
+     HT Wa Scribe 53        nodules=['HTWa1008', 'HTWa1009', 'HTWa1010', 'HTWa1013']  tokens={'I-RA₂': 4}  I-RA2-purity=100%
+
+  Catalogue-id span of I-RA2 nodules: HTWa1006 .. HTWa1013  (ids: ['HTWa1006', 'HTWa1007', 'HTWa1008', 'HTWa1009', 'HTWa1010', 'HTWa1011', 'HTWa1012', 'HTWa1013'])
+  Numerically CONTIGUOUS block (no foreign id interleaved)? True  [1006..1013, 8 ids]
+
+  Local find-group context (HTWa1001-1018, the multi-sign seal-PN zone):
+     HTWa1001     scribe=HT Wa Scribe 50      tokens=['DA-KA']
+     HTWa1002     scribe=HT Wa Scribe 50      tokens=['DA-KA']
+     HTWa1003     scribe=HT Wa Scribe 50      tokens=['DA-KA']
+     HTWa1004     scribe=HT Wa Scribe 50      tokens=['DA-KA']
+     HTWa1005     scribe=HT Wa Scribe 51      tokens=['DA-KA']
+     HTWa1006     scribe=HT Wa Scribe 52      tokens=['I-RA₂']
+     HTWa1007     scribe=(none)               tokens=['I-RA₂']
+     HTWa1008     scribe=HT Wa Scribe 53      tokens=['I-RA₂']
+     HTWa1009     scribe=HT Wa Scribe 53      tokens=['I-RA₂']
+     HTWa1010     scribe=HT Wa Scribe 53      tokens=['I-RA₂']
+     HTWa1011     scribe=HT Wa Scribe 52      tokens=['I-RA₂']
+     HTWa1012     scribe=HT Wa Scribe 52      tokens=['I-RA₂']
+     HTWa1013     scribe=HT Wa Scribe 53      tokens=['I-RA₂']
+     HTWa1014     scribe=HT Wa Scribe 54      tokens=['SI-KA']
+     HTWa1015     scribe=HT Wa Scribe 54      tokens=['SI-KA']
+     HTWa1016     scribe=(none)               tokens=['SI-KA']
+     HTWa1017     scribe=HT Wa Scribe 51      tokens=['SI-KA']
+     HTWa1018     scribe=HT Wa Scribe 54      tokens=['SI-KA']
+
+  READING (Section 2): I-RA2's 8 nodules form a CONTIGUOUS catalogue block
+  (HTWa1006-1013) worked by 2 dedicated hands (Scribe 52 x3, Scribe 53 x4)
+  plus 1 unattributed -- both hands write NOTHING BUT I-RA2. It sits inside a
+  larger 'multi-sign seal-PN' deposit zone (DA-KA 1001-1005 | I-RA2 1006-1013 |
+  SI-KA 1014-1018), each name = its own contiguous sub-block + dedicated hand(s).
+  This is the signature of ONE transaction-stream / one archival deposit, NOT
+  an evenly-spread term. STRONGLY consistent with a single named party.
+
+==============================================================================
+3.  COMMODITY-AGNOSTICISM TEST
+------------------------------------------------------------------------------
+  A genuine PERSON/agent label should be commodity-AGNOSTIC: never glued to a
+  particular commodity logogram, never carrying its own numeral count (unlike a
+  COMMODITY/MEASURE entry, which is numeral-adjacent in a ledger -- cf. R452's
+  *324-DI-RA/PA-DE/TE-TU, quantified 3/3).
+
+  I-RA2 numeral-adjacent      : 0 / 8  (0% = never quantified)
+  I-RA2 + commodity logogram  : 0 / 8  (0% = commodity-free)
+  I-RA2 distinct commodities  : none
+  => I-RA2 is fully commodity-agnostic: it is the WHOLE payload of each sealing,
+     names no good, counts no quantity. Behaves as an IDENTITY, not a commodity.
+
+==============================================================================
+4.  SIBLING & CONTROL BASELINE  ('behaves like a PN' measured, not asserted)
+------------------------------------------------------------------------------
+  Build a PN-BEHAVIOUR PROFILE for I-RA2 and benchmark tokens. Profile axes
+  (all corpus-grounded, no phonetics):
+    A multisign : token is a multi-sign hyphenated syllabic string (name-shape;
+                  single syllabograms can be mere abbreviations/classifiers)
+    B sole-rate : fraction of attestations where it is the SOLE content token
+    C unquant   : fraction NOT numeral-adjacent (a sealing identity, not a count)
+    D nocommod  : fraction with NO commodity logogram in the record
+    E nodule    : fraction on Nodule support (the WHO sealing medium, R450)
+    F hand-conc : Herfindahl concentration of attributed scribal hands (1=one hand)
+    G contig    : 1 if catalogue ids form a single contiguous block, else 0
+
+  Axes: A=multisign B=sole-rate C=unquant D=nocommod E=nodule F=hand-Herfindahl G=contig
+
+  -- TARGET --
+  I-RA2                      n=8   A=1 B=1.00 C=1.00 D=1.00 E=1.00 F=0.51 G=1
+
+  -- SIBLING Wa seal-PNs (multi-sign, R353/R398) --
+  SI-KA                      n=6   A=1 B=1.00 C=1.00 D=1.00 E=1.00 F=0.62 G=0
+  DA-KA                      n=5   A=1 B=1.00 C=1.00 D=1.00 E=1.00 F=0.68 G=1
+
+  -- Wa PN-shaped hapaxes (R398) --
+  JE-TA-NA                   n=1   A=1 B=0.00 C=0.00 D=0.00 E=1.00 F=n/a  G=1
+  KA-SI                      n=1   A=1 B=1.00 C=1.00 D=1.00 E=1.00 F=n/a  G=1
+  PA-TA-NE                   n=3   A=1 B=0.00 C=0.33 D=0.33 E=0.33 F=1.00 G=1
+  SI-TU                      n=2   A=1 B=0.00 C=0.50 D=1.00 E=0.50 F=1.00 G=1
+
+  -- CONTROL: single-sign / count-unit Wa-nodule tokens --
+  *301 [Wa]                  n=225 A=0 B=1.00 C=1.00 D=1.00 E=1.00 F=0.77 G=0
+  KU [Wa]                    n=151 A=0 B=1.00 C=1.00 D=1.00 E=1.00 F=0.21 G=0
+  KA [Wa]                    n=149 A=0 B=1.00 C=1.00 D=1.00 E=1.00 F=n/a  G=1
+  SI [Wa]                    n=92  A=0 B=1.00 C=1.00 D=1.00 E=1.00 F=0.63 G=1
+
+  -- CONTROL: secure recurring TABLET-ledger PNs (R454 roster) --
+  KU-PA₃-NU                  n=7   A=1 B=0.00 C=0.00 D=0.43 E=0.00 F=0.38 G=1
+  DI-DE-RU                   n=3   A=1 B=0.00 C=0.00 D=0.67 E=0.00 F=1.00 G=1
+  KI-RE-TA-NA                n=4   A=1 B=0.00 C=0.00 D=1.00 E=0.00 F=0.56 G=1
+  MI-NU-TE                   n=4   A=1 B=0.00 C=0.00 D=0.50 E=0.00 F=0.50 G=1
+  TA-NA-TI                   n=4   A=1 B=0.00 C=0.00 D=0.50 E=0.00 F=1.00 G=1
+
+  -- CONTROL: pure logograms / totals (should NOT look like a PN) --
+  GRA                        n=48  A=0 B=0.02 C=0.06 D=0.15 E=0.00 F=0.07 G=1
+  OLE                        n=21  A=0 B=0.10 C=0.10 D=0.19 E=0.00 F=0.22 G=1
+  VIR                         (0 attestations in scope)
+  KU-RO                      n=34  A=1 B=0.00 C=0.00 D=0.18 E=0.00 F=0.13 G=1
+  SA-RA₂                     n=20  A=1 B=0.05 C=0.05 D=0.10 E=0.00 F=0.13 G=1
+
+==============================================================================
+5.  PN-BEHAVIOUR COMPOSITE SCORE  (descriptive index, NOT a probability)
+------------------------------------------------------------------------------
+  A seal-tag PERSONAL NAME should score HIGH on: multisign(A), sole-rate(B),
+  unquant(C), nocommod(D); and -- for a Wa seal-tag specifically -- high nodule(E)
+  and high hand-concentration(F)/contiguity(G). A COMMODITY/total scores LOW on
+  B/C/D; a single-sign abbreviation scores low on A. Composite = mean of the six
+  comparable axes (A,B,C,D,E,F) with F=Herfindahl (nan->skip). Reported as a
+  RELATIVE ordering only; the discriminating axes are A/B/C/D.
+
+  token                      composite   (A,B,C,D,E,F)
+  sibling DA-KA              0.947      (1,1.00,1.00,1.00,1.00,0.68)
+  sibling SI-KA              0.938      (1,1.00,1.00,1.00,1.00,0.62)
+  I-RA2 (TARGET)             0.918      (1,1.00,1.00,1.00,1.00,0.51)
+  ctrl-syl *301[Wa]          0.795      (0,1.00,1.00,1.00,1.00,0.77)
+  ctrl-syl KU[Wa]            0.701      (0,1.00,1.00,1.00,1.00,0.21)
+  tablet-PN DI-DE-RU         0.444      (1,0.00,0.00,0.67,0.00,1.00)
+  tablet-PN KI-RE-TA-NA      0.426      (1,0.00,0.00,1.00,0.00,0.56)
+  tablet-PN KU-PA₃-NU        0.301      (1,0.00,0.00,0.43,0.00,0.38)
+  ctrl-logo OLE              0.101      (0,0.10,0.10,0.19,0.00,0.22)
+  ctrl-logo GRA              0.050      (0,0.02,0.06,0.15,0.00,0.07)
+
+  DISCRIMINATOR HONESTY (do not over-read the composite):
+    * Axes B/C/D/E (sole, unquant, nocommod, nodule) are SATURATED (~1.0) for
+      EVERY Wa-nodule token, name-shaped or not -- they are properties of the
+      NODULE MEDIUM (a bare single-token sealing), NOT diagnostic of name-hood.
+      That is why the single-sign controls *301/KU also score high. So the
+      composite separates NODULE-tags from TABLET/ledger entries, it does NOT by
+      itself prove 'name'.
+    * The ONLY corpus-internal axis that separates I-RA2 from a single-sign
+      abbreviation is A (multi-sign name-SHAPE) + the dedicated-hand block; the
+      thing separating it from the R454 tablet PNs is that those are QUANTIFIED
+      ledger recipients (B/C=0) while I-RA2 is an UNQUANTIFIED bare sealing.
+    * Net: the data place I-RA2 firmly in the 'multi-sign Wa seal-tag' family
+      (with SI-KA/DA-KA), distinct from both single-sign abbreviations and from
+      quantified ledger PNs. 'PERSONAL NAME' is the best label for that family
+      under the R450 nodule=WHO frame, but is an INFERENCE from shape+medium,
+      not a measured separation from a toponym/transaction-label alternative.
+
+==============================================================================
+6.  VERDICT ON THE R452 SEAL-TAG-PN CLASSIFICATION
+------------------------------------------------------------------------------
+  R452 said: I-RA2 = TIER-2 PERSONAL-NAME / SEAL-TAG (8/8 sole tokens on
+  single-transaction nodules). R460 tests that with positional+distributional
+  evidence and a baseline. Findings:
+
+  CORROBORATING (every axis points the same way):
+    * N=8, ALL on Nodule support, ALL Haghia Triada, ALL LMIB, ALL one findspot.
+    * 8/8 SOLE token (whole sealing = I-RA2); 0/8 quantified; 0/8 with a commodity
+      logogram -> fully commodity-AGNOSTIC, exactly as a person/agent must be.
+    * 100%% HT Wa-nodule-internal: never appears on a tablet, roundel, or vessel.
+    * Multi-sign syllabic string (I-RA2) -> name-SHAPED, unlike the single-sign
+      KU/KA/SI controls (which may be abbreviations/classifiers).
+    * Concentrated in 2 DEDICATED hands (Scribe 52 x3, 53 x4) writing nothing else,
+      in a CONTIGUOUS catalogue block (HTWa1006-1013) inside a multi-sign seal-PN
+      deposit zone -> one transaction-stream / one named party, NOT evenly spread.
+    * Composite PN-behaviour score clusters I-RA2 with the multi-sign siblings
+      SI-KA/DA-KA and ABOVE the pure logograms (GRA/OLE/KU-RO/SA-RA2), and on the
+      discriminating axes (sole/unquant/nocommod) it MATCHES the seal-PN siblings.
+
+  REFINEMENT (what the baseline forces us to add, honestly):
+    * I-RA2 does NOT appear in the R454 39-name TABLET roster. That is EXPECTED,
+      not contradictory: the R454 roster is the LEDGER-recipient 'WHO' (names that
+      head quantified allocations on tablets), whereas I-RA2 is a SEALING 'WHO'
+      (R450). The two registers are disjoint here -- so I-RA2 is a seal-tag
+      identity that is NOT cross-validated as a ledger role-holder. The PN reading
+      therefore rests on STRUCTURE (sole, commodity-free, dedicated-hand block),
+      not on prosopographical recurrence across document classes.
+    * Alternative readings the structure does NOT fully exclude: I-RA2 could be a
+      SEAL-OWNER's name, a SOURCE/destination PLACE, or a transaction-TYPE label.
+      All three are 'identity-of-the-sealing' functions; PERSONAL-NAME is the
+      single best fit (multi-sign name-shape + dedicated-hand block + the R450
+      nodule=WHO frame), but the toponym/transaction-label alternatives keep this
+      at TIER-2, not TIER-1.
+
+  NOT OVERTURNED. The R452 TIER-2 seal-tag-PN verdict STANDS and is reinforced by
+  positional+distributional evidence and a control baseline. It is REFINED to:
+  'a commodity-agnostic SEAL-TAG IDENTITY, best read as a personal name, attested
+  as a single dedicated-hand transaction-block; a sealing-side WHO not cross-
+  validated against the tablet-ledger roster.'  Ceiling remains FUNCTION, not sound.
+
+==============================================================================
+END R460
+==============================================================================
