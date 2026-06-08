@@ -88,7 +88,7 @@ The cult/libation inscriptions realise a canonical, near-invariant order (R462):
 
 > A-TA-I-`*301`-WA-JA  <  toponym  <  deity  <  U-NA-KA-NA-SI  <  I-PI-NA-MA  <  SI-RU-TE
 
-with order-consistency **C = 1.0 versus a 0.5 random null (p = 5e-5)**, realised in heavily abbreviated optional fills (Sharruma the sole detachable interior slot; site-conditioned variant fills). It closes terminally on SI-RU-TE (~18× over base) and is cleanly **firewalled from administration** (0 of 6 formula tokens appear in 1,474 admin supports; the R412 register network finds zero cult↔admin co-occurrence edges). The cult system is Old-Palatial, not a Neopalatial innovation (the canonical formula is attested at MM IIIB, ~250 years before HT; R399).
+with order-consistency **C = 1.0 versus a 0.5 random null (p = 5e-5)**, realised in heavily abbreviated optional fills (the deity slot is the sole detachable interior one, with site-conditioned variant fills). The slot names above ("toponym", "deity") are **positional/conventional labels, not readings** — the candidate deity-word JA-SA-SA-RA-ME fails a strict theonym test (§9.5, R518). It closes terminally on SI-RU-TE (~18× over base) and is cleanly **firewalled from administration** (0 of 6 formula tokens appear in 1,474 admin supports; the R412 register network finds zero cult↔admin co-occurrence edges). The cult system is Old-Palatial, not a Neopalatial innovation (the canonical formula is attested at MM IIIB, ~250 years before HT; R399).
 
 ### 5.2 The administrative entry line
 
