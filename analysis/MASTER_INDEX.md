@@ -1,5 +1,7 @@
 # Linear A Master Index (v2 - Round 30)
 
+> ⚠ **Snapshot index — frozen at Round 30 / 138 scripts (refreshed 2026-05-03).** The project continued to ~Round 545 and `analysis/` now holds many more scripts than are catalogued here; this index is not regenerated per round. Useful as a partial map of the early scripts, but **not** a complete or current catalogue, and its "converged-model" framing is pre-audit. Current state: `../STATE_R417.md`, `../PAPER_admin_system.md`, `../FINDINGS.md`.
+
 This directory contains **138** computational analyses across 30 rounds of the Linear A decipherment project.  Each analysis is a standalone Python script, in most cases with a matching `*_results.txt` output file.
 
 On disk: 138 `.py` files and 129 `*_results.txt` files in `analysis/` as of 2026-05-03.

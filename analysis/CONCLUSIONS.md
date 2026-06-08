@@ -1,5 +1,7 @@
 # Linear A — Calibrated Conclusions
 
+> ⚠ **SUPERSEDED — pre-audit (through Round 30).** This conclusions log predates the R410-R417 critical self-audit, which re-bounded affiliation to a prior-dominated ~16% [0.05-0.30] range and retired the inflated headline statistics. The Tyrsenian / Neolithic-substrate "converged model" below is the early framing; the `LA_CORE_REFERENCE.html`, `WHITE_PAPER.md`, and `CONTINGENCY_R39.md` it cites have since been archived. Current state: `../STATE_R417.md`, `../PAPER_admin_system.md`, `../FINDINGS.md`.
+
 Executive summary of **130+ computational analyses**. Updated through
 Round 30 with: red-team review, ML phonotactic classifier (R22),
 Swadesh test (R22), significance testing (R22), brute-force *301

@@ -1,5 +1,7 @@
 # Minoan Grammar
 
+> ⚠ **Pre-audit classification (compiled 2026-04-21).** The structural observations may hold, but this document's framing — **"Language classification: Tyrsenian"** and the Etruscan-style case system — is superseded. The R410-R417 audit firewalled affiliation (now a prior-dominated ~16% [0.05-0.30] range) from the descriptive grammar, and the typology was later re-read as isolating-leaning (R411/R418). Treat the case/affiliation claims as retired; see `../STATE_R417.md` and `../PAPER_admin_system.md`.
+
 *A formal reference for the grammar of the Minoan language, as written in
 Linear A, reconstructed by the computational analysis project.*
 
