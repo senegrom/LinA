@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Linear A &mdash; Decipherment Dashboard v3 (Round 31)</title>
+<title>Linear A &mdash; Decipherment Dashboard v3 (current through Round 525)</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Linear A decipherment v3: H_NEO model, formal Bayesian synthesis, knowledge graph, 1721-inscription corpus browser, 71-entry glossary, libation-formula decoder.">
 <meta name="color-scheme" content="light dark">
@@ -283,7 +283,7 @@ dialog .d-body th { width: 130px; color: var(--muted); font-weight: 500; }
 <aside class="nav">
   <div class="brand">
     <div class="title">LINEAR A</div>
-    <div class="sub">Decipherment dashboard &middot; v3 (Round 31)</div>
+    <div class="sub">Decipherment dashboard &middot; v3 (current through Round 525)</div>
   </div>
   <div class="nav-group">Browse</div>
   <ul class="nav-list">
@@ -302,7 +302,7 @@ dialog .d-body th { width: 130px; color: var(--muted); font-weight: 500; }
   </ul>
   <div class="nav-group">Project</div>
   <ul class="nav-list">
-    <li><a href="#" data-nav="timeline">Timeline (R1-R31)</a></li>
+    <li><a href="#" data-nav="timeline">Timeline (R1-R525)</a></li>
     <li><a href="#" data-nav="methodology">Methodology</a></li>
     <li><a href="#" data-nav="case-studies">Case studies</a></li>
     <li><a href="#" data-nav="citations">All analyses</a></li>
@@ -335,39 +335,48 @@ dialog .d-body th { width: 130px; color: var(--muted); font-weight: 500; }
 <div id="page-overview" class="page active">
   <h1>Linear A &mdash; Decipherment Dashboard <span style="color:var(--muted); font-size:14px; font-weight:400; margin-left:8px;">v3</span></h1>
   <p class="lead">Computational decipherment of Minoan, the language of Bronze Age Crete (c. 1800-1450 BCE).
-    138 analyses, 1,721 inscriptions, 71-entry glossary, 11-way Bayesian synthesis. Calibrated to Round 31.</p>
+    ~525 analysis rounds over 1,721 inscriptions. The programme has <strong>recovered the FUNCTION</strong> of
+    the corpus &mdash; its administrative system, structure, arithmetic, metrology, and genres &mdash; while its
+    <strong>language remains mostly opaque</strong>. Current through Round 525; the standalone synthesis is
+    <code>PAPER_admin_system.md</code> and the authoritative state is <code>STATE_R417.md</code> (&sect;&sect;1-19).</p>
 
   <div class="heroneo">
-    <div class="lbl">Working model (Round 30-31; Round 40 contingency below)</div>
-    <h2>H_NEO &mdash; Neolithic Anatolian-Aegean substrate (LOOSE-continuity reading)</h2>
-    <p>Linear A is the last direct administrative witness of the Neolithic Anatolian-Aegean substrate
-       language family carried by the first farmers from western Anatolia into Crete c. 7000 BCE.
-       Tyrsenian (Etruscan, Lemnian, Raetic), Pre-Greek (Beekes), Pre-Hattic (Soysal), Old European (Krahe),
-       and Vasconic-Atlantic (Vennemann) are collateral branches at sub-diagnostic depths. At ~9000-year
-       divergence the regular comparative method cannot work; only structural-typological echoes remain.</p>
+    <div class="lbl">Current position (post-R410 critical self-audit; supersedes the pre-audit "H_NEO 99.99%" framing shown lower on this page)</div>
+    <h2>Function recovered, language mostly not.</h2>
+    <p>Linear A is a <strong>palace economy</strong> &mdash; a grain-centred redistributive apparatus with the
+       Haghia Triada account spine &mdash; wrapped in <strong>two sealing subsystems</strong> (HT-nodule WHO /
+       Khania-roundel WHAT) and a pan-Aegean <strong>cult register</strong>. Two registers obey rigid positional
+       slot grammars (the libation pericope, C=1.0; the ledger entry PN&lt;CLF&lt;COM&lt;NUM, C=0.992, which
+       <strong>predicts held-out tablets at 99.3%</strong>). A ~5-operator chancery drives an additive-Aegean
+       arithmetic; a complete commodity ladder runs grain &gt; oil &gt; wine&asymp;figs&asymp;olives &gt; aromatics &gt;
+       livestock (textile a null). The script is largely <strong>pronounceable</strong> (the 59-sign syllabary
+       carries standard CV values) yet only <strong>~6% of word-types are securely read</strong>.</p>
     <p style="margin-top:10px; padding:10px 12px; background:rgba(255,255,255,0.12); border-radius:4px; font-size:13.5px;">
-       <strong>Round 40 caveat (methodological contingency, see <code>CONTINGENCY_R39.md</code>).</strong>
-       The H_NEO headline is regime-contingent. Under <strong>LOOSE</strong> continuity coding
-       (DIRECT + DRIFT + PARTIAL substring; Round 28 default) P(H_NEO)=99.99%, modal H_NEO.
-       Under <strong>STRICT</strong> coding (DIRECT + DRIFT only) the LB Bayes factor flips and
-       P(H_NEO)=8.12%, with H_TYR (Tyrsenian-areal) modal at 91.64%. Credible set: <strong>{H_NEO, H_TYR}</strong>.
-       See <code>analysis/bayesian_synthesis_r39.py</code> and <code>analysis/lb_continuity_blind_reverify.py</code>.
-    </p>
+       <strong>The substrate-AFFILIATION question is separate, untouched, and held LIGHTLY.</strong>
+       The three-stratum hypothesis is a structured-subjective <strong>~16% joint posterior</strong> that the
+       R491 falsification audit re-bounds to a <strong>prior-dominated [0.05-0.30] range</strong> (defensible-to-
+       generous; to be leaned on LESS, not more). Every <em>specific</em> phonetic/lexical reading of an opaque
+       word fails a within-corpus skeleton-match null &mdash; across Linear B and all three substrate-candidate
+       families (Anatolian, Semitic, Hurrian), including the two most-cited field readings (KU-RO=Semitic "all";
+       JA-SA-SA-RA-ME=Asherah), both at chance (R508/R517/R518/R519). This is firewalled from the descriptive
+       findings above. The older "Neolithic-Anatolian 99.99%" panels lower on this page are <strong>pre-audit and
+       superseded</strong> &mdash; see the R410-R417 audit notes and STATE_R417 &sect;1.</p>
     <div class="kpis">
-      <div class="kpi"><div class="v">94.5&ndash;99.99%</div><div class="l">P(H9 Anatolian-Neolithic) under LOOSE continuity (R35 / R39)</div></div>
-      <div class="kpi"><div class="v">8.12%</div><div class="l">P(H9) under STRICT continuity (R40 disclosure)</div></div>
-      <div class="kpi"><div class="v">91.64%</div><div class="l">P(H2 Tyrsenian-areal) under STRICT (modal flip)</div></div>
-      <div class="kpi"><div class="v">53&ndash;63</div><div class="l">Bayes factor on data (LOOSE; Kass-Raftery "very strong")</div></div>
-      <div class="kpi"><div class="v">7-25 ka</div><div class="l">Divergence date (95% HPD)</div></div>
-      <div class="kpi"><div class="v">25</div><div class="l">Independent evidence pieces</div></div>
+      <div class="kpi"><div class="v">99.3%</div><div class="l">Ledger entry-template held-out prediction (vs ~46% random; R485)</div></div>
+      <div class="kpi"><div class="v">~6% / 72% / 22%</div><div class="l">Word-types READ / function-assigned / opaque (R490)</div></div>
+      <div class="kpi"><div class="v">91%</div><div class="l">Inscriptions given a positive functional genre (R476)</div></div>
+      <div class="kpi"><div class="v">[0.05-0.30]</div><div class="l">Affiliation posterior range (prior-dominated; R415/R491)</div></div>
+      <div class="kpi"><div class="v">J = 1/2</div><div class="l">Only fraction value pinned by pure arithmetic (R468)</div></div>
+      <div class="kpi"><div class="v">~525</div><div class="l">Analysis rounds (each script + saved output committed)</div></div>
     </div>
   </div>
 
   <h2>Corpus statistics</h2>
-  <div class="stats-grid"><div class="stat"><div class="num">1,721</div><div class="lbl">Inscriptions</div></div><div class="stat"><div class="num">7,987</div><div class="lbl">Tokens</div></div><div class="stat"><div class="num">1,437</div><div class="lbl">Unique words</div></div><div class="stat"><div class="num">497</div><div class="lbl">Unique signs</div></div><div class="stat"><div class="num">53</div><div class="lbl">Sites</div></div><div class="stat"><div class="num">102</div><div class="lbl">Scribes</div></div><div class="stat"><div class="num">12</div><div class="lbl">Periods</div></div><div class="stat"><div class="num">138</div><div class="lbl">Analyses</div></div></div>
+  <div class="stats-grid"><div class="stat"><div class="num">1,721</div><div class="lbl">Inscriptions</div></div><div class="stat"><div class="num">7,987</div><div class="lbl">Tokens</div></div><div class="stat"><div class="num">1,437</div><div class="lbl">Unique words</div></div><div class="stat"><div class="num">497</div><div class="lbl">Unique signs</div></div><div class="stat"><div class="num">53</div><div class="lbl">Sites</div></div><div class="stat"><div class="num">102</div><div class="lbl">Scribes</div></div><div class="stat"><div class="num">12</div><div class="lbl">Periods</div></div><div class="stat"><div class="num">~525</div><div class="lbl">Analysis rounds</div></div></div>
 
-  <h2>Calibrated confidence (Round 31, R35-revised; Round 40 contingency disclosed)</h2>
-  <div class="panel"><div class="conf-row"><div class="lbl">KU-RO arithmetic / admin / logograms</div><div class="val">8.0/10</div><div class="conf-bar"><div class="fill" style="width:80%"></div></div></div><div class="conf-row"><div class="lbl">Place names (PA-I-TO, KU-NI-SU, KU-DO-NI, ...)</div><div class="val">8.5/10</div><div class="conf-bar"><div class="fill" style="width:85%"></div></div></div><div class="conf-row"><div class="lbl">LA -&gt; LB continuity (Bayesian H_PRESERVE)</div><div class="val">9.0/10</div><div class="conf-bar"><div class="fill" style="width:90%"></div></div></div><div class="conf-row"><div class="lbl">Tyrsenian phonotactic / typological TYPE</div><div class="val">8.0/10</div><div class="conf-bar"><div class="fill" style="width:80%"></div></div></div><div class="conf-row"><div class="lbl">Bayesian P(H9 Anatolian-Neolithic): LOOSE 94.54-99.99% (midline 98.60%, R35/R39); STRICT 8.12% with H2 modal at 91.64% (R40 contingency, see CONTINGENCY_R39.md)</div><div class="val">7.5/10 (LOOSE)</div><div class="conf-bar"><div class="fill" style="width:75%"></div></div></div><div class="conf-row"><div class="lbl">Phaistos sign-02 word-initial (BH-FDR survives)</div><div class="val">7.0/10</div><div class="conf-bar"><div class="fill" style="width:70%"></div></div></div><div class="conf-row"><div class="lbl">Morphological case system (-SI/-TI/-NA/-TE/-RE)</div><div class="val">6.0/10</div><div class="conf-bar"><div class="fill" style="width:60%"></div></div></div><div class="conf-row"><div class="lbl">Case-system parallels with Etruscan</div><div class="val">6.0/10</div><div class="conf-bar"><div class="fill" style="width:60%"></div></div></div><div class="conf-row"><div class="lbl">Eteocretan as SISTER (not descendant) of Linear A</div><div class="val">7.0/10</div><div class="conf-bar"><div class="fill" style="width:70%"></div></div></div><div class="conf-row"><div class="lbl">Demonstrative A-TA = Etruscan ita / Eteocretan et</div><div class="val">5.0/10</div><div class="conf-bar"><div class="fill" style="width:50%"></div></div></div><div class="conf-row"><div class="lbl">Sign *301 = JO theonym element</div><div class="val">5.0/10</div><div class="conf-bar"><div class="fill" style="width:50%"></div></div></div><div class="conf-row"><div class="lbl">Form A / Form B paradigm (Fisher p=0.14)</div><div class="val">3.5/10</div><div class="conf-bar"><div class="fill" style="width:35%"></div></div></div><div class="conf-row"><div class="lbl">-KE past-tense (fossilised; not productive)</div><div class="val">3.0/10</div><div class="conf-bar"><div class="fill" style="width:30%"></div></div></div><div class="conf-row"><div class="lbl">Specific Etruscan lexical cognates (24/88, p=0.85)</div><div class="val">3.0/10</div><div class="conf-bar"><div class="fill" style="width:30%"></div></div></div><div class="conf-row"><div class="lbl">Hurrian / Greek-as-LA / Semitic (refuted)</div><div class="val">1.0/10</div><div class="conf-bar"><div class="fill" style="width:10%"></div></div></div></div>
+  <h2>Calibrated confidence (current, post-R410 audit &mdash; supersedes the Round-31 table)</h2>
+  <p style="margin:-2px 0 10px; font-size:13px; color:var(--muted);">Confidence in the <strong>descriptive</strong> layer (function/structure/arithmetic), with the fragile headlines and the retired affiliation readings flagged honestly. "Read" = a standard scholarly reading, never a function label.</p>
+  <div class="panel"><div class="conf-row"><div class="lbl">Admin entry-template PN&lt;CLF&lt;COM&lt;NUM (C=0.992; held-out 99.3% vs ~46% random; R478/R485)</div><div class="val">9.5/10</div><div class="conf-bar"><div class="fill" style="width:95%"></div></div></div><div class="conf-row"><div class="lbl">KU-RO = total / additive-Aegean arithmetic / commodity logograms (R397/R459/R475)</div><div class="val">9.0/10</div><div class="conf-bar"><div class="fill" style="width:90%"></div></div></div><div class="conf-row"><div class="lbl">Two sealing systems &mdash; HT-nodule WHO / Khania-roundel WHAT (R450/R464/R467)</div><div class="val">8.5/10</div><div class="conf-bar"><div class="fill" style="width:85%"></div></div></div><div class="conf-row"><div class="lbl">Document-genre map &mdash; 91% positive, ~12 functional genres (R476)</div><div class="val">8.5/10</div><div class="conf-bar"><div class="fill" style="width:85%"></div></div></div><div class="conf-row"><div class="lbl">Secure toponyms PA-I-TO / U-MI-NA-SI / SU-KI-RI-TA (LB + Kom-el-Hetan; R426/R466)</div><div class="val">8.0/10</div><div class="conf-bar"><div class="fill" style="width:80%"></div></div></div><div class="conf-row"><div class="lbl">Libation pericope rigid order (C=1.0, but small-N: 16 inscriptions; R462/R489)</div><div class="val">7.5/10</div><div class="conf-bar"><div class="fill" style="width:75%"></div></div></div><div class="conf-row"><div class="lbl">LA -&gt; LB administrative-TRADITION continuity (firewalled from language; R481/R321)</div><div class="val">8.0/10</div><div class="conf-bar"><div class="fill" style="width:80%"></div></div></div><div class="conf-row"><div class="lbl">Isolating-leaning typology; -TE the one verified suffix (R411/R418/R338/R510)</div><div class="val">7.0/10</div><div class="conf-bar"><div class="fill" style="width:70%"></div></div></div><div class="conf-row"><div class="lbl">KU-RO closure RATE (61.5%, CI [41-81%]) &mdash; direction secure, rate FRAGILE (R489)</div><div class="val">5.5/10</div><div class="conf-bar"><div class="fill" style="width:55%"></div></div></div><div class="conf-row"><div class="lbl">Commodity-basket modularity Q=0.21 [0.04-0.47] &mdash; FRAGILE/wide (R470/R489)</div><div class="val">4.0/10</div><div class="conf-bar"><div class="fill" style="width:40%"></div></div></div><div class="conf-row"><div class="lbl">Substrate AFFILIATION (3-stratum, ~16% prior-dominated [0.05-0.30]; lean on it LESS; R415/R491)</div><div class="val">2.0/10</div><div class="conf-bar"><div class="fill" style="width:20%"></div></div></div><div class="conf-row"><div class="lbl">RETIRED pre-audit readings: Tyrsenian/Etruscan cognates, *301=JO theonym, KU-NI-SU=place, JA-SA-SA-RA-ME=Asherah, KU-RO=Semitic "all" &mdash; all FAIL a within-corpus null (R466/R487/R508/R517/R518/R519)</div><div class="val">0.5/10</div><div class="conf-bar"><div class="fill" style="width:5%"></div></div></div></div>
 
   <h2>Glossary tiers (71 entries)</h2>
   <div class="panel"><table class="compact"><thead><tr><th>Tier</th><th>Count</th><th>Description</th></tr></thead><tbody><tr><td><span class="tier confirmed">Confirmed</span></td><td>13</td><td>Direct arithmetic / bilingual proof</td></tr><tr><td><span class="tier high">High</span></td><td>16</td><td>Strong morphological / cognate evidence</td></tr><tr><td><span class="tier moderate">Moderate</span></td><td>10</td><td>Plausible Tyrsenian cognate</td></tr><tr><td><span class="tier speculative">Speculative</span></td><td>10</td><td>Pre-Greek substrate candidate</td></tr><tr><td><span class="tier functional">Functional</span></td><td>22</td><td>Structural role known, meaning opaque</td></tr></tbody></table>
