@@ -1,6 +1,6 @@
 # STATE — Round 417 (Critical Self-Audit + High-Power Re-analysis)
 
-*Authoritative current-state snapshot. 2026-05-28. Supersedes STATE_R325.md
+*Authoritative current-state snapshot. 2026-05-28. Supersedes all earlier STATE_R* snapshots
 for headline framing. Companion: ABSTRACT.md (corrected same date).*
 
 This snapshot is written AFTER the R410-R417 critical self-audit, which

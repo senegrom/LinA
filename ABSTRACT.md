@@ -4,7 +4,7 @@
 
 *Author: G. Heise (project lead, computational analysis)*
 *Project period: Rounds 1-417 (2025-2026); snapshot 2026-05-21, corrected 2026-05-28 (R410-R417 critical self-audit)*
-*Source state documents: STATE_R295.md, STATE_R308.md, STATE_R417.md; final Bayesian refresh R311, re-synthesis R415*
+*Source state document: STATE_R417.md (earlier STATE_R* snapshots archived); final Bayesian refresh R311, re-synthesis R415*
 
 ---
 
@@ -188,4 +188,4 @@ The final headline tuple is **(L0 = H_NEO, L1 = H_AEG_CYCLADIC, L2 = H_ANATOLIAN
 
 ---
 
-*Project archive: `E:/OneDrive/Coding/LinA/`. Definitive state documents: `STATE_R295.md`, `STATE_R308.md`. Round-by-round analysis scripts: `analysis/`. The CLEAN-CORE — the residual non-substrate kernel of LA — remains opaque per R175/R188; the present model addresses the L0/L1/L2 substrate localization, not full lexical decipherment.*
+*Project archive: `E:/OneDrive/Coding/LinA/`. Definitive state document: `STATE_R417.md`. Round-by-round analysis scripts: `analysis/`. The CLEAN-CORE — the residual non-substrate kernel of LA — remains opaque per R175/R188; the present model addresses the L0/L1/L2 substrate localization, not full lexical decipherment.*

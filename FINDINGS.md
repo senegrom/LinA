@@ -1,5 +1,7 @@
 # Linear A — Project Findings (calibrated)
 
+> ⚠ **Read order — this is a chronological findings ledger.** The current synthesis is the **"Round 410-415 CRITICAL SELF-AUDIT"** section onward (folded through R525), plus **`STATE_R417.md`** and **`PAPER_admin_system.md`**. The intro, *Executive summary*, and *Calibrated confidence levels (Round 30)* sections below are the **original pre-audit framing** — the "Round 40 caveat", `CONTINGENCY_R39.md`, and `WHITE_PAPER.md` they cite have since been archived/removed — preserved as provenance, not the current state. Post-audit headline: **"function recovered, language mostly not"**; affiliation is a prior-dominated **~16% [0.05-0.30]** range.
+
 Comprehensive computational investigation of Linear A across **130+ analyses**.
 This document states the findings at their proper confidence level after
 adversarial red-team review and the Rounds 22-30 independent tests

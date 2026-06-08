@@ -348,9 +348,8 @@ Calibrated confidence (extraordinary-claim adjusted, LOOSE): **6–7 / 10**.
 | **Find a specific analysis** (tiered catalogue of 138 scripts) | [`analysis/MASTER_INDEX.md`](analysis/MASTER_INDEX.md) |
 | **See the timeline** (32-round narrative arc) | [`TIMELINE.md`](TIMELINE.md) |
 | **Calibrated findings** (with confidence levels) | [`FINDINGS.md`](FINDINGS.md) |
-| **Round 40 methodological contingency** (LOOSE vs STRICT continuity, credible set) | [`CONTINGENCY_R39.md`](CONTINGENCY_R39.md) |
 | **Case studies** (specific inscriptions read in detail) | [`CASE_STUDIES.md`](CASE_STUDIES.md) |
-| **Consolidated 68-page report** (PDF / HTML / MD) | [`REPORT.md`](REPORT.md) · [`REPORT.html`](REPORT.html) |
+| **Consolidated report** (pre-audit — see its header) | [`REPORT.md`](REPORT.md) |
 | **Reconstructed Minoan grammar** | [`analysis/MINOAN_GRAMMAR.md`](analysis/MINOAN_GRAMMAR.md) |
 | **Sign inventory & syllabary tables** | [`sign-inventory.md`](sign-inventory.md) |
 | **Inscription catalogue** | [`inscriptions.md`](inscriptions.md) |
@@ -457,11 +456,13 @@ Every script writes its output to `analysis/<name>_results.txt`. The full corpus
 ```
 LinA/
 ├── README.md                          ← you are here
-├── EXECUTIVE_SUMMARY.md               ← 5-minute briefing
-├── FINDINGS.md                        ← full calibrated findings
+├── STATE_R417.md                      ← authoritative current state (start here)
+├── PAPER_admin_system.md              ← standalone post-audit paper
+├── ABSTRACT.md                        ← 5-minute briefing (corrected)
+├── FINDINGS.md                        ← full calibrated findings ledger
 ├── TIMELINE.md                        ← 32-round narrative arc
 ├── WHITE_PAPER_v3.md                  ← full academic monograph (~19k words)
-├── REPORT.md / REPORT.html            ← consolidated 68-page report
+├── REPORT.md                          ← consolidated report (pre-audit, headered)
 ├── CASE_STUDIES.md                    ← inscription readings (HT 31, IOZa2, ...)
 ├── dashboard_v3.html                  ← interactive 515 KB self-contained HTML
 ├── linear-a-compendium.md             ← background: discovery, script, language
