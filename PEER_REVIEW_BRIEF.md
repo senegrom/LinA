@@ -4,6 +4,8 @@
 
 *Last updated: 2026-05-08. Prepared from 145 deterministic Python analyses, 1,721 inscriptions, 8,600 tokens, 1,437 unique word forms, 102 scribal hands.*
 
+> ⚠ **SUPERSEDED — pre-audit brief (~R145). Not the current position.** Written when the program still led with a substrate-affiliation thesis. The R410-R417 self-audit re-bounded affiliation to a prior-dominated ~16% [0.05-0.30] range (R415/R491) and the propose-and-test rounds showed every specific phonetic/lexical reading fails a within-corpus null (R508/R517/R518/R519). The current, descriptive-first synthesis is **`PAPER_admin_system.md`**; authoritative state in **`STATE_R417.md`** (§§1-19).
+
 > **Round 40 caveat (methodological contingency).** The R39-aware Bayesian synthesis (`analysis/bayesian_synthesis_r39.py`, `analysis/bayesian_synthesis_r39_results.txt`) folds the Round 28 LA->LB continuity finding into the formal 25-evidence ledger and re-audits it under the Round 36 strict-vs-loose re-verification (`analysis/lb_continuity_blind_reverify.py`). Under **LOOSE continuity** (DIRECT + DRIFT + PARTIAL substring matches; Round 28 default) P(H_NEO | E) = 99.99%, modal H_NEO. Under **STRICT continuity** (DIRECT + DRIFT only) the LB Bayes factor flips and P(H_NEO | E) = 8.12%, with H_TYR (Tyrsenian-areal) modal at 91.64%. The honest framing of this brief's headline is therefore: **H_NEO is the favoured hypothesis under LOOSE continuity (P=99.99%); H_TYR under STRICT (P=91.64%); the credible set is {H_NEO, H_TYR}**. All single-number posteriors quoted below are the LOOSE reading and should be read as one column of a two-column matrix; see `CONTINGENCY_R39.md` for the full disclosure.
 
 ---

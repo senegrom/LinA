@@ -1,6 +1,8 @@
 # FALSIFIERS
 
 **Status:** Popperian falsification statement for the Linear A substrate model. Base claims 1-8 established R148-R218; extended claims 9-16 added post-R219 reflecting R220-R329 refinement.
+
+> ⚠ **Several of these falsifiers subsequently FIRED — this document worked as designed.** The R410-R417 self-audit overturned the headline affiliation claim (re-bounded to a prior-dominated [0.05-0.30] range, R415/R491) and retired the inflated statistics it rested on (chain p-value, AUC=1.0). Specific-reading claims later failed their within-corpus nulls (R508/R517/R518/R519). Read the criteria below as *committed* — but check each against **`STATE_R417.md`** before treating any associated claim as still standing; the descriptive results (admin templates, metrology, sealing systems) survived, the affiliation/lexical readings did not.
 **Purpose:** Document explicitly what evidence WOULD overturn each major claim, ensuring the model is genuinely falsifiable rather than over-fitted.
 
 This document commits to specific, concrete falsification criteria. The bar is set at the level a fair-minded skeptic would accept — if the evidence below were produced, the corresponding claim would be retracted, not rescued by auxiliary hypotheses.

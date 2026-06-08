@@ -2,6 +2,8 @@
 
 *Consolidated Distribution Report (Rounds 1-28) - Findings, Grammar, Glossary, Methodology, and Calibrated Conclusions*
 
+> ⚠ **SUPERSEDED — pre-audit (Rounds 1-28). Historical record; not the current state.** The affiliation conclusions here (Tyrsenian-areal / Neolithic-substrate, the Etruscan case-system, the theonym/place readings) were retired by the R410-R417 self-audit and the propose-and-test nulls (R508/R517/R518/R519); the affiliation posterior is now the prior-dominated range [0.05-0.30] (R415/R491). The durable, current synthesis is **`PAPER_admin_system.md`** + **`STATE_R417.md`** (§§1-19). (`REPORT.html` and `REPORT.txt` are stale auto-generated renderings of this same pre-audit report.)
+
 **The LinA Project**  
 Computational Decipherment Project &middot; github.com/senegrom/LinA  
 May 2026

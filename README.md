@@ -1,51 +1,52 @@
 # Linear A — A Computational Decipherment Project
 
-> **The Bronze-Age script of Minoan Crete, attacked with 32 rounds of Python, formal Bayesian inference, and adversarial red-teaming.**
+> **The Bronze-Age script of Minoan Crete, attacked with 500+ rounds of deterministic Python analysis, formal Bayesian inference, and repeated adversarial self-audit.**
 
-![status](https://img.shields.io/badge/status-substantially%20complete-brightgreen)
-![rounds](https://img.shields.io/badge/rounds-32-blue)
-![analyses](https://img.shields.io/badge/analyses-140%2B-blue)
+![status](https://img.shields.io/badge/status-function%20recovered%2C%20language%20mostly%20not-brightgreen)
+![rounds](https://img.shields.io/badge/rounds-525%2B-blue)
+![analyses](https://img.shields.io/badge/analyses-200%2B-blue)
 ![dashboard](https://img.shields.io/badge/dashboard-v3%20available-success)
-![white%20paper](https://img.shields.io/badge/white%20paper-v3-informational)
-![Bayesian](https://img.shields.io/badge/P(H__NEO)-94.5%25%E2%80%9399.7%25%20%5Bmidline%2098.6%25%5D-orange)
-![falsifiability](https://img.shields.io/badge/falsifiability%20index-0.827-orange)
+![paper](https://img.shields.io/badge/paper-PAPER__admin__system-informational)
+![affiliation](https://img.shields.io/badge/affiliation-~16%25%20%5B0.05--0.30%5D%20prior--dominated-orange)
+![coverage](https://img.shields.io/badge/tokens-~72%25%20function--assigned%2C%20~6%25%20read-orange)
 ![corpus](https://img.shields.io/badge/corpus-1721%20inscriptions-lightgrey)
-![python](https://img.shields.io/badge/python-3.12-blue)
+![python](https://img.shields.io/badge/python-3.14-blue)
 
 ---
 
 ## TL;DR
 
-Linear A is the writing system of Minoan Crete (c. 1800–1450 BCE). It has been undeciphered for over a century. This project is a **132-day, 32-round, 140+ analysis computational investigation** of the entire 1,721-inscription corpus. It does not claim to "solve" Linear A in the sense of word-for-word translation — that requires a bilingual inscription, which does not exist. What it does claim:
+Linear A is the writing system of Minoan Crete (c. 1800–1450 BCE). It has been undeciphered for over a century. This project is a long-running, **525-round, 200+ analysis** computational investigation of the entire 1,721-inscription corpus. The converged headline is **"function recovered, language mostly not."** It does not claim to "solve" Linear A in the sense of word-for-word translation — that requires a bilingual inscription, which does not exist. What it does claim, after the **R410–R417 critical self-audit** corrected several earlier overstatements:
 
-1. **The administrative content is substantially decipherable.** KU-RO = "total" verifies arithmetically across the corpus (p = 0.001). Commodity logograms, tablet structure, decimal+sexagesimal metrology, place names, and personnel records are all parseable. About **66% of corpus tokens** can be assigned a meaning or grammatical function.
+1. **The administrative *function* is substantially recovered.** KU-RO = "total" verifies arithmetically across the corpus (p ≈ 0.001). Commodity logograms, the `PN < CLASSIFIER < COMMODITY < NUMERAL` entry template (held-out accuracy 99.3%, R485), decimal+fractional metrology, the rigid libation-formula slot order, place names, and personnel records are all parseable. About **72% of corpus tokens can be assigned a function or class**, ~6% are securely *read*, and ~22% remain opaque (R490). At the *sign* level the script is largely pronounceable (~39% read).
 
-2. **The language is most plausibly the last direct epigraphic witness of a Neolithic Anatolian-Aegean substrate language family** — carried into Crete by the first farmers c. 7000 BCE, of which Tyrsenian (Etruscan, Lemnian, Rhaetic), Pre-Greek, Pre-Hattic, Old European, and the Vasconic-Atlantic substrate are sub-diagnostic-depth collateral branches. **Genetic affiliation to any specific known language family is rejected**: sound correspondences fail the Ringe/Bomhard test, Swadesh-100 returns 0/149 matches, and the divergence depth required (~7,500–10,000 ya) is older than the comparative method can reach.
+2. **Specific genetic affiliation remains unproven and is treated as such.** Earlier rounds led with a Tyrsenian-areal / Neolithic-Anatolian-substrate thesis; the audit re-bounded affiliation to a **prior-dominated ~16% credible range [0.05–0.30]** (R415/R491). A strict descriptive-vs-affiliation **firewall** is now enforced: no proposed phonetic or lexical reading moves the affiliation posterior. Sound correspondences fail the Ringe/Bomhard test and Swadesh-100 returns no basic-vocabulary matches against any candidate family.
 
-3. **Formal Bayesian synthesis (11 hypotheses, 25 evidence pieces, sequential Kolmogorov update) places the Neolithic-substrate hypothesis at posterior P(H_NEO) in [94.54%, 99.71%], midline 98.60%** (Round-35 revision after the Pre-Greek lexical sub-prediction was refuted by `analysis/pregreek_blind_test.py`; see `analysis/bayesian_synthesis_r35.py`). H_NEO remains the modal hypothesis under every prior tested. The Bayes factor on data alone falls into the Kass-Raftery "very strong" band (BF > 30) rather than the original "decisive" band (BF > 100). The Round-31 99.09% headline is superseded.
+3. **The propose-and-test program found a sharp dichotomy.** *Class-level* function / metrology / sub-typing hypotheses can pass within-corpus null tests; **every specific phonetic/lexical reading of an opaque item fails its null** (tested against Linear B, Anatolian, Semitic, Hurrian, theonyms, and operator etymologies — R508/R517/R518/R519). The retired headline statistics (`Fisher p = 1.36e-42`, `ROC AUC = 1.0`, `P(H_NEO) ≈ 98.6%`) are documented as corrected, not quietly dropped.
 
-This is an **extraordinary claim** — and the project explicitly treats it as such. The falsifiability audit identifies 16 claims with explicit falsifiers, mean falsifiability index 0.827, eminently testable.
+This was framed as an **extraordinary claim** in earlier drafts — and the project's own red-team subsequently retired the extraordinary part. What survives is an ordinary but solid result: the recovered administrative machinery of a Bronze-Age chancery, with the language itself still mostly locked. For the current state see **`PAPER_admin_system.md`**, **`STATE_R417.md`**, and **`FINDINGS.md`**.
 
 ---
 
 ## Quick Start (2026 reader)
 
-The narrative below records 113 rounds of incremental hypothesis-testing in chronological order; the project history is intentionally preserved as a feature rather than rewritten. A new reader arriving in 2026 should read the current state first, then return to the round-by-round trail for provenance. The summary that follows is the consolidated R113 state.
+The narrative further below records the round-by-round hypothesis-testing trail in chronological order; **the project history is intentionally preserved as a feature rather than rewritten** — but note that everything from "The Bottom Line" onward is *pre-audit* provenance (frozen at ~R113), retained for traceability, **not** as the current state. A new reader should read the current state first.
 
-**Current converged model (post-R113).** Linear A is now modelled as a **three-stratum** corpus rather than as a single language: (1) a **CORE** stratum that carries the substrate signal, with hierarchical-Bayesian posterior **P(H_NEO) = 67.44%** on the CORE marginal after R110/R111 folded cross-source Pre-Greek corroboration into the synthesis; (2) a **Layer-1 Tyrsenian-genetic contact stratum** (modal H_TYR_GENETIC ~60.6% on the L1 marginal — Etruscan/Lemnian/Rhaetic affinities cashed in via the R44 STRICT cognates SI-KA, MA-RU, A-TA-RE); (3) a **Layer-2 Hittite-anchored Anatolian-areal contact stratum** (modal H_HITTITE ~51.8% on the L2 marginal — cultic/prestige vocabulary including the SA-SA-RA / ishassara cluster and tabarna-shaped formulae). Joint modal (H_NEO, H_TYR_GENETIC, H_HITTITE) sits at P ~22.1%. The earlier single-language framings (R31 99% H_NEO; R45 92% H_TYR-as-language) are superseded by this stratified picture.
+**Current converged model (post-R417 audit).** The headline is **"function recovered, language mostly not."** The administrative *function* of the corpus is largely reconstructed — entry templates (`PN < CLASSIFIER < COMMODITY < NUMERAL`), decimal+fractional metrology, the commodity ladder (grain > oil > wine ≈ figs ≈ olives > aromatics > livestock > textile), two distinct sealing systems (HT-nodule = WHO, Khania-roundel = WHAT), and a ~5-operator chancery (KU-RO / PO-TO-KU-RO / KI-RO / SA-RA2 / A-DU). The *language* is not: ~6% of word-types are securely **read**, ~72% are **function/class-assigned**, ~22% remain **opaque** (R490; the sign level inverts to ~39% read — the script is pronounceable, the words mostly aren't). Specific genetic **affiliation is unproven** — re-bounded by the R410–R417 self-audit to a prior-dominated **~16% credible range [0.05–0.30]** (R415/R491). The earlier three-stratum / `P(H_NEO)` framings were retired by that audit. A strict **descriptive-vs-affiliation firewall** now holds: no proposed reading moves the affiliation posterior, and every specific phonetic/lexical reading tested fails its within-corpus null (R508/R517/R518/R519).
 
-**Project status (translation pipeline).** End-to-end whole-corpus translation under the converged model yields **11.7% HIGH-confidence aggregate** across all 1,721 inscriptions (LIBATION 39.5% HIGH, ADMIN 31.8% HIGH, SEAL 2.4% HIGH, OTHER 17.1% HIGH; HIGH+MOD = 92.9% non-LOW). The honest calibration anchor is **Kober-tripod (1948), not Ventris-Chadwick (1952)** — partial sign grid, structural skeleton, replicated stratum signature across three disjoint corpus segments, but not decipherment-strength lexical reading. Without a bilingual anchor, the structural ceiling is projected at HIGH ~25% / H_NEO ~75% at infinite effort (R97 roadmap).
+**Calibration anchor.** **Kober-tripod (1948), not Ventris–Chadwick (1952)** — a partial sign grid and a structural/administrative skeleton, not decipherment-strength lexical reading. Without a bilingual anchor, that ceiling is structural.
 
 **Where to start as a new reader.**
 
 | Read | For |
 |---|---|
-| [`STATE_R113.md`](STATE_R113.md) | **Definitive consolidated state** (~4,600 words), the canonical entry point |
-| [`LA_CORE_REFERENCE.html`](LA_CORE_REFERENCE.html) | Self-contained interactive reference for the LA-CORE stratum |
-| [`PEER_REVIEW_BRIEF.md`](PEER_REVIEW_BRIEF.md) | Concise brief targeted at academic reviewers |
-| [`MONOGRAPH.md`](MONOGRAPH.md) | Long-form scholarly treatment |
+| [`STATE_R417.md`](STATE_R417.md) | **Definitive consolidated state** (§§1-19), the canonical entry point |
+| [`PAPER_admin_system.md`](PAPER_admin_system.md) | The standalone publishable paper on the recovered administrative system |
+| [`FINDINGS.md`](FINDINGS.md) | Current findings ledger |
+| [`dashboard_v3.html`](dashboard_v3.html) | Self-contained interactive reference (post-audit) |
+| [`PEER_REVIEW_BRIEF.md`](PEER_REVIEW_BRIEF.md) | Concise brief for academic reviewers (pre-audit — see its header) |
 
-**Honest framing.** The project delivers a three-stratum stratified model, a 12% HIGH whole-corpus translation pipeline, a 36-entry falsifier ledger at falsifiability index **0.855** ("eminently testable"), and a hierarchical-Bayesian posterior reproducible from the scripts. It does **not** deliver decipherment-strength reading in the Ventris-Chadwick sense, and STATE_R113 is explicit about which sub-theses are ROBUST, STRONG, MODERATE, LOW, or NULL on that ladder. Readers who want the round-by-round provenance behind any single claim can follow the chronological R-callouts below.
+**Honest framing.** The project delivers a securely reconstructed Bronze-Age administrative system, a coverage scorecard graded READ / FUNCTION-ASSIGNED / OPAQUE, a falsifier ledger several of whose criteria actually *fired* (the audit retired the affiliation headline and the inflated `Fisher p = 1.36e-42` / `ROC AUC = 1.0` statistics), and Bayesian syntheses reproducible from the scripts. It does **not** deliver decipherment-strength reading in the Ventris–Chadwick sense. The chronological R-callouts below are preserved pre-audit provenance.
 
 ---
 

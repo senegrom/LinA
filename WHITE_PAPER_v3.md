@@ -4,6 +4,9 @@
 
 *A Publication-Grade White Paper Synthesising 130+ Computational Analyses of the Linear A Corpus*
 
+> ⚠ **SUPERSEDED — pre-audit (Round 29). Retained as the historical affiliation-era synthesis; do not cite as the current position.**
+> This paper's headline — a Tyrsenian-areal affinity — was **retired** by the R410-R417 critical self-audit and the later propose-and-test rounds. The substrate-affiliation question is now a structured-subjective **~16% joint posterior, prior-dominated range [0.05-0.30]** (R415/R491), and *every* specific phonetic/lexical reading of an opaque word fails a within-corpus skeleton-match null — across Linear B and all three substrate-candidate families (Anatolian, Semitic, Hurrian), including KU-RO=Semitic "all" and JA-SA-SA-RA-ME=Asherah (R508/R517/R518/R519). The program's durable result is **descriptive** ("function recovered, language mostly not"). For the current state see **`PAPER_admin_system.md`** (standalone synthesis), **`STATE_R417.md`** (authoritative state, §§1-19), and **`FINDINGS.md`**.
+
 ---
 
 ## Abstract
