@@ -1,0 +1,419 @@
+==============================================================================
+R526 -- NUMERAL ROUNDNESS FORENSICS: ASSESSMENT-vs-COUNT SIGNATURES
+==============================================================================
+
+Corpus: lineara.xyz inscriptions.json (1721 records).
+
+QUESTION.  Comparative ancient accounting: ASSESSED/quota figures tend to
+be ROUND (10/20/50/100), genuinely COUNTED or MEASURED figures RAGGED
+(17, 23, 41 + fractions).  Where does Linear A sit, context by context?
+
+FIREWALL: descriptive / administrative claims only -- no language-
+affiliation and no phonetic-reading claims.  'KU-RO = total' and 'KI-RO =
+deficit/owed' are the standard FUNCTIONAL readings (arithmetically
+supported for KU-RO by R397/R459 closure), not phonetic claims.
+
+WHAT IS NEW vs PRIOR ROUNDS
+------------------------------------------------------------------------------
+* R475 P4: round-number excess (x5/x10) + first digit, ENTRIES ONLY, vs an
+  ANALYTIC size-matched null.  NEW: operator contexts (KU-RO / KI-RO /
+  PO-TO-KU-RO vs plain entries), within-corpus PERMUTATION nulls,
+  magnitude-banded stratification, trailing zeros, LAST-digit forensics.
+* R499 A/C: per-commodity fractionality rates and descriptive %x5/%x10 vs
+  the analytic null.  NEW: permutation p + effect size per commodity and
+  per SITE; fraction-aware 'strict' roundness; fractionality conditioned
+  on OPERATOR context.
+* quantity_histogram: naive 'magic number' shares, no null -- superseded;
+  not relied on.
+* R468: background only (fraction = glyph block U+10740..5F; only J=1/2
+  pinned; no fraction values are used here).
+
+METHOD / DEFINITIONS
+------------------------------------------------------------------------------
+QUANTITY = maximal numeral-token run on a line (integer token starts a
+group; following fraction tokens attach; bare fraction = int 0).  R464
+guard: integers ONLY from .isdecimal() editor tokens, every one glyph-
+backed by Aegean numerals U+10107..1012A; *NNN ids / PA3-RA2-style
+subscript digits cannot leak in.  Fractions ONLY from `words` tokens
+wholly inside U+10740..1075F (tw spellings vary: '1/2'-style, '.3', '?',
+'double mina' -- glyph block is the authority).
+
+Context of a quantity:
+  ENTRY      plain numeric line (no operator), incl. header-carried rows
+  KURO       sits after KU-RO on its line (line-head in all 36 cases)
+  KIRO       sits after KI-RO on its line
+  KIRO-SECT  plain row inside a bare-KI-RO deficit list (HT88-type);
+             kept SEPARATE from on-line KIRO (they are name+number rows)
+  POTOKURO   after PO-TO-KU-RO (grand total)
+
+ROUNDNESS (operational):
+  FRAC%        quantity carries >=1 fraction sign (precision pole)
+  DIV10-strict int>=10 denominator; round iff int%10==0 AND fraction-free
+               ('20 1/2' is not a round assessment; <10 cannot show the
+               signature and would dilute contexts of different size)
+  DIV5-strict  same with 5, denominator int>=5
+  DIV10-ff     multiples of 10 among FRACTION-FREE int>=10 (R475-style;
+               analytic decade-band null ~10%, x5 null ~20%)
+  TZ           trailing zeros of int (fraction-free, int>=10)
+  LAST DIGIT   of int (fraction-free, int>=10); quota signature = mass on
+               0/5; ragged tallies ~uniform within decade bands
+NULL: permutation, context labels shuffled over the FIXED multiset of
+quantities, STRATIFIED by magnitude band (0,1-4,5-9,10-19,20-49,50-99,
+100-199,200-499,500+); raw variant shown.  20000 perms (operator tests),
+10000 (commodity/site).  IMPORTANT: with stratified shuffles and unequal
+band compositions, the null distribution of the MARGINAL rate difference
+is not centred at 0 (composition effect); two-sided p is therefore taken
+on |diff - null_centre| and the WITHIN-BAND EXCESS (obs - centre) is the
+effect size.  N<20 cells flagged.
+MAIN sample = UNDAMAGED quantities (no U+1076B on the numeral tokens and
+no glyph/editor mismatch); damaged-inclusive sensitivity at the end.
+
+==============================================================================
+PART 0 -- HARVEST AUDIT
+==============================================================================
+
+admin records scanned ............ 1442  (1 tw/words length mismatch skipped)
+quantity groups harvested ........ 1386
+  damage-marked numerals ......... 368
+  glyph/editor integer mismatch .. 5  (R475's editorial reconstructions)
+  UNDAMAGED main sample .......... 1015
+KI-RA / KU-RA tokens (NOT folded into KI-RO/KU-RO; philological id not
+  asserted): {'KI-RA': 1, 'KU-RA': 1}
+
+Context inventory (UNDAMAGED | all):
+  ENTRY        953 |  1312
+  KURO          27 |    34
+  KIRO           8 |    10
+  KIRO-SECT     26 |    28
+  POTOKURO       1 |     2
+
+==============================================================================
+PART 1 -- MAGNITUDE PROFILES PER CONTEXT (the confound, made explicit)
+==============================================================================
+
+Quantity distributions are heavy-tailed and contexts differ in magnitude
+(KU-RO totals are sums of entries, hence larger).  All roundness tests
+are therefore magnitude-banded.  UNDAMAGED sample.
+
+  context        N  median       0     1-4     5-9   10-19   20-49   50-99 100-199 200-499    500+
+  ENTRY        953       3     167     405     121     104      86      36      17      10       7
+  KURO          27      65       0       1       2       3       6       6       7       1       1
+  KIRO           8     4.5       3       1       1       0       1       0       1       1       0
+  KIRO-SECT     26     1.0       0      23       0       3       0       0       0       0       0
+  POTOKURO       1      97       0       0       0       0       0       1       0       0       0
+
+==============================================================================
+PART 2 -- ROUNDNESS & FRACTIONALITY BY OPERATOR CONTEXT
+==============================================================================
+
+  context        N  frac% | N>=10 div10s% |  N>=5 div5s% | Nff10 div10ff%  null% |    TZ
+  --------------------------------------------------------------------------------------------
+  ENTRY        953  27.7% |   260   46.9% |   381  48.8% |   237    51.5%  10.0% |  0.55
+  KURO          27  14.8% |    24   37.5% |    26  50.0% |    20    45.0%  10.0% |  0.50
+  KIRO           8  50.0% |     3   33.3% |     4  25.0% |     3    33.3%  10.0% |  0.67  [UNDERPOWERED N<20]
+  KIRO-SECT     26   0.0% |     3    0.0% |     3  33.3% |     3     0.0%  10.0% |  0.00
+  POTOKURO       1   0.0% |     1    0.0% |     1   0.0% |     1     0.0%  10.0% |  0.00  [UNDERPOWERED N<20]
+
+  (div10s/div5s = strict: round iff multiple AND fraction-free; div10ff =
+   among fraction-free only, with its R475-style analytic decade null.)
+
+  KURO quantities (undamaged; 'f'=carries fraction sign(s)):
+    1  5  6  10  10  16  20  24  30  31+f  31  43+f  52  65  87  93+f  95  97  100  110  129  130+f  156  160  180  335  1060
+  KIRO quantities (undamaged; 'f'=carries fraction sign(s)):
+    f  f  f  1+f  8  37  197  400
+  KIRO-SECT quantities (undamaged; 'f'=carries fraction sign(s)):
+    1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  11  15  17
+  POTOKURO quantities (undamaged; 'f'=carries fraction sign(s)):
+    97
+
+------------------------------------------------------------------------------
+PERMUTATION TESTS (labels shuffled over the fixed quantity multiset;
+stratified = within magnitude bands; 20000 permutations; two-sided p)
+------------------------------------------------------------------------------
+
+A. KU-RO totals vs plain entries
+........................................
+  A1 FRAC% incidence            KURO vs ENTRY
+    A: 4/27 = 14.8%   B: 264/953 = 27.7%   marginal diff = -12.9 pts
+    stratified null-centre = -18.9 pts -> WITHIN-BAND EXCESS = +6.0 pts
+    p(stratified, centred) = 0.2787    p(raw) = 0.1887
+
+  A2 DIV10-strict (int>=10)     KURO vs ENTRY
+    A: 9/24 = 37.5%   B: 122/260 = 46.9%   marginal diff = -9.4 pts
+    stratified null-centre = -2.3 pts -> WITHIN-BAND EXCESS = -7.2 pts
+    p(stratified, centred) = 0.5160    p(raw) = 0.4011
+
+  A3 DIV5-strict  (int>=5)      KURO vs ENTRY
+    A: 13/26 = 50.0%   B: 186/381 = 48.8%   marginal diff = +1.2 pts
+    stratified null-centre = +2.9 pts -> WITHIN-BAND EXCESS = -1.8 pts
+    p(stratified, centred) = 1.0000    p(raw) = 1.0000
+
+  A4 TRAILING ZEROS (ff int>=10) KURO vs ENTRY
+    mean TZ: KURO 0.500 (N=20)  ENTRY 0.553 (N=237)  diff -0.053
+    null-centre +0.027 -> excess -0.080   p(strat, centred) = 0.7180
+
+  A5 LAST-DIGIT distribution (ff int>=10) KURO vs ENTRY
+    TVD = 0.223   p(stratified, one-sided) = 0.5449
+
+  A6 sensitivity -- ENTRY pool restricted to the 26 KU-RO-bearing tablets
+     DIV10-strict (int>=10)     KURO vs ENTRY(same tablets)
+    A: 9/24 = 37.5%   B: 18/60 = 30.0%   marginal diff = +7.5 pts
+    stratified null-centre = +0.3 pts -> WITHIN-BAND EXCESS = +7.2 pts
+    p(stratified, centred) = 0.5409    p(raw) = 0.6077
+
+     FRAC% incidence            KURO vs ENTRY(same tablets)
+    A: 4/27 = 14.8%   B: 28/153 = 18.3%   marginal diff = -3.5 pts
+    stratified null-centre = -7.0 pts -> WITHIN-BAND EXCESS = +3.5 pts
+    p(stratified, centred) = 0.6970    p(raw) = 0.7917
+
+B. KI-RO deficits vs plain entries   (on-line KI-RO quantities)
+........................................
+  B1 FRAC% incidence            KIRO vs ENTRY  [UNDERPOWERED N<20]
+    A: 4/8 = 50.0%   B: 264/953 = 27.7%   marginal diff = +22.3 pts
+    stratified null-centre = +15.4 pts -> WITHIN-BAND EXCESS = +6.8 pts
+    p(stratified, centred) = 0.3897    p(raw) = 0.2295
+
+  B2 DIV10-strict (int>=10)     KIRO vs ENTRY  [UNDERPOWERED N<20]
+    A: 1/3 = 33.3%   B: 122/260 = 46.9%   marginal diff = -13.6 pts
+    stratified null-centre = +2.4 pts -> WITHIN-BAND EXCESS = -16.0 pts
+    p(stratified, centred) = 1.0000    p(raw) = 1.0000
+
+  B3 DIV5-strict  (int>=5)      KIRO vs ENTRY  [UNDERPOWERED N<20]
+    A: 1/4 = 25.0%   B: 186/381 = 48.8%   marginal diff = -23.8 pts
+    stratified null-centre = +5.0 pts -> WITHIN-BAND EXCESS = -28.9 pts
+    p(stratified, centred) = 0.3188    p(raw) = 0.6150
+
+  B4 KIRO-SECT rows (rows under a bare KI-RO header): N=26
+     values: 23x 1  1x 11  1x 15  1x 17
+     -> two shapes (probe): person-lists at 1 each (HT55a/HT88/HT94b/
+        HT117a -- deficit head-counts, no roundness information) and
+        HT37's per-name amounts 11/15/17 -- RAGGED, 0/3 round-10.  Mixed
+        semantics, so kept OUT of B1-B3; combined sensitivity below.
+  B5 sensitivity: FRAC%, KIRO+KIRO-SECT pooled vs ENTRY  (head-count rows dilute; descriptive)
+    A: 4/34 = 11.8%   B: 264/953 = 27.7%   marginal diff = -15.9 pts
+    stratified null-centre = -8.2 pts -> WITHIN-BAND EXCESS = -7.8 pts
+    p(stratified, centred) = 0.1594    p(raw) = 0.0475
+
+C. KI-RO vs KU-RO (deficit vs total)
+........................................
+  C1 FRAC% incidence            KIRO vs KURO  [UNDERPOWERED N<20]
+    A: 4/8 = 50.0%   B: 4/27 = 14.8%   marginal diff = +35.2 pts
+    stratified null-centre = +33.6 pts -> WITHIN-BAND EXCESS = +1.6 pts
+    p(stratified, centred) = 1.0000    p(raw) = 0.0593
+
+  C2 DIV10-strict (int>=10)     KIRO vs KURO  [UNDERPOWERED N<20]
+    A: 1/3 = 33.3%   B: 9/24 = 37.5%   marginal diff = -4.2 pts
+    stratified null-centre = +6.7 pts -> WITHIN-BAND EXCESS = -10.9 pts
+    p(stratified, centred) = 1.0000    p(raw) = 1.0000
+
+==============================================================================
+PART 3 -- ROUNDNESS BY COMMODITY (plain ENTRY quantities only)
+==============================================================================
+
+Commodity = first logogram on the line, else immediately-preceding bare
+header (R499 attribution).  Fractionality RATES per commodity replicate
+R499 Part A (stated for completeness); NEW are the strict roundness
+columns, trailing zeros, and the PERMUTATION tests (commodity vs all
+other TAGGED entries, magnitude-stratified, 10000 perms).
+
+  commodity              N  frac% | N>=10 div10s% | Nff10 div10ff%  null% |  Nff5 div5ff%
+  ------------------------------------------------------------------------------------------------
+  *NNN sign-ids        206  23.3% |    56   50.0% |    53   52.8%  10.0% |    76   52.6%
+  OLE oil               94  37.2% |    16   25.0% |    14   28.6%  10.0% |    29   41.4%
+  GRA grain             73  15.1% |    47   57.4% |    42   64.3%  10.0% |    52   65.4%
+  CYP aromatic          51  70.6% |     2   50.0% |     2   50.0%  10.0% |     3   66.7%
+  NI figs               49  46.9% |    10   30.0% |     8   37.5%  10.0% |    13   38.5%
+  VIN wine              41  36.6% |    10   40.0% |     9   44.4%  10.0% |    13   46.2%
+  VIR personnel         32   0.0% |    18   16.7% |    18   16.7%  10.0% |    20   20.0%
+  livestock *21/*22     31   6.5% |     2   50.0% |     2   50.0%  10.0% |     7   57.1%
+  OLIV olives           14  35.7% |     7    0.0% |     6    0.0%  10.0% |     6   16.7%  [UNDERPOWERED N<20]
+  HIDE hides             6   0.0% |     6   33.3% |     6   33.3%  10.0% |     6   50.0%  [UNDERPOWERED N<20]
+  TELA textile           2   0.0% |     0    0.0% |     0    0.0%   0.0% |     0    0.0%  [UNDERPOWERED N<20]
+  (untagged)           354  25.1% |    86   57.0% |    77   63.6%  10.0% |   112   67.0%
+
+  Permutation: commodity vs all other tagged entries (stratified; cell =
+  WITHIN-BAND EXCESS in points, centred p):
+  commodity          | DIV10-strict (int>=10) |         FRAC incidence
+  ----------------------------------------------------------------------
+  *NNN sign-ids      |     +9.7 pts p=0.2397  |     -5.1 pts p=0.0630 
+  OLE oil            |    -17.9 pts p=0.1896* |     +3.4 pts p=0.3483 
+  GRA grain          |    +20.7 pts p=0.0141  |     +0.7 pts p=1.0000 
+  CYP aromatic       |                     -- |     +4.2 pts p=0.3241 
+  NI figs            |    -10.3 pts p=0.7362* |    +10.9 pts p=0.0216 
+  VIN wine           |     +2.4 pts p=1.0000* |     +8.5 pts p=0.1167 
+  VIR personnel      |    -26.3 pts p=0.0351* |    -12.1 pts p=0.0363 
+  livestock *21/*22  |                     -- |    -15.1 pts p=0.0267 
+  OLIV olives        |    -44.4 pts p=0.0426* |    +17.5 pts p=0.0645*
+  HIDE hides         |     -9.8 pts p=0.6969* |     -4.8 pts p=1.0000*
+  TELA textile       |                     -- |    -15.2 pts p=1.0000*
+  (* = commodity-side N<20 in that denominator: UNDERPOWERED.  Multiple
+   comparisons: 11 commodities x 2 metrics -- Bonferroni-style strong-
+   claim bar ~p<0.002; treat 0.002<p<0.05 as suggestive only.)
+
+==============================================================================
+PART 4 -- ROUNDNESS BY SITE (plain ENTRY quantities only)
+==============================================================================
+
+  site         N  frac% | N>=10 div10s% | Nff10 div10ff%  null% | medint
+  ----------------------------------------------------------------------
+  HT         699  25.0% |   218   45.9% |   197   50.8%  10.0% |      3
+  KH         113  50.4% |     8   50.0% |     8   50.0%  10.0% |      1
+  OTHER       80  26.2% |    20   55.0% |    18   61.1%  10.0% |    3.0
+  PH          34  32.4% |     4   75.0% |     4   75.0%  10.0% |    1.0
+  MA          23   0.0% |     8   37.5% |     8   37.5%  10.0% |      4
+  KN           4   0.0% |     2   50.0% |     2   50.0%  10.0% |   54.0  [UNDERPOWERED N<20]
+
+  Permutation: site vs all other entries (stratified; WITHIN-BAND EXCESS,
+  centred p):
+    HT       div10s  -7.3 pts p=0.4013   frac  -0.0 pts p=1.0000
+    KH       div10s  +2.6 pts p=1.0000*   frac  -1.1 pts p=0.6929
+    OTHER    div10s  +8.7 pts p=0.4924   frac  +5.8 pts p=0.1245
+    PH       --   frac  -0.9 pts p=1.0000
+    MA       div10s  -7.7 pts p=0.7265*   frac -11.1 pts p=0.1504
+    KN       --   frac  -6.6 pts p=1.0000*
+  (* = site-side N<20: UNDERPOWERED.  Site differences ride on commodity
+   mix -- e.g. KH is CYP/fraction-heavy (R499) -- so read these as
+   site-level RECORDING profiles, not independent scribal habits.)
+
+==============================================================================
+PART 5 -- FIRST-DIGIT AND LAST-DIGIT DISTRIBUTIONS
+==============================================================================
+
+FIRST DIGIT (undamaged, int>0).  R475 did this for entries (steeper-than-
+Benford, low-biased); replicated here per context for completeness.
+
+  digit:             1     2     3     4     5     6     7     8     9
+  ENTRY      N=786  41.2% 19.3% 11.1%  7.6%  8.0%  5.6%  3.4%  2.3%  1.4%
+  KURO       N=27   44.4%  7.4% 14.8%  3.7%  7.4%  7.4%  0.0%  3.7% 11.1%
+    Benford %:     30.1% 17.6% 12.5%  9.7%  7.9%  6.7%  5.8%  5.1%  4.6%
+
+  FIRST-digit KURO vs ENTRY (int>=10, stratified by digit-count):
+    TVD = 0.222   p = 0.3091
+
+LAST DIGIT (undamaged, fraction-free, int>=10).  Expectation for ragged
+tallies: ~uniform 10% per digit within decade bands; quota signature =
+excess mass on 0 (and 5).  chi2 vs uniform, df=9, 5% crit = 16.92 (the
+chi2 is approximate for N<50 cells -- rely on the A5 permutation there).
+
+  digit:             0     1     2     3     4     5     6     7     8     9
+  ALL entries+totals N=264  50.0%  6.4%  8.3%  5.7%  6.4%  9.8%  3.8%  5.3%  2.3%  1.9%   chi2= 483.9
+  ENTRY              N=237  51.5%  6.3%  8.9%  6.3%  6.8%  9.3%  3.4%  3.4%  2.5%  1.7%   chi2= 467.4
+  KURO               N=20   45.0%  5.0%  5.0%  0.0%  5.0% 15.0% 10.0% 10.0%  0.0%  5.0%   chi2=  31.0
+  GRA entries        N=42   64.3%  4.8%  4.8%  0.0%  7.1%  4.8%  9.5%  2.4%  2.4%  0.0%   chi2= 140.9
+  HT entries         N=197  50.8%  5.6%  8.1%  6.1%  7.6%  9.1%  3.6%  4.1%  3.0%  2.0%   chi2= 373.3
+  KH entries         N=8    50.0%  0.0% 12.5% 12.5% 12.5% 12.5%  0.0%  0.0%  0.0%  0.0%   chi2=  17.0  [UNDERPOWERED N<20]
+
+  Reading: mass on 0 and 5 far above 10% = the corpus-wide round-number
+  preference (R475) seen from the last-digit side; the KURO row shows
+  whether TOTALS share it (see A5 for the stratified test).
+
+==============================================================================
+PART 6 -- FRACTIONALITY BY MAGNITUDE BAND AND CONTEXT
+==============================================================================
+
+Share of quantities carrying a fraction sign, per integer band (UNDAMAGED).
+Band '0' = bare fraction (always 100% by construction).
+
+  context           0      1-4      5-9    10-19    20-49    50-99  100-199  200-499     500+
+  ENTRY          100%      13%      17%       8%      15%       6%       0%       0%       0%
+  KURO              .       0%       0%       0%      33%      17%      14%       0%       0%
+  KIRO           100%     100%       0%        .       0%        .       0%       0%        .
+
+==============================================================================
+PART 7 -- SENSITIVITY: DAMAGED-INCLUSIVE RERUN OF THE HEADLINE TESTS
+==============================================================================
+
+  S1 FRAC% KURO vs ENTRY (all quantities incl. damaged)
+    A: 5/34 = 14.7%   B: 368/1312 = 28.0%   marginal diff = -13.3 pts
+    stratified null-centre = -20.3 pts -> WITHIN-BAND EXCESS = +6.9 pts
+    p(stratified, centred) = 0.1653    p(raw) = 0.1201
+
+  S2 DIV10-strict KURO vs ENTRY (incl. damaged)
+    A: 12/31 = 38.7%   B: 165/351 = 47.0%   marginal diff = -8.3 pts
+    stratified null-centre = +1.0 pts -> WITHIN-BAND EXCESS = -9.3 pts
+    p(stratified, centred) = 0.3336    p(raw) = 0.4565
+
+  S3 FRAC% KIRO vs ENTRY (incl. damaged)  [UNDERPOWERED N<20]
+    A: 4/10 = 40.0%   B: 368/1312 = 28.0%   marginal diff = +12.0 pts
+    stratified null-centre = +9.2 pts -> WITHIN-BAND EXCESS = +2.7 pts
+    p(stratified, centred) = 1.0000    p(raw) = 0.4858
+
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+Across 1015 undamaged quantities (of 1386 harvested; 1442 admin records):
+
+(a) KU-RO TOTALS (N=27) vs plain entries.  Two nulls, two answers:
+    * vs the UNIFORM decade null (10%): totals ARE round-heavy -- 45% of
+      fraction-free totals >=10 end in 0 (DIV10-ff, N=20), like the entry
+      layer (51%).
+    * vs SIZE-MATCHED ENTRIES (permutation): NO extra roundness at the
+      total line.  DIV10-strict 9/24 = 38% vs 47%, within-band excess
+      -7 pts, p=0.516; DIV5 excess -2 pts, p=1.000; trailing-zero excess
+      -0.08, p=0.718; last-digit TVD p=0.545; same-tablet sensitivity excess
+      +7 pts, p=0.541.  ALL NULL.
+    => KU-RO figures carry exactly the roundness of the entry layer they
+       sum (R397/R459 closure propagates it arithmetically); there is NO
+       evidence scribes engineered or rounded the totals themselves.
+    Fractionality: marginally lower than entries (15% vs 28%) but that
+    is pure magnitude composition -- within bands the excess is +6 pts
+    (p=0.279): totals inherit the precision of what they sum.
+
+(b) KI-RO DEFICITS: on-line KI-RO quantities are FEW (N=8 undamaged:
+    UNDERPOWERED -- tendencies, not findings).  Observed: 400  197  37  8  1+f  f  f  f
+    -> 4/8 carry fraction signs (entries: 28%; within-band excess +7
+    pts, p=0.390), incl. sub-unit arrears like HT123+124a's bare 3/4-type
+    rows; HT37's per-name deficit amounts are 11/15/17 (0/3 round-10).
+    Only 400 (HT15) is a round ten.  The tendency points to EXACT ARREARS
+    (counted/measured shortfalls), NOT round assessed quotas -- but at N=8
+    this cannot be pressed.  HT88/HT94b/HT117a-type bare-KI-RO lists are
+    unit head-counts (1 each): deficits of PEOPLE, no roundness signal.
+
+(c) COMMODITY (NEW permutation pricing of the R499 descriptives; entries
+    only): GRA grain is the round pole -- DIV10-strict excess +21 pts over
+    other tagged entries at matched magnitude (p=0.0141, the strongest cell;
+    suggestive -- it does NOT clear the ~0.002 multiple-comparison bar).
+    VIR personnel is the ragged-integer pole: DIV10 excess -26 pts
+    (p=0.035, N=18: underpowered) with 0% fractions -- real head-counts.
+    NI figs lean fraction-prone (excess +11 pts, p=0.022); livestock
+    fraction-averse (excess -15 pts, p=0.027).  None survives Bonferroni;
+    the cross-commodity GRADIENT matches R499's unit-convention story.
+    SITE: after magnitude banding, NO site shows a significant roundness or
+    fractionality excess (Part 4; all centred p>0.05) -- KH's high raw
+    fraction rate is its CYP-heavy small-quantity commodity mix; MA's zero
+    fraction rate (N=23) is a non-significant tendency.  One shared
+    notation discipline across sites: sites differ in WHAT is booked, not
+    in how numbers are rounded.
+
+(d) FRACTIONALITY by context (share of quantities with >=1 fraction sign,
+    undamaged): entries 28%, KU-RO totals 15%, KI-RO 4/8, KIRO-SECT
+    0/26, PO-TO-KU-RO 0/1.  The apparent KU-RO deficit is magnitude
+    composition (see (a)); fraction-bearing decays with integer size in
+    EVERY context (Part 6) -- big amounts are booked coarse, small amounts
+    fine, regardless of the operator above them.
+
+(e) DIGITS: first digit low-biased everywhere (R475 replicated; KURO-vs-
+    ENTRY first-digit TVD p=0.31).  LAST digit (NEW): entries pile on 0/5
+    -- 51% end in 0 and 9% in 5 vs 10% uniform (chi2=467, df=9) --
+    and KU-RO totals show the SAME pile-up (45% end-0, 15% end-5,
+    chi2=31 at N=20), indistinguishable from size-matched entries
+    (A5: TVD p=0.54).  The 0/5 habit is CORPUS-WIDE, not operator-bound.
+
+HEADLINE.  The round-number preference R475 found is a property of the
+PLAIN-ENTRY layer, and it propagates ARITHMETICALLY into the totals: at
+matched magnitude, KU-RO totals are neither rounder nor more ragged than
+entries (all centred p>=0.28), and the few KI-RO deficits lean ragged/
+fractional (exact arrears).  Linear A thus does NOT show the Near-Eastern
+assessed-quota signature at the OPERATOR level (round totals / round
+deficits); if assessment-style rounding happened anywhere, it happened at
+the ENTRY/allocation level (where x10 excess is real, R475, and is
+commodity-graded: grain coarse, aromatics fine, head-counts exact).  This
+is consistent with the tablets recording REAL transactions and genuine
+sums, not notional book-keeping targets.  All claims descriptive/
+administrative; small cells flagged; nulls reported as nulls.
+
+==============================================================================
+END OF R526 RESULTS
+==============================================================================
