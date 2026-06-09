@@ -1,0 +1,441 @@
+==============================================================================
+R532 -- GRAMMATICAL-NUMBER AGREEMENT TEST
+       (do word FORMS covary with the numeral they govern?)
+==============================================================================
+
+  The isolating-leaning typology (R463) PREDICTS: no inflectional
+  number agreement.  R532 is the direct test of that prediction.
+  NEW: no prior round conditioned form variation on numeral VALUE
+  (R510 used followed-by-numeral only as a binary slot feature;
+  R478 fixed the entry template; R511/R513/R514 tested adjunct
+  denotations per commodity).  FIREWALL: morphology-CLASS claims only;
+  no phonetic readings, no affiliation.
+
+Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json
+  records: 1721    permutations/test: 4000    seed: 532
+
+==============================================================================
+0.  NUMERAL-ENCODING INVENTORY  (how integers & fractions are tokenized)
+------------------------------------------------------------------------------
+  distinct numeral tokens : 183   occurrences: 1713
+  consecutive numeral-token pairs (multi-token runs): 148
+  top 25 numeral tokens (repr : count):
+                '1' : 310
+                '2' : 158
+              '¹⁄₂' : 120
+                '3' : 101
+                '5' : 81
+                '4' : 78
+               '10' : 70
+                '6' : 59
+              '¹⁄₄' : 56
+               '20' : 40
+                '7' : 30
+            '≈ ¹⁄₆' : 28
+              '³⁄₄' : 27
+             '¹⁄₁₆' : 26
+                '8' : 25
+              '¹⁄₃' : 24
+              '¹⁄₅' : 22
+               '30' : 21
+               '15' : 18
+               '12' : 16
+               '40' : 15
+              '100' : 12
+              '¹⁄₈' : 11
+               '13' : 11
+               '17' : 10
+  pure ASCII-integer tokens        : 1297
+  fraction-bearing tokens          : 321 (of which mixed int+frac: 0)
+  UNVALUED tokens (Aegean glyph, no decoded value): 412 -> excluded from classing
+  R464 guard kept these letter+digit sign-ids OUT of the numerals (top 10):
+             SA-RA2 : 20
+            *411-VS : 15
+               *22F : 14
+     A-TA-I-*301-WA-JA : 11
+            *401+RU : 9
+          KU-PA3-NU : 8
+         QA2+[?]+PU : 8
+               *21M : 8
+              I-RA2 : 8
+               *23M : 7
+  => integers are single ASCII tokens; fractions ride either fused
+     int+vulgar tokens or separate adjacent tokens (handled as RUNS).
+
+==============================================================================
+A.  ENTRY DATASET  (sub-entry = word stretch + following numeral run)
+------------------------------------------------------------------------------
+  content lines scanned          : 3310
+  numeral runs found             : 1565
+  runs CLASSED (1/2/3+/FRAC)     : 1473   (dropped unvalued/damaged: 92)
+  ADJ  pairs (word immediately before run, syllabic) : 354
+  HEAD pairs (sub-entry-initial word, syllabic)      : 473
+  ADJUNCT scope commodity tokens (clean base[+adj])  : 368
+  TOTAL/SA-RA2 lines excluded from batteries (runs)  : 60  (KU-RO/KI-RO kept as POSITIVE CONTROL: 45 pairs)
+  continuation runs with no preceding word           : 177
+  sub-entries where ADJ token == HEAD token (1-word stretch): 350
+   ADJ class marginals: 1=118 (33%)  2=30 (8%)  3+=154 (44%)  FRAC=52 (15%)
+  HEAD class marginals: 1=129 (27%)  2=35 (7%)  3+=232 (49%)  FRAC=77 (16%)
+
+  NOTE: word tokens carrying the damage siglum NEVER enter the
+  universe (a broken final sign would corrupt form identity); the
+  numeral class uses the WHOLE run (fused or multi-token fractions).
+
+==============================================================================
+B.  FORM-VARIATION TEST  (paradigm-family form x numeral-class)
+------------------------------------------------------------------------------
+  Family variant x class {1,2,3+,FRAC} contingency; permutation p
+  (class labels shuffled within family, 4000 perms = Monte-Carlo
+  Fisher-style exact); Cramer's V; BH q within each battery.
+  ED-1 families are restricted to MORPHOLOGY-PLAUSIBLE alternations
+  (full ED-1 for >=3-unit words; 2-unit words only final-unit
+  substitution or bare-prefix-vs-suffixed) because unrestricted ED-1
+  over the dense 2-unit lexicon is a chance-collision hairball --
+  measured per scope below.  Number agreement, if real, is word-EDGE
+  morphology, which the restricted graph covers.
+
+  ADJ universe: 279 word types / 354 classed occurrences; hapax types 232 (83%)
+    unrestricted-ED1 sanity: largest component 137/279 types (9 comps) -> hairball regime, hence
+    the morphology-plausible restriction above.
+  --- battery ADJ/STEM:  candidate families=22  tested (>=10 classed occ, >=2 variants, >=2 classes)=0
+      skipped: <10 occ=22
+      (nothing testable)
+
+  --- battery ADJ/ED1:  candidate families=45  tested (>=10 classed occ, >=2 variants, >=2 classes)=4
+      skipped: <10 occ=41
+      family                       n tab var    chi2      V   p_perm     q_BH  flags
+      SA-RU ~ed1                  13  13   6   12.61  0.696   0.3397   0.7858  SMALL-N;sparse-cells
+      DI-NA-U ~ed1                10  10   5   13.33  0.667   0.5469   0.7858  SMALL-N;sparse-cells
+      DA-RE ~ed1                  10  10   4    8.17  0.522   0.6838   0.7858  SMALL-N;sparse-cells
+      MA-DI ~ed1                  12  11   7    9.40  0.626   0.7858   0.7858  SMALL-N;sparse-cells
+
+      per-family tables (p<0.10, else the 2 best):
+      [ADJ/ED1] SA-RU ~ed1  n=13  p=0.3397  q=0.7858  V=0.696  flags=SMALL-N;sparse-cells
+      variant                    1     2    3+  FRAC   tot
+      SA-DI                      0     0     1     0     1
+      SA-MA                      0     0     3     0     3
+      SA-MA-RO                   1     0     0     0     1
+      SA-MA-TI                   0     0     1     0     1
+      SA-RO                      0     0     1     1     2
+      SA-RU                      1     0     4     0     5
+
+      [ADJ/ED1] DI-NA-U ~ed1  n=10  p=0.5469  q=0.7858  V=0.667  flags=SMALL-N;sparse-cells
+      variant                    1     2    3+  FRAC   tot
+      DI-KI                      0     1     0     0     1
+      DI-KI-SE                   2     0     0     0     2
+      DI-NA                      0     1     1     0     2
+      DI-NA-RO                   0     1     0     0     1
+      DI-NA-U                    1     0     2     1     4
+
+
+  HEAD universe: 364 word types / 473 classed occurrences; hapax types 304 (84%)
+    unrestricted-ED1 sanity: largest component 212/364 types (10 comps) -> hairball regime, hence
+    the morphology-plausible restriction above.
+  --- battery HEAD/STEM:  candidate families=45  tested (>=10 classed occ, >=2 variants, >=2 classes)=1
+      skipped: <10 occ=44
+      family                       n tab var    chi2      V   p_perm     q_BH  flags
+      KU-PA3-*                    10   8   3   10.36  0.720   0.2009   0.2009  SMALL-N;sparse-cells
+
+      per-family tables (p<0.10, else the 2 best):
+      [HEAD/STEM] KU-PA3-*  n=10  p=0.2009  q=0.2009  V=0.720  flags=SMALL-N;sparse-cells
+      variant                    1     2    3+  FRAC   tot
+      KU-PA3                     0     1     0     0     1
+      KU-PA3-NU                  6     0     2     0     8
+      KU-PA3-PA3                 1     0     0     0     1
+
+  --- battery HEAD/ED1:  candidate families=51  tested (>=10 classed occ, >=2 variants, >=2 classes)=8
+      skipped: <10 occ=43
+      family                       n tab var    chi2      V   p_perm     q_BH  flags
+      KU-PA3-NU ~ed1              22  18  12   55.52  0.917   0.0607   0.4212  sparse-cells
+      KA-PA ~ed1                  13  13  10   35.39  0.953   0.1270   0.4212  SMALL-N;sparse-cells
+      SA-RU ~ed1                  21  19  11   26.17  0.789   0.1580   0.4212  sparse-cells
+      TA-NA-TI ~ed1               15  12  12   37.50  0.913   0.2734   0.5355  SMALL-N;sparse-cells
+      DI-NA-U ~ed1                11  11   5   14.76  0.669   0.3347   0.5355  SMALL-N;sparse-cells
+      DA-RE ~ed1                  13  13   5   11.92  0.553   0.5129   0.6621  SMALL-N;sparse-cells
+      MA-DI ~ed1                  15  14   9   16.25  0.736   0.5794   0.6621  SMALL-N;sparse-cells
+      A-DU ~ed1                   30  28  22   40.98  0.826   0.7083   0.7083  sparse-cells;hairball
+
+      per-family tables (p<0.10, else the 2 best):
+      [HEAD/ED1] KU-PA3-NU ~ed1  n=22  p=0.0607  q=0.4212  V=0.917  flags=sparse-cells
+      variant                    1     2    3+  FRAC   tot
+      KU-DA                      1     0     0     0     1
+      KU-PA                      2     0     1     0     3
+      KU-PA-JA                   0     0     1     0     1
+      KU-PA-RI                   0     0     1     0     1
+      KU-PA-ZU                   0     0     0     1     1
+      KU-PA3                     0     1     0     0     1
+      KU-PA3-NU                  6     0     2     0     8
+      KU-PA3-PA3                 1     0     0     0     1
+      KU-PI                      1     0     0     0     1
+      KU-RA                      0     0     2     0     2
+      KU-RA-MU                   1     0     0     0     1
+      TU-PA-RI                   1     0     0     0     1
+
+
+  OMNIBUS (the powered test): single families rarely reach n>=10, so
+  the per-family battery alone is weak.  The omnibus pools EVERY
+  family with >=4 classed occurrences, >=2 variants, >=2 classes:
+  statistic = sum of family chi2, null = within-family class
+  shuffles.  A diffuse agreement system (many paradigms, each weakly
+  attested) would light this up even with no single-family hit.
+  Each omnibus carries its own TWO controls:
+    SURR  = same occurrences re-paired with the NEAREST OTHER run's
+            class on the same tablet (numeral-DISTANT surrogate);
+            agreement must vanish here, a tablet/genre confound
+            survives here;
+    DEDUP = unique (variant, tablet, class) occurrences only;
+            within-tablet repetition (pseudo-replication) dies here.
+    ADJ/STEM  : families(n>=4)=4  occ=25  sum-chi2=15.6  p_own=0.2599  p_SURR=0.8598  p_DEDUP=0.2322
+    ADJ/ED1   : families(n>=4)=19  occ=128  sum-chi2=149.6  p_own=0.7131  p_SURR=0.4986  p_DEDUP=0.7361
+    HEAD/STEM : families(n>=4)=10  occ=56  sum-chi2=47.9  p_own=0.0170  p_SURR=0.1825  p_DEDUP=0.0177
+      top contributors (sub-threshold n>=4 tier, raw p):
+        TA-NA-*                    n=  5  chi2=  5.00  V=1.000  p=0.1995
+        KU-PA3-*                   n= 10  chi2= 10.36  V=0.720  p=0.2024
+        A-DU-*                     n=  6  chi2=  6.00  V=1.000  p=0.3257
+        SA-MA-*                    n=  5  chi2=  5.00  V=1.000  p=0.4051
+        KU-PA-*                    n=  6  chi2=  8.67  V=0.850  p=0.4964
+        QA-QA-*                    n=  4  chi2=  4.00  V=1.000  p=0.5044
+        DI-NA-*                    n=  8  chi2=  5.80  V=0.602  p=0.5716
+        KA-PA-*                    n=  4  chi2=  0.44  V=0.333  p=1.0000
+    HEAD/ED1  : families(n>=4)=23  occ=218  sum-chi2=358.8  p_own=0.0415  p_SURR=0.0187  p_DEDUP=0.0510
+      top contributors (sub-threshold n>=4 tier, raw p):
+        KU-PA3-NU ~ed1             n= 22  chi2= 55.52  V=0.917  p=0.0575
+        KA-PA ~ed1                 n= 13  chi2= 35.39  V=0.953  p=0.1232
+        SA-RU ~ed1                 n= 21  chi2= 26.17  V=0.789  p=0.1627
+        TA-NA-TI ~ed1              n= 15  chi2= 37.50  V=0.913  p=0.2809
+        DI-NA-U ~ed1               n= 11  chi2= 14.76  V=0.669  p=0.3347
+        QE-KA ~ed1                 n=  6  chi2=  9.00  V=0.866  p=0.3347
+        TE-TU ~ed1                 n=  7  chi2= 11.08  V=0.726  p=0.4449
+        QA-QA-RU ~ed1              n=  4  chi2=  4.00  V=1.000  p=0.5061
+
+------------------------------------------------------------------------------
+POSITIVE CONTROLS (machinery checks, OUTSIDE the batteries)
+
+  CONTROL-1 (logogram identity x class): GRA / VIR / CYP bare-base
+  entry tokens (as attested bare).  DIFFERENT forms denoting
+  DIFFERENT things covary with the numeral class for DENOTATIONAL
+  reasons (grain in bulk, aromatics in fractions, R511/R449).
+  The machinery must detect this -- it is the in-corpus model of the
+  lexeme-level counting-convention signature:
+     n=68  chi2=30.66  V=0.672  perm p=0.0002
+      logogram       1     2    3+  FRAC
+      CYP            1     2     5    21
+      GRA            7     0    27     5
+     => PASS: the battery machinery detects real form<->class
+        covariation at modest n when it exists.  The null on
+        the word-form families is therefore informative.
+
+  CONTROL-2 (chancery pair, value grain): KU-RO vs KI-RO (total vs
+  deficit, R397) -- expected DIRECTION: totals exceed deficits.
+     class-grain: n=43  chi2=0.74  V=0.131  perm p=0.6838  (both words live in 3+: class grain is blind
+      to a magnitude split BY DESIGN -- sg/du/pl agreement would
+      instead shift mass between {1} and {2,3+}, which it sees)
+      KI-RO          0     0     6     2
+      KU-RO          1     0    29     5
+      median value KI-RO: 8  (n=8)
+      median value KU-RO: 78  (n=35)
+     value-grain (mean-rank diff, one-sided per the R397 direction): p=0.0447
+     => totals sit above deficits, as booked
+
+==============================================================================
+C.  LOGOGRAM-LEVEL CHECK  (does a commodity sign take an extra sign
+    when the quantity is 2+?)
+------------------------------------------------------------------------------
+  KNOWN CONFOUND (R511/R513/R514): '+'-adjuncts are base-specific
+  SUB-TYPERS whose lot sizes differ (OLE bulk vs trace; CYP+D small/
+  CYP+E larger; VIR+KA gang-totals).  A per-base adjunct~class link
+  therefore re-detects the SCALE/sub-type axis, NOT agreement.  A
+  genuine NUMBER MARKER must be the SAME sign behaving the SAME way
+  ACROSS bases -- tested second.
+
+  C1. per-base form (bare vs +adjunct) x class  [BH across bases]:
+      base      n forms    chi2      V   p_perm     q_BH
+      CYP      53     4   21.56  0.368   0.0380   0.1768
+      OLE     105    10   38.21  0.348   0.0707   0.1768
+      VIN      39     2    3.99  0.320   0.2662   0.4436
+      GRA      77     6    6.88  0.211   0.7473   0.9341
+      VIR      12     3    1.53  0.357   1.0000   1.0000
+
+  C2. cross-base consistency: adjunct signs attested on >=2 bases --
+      a real plural/dual marker must mark 2+ the SAME way everywhere.
+      Stratified (within-base) permutation; classes {1} vs {2,3+}
+      (FRAC excluded: sub-unit measures are neither).
+      sign '+B': bases={'GRA': 2, 'HIDE': 2}  plural-rate with sign=4/4 vs without=57/68  two-sided p=1.0000
+      sign '+E': bases={'OLE': 4, 'CYP': 10, 'GRA': 1}  plural-rate with sign=9/10 vs without=122/145  two-sided p=0.9358
+      sign '+KA': bases={'VIR': 3, 'VIN': 1}  plural-rate with sign=4/4 vs without=32/35  two-sided p=1.0000
+      sign '+KU': bases={'TELA': 1, 'GRA': 7, 'CAPm': 1}  plural-rate with sign=7/8 vs without=50/61  two-sided p=0.9368
+      sign '+RA': bases={'OLE': 1, 'VIN': 2}  plural-rate with sign=3/3 vs without=82/95  two-sided p=1.0000
+
+==============================================================================
+D.  KNOWN PLURAL CANDIDATES AS FORM-CLASSES  (no phonetics, no
+    affiliation: final-vowel alternation classes + reduplication)
+------------------------------------------------------------------------------
+  D1[ADJ]. final-VOWEL alternation clusters (same prefix, same final-sign
+      consonant-residue, different vowel): 10 clusters
+        KA-[KV]: -I:KA-KI(n=1), -U:KA-KU(n=1)
+        KU-[PV]: -A:KU-PA(n=1), -I:KU-PI(n=1)
+        MA-[RV]: -E:MA-RE(n=1), -U:MA-RU(n=1)
+        MA-[ZV]: -A:MA-ZA(n=1), -U:MA-ZU(n=1)
+        RU-[NV]: -A:RU-NA(n=1), -I:RU-NI(n=1)
+        SA-[RV]: -O:SA-RO(n=2), -U:SA-RU(n=5)
+        SI-[RV]: -A:SI-RA(n=1), -U:SI-RU(n=1)
+        SI-DA-[RV]: -E:SI-DA-RE(n=2), -O:SI-DA-RO(n=1)
+        TA-NA-[TV]: -E:TA-NA-TE(n=1), -I:TA-NA-TI(n=4)
+        TE-[KV]: -E:TE-KE(n=1), -I:TE-KI(n=2)
+      per-VOWEL aggregate (stratified within cluster; classes
+      {1} vs {2,3+}; FRAC excluded): is the V-final variant
+      enriched under plural?
+        -A: insufficient data (strata=4, occ=8) -- UNTESTABLE
+        -E: insufficient data (strata=3, occ=7) -- UNTESTABLE
+        -I: strata=5 occ=11  plural-rate V-final=2/6 vs other=4/5  two-sided p=0.3354
+        -O: insufficient data (strata=1, occ=6) -- UNTESTABLE
+        -U: strata=5 occ=14  plural-rate V-final=6/9 vs other=3/5  two-sided p=1.0000
+
+  D1[HEAD]. final-VOWEL alternation clusters (same prefix, same final-sign
+      consonant-residue, different vowel): 19 clusters
+      per-VOWEL aggregate (stratified within cluster; classes
+      {1} vs {2,3+}; FRAC excluded): is the V-final variant
+      enriched under plural?
+        -A: strata=9 occ=24  plural-rate V-final=6/11 vs other=7/13  two-sided p=0.4739
+        -E: strata=6 occ=17  plural-rate V-final=4/6 vs other=8/11  two-sided p=1.0000
+        -I: strata=9 occ=21  plural-rate V-final=5/10 vs other=7/11  two-sided p=0.7448
+        -O: strata=2 occ=10  plural-rate V-final=2/3 vs other=5/7  two-sided p=1.0000
+        -U: strata=9 occ=28  plural-rate V-final=11/17 vs other=7/11  two-sided p=0.7493
+
+  D1b. per-final-SIGN marker consistency (the agreement-specific
+      test): does any final sign side with the SAME class across
+      DIFFERENT stem families?  (stratified within family; a real
+      number suffix scores here, lexeme-confound partitions cancel)
+      [ADJ|plural{2,3+} vs {1}] suffix -(zero): strata=9 occ=28  target-rate U-final=9/13 vs other=8/15  two-sided p=0.6653
+      [ADJ|plural{2,3+} vs {1}] suffix -RO: strata=2 occ=11  target-rate U-final=1/2 vs other=8/9  two-sided p=0.6643
+      [ADJ|FRAC vs counted] suffix -(zero): strata=12 occ=38  target-rate U-final=4/19 vs other=4/19  two-sided p=0.7978
+      [ADJ|FRAC vs counted] suffix -RO: strata=3 occ=15  target-rate U-final=1/3 vs other=1/12  two-sided p=0.8858
+      [ADJ|FRAC vs counted] suffix -TI: strata=3 occ=13  target-rate U-final=3/6 vs other=1/7  two-sided p=0.7768
+      [HEAD|plural{2,3+} vs {1}] suffix -(zero): strata=22 occ=73  target-rate U-final=26/34 vs other=22/39  two-sided p=0.4639
+      [HEAD|plural{2,3+} vs {1}] suffix -JA: strata=3 occ=10  target-rate U-final=3/3 vs other=4/7  two-sided p=0.5854
+      [HEAD|plural{2,3+} vs {1}] suffix -RO: strata=4 occ=16  target-rate U-final=2/4 vs other=11/12  two-sided p=0.3464
+      [HEAD|plural{2,3+} vs {1}] suffix -TE: strata=4 occ=12  target-rate U-final=3/4 vs other=5/8  two-sided p=0.8288
+      [HEAD|plural{2,3+} vs {1}] suffix -TI: strata=4 occ=12  target-rate U-final=2/5 vs other=6/7  two-sided p=0.5194
+      [HEAD|FRAC vs counted] suffix -(zero): strata=26 occ=91  target-rate U-final=7/43 vs other=6/48  two-sided p=0.9083
+      [HEAD|FRAC vs counted] suffix -JA: strata=3 occ=12  target-rate U-final=1/4 vs other=1/8  two-sided p=1.0000
+      [HEAD|FRAC vs counted] suffix -RA: strata=5 occ=11  target-rate U-final=2/5 vs other=1/6  two-sided p=0.8278
+      [HEAD|FRAC vs counted] suffix -RO: strata=6 occ=22  target-rate U-final=1/6 vs other=2/16  two-sided p=1.0000
+      [HEAD|FRAC vs counted] suffix -TE: strata=4 occ=14  target-rate U-final=0/4 vs other=2/10  two-sided p=1.0000
+      [HEAD|FRAC vs counted] suffix -TI: strata=5 occ=17  target-rate U-final=3/8 vs other=1/9  two-sided p=0.8098
+      [HEAD|FRAC vs counted] suffix -U: strata=2 occ=10  target-rate U-final=1/6 vs other=0/4  two-sided p=1.0000
+
+  D2. R510 suffix-alternant families (-TE/-TI/-RE/-SI) with classed
+      occurrences (the known alternants, conditioned for the first
+      time on numeral VALUE):
+      [ADJ] stem DA-KU-SE-NE-*: DA-KU-SE-NE(n=2), DA-KU-SE-NE-TI(n=1)   classed-occ=3
+      [ADJ] stem SA-MA-*: SA-MA(n=3), SA-MA-RO(n=1), SA-MA-TI(n=1)   classed-occ=5
+      [ADJ] stem TA-NA-*: TA-NA-TE(n=1), TA-NA-TI(n=4)   classed-occ=5
+      [HEAD] stem A-TA-NA-*: A-TA-NA(n=1), A-TA-NA-TE(n=1)   classed-occ=2
+      [HEAD] stem DA-KU-SE-NE-*: DA-KU-SE-NE(n=2), DA-KU-SE-NE-TI(n=1)   classed-occ=3
+      [HEAD] stem DU-RI-*: DU-RI(n=1), DU-RI-TE(n=1)   classed-occ=2
+      [HEAD] stem JA-KU-*: JA-KU(n=1), JA-KU-TI(n=1)   classed-occ=2
+      [HEAD] stem MA-TE-*: MA-TE-RE(n=1), MA-TE-TI(n=1)   classed-occ=2
+      [HEAD] stem SA-MA-*: SA-MA(n=3), SA-MA-RO(n=1), SA-MA-TI(n=1)   classed-occ=5
+      [HEAD] stem TA-NA-*: TA-NA-TE(n=1), TA-NA-TI(n=4)   classed-occ=5
+      (All such families are far below the n>=10 bar; they enter the
+      omnibus and the D1b consistency aggregates, where -TE/-TI show
+      NO class binding.)
+
+  D3. REDUPLICATION form-class (word with doubled adjacent unit vs
+      attested de-reduplicated form, both in the same universe):
+      [ADJ] QA-QA-RU vs QA-RU: {(1, '3+'): 1, (1, '2'): 1, (0, '3+'): 1}
+          n=3 <10 -- descriptive only (SMALL-N)
+      [HEAD] KU-PA3-PA3 vs KU-PA3: {(1, '1'): 1, (0, '2'): 1}
+          n=2 <10 -- descriptive only (SMALL-N)
+      [HEAD] QA-QA-RU vs QA-RU: {(1, '3+'): 2, (1, '2'): 1, (0, '3+'): 1}
+          n=4 <10 -- descriptive only (SMALL-N)
+
+==============================================================================
+E.  NEGATIVE CONTROL  (numeral-ADJACENT vs numeral-DISTANT pairing)
+------------------------------------------------------------------------------
+  Each ADJ occurrence is RE-PAIRED with the class of the NEAREST
+  OTHER classed run on the SAME tablet (distant surrogate).  Real
+  agreement must hold for the OWN numeral and vanish on the
+  surrogate; a family significant on BOTH is a tablet-level
+  confound (site/genre), not agreement.
+
+  ADJ/STEM: no tested families to control
+  ADJ/ED1: per-family own-numeral vs distant-surrogate:
+      family                     n_own   p_own  V_own n_sur   p_sur  V_sur   verdict
+      SA-RU ~ed1                    13  0.3397  0.696    13  0.2197  0.743   -
+      DI-NA-U ~ed1                  10  0.5469  0.667     9      --     --   -
+      DA-RE ~ed1                    10  0.6838  0.522    10  0.3139  0.645   -
+      MA-DI ~ed1                    12  0.7858  0.626    12  0.5196  0.732   -
+
+  HEAD/STEM: per-family own-numeral vs distant-surrogate:
+      family                     n_own   p_own  V_own n_sur   p_sur  V_sur   verdict
+      KU-PA3-*                      10  0.2009  0.720    10  0.5401  0.486   -
+
+  HEAD/ED1: per-family own-numeral vs distant-surrogate:
+      family                     n_own   p_own  V_own n_sur   p_sur  V_sur   verdict
+      KU-PA3-NU ~ed1                22  0.0607  0.917    22  0.0957  0.845   -
+      KA-PA ~ed1                    13  0.1270  0.953    13  0.3779  0.878   -
+      SA-RU ~ed1                    21  0.1580  0.789    21  0.0800  0.832   -
+      TA-NA-TI ~ed1                 15  0.2734  0.913    15  1.0000  0.856   -
+      DI-NA-U ~ed1                  11  0.3347  0.669     9      --     --   -
+      DA-RE ~ed1                    13  0.5129  0.553    13  0.2172  0.661   -
+      MA-DI ~ed1                    15  0.5794  0.736    14  0.2552  0.804   -
+      A-DU ~ed1                     30  0.7083  0.826    28  0.4671  0.886   -
+
+==============================================================================
+F.  POWER NOTES + BOTTOM LINE
+------------------------------------------------------------------------------
+  families tested across batteries : 13 (median n=13, max n=30)
+  families with raw perm p<0.05    : 0
+  families surviving BH q<0.05     : 0
+  Per-family power: at n=10-20 and df 3-9 only NEAR-DETERMINISTIC
+  agreement (V >~ 0.6) is detectable per family; the OMNIBUS (pooling
+  every >=4-occ family) is the powered test for DIFFUSE weak
+  agreement across the lexicon, and CONTROL-1 (logogram identity,
+  p=0.0002 at n=68) shows the machinery detects real form<->class
+  covariation at exactly this corpus scale when it exists.
+  Caveat: occurrences repeat within tablets (pseudo-replication);
+  dedup re-runs are reported for any q<0.10 family.
+
+  VERDICT is printed in the run summary below.
+
+==============================================================================
+G.  VERDICT
+------------------------------------------------------------------------------
+  per-family BH q<0.05 hits (form x numeral-class, all batteries): 0
+  omnibus (diffuse) per battery, with controls:
+    ADJ/STEM   p_own=0.2599 p_SURR=0.8598 p_DEDUP=0.2322 -> NULL
+    ADJ/ED1    p_own=0.7131 p_SURR=0.4986 p_DEDUP=0.7361 -> NULL
+    HEAD/STEM  p_own=0.0170 p_SURR=0.1825 p_DEDUP=0.0177 -> PARTITION-SIGNAL (pending marker-consistency check)
+    HEAD/ED1   p_own=0.0415 p_SURR=0.0187 p_DEDUP=0.0510 -> TABLET-CONFOUND (significant on distant numerals too -- not adjacency-conditioned, so NOT agreement)
+  logogram level: best per-base q=0.1768 (CYP) -- and any per-base link is the known R511
+     scale/sub-type axis, NOT agreement; cross-base marker test: min two-sided p=0.9358 -- no consistent 2+ marker
+  marker-consistency tests (D1 vowel + D1b suffix aggregates --
+  a real number morpheme must side with the SAME class across
+  families; lexeme-confound partitions cancel here):
+     tests=24  raw p<0.05: 0  BH q<0.05: 0
+     best: D1-vowel[ADJ] -I  p=0.3354  (strata=5, occ=11)
+  NOTE on the PARTITION-SIGNAL battery(ies) (HEAD/STEM): no individually
+     significant family stands behind it (top contributor raw
+     p>=0.20), it is uncorrected across 4 omnibus tests
+     (Bonferroni ~4x), and -- decisively -- it carries NO marker
+     consistency: no final sign sides with the same numeral class
+     across families.  That is the signature of LEXEME-LEVEL
+     COUNTING CONVENTIONS (similar-shaped but DISTINCT words
+     denoting differently-counted things: personnel counted by 1,
+     commodities in bulk or fractions), NOT of a number morpheme.
+  => CLEAN NULL (after controls): no word-form family shows
+     numeral-class agreement after BH; no omnibus signal both
+     survives its controls AND shows marker consistency; no
+     base-independent logogram number-marker exists.
+     The isolating-leaning typology (R463) PASSES its falsifiable
+     number-agreement prediction: Linear A entry words behave as
+     INVARIANT forms with the quantity carried wholly by the
+     numeral -- as in an isolating/uninflected administrative
+     code, unlike a LinB-style dual/plural-marking system.
+     (Subject to the power limits in Section F: rare paradigms
+     below ~10 numeral-governed attestations remain untestable.)
+
+==============================================================================
+END OF R532 REPORT
+==============================================================================
