@@ -1,0 +1,640 @@
+==============================================================================
+R541 -- FRACTION GEOGRAPHY: pan-Cretan metrology or an HT house system?
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed=541; rate permutations=10000; rarefaction/deal sims=2000.
+
+QUESTION.  R524: the SYLLABARY is pan-Cretan (0/59 signs site-restricted
+beyond sampling).  R529/R533: the OPERATOR CHANCERY (KU-RO/KI-RO/
+PO-TO-KU-RO/SA-RA2) is a Hagia Triada house system.  Which side does
+METROLOGY fall on?  The fraction signs (klasmatograms) have never been
+mapped geographically (R451 mapped commodity, R468/R507/R521 values and
+system structure, R526 coarse rate bins; R524 excluded fractions).
+
+FIREWALL: metrological-practice / distributional claims only; Younger
+letters are DISPLAY labels (R451); editor decimals external; only J=1/2
+(pinned), F=1/8 (firm), E=1/4 + L2=3/20 (weak) carry corpus support
+(R468/R507/R521).  R464 guard in force (see header of this script).
+
+==============================================================================
+0.  HARVEST AUDIT
+==============================================================================
+
+  fraction GLYPH tokens (words stream, whole-token klasmatograms): 414
+    component signs (multi-sign tokens split additively, R451):    481
+    distinct signs attested:                                       18
+    damaged tokens (carry U+1076B):                                101
+    tokens on records without aligned transliteration:             0
+    tw/words length-mismatch records (tokens kept, tw=None):       none
+  MIXED tokens (fraction codepoint embedded among other glyphs):   4
+    (R521's inventory counted their fraction components too -- its 418-
+     token basis = these 414 pure + 4 mixed.  All 4 are editor SIGN-
+     SEQUENCE readings, i.e. NON-metrological uses of fraction-block
+     codepoints; this round keeps them OUT of the metrological matrix
+     and lists them verbatim in §1.3.)
+  transliteration-side fraction-spelled tokens (R524-style):       410
+
+  RANGE NOTE (encoding): the round brief named U+10740-U+1074F, but the
+  attested klasmatogram inventory runs to U+10755 (R521): DD=U+10753
+  (6 sign tokens) and JE=U+10755 (31) lie ABOVE U+1074F and would be
+  silently lost under the narrow range.  This round uses the R521/R526
+  block U+10740..U+1075F throughout.
+
+  Zakros gate: ALL Zakros fraction tokens (22) sit on the 44 support-
+  mistagged ZA tablet-series records ('Stone vessel'; R529).  Under the
+  established gate A, Zakros contributes ZERO fraction tokens to any
+  admin population; gate B (corrected) restores all of them.  admin
+  fraction tokens: gate A=378, gate B=400 (of 414 corpus-wide).
+
+==============================================================================
+1.  (a) INVENTORY -- the fraction repertoire by site and support
+==============================================================================
+
+1.1  SIGN x SITE matrix (component-level counts; damage-stripped glyphs;
+     Younger letters = display only; 'value' = corpus-security note)
+
+  sign value          K  docs    HT    KH    PH    ZA    PE    TY    KN  ARKH    GO   KEA    PK   PYR   SAM
+  ---------------------------------------------------------------------------------------------------------
+  J    1/2 PINNED   136    88    77    35     5    10     4     3     .     1     .     .     .     1     .
+  E    1/4 weak      76    56    38    18    12     4     2     1     .     .     1     .     .     .     .
+  D    ed.1/5        42    21    24     6     .     6     .     2     .     3     .     1     .     .     .
+  B    ed.1/3        41    28    12    18     .     6     2     .     .     .     .     2     1     .     .
+  K    ed.1/16       34    25    17    14     1     .     .     .     1     .     .     .     .     .     1
+  JE   ed.3/4        31    24    25     4     1     1     .     .     .     .     .     .     .     .     .
+  L2   3/20 weak     30    26     8    18     1     3     .     .     .     .     .     .     .     .     .
+  F    1/8 firm      19    16    14     .     1     1     1     .     .     .     2     .     .     .     .
+  A    ed.~1/6       18    10    12     6     .     .     .     .     .     .     .     .     .     .     .
+  H    ed.~1/6       16    12    15     .     1     .     .     .     .     .     .     .     .     .     .
+  L    (none)        10     6     .     1     7     1     .     .     1     .     .     .     .     .     .
+  W    (none)         6     5     .     6     .     .     .     .     .     .     .     .     .     .     .
+  DD   (none)         6     3     3     .     3     .     .     .     .     .     .     .     .     .     .
+  L4   (none)         4     4     2     2     .     .     .     .     .     .     .     .     .     .     .
+  X    ed.3/10        4     3     3     1     .     .     .     .     .     .     .     .     .     .     .
+  Y    ed.~1/4        4     2     .     .     4     .     .     .     .     .     .     .     .     .     .
+  L3   (none)         2     1     .     .     .     .     .     .     2     .     .     .     .     .     .
+  L6   (none)         2     2     .     2     .     .     .     .     .     .     .     .     .     .     .
+  ALL               481   178   250   131    36    32     9     6     4     4     3     3     1     1     1
+
+  Reading: rows = the 18 attested klasmatogram signs; columns = the 13
+  fraction-bearing sites (KEA=Kea and SAM=Samothrace are OFF-CRETE --
+  the fraction notation travels with the script overseas).
+  Signs UNATTESTED at HT: L(K=10), W(K=6), Y(K=4), L3(K=2), L6(K=2) -- the rare tail is NOT HT-centric;
+  see §2.3/§2.5 for whether any absence/concentration beats sampling.
+
+1.2  FRACTION TOKENS by (site, support)
+
+  HT              Tablet                        216
+  KH              Tablet                        109
+  ZA              Stone vessel                   22  <- MISTAGGED ZA tablet series (R529); treated as tablets (gate B)
+  PH              Tablet                         17
+  PE              Tablet                          8
+  TY              Tablet                          6
+  PH              Lames (short thin tablet)       5
+  HT              Nodule                          4
+  HT              Graffito                        4
+  KN              Tablet                          4
+  ARKH            Tablet                          4
+  GO              Tablet                          3
+  HT              Roundel                         2
+  KEA             Roundel                         2
+  HT              Stone object                    1
+  KH              Nodule                          1
+  PE              Stone object                    1
+  PH              Label                           1
+  PH              Roundel                         1
+  PK              Clay vessel                     1
+  PYR             Lames (short thin tablet)       1
+  SAM             Nodule                          1
+
+  Non-admin supports carrying fractions (outside both gates): Phaistos
+  'Lames' lamellae, Pyrgos 'Lames', HT graffito/stone object, Petras
+  stone object, Palaikastro clay vessel, Samothrace nodule (SAM-prefix
+  fails the established id gate; kept out of rate tests, in inventory).
+
+1.3  ENCODING CROSS-CHECK (glyph stream vs transliteration, aligned positions)
+
+  tw spelling class at the 414 glyph-fraction positions:
+    decimal/fraction notation         328
+    glyph echo                         71
+    weight-label 'double mina'          8
+    query '?'                           4
+    klasma letter label                 3
+
+  TRUE MISMATCHES -- fraction-block codepoints in NON-metrological use
+  (glyph mixes a klasmatogram codepoint with other signs; the editor
+  reads a sign sequence, not a number).  All 4, verbatim:
+    HTWa1025     HT    Nodule                 frac-cp=J   + U+10655   tw='*905-*301'
+    HTWa1026     HT    Nodule                 frac-cp=E   + U+10655   tw='E-*301'
+    MAZb15       MA    Clay vessel            frac-cp=K   + U+106A5   tw='*405-VS-*906'
+    LACHZa1      LAR   Stone vessel           frac-cp=JE  + U+10608   tw='SE-JE'
+  NOTE: MAZb15 means Malia's ONLY fraction-block codepoint in the whole
+  corpus is a sign-sequence reading on a clay vessel -- Malia has zero
+  metrological fraction tokens (see §3).  R521's singles J=122/E=57/
+  K=27/JE=28 each included one of these non-metrological components;
+  the matrix above (J=136 single+compound, ...) excludes them.
+  REVERSE (tw fraction-spelled, glyph NOT a klasmatogram): 8 --
+    tw='≈' x8  (standalone approximation marker, not a fraction sign)
+  'double mina' (x8) and '?' (x4) at fraction-glyph positions are the
+  R521 weight-label / query readings of DOUBLED signs, not new values.
+
+==============================================================================
+2.  (b) REPERTOIRE GEOGRAPHY -- R524's sampling nulls on the fraction signs
+==============================================================================
+
+2.0  PER-SITE SAMPLE SIZE (the confound, stated FIRST -- R524 discipline)
+
+  site            frac-tok  comp-sign  share   distinct  frac-docs  tier
+  ------------------------------------------------------------------------
+  HT                   227        250   52.0%        13         84  MAJOR
+  KH                   110        131   27.2%        13         51  MAJOR
+  PH                    24         36    7.5%        10         16  MAJOR
+  ZA                    22         32    6.7%         8         10  MAJOR
+  PE                     9          9    1.9%         4          4  minor
+  TY                     6          6    1.2%         3          1  minor
+  KN                     4          4    0.8%         3          3  minor
+  ARKH                   4          4    0.8%         2          3  minor
+  GO                     3          3    0.6%         2          2  tiny
+  KEA                    2          3    0.6%         2          1  tiny
+  PK                     1          1    0.2%         1          1  tiny
+  PYR                    1          1    0.2%         1          1  tiny
+  SAM                    1          1    0.2%         1          1  tiny
+  ------------------------------------------------------------------------
+  TOTAL                414        481  100.0%        18        178
+
+  HT carries 52.0% of fraction sign tokens (vs 53.6% of syllabogram
+  tokens, R524): the fraction corpus is LESS HT-dominated than the
+  syllabary, because Khania books fractions heavily (R499/R526).  Under
+  blind sampling a K-token sign is all-HT with prob ~0.52^K.
+
+2.1  CORE-SIGN PRESENCE at the major sites (core = signs covering 90%
+     of component tokens; '!' = absence unlikely under sampling,
+     hypergeometric P(0)<0.05 -- R524 §2 mirror)
+
+  core signs (10, 92.1% of tokens): J E D B K JE L2 F A H
+
+  HT              comp= 250  core seen 10/10   absent: (none)
+  KH              comp= 131  core seen  8/10   absent: F!, H!
+  PH              comp=  36  core seen  7/10   absent: D!, B!, A
+  ZA              comp=  32  core seen  7/10   absent: K, A, H
+
+  UNLIKE the syllabary core (R524 §2: mostly sampling-expected gaps),
+  several core-sign absences here BEAT sampling: F=1/8 and H at Khania,
+  D and B at Phaistos ('!' above; F and H at KH also survive BH-FDR in
+  §2.4).  The spine head {J=1/2, E=1/4} is present at every major site;
+  the deeper rungs/tail have real per-site gaps -- a regionally TEXTURED
+  shared inventory, not the syllabary's near-uniform one.
+
+2.2  RAREFACTION (expected distinct signs at each site's token depth;
+     2000 draws without replacement from the corpus component bag)
+
+  site            comp-tok   observed expected(sd)        z
+  ------------------------------------------------------------
+  HT                   250         13     17.4(0.7)    -6.08
+  KH                   131         13     15.8(1.2)    -2.46
+  PH                    36         10     11.4(1.4)    -0.98
+  ZA                    32          8     10.9(1.4)    -1.98
+  PE                     9          4      5.8(1.1)    -1.57
+  TY                     6          3      4.4(0.9)    -1.54
+  KN                     4          3      3.3(0.7)    -0.40
+  ARKH                   4          2      3.3(0.7)    -1.87
+  GO                     3          2      2.6(0.5)    -1.12
+  KEA                    3          2      2.6(0.5)    -1.19
+
+  |z|<2 => repertoire size fully explained by sample depth.  PH and ZA
+  sit in band; HT and KH sit BELOW band -- each of the two big archives
+  lacks signs the other side holds (HT lacks L,W,Y,L3,L6; KH lacks
+  F,H,DD,L3,Y).  CAVEAT: rare signs cluster within documents and sites
+  (W's 6 tokens = 5 KH docs; L3's 2 = one KN doc), so token-exchangeable
+  bands are too tight/high and negative z is overstated.  The direction
+  is still informative: repertoire breadth is POLYCENTRIC -- HT is NOT
+  the home of the full inventory, the opposite of an HT-centric system.
+
+2.3  APPARENT SITE-RESTRICTED SIGNS vs the SAMPLING NULL (binomial f^K,
+     R524 §4 mirror; f = site share of component tokens; call requires
+     f^K < 0.01.  Doc-level f^K added as a clustering guard: fraction
+     tokens cluster on documents, so K independent-token trials OVERSTATE
+     the evidence; f_doc = site share of fraction-bearing docs, K_doc =
+     docs bearing the sign.)
+
+  Single-site signs: 4 of 18.
+
+  sign  only-site        K   P(all@site)  K_doc  P_doc      verdict
+  --------------------------------------------------------------------------
+  W     KH               6    0.000408     5   0.00193   BEYOND-SAMPLING (doc-level holds)
+  Y     PH               4    3.14e-05     2   0.00808   BEYOND-SAMPLING (doc-level holds)
+  L3    KN               2    6.92e-05     1    0.0169   BEYOND-SAMPLING (token) / SINGLE DOC: no doc-level evidence
+  L6    KH               2      0.0742     2    0.0821   sampling-expected (NOT a signal)
+
+  Manual context for beyond-sampling signs (R524 §6 mirror):
+    W    KH12         Tablet                 tw=['𐝍\U0001076b', '𐝍\U0001076b']
+    W    KH21         Tablet                 tw=['𐝍']
+    W    KH60         Tablet                 tw=['𐝍']
+    W    KH61         Tablet                 tw=['𐝍']
+    W    KH77         Tablet                 tw=['𐝍']
+    Y    PH26         Tablet                 tw=['𐝃𐝏𐝏𐝏\U0001076b']
+    Y    PH9a         Tablet                 tw=['≈ ¹⁄₄']
+    L3   KN28b        Tablet                 tw=['𐝊\U0001076b', '𐝊\U0001076b']
+
+2.4  SIGN ENRICHMENT / DEPLETION per major site (hypergeometric vs the
+     corpus bag, signs with K>=10; BH-FDR q<0.05 across all cells --
+     usage-frequency skew on a shared inventory, NOT absence elsewhere)
+
+  HT              (comp= 250)  5/11 cells significant after BH-FDR
+     ENRICHED H    obs=15  exp=   8.3 fold=1.80  q=0.0065
+     DEPLETED L    obs=0   exp=   5.2 fold=0.00  q=0.0065
+     ENRICHED JE   obs=25  exp=  16.1 fold=1.55  q=0.0108
+     DEPLETED B    obs=12  exp=  21.3 fold=0.56  q=0.0186
+     DEPLETED L2   obs=8   exp=  15.6 fold=0.51  q=0.0247
+  KH              (comp= 131)  3/11 cells significant after BH-FDR
+     ENRICHED L2   obs=18  exp=   8.2 fold=2.20  q=0.0033
+     DEPLETED F    obs=0   exp=   5.2 fold=0.00  q=0.0186
+     DEPLETED H    obs=0   exp=   4.4 fold=0.00  q=0.0371
+  PH              (comp=  36)  2/11 cells significant after BH-FDR
+     ENRICHED L    obs=7   exp=   0.7 fold=9.35  q=3.3e-05
+     ENRICHED E    obs=12  exp=   5.7 fold=2.11  q=0.0336
+  ZA              (comp=  32)  0/11 cells significant after BH-FDR
+
+2.5  PER-SIGN GEOGRAPHY VERDICTS
+
+  sign  value       K  sites  top-site(share)   verdict
+  --------------------------------------------------------------------------
+  J     1/2 PINNED 136      8  HT(77/136)        PAN-CRETAN (shared, 8 sites)
+  E     1/4 weak   76      7  HT(38/76)         PAN-CRETAN (shared, 7 sites)
+  D     ed.1/5     42      6  HT(24/42)         PAN-CRETAN (shared, 6 sites)
+  B     ed.1/3     41      6  KH(18/41)         PAN-CRETAN (shared, 6 sites)
+  K     ed.1/16    34      5  HT(17/34)         PAN-CRETAN (shared, 5 sites)
+  JE    ed.3/4     31      4  HT(25/31)         PAN-CRETAN (shared, 4 sites)
+  L2    3/20 weak  30      4  KH(18/30)         PAN-CRETAN (shared, 4 sites)
+  F     1/8 firm   19      5  HT(14/19)         PAN-CRETAN (shared, 5 sites)
+  A     ed.~1/6    18      2  HT(12/18)         PAN-CRETAN (shared, 2 sites)
+  H     ed.~1/6    16      2  HT(15/16)         PAN-CRETAN (shared, 2 sites)
+  L     (none)     10      4  PH(7/10)          PAN-CRETAN (shared, 4 sites)
+  W     (none)      6      1  KH(6/6)           SITE-RESTRICTED beyond sampling
+  DD    (none)      6      2  HT(3/6)           PAN-CRETAN (shared, 2 sites)
+  L4    (none)      4      2  HT(2/4)           PAN-CRETAN (shared, 2 sites)
+  X     ed.3/10     4      2  HT(3/4)           PAN-CRETAN (shared, 2 sites)
+  Y     ed.~1/4     4      1  PH(4/4)           SITE-RESTRICTED beyond sampling
+  L3    (none)      2      1  KN(2/2)           SITE-RESTRICTED beyond sampling
+  L6    (none)      2      1  KH(2/2)           single-site, sampling-expected: UNDERPOWERED
+
+  => 14/18 signs multi-site; 1 single-site sampling-expected;
+     3 beyond-sampling site-restricted (see clustering guard above).
+
+  HT-absence check (multi-site signs with zero HT tokens): 
+    L    K=10   hypergeom P(absent at HT under sampling)=0.001  <- unlikely
+    W    K=6    hypergeom P(absent at HT under sampling)=0.012  <- unlikely
+    Y    K=4    hypergeom P(absent at HT under sampling)=0.052  (sampling-plausible)
+    L3   K=2    hypergeom P(absent at HT under sampling)=0.230  (sampling-plausible)
+    L6   K=2    hypergeom P(absent at HT under sampling)=0.230  (sampling-plausible)
+
+2.6  REPERTOIRE EXPECTED FROM LEDGER VOLUME (sampling expectation given
+     each site's quantity-bearing line count; admin gate B; draw the
+     site's N lines from the corpus line pool 2000x -- unstratified and
+     class-stratified (R526's composition lesson: control WHAT is booked)
+
+  site            qlines  obs-distinct   exp(sd) unstrat   exp(sd) class-strat
+  ----------------------------------------------------------------------------
+  HT                 954         13         17.5(0.6) z=-7.51     17.4(0.7) z=-6.65
+  KH                 223         13         13.4(1.4) z=-0.28     14.1(1.2) z=-0.87
+  ZA                 136          8         11.7(1.5) z=-2.40     11.1(1.5) z=-2.03
+  PH                  51         10          7.6(1.6) z=+1.47      6.7(1.7) z=+1.99
+  ARKH                35          2          6.1(1.7) z=-2.48      5.8(1.6) z=-2.39
+  MA                  31          0          5.6(1.6) z=-3.48      3.9(1.5) z=-2.60
+  TY                  31          3          5.7(1.6) z=-1.67      6.0(1.6) z=-1.92
+  PK                  20          0          4.2(1.6) z=-2.62      4.1(1.5) z=-2.64
+  KN                  13          3          3.0(1.4) z=+0.00      2.6(1.4) z=+0.27
+  PE                  13          4          3.1(1.4) z=+0.64      2.4(1.3) z=+1.19
+  GO                   5          2          1.4(1.0) z=+0.63      1.0(0.9) z=+1.07
+  KEA                  2          2          0.6(0.7) z=+1.97      0.5(0.7) z=+2.12
+
+  Negative z = the site shows FEWER distinct fraction signs than its
+  ledger volume predicts; class stratification corrects for count-
+  commodity ledgers (head-counts take no fractions, R451/R431).
+  Reading: HT's deficit repeats §2.2 (the tail lives elsewhere); the
+  MA/PK/ARKH/TY deficits are RATE-driven (few or zero fraction lines,
+  see §3), not narrow per-line repertoires; KH/PH/ZA/KN/PE/GO sit in
+  band once composition is controlled.  Same clustering caveat as §2.2.
+
+==============================================================================
+3.  (c) RATE GEOGRAPHY -- fraction-bearing share of quantity lines per site
+==============================================================================
+
+  Unit = quantity-bearing LINE (>=1 integer token or bare fraction) on an
+  admin gate-B record.  Stratification: (commodity class x magnitude band
+  of the line's largest integer; band '0' = bare-fraction lines, which
+  are fraction-bearing BY CONSTRUCTION and so contribute nothing to the
+  stratified statistic).  R526's cautionary tale (KH's raw 50% was
+  composition) is the reason for the stratification.  MAIN sample =
+  undamaged lines; sensitivities below.  10000 permutations.
+
+3.0  DESCRIPTIVE TABLE (all lines incl. damaged)
+
+  site            qlines  frac-lines  raw%   bare-frac  count-cls%  gateA-qlines
+  ----------------------------------------------------------------------------
+  HT                 954       222    23.3%      120       5.6%        954
+  KH                 223       110    49.3%       99       5.8%        223
+  ZA                 136        22    16.2%       10       8.8%          0
+  PH                  51        19    37.3%       14      29.4%         51
+  ARKH                35         4    11.4%        2       0.0%         35
+  MA                  31         0     0.0%        0      35.5%         31
+  TY                  31         6    19.4%        0       3.2%         31
+  PK                  20         0     0.0%        0       0.0%         20
+  KN                  13         4    30.8%        4       7.7%         13
+  PE                  13         8    61.5%        4      15.4%         13
+  GO                   5         3    60.0%        2      20.0%          5
+  KEA                  2         2   100.0%        2       0.0%          2
+  ----------------------------------------------------------------------------
+  TOTAL             1514       400    26.4%
+
+3.1  STRATIFIED PERMUTATION TEST per site (undamaged main sample; site
+     vs rest; strata = class x band; excess = obs - stratified
+     expectation, in lines and rate points; centred two-sided p)
+
+  site               N   obs   raw%   exp(strat)  excess(pts)     p     flags
+  ----------------------------------------------------------------------------
+  HT               757   182   24.0%   183.7(4.0)      -0.2    0.7125  
+  KH               113    57   50.4%    58.5(2.2)      -1.4    0.5075  
+  ZA                97    18   18.6%    17.6(2.6)      +0.4    1.0000  
+  PH                34    11   32.4%     9.7(1.2)      +3.9    0.3848  
+  ARKH              21     3   14.3%     4.2(1.5)      -5.7    0.5338  
+  MA                23     0    0.0%     1.7(1.2)      -7.3    0.2373  
+  TY                22     6   27.3%     2.3(1.3)     +16.6    0.0128  
+  PK                19     0    0.0%     2.1(1.3)     -11.0    0.1413  UNDERPOWERED N<20
+  KN                 4   -- pooled into TINY below --
+  PE                12     8   66.7%     5.0(0.9)     +24.7    0.0099  UNDERPOWERED N<20
+  GO                 3   -- pooled into TINY below --
+  KEA                2   -- pooled into TINY below --
+  TINY(pooled)       9     3   33.3%     3.3(0.5)      -3.1    1.0000  UNDERPOWERED (pooled: KN,GO,KEA)
+
+  ZERO-CELL MA: P(frac-lines <= 0 | stratified null) = 0.1619  (expected 1.7)
+  ZERO-CELL PK: P(frac-lines <= 0 | stratified null) = 0.1005  (expected 2.1)
+
+  GUARDS.  (i) Multiple comparisons: ~9 sites tested; a Bonferroni-
+  style strong-claim bar is ~p<0.005, so the TY/PE excesses (p~0.01)
+  are SUGGESTIVE only.  (ii) Doc clustering: lines within a document
+  are not independent.  Fraction lines per site sit on this many docs:
+    HT 182 lines/65 docs;  KH 57 lines/27 docs;  ZA 18 lines/8 docs;  PH 11 lines/8 docs;  ARKH 3 lines/3 docs;  TY 6 lines/1 docs;  PE 8 lines/3 docs;  GO 1 lines/1 docs;  KEA 2 lines/1 docs
+  TY's whole excess rides on ONE tablet (TY3a) and PE's on two (PE1,
+  PE2) -- read both as single-archive habits, not site-level rates.
+  Malia: note that MA's only fraction-block codepoint corpus-wide is
+  the NON-metrological MAZb15 sign-sequence (§1.3).
+
+3.2  SENSITIVITIES (same test, key sites; excess pts | centred p)
+
+  band-only strata (undmg):  HT +0.2|0.7413  KH -0.7|0.8500  ZA -1.2|0.7441  PH -0.5|1.0000  ARKH -2.6|0.7643  MA -11.0|0.0912  TY +17.1|0.0170  PK -12.7|0.1560  PE +24.6|0.0105
+  damaged-inclusive:         HT +0.5|0.3129  KH -2.5|0.0792  ZA -0.8|0.7613  PH +5.0|0.0765  ARKH -7.2|0.2079  MA -6.4|0.2379  TY +8.9|0.1025  PK -11.5|0.1372  PE +23.8|0.0080
+  ENTRY-only (no operator):  HT -0.2|0.7976  KH -1.4|0.5126  ZA +0.4|1.0000  PH +4.1|0.3779  ARKH -5.9|0.5404  MA -7.3|0.2402  TY +17.2|0.0150  PK -10.8|0.1295  PE +24.5|0.0137
+  gate A (ZA drops out):     HT -0.3|0.5496  KH -1.0|0.6451  ZA: --  PH +4.1|0.3544  ARKH -5.4|0.5371  MA -6.5|0.3712  TY +16.2|0.0157  PK -10.7|0.1395  PE +26.0|0.0075
+
+  (4000 perms in sensitivities; main table 10000.)
+
+==============================================================================
+4.  (d) SYSTEM ATTESTATION -- the binary spine {1/2,1/4,1/8} and compounds
+==============================================================================
+
+  R521: the corpus-secure SYSTEM is the binary-halving spine J=1/2 ->
+  E=1/4 -> F=1/8 plus the /20 refinement L2=3/20, joined additively
+  (three priced ligatures).  'System in use' at a site = spine signs
+  CO-OCCUR within one document (the halving series deployed together),
+  or a priced additive ligature is attested.  'Sign known, system
+  unattested' = spine signs appear only in isolation.
+
+4.1  SPINE CO-USE per site (document = corpus record/side, as in prior
+     rounds), with a token-deal null: 2000 reps; per rep the corpus bag
+     of 481 component tokens is redealt to the 178 fraction-bearing docs
+     at their real sizes; cell = docs with >=2 DISTINCT spine signs.
+
+  site            fdocs  spine>=1  PAIR(>=2)  triple   exp-pair(sd)    p(two-sided)
+  ------------------------------------------------------------------------------
+  HT                 84       67        16       5       20.7(2.8)       0.1469
+  KH                 51       31         6       0       10.1(2.1)       0.0780
+  PH                 16       11         0       0        2.7(1.4)       0.0720
+  ZA                 10        9         2       0        2.4(0.9)       1.0000
+  PE                  4        4         1       1        0.7(0.5)       1.0000
+  TY                  1        1         1       0        0.6(0.5)       1.0000
+  KN                  3        0         0       0        0.1(0.3)       1.0000
+  ARKH                3        1         0       0        0.1(0.3)       1.0000
+  GO                  2        2         1       0        0.1(0.3)       0.2369
+  KEA                 1        0         0       0        0.3(0.4)       1.0000
+  PK                  1        0         0       0        0.0(0.0)       1.0000
+  PYR                 1        1         0       0        0.0(0.0)       1.0000
+  SAM                 1        0         0       0        0.0(0.0)       1.0000
+
+  NULL-BIAS CAVEAT: the deal null breaks within-document sign REPETITION
+  (real ledgers repeat J=1/2 row after row), which inflates expected
+  distinct-sign mixing -- expected pair counts are biased HIGH and every
+  observed deficit (HT 16 vs 20.7, KH 6 vs 10.1, PH 0 vs 2.7) is an
+  UPPER bound on surprise; none is significant anyway (all p>=0.07).
+  The POSITIVE result needs no null: spine co-use is OBSERVED at six
+  sites, and Phaistos' 0/16 is the only major-site absence (suggestive
+  at best; PH's fraction docs are small -- Lames/labels/roundels).
+
+  Non-HT documents with spine CO-USE (verbatim):
+    GO2r         GO     Tablet                   signs={E,F}
+    KH13         KH     Tablet                   signs={B,E,J,L2}
+    KH15         KH     Tablet                   signs={E,J}
+    KH20         KH     Tablet                   signs={B,E,J}
+    KH58         KH     Tablet                   signs={E,J}
+    KH8          KH     Tablet                   signs={E,J}
+    KH9          KH     Tablet                   signs={B,E,J,K,L2,X}
+    PE2          PE     Tablet                   signs={B,E,F,J}
+    TY3a         TY     Tablet                   signs={D,E,J}
+    ZA11a        ZA     Stone vessel             signs={E,J,L,L2}
+    ZA8          ZA     Stone vessel             signs={B,D,E,J}
+
+4.2  LIGATURES / COMPOUND FRACTIONS by site
+
+  site            multi-tok  doubling  hetero  PRICED
+  --------------------------------------------------------
+  HT                    21         6       8       7
+  KH                    19         0      18       1
+  PH                    10         7       3       0
+  ZA                    10         6       4       0
+  KEA                    1         1       0       0
+
+  PRICED additive ligatures (R521's whole additive evidence base) by site:
+    3/8 (=1/4+1/8)     HT x5
+    5/8 (=1/2+1/8)     HT x1
+    13/20 (=1/2+3/20)  HT x1  KH x1
+
+  Repeated compounds (n>=2) and their geography:
+    D+D            n=8  doubling  HT x5  ZA x3
+    E+F            n=5  PRICED    HT x5  single-site: f^K=0.0379 (docs=5, doc-level 0.0234)
+    K+L2           n=5  hetero    KH x5  single-site: f^K=0.0015 (docs=3, doc-level 0.0235)  <- BEYOND-SAMPLING
+    B+J            n=4  hetero    KH x3  HT x1
+    B+B            n=4  doubling  ZA x3  KEA x1
+    E+L2           n=3  hetero    KH x2  HT x1
+    L2+JE          n=3  hetero    KH x2  ZA x1
+    E+E            n=3  doubling  PH x3  single-site: f^K=0.000419 (docs=3, doc-level 0.000726)  <- BEYOND-SAMPLING
+    J+L2           n=2  PRICED    HT x1  KH x1
+    J+J            n=2  doubling  PH x2  single-site: f^K=0.0056 (docs=2, doc-level 0.00808)  <- BEYOND-SAMPLING
+    L+L            n=2  doubling  PH x2  single-site: f^K=0.0056 (docs=2, doc-level 0.00808)  <- BEYOND-SAMPLING
+
+  COMPOUND-PRACTICE GEOGRAPHY: of 61 multi-sign tokens corpus-wide, 20 are
+  homogeneous DOUBLINGS (multiplicity notation, not fraction addition --
+  R521 §5).  PH+ZA(+KEA) hold 21 multi-sign tokens of which 14 are
+  doublings; hypergeometric two-sided p = 1.0e-04.
+  (Doc-clustering caveat: ZA8/ZA18a and the PH13 series carry several
+  each; and D+D 'double mina' is a GRA-tied weight label, so part of
+  this is commodity composition.  Read as a PRACTICE LEAN, not a wall:
+  additive heterogeneous ligatures cluster at HT+KH, doublings at PH+ZA.)
+
+4.3  PER-SITE SYSTEM-ATTESTATION TIERS
+
+  T1+ = PRICED additive ligature attested;  T1 = spine co-use within a
+  document;  T2 = fraction signs present, spine system unattested;
+  T3 = quantity lines but NO fraction signs at all.  (fdocs<5 or
+  qlines<20 => UNDERPOWERED tier call.)
+
+  site            tier  basis
+  --------------------------------------------------------------------------
+  HT              T1+   priced ligature(s); pair-docs=16/84
+  KH              T1+   priced ligature(s); pair-docs=6/51
+  PH              T2    16 fraction docs, 0 spine pairs (deal-null exp 2.7)
+  ZA              T1    spine co-use in 2/10 fraction docs
+  PE              T1    spine co-use in 1/4 fraction docs   [UNDERPOWERED]
+  TY              T1    spine co-use in 1/1 fraction docs   [UNDERPOWERED]
+  ARKH            T2    3 fraction docs, 0 spine pairs (deal-null exp 0.1)   [UNDERPOWERED]
+  KN              T2    3 fraction docs, 0 spine pairs (deal-null exp 0.1)   [UNDERPOWERED]
+  GO              T1    spine co-use in 1/2 fraction docs   [UNDERPOWERED]
+  KEA             T2    1 fraction docs, 0 spine pairs (deal-null exp 0.3)   [UNDERPOWERED]
+  PK              T2    1 fraction docs, 0 spine pairs (deal-null exp 0.0)   [UNDERPOWERED]
+  PYR             T2    1 fraction docs, 0 spine pairs (deal-null exp 0.0)   [UNDERPOWERED]
+  SAM             T2    1 fraction docs, 0 spine pairs (deal-null exp 0.0)   [UNDERPOWERED]
+  MA              T3    0 fraction signs on 31 quantity lines
+
+  => system (spine co-use / priced ligature) attested at 6 sites: HT, KH, ZA, PE, TY, GO
+
+  GRANULARITY NOTES.  (i) The FULL 3-rung triple {1/2,1/4,1/8} within
+  one document: HT (5 docs) + Petras (PE2) only.  (ii) Khania's co-use
+  is the {1/2,1/4} spine head + the /20 refinement (L2 enriched 2.2x,
+  §2.4): F=1/8 is UNATTESTED at KH beyond sampling (§2.1/§2.4) -- the
+  1/8 rung is the system's least-travelled part.  (iii) The priced-
+  ligature corpus is 8 tokens on HT(7)+KH(1); 3/8 and 5/8 are HT-only,
+  13/20 is HT+KH.  Tier calls at PE/TY/GO ride on 1-4 documents.
+
+==============================================================================
+5.  (e) METROLOGY vs CHANCERY -- are fractions separable from the operators?
+==============================================================================
+
+  Operators (R529 exact tokens, subscripts normalised): KU-RO, KI-RO,
+  PO-TO-KU-RO, SA-RA2, A-DU.  R529: KI-RO/PO-TO-KU-RO/SA-RA2 are 100%
+  HT; KU-RO has 2 non-HT docs; A-DU 3.  Question: do fraction-USING
+  documents outside HT carry operators at all?
+
+  site            frac-docs(admin-B)  w/ ANY operator  w/ KU-RO  operator-less
+  ----------------------------------------------------------------------------
+  HT                        82               22         10           60
+  KH                        51                1          0           50
+  PH                        12                0          0           12
+  ZA                        10                0          0           10
+  PE                         3                0          0            3
+  TY                         1                1          0            0
+  KN                         3                0          0            3
+  ARKH                       3                0          0            3
+  GO                         2                0          0            2
+  KEA                        1                0          0            1
+
+  (admin-B fraction docs = 168 of the 178 fraction docs corpus-wide; the
+   rest sit on non-admin supports: HT graffito/stone object, PH/PYR
+   Lames, PE stone object, PK clay vessel, SAM nodule -- §1.2.)
+
+  Non-HT fraction-using admin docs carrying an operator (verbatim):
+    KH11       KH     ops=['A-DU']  signs={A,B,K,L2}
+    TY3a       TY     ops=['A-DU']  signs={D,E,J}
+
+  Tablet-level merge (faces a/b joined): non-HT physical tablets with
+  BOTH fractions and an operator: 3
+    KH11       KH     ops=['A-DU']
+    TY3        TY     ops=['A-DU']
+    ZA15       ZA     ops=['KU-RO']
+
+  SEPARABILITY:
+    non-HT: 84/86 fraction-using admin docs carry NO operator (98%).
+    HT    : 22/82 fraction docs carry an operator (27%) -- even in the
+    chancery's own house, fractions live mostly on operator-less entry
+    lines.  Fractions WITHOUT KU-RO are the norm everywhere outside HT
+    (0 of 86 non-HT fraction docs have KU-RO on the same record; 1 on
+    the same physical tablet) => metrological practice TRAVELS
+    INDEPENDENTLY of the chancery layer.
+
+==============================================================================
+6.  (f) VERDICT
+==============================================================================
+
+  SIGN LEVEL (R524 mirror): 14/18 signs are multi-site, and the spine
+  head {J=1/2, E=1/4} is present at every major site.  But the tail is
+  MORE regionally textured than the syllabary's (0/59 restricted, R524):
+  3 signs beat the token-level f^K null (W=KH-only across 5 docs is
+  solid; Y=PH rests on 2 docs; L3=KN on ONE doc -- no doc-level
+  evidence), and core-sign absences beat sampling at KH (F=1/8, H) and
+  PH (D, B).  Rarefaction (§2.2): PH/ZA in band; HT and KH BELOW band --
+  HT itself lacks 5 of the 18 signs (L absent beyond sampling, P=0.001).
+  The texture is POLYCENTRIC, orthogonal to HT-vs-rest: no site, least
+  of all HT, owns the full inventory.
+
+  SYSTEM LEVEL: the binary spine co-occurs within single documents at
+  6 sites (HT, KH, ZA, PE, TY, GO); the full
+  3-rung triple at HT + Petras (PE2); a PRICED additive ligature (13/20
+  = 1/2+3/20) is attested at Khania (KH91) as well as HT.  Compound
+  practice has a geography (additive ligatures HT+KH; doublings lean
+  PH+ZA, hypergeom p=1.0e-04; K+L2 is KH-only at token level) -- local
+  HABITS on one system, not local systems.  Caveats: priced-ligature
+  corpus = 8 tokens; KH lacks the 1/8 rung; PE/TY/GO calls ride on 1-4
+  docs; PH (0/16 docs, deal-p=0.0720 vs a high-biased null) is the one
+  major site with signs but no observed co-use.
+
+  RATE LEVEL: raw fraction shares differ wildly (KH 50% vs HT 24%
+  of quantity lines) but after class x band stratification KH's excess
+  is -1.4 pts (p=0.5075) -- R526's composition lesson generalises to
+  the line level and to all sites with N>=20 except two suggestive
+  single-archive excesses (TY3a; PE1/PE2 -- p~0.01, under a ~0.005
+  multiple-comparison bar).
+  Malia's ZERO fractions on 23 undamaged quantity lines: stratified
+  P(<=0)=0.1619 (expected 1.7) -- compatible with composition (hide/count ledgers) + small N.
+  Palaikastro 0/19: stratified P(<=0)=0.1005 (expected 2.1) -- underpowered/composition.
+
+  CHANCERY SEPARABILITY: 98% of non-HT fraction-using admin docs have
+  no operator token at all -- the fraction system runs at full strength
+  precisely where KU-RO/KI-RO/SA-RA2 do not exist (Khania above all).
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+VERDICT: PAN-CRETAN -- metrology sides with the syllabary, not the
+chancery.  Fraction signs appear at 13 sites (two off-Crete: Kea,
+Samothrace); HT holds only 52% of sign tokens (below its 53.6% of
+syllabogram tokens, R524); the spine head {1/2, 1/4} is present at every
+major site; and the SYSTEM -- not just the signs -- is attested beyond
+HT: spine signs are co-deployed within single documents at Khania,
+Zakros, Petras (the full 1/2+1/4+1/8 triple, PE2), Gournia (1/4+1/8),
+Tylissos, and one of R521's three priced additive ligatures (13/20) sits
+on KH91.  Fractions are also everywhere DECOUPLED from the operators:
+98% of non-HT fraction-using admin docs carry no operator token, so
+metrological practice travelled with the script and the entry template,
+not with the HT chancery that merely consumed it (KI-RO/PO-TO-KU-RO/
+SA-RA2: 0 non-HT docs, R529).  The serious two-tier candidate (signs
+pan-Cretan / SYSTEM HT-bound) is therefore REJECTED in its strong form.
+BUT the geography is not the syllabary's near-uniform sharing either:
+the texture that exists is POLYCENTRIC rather than HT-centric.  HT
+itself lacks 5 of the 18 signs (L beyond sampling, P=0.001) and sits
+BELOW its rarefaction band; Khania lacks the 1/8 rung (F absent beyond
+sampling) while being 3/20-heavy (L2 2.2x) and W-exclusive (5 docs,
+beyond f^K -- the one solid restricted sign vs the syllabary's 0/59);
+Phaistos shows signs but no spine co-use (0/16 docs) and, with Zakros,
+leans on doublings where HT+KH ligate additively (p~1e-4, composition-
+caveated).  Rates: raw fraction shares (KH 50% vs HT 24%) collapse
+under class x band stratification (KH excess -1.4 pts, p=0.51 -- R526's
+composition lesson at line level); Malia's zero is composition+power
+(P(0)=0.16), TY/PE excesses are single-archive and sub-bar.  Power:
+non-HT evidence is thin everywhere (4 majors carry 93% of sign tokens;
+minor-site tiers ride on 1-4 docs) -- the pan-Cretan verdict is firm at
+sign and co-use level, UNDERPOWERED for the full additive ligature
+apparatus (8 priced tokens, HT+KH only).  Descriptive throughout; no
+phonetic or affiliation claim.
+
+==============================================================================
+END OF R541 RESULTS
+==============================================================================
