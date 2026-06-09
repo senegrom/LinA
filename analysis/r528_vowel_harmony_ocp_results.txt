@@ -1,0 +1,708 @@
+==============================================================================
+R528 -- VOWEL HARMONY + OCP (CONSONANT CO-OCCURRENCE) IN LINEAR A
+==============================================================================
+
+  Purely DESCRIPTIVE phonotactics of the transliterated syllabary stream. Two
+  families of tests: (a) do adjacent syllable VOWELS agree (identity / class
+  harmony) or disagree (dissimilation) more than chance; (b) do
+  identical/homorganic consonant ONSETS avoid adjacency (OCP) once known
+  reduplication is excluded. Three nulls throughout: NULL-1 shuffles syllable
+  ORDER within words (each word's multiset preserved); NULL-2 resamples
+  syllables from the corpus unigram distribution (word lengths preserved);
+  NULL-3 (robustness) resamples from POSITION-CLASS-specific pools
+  (initial/medial/final), because signs have strong positional preferences
+  (Sec.7) that a position-blind null can misread as adjacency structure. 2000
+  replicates per null, seed 20260609, stdlib only.
+
+  AFFILIATION FIREWALL: presence or absence of harmony/OCP below is a property
+  of the transliterated script stream and is NOT evidence for or against any
+  language family (no Anatolian / Hurrian / Semitic / Turkic-like inference is
+  made or licensed). The AB CV values are a conventional scaffold transferred
+  from Linear B (R486); every 'phonological' statement here is script-level.
+
+------------------------------------------------------------------------------
+0. RELATION TO PRIOR ROUNDS -- WHAT IS NEW
+------------------------------------------------------------------------------
+  r418 Sec.5 ran ONE vowel test: identity match on a 67-sign stream (still
+  including *NNN-bearing words) against a single corpus-pooled shuffle --
+  verdict no harmony (0.2798 vs 0.2834+-0.0095) -- and reported the raw
+  same-onset adjacency share (6.8%) with NO null. r463 measured sequence
+  constraint information-theoretically; r486 fixed the syllabogram inventory;
+  r523 explained the A-initial excess as a frequent onset; the reduplication
+  round catalogued CV1-CV1 and internal X-X words without rate-level null
+  tests.
+
+  NEW in R528:
+   (i)   full V1->V2 transition matrices, TYPES and TOKENS, per-cell nulls
+   (ii)  CLASS harmony tests ({a,o,u} vs {e,i}; height) -- never run before
+   (iii) multi-null design separating ORDER (NULL-1) from COMPOSITION
+         (NULL-2) from POSITION-MATCHED COMPOSITION (NULL-3)
+   (iv)  OCP identical-onset + same-place (and same-place-different-
+         onset) tests WITH nulls, rerun after excluding transparent
+         full reduplications
+   (v)   identical-SIGN adjacency rate vs null (redup round had no null)
+   (vi)  register (ADMIN/CULT/OTHER) and site stratification
+   (vii) positional FINAL-vs-MEDIAL test conditioned on non-initial slots
+   (viii)orthographic-leverage quantification (frequent-bigram and
+         echo-vowel-suspect shares of the same-vowel signal)
+   (ix)  sensitivity run excluding subscript-variant signs entirely
+
+------------------------------------------------------------------------------
+1. CORPUS BASIS + PARSING CHOICES
+------------------------------------------------------------------------------
+  inscriptions.json records iterated   : 1721
+  token census over transliteratedWords:
+    separator/empty                              : 3040
+    other non-syllabic (logogram/fraction/damaged): 1229
+    1-sign syllabogram (excluded)                : 1126
+    INCLUDED pure-syllabic >=2 signs             : 1074
+    numeral                                      : 977
+    *NNN-bearing (excluded)                      : 824
+    ligature-bearing (excluded)                  : 331
+
+  ANALYSIS SET: pure-syllabic words of >=2 signs, every sign in the
+  61-value AB scaffold (R486).  TOKENS=1074  TYPES=763
+  sign occurrences in set (tokens)     : 3112
+  word-length distribution (tokens)    : 2:478  3:356  4:162  5:52  6:15  7:7  8:2  9:1  16:1
+
+  EXCLUSIONS: pure logograms (GRA, VIN, OLE...), ligatures (+), *NNN sign-ids,
+  numerals, fractions, damaged tokens, and any word containing one of these (a
+  *NNN inside a word interrupts true adjacency, so the whole word is dropped
+  rather than splicing around it). 1-sign words carry no adjacency.
+  SUBSCRIPT CHOICE (headline): RA2/PA2/PA3/TA2/PU2/PI2 are read as
+  orthographic variants of their base CV value (RA2->ra etc.). AU (diphthong)
+  is excluded from the 5-vowel transition tests; TWE/NWA carry complex onsets
+  'tw'/'nw' (own place class). Sec.9 reruns the headline with
+  subscript-bearing words excluded.
+
+  vowel marginals (token signs)  : a:1289  e:418  i:734  o:134  u:532  au:5
+  onset marginals (token signs)  : r:467  k:352  t:345  s:314  d:288  n:272  m:221  p:192  j:161  q:64  z:54  w:44  nw:1
+  (independence baseline for V identity from token marginals ~ 0.2763; the proper baselines are the nulls below)
+
+------------------------------------------------------------------------------
+2. V1->V2 ADJACENT-SYLLABLE VOWEL TRANSITION MATRICES
+------------------------------------------------------------------------------
+  TYPES (each distinct word once):
+              a      e      i      o      u    rowN
+      a     257    116    167     26    113     679
+      e      49     23     50      7     30     159
+      i     178     58    101      7     54     398
+      o      18      9     12      1      7      47
+      u     105     50     65      7     48     275
+
+    row-conditional P(V2|V1), %:
+              a      e      i      o      u
+      a    37.8   17.1   24.6    3.8   16.6
+      e    30.8   14.5   31.4    4.4   18.9
+      i    44.7   14.6   25.4    1.8   13.6
+      o    38.3   19.1   25.5    2.1   14.9
+      u    38.2   18.2   23.6    2.5   17.5
+
+  TOKENS (occurrence-weighted):
+              a      e      i      o      u    rowN
+      a     358    156    204     30    156     904
+      e      66     25     59      7     36     193
+      i     231     69    121     23     74     518
+      o      18      9     13      2      8      50
+      u     126     67     76     46     51     366
+
+    row-conditional P(V2|V1), %:
+              a      e      i      o      u
+      a    39.6   17.3   22.6    3.3   17.3
+      e    34.2   13.0   30.6    3.6   18.7
+      i    44.6   13.3   23.4    4.4   14.3
+      o    36.0   18.0   26.0    4.0   16.0
+      u    34.4   18.3   20.8   12.6   13.9
+
+------------------------------------------------------------------------------
+3. HARMONY / DISSIMILATION INDICES vs THE THREE NULLS
+------------------------------------------------------------------------------
+  p_hi = empirical P(null >= observed) -- small p_hi = EXCESS agreement
+  (harmony-like). p_lo = P(null <= observed) -- small p_lo = DEFICIT
+  (dissimilation-like). Verdicts use alpha=0.01 per test; with 13 indices x 3
+  nulls x 2 weightings, isolated 0.01-level blips are expected and only
+  coherent, multiply-supported effects are claimed.
+
+  ---- TYPE-WEIGHTED (lexicon-level; headline) ----
+  [TYPES]  words=763  v-pairs=1558  c-pairs=1249  (redup-excl c-pairs=1167)
+
+  NULL-1 = within-word syllable-order shuffle (ORDER effect; each word's
+           syllable multiset preserved; length-2 words are invariant for
+           symmetric match stats, so power comes from >=3-sign words)
+  V identity match (v1==v2)          obs=0.2760  null=0.2695+-0.0067  z= +0.97  p_hi=0.1769  p_lo=0.8336  (n=1558)
+  V class match {a,o,u}|{e,i}        obs=0.5225  null=0.5154+-0.0075  z= +0.94  p_hi=0.1749  p_lo=0.8331  (n=1558)
+  V height match {i,u}|{e,o}|{a}     obs=0.3626  null=0.3530+-0.0074  z= +1.30  p_hi=0.1009  p_lo=0.9085  (n=1558)
+  V identity, words >=3 signs        obs=0.2862  null=0.2783+-0.0081  z= +0.97  p_hi=0.1769  p_lo=0.8336  (n=1279)
+  V identity, redup-words excl.      obs=0.2565  null=0.2515+-0.0070  z= +0.71  p_hi=0.2484  p_lo=0.7526  (n=1470)
+  C identical onset (OCP test)       obs=0.0729  null=0.0784+-0.0046  z= -1.19  p_hi=0.8881  p_lo=0.1124  (n=1249)
+  C same place class                 obs=0.4123  null=0.4142+-0.0076  z= -0.24  p_hi=0.6017  p_lo=0.3988  (n=1249)
+  C same place, DIFFERENT onset      obs=0.3395  null=0.3358+-0.0075  z= +0.49  p_hi=0.3133  p_lo=0.6872  (n=1249)
+  C identical, words >=3 signs       obs=0.0721  null=0.0789+-0.0057  z= -1.19  p_hi=0.8881  p_lo=0.1124  (n=1026)
+  C identical, redup-words excl.     obs=0.0506  null=0.0546+-0.0041  z= -0.99  p_hi=0.8446  p_lo=0.1559  (n=1167)
+  C same place, redup-words excl.    obs=0.4045  null=0.4018+-0.0081  z= +0.34  p_hi=0.3728  p_lo=0.6277  (n=1167)
+  C same place diff-C, redup excl.   obs=0.3539  null=0.3471+-0.0081  z= +0.84  p_hi=0.2049  p_lo=0.7956  (n=1167)
+  identical SIGN adjacency           obs=0.0205  null=0.0215+-0.0023  z= -0.47  p_hi=0.7316  p_lo=0.3773  (n=1564)
+
+  NULL-2 = corpus-unigram resample, word lengths preserved (COMPOSITION
+           effect: do words even CONTAIN like syllables at chance rate?)
+  V identity match (v1==v2)          obs=0.2760  null=0.2794+-0.0118  z= -0.29  p_hi=0.6107  p_lo=0.3938  (n=1558)
+  V class match {a,o,u}|{e,i}        obs=0.5225  null=0.5240+-0.0129  z= -0.12  p_hi=0.5537  p_lo=0.4488  (n=1558)
+  V height match {i,u}|{e,o}|{a}     obs=0.3626  null=0.3716+-0.0127  z= -0.70  p_hi=0.7586  p_lo=0.2444  (n=1558)
+  V identity, words >=3 signs        obs=0.2862  null=0.2793+-0.0132  z= +0.52  p_hi=0.2879  p_lo=0.7131  (n=1279)
+  V identity, redup-words excl.      obs=0.2565  null=0.2590+-0.0121  z= -0.21  p_hi=0.5737  p_lo=0.4268  (n=1470)
+  C identical onset (OCP test)       obs=0.0729  null=0.1047+-0.0088  z= -3.62  p_hi=1.0000  p_lo=0.0005  (n=1249)
+  C same place class                 obs=0.4123  null=0.4426+-0.0152  z= -1.99  p_hi=0.9760  p_lo=0.0245  (n=1249)
+  C same place, DIFFERENT onset      obs=0.3395  null=0.3379+-0.0148  z= +0.11  p_hi=0.4538  p_lo=0.5472  (n=1249)
+  C identical, words >=3 signs       obs=0.0721  null=0.1046+-0.0097  z= -3.36  p_hi=0.9995  p_lo=0.0010  (n=1026)
+  C identical, redup-words excl.     obs=0.0506  null=0.0781+-0.0080  z= -3.43  p_hi=0.9995  p_lo=0.0010  (n=1167)
+  C same place, redup-words excl.    obs=0.4045  null=0.4259+-0.0158  z= -1.36  p_hi=0.9070  p_lo=0.0935  (n=1167)
+  C same place diff-C, redup excl.   obs=0.3539  null=0.3478+-0.0154  z= +0.40  p_hi=0.3348  p_lo=0.6662  (n=1167)
+  identical SIGN adjacency           obs=0.0205  null=0.0267+-0.0041  z= -1.52  p_hi=0.9545  p_lo=0.0695  (n=1564)
+
+  NULL-3 = position-matched resample (initial/medial/final pools; the
+           robustness null: subtracts positional-preference artefacts)
+  V identity match (v1==v2)          obs=0.2760  null=0.2802+-0.0119  z= -0.35  p_hi=0.6397  p_lo=0.3633  (n=1558)
+  V class match {a,o,u}|{e,i}        obs=0.5225  null=0.5233+-0.0129  z= -0.06  p_hi=0.5267  p_lo=0.4783  (n=1558)
+  V height match {i,u}|{e,o}|{a}     obs=0.3626  null=0.3744+-0.0124  z= -0.95  p_hi=0.8371  p_lo=0.1639  (n=1558)
+  V identity, words >=3 signs        obs=0.2862  null=0.2825+-0.0132  z= +0.28  p_hi=0.3968  p_lo=0.6077  (n=1279)
+  V identity, redup-words excl.      obs=0.2565  null=0.2608+-0.0120  z= -0.36  p_hi=0.6437  p_lo=0.3573  (n=1470)
+  C identical onset (OCP test)       obs=0.0729  null=0.1045+-0.0085  z= -3.72  p_hi=1.0000  p_lo=0.0005  (n=1249)
+  C same place class                 obs=0.4123  null=0.4528+-0.0150  z= -2.69  p_hi=0.9925  p_lo=0.0080  (n=1249)
+  C same place, DIFFERENT onset      obs=0.3395  null=0.3483+-0.0146  z= -0.60  p_hi=0.7241  p_lo=0.2764  (n=1249)
+  C identical, words >=3 signs       obs=0.0721  null=0.1067+-0.0094  z= -3.67  p_hi=1.0000  p_lo=0.0005  (n=1026)
+  C identical, redup-words excl.     obs=0.0506  null=0.0781+-0.0079  z= -3.47  p_hi=1.0000  p_lo=0.0005  (n=1167)
+  C same place, redup-words excl.    obs=0.4045  null=0.4358+-0.0158  z= -1.99  p_hi=0.9710  p_lo=0.0295  (n=1167)
+  C same place diff-C, redup excl.   obs=0.3539  null=0.3577+-0.0152  z= -0.25  p_hi=0.6057  p_lo=0.3953  (n=1167)
+  identical SIGN adjacency           obs=0.0205  null=0.0252+-0.0040  z= -1.19  p_hi=0.8901  p_lo=0.1434  (n=1564)
+
+  per-cell deviations, TYPES:
+    per-cell z vs NULL-2 (composition) (|z|>=3 flagged *; 25 cells -- mind multiplicity):
+              a      e      i      o      u
+      a   -0.4   +2.8   +0.7   +1.3   +0.6 
+      e   -4.9*  -1.4   -0.6   +0.1   -1.2 
+      i   +1.7   +0.5   +0.4   -1.5   -1.4 
+      o   -0.5   +0.8   -0.1   -0.4   -0.4 
+      u   -0.2   +2.2   +0.0   -0.4   +0.6 
+
+    flagged cells (obs vs null mean):
+      e->a: obs=49  null=91.0  z=-4.9
+
+    per-cell z vs NULL-1 (order) (|z|>=3 flagged *; 25 cells -- mind multiplicity):
+              a      e      i      o      u
+      a   +0.4   +3.6*  -0.5   +1.6   +0.7 
+      e   -6.4*  -0.9   -1.0   +0.0   -2.0 
+      i   +0.8   +0.4   +1.6   -1.4   -0.7 
+      o   -0.9   +0.9   +0.5   -1.5   -0.1 
+      u   -0.4   +2.2   +1.2   -0.1   +0.9 
+
+    flagged cells (obs vs null mean):
+      e->a: obs=49  null=91.5  z=-6.4
+      a->e: obs=116  null=91.4  z=+3.6
+
+  ---- TOKEN-WEIGHTED (usage-level) ----
+  [TOKENS]  words=1074  v-pairs=2031  c-pairs=1647  (redup-excl c-pairs=1531)
+
+  NULL-1 = within-word syllable-order shuffle (ORDER effect; each word's
+           syllable multiset preserved; length-2 words are invariant for
+           symmetric match stats, so power comes from >=3-sign words)
+  V identity match (v1==v2)          obs=0.2742  null=0.2690+-0.0057  z= +0.92  p_hi=0.1779  p_lo=0.8316  (n=2031)
+  V class match {a,o,u}|{e,i}        obs=0.5263  null=0.5201+-0.0065  z= +0.96  p_hi=0.1774  p_lo=0.8306  (n=2031)
+  V height match {i,u}|{e,o}|{a}     obs=0.3560  null=0.3480+-0.0063  z= +1.26  p_hi=0.1054  p_lo=0.9025  (n=2031)
+  V identity, words >=3 signs        obs=0.2859  null=0.2791+-0.0074  z= +0.92  p_hi=0.1779  p_lo=0.8316  (n=1553)
+  V identity, redup-words excl.      obs=0.2514  null=0.2511+-0.0060  z= +0.06  p_hi=0.4783  p_lo=0.5232  (n=1909)
+  C identical onset (OCP test)       obs=0.0680  null=0.0726+-0.0039  z= -1.17  p_hi=0.8866  p_lo=0.1139  (n=1647)
+  C same place class                 obs=0.4068  null=0.4060+-0.0065  z= +0.12  p_hi=0.4518  p_lo=0.5487  (n=1647)
+  C same place, DIFFERENT onset      obs=0.3388  null=0.3334+-0.0063  z= +0.85  p_hi=0.2009  p_lo=0.7996  (n=1647)
+  C identical, words >=3 signs       obs=0.0711  null=0.0772+-0.0051  z= -1.20  p_hi=0.8921  p_lo=0.1084  (n=1266)
+  C identical, redup-words excl.     obs=0.0451  null=0.0490+-0.0033  z= -1.21  p_hi=0.8891  p_lo=0.1114  (n=1531)
+  C same place, redup-words excl.    obs=0.3978  null=0.3935+-0.0069  z= +0.62  p_hi=0.2709  p_lo=0.7296  (n=1531)
+  C same place diff-C, redup excl.   obs=0.3527  null=0.3444+-0.0067  z= +1.23  p_hi=0.1084  p_lo=0.8921  (n=1531)
+  identical SIGN adjacency           obs=0.0211  null=0.0213+-0.0021  z= -0.11  p_hi=0.5782  p_lo=0.5047  (n=2038)
+
+  NULL-2 = corpus-unigram resample, word lengths preserved (COMPOSITION
+           effect: do words even CONTAIN like syllables at chance rate?)
+  V identity match (v1==v2)          obs=0.2742  null=0.2776+-0.0105  z= -0.32  p_hi=0.6152  p_lo=0.3878  (n=2031)
+  V class match {a,o,u}|{e,i}        obs=0.5263  null=0.5336+-0.0116  z= -0.63  p_hi=0.7306  p_lo=0.2709  (n=2031)
+  V height match {i,u}|{e,o}|{a}     obs=0.3560  null=0.3702+-0.0107  z= -1.33  p_hi=0.9050  p_lo=0.0970  (n=2031)
+  V identity, words >=3 signs        obs=0.2859  null=0.2774+-0.0121  z= +0.70  p_hi=0.2414  p_lo=0.7606  (n=1553)
+  V identity, redup-words excl.      obs=0.2514  null=0.2568+-0.0107  z= -0.50  p_hi=0.6812  p_lo=0.3193  (n=1909)
+  C identical onset (OCP test)       obs=0.0680  null=0.1087+-0.0079  z= -5.16  p_hi=1.0000  p_lo=0.0005  (n=1647)
+  C same place class                 obs=0.4068  null=0.4464+-0.0134  z= -2.95  p_hi=0.9990  p_lo=0.0015  (n=1647)
+  C same place, DIFFERENT onset      obs=0.3388  null=0.3377+-0.0126  z= +0.09  p_hi=0.4658  p_lo=0.5352  (n=1647)
+  C identical, words >=3 signs       obs=0.0711  null=0.1089+-0.0090  z= -4.18  p_hi=1.0000  p_lo=0.0005  (n=1266)
+  C identical, redup-words excl.     obs=0.0451  null=0.0816+-0.0072  z= -5.09  p_hi=1.0000  p_lo=0.0005  (n=1531)
+  C same place, redup-words excl.    obs=0.3978  null=0.4296+-0.0138  z= -2.30  p_hi=0.9925  p_lo=0.0080  (n=1531)
+  C same place diff-C, redup excl.   obs=0.3527  null=0.3480+-0.0132  z= +0.36  p_hi=0.3588  p_lo=0.6417  (n=1531)
+  identical SIGN adjacency           obs=0.0211  null=0.0271+-0.0036  z= -1.67  p_hi=0.9615  p_lo=0.0490  (n=2038)
+
+  NULL-3 = position-matched resample (initial/medial/final pools; the
+           robustness null: subtracts positional-preference artefacts)
+  V identity match (v1==v2)          obs=0.2742  null=0.2799+-0.0103  z= -0.55  p_hi=0.7056  p_lo=0.2974  (n=2031)
+  V class match {a,o,u}|{e,i}        obs=0.5263  null=0.5319+-0.0114  z= -0.49  p_hi=0.6847  p_lo=0.3173  (n=2031)
+  V height match {i,u}|{e,o}|{a}     obs=0.3560  null=0.3716+-0.0110  z= -1.42  p_hi=0.9220  p_lo=0.0790  (n=2031)
+  V identity, words >=3 signs        obs=0.2859  null=0.2858+-0.0119  z= +0.01  p_hi=0.4993  p_lo=0.5047  (n=1553)
+  V identity, redup-words excl.      obs=0.2514  null=0.2607+-0.0105  z= -0.88  p_hi=0.8056  p_lo=0.1949  (n=1909)
+  C identical onset (OCP test)       obs=0.0680  null=0.1048+-0.0076  z= -4.84  p_hi=1.0000  p_lo=0.0005  (n=1647)
+  C same place class                 obs=0.4068  null=0.4512+-0.0130  z= -3.42  p_hi=1.0000  p_lo=0.0005  (n=1647)
+  C same place, DIFFERENT onset      obs=0.3388  null=0.3464+-0.0125  z= -0.61  p_hi=0.7231  p_lo=0.2779  (n=1647)
+  C identical, words >=3 signs       obs=0.0711  null=0.1089+-0.0087  z= -4.33  p_hi=1.0000  p_lo=0.0005  (n=1266)
+  C identical, redup-words excl.     obs=0.0451  null=0.0788+-0.0069  z= -4.91  p_hi=1.0000  p_lo=0.0005  (n=1531)
+  C same place, redup-words excl.    obs=0.3978  null=0.4342+-0.0136  z= -2.68  p_hi=0.9975  p_lo=0.0030  (n=1531)
+  C same place diff-C, redup excl.   obs=0.3527  null=0.3553+-0.0130  z= -0.20  p_hi=0.5702  p_lo=0.4308  (n=1531)
+  identical SIGN adjacency           obs=0.0211  null=0.0248+-0.0035  z= -1.05  p_hi=0.8771  p_lo=0.1609  (n=2038)
+
+  per-cell deviations, TOKENS:
+    per-cell z vs NULL-2 (composition) (|z|>=3 flagged *; 25 cells -- mind multiplicity):
+              a      e      i      o      u
+      a   +0.4   +4.1*  +0.4   -1.0   +1.0 
+      e   -4.8*  -1.8   -0.7   -1.4   -1.6 
+      i   +2.5   +0.6   +0.7   +0.5   -0.9 
+      o   -3.2*  -0.8   -1.7   -0.9   -1.8 
+      u   -1.7   +3.1*  -0.7   +8.2*  -1.1 
+
+    flagged cells (obs vs null mean):
+      u->o: obs=46  null=14.9  z=+8.2
+      e->a: obs=66  null=113.3  z=-4.8
+      a->e: obs=156  null=113.2  z=+4.1
+      o->a: obs=18  null=36.3  z=-3.2
+      u->e: obs=67  null=46.8  z=+3.1
+
+    per-cell z vs NULL-1 (order) (|z|>=3 flagged *; 25 cells -- mind multiplicity):
+              a      e      i      o      u
+      a   +1.0   +4.5*  -1.3   +1.8   +2.4 
+      e   -7.4*  -1.1   -1.6   -0.0   -2.6 
+      i   +1.5   +0.1   +2.2   +1.2   +0.1 
+      o   -1.5   +0.9   -1.9   -1.8   -5.0*
+      u   -1.4   +3.3*  +0.5   +5.2*  -1.4 
+
+    flagged cells (obs vs null mean):
+      e->a: obs=66  null=121.6  z=-7.4
+      u->o: obs=46  null=26.4  z=+5.2
+      o->u: obs=8  null=26.6  z=-5.0
+      a->e: obs=156  null=121.9  z=+4.5
+      u->e: obs=67  null=49.6  z=+3.3
+
+  sign bigrams carrying the flagged TOKEN cells (top 3 each):
+    a->e (156 pairs): RA-ME:13, DA-RE:12, JA-RE:9
+    e->a (66 pairs): RE-ZA:9, RE-TA:5, QE-RA2:4
+    o->a (18 pairs): KO-A:2, O-RA2:1, RO-NA:1
+    o->u (8 pairs): TO-KU:2, RO-SU:1, KO-RU:1
+    u->e (67 pairs): RU-TE:7, KU-RE:6, NU-TE:5
+    u->o (46 pairs): KU-RO:39, NU-RO:2, DU-KO:2
+
+  READ on the flagged cells: the deviation that replicates across weightings
+  and nulls is the e->a DEFICIT with its a->e EXCESS counterpart -- an ORDER
+  asymmetry (when a word contains both vowels, the order is a...e, not e...a),
+  which is the transition-matrix face of the strong E-final positional
+  preference shown in Sec.7, not a harmony effect (it cancels in the symmetric
+  match indices). Token-only flags (e.g. the u->o excess and its o->u deficit
+  mirror) sit in single frequent lexemes (see carriers above, e.g. KU-RO) and
+  vanish at type level -- lexical frequency, not phonotactics.
+
+  HEADLINE VERDICTS (types unless stated):
+    V identity match (v1==v2)         : NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)
+    V class match {a,o,u}|{e,i}       : NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)
+    V height match {i,u}|{e,o}|{a}    : NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)
+
+------------------------------------------------------------------------------
+4. OCP / CONSONANT CO-OCCURRENCE (details and bigram inventory)
+------------------------------------------------------------------------------
+  The OCP question: do identical (or homorganic) onsets AVOID adjacency, as in
+  Semitic roots? 'cid' rows in Sec.3 are the test; the '_nr' rows exclude
+  words with an adjacent identical SIGN (transparent full reduplication, known
+  to exist: SA-SA-RA-ME family, DI-DI-, TE-TE etc.), so the residual measures
+  C-repetition with DIFFERENT vowels (e.g. KI-KA) plus non-adjacent-sign
+  repeats. The exclusion rule is applied inside every null replicate too
+  (like-for-like conditioning).
+
+  words with adjacent identical sign (dropped by _nr filter): 32 types / 43 tokens
+  same-onset sign bigrams (tokens): 112 occ, 55 distinct; after redup-word exclusion: 69 occ, 42 distinct
+  top 15 same-onset bigrams (tokens; redup-excluded count in [ ]):
+    SA-SA       16   [0]
+    KA-KU        5   [5]
+    TI-TI        5   [0]
+    DI-DI        4   [0]
+    TE-TU        4   [4]
+    TA-TI        4   [4]
+    DI-DE        4   [4]
+    QA-QA        4   [0]
+    NI-NA        3   [3]
+    KA-KI        3   [3]
+    DA-DU        3   [3]
+    RA-RE        3   [3]
+    SE-SI        3   [3]
+    TE-TE        3   [0]
+    KI-KI        2   [0]
+
+  place-class composition of onset pairs uses the conventional grouping
+  LAB={p,m,w} COR={t,d,n,s,z,r} DOR={k,q} PAL={j} CPX={tw,nw} --
+  descriptive only (AB values are a scaffold; 'r' lumped coronal).
+
+  OCP VERDICTS (types / redup-excluded):
+    C identical onset (OCP test)      : NULL-1 NULL (within chance band); NULL-2 DEFICIT (dissimilation-like); NULL-3 DEFICIT (dissimilation-like)
+    C identical, redup-words excl.    : NULL-1 NULL (within chance band); NULL-2 DEFICIT (dissimilation-like); NULL-3 DEFICIT (dissimilation-like)
+    C same place class                : NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 DEFICIT (dissimilation-like)
+    C same place, redup-words excl.   : NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)
+    C same place, DIFFERENT onset     : NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)
+    C same place diff-C, redup excl.  : NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)
+    identical SIGN adjacency          : NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)
+
+  READ: the load-bearing OCP comparison is 'C identical, redup-words excl.'
+  against NULL-2 and -- decisively -- against the position-matched NULL-3
+  (onsets have positional preferences, Sec.7, which a position-blind null can
+  misread as avoidance). The 'same place, DIFFERENT onset' rows separate
+  identity-OCP from a Semitic-style place-OCP: if identity is in deficit while
+  different-onset same-place pairs are not, the avoidance is specific to
+  literal repetition of the same onset consonant, not to homorganic classes.
+  NULL-1 being flat means the effect (if any) lives in which syllables
+  co-occur in a word (lexicon composition), not in their linear arrangement
+  once chosen.
+
+------------------------------------------------------------------------------
+5. REGISTER STRATIFICATION (support-based, r523/r510 classifier)
+------------------------------------------------------------------------------
+  ADMIN = tablet/roundel/nodule/sealing-type supports; CULT = libation-table /
+  stone-vessel / dedicatory supports (this is where the libation-formula words
+  live); OTHER = mixed/unknown/rest. Token-weighted within stratum; each
+  stratum gets its own NULL-1/2/3 (stratum-internal pools).
+
+  register census of analysed word tokens: ADMIN:771  CULT:303
+  (under the r523 support classifier every analysed word falls in a
+   classified support category; OTHER pools MIXED/UNK/rest if any)
+
+  [REGISTER ADMIN]  words=771  v-pairs=1328  c-pairs=1106  (redup-excl c-pairs=1066)
+
+  NULL-1 = within-word syllable-order shuffle (ORDER effect; each word's
+           syllable multiset preserved; length-2 words are invariant for
+           symmetric match stats, so power comes from >=3-sign words)
+  V identity match (v1==v2)          obs=0.2470  null=0.2534+-0.0066  z= -0.98  p_hi=0.8401  p_lo=0.1744  (n=1328)
+  V class match {a,o,u}|{e,i}        obs=0.5286  null=0.5227+-0.0076  z= +0.78  p_hi=0.2264  p_lo=0.7846  (n=1328)
+  V height match {i,u}|{e,o}|{a}     obs=0.3298  null=0.3334+-0.0073  z= -0.49  p_hi=0.6892  p_lo=0.3258  (n=1328)
+  V identity, words >=3 signs        obs=0.2526  null=0.2616+-0.0092  z= -0.98  p_hi=0.8401  p_lo=0.1744  (n=954)
+  V identity, redup-words excl.      obs=0.2364  null=0.2426+-0.0067  z= -0.93  p_hi=0.8261  p_lo=0.1764  (n=1286)
+  C identical onset (OCP test)       obs=0.0615  null=0.0662+-0.0042  z= -1.13  p_hi=0.8631  p_lo=0.1374  (n=1106)
+  C same place class                 obs=0.4051  null=0.3977+-0.0073  z= +1.01  p_hi=0.1569  p_lo=0.8436  (n=1106)
+  C same place, DIFFERENT onset      obs=0.3436  null=0.3314+-0.0072  z= +1.69  p_hi=0.0425  p_lo=0.9580  (n=1106)
+  C identical, words >=3 signs       obs=0.0654  null=0.0722+-0.0059  z= -1.15  p_hi=0.8681  p_lo=0.1324  (n=795)
+  C identical, redup-words excl.     obs=0.0469  null=0.0509+-0.0036  z= -1.10  p_hi=0.8696  p_lo=0.1309  (n=1066)
+  C same place, redup-words excl.    obs=0.3987  null=0.3880+-0.0077  z= +1.40  p_hi=0.0860  p_lo=0.9145  (n=1066)
+  C same place diff-C, redup excl.   obs=0.3518  null=0.3370+-0.0076  z= +1.93  p_hi=0.0265  p_lo=0.9740  (n=1066)
+  identical SIGN adjacency           obs=0.0135  null=0.0147+-0.0021  z= -0.58  p_hi=0.7811  p_lo=0.3403  (n=1333)
+
+  NULL-2 = corpus-unigram resample, word lengths preserved (COMPOSITION
+           effect: do words even CONTAIN like syllables at chance rate?)
+  V identity match (v1==v2)          obs=0.2470  null=0.2711+-0.0127  z= -1.89  p_hi=0.9725  p_lo=0.0280  (n=1328)
+  V class match {a,o,u}|{e,i}        obs=0.5286  null=0.5436+-0.0142  z= -1.06  p_hi=0.8611  p_lo=0.1409  (n=1328)
+  V height match {i,u}|{e,o}|{a}     obs=0.3298  null=0.3712+-0.0136  z= -3.03  p_hi=0.9995  p_lo=0.0010  (n=1328)
+  V identity, words >=3 signs        obs=0.2526  null=0.2715+-0.0152  z= -1.24  p_hi=0.8971  p_lo=0.1049  (n=954)
+  V identity, redup-words excl.      obs=0.2364  null=0.2503+-0.0128  z= -1.08  p_hi=0.8606  p_lo=0.1399  (n=1286)
+  C identical onset (OCP test)       obs=0.0615  null=0.1146+-0.0094  z= -5.67  p_hi=1.0000  p_lo=0.0005  (n=1106)
+  C same place class                 obs=0.4051  null=0.4521+-0.0165  z= -2.84  p_hi=0.9990  p_lo=0.0015  (n=1106)
+  C same place, DIFFERENT onset      obs=0.3436  null=0.3375+-0.0159  z= +0.38  p_hi=0.3538  p_lo=0.6467  (n=1106)
+  C identical, words >=3 signs       obs=0.0654  null=0.1147+-0.0111  z= -4.43  p_hi=1.0000  p_lo=0.0005  (n=795)
+  C identical, redup-words excl.     obs=0.0469  null=0.0872+-0.0086  z= -4.66  p_hi=1.0000  p_lo=0.0005  (n=1066)
+  C same place, redup-words excl.    obs=0.3987  null=0.4354+-0.0171  z= -2.14  p_hi=0.9850  p_lo=0.0155  (n=1066)
+  C same place diff-C, redup excl.   obs=0.3518  null=0.3482+-0.0165  z= +0.22  p_hi=0.4183  p_lo=0.5822  (n=1066)
+  identical SIGN adjacency           obs=0.0135  null=0.0274+-0.0044  z= -3.19  p_hi=1.0000  p_lo=0.0020  (n=1333)
+
+  NULL-3 = position-matched resample (initial/medial/final pools; the
+           robustness null: subtracts positional-preference artefacts)
+  V identity match (v1==v2)          obs=0.2470  null=0.2717+-0.0127  z= -1.95  p_hi=0.9715  p_lo=0.0300  (n=1328)
+  V class match {a,o,u}|{e,i}        obs=0.5286  null=0.5391+-0.0139  z= -0.75  p_hi=0.7766  p_lo=0.2279  (n=1328)
+  V height match {i,u}|{e,o}|{a}     obs=0.3298  null=0.3722+-0.0138  z= -3.07  p_hi=0.9990  p_lo=0.0015  (n=1328)
+  V identity, words >=3 signs        obs=0.2526  null=0.2756+-0.0150  z= -1.53  p_hi=0.9410  p_lo=0.0605  (n=954)
+  V identity, redup-words excl.      obs=0.2364  null=0.2535+-0.0128  z= -1.33  p_hi=0.9090  p_lo=0.0915  (n=1286)
+  C identical onset (OCP test)       obs=0.0615  null=0.1077+-0.0091  z= -5.07  p_hi=1.0000  p_lo=0.0005  (n=1106)
+  C same place class                 obs=0.4051  null=0.4520+-0.0159  z= -2.95  p_hi=0.9970  p_lo=0.0035  (n=1106)
+  C same place, DIFFERENT onset      obs=0.3436  null=0.3443+-0.0152  z= -0.05  p_hi=0.5167  p_lo=0.4843  (n=1106)
+  C identical, words >=3 signs       obs=0.0654  null=0.1151+-0.0110  z= -4.54  p_hi=1.0000  p_lo=0.0005  (n=795)
+  C identical, redup-words excl.     obs=0.0469  null=0.0831+-0.0083  z= -4.35  p_hi=1.0000  p_lo=0.0005  (n=1066)
+  C same place, redup-words excl.    obs=0.3987  null=0.4364+-0.0164  z= -2.30  p_hi=0.9870  p_lo=0.0135  (n=1066)
+  C same place diff-C, redup excl.   obs=0.3518  null=0.3533+-0.0157  z= -0.10  p_hi=0.5437  p_lo=0.4568  (n=1066)
+  identical SIGN adjacency           obs=0.0135  null=0.0237+-0.0041  z= -2.49  p_hi=0.9955  p_lo=0.0070  (n=1333)
+
+  [REGISTER CULT]  words=303  v-pairs=703  c-pairs=541  (redup-excl c-pairs=465)
+
+  NULL-1 = within-word syllable-order shuffle (ORDER effect; each word's
+           syllable multiset preserved; length-2 words are invariant for
+           symmetric match stats, so power comes from >=3-sign words)
+  V identity match (v1==v2)          obs=0.3257  null=0.2979+-0.0107  z= +2.60  p_hi=0.0045  p_lo=0.9980  (n=703)
+  V class match {a,o,u}|{e,i}        obs=0.5220  null=0.5146+-0.0121  z= +0.61  p_hi=0.2889  p_lo=0.7501  (n=703)
+  V height match {i,u}|{e,o}|{a}     obs=0.4054  null=0.3754+-0.0124  z= +2.42  p_hi=0.0105  p_lo=0.9945  (n=703)
+  V identity, words >=3 signs        obs=0.3389  null=0.3062+-0.0126  z= +2.60  p_hi=0.0045  p_lo=0.9980  (n=599)
+  V identity, redup-words excl.      obs=0.2825  null=0.2678+-0.0123  z= +1.19  p_hi=0.1269  p_lo=0.8741  (n=623)
+  C identical onset (OCP test)       obs=0.0813  null=0.0860+-0.0083  z= -0.57  p_hi=0.7196  p_lo=0.2809  (n=541)
+  C same place class                 obs=0.4104  null=0.4227+-0.0127  z= -0.97  p_hi=0.8231  p_lo=0.1774  (n=541)
+  C same place, DIFFERENT onset      obs=0.3290  null=0.3367+-0.0126  z= -0.61  p_hi=0.7181  p_lo=0.2824  (n=541)
+  C identical, words >=3 signs       obs=0.0807  null=0.0861+-0.0096  z= -0.56  p_hi=0.7176  p_lo=0.2829  (n=471)
+  C identical, redup-words excl.     obs=0.0409  null=0.0448+-0.0069  z= -0.58  p_hi=0.7096  p_lo=0.2939  (n=465)
+  C same place, redup-words excl.    obs=0.3957  null=0.4054+-0.0137  z= -0.71  p_hi=0.7466  p_lo=0.2549  (n=465)
+  C same place diff-C, redup excl.   obs=0.3548  null=0.3605+-0.0137  z= -0.42  p_hi=0.6552  p_lo=0.3468  (n=465)
+  identical SIGN adjacency           obs=0.0355  null=0.0339+-0.0045  z= +0.36  p_hi=0.4133  p_lo=0.7086  (n=705)
+
+  NULL-2 = corpus-unigram resample, word lengths preserved (COMPOSITION
+           effect: do words even CONTAIN like syllables at chance rate?)
+  V identity match (v1==v2)          obs=0.3257  null=0.2950+-0.0182  z= +1.69  p_hi=0.0565  p_lo=0.9475  (n=703)
+  V class match {a,o,u}|{e,i}        obs=0.5220  null=0.5168+-0.0193  z= +0.27  p_hi=0.3808  p_lo=0.6257  (n=703)
+  V height match {i,u}|{e,o}|{a}     obs=0.4054  null=0.3683+-0.0186  z= +2.00  p_hi=0.0220  p_lo=0.9815  (n=703)
+  V identity, words >=3 signs        obs=0.3389  null=0.2951+-0.0202  z= +2.17  p_hi=0.0180  p_lo=0.9830  (n=599)
+  V identity, redup-words excl.      obs=0.2825  null=0.2706+-0.0185  z= +0.64  p_hi=0.2644  p_lo=0.7366  (n=623)
+  C identical onset (OCP test)       obs=0.0813  null=0.1056+-0.0136  z= -1.79  p_hi=0.9650  p_lo=0.0355  (n=541)
+  C same place class                 obs=0.4104  null=0.4370+-0.0241  z= -1.11  p_hi=0.8636  p_lo=0.1369  (n=541)
+  C same place, DIFFERENT onset      obs=0.3290  null=0.3315+-0.0228  z= -0.11  p_hi=0.5337  p_lo=0.4673  (n=541)
+  C identical, words >=3 signs       obs=0.0807  null=0.1055+-0.0147  z= -1.69  p_hi=0.9630  p_lo=0.0380  (n=471)
+  C identical, redup-words excl.     obs=0.0409  null=0.0735+-0.0118  z= -2.76  p_hi=0.9960  p_lo=0.0045  (n=465)
+  C same place, redup-words excl.    obs=0.3957  null=0.4169+-0.0250  z= -0.85  p_hi=0.7996  p_lo=0.2014  (n=465)
+  C same place diff-C, redup excl.   obs=0.3548  null=0.3434+-0.0244  z= +0.47  p_hi=0.3153  p_lo=0.6857  (n=465)
+  identical SIGN adjacency           obs=0.0355  null=0.0320+-0.0069  z= +0.51  p_hi=0.3353  p_lo=0.7401  (n=705)
+
+  NULL-3 = position-matched resample (initial/medial/final pools; the
+           robustness null: subtracts positional-preference artefacts)
+  V identity match (v1==v2)          obs=0.3257  null=0.2980+-0.0182  z= +1.52  p_hi=0.0705  p_lo=0.9355  (n=703)
+  V class match {a,o,u}|{e,i}        obs=0.5220  null=0.5182+-0.0193  z= +0.20  p_hi=0.4273  p_lo=0.5837  (n=703)
+  V height match {i,u}|{e,o}|{a}     obs=0.4054  null=0.3725+-0.0188  z= +1.75  p_hi=0.0415  p_lo=0.9605  (n=703)
+  V identity, words >=3 signs        obs=0.3389  null=0.3047+-0.0201  z= +1.70  p_hi=0.0425  p_lo=0.9625  (n=599)
+  V identity, redup-words excl.      obs=0.2825  null=0.2752+-0.0186  z= +0.39  p_hi=0.3433  p_lo=0.6572  (n=623)
+  C identical onset (OCP test)       obs=0.0813  null=0.1046+-0.0129  z= -1.80  p_hi=0.9750  p_lo=0.0260  (n=541)
+  C same place class                 obs=0.4104  null=0.4519+-0.0236  z= -1.76  p_hi=0.9610  p_lo=0.0395  (n=541)
+  C same place, DIFFERENT onset      obs=0.3290  null=0.3473+-0.0222  z= -0.82  p_hi=0.7906  p_lo=0.2099  (n=541)
+  C identical, words >=3 signs       obs=0.0807  null=0.1047+-0.0138  z= -1.74  p_hi=0.9665  p_lo=0.0345  (n=471)
+  C identical, redup-words excl.     obs=0.0409  null=0.0738+-0.0117  z= -2.82  p_hi=0.9980  p_lo=0.0025  (n=465)
+  C same place, redup-words excl.    obs=0.3957  null=0.4306+-0.0245  z= -1.43  p_hi=0.9270  p_lo=0.0735  (n=465)
+  C same place diff-C, redup excl.   obs=0.3548  null=0.3568+-0.0236  z= -0.08  p_hi=0.5322  p_lo=0.4688  (n=465)
+  identical SIGN adjacency           obs=0.0355  null=0.0287+-0.0063  z= +1.06  p_hi=0.1659  p_lo=0.8721  (n=705)
+
+  ADMIN vs CULT difference (label permutation, two-sided):
+    V identity match (v1==v2)          ADMIN-CULT diff=-0.0788  null=+0.0003+-0.0223  two-sided p=0.0005
+    V identity, redup-words excl.      ADMIN-CULT diff=-0.0461  null=+0.0001+-0.0218  two-sided p=0.0390
+    V class match {a,o,u}|{e,i}        ADMIN-CULT diff=+0.0066  null=-0.0000+-0.0248  two-sided p=0.7961
+    C identical, redup-words excl.     ADMIN-CULT diff=+0.0060  null=+0.0008+-0.0117  two-sided p=0.6532
+    identical SIGN adjacency           ADMIN-CULT diff=-0.0220  null=+0.0001+-0.0070  two-sided p=0.0030
+
+  READ on register: compare the raw V-identity difference with the
+  redup-words-excluded one. The CULT register carries the reduplicated
+  libation-formula lexemes ((J)A-SA-SA-RA-ME family etc.), which are
+  simultaneously same-sign, same-onset and same-vowel pairs; any CULT-side
+  same-vowel or same-sign surplus that shrinks or dies under the _nr filter is
+  a LEXICAL fact about a handful of formula words, not a register-level
+  phonotactic grammar difference. Within-stratum nulls above tell the same
+  story stratum-internally.
+
+------------------------------------------------------------------------------
+6. SITE STRATIFICATION
+------------------------------------------------------------------------------
+  site  words v-pairs     vid  N1 p_hi  N1 p_lo  N2 p_hi  N2 p_lo  cid_nr  N1p_hi  N1p_lo
+  HT      569     941  0.2359   0.7996   0.2424   0.9745   0.0330  0.0464  0.7936  0.2109
+  ZA      107     217  0.2350   0.4648   0.5852   0.7716   0.2384  0.0392  0.8481  0.1629
+  KH       64     118  0.2881   0.2434   0.8336   0.6587   0.3623  0.0400  0.2849  0.7341
+  PH       45      89  0.2360   0.9575   0.0685   0.9300   0.0780  0.0462  0.2784  0.7286 (low N)
+  KN       55     120  0.3667   0.4913   0.6557   0.1934   0.8501  0.0476  0.8996  0.1099
+
+  Site rows are token-weighted; small sites have wide null bands (low N
+  flagged). Any site-level deviation should be read against the register mix
+  at that site (CULT-heavy sites carry the libation-formula lexemes).
+
+------------------------------------------------------------------------------
+7. POSITIONAL VOWEL / ONSET DISTRIBUTIONS (NULL-1, tokens)
+------------------------------------------------------------------------------
+  word-INITIAL vowel counts vs within-word-shuffle null:
+    V      obs  null mu     sd       z
+    a      489    440.1  12.40  +3.95
+    e       90    140.9   8.84  -5.75
+    i      259    248.2  11.05  +0.98
+    o       26     54.0   5.48  -5.10
+    u      207    189.6   9.70  +1.79
+    au       3      1.3   0.96  +1.76
+  NOTE: the word-initial excess of A is EXPECTED here and is not a new claim
+  -- r523 established A- as a frequent onset (not a morpheme); this table is
+  the sanity check that the machinery recovers it. The NEW conditioned test is
+  below.
+
+  word-FINAL vowel counts vs within-word-shuffle null:
+    V      obs  null mu     sd       z
+    a      384    440.8  12.61  -4.51
+    e      225    140.9   8.88  +9.47
+    i      216    247.5  10.81  -2.91
+    o       83     54.1   5.55  +5.20
+    u      166    189.4   9.64  -2.42
+    au       0      1.3   0.92  -1.44
+
+  CONDITIONED ON NON-INITIAL POSITION (words >=3 signs):
+    FINAL vs MEDIAL vowel distributions, total-variation distance = 0.1726
+    empirical p (shuffle null TVD >= obs) = 0.0005
+    FINAL vs MEDIAL onset distributions,  TVD = 0.1661,  p = 0.0005
+    (n medial slots = 964, n final slots in >=3-sign words = 596)
+
+  final-slot ONSET counts (>=3-sign words) vs shuffle null, by |z|:
+    onset     obs  null mu     sd       z
+    t         118     73.3   6.79  +6.58
+    (V-sign)    30     62.8   6.55  -5.00
+    d          27     55.5   5.99  -4.76
+    k          32     59.2   6.27  -4.34
+    n          88     61.1   6.29  +4.27
+    p          22     37.5   5.09  -3.05
+    r          97     80.1   7.15  +2.37
+    q           9     15.3   3.11  -2.02
+    m          55     44.1   5.45  +1.99
+    j          40     31.1   4.53  +1.96
+
+  READ: word edges are strongly selective BEYOND composition -- the final slot
+  over-selects E (and O) vowels and particular onset rows, and under-selects A
+  finally (the complement of the known A-initial preference). This
+  positional/edge structure is exactly what NULL-3 in Sec.3/4 controls for in
+  the adjacency tests.
+
+------------------------------------------------------------------------------
+8. ORTHOGRAPHIC CAVEAT -- HOW MUCH SIGNAL COULD SPELLING CONVENTIONS CARRY?
+------------------------------------------------------------------------------
+  CV-syllabary spelling can fake or mask harmony. (a) If a few fixed
+  lexemes/spellings dominate the same-vowel pairs, the 'signal' is
+  lexical/orthographic, not a productive sound pattern: we measure the
+  top-10-bigram share of all same-vowel pairs and compare it to the same share
+  in NULL-2 replicates. (b) LinB-style dummy/echo vowels (clusters/codas
+  spelled with a copied vowel, e.g. /CrV/ -> Ci-Ri) would concentrate
+  same-vowel pairs on second signs from the liquid/nasal/sibilant rows: we
+  split the identity rate by the second sign's onset class.
+
+  same-vowel pairs (tokens): 557 occ, 208 distinct sign bigrams
+  top 12 same-vowel sign bigrams (tokens):
+    SA-RA2      21
+    SA-RA       21
+    TA-NA       18
+    JA-SA       18
+    SA-SA       16
+    KA-NA       12
+    I-PI       11
+    A-RA       10
+    PA-JA        8
+    DI-KI        8
+    KA-PA        7
+    PA-RA        7
+  top-10-bigram share of same-vowel pairs, TOKENS: obs=0.257  NULL-2=0.108+-0.007  z=+20.35  p_hi=0.0005
+  top-10-bigram share of same-vowel pairs, TYPES : obs=0.195  NULL-2=0.117+-0.009  z=+8.63  p_hi=0.0005
+  (CAVEAT on reading the TOKEN row: any real corpus repeats lexemes, which
+  alone concentrates bigrams far above an i.i.d. null -- the token-level z is
+  therefore expected to be large and is NOT itself a finding. The TYPE row
+  removes lexeme repetition; what remains above its null measures whether even
+  the LEXICON's same-vowel pairs cluster in a few recurrent spellings (e.g.
+  the SA-RA(2) / TA-NA / JA-SA set) rather than spreading across the
+  vocabulary.)
+
+  V-identity rate split by SECOND sign's onset class (echo-vowel suspects
+  are the son/sib rows -- a cluster /CrV/ spelled Ci-Ri lands there):
+    s2 = son/sib (r,n,m,s,z)    rate=0.2705  (n=1061)
+    s2 = stop (p,t,d,k,q)       rate=0.2846  (n=752)
+    s2 = glide (j,w)            rate=0.3659  (n=123)
+    s2 = V-sign                 rate=0.1170  (n=94)
+    s2 = complex (tw,nw)        rate=0.0000  (n=1)
+  ... and by FIRST sign's onset class:
+    s1 = stop (p,t,d,k,q)       rate=0.2756  (n=860)
+    s1 = son/sib (r,n,m,s,z)    rate=0.2490  (n=755)
+    s1 = V-sign                 rate=0.2911  (n=292)
+    s1 = glide (j,w)            rate=0.3740  (n=123)
+    s1 = complex (tw,nw)        rate=1.0000  (n=1)
+
+  READ: if the son/sib rows showed a clearly ELEVATED identity rate, a
+  substantial part of any same-vowel signal could be cluster spelling
+  (orthography, not phonology). Conversely flat rows mean the identity
+  statistic is not visibly spelling-driven. NOTE also that NULL-1 (order) is
+  largely immune to spelling conventions: echo vowels change which syllables a
+  word CONTAINS (composition), not how its given syllables are ordered.
+
+------------------------------------------------------------------------------
+9. SENSITIVITY -- SUBSCRIPT-VARIANT SIGNS EXCLUDED ENTIRELY
+------------------------------------------------------------------------------
+  words containing RA2/PA2/PA3/TA2/PU2/PI2 dropped: 102 tokens
+  [TOKENS, no-subscript]  words=972  v-pairs=1839  c-pairs=1480  (redup-excl c-pairs=1378)
+
+  NULL-1 = within-word syllable-order shuffle (ORDER effect; each word's
+           syllable multiset preserved; length-2 words are invariant for
+           symmetric match stats, so power comes from >=3-sign words)
+  V identity match (v1==v2)          obs=0.2681  null=0.2591+-0.0059  z= +1.51  p_hi=0.0700  p_lo=0.9335  (n=1839)
+  V class match {a,o,u}|{e,i}        obs=0.5182  null=0.5113+-0.0067  z= +1.04  p_hi=0.1579  p_lo=0.8491  (n=1839)
+  V height match {i,u}|{e,o}|{a}     obs=0.3556  null=0.3434+-0.0067  z= +1.84  p_hi=0.0385  p_lo=0.9660  (n=1839)
+  V identity, words >=3 signs        obs=0.2871  null=0.2754+-0.0078  z= +1.51  p_hi=0.0700  p_lo=0.9335  (n=1407)
+  V identity, redup-words excl.      obs=0.2432  null=0.2394+-0.0064  z= +0.60  p_hi=0.2599  p_lo=0.7406  (n=1731)
+  C identical onset (OCP test)       obs=0.0635  null=0.0701+-0.0040  z= -1.63  p_hi=0.9480  p_lo=0.0525  (n=1480)
+  C same place class                 obs=0.4047  null=0.4053+-0.0068  z= -0.09  p_hi=0.5417  p_lo=0.4588  (n=1480)
+  C same place, DIFFERENT onset      obs=0.3412  null=0.3352+-0.0067  z= +0.90  p_hi=0.1894  p_lo=0.8111  (n=1480)
+  C identical, words >=3 signs       obs=0.0653  null=0.0740+-0.0053  z= -1.64  p_hi=0.9500  p_lo=0.0505  (n=1134)
+  C identical, redup-words excl.     obs=0.0392  null=0.0448+-0.0033  z= -1.69  p_hi=0.9585  p_lo=0.0420  (n=1378)
+  C same place, redup-words excl.    obs=0.3933  null=0.3917+-0.0072  z= +0.23  p_hi=0.4083  p_lo=0.5922  (n=1378)
+  C same place diff-C, redup excl.   obs=0.3541  null=0.3469+-0.0072  z= +1.01  p_hi=0.1599  p_lo=0.8406  (n=1378)
+  identical SIGN adjacency           obs=0.0217  null=0.0224+-0.0022  z= -0.31  p_hi=0.6632  p_lo=0.4238  (n=1846)
+
+  NULL-2 = corpus-unigram resample, word lengths preserved (COMPOSITION
+           effect: do words even CONTAIN like syllables at chance rate?)
+  V identity match (v1==v2)          obs=0.2681  null=0.2705+-0.0104  z= -0.23  p_hi=0.5947  p_lo=0.4088  (n=1839)
+  V class match {a,o,u}|{e,i}        obs=0.5182  null=0.5272+-0.0119  z= -0.75  p_hi=0.7716  p_lo=0.2319  (n=1839)
+  V height match {i,u}|{e,o}|{a}     obs=0.3556  null=0.3657+-0.0111  z= -0.91  p_hi=0.8246  p_lo=0.1779  (n=1839)
+  V identity, words >=3 signs        obs=0.2871  null=0.2707+-0.0121  z= +1.36  p_hi=0.0945  p_lo=0.9065  (n=1407)
+  V identity, redup-words excl.      obs=0.2432  null=0.2482+-0.0105  z= -0.48  p_hi=0.6837  p_lo=0.3168  (n=1731)
+  C identical onset (OCP test)       obs=0.0635  null=0.1081+-0.0084  z= -5.33  p_hi=1.0000  p_lo=0.0005  (n=1480)
+  C same place class                 obs=0.4047  null=0.4447+-0.0141  z= -2.83  p_hi=0.9985  p_lo=0.0020  (n=1480)
+  C same place, DIFFERENT onset      obs=0.3412  null=0.3366+-0.0133  z= +0.35  p_hi=0.3668  p_lo=0.6337  (n=1480)
+  C identical, words >=3 signs       obs=0.0653  null=0.1082+-0.0096  z= -4.49  p_hi=1.0000  p_lo=0.0005  (n=1134)
+  C identical, redup-words excl.     obs=0.0392  null=0.0792+-0.0075  z= -5.36  p_hi=1.0000  p_lo=0.0005  (n=1378)
+  C same place, redup-words excl.    obs=0.3933  null=0.4268+-0.0146  z= -2.29  p_hi=0.9895  p_lo=0.0110  (n=1378)
+  C same place diff-C, redup excl.   obs=0.3541  null=0.3475+-0.0138  z= +0.48  p_hi=0.3163  p_lo=0.6842  (n=1378)
+  identical SIGN adjacency           obs=0.0217  null=0.0286+-0.0040  z= -1.73  p_hi=0.9710  p_lo=0.0410  (n=1846)
+
+  NULL-3 = position-matched resample (initial/medial/final pools; the
+           robustness null: subtracts positional-preference artefacts)
+  V identity match (v1==v2)          obs=0.2681  null=0.2730+-0.0107  z= -0.46  p_hi=0.6682  p_lo=0.3333  (n=1839)
+  V class match {a,o,u}|{e,i}        obs=0.5182  null=0.5267+-0.0126  z= -0.68  p_hi=0.7656  p_lo=0.2359  (n=1839)
+  V height match {i,u}|{e,o}|{a}     obs=0.3556  null=0.3673+-0.0112  z= -1.04  p_hi=0.8511  p_lo=0.1519  (n=1839)
+  V identity, words >=3 signs        obs=0.2871  null=0.2795+-0.0126  z= +0.60  p_hi=0.2734  p_lo=0.7301  (n=1407)
+  V identity, redup-words excl.      obs=0.2432  null=0.2525+-0.0108  z= -0.86  p_hi=0.8056  p_lo=0.1954  (n=1731)
+  C identical onset (OCP test)       obs=0.0635  null=0.1051+-0.0079  z= -5.29  p_hi=1.0000  p_lo=0.0005  (n=1480)
+  C same place class                 obs=0.4047  null=0.4525+-0.0136  z= -3.52  p_hi=1.0000  p_lo=0.0005  (n=1480)
+  C same place, DIFFERENT onset      obs=0.3412  null=0.3474+-0.0131  z= -0.47  p_hi=0.6807  p_lo=0.3198  (n=1480)
+  C identical, words >=3 signs       obs=0.0653  null=0.1085+-0.0090  z= -4.79  p_hi=1.0000  p_lo=0.0005  (n=1134)
+  C identical, redup-words excl.     obs=0.0392  null=0.0776+-0.0071  z= -5.38  p_hi=1.0000  p_lo=0.0005  (n=1378)
+  C same place, redup-words excl.    obs=0.3933  null=0.4346+-0.0139  z= -2.96  p_hi=0.9995  p_lo=0.0010  (n=1378)
+  C same place diff-C, redup excl.   obs=0.3541  null=0.3571+-0.0137  z= -0.21  p_hi=0.5892  p_lo=0.4128  (n=1378)
+  identical SIGN adjacency           obs=0.0217  null=0.0260+-0.0037  z= -1.18  p_hi=0.9000  p_lo=0.1304  (n=1846)
+
+  If the headline verdicts flip here, the subscript->base mapping choice
+  matters; if not, the result is robust to it.
+
+------------------------------------------------------------------------------
+10. VERDICT
+------------------------------------------------------------------------------
+  VOWELS (types):
+  identity  NULL-1: obs=0.2760 null=0.2695+-0.0067 z=+0.97 p_hi=0.1769 p_lo=0.8336 -> NULL (within chance band)
+  identity  NULL-2: obs=0.2760 null=0.2794+-0.0118 z=-0.29 p_hi=0.6107 p_lo=0.3938 -> NULL (within chance band)
+  identity  NULL-3: obs=0.2760 null=0.2802+-0.0119 z=-0.35 p_hi=0.6397 p_lo=0.3633 -> NULL (within chance band)
+  back/front NULL-1: obs=0.5225 null=0.5154+-0.0075 z=+0.94 p_hi=0.1749 p_lo=0.8331 -> NULL (within chance band)
+  back/front NULL-2: obs=0.5225 null=0.5240+-0.0129 z=-0.12 p_hi=0.5537 p_lo=0.4488 -> NULL (within chance band)
+  back/front NULL-3: obs=0.5225 null=0.5233+-0.0129 z=-0.06 p_hi=0.5267 p_lo=0.4783 -> NULL (within chance band)
+  height    NULL-1: obs=0.3626 null=0.3530+-0.0074 z=+1.30 p_hi=0.1009 p_lo=0.9085 -> NULL (within chance band)
+  height    NULL-2: obs=0.3626 null=0.3716+-0.0127 z=-0.70 p_hi=0.7586 p_lo=0.2444 -> NULL (within chance band)
+  height    NULL-3: obs=0.3626 null=0.3744+-0.0124 z=-0.95 p_hi=0.8371 p_lo=0.1639 -> NULL (within chance band)
+  CONSONANTS (types, redup-words excluded):
+  identical onset NULL-1: obs=0.0506 null=0.0546+-0.0041 z=-0.99 p_hi=0.8446 p_lo=0.1559 -> NULL (within chance band)
+  identical onset NULL-2: obs=0.0506 null=0.0781+-0.0080 z=-3.43 p_hi=0.9995 p_lo=0.0010 -> DEFICIT (dissimilation-like)
+  identical onset NULL-3: obs=0.0506 null=0.0781+-0.0079 z=-3.47 p_hi=1.0000 p_lo=0.0005 -> DEFICIT (dissimilation-like)
+  same place diffC NULL-2: obs=0.3539 null=0.3478+-0.0154 z=+0.40 p_hi=0.3348 p_lo=0.6662 -> NULL (within chance band)
+  same place diffC NULL-3: obs=0.3539 null=0.3577+-0.0152 z=-0.25 p_hi=0.6057 p_lo=0.3953 -> NULL (within chance band)
+  identical SIGN  NULL-2: obs=0.0205 null=0.0267+-0.0041 z=-1.52 p_hi=0.9545 p_lo=0.0695 -> NULL (within chance band)
+  identical SIGN  NULL-3: obs=0.0205 null=0.0252+-0.0040 z=-1.19 p_hi=0.8901 p_lo=0.1434 -> NULL (within chance band)
+
+  SYNTHESIS: vowel harmony -- identity and class -- is NULL under all three
+  nulls, in both weightings (the corpus' one robust vowel-order structure is
+  the positional a...e asymmetry, an edge effect, not harmony). The
+  CULT-stratum same-vowel excess (z ~ +2.6 vs its order null, Sec.5) is
+  carried by the reduplicated libation-formula lexemes and drops to NULL once
+  redup-words are excluded -- lexical, not grammatical. The identical-onset
+  deficit survives BOTH the composition null and the position-matched null: an
+  OCP-like avoidance of same-consonant adjacent syllables, operating at the
+  level of which syllables co-occur in a word (NULL-1 order tests are flat).
+
+  FIREWALL RESTATED: the above describes the transliterated script stream
+  only. Neither a harmony-positive nor a harmony-null verdict, nor any
+  OCP-like effect, bears on language affiliation, and none is claimed.
+
+==============================================================================
+END R528
+==============================================================================
