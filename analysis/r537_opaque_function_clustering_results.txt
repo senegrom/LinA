@@ -1,0 +1,470 @@
+==============================================================================
+R537 -- DISTRIBUTIONAL FUNCTION-CLASS CLUSTERING OF THE OPAQUE
+        VOCABULARY, WITH A HELD-OUT LABEL-RECOVERY VALIDATION GATE
+==============================================================================
+
+  GOAL. The R490 scorecard leaves 274/1252 word-types (21.9%) OPAQUE. Prior
+  rounds attacked that residue ONE WORD AT A TIME (R452 deep-dives; R483
+  re-attack: 10 TIER-3 persisters; R503 propose-and-falsify: 0/10 specific
+  hypotheses beat a freq-matched null). R537 is the first SYSTEMATIC attempt:
+  one distributional feature space over every word-type with >=2 occurrences,
+  the function-assigned/read types as TRAINING ANCHORS with their documented
+  class labels, a k-NN/cluster assignment engine, and -- the core of the round
+  -- a HELD-OUT validation gate: 20% of the labelled anchors are held out per
+  split and their labels must be recovered better than a frequency-matched
+  label-shuffle null before ANY label is propagated to an opaque type.
+
+  WHAT IS NEW. (i) population-level clustering instead of per-word tests; (ii)
+  a held-out label-recovery gate with a 1000-shuffle frequency-matched null
+  (no prior round validated its classifier out-of-sample); (iii) calibrated
+  confidence tiers from the held-out accuracy curve (class-conditional
+  vote-share calibration); (iv) the target population is the R490 OPAQUE TYPE
+  TIER itself (mostly *NNN-built lexemes, bare *NNN, standalone single
+  syllabograms) -- NOT the R483 ten-word multi-sign residue, which is
+  name-SHAPED, files under FUNCTION (PN-slot) in R490, and therefore serves as
+  anchors here.
+
+  FIREWALL. FUNCTION classes only: a propagated label like 'PN-slot-like' or
+  'WHAT-slot-like' means 'distributes like that anchor class' -- a
+  slot-behaviour description. No meaning, no phonetic reading, no
+  substrate/affiliation claim is made anywhere in this round; the ~16%
+  affiliation posterior is untouched.
+
+  DISCIPLINE. R464 numeral guard via R490.is_numeral (*NNN ids and subscript
+  digits are not numerals). R483 small-N rule: ndocs>=2 required for any
+  VALIDATED tier (a type repeated only within one document is one
+  administrative act). Types with <3 occurrences are flagged OUT OF REACH for
+  propagation. LEAVE-ONE-TYPE-OUT GENRE: the R476 genre entering a type's
+  feature vector is recomputed with that type's tokens removed from the
+  document, so a word cannot inherit a genre cue its own presence created.
+
+Corpus  : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json
+Records : 1721
+Seed    : 20260610   splits=100   null-shuffles=1000   k=5
+
+==============================================================================
+1.  R490 DENOMINATOR REPRODUCTION  (research question a)
+==============================================================================
+
+  Fresh re-derivation with the imported R490 tier rules:
+    lexical-candidate types : 1252   (R490 reference 1252)
+    READ      types         :   81  (  6.5%)   (R490 reference 81)
+    FUNCTION  types         :  897  ( 71.6%)   (R490 reference 897)
+    OPAQUE    types         :  274  ( 21.9%)   (R490 reference 274)
+    lexical token occurrences: 3610 (READ 570 / FUNC 1631 / OPAQUE 1409)
+    (R490 reference tokens   : 3610 (READ 570 / FUNC 1631 / OPAQUE 1409))
+
+  DENOMINATOR CHECK: EXACT MATCH with the published R490 scorecard.
+
+==============================================================================
+2.  POPULATIONS: ANCHORS (labelled) AND TARGETS (opaque)
+==============================================================================
+
+  ANCHORS = non-OPAQUE types with >=2 occurrences, carrying their
+  documented class label (R490 rule layer; inventories: R444/R490
+  PN-slots, R337/R511 commodity system, R435/R464/R467 *NNN
+  classifiers, R462 formula words, R477 operators, R466 toponyms).
+  READ-tier types (commodity logograms, toponyms, titles, total-words)
+  are included as anchors: their CLASS is known with certainty even
+  though most anchors are FUNCTION-tier.
+
+  class       n(occ>=2) n(occ>=3)   example members (occ)
+  --------------------------------------------------------------------------
+  PN-SLOT           105        39   I-RA2(8), KU-PA3-NU(8), DA-RE(7)
+  COMMODITY          82        51   GRA(62), VIN(53), CYP(52)
+  CLASSIFIER         22        20   *301(238), *304(25), *411-VS(15)
+  FORMULA            11         7   A-TA-I-*301-WA-JA(11), JA-SA-SA-RA-ME(7), SI-RU-TE(7)
+  OPERATOR            5         4   KU-RO(37), SA-RA2(20), KI-RO(16)
+  TOPONYM             3         1   I-DA(5), PA-I-TO(2), U-MI-NA-SI(2)
+  --------------------------------------------------------------------------
+  TOTAL             228
+  majority class share among anchors: 0.461 (PN-SLOT)
+
+  TARGETS = R490-OPAQUE types:
+    total opaque types             :  274
+    occ>=3 (propagation candidates):   65  (1175 token occurrences)
+    occ==2 (vectorized, but OUT OF REACH for propagation): 25
+    occ==1 hapax (no vector possible; OUT OF REACH)      : 184
+    composition of the occ>=3 candidates: SYL1=46, OPX=11, STAR-OP=8
+    (SYL1 = standalone single syllabogram used as a word; STAR-OP =
+     bare undeciphered *NNN; OPX = *NNN-built lexeme / other)
+
+  NOTE the R483/R503 ten-word lexical residue (A-SE, A-RA, RE-ZA, TE-RI,
+  DU-RE-ZA-SE, PA3-NI-NA, A-RI, A-MA, JA-SA are name-shaped -> PN-SLOT anchors
+  here; U-*34-SI contains *34 -> genuinely in this round's opaque target set).
+  R537 therefore does NOT re-test the R503 verdicts; it attacks the other,
+  larger 274-type accounting category.
+
+==============================================================================
+3.  FEATURE SPACE  (research question b)
+==============================================================================
+
+  One vector per type with >=2 occ; blocks (each L2-normalised,
+  weighted, concatenated; cosine similarity):
+    weight 1.25  A:positional/slot scalars (13, z-scored)
+    weight 1.00  B:next-token class PPMI (21)
+    weight 1.00  C:prev-token class PPMI (21)
+    weight 1.00  D:R476 genre PPMI, leave-one-type-out (13)
+    weight 0.50  R:register PPMI (4)
+    weight 0.75  E:support PPMI (7)
+    weight 0.75  F:doc co-occurring-class PPMI (19)
+  scalar block dims: line-initial, line-final, sole-on-line, sole-in-doc, numeral-follows, numeral-precedes, line-has-numeral
+                     line-has-commodity, doc-has-operator(excl self), operator-adjacent, site-spread, HT-doc-share, mean-line-length
+  neighbour/co-occurrence class vocabulary: NUM, OP, TOPO, FORM, CLF, PN, COM-GRA, COM-OLE, COM-VIN, COM-CYP, COM-FIC, COM-PEOPLE, COM-LIVESTOCK, COM-TEXTILE, COM-VESSEL, COM-OTH, STAR-OP, SYL1, OPX, SELF, EDGE
+  PPMI = max(0, ln(p(c|type)/p(c))), background = the vectorized
+  population's pooled profile.  Genre/register/support/co-occurrence
+  blocks are counted PER DOCUMENT (R503 discipline: a tablet is one
+  administrative act); positional/adjacency blocks per occurrence.
+  A neighbour identical to the type itself maps to SELF (no
+  self-leakage); doc-has-operator excludes the type's own tokens;
+  genre is leave-one-type-out (header DISCIPLINE).
+  Vectorized types: 228 anchors + 90 opaque = 318
+
+==============================================================================
+4.  DESCRIPTIVE CLUSTER MAP  (agglomerative, average linkage, K=12)
+==============================================================================
+
+  cl       n  anchor  opaque  majority-label(purity) example members
+  --------------------------------------------------------------------------
+  0      157     128      29  PN-SLOT(0.46)          GRA, CYP, KU-RO, *304
+  1       48      30      18  PN-SLOT(0.40)          *301, KU, KA, SI
+  2        2       2       0  CLASSIFIER(0.50)       *188, MA-KA-RI-TE
+  3       14       6       8  COMMODITY(0.83)        NI, VIN, VIR+[?], OLE
+  4       65      43      22  PN-SLOT(0.60)          GRA+PA, PA, A-TA-I-*301-WA-JA, JA
+  5        8       6       2  PN-SLOT(0.67)          *23M, WA, KA-KU-PA, PA-SE-JA
+  6        2       1       1  COMMODITY(1.00)        *304+PA-CYP+D, *47
+  7        4       3       1  CLASSIFIER(0.33)       *307, ZA, *307+*387, U-MI-NA-SI
+  8        2       2       0  COMMODITY(1.00)        *316+KI, DA+RO
+  9        3       3       0  COMMODITY(1.00)        CYP+D, *401+RU, HIDE+[?]
+  10       6       3       3  PN-SLOT(0.67)          A-RA, *318, *326, *560
+  11       7       1       6  PN-SLOT(1.00)          TA, A, DA, PU
+
+  anchor purity @K=12 : 0.513   (label-shuffle null 0.487+-0.013,
+                        p=0.05195, z=+2.0, 1000 shuffles)
+  anchor purity @K=24 : 0.553
+  Reading: hard-partition purity does NOT clearly beat the label-shuffle null
+  (the giant mixed admin cluster dominates); the map is DESCRIPTIVE ONLY and
+  the inferential instrument is the k-NN held-out gate below, which uses local
+  geometry rather than a global cut.
+
+==============================================================================
+5.  HELD-OUT LABEL RECOVERY -- PRIMARY GATE, SIX CLASSES (question c)
+==============================================================================
+
+  Protocol: 100 stratified 80/20 splits (every class >=1 held-out item per
+  split, >=1 kept in training); k-NN (k=5, cosine-weighted vote) over the
+  training anchors; pooled over splits. NULL = 1000 frequency-matched label
+  shuffles (labels permuted among anchors WITHIN occurrence strata 2 / 3-4 /
+  5-9 / >=10), pushed through the IDENTICAL splits and neighbour lists
+  (neighbour geometry is label-independent, so the null isolates the
+  feature-label link).
+
+  OBSERVED  micro-accuracy = 0.576     macro-F1 = 0.313
+  NULL      micro 0.424 +- 0.029   ->  p = 0.000999   z = +5.2
+            macro 0.168 +- 0.018   ->  p = 0.000999   z = +8.2
+  MAJORITY baseline (always modal train class) = 0.467
+
+  Per-class held-out recovery (pooled over 100 splits):
+  class        anchors     test-n  precision   recall
+  --------------------------------------------------------
+  PN-SLOT          105       2100      0.655    0.746
+  COMMODITY         82       1600      0.545    0.545
+  CLASSIFIER        22        400      0.212    0.142
+  FORMULA           11        200      0.447    0.485
+  OPERATOR           5        100      0.000    0.000
+  TOPONYM            3        100      0.000    0.000
+
+  Confusion matrix (rows = true, cols = predicted, pooled):
+             PN    COM    CLF   FORM     OP   TOPO
+  PN       1567    381     38    102     12      0
+  COM       555    872    165      1      6      1
+  CLF        89    254     57      0      0      0
+  FORM       64     30      9     97      0      0
+  OP         90     10      0      0      0      0
+  TOPO       29     54      0     17      0      0
+
+  Calibration (held-out accuracy by k-NN vote share):
+    global:    [0.00,0.50) n=508 acc=0.39  [0.50,0.70) n=2094 acc=0.52  [0.70,0.85) n=1470 acc=0.67  [0.85,1.00) n=428 acc=0.73
+    class-conditional cells with n>=30 (the propagation
+    confidence source; lb = Wilson 95% lower bound, the value
+    used as calibrated confidence):
+      PN-SLOT     [0.00,0.50) n=181 prec=0.64 lb=0.56   [0.50,0.70) n=1094 prec=0.62 lb=0.59   [0.70,0.85) n=972 prec=0.70 lb=0.68   [0.85,1.00) n=147 prec=0.59 lb=0.50
+      COMMODITY   [0.00,0.50) n=190 prec=0.36 lb=0.29   [0.50,0.70) n=749 prec=0.45 lb=0.41   [0.70,0.85) n=387 prec=0.64 lb=0.59   [0.85,1.00) n=275 prec=0.81 lb=0.76
+      CLASSIFIER  [0.00,0.50) n=79 prec=0.14 lb=0.08   [0.50,0.70) n=169 prec=0.26 lb=0.20
+      FORMULA     [0.00,0.50) n=39 prec=0.05 lb=0.01   [0.50,0.70) n=82 prec=0.43 lb=0.33   [0.70,0.85) n=90 prec=0.61 lb=0.51
+
+  ======================================================================
+  GATE: PASSED.  Held-out recovery beats the freq-matched null
+  (micro p=0.000999 z=+5.2; macro p=0.000999 z=+8.2) and exceeds the
+  majority baseline by +11.0 pts.  Propagation licensed,
+  per-assignment-gated by calibrated confidence.
+  ======================================================================
+
+  Accuracy curves (primary granularity):
+    k-sensitivity (micro/macro): k=1: 0.574/0.377  k=3: 0.585/0.376  k=5: 0.576/0.313  k=9: 0.584/0.311
+    block-weight sensitivity   : primary 0.576/0.313 vs equal-weights 0.602/0.335
+    (the pre-registered primary configuration is kept for all
+     downstream steps; the variants are shown as robustness only)
+
+  Honesty on the small classes: OPERATOR (5 anchors) and TOPONYM (3 anchors)
+  are tiny; their per-class rows rest on one held-out item per split and
+  recovery is at/near zero -- exactly the R477/R466 finding that operators,
+  toponyms and names share the same written slot. The dominant confusion is
+  CLASSIFIER<->COMMODITY: both live in the pre-numeral commodity column (the
+  R478 CLF<COM WHAT slots), so the six-class cut over-segments one
+  distributional position. That motivates the DISCLOSED secondary granularity
+  below.
+
+==============================================================================
+5b. HELD-OUT LABEL RECOVERY -- SECONDARY GATE, R478 SLOT GRANULARITY
+==============================================================================
+
+  SECONDARY, DISCLOSED POST-HOC: run after the six-class confusion matrix
+  showed CLASSIFIER<->COMMODITY to be the dominant error. WHO-SLOT = PN-slot;
+  WHAT-SLOT = commodity + classifier (the two pre-numeral commodity-column
+  slots of the R478 template); FORMULA / OPERATOR / TOPONYM unchanged. Same
+  features, same splits protocol, same freq-matched null -- gated on its OWN
+  held-out numbers, not the primary's.
+
+  OBSERVED  micro-accuracy = 0.672     macro-F1 = 0.374
+  NULL      micro 0.489 +- 0.030   ->  p = 0.000999   z = +6.1
+            macro 0.209 +- 0.016   ->  p = 0.000999   z = +10.2
+  MAJORITY baseline (always modal train class) = 0.457
+
+  Per-class held-out recovery (pooled over 100 splits):
+  class        anchors     test-n  precision   recall
+  --------------------------------------------------------
+  WHO-SLOT         105       2100      0.651    0.737
+  WHAT-SLOT        104       2100      0.725    0.688
+  FORMULA           11        200      0.452    0.495
+  OPERATOR           5        100      0.000    0.000
+  TOPONYM            3        100      0.000    0.000
+
+  Confusion matrix (rows = true, cols = predicted, pooled):
+            WHO   WHAT   FORM     OP   TOPO
+  WHO      1548    432    113      7      0
+  WHAT      651   1445      1      3      0
+  FORM       66     35     99      0      0
+  OP         83     17      0      0      0
+  TOPO       30     64      6      0      0
+
+  Calibration (held-out accuracy by k-NN vote share):
+    global:    [0.00,0.50) n=303 acc=0.41  [0.50,0.70) n=1740 acc=0.57  [0.70,0.85) n=1554 acc=0.71  [0.85,1.00) n=1003 acc=0.88
+    class-conditional cells with n>=30 (the propagation
+    confidence source; lb = Wilson 95% lower bound, the value
+    used as calibrated confidence):
+      WHO-SLOT    [0.00,0.50) n=151 prec=0.54 lb=0.46   [0.50,0.70) n=1104 prec=0.63 lb=0.60   [0.70,0.85) n=967 prec=0.70 lb=0.67   [0.85,1.00) n=156 prec=0.63 lb=0.56
+      WHAT-SLOT   [0.00,0.50) n=129 prec=0.32 lb=0.24   [0.50,0.70) n=541 prec=0.48 lb=0.44   [0.70,0.85) n=477 prec=0.76 lb=0.72   [0.85,1.00) n=846 prec=0.92 lb=0.90
+      FORMULA     [0.50,0.70) n=95 prec=0.41 lb=0.32   [0.70,0.85) n=110 prec=0.55 lb=0.45
+
+  ======================================================================
+  GATE: PASSED.  Held-out recovery beats the freq-matched null
+  (micro p=0.000999 z=+6.1; macro p=0.000999 z=+10.2) and exceeds the
+  majority baseline by +21.6 pts.  Propagation licensed,
+  per-assignment-gated by calibrated confidence.
+  ======================================================================
+
+==============================================================================
+6.  PROPAGATION TO THE OPAQUE TYPES  (question d)
+==============================================================================
+
+  Engine: k-NN (k=5) over ALL 228 anchors; per-assignment confidence
+  = WILSON 95% LOWER BOUND of the class-conditional held-out
+  precision at the assignment's vote share (Section 5/5b cells;
+  fallback to coarser cells when pooled n<30).  Tier rules:
+    VALIDATED-HIGH : gate passed, occ>=3, ndocs>=2, class pooled
+                     support>=25, calibrated confidence >= 0.85
+    VALIDATED      : same with calibrated confidence >= 0.70
+    SUGGESTIVE     : occ>=3 but below a VALIDATED bar (or single doc)
+    OUT-OF-REACH   : occ<3 (flagged, never propagated)
+  The confidence is an expected ERROR RATE over assignments of this
+  kind, not a certainty about any individual word.
+
+  k-NN vs cluster-map(K=12) majority-label agreement on occ>=3 targets: 41/65 (63%)
+
+  6a. PRIMARY (six classes): tier tally over 65 occ>=3 candidates
+        SUGGESTIVE                           63
+        VALIDATED                             2
+      VALIDATED at six-class granularity (2):
+        DI->COMMODITY(0.76)  E->COMMODITY(0.76)
+        (* = VALIDATED-HIGH; number = calibrated confidence)
+
+  6b. SECONDARY (R478 slot granularity): tier tally
+        SUGGESTIVE                           44
+        VALIDATED-HIGH                       11
+        VALIDATED                            10
+
+  Full per-type table (secondary granularity, occ>=3 only):
+  type            occ  doc  class       vote  conf  tier          nearest anchors
+  ----------------------------------------------------------------------------
+  KU              170  168  WHO-SLOT    0.61  0.60  suggestive    *301(0.92), SI-KA(0.90)
+  KA              169  163  WHO-SLOT    0.61  0.60  suggestive    *301(0.85), SI-KA(0.82)
+  SI              118  112  WHO-SLOT    0.60  0.60  suggestive    *301(0.72), SI-KA(0.62)
+  RO               95   95  WHO-SLOT    0.62  0.60  suggestive    *301(0.84), SI-KA(0.83)
+  NI               76   67  WHAT-SLOT   1.00  0.90  VALID-HIGH    *304(0.53), GRA(0.53)
+  TE               58   58  WHAT-SLOT   0.81  0.72  VALIDATED     OLE(0.37), *516(0.36)
+  ZE               47   47  WHO-SLOT    0.62  0.60  suggestive    SI-KA(0.95), I-RA2(0.95)
+  I                39   39  FORMULA     0.80  0.45  suggestive    JA-SA-SA-RA-ME(0.55), SI-RU-TE(0.50)
+  TA               29   29  WHAT-SLOT   0.61  0.44  suggestive    A-JA(0.38), VIN(0.37)
+  A                25   24  FORMULA     0.60  0.32  suggestive    A-TA-I-*301-WA-JA(0.54), I-DA(0.50)
+  KI               19   15  WHAT-SLOT   0.81  0.72  VALIDATED     VIN(0.55), OLE(0.47)
+  O                17   17  WHAT-SLOT   1.00  0.90  VALID-HIGH    *86+'*188'(0.68), MI+*301(0.61)
+  DI               16   13  WHAT-SLOT   1.00  0.90  VALID-HIGH    OLE+MI(0.88), OLE+U(0.88)
+  PA               16   16  WHO-SLOT    0.61  0.60  suggestive    SA-MA(0.72), A-TA-I-*301-WA-JA(0.66)
+  RE               16   14  WHAT-SLOT   1.00  0.90  VALID-HIGH    OLE(0.63), VIN(0.57)
+  NA               13   13  WHO-SLOT    0.60  0.60  suggestive    JA-SA(0.58), CAP(0.57)
+  TI               12   11  WHAT-SLOT   0.74  0.72  VALIDATED     JA-SA(0.56), *22F(0.42)
+  JA               11   10  FORMULA     0.81  0.45  suggestive    I-PI-NA-MA(0.60), SI-RU-TE(0.59)
+  MA               11   10  WHO-SLOT    1.00  0.56  suggestive    KI-RA(0.76), SA-MI-DA-E(0.68)
+  TU               11   11  WHO-SLOT    0.58  0.60  suggestive    OLE+TA(0.84), *304+[ ](0.76)
+  E                10    9  WHAT-SLOT   1.00  0.90  VALID-HIGH    QA2+[?]+PU(0.75), OLE+U(0.65)
+  DA                9    9  WHO-SLOT    0.81  0.67  suggestive    I-SE(0.47), A-PA(0.43)
+  RA                9    9  WHO-SLOT    0.57  0.60  suggestive    A-TA-I-*301-WA-JA(0.66), A-JA(0.66)
+  NE                8    8  OPERATOR    0.43  0.35  suggestive    KU-RO(0.58), A-DU(0.57)
+  QE                8    8  WHO-SLOT    0.61  0.60  suggestive    KU-PA3-NU(0.56), JA-SA(0.52)
+  RU                8    8  FORMULA     0.41  0.35  suggestive    KU-PA(0.60), A-JA(0.58)
+  SU                8    8  WHAT-SLOT   1.00  0.90  VALID-HIGH    VIN+RA(0.64), *22F(0.63)
+  SE                7    7  WHAT-SLOT   0.82  0.72  VALIDATED     VIR+[?](0.47), *516(0.44)
+  JU                6    6  WHAT-SLOT   0.40  0.24  suggestive    I-DA(0.54), GRA+PA(0.51)
+  MI                6    6  WHO-SLOT    0.62  0.60  suggestive    A-NE(0.73), RU-DI(0.66)
+  WA                6    6  WHO-SLOT    0.41  0.46  suggestive    *23M(0.59), DI-NA-U(0.55)
+  *904              5    2  WHAT-SLOT   1.00  0.90  VALID-HIGH    *22M(0.81), QI+SI(0.73)
+  PA3               5    5  WHO-SLOT    0.79  0.67  suggestive    KU-RE(0.72), *86(0.71)
+  SA                5    2  WHAT-SLOT   0.81  0.72  VALIDATED     GRA+K+L(0.72), I-GRA+PA(0.61)
+  ZU                5    5  WHO-SLOT    0.61  0.60  suggestive    KI-RE-TA-NA(0.70), KA-PA(0.70)
+  *131B             4    4  WHAT-SLOT   1.00  0.90  VALID-HIGH    *22M(0.89), QI+SI(0.77)
+  *306-TU           4    4  WHO-SLOT    0.80  0.67  suggestive    PA-DE(0.96), SI-DA-RE(0.96)
+  *312              4    4  WHAT-SLOT   1.00  0.90  VALID-HIGH    *309(0.81), KI+MU(0.78)
+  *316              4    3  WHAT-SLOT   1.00  0.90  VALID-HIGH    MI+JA+RU(0.90), GRA+F(0.87)
+  *86-RO            4    4  WHO-SLOT    0.62  0.60  suggestive    SI-KA(0.97), I-RA2(0.97)
+  DA-SI-*118        4    4  WHO-SLOT    0.60  0.60  suggestive    DI-DE-RU(0.98), KU-ZU-NI(0.97)
+  DU                4    4  WHO-SLOT    0.59  0.60  suggestive    A-RI-NI-TA(0.92), *28B-NU-MA-RE(0.90)
+  PI                4    4  WHO-SLOT    0.60  0.60  suggestive    RE-JA(0.68), A-TA-I-*301-WA-JA(0.66)
+  PU                4    4  WHAT-SLOT   0.76  0.72  VALIDATED     I-SE(0.53), *308(0.48)
+  QA-*310-I         4    4  WHO-SLOT    1.00  0.56  suggestive    SI-DA-RE(0.95), TE-TU(0.93)
+  U                 4    4  WHO-SLOT    0.60  0.60  suggestive    A-PA(0.94), *401+RO(0.94)
+  ZA                4    4  WHAT-SLOT   0.42  0.24  suggestive    *401+*304(0.51), KU-PA(0.43)
+  *188-DU           3    3  WHO-SLOT    0.84  0.67  suggestive    KA-KU-PA(0.82), KA-NA(0.67)
+  *21F-*118         3    3  WHO-SLOT    0.61  0.60  suggestive    A-SE(0.68), *22M(0.64)
+  *21F-TU-NE        3    3  WHO-SLOT    0.81  0.67  suggestive    MA-RU-ME(0.81), DI-KI-SE(0.64)
+  *318              3    3  WHAT-SLOT   0.79  0.72  VALIDATED     *305(0.57), A-RA(0.54)
+  *322              3    3  WHAT-SLOT   1.00  0.90  VALID-HIGH    MI+*301(1.00), *86+*188(1.00)
+  *324-DI-RA        3    3  WHO-SLOT    0.60  0.60  suggestive    PA-DE(1.00), TA-I-AROM(0.99)
+  *326              3    3  WHAT-SLOT   0.82  0.72  VALIDATED     VIN+WA(0.68), GRA+B(0.58)
+  *560              3    3  WHAT-SLOT   0.81  0.72  VALIDATED     VIR+*307(0.62), VIN+WA(0.61)
+  AU                3    3  WHO-SLOT    0.59  0.60  suggestive    SI-RU(0.58), SI-RU-TE(0.58)
+  JE                3    3  WHO-SLOT    1.00  0.56  suggestive    KU-PA(0.72), KI-RE-TA2(0.65)
+  L                 3    2  WHO-SLOT    0.61  0.60  suggestive    I-SE(0.59), *401+[ ](0.56)
+  ME                3    3  WHO-SLOT    0.61  0.60  suggestive    SI-TE(0.88), SA-SA-RA-ME(0.82)
+  MU                3    3  FORMULA     0.60  0.32  suggestive    SI-TE(0.77), A-TA-I-*301-WA-JA(0.73)
+  NU                3    3  WHO-SLOT    0.60  0.60  suggestive    SI-PI-KI(0.70), *28B-NU-MA-RE(0.69)
+  RA2               3    3  WHO-SLOT    0.59  0.60  suggestive    *401+RO(0.78), A-RI(0.77)
+  TA2               3    3  WHAT-SLOT   0.80  0.72  VALIDATED     PA3-NI-NA(0.64), PA3-NI(0.62)
+  U-*325-ZA         3    2  WHO-SLOT    0.60  0.60  suggestive    TE-TU(0.98), DI-DE-RU(0.97)
+  U-*34-SI          3    2  WHO-SLOT    0.41  0.46  suggestive    A-KA-RU(0.70), KA-NA(0.70)
+
+  VALIDATED assignments at slot granularity, by class:
+    WHAT-SLOT    21 types
+
+  Face validity (no part of the gate, reported for transparency): the
+  highest-frequency single-sign words on Wa-nodules (KU, KA, RO, ZE ...)
+  attach to the WHO-SLOT anchors I-RA2 / SI-KA / DA-KA -- the R464 sole-tag
+  identity subsystem -- while ledger-sigla single signs and bare *NNN that
+  head quantified entries attach to the WHAT-SLOT (commodity-column) anchors.
+  Both attachments reproduce what R464/R467/R478 established independently at
+  document level.
+
+==============================================================================
+7.  RECOMPUTED R490 COVERAGE  (question d, hedged)
+==============================================================================
+
+  TYPE level (N=1252):
+    R490 baseline       : READ 81 (6.5%)  FUNCTION 897 (71.6%)  OPAQUE 274 (21.9%)
+    + six-class moves   : 2 types  ->  FUNCTION 71.8%  OPAQUE 21.7%
+    + slot-class moves  : 21 types  ->  FUNCTION 73.3%  OPAQUE 20.2%
+      (strict variant, VALIDATED-HIGH only: 11 types -> OPAQUE 21.0%)
+  TOKEN level (lexical content tokens, N=3610):
+    R490 baseline       : FUNCTION 1631 (45.2%)  OPAQUE 1409 (39.0%)
+    + slot-class moves  : FUNCTION 1911 (52.9%)  OPAQUE 1129 (31.3%)
+
+  HEDGE (read before quoting). Moved types enter a NEW sub-tier,
+  'FUNCTION-assigned (distributional class, R537-validated)': each carries a
+  SLOT-BEHAVIOUR label whose held-out error rate is calibrated (the
+  per-assignment confidence column), NOT a per-word certainty, and NOT parity
+  with R490's curated rule-based assignments. The six-class labels mandated
+  for this round certify 2 types; the coarser R478 slot labels (WHO-SLOT /
+  WHAT-SLOT), run as a disclosed secondary, certify 21. The R490 baseline
+  remains the citable scorecard; the R537 lines are its best-supported,
+  validation-gated extension.
+
+==============================================================================
+8.  LIMITS AND FAILURE-MODE HONESTY  (question e)
+==============================================================================
+
+  Out of reach at this corpus size (no propagation possible):
+    opaque hapax (occ==1)                    :  184 types
+    opaque occ==2                            :   25 types
+    occ>=3, only SUGGESTIVE at six classes   :   63 types
+    occ>=3, only SUGGESTIVE at slot classes  :   44 types
+  => 209/274 opaque types (76%) are below the occurrence floor for
+     ANY distributional class assignment (the R497 hapax-tail bound);
+     the achievable ceiling at this corpus size is therefore 65 types
+     (24% of the opaque tier), of which 21/65 were certified at
+     slot granularity and 2/65 at the mandated six-class granularity.
+
+  Why six-class certification is so much weaker than the gate: the aggregate
+  signal (z=+5 to +8 vs the null) is carried by the WHO-vs-WHAT-vs-FORMULA
+  axes, while the six-class cut also demands distinctions the script itself
+  does not write distributionally -- classifier-vs-commodity (same pre-numeral
+  column), operator/toponym-vs-name (same written slot, the R477 crux). The
+  classifier dilutes its votes across those unseparable labels and no
+  class-conditional cell reaches the 0.70 precision bar.
+
+  Anchor-label caveat: the PN-SLOT/WHO anchor label is R490's form+slot rule,
+  which R483 showed conflates contributor names, hoisted commodities and
+  section heads in the same written slot. What R537 validates is
+  recoverability of THAT accounting layer; an opaque type assigned
+  'WHO-slot-like' inherits exactly that slot ambiguity, no more.
+
+  What would move the residue further: more text (the occ<3 wall is absolute
+  and covers 76% of the opaque tier), or new document classes that break the
+  WHO-vs-WHAT head tie on bare entry lines (R477 crux) -- not a better
+  classifier on this corpus.
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+  THE GATE. Held-out label recovery on known types BEATS the frequency-matched
+  label-shuffle null at both granularities: six-class micro 0.576 vs null
+  0.424 (p=0.000999, z=+5.2; macro-F1 0.313 vs 0.168, p=0.000999, z=+8.2;
+  majority baseline 0.467); R478 slot granularity micro 0.672 vs null 0.489
+  (p=0.000999, z=+6.1; majority 0.457). Distribution alone carries real,
+  validated function-class signal in this corpus.
+
+  At the mandated SIX-CLASS granularity, 2 of 65 eligible opaque types reach a
+  VALIDATED tier (COMMODITY 2), moving the TYPE-level scorecard to FUNCTION
+  71.8% / OPAQUE 21.7%.
+
+  At the COARSER R478 slot granularity (disclosed post-hoc, separately gated),
+  21 of the 65 occ>=3 opaque types are certified (WHAT-SLOT 21; calibrated
+  confidence 0.72-0.90) -- all on the WHAT (commodity-column) side: the
+  high-frequency ledger sigla (NI, TE, KI, O, DI, RE ...) and recurring bare
+  *NNN. The WHO-side single-sign nodule tags (KU, KA, RO, ZE ...) DO attach to
+  the R464 WHO-tag anchors I-RA2/SI-KA, but their calibration cell sits just
+  below the 0.70 bar, so they stay SUGGESTIVE. Under the hedged extension the
+  TYPE-level scorecard moves from 6.5/71.6/21.9 (read/function/opaque) to
+  6.5/73.3/20.2, and lexical-token OPAQUE falls from 39.0% to 31.3%. These are
+  slot-behaviour labels with calibrated error rates -- no meaning, no reading,
+  no affiliation.
+
+  THE BOUND. 184 hapax + 25 two-occurrence opaque types (76% of the 274-type
+  opaque tier) are below the occurrence floor of any distributional method --
+  the R497 hapax-tail wall. The maximum coverage gain available to ANY
+  classifier at this corpus size is 65 types (5.2 points of the 21.9% opaque
+  share); R537 certifies 21 of them at slot granularity and 2 at six-class
+  granularity. The residual opaque tail is bounded by DATA, not by method.
+
+==============================================================================
+END OF R537 REPORT
+==============================================================================
