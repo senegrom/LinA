@@ -1,0 +1,539 @@
+==============================================================================
+R533 -- ARCHIVE-LEVEL FLOW RECONCILIATION
+        (do receipts, totals and deficits balance as ONE accounting
+         system at the scale of the whole HT archive?)
+==============================================================================
+
+Corpus: E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records; 1442 admin docs harvested)
+
+WHAT IS NEW.  R459/R469/R475/R506 established the operator semantics
+TABLET-LOCALLY (KU-RO=total, PO-TO-KU-RO=grand total, KI-RO=owed,
+SA-RA2=allocation header, A-DU=assessment-genre heading/toponym).
+This round is the first ARCHIVE-LEVEL reconciliation: per commodity,
+across all HT documents, do the operator-context magnitudes cohere as
+a flow system (assessed = delivered + owed; totals ~ sums), or are
+the operators tablet-local bookkeeping with no archive aggregation?
+
+FRACTION POLICY (R468/R507, reused): 'full' = editor fraction values
+(only J=1/2 is robustly pinned; U+10744=1/8 pinned; U+10743=1/4 and
+U+10749=3/20 pinned at N=1; the rest are editor attributions); 'int'
+= integer backbone only (sensitivity).  Raw fraction glyphs valued
+only from r507-pinned codepoints, else flagged unvalued (lower bound).
+R464 GUARD: numerals via str.isdecimal() only; *NNN ids and subscript
+digits (PA3, RA2, SA-RA2's 2) are NEVER numerals; 'double mina' is a
+weight label, not a value.
+FIREWALL: administrative-economics only; no affiliation, no phonetics.
+
+==============================================================================
+SECTION 0 -- HT LINE HARVEST AND OPERATOR-CONTEXT CENSUS
+==============================================================================
+
+HT admin docs: 1092 (most are one-sign Wa nodules, R450); quantity-
+bearing docs: 189 (182 of them tablets).  Lacunae-bearing (damage
+marker anywhere on the doc): 170/1092 admin docs; 146/182 = 80% of the
+quantity-bearing tablets -- the archive is mostly damaged at doc
+level, so the honest sensitivity unit is the NUMERIC-CLEAN LINE
+(damage marker on a numeral glyph), reported throughout.
+HT quantity-bearing lines (full policy): 944   numeric-damaged: 194
+Lines with an UNVALUED fraction glyph (sum = lower bound): 12
+
+Operator context of each quantity-bearing line (mutually exclusive):
+  PLAIN   = ordinary entry line
+  SARA2   = line headed by SA-RA2 (R506 allocation header)
+  SARA2C  = numeral-only continuation of a value-less SA-RA2 line
+  KIRO    = line carrying KI-RO and a value (owed amount / residual)
+  KIROSUB = entry inside a KI-RO-headed arrears sublist (R469 form,
+            armed only when closed by its own KU-RO: HT88, HT94b)
+  KURO    = KU-RO total line   POTO = PO-TO-KU-RO grand-total line
+
+  PLAIN    lines=872  docs=188
+  SARA2    lines=15   docs=15 
+  SARA2C   lines=1    docs=1  
+  KIRO     lines=10   docs=6  
+  KIROSUB  lines=11   docs=2  
+  KURO     lines=33   docs=30 
+  POTO     lines=2    docs=2  
+
+Doc-level flags at HT: A-DU docs=7, SA-RA2 docs=20, KI-RO docs=12,
+KU-RO docs=33, PO-TO-KU-RO docs=2.  (Doc flags use ALL lines incl.
+value-less damaged operator lines; the line census above counts only
+lines that still carry a value.)
+OPERATOR COVERAGE of the archive: 57/189 quantity-bearing docs (30%)
+carry at least one operator (KU-RO/KI-RO/SA-RA2/A-DU); they hold
+14384 of the 23766 valued units = 61% of the booked mass.  The
+operator system thus touches a MINORITY of documents but the
+mass-heavy ones.
+
+NOTE: the 2 KU-RO lines that close KI-RO arrears sublists (HT88 6,
+HT94b 5) are counted as KURO; they are deficit sub-account totals
+(11 units of the KURO mass is arrears-subtotal, flagged here once).
+
+INT-POLICY SENSITIVITY (drop ALL fractions, R459 integer backbone):
+  op       full-mass    int-mass
+  PLAIN      17099.8       17030
+  SARA2       1369.2        1368
+  KIRO         667.1         665
+  KURO        4081.4        4079
+  POTO         548.5         548
+  archive KI-RO/KU-RO mass ratio: full=0.163  int=0.163 -- every
+  headline below is carried by the integer backbone; the unpinned
+  fraction values (R468/R507) move nothing material.
+
+==============================================================================
+SECTION A -- THE COMMODITY x OPERATOR QUANTITY MATRIX (HT)
+==============================================================================
+
+------------------------------------------------------------------------------
+A1. STRICT attribution (R475: on-line logogram else immediate bare header)
+------------------------------------------------------------------------------
+  commodity                   PLAIN         SARA2*       KIRO+SUB             KURO       POTO
+  (untagged)     3546+13/240(n372,d93)         20(n1) 259+1/10(n19,d2) 2851+1/2(n21,d3)     97(n1)
+  GRA grain      4140+1/16(n67,d14)       1084(n8)              .       100(n1,d1)          .
+  *815 obj                 3710(n4)              .              .                .          .
+  VIN wine       545+143/240(n43,d7)              .              .      162+1/4(n2) 451+1/2(n1,d1)
+  VIR people        777+1/8(n29,d3)        235(n1)              .                .          .
+  *307 obj          414+1/2(n17,d3)              .              .       557(n3,d1)          .
+  OLE oil        885+15/16(n96,d14)          1(n1)              .                .          .
+  FIG figs(NI)   858+19/240(n40,d12)              .              .                .          .
+  KU                478+3/4(n10,d5)              .              .                .          .
+  *188 obj          55+3/16(n10,d2)              .        400(n1)                .          .
+  *516 obj          237+3/4(n11,d3)              .              .           30(n1)          .
+  OLIV olives       173+1/6(n14,d1)              .              .       93+1/2(n1)          .
+  *304 obj          141+2/3(n24,d2)              .              .           97(n1)          .
+  *305 obj          127+1/2(n11,d3)              .              .                .          .
+  *86 obj            118+1/2(n8,d2)              .              .                .          .
+  *330 obj          113+1/16(n2,d1)              .              .                .          .
+  *401 obj         104+17/20(n5,d1)              .              .                .          .
+  *341 obj                  100(n1)              .              .                .          .
+  *414 obj                        .              .              .          100(n1)          .
+  *318 obj            87+1/2(n9,d5)              .              .                .          .
+  CYP spice          48+5/12(n9,d2)  28+3/4(n4,d2)          8(n1)                .          .
+  *327 obj                   75(n3)              .              .                .          .
+  *346 obj                    8(n4)              .              .           65(n1)          .
+  *22F obj                57(n2,d1)              .              .                .          .
+  *308 obj          25+11/12(n6,d1)        1/2(n1)              .    25+1/6(n1,d1)          .
+  *312 obj            50+1/4(n6,d1)              .              .                .          .
+  *410 obj                45(n3,d3)              .              .                .          .
+  *306 obj                33(n9,d1)              .              .                .          .
+  *301 obj           24+9/20(n9,d1)              .              .                .          .
+  (cells: quantity-sum(full policy)(n lines, d damaged); '.'=empty;
+   rows below 20 units suppressed after the first 16)
+
+  STRICT attribution leaves most KI-RO mass untagged (the deficit
+  lines rarely name their commodity on-line -- R469).  For archive
+  reconciliation we add a DOC-LEVEL fallback: an untagged line takes
+  the document's DOMINANT commodity (largest strictly-tagged mass)
+  only when that dominance is real (tagged mass >=5 units and >=50%
+  share).  Flagged LOOSER -- both matrices reported.
+
+------------------------------------------------------------------------------
+A2. DOC-LEVEL attribution (untagged lines take the doc-dominant commodity)
+------------------------------------------------------------------------------
+  commodity                   PLAIN         SARA2*       KIRO+SUB             KURO       POTO
+  GRA grain       4767+1/5(n96,d18)       1084(n8)         37(n1)      1160(n2,d1)          .
+  *815 obj                 3710(n4)              .              .                .          .
+  (untagged)     1773+29/80(n219,d63)              .        202(n6)   430+1/2(n9,d1)          .
+  VIR people        951+7/8(n46,d4)        255(n2)          6(n6)          344(n5)          .
+  *307 obj              547(n32,d6)              .              .       848(n4,d1)          .
+  FIG figs(NI)   961+19/240(n55,d17)              .              .       402(n1,d1)          .
+  VIN wine        676+33/40(n56,d8)              .              .      162+1/4(n2) 451+1/2(n1,d1)
+  OLE oil        943+15/16(n109,d18)          1(n1)              .                .          .
+  *188 obj        60+91/240(n14,d2)              .     405(n2,d1)           20(n1)          .
+  KU                478+3/4(n10,d5)              .              .                .          .
+  *86 obj           258+1/2(n12,d2)              .              .          180(n1)          .
+  *516 obj          252+3/4(n12,d4)              .              .           30(n1)          .
+  OLIV olives       173+1/6(n14,d1)              .  9+1/10(n5,d1)       93+1/2(n1)          .
+  CYP spice       130+11/12(n15,d4)  28+3/4(n4,d2)          8(n1)       100(n1,d1)          .
+  *304 obj          141+2/3(n24,d2)              .              .           97(n1)          .
+  *346 obj                    8(n4)              .              .           65(n1)     97(n1)
+  *305 obj          139+1/2(n13,d3)              .              .                .          .
+  *414 obj                20(n3,d2)              .              .          100(n1)          .
+  *318 obj         116+2/15(n13,d6)              .              .                .          .
+  *330 obj          113+1/16(n2,d1)              .              .                .          .
+  *401 obj         104+17/20(n5,d1)              .              .                .          .
+  *341 obj                  100(n1)              .              .                .          .
+  *332 obj                94(n3,d1)              .              .                .          .
+  *312 obj           83+1/2(n11,d1)              .              .                .          .
+  *22F obj                80(n3,d2)              .              .                .          .
+  *327 obj                   75(n3)              .              .                .          .
+  *301 obj         73+19/20(n15,d2)              .              .                .          .
+  *306 obj               47(n14,d1)              .              .           24(n1)          .
+  *308 obj          25+11/12(n6,d1)        1/2(n1)              .    25+1/6(n1,d1)          .
+  *410 obj                45(n3,d3)              .              .                .          .
+  *406VAS obj             30(n5,d1)              .              .                .          .
+  *21F obj          26+1/16(n14,d1)              .              .                .          .
+  (cells: quantity-sum(full policy)(n lines, d damaged); '.'=empty;
+   rows below 20 units suppressed after the first 16)
+
+------------------------------------------------------------------------------
+A3. DOC-LEVEL, NUMERIC-CLEAN subset only (damage sensitivity)
+------------------------------------------------------------------------------
+  commodity                   PLAIN         SARA2*       KIRO+SUB             KURO       POTO
+  GRA grain        4216+13/240(n78)       1084(n8)         37(n1)         1060(n1)          .
+  *815 obj                 3710(n4)              .              .                .          .
+  (untagged)       1222+13/24(n156)              .        202(n6)      410+1/2(n8)          .
+  VIR people           931+3/4(n42)        255(n2)          6(n6)          344(n5)          .
+  *307 obj                 431(n26)              .              .          782(n3)          .
+  VIN wine            592+3/40(n48)              .              .      162+1/4(n2)          .
+  OLE oil             674+3/16(n91)          1(n1)              .                .          .
+  *188 obj          41+211/240(n12)              .        400(n1)           20(n1)          .
+  *86 obj              255+1/2(n10)              .              .          180(n1)          .
+  FIG figs(NI)     402+211/240(n38)              .              .                .          .
+  OLIV olives          172+1/6(n13)              .     3+1/10(n4)       93+1/2(n1)          .
+  *304 obj           139+11/12(n22)              .              .           97(n1)          .
+  *346 obj                    8(n4)              .              .           65(n1)     97(n1)
+  *305 obj             134+1/2(n10)              .              .                .          .
+  *516 obj               90+3/4(n8)              .              .           30(n1)          .
+  *330 obj                  113(n1)              .              .                .          .
+  *414 obj                    8(n1)              .              .          100(n1)          .
+  *401 obj            101+17/20(n4)              .              .                .          .
+  *341 obj                  100(n1)              .              .                .          .
+  *332 obj                   91(n2)              .              .                .          .
+  KU                     82+3/4(n5)              .              .                .          .
+  *312 obj              78+1/2(n10)              .              .                .          .
+  *327 obj                   75(n3)              .              .                .          .
+  CYP spice           47+11/12(n11)     10+1/4(n2)          8(n1)                .          .
+  *306 obj                  40(n13)              .              .           24(n1)          .
+  *301 obj              57+3/4(n13)              .              .                .          .
+  *318 obj             41+19/30(n7)              .              .                .          .
+  *406VAS obj                28(n4)              .              .                .          .
+  *22F obj                   27(n1)              .              .                .          .
+  *308 obj               21+3/4(n5)        1/2(n1)              .                .          .
+  *21F obj             20+1/16(n13)              .              .                .          .
+  (cells: quantity-sum(full policy)(n lines, d damaged); '.'=empty;
+   rows below 20 units suppressed after the first 16)
+
+------------------------------------------------------------------------------
+A4. DOC-CONTEXT VIEW: plain-entry mass by document flag (non-exclusive)
+------------------------------------------------------------------------------
+  doc flag             docs  entryMass | GRA grai  OLE oil OLIV oli VIN wine FIG figs CYP spic VIR peop (untagge
+  A-DU docs               7   1021+1/6 |      845        0        0        1       11        0       26       60
+  SA-RA2 docs            19 2270+13/40 |      788      427        1       36       82        4      565        0
+  KI-RO docs             12 2648+21/80 |     1872        1       94        9       14        4       26      569
+  KU-RO docs             33 3080+19/40 |      402       23       96      168      501       93      564      335
+  no-operator docs      132  9382+1/12 |     1539      500       76      479      414       34       23      824
+  (entryMass = PLAIN lines only, doc-level attribution; a doc can
+   carry several flags, so rows overlap)
+
+==============================================================================
+SECTION B -- DEFICIT RATES:  KI-RO(owed) vs KU-RO(total) PER COMMODITY
+==============================================================================
+
+B1. QUANTITY ratio (doc-level attribution; full policy):
+  commodity       KIRO mass    n  KURO mass    n  KIRO/KURO  bootstrap 95% CI (2000 reps)
+  *188 obj           405.00    2      20.00    1     20.250  [0.500, 40.000]  UNDERPOWERED(n<5)
+  (untagged)         202.00    6     430.50    9      0.469  [0.009, 1.781]
+  GRA grain           37.00    1    1160.00    2      0.032  [0.017, 0.185]  UNDERPOWERED(n<5)
+  OLIV olives          9.10    5      93.50    1      0.097  [0.030, 0.210]  UNDERPOWERED(n<5)
+  CYP spice            8.00    1     100.00    1      0.080  [0.080, 0.080]  UNDERPOWERED(n<5)
+  VIR people           6.00    6     344.00    5      0.017  [0.010, 0.057]
+  *306 obj             0.00    0      24.00    1          0  no KI-RO mass
+  *307 obj             0.00    0     848.00    4          0  no KI-RO mass
+  FIG figs(NI)         0.00    0     402.00    1          0  no KI-RO mass
+  *86 obj              0.00    0     180.00    1          0  no KI-RO mass
+  VIN wine             0.00    0     162.25    2          0  no KI-RO mass
+  *304 obj             0.00    0      97.00    1          0  no KI-RO mass
+  *308 obj             0.00    0      25.17    1          0  no KI-RO mass
+  *414 obj             0.00    0     100.00    1          0  no KI-RO mass
+  *516 obj             0.00    0      30.00    1          0  no KI-RO mass
+  *346 obj             0.00    0      65.00    1          0  no KI-RO mass
+
+  READING.  KI-RO mass is concentrated on a handful of lines (R469:
+  16 occurrences corpus-wide).  Most commodity cells lack EITHER the
+  deficit OR the total side, so the per-commodity quantity ratio is
+  mostly UNDEFINED -- an honest archive-level finding in itself: the
+  deficit ledger and the totals ledger barely overlap by commodity.
+
+B2. PRESCRIBED PERMUTATION NULL (>=2000 perms): operator labels
+    shuffled over quantity-bearing lines WITHIN commodity;
+    statistic = n-weighted variance of per-commodity deficit share
+    (KIRO mass / all-line mass).
+    commodities included (>=5 lines, >=1 KI-RO line): (untagged), VIR people, CYP spice, GRA grain, OLIV olives, *188 obj
+    observed weighted variance of deficit share = 0.02339
+    permutation p (share heterogeneity >= observed) = 0.1099
+    per-commodity deficit share + its own within-commodity null
+    percentile (= fraction of perms with share <= observed; ~0 =
+    deficit lines carry unusually SMALL values, ~1 = unusually
+    LARGE):
+      (untagged)     deficit share=0.084  null pct=0.956  (n=234)
+      VIR people     deficit share=0.004  null pct=0.000  (n=59)
+      CYP spice      deficit share=0.030  null pct=0.712  (n=21)
+      GRA grain      deficit share=0.005  null pct=0.746  (n=107)
+      OLIV olives    deficit share=0.033  null pct=0.028  (n=20)
+      *188 obj       deficit share=0.834  null pct=0.959  (n=17)
+    READING.  No uniform deficit-rate regime: within VIR and OLIV
+    the KI-RO-labelled lines are systematically SMALL (1-unit
+    arrears entries, fractional residuals; null pct ~0), while the
+    *188 cell is one huge standalone owed line (HT15 KI-RO 400).
+    Global heterogeneity does not clear the null (p above).
+    CAVEAT: only 6 commodities qualify and the cells are tiny --
+    the prescribed within-commodity shuffle is UNDERPOWERED;
+    treat p as descriptive.
+
+B3. DOC-PRESENCE PERMUTATION (powered variant, >=2000 perms):
+    per commodity, share of HT quantity-bearing docs carrying that
+    commodity which also carry KI-RO; null = KI-RO doc-flags shuffled
+    over the HT doc pool (doc structure held fixed).
+    HT quantity-bearing docs=189, of which KI-RO docs=12 (rate 0.063)
+    commodity        docs KI-RO docs   KI-RO rate
+    GRA grain          42          2        0.048
+    OLE oil            36          1        0.028
+    OLIV olives        10          1        0.100
+    VIN wine           23          1        0.043
+    FIG figs(NI)       33          2        0.061
+    CYP spice          13          1        0.077
+    VIR people         19          1        0.053
+    chi-square-like heterogeneity stat = 1.41 ; permutation p = 0.9815
+    wine-vs-grain contrast: VIN rate - GRA rate = -0.004
+      two-sided permutation p = 0.9910
+
+==============================================================================
+SECTION C -- THE FLOW HYPOTHESIS:  assessed ~ delivered + owed
+==============================================================================
+
+Census first: how many HT documents/dossiers even PERMIT the test?
+
+  KI-RO dossiers (sides joined): 11
+  dossier      sides                  KU-RO  KIROval  KIROsub  plain lacuna
+  HT1          HT1                        -        Y        -      Y 
+  HT117        a+b                        Y        -        -      Y 
+  HT123+124    a+b                        Y        Y        -      Y DMG
+  HT15         HT15                       -        Y        -      Y DMG
+  HT30         HT30                       -        Y        -      Y DMG
+  HT34         HT34                       -        Y        -      Y DMG
+  HT37         HT37                       -        -        -      Y DMG
+  HT55         a+b                        -        -        -      Y DMG
+  HT88         HT88                       Y        -        Y      Y 
+  HT93         a+b                        -        -        -      Y DMG
+  HT94         a+b                        Y        -        Y      Y DMG
+
+  => dossiers with KU-RO + valued KI-RO (or sublist) + plain entries
+     (the minimum for ANY balance test): N = 3
+
+------------------------------------------------------------------------------
+C1. FLAT BALANCE on eligible dossiers:  KU-RO ?= plain + KI-RO
+------------------------------------------------------------------------------
+  HT123+124    plain=147+103/120 KI-RO=14+1/10  KU-ROs=HT123+124a@12=93+1/2, HT123+124a@14=25+1/6, HT123+124b@10=20
+      sum(KU-RO) - plain          = -9+23/120
+      sum(KU-RO) - plain - KI-RO  = -23+7/24   MISMATCH
+      [lacunae-bearing dossier -- treat as damaged]
+  HT88         plain=33         KI-RO=6        KU-ROs=HT88@10=6
+      sum(KU-RO) - plain          = -27
+      sum(KU-RO) - plain - KI-RO  = -33   MISMATCH
+  HT94         plain=143+13/15  KI-RO=5        KU-ROs=HT94a@5=110, HT94b@6=5
+      sum(KU-RO) - plain          = -28+13/15
+      sum(KU-RO) - plain - KI-RO  = -33+13/15   MISMATCH
+      [lacunae-bearing dossier -- treat as damaged]
+
+  VERDICT C1: 0/3 eligible dossiers close -- but the deeper finding
+  is STRUCTURAL: in HT88 and HT94 the only surviving KU-RO is the
+  arrears sublist's OWN subtotal (KI-RO heads N debtors x1 -> KU-RO N,
+  EXACT 2/2, R469), i.e. a DIFFERENT TIER from the dossier's
+  deliveries; HT123+124 has column totals for OLIV/*308 but its KI-RO
+  column is an independent residual (C3).  NO HT dossier carries a
+  document-level total that embraces deliveries AND deficits, so the
+  clean flat-balance N is effectively ZERO -- the apparent MISMATCHes
+  above are tier-mixing, not failed scribal arithmetic.
+
+------------------------------------------------------------------------------
+C2. ASSESSED-HEADER TEST:  doc-initial quota ?= deliveries + owed
+------------------------------------------------------------------------------
+  Eligibility: doc-initial line carries a commodity + integer (the
+  assessment-candidate), >=1 delivery entry follows, and a valued
+  KI-RO or KI-RO sublist closes the doc.  Census over ALL HT docs:
+  eligible docs: N = 3
+    HT88     assessed[VIR people A-DU VIR+KA 20] = 20     deliveries(2)=13     owed(6)=6    
+             assessed - delivered - owed = +1   NEAR(|r|<=1)
+    HT123+124a assessed[OLIV olives KI-TA-I OLIV 31] = 31     deliveries(1)=8+1/4  owed(5)=9+1/10
+             assessed - delivered - owed = +13+13/20   MISMATCH   [lacunae-bearing]
+    HT123+124b assessed[*188 obj *188-*308 11] = 11     deliveries(7)=17+113/120 owed(1)=5    
+             assessed - delivered - owed = -11+113/120   MISMATCH   [lacunae-bearing]
+
+  STRUCTURAL TRIAGE of the 3 census hits.  HT123+124a and
+  HT123+124b are FALSE eligibles: their doc-initial quantified line is
+  the first ROW of the R469 per-name table, not a quota header, so the
+  'assessed' slot is spurious there.  The ONE genuine quota-header
+  document is HT88 -- the A-DU assessment-genre opener (R506) 'A-DU
+  VIR+KA 20', then named deliveries 6+7=13, then a KI-RO arrears
+  sublist of 6 -- and it balances to within ONE unit:
+      20 (assessed) vs 13 (delivered) + 6 (owed) = 19,  residual +1.
+  VERDICT C2: genuine assessed=delivered+owed documents: N=1 (HT88),
+  NEAR-closure (+1).  A single suggestive flow document -- the flow
+  identity is attested as a DOCUMENT GENRE exactly once, never as an
+  archive-wide accounting rule.  (N=1: hard-hedged, not hardened.)
+
+------------------------------------------------------------------------------
+C3. THE ONE EXPLICIT TRIPLE (HT123+124a): per-row OLIV - *308 ?= KI-RO
+------------------------------------------------------------------------------
+    KI-TA-I    OLIV=31       *308=8+1/4    KI-RO=1+3/10   a-b=22+3/4    no
+    PU-VIN     OLIV=31+1/2   *308=8+3/4    KI-RO=3/10     a-b=22+3/4    no
+    SA-RU      OLIV=16       *308=4+1/6    KI-RO=3/4      a-b=11+5/6    no
+    DA-TU      OLIV=15       *308=4+1/4    KI-RO=3/4      a-b=10+3/4    no
+    per-row identity holds: 0/4  (R469 NULL re-confirmed:
+    OLIV and *308 are different measures; KI-RO is an independent
+    small residual, not the arithmetic difference)
+
+==============================================================================
+SECTION D -- OPERATOR SCALE COHERENCE (rank tests, R459 tier link)
+==============================================================================
+
+Value pools (HT, full policy):
+  PLAIN  n=872  median=4.00     mean=19.6      max=3000
+  SARA2  n=16   median=10.00    mean=85.6      max=976
+  KIRO   n=21   median=1.00     mean=31.8      max=400
+  KURO   n=33   median=87.00    mean=123.7     max=1060
+  POTO   n=2    median=274.25   mean=274.2     max=452
+
+  (KI-RO pool is BIMODAL per R469: 1-unit arrears entries and
+   fractional residuals at the bottom, standalone owed lines 197/400
+   at the top -- the rank tests below are read with that in mind.)
+
+D1. Mann-Whitney rank tests (perm p, 4000 shuffles, two-sided):
+  SA-RA2 vs KU-RO              n=16 vs 33  med 10.0 vs 87.0  z=-3.44  p_perm=0.0007
+                               clean-only: n=14 vs 27  z=-2.88  p_perm=0.0035
+      SA-RA2 sits BELOW the totals tier (med 10 vs 87)
+  SA-RA2 vs PLAIN entries      n=16 vs 872  med 10.0 vs 4.0  z=+2.21  p_perm=0.0270
+                               clean-only: n=14 vs 689  z=+2.14  p_perm=0.0355
+      entry-TIER but upper-range: larger than the median entry
+  KI-RO vs KU-RO               n=21 vs 33  med 1.0 vs 87.0  z=-4.82  p_perm=0.0002
+                               clean-only: n=19 vs 27  z=-4.37  p_perm=0.0002
+      deficit lines sit far below totals
+  KI-RO vs PLAIN entries       n=21 vs 872  med 1.0 vs 4.0  z=-2.08  p_perm=0.0407
+                               clean-only: n=19 vs 689  z=-2.15  p_perm=0.0325
+      below typical entries (the 1-unit arrears + residual mode)
+  KU-RO vs PLAIN entries       n=33 vs 872  med 87.0 vs 4.0  z=+7.98  p_perm=0.0002
+                               clean-only: n=27 vs 689  z=+7.13  p_perm=0.0002
+      totals sit above entries -- the R459 hierarchy, archive-wide
+
+  SCALE VERDICT: a three-tier magnitude structure, archive-wide:
+  KI-RO (med 1) < PLAIN entries (med 4) ~< SA-RA2 (med 10) << KU-RO
+  (med 87) < PO-TO-KU-RO.  SA-RA2 allocations are entry-tier objects
+  (upper range), NOT totals -- R506's tablet-level reading holds at
+  archive scale; KU-RO/PO-TO-KU-RO are a separate magnitude tier
+  (R459 hierarchy).
+
+D2. Same-commodity check (GRA, doc-level attribution):
+  GRA SA-RA2 lines: n=8  values=[2.0, 5.0, 10.0, 10.0, 20.0, 20.0, 41.0, 976.0]
+  GRA KU-RO lines : n=2  values=[100.0, 1060.0]   <- UNDERPOWERED (n<5)
+  GRA SA-RA2 vs GRA plain entries: n=8 vs 96  z=+0.57  p_perm=0.5849
+
+D3. SA-RA2 DOC TOTALS vs KU-RO totals (is the allocation DOCUMENT
+    on the totals tier even if the line is not?):
+  SA-RA2 doc totals (plain+SA-RA2 mass per doc): n=20 median=47.1
+  vs KU-RO totals: n=33 median=87.0   z=+0.31  p_perm=0.7506
+  bootstrap 95% CI of mass ratio sum(SA-RA2 docs)/sum(KU-RO): [0.36, 2.04]
+  READING: the allocation DOCUMENT as a whole is total-tier (its doc
+  mass is statistically indistinguishable from KU-RO magnitudes, CI
+  spans 1) even though the SA-RA2 LINE is one entry among its lines --
+  the operators are coherent as TIERS of one ledger world, without any
+  cross-document arithmetic linking them.
+
+==============================================================================
+SECTION E -- KHANIA CONTRAST (R450/R467 roundel system)
+==============================================================================
+
+KH admin docs harvested: 225  (quantity-bearing: 75, of which tablets
+74; roundels carry no written numerals -- R450: quantity rides on
+impression counts, not script).
+
+Operator presence at KH (token occurrences on admin docs):
+  KU-RO        occurrences=0  docs=NONE
+  KI-RO        occurrences=0  docs=NONE
+  PO-TO-KU-RO  occurrences=0  docs=NONE
+  SA-RA2       occurrences=0  docs=NONE
+  A-DU         occurrences=2  docs=['KH11', 'KH23']
+
+KH commodity x operator matrix (strict attribution):
+  every KH quantity-bearing line is op=PLAIN: YES
+  commodity       lines   mass(full)
+  (untagged)         62 1314+103/240
+  VIR people          8     227+1/16
+  GRA grain           9          178
+  CYP spice          56    121+59/80
+  KU                  2           40
+  *306 obj            6       23+1/2
+  FIG figs(NI)       15       22+1/3
+  OLE oil             8      21+7/15
+  *21F obj            1           10
+  *401 obj            8        7+1/8
+  VIN wine            8    6+227/240
+  *334 obj            2            5
+  A-DU docs at KH: KH11, KH23 (entry mass on them: 16+9/16) -- A-DU is
+  the ONE multi-site chancery candidate, and R506 tilts it TOPONYM.
+
+E1. Is the operator absence at KH explainable by sampling?
+    Null: the HT+KH operator-bearing tablets are exchangeable across
+    the combined quantity-bearing TABLET pool; >=2000 shuffles.
+    pool: HT quantity tablets=182 + KH quantity tablets=74;
+    operator-bearing tablets (KU-RO/KI-RO/SA-RA2) = 53, ALL at HT.
+    expected at KH under exchangeability ~ 15.3; observed = 0.
+    permutation P(KH gets 0) = 0.00050  (0/2000 shuffles)
+    FAIRNESS CAVEAT: KH tablets are shorter (median valued lines
+    2 vs 4 at HT) and damaged (lacunae 100% vs 80%): some KH
+    'absence' is fragment truncation.  Robustness: restricting the
+    pool to KH tablets with >=3 valued lines leaves 26 KH docs --
+    still ZERO carry any operator.  The operator superstructure is
+    an HT-chancery practice (with PH(?)31a KU-RO as the single
+    admin spillover outside HT; ZA15b KU-RO is on a stone vessel,
+    not an admin document).
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+1. MATRIX (a).  The HT archive books ~17100 notational units on plain
+   entry lines, ~1369 under SA-RA2 allocation lines, ~667 on KI-RO
+   deficit lines, ~4081 on KU-RO total lines (unit sizes unknown --
+   R475 caveat; vessel COUNTS like HT31's 3000 included as counts).
+   Operator mass is commodity-CONCENTRATED and LOPSIDED: SA-RA2 is a
+   GRA-led instrument (GRA 1084 of its ~1369, dominated by HT102's
+   976) with a CYP/VIR sideline; KI-RO mass sits on *188 (400, HT15),
+   untagged names (197, HT1) and GRA/OLIV/CYP scraps; KU-RO mass is
+   spread over GRA/*307/VIR/FIG/VIN.  Most commodity x operator cells
+   are EMPTY -- the operators do not tile the commodity space.
+2. DEFICIT RATE (b).  Archive-wide KI-RO/KU-RO mass ratio = 0.163
+   (bootstrap 95% CI [0.01, 0.50], driven by HT15's 400).  Per
+   commodity the quantity ratio is mostly UNDEFINED (deficit and
+   total ledgers barely overlap: *188 has deficits 405 vs totals 20;
+   VIN/FIG/*307 have totals but ZERO deficits).  The prescribed
+   within-commodity label permutation finds NO significant deficit-
+   share heterogeneity (p=0.110, UNDERPOWERED, B2); the powered doc-
+   presence permutation finds KI-RO presence FLAT across commodities
+   (p=0.982; wine-vs-grain contrast p=0.991, B3).  No commodity-specific
+   collection regime is detectable -- deficit recording follows the
+   document, not the commodity.
+3. FLOW ADDITIVITY (c).  Census: 11 KI-RO dossiers; 3 carry the
+   minimum (KU-RO + valued KI-RO + entries) for ANY balance test, and
+   in ALL of them the KU-RO is tier-mixed (arrears-sublist subtotal
+   or column total), so the clean flat-balance N = 0 (C1).  The
+   genuine assessed-header documents number N = 1 (HT88: A-DU VIR+KA
+   20 = 13 delivered + 6 owed, residual +1, NEAR) -- the flow identity
+   exists as a document GENRE once, never as an archive rule (C2/C3).
+4. SCALE (d).  Three coherent magnitude tiers archive-wide (D1):
+   KI-RO (med 1) < plain entries (med 4) ~< SA-RA2 (med 10, upper
+   entry range) << KU-RO (med 87; SA-RA2 vs KU-RO p=0.0007).  But the
+   SA-RA2 DOCUMENT total is KU-RO-scale (p=0.75, CI spans 1, D3):
+   operators are tiers of ONE ledger world (R459 hierarchy), with no
+   cross-document arithmetic linking them.
+5. KHANIA (e).  The operator system is ABSENT at KH: 0 of 74 KH
+   quantity tablets carry KU-RO/KI-RO/SA-RA2/PO-TO-KU-RO vs ~15
+   expected under exchangeability with HT (perm P(0) = 0.0005, E1);
+   only A-DU crosses sites (KH11/KH23, and R506 tilts it toponym).
+   Totalling/deficit/allocation is an HT-CHANCERY practice; KH runs a
+   roundel receipt regime with no written reconciliation layer
+   (fairness caveats: KH tablets shorter and more damaged; the zero
+   survives restriction to KH tablets with >=3 valued lines).
+6. NET VERDICT.  As an ACCOUNTING SYSTEM the archive does NOT
+   reconcile: no document aggregates across tablets (PO-TO-KU-RO is
+   dossier-local, N=2), per-commodity deficit/total ratios are mostly
+   undefined, deficit presence is commodity-flat, and the single
+   assessed=delivered+owed document closes only to +/-1.  What IS
+   archive-coherent is the magnitude TIERING of the operators.  The
+   operator labels are tablet-local instruments of a working ledger,
+   not entries in a balanced archive-level account.  All claims
+   administrative-economic; no affiliation, no phonetic readings;
+   small N hard-hedged throughout.
+
+==============================================================================
+END OF R533 RESULTS
+==============================================================================
