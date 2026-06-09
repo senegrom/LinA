@@ -1,0 +1,374 @@
+==============================================================================
+R529 -- LEAVE-HAGIA-TRIADA-OUT STRESS TEST OF THE HEADLINE CLAIMS
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Site split: rec['site'] == 'Haghia Triada' (exact; the only HT-form in the
+data; all HT*-prefixed ids carry it).  HT=1110  non-HT=611.
+Seed=529; permutation B=5000; bootstrap B=2000.
+R464 NUMERAL GUARD active in every numeral parse (letters/'*' tokens and
+subscript digits are sign-names, never numerals).
+
+NEW vs prior rounds: R485 split TRAIN/TEST at RANDOM by tablet (not by
+site); R489 resampled within the full corpus (unit=tablet, never site);
+R482 profiled sites but did not recompute the headline statistics on the
+non-HT stratum.  This round is the first systematic corpus-minus-HT
+re-derivation.  R462/R450/R467 are cited, not redone.
+
+DATA GUARD found this round: all 44 Zakros tablet-series records carry
+support='Stone vessel' (bulk tag) although they are the GORILA Kato
+Zakros page tablets; gate A (established) vs gate B (corrected) is
+reported for every non-HT statistic.
+
+==============================================================================
+CLAIM 1.  ADMIN ENTRY-TEMPLATE ORDER  PN < CLF < COM < NUM  (R478/R489)
+==============================================================================
+
+  Full-corpus headline (R478 RAW, re-derived in R489): C=0.9919
+  (1106/1115 pairs, 915 entries, 271 tablets).  R485 validated this
+  out-of-sample but with a RANDOM by-tablet split -- NOT a site holdout.
+  Here: HT-only vs non-HT decomposition + HT-trained -> non-HT transfer.
+  RAW (no hoisting) read; UNDAMAGED content entries; R464 numeral guard.
+
+  (gate note: 14 further non-HT docs have admin supports but
+   fail the established id-prefix gate -- tiny sites, kept out for
+   strict comparability with R478/R489: ['MI2', 'PA1', 'PYR1', 'PYR2', 'PYRWc4', 'SAMWa1', 'SAMWe4', 'THEfr.1', 'THEfr.2', 'THEfr.3', 'THEtab.4', 'THEtab.5'] ...)
+
+  -- REPRODUCTION (gate A = established support gate, R478/R489 pop.) --
+  [FULL corpus, gate A]
+     tablets contributing       : 271
+     entries (>=2 ordering slots): 915
+     concordant / discordant     : 1106 / 9   (pairs=1115)
+     C = 0.9919
+     cluster bootstrap over tablets (B=2000): 95% CI [0.9846, 0.9974]  (sd 0.0035)
+     reproduction vs published 915 entries / C=0.9919 : AGREES
+
+  -- HT-ONLY (gate A; identical under gate B) --
+  [HT only]
+     tablets contributing       : 163
+     entries (>=2 ordering slots): 651
+     concordant / discordant     : 781 / 5   (pairs=786)
+     C = 0.9936
+     cluster bootstrap over tablets (B=2000): 95% CI [0.9879, 0.9986]  (sd 0.0028)
+
+  -- NON-HT, gate A (established; Zakros tablets EXCLUDED by support tag) --
+  [non-HT, gate A]
+     tablets contributing       : 108
+     entries (>=2 ordering slots): 264
+     concordant / discordant     : 325 / 4   (pairs=329)
+     C = 0.9878
+     permutation null (5000x per-entry slot shuffles): null mean C=0.5004 (sd 0.0285); one-sided p=0.00020
+     cluster bootstrap over tablets (B=2000): 95% CI [0.9654, 1.0000]  (sd 0.0098)
+
+  -- NON-HT, gate B (corrected; + the 44 mis-supported Zakros tablets) --
+  [non-HT, gate B]
+     tablets contributing       : 132
+     entries (>=2 ordering slots): 355
+     concordant / discordant     : 432 / 10   (pairs=442)
+     C = 0.9774
+     permutation null (5000x per-entry slot shuffles): null mean C=0.4995 (sd 0.0246); one-sided p=0.00020
+     cluster bootstrap over tablets (B=2000): 95% CI [0.9424, 1.0000]  (sd 0.0150)
+
+  Pairwise precedence, non-HT gate A (A-before-B / B-before-A):
+      PN . CLF :    8 / 0     (n=8; majority PN<CLF at 100.0%)
+      PN . COM :   31 / 0     (n=31; majority PN<COM at 100.0%)
+      PN . NUM :   76 / 0     (n=76; majority PN<NUM at 100.0%)
+     CLF . COM :    2 / 0     (n=2; majority CLF<COM at 100.0%)
+     CLF . NUM :   57 / 1     (n=58; majority CLF<NUM at 98.3%)
+     COM . NUM :  150 / 1     (n=151; majority COM<NUM at 99.3%)
+     => derived total order: PN < CLF < COM < NUM   [MATCHES canon]
+
+  Pairwise precedence, non-HT gate B (A-before-B / B-before-A):
+      PN . CLF :   10 / 1     (n=11; majority PN<CLF at 90.9%)
+      PN . COM :   39 / 1     (n=40; majority PN<COM at 97.5%)
+      PN . NUM :  134 / 1     (n=135; majority PN<NUM at 99.3%)
+     CLF . COM :    4 / 1     (n=5; majority CLF<COM at 80.0%)
+     CLF . NUM :   61 / 2     (n=63; majority CLF<NUM at 96.8%)
+     COM . NUM :  181 / 1     (n=182; majority COM<NUM at 99.5%)
+     => derived total order: PN < CLF < COM < NUM   [MATCHES canon]
+
+  HT-TRAINED -> NON-HT TRANSFER (R485 Task-1 protocol, site-stratified):
+     order learned from HT entries only (651 entries): PN < CLF < COM < NUM
+     non-HT gate A: exact-order acc = 262/264 = 99.2%  (95% CI [97.3, 99.9]%)  random-permutation baseline = 46.4%  (repeat-slot auto-fails: 1)
+     non-HT gate B: exact-order acc = 352/355 = 99.2%  (95% CI [97.6, 99.8]%)  random-permutation baseline = 46.2%  (repeat-slot auto-fails: 2)
+
+  Non-HT DISCORDANT entries (gate B) -- every inversion, verbatim slots:
+     KH101        [Khania]  slot seq: NUM-COM
+     PH28b        [Phaistos]  slot seq: NUM-CLF-NUM-CLF
+     ZA6a         [Zakros]  slot seq: COM-NUM-CLF-NUM-PN
+
+  PER-SITE decomposition (gate B; RAW C):
+     site            tablets entries  conc disc      C
+     Haghia Triada      163     651   781    5  0.9936
+     Khania              50     128   157    1  0.9937
+     Zakros              24      91   107    6  0.9469
+     Phaistos            18      32    38    3  0.9268
+     Malia               14      27    31    0  1.0000
+     Tylissos             3      23    33    0  1.0000
+     Arkhalkhori          8      20    28    0  1.0000   [SMALL-N]
+     Palaikastro          2      14    14    0  1.0000   [SMALL-N]
+     Knossos              7       9     9    0  1.0000   [SMALL-N]
+     Petras               4       9    13    0  1.0000   [SMALL-N]
+     Gournia              2       2     2    0  1.0000   [SMALL-N]
+
+==============================================================================
+CLAIM 2.  KU-RO ARITHMETIC CLOSURE  (R397/R459/R489: 61.5% = 16/26)
+==============================================================================
+
+  R459 single-level STRUCTURAL read, fraction policy 'full' (the audited
+  R489 implementation, copied verbatim).  TESTABLE = undamaged + KU-RO
+  carries a numeral; CLOSED = |residual| <= 1.
+
+  REPRODUCTION (gate A, full corpus): 16/26 = 61.5% closed  (25 tablets)   [AGREES with published 16/26 = 61.5%]
+  HT-only  (gate A): 15/25 closed  (24 tablets)
+  non-HT   (gate A): 1/1 closed  (1 tablets)
+
+  ALL non-HT documents carrying an exact KU-RO token (any support):
+     PH(?)31a   site=Phaistos   support='Tablet'
+        structural sections: EXACT(model=column, KU-RO=1, items=1)
+        text: 𐝫 / A / RU CAPm+KU 1 / MA-DI *21M 1 / *22F / 𐄁 NE 1 / KU-PA₃-NU AU-SI-RE 1 / PA-TA-DA 1 / KU-RO CAPm+KU 1 / *21M 5 / *21F 3
+     ZA15b      site=Zakros     support='Stone vessel'
+        structural sections: MISMATCH(model=column, KU-RO=78, items=3)
+        text: KA-DI 𐄁 VIN 3 / — / KU-RO 𐄁 VIN 78 / VIN+RA 17
+     -> total non-HT KU-RO documents: 2   (vs 32 at HT)
+
+  non-HT (gate B, + Zakros tablets): 1/2 closed (2 tablets: ['PH(?)31a', 'ZA15b'])
+     exact binomial 95% CI for non-HT closure rate: [1.3, 98.7]%  (n=2)
+
+  ZA15 cross-face probe (the corrected-gate extra section):
+     ZA15b: KU-RO VIN 78; same-face items sum = 3 (KA-DI VIN 3) -> per-record MISMATCH.
+     ZA15a (other face) total of all numerals = 92.5 (+3 on face b = 95.5); 78 is NOT
+     reproduced by any simple face combination -> ZA15's KU-RO does
+     not verifiably close on the surviving text (faces damaged/partial).
+     The R459 per-record read cannot see cross-face structure -- a
+     method limit, flagged, not evidence against closure per se.
+
+  VERDICT (claim 2): UNDERPOWERED outside HT.  HT carries 25 of the 26 testable sections (closing 15/25); the non-HT
+  corpus supplies 1 testable section under the established gate --
+  PH(?)31a, a Phaistos CAPm column, which closes EXACT (an encouraging
+  anecdote, not a rate) -- and 2 under the corrected gate (adding
+  ZA15b, which does NOT close on the surviving text: 1/2).  With an
+  exact binomial CI spanning nearly the whole unit interval on n=2 (see
+  above), the 61.5% closure RATE can be neither confirmed nor refuted
+  outside HT on this corpus.
+
+==============================================================================
+CLAIM 3.  OPERATOR INVENTORY  KU-RO / KI-RO / PO-TO-KU-RO / SA-RA2 / A-DU
+==============================================================================
+
+  Exact-token matching after subscript normalisation (SA-RA₂ -> SA-RA2);
+  near-misses (A-SA-RA2, A-KI-RO, KU-RO-TU) are NOT counted (stated).
+  Structural slot = (line-initial?, numeral later in same line?).
+
+  KU-RO        tokens: HT= 35 non-HT= 2   docs: HT=32 non-HT= 2  (HT doc-share 94%, 95% CI [80,99]%)
+     HT structural profile  : line-initial 100%, numeral-after 94%  (n=35)
+     non-HT occurrence PH(?)31a   [Phaistos, Tablet] line-initial=Y numeral-after=Y
+        line: KU-RO CAPm+KU 1
+     non-HT occurrence ZA15b      [Zakros, Stone vessel] line-initial=Y numeral-after=Y
+        line: KU-RO VIN 78
+
+  KI-RO        tokens: HT= 16 non-HT= 0   docs: HT=12 non-HT= 0  (HT doc-share 100%, 95% CI [74,100]%)
+     HT structural profile  : line-initial 88%, numeral-after 62%  (n=16)
+
+  PO-TO-KU-RO  tokens: HT=  2 non-HT= 0   docs: HT= 2 non-HT= 0  (HT doc-share 100%, 95% CI [16,100]%)
+     HT structural profile  : line-initial 100%, numeral-after 100%  (n=2)
+
+  SA-RA2       tokens: HT= 20 non-HT= 0   docs: HT=20 non-HT= 0  (HT doc-share 100%, 95% CI [83,100]%)
+     HT structural profile  : line-initial 100%, numeral-after 75%  (n=20)
+
+  A-DU         tokens: HT=  7 non-HT= 3   docs: HT= 7 non-HT= 3  (HT doc-share 70%, 95% CI [35,93]%)
+     HT structural profile  : line-initial 100%, numeral-after 43%  (n=7)
+     non-HT occurrence KH11       [Khania, Tablet] line-initial=Y numeral-after=Y
+        line: A-DU ZA CYP ¹⁄₁₆
+     non-HT occurrence KH23       [Khania, Tablet] line-initial=Y numeral-after=N
+        line: A-DU
+     non-HT occurrence TY3a       [Tylissos, Tablet] line-initial=Y numeral-after=Y
+        line: A-DU OLE+KI 51
+
+  VERDICT (claim 3): the chancery operator INVENTORY is essentially an
+  HT house system.  KI-RO, PO-TO-KU-RO and SA-RA2 are 100% HT (0 non-HT
+  docs each).  KU-RO appears on exactly 2 non-HT documents (PH(?)31a,
+  ZA15b) -- both line-initial with a following numeral, i.e. the SAME
+  structural slot as at HT -- and A-DU heads entry blocks on 3 non-HT
+  documents (KH11, KH23, TY3a), again in the HT slot (line-initial,
+  followed by commodity+numeral entries).  So: the SLOT generalises in
+  the few attestations that exist; the SYSTEM (arrears KI-RO, grand
+  total PO-TO-KU-RO, allocation SA-RA2) is unattested outside HT.
+
+==============================================================================
+CLAIM 4.  COMMODITY LADDER  grain > oil > wine~figs~olives > aromatics
+          > livestock > textile   (R475 volume ladder / R482 profiles)
+==============================================================================
+
+  Population: ADMIN documents, gate B (established gate + corrected
+  Zakros tablets; gate A figures only differ by the ZA contribution and
+  are noted where material).  Three metrics per side (HT vs non-HT):
+    qty  = summed INTEGER quantities, attributed to the FIRST commodity-
+           group token on the same line (simplified vs R475: no header
+           hoisting, no carry -- stated; R464 guard: ints = ASCII digits)
+    tok  = commodity-token occurrences
+    doc  = documents touching the group
+  Inference: Spearman rho (average ranks) between the HT and non-HT
+  rank vectors + EXACT one-sided permutation p over all 8! pairings.
+
+  INSTRUMENT CHECK (gate-A full corpus, simplified qty attribution) vs
+  R475 published entry-sums (GRA 5536 > OLE 1119 > FIG 876 > VIN 559 >
+  CYP ~203 > OLIV 179):
+     simplified qty ladder : grain(4916) > figs(779) > oil(623) > olives(272) > wine(222) > aromatics(160) > livestock(3) > textile(3)
+     rank agreement with R475 on the six shared rungs: Spearman rho = +0.771
+     CAVEAT: with no header hoisting/carry the simplified read UNDER-
+     attributes commodities written once as column headers (HT's layout),
+     e.g. oil; it reproduces the R475 ladder only approximately.  The
+     HT-vs-non-HT comparison therefore leans on ALL THREE metrics, with
+     tokens/docs free of the attribution issue.
+
+  HT (admin docs):
+     group       qty-sum  rank |  tokens rank |  docs rank
+     grain          4607   1.0 |      76  2.0 |    49  1.0
+     oil             439   3.0 |      96  1.0 |    36  2.0
+     wine            215   5.0 |      31  4.0 |    24  4.0
+     figs            749   2.0 |      41  3.0 |    35  3.0
+     olives          265   4.0 |      17  6.0 |    12  6.0
+     aromatics        69   6.0 |      20  5.0 |    18  5.0
+     livestock         3   7.5 |       2  7.5 |     2  7.0
+     textile           3   7.5 |       2  7.5 |     1  8.0
+
+  non-HT (admin docs, gate B):
+     group       qty-sum  rank |  tokens rank |  docs rank
+     grain           456   1.0 |      33  2.0 |    24  3.0
+     oil             184   3.0 |      31  3.0 |    13  5.0
+     wine            259   2.0 |      22  5.0 |    17  4.0
+     figs             72   6.0 |      29  4.0 |    26  2.0
+     olives           79   5.0 |       7  6.0 |     5  6.0
+     aromatics        91   4.0 |      66  1.0 |    35  1.0
+     livestock         0   7.5 |       1  7.0 |     1  7.0
+     textile           0   7.5 |       0  8.0 |     0  8.0
+
+  RANK CORRELATIONS (HT vs non-HT; exact permutation p over 8!):
+     qty-sum: Spearman rho = +0.639   exact perm p (one-sided) = 0.0484
+     tokens : Spearman rho = +0.731   exact perm p (one-sided) = 0.0243
+     docs   : Spearman rho = +0.643   exact perm p (one-sided) = 0.0481
+
+  vs the CLAIMED ladder (ties averaged: wine=figs=olives at 4):
+     claim vs HT     qty ranks: rho = +0.920  exact perm p = 0.0015
+     claim vs non-HT qty ranks: rho = +0.822  exact perm p = 0.0080
+
+     non-HT qty ladder (B): grain(456) > wine(259) > oil(184) > aromatics(91) > olives(79) > figs(72) > livestock(0) > textile(0)
+     non-HT qty ladder (A): grain(309) > oil(184) > aromatics(91) > figs(30) > wine(7) > olives(7) > livestock(0) > textile(0)
+     HT     qty ladder    : grain(4607) > figs(749) > oil(439) > olives(265) > wine(215) > aromatics(69) > livestock(3) > textile(3)
+     non-HT token ladder  : aromatics(66) > grain(33) > oil(31) > figs(29) > wine(22) > olives(7) > livestock(1) > textile(0)
+
+  non-HT AROMATIC tokens by site (the rung that moves most): Khania=65, Phaistos=1  -> Khania carries 98%
+
+  VERDICT (claim 4): PARTIAL.  The ladder's ENDS generalise -- grain is
+  rank 1 by quantity on BOTH sides and livestock/textile are ~absent on
+  BOTH sides (a corpus-wide NULL).  The MIDDLE does not: outside HT,
+  aromatics climb from rank 5-6 to rank 1 by tokens/docs (98% of that is
+  Khania's CYP economy), figs drop from rank 2 to rank 6 by quantity (the
+  fig coda is an HT habit), and wine rises to rank 2 by quantity (the
+  Zakros VIN ledgers).  HT-vs-non-HT rank correlation is positive but
+  only marginal (qty rho=+0.64 p=0.048; tokens rho=+0.73 p=0.024; docs
+  rho=+0.64 p=0.048; exact 8! permutation).  The claimed full ordering is
+  an HT-weighted description, not a pan-Cretan constant.
+
+==============================================================================
+CLAIM 5.  LIBATION PERICOPE SLOT ORDER  (R462 C=1.0) -- the CONTRAST case
+==============================================================================
+
+  multi-slot (>=2 core) Z-series formula inscriptions: 16
+  reproduction: C = 77/77 = 1.0000   [AGREES with R462/R489: C=1.0, 77 pairs, 16 inscriptions]
+  site spread: Iouktas(5), Palaikastro(4), Syme(2), Kophinas(1), Psykhro(1), Troullos(1), Vrysinas(1), Apodoulou(1)
+  HT inscriptions in this set: 0  -> the pericope corpus is 100% non-HT
+  non-HT-only C = 77/77 = 1.0000  (16 inscriptions)
+  permutation null (5000x within-inscription slot shuffles): one-sided p = 0.00020
+
+  VERDICT (claim 5): GENERALIZES BY CONSTRUCTION -- the libation formula
+  is the program's one headline that never depended on HT (peak-sanctuary
+  and vessel sites; 0 HT records in the multi-slot set).  It is the
+  pan-Cretan layer; the small-N caveat from R489 (77 pairs) still applies.
+
+==============================================================================
+CLAIM 6 (optional).  WORD-DIVIDER DENSITY  (R495)  HT vs non-HT admin
+==============================================================================
+
+  Cheap reproduction: density = WD/(WD+content) per pooled side, WD =
+  U+10101 dots; content = non-punct, non-linebreak, non-rule tokens.
+  R495 already showed within-LATE HT-vs-KH KS D=0.310 p=2.3e-05 (cited),
+  i.e. divider habits are partly SITE/scribal -- expectation: DIFFERS.
+  R525's entry-ordering tests are NOT redone here (cited as-is).
+
+  HT admin    : WD= 234 content=  3262 density=0.0669
+  non-HT admin: WD=  85 content=  1632 density=0.0495
+  |density diff| = 0.0174; site-label permutation (2000x, doc-level): two-sided p = 0.05447
+
+  VERDICT (claim 6): the word-divider INSTITUTION generalises (dots are
+  used on both sides of the split).  The pooled DENSITY difference here
+  is only marginal (p=0.054); the sharper, established site effect is
+  R495's within-LATE HT-vs-KH distributional split (KS D=0.310,
+  p=2.3e-05, cited) -- dotting RATE is house style, the dot itself is not.
+
+==============================================================================
+INVERSE.  WHAT THE NON-HT ADMIN CORPUS CONTAINS THAT HT LACKS
+==============================================================================
+
+  1. The ROUNDEL (Wc) commodity-receipt system (R450/R467, cited not
+     redone): Khania roundels=101 vs HT roundels=24; HT nodules=858 vs KH nodules=20.  Quantity-by-seal-impression bookkeeping is a
+     non-HT (Khania) instrument; HT runs the WHO/nodule (Wa) system.
+  2. The AROMATIC (CYP) economy: docs touching aromatics by site: Khania=34, Haghia Triada=18, Iouktas=1, Phaistos=1
+     (R482: Khania aromatic enrichment 11.2x, p<1e-12 -- cited.)
+  3. HIDE/leather ledgers: docs by site: Malia=7, Phaistos=3  (Malia's MA4/MA6 niche, R482).
+  4. The LIBATION-FORMULA network (claim 5): peak-sanctuary/vessel
+     inscriptions are ~100% non-HT -- the cult register exists almost
+     entirely outside HT.
+  5. NEW (this round): the ZAKROS ACCOUNT ARCHIVE.  44 Zakros tablet-
+     series records (ZA1..ZA33 a/b) are support-tagged 'Stone vessel' in
+     lineara.xyz, so every support-gated admin population (R478/R482/
+     R489 and the non-HT side of this round under gate A) silently
+     EXCLUDED them.  Their content is ledger lines (PN+NUM, GRA+PA/VIN/
+     OLIV with quantities, 'double mina' weights, the KU-RO VIN 78 total
+     on ZA15b).  R482's reading of Zakros as a pure cult/vessel site is
+     therefore partly a SUPPORT-TAG artifact, not only survival bias --
+     a correction to the record.  (Phaistos PH10/PH25 'Label' tags are
+     the only other plain-number anomaly; they already pass the gate.)
+
+==============================================================================
+SUMMARY -- PER-CLAIM VERDICTS  (GENERALIZES / HT-ONLY / UNDERPOWERED)
+==============================================================================
+
+  1. Entry template PN<CLF<COM<NUM : GENERALIZES.
+     full C=0.9919 (1115 pairs) | HT C=0.9936 (786) | non-HT C=0.9878 (329 pairs, gate A) / 0.9774 (442 pairs, gate B)
+  2. KU-RO closure 61.5%           : UNDERPOWERED outside HT.
+     HT 15/25 closed; non-HT testable sections: 1 (gate A; it closes EXACT) / 2 (gate B: 1/2); only 2 non-HT KU-RO docs exist at all.
+  3. Operator inventory            : HT-ONLY as a SYSTEM; the slot transfers.
+     KI-RO 0, PO-TO-KU-RO 0, SA-RA2 0 non-HT docs; KU-RO 2; A-DU 3 --
+     all non-HT occurrences sit in the HT structural slot (line-initial).
+  4. Commodity ladder              : PARTIAL -- ends generalise, middle is HT-shaped.
+     non-HT: aromatics rank 1 by tokens/docs (Khania CYP, 98%), figs sink
+     2->6 by qty, wine rises to 2 (Zakros); HT-vs-non-HT rho=+0.64..0.73,
+     exact perm p=0.024..0.048.
+  5. Libation pericope C=1.0       : GENERALIZES (naturally non-HT; 0/16 HT; non-HT C=1.000 on 77 pairs).
+  6. Divider density               : instrument generalises; RATE difference marginal (HT 0.067 vs non-HT 0.050, p~0.05).
+
+BOTTOM LINE
+-----------
+The program's micro-syntax survives the loss of Hagia Triada: the entry
+template PN<CLF<COM<NUM re-derives from non-HT data alone (C=0.98-0.99,
+perm p=0.0002), an HT-trained order predicts non-HT entries at 99.2% vs
+a 46% random baseline, and the libation formula never needed HT.  What
+does NOT survive the cut is the CHANCERY LAYER: KU-RO closure is
+arithmetically untestable outside HT (1-2 sections; the one clean one,
+PH(?)31a, closes), and KI-RO arrears, PO-TO-KU-RO grand totals and
+SA-RA2 allocations are 0-attested outside HT -- on present evidence a
+Hagia Triada house system.  The commodity ladder's staple top and empty
+bottom generalise; its middle is HT-weighted (Khania's aromatics and
+Zakros's wine break it; figs are an HT habit).  Plus one data
+correction: the 44 Zakros tablet-series records are support-mistagged
+'Stone vessel' in this dataset and have been silently missing from
+every support-gated admin population (R478/R482/R489); with them
+restored, the non-HT corpus contains a real second ledger archive --
+which FOLLOWS the entry template (ZA C=0.947) but still shows no
+KI-RO/SA-RA2 chancery.  Descriptive throughout; no phonetic claim.
+
+==============================================================================
+END OF R529
+==============================================================================
