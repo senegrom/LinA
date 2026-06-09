@@ -1,0 +1,421 @@
+==============================================================================
+R530 -- THE LOGOGRAPHY INDEX: how logographic vs phonographic is
+        Linear A writing, by register, site and support type?
+==============================================================================
+
+Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json
+  records: 1721   content tokens: 5330
+
+  DISCIPLINE / FIREWALL: descriptive, script-functional statistics only. The
+  'logography index' is a property of the WRITING SYSTEM as deployed per
+  register/support; it implies NOTHING about the language behind the script
+  and makes NO affiliation claim. R464 numeral guard active throughout (PA3 /
+  RA2 / SA-RA2 / *NNN are signs, never numerals).
+
+  WHAT IS NEW vs prior rounds: R465 charted the logogram-internal ligature
+  grammar, R476 the document genres, R478 the within-entry slot template,
+  R481/R488 the cross-script admin format -- none of them measured the
+  PROPORTION of logographic vs phonographic tokens. R530 defines that
+  proportion (the logography index), conditions it on support / site /
+  R476-genre with permutation tests and bootstrap CIs, tests per-document
+  bimodality (pure lists vs running text), and locates the phonographic
+  material inside the R478 template.
+
+==============================================================================
+1.  TOKEN CLASSES -- operationalisation (transparent, position-free)
+------------------------------------------------------------------------------
+  Unit = one element of transliteratedWords (structure tokens \n,
+  word-dividers, section rules excluded; damage-only tokens excluded). Rules,
+  applied in order:
+
+  NUM    R464-guarded numeral/fraction: ASCII integers, vulgar/Aegean
+         fractions, '~'-approx, 'double mina', the PH25b tally-stroke
+         run '|||...'; PLUS the 3 bare GORILA klasmatogram letters 'L'
+         left unconverted by the edition.
+  LOGO   logographically used sign(s), i.e. tokens built ONLY of
+         logogram-type material:
+           - named commodity/object logograms (GRA OLE OLIV VIN CYP VIR
+             HIDE TELA CAP BOS OVIS SUS LANA AROM FAR MUL EQU VAS, the
+             helmet sign GAL, + lower-case variants VINb/CAPm/BOSm...)
+           - *NNN star-signs standing alone or in star/logogram chains
+             (*301, *301+*311, *86+*188, *304+PA-CYP+D), incl. the sexed
+             livestock ideograms *21F/*21M/*22F/*22M/*23M and the vessel
+             series *NNN-VS / *406VAS
+           - logogram-BASED '+' ligatures (OLE+KI, CYP+D, GRA+PA,
+             VIR+[?]; R465 family)
+  PHONO  phonographic word: hyphenated sequence of >=2 syllabograms
+         (A-SA-SA-RA-ME, KU-RO, PA-I-TO), incl. words carrying an
+         in-word *NNN sign (A-TA-I-*301-WA-JA, DA-SI-*118: star used
+         as an in-word sign -> phonographic), and syllabogram-BASED
+         '+' ligature words (MI+JA+RU, SI+SE, QA2+[?]+PU -- the R465
+         'critical split': these are word ligatures, not commodity
+         adjuncts)
+  AMBIG  ONE bare syllabogram (KU, KA, SI, RO, NI, ZE, PA3, A, O...).
+         Could be an abbreviation/acrostic (logographic function) or a
+         word/name tag (phonographic) -- deliberately NOT forced; held
+         out of the primary index and swept in the sensitivity grid.
+         NB the conventional fig-logogram reading of ledger NI (and
+         commodity KU) lives HERE: shape-wise they are single
+         syllabograms; the CTX variant recovers them via the
+         followed-by-numeral criterion.
+  MIXED  one token fusing a word and a logogram chunk (I-GRA+PA,
+         TA-HIDE+B, U-NA-KA-NA-SI-OLE, VIR+[?]-I): held out; the MIX
+         variant splits each into 1 LOGO + 1 PHONO.
+  EXCL   artifacts/unreadable: literal 'None' (3), bare '?' (4),
+         untransliterated glyph residue, otherwise-unparseable.
+
+  Class census (content tokens):
+     LOGO      1088  (20.4%)
+     PHONO     1334  (25.0%)
+     AMBIG     1126  (21.1%)
+     NUM       1717  (32.2%)
+     MIXED       56  (1.1%)
+     EXCL         9  (0.2%)
+
+  Most frequent members of each class (token x count):
+     LOGO: *301x238, GRAx62, VINx53, CYPx52, VIR+[?]x31, *304x25, OLIVx24,
+     OLE+Ux22
+     PHONO: KU-ROx37, SA-RA2x20, KI-ROx16, A-TA-I-*301-WA-JAx11, A-DUx10,
+     KU-PA3-NUx8, QA2+[?]+PUx8, MI+JA+RUx8
+     AMBIG: KUx170, KAx169, SIx118, ROx95, NIx76, TEx58, ZEx47, Ix39
+     MIXED: *21F-TU-NEx3, TA-I-AROMx3, I-GRA+PAx3, VIR+[?]-Ix2, PU-VINx2,
+     JA-*21Fx2, SA-VINx2, SI-CYPx2
+     EXCL: ?x4, Nonex3, 𐝫𐘂𐘀𐝫x1, 𐁁x1
+
+  Spot-check guards (classifier output vs expectation):
+    'PA3'                  -> AMBIG  (expected AMBIG) OK
+    'RA2'                  -> AMBIG  (expected AMBIG) OK
+    'SA-RA2'               -> PHONO  (expected PHONO) OK
+    '*301'                 -> LOGO   (expected LOGO) OK
+    '*304'                 -> LOGO   (expected LOGO) OK
+    'VIR+KA'               -> LOGO   (expected LOGO) OK
+    'OLE+KI'               -> LOGO   (expected LOGO) OK
+    '1'                    -> NUM    (expected NUM) OK
+    '10'                   -> NUM    (expected NUM) OK
+    '¹⁄₂'                  -> NUM    (expected NUM) OK
+    'double mina'          -> NUM    (expected NUM) OK
+    'A-SA-SA-RA-ME'        -> PHONO  (expected PHONO) OK
+    'KU-RO'                -> PHONO  (expected PHONO) OK
+    'MI+JA+RU'             -> PHONO  (expected PHONO) OK
+    'A-TA-I-*301-WA-JA'    -> PHONO  (expected PHONO) OK
+    '*411-VS'              -> LOGO   (expected LOGO) OK
+    '*22F'                 -> LOGO   (expected LOGO) OK
+    'KU'                   -> AMBIG  (expected AMBIG) OK
+    'NI'                   -> AMBIG  (expected AMBIG) OK
+    'I-GRA+PA'             -> MIXED  (expected MIXED) OK
+    'TA-HIDE+B'            -> MIXED  (expected MIXED) OK
+    'GRA'                  -> LOGO   (expected LOGO) OK
+    'None'                 -> EXCL   (expected EXCL) OK
+    '?'                    -> EXCL   (expected EXCL) OK
+    'L'                    -> NUM    (expected NUM) OK
+    'GAL'                  -> LOGO   (expected LOGO) OK
+    '|||||||||||||'        -> NUM    (expected NUM) OK
+    => ALL PASS
+
+==============================================================================
+2.  THE CORPUS-WIDE LOGOGRAPHY INDEX  (+ sensitivity grid)
+------------------------------------------------------------------------------
+  index = LOGO / (LOGO + PHONO), numerals excluded.  95% CI by
+  document bootstrap (B=2000) over the docs contributing to the
+  variant's own denominator ('docs' column).
+
+  variant    index     L     P  docs   95% CI        rule
+  PRIMARY    0.449  1088  1334   964   [0.419,0.478]  AMBIG & MIXED held out (the reported index)
+  AL         0.624  2214  1334  1640   [0.599,0.648]  AMBIG -> LOGO (abbreviation reading; upper bound)
+  AP         0.307  1088  2460  1640   [0.285,0.329]  AMBIG -> PHONO (word/tag reading; lower bound)
+  CTX        0.498  1326  1334   981   [0.470,0.529]  context: AMBIG followed by a numeral -> LOGO, rest held out
+  MIX        0.451  1144  1390   972   [0.422,0.482]  MIXED tokens split 1 LOGO + 1 PHONO (AMBIG held out)
+
+  READING: by the primary rule the running content of Linear A is index=0.449
+  -- i.e. 45% of classifiable content tokens (numerals aside) are LOGOGRAPHIC,
+  55% are spelled-out phonographic words. The ambiguous single-sign mass (1126
+  tokens, 21% of content) brackets the index between 0.307 (all single signs
+  read as words/tags) and 0.624 (all read as abbreviation-logograms); the
+  context variant (single sign immediately quantified by a numeral ->
+  logographic use) gives 0.498.
+
+==============================================================================
+3.  CONDITIONING ON SUPPORT TYPE  (the register gradient)
+------------------------------------------------------------------------------
+  Support groups: TABLET = Tablet + Lames + 3-/4-sided bar (account
+  supports, R481); LIB_VESSEL = stone/clay (libation) vessels;
+  OTHER = metal/stone objects, inked, architecture, label, etc.
+
+  group        docs     L     P  index   95% CI          A->L  A->P   CTX  %NUM  %AMB
+  TABLET        421   666   869  0.434   [0.392,0.473]   0.549 0.346 0.500   43%   11%
+  NODULE        886   246    37  0.869   [0.825,0.911]   0.958 0.279 0.870    1%   67%
+  ROUNDEL       151    95    42  0.693   [0.613,0.769]   0.744 0.579 0.696    5%   15%
+  SEALING        12     3     2  0.600   [0.000,1.000]   0.778 0.333 0.600    0%   44%  [small-N]
+  LIB_VESSEL    183    55   310  0.151   [0.097,0.204]   0.310 0.122 0.207   26%   14%
+  GRAFFITO        3     4     4  0.500   [0.000,0.667]   0.556 0.444 0.500   47%    6%  [small-N]
+  OTHER          65    19    70  0.213   [0.090,0.366]   0.352 0.176 0.263   11%   15%
+
+  Omnibus permutation test (support-group labels shuffled over
+  documents, B=3000): T_obs=96.07, p=0.00033
+  (same test under AMBIG->LOGO: T=164.25, p=0.00033)
+
+  Pairwise contrasts (two-sided doc-permutation, B=3000; Holm-adj):
+     TABLET   vs LIB_VESSEL  diff=+0.283   p=0.00033   Holm=0.00133
+     TABLET   vs ROUNDEL     diff=-0.260   p=0.00033   Holm=0.00133
+     TABLET   vs NODULE      diff=-0.435   p=0.00033   Holm=0.00133
+     ROUNDEL  vs NODULE      diff=-0.176   p=0.00033   Holm=0.00133
+
+  Raw support types (N>=3 docs):
+  support                       docs     L     P   index
+  Nodule                         886   246    37   0.869
+  Tablet                         393   644   846   0.432
+  Roundel                        151    95    42   0.693
+  Stone vessel                   107    45   254   0.151
+  Clay vessel                     74    10    54   0.156
+  Metal object                    23     2    31   0.061
+  Stone object                    19     9    11   0.450  [small-N]
+  Lames (short thin tablet)       18     9    11   0.450  [small-N]
+  Sealing                         12     3     2   0.600  [small-N]
+  Inked inscription                9     0    17   0.000  [small-N]
+  Architecture                     6     0     6   0.000  [small-N]
+  3-sided bar                      5     2     9   0.182  [small-N]
+  4-sided bar                      5    11     3   0.786  [small-N]
+  Graffito                         3     4     4   0.500  [small-N]
+  Label                            3     2     3   0.400  [small-N]
+  ivory object                     3     6     0   1.000  [small-N]
+
+  READING: the gradient is steep and register-shaped. The cult LIB_VESSEL
+  register is almost PURELY PHONOGRAPHIC (libation formula words; the rare
+  in-formula *301 is an in-word sign). TABLETS mix roughly half-and-half: the
+  ledger body is logogram+numeral, the headers/parties are spelled words.
+  ROUNDELS (Khania WHAT-receipts, R467) are logogram-dominated
+  (vessel/commodity signs), while NODULES' classifiable material splits
+  between the *301-type count-unit tags (logographic) and the PN-shaped
+  head-tags (phonographic) -- but NB most nodule tokens are single-sign AMBIG
+  tags, so the nodule index is the least determinate (see the A->L / A->P
+  columns). GRAFFITO is small-N.
+
+==============================================================================
+4.  CONDITIONING ON SITE
+------------------------------------------------------------------------------
+  Sites with >=8 docs carrying L/P tokens (others pooled).
+  site                docs     L     P   index   95% CI
+  Khania               226   240    95   0.716   [0.667,0.773]
+  Malia                 22    27    15   0.643   [0.465,0.809]
+  Haghia Triada       1110   642   703   0.477   [0.435,0.522]
+  Phaistos              66    47    54   0.465   [0.333,0.580]
+  Thera                 18     6    11   0.353   [0.125,0.611]  [small-N]
+  Arkhalkhori           15    16    32   0.333   [0.075,0.537]
+  Petras                12     7    15   0.318   [0.000,0.588]  [small-N]
+  Zakros                53    44   129   0.254   [0.158,0.357]
+  Knossos               59    21    62   0.253   [0.114,0.422]
+  (small sites)         87    34   109   0.238   [0.099,0.374]
+  Palaikastro           25     3    56   0.051   [0.000,0.143]
+  Iouktas               16     1    34   0.029   [0.000,0.097]
+  Syme                  12     0    19   0.000   [0.000,0.000]  [small-N]
+
+  Omnibus site permutation (B=3000): T=63.31, p=0.00033
+  TABLETS ONLY, Haghia Triada (n=184) vs Khania (n=82): diff=-0.274, p=0.00033
+
+  CAVEAT: the raw site differences largely RE-EXPRESS the support mix (HT =
+  tablets+nodules, Khania = roundels, the cult sites = libation vessels); the
+  tablets-only HT-vs-KH contrast above is the deconfounded comparison.
+
+==============================================================================
+5.  CONDITIONING ON R476 DOCUMENT GENRE
+------------------------------------------------------------------------------
+  Genres are the R476 classifier's labels, recomputed here by importing the
+  R476 module (identical rules). NB genre is partly support-keyed (R476
+  self-audit), so this table REFINES Section 3 rather than being independent
+  of it.
+
+  genre             docs     L     P   index   95% CI
+  SEAL_OTHER           5     1     0   1.000   [  n/a,  n/a]  [small-N]
+  SEAL_TAG           854   245    11   0.957   [0.930,0.980]
+  SEAL_WHAT          123    96    16   0.857   [0.792,0.917]
+  MUSTER              17    52    33   0.612   [0.460,0.781]
+  LEDGER             191   292   295   0.497   [0.426,0.563]
+  NAMED_ALLOC         77   261   375   0.410   [0.344,0.473]
+  LABEL_TAG            3     2     3   0.400   [0.000,1.000]  [small-N]
+  UNCLASSIFIABLE     154    33    73   0.311   [0.218,0.425]
+  MIXED               11    28    90   0.237   [0.090,0.394]
+  LIBATION           238    76   381   0.166   [0.116,0.220]
+  SEAL_WHO            45     2    54   0.036   [0.000,0.088]
+  TOTAL_ONLY           2     0     2   0.000   [  n/a,  n/a]  [small-N]
+  ARREARS              1     0     1   0.000   [  n/a,  n/a]  [small-N]
+
+  Omnibus genre permutation (genres with >=8 L/P docs, B=3000): T=142.81, p=0.00033
+
+==============================================================================
+6.  PER-DOCUMENT MIXTURE -- bimodal or blended?
+------------------------------------------------------------------------------
+  Per-document index p_d = LOGO/(LOGO+PHONO) over documents with at least
+  min_n classifiable tokens. Two tests: (i) a dip-STYLE excess-mass statistic
+  EM = L1(histogram, nearest unimodal histogram)/2N with a Monte-Carlo p from
+  the projected unimodal null (B=2000; exact L1 DP projection, stdlib); (ii) a
+  document-specialisation permutation: pool all L/P tokens, reshuffle over
+  documents preserving sizes (B=3000) -- tests whether documents are
+  internally PURER than a token-exchangeable null.
+
+  [min_n = 3]  N docs = 234
+     0.0-0.1    67 ########################################
+     0.1-0.2    18 ###########
+     0.2-0.3    20 ############
+     0.3-0.4    23 ##############
+     0.4-0.5    11 #######
+     0.5-0.6    19 ###########
+     0.6-0.7    30 ##################
+     0.7-0.8    15 #########
+     0.8-0.9    12 #######
+     0.9-1.0    19 ###########
+     mass at p_d<=0.1 : 29%   mass at p_d>=0.9 : 8%   middle : 63%
+     excess-mass EM = 0.0662   MC p (unimodal null) = 0.04348
+     specialisation: D_obs=152.55, p=0.00033; PURE docs obs=35% vs null=11%
+
+  [min_n = 5]  N docs = 155
+     0.0-0.1    42 ########################################
+     0.1-0.2    18 #################
+     0.2-0.3    11 ##########
+     0.3-0.4    10 ##########
+     0.4-0.5    11 ##########
+     0.5-0.6    13 ############
+     0.6-0.7    22 #####################
+     0.7-0.8    11 ##########
+     0.8-0.9    12 ###########
+     0.9-1.0     5 #####
+     mass at p_d<=0.1 : 27%   mass at p_d>=0.9 : 3%   middle : 70%
+     excess-mass EM = 0.0484   MC p (unimodal null) = 0.42279
+     specialisation: D_obs=117.55, p=0.00033; PURE docs obs=28% vs null=4%
+
+  VERDICT: POLARISED, but bimodality is NOT ROBUST: the excess-mass test is
+  nominally significant only at min_n=3 (p=0.043, just under 0.05) and
+  disappears entirely at min_n=5 (p=0.423) -- i.e. the apparent second mode is
+  carried by the 3-4-token documents, whose p_d can only take extreme/coarse
+  values (caveat e). The distribution is best described as heavy extreme tails
+  (29% of documents (near-)purely phonographic, 8% (near-)purely logographic
+  at min_n=3) joined by a REAL mixed middle, not two clean modes. What IS
+  decisive is the specialisation test: documents are far PURER than a
+  token-exchangeable null (pure docs 35% observed vs 11% expected, p=0.00033;
+  min_n=5: 28% vs 4%, p=0.00033) -- pure-phonographic cult texts and
+  pure-logographic lists are genuine document types. The mixed middle is the
+  account-tablet population, and its mixing is STRUCTURAL, not blended
+  (slot-ordered words + logograms; Section 7).
+
+==============================================================================
+7.  WHERE THE PHONOGRAPHY SITS INSIDE A TABLET  (R478 template)
+------------------------------------------------------------------------------
+  TABLET-group documents with L/P tokens: 359
+
+  (i) header line vs body (PHONO share among L/P tokens):
+      header 248/452 = 0.549   body 621/1083 = 0.573   diff = -0.025
+      within-doc class-shuffle null (B=2000): p = 0.77511
+  (ii) lines containing BOTH classes: N = 160;
+      first PHONO precedes first LOGO in 159 (99.4%)
+      within-line shuffle null (B=2000): p = 0.00050
+  (iii) normalized line position (0=top,1=bottom):
+      mean PHONO = 0.468   mean LOGO = 0.471   p = 0.83758
+
+  AMBIG single signs on tablets: 392 tokens; 204 (52%) are immediately quantified by a numeral
+  (vs nodules: 599 AMBIG tokens, 1 numeral-quantified -- the same sign shapes act as ledger abbreviations on
+  tablets and as bare identity tags on sealings).
+
+  READING: the phonography/logography split inside a tablet is by SLOT, not by
+  REGION. The header-line hypothesis FAILS: the first line is no richer in
+  spelled words than the body (0.55 vs 0.57, p=0.78; mean normalized positions
+  equal, p=0.84) -- because the R478 template puts a spelled HEAD on (almost)
+  every ENTRY line, not only at the top: body lines are PN-NUM / PN-COM-NUM
+  rows, so phonographic words recur all the way down the tablet. The
+  WITHIN-LINE order test is, by contrast, near-categorical: where a spelled
+  word and a logogram share a line, the word comes FIRST in 159/160 lines
+  (99.4%, p=0.00050) -- the R478 PN < CLF < COM < NUM frame seen from the
+  logography side. Each ledger line is thus a miniature of the whole register:
+  it OPENS phonographically (the who/what word) and CLOSES logographically +
+  numerically (commodity sign + amount).
+
+==============================================================================
+8.  CROSS-SCRIPT TRAJECTORY  (LOCAL prior results only; script-
+    tradition observation, NOT a language claim)
+------------------------------------------------------------------------------
+  Token-level logography indices for Cretan Hieroglyphic, Linear B or
+  Cypro-Minoan CANNOT be computed from this repository: there is no CH/LinB/CM
+  sign-token stream locally (R463 for LinB; the CH and CM result files carry
+  word-lists and signlist summaries only). A token-level trajectory is
+  therefore NOT asserted.
+
+  What the LOCAL files DO support is an INVENTORY-level comparison (signlist
+  composition, a different statistic from the token-level index above --
+  stated here only as such):
+
+    script  syllabograms  pure-logograms  inventory logogram share
+    CH         96              23           23/119 = 19.3%   [CHIC,
+        cited in analysis/r258_hieroglyphic_cretan_register_shift_
+        results.txt, STEP 1]
+    LinA       90              60           60/150 = 40.0%   [GORILA/
+        Younger via lineara.xyz, same local file]
+    LinB       -- no local figures: r481 is structural and entirely
+        [LinB-EXTERNAL]; no LinB sign stream in repo (R463) -> SKIPPED
+    CM         -- no local signlist composition (r343 carries word
+        lists only) -> SKIPPED
+
+  Within the script TRADITION, the locally-citable picture is: the CH->LinA
+  step roughly DOUBLES the logographic share of the sign INVENTORY (19% ->
+  40%), exactly the step at which R488 found the tabular ledger-with-operators
+  FORMAT to be a LinA invention; and the token-level index computed in this
+  round shows that in actual USE the logography is concentrated in that
+  administrative apparatus -- nodules 0.87, roundels 0.69, tablets a
+  structured 0.43 -- while the cult register stays almost purely phonographic
+  (0.15). LinA is thus a register-split system: its logography lives in the
+  bookkeeping technology it invented, not in its running text.
+
+==============================================================================
+9.  CAVEATS / SELF-AUDIT
+------------------------------------------------------------------------------
+  (a) CLASSIFICATION, not decipherment: LOGO/PHONO are SHAPE+USAGE classes
+  (logogram lexicon, star-signs, hyphenated syllabogram words); no token is
+  read phonetically. (b) The AMBIG mass is large (21% of content tokens,
+  mostly single-sign sealing tags) and is the dominant uncertainty: every
+  headline number is therefore bracketed by the A->L / A->P sensitivity
+  columns, and the support-gradient permutation result holds under both
+  (Section 3). (c) The nodule/roundel indices describe FEW classifiable tokens
+  on many documents; small-N flags mark every cell with <30 tokens or <10
+  docs. (d) Genre conditioning inherits R476's support-keying (a Wa nodule is
+  SEAL_TAG by support); it is a refinement, not an independent replication.
+  (e) The dip-style test is an excess-mass statistic on a 10-bin histogram
+  with a projected-unimodal Monte-Carlo null -- a transparent stdlib stand-in
+  for Hartigan's dip, labelled as such; with per-document token counts as low
+  as 3, extreme p_d values arise easily, hence the companion size-preserving
+  specialisation permutation, which is the load-bearing test. (f) MIXED fused
+  tokens (~56) and EXCL artifacts (9) are enumerated, not silently dropped.
+  (g) Cross-script: token-level comparanda do not exist locally and were NOT
+  invented; the inventory-level CH/LinA figures are CITED from a local results
+  file and are a different statistic.
+
+==============================================================================
+10.  BOTTOM LINE
+------------------------------------------------------------------------------
+
+  Linear A as a whole sits near the MIDDLE of the logography-phonography
+  continuum -- corpus index 0.449 (95% CI [0.419,0.478]; bracketed 0.307-0.624
+  by the ambiguous single-sign mass) -- but that average is a FICTION: the
+  writing system is REGISTER-SPLIT. Libation vessels are almost purely
+  phonographic (index 0.151), tablets are a structured half-and-half (0.434),
+  and the sealing instruments are logogram-leaning (0.869 nodules, 0.693
+  roundels) -- a support-conditioned gradient with omnibus permutation
+  p=0.00033 (robust under the AMBIG sensitivity sweep, p=0.00033; every
+  pairwise contrast Holm-significant). The per-document distribution is
+  POLARISED (29% near-pure phonographic texts, 8% near-pure logographic lists
+  at min_n=3) and documents are far PURER than a token-shuffle null (pure docs
+  35% vs 11% expected, p=0.00033), but BIMODALITY is NOT ROBUST (excess-mass
+  p=0.043 at min_n=3 but 0.423 at min_n=5 -- the apparent second mode is a
+  small-count artifact): there is a real mixed middle -- the account tablets
+  -- and ITS mix is SLOT-STRUCTURED, not blended. Where a spelled word and a
+  logogram share a line, the word comes first in 159/160 lines (99.4%,
+  p=0.00050), while header LINES are no more phonographic than bodies (p=0.78)
+  because every entry line carries its own spelled head -- the R478 PN < CLF <
+  COM < NUM frame seen from the logography side. In script-tradition terms
+  (inventory-level, locally cited): CH's signlist was ~19% logograms, LinA's
+  ~40% -- the logographic apparatus GREW at precisely the CH->LinA step where
+  R488 located the invention of the tabular ledger -- while LinA's cult
+  register kept writing essentially pure phonographic text. Linear A
+  logography is thus an ACCOUNTING TECHNOLOGY, not a property of the script's
+  language-encoding layer. Token-level CH/LinB/CM comparison: not computable
+  locally, skipped. DESCRIPTIVE throughout; no affiliation claim.
+
+==============================================================================
+END OF R530 REPORT
+==============================================================================
