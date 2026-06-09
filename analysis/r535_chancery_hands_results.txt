@@ -1,0 +1,294 @@
+==============================================================================
+R535 -- CHANCERY HANDS AT HAGIA TRIADA
+        is the operator chancery a scribal SUB-OFFICE or GENERAL PRACTICE?
+==============================================================================
+
+Corpus      : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+RNG seed    : 535   permutations: 5000   bootstrap: 2000
+Operators   : core = KU-RO / PO-TO-KU-RO / KI-RO / SA-RA2 (R477 secure);
+              A-DU handled separately (operator-vs-toponym UNRESOLVED,
+              R477/R506).  Exact-token match after subscript
+              normalization; A-KI-RO / A-SA-RA2 / KI-RA etc. excluded.
+Hand field  : `scribe` (GORILA/Younger attributions via lineara.xyz --
+              SCHOLARLY METADATA, not ground truth; R494).
+NEW         : the hands x operators cross has never been run.  R494 did
+              hand demographics, R420 stylometry (it counted 40 attributed
+              chancery docs but never tested hand concentration), R477 the
+              operator inventory, R529/R533 the HT-house-system result --
+              none crossed the two fields.
+FIREWALL    : administrative-organization claims only; no phonetics.
+
+==============================================================================
+0.  DATA & UNIT AUDIT  (records -> physical tablets; side merge)
+------------------------------------------------------------------------------
+
+  HT tablet records (site='Haghia Triada', support contains 'Tablet'): 207
+  Physical tablets after side merge (a/b stripped when digit-preceded): 154
+    multi-side tablets                  : 53
+    sides DISAGREE on (non-empty) hand  : 0
+    one side attributed, other blank    : 0 (tablet takes the attributed hand)
+  Damage-stripped vs exact operator-token match: 0 doc(s) differ  (none -- matching is clean)
+
+  Unit decision: the PHYSICAL TABLET (sides merged) is the headline
+  unit -- sides of one tablet are not independent operator draws.  A
+  record-level sensitivity is reported in Section 2.
+
+  HT tablet-level operator census (cross-check vs R477/R533 doc counts):
+    KU-RO        tablets= 27   (records=32)
+    PO-TO-KU-RO  tablets=  2   (records=2)
+    KI-RO        tablets= 11   (records=12)
+    SA-RA2       tablets= 19   (records=20)
+    A-DU         tablets=  7   (records=7)
+    ANY core op  tablets= 47
+
+==============================================================================
+1.  (a) ATTRIBUTION COVERAGE among HT tablets + the SELECTION CONFOUND
+------------------------------------------------------------------------------
+
+  HT tablets                       : 154
+  ... with a hand attribution      : 77  (50.0%)
+  ... operator-bearing (core 4)    : 47
+
+  2x2  attribution x operator-bearing (tablet level):
+                      attributed   unattributed   attr-rate
+    operator-bearing          33             14     70.2%
+    no operator               44             63     41.1%
+
+  attribution-rate ratio (op/non-op) : 1.71
+  odds ratio                         : 3.38
+  Fisher exact  one-sided (op docs MORE attributed) p = 0.0007
+                two-sided                           p = 0.0015
+
+  per-operator attribution rates (tablet level; small N flagged):
+    KU-RO        20/27  attributed ( 74.1%)
+    PO-TO-KU-RO   1/2   attributed ( 50.0%)  [SMALL-N]
+    KI-RO         7/11  attributed ( 63.6%)
+    SA-RA2       15/19  attributed ( 78.9%)
+    A-DU          6/7   attributed ( 85.7%)  [SMALL-N]
+
+  LENGTH LAYER of the confound (operators live on long tablets;
+  attribution may track length/preservation rather than operators):
+    median content tokens: operator tablets=21  non-operator=8
+    len-quintile         range    n   attr%    op%  attr%|op  attr%|non
+    Q1                     0-4   30   20.0%   3.3%    100.0%      17.2%
+    Q2                     4-8   31   35.5%  12.9%     50.0%      33.3%
+    Q3                    8-16   31   74.2%  32.3%     80.0%      71.4%
+    Q4                   16-24   31   58.1%  45.2%     71.4%      47.1%
+    Q5                   25-67   31   61.3%  58.1%     66.7%      53.8%
+
+    attr-rate difference op-minus-non : +29.1 pts
+    LENGTH-STRATIFIED permutation (attribution shuffled within length
+    quintiles, 5000x), two-sided p = 0.0392
+
+  CONFOUND READING: operator-bearing tablets are attributed at 70% vs 41%
+  for operator-less tablets (ratio 1.71, Fisher one-sided p=0.0007). After
+  stratifying on document length the residual operator-targeting of
+  attribution is still significant (p=0.0392) -- i.e. the attribution bias
+  is specifically operator-linked. Consequence: every hand-level result
+  below describes the ATTRIBUTED subset, which over-represents operator
+  documents; unattributed operator tablets (14 of 47) could belong to any
+  hands.
+
+==============================================================================
+2.  (b) HAND x OPERATOR-BEARING CROSS-TAB + CONCENTRATION NULL
+------------------------------------------------------------------------------
+
+  Pool: attributed single-hand HT tablets : 77
+  Distinct hands in pool                  : 23
+  Operator-bearing tablets in pool        : 33
+
+  PER-HAND cross-tab (all hands in pool; hypergeometric enrichment
+  p = P(X >= k | N,K,n_h); NOTE unstratified -- long-doc hands are
+  structurally favoured; Bonferroni alpha = 0.05/23 = 0.0022):
+    hand                   docs op-docs    exp  p_hyper   operators used
+    HT Scribe 9              10       5   4.29   0.4372   KI-ROx2 KU-ROx5 PO-TO-KU-ROx1 SA-RA2x1
+    HT Scribe 2               8       5   3.43   0.2088   KU-ROx2 SA-RA2x3
+    HT Scribe 5               5       3   2.14   0.3644   KI-ROx1 KU-ROx2 SA-RA2x2
+    HT Scribe 1               4       3   1.71   0.2076   KI-ROx1 SA-RA2x3
+    HT Scribe 7               3       3   1.29   0.0746   KI-ROx1 KU-ROx2 SA-RA2x1 [n<4]
+    HT Scribe 24              2       2   0.86   0.1805   KU-ROx2 [n<4]
+    HT Scribe 4               2       2   0.86   0.1805   SA-RA2x2 [n<4]
+    HT Scribe 8               6       1   2.57   0.9702   KU-ROx1
+    HT Scribe 3               4       1   1.71   0.8997   KU-ROx1
+    HT Scribe 11              3       1   1.29   0.8189   KU-ROx1 [n<4]
+    HT Scribe 21              3       1   1.29   0.8189   KI-ROx1 [n<4]
+    HT Scribe 23              3       1   1.29   0.8189   KU-ROx1 [n<4]
+    HT Scribe 6               3       1   1.29   0.8189   KI-ROx1 KU-ROx1 [n<4]
+    HT Scribe 12              2       1   0.86   0.6767   KU-ROx1 [n<4]
+    HT Scribe 13              2       1   0.86   0.6767   SA-RA2x1 [n<4]
+    HT Scribe 19              2       1   0.86   0.6767   KU-ROx1 SA-RA2x1 [n<4]
+    HT Scribe 20              1       1   0.43   0.4286   SA-RA2x1 [n<4]
+    HT Scribe 14              5       0   2.14   1.0000   -
+    HT Scribe 10              2       0   0.86   1.0000   - [n<4]
+    HT Scribe 15              2       0   0.86   1.0000   - [n<4]
+    HT Scribe 18              2       0   0.86   1.0000   - [n<4]
+    HT Scribe 22              2       0   0.86   1.0000   - [n<4]
+    HT Wa Scribe 10           1       0   0.43   1.0000   - [n<4]
+
+  CONCENTRATION vs PERMUTATION NULLS
+  null A (PRESCRIBED): operator-bearing status reassigned uniformly
+         across attributed docs, hand doc-counts preserved
+  null B (ROBUSTNESS): same, but reassigned within doc-LENGTH quintiles
+         (controls 'operators need long tablets')
+    statistic                obs  nullA_mu  p_conc(A)  nullB_mu  p_conc(B)
+    hands-with-op (m)     17.000    17.656     0.4591    16.956     0.6387
+    top-1 hand share       0.152     0.149     0.6209     0.166     0.8234
+    top-3 hand share       0.394     0.353     0.2857     0.386     0.5467
+    Gini over hands        0.511     0.454     0.1888     0.494     0.3985
+    norm. entropy          0.837     0.864     0.2132     0.843     0.4289
+
+    (p_conc = one-sided toward CONCENTRATION; the spread direction is
+     1-p with the +1/B+1 convention -- values near 1 mean MORE spread
+     than the null, i.e. operator use is over-dispersed across hands.)
+
+  bootstrap 95% CI (2000 doc-resamples; descriptive):
+    Gini over hands : 0.511  [0.480, 0.698]
+    norm. entropy   : 0.837  [0.681, 0.848]
+
+  RECORD-LEVEL sensitivity (sides unmerged): N=103 records, K=39 operator-bearing,
+    hands m=17 (null mu=17.74, p_conc=0.4263);  Gini=0.531 (p_conc=0.2503)
+
+==============================================================================
+3.  (c) SPECIALIST PROFILE -- do operator-using hands differ?
+------------------------------------------------------------------------------
+
+  operator hands (>=1 core-op tablet) : 17  ['HT Scribe 1', 'HT Scribe 11', 'HT Scribe 12', 'HT Scribe 13', 'HT Scribe 19', 'HT Scribe 2', 'HT Scribe 20', 'HT Scribe 21', 'HT Scribe 23', 'HT Scribe 24', 'HT Scribe 3', 'HT Scribe 4', 'HT Scribe 5', 'HT Scribe 6', 'HT Scribe 7', 'HT Scribe 8', 'HT Scribe 9']
+  non-operator hands                  : 6  ['HT Scribe 10', 'HT Scribe 14', 'HT Scribe 15', 'HT Scribe 18', 'HT Scribe 22', 'HT Wa Scribe 10']
+  [SMALL-N] one group has <10 hands -- treat all p below as fragile.
+
+  PER-HAND PROFILE (operator hands first; * = operator hand):
+    hand                   docs  op    len  lines  com/d  comT  frac  mult  numl  endq
+   *HT Scribe 1               4   3   19.2    9.5   2.75     9  0.75  0.75  0.87  0.94
+   *HT Scribe 11              3   1   30.3   13.3   4.00     9  0.67  0.67  0.88  0.89
+   *HT Scribe 12              2   1   17.0    9.5   1.00     2  0.00  0.00  0.74  0.92
+   *HT Scribe 13              2   1   27.5   12.5   3.00     6  0.50  0.50  0.88  0.95
+   *HT Scribe 19              2   1   12.0    6.0   2.00     3  0.50  0.50  0.67  0.89
+   *HT Scribe 2               8   5   18.4    8.5   3.50    13  0.50  1.00  0.90  1.00
+   *HT Scribe 20              1   1   12.0    5.0   4.00     4  0.00  1.00  1.00  1.00
+   *HT Scribe 21              3   1    8.7    5.3   0.67     2  0.00  0.00  0.62  0.90
+   *HT Scribe 23              3   1    6.7    3.3   2.00     4  0.00  1.00  0.70  0.86
+   *HT Scribe 24              2   2   16.0    8.0   0.50     1  0.00  0.00  0.88  1.00
+   *HT Scribe 3               4   1   15.2    7.5   1.25     5  0.50  0.50  0.87  0.96
+   *HT Scribe 4               2   2   14.0    6.5   5.00     5  0.00  1.00  0.92  1.00
+   *HT Scribe 5               5   3   16.4    7.2   1.60     6  0.60  0.60  0.81  0.97
+   *HT Scribe 6               3   1   36.0   15.7   1.67     4  0.67  0.33  0.83  1.00
+   *HT Scribe 7               3   3   20.0    9.7   1.33     3  0.00  0.67  0.90  1.00
+   *HT Scribe 8               6   1   23.5   11.0   2.50    12  0.67  1.00  0.77  0.93
+   *HT Scribe 9              10   5   26.9   13.6   1.70    12  0.20  0.50  0.84  0.95
+    HT Scribe 10              2   0   12.0    6.0   1.50     2  1.00  0.50  0.83  1.00
+    HT Scribe 14              5   0   16.2    8.0   2.00     7  0.40  0.60  0.80  0.90
+    HT Scribe 15              2   0   21.0    9.0   5.00     6  1.00  1.00  0.94  1.00
+    HT Scribe 18              2   0    9.0    3.0   2.00     2  0.50  1.00  1.00  1.00
+    HT Scribe 22              2   0    9.5    3.0   3.50     5  0.50  1.00  1.00  1.00
+    HT Wa Scribe 10           1   0    1.0    1.0   1.00     1  0.00  0.00  0.00     -
+
+  HAND-LEVEL Mann-Whitney permutation tests (operator vs non-operator
+  hands; two-sided; unit = hand):
+    feature                                         op_med non_med        p
+    mean content tokens/tablet                       17.00   12.00   0.0860
+    mean lines/tablet                                 8.50    6.00   0.0278
+    mean distinct commodities/tablet                  2.00    2.00   0.7824
+    distinct commodities (hand total)                 5.00    5.00   0.3141
+    share of tablets with a fraction                  0.50    0.50   0.3203
+    share multi-commodity (>=2)                       0.60    1.00   0.5787
+    share of lines carrying a numeral                 0.87    0.94   0.5191
+    template strictness (>=2-tok lines end in qty)    0.95    1.00   0.1904
+
+  SENSITIVITY -- is the profile the HAND or just its operator docs?
+  Same tests on operator hands' NON-operator tablets only (dropped, no such tablets: ['HT Scribe 20', 'HT Scribe 24', 'HT Scribe 4', 'HT Scribe 7']):
+    feature                                         op_med non_med        p
+    mean content tokens/tablet                       12.60   12.00   0.8156
+    mean lines/tablet                                 6.60    6.00   0.4595
+    mean distinct commodities/tablet                  1.00    2.00   0.1148
+    distinct commodities (hand total)                 2.00    5.00   0.5579
+    share of tablets with a fraction                  0.33    0.50   0.2915
+    share multi-commodity (>=2)                       0.50    1.00   0.2320
+    share of lines carrying a numeral                 0.74    0.94   0.1014
+    template strictness (>=2-tok lines end in qty)    1.00    1.00   0.3227
+
+==============================================================================
+4.  (d) OPERATOR x OPERATOR -- same hands or distinct sub-offices?
+------------------------------------------------------------------------------
+
+  attributed docs + hands per operator (pool = attributed single-hand
+  HT tablets; verbatim -- hands are scholarly attributions):
+    KU-RO        docs=20  hands=12: ['HT Scribe 11', 'HT Scribe 12', 'HT Scribe 19', 'HT Scribe 2', 'HT Scribe 23', 'HT Scribe 24', 'HT Scribe 3', 'HT Scribe 5', 'HT Scribe 6', 'HT Scribe 7', 'HT Scribe 8', 'HT Scribe 9']
+    PO-TO-KU-RO  docs= 1  hands=1: ['HT Scribe 9']  [SMALL-N]
+    KI-RO        docs= 7  hands=6: ['HT Scribe 1', 'HT Scribe 21', 'HT Scribe 5', 'HT Scribe 6', 'HT Scribe 7', 'HT Scribe 9']
+    SA-RA2       docs=15  hands=9: ['HT Scribe 1', 'HT Scribe 13', 'HT Scribe 19', 'HT Scribe 2', 'HT Scribe 20', 'HT Scribe 4', 'HT Scribe 5', 'HT Scribe 7', 'HT Scribe 9']
+    A-DU         docs= 6  hands=5: ['HT Scribe 2', 'HT Scribe 22', 'HT Scribe 6', 'HT Scribe 7', 'HT Scribe 9']
+
+  PAIRWISE hand-set Jaccard vs combo-preserving shuffle null
+  (5000x; per-doc operator combinations preserved, doc->hand
+  assignment fixed, combos shuffled over docs):
+    pair                     inter  Jaccard  null_mu    p_ge    p_le
+    KU-RO x PO-TO-KU-RO          1    0.083    0.076  0.2827  0.8988 [SMALL-N]
+    KU-RO x KI-RO                4    0.286    0.339  0.7780  0.2889
+    KU-RO x SA-RA2               5    0.312    0.400  0.8484  0.1680
+    PO-TO-KU-RO x KI-RO          1    0.167    0.047  0.1822  0.9444 [SMALL-N]
+    PO-TO-KU-RO x SA-RA2         1    0.111    0.045  0.0562  0.9892 [SMALL-N]
+    KI-RO x SA-RA2               4    0.364    0.327  0.3315  0.7133
+
+  hands using >=2 distinct core operators: 7 ['HT Scribe 1', 'HT Scribe 19', 'HT Scribe 2', 'HT Scribe 5', 'HT Scribe 6', 'HT Scribe 7', 'HT Scribe 9']
+    null mu=9.92   p_ge=0.9924   p_le=0.0424
+
+    (p_ge small => the SAME hands run multiple operators MORE than
+     chance: one integrated chancery.  p_le small => operators have
+     DISJOINT hands: sub-offices within the chancery.)
+
+==============================================================================
+5.  (e) A-DU CONTRAST (operator-vs-toponym UNRESOLVED -- R477/R506)
+------------------------------------------------------------------------------
+
+  A-DU HT tablets: 7 ['HT133', 'HT85', 'HT86', 'HT88', 'HT92', 'HT95', 'HT99']
+  ... attributed (single hand): 6
+    HT133        hand=HT Scribe 22       core-ops on same tablet: -
+    HT85         hand=HT Scribe 9        core-ops on same tablet: ['KU-RO']
+    HT86         hand=HT Scribe 6        core-ops on same tablet: -
+    HT88         hand=HT Scribe 7        core-ops on same tablet: ['KI-RO', 'KU-RO']
+    HT92         hand=HT Scribe 2        core-ops on same tablet: -
+    HT99         hand=HT Scribe 2        core-ops on same tablet: ['SA-RA2']
+
+  A-DU hands (5): ['HT Scribe 2', 'HT Scribe 22', 'HT Scribe 6', 'HT Scribe 7', 'HT Scribe 9']
+  chancery (core-op) hands (17): ['HT Scribe 1', 'HT Scribe 11', 'HT Scribe 12', 'HT Scribe 13', 'HT Scribe 19', 'HT Scribe 2', 'HT Scribe 20', 'HT Scribe 21', 'HT Scribe 23', 'HT Scribe 24', 'HT Scribe 3', 'HT Scribe 4', 'HT Scribe 5', 'HT Scribe 6', 'HT Scribe 7', 'HT Scribe 8', 'HT Scribe 9']
+  overlap: 4 ['HT Scribe 2', 'HT Scribe 6', 'HT Scribe 7', 'HT Scribe 9']   Jaccard=0.222
+  combo-shuffle null for the overlap: mu=4.60  p_ge=0.8968  p_le=0.4367   [SMALL-N: 6 attributed A-DU docs]
+
+  (Hedge: with single-digit attributed A-DU docs, this contrast is
+   descriptive only; A-DU's operator status is itself unresolved.)
+
+==============================================================================
+6.  (f) VERDICT
+------------------------------------------------------------------------------
+
+  VERDICT : GENERAL-PRACTICE (proportional spread; no concentration beyond the hands' unequal output)  [CONFOUNDED-BY-ATTRIBUTION-BIAS qualifier]
+
+  BASIS: operator docs land on m=17 hands vs 17.7 expected under
+  proportional reassignment (p=0.4591); Gini 0.511 vs null 0.454 (p=0.1888).
+
+  CONFOUND CARRY-THROUGH: STATED SOFTLY: attribution coverage itself is
+  strongly operator-biased, so the attributed subset is not a random window
+  on the archive. Operator tablets are attributed at 70% vs 41% (ratio 1.71,
+  Fisher p=0.0007; length-stratified residual p=0.0392). 14 operator
+  tablet(s) have no hand at all and could redistribute any observed
+  concentration.
+
+==============================================================================
+BOTTOM LINE
+------------------------------------------------------------------------------
+Among 154 HT tablets, 77 (50%) carry a GORILA/Younger hand attribution;
+operator-bearing tablets are attributed at 70% vs 41% for the rest (ratio
+1.71, Fisher one-sided p=0.0007; after length stratification p=0.0392).
+Within the attributed single-hand pool (N=77, 23 hands), the 33 operator
+tablets fall on m=17 hands (null A expectation 17.7, p_conc=0.4591;
+length-stratified null B p=0.6387); Gini over hands 0.511 (pA=0.1888,
+pB=0.3985). Hands using >=2 distinct operators: 7 (null 9.9, p_ge=0.9924).
+VERDICT: GENERAL-PRACTICE (proportional spread; no concentration beyond the
+hands' unequal output) [CONFOUNDED-BY-ATTRIBUTION-BIAS qualifier]. All
+hand-level claims describe the attributed subset only; hand attributions are
+scholarly metadata, and 14 operator tablet(s) remain unattributed.
+Administrative-organization claims only; no phonetic readings.
+
+==============================================================================
+END R535
+==============================================================================
