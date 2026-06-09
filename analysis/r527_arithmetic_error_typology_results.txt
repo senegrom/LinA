@@ -1,0 +1,294 @@
+==============================================================================
+R527 -- ARITHMETIC ERROR TYPOLOGY OF NON-CLOSING KU-RO SECTIONS
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed   : 527    permutations per test: 2000
+
+NEW vs prior rounds: R397/R459 measured the closure RATE (61.5% struct/
+full; R489 CI [40.7, 80.8]%).  R527 characterises HOW the imperfect
+sections miss: residual typology + two nulls + correlates + damage strata.
+
+Closure machinery is the VERBATIM R459 single-level STRUCTURAL read
+(fraction policy 'full'); sensitivity under 'half'/'int' at the end.
+FRACTION VALUES: editorial table = J=1/2 (pinned R419/R451), 1/8 (pinned
+R507), 1/4 + 3/20 (PINNED(N=1) R507), rest editorial-only (R468/R507).
+RESIDUAL CONVENTION (task): residual = KU-RO - sum(addends);
+  r > 0 : stated total exceeds surviving entries (entries missing);
+  r < 0 : surviving entries exceed the stated total.
+R464 NUMERAL GUARD: numerals = standalone ASCII-digit tokens + the
+editorial fraction tokens only; *NNN ids and subscript sign-digits are
+never numerals (probe: no standalone non-ASCII digit tokens exist).
+
+==============================================================================
+(a)  REPRODUCTION OF THE R459/R489 CLOSURE TEST
+==============================================================================
+
+  testable undamaged sections : 26   (R459/R489: 26)
+  closed (EXACT or |r|<=1)    : 16   (R459/R489: 16)
+  closure rate                : 61.5%  (R459/R489: 61.5%)
+  REPRODUCTION: PASS (exact match)
+
+  Imperfect sections (residual != 0)         : 15
+    of which NON-CLOSING (|r| > 1, MISMATCH)  : 10
+    of which NEAR-MISS band (0 < |r| <= 1)    : 5
+
+==============================================================================
+(b)  RESIDUAL TYPOLOGY -- per-section detail (full policy, STRUCTURAL)
+==============================================================================
+
+Damage strata: section blocks are already lacuna-free (testable);
+  INTACT  = additionally NO damage glyph (U+1076B) and NO bracket
+            lacuna anywhere on the tablet side (transliteration);
+  TAB-DMG = block clean, but damage elsewhere on the tablet side.
+  [w] marks editor-level damage in the `words` field (most liberal
+  signal; 519/1721 records carry it -- reported, not used to exclude).
+
+  tablet        site   model     n sum        KU-RO     residual   |r|/T   primary          stratum  flags
+  HT110a        Haghia local     2 21         100       +79        0.790   UNEXPLAINED      INTACT[w] PROP-LARGE
+  HT39          Haghia local     3 28         100       +72        0.720   UNEXPLAINED      TAB-DMG[w] PROP-LARGE
+  HT122b        Haghia local     5 15         65        +50        0.769   PLACE-VALUE      INTACT[w] MULT10,PROP-LARGE
+  HT118         Haghia local     7 50         30        -20        0.667   PLACE-VALUE      INTACT[w] MULT10,PROP-LARGE,PAIR-SUM
+  HT27a         Haghia local     8 322        335       +13        0.039   UNEXPLAINED      INTACT[w] 
+  HT102         Haghia local     7 1070       1060      -10        0.009   ENTRY-MATCH      INTACT[w] ENTRY-SEC,ENTRY-TAB,MULT10
+  HT122a        Haghia local    16 22         31        +9         0.290   UNEXPLAINED      INTACT[w] PROP-LARGE
+  HT123+124b    Haghia local     8 28+113/120 20        -8+113/120 0.447   MIXED-INT+FRAC   INTACT[w] PROP-LARGE
+  HT11a         Haghia local     3 6          10        +4         0.400   UNEXPLAINED      INTACT[w] PROP-LARGE,PAIR-SUM
+  HT119         Haghia local     9 158        160       +2         0.013   INTEGER-SLIP     INTACT   SLIP2-INT,SMALL2-ANY,ENTRY-SEC,ENTRY-TAB
+  HT127b        Haghia grand     5 292        291       -1         0.003   INTEGER-SLIP     TAB-DMG[w] SLIP2-INT,SMALL2-ANY
+  HT94a         Haghia local     5 111        110       -1         0.009   INTEGER-SLIP     INTACT[w] SLIP2-INT,SMALL2-ANY
+  HT9a          Haghia local     7 31         31+3/4    +3/4       0.024   PURE-FRACTIONAL  INTACT   PUREFRAC,SMALL2-ANY
+  HT13          Haghia local     6 131        130+1/2   -1/2       0.004   PURE-FRACTIONAL  INTACT[w] PUREFRAC,SMALL2-ANY
+  HT123+124a    Haghia column    4 25+5/12    25+1/6    -1/4       0.010   PURE-FRACTIONAL  INTACT[w] PUREFRAC,SMALL2-ANY
+
+------------------------------------------------------------------------------
+CLASS COUNTS (primary cascade; overlap flags counted independently)
+------------------------------------------------------------------------------
+
+  ALL imperfect sections (n=15):
+    PURE-FRACTIONAL  : 3   (HT9a, HT13, HT123+124a:*308)
+    INTEGER-SLIP     : 3   (HT94a, HT119, HT127b)
+    ENTRY-MATCH      : 1   (HT102)
+    PLACE-VALUE      : 2   (HT118, HT122b)
+    MIXED-INT+FRAC   : 1   (HT123+124b)
+    UNEXPLAINED      : 5   (HT11a, HT27a, HT39:*414+A, HT110a, HT122a)
+    overlap flags    : PUREFRAC=3  SLIP2-INT=3  SMALL2-ANY=6  ENTRY-SEC=2  ENTRY-TAB=2  MULT10=3  PROP-LARGE=7  PAIR-SUM=2
+
+  NON-CLOSING only (|r|>1; the ~38% that fail the headline test) (n=10):
+    INTEGER-SLIP     : 1   (HT119)
+    ENTRY-MATCH      : 1   (HT102)
+    PLACE-VALUE      : 2   (HT118, HT122b)
+    MIXED-INT+FRAC   : 1   (HT123+124b)
+    UNEXPLAINED      : 5   (HT11a, HT27a, HT39:*414+A, HT110a, HT122a)
+    overlap flags    : SLIP2-INT=1  SMALL2-ANY=1  ENTRY-SEC=2  ENTRY-TAB=2  MULT10=3  PROP-LARGE=7  PAIR-SUM=2
+
+  NEAR-MISS band only (0<|r|<=1; counted as closing in the 61.5%) (n=5):
+    PURE-FRACTIONAL  : 3   (HT9a, HT13, HT123+124a:*308)
+    INTEGER-SLIP     : 2   (HT94a, HT127b)
+    overlap flags    : PUREFRAC=3  SLIP2-INT=2  SMALL2-ANY=5
+
+------------------------------------------------------------------------------
+(e) DAMAGE-STRATIFIED (typology claims rest on the INTACT rows)
+------------------------------------------------------------------------------
+
+  INTACT imperfect sections (n=13):
+    PURE-FRACTIONAL  : 3   (HT9a, HT13, HT123+124a:*308)
+    INTEGER-SLIP     : 2   (HT94a, HT119)
+    ENTRY-MATCH      : 1   (HT102)
+    PLACE-VALUE      : 2   (HT118, HT122b)
+    MIXED-INT+FRAC   : 1   (HT123+124b)
+    UNEXPLAINED      : 4   (HT11a, HT27a, HT110a, HT122a)
+    overlap flags    : PUREFRAC=3  SLIP2-INT=2  SMALL2-ANY=5  ENTRY-SEC=2  ENTRY-TAB=2  MULT10=3  PROP-LARGE=6  PAIR-SUM=2
+
+  TAB-DMG imperfect sections (block clean, damage elsewhere) (n=2):
+    INTEGER-SLIP     : 1   (HT127b)
+    UNEXPLAINED      : 1   (HT39:*414+A)
+    overlap flags    : SLIP2-INT=1  SMALL2-ANY=1  PROP-LARGE=1
+
+  INTACT NON-CLOSING sections (the firewall-grade typology) (n=9):
+    INTEGER-SLIP     : 1   (HT119)
+    ENTRY-MATCH      : 1   (HT102)
+    PLACE-VALUE      : 2   (HT118, HT122b)
+    MIXED-INT+FRAC   : 1   (HT123+124b)
+    UNEXPLAINED      : 4   (HT11a, HT27a, HT110a, HT122a)
+    overlap flags    : SLIP2-INT=1  SMALL2-ANY=1  ENTRY-SEC=2  ENTRY-TAB=2  MULT10=3  PROP-LARGE=6  PAIR-SUM=2
+
+------------------------------------------------------------------------------
+CONTRAST GROUP: DAMAGED-BLOCK sections (excluded from testable; the
+lacuna signature, shown to calibrate what damage does to residuals)
+------------------------------------------------------------------------------
+
+  tablet          n sum        KU-RO     residual   sign
+  HT127b          1 13         156       +143       +
+  HT109           2 8          129       +121       +
+  HT46a           1 1          43+1/2    +42+1/2    +
+  HT100           5 93         97        +4         +
+
+  Damaged-block residual signs: 4 positive / 0 negative.
+  (Positive = KU-RO exceeds surviving entries, exactly what physical
+   loss of entry lines predicts.  Lacuna damage produces LARGE positive
+   residuals -- so intact-tablet positives of similar shape, e.g. the
+   PROP-LARGE trio below, may be UNMARKED truncation rather than bad
+   arithmetic.  This is the damage confound made explicit.)
+
+==============================================================================
+(c-i)  NULL 1 -- WITHIN-TABLET ROLE-SHUFFLE (sanity anchor)
+==============================================================================
+
+Note: literally shuffling quantities across a tablet's entry slots is
+DEGENERATE for a sum test (the entry sum is permutation-invariant), so
+the within-tablet null shuffles the ROLE instead: pool = addends +
+KU-RO value; one pool element drawn as pseudo-total, the rest summed;
+closure = |pseudo_total - rest_sum| <= 1 (same band as the headline).
+
+  observed closure rate              : 61.5% (16/26)
+  role-shuffle null closure rate     : mean 13.5%  sd 5.6%  (B=2000)
+  analytic mean per-section P(close) : 13.6%
+  permutation p (null >= observed)   : 0.00050  (floor 1/(B+1))
+  VERDICT: the labelled KU-RO closes FAR above the within-tablet
+  chance anchor -- KU-RO is genuinely the arithmetic total; the ~38%
+  misses are deviations from a real summing practice, not noise on a
+  non-arithmetic label.  (One trivial pool [1,1] (PH(?)31a) closes by
+  construction and is left in -- it only RAISES the null.)
+
+==============================================================================
+(c-ii)  NULL 2 -- MAGNITUDE-SCALED NOISE over the imperfect sections
+==============================================================================
+
+If a miss were random noise on the scale of the document, the residual
+would sit anywhere on the quantity grid up to the total: null residual
+r* = +/- k/4 with k ~ Uniform{1..floor(4*KU-RO)} per section (quarter-
+unit grid = the observed residual support except one /120 tail).  Each
+of B=2000 replicates redraws all 15 imperfect sections; class counts are
+compared to the observed counts.  STATED CONVENTION, not a fitted error
+model -- it operationalises 'errors scale with magnitude'.
+
+  flag         observed  null-mean  P(null>=obs)  P(null<=obs)
+  SMALL2-ANY       6        0.68     0.00050       1.00000
+  PUREFRAC         3        0.24     0.00200       1.00000
+  SLIP2-INT        3        0.19     0.00150       1.00000
+  ENTRY-SEC        2        0.36     0.04848       0.99700
+  ENTRY-TAB        2        0.40     0.05547       0.99550
+  MULT10           3        0.37     0.00650       0.99950
+  PROP-LARGE       7       11.34     0.99550       0.01649
+
+  [n=15 sections; SMALL-N flag applies to every row.  ENTRY-SEC/TAB and
+   MULT10 rows calibrate the omission and place-value classes: an
+   apparent match is only evidence if it beats this chance rate.
+   7 rows tested -> conservative x7 Bonferroni: SMALL2/PUREFRAC/SLIP2
+   survive (p_adj <= ~0.014); MULT10 is marginal (p_adj ~ 0.05) AND
+   confounded -- the quantity vocabulary itself is round-biased, so
+   differences of round entries are round under ANY error mechanism
+   (the uniform grid null understates that); ENTRY-SEC/TAB do not
+   survive.  The PROP-LARGE row is UNDER-represented (lower-tail p),
+   the mirror image of the small-residual excess.]
+   (Round-bias context: 15/82 integer addends in these sections are
+    themselves multiples of 10.)
+
+  Magnitude scaling (imperfect sections, n=15):
+    Spearman rho(|residual|, KU-RO) = +0.057   perm p (two-sided) = 0.8351
+    median |residual|/KU-RO = 0.039   range [0.0034, 0.790]
+
+==============================================================================
+(d)  CORRELATES OF NON-CLOSURE (length, site, damage)
+==============================================================================
+
+  LENGTH (entries per section):
+    closed sections      : n=16  mean entries = 5.12
+    non-closing sections : n=10  mean entries = 6.80
+    diff (non-closing - closed) = +1.67   perm p (two-sided) = 0.2024
+    among imperfect: Spearman rho(n_entries, |residual|) = -0.123  p = 0.6667
+
+  SITE:
+    Haghia Triada          : 15 closed / 10 non-closing
+    Phaistos               : 1 closed / 0 non-closing
+    VERDICT: DEGENERATE -- 25/26 testable sections are Haghia Triada;
+    no cross-site error comparison is possible (small-N).
+
+  DAMAGE MARKERS (tablet-side level; section blocks all lacuna-free):
+    U+1076B in transliteration   : with=4 (miss 25%)  without=22 (miss 41%)
+                                   diff=-0.16  perm p=0.6282
+    bracket lacuna [ ] / ]...    : with=2 (miss 50%)  without=24 (miss 38%)
+                                   diff=+0.12  perm p=1.0000
+    editor damage in `words`     : with=21 (miss 43%)  without=5 (miss 20%)
+                                   diff=+0.23  perm p=0.6007
+
+==============================================================================
+SENSITIVITY -- typology class counts under the three fraction policies
+==============================================================================
+
+  ('half' trusts only J=1/2; 'int' drops all fractions.  PURE-FRACTIONAL
+   vanishes under 'int' BY CONSTRUCTION; the integer classes should be
+   stable if the typology is carried by the integer backbone.)
+
+  primary class      full   half    int
+  PURE-FRACTIONAL       3      1      0
+  INTEGER-SLIP          3      5      6
+  ENTRY-MATCH           1      1      1
+  PLACE-VALUE           2      2      2
+  MIXED-INT+FRAC        1      0      0
+  UNEXPLAINED           5      6      6
+  (imperfect n)        15     15     15
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+1. REPRODUCTION.  The R459/R489 headline reproduces exactly: 16/26
+   = 61.5% closure (struct/full).  All typology N below is SMALL --
+   15 imperfect sections, 10 truly non-closing -- so every claim here
+   is a per-case forensic description, not a population estimate.
+
+2. THE NEAR-MISS BAND (0<|r|<=1, n=5) is all small-grain: 3 pure-
+   fractional residuals (-1/4, -1/2, +3/4) + 2 off-by-one integers.
+   The hard part of the scribes' arithmetic visible at the closure
+   margin is the FRACTION layer, consistent with R468/R507 (fraction
+   system barely pinned by internal arithmetic).
+
+3. THE NON-CLOSING TAIL (|r|>1, n=10) is NOT mostly small slips:
+     INTEGER-SLIP     1
+     ENTRY-MATCH      1
+     PLACE-VALUE      2
+     MIXED-INT+FRAC   1
+     UNEXPLAINED      5
+   Only 1/10 is an off-by-<=2 slip.  7 sections carry residuals
+   >=25% of the stated total; 5 of them POSITIVE
+     (HT11a, HT39, HT110a, HT122a, HT122b),
+   the signature DAMAGED blocks show (4/4 positive) -- so unmarked
+   truncation or a non-sum semantics for those KU-RO lines cannot be
+   excluded.  The 2 NEGATIVE ones (HT118, HT123+124b)
+   cannot be entry loss (entries EXCEED the total) and look like
+   list-/layout-level mismatches instead.
+
+4. NULLS.  (i) Role-shuffle: observed 61.5% closure vs 13.5% chance
+   (p=0.00050) -- KU-RO summing is real; misses are deviations from real
+   practice.  (ii) Magnitude-scaled noise: small residuals (|r|<=2) are
+   hugely overrepresented (6 observed vs 0.68 expected, p=0.00050), and
+   |r| does not significantly track document magnitude (rho=+0.06,
+   p=0.84) -- errors cluster at the unit/fraction grain, as hand
+   arithmetic (not proportional noise) predicts.  Honest caveats: the
+   ENTRY-MATCH rows do NOT beat their chance rates at this N, and the
+   nominally significant MULT10 row (p=0.006) is marginal after x7
+   Bonferroni and confounded by the round-number bias of the quantity
+   vocabulary -- so the omitted-line and place-value readings of
+   individual tablets remain ANECDOTAL, not statistical.
+
+5. CORRELATES.  Length: non-closing sections average 6.8 entries vs
+   5.1 for closed (p=0.20) -- directionally as real arithmetic would
+   (more lines, more chances to miss) but NOT significant at n=26.
+   Site: degenerate (almost all Haghia Triada).  Damage: see (d);
+   the typology above is stratified and the INTACT-stratum table is
+   the citable one.
+
+6. PRACTICE READING (hedged).  The error structure -- integer backbone
+   nearly always exact, misses concentrated in fraction-grain and
+   off-by-one-or-two, plus a few catastrophic proportional misfits
+   better explained by document structure than by bad addition --
+   is what one expects from COMPETENT manual addition with a hard
+   fraction layer and occasional list-/layout-level mismatches.
+   ADMINISTRATIVE-PRACTICE DESCRIPTION ONLY; no affiliation or
+   phonetic claim.
+
+==============================================================================
+END OF R527 RESULTS
+==============================================================================
