@@ -1,0 +1,555 @@
+==============================================================================
+R539 -- QUANTITY MAGNITUDE MIXTURES PER COMMODITY
+        (does one logogram serve multiple accounting contexts
+         distinguishable by quantity SCALE?)
+==============================================================================
+
+Corpus: E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json
+        (1721 records; 1486 admin docs harvested, 44 of them via the
+        R529 Zakros gate B -- ZA tablet-series records support-
+        mistagged 'Stone vessel', included by ID-series gating)
+
+WHAT IS NEW.  R475/R499 gave per-commodity central tendency; R526
+magnitude-banded roundness by OPERATOR; R533 rank-tested operator
+TIERS.  This round is the first formal MODALITY test of the entry-
+level quantity distribution WITHIN each commodity: 1- vs 2- vs 3-
+component Gaussian mixtures on log10 quantities (stdlib EM, 24
+restarts, fixed seeds), BIC selection, 500-resample DOC-cluster
+bootstrap of the component count, a Silverman critical-bandwidth
+unimodality test (500 smoothed-bootstrap resamples), and mode-vs-
+document-context cross-tabs under doc-level permutation nulls
+(>= 2000 perms).
+
+FRACTION POLICY: R533 'full' policy (editor fraction values; only
+J=1/2 robustly pinned R419/R468; U+10744=1/8 pinned R507; U+10743=
+1/4 and U+10749=3/20 pinned at N=1 R507; rest editor attributions).
+Raw glyphs valued only from r507-pinned codepoints, else UNVALUED
+and excluded (counted).  Sub-unit fractions lie in log10 [-1.2,
+-0.12], so no unpinned attribution can cross a x10 mode boundary;
+'int' sensitivity drops fraction values entirely (Part 6).
+R464 GUARD: integers via str.isdecimal() only, glyph-backed; *NNN
+ids and subscript digits are never numerals.
+FIREWALL: administrative-economics claims only; no affiliation, no
+phonetic readings.
+
+==============================================================================
+PART 0 -- HARVEST AUDIT
+==============================================================================
+
+quantity groups harvested ............ 1523
+  damage-marked / glyph-mismatch ..... 411
+  unvalued-fraction groups ........... 61
+  records skipped (tw/words mismatch). 0
+
+Context census (all | undamaged):
+  ENTRY      1431 |  1034
+  KURO         35 |    28
+  KIRO         10 |     8
+  KIROSECT     28 |    26
+  SARA2        15 |    14
+  SARA2C        2 |     1
+  POTOKURO      2 |     1
+
+POPULATION NOTE (divergence from R526 stated): SA-RA2/SA-RA2C
+quantities are EXCLUDED from the entry pool here (R506/R533:
+allocation-header instrument, its own tier) -- R526 had folded
+them into entries.  Spot-checks:
+  HT102 SA-RA2 GRA 976 context = SARA2 (must be SARA2, not ENTRY)
+  ZA15b KU-RO VIN 78 harvested via gate B, context = KURO
+  Zakros gate-B ENTRY quantities added: 136  ((untagged) 77, *NNN sign-ids 19, GRA grain 12, livestock *21/*22 12, VIN wine 7, OLIV olives 6, NI figs 2, OLE oil 1)
+
+==============================================================================
+PART 1 -- ENTRY-LEVEL QUANTITY POPULATIONS PER COMMODITY (log scale)
+==============================================================================
+
+MAIN sample = UNDAMAGED ENTRY quantities with a resolvable value > 0
+(full policy).  Excluded per commodity: damaged, unvalued-fraction,
+and (intval=0 AND no valued fraction) groups.
+
+  commodity              N   <1u   1-9  10-99 100-999 1000+  median  p90    max
+  GRA grain              72     3    26     36       7     0   12.00    90    684
+  VIN wine               46     8    25     13       0     0    4.00    40     75
+  OLE oil                91    20    55     15       1     0    3.00    15    104
+  NI figs                48    11    26     11       0     0    2.00    23     64
+  CYP aromatic           40    22    16      2       0     0    0.50     4     23
+  OLIV olives            18     2     7      9       0     0    6.60    32     41
+  VIR personnel          31     0    14     16       1     0   11.00    67    234
+  livestock *21/*22      38     2    33      3       0     0    1.00     7     27
+  HIDE hides              6     0     0      3       3     0   86.50   941    941
+  *NNN sign-ids         203    22   123     48       9     1    3.00    33   3000
+  (untagged)            412    57   260     84      11     0    2.00    24    245
+
+  Log-magnitude histograms (undamaged entries; bin = half decade):
+  GRA grain (N=72):
+       0.32-1.00        3 #####
+       1.00-3.16       12 ######################
+       3.16-10.00      14 ##########################
+      10.00-31.62      21 ########################################
+      31.62-100.00     15 ############################
+     100.00-316.23      4 #######
+     316.23-1000.00     3 #####
+  VIN wine (N=46):
+       0.03-0.10        2 #####
+       0.10-0.32        3 ########
+       0.32-1.00        3 ########
+       1.00-3.16       14 ########################################
+       3.16-10.00      11 ###############################
+      10.00-31.62       7 ####################
+      31.62-100.00      6 #################
+  OLE oil (N=91):
+       0.03-0.10        2 ##
+       0.10-0.32       10 #############
+       0.32-1.00        8 ###########
+       1.00-3.16       29 ########################################
+       3.16-10.00      26 ###################################
+      10.00-31.62      12 ################
+      31.62-100.00      3 ####
+     100.00-316.23      1 #
+  NI figs (N=48):
+       0.10-0.32        6 #############
+       0.32-1.00        5 ###########
+       1.00-3.16       18 ########################################
+       3.16-10.00       8 #################
+      10.00-31.62       7 ###############
+      31.62-100.00      4 ########
+  CYP aromatic (N=40):
+       0.03-0.10        2 #####
+       0.10-0.32        5 #############
+       0.32-1.00       15 ########################################
+       1.00-3.16       13 ##################################
+       3.16-10.00       3 ########
+      10.00-31.62       2 #####
+  OLIV olives (N=18):
+       0.10-0.32        2 ##########
+       1.00-3.16        6 ##############################
+       3.16-10.00       1 #####
+      10.00-31.62       8 ########################################
+      31.62-100.00      1 #####
+  VIR personnel (N=31):
+       1.00-3.16       10 ########################################
+       3.16-10.00       4 ################
+      10.00-31.62       9 ####################################
+      31.62-100.00      7 ############################
+     100.00-316.23      1 ####
+  livestock *21/*22 (N=38):
+       0.03-0.10        1 #
+       0.10-0.32        1 #
+       1.00-3.16       25 ########################################
+       3.16-10.00       8 ############
+      10.00-31.62       3 ####
+  *NNN sign-ids (N=203):
+       0.03-0.10        3 #
+       0.10-0.32        9 ####
+       0.32-1.00       10 ####
+       1.00-3.16       82 ########################################
+       3.16-10.00      41 ####################
+      10.00-31.62      37 ##################
+      31.62-100.00     11 #####
+     100.00-316.23      7 ###
+     316.23-1000.00     2 #
+    1000.00-3162.28     1 #
+  (untagged) (N=412):
+       0.03-0.10        4 #
+       0.10-0.32       29 ######
+       0.32-1.00       24 #####
+       1.00-3.16      178 ########################################
+       3.16-10.00      82 ##################
+      10.00-31.62      67 ###############
+      31.62-100.00     17 ###
+     100.00-316.23     11 ##
+
+==============================================================================
+PART 2 -- MIXTURE MODALITY PER COMMODITY (EM + BIC + bootstrap +
+          Silverman; conservative declaration rule)
+==============================================================================
+
+Model: k-component Gaussian mixture on log10(quantity), sigma floor
+0.15 log10-units (~x1.4; guards against splitting the discrete
+small-integer lattice into zero-width spikes).  BIC = -2logL +
+(3k-1)ln N.  Bootstrap resamples DOCUMENTS (cluster bootstrap --
+entries within a tablet are not independent), 500 resamples,
+refit k=1..3 (3 restarts), record the BIC-selected model and
+whether it contains a x10 split (adjacent means >=1.0 apart in
+log10) with >=10%% weight on each side.  Silverman: h_crit for
+unimodality + 500 variance-rescaled smoothed-bootstrap resamples;
+small p rejects 'one mode'.
+
+DECLARATION RULE (fixed a priori):
+  C1 BIC(1)-BIC(k*) >= 6;  C2 bootstrap x10-split share >= 70%;
+  C3 headline model has a x10 split with >=10% mass each side;
+  C4 Silverman p <= 0.10.
+  ALL four => DECLARED MIXTURE.  C1+C3 + one of C2/C4 => SUGGESTIVE.
+  Else SINGLE REGIME.  Fit only at N>=25; N<40 = LOW POWER.
+
+------------------------------------------------------------------------------
+GRA grain   (N=72 undamaged entries)
+------------------------------------------------------------------------------
+  k=1  logL=  -79.47  BIC=  167.50   w=1.00 mu=+1.11(~13u) sd=0.73
+  k=2  logL=  -77.51  BIC=  176.41   w=0.96 mu=+1.05(~11u) sd=0.67  w=0.04 mu=+2.81(~6.4e+02u) sd=0.15
+  k=3  logL=  -75.98  BIC=  186.17   w=0.08 mu=-0.12(~0.76u) sd=0.16  w=0.89 mu=+1.14(~14u) sd=0.59  w=0.04 mu=+2.80(~6.4e+02u) sd=0.15
+  BIC margins: BIC(1)-BIC(2)=-8.9  BIC(1)-BIC(3)=-18.7  selected k*=1
+  bootstrap (500/500 usable doc-cluster resamples, 42 docs):
+    BIC-selected k: 1: 81%   2: 17%   3: 2%
+    share with a qualifying x10 split (>=10% each side): 10%
+  Silverman: h_crit(1 mode)=0.228 log10-units; p(unimodal)=0.642
+  descriptive: KDE modes at rule-of-thumb h=0.26: 1
+  C1(BIC>=6)=False C2(boot>=70%)=False C3(x10 split)=False C4(Silverman<=0.10)=False
+  VERDICT: SINGLE REGIME
+  largest entries: HT15=684; HT92=680; HT15=570; HT22=230; HT40=207
+
+------------------------------------------------------------------------------
+VIN wine   (N=46 undamaged entries)
+------------------------------------------------------------------------------
+  k=1  logL=  -52.75  BIC=  113.15   w=1.00 mu=+0.56(~3.6u) sd=0.76
+  k=2  logL=  -50.77  BIC=  120.69   w=0.09 mu=-0.96(~0.11u) sd=0.23  w=0.91 mu=+0.71(~5.1u) sd=0.62
+  k=3  logL=  -48.00  BIC=  126.64   w=0.11 mu=-0.93(~0.12u) sd=0.24  w=0.71 mu=+0.51(~3.3u) sd=0.43  w=0.18 mu=+1.61(~40u) sd=0.19
+  BIC margins: BIC(1)-BIC(2)=-7.5  BIC(1)-BIC(3)=-13.5  selected k*=1
+  bootstrap (500/500 usable doc-cluster resamples, 27 docs):
+    BIC-selected k: 1: 76%   2: 17%   3: 7%
+    share with a qualifying x10 split (>=10% each side): 14%
+  Silverman: h_crit(1 mode)=0.245 log10-units; p(unimodal)=0.770
+  descriptive: KDE modes at rule-of-thumb h=0.29: 1
+  C1(BIC>=6)=False C2(boot>=70%)=False C3(x10 split)=False C4(Silverman<=0.10)=False
+  VERDICT: SINGLE REGIME
+  largest entries: HT44b=75; HT27b=70; HT13=56; HT27b=40; ZA6b=40
+
+------------------------------------------------------------------------------
+OLE oil   (N=91 undamaged entries)
+------------------------------------------------------------------------------
+  k=1  logL=  -94.05  BIC=  197.12   w=1.00 mu=+0.38(~2.4u) sd=0.68
+  k=2  logL=  -89.58  BIC=  201.71   w=0.14 mu=-0.78(~0.17u) sd=0.22  w=0.86 mu=+0.56(~3.7u) sd=0.53
+  k=3  logL=  -88.04  BIC=  212.17   w=0.08 mu=-0.76(~0.18u) sd=0.15  w=0.67 mu=+0.42(~2.6u) sd=0.69  w=0.25 mu=+0.65(~4.5u) sd=0.23
+  BIC margins: BIC(1)-BIC(2)=-4.6  BIC(1)-BIC(3)=-15.1  selected k*=1
+  bootstrap (500/500 usable doc-cluster resamples, 38 docs):
+    BIC-selected k: 1: 52%   2: 46%   3: 2%
+    share with a qualifying x10 split (>=10% each side): 38%
+  Silverman: h_crit(1 mode)=0.246 log10-units; p(unimodal)=0.324
+  descriptive: KDE modes at rule-of-thumb h=0.23: 2
+  C1(BIC>=6)=False C2(boot>=70%)=False C3(x10 split)=False C4(Silverman<=0.10)=False
+  VERDICT: SINGLE REGIME
+  largest entries: HT32=104; HT32=53; TY3a=51; HT2=47; TY3a=22
+
+------------------------------------------------------------------------------
+NI figs   (N=48 undamaged entries)
+------------------------------------------------------------------------------
+  k=1  logL=  -50.58  BIC=  108.90   w=1.00 mu=+0.38(~2.4u) sd=0.69
+  k=2  logL=  -48.94  BIC=  117.24   w=0.67 mu=+0.01(~1u) sd=0.46  w=0.33 mu=+1.15(~14u) sd=0.42
+  k=3  logL=  -45.13  BIC=  121.23   w=0.22 mu=-0.53(~0.3u) sd=0.16  w=0.36 mu=+0.17(~1.5u) sd=0.18  w=0.42 mu=+1.04(~11u) sd=0.44
+  BIC margins: BIC(1)-BIC(2)=-8.3  BIC(1)-BIC(3)=-12.3  selected k*=1
+  bootstrap (500/500 usable doc-cluster resamples, 41 docs):
+    BIC-selected k: 1: 74%   2: 19%   3: 6%
+    share with a qualifying x10 split (>=10% each side): 23%
+  Silverman: h_crit(1 mode)=0.226 log10-units; p(unimodal)=0.700
+  descriptive: KDE modes at rule-of-thumb h=0.29: 1
+  C1(BIC>=6)=False C2(boot>=70%)=False C3(x10 split)=False C4(Silverman<=0.10)=False
+  VERDICT: SINGLE REGIME
+  largest entries: HT51a=64; HT131a=62; ZA1a=42.5; HT103=40; HT125b=23
+
+------------------------------------------------------------------------------
+CYP aromatic   (N=40 undamaged entries)
+------------------------------------------------------------------------------
+  k=1  logL=  -34.20  BIC=   75.78   w=1.00 mu=-0.06(~0.86u) sd=0.57
+  k=2  logL=  -30.44  BIC=   79.33   w=0.32 mu=-0.38(~0.42u) sd=0.15  w=0.68 mu=+0.09(~1.2u) sd=0.63
+  k=3  logL=  -28.41  BIC=   86.33   w=0.40 mu=-0.38(~0.42u) sd=0.15  w=0.40 mu=+0.04(~1.1u) sd=0.76  w=0.20 mu=+0.36(~2.3u) sd=0.15
+  BIC margins: BIC(1)-BIC(2)=-3.5  BIC(1)-BIC(3)=-10.5  selected k*=1
+  bootstrap (500/500 usable doc-cluster resamples, 25 docs):
+    BIC-selected k: 1: 59%   2: 33%   3: 8%
+    share with a qualifying x10 split (>=10% each side): 4%
+  Silverman: h_crit(1 mode)=0.241 log10-units; p(unimodal)=0.390
+  descriptive: KDE modes at rule-of-thumb h=0.19: 4
+  C1(BIC>=6)=False C2(boot>=70%)=False C3(x10 split)=False C4(Silverman<=0.10)=False
+  VERDICT: SINGLE REGIME
+  largest entries: KH103=23; HT110a=20; HT27a=9; KH22=4; KH58=4
+
+------------------------------------------------------------------------------
+OLIV olives   (N=18 undamaged entries)
+------------------------------------------------------------------------------
+  UNDERPOWERED (N<25): no mixture fit attempted.  Values:
+    0.166667 0.25 1.25 1.25 2 2 3 3 3.2 10 13 14 15 15 16 31 31.5 41
+
+------------------------------------------------------------------------------
+VIR personnel   (N=31 undamaged entries)
+------------------------------------------------------------------------------
+  k=1  logL=  -32.92  BIC=   72.71   w=1.00 mu=+0.96(~9.2u) sd=0.70
+  k=2  logL=  -27.57  BIC=   72.32   w=0.23 mu=+0.02(~1.1u) sd=0.15  w=0.77 mu=+1.24(~17u) sd=0.54
+  k=3  logL=  -26.25  BIC=   79.98   w=0.24 mu=+0.02(~1.1u) sd=0.15  w=0.16 mu=+0.57(~3.7u) sd=0.15  w=0.60 mu=+1.45(~28u) sd=0.42
+  BIC margins: BIC(1)-BIC(2)=+0.4  BIC(1)-BIC(3)=-7.3  selected k*=2
+  largest split in k*=2 model: sep=1.22 log10 (x16.4), mass
+    below/above = 23%/77% at cut ~0.63 (~4.3 units)
+  bootstrap (485/500 usable doc-cluster resamples, 21 docs):
+    BIC-selected k: 1: 42%   2: 52%   3: 6%
+    share with a qualifying x10 split (>=10% each side): 50%
+  Silverman: h_crit(1 mode)=0.374 log10-units; p(unimodal)=0.216
+  descriptive: KDE modes at rule-of-thumb h=0.32: 2; valley/peak density ratio=1.00
+  C1(BIC>=6)=False C2(boot>=70%)=False C3(x10 split)=True C4(Silverman<=0.10)=False
+  VERDICT: SINGLE REGIME [LOW POWER N<40]
+  largest entries: HT105=234; HT27a=90; PE1=72; HT119=67; HT94a=62
+
+------------------------------------------------------------------------------
+livestock *21/*22   (N=38 undamaged entries)
+------------------------------------------------------------------------------
+  k=1  logL=  -27.99  BIC=   63.26   w=1.00 mu=+0.25(~1.8u) sd=0.51
+  k=2  logL=  -19.39  BIC=   56.97   w=0.45 mu=+0.01(~1u) sd=0.15  w=0.55 mu=+0.45(~2.8u) sd=0.61
+  k=3  logL=  -12.72  BIC=   54.54   w=0.05 mu=-1.05(~0.088u) sd=0.15  w=0.56 mu=+0.02(~1.1u) sd=0.15  w=0.39 mu=+0.76(~5.8u) sd=0.28
+  BIC margins: BIC(1)-BIC(2)=+6.3  BIC(1)-BIC(3)=+8.7  selected k*=3
+  largest split in k*=3 model: sep=1.07 log10 (x11.9), mass
+    below/above = 5%/95% at cut ~-0.52 (~0.3 units)
+  bootstrap (499/500 usable doc-cluster resamples, 24 docs):
+    BIC-selected k: 1: 6%   2: 26%   3: 68%
+    share with a qualifying x10 split (>=10% each side): 10%
+  Silverman: h_crit(1 mode)=0.301 log10-units; p(unimodal)=0.096
+  descriptive: KDE modes at rule-of-thumb h=0.22: 3; valley/peak density ratio=0.51
+  C1(BIC>=6)=True C2(boot>=70%)=False C3(x10 split)=False C4(Silverman<=0.10)=True
+  VERDICT: SINGLE REGIME [LOW POWER N<40]
+  largest entries: HT132=27; ZA26a=13; KH88=10; ZA5a=7; ZA26b=7
+
+------------------------------------------------------------------------------
+HIDE hides   (N=6 undamaged entries)
+------------------------------------------------------------------------------
+  UNDERPOWERED (N<25): no mixture fit attempted.  Values:
+    30 35 53 120 123 941
+
+------------------------------------------------------------------------------
+*NNN sign-ids   (N=203 undamaged entries)
+------------------------------------------------------------------------------
+  k=1  logL= -227.21  BIC=  465.05   w=1.00 mu=+0.58(~3.8u) sd=0.74
+  k=2  logL= -220.91  BIC=  468.38   w=0.66 mu=+0.44(~2.7u) sd=0.52  w=0.34 mu=+0.86(~7.3u) sd=0.98
+  k=3  logL= -216.52  BIC=  475.54   w=0.17 mu=+0.05(~1.1u) sd=0.15  w=0.50 mu=+0.69(~4.9u) sd=0.95  w=0.33 mu=+0.70(~5u) sd=0.34
+  BIC margins: BIC(1)-BIC(2)=-3.3  BIC(1)-BIC(3)=-10.5  selected k*=1
+  bootstrap (500/500 usable doc-cluster resamples, 112 docs):
+    BIC-selected k: 1: 47%   2: 46%   3: 7%
+    share with a qualifying x10 split (>=10% each side): 6%
+  Silverman: h_crit(1 mode)=0.296 log10-units; p(unimodal)=0.248
+  descriptive: KDE modes at rule-of-thumb h=0.23: 2
+  C1(BIC>=6)=False C2(boot>=70%)=False C3(x10 split)=False C4(Silverman<=0.10)=False
+  VERDICT: SINGLE REGIME
+  largest entries: HT31=3000; TY2=500; HT31=400; HT31=300; TY2=290
+
+------------------------------------------------------------------------------
+(untagged)   (N=412 undamaged entries)
+------------------------------------------------------------------------------
+  k=1  logL= -424.93  BIC=  861.91   w=1.00 mu=+0.45(~2.8u) sd=0.68
+  k=2  logL= -404.65  BIC=  839.41   w=0.18 mu=+0.02(~1u) sd=0.15  w=0.82 mu=+0.55(~3.5u) sd=0.71
+  k=3  logL= -400.67  BIC=  849.51   w=0.07 mu=-0.72(~0.19u) sd=0.23  w=0.23 mu=+0.02(~1u) sd=0.15  w=0.71 mu=+0.70(~5u) sd=0.63
+  BIC margins: BIC(1)-BIC(2)=+22.5  BIC(1)-BIC(3)=+12.4  selected k*=2
+  largest split in k*=2 model: sep=0.53 log10 (x3.3), mass
+    below/above = 18%/82% at cut ~0.28 (~1.9 units)
+  bootstrap (500/500 usable doc-cluster resamples, 138 docs):
+    BIC-selected k: 1: 22%   2: 58%   3: 21%
+    share with a qualifying x10 split (>=10% each side): 3%
+  Silverman: h_crit(1 mode)=0.179 log10-units; p(unimodal)=0.230
+  descriptive: KDE modes at rule-of-thumb h=0.18: 1; valley/peak density ratio=1.00
+  C1(BIC>=6)=True C2(boot>=70%)=False C3(x10 split)=False C4(Silverman<=0.10)=False
+  VERDICT: SINGLE REGIME
+  largest entries: HT34=245; KN1a=240; MA4b=160; ZA20=130; HT109=123
+
+==============================================================================
+PART 3 -- DO THE MODES ALIGN WITH DOCUMENT CONTEXT?
+==============================================================================
+
+For every commodity whose BIC prefers k>=2 at all (BIC(2)<BIC(1)),
+each entry gets p_high = posterior mass above the largest split of
+the BIC-selected model.  Features are tested with permutation nulls
+at the honest unit: DOC-level features (genre r476-lite, length,
+operator presence, site) permute over DOCUMENTS (entries inherit);
+ENTRY-level features (fraction presence, named line, header-carried)
+permute over entries WITHIN the commodity (clustering caveat: doc-
+level dependence can inflate these -- read as weaker).  Stat =
+mean p_high difference (binary) / n-weighted variance of class
+means (genre) / Spearman rho (doc length).  >=2000 perms, two-sided.
+nA/nB = entries in / out of the feature class.  Cells with either
+side N<10 are shown but flagged UNDERPOWERED.
+
+Multiple comparisons: ~10 tests x ~5 commodities -- strong-claim
+bar ~p<0.001 (Bonferroni-style); 0.001<p<0.05 = suggestive only.
+
+------------------------------------------------------------------------------
+VIR personnel  [SINGLE REGIME]  -- 31 entries, 24 (77%) in the HIGH mode
+------------------------------------------------------------------------------
+  feature (unit)                          nA    nB   mean_A   mean_B     diff  p
+  doc has KU-RO (doc)                     14    17     1.00     0.59    +0.41  p=0.0120 *
+  doc has KI-RO (doc)                      1    30     1.00     0.76    +0.24  p=0.7556  UNDERPOWERED
+  doc has SA-RA2 (doc)                     8    23     1.00     0.69    +0.31  p=0.1189  UNDERPOWERED
+  doc has A-DU (doc)                       1    30     1.00     0.76    +0.24  p=0.7581  UNDERPOWERED
+  doc length >= median(8 qlines) (doc)    16    15     0.94     0.59    +0.35  p=0.0430 *
+  site = HT (doc)                         26     5     0.76     0.81    -0.05  p=0.8171  UNDERPOWERED
+  genre r476-lite (doc)                wvar=0.0252  p=0.1464
+      class means: ARREARS-doc:1.00(n1)  MUSTER:0.62(n16)  NAMED_ALLOC:0.93(n14)
+  doc length (Spearman, doc)           rho=+0.31  p=0.2759
+  entry carries a fraction                -- constant feature, skipped
+  line carries a PN-shaped word (entry)    11    20     0.66     0.84    -0.18  p=0.2324
+  commodity header-carried (not on-line) (entry)     8    23     0.35     0.92    -0.56  p=0.0005 **  UNDERPOWERED
+
+------------------------------------------------------------------------------
+livestock *21/*22  [SINGLE REGIME]  -- 38 entries, 36 (95%) in the HIGH mode
+------------------------------------------------------------------------------
+  feature (unit)                          nA    nB   mean_A   mean_B     diff  p
+  doc has KU-RO (doc)                      6    32     1.00     0.94    +0.06  p=0.3128  UNDERPOWERED
+  doc has KI-RO (doc)                      2    36     1.00     0.94    +0.06  p=1.0000  UNDERPOWERED
+  doc has SA-RA2 (doc)                     3    35     1.00     0.94    +0.06  p=0.9880  UNDERPOWERED
+  doc has A-DU                            -- constant feature, skipped
+  doc length >= median(5 qlines) (doc)    25    13     0.92     1.00    -0.08  p=0.4773
+  site = HT (doc)                         19    19     0.89     1.00    -0.11  p=0.2884
+  genre r476-lite (doc)                wvar=0.0250  p=0.1354
+      class means: ARREARS-doc:1.00(n2)  LEDGER:1.00(n16)  NAMED_ALLOC:0.94(n18)  NON-ACCOUNT:1.00(n1)  OTHER:0.00(n1)
+  doc length (Spearman, doc)           rho=-0.47  p=0.0160 *
+  entry carries a fraction (entry)         2    36     0.00     1.00    -1.00  p=0.0010 **  UNDERPOWERED
+  line carries a PN-shaped word (entry)    17    21     1.00     0.90    +0.10  p=0.4993
+  commodity header-carried (not on-line) (entry)    13    25     1.00     0.92    +0.08  p=0.5397
+
+------------------------------------------------------------------------------
+(untagged)  [SINGLE REGIME]  -- 412 entries, 305 (74%) in the HIGH mode
+------------------------------------------------------------------------------
+  feature (unit)                          nA    nB   mean_A   mean_B     diff  p
+  doc has KU-RO (doc)                     62   350     0.82     0.82    +0.00  p=0.9865
+  doc has KI-RO (doc)                     26   386     0.83     0.82    +0.02  p=0.8916
+  doc has SA-RA2 (doc)                    37   375     0.93     0.81    +0.12  p=0.1914
+  doc has A-DU (doc)                      13   399     1.00     0.81    +0.19  p=0.0695
+  doc length >= median(5 qlines) (doc)   313    99     0.80     0.88    -0.09  p=0.0795
+  site = HT (doc)                        283   129     0.81     0.82    -0.01  p=0.8691
+  genre r476-lite (doc)                wvar=0.0015  p=0.7571
+      class means: ARREARS-doc:0.83(n26)  LEDGER:0.79(n180)  MUSTER:0.97(n6)  NAMED_ALLOC:0.82(n186)  NON-ACCOUNT:0.97(n6)  OTHER:0.98(n8)
+  doc length (Spearman, doc)           rho=-0.22  p=0.0205 *
+  entry carries a fraction (entry)        95   317     0.90     0.79    +0.10  p=0.0010 **
+  line carries a PN-shaped word (entry)   238   174     0.79     0.85    -0.06  p=0.0230 *
+  commodity header-carried (not on-line)    -- constant feature, skipped
+
+==============================================================================
+PART 4 -- KI-RO, KIRO-SECT AND SA-RA2 AS SEPARATE SMALL POPULATIONS
+==============================================================================
+
+R533 found the operator TIERS: KI-RO (med 1) < entries (med 4) ~<
+SA-RA2 (med 10) << KU-RO (med 87).  Here: where do those small
+populations sit relative to the per-commodity ENTRY modes?  All
+cells are tiny -- DESCRIPTIVE ONLY, no test.  Untagged lines take
+the doc-dominant commodity (R533 LOOSER fallback, >=5u & >=50%),
+marked '~'.
+
+  KIRO quantities (undamaged, valued): N=8  median=4.65
+    HT15       *NNN sign-ids  v=400      log10=+2.60 
+    HT1        (untagged)     v=197      log10=+2.29 
+    HT34       ~GRA grain     v=37       log10=+1.57 
+    HT30       CYP aromatic   v=8        log10=+0.90 
+    HT123+124a ~OLIV olives   v=1.3      log10=+0.11 
+    HT123+124a ~OLIV olives   v=0.75     log10=-0.12 
+    HT123+124a ~OLIV olives   v=0.75     log10=-0.12 
+    HT123+124a ~OLIV olives   v=0.3      log10=-0.52 
+
+  KIROSECT quantities (undamaged, valued): N=26  median=1
+    HT37       (untagged)     v=17       log10=+1.23 
+    HT37       (untagged)     v=15       log10=+1.18 
+    HT37       (untagged)     v=11       log10=+1.04 
+    HT55a      *NNN sign-ids  v=1        log10=+0.00 
+    HT55a      (untagged)     v=1        log10=+0.00 
+    HT88       ~VIR personnel v=1        log10=+0.00 p_high=0.07
+    HT88       ~VIR personnel v=1        log10=+0.00 p_high=0.07
+    HT88       ~VIR personnel v=1        log10=+0.00 p_high=0.07
+    HT88       ~VIR personnel v=1        log10=+0.00 p_high=0.07
+    HT88       ~VIR personnel v=1        log10=+0.00 p_high=0.07
+    HT88       ~VIR personnel v=1        log10=+0.00 p_high=0.07
+    HT94b      (untagged)     v=1        log10=+0.00 
+    HT94b      (untagged)     v=1        log10=+0.00 
+    HT94b      (untagged)     v=1        log10=+0.00 
+    HT94b      (untagged)     v=1        log10=+0.00 
+    HT94b      (untagged)     v=1        log10=+0.00 
+    HT117a     (untagged)     v=1        log10=+0.00 
+    HT117a     (untagged)     v=1        log10=+0.00 
+    HT117a     (untagged)     v=1        log10=+0.00 
+    HT117a     (untagged)     v=1        log10=+0.00 
+    HT117a     (untagged)     v=1        log10=+0.00 
+    HT117a     (untagged)     v=1        log10=+0.00 
+    HT117a     (untagged)     v=1        log10=+0.00 
+    HT117a     (untagged)     v=1        log10=+0.00 
+    HT117a     (untagged)     v=1        log10=+0.00 
+    HT117a     (untagged)     v=1        log10=+0.00 
+
+  SARA2+C quantities (undamaged, valued): N=15  median=10
+    HT102      GRA grain      v=976      log10=+2.99 
+    HT105      VIR personnel  v=235      log10=+2.37 p_high=1.00
+    HT101      GRA grain      v=41       log10=+1.61 
+    HT28b      GRA grain      v=20       log10=+1.30 
+    HT90       GRA grain      v=20       log10=+1.30 
+    HT93a      ~VIR personnel v=20       log10=+1.30 p_high=1.00
+    HT18       GRA grain      v=10       log10=+1.00 
+    HT114a     GRA grain      v=10       log10=+1.00 
+    HT100      CYP aromatic   v=5.25     log10=+0.72 
+    HT94a      CYP aromatic   v=5        log10=+0.70 
+    HT121      GRA grain      v=5        log10=+0.70 
+    HT125a     GRA grain      v=2        log10=+0.30 
+    HT33       *NNN sign-ids  v=1.25     log10=+0.10 
+    HT28a      OLE oil        v=1        log10=+0.00 
+    HT32       *NNN sign-ids  v=0.5      log10=-0.30 
+
+  Echo of the R533 tiers in this harvest (medians): KI-RO/SECT=1,
+  entries=3, SA-RA2=10, KU-RO(+PTK)=78
+
+==============================================================================
+PART 5 -- THE VIR PEOPLE-COUNT CONTROL
+==============================================================================
+
+  Prediction: head-counts are a single small-integer regime (no
+  ration-vs-bulk duality is possible for people on entry lines).
+  Outcome: VIR verdict = SINGLE REGIME (N=31; k*=2, BIC(1)-BIC(2)=+0.4, boot x10-split share=50%, Silverman p=0.22).
+
+==============================================================================
+PART 6 -- SENSITIVITIES (BIC selection + split check only; the full
+          bootstrap is run on the headline sample)
+==============================================================================
+
+  variant: (a) damaged-inclusive; (b) 'int' policy (drop fraction
+  values; bare-fraction entries drop out); (c) sigma floor 0.10;
+  (d) sigma floor 0.20.
+
+  commodity                  dmg-incl     int-policy     floor 0.10     floor 0.20
+  GRA grain                      k*=1           k*=1           k*=1           k*=1
+  VIN wine                       k*=1           k*=1           k*=1           k*=1
+  OLE oil                        k*=1           k*=1           k*=1           k*=1
+  NI figs                        k*=1       k*=2 d=2           k*=1           k*=1
+  CYP aromatic               k*=2 d=2           N<25           k*=1           k*=1
+  OLIV olives                    N<25           N<25           N<25           N<25
+  VIR personnel                  k*=1   k*=2+x10 d=0   k*=2+x10 d=5           k*=1
+  livestock *21/*22         k*=2 d=23      k*=2 d=16      k*=3 d=22       k*=3 d=0
+  HIDE hides                     N<25           N<25           N<25           N<25
+  *NNN sign-ids                  k*=1      k*=3 d=35       k*=2 d=3           k*=1
+  (untagged)                k*=2 d=12     k*=3 d=104      k*=2 d=55       k*=2 d=9
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+Per-commodity modality verdicts (undamaged ENTRY quantities, full
+fraction policy; DECLARED needs BIC margin >=6 AND >=70% bootstrap
+x10-split stability AND a x10 headline split AND Silverman p<=.10):
+  GRA grain            N=72  SINGLE REGIME (k*=1, dBIC12=-8.9, boot=10%, Silv p=0.64)
+  VIN wine             N=46  SINGLE REGIME (k*=1, dBIC12=-7.5, boot=14%, Silv p=0.77)
+  OLE oil              N=91  SINGLE REGIME (k*=1, dBIC12=-4.6, boot=38%, Silv p=0.32)
+  NI figs              N=48  SINGLE REGIME (k*=1, dBIC12=-8.3, boot=23%, Silv p=0.70)
+  CYP aromatic         N=40  SINGLE REGIME (k*=1, dBIC12=-3.5, boot=4%, Silv p=0.39)
+  OLIV olives          N=18  UNDERPOWERED (no fit)
+  VIR personnel        N=31  SINGLE REGIME (k*=2, dBIC12=+0.4, boot=50%, Silv p=0.22)
+  livestock *21/*22    N=38  SINGLE REGIME (k*=3, dBIC12=+6.3, boot=10%, Silv p=0.10)
+  HIDE hides           N=6   UNDERPOWERED (no fit)
+  *NNN sign-ids        N=203 SINGLE REGIME (k*=1, dBIC12=-3.3, boot=6%, Silv p=0.25)
+  (untagged)           N=412 SINGLE REGIME (k*=2, dBIC12=+22.5, boot=3%, Silv p=0.23)
+
+Mode-context alignments at p<0.05 (suggestive unless p<0.001;
+doc-level nulls; see Part 3 for the full tables):
+  VIR personnel      doc has KU-RO                          p=0.0120
+  VIR personnel      doc length >= median(8 qlines)         p=0.0430
+  livestock *21/*22  doc length rho=-0.47                   p=0.0160
+  (untagged)         doc length rho=-0.22                   p=0.0205
+  (untagged)         entry carries a fraction               p=0.0010
+  (untagged)         line carries a PN-shaped word          p=0.0230
+
+CAVEATS.  Several commodities are small-N (OLIV, HIDE, TELA --
+UNDERPOWERED, no fit; LIVESTOCK/VIR <40 = low power).  The sub-unit
+mode of fraction-heavy commodities (CYP especially) is the R499
+bare-fraction layer seen from the magnitude side -- the 'int'
+sensitivity shows which verdicts survive without fraction values.
+Entry-level cross-tab features carry a clustering caveat.  Absolute
+unit sizes remain unknown (R475); all magnitudes are notational.
+Administrative-economics claims only.
+
+==============================================================================
+END OF R539 RESULTS
+==============================================================================
