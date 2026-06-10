@@ -1,0 +1,718 @@
+==============================================================================
+R546 -- LIGATURE PRODUCTIVITY BY SITE
+       (is ligature formation the site-local layer of a shared logography?)
+==============================================================================
+
+Corpus : E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json  (1721 records)
+Seed=546; token-perm B=4000; doc-perm B=4000; subsample B=2000.
+
+WHAT IS NEW vs prior rounds: R465 built the corpus-GLOBAL ligature grammar
+(productivity, base-specificity) with NO site dimension; R511/R514 tested
+adjunct denotations (site used only as a covariate); R534 NOTICED the
+ZA-vs-HT VIN disjointness descriptively, for one base and one site pair.
+R546 is the first systematic SITE-conditioned pass over the whole ligature
+system: the BASE x ADJUNCT x SITE tensor, exclusivity/disjointness against
+volume-preserving site-permutation nulls, size-matched per-site
+productivity, and the palette-vs-combination two-layer test.
+
+FIREWALL: script-practice claims only; no adjunct readings beyond the
+established R511/R513 denotation classes; no phonetic values (R441).
+
+==============================================================================
+0.  ENCODING, STREAM RECONCILIATION, AND THE ZAKROS GATE
+------------------------------------------------------------------------------
+
+  Parser = R465 verbatim: '+' marks a ligature; '-' is syllabic
+  concatenation; tokens are split on '-' and only LOGOGRAM-headed '+'
+  chunks enter the census (syllabogram-headed '+' word-ligatures excluded);
+  '[?]'/'[ ]' adjuncts -> the single unknown label '?'.
+
+  transliteratedWords vs words (Unicode) RECONCILIATION for ALL '+'-tokens
+  (incl. syllabogram-headed word-ligatures; aligned records; damage U+1076B
+  not counted as a sign codepoint):
+    words-stream encoding single-cp :  409 of 439 '+' tokens
+    words-stream encoding multi-cp  :   30 of 439 '+' tokens
+    words-stream encoding no-cp     :    0 of 439 '+' tokens
+      e.g. OLE+U              -> '𐜋'  (1 LinA codepoints)  [HT2]
+      e.g. OLE+A              -> '\U0001076b𐜊'  (1 LinA codepoints)  [HT2]
+      e.g. OLE+E              -> '𐜎'  (1 LinA codepoints)  [HT2]
+      e.g. JA+RU              -> '𐛑'  (1 LinA codepoints)  [HT6a]
+      e.g. VIR+[?]-I          -> '𐙇𐘚'  (2 LinA codepoints)  [HT11a]
+      e.g. SI+ME-KI-*118      -> '𐛋𐙈'  (2 LinA codepoints)  [HT24b]
+      e.g. VIR+KA-VIN         -> '𐛧𐙍'  (2 LinA codepoints)  [HT28a]
+      e.g. *307+*387-GRA+QE   -> '𐜠𐛱'  (2 LinA codepoints)  [HT36]
+    => a '+' ligature is written EITHER as one composed Unicode glyph OR as
+       a codepoint sequence; the '+' transliteration is the authoritative,
+       lossless record and is what the census parses (R465).
+    records with len(words)!=len(transliteratedWords): 1 (of which 0 contain '+' tokens; skipped in the
+     reconciliation tally only -- their transliteratedWords still feed the census)
+
+  FUSED-SIGN SWEEP -- can a ligature hide as a high-numbered star-id
+  WITHOUT '+'?  (scanned: *5xx-*9xx; the GORILA composite-sign series
+  proper is *5xx/*6xx; *8xx/*9xx ids are swept for completeness)
+    composite star-id tokens (*[5-9]xx) in the corpus: 31 tokens, 16 ids
+      *516    x9   HT:3  KH:3  ZA:3   docs: HT118, HT154., HT96b, KH12, KHWc2066, KHWc2070
+      *904    x5   HT:5   docs: HT132, HTZd157+156
+      *560    x3   HT:2  PH:1   docs: HT12, HT24a, PH3a
+      *659    x2   MA:2   docs: MA10a, MA10c
+      *815    x1   HT:1   docs: HT31
+      *648    x1   HT:1   docs: HT110b
+      *528    x1   KN:1   docs: KNZg<21>
+      *556    x1   PH:1   docs: PH3a
+      *557    x1   PH:1   docs: PH3a
+      *563    x1   PH:1   docs: PH3a
+      *811    x1   PH:1   docs: PH28b
+      *800    x1   SAM:1   docs: SAMWe4
+      *801    x1   TH:1   docs: THEtab.6
+      *809    x1   GO:1   docs: GOWc3
+      *652    x1   KN:1   docs: KNZg57a
+      *653    x1   KN:1   docs: KNZg57a
+    single-codepoint words tokens transliterated BOTH ways ('+' and star-id):
+      U+1072B '𐜫': {'*401+*304': 2, '*653': 1}
+      U+1072A '𐜪': {'*401+RO': 3, '*401+RU': 1, '*652': 1}
+    ALIAS DECOMPOSITIONS recovered (star-id == BASE+FORM; ambiguous cps
+    list every reading) and their impact if folded into the census:
+      *652 (KN, KNZg57a) == *401+RO [ambiguous cp]: would add a NEW SITE for this type
+      *652 (KN, KNZg57a) == *401+RU [ambiguous cp]: cell already attested at this site -- token count only
+      *653 (KN, KNZg57a) == *401+*304: would add a NEW SITE for this type
+    => 2 candidate reading(s) would add a new site x type cell.
+       DIRECTION CHECK: the aliases resolve to base(s) ['*401'];
+       these are already FULLY-SHARED multi-site bases (Section 2) --
+       folding aliases in could only INCREASE cross-site sharing, so
+       the locality signal below is CONSERVATIVE to this gap.
+    NB the remaining composite ids stay OUTSIDE the census as opaque signs;
+    the widest-spread one, *516 (HT:3, KH:3, ZA:3), would itself be a
+    cross-site SHARED composite if it decomposes.
+
+  SANITY vs R465 published ligature-token counts (same parser):
+    OLE    lig tokens =  107   OK
+    GRA    lig tokens =   51   OK
+    CYP    lig tokens =   38   OK
+    VIN    lig tokens =   10   OK
+    VIR    lig tokens =   58   OK
+    HIDE   lig tokens =   17   OK
+    TELA   lig tokens =    2   OK
+    CAPm   lig tokens =    2   OK
+    VINb   lig tokens =    1   OK
+    => ALL MATCH R465
+
+  Raw site values carried by ligature-bearing records (verbatim):
+    Haghia Triada                 179 lig tokens   -> short 'HT'
+    Khania                         99 lig tokens   -> short 'KH'
+    Malia                          22 lig tokens   -> short 'MA'
+    Tylissos                       18 lig tokens   -> short 'TY'
+    Zakros                         13 lig tokens   -> short 'ZA'
+    Phaistos                       10 lig tokens   -> short 'PH'
+    Knossos                         5 lig tokens   -> short 'KN'
+    Petras                          5 lig tokens   -> short 'PE'
+    Kea                             1 lig tokens   -> short 'KEA'
+    Kythera                         1 lig tokens   -> short 'KY'
+    Milos                           1 lig tokens   -> short 'MIL'
+    Thera                           1 lig tokens   -> short 'TH'
+    Armenoi                         1 lig tokens   -> short 'ARM'
+    Crete                           1 lig tokens   -> short 'CR?'
+    Palaikastro                     1 lig tokens   -> short 'PK'
+
+  ZAKROS GATE (R529 ID-series rule; support tags for ZA tablets are wrong):
+    ZA ligature tokens on LEDGER tablet (corrected gate r529): 13
+      ZA6a     GRA+PA         LEDGER tablet (corrected gate r529)
+      ZA6b     GRA+PA         LEDGER tablet (corrected gate r529)
+      ZA6b     VIN+RA         LEDGER tablet (corrected gate r529)
+      ZA6b     VIN+KA         LEDGER tablet (corrected gate r529)
+      ZA6b     GRA+PA         LEDGER tablet (corrected gate r529)
+      ZA11a    GRA+PA         LEDGER tablet (corrected gate r529)
+      ZA11a    GRA+PA         LEDGER tablet (corrected gate r529)
+      ZA11b    GRA+PA         LEDGER tablet (corrected gate r529)
+      ZA11b    GRA+PA         LEDGER tablet (corrected gate r529)
+      ZA15b    VIN+RA         LEDGER tablet (corrected gate r529)
+      ZA18a    GRA+PA         LEDGER tablet (corrected gate r529)
+      ZA18a    OLE+KI         LEDGER tablet (corrected gate r529)
+      ZA28     GRA+PA         LEDGER tablet (corrected gate r529)
+
+  GRA+PA occurrences (site, doc, register) -- NOTE the r511 reframe:
+  r511 (pre-r529-audit) read the ZA GRA+PA entries as 'stone-vessel
+  libation' material from the support tag; under the corrected ID-series
+  gate those documents are:
+    HT   HT102      Tablet
+    HT   HT102      Tablet
+    HT   HT120      Tablet
+    HT   HT120      Tablet
+    HT   HT120      Tablet
+    HT   HT125b     Tablet
+    HT   HT128a     Tablet
+    HT   HT43       Tablet
+    HT   HT93a      Tablet
+    HT   HT93a      Tablet
+    KH   KH27       Tablet
+    PE   PE1        Tablet
+    PE   PE1        Tablet
+    ZA   ZA11a      LEDGER tablet (corrected gate r529)
+    ZA   ZA11a      LEDGER tablet (corrected gate r529)
+    ZA   ZA11b      LEDGER tablet (corrected gate r529)
+    ZA   ZA11b      LEDGER tablet (corrected gate r529)
+    ZA   ZA18a      LEDGER tablet (corrected gate r529)
+    ZA   ZA28       LEDGER tablet (corrected gate r529)
+    ZA   ZA6a       LEDGER tablet (corrected gate r529)
+    ZA   ZA6b       LEDGER tablet (corrected gate r529)
+    ZA   ZA6b       LEDGER tablet (corrected gate r529)
+
+==============================================================================
+1.  THE INVENTORY -- BASE x ADJUNCT-FORM x SITE  (reference table)
+------------------------------------------------------------------------------
+
+  Ligature tokens (logogram-headed '+'): 364   distinct (base,form) types: 78
+  Test-eligible ('?'-free) tokens      : 307   types: 72
+  Bases: 28 (9 commodity, 19 *NNN)   sites with >=1 lig token: 15
+
+  TYPE = the full adjunct form after the base (multi-adjunct forms like
+  KI+U are one type; this is R465's 'form', finer than its adjunct-label
+  count).  tok(doc) per site; '?' = GORILA unread adjunct (inventory only,
+  excluded from every statistic).
+
+  base   form      class            tot  per-site tok(doc)
+  -- OLE  [COM; oil; lig tokens=107] ------------------------------
+  OLE    U         syllabogram       22  HT:19(12)  TY:3(1)
+  OLE    KI        syllabogram       21  HT:17(14)  TY:3(2)  ZA:1(1)
+  OLE    MI        syllabogram       20  HT:15(12)  TY:5(2)
+  OLE    DI        syllabogram       12  HT:12(8)
+  OLE    TA        syllabogram        8  KH:5(5)  HT:3(2)
+  OLE    NE        syllabogram        5  HT:4(3)  TY:1(1)
+  OLE    E         syllabogram        4  HT:4(4)
+  OLE    RI        syllabogram        4  HT:3(3)  KH:1(1)
+  OLE    TU        syllabogram        3  HT:2(2)  TY:1(1)
+  OLE    A         syllabogram        2  HT:2(1)
+  OLE    QIf       other              2  TY:2(1)
+  OLE    KI+ME     syllabogram        1  TY:1(1)
+  OLE    KI+U      syllabogram        1  TY:1(1)
+  OLE    QE+DI     syllabogram        1  HT:1(1)
+  OLE    RA        syllabogram        1  HT:1(1)
+  -- VIR  [COM; personnel; lig tokens=58] ------------------------------
+  VIR    ?         unknown           38  HT:25(21)  KH:7(6)  PE:3(2)  PH:2(2)  TY:1(1)
+  VIR    KA        syllabogram       10  KH:5(5)  HT:4(4)  KN:1(1)
+  VIR    *313b     star-sign          4  KH:3(1)  HT:1(1)
+  VIR    *307      star-sign          3  KH:3(3)
+  VIR    *313a     star-sign          2  HT:2(2)
+  VIR    *313c     star-sign          1  HT:1(1)
+  -- GRA  [COM; grain; lig tokens=51] ------------------------------
+  GRA    PA        syllabogram       22  HT:10(6)  ZA:9(6)  PE:2(1)  KH:1(1)
+  GRA    KU        syllabogram        7  HT:7(3)
+  GRA    QE        syllabogram        5  HT:5(5)
+  GRA    F         sub-type-letter    4  HT:2(2)  KH:2(2)
+  GRA    K+L       sub-type-letter    3  HT:3(3)
+  GRA    B         sub-type-letter    2  HT:2(2)
+  GRA    E         syllabogram        2  KY:1(1)  MA:1(1)
+  GRA    BOSm      fused-logogram     1  HT:1(1)
+  GRA    DA        syllabogram        1  HT:1(1)
+  GRA    H         sub-type-letter    1  HT:1(1)
+  GRA    L2        sub-type-letter    1  HT:1(1)
+  GRA    L4+L4     sub-type-letter    1  HT:1(1)
+  GRA    QIf       other              1  HT:1(1)
+  -- CYP  [COM; aromatic; lig tokens=38] ------------------------------
+  CYP    D         sub-type-letter   23  KH:17(8)  HT:6(6)
+  CYP    E         syllabogram       14  KH:12(9)  HT:2(2)
+  CYP    K         sub-type-letter    1  KH:1(1)
+  -- HIDE  [COM; hide; lig tokens=17] ------------------------------
+  HIDE   ?         unknown           11  MA:7(6)  PH:4(4)
+  HIDE   B         sub-type-letter    3  MA:3(3)
+  HIDE   L         sub-type-letter    1  MA:1(1)
+  HIDE   SA+B      sub-type-letter/syllabogram   1  MA:1(1)
+  HIDE   SA+L      sub-type-letter/syllabogram   1  MA:1(1)
+  -- VIN  [COM; wine; lig tokens=10] ------------------------------
+  VIN    RA        syllabogram        4  ZA:2(2)  KEA:1(1)  CR?:1(1)
+  VIN    TE        syllabogram        2  KN:1(1)  TH:1(1)
+  VIN    WA        syllabogram        2  HT:2(1)
+  VIN    KA        syllabogram        1  ZA:1(1)
+  VIN    SA        syllabogram        1  HT:1(1)
+  -- CAPm  [COM; livestock; lig tokens=2] ------------------------------
+  CAPm   KU        syllabogram        2  PH:2(1)
+  -- TELA  [COM; textile; lig tokens=2] ------------------------------
+  TELA   *312      star-sign          1  HT:1(1)
+  TELA   KU        syllabogram        1  HT:1(1)
+  -- VINb  [COM; wine; lig tokens=1] ------------------------------
+  VINb   WI        syllabogram        1  KH:1(1)
+  -- *401  [STAR; *NNN; lig tokens=17] ------------------------------
+  *401   RU        syllabogram        9  KH:7(6)  KN:2(1)
+  *401   ?         unknown            3  KH:3(3)
+  *401   RO        syllabogram        3  KH:2(2)  MIL:1(1)
+  *401   *304      star-sign          2  HT:1(1)  KH:1(1)
+  -- *304  [STAR; *NNN; lig tokens=12] ------------------------------
+  *304   PA        syllabogram        9  HT:7(7)  KH:2(2)
+  *304   ?         unknown            3  KH:2(1)  HT:1(1)
+  -- *86  [STAR; *NNN; lig tokens=11] ------------------------------
+  *86    *188      star-sign         11  KH:10(10)  HT:1(1)
+  -- *301  [STAR; *NNN; lig tokens=10] ------------------------------
+  *301   *311      star-sign         10  KH:9(9)  ARM:1(1)
+  -- *307  [STAR; *NNN; lig tokens=4] ------------------------------
+  *307   *387      star-sign          3  HT:3(3)
+  *307   *301      star-sign          1  KH:1(1)
+  -- *412  [STAR; *NNN; lig tokens=3] ------------------------------
+  *412   E         syllabogram        3  MA:3(3)
+  -- *414  [STAR; *NNN; lig tokens=3] ------------------------------
+  *414   ?         unknown            1  MA:1(1)
+  *414   A         syllabogram        1  HT:1(1)
+  *414   F         sub-type-letter    1  MA:1(1)
+  -- *418  [STAR; *NNN; lig tokens=3] ------------------------------
+  *418   L2        sub-type-letter    3  PH:1(1)  PK:1(1)  KN:1(1)
+  -- *188  [STAR; *NNN; lig tokens=2] ------------------------------
+  *188   KU        syllabogram        2  HT:2(2)
+  -- *316  [STAR; *NNN; lig tokens=2] ------------------------------
+  *316   KI        syllabogram        2  KH:2(2)
+  -- *330  [STAR; *NNN; lig tokens=2] ------------------------------
+  *330   DA        syllabogram        1  HT:1(1)
+  *330   SA        syllabogram        1  HT:1(1)
+  -- *337  [STAR; *NNN; lig tokens=2] ------------------------------
+  *337   *188      star-sign          2  KH:2(2)
+  -- *306  [STAR; *NNN; lig tokens=1] ------------------------------
+  *306   MI        syllabogram        1  HT:1(1)
+  -- *318  [STAR; *NNN; lig tokens=1] ------------------------------
+  *318   ?         unknown            1  PH:1(1)
+  -- *341  [STAR; *NNN; lig tokens=1] ------------------------------
+  *341   PI        syllabogram        1  HT:1(1)
+  -- *402  [STAR; *NNN; lig tokens=1] ------------------------------
+  *402   A         syllabogram        1  MA:1(1)
+  -- *405  [STAR; *NNN; lig tokens=1] ------------------------------
+  *405   Ω         sub-type-letter    1  MA:1(1)
+  -- *413  [STAR; *NNN; lig tokens=1] ------------------------------
+  *413   SU        syllabogram        1  MA:1(1)
+  -- *416  [STAR; *NNN; lig tokens=1] ------------------------------
+  *416   L2        sub-type-letter    1  PH:1(1)
+
+  PER-SITE TOTALS (test-eligible material):
+  site   tokens  types  bases  docs
+  HT        158     44     15    74
+  KH         87     20     12    62
+  TY         17      8      1     2
+  MA         14     10      7     8
+  ZA         13      4      3     7
+  KN          5      4      4     3
+  PH          4      3      3     2
+  PE          2      1      1     1
+  KY          1      1      1     1
+  KEA         1      1      1     1
+  TH          1      1      1     1
+  CR?         1      1      1     1
+  MIL         1      1      1     1
+  ARM         1      1      1     1
+  PK          1      1      1     1
+
+==============================================================================
+2.  SHAREDNESS PER BASE -- multi-site vs site-exclusive adjunct types
+------------------------------------------------------------------------------
+
+  Statistic: among a base's types with >=2 tokens (singleton types are
+  site-exclusive BY CONSTRUCTION and carry zero information -- excluded),
+  how many are attested at exactly ONE site?  Null: site labels of the
+  base's tokens permuted preserving site token counts (4000 perms);
+  doc-level variant permutes whole-document labels (cluster-safe).
+  p = P(null exclusivity >= observed); small p = MORE site-exclusive than
+  volume-preserving sampling = local-formation signal.
+
+  base    sites  toks types ty>=2  mlt  exc   null   p.tok   p.doc  power-note
+  *307        2     4     2     1    0    1   0.25  0.2522  0.2572  max-detect p=0.25: UNDERPOWERED
+  *401        4    14     3     3    3    0   0.84  1.0000  1.0000  FULLY SHARED (every >=2-tok type is multi-site)
+  *414        2     2     2     0   --   --     --      --      --  no >=2-tok types: UNINFORMATIVE
+  CYP         2    38     3     2    2    0   0.02  1.0000  1.0000  FULLY SHARED (every >=2-tok type is multi-site)
+  GRA         6    51    13     7    3    4   1.73  0.0347  0.0492  
+  OLE         4   107    15    11    7    4   2.88  0.2984  0.5544  
+  VIN         6    10     5     3    2    1   0.26  0.2452  1.0000  
+  VIR         3    20     5     4    2    2   0.71  0.1232  0.2657  
+
+  Single-site bases (no cross-site question possible): 
+    *188     HT    toks=  2 types=1
+    *306     HT    toks=  1 types=1
+    *316     KH    toks=  2 types=1
+    *330     HT    toks=  2 types=2
+    *337     KH    toks=  2 types=1
+    *341     HT    toks=  1 types=1
+    *402     MA    toks=  1 types=1
+    *405     MA    toks=  1 types=1
+    *412     MA    toks=  3 types=1
+    *413     MA    toks=  1 types=1
+    *416     PH    toks=  1 types=1
+    CAPm     PH    toks=  2 types=1
+    HIDE     MA    toks=  6 types=4
+    TELA     HT    toks=  2 types=2
+    VINb     KH    toks=  1 types=1
+
+  GLOBAL site-exclusivity (sum over the 8 multi-site bases):
+    observed 12 of max 31; null mean 6.70
+    token-perm p (>=obs) = 0.0047   doc-perm p = 0.0637
+    structural power: P(null >= max possible 31) = 0.0002  -> a full-exclusivity outcome WOULD be detectable
+
+  READING: the table is NOT uniform -- it splits into a SHARED CORE and
+  LOCAL CLUSTERS.  CYP (D/E at both KH and HT) and *401 (RU/RO/*304 over
+  KH/KN/MIL/HT) are FULLY SHARED, exclusivity at floor (p=1).  GRA is the
+  strongest local cell (4 of 7 repeated types are HT-only -- KU/QE/B/K+L,
+  the r514 'HT-centred lexical sub-typers' -- while PA/F/E travel; p.tok=
+  .03, p.doc=.05).  OLE/VIN/VIR sit between (n.s.); the doc-level global
+  p=0.06 says the corpus-wide exclusivity excess is REAL at token level
+  but only marginal once whole documents are the unit.
+
+==============================================================================
+3.  PAIRWISE DISJOINTNESS -- the R534 VIN case formalised and extended
+------------------------------------------------------------------------------
+
+  For every base x site-pair with >=2 observed types on BOTH sides:
+  obs = |types(A) & types(B)|.  Two nulls: (i) hypergeometric -- A and B
+  draw their type sets independently and uniformly from the base's
+  corpus-wide type inventory K (a fixed-shared-inventory null, frequency-
+  blind); (ii) the token/doc site-label permutation (frequency-preserving).
+  p(<=obs) small = more disjoint than a shared inventory predicts.
+  P0 columns = probability of ZERO overlap under each null -- if P0 > 0.05
+  the cell CANNOT yield a significant disjointness verdict (no power).
+  NB the permutation statistic registers both inventory DISJOINTNESS and
+  within-site type CONCENTRATION (a site repeating one type); the Section-1
+  rows show which is operative per cell.
+
+  base   pair        a  b   K obs  null  hyp.p<=  hyp.P0  tok.p<=  tok.P0  doc.p<=
+  CYP    HT-KH       2  3   3   2  1.98   1.0000  0.0000   1.0000  0.0002   1.0000
+  GRA    HT-KH      12  2  13   2  2.00   1.0000  0.0000   0.7763  0.0030   0.6761
+  OLE    HT-KH      12  2  15   2  4.10   1.0000  0.0286   0.0320  0.0002   0.0005
+  OLE    HT-TY      12  8  15   5  7.07   0.1231  0.0000   0.0810  0.0002   0.9675
+  OLE    KH-TY       2  8  15   0  3.27   0.2000  0.2000   0.0007  0.0007   0.0322
+  VIN    HT-ZA       2  2   5   0  1.09   0.3000  0.3000   0.1685  0.1685   0.3202  <-- the R534 VIN cell
+  VIR    HT-KH       4  3   5   2  3.07   0.6000  0.0000   0.2102  0.0002   0.4266
+
+  All-pairs sensitivity (every multi-site base, every site pair with >=1
+  type each; 54 cells): total shared types obs=36, null mean=56.51, p(<=obs)=0.0002
+
+  GLOBAL disjointness over the 7 qualifying cells:
+    observed total overlap = 13; null mean = 22.58 (empirical null range 14-30)
+    token-perm p(<=obs) = 0.0002   doc-perm p(<=obs) = 0.0125
+    structural power: P(null total = 0) = 0.0002  -> TOTAL disjointness WOULD be detectable
+
+  READING: (i) the R534 VIN cell is UNDERPOWERED on its own -- with 2 types
+  a side from a 5-type inventory, ZERO overlap has hypergeometric P0=0.30
+  and permutation P0=0.17: the observed disjointness CANNOT be distinguished
+  from sampling at this N.  (ii) What IS significant: OLE KH-TY -- Khania's
+  oil sub-typing ({OLE+TA, OLE+RI}) is fully disjoint from Tylissos's
+  HT-like paradigm (U/KI/MI/NE/TU/QIf/KI+U/KI+ME), doc-perm p=0.03; and
+  OLE HT-KH (doc p=0.0005), where KH concentrates 6 tokens on just 2 types
+  (both inside HT's superset) -- site-clustered USAGE of a shared oil
+  paradigm.  (iii) The GLOBAL aggregation is what detects the locality:
+  total overlap 13 vs null 22.6, token p=0.0002, doc p=0.0125; the all-
+  pairs sensitivity agrees (p=0.0002).  (iv) NB for the satellite sites the
+  attested types sit almost wholly INSIDE the HT-attested union, so 'local
+  formation' and 'local SELECTION from a shared union' are not separable;
+  the cleanest formation residue is the handful of site-novel forms
+  (TY OLE+KI+U/KI+ME/QIf, MA HIDE+SA+B/SA+L, ZA VIN+KA, KH CYP+K, VINb+WI).
+
+==============================================================================
+4.  PER-SITE PRODUCTIVITY -- type-token ratio and corpus-hapax share
+------------------------------------------------------------------------------
+
+  Test-eligible ligature material only.  hapax = (base,form) type with
+  exactly ONE token corpus-wide; excl = type attested at this site only.
+
+  site    toks  types    TTR  hapax   hap%  excl  excl%
+  HT       158     44   0.28     17    39%    28    64%
+  KH        87     20   0.23      3    15%     6    30%
+  TY        17      8   0.47      2    25%     3    38%
+  MA        14     10   0.71      7    70%     9    90%
+  ZA        13      4   0.31      1    25%     1    25%
+  KN         5      4   0.80      0     0%     0     0%
+  PH         4      3   0.75      1    33%     2    67%
+  PE         2      1   0.50      0     0%     0     0%
+  KY         1      1   1.00      0     0%     0     0%
+  KEA        1      1   1.00      0     0%     0     0%
+  TH         1      1   1.00      0     0%     0     0%
+  CR?        1      1   1.00      0     0%     0     0%
+  MIL        1      1   1.00      0     0%     0     0%
+  ARM        1      1   1.00      0     0%     0     0%
+  PK         1      1   1.00      0     0%     0     0%
+
+  SIZE-MATCHED comparisons (sites with >=5 tokens: HT, KH, TY, MA, ZA, KN).
+  Null: subsample the LARGER site's token stream to the smaller site's N
+  (2000 draws); compare type count and hapax share.  p(>=obs) small =
+  the smaller site is MORE type-diverse (per token) than the larger one.
+
+  pair (L vs S)    n S.types  L.null  p(L>=S)  p(L<=S)  S.hap%  L.hap%  p.hap>=
+  HT vs KH        87      20   32.90   1.0000   0.0005     15%     28%   0.9970
+  HT vs TY        17       8   12.15   0.9990   0.0070     25%     15%   0.1709
+  HT vs MA        14      10   10.59   0.7781   0.4713     70%     14%   0.0005
+  HT vs ZA        13       4   10.04   1.0000   0.0005     25%     14%   0.1519
+  HT vs KN         5       4    4.54   0.9445   0.3978      0%     12%   1.0000
+  KH vs TY        17       8    9.72   0.9335   0.1894     25%      6%   0.0065
+  KH vs MA        14      10    8.68   0.2724   0.9250     70%      5%   0.0005
+  KH vs ZA        13       4    8.32   1.0000   0.0030     25%      5%   0.0130
+  KH vs KN         5       4    4.17   0.8241   0.6442      0%      4%   1.0000
+  TY vs MA        14      10    7.27   0.0005   1.0000     70%     23%   0.0005
+  TY vs ZA        13       4    7.01   1.0000   0.0005     25%     22%   0.5897
+  TY vs KN         5       4    3.91   0.7231   0.7896      0%     14%   1.0000
+  MA vs ZA        13       4    9.44   1.0000   0.0005     25%     69%   1.0000
+  MA vs KN         5       4    4.41   0.9140   0.4988      0%     56%   1.0000
+  ZA vs KN         5       4    2.42   0.0740   1.0000      0%     14%   1.0000
+
+  READING: against size-matched HT draws the satellite sites are NARROWER,
+  not more inventive, per token:
+    KH 20 types vs 32.9 expected (p(L<=S)=0.0005);  ZA 4 vs 10.0 (p=0.0005);  TY 8 vs 12.2 (p=0.0070).
+    MA is the exception: 10 types vs 10.6 (n.s.) with a
+    70% corpus-hapax share vs 14% expected (p(>=)=0.0005) -- its material
+    (the HIDE family + scattered *NNN singletons) is one-off-heavy.
+  So 'site-local' here does NOT mean each site spawning many novel types; it
+  means each site works a NARROW, site-typical slice of the combination
+  space (KH repeats CYP+D/E and OLE+TA; ZA repeats GRA+PA), narrower than
+  a random same-size draw from HT's stream.
+
+==============================================================================
+5.  THE ADJUNCT PALETTE -- shared signs, local combinations?
+------------------------------------------------------------------------------
+
+  Adjunct SIGNS = the individual '+' parts of eligible forms (KI+U -> KI,U).
+
+  (i) WITHIN-SITE reuse (same sign on >=2 bases at one site):
+    HT    A      on *414, OLE
+    HT    DA     on *330, GRA
+    HT    E      on CYP, OLE
+    HT    KU     on *188, GRA, TELA
+    HT    MI     on *306, OLE
+    HT    PA     on *304, GRA
+    HT    QE     on GRA, OLE
+    HT    SA     on *330, VIN
+    KH    *188   on *337, *86
+    KH    PA     on *304, GRA
+    MA    E      on *412, GRA
+    PH    L2     on *416, *418
+
+  (ii) CROSS-SITE sign sharing (sign attested at >=2 sites), with the
+       bases it serves at each site:
+    E     (syllabogram ) HT:CYP/OLE  KH:CYP  KY:GRA  MA:*412/GRA
+    PA    (syllabogram ) HT:*304/GRA  KH:*304/GRA  PE:GRA  ZA:GRA
+    L2    (sub-type-let) HT:GRA  KN:*418  PH:*416/*418  PK:*418
+    KI    (syllabogram ) HT:OLE  KH:*316  TY:OLE  ZA:OLE
+    RA    (syllabogram ) CR?:VIN  HT:OLE  KEA:VIN  ZA:VIN
+    KA    (syllabogram ) HT:VIR  KH:VIR  KN:VIR  ZA:VIN
+    KU    (syllabogram ) HT:*188/GRA/TELA  PH:CAPm
+    A     (syllabogram ) HT:*414/OLE  MA:*402
+    MI    (syllabogram ) HT:*306/OLE  TY:OLE
+    *188  (star-sign   ) HT:*86  KH:*337/*86
+    F     (sub-type-let) HT:GRA  KH:GRA  MA:*414
+    SA    (syllabogram ) HT:*330/VIN  MA:HIDE
+    U     (syllabogram ) HT:OLE  TY:OLE
+    NE    (syllabogram ) HT:OLE  TY:OLE
+    TU    (syllabogram ) HT:OLE  TY:OLE
+    RI    (syllabogram ) HT:OLE  KH:OLE
+    TA    (syllabogram ) HT:OLE  KH:OLE
+    QIf   (other       ) HT:GRA  TY:OLE
+    *313b (star-sign   ) HT:VIR  KH:VIR
+    D     (sub-type-let) HT:CYP  KH:CYP
+    K     (sub-type-let) HT:GRA  KH:CYP
+    L     (sub-type-let) HT:GRA  MA:HIDE
+    B     (sub-type-let) HT:GRA  MA:HIDE
+    TE    (syllabogram ) KN:VIN  TH:VIN
+    *304  (star-sign   ) HT:*401  KH:*401
+    RU    (syllabogram ) KH:*401  KN:*401
+    RO    (syllabogram ) KH:*401  MIL:*401
+    *311  (star-sign   ) ARM:*301  KH:*301
+
+  SAME-base cross-site sharings (shared COMBINATION): 35
+    U      HT(OLE)  ~  TY(OLE)
+    E      HT(CYP/OLE)  ~  KH(CYP)
+    E      KY(GRA)  ~  MA(*412/GRA)
+    KI     HT(OLE)  ~  TY(OLE)
+    KI     HT(OLE)  ~  ZA(OLE)
+    KI     TY(OLE)  ~  ZA(OLE)
+    MI     HT(*306/OLE)  ~  TY(OLE)
+    NE     HT(OLE)  ~  TY(OLE)
+    TU     HT(OLE)  ~  TY(OLE)
+    RI     HT(OLE)  ~  KH(OLE)
+    TA     HT(OLE)  ~  KH(OLE)
+    RA     CR?(VIN)  ~  KEA(VIN)
+    RA     CR?(VIN)  ~  ZA(VIN)
+    RA     KEA(VIN)  ~  ZA(VIN)
+    KA     HT(VIR)  ~  KH(VIR)
+    KA     HT(VIR)  ~  KN(VIR)
+    KA     KH(VIR)  ~  KN(VIR)
+    *313b  HT(VIR)  ~  KH(VIR)
+    *188   HT(*86)  ~  KH(*337/*86)
+    D      HT(CYP)  ~  KH(CYP)
+    L2     KN(*418)  ~  PH(*416/*418)
+    L2     KN(*418)  ~  PK(*418)
+    L2     PH(*416/*418)  ~  PK(*418)
+    PA     HT(*304/GRA)  ~  KH(*304/GRA)
+    PA     HT(*304/GRA)  ~  PE(GRA)
+    PA     HT(*304/GRA)  ~  ZA(GRA)
+    PA     KH(*304/GRA)  ~  PE(GRA)
+    PA     KH(*304/GRA)  ~  ZA(GRA)
+    PA     PE(GRA)  ~  ZA(GRA)
+    F      HT(GRA)  ~  KH(GRA)
+    TE     KN(VIN)  ~  TH(VIN)
+    *304   HT(*401)  ~  KH(*401)
+    RU     KH(*401)  ~  KN(*401)
+    RO     KH(*401)  ~  MIL(*401)
+    *311   ARM(*301)  ~  KH(*301)
+  CROSS-base cross-site sharings (shared PALETTE, different combination): 25
+    A      HT(*414/OLE)  vs  MA(*402)
+    E      HT(CYP/OLE)  vs  KY(GRA)
+    E      HT(CYP/OLE)  vs  MA(*412/GRA)
+    E      KH(CYP)  vs  KY(GRA)
+    E      KH(CYP)  vs  MA(*412/GRA)
+    KI     HT(OLE)  vs  KH(*316)
+    KI     KH(*316)  vs  TY(OLE)
+    KI     KH(*316)  vs  ZA(OLE)
+    RA     CR?(VIN)  vs  HT(OLE)
+    RA     HT(OLE)  vs  KEA(VIN)
+    RA     HT(OLE)  vs  ZA(VIN)
+    QIf    HT(GRA)  vs  TY(OLE)
+    KA     HT(VIR)  vs  ZA(VIN)
+    KA     KH(VIR)  vs  ZA(VIN)
+    KA     KN(VIR)  vs  ZA(VIN)
+    K      HT(GRA)  vs  KH(CYP)
+    L2     HT(GRA)  vs  KN(*418)
+    L2     HT(GRA)  vs  PH(*416/*418)
+    L2     HT(GRA)  vs  PK(*418)
+    F      HT(GRA)  vs  MA(*414)
+    F      KH(GRA)  vs  MA(*414)
+    KU     HT(*188/GRA/TELA)  vs  PH(CAPm)
+    L      HT(GRA)  vs  MA(HIDE)
+    B      HT(GRA)  vs  MA(HIDE)
+    SA     HT(*330/VIN)  vs  MA(HIDE)
+
+  (iii) PERMUTATION test per site pair (same within-base token-perm null):
+  sign-overlap vs combination-overlap.  CORRECTION (documented): the raw
+  sign overlap MECHANICALLY inherits any combination-layer depression,
+  because every shared combination contributes its signs; the palette-ONLY
+  component is the DIFFERENCE sign-minus-combo (cross-base sign sharing).
+  A TWO-LAYER system = combination layer BELOW its null while the
+  palette-only difference is AT/ABOVE its null.
+
+  pair     sign   null    p<=  comb   null    p<=  diff   null    p<=    p>=
+  HT-KH      12  15.11  0.051    11  14.86  0.011     1   0.25  0.890  0.365
+  HT-TY       6   7.43  0.227     5   7.07  0.081     1   0.36  0.954  0.312
+  HT-MA       6   6.14  0.674     0   0.85  0.145     6   5.29  0.986  0.385
+  HT-ZA       4   7.51  0.020     2   5.91  0.003     2   1.60  0.814  0.515
+  HT-KN       2   2.79  0.356     1   1.89  0.298     1   0.90  0.844  0.748
+  HT-PH       2   1.67  1.000     0   0.00  1.000     2   1.67  1.000  0.670
+  KH-TY       1   4.07  0.002     0   3.27  0.001     1   0.81  0.836  0.625
+  KH-MA       2   2.08  0.721     0   0.45  0.551     2   1.63  0.875  0.487
+  KH-ZA       3   3.31  0.593     1   1.97  0.281     2   1.33  0.876  0.398
+  KH-KN       2   2.51  0.484     2   2.37  0.554     0   0.15  0.856  1.000
+  KH-PH       0   0.43  0.583     0   0.00  1.000     0   0.43  0.583  1.000
+  TY-MA       0   0.82  0.341     0   0.00  1.000     0   0.82  0.341  1.000
+  TY-ZA       1   1.29  0.663     1   0.80  1.000     0   0.49  0.600  1.000
+  TY-KN       0   0.06  0.937     0   0.00  1.000     0   0.06  0.937  1.000
+  TY-PH       0   0.00  1.000     0   0.00  1.000     0   0.00  1.000  1.000
+  MA-ZA       0   2.31  0.041     0   0.65  0.348     0   1.66  0.114  1.000
+  MA-KN       0   0.12  0.885     0   0.00  1.000     0   0.12  0.885  1.000
+  MA-PH       0   0.16  0.841     0   0.00  1.000     0   0.16  0.841  1.000
+  ZA-KN       1   0.77  0.853     0   0.45  0.554     1   0.33  0.975  0.303
+  ZA-PH       0   0.95  0.180     0   0.00  1.000     0   0.95  0.180  1.000
+  KN-PH       1   1.00  1.000     1   1.00  1.000     0   0.00  1.000  1.000
+
+  GLOBAL (sum over 21 pairs):
+    sign layer        : obs=43  null=60.54  p<= 0.0002  p>= 1.0000
+    combo layer       : obs=24  null=41.53  p<= 0.0002  p>= 1.0000
+    palette-only DIFF : obs=19  null=19.01  p<= 0.5769  p>= 0.5236
+
+  READING: the COMBINATION layer is depressed below its null (obs 24
+  vs 41.5, p=0.0002) -- sites share fewer base+adjunct
+  combinations than volume-matched sampling predicts.  The raw sign layer
+  tracks it mechanically; the palette-ONLY difference (obs 19 vs null 19.01,
+  p<= 0.58) is NOT depressed -- it sits at its null.  Concrete cross-base
+  cross-site reuses (25 enumerated above): ZA attaches the pan-Cretan
+  signs RA (OLE+RA at HT) and KA (VIR+KA at HT/KH/KN) to ITS commodity
+  VIN; KY/MA attach E (CYP+E at KH/HT) to GRA/*412; MA attaches B/L (GRA
+  letter-grades at HT) to HIDE.  Shared sign stock, locally recombined --
+  but note the sign stock shows no POSITIVE cross-site excess either, so
+  the 'shared palette' half of the two-layer claim rests on the
+  non-depression plus the descriptive enumeration, not on a positive test.
+
+==============================================================================
+6.  VERDICT
+------------------------------------------------------------------------------
+
+  Rules (the two-layer rule carries a DOCUMENTED correction):
+    LOCAL-PRODUCTIVE : global disjointness OR exclusivity beats the
+                       volume-preserving null (token p<=0.05, doc p<=0.10)
+    TWO-LAYER (as first registered): LOCAL-PRODUCTIVE and the RAW sign
+                       layer not depressed (p<= > 0.20) with >=2 cross-base
+                       cross-site reuses.  MIS-SPECIFIED: the raw sign
+                       overlap contains the combination overlap, so it
+                       fails MECHANICALLY whenever combinations are local.
+    TWO-LAYER (corrected): LOCAL-PRODUCTIVE and the palette-ONLY layer
+                       (sign-minus-combo) not depressed (p<= > 0.05) with
+                       >=2 cross-base cross-site reuses.
+    SHARED-INVENTORY-compatible : no signal AND the test had structural
+                       power (a maximal outcome would have reached 0.05)
+    UNDERPOWERED     : no signal and no power
+
+  global exclusivity : obs 12/31, p.tok=0.0047, p.doc=0.0637
+  global disjointness: obs overlap 13, p.tok=0.0002, p.doc=0.0125
+  structural power   : P(null ov=0)=0.0002; P(null excl=max)=0.0002
+  palette            : raw sign p<= 0.0002; combo p<= 0.0002; palette-only diff p<= 0.5769
+  cross-base cross-site sign reuses = 25
+  two-layer rule     : first-registered=fail (mis-specified); corrected=PASS
+
+  >>> VERDICT: LOCAL-PRODUCTIVE at the combination layer; the corrected palette diagnostic supports TWO-LAYER (shared palette, local combination)
+
+  Scope notes on the verdict: (1) 'local' is established for the
+  COMBINATION layer as USAGE -- which base+adjunct types a site writes --
+  robust at token AND document level for disjointness (p=0.0002 / 0.0125);
+  exclusivity is marginal at doc level (p=0.06).  (2) The headline R534
+  VIN ZA-vs-HT cell is itself UNDERPOWERED (best achievable p: 0.17 perm /
+  0.30 hypergeometric) -- the corpus-level aggregation, not that cell,
+  carries the result.  (3) Because the satellite type sets sit largely
+  inside the HT-attested union, site-local FORMATION (new coinages) versus
+  site-local SELECTION (a narrow habitual slice of a shared inventory)
+  cannot be fully separated; the site-novel forms (TY OLE+KI+U/KI+ME,
+  ZA VIN+KA, MA HIDE+SA+B/SA+L) are the formation-like residue.  (4) The
+  shared-core cells are equally real: CYP+D/E and the *401/*418 star
+  combinations recur ACROSS sites (fully-shared rows, p=1), and GRA+PA is
+  a four-site ledger combination under the corrected ZA gate -- so the
+  system is a pan-Cretan COMBINATION CORE plus site-local practice, with
+  the adjunct sign stock showing no site structure of its own.
+
+==============================================================================
+7.  CAVEATS / SELF-AUDIT
+------------------------------------------------------------------------------
+
+  (a) '?'-forms (GORILA unread adjuncts; 38/58 of VIR's ligatures, 11/17 of
+      HIDE's) are EXCLUDED from every statistic -- an unread adjunct at two
+      sites is neither provably the same type nor provably different.  This
+      removes most of VIR and HIDE from the tests; their rows say so.
+  (b) TYPE = full adjunct form (R465's 'form'), not R465's adjunct-label
+      count -- so OLE shows 15 types here vs '14 distinct adjuncts' there.
+  (c) Site-exclusivity is computed on >=2-token types only; singleton types
+      are exclusive by construction and would inflate the statistic in obs
+      and null alike (they are reported descriptively in Section 4 hapax).
+  (d) The permutation null preserves each site's token (or doc) count per
+      base, so HT's volume dominance is controlled; what is tested is the
+      ASSIGNMENT of types to sites, i.e. exactly the shared-inventory
+      hypothesis with site-exchangeable tokens.
+  (e) The hypergeometric null uses the base's OBSERVED corpus-wide type
+      count as the inventory K; if the true shared inventory were larger,
+      zero overlap would be LESS surprising -- so even these P0 values are
+      anti-conservative for the disjointness claim.  Most cells cannot
+      reach significance at all (P0 > 0.05): stated per cell.
+  (f) Qualifying cells/pairs were fixed from the observed data (standard,
+      but stated); the all-pairs sensitivity row guards the choice.
+  (g) Survival bias: a site's absent combination may be unexcavated, not
+      unwritten; every negative cell is a statement about the CORPUS.
+  (h) The ZA register of ligature tokens uses the R529 ID-series gate; the
+      GRA+PA reframe (ledger tablets, not libation vessels) follows from
+      that gate, not from any new reading.
+  (i) Doc-level permutations are the cluster-honest companion; where token
+      and doc p diverge, the doc value is the safer one.
+  (j) The pairwise/global overlap statistic registers BOTH inventory
+      disjointness AND within-site type concentration (a site repeating
+      one type while the null spreads its tokens); both are site-locality
+      of PRACTICE, but they are not the same claim -- Section 3's reading
+      separates them per cell (e.g. OLE HT-KH is concentration, OLE KH-TY
+      is genuine disjointness).
+  (k) FUSED-SIGN COVERAGE: composite star-ids (*5xx/*6xx) can encode a
+      ligature without '+'; the words-stream sweep recovered the aliases
+      listed in Section 0 (impact stated there) -- any OTHER composite ids
+      remain opaque single signs outside the census.
+  (l) The two-layer rule was CORRECTED after first registration (raw sign
+      overlap -> palette-only difference); both rules and both outcomes are
+      printed in Section 6.  The first-registered rule fails mechanically
+      whenever the combination layer is local; the corrected rule is the
+      meaningful one, but it is post-hoc and is labelled as such.
+  (m) HT contributes ~half of all eligible tokens; the union of attested
+      types therefore resembles HT's inventory by construction, which is
+      why 'local formation' vs 'local selection' is left OPEN (verdict
+      scope note 3).
+
+==============================================================================
+END OF R546
+==============================================================================
