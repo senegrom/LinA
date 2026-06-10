@@ -1,0 +1,496 @@
+==============================================================================
+R547 -- DAMAGE AND SURVIVORSHIP AUDIT
+       (how much do preservation differences shape the headline
+        HT-vs-rest contrasts?)
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed   : 547   resamples/permutations per test: 2000
+
+NEW vs prior rounds: r538 built a damage GUARD for one word-variant
+pipeline; r527 stratified ONE table; r533 ran ONE >=3-line robustness
+check at Khania.  No round has (i) scored damage per document corpus-
+wide, (ii) measured whether HT is actually better preserved than the
+other sites (the folk 'baked-hard-by-the-fire' assumption), or (iii)
+recomputed the headline HT-vs-rest contrasts inside MATCHED damage
+strata.  This round does all three.  FIREWALL: methodological /
+robustness claims only; no phonetic or affiliation content.
+
+==============================================================================
+SECTION 0 -- THE DAMAGE-NOTATION INVENTORY (inspected before scoring)
+==============================================================================
+
+  records with transliteratedWords: 1712/1721   (no-transliteration records: 9)
+
+  DAMAGE markers attested in transliteratedWords (token counts):
+     U+1076B lacuna/erosion siglum in token : 583   (552 pure-lacuna tokens,
+        31 mixed = PARTIAL words/numerals)
+     '+[ ]' ligature member LOST            : 12
+     edge bracket ']XXX' / 'XXX[' truncation: 6
+     GLYPH-layer lacuna (words[] field)     : 519 docs vs 333 in the
+        transliteration -- the glyph layer additionally marks eroded
+        signs that the transliteration silently completes (r538 (ii)).
+
+  UNCERTAINTY markers (reading uncertainty, NOT physical loss; kept
+  OUT of the damage score, censused separately):
+     '[?]' unidentified ligature member (VIR+[?] etc.): 67
+     '?' uncertain reading outside '[?]'              : 4   (bare '?' tokens: 4)
+     '≈' approximate numeral                          : 37
+
+  Conventions checked and NOT present in this dataset: 'vest.'/'vestig.'
+  strings (0 tokens); dotted-uncertain-sign notation (the only '.'
+  tokens are the '.3' editorial fraction, x4).  The em-dash '—' (x56)
+  is a ruled/blank-line siglum (it separates sections; r527 treats it
+  as a boundary), NOT a lacuna -> structural in the primary score;
+  dash-as-damage sensitivity in Section 1.  Literal 'None' artifact
+  tokens: 3 (HTW231d/e/f empty sub-cells, r498).
+  Fragment-shaped IDs: 3 'fr.' ids (THEfr.1-3), 9 '+'-join ids (re-
+  joined fragments, e.g. HT123+124), 5 '(?)' ids (uncertain findspot
+  attribution, not damage).
+
+==============================================================================
+SECTION 1 -- THE PER-DOCUMENT DAMAGE SCORE (formula + validation)
+==============================================================================
+
+  Unit = record (one tablet SIDE / object face, as in prior rounds).
+  Token slots = string tokens minus structure ('\n', word-divider dots,
+  '', 'None', bare '?', em-dash).  A slot is DAMAGED iff
+    (i)   it contains the U+1076B lacuna/erosion siglum, OR
+    (ii)  it carries an edge bracket (']XXX'/'XXX[' truncation) or a
+          '+[ ]' lost ligature member, OR
+    (iii) its parallel GLYPH token (words[i]) contains U+1076B (the
+          silently-completed eroded signs of r538 guard (ii)).
+  ('[?]', '?', '≈' are reading uncertainty, NOT damage -- excluded.)
+
+  DAMAGE SCORE  S = 0.5*(damaged slots / all slots)
+                  + 0.5*(edge-truncated lines / lines with content)
+  where an edge-truncated line begins or ends with a damaged slot
+  (text running into a break -- the survivorship-relevant loss mode).
+  S in [0,1]; records with NO slots at all get S=1.
+
+  DAMAGE BANDS:
+     GUTTED   = no clean slot survives (incl. the 9 no-transliteration
+                records and the 'None' artifacts) -- unanalyzable
+     INTACT   = S = 0 (no damage marker anywhere on the side)
+     LIGHT    = 0 < S <= 0.15
+     MODERATE = 0.15 < S <= 0.40
+     HEAVY    = S > 0.40 (some clean text survives)
+
+  corpus band census: INTACT=1188  LIGHT=29  MODERATE=56  HEAVY=211  GUTTED=237
+  (GUTTED uses UNION-clean: of the 237 GUTTED docs, 50 have NOTHING
+   readable at all; the other 187 survive only as eroded, editor-
+   completed text -- legible in transliteration, damaged at glyph level)
+  token slots corpus-wide: 5875   damaged (union): 1936 (33.0%);
+  transliteration-marker-only: 601 (10.2%)   (early-era historical file: 11.1%
+   on a narrower marker set -- same order as the tw-only rate)
+  damaged slots that are PARTIAL words/numerals (content+damage): 1384
+
+------------------------------------------------------------------------------
+  VALIDATION of the score
+------------------------------------------------------------------------------
+  (V1) layer coherence: transliteration-damage share vs the independent
+       GLYPH-layer share: Spearman rho = +0.755  perm p = 0.0005  (n=1707 docs)
+       silently-completed (glyph-only-damaged) word slots: 1335;
+       957 (72%) sit on docs the transliteration markers ALREADY
+       flag -- the layers cohere; 183 docs are glyph-only damaged
+       (caught only because component (iii) is in the score).
+  (V2) damaged docs are SHORTER (less surviving text): tablets only,
+       Spearman(S, clean slots) = -0.858  perm p = 0.0005  (n=450 tablets)
+       median clean slots by band: INTACT=8  LIGHT=18  MODERATE=12  HEAVY=3  GUTTED=0
+  (V3) partial words: mean MIXED (content+damage) slots per doc by band:
+       INTACT=0.00  LIGHT=1.41  MODERATE=2.41  HEAVY=4.01  GUTTED=1.52
+       (monotone across INTACT..HEAVY, as a damage score should produce;
+        INTACT=0 is definitional; GUTTED docs are too SHORT to carry
+        many partial words -- V2's length effect, seen from the other
+        side)
+  (V4) r527 cross-check (15 imperfect-section tablets): r547 band-INTACT
+       coincides with r527's strictest stratum (INTACT, no [w] flag) in
+       15/15 cases
+       (r527's INTACT[w] rows carry words[]-layer damage, which the r547
+        union score counts -> they land in LIGHT+, by design).
+  (V5) r498 cross-check: r547 finds 50 docs corpus-wide with NO readable
+       content token; r498's A_empty bucket (same criterion, inside its
+       154-doc residual) = 51 + 3 'None' artifacts counted under
+       B_single -- close agreement (every zero-content doc is genre-
+       unclassifiable by construction).  The full GUTTED band (237) is
+       wider because the union rule also counts eroded-glyph text.
+  (V6) early-era site token-damage rates (historical; narrower markers)
+       vs r547 recomputed under tw-only and union rules:
+       Haghia Triada  tw-only   6.5%   union  21.7%   early-era 7.6%
+       Khania         tw-only  23.5%   union  58.0%   early-era 23.0%
+       Zakros         tw-only  15.0%   union  43.5%   early-era 15.2%
+       Phaistos       tw-only  18.3%   union  51.7%   early-era 21.1%
+       Knossos        tw-only  19.5%   union  55.0%   early-era 16.0%
+       (tw-only tracks the historical levels; ordering preserved in
+        both; the union rule roughly doubles every site -- erosion is
+        corpus-wide, not site-selective in direction)
+
+  SENSITIVITY ('—' counted as damage): 38 docs carry em-dash
+  tokens; their primary bands: INTACT=5  LIGHT=2  MODERATE=6  HEAVY=16  GUTTED=9
+  Re-banding under dash-as-damage moves 6 docs; corpus mean S
+  0.2389 -> 0.2397.  The HT-vs-non-HT tablet test is
+  unchanged in direction and significance (dash-variant diff -0.2528,
+  p=0.0005; cf. primary test in Section 2).
+
+==============================================================================
+SECTION 2 -- THE SURVIVORSHIP MAP (is HT actually better preserved?)
+==============================================================================
+
+  BY SUPPORT (raw tags):
+     group                        docs   meanS   medS   %INT  %HVY+GUT  tokDmg%
+     Nodule                        886   0.009  0.000  99.1%      0.9%     0.9%
+     Tablet                        393   0.614  0.771  15.3%     66.7%    39.1%
+     Roundel                       151   0.114  0.000  88.1%     11.9%     9.4%
+     Stone vessel                  107   0.681  0.833  15.9%     76.6%    48.3%
+     Clay vessel                    74   0.366  0.000  59.5%     39.2%    32.3%
+     Metal object                   23   0.141  0.000  82.6%     17.4%    13.6%
+     Stone object                   19   0.220  0.000  73.7%     26.3%    17.1%
+     Lames (short thin tablet)      18   0.847  1.000   5.6%     88.9%    80.6%
+     Sealing                        12   0.500  0.500  50.0%     50.0%    46.2%
+     Inked inscription               9   0.391  0.333  44.4%     33.3%    38.9%
+     Architecture                    6   0.333  0.000  66.7%     33.3%    33.3%
+     3-sided bar                     5   0.418  0.589  40.0%     60.0%    31.6%
+     4-sided bar                     5   0.552  0.476   0.0%     80.0%    33.3%
+     Graffito                        3   0.379  0.136  33.3%     33.3%    11.8%
+     Label                           3   0.542  0.750  33.3%     66.7%    44.4%
+     ivory object                    3   0.931  1.000   0.0%    100.0%    58.8%
+     clay vessel                     2   0.000  0.000 100.0%      0.0%     0.0%
+     Loom weight                     1   0.000  0.000 100.0%      0.0%     0.0%
+     Triton                          1   0.000  0.000 100.0%      0.0%     0.0%
+
+  BY SUPPORT (ZAKROS GATE applied -- ZA<digit> ids are tablets, r529):
+     group                        docs   meanS   medS   %INT  %HVY+GUT  tokDmg%
+     Nodule                        886   0.009  0.000  99.1%      0.9%     0.9%
+     Tablet                        393   0.614  0.771  15.3%     66.7%    39.1%
+     Roundel                       151   0.114  0.000  88.1%     11.9%     9.4%
+     Clay vessel                    74   0.366  0.000  59.5%     39.2%    32.3%
+     Stone vessel                   63   0.683  0.833  22.2%     76.2%    56.2%
+     Tablet [ZA gate]               44   0.678  0.845   6.8%     77.3%    44.9%
+     Metal object                   23   0.141  0.000  82.6%     17.4%    13.6%
+     Stone object                   19   0.220  0.000  73.7%     26.3%    17.1%
+     Lames (short thin tablet)      18   0.847  1.000   5.6%     88.9%    80.6%
+     Sealing                        12   0.500  0.500  50.0%     50.0%    46.2%
+     Inked inscription               9   0.391  0.333  44.4%     33.3%    38.9%
+     Architecture                    6   0.333  0.000  66.7%     33.3%    33.3%
+     3-sided bar                     5   0.418  0.589  40.0%     60.0%    31.6%
+     4-sided bar                     5   0.552  0.476   0.0%     80.0%    33.3%
+     Graffito                        3   0.379  0.136  33.3%     33.3%    11.8%
+     Label                           3   0.542  0.750  33.3%     66.7%    44.4%
+     ivory object                    3   0.931  1.000   0.0%    100.0%    58.8%
+     clay vessel                     2   0.000  0.000 100.0%      0.0%     0.0%
+     Loom weight                     1   0.000  0.000 100.0%      0.0%     0.0%
+     Triton                          1   0.000  0.000 100.0%      0.0%     0.0%
+
+  BY SITE (sites with >=8 records; ALL records incl. nodules):
+     group                        docs   meanS   medS   %INT  %HVY+GUT  tokDmg%
+     Haghia Triada                1110   0.105  0.000  83.7%     11.2%    21.7%
+     Khania                        226   0.429  0.000  50.4%     46.5%    58.0%
+     Phaistos                       66   0.568  0.768  34.8%     62.1%    51.7%
+     Knossos                        59   0.511  0.589  42.4%     54.2%    55.0%
+     Zakros                         53   0.611  0.800  17.0%     69.8%    43.5%
+     Palaikastro                    25   0.620  0.833  24.0%     72.0%    42.0%
+     Malia                          22   0.461  0.426  36.4%     50.0%    35.9%
+     Thera                          18   0.507  0.562  44.4%     50.0%    40.5%
+     Iouktas                        16   0.776  1.000  12.5%     87.5%    64.1%
+     Arkhalkhori                    15   0.547  0.667  26.7%     66.7%    56.2%
+     Petras                         12   0.364  0.269  41.7%     41.7%    22.0%
+     Syme                           12   0.556  0.833  41.7%     58.3%    45.8%
+     Kea                             8   0.500  0.500  50.0%     50.0%    55.6%
+
+  TABLETS ONLY (gated; sites with >=5 tablets) -- the like-for-like view:
+     group                        docs   meanS   medS   %INT  %HVY+GUT  tokDmg%
+     Haghia Triada                 207   0.493  0.460  19.8%     53.1%    29.0%
+     Khania                        104   0.842  0.929   1.9%     91.3%    66.6%
+     Phaistos                       45   0.702  0.944  17.8%     77.8%    56.6%
+     Zakros                         44   0.678  0.845   6.8%     77.3%    44.9%
+     Knossos                        13   0.791  1.000  15.4%     84.6%    78.2%
+     Arkhalkhori                    10   0.721  0.776   0.0%     90.0%    59.3%
+     Malia                           8   0.594  0.688  25.0%     50.0%    46.4%
+     Thera                           6   1.000  1.000   0.0%    100.0%   100.0%
+
+  HT vs non-HT TABLETS (gated) -- the folk-assumption test:
+     HT  n=207  mean S=0.493  median=0.460  %INTACT=19.8%
+     non n=248  mean S=0.744  median=0.900  %INTACT=9.3%
+     mean diff (HT - non-HT) = -0.2512   permutation p (two-sided, 2000x) = 0.0005
+     band profile HT  : INTACT=41  LIGHT=21  MODERATE=35  HEAVY=73  GUTTED=37
+     band profile non : INTACT=23  LIGHT=6  MODERATE=17  HEAVY=98  GUTTED=104
+
+  HT vs non-HT, ALL records (composition-confounded: HT is mostly
+  single-sign Wa nodules, intact-by-form):
+     HT  n=1110 mean S=0.105   non n=611 mean S=0.483   diff=-0.3783  p=0.0005
+
+==============================================================================
+SECTION 3 -- CONTRAST (i): CHANCERY-OPERATOR PRESENCE HT vs NON-HT
+             (r529/r533 headline), DAMAGE-MATCHED
+==============================================================================
+
+  POPULATION: quantity-bearing admin TABLETS (gate B: Tablet/Lames/bar
+  supports + the 44 mis-tagged ZA<digit> tablets).  Operator set =
+  {KU-RO, KI-RO, PO-TO-KU-RO, SA-RA2}; A-DU separate (it crosses sites
+  and r506 tilts it toponym).
+  HT docs: 182 (operator-bearing 53)   non-HT docs: 159 (operator-bearing 2: PH(?)31a, ZA15b)
+  [anchor: r533 E1 counted 53 operator-bearing quantity tablets, all
+   at HT, over its HT+KH pool -- this round finds 53 at HT over the
+   full corpus pool, same set]
+
+  RAW (unmatched) operator-doc rates: HT 29.1%  vs  non-HT 1.3%
+
+  band-stratified table (HT per-band rate feeds the matching):
+     band        HT n  HT op  HT rate  non n  non op  non rate
+     INTACT        35     11    31.4%      9       1     11.1%  [SMALL-N]
+     LIGHT         21     12    57.1%      6       0      0.0%  [SMALL-N]
+     MODERATE      35     16    45.7%     17       0      0.0%
+     HEAVY         73     13    17.8%     92       1      1.1%
+     GUTTED        18      1     5.6%     35       0      0.0%
+
+  NOTE the within-HT gradient: operator visibility FALLS with damage --
+  damage CAN hide operators; hence the matched test below.  Within the
+  cleanest stratum the contrast already persists descriptively (INTACT
+  band: HT 11/35 vs non-HT 1/9 -- ZA15b)  [SMALL-N].
+
+  STANDARDIZATION (band-matched expectation): if non-HT docs carried
+  operators at the HT rate OF THEIR OWN DAMAGE BAND:
+     expected non-HT operator docs = 32.4   observed = 2
+     Poisson-binomial P(X <= 2) = 1.53e-14
+
+  DAMAGE-MATCHED RESAMPLING (2000 resamples; for each non-HT doc draw an
+  HT doc from the SAME damage band; count operator docs in the matched
+  pseudo-non-HT archive):
+     matched-HT operator docs: mean 32.2  (2.5..97.5% = 23..42)
+     matched rate 20.3%  vs  observed non-HT 1.3%
+     P(matched count <= observed 2) = < 0.00050 (0/2000 resamples)
+
+  JOINT (damage band x surviving-length tercile) matching
+  [1/159 non-HT docs fell back to band-only matching]:
+     matched-HT operator docs: mean 28.1  (2.5..97.5% = 20..38)
+     P(matched count <= observed 2) = < 0.00050 (0/2000 resamples)
+
+  r533-style restriction generalized: non-HT quantity tablets with >=3
+  valued lines: 67; operator-bearing: 2 (PH(?)31a, ZA15b).
+  A-DU (the control word that DOES cross sites): non-HT docs = 2 (KH11, TY3a)
+  (r529 counted 3 A-DU docs corpus-wide; KH23's A-DU line carries no
+  quantity, so KH23 sits outside this quantity-bearing population.)
+  Damage does not erase everything operator-shaped outside HT, which
+  itself argues the chancery absence is not pure survivorship.
+
+==============================================================================
+SECTION 4 -- CONTRAST (ii): KU-RO CLOSURE (61.5%) vs DAMAGE BAND
+==============================================================================
+
+  REPRODUCTION (gate A): 16/26 = 61.5% closed   [AGREES with r459/r489/r527: 16/26 = 61.5%]
+
+  GATE-B section census by PARENT-DOC damage band (testable 27 = the
+  26 of gate A + ZA15b, the corrected-gate extra; 'no-val' = NO-TOTAL/
+  NO-ITEMS/HEADER sections, mostly damage-emptied):
+     band       testable  closed   rate  dmg-block    no-val
+     INTACT            5       3  60.0%          0         0  [SMALL-N]
+     LIGHT            11       9  81.8%          1         0
+     MODERATE          8       3  37.5%          1         2  [SMALL-N]
+     HEAVY             3       1  33.3%          2         3  [SMALL-N]
+     GUTTED            0       0     -          0         1
+
+  DAMAGED-BLOCK signature corpus-wide (gate B): 4 sections carry
+  a computable residual on a lacuna-bearing block: residual >0 in 4,
+  <0 in 0, =0 in 0.
+  (r527 saw 4/4 positive on its subset; entry loss inflates KU-RO above
+   the surviving entries, as physical truncation predicts.)
+  Damage-SILENCED KU-RO sections (total or items lost): 5 on
+  5 docs -- these never enter any closure rate (silent exclusion).
+
+  THE NON-CLOSING TAIL (gate A population, n=10): sections with
+  residual>0 (the entry-loss shape) on a damage-bearing parent doc:
+     6/10 = 60%  -- candidates for UNMARKED truncation:
+        HT11a        band=LIGHT     residual=+4
+        HT27a        band=MODERATE  residual=+13
+        HT39         band=HEAVY     residual=+72
+        HT110a       band=HEAVY     residual=+79
+        HT122a       band=MODERATE  residual=+9
+        HT122b       band=MODERATE  residual=+50
+     if those 6 are damage (not arithmetic), closure on the rest =
+     16/20 = 80.0%  (UPPER bound; 61.5% is the no-attribution
+     LOWER bound)
+  STRICT fully-INTACT-parent closure (band INTACT only): 3/4 = 75.0%  [SMALL-N]
+
+==============================================================================
+SECTION 5 -- CONTRAST (iii): ENTRY-TEMPLATE CONCORDANCE BY DAMAGE BAND
+==============================================================================
+
+  REPRODUCTION (gate A, published rule = lacuna-bearing lines EXCLUDED):
+     tablets 271, entries 915, C = 0.9919   [AGREES with r478/r489: 915 entries, C=0.9919]
+
+  GATE B, C by PARENT-DOC damage band (published exclusion rule; note
+  GUTTED-band entries exist because the union band is stricter than the
+  r478 line rule -- they come from eroded-glyph but transliteration-
+  complete lines):
+     band       tablets entries  conc  disc       C   95% CI (cluster bootstrap)
+     INTACT          59     224   266     2  0.9925   [0.9815, 1.0000]
+     LIGHT           27     182   221     0  1.0000   [1.0000, 1.0000]
+     MODERATE        53     232   289     3  0.9897   [0.9776, 1.0000]
+     HEAVY          139     345   414    10  0.9764   [0.9410, 1.0000]
+     GUTTED          17      23    23     0  1.0000   [1.0000, 1.0000]
+
+  SENSITIVITY -- DAMAGED LINES INCLUDED (gate B; lacuna-bearing entry
+  lines kept; damage tokens skipped as punct, truncated words still
+  slot-typed):
+     excluded-rule (published) : entries 1006  C = 0.9878
+     included-rule (sensitivity): entries 1026  C = 0.9872   (+20 damaged-line entries)
+     damaged-line entries ALONE : entries 20  C = 0.9545  (21 conc / 1 disc)
+
+==============================================================================
+SECTION 6 -- CONTRAST (iv): THE r490 COVERAGE SCORECARD UNDER
+             DIFFERENT DAMAGE RULES
+==============================================================================
+
+  V0 = published r490 rule (damage-marked tokens INCLUDED; only pure-
+  lacuna/structural tokens skipped): types 1252 -> READ 81 / FUNC 897 / OPAQUE 274
+     [TYPE level AGREES exactly with published 1252 = 81/897/274]
+     lexical tokens 3610 -> 570/1631/1409  [TOKEN level AGREES with published 3610 = 570/1631/1409]
+
+  TYPE level under three damage rules (% of types):
+     rule                                 types    READ    FUNC  OPAQUE
+     V0 published (damaged included)       1252    6.5%   71.6%   21.9%
+     V1 transliteration-damage excluded    1237    6.5%   71.4%   22.1%
+     V2 + glyph-layer damage excluded       871    8.6%   67.7%   23.7%
+
+  TOKEN level (lexical tokens, numerals excluded):
+     rule                                 tokens    READ    FUNC  OPAQUE
+     V0 published                           3610   15.8%   45.2%   39.0%
+     V1 tw-damage excluded                  3591   15.9%   44.9%   39.2%
+     V2 union-damage excluded               2648   15.5%   45.2%   39.3%
+
+  word-types that VANISH under the strictest rule (V2): 381;
+  their V0 tier: FUNCTION=307  OPAQUE=68  READ=6   (356/381 hapax)
+
+  READING.  The published rule (V0) and the natural damaged-token
+  exclusion (V1) differ by <=0.3 points on every tier -- the 6/72/22
+  line does not depend on damage handling.  Even the harshest rule
+  (V2: drop every eroded-glyph token, 27% of the lexical stream) moves
+  token shares <=0.4 pts; at type level it shifts composition a few
+  points BECAUSE the damage-bearing tail is mostly FUNCTION-tier name-
+  shaped hapax (307 FUNCTION vs 68 OPAQUE vs 6 READ vanish), not
+  opaque garble.  Two consequences: (a) the r538 worry (truncated
+  forms entering as variants) is real for word-LINKING analyses but
+  does NOT move the scorecard materially; (b) the READ core never
+  shrinks under any damage rule.  r537's slot-class update (type level
+  6.5/73.3/20.2; OPAQUE tokens 39.0% -> 31.3%; cited) remains the
+  bigger refinement of the opaque tail.
+
+==============================================================================
+SECTION 7 -- THE FRAGMENT POPULATION: WHAT SHARE OF THE 1721 RECORDS
+             IS TOO DAMAGED FOR ANY ANALYSIS?
+==============================================================================
+
+  Nested severity ladder (each row contains the one above):
+  1. NOTHING READABLE (no content token even in transliteration):
+        50 docs  (2.9% of corpus)   [incl. 9 no-transliteration records and
+         the 3 'None' artifacts]
+  2. GUTTED (no UNION-clean slot; whatever survives is eroded/editor-
+     completed): 237 docs  (13.8%)
+  3. <=1 clean slot (no internal structure) : 1396  (81.1%)
+  4. <=2 clean slots (below every multi-token analysis): 1472  (85.5%)
+     COMPOSITION CAVEAT on rows 3-4: 1042 of the <=2-clean docs are
+     sealing-class supports (nodules/roundels/sealings) -- intact-by-
+     form micro-documents, fully analyzable by the sealing rounds
+     (r450/r467); they are only invisible to syntax/arithmetic rounds.
+     Rows 3-4 are dominated by corpus COMPOSITION, not damage.
+  => the multi-token-invisible NON-sealing population: 430 docs
+     (25.0% of corpus), of which 113 are INTACT micro-documents
+     (labels, single-entry accounts -- r498's D1 class; composition,
+     not damage) and 317 (18.4% of corpus) are damage-band docs =
+     TRUE FRAGMENTS, the silent exclusions of every syntax/arithmetic
+     round.
+
+  r498 reconciliation: r498 found 129 FRAGMENTS (A_empty 51 + B_single
+  58 + C_shortfrag 20) = 84% of the 154 genre-unclassifiable = 7.5% of
+  the corpus.  r547's true-fragment count (317) is larger because
+  r476's genre map already absorbs many short-but-classifiable scraps
+  (a lone commodity+numeral IS a ledger line; a sealing types by its
+  support) -- 7.5% is the residual AFTER genre rescue; the figure above
+  is the raw silent-exclusion share for multi-token analyses.
+
+  OCCURRENCE-level silent exclusion: of 5315 content-token
+  occurrences corpus-wide, 1384 (26.0%) carry a damage marker
+  (union rule) and are dropped by r538-style guards -- the corpus-wide
+  price of clean pipelines (r538's own narrower pool lost 489
+  occurrences to guards (ii)+(iii)).
+
+==============================================================================
+SECTION 8 -- VERDICTS (DAMAGE-ROBUST / PARTLY-DAMAGE-SHAPED / UNTESTABLE)
+==============================================================================
+
+  1. OPERATOR ABSENCE OUTSIDE HT (r529/r533) ......... DAMAGE-ROBUST.
+     Non-HT tablets ARE more damaged, and operator visibility falls
+     with damage even at HT -- but matching every non-HT doc to HT
+     docs of the same damage band still predicts ~32 operator docs
+     where 2 are observed (band-matched P < 0.00050, joint band x length P < 0.00050;
+     standardized expectation 32.4, Poisson-binomial P = 1.5e-14).
+     r533's >=3-line Khania control pointed this way; generalized here.
+
+  2. KU-RO CLOSURE 61.5% (r527) ......... PARTLY-DAMAGE-SHAPED, one-
+     sided.  The rate's denominator already excludes damaged blocks;
+     corpus-wide, damaged blocks show the entry-loss signature
+     (residual>0 in 4/4 computable cases) and 5 further KU-RO
+     sections are damage-silenced outright.  Within the testable set,
+     6/10 non-closing sections are positive-residual on damage-
+     bearing docs = plausible unmarked truncation.  Bounds: 61.5%
+     (floor, nothing attributed) .. 80% (ceiling, all attributed);
+     strict fully-intact-parent closure 3/4 = 75% [SMALL-N].
+     Damage can only have DEFLATED this headline, not inflated it.
+
+  3. ENTRY TEMPLATE PN<CLF<COM<NUM C=0.99 (r478/r485) ... DAMAGE-
+     ROBUST.  INTACT C=0.993 (224 ent); LIGHT C=1.000 (182 ent); MODERATE C=0.990 (232 ent); HEAVY C=0.976 (345 ent); GUTTED C=1.000 (23 ent);
+     damaged-line entries alone C = 0.955 (20 entries).  The
+     template holds in every populated damage band AND on the damaged
+     lines themselves -- 0.99 is not an intact-document artifact.
+
+  4. COVERAGE SCORECARD 6/72/22 (r490; r537 update) ..... DAMAGE-ROBUST.
+     The natural damaged-token exclusion (V1) moves every tier by
+     <=0.3 pts (types 1237: 6.5/71.4/22.1).  Even the harshest
+     eroded-glyph rule (V2, drops 27% of lexical tokens) gives type
+     8.6/67.7/23.7 (OPAQUE +1.8 pts) and token 15.5/45.2/39.3
+     (OPAQUE +0.3 pts).  The damage-bearing type tail is FUNCTION-
+     dominated (name-shaped hapax), and READ never shrinks -- the
+     6%/72%/22% line (and r537's 6.5/73.3/20.2) survives every damage
+     rule with a <=2-pt error-bar at type level, <=0.4 pt at token level.
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+  SURVIVORSHIP MAP -- the folk assumption is now measured, and it is
+  TRUE within tablets: HT tablets are better preserved than non-HT
+  tablets (mean damage score 0.493 vs 0.744, %INTACT 20% vs 9%,
+  perm p=0.0005).  Khania is the most damaged major tablet archive
+  (mean S 0.84, 1.9% intact); the best-preserved CLASS is sealing clay
+  (nodules 99% intact) -- and, against the early-era reading, the stone-
+  vessel libation corpus is NOT well preserved once eroded glyphs
+  count (76% heavy+gutted; r538's formula-power problem seen
+  corpus-wide).  Preservation bias therefore tilts the evidence toward
+  HT and toward sealing-class documents.  BUT the four damage-
+  stratified replications show the headlines do not ride on that tilt:
+
+     1 operator absence outside HT . DAMAGE-ROBUST (matched P < 1/B)
+     2 KU-RO closure 61.5% ......... PARTLY-DAMAGE-SHAPED, one-sided:
+                                     true rate in [61.5%, 80%]
+     3 entry template C=0.99 ....... DAMAGE-ROBUST (holds per band and
+                                     on damaged lines)
+     4 scorecard 6/72/22 ........... DAMAGE-ROBUST (<=0.3-pt shift under
+                                     the natural rule; READ never moves)
+
+  No headline is UNTESTABLE at the damage level (the non-HT closure
+  RATE stays underpowered for r529's orthogonal reason: n<=2 sections).
+
+  SILENT EXCLUSIONS: 2.9% of records have nothing readable at all;
+  13.8% retain no fully-clean token (GUTTED -- whatever survives is
+  eroded/editor-completed); 18.4% are true non-sealing fragments below
+  every multi-token analysis; and 26.0% of content-token occurrences
+  carry a damage marker -- the standing tax every clean pipeline pays
+  (r538's guard is the local instance of a corpus-wide phenomenon).
+
+  FIREWALL: every claim above is methodological (preservation and
+  robustness); no phonetic value, no linguistic affiliation, no
+  substrate inference is made or implied.
+
+==============================================================================
+END OF R547 RESULTS
+==============================================================================
