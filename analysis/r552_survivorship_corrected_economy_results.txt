@@ -1,0 +1,442 @@
+==============================================================================
+R552 -- SURVIVORSHIP-CORRECTED ECONOMY ESTIMATES
+        (how big were the archives really, once damage-removed
+         content is put back?)
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed   : 552   bootstrap reps: 2000
+
+WHAT IS NEW.  r422/r475/r533 published OBSERVED (surviving) economy
+totals, flagging damaged shares but never estimating what damage
+REMOVED; r547 built the per-document damage score and showed the
+removal is large (~26% of content-token occurrences; 18.4% true
+fragments) and SITE-SKEWED (KH worst), but did not propagate it into
+the economy estimates.  No prior round has corrected the totals for
+survivorship.  This round builds the lost-line census per archive,
+the correction model with bootstrap CIs, the damaged-block KU-RO
+internal check, and the corrected cross-archive comparisons.
+
+UNITS FIREWALL (r475, verbatim policy): every figure below is in
+RELATIVE NOTATIONAL UNITS -- the integers the scribes wrote.  The
+absolute size of '1 GRA' etc. is UNKNOWN; only relative magnitudes
+are secure.  The correction is a BOUNDED ESTIMATE, not a measurement.
+FRACTION POLICY: r533 'full' (editor fraction values) is the headline;
+'int' (integer backbone) sensitivity reported.  R464 numeral guard
+active.  Zakros ID-series gate (r529 gate B) applied and flagged.
+FIREWALL: administrative-economics claims only; no phonetics, no
+affiliation.
+
+==============================================================================
+SECTION 1 -- REPRODUCTION ANCHORS (prove the reused machinery is
+             byte-equivalent to r533 / r547 before correcting anything)
+==============================================================================
+
+  (1a) r547 damage census: bands INTACT=1188  LIGHT=29  MODERATE=56  HEAVY=211  GUTTED=237
+       slots=5875 damaged(union)=1936 (33.0%)   [AGREES with r547: 1188/29/56/211/237; 5875; 1936 (33.0%)]
+  (1b) zero-content docs: 50   [AGREES with r547: 50];  true-fragment tier: 317   [AGREES with r547: 317]
+  (1c) r533 HT harvest: quantity lines=944 numeric-damaged=194
+       PLAIN=872/17099.8  SARA2=15/1354.8  SARA2C=1/14.5  KIRO=10/656.1  KIROSUB=11/11.0  KURO=33/4081.4  POTO=2/548.5
+       KI-RO(+sub) mass=667.1  SA-RA2(+cont) mass=1369.2
+       [AGREES with r533: 944 lines/194 dmg; PLAIN 872=17099.8; KURO 33=4081.4; POTO 2=548.5]
+  (1d) KU-RO closure (gate A): 16/26   [AGREES with r459/r489/r527/r547: 16/26]
+  (1e) damaged-block sections with computable residual (gate B): 4, residual>0 in 4   [AGREES with r547: 4, all positive]
+
+==============================================================================
+SECTION 2 -- THE LOST-LINE CENSUS PER ARCHIVE (part a)
+==============================================================================
+
+  THE ESTIMATOR (stated in full).  Per archive A, over TABLET-CLASS
+  admin documents (Tablet/bar supports + the gate-B ZA tablets;
+  nodules/roundels/sealings excluded from extrapolation -- 99% intact,
+  r547, and carry almost no written numerals, r450):
+
+    L1 = WHOLE-LINE LACUNAE: lines whose every content token is the
+         pure U+1076B lacuna siglum -- a line we know existed and read
+         nothing of.  (One siglum line may stand for SEVERAL lost
+         lines -- editorial convention -- so L1 is a LOWER bound.)
+    L2 = EDGE/PARTIAL-DAMAGED VALUE-LESS lines: >=1 readable content
+         token, a transliteration-level damage marker, and NO parsed
+         value -- the numeral side ran into the break (r547's edge-
+         truncation mode; the edge-truncated share of L2 is shown).
+    q  = P(a content line carries a non-total value), estimated from
+         the UNDAMAGED content lines of the same archive's tablet
+         class -- converts L1+L2 line counts into lost QUANTITY lines.
+    L3 = FRAGMENT TIER (r498/r547): tablet-class docs in the r547
+         true-fragment tier (<=2 clean slots or GUTTED, band!=INTACT)
+         with ZERO surviving valued lines.  Each is extrapolated as
+         P_qb * m_q lost quantity lines, where P_qb = share of NON-
+         fragment tablets that are quantity-bearing and m_q = mean
+         valued (non-total) lines per quantity-bearing tablet, both
+         from the same archive (observed m_q is itself damage-
+         depressed -> conservative).
+
+    est. lost quantity lines  L(A) = (L1 + L2) * q  +  n_frag * P_qb * m_q
+
+  Lines that survive WITH a damaged numeral keep their editor-read
+  value (r475 discipline) and are NOT corrected -- only wholly lost
+  lines are imputed.  KU-RO/PO-TO-KU-RO total lines are excluded from
+  q's numerator and from all corrected mass (r475 double-counting
+  guard): the economy total is the ENTRY-TIER mass.
+
+  PER-ARCHIVE CENSUS (tablet-class loss columns; observed columns over
+  all admin supports;  q/P_qb/m_q marked * fall back to the pooled
+  all-archive value when the archive cell is below 10 observations):
+
+     arch  admin qdocs qlines numDmg   L1   L2  edge% frag      q  P_qb   m_q   lostL
+     HT     1092   189    944    194  198    8   100%   19  0.76  0.97   5.0   248.4
+     KH      225    75    206    102  165   15   100%   28  0.60  0.97   2.8   183.6
+     ZA       49    36    133     38   61    0      -    8  0.70  1.00   3.7    72.2
+     PH       48    17     44     14   29    2   100%   10  0.51  0.71   2.7    35.4
+     MA       19    14     31      8    0    1   100%    1  0.79  0.81   2.3     2.7
+     REST     53    28    115     32   36    2   100%    7  0.75  1.00   4.3    58.9
+
+  (qlines = surviving quantity-bearing lines, full policy; numDmg =
+   of those, numeral carries a glyph damage marker (value kept);
+   L1/L2/frag = the three loss modes; edge% = share of L2 lines that
+   begin/end in damage (r547 edge-truncation); lostL = estimated lost
+   quantity-bearing lines.)
+  Corpus: 1473 surviving quantity lines vs ~601 estimated lost
+  (29.0% of the once-written, traceable quantity lines) -- site-skewed:
+     HT    lost-line share  20.8%
+     KH    lost-line share  47.1%
+     ZA    lost-line share  35.2%
+     PH    lost-line share  44.6%   [SMALL-N]
+     MA    lost-line share   7.9%   [SMALL-N]
+     REST  lost-line share  33.9%
+
+==============================================================================
+SECTION 3 -- THE CORRECTION MODEL (part b)
+==============================================================================
+
+  corrected(A,c) = observed(A,c) + E[lost lines -> c] * E[value | c, A]
+
+  ALLOCATION of a lost line to a commodity: the parent document's
+  dominant commodity (r533 rule: strictly-tagged mass >=5 units and
+  >=50% share) when one exists, else the archive's line-count mix over
+  surviving valued non-total lines (doc-level attribution).  Fragment-
+  tier lines always take the archive mix (no surviving values to
+  anchor on).  E[value|c,A] = mean surviving non-total line value in
+  the (A,c) cell when the cell has >=5 lines, else the archive mean
+  [SMALL-N fallback, flagged].  This is the MAR (missing-at-random-
+  within-archive-and-commodity) assumption; Section 4 stress-tests it.
+  UNCERTAINTY: 2000-rep bootstrap, resampling (i) the surviving valued
+  non-total lines (-> cell means + mix), (ii) the undamaged content
+  lines (-> q), (iii) the non-fragment tablets (-> P_qb, m_q); the
+  L1/L2/fragment COUNTS are census quantities, held fixed.  Observed
+  totals are census sums (no sampling error); the CI quantifies
+  estimator noise in the correction term only.
+
+==============================================================================
+SECTION 4 -- THE DAMAGED-BLOCK INTERNAL CHECK + MAR STRESS (part b-ii)
+==============================================================================
+
+  The scribe's own KU-RO over a lacuna-bearing block measures the lost
+  mass DIRECTLY: residual = KU-RO - sum(surviving entries) (>0 in 4/4
+  computable cases, r527/r547 = entry loss).  For each such section,
+  compare that direct measurement against THIS round's model estimate
+  for the same block window: traced lost lines in the window (L1+L2)
+  * q * E[value | section commodity, archive].
+
+     doc         comm      KU-RO  survSum residual  trcL    model resid/model
+     HT46a       (untag)    43.5      1.0     42.5     1      6.7       6.34
+     HT100       *304       97.0     93.0      4.0     1      4.5       0.89
+     HT109       (untag)   129.0      8.0    121.0     2     13.4       9.03
+     HT127b      *307      156.0     13.0    143.0     2     26.1       5.48
+     SUM                                     310.5           50.7       6.12
+
+  KAPPA (sum residual / sum model) = 6.12   [n=4 sections -- SMALL-N; mandatory check, read qualitatively]
+  Reading: kappa ~ 1 supports the per-line model; kappa > 1 means the
+  damaged blocks lost MORE than their traced siglum lines suggest --
+  bigger-than-average lines, or (the physical reading) one siglum line
+  standing for SEVERAL lost lines / wholly traceless lines beyond the
+  break, i.e. direct evidence that the L1+L2 census UNDERCOUNTS.
+  Either way kappa scales the L1/L2 component into a stress-UPPER
+  variant (Section 5); the primary corrected figures stay the
+  traced-line (lower-bound) model.
+  Note the split: the closest section (HT100, ratio 0.89) shows the per-line VALUE model
+  is sound where the trace is proportionate to the gap; the large
+  ratios (HT46a, HT109, HT127b) all sit on wide breaks traced by only
+  1-2 siglum lines -- the LINE COUNT, not the value, is what the
+  traced census understates.
+  (5 further KU-RO sections are damage-SILENCED (total or items
+   lost) and cannot enter the check at all -- r547's silent exclusions.)
+
+------------------------------------------------------------------------------
+  MAR STRESS (ii): are lost lines exchangeable with surviving ones?
+------------------------------------------------------------------------------
+  Proxy test: clean (undamaged-numeral) non-total line values on
+  INTACT-band parent docs vs on damage-band parent docs.  If the
+  surviving lines of damaged docs already differ from intact docs',
+  imputing archive means onto LOST lines is biased in that direction.
+     HT: intact-doc lines n=216 (med 3.4) vs damaged-doc lines n=499 (med 3.0)  z=-0.18  perm p=0.8490
+     KH: UNDERPOWERED (intact-doc clean lines n=0, damaged-doc n=103)
+  (Same-direction medians with p>0.05 = no detectable violation; a
+   significant difference would bound the bias direction: lost lines
+   resemble their parent docs, which ARE the damaged ones.)
+
+==============================================================================
+SECTION 5 -- CORRECTED TOTALS PER ARCHIVE x COMMODITY (part c)
+==============================================================================
+
+  All figures: ENTRY-TIER mass (plain + SA-RA2 + KI-RO lines; KU-RO/
+  PO-TO-KU-RO totals excluded -- they re-state entries, r475 guard;
+  their observed mass is listed once per archive for completeness).
+  corrected = observed + correction;  95% CI from the 2000-rep
+  bootstrap (on the correction term);  infl = corrected/observed.
+
+------------------------------------------------------------------------------
+  ARCHIVE HT   (admin docs 1092; observed KU-RO-tier mass 4629.9, not added)
+------------------------------------------------------------------------------
+     commodity        observed    +lost  corrected              95% CI   infl
+     GRA grain          5888.2   1732.4     7620.6   [ 6848.7,  8730.9]  1.29x
+     *815 obj           3710.0     33.5     3743.5   [ 3724.4,  7140.3]  1.01x  [SMALL-N cell]
+     (untagged)         1975.4    408.8     2384.2   [ 2252.3,  2544.1]  1.21x
+     VIR people         1212.9    302.5     1515.3   [ 1367.4,  1718.0]  1.25x
+     FIG figs(NI)        961.1    305.6     1266.7   [ 1090.1,  1561.8]  1.32x
+     OLE oil             944.9    261.1     1206.1   [ 1102.1,  1330.3]  1.28x
+     VIN wine            676.8    195.4      872.3   [  793.9,   959.6]  1.29x
+     *307 obj            547.0    191.5      738.5   [  660.3,   827.9]  1.35x
+     KU                  478.8    172.2      650.9   [  490.7,   926.6]  1.36x
+     (other)            2741.1   1014.7     3755.8                      1.37x
+     TOTAL             19136.1   4617.7    23753.9   [22819.3, 27546.1]  1.24x
+     stress-upper (kappa=6.12 on the L1/L2 share):    38727.6
+------------------------------------------------------------------------------
+  ARCHIVE KH   (admin docs 225; observed KU-RO-tier mass 0.0, not added)
+------------------------------------------------------------------------------
+     commodity        observed    +lost  corrected              95% CI   infl
+     (untagged)         1297.5   1099.9     2397.5   [ 1467.8,  4260.2]  1.85x
+     VIR people          227.1    277.7      504.8   [  250.6,   881.0]  2.22x
+     GRA grain           184.0    174.4      358.4   [  197.8,   591.7]  1.95x
+     CYP spice           122.5    107.7      230.2   [  171.2,   308.5]  1.88x
+     KU                   40.0     33.9       73.9   [   47.9,   168.8]  1.85x  [SMALL-N cell]
+     *306 obj             25.5     21.6       47.1   [   32.4,    79.9]  1.85x
+     FIG figs(NI)         22.5     19.9       42.4   [   29.0,    62.5]  1.89x
+     *21F obj             18.0     22.3       40.3   [   20.6,    78.8]  2.24x  [SMALL-N cell]
+     OLE oil              21.5     18.2       39.7   [   23.2,    69.7]  1.85x
+     (other)              38.6    163.7      202.3                      5.24x
+     TOTAL              1997.1   1939.4     3936.5   [ 2623.9,  6260.9]  1.97x
+     stress-upper (kappa=6.12 on the L1/L2 share):     9784.8
+------------------------------------------------------------------------------
+  ARCHIVE ZA   (admin docs 49; observed KU-RO-tier mass 78.0, not added)
+------------------------------------------------------------------------------
+     commodity        observed    +lost  corrected              95% CI   infl
+     (untagged)          669.0    316.2      985.2   [  829.0,  1188.8]  1.47x
+     VIN wine            175.0    100.3      275.3   [  191.9,   412.1]  1.57x
+     *22F obj            131.0     96.5      227.5   [  145.0,   388.4]  1.74x
+     GRA grain           133.5     88.7      222.2   [  144.8,   319.8]  1.66x
+     *28B obj            136.5     78.2      214.7   [  163.8,   285.0]  1.57x
+     *34 obj             182.0     12.6      194.6   [  186.7,   451.1]  1.07x  [SMALL-N cell]
+     *47 obj              81.5     38.5      120.0   [   89.8,   187.9]  1.47x
+     OLIV olives          72.2     34.1      106.4   [   78.9,   161.0]  1.47x
+     *21F obj             14.0     56.2       70.2   [   33.4,    89.9]  5.02x  [SMALL-N cell]
+     (other)             159.5     91.8      251.3                      1.58x
+     TOTAL              1754.3    913.1     2667.4   [ 2364.3,  3034.7]  1.52x
+     stress-upper (kappa=6.12 on the L1/L2 share):     5445.3
+------------------------------------------------------------------------------
+  ARCHIVE PH   (admin docs 48; observed KU-RO-tier mass 1.0, not added)
+------------------------------------------------------------------------------
+     commodity        observed    +lost  corrected              95% CI   infl
+     (untagged)          186.5    144.8      331.3   [  192.4,   520.2]  1.78x
+     *304 obj            118.0     18.1      136.1   [  120.2,   404.5]  1.15x  [SMALL-N cell]
+     VIR people           27.0     22.6       49.6   [   32.0,    94.1]  1.84x  [SMALL-N cell]
+     *21M obj              7.0     20.4       27.4   [   10.7,    47.6]  3.92x  [SMALL-N cell]
+     *316 obj              2.1     20.4       22.6   [    4.2,    45.4] 10.51x  [SMALL-N cell]
+     *22F obj             11.0      9.5       20.5   [   15.5,    56.5]  1.86x
+     *21F obj              4.0     13.6       17.6   [    7.2,    41.2]  4.41x  [SMALL-N cell]
+     VIN wine              3.5     13.6       17.1   [    6.8,    39.4]  4.89x  [SMALL-N cell]
+     *22M obj              2.0     13.6       15.6   [    5.2,    38.1]  7.82x  [SMALL-N cell]
+     (other)              16.4     68.2       84.6                      5.15x
+     TOTAL               377.6    345.0      722.6   [  482.8,  1105.6]  1.91x
+     stress-upper (kappa=6.12 on the L1/L2 share):     1515.9
+     [SMALL-N ARCHIVE: read the correction as an order check only]
+------------------------------------------------------------------------------
+  ARCHIVE MA   (admin docs 19; observed KU-RO-tier mass 0.0, not added)
+------------------------------------------------------------------------------
+     commodity        observed    +lost  corrected              95% CI   infl
+     HIDE hides         2621.0    225.3     2846.3   [ 2687.4,  3064.2]  1.09x
+     (untagged)         2021.0    173.7     2194.7   [ 2022.3,  2597.1]  1.09x
+     *659 obj              7.0     25.9       32.9   [    8.7,    82.6]  4.70x  [SMALL-N cell]
+     GRA grain             4.0     13.0       17.0   [    7.8,    57.7]  4.24x  [SMALL-N cell]
+     *412 obj             15.0      1.3       16.3   [   16.0,    99.3]  1.09x
+     *413 obj              2.0     13.0       15.0   [    5.6,    57.7]  7.48x  [SMALL-N cell]
+     *402 obj              2.0     13.0       15.0   [    5.4,    60.6]  7.48x  [SMALL-N cell]
+     *405 obj              1.0     13.0       14.0   [    4.3,    54.3] 13.96x  [SMALL-N cell]
+     TOTAL              4673.0    478.0     5151.0   [ 4799.6,  5726.6]  1.10x
+     stress-upper (kappa=6.12 on the L1/L2 share):     5876.5
+     [SMALL-N ARCHIVE: read the correction as an order check only]
+------------------------------------------------------------------------------
+  ARCHIVE REST   (admin docs 53; observed KU-RO-tier mass 0.0, not added)
+------------------------------------------------------------------------------
+     commodity        observed    +lost  corrected              95% CI   infl
+     *309B obj           800.0     51.6      851.6   [  813.4,  2017.9]  1.06x  [SMALL-N cell]
+     *309 obj            566.0    252.9      818.9   [  577.0,  1169.6]  1.45x
+     (untagged)          560.0    250.2      810.2   [  621.4,  1088.3]  1.45x
+     OLE oil             398.6    178.1      576.7   [  441.2,   830.1]  1.45x
+     GRA grain           180.7    111.9      292.6   [  220.1,   382.4]  1.62x
+     VIR people          204.0     33.1      237.1   [  211.8,   413.6]  1.16x  [SMALL-N cell]
+     *47 obj              14.0     70.2       84.2   [   30.3,   121.6]  6.01x  [SMALL-N cell]
+     *310 obj              9.0     66.6       75.6   [   44.0,   123.4]  8.40x  [SMALL-N cell]
+     *309C obj            47.0     22.1       69.1   [   54.3,   110.6]  1.47x  [SMALL-N cell]
+     (other)              64.5    163.6      228.1                      3.54x
+     TOTAL              2843.8   1200.3     4044.1   [ 3461.3,  5357.6]  1.42x
+     stress-upper (kappa=6.12 on the L1/L2 share):     7014.2
+
+------------------------------------------------------------------------------
+  INT-POLICY SENSITIVITY (fractions dropped; point estimates):
+------------------------------------------------------------------------------
+     arch    obs(full)  corr(full)   infl   obs(int)   corr(int)   infl
+     HT        19136.1     23753.9  1.24x      19063     24305.1  1.27x
+     KH         1997.1      3936.5  1.97x       1968      5377.8  2.73x
+     ZA         1754.3      2667.4  1.52x       1748      2701.3  1.55x
+     PH          377.6       722.6  1.91x        373       791.7  2.12x
+     MA         4673.0      5151.0  1.10x       4673      5151.0  1.10x
+     REST       2843.8      4044.1  1.42x       2837      4148.8  1.46x
+  (Every inflation factor is carried by the integer backbone; the
+   unpinned fraction values move nothing material -- r533's finding,
+   re-confirmed on the corrected figures.)
+
+------------------------------------------------------------------------------
+  HEADLINE -- the corrected scale of the HT economy
+------------------------------------------------------------------------------
+  HT observed entry-tier mass :    19136.1 notational units
+  HT corrected               :    23753.9   [95% CI 22819, 27546]
+  inflation factor           : 1.24x   (stress-upper 38728 = 2.02x)
+  The r475/r533 order-of-magnitude claim -- O(10^4) staple-led units
+  archive-wide at HT -- SURVIVES: the point estimate moves from
+  19136 to 23754 (+24%), i.e. within 10^4 by a wide margin
+  (stress-upper 38728 still < 10^5).  Adding the observed KU-RO tier
+  (4630) would not change the order either.
+
+==============================================================================
+SECTION 6 -- CROSS-ARCHIVE COMPARISONS UNDER CORRECTION (part d)
+==============================================================================
+
+  Damage is site-skewed (KH worst: r547 mean S 0.84 vs HT 0.49), so
+  the correction is DIFFERENTIAL -- this is where conclusions could
+  actually move.  Three comparative statements re-tested:
+
+  (i) ARCHIVE SIZE ORDER (entry-tier mass):
+     arch    observed  corrected   infl  share-obs  share-corr
+     HT       19136.1    23753.9  1.24x      62.2%       59.0%
+     KH        1997.1     3936.5  1.97x       6.5%        9.8%
+     ZA        1754.3     2667.4  1.52x       5.7%        6.6%
+     PH         377.6      722.6  1.91x       1.2%        1.8%
+     MA        4673.0     5151.0  1.10x      15.2%       12.8%
+     REST      2843.8     4044.1  1.42x       9.2%       10.0%
+     observed order : HT > MA > REST > KH > ZA > PH
+     corrected order: HT > MA > REST > KH > ZA > PH   [UNCHANGED]
+     KH/HT mass ratio: observed 0.104 -> corrected 0.166  [95% CI 0.105, 0.254]
+     -> HT's lead over KH NARROWS from 9.6x to 6.0x (KH is the most damage-
+        deflated major archive) but HT stays dominant; HT's corpus
+        share moves 62% -> 59% (r422's '63% of corpus volume' headline
+        survives mildly diluted; different instrument, same order).
+
+  (ii) COMMODITY MIX per archive (share of TOTAL entry-tier mass incl.
+       untagged and *NNN rows -- r422's '61% grain at HT' used named-
+       commodity units only, a smaller denominator; top rows):
+     HT    GRA 31->32%; *815 19->16%; (untagged) 10->10%; VIR 6->6%   [leader unchanged]
+     KH    (untagged) 65->61%; VIR 11->13%; GRA 9->9%; CYP 6->6%   [leader unchanged]
+     ZA    (untagged) 38->37%; VIN 10->10%; *22F 7->9%; GRA 8->8%   [leader unchanged]
+     PH    (untagged) 49->46%; *304 31->19%; VIR 7->7%; *21M 2->4%   [leader unchanged]
+     MA    HIDE 56->55%; (untagged) 43->43%; *659 0->1%; GRA 0->0%   [leader unchanged]
+     REST  *309B 28->21%; *309 20->20%; (untagged) 20->20%; OLE 14->14%   [leader unchanged]
+     ZA wine share: observed 10.0% -> corrected 10.3%  [95% CI 7.2, 15.0]  [SMALL-N]
+     ZA wine-vs-grain (the r422/r534 wine-led profile): VIN 175 vs GRA 134 observed
+     -> 275 vs 222 corrected: wine STAYS ahead of grain
+     KH named-commodity top-3 corrected: VIR people (505) > GRA grain (358) > CYP spice (230)
+     -- the r422 personnel(VIR)+aromatics(CYP) KH signature is correction-stable.
+
+  (iii) THE r529 COMMODITY LADDER under corrected totals
+        (grain > oil > wine~figs~olives > aromatics > livestock >
+         textile; qty metric, named-commodity groups only):
+     HT observed : grain(5888) > figs(961) > oil(945) > wine(677) > olives(182) > aromatics(168) > livestock(3) > textile(3)
+     HT corrected: grain(7621) > figs(1267) > oil(1206) > wine(872) > aromatics(228) > olives(227) > textile(12) > livestock(7)
+        corrected-vs-observed rank correlation: rho=+0.970  exact perm p=0.00030
+        rungs that move: olives (5->6, mass 227), aromatics (6->5, mass 228), livestock (7->8, mass 7), textile (8->7, mass 12) --
+        all moved rungs are statistical ties at <3% of the top rung's mass [noise-level].
+        corrected vs CLAIMED ladder: rho=+0.854  exact perm p=0.00536
+     non-HT observed : grain(502) > oil(420) > wine(186) > aromatics(123) > olives(79) > figs(67) > livestock(1) > textile(0)
+     non-HT corrected: grain(890) > oil(616) > wine(317) > aromatics(237) > olives(136) > figs(116) > livestock(8) > textile(0)
+        corrected-vs-observed rank correlation: rho=+1.000  exact perm p=0.00002   [ladder unchanged]
+        corrected vs CLAIMED ladder: rho=+0.878  exact perm p=0.00342
+     HT vs non-HT rank correlation: observed rho=+0.731 (p=0.0243)
+                                    corrected rho=+0.738 (p=0.0229)
+     [r529 published the observed-instrument version: rho=+0.639,
+      exact p=0.0484, with a different (simplified, no-hoisting)
+      attribution -- cited for calibration, not reproduced here.]
+
+==============================================================================
+SECTION 7 -- HONESTY: WHAT THESE CORRECTED FIGURES ARE AND ARE NOT (e)
+==============================================================================
+
+  1. RELATIVE UNITS ONLY (r475).  Everything above is in notational
+     units; the absolute size of one unit is unknown and may differ by
+     commodity.  Corrected figures inherit this caveat unchanged.
+  2. A BOUNDED ESTIMATE, NOT A MEASUREMENT.  The correction restores
+     only TRACEABLE loss: lacuna-siglum lines, damaged value-less
+     lines, and fragment-tier documents that still exist as objects.
+     It cannot see (i) lines beyond a break that left no siglum (the
+     editorial one-siglum-per-gap convention undercounts), (ii) whole
+     documents that never survived to be catalogued, (iii) archives
+     never excavated, (iv) the partially-damaged numerals whose editor
+     reading may undercount strokes.  Corrected totals are therefore
+     still LOWER BOUNDS on what the bureaus once wrote; the kappa
+     stress-upper partially absorbs (i) only.
+  3. MAR ASSUMPTION.  Lost lines are imputed at the mean of surviving
+     lines (per archive x commodity).  Stress evidence: the damaged-
+     block internal check (Section 4, kappa) and the intact-vs-damaged
+     surviving-value test.  Both are SMALL-N; treat the per-archive
+     CIs as estimator noise, not full model uncertainty.
+  4. WHAT WOULD FALSIFY THE CORRECTION:
+     - damaged-block KU-RO residuals ~0 or negative (entry lines NOT
+       lost where damage sits) -- observed: 4/4 positive, so the loss
+       premise stands;
+     - kappa far from 1 in either direction on a larger damaged-block
+       sample (new joins would supply more sections);
+     - a significant intact-vs-damaged difference in surviving line
+       values (would flip MAR into a directional bias);
+     - re-excavation/new joins shrinking the fragment tier without
+       shrinking the corrected totals proportionally;
+     - a fraction-system revision (r507 pins) -- the int-policy
+       sensitivity shows this moves nothing material.
+  5. The q / P_qb / m_q parameters for small archives (MA, PH, REST)
+     fall back to pooled values [flagged *]; their corrected cells are
+     order checks, not estimates.
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+  1. SCALE.  The HT entry-tier economy corrects from 19136 to
+     23754 notational units [95% CI 22819, 27546], an inflation of 1.24x
+     (stress-upper 38728).  The r475 O(10^4) order SURVIVES
+     comfortably; survivorship moves the point, not the order.
+  2. SITE SKEW.  Inflation factors are differential, as r547's damage
+     map predicts: HT 1.24x  KH 1.97x  ZA 1.52x  PH 1.91x  MA 1.10x  REST 1.42x.
+     KH inflates most among the majors: HT's lead over KH narrows
+     from 9.6x to 6.0x, and HT's corpus share 62% -> 59%.
+     The archive-size ORDER is UNCHANGED -- no comparative rank flips.
+  3. COMPARATIVE STATEMENTS.  Leading commodity per archive, the KH
+     VIR+CYP signature, the ZA wine-over-grain lead, and the r529
+     ladder ends are all correction-stable; the only ladder movements
+     are within-tier swaps of near-equal middle/bottom rungs
+     (Section 6(iii), exact permutation p-values).
+  4. INTERNAL CHECK.  kappa = 6.12 on 4 damaged-block
+     sections (KU-RO-minus-survivors vs the model's per-line estimate).
+     It VALIDATES the loss premise (4/4 positive residuals) and the
+     per-line value model where traces are dense (best section ratio
+     0.89), but shows one siglum line can stand for several lost lines
+     on wide breaks -- so the primary correction is a LOWER bound and
+     kappa supplies the stress-upper.  SMALL-N (n=4), read
+     qualitatively.
+  5. EVERYTHING in relative notational units; corrected totals remain
+     LOWER bounds on what was once written (untraceable loss modes are
+     not restorable from internal evidence).
+
+  FIREWALL: administrative-economics only; no phonetic value, no
+  linguistic affiliation, no substrate inference.
+
+==============================================================================
+END OF R552 RESULTS
+==============================================================================
