@@ -1,0 +1,815 @@
+==============================================================================
+R551 -- THE *188 DOSSIER
+        (the sign carrying the corpus's largest deficit mass:
+         attestations / magnitudes / slot class / HT15 / verdict)
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed=551; permutation budget B=4000 (>=2000) for every null.
+
+  WHAT IS NEW. No prior round centred *188. R501 profiled it among 16
+  second-tier *NNN signs (POLYFUNCTIONAL, lead=ligature; 32 occ / 28 docs);
+  R533 found the deficit concentration (KI-RO mass 405 vs totals 20,
+  doc-level); R469 catalogued HT15's '*188 . KI-RO 400' as a STANDALONE owed
+  line; r537 used the *188 family as CLASSIFIER anchors (cluster 2 = {*188,
+  MA-KA-RI-TE}, purity 0.50) but never adjudicated *188 itself -- and its
+  CLASSIFIER anchor class failed its own held-out recovery (precision 0.21).
+  R551 delivers: the complete two-stream attestation dossier, the magnitude
+  battery against the r539 commodity baselines and the r504/r512 count-unit
+  classes, a four-class slot adjudication with label-shuffle nulls and the
+  r544 attractor-confound statement, the HT15 close read with the r469 arrears
+  companions, and the cross-sign context.
+
+  DISCIPLINE. R464 numeral guard; ZA ID-series gate (R529/R534); r547 damage
+  protocol (U+1076B in either stream = damaged; '?'/'[?]'/'~' are uncertainty,
+  not damage); r533 'full' fraction policy (unpinned glyph fractions flagged
+  UNVALUED). FIREWALL: class-level function claims only -- no reading, no
+  phonetic value, no affiliation claim. *188's N = 32 occurrences on 28
+  documents; every cell below is small -- exact counts stated, UNDERPOWERED
+  verdicts allowed to stand.
+
+==============================================================================
+0.  GUARDS AND THE TWO-STREAM CROSS-CHECK
+==============================================================================
+
+R464 guard (live verification):
+  *188-bearing TOKENS ever classified as a numeral : 0  (must be 0)
+  bare decimal token '188' (a QUANTITY, not the sign): 0 occurrences
+  '*188' is a GORILA sign-id; a bare '188' would be a ledger numeral. The
+  corpus contains 0 bare-188 quantity tokens, and the guard would keep the two
+  apart regardless.
+
+Glyph stream (words[]) identification -- empirical codepoint map of
+every *188-bearing transliterated token:
+  *188           x9   -> U+10653 LINEAR A SIGN AB188
+  *86+*188       x8   -> U+106E6 LINEAR A SIGN A566
+  *86+'*188'     x3   -> U+106E5 LINEAR A SIGN A565
+  *188-DU        x3   -> U+1062C LINEAR A SIGN AB051, U+10653 LINEAR A SIGN AB188
+  *188+KU        x2   -> U+10707 LINEAR A SIGN A604
+  *337+*188      x2   -> U+10725 LINEAR A SIGN A645
+  SU-PU2-*188    x1   -> U+1061C LINEAR A SIGN AB029, U+10632 LINEAR A SIGN AB058, U+10653 LINEAR A SIGN AB188
+  PA3-*188       x1   -> U+10630 LINEAR A SIGN AB056, U+10653 LINEAR A SIGN AB188
+  *188-*86       x1   -> U+10645 LINEAR A SIGN AB086, U+10653 LINEAR A SIGN AB188
+  *188-*308      x1   -> U+10653 LINEAR A SIGN AB188, U+1065C LINEAR A SIGN A308
+  *188-DU-SE     x1   -> U+10608 LINEAR A SIGN AB009, U+1062C LINEAR A SIGN AB051, U+10653 LINEAR A SIGN AB188
+
+  *188 itself = LINEAR A SIGN AB188 = U+10653. The '+' ligatures are
+  PRECOMPOSED single codepoints (A565 = *86+'*188' U+106E5; A566 = *86+*188
+  U+106E6; A604 = *188+KU U+10707; A645 = *337+*188 U+10725): a glyph-stream
+  search for U+10653 alone would MISS every ligature attestation -- hence the
+  two-stream requirement.
+
+Cross-check (transliteration stream T vs glyph stream G):
+  T = token slots whose transliteration bears unit *188 : 32
+  G = token slots whose glyph contains U+10653 or a *188-ligature
+      codepoint {U+106E5, U+106E6, U+10707, U+10725} : 32
+  T-only slots: 0   G-only slots: 0
+  -> the two streams AGREE EXACTLY; no hidden attestation in
+     either direction.  (The corpus's single tw/words length
+     mismatch, KNZg57b, carries no *188.)
+
+ZA ID-series gate: *188-bearing ZA-prefixed records: NONE
+  No Zakros record carries *188, so the R529/R534 support correction cannot
+  move any attestation; it is applied anyway wherever support enters a
+  computation (battery, genre).
+
+Damage census over the 32 occurrences (r547 protocol):
+  damaged occurrence slots: 2
+    HT98b        L0  *188           tw='*188' glyph='[…]𐙓[…]'
+    PSIZa1       L0  *188-DU-SE     tw='*188-DU-SE' glyph='𐙓𐘬𐘈[…]'
+
+==============================================================================
+1.  THE COMPLETE ATTESTATION DOSSIER  (research question a)
+==============================================================================
+
+Form inventory (token type x occurrences; 32 occurrences, 28 docs):
+    *188             x9
+    *86+*188         x8
+    *188-DU          x3
+    *86+'*188'       x3
+    *188+KU          x2
+    *337+*188        x2
+    *188-*308        x1
+    *188-*86         x1
+    SU-PU2-*188      x1
+    PA3-*188         x1
+    *188-DU-SE       x1
+
+  By SITE   : Haghia Triada=19, Khania=12, Psykhro=1
+  By SUPPORT: ROUNDEL=15, TABLET=14, NODULE=2, VESSEL=1
+
+Per-occurrence dossier (HT tablets, then HT sealing supports, then
+Khania roundels, then cult; '[…]' renders the U+1076B lacuna):
+
+  HT103        Haghia Triada support=Tablet
+      doc word-classes (SELF = *188-bearing): {'NUM': 8, 'PN': 5, 'COM': 1, 'OTH': 1, 'SELF': 1}
+      R476 genre (sign-masked): NAMED_ALLOC
+      *188           line 4/7  pos 1/2  left=^(EDGE) right=13(NUM)
+        right-is-numeral=Y  attached-qty=13  numeral-later=Y
+        LINE: *188 13   ops-on-line: none
+  HT123+124b   Haghia Triada support=Tablet
+      doc word-classes (SELF = *188-bearing): {'NUM': 11, 'PN': 6, 'SELF': 3, 'OP': 2, 'COM': 1}
+      R476 genre (sign-masked): MIXED
+      *188-*308      line 1/12  pos 1/2  left=^(EDGE) right=11(NUM)
+        right-is-numeral=Y  attached-qty=11  numeral-later=Y
+        LINE: *188-*308 11   ops-on-line: none
+      *188           line 5/12  pos 1/2  left=^(EDGE) right=1(NUM)
+        right-is-numeral=Y  attached-qty=1  numeral-later=Y
+        LINE: *188 1   ops-on-line: none
+      *188-DU        line 6/12  pos 1/2  left=^(EDGE) right=10(NUM)
+        right-is-numeral=Y  attached-qty=10  numeral-later=Y
+        LINE: *188-DU 10   ops-on-line: none
+  HT15         Haghia Triada support=Tablet
+      doc word-classes (SELF = *188-bearing): {'COM': 3, 'NUM': 3, 'OTH': 1, 'SELF': 1, 'OP': 1}
+      R476 genre (sign-masked): MIXED
+      *188           line 4/4  pos 1/3  left=^(EDGE) right=KI-RO(OP)
+        right-is-numeral=N  attached-qty=none  numeral-later=Y
+        LINE: *188 KI-RO 400   ops-on-line: KI-RO
+  HT16         Haghia Triada support=Tablet
+      doc word-classes (SELF = *188-bearing): {'NUM': 4, 'PN': 3, 'OTH': 2, 'SELF': 1}
+      R476 genre (sign-masked): LEDGER
+      *188+KU        line 4/5  pos 1/2  left=^(EDGE) right=³⁄₈(NUM)
+        right-is-numeral=Y  attached-qty=3/8  numeral-later=Y
+        LINE: *188+KU ³⁄₈   ops-on-line: none
+  HT20         Haghia Triada support=Tablet
+      doc word-classes (SELF = *188-bearing): {'NUM': 6, 'PN': 4, 'OTH': 2, 'COM': 1, 'SELF': 1}
+      R476 genre (sign-masked): NAMED_ALLOC
+      *188+KU        line 7/7  pos 1/2  left=^(EDGE) right=¹⁄₂(NUM)
+        right-is-numeral=Y  attached-qty=1/2  numeral-later=Y
+        LINE: *188+KU ¹⁄₂   ops-on-line: none
+  HT26b        Haghia Triada support=Tablet
+      doc word-classes (SELF = *188-bearing): {'NUM': 6, 'COM': 5, 'OTH': 1, 'SELF': 1}
+      R476 genre (sign-masked): NAMED_ALLOC
+      *188-*86       line 6/6  pos 1/2  left=^(EDGE) right=7(NUM)
+        right-is-numeral=Y  attached-qty=7 DMG  numeral-later=Y
+        LINE: *188-*86 7   ops-on-line: none
+  HT56a        Haghia Triada support=Tablet
+      doc word-classes (SELF = *188-bearing): {'OTH': 2, 'NUM': 2, 'SELF': 1}
+      R476 genre (sign-masked): LEDGER
+      *188           line 1/4  pos 1/1  left=^(EDGE) right=$(EDGE)
+        right-is-numeral=N  attached-qty=none  numeral-later=N
+        LINE: *188   ops-on-line: none
+  HT8b         Haghia Triada support=Tablet
+      doc word-classes (SELF = *188-bearing): {'NUM': 10, 'SELF': 3, 'PN': 2, 'OTH': 1}
+      R476 genre (sign-masked): LEDGER
+      SU-PU2-*188    line 1/8  pos 1/2  left=^(EDGE) right=1(NUM)
+        right-is-numeral=Y  attached-qty=1  numeral-later=Y
+        LINE: SU-PU₂-*188 1   ops-on-line: none
+      PA3-*188       line 3/8  pos 1/2  left=^(EDGE) right=2(NUM)
+        right-is-numeral=Y  attached-qty=2  numeral-later=Y
+        LINE: PA₃-*188 2   ops-on-line: none
+      *86+'*188'     line 7/8  pos 1/2  left=^(EDGE) right=¹⁄₂(NUM)
+        right-is-numeral=Y  attached-qty=1/2  numeral-later=Y
+        LINE: *86+'*188' ¹⁄₂   ops-on-line: none
+  HT98b        Haghia Triada support=Tablet
+      doc word-classes (SELF = *188-bearing): {'NUM': 2, 'SELF': 1, 'COM': 1, 'PN': 1}
+      R476 genre (sign-masked): LEDGER
+      *188           line 1/3  pos 1/1  left=^(EDGE) right=$(EDGE)
+        right-is-numeral=N  attached-qty=none  numeral-later=N  [token DMG]
+        LINE: *188   ops-on-line: none
+  HTW231b      Haghia Triada support=Tablet
+      doc word-classes (SELF = *188-bearing): {'SELF': 1}
+      R476 genre (sign-masked): UNCLASSIFIABLE
+      *188           line 1/1  pos 1/1  left=^(EDGE) right=$(EDGE)
+        right-is-numeral=N  attached-qty=none  numeral-later=N
+        LINE: *188   ops-on-line: none
+  HTWa1021     Haghia Triada support=Nodule
+      doc word-classes (SELF = *188-bearing): {'SELF': 1, 'NUM': 1, 'COM': 1}
+      R476 genre (sign-masked): SEAL_TAG
+      *188-DU        line 1/3  pos 1/1  left=^(EDGE) right=$(EDGE)
+        right-is-numeral=N  attached-qty=none  numeral-later=N
+        LINE: *188-DU   ops-on-line: none
+  HTWb229      Haghia Triada support=Sealing
+      doc word-classes (SELF = *188-bearing): {'SELF': 1, 'COM': 1}
+      R476 genre (sign-masked): SEAL_WHAT
+      *188           line 1/1  pos 1/2  left=^(EDGE) right=CYP+D(COM)
+        right-is-numeral=N  attached-qty=none  numeral-later=N
+        LINE: *188 CYP+D   ops-on-line: none
+  HTWc3009     Haghia Triada support=Roundel
+      doc word-classes (SELF = *188-bearing): {'OTH': 1, 'SELF': 1}
+      R476 genre (sign-masked): SEAL_WHAT
+      *188           line 1/1  pos 2/2  left=*333-DI-SU-KA(OTH) right=$(EDGE)
+        right-is-numeral=N  attached-qty=none  numeral-later=N
+        LINE: *333-DI-SU-KA *188   ops-on-line: none
+  HTWc3013     Haghia Triada support=Roundel
+      doc word-classes (SELF = *188-bearing): {'SELF': 1}
+      R476 genre (sign-masked): UNCLASSIFIABLE
+      *188           line 1/1  pos 1/1  left=^(EDGE) right=$(EDGE)
+        right-is-numeral=N  attached-qty=none  numeral-later=N
+        LINE: *188   ops-on-line: none
+  HTWeWc3020   Haghia Triada support=Roundel
+      doc word-classes (SELF = *188-bearing): {'SELF': 1, 'COM': 1}
+      R476 genre (sign-masked): SEAL_WHAT
+      *188-DU        line 1/1  pos 1/2  left=^(EDGE) right=*304+PA-CYP+D(COM)
+        right-is-numeral=N  attached-qty=none  numeral-later=N
+        LINE: *188-DU *304+PA-CYP+D   ops-on-line: none
+  KHWc2056     Khania        support=Roundel
+      doc word-classes (SELF = *188-bearing): {'SELF': 1}
+      R476 genre (sign-masked): UNCLASSIFIABLE
+      *337+*188      line 1/1  pos 1/1  left=^(EDGE) right=$(EDGE)
+        right-is-numeral=N  attached-qty=none  numeral-later=N
+        LINE: *337+*188   ops-on-line: none
+  KHWc2057     Khania        support=Roundel
+      doc word-classes (SELF = *188-bearing): {'SELF': 1}
+      R476 genre (sign-masked): UNCLASSIFIABLE
+      *337+*188      line 1/1  pos 1/1  left=^(EDGE) right=$(EDGE)
+        right-is-numeral=N  attached-qty=none  numeral-later=N
+        LINE: *337+*188   ops-on-line: none
+  KHWc2058     Khania        support=Roundel
+      doc word-classes (SELF = *188-bearing): {'SELF': 1}
+      R476 genre (sign-masked): UNCLASSIFIABLE
+      *86+*188       line 1/1  pos 1/1  left=^(EDGE) right=$(EDGE)
+        right-is-numeral=N  attached-qty=none  numeral-later=N
+        LINE: *86+*188   ops-on-line: none
+  KHWc2059     Khania        support=Roundel
+      doc word-classes (SELF = *188-bearing): {'SELF': 1}
+      R476 genre (sign-masked): UNCLASSIFIABLE
+      *86+*188       line 1/1  pos 1/1  left=^(EDGE) right=$(EDGE)
+        right-is-numeral=N  attached-qty=none  numeral-later=N
+        LINE: *86+*188   ops-on-line: none
+  KHWc2060     Khania        support=Roundel
+      doc word-classes (SELF = *188-bearing): {'SELF': 1}
+      R476 genre (sign-masked): UNCLASSIFIABLE
+      *86+*188       line 1/1  pos 1/1  left=^(EDGE) right=$(EDGE)
+        right-is-numeral=N  attached-qty=none  numeral-later=N
+        LINE: *86+*188   ops-on-line: none
+  KHWc2061     Khania        support=Roundel
+      doc word-classes (SELF = *188-bearing): {'SELF': 1}
+      R476 genre (sign-masked): UNCLASSIFIABLE
+      *86+*188       line 1/1  pos 1/1  left=^(EDGE) right=$(EDGE)
+        right-is-numeral=N  attached-qty=none  numeral-later=N
+        LINE: *86+*188   ops-on-line: none
+  KHWc2062     Khania        support=Roundel
+      doc word-classes (SELF = *188-bearing): {'SELF': 1}
+      R476 genre (sign-masked): UNCLASSIFIABLE
+      *86+*188       line 1/1  pos 1/1  left=^(EDGE) right=$(EDGE)
+        right-is-numeral=N  attached-qty=none  numeral-later=N
+        LINE: *86+*188   ops-on-line: none
+  KHWc2091     Khania        support=Roundel
+      doc word-classes (SELF = *188-bearing): {'SELF': 1}
+      R476 genre (sign-masked): UNCLASSIFIABLE
+      *86+*188       line 1/1  pos 1/1  left=^(EDGE) right=$(EDGE)
+        right-is-numeral=N  attached-qty=none  numeral-later=N
+        LINE: *86+*188   ops-on-line: none
+  KHWc2092     Khania        support=Roundel
+      doc word-classes (SELF = *188-bearing): {'SELF': 1}
+      R476 genre (sign-masked): UNCLASSIFIABLE
+      *86+*188       line 1/1  pos 1/1  left=^(EDGE) right=$(EDGE)
+        right-is-numeral=N  attached-qty=none  numeral-later=N
+        LINE: *86+*188   ops-on-line: none
+  KHWc2097     Khania        support=Roundel
+      doc word-classes (SELF = *188-bearing): {'SELF': 1}
+      R476 genre (sign-masked): UNCLASSIFIABLE
+      *86+'*188'     line 1/1  pos 1/1  left=^(EDGE) right=$(EDGE)
+        right-is-numeral=N  attached-qty=none  numeral-later=N
+        LINE: *86+'*188'   ops-on-line: none
+  KHWc2109     Khania        support=Roundel
+      doc word-classes (SELF = *188-bearing): {'SELF': 1}
+      R476 genre (sign-masked): UNCLASSIFIABLE
+      *86+*188       line 1/1  pos 1/1  left=^(EDGE) right=$(EDGE)
+        right-is-numeral=N  attached-qty=none  numeral-later=N
+        LINE: *86+*188   ops-on-line: none
+  KHWc2117     Khania        support=Roundel
+      doc word-classes (SELF = *188-bearing): {'COM': 1, 'SELF': 1}
+      R476 genre (sign-masked): SEAL_WHAT
+      *86+'*188'     line 2/2  pos 1/1  left=^(EDGE) right=$(EDGE)
+        right-is-numeral=N  attached-qty=none  numeral-later=N
+        LINE: *86+'*188'   ops-on-line: none
+  PSIZa1       Psykhro       support=Stone vessel
+      doc word-classes (SELF = *188-bearing): {'SELF': 1}
+      R476 genre (sign-masked): UNCLASSIFIABLE
+      *188-DU-SE     line 1/1  pos 1/1  left=^(EDGE) right=$(EDGE)
+        right-is-numeral=N  attached-qty=none  numeral-later=N  [token DMG]
+        LINE: *188-DU-SE   ops-on-line: none
+
+==============================================================================
+2.  MAGNITUDE PROFILE  (research question b)
+==============================================================================
+
+2a. What *188 GOVERNS, by tier of attribution
+------------------------------------------------------------------------------
+  TIER-1 ATTACHED: numeral run immediately after the *188-bearing
+  token (content-line model; dividers transparent).
+    HT103        *188           -> 13      
+    HT123+124b   *188-*308      -> 11      
+    HT123+124b   *188           -> 1       
+    HT123+124b   *188-DU        -> 10      
+    HT16         *188+KU        -> 3/8      (frac)
+    HT20         *188+KU        -> 1/2      (frac)
+    HT26b        *188-*86       -> 7        DMG
+    HT8b         SU-PU2-*188    -> 1       
+    HT8b         PA3-*188       -> 2       
+    HT8b         *86+'*188'     -> 1/2      (frac)
+    n=10 attached quantities over 32 occurrences; on sealing
+    supports (nodules/roundels) the attachment count is 0/17.
+
+  TIER-2 LINE-ATTRIBUTED (r533 STRICT rule, verbatim semantics:
+  line's first on-line commodity head, else the STICKY bare-header
+  carry; '*86+*188' attributes to *86, 'SU-PU2-*188'/'PA3-*188' to
+  no head -- stated for auditability) + TIER-3 DOC-LEVEL fallback
+  (untagged lines on a *188-dominant doc).  Every attributed line:
+    HT103        L3  PLAIN    strict  val=13       | *188 13
+    HT123+124b   L0  PLAIN    strict  val=11       | *188-*308 11
+    HT123+124b   L3  PLAIN    doc-lvl val=4        | PI-SA 4
+    HT123+124b   L4  PLAIN    strict  val=1        | *188 1
+    HT123+124b   L5  PLAIN    strict  val=10       | *188-DU 10
+    HT123+124b   L6  PLAIN    doc-lvl val=13/20    frac | TU-PA-DI-DA 13/20
+    HT123+124b   L8  PLAIN    doc-lvl val=1/6      frac | SI-DU ≈ ¹⁄₆
+    HT123+124b   L9  PLAIN    doc-lvl val=3/8      frac | DU-MA-I-NA ³⁄₈
+    HT123+124b   L10 KURO     doc-lvl val=20       | KU-RO 20
+    HT123+124b   L11 KIRO     doc-lvl val=5        DMG | KI-RO 5
+    HT15         L3  KIRO     strict  val=400      | *188 KI-RO 400
+    HT16         L3  PLAIN    strict  val=3/8      frac | *188+KU ³⁄₈
+    HT20         L6  PLAIN    strict  val=1/2      frac | *188+KU ¹⁄₂
+    HT26b        L5  PLAIN    strict  val=7        DMG | *188-*86 7
+    HT56a        L2  PLAIN    strict  val=11+1/2   DMG frac | 11 ¹⁄₂
+    HT98b        L3  PLAIN    strict  val=1/16     frac | DA-RU-NE-TE ¹⁄₁₆
+    HTWa1021     L1  PLAIN    strict  val=3/4      frac | ³⁄₄
+
+  Operator-context mass matrix for *188 (full policy):
+    context     STRICT mass (n,dmg)      DOC-LEVEL mass (n,dmg)
+    PLAIN       55+3/16 (n10,d2)         60+91/240 (n14,d2)  
+    KIRO        400 (n1,d0)              405 (n2,d1)         
+    KURO        .                        20 (n1,d0)          
+    SARA2       .                        .                   
+    POTO        .                        .                   
+
+  KI-RO share of *188-attributed mass: STRICT 400/455+3/16 = 0.879; DOC-LEVEL
+  405/485+91/240 = 0.834.
+
+  R533 reproduction check (published cells vs this harvest):
+    strict PLAIN mass  THIS=55+3/16 (n10)   r533=55+3/16 (n10)   MATCH
+    strict KIRO  mass  THIS=400 (n1)   r533=400 (n1)   MATCH
+    doc    PLAIN mass  THIS=60+91/240 (n14)   r533=60+91/240 (n14)   MATCH
+    doc    KIRO  mass  THIS=405 (n2)   r533=405 (n2)   MATCH
+    doc    KURO  mass  THIS=20 (n1)   r533=20 (n1)   MATCH
+
+2b. Entry-scale comparison vs the r539 single-regime baselines
+------------------------------------------------------------------------------
+  *188 strict PLAIN entry pool: n=10  values=[0.062, 0.375, 0.5, 0.75, 1.0, 7.0, 10.0, 11.0, 11.5, 13.0]
+  *188 doc-level PLAIN pool   : n=14  median=0.875
+
+  commodity      pool-n  median   p90    max   | MW z   perm p (two-
+  (PLAIN strict entries, full policy)          | sided, vs *188)
+  GRA grain        99   10.00   90.0    684  | -2.20  0.0280
+  OLE oil         124    3.00   19.0    108  | -0.03  0.9728
+  OLIV olives      21    4.00   31.5     45  | -1.56  0.1200
+  VIN wine         61    4.00   37.0    104  | -0.60  0.5641
+  FIG figs(NI)     58    2.00   30.0    400  | -0.71  0.4954
+  CYP spice        66    0.50    6.0     32  | +1.62  0.1035
+  AROM              0      -      -      -  |   (empty pool)
+  VIR people       41   10.12   72.0    234  | -2.23  0.0257
+  MUL               0      -      -      -  |   (empty pool)
+  CAP               1    3.00    3.0      3  |   -    (n<5)
+  CAPm              1    1.00    1.0      1  |   -    (n<5)
+  BOS               0      -      -      -  |   (empty pool)
+  OVIS              0      -      -      -  |   (empty pool)
+  SUS               0      -      -      -  |   (empty pool)
+  HIDE hides       11  120.00  620.0    941  | -3.52  0.0007
+  *188's strict entry median = 4.00 (n=10). r539 reference medians (undamaged
+  entries): GRA 12, VIR 11, OLIV 6.6, VIN 4, OLE 3, NI 2, livestock 1, CYP
+  0.5. Rank-test read-out: *188 sits BELOW GRA grain/VIR people/HIDE hides,
+  ABOVE none, and is indistinguishable from OLE oil/OLIV olives/VIN wine/FIG
+  figs(NI)/CYP spice -- i.e. the mid-band where the small staples (OLE/VIN/NI)
+  live, not the large-tally band (GRA/VIR/HIDE) and not the sub-unit CYP band.
+  At n=10 these are directions, not verdicts (UNDERPOWERED).
+
+2c. Fraction-attachment (measure signature, r499/r504)
+------------------------------------------------------------------------------
+  pool                          frac-lines/n      rate  Wilson95%
+  MEASURE band (GRA/OLE/...)       153/426       35.9%  [31.5, 40.6]%
+  COUNT band (VIR/livestock/HIDE)    2/52         3.8%  [ 1.1, 13.0]%
+  *188 strict entries                5/10        50.0%  [23.7, 76.3]%
+  *188 doc-level entries             8/14        57.1%  [32.6, 78.6]%
+  perm p(*188 strict > count floor) = 0.0010 ; doc-level = 0.0002
+
+2d. Bare-token quantity-slot profile vs the r504/r512 classes
+------------------------------------------------------------------------------
+  sign    bareN   b+q  b+int  own-frac%   intMed  intMax
+  *188        9     2      2         0%      7.0      13
+  *304       25    24     18        25%      9.0      20
+  *308       12     9      0       100%      6.0       8
+  *305       12     9      9         0%      5.0      90
+  *306        7     4      4         0%      2.5       4
+  *312        4     4      3        25%      1.0       2
+  *22F       14    11     11         0%      5.0     100
+  *307        6     2      1        50%     78.5     156
+  Reference classes: *308 (100 pct fractional, divisible measure, r504), *304
+  (divisible-leaning), *305/*22F (integer-only, count side, r512), *307
+  (people-tally header, r504). *188's own row is the comparandum; with b+q
+  this small the class can only be read directionally.
+
+  Sign-level attached quantities (all token forms): *188 13, *188-*308 11, *188 1, *188-DU 10, *188+KU 3/8, *188+KU 1/2, *188-*86 7, SU-PU2-*188 1, PA3-*188 2, *86+'*188' 1/2
+  FORM-CONDITIONED SPLIT inside the attached set: integer attachments sit on
+  *188 13, *188-*308 11, *188 1, *188-DU 10, *188-*86 7, SU-PU2-*188 1,
+  PA3-*188 2; fraction attachments sit on *188+KU 3/8, *188+KU 1/2, *86+'*188'
+  1/2 -- on current data every fraction rides a '+' ligature variant while the
+  bare sign is integer-only (b+q=2, the r504-strict cell, UNDERPOWERED).
+
+==============================================================================
+3.  SLOT BATTERY: *188 vs FOUR VALIDATED ANCHOR CLASSES  (question c)
+==============================================================================
+
+  Feature space (r537/r544 style): 13 positional scalars (z-scored over the
+  anchor population + *188[ALL]), next-/prev-token class PPMI (9), R476 genre
+  PPMI (13, leave-SIGN-out: every token bearing the profiled sign is masked
+  before genre classification), support PPMI (7, ZA-gated); blocks
+  L2-normalised, weights 1.25/1/1/1/0.75; cosine. SIGN-LEVEL aggregation
+  throughout: an anchor's profile pools every token bearing that sign (GRA
+  includes GRA+QE, *304 includes *304+PA, symmetric with *188 pooling *86+*188
+  etc.).
+
+Anchors (n=19):
+  COMMODITY-LOG  GRA(occ 116), VIN(occ 74), OLE(occ 133), OLIV(occ 26), CYP(occ 95), VIR(occ 58)
+  COUNT-UNIT     *304(occ 42), *308(occ 14), *305(occ 20), *306(occ 23), *312(occ 9), *316(occ 6), *22F(occ 15), *131C(occ 6)
+  CLASSIFIER     *307(occ 15), *401(occ 17), *311(occ 10)
+  CATEGORY-TAG   *164(occ 15), *411(occ 15)
+  EXCLUDED + why: *301 (the 5-function pivot is its own class, R487 -- and
+  with its 238-token Wa mass it would be a pure attractor); *86 and *337
+  (*188's own ligature partners: 12 of *188's 32 occurrences ARE *86-ligature
+  tokens, so using them as anchors would classify *188 against itself).
+
+3a. Raw scalar profile (*188 variants vs class means)
+------------------------------------------------------------------------------
+feature                        ALL    TABLET   SEALING      BARE COMMODITY COUNT-UNI CLASSIFIE CATEGORY-
+line-initial                 0.969     1.000     0.941     0.889     0.659     0.811     0.761     1.000
+line-final                   0.031     0.000     0.059     0.111     0.077     0.030     0.064     0.000
+sole-on-line                 0.562     0.214     0.824     0.444     0.135     0.175     0.518     0.967
+doc-initial(header)          0.688     0.357     0.941     0.667     0.301     0.280     0.740     1.000
+doc-final                    0.125     0.214     0.059     0.111     0.122     0.136     0.118     0.000
+right-is-numeral             0.312     0.714     0.000     0.222     0.756     0.705     0.271     0.000
+numeral-later-in-line        0.344     0.786     0.000     0.333     0.781     0.746     0.315     0.033
+right-is-commodity           0.062     0.000     0.118     0.111     0.017     0.085     0.106     0.000
+line-has-commodity           0.062     0.000     0.118     0.111     0.067     0.140     0.150     0.033
+doc-has-operator             0.071     0.200     0.000     0.222     0.241     0.175     0.139     0.000
+single-line-doc              0.531     0.071     0.882     0.444     0.126     0.131     0.459     0.967
+mean-line-len/8              0.184     0.232     0.147     0.208     0.292     0.269     0.246     0.138
+mean-doc-lines/12            0.307     0.577     0.098     0.315     0.658     0.571     0.365     0.089
+
+    occurrence Ns: ALL=32 TABLET=14 SEALING=17 BARE=9
+    (1 occurrence(s) on other supports sit only in ALL);
+    anchors occ 6..133.
+
+3b. Nearest-class adjudication (primary target = *188[ALL])
+------------------------------------------------------------------------------
+  class           centroid-cos  mean-pairwise   null mu+-sd      z     p(sim>=obs)
+  COMMODITY-LOG       -0.1299        -0.0853   0.1887+-0.1724  -1.85   0.9795
+  COUNT-UNIT           0.0958         0.0532   0.1989+-0.1476  -0.70   0.7373
+  CLASSIFIER           0.3542         0.2399   0.1599+-0.2229  +0.87   0.2137
+  CATEGORY-TAG         0.6590         0.6435   0.1471+-0.2483  +2.06   0.0060
+
+  NEAREST CLASS: CATEGORY-TAG   margin over runner-up = 0.3048
+  label-shuffle p (winner margin >= observed, B=4000) = 0.0532
+  shuffle-winner distribution: {'CATEGORY-TAG': 1089, 'COMMODITY-LOG': 938, 'CLASSIFIER': 1011, 'COUNT-UNIT': 962}
+
+  ATTRACTOR-CLASS CONFOUND (r544 lesson, stated explicitly): the
+  shuffle-winner distribution is NEAR-UNIFORM (largest share CATEGORY-TAG at
+  27% vs the uniform 25%): this four-class anchor design has NO dominant
+  attractor -- unlike r544's battery, where the PN class won 61% of shuffles
+  and a nominal PN call was uninformative. The evidential numbers remain the
+  shuffle-cleared margin (p above) and the per-class z-scores. Null sd per
+  class differs (COMMODITY-LOG 0.172, COUNT-UNIT 0.148, CLASSIFIER 0.223,
+  CATEGORY-TAG 0.248): the small classes (CLASSIFIER n=3, CATEGORY-TAG n=2)
+  swing hardest under shuffles, so their observed sims are read against wide
+  nulls.
+
+  *188[ALL]'s nearest individual anchors (cosine):
+     0.658  *411     [CATEGORY-TAG]
+     0.643  *311     [CLASSIFIER]
+     0.629  *164     [CATEGORY-TAG]
+     0.334  *306     [COUNT-UNIT]
+     0.217  *312     [COUNT-UNIT]
+     0.193  *316     [COUNT-UNIT]
+     0.168  *401     [CLASSIFIER]
+     0.027  VIR      [COMMODITY-LOG]
+     0.016  *308     [COUNT-UNIT]
+     0.010  OLE      [COMMODITY-LOG]
+     -0.034  *304     [COUNT-UNIT]
+     -0.040  *131C    [COUNT-UNIT]
+
+3c. Register-split + bare-token sensitivity calls
+------------------------------------------------------------------------------
+  *188[TABLET]     -> COUNT-UNIT     (margin 0.1939)  sims: COMM 0.250  COUN 0.444  CLAS 0.022  CATE 0.133
+  *188[SEALING]    -> CATEGORY-TAG   (margin 0.2326)  sims: COMM -0.105  COUN 0.149  CLAS 0.503  CATE 0.736
+  *188[BARE]       -> CATEGORY-TAG   (margin 0.0592)  sims: COMM 0.039  COUN 0.117  CLAS 0.290  CATE 0.349
+  Read with the register split in mind: *188's corpus life divides into a
+  TABLET-LEDGER life (HT tablets; numerals, the KI-RO line) and a SEALING life
+  (KH/HT roundels, nodules and a sealing, as *86/*337-ligature or *188-DU
+  identity tags: numeral-adjacent 0/17; the one nodule HTWa1021 carries a
+  detached 3/4 on its next line, picked up by the Tier-2 table) -- the same
+  register-conditioning R487 found for *301. A single four-way call on the
+  pooled vector averages two register profiles; the split calls above are the
+  honest unit. NOTE the LOO panel below before over-reading the TABLET call:
+  COUNT-UNIT and COMMODITY-LOG are NOT separable by this instrument.
+
+3d. Instrument honesty panel (leave-one-out over the 19 anchors)
+------------------------------------------------------------------------------
+  GRA      COMMODITY-LOG  -> COMMODITY-LOG  OK    (0.59 / 0.50 / 0.16 / -0.16)
+  VIN      COMMODITY-LOG  -> COMMODITY-LOG  OK    (0.41 / 0.26 / 0.31 / 0.00)
+  OLE      COMMODITY-LOG  -> COUNT-UNIT     MISS  (0.51 / 0.57 / 0.14 / 0.00)
+  OLIV     COMMODITY-LOG  -> COMMODITY-LOG  OK    (0.53 / 0.50 / 0.00 / -0.24)
+  CYP      COMMODITY-LOG  -> COMMODITY-LOG  OK    (0.45 / 0.45 / 0.00 / -0.20)
+  VIR      COMMODITY-LOG  -> CLASSIFIER     MISS  (0.34 / 0.25 / 0.37 / 0.22)
+  *304     COUNT-UNIT     -> COMMODITY-LOG  MISS  (0.56 / 0.38 / -0.06 / -0.23)
+  *308     COUNT-UNIT     -> COMMODITY-LOG  MISS  (0.49 / 0.30 / 0.13 / -0.01)
+  *305     COUNT-UNIT     -> COMMODITY-LOG  MISS  (0.50 / 0.32 / 0.32 / -0.15)
+  *306     COUNT-UNIT     -> CLASSIFIER     MISS  (0.30 / 0.34 / 0.37 / 0.28)
+  *312     COUNT-UNIT     -> COUNT-UNIT     OK    (0.21 / 0.59 / 0.17 / 0.08)
+  *316     COUNT-UNIT     -> CLASSIFIER     MISS  (0.05 / 0.18 / 0.18 / -0.03)
+  *22F     COUNT-UNIT     -> COUNT-UNIT     OK    (0.34 / 0.49 / 0.07 / -0.16)
+  *131C    COUNT-UNIT     -> COMMODITY-LOG  MISS  (0.40 / 0.37 / 0.12 / -0.09)
+  *307     CLASSIFIER     -> COMMODITY-LOG  MISS  (0.36 / 0.26 / 0.26 / -0.05)
+  *401     CLASSIFIER     -> CLASSIFIER     OK    (0.25 / 0.39 / 0.43 / 0.18)
+  *311     CLASSIFIER     -> CATEGORY-TAG   MISS  (-0.11 / -0.06 / 0.08 / 0.97)
+  *164     CATEGORY-TAG   -> CATEGORY-TAG   OK    (-0.07 / -0.05 / 0.56 / 0.91)
+  *411     CATEGORY-TAG   -> CATEGORY-TAG   OK    (-0.11 / -0.09 / 0.49 / 0.91)
+  LOO recovery: 9/19
+  Calibration read-out: the instrument separates the SEALING-TAG pole cleanly
+  (CATEGORY-TAG 2/2 recovered; *311, the *301+*311 monogram adjunct, also
+  lands there) but MIXES the tablet WHAT-column classes: 4/8 COUNT-UNIT
+  anchors land on COMMODITY-LOG -- the r537 CLASSIFIER<->COMMODITY confusion
+  reproduced. So *188[TABLET]'s COUNT-UNIT-over-COMMODITY-LOG preference is a
+  within-column nuance the instrument has NOT earned the right to separate;
+  what it does support is WHAT-COLUMN (quantity-slot) versus TAG, and the two
+  register vectors land on opposite sides of exactly that divide.
+
+3e. The KI-RO linkage (operator adjacency of the *188 system)
+------------------------------------------------------------------------------
+  occurrences with an operator on the SAME LINE : 1/32  (KI-RO)
+  documents with an operator anywhere on the doc : 2/28
+  share of *188-attributed quantity mass sitting in KI-RO context:
+      STRICT 0.879      DOC-LEVEL 0.834
+      (vs the archive-wide KI-RO/KU-RO mass ratio 0.163, r533)
+  rider syntax (COMMODITY *188 NUMERAL) : 0/32 occurrences
+  *188 directly after a numeral         : 0/32 occurrences
+  *188 docs carrying any VIR personnel  : 2/28
+
+==============================================================================
+4.  HT15 CLOSE READ + THE ARREARS COMPANIONS  (question d)
+==============================================================================
+
+  HT15  [Haghia Triada / Tablet]  the 400-unit deficit document
+    L0  U-*34-SI GRA                                   val=-        
+    L1  DU-AROM-A 684                                  val=684      
+    L2  GRA+L4+L4 570                                  val=570      
+    L3  *188 𐄁 KI-RO 400                               val=400      
+    L4  […]                                            val=-          DMG
+
+  Both streams, token by token:
+    L0   tw='U-*34-SI'     glyph='𐘉𐘟𐘤'      
+    L0   tw='GRA'          glyph='𐙉'        
+    L1   tw='DU-AROM-A'    glyph='𐘬𐙌𐘇'      
+    L1   tw='684'          glyph='𐄞𐄗𐄊'      
+    L2   tw='GRA+L4+L4'    glyph='𐛹'        
+    L2   tw='570'          glyph='𐄝𐄖'       
+    L3   tw='*188'         glyph='𐙓'        
+    L3   tw='𐄁'            glyph='𐄁'        
+    L3   tw='KI-RO'        glyph='𐘸𐘁'       
+    L3   tw='400'          glyph='𐄜'        
+    L4   tw='[…]'          glyph='[…]'      DMG
+
+  STRUCTURE. Four content lines + a final pure-lacuna line: a header line
+  'U-*34-SI GRA' (word + grain logogram, no numeral -- a heading, not an
+  entry; U-*34-SI is one of only 3 corpus attestations of that word, r537
+  WHO-slot suggestive), two large GRA-side entries (DU-AROM-A 684; GRA+L4+L4
+  570), then '*188 . KI-RO 400' -- the R469 STANDALONE owed line -- and the
+  document breaks off. There is NO KU-RO: any total, if one followed, is lost
+  in the lacuna (the deficit VALUE itself, Aegean 400 = one clean glyph
+  U+1011C, is undamaged).
+
+  Arithmetic probes (all FAIL -- no internal identity):
+    684 - 570 = 114      (not 400)
+    684 + 570 = 1254     (no stated total survives)
+    400 / 1254 = 0.319   deficit-to-entries ratio
+    684 - 400 = 284 ; 570 - 400 = 170 ; (684+570)-400 = 854
+  The 400 is not derivable from the surviving numerals: like HT1 (KI-RO 197)
+  it is a BOOKED owed amount, not a computed residual (R469). Scale note: 400
+  is c. 30-1000x *188's own attached quantities elsewhere (3/8 to 13) and 20x
+  the largest *188 KU-RO (20, HT123+124b) -- within the sign's own dossier the
+  HT15 line is a magnitude outlier carrying 88% (strict) / 82% (doc-level) of
+  all *188-attributed mass.
+
+  HT123+124b  [Haghia Triada / Tablet]  the *188-dominant table (KU-RO 20 / KI-RO 5)
+    L0  *188-*308 11                                   val=11       
+    L1  *312 1 ³⁄₄                                     val=1+3/4    
+    L2  TI-DA-TA 𐄁                                     val=-        
+    L3  PI-SA 4                                        val=4        
+    L4  *188 1                                         val=1        
+    L5  *188-DU 𐄁 10                                   val=10       
+    L6  TU-PA-DI-DA 13/20                              val=13/20    
+    L7  KA-NA                                          val=-          DMG
+    L8  SI-DU ≈ ¹⁄₆                                    val=1/6        DMG
+    L9  DU-MA-I-NA ³⁄₈                                 val=3/8      
+    L10 KU-RO 20                                       val=20       
+    L11 KI-RO 5                                        val=5          DMG
+
+  Column arithmetic (full policy):
+    header row     *188-*308 11
+    body entries   1+3/4, 4, 1, 10, 13/20, ~1/6, 3/8  (n=7, 2 rows
+                   valueless: TI-DA-TA, KA-NA; SI-DU row DMG)
+    sum(body) = 17+113/120 ;  + header 11 = 28+113/120
+    KU-RO 20 ; KI-RO 5 (numeral glyph DAMAGED -- lower bound)
+    KU-RO - sum(body) = 2+7/120 ; KU-RO+KI-RO - sum(body) = 7+7/120
+  No flat closure on side b alone (r533's C1 test, run on the JOINED a+b
+  dossier, also MISMATCHed); the doc is lacunae-bearing and the KI-RO numeral
+  itself is damaged, so the failure is not evidential of bad arithmetic -- it
+  is UNTESTABLE. Structurally this is the one document where *188 heads a
+  column (*188-*308 11 as doc-initial header), names follow with mixed
+  integer/fraction amounts, and the *188 account is CLOSED by a KU-RO and
+  carries its own KI-RO -- quantity-column ledger syntax, not tag syntax.
+
+  The r469 arrears companions (KI-RO docs without *188, for scale):
+  HT1  [Haghia Triada / Tablet]
+    L0  QE-RA₂-U 𐄁                                     val=-        
+    L1  KI-RO 197                                      val=197      
+    L2  ZU-SU 70                                       val=70       
+    L3  DI-DI-ZA-KE 52                                 val=52       
+    L4  KU-PA₃-NU 109                                  val=109      
+    L5  A-RA-NA-RE 105                                 val=105      
+
+  HT30  [Haghia Triada / Tablet]
+    L0  SI 4                                           val=4        
+    L1  SA-RA₂ CYP                                     val=-          DMG
+    L2  14 ¹⁄₂                                         val=14+1/2     DMG
+    L3  NI 7 ¹⁄₅                                       val=7+1/5    
+    L4  VIN 8 ¹⁄₂                                      val=8+1/2    
+    L5  OLE+TA 𐝓                                       val=UNVAL    
+    L6  QA2+[?]+PU ¹⁄₅                                 val=1/5      
+    L7  SA-RA-RA ¹⁄₂                                   val=1/2      
+    L8  *23M 1                                         val=1        
+    L9  KI-RO 𐄁 CYP 8                                  val=8        
+    L10 NI 𐝓                                           val=UNVAL    
+    L11 VIN ¹⁄₂                                        val=1/2      
+    L12 *23M 1                                         val=1          DMG
+    L13 ¹⁄₅                                            val=1/5        DMG
+    L14 OLE+TA ¹⁄₅                                     val=1/5      
+    L15 […]                                            val=-          DMG
+
+  HT34  [Haghia Triada / Tablet]
+    L0  DA-JU-TE 𐄁 SI-*516 𐄁                           val=-        
+    L1  SA-RA₂ 𐄁 MI+JA+KA                              val=-          DMG
+    L2  […]                                            val=-          DMG
+    L3  ¹⁄₃                                            val=1/3        DMG
+    L4  E 𐄁 GRA 200                                    val=200        DMG
+    L5  E+[ ] 2 𐝅𐝇                                     val=2          DMG
+    L6  QA2+[?]+PU ≈ ¹⁄₆                               val=1/6      
+    L7  QA2+[?]+RE ¹⁄₄                                 val=1/4      
+    L8  MI+JA+I 245                                    val=245      
+    L9  SA+MU+KU 100                                   val=100      
+    L10 PA₃ 70                                         val=70       
+    L11 KI-RO 37                                       val=37       
+    L12 E+KA ¹⁄₁₆                                      val=1/16     
+    L13 PU ¹⁄₈                                         val=1/8      
+
+  HT1 (KI-RO 197, names with 70/52/109/105), HT30 (KI-RO . CYP 8), HT34 (KI-RO
+  37) are the other STANDALONE owed lines (R469): substantial single amounts
+  on tablets with no KU-RO. HT15's 400 is the largest of the four; *188 is the
+  only *NNN sign to head one. The KI-RO instrument is structural (R469: no
+  commodity monopoly), but its MASS is *188-concentrated (R533).
+
+==============================================================================
+5.  CROSS-SIGN CONTEXT  (question e)
+==============================================================================
+
+Ligature/compound partners of *188 (from the form inventory):
+  *86  : 12 occ  (*86+*188 x8, *86+'*188' x3, *188-*86 x1) --
+         A565 vs A566 are DISTINCT precomposed glyphs (GORILA's
+         quoted vs plain variant) -- kept apart, not merged
+  DU   : 4 occ  (*188-DU x3, *188-DU-SE x1)
+  KU   : 2 occ  (*188+KU, A604)
+  *337 : 2 occ  (*337+*188, A645; Khania roundels)
+  *308 : 1 occ  (*188-*308, HT123+124b header)
+  syllabic hosts: SU-PU2-*188 x1, PA3-*188 x1
+
+Doc-level co-occurrence (pool = 1671 docs with content; B=4000):
+  partner   partner-docs  overlap  expected  p(>=obs)  p(<=obs)  shared docs
+  *301              288        0      4.83    1.0000    0.0042  
+  *304               38        1      0.64    0.4836    0.8768  HTWeWc3020
+  *306               21        0      0.35    1.0000    0.7006  
+  *308               10        2      0.17    0.0112    0.9993  HT123+124b,HT26b
+  *312                9        1      0.15    0.1275    0.9925  HT123+124b
+  *86                23       12      0.39    0.0002    1.0000  HT26b,HT8b,KHWc2058,KHWc2059,KHWc2060...
+  *337                2        2      0.03    0.0007    1.0000  KHWc2056,KHWc2057
+  KI-RO              12        2      0.20    0.0162    0.9993  HT123+124b,HT15
+  KU-RO              34        1      0.57    0.4369    0.8963  HT123+124b
+  SA-RA2             20        0      0.34    1.0000    0.7103  
+
+  R501 placed *188 OUTSIDE the *30x family (inherited shared-syllabary stock,
+  not the LinA count-unit innovation series); the doc-level overlaps above
+  test whether it nevertheless RUNS WITH the *301-stratified signs. *301
+  contact is ZERO over 28 docs (expected 4.8; under-enrichment p(<=0)=0.0042)
+  -- but read the confound: the *301 mass is the one-sign HT Wa nodule
+  archive, where no second sign CAN co-occur, so much of the avoidance is
+  support-structural. The positive contacts that do exist are *308 (2 docs,
+  p=0.0112 -- the HT123+124b column header + HT26b), *312 (1 doc), and the
+  operator pair KI-RO (2 docs, p=0.0162). Ligature-level facts: *188 never
+  ligatures with *301; its sealing-side life is built on *86/*337, two signs
+  absent from the *30x system. r537 context: the bare-*188 TYPE sat in a
+  two-member cluster with MA-KA-RI-TE (a PN anchor) at purity 0.50 --
+  unresolved there, adjudicated here. NET: *188 is INDEPENDENT of the *301
+  pivot system; its family is the *86/*337 sealing-ligature circle plus a thin
+  *308/*312 tablet contact.
+
+==============================================================================
+6.  VERDICT  (question f)
+==============================================================================
+
+Evidence scoreboard (this round's numbers):
+  attestations               : 32 occ / 28 docs (HT 19 occ, KH 12, cult 1)
+  register split             : TABLET 14 occ (10/10 attached numerals
+                               live here) vs SEALING 17 occ (identity
+                               tags, numeral-adjacent 0/17)
+  attached quantities        : n=10 (13, 11, 1, 10, 3/8, 1/2, 7, 1, 2, 1/2)
+  strict entry pool          : n=10, median 4.00, fraction rate 5/10
+  fraction vs count floor    : perm p=0.0010 (strict), 0.0002 (doc-level)
+  KI-RO mass share           : strict 0.879 / doc-level 0.834
+  battery nearest class      : CATEGORY-TAG (margin 0.305, shuffle p=0.053)
+  shuffle-winner shares      : COMMODITY-LOG 23%, COUNT-UNIT 24%, CLASSIFIER 25%, CATEGORY-TAG 27%
+  LOO instrument recovery    : 9/19 (WHAT-column classes mix)
+
+  FOUR-WAY CALL (COMMODITY-LIKE / UNIT-LIKE / TAG-LIKE / SUI-GENERIS), hedged.
+  A single pooled answer is misleading by construction: *188 is
+  REGISTER-SPLIT. (i) Its sealing-side mass (17/32 occurrences; KH+HT
+  roundels, nodules, a sealing) is ligature identity-TAG behaviour -- *86+*188
+  / *337+*188 / *188-DU in the r467 WHAT slot, numeral-adjacent 0/17 times
+  (TAG-LIKE; split-vector call CATEGORY-TAG, the battery's cleanest pole).
+  (ii) Its tablet-side life (14 occurrences) is quantity-COLUMN behaviour: it
+  heads a quantified column (*188-*308 11 + roster, HT123+124b), takes its own
+  quantities (integers 13, 11, 1, 10, 7, 1, 2 on the bare sign and hyphen
+  compounds; fractions 3/8 on *188+KU, 1/2 on *188+KU, 1/2 on *86+'*188'), is
+  CLOSED by a KU-RO (20) and carries its own KI-RO (5[dmg] and HT15's 400) --
+  syntax a pure tag never shows. The split-vector call is COUNT-UNIT, but the
+  LOO panel shows COUNT-UNIT and COMMODITY-LOG are not separable by this
+  instrument, so the defensible tablet-side statement is WHAT-COLUMN OBJECT:
+  an independently booked good/object of unknown referent (the r504 H0 shape
+  -- own column beside other commodities, own total, own deficit).
+  Dependent-rider syntax (commodity *188 numeral, the r504 H5 shape) occurs
+  0/32 times -- H5 unsupported. (iii) Measure-vs-count: the strict entry
+  fraction rate 5/10 CLEARS the count floor (perm p=0.0010), so a strict
+  head-count reading is REJECTED-leaning; but the fraction signal enters
+  through the ligature variants and header-carried lines, while the bare
+  sign's own attachments are integer-only (b+q=2, UNDERPOWERED) --
+  divisible-measure-compatible, not settled. Magnitudes sit in the ordinary
+  entry band (median 4.0, the OLE/VIN/NI mid-band; below GRA/VIR/HIDE, above
+  CYP). The people/head reading has no support (VIR on 2/28 *188 docs;
+  *307-style personnel syntax absent). VERDICT: SPLIT-PROFILE -- TAG-LIKE in
+  the sealing register, COMMODITY-LIKE (WHAT-column object, referent
+  unrecovered) in the tablet register; *188 is SUI-GENERIS only in the sense
+  that, like *301 at larger scale (R487), it is register-conditioned rather
+  than one class. UNIT-LIKE in the dependent sense is the least supported
+  reading.
+
+  THE DEFICIT FACT, restated at dossier scale: 83% (doc-level) of every
+  quantity unit the corpus attributes to *188 sits in KI-RO context -- and ALL
+  of it is two lines (HT15's 400, HT123+124b's damaged 5). That concentration
+  is a property of ONE DOCUMENT (HT15), not of the sign's ordinary behaviour:
+  remove HT15 and *188 is a small quantity-column object (entries 3/8 to 13,
+  one KU-RO 20, KI-RO 5[dmg]). The 'largest arrears object in the corpus' is
+  thus arrears RECORDING being document-shaped (R533: deficit recording
+  follows the document, not the commodity) landing once on a *188 account of
+  unusual size. What *188 denotes remains UNRECOVERED; nothing here is a
+  reading.
+
+Future discriminators (concrete, falsifiable):
+  1. a FRACTION directly ATTACHED to the BARE sign -> would settle
+     the divisibility question on the sign itself (currently every
+     attached fraction rides a +KU / *86 ligature variant and the
+     line-level fractions are header-carried; bare b+q=2 is
+     integer-only) -> the r504 *308-class divisible-measure reading;
+  2. a *188 line under a SA-RA2 header or inside a VIR muster ->
+     would break the current operator profile (only KI-RO/KU-RO);
+  3. any *86+*188 / *337+*188 ROUNDEL acquiring a numeral -> would
+     collapse the register split (tag vs column) this verdict rests on;
+  4. a second '*188 . KI-RO <large>' document -> would make the
+     deficit linkage a property of the SIGN, not of HT15;
+  5. *188 co-occurring with *301 on one document (currently 0 docs)
+     -> would tie it into the pivot system r501 keeps it out of.
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+  DOSSIER: *188 = 32 token-occurrences on 28 documents (HT 19 occ on 15 docs
+  incl. 10 tablets; Khania 12 occ, all Wc roundels; 1 cult-vessel word PSIZa1
+  *188-DU-SE). The two streams agree exactly: AB188 = U+10653 plus four
+  precomposed ligature codepoints (A565/A566/A604/A645); 9 bare tokens, 15 '+'
+  ligature tokens, 8 other compounds. MAGNITUDE: attached quantities n=10 (13,
+  11, 1, 10, 3/8, 1/2, 7, 1, 2, 1/2), all on tablets, entry-scale (strict
+  entry median 4.0: the OLE/VIN/NI mid-band); fraction rate 5/10 strict
+  (doc-level 8/14) CLEARS the count floor (perm p=0.0010), the fraction signal
+  entering via ligature variants and header-carried lines (the bare sign's own
+  attachments are integer-only, b+q=2); KI-RO holds 83% of doc-level *188
+  mass, all of it HT15 400 + HT123+124b 5[dmg]; r533's five published cells
+  reproduce EXACTLY. BATTERY: pooled nearest class CATEGORY-TAG (margin 0.305,
+  label-shuffle p=0.053; no dominant attractor, winner shares near-uniform,
+  max CATEGORY-TAG 27%; LOO 9/19, WHAT-column classes mix) -- register-split
+  calls: TABLET COUNT-UNIT / SEALING CATEGORY-TAG. VERDICT: SPLIT-PROFILE --
+  TAG-LIKE in the sealing register (numeral-adjacent 0/17), COMMODITY-LIKE
+  WHAT-column object (own column, own KU-RO, own KI-RO; referent unrecovered)
+  in the tablet register; dependent-rider UNIT reading unsupported (rider
+  syntax 0/32); the deficit concentration is one document's (HT15) doing, not
+  the sign's ordinary economy. All claims class-level; small-N hedged;
+  FIREWALL intact.
+
+==============================================================================
+END OF R551 RESULTS
+==============================================================================
