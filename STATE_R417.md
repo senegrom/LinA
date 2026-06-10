@@ -1099,9 +1099,92 @@ guards (the R464 numeral rule; the Zakros support-tag rule). Affiliation
 untouched throughout ([0.05-0.30], R491) — every result above is descriptive
 and firewalled.
 
+## 22. r542-r547 wave (complete) — regime map completed + two methodological keystones
+
+Six rounds (git rounds 567-572) completing the regime picture and auditing
+its evidential base.
+
+- **r547 (damage survivorship audit) — KEYSTONE; cite when defending the
+  headlines.** First corpus-wide per-document damage score (validated against
+  the glyph layer ρ=+0.755, surviving length ρ=-0.858, and r527's strata
+  15/15). The folk assumption is now measured and TRUE: HT tablets are better
+  preserved (mean S 0.493, 19.8% intact) than non-HT (0.744, 9.3%; Khania
+  worst at 1.9%). The four verdicts: (1) **operator absence outside HT is
+  DAMAGE-ROBUST** — damage-band-matched resampling predicts ~32 non-HT
+  operator documents vs 2 observed (P < 1/2000; Poisson-binomial 1.5e-14);
+  the chancery reframe is not a preservation artifact. (2) **KU-RO closure is
+  PARTLY-DAMAGE-SHAPED, ONE-SIDED: the true rate is bounded [61.5%, 80%]** —
+  damaged blocks show the entry-loss signature (4/4 positive residuals), so
+  damage can only have DEFLATED the rate. This upgrades the fragile R489
+  [41-81%] framing with a known direction of bias. (3) The entry template is
+  damage-robust (C ≥ 0.976 in every band). (4) The coverage scorecard is
+  damage-robust (READ never shrinks). Silent-exclusion census: 2.9% of
+  records nothing readable, 13.8% no clean token, 18.4% true fragments,
+  26.0% of content tokens damage-marked.
+- **r543 (minor-site regime matrix):** verdict **3 regimes + satellites, not
+  4** — and a sharper reading: ARKH patterns cleanly ZA-ward (d=0.084), so
+  the Zakros "third regime" reads as the **ISLAND DEFAULT** (shared format,
+  no chancery, no instrument bench), making **HT and KH the two MARKED
+  regimes**. PH is the strongest fourth-configuration candidate (7/7
+  features testable; doubling-fractions habit; one early KU-RO); MA is
+  far-from-all (hide-led 2446 units, zero fractions) at n=6. The ZA support
+  mistag is UNIQUE corpus-wide (full ID-series audit found no second buried
+  archive). **Zero of 102 scribe labels span sites** — with the structural
+  limit that site-scoped hand numbering cannot detect itinerants. The entry
+  template is ≥0.95 at all 8 computable sites (pan-Cretan again).
+- **r542 (pinacology):** tablets are **PLANNED** — cramping rejected in every
+  variant (density slope carried by short *closing* lines; the last line is
+  the document minimum on 62% of tablets, -1.38 signs, p=0.00025; no entry
+  doubling-up). KU-RO sits at normalized position 0.759 (44% final-line, 70%
+  last-two). Versos are *less* dense than rectos (p=0.001) — sparser
+  continuation faces, not overflow. U+1076B validated as a true lacuna
+  siglum.
+- **r544 (A-DU dossier):** the complete reference dossier — exactly 10
+  occurrences / 10 documents / 3 sites, ALL line-initial, never directly
+  pre-numeral (0/10); no A-DU₂ exists. Class adjudication is INDETERMINATE
+  at significance (PN-attractor confound stated; operator-vs-toponym
+  unresolvable at p≈0.5); the HT and KH usage profiles are INDISTINGUISHABLE
+  (same-lexeme not rejectable; n_nonHT=3). Hedged ranking: TOPONYM-LIKE >
+  OPERATOR-LIKE > PN-LIKE; concrete future discriminators listed in-file.
+  Do not harden A-DU either way.
+- **r545 (onomastic bigram geography):** only HT (186 name types) vs ZA (37)
+  is testable. A small, coherent **regional naming TEXTURE is certified** —
+  ZA names run longer (p=0.002), unigram/bigram JSD survive length control
+  (p=0.031/0.015), ZA is E-final-heavy (45.9% vs 16.7%, p=0.005) — but at
+  common size the cross-site JSD sits within both sites' split-half bands: a
+  texture, NOT a different naming system. Revises R461 at the compositional
+  grain. Stated ambiguity: a ZA-local name-extension convention is
+  observationally equivalent to a naming-culture difference; the certified
+  fact is written name-FORM texture.
+- **r546 (ligature productivity):** the two-layer answer — a **shared
+  adjunct PALETTE** (sign-layer overlap exactly at null; 25 cross-base
+  cross-site reuses) **locally RECOMBINED** (cross-site combination overlap
+  13 vs 22.6 expected, p=0.0002; satellites are NARROWER site-typical
+  slices, not prolific coiners; MA hapax-heavy). Two self-corrections: the
+  r534 VIN ZA-vs-HT cell alone is underpowered (P0=0.30) — the disjointness
+  rests on the aggregate test; and GRA+PA is a four-site LEDGER combination
+  (corrects r511's "libation" framing).
+
+Net: the regime map is now complete and labeled (HT + KH marked regimes; ZA
+= island default with ARKH; PH the early/fourth-config candidate; MA the
+unplaced hide-specialist), the documents were PLANNED artifacts, the naming
+and ligature layers show small certified site-texture on shared pan-Cretan
+stock — and the two evidential keystones hold: the chancery reframe survives
+damage-matching, and the KU-RO closure headline now carries a one-sided
+bound. Affiliation untouched throughout.
+
 ---
 
-*Authoritative as of git round R565 (commit chain through f0aaaf9; supersedes
+*Authoritative as of git round R572 (commit chain through 04fe3b9; supersedes
+the R565/R525/R519/R511/R502/R494/R490/R487/R484/R480/R475/R452/R417 chain
+references below). The r526-r541 waves (§§20-21) establish the pan-Cretan-
+vs-site-local partition; the r542-r547 wave (§22) completes the regime map
+(ZA = island default; HT/KH marked), bounds KU-RO closure at [61.5%, 80%]
+(damage one-sided), and confirms the chancery reframe damage-robust.
+Descriptive findings are robust (with R489 confidence bounds); the
+affiliation inference is a ~16%-posterior (range) hypothesis.
+
+(prior footer:) Authoritative as of git round R565 (commit chain through f0aaaf9; supersedes
 the R525/R519/R511/R502/R494/R490/R487/R484/R480/R475/R452/R417 chain
 references below). The R491 audit re-bounds the affiliation posterior to a
 prior-dominated [0.05-0.30] range; the R503-R519 propose-and-test batches
