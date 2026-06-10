@@ -1,0 +1,562 @@
+==============================================================================
+R544 -- THE A-DU DOSSIER
+        (the corpus's only cross-site operator candidate, adjudicated:
+         OPERATOR-LIKE / TOPONYM-LIKE / PN-LIKE / SPLIT-PROFILE)
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed=544; label-shuffle budget B=4000 (>=2000); exact enumeration used
+where the permutation space is smaller than B (stated per test).
+
+  WHAT IS NEW. (i) The COMPLETE attestation dossier of A-DU and its unit-level
+  family (every occurrence with document, site, support, slot, neighbours,
+  numeral adjacency, full context) -- prior rounds printed extracts only; (ii)
+  a three-way nearest-CLASS slot battery (certified operators vs R466 secure
+  toponyms vs R490/r537 PN-slot anchors) with a label-shuffle permutation
+  confidence; (iii) the first CROSS-SITE same-lexeme test (HT profile vs KH/TY
+  profile, exact site-label permutation + within-HT split-half calibration);
+  (iv) the A-DU document-type signature with every A-DU document structurally
+  annotated and genre-classified (leave-A-DU-out).
+
+  DISCIPLINE. R464 numeral guard (R490.is_numeral; *NNN ids and subscript
+  digits are never numerals). R523 caution: A- is the corpus's most frequent
+  word ONSET and NOT a productive morpheme, so A-DU-X spellings are family
+  CANDIDATES, not established morphology. Zakros ID-series gate (R529/R534)
+  applied wherever support matters. FIREWALL: class-level slot-behaviour
+  claims only; no reading, no phonetic value, no affiliation claim. A-DU's
+  total N = 10 occurrences on 10 documents -- every verdict below is small-N
+  hedged and UNDERPOWERED is allowed to stand.
+
+==============================================================================
+1.  THE A-DU FAMILY CENSUS  (unit-level; research question a)
+==============================================================================
+
+Matcher: a word belongs to the family iff its sign-unit sequence
+contains the adjacent pair A+DU (so WA-DU-NI-MI, QE-TI-RA-DU,
+A-PU2-NA-DU, DA-DU-* etc. are excluded -- their 'A-DU' is a string
+coincidence across unit boundaries, not the unit pair).
+
+  EXACT  : A-DU  x10  on HT133, HT85a, HT86a, HT88, HT92, HT95b, HT99a, KH11, KH23, TY3a
+  PREFIX forms (A-DU-...):
+    A-DU-KU-MI-NA    x1  ZA10a  [Zakr/Tablet]
+    A-DU-NI-TA-NA    x1  ARKH5  [Arkh/Tablet]
+    A-DU-RE          x1  KH4  [Khan/Tablet]
+    A-DU-ZA          x1  PK1  [Pala/Tablet]
+  INTERNAL forms (...A-DU...):
+    A-TI-KA-A-DU-KO-MI   x2  ZAWc2  [Zakr]
+    KO-A-DU-WA           x1  TY3a  [Tyli]
+
+  SUBSCRIPT-VARIANT CHECK (R538): tokens containing unit DU2: NONE
+  A-DU2 forms: NONE
+  => A-DU has NO subscript variant anywhere in the corpus (unlike SA-RA vs
+  SA-RA2): the bare digraph is orthographically uniform, so no homograph needs
+  splitting on spelling grounds. (r538's contrastive-leaning subscript finding
+  has no purchase on A-DU.)
+
+  Unit-boundary NEAR-MISSES excluded by the matcher (transparency):
+    *21F-JA-DU             x1   (no unit pair A+DU)
+    A-PA-DU-PA             x1   (no unit pair A+DU)
+    A-PU2-NA-DU            x1   (no unit pair A+DU)
+    DA-DU-*301             x1   (no unit pair A+DU)
+    DA-DU-MA-TA            x1   (no unit pair A+DU)
+    DA-DU-MI-NE            x1   (no unit pair A+DU)
+    JA-DU-RA-TI            x1   (no unit pair A+DU)
+    KA-DU-MA-NE            x1   (no unit pair A+DU)
+    PA-TA-DA-DU-PU2-RE     x1   (no unit pair A+DU)
+    QE-TI-RA-DU            x1   (no unit pair A+DU)
+    WA-DU-NI-MI            x2   (no unit pair A+DU)
+    WI-NA-DU               x1   (no unit pair A+DU)
+
+  R523 CAUTION restated: with A- the most frequent onset (12.3 pct of
+  name-pool types), four A-DU-X hapaxes at four different sites are compatible
+  with coincidental onset+stem combinations; they are DERIVATIVE CANDIDATES
+  (R506's toponym-morphology reading), not proven derivatives. They are
+  profiled separately and never pooled into A-DU's own statistics.
+
+==============================================================================
+2.  THE COMPLETE ATTESTATION DOSSIER  (reference; question a)
+==============================================================================
+
+2a. EXACT A-DU -- all 10 occurrences
+------------------------------------------------------------------------------
+  HT133     Haghia Triada  support=Tablet
+            line 1/1  STANDALONE  LINE-INIT   left=^  right=TE(OTH)
+            right-is-numeral=N  numeral-later-in-line=Y  line-has-commodity=Y
+            LINE: A-DU TE GRA+DA 55
+            doc word-classes (excl A-DU): {'SELF': 1, 'OTH': 1, 'COM': 1, 'NUM': 1}
+            co-resident operators=none  PN-heads-below=0 
+            R476 genre=LEDGER  (A-DU masked: LEDGER)
+
+  HT85a     Haghia Triada  support=Tablet
+            line 1/9  DOC-INITIAL LINE-INIT   left=^  right=*307+*387(COM)
+            right-is-numeral=N  numeral-later-in-line=N  line-has-commodity=Y
+            LINE: A-DU *307+*387 VIR+[?]
+            doc word-classes (excl A-DU): {'NUM': 8, 'COM': 4, 'PN': 3, 'OTH': 2, 'SELF': 1, 'OP': 1}
+            co-resident operators=['KU-RO']  PN-heads-below=5 ['DA-RE', 'DA-RI-DA', 'KU-ZU-NI', 'PA3-NI', 'TE-KE']
+            R476 genre=NAMED_ALLOC  (A-DU masked: NAMED_ALLOC)
+
+  HT86a     Haghia Triada  support=Tablet
+            line 6/8  DOC-MEDIAL  LINE-INIT   left=^  right=$(EDGE)
+            right-is-numeral=N  numeral-later-in-line=N  line-has-commodity=N
+            LINE: A-DU
+            doc word-classes (excl A-DU): {'PN': 6, 'NUM': 6, 'COM': 3, 'SELF': 1}
+            co-resident operators=none  PN-heads-below=2 ['DA-ME', 'MI-NU-TE']
+            R476 genre=NAMED_ALLOC  (A-DU masked: NAMED_ALLOC)
+
+  HT88      Haghia Triada  support=Tablet
+            line 1/11  DOC-INITIAL LINE-INIT   left=^  right=VIR+KA(COM)
+            right-is-numeral=N  numeral-later-in-line=Y  line-has-commodity=Y
+            LINE: A-DU VIR+KA 20
+            doc word-classes (excl A-DU): {'NUM': 10, 'PN': 8, 'COM': 2, 'OP': 2, 'SELF': 1}
+            co-resident operators=['KI-RO', 'KU-RO']  PN-heads-below=7 ['DA-TA-RE', 'KA-JU', 'KU-PA3-NU', 'KU-PA3-PA3', 'PA-JA-RE', 'RE-ZA', 'SA-MA-RO']
+            R476 genre=MIXED  (A-DU masked: MIXED)
+
+  HT92      Haghia Triada  support=Tablet
+            line 2/3  DOC-MEDIAL  LINE-INIT   left=^  right=GRA(COM)
+            right-is-numeral=N  numeral-later-in-line=Y  line-has-commodity=Y
+            LINE: A-DU GRA 680
+            doc word-classes (excl A-DU): {'COM': 2, 'NUM': 2, 'OTH': 1, 'SELF': 1}
+            co-resident operators=none  PN-heads-below=0 
+            R476 genre=LEDGER  (A-DU masked: LEDGER)
+
+  HT95b     Haghia Triada  support=Tablet
+            line 1/7  DOC-INITIAL LINE-INIT   left=^  right=$(EDGE)
+            right-is-numeral=N  numeral-later-in-line=N  line-has-commodity=N
+            LINE: A-DU
+            doc word-classes (excl A-DU): {'NUM': 6, 'PN': 5, 'SELF': 1, 'COM': 1}
+            co-resident operators=none  PN-heads-below=6 ['DA-ME', 'DI-DE-RU', 'KU-NI-SU', 'MI-NU-TE', 'QE-RA2-U', 'SA-RU']
+            R476 genre=LEDGER  (A-DU masked: LEDGER)
+
+  HT99a     Haghia Triada  support=Tablet
+            line 1/5  DOC-INITIAL LINE-INIT   left=^  right=$(EDGE)
+            right-is-numeral=N  numeral-later-in-line=N  line-has-commodity=N
+            LINE: A-DU
+            doc word-classes (excl A-DU): {'COM': 4, 'NUM': 4, 'SELF': 1, 'OP': 1}
+            co-resident operators=['SA-RA2']  PN-heads-below=0 
+            R476 genre=LEDGER  (A-DU masked: LEDGER)
+
+  KH11      Khania         support=Tablet
+            line 1/13  DOC-INITIAL LINE-INIT   left=^  right=ZA(OTH)
+            right-is-numeral=N  numeral-later-in-line=Y  line-has-commodity=Y
+            LINE: A-DU ZA CYP ¹⁄₁₆
+            doc word-classes (excl A-DU): {'NUM': 13, 'COM': 12, 'OTH': 4, 'SELF': 1}
+            co-resident operators=none  PN-heads-below=0 
+            R476 genre=LEDGER  (A-DU masked: LEDGER)
+
+  KH23      Khania         support=Tablet
+            line 1/2  DOC-INITIAL LINE-INIT   left=^  right=$(EDGE)
+            right-is-numeral=N  numeral-later-in-line=N  line-has-commodity=N
+            LINE: A-DU
+            doc word-classes (excl A-DU): {'SELF': 1, 'COM': 1}
+            co-resident operators=none  PN-heads-below=0 
+            R476 genre=UNCLASSIFIABLE  (A-DU masked: UNCLASSIFIABLE)
+
+  TY3a      Tylissos       support=Tablet
+            line 7/17  DOC-MEDIAL  LINE-INIT   left=^  right=OLE+KI(COM)
+            right-is-numeral=N  numeral-later-in-line=Y  line-has-commodity=Y
+            LINE: A-DU OLE+KI 51
+            doc word-classes (excl A-DU): {'NUM': 21, 'COM': 14, 'OTH': 3, 'PN': 3, 'SELF': 1}
+            co-resident operators=none  PN-heads-below=2 ['A-DA', 'KO-A-DU-WA']
+            R476 genre=NAMED_ALLOC  (A-DU masked: NAMED_ALLOC)
+
+2b. FAMILY FORMS -- every occurrence (each a hapax; profiled apart)
+------------------------------------------------------------------------------
+  A-DU-KU-MI-NA        ZA10a    Zakros        support=Stone vessel [ZA-gate corrected -> Tablet]
+            line 6/8  DOC-MEDIAL  LINE-INIT   right=1(NUM)  numeral-later=Y
+            LINE: A-DU-KU-MI-NA 1
+            R476 genre=LEDGER
+  A-DU-NI-TA-NA        ARKH5    Arkhalkhori   support=Tablet
+            line 1/5  DOC-INITIAL LINE-INIT   right=41(NUM)  numeral-later=Y
+            LINE: A-DU-NI-TA-NA 41
+            R476 genre=NAMED_ALLOC
+  A-DU-RE              KH4      Khania        support=Tablet
+            line 1/3  DOC-INITIAL LINE-INIT   right=$(EDGE)  numeral-later=N
+            LINE: A-DU-RE
+            R476 genre=LEDGER
+  A-DU-ZA              PK1      Palaikastro   support=Tablet
+            line 3/13  DOC-MEDIAL  LINE-INIT   right=1(NUM)  numeral-later=Y
+            LINE: A-DU-ZA 1
+            R476 genre=LEDGER
+  A-TI-KA-A-DU-KO-MI   ZAWc2    Zakros        support=Roundel
+            line 1/2  DOC-INITIAL LINE-INIT   right=$(EDGE)  numeral-later=N
+            LINE: A-TI-KA-A-DU-KO-MI
+            R476 genre=SEAL_WHO
+  A-TI-KA-A-DU-KO-MI   ZAWc2    Zakros        support=Roundel
+            line 2/2  DOC-FINAL   LINE-INIT   right=$(EDGE)  numeral-later=N
+            LINE: A-TI-KA-A-DU-KO-MI
+            R476 genre=SEAL_WHO
+  KO-A-DU-WA           TY3a     Tylissos      support=Tablet
+            line 14/17  DOC-MEDIAL  LINE-INIT   right=OLE(COM)  numeral-later=Y
+            LINE: KO-A-DU-WA OLE 7 ¹⁄₅
+            R476 genre=NAMED_ALLOC
+
+  NOTE the internal form KO-A-DU-WA sits on TY3a -- the SAME tablet as a bare
+  A-DU occurrence; and the prefix candidates head quantified entries at four
+  DIFFERENT non-HT sites (KH/PK/ZA/ARKH; ZA10a is a TABLET under the corrected
+  Zakros gate). This is the R506 toponym-morphology pattern, restated with the
+  R523 hedge.
+
+==============================================================================
+3.  SLOT-BEHAVIOUR BATTERY  (question b): A-DU vs the three classes
+==============================================================================
+
+  Feature space (r537-style, geography EXCLUDED from the primary battery so
+  the verdict is a SLOT verdict, not a re-statement of the multi-site fact):
+  13 positional scalars (z-scored), next-/prev-token class PPMI (9 ctx
+  classes), R476 genre PPMI (13, leave-one-type-out), support-class PPMI (7,
+  Zakros-gated); blocks L2-normalised and weighted 1.25/1.0/1.0/1.0/0.75;
+  cosine similarity. Anchor classes: OPERATOR = KU-RO, KI-RO, SA-RA2,
+  PO-TO-KU-RO (n=4); TOPONYM = PA-I-TO, U-MI-NA-SI, SU-KI-RI-TA (n=3, R466
+  anchor set; SU-KI-RI-TA occ=1 SMALL-N); PN-SLOT = 105 R490
+  personal-name-slot types with occ>=2 (the r537 WHO anchors).
+
+3a. Raw scalar profile (A-DU vs class means)
+------------------------------------------------------------------------------
+feature                       A-DU  OPERATOR   TOPONYM   PN-SLOT
+line-initial                 1.000     0.969     0.667     0.904
+line-final                   0.000     0.000     0.333     0.053
+sole-on-line                 0.400     0.104     0.333     0.262
+doc-initial(header)          0.700     0.099     0.667     0.340
+doc-final                    0.000     0.406     0.167     0.162
+right-is-numeral             0.000     0.599     0.333     0.443
+numeral-later-in-line        0.500     0.830     0.333     0.588
+right-is-commodity           0.400     0.281     0.000     0.167
+line-has-commodity           0.600     0.297     0.000     0.192
+doc-has-other-operator       0.300     0.419     0.333     0.228
+single-line-doc              0.100     0.019     0.333     0.137
+mean-line-len/8              0.300     0.293     0.250     0.262
+mean-doc-lines/12            0.633     0.739     0.639     0.586
+
+    (occ: A-DU=10; KU-RO=37 KI-RO=16 SA-RA2=20 PO-TO-KU-RO=2;
+     PA-I-TO=2 U-MI-NA-SI=2 SU-KI-RI-TA=1; PN-slot median occ=2)
+
+3b. Nearest-class adjudication (primary, geography-free)
+------------------------------------------------------------------------------
+  class      centroid-cos   mean-pairwise-cos   perm null mu+-sd      z      p(sim>=obs)
+  OPERATOR        0.4345            0.3192       0.4678+-0.1290    -0.26     0.5969
+  TOPONYM         0.3491            0.2165       0.4429+-0.1409    -0.67     0.7181
+  PN-SLOT         0.5760            0.3252       0.5716+-0.0081     0.54     0.3027
+
+  NEAREST CLASS: PN-SLOT   margin over runner-up = 0.1415
+  label-shuffle p (winner margin >= observed, B=4000) = 0.1902
+  shuffle winner distribution: {'PN-SLOT': 2437, 'OPERATOR': 849, 'TOPONYM': 714}
+
+  Operator-vs-toponym EXACT head-to-head (PN excluded; all C(7,3)=35
+  relabelings of the 7 anchors; resolution floor 1/35=0.029):
+    centroid stat  sim(OP)-sim(TOPO) = +0.0854   p(OP-leaning) = 0.486  p(TOPO-leaning) = 0.543
+    pairwise stat                    = +0.1027   p(OP-leaning) = 0.314  p(TOPO-leaning) = 0.714
+
+  A-DU's nearest individual anchors (cosine):
+     0.820  QA-NU-MA       [PN-SLOT]
+     0.750  KA-NA          [PN-SLOT]
+     0.735  KI-RI-TA2      [PN-SLOT]
+     0.732  PA-SE          [PN-SLOT]
+     0.729  SA-RO          [PN-SLOT]
+     0.713  JE-DI          [PN-SLOT]
+     0.709  DU-RE-ZA-SE    [PN-SLOT]
+     0.657  KI-RE-TA2      [PN-SLOT]
+     0.633  SA-RA2         [OPERATOR]
+     0.631  I-KA           [PN-SLOT]
+     0.617  KA-RU          [PN-SLOT]
+     0.605  KU-PA          [PN-SLOT]
+
+  READ THE BATTERY RIGHT (two instrument caveats). (i) The PN-SLOT centroid is
+  the population attractor: under label shuffles its similarity to A-DU barely
+  moves (null sd 0.008, vs 0.13-0.14 for the two small classes), and a
+  shuffled pool returns PN-SLOT as 'winner' 61 pct of the time -- a nominal PN
+  verdict therefore carries little information unless its margin clears the
+  shuffle null, which is tested above. (ii) The R466 toponym anchors are the
+  corpus's ROW-USE toponyms: PA-I-TO takes a numeral as a list entry ('PA-I-TO
+  6'), U-MI-NA-SI sits line-MEDIAL after a name/operator, SU-KI-RI-TA is a
+  lone nodule tag. The battery's TOPONYM class therefore measures
+  place-as-ACCOUNTING-UNIT. A-DU failing to match it does NOT refute R506's
+  place-as-HEADING reading -- the corpus contains no second head-slot toponym
+  that could anchor that profile, which is exactly why A-DU's class is hard.
+
+3c. Instrument honesty panel (leave-one-out on the known anchors)
+------------------------------------------------------------------------------
+  anchor         true      -> predicted   (cos to OP / TOPO / PN centroids)
+  KU-RO          OPERATOR  -> OPERATOR  OK   (0.724 / 0.483 / 0.665)
+  KI-RO          OPERATOR  -> PN-SLOT   MISS  (0.326 / 0.211 / 0.355)
+  SA-RA2         OPERATOR  -> PN-SLOT   MISS  (0.355 / 0.231 / 0.545)
+  PO-TO-KU-RO    OPERATOR  -> PN-SLOT   MISS  (0.653 / 0.536 / 0.739)
+  PA-I-TO        TOPONYM   -> OPERATOR  MISS  (0.755 / 0.044 / 0.715)
+  U-MI-NA-SI     TOPONYM   -> PN-SLOT   MISS  (0.175 / 0.149 / 0.294)
+  SU-KI-RI-TA    TOPONYM   -> PN-SLOT   MISS  (-0.005 / 0.125 / 0.447)
+  I-RA2          PN-SLOT   -> TOPONYM   MISS  (-0.005 / 0.635 / 0.433)
+  KU-PA3-NU      PN-SLOT   -> OPERATOR  MISS  (0.618 / 0.456 / 0.575)
+  DA-RE          PN-SLOT   -> OPERATOR  MISS  (0.636 / 0.374 / 0.621)
+  DI-NA-U        PN-SLOT   -> PN-SLOT   OK   (0.480 / 0.298 / 0.544)
+  KA-PA          PN-SLOT   -> PN-SLOT   OK   (0.449 / 0.521 / 0.553)
+  LOO recovery: 3/12
+  (r537 found OPERATOR and TOPONYM recovery ~0 under k-NN majority votes
+  because PN anchors swamp the vote; the centroid engine here gives each class
+  one voice, so the panel above is the honest calibration of THIS instrument
+  on its own anchors.)
+
+3d. Sensitivities
+------------------------------------------------------------------------------
+  + geography features (site-spread, HT-doc-share) ADDED:
+      OPERATOR=0.4901  TOPONYM=0.3273  PN-SLOT=0.5825  -> nearest=PN-SLOT  (margin 0.0924)
+  TOPONYM centroid without the occ=1 SU-KI-RI-TA:
+      OPERATOR=0.4345  TOPONYM=0.2648  PN-SLOT=0.5760
+  PN-SLOT restricted to tablet-majority (ledger) PNs (n=89):
+      OPERATOR=0.4345  TOPONYM=0.3491  PN-SLOT=0.5657
+
+==============================================================================
+4.  CROSS-SITE SAME-LEXEME TEST  (question c)
+==============================================================================
+
+  Question: is A-DU's HT usage profile (n=7 occ) the SAME as its non-HT
+  profile (n=3 occ: KH11, KH23, TY3a)? Same profile = one lexeme behaving
+  identically across archives (pan-Cretan function word or shared referent);
+  different profiles = possibly two lexemes (polysemy / homography).
+
+4a. Side-by-side occurrence profiles
+------------------------------------------------------------------------------
+  feature                   HT(n=7)  KH(n=2)  TY(n=1)
+  line-init                    1.00     1.00     1.00
+  doc-init                     0.71     1.00     0.00
+  right-num                    0.00     0.00     0.00
+  right-com                    0.43     0.00     1.00
+  A-DU-bare(line-final)        0.43     0.50     0.00
+  num-later                    0.43     0.50     1.00
+  line-has-com                 0.57     0.50     1.00
+  line-len                     2.29     2.50     3.00
+  doc-lines                    6.29     7.50    17.00
+  PN-roster-below(>=2)         0.57     0.00     1.00
+  doc-has-KU-RO                0.29     0.00     0.00
+  (constant features dropped from the distance: line-init=1, right-num=0)
+
+4b. Pooled-profile distance vs site-label permutation
+------------------------------------------------------------------------------
+  distance(HT mean, non-HT mean) over z-scored features = 1.3441
+  EXACT permutation (all C(10,3)=120 relabelings): p = 0.8417   [resolution floor 0.0083]
+  protocol shuffle run (B=4000): p = 0.8508   (agrees with exact)
+  HT-vs-KH only (TY3a dropped; C(9,2)=36): d = 1.6779  p = 0.7500   [floor 0.0278]
+  within-HT split-half calibration (3-vs-4, 35 splits):
+    split-half distances: min=0.932  median=2.236  max=4.044
+    share of within-HT splits >= observed cross-site d: 0.857
+
+  CROSS-SITE VERDICT: INDISTINGUISHABLE (cannot reject same-lexeme/same-usage)
+  With 3 non-HT occurrences the exact permutation has a resolution floor of
+  0.008 and genuinely modest power -- UNDERPOWERED stands as the headline
+  qualifier; the point estimate above says the non-HT A-DU occurrences sit
+  inside the spread of HT's own internal splits.
+
+  Qualitative anchor: the non-HT lines re-use the HT construction --
+    KH11   Khania    | A-DU ZA CYP ¹⁄₁₆
+    KH23   Khania    | A-DU
+    TY3a   Tylissos  | A-DU OLE+KI 51
+    vs HT e.g.        | A-DU GRA 680
+    (A-DU + commodity + quantity, or bare A-DU heading a list --
+     the same two templates attested at HT.)
+
+==============================================================================
+5.  DOCUMENT-TYPE SIGNATURE  (question d): every A-DU document
+==============================================================================
+
+  HT133  [Haghia Triada / Tablet]  genre=LEDGER (A-DU-masked: LEDGER)
+    L0  A-DU TE GRA+DA 55                              head=OTH  nums=55           <-- A-DU
+
+  HT85a  [Haghia Triada / Tablet]  genre=NAMED_ALLOC (A-DU-masked: NAMED_ALLOC)
+    L0  A-DU *307+*387 VIR+[?]                         head=OTH  nums=             <-- A-DU
+    L1  DA-RI-DA 12                                    head=PN   nums=12           
+    L2  PA₃-NI 12                                      head=COM  nums=12           
+    L3  U-*325-ZA 6                                    head=OTH  nums=6            
+    L4  DA-SI-*118 24                                  head=OTH  nums=24           
+    L5  KU-ZU-NI 5                                     head=COM  nums=5            
+    L6  TE-KE 3                                        head=PN   nums=3            
+    L7  DA-RE 4                                        head=PN   nums=4            
+    L8  KU-RO 66                                       head=OP   nums=66           
+      * PN-roster below A-DU: 5 heads ['DA-RE', 'DA-RI-DA', 'KU-ZU-NI', 'PA3-NI', 'TE-KE']
+      * operators on doc: ['KU-RO']
+
+  HT86a  [Haghia Triada / Tablet]  genre=NAMED_ALLOC (A-DU-masked: NAMED_ALLOC)
+    L0  A-KA-RU                                        head=PN   nums=             
+    L1  KU-NI-SU GRA+K+L 20                            head=COM  nums=20           
+    L2  SA-RU 20                                       head=PN   nums=20           
+    L3  DI-DE-RU 20                                    head=PN   nums=20           
+    L4  QA-RA₂-WA 10                                   head=PN   nums=10           
+    L5  A-DU                                           head=OTH  nums=             <-- A-DU
+    L6  DA-ME GRA+B 20                                 head=PN   nums=20           
+    L7  MI-NU-TE 20                                    head=PN   nums=20           
+      * PN-roster below A-DU: 2 heads ['DA-ME', 'MI-NU-TE']
+
+  HT88  [Haghia Triada / Tablet]  genre=MIXED (A-DU-masked: MIXED)
+    L0  A-DU VIR+KA 20                                 head=OTH  nums=20           <-- A-DU
+    L1  RE-ZA 6                                        head=PN   nums=6            
+    L2  NI KI-KI-NA 7                                  head=COM  nums=7            
+    L3  KI-RO                                          head=OP   nums=             
+    L4  KU-PA₃-PA₃ 1                                   head=PN   nums=1            
+    L5  KA-JU 1                                        head=PN   nums=1            
+    L6  KU-PA₃-NU 1                                    head=PN   nums=1            
+    L7  PA-JA-RE 1                                     head=PN   nums=1            
+    L8  SA-MA-RO 1                                     head=PN   nums=1            
+    L9  DA-TA-RE 1                                     head=PN   nums=1            
+    L10 KU-RO 6                                        head=OP   nums=6            
+      * PN-roster below A-DU: 7 heads ['DA-TA-RE', 'KA-JU', 'KU-PA3-NU', 'KU-PA3-PA3', 'PA-JA-RE', 'RE-ZA', 'SA-MA-RO']
+      * operators on doc: ['KI-RO', 'KU-RO']
+      * R533 NEAR case: A-DU VIR+KA 20 = 13 delivered + 6 owed (+1) -- the one quota-header flow document
+
+  HT92  [Haghia Triada / Tablet]  genre=LEDGER (A-DU-masked: LEDGER)
+    L0  TE                                             head=OTH  nums=             
+    L1  A-DU GRA 680                                   head=OTH  nums=680          <-- A-DU
+    L2  *304 12                                        head=COM  nums=12           
+
+  HT95b  [Haghia Triada / Tablet]  genre=LEDGER (A-DU-masked: LEDGER)
+    L0  A-DU                                           head=OTH  nums=             <-- A-DU
+    L1  SA-RU 10                                       head=PN   nums=10           
+    L2  DA-ME 10                                       head=PN   nums=10           
+    L3  MI-NU-TE 10                                    head=PN   nums=10           
+    L4  KU-NI-SU 10                                    head=COM  nums=10           
+    L5  DI-DE-RU 10                                    head=PN   nums=10           
+    L6  QE-RA₂-U 10                                    head=PN   nums=10           
+      * PN-roster below A-DU: 6 heads ['DA-ME', 'DI-DE-RU', 'KU-NI-SU', 'MI-NU-TE', 'QE-RA2-U', 'SA-RU']
+
+  HT99a  [Haghia Triada / Tablet]  genre=LEDGER (A-DU-masked: LEDGER)
+    L0  A-DU                                           head=OTH  nums=             <-- A-DU
+    L1  SA-RA₂ CYP 4                                   head=OP   nums=4            
+    L2  NI 4                                           head=COM  nums=4            
+    L3  VIN 1 ≈ ¹⁄₆                                    head=COM  nums=1,≈ ¹⁄₆      
+    L4  GRA+QE                                         head=COM  nums=             
+      * operators on doc: ['SA-RA2']
+
+  KH11  [Khania / Tablet]  genre=LEDGER (A-DU-masked: LEDGER)
+    L0  A-DU ZA CYP ¹⁄₁₆                               head=OTH  nums=¹⁄₁₆         <-- A-DU
+    L1  SU 3                                           head=OTH  nums=3            
+    L2  CYP+E 𐝇𐝉                                       head=COM  nums=𐝇𐝉           
+    L3  VIN ≈ ¹⁄₆                                      head=COM  nums=≈ ¹⁄₆        
+    L4  *306 4                                         head=COM  nums=4            
+    L5  CYP ¹⁄₃                                        head=COM  nums=¹⁄₃          
+    L6  *348-CYP 𐝇𐝉                                    head=COM  nums=𐝇𐝉           
+    L7  A-TO-*349-TO-I CYP+E 3                         head=OTH  nums=3            
+    L8  NI 1                                           head=COM  nums=1            
+    L9  VIN 3                                          head=COM  nums=3            
+    L10 A-TA-*350 *301 1                               head=OTH  nums=1            
+    L11 *306 1                                         head=COM  nums=1            
+    L12 SI-CYP 𐝇𐝉                                      head=COM  nums=𐝇𐝉           
+
+  KH23  [Khania / Tablet]  genre=UNCLASSIFIABLE (A-DU-masked: UNCLASSIFIABLE)
+    L0  A-DU                                           head=OTH  nums=             <-- A-DU
+    L1  CYP                                            head=COM  nums=             
+
+  TY3a  [Tylissos / Tablet]  genre=NAMED_ALLOC (A-DU-masked: NAMED_ALLOC)
+    L0  ZA-*321 OLE+KI 15 ¹⁄₄                          head=OTH  nums=15,¹⁄₄       
+    L1  OLE+U 22                                       head=COM  nums=22           
+    L2  NE-KI 5                                        head=PN   nums=5            
+    L3  OLE+QIf 3 ¹⁄₂                                  head=COM  nums=3,¹⁄₂        
+    L4  OLE+MI                                         head=COM  nums=             
+    L5  OLE+U 7 ¹⁄₂                                    head=COM  nums=7,¹⁄₂        
+    L6  A-DU OLE+KI 51                                 head=OTH  nums=51           <-- A-DU
+    L7  OLE+KI+U 2 ¹⁄₅                                 head=COM  nums=2,¹⁄₅        
+    L8  OLE+KI+ME 1                                    head=COM  nums=1            
+    L9  OLE+QIf 4 ¹⁄₂                                  head=COM  nums=4,¹⁄₂        
+    L10 OLIV 4                                         head=COM  nums=4            
+    L11 A-DA OLE+U 21                                  head=PN   nums=21           
+    L12 OLE+MI 2                                       head=COM  nums=2            
+    L13 KO-A-DU-WA OLE 7 ¹⁄₅                           head=PN   nums=7,¹⁄₅        
+    L14 A-KU-TU-*361                                   head=OTH  nums=             
+    L15 KI 5                                           head=OTH  nums=5            
+    L16 OLE+TU 1                                       head=COM  nums=1            
+      * PN-roster below A-DU: 2 heads ['A-DA', 'KO-A-DU-WA']
+
+  Genre distribution (R476; A-DU docs use the A-DU-MASKED genre):
+------------------------------------------------------------------------------
+  A-DU docs (masked)   LEDGER 5/10, NAMED_ALLOC 3/10, MIXED 1/10, UNCLASSIFIABLE 1/10
+  KU-RO docs           NAMED_ALLOC 16/34, LEDGER 9/34, MIXED 5/34, MUSTER 3/34
+  SA-RA2 docs          LEDGER 9/20, NAMED_ALLOC 5/20, MUSTER 3/20, MIXED 2/20
+  KI-RO docs           MIXED 11/12, ARREARS 1/12
+
+  READING. A-DU's documents are head-of-document allocation/assessment-genre
+  records (NAMED_ALLOC/LEDGER-type), the R454/R506 pattern: A-DU (+ commodity)
+  opens, a roster or commodity block follows. HT88 remains the single
+  NEAR-closing quota document (R533, N=1, hard-hedged). A-DU itself never
+  carries the total (right-numeral 0/10).
+
+==============================================================================
+6.  VERDICT  (question e)
+==============================================================================
+
+  Evidence scoreboard (this round's numbers):
+    slot battery nearest class : PN-SLOT (margin 0.141, label-shuffle p=0.190)
+    OP-vs-TOPO head-to-head    : centroid +0.085 (exact p_OP=0.486 / p_TOPO=0.543, floor 0.029)
+    cross-site profile         : d=1.344, exact p=0.842 (n_nonHT=3, floor 0.0083) -> same-profile (cannot reject)
+    right-is-numeral (total)   : 0/10 (operator-only signature absent; R506 reproduced)
+    doc-initial header rate    : 7/10 (vs OPERATOR mean 0.10, TOPONYM 0.67, PN 0.34)
+    derivative candidates      : 4 prefix hapaxes at 4 non-HT sites (R523-hedged)
+    subscript variant          : none (A-DU orthographically uniform)
+
+  VERDICT (class-level, probability-free hedging):
+  FOUR-WAY CALL. SPLIT-PROFILE: UNSUPPORTED -- ONE usage profile: the KH/TY
+  attestations are statistically and qualitatively the HT construction
+  (UNDERPOWERED at n=3, but nothing points the other way). Among the
+  single-lexeme readings the formal battery is INDETERMINATE -- nominal
+  nearest PN-SLOT but the margin does NOT clear the label-shuffle null
+  (p=0.19), and the instrument's own LOO recovery on known anchors is 3/12:
+  the head-slot indeterminacy of R477/R537 is REPRODUCED at class level; the
+  operator-vs-toponym head-to-head is UNRESOLVABLE at N=10 (exact-test floor
+  0.029).
+
+  What the INTERPRETABLE axes add (battery scalars, section 3a): the
+  OPERATOR-only signature stays absent -- A-DU never takes a numeral (0/10;
+  operators 0.60) and never closes a block (doc-final 0/10; operators 0.41);
+  the PN-ROW signature stays absent -- a PN-slot filler is followed by a
+  numeral 0.44 of the time and is doc-initial only 0.34, A-DU is 0/10 and
+  0.70; the header rate (0.70) sits AT the toponym mean (0.67), but the
+  battery's toponym anchors are row-use places, so the place-as-HEADING
+  profile of R506 has no corpus-internal anchor to be tested against.
+
+  NET. A-DU remains a HEADING-class word: it heads assessment/allocation-genre
+  documents, is operator-ADJACENT at HT (co-occurs with KU-RO/KI-RO/SA-RA2 on
+  3/10 docs) without ever showing the total-taking signature, and is used in
+  the SAME construction at Khania and Tylissos. Ranking the labels on the
+  combined R506+R544 evidence: TOPONYM-LIKE (place-as-heading) remains the
+  best-supported single reading (R506's decisive tests: multi-site + 4
+  derivative candidates + takes-no-total; R544 adds: same cross-site
+  construction, no subscript split); OPERATOR-LIKE survives only as 'heading
+  slot in the chancery layout' (pure-function-word stays DISFAVOURED); PN-LIKE
+  is the battery's nominal geometry but explained by the shared head slot and
+  fails the row signature; SPLIT-PROFILE has no positive support. On N=10 this
+  stays a hedged ranking, not a decision.
+
+  What would discriminate further (concrete, falsifiable):
+    1. a new A-DU attestation followed directly by a NUMERAL total
+       (KU-RO-style) -> OPERATOR; its continued absence as N grows
+       keeps hardening the heading/label reading;
+    2. a doc-MEDIAL quantified row 'A-DU <num>' (the PA-I-TO 6
+       accounting-unit slot) -> TOPONYM-as-accounting-unit;
+    3. any A-DU-X prefix form RECURRING (occ>=2) or alternating with
+       bare A-DU on one document -> real derivational family
+       (defeats the R523 onset-coincidence null);
+    4. an A-DU document at KH/TY/ZA co-hosting a LOCAL total word ->
+       separates the heading from the HT chancery system;
+    5. new Khania tablets with A-DU in a non-header slot -> would
+       split the profiles and reopen homography.
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+  DOSSIER: A-DU = 10 occurrences on 10 documents at 3 sites (HT 7, KH 2, TY
+  1), all tablets, all line-initial, doc-initial 7/10, never followed by a
+  numeral (0/10); family candidates = 4 prefix hapaxes (KH4, PK1,
+  ZA10a[tablet, corrected gate], ARKH5) + internal forms incl. KO-A-DU-WA on
+  the same TY3a tablet; no subscript variant exists. BATTERY: INDETERMINATE
+  (nominal PN-SLOT) -- centroid cos OP 0.434 / TOPO 0.349 / PN 0.576, margin
+  0.141, label-shuffle p=0.190 (does not clear the 0.05 bar); OP-vs-TOPO exact
+  head-to-head p_OP=0.486 / p_TOPO=0.543 at a 0.029 floor (UNRESOLVABLE); the
+  toponym anchors are row-use places, so place-as-HEADING is untestable
+  corpus-internally. CROSS-SITE: HT-vs-KH/TY profile distance 1.344, exact
+  p=0.842 over all C(10,3)=120 relabelings -- indistinguishable (same-lexeme
+  not rejectable; UNDERPOWERED n_nonHT=3); the non-HT lines re-use the HT
+  construction verbatim (A-DU [+commodity+qty] heading a document). VERDICT:
+  SPLIT-PROFILE unsupported; among the single-lexeme readings the hedged
+  ranking stays TOPONYM-LIKE (place-as-heading, per R506's decisive tests) >
+  OPERATOR-LIKE (slot adjacency only; pure function word disfavoured,
+  total-signature 0/10) > PN-LIKE (nominal geometry, fails the row signature)
+  -- UNRESOLVED at N=10, and honestly so. No reading asserted; firewall
+  intact.
+
+==============================================================================
+END OF R544 REPORT
+==============================================================================
