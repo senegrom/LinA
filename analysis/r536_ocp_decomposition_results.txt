@@ -1,0 +1,470 @@
+==============================================================================
+R536 -- DECOMPOSING THE R528 OCP EFFECT: WHERE DOES THE
+        IDENTICAL-ONSET AVOIDANCE LIVE?
+==============================================================================
+
+  R528 established the AGGREGATE fact: a robust deficit of identical-onset
+  adjacent syllables in LinA words (types z~-3.4, tokens z~-5 vs composition /
+  position-matched nulls; reduplication excluded; identity-specific, no
+  residual place-class OCP; order-shuffle null flat, so the effect lives in
+  LEXICON COMPOSITION). R536 decomposes it: per-onset, per-lexical-stratum, by
+  pair position and word length, and by distance (adjacent vs distance-2 vs
+  word-global). Position-matched resample null (r528 NULL-3) throughout, 2000
+  replicates per cell, FRESH seed 20260610; the order-shuffle null (r528
+  NULL-1) is re-run where arrangement is the question. Tokenization, scaffold,
+  register classifier and the redup-exclusion convention are reused VERBATIM
+  from r528.
+
+  AFFILIATION FIREWALL: everything below is descriptive phonotactics / lexicon
+  structure of the transliterated script stream. No OCP pattern here --
+  per-onset, stratal, or distance-profiled -- is converted into a
+  language-family argument; none is licensed. R464 GUARD: *NNN ids and
+  subscript digits are NOT numerals; *NNN-bearing and ligature-bearing words
+  are excluded whole.
+
+------------------------------------------------------------------------------
+0. WHAT IS NEW vs R528
+------------------------------------------------------------------------------
+  r528: aggregate identical-onset deficit only (+ register/site/
+        subscript robustness of the aggregate).
+  NEW in r536:
+   (i)   per-onset decomposition, BH-corrected battery, plus a
+         frequency-proportionality (multinomial mix) test
+   (ii)  lexical-strata localization: OPERATOR (r477) / FORMULA (r462)
+         / MULTI (freq>=3) / DOUBLET (freq 2) / HAPAX (r497 onomastic-
+         shaped tail), each with stratum-internal AND corpus-pool
+         position-matched nulls, plus direct HAPAX-vs-MULTI and
+         HAPAX-vs-RECURRING label-permutation contrasts
+   (iii) pair-position (first vs later) and word-length (2 vs >=3)
+         conditioning
+   (iv)  distance profile: adjacent vs distance-2 vs word-global
+         (adjacency-local vs word-global co-occurrence restriction)
+   (v)   r528 sensitivity battery (subscript / weighting / register)
+         rerun PER STRATUM
+
+------------------------------------------------------------------------------
+1. CORPUS BASIS + STRATUM CONSTRUCTION
+------------------------------------------------------------------------------
+  inscriptions.json records iterated   : 1721
+  token census over transliteratedWords:
+    separator/empty                              : 3040
+    other non-syllabic (logogram/fraction/damaged): 1229
+    1-sign syllabogram (excluded)                : 1126
+    INCLUDED pure-syllabic >=2 signs             : 1074
+    numeral                                      : 977
+    *NNN-bearing (excluded)                      : 824
+    ligature-bearing (excluded)                  : 331
+
+  ANALYSIS SET (r528 filter, verbatim): TOKENS=1074  TYPES=763
+  cross-check vs r528 (1074 tokens / 763 types): MATCH
+  cross-check headline stat: cid_nr types obs=0.0506 (n=1167); r528 reported 0.0506 (n=1167)
+
+  STRATUM ASSIGNMENT (types; priority OPERATOR > FORMULA > frequency):
+   OPERATOR = r477 chancery core KU-RO, KI-RO, PO-TO-KU-RO, SA-RA2, A-DU
+              + r477 extras SA-RA, I-RA2, SI-KA  (SA-RA undetermined; I-RA2/SI-KA sealing tags)
+   FORMULA  = r462 libation slot-filler inventory (S1..S7 incl. VARs
+              and catalogued fragments; *301-heads cannot match -- the
+              r528 filter drops *NNN-bearing words whole)
+   MULTI    = freq>=3   DOUBLET = freq==2   HAPAX = freq==1
+
+  operator matches in the analysis set (freq | registers):
+    KU-RO                   37  | ADMIN:36 CULT:1
+    KI-RO                   16  | ADMIN:16
+    PO-TO-KU-RO              2  | ADMIN:2
+    SA-RA2                  20  | ADMIN:20
+    A-DU                    10  | ADMIN:10
+    SA-RA                    2  | ADMIN:2
+    I-RA2                    8  | ADMIN:8
+    SI-KA                    6  | ADMIN:6
+
+  formula matches in the analysis set (freq | registers):
+    A-DI-KI-TE               1  | CULT:1
+    A-DI-KI-TE-TE            1  | CULT:1
+    A-SA-SA-RA               1  | CULT:1
+    A-SA-SA-RA-ME            1  | CULT:1
+    I-DA-A                   1  | CULT:1
+    I-PI                     1  | CULT:1
+    I-PI-NA-MA               6  | CULT:6
+    I-PI-NA-MI-NA            2  | CULT:2
+    JA-DI-KI-TE-TE-DU-PU2-RE   1  | CULT:1
+    JA-DI-KI-TU              1  | CULT:1
+    JA-SA                    4  | CULT:2 ADMIN:2
+    JA-SA-SA-RA-MA           1  | CULT:1
+    JA-SA-SA-RA-ME           7  | CULT:7
+    JA-SA-U-NA-KA-NA-SI      1  | CULT:1
+    NA-SI                    1  | CULT:1
+    SA-RA-ME                 1  | CULT:1
+    SA-SA-RA-ME              2  | ADMIN:1 CULT:1
+    SE-KA-NA-SI              1  | CULT:1
+    SI-RU                    2  | ADMIN:1 CULT:1
+    SI-RU-TE                 7  | CULT:7
+    TA-NA-RA-TE-U-TI-NU      1  | CULT:1
+    U-NA-KA                  1  | CULT:1
+    U-NA-KA-NA               1  | CULT:1
+    U-NA-KA-NA-SI            4  | CULT:4
+    U-NA-RU-KA-JA-SI         1  | CULT:1
+    U-NA-RU-KA-NA-SI         1  | CULT:1
+    U-NA-RU-KA-NA-TI         1  | CULT:1
+    (+8 inventory entries with 0 analysis-set occurrences,
+     incl. all *301-bearing S1 heads and ligature-bearing variants)
+
+  HOMOPHONE CAVEAT: the short fragment fillers (SI-RU, JA-SA, NA-SI, I-PI,
+  U-NA-KA, SA-RA-ME) are catalogued r462 formula fragments but two have known
+  admin-context homophones (SI-RU on HT55a, JA-SA on SAMWa1); the register
+  column above and the register sensitivity in Sec.6 bound the effect of this
+  type-level assignment.
+
+  stratum census:
+    stratum     types  tokens  mean len  redup types   registers (tokens)
+    OPERATOR        8     101      2.25            0   ADMIN:100 CULT:1
+    FORMULA        27      53      4.37            7   CULT:49 ADMIN:4
+    MULTI          40     158      2.55            1   ADMIN:138 CULT:20
+    DOUBLET        74     148      2.72            2   ADMIN:113 CULT:35
+    HAPAX         614     614      3.07           22   ADMIN:416 CULT:198
+    SUM           763    1074
+
+  NOTE on stratum semantics: these are role/frequency strata, aligned with --
+  not identical to -- name/lexicon classes. Per r497, the HAPAX stratum is
+  ~90% PN-shaped (the open onomasticon reading), while MULTI/DOUBLET mix the
+  recurring lexical core with recurring names/toponyms (e.g. the r477 tier-B
+  entry heads DA-RE, DA-ME, MA-DI land in MULTI/DOUBLET by frequency). The
+  verdict in Sec.7 reads the strata with that alignment stated, not assumed
+  exact.
+
+------------------------------------------------------------------------------
+2. PER-ONSET DECOMPOSITION (corpus-wide; which onsets carry the deficit?)
+------------------------------------------------------------------------------
+  Counts of identical-onset ADJACENT pairs per onset row, in redup-excluded
+  words, vs the position-matched resample null (r528 NULL-3). Counts (not
+  rates) are comparable because the null preserves word lengths. Two-sided
+  empirical p per row (p2 = 2*min(p_lo,p_hi) capped at 1), BH across the
+  battery; q<0.10 starred. 'low-exp' flags rows with null expectation < 5
+  (small-N: read direction, not size).
+
+  TYPES (lexicon-level; headline), NULL-3:
+    onset    obs  null mu     sd       z    p_lo    p_hi      p2    BH q  obs/exp  flag
+    r         16    21.63   4.75   -1.19  0.1359  0.9035  0.2719  0.7068     0.74  
+    t         11    17.41   4.42   -1.45  0.0790  0.9545  0.1579  0.6172     0.63  
+    k          8    10.96   3.40   -0.87  0.2414  0.8521  0.4828  0.7845     0.73  
+    s          7    10.52   3.32   -1.06  0.1749  0.8926  0.3498  0.7580     0.67  
+    d          8     9.72   3.26   -0.53  0.3728  0.7486  0.7456  0.9693     0.82  
+    (V-V)      2     9.04   3.06   -2.30  0.0070  0.9990  0.0140  0.1819     0.22  
+    n          7     8.96   3.16   -0.62  0.3438  0.7716  0.6877  0.9693     0.78  
+    m          1     5.53   2.38   -1.90  0.0270  0.9930  0.0540  0.3508     0.18  
+    p          1     4.05   2.04   -1.50  0.0950  0.9790  0.1899  0.6172     0.25  low-exp
+    j          0     1.51   1.25   -1.21  0.2224  1.0000  0.4448  0.7845     0.00  low-exp
+    z          0     0.36   0.60   -0.60  0.6997  1.0000  1.0000  1.0000     0.00  low-exp
+    q          0     0.24   0.48   -0.49  0.7881  1.0000  1.0000  1.0000     0.00  low-exp
+    w          0     0.19   0.43   -0.43  0.8301  1.0000  1.0000  1.0000     0.00  low-exp
+    TOTAL     61   100.11                                                    0.61
+    (m=13 rows in the BH battery; * = BH q<0.10; counts are identical-onset
+     adjacent pairs in redup-excluded words; '(V-V)' = adjacent vowel-only signs)
+
+  C identical onset, adjacent, redup-excl [HEADLINE] obs=0.0506  null=0.0780+-0.0079  z= -3.48  p_hi=1.0000  p_lo=0.0005  (n=1167)
+
+  FREQUENCY-PROPORTIONAL OR ONSET-SPECIFIC? Conditional mix test:
+  GIVEN the observed total T=59 identical-onset pairs (consonantal rows), is
+  the per-onset breakdown what the null's frequency structure predicts?
+  Monte-Carlo multinomial chi-square, 4000 draws (approximate: ignores small
+  null covariances).
+    X2_obs = 5.46   p_mix = 0.7008
+    largest standardized residuals (|obs-exp|/sqrt(exp)):
+      m       obs=  1  exp|T=  3.58  std.resid=+1.36
+      OTHER   obs=  0  exp|T=  1.48  std.resid=+1.22
+      p       obs=  1  exp|T=  2.62  std.resid=+1.00
+      d       obs=  8  exp|T=  6.30  std.resid=+0.68
+      r       obs= 16  exp|T= 14.01  std.resid=+0.53
+  READ: the mix is CONSISTENT with frequency-proportionality -- given the
+  total, no onset row deviates from its frequency-predicted share; the deficit
+  is a roughly UNIFORM suppression across onsets, not an onset-specific ban.
+
+  TOKENS (usage-level; sensitivity), NULL-3:
+    onset    obs  null mu     sd       z    p_lo    p_hi      p2    BH q  obs/exp  flag
+    r         16    34.68   5.94   -3.15  0.0010  1.0000  0.0020  0.0260     0.46   *
+    t         14    17.56   4.37   -0.82  0.2514  0.8211  0.5027  0.7262     0.80  
+    k         11    16.26   4.24   -1.24  0.1234  0.9220  0.2469  0.5349     0.68  
+    s          7    14.70   3.98   -1.94  0.0310  0.9875  0.0620  0.1611     0.48  
+    d         10    12.44   3.63   -0.67  0.3063  0.7846  0.6127  0.7965     0.80  
+    n          9    11.94   3.45   -0.85  0.2454  0.8426  0.4908  0.7262     0.75  
+    (V-V)      2    10.24   3.28   -2.52  0.0030  0.9990  0.0060  0.0390     0.20   *
+    m          1     6.70   2.72   -2.09  0.0130  0.9980  0.0260  0.1126     0.15  
+    p          1     5.66   2.34   -1.99  0.0190  0.9980  0.0380  0.1234     0.18  
+    j          0     1.62   1.29   -1.26  0.2024  1.0000  0.4048  0.7262     0.00  low-exp
+    z          0     0.37   0.61   -0.61  0.6912  1.0000  1.0000  1.0000     0.00  low-exp
+    q          0     0.32   0.55   -0.58  0.7241  1.0000  1.0000  1.0000     0.00  low-exp
+    w          0     0.17   0.41   -0.41  0.8446  1.0000  1.0000  1.0000     0.00  low-exp
+    TOTAL     71   132.65                                                    0.54
+    (m=13 rows in the BH battery; * = BH q<0.10; counts are identical-onset
+     adjacent pairs in redup-excluded words; '(V-V)' = adjacent vowel-only signs)
+
+  C identical onset, adjacent, redup-excl [HEADLINE] obs=0.0451  null=0.0793+-0.0069  z= -4.94  p_hi=1.0000  p_lo=0.0005  (n=1531)
+
+  READ: At TYPE level no single row survives BH (all q>=0.10): the deficit is
+  spread across rows, not owned by one consonant, exactly as the mix test
+  says. At TOKEN level the r row stars (obs/exp=0.46, q=0.026), but its
+  suppression matches the all-row token ratio (0.54): the star marks POWER --
+  r is the most frequent onset, with the largest null expectation -- not
+  r-specificity. SECONDARY observation: the null-onset (V-V) row -- adjacent
+  vowel-only signs -- is suppressed well beyond the global ratio in BOTH
+  weightings (obs/exp=0.22 types, 0.20 tokens; token q=0.039, type q=0.182).
+  Even after the position-matched null absorbs the V-signs' word-initial
+  specialization, words rarely CONTAIN two adjacent V-signs: a
+  hiatus-avoidance-like compositional fact, distinct from the consonantal OCP.
+  Flagged as secondary (certified by BH only at token level), not a headline
+  claim.
+
+------------------------------------------------------------------------------
+3. LEXICAL STRATA (headline): ONOMASTICON, LEXICON, OR CORPUS-WIDE?
+------------------------------------------------------------------------------
+  Each stratum (TYPE-weighted) gets two position-matched nulls: INTERNAL
+  (pools built from the stratum's own words: is the stratum internally
+  OCP-structured given its own syllable usage?) and CORPUS (pools from all 763
+  types: do the stratum's words avoid identical onsets relative to corpus-wide
+  position-matched usage?). Small strata are flagged; their rows are direction
+  checks, not estimates.
+
+  HEADLINE TABLE -- 'C identical onset, adjacent, redup-excl' (cid_nr), TYPES:
+    stratum    n types  pairs     obs  INT mu      z    p_lo  CORP mu      z    p_lo  flag
+    ALL            763   1167  0.0506  0.0780  -3.48  0.0005   0.0780  -3.48  0.0005  (corpus=internal)
+    OPERATOR         8      8  0.0000  0.0433  -0.52  0.7496   0.0722  -0.72  0.5887 (low N)
+    FORMULA         27     46  0.0000  0.0549  -1.75  0.0580   0.0804  -2.38  0.0065 (low N)
+    MULTI           40     51  0.0784  0.0734  +0.14  0.6032   0.0758  +0.07  0.5582 (low N)
+    DOUBLET         74     97  0.0206  0.0730  -1.95  0.0090   0.0762  -2.05  0.0090 (low N)
+    HAPAX          614    965  0.0549  0.0781  -2.63  0.0070   0.0778  -2.64  0.0035
+
+  DIRECT CONTRASTS (label permutation, two-sided, cid_nr, types):
+    HAPAX - MULTI            diff=-0.0235  null=+0.0012+-0.0315  p=0.4323
+    HAPAX - RECUR(>=2,nonF)  diff=+0.0144  null=+0.0006+-0.0185  p=0.4513
+
+  per-onset battery WITHIN HAPAX (internal NULL-3):
+    onset    obs  null mu     sd       z    p_lo    p_hi      p2    BH q  obs/exp  flag
+    r         16    17.15   4.27   -0.27  0.4503  0.6372  0.9005  1.0000     0.93  
+    t          9    15.72   4.07   -1.65  0.0525  0.9730  0.1049  0.4548     0.57  
+    s          7     8.28   2.97   -0.43  0.4188  0.7036  0.8376  1.0000     0.85  
+    k          6     8.07   2.89   -0.72  0.3148  0.8071  0.6297  1.0000     0.74  
+    d          7     8.02   2.87   -0.36  0.4513  0.6897  0.9025  1.0000     0.87  
+    (V-V)      2     7.80   2.80   -2.07  0.0155  0.9950  0.0310  0.4028     0.26  
+    n          6     6.63   2.65   -0.24  0.5047  0.6487  1.0000  1.0000     0.90  
+    m          1     4.94   2.35   -1.68  0.0465  0.9935  0.0930  0.4548     0.20  low-exp
+    p          1     3.32   1.86   -1.25  0.1574  0.9655  0.3148  1.0000     0.30  low-exp
+    j          0     1.50   1.27   -1.19  0.2314  1.0000  0.4628  1.0000     0.00  low-exp
+    z          0     0.24   0.48   -0.50  0.7811  1.0000  1.0000  1.0000     0.00  low-exp
+    w          0     0.22   0.47   -0.47  0.8031  1.0000  1.0000  1.0000     0.00  low-exp
+    q          0     0.17   0.43   -0.40  0.8476  1.0000  1.0000  1.0000     0.00  low-exp
+    TOTAL     55    82.08                                                    0.67
+    (m=13 rows in the BH battery; * = BH q<0.10; counts are identical-onset
+     adjacent pairs in redup-excluded words; '(V-V)' = adjacent vowel-only signs)
+
+  per-onset battery WITHIN MULTI (internal NULL-3):
+    onset    obs  null mu     sd       z    p_lo    p_hi      p2    BH q  obs/exp  flag
+    r          0     1.24   1.14   -1.09  0.3038  1.0000  0.6077  1.0000     0.00  low-exp
+    d          1     0.61   0.78   +0.51  0.8676  0.4488  0.8976  1.0000     1.65  low-exp
+    n          1     0.39   0.62   +0.98  0.9370  0.3238  0.6477  1.0000     2.55  low-exp
+    p          0     0.39   0.65   -0.60  0.6862  1.0000  1.0000  1.0000     0.00  low-exp
+    k          1     0.35   0.61   +1.07  0.9455  0.2874  0.5747  1.0000     2.86  low-exp
+    t          1     0.32   0.56   +1.22  0.9530  0.2684  0.5367  1.0000     3.16  low-exp
+    s          0     0.25   0.49   -0.51  0.7771  1.0000  1.0000  1.0000     0.00  low-exp
+    (V-V)      0     0.17   0.41   -0.42  0.8391  1.0000  1.0000  1.0000     0.00  low-exp
+    m          0     0.10   0.32   -0.31  0.9075  1.0000  1.0000  1.0000     0.00  low-exp
+    j          0     0.05   0.22   -0.23  0.9500  1.0000  1.0000  1.0000     0.00  low-exp
+    q          0     0.05   0.22   -0.21  0.9550  1.0000  1.0000  1.0000     0.00  low-exp
+    TOTAL      4     3.91                                                    1.02
+    (m=11 rows in the BH battery; * = BH q<0.10; counts are identical-onset
+     adjacent pairs in redup-excluded words; '(V-V)' = adjacent vowel-only signs)
+
+
+------------------------------------------------------------------------------
+4. POSITION + WORD-LENGTH CONDITIONING (types)
+------------------------------------------------------------------------------
+  Where in the word does the avoidance sit? 2-sign words are where identical
+  adjacency is most salient (the whole word is the pair); the order-shuffle
+  null (NULL-1) is INVARIANT for 2-sign words and for any first-pair statistic
+  restricted to them (a swap leaves an identity match unchanged), so only the
+  composition nulls speak there -- consistent with r528's finding that the
+  whole effect is compositional.
+
+  vs NULL-3 (position-matched composition):
+  C identical onset, adjacent, redup-excl [HEADLINE] obs=0.0506  null=0.0780+-0.0079  z= -3.48  p_hi=1.0000  p_lo=0.0005  (n=1167)
+  len-2 words, the single pair (raw, redup incl.) obs=0.0762  null=0.0939+-0.0202  z= -0.87  p_hi=0.8081  p_lo=0.1924  (n=223)
+  len-2 words, redup-excl                        obs=0.0550  null=0.0703+-0.0180  z= -0.84  p_hi=0.7906  p_lo=0.2099  (n=218)
+  >=3-sign words, adjacent, redup-excl           obs=0.0495  null=0.0796+-0.0087  z= -3.46  p_hi=1.0000  p_lo=0.0005  (n=949)
+  first pair (i=0, any length), redup-excl       obs=0.0570  null=0.0713+-0.0114  z= -1.25  p_hi=0.8926  p_lo=0.1084  (n=526)
+  first pair within >=3-sign words, redup-excl   obs=0.0584  null=0.0720+-0.0145  z= -0.94  p_hi=0.8271  p_lo=0.1744  (n=308)
+  later pairs (i>=1), redup-excl                 obs=0.0452  null=0.0834+-0.0108  z= -3.53  p_hi=1.0000  p_lo=0.0005  (n=641)
+
+  vs NULL-1 (within-word order shuffle; arrangement question only;
+   2-sign-word statistics are invariant and omitted):
+  C identical onset, adjacent, redup-excl [HEADLINE] obs=0.0506  null=0.0544+-0.0040  z= -0.95  p_hi=0.8306  p_lo=0.1699  (n=1167)
+  >=3-sign words, adjacent, redup-excl           obs=0.0495  null=0.0543+-0.0050  z= -0.95  p_hi=0.8281  p_lo=0.1724  (n=949)
+  first pair within >=3-sign words, redup-excl   obs=0.0584  null=0.0538+-0.0102  z= +0.46  p_hi=0.3023  p_lo=0.6982  (n=308)
+  later pairs (i>=1), redup-excl                 obs=0.0452  null=0.0546+-0.0078  z= -1.19  p_hi=0.8761  p_lo=0.1244  (n=641)
+
+  READ on position/length: against the composition null the certified deficit
+  sits in the BODY of longer words -- >=3-sign words (z=-3.46) and especially
+  their LATER pairs (z=-3.53) -- while 2-sign words (z=-0.84, n=218) and first
+  pairs (z=-0.94) show only an uncertified deficit DIRECTION; with ~3x fewer
+  pairs per cell, the edge cells are consistent with the same suppression at
+  lower power, and no first-vs-later or short-vs-long DIFFERENCE is claimed.
+  NULL-1 stays flat in every informative cell: composition, not arrangement
+  (r528 confirmed).
+
+------------------------------------------------------------------------------
+5. DISTANCE PROFILE: ADJACENCY-LOCAL OR WORD-GLOBAL?
+------------------------------------------------------------------------------
+  Distance-1 = adjacent (the r528 effect). Distance-2 = same onset at
+  positions (i, i+2), C1V-CxV-C1V. Word-global = all unordered C-pairs in the
+  word at any distance; the NON-adjacent subset is the clean beyond-adjacency
+  test. A word-global identity restriction (the typological root-cooccurrence
+  pattern) predicts deficits at ALL distances; an adjacency-local constraint
+  predicts a deficit at distance 1 only. NOTE: under NULL-1 (order shuffle)
+  the word-global statistic is INVARIANT (the multiset of pairs does not
+  change), so word-global questions are answerable only against composition
+  nulls -- which is exactly where r528 located the effect.
+
+  vs NULL-3 (position-matched composition), TYPES:
+  C identical onset, adjacent, redup-excl [HEADLINE] obs=0.0506  null=0.0780+-0.0079  z= -3.48  p_hi=1.0000  p_lo=0.0005  (n=1167)
+  distance-2 same onset, redup-excl              obs=0.1000  null=0.1024+-0.0123  z= -0.19  p_hi=0.5697  p_lo=0.4333  (n=550)
+  distance-2, also d2-identical-sign words excl  obs=0.0678  null=0.0761+-0.0113  z= -0.74  p_hi=0.7661  p_lo=0.2354  (n=516)
+  word-global all C-pairs, redup-excl            obs=0.0691  null=0.0887+-0.0062  z= -3.17  p_hi=0.9995  p_lo=0.0010  (n=2040)
+  word-global NON-adjacent C-pairs, redup-excl   obs=0.0939  null=0.1019+-0.0098  z= -0.82  p_hi=0.7916  p_lo=0.2094  (n=873)
+  non-adjacent, any repeated-sign word excl      obs=0.0680  null=0.0757+-0.0094  z= -0.82  p_hi=0.7821  p_lo=0.2189  (n=750)
+
+  vs NULL-1 (order shuffle; does arrangement push identical onsets
+   apart, given word composition?), TYPES:
+  C identical onset, adjacent, redup-excl [HEADLINE] obs=0.0506  null=0.0544+-0.0040  z= -0.95  p_hi=0.8306  p_lo=0.1699  (n=1167)
+  distance-2 same onset, redup-excl              obs=0.1000  null=0.0825+-0.0094  z= +1.87  p_hi=0.0335  p_lo=0.9685  (n=550)
+  distance-2, also d2-identical-sign words excl  obs=0.0678  null=0.0564+-0.0082  z= +1.41  p_hi=0.0845  p_lo=0.9170  (n=516)
+
+  (NOTE: under the order-shuffle null the distance-2 rate sits slightly HIGH
+  (z=+1.87, p_hi=0.0335) -- the arrangement-repulsion direction. This is a
+  sub-alpha blip in a multi-test battery, the stricter d2_nrr variant is
+  weaker, and r528's NULL-1 battery was flat: LOGGED, not claimed.)
+
+  TOKENS (sensitivity), vs NULL-3:
+  C identical onset, adjacent, redup-excl [HEADLINE] obs=0.0451  null=0.0793+-0.0069  z= -4.94  p_hi=1.0000  p_lo=0.0005  (n=1531)
+  distance-2 same onset, redup-excl              obs=0.1017  null=0.1029+-0.0114  z= -0.11  p_hi=0.5237  p_lo=0.4773  (n=659)
+  word-global NON-adjacent C-pairs, redup-excl   obs=0.0945  null=0.1023+-0.0088  z= -0.88  p_hi=0.8051  p_lo=0.1954  (n=1005)
+
+  WITHIN HAPAX (internal NULL-3):
+  C identical onset, adjacent, redup-excl [HEADLINE] obs=0.0549  null=0.0781+-0.0088  z= -2.63  p_hi=0.9935  p_lo=0.0070  (n=965)
+  distance-2 same onset, redup-excl              obs=0.1015  null=0.1019+-0.0137  z= -0.02  p_hi=0.5022  p_lo=0.4993  (n=463)
+  word-global NON-adjacent C-pairs, redup-excl   obs=0.0891  null=0.1018+-0.0110  z= -1.16  p_hi=0.8801  p_lo=0.1204  (n=741)
+
+------------------------------------------------------------------------------
+6. SENSITIVITY BATTERY (r528 protocol, rerun per stratum)
+------------------------------------------------------------------------------
+  6a. SUBSCRIPT-VARIANT SIGNS EXCLUDED ENTIRELY
+  Words containing RA2/PA2/PA3/TA2/PU2/PI2 dropped whole (r528 Sec.9
+  protocol); strata re-derived on the surviving types (corpus frequencies
+  unchanged).
+    types dropped: 60  (remain 703)
+  ALL no-subscript types, cid_nr                 obs=0.0433  null=0.0765+-0.0082  z= -4.07  p_hi=1.0000  p_lo=0.0005  (n=1062)
+  HAPAX no-subscript (internal null), cid_nr     obs=0.0469  null=0.0766+-0.0092  z= -3.24  p_hi=1.0000  p_lo=0.0005  (n=875)
+  MULTI no-subscript (internal null), cid_nr     obs=0.0652  null=0.0706+-0.0381  z= -0.14  p_hi=0.5302  p_lo=0.4988  (n=46)
+
+  per-onset battery, no-subscript TYPES (NULL-3):
+    onset    obs  null mu     sd       z    p_lo    p_hi      p2    BH q  obs/exp  flag
+    r         12    17.66   4.37   -1.30  0.1114  0.9305  0.2229  0.5795     0.68  
+    t          6    14.85   3.98   -2.22  0.0090  0.9955  0.0180  0.1169     0.40  
+    s          6    10.61   3.20   -1.44  0.0925  0.9590  0.1849  0.5795     0.57  
+    k          8    10.42   3.30   -0.73  0.2904  0.8111  0.5807  0.8388     0.77  
+    (V-V)      2     9.00   2.99   -2.34  0.0090  0.9995  0.0180  0.1169     0.22  
+    d          7     8.78   3.11   -0.57  0.3703  0.7606  0.7406  0.9628     0.80  
+    n          6     8.75   3.03   -0.91  0.2454  0.8546  0.4908  0.7975     0.69  
+    m          1     5.47   2.33   -1.92  0.0260  0.9960  0.0520  0.2252     0.18  
+    p          0     1.92   1.40   -1.36  0.1549  1.0000  0.3098  0.6713     0.00  low-exp
+    j          0     1.51   1.24   -1.22  0.2249  1.0000  0.4498  0.7975     0.00  low-exp
+    z          0     0.34   0.58   -0.58  0.7146  1.0000  1.0000  1.0000     0.00  low-exp
+    q          0     0.22   0.46   -0.48  0.7991  1.0000  1.0000  1.0000     0.00  low-exp
+    w          0     0.17   0.41   -0.41  0.8456  1.0000  1.0000  1.0000     0.00  low-exp
+    TOTAL     48    89.68                                                    0.54
+    (m=13 rows in the BH battery; * = BH q<0.10; counts are identical-onset
+     adjacent pairs in redup-excluded words; '(V-V)' = adjacent vowel-only signs)
+
+  6b. TOKEN-WEIGHTED STRATA (HAPAX is identical under both weightings
+      -- every hapax occurs once -- so only recurring strata differ)
+    OPERATOR   tokens=  101  cid_nr obs=0.0000  z= -1.84  p_lo=0.0355  p_hi=1.0000  (n=87) (low N)
+    FORMULA    tokens=   53  cid_nr obs=0.0000  z= -2.31  p_lo=0.0045  p_hi=1.0000  (n=84) (low N)
+    MULTI      tokens=  158  cid_nr obs=0.0597  z= -0.70  p_lo=0.2384  p_hi=0.7651  (n=201)
+    DOUBLET    tokens=  148  cid_nr obs=0.0206  z= -2.74  p_lo=0.0005  p_hi=1.0000  (n=194)
+  ALL tokens (from Sec.2), cid_nr                obs=0.0451  null=0.0793+-0.0069  z= -4.94  p_hi=1.0000  p_lo=0.0005  (n=1531)
+
+  6c. REGISTER SPLIT (types occurring in each register; a type can
+      appear in both; strata by GLOBAL frequency as above)
+  ADMIN all types (internal null), cid_nr        obs=0.0515  null=0.0810+-0.0099  z= -2.98  p_hi=1.0000  p_lo=0.0005  (n=777)
+  ADMIN HAPAX types (internal null), cid_nr      obs=0.0535  null=0.0808+-0.0110  z= -2.48  p_hi=0.9985  p_lo=0.0020  (n=635)
+  ADMIN MULTI types (internal null), cid_nr      obs=0.0870  null=0.0710+-0.0378  z= +0.42  p_hi=0.3333  p_lo=0.6947  (n=46)
+  CULT all types (internal null), cid_nr         obs=0.0466  null=0.0749+-0.0129  z= -2.19  p_hi=0.9910  p_lo=0.0095  (n=408)
+
+------------------------------------------------------------------------------
+7. VERDICT
+------------------------------------------------------------------------------
+  key numbers (types, redup-excl, position-matched null):
+    aggregate adjacent     : obs=0.0506 z=-3.48 p_lo=0.0005 (n=1167)
+    HAPAX internal         : obs=0.0549 z=-2.63 p_lo=0.0070 (n=965)
+    HAPAX corpus-pool      : obs=0.0549 z=-2.64 p_lo=0.0035
+    MULTI internal         : obs=0.0784 z=+0.14 p_lo=0.6032 (n=51)
+    MULTI corpus-pool      : obs=0.0784 z=+0.07 p_lo=0.5582
+    DOUBLET internal       : obs=0.0206 z=-1.95 p_lo=0.0090 (n=97)
+    FORMULA int/corpus     : obs=0.0000 z_int=-1.75 p_lo=0.0580 | z_cor=-2.38 p_lo=0.0065 (n=46)
+    HAPAX-MULTI contrast   : diff=-0.0235 two-sided p=0.4323
+    distance-2             : obs=0.1000 z=-0.19 p_lo=0.4333 (n=550)
+    word-global non-adj    : obs=0.0939 z=-0.82 p_lo=0.2094 (n=873)
+    onset mix test         : X2=5.46 p_mix=0.7008
+
+  STRATA: deficit at min p_lo<0.01 in: FORMULA (obs=0.0000, z_int=-1.75, min
+  p_lo=0.0065, n=46, low N); DOUBLET (obs=0.0206, z_int=-1.95, min
+  p_lo=0.0090, n=97, low N); HAPAX (obs=0.0549, z_int=-2.63, min p_lo=0.0035,
+  n=965). flat / unresolved: OPERATOR (obs=0.0000, z_int=-0.52, min
+  p_lo=0.5887, n=8, low N); MULTI (obs=0.0784, z_int=+0.14, min p_lo=0.5582,
+  n=51, low N). The direct HAPAX-vs-MULTI contrast does NOT separate the
+  strata (two-sided p=0.4323).
+
+  READ on strata: the avoidance is DEMONSTRABLE in the HAPAX tail -- the r497
+  onomastic-shaped class, which also carries 83% of all eligible pairs -- and
+  the deficit DIRECTION extends at low N to the other low-frequency strata
+  (FORMULA, DOUBLET; note FORMULA contains ZERO identical-onset pairs once its
+  reduplicated lexemes are excluded). The ONE stratum showing nothing is the
+  multi-attested core (MULTI), which holds only 51 pairs -- far too few to
+  certify or refute the same suppression -- and the direct contrast cannot
+  separate it from the hapax tail. Precise statement: certain in the
+  onomastic-shaped tail; directionally consistent in the other low-frequency
+  strata; UNRESOLVED in the recurring core.
+
+  DISTANCE: the avoidance is ADJACENCY-LOCAL -- distance-2 and non-adjacent
+  word-global rates sit within their null bands; identical onsets are avoided
+  only in immediately successive syllables.
+
+  ONSETS: the per-onset mix is consistent with FREQUENCY-PROPORTIONAL
+  suppression (mix test p>=0.05): no onset row deviates from its
+  frequency-predicted share of the identical pairs; BH leaves the row-level
+  battery essentially unstarred. The deficit is a property of same-onset PAIRS
+  generally, not of particular consonants.
+
+  REFRAME VERDICT (hedged, two-sided). What is CERTIFIED: a
+  lexicon-composition avoidance of identical-onset adjacent syllables in the
+  LOW-FREQUENCY word-stock -- the hapax tail (which is ~90% PN-shaped per
+  r497, i.e. largely the onomasticon) with the doublet stratum and the
+  libation-formula lexicon showing the same direction at low N. What is NOT
+  certified: any deficit in the multi-attested recurring core (too few pairs
+  to adjudicate either way), and any DIFFERENCE between strata (the direct
+  contrast is null). Consequences: (1) the r528 effect should NOT be hardened
+  into 'a phonotactic grammar of the Linear A lexicon' -- the only stratum
+  where it is demonstrable is the name-shaped tail, so a NAMING-STOCK /
+  name-formation reading must be carried as a live, indeed leading,
+  alternative; (2) equally it is NOT shown to be onomasticon-ONLY -- the
+  formula lexicon's zero identical pairs and the doublet deficit point the
+  same way, and the strata cannot be separated. The precise citable sentence:
+  'identical-onset adjacent syllables are under-represented in the Linear A
+  word-stock; the effect is demonstrable in the (largely onomastic) hapax
+  tail, directionally present in the other low-frequency strata, and
+  unresolved in the small recurring core.'
+
+  FIREWALL RESTATED: all of the above is descriptive structure of the
+  transliterated script stream and its word-stock. No part of it -- including
+  any word-global co-occurrence reading or any naming-convention reading -- is
+  evidence for or against any language family, and none is claimed.
+
+==============================================================================
+END R536
+==============================================================================
