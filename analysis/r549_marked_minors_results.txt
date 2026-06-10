@@ -1,0 +1,971 @@
+==============================================================================
+R549 -- THE MARKED MINORS: Malia and Knossos dossiers + the satellites
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed=549; permutation budget B=2000 where a permutation null is run.
+Gate   : r534/r543 ID-series gate (tablet series = ledger; W-series =
+         instrument; Z-series = object register, NON-admin).  R464
+         numeral guard active.  Damage notation per r547: U+1076B =
+         lacuna; '[?]'/'?' = reading uncertainty (NOT damage);
+         '+[ ]' = lost ligature member (flagged).
+
+NEW vs prior rounds: r543 placed the minor sites by FEATURE-MATRIX
+distance; r549 is the DOCUMENT-level completion: full annotated MA/KN
+dossiers, the first arithmetic closing-structure scan at minor sites
+(r459 logic without KU-RO), the first content test of KN roundels
+against the KH WHAT-inventory (r467/r450), the first MA letter-grade
+form census (r546 lead), roundel-bench chronology, and a per-feature
+decomposition of the r543 anchor distances.  FIREWALL: administrative-
+regime claims only.
+
+==============================================================================
+0.  POPULATIONS UNDER THE GATE + r543 DISTANCES REPRODUCED
+==============================================================================
+
+site            admin  tab-s    W-s clusters
+MA                 19     17      2       6
+KN                 25     12     13       7
+ARKH               10     10      0       7
+TY                  4      3      1       2
+PE                  5      2      3       2
+GO                  5      2      3       2
+
+Anchor-distance recomputation (r543 pipeline ported verbatim;
+must reproduce r543 4b -- printed as the audit):
+
+  inter-anchor: d(HT,KH)=0.630  d(HT,ZA)=0.349  d(KH,ZA)=0.413  (min 0.349)
+  MA             d(HT)=0.475  d(KH)=0.390  d(ZA)=0.372
+  KN             d(HT)=0.630  d(KH)=0.230  d(ZA)=0.257
+  ARKH           d(HT)=0.366  d(KH)=0.326  d(ZA)=0.084
+  TY             d(HT)=0.439  d(KH)=0.637  d(ZA)=0.549
+  (r543 published: MA 0.475/0.390/0.372; KN 0.630/0.230/0.257;
+   ARKH 0.366/0.326/0.084; TY 0.439/0.637/0.549.)
+
+Per-feature DECOMPOSITION of the distances (|delta|/range per feature;
+the mean over testable features IS the r543 distance) -- the "what
+drives it" table for the four marked sites:
+
+  Malia (MA):
+    feature         value |    vs HT    vs KH    vs ZA
+    q-rate          0.769 |    0.166    0.707    0.434
+    frac-share      0.000 |    0.387    0.819    0.194
+    logix           0.657 |    0.731    0.002    0.998
+    wd-dens         0.053 |    0.464    0.092    0.149
+    tok/line        1.821 |    0.103    0.666    0.366
+    op-rate         0.000 |    1.000    0.057    0.093
+    Wc-share           -- |        -        -        -
+
+  Knossos (KN):
+    feature         value |    vs HT    vs KH    vs ZA
+    q-rate          0.316 |    0.702    0.162    0.434
+    frac-share      0.083 |    0.221    0.652    0.028
+    logix              -- |        -        -        -
+    wd-dens            -- |        -        -        -
+    tok/line        1.000 |    0.620    0.057    0.357
+    op-rate         0.000 |    1.000    0.057    0.093
+    Wc-share        0.615 |    0.605    0.225    0.375
+
+  Arkhalkhori (ARKH):
+    feature         value |    vs HT    vs KH    vs ZA
+    q-rate          0.507 |    0.335    0.205    0.068
+    frac-share      0.108 |    0.171    0.602    0.022
+    logix           0.364 |    0.030    0.763    0.237
+    wd-dens         0.058 |    0.399    0.027    0.085
+    tok/line        1.406 |    0.263    0.301    0.001
+    op-rate         0.000 |    1.000    0.057    0.093
+    Wc-share           -- |        -        -        -
+
+  Tylissos (TY):
+    feature         value |    vs HT    vs KH    vs ZA
+    q-rate          0.838 |    0.298    0.838    0.566
+    frac-share      0.162 |    0.063    0.494    0.130
+    logix           0.550 |    0.453    0.280    0.720
+    wd-dens         0.013 |    1.000    0.629    0.686
+    tok/line        2.135 |    0.380    0.943    0.643
+    op-rate            -- |        -        -        -
+    Wc-share           -- |        -        -        -
+
+==============================================================================
+1.  THE MALIA DOSSIER  (research question a)
+==============================================================================
+
+1.1  EVERY MALIA DOCUMENT  (the reference deliverable; slot tags:
+     PN=name-slot word, COM=commodity logogram, CLF=star-sign
+     classifier, NUM(value), SIGN=single ambiguous syllabogram,
+     MIX=commodity+syllabic compound, OP=operator -- none occur)
+
+  -- LEDGER (tablet series): 17 records in 6 face-merged clusters --
+  supports: {'Tablet': 8, '3-sided bar': 5, '4-sided bar': 4}
+
+  CLUSTER MA1:
+  MA1a       [3-sided bar | series TAB | ctx -]
+    L0  *903-I-DU-WI *47                               | PN CLF
+    L1  QE-DE-MI-NU 𐄁                                  | PN
+  MA1b       [3-sided bar | series TAB | ctx -]
+    L0  A-MA 𐄁 *47                                     | PN CLF
+    L1  QE-DE-MI-NU                                    | PN
+  MA1c       [Tablet | series TAB | ctx -]
+    L0  TI                                             | SIGN
+
+  CLUSTER MA10:
+  MA10a      [4-sided bar | series TAB | ctx -]
+    L0  RU 𐄁 *413+SU 2                                 | SIGN CLF NUM(2)
+    L1  *412+E 4                                       | CLF NUM(4)
+    L2  *659 4                                         | CLF NUM(4)
+  MA10b      [4-sided bar | series TAB | ctx -]
+    L0  DU-PI-TE-WA 𐄁 *405+Ω 1                         | PN CLF NUM(1)
+    L1  *412+E 3                                       | CLF NUM(3)
+    L2  4                                              | NUM(4)
+    L3  *402+A 2                                       | CLF NUM(2)
+    L4  TI+*412VAS 2                                   | OTH NUM(2)
+  MA10c      [4-sided bar | series TAB | ctx -]
+    L0  *412+E 2                                       | CLF NUM(2)
+    L1  *659 3                                         | CLF NUM(3)
+    L2  *404-VS                                        | PN
+  MA10d      [4-sided bar | series TAB | ctx -]
+    L0  *414+F                                         | CLF
+    L1  *414+[ ]                                       | CLF[lig-lost]
+
+  CLUSTER MA2:
+  MA2a       [3-sided bar | series TAB | ctx -]
+    L0  DU-RA 5                                        | PN NUM(5)
+  MA2b       [3-sided bar | series TAB | ctx -]
+    L0  RE-TI 4                                        | PN NUM(4)
+    L1  TI 1                                           | SIGN NUM(1)
+    L2  JA-KU 2                                        | PN NUM(2)
+    L3  TI                                             | SIGN
+  MA2c       [3-sided bar | series TAB | ctx -]
+    L0  U-NA-NA 3                                      | PN NUM(3)
+    L1  JA-MA-U-TI 6                                   | PN NUM(6)
+
+  CLUSTER MA4:
+  MA4a       [Tablet | series TAB | ctx -]
+    L0  TA-HIDE+B 15                                   | MIX NUM(15)
+    L1  HIDE+L 120                                     | COM NUM(120)
+    L2  HIDE+SA+L 53                                   | COM NUM(53)
+    L3  HIDE+SA+B 30                                   | COM NUM(30)
+  MA4b       [Tablet | series TAB | ctx -]
+    L0  A-JA HIDE+[?] 123                              | PN COM NUM(123)
+    L1  160                                            | NUM(160)
+
+  CLUSTER MA6:
+  MA6a       [Tablet | series TAB | ctx -]
+    L0  HIDE+[?] 941                                   | COM NUM(941)
+    L1  HIDE+B 35                                      | COM NUM(35)
+  MA6b       [Tablet | series TAB | ctx -]
+    L0  HIDE+[?] 620                                   | COM NUM(620)
+  MA6c       [Tablet | series TAB | ctx -]
+    L0  HIDE+B 4                                       | COM NUM(4)
+    L1  HIDE+[?] 87                                    | COM NUM(87)
+    L2  HIDE+[?] 233                                   | COM NUM(233)
+  MA6d       [Tablet | series TAB | ctx -]
+    L0  HIDE+[?] 200                                   | COM NUM(200)
+
+  CLUSTER MA9:
+  MA9        [Tablet | series TAB | ctx MMIII | Malia Palace Room III 8]
+    L0  2000                                           | NUM(2000)
+
+  -- INSTRUMENTS (W-series): 2 records --
+  MAWc7      [Roundel | series Wc | ctx MMIIIB | Malia Palace Room III 8]
+    L0  HIDE+[?]                                       | COM
+  MAWc<5>    [Roundel | series Wc | ctx -]
+    L0  A-SA-DA-KA                                     | PN
+    L1  GRA+E 4                                        | COM NUM(4)
+
+  -- NON-ADMIN register (Z-series; outside every regime statistic) --
+    MAZb15     [Clay vessel | ctx -] *405-VS-*906
+    MAZb8      [Clay vessel | ctx LMIA] JA-SA
+    MAZe11     [Architecture | ctx -] QE-SI-TE
+
+1.2  THE HIDE ECONOMY
+
+  Corpus-wide census of HIDE-bearing tokens (all 1721 records):
+    MA4a       Malia          Tablet                     TA-HIDE+B
+    MA4a       Malia          Tablet                     HIDE+L
+    MA4a       Malia          Tablet                     HIDE+SA+L
+    MA4a       Malia          Tablet                     HIDE+SA+B
+    MA4b       Malia          Tablet                     HIDE+[?]
+    MA6a       Malia          Tablet                     HIDE+[?]
+    MA6a       Malia          Tablet                     HIDE+B
+    MA6b       Malia          Tablet                     HIDE+[?]
+    MA6c       Malia          Tablet                     HIDE+B
+    MA6c       Malia          Tablet                     HIDE+[?]
+    MA6c       Malia          Tablet                     HIDE+[?]
+    MA6d       Malia          Tablet                     HIDE+[?]
+    MAWc7      Malia          Roundel                    HIDE+[?]
+    PH10       Phaistos       Label                      HIDE+[?]
+    PH12a      Phaistos       Lames (short thin tablet)  VIR+[?]-*339-HIDE+[?]
+    PH13a      Phaistos       Lames (short thin tablet)  HIDE+[?]-*328
+    PH15b      Phaistos       Lames (short thin tablet)  HIDE+[?]
+  -> 17 HIDE tokens corpus-wide: {'Malia': 13, 'Phaistos': 4}
+     Malia holds the hide ledger; Phaistos holds a 4-token trace
+     (3 Lames + 1 Label, all HIDE+[?] forms); HT/KH/ZA: ZERO.
+
+  MA hide-attributed quantities (r543 first-commodity attribution,
+  no hoisting; per line):
+    MA4a     L1   HIDE+L 120                         -> 120
+    MA4a     L2   HIDE+SA+L 53                       -> 53
+    MA4a     L3   HIDE+SA+B 30                       -> 30
+    MA4b     L0   A-JA HIDE+[?] 123                  -> 123
+    MA6a     L0   HIDE+[?] 941                       -> 941
+    MA6a     L1   HIDE+B 35                          -> 35
+    MA6b     L0   HIDE+[?] 620                       -> 620
+    MA6c     L0   HIDE+B 4                           -> 4
+    MA6c     L1   HIDE+[?] 87                        -> 87
+    MA6c     L2   HIDE+[?] 233                       -> 233
+    MA6d     L0   HIDE+[?] 200                       -> 200
+  -> hide-attributed total: 2446 units over 11 lines (clusters MA4, MA6
+     + the MAWc7 roundel carries HIDE+[?] with no written numeral).
+     NOTE the line 'TA-HIDE+B 15' (MA4a L0): TA-HIDE+B is a
+     syllabic+commodity compound (MIX), so its 15 is NOT attributed
+     under the no-hoisting rule -- the magnitude floor including it
+     and the bare 160 on MA4b is 2621.
+
+  INTEGER-ONLY CHECK (every numeral on every MA record, BOTH streams):
+    numeral tokens on MA records: 31   distinct values: [1, 2, 3, 4, 5, 6, 15, 30, 35, 53, 87, 120, 123, 160, 200, 233, 620, 941, 2000]
+    transliteration-side fraction tokens: 0
+    words-stream fraction-block codepoints: 1
+      MAZb15     glyph='𐚥𐝇' tw='*405-VS-*906'  <- the r541 SS1.3 case: a fraction-
+        block codepoint used in a SIGN-SEQUENCE reading on a clay
+        vessel (non-metrological); NOT a quantity.
+    => zero-fractions CONFIRMED beyond the r541/r543 sampling: not a
+       single metrological fraction in either stream, on any MA
+       support, admin or not.  All quantities are integers; the
+       weight-label 'double mina' is also absent.  (r541: stratified
+       P(0 fraction lines)=0.16 -- composition+power, not proof of
+       ignorance; the statement certified here is the FACT of zero.)
+
+1.3  LETTER-GRADE TRANSFER (r546 lead, listed form-by-form)
+
+  MA ligature forms (complete):
+    HIDE+[?]       x7
+    *412+E         x3
+    HIDE+B         x2
+    *413+SU        x1
+    *405+Ω         x1
+    *402+A         x1
+    TI+*412VAS     x1
+    *414+F         x1
+    *414+[ ]       x1
+    TA-HIDE+B      x1
+    HIDE+L         x1
+    HIDE+SA+L      x1
+    HIDE+SA+B      x1
+    GRA+E          x1
+
+  The grade-letter parallels (corpus-wide; full unit forms whose
+  adjunct set contains the letter -- so compounds are shown as
+  written, not collapsed):
+    +B : HT: GRA+B x2;  MA: HIDE+B x3, HIDE+SA+B x1
+    +L : HT: GRA+K+L x3;  MA: HIDE+L x1, HIDE+SA+L x1
+    +E : HT: CYP+E x2, OLE+E x4;  KH: CYP+E x12;  KY: GRA+E x1;  MA: *412+E x3, GRA+E x1
+    +F : HT: GRA+F x2;  KH: GRA+F x2;  MA: *414+F x1
+
+  READING: B and L are GRA sub-type letter-grades at HT (GRA+B; L
+  only inside the compound GRA+K+L); Malia attaches BOTH to HIDE
+  (HIDE+B x3 incl. the TA- compound, HIDE+L, and the site-novel
+  compounds HIDE+SA+B / HIDE+SA+L -- the r546 formation residue).
+  E is a CYP/OLE adjunct at HT/KH; Malia (and Kythera) attach it to
+  GRA (MAWc<5> GRA+E -- a combination HT itself never writes) and MA
+  alone to *412.  F (GRA at HT/KH) appears at MA on *414.  Shared
+  adjunct PALETTE, local COMBINATIONS -- the r546 two-layer result,
+  instantiated at Malia on its own commodity.
+
+1.4  TOTAL-LIKE / CLOSING STRUCTURES  (r459 logic without KU-RO)
+
+  Operators: 0 tokens on all MA records (KU-RO/KI-RO/PO-TO-KU-RO/
+  SA-RA2/A-DU all absent; binomial P(0 of 6 clusters at the HT
+  any-operator rate 0.347) = 0.078 -- an UNDERPOWERED absence (r543).
+
+  (i) BARE-NUMERAL lines (no name, no commodity -- the only total-
+      candidate SHAPE Malia offers):
+      MA10b    L2   value=4      
+      MA4b     L1   value=160    
+      MA9      L0   value=2000   
+
+  (ii) ARITHMETIC: does any bare number (or any line value) equal the
+       sum of the other entries on its document / cluster?
+
+       unit             n  values                         final=sum first=sum any=rest 
+       MA10a            3  2 4 4                          no        no        no       
+       MA10b            5  1 3 4 2 2                      no        no        no       
+       MA10c            2  2 3                            --        --        --       
+       MA2b             3  4 1 2                          no        no        no       
+       MA2c             2  3 6                            --        --        --       
+       MA4a             4  15 120 53 30                   no        no        no       
+       MA4b             2  123 160                        --        --        --       
+       MA6a             2  941 35                         --        --        --       
+       MA6c             3  4 87 233                       no        no        no       
+       MA10 (cluster)  10  2 4 4 1 3 4 2 2 2 3            no        no        no       
+       MA2 (cluster)    6  5 4 1 2 3 6                    no        no        no       
+       MA4 (cluster)    6  15 120 53 30 123 160           no        no        no       
+       MA6 (cluster)    7  941 35 620 4 87 233 200        no        no        no       
+       -> 0 arithmetic hit(s) on 13 testable units: NO embedded or
+          closing total verifies at Malia.  Specifically: MA4b 160 !=
+          123 (own face), != 341 (cluster sum of the other entries).
+
+  (iii) MA9 -- the bare "2000" single-token tablet (ctx MMIII, Malia
+        Palace Room III 8, same findspot as the MAWc7 hide roundel):
+        2000 vs cluster sums: MA6=2120, MA4=501, MA4+MA6=2621,
+        hide-attributed total=2446.  No exact match: a ROUND-NUMBER
+        TALLY shape (one huge round figure on its own tablet), not a
+        verifiable total.  Closest analogue in the dossier: TY3b
+        '220' (Sec. 3.2).
+
+  (iv) POSITIONAL test (is the LAST quantity the strict document
+       maximum more often than position-shuffling predicts? -- the
+       weakest echo of r459 closing logic; B=2000):
+       docs with >=2 quantities: 9; last-is-strict-max observed 4;
+       null mean 3.13; perm p(>=obs) = 0.386  -> NO positional-total
+       signal.
+
+  VERDICT (closing structures): Malia shows NO local total word, no
+  closing arithmetic, and no positional total pattern.  What it does
+  show is the round-number tally shape (MA9 2000) and one unresolved
+  bare number (MA4b 160).  The hide ledger is an ENTRY register, not
+  a balanced account -- consistent with r543: the chancery layer is
+  an HT institution, absent here even in local-substitute form.
+
+1.5  ENTRY TEMPLATE ON THE MA PAIRS  (r543 method, every entry shown)
+
+    MA10a    RU *413+SU 2                         -> CLF<NUM
+    MA10a    *412+E 4                             -> CLF<NUM
+    MA10a    *659 4                               -> CLF<NUM
+    MA10b    DU-PI-TE-WA *405+Ω 1                 -> PN<CLF<NUM
+    MA10b    *412+E 3                             -> CLF<NUM
+    MA10b    *402+A 2                             -> CLF<NUM
+    MA10c    *412+E 2                             -> CLF<NUM
+    MA10c    *659 3                               -> CLF<NUM
+    MA1a     *903-I-DU-WI *47                     -> PN<CLF
+    MA1b     A-MA *47                             -> PN<CLF
+    MA2a     DU-RA 5                              -> PN<NUM
+    MA2b     RE-TI 4                              -> PN<NUM
+    MA2b     JA-KU 2                              -> PN<NUM
+    MA2c     U-NA-NA 3                            -> PN<NUM
+    MA2c     JA-MA-U-TI 6                         -> PN<NUM
+    MA4a     HIDE+L 120                           -> COM<NUM
+    MA4a     HIDE+SA+L 53                         -> COM<NUM
+    MA4a     HIDE+SA+B 30                         -> COM<NUM
+    MA4b     A-JA HIDE+[?] 123                    -> PN<COM<NUM
+    MA6a     HIDE+[?] 941                         -> COM<NUM
+    MA6a     HIDE+B 35                            -> COM<NUM
+    MA6b     HIDE+[?] 620                         -> COM<NUM
+    MA6c     HIDE+B 4                             -> COM<NUM
+    MA6c     HIDE+[?] 87                          -> COM<NUM
+    MA6c     HIDE+[?] 233                         -> COM<NUM
+    MA6d     HIDE+[?] 200                         -> COM<NUM
+
+  multi-slot entries=26  concordant/discordant=30/0  C=1.0000
+  permutation p=0.00050 (B=2000)
+  -> every testable Malia entry follows the pan-Cretan slot order
+    (PN < CLF < COM < NUM); the island template is intact at MA.
+
+1.6  NAME TEXTURE (descriptive; r545 power bar is 30 types, MA is far
+     below it)
+
+    type (admin)       occMA occCorpus  hapax  sites attested
+    *404-VS                1         1      Y  MA
+    *903-I-DU-WI           1         1      Y  MA
+    A-JA                   1         3      -  MA PE SY
+    A-MA                   1         3      -  HS MA ZA
+    A-SA-DA-KA             1         1      Y  MA
+    DU-PI-TE-WA            1         1      Y  MA
+    DU-RA                  1         1      Y  MA
+    JA-KU                  1         1      Y  MA
+    JA-MA-U-TI             1         1      Y  MA
+    QE-DE-MI-NU            2         2      -  MA
+    RE-TI                  1         2      -  MA MI
+    U-NA-NA                1         1      Y  MA
+    -> 12 PHONO types on MA admin records (r543 grid: 12 / 67% /
+       75%), of which 8 corpus-hapax and 9 MA-exclusive.  CAVEAT:
+       two of the 12 are star-headed sequences (*404-VS is the
+       vessel-sign series, *903-I-DU-WI is star-headed) -- the ported
+       classifier admits them as PHONO (same artifact flagged for the
+       roundel grammar, Sec. 2.2); the syllabic name stock proper is
+       10 types.  Cross-site overlaps: A-JA (also Petras inked +
+       Syme cult), A-MA (also a ZA ledger + Haghios Stephanos), RE-TI
+       (also a Milos vessel).  QE-DE-MI-NU repeats on BOTH faces of
+       the MA1 bar (an intra-document repeat, not a roster).  The MA
+       name stock sits inside the pan-Cretan texture as far as 10-12
+       types can show; nothing site-anomalous is detectable at this N
+       (descriptive only -- no r545-style test is possible).
+
+    Non-admin MA words for completeness: JA-SA (MAZb8 vessel; also
+    Iouktas/Phaistos/Samothrace), QE-SI-TE (MAZe11 architecture,
+    hapax).
+
+1.7  MALIA VERDICT
+
+  Pre-registered rule: OWN-REGIME call needs (i) FAR-FROM-ALL
+  reproduced, (ii) >=3 site-peculiar categorical markers, (iii) the
+  pan-Cretan layer intact; full REGIME status additionally needs
+  >=10 tablet clusters.
+
+  (i)   FAR-FROM-ALL reproduced: min d = 0.372 (vs KH 0.390 / HT 0.475),
+        >= the smallest inter-anchor gap 0.349.  YES.
+  (ii)  site-peculiar markers: [1] hide-led ledger (13/17 of the
+        corpus HIDE tokens; 2446 attributed units; HT/KH/ZA hold zero
+        hide); [2] integer-only books -- zero fractions in both
+        streams on every support (unique among sites with >=30
+        quantity lines); [3] letter-grade transfer B/L->HIDE (the
+        HIDE-grade forms exist nowhere else) and E->GRA (elsewhere
+        only on a Kythera object); [4] bar-heavy supports (3-sided
+        x5 + 4-sided x4 of 17 ledger records); [5] no instrument
+        bench (2 roundels), no operators.  >=3: YES.
+  (iii) pan-Cretan layer intact: template C=1.0 on 30/0 pairs
+        (p<.001), shared syllabary, shared adjunct palette, name
+        overlap with the island stock.  YES.
+  mass: 6 tablet clusters, 39 ledger lines -- BELOW the regime bar.
+
+  >>> MALIA VERDICT: OWN-REGIME CANDIDATE (hide-ledger specialist
+      office inside the pan-Cretan writing koine), UNDERPOWERED to
+      crown as a fourth regime at 6 clusters.  The label UNDERPOWERED-
+      SATELLITE is REJECTED: a satellite needs an anchor to orbit,
+      and Malia is far from all three on every testable axis.
+
+==============================================================================
+2.  THE KNOSSOS DOSSIER  (research question b)
+==============================================================================
+
+2.1  EVERY KNOSSOS ADMIN DOCUMENT
+
+  -- LEDGER (tablet series): 12 records in 7 clusters --
+  supports: {'Tablet': 9, 'Lames (short thin tablet)': 3}
+
+  CLUSTER KN1:
+  KN1a       [Tablet | series TAB | ctx -]
+    L0  JA-KU-TI E 240                                 | PN SIGN NUM(240)
+  KN1b       [Tablet | series TAB | ctx -]
+    L0  JA-DU-RA-TI E 105                              | PN SIGN NUM(105)
+
+  CLUSTER KN2:
+  KN2        [Tablet | series TAB | ctx -]
+    L0  RU-NA 2                                        | PN NUM(2)
+    L1  *118 3                                         | CLF NUM(3)
+    L2  I+*301 5                                       | CLF NUM(5)
+    L3  𐝫                                              | DMG[dmg]
+
+  CLUSTER KN22:
+  KN22a      [Lames (short thin tablet) | series TAB | ctx -]
+    L0  SU-JU-TA 20                                    | PN NUM(20)
+    L1  KA-JE                                          | PN
+  KN22b      [Lames (short thin tablet) | series TAB | ctx -]
+    L0  PO-DI-PA₃ 110                                  | PN NUM(110)
+  KN22c      [Lames (short thin tablet) | series TAB | ctx -]
+    L0  MA-SU-MI 𐄁 𐝫 𐄁 NA                              | PN DMG[dmg] SIGN
+    L1  𐝫                                              | DMG[dmg]
+
+  CLUSTER KN28:
+  KN28a      [Tablet | series TAB | ctx -]
+    L0  𐝫                                              | DMG[dmg]
+    L1  𐝫                                              | DMG[dmg]
+    L2  *22F 1                                         | CLF NUM(1)
+    L3  *310 9                                         | CLF NUM(9)
+    L4  GRA 5                                          | COM NUM(5)
+    L5  𐝫                                              | DMG[dmg]
+  KN28b      [Tablet | series TAB | ctx -]
+    L0  𐝫                                              | DMG[dmg]
+    L1  𐝫                                              | DMG[dmg]
+    L2  TE 𐝊𐝫                                          | SIGN DMG[dmg]
+    L3  3                                              | NUM(3)
+    L4  SU+MI 𐝊𐝫                                       | PHO DMG[dmg]
+    L5  𐝫                                              | DMG[dmg]
+
+  CLUSTER KN32:
+  KN32a      [Tablet | series TAB | ctx -]
+    L0  𐝫                                              | DMG[dmg]
+    L1  A-PA                                           | PN
+    L2  A-KA-TA                                        | PN
+    L3  𐝫                                              | DMG[dmg]
+  KN32b      [Tablet | series TAB | ctx -]
+    L0  𐝫                                              | DMG[dmg]
+    L1  TE                                             | SIGN
+    L2  SA-PU                                          | PN
+    L3  PA                                             | SIGN
+    L4  JA-SU                                          | PN
+    L5  𐝫                                              | DMG[dmg]
+
+  CLUSTER KN49:
+  KN49       [Tablet | series TAB | ctx -]
+    L0  𐄁 L                                            | SIGN
+
+  CLUSTER KN54:
+  KN54       [Tablet | series TAB | ctx -]
+    L0  𐝫                                              | DMG[dmg]
+    L1  PU-RA                                          | PN
+    L2  *131C ¹⁄₁₆                                     | CLF NUM(1/16)
+    L3  𐝫                                              | DMG[dmg]
+
+  -- INSTRUMENTS (W-series): 13 records --
+  KNWa50     [Nodule | series Wa | ctx -]
+    L0  *301                                           | CLF
+  KNWa51     [Nodule | series Wa | ctx -]
+    L0  MI                                             | SIGN
+  KNWb33     [Sealing | series Wb | ctx -]
+    L0  QA-KI                                          | PN
+    L1  NU-SE                                          | PN
+  KNWb50     [Sealing | series Wb | ctx -]
+    L0  *301                                           | CLF
+  KNWb51     [Sealing | series Wb | ctx -]
+    L0  𐄁                                              | (rule/divider only)
+  KNWc23     [Roundel | series Wc | ctx -]
+    L0  RA₂                                            | SIGN
+  KNWc26     [Roundel | series Wc | ctx -]
+    L0  RU-JA NI-PI                                    | PN PN
+  KNWc29     [Roundel | series Wc | ctx MMIIIB]
+    L0  *21M                                           | CLF
+  KNWc3      [Roundel | series Wc | ctx MMIIIB]
+    L0  KA-I-KA                                        | PN
+  KNWc30     [Roundel | series Wc | ctx MMIIIB]
+    L0  JA-RA                                          | PN
+  KNWc42     [Roundel | series Wc | ctx -]
+    L0  NA O                                           | SIGN SIGN
+  KNWc43     [Roundel | series Wc | ctx -]
+    L0  𐝫 𐄁                                            | DMG[dmg]
+  KNWc48     [Roundel | series Wc | ctx -]
+    L0  TE                                             | SIGN
+
+  KN tablet damage: 17 of 38 content lines / 7 of 12 records carry
+  the lacuna mark in the transliteration (KN49's lone fraction sign
+  is glyph-eroded as well, r547 layer (iii)) -- the KN ledger is a
+  pile of broken edges; q-rate and genre cells inherit that.
+
+2.2  KN ROUNDELS vs THE KH WHAT-GRAMMAR  (r467/r450 mirror, content
+     level -- the test r543 could not run)
+
+  Filler classes use the r467-mirror definition (stated): WORD = a
+  PURE multi-sign syllabic word; the *4NN-VS vessel signs, *NNN ids
+  and star-headed sequences are STAR (object-class) -- NB the ported
+  r543 ledger classifier calls '*411-VS' PHONO, which is right for
+  slot grammar but would inflate the WHO-rate here; both sides of
+  every comparison below use the SAME stricter rule.
+
+  Each KN roundel:
+    KNWc23   ctx=-       RA₂                    -> SIGN  [sole]
+    KNWc26   ctx=-       RU-JA NI-PI            -> WORD WORD
+    KNWc29   ctx=MMIIIB  *21M                   -> STAR  [sole]
+    KNWc3    ctx=MMIIIB  KA-I-KA                -> WORD  [sole]
+    KNWc30   ctx=MMIIIB  JA-RA                  -> WORD  [sole]
+    KNWc42   ctx=-       NA O                   -> SIGN SIGN
+    KNWc43   ctx=-       𐝫                      -> (no clean content)
+    KNWc48   ctx=-       TE                     -> SIGN  [sole]
+
+  Same-classifier comparison (this round, all three computed fresh;
+  r467 calibration with its broader word class: KH PN/word 5.9%,
+  HT 75.0%):
+    feature                     KN(n=8)  KH(n=101)   HT(n=23)
+    sole-token                  5 (62%)   95 (94%)    7 (30%)
+    word-bearing (WHO)          3 (38%)     1 (1%)   15 (65%)
+    star/object (WHAT)          1 (12%)   73 (72%)    6 (26%)
+    commodity                    0 (0%)   10 (10%)    6 (26%)
+    numeral-bearing              0 (0%)     0 (0%)     2 (9%)
+
+  KH word-bearing roundels verbatim (the comparison base):
+    KHWc2005   KA-NA-NI-TI
+
+  WORD-RATE test (KN 3/8 vs KH 1/101; KN denominator includes its
+  one damaged-empty roundel -- conservative):
+    binomial P(>= 3 of 8 at the KH rate 0.010) = 0.0001
+    Fisher/hypergeometric P(>= 3 | pooled) = 0.0010
+    -> KN roundels carry syllabic words at a rate BEYOND-SAMPLING
+       against the KH WHAT-discipline (both exact tests <= 0.05;
+       n=8: read as a strong lean, not a law).
+
+  FILLER-INVENTORY overlap: KN fillers = *21M, JA-RA, KA-I-KA, NA, NI-PI, O, RA2, RU-JA, TE
+    shared with the 101-roundel KH inventory: O (KH x11)
+    -> overlap is the single sign 'O' (inside the 2-token KNWc42
+       'NA O'); NONE of KH's workhorse fillers (*411-VS, *164,
+       *301+*311, *86+*188, VIR+KA, *4NN-VS...) occurs at KN.
+
+  CHRONOLOGY of the roundel benches (context field, where given):
+    KH             {'LMIB': 83, '-': 16, 'LMIIIA': 1, 'Geometric': 1}
+    KN             {'-': 5, 'MMIIIB': 3}
+    HT             {'LMIB': 23}
+    MA             {'MMIIIB': 1, '-': 1}
+    GO             {'-': 2, 'LMIB': 1}
+    -> every DATED KN roundel is MMIIIB; the KH bench is LMIB (83
+       dated).  Where datable, the KN roundels PREDATE the Khania
+       system by at least one ceramic phase -- "KN follows KH" is
+       chronologically strained too (5/8 KN roundels undated: hedge).
+
+2.3  THE OTHER KN INSTRUMENTS (nodules / sealings)
+
+    KN nodules/sealings: Wa50=*301, Wa51=MI, Wb50=*301, Wb33=QA-KI//
+    NU-SE, Wb51=(divider only).  *301 is THE nodule payload of the
+    HT WHO-system (x225 on 858 HT Wa nodules, its top sign, r450/
+    r464); the same bare-*301 nodule habit shows at KH (Wa: *301 x3; Wc: *301+*311 x9, MI+*301 x2).
+    On the KH ROUNDELS *301 is only ever ligated (*301+*311, MI+
+    *301).  KN2 also books I+*301 as a ledger item.  So KN's non-
+    roundel instruments follow the pan-Cretan (HT-dominant) nodule
+    payload idiom, while its roundels do not follow KH -- a mixed
+    idiom either way.  (n=5 instruments beyond the roundels:
+    descriptive.)
+
+2.4  THE KN TABLETS / BARS -- series and content
+
+    KN1 (a/b)  : one entry per face, PN + syllabogram E + a LARGE
+                 integer (240; 105).  The E is the SYLLABOGRAM
+                 U+10621 in the words stream, NOT the fraction sign
+                 (checked codepoint-wise) -- a unit-or-list marker
+                 slot, not metrology.  The two faces repeat one
+                 template: the most ledger-like KN piece.
+    KN2        : 3 one-line entries (RU-NA 2 / *118 3 / I+*301 5).
+                 NB 5 = 2+3 -- the only final=sum hit in the whole
+                 minor-site scan (Sec. 3.5); on values this small it
+                 is a curiosity, not a closure (P~1/3 given the
+                 multiset; no total word).
+    KN22 (a-c) : Lames; PN + integer rows (SU-JU-TA 20; PO-DI-PA3
+                 110) -- roster scraps.
+    KN28 (a/b) : broken commodity ledger: *22F 1, *310 9, GRA 5;
+                 face b carries the L3 fraction sign twice (KN-
+                 exclusive in the corpus, r541; single doc).
+    KN32 (a/b) : word-list scrap, NO numerals (A-PA, A-KA-TA / TE,
+                 SA-PU, PA, JA-SU).
+    KN49       : fraction scrap: divider + L (fraction glyph 𐝈,
+                 damaged).
+    KN54       : PU-RA / *131C 1/16 (the K=1/16 rung).
+    -> a HETEROGENEOUS handful: one big-magnitude PN ledger, roster
+       scraps, one grain fragment, fraction scraps from the rare tail
+       (L, L3, K) -- the polycentric-metrology point of r541 (KN
+       holds signs HT lacks), in 13 quantity lines.
+
+2.5  THE NON-ADMIN KNOSSOS REGISTER (kept separate per the gate)
+
+    KHZc106    [Inked inscription  ctx -      ] SA-SA-RA-ME
+    KNZa10     [Stone vessel       ctx LMIA   ] TA-NU-MU-TI 𐄁 JA-SA-SA-RA-MA // NA 𐄁 DA-WA 𐄁 DU-
+    KNZa17     [Stone vessel       ctx -      ] JA-QE 𐄁
+    KNZa18     [Stone vessel       ctx -      ] 𐄁 JA 𐄁 𐝫 𐄁 JA 𐄁 JA-WA 𐄁
+    KNZa19     [Stone vessel       ctx -      ] KE-JU-MI 𐄁 // — // *118-MI-NA
+    KNZb20     [Clay vessel        ctx LMIA   ] NA-A-PA₃
+    KNZb34     [Clay vessel        ctx -      ] VIN+TE
+    KNZb35     [Clay vessel        ctx -      ] JA-DI-WI OLE 100 // NI 2  <- commodity+quantity OUTSIDE the admin gate
+    KNZb4      [Clay vessel        ctx -      ] JU 𐄁 JA-SI 𐄁 SI
+    KNZb40     [Clay vessel        ctx -      ] A-PA-KI // U-NA-A
+    KNZb5      [Clay vessel        ctx MMIIIB ] A-TU-RI-SI-TI 𐄁
+    KNZb52     [Clay vessel        ctx LMIA   ] ZU-RI-NI-MA
+    KNZb56     [Clay vessel        ctx -      ] RO-VIR+KA
+    KNZb<27>   [Clay vessel        ctx MMIIIB ] DI-NA-U 𐄁 VIN 17  <- commodity+quantity OUTSIDE the admin gate
+    KNZb<36>   [Clay vessel        ctx -      ] VIN
+    KNZb<37>   [Clay vessel        ctx -      ] VIN
+    KNZb<38>   [Clay vessel        ctx -      ] VIN
+    KNZb<39>   [Clay vessel        ctx -      ] NI
+    KNZc6      [Inked inscription  ctx -      ] *34-TI-RI-A-DI-DA-KI-TI-PA-KU 𐄁 // NI-JA-NU 𐄁 //
+    KNZc7      [Inked inscription  ctx -      ] A-KA-NU-ZA-TI 𐄁 DU-RA-RE 𐄁 A-ZU-RA 𐄁 // JA-SA-RA
+    KNZd46     [Graffito           ctx -      ] PU
+    KNZe16     [Architecture       ctx -      ] A-PI
+    KNZe44     [Architecture       ctx -      ] I-WA-JA
+    KNZe45     [Architecture       ctx -      ] KA-SI-A-TE
+    KNZe49     [Architecture       ctx -      ] KE-SI-TE
+    KNZe56     [Architecture       ctx -      ] O-DA
+    KNZf13     [Metal object       ctx LMIA   ] A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU
+    KNZf31     [Metal object       ctx -      ] SI-SI-ZA-NE-*310 𐄁 DA-DU-MI-NE 𐄁 QA-MI-*47-NA-RA
+    KNZg55     [Stone object       ctx LMI    ] JA-SA-JA
+    KNZg57a    [ivory object       ctx -      ] *401+RU *652 *653 *401+RU *418+L2 𐝫 𐝫 𐝫 𐝫 NI 𐝫 𐝫
+    KNZg57b    [ivory object       ctx -      ] 
+    KNZg58     [ivory object       ctx -      ] 
+    KNZg<21>   [Stone object       ctx LMIA   ] *528
+    KNsceau    [Tablet             ctx -      ] 
+
+    Notes: the quantity-bearing CLAY VESSELS (KNZb<27> DI-NA-U VIN 17;
+    KNZb35 JA-DI-WI OLE 100 / NI 2) are storage-jar marks -- commodity
+    practice on objects, not ledger administration; they stay outside
+    the regime statistics (same rule as everywhere).  The libation-
+    formula stone vessels (KNZa10 ... JA-SA-SA-RA-MA), the inked
+    cups (KNZc6/7), and the metal objects (KNZf13/31, long name
+    strings) are the cult/object register.  DATA QUIRK flagged: the
+    record 'KHZc106' (inked, SA-SA-RA-ME) carries a KH id-prefix but
+    site='Knossos' -- an id/site mismatch in the source; non-admin
+    either way, so no regime statistic moves.
+
+2.6  KNOSSOS VERDICT
+
+  Pre-registered rule: KH-SATELLITE needs the bench lean AND a
+  content match of the roundel grammar.
+    bench lean   : YES -- Wc=8 of 13 instruments (the r543 signal).
+    content match: NO  -- word-rate 3/8 vs KH 1/101 beats sampling
+                   (binom p=0.0001 / Fisher p=0.0010); filler overlap
+                   with the KH WHAT-inventory = the one sign 'O';
+                   dated KN roundels are MMIIIB, at least a phase
+                   EARLIER than the LMIB KH bench.
+    plus: the bare-*301 nodule/sealing pair follows the pan-Cretan
+    (HT-dominant) nodule-payload idiom, not anything KH-specific;
+    the tablets are heterogeneous shared-format scraps with a rare-
+    tail fraction repertoire (L, L3, K).
+
+  >>> KNOSSOS VERDICT: KH-SATELLITE NOT CONFIRMED.  OWN-USE small
+      node: an early (MMIIIB-leaning) roundel habit with its own
+      filler vocabulary, a trace of HT-idiom nodule practice, and
+      generic shared-format ledger scraps.  r543's "leans KH" was
+      bench COMPOSITION; at content level Knossos is UNPLACED --
+      and at 7 tablet clusters it stays UNDERPOWERED for anything
+      stronger.
+
+==============================================================================
+3.  THE SATELLITES  (research question c; lighter, document-anchored)
+==============================================================================
+
+3.1  ARKHALKHORI -> ZA  (r543 d=0.084: what drives it)
+
+  Per-feature decomposition (Sec. 0 table, restated): ARKH is a ZA
+  TWIN on tok/line (1.406 vs 1.405, delta/range=0.001), q-rate (0.507
+  vs 0.543), wd-dens (0.058 vs 0.065), frac-share (0.108 vs 0.097)
+  and op-rate (0 vs 0.032); the one moderate gap is logix (0.364 vs
+  0.272).  Against HT the gaps are op-rate/q-rate/tok-line; against
+  KH they are frac-share and logix.  So the ZA-ward verdict is not
+  one lucky feature: FIVE of six testable axes sit on top of Zakros.
+
+  Document texture: 10 tablets / 7 clusters; GRA-led ladder; no
+  W-series instrument at all (the only >=7-cluster site with NONE);
+  scribe attributions: {'ARKH Scribe 1': 5} -- ARKH Scribe 1 covers 5 records / 3
+  clusters, the largest single-hand share at any minor site (r494
+  field, descriptive).  ARKH5 opens with A-DU-NI-TA-NA 41 -- an
+  r544 FAMILY CANDIDATE (prefix hapax; R523 onset-coincidence hedge
+  applies), heading a quantified GRA list; ARKH2 has KU-RA (NOT
+  KU-RO -- different word, no operator reading).
+
+  >>> ARKH VERDICT: CONFIRMED ZA-shaped, i.e. the island-default
+      shared-format ledger run without chancery or instruments
+      (r543's reading, now feature-decomposed).  "ZA-ward" remains
+      format-similarity, not affiliation with Zakros.
+
+3.2  TYLISSOS: AN HT SATELLITE SPECIFICALLY?
+
+  (i) the OLE-adjunct paradigm (r546 lead, full table):
+      HT             A x2 DI x12 E x4 KI x17 MI x15 NE x4 QE+DI x1 RA x1 RI x3 TA x3 TU x2 U x19
+      TY             KI x3 KI+ME x1 KI+U x1 MI x5 NE x1 QIf x2 TU x1 U x3
+      KH             RI x1 TA x5
+      ZA             KI x1
+      TY n KH = {} (DISJOINT; r546 doc-perm p=0.032)
+      TY n HT = ['KI', 'MI', 'NE', 'TU', 'U'] -- 5 of TY's 8 forms inside the HT paradigm;
+      TY-novel: ['KI+ME', 'KI+U', 'QIf'] (KI-compounds + QIf -- extensions OF the HT
+      forms, not a different system).
+  (ii) A-DU on TY3a in the HT construction (r544): line "A-DU 𐄁 𐝫
+       OLE+KI 51" = the HT92-type heading (A-DU + commodity + qty);
+       KO-A-DU-WA on the same tablet.  The only operator-family
+       token at any minor site except KH.
+  (iii) full spine co-use D,E,J on TY3a (r541 T1[U]); fraction excess
+       rides on this one tablet (r541: +16.6 pts, p=0.013, sub-bar).
+  (iv) entry template C=1.0 on 38/0 pairs (r543).
+  (v)  TY2 is the OTHER Tylissos book: the *309 series (11 tokens,
+       site-exclusive sign family) with LARGE integers (500, 290,
+       250, 160, 100...) -- a local census register on the shared
+       format.
+  (vi) the TY3b trailing bare "220": cluster TY3 surviving entry sum
+       = 175+3/20 (damage: several OLE lines lack numerals, one lacuna on
+       the A-DU line) -- 220 EXCEEDS the surviving sum, so a tablet-
+       level total over partly lost entries is MAGNITUDE-COMPATIBLE
+       but arithmetically UNVERIFIABLE.  Same shape as MA9.
+
+  HT-specific markers count: paradigm-subset (i) + A-DU construction
+  (ii) + full-spine metrology shared with HT (iii) = 3 independent
+  markers (template (iv) is pan-Cretan, not HT-specific).
+
+  >>> TY VERDICT: HT-LEANING SATELLITE -- the only site that re-uses
+      HT's combination inventory (oil sub-typing) AND an HT heading
+      operator-family token; UNDERPOWERED as ever at 2-3 clusters,
+      and the lean is a PRACTICE link (oil-paradigm + heading), not
+      evidence of administrative dependency.
+
+3.3  PETRAS: WHAT KIND OF NODE?
+
+  The two tablets, printed:
+  PE1        [Tablet | series TAB | ctx -]
+    L0  U-KA-RE-A-SE-SI-NA                             | PN
+    L1  KU-PA-RI VIR+[?] 50                            | PN COM NUM(50)
+    L2  GRA+PA 26 ¹⁄₂                                  | COM NUM(26) NUM(1/2)
+    L3  E-KA VIR+[?] 72                                | PN COM NUM(72)
+    L4  GRA+PA 36                                      | COM NUM(36)
+  PE2        [Tablet | series TAB | ctx -]
+    L0  𐝫                                              | DMG[dmg]
+    L1  3 ¹⁄₃                                          | NUM(3) NUM(1/3)
+    L2  RU-PI-*305-MI 1 ¹⁄₈                            | PN NUM(1) NUM(1/8)
+    L3  A-*325-ZA ¹⁄₄                                  | PN NUM(1/4)
+    L4  A-RI-PA ¹⁄₄                                    | PN NUM(1/4)
+    L5  QA-QA-DA ¹⁄₂                                   | PN NUM(1/2)
+    L6  TO-ME ¹⁄₃                                      | PN NUM(1/3)
+    L7  TO-*49-RE 1                                    | PN NUM(1)
+    L8  𐝫                                              | DMG[dmg]
+
+  Instruments + duplicates:
+  PETSWc     [Roundel | series Wc | ctx -]
+      (no transliterated content)
+  PEWs       [Tablet | series Ws | ctx -]
+    L0  GRA-TI-E 1                                     | MIX NUM(1)
+  PEWy5      [Tablet | series Wy | ctx -]
+    L0  OLE-*307 1 ¹⁄₂                                 | MIX NUM(1) NUM(1/2)
+    PEZg5 (stone object, NON-admin) reads "OLE *307 1 ¹⁄₂" -- the
+    SAME text as PEWy5 "OLE-*307 1 ¹⁄₂" up to segmentation; with the
+    matching object number (5) this looks like a CATALOGUE DOUBLE of
+    one inscription (flagged; treated as one text, counted once in
+    any rate).
+
+  Content: PE1 = personnel+grain allocation (VIR+[?] 50 / 72 with
+  GRA+PA 26 1/2 / 36 under a long header word) -- GRA+PA is the
+  4-site ledger combination (HT/KH/ZA/PE, r546): Petras writes the
+  most-travelled grain sub-type there is.  PE2 = a name list at
+  SUB-UNIT grain quantities (1/8, 1/4, 1/4, 1/2, 1/3...) -- the full
+  binary spine {1/2,1/4,1/8} in one document (r541: the only non-HT
+  site with the triple; T1[U]); fraction saturation 8/13 quantity
+  lines (r541 excess +24.7 pts, p=0.0099, single-archive, sub-bar).
+  Instruments: 1 roundel (uninscribed), Ws + Wy singletons.
+
+  >>> PE VERDICT: a FINE-METROLOGY ALLOCATION NODE on the island-
+      default format: pan-Cretan combinations (GRA+PA, VIR), full
+      spine depth, no chancery, no bench.  r543's "indicative
+      nearest KH" rested on 2 features and is NOT supported by
+      content; grouped with the ZA-shaped default, UNDERPOWERED
+      (2 tablets).
+
+3.4  GOURNIA: ANYTHING TESTABLE?
+
+  GO2r       [Tablet | series TAB | ctx -]
+    L0  𐝫                                              | DMG[dmg]
+    L1  SI                                             | SIGN
+    L2  KA ¹⁄₈                                         | SIGN NUM(1/8)
+    L3  SI 2                                           | SIGN NUM(2)
+    L4  DA                                             | SIGN
+    L5  SI-DA-RO ¹⁄₄                                   | PN NUM(1/4)
+    L6  SE                                             | SIGN
+    L7  𐝫                                              | DMG[dmg]
+  GO2v       [Tablet | series TAB | ctx -]
+    L0  𐝫                                              | DMG[dmg]
+    L1  1 ¹⁄₈ DA RE 1 SE-SI 𐝫 𐝫                        | NUM(1) NUM(1/8) SIGN SIGN NUM(1) PN DMG[dmg] DMG[dmg]
+  GOWc1a     [Roundel | series Wc | ctx -]
+    L0  A-SA-SU-MA-I-SE                                | PN
+  GOWc1b     [Roundel | series Wc | ctx -]
+    L0  *23M 5                                         | CLF NUM(5)
+  GOWc3      [Roundel | series Wc | ctx LMIB]
+    L0  *809 𐄑,𐄈                                       | CLF NUM(22)
+
+  The one testable cell: GO roundels carry ON-TEXT numerals 2/3
+  (GOWc1b "*23M 5"; GOWc3 "*809" + Aegean glyphs 𐄑𐄈 = 22).  Corpus
+  roundel numeral rate outside GO = 0.034 (KH itself: 0/101 -- the
+  roundel quantity is the rim seal-count, OFF-text, r467).  Binomial
+  P(>=2 of 3 at the pooled rate) = 0.0034.
+  -> Gournia uses the roundel as a WRITTEN quantity carrier -- the
+     opposite of the KH discipline -- and GO2r shows E+F spine co-use
+     (r541 T1[U]).  n=5 admin records: every verdict UNDERPOWERED,
+     but the one cell that is testable says NOT-KH-style.
+
+  >>> GO VERDICT: UNPLACED (UNDERPOWERED); its roundel use deviates
+      from the KH receipt discipline rather than instantiating it.
+
+3.5  THE MINOR-SITE CLOSING-ARITHMETIC SCAN (all six dossier sites;
+     r459 logic without KU-RO; >=3 quantity lines per unit)
+
+     site           unit        n  values                     final=sum any=rest 
+     MA             MA10a       3  2 4 4                      no        no       
+     MA             MA10b       5  1 3 4 2 2                  no        no       
+     MA             MA2b        3  4 1 2                      no        no       
+     MA             MA4a        4  15 120 53 30               no        no       
+     MA             MA6c        3  4 87 233                   no        no       
+     KN             KN2         3  2 3 5                      YES       YES      
+     KN             KN28a       3  1 9 5                      no        no       
+     ARKH           ARKH2       4  5 12 6 4                   no        no       
+     ARKH           ARKH3a     10  1/5 3+1/5 2 2 2 13 2 2 2 3 no        no       
+     ARKH           ARKH3b      5  6 1 2 4 1                  no        no         [dmg]
+     ARKH           ARKH4a      3  5 4 5                      no        no       
+     ARKH           ARKH4b      5  10 10 9 3 3                no        no       
+     ARKH           ARKH5       4  41 7 40 6                  no        no       
+     TY             TY2        11  500 290 50 10 100 6 82 17  no        no       
+     TY             TY3a       15  15+1/4 22 5 3+1/2 7+1/2 51 no        no         [dmg]
+     TY             TY3b        5  6 4 11 2 220               no        no       
+     PE             PE1         4  50 26+1/2 72 36            no        no       
+     PE             PE2         7  3+1/3 1+1/8 1/4 1/4 1/2 1/ no        no       
+     GO             GO2r        3  1/8 2 1/4                  no        no       
+     -> 1 hit on 19 testable documents (KN2: 2+3=5, micro-values,
+        position-p ~ 1/3 given its multiset).  NO minor site shows a
+        closing-arithmetic habit; the two candidate "tally" numbers
+        (MA9 2000; TY3b 220) verify against nothing.  The r459
+        closing arithmetic stays an HT-(+1 PH)-only behaviour.
+
+==============================================================================
+4.  SYNTHESIS -- THE LABELED REGIME MAP  (research question d)
+==============================================================================
+
+  REGIME / NODE                ASSIGNMENT            BASIS (this round)
+  --------------------------------------------------------------------------
+  HT  chancery regime          ANCHOR
+    +- TY (Tylissos)           HT-leaning satellite  OLE paradigm subset
+                                [2-3 clusters, U]    + A-DU construction
+                                                     + full spine
+  KH  roundel-receipt regime   ANCHOR
+    +- (no confirmed satellite: KN re-labeled own-use; GO deviates;
+        the receipt regime looks like a KHANIA HOUSE SYSTEM in the
+        surviving corpus)
+  ZA  shared-format default    ANCHOR ("the island default", r543)
+    +- ARKH (Arkhalkhori)      CONFIRMED default     5/6 axes ZA-twin
+    +- PE (Petras)             default, metrology-   full spine triple,
+                                deep [2 tablets, U]  GRA+PA, no bench
+    +- THE / KE / PYR          presumed default      r543 scraps [U]
+  RESIDUALS RESISTING PLACEMENT:
+    MA (Malia)                 OWN-REGIME CANDIDATE  hide ledger,
+                                (hide specialist)    integer-only,
+                                [6 clusters]         grade-transfer,
+                                                     bars, no bench
+    KN (Knossos)               OWN-USE / UNPLACED    bench leans KH,
+                                [7 clusters]         content does not;
+                                                     MMIIIB roundels
+    GO (Gournia)               UNPLACED [U]          roundels carry
+                                                     on-text numerals
+    PH (Phaistos)              fourth-configuration  r543 (not re-
+                                candidate            opened here)
+  --------------------------------------------------------------------------
+
+  WHAT CHANGED vs r543: (1) MA is upgraded from "FAR-FROM-ALL +
+  best own-regime candidate" to a documented OWN-REGIME CANDIDATE
+  with five named site-peculiar markers and the pan-Cretan layer
+  verified intact -- and the SATELLITE label is positively rejected.
+  (2) KN is DOWNGRADED from "leans KH (ambiguous)" to KH-SATELLITE
+  NOT CONFIRMED: the lean was instrument-bench composition; the
+  roundel CONTENT (word-rate beyond sampling, zero workhorse-filler
+  overlap) and chronology (MMIIIB vs LMIB) point to early own-use.
+  (3) TY is the only minor site positively attached to a REGIME (HT)
+  rather than to the default format.  (4) The KH regime ends the
+  round with NO satellite -- receipt bureaucracy at scale is, on
+  current evidence, a one-site institution, like the HT chancery.
+  (5) The island default (ZA-shaped) absorbs ARKH cleanly and PE
+  plausibly.  All of this on tiny archives: MA/KN verdicts are
+  document-complete but cluster-poor, and UNDERPOWERED flags stay
+  attached wherever they were earned.
+
+==============================================================================
+5.  SELF-AUDIT
+==============================================================================
+
+  (a) The r543 pipeline (gate, classifier, features, distances) is
+      ported verbatim and its 4b distances are REPRODUCED in Sec. 0
+      before any new claim is made on top of them.
+  (b) Document prints are the raw transliteration with slot tags;
+      damage flags follow r547 (U+1076B lacuna; +[ ] lost ligature
+      member; '[?]'/'?' kept as uncertainty, not damage).
+  (c) Exact probabilities (binomial / hypergeometric) are used where
+      a null is meaningful at n<=8; permutations use B=2000; nothing
+      is claimed from n<10 beyond what those numbers state, and
+      UNDERPOWERED verdicts are left standing (TY, PE, GO, and the
+      mass limit on MA itself).
+  (d) The KN roundel word-rate test uses the SAME classifier on both
+      sides (KN and KH recomputed this round); r467 published rates
+      are cited as calibration, not reused as the null.  The WORD
+      class is the r467-mirror PURE-syllabic rule, stated in 2.2,
+      because the ported ledger classifier reads *4NN-VS vessel
+      signs as PHONO (an artifact that would have inflated the KH
+      word rate ~5x and reversed the test -- caught and documented).
+  (e) Negative arithmetic results are printed in full (every testable
+      unit), not summarized away; the single hit (KN2) is shown with
+      its chance context.
+  (f) Instrument counts are excavation-dependent: every instrument-
+      based statement is descriptive (stated in r543 and here); the
+      MA/KN "no bench" facts are statements about the PUBLISHED
+      corpus.
+  (g) Chronological statements use the context field as given (3/8
+      KN roundels dated; 2/22 MA records dated): layering claims are
+      hedged accordingly.
+  (h) FIREWALL intact: administrative-regime / scribal-practice
+      claims only; KU-RO, A-DU, *301 etc. are structural tokens; no
+      phonetic reading, no affiliation claim anywhere above.
+
+==============================================================================
+END OF R549
+==============================================================================
