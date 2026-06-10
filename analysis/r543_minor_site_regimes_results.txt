@@ -1,0 +1,582 @@
+==============================================================================
+R543 -- THE MINOR-SITE REGIME MATRIX
+       completing the administrative-regime partition beyond HT / KH / ZA
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed=543; template permutation B=3000; cluster bootstrap B=1000.
+R464 NUMERAL GUARD active in every numeral parse (ASCII letters and
+'*' tokens and subscript digits are sign names, never numerals).
+
+NEW vs prior rounds: R482 profiled sites under the (support-gated) pre-
+correction populations; R529 found the ZA mistag but pooled non-HT;
+R534 profiled ZA alone; R541 mapped fraction tiers; R494 counted hands
+per site but never tested CROSS-SITE hands.  R543 is (i) the corpus-
+wide ID-series mistag audit (the Zakros check at every site), (ii) the
+first systematic SITE x FEATURE regime matrix over all sites with >=3
+admin documents, (iii) the first hand-crossing test, and (iv) the first
+explicit regime-count clustering (HT-like / KH-like / ZA-like / own /
+UNDERPOWERED).  FIREWALL: administrative-regime claims only; no
+affiliation, no phonetic readings (KU-RO etc. are structural tokens).
+
+==============================================================================
+0.  THE CORRECTED GATE, GENERALIZED -- ID-SERIES AUDIT OF ALL 1721 RECORDS
+==============================================================================
+
+Gate rule (r534, applied corpus-wide): the GORILA-style inscription ID
+(dict key) carries the document series.  <SITE><number>[face] = page-
+tablet/bar/lame LEDGER series; <SITE>W<x><number> = sealing instrument
+(Wa hanging nodule / Wb sealing / Wc roundel / We flat-based ...);
+<SITE>Z<x><number> = object/vessel series (Za stone vessel, Zb clay
+vessel, Zc inked, Zd graffito, Ze architecture, Zf metal, Zg stone ...).
+ADMIN = tablet-series + W-series.  The support field is DIAGNOSED
+against the series, never used as the gate.
+
+key == rec["name"] mismatches corpus-wide: 0
+IDs parsed by the strict series regex: 1698 / 1721.
+Editorial-siglum IDs (angle brackets / "?" / "(bis)" / no number),
+series read by fallback from the embedded W/Z letter:
+    APZa<3>        site=Apodoulou          support='Stone vessel'         -> Za
+    HTWc3022(?)    site=Haghia Triada      support='Roundel'              -> Wc
+    HTWc<3018>     site=Haghia Triada      support='Roundel'              -> Wc
+    HTWeWc3020     site=Haghia Triada      support='Roundel'              -> We
+    HTZf(HM767)    site=Haghia Triada      support='Metal object'         -> Zf
+    IOZa<1>        site=Iouktas            support='Stone vessel'         -> Za
+    KNZb<27>       site=Knossos            support='Clay vessel'          -> Zb
+    KNZb<36>       site=Knossos            support='Clay vessel'          -> Zb
+    KNZb<37>       site=Knossos            support='Clay vessel'          -> Zb
+    KNZb<38>       site=Knossos            support='Clay vessel'          -> Zb
+    KNZb<39>       site=Knossos            support='Clay vessel'          -> Zb
+    KNZg<21>       site=Knossos            support='Stone object'         -> Zg
+    KNsceau        site=Knossos            support='Tablet'               -> OTHER
+    LAZb1(bis)     site=Larani             support='Clay vessel'          -> Zb
+    MARGWa1-26     site=Margiana           support='Nodule'               -> Wa
+    MAWc<5>        site=Malia              support='Roundel'              -> Wc
+    MOZb2?         site=Mokhilos           support='Clay vessel'          -> Zb
+    MOZb3?         site=Mokhilos           support='Clay vessel'          -> Zb
+    PETSWc         site=Petras             support='Roundel'              -> Wc
+    PEWs           site=Petras             support='Tablet'               -> Ws
+    PEZb           site=Petras             support='Clay vessel'          -> Zb
+    PHZb<47>       site=Phaistos           support='Clay vessel'          -> Zb
+    PKZb?          site=Palaikastro        support='Clay vessel'          -> Zb
+    ('OTHER' = no series letter and no number: excluded from every
+     population -- the lone case is the KNsceau seal-stone record,
+     support-tagged 'Tablet', which is neither ledger nor instrument.)
+
+SERIES x SUPPORT cross-tab (corpus-wide):
+  TAB : Tablet=385, Stone vessel=44, Lames (short thin tablet)=18, 3-sided bar=5, 4-sided bar=5, Label=2
+  Wa  : Nodule=886
+  Wb  : Sealing=12
+  Wc  : Roundel=150
+  Wd  : Tablet=2
+  We  : Roundel=1, Tablet=1
+  Wg  : Tablet=1
+  Wy  : Tablet=2
+  Zf  : Metal object=23
+  Zd  : Graffito=3
+  Za  : Stone vessel=59
+  Ws  : Tablet=1
+  Ze  : Architecture=6
+  Zg  : Stone object=19, ivory object=3, Stone vessel=1, Label=1, Loom weight=1, Triton=1
+  Zb  : Clay vessel=74, Stone vessel=3, clay vessel=2
+  Zc  : Inked inscription=9
+
+MISTAG AUDIT (the Zakros check at every site):
+
+(1) TABLET-series IDs whose support is NOT a ledger support
+    (these FLIP into the admin population under the corrected gate):
+    PH10         Phaistos         support='Label'
+    PH25         Phaistos         support='Label'
+    ZA10a        Zakros           support='Stone vessel'
+    ZA10b        Zakros           support='Stone vessel'
+    ZA11a        Zakros           support='Stone vessel'
+    ZA11b        Zakros           support='Stone vessel'
+    ZA12a        Zakros           support='Stone vessel'
+    ZA12b        Zakros           support='Stone vessel'
+    ZA13         Zakros           support='Stone vessel'
+    ZA14         Zakros           support='Stone vessel'
+    ZA15a        Zakros           support='Stone vessel'
+    ZA15b        Zakros           support='Stone vessel'
+    ZA16         Zakros           support='Stone vessel'
+    ZA17         Zakros           support='Stone vessel'
+    ZA18a        Zakros           support='Stone vessel'
+    ZA18b        Zakros           support='Stone vessel'
+    ZA19         Zakros           support='Stone vessel'
+    ZA1a         Zakros           support='Stone vessel'
+    ZA1b         Zakros           support='Stone vessel'
+    ZA20         Zakros           support='Stone vessel'
+    ZA21a        Zakros           support='Stone vessel'
+    ZA21b        Zakros           support='Stone vessel'
+    ZA22         Zakros           support='Stone vessel'
+    ZA23         Zakros           support='Stone vessel'
+    ZA24a        Zakros           support='Stone vessel'
+    ZA24b        Zakros           support='Stone vessel'
+    ZA25         Zakros           support='Stone vessel'
+    ZA26a        Zakros           support='Stone vessel'
+    ZA26b        Zakros           support='Stone vessel'
+    ZA27         Zakros           support='Stone vessel'
+    ZA28         Zakros           support='Stone vessel'
+    ZA29         Zakros           support='Stone vessel'
+    ZA30         Zakros           support='Stone vessel'
+    ZA31         Zakros           support='Stone vessel'
+    ZA32         Zakros           support='Stone vessel'
+    ZA33         Zakros           support='Stone vessel'
+    ZA4a         Zakros           support='Stone vessel'
+    ZA4b         Zakros           support='Stone vessel'
+    ZA5a         Zakros           support='Stone vessel'
+    ZA5b         Zakros           support='Stone vessel'
+    ZA6a         Zakros           support='Stone vessel'
+    ZA6b         Zakros           support='Stone vessel'
+    ZA7a         Zakros           support='Stone vessel'
+    ZA7b         Zakros           support='Stone vessel'
+    ZA8          Zakros           support='Stone vessel'
+    ZA9          Zakros           support='Stone vessel'
+    -> 46 records; per site: {'Zakros': 44, 'Phaistos': 2}
+
+(2) W-series IDs whose support is NOT a sealing support
+    (reverse-direction analogue: instruments masquerading as tablets):
+    HTWd1617     Haghia Triada    support='Tablet'
+    HTWd1663     Haghia Triada    support='Tablet'
+    PEWs         Petras           support='Tablet'
+    PEWy5        Petras           support='Tablet'
+    PHWg45       Phaistos         support='Tablet'
+    PHWy42       Phaistos         support='Tablet'
+    SAMWe4       Samothrace       support='Tablet'
+
+(3) Z-series (object) IDs whose support claims a ledger/sealing support
+    (would deflate the admin population if real):
+    (none)
+
+AUDIT VERDICT: the Zakros mistag (44 records, a whole buried ledger
+archive) is UNIQUE.  Every other series/support disagreement is a
+scatter of single records: 2 Phaistos tablet-series records tagged
+'Label' (PH10/PH25, already known from r529), 7 W-series instruments
+tagged 'Tablet' (HT Wd / PH Wg+Wy / PE Wy+Ws / SAM We -- small sealing-
+class documents, kept in the admin pool as instruments, NOT ledgers),
+and the series-less KNsceau record.  NO second ZA-scale buried archive
+exists at any site.
+
+==============================================================================
+1.  SITE ROSTER UNDER THE CORRECTED GATE  (>=3 admin records profiled)
+==============================================================================
+
+site               code     all  admin   tab-s     W-s    clus   in matrix?
+------------------------------------------------------------------------------
+Haghia Triada      HT      1110   1092     205     887    1034   YES
+Khania             KH       226    225     104     121     223   YES
+Phaistos           PH        66     62      45      17      44   YES
+Zakros             ZA        53     48      44       4      35   YES
+Knossos            KN        59     25      12      13      20   YES
+Malia              MA        22     19      17       2       8   YES
+Arkhalkhori        ARKH      15     10      10       0       7   YES
+Thera              THE       18      6       6       0       6   YES
+Petras             PE        12      5       2       3       5   YES
+Gournia            GO         5      5       2       3       4   YES
+Tylissos           TY         6      4       3       1       3   YES
+Kea                KE         8      3       2       1       3   YES
+Pyrgos             PYR        4      3       2       1       3   YES
+Palaikastro        PK        25      2       2       0       2   no (<3)
+Samothrace         SAM        2      2       0       2       2   no (<3)
+Margiana           MARG       1      1       0       1       1   no (<3)
+Milos              MI         3      1       1       0       1   no (<3)
+Papourou           PA         1      1       1       0       1   no (<3)
+Zominthos          ZO         2      1       1       0       1   no (<3)
+------------------------------------------------------------------------------
+Admin records (corrected gate) corpus-wide: 1515 of 1721.
+Profiled sites (>=3 admin records): 13.
+Sites with >=2 records but ZERO admin documents under the gate (cult/
+object register only -- NOT placeable in the regime typology at all):
+    Iouktas(16), Syme(12), Miletos(4), Crete(4), Mokhilos(3), Mycenae(3), Psykhro(3), Vrysinas(3), (none)(3), Apodoulou(3), Kophinas(2), Kythera(2), Larani(2), Poros Herakleiou(2), Troy(2)
+NOTE vs r529: the established id-prefix gate excluded tiny-site admin
+docs (THE/PYR/MI/PA/SAM...); the generalized gate admits them, so the
+roster can include sites absent from every earlier admin pool.
+Palaikastro lands at 2 admin documents and so falls BELOW the >=3 gate
+despite its 25-record (cult-dominated) corpus.
+
+==============================================================================
+2.  THE SITE x FEATURE MATRIX
+==============================================================================
+
+All text statistics are computed on the TABLET SERIES (the ledger
+register); sealing instruments are counted from the W-series IDs;
+operators are scanned over ALL admin records (doc unit = face-merged
+cluster).  Cells on <20 lines / <10 numerals / <20 classifiable tokens
+carry a '[n]' small-N flag and are excluded from clustering (Sec. 4).
+
+2a. VOLUME, LINES, QUANTITY SATURATION  (tablet series)
+
+site           admin  tabs  clus   W-s  lines  qline q-rate [boot 95%] tok/l   wd-d
+------------------------------------------------------------------------------------------------
+HT              1092   205   147   887   1382    943    68% [64, 72]  1.70  0.089
+KH               225   104   102   121    512    205    40% [34, 46]  1.06  0.060
+ZA                48    44    31     4    247    134    54% [42, 65]  1.40  0.065
+PH                62    45    27    17    128     51    40% [23, 51]  1.29  0.041
+KN                25    12     7    13     38     12    32% [14, 55]  1.00  0.073
+MA                19    17     6     2     39     30    77% [47, 97]  1.82  0.053
+ARKH              10    10     7     0     69     35    51% [29, 68]  1.41  0.058
+THE                6     6     6     0      8      4    50% [ 0, 80] [n]  1.38  0.083
+PE                 5     2     2     3     14     11    79% [78, 80] [n]  1.93  0.000
+GO                 5     2     2     3     10      4    40% [38, 50] [n]  1.50  0.000
+TY                 4     3     2     1     37     31    84% [79, 87]  2.14  0.013
+KE                 3     2     2     1      3      0     0% [ 0,  0] [n]  0.33  0.000
+PYR                3     2     2     1      2      2   100% [100,100] [n]  2.50  0.000
+------------------------------------------------------------------------------------------------
+(q-rate = share of content lines carrying a numeral; tok/l = content
+ tokens per line; wd-d = word-divider density WD/(WD+content).)
+
+2b. SEALING INSTRUMENTS BY ID-SERIES LETTER  (+ top W payload tokens)
+
+site             Wa   Wb   Wc   We   W?  regime     top W-series tokens
+------------------------------------------------------------------------------------------------
+HT              858    3   23    1    2  nodule-led *301 x226, KU x152, KA x150
+KH               20    0  101    0    0  roundel-led *411-VS x15, *164 x13, O x11
+ZA                2    1    1    0    0  mixed      A-TI-KA-A-DU-KO-MI x2, RO x1, *301 x1
+PH                2    5    8    0    2  mixed      VIN x4, SU-KI-RI-TA x1, TE x1
+KN                2    3    8    0    0  roundel-led *301 x2, MI x1, QA-KI x1
+MA                0    0    2    0    0  roundel-led [n] HIDE+[?] x1, A-SA-DA-KA x1, GRA+E x1
+ARKH              0    0    0    0    0  none       
+THE               0    0    0    0    0  none       
+PE                0    0    1    0    2  mixed      1 x2, GRA-TI-E x1, OLE-*307 x1
+GO                0    0    3    0    0  roundel-led A-SA-SU-MA-I-SE x1, *23M x1, 5 x1
+TY                0    0    1    0    0  roundel-led [n] KU x1
+KE                0    0    1    0    0  roundel-led [n] ¹⁄₅ x1
+PYR               0    0    1    0    0  roundel-led [n] TI x1, I-SI x1
+------------------------------------------------------------------------------------------------
+(Wa = hanging nodule [HT WHO-system]; Wc = roundel [KH WHAT-receipt];
+ Wb = sealing; We = flat-based nodule.  No sampling null is attached:
+ instrument counts are excavation-dependent -- descriptive cells.)
+
+2c. ENTRY TEMPLATE  PN<CLF<COM<NUM  (r478/r529 pair method, this
+    round's simplified classifier; reported only where >=10 pairs)
+
+site           tablets  entries  conc/disc         C    perm-p   boot 95% CI
+--------------------------------------------------------------------------------------
+HT                 121      668      814/1    0.9988   0.00033   [0.996, 1.000]
+KH                  51      127      162/2    0.9878   0.00033   [0.970, 1.000]
+ZA                  19       97      127/6    0.9549   0.00033   [0.875, 1.000]
+PH                  12       40       52/3    0.9455   0.00033   [0.786, 1.000]
+KN                   5       11       11/0    1.0000   0.00100   [1.000, 1.000]
+MA                   5       26       30/0    1.0000   0.00033   [1.000, 1.000]
+ARKH                 7       26       36/0    1.0000   0.00033   [1.000, 1.000]
+THE                  2        3        3/0       n/a         -   UNDERPOWERED (<10 pairs)
+PE                   2       10       14/0    1.0000   0.00067   [1.000, 1.000]
+GO                   1        1        1/0       n/a         -   UNDERPOWERED (<10 pairs)
+TY                   2       28       38/0    1.0000   0.00033   [1.000, 1.000]
+KE                   -        0          -       n/a         -   no usable entries
+PYR                  2        2        2/0       n/a         -   UNDERPOWERED (<10 pairs)
+--------------------------------------------------------------------------------------
+(Calibration: r529 per-site gate-B table -- HT 0.9936, KH 0.9937,
+ ZA 0.9469, PH 0.9268, MA/TY/ARKH/PK/KN/PE/GO 1.0000 on small pair
+ counts.  Same-classifier cross-site comparison is the load-bearing
+ read; tiny-pair C=1.0 cells are NOT evidence of stronger order.)
+
+2d. CHANCERY OPERATORS  (exact tokens, subscript-normalised; binomial
+    sampling-expectation at HT per-tablet doc-rates, r534 method)
+
+    HT per-cluster doc-rates (n=147 HT tablet clusters): KU-RO=0.184, KI-RO=0.075, PO-TO-KU-RO=0.014, SA-RA2=0.129, A-DU=0.048; ANY=0.347
+
+site           n-clu | KU-RO         KI-RO         PO-TO-KU-RO   SA-RA2        A-DU          | ANY-op       
+----------------------------------------------------------------------------------------------------------------------
+HT               147 | 27 (anchor)   11 (anchor)    2 (anchor)   19 (anchor)    7 (anchor)   | 51 (anchor)  
+KH               102 |  0 P<=0.000*   0 P<=0.000*   0 P<=0.247    0 P<=0.000*   2 P<=0.131   |  2 P<=0.000* 
+ZA                31 |  1 P<=0.015*   0 P<=0.090    0 P<=0.654    0 P<=0.014*   0 P<=0.220   |  1 P<=0.000* 
+PH                27 |  1 P<=0.030*   0 P<=0.122    0 P<=0.691    0 P<=0.024*   0 P<=0.268   |  1 P<=0.000* 
+KN                 7 |  0 P<=0.242    0 P<=0.580    0 P<=0.909    0 P<=0.380    0 P<=0.711   |  0 P<=0.051  
+MA                 6 |  0 P<=0.296    0 P<=0.627    0 P<=0.921    0 P<=0.436    0 P<=0.746   |  0 P<=0.078  
+ARKH               7 |  0 P<=0.242    0 P<=0.580    0 P<=0.909    0 P<=0.380    0 P<=0.711   |  0 P<=0.051  
+THE                6 |  0 P<=0.296    0 P<=0.627    0 P<=0.921    0 P<=0.436    0 P<=0.746   |  0 P<=0.078  
+PE                 2 |  0 P<=0.666    0 P<=0.856    0 P<=0.973    0 P<=0.758    0 P<=0.907   |  0 P<=0.426  
+GO                 2 |  0 P<=0.666    0 P<=0.856    0 P<=0.973    0 P<=0.758    0 P<=0.907   |  0 P<=0.426  
+TY                 2 |  0 P<=0.666    0 P<=0.856    0 P<=0.973    0 P<=0.758    1 P<=0.998   |  1 P<=0.880  
+KE                 2 |  0 P<=0.666    0 P<=0.856    0 P<=0.973    0 P<=0.758    0 P<=0.907   |  0 P<=0.426  
+PYR                2 |  0 P<=0.666    0 P<=0.856    0 P<=0.973    0 P<=0.758    0 P<=0.907   |  0 P<=0.426  
+----------------------------------------------------------------------------------------------------------------------
+(cells = operator-bearing clusters observed; P<= is the binomial prob.
+ of seeing that few clusters if the site ran operators at the HT rate;
+ '*' = deficit beyond sampling at 0.05.  Small n => P stays high: an
+ UNDERPOWERED absence, not evidence of presence.)
+
+    Non-HT operator occurrences verbatim:
+      KH         KH11         A-DU         line: A-DU ZA CYP ¹⁄₁₆
+      KH         KH23         A-DU         line: A-DU
+      ZA         ZA15b        KU-RO        line: KU-RO VIN 78
+      PH         PH(?)31a     KU-RO        line: KU-RO CAPm+KU 1
+      TY         TY3a         A-DU         line: A-DU 𐝫 OLE+KI 51
+    Operator tokens OUTSIDE the profiled admin populations: none
+
+2e. FRACTIONS  (descriptive counts here; SYSTEM TIER imported from
+    r541 Sec. 4.3 verbatim -- r541 carries the sampling nulls)
+
+site            n-num  fracs  frac-sh  'dm'  tier    r541 basis
+------------------------------------------------------------------------------------------------
+HT               1048    203   19.4%        5  T1+     priced ligatures; 16/84 spine-pair docs
+KH                215     88   40.9%        0  T1+     priced 13/20 ligature KH91; F=1/8 absent beyond 
+ZA                144     14    9.7%        3  T1      spine co-use 2/10 frac docs; doubling lean w/ PH
+PH                 58     16   27.6%        0  T2      16 frac docs, 0 spine pairs; doubling-compound l
+KN                 12      1    8.3%        0  T2[U]   3 frac docs, no co-use
+MA                 30      0    0.0%        0  T3      0 fraction signs on 31 quantity lines
+ARKH               37      4   10.8%        0  T2[U]   3 frac docs, no co-use
+THE                 4      0    0.0%[n]     0  n/t     not tiered in r541 (outside its admin pool / 0 f
+PE                 14      7   50.0%        0  T1[U]   full 1/2+1/4+1/8 triple on PE2
+GO                  6      3   50.0%[n]     0  T1[U]   E+F co-use on GO2r
+TY                 37      6   16.2%        0  T1[U]   spine co-use on TY3a only
+KE                  0      0     --[n]     0  T2[U]   1 frac doc
+PYR                 2      1   50.0%[n]     0  T2[U]   1 frac doc (Lames)
+------------------------------------------------------------------------------------------------
+
+2f. COMMODITY PROFILE  (9-rung ladder = r529/r534 8 rungs + hide;
+    qty attributed to FIRST commodity token on the line, no hoisting)
+
+site           top-2 by attributed qty                      top-2 by tokens
+------------------------------------------------------------------------------------------------
+HT             grain(4595;40d) > figs(749;29d)              oil(96) > grain(75)
+KH             grain(177;9d) > aromatics(91;33d)            aromatics(65) > figs(25)
+ZA             wine(252;4d) > grain(151;6d)                 grain(13) > wine(8)
+PH             wine(2;1d) > figs(2;2d) [n]                  figs(2) > livestock(2)
+KN             grain(5;1d) [n]                              grain(1)
+MA             hide(2446;2d)                                hide(11)
+ARKH           grain(60;2d) > oil(4;1d)                     grain(5) > oil(2)
+THE            livestock(53;1d)                             oil(2) > livestock(2)
+PE             grain(62;1d)                                 grain(2)
+GO             -- [n]                                       --
+TY             oil(159;1d) > olives(4;1d)                   oil(17) > olives(1)
+KE             -- [n]                                       --
+PYR            -- [n]                                       --
+------------------------------------------------------------------------------------------------
+(;Nd = distinct tablet clusters carrying the group.  Rungs with qty<20
+ total are flagged [n].  Star-sign classifier payloads -- the caprid
+ series, *301 etc. -- are NOT ladder rungs; see 2b for W payloads.)
+
+2g. LOGOGRAPHY LEAN + NAME/HAPAX STRUCTURE  (tablet series / admin)
+
+site               L     P  AMBIG logix [boot 95%]        types corp-hpx site-exc
+------------------------------------------------------------------------------------------------
+HT               379   631    244 0.375 [0.32,0.44]       411         75%      93%
+KH               152    79     86 0.658 [0.59,0.74]        81         80%      86%
+ZA                43   115     40 0.272 [0.14,0.39]        99         78%      87%
+PH                38    44     21 0.463 [0.27,0.61]        48         83%      85%
+KN                 6    13      7 0.316 [0.05,0.61] [n]    18         94%      94%
+MA                23    12      4 0.657 [0.30,0.89]        12         67%      75%
+ARKH              16    28     16 0.364 [0.05,0.64]        28         86%      86%
+THE                5     1      1 0.833 [0.40,1.00] [n]     1[n]     100%     100%
+PE                 4     9      0 0.308 [0.00,0.57] [n]     9[n]     100%     100%
+GO                 0     2      7 0.000 [0.00,0.00] [n]     3[n]     100%     100%
+TY                22    18      1 0.550 [0.29,0.69]        17        100%     100%
+KE                 0     1      0 0.000 [0.00,0.00] [n]     1[n]     100%     100%
+PYR                1     1      0 0.500 [0.00,1.00] [n]     2[n]      50%      50%
+------------------------------------------------------------------------------------------------
+(logix = LOGO/(LOGO+PHONO), AMBIG held out, r530-simplified; corp-hpx
+ = share of the site's PHONO word types that are corpus-wide hapaxes;
+ site-exc = share attested at this site only.  [n] cells excluded from
+ clustering.)
+
+==============================================================================
+3.  HAND-CROSSING -- DOES ANY ATTRIBUTED SCRIBE APPEAR AT >1 SITE?
+==============================================================================
+
+Attributed scribe labels corpus-wide: 102 on 592 records.
+Scribe labels attested at MORE THAN ONE site: 0
+  -> none: every attributed hand label is confined to a single site.
+
+Scribe-label prefix vs find-site consistency (typo screen):
+  label H Wc Scribe 54         at site Khania           (prefix!=site code)
+  (the "H Wc Scribe 54" label is the known r381/r494 typo for
+   "KH Wc Scribe 54" -- a data-entry slip, NOT a cross-site hand;
+   r494 merged it for its 101-hand census.)
+
+STRUCTURAL LIMIT (stated): the catalogue numbers hands WITHIN sites
+("HT Scribe 9", "ZA Scribe 1", ...), so a genuine itinerant scribe
+would appear under two different labels and is UNDETECTABLE from this
+field; the testable question is only whether the dataset itself ever
+assigns one label to two sites.  Answer above.  Cross-site identity
+would need palaeography, which the transliteration corpus lacks.
+
+==============================================================================
+4.  REGIME CLUSTERING  (feature distance to the three anchors)
+==============================================================================
+
+4a. FEATURE TABLE  ("--" = below the small-N threshold, not clustered)
+
+site            q-rate    frac-sh   logix  wd-dens    tok/l  op-rate Wc-share   testable
+------------------------------------------------------------------------------------------------
+HT               0.682      0.194   0.375    0.089    1.704    0.347    0.026   7/7
+KH               0.400      0.409   0.658    0.060    1.064    0.020    0.835   7/7
+ZA               0.543      0.097   0.272    0.065    1.405    0.032    0.250   7/7
+PH               0.398      0.276   0.463    0.041    1.289    0.037    0.471   7/7
+KN               0.316      0.083      --       --    1.000    0.000    0.615   5/7
+MA               0.769      0.000   0.657    0.053    1.821    0.000       --   6/7
+ARKH             0.507      0.108   0.364    0.058    1.406    0.000       --   6/7
+THE                 --         --      --       --       --    0.000       --   1/7
+PE                  --      0.500      --       --       --       --    0.333   2/7
+GO                  --         --      --       --       --       --    1.000   1/7
+TY               0.838      0.162   0.550    0.013    2.135       --       --   5/7
+KE                  --         --      --       --       --       --       --   0/7
+PYR                 --         --      --       --       --       --       --   0/7
+------------------------------------------------------------------------------------------------
+
+4b. NORMALISED DISTANCE TO EACH ANCHOR  (mean |delta|/range over the
+    mutually testable features; verdict needs >=4 site-side features
+    AND >=5 tablet clusters, else UNDERPOWERED)
+
+    Inter-anchor scale: d(HT,KH)=0.630  d(HT,ZA)=0.349  d(KH,ZA)=0.413
+    -> a site whose NEAREST anchor is >= 0.349 away (the smallest
+       anchor-anchor gap) is as far from every regime as the regimes
+       are from each other: tagged FAR-FROM-ALL (own-profile signal).
+    NB: KH is the most isolated anchor on these TEXT features; HT and
+    ZA share the spelled-out ledger style and differ mainly on the
+    INSTITUTIONS (operators 2d, instruments 2b).  "ZA-ward" therefore
+    means "plain shared-format ledger", not affiliation with Zakros.
+
+site              d(HT)    d(KH)    d(ZA)  nfeat  margin  verdict
+------------------------------------------------------------------------------------------------
+HT                 --      0.630    0.349    7/7          ANCHOR (regime definition)
+KH                0.630     --      0.413    7/7          ANCHOR (regime definition)
+ZA                0.349    0.413     --      7/7          ANCHOR (regime definition)
+PH                0.469    0.236    0.255    7/7   0.019  nearest KH but AMBIGUOUS (margin 0.019)
+KN                0.630    0.230    0.257    5/7   0.027  nearest KH but AMBIGUOUS (margin 0.027)
+MA                0.475    0.390    0.372    6/7   0.018  FAR-FROM-ALL anchors (min d=0.372 >= 0.349); nearest=ZA
+ARKH              0.366    0.326    0.084    6/7   0.242  patterns ZA-ward (margin 0.242)
+THE               1.000    0.057    0.093    1/7   0.036  UNDERPOWERED (nf=1, clus=6; indicative nearest=KH)
+PE                0.464    0.348    0.446    2/7   0.097  UNDERPOWERED (nf=2, clus=2; indicative nearest=KH)
+GO                1.000    0.170    0.770    1/7   0.600  UNDERPOWERED (nf=1, clus=2; indicative nearest=KH)
+TY                0.439    0.637    0.549    5/7   0.110  UNDERPOWERED (nf=5, clus=2; indicative nearest=HT)
+KE                  n/a      n/a      n/a    0/7          UNDERPOWERED (no testable features)
+PYR                 n/a      n/a      n/a    0/7          UNDERPOWERED (no testable features)
+------------------------------------------------------------------------------------------------
+
+4c. CATEGORICAL REGIME MARKERS PER SITE  (the nulls that matter)
+
+  PH             operator trace: KU-RO on 1 cluster(s); instruments: Wa=2,Wb=5,Wc=8,Wg=1,Wy=1; fraction tier T2 (r541); ladder head: wine
+  KN             no operators, within sampling (P<=0.05, n=7); instruments: Wa=2,Wb=3,Wc=8; fraction tier T2[U] (r541); ladder head: grain
+  MA             no operators, within sampling (P<=0.08, n=6); instruments: Wc=2; fraction tier T3 (r541); ladder head: hide
+  ARKH           no operators, within sampling (P<=0.05, n=7); no sealing instruments in corpus; fraction tier T2[U] (r541); ladder head: grain
+  THE            no operators, within sampling (P<=0.08, n=6); no sealing instruments in corpus; fraction tier n/t (r541); ladder head: livestock
+  PE             no operators, within sampling (P<=0.43, n=2); instruments: Wc=1,Ws=1,Wy=1; fraction tier T1[U] (r541); ladder head: grain
+  GO             no operators, within sampling (P<=0.43, n=2); instruments: Wc=3; fraction tier T1[U] (r541)
+  TY             operator trace: A-DU on 1 cluster(s); instruments: Wc=1; fraction tier T1[U] (r541); ladder head: oil
+  KE             no operators, within sampling (P<=0.43, n=2); instruments: Wc=1; fraction tier T2[U] (r541)
+  PYR            no operators, within sampling (P<=0.43, n=2); instruments: Wc=1; fraction tier T2[U] (r541)
+
+==============================================================================
+5.  SYNTHESIS -- HOW MANY REGIMES DOES THE CORPUS SHOW?
+==============================================================================
+
+Of 10 non-anchor sites with >=3 admin documents, 6 are UNDERPOWERED
+for a regime assignment by feature distance; 4a lists WHICH features
+are even testable per site -- the honest deliverable at these sizes.
+
+PH   admin=62 (tab 45 / W 17), lines=128, qlines=51, fracs=16/58,
+     operators={'KU-RO': 1}, instruments={'Wa': 2, 'Wb': 5, 'Wc': 8, 'Wg': 1, 'Wy': 1}, ladder=wine(2) > figs(2) > livestock(2), tier=T2
+     d(HT)=0.469  d(KH)=0.236  d(ZA)=0.255   verdict: nearest KH but AMBIGUOUS (margin 0.019)
+
+MA   admin=19 (tab 17 / W 2), lines=39, qlines=30, fracs=0/30,
+     operators={}, instruments={'Wc': 2}, ladder=hide(2446), tier=T3
+     d(HT)=0.475  d(KH)=0.390  d(ZA)=0.372   verdict: FAR-FROM-ALL anchors (min d=0.372 >= 0.349); nearest=ZA
+
+KN   admin=25 (tab 12 / W 13), lines=38, qlines=12, fracs=1/12,
+     operators={}, instruments={'Wa': 2, 'Wb': 3, 'Wc': 8}, ladder=grain(5), tier=T2[U]
+     d(HT)=0.630  d(KH)=0.230  d(ZA)=0.257   verdict: nearest KH but AMBIGUOUS (margin 0.027)
+
+ARKH admin=10 (tab 10 / W 0), lines=69, qlines=35, fracs=4/37,
+     operators={}, instruments={}, ladder=grain(60) > oil(4) > olives(3), tier=T2[U]
+     d(HT)=0.366  d(KH)=0.326  d(ZA)=0.084   verdict: patterns ZA-ward (margin 0.242)
+
+READING (hedged, small-N everywhere):
+ * THREE-REGIME PARTITION NOT CONTRADICTED.  No minor site shows the
+   operator SYSTEM (KI-RO / SA-RA2 / PO-TO-KU-RO stay 0 outside HT --
+   2d reconfirms r529/r533 on the corrected gate at every site), and
+   no minor site fields a sealing-instrument BENCH at scale: the only
+   roundel system beyond Khania is a scatter (KN 8, PH 8, GO 3, four
+   singletons), the only nodule system beyond HT is KH's 20.
+ * THE UNMARKED REGIME IS ZA-SHAPED.  Where minor ledgers are testable
+   they sit nearest the Zakros configuration -- the shared entry format
+   run WITHOUT chancery operators and WITHOUT an instrument bench:
+   ARKHALKHORI is the clean case (d(ZA)=0.084 vs d(KH)=0.326/d(HT)=0.366,
+   6/7 features; grain-led, T2 fractions, no operators, no
+   instruments).  This says the ZA "third regime" is not a Zakros
+   oddity but the DEFAULT way a Minoan site kept books; HT and KH are
+   the marked, institutionally elaborated regimes.
+ * PHAISTOS: the only minor site with all 7 features testable, and it
+   lands BETWEEN KH and ZA (d=0.236 vs 0.255 -- formally ambiguous) and
+   far from HT (0.469).  Its package is mixed: a real instrument
+   scatter (Wc roundels 8 + Wb sealings 5 + 2 nodules -- the broadest
+   non-KH instrument spread), ONE early KU-RO (PH(?)31a, the closure
+   that closes, r529), tier T2 with the beyond-sampling doubling-
+   compound habit (r541: E+E/J+J/L+L), the lowest word-divider density
+   among the tablet archives (0.041), and a mid logography index
+   (0.463).  That is a FOURTH-CONFIGURATION CANDIDATE -- an early/own
+   variant of the shared format with receipt instruments -- but 27
+   tablet clusters and heavy damage keep it a candidate, not a
+   verdict.
+ * MALIA is the one FAR-FROM-ALL site: min anchor distance 0.372 >=
+   the smallest anchor-anchor gap (0.349), on 6/7 testable features.
+   Its profile is an own-niche package: hide-led ladder (MA4/MA6
+   leather ledgers; 2446 attributed units), bar supports, ZERO
+   fractions on 30 numeral tokens (r541 T3; composition+power, not
+   proof of ignorance), zero operators (within sampling at n=6), no
+   instrument bench.  Six tablet clusters are too few to crown a
+   fourth REGIME, but Malia is the corpus's best own-regime candidate
+   after Phaistos -- on different axes (commodity+metrology vs
+   instruments+fractions).
+ * KNOSSOS leans KH-ward (d(KH)=0.230 vs d(ZA)=0.257, d(HT)=0.630):
+   roundel-led instruments (Wc=8 of 13), no operators (ANY-op deficit
+   P<=0.051 at HT rates).  A receipt-style fragment, not a chancery
+   outpost -- but 7 tablet clusters only.
+ * EVERYTHING ELSE IS UNDERPOWERED, with named single-document archives
+   doing all the work: TY = one tablet (TY3a: A-DU + OLE+KI 51 + spine
+   co-use -- the most HT-flavoured non-HT document in the minor set),
+   PE = PE1/PE2 (the full 1/2+1/4+1/8 triple, T1), GO = 3 roundels +
+   GO2r, THE/PYR/KE = 1-6 scraps.  These attest the PAN-CRETAN layer
+   (template-conformant entries, metrology head) and nothing site-
+   distinguishing.  Palaikastro (2 admin docs) and Samothrace (2) sit
+   below the gate entirely.
+
+BOTTOM LINE (research question d): the corpus supports a 3-REGIME +
+SATELLITES picture, not (yet) a 4-regime one.  HT (chancery+nodule),
+KH (roundel-receipt) and ZA (format-without-chancery) remain the only
+archives large enough to DEFINE regimes; the minor sites split into
+(i) ZA-shaped unmarked ledgers (ARKH cleanly; the pattern suggests the
+third regime is the island default), (ii) KH-leaning receipt fragments
+(KN, and the GO/KE/PYR/TY roundel singletons), and (iii) two own-
+profile candidates -- PHAISTOS (mixed instruments + doubling fractions
++ early KU-RO; formally ambiguous KH/ZA) and MALIA (FAR-FROM-ALL:
+hide ledgers, zero fractions) -- each of which would be a fourth
+configuration if it had the document mass to prove it.  UNDERPOWERED
+is the verdict for 6 of 10 non-anchor sites, and that limit is the
+result: outside the three big archives, Crete's surviving record is
+the shared writing system plus local single-document habits.
+
+==============================================================================
+SELF-AUDIT
+==============================================================================
+  (a) The gate is ID-series-based everywhere (r534 generalized); the
+      support field is never the gate, only diagnosed against it.
+      Mistag flips are LISTED verbatim (Sec. 0) so the delta vs the
+      established gate is fully visible.
+  (b) Anchors are computed with the SAME pipeline as the minor sites
+      (HT/KH tablet series under the ID gate), so matrix cells are
+      same-classifier comparisons; r529/r534 published figures are
+      cited only as calibration.
+  (c) Sampling nulls: operator cells carry r534 binomial expectations
+      at HT doc-rates; template cells carry permutation nulls (>=10
+      pairs) and cluster-bootstrap CIs; rate cells carry cluster-
+      bootstrap CIs; fraction tiers import r541 nulls.  Sealing-
+      instrument counts have NO null (excavation-dependent) and are
+      labelled descriptive.
+  (d) Small-N policy: [n] flags at fixed thresholds (20 lines / 10
+      numerals / 20 classifiable tokens / 5 clusters / 3 W-records);
+      flagged cells are excluded from the distance computation, and
+      UNDERPOWERED is the default verdict, not a fallback.
+  (e) Hand-crossing is a NEGATIVE-control test by construction: the
+      catalogue's site-scoped hand labels cannot reveal a true
+      itinerant scribe (stated in Sec. 3).
+  (f) The 9th ladder rung (hide) is an r543 extension over r529/r534
+      (needed for Malia); the 8-rung ladder is unchanged underneath.
+  (g) Faces vs documents: clusters merge trailing a-e face letters;
+      all doc-level units are clusters.
+  (h) Survival caveat: site profiles describe the PUBLISHED corpus,
+      not the ancient bureaux; instrument absences especially.
+
+==============================================================================
+END OF R543
+==============================================================================
