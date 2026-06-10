@@ -1,0 +1,439 @@
+==============================================================================
+R534 -- THE ZAKROS ARCHIVE UNDER THE CORRECTED GATE
+       (the corpus's "third archive", characterised in its own right)
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed=534; slot-permutation B=5000; bootstrap B=2000; doc-permutation B=2000.
+R464 NUMERAL GUARD active in every numeral parse (ASCII letters and
+'*' tokens and subscript digits are sign names, never numerals;
+'double mina' special-cased as a weight numeral).
+
+WHAT IS NEW vs prior rounds: R529 DISCOVERED the support mistag and
+recomputed the pooled non-HT headline statistics under a corrected
+gate, but never profiled Zakros as an archive; R482 profiled Zakros
+as a cult/vessel site (now known to be partly a tag artifact); the
+early-era zakros_corpus analysis predates the audit and read the
+tablets as "ritual stone vessels" (treated as historical).  R534 is
+the first per-record corrected gate list, the first ZA-only archive
+profile (lines/quantities/commodities/magnitudes/fractions/dividers/
+names), the first ZA-specific convention comparison vs HT and KH
+(template C + transfer, operator absence-power, logography index on
+the corrected gate incl. a corrected LIB_VESSEL index for R530), and
+the first ZA vocabulary-overlap test with the mandatory split-half
+size-matched null.  FIREWALL: descriptive/administrative claims only;
+no affiliation, no phonetic readings (conventional sign-group labels
+like KU-RO are used as structural tokens, per programme convention).
+
+==============================================================================
+1.  THE CORRECTED GATE -- ID-SERIES CLASSIFICATION OF ALL ZA RECORDS
+==============================================================================
+
+Inscription IDs are the dict KEYS of inscriptions.json (verified:
+key == rec["name"] for all but 0 records corpus-wide).
+ZA-prefixed keys: 53; records with site=="Zakros": 53; the two sets COINCIDE.
+
+GATE RULE (ID series, support field IGNORED for ZA):
+  ^ZA<number>[ab]?$   -> TABLET series (GORILA Kato Zakros page tablets)
+  ^ZAWa/Wb/Wc...      -> sealing-series (nodule / sealing / roundel)
+  ^ZAZb/Zg...         -> genuine vessel / object series
+
+id        series             support tag (data)     corrected class
+--------------------------------------------------------------------------
+ZA1a      TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA1b      TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA4a      TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA4b      TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA5a      TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA5b      TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA6a      TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA6b      TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA7a      TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA7b      TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA8       TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA9       TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA10a     TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA10b     TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA11a     TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA11b     TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA12a     TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA12b     TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA13      TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA14      TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA15a     TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA15b     TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA16      TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA17      TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA18a     TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA18b     TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA19      TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA20      TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA21a     TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA21b     TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA22      TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA23      TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA24a     TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA24b     TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA25      TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA26a     TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA26b     TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA27      TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA28      TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA29      TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA30      TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA31      TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA32      TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZA33      TABLET series      Stone vessel           LEDGER (tablet)   <-- FLIP from cult/vessel
+ZAWa36    Wa hanging nodule  Nodule                 unchanged (Wa hanging nodule)
+ZAWa38    Wa hanging nodule  Nodule                 unchanged (Wa hanging nodule)
+ZAWb37    Wb sealing         Sealing                unchanged (Wb sealing)
+ZAWc2     Wc roundel         Roundel                unchanged (Wc roundel)
+ZAZb3     Zb vessel          Stone vessel           unchanged (Zb vessel)
+ZAZb34    Zb vessel          Stone vessel           unchanged (Zb vessel)
+ZAZb39    Zb vessel          Stone vessel           unchanged (Zb vessel)
+ZAZg34    Zg other           Stone vessel           unchanged (Zg other)
+ZAZg35    Zg other           Label                  unchanged (Zg other)
+--------------------------------------------------------------------------
+
+TABLET-series records: 44 (= 31 physical tablets; 13 two-faced).
+Tablet numbers attested: 1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33
+Support tags carried by the 44 tablet-series records: {'Stone vessel': 44}
+=> 44 records FLIP from the support-implied cult/vessel register to
+   the LEDGER register under the corrected gate.  The 9 letter-series
+   records (ZAWa36, ZAWa38, ZAWb37, ZAWc2, ZAZb3, ZAZb34, ZAZb39, ZAZg34, ZAZg35) keep their classes
+   (incl. the genuine stone-vessel libation records ZAZb3/ZAZb34/
+   ZAZb39/ZAZg34 and the ZAWc2 roundel / ZAWa nodules / ZAWb sealing).
+
+Comparison populations used below (support-gated, NON-ZA sites only,
+where the tag is sound):
+  HT_TAB = Haghia Triada Tablet/Lames : 207 records (154 tablets)
+  KH_TAB = Khania Tablet/Lames       : 104 records (102 tablets)
+
+==============================================================================
+2.  THE ZA LEDGER ARCHIVE -- PROFILE  (vs HT_TAB / KH_TAB ledgers)
+==============================================================================
+
+2a. VOLUME AND LINE ECONOMY
+                                           ZA     HT_TAB     KH_TAB
+records (faces)                            44        207        104
+physical tablets (clusters)                31        154        102
+content lines                             247       1384        512
+  damaged lines                      68 (28%)  213 (15%)  187 (37%)
+  TOTAL-operator lines                      1         53          0
+  header-operator lines                     0         27          2
+content tokens (undamaged)                347       2357        545
+lines per face (mean)                    5.61       6.69       4.92
+tokens per line (mean)                   1.40       1.70       1.06
+
+2b. QUANTITY-BEARING SHARE  (is this bookkeeping?)
+  lines carrying a numeral      134/247=54%   943/1384=68%    205/512=40%
+  faces carrying a numeral        35/44=80%    182/207=88%     74/104=71%
+  quantified-line rate ZA=0.543 vs HT=0.681   cluster-perm two-sided p=0.0100
+  quantified-line rate ZA=0.543 vs KH=0.400   cluster-perm two-sided p=0.0415
+  -> the ZA tablet series is quantity-led ledger writing; its line
+     saturation sits BETWEEN the two established tablet archives
+     (below HT, above KH; both contrasts nominally significant).
+
+2c. NUMERAL MAGNITUDES  (integer tokens only; R482 Section-7 convention)
+                                   ZA     HT_TAB     KH_TAB
+integer tokens                    127        836        124
+median                              4          5        2.5
+P90                                42         51         20
+max                               180       3000       1000
+sum                              1826      23687       1968
+share >= 20                     19.7%      23.0%      10.5%
+share >= 50                      7.9%      10.4%       4.0%
+share >= 100                     3.9%       5.5%       1.6%
+  median ZA=4 vs HT=5  |diff|=1  cluster-perm two-sided p=0.6057
+  median ZA=4 vs KH=2.5  |diff|=1.5  cluster-perm two-sided p=0.3033
+  largest ZA integers: 180, 130, 104, 100, 100, 78
+
+2d. FRACTIONS AND WEIGHT NUMERALS
+                                               ZA     HT_TAB     KH_TAB
+fraction tokens                                14        203         88
+  share of numeral tokens                    9.7%      19.4%      40.9%
+faces with a fraction                     8 (18%)   73 (35%)   41 (39%)
+'double mina' weight tokens                     3          5          0
+  fraction share ZA=0.097 vs HT=0.194   cluster-perm two-sided p=0.0935
+  fraction share ZA=0.097 vs KH=0.409   cluster-perm two-sided p=0.0010
+  'double mina' tokens corpus-wide by site: {'Haghia Triada': 5, 'Zakros': 3}
+  'double mina' per-face rate: ZA 3/44=6.8% vs HT_TAB 5/207=2.4%
+  -> ZA writes the weight numeral at ~3x the HT tablet rate, fractions
+     at HALF the HT rate and a QUARTER of the KH rate (the KH contrast
+     is the significant one) -- a whole-unit-leaning notation habit.
+
+2e. WORD-DIVIDER STYLE  (dot 𐄁; density = WD/(WD+content))
+  ZA  WD=  24  content=  347  density=0.0647   faces using WD: 13/44 (30%)
+  HT  WD= 229  content= 2357  density=0.0886   faces using WD: 108/207 (52%)
+  KH  WD=  35  content=  545  density=0.0603   faces using WD: 22/104 (21%)
+  divider density ZA=0.0647 vs HT=0.0889   cluster-perm two-sided p=0.1439
+  divider density ZA=0.0647 vs KH=0.0603   cluster-perm two-sided p=0.8321
+
+2f. COMMODITY PROFILE  (8-rung R529 ladder lexicon; qty = integer
+    quantities attributed to the FIRST commodity-group token on the
+    line -- simplified, no header hoisting, stated; tokens and docs
+    are attribution-free.  Bare NI counted as fig-commodity, the
+    conventional ledger reading used by R482/R529.)
+
+    group       | ZA qty/tok/doc | HT qty/tok/doc | KH qty/tok/doc
+    ----------------------------------------------------------------
+    grain       |    151/ 13/  6 |   4595/ 75/ 40 |    177/ 11/  9
+    oil         |      0/  1/  1 |    439/ 96/ 32 |     11/  8/  8
+    wine        |    252/  8/  4 |    221/ 32/ 21 |      5/  8/  7
+    figs        |     42/  2/  2 |    749/ 41/ 29 |     28/ 25/ 22
+    olives      |     72/  5/  3 |    265/ 17/ 12 |      0/  0/  0
+    aromatics   |      0/  0/  0 |     69/ 16/ 13 |     91/ 65/ 33
+    livestock   |      0/  0/  0 |      3/  1/  1 |      0/  0/  0
+    textile     |      0/  0/  0 |      3/  2/  1 |      0/  0/  0
+    ZA qty ladder : wine(252) > grain(151) > olives(72) > figs(42) > oil(0) > aromatics(0) > livestock(0) > textile(0)
+    HT qty ladder : grain(4595) > figs(749) > oil(439) > olives(265) > wine(221) > aromatics(69) > livestock(3) > textile(3)
+    KH qty ladder : grain(177) > aromatics(91) > figs(28) > oil(11) > wine(5) > olives(0) > livestock(0) > textile(0)
+    ZA vs HT rank corr: qty rho=+0.536 (exact 8! p=0.0839) | tokens rho=+0.659 (p=0.0461)
+    ZA vs KH rank corr: qty rho=+0.208 (exact 8! p=0.3089) | tokens rho=+0.164 (p=0.3482)
+
+    WINE at ZA: qty=252 of 517 attributed (49%), tokens=8, tablets=4
+    ZA wine-sign-bearing forms : {'VIN': 5, 'VIN+RA': 2, 'VIN-SU': 1, 'VIN+KA': 1, 'SA-VIN': 1, 'ME-VIN': 1}
+    HT_TAB wine-sign-bearing forms: {'VIN': 28, 'PU-VIN': 2, 'VIN+WA': 2, 'SA-VIN': 1, 'VIN+SA': 1, 'VIR+KA-VIN': 1}
+    ZA commodity-FUSED head-words (MIXED class, not ladder tokens): {'VIN-SU': 1, 'I-OLIV': 1, 'SA-VIN': 1, 'ME-VIN': 1, 'TE-AROM': 1}
+
+    CAPRID-SERIES star ideograms (QI+SI, *21F/*21M/*22F/*22M/*23M...):
+    counted SEPARATELY from the 8-rung ladder (R529 comparability).
+      ZA  tokens=11  tablets= 3  line-qty=136   (31.7 per 1000 content tokens)
+      HT  tokens=10  tablets= 9  line-qty=71    (4.2 per 1000 content tokens)
+      KH  tokens= 2  tablets= 2  line-qty=2     (3.7 per 1000 content tokens)
+
+2g. NAMES AND HAPAX STRUCTURE  (PN-shaped word tokens, operators excl.)
+  ZA  word tokens= 112 (32% of content)  types= 98
+      types occurring once within population :  88 (90%)
+      types that are corpus-wide hapaxes     :  77 (79%)
+      types exclusive to own site            :  85 (87%)
+  HT  word tokens= 606 (26% of content)  types=391
+      types occurring once within population : 317 (81%)
+      types that are corpus-wide hapaxes     : 295 (75%)
+      types exclusive to own site            : 365 (93%)
+  KH  word tokens=  75 (14% of content)  types= 73
+      types occurring once within population :  73 (100%)
+      types that are corpus-wide hapaxes     :  63 (86%)
+      types exclusive to own site            :  63 (86%)
+  -> a name-ledger signature on all three (most word types are one-off
+     PN-shaped heads); site-exclusivity quantified properly in Sec. 4.
+
+2h. SCRIBES (dataset attributions, descriptive): {'(unattributed)': 19, 'ZA Scribe 1': 13, 'ZA Scribe 2': 4, 'ZA Scribe 4': 3, 'ZA Scribe 3': 3, 'ZA Scribe 5': 2}
+
+==============================================================================
+3.  CONVENTIONS -- IS ZA RUN LIKE HT, LIKE KH, OR LIKE NEITHER?
+==============================================================================
+
+3a. ENTRY TEMPLATE  PN < CLF < COM < NUM  (R478 RAW read, simplified
+    reimplementation: per-line entries, undamaged, operator lines
+    excluded, slots from an independent lexicon, position-pair C;
+    R529 published figures cited alongside for calibration).
+
+  [ZA]  tablets=19  entries(>=2 slots)=97  conc/disc=127/6  pairs=133
+        C=0.9549   perm null (B=5000) one-sided p=0.00020   cluster-boot 95% CI [0.8831, 1.0000]
+  [HT]  tablets=122  entries(>=2 slots)=668  conc/disc=814/1  pairs=815
+        C=0.9988   perm null (B=5000) one-sided p=0.00020   cluster-boot 95% CI [0.9958, 1.0000]
+  [KH]  tablets=51  entries(>=2 slots)=127  conc/disc=162/2  pairs=164
+        C=0.9878   perm null (B=5000) one-sided p=0.00020   cluster-boot 95% CI [0.9706, 1.0000]
+
+  ZA pairwise precedence (A-before-B / B-before-A, entry-level):
+     PN  . CLF :   6 / 1    (n=7; majority PN<CLF at 86%)
+     PN  . COM :  12 / 1    (n=13; majority PN<COM at 92%)
+     PN  . NUM :  74 / 1    (n=75; majority PN<NUM at 99%)
+     CLF . COM :   0 / 1    (n=1; majority COM<CLF at 100%)
+     CLF . NUM :   9 / 1    (n=10; majority CLF<NUM at 90%)
+     COM . NUM :  24 / 0    (n=24; majority COM<NUM at 100%)
+
+  HT-trained order (pairwise majorities on HT_TAB): PN < CLF < COM < NUM
+  ZA exact-order accuracy: 96/97 = 99.0%  (Wilson 95% CI [94.4, 99.8]%)
+  random-permutation baseline = 44.7%   (repeat-slot auto-fails: 1)
+  [Calibration vs R529, its own implementation: ZA C=0.9469 (24 face-
+   records, 91 entries, 107/6 pairs; this round counts 19 PHYSICAL
+   tablets); non-HT gate-B transfer acc 99.2%.  All 6 discordant ZA
+   pairs there and here come from the single ZA6a olive/grain line.]
+
+3b. CHANCERY OPERATOR INVENTORY  (exact tokens after subscript norm;
+    near-misses listed but NEVER counted)
+
+    operator     | ZA tok/doc   | HT tok/doc   | KH tok/doc  
+    ----------------------------------------------------------
+    KU-RO        |   1 / 1      |  35 / 27     |   0 / 0     
+    KI-RO        |   0 / 0      |  16 / 11     |   0 / 0     
+    PO-TO-KU-RO  |   0 / 0      |   2 / 2      |   0 / 0     
+    SA-RA2       |   0 / 0      |  20 / 19     |   0 / 0     
+    A-DU         |   0 / 0      |   7 / 7      |   2 / 2     
+
+    ZA occurrences verbatim (with structural slot):
+      ZA15b   KU-RO      line-initial=Y numeral-after=Y   line: KU-RO VIN 78
+
+    ABSENCE POWER (binomial; if ZA tablets carried operators at the
+    HT_TAB per-tablet doc-rate, how unlikely is the observed count?):
+      KU-RO        HT tablet-rate= 17.5%  expect 5.4 of 31 ZA tablets, observe 1   P(X<=1)=0.0193
+      KI-RO        HT tablet-rate=  7.1%  expect 2.2 of 31 ZA tablets, observe 0   P(X<=0)=0.1005
+      PO-TO-KU-RO  HT tablet-rate=  1.3%  expect 0.4 of 31 ZA tablets, observe 0   P(X<=0)=0.6668
+      SA-RA2       HT tablet-rate= 12.3%  expect 3.8 of 31 ZA tablets, observe 0   P(X<=0)=0.0169
+      A-DU         HT tablet-rate=  4.5%  expect 1.4 of 31 ZA tablets, observe 0   P(X<=0)=0.2364
+
+    NEAR-MISS tokens at ZA (reported verbatim, NOT counted as operators;
+    no phonetic claim -- structural slots only):
+      ZA8     KI-RA    line 1/8  line-initial=Y numeral-after=N   line: KI-RA
+      ZA8     KA-I-RO  line 8/8  line-initial=Y numeral-after=Y   line: KA-I-RO 4 ?
+      ZA20    KU-RA    line 8/9  line-initial=Y numeral-after=Y   line: KU-RA 130
+
+3c. TOTALS ARITHMETIC AT ZA
+
+  ZA15b single-face read (R459-style, fraction policy int+vulgar):
+    items before KU-RO sum = 3 ; KU-RO carries 78 ; after-total values [17]
+    -> MISMATCH on the surviving face text (residual 75), agreeing
+       with R529; the rest of the summands are evidently lost/off-face.
+    ZA15a (other face) values: [57, 10, 3, 6, 2, 0.5, 5, 4, 5]  (sum=92.5)
+    EXPLORATORY subset-sum probe: subset {57, 10, 3, 6, 2} of face-a values sums
+    EXACTLY to 78.
+    NULL for the probe: 2000 random 9-value draws from the ZA numeral
+    pool contain a subset summing to 78 in 30.0% of draws -> the hit is
+    UNINFORMATIVE at this base rate; cross-face closure of ZA15 stays
+    UNVERIFIABLE on the surviving text (method limit, not refutation).
+
+  EXPLORATORY near-miss arithmetic (flagged, non-canon):
+    ZA20 KU-RA  carries 130; preceding face values sum to 26 -> does NOT close.
+    ZA8 KI-RA  carries NO numeral (header slot; first line of face) -> not testable as a total.
+  -> testable canonical KU-RO sections at ZA: 1 (ZA15b); it does not
+     close on the surviving text.  UNDERPOWERED for any closure RATE
+     (exact binomial 95% CI on 0/1 spans [0.0, 97.5]%).
+
+3d. LOGOGRAPHY INDEX  (R530 rules, simplified; index = LOGO/(LOGO+PHONO),
+    AMBIG single signs held out, MIXED held out; A->L / A->P bounds)
+
+  ZA  L=  43 P= 115 AMBIG=  40 MIXED=  5 NUM= 144   index=0.272  95% CI [0.151,0.396]   A->L 0.419 / A->P 0.217
+  HT  L= 380 P= 631 AMBIG= 245 MIXED= 19 NUM=1048   index=0.376  95% CI [0.317,0.431]   A->L 0.498 / A->P 0.303
+  KH  L= 152 P=  79 AMBIG=  86 MIXED=  9 NUM= 215   index=0.658  95% CI [0.585,0.727]   A->L 0.751 / A->P 0.479
+  index ZA=0.272 vs HT=0.376   cluster-perm two-sided p=0.1959 (B=2000)
+  index ZA=0.272 vs KH=0.658   cluster-perm two-sided p=0.0005 (B=2000)
+  LIB_VESSEL as tagged (R530 population)               docs=183  L= 55 P=308  index=0.152
+  LIB_VESSEL corrected (mistagged ZA tablets removed)  docs=139  L= 12 P=193  index=0.059
+  [R530 published LIB_VESSEL 0.151 on the tagged population; its CULT-
+   register reading survives the correction -- the genuine vessel index
+   is computed above on this round's simplified classifier, so compare
+   the two rows to each other, not to R530's exact figure.]
+
+==============================================================================
+4.  VOCABULARY OVERLAP -- JACCARD WITH THE MANDATORY SPLIT-HALF NULL
+==============================================================================
+
+Word types = PHONO tokens (>=2 hyphenated syllabogram/in-word-star
+components), operators excluded, logograms/numerals/single signs
+excluded, subscripts normalised.  Unit = physical tablet.  The post-
+audit control: a cross-site Jaccard is only interpretable against a
+WITHIN-site split of matched size (R403 lesson).
+
+  type inventories: ZA=98  HT_TAB=391  KH_TAB=73
+
+  observed Jaccard:  J(ZA,HT)=0.0145   J(ZA,KH)=0.0059   J(HT,KH)=0.0175
+  shared types ZA & HT: ['A-RI-NI-TA', 'KI-RA', 'KU-PA', 'NU-TI', 'PA-JA-RE', 'SA-MA', 'U-*49']
+  shared types ZA & KH: ['KU-PA']
+
+  ZA vs HT:  J_obs=0.0145   null = J(random 31 HT tablets, rest of HT)
+             null mean=0.0688  95% band [0.0384, 0.1023]  P(null <= obs) = 0.0005
+             -> ZA shares FAR LESS vocabulary with HT than a same-
+                size HT sub-archive shares with its own site.
+  ZA vs KH:  J_obs=0.0059   null = J(random 31 KH tablets, rest of KH)
+             null mean=0.0000  95% band [0.0000, 0.0000]  P(null <= obs) = 1.0000
+             -> CONTROL DEGENERATE: KH word types never repeat
+                across its own tablets, so the within-KH null is
+                identically 0 and this comparison is UNINFORMATIVE
+                about ZA (no power; honest null result).
+  within-ZA split-half J (15 vs 16 tablets): mean=0.0474  95% band [0.0000, 0.0816]
+  HONESTY: within-ZA cohesion is itself LOW (name-ledger vocabularies
+  are hapax-dominated), so the cross-site comparison leans on the
+  size-matched null bands above, not on raw J magnitudes.
+
+==============================================================================
+5.  VERDICT -- WHAT KIND OF ARCHIVE IS ZAKROS?
+==============================================================================
+
+The corrected gate restores a 44-record / 31-tablet ledger archive at
+Kato Zakros, previously invisible to every support-gated population.
+By usable multi-slot ledger entries it is the corpus's THIRD tablet
+archive: HT 668 > KH 127 > ZA 97 (Phaistos trails at ~32, R529).
+
+SHARED PAN-CRETAN LAYER (ZA writes the common ledger format):
+  - entry template: C=0.955 (133 pairs; perm p=0.0002); HT-trained order
+    predicts ZA entries at 99.0% vs 45% random baseline; all 6
+    discordant pairs come from ONE line (ZA6a)
+  - quantity-led lines (54% quantified; 80% of faces), word-divider
+    dots at HT/KH-like density (p=0.14 / p=0.83), fraction notation,
+    and a line-initial KU-RO+numeral total on ZA15b -- the exact HT
+    structural slot (one of only two non-HT KU-RO documents, R529)
+
+DISTINCT REGIME MARKERS (neither an HT chancery outpost nor KH-style):
+  - commodity ladder led by WINE by quantity: 252 of 517 attributed
+    units (49%), vs HT grain/fig-led and KH aromatics-led; grain
+    edges wine on raw token count (13 vs 8).  ZA's VIN ligature
+    family (VIN+RA, VIN+KA) is disjoint from HT's (VIN+WA, VIN+SA)
+  - caprid-series goat ideograms (QI+SI, *22F/*22M) at 7x the HT
+    per-token rate (31.7 vs 4.2 per 1000 tokens; small-n)
+  - whole-unit-leaning numerals: fractions on 9.7% of numeral tokens
+    (KH 41%, p=0.001; HT 19%, p=0.09) but 'double mina' weights at
+    ~3x the HT per-face rate (3/44 vs 5/207; small-n)
+  - the chancery SYSTEM is absent: 0 KI-RO / SA-RA2 / PO-TO-KU-RO /
+    A-DU.  At HT doc-rates the SA-RA2 (P(0)=0.017) and KU-RO-frequency
+    (P(<=1)=0.019) gaps exceed sampling; KI-RO/A-DU/PO-TO-KU-RO
+    absences are within sampling (P(0)=0.10/0.24/0.67) -- UNDERPOWERED
+  - logography index 0.272: point-estimate BELOW HT tablets (0.376,
+    n.s., p=0.20) and decisively below KH's logogram-heavy 0.658
+    (p=0.0005) -- ZA ledgers are spelled-out, name-led writing
+  - vocabulary: shared word types with HT are 7 of 482 (J=0.015), FAR
+    BELOW the same-size within-HT split null (mean 0.069, P=0.0005);
+    the KH control is DEGENERATE (no internal repetition), so ZA-KH
+    lexical distance is left unquantified (honest no-power cell)
+  - no roundel (Wc) instrument at scale (1 stray roundel, 2 nodules,
+    1 sealing in the whole ZA corpus) -> not the KH receipt regime
+
+UNDERPOWERED CELLS (honest limits): KU-RO closure rate (1 testable
+section), KI-RO/A-DU/PO-TO-KU-RO absence, livestock/textile rungs,
+the ZA-KH lexicon comparison, magnitude medians (p>0.3).  N=31
+tablets is small; every cell above carries its n and an interval.
+
+BOTTOM LINE: on present evidence Zakros is best described as a THIRD
+ADMINISTRATIVE REGIME -- it writes the shared Minoan ledger FORMAT
+(entry template at C=0.95, quantity-led lines, dividers, fractions,
+one KU-RO total in the canonical slot) over its OWN economy (wine-led
+by volume, a caprid sideline, a distinct VIN-ligature family, whole-
+unit numerals) while lacking BOTH the HT chancery apparatus (SA-RA2/
+KU-RO gaps beyond sampling; vocabulary far below the within-HT null)
+AND the KH instrument package (no roundels, no aromatics economy,
+opposite logography).  "HT outpost" and "KH-style" are positively
+disfavoured; "third regime" stands with small-N caveats, and the
+closure-arithmetic question stays OPEN (n=1).  Descriptive
+throughout; no affiliation claim, no phonetic readings.
+
+==============================================================================
+SELF-AUDIT
+==============================================================================
+  (a) The gate is ID-series-based; if lineara.xyz one day fixes the
+      support tags, gate A and this gate converge by construction.
+  (b) The template/ladder layer reads bare NI as fig-commodity (the
+      R482/R529 convention); the logography layer keeps NI/KU AMBIG
+      (the R530 convention) -- both stated, neither mixed.
+  (c) Simplified reimplementations: template C and the logography
+      index are recomputed with this round's own classifier; R529/
+      R530 published figures are cited for calibration, and same-
+      classifier cross-population contrasts are the load-bearing
+      comparisons.
+  (d) Qty attribution is first-commodity-on-line (no hoisting), and
+      ladder tokens are PURE commodity logograms/ligatures: fused
+      commodity-bearing head-words (DU-AROM-A, SA-VIN, TE-AROM...) and
+      in-word syllables homographic with sign names (the KU-NI-SU
+      pitfall) are EXCLUDED -- both pitfalls were caught live in this
+      round's instrument check.  The wine lead is a QUANTITY-ladder
+      result; by raw tokens grain edges wine (both stated).
+  (e) The ZA15a subset-sum hit is reported WITH its base-rate null
+      (uninformative); no closure claim is made from it.
+  (f) Faces vs tablets: all permutation/bootstrap units are PHYSICAL
+      TABLETS (clusters), never faces, to avoid pseudo-replication.
+  (g) Survival/corpus-composition caveat: this characterises the ZA
+      CORPUS as published, not the full ancient bureau.
+
+==============================================================================
+END OF R534
+==============================================================================
