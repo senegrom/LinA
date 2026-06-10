@@ -1,0 +1,309 @@
+==============================================================================
+R542 -- TABLET PLANNING AND WRITING DENSITY (PINACOLOGY)
+       did Linear A scribes plan documents, or run out of space?
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed=542; permutation B=4000; document-cluster bootstrap B=2000.
+FIREWALL: scribal-practice/layout claims only; no readings, no affiliation.
+
+WHAT IS NEW: writing DENSITY and document PLANNING have never been
+quantified for Linear A in this project.  r495 fixed the line ENCODING
+(editorial entry-'\n' vs physical `transcription` lines; U+1076B damage
+siglum excluded), r525 the entry ORDER (free), r472 the recto/verso
+CONTENT split (NULL).  None measured signs-per-line profiles, last-line
+behaviour, KU-RO line placement, or verso density.  This round does.
+
+==============================================================================
+SECTION 0 -- ENCODING AUDIT: PHYSICAL LINES AND TOKEN-LINE ALIGNMENT
+==============================================================================
+
+Reused r495 conventions: physical line = `transcription` '\n' unit;
+U+10101 dot = punctuation (not a sign); U+1076B (an UNASSIGNED codepoint repurposed by lineara.xyz)
+= damage/lacuna siglum (r495 'ruling artifact', r534 'lacuna siglum');
+em-dash = editorial lost-register marker.  R464 numeral guard active.
+
+SIGLUM VALIDATION (is U+1076B damage, or a rendering artifact?): complete
+tablets (e.g. HT88, HT104) carry NO U+1076B on any line; edge-broken ones
+(e.g. HT122a, ZA4a) carry it exactly at the broken line starts/whole lost
+lines.  It also brackets individual uncertain signs (HT13.2).  So it IS a
+lacuna/uncertainty siglum, and a line bearing it has a length that is only
+a LOWER BOUND -> excluded from density, kept in the position denominator.
+
+Tablet-class gate: support contains 'tablet' (folds Lames, as r495)
+OR Zakros ID-series gate ^ZA<number>[ab]?$ (r529/r534 support mistag).
+
+  tablet-class records                      : 455
+  ... without a usable transcription        : 5 (dropped)
+  ... with physical-line data (analysed)    : 450
+      of which ZA corrected-gate ledger     : 44
+
+TOKEN-TO-LINE ALIGNMENT (glyph-offset match of `words` tokens against
+`transcription`; pass 1 ignores spaces, pass 2 also ignores the U+1076B
+siglum, which floats between the two fields without moving any sign):
+  records aligned exactly                   : 286
+  records aligned damage-tolerantly         : 102
+  records NOT alignable (token analyses off): 62  e.g. HT6b, HT9a, HT10a, HT11a, HT17, HT24a, HT27a, HT27b
+    (residual failures are variant sign readings / ligature decomposition
+     / entry-order divergence between the editorial and physical streams)
+  records with len(words)!=len(translit)    : 0
+  tokens straddling a physical line break   : 87 (assigned to start line)
+
+PHYSICAL-LINE INVENTORY (all 450 analysed tablet-class records):
+  physical lines                 : 1837
+  damaged (U+1076B or em-dash)   : 1339  (72.9%)  -> EXCLUDED from density,
+                                   KEPT in the position denominator
+  blank (no sign, no damage mark): 1  (0.1%)  -> excluded from density
+  clean measurable lines         : 497  (27.1%)
+  damaged-line anatomy: edge-truncated=646, whole-line lacuna=474, interior lacuna=165, em-dash register=54
+  records with NO clean line at all (fragments): 279/450
+
+NOTE the damage exclusion is AGGRESSIVE by design: most damaged lines are
+edge-truncated or wholly lost, and their observed length is only a lower
+bound -- exactly the artifact that could fake a density trend.  The cost
+in dropped lines is quantified above and per population below; a damage-
+INCLUSIVE sensitivity slope is reported in Section 2.
+
+EXEMPLAR (HT104, site=Haghia Triada): per-line measures
+  line  pos   signs words dots dmg total?  text
+     1  0.00      5     3    2   -      -  𐘳𐘂𐄁𐚷𐄁𐘀𐙂
+     2  0.25      7     3    0   -      -  𐘈𐘗𐘠𐄓𐄋𐝆𐘚
+     3  0.50      6     3    0   -      -  𐘬𐘠𐄑𐝆𐘂𐘀
+     4  0.75      4     1    0   -      -  𐘲𐘠𐄑𐄏
+     5  1.00      4     2    0   -  KU-RO  𐙂𐘁𐄘𐄋
+
+==============================================================================
+SECTION 1 -- LINES PER DOCUMENT AND WORDS/SIGNS PER LINE  (definitions a)
+==============================================================================
+
+Per-record (= per inscribed face) line counts and clean-line densities,
+by population.  ZA = corrected-gate Zakros ledger (ID series).
+
+  pop    recs  >=4ln  med-L  max-L  clean-lns  mean-signs/ln  mean-words/ln
+  HT      204    156    5.0     14        373           5.86           3.48
+  KH      104     56    4.0      8         19           6.37           3.79
+  ZA       44     24    4.0     10         55           6.16           3.00
+  OTHER    98     35    2.0     15         50           4.72           1.95
+  ALL     450    271    4.0     15        497           5.80           3.28
+
+Lines-per-document distribution (all tablet-class records):
+  L=        1     2     3     4     5     6     7     8     9   10+
+  recs     48    45    86    91    88    51    24     7     4     6
+
+DENSITY-PROFILE POPULATION: tablets with >=4 physical lines: n=271
+  their physical lines=1441, damaged=1009 (70.0%) + blank=0 dropped from density
+  docs retaining >=3 clean lines (slope-eligible): n=81  (dropped 190)
+  slope-eligible by pop: HT=65  KH=3  ZA=8  OTHER=5
+
+==============================================================================
+SECTION 2 -- DENSITY vs NORMALIZED LINE POSITION  (cramping test, b)
+==============================================================================
+
+Cramping signature = density RISING toward the bottom (positive slope of
+signs/line on normalized position p=idx/(L-1)); planning = FLAT profile.
+Per-tablet OLS slope on clean lines; inference = mean slope across tablets
+vs a WITHIN-DOCUMENT permutation null (line lengths shuffled across each
+document's own clean-line positions, B=4000, two-sided); document-cluster
+bootstrap CI.  The slope unit is 'signs gained from document top to
+bottom' (position spans 0->1).
+
+PRIMARY (signs/line), n=81 tablets:
+  mean per-tablet slope = -0.921 signs top->bottom  (95% CI -1.843..-0.008)
+  permutation p (two-sided) = 0.02349 ; median slope = -1.047 ; % slope>0 = 35%
+  as % of mean clean-line length (6.12 signs): -15.0%
+  mean per-tablet Spearman rho(position, signs) = -0.130 (n=79)
+
+SECONDARY (words/line, aligned docs), n=62 tablets:
+  mean per-tablet slope = -0.560 words top->bottom (95% CI -1.190..+0.106), p=0.09348
+
+BOTTOM-HALF minus TOP-HALF mean signs/line (per-doc, n=72):
+  mean diff = -0.544 signs (95% CI -0.976..-0.107), perm p=0.008498; bottom-vs-top change = -8.7%
+
+POOLED DECILE PROFILE (decile of normalized position; clean lines of the
+81 eligible tablets; CI = document-cluster bootstrap, B=2000):
+  decile  n-lines  signs/ln  (95% CI)        words/ln
+     0        68      5.79  ( 5.46.. 6.14)      2.94
+     1        12      6.92  ( 5.80.. 7.78)      3.29
+     2        44      6.80  ( 6.30.. 7.30)      4.13
+     3        27      6.89  ( 6.22.. 7.55)      4.14
+     4        19      6.89  ( 5.95.. 7.81)      4.07
+     5        39      6.38  ( 5.71.. 7.04)      3.63
+     6        41      5.93  ( 5.38.. 6.47)      3.33
+     7        28      6.61  ( 5.84.. 7.42)      3.80
+     8        29      6.28  ( 5.70.. 6.85)      3.52
+     9        56      4.82  ( 4.25.. 5.45)      2.60
+
+ROBUSTNESS (mean per-tablet signs-slope under exclusions):
+  excluding line 1 (header line)             n= 68  slope=-1.602  p=0.008498
+  excluding KU-RO/PO-TO-KU-RO total lines    n= 76  slope=-0.340  p=0.4119
+  excluding both                             n= 64  slope=-1.073  p=0.09073
+
+SENSITIVITY (damage-INCLUSIVE: damaged lines re-admitted at observed,
+lower-bound sign counts; whole-lacuna 0-sign lines stay out):
+  n=210 tablets  mean slope=-0.610  p=0.004999
+
+READING: NO variant shows a POSITIVE (cramping) trend.  The negative
+slope is carried by the short CLOSING lines: excluding total lines
+flattens it to non-significance, while excluding the (slightly short)
+opening header line strengthens it.  Net shape per the decile table:
+short header -> FLAT body -> short final line.  That is the opposite of
+a run-out profile; the damage-inclusive sensitivity (same direction)
+shows the exclusion policy is not creating the result.
+
+==============================================================================
+SECTION 3 -- LAST-LINE BEHAVIOUR  (natural end vs squeezing, c)
+==============================================================================
+
+Tablets >=4 lines whose LAST physical line is clean, with >=2 other clean
+lines.  d = signs(last line) - mean(signs of other clean lines).
+RANDOM-STOP NULL: within each document, line lengths are shuffled across
+its clean-line slots and the value landing on the last slot is read off
+(any line equally likely to be last), B=4000, two-sided.
+SQUEEZING would make the last line LONGER/denser; a NATURAL END (list
+simply finishes; ledger entries are one-per-line, r495) makes it shorter.
+
+ALL eligible tablets (n=56):
+  mean d = -1.382 signs (95% CI -1.990..-0.801), perm p=0.0002499
+  last line is the doc MINIMUM on 35/56 (62%), the MAXIMUM on 12 (21%)
+  median last/other ratio = 0.70
+  excluding total lines (totals are legitimately short closing lines):
+    n=45  mean d = -1.327 signs, p=0.0002499
+
+==============================================================================
+SECTION 4 -- KU-RO PLACEMENT  (is the total line document-final?, d)
+==============================================================================
+
+All aligned tablet-class docs with >=2 physical lines.  Position of the
+line carrying each KU-RO token, p = idx/(L-1).  NULL: each KU-RO placed
+on a uniformly random line of its own document (B=4000).
+(r459: KU-RO can also close mid-document SECTIONS/columns -- exceptions
+are quantified, not explained away.)
+
+Coverage: KU-RO-bearing tablet records NOT line-locatable (unaligned or
+single-line): 9  HT100, HT11a, HT123+124a, HT123+124b, HT27a, HT89, HT94a, HT9a, PH(?)31a
+
+KU-RO instances on aligned tablets: 27 (on 25 docs)
+  mean normalized position = 0.759  (uniform null mean = 0.503, p(obs>=null) = 0.0004999)
+  on the FINAL line          : 12/27 (44%)
+  on the last TWO lines      : 19/27 (70%)
+  per-document LAST KU-RO on the final line: 12/25 docs (48%); multi-KU-RO docs: 2
+  EXCEPTIONS (KU-RO in the top half, p<=0.5): 7 instance(s)
+    HT116b       line 1 of 2  (p=0.00)
+    HT25b        line 3 of 5  (p=0.50)
+    HT40         line 3 of 5  (p=0.50)
+    HT94b        line 3 of 5  (p=0.50)
+    HT110a       line 3 of 5  (p=0.50)
+    HT127b       line 4 of 7  (p=0.50)
+    HT130        line 4 of 7  (p=0.50)
+    (HT116b is r459's HEADER-type KU-RO; the p=0.50 cases are mid-
+     document section subtotals of r459's multi-section tablets.)
+
+  PO-TO-KU-RO: 2 instance(s); mean p=0.92; on final line 1/2  [HT122b, HT131b]
+  KI-RO: 10 instance(s); mean p=0.35; on final line 0/10  
+
+==============================================================================
+SECTION 5 -- VERSO (SIDE-B) DENSITY  (overflow or independent?, e)
+==============================================================================
+
+Two-sided tablets per r472: stem = ID minus trailing face letter (anchored
+on last digit); face set EXACTLY {a,b} or {r,v}; both faces tablet-class.
+r472 showed side a carries MORE text (editorial 'principal face' labelling
+confound) and the content split is NULL.  NEW question: is the verso
+written DENSER (overflow squeezing) or the same (independent layout)?
+Paired per-face mean signs/clean-line; sign-flip permutation (B=4000).
+
+  two-sided pairs found: 89   multi-fragment stems excluded: 6 (HT154, HTW231, KN22, MA6, PH12, PH13)
+  (corrected ZA gate adds 13 Zakros pairs unavailable to r472's support gate)
+
+PAIRED DENSITY (faces with >=2 clean lines), n=21 pairs:
+  mean signs/line:  recto a = 6.48   verso b = 5.59
+  mean (b - a) = -0.894 signs/line (95% CI -1.432..-0.373), sign-flip p=0.00125
+  verso denser on 2/21 pairs (10%)
+  mean lines per face: a=6.10  b=4.76
+
+OVERFLOW CHECK (did scribes flip to the verso because the recto was full?):
+  recto-of-two-sided mean signs/line = 6.34 (n=36)
+  single-faced tablet mean signs/line = 5.70 (n=56)
+  diff = +0.637, two-sample perm p=0.08123
+  recto lines = 5.17 vs single-faced lines = 3.94 (capacity proxy)
+  HT-only: recto 6.60 (n=27) vs single 5.58 (n=41)
+
+==============================================================================
+SECTION 6 -- BY SITE AND BY DOCUMENT LENGTH  (f)
+==============================================================================
+
+Same slope/last-line machinery per population.  SMALL-N FLAG where n<10.
+
+  pop    n-slope  mean-slope  perm-p   half-diff  last-d   last-p   n-last
+  HT          65      -0.885  0.05674     -0.531   -1.515  0.0002499     47
+  KH           3      -1.500   0.4994     -1.111      n/a      n/a      1  <-- SMALL-N
+  ZA           8      -0.871   0.4011     +0.056   -1.317  0.03799      5  <-- SMALL-N
+  OTHER        5      -1.121   0.3512     -1.067   -0.111    0.955      3  <-- SMALL-N
+
+By DOCUMENT LENGTH (lines L; all populations pooled):
+  stratum   n-slope  mean-slope  perm-p
+  L=4-5         43      -1.197   0.0135
+  L=6-8         32      -0.446   0.5609
+  L>=9           6      -1.478   0.3454  <-- SMALL-N
+
+KU-RO final-line rate by pop (aligned docs, >=2 lines):
+  HT     12/26 on final line (46%)
+  KH     no KU-RO instances
+  ZA     0/1 on final line (0%)  <-- SMALL-N
+  OTHER  no KU-RO instances
+
+==============================================================================
+SECTION 7 -- VERDICTS  (g)
+==============================================================================
+
+  ALL    : PLANNED, with tapering finish -- the anti-cramping profile (slope -0.92 p=0.0235; last-line -1.38 p=0.00025)
+  HT     : PLANNED, with tapering finish -- the anti-cramping profile (slope -0.89 p=0.0567; last-line -1.52 p=0.00025)
+  KH     : UNDETERMINED (small-N: n=3)
+  ZA     : UNDETERMINED (small-N: n=8)
+  OTHER  : UNDETERMINED (small-N: n=5)
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+CRAMPING IS REJECTED: no analysis variant shows density RISING toward
+the tablet bottom.  The Linear A page tablet opens with a slightly short
+header line, runs a FLAT body, and finishes SHORT -- the planned-layout
+profile, not the run-out profile.
+
+(b) DENSITY PROFILE: mean per-tablet slope of signs/line on normalized
+    position = -0.921 signs top->bottom (95% CI -1.843..-0.008, perm p=0.02349,
+    n=81 tablets >=4 lines); bottom-half minus top-half = -0.544 signs
+    (p=0.008498).  Words/line slope = -0.560 (p=0.09348, n=62).  The fall is
+    carried by short CLOSING lines (excl. totals: -0.34, ns); the body is
+    flat; damage-inclusive sensitivity agrees (-0.610, p=0.004999, n=210).
+(c) LAST LINE: d = -1.382 signs vs other lines (p=0.0002499); minimum of its
+    document on 62% of tablets; excluding total lines d = -1.327 (p=0.0002499)
+    -- a NATURAL END, not squeezing.
+(d) KU-RO: 27 instances; mean position 0.759 vs uniform 0.5 (p=0.0004999);
+    44% on the final line, 70% on the last two; 7 top-half exceptions
+    (1 header-type, 6 mid-document section subtotals).
+(e) VERSO: paired (b-a) = -0.894 signs/line (p=0.00125, n=21 pairs; recto
+    denser on 19/21) -- the verso is NOT overflow squeezing; it is the
+    sparser continuation face.  Recto-of-two-sided vs single-faced
+    density diff = +0.637 (p=0.08123): only a weak, non-significant hint
+    that scribes flipped when the recto was full.
+(g) Verdicts above; damage guard dropped 1009/1441 lines (70.0%) in the
+    >=4-line population (plus 0 blank).
+
+CAVEATS: (i) signs/line is the standard pinacological density proxy; it
+assumes roughly constant physical line width within a document (no mm
+autopsy data in lineara.xyz).  (ii) Damaged lines are excluded, but lines
+LOST ENTIRELY (broken-away bottoms) are invisible -- their absence cannot
+fake cramping, only hide it.  (iii) The 'a' face label is editorial
+(r472), so recto/verso direction inherits that convention.  (iv) HT
+dominates every population; ZA/KH/OTHER results carry small-N flags.
+(v) Cramping by shrinking SIGN SIZE at constant content per line is
+invisible to a transcription-based proxy; but its companions -- doubling
+entries up on bottom lines (words/line rise) and verso squeezing -- are
+both tested and ABSENT.  (vi) Scribal-practice claims only -- no
+readings, no affiliation.
+
+==============================================================================
+END OF R542 REPORT
+==============================================================================
