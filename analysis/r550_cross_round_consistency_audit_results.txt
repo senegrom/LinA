@@ -1,0 +1,1527 @@
+==============================================================================
+R550 -- CROSS-ROUND CONSISTENCY AUDIT  (program QA; no new corpus claims)
+==============================================================================
+
+Scope   : 143 results files (analysis/r4*_results.txt + r5*_results.txt)
+Rounds  : r400 .. r553 (all rounds with committed results at run time)
+Method  : regex extraction of load-bearing claims with context -> claim x
+          round table -> automated distinct-value flags -> corpus spot-
+          verification of the disputed counts -> authored adjudication of
+          every flagged mismatch with severity grades.
+Grades  : OK / DEFINITIONAL / SUPERSEDED-FLAGGED / UNFLAGGED-DRIFT / ERROR
+Firewall: program QA only.  Corpus JSON touched solely to re-verify
+          published counts (R464 numeral guard; ZA gate respected).
+
+==============================================================================
+SECTION 1 -- CLAIM x ROUND EXTRACTION TABLE  (raw hits, trimmed context)
+==============================================================================
+
+------------------------------------------------------------------------------
+C01  KU-RO closure rate (16/26 = 61.5%; r547 bound [61.5%, 80%])
+------------------------------------------------------------------------------
+  [closed/26]  hits=8  distinct values: {16, 25}  <<< MULTIPLE VALUES
+      r459  r459_total_hierarchy_arithmetic_results.txt    L253   it rises to 16/26 = 61.5%.  The gap is exactly the known table-format
+      r489  r489_robustness_audit_results.txt              L33    >>> CLOSURE RATE = 61.5%  (16/26)
+      r527  r527_arithmetic_error_typology_results.txt     L144   observed closure rate              : 61.5% (16/26)
+      r527  r527_arithmetic_error_typology_results.txt     L205   VERDICT: DEGENERATE -- 25/26 testable sections are Haghia Triada;
+      r529  r529_leave_ht_out_stress_results.txt           L115   CLAIM 2.  KU-RO ARITHMETIC CLOSURE  (R397/R459/R489: 61.5% = 16/26)
+      r529  r529_leave_ht_out_stress_results.txt           L122   REPRODUCTION (gate A, full corpus): 16/26 = 61.5% closed  (25 tablets)   [AGREES with published 16/26 = 61.5%]
+      r547  r547_damage_survivorship_audit_results.txt     L280   REPRODUCTION (gate A): 16/26 = 61.5% closed   [AGREES with r459/r489/r527: 16/26 = 61.5%]
+      r552  r552_survivorship_corrected_economy_results.txt L42    (1d) KU-RO closure (gate A): 16/26   [AGREES with r459/r489/r527/r547: 16/26]
+  [61.5-percent]  hits=35  distinct values: {61.5, 61.5385}  <<< MULTIPLE VALUES
+      r411  r411_information_theoretic_typology_results.txt L217   R338: ONLY -TE is a TIER-1 productive suffix (n=10 carriers, 61.5%
+      r459  r459_total_hierarchy_arithmetic_results.txt    L67    full   |     9     3    16   50.0% |    11     5    14   61.5%
+      r459  r459_total_hierarchy_arithmetic_results.txt    L68    half   |     9     3    16   50.0% |    11     5    14   61.5%
+      r459  r459_total_hierarchy_arithmetic_results.txt    L253   it rises to 16/26 = 61.5%.  The gap is exactly the known table-format
+      r459  r459_total_hierarchy_arithmetic_results.txt    L256   full=61.5%  half=61.5%  int=57.7%  -- the closure is carried by the
+      r468  r468_fraction_value_reconstruction_results.txt L21    runner-up.  KU-RO closure is imperfect (R459 ~61.5%), so we do NOT force
+      r481  r481_lina_vs_linb_admin_format_results.txt     L101   Arithmetic (R459): KU-RO closes against sum(entries) on ~61.5% of undamaged
+      r481  r481_lina_vs_linb_admin_format_results.txt     L348   [R449]; and (5) at the sign level, ~61.5% syllabary continuity [R321]. The
+      r488  r488_ch_to_lina_comparison_results.txt         L70    ~61.5% of LinA syllabograms continue into LinB [R321]. [DESCRIPTIVE]
+      r488  r488_ch_to_lina_comparison_results.txt         L272   Sign inventory overlap  | PARTIAL (~20% inherited)        | CONTINUITY (~61.5% syllabary)
+      r488  r488_ch_to_lina_comparison_results.txt         L316   graphically SIMPLIFIED (pictographic CH -> linear LinA), versus ~61.5% LinA->
+      r489  r489_robustness_audit_results.txt              L18    TARGET 1.  KU-RO CLOSURE RATE  (R397/R459 ~61.5%) -- bootstrap over tablets
+      r489  r489_robustness_audit_results.txt              L33    >>> CLOSURE RATE = 61.5%  (16/26)
+      r489  r489_robustness_audit_results.txt              L34    (published R459 STRUCTURAL/full headline ~61.5%; re-derivation AGREES)
+      r489  r489_robustness_audit_results.txt              L37    point=61.5385%  95% CI [40.7407, 80.7692]%  (boot mean 61.4637%, sd 9.8621)  n=25
+      r489  r489_robustness_audit_results.txt              L40    [SMALL-N: the famous 61.5% rests on only 26 testable sections from 25
+      r489  r489_robustness_audit_results.txt              L237   KU-RO closure rate               61.5% [40.7, 80.8]           FRAGILE / SMALL-N
+      r527  r527_arithmetic_error_typology_results.txt     L8     NEW vs prior rounds: R397/R459 measured the closure RATE (61.5% struct/
+      r527  r527_arithmetic_error_typology_results.txt     L29    closure rate                : 61.5%  (R459/R489: 61.5%)
+      r527  r527_arithmetic_error_typology_results.txt     L85    NEAR-MISS band only (0<|r|<=1; counted as closing in the 61.5%) (n=5):
+      r527  r527_arithmetic_error_typology_results.txt     L144   observed closure rate              : 61.5% (16/26)
+      r527  r527_arithmetic_error_typology_results.txt     L238   = 61.5% closure (struct/full).  All typology N below is SMALL --
+      r527  r527_arithmetic_error_typology_results.txt     L263   4. NULLS.  (i) Role-shuffle: observed 61.5% closure vs 13.5% chance
+      r529  r529_leave_ht_out_stress_results.txt           L115   CLAIM 2.  KU-RO ARITHMETIC CLOSURE  (R397/R459/R489: 61.5% = 16/26)
+      r529  r529_leave_ht_out_stress_results.txt           L122   REPRODUCTION (gate A, full corpus): 16/26 = 61.5% closed  (25 tablets)   [AGREES with published 16/26 = 61.5%]
+      r529  r529_leave_ht_out_stress_results.txt           L152   above), the 61.5% closure RATE can be neither confirmed nor refuted
+      r529  r529_leave_ht_out_stress_results.txt           L340   2. KU-RO closure 61.5%           : UNDERPOWERED outside HT.
+      r541  r541_fraction_geography_results.txt            L344   PE                  13         8    61.5%        4      15.4%         13
+      r547  r547_damage_survivorship_audit_results.txt     L277   SECTION 4 -- CONTRAST (ii): KU-RO CLOSURE (61.5%) vs DAMAGE BAND
+      r547  r547_damage_survivorship_audit_results.txt     L280   REPRODUCTION (gate A): 16/26 = 61.5% closed   [AGREES with r459/r489/r527: 16/26 = 61.5%]
+      r547  r547_damage_survivorship_audit_results.txt     L310   16/20 = 80.0%  (UPPER bound; 61.5% is the no-attribution
+      r547  r547_damage_survivorship_audit_results.txt     L429   2. KU-RO CLOSURE 61.5% (r527) ......... PARTLY-DAMAGE-SHAPED, one-
+      r547  r547_damage_survivorship_audit_results.txt     L435   bearing docs = plausible unmarked truncation.  Bounds: 61.5%
+      r547  r547_damage_survivorship_audit_results.txt     L473   2 KU-RO closure 61.5% ......... PARTLY-DAMAGE-SHAPED, one-sided:
+      r547  r547_damage_survivorship_audit_results.txt     L474   true rate in [61.5%, 80%]
+  [bound-61.5-80]  hits=1
+      r547  r547_damage_survivorship_audit_results.txt     L474   true rate in [61.5%, 80%]
+  [16/20-upper]  hits=1  distinct values: {16/20}
+      r547  r547_damage_survivorship_audit_results.txt     L310   16/20 = 80.0%  (UPPER bound; 61.5% is the no-attribution
+  [testable-sections]  hits=4  distinct values: {26}
+      r489  r489_robustness_audit_results.txt              L40    [SMALL-N: the famous 61.5% rests on only 26 testable sections from 25
+      r489  r489_robustness_audit_results.txt              L250   26 testable sections -> CI ~+/-20 pts, though direction is secure) and the
+      r527  r527_arithmetic_error_typology_results.txt     L205   VERDICT: DEGENERATE -- 25/26 testable sections are Haghia Triada;
+      r529  r529_leave_ht_out_stress_results.txt           L146   VERDICT (claim 2): UNDERPOWERED outside HT.  HT carries 25 of the 26 testable sections (closing 15/25); the non-HT
+
+------------------------------------------------------------------------------
+C02  KU-RO document / occurrence counts (37 occ / 34 docs; HT 35/32; tablets 27)
+------------------------------------------------------------------------------
+  [kuro-count-line]  hits=64
+      r405  r405_da_re_lexical_deep_dive_results.txt       L107   KU-RO co-occurs in        : 2/7 tablets
+      r405  r405_da_re_lexical_deep_dive_results.txt       L110   PO-TO-KU-RO co-occurs in  : 1/7 tablets
+      r405  r405_da_re_lexical_deep_dive_results.txt       L334   Co-occurs with KU-RO total in 2/7 tablets; directly precedes KU-RO line in 2/7.
+      r420  r420_scribal_hand_stylometry_results.txt       L213   inscriptions carrying chancery KU-RO/KI-RO : 40
+      r443  r443_lexical_dialect_test_results.txt          L250   HT     (admin occ=1411): total=KU-RO  deficit=KI-RO  alloc=SA-RA2
+      r443  r443_lexical_dialect_test_results.txt          L252   PH     (admin occ=  68): total=KU-RO  deficit=-      alloc=-
+      r456  r456_closing_formula_structure_results.txt     L228   Of 32 admin inscriptions carrying KU-RO:
+      r456  r456_closing_formula_structure_results.txt     L242   total KU-RO occurrences: 35
+      r458  r458_diachronic_axis_results.txt               L98    EARLY-tablet   tablets=  49  with-KU-RO=  1 (  2.0%)  KU-RO occ=   1  final/grand-total=1 (100% of occ)
+      r458  r458_diachronic_axis_results.txt               L99    LATE-tablet    tablets= 311  with-KU-RO= 32 ( 10.3%)  KU-RO occ=  35  final/grand-total=20 (57% of occ)
+      r459  r459_total_hierarchy_arithmetic_results.txt    L22    PO-TO-KU-RO occurs on 2 tablet(s) in the whole corpus: HT122b, HT131b
+      r475  r475_numeral_scale_economy_results.txt         L310   (untagged)       KU-RO-totalled tablets=0  entry-only tablets=165
+      r475  r475_numeral_scale_economy_results.txt         L311   GRA grain        KU-RO-totalled tablets=1  entry-only tablets=52
+      r475  r475_numeral_scale_economy_results.txt         L312   *815 vessel/obje KU-RO-totalled tablets=0  entry-only tablets=1
+      r475  r475_numeral_scale_economy_results.txt         L313   HIDE hides       KU-RO-totalled tablets=0  entry-only tablets=6
+      r475  r475_numeral_scale_economy_results.txt         L314   VIR men          KU-RO-totalled tablets=0  entry-only tablets=26
+      r475  r475_numeral_scale_economy_results.txt         L315   OLE oil          KU-RO-totalled tablets=0  entry-only tablets=38
+      r475  r475_numeral_scale_economy_results.txt         L316   FIG figs(NI)     KU-RO-totalled tablets=0  entry-only tablets=41
+      r475  r475_numeral_scale_economy_results.txt         L317   *309B vessel/obj KU-RO-totalled tablets=0  entry-only tablets=1
+      r475  r475_numeral_scale_economy_results.txt         L318   *307 vessel/obje KU-RO-totalled tablets=3  entry-only tablets=4
+      r475  r475_numeral_scale_economy_results.txt         L319   VIN wine         KU-RO-totalled tablets=2  entry-only tablets=23
+      r475  r475_numeral_scale_economy_results.txt         L320   *309 vessel/obje KU-RO-totalled tablets=0  entry-only tablets=1
+      r475  r475_numeral_scale_economy_results.txt         L321   KU               KU-RO-totalled tablets=0  entry-only tablets=10
+      r477  r477_chancery_function_words_results.txt       L94    ### KU-RO   (N=37 occ on 34 docs)   VERDICT: OPERATOR
+      r477  r477_chancery_function_words_results.txt       L118   ### PO-TO-KU-RO   (N=2 occ on 2 docs)   VERDICT: OPERATOR
+      r477  r477_chancery_function_words_results.txt       L424   KI-RO          + KU-RO          : 5 doc(s)
+      r477  r477_chancery_function_words_results.txt       L425   KU-RO          + SA-RA₂         : 4 doc(s)
+      r477  r477_chancery_function_words_results.txt       L427   A-DU           + KU-RO          : 2 doc(s)
+      r477  r477_chancery_function_words_results.txt       L430   KU-RO          + PO-TO-KU-RO    : 1 doc(s)
+      r477  r477_chancery_function_words_results.txt       L440   KI-RO ('owed' / deficit):  12 docs; 5 ALSO carry their own KU-RO.
+      r477  r477_chancery_function_words_results.txt       L449   SA-RA2:  20 docs; 4 co-host a KU-RO total.
+      r477  r477_chancery_function_words_results.txt       L458   A-DU ('assessment'?):  10 docs across 3 sites; 2 co-host KU-RO.
+      r477  r477_chancery_function_words_results.txt       L530   20 docs, untranslated), KI-RO 'owed'/deficit (12 docs), and PO-TO-KU-RO
+      r477  r477_chancery_function_words_results.txt       L535   own KU-RO. A-DU 'assessment?' (10 docs) is the document-OPENER header but
+      r482  r482_per_site_archive_profiles_results.txt     L328   ~200 tablets, grain+oil dominant, KU-RO-totalled; wrapped by the
+      r493  r493_structural_absences_results.txt           L83    KU-RO          docs= 34  occ= 37
+      r493  r493_structural_absences_results.txt           L84    PO-TO-KU-RO    docs=  2  occ=  2
+      r496  r496_sign_collocation_ngram_results.txt        L400   [KU-RO] whole-token count=37
+      r496  r496_sign_collocation_ngram_results.txt        L402   KU-RO     : count= 39 lift=  6.52 PMI= 2.70 z=+13.97 p=0.0005  [PASS]
+      r496  r496_sign_collocation_ngram_results.txt        L406   [PO-TO-KU-RO] whole-token count=2
+      r496  r496_sign_collocation_ngram_results.txt        L410   KU-RO     : count= 39 lift=  6.52 PMI= 2.70 z=+13.97 p=0.0005  [PASS]
+      r506  r506_adu_sara2_operator_tests_results.txt      L53    co-hosts a KU-RO total  : 4 docs  ['HT100', 'HT102', 'HT130', 'HT94a']
+      r506  r506_adu_sara2_operator_tests_results.txt      L64    test(c) appears AFTER the KU-RO line on co-host docs: 2/4 (per-doc below):
+      r506  r506_adu_sara2_operator_tests_results.txt      L82    test(d) sits AFTER a KU-RO on a co-host doc  : 2/4 co-host docs (HT94a/HT100) -- independent of the total.
+      r506  r506_adu_sara2_operator_tests_results.txt      L124   co-hosts KU-RO              : 2 docs  ['HT85a', 'HT88']
+      ... (19 further hits suppressed; cap=45)
+
+------------------------------------------------------------------------------
+C03  Operator counts: SA-RA2=20, KI-RO=12/16, PO-TO-KU-RO=2, A-DU=10
+------------------------------------------------------------------------------
+  [sara2-count-line]  hits=109
+      r407  r407_sign_306_semantic_role_results.txt        L278   tokens: ['KA-PA', 'VIR+[?]', '62', '*86', '20', 'TI+A', '7', 'VIR+*313b', '18', 'TA', '4', 'KU-RO', '110', 'SA-RA₂', 'CYP', '5', 'NI', '3', '≈ ¹⁄₆', '2', '*318-*306', '
+      r418  r418_phonotactic_bigram_grammar_results.txt    L37    SA-RA₂           21
+      r418  r418_phonotactic_bigram_grammar_results.txt    L114   SA-RA₂          20
+      r418  r418_phonotactic_bigram_grammar_results.txt    L126   SA-RA₂          21
+      r440  r440_count_unit_class_consolidation_results.txt L17    syllabograms (PA3, SA-RA2) are NOT numerals (Latin-letter tokens never are).
+      r443  r443_lexical_dialect_test_results.txt          L232   SA-RA₂        staple-allocation    HT:20
+      r443  r443_lexical_dialect_test_results.txt          L250   HT     (admin occ=1411): total=KU-RO  deficit=KI-RO  alloc=SA-RA2
+      r446  r446_lexical_core_enumeration_results.txt      L54    SA-RA₂                20    a  12.79      CHANCERY              HT
+      r446  r446_lexical_core_enumeration_results.txt      L141   KU-RO(37)  SA-RA₂(20)  KI-RO(16)  A-DU(10)  DA-KA(5)  JE-DI(4)  KU-PA(4)
+      r453  r453_sign324_dira_results.txt                  L90    SA-RA2          20      2     18    0                 4/20   SHARE/SECTION (chancery)
+      r453  r453_sign324_dira_results.txt                  L123   SA-RA2       (in 20 inscr): NI(11), GRA(10), VIN(8), OLE+MI(5), CYP(5), OLE+KI(4), *304(4), GRA+QE(4), OLE+U(4), VIR+[?](4)
+      r460  r460_ira2_wa_nodule_pn_results.txt             L180   SA-RA₂                     n=20  A=1 B=0.05 C=0.05 D=0.10 E=0.00 F=0.13 G=1
+      r466  r466_toponym_geography_network_results.txt     L69    text: A-SI-JA-KA 𐄁 <<U-MI-NA-SI>> 𐄁 / SA-RA₂ GRA 20 / OLE+DI 5 / NI 2 / VIN 4 / PU-RA₂ NI 6 / JA-*21F VIN 6 / WI-DI-NA OLE+DI 3 / VIN 3 / ¹⁄₄
+      r477  r477_chancery_function_words_results.txt       L65    SA-RA₂              20    20  OPERATOR                   (none)
+      r477  r477_chancery_function_words_results.txt       L82    SA-RA2 > KI-RO > A-DU >> PO-TO-KU-RO by attestation). The tier-B tokens
+      r477  r477_chancery_function_words_results.txt       L158   ### SA-RA₂   (N=20 occ on 20 docs)   VERDICT: OPERATOR
+      r477  r477_chancery_function_words_results.txt       L173   HT28b        DOC-MEDIAL  LINE-INIT  | SA-RA₂ GRA 20
+      r477  r477_chancery_function_words_results.txt       L178   HT90         DOC-MEDIAL  LINE-INIT  | SA-RA₂ GRA 20
+      r477  r477_chancery_function_words_results.txt       L179   HT93a        DOC-MEDIAL  LINE-INIT  | SA-RA₂ 20
+      r477  r477_chancery_function_words_results.txt       L425   KU-RO          + SA-RA₂         : 4 doc(s)
+      r477  r477_chancery_function_words_results.txt       L426   KI-RO          + SA-RA₂         : 2 doc(s)
+      r477  r477_chancery_function_words_results.txt       L429   A-DU           + SA-RA₂         : 1 doc(s)
+      r477  r477_chancery_function_words_results.txt       L449   SA-RA2:  20 docs; 4 co-host a KU-RO total.
+      r477  r477_chancery_function_words_results.txt       L450   SA-RA2+KU-RO docs: ['HT94a', 'HT100', 'HT102', 'HT130']
+      r477  r477_chancery_function_words_results.txt       L481   SA-RA₂           OPERATOR                       20/20 line-initial; right-neighbour a commodity 18/20, a num
+      r477  r477_chancery_function_words_results.txt       L529   'total' (34 docs), SA-RA2 (a line-initial commodity-DISBURSEMENT header,
+      r481  r481_lina_vs_linb_admin_format_results.txt     L84    SA-RA₂             20     20         20   (commodity-disbursement header; untranslated)
+      r483  r483_tier3_opaque_reattack_results.txt         L83    doc-chancery=['SA-RA2']
+      r483  r483_tier3_opaque_reattack_results.txt         L159   doc-chancery=['SA-RA2']
+      r483  r483_tier3_opaque_reattack_results.txt         L163   doc-chancery=['SA-RA2']
+      r484  r484_wine_fig_subsystem_results.txt            L315   VIN: 17/60 VIN records carry >=1 operator; by operator: {'SA-RO': 3, 'KU-RO': 8, 'SA-RA2': 8, 'KI-RO': 2, 'PO-TO-KU-RO': 1}
+      r484  r484_wine_fig_subsystem_results.txt            L316   FIG: 17/67 FIG records carry >=1 operator; by operator: {'SA-RA2': 11, 'KU-RO': 8, 'KI-RO': 2, 'PO-TO-KU-RO': 1}
+      r488  r488_ch_to_lina_comparison_results.txt         L178   SA-RA₂             20     20   (commodity-disbursement header; untranslated)
+      r493  r493_structural_absences_results.txt           L85    SA-RA₂         docs= 20  occ= 20
+      r496  r496_sign_collocation_ngram_results.txt        L56    SA-RA2      21    0.76   27.61   4.79     99.1     0.79   22.74   0.0005  <-EDGE
+      r496  r496_sign_collocation_ngram_results.txt        L90    SA-RA2      21    0.76   27.61   4.79     99.1     0.79   22.74   0.0005  <-EDGE
+      r496  r496_sign_collocation_ngram_results.txt        L320   SA-RA2             20
+      r496  r496_sign_collocation_ngram_results.txt        L353   SA-RA2     count= 21  lift= 41.92  PMI= 5.39
+      r496  r496_sign_collocation_ngram_results.txt        L411   [SA-RA2] whole-token count=20
+      r496  r496_sign_collocation_ngram_results.txt        L413   SA-RA2    : count= 21 lift= 27.61 PMI= 4.79 z=+22.74 p=0.0005  [PASS]
+      r506  r506_adu_sara2_operator_tests_results.txt      L40    Under test: SA-RA2 (subscript-2) on 20 docs; A-DU (bare) on 10 docs.
+      r506  r506_adu_sara2_operator_tests_results.txt      L65    HT100    n=13  SA-RA2@[7]  KU-RO@[6]  -> SA-RA2 AFTER KU-RO
+      r506  r506_adu_sara2_operator_tests_results.txt      L66    HT102    n= 9  SA-RA2@[1]  KU-RO@[8]  -> SA-RA2 before/around
+      r506  r506_adu_sara2_operator_tests_results.txt      L67    HT130    n= 7  SA-RA2@[1]  KU-RO@[3]  -> SA-RA2 before/around
+      r506  r506_adu_sara2_operator_tests_results.txt      L68    HT94a    n=14  SA-RA2@[6]  KU-RO@[5]  -> SA-RA2 AFTER KU-RO
+      ... (64 further hits suppressed; cap=45)
+  [kiro-count-line]  hits=65
+      r401  r401_301_nodule_arithmetic_results.txt         L270   recorded its total under a different sign (KI-RO, *307),
+      r405  r405_da_re_lexical_deep_dive_results.txt       L108   KI-RO co-occurs in        : 0/7 tablets
+      r421  r421_linb_value_transfer_audit_results.txt     L123   A-KI-RO          = /a-ki-ro/  f=1 n=3 nullS=0.005 {common-word}
+      r425  r425_asymmetric_register_mechanism_results.txt L18    genuine_admin = commodity logogram OR KU-RO/KI-RO/TO-SO total OR >=2
+      r441  r441_logogram_abbreviation_test_results.txt    L276   KI-RO              adjacent 1x   (token in 0.7% of all inscr)
+      r443  r443_lexical_dialect_test_results.txt          L250   HT     (admin occ=1411): total=KU-RO  deficit=KI-RO  alloc=SA-RA2
+      r458  r458_diachronic_axis_results.txt               L112   LATE-tablet  closers (n=288): NI(21), CYP(14), KU-RO(13), VIN(9), GRA(6), A(6), KI(5), OLE(5), KI-RO(4), KU(4)
+      r459  r459_total_hierarchy_arithmetic_results.txt    L156   KI-RO occurs on 12 tablet(s): HT1, HT15, HT30, HT34, HT37, HT55a, HT88, HT93b, HT94b, HT117a, HT123+124a, HT123+124b
+      r459  r459_total_hierarchy_arithmetic_results.txt    L225   canonical 'owed' tablet HT1 has KI-RO but NO KU-RO, so the flat
+      r459  r459_total_hierarchy_arithmetic_results.txt    L260   (C) KI-RO.  KI-RO sits LOW on the tablet (median pos 0.60) and is
+      r459  r459_total_hierarchy_arithmetic_results.txt    L263   a substantial number (HT1 KI-RO 197 -- a person's debt, on a tablet
+      r462  r462_libation_pericope_template_results.txt    L40    (HT55a KI-RO ledger; HT90 commodity tablet w/ name SI-RU-MA-
+      r469  r469_kiro_arrears_subsystem_results.txt        L19    KI-RO (bare word) occurs on 12 tablets, 16 total occurrences.
+      r469  r469_kiro_arrears_subsystem_results.txt        L203   Debtor names (NAME tokens appearing in KI-RO arrears contexts): 17 types.
+      r477  r477_chancery_function_words_results.txt       L82    SA-RA2 > KI-RO > A-DU >> PO-TO-KU-RO by attestation). The tier-B tokens
+      r477  r477_chancery_function_words_results.txt       L134   ### KI-RO   (N=16 occ on 12 docs)   VERDICT: OPERATOR
+      r477  r477_chancery_function_words_results.txt       L424   KI-RO          + KU-RO          : 5 doc(s)
+      r477  r477_chancery_function_words_results.txt       L426   KI-RO          + SA-RA₂         : 2 doc(s)
+      r477  r477_chancery_function_words_results.txt       L428   A-DU           + KI-RO          : 1 doc(s)
+      r477  r477_chancery_function_words_results.txt       L440   KI-RO ('owed' / deficit):  12 docs; 5 ALSO carry their own KU-RO.
+      r477  r477_chancery_function_words_results.txt       L441   KI-RO+KU-RO docs: ['HT88', 'HT94b', 'HT117a', 'HT123+124a', 'HT123+124b']
+      r477  r477_chancery_function_words_results.txt       L530   20 docs, untranslated), KI-RO 'owed'/deficit (12 docs), and PO-TO-KU-RO
+      r484  r484_wine_fig_subsystem_results.txt            L315   VIN: 17/60 VIN records carry >=1 operator; by operator: {'SA-RO': 3, 'KU-RO': 8, 'SA-RA2': 8, 'KI-RO': 2, 'PO-TO-KU-RO': 1}
+      r484  r484_wine_fig_subsystem_results.txt            L316   FIG: 17/67 FIG records carry >=1 operator; by operator: {'SA-RA2': 11, 'KU-RO': 8, 'KI-RO': 2, 'PO-TO-KU-RO': 1}
+      r493  r493_structural_absences_results.txt           L82    KI-RO          docs= 12  occ= 16
+      r493  r493_structural_absences_results.txt           L287   LinA      : 0 such tokens; deficit = single lexeme KI-RO, no apudosis word
+      r496  r496_sign_collocation_ngram_results.txt        L397   [KI-RO] whole-token count=16
+      r506  r506_adu_sara2_operator_tests_results.txt      L156   test(a) multi-site: {'Haghia Triada': 7, 'Khania': 2, 'Tylissos': 1}  (non-HT docs = 3) -- the other operators are all-HT (SA-RA2 0, KI-RO 0, PO-TO-KU-RO 0; KU-RO 2 spi
+      r509  r509_toponym_hypothesis_tests_results.txt      L170   note    : 3 HT docs incl. a KI-RO deficit list and a nodule tag. PROPOSE-and-test.
+      r516  r516_wa_categorytag_denotation_tests_results.txt L129   (RO as a word-constituent: 101 occ, dominated by KU-RO/KI-RO).  These
+      r519  r519_operator_etymology_tests_results.txt      L110   per-operator FAMILY strict-null (random same-length token matches ANY cited etymon of KI-RO): 0.003
+      r529  r529_leave_ht_out_stress_results.txt           L170   KI-RO        tokens: HT= 16 non-HT= 0   docs: HT=12 non-HT= 0  (HT doc-share 100%, 95% CI [74,100]%)
+      r529  r529_leave_ht_out_stress_results.txt           L343   KI-RO 0, PO-TO-KU-RO 0, SA-RA2 0 non-HT docs; KU-RO 2; A-DU 3 --
+      r531  r531_quantling_laws_results.txt                L231   KI-RO                  n= 16 docs= 12  Fano=  2.237 (null  1.015)  pB=0.001 pE=1.000  BURSTY  Tablet 100%
+      r532  r532_number_agreement_test_results.txt         L235   median value KI-RO: 8  (n=8)
+      r533  r533_archive_flow_reconciliation_results.txt   L57    Doc-level flags at HT: A-DU docs=7, SA-RA2 docs=20, KI-RO docs=12,
+      r533  r533_archive_flow_reconciliation_results.txt   L212   KI-RO docs             12 2648+21/80 |     1872        1       94        9       14        4       26      569
+      r533  r533_archive_flow_reconciliation_results.txt   L277   HT quantity-bearing docs=189, of which KI-RO docs=12 (rate 0.063)
+      r533  r533_archive_flow_reconciliation_results.txt   L316   HT123+124    plain=147+103/120 KI-RO=14+1/10  KU-ROs=HT123+124a@12=93+1/2, HT123+124a@14=25+1/6, HT123+124b@10=20
+      r533  r533_archive_flow_reconciliation_results.txt   L320   HT88         plain=33         KI-RO=6        KU-ROs=HT88@10=6
+      r533  r533_archive_flow_reconciliation_results.txt   L323   HT94         plain=143+13/15  KI-RO=5        KU-ROs=HT94a@5=110, HT94b@6=5
+      r533  r533_archive_flow_reconciliation_results.txt   L398   KI-RO vs KU-RO               n=21 vs 33  med 1.0 vs 87.0  z=-4.82  p_perm=0.0002
+      r533  r533_archive_flow_reconciliation_results.txt   L401   KI-RO vs PLAIN entries       n=21 vs 872  med 1.0 vs 4.0  z=-2.08  p_perm=0.0407
+      r533  r533_archive_flow_reconciliation_results.txt   L441   KI-RO        occurrences=0  docs=NONE
+      r533  r533_archive_flow_reconciliation_results.txt   L468   operator-bearing tablets (KU-RO/KI-RO/SA-RA2) = 53, ALL at HT.
+      ... (20 further hits suppressed; cap=45)
+  [adu-count-line]  hits=86
+      r405  r405_da_re_lexical_deep_dive_results.txt       L316   commentary: DA-RE sits in BODY position on most tablets, with direct numerical complement -- the OPPOSITE of the header/scribal-annotation pattern (cf. A-DU header in R
+      r407  r407_sign_306_semantic_role_results.txt        L262   tokens: ['A-DU', 'ZA', 'CYP', '¹⁄₁₆', 'SU', '3', 'CYP+E', '𐝇𐝉', 'VIN', '≈ ¹⁄₆', '*306', '4', 'CYP', '¹⁄₃', '*348-CYP', '𐝇𐝉', 'A-TO-*349-TO-I', 'CYP+E', '3', 'NI', '1', 
+      r421  r421_linb_value_transfer_audit_results.txt     L127   WI-NA-DU         = /wi-na-du/  f=1 n=3 nullS=0.005 {NAME} {unc-dep} [CLAIMED]
+      r441  r441_logogram_abbreviation_test_results.txt    L117   A-DU                4/72 co-occ (P= 5.6% vs base  0.6%, enrich 9.6x)
+      r441  r441_logogram_abbreviation_test_results.txt    L290   A-DU                3/53 co-occ (P= 5.7% vs base  0.6%, enrich 9.7x)
+      r441  r441_logogram_abbreviation_test_results.txt    L331   A-DU                3/67 co-occ (P= 4.5% vs base  0.6%, enrich 7.7x)
+      r441  r441_logogram_abbreviation_test_results.txt    L423   A-DU-RE            adjacent 1x   (token in 0.1% of all inscr)
+      r458  r458_diachronic_axis_results.txt               L106   LATE-tablet  openers (n=288): CYP(11), NI(9), A-DU(7), GRA(6), SI(5), KA-PA(4), KU-RO(4), A-KA-RU(3), MA(3), *21F-TU-NE(3)
+      r471  r471_admin_hub_prosopography_results.txt       L345   cleanly: A-DU / DA-RE / DA-ME / PA3-NI are tokens R471's stricter filter
+      r477  r477_chancery_function_words_results.txt       L82    SA-RA2 > KI-RO > A-DU >> PO-TO-KU-RO by attestation). The tier-B tokens
+      r477  r477_chancery_function_words_results.txt       L183   ### A-DU   (N=10 occ on 10 docs)   VERDICT: OPERATOR / TOPONYM (AMBIGUOUS)
+      r477  r477_chancery_function_words_results.txt       L427   A-DU           + KU-RO          : 2 doc(s)
+      r477  r477_chancery_function_words_results.txt       L428   A-DU           + KI-RO          : 1 doc(s)
+      r477  r477_chancery_function_words_results.txt       L429   A-DU           + SA-RA₂         : 1 doc(s)
+      r477  r477_chancery_function_words_results.txt       L458   A-DU ('assessment'?):  10 docs across 3 sites; 2 co-host KU-RO.
+      r477  r477_chancery_function_words_results.txt       L483   A-DU             OPERATOR / TOPONYM (AMBIGUOUS) header slot (7/10 doc-initial), gloss 'assessment?'; BUT mul
+      r477  r477_chancery_function_words_results.txt       L535   own KU-RO. A-DU 'assessment?' (10 docs) is the document-OPENER header but
+      r493  r493_structural_absences_results.txt           L86    A-DU           docs= 10  occ= 10
+      r496  r496_sign_collocation_ngram_results.txt        L394   [A-DU] whole-token count=10
+      r506  r506_adu_sara2_operator_tests_results.txt      L40    Under test: SA-RA2 (subscript-2) on 20 docs; A-DU (bare) on 10 docs.
+      r506  r506_adu_sara2_operator_tests_results.txt      L133   test(a) doc-initial/standalone: 7/10 observed vs ~2.6 expected under a uniform line-null (z=4.03) -- A-DU is a document OPENER.
+      r506  r506_adu_sara2_operator_tests_results.txt      L134   test(b) opens a per-NAME roster (>=2 distinct PN-heads below A-DU): 5/10 docs:
+      r506  r506_adu_sara2_operator_tests_results.txt      L147   VERDICT H-A-OP: PARTLY SUPPORTED (header role) / FAILS on two sub-claims. A-DU IS a document opener (doc-initial 7/10, z=4.0) and DOES open the R454 assessment roster o
+      r506  r506_adu_sara2_operator_tests_results.txt      L165   VERDICT H-A-TOP: SUPPORTED but NOT EXCLUSIVELY.  A-DU is the ONLY chancery candidate attested at multiple archives (HT/KH/TY; 3 non-HT docs), and its base is PRODUCTIVE
+      r506  r506_adu_sara2_operator_tests_results.txt      L180   RESOLUTION: A-DU operator-vs-toponym TILTS TOWARD TOPONYM (place-heading), NOT fully resolved.  Evidence FOR toponym (multi-site; 4 productive locative derivatives; tak
+      r506  r506_adu_sara2_operator_tests_results.txt      L202   [PARTLY SUPPORTED] A-DU / H-A-OP operator/assessment-header -- doc-initial 7/10 z=4.0 and opens a per-name roster on 5/10 (header OK); BUT takes a total 0/10 and HAS 4 
+      r506  r506_adu_sara2_operator_tests_results.txt      L203   [SUPPORTED (but not exclusively)] A-DU / H-A-TOP toponym -- multi-site (3 non-HT docs, unique among operators); 4 productive derivatives each a hapax at a different sit
+      r506  r506_adu_sara2_operator_tests_results.txt      L232   and then tilt: A-DU IS a document opener (doc-initial 7/10, z=4.0 vs a
+      r506  r506_adu_sara2_operator_tests_results.txt      L255   A-DU+KU-RO on 2 docs; A-DU 10 docs total) are flagged and NOT hardened.
+      r508  r508_linb_transfer_reading_tests_results.txt   L60    A-DU            /a-du/   f=10 sites=3 n=2 signs=SECURE
+      r513  r513_vir_adjunct_meaning_tests_results.txt     L73    the first token; HT88 sits immediately under the section-opener A-DU;
+      r517  r517_nonlinb_comparand_tests_results.txt       L155   A-DU             /a-du/  f=10 sites=3 n=2 signs=SECURE
+      r522  r522_calendar_temporal_test_results.txt        L114   'A-DU'                   opens=7   totalocc=10   open_share=0.70
+      r522  r522_calendar_temporal_test_results.txt        L212   (2) 'A-DU': n=10, slot0=7, obs_frac=0.700, null=0.130, p=0.0000
+      r529  r529_leave_ht_out_stress_results.txt           L179   A-DU         tokens: HT=  7 non-HT= 3   docs: HT= 7 non-HT= 3  (HT doc-share 70%, 95% CI [35,93]%)
+      r529  r529_leave_ht_out_stress_results.txt           L343   KI-RO 0, PO-TO-KU-RO 0, SA-RA2 0 non-HT docs; KU-RO 2; A-DU 3 --
+      r531  r531_quantling_laws_results.txt                L232   A-DU                   n= 10 docs= 10  Fano=  0.992 (null  1.007)  pB=1.000 pE=0.928  NEUTRAL Tablet 100%         [A-DU: operator/toponym-AMBIGUOUS per R477]
+      r531  r531_quantling_laws_results.txt                L263   A-TI-KA-A-DU-KO-MI     n=  2 docs=  1  Fano=  1.998 (null  1.003)  pB=0.006 pE=1.000  BURSTY  Roundel 100%       (n<5)
+      r532  r532_number_agreement_test_results.txt         L194   A-DU-*                     n=  6  chi2=  6.00  V=1.000  p=0.3257
+      r533  r533_archive_flow_reconciliation_results.txt   L57    Doc-level flags at HT: A-DU docs=7, SA-RA2 docs=20, KI-RO docs=12,
+      r533  r533_archive_flow_reconciliation_results.txt   L210   A-DU docs               7   1021+1/6 |      845        0        0        1       11        0       26       60
+      r533  r533_archive_flow_reconciliation_results.txt   L356   document is HT88 -- the A-DU assessment-genre opener (R506) 'A-DU
+      r533  r533_archive_flow_reconciliation_results.txt   L444   A-DU         occurrences=2  docs=['KH11', 'KH23']
+      r533  r533_archive_flow_reconciliation_results.txt   L461   A-DU docs at KH: KH11, KH23 (entry mass on them: 16+9/16) -- A-DU is
+      r533  r533_archive_flow_reconciliation_results.txt   L509   genuine assessed-header documents number N = 1 (HT88: A-DU VIR+KA
+      ... (41 further hits suppressed; cap=45)
+  [potokuro-line]  hits=29
+      r405  r405_da_re_lexical_deep_dive_results.txt       L110   PO-TO-KU-RO co-occurs in  : 1/7 tablets
+      r407  r407_sign_306_semantic_role_results.txt        L282   tokens: ['JE-DI', '*346', 'VIR+[?]', '*306-KI-TA₂', '7', 'A-RA-JU-U-DE-ZA', '2', 'QA-QA-RU', '2', 'DI', '2', 'DA-RE', '2', 'KU-RO', '65', 'PO-TO-KU-RO', '97']
+      r441  r441_logogram_abbreviation_test_results.txt    L236   PO-TO-KU-RO        adjacent 1x   (token in 0.1% of all inscr)
+      r459  r459_total_hierarchy_arithmetic_results.txt    L22    PO-TO-KU-RO occurs on 2 tablet(s) in the whole corpus: HT122b, HT131b
+      r459  r459_total_hierarchy_arithmetic_results.txt    L245   surviving nestable tablets (HT122 via PO-TO-KU-RO, HT127b via a
+      r477  r477_chancery_function_words_results.txt       L82    SA-RA2 > KI-RO > A-DU >> PO-TO-KU-RO by attestation). The tier-B tokens
+      r477  r477_chancery_function_words_results.txt       L118   ### PO-TO-KU-RO   (N=2 occ on 2 docs)   VERDICT: OPERATOR
+      r477  r477_chancery_function_words_results.txt       L430   KU-RO          + PO-TO-KU-RO    : 1 doc(s)
+      r477  r477_chancery_function_words_results.txt       L530   20 docs, untranslated), KI-RO 'owed'/deficit (12 docs), and PO-TO-KU-RO
+      r484  r484_wine_fig_subsystem_results.txt            L315   VIN: 17/60 VIN records carry >=1 operator; by operator: {'SA-RO': 3, 'KU-RO': 8, 'SA-RA2': 8, 'KI-RO': 2, 'PO-TO-KU-RO': 1}
+      r484  r484_wine_fig_subsystem_results.txt            L316   FIG: 17/67 FIG records carry >=1 operator; by operator: {'SA-RA2': 11, 'KU-RO': 8, 'KI-RO': 2, 'PO-TO-KU-RO': 1}
+      r493  r493_structural_absences_results.txt           L84    PO-TO-KU-RO    docs=  2  occ=  2
+      r496  r496_sign_collocation_ngram_results.txt        L406   [PO-TO-KU-RO] whole-token count=2
+      r506  r506_adu_sara2_operator_tests_results.txt      L156   test(a) multi-site: {'Haghia Triada': 7, 'Khania': 2, 'Tylissos': 1}  (non-HT docs = 3) -- the other operators are all-HT (SA-RA2 0, KI-RO 0, PO-TO-KU-RO 0; KU-RO 2 spi
+      r519  r519_operator_etymology_tests_results.txt      L131   per-operator FAMILY strict-null (random same-length token matches ANY cited etymon of PO-TO-KU-RO): 0.000
+      r529  r529_leave_ht_out_stress_results.txt           L173   PO-TO-KU-RO  tokens: HT=  2 non-HT= 0   docs: HT= 2 non-HT= 0  (HT doc-share 100%, 95% CI [16,100]%)
+      r529  r529_leave_ht_out_stress_results.txt           L343   KI-RO 0, PO-TO-KU-RO 0, SA-RA2 0 non-HT docs; KU-RO 2; A-DU 3 --
+      r531  r531_quantling_laws_results.txt                L233   PO-TO-KU-RO            n=  2 docs=  2  Fano=  0.998 (null  0.999)  pB=1.000 pE=0.999  NEUTRAL Tablet 100%        (n<5)
+      r533  r533_archive_flow_reconciliation_results.txt   L58    KU-RO docs=33, PO-TO-KU-RO docs=2.  (Doc flags use ALL lines incl.
+      r533  r533_archive_flow_reconciliation_results.txt   L442   PO-TO-KU-RO  occurrences=0  docs=NONE
+      r533  r533_archive_flow_reconciliation_results.txt   L519   quantity tablets carry KU-RO/KI-RO/SA-RA2/PO-TO-KU-RO vs ~15
+      r534  r534_zakros_corrected_archive_results.txt      L273   PO-TO-KU-RO  HT tablet-rate=  1.3%  expect 0.4 of 31 ZA tablets, observe 0   P(X<=0)=0.6668
+      r535  r535_chancery_hands_results.txt                L38    PO-TO-KU-RO  tablets=  2   (records=2)
+      r535  r535_chancery_hands_results.txt                L216   PO-TO-KU-RO  docs= 1  hands=1: ['HT Scribe 9']  [SMALL-N]
+      r542  r542_tablet_planning_density_results.txt       L138   excluding KU-RO/PO-TO-KU-RO total lines    n= 76  slope=-0.340  p=0.4119
+      r543  r543_minor_site_regimes_results.txt            L276   HT per-cluster doc-rates (n=147 HT tablet clusters): KU-RO=0.184, KI-RO=0.075, PO-TO-KU-RO=0.014, SA-RA2=0.129, A-DU=0.048; ANY=0.347
+      r544  r544_adu_dossier_results.txt                   L209   PO-TO-KU-RO (n=4); TOPONYM = PA-I-TO, U-MI-NA-SI, SU-KI-RI-TA (n=3, R466
+      r544  r544_adu_dossier_results.txt                   L230   (occ: A-DU=10; KU-RO=37 KI-RO=16 SA-RA2=20 PO-TO-KU-RO=2;
+      r549  r549_marked_minors_results.txt                 L277   Operators: 0 tokens on all MA records (KU-RO/KI-RO/PO-TO-KU-RO/
+
+------------------------------------------------------------------------------
+C04  Entry-template order-consistency C (0.9919 RAW / 0.9925 HOISTED / per-site)
+------------------------------------------------------------------------------
+  [C-equals]  hits=38  distinct values: {0.923, 0.9231, 0.9455, 0.9469, 0.947, 0.95, 0.9545, 0.9549, 0.955, 0.976, 0.9774, 0.98, 0.9872, 0.9878, 0.9899, 0.99, 0.990, 0.9919, 0.992, 0.9925, 0.993, 0.9936, 0.9937, 0.9949, 0.9988}  <<< MULTIPLE VALUES
+      r417  r417_r178_heldout_test_results.txt             L159   in-sample AUC = 0.9899   Youden cut = 43.4 pp
+      r478  r478_admin_entry_template_results.txt          L110   C_obs = 0.9919
+      r478  r478_admin_entry_template_results.txt          L116   C_obs = 0.9925
+      r478  r478_admin_entry_template_results.txt          L242   on the numeral). Order-consistency C = 0.992 (HOISTED logical entry) and
+      r478  r478_admin_entry_template_results.txt          L273   -- but the RAW result (C=0.992, no hoisting) is already near-rigid, so the
+      r481  r481_lina_vs_linb_admin_format_results.txt     L56    precedences; order-consistency C=0.992 vs permutation null 0.50
+      r489  r489_robustness_audit_results.txt              L103   >>> C(RAW) = 0.9919   (1106/1115 pairs)
+      r489  r489_robustness_audit_results.txt              L105   control. Re-derived RAW C = 0.9919.)
+      r529  r529_leave_ht_out_stress_results.txt           L27    Full-corpus headline (R478 RAW, re-derived in R489): C=0.9919
+      r529  r529_leave_ht_out_stress_results.txt           L42    C = 0.9919
+      r529  r529_leave_ht_out_stress_results.txt           L44    reproduction vs published 915 entries / C=0.9919 : AGREES
+      r529  r529_leave_ht_out_stress_results.txt           L51    C = 0.9936
+      r529  r529_leave_ht_out_stress_results.txt           L59    C = 0.9878
+      r529  r529_leave_ht_out_stress_results.txt           L68    C = 0.9774
+      r529  r529_leave_ht_out_stress_results.txt           L339   full C=0.9919 (1115 pairs) | HT C=0.9936 (786) | non-HT C=0.9878 (329 pairs, gate A) / 0.9774 (442 pairs, gate B)
+      r529  r529_leave_ht_out_stress_results.txt           L355   template PN<CLF<COM<NUM re-derives from non-HT data alone (C=0.98-0.99,
+      r529  r529_leave_ht_out_stress_results.txt           L369   which FOLLOWS the entry template (ZA C=0.947) but still shows no
+      r534  r534_zakros_corrected_archive_results.txt      L233   C=0.9549   perm null (B=5000) one-sided p=0.00020   cluster-boot 95% CI [0.8831, 1.0000]
+      r534  r534_zakros_corrected_archive_results.txt      L235   C=0.9988   perm null (B=5000) one-sided p=0.00020   cluster-boot 95% CI [0.9958, 1.0000]
+      r534  r534_zakros_corrected_archive_results.txt      L237   C=0.9878   perm null (B=5000) one-sided p=0.00020   cluster-boot 95% CI [0.9706, 1.0000]
+      r534  r534_zakros_corrected_archive_results.txt      L250   [Calibration vs R529, its own implementation: ZA C=0.9469 (24 face-
+      r534  r534_zakros_corrected_archive_results.txt      L360   - entry template: C=0.955 (133 pairs; perm p=0.0002); HT-trained order
+      r534  r534_zakros_corrected_archive_results.txt      L399   (entry template at C=0.95, quantity-led lines, dividers, fractions,
+      r547  r547_damage_survivorship_audit_results.txt     L319   tablets 271, entries 915, C = 0.9919   [AGREES with r478/r489: 915 entries, C=0.9919]
+      r547  r547_damage_survivorship_audit_results.txt     L335   excluded-rule (published) : entries 1006  C = 0.9878
+      r547  r547_damage_survivorship_audit_results.txt     L336   included-rule (sensitivity): entries 1026  C = 0.9872   (+20 damaged-line entries)
+      r547  r547_damage_survivorship_audit_results.txt     L337   damaged-line entries ALONE : entries 20  C = 0.9545  (21 conc / 1 disc)
+      r547  r547_damage_survivorship_audit_results.txt     L440   3. ENTRY TEMPLATE PN<CLF<COM<NUM C=0.99 (r478/r485) ... DAMAGE-
+      r547  r547_damage_survivorship_audit_results.txt     L441   ROBUST.  INTACT C=0.993 (224 ent); LIGHT C=1.000 (182 ent); MODERATE C=0.990 (232 ent); HEAVY C=0.976 (345 ent); GUTTED C=1.000 (23 ent);
+      r547  r547_damage_survivorship_audit_results.txt     L442   damaged-line entries alone C = 0.955 (20 entries).  The
+      r547  r547_damage_survivorship_audit_results.txt     L475   3 entry template C=0.99 ....... DAMAGE-ROBUST (holds per band and
+      r548  r548_phaistos_early_archive_results.txt        L386   HT   tablets=119  entries=642  conc/disc=773/4  C=0.9949  perm p=0.00033  boot95 [0.990,0.999]
+      r548  r548_phaistos_early_archive_results.txt        L387   KH   tablets= 49  entries=128  conc/disc=157/1  C=0.9937  perm p=0.00033  boot95 [0.976,1.000]
+      r548  r548_phaistos_early_archive_results.txt        L388   ZA   tablets= 17  entries= 91  conc/disc=107/6  C=0.9469  perm p=0.00033  boot95 [0.854,1.000]
+      r548  r548_phaistos_early_archive_results.txt        L389   PH   tablets= 11  entries= 30  conc/disc=36/3  C=0.9231  perm p=0.00033  boot95 [0.750,1.000]
+      r548  r548_phaistos_early_archive_results.txt        L393   >>> F1 verdict: ALREADY-PRESENT  (C=0.923 on 39 pairs; the MM II witness already writes the shared
+      r548  r548_phaistos_early_archive_results.txt        L394   entry grammar; calibration r543 2c: PH C=0.9455, 52/3)
+      r548  r548_phaistos_early_archive_results.txt        L564   basis: C=0.923, 39 pairs, perm p=0.0003; HT-trained acc 29/30
+  [known-C-values]  hits=35  distinct values: {0.9469, 0.9545, 0.9549, 0.9764, 0.9774, 0.9872, 0.9878, 0.9897, 0.9919, 0.9925, 0.9936}  <<< MULTIPLE VALUES
+      r478  r478_admin_entry_template_results.txt          L110   C_obs = 0.9919
+      r478  r478_admin_entry_template_results.txt          L116   C_obs = 0.9925
+      r489  r489_robustness_audit_results.txt              L103   >>> C(RAW) = 0.9919   (1106/1115 pairs)
+      r489  r489_robustness_audit_results.txt              L105   control. Re-derived RAW C = 0.9919.)
+      r489  r489_robustness_audit_results.txt              L108   point=0.9919  95% CI [0.9843, 0.9974]  (boot mean 0.9920, sd 0.0035)  n=915
+      r489  r489_robustness_audit_results.txt              L110   point=0.9919  95% CI [0.9842, 0.9975]  (boot mean 0.9918, sd 0.0035)  n=271
+      r528  r528_vowel_harmony_ocp_results.txt             L160   identical SIGN adjacency           obs=0.0205  null=0.0267+-0.0041  z= -1.52  p_hi=0.9545  p_lo=0.0695  (n=1564)
+      r528  r528_vowel_harmony_ocp_results.txt             L170   C same place class                 obs=0.4123  null=0.4528+-0.0150  z= -2.69  p_hi=0.9925  p_lo=0.0080  (n=1249)
+      r528  r528_vowel_harmony_ocp_results.txt             L234   C same place, redup-words excl.    obs=0.3978  null=0.4296+-0.0138  z= -2.30  p_hi=0.9925  p_lo=0.0080  (n=1531)
+      r528  r528_vowel_harmony_ocp_results.txt             L689   identical SIGN  NULL-2: obs=0.0205 null=0.0267+-0.0041 z=-1.52 p_hi=0.9545 p_lo=0.0695 -> NULL (within chance band)
+      r529  r529_leave_ht_out_stress_results.txt           L27    Full-corpus headline (R478 RAW, re-derived in R489): C=0.9919
+      r529  r529_leave_ht_out_stress_results.txt           L42    C = 0.9919
+      r529  r529_leave_ht_out_stress_results.txt           L44    reproduction vs published 915 entries / C=0.9919 : AGREES
+      r529  r529_leave_ht_out_stress_results.txt           L51    C = 0.9936
+      r529  r529_leave_ht_out_stress_results.txt           L59    C = 0.9878
+      r529  r529_leave_ht_out_stress_results.txt           L68    C = 0.9774
+      r529  r529_leave_ht_out_stress_results.txt           L102   Haghia Triada      163     651   781    5  0.9936
+      r529  r529_leave_ht_out_stress_results.txt           L104   Zakros              24      91   107    6  0.9469
+      r529  r529_leave_ht_out_stress_results.txt           L339   full C=0.9919 (1115 pairs) | HT C=0.9936 (786) | non-HT C=0.9878 (329 pairs, gate A) / 0.9774 (442 pairs, gate B)
+      r534  r534_zakros_corrected_archive_results.txt      L233   C=0.9549   perm null (B=5000) one-sided p=0.00020   cluster-boot 95% CI [0.8831, 1.0000]
+      r534  r534_zakros_corrected_archive_results.txt      L237   C=0.9878   perm null (B=5000) one-sided p=0.00020   cluster-boot 95% CI [0.9706, 1.0000]
+      r534  r534_zakros_corrected_archive_results.txt      L250   [Calibration vs R529, its own implementation: ZA C=0.9469 (24 face-
+      r536  r536_ocp_decomposition_results.txt             L147   t         11    17.41   4.42   -1.45  0.0790  0.9545  0.1579  0.6172     0.63
+      r543  r543_minor_site_regimes_results.txt            L255   KH                  51      127      162/2    0.9878   0.00033   [0.970, 1.000]
+      r543  r543_minor_site_regimes_results.txt            L256   ZA                  19       97      127/6    0.9549   0.00033   [0.875, 1.000]
+      r543  r543_minor_site_regimes_results.txt            L268   (Calibration: r529 per-site gate-B table -- HT 0.9936, KH 0.9937,
+      r543  r543_minor_site_regimes_results.txt            L269   ZA 0.9469, PH 0.9268, MA/TY/ARKH/PK/KN/PE/GO 1.0000 on small pair
+      r547  r547_damage_survivorship_audit_results.txt     L319   tablets 271, entries 915, C = 0.9919   [AGREES with r478/r489: 915 entries, C=0.9919]
+      r547  r547_damage_survivorship_audit_results.txt     L326   INTACT          59     224   266     2  0.9925   [0.9815, 1.0000]
+      r547  r547_damage_survivorship_audit_results.txt     L328   MODERATE        53     232   289     3  0.9897   [0.9776, 1.0000]
+      r547  r547_damage_survivorship_audit_results.txt     L329   HEAVY          139     345   414    10  0.9764   [0.9410, 1.0000]
+      r547  r547_damage_survivorship_audit_results.txt     L335   excluded-rule (published) : entries 1006  C = 0.9878
+      r547  r547_damage_survivorship_audit_results.txt     L336   included-rule (sensitivity): entries 1026  C = 0.9872   (+20 damaged-line entries)
+      r547  r547_damage_survivorship_audit_results.txt     L337   damaged-line entries ALONE : entries 20  C = 0.9545  (21 conc / 1 disc)
+      r548  r548_phaistos_early_archive_results.txt        L388   ZA   tablets= 17  entries= 91  conc/disc=107/6  C=0.9469  perm p=0.00033  boot95 [0.854,1.000]
+  [entries-915]  hits=4  distinct values: {915}
+      r489  r489_robustness_audit_results.txt              L114   [Large N (915 entries) -> the i.i.d. and cluster CIs are both narrow
+      r529  r529_leave_ht_out_stress_results.txt           L28    (1106/1115 pairs, 915 entries, 271 tablets).  R485 validated this
+      r529  r529_leave_ht_out_stress_results.txt           L44    reproduction vs published 915 entries / C=0.9919 : AGREES
+      r547  r547_damage_survivorship_audit_results.txt     L319   tablets 271, entries 915, C = 0.9919   [AGREES with r478/r489: 915 entries, C=0.9919]
+
+------------------------------------------------------------------------------
+C05  Coverage scorecard: 1252 types = 81/897/274; 3610 tokens = 570/1631/1409; r537 update
+------------------------------------------------------------------------------
+  [types-1252]  hits=18  distinct values: {1252}
+      r490  r490_decipherment_scorecard_results.txt        L96    Distinct lexical-candidate word-types (excl. numerals/structural): 1252
+      r490  r490_decipherment_scorecard_results.txt        L236   TYPE           1252         81 (6%)       897 (72%)     274 (22%)
+      r490  r490_decipherment_scorecard_results.txt        L250   onomastic load (R444)   : PN-slot types 731 of 1252 = 58% (R444 est ~81% of the
+      r490  r490_decipherment_scorecard_results.txt        L271   Across 1252 distinct Linear A word-types, the program SECURELY READS 81 (6%)
+      r537  r537_opaque_function_clustering_results.txt    L6     GOAL. The R490 scorecard leaves 274/1252 word-types (21.9%) OPAQUE. Prior
+      r537  r537_opaque_function_clustering_results.txt    L50    lexical-candidate types : 1252   (R490 reference 1252)
+      r537  r537_opaque_function_clustering_results.txt    L381   TYPE level (N=1252):
+      r547  r547_damage_survivorship_audit_results.txt     L345   lacuna/structural tokens skipped): types 1252 -> READ 81 / FUNC 897 / OPAQUE 274
+      r547  r547_damage_survivorship_audit_results.txt     L346   [TYPE level AGREES exactly with published 1252 = 81/897/274]
+      r547  r547_damage_survivorship_audit_results.txt     L351   V0 published (damaged included)       1252    6.5%   71.6%   21.9%
+      r553  r553_coverage_scorecard_v2_results.txt         L33    [PASS] v1 TYPE 1252=81/897/274
+      r553  r553_coverage_scorecard_v2_results.txt         L56    TYPE  1252 =  81 READ (6.5%) / 897 FUNC (71.6%) / 274 OPAQUE (21.9%)
+      r553  r553_coverage_scorecard_v2_results.txt         L114   S0  v1 published                    1252       81 ( 6.5%)       897 (71.6%)       274 (21.9%)
+      r553  r553_coverage_scorecard_v2_results.txt         L115   S1  + ZA gate (no-op here)          1252       81 ( 6.5%)       897 (71.6%)       274 (21.9%)
+      r553  r553_coverage_scorecard_v2_results.txt         L116   S2  + r537 slot moves (21)          1252       81 ( 6.5%)       918 (73.3%)       253 (20.2%)
+      r553  r553_coverage_scorecard_v2_results.txt         L128   S2' + r537 six-class moves (2)      1252       81 ( 6.5%)       899 (71.8%)       272 (21.7%)
+      r553  r553_coverage_scorecard_v2_results.txt         L314   basis A: v2 @D0 (r537-comparable denominators, types 1252 / tokens 3610)
+      r553  r553_coverage_scorecard_v2_results.txt         L316   -> opacity FLOOR >= 209 types (16.7% of 1252); reachable-by-any-method
+  [type-split]  hits=9
+      r490  r490_decipherment_scorecard_results.txt        L99    READ              81     6.5%
+      r490  r490_decipherment_scorecard_results.txt        L100   FUNCTION         897    71.6%
+      r490  r490_decipherment_scorecard_results.txt        L103   Of the 897 FUNCTION-assigned types, 731 are PERSONAL-NAME SLOTS
+      r490  r490_decipherment_scorecard_results.txt        L277   FUNCTION-ASSIGNS 897 (72%) -- overwhelmingly the 731 personal-name SLOTS
+      r537  r537_opaque_function_clustering_results.txt    L382   R490 baseline       : READ 81 (6.5%)  FUNCTION 897 (71.6%)  OPAQUE 274 (21.9%)
+      r547  r547_damage_survivorship_audit_results.txt     L345   lacuna/structural tokens skipped): types 1252 -> READ 81 / FUNC 897 / OPAQUE 274
+      r547  r547_damage_survivorship_audit_results.txt     L346   [TYPE level AGREES exactly with published 1252 = 81/897/274]
+      r553  r553_coverage_scorecard_v2_results.txt         L33    [PASS] v1 TYPE 1252=81/897/274
+      r553  r553_coverage_scorecard_v2_results.txt         L56    TYPE  1252 =  81 READ (6.5%) / 897 FUNC (71.6%) / 274 OPAQUE (21.9%)
+  [tokens-3610]  hits=16  distinct values: {3610}
+      r490  r490_decipherment_scorecard_results.txt        L164   of which LEXICAL/LOGO/STAR content tokens       : 3610  (67.9%)
+      r490  r490_decipherment_scorecard_results.txt        L166   (a) Among LEXICAL content tokens (numerals excluded; denom 3610):
+      r490  r490_decipherment_scorecard_results.txt        L237   TOKEN(lex)     3610       570 (16%)      1631 (45%)    1409 (39%)
+      r537  r537_opaque_function_clustering_results.txt    L54    lexical token occurrences: 3610 (READ 570 / FUNC 1631 / OPAQUE 1409)
+      r537  r537_opaque_function_clustering_results.txt    L55    (R490 reference tokens   : 3610 (READ 570 / FUNC 1631 / OPAQUE 1409))
+      r537  r537_opaque_function_clustering_results.txt    L386   TOKEN level (lexical content tokens, N=3610):
+      r547  r547_damage_survivorship_audit_results.txt     L347   lexical tokens 3610 -> 570/1631/1409  [TOKEN level AGREES with published 3610 = 570/1631/1409]
+      r547  r547_damage_survivorship_audit_results.txt     L357   V0 published                           3610   15.8%   45.2%   39.0%
+      r553  r553_coverage_scorecard_v2_results.txt         L34    [PASS] v1 TOKEN 3610=570/1631/1409 (+1705 numerals)
+      r553  r553_coverage_scorecard_v2_results.txt         L57    TOKEN 3610 = 570 READ (15.8%) / 1631 FUNC (45.2%) / 1409 OPAQUE (39.0%)
+      r553  r553_coverage_scorecard_v2_results.txt         L122   S0  v1 published                    3610      570 (15.8%)      1631 (45.2%)      1409 (39.0%)
+      r553  r553_coverage_scorecard_v2_results.txt         L123   S1  + ZA gate (no-op here)          3610      570 (15.8%)      1631 (45.2%)      1409 (39.0%)
+      r553  r553_coverage_scorecard_v2_results.txt         L124   S2  + r537 slot moves (+280)        3610      570 (15.8%)      1911 (52.9%)      1129 (31.3%)
+      r553  r553_coverage_scorecard_v2_results.txt         L130   S2' + r537 six-class (+26 tok)      3610      570 (15.8%)      1657 (45.9%)      1383 (38.3%)
+      r553  r553_coverage_scorecard_v2_results.txt         L314   basis A: v2 @D0 (r537-comparable denominators, types 1252 / tokens 3610)
+      r553  r553_coverage_scorecard_v2_results.txt         L318   tokens: floor types carry 234 tokens -> OPAQUE >= 6.5% of 3610;
+  [token-split]  hits=5
+      r490  r490_decipherment_scorecard_results.txt        L169   READ              570    15.8%
+      r537  r537_opaque_function_clustering_results.txt    L54    lexical token occurrences: 3610 (READ 570 / FUNC 1631 / OPAQUE 1409)
+      r537  r537_opaque_function_clustering_results.txt    L55    (R490 reference tokens   : 3610 (READ 570 / FUNC 1631 / OPAQUE 1409))
+      r547  r547_damage_survivorship_audit_results.txt     L347   lexical tokens 3610 -> 570/1631/1409  [TOKEN level AGREES with published 3610 = 570/1631/1409]
+      r553  r553_coverage_scorecard_v2_results.txt         L34    [PASS] v1 TOKEN 3610=570/1631/1409 (+1705 numerals)
+  [r537-update]  hits=4
+      r537  r537_opaque_function_clustering_results.txt    L457   6.5/73.3/20.2, and lexical-token OPAQUE falls from 39.0% to 31.3%. These are
+      r547  r547_damage_survivorship_audit_results.txt     L375   6.5/73.3/20.2; OPAQUE tokens 39.0% -> 31.3%; cited) remains the
+      r547  r547_damage_survivorship_audit_results.txt     L453   6%/72%/22% line (and r537's 6.5/73.3/20.2) survives every damage
+      r553  r553_coverage_scorecard_v2_results.txt         L182   D0 damage rule (published incl. damaged)        6.5/73.3/20.2     15.8/52.9/31.3
+  [token-opacity]  hits=4  distinct values: {31.3}
+      r537  r537_opaque_function_clustering_results.txt    L388   + slot-class moves  : FUNCTION 1911 (52.9%)  OPAQUE 1129 (31.3%)
+      r537  r537_opaque_function_clustering_results.txt    L457   6.5/73.3/20.2, and lexical-token OPAQUE falls from 39.0% to 31.3%. These are
+      r547  r547_damage_survivorship_audit_results.txt     L375   6.5/73.3/20.2; OPAQUE tokens 39.0% -> 31.3%; cited) remains the
+      r553  r553_coverage_scorecard_v2_results.txt         L124   S2  + r537 slot moves (+280)        3610      570 (15.8%)      1911 (52.9%)      1129 (31.3%)
+
+------------------------------------------------------------------------------
+C06  Corpus denominators: 1721; 1442 admin; 1110+611; 944; 1034; 450; 72.9%
+------------------------------------------------------------------------------
+  [corpus-1721]  hits=169  distinct values: {1721}
+      r401  r401_301_nodule_arithmetic_results.txt         L5     Corpus snapshot       : data/lineara.xyz/inscriptions.json (1721 entries)
+      r405  r405_da_re_lexical_deep_dive_results.txt       L13    Corpus : 1721 inscriptions, 2236 tokens, 838 distinct tokens.
+      r407  r407_sign_306_semantic_role_results.txt        L6     Corpus: 1721 inscriptions (lineara.xyz)
+      r411  r411_information_theoretic_typology_results.txt L14    inscriptions.json records           : 1721
+      r412  r412_cooccurrence_network_results.txt          L15    Inscriptions loaded                : 1721
+      r413  r413_libation_slot_grammar_results.txt         L10    Corpus:    lineara.xyz inscriptions.json (1721 records).
+      r414  r414_dual_function_sign_sweep_results.txt      L5     Corpus: 1721 inscriptions (lineara.xyz)
+      r418  r418_phonotactic_bigram_grammar_results.txt    L17    inscriptions.json records              : 1721
+      r419  r419_fraction_system_reconstruction_results.txt L6     Corpus: data/lineara.xyz/inscriptions.json (1721 entries)
+      r420  r420_scribal_hand_stylometry_results.txt       L6     Total inscriptions        : 1721
+      r420  r420_scribal_hand_stylometry_results.txt       L430   The lineara.xyz `scribe` field attributes 592/1721 (34%) inscriptions to 101
+      r422  r422_palace_economy_reconstruction_results.txt L5     Corpus: data/lineara.xyz/inscriptions.json  (1721 inscriptions)
+      r422  r422_palace_economy_reconstruction_results.txt L287   Across 1721 inscriptions, R422 extracted 499 commodity
+      r423  r423_anomaly_inscription_hunt_results.txt      L6     Records scored: 1721
+      r423  r423_anomaly_inscription_hunt_results.txt      L26    Inscriptions with non-zero anomaly index: 223 / 1721
+      r425  r425_asymmetric_register_mechanism_results.txt L6     Records: 1721
+      r426  r426_kom_el_hetan_cross_reference_results.txt  L6     Records loaded  : 1721   distinct transliterated tokens: 1442
+      r428  r428_ligature_compound_logogram_catalogue_results.txt L5     Corpus: 1721 inscriptions (lineara.xyz)
+      r431  r431_quantity_naturalness_test_results.txt     L5     Corpus: data/lineara.xyz/inscriptions.json  (1721 inscriptions)
+      r433  r433_archival_dossier_reconstruction_results.txt L6     Total inscriptions: 1721
+      r435  r435_new_pn_candidates_deepdive_results.txt    L6     Total inscriptions: 1721
+      r436  r436_ole_subtype_paradigm_results.txt          L5     Corpus: 1721 inscriptions (lineara.xyz).
+      r437  r437_sign_frequency_rank_stability_results.txt L19    inscriptions.json records                : 1721
+      r438  r438_secure_anchor_economic_geography_results.txt L6     Total inscriptions: 1721
+      r439  r439_sign_301_homophony_test_results.txt       L6     Corpus: 1721 inscriptions (data/lineara.xyz/inscriptions.json)
+      r440  r440_count_unit_class_consolidation_results.txt L5     Corpus: 1721 inscriptions (lineara.xyz inscriptions.json)
+      r441  r441_logogram_abbreviation_test_results.txt    L5     Corpus: 1721 inscriptions (lineara.xyz).
+      r442  r442_vir_classifier_paradigm_results.txt       L5     Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json  (1721 inscriptions)
+      r442  r442_vir_classifier_paradigm_results.txt       L282   Across 1721 inscriptions, 48 carry the person logogram VIR, in 15 distinct
+      r443  r443_lexical_dialect_test_results.txt          L20    inscriptions.json records   : 1721
+      r444  r444_onomastic_fraction_estimate_results.txt   L31    corpus inscriptions                    : 1721
+      r445  r445_grain_accounting_subsystem_results.txt    L6     Total inscriptions: 1721
+      r446  r446_lexical_core_enumeration_results.txt      L33    corpus inscriptions                       : 1721
+      r447  r447_vir313_grade_series_results.txt           L5     Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json  (1721 inscriptions)
+      r448  r448_olive_oil_subsystem_results.txt           L6     Total inscriptions: 1721
+      r449  r449_commodity_order_grammar_results.txt       L6     Total inscriptions: 1721
+      r449  r449_commodity_order_grammar_results.txt       L368   Of 1721 inscriptions, 98 are multi-commodity tablets (>=2 distinct commodity
+      r450  r450_khania_roundel_system_results.txt         L7     Total inscriptions        : 1721
+      r451  r451_commodity_specific_metrology_results.txt  L5     Corpus: data/lineara.xyz/inscriptions.json  (1721 inscriptions, 1720 with aligned dec/raw streams)
+      r452  r452_opaque_target_deepdive_results.txt        L20    Corpus: 1721 inscriptions.  HT-tablet dossiers (R433 LPA): 5 sub-dossiers loaded.
+      r453  r453_sign324_dira_results.txt                  L17    Corpus: 1721 inscriptions (lineara.xyz).  Numeral guard per R440 (U+1076B
+      r454  r454_named_ration_genre_results.txt            L5     Corpus: E:\OneDrive\Coding\LinA\data\lineara.xyz\inscriptions.json  (1721 inscriptions)
+      r455  r455_da_prefix_family_results.txt              L25    inscriptions                              : 1721
+      r456  r456_closing_formula_structure_results.txt     L10    Corpus  :  lineara.xyz inscriptions.json (1721 records).
+      r457  r457_cyp_aromatic_subsystem_results.txt        L6     Total inscriptions: 1721
+      ... (124 further hits suppressed; cap=45)
+  [corpus-not-1721]  hits=0
+  [admin-1442]  hits=7  distinct values: {1442}
+      r426  r426_kom_el_hetan_cross_reference_results.txt  L6     Records loaded  : 1721   distinct transliterated tokens: 1442
+      r466  r466_toponym_geography_network_results.txt     L6     Records: 1721   distinct tokens: 1442   distinct lexemes: 1193
+      r475  r475_numeral_scale_economy_results.txt         L56    Administrative records scanned ........ 1442
+      r499  r499_commodity_fractionality_results.txt       L26    admin records scanned ............... 1442
+      r526  r526_numeral_roundness_forensics_results.txt   L75    admin records scanned ............ 1442  (1 tw/words length mismatch skipped)
+      r526  r526_numeral_roundness_forensics_results.txt   L346   Across 1015 undamaged quantities (of 1386 harvested; 1442 admin records):
+      r533  r533_archive_flow_reconciliation_results.txt   L7     Corpus: E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records; 1442 admin docs harvested)
+  [ht-1110]  hits=35  distinct values: {1110}
+      r420  r420_scribal_hand_stylometry_results.txt       L19    Haghia Triada [HT]     1110      479   43.2%         75
+      r433  r433_archival_dossier_reconstruction_results.txt L21    Haghia Triada [HT]         1110
+      r433  r433_archival_dossier_reconstruction_results.txt L32    HT records: 1110.  HT support mix:
+      r457  r457_cyp_aromatic_subsystem_results.txt        L273   Corpus site sizes: Khania 226 tablets, HT 1110 tablets (of 1721).
+      r458  r458_diachronic_axis_results.txt               L21    LATE  by site:  Haghia Triada=1110, Khania=226, Zakros=53
+      r461  r461_onomastic_morphology_sites_results.txt    L233   CONFOUND stated up front: HT dominates the corpus (1110/1721 inscr).
+      r466  r466_toponym_geography_network_results.txt     L30    1110  Haghia Triada
+      r466  r466_toponym_geography_network_results.txt     L258   corpus is dominated by one huge centre (Haghia Triada, 1110 records)
+      r474  r474_vir_workforce_structure_results.txt       L264   HT          27   56.2%        1110     64.5%   x0.87
+      r476  r476_document_genre_typology_results.txt       L145   Haghia Triada        N=1110  SEAL_TAG=829, LEDGER=93, NAMED_ALLOC=61, UNCLASSIFIABLE=39, SEAL_WHO=34, LIBATION=17
+      r481  r481_lina_vs_linb_admin_format_results.txt     L35    top sites: Haghia Triada=1110, Khania=226, Phaistos=66, Knossos=59, Zakros=53
+      r482  r482_per_site_archive_profiles_results.txt     L32    Haghia Triada          1110    64.5%   MAJOR
+      r482  r482_per_site_archive_profiles_results.txt     L52    MAJOR (N>=20, profiled in full): Haghia Triada=1110, Khania=226, Phaistos=66, Knossos=59, Zakros=53, Palaikastro=25, Malia=22
+      r482  r482_per_site_archive_profiles_results.txt     L66    Haghia Triada     1110     19%      0%     77%      2%      0%      2%      0%      0%
+      r482  r482_per_site_archive_profiles_results.txt     L98    Haghia Triada     1110     98%      2%      0%       0.04   <1e-12   -1.04
+      r482  r482_per_site_archive_profiles_results.txt     L123   Haghia Triada     1110     8%     5%     0%     1%     3%    75%     1%     2%     4%
+      r482  r482_per_site_archive_profiles_results.txt     L164   Haghia Triada     1110     5%     4%     2%    18%     2%     0%     0%     0%     2%
+      r482  r482_per_site_archive_profiles_results.txt     L255   Haghia Triada     1110      190      841       5    3000      23697
+      r482  r482_per_site_archive_profiles_results.txt     L281   Haghia Triada    N=1110  LEDGER=93, NAMED_ALLOC=61, ARREARS=1, MUSTER=10, SEAL_WHO=34, SEAL_TAG=829, SEAL_WHAT=11, SEAL_OTHER=2, LIBATION=17, TOTAL_ONLY=2, MIXED=11, UN
+      r482  r482_per_site_archive_profiles_results.txt     L305   Haghia Triada    N=1110 sup=nodule       reg=ADMIN genre=SEAL_TAG    seal=WHO/nodule  comm=fig(2.4x)
+      r482  r482_per_site_archive_profiles_results.txt     L325   HAGHIA TRIADA (N=1110, 64% of corpus) -- THE PALACE ACCOUNT SPINE +
+      r484  r484_wine_fig_subsystem_results.txt            L346   HT corpus tablet share: 1110/1721 = 64.5%
+      r488  r488_ch_to_lina_comparison_results.txt         L21    top sites: Haghia Triada=1110, Khania=226, Phaistos=66, Knossos=59, Zakros=53
+      r493  r493_structural_absences_results.txt           L40    Haghia Triada             1110   (64.5%)
+      r493  r493_structural_absences_results.txt           L47    Haghia Triada share : 1110/1721 = 64.5%  <-- ONE site dominates
+      r494  r494_scribal_hand_demographics_results.txt     L50    Haghia Triada            479/1110     43.2%
+      r522  r522_calendar_temporal_test_results.txt        L40    Haghia Triada               1110  (64.5%)
+      r524  r524_site_sign_repertoires_results.txt         L52    Haghia Triada          1110       2562    53.6%       56   MAJOR
+      r529  r529_leave_ht_out_stress_results.txt           L7     data; all HT*-prefixed ids carry it).  HT=1110  non-HT=611.
+      r530  r530_logography_index_results.txt              L200   Haghia Triada       1110   642   703   0.477   [0.435,0.522]
+      r543  r543_minor_site_regimes_results.txt            L165   Haghia Triada      HT      1110   1092     205     887    1034   YES
+      r547  r547_damage_survivorship_audit_results.txt     L186   Haghia Triada                1110   0.105  0.000  83.7%     11.2%    21.7%
+      r547  r547_damage_survivorship_audit_results.txt     L220   HT  n=1110 mean S=0.105   non n=611 mean S=0.483   diff=-0.3783  p=0.0005
+      r548  r548_phaistos_early_archive_results.txt        L45    Haghia Triada          0     1110      0       0
+      r553  r553_coverage_scorecard_v2_results.txt         L205   HT     1110   2216 |   15.0   48.3   36.6       [33.3,40.3] |   32.5    42.6
+  [nonht-611]  hits=1  distinct values: {611}
+      r547  r547_damage_survivorship_audit_results.txt     L220   HT  n=1110 mean S=0.105   non n=611 mean S=0.483   diff=-0.3783  p=0.0005
+  [ht-lines-944]  hits=4  distinct values: {944}
+      r533  r533_archive_flow_reconciliation_results.txt   L37    HT quantity-bearing lines (full policy): 944   numeric-damaged: 194
+      r552  r552_survivorship_corrected_economy_results.txt L38    (1c) r533 HT harvest: quantity lines=944 numeric-damaged=194
+      r552  r552_survivorship_corrected_economy_results.txt L41    [AGREES with r533: 944 lines/194 dmg; PLAIN 872=17099.8; KURO 33=4081.4; POTO 2=548.5]
+      r552  r552_survivorship_corrected_economy_results.txt L87    HT     1092   189    944    194  198    8   100%   19  0.76  0.97   5.0   248.4
+  [entries-1034]  hits=2  distinct values: {1034}
+      r539  r539_quantity_mixture_contexts_results.txt     L45    ENTRY      1431 |  1034
+      r543  r543_minor_site_regimes_results.txt            L165   Haghia Triada      HT      1110   1092     205     887    1034   YES
+  [records-450]  hits=8  distinct values: {450}
+      r422  r422_palace_economy_reconstruction_results.txt L143   --- MA  (total recorded units = 2,450) ---
+      r457  r457_cyp_aromatic_subsystem_results.txt        L13    R450 (CYP exclusively tablet-borne at Khania), R451 (CYP the most
+      r457  r457_cyp_aromatic_subsystem_results.txt        L281   R450: at Khania CYP is EXCLUSIVELY TABLET-borne (34 tablet / 0 roundel /
+      r530  r530_logography_index_results.txt              L172   Lames (short thin tablet)       18     9    11   0.450  [small-N]
+      r542  r542_tablet_planning_density_results.txt       L38    ... with physical-line data (analysed)    : 450
+      r542  r542_tablet_planning_density_results.txt       L52    PHYSICAL-LINE INVENTORY (all 450 analysed tablet-class records):
+      r542  r542_tablet_planning_density_results.txt       L59    records with NO clean line at all (fragments): 279/450
+      r547  r547_damage_survivorship_audit_results.txt     L98    Spearman(S, clean slots) = -0.858  perm p = 0.0005  (n=450 tablets)
+  [lines-72.9]  hits=1  distinct values: {72.9}
+      r542  r542_tablet_planning_density_results.txt       L54    damaged (U+1076B or em-dash)   : 1339  (72.9%)  -> EXCLUDED from density,
+
+------------------------------------------------------------------------------
+C07  Fraction system: J=1/2 pinned; 1/8 firm; 1/4+3/20 weak; 18 signs/414 tokens/481 components vs r521's 418
+------------------------------------------------------------------------------
+  [J-half]  hits=50
+      r451  r451_commodity_specific_metrology_results.txt  L43    Younger-letter key (DISPLAY ONLY; R419 pinned only J=1/2 arithmetically):
+      r451  r451_commodity_specific_metrology_results.txt  L213   pinned only J=1/2). The robust, value-free findings are: (i) a single
+      r451  r451_commodity_specific_metrology_results.txt  L245   beyond J=1/2.
+      r459  r459_total_hierarchy_arithmetic_results.txt    L10    FRACTION PARSING (R419/R451: only J=1/2 is arithmetically PINNED):
+      r459  r459_total_hierarchy_arithmetic_results.txt    L12    policy 'half' : trust ONLY J=1/2; drop every other fraction (-> int).
+      r468  r468_fraction_value_reconstruction_results.txt L18    J=1/2 is the only fixed anchor (R419/R451).  We grid-search rational
+      r468  r468_fraction_value_reconstruction_results.txt L43    With J=1/2 substituted, any equation reducing to c.val(X)=k pins X=k/c.
+      r468  r468_fraction_value_reconstruction_results.txt L54    2,3,4,5,6,7,8,9,10,12,16,20,24).  For a candidate we hold J=1/2 and, for
+      r468  r468_fraction_value_reconstruction_results.txt L85    HT104        coeff(J)=+2  R=1  => J=1/2
+      r468  r468_fraction_value_reconstruction_results.txt L93    scribal-slop / lacuna artifacts, NOT evidence against J=1/2.  Among clean
+      r468  r468_fraction_value_reconstruction_results.txt L94    data J=1/2 is unanimous (though only N=1, so 'confirmed not contradicted'
+      r468  r468_fraction_value_reconstruction_results.txt L104   𐝆𐝄 (U+10746+U+10744) read 5/8  = 1/2 + 1/8  ✓ (uses J=1/2 -> pins 𐝄=1/8)
+      r468  r468_fraction_value_reconstruction_results.txt L105   If we ACCEPT additivity + J=1/2, the second ligature alone pins
+      r468  r468_fraction_value_reconstruction_results.txt L114   A sign's value is recoverable only if some equation pins it once J=1/2 is
+      r468  r468_fraction_value_reconstruction_results.txt L142   With J=1/2 as the sole anchor:
+      r468  r468_fraction_value_reconstruction_results.txt L149   𐝆𐝄=5/8 together with J=1/2 (5/8-1/2=1/8).  No INDEPENDENT KU-RO
+      r468  r468_fraction_value_reconstruction_results.txt L162   J=1/2 and is CONSISTENT with 1/8 for U+10744, but does NOT independently
+      r468  r468_fraction_value_reconstruction_results.txt L166   VERDICT: at this corpus size only J=1/2 is arithmetically PINNED; U+10744
+      r481  r481_lina_vs_linb_admin_format_results.txt     L182   [R451; only J=1/2 is arithmetically pinned -- R419/R468 -- so this is a
+      r488  r488_ch_to_lina_comparison_results.txt         L142   [R475]. Fractions are a separate sign series (klasmatograms J=1/2, etc.),
+      r499  r499_commodity_fractionality_results.txt       L8     Absolute LinA unit sizes are NOT known and only J=1/2 is arithmetically
+      r499  r499_commodity_fractionality_results.txt       L93    Glyph key (DISPLAY ONLY; editor decimal EXTERNAL, only J=1/2 pinned):
+      r499  r499_commodity_fractionality_results.txt       L274   hedged via Wilson CIs.  No absolute fraction value beyond J=1/2 is used or
+      r507  r507_fraction_value_tests_results.txt          L2     R507 -- PER-SIGN FRACTION-VALUE HYPOTHESES (beyond J=1/2)
+      r507  r507_fraction_value_tests_results.txt          L7     R468 used only KU-RO closure equations and pinned NOTHING beyond J=1/2.
+      r507  r507_fraction_value_tests_results.txt          L11    J=1/2 the only prior anchor.  A sign is PINNED only when one rational value
+      r507  r507_fraction_value_tests_results.txt          L48    Starting from J=1/2, repeatedly solve any UNDAMAGED relation that reduces
+      r507  r507_fraction_value_tests_results.txt          L117   With J=1/2 fixed, the three admissible ligature equations form a small
+      r507  r507_fraction_value_tests_results.txt          L135   genuine rational).  Combined system, J=1/2 the sole prior anchor.
+      r507  r507_fraction_value_tests_results.txt          L172   recovers, beyond J=1/2, the values on the small additive chain anchored by
+      r507  r507_fraction_value_tests_results.txt          L182   ALL THREE REST ON the additivity assumption + J=1/2; NONE is an independent
+      r507  r507_fraction_value_tests_results.txt          L196   Honest headline: the ADDITIVE LIGATURES extend the pinned set from {J=1/2}
+      r507  r507_fraction_value_tests_results.txt          L197   to {J=1/2, U+10744=1/8} firmly and {U+10743=1/4, U+10749=3/20} weakly
+      r521  r521_fraction_system_combinatorics_results.txt L7     R468/R507 pinned the VALUES (J=1/2 anchor; U+10744=1/8 firm; U+10743=1/4
+      r521  r521_fraction_system_combinatorics_results.txt L13    value asserted; only J=1/2 + R507's {1/8,1/4,3/20} used as anchors.
+      r521  r521_fraction_system_combinatorics_results.txt L95    Each priced ligature, decomposed under J=1/2 + R507's secure singles:
+      r521  r521_fraction_system_combinatorics_results.txt L139   Take the corpus-internally secure single values {J=1/2, U+10744=1/8,
+      r521  r521_fraction_system_combinatorics_results.txt L213   (J=1/2; degree 7) and U+10749 (3/20; degree 7).  But degree counts ALL
+      r521  r521_fraction_system_combinatorics_results.txt L220   => the PRIMARY additive set is {J=1/2, U+10744=1/8, U+10743=1/4,
+      r521  r521_fraction_system_combinatorics_results.txt L279   The PRIMARY set is {J=1/2, 1/8, 1/4, 3/20}: J and 1/8 are the recurring
+      r526  r526_numeral_roundness_forensics_results.txt   L28    * R468: background only (fraction = glyph block U+10740..5F; only J=1/2
+      r527  r527_arithmetic_error_typology_results.txt     L14    FRACTION VALUES: editorial table = J=1/2 (pinned R419/R451), 1/8 (pinned
+      r527  r527_arithmetic_error_typology_results.txt     L220   ('half' trusts only J=1/2; 'int' drops all fractions.  PURE-FRACTIONAL
+      r533  r533_archive_flow_reconciliation_results.txt   L18    (only J=1/2 is robustly pinned; U+10744=1/8 pinned; U+10743=1/4 and
+      r539  r539_quantity_mixture_contexts_results.txt     L24    J=1/2 robustly pinned R419/R468; U+10744=1/8 pinned R507; U+10743=
+      ... (5 further hits suppressed; cap=45)
+  [eighth-pinned]  hits=13
+      r468  r468_fraction_value_reconstruction_results.txt L166   VERDICT: at this corpus size only J=1/2 is arithmetically PINNED; U+10744
+=1/8 is recoverable only under the (corpus-validated) additivity rule;
+      r507  r507_fraction_value_tests_results.txt          L138   U+10744    = 1/8     (editor 1/8; closes 2 relations (>=1 undamaged), beats runner-up by 2)
+      r507  r507_fraction_value_tests_results.txt          L174   * U+10744 = 1/8 is PINNED: it sits on TWO undamaged ligature families
+      r507  r507_fraction_value_tests_results.txt          L197   to {J=1/2, U+10744=1/8} firmly and {U+10743=1/4, U+10749=3/20} weakly
+      r521  r521_fraction_system_combinatorics_results.txt L7     R468/R507 pinned the VALUES (J=1/2 anchor; U+10744=1/8 firm; U+10743=1/4
+      r521  r521_fraction_system_combinatorics_results.txt L139   Take the corpus-internally secure single values {J=1/2, U+10744=1/8,
+      r521  r521_fraction_system_combinatorics_results.txt L189   U+10744=1/8  4       U+10743, U+10746, U+10747, U+10749
+      r521  r521_fraction_system_combinatorics_results.txt L220   => the PRIMARY additive set is {J=1/2, U+10744=1/8, U+10743=1/4,
+      r527  r527_arithmetic_error_typology_results.txt     L14    FRACTION VALUES: editorial table = J=1/2 (pinned R419/R451), 1/8 (pinned
+      r533  r533_archive_flow_reconciliation_results.txt   L18    (only J=1/2 is robustly pinned; U+10744=1/8 pinned; U+10743=1/4 and
+      r539  r539_quantity_mixture_contexts_results.txt     L24    J=1/2 robustly pinned R419/R468; U+10744=1/8 pinned R507; U+10743=
+      r541  r541_fraction_geography_results.txt            L66    F    1/8 firm      19    16    14     .     1     1     1     .     .     .     2     .     .     .     .
+      r541  r541_fraction_geography_results.txt            L269   F     1/8 firm   19      5  HT(14/19)         PAN-CRETAN (shared, 5 sites)
+  [weak-pair]  hits=13
+      r507  r507_fraction_value_tests_results.txt          L83    U+10743      3     2     1/4       1/4       1       PINNED(N=1)
+      r507  r507_fraction_value_tests_results.txt          L84    U+10749      2     1     3/20      (none)    1       PINNED(N=1)
+      r507  r507_fraction_value_tests_results.txt          L177   * U+10743 = 1/4 and U+10749 = 3/20 are only PINNED(N=1): each rests on a
+      r507  r507_fraction_value_tests_results.txt          L197   to {J=1/2, U+10744=1/8} firmly and {U+10743=1/4, U+10749=3/20} weakly
+      r521  r521_fraction_system_combinatorics_results.txt L8     and U+10749=3/20 weak, all via ligature-additivity).  R451 found a single
+      r527  r527_arithmetic_error_typology_results.txt     L15    R507), 1/4 + 3/20 (PINNED(N=1) R507), rest editorial-only (R468/R507).
+      r533  r533_archive_flow_reconciliation_results.txt   L19    U+10749=3/20 pinned at N=1; the rest are editor attributions); 'int'
+      r539  r539_quantity_mixture_contexts_results.txt     L25    1/4 and U+10749=3/20 pinned at N=1 R507; rest editor attributions).
+      r541  r541_fraction_geography_results.txt            L17    (pinned), F=1/8 (firm), E=1/4 + L2=3/20 (weak) carry corpus support
+      r541  r541_fraction_geography_results.txt            L60    E    1/4 weak      76    56    38    18    12     4     2     1     .     .     1     .     .     .     .
+      r541  r541_fraction_geography_results.txt            L65    L2   3/20 weak     30    26     8    18     1     3     .     .     .     .     .     .     .     .     .
+      r541  r541_fraction_geography_results.txt            L263   E     1/4 weak   76      7  HT(38/76)         PAN-CRETAN (shared, 7 sites)
+      r541  r541_fraction_geography_results.txt            L268   L2    3/20 weak  30      4  KH(18/30)         PAN-CRETAN (shared, 4 sites)
+  [tokens-414]  hits=21  distinct values: {414}
+      r414  r414_dual_function_sign_sweep_results.txt      L2     R414 -- SYSTEMATIC SWEEP FOR THE DUAL-FUNCTION SIGN CLASS
+      r418  r418_phonotactic_bigram_grammar_results.txt    L104   MEDIAL :   414 occ,  254 distinct types
+      r428  r428_ligature_compound_logogram_catalogue_results.txt L388   E.  THE *NNN LIGATURE CORE  (R414 follow-up: *301/*306/*307/*311 + VIR)
+      r428  r428_ligature_compound_logogram_catalogue_results.txt L417   form a self-contained count-unit/classifier sub-grammar (R414 Class B).
+      r428  r428_ligature_compound_logogram_catalogue_results.txt L528   to the register-spanning count-unit role of *301/*306/*307 (R407/R414).
+      r440  r440_count_unit_class_consolidation_results.txt L161   3.  R414-FLAGGED CANDIDATES -- PASS vs FAIL
+      r440  r440_count_unit_class_consolidation_results.txt L164   R414 flagged *304/*305/*312/*118/*22F/*21F/*188/*86 (+*301/*306/*307).
+      r442  r442_vir_classifier_paradigm_results.txt       L129   * *307 (and *306-VIR+*307) -- *307 is the R407/R414 ADMIN-class count-unit
+      r442  r442_vir_classifier_paradigm_results.txt       L225   INTERPRETATION: The *NNN signs (*301/*306/*307/*311) are the R407/R414
+      r442  r442_vir_classifier_paradigm_results.txt       L237   man-classifier' with R407/R414's count-unit grammar: VIR is the head, and
+      r442  r442_vir_classifier_paradigm_results.txt       L298   R407/R414 count-unit core acting as a NUMERATION DETERMINATIVE (VIR+*307
+      r475  r475_numeral_scale_economy_results.txt         L112   *307 vessel/obje    17     3      20    24.4      82  414
+      r475  r475_numeral_scale_economy_results.txt         L239   *307 vessel/obje          414          324          766          660  O(10^2)
+      r533  r533_archive_flow_reconciliation_results.txt   L95    *307 obj          414+1/2(n17,d3)              .              .       557(n3,d1)          .
+      r533  r533_archive_flow_reconciliation_results.txt   L214   no-operator docs      132  9382+1/12 |     1539      500       76      479      414       34       23      824
+      r541  r541_fraction_geography_results.txt            L24    fraction GLYPH tokens (words stream, whole-token klasmatograms): 414
+      r541  r541_fraction_geography_results.txt            L32    token basis = these 414 pure + 4 mixed.  All 4 are editor SIGN-
+      r541  r541_fraction_geography_results.txt            L48    fraction tokens: gate A=378, gate B=400 (of 414 corpus-wide).
+      r541  r541_fraction_geography_results.txt            L117   tw spelling class at the 414 glyph-fraction positions:
+      r541  r541_fraction_geography_results.txt            L163   TOTAL                414        481  100.0%        18        178
+      r547  r547_damage_survivorship_audit_results.txt     L329   HEAVY          139     345   414    10  0.9764   [0.9410, 1.0000]
+  [tokens-418]  hits=20  distinct values: {418}
+      r418  r418_phonotactic_bigram_grammar_results.txt    L2     R418 -- PHONOTACTIC CONSTRAINT GRAMMAR OF LINEAR A
+      r418  r418_phonotactic_bigram_grammar_results.txt    L253   END R418
+      r432  r432_hapax_vs_recurring_phonotactics_results.txt L6     Hypothesis (R345 x R418): HAPAX types (corpus count==1) are largely the
+      r432  r432_hapax_vs_recurring_phonotactics_results.txt L22    Sources: R345, R418, R338/R348, R364, R416, R317/R421.  Stdlib only.
+      r434  r434_rescreen_substrate_matches_results.txt    L12    (R418 within-token bigram grammar, add-one smoothed, leave-one-out;
+      r434  r434_rescreen_substrate_matches_results.txt    L31    Sources: R432, R418, R345, R317/R421, R416.  Claims round-cited inline.
+      r444  r444_onomastic_fraction_estimate_results.txt   L14    (R418 within-token bigram grammar, add-one smoothed, leave-one-out;
+      r444  r444_onomastic_fraction_estimate_results.txt   L26    Sources: R432, R434, R418, R345, R416, R317/R421.  Stdlib only.
+      r455  r455_da_prefix_family_results.txt              L18    Sources: R418 (loader/phonotactics), R446 (role sets/register tagger),
+      r463  r463_infotheoretic_typology_results.txt        L8     Cross-checks the isolating-leaning (R411) / phonotactic (R418) picture
+      r463  r463_infotheoretic_typology_results.txt        L278   * Phonotactic grammar (R418): the LARGE within-word MI gap over the
+      r463  r463_infotheoretic_typology_results.txt        L311   the existing isolating-leaning (R411) and phonotactic-grammar (R418)
+      r486  r486_syllabary_cv_grid_results.txt             L7     substrate claims are made from this grid. Complements R411/R418/R463 (does not
+      r486  r486_syllabary_cv_grid_results.txt             L190   (Consistent with the open-syllabary CV system used by R411/R418/R463; not re-derived.)
+      r486  r486_syllabary_cv_grid_results.txt             L197   R418 (phonotactic bigram grammar) operated on CV adjacency; R486 gives the cell
+      r496  r496_sign_collocation_ngram_results.txt        L7     substrate-affiliation question.  Distinct from R418 (forbidden-adjacency
+      r496  r496_sign_collocation_ngram_results.txt        L12    0. STREAM CONSTRUCTION  (tokenizer; R418/R411 idiom; R464 pitfall guarded)
+      r528  r528_vowel_harmony_ocp_results.txt             L26    r418 Sec.5 ran ONE vowel test: identity match on a 67-sign stream (still
+      r528  r528_vowel_harmony_ocp_results.txt             L78    vowel marginals (token signs)  : a:1289  e:418  i:734  o:134  u:532  au:5
+      r541  r541_fraction_geography_results.txt            L31    (R521's inventory counted their fraction components too -- its 418-
+  [components-481]  hits=22  distinct values: {481}
+      r481  r481_lina_vs_linb_admin_format_results.txt     L2     R481 -- LINEAR A vs LINEAR B ADMINISTRATIVE-FORMAT COMPARISON
+      r481  r481_lina_vs_linb_admin_format_results.txt     L369   END OF R481 REPORT
+      r482  r482_per_site_archive_profiles_results.txt     L23    SCOPE: SYNCHRONIC site-character; diachrony is R458's, LinB is R481's --
+      r488  r488_ch_to_lina_comparison_results.txt         L144   [R451/R481].
+      r488  r488_ch_to_lina_comparison_results.txt         L186   R459/R481].
+      r488  r488_ch_to_lina_comparison_results.txt         L201   no CH counterpart -- the format that LinA HANDS ON to LinB (R481) is
+      r488  r488_ch_to_lina_comparison_results.txt         L222   SYLLABOGRAM keeps its SOUND, not its picture. It MIRRORS R481's LinA->LinB
+      r488  r488_ch_to_lina_comparison_results.txt         L257   8.  THE CH -> LinA -> LinB TRIANGLE  (R488 ancestor leg + R481 descendant leg)
+      r488  r488_ch_to_lina_comparison_results.txt         L259   Placing this round (CH->LinA) beside R481 (LinA->LinB) gives the whole
+      r488  r488_ch_to_lina_comparison_results.txt         L263   FEATURE                | CH -> LinA  (R488, this)        | LinA -> LinB (R481)
+      r488  r488_ch_to_lina_comparison_results.txt         L283   intact (reforming metrology and personnel-gender, R481).
+      r488  r488_ch_to_lina_comparison_results.txt         L299   (R481). What LinA INHERITS from CH is a substrate of CONTENT, not of FORM:
+      r493  r493_structural_absences_results.txt           L409   Inverting the LinA<->LinB (R481) and CH->LinA (R488) continuity comparisons to
+      r530  r530_logography_index_results.txt              L17    R481/R488 the cross-script admin format -- none of them measured the
+      r530  r530_logography_index_results.txt              L141   supports, R481); LIB_VESSEL = stone/clay (libation) vessels;
+      r530  r530_logography_index_results.txt              L350   LinB       -- no local figures: r481 is structural and entirely
+      r531  r531_quantling_laws_results.txt                L44    N tokens =  1178   V types =  618   hapax = 481 (77.8% of types)
+      r541  r541_fraction_geography_results.txt            L25    component signs (multi-sign tokens split additively, R451):    481
+      r541  r541_fraction_geography_results.txt            L77    ALL               481   178   250   131    36    32     9     6     4     4     3     3     1     1     1
+      r541  r541_fraction_geography_results.txt            L163   TOTAL                414        481  100.0%        18        178
+      r541  r541_fraction_geography_results.txt            L405   of 481 component tokens is redealt to the 178 fraction-bearing docs
+      r548  r548_phaistos_early_archive_results.txt        L414   corpus fraction components: 481  (calibration r541: 481);  PH components: 36 (10 distinct signs; r541: 36/10)
+  [signs-18]  hits=7
+      r463  r463_infotheoretic_typology_results.txt        L67    18 signs :     1
+      r540  r540_zipf_abbreviation_economy_results.txt     L246   TAG CENSUS: 630 single-sign syllabic tokens on sealing supports; 18 distinct signs; 9 sites.
+      r541  r541_fraction_geography_results.txt            L220   Single-site signs: 4 of 18.
+      r541  r541_fraction_geography_results.txt            L281   => 14/18 signs multi-site; 1 single-site sampling-expected;
+      r541  r541_fraction_geography_results.txt            L566   SIGN LEVEL (R524 mirror): 14/18 signs are multi-site, and the spine
+      r541  r541_fraction_geography_results.txt            L573   HT itself lacks 5 of the 18 signs (L absent beyond sampling, P=0.001).
+      r541  r541_fraction_geography_results.txt            L622   itself lacks 5 of the 18 signs (L beyond sampling, P=0.001) and sits
+
+------------------------------------------------------------------------------
+C08  Logography index: 0.449 [0.419,0.478] corpus; 0.434 tablets; HT 0.376/0.375; ZA 0.272 vs 0.254
+------------------------------------------------------------------------------
+  [LI-0.449]  hits=4  distinct values: {0.449}
+      r530  r530_logography_index_results.txt              L123   PRIMARY    0.449  1088  1334   964   [0.419,0.478]  AMBIG & MIXED held out (the reported index)
+      r530  r530_logography_index_results.txt              L129   READING: by the primary rule the running content of Linear A is index=0.449
+      r530  r530_logography_index_results.txt              L393   continuum -- corpus index 0.449 (95% CI [0.419,0.478]; bracketed 0.307-0.624
+      r544  r544_adu_dossier_results.txt                   L290   KA-PA          PN-SLOT   -> PN-SLOT   OK   (0.449 / 0.521 / 0.553)
+  [LI-CI]  hits=2
+      r530  r530_logography_index_results.txt              L123   PRIMARY    0.449  1088  1334   964   [0.419,0.478]  AMBIG & MIXED held out (the reported index)
+      r530  r530_logography_index_results.txt              L393   continuum -- corpus index 0.449 (95% CI [0.419,0.478]; bracketed 0.307-0.624
+  [LI-per-site]  hits=10  distinct values: {0.254, 0.272, 0.375, 0.376, 0.434}  <<< MULTIPLE VALUES
+      r530  r530_logography_index_results.txt              L145   TABLET        421   666   869  0.434   [0.392,0.473]   0.549 0.346 0.500   43%   11%
+      r530  r530_logography_index_results.txt              L205   Zakros                53    44   129   0.254   [0.158,0.357]
+      r534  r534_zakros_corrected_archive_results.txt      L307   ZA  L=  43 P= 115 AMBIG=  40 MIXED=  5 NUM= 144   index=0.272  95% CI [0.151,0.396]   A->L 0.419 / A->P 0.217
+      r534  r534_zakros_corrected_archive_results.txt      L308   HT  L= 380 P= 631 AMBIG= 245 MIXED= 19 NUM=1048   index=0.376  95% CI [0.317,0.431]   A->L 0.498 / A->P 0.303
+      r534  r534_zakros_corrected_archive_results.txt      L310   index ZA=0.272 vs HT=0.376   cluster-perm two-sided p=0.1959 (B=2000)
+      r534  r534_zakros_corrected_archive_results.txt      L311   index ZA=0.272 vs KH=0.658   cluster-perm two-sided p=0.0005 (B=2000)
+      r534  r534_zakros_corrected_archive_results.txt      L382   - logography index 0.272: point-estimate BELOW HT tablets (0.376,
+      r543  r543_minor_site_regimes_results.txt            L354   HT               379   631    244 0.375 [0.32,0.44]       411         75%      93%
+      r543  r543_minor_site_regimes_results.txt            L356   ZA                43   115     40 0.272 [0.14,0.39]        99         78%      87%
+      r549  r549_marked_minors_results.txt                 L714   0.272).  Against HT the gaps are op-rate/q-rate/tok-line; against
+
+------------------------------------------------------------------------------
+C09  Hands: 101/102 labels; Gini 0.60; 23 hands / 77 attributed HT tablets
+------------------------------------------------------------------------------
+  [hands-101-102]  hits=17  distinct values: {101, 102}  <<< MULTIPLE VALUES
+      r420  r420_scribal_hand_stylometry_results.txt       L9     Distinct scribal hands    : 101
+      r420  r420_scribal_hand_stylometry_results.txt       L81    N scribes                       : 101
+      r420  r420_scribal_hand_stylometry_results.txt       L411   Distinct attributed scribal hands         : 101
+      r420  r420_scribal_hand_stylometry_results.txt       L430   The lineara.xyz `scribe` field attributes 592/1721 (34%) inscriptions to 101
+      r450  r450_khania_roundel_system_results.txt         L142   Roundels carrying an inscribed NUMERAL : 0/101
+      r450  r450_khania_roundel_system_results.txt         L240   separates. The KHANIA Wc ROUNDEL (101 discs, 8 specialist hands) is a
+      r494  r494_scribal_hand_demographics_results.txt     L78    DISTINCT ATTRIBUTED HANDS (corpus-wide) : 101  [LOWER BOUND]
+      r494  r494_scribal_hand_demographics_results.txt     L117   Hands                    : 101
+      r494  r494_scribal_hand_demographics_results.txt     L122   Hands with exactly 1 doc : 19/101 (19%)
+      r494  r494_scribal_hand_demographics_results.txt     L163   Attributed-hand FLOOR (corpus-wide)   : 101
+      r494  r494_scribal_hand_demographics_results.txt     L173   The surviving archive attributes 101 distinct hands -- a FLOOR, since 66% of
+      r494  r494_scribal_hand_demographics_results.txt     L200   hands writing exactly ONE support class : 100/101 (99.0%)
+      r494  r494_scribal_hand_demographics_results.txt     L327   attributes 101 distinct hands -- a FLOOR on the true number of
+      r494  r494_scribal_hand_demographics_results.txt     L331   one-document hands (19/101 hands sign just one document). Haghia Triada
+      r494  r494_scribal_hand_demographics_results.txt     L332   dominates with ~75 of the 101 hands; every minor site fields only O(10). The
+      r543  r543_minor_site_regimes_results.txt            L377   Attributed scribe labels corpus-wide: 102 on 592 records.
+      r543  r543_minor_site_regimes_results.txt            L385   r494 merged it for its 101-hand census.)
+  [gini]  hits=10  distinct values: {0.250, 0.454, 0.511, 0.534, 0.597, 0.60, 0.613}  <<< MULTIPLE VALUES
+      r420  r420_scribal_hand_stylometry_results.txt       L89    Haghia Triada    N_scribes= 75 Gini=0.613 max=106 top-share=22.1%
+      r420  r420_scribal_hand_stylometry_results.txt       L90    Khania           N_scribes= 17 Gini=0.534 max=28 top-share=35.0%
+      r420  r420_scribal_hand_stylometry_results.txt       L412   Inscriptions-per-scribe Gini              : 0.597 (high concentration)
+      r420  r420_scribal_hand_stylometry_results.txt       L432   overwhelmingly at Haghia Triada. Output is steeply unequal (Gini 0.60): a
+      r494  r494_scribal_hand_demographics_results.txt     L154   READING: output is steeply unequal corpus-wide (Gini 0.60). A few master-
+      r494  r494_scribal_hand_demographics_results.txt     L329   (Gini 0.60): the top hand (the nodule master HT Wa Scribe 10) alone carries
+      r535  r535_chancery_hands_results.txt                L145   Gini over hands : 0.511  [0.480, 0.698]
+      r535  r535_chancery_hands_results.txt                L149   hands m=17 (null mu=17.74, p_conc=0.4263);  Gini=0.531 (p_conc=0.2503)
+      r535  r535_chancery_hands_results.txt                L267   proportional reassignment (p=0.4591); Gini 0.511 vs null 0.454 (p=0.1888).
+      r535  r535_chancery_hands_results.txt                L284   length-stratified null B p=0.6387); Gini over hands 0.511 (pA=0.1888,
+  [pool-23-77]  hits=3
+      r476  r476_document_genre_typology_results.txt       L174   NAMED_ALLOC     (N=77): ARKH3a, ARKH5, HT102, HT103, HT108, HT10a, HT111a, HT115a, HT115b, HT116a, HT117b, HT118  (+65 more)
+      r535  r535_chancery_hands_results.txt                L97    Distinct hands in pool                  : 23
+      r535  r535_chancery_hands_results.txt                L282   Within the attributed single-hand pool (N=77, 23 hands), the 33 operator
+
+------------------------------------------------------------------------------
+C10  OCP: identical-onset rate 0.0506, n=1167 (r528 vs r536 reproduction)
+------------------------------------------------------------------------------
+  [ocp-rate]  hits=14  distinct values: {0.0506}
+      r528  r528_vowel_harmony_ocp_results.txt             L141   C identical, redup-words excl.     obs=0.0506  null=0.0546+-0.0041  z= -0.99  p_hi=0.8446  p_lo=0.1559  (n=1167)
+      r528  r528_vowel_harmony_ocp_results.txt             L157   C identical, redup-words excl.     obs=0.0506  null=0.0781+-0.0080  z= -3.43  p_hi=0.9995  p_lo=0.0010  (n=1167)
+      r528  r528_vowel_harmony_ocp_results.txt             L173   C identical, redup-words excl.     obs=0.0506  null=0.0781+-0.0079  z= -3.47  p_hi=1.0000  p_lo=0.0005  (n=1167)
+      r528  r528_vowel_harmony_ocp_results.txt             L684   identical onset NULL-1: obs=0.0506 null=0.0546+-0.0041 z=-0.99 p_hi=0.8446 p_lo=0.1559 -> NULL (within chance band)
+      r528  r528_vowel_harmony_ocp_results.txt             L685   identical onset NULL-2: obs=0.0506 null=0.0781+-0.0080 z=-3.43 p_hi=0.9995 p_lo=0.0010 -> DEFICIT (dissimilation-like)
+      r528  r528_vowel_harmony_ocp_results.txt             L686   identical onset NULL-3: obs=0.0506 null=0.0781+-0.0079 z=-3.47 p_hi=1.0000 p_lo=0.0005 -> DEFICIT (dissimilation-like)
+      r536  r536_ocp_decomposition_results.txt             L60    cross-check headline stat: cid_nr types obs=0.0506 (n=1167); r528 reported 0.0506 (n=1167)
+      r536  r536_ocp_decomposition_results.txt             L163   C identical onset, adjacent, redup-excl [HEADLINE] obs=0.0506  null=0.0780+-0.0079  z= -3.48  p_hi=1.0000  p_lo=0.0005  (n=1167)
+      r536  r536_ocp_decomposition_results.txt             L228   ALL            763   1167  0.0506  0.0780  -3.48  0.0005   0.0780  -3.48  0.0005  (corpus=internal)
+      r536  r536_ocp_decomposition_results.txt             L287   C identical onset, adjacent, redup-excl [HEADLINE] obs=0.0506  null=0.0780+-0.0079  z= -3.48  p_hi=1.0000  p_lo=0.0005  (n=1167)
+      r536  r536_ocp_decomposition_results.txt             L297   C identical onset, adjacent, redup-excl [HEADLINE] obs=0.0506  null=0.0544+-0.0040  z= -0.95  p_hi=0.8306  p_lo=0.1699  (n=1167)
+      r536  r536_ocp_decomposition_results.txt             L325   C identical onset, adjacent, redup-excl [HEADLINE] obs=0.0506  null=0.0780+-0.0079  z= -3.48  p_hi=1.0000  p_lo=0.0005  (n=1167)
+      r536  r536_ocp_decomposition_results.txt             L334   C identical onset, adjacent, redup-excl [HEADLINE] obs=0.0506  null=0.0544+-0.0040  z= -0.95  p_hi=0.8306  p_lo=0.1699  (n=1167)
+      r536  r536_ocp_decomposition_results.txt             L403   aggregate adjacent     : obs=0.0506 z=-3.48 p_lo=0.0005 (n=1167)
+  [ocp-n]  hits=16  distinct values: {1167}
+      r528  r528_vowel_harmony_ocp_results.txt             L141   C identical, redup-words excl.     obs=0.0506  null=0.0546+-0.0041  z= -0.99  p_hi=0.8446  p_lo=0.1559  (n=1167)
+      r528  r528_vowel_harmony_ocp_results.txt             L142   C same place, redup-words excl.    obs=0.4045  null=0.4018+-0.0081  z= +0.34  p_hi=0.3728  p_lo=0.6277  (n=1167)
+      r528  r528_vowel_harmony_ocp_results.txt             L143   C same place diff-C, redup excl.   obs=0.3539  null=0.3471+-0.0081  z= +0.84  p_hi=0.2049  p_lo=0.7956  (n=1167)
+      r528  r528_vowel_harmony_ocp_results.txt             L157   C identical, redup-words excl.     obs=0.0506  null=0.0781+-0.0080  z= -3.43  p_hi=0.9995  p_lo=0.0010  (n=1167)
+      r528  r528_vowel_harmony_ocp_results.txt             L158   C same place, redup-words excl.    obs=0.4045  null=0.4259+-0.0158  z= -1.36  p_hi=0.9070  p_lo=0.0935  (n=1167)
+      r528  r528_vowel_harmony_ocp_results.txt             L159   C same place diff-C, redup excl.   obs=0.3539  null=0.3478+-0.0154  z= +0.40  p_hi=0.3348  p_lo=0.6662  (n=1167)
+      r528  r528_vowel_harmony_ocp_results.txt             L173   C identical, redup-words excl.     obs=0.0506  null=0.0781+-0.0079  z= -3.47  p_hi=1.0000  p_lo=0.0005  (n=1167)
+      r528  r528_vowel_harmony_ocp_results.txt             L174   C same place, redup-words excl.    obs=0.4045  null=0.4358+-0.0158  z= -1.99  p_hi=0.9710  p_lo=0.0295  (n=1167)
+      r528  r528_vowel_harmony_ocp_results.txt             L175   C same place diff-C, redup excl.   obs=0.3539  null=0.3577+-0.0152  z= -0.25  p_hi=0.6057  p_lo=0.3953  (n=1167)
+      r536  r536_ocp_decomposition_results.txt             L60    cross-check headline stat: cid_nr types obs=0.0506 (n=1167); r528 reported 0.0506 (n=1167)
+      r536  r536_ocp_decomposition_results.txt             L163   C identical onset, adjacent, redup-excl [HEADLINE] obs=0.0506  null=0.0780+-0.0079  z= -3.48  p_hi=1.0000  p_lo=0.0005  (n=1167)
+      r536  r536_ocp_decomposition_results.txt             L287   C identical onset, adjacent, redup-excl [HEADLINE] obs=0.0506  null=0.0780+-0.0079  z= -3.48  p_hi=1.0000  p_lo=0.0005  (n=1167)
+      r536  r536_ocp_decomposition_results.txt             L297   C identical onset, adjacent, redup-excl [HEADLINE] obs=0.0506  null=0.0544+-0.0040  z= -0.95  p_hi=0.8306  p_lo=0.1699  (n=1167)
+      r536  r536_ocp_decomposition_results.txt             L325   C identical onset, adjacent, redup-excl [HEADLINE] obs=0.0506  null=0.0780+-0.0079  z= -3.48  p_hi=1.0000  p_lo=0.0005  (n=1167)
+      r536  r536_ocp_decomposition_results.txt             L334   C identical onset, adjacent, redup-excl [HEADLINE] obs=0.0506  null=0.0544+-0.0040  z= -0.95  p_hi=0.8306  p_lo=0.1699  (n=1167)
+      r536  r536_ocp_decomposition_results.txt             L403   aggregate adjacent     : obs=0.0506 z=-3.48 p_lo=0.0005 (n=1167)
+
+------------------------------------------------------------------------------
+C11  Damage stats: r538 489 removed; r547 26.0% / 2.9-13.8-18.4%; r542 72.9% lines
+------------------------------------------------------------------------------
+  [removed-489]  hits=31  distinct values: {489}
+      r489  r489_robustness_audit_results.txt              L2     R489 -- ROBUSTNESS / SENSITIVITY AUDIT OF THE HEADLINE DESCRIPTIVE STATS
+      r489  r489_robustness_audit_results.txt              L27    sections. Seed=489, B=5000.
+      r489  r489_robustness_audit_results.txt              L55    aware cluster bootstrap. Seed=489, B=5000.
+      r489  r489_robustness_audit_results.txt              L78    Subsample C (mean over 400 draws of m inscriptions, seed=489):
+      r489  r489_robustness_audit_results.txt              L95    are not independent) -- the honest view. Seed=489, B=5000.
+      r489  r489_robustness_audit_results.txt              L157   Seed=489, B=2000 (heavy).
+      r489  r489_robustness_audit_results.txt              L199   over TABLETS (the document is the unit). Seed=489, B=2000.
+      r489  r489_robustness_audit_results.txt              L261   END OF R489 ROBUSTNESS AUDIT
+      r527  r527_arithmetic_error_typology_results.txt     L9     full; R489 CI [40.7, 80.8]%).  R527 characterises HOW the imperfect
+      r527  r527_arithmetic_error_typology_results.txt     L24    (a)  REPRODUCTION OF THE R459/R489 CLOSURE TEST
+      r527  r527_arithmetic_error_typology_results.txt     L27    testable undamaged sections : 26   (R459/R489: 26)
+      r527  r527_arithmetic_error_typology_results.txt     L28    closed (EXACT or |r|<=1)    : 16   (R459/R489: 16)
+      r527  r527_arithmetic_error_typology_results.txt     L29    closure rate                : 61.5%  (R459/R489: 61.5%)
+      r527  r527_arithmetic_error_typology_results.txt     L237   1. REPRODUCTION.  The R459/R489 headline reproduces exactly: 16/26
+      r528  r528_vowel_harmony_ocp_results.txt             L510   a      489    440.1  12.40  +3.95
+      r529  r529_leave_ht_out_stress_results.txt           L13    site); R489 resampled within the full corpus (unit=tablet, never site);
+      r529  r529_leave_ht_out_stress_results.txt           L24    CLAIM 1.  ADMIN ENTRY-TEMPLATE ORDER  PN < CLF < COM < NUM  (R478/R489)
+      r529  r529_leave_ht_out_stress_results.txt           L27    Full-corpus headline (R478 RAW, re-derived in R489): C=0.9919
+      r529  r529_leave_ht_out_stress_results.txt           L35    strict comparability with R478/R489: ['MI2', 'PA1', 'PYR1', 'PYR2', 'PYRWc4', 'SAMWa1', 'SAMWe4', 'THEfr.1', 'THEfr.2', 'THEfr.3', 'THEtab.4', 'THEtab.5'] ...)
+      r529  r529_leave_ht_out_stress_results.txt           L37    -- REPRODUCTION (gate A = established support gate, R478/R489 pop.) --
+      r529  r529_leave_ht_out_stress_results.txt           L115   CLAIM 2.  KU-RO ARITHMETIC CLOSURE  (R397/R459/R489: 61.5% = 16/26)
+      r529  r529_leave_ht_out_stress_results.txt           L119   R489 implementation, copied verbatim).  TESTABLE = undamaged + KU-RO
+      r529  r529_leave_ht_out_stress_results.txt           L279   reproduction: C = 77/77 = 1.0000   [AGREES with R462/R489: C=1.0, 77 pairs, 16 inscriptions]
+      r529  r529_leave_ht_out_stress_results.txt           L288   pan-Cretan layer; the small-N caveat from R489 (77 pairs) still applies.
+      r529  r529_leave_ht_out_stress_results.txt           L326   R489 and the non-HT side of this round under gate A) silently
+      r529  r529_leave_ht_out_stress_results.txt           L367   every support-gated admin population (R478/R482/R489); with them
+      r538  r538_orthographic_standardization_results.txt  L668   DAMAGE GUARD EFFECT: guards (ii)+(iii) removed 489 occurrences; 31 novel
+      r547  r547_damage_survivorship_audit_results.txt     L280   REPRODUCTION (gate A): 16/26 = 61.5% closed   [AGREES with r459/r489/r527: 16/26 = 61.5%]
+      r547  r547_damage_survivorship_audit_results.txt     L319   tablets 271, entries 915, C = 0.9919   [AGREES with r478/r489: 915 entries, C=0.9919]
+      r547  r547_damage_survivorship_audit_results.txt     L414   price of clean pipelines (r538's own narrower pool lost 489
+      r552  r552_survivorship_corrected_economy_results.txt L42    (1d) KU-RO closure (gate A): 16/26   [AGREES with r459/r489/r527/r547: 16/26]
+  [marked-1384]  hits=5  distinct values: {1384}
+      r534  r534_zakros_corrected_archive_results.txt      L120   content lines                             247       1384        512
+      r534  r534_zakros_corrected_archive_results.txt      L129   lines carrying a numeral      134/247=54%   943/1384=68%    205/512=40%
+      r545  r545_onomastic_bigram_geography_results.txt    L231   HT vs ZA      0.2017      0.0895*  0.1384      0.2928      0.0050*  0.0145
+      r547  r547_damage_survivorship_audit_results.txt     L86    damaged slots that are PARTIAL words/numerals (content+damage): 1384
+      r547  r547_damage_survivorship_audit_results.txt     L412   occurrences corpus-wide, 1384 (26.0%) carry a damage marker
+  [pct-26.0]  hits=3  distinct values: {26.0}
+      r432  r432_hapax_vs_recurring_phonotactics_results.txt L265   (P3) PNs more forbidden clusters -> forbidden-bigram frac: hapax 38.2% vs recur 26.0%; verdict GENUINE.
+      r547  r547_damage_survivorship_audit_results.txt     L412   occurrences corpus-wide, 1384 (26.0%) carry a damage marker
+      r547  r547_damage_survivorship_audit_results.txt     L486   every multi-token analysis; and 26.0% of content-token occurrences
+  [tier-pcts]  hits=26  distinct values: {13.8, 18.4, 2.9}  <<< MULTIPLE VALUES
+      r414  r414_dual_function_sign_sweep_results.txt      L524   Fraction of candidates that are dual-function:      22.9%
+      r414  r414_dual_function_sign_sweep_results.txt      L549   Calibrated dual-function signs: 43/188 (22.9% of candidates).
+      r431  r431_quantity_naturalness_test_results.txt     L120   8        12     2.9%      5.1%     11.1%
+      r431  r431_quantity_naturalness_test_results.txt     L145   VIR           34       1     2.9%      count
+      r451  r451_commodity_specific_metrology_results.txt  L168   VIR           34       1     2.9%      count
+      r456  r456_closing_formula_structure_results.txt     L244   medial sub-total KU-RO : 15 (42.9%)
+      r461  r461_onomastic_morphology_sites_results.txt    L195   [POOL-ALL] broad -E final : 190/879 edged types (21.6%); unigram-null exp 121.2 (p_class 13.8%), z=+6.73
+      r461  r461_onomastic_morphology_sites_results.txt    L196   [POOL-HAPAX] broad -E final : 160/740 edged types (21.6%); unigram-null exp 101.9 (p_class 13.8%), z=+6.20
+      r476  r476_document_genre_typology_results.txt       L67    LIBATION           238    13.8%   cult / libation inscription (Z-series / formula token)
+      r481  r481_lina_vs_linb_admin_format_results.txt     L131   NODULE (HT Wa, WHO)      N= 886  sole-token  99.2%  commodity   0.1%  PN/word   2.9%  numeral   0.8%
+      r488  r488_ch_to_lina_comparison_results.txt         L103   NODULE (HT Wa, WHO)    N= 886  sole-token  99.2%  commodity   0.1%  PN/word   2.9%  numeral   0.8%
+      r490  r490_decipherment_scorecard_results.txt        L206   LIBATION           238  (13.8%)  READ-eligible
+      r524  r524_site_sign_repertoires_results.txt         L60    Iouktas                  16        140     2.9%       27   MAJOR
+      r535  r535_chancery_hands_results.txt                L74    Q2                     4-8   31   35.5%  12.9%     50.0%      33.3%
+      r537  r537_opaque_function_clustering_results.txt    L388   + slot-class moves  : FUNCTION 1911 (52.9%)  OPAQUE 1129 (31.3%)
+      r538  r538_orthographic_standardization_results.txt  L370   token-level: 82.9% of the 257 occurrences in anchored families use the
+      r538  r538_orthographic_standardization_results.txt  L657   firewalled; 82.9% of occurrences use the family-majority spelling;
+      r542  r542_tablet_planning_density_results.txt       L54    damaged (U+1076B or em-dash)   : 1339  (72.9%)  -> EXCLUDED from density,
+      r547  r547_damage_survivorship_audit_results.txt     L385   50 docs  (2.9% of corpus)   [incl. 9 no-transliteration records and
+      r547  r547_damage_survivorship_audit_results.txt     L388   completed): 237 docs  (13.8%)
+      r547  r547_damage_survivorship_audit_results.txt     L399   not damage) and 317 (18.4% of corpus) are damage-band docs =
+      r547  r547_damage_survivorship_audit_results.txt     L483   SILENT EXCLUSIONS: 2.9% of records have nothing readable at all;
+      r547  r547_damage_survivorship_audit_results.txt     L484   13.8% retain no fully-clean token (GUTTED -- whatever survives is
+      r547  r547_damage_survivorship_audit_results.txt     L485   eroded/editor-completed); 18.4% are true non-sealing fragments below
+      r552  r552_survivorship_corrected_economy_results.txt L13    removal is large (~26% of content-token occurrences; 18.4% true
+      r553  r553_coverage_scorecard_v2_results.txt         L124   S2  + r537 slot moves (+280)        3610      570 (15.8%)      1911 (52.9%)      1129 (31.3%)
+
+------------------------------------------------------------------------------
+C12  Zipf/Heaps: r531 ML s=0.88 / Heaps beta~0.88 vs r463 regression b~-1.01 / beta 0.81-0.86
+------------------------------------------------------------------------------
+  [zm-s]  hits=4  distinct values: {0.88}
+      r531  r531_quantling_laws_results.txt                L312   * Zipf-Mandelbrot s: full 0.88; tablets 0.71; libation 0.47;
+      r531  r531_quantling_laws_results.txt                L322   - a flatter-than-language Zipf head (s=0.88 < ~1)
+      r531  r531_quantling_laws_results.txt                L353   gives s=0.88 [0.86,0.92] (document bootstrap), below the ~1.0 running-text
+      r540  r540_zipf_abbreviation_economy_results.txt     L296   onomasticon (Heaps beta~0.88, ZM s=0.88, hapax ~80%). The law of
+  [heaps-beta]  hits=7  distinct values: {0.81, 0.8101, 0.8577, 0.88}  <<< MULTIPLE VALUES
+      r463  r463_infotheoretic_typology_results.txt        L212   FULL stream:      beta = +0.8101  R^2 = 0.9979   (V=1240 types, N=5315 tokens)
+      r463  r463_infotheoretic_typology_results.txt        L213   SYLLABIC stream:  beta = +0.8577  R^2 = 0.9931   (V=975 types, N=2396 tokens)
+      r463  r463_infotheoretic_typology_results.txt        L268   Heaps beta(full)=+0.81. Approximately natural-language-like, with
+      r531  r531_quantling_laws_results.txt                L323   - an open, hapax-heavy vocabulary (Heaps beta~0.88, far above the 0.4-0.6 running-text band)
+      r531  r531_quantling_laws_results.txt                L336   constraints but already noted the high regression Heaps beta (~0.81-
+      r531  r531_quantling_laws_results.txt                L356   boundary fit). Heaps' exponent stays extreme (beta~0.88 full, 0.91
+      r540  r540_zipf_abbreviation_economy_results.txt     L296   onomasticon (Heaps beta~0.88, ZM s=0.88, hapax ~80%). The law of
+  [zipf-slope]  hits=2  distinct values: {-1.0, -1.0087}  <<< MULTIPLE VALUES
+      r463  r463_infotheoretic_typology_results.txt        L196   Zipf (hapax-trimmed >=2): b = -1.0087  R^2 = 0.9801  (n=319)
+      r463  r463_infotheoretic_typology_results.txt        L308   N), and the word-type Zipf (hapax-trimmed slope ~-1.0) / Heaps (beta~0.8)
+  [beta-band-cite]  hits=2
+      r444  r444_onomastic_fraction_estimate_results.txt   L90    is ~0.81 (95% CI 0.62-0.97).  At AUC 0.75 the
+      r531  r531_quantling_laws_results.txt                L336   constraints but already noted the high regression Heaps beta (~0.81-
+
+------------------------------------------------------------------------------
+C13  Reproduction statements (AGREES / vs published / re-derived)
+------------------------------------------------------------------------------
+  [agrees]  hits=16
+      r489  r489_robustness_audit_results.txt              L34    (published R459 STRUCTURAL/full headline ~61.5%; re-derivation AGREES)
+      r489  r489_robustness_audit_results.txt              L63    (published R462 headline C=1.0; re-derivation AGREES)
+      r489  r489_robustness_audit_results.txt              L165   (published R463 headline gap ~+0.60 bits, z~+37; re-derivation AGREES)
+      r489  r489_robustness_audit_results.txt              L204   >>> modularity Q = 0.2060  (R470 headline ~0.21; AGREES)
+      r529  r529_leave_ht_out_stress_results.txt           L44    reproduction vs published 915 entries / C=0.9919 : AGREES
+      r529  r529_leave_ht_out_stress_results.txt           L122   REPRODUCTION (gate A, full corpus): 16/26 = 61.5% closed  (25 tablets)   [AGREES with published 16/26 = 61.5%]
+      r529  r529_leave_ht_out_stress_results.txt           L279   reproduction: C = 77/77 = 1.0000   [AGREES with R462/R489: C=1.0, 77 pairs, 16 inscriptions]
+      r547  r547_damage_survivorship_audit_results.txt     L280   REPRODUCTION (gate A): 16/26 = 61.5% closed   [AGREES with r459/r489/r527: 16/26 = 61.5%]
+      r547  r547_damage_survivorship_audit_results.txt     L319   tablets 271, entries 915, C = 0.9919   [AGREES with r478/r489: 915 entries, C=0.9919]
+      r547  r547_damage_survivorship_audit_results.txt     L346   [TYPE level AGREES exactly with published 1252 = 81/897/274]
+      r547  r547_damage_survivorship_audit_results.txt     L347   lexical tokens 3610 -> 570/1631/1409  [TOKEN level AGREES with published 3610 = 570/1631/1409]
+      r552  r552_survivorship_corrected_economy_results.txt L36    slots=5875 damaged(union)=1936 (33.0%)   [AGREES with r547: 1188/29/56/211/237; 5875; 1936 (33.0%)]
+      r552  r552_survivorship_corrected_economy_results.txt L37    (1b) zero-content docs: 50   [AGREES with r547: 50];  true-fragment tier: 317   [AGREES with r547: 317]
+      r552  r552_survivorship_corrected_economy_results.txt L41    [AGREES with r533: 944 lines/194 dmg; PLAIN 872=17099.8; KURO 33=4081.4; POTO 2=548.5]
+      r552  r552_survivorship_corrected_economy_results.txt L42    (1d) KU-RO closure (gate A): 16/26   [AGREES with r459/r489/r527/r547: 16/26]
+      r552  r552_survivorship_corrected_economy_results.txt L43    (1e) damaged-block sections with computable residual (gate B): 4, residual>0 in 4   [AGREES with r547: 4, all positive]
+  [vs-published]  hits=1
+      r529  r529_leave_ht_out_stress_results.txt           L44    reproduction vs published 915 entries / C=0.9919 : AGREES
+
+------------------------------------------------------------------------------
+C14  ZA15b / non-HT closure record (r529 vs r534)
+------------------------------------------------------------------------------
+  [za15b]  hits=3
+      r529  r529_leave_ht_out_stress_results.txt           L139   ZA15b: KU-RO VIN 78; same-face items sum = 3 (KA-DI VIN 3) -> per-record MISMATCH.
+      r529  r529_leave_ht_out_stress_results.txt           L150   ZA15b, which does NOT close on the surviving text: 1/2).  With an
+      r534  r534_zakros_corrected_archive_results.txt      L365   and a line-initial KU-RO+numeral total on ZA15b -- the exact HT
+
+==============================================================================
+SECTION 2 -- AUTOMATED MISMATCH FLAGS  (patterns with >1 distinct value)
+==============================================================================
+  FLAG C01  [closed/26] values {16, 25} -> adjudicated in Section 4
+  FLAG C01  [61.5-percent] values {61.5, 61.5385} -> adjudicated in Section 4
+  FLAG C04  [C-equals] values {0.923, 0.9231, 0.9455, 0.9469, 0.947, 0.95, 0.9545, 0.9549, 0.955, 0.976, 0.9774, 0.98, 0.9872, 0.9878, 0.9899, 0.99, 0.990, 0.9919, 0.992, 0.9925, 0.993, 0.9936, 0.9937, 0.9949, 0.9988} -> adjudicated in Section 4
+  FLAG C04  [known-C-values] values {0.9469, 0.9545, 0.9549, 0.9764, 0.9774, 0.9872, 0.9878, 0.9897, 0.9919, 0.9925, 0.9936} -> adjudicated in Section 4
+  FLAG C08  [LI-per-site] values {0.254, 0.272, 0.375, 0.376, 0.434} -> adjudicated in Section 4
+  FLAG C09  [hands-101-102] values {101, 102} -> adjudicated in Section 4
+  FLAG C09  [gini] values {0.250, 0.454, 0.511, 0.534, 0.597, 0.60, 0.613} -> adjudicated in Section 4
+  FLAG C11  [tier-pcts] values {13.8, 18.4, 2.9} -> adjudicated in Section 4
+  FLAG C12  [heaps-beta] values {0.81, 0.8101, 0.8577, 0.88} -> adjudicated in Section 4
+  FLAG C12  [zipf-slope] values {-1.0, -1.0087} -> adjudicated in Section 4
+
+  NOTE: multiple distinct values are EXPECTED wherever rounds use
+  different units/gates (tokens vs docs vs tablets; full corpus vs HT).
+  Section 4 adjudicates which are definitional and which are drift.
+
+==============================================================================
+SECTION 3 -- CORPUS SPOT-VERIFICATION OF THE DISPUTED COUNTS
+==============================================================================
+Corpus file : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json
+Records     : 1721   (claimed everywhere: 1721)  -> MATCH
+Face-level record ids confirmed (e.g. HT9a/HT9b separate records): 102 ids match ^HT\d+[ab]$ (sample: HT10a, HT10b, HT110a, HT110b)
+
+(a) OPERATOR EXACT-TOKEN CENSUS (subscripts normalised; exact token match
+    over transliteratedWords; '\n'/dividers/damage marks are separate
+    tokens and never match):
+    operator       occ  docs     HT  non-HT   published
+    KU-RO           37    34     32       2   37 occ / 34 docs (r477); HT 35/32 (r529); r533 HT flag 33
+    PO-TO-KU-RO      2     2      2       0   2 / 2 (r477/r493/r529)
+    KI-RO           16    12     12       0   16 / 12 (r477/r493)
+    SA-RA2          20    20     20       0   20 / 20 (r477/r453/r506)
+    A-DU            10    10      7       3   10 / 10 (r477/r544)
+
+    KU-RO docs (all 34): HT100, HT102, HT104, HT109, HT110a, HT116b, HT117a, HT118, HT119, HT11a, HT11b, HT122a, HT122b, HT123+124a, HT123+124b, HT127b, HT13, HT130, HT25b, HT27a, HT39, HT40, HT46a, HT67, HT74, HT85a, HT88, HT89, HT94a, HT94b, HT9a, HT9b, PH(?)31a, ZA15b
+    KU-RO non-HT docs: PH(?)31a, ZA15b
+    SA-RA2 docs (all 20): HT100, HT101, HT102, HT105, HT114a, HT121, HT125a, HT130, HT18, HT28a, HT28b, HT30, HT32, HT33, HT34, HT90, HT93a, HT94a, HT97b, HT99a
+    A-DU docs by site prefix: HT133, HT85a, HT86a, HT88, HT92, HT95b, HT99a, KH11, KH23, TY3a
+
+    Docs carrying 'KU-RO' only INSIDE another token (near-miss forms,
+    PO-TO-KU-RO excluded from near-miss listing):
+       (none)
+    Docs with PO-TO-KU-RO but NO exact KU-RO token: HT131b
+    -> a substring-based KU-RO doc flag would count 32 + 1 = 33 HT docs;
+       this reconstructs r533's 'KU-RO docs=33' exactly (see register R05).
+
+    PHYSICAL-TABLET COLLAPSE of the HT doc lists (face ids a/b merged):
+       KU-RO        HT docs=32 -> physical tablets=27   (r534/r535: 27)
+       PO-TO-KU-RO  HT docs= 2 -> physical tablets= 2   (r534/r535: 2)
+       KI-RO        HT docs=12 -> physical tablets=11   (r534/r535: 11)
+       SA-RA2       HT docs=20 -> physical tablets=19   (r534/r535: 19)
+       A-DU         HT docs= 7 -> physical tablets= 7   (r534/r535: 7)
+
+(b) SA-RA2 DOCS WITH NO INTEGER TOKEN AT ALL (R464 isdecimal on raw
+    tokens; approximates r533's quantity-bearing gate):
+       HT97b
+    -> r533's flow-table 'SA-RA2 docs 19' vs flag '20' is explained if one
+       SA-RA2 doc contributes no valued line to its 189-doc population.
+
+(c) SCRIBE-LABEL CENSUS:
+    attributed records (scribe field non-empty) : 592   (r420/r494/r543: 592)
+    distinct RAW labels                          : 102   (r543: 102)
+    distinct after R381 typo merge (H Wc->KH Wc) : 101   (r420/r494: 101)
+    merge collision: KH Wc Scribe 54  <-  H Wc Scribe 54  +  KH Wc Scribe 54
+    labels that look multi-hand ('+','&',','): (none)
+
+(d) HT HAND-POOL SLICINGS:
+    distinct hands on ANY HT support             : 75   (r420/r494: 75)
+    HT Tablet-support FACE-records w/ attribution: 103
+    distinct hands on HT Tablet-support records  : 23   (r535: 23)
+    HT hands with 'plain' series id (no Wa/Wc)   : 22   (r494: 22)
+    tablet-pool hands with Wa/Wc series id       : HT Wa Scribe 10
+    attributed faces collapse to PHYSICAL tablets: 77
+      of which single-hand physical tablets      : 77   (r535 pool N: 77)
+      multi-hand physical tablets (excluded by a single-hand rule): 0  
+
+    R464/ZA-GATE NOTE: token census above is purely descriptive QA of
+    already-published counts; the only ZA doc involved is ZA15b (KU-RO),
+    which r529/r534's corrected gate classifies as a LEDGER tablet.
+
+==============================================================================
+SECTION 4 -- DISCREPANCY REGISTER  (authored adjudications)
+==============================================================================
+
+R01  [OK]  KU-RO closure 16/26 = 61.5%
+      r459, r489, r527, r529 and r547 all reproduce EXACTLY 16/26 = 61.5% under
+      the same gate (undamaged structural KU-RO sections; 26 sections from 25
+      tablets; r489 bootstrap n=25 tablets).  Same section definition
+      throughout.
+
+R02  [DEFINITIONAL]  The 16 'closed' include 5 near-miss sections (0<|r|<=1)
+      r459's full/half closure policy counts |residual|<=1 as closing; implicit
+      in r459's table, made fully explicit in r527 ('counted as closing in the
+      61.5%', n=5).  Consistent definition, now stated -- keep stating it.
+
+R03  [OK]  r547's new bound [61.5%, 80%]
+      Arithmetic checks: 6 of the 10 non-closing sections sit on damage-band
+      parents; attributing those to truncation gives 16/20 = 80.0% (upper),
+      16/26 = 61.5% (lower).  Internally coherent with the r527 typology (r527's
+      4/4 positive residuals on its subset).
+
+R04  [OK]  KU-RO census 37 occ / 34 docs (HT 35 occ / 32 docs + PH31a + ZA15b)
+      r477 (37/34, HT occ 35), r493 (34/37), r496 (whole-token 37), r529 (HT
+      35/32 + non-HT 2/2), r531 (n=37, docs=34), r535 (HT records=32), r544
+      (.../34) all agree. Corpus spot-verification below confirms 37 exact-token
+      occurrences on 34 face-records (32 HT + PH(?)31a + ZA15b).
+
+R05  [UNFLAGGED-DRIFT]  r533 'KU-RO docs=33' at HT vs 32 everywhere else
+      r533 line 58 flags 33 HT KU-RO docs; r529/r535 print 32, and the corpus
+      exact-token census (spot (a)) gives 32 HT face-records / 35 HT
+      occurrences.  No HT doc carries any damaged/ligatured near-miss KU-RO form
+      (spot: none), so the only way to reach 33 is substring matching: HT131b
+      carries PO-TO-KU-RO but no plain KU-RO and is exactly the one HT doc a
+      substring-based flag would add (32+1=33; HT122b, the other PO-TO-KU-RO
+      doc, has its own exact KU-RO).  r533's doc flag evidently matched KU-RO
+      inside PO-TO-KU-RO on HT131b -- which its own PO-TO-KU-RO flag counts
+      AGAIN (docs=2), double-counting the doc across rows. Cosmetic for r533's
+      conclusions: its mass flows ride on the LINE census (33 valued KU-RO lines
+      -- correct, independently re-cited by r552), not the doc flag.  But the
+      printed doc count is wrong and was never flagged.  Correction when citing
+      r533: HT KU-RO docs = 32, not 33.
+
+R06  [DEFINITIONAL]  r456 'Of 32 admin inscriptions carrying KU-RO ... 35 occurrences'
+      r456's population is 'admin inscriptions' under the pre-r534 support tags:
+      ZA15b was then classified a cult stone vessel and PH(?)31a fell outside
+      its admin gate, so 34-2=32 docs / 37-2=35 occ.  Not an error, but the
+      exclusion is not itemised in r456; superseded by the r477 corpus census
+      (37/34).
+
+R07  [DEFINITIONAL]  r534 operator table 'HT tok/doc = 35/27' (and 16/11, 20/19, 7/7, 2/2)
+      r534's '/doc' column counts PHYSICAL TABLETS (HT9a+HT9b = one tablet),
+      matching r535's 'tablets=' line exactly (27/11/19/7/2) and its own
+      'tablet-rate' denominators (27/154=17.5% etc.).  The column header says
+      'doc' where it means 'tablet' -- label sloppiness, but the round states
+      tablet-rates explicitly and r535 prints both units side by side (KU-RO
+      tablets=27, records=32).  Spot (a) verifies the collapse: 32 HT face-docs
+      -> 27 physical tablets (and 12->11 KI-RO, 20->19 SA-RA2, 7->7 A-DU, 2->2
+      PO-TO-KU-RO).
+
+R08  [DEFINITIONAL]  r542 'KU-RO instances 27 on 25 docs'
+      Population is the 450-record physical-line subcorpus with aligned
+      undamaged lines (stated in r542); a doc subset of the 34, not a rival
+      census.
+
+R09  [OK]  SA-RA2 = 20 docs / 20 occ (all HT)
+      r453, r477, r496 (whole-token 20), r506, r531, r533 (doc flag), r535
+      (records=20), r536 agree; corpus spot-verification confirms 20/20.  Three
+      deviating numbers are all unit changes: (i) r533's flow-table '19' =
+      quantity-bearing-doc population (caveat stated at r533 lines 58-60; spot
+      (b) confirms HT97b is the single SA-RA2 doc with no integer token at all,
+      the doc that drops out); (ii) r534/r535's '19' = physical tablets (HT28a/b
+      is one tablet; spot-verified); (iii) r496/r528's '21' = within-word
+      SIGN-BIGRAM tokens (the SA+RA2 sign pair, incl. one token inside a longer
+      word), a different unit which r496 itself separates from its whole-token
+      count of 20.
+
+R10  [OK]  KI-RO = 12 docs / 16 occ
+      r446 (16x), r453 (16), r477 (12/16), r481, r488, r493 (12/16), r533 (12),
+      r535 (records=12, tablets=11), r534 (16/11 tok/tablet), r544 (12) --
+      unanimous; tablets-vs-records definitional as in R07.  Corpus confirms 12
+      docs / 16 occ.
+
+R11  [OK]  PO-TO-KU-RO = 2 docs / 2 occ
+      r459 (HT122b, HT131b), r477, r493, r496, r529, r531, r533, r534, r535
+      (tablets=2) unanimous; r535's 'docs=1' in the hand-pool table is the
+      attributed-pool subset (stated [SMALL-N]).  Corpus confirms 2/2.
+
+R12  [OK]  A-DU = 10 docs / 10 occ at 3 sites (HT 7, KH 2, TY 1)
+      r446, r477, r481, r488, r493, r506 (site split), r531, r533 (HT flag=7),
+      r534 (HT 7/7 + KH 2/2), r535 (HT 7), r536, r544 dossier ('10 occurrences
+      on 10 documents at 3 sites HT 7, KH 2, TY 1') -- exact agreement.  Corpus
+      confirms.
+
+R13  [UNFLAGGED-DRIFT]  r544 genre rows do not sum to their denominators
+      r544 section 5 prints 'KU-RO docs NAMED_ALLOC 16/34, LEDGER 9/34, MIXED
+      5/34, MUSTER 3/34' = 33/34, and 'SA-RA2 docs ... ' = 19/20: one KU-RO doc
+      and one SA-RA2 doc are missing from the printed distribution (A-DU 10/10
+      and KI-RO 12/12 do sum).  Most plausibly a top-4-genres print cap (KI-RO
+      has only 2 classes; the missing docs are likely
+      TOTAL_ONLY/UNCLASSIFIABLE).  The denominators 34 and 20 are right; only
+      the printed breakdown is incomplete, and nothing downstream cites the
+      missing cell.  Minor, previously unnoticed.
+
+R14  [OK]  Entry-template C = 0.992 headline
+      r478 RAW C=0.9919 (915 entries, 1106/1115 pairs) and HOISTED C=0.9925
+      (1188/1197); r489 re-derives RAW C=0.9919 with identical pair counts; r529
+      and r547 reproduce 915 entries / C=0.9919 EXACTLY and say so.  All
+      reproductions use the same RAW estimator and gate; '0.992' rounds both
+      variants.
+
+R15  [SUPERSEDED-FLAGGED]  Per-site / per-gate C values (non-HT 0.9878/0.9774; ZA 0.9469 vs 0.9549; KH 0.9878)
+      r529: non-HT gate A C=0.9878 (329 pairs), gate B 0.9774 (442 pairs), ZA
+      face-gate C=0.9469 (printed 0.947).  r534 recomputes ZA on 19 physical
+      tablets: C=0.9549, and prints the calibration against r529's own
+      implementation in the same breath -- a stated, reconciled supersession.
+      r543 reproduces r534's ZA 0.9549 and KH 0.9878 exactly.  The just-landed
+      r548 adds its own per-site C gate (HT 0.9949, KH 0.9937, ZA 0.9469, PH
+      0.9231) -- its ZA row carries the identical pair counts (107/6) as r529's
+      implementation, and it prints its calibration against r543's PH 0.9455
+      explicitly.  No silent drift in the family, but it now spans FIVE per-site
+      C estimators: cite Ns with the value.
+
+R16  [OK]  The 0.9878 coincidence
+      CITATION HAZARD, not an error: C=0.9878 is simultaneously (i) r529's
+      non-HT gate-A C (329 pairs), (ii) r547's full-corpus gate-B published-rule
+      C (1006 entries), and (iii) r534/r543's KH C (164 pairs).  Three different
+      populations happen to share four decimals.  Future rounds should cite the
+      population with the number.
+
+R17  [OK]  Coverage scorecard 1252 = 81/897/274; 3610 = 570/1631/1409
+      r490 (sums verified: 81+897+274=1252; 570+1631+1409=3610), r537 (prints
+      R490 reference values, matches exactly), r547 V0 (reproduces both levels
+      exactly and says AGREES).  r537's update arithmetic verified: +21 types ->
+      918/1252=73.3% FUNC, 253/1252=20.2% OPAQUE; +280 tokens ->
+      1911/3610=52.9%, 1129/3610=31.3%. The just-landed r553 (scorecard v2)
+      re-runs the v1 pipeline and prints PASS on both levels and reproduces
+      r537's S2 row (73.3/20.2; 31.3%) exactly.  Four-round exact agreement.
+
+R18  [DEFINITIONAL]  r490's 'OPAQUE 1409 26.5%' line
+      26.5% is 1409/5315 (all content tokens incl. numerals, table (b) with its
+      own stated denominator), not 1409/3610=39.0% (table (a)).  Both printed
+      with explicit denominators; no error.
+
+R19  [DEFINITIONAL]  Denominator family: 1721 / 1442 / 1110+611 / 944 / 1034 / 450 / 72.9%
+      All definitionally distinct and each stated in situ: 1721 corpus records
+      (universal, spot-verified); 1442 admin docs harvested (r526 = r533,
+      identical); 1110 HT + 611 non-HT = 1721 by ID prefix (r529; matches
+      r420/r458's HT=1110); 944 HT quantity-bearing lines, full fraction policy
+      (r533); 1034 undamaged ENTRY-context quantity groups of 1431 (r539,
+      corpus-wide incl. ZA gate B; its POPULATION NOTE explicitly flags the
+      SA-RA2-exclusion divergence from r526 -- a stated supersession); 450
+      tablet-class records with physical-line data and 1339/1837 = 72.9% damaged
+      lines (r542, line-level).  No collisions.
+
+R20  [OK]  Fraction values: J=1/2 pinned; 1/8 firm; 1/4 + 3/20 weak/N=1
+      Phrasing and epistemic grading consistent across
+      r419/r451/r459/r468/r499/r507/r521/r527/r533/r539/r541: J=1/2 sole
+      arithmetic anchor; U+10744=1/8 firm via the priced ligatures; U+10743=1/4
+      and U+10749=3/20 weak (additivity-dependent), flagged wherever used.
+
+R21  [SUPERSEDED-FLAGGED]  Fraction inventory: r541's 18 signs / 414 tokens / 481 components vs r521's 418-token basis
+      r541 states the reconciliation (414 pure + 4 mixed = r521's 418) -- and
+      this audit independently re-verified it from r521's own printed tables:
+      singles sum to 357 tokens, multi-sign attestations to 61, total 418 (r521
+      never printed the total itself); distinct signs = 17 singles + U+1074C
+      (combo-only) = 18.  r541's singles J=122/E=57 match r521 exactly.  Clean.
+
+R22  [DEFINITIONAL]  Logography index: 0.449 corpus vs per-site 0.376/0.375 HT, 0.272 ZA, 0.254 r530-ZA
+      0.449 [0.419,0.478] = r530's corpus-wide primary rule; 0.434 = r530 TABLET
+      support group; 0.376 = r534's HT_TAB tablets-only gate; 0.375 [0.32,0.44]
+      = r543's tablet-series/admin gate (same quantity, marginally different
+      token gate; delta 0.001 is immaterial); ZA corrected-gate 0.272 agrees
+      EXACTLY between r534 and r543; r530's ZA 0.254 is the pre-correction
+      all-supports value, and r534 explicitly supplies 'a corrected LIB_VESSEL
+      index for R530'.  All gates stated; no contradiction.
+
+R23  [DEFINITIONAL]  Hands: r494/r420 '101' vs r543 '102 scribe labels'
+      r494 prints BOTH numbers with the rule: 101 distinct hands AFTER the R381
+      typo merge ('H Wc 54' -> 'KH Wc 54'), 102 raw strings.  r543 counts raw
+      labels (102 on 592 records) and says 'labels', which is literally correct,
+      but it does not repeat the typo-merge note, so one of its 102 'labels' is
+      a known catalogue typo.  Corpus spot-verification below confirms 592
+      attributed records, 102 raw labels, 101 after the documented merge.
+      Recommend: cite '101 hands (102 raw labels)' going forward.
+      ~100-hands-floor and Gini 0.60 headlines unaffected.
+
+R24  [DEFINITIONAL]  r535's 23 hands / 77 attributed HT tablets vs r494's 75 HT hands / 22 plain-series hands
+      Different slicings of the same attribution field, spot-verified in (d): 75
+      = all HT hands on any support (r420=r494, identical); 22 = hands whose
+      ID-series token is 'plain' (r494's series census); 23 = distinct hands
+      attested on HT Tablet-support records (the +1 is HT Wa Scribe 10, the
+      nodule master, who also signed tablet faces).  r535's N=77 = attributed HT
+      tablet FACES collapsed to single-hand PHYSICAL tablets (spot (d)
+      reconstructs the count from the corpus). Each round states its own pool;
+      no contradiction.
+
+R25  [OK]  Gini 0.60 corpus-wide
+      r494 GINI=0.597 ('0.60' in prose) with HT site-level 0.613 -- identical to
+      r420's HT 0.613 and corpus 'Gini 0.60'.  r535's 0.511 is the 23-hand
+      tablet pool, a different population, stated.
+
+R26  [OK]  OCP 0.0506 / n=1167
+      r536 reproduces r528's headline EXACTLY and prints the cross-check ('r528
+      reported 0.0506 (n=1167)').  Null means differ only in MC jitter (0.0780
+      vs 0.0781, B stated).  Model audit reproduction.
+
+R27  [OK]  Damage stats: r538's 489; r547's 26.0% and 2.9/13.8/18.4%; r542's 72.9%
+      r547 tier arithmetic verified: 50/1721=2.9%, 237/1721=13.8%,
+      317/1721=18.4%; 1384/5315=26.0% (and 5315 cross-matches BOTH r490's
+      content-token denominator and r463's full-stream N -- a three-round
+      convergence).  r538's 489 removed occurrences is internal to its
+      spelling-family guard (no cross-round rival).  r542's 72.9% is line-level
+      on its 450-record subpopulation (1339/1837) -- definitionally distinct
+      from r547's token-level 26.0%, both stated.  r552 re-verifies r547's
+      banded slot counts item by item (all AGREE).
+
+R28  [SUPERSEDED-FLAGGED]  Zipf/Heaps: r531 (ML s=0.88; Heaps beta~0.88) vs r463 (b~-1.01; beta 0.81-0.86)
+      r531 states the method change in its header (R463 regression vs r531
+      maximum likelihood + cluster bootstrap) AND carries an explicit AGREEMENT
+      paragraph citing R463's regression beta '~0.81-0.86' -- which matches
+      r463's printed 0.8101 (full) / 0.8577 (syllabic) exactly.  r463's '-1.01'
+      is its hapax-trimmed slope (-1.0087), stated as such.  Numbers match where
+      they should; differences are explained where they exist.
+
+R29  [OK]  ZA15b closure record (r529 vs r534)
+      Both committed files agree ZA15b does NOT close (r529: MISMATCH, KU-RO=78
+      vs items=3, non-HT closure 1/2 carried by PH(?)31a; r534: residual 75,
+      'agreeing with R529').  No 'ZA15b closes EXACT' claim survives anywhere in
+      the committed r4xx/r5xx results; the earlier slip was corrected before/at
+      commit.  Verified clean.
+
+R30  [OK]  Corpus total 1721
+      Universal across every round that prints a corpus banner; no file states a
+      different total; spot-verified len(corpus)=1721.
+
+R31  [OK]  Post-r547 wave (r548-r553) landed during this audit
+      Every cross-check the new wave prints AGREES with the audited ledger: r552
+      vs r547 (damage bands 1188/29/56/211/237; 5875 slots; 1936=33.0%; 50
+      zero-content docs; 317 fragments) and vs r533 (944 lines/194 damaged;
+      PLAIN 872=17099.8; KURO 33 lines=4081.4; POTO 2=548.5 -- NB these cite
+      r533's correct LINE census, not the R05 doc-flag) and vs
+      r459/r489/r527/r547 (16/26); r553 vs r490/r537 (scorecard PASS at both
+      levels); r548 prints its calibration vs r543/r529 (see R15).  r549/r551
+      introduce no rival numbers (r551 cites SA-RA2 docs=20, consistent).  The
+      reproduction discipline is holding.
+
+==============================================================================
+SECTION 5 -- REGISTER SUMMARY
+==============================================================================
+
+  severity            count   items
+  OK                     17   R01, R03, R04, R09, R10, R11, R12, R14, R16, R17, R20, R25, R26, R27, R29, R30, R31
+  DEFINITIONAL            9   R02, R06, R07, R08, R18, R19, R22, R23, R24
+  SUPERSEDED-FLAGGED      3   R15, R21, R28
+  UNFLAGGED-DRIFT         2   R05, R13
+  ERROR                   0   -
+
+  WORST FINDS (UNFLAGGED-DRIFT):
+   * R05 -- r533 'KU-RO docs=33' at HT vs 32 everywhere else
+   * R13 -- r544 genre rows do not sum to their denominators
+
+  ALL-CLEAR DOMAINS: KU-RO closure rate & section definition; entry-
+  template C reproductions; coverage scorecard (4 rounds, exact); OCP
+  reproduction (exact); fraction values & inventory reconciliation
+  (independently re-verified); Zipf/Heaps (method change stated);
+  damage-stat arithmetic; corpus denominator family; ZA15b record;
+  operator censuses (corpus-verified to the document list).
+
+  HEADLINE: across 143 scanned files and 12+ claim families the ledger
+  is in good order -- the audit finds NO load-bearing ERROR.  Two small
+  UNFLAGGED-DRIFT items to carry forward: r533's HT KU-RO doc flag (33,
+  should be 32; reconstructed as a PO-TO-KU-RO substring slip on HT131b)
+  and r544's non-summing genre rows.  Plus one standing citation hazard:
+  populations that coincidentally share a numeral (0.9878 three ways;
+  0.375 vs 0.376) -- always cite the population with the number.
+
+==============================================================================
+APPENDIX -- CROSS-ROUND CITATION SWEEP (lines citing another round with
+a number attached; raw material for future audits; capped per file)
+==============================================================================
+
+  cited round r464  (51 citing lines; showing up to 10)
+      r467  r467_roundel_what_grammar_results.txt          R467 — THE ROUNDEL WHAT-GRAMMAR  (mirror of R464 nodule WHO-grammar)
+      r474  r474_vir_workforce_structure_results.txt       R464 trap CAUGHT in the data: HT122b reads VIR+[?] then '*306-KI-TA2' (a
+      r474  r474_vir_workforce_structure_results.txt       person-units (R464-guarded; this REPRODUCES R442's VIR figure of 1538
+      r476  r476_document_genre_typology_results.txt       WHO (SEAL_WHO) vs WHAT (SEAL_WHAT) by site (corroborates R464/R467):
+      r476  r476_document_genre_typology_results.txt       SEAL_OTHER (5) is reserved for sealings on supports the R464/R467
+      r476  r476_document_genre_typology_results.txt       nodule's function is read off the support, not the token -- R464/R467),
+      r479  r479_livestock_gender_subsystem_results.txt    1.  CRITICAL GUARD (R464 pitfall) -- SYLLABIC vs LOGOGRAPHIC use of *21/*22
+      r479  r479_livestock_gender_subsystem_results.txt    census (the R464 trap). The largest single figure (*22F 100) and several big
+      r480  r480_textile_subsystem_results.txt             ARTEFACT GUARD (R464): '*164' the SIGN is distinguished from a '*NNN' numeral
+      r481  r481_lina_vs_linb_admin_format_results.txt     LinA  [COMPUTED]  (account supports; R464-guarded; reproduces R478):
+
+  cited round r433  (29 citing lines; showing up to 10)
+      r435  r435_new_pn_candidates_deepdive_results.txt    R435 -- DEEP-DIVE: 5 NEW PROSOPOGRAPHICAL PN CANDIDATES FROM R433
+      r435  r435_new_pn_candidates_deepdive_results.txt    R433 dossier membership : L3 (giant component; not a per-dossier shared-PN in L1/L2)
+      r435  r435_new_pn_candidates_deepdive_results.txt    R433 dossier membership : L1 (shared PN JE-DI x2)
+      r442  r442_vir_classifier_paradigm_results.txt       4.  PERSONNEL DOSSIER  (R433 L3 link -- HT Scribe 9 / dedicated office?)
+      r442  r442_vir_classifier_paradigm_results.txt       R433 found dossier L3 = personnel/livestock (VIR/*301/*21F), HT Scribe 9.
+      r442  r442_vir_classifier_paradigm_results.txt       VIR set, so the R433 'L3 personnel/livestock' grouping bundles two
+      r445  r445_grain_accounting_subsystem_results.txt    R433 (Casa grain/fig dossier).  TIER: GRA=grain & KU-RO=total are TIER-1;
+      r447  r447_vir313_grade_series_results.txt           * HT94a (HT Scribe 9, the R433 personnel desk): VIR+[?](62), *86(20),
+      r448  r448_olive_oil_subsystem_results.txt           the R433 Villa-Magazine oil/grain dossier (L1): oil is co-stored and
+      r452  r452_opaque_target_deepdive_results.txt        Corpus: 1721 inscriptions.  HT-tablet dossiers (R433 LPA): 5 sub-dossiers loaded.
+
+  cited round r478  (26 citing lines; showing up to 10)
+      r476  r476_document_genre_typology_results.txt       TEMPLATE (concurrent R478) and the function-word LEXICON (R477) are NOT
+      r477  r477_chancery_function_words_results.txt       entry-TEMPLATE (R478) and document-GENRE classification (R476) are OUT of
+      r481  r481_lina_vs_linb_admin_format_results.txt     LinA  [COMPUTED]  (account supports; R464-guarded; reproduces R478):
+      r483  r483_tier3_opaque_reattack_results.txt         with the assembled-system context (R464/R476/R477/R478)
+      r483  r483_tier3_opaque_reattack_results.txt         PN<CLF<COM<NUM (R478), the chancery closed-class OPERATORS (R477), and both
+      r483  r483_tier3_opaque_reattack_results.txt         2 documents; (ii) R478's tok_type mis-tags PA3-NI-NA as a commodity because
+      r484  r484_wine_fig_subsystem_results.txt            5.  FUNCTION  (chancery operators R477 + entry template R478; header vs body)
+      r485  r485_predictive_validation_results.txt         Out-of-sample test of the descriptive model (R478 entry template, R476 genre
+      r485  r485_predictive_validation_results.txt         NOTE: the R476/R478 genre label is a DETERMINISTIC function of a
+      r488  r488_ch_to_lina_comparison_results.txt         LinA entry template  [COMPUTED]  (account supports; R464-guarded; R478):
+
+  cited round r421  (21 citing lines; showing up to 10)
+      r432  r432_hapax_vs_recurring_phonotactics_results.txt Sources: R345, R418, R338/R348, R364, R416, R317/R421.  Stdlib only.
+      r434  r434_rescreen_substrate_matches_results.txt    Sources: R432, R418, R345, R317/R421, R416.  Claims round-cited inline.
+      r435  r435_new_pn_candidates_deepdive_results.txt    5.  EXTERNAL COMPARATOR  (R317 discipline + R421/R424 lesson)
+      r441  r441_logogram_abbreviation_test_results.txt    DISCIPLINE (R421/R424): a candidate must beat the NULL.  NULL = empirical
+      r444  r444_onomastic_fraction_estimate_results.txt   Sources: R432, R434, R418, R345, R416, R317/R421.  Stdlib only.
+      r452  r452_opaque_target_deepdive_results.txt        are held to the R421/R424 skeleton-match-null discipline (=> NULL here).
+      r452  r452_opaque_target_deepdive_results.txt        5. EXTERNAL PARALLEL (R421/R424 discipline)
+      r452  r452_opaque_target_deepdive_results.txt        NULL -- no LinB/Pre-Greek parallel beats a skeleton-match null (2-3 signs; accidental matches abundant; R421/R424)
+      r452  r452_opaque_target_deepdive_results.txt        5. EXTERNAL PARALLEL (R421/R424 discipline)
+      r508  r508_linb_transfer_reading_tests_results.txt   PRIOR: NULL (R421 found the transfer frontier real but EXHAUSTED -- 0 new
+
+  cited round r459  (20 citing lines; showing up to 10)
+      r468  r468_fraction_value_reconstruction_results.txt runner-up.  KU-RO closure is imperfect (R459 ~61.5%), so we do NOT force
+      r472  r472_tablet_recto_verso_structure_results.txt  the R459/R397 single-face table case, not a new recto-verso phenomenon.
+      r481  r481_lina_vs_linb_admin_format_results.txt     LinA operator MAP (R477/R459, descriptive):
+      r481  r481_lina_vs_linb_admin_format_results.txt     Arithmetic (R459): KU-RO closes against sum(entries) on ~61.5% of undamaged
+      r488  r488_ch_to_lina_comparison_results.txt         R459/R481].
+      r489  r489_robustness_audit_results.txt              TARGET 1.  KU-RO CLOSURE RATE  (R397/R459 ~61.5%) -- bootstrap over tablets
+      r489  r489_robustness_audit_results.txt              (published R459 STRUCTURAL/full headline ~61.5%; re-derivation AGREES)
+      r493  r493_structural_absences_results.txt           ('owed'), realised as its own sub-account/ledger line (R459/R469), and has NO
+      r493  r493_structural_absences_results.txt           totals; an arithmetic balancing apparatus (R459/R477).
+      r519  r519_operator_etymology_tests_results.txt      header) are READ FUNCTIONALLY and SECURELY (R397/R459/R469/R477/R506) but
+
+  cited round r529  (20 citing lines; showing up to 10)
+      r534  r534_zakros_corrected_archive_results.txt      conventional ledger reading used by R482/R529.)
+      r534  r534_zakros_corrected_archive_results.txt      [Calibration vs R529, its own implementation: ZA C=0.9469 (24 face-
+      r534  r534_zakros_corrected_archive_results.txt      R482/R529 convention); the logography layer keeps NI/KU AMBIG
+      r535  r535_chancery_hands_results.txt                operator inventory, R529/R533 the HT-house-system result --
+      r538  r538_orthographic_standardization_results.txt  ZAKROS GATE (r529): 44/44 ZA tablet-series records (^ZA<digit>) carry a
+      r541  r541_fraction_geography_results.txt            beyond sampling).  R529/R533: the OPERATOR CHANCERY (KU-RO/KI-RO/
+      r542  r542_tablet_planning_density_results.txt       OR Zakros ID-series gate ^ZA<number>[ab]?$ (r529/r534 support mistag).
+      r543  r543_minor_site_regimes_results.txt            'Label' (PH10/PH25, already known from r529), 7 W-series instruments
+      r543  r543_minor_site_regimes_results.txt            2c. ENTRY TEMPLATE  PN<CLF<COM<NUM  (r478/r529 pair method, this
+      r543  r543_minor_site_regimes_results.txt            (Calibration: r529 per-site gate-B table -- HT 0.9936, KH 0.9937,
+
+  cited round r467  (19 citing lines; showing up to 10)
+      r473  r473_object_class_signs_results.txt            6.  RELATION TO R440 (count-units) AND R467 (roundel WHAT)
+      r476  r476_document_genre_typology_results.txt       WHO (SEAL_WHO) vs WHAT (SEAL_WHAT) by site (corroborates R464/R467):
+      r476  r476_document_genre_typology_results.txt       SEAL_OTHER (5) is reserved for sealings on supports the R464/R467
+      r476  r476_document_genre_typology_results.txt       nodule's function is read off the support, not the token -- R464/R467),
+      r481  r481_lina_vs_linb_admin_format_results.txt     LinA  [COMPUTED]  (reproduces R450/R464/R467):
+      r481  r481_lina_vs_linb_admin_format_results.txt     commodity RECEIPT. [R450/R467]
+      r482  r482_per_site_archive_profiles_results.txt     site-specific institutions (corroborates R450/R464/R467).
+      r482  r482_per_site_archive_profiles_results.txt     legitimate -- support IS the primary functional cue (R464/R467) --
+      r483  r483_tier3_opaque_reattack_results.txt         characterized SEALING subsystems (R464/R467). CEILING (R350/R441):
+      r488  r488_ch_to_lina_comparison_results.txt         LinA sealing instruments  [COMPUTED]  (reproduces R450/R464/R467):
+
+  cited round r440  (18 citing lines; showing up to 10)
+      r442  r442_vir_classifier_paradigm_results.txt       5.  THE VIR + *NNN COUNT-UNIT CONNECTION  (R440/R407 -- determinative?)
+      r446  r446_lexical_core_enumeration_results.txt      R440).  The genuine candidate LEXICAL CORE is the MULTI-SIGN (>=2 signs)
+      r453  r453_sign324_dira_results.txt                  Corpus: 1721 inscriptions (lineara.xyz).  Numeral guard per R440 (U+1076B
+      r453  r453_sign324_dira_results.txt                  Sources: R446, R440, R337, R380, R388, R416.
+      r465  r465_logogram_ligature_grammar_results.txt     R440 (*NNN count-units) and R428 (ligature-grammar sketch).
+      r473  r473_object_class_signs_results.txt            COUNT-UNITS (R440 all)     358    18     27%    66%    25%       1%     30%
+      r473  r473_object_class_signs_results.txt            CAVEAT on the count-unit row: the R440 aggregate is DISTORTED by *301, the
+      r473  r473_object_class_signs_results.txt            R440 count-units: ['*118', '*131B', '*188', '*21F', '*22F', '*23M', '*301', '*304', '*305', '*306', '*307', '*308', '*309', '*310', '*311', '*312', '*316', '*317', '*33
+      r473  r473_object_class_signs_results.txt            6.  RELATION TO R440 (count-units) AND R467 (roundel WHAT)
+      r487  r487_sign301_profile_results.txt               (b) COUNT-UNIT / quantity-slot classifier (sign+numeral; R440)  (n=10)
+
+  cited round r451  (17 citing lines; showing up to 10)
+      r457  r457_cyp_aromatic_subsystem_results.txt        R450 (CYP exclusively tablet-borne at Khania), R451 (CYP the most
+      r457  r457_cyp_aromatic_subsystem_results.txt        CYP entries with a fraction : 38/63 = 60%   (R451: 63%; cf. OLE 31%, GRA 17%)
+      r459  r459_total_hierarchy_arithmetic_results.txt    FRACTION PARSING (R419/R451: only J=1/2 is arithmetically PINNED):
+      r468  r468_fraction_value_reconstruction_results.txt J=1/2 is the only fixed anchor (R419/R451).  We grid-search rational
+      r468  r468_fraction_value_reconstruction_results.txt U+10746      ANCHOR        fixed a priori (R419/R451)  [matches editor]
+      r475  r475_numeral_scale_economy_results.txt         ORDER-OF-MAGNITUDE / RELATIVE only (R451/R468: only relative values are
+      r481  r481_lina_vs_linb_admin_format_results.txt     [R451; only J=1/2 is arithmetically pinned -- R419/R468 -- so this is a
+      r488  r488_ch_to_lina_comparison_results.txt         [R451/R481].
+      r493  r493_structural_absences_results.txt           system, grain-first ordered (R449/R451).
+      r499  r499_commodity_fractionality_results.txt       Prediction (R431/R451): bulk MEASURABLES (grain/oil/wine/olives/figs/
+
+  cited round r477  (17 citing lines; showing up to 10)
+      r476  r476_document_genre_typology_results.txt       TEMPLATE (concurrent R478) and the function-word LEXICON (R477) are NOT
+      r481  r481_lina_vs_linb_admin_format_results.txt     LinA operator MAP (R477/R459, descriptive):
+      r483  r483_tier3_opaque_reattack_results.txt         with the assembled-system context (R464/R476/R477/R478)
+      r483  r483_tier3_opaque_reattack_results.txt         PN<CLF<COM<NUM (R478), the chancery closed-class OPERATORS (R477), and both
+      r484  r484_wine_fig_subsystem_results.txt            5.  FUNCTION  (chancery operators R477 + entry template R478; header vs body)
+      r488  r488_ch_to_lina_comparison_results.txt         that VERIFY arithmetically (KU-RO closes sum(entries) ~62%) [R478/R477/
+      r490  r490_decipherment_scorecard_results.txt        chancery operators(R477): READ total-words 3, FUNCTION operators 2 (SA-RA2/A-DU present)
+      r493  r493_structural_absences_results.txt           totals; an arithmetic balancing apparatus (R459/R477).
+      r519  r519_operator_etymology_tests_results.txt      header) are READ FUNCTIONALLY and SECURELY (R397/R459/R469/R477/R506) but
+      r531  r531_quantling_laws_results.txt                R477 operators KU-RO, KI-RO, PO-TO-KU-RO, SA-RA2, A-DU removed;
+
+  cited round r465  (17 citing lines; showing up to 10)
+      r480  r480_textile_subsystem_results.txt             (HT38).  This is EXACTLY R465's finding (TELA ligN=2, bareN=0, verdict
+      r480  r480_textile_subsystem_results.txt             abbreviation per the R465 family-(ii) reading); TELA+*312 fuses a star-
+      r480  r480_textile_subsystem_results.txt             sign.  Both are family-(i/ii) adjuncts in the R465 grammar, but at N=1
+      r480  r480_textile_subsystem_results.txt             bareN=0 -- exactly R465's ligN=2 finding -- so there is NO TELA ledger and
+      r484  r484_wine_fig_subsystem_results.txt            R465 reported for VIN: ligN=10, bareN=53, 5 distinct adjuncts
+      r484  r484_wine_fig_subsystem_results.txt            VIN+SA(1), VIN+TE(1), VIN+KA(1)  [* R465's VIN+TE(2) vs here(1):
+      r511  r511_logogram_adjunct_meaning_tests_results.txt PARSING (R465/R464): '+' = ligature, '-' = syllabic; only COMMODITY-base-headed
+      r511  r511_logogram_adjunct_meaning_tests_results.txt * R464/R465 guards applied: '+' ligature vs '-' syllabic kept distinct;
+      r511  r511_logogram_adjunct_meaning_tests_results.txt no general cross-commodity quality scale exists (R441/R465 ceilings hold);
+      r513  r513_vir_adjunct_meaning_tests_results.txt     R464 numeral guard + R465 unread-slot caveat in force; affiliation firewall.
+
+  cited round r407  (16 citing lines; showing up to 10)
+      r410  r410_critical_meta_audit_results.txt           r377 (suffix calibration), r387 (*301), r407 (*306), r276 (16-event chain),
+      r415  r415_bayesian_resynthesis_results.txt          E6 R387/R390/R407  Dual-function sign class (*301/*307/*306)
+      r415  r415_bayesian_resynthesis_results.txt          * E6 (R387/R390/R407) is already ONE finding split over 3 rounds;
+      r428  r428_ligature_compound_logogram_catalogue_results.txt to the register-spanning count-unit role of *301/*306/*307 (R407/R414).
+      r435  r435_new_pn_candidates_deepdive_results.txt    *NNN sign.  R407 established *306 as the THIRD dual-function ADMIN-DOMINANT
+      r435  r435_new_pn_candidates_deepdive_results.txt    contains a logogram-class sign ['*310'] (R407 / R435-probe count-unit),
+      r439  r439_sign_301_homophony_test_results.txt       8.  IMPACT ON R387 / R407 / R412
+      r440  r440_count_unit_class_consolidation_results.txt Known-member confirmation (R387/R390/R407/R435):
+      r440  r440_count_unit_class_consolidation_results.txt per R387/R390/R407).  *NN signs (<300) are inherited shared-
+      r440  r440_count_unit_class_consolidation_results.txt descendant, per R387/R390/R407) while *86/*118/*188/*21F are inherited
+
+  cited round r444  (16 citing lines; showing up to 10)
+      r446  r446_lexical_core_enumeration_results.txt      R444 estimated ~81% of the LinA syllabic type inventory is ONOMASTIC and
+      r446  r446_lexical_core_enumeration_results.txt      Sources: R444, R432, R340, R331, R337, comprehensive_glossary, R345, R416.
+      r446  r446_lexical_core_enumeration_results.txt      syllabic+mixed TYPES (R444 universe)      : 963
+      r446  r446_lexical_core_enumeration_results.txt      R444 balanced-acc threshold (name >=)     : 12.840  (R444=12.840)
+      r446  r446_lexical_core_enumeration_results.txt      TPR / TNR at threshold                  : 0.684 / 0.759   (R444 = 0.684 / 0.759)
+      r446  r446_lexical_core_enumeration_results.txt      labelled POS / NEG                       : 171 / 29   (R444 = 171 / 29)
+      r458  r458_diachronic_axis_results.txt               little token overlap (R444: ~80% of LinA types are names/hapax). Most
+      r461  r461_onomastic_morphology_sites_results.txt    counted only when that edge position is a real syllabogram.  R444: ~81%
+      r490  r490_decipherment_scorecard_results.txt        large administrative onomasticon that R444 estimated at ~81% of types.
+      r490  r490_decipherment_scorecard_results.txt        onomastic load (R444)   : PN-slot types 731 of 1252 = 58% (R444 est ~81% of the
+
+  cited round r442  (16 citing lines; showing up to 10)
+      r447  r447_vir313_grade_series_results.txt           sign-variants (R442) -- but it is evidentially TINY: 7 attestations in 5
+      r465  r465_logogram_ligature_grammar_results.txt     unifying the per-logogram results of R457 (CYP+D/E), R442/R447 (VIR+*313x),
+      r465  r465_logogram_ligature_grammar_results.txt     R442/R447).  These pick out a SUB-VARIETY or QUALITY-GRADE of one
+      r465  r465_logogram_ligature_grammar_results.txt     - R457's CYP+D/CYP+E and R442/R447's VIR+*313a/b/c are BOTH family (i)
+      r465  r465_logogram_ligature_grammar_results.txt     VIR+*313x grades (R442/R447); SYLLABOGRAMS (OLE+KI/+U/+MI/+DI/+TU,
+      r474  r474_vir_workforce_structure_results.txt       This REPRODUCES R442's VIR figure (1538) EXACTLY -- same 36
+      r474  r474_vir_workforce_structure_results.txt       so R474 CORROBORATES it rather than correcting it. (R442's 1538 is the
+      r474  r474_vir_workforce_structure_results.txt       VIR-EXCLUSIVE adjunct, as R442/R447 found.
+      r474  r474_vir_workforce_structure_results.txt       CONFIRMED (R442): MUL is COMPLETELY ABSENT (0 tokens) on the current
+      r474  r474_vir_workforce_structure_results.txt       person-units (R464-guarded; this REPRODUCES R442's VIR figure of 1538
+
+  cited round r449  (16 citing lines; showing up to 10)
+      r470  r470_commodity_basket_network_results.txt      *30x restricted to *304-*308 (R449). Deliberately EXCLUDED *30x-like
+      r470  r470_commodity_basket_network_results.txt      R445/R448/R449 found, here the densest positive-association block; and (ii)
+      r478  r478_admin_entry_template_results.txt          DESCRIPTIVE structural module (R397/R449/R462 layer). No phonetic claim: PN
+      r478  r478_admin_entry_template_results.txt          Tablet genre from commodity profile (R449/R442/R454 inventory):
+      r478  r478_admin_entry_template_results.txt          G.  RELATION TO PRIOR ROUNDS  (R449 between-entry; R413/R462 libation)
+      r478  r478_admin_entry_template_results.txt          complementary -- R449 orders the COLUMNS/blocks, R478 orders the SLOTS
+      r481  r481_lina_vs_linb_admin_format_results.txt     (this count is lower than R449's 98 because here the commodity_base
+      r481  r481_lina_vs_linb_admin_format_results.txt     extends R449/R321.]
+      r493  r493_structural_absences_results.txt           system, grain-first ordered (R449/R451).
+      r525  r525_entry_ordering_conventions_results.txt    (PN<CLF<COM<NUM); R449 the BETWEEN-ENTRY commodity order (grain-first). R525
+
+  cited round r476  (16 citing lines; showing up to 10)
+      r477  r477_chancery_function_words_results.txt       entry-TEMPLATE (R478) and document-GENRE classification (R476) are OUT of
+      r483  r483_tier3_opaque_reattack_results.txt         with the assembled-system context (R464/R476/R477/R478)
+      r483  r483_tier3_opaque_reattack_results.txt         'NI' is a commodity sign-name (the R476 commodity-vs-name bug) -- PA3-NI-NA
+      r485  r485_predictive_validation_results.txt         Out-of-sample test of the descriptive model (R478 entry template, R476 genre
+      r485  r485_predictive_validation_results.txt         NOTE: the R476/R478 genre label is a DETERMINISTIC function of a
+      r498  r498_anomalous_documents_results.txt           Of R476's 154 UNCLASSIFIABLE inscriptions (8.9% of the 1721-record corpus),
+      r500  r500_cross_register_lexical_results.txt        numeral test (R476's corrected is_numeral).  Probe _probe_r500_norm_check.py
+      r503  r503_opaque_word_meaning_tests_results.txt     distribution + co-text + R478 entry-slot + R476 genre + register; (2)
+      r503  r503_opaque_word_meaning_tests_results.txt     SEAL_WHO  single-tag sealing-nodule identity tag (WHO/identity subsystem; R464/R476)
+      r503  r503_opaque_word_meaning_tests_results.txt     (1) PROPOSE  : SEAL_WHO  -- single-tag sealing-nodule identity tag (WHO/identity subsystem; R464/R476)
+
+  cited round r450  (15 citing lines; showing up to 10)
+      r457  r457_cyp_aromatic_subsystem_results.txt        R450 (CYP exclusively tablet-borne at Khania), R451 (CYP the most
+      r460  r460_ira2_wa_nodule_pn_results.txt             (R450). The two registers are disjoint here -- so I-RA2 is a seal-tag
+      r481  r481_lina_vs_linb_admin_format_results.txt     LinA  [COMPUTED]  (reproduces R450/R464/R467):
+      r481  r481_lina_vs_linb_admin_format_results.txt     commodity RECEIPT. [R450/R467]
+      r482  r482_per_site_archive_profiles_results.txt     COMMODITY profile, REGISTER (admin/cult), SEALING system (R450/R464/
+      r482  r482_per_site_archive_profiles_results.txt     site-specific institutions (corroborates R450/R464/R467).
+      r482  r482_per_site_archive_profiles_results.txt     (CYP/cyperus, 11.2x, p<1e-12) and personnel (VIR, 2.8x) (R457/R450).
+      r488  r488_ch_to_lina_comparison_results.txt         LinA sealing instruments  [COMPUTED]  (reproduces R450/R464/R467):
+      r488  r488_ch_to_lina_comparison_results.txt         numeral) [R450/R464/R467].
+      r488  r488_ch_to_lina_comparison_results.txt         numeral continuity (R475) and the sealed-tag inheritance (R450/R464/R467) rest
+
+  cited round r533  (15 citing lines; showing up to 10)
+      r535  r535_chancery_hands_results.txt                operator inventory, R529/R533 the HT-house-system result --
+      r535  r535_chancery_hands_results.txt                HT tablet-level operator census (cross-check vs R477/R533 doc counts):
+      r539  r539_quantity_mixture_contexts_results.txt     quantities are EXCLUDED from the entry pool here (R506/R533:
+      r539  r539_quantity_mixture_contexts_results.txt     R533 found the operator TIERS: KI-RO (med 1) < entries (med 4) ~<
+      r541  r541_fraction_geography_results.txt            beyond sampling).  R529/R533: the OPERATOR CHANCERY (KU-RO/KI-RO/
+      r544  r544_adu_dossier_results.txt                   * R533 NEAR case: A-DU VIR+KA 20 = 13 delivered + 6 owed (+1) -- the one quota-header flow document
+      r547  r547_damage_survivorship_audit_results.txt     pipeline; r527 stratified ONE table; r533 ran ONE >=3-line robustness
+      r547  r547_damage_survivorship_audit_results.txt     (r529/r533 headline), DAMAGE-MATCHED
+      r547  r547_damage_survivorship_audit_results.txt     [anchor: r533 E1 counted 53 operator-bearing quantity tablets, all
+      r547  r547_damage_survivorship_audit_results.txt     r533-style restriction generalized: non-HT quantity tablets with >=3
+
+==============================================================================
+END OF R550
+==============================================================================
