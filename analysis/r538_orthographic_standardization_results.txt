@@ -1,0 +1,707 @@
+==============================================================================
+R538 -- ORTHOGRAPHIC STANDARDIZATION  (spelling consistency of recurring
+        words; local vs central convention; the subscript-sign system)
+==============================================================================
+
+Descriptive orthography ONLY. AB transliterations are the standard scaffold;
+no phonetic value and NO substrate/affiliation claim is made anywhere below.
+
+NEW vs prior rounds: the corpus-wide SPELLING-VARIANT RATE has never been
+quantified. r524 = pan-Cretan sign INVENTORY (0/59 site-restricted); r461/
+r520 = no site-local onomastic signature; r502 = libation slot-FILLER choice
+shows no certified cult-dialect geography; early-era scribe file = per-scribe
+variant-sign ratios (historical, HT-centric). This round measures, for the
+first time: (a) high-confidence variant families for recurring words, (b) a
+standardization index (share of identical occurrence pairs), (c) within-site
+vs cross-site spelling consistency vs a 3000-draw document-permutation null,
+(d) register/support conditioning, (e) a subscript free-vs-contrastive test.
+Seed=20260610.
+
+------------------------------------------------------------------------------
+0.  NOTATION AUDIT  (damage guard -- inspected BEFORE any variant detection)
+------------------------------------------------------------------------------
+  records: 1721   with transliteratedWords: 1712
+  top non-[A-Za-z0-9*+-] characters in the token stream:
+     '\n'   x2194  line break
+     '\U0001076b' x588   LACUNA/erosion mark
+     '𐄁'    x468   AEGEAN WORD SEPARATOR (token sep)
+     '⁄'    x320   fraction slash
+     '¹'    x288   superscript 1 (fractions)
+     '₂'    x203   subscript 2 (sign variant + fraction denominators)
+     '₄'    x84    subscript 4 (fraction denominators)
+     '['    x84    bracket (uncertain reading)
+     ']'    x82    bracket (uncertain reading)
+     '?'    x72    uncertain reading
+     '₃'    x69    subscript 3 (sign variant)
+     '—'    x56    em-dash (illegible)
+     '₆'    x54    subscript 6 (fraction denominators)
+     ' '    x49    U+0020
+  lacuna mark identified as U+1076B (x588 in the token stream).
+  glyph-array alignment: words[] parallel to transliteratedWords[] in 1712/1712 records (0 mismatched).
+
+  DAMAGE GUARD adopted (a word occurrence is EXCLUDED from all variant
+  detection if ANY of):
+    (i)   its transliterated token contains the lacuna mark, "?", "[", "]",
+          fraction notation, or any character outside A-Z/0-9/₂/₃/-/*;
+    (ii)  its parallel GLYPH token (words[i]) contains the lacuna mark --
+          catches eroded/partly-lost signs that the transliteration would
+          otherwise silently complete (lacunae must not masquerade as
+          spelling variants);
+    (iii) the nearest substantive neighbouring token (scanning past line
+          breaks, stopping at a word-divider dot, which secures the word
+          boundary) contains the lacuna mark on EITHER side -- a broken
+          edge can truncate the word and fake a "shorter variant".
+
+------------------------------------------------------------------------------
+1.  WORD POOL  (multi-sign, fully syllabic [*NNN allowed as sign units],
+    undamaged occurrences; logograms/numerals/fractions/ligatures excluded;
+    R464 guard: *NNN ids and subscript digits are NOT numerals)
+------------------------------------------------------------------------------
+  exclusions (token occurrences):
+     single_sign_or_logogram                      1817
+     numeral                                      1297
+     damaged_or_nonclean_token                    1037
+     ligature                                      439
+     glyph_lacuna_inside_word                      411
+     boundary_insecure_adjacent_lacuna              78
+     contains_logogram_or_nonsign_segment           63
+  non-sign segments inside excluded words (top 12): VS(34), VIN(11), AROM(7), CYP(5), OLE(4), GRA(2), OLIV(2)
+  ASCII subscript spellings normalized to Unicode (RA2->RA₂ etc.): 1
+  => CLEAN word occurrences: 796
+  distinct clean word types : 565   (star-bearing: 110, flagged [*])
+  ANCHOR types (>=3 clean occurrences -- recurring words whose spelling
+  consistency is measurable): 44 types, 219 occurrences (27.5% of clean).
+
+------------------------------------------------------------------------------
+2.  ORTHOGRAPHIC ALTERNATION-PAIR LIST  (built from data + r486 grid)
+------------------------------------------------------------------------------
+  subscript signs attested in the clean pool: PA₃(24 occ; base PA 51 occ), PU₂(5 occ; base PU 10 occ), RA₂(38 occ; base RA 71 occ), TA₂(10 occ; base TA 90 occ)
+  => alternation pairs tested: PA~PA₃, PU~PU₂, RA~RA₂, TA~TA₂
+  (r486 grid: RA2/PA3/TA2/PU2 are the attested subscript variants, each
+   rarer than its base; PA2/PI2/A2 unattested. *NNN B-variants (e.g. *28B)
+   are NOT folded in -- no base identification is assumed for star signs.)
+
+------------------------------------------------------------------------------
+3.  HIGH-CONFIDENCE VARIANT FAMILIES  (anchor = type with >=3 occurrences;
+    a candidate variant joins ONLY if, vs an anchor, it differs by at most
+    one substitution/insertion/deletion AND shares >=2/3 of signs in order,
+    OR differs only by the Section-2 subscript alternation pairs. Anchors
+    merge only via DIRECT anchor-anchor qualifying edges; satellites attach
+    to one family, never bridge -- no transitive chaining.)
+------------------------------------------------------------------------------
+  anchored families: 42  (variable: 22, stable single-spelling: 20)
+  LEXICAL-CONTAMINATION CAVEAT (cannot be removed without readings): a one-
+  sign-different neighbour can be a genuinely DIFFERENT word, not a variant
+  spelling. Family-level variation is therefore an UPPER BOUND on true
+  spelling variation; per-family cohesion (share of member pairs that meet
+  the pairwise rule) and min in-order sign share are printed so weak chains
+  are visible. The FORMULA-CERTIFIED subset (Section 5) is the one set
+  where same-word identity is contextually certain (fixed cult slots).
+
+  Inflection-vs-spelling separation (r510: -TE is the lone grammatical-
+  morpheme candidate; final-sign variation is flagged, never silently
+  counted as spelling noise). Stream census of the variable families:
+     INFL-AMBIG (final-only)        9 families
+     SPELLING (medial-bearing)      6 families
+     PREFIX-AMBIG (initial-only)    4 families
+     EDGE-MIXED (FINAL+INITIAL)     2 families
+     EDGE-MIXED (INITIAL+SUBSCR)    1 families
+
+  VARIABLE FAMILIES (all 22; head = most frequent member; [LIB]=libation-
+  formula word (r502), [FUNC]=chancery word (r461), [*]=star sign):
+   - KA-PA[FUNC]  stream=SPELLING (medial-bearing)
+     n_occ=13  sites={Haghia Triada,Petras,Zakros}  H=2.35 bits  idPairs=0.15  cohesion=6/15  CHAIN-RISK
+        KA-PA                        x4   Haghia Triada:4
+        KA-KU-PA                     x3   Haghia Triada:3
+        KU-PA                        x3   Zakros:2 Haghia Triada:1
+        KA-PA-QE                     x1   Haghia Triada:1
+        KU-PA-JA                     x1   Haghia Triada:1
+        KU-PA-RI                     x1   Petras:1
+          KA-PA ~ KA-KU-PA : MEDIAL-ONLY d=1
+          KA-PA ~ KU-PA : INITIAL-ONLY d=1
+          KA-PA ~ KA-PA-QE : FINAL-ONLY d=1
+          KA-PA ~ KU-PA-JA : MIXED(FINAL+INITIAL) d=2
+          KA-PA ~ KU-PA-RI : MIXED(FINAL+INITIAL) d=2
+          KA-KU-PA ~ KU-PA : INITIAL-ONLY d=1
+          KA-KU-PA ~ KA-PA-QE : MIXED(FINAL+MEDIAL) d=2
+          KA-KU-PA ~ KU-PA-JA : MIXED(FINAL+INITIAL) d=2
+          KA-KU-PA ~ KU-PA-RI : MIXED(FINAL+INITIAL) d=2
+          KU-PA ~ KA-PA-QE : MIXED(FINAL+INITIAL) d=2
+          KU-PA ~ KU-PA-JA : FINAL-ONLY d=1
+          KU-PA ~ KU-PA-RI : FINAL-ONLY d=1
+          KA-PA-QE ~ KU-PA-JA : MIXED(FINAL+INITIAL) d=2
+          KA-PA-QE ~ KU-PA-RI : MIXED(FINAL+INITIAL) d=2
+          ... (+1 more member pairs)
+   - DA-RE  stream=SPELLING (medial-bearing)
+     n_occ=9  sites={Haghia Triada}  H=1.66 bits  idPairs=0.31  cohesion=4/6
+        DA-RE                        x5   Haghia Triada:5
+        SI-DA-RE                     x2   Haghia Triada:2
+        DA-TA-RE                     x1   Haghia Triada:1
+        NA-DA-RE                     x1   Haghia Triada:1
+          DA-RE ~ SI-DA-RE : INITIAL-ONLY d=1
+          DA-RE ~ DA-TA-RE : MEDIAL-ONLY d=1
+          DA-RE ~ NA-DA-RE : INITIAL-ONLY d=1
+          SI-DA-RE ~ DA-TA-RE : MIXED(INITIAL+MEDIAL) d=2
+          SI-DA-RE ~ NA-DA-RE : INITIAL-ONLY d=1
+          DA-TA-RE ~ NA-DA-RE : MIXED(INITIAL+MEDIAL) d=2
+        2nd-shell EXCLUDED (edge only to a non-anchor member): A-TA-RE, DA-TA-RA, SI-DA-TE, TA₂-TA-RE
+   - JA-SA-SA-RA-ME[LIB]  stream=EDGE-MIXED (FINAL+INITIAL)
+     n_occ=9  sites={Iouktas,Knossos,Palaikastro,Platanos,Psykhro,Troullos}  H=1.66 bits  idPairs=0.31  cohesion=4/6
+        JA-SA-SA-RA-ME               x5   Iouktas:1 Platanos:1 Psykhro:1 Troullos:1 Palaikastro:1
+        SA-SA-RA-ME                  x2   Knossos:1 Palaikastro:1
+        JA-SA-SA-RA                  x1   Iouktas:1
+        JA-SA-SA-RA-MA               x1   Knossos:1
+          JA-SA-SA-RA-ME ~ SA-SA-RA-ME : INITIAL-ONLY d=1
+          JA-SA-SA-RA-ME ~ JA-SA-SA-RA : FINAL-ONLY d=1
+          JA-SA-SA-RA-ME ~ JA-SA-SA-RA-MA : FINAL-ONLY d=1
+          SA-SA-RA-ME ~ JA-SA-SA-RA : MIXED(FINAL+INITIAL) d=2
+          SA-SA-RA-ME ~ JA-SA-SA-RA-MA : MIXED(FINAL+INITIAL) d=2
+          JA-SA-SA-RA ~ JA-SA-SA-RA-MA : FINAL-ONLY d=1
+        2nd-shell EXCLUDED (edge only to a non-anchor member): SA-RA-ME, SA-SA-ME
+   - TA-NA-TI  stream=SPELLING (medial-bearing)
+     n_occ=6  sites={Haghia Triada,Zakros}  H=1.79 bits  idPairs=0.20  cohesion=3/6  CHAIN-RISK
+        TA-NA-TI                     x3   Haghia Triada:3
+        NA-TI                        x1   Haghia Triada:1
+        TA-NA-TE                     x1   Zakros:1
+        TA-TI                        x1   Haghia Triada:1
+          TA-NA-TI ~ NA-TI : INITIAL-ONLY d=1
+          TA-NA-TI ~ TA-NA-TE : FINAL-ONLY d=1
+          TA-NA-TI ~ TA-TI : MEDIAL-ONLY d=1
+          NA-TI ~ TA-NA-TE : MIXED(FINAL+INITIAL) d=2
+          NA-TI ~ TA-TI : INITIAL-ONLY d=1
+          TA-NA-TE ~ TA-TI : MIXED(FINAL+MEDIAL) d=2
+        2nd-shell EXCLUDED (edge only to a non-anchor member): A-TA-NA-TE
+   - SA-RA₂[FUNC]  stream=EDGE-MIXED (INITIAL+SUBSCR)
+     n_occ=19  sites={Haghia Triada,Samothrace}  H=0.59 bits  idPairs=0.80  cohesion=2/3  CHAIN-RISK
+        SA-RA₂                       x17  Haghia Triada:17
+        A-SA-RA₂                     x1   Haghia Triada:1
+        SA-RA                        x1   Samothrace:1
+          SA-RA₂ ~ A-SA-RA₂ : INITIAL-ONLY d=1
+          SA-RA₂ ~ SA-RA : SUBSCRIPT-ONLY d=1
+          A-SA-RA₂ ~ SA-RA : MIXED(INITIAL+SUBSCR) d=2
+        2nd-shell EXCLUDED (edge only to a non-anchor member): SA-RA-ME, SA-RA-RA
+   - A-KA-RU  stream=SPELLING (medial-bearing)
+     n_occ=6  sites={Haghia Triada}  H=1.46 bits  idPairs=0.27  cohesion=2/3
+        A-KA-RU                      x3   Haghia Triada:3
+        A-RU                         x2   Haghia Triada:2
+        KA-RU                        x1   Haghia Triada:1
+          A-KA-RU ~ A-RU : MEDIAL-ONLY d=1
+          A-KA-RU ~ KA-RU : INITIAL-ONLY d=1
+          A-RU ~ KA-RU : INITIAL-ONLY d=1
+        2nd-shell EXCLUDED (edge only to a non-anchor member): KA-PO-RU
+   - PA-JA-RE  stream=EDGE-MIXED (FINAL+INITIAL)
+     n_occ=5  sites={Haghia Triada,Zakros}  H=1.37 bits  idPairs=0.30  cohesion=2/3  CHAIN-RISK
+        PA-JA-RE                     x3   Haghia Triada:2 Zakros:1
+        PA-JA                        x1   Haghia Triada:1
+        TE-JA-RE                     x1   Haghia Triada:1
+          PA-JA-RE ~ PA-JA : FINAL-ONLY d=1
+          PA-JA-RE ~ TE-JA-RE : INITIAL-ONLY d=1
+          PA-JA ~ TE-JA-RE : MIXED(FINAL+INITIAL) d=2
+        2nd-shell EXCLUDED (edge only to a non-anchor member): PA-SE-JA
+   - KI-RO[FUNC]  stream=SPELLING (medial-bearing)
+     n_occ=12  sites={Haghia Triada}  H=0.41 bits  idPairs=0.83  cohesion=1/1
+        KI-RO                        x11  Haghia Triada:11
+        KI-DA-RO                     x1   Haghia Triada:1
+          KI-RO ~ KI-DA-RO : MEDIAL-ONLY d=1
+        2nd-shell EXCLUDED (edge only to a non-anchor member): KI-DA-TA
+   - A-TA-I-*301-WA-JA[LIB][*]  stream=INFL-AMBIG (final-only)
+     n_occ=9  sites={Iouktas,Kophinas,Palaikastro,Syme,Troullos}  H=0.50 bits  idPairs=0.78  cohesion=1/1
+        A-TA-I-*301-WA-JA            x8   Iouktas:3 Syme:2 Kophinas:1 Palaikastro:1 Troullos:1
+        A-TA-I-*301-WA-E             x1   Palaikastro:1
+          A-TA-I-*301-WA-JA ~ A-TA-I-*301-WA-E : FINAL-ONLY d=1
+   - A-DU[FUNC]  stream=INFL-AMBIG (final-only)
+     n_occ=8  sites={Haghia Triada,Palaikastro}  H=0.54 bits  idPairs=0.75  cohesion=1/1
+        A-DU                         x7   Haghia Triada:7
+        A-DU-ZA                      x1   Palaikastro:1
+          A-DU ~ A-DU-ZA : FINAL-ONLY d=1
+        2nd-shell EXCLUDED (edge only to a non-anchor member): A-*325-ZA
+   - KU-PA₃-NU  stream=INFL-AMBIG (final-only)
+     n_occ=8  sites={Haghia Triada,Phaistos}  H=0.54 bits  idPairs=0.75  cohesion=1/1
+        KU-PA₃-NU                    x7   Haghia Triada:6 Phaistos:1
+        KU-PA₃-PA₃                   x1   Haghia Triada:1
+          KU-PA₃-NU ~ KU-PA₃-PA₃ : FINAL-ONLY d=1
+   - SA-RU  stream=PREFIX-AMBIG (initial-only)
+     n_occ=7  sites={Haghia Triada}  H=0.59 bits  idPairs=0.71  cohesion=1/1
+        SA-RU                        x6   Haghia Triada:6
+        KA-SA-RU                     x1   Haghia Triada:1
+          SA-RU ~ KA-SA-RU : INITIAL-ONLY d=1
+        2nd-shell EXCLUDED (edge only to a non-anchor member): KA-PO-RU
+   - DI-NA-U  stream=INFL-AMBIG (final-only)
+     n_occ=6  sites={Haghia Triada,Knossos}  H=0.65 bits  idPairs=0.67  cohesion=1/1
+        DI-NA-U                      x5   Haghia Triada:4 Knossos:1
+        DI-NA-RO                     x1   Haghia Triada:1
+          DI-NA-U ~ DI-NA-RO : FINAL-ONLY d=1
+   - *306-TU[*]  stream=INFL-AMBIG (final-only)
+     n_occ=5  sites={Haghia Triada}  H=0.72 bits  idPairs=0.60  cohesion=1/1
+        *306-TU                      x4   Haghia Triada:4
+        *306-TU-JA                   x1   Haghia Triada:1
+          *306-TU ~ *306-TU-JA : FINAL-ONLY d=1
+   - *324-DI-RA[*]  stream=PREFIX-AMBIG (initial-only)
+     n_occ=5  sites={Haghia Triada}  H=0.97 bits  idPairs=0.40  cohesion=1/1
+        *324-DI-RA                   x3   Haghia Triada:3
+        ZU-DI-RA                     x2   Haghia Triada:2
+          *324-DI-RA ~ ZU-DI-RA : INITIAL-ONLY d=1
+   - A-SE  stream=INFL-AMBIG (final-only)
+     n_occ=5  sites={Haghia Triada,Zakros}  H=0.72 bits  idPairs=0.60  cohesion=1/1
+        A-SE                         x4   Haghia Triada:3 Zakros:1
+        A-SE-JA                      x1   Haghia Triada:1
+          A-SE ~ A-SE-JA : FINAL-ONLY d=1
+        2nd-shell EXCLUDED (edge only to a non-anchor member): A-JA, A-MA-JA, A-SU-JA, PA-SE-JA
+   - DA-RI-DA[*]  stream=PREFIX-AMBIG (initial-only)
+     n_occ=5  sites={Haghia Triada,Thera}  H=0.72 bits  idPairs=0.60  cohesion=1/1
+        DA-RI-DA                     x4   Haghia Triada:4
+        *164-RI-DA                   x1   Thera:1
+          DA-RI-DA ~ *164-RI-DA : INITIAL-ONLY d=1
+   - PA-TA-NE  stream=SPELLING (medial-bearing)
+     n_occ=5  sites={Haghia Triada}  H=0.97 bits  idPairs=0.40  cohesion=1/1
+        PA-TA-NE                     x3   Haghia Triada:3
+        PA-RA-NE                     x2   Haghia Triada:2
+          PA-TA-NE ~ PA-RA-NE : MEDIAL-ONLY d=1
+        2nd-shell EXCLUDED (edge only to a non-anchor member): A-PA-RA-NE, PA-RA
+   - SA-MA  stream=INFL-AMBIG (final-only)
+     n_occ=5  sites={Haghia Triada,Zakros}  H=0.72 bits  idPairs=0.60  cohesion=1/1
+        SA-MA                        x4   Haghia Triada:3 Zakros:1
+        SA-MA-RO                     x1   Haghia Triada:1   [attachment ambiguous; also qualifies vs SA-RO]
+          SA-MA ~ SA-MA-RO : FINAL-ONLY d=1
+   - *21F-TU-NE[*]  stream=PREFIX-AMBIG (initial-only)
+     n_occ=4  sites={Haghia Triada}  H=0.81 bits  idPairs=0.50  cohesion=1/1
+        *21F-TU-NE                   x3   Haghia Triada:3
+        QE-TU-NE                     x1   Haghia Triada:1
+          *21F-TU-NE ~ QE-TU-NE : INITIAL-ONLY d=1
+   - DI-DE-RU  stream=INFL-AMBIG (final-only)
+     n_occ=4  sites={Haghia Triada}  H=0.81 bits  idPairs=0.50  cohesion=1/1
+        DI-DE-RU                     x3   Haghia Triada:3
+        DI-DE                        x1   Haghia Triada:1
+          DI-DE-RU ~ DI-DE : FINAL-ONLY d=1
+   - QA-QA-RU  stream=INFL-AMBIG (final-only)
+     n_occ=4  sites={Haghia Triada,Petras}  H=0.81 bits  idPairs=0.50  cohesion=1/1
+        QA-QA-RU                     x3   Haghia Triada:3
+        QA-QA-DA                     x1   Petras:1
+          QA-QA-RU ~ QA-QA-DA : FINAL-ONLY d=1
+
+  STABLE families (recurring words with a SINGLE clean spelling):
+     KU-RO                      x25  sites={Haghia Triada,Zakros}[FUNC]
+     I-RA₂                      x8   sites={Haghia Triada}
+     SI-KA                      x6   sites={Haghia Triada}
+     DA-KA                      x5   sites={Haghia Triada}[FUNC]
+     KU-NI-SU                   x5   sites={Haghia Triada}
+     *86-RO                     x4   sites={Khania}[*]
+     MA-DI                      x4   sites={Haghia Triada,Phaistos}
+     MI-NU-TE                   x4   sites={Haghia Triada}
+     QA-*310-I                  x4   sites={Haghia Triada}[*]
+     *188-DU                    x3   sites={Haghia Triada}[*]
+     *21F-*118                  x3   sites={Khania,Zakros}[*]
+     *28B-NU-MA-RE              x3   sites={Zakros}[*]
+     DA-ME                      x3   sites={Haghia Triada}
+     DA-SI-*118                 x3   sites={Haghia Triada}[*]
+     JE-DI                      x3   sites={Haghia Triada}[FUNC]
+     KI-RE-TA-NA                x3   sites={Haghia Triada}
+     PA-DE                      x3   sites={Haghia Triada}
+     QE-RA₂-U                   x3   sites={Haghia Triada}
+     SA-RO                      x3   sites={Haghia Triada}
+     SI-PI-KI                   x3   sites={Zakros}
+
+  DAMAGE-GUARD AUDIT (what guards (ii)/(iii) kept out of the variant pool):
+     guard (ii) glyph-lacuna: 411 occurrences excluded; 77 were repeats of attested
+        clean spellings, 321 distinct NOVEL forms.
+     guard (iii) insecure boundary: 78 occurrences excluded; 32 were repeats of attested
+        clean spellings, 46 distinct NOVEL forms.
+     NOVEL forms that WOULD have joined an anchor family as a "variant"
+     had the guard not removed them (lacuna-masquerading variants): 31
+        *188-DU-SE                 would join *188-DU
+        *21F-TU                    would join *21F-TU-NE
+        A-DU-RE                    would join A-DU
+        A-KA-TA                    would join A-KA-RU
+        A-KI-RO                    would join KI-RO
+        A-SA-SA-RA-ME              would join JA-SA-SA-RA-ME
+        A-SI-*118                  would join DA-SI-*118
+        A-TI-RU                    would join A-KA-RU
+        DA-*118                    would join DA-SI-*118
+        DA-DA                      would join DA-RI-DA
+        DA-RE-KU                   would join DA-RE
+        DI-NA                      would join DI-NA-U
+        JA-RE                      would join PA-JA-RE
+        KA-KU                      would join KA-KU-PA
+        KU-MA-RO                   would join KU-RO
+        KU-NI                      would join KU-NI-SU
+        KU-NI-TE                   would join KU-NI-SU
+        KU-PA-ZU                   would join KU-PA
+        KU-PA₃                     would join KU-PA
+        MI-NU-MI                   would join MI-NU-TE
+        NU-TE                      would join MI-NU-TE
+        PA-RE                      would join PA-JA-RE
+        PA-RI-DE                   would join PA-DE
+        PA-TA                      would join PA-TA-NE
+        PA-TA-DA                   would join PA-TA-NE
+        QA-RU                      would join QA-QA-RU
+        QE-RA₂-JA                  would join QE-RA₂-U
+        SA-JA-MA                   would join SA-MA
+        SA-MA-TI                   would join SA-MA
+        SA-RO-QE                   would join SA-RO
+        TA-NE                      would join PA-TA-NE
+     -> these are exactly the truncation artifacts the guard exists for;
+        the pre-guard run (v1) showed apparent variants such as SI-RU /
+        SI-TE beside SI-RU-TE that dissolve once lacuna-adjacent and
+        eroded-glyph words are excluded.
+
+  Stem +/- final -TE pairs inside families (r510 cross-ref; the clearest
+  inflection-not-spelling candidates): 0 pair(s)
+     (none survives the damage guard at the anchor bar: the pre-guard
+      +/-TE alternation candidates -- SI-RU(-TE)-type pairs -- sit in
+      lacuna-adjacent/eroded contexts or below 3 clean occurrences, so
+      they are not certifiable as same-word alternations here; r510's
+      -TE case rests on its own slot/register tests, not on this.)
+
+------------------------------------------------------------------------------
+4.  STANDARDIZATION INDICES
+------------------------------------------------------------------------------
+  Index = share of within-family occurrence PAIRS with identical spelling,
+  over all anchored families (stable families included -- zero variation IS
+  standardization). Pooled value is pair-weighted (dominated by KU-RO/
+  SA-RA2-class high-frequency words); famMean/famMed weight each family
+  once. Modes separate inflection-ambiguous variation from spelling proper.
+
+  mode definition                                                   pooled  famMean   famMed
+  M0   raw (any difference = variation)                              0.751    0.750    0.833
+  M1   inflection-firewalled (pure FINAL-sign pairs withheld)        0.807    0.836    1.000
+  M2   strict morphology firewall (FINAL and INITIAL withheld)       0.895    0.910    1.000
+  M3   subscript-merged (RA~RA2-type pairs count as identical)       0.767    0.753    0.895
+
+  token-level: 82.9% of the 257 occurrences in anchored families use the
+  family-majority spelling.
+  per-family spelling entropy: mean=0.509 bits, median=0.503, max=2.35 (KA-PA).
+  20/42 anchored families (48%) are perfectly stable (one spelling).
+
+  By stream (M0 identical-pair share pooled within each stream):
+     STABLE                           fams=20  occ=98   idPairs=1.000
+     INFL-AMBIG (final-only)          fams=9   occ=54   idPairs=0.698
+     SPELLING (medial-bearing)        fams=6   occ=51   idPairs=0.405
+     PREFIX-AMBIG (initial-only)      fams=4   occ=21   idPairs=0.596
+     EDGE-MIXED (FINAL+INITIAL)       fams=2   occ=14   idPairs=0.304
+     EDGE-MIXED (INITIAL+SUBSCR)      fams=1   occ=19   idPairs=0.795
+
+------------------------------------------------------------------------------
+5.  WITHIN-SITE vs CROSS-SITE CONSISTENCY  (localism vs central convention)
+------------------------------------------------------------------------------
+  POWER (stated first): of 42 anchored families, 16 are attested at >=2
+  sites; 13 of those show ANY spelling variation; only 2 are FORMULA-
+  CERTIFIED (same-word identity guaranteed by the fixed libation slots).
+  Every verdict below carries that small-N weight.
+
+  Same-DOCUMENT pairs are near-tautologically identical (one scribe, one
+  moment), so all rates below use CROSS-DOCUMENT pairs only; the
+  permutation unit is the DOCUMENT (site labels travel with documents;
+  within each family, site labels are shuffled over its documents,
+  multisets preserved; 3000 draws).
+
+  CONFOUND, stated before the numbers: within-site agreement in an archive
+  corpus is partly within-OFFICE agreement (HT dossiers re-list the same
+  local items/people), and family-level cross-site DISAGREEMENT can be
+  lexical rather than orthographic (r461: recurring forms are site-
+  partitioned because sites record different things). So DELTA > null is an
+  UPPER BOUND on orthographic localism; the FORMULA-CERTIFIED subset is the
+  clean read-out.
+
+  [ALL multi-site anchored families (stable included) | mode M0]
+     families entering: 16
+     within-site cross-doc pairs:  565  identical 0.853
+     cross-site            pairs:  186  identical 0.452
+     DELTA(within - cross) = +0.401   null +0.202 +/- 0.056
+     p(localism, within>cross) = 0.0020   p(two-sided) = 0.0037
+
+  [VARIABLE multi-site families (upper-bound test) | mode M0]
+     families entering: 13
+     within-site cross-doc pairs:  290  identical 0.714
+     cross-site            pairs:  157  identical 0.350
+     DELTA(within - cross) = +0.363   null +0.112 +/- 0.071
+     p(localism, within>cross) = 0.0017   p(two-sided) = 0.0030
+
+  [VARIABLE multi-site, inflection-firewalled | mode M1]
+     families entering: 13
+     within-site cross-doc pairs:  267  identical 0.775
+     cross-site            pairs:  116  identical 0.474
+     DELTA(within - cross) = +0.301   null +0.045 +/- 0.074
+     p(localism, within>cross) = 0.0027   p(two-sided) = 0.0050
+
+  [VARIABLE multi-site, subscript-merged | mode M3]
+     families entering: 13
+     within-site cross-doc pairs:  290  identical 0.714
+     cross-site            pairs:  157  identical 0.459
+     DELTA(within - cross) = +0.255   null +0.147 +/- 0.062
+     p(localism, within>cross) = 0.0640   p(two-sided) = 0.1276
+
+  [FORMULA-CERTIFIED families (identity certain) | mode M0]
+     families entering: 2
+     within-site cross-doc pairs:    8  identical 0.500
+     cross-site            pairs:   64  identical 0.547
+     DELTA(within - cross) = -0.047   null +0.066 +/- 0.143
+     p(localism, within>cross) = 0.9064   p(two-sided) = 0.8034
+
+  [FORMULA-CERTIFIED, inflection-firewalled | mode M1]
+     families entering: 2
+     within-site cross-doc pairs:    6  identical 0.667
+     cross-site            pairs:   47  identical 0.745
+     DELTA(within - cross) = -0.078   null +0.077 +/- 0.129
+     p(localism, within>cross) = 0.9367   p(two-sided) = 0.3869
+
+  [FORMULA families incl. STABLE ones (uniformity view) | mode M0]
+     families entering: 2
+     within-site cross-doc pairs:    8  identical 0.500
+     cross-site            pairs:   64  identical 0.547
+     DELTA(within - cross) = -0.047   null +0.065 +/- 0.143
+     p(localism, within>cross) = 0.9007   p(two-sided) = 0.7874
+
+  [VARIABLE multi-site, HT occurrences DROPPED | mode M0]
+     families entering: 3
+     within-site cross-doc pairs:    8  identical 0.500
+     cross-site            pairs:   66  identical 0.530
+     DELTA(within - cross) = -0.030   null +0.084 +/- 0.139
+     p(localism, within>cross) = 0.9184   p(two-sided) = 0.7821
+
+  Per-family within/cross detail (variable multi-site; cross-doc pairs,
+  identical/total):
+     KA-PA                      within   9/44   cross   2/32     SPELLING (medial-bearing)
+     JA-SA-SA-RA-ME             within   0/3    cross  11/33     EDGE-MIXED (FINAL+INITIAL)
+     TA-NA-TI                   within   3/10   cross   0/5      SPELLING (medial-bearing)
+     SA-RA₂                     within 135/152  cross   0/18     EDGE-MIXED (INITIAL+SUBSCR)
+     PA-JA-RE                   within   1/6    cross   2/4      EDGE-MIXED (FINAL+INITIAL)
+     A-TA-I-*301-WA-JA          within   4/5    cross  24/31     INFL-AMBIG (final-only)
+     A-DU                       within  21/21   cross   0/7      INFL-AMBIG (final-only)
+     KU-PA₃-NU                  within  14/19   cross   6/7      INFL-AMBIG (final-only)
+     DI-NA-U                    within   5/9    cross   4/5      INFL-AMBIG (final-only)
+     A-SE                       within   3/6    cross   3/4      INFL-AMBIG (final-only)
+     DA-RI-DA                   within   6/6    cross   0/4      PREFIX-AMBIG (initial-only)
+     SA-MA                      within   3/6    cross   3/4      INFL-AMBIG (final-only)
+     QA-QA-RU                   within   3/3    cross   0/3      INFL-AMBIG (final-only)
+
+------------------------------------------------------------------------------
+6.  REGISTER: LIBATION-FORMULA FAMILIES vs ADMIN FAMILIES
+------------------------------------------------------------------------------
+  Register from the record ID (Z[a-z] series = votive/cult; r510 method).
+  r502 found no certified cult-dialect geography in slot-FILLER choice;
+  SPELLING localism inside the formula words would have been new -- the
+  FORMULA-CERTIFIED rows in Section 5 are that test.
+
+  Libation-formula word forms (r502 slot fillers): clean occurrences after
+  the damage guard vs raw qualifying occurrences before guards (ii)/(iii).
+  Vessel texts are worn/fragmentary, so the guard hits this register hard
+  -- the formula POWER problem in one table (anchor bar = 3 clean occ):
+     A-TA-I-*301-WA-JA      clean=8  raw=11 anchor; Iouktas:3 Syme:2 Kophinas:1 Palaikastro:1 Troullos:1
+     JA-SA-SA-RA-ME         clean=5  raw=7  anchor; Iouktas:1 Platanos:1 Psykhro:1 Troullos:1 Palaikastro:1
+     SI-RU-TE               clean=2  raw=7  Iouktas:1 Kophinas:1
+     U-NA-KA-NA-SI          clean=2  raw=4  Kophinas:1 Palaikastro:1
+     SA-SA-RA-ME            clean=2  raw=2  Knossos:1 Palaikastro:1
+     JA-SA-SA-RA-MA         clean=1  raw=1  Knossos:1
+     JA-DI-KI-TU            clean=1  raw=1  Iouktas:1
+     TA-NA-I-*301-U-TI-NU   clean=1  raw=1  Iouktas:1
+     SI-RU                  clean=1  raw=2  Haghia Triada:1
+     I-PI-NA-MA             clean=1  raw=6  Kophinas:1
+     JA-TA-I-*301-U-JA      clean=1  raw=1  Apodoulou:1
+     A-TA-I-*301-WA-E       clean=1  raw=1  Palaikastro:1
+     JA-SA-SA-RA            clean=1  raw=1  Iouktas:1
+     U-NA-RU-KA-NA-TI       clean=1  raw=1  Palaikastro:1
+     I-PI-NA-MI-NA          clean=1  raw=2  Palaikastro:1
+     JA-SA-U-NA-KA-NA-SI    clean=0  raw=1  
+     U-NA-RU-KA-NA-SI       clean=0  raw=1  
+     A-SA-SA-RA-ME          clean=0  raw=1  
+     TA-NA-I-*301-TI        clean=0  raw=1  
+     A-SA-SA-RA             clean=0  raw=1  
+     U-NA-RU-KA-JA-SI       clean=0  raw=1  
+     A-DI-KI-TE             clean=0  raw=1  
+     A-DI-KI-TE-TE          clean=0  raw=1  
+     U-NA-KA                clean=0  raw=1  
+     U-NA-KA-NA             clean=0  raw=1  
+     A-NA-TI-*301-WA-JA     clean=0  raw=1  
+     SE-KA-NA-SI            clean=0  raw=1  
+
+  CULT-majority families: 2 families (2 variable), 18 occurrences
+     pooled identical-pair share (M0): 0.542   per-family mean: 0.542
+     variable: JA-SA-SA-RA-ME, A-TA-I-*301-WA-JA
+
+  ADMIN-majority families: 40 families (20 variable), 239 occurrences
+     pooled identical-pair share (M0): 0.767   per-family mean: 0.761
+     variable: KA-PA, DA-RE, TA-NA-TI, SA-RA₂, A-KA-RU, PA-JA-RE, KI-RO, A-DU, KU-PA₃-NU, SA-RU, DI-NA-U, *306-TU, *324-DI-RA, A-SE, DA-RI-DA, PA-TA-NE, SA-MA, *21F-TU-NE, DI-DE-RU, QA-QA-RU
+
+  [CULT variable multi-site families | mode M0]
+     families entering: 2
+     within-site cross-doc pairs:    8  identical 0.500
+     cross-site            pairs:   64  identical 0.547
+     DELTA(within - cross) = -0.047   null +0.070 +/- 0.140
+     p(localism, within>cross) = 0.9177   p(two-sided) = 0.7694
+
+  [CULT variable multi-site, inflection-firewalled | mode M1]
+     families entering: 2
+     within-site cross-doc pairs:    6  identical 0.667
+     cross-site            pairs:   47  identical 0.745
+     DELTA(within - cross) = -0.078   null +0.079 +/- 0.128
+     p(localism, within>cross) = 0.9430   p(two-sided) = 0.3769
+
+  [ADMIN variable multi-site families | mode M0]
+     families entering: 11
+     within-site cross-doc pairs:  282  identical 0.720
+     cross-site            pairs:   93  identical 0.215
+     DELTA(within - cross) = +0.505   null +0.121 +/- 0.100
+     p(localism, within>cross) = 0.0010   p(two-sided) = 0.0017
+
+------------------------------------------------------------------------------
+7.  SUPPORT / MEDIUM  (do roundels/nodules carry SHORTER variants?)
+------------------------------------------------------------------------------
+  raw support tags (records): Nodule:886, Tablet:393, Roundel:151, Stone vessel:107, Clay vessel:74, Metal object:23, Stone object:19, Lames (short thin tablet):18, Sealing:12, Inked inscription:9, Architecture:6, 3-sided bar:5
+  ZAKROS GATE (r529): 44/44 ZA tablet-series records (^ZA<digit>) carry a
+  non-Tablet support tag (the known mistag); the GATED classifier re-classes
+  the ZA<digit> ID series as TABLET. Both gates reported below.
+  clean word occurrences by support class [raw]: TABLET:504, VESSEL/STONE:158, SEALING:73, OTHER:61
+  clean word occurrences by support class [GATED]: TABLET:573, VESSEL/STONE:89, SEALING:73, OTHER:61
+
+  Corpus-level (NOT family-controlled) mean word length in signs:
+     [raw] OTHER: 4.30 (n=61)  SEALING: 2.70 (n=73)  TABLET: 2.83 (n=504)  VESSEL/STONE: 3.59 (n=158)
+     [GATED] OTHER: 4.30 (n=61)  SEALING: 2.70 (n=73)  TABLET: 2.87 (n=573)  VESSEL/STONE: 3.92 (n=89)
+
+  Family-controlled abbreviation test: families attested on BOTH tablets
+  and sealing-type supports (roundel/nodule/sealing); Delta = mean member
+  length on SEALING minus on TABLET within family, support labels permuted
+  within family (3000 draws).
+  [raw] testable families: 5
+     KA-PA                      tabN=9   sealN=2   dLen=+0.56  on seals: KA-KU-PA
+     SA-RA₂                     tabN=18  sealN=1   dLen=-0.06  on seals: SA-RA
+     *324-DI-RA                 tabN=3   sealN=2   dLen=+0.00  on seals: ZU-DI-RA
+     PA-TA-NE                   tabN=4   sealN=1   dLen=+0.00  on seals: PA-TA-NE
+     *188-DU                    tabN=1   sealN=2   dLen=+0.00  on seals: *188-DU
+     pooled dLen(SEAL-TABLET) = +0.100 signs; p(shorter on seals) = 0.9513;
+     p(two-sided) = 0.6021   [n_fam=5 -- SMALL-N]
+  [GATED] testable families: 5
+     KA-PA                      tabN=11  sealN=2   dLen=+0.64  on seals: KA-KU-PA
+     SA-RA₂                     tabN=18  sealN=1   dLen=-0.06  on seals: SA-RA
+     *324-DI-RA                 tabN=3   sealN=2   dLen=+0.00  on seals: ZU-DI-RA
+     PA-TA-NE                   tabN=4   sealN=1   dLen=+0.00  on seals: PA-TA-NE
+     *188-DU                    tabN=1   sealN=2   dLen=+0.00  on seals: *188-DU
+     pooled dLen(SEAL-TABLET) = +0.116 signs; p(shorter on seals) = 0.9630;
+     p(two-sided) = 0.4362   [n_fam=5 -- SMALL-N]
+
+------------------------------------------------------------------------------
+8.  THE SUBSCRIPT SYSTEM: FREE VARIANTS OR CONTRASTIVE?
+------------------------------------------------------------------------------
+  Question: do a base sign and its subscript variant ALTERNATE inside the
+  same word (free orthographic variants), or do carrier words keep their
+  variant fixed (contrastive units)? Both readings stay open: free
+  variation -> subscripts are orthography; fixity -> they encode a real
+  sign-level distinction. NO phonological value is asserted (firewall).
+
+  Doublet search: for every word type carrying the variant (or base) sign,
+  swap that one sign and ask whether the swapped spelling is ALSO attested.
+  Control: the one-substitution neighbour rate at the same slot (universe =
+  108 distinct signs in the clean pool).
+
+  -- PA ~ PA₃ --
+     PA₃->PA : carriers=15 types (23 occ), slots=16; slots with ANY
+        one-sub neighbour=3; BASE/VARIANT-SWAP doublets=0
+        expected doublets under a random neighbour sign=0.04;
+        P(X>=0 | Bin(16, 0.0023)) = 1.0000
+     PA->PA₃ : carriers=33 types (51 occ), slots=33; slots with ANY
+        one-sub neighbour=10; BASE/VARIANT-SWAP doublets=0
+        expected doublets under a random neighbour sign=0.32;
+        P(X>=0 | Bin(33, 0.0096)) = 1.0000
+
+  -- PU ~ PU₂ --
+     PU₂->PU : carriers=5 types (5 occ), slots=5; slots with ANY
+        one-sub neighbour=1; BASE/VARIANT-SWAP doublets=0
+        expected doublets under a random neighbour sign=0.03;
+        P(X>=0 | Bin(5, 0.0056)) = 1.0000
+     PU->PU₂ : carriers=8 types (10 occ), slots=8; slots with ANY
+        one-sub neighbour=3; BASE/VARIANT-SWAP doublets=0
+        expected doublets under a random neighbour sign=0.07;
+        P(X>=0 | Bin(8, 0.0082)) = 1.0000
+
+  -- RA ~ RA₂ --
+     RA₂->RA : carriers=12 types (38 occ), slots=12; slots with ANY
+        one-sub neighbour=3; BASE/VARIANT-SWAP doublets=1
+        expected doublets under a random neighbour sign=0.11;
+        P(X>=1 | Bin(12, 0.0093)) = 0.1066
+           SA-RA₂ (x17: Haghia Triada:17) <-> SA-RA (x1: Samothrace:1)  [site-disjoint]
+     RA->RA₂ : carriers=55 types (69 occ), slots=57; slots with ANY
+        one-sub neighbour=14; BASE/VARIANT-SWAP doublets=1
+        expected doublets under a random neighbour sign=0.27;
+        P(X>=1 | Bin(57, 0.0048)) = 0.2379
+           SA-RA (x1: Samothrace:1) <-> SA-RA₂ (x17: Haghia Triada:17)  [site-disjoint]
+
+  -- TA ~ TA₂ --
+     TA₂->TA : carriers=8 types (10 occ), slots=8; slots with ANY
+        one-sub neighbour=5; BASE/VARIANT-SWAP doublets=1
+        expected doublets under a random neighbour sign=0.09;
+        P(X>=1 | Bin(8, 0.0117)) = 0.0897
+           *312-TA₂ (x1: Zakros:1) <-> *312-TA (x1: Haghia Triada:1)  [site-disjoint]
+     TA->TA₂ : carriers=72 types (89 occ), slots=73; slots with ANY
+        one-sub neighbour=13; BASE/VARIANT-SWAP doublets=1
+        expected doublets under a random neighbour sign=0.29;
+        P(X>=1 | Bin(73, 0.0040)) = 0.2520
+           *312-TA (x1: Haghia Triada:1) <-> *312-TA₂ (x1: Zakros:1)  [site-disjoint]
+
+  WITHIN-FAMILY subscript alternations (both spellings of one recurring
+  word attested): 1
+     family SA-RA₂: SA-RA₂ ~ SA-RA
+
+  READOUT: per sign pair -- distinct doublet word-pairs / minority-spelling
+  token share within those doublets:
+     PA~PA₃ : doublet pairs=0 ; minority tokens 0/0
+     PU~PU₂ : doublet pairs=0 ; minority tokens 0/0
+     RA~RA₂ : doublet pairs=1 ; minority tokens 1/18
+     TA~TA₂ : doublet pairs=1 ; minority tokens 1/2
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+  STANDARDIZATION INDEX (share of identical occurrence pairs across the
+  42 anchored families): pooled 0.751 raw, 0.807 inflection-firewalled,
+  0.767 with subscript pairs merged; per-family mean 0.750 raw / 0.836
+  firewalled; 82.9% of occurrences use the family-majority spelling;
+  20/42 families never vary. Mean family entropy 0.51 bits.
+
+  INFLECTION-vs-SPELLING SEPARATION: of 22 variable families, INFL-AMBIG (final-only)=9; SPELLING (medial-bearing)=6; PREFIX-AMBIG (initial-only)=4; EDGE-MIXED (FINAL+INITIAL)=2; EDGE-MIXED (INITIAL+SUBSCR)=1.
+  Final-only variation is firewalled out of the headline index (M1); NO stem+/-TE same-family pair survives the damage
+  guard at the anchor bar (the pre-guard SI-RU(-TE)-type alternations
+  were lacuna artifacts or sub-anchor; r510's -TE case is untouched --
+  it rests on slot/register tests, not on same-stem doublets).
+  Medial-bearing variation remains an UPPER bound (lexical neighbours
+  cannot be excluded without readings; CHAIN-RISK flags in Section 3).
+
+  DAMAGE GUARD EFFECT: guards (ii)+(iii) removed 489 occurrences; 31 novel
+  lacuna-truncated forms would otherwise have entered families as fake
+  "spelling variants" -- damage, not orthography, generates much of the
+  apparent variation in the raw token stream.
+
+  LOCALISM VERDICT (with the power caveat: 13 variable multi-site families,
+  2 formula-certified):
+   - upper-bound test (all variable multi-site): DELTA=+0.363 vs null
+     +0.112+/-0.071, p(localism)=0.0017 -- same-site spellings agree more
+     than cross-site BEYOND the permutation null, but this test cannot
+     separate orthographic localism from lexical site-partition (r461)
+     and within-office repetition.
+   - HT dropped: DELTA=-0.030, p(localism)=0.9184 (n_fam=3).
+   - FORMULA-CERTIFIED (identity certain): DELTA=-0.047 vs null +0.066,
+     p(localism)=0.9064; firewalled p=0.9367 -- the clean test does NOT certify spelling
+     localism; consistent with r502 (no certified cult-dialect
+     geography), now at the SPELLING level too.
+   - formula UNIFORMITY view (stable formula families included, n_fam=
+     2): same-site cross-doc pairs 0.500 identical vs cross-site 0.547;
+     DELTA=-0.047, p(localism)=0.9007. (No stable formula family reaches the anchor bar -- the guard leaves SI-RU-TE/I-PI-NA-MA/U-NA-KA-NA-SI at <3 clean occ -- so this coincides with the certified test.)
+
+  CENTRAL-CONVENTION SIDE: 3 multi-site recurring words are spelled
+  IDENTICALLY at every site where they occur (KU-RO x25 {Haghia Triada,Zakros}; MA-DI x4 {Haghia Triada,Phaistos}; *21F-*118 x3 {Khania,Zakros}),
+  led by the chancery total-word KU-RO: 25 clean occurrences, ONE spelling,
+  Haghia Triada and Zakros alike. Cross-site identical shares in the
+  certified formula set: 0.547 raw, 0.745 once edge-morphology pairs are
+  withheld -- shared convention is the default, with low-frequency edge
+  variation on top.
+
+  SUBSCRIPTS: 2 doublet word-pair(s) in total across PA~PA3, PU~PU2,
+  RA~RA2, TA~TA2 (*312-TA~*312-TA₂; SA-RA~SA-RA₂);
+  no pair beats the random-neighbour control at p<0.05; minority-spelling
+  tokens are marginal; within-family alternation count: 1. Subscript
+  choice is, in practice, FIXED per word -- contrastive-leaning, matching
+  r486 ("specialised, not free allographs") -- though the surviving
+  doublets keep the orthographic-variant reading alive at low frequency.
+  Both readings remain open; neither is given a phonological value.
+
+  FIREWALL REMINDER: everything above is sign-sequence orthography; no
+  phonetic, linguistic-affiliation, or substrate claim is made or implied.
