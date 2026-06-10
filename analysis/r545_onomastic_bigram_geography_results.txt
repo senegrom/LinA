@@ -1,0 +1,347 @@
+==============================================================================
+R545 -- ONOMASTIC BIGRAM GEOGRAPHY: ONE PAN-CRETAN NAMING CULTURE,
+        OR REGIONAL NAMING CULTURES?
+==============================================================================
+
+  QUESTION. Name TOKENS are site-faithful (r520) and the name stock has no
+  site-local suffix-morphology signature (r461); the syllabary is pan-Cretan
+  (r524). At the finer, never-tested grain of name FORMATION -- which sign
+  sequences names are BUILT from -- is the administrative onomasticon ONE
+  shared Cretan practice, or do sites carry distinguishable naming cultures?
+  Three grains per site pair: name LENGTH, sign UNIGRAM composition, sign
+  BIGRAM composition; plus the r528 edge machinery (initial onset-class /
+  final vowel shares).
+
+  WHAT IS NEW. r461 tested EDGE morphology (productive 1-/2-sign
+  prefixes/suffixes x site, Cramer's V) and type-sharing; r524 tested the sign
+  INVENTORY over all words; r536 certified the OCP avoidance in the
+  name-shaped tail corpus-wide. None of them compared the INTERNAL sequence
+  composition of the per-site name stocks. R545 is the first
+  bigram-composition geography of the name stock, with size-matched JSD, an
+  audit-mandated within-site split-half baseline, a site-label permutation
+  null, AND a length-controlled variant of every composition test (length is
+  the #1 confound of name statistics, r497 discipline).
+
+  FIREWALL. Naming-practice composition claims only: no affiliation inference,
+  no phonetic reading of any name, no substrate claim. Site = find-spot of the
+  administrative record.
+
+------------------------------------------------------------------------------
+0. POPULATION DEFINITION, GATES, CENSUS
+------------------------------------------------------------------------------
+  corpus records iterated                  : 1721
+  register gate (GORILA series letter, r538 idiom; cult = Z+lowercase):
+     ADMIN-register records                : 1516
+     CULT/object records                   : 205
+  Zakros ID-series gate (r529/r534): 44 ZA<number> page-tablet records
+     enter ADMIN despite support='Stone vessel' (the corrected gate);
+     ZAZb/ZAZg vessel/object records stay CULT.
+
+  token-occurrence exclusions on the way to the name universe:
+     single_sign                                    1817
+     numeral                                        1712
+     ligature                                        439
+     glyph_lacuna (guard ii)                         360
+     star_or_logogram_bearing                        274
+     function_word (operator/formula/toponym)        133
+     cult_register_occurrence                         87
+     boundary_insecure (guard iii)                    63
+     damaged_or_nonclean (guard i)                    10
+
+  PN-SHAPE (r497/r490 convention): multi-sign (>=2) pure-syllabogram word, not
+  an operator / formula word / toponym anchor / cult-read title (exclusion
+  inventory: r477+r536 operators incl. SA-RA/I-RA2/SI-KA, r461 function words,
+  R490 toponym+cult-read sets, R490+r462 libation-formula inventory).
+  Logogram-, ligature- and *NNN-bearing forms are excluded whole (a *NNN
+  interrupts true sign adjacency, r528/r536 convention).
+
+  FREQUENCY: clean corpus-wide occurrence count (both registers, damage guard
+  applied first, so lacuna-truncated tokens never contribute). Population =
+  HAPAX (freq 1) + DOUBLET (freq 2) types -- the r536/r497 name-shaped strata;
+  freq>=3 types are the recurring core (excluded: mixed names/lexicon).
+
+  PN-SLOT evidence (r478 slot lexicon; >=1 clean ADMIN occurrence):
+     entry-initial + quantity-anchored occurrences : 370
+     sealing-class identity-tag occurrences        : 31
+     sole-word-of-record tag occurrences           : 4
+  (entry-initial = nearest preceding substantive token on the line is
+  line-start / numeral / rule / header word -- anything but another PN-shaped
+  word; quantity-anchored = scanning right past dividers, other PN-shaped
+  words and single-sign sigla, the next stopping token is a numeral /
+  commodity / classifier / ligature logogram, one wrapped line allowed. A
+  second name inside the same entry is NOT slot-credited -- conservative.)
+
+  PRIMARY population (slot-gated)  : 282 types  (hapax 250 / doublet 32)
+     dropped: 6 cross-site types ['KI-RA', 'KU-RA', 'MA-KA-I-TA', 'PA-RA', 'QA-NU-MA', 'SI-TU']; 24 freq>=3 recurring types
+  SHAPE population (sensitivity; admin clean PN-shape, no slot gate): 299 types
+     dropped: 6 cross-site types; 24 freq>=3 recurring types
+
+------------------------------------------------------------------------------
+1. PER-SITE NAME POPULATIONS  (research question a)
+------------------------------------------------------------------------------
+  site   slot-gated  (hapax/doublet)   shape-only   status
+  HT        186      (163/ 23)         195      HEADLINE (n>=30)
+  ZA         37      ( 31/  6)          37      HEADLINE (n>=30)
+  KH         15      ( 15/  0)          18      excluded (n<30)
+  PK         11      ( 11/  0)          11      excluded (n<30)
+  PH         11      (  9/  2)          14      excluded (n<30)
+  PE          5      (  5/  0)           5      excluded (n<30)
+  TY          5      (  5/  0)           5      excluded (n<30)
+  KN          4      (  4/  0)           4      excluded (n<30)
+  MA          3      (  2/  1)           4      excluded (n<30)
+  AR          3      (  3/  0)           4      excluded (n<30)
+  GO          1      (  1/  0)           1      excluded (n<30)
+  PY          1      (  1/  0)           1      excluded (n<30)
+
+  HEADLINE sites (>=30 slot-gated name types): HT (n=186), ZA (n=37). All
+  other sites are UNDERPOWERED for distributional comparison at this corpus
+  size and are excluded from the tests (their types are listed in the census
+  only); KN in particular is cult-dominated (KN Za series) and its admin name
+  stock is below the bar -- exactly as the round brief anticipated.
+
+  AUDIT LIST -- ZA name stock (37 types):
+    A-DE, A-DU-KU-MI-NA, A-KU-MI-NA, A-MI-DA-U, A-MI-TA, A-RA-TU, A-TA-NA-TE,
+    A-TA-RE, A-TI-KA-A-DU-KO-MI(x2), DA-I-PI-TA(x2), DU-RE-ZA-SE(x2), E-TO-RI,
+    I-TI-NI-SA, KA-DI(x2), KA-I-RO, KA-KU-NE-TE, KI-NI-MA, KI-RE-ZA, KU-PI,
+    KU-TU-KO-RE, MA-KA-I-SE, MA-KI-DE-TE, MA-ZA, ME-KI-DI, MI-ZA-SE,
+    O-TA-NI-ZA-SE, QA-TI-JU, QE-SI-ZU-E(x2), RA2-RO-RE, RU-MA-TA-SE,
+    SA-MI-DA-E, SI-TE(x2), SI-TE-TU, TA-I-NU-MA-PA, TA-NA-TE, U-JU,
+    WI-RA-RE-MI-TE
+
+  AUDIT LIST (excluded, n<30) -- KH name stock (15 types):
+    A-DA-KI-SI-KA, A-KI-PI-E-TE, A-MA-JA, A-MI, A-SI-SU-PO-A, AU-RE-TE,
+    DE-KI-TI, E-NA-SI, I-JA-PA-ME, KA-NA-NI-TI, PU-DE, QA-TI-KI, U-TA-I-SE,
+    WI-NA-DU, WI-SA-SA-NE
+
+  AUDIT LIST (excluded, n<30) -- PH name stock (11 types):
+    A-MI-DA-O, A-RI(x2), AU-SI-RE(x2), E-TA2-QE, I-SA-RI-KE, JA-DI,
+    PI-RU-E-JU, RA-O-DI-KI, RO-E, SE-SA-PA3, TI-TI-MA
+
+------------------------------------------------------------------------------
+2. GRAIN L -- NAME LENGTH (signs per name type)
+------------------------------------------------------------------------------
+  site      n   mean  med   %len2  %len3  %len4  %len5  %len>=6
+  HT      186   2.97    3    27.4   51.1   18.8    2.7    0.0
+  ZA       37   3.51    3    16.2   35.1   35.1   10.8    2.7
+
+  pairwise KS distance + label-permutation p (one-sided, 2000 perms):
+    HT vs ZA   KS=0.2714   p=0.0020   BH q=0.0020   *
+    GLOBAL site x length-bucket G-test: G=14.20  perm p=0.0030
+
+------------------------------------------------------------------------------
+3. GRAIN U -- UNIGRAM (sign composition), size-matched JSD
+------------------------------------------------------------------------------
+  TEST 1 (inference): larger site subsampled to the smaller n (500 subsamples
+  averaged); null = 2000 site-label permutations of the pooled stocks with 20
+  inner subsamples each (one-sided: divergence above null). TEST 2
+  (calibration): at common m=min(nA//2,nB//2), cross-site JSD (500 draws) vs
+  each site's own two-disjoint-half JSD band (2000 draws) -- the 'same naming
+  culture' reference. JSD: add-0.5 smoothing over the union support, bits.
+
+  TEST 1 -- size-matched permutation test:
+    pair      n_match  JSD_obs   null mu+-sd        z      p     BH q
+    HT vs ZA     37    0.1152   0.0934+-0.0112   +1.95   0.0330  0.0330   *
+
+  TEST 1-LC -- LENGTH-CONTROLLED (r497 discipline: length is the #1
+  name-statistic confound; the larger site is subsampled to the
+  smaller site's LENGTH PROFILE and labels are permuted WITHIN length
+  buckets, so this isolates composition BEYOND the length difference):
+    pair      n_match  JSD_obs   null mu+-sd        z      p     BH q
+    HT vs ZA     37    0.1102   0.0844+-0.0121   +2.14   0.0315  0.0315   *
+
+  TEST 2 -- within-site split-half calibration (common m per pair):
+    pair       m   JSD_cross  selfA mu+-sd (p95)      selfB mu+-sd (p95)      verdict
+    HT vs ZA   18   0.1440    0.1321+-0.0263 (0.1770)   0.1209+-0.0228 (0.1599)   WITHIN both bands
+    HT internal split-half band AT n=37: 0.0942+-0.0189 (p95 0.1275);
+       TEST-1 obs 0.1152 sits at the 14.0% tail of that band -- within the within-site reference
+
+    GLOBAL site x sign G-test (label permutation): G=77.07  p=0.0115
+    POWER: across pairs the permutation null sd is 0.0112-0.0112 bits;
+    a site contrast must shift the size-matched JSD by >= ~2 sd
+    (0.0224-0.0224 bits over null means 0.0934-0.0934) to register at z>=2.
+
+------------------------------------------------------------------------------
+4. GRAIN B -- BIGRAM (adjacent sign pairs), size-matched JSD
+------------------------------------------------------------------------------
+  per-site distinct bigrams and top-5 (type-weighted, variants collapsed):
+    HT     366 pairs over 292 distinct | DA>TA:4, TA>RA:4, RU>MA:4, PI>TA:4, A>RA:3
+    ZA      93 pairs over  80 distinct | ZA>SE:3, A>DU:2, KU>MI:2, MI>NA:2, A>MI:2
+
+  TEST 1 (inference): larger site subsampled to the smaller n (500 subsamples
+  averaged); null = 2000 site-label permutations of the pooled stocks with 20
+  inner subsamples each (one-sided: divergence above null). TEST 2
+  (calibration): at common m=min(nA//2,nB//2), cross-site JSD (500 draws) vs
+  each site's own two-disjoint-half JSD band (2000 draws) -- the 'same naming
+  culture' reference. JSD: add-0.5 smoothing over the union support, bits.
+
+  TEST 1 -- size-matched permutation test:
+    pair      n_match  JSD_obs   null mu+-sd        z      p     BH q
+    HT vs ZA     37    0.1968   0.1853+-0.0044   +2.63   0.0100  0.0100   *
+
+  TEST 1-LC -- LENGTH-CONTROLLED (r497 discipline: length is the #1
+  name-statistic confound; the larger site is subsampled to the
+  smaller site's LENGTH PROFILE and labels are permuted WITHIN length
+  buckets, so this isolates composition BEYOND the length difference):
+    pair      n_match  JSD_obs   null mu+-sd        z      p     BH q
+    HT vs ZA     37    0.1985   0.1841+-0.0065   +2.22   0.0150  0.0150   *
+
+  TEST 2 -- within-site split-half calibration (common m per pair):
+    pair       m   JSD_cross  selfA mu+-sd (p95)      selfB mu+-sd (p95)      verdict
+    HT vs ZA   18   0.1913    0.1863+-0.0073 (0.1983)   0.1837+-0.0125 (0.2041)   WITHIN both bands
+    HT internal split-half band AT n=37: 0.1854+-0.0072 (p95 0.1969);
+       TEST-1 obs 0.1968 sits at the 5.1% tail of that band -- within the within-site reference
+
+    GLOBAL site x bigram G-test (label permutation): G=377.08  p=0.0010
+    POWER: across pairs the permutation null sd is 0.0044-0.0044 bits;
+    a site contrast must shift the size-matched JSD by >= ~2 sd
+    (0.0087-0.0087 bits over null means 0.1853-0.1853) to register at z>=2.
+
+  LOCALIZATION of certified bigram divergences (descriptive; full
+  stocks, smoothed; counts are type-weighted bigram occurrences):
+    HT vs ZA -- top contributing bigrams:
+      ZA>SE      HT:0   ZA:3     contrib=0.00457 bits
+      SI>TE      HT:0   ZA:2     contrib=0.00291 bits
+      NA>TE      HT:0   ZA:2     contrib=0.00291 bits
+      KA>I       HT:0   ZA:2     contrib=0.00291 bits
+      A>TA       HT:0   ZA:2     contrib=0.00291 bits
+      A>MI       HT:0   ZA:2     contrib=0.00291 bits
+      A>DU       HT:0   ZA:2     contrib=0.00291 bits
+      TA>RA      HT:4   ZA:0     contrib=0.00159 bits
+
+------------------------------------------------------------------------------
+5. COARSE GRAIN -- WORD-EDGE CLASS COMPOSITION (r528 edge machinery)
+------------------------------------------------------------------------------
+  word-INITIAL onset-class shares (% of name types; V = vowel-only sign):
+  site      n      V    LAB    COR    DOR    PAL    CPX
+  HT      186    15.1   16.1   40.9   26.3    1.6    0.0 
+  ZA       37    35.1   16.2   24.3   24.3    0.0    0.0 
+
+  word-FINAL vowel shares (% of name types):
+  site      n      a      e      i      o      u   diph
+  HT      186    37.1   16.7   23.7    4.8   17.7    0.0 
+  ZA       37    24.3   45.9   13.5    2.7   13.5    0.0 
+
+  top word-FINAL SIGNS per site (descriptive; collapsed variants):
+    HT    (n=186)  TA:15, NA:13, JA:12, TI:12, RE:11, RA:11, NE:7, RU:7
+    ZA    (n= 37)  TE:6, SE:5, RE:3, NA:2, TA:2, TU:2, DI:2, ZA:2
+
+  pairwise TVD + label-permutation p, plain AND length-stratified
+  (2000 perms; the stratified p guards the r497 length confound):
+    pair      initial-cls TVD      p   p_lenctl    final-vow TVD      p   p_lenctl
+    HT vs ZA      0.2017      0.0895*  0.1384      0.2928      0.0050*  0.0145
+    (BH q<0.10 within each plain battery marked *)
+
+------------------------------------------------------------------------------
+6. SENSITIVITY BATTERY (bigram grain, TEST 1 p-values)
+------------------------------------------------------------------------------
+  S1 VARIANTS DISTINCT: subscript signs kept separate (RA2 != RA etc.) -- if a
+  'difference' appears only here, it is ORTHOGRAPHIC (r538's domain), not
+  onomastic. S2 HAPAX-ONLY: doublets dropped (the ~98%-name stratum of r461).
+  S3 SHAPE POPULATION: the slot gate removed (any clean admin PN-shaped
+  hapax/doublet type) -- tests whether the slot gate drives the result.
+
+    pair      S1 variants-distinct    S2 hapax-only        S3 shape-pop
+    HT vs ZA   z=+2.47 p=0.0125     z=+2.15 p=0.0245   z=+2.72 p=0.0055
+
+------------------------------------------------------------------------------
+7. VERDICT  (research question e)
+------------------------------------------------------------------------------
+  REGIONAL TEXTURE -- the testable pair(s) separate; decomposition:
+
+    LENGTH grain certified : HT-ZA p=0.0020
+    unigram grain: HT-ZA raw z=+1.95 p=0.0330 | LENGTH-CONTROLLED
+       z=+2.14 p=0.0315 q=0.0315  -> survives length control (composition beyond length)
+    bigram grain: HT-ZA raw z=+2.63 p=0.0100 | LENGTH-CONTROLLED
+       z=+2.22 p=0.0150 q=0.0150  -> survives length control (composition beyond length)
+    edge grain certified: HT-ZA final-vowel (length-stratified p=0.0145 -> length-independent)
+    split-half at common m: every cross-site JSD sits WITHIN both
+    sites' own split-half bands -- the texture is a SMALL shift,
+    resolvable by the matched permutation test, not a different
+    naming system.
+
+  COHERENCE CHECK. The texture is credible only where it (i) shows in more
+  than one grain, (ii) survives the variants-distinct / hapax-only /
+  shape-population sensitivities (Section 6), and (iii) survives the length
+  control where it claims to be compositional. Anything failing those is
+  logged, not claimed.
+
+  power + scope statement (honesty): only 1 site pair(s) reach the
+  30-type bar (KH n=15, PH n=11, KN n=4 are below it), so 'regional
+  naming cultures' as a GENERAL claim is untestable at this corpus
+  size; what is testable is the HT-vs-ZA contrast. The permutation
+  null sds (Sections 3-4) put the minimum detectable shift at ~2 sd;
+  smaller real differences would be invisible. Any 'one culture'
+  reading is a statement AT THIS POWER, not a proof of identity.
+
+------------------------------------------------------------------------------
+7b. RELATION TO PRIOR ROUNDS
+------------------------------------------------------------------------------
+  r461 (suffix level): r461's affix x site battery on the FULL name pool found
+  only weak association (Cramer's V mostly <0.1, with the -TE-final row its
+  strongest cell, V=0.13, OTHER-site-driven) and concluded a shared
+  name-formation system. R545 REVISES that picture at the compositional grain
+  for the one testable non-HT archive: the slot-gated ZA name stock differs
+  from HT's in LENGTH (KS p~0.002: ZA names run longer) and in FINAL-VOWEL
+  profile (ZA strongly E-final-heavy), with the unigram/bigram JSD separations
+  to be read through the length control above. r461 did not see this because
+  (i) its pool mixed registers and *NNN-flagged forms and was not
+  damage-guarded, (ii) its site test was per-affix (each edge sign tested
+  alone, never the joint profile), and (iii) its Jaccard machinery tested type
+  SHARING, not composition.
+
+  r524 (sign repertoires): r524 found Zakros ENRICHED in the signs E, ZA, SE,
+  MI and depleted in KA over ALL words, and filed that as a 'genre/onomastic
+  mix' usage skew on a shared inventory. The r545 localization table (ZA>SE,
+  SI>TE, NA>TE, A>MI bigrams; the E-final excess) shows that usage skew lives
+  INSIDE the slot-gated name stock too -- the two results cohere: one shared
+  syllabary (r524 stands), but the ZA archive writes name-forms with a
+  measurably different sign-profile.
+
+  THE HONEST AMBIGUITY (r510/r538 discipline): with a hapax-heavy name stock,
+  a site-local administrative INFLECTION or name-extension convention
+  (-E-class finals: -TE/-SE/-RE on name stems, the r510 -TE question) is
+  observationally EQUIVALENT to a different naming culture: both produce
+  longer, E-final-heavy written name-forms. r538's variant analysis firewalled
+  final-only alternations for exactly this reason. So the certified claim is
+  about the WRITTEN NAME-FORM stock of the ZA ledgers vs HT's -- a real
+  regional scribal/onomastic texture -- and NOT a proof that the underlying
+  anthroponymy differed. Both readings remain live; the texture itself is the
+  certified fact.
+
+  FIREWALL RESTATED: every statement above is about the distributional
+  composition of name-shaped sign sequences in administrative documents. No
+  name is read, no meaning assigned, and nothing here bears on the
+  language-affiliation question (~16% posterior, untouched).
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+  NAME POPULATION: 282 hapax+doublet PN-slot types on admin documents
+  (damage-guarded, function/formula/toponym words excluded, Zakros ID-series
+  gate active). Testable sites (>=30 types): HT n=186, ZA n=37; KH (n=15), PH
+  (n=11), KN (n=4) and all minor sites are below the power bar and excluded
+  (stated, not hidden).
+
+  THREE-GRAIN RESULT (size-matched JSD vs 2000-permutation null + split-half
+  calibration): LENGTH -- 1/1 pairs certified (HT-ZA KS p=0.0020); UNIGRAM --
+  HT-ZA z=+1.95 p=0.033; BIGRAM -- HT-ZA z=+2.63 p=0.010; LENGTH-CONTROLLED
+  composition -- uni HT-ZA z=+2.14 p=0.031; big HT-ZA z=+2.22 p=0.015;
+  split-half: 0/2 pair-grain cells above both within-site bands; global
+  G-tests: unigram p=0.0115, bigram p=0.0010; edge grain (final vowel,
+  length-stratified where certified): 1/1 pairs.
+
+  VERDICT: REGIONAL TEXTURE. HT-vs-ZA only (the sole testable pair): the ZA
+  ledger name stock is certifiably different TEXTURE -- longer names, an
+  E-final-heavy profile (length-independent), and a sign-composition shift
+  that SURVIVES length control -- cohering with r524's ZA sign-usage skew,
+  while the split-half calibration shows it is a SMALL shift, not a different
+  naming system. A site-local name-extension/inflection convention (r510 -TE
+  class) is an equivalent reading of the same signal; naming-culture vs
+  scribal-convention cannot be separated on hapax names. KH/PH/KN are
+  underpowered, so pan-Cretan uniformity across the island is NOT refuted --
+  what is established is one certified regional contrast in written name-form
+  texture. Descriptive only; no affiliation claim.
+
+==============================================================================
+END R545
+==============================================================================
