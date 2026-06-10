@@ -952,9 +952,167 @@ disciplined NULLs are the empirical confirmation that the descriptive program
 is comprehensive — further probes return "no more structure," not new finds.
 Affiliation untouched ([0.05-0.30], R491).
 
+## 20. r526-r533 fresh-angles wave (complete) — the chancery is an HT house system
+
+Eight previously-unmined angles (git rounds 550-557). The wave's organizing
+result — converged on by two rounds from opposite directions — is a major
+REFRAME of the chancery headline:
+
+- **r529 (leave-HT-out stress test) — the wave's most consequential round.**
+  ~80% of admin records are Haghia Triada; r485's holdout was random by-tablet,
+  never by-site. Verdicts: the entry template PN<CLF<COM<NUM **GENERALIZES**
+  (non-HT C=0.9878, perm p=0.0002; HT-trained order predicts non-HT entries
+  99.2%); the libation pericope **GENERALIZES** (C=1.0 across 8+ sites, zero
+  HT); KU-RO closure is **UNDERPOWERED** outside HT (25/26 testable sections
+  are HT); and the operator inventory is **HT-ONLY as a system** — KI-RO 0/12,
+  PO-TO-KU-RO 0/2, SA-RA2 0/20 non-HT documents; only KU-RO (2 docs) and A-DU
+  (3 docs) cross sites. The commodity ladder is PARTIAL (grain-top and
+  livestock/textile-bottom generalize; the middle is HT-shaped — aromatics
+  rank 1 outside HT via Khania CYP). **Data-guard discovery:** all 44 Zakros
+  tablet-series records (ZA1-ZA33) are support-mistagged 'Stone vessel' in
+  lineara.xyz — every support-gated population had silently excluded the
+  second-largest non-HT ledger archive (standing guard alongside R464).
+- **r533 (archive flow reconciliation) — operators are coherent magnitude
+  TIERS, not a flow system:** KI-RO (median 1) < plain entries (4) ≲ SA-RA2
+  (10) ≪ KU-RO (87) (p=0.0007), but the commodity x operator matrix is mostly
+  EMPTY; KI-RO presence is FLAT across commodities (p=0.98 — deficit recording
+  follows the DOCUMENT, not the commodity); the flow identity (assessed =
+  delivered + owed) is testable-clean N=0 and exists as a document genre
+  exactly once (HT88, NEAR). At Khania the operator system is ABSENT (0/74
+  quantity tablets vs ~15 expected, P(0)=0.0005). **State the chancery as
+  "the HT chancery" — one site's house practice — never as "Linear A
+  administration."**
+- **r527 (arithmetic error typology):** the 61.5% KU-RO closure baseline
+  reproduces exactly; misses decompose into a fraction-layer near-miss band
+  (residuals ±1/4, ±1/2, ±3/4) + small ±1-2 slips (massively non-random,
+  p=0.0005) + structurally-shaped large misfits. Integer arithmetic was
+  competent; FRACTIONS were the hard part. Omitted-line/place-value readings
+  do NOT beat chance (anecdotal only).
+- **r526 (numeral roundness forensics) — informative null:** NO Near-Eastern
+  assessed-quota signature at the operator level; round numbers are an
+  entry-layer recording habit that propagates into totals; KI-RO deficits lean
+  ragged/fractional (exact arrears, N=8 underpowered). GRA is the round pole
+  (+20.7 pts, p=0.014, suggestive only).
+- **r532 (number agreement) — the isolating prediction PASSES its falsifiable
+  test:** no number agreement anywhere it had to appear (0/13 form-families;
+  the two nominal signals are dispatched by surrogate/consistency controls;
+  positive controls prove the machinery works). Quantity is carried wholly by
+  the explicit numeral.
+- **r528 (vowel harmony + OCP):** NO vowel harmony (18/18 cells null), no
+  dissimilation — but a genuine new structural fact: an OCP-like DEFICIT of
+  identical-onset adjacent syllables in lexicon composition (types z=-3.4,
+  tokens z≈-5.1, both registers, survives sensitivity), identity-specific
+  (no place-class OCP), adjacency-driven not arrangement-driven.
+- **r531 (quantitative-linguistics laws):** Zipf-Mandelbrot s=0.88 [0.86,0.92]
+  (below the ~1.0 running-text anchor), Heaps β≈0.88-0.95 (open onomasticon),
+  Menzerath null at word level, operators disperse like function words while
+  names are document-bursty. The laws type the CORPUS as a names+commodities
+  ledger — consistent with R463, claiming nothing about the language.
+- **r530 (logography index):** 0.449 [0.42,0.48] overall with a steep support
+  gradient — libation 0.15 < tablets 0.43 < roundels 0.69 < nodules 0.87
+  (p=3.3e-4; all pairwise Holm-significant); documents are far purer than a
+  token-shuffle null; where a spelled word and a logogram share a line the
+  word comes FIRST 159/160 times (the R478 template seen from the logography
+  side). Logography is an ACCOUNTING TECHNOLOGY, register-conditioned.
+  Inventory-level CH ~19% → LinA ~40% logogram share (script-tradition,
+  firewalled).
+
+## 21. r534-r541 follow-up wave (complete) — the pan-Cretan vs site-local partition
+
+Eight follow-ups (git rounds 558-565; a PC crash mid-wave killed three agents
+whose complete on-disk artifacts were salvaged and committed centrally). The
+organizing picture the two waves jointly establish: **Linear A splits into a
+PAN-CRETAN layer that travels with the script — syllabary (R524), entry
+template (r529/r534), orthographic convention (r538), METROLOGY (r541) — and
+SITE-LOCAL accounting regimes (HT chancery; KH roundel-receipts; ZA third
+regime).**
+
+- **r534 (Zakros corrected archive):** ZA is a **THIRD ADMINISTRATIVE
+  REGIME** — the shared ledger format (template C=0.9549, p=0.0002; a
+  line-initial KU-RO+numeral in the canonical slot on ZA15b) written over its
+  OWN economy: wine-led by quantity (252/517 units, 49%), a caprid sideline, a
+  VIN-ligature family (VIN+RA/VIN+KA) DISJOINT from HT's (VIN+WA/VIN+SA),
+  vocabulary overlap J(ZA,HT)=0.0145 far below the within-HT split-half null,
+  logography 0.272 < HT 0.376. The chancery is absent (SA-RA2 P(0)=0.017 and
+  KU-RO-frequency P(<=1)=0.019 beyond sampling). **Correction:** ZA15b's KU-RO
+  does NOT close on the surviving text (residual 75, damaged face) — r529's
+  "closes EXACT" note is superseded; ZA closure arithmetic stays OPEN (n=1).
+- **r541 (fraction geography):** metrology is **PAN-CRETAN** — 18 fraction
+  signs at 13 sites (two off-Crete); HT holds only 52% of fraction tokens,
+  BELOW its corpus share; the spine head {1/2, 1/4} is present at every major
+  site; spine signs co-occur within documents at 6 sites (Petras PE2 carries
+  the full 1/2+1/4+1/8 triple). 98% of non-HT fraction-using admin docs carry
+  NO operator: **metrology travels with the script; the chancery merely
+  consumed it.** The strong two-tier reading (signs pan-Cretan / system
+  HT-bound) is REJECTED. KH's raw 50% fraction rate collapses to composition
+  under banding (p=0.51).
+- **r538 (orthographic standardization):** spelling is substantially
+  CONVENTIONALIZED — standardization index 0.751 raw / 0.807
+  inflection-firewalled / 0.895 with initial-edge withheld; 20/42 families
+  never vary. NO certifiable orthographic localism: the apparent within-site
+  advantage collapses without HT and is NULL in the identity-certain libation
+  set; KU-RO is spelled identically at HT and ZA. Subscript signs
+  (RA2/PA3-type) are FIXED PER WORD — contrastive-leaning, not free
+  allographs. The lacuna guard (U+1076B) removed 489 occurrences and 31
+  truncated forms that would otherwise read as fake variants — damage handling
+  is load-bearing.
+- **r535 (chancery hands):** within HT the chancery is **GENERAL PRACTICE,
+  not a scribal sub-office** — operator tablets land on 17 hands vs 17.7
+  expected under proportional reassignment (p=0.46); Gini 0.511 vs null 0.454
+  (p=0.19). Qualifier: attribution coverage is itself operator-biased (70% vs
+  41%, Fisher p=0.0007), so all hand-level claims describe the attributed
+  subset only.
+- **r536 (OCP decomposition):** the r528 avoidance is ADJACENCY-LOCAL,
+  frequency-proportional across onsets (no single consonant drives it), and
+  CERTIFIED only in the hapax tail (~90% PN-shaped per R497; 83% of eligible
+  pairs) — directionally present in the formula/doublet strata, UNRESOLVED in
+  the small recurring core. Do NOT harden into "a phonotactic grammar of the
+  lexicon"; a NAMING-STOCK reading is the leading alternative (citable
+  sentence in the r536 results).
+- **r537 (opaque function clustering):** held-out validation gate PASSED
+  (six-class micro 0.576 vs null 0.424, z=+5.2; slot-granularity 0.672 vs
+  0.489, z=+6.1); 21 of 65 testable opaque types receive VALIDATED slot-class
+  assignments (all WHAT-slot: NI, TE, KI, O, DI, RE, *312, *316, *322,
+  *131B...). Coverage update (hedged): types 6.5/71.6/21.9 → **6.5/73.3/20.2**;
+  token-level opaque 39.0% → **31.3%**. The honest bound: 209/274 opaque types
+  sit below the occ>=3 floor — the maximum achievable gain is ~5 points; **the
+  opaque tail is DATA-bounded, not method-bounded.**
+- **r539 (quantity mixtures) — informative null:** every fittable commodity is
+  a SINGLE scale regime (conservative declaration rule; the Mesopotamian
+  ration-vs-harvest bimodality does NOT replicate); scale structure lives in
+  the operator tiers (medians 1 < 3 < 10 < 78, independently matching r533).
+  VIR control confirms.
+- **r540 (law of abbreviation):** frequency buys shortness only in the
+  functional stratum (operators+formula ρ=-0.58) — the open onomasticon
+  cannot compress (ρ=-0.15). NO in-situ truncation: repeated mentions are
+  written IN FULL. The sealing-tag-initial hypothesis tested WEAK/UNSTABLE —
+  treat as UNPROVEN (the round's own stricter section-5 verdict governs over
+  its bottom-line phrasing).
+
+Net of the two waves: the descriptive model gains its sharpest organizing
+distinction — ONE shared script-format-metrology culture, THREE (at least)
+site-local accounting regimes — plus a typology hardened by passed
+falsifiable tests (no number agreement; no vowel harmony), one genuine new
+lexicon-structure fact (the OCP deficit, read as a naming-stock fact), a
+validated ~2-point reduction of the opaque share, and two standing data
+guards (the R464 numeral rule; the Zakros support-tag rule). Affiliation
+untouched throughout ([0.05-0.30], R491) — every result above is descriptive
+and firewalled.
+
 ---
 
-*Authoritative as of git round R525 (commit chain through 49c1685;
+*Authoritative as of git round R565 (commit chain through f0aaaf9; supersedes
+the R525/R519/R511/R502/R494/R490/R487/R484/R480/R475/R452/R417 chain
+references below). The R491 audit re-bounds the affiliation posterior to a
+prior-dominated [0.05-0.30] range; the R503-R519 propose-and-test batches
+confirm the function-vs-reading dichotomy; the r526-r541 waves (§§20-21)
+establish the pan-Cretan-vs-site-local partition, reframe the chancery as an
+HT house system, characterize Zakros as a third regime, and update coverage
+to 6.5/73.3/20.2 (token-level opaque 31.3%). Descriptive findings are robust
+(with R489 confidence bounds); the affiliation inference is a ~16%-posterior
+(range) hypothesis.
+
+(prior footer:) Authoritative as of git round R525 (commit chain through 49c1685;
 supersedes the R519/R511/R502/R494/R490/R487/R484/R480/R475/R452/R417 chain
 references below). The R491 audit re-bounds the affiliation posterior to a
 prior-dominated [0.05-0.30] range; the R503-R519 propose-and-test batches

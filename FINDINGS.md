@@ -2074,6 +2074,54 @@ flow, no entry-sort, A- not a morpheme); the repeated disciplined NULLs are the
 empirical confirmation that the descriptive program is comprehensive — further
 probes return "no more structure," not new finds.
 
+**Rounds 526-541 fresh-angles + follow-up waves (June 2026, git rounds 550-565)
+— the pan-Cretan vs site-local PARTITION.** Sixteen previously-unmined angles
+across two waves. The organizing result: **Linear A splits into a PAN-CRETAN
+layer that travels with the script — the syllabary (R524), the entry template
+(r529: non-HT C=0.9878, p=0.0002; HT-trained order predicts non-HT entries
+99.2%), orthographic convention (r538: standardization 0.75-0.90, no
+certifiable localism, KU-RO spelled identically at HT and ZA), and METROLOGY
+(r541: 18 fraction signs at 13 sites, HT below its corpus share, spine
+{1/2,1/4} at every major site, 98% of non-HT fraction docs operator-free) —
+and SITE-LOCAL accounting regimes.** The chancery operators (KU-RO/KI-RO/
+SA-RA2/PO-TO-KU-RO) are an **HT HOUSE SYSTEM** (r529: 0/12, 0/2, 0/20 non-HT
+docs; r533: Khania 0/74 vs ~15 expected, P(0)=0.0005) — say "the HT chancery,"
+never "Linear A administration" — and within HT it is GENERAL PRACTICE, not a
+scribal sub-office (r535: 17 hands vs 17.7 expected; attribution-bias
+qualifier). **Zakros is a THIRD REGIME** (r534): the shared format (template
+C=0.9549; KU-RO in the canonical slot) over its OWN wine-led economy (49% of
+attributed quantity; a VIN-ligature family disjoint from HT's; vocabulary
+overlap far below the within-HT split-half null); its one KU-RO section does
+NOT close on the surviving text (supersedes r529's note; ZA closure OPEN,
+n=1). Discovered en route: all 44 ZA tablet-series records are
+support-mistagged 'Stone vessel' in lineara.xyz (standing data guard alongside
+R464). Other results: operators are coherent magnitude TIERS not a flow
+system (r533: medians 1<4<10<87; flow identity a document genre attested
+once, HT88); KU-RO arithmetic is competent with FRACTIONS the hard part
+(r527: misses are ±1/4..3/4 near-misses + slips, p=0.0005; no place-value/
+omitted-line evidence); NO assessed-quota roundness signature (r526: round
+numbers are an entry-layer habit; KI-RO = exact ragged arrears); NO number
+agreement (r532: 0/13 families, positive controls pass — the isolating
+prediction PASSES its falsifiable test); NO vowel harmony (r528: 18/18 null)
+but a genuine OCP-like identical-onset deficit that decomposes as a
+NAMING-STOCK fact (r536: certified only in the ~90%-PN-shaped hapax tail,
+adjacency-local, frequency-proportional — do not harden into a phonotactic
+grammar); the quantitative-linguistics laws type the corpus as a
+names+commodities ledger (r531: Zipf s=0.88, Heaps β≈0.88-0.95; operators
+disperse like function words); abbreviation pressure compresses only the
+functional stratum (r540: ρ=-0.58 vs -0.15; repeated mentions written IN
+FULL; sealing-tag-initial UNPROVEN); logography is an accounting technology
+with a steep register gradient (r530: libation 0.15 < tablets 0.43 < roundels
+0.69 < nodules 0.87; CH ~19% → LinA ~40% inventory-level, firewalled); every
+commodity is a SINGLE scale regime (r539: no ration-vs-harvest bimodality;
+scale lives in the operator tiers); and the validated function-clustering
+update trims coverage to **6.5% read / 73.3% function-assigned / 20.2% opaque
+(types), token-level opaque 39.0% → 31.3%** (r537: held-out gate passed,
+z=+5.2/+6.1; 21 opaque types get slot-classes; 76% of the opaque tail is
+below the data floor — DATA-bounded, not method-bounded). Affiliation
+untouched throughout ([0.05-0.30], R491); every result descriptive and
+firewalled.
+
 ---
 
-*Last updated: 2026-06-02 (Rounds 410-525; critical self-audit + high-power re-analysis + 9 discovery batches; supersedes earlier headline framing of the chain-composite, AUC, and RU-KI-TO-anchor claims; R446 corrects the R444 lexical-core denominator; R453 corrects the R446 *324-DI-RA chancery framing; R466 corrects the SE-TO-I-JA anchor to a Prassa cult vessel; R461 re-seats the -(J)E signal as a minor subset of a broad final-E class; R480 corrects the R378/R457 Khania-textile-hub claim to a roundel-baseline artefact; R481 frames LinA->LinB as administrative continuity-with-reforms, firewalled from the linguistic-affiliation question; R485 shows the entry-template generalises out-of-sample at 99% while document-level structure does not; R489 gives bootstrap CIs that flag the KU-RO closure rate and commodity-basket modularity as the fragile headlines; R490 scores corpus coverage at ~6% types read / 72% function-assigned / 22% opaque; R491 re-bounds the affiliation posterior to a prior-dominated [0.05-0.30] range and flags it as defensible-to-generous, to be leaned on LESS not more; R500 shows admin is the lexically sealed register and cult the permeable one; R502 finds NO resolvable cult-dialect geography, partially correcting the R443 cult-dialect-layer framing; the R503-R511 propose-and-test batch demonstrates a sharp dichotomy -- class/function/metrology hypotheses are testable and sometimes pass (vessel-class, measure/count split, SA-RA2 header, 3 more fractions, OLE bulk/trace, -TE) while every specific phonetic/lexical reading of an opaque item fails its null (0/10 word-meanings, 0/26 phonetic readings, 0 new toponyms); the R512-R519 batch 2 deepens it -- 2 more divisible measures + VIR-adjunct functions + a LIST/ROSTER genre pass, while the phonetic frontier returns NULL to EXHAUSTION across LinB+Anatolian+Semitic+Hurrian transfer, theonyms (Asherah fails strict), and operator etymologies (KU-RO=Semitic 'all' at chance); the R520-R525 structural probes return mostly NULL/confirmation -- pan-Cretan syllabary (R524), no calendar (R522), no traceable transaction-flow (R520, archive = independent snapshots), no entry-sort (R525), A- a frequent onset not a prefix (R523), and the fraction system a sparse binary-spine-on-/40-grid (R521) -- i.e. no hidden additional structure, the empirical signature of a comprehensive descriptive program)*
+*Last updated: 2026-06-10 (Rounds 410-541; critical self-audit + high-power re-analysis + 9 discovery batches; supersedes earlier headline framing of the chain-composite, AUC, and RU-KI-TO-anchor claims; R446 corrects the R444 lexical-core denominator; R453 corrects the R446 *324-DI-RA chancery framing; R466 corrects the SE-TO-I-JA anchor to a Prassa cult vessel; R461 re-seats the -(J)E signal as a minor subset of a broad final-E class; R480 corrects the R378/R457 Khania-textile-hub claim to a roundel-baseline artefact; R481 frames LinA->LinB as administrative continuity-with-reforms, firewalled from the linguistic-affiliation question; R485 shows the entry-template generalises out-of-sample at 99% while document-level structure does not; R489 gives bootstrap CIs that flag the KU-RO closure rate and commodity-basket modularity as the fragile headlines; R490 scores corpus coverage at ~6% types read / 72% function-assigned / 22% opaque; R491 re-bounds the affiliation posterior to a prior-dominated [0.05-0.30] range and flags it as defensible-to-generous, to be leaned on LESS not more; R500 shows admin is the lexically sealed register and cult the permeable one; R502 finds NO resolvable cult-dialect geography, partially correcting the R443 cult-dialect-layer framing; the R503-R511 propose-and-test batch demonstrates a sharp dichotomy -- class/function/metrology hypotheses are testable and sometimes pass (vessel-class, measure/count split, SA-RA2 header, 3 more fractions, OLE bulk/trace, -TE) while every specific phonetic/lexical reading of an opaque item fails its null (0/10 word-meanings, 0/26 phonetic readings, 0 new toponyms); the R512-R519 batch 2 deepens it -- 2 more divisible measures + VIR-adjunct functions + a LIST/ROSTER genre pass, while the phonetic frontier returns NULL to EXHAUSTION across LinB+Anatolian+Semitic+Hurrian transfer, theonyms (Asherah fails strict), and operator etymologies (KU-RO=Semitic 'all' at chance); the R520-R525 structural probes return mostly NULL/confirmation -- pan-Cretan syllabary (R524), no calendar (R522), no traceable transaction-flow (R520, archive = independent snapshots), no entry-sort (R525), A- a frequent onset not a prefix (R523), and the fraction system a sparse binary-spine-on-/40-grid (R521) -- i.e. no hidden additional structure, the empirical signature of a comprehensive descriptive program; the r526-r541 waves establish the pan-Cretan-vs-site-local partition -- the chancery reframed as an HT house system (r529/r533, general practice within HT per r535), Zakros characterized as a third administrative regime (r534, with the ZA support-tag data guard), metrology shown pan-Cretan (r541), orthography shown convention-shared (r538), the isolating typing passing its number-agreement falsification test (r532), an OCP-like identical-onset deficit certified in the name-shaped tail (r528/r536), and coverage updated to 6.5/73.3/20.2 with token-level opacity 31.3% under a passed held-out validation gate (r537))*
