@@ -1,0 +1,380 @@
+==============================================================================
+R553 -- COVERAGE SCORECARD V2
+       the definitive READ / FUNCTION / OPAQUE accounting under all
+       corrected gates (ZA register gate + r537 validated slot classes
+       + r547 damage rules), with per-regime coverage and the bound
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed=553; bootstrap B=2000, document-clustered (face letters a-f merged
+into physical documents: 1606 clusters); percentile 95% CIs.
+
+TIERS (R490, unchanged): READ = a defensible phonetic/semantic VALUE
+(standard scholarly readings only); FUNCTION = a recovered ROLE/SLOT,
+no value; OPAQUE = neither.  Tier order READ > FUNCTION > OPAQUE; each
+unit lands in exactly one tier.  R464 numeral guard active throughout.
+FIREWALL: coverage accounting only -- the r537 moves are slot-behaviour
+labels entering FUNCTION with calibrated error rates; READ is never
+grown by any step of this round; no affiliation claim anywhere.
+
+NEW in r553: the INTEGRATED v2 (no prior round combined all three
+corrections in one table); per-site / per-regime coverage (first time
+computed); the sign-token pronounceability line; the forward bound
+restated on v2 denominators.
+
+==============================================================================
+1.  V1 EXACT REPRODUCTION + INSTRUMENT ANCHORS (stop-the-line gate)
+==============================================================================
+
+  Every imported instrument is re-derived fresh and checked against its
+  published source figures (R490 v1; r537 Sections 6-7; r547 Section 6;
+  r534/r543 gate censuses).  ANY failure would invalidate the round.
+
+  [PASS] v1 TYPE 1252=81/897/274
+  [PASS] v1 TOKEN 3610=570/1631/1409 (+1705 numerals)
+  [PASS] v1 SIGN 305=120/92/93 (59 syll/129 logo/117 star)
+  [PASS] v1 SIGN occurrences 4777/733/747
+  [PASS] v1 DOC 1721=59/1518/144
+  [PASS] v1 GENRES LIBATION=238 LEDGER=191 UNCLASS=154 SEAL_TAG=854
+  [PASS] ZA gate = 44 records, all site=Zakros support='Stone vessel'
+  [PASS] r543 series gate: strict-parse 1698, ADMIN 1515, TABxStoneVessel 44
+  [PASS] r537 moved types: all 21 OPAQUE in v1; token sum 280; six sum 26
+  [PASS] r537 slot line @D0: types 81/918/253, tokens 570/1911/1129
+  [PASS] r537 six-class line @D0: types 81/899/272
+  [PASS] r537 floor @D0: opaque 184 hapax / 25 occ2 / 65 occ>=3 (1175 tok)
+  [PASS] r547 D1 (V1): types 1237 @6.5/71.4/22.1; tokens 3591 @15.9/44.9/39.2
+  [PASS] r547 D2 (V2): types 871 @8.6/67.7/23.7; tokens 2648 @15.5/45.2/39.3
+  [PASS] doc level invariant under r537 moves (structural)
+
+  ALL 15 ANCHORS PASS: v1 is reproduced EXACTLY (as r537/r547 also
+  managed); the r537 and r547 published variant lines are reproduced
+  EXACTLY; the ZA-44 and r543 series gates census-match.  The v2
+  integration below therefore starts from the certified baseline.
+
+  v1 baseline (R490, published):
+    SIGN   305 = 120 READ (39.3%) / 92 FUNC (30.2%) / 93 OPAQUE (30.5%)
+    TYPE  1252 =  81 READ (6.5%) / 897 FUNC (71.6%) / 274 OPAQUE (21.9%)
+    TOKEN 3610 = 570 READ (15.8%) / 1631 FUNC (45.2%) / 1409 OPAQUE (39.0%)
+           (+1705 numeral tokens = 32.1% of 5315 content tokens; READ+QTY 42.8%)
+    DOC   1721 =  59 READ (3.4%) / 1518 FUNC (88.2%) / 144 OPAQUE (8.4%)
+
+==============================================================================
+2.  THE DELTA LEDGER -- one correction at a time, each delta attributed
+==============================================================================
+
+  STEP (i) + ZA REGISTER GATE (r529/r534; closed-set per r543).
+  The 44 ZA tablet-series records (support-mistagged 'Stone vessel')
+  are re-registered as LEDGER documents (genre features computed with
+  support='Tablet').  The corpus-level TYPE/TOKEN/SIGN tallies never
+  consulted the support field, so this step moves them by EXACTLY ZERO
+  (verified: identical counters).  What it moves is the REGISTER axis:
+
+    genre of the 44 gated records, pre-gate : LIBATION=42, UNCLASSIFIABLE=2
+    genre of the 44 gated records, post-gate: LEDGER=26, NAMED_ALLOC=6, UNCLASSIFIABLE=12
+    DOC tier delta: READ +0, FUNCTION -9, OPAQUE +9
+    The movement is a CORRECTION, not a loss: the mistagged support had
+    auto-classified every gated record LIBATION (a mistag-created genre);
+    on content, 10 damage-gutted tablets carry no positive ledger
+    signature and lose the auto-genre; 9 land OPAQUE-DOC (the fully-
+    READ one keeps READ-DOC -- the fully-READ test precedes genre):
+      ZA13    LIBATION -> UNCLASSIFIABLE
+      ZA18b   LIBATION -> UNCLASSIFIABLE
+      ZA19    LIBATION -> UNCLASSIFIABLE
+      ZA23    LIBATION -> UNCLASSIFIABLE
+      ZA24a   LIBATION -> UNCLASSIFIABLE   [fully-READ: stays READ-DOC]
+      ZA24b   LIBATION -> UNCLASSIFIABLE
+      ZA30    LIBATION -> UNCLASSIFIABLE
+      ZA32    LIBATION -> UNCLASSIFIABLE
+      ZA33    LIBATION -> UNCLASSIFIABLE
+      ZA7b    LIBATION -> UNCLASSIFIABLE
+    Register effect (the real payload of the gate) quantified in Sec. 4:
+    the cult/vessel register sheds the 44 ledgers (~203 lexical tokens).
+
+  STEP (ii) + r537 VALIDATED SLOT CLASSES (held-out-gated; calibrated
+  confidences 0.72-0.90; sub-tier 'FUNCTION (distributional class,
+  r537-validated)' -- NOT parity with the curated rule layer).
+    slot granularity: 21 types / 280 tokens OPAQUE -> FUNCTION
+      (*131B, *312, *316, *318, *322, *326, *560, *904, DI, E, KI, NI, O, PU, RE, SA, SE, SU, TA2, TE, TI)
+    six-class granularity: 2 types / 26 tokens (DI, E -> COMMODITY)
+    sign level: the 8 *NNN among the 21 move OPAQUE -> FUNCTION signs
+      (*131B, *312, *316, *318, *322, *326, *560, *904); the 13 syllabogram types were already READ at sign level.
+
+  STEP (iii) + r547 DAMAGE RULES.  D1 (headline) = drop tokens carrying
+  a transliteration damage marker (lacuna siglum / '[ ]' lost ligature
+  member / edge bracket); D2 (sensitivity) = additionally drop tokens
+  whose glyph-layer twin is eroded (editor-completed text).  '[?]'/'?'/
+  approximation marks are reading uncertainty, NOT damage (r547) and
+  are never excluded.
+    D0->D1: 15 types vanish (damage-only types; v1 tiers: FUNCTION=14, OPAQUE=1);
+    19 lexical + 30 numeral occurrences drop; all 21 moved types survive: True
+
+  TYPE-level ledger (slot-granularity chain):
+  step                                   N           READ         FUNCTION           OPAQUE
+  ------------------------------------------------------------------------------
+  S0  v1 published                    1252       81 ( 6.5%)       897 (71.6%)       274 (21.9%)
+  S1  + ZA gate (no-op here)          1252       81 ( 6.5%)       897 (71.6%)       274 (21.9%)
+  S2  + r537 slot moves (21)          1252       81 ( 6.5%)       918 (73.3%)       253 (20.2%)
+  S3  + D1 damage rule  == V2         1237       81 ( 6.5%)       904 (73.1%)       252 (20.4%)
+
+  TOKEN-level ledger (slot-granularity chain; lexical tokens):
+  step                                   N           READ         FUNCTION           OPAQUE
+  ------------------------------------------------------------------------------
+  S0  v1 published                    3610      570 (15.8%)      1631 (45.2%)      1409 (39.0%)
+  S1  + ZA gate (no-op here)          3610      570 (15.8%)      1631 (45.2%)      1409 (39.0%)
+  S2  + r537 slot moves (+280)        3610      570 (15.8%)      1911 (52.9%)      1129 (31.3%)
+  S3  + D1 damage rule  == V2         3591      570 (15.9%)      1893 (52.7%)      1128 (31.4%)
+
+  Six-class chain (the r537 PRIMARY granularity), same steps:
+  S2' + r537 six-class moves (2)      1252       81 ( 6.5%)       899 (71.8%)       272 (21.7%)
+  S3' + D1 damage rule == V2-six      1237       81 ( 6.5%)       885 (71.5%)       271 (21.9%)
+  S2' + r537 six-class (+26 tok)      3610      570 (15.8%)      1657 (45.9%)      1383 (38.3%)
+  S3' + D1 damage rule == V2-six      3591      570 (15.9%)      1639 (45.6%)      1382 (38.5%)
+
+  DOCUMENT-level ledger (gate acts at S1; r537 moves are a no-op --
+  they grant FUNCTION, never READ; at S3 the fully-READ test runs on
+  D1-surviving tokens):
+    S0 v1        :  59 READ / 1518 FUNCTION / 144 OPAQUE  of 1721
+    S1 + ZA gate :  59 READ / 1509 FUNCTION / 153 OPAQUE   (the 9 OPAQUE-
+                   landing flips above)
+    S3 + D1      :  60 READ / 1508 FUNCTION / 153 OPAQUE   (+1 doc fully-READ
+                   once its only non-READ tokens, damage-marked, drop)
+
+  ATTRIBUTION: step (i) contributes 0.0 points at type/token level (a
+  register correction, not a coverage correction); step (ii) is the
+  ONLY mover of shares (-1.7 type-points and -7.8 token-points of
+  OPAQUE at slot granularity); step (iii) shrinks DENOMINATORS (-15
+  types, -19 lexical tokens) while moving shares by <=0.3 token-pts /
+  <=0.3 type-pts on either chain (r547's damage-robustness, integrated).
+
+==============================================================================
+3.  THE V2 SCORECARD (paper-citable; slot granularity, D1 damage rule)
+==============================================================================
+
+  granularity       N             READ           FUNCTION           OPAQUE
+  ----------------------------------------------------------------------------
+  SIGN            291        120 (41.2%)          86 (29.6%)        85 (29.2%)
+  TYPE           1237         81 ( 6.5%)         904 (73.1%)       252 (20.4%)
+                      boot 95% CI [ 6.6, 8.3]    [70.1,73.8]   [18.9,22.2]
+  TOKEN(lex)     3591        570 (15.9%)        1893 (52.7%)      1128 (31.4%)
+                      boot 95% CI [13.6,18.1]    [50.6,54.7]   [29.3,33.6]
+  DOCUMENT       1721         60 ( 3.5%)        1508 (87.6%)       153 ( 8.9%)
+  ----------------------------------------------------------------------------
+  CI honesty note: TOKEN CIs are location-valid.  TYPE-share CIs are
+  STABILITY BANDS only -- resampling documents thins the hapax tail, so
+  resampled type universes over-represent the high-frequency tiers (the
+  READ band sits ~1 pt above its point estimate by construction).
+  TOKEN(all content, 5266 = lex + 1675 numerals): READ 10.8% + QUANTITY 31.8%
+  -> READ+QUANTITY = 42.6% of everything written (v1: 42.8%).
+  FUNCTION composition: 883 curated rule-layer types + 21 r537-validated
+  slot-class types (sub-tier with calibrated error 0.10-0.28; the
+  hedged extension, NOT parity with the curated layer).
+
+  V2 HEADLINE (slot granularity, D1):
+    TYPES :  6.5% READ / 73.1% FUNCTION / 20.4% OPAQUE   (N=1237)
+    TOKENS: 15.9% READ / 52.7% FUNCTION / 31.4% OPAQUE   (N=3591)
+  V2 AT SIX-CLASS GRANULARITY (the r537 primary; conservative):
+    TYPES :  6.5% / 71.5% / 21.9%  (N=1237)   TOKENS: 15.9% / 45.6% / 38.5%  (N=3591)
+    six-class boot 95% CI, OPAQUE: types [21.1,24.3], tokens [36.3,40.8]
+
+  SENSITIVITY BLOCK (each = the headline with ONE switch flipped):
+  variant                                          TYPE R/F/O %      TOKEN R/F/O %
+  ------------------------------------------------------------------------------
+  D0 damage rule (published incl. damaged)        6.5/73.3/20.2     15.8/52.9/31.3
+  D2 harsh eroded-glyph rule                      8.6/70.1/21.2     15.5/52.4/32.1
+  strict moves: VALIDATED-HIGH only (11)          6.5/72.3/21.2     15.9/49.5/34.7
+  six-class moves (2) @D1                         6.5/71.5/21.9     15.9/45.6/38.5
+  six-class moves (2) @D2                         8.6/68.0/23.4     15.5/45.8/38.6
+  ------------------------------------------------------------------------------
+  The OPAQUE share sits at 20.2-21.2% (types) and 31.3-34.7% (tokens)
+  across every damage rule and the strict-move variant at slot
+  granularity; the six-class reading keeps OPAQUE tokens at ~38-39%.
+
+==============================================================================
+4.  PER-SITE / PER-REGIME COVERAGE (new; v2 assignments, D1 rule)
+==============================================================================
+
+  Token tier = the corpus-global v2 type tier (a type's tier does not
+  vary by site); per-site TYPE rows count types ATTESTED at the site
+  (a cross-site type counts in each row it appears in -- rows overlap).
+  CIs: within-group document-clustered bootstrap (B=2000) on the OPAQUE
+  token share.
+
+  4a. BY SITE (HT / KH / ZA / PH / rest):
+  site   docs   lexN |  READ%  FUNC%   OPQ%      OPQ 95% CI |   NUM%    R+Q%
+  ------------------------------------------------------------------------------
+  HT     1110   2216 |   15.0   48.3   36.6       [33.3,40.3] |   32.5    42.6
+  KH      226    440 |   25.2   53.4   21.4       [17.7,25.1] |   32.9    49.8
+  ZA       53    221 |   13.6   64.3   22.2       [16.6,28.8] |   39.8    48.0
+  PH       66    127 |   11.8   57.5   30.7       [21.5,43.5] |   32.1    40.1
+  REST    266    587 |   13.8   63.4   22.8       [18.5,27.7] |   24.3    34.7
+
+  per-site TYPE level (attested types; corpus-global tiers):
+    HT    types= 610  READ  51 ( 8.4%)  FUNC  435 (71.3%)  OPQ 124 (20.3%)
+    KH    types= 184  READ  19 (10.3%)  FUNC  111 (60.3%)  OPQ  54 (29.3%)
+    ZA    types= 158  READ   9 ( 5.7%)  FUNC  115 (72.8%)  OPQ  34 (21.5%)
+    PH    types=  98  READ   9 ( 9.2%)  FUNC   56 (57.1%)  OPQ  33 (33.7%)  [small-N]
+    REST  types= 420  READ  32 ( 7.6%)  FUNC  299 (71.2%)  OPQ  89 (21.2%)
+
+  where the remaining OPAQUE tokens live: HT 812 (72%), KH 94 (8%), ZA 49 (4%), PH 39 (3%), REST 134 (12%)
+
+  IS ZA MORE OPAQUE THAN HT?  NO -- the reverse.  ZA-HT opaque-token-
+  share difference = -14.5 points (boot mean -14.5, 95% CI [-21.1, -7.5]):
+  ZA is LESS opaque beyond resampling.
+  (r534 context: ZA vocabulary barely overlaps HT (J=0.0145, below the
+   within-HT null) -- but NON-OVERLAP does not equal OPACITY: ZA's one-
+   off name-shaped ledger heads file as FUNCTION (PN-slot) wherever they
+   occur.  HT's high opacity is instead carried by its SEALING bench:
+   the unbanked single-sign WHO tags -- see 4b.)
+
+  THE PER-REGIME SURPRISE: HT -- the best-understood archive -- is the
+  MOST opaque major group at token level, and the remaining opacity is
+  register-concentrated, not site-diffuse: SEALING-register tokens are
+  58.3% opaque (the KU/KA/SI/RO/ZE... identity tags, r537-SUGGESTIVE
+  below the calibration bar) vs 19.8% in the LEDGER register and
+  22.0% on the OBJECT/CULT register.  Future effort pays at the HT
+  sealing bench (72% of all surviving opaque tokens are at HT), and
+  the bound in Sec. 6 says what it would take -- document classes that
+  break the WHO/WHAT tie, not a better classifier.
+
+  4b. BY REGISTER (generalized ID-series gate, r543):
+  register                    docs   lexN |  READ%  FUNC%   OPQ% |   NUM%    R+Q%
+  ------------------------------------------------------------------------------
+  LEDGER (TAB-series)          459   2155 |   23.9   56.4   19.8 |   43.1    56.6
+  SEALING (W-series)          1056   1064 |    2.2   39.6   58.3 |    1.7     3.8
+  OBJECT/CULT (Z-series)       205    372 |    8.9   69.1   22.0 |    6.8    15.0
+  OTHER (KNsceau)                1      0 |   (no surviving content tokens)
+    of which Za libation        59    158 |    8.2   72.2   19.6 |    0.6     8.8
+  pre-gate cult (= Z + ZA44)   249    575 |   10.8   67.1   22.1 |  (the gate's register payload)
+
+  IS THE LIBATION REGISTER MORE READ OR MORE OPAQUE THAN ADMIN?
+  Neither in the way one might guess.  The Za libation corpus is FAR
+  LESS READ than the ledger register (8.2% vs 23.9% of lexical
+  tokens) because it carries no commodity logograms, no totals and
+  almost no quantities (READ+QTY 8.8% vs 56.6%) -- but it is NOT
+  more OPAQUE (19.6% vs 19.8%): the libation formula words are
+  FUNCTION-placed (cult-register slots, R462), and the READ slice that
+  remains is the divine-title set (JA-SA-SA-RA-ME etc.).  The register
+  is function-transparent and value-dark.
+
+  per-register TYPE level:
+    LEDGER (TAB-series)        types= 934  READ  66 ( 7.1%)  FUNC  677 (72.5%)  OPQ 191 (20.4%)
+    SEALING (W-series)         types= 118  READ  12 (10.2%)  FUNC   64 (54.2%)  OPQ  42 (35.6%)
+    OBJECT/CULT (Z-series)     types= 281  READ  15 ( 5.3%)  FUNC  209 (74.4%)  OPQ  57 (20.3%)
+
+  4c. LIKE-FOR-LIKE LEDGER REGISTER BY SITE (TAB-series only):
+  site   docs   lexN |  READ%  FUNC%   OPQ% |   NUM%
+  ------------------------------------------------------------
+  HT      205   1299 |   25.1   57.8   17.1 |   44.7
+  KH      104    322 |   31.4   46.0   22.7 |   40.0
+  ZA       44    203 |   14.3   63.5   22.2 |   41.5
+  PH       45    105 |    9.5   61.9   28.6 |   35.6
+  REST     61    226 |   21.2   54.0   24.8 |   42.1
+
+==============================================================================
+5.  SIGN-LEVEL V2 + THE PRONOUNCEABILITY LINE
+==============================================================================
+
+  v1: 305 distinct signs = 120 READ (39.3%) / 92 FUNCTION (30.2%) /
+  93 OPAQUE (30.5%).  The corrected gates act as follows: the ZA gate
+  never touches sign tallies; the r537 slot moves recover the ROLE of
+  8 standalone *NNN signs (-> FUNCTION, same sense as the count-unit
+  classifiers); D1 removes damage-only sign attestations.
+
+  variant                             N           READ         FUNCTION         OPAQUE
+  ------------------------------------------------------------------------------
+  v1 (published)                    305      120 (39.3%)        92 (30.2%)       93 (30.5%)
+  v2 @D0 (+8 *NNN role moves)       305      120 (39.3%)       100 (32.8%)       85 (27.9%)
+  v2 @D1 (headline)                 291      120 (41.2%)        86 (29.6%)       85 (29.2%)
+  v2 @D2 (harsh, sensitivity)       269      117 (43.5%)        80 (29.7%)       72 (26.8%)
+
+  THE ~39% FIGURE UNDER V2: 41.2% of distinct signs are READ
+  (v1 39.3%; the corrected gates leave the READ sign inventory intact
+  -- nothing in v2 adds or removes a sound-valued sign).
+
+  PRONOUNCEABILITY (what share of the written SIGN STREAM those READ
+  signs cover -- occurrence-weighted):
+    v1       sign occurrences  6257: READ signs carry 85.5%  (syllabograms alone 76.3%; FUNC 11.2%; OPAQUE 3.3%)
+    v2 @D1   sign occurrences  6239: READ signs carry 85.8%  (syllabograms alone 76.6%; FUNC 11.6%; OPAQUE 2.7%)
+
+  Reading: the program can attach a standard sound-value or depicted
+  referent to ~86% of sign OCCURRENCES (the pronounceability line)
+  while UNDERSTANDING 15.9% of lexical tokens (the READ token share)
+  -- the v1 pronounce-vs-understand gap survives every corrected gate.
+
+==============================================================================
+6.  THE FORWARD BOUND, RESTATED UNDER V2 DENOMINATORS
+==============================================================================
+
+  r537's wall: types below occ>=3 admit NO distributional class
+  assignment (and R483/R503 showed per-word attack also fails there);
+  occ>=3 OPAQUE types are the only reachable residue for ANY method on
+  this corpus.  READ cannot grow by such methods at all (function
+  labels only -- the firewall), so maximum coverage = READ+FUNCTION.
+
+  basis A: v2 @D0 (r537-comparable denominators, types 1252 / tokens 3610)
+    OPAQUE now 253 types: 184 hapax + 25 occ==2 (below floor) + 44 occ>=3
+    -> opacity FLOOR >= 209 types (16.7% of 1252); reachable-by-any-method
+       ceiling: READ+FUNCTION <= 1043 types (83.3%)
+    tokens: floor types carry 234 tokens -> OPAQUE >= 6.5% of 3610;
+       max coverage <= 93.5% of lexical tokens
+
+  basis B: v2 @D1 (THE HEADLINE denominators, types 1237 / tokens 3591)
+    OPAQUE 252 types: 183 hapax + 25 occ==2 + 44 occ>=3 (895 tokens)
+    -> opacity FLOOR >= 208 types (16.8%); ceiling READ+FUNCTION <=
+       1029 types (83.2%); token floor 233 (6.5%), token ceiling 93.5%
+
+    the reachable occ>=3 residue (top of the list, by occurrences):
+      KU(170)  KA(169)  SI(118)  RO(95)  ZE(47)  I(39)  TA(29)  A(25)  PA(16)  NA(13)  MA(11)  JA(11)
+    These are dominated by the WHO-side single-sign nodule tags (KU,
+    KA, SI, RO, ZE ...) whose r537 calibration cell sits just BELOW the
+    0.70 validation bar (SUGGESTIVE, not banked) and the formula-
+    adjacent singletons (I, A, JA).  So the PRACTICAL ceiling is
+    tighter than the data-theoretic one: r537 certified 21/65 of the
+    then-reachable set; the remaining 44 types (895 tokens) need either
+    new text or new document classes that break the WHO/WHAT head tie
+    (the R477 crux) -- NOT a better classifier on this corpus.
+
+  ONE-LINE BOUND: on this corpus, no method can push coverage past
+  ~83% of types / ~94% of lexical tokens (READ+FUNCTION), and the
+  hapax+occ-2 wall keeps >= 17% of types (6.5% of tokens) opaque
+  FOREVER at this corpus size; READ stays at 6.5% of types under any
+  function-level method (new READINGS are outside every gate here).
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+  V1 REPRODUCED EXACTLY (15/15 anchors), then three corrections, one
+  at a time:
+    (i)   ZA register gate: 0.0 points at sign/type/token level -- it
+          re-registers 44 documents (cult -> ledger), it does not
+          re-read a single token; the cult register sheds the mistag.
+    (ii)  r537 validated slot classes: THE mover.  21 types / 280
+          tokens OPAQUE -> FUNCTION (slot granularity; 2/26 six-class).
+    (iii) r547 D1 damage rule: denominators -15 types / -19 tokens;
+          every share moves <= 0.3 points.
+
+  THE V2 LINE (slot granularity, D1; document-clustered 95% CIs):
+    TYPES  1237 = 81 READ (6.5%) / 904 FUNCTION (73.1%) / 252 OPAQUE (20.4%)
+    TOKENS 3591 = 570 READ (15.9%) / 1893 FUNCTION (52.7%) / 1128 OPAQUE (31.4%)
+    (six-class, conservative: types 6.5/71.5/21.9; tokens 15.9/45.6/38.5)
+    SIGNS  291 = 41.2% READ; READ signs carry 85.8% of sign occurrences
+    DOCS   60 READ / 1508 FUNCTION / 153 OPAQUE of 1721
+
+  PER-REGIME (first computed here): the surprise is that HT, the best-
+  understood archive, is the MOST opaque major group at token level
+  (36.6% vs ZA 22.2%, KH 21.4%; ZA-HT difference -14.5 pts, CI
+  [-21.1, -7.5] excludes 0): the residual opacity is the HT SEALING
+  bench (W-series tokens 58.3% opaque -- the suggestive-but-unbanked
+  single-sign WHO tags), not the ledgers (19.8%) or the cult register
+  (22.0%).  The libation register is value-dark but function-
+  transparent: far less READ than admin, no more OPAQUE.
+
+  THE BOUND: opacity floor 208 types (16.8%) / 233 tokens (6.5%);
+  maximum reachable coverage ~83% of types / ~94% of tokens; the
+  residue is bounded by DATA, not method.  FIREWALL intact: no new
+  reading, no affiliation claim, anywhere in v2.
+
+==============================================================================
+END OF R553
+==============================================================================
