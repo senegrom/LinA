@@ -1,0 +1,884 @@
+==============================================================================
+R555 -- THE KHANIA TABLET ARCHIVE
+       (how the second city does accounting on clay without a chancery)
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed=555; perms >= 2000 (template B=3000); cluster bootstrap B=1000.
+Gate   : r534/r543 ID-series gate (tablet series = ledger; W-series =
+         instrument).  R464 numeral guard active.  r533 'full' fraction
+         policy.  r547 damage doctrine (U+1076B/edge/'+[ ]' = damage;
+         '[?]'/'?'/approx = uncertainty, not damage).
+
+WHAT IS NEW.  The KH tablet layer has only ever been a CONTRAST CELL
+(r533 operator zero; r530 logography; r526/r541 fraction banding; r546
+adjunct disjointness).  No round has characterized the KH ledger ON ITS
+OWN TERMS.  R555 delivers the r534-style dossier for Khania: per-record
+inventory under the damage protocol, document grammar incl. the first
+KH closing-convention scan (r549 scanned MA/KN/ARKH/TY/PE/GO, not KH),
+the CYP-economy document structure, the first tablet-roundel pipeline
+test (with instrument-permutation + split-half controls), and the first
+KH tablet-vs-roundel hand-crossing test (r516's HT analogue).
+FIREWALL: administrative-regime claims only.
+
+==============================================================================
+0.  GATE, POPULATIONS, DATA AUDIT
+==============================================================================
+
+key == rec['name'] mismatches corpus-wide: 0
+record fields (census): context:1721, facsimileImages:1721, findspot:1721, imageRights:1721, imageRightsURL:1721, images:1721, name:1721, names:1721, parsedInscription:1721, scribe:1721, site:1721, support:1721, transcription:1721, translatedWords:1721, transliteratedWords:1721, words:1721
+
+KH-prefixed keys: 227; site=='Khania' records: 226; symmetric diff: ['KHZc106']
+    KHZc106: site='Knossos' support='Inked inscription' (Z-series object register either way --
+     outside the admin populations; noted for the audit trail)
+unparsed KH ids: none
+KH series census: {'TAB': 104, 'Wa': 20, 'Wc': 101, 'Zb': 1, 'Zc': 1}
+
+KH TABLET series records : 104  (physical tablets/clusters: 102)
+KH Wc roundels           : 101
+KH Wa nodules            : 20
+KH other series          : 2  ['KHZb98', 'KHZc106']
+  [anchor r543: tab-s=104, W-s=121 (Wa 20 + Wc 101); r450: 101 roundels]
+supports carried by the KH tablet series: {'Tablet': 104}
+
+HT TABLET series (comparison population): 205 records / 147 clusters
+
+KH tablet contexts : {'LMIB': 80, '(none)': 22, 'LMIIIA': 2}
+KH roundel contexts: {'LMIB': 83, '(none)': 16, 'LMIIIA': 1, 'Geometric': 1}
+KH tablet findspots (top 6) : {'(none)': 104}
+KH roundel findspots (top 6): {'(none)': 101}
+  -> contemporaneity matters for the pipeline question (Sec. D): if the
+     two instruments share the same destruction horizon they are
+     PARALLEL layers of one bureau, not successive epochs.
+
+==============================================================================
+A.  THE INVENTORY -- EVERY KH TABLET-SERIES RECORD, DAMAGE-PROFILED
+==============================================================================
+
+(r547 score S = 0.5*damaged-slot share + 0.5*edge-truncated-line share;
+ band GUTTED = no clean slot.  vln = valued lines, full policy; nd =
+ of those, numeral-damaged (editor value kept, r475); fr = fraction-
+ bearing lines; com = strict on-line commodity heads.)
+
+id        band      S  ln cln vln nd fr  scribe            commodities
+------------------------------------------------------------------------------
+KH1       HEAVY   0.66   4   3   2  1  1  KH Scribe 1       FIG,GRA
+KH2       HEAVY   0.93   6   1   2  1  1  -                 *306,CYP
+KH3       HEAVY   0.83   2   1   1  0  0  -                 
+KH4       HEAVY   0.86   5   2   2  1  1  KH Scribe 2       *306,CYP
+KH5       LIGHT   0.06   6  14   4  1  2  KH Scribe 2       *301,CYP,FIG,VIN
+KH6       HEAVY   0.55  18  21  12  1  7  KH Scribe 2       *21M,*306,*334,*347,CYP
+KH7a      HEAVY   0.43  13  21   9  2  3  KH Scribe 2       *334,CYP,KU,VIR
+KH7b      MODERATE 0.37   6  10   5  1  2  KH Scribe 2       *304,CYP
+KH8       MODERATE 0.39  12  15   9  0  6  KH Scribe 1       *304,*312,CYP,FIG,GRA,VI
+KH9       HEAVY   0.71  11   7   7  6  4  KH Scribe 1       CYP,FIG,VIN,VIR
+KH10      MODERATE 0.39   6   8   4  1  1  KH Scribe 5       GRA
+KH11      LIGHT   0.07  13  28  10  0  6  KH Scribe 2       *301,*306,*348,CYP,FIG,V
+KH12      HEAVY   0.57  11   9   7  3  6  KH Scribe 1       *308,*335,*401,*516,CYP
+KH13      GUTTED  1.00   9   0   4  4  2  KH Scribe 1       *304
+KH14      HEAVY   0.69   9   8   6  3  3  KH Scribe 1       *336,CYP,FIG,VIR
+KH15      HEAVY   0.50   3   4   3  0  3  KH Scribe 1       CYP,FIG
+KH16      HEAVY   0.94   6   1   2  2  1  KH Scribe 1       CYP
+KH17      HEAVY   0.89   7   2   2  1  1  -                 FIG
+KH18      HEAVY   0.75   9   5   4  1  0  KH Scribe 1       *131C,*401,KU
+KH19      HEAVY   0.90   3   1   3  3  1  KH Scribe 1       *306,OLE
+KH20      HEAVY   0.67   6   5   3  1  3  KH Scribe 3       CYP,FIG
+KH21      HEAVY   0.86   5   2   2  2  2  -                 *306,CYP,FIG
+KH22      HEAVY   0.81   5   3   2  0  0  KH Scribe 1       CYP
+KH23      GUTTED  1.00   3   0   0  0  0  KH Scribe 2       CYP
+KH24      GUTTED  1.00   3   0   2  2  0  -                 
+KH25      GUTTED  1.00   3   0   2  2  0  -                 VIR
+KH26      HEAVY   0.89   6   2   2  1  1  -                 FIG,VIR
+KH27      GUTTED  1.00   3   0   1  1  0  KH Scribe 1       FIG,GRA
+KH28      GUTTED  1.00   3   0   0  0  0  KH Scribe 1       GRA
+KH29      HEAVY   0.94   7   1   3  3  1  KH Scribe 1       CYP
+KH30      HEAVY   0.88   3   1   2  1  0  -                 FIG
+KH31      GUTTED  1.00   6   0   2  2  1  -                 *401
+KH32      GUTTED  1.00   3   0   1  1  0  -                 
+KH33      GUTTED  1.00   5   0   1  1  0  -                 CYP
+KH34      HEAVY   0.90   4   1   1  0  0  KH Scribe 1       CYP,FIG
+KH35      GUTTED  1.00   5   0   1  1  0  KH Scribe 1       CYP
+KH36      HEAVY   0.90   3   1   1  1  0  KH Scribe 1       
+KH37      HEAVY   0.90   4   1   1  0  0  -                 *304
+KH38      HEAVY   0.92   5   1   1  1  1  KH Scribe 2       CYP
+KH39      GUTTED  1.00   3   0   0  0  0  KH Scribe 3       OLE
+KH40      GUTTED  1.00   3   0   0  0  0  KH Scribe 1       
+KH41      GUTTED  1.00   3   0   1  1  0  -                 
+KH42      GUTTED  1.00   3   0   0  0  0  -                 *307
+KH43      HEAVY   0.88   3   1   1  0  0  -                 *560
+KH44      GUTTED  1.00   4   0   0  0  0  KH Scribe 1       *335
+KH45      GUTTED  1.00   3   0   0  0  0  KH Scribe 1       
+KH46      GUTTED  1.00   5   0   0  0  0  -                 VIN
+KH47      GUTTED  1.00   5   0   1  1  0  -                 *306
+KH49      GUTTED  1.00   4   0   0  0  0  KH Scribe 1       KU
+KH50      HEAVY   0.69   5   3   3  0  0  -                 
+KH51      HEAVY   0.90   4   1   2  1  0  KH Scribe 4       
+KH52      GUTTED  1.00   4   0   0  0  0  -                 
+KH53      GUTTED  1.00   3   0   0  0  0  -                 
+KH54      HEAVY   0.92   4   1   2  1  0  KH Scribe 1       CYP,GRA
+KH55      HEAVY   0.93   6   1   2  2  1  -                 FIG,OLE
+KH56      GUTTED  1.00   3   0   0  0  0  -                 
+KH57      GUTTED  1.00   5   0   2  2  1  KH Scribe 4       CYP
+KH58      HEAVY   0.86   9   4   4  1  2  KH Scribe 1       CYP,FIG
+KH59      HEAVY   0.86   5   2   3  1  0  -                 
+KH60      HEAVY   0.89   7   2   2  2  3  KH Scribe 1       *131C
+KH61      HEAVY   0.73   8   5   6  4  2  KH Scribe 1       CYP,GRA,OLE
+KH62      GUTTED  1.00   2   0   0  0  0  KH Scribe 1       
+KH63      GUTTED  1.00   4   0   2  2  0  -                 *401
+KH64      GUTTED  1.00   4   0   0  0  0  -                 
+KH65      GUTTED  1.00   3   0   0  0  0  -                 FIG
+KH66      GUTTED  1.00   2   0   1  1  0  -                 
+KH67      GUTTED  1.00   4   0   1  1  0  -                 
+KH68+71   GUTTED  1.00   4   0   1  1  0  -                 *401
+KH69      GUTTED  1.00   3   0   0  0  0  -                 
+KH70      GUTTED  1.00   3   0   0  0  0  -                 
+KH72      GUTTED  1.00   3   0   0  0  0  -                 
+KH73      HEAVY   0.81   9   3   5  4  1  KH Scribe 1       *304,FIG
+KH74      GUTTED  1.00   3   0   0  0  0  -                 
+KH75      HEAVY   0.69   5   3   2  1  3  -                 CYP,FIG
+KH76      HEAVY   0.92   4   1   1  1  1  -                 CYP
+KH77      HEAVY   0.83   2   1   0  0  1  -                 CYP
+KH78      GUTTED  1.00   3   0   1  1  0  -                 
+KH79      GUTTED  1.00   3   0   0  0  0  -                 
+KH79+89   GUTTED  1.00   4   0   0  0  0  -                 
+KH80      GUTTED  1.00   3   0   1  1  1  -                 OLE
+KH81      HEAVY   0.93   6   1   3  3  0  -                 
+KH82      GUTTED  1.00   6   0   2  2  0  -                 *315,*336,OLE
+KH83      HEAVY   0.80   5   1   1  0  0  -                 *401
+KH84      HEAVY   0.94   6   1   2  1  1  KH Scribe 2       *301,*306,*401,CYP
+KH85      HEAVY   0.91   8   2   3  1  3  KH Scribe 1       *131C,*304,*308,*401,CYP
+KH86      HEAVY   0.94   6   1   2  2  2  KH Scribe 2       CYP
+KH87      HEAVY   0.77   6   2   3  2  1  -                 *23M,*306
+KH88      MODERATE 0.24   3   6   2  0  0  -                 *21F
+KH90      GUTTED  1.00   5   0   0  0  0  -                 
+KH91      HEAVY   0.72  12   7   5  1  3  KH Scribe 6       *316,*401,FIG,GRA,VIN
+KH92      HEAVY   0.71   5   3   2  1  0  -                 
+KH93      GUTTED  1.00   1   0   0  0  0  -                 
+KH94      GUTTED  1.00   5   0   1  1  0  -                 
+KH95      HEAVY   0.83   2   1   1  1  0  -                 
+KH96      GUTTED  1.00   3   0   0  0  0  -                 
+KH97a     GUTTED  1.00   3   0   0  0  0  -                 
+KH97b     GUTTED  1.00   3   0   0  0  0  -                 
+KH99      GUTTED  1.00   3   0   0  0  0  -                 
+KH100     GUTTED  1.00   4   0   1  1  1  -                 *352,VIN
+KH101     HEAVY   0.83   2   1   2  2  1  -                 CYP
+KH102     INTACT  0.00   1   1   0  0  0  -                 
+KH103     HEAVY   0.53   6   6   4  3  0  -                 CYP,FIG,OLE,VIN
+KH104     MODERATE 0.35   2   4   1  0  0  -                 GRA
+KH105     INTACT  0.00   1   1   0  0  0  -                 
+------------------------------------------------------------------------------
+
+damage bands: {'GUTTED': 47, 'HEAVY': 48, 'INTACT': 2, 'LIGHT': 2, 'MODERATE': 5}
+mean S = 0.842   %INTACT = 1.9%   %HEAVY+GUTTED = 91.3%
+token slots 733, damaged 488 (66.6%)
+  [anchor r547 KH tablets: mean S 0.842, 1.9% intact, 91.3% H+G,
+   66.6% token damage]
+
+THE WORKABLE-N LADDER (cluster = physical tablet, faces merged):
+  clusters total ..................................... 102
+  >=1 valued line (quantity documents) ...............  73
+  >=2 valued lines (positional closing tests) ........  50
+  >=3 valued lines (arithmetic closing scan) .........  25
+    ... of those, every numeral clean & valued .......   4
+  final surviving line CLEAN and VALUED (closure-shape
+    testable at all; the rest end in damage) .........  17
+  KH quantity lines on the tablet series: 205   [r543: 205 numeral lines;
+   r552 harvest: 206 over all KH admin supports; r552 estimates ~47% of
+   once-written KH quantity lines LOST -- every figure below describes
+   the surviving HALF of the ledger]
+
+==============================================================================
+B.  DOCUMENT GRAMMAR -- HOW A KH TABLET IS WRITTEN
+==============================================================================
+
+B1. ENTRY TEMPLATE  PN < CLF < COM < NUM  (r543 pipeline, ported verbatim)
+  [KH] tablets=51 entries=127 conc/disc=162/2 C=0.9878 perm-p=0.00033 CI[0.972, 1.000]
+       [anchor r543: 51 tablets, 127 entries, 162/2, C=0.9878]
+  [HT] tablets=121 entries=668 conc/disc=814/1 C=0.9988 perm-p=0.00033 CI[0.996, 1.000]
+       [anchor r543: 121 tablets, 668 entries, 814/1, C=0.9988]
+  -> KH writes the pan-Cretan entry template wherever an entry is
+     testable; the discordant pairs are 2 of 164.
+
+B2. LINE STRUCTURE AND SLOT COMPOSITION (clean lines, tablet series)
+  KH clean-line shape census (collapsed slot strings, top 14):
+    COM NUM                       74  (22.9%)
+    NUM                           50  (15.5%)
+    WORD                          39  (12.1%)
+    SIGN                          28  ( 8.7%)
+    COM                           23  ( 7.1%)
+    STAR NUM                      22  ( 6.8%)
+    STAR                          18  ( 5.6%)
+    SIGN NUM                      17  ( 5.3%)
+    WORD COM NUM                  12  ( 3.7%)
+    MIXED NUM                      6  ( 1.9%)
+    WORD COM                       5  ( 1.5%)
+    WORD NUM                       5  ( 1.5%)
+    MIXED                          3  ( 0.9%)
+    WORDLIG NUM                    3  ( 0.9%)
+  clean lines: KH 323; tokens-per-line distribution: {1: 154, 2: 140, 3: 25, 4: 4}
+  share of clean VALUED entry lines carrying a WORD (PN-shaped) slot:
+    KH 25/191 = 13.1%    HT 409/866 = 47.2%
+    cluster-permutation two-sided p = 0.0005 (B=2000)
+  -> the KH entry is typically LOGOGRAM(+fraction) WITHOUT a name slot:
+     a commodity-line register, not a name-by-name roster (HT writes
+     names on roughly half its valued lines).
+  ruled/blank-line sigla (em-dash, r547 doctrine): KH 5 tokens on 4
+  records ['KH3', 'KH31', 'KH50', 'KH7b']; HT 22 tokens on 19 records.
+  -> sectioning exists at KH only as a trace (4 records); the typical
+     KH document is a SINGLE unbroken block -- the r459 section logic
+     has almost nothing to attach to here.
+
+B3. HEADER BEHAVIOUR (first surviving content line per cluster)
+  first-line class            KH clusters      HT clusters
+    HEAD LOST (lacuna-first)    56 (54.9%)       45 (30.6%)
+    LOGOGRAM+VALUE entry        15 (14.7%)        9 ( 6.1%)
+    WORD-HEADER (no numeral)    15 (14.7%)       44 (29.9%)
+    LOGOGRAM only                6 ( 5.9%)       14 ( 9.5%)
+    WORD+VALUE entry             5 ( 4.9%)       31 (21.1%)
+    BARE VALUE                   4 ( 3.9%)        1 ( 0.7%)
+    DAMAGED-FIRST-LINE           1 ( 1.0%)        2 ( 1.4%)
+    OTHER                        0 ( 0.0%)        1 ( 0.7%)
+  CAVEAT: with 57/102 KH documents opening in damage, header claims
+  describe the SURVIVING heads only.
+
+  A-DU documents at KH (the one operator-shaped token; r506 tilts it
+  toponym/heading):
+    KH11     line: A-DU ZA CYP ¹⁄₁₆
+    KH23     line: A-DU
+
+B4. HOW DO KH TABLETS CLOSE?  (the round's question (b); r549 scan,
+    run at KH for the first time)
+
+  (i) chancery operators over ALL KH admin records:
+      KU-RO        tokens=0  docs=NONE
+      KI-RO        tokens=0  docs=NONE
+      PO-TO-KU-RO  tokens=0  docs=NONE
+      SA-RA2       tokens=0  docs=NONE
+      A-DU         tokens=2  docs=['KH11', 'KH23']
+      [anchor r533/r543: KU-RO/KI-RO/PO-TO-KU-RO/SA-RA2 all 0; A-DU 2]
+      near-miss tokens (one-component variants of the operator words;
+      reported verbatim, NEVER counted -- r534 convention):
+        KH4      A-DU-RE    (vs A-DU)  line: A-DU-RE
+        KH29     KU-PA      (vs KU-RO)  line: KU-PA
+        KH39     A-TA       (vs A-DU)  line: A-TA
+        KH58     A-*301     (vs A-DU)  line: A-*301
+        KH79+89  A-RA       (vs A-DU)  line: PA-TA A-RA
+        KH99     KU-KA      (vs KU-RO)  line: KU-KA
+        KH102    A-MI       (vs A-DU)  line: A-MI
+        (these are ordinary lexicon, not operator variants -- KU-PA
+         is the one established ZA-KH shared word, r534; the list is
+         printed for completeness under the r534 near-miss rule.)
+
+  (ii) FINAL-LINE SHAPE (clean-closure docs only, n=17 of 102 clusters --
+       every other document END is damage-truncated; flagged hard):
+       COM NUM                      9
+       NUM                          2
+       SIGN NUM                     2
+       OTH NUM                      2
+       WORD COM NUM                 1
+       STAR NUM                     1
+
+  (iii) RECURRING DOC-FINAL WORDS (any PHONO token on the final clean
+        line; HT same-pipeline calibration shows what a closing
+        convention looks like when it exists):
+        KH doc-final words occurring >=2x: NONE
+        KH doc-final word tokens total: 6 (all hapax-final)
+        HT doc-final words occurring >=3x: [('KU-RO', 9)]
+        (doc-FINAL position only; HT's KU-RO mostly closes SECTIONS
+         mid-document -- r459/r543: 27 HT tablet clusters carry it)
+        -> HT closes with a WORD convention (KU-RO family); KH has NO
+           recurring final word of any kind.
+
+  (iv) POSITIONAL MAGNITUDE (is the LAST -- or the FIRST -- valued line
+       the strict document maximum more often than position-shuffling
+       predicts?  r549(iv) logic; shuffles are WITHIN each document's
+       surviving value multiset, so end-truncation cannot fake order):
+       KH LAST-is-max  [clean-closure docs]   n= 14 obs= 3 exp= 3.08 p(>=)=0.663 p(<=)=0.632
+       KH LAST-is-max  [all >=2-valued docs]  n= 50 obs=11 exp=15.93 p(>=)=0.977 p(<=)=0.059
+       KH FIRST-is-max [all >=2-valued docs]  n= 50 obs=22 exp=15.93 p(>=)=0.032 p(<=)=0.985
+       KH FIRST-is-max [head-survives docs]   n= 24 obs=13 exp= 7.37 p(>=)=0.007 p(<=)=0.998
+       HT LAST-is-max  [op lines INCLUDED]    n=119 obs=28 exp=21.59 p(>=)=0.068 p(<=)=0.958
+       HT LAST-is-max  [op lines EXCLUDED]    n=116 obs=20 exp=20.51 p(>=)=0.594 p(<=)=0.502
+       HT FIRST-is-max [op lines EXCLUDED]    n=116 obs=27 exp=20.51 p(>=)=0.066 p(<=)=0.967
+       -> READ.  KH shows a real FRONT-LOADING lean: the first valued
+          line is the document maximum above position-chance (all docs
+          p=0.032; docs whose head survives p=0.007), while LAST-is-max
+          sits at/below chance.  HT's closing convention is WORD-marked
+          (KU-RO, iii) rather than position-pure -- its document-level
+          positional echo is weak (p=0.068) because KU-RO closes
+          SECTIONS, not documents (r459) -- and HT shows the same mild
+          big-first entry habit on non-operator lines (p=0.066, rate
+          23% vs KH 44%).  KH documents OPEN on their largest item and
+          trail off into fractional micro-entries: front-loading,
+          no closing.
+
+  (v) CLOSING-ARITHMETIC SCAN (r549 3.5 logic at KH: does ANY line, or
+      the FINAL line, equal the sum of the others?  exact Fractions,
+      full policy; [dmg] = numeral-damaged or unvalued-fraction line
+      in the unit; [trunc] = document does not end clean):
+      KH10       n= 4  2 1/2 10 90                            final=no  any=no  [dmg]
+      KH103      n= 4  11 1 8 23                              final=no  any=no  [dmg] [trunc]
+      KH11       n=10  1/16 3 1/6 4 1/3 3 1 3 1 1             final=no  any=no  [trunc]
+      KH12       n= 7  2 1/2 1/2 1/3 1/3 1/16 1/5             final=no  any=no  [dmg] [trunc]
+      KH13       n= 4  2+1/2 2/5 1/3 3                        final=no  any=no  [dmg] [trunc]
+      KH14       n= 6  6 1/4 2 1/16 1/4 2                     final=no  any=no  [dmg] [trunc]
+      KH15       n= 3  1/2 1/2 1/4                            final=no  any=no  
+      KH18       n= 4  5 1 22 1                               final=no  any=no  [dmg] [trunc]
+      KH19       n= 3  13 2 1/3                               final=no  any=no  [dmg]
+      KH20       n= 3  1/3 1/2 1/4                            final=no  any=no  [dmg]
+      KH29       n= 3  1 2 1/2                                final=no  any=no  [dmg] [trunc]
+      KH5        n= 4  2 2 3+1/6 2                            final=no  any=no  [dmg]
+      KH50       n= 3  2 2 1                                  final=no  any=no  
+      KH58       n= 4  4 1+1/4 4 1/2                          final=no  any=no  [dmg] [trunc]
+      KH59       n= 3  1 5 5                                  final=no  any=no  [dmg] [trunc]
+      KH6        n=12  1/2 1/2 1/2 1 1/2 1 1 1/2 1/2 1 8 2    final=no  any=no  [dmg]
+      KH61       n= 6  20 1 1/3 3/20 2 1                      final=no  any=no  [dmg]
+      KH7        n=14  4 1 1/16 10 1/2 4 1/3 18 1 1/2 1/2 ... final=no  any=no  [dmg]
+      KH73       n= 5  3/20 1 1 1 1/16                        final=no  any=no  [dmg] [trunc]
+      KH8        n= 9  2 1/2 1/2 1/2 1/4 1/4 1/4 1 1          final=no  any=no  
+      KH81       n= 3  5 1000 3                               final=no  any=no  [dmg] [trunc]
+      KH85       n= 3  1/2 1/16 1/5                           final=no  any=no  [dmg] [trunc]
+      KH87       n= 3  3/20 1/2 1                             final=no  any=no  [dmg]
+      KH9        n= 7  1/16 1/2 2 1/4 2/5 3/10 1              final=no  any=no  [dmg]
+      KH91       n= 5  1 1+13/20 1/6 1/16 1/16                final=no  any=no  [dmg] [trunc]
+      -> hits: final=0/25  any=0/25;  multiset base-rate null (B=2000
+         draws from the KH value pool): expected any-hits 0.53, final-
+         hits 0.15 per 25 units.
+
+  (vi) TOTAL-CANDIDATE SHAPES:
+       bare-VALUE lines (a value and nothing else on the line; flags:
+       [nd]=numeral glyph-damaged, [G]=parent record GUTTED at glyph
+       level, [cont]=immediately follows a value-less content line,
+       i.e. a wrapped-entry / header-continuation candidate):
+         KH1      value=3+1/2    line: 3 ¹⁄₂          
+         KH10     value=2        line: 2              [nd]
+         KH101    value=3/4      line: ³⁄₄            [nd]
+         KH12     value=1/3      line: ¹⁄₃            [nd]
+         KH12     value=1/16     line: ¹⁄₁₆           [nd] [cont]
+         KH13     value=2+1/2    line: 2 ¹⁄₂          [nd] [G]
+         KH13     value=3        line: 3              [nd] [G] [cont]
+         KH16     value=22       line: 22             [nd]
+         KH16     value=1/2      line: ¹⁄₂            [nd] [cont]
+         KH17     value=4        line: 4 𐝆𐝁           [nd]
+         KH18     value=5        line: 5              [nd] [cont]
+         KH19     value=2        line: 2              [nd]
+         KH2      value=20       line: 20             [nd]
+         KH20     value=1/3      line: ¹⁄₃            [nd] [cont]
+         KH21     value=1/5      line: ¹⁄₅            [nd] [cont]
+         KH29     value=1        line: 1              [nd] [cont]
+         KH29     value=2        line: 2              [nd] [cont]
+         KH31     value=1/2      line: ¹⁄₂            [nd] [G] [cont]
+         KH31     value=1        line: 1              [nd] [G] [cont]
+         KH32     value=5        line: 5              [nd] [G] [cont]
+         KH33     value=1        line: 1              [nd] [G] [cont]
+         KH35     value=1        line: 1              [nd] [G]
+         KH41     value=3        line: 3              [nd] [G]
+         KH47     value=6        line: 6              [nd] [G] [cont]
+         KH50     value=1        line: 1              [cont]
+         KH51     value=4        line: 4              [nd]
+         KH55     value=3        line: 3              [nd]
+         KH59     value=1        line: 1              [nd]
+         KH6      value=8        line: 8              [nd]
+         KH60     value=1/5      line: ¹⁄₅            [nd] [cont]
+         KH61     value=20       line: 20             [nd]
+         KH61     value=1        line: 1              [nd]
+         KH61     value=1/3      line: ¹⁄₃            [nd] [cont]
+         KH66     value=30       line: 30             [nd] [G]
+         KH67     value=1        line: 1              [nd] [G]
+         KH73     value=1        line: 1              [nd] [cont]
+         KH73     value=1/16     line: ¹⁄₁₆           [nd]
+         KH75     value=1/2      line: ¹⁄₂            [nd]
+         KH78     value=30       line: 30             [nd] [G]
+         KH80     value=1/5      line: ¹⁄₅            [nd] [G]
+         KH81     value=5        line: 5              [nd]
+         KH81     value=3        line: 3              [nd]
+         KH83     value=15       line: 15             [cont]
+         KH86     value=3        line: 3              [nd] [cont]
+         KH87     value=1/2      line: ¹⁄₂            [nd] [cont]
+         KH9      value=1/16     line: ¹⁄₁₆           [nd] [cont]
+         KH9      value=2        line: 2              [nd]
+         KH9      value=3/10     line: .3             [nd]
+         KH91     value=1/6      line: ≈ ¹⁄₆          [nd] [cont]
+         KH94     value=17       line: 17             [nd] [G] [cont]
+       bare-value lines: 50; of which 23 follow a value-less content
+       line ([cont] -- the commodity/name plausibly stands on the line
+       above: KH writes its label and its value on SEPARATE lines far
+       more than HT does), and 14 sit on glyph-gutted records where the
+       label may simply be eroded.  NONE recurs as a closing position;
+       these are ENTRY-tier shapes, not totals.
+       largest KH integers (tally-shape candidates; r534: KH max=1000):
+          1000  KH81     line: MI+JA+I 1000
+           140  KH25     line: VIR+[?] 140
+            90  KH10     line: A-KI-PI-E-TE GRA 90
+            70  KH1      line: JE GRA+F 70
+            60  KH26     line: VIR+[?] 60
+            32  KH101    line: 32 CYP
+            30  KH78     line: 30
+            30  KH66     line: 30
+
+  CLOSING-CONVENTION VERDICT: see Section F (the synthesis).
+
+B5. MAGNITUDE AND FRACTION PROFILE (tablet series; r534 2c/2d frame)
+  integer tokens=124  median=2.5  P90=20  max=1000  sum=1968
+  fraction tokens=88 of 215 numeral tokens (40.9%)   [anchor r543: 88/215=40.9%]
+  -> the KH ledger books SMALL, fraction-heavy lots (median integer ~2;
+     2 in 5 numerals fractional) -- retail-scale bookkeeping next to
+     HT's bulk staples (HT median 5, fractions 19%).
+
+==============================================================================
+C.  THE CYP ECONOMY -- WHAT THE KH LEDGER IS FOR
+==============================================================================
+
+C1. STRICT COMMODITY x QUANTITY MATRIX (r533 pipeline ported verbatim:
+    on-line commodity head, else r475 header-carry from a value-less
+    commodity line; record unit; damaged commodity tokens attribute):
+    quantity-bearing KH admin records: 75  [anchor r533: 75]
+    commodity       lines   mass(full)   recs  dmg-lines
+    (untagged)         62   1314+103/240   44   44
+    VIR people          8   227+1/16        6   5
+    GRA grain           9   178             8   3
+    CYP spice          56   121+59/80      29   22
+    KU                  2   40              2   1
+    *306 obj            6   23+1/2          5   2
+    FIG figs(NI)       15   22+1/3         13   2
+    OLE oil             8   21+7/15         6   7
+    *21F obj            1   10              1   0
+    *401 obj            8   7+1/8           7   5
+    VIN wine            8   6+227/240       5   4
+    *334 obj            2   5               2   0
+    *304 obj            5   4+7/12          5   2
+    *131C obj           4   2+2/5           2   2
+    *301 obj            2   2               2   0
+    *336 obj            1   2               1   0
+    *560 obj            1   2               1   0
+    *316 obj            1   1+13/20         1   0
+    *21M obj            1   1               1   0
+    *312 obj            1   1               1   0
+    *315 obj            1   1               1   1
+    *23M obj            1   1               1   0
+    *308 obj            1   1/2             1   0
+    *335 obj            1   1/3             1   1
+    *516 obj            1   1/16            1   1
+    [anchor r533 KH matrix: (untagged) 62 / 1314+103/240; VIR 8 /
+     227+1/16; GRA 9 / 178; CYP 56 / 121+59/80; KU 2 / 40; *306 6 /
+     23+1/2; FIG 15 / 22+1/3; OLE 8 / 21+7/15; *21F 1 / 10; *401 8 /
+     7+1/8; VIN 8 / 6+227/240; *334 2 / 5]
+    SENSITIVITY (this round's tablet-series, cluster unit, on-line-only
+    attribution -- no header carry, damaged tokens excluded): CYP 48
+    lines / 103+169/240; (untagged) 84 / 1344+31/60; the header-carry
+    re-attributes ~1/4 of the bare-value lines to the commodity that
+    heads their block, CYP above all.
+
+C2. THE NON-HT CYP CONCENTRATION (r529 claim: ~98% of non-HT CYP at KH)
+  CYP-component tokens by site: {'Khania': 70, 'Haghia Triada': 24, 'Phaistos': 1}
+  non-HT CYP tokens: 71, of which KH 70 = 99%
+
+C3. CYP DOCUMENT STRUCTURE AT KH (every CYP-bearing tablet line,
+    verbatim; [nd]=numeral damaged, [uv]=unvalued fraction):
+      KH2      v=1/4      CYP ¹⁄₄ 
+      KH2      v=-        *306-CYP+E 
+      KH4      v=1/3      CYP ¹⁄₃ [nd]
+      KH5      v=2        WI-SA-SA-NE CYP+E 2 
+      KH5      v=3+1/6    KU-PA-ZU CYP 3 ≈ ¹⁄₆ [nd]
+      KH6      v=1/2      CYP+D ¹⁄₂ 
+      KH6      v=1/2      KI-SA-NE CYP+D ¹⁄₂ 
+      KH6      v=1/2      CYP ¹⁄₂ 
+      KH6      v=-        RI-TA-JE CYP+D 
+      KH6      v=1/2      CYP+D ¹⁄₂ 
+      KH6      v=1/2      CYP+D ¹⁄₂ 
+      KH6      v=1/2      CYP+D ¹⁄₂ 
+      KH6      v=2        CYP 2 𐝆𐝁 [uv]
+      KH7a     v=1        CYP+D 1 [nd]
+      KH7a     v=1/16     I CYP+E ¹⁄₁₆ 
+      KH7a     v=1/2      CYP+D ¹⁄₂ 
+      KH7a     v=1/3      CYP+D ¹⁄₃ 
+      KH7a     v=1        CYP+D 1 𐝕𐝉𐝫 [uv]
+      KH7b     v=1/2      U-TA-I-SE CYP+D ¹⁄₂ [nd]
+      KH7b     v=1/2      PA-NA-TU CYP+D ¹⁄₂ 
+      KH7b     v=2        CYP+K 2 
+      KH8      v=1/2      CYP+D ¹⁄₂ 
+      KH8      v=1/4      CYP ¹⁄₄ 
+      KH9      v=1/2      I-SI CYP+D ¹⁄₂ [nd]
+      KH9      v=1/4      CYP ¹⁄₄ 
+      KH9      v=2/5      CYP 𐝃𐝉𐝫 [nd]
+      KH11     v=1/16     A-DU ZA CYP ¹⁄₁₆ 
+      KH11     v=-        CYP+E 𐝇𐝉 [uv]
+      KH11     v=1/3      CYP ¹⁄₃ 
+      KH11     v=-        *348-CYP 𐝇𐝉 [uv]
+      KH11     v=3        A-TO-*349-TO-I CYP+E 3 
+      KH11     v=-        SI-CYP 𐝇𐝉 [uv]
+      KH12     v=2        CYP 2 
+      KH13     v=1/3      *304-CYP ¹⁄₃ [nd]
+      KH14     v=6        A-MA-JA CYP 6 [nd]
+      KH14     v=1/4      CYP ¹⁄₄ 
+      KH14     v=1/16     CYP ¹⁄₁₆ [nd]
+      KH14     v=-        CYP 
+      KH15     v=1/2      CYP ¹⁄₂ 
+      KH16     v=-        CYP 𐝇𐝉𐝫 [uv]
+      KH16     v=-        U-TA-I-SI CYP+D 
+      KH20     v=-        A-SI-KI-RA CYP+E 
+      KH20     v=1/2      DU-RE-ZA CYP+E ¹⁄₂ 
+      KH21     v=-        CYP 𐝍 [uv]
+      KH22     v=-        CYP+E 
+      KH22     v=-        CYP 
+      KH23     v=-        CYP 
+      KH29     v=1/2      CYP ¹⁄₂ [nd]
+      KH33     v=-        CYP+D 
+      KH34     v=2        CYP+E 2 
+      KH35     v=-        CYP 
+      KH38     v=1/2      CYP+D ¹⁄₂ [nd]
+      KH54     v=1        CYP+E 1 
+      KH57     v=1/4      CYP ¹⁄₄ [nd]
+      KH58     v=4        CYP 4 
+      KH58     v=1+1/4    CYP+E 1 ¹⁄₄ 
+      KH58     v=4        CYP+E 4 [nd]
+      KH58     v=1/2      CYP ¹⁄₂ 
+      KH60     v=-        TA₂-CYP 
+      KH61     v=2        CYP 2 
+      KH75     v=-        CYP 𐝇𐝉 [uv]
+      KH76     v=-        CYP 𐝃𐝌 [uv]
+      KH77     v=-        CYP 𐝍 [uv]
+      KH84     v=1/2      CYP ¹⁄₂ [nd]
+      KH85     v=1/5      CYP ¹⁄₅ [nd]
+      KH86     v=-        RE-ZA CYP 
+      KH86     v=-        CYP 𐝀𐝁𐝁 [uv]
+      KH86     v=3/4      CYP ³⁄₄ [nd]
+      KH101    v=32       32 CYP [nd]
+      KH103    v=23       CYP 23 
+
+    CYP form census (form: lines, valued lines, mass, median value,
+    fraction-bearing share):
+      CYP            lines=36 valued=25 mass=80+7/120 med=1/2    frac-lines=18
+      CYP+D          lines=17 valued=14 mass=7+5/6    med=1/2    frac-lines=12
+      CYP+E          lines=11 valued= 8 mass=13+13/16 med=2      frac-lines=3
+      *306-CYP+E     lines= 1 valued= 0 mass=0        med=-      frac-lines=0
+      CYP+K          lines= 1 valued= 1 mass=2        med=2      frac-lines=0
+      *348-CYP       lines= 1 valued= 0 mass=0        med=-      frac-lines=0
+      SI-CYP         lines= 1 valued= 0 mass=0        med=-      frac-lines=0
+      *304-CYP       lines= 1 valued= 1 mass=1/3      med=1/3    frac-lines=1
+      TA2-CYP        lines= 1 valued= 0 mass=0        med=-      frac-lines=0
+    CYP-bearing tablets (clusters): 35 of 73 quantity docs
+    mass concentration: top-2 CYP entries (32 + 23) carry 53% of
+    all CYP-form mass; the MODAL CYP entry is a 1/2-unit fraction line.
+    Sub-type split: CYP+D = many 1/2-unit lines (med 1/2); CYP+E = fewer,
+    larger lots (med 2) -- the r457 sub-type asymmetry, reproduced.
+    [anchor r457: KH 71.6 units / 47 entries / 36 tablets; CYP+D 14/15
+     KH-side, CYP+E 8/10; CYP entries tiny (median 0.5) and fraction-led;
+     r457's mass differs by attribution rule (ideogram+numeral pairs vs
+     this round's per-line full policy) -- stated, not a discrepancy]
+
+C4. CYP ENTRY CONTEXT AND DOCUMENT COMPOSITION
+  slot immediately before the first CYP form on its line: {'(line-initial)': 54, 'WORD': 13, 'SIGN': 2, 'NUM': 1}
+  CYP documents: 12 single-commodity, 23 multi-commodity; companions:
+    {'FIG': 12, '*306': 6, 'VIN': 4, '*304': 4, 'VIR': 4, 'OLE': 3, '*301': 3, '*401': 3, 'GRA': 3, '*308': 2, '*334': 2, '*131C': 2, '*348': 1, '*335': 1, '*516': 1, '*336': 1, '*21M': 1, '*347': 1, 'KU': 1, '*312': 1}
+
+C5. THE VIR x CYP QUESTION (r552's corrected KH top-3 is VIR > GRA > CYP;
+    do people-lines and aromatics-lines share DOCUMENTS?)
+  VIR-bearing clusters=6  CYP-bearing=35  BOTH=4 ['KH14', 'KH7', 'KH8', 'KH9']
+  permutation (VIR labels over 75 quantity clusters, B=2000):
+    P(overlap >= 4) = 0.2684   P(<= 4) = 0.9295
+      KH14: A-MA-JA CYP 6
+      KH14: CYP ¹⁄₄
+      KH14: CYP ¹⁄₁₆
+      KH14: VIR+*307 2
+      KH7a: CYP+D 1
+      KH7a: I CYP+E ¹⁄₁₆
+      KH7a: E-NA-SI VIR+*313b 10
+      KH7a: CYP+D ¹⁄₂
+      KH8: CYP+D ¹⁄₂
+      KH8: CYP ¹⁄₄
+      KH8: VIR+[?]
+      KH9: A-SI-SU-PO-A VIR+*307
+      KH9: I-SI CYP+D ¹⁄₂
+      KH9: CYP ¹⁄₄
+      KH9: CYP 𐝃𐝉𐝫
+  VIR forms on KH tablets: {'VIR+[?]': 4, 'VIR+*313b': 3, 'VIR+*307': 2}
+
+C6. OIL SIDELINE: OLE forms on KH tablets: {'OLE+TA': 5, 'OLE': 2, 'OLE+RI': 1, 'OLE-JA': 1, 'OLE-TA': 1}
+    [anchor r546: KH oil adjunct set {TA, RI} -- disjoint from the
+     HT-like paradigm at TY (U/KI/MI/NE/TU)]
+
+==============================================================================
+D.  THE TABLET-ROUNDEL INTERFACE -- RECEIPT->LEDGER PIPELINE OR
+    PARALLEL SYSTEMS?  (the round's new test)
+==============================================================================
+
+The pipeline hypothesis: roundels are commodity RECEIPTS (r450); if the
+tablet ledger AGGREGATES them, the roundel WHAT-labels should reappear
+as tablet commodities.  The parallel hypothesis: the two instruments
+book different commodity worlds.  Quantities are NOT testable across
+the interface (roundel quantity = rim impressions, off-text -- r450 4b;
+verified below), so the test is vocabulary/sign/commodity overlap with
+instrument-permutation and split-half controls.
+
+  KH roundels carrying a written numeral: 0 of 101   [anchor r450: 0/101;
+   GO-contrast: Gournia writes numerals ON roundels (GOWc3 '5') -- the
+   on-text-numeral practice exists elsewhere, so its absence at KH is a
+   CONVENTION, not a limit of the medium.  At KH the quantity layer
+   lives wholly on the tablets.]
+
+D1. INVENTORIES AND OVERLAP
+  L1 full token types        tablets=160 roundels= 25 shared= 3 J=0.0165
+      shared: *23M, *516, VIR+[?]
+  L2 word (PN-shaped) types  tablets= 74 roundels=  7 shared= 0 J=0.0000
+  L3 component signs         tablets= 92 roundels= 32 shared=13 J=0.1171
+      shared: *23M, *301, *352, *516, *805, JA, KA, MI, NA, NI, PI, TI, VIR
+  L4 commodity heads         tablets= 28 roundels= 16 shared= 4 J=0.1000
+      shared: *23M, *301, *516, VIR
+
+D2. INSTRUMENT-PERMUTATION NULL (B=2000): shuffle which KH documents are
+    'tablets' (n=92 clusters with >=1 clean non-numeral token) vs
+    'roundels' (n=96), each document's token set held intact; J
+    recomputed per level.  P(<=obs) small = the two instruments are
+    MORE vocabulary-disjoint than exchangeable documents would be.
+  L1 full token types        J_obs=0.0165  P(null J <= obs)=0.0005  P(>=)=1.0000
+  L2 word (PN-shaped) types  J_obs=0.0000  P(null J <= obs)=0.0005  P(>=)=1.0000
+  L3 component signs         J_obs=0.1171  P(null J <= obs)=0.0005  P(>=)=1.0000
+  L4 commodity heads         J_obs=0.1000  P(null J <= obs)=0.0005  P(>=)=1.0000
+
+D3. WITHIN-INSTRUMENT SPLIT-HALF CALIBRATION (what same-system overlap
+    looks like at this corpus size; B=2000; L1 full types):
+  within-TABLET split-half J : mean=0.1751  95% band [0.1437, 0.2062]
+  within-ROUNDEL split-half J: mean=0.4810  95% band [0.3600, 0.6000]
+  observed CROSS-instrument J (L1): 0.0165
+  -> cross-J sits BELOW both within-instrument 95% bands: each medium
+     repeats its own vocabulary (roundels intensely so -- the same
+     WHAT-labels recur disc after disc) but not the other medium's.
+
+D4. THE WHAT-LABEL FATE TABLE (top roundel labels -> tablet attestation;
+    absence power = P(0 of N tablet tokens | label at its roundel rate),
+    the STRONG pipeline model 'the ledger books what the receipts book';
+    the D2 permutation is the rigorous version):
+    clean non-numeral tokens: tablets N=330, roundels N=97
+    roundel label        on-roundel  on-tablet   P(0|pipeline)
+      *411-VS              15           0        8.39e-25
+      *164                 13           0        2.39e-21
+      O                    11           0        5.62e-18
+      *86+*188             10           0        2.55e-16
+      *301+*311             9           0        1.11e-14
+      VIR+KA                5           0        2.60e-08
+      *409-VS               4           0        9.22e-07
+      *408-VS               4           0        9.22e-07
+      *322                  3           0        3.14e-05
+      VIR+[?]               2           4        -
+      *417-VS               2           0        1.03e-03
+      *805-MI               2           0        1.03e-03
+    reverse: top tablet WHAT-layer tokens (commodity/classifier signs)
+    -> roundel attestation
+    tablet token         on-tablet   on-roundel  P(0|reverse)
+      CYP                  36           0        1.36e-05
+      NI                   25           0        4.80e-04
+      CYP+D                17           0        5.91e-03
+      CYP+E                11           0        3.73e-02
+      GRA                   8           0        9.25e-02
+      *306                  7           0        1.25e-01
+      VIN                   7           0        1.25e-01
+      *401+RU               7           0        1.25e-01
+      OLE+TA                5           0        2.27e-01
+      VIR+[?]               4           2        -
+      *131C                 4           0        3.06e-01
+      VIR+*313b             3           0        4.12e-01
+    pooled CYP-component forms: 70 tablet tokens -> P(0 of 97 roundel
+    tokens | reverse pipeline) = 9.05e-11
+
+D5. SHARED BASES, DISJOINT FORMS? (the r546 two-layer pattern tested
+    INSIDE one site, across instruments)
+  bases attested on BOTH instruments: ['*23M', '*301', '*352', '*516', '*805', 'VIR']
+    *23M     tablet forms: {'*23M': 1}
+             roundel forms: {'*23M': 1}
+    *301     tablet forms: {'*301-NA': 1, '*301': 2, 'DA+*301': 1, 'A-*301': 1}
+             roundel forms: {'*301+*311': 9, 'MI+*301': 2}
+    *352     tablet forms: {'*352-*306': 1}
+             roundel forms: {'VIR+[?]-*352-JA': 1}
+    *516     tablet forms: {'*516': 1}
+             roundel forms: {'*516': 2}
+    *805     tablet forms: {'SI-*805-MI': 1}
+             roundel forms: {'*805-MI': 2, '*805-*351': 1}
+    VIR      tablet forms: {'VIR+*313b': 3, 'VIR+[?]': 4, 'VIR+*307': 2, '*306-VIR+*307': 1}
+             roundel forms: {'VIR+[?]': 2, 'VIR+KA': 5, 'VIR+[?]-*352-JA': 1}
+
+==============================================================================
+E.  HANDS -- DO TABLET SCRIBES AND ROUNDEL SCRIBES OVERLAP AT KH?
+==============================================================================
+
+E1. ATTRIBUTION COVERAGE (dataset 'scribe' field; r494 census frame):
+    tablet series: 44/104 records attributed (6 hands)
+    Wc roundels  : 30/101 records attributed (9 hands)
+    Wa nodules   : 6/20 records attributed (3 hands)
+    Wc hand labels: ['H Wc Scribe 54', 'KH Wc Scribe 53', 'KH Wc Scribe 54', 'KH Wc Scribe 55', 'KH Wc Scribe 56', 'KH Wc Scribe 57', 'KH Wc Scribe 58', 'KH Wc Scribe 59', 'KH Wc Scribe 60']
+    Wa hand labels: ['KH Wa Scribe 50', 'KH Wa Scribe 51', 'KH Wa Scribe 52']
+    (raw labels: 'H Wc Scribe 54' is the known data-entry typo for
+     'KH Wc Scribe 54' -- r381/r494/r543; merged, the Wc bench is the
+     8 one-sign specialists of r450.  The typo does not affect the
+     crossing test: it is a Wc-side label either way.)
+
+E2. KH TABLET HANDS (docs; top tokens; commodity signature):
+    KH Scribe 1        28 recs (28 clusters)  top: CYPx17, NIx11, CYP+Ex5, *131Cx4
+    KH Scribe 2        10 recs (9 clusters)  top: CYP+Dx13, CYPx11, *306x5, CYP+Ex4
+    KH Scribe 3         2 recs (2 clusters)  top: CYP+Ex2, A-SI-KI-RAx1, DU-RE-ZAx1, NIx1
+    KH Scribe 4         2 recs (2 clusters)  top: TUx2, SI-I-SIx1, ZOx1, CYPx1
+    KH Scribe 5         1 recs (1 clusters)  top: GRAx2, I-PA-SA-JAx1, QA-*118x1, A-KI-PI-E-TEx1
+    KH Scribe 6         1 recs (1 clusters)  top: GRAx1, VINx1, *316x1, ZUx1
+
+E3. CROSS-MEDIUM HAND CROSSING (label-level test; r516 frame):
+    tablet hands x roundel hands shared: NONE
+    tablet hands x nodule hands shared : NONE
+    roundel hands x nodule hands shared: NONE
+    HT same-pipeline calibration (ID-series gate): tablet hands=22,
+    Wa hands=51, shared=NONE
+    r516 frame (support=='Tablet'): tablet hands=23, shared with Wa=['HT Wa Scribe 10']
+      HT Wa Scribe 10 carried by support-'Tablet' records ['HTWd1663']
+    [anchor r516: 1 shared hand of ~51 ('HT Wa Scribe 10').  The records
+     carrying any crossing label are listed above so the gate difference
+     is visible: r516 gated on the support field, this round on the ID
+     series.  Either way the HT benches are (near-)disjoint -- the KH
+     zero matches the corpus-wide pattern rather than deviating from it.]
+    STRUCTURAL LIMIT (stated): the catalogue names many hands WITH the
+    series ('KH Wc Scribe 54'), so label-disjointness is partly BY
+    CONSTRUCTION; the HT calibration shows a label CAN cross media when
+    the editors saw the same hand.  At KH none does.  A palaeographic
+    identity beyond labels is untestable in this corpus (r543 Sec. 3).
+
+==============================================================================
+F.  VERDICT -- THE KHANIA REGIME, CHARACTERIZED POSITIVELY
+==============================================================================
+
+1. THE WORKABLE-N REALITY (Sec. A).  104 tablet-series records = 102
+   physical tablets; bands {'GUTTED': 47, 'HEAVY': 48, 'INTACT': 2, 'LIGHT': 2, 'MODERATE': 5}.
+   Only 73 clusters carry a value at all; 25 carry >=3 values; 17 end
+   on a clean valued line; FOUR documents are fully numeral-clean at
+   >=3 valued lines.  r552 puts the lost quantity-line share at ~47%:
+   everything below describes the surviving half of a half-archive,
+   and is flagged so.
+
+2. DOCUMENT GRAMMAR (Sec. B).  KH writes the pan-Cretan entry template
+   (C=0.9878 on 51 tablets, p=0.00033 -- r543 reproduced) but a DIFFERENT
+   document type from HT: 1-2 tokens per line, logogram-led, a name
+   slot on only 25/191 = 13% of valued lines (HT 47%; cluster-perm
+   p=0.0005), heavy bare-VALUE line usage (50 lines, 23 of them
+   continuation-shaped under a value-less label line), median integer
+   2.5, fractions on 41% of numerals.  A commodity-line register of
+   small lots, not a name-by-name roster.
+
+3. THE CLOSING-CONVENTION ANSWER (Sec. B4).  KH tablets DO NOT CLOSE:
+   zero operators (reproduced; A-DU twice as a heading, never with a
+   total-tier value); zero recurring document-final words (HT same
+   pipeline: KU-RO recurs 9x doc-finally); zero closing arithmetic
+   (0/25 units have final-or-any = sum-of-rest; null expects ~0.5 --
+   no power to exclude a RARE habit, but nothing survives to suggest
+   one).  What KH has INSTEAD is FRONT-LOADING: the first valued line
+   is the document maximum above position-chance (22/50 vs exp 15.9,
+   p=0.032; head-survives docs 13/24, p=0.007) while LAST-is-max sits
+   at/below chance (11/50, p(<=)=0.059).  HT's closing is WORD-marked
+   (KU-RO; positional echo weak at document level, p(>=)=0.068, since
+   KU-RO closes sections, r459).  So the honest answer to 'a different
+   closing convention?' is NO WRITTEN CLOSING AT ALL: the KH document
+   opens on its largest item and trails into fractional micro-entries
+   -- a front-loaded OPEN register.  With 0 roundel numerals (vs
+   Gournia's on-roundel numerals) the verification layer at KH is
+   plausibly the SEAL-IMPRESSION count, not script; but that last
+   step is an Aegean-admin prior, not a measurement (r450 4b
+   discipline).
+
+4. THE CYP ECONOMY (Sec. C).  99% of non-HT CYP tokens sit at KH
+   (70/71); CYP touches 35 of 73 quantity documents and both deep
+   tablet hands are CYP-specialists (Sec. E2).  The ledger's shape:
+   modal entry = 1/2 unit of CYP or CYP+D, often under a header (A-DU
+   ZA CYP 1/16 on KH11); CYP+D = many half-unit lines, CYP+E = fewer
+   but larger lots (med 2), bare CYP carries the two bulk entries
+   (32, 23).  Companions on CYP documents: figs(NI), *306, wine, *304,
+   VIR, oil -- a mixed provisioning context, with VIRxCYP document
+   co-occurrence within sampling (p=0.27).  WHAT THE KH LEDGER IS FOR:
+   retail-scale aromatic handling plus small foodstuff/object lots --
+   the commodity world of a working magazine, not a tax center.
+
+5. THE PIPELINE VERDICT (Sec. D) -- the round's discovery.  The KH
+   tablet layer and the KH roundel layer are PARALLEL SYSTEMS, not a
+   receipt->ledger pipeline:
+   - full-type vocabulary overlap J=0.0165 (3 shared types of 182);
+     instrument-permutation P(J<=obs)=0.0005, and the SAME verdict at
+     word, component-sign and commodity-head level (all p<=0.0005);
+   - split-half calibration: each instrument repeats ITSELF (within-
+     roundel J=0.48, within-tablet J=0.18) but not the other (cross
+     J=0.0165, below both bands);
+   - the roundel WHAT-labels NEVER reach the ledger: *411-VS (15),
+     *164 (13), O (11), *86+*188 (10), *301+*311 (9) = 0 tablet
+     tokens each; even at the SURVIVING tablet-token count the strong
+     pipeline model puts P(0) at 1e-25..1e-14 -- damage cannot rescue
+     the hypothesis (the r552 loss correction would need the lost 2/3
+     of tokens to be drawn from a different vocabulary than the
+     surviving 1/3, which is exactly the parallel-systems claim);
+   - the reverse holds too: CYP, the ledger flagship, is on 0 of 97
+     roundel tokens (P(0|reverse)=1.4e-05);
+   - what the instruments DO share is the BASE layer: VIR, *301, *805,
+     *352, *516, *23M occur on both -- with DISJOINT forms per medium
+     (roundel VIR+KA vs tablet VIR+*307/*313b; roundel *301+*311 vs
+     tablet bare/DA+*301).  The r546 two-layer signature (shared sign
+     stock, local combinations) reproduces INSIDE one site, across
+     instruments;
+   - both layers sit in the same LM IB context horizon (Sec. 0):
+     contemporary parallel layers of one bureau, not epochs.
+   The receipt->ledger aggregation hypothesis is REJECTED on-corpus;
+   the WHAT-receipts (vessels/-VS, textile *164, personnel VIR+KA) and
+   the ledger (aromatics, figs, grain, small *NNN objects) book
+   different commodity worlds.
+
+6. HANDS (Sec. E).  Tablet bench (6 labeled hands, CYP-led) and
+   roundel bench (9 one-sign-specialist hands, r450) share ZERO labels;
+   the HT calibration shows the same (near-)disjointness corpus-wide,
+   with the label-naming structural limit stated.  Attribution covers
+   only 44/104 tablet records -- label-level evidence, not palaeography.
+
+7. THE REGIME, NAMED.  Khania runs a TWO-INSTRUMENT BUREAUCRACY with a
+   clean division of labor: sealed Wc roundels carry the WHAT (vessel/
+   textile/personnel monograms; quantity off-text in the seal layer),
+   while clay tablets run a front-loaded, name-light, fraction-heavy
+   register of aromatics and provisions that never reconciles in
+   script.  'No chancery' does not mean 'no accounting': the
+   accounting exists, but it is SPLIT ACROSS INSTRUMENTS, with the
+   write-and-total layer (HT's KU-RO world) replaced by receipt
+   sealing plus an open running ledger.  This is the positive content
+   of the KH 'marked regime' of r543/r549.  Administrative-regime
+   claims only; no phonetics, no affiliation.
+
+==============================================================================
+SELF-AUDIT
+==============================================================================
+  (a) REPRODUCTION ANCHORS hit: template C=0.9878 (162/2; r543 exact);
+      damage 0.842 / 1.9% / 91.3% / 66.6% (r547 exact); operators
+      0/0/0/0 + A-DU 2 (r533/r543); fractions 88/215=40.9% (r543);
+      KH max integer 1000 (r534); roundel numerals 0/101 (r450);
+      r533 strict matrix reproduced under its own gate (C1) with the
+      header-carry rule ported; the on-line-only variant is printed as
+      a sensitivity, not mixed in.
+  (b) DAMAGE: every record banded (r547 port); closing tests run on
+      clean-closure and all-docs strata; positional shuffles are
+      within-document so truncation cannot fake order; bare-value and
+      CYP lines carry [nd]/[uv]/[G] flags; the workable-N ladder is
+      printed before any inference.
+  (c) INTERFACE NULLS: the load-bearing test is the instrument-
+      permutation (doc token sets intact); split-half calibrations
+      show what same-system overlap looks like; the per-label P(0)
+      column is the STRONG iid pipeline model and is labeled as an
+      order-of-magnitude power statement, not the rigorous test.
+  (d) HANDS: label-level only; the catalogue's series-scoped naming is
+      a stated structural limit; the r516 delta is explained by gate
+      (support field vs ID series) with the carrying records printed.
+  (e) SMALL-N: 25 arithmetic-testable units (most damage-flagged), 17
+      clean-closure docs, 6 VIR documents, 4 fully-clean >=3-value
+      docs -- flagged at point of use; absence claims carry power
+      statements (binomial / permutation) where a model exists.
+  (f) SURVIVORSHIP: this characterizes the PUBLISHED corpus; r552's
+      ~47% KH quantity-line loss is quoted wherever totals appear;
+      'no written closing' is bounded by the 17 clean document ends
+      (a closing habit destroyed selectively at every document end
+      cannot be excluded, only disfavored by those 17).
+  (g) The near-miss operator list is printed verbatim and NOT counted
+      (r534 rule); KU-PA etc. are ordinary lexicon.
+  (h) FIREWALL: administrative-regime claims only; operator glosses
+      are structural slot labels; no phonetic value, no linguistic
+      affiliation, no substrate inference anywhere above.
+
+==============================================================================
+END OF R555 RESULTS
+==============================================================================
