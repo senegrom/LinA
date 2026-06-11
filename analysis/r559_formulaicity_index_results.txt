@@ -1,0 +1,368 @@
+==============================================================================
+R559 -- THE FORMULAICITY INDEX
+       how much of each register is FORMULA (repeated n-grams /
+       repeated types / known structures), how much is OPEN text,
+       and the OPEN-AND-OPAQUE capstone residue
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed=559; bootstraps B=2000 (document-clustered, 1606 physical documents);
+permutation nulls N=2000; percentile 95% CIs.
+
+NEW in r559: no prior round computed register-level formulaicity
+(F1/F2/F3), the open-text residue census, or the open-and-opaque
+share.  r462/r478 measured template RIGIDITY (order consistency C);
+r531/r497 measured the lexicon's two populations; r553 measured
+READ/FUNCTION/OPAQUE coverage.  This round measures how much of the
+RUNNING TEXT is pre-composed material at all -- the complementary
+register-level statistic -- and crosses it with the v2 tiers.
+
+FIREWALL: corpus/register-structure claims only.  No new reading,
+no affiliation claim.  R464 numeral guard active; r547 D1 damage
+rule active (damaged tokens EXCLUDED: 19 lexical + 30 numeral
+occurrences dropped corpus-wide; '[?]' uncertainty marks kept).
+ZA ID-series gate active: the 44 mistagged ZA stone-vessel records
+parse as TAB-series and sit in the ADMIN register throughout.
+
+==============================================================================
+0.  DEFINITIONS  (all choices stated; sensitivity variants in Sec. 3c)
+------------------------------------------------------------------------------
+
+  Token universe (primary) = D1-surviving LEXICAL tokens = the r553
+  v2 denominator (N=3591; numerals N=1675 are the QUANTITY share,
+  excluded from lexical denominators; all-content basis = 5266).
+  Segment = maximal run of lexical tokens within one record, broken
+  by '\n' line breaks, paragraph rules, lacunae/damaged tokens and
+  numerals; the Aegean word-divider code points are TRANSPARENT.
+
+  F1 (repeated n-grams)   = share of tokens inside >=1 contiguous
+      n-gram (n>=2, exact normalized-type sequence) attested in >=2
+      distinct PHYSICAL documents (faces merged; document-EXTERNAL
+      repetition only -- within-document echo does NOT count).
+  F2 (repeated types)     = share of tokens with corpus frequency
+      >=3 (the r537/r553 occ>=3 floor convention).
+  F3 (known structures)   = share of tokens that are r477 chancery
+      operators, r478 closed template slots (commodity logograms,
+      *NNN count-units/classifiers, *NNN-VS object-class, commodity-
+      slot words; numerals = NUM slot in the all-content basis), or
+      r462 pericope slot fillers (Z-series records only -- the r462
+      register firewall).  The open PN-slot fillers are deliberately
+      NOT structure: the slot is known, the filler is open text.
+  UNION = F1|F2|F3.   OPEN RESIDUE = tokens in none of the three
+      (no repeated n-gram, frequency <3, no known structure).
+
+  Registers (r543 ID-series gate): ADMIN=TAB-series; SEALING=W-;
+  LIBATION=Za-series; OTHER=remaining Z-series + series-less.
+
+==============================================================================
+1.  INSTRUMENT ANCHORS (stop-the-line gate)
+------------------------------------------------------------------------------
+
+  [PASS] records 1721
+  [PASS] r543 gate: strict-parse 1698 / ADMIN-instr 1515 / TABxSV 44 (ZA gate)
+  [PASS] clusters 1606
+  [PASS] D1 lexical tokens 3591 / types 1237 / numerals 1675
+  [PASS] r547 D1 drops: 19 lexical + 30 numeral damaged tokens
+  [PASS] r553 v2 token line 570/1893/1128 (slot granularity, D1)
+  [PASS] r553 v2 type line 81/904/252
+  [PASS] register census ADMIN 459rec/2155lex, SEALING 1056/1064, LIBATION 59/158, OTHER 147/214
+  [PASS] r553 opacity split: floor(occ<3) 233 tok + reachable(occ>=3) 895 tok
+
+  ALL 9 ANCHORS PASS: the universe, damage drops, ZA gate,
+  register census, v2 tier line and opacity floor reproduce the
+  r543/r547/r553 published figures exactly.
+
+  Audit example segmentations (lexical segments; '|' = adjacency
+  break by line/rule/lacuna/numeral; dividers transparent):
+    IOZa2     A-TA-I-*301-WA-JA JA-DI-KI-TU JA-SA-SA-RA-ME U-NA-KA-NA-SI I-PI-NA-MA  |  SI-RU-TE TA-NA-RA-TE-U-TI-NU I
+    HT13      KA-U-DE-TA VIN TE  |  RE-ZA  |  TE-TU  |  TE-KI  |  KU-ZU-NI  |  DA-SI-*118  |  I-DU-NE-SI  |  KU-RO
+    HTWa1006  I-RA2
+
+==============================================================================
+2.  THE REPEATED-MATERIAL INVENTORY (observed)
+------------------------------------------------------------------------------
+
+  segments (len>=2): 376   n-gram occurrences: 595   distinct n-grams: 563
+  REPEATED n-grams (>=2 physical documents): 11   (cross-register: 1)
+
+  Top repeated n-grams by document support (docs | occ | register):
+     8 docs   8 occ  [ADMI:8]  SA-RA2 GRA
+     5 docs   5 occ  [ADMI:5]  SA-RA2 CYP
+     4 docs   4 occ  [ADMI:4]  TE VIN
+     3 docs   3 occ  [ADMI:3]  TE GRA
+     3 docs   3 occ  [ADMI:3]  NI TE
+     3 docs   3 occ  [LIBA:3]  I-PI-NA-MA SI-RU-TE
+     2 docs   2 occ  [ADMI:2]  JE-DI OLE+KI
+     2 docs   2 occ  [ADMI:1,SEAL:1]  SA-RA TE
+     2 docs   2 occ  [SEAL:2]  *316+KI DA+RO
+     2 docs   2 occ  [ADMI:2]  I-QA-*118 GRA
+     2 docs   2 occ  [SEAL:2]  TA-NI-KA SE
+
+  ADMIN top repeated n-grams:
+     8 docs   8 occ  SA-RA2 GRA
+     5 docs   5 occ  SA-RA2 CYP
+     4 docs   4 occ  TE VIN
+     3 docs   3 occ  TE GRA
+     3 docs   3 occ  NI TE
+  SEALING top repeated n-grams:
+     2 docs   2 occ  SA-RA TE
+     2 docs   2 occ  *316+KI DA+RO
+     2 docs   2 occ  TA-NI-KA SE
+  LIBATION top repeated n-grams:
+     3 docs   3 occ  I-PI-NA-MA SI-RU-TE
+  OTHER: no repeated n-grams.
+
+==============================================================================
+3.  THE FORMULAICITY TABLE  (per register; document-bootstrap CIs)
+------------------------------------------------------------------------------
+
+  3a. PRIMARY (lexical tokens, D1; status-fixed bootstrap B=2000):
+
+  register   lexN | F1 ngram [95%CI]      F2 type>=3 [95%CI]    F3 structure [95%CI]
+  --------------------------------------------------------------------------
+  ADMIN      2155 |   2.6 [ 1.7, 3.5]      60.3 [57.1,63.4]      39.3 [35.4,43.0]
+  SEALING    1064 |   0.9 [ 0.2, 1.8]      92.1 [90.2,93.9]      32.1 [29.2,35.0]
+  LIBATION    158 |   3.8 [ 0.0, 8.3]      39.9 [31.7,48.9]      44.9 [33.8,55.1]
+  OTHER       214 |   0.0 [ 0.0, 0.0]      30.4 [23.0,38.0]      21.5 [15.8,27.8]
+  CORPUS     3591 |   2.0 [ 1.4, 2.7]      67.1 [64.8,69.4]      36.3 [33.9,38.8]
+
+  register   lexN | UNION F1|F2|F3 [CI]    OPEN residue [CI]     open&opaque [CI]
+  --------------------------------------------------------------------------
+  ADMIN      2155 |  67.7 [64.5,70.6]      32.3 [29.3,35.5]       7.4 [ 5.9, 9.0]
+  SEALING    1064 |  94.5 [93.0,96.0]       5.5 [ 4.0, 7.0]       3.0 [ 2.0, 4.1]
+  LIBATION    158 |  62.0 [51.6,71.4]      38.0 [28.6,48.4]       5.1 [ 2.1, 8.8]
+  OTHER       214 |  42.5 [34.5,50.3]      57.5 [49.7,65.5]      13.1 [ 8.7,17.9]
+  CORPUS     3591 |  73.9 [71.7,76.0]      26.1 [24.0,28.3]       6.3 [ 5.3, 7.4]
+
+  Reading: F2 and F3 are CENSUS measures (which words / which closed
+  slots); F1 is the only COLLOCATIONAL measure (which sequences) --
+  its null calibration is Section 4.  CI honesty: status-fixed
+  bootstrap = composition uncertainty given the observed corpus-wide
+  statuses; the status-recomputed F1 sensitivity is in 3c.
+
+  3b. ALL-CONTENT basis (lexical + numerals; numerals = NUM slot of
+      the r478 template -> structure; they join F3 and UNION):
+
+  register   allN  numerals | F1     F2     F3+NUM   UNION   residue
+  --------------------------------------------------------------------------
+  ADMIN      3785     1630 |   1.5   34.3    65.4    81.6     18.4
+  SEALING    1082       18 |   0.9   90.6    33.3    94.6      5.4
+  LIBATION    159        1 |   3.8   39.6    45.3    62.3     37.7
+  OTHER       240       26 |   0.0   27.1    30.0    48.8     51.2
+  CORPUS     5266     1675 |   1.3   45.7    56.6    82.2     17.8
+
+  3c. SENSITIVITY VARIANTS:
+
+  F1 newline-TRANSPARENT (n-grams may span line breaks; lexN same;
+    14 repeated n-grams vs 11 primary):
+    ADMIN 2.6%  SEALING 0.9%  LIBATION 10.8%  OTHER 0.0%  CORPUS 2.3%
+  F1 numerals-as-LITERAL-tokens (exact numeral must repeat; basis=
+    lex+num 5266; 153 repeated n-grams):
+    ADMIN 22.1%  SEALING 1.6%  LIBATION 3.8%  OTHER 4.2%  CORPUS 16.5%
+  F3+ (adds the 21 r537 slot-validated types -- the hedged extension):
+    ADMIN 49.0%  SEALING 36.8%  LIBATION 46.8%  OTHER 29.9%  CORPUS 44.1%
+  F1 status-RECOMPUTED bootstrap (repetition re-evaluated per
+  resample; distinct-original-document support; 95% CI):
+    ADMIN     obs   2.6%  CI [ 1.3,  3.3]
+    SEALING   obs   0.9%  CI [ 0.0,  1.7]
+    LIBATION  obs   3.8%  CI [ 0.0,  8.2]
+    OTHER     obs   0.0%  CI [ 0.0,  0.0]
+    CORPUS    obs   2.0%  CI [ 1.0,  2.5]
+
+  3d. BY SITE (lexical basis, observed shares):
+  site   lexN |   F1     F2     F3   UNION  residue
+  ----------------------------------------------------
+  HT     2216 |   2.7   76.4   35.4   81.1    18.9
+  KH      440 |   0.9   72.7   53.4   79.8    20.2
+  ZA      221 |   0.0   48.0   24.9   53.4    46.6
+  PH      127 |   0.0   47.2   26.0   53.5    46.5
+  REST    587 |   1.4   39.0   33.7   54.3    45.7
+
+  3e. BY SUPPORT (top by lexN; observed shares):
+  support                        lexN |   F1     F2     F3   UNION  residue
+  --------------------------------------------------------------------------
+  Tablet                         1901 |   2.9   62.2   41.1   69.5    30.5
+  Nodule                          882 |   0.7   97.2   27.1   98.1     1.9
+  Stone vessel                    372 |   1.6   44.6   33.6   57.3    42.7
+  Roundel                         166 |   2.4   68.1   57.8   77.7    22.3
+  Clay vessel                      85 |   0.0   30.6   22.4   44.7    55.3
+  Metal object                     42 |   0.0   26.2   23.8   42.9    57.1
+  Stone object                     30 |   0.0   46.7   26.7   56.7    43.3
+  Lames (short thin tablet)        24 |   0.0   29.2   20.8   41.7    58.3
+
+  3f. PER-DOCUMENT distribution of UNION coverage (docs with >=5
+      lexical tokens; median [IQR] across documents):
+    ADMIN      175 docs   median  71.4%   IQR [ 50.0,  85.7]
+    SEALING   (no docs with >=5 lexical tokens)
+    LIBATION     8 docs   median  66.7%   IQR [ 33.3,  83.3]
+    OTHER        8 docs   median  28.6%   IQR [ 20.0,  66.7]
+
+==============================================================================
+4.  NULL CALIBRATION OF F1  (formulaicity must beat its null)
+------------------------------------------------------------------------------
+
+  NULL-CORPUS: lexical token values shuffled across ALL lexical slots
+  (document lengths + segment skeletons preserved; register lexicons
+  mixed).  NULL-REGISTER: shuffle restricted WITHIN register (each
+  register keeps its own token mix -- the sharper null; F2/F3 are
+  exactly invariant under it, by construction: the per-register token
+  MULTISET is unchanged).  N=2000 shuffles each; one-sided p.
+
+  register    F1 obs | null-REGISTER mean+-sd   excess      p    | null-CORPUS mean+-sd    excess      p
+  --------------------------------------------------------------------------
+  ADMIN        2.6% |    0.3 +-  0.2        +2.3   0.0005 |    1.7 +-  0.5        +0.8   0.0535
+  SEALING      0.9% |    1.0 +-  0.5        -0.1   0.5682 |    0.3 +-  0.2        +0.7   0.0150
+  LIBATION     3.8% |    0.7 +-  1.2        +3.1   0.0260 |    5.0 +-  2.5        -1.2   0.7446
+  OTHER        0.0% |    0.1 +-  0.3        -0.1   1.0000 |    2.1 +-  1.4        -2.1   1.0000
+  CORPUS       2.0% |    0.5 +-  0.2        +1.5   0.0005 |    1.4 +-  0.4        +0.5   0.0865
+
+  Reading: the EXCESS over the WITHIN-REGISTER null is the real
+  collocational formula content (the null is what each register's
+  own token mix + document lengths would manufacture by chance).
+  ADMIN (+2.3 pts, p=0.0005) and LIBATION (+3.1 pts, p=0.0260) beat it;
+  SEALING sits AT its null (-0.1 pts, p=0.57): tag repetition is
+  TYPE-level, not sequence-level; OTHER has no repetition at all.
+  The CORPUS-wide null is higher than the within-register null for
+  ADMIN/LIBATION because corpus mixing floods every long segment
+  with the high-frequency single-sign (sealing-tag) types and
+  manufactures chance bigrams -- LIBATION's observed F1 even sits
+  below that null.  The within-register column is the meaningful
+  calibration and is the one cited below.
+
+==============================================================================
+5.  CROSS-REGISTER GAPS  (bootstrap difference CIs, B=2000)
+------------------------------------------------------------------------------
+
+  LIB-ADM F1       d =   +1.3 pts   95% CI [  -2.6,   +5.9]   includes 0 (NULL)
+  LIB-ADM F3       d =   +5.6 pts   95% CI [  -6.5,  +16.6]   includes 0 (NULL)
+  LIB-ADM UNION    d =   -5.7 pts   95% CI [ -16.6,   +4.5]   includes 0 (NULL)
+  SEAL-ADM F2      d =  +31.8 pts   95% CI [ +28.3,  +35.5]   EXCLUDES 0
+  SEAL-ADM UNION   d =  +26.9 pts   95% CI [ +23.5,  +30.4]   EXCLUDES 0
+  OTH-ADM UNION    d =  -25.1 pts   95% CI [ -33.6,  -16.8]   EXCLUDES 0
+  OTH-ADM RESIDUE  d =  +25.1 pts   95% CI [ +16.7,  +33.5]   EXCLUDES 0
+
+==============================================================================
+6.  THE OPEN-TEXT RESIDUE  (no repeated n-gram, freq<3, no structure)
+------------------------------------------------------------------------------
+
+  Open residue: 938 tokens = 26.1% of lexical tokens (17.8% of all
+  content tokens incl. numerals).
+
+  6a. WHAT the residue is (token counts):
+    PN-slot (name-shaped)          701  (74.7% of residue)
+    OPAQUE (open-and-opaque)       228  (24.3% of residue)
+    READ (one-off read token)        7  (0.7% of residue)
+    FUNCTION-other                   2  (0.2% of residue)
+    -> PN-slot share 74.7%: the open text is mostly the expected
+       onomasticon; the NON-NAME open residue is 237 tokens (6.6%
+       of lexical tokens).
+
+  6b. WHERE it lives -- by register (share of register that is open):
+    ADMIN     residue  697/2155 =  32.3%   (share of all residue: 74.3%)
+    SEALING   residue   58/1064 =   5.5%   (share of all residue: 6.2%)
+    LIBATION  residue   60/ 158 =  38.0%   (share of all residue: 6.4%)
+    OTHER     residue  123/ 214 =  57.5%   (share of all residue: 13.1%)
+
+      by site:
+    HT    residue  419/2216 =  18.9%   (share of all residue: 44.7%)
+    KH    residue   89/ 440 =  20.2%   (share of all residue: 9.5%)
+    ZA    residue  103/ 221 =  46.6%   (share of all residue: 11.0%)
+    PH    residue   59/ 127 =  46.5%   (share of all residue: 6.3%)
+    REST  residue  268/ 587 =  45.7%   (share of all residue: 28.6%)
+
+      by document position (relative token position thirds):
+        third      all-tok   residue   residue-rate
+        initial       826       288         34.9%
+        medial       1842       356         19.3%
+        final         923       294         31.9%
+      ADMIN only:
+        initial       702       237         33.8%
+        medial        662       226         34.1%
+        final         791       234         29.6%
+
+  6c. The most 'compositional' documents (top by NON-NAME open-
+      residue tokens; * marks the non-name residue tokens):
+      id          reg      site            nn-res/lex  text
+      TY2         ADMIN    Tylissos         10/14    *309B-*34-PU-PI* *309 *309B-KI-PU* *309-DA-PU* PA-DA-RU *309-JU-KI* *309-RI-JU* *309 VIR+[?] *309C-DA-JU* *309C-RU-KA* *309-RI-WA-JU* *309B-RI-JU* *309B*
+      HT31        ADMIN    Haghia Triada     5/11    TI-SA PU-KO *410-VS *815-QA-PA3* *415-VS-SU-PU *416-VS-KA-RO-PA3 SA-JA-MA KI-DE-MA-*323-NA* *815* *815-SU-PA3-RA* *815-PA-TA-QE*
+      HT97a       ADMIN    Haghia Triada     3/15    KA-RU *307+*387 VIR+KA *327* KA-NU-TI PA-I-TO* DI NA-TI MA-DI JU KI ZU TA-TI DE* ...
+      HT98a       ADMIN    Haghia Triada     3/7     DE* TU TA-NA-TI DI-RE-DI-NA TE-*301* RO-KE KA-RI-*310-I*
+      HT115a      ADMIN    Haghia Triada     3/12    *47-NU-RA-JA* I GRA+BOSm RI-TA-MA-NU-WI *301-U-RA* NA-*21F-NE-MI-NA* SE-KU-TU PA-RA-NE A-SE-JA KA-PO-RU RI-SU-MA SU
+      HT119       ADMIN    Haghia Triada     3/10    *327* VIR+[?] RI-MI-SI KO-JA KU-PA3-NA-TU TI JA-*345* *306-TU *327-JU* KU-RO
+      PE2         ADMIN    Petras            3/6     RU-PI-*305-MI* A-*325-ZA* A-RI-PA QA-QA-DA TO-ME TO-*49-RE*
+      PH3a        ADMIN    Phaistos          3/7     *556* TA *557* *563* *560 PA-RA PA
+      ZA6a        ADMIN    Zakros            3/12    *305-WA-NA* *171* *34-JU-TE-MI* I-SE OLIV OLIV I PU2-RA2 GRA+PA OLIV *304 I-SE
+      ZA15a       ADMIN    Zakros            3/11    *47-KU-NA* SA-VIN QE-SI-ZU-E I-TI-NI-SA ME-VIN MI-ZA-SE *28B-NU-MA-RE SI-PI-KI JA-SA-MU* SA-MI-DA-E *363-KE-MA-SE*
+      HT8b        ADMIN    Haghia Triada     2/6     SU-PU2-*188* PA3-*188* QA-*310-I KA-PA PA-JA-RE *86+'*188'
+      HT23a       ADMIN    Haghia Triada     2/15    KA-NA CYP *308 OLE+NE OLE+TU OLE+RI MI+JA+RU VIN QA2+[?]+RE QA2+[?]+RE+PU E *21F-RI-TU-QA* SA-SA-ME* SI+ME ...
+      HT26a       ADMIN    Haghia Triada     2/5     *406VAS+KE *312-TE-TE* TA-TI MI-KI-SE-NA U-NU-*21F*
+      HT26b       ADMIN    Haghia Triada     2/7     *406VAS+KE VIR+[?] RO-NI KA-U-ZU-NI KI+MU I-*308* *188-*86*
+      HT27a       ADMIN    Haghia Triada     2/16    TI-NI-TA *307 VIR+[?] *86 RE I-MI-SA-RA QE KI-DA KI-*310* KU-*305* SA-RA-DI VIR+[?] KU-RO CYP ...
+
+==============================================================================
+7.  THE COMPOSITION CEILING  (capstone; crosses r553 v2)
+------------------------------------------------------------------------------
+
+  Decomposition of EVERYTHING WRITTEN (all 5266 content tokens, D1):
+    numerals (QUANTITY; NUM slot)                   1675   31.8%
+    known structure (F3, lexical)                   1305   24.8%
+    repeated material beyond F3 (F1|F2 not F3)      1348   25.6%
+    open residue, PN-slot (onomasticon)              701   13.3%
+    open residue, READ/FUNCTION-other                  9    0.2%
+    open residue, OPAQUE  << the open-and-opaque core   228    4.3%
+    (sum check)                                     5266  100.0%
+
+  THE CAPSTONE NUMBER -- OPEN AND OPAQUE:
+    228 tokens (204 types) are simultaneously OPEN (no repeated n-gram,
+    freq<3, no known structure) and OPAQUE (r553 v2 tier).
+    = 6.3% of lexical tokens   = 4.3% of everything written.
+    document-bootstrap 95% CI on the lexical share: [5.3, 7.4]
+
+  Consistency with the r553 forward bound: the v2 opacity floor
+  (OPAQUE types below occ-3) carries 233 tokens; of these, 2 sit
+  inside repeated n-grams (a verbatim-repeated entry line), leaving
+  228 -- exactly the open-and-opaque set (opaque ^ freq<3 ^ no n-gram
+  ^ no slot).
+  The occ>=3 OPAQUE mass (895 tokens -- the KU/KA/SI/RO sealing tags)
+  is REPEATED (F2), i.e. formulaic-but-opaque: reachable in principle
+  by document-class methods (r553's bound), NOT open text.
+
+  -> The flip side: 95.5% of everything written is formula + names +
+     numbers (numerals, known structure, repeated material, PN-slot
+     one-offs); the residue where genuinely NEW linguistic content
+     could hide is 4.3% of the written corpus (4.5% if the open
+     READ/FUNCTION-other one-offs are included).  Together with the
+     r553 bound (max reachable coverage ~94% of lexical tokens),
+     this is the program's composition ceiling: 'reading Linear A'
+     beyond the ledger frame has at most this much corpus to read.
+
+==============================================================================
+BOTTOM LINE
+------------------------------------------------------------------------------
+
+  Formulaicity (UNION of repeated n-grams / repeated types / known
+  structures) by register: SEALING 94.5% > ADMIN 67.7% ~ LIBATION
+  62.0% > OTHER 42.5% of lexical tokens (SEAL-ADM +26.9 pts and
+  OTH-ADM -25.1 pts EXCLUDE 0; the LIB-ADM gap does NOT resolve at
+  N=158).  The measures separate the registers MECHANISTICALLY:
+  admin formulaicity is SLOT-carried (F3 39.3%; 65.4% once numerals
+  join the NUM slot); sealing formulaicity is TYPE-carried (F2 92.1%:
+  tags repeat, they do not collocate -- sealing F1 sits AT its null);
+  libation is the only register whose COLLOCATIONAL F1 clearly beats
+  its within-register null (3.8%, excess +3.1 pts, p=0.026; 10.8%
+  when n-grams may span line breaks), and its C=1.0 pericope (r462)
+  otherwise surfaces as F3=44.9% because realizations are abbreviated
+  and variant-filled, not verbatim-repeated.  ADMIN's F1 excess
+  (+2.3 pts, p=0.0005) is the SA-RA2+commodity / TE+commodity frame.
+  The open residue (26.1% of lexical tokens) is 74.7% PN-slot
+  one-offs -- the open onomasticon of r497/r531 -- position-diffuse
+  within admin documents (Sec. 6b); the non-name open residue
+  concentrates on a few *NNN-heavy HT/TY/ZA/PH tablets (Sec. 6c).
+  Its OPAQUE core -- the only
+  place genuinely new linguistic content could hide -- is 228 tokens
+  = 6.3% of lexical tokens = 4.3% of everything written, and
+  95.5% of everything written is formula + names + numbers.
+
+==============================================================================
+END OF R559
+==============================================================================
