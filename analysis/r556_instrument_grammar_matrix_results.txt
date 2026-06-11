@@ -1,0 +1,985 @@
+==============================================================================
+R556 -- THE W-SERIES INSTRUMENT GRAMMAR
+        a unified cross-site typology of the sealing instruments
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed=556; permutation budgets B=3000 (cell partition) / B=2000 (other
+simulated nulls); exact binomial/hypergeometric probabilities where
+a closed form exists.
+
+NEW vs prior rounds: r450/r467 treated the two big benches (HT Wa,
+KH Wc) and r549 two anomalous minor cells (GO numerals, KN words);
+r543 counted instruments per site but never read them.  r556 is the
+first UNIFIED treatment: (a) the corpus-wide W inventory by ID-series
+letter, (b) the full TYPE x SITE content-grammar matrix with a
+systematic anomaly scan, (c) the TYPE-vs-SITE partition test (the
+headline), (d) the cross-instrument sign-sociology network, (e) the
+minor-type dossiers, (f) the typed map of the sealing toolkit.
+FIREWALL: sealing-practice claims only; no phonetic reading, no
+affiliation claim; tag referents stay UNDETERMINED (r516).
+
+==============================================================================
+0.  GATE, GUARDS, POPULATION
+==============================================================================
+
+ID-series gate (r534/r543, ported verbatim): series letter parsed
+from the GORILA-style inscription ID; strict regex 1698/1721, the rest
+via the embedded-letter fallback (r543 Sec.0 list).  The support
+field is DIAGNOSED against the series, never used as the gate.
+
+W-series census by ID-series letter (corpus-wide):
+   Wa   886   supports: {'Nodule': 886}
+   Wb    12   supports: {'Sealing': 12}
+   Wc   150   supports: {'Roundel': 150}
+   Wd     2   supports: {'Tablet': 2}
+   We     2   supports: {'Roundel': 1, 'Tablet': 1}
+   Wg     1   supports: {'Tablet': 1}
+   Ws     1   supports: {'Tablet': 1}
+   Wy     2   supports: {'Tablet': 2}
+   TOTAL W-series records: 1056
+
+SUPPORT-MISTAG AUDIT (W-series IDs whose support is not a sealing
+support; r543 found 7 -- reproduction):
+   HTWd1617     Wd  Haghia Triada  support='Tablet'
+   HTWd1663     Wd  Haghia Triada  support='Tablet'
+   SAMWe4       We  Samothrace     support='Tablet'
+   PHWg45       Wg  Phaistos       support='Tablet'
+   PEWs         Ws  Petras         support='Tablet'
+   PEWy5        Wy  Petras         support='Tablet'
+   PHWy42       Wy  Phaistos       support='Tablet'
+   -> 7 records  (MATCHES the r543 list)
+
+Embedded-W IDs the strict gate reads as TABLET series (kept TAB,
+per r543/r551 precedent; audit-flagged):
+   HTW231a      site=Haghia Triada  support='Tablet'
+   HTW231b      site=Haghia Triada  support='Tablet'
+   HTW231c      site=Haghia Triada  support='Tablet'
+   HTW231d      site=Haghia Triada  support='Tablet'
+   HTW231e      site=Haghia Triada  support='Tablet'
+   HTW231f      site=Haghia Triada  support='Tablet'
+
+R464 numeral-guard verification on all W tokens: tokens classed NUM
+that contain ASCII letters or "*": 0; subscripted SIGN names (RA2
+etc.) classed NUM: 0.  (both must be 0; fraction tokens like 1/4
+legitimately contain subscript DENOMINATOR digits and are numerals.)
+
+Off-island W records (listed in the inventory, EXCLUDED from the
+Cretan partition tests + sociology nulls):
+   MARGWa1-26   Wa  Margiana     KA
+   SAMWa1       Wa  Samothrace   JA-SA SA-RA TE 10 ¹⁄₁₆
+   KEWc2        Wc  Kea          ¹⁄₅ // ?
+   SAMWe4       We  Samothrace   *800
+
+==============================================================================
+1.  (a) THE INVENTORY -- every W-series record  (reference table)
+==============================================================================
+
+TYPE x SITE record-count matrix:
+           HT    KH    PH    KN    ZA    GO    PE    MA   SAM  MARG    TY   PYR    KE    TOT
+   Wa     858    20     2     2     2     .     .     .     1     1     .     .     .    886
+   Wb       3     .     5     3     1     .     .     .     .     .     .     .     .     12
+   Wc      23   101     8     8     1     3     1     2     .     .     1     1     1    150
+   Wd       2     .     .     .     .     .     .     .     .     .     .     .     .      2
+   We       1     .     .     .     .     .     .     .     1     .     .     .     .      2
+   Wg       .     .     1     .     .     .     .     .     .     .     .     .     .      1
+   Ws       .     .     .     .     .     .     1     .     .     .     .     .     .      1
+   Wy       .     .     1     .     .     .     1     .     .     .     .     .     .      2
+   TOT    887   121    17    13     4     3     3     2     2     1     1     1     1   1056
+
+Face-merged W clusters (a/b faces of one object merged): 1055 clusters
+  (face pairs: GOWc1)
+
+Per-record reference table (all W-series EXCEPT HT-Wa, which is
+summarized below from its complete r464 block map).  Columns:
+id type site support(*=mistagged) ctx D(amage) | content
+------------------------------------------------------------------------------
+  KHWa1001      Wa  KH   Nodule       LMIB    . | *316+KI DA+RO
+  KHWa1002      Wa  KH   Nodule       -       . | *316+KI DA+RO
+  KHWa1003      Wa  KH   Nodule       LMIB    . | *82
+  KHWa1004      Wa  KH   Nodule       -       . | *82
+  KHWa1005      Wa  KH   Nodule       LMIB    . | ZE
+  KHWa1006      Wa  KH   Nodule       -       . | ZE
+  KHWa1007      Wa  KH   Nodule       -       . | ZE
+  KHWa1008      Wa  KH   Nodule       -       . | ZE
+  KHWa1009      Wa  KH   Nodule       LMIB    . | ZE
+  KHWa1010      Wa  KH   Nodule       -       . | ZE
+  KHWa1011      Wa  KH   Nodule       LMIB    . | *301
+  KHWa1012      Wa  KH   Nodule       LMIB    . | *301
+  KHWa1013      Wa  KH   Nodule       LMIB    . | *86-RO
+  KHWa1014      Wa  KH   Nodule       LMIB    . | *86-RO
+  KHWa1015      Wa  KH   Nodule       -       . | *86-RO
+  KHWa1016      Wa  KH   Nodule       LMIB    . | *86-RO
+  KHWa1017      Wa  KH   Nodule       LMIB    . | *301
+  KHWa1018      Wa  KH   Nodule       LMIB    . | *371
+  KHWa1019      Wa  KH   Nodule       LMIB    . | ¹⁄₄
+  KHWa1020      Wa  KH   Nodule       LMIB    D | […] 𐄁
+  KNWa50        Wa  KN   Nodule       -       . | *301
+  KNWa51        Wa  KN   Nodule       -       . | MI
+  MARGWa1-26    Wa  MARG Nodule       -       . | KA
+  PHWa32        Wa  PH   Nodule       MMIII   . | SU-KI-RI-TA
+  PHWa52        Wa  PH   Nodule       MMII    . | VIN
+  SAMWa1        Wa  SAM  Nodule       MMII    . | JA-SA SA-RA TE 10 ¹⁄₁₆
+  ZAWa36        Wa  ZA   Nodule       -       . | RO
+  ZAWa38        Wa  ZA   Nodule       -       . | *301
+  HTWb229       Wb  HT   Sealing      LMIB    . | *188 CYP+D
+  HTWb2001      Wb  HT   Sealing      LMIB    . | RO
+  HTWb2002      Wb  HT   Sealing      LMIB    . | RO
+  KNWb33        Wb  KN   Sealing      -       . | QA-KI // NU-SE
+  KNWb50        Wb  KN   Sealing      -       . | *301
+  KNWb51        Wb  KN   Sealing      -       . | 𐄁
+  PHWb33        Wb  PH   Sealing      MMII    D | […]
+  PHWb34        Wb  PH   Sealing      MMII    D | […]
+  PHWb35        Wb  PH   Sealing      MMII    D | […]
+  PHWb36        Wb  PH   Sealing      MMII    . | TE
+  PHWb55        Wb  PH   Sealing      MMII    D | […]
+  ZAWb37        Wb  ZA   Sealing      -       . | SI
+  GOWc1a        Wc  GO   Roundel      -       . | A-SA-SU-MA-I-SE
+  GOWc1b        Wc  GO   Roundel      -       . | *23M 5
+  GOWc3         Wc  GO   Roundel      LMIB    . | *809 𐄑,𐄈
+  HTWc3001      Wc  HT   Roundel      LMIB    . | PA-SE-JA ¹⁄₂
+  HTWc3002      Wc  HT   Roundel      LMIB    . | PA-SE-JA
+  HTWc3003      Wc  HT   Roundel      LMIB    . | KA-RE-RO
+  HTWc3004      Wc  HT   Roundel      LMIB    . | TA-NI-KA SE
+  HTWc3005      Wc  HT   Roundel      LMIB    . | TA-NI-KA SE
+  HTWc3006      Wc  HT   Roundel      LMIB    . | WA-O-MI RA-*314-RA
+  HTWc3007      Wc  HT   Roundel      LMIB    . | WA-DI-NI
+  HTWc3008      Wc  HT   Roundel      LMIB    . | WA-DI-NI RU-JA-TA-DI
+  HTWc3009      Wc  HT   Roundel      LMIB    . | *333-DI-SU-KA *188
+  HTWc3010      Wc  HT   Roundel      LMIB    . | *333-DI-NA-SU-KA
+  HTWc3011      Wc  HT   Roundel      LMIB    . | ZU-DI-RA
+  HTWc3012      Wc  HT   Roundel      LMIB    . | ZU-DI-RA RE-RO
+  HTWc3013      Wc  HT   Roundel      LMIB    . | *188
+  HTWc3014      Wc  HT   Roundel      LMIB    . | KU-MI-NA-QE 𐄁 CAP
+  HTWc3015      Wc  HT   Roundel      LMIB    . | KA-KU-PA CYP
+  HTWc3016      Wc  HT   Roundel      LMIB    . | KA-KU-PA *304+PA-CYP+D
+  HTWc3017      Wc  HT   Roundel      LMIB    . | QA-KU-RE 𐄁 DI-*306 𐄁 CYP+D-*304+PA
+  HTWc<3018>    Wc  HT   Roundel      LMIB    . | KA CYP+D
+  HTWc3019      Wc  HT   Roundel      LMIB    . | WA ¹⁄₄
+  HTWc3021      Wc  HT   Roundel      LMIB    D | […]
+  HTWc3022(?)   Wc  HT   Roundel      LMIB    . | VIR+[?]
+  HTWc3023      Wc  HT   Roundel      LMIB    . | (uninscribed)
+  HTWc3024      Wc  HT   Roundel      LMIB    . | A-RA-TU-ME // *22F
+  KEWc2         Wc  KE   Roundel      MMIII   . | ¹⁄₅ // ?
+  KHWc2001      Wc  KH   Roundel      -       . | O
+  KHWc2002      Wc  KH   Roundel      -       . | O
+  KHWc2003      Wc  KH   Roundel      -       D | […]
+  KHWc2004      Wc  KH   Roundel      -       . | VIR+[?]
+  KHWc2005      Wc  KH   Roundel      -       . | KA-NA-NI-TI
+  KHWc2006      Wc  KH   Roundel      LMIB    . | *417-VS
+  KHWc2007      Wc  KH   Roundel      LMIB    . | *417-VS
+  KHWc2008      Wc  KH   Roundel      LMIB    . | *411-VS
+  KHWc2009      Wc  KH   Roundel      LMIB    . | *411-VS
+  KHWc2010      Wc  KH   Roundel      LMIB    . | *409-VS
+  KHWc2011      Wc  KH   Roundel      LMIB    . | *411-VS
+  KHWc2012      Wc  KH   Roundel      LMIB    . | *411-VS
+  KHWc2013      Wc  KH   Roundel      LMIB    . | *411-VS
+  KHWc2014      Wc  KH   Roundel      LMIB    . | *411-VS
+  KHWc2015      Wc  KH   Roundel      LMIB    . | *411-VS
+  KHWc2016      Wc  KH   Roundel      LMIB    . | *411-VS
+  KHWc2017      Wc  KH   Roundel      LMIB    . | *411-VS
+  KHWc2018      Wc  KH   Roundel      LMIB    . | *411-VS
+  KHWc2019      Wc  KH   Roundel      LMIB    . | *411-VS
+  KHWc2020      Wc  KH   Roundel      LMIB    . | *409-VS
+  KHWc2021      Wc  KH   Roundel      LMIB    . | *409-VS
+  KHWc2022      Wc  KH   Roundel      LMIB    . | *411-VS
+  KHWc2023      Wc  KH   Roundel      LMIB    . | *411-VS
+  KHWc2024      Wc  KH   Roundel      LMIB    . | *411-VS
+  KHWc2025      Wc  KH   Roundel      LMIB    . | *409-VS
+  KHWc2026      Wc  KH   Roundel      LMIB    . | *322
+  KHWc2027      Wc  KH   Roundel      LMIB    . | *322
+  KHWc2028      Wc  KH   Roundel      LMIB    . | GAL
+  KHWc2029      Wc  KH   Roundel      LMIB    . | VIR+KA
+  KHWc2030      Wc  KH   Roundel      -       . | VIR+KA
+  KHWc2031      Wc  KH   Roundel      LMIB    . | VIR+KA
+  KHWc2032      Wc  KH   Roundel      LMIB    . | VIR+KA
+  KHWc2033      Wc  KH   Roundel      LMIB    . | O
+  KHWc2034      Wc  KH   Roundel      LMIB    . | O
+  KHWc2035      Wc  KH   Roundel      LMIB    . | O
+  KHWc2036      Wc  KH   Roundel      LMIB    . | *164
+  KHWc2037      Wc  KH   Roundel      LMIB    . | *164
+  KHWc2038      Wc  KH   Roundel      LMIB    . | *164
+  KHWc2039      Wc  KH   Roundel      LMIB    . | *164
+  KHWc2040      Wc  KH   Roundel      LMIB    . | *164
+  KHWc2041      Wc  KH   Roundel      LMIB    . | *164
+  KHWc2042      Wc  KH   Roundel      LMIB    . | *164
+  KHWc2043      Wc  KH   Roundel      LMIB    . | *164
+  KHWc2044      Wc  KH   Roundel      -       . | *164
+  KHWc2045      Wc  KH   Roundel      LMIB    . | *164
+  KHWc2046      Wc  KH   Roundel      LMIB    . | *301+*311
+  KHWc2047      Wc  KH   Roundel      LMIB    . | *301+*311
+  KHWc2048      Wc  KH   Roundel      LMIB    . | *301+*311
+  KHWc2049      Wc  KH   Roundel      LMIB    . | *301+*311
+  KHWc2050      Wc  KH   Roundel      LMIB    . | *301+*311
+  KHWc2051      Wc  KH   Roundel      LMIB    . | *301+*311
+  KHWc2052      Wc  KH   Roundel      LMIB    . | *301+*311
+  KHWc2053      Wc  KH   Roundel      LMIB    . | *301+*311
+  KHWc2054      Wc  KH   Roundel      LMIB    . | *805-MI
+  KHWc2055      Wc  KH   Roundel      LMIB    . | *805-MI
+  KHWc2056      Wc  KH   Roundel      LMIB    . | *337+*188
+  KHWc2057      Wc  KH   Roundel      LMIB    . | *337+*188
+  KHWc2058      Wc  KH   Roundel      LMIB    . | *86+*188
+  KHWc2059      Wc  KH   Roundel      -       . | *86+*188
+  KHWc2060      Wc  KH   Roundel      LMIB    . | *86+*188
+  KHWc2061      Wc  KH   Roundel      LMIB    . | *86+*188
+  KHWc2062      Wc  KH   Roundel      LMIB    . | *86+*188
+  KHWc2063      Wc  KH   Roundel      LMIB    . | CAP
+  KHWc2064      Wc  KH   Roundel      LMIB    . | MI+*301
+  KHWc2065      Wc  KH   Roundel      LMIB    . | *805-*351
+  KHWc2066      Wc  KH   Roundel      LMIB    . | *516
+  KHWc2067      Wc  KH   Roundel      LMIB    . | *338
+  KHWc2068      Wc  KH   Roundel      LMIB    . | *338
+  KHWc2069      Wc  KH   Roundel      LMIB    . | *23M
+  KHWc2070      Wc  KH   Roundel      LMIB    . | *516
+  KHWc2074      Wc  KH   Roundel      LMIB    D | […]
+  KHWc2079      Wc  KH   Roundel      LMIB    . | *411-VS
+  KHWc2084      Wc  KH   Roundel      LMIB    . | *408-VS
+  KHWc2088      Wc  KH   Roundel      -       D | […]
+  KHWc2089      Wc  KH   Roundel      -       D | […]
+  KHWc2091      Wc  KH   Roundel      -       . | *86+*188
+  KHWc2092      Wc  KH   Roundel      -       . | *86+*188
+  KHWc2095      Wc  KH   Roundel      LMIB    . | *164
+  KHWc2096      Wc  KH   Roundel      -       . | *164
+  KHWc2097      Wc  KH   Roundel      LMIB    . | *86+'*188'
+  KHWc2098      Wc  KH   Roundel      LMIB    . | *322
+  KHWc2099      Wc  KH   Roundel      LMIB    . | MI+*301
+  KHWc2100      Wc  KH   Roundel      LMIB    . | VIR+[?]-*352-JA
+  KHWc2101      Wc  KH   Roundel      LMIB    . | O
+  KHWc2102      Wc  KH   Roundel      LMIB    . | QI
+  KHWc2103      Wc  KH   Roundel      LMIB    . | *408-VS
+  KHWc2104      Wc  KH   Roundel      LMIB    . | O
+  KHWc2105      Wc  KH   Roundel      LMIB    . | O
+  KHWc2106      Wc  KH   Roundel      LMIB    . | VIR+KA
+  KHWc2109      Wc  KH   Roundel      LMIB    . | *86+*188
+  KHWc2110      Wc  KH   Roundel      LMIB    . | O
+  KHWc2111      Wc  KH   Roundel      LMIB    . | *164
+  KHWc2113      Wc  KH   Roundel      LMIB    . | *301+*311
+  KHWc2114      Wc  KH   Roundel      LMIB    . | *408-VS
+  KHWc2115      Wc  KH   Roundel      LMIB    . | O
+  KHWc2117      Wc  KH   Roundel      LMIIIA  . | VIR+[?] // *86+'*188'
+  KHWc2118      Wc  KH   Roundel      -       . | O
+  KHWc2121      Wc  KH   Roundel      -       D | […]
+  KHWc2122      Wc  KH   Roundel      LMIB    . | *408-VS
+  KHWc2123      Wc  KH   Roundel      Geometric . | *810-PI-KA
+  KHWc2124      Wc  KH   Roundel      -       . | WA
+  KNWc3         Wc  KN   Roundel      MMIIIB  . | KA-I-KA
+  KNWc23        Wc  KN   Roundel      -       . | RA₂
+  KNWc26        Wc  KN   Roundel      -       . | RU-JA NI-PI
+  KNWc29        Wc  KN   Roundel      MMIIIB  . | *21M
+  KNWc30        Wc  KN   Roundel      MMIIIB  . | JA-RA
+  KNWc42        Wc  KN   Roundel      -       . | NA O
+  KNWc43        Wc  KN   Roundel      -       D | […] 𐄁
+  KNWc48        Wc  KN   Roundel      -       . | TE
+  MAWc<5>       Wc  MA   Roundel      -       . | A-SA-DA-KA // GRA+E 4
+  MAWc7         Wc  MA   Roundel      MMIIIB  . | HIDE+[?]
+  PETSWc        Wc  PE   Roundel      -       . | (uninscribed)
+  PHWc37        Wc  PH   Roundel      MMII    . | KA-*314-SI *320
+  PHWc38        Wc  PH   Roundel      MMII    . | *314-TA-MA
+  PHWc39        Wc  PH   Roundel      MMII    . | JA-DI RO
+  PHWc40        Wc  PH   Roundel      MMII    . | TI-TI-MA NA
+  PHWc41        Wc  PH   Roundel      MMII    . | VIN 1 ¹⁄₂
+  PHWc43        Wc  PH   Roundel      MMII    . | VIN
+  PHWc44        Wc  PH   Roundel      MMII    . | QI
+  PHWc46        Wc  PH   Roundel      MMII    . | *328-E ≈ TI
+  PYRWc4        Wc  PYR  Roundel      -       . | TI 𐄁 I-SI
+  TYWc5         Wc  TY   Roundel      -       . | KU
+  ZAWc2         Wc  ZA   Roundel      LMIB    . | A-TI-KA-A-DU-KO-MI // A-TI-KA-A-DU-KO-MI
+  HTWd1617      Wd  HT   Tablet*      LMIB    . | KU
+  HTWd1663      Wd  HT   Tablet*      LMIB    . | *301
+  HTWeWc3020    We  HT   Roundel      LMIB    . | *188-DU *304+PA-CYP+D
+  SAMWe4        We  SAM  Tablet*      -       . | *800
+  PHWg45        Wg  PH   Tablet*      MMII    . | E-TA₂-QE
+  PEWs          Ws  PE   Tablet*      -       . | GRA-TI-E 1
+  PEWy5         Wy  PE   Tablet*      -       . | OLE-*307 1 ¹⁄₂
+  PHWy42        Wy  PH   Tablet*      MMII    . | VIN
+
+HT-Wa summary (n=858; complete per-record map published in r464):
+   *301                   x225
+   KU                     x151
+   KA                     x149
+   SI                     x92
+   RO                     x88
+   ZE                     x40
+   TE                     x25
+   I                      x25
+   TA                     x12
+   I-RA2                  x8
+   (lacuna-only)          x7
+   SI-KA                  x6
+   DA-KA                  x5
+   A                      x3
+   O                      x3
+   ¹⁄₄                    x2
+   *301-*301              x2
+   I+*301                 x1
+   *905-*301              x1
+   E-*301                 x1
+   KA-SI                  x1
+   DA                     x1
+   *365                   x1
+   *366                   x1
+   *367                   x1
+   *368                   x1
+   *369                   x1
+   *370                   x1
+   multi-token records (the r464 transition zone), verbatim:
+     HTWa1019     PA-TA-NE // SI-TU
+     HTWa1020     *304+PA-KU-PA // ¹⁄₄ // JE-TA-NA
+     HTWa1021     *188-DU 𐄁 // ³⁄₄ // SI+SE-RA+KA
+     HTWa1021bis  *304+PA-CYP+D 3
+   contexts: {'LMIB': 858}
+   damaged records (r547 lacuna): 7
+
+PERIOD STAMPS per type x site cell (context field, where given):
+   Wa  HT    n=858  {'LMIB': 858}
+   Wa  KH    n=20   {'LMIB': 13, '-': 7}
+   Wa  PH    n=2    {'MMIII': 1, 'MMII': 1}
+   Wa  SAM   n=1    {'MMII': 1}
+   Wb  HT    n=3    {'LMIB': 3}
+   Wb  PH    n=5    {'MMII': 5}
+   Wc  GO    n=3    {'-': 2, 'LMIB': 1}
+   Wc  HT    n=23   {'LMIB': 23}
+   Wc  KE    n=1    {'MMIII': 1}
+   Wc  KH    n=101  {'LMIB': 83, '-': 16, 'LMIIIA': 1, 'Geometric': 1}
+   Wc  KN    n=8    {'-': 5, 'MMIIIB': 3}
+   Wc  MA    n=2    {'-': 1, 'MMIIIB': 1}
+   Wc  PH    n=8    {'MMII': 8}
+   Wc  ZA    n=1    {'LMIB': 1}
+   Wd  HT    n=2    {'LMIB': 2}
+   We  HT    n=1    {'LMIB': 1}
+   Wg  PH    n=1    {'MMII': 1}
+   Wy  PH    n=1    {'MMII': 1}
+   (cells with no dated record omitted; the chronology point: the
+    PH bench is MMII, the dated KN/MA roundels MMIIIB, the HT/KH/GO
+    benches LMIB -- site contrasts BUNDLE place with period; carried
+    into Sec. 3 as a stated confound.)
+
+DAMAGE (r547 protocol) per type x site cell  (records with a lacuna
+or lost ligature member / total):
+   Wa-HT 7/858;  Wa-KH 1/20;  Wb-PH 4/5;  Wc-HT 1/23;  Wc-KH 5/101;  Wc-KN 1/8
+
+==============================================================================
+2.  (b) THE CONTENT-GRAMMAR MATRIX  (type x site)
+==============================================================================
+
+Token classes: the stricter r467-mirror rule (stated in w_class):
+WORD = PURE multi-sign syllabic word; SIGN = single syllabogram
+(incl. pure-syllabic monograms); STAR = *NNN-bearing sign/ligature
+(incl. the -VS vessel series); COM/MIX = commodity logogram /
+commodity+syllabic compound; NUM under the R464 guard.  Rates are
+over INSCRIBED records (>=1 non-lacuna content token).  [n] = cell
+below 5 inscribed records: descriptive only.
+
+cell           N  insc  sole% mult% word% sign% star%  com%  num%  lig%  mtok
+------------------------------------------------------------------------------
+  Wa  HT      858   851    100     0     3    69    28     0     1     0  1.01
+  Wa  KH       20    19     89    11     0    42    63     0     5    11  1.11
+  Wa  KN        2     2    100     0     0    50    50     0     0     0  1.00 [n]
+  Wa  PH        2     2    100     0    50     0     0    50     0     0  1.00 [n]
+  Wa  ZA        2     2    100     0     0    50    50     0     0     0  1.00 [n]
+  Wa  MARG      1     1    100     0     0   100     0     0     0     0  1.00 [n]
+  Wa  SAM       1     1      0   100   100   100     0     0   100     0  5.00 [n]
+  Wb  PH        5     1    100     0     0   100     0     0     0     0  1.00 [n]
+  Wb  HT        3     3     67    33     0    67    33    33     0    33  1.33 [n]
+  Wb  KN        3     2     50    50    50     0    50     0     0     0  1.50 [n]
+  Wb  ZA        1     1    100     0     0   100     0     0     0     0  1.00 [n]
+  Wc  KH      101    96     99     1     1    14    76    10     0    31  1.01
+  Wc  HT       23    21     33    67    71    19    29    29    10    19  1.71
+  Wc  KN        8     7     71    29    43    43    14     0     0     0  1.29
+  Wc  PH        8     8     38    62    25    50    38    25    12     0  1.88
+  Wc  GO        3     3     33    67    33     0    67     0    67     0  1.67 [n]
+  Wc  MA        2     2     50    50    50     0     0   100    50   100  2.00 [n]
+  Wc  KE        1     1    100     0     0     0     0     0   100     0  1.00 [n]
+  Wc  PE        1     0   -- uninscribed cell --
+  Wc  PYR       1     1      0   100   100   100     0     0     0     0  2.00 [n]
+  Wc  TY        1     1    100     0     0   100     0     0     0     0  1.00 [n]
+  Wc  ZA        1     1      0   100   100     0     0     0     0     0  2.00 [n]
+  Wd  HT        2     2    100     0     0    50    50     0     0     0  1.00 [n]
+  We  HT        1     1      0   100     0     0   100   100     0   100  2.00 [n]
+  We  SAM       1     1    100     0     0     0   100     0     0     0  1.00 [n]
+  Wg  PH        1     1    100     0   100     0     0     0     0     0  1.00 [n]
+  Ws  PE        1     1      0   100     0     0     0   100   100     0  2.00 [n]
+  Wy  PE        1     1      0   100     0     0     0   100   100     0  3.00 [n]
+  Wy  PH        1     1    100     0     0     0     0   100     0     0  1.00 [n]
+
+TEXT-SLOT (token-count) distribution per type (inscribed records):
+   Wa  1-slot:871  2-slot:4    3+-slot:3   
+   Wb  1-slot:5    2-slot:2    3+-slot:0   
+   Wc  1-slot:114  2-slot:23   3+-slot:4   
+   Wd  1-slot:2    2-slot:0    3+-slot:0   
+   We  1-slot:1    2-slot:1    3+-slot:0   
+   Wg  1-slot:1    2-slot:0    3+-slot:0   
+   Ws  1-slot:0    2-slot:1    3+-slot:0   
+   Wy  1-slot:1    2-slot:0    3+-slot:1   
+
+Slot-class sequences per cell (>=3 inscribed; collapsed; top 4):
+   Wa  HT    SIGN x589, STAR x236, WORD x21, STAR NUM WORD x2
+   Wa  KH    STAR x10, SIGN x6, STAR SIGN x2, NUM x1
+   Wb  HT    SIGN x2, STAR COM x1
+   Wc  KH    STAR x72, SIGN x13, COM x8, WORD x1
+   Wc  HT    WORD x6, STAR x3, WORD SIGN x2, WORD STAR x2
+   Wc  KN    WORD x3, SIGN x3, STAR x1
+   Wc  PH    STAR x2, WORD SIGN x2, COM NUM x1, COM x1
+   Wc  GO    STAR NUM x2, WORD x1
+
+------------------------------------------------------------------------------
+2N. ON-TEXT QUANTITIES: every numeral-bearing W record, verbatim
+------------------------------------------------------------------------------
+   HTWa1020      Wa  HT   ctx=LMIB    *304+PA-KU-PA // ¹⁄₄ // JE-TA-NA             vals=1/4
+   HTWa1021      Wa  HT   ctx=LMIB    *188-DU 𐄁 // ³⁄₄ // SI+SE-RA+KA              vals=3/4
+   HTWa1021bis   Wa  HT   ctx=LMIB    *304+PA-CYP+D 3                              vals=3
+   HTWa1023      Wa  HT   ctx=LMIB    ¹⁄₄                                          vals=1/4
+   HTWa1024      Wa  HT   ctx=LMIB    ¹⁄₄                                          vals=1/4
+   KHWa1019      Wa  KH   ctx=LMIB    ¹⁄₄                                          vals=1/4
+   SAMWa1        Wa  SAM  ctx=MMII    JA-SA SA-RA TE 10 ¹⁄₁₆                       vals=10,1/16
+   GOWc1b        Wc  GO   ctx=-       *23M 5                                       vals=5
+   GOWc3         Wc  GO   ctx=LMIB    *809 𐄑,𐄈                                     vals=22
+   HTWc3001      Wc  HT   ctx=LMIB    PA-SE-JA ¹⁄₂                                 vals=1/2
+   HTWc3019      Wc  HT   ctx=LMIB    WA ¹⁄₄                                       vals=1/4
+   KEWc2         Wc  KE   ctx=MMIII   ¹⁄₅ // ?                                     vals=1/5
+   MAWc<5>       Wc  MA   ctx=-       A-SA-DA-KA // GRA+E 4                        vals=4
+   PHWc41        Wc  PH   ctx=MMII    VIN 1 ¹⁄₂                                    vals=1,1/2
+   PEWs          Ws  PE   ctx=-       GRA-TI-E 1                                   vals=1
+   PEWy5         Wy  PE   ctx=-       OLE-*307 1 ¹⁄₂                               vals=1,1/2
+
+Which instrument types EVER carry an on-text quantity, where:
+   Wa    7/878 numeral-bearing   {'HT': 5, 'KH': 1, 'SAM': 1}
+   Wb    0/  7 numeral-bearing   
+   Wc    7/141 numeral-bearing   {'GO': 2, 'HT': 2, 'KE': 1, 'MA': 1, 'PH': 1}
+   Wd    0/  2 numeral-bearing   
+   We    0/  2 numeral-bearing   
+   Wg    0/  1 numeral-bearing   
+   Ws    1/  1 numeral-bearing   {'PE': 1}
+   Wy    1/  2 numeral-bearing   {'PE': 1}
+
+Two reading notes on the census:
+ (i)  the bare-fraction nodule TRAVELS: HTWa1023/HTWa1024 and
+      KHWa1019 are the same object-type (a sole '1/4' on a Wa
+      nodule, LMIB at both sites) -- the ONE quantity idiom that
+      repeats across sites; every other W numeral is a one-bench
+      habit.
+ (ii) Wc numerals AVOID Khania entirely (0/96 inscribed; the
+      off-text rim-impression discipline, r450/r467; anomaly-scan
+      p=0.0008): every numeral-bearing roundel is non-KH (GO 2,
+      HT 2, KE 1, MA 1, PH 1).  On-text quantity is a minor-bench
+      variant of the roundel, not the roundel norm -- the r549 GO
+      anomaly generalizes into a KH-vs-everyone split.
+
+GO anchor cell reproduced (r549: 2/3, pooled-rest rate 0.034,
+binomial p=0.0034): GO Wc numeral-bearing 2/3; rest-of-Wc rate
+0.0340 (5/147); binomial P(>=2 of 3) = 0.0034
+
+KN anchor cell reproduced (r549: words 3/8 vs KH 1/101; binom
+p=0.0001, Fisher p=0.0010): KN Wc word-bearing 3/8 vs KH 1/101;
+binomial P(>=3 of 8 at KH rate) = 0.0001 ; hypergeometric P = 0.0010
+
+------------------------------------------------------------------------------
+2A. SYSTEMATIC PER-CELL ANOMALY SCAN  (cell vs rest-of-its-TYPE;
+    exact hypergeometric, both tails; inscribed denominators; all
+    cells with >=2 inscribed; rows with min p <= 0.05 shown, small-N
+    flagged.  This GENERALIZES the r549 GO/KN findings: 2 of the
+    cells below were known, the scan asks if there are more.)
+------------------------------------------------------------------------------
+   Wa  HT    multi  4/851 vs rest 2/25   p(lo)=0.0109
+   Wa  HT    sign   589/851 vs rest 10/25   p(hi)=0.0028
+   Wa  HT    star   238/851 vs rest 14/25   p(lo)=0.0035
+   Wa  HT    lig    4/851 vs rest 2/25   p(lo)=0.0109
+   Wa  KH    multi  2/19 vs rest 4/857   p(hi)=0.0064
+   Wa  KH    sign   8/19 vs rest 591/857   p(lo)=0.0150
+   Wa  KH    star   12/19 vs rest 240/857   p(hi)=0.0017
+   Wa  KH    lig    2/19 vs rest 4/857   p(hi)=0.0064
+   Wa  PH    com    1/2 vs rest 1/874   p(hi)=0.0046 [n]
+   Wc  KH    multi  1/96 vs rest 26/44   p(lo)=0.0000
+   Wc  KH    word   1/96 vs rest 24/44   p(lo)=0.0000
+   Wc  KH    sign   13/96 vs rest 13/44   p(lo)=0.0234
+   Wc  KH    star   73/96 vs rest 12/44   p(hi)=0.0000
+   Wc  KH    num    0/96 vs rest 6/44   p(lo)=0.0008
+   Wc  KH    lig    30/96 vs rest 6/44   p(hi)=0.0197
+   Wc  HT    multi  14/21 vs rest 13/119   p(hi)=0.0000
+   Wc  HT    word   15/21 vs rest 10/119   p(hi)=0.0000
+   Wc  HT    star   6/21 vs rest 79/119   p(lo)=0.0013
+   Wc  KN    star   1/7 vs rest 84/133   p(lo)=0.0149
+   Wc  PH    multi  5/8 vs rest 22/132   p(hi)=0.0070
+   Wc  PH    sign   4/8 vs rest 22/132   p(hi)=0.0392
+   Wc  GO    num    2/3 vs rest 4/137   p(hi)=0.0045 [n]
+   Wc  MA    com    2/2 vs rest 18/138   p(hi)=0.0195 [n]
+   -> 23 cell-feature deviations at p<=0.05 over 84 tests (expect
+      ~4.2 by chance at alpha=0.05; read the small-N rows as leads,
+      not findings -- the two PRE-REGISTERED anchors (GO num, KN
+      word) carry the evidential weight).
+
+------------------------------------------------------------------------------
+2T. TAG INVENTORIES, the WHO-tag overlap, and the *86/*337/*188
+    sealing circle
+------------------------------------------------------------------------------
+Per-cell tag inventories (full-token tags, non-numeral content;
+cells with <=14 distinct types printed whole, else top 12):
+   Wa  HT    (33 types) *301 x225, KU x151, KA x149, SI x92, RO x88, ZE x40, TE x25, I x25, TA x12, I-RA2 x8, SI-KA x6, DA-KA x5, ...
+   Wa  KH    ( 7 types) ZE x6, *86-RO x4, *301 x3, *316+KI x2, DA+RO x2, *82 x2, *371 x1
+   Wa  SAM   ( 3 types) JA-SA x1, SA-RA x1, TE x1
+   Wa  KN    ( 2 types) *301 x1, MI x1
+   Wa  PH    ( 2 types) SU-KI-RI-TA x1, VIN x1
+   Wa  ZA    ( 2 types) RO x1, *301 x1
+   Wa  MARG  ( 1 types) KA x1
+   Wb  HT    ( 3 types) RO x2, *188 x1, CYP+D x1
+   Wb  KN    ( 3 types) QA-KI x1, NU-SE x1, *301 x1
+   Wb  PH    ( 1 types) TE x1
+   Wb  ZA    ( 1 types) SI x1
+   Wc  KH    (26 types) *411-VS x15, *164 x13, O x11, *301+*311 x9, *86+*188 x8, VIR+KA x5, *409-VS x4, *408-VS x4, *322 x3, VIR+[?] x2, *417-VS x2, *805-MI x2, ...
+   Wc  HT    (27 types) PA-SE-JA x2, TA-NI-KA x2, SE x2, WA-DI-NI x2, *188 x2, ZU-DI-RA x2, KA-KU-PA x2, KA-RE-RO x1, WA-O-MI x1, RA-*314-RA x1, RU-JA-TA-DI x1, *333-DI-SU-KA x1, ...
+   Wc  PH    (11 types) VIN x2, KA-*314-SI x1, *320 x1, *314-TA-MA x1, JA-DI x1, RO x1, TI-TI-MA x1, NA x1, QI x1, *328-E x1, TI x1
+   Wc  KN    ( 9 types) KA-I-KA x1, RA2 x1, RU-JA x1, NI-PI x1, *21M x1, JA-RA x1, NA x1, O x1, TE x1
+   Wc  GO    ( 3 types) A-SA-SU-MA-I-SE x1, *23M x1, *809 x1
+   Wc  MA    ( 3 types) A-SA-DA-KA x1, GRA+E x1, HIDE+[?] x1
+   Wc  PYR   ( 2 types) TI x1, I-SI x1
+   Wc  ZA    ( 1 types) A-TI-KA-A-DU-KO-MI x2
+   Wc  TY    ( 1 types) KU x1
+   Wd  HT    ( 2 types) KU x1, *301 x1
+   We  HT    ( 2 types) *188-DU x1, *304+PA-CYP+D x1
+   We  SAM   ( 1 types) *800 x1
+   Wg  PH    ( 1 types) E-TA2-QE x1
+   Ws  PE    ( 1 types) GRA-TI-E x1
+   Wy  PE    ( 1 types) OLE-*307 x1
+   Wy  PH    ( 1 types) VIN x1
+
+r450 reproduction check -- KH-Wc top-3 tags: *411-VS x15, *164 x13, O x11
+  (r450 published *411-VS x15, *164 x13, O x11.)
+
+WHO-TAG OVERLAP: which cells share tags with the HT-Wa WHO set
+(*301, A, DA-KA, I, I-RA2, KA, KU, O, RO, SI, SI-KA, TA, TE, ZE)?
+Exact hypergeometric p for >=k hits drawing |inv| tags from the
+pooled W tag universe (u=114, WHO-in-universe K=14):
+   Wa  KH    hits *301,ZE                    |inv|= 7  p(>=2)=0.2054
+   Wa  KN    hits *301                       |inv|= 2  p(>=1)=0.2315 [n]
+   Wa  ZA    hits *301,RO                    |inv|= 2  p(>=2)=0.0141 [n]
+   Wb  HT    hits RO                         |inv|= 3  p(>=1)=0.3276 [n]
+   Wb  KN    hits *301                       |inv|= 3  p(>=1)=0.3276 [n]
+   Wb  PH    hits TE                         |inv|= 1  p(>=1)=0.1228 [n]
+   Wb  ZA    hits SI                         |inv|= 1  p(>=1)=0.1228 [n]
+   Wc  HT    hits KA                         |inv|=27  p(>=1)=0.9827
+   Wc  KH    hits O                          |inv|=26  p(>=1)=0.9794
+   Wc  KN    hits O,TE                       |inv|= 9  p(>=2)=0.3046
+   Wc  PH    hits RO                         |inv|=11  p(>=1)=0.7799
+   Wc  TY    hits KU                         |inv|= 1  p(>=1)=0.1228 [n]
+   Wd  HT    hits *301,KU                    |inv|= 2  p(>=2)=0.0141 [n]
+   (HT-Wa itself defines the set and is excluded.)
+
+THE *86/*337/*188 CIRCLE (r551) ACROSS INSTRUMENTS -- every W token
+whose components touch the circle:
+   HTWa1021      Wa  HT   *188-DU
+   KHWa1013      Wa  KH   *86-RO
+   KHWa1014      Wa  KH   *86-RO
+   KHWa1015      Wa  KH   *86-RO
+   KHWa1016      Wa  KH   *86-RO
+   HTWb229       Wb  HT   *188
+   HTWc3009      Wc  HT   *188
+   HTWc3013      Wc  HT   *188
+   KHWc2056      Wc  KH   *337+*188
+   KHWc2057      Wc  KH   *337+*188
+   KHWc2058      Wc  KH   *86+*188
+   KHWc2059      Wc  KH   *86+*188
+   KHWc2060      Wc  KH   *86+*188
+   KHWc2061      Wc  KH   *86+*188
+   KHWc2062      Wc  KH   *86+*188
+   KHWc2091      Wc  KH   *86+*188
+   KHWc2092      Wc  KH   *86+*188
+   KHWc2097      Wc  KH   *86+'*188'
+   KHWc2109      Wc  KH   *86+*188
+   KHWc2117      Wc  KH   *86+'*188'
+   HTWeWc3020    We  HT   *188-DU
+
+==============================================================================
+3.  (c) TYPE vs SITE -- THE PARTITION TEST  (headline)
+==============================================================================
+
+Question: is the content grammar of a sealing instrument a property
+of the INSTRUMENT TYPE (a Wc roundel behaves alike everywhere) or of
+the SITE SYSTEM (KH's Wc differs from KN's and GO's)?  Two designs:
+a cell-level profile test and record-level conditional-MI tests.
+
+3a. CELL-LEVEL PROFILE TEST  (cells with >=3 inscribed records,
+    Cretan only).  Feature vector per cell = rates of
+    [multi, word, sign, star, com, num, lig].
+
+    cell         multi  word  sign  star   com   num   lig
+    Wa  HT        0.00  0.03  0.69  0.28  0.00  0.01  0.00
+    Wa  KH        0.11  0.00  0.42  0.63  0.00  0.05  0.11
+    Wb  HT        0.33  0.00  0.67  0.33  0.33  0.00  0.33
+    Wc  GO        0.67  0.33  0.00  0.67  0.00  0.67  0.00
+    Wc  HT        0.67  0.71  0.19  0.29  0.29  0.10  0.19
+    Wc  KH        0.01  0.01  0.14  0.76  0.10  0.00  0.31
+    Wc  KN        0.29  0.43  0.43  0.14  0.00  0.00  0.00
+    Wc  PH        0.62  0.25  0.50  0.38  0.25  0.12  0.00
+
+    All cell-pair distances (mean |delta| over the 7 features):
+      d(Wa-HT, Wa-KH) = 0.128   [same-type]
+      d(Wa-HT, Wb-HT) = 0.157   [same-site]
+      d(Wa-HT, Wc-GO) = 0.388   [cross]
+      d(Wa-HT, Wc-HT) = 0.345   [same-site]
+      d(Wa-HT, Wc-KH) = 0.211   [cross]
+      d(Wa-HT, Wc-KN) = 0.156   [cross]
+      d(Wa-HT, Wc-PH) = 0.215   [cross]
+      d(Wa-KH, Wb-HT) = 0.198   [cross]
+      d(Wa-KH, Wc-GO) = 0.296   [cross]
+      d(Wa-KH, Wc-HT) = 0.324   [cross]
+      d(Wa-KH, Wc-KH) = 0.126   [same-site]
+      d(Wa-KH, Wc-KN) = 0.180   [cross]
+      d(Wa-KH, Wc-PH) = 0.219   [cross]
+      d(Wb-HT, Wc-GO) = 0.429   [cross]
+      d(Wb-HT, Wc-HT) = 0.265   [same-site]
+      d(Wb-HT, Wc-KH) = 0.220   [cross]
+      d(Wb-HT, Wc-KN) = 0.224   [cross]
+      d(Wb-HT, Wc-PH) = 0.185   [cross]
+      d(Wc-GO, Wc-HT) = 0.286   [same-type]
+      d(Wc-GO, Wc-KH) = 0.327   [same-type]
+      d(Wc-GO, Wc-KN) = 0.299   [same-type]
+      d(Wc-GO, Wc-PH) = 0.244   [same-type]
+      d(Wc-HT, Wc-KH) = 0.327   [same-type]
+      d(Wc-HT, Wc-KN) = 0.231   [same-type]
+      d(Wc-HT, Wc-PH) = 0.166   [same-type]
+      d(Wc-KH, Wc-KN) = 0.289   [same-type]
+      d(Wc-KH, Wc-PH) = 0.312   [same-type]
+      d(Wc-KN, Wc-PH) = 0.171   [same-type]
+
+    D(same TYPE, diff site)  = 0.253  over 11 pairs
+    D(same SITE, diff type)  = 0.224  over 4 pairs
+    D(cross: diff-diff)      = 0.250  over 13 pairs
+    DELTA = D(same-type) - D(same-site) = +0.029
+    (DELTA < 0: same-TYPE cells are more alike -> TYPE carries the
+     grammar; DELTA > 0: same-SITE cells are more alike -> SITE
+     carries it.)
+    label-shuffle null (B=3000): DELTA mu=+0.001 sd=0.051;
+    p(DELTA <= obs) = 0.6991 ; p(DELTA >= obs) = 0.3012
+
+    Within-TYPE dispersion (mean pairwise d among a type's cells):
+      Wa  2 cells  mean d = 0.128
+      Wc  5 cells  mean d = 0.265
+    Within-SITE dispersion (mean pairwise d among a site's cells):
+      HT   3 cells  mean d = 0.256
+      KH   2 cells  mean d = 0.126
+
+    PER-TYPE COHERENCE (is a type's cross-site dispersion smaller
+    than a random same-size cell subset's?  B=2000 subsets):
+      Wa  2 cells  mean d=0.128  null mu=0.245  p(coherent)=0.0725  [2 cells: direction only]
+      Wc  5 cells  mean d=0.265  null mu=0.248  p(coherent)=0.7191
+
+3b. RECORD-LEVEL CONDITIONAL DEPENDENCE  (inscribed Cretan records,
+    n=1030).  I(F; SITE | TYPE) = site information beyond type;
+    I(F; TYPE | SITE) = type information beyond site.  Stratified
+    permutation nulls (B=2000): shuffle the tested axis WITHIN each
+    stratum of the conditioning axis.
+
+    feature    I(F;SITE|TYPE) null-mu     p   |  I(F;TYPE|SITE) null-mu     p
+    multi        0.0606    0.0118  0.0005  |     0.0884    0.0100  0.0005
+    word         0.0551    0.0097  0.0005  |     0.0614    0.0102  0.0005
+    sign         0.0237    0.0127  0.0050  |     0.0301    0.0127  0.0005
+    star         0.0353    0.0132  0.0005  |     0.0078    0.0114  0.9110
+    com          0.0200    0.0083  0.0010  |     0.0448    0.0054  0.0005
+    num          0.0204    0.0064  0.0010  |     0.0082    0.0034  0.0280
+    lig          0.0210    0.0096  0.0010  |     0.0268    0.0016  0.0005
+    -> SITE adds information beyond TYPE on: multi, word, sign, star, com, num, lig
+    -> TYPE adds information beyond SITE on: multi, word, sign, com, num, lig
+
+3b2. WITHIN-TYPE SITE SIGNAL, record level (per type with >=2
+     Cretan sites; shuffle site labels within the type, B=2000):
+     Wa  n=876  sites=5  site-signal on: multi(p=0.0105), sign(p=0.0260), star(p=0.0185), com(p=0.0135), lig(p=0.0165)
+         ns: word(0.12), num(0.15)
+     Wb  n=7    sites=4  site-signal on: (none at p<=0.05)
+         ns: multi(1.00), word(0.57), sign(0.48), star(1.00), com(1.00), num(1.00), lig(1.00)  [n<10: descriptive]
+     Wc  n=140  sites=9  site-signal on: multi(p=0.0005), word(p=0.0005), sign(p=0.0215), star(p=0.0005), com(p=0.0235), num(p=0.0010), lig(p=0.0130)
+         ns: -
+     -> site signal inside Wc on 7/7 features vs inside Wa on 5/7.
+        Inside Wa the WHO-core: word ns, num ns; the com hit is ONE
+        record (PHWa52 "VIN", a 2-record MMII site).  The two LM Wa
+        BENCHES differ in tag register only: HT vs KH word 23/851
+        vs 0/19, num 5/851 vs 1/19, com 1/851 vs 0/19.
+
+3c. PERIOD CONFOUND + SENSITIVITY  (the site axis bundles place
+    with period: PH=MMII, dated KN/MA=MMIIIB vs HT/KH/GO=LMIB).
+    cell periods (majority of dated records; "-" = none dated):
+      Wa-HT:LM;  Wa-KH:LM;  Wb-HT:LM;  Wc-GO:LM;  Wc-HT:LM;  Wc-KH:LM;  Wc-KN:MM;  Wc-PH:MM
+    LM-or-undated cells only (6 cells; MM-majority cells
+    dropped: Wc-KN, Wc-PH):
+      D(same-type)=0.267 (4 pairs)  D(same-site)=0.224 (4 pairs)
+      DELTA = +0.044  (sign MATCHES the all-cell result)
+
+3d. POWER LIMITS (stated): the design is carried by 4 big benches
+    (HT-Wa 851, KH-Wc 96, HT-Wc 21, KH-Wa 19 inscribed); the site
+    axis within types is effectively the Wc bench contrast (+ the
+    Wa HT/KH pair); the type axis within sites is the HT and KH
+    two-instrument contrasts.  Most minor cells are [n]; the cell
+    test weighs each CELL equally (an 858-record bench and a
+    3-record bench count the same -- stated, deliberate: the unit
+    is the bench-practice, not the sealing).  Period is entangled
+    with site (3c).  The verdict below is therefore about the
+    SURVIVING BENCHES, not about Minoan sealing in general.
+
+==============================================================================
+4.  (d) THE SEALING SIGN SOCIOLOGY
+==============================================================================
+
+Component-sign network over ALL Cretan W records: each token is
+decomposed into component signs (split on "-" and "+"; quotes
+stripped; numerals/damage dropped); an edge joins two components
+that share a DOCUMENT (incl. within-token ligature membership).
+NB most W records are single-token, so edges come from ligatures,
+compounds and the few multi-token instruments -- that sparsity IS
+the structure of the medium.
+
+Nodes (component signs on Cretan instruments): 92;  edges: 278.
+Isolated components (no co-occurrence anywhere): 21 -- the bare
+single-sign tags, headed by the big block tags: ZE, TE, *164, VIN, *322, *82, *23M, *516, *338, QI, ...
+
+Greedy-modularity communities (size >=3) of the co-occurrence graph:
+   C1 (17 signs): *22F, *314, *352, *810, JA, ME, NE, NI, O, PI, RA, RU, SE, TA, TU, WA, ZU
+        benches: Wc-HT x30, Wa-HT x21, Wc-KH x17
+   C2 (14 signs): *320, *328, A, DA, DU, E, GRA, KA, KO, SA, SI, TI, VIR, ≈
+        benches: Wa-HT x274, Wc-KH x16, Wc-HT x10
+   C3 (10 signs): *304, *306, CYP, D, DI, JE, KU, PA, QA, RE
+        benches: Wa-HT x160, Wc-HT x30, We-HT x4
+   C4 (9 signs): *301, *311, *351, *805, *905, CAP, MI, QE, TA2
+        benches: Wa-HT x231, Wc-KH x29, Wc-HT x4
+   C5 (7 signs): *188, *316, *337, *86, KI, NU, RO
+        benches: Wa-HT x89, Wc-KH x24, Wa-KH x14
+   C6 (7 signs): *333, I, MA, NA, RA2, RI, SU
+        benches: Wa-HT x43, Wc-HT x6, Wc-GO x3
+   C7 (5 signs): *408, *409, *411, *417, VS
+        benches: Wc-KH x50
+   (+ 1 communities of size <3; 21 isolates.)
+
+r551 circle check: *86/*337/*188 land in ONE community (C5) -- the sealing-ligature circle reproduces as a graph community.
+
+CROSS-SITE SIGN SHARING.  Components attested on instruments at
+>=2 Cretan sites (the travelling sealing signs):
+   *301       {'HT': 231, 'KH': 14, 'KN': 2, 'ZA': 1}
+   KA         {'HT': 170, 'KH': 7, 'KN': 1, 'MA': 1, 'PH': 1, 'ZA': 1}
+   KU         {'HT': 157, 'TY': 1}
+   SI         {'HT': 101, 'ZA': 1, 'PH': 1, 'PYR': 1}
+   RO         {'HT': 92, 'KH': 6, 'ZA': 1, 'PH': 1}
+   ZE         {'HT': 40, 'KH': 6}
+   I          {'HT': 34, 'GO': 1, 'KN': 1, 'PYR': 1}
+   TE         {'HT': 25, 'PH': 1, 'KN': 1}
+   TA         {'HT': 17, 'PH': 2}
+   *188       {'KH': 12, 'HT': 5}
+   O          {'KH': 11, 'HT': 4, 'KN': 1}
+   DA         {'HT': 6, 'KH': 2, 'MA': 1}
+   RA2        {'HT': 8, 'KN': 1}
+   VIR        {'KH': 8, 'HT': 1}
+   MI         {'KH': 4, 'HT': 2, 'KN': 1, 'ZA': 1}
+   DI         {'HT': 7, 'PH': 1}
+   SE         {'HT': 5, 'KN': 1, 'GO': 1}
+   A          {'HT': 4, 'GO': 1, 'MA': 1, 'ZA': 1}
+   JA         {'HT': 3, 'KN': 2, 'KH': 1, 'PH': 1}
+   NA         {'HT': 3, 'KH': 1, 'KN': 1, 'PH': 1}
+   RA         {'HT': 5, 'KN': 1}
+   NI         {'HT': 4, 'KH': 1, 'KN': 1}
+   TI         {'PH': 2, 'KH': 1, 'PYR': 1, 'ZA': 1, 'PE': 1}
+   E          {'PH': 2, 'HT': 1, 'MA': 1, 'PE': 1}
+   WA         {'HT': 4, 'KH': 1}
+   KI         {'KH': 2, 'PH': 1, 'KN': 1}
+   SU         {'HT': 2, 'PH': 1, 'GO': 1}
+   DU         {'HT': 2, 'ZA': 1}
+   MA         {'PH': 2, 'GO': 1}
+   *314       {'PH': 2, 'HT': 1}
+   QA         {'KN': 1, 'HT': 1}
+   SA         {'GO': 1, 'MA': 1}
+   *23M       {'GO': 1, 'KH': 1}
+   RU         {'HT': 1, 'KN': 1}
+   QE         {'HT': 1, 'PH': 1}
+   CAP        {'HT': 1, 'KH': 1}
+   QI         {'KH': 1, 'PH': 1}
+   PI         {'KH': 1, 'KN': 1}
+   GRA        {'MA': 1, 'PE': 1}
+   observed multi-site components: 39 of 92
+   sampling null (site inventory sizes fixed, draws from the pooled
+   component universe, B=2000): mu=52.9 sd=2.7;
+   p(<=obs)=0.0005  p(>=obs)=1.0000
+   (null is uniform-over-universe -- a descriptive yardstick, not a
+    generative model of sign use; stated.)
+
+BENCH-PAIR tag-inventory overlaps (full-token tags; benches = cells
+with >=3 inscribed; exact hypergeometric vs uniform draws from the
+u=114 tag universe; only pairs with overlap > 0 printed):
+   Wa-HT ~ Wa-KH : shared {*301, ZE}  J=0.05  p(>=2)=0.6552
+   Wa-HT ~ Wb-HT : shared {RO}  J=0.03  p(>=1)=0.6452
+   Wa-HT ~ Wc-HT : shared {*304+PA-CYP+D, KA}  J=0.03  p(>=2)=0.9996
+   Wa-HT ~ Wc-KH : shared {O}  J=0.02  p(>=1)=1.0000
+   Wa-HT ~ Wc-KN : shared {O, TE}  J=0.05  p(>=2)=0.7960
+   Wa-HT ~ Wc-PH : shared {RO}  J=0.02  p(>=1)=0.9812
+   Wb-HT ~ Wc-HT : shared {*188, CYP+D}  J=0.07  p(>=2)=0.1392
+   Wb-HT ~ Wc-PH : shared {RO}  J=0.08  p(>=1)=0.2645
+   Wc-GO ~ Wc-KH : shared {*23M}  J=0.04  p(>=1)=0.5436
+   Wc-HT ~ Wc-KH : shared {CAP, VIR+[?], WA}  J=0.06  p(>=3)=0.9786
+   Wc-KH ~ Wc-KN : shared {O}  J=0.03  p(>=1)=0.9119
+   Wc-KH ~ Wc-PH : shared {QI}  J=0.03  p(>=1)=0.9503
+   Wc-KN ~ Wc-PH : shared {NA}  J=0.05  p(>=1)=0.6128
+   pairs with zero overlap: 15 of 28
+
+==============================================================================
+5.  (e) THE MINOR TYPES -- Wb / Wd / We / Wg / Ws / Wy dossiers
+==============================================================================
+
+Wb  (two-hole hanging nodule ("Sealing" support))  n=12, inscribed=7
+   HTWb229       HT   Sealing      ctx=LMIB    . *188 CYP+D                               [STAR COM]
+   HTWb2001      HT   Sealing      ctx=LMIB    . RO                                       [SIGN]
+   HTWb2002      HT   Sealing      ctx=LMIB    . RO                                       [SIGN]
+   KNWb33        KN   Sealing      ctx=-       . QA-KI // NU-SE                           [WORD WORD]
+   KNWb50        KN   Sealing      ctx=-       . *301                                     [STAR]
+   KNWb51        KN   Sealing      ctx=-       . 𐄁                                        [-]
+   PHWb33        PH   Sealing      ctx=MMII    D […]                                      [-]
+   PHWb34        PH   Sealing      ctx=MMII    D […]                                      [-]
+   PHWb35        PH   Sealing      ctx=MMII    D […]                                      [-]
+   PHWb36        PH   Sealing      ctx=MMII    . TE                                       [SIGN]
+   PHWb55        PH   Sealing      ctx=MMII    D […]                                      [-]
+   ZAWb37        ZA   Sealing      ctx=-       . SI                                       [SIGN]
+   profile over inscribed: multi 2/7, word 1/7, sign 4/7, star 2/7, com 1/7, lig 1/7
+
+Wd  (flat-based nodule (conventional label; support mistagged))  n=2, inscribed=2  [UNDERPOWERED n<5]
+   HTWd1617      HT   Tablet*      ctx=LMIB    . KU                                       [SIGN]
+   HTWd1663      HT   Tablet*      ctx=LMIB    . *301                                     [STAR]
+   profile over inscribed: sign 1/2, star 1/2
+
+We  (flat-based/other nodule (conventional label))  n=2, inscribed=2  [UNDERPOWERED n<5]
+   HTWeWc3020    HT   Roundel      ctx=LMIB    . *188-DU *304+PA-CYP+D                    [STAR MIX]
+   SAMWe4        SAM  Tablet*      ctx=-       . *800                                     [STAR]
+   profile over inscribed: multi 1/2, star 2/2, com 1/2, lig 1/2
+
+Wg  (gable/other sealing (conventional label))  n=1, inscribed=1  [UNDERPOWERED n<5]
+   PHWg45        PH   Tablet*      ctx=MMII    . E-TA₂-QE                                 [WORD]
+   profile over inscribed: word 1/1
+
+Ws  (sealing, irregular (conventional label))  n=1, inscribed=1  [UNDERPOWERED n<5]
+   PEWs          PE   Tablet*      ctx=-       . GRA-TI-E 1                               [MIX NUM]
+   profile over inscribed: multi 1/1, com 1/1, num 1/1
+
+Wy  (sealing, irregular (conventional label))  n=2, inscribed=2  [UNDERPOWERED n<5]
+   PEWy5         PE   Tablet*      ctx=-       . OLE-*307 1 ¹⁄₂                           [MIX NUM NUM]
+   PHWy42        PH   Tablet*      ctx=MMII    . VIN                                      [COM]
+   profile over inscribed: multi 1/2, com 2/2, num 1/2
+
+Note (r549): PEWy5 and PEZg5 (stone object, "OLE *307 1 ¹⁄₂") look like a
+catalogue DOUBLE of one text up to segmentation; counted once in
+any rate; both printed for the record.
+
+==============================================================================
+6.  (f) SYNTHESIS -- THE TYPED MAP OF THE MINOAN SEALING TOOLKIT
+==============================================================================
+
+FORM SPREAD (descriptive; excavation-dependent; SAM/MARG/KE are
+off-island finds):
+   Wc roundel    at 11 sites: GO, HT, KE, KH, KN, MA, PE, PH, PYR, TY, ZA
+   Wa nodule     at  7 sites: HT, KH, KN, MARG, PH, SAM, ZA
+   Wb two-hole   at  4 sites: HT, KN, PH, ZA
+   Wd/We/Wg/Ws/Wy: 1-2 records each -- forms attested, benches
+   absent.
+
+THE TYPED MAP (computed this round; [n] cells stay descriptive):
+
+ Wa  pan-Cretan FORM with the most PORTABLE structure.
+     d(HT-Wa, KH-Wa) = 0.128; the two closest pairs in the whole
+     matrix are Wa-KH ~ Wc-KH (0.126) and Wa-HT ~ Wa-KH (0.128);
+     NB the very closest is KHANIA'S OWN Wa ~ Wc pair: Khania
+     disciplines BOTH its instruments into the same sole-sign,
+     word-free, near-quantity-free register -- the strongest
+     single site-system datum in the matrix.
+     Both Wa benches are one-slot, commodity-free, near-
+     unquantified tag carriers (words only in the HT head blocks,
+     23/851; KH 0/19); the bare-1/4 nodule recurs at both (2N
+     note i).  The tag INVENTORY is local: KH-Wa shares
+     {*301, ZE} with the HT WHO set but adds *82 / *316+KI / *371 /
+     *86-RO, which HT never seals (3b2: the site signal inside Wa
+     is register-level).
+ Wc  pan-Cretan FORM, SITE-LOCAL GRAMMAR.  5 testable benches,
+     mean d = 0.265 -- the most dispersed type: KH = sole-sign STAR
+     receipts with quantity OFF-text (0/96 numerals); HT = word-led
+     2-slot pairs (LMIB); KN = words+signs (MMIIIB); PH = MMII
+     word+sign pairs (+1 VIN quantity); GO = written-quantity
+     carrier (2/3).  Each site programs the same disc differently.
+ Wb  4 sites, n=12 (7 inscribed), 0 numerals: HT = RO tags + the
+     *188 / CYP+D WHAT-pair; KN = two words + *301; PH = MMII bench
+     4/5 gutted; ZA = SI.  Where legible it runs the same single-
+     tag idiom as Wa.  [n]
+ Wd  HT only (support-mistagged "Tablet"): payloads KU and *301 --
+     exactly the two largest HT-Wa block tags: stray Wa-grammar
+     nodules under another catalogue letter.  [n]
+ We  HTWeWc3020 carries the HT roundel WHAT-grammar (*188-DU +
+     *304+PA-CYP+D -- the r551 circle); SAMWe4 (*800) off-island.
+     [n]
+ Wg/Ws/Wy  the support-mistagged micro-instruments: PH Wg/Wy =
+     one word + one bare VIN (MMII); PE Ws/Wy = commodity+quantity
+     micro-dockets (GRA-TI-E 1; OLE-*307 1 1/2) -- the only types
+     whose every inscribed record is QUANTIFIED, both at PE, the
+     full-fraction-spine site (r541).  [n]
+
+VERDICT (pre-registered decision rule: TYPE-DOMINANT needs
+DELTA<0 at p<=0.05; SITE-DOMINANT needs DELTA>0 at p<=0.05; both
+conditional-MI axes significant -> BOTH-AXES with the cell test
+deciding dominance):
+
+   cell test: DELTA=+0.029 (p_le=0.6991, p_ge=0.3012) -> NEITHER axis dominant at the cell level
+   conditional MI: SITE-beyond-TYPE significant on 7/7 features
+   (multi, word, sign, star, com, num, lig);
+   TYPE-beyond-SITE significant on 6/7 features (multi, word, sign, com, num, lig).
+   within-type site signal (3b2): Wc 7/7 features, Wa 5/7.
+   sign sociology: cross-site sharing UNDER the draw null (39 vs
+   mu=52.9, p=0.0005); NO bench-pair tag overlap beats its draw null
+   (min p=0.139).
+
+   HEADLINE READING.  Both partitions are REAL -- a sealing's
+   grammar is predicted neither by its form alone nor by its site
+   alone -- but they operate at different LEVELS.  The TYPE fixes
+   the structural slot frame (every W type is a 1-2 slot label;
+   within one site the types divide the WHO/WHAT/quantity work),
+   while the SITE fixes the content REGIME and the tag inventory
+   (inventories under-shared vs chance; the roundel takes wholly
+   different grammars at KH / HT / KN / PH / GO).  So the r549
+   lead generalizes: instrument FORMS are island-wide; instrument
+   GRAMMARS are bench-local, EXCEPT the Wa WHO-nodule, whose
+   structural grammar (one tag; words, goods and written quantity
+   at or near zero on both LM benches) is the one that travels.
+   This is the r541/r543 partition echo at the instrument layer:
+   pan-Cretan toolkit, site-local institutions.  Chronology caveat
+   (3c) stands: the site axis bundles place with period (PH=MMII,
+   dated KN=MMIIIB, HT/KH/GO=LMIB), and instrument counts are
+   excavation-dependent.
+
+==============================================================================
+SELF-AUDIT
+==============================================================================
+  (a) Gate: ID-series everywhere (r534/r543 port); the 7 support-
+      mistagged W records are gated as instruments and flagged in
+      every table; embedded-W tablet-series IDs (e.g. HTW231b) kept
+      TAB per r543/r551 precedent and listed in Sec. 0.
+  (b) R464 numeral guard verified live on the W population (0
+      violations); R547 damage protocol applied (lacuna vs
+      uncertainty vs lost-ligature-member kept distinct).
+  (c) The W-grammar classifier is the STRICTER r467-mirror rule
+      (stated in w_class): *NNN/-VS signs are STAR, never WORD --
+      the r549-documented inflation artifact is avoided on BOTH
+      sides of every comparison.  Bare KU/NI on instruments are
+      SIGN tags (r516 category-tag treatment), NOT commodity
+      logograms: the ledger-side ni_as_com convention is not
+      applied to sealings (design choice, stated).
+  (d) Anchor reproductions printed before new claims: r543 census +
+      mistag list, r450 KH top-3, r549 GO and KN cells (small gate
+      drift vs support-based r467/r549 denominators is stated where
+      it occurs).
+  (e) Nulls: cell partition = label shuffle B=3000; conditional MI =
+      stratified shuffles B=2000; sign sharing = inventory draws
+      B=2000; tag overlaps & WHO hits = exact hypergeometric.  The
+      uniform-universe draw nulls are descriptive yardsticks (no
+      generative model of tag choice is claimed).
+  (f) Small-N policy: [n] at <5 inscribed; UNDERPOWERED verdicts
+      stand for every minor type; instrument counts are excavation-
+      dependent -- all spread statements are about the PUBLISHED
+      corpus.
+  (g) Off-island records (SAM/MARG/KE) inventoried but excluded
+      from Cretan tests; the KHZc106-style id/site mismatches do
+      not touch the W population.
+  (h) FIREWALL intact: sealing-practice claims only; no phonetic
+      values, no affiliation, no tag readings (r516 ceilings
+      respected: tag referents UNDETERMINED).
+
+==============================================================================
+END OF R556
+==============================================================================
