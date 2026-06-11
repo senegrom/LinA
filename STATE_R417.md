@@ -1246,9 +1246,97 @@ own-profile; KN unplaced-early; PH early). The wave was consolidation — the
 empirical signal that the descriptive program is at its ceiling. Affiliation
 untouched throughout.
 
+## 24. r554-r559 wave (complete) — the social/temporal layer closes; THE CAPSTONE NUMBER
+
+Six rounds (git rounds 581-586) closing the remaining open threads and
+delivering the program's one-line bound.
+
+- **r559 (formulaicity index) — THE CAPSTONE.** Three nested formulaicity
+  measures per register on the coverage-v2 universe. The registers separate
+  *mechanistically*: SEALING formulaicity is TYPE-carried (tags repeat,
+  never collocate — its n-gram measure sits AT its null), ADMIN is
+  SLOT-carried (structure explains 65% once numerals join the NUM slot),
+  and LIBATION is the only register with genuine collocational formulae
+  beating its null (the pericope wraps line breaks). The OPEN residue is
+  26.1% of lexical tokens, 74.7% of it PN-slot one-offs. **The capstone:
+  the OPEN-AND-OPAQUE residue — the only place genuinely new linguistic
+  content could hide — is 228 tokens = 6.3% of lexical tokens = 4.3% of
+  everything written** (CI [5.3-7.4]; exactly r553's opacity floor minus one
+  repeated line; concentrated on a few *NNN-heavy tablets: TY2, HT31,
+  HT97a, ZA6a/15a, PE2, PH3a). Flip side, the program's closing figure:
+  **95.5% of everything written in Linear A is formula + names + numbers.**
+- **r555 (Khania tablet archive) — the pipeline is REFUTED.** KH's tablets
+  and roundels are **PARALLEL SYSTEMS**, not a receipt→ledger pipeline:
+  cross-instrument vocabulary J=0.0165 (below both split-half bands,
+  P=0.0005 at four levels); the top roundel WHAT-labels have ZERO tablet
+  tokens (P(0|pipeline) down to 1e-25 — damage cannot rescue it); pooled
+  CYP = 0 of 97 roundel tokens. And KH tablets DO NOT CLOSE — no operators,
+  no recurring final words, 0/25 closing arithmetic; instead a
+  **front-loaded OPEN register** (first-is-max, p=0.032/0.007), name-light
+  (PN on 13% of valued lines vs HT 47%), retail-scale CYP economy (modal
+  entry ½ unit; both deep hands CYP-specialists). r516's lone HT
+  hand-crossing exposed as a support-tag artifact (HTWd1663).
+- **r554 (chronological strata):** the context field is the corpus's ENTIRE
+  internal dating evidence; 80.8% stamped BUT HT is blanket-LMIB
+  (site=period there, zero variance) — period/site/register pairwise
+  confounded, always state. KN's dated LinA is entirely MMIIIB-LMIA. R458's
+  old "EARLY=PH+PE" used site-as-date — unsupported (PE tablets undated).
+  Signs persist wholesale (no early syllabogram dies); names die; the
+  LIBATION FORMULA is the only register dated across the MM/LM line.
+  **The ROUNDEL is NOT an MMIII innovation** — PH has 8 MMII-stamped
+  roundels; the dated series is continuous MMII→LMIB; LM IB added only
+  bench SCALE (refines the r549 framing). The MMIII bridge is real but thin
+  (16 records, 6 sites, ledger-free); the PH Lames are a document-form
+  lean, not a certified stratum.
+- **r556 (instrument grammar matrix):** the partition echoes at the
+  instrument layer — **Wa nodule grammar is PORTABLE** (travels HT→KH
+  intact: one tag, no words/goods/quantities) while **Wc roundel grammar is
+  SITE-PROGRAMMED** (7/7 features; KH quantity-off-text 0/96 vs GO's
+  written quantities vs KN's words). Khania disciplines BOTH instruments
+  into one sole-sign register (its own Wa~Wc is the closest pair in the
+  matrix). Sign sociology: 7 communities (the r551 *86/*188/*337 circle
+  reproduced; a KH-only vessel circle; the *301/*311 monograms); cross-site
+  tag-inventory sharing is UNDER the draw null — inventories are
+  site-local. PE's Ws/Wy are the corpus's only fully quantified
+  micro-dockets.
+- **r557 (cult dedicant onomastics):** the libation dedicant-slot fillers
+  NEVER recur in admin PN-slots (0/15); exact cross-register matches 2/79 —
+  but the rate sits exactly AT the r520 site-faithfulness floor: people are
+  context-local everywhere, cult no more sealed than geography already is.
+  Composition is SAME-STOCK on every certified grain (the one nominal edge
+  axis reads as formula-residue). **The r500 register seal is a VOCABULARY
+  wall, not a people wall: one pan-Cretan naming culture, (almost entirely)
+  different written individuals.**
+- **r558 (KI-RO debtor prosopography):** 11 arrears dossiers, all HT; 32
+  debtor name-forms; exactly 2 strict repeats = the r520 hub baseline
+  (p=0.67); the one significant deviation is NEGATIVE — debtors are drawn
+  from the hapax tail (multi-document names UNDER-represented, p=0.0005).
+  **NO cross-document individual tracking exists: the archive tracks
+  DOCUMENTS, not individuals** (completing the r520/r533 flow story).
+  Exact arrears, never round quotas; the variant-identity shortcut is
+  falsified by KU-PA3-NU ~ KU-PA3-PA3 co-listed on one tablet.
+
+Net: the books are closed. The corpus is a planned, pan-Cretan-formatted,
+register-partitioned administrative record whose content is 95.5% formula +
+names + numbers, kept by site-local regimes on an ancient shared platform,
+tracking documents rather than individuals, with one naming culture across
+its registers — and a 4.3% open-and-opaque residue as the complete remaining
+frontier. Affiliation untouched throughout.
+
 ---
 
-*Authoritative as of git round R579 (commit chain through ecf34d9; supersedes
+*Authoritative as of git round R586 (commit chain through c53814e; supersedes
+the R579/R572/R565/R525/R519/R511/R502/R494/R490/R487/R484/R480/R475/R452/
+R417 chain references below). The r526-r559 waves (§§20-24) establish the
+pan-Cretan-vs-site-local partition and its antiquity, the damage-robust
+chancery reframe, the coverage v2 line with its hard ceiling, the regime map
+(HT+KH marked, ZA/ARKH default, parallel-systems Khania), the
+documents-not-individuals and vocabulary-wall-not-people-wall results, and
+the capstone bound: 95.5% of everything written is formula+names+numbers;
+the open-and-opaque residue is 4.3%. Descriptive findings are robust; the
+affiliation inference is a ~16%-posterior (range) hypothesis.
+
+(prior footer:) Authoritative as of git round R579 (commit chain through ecf34d9; supersedes
 the R572/R565/R525/R519/R511/R502/R494/R490/R487/R484/R480/R475/R452/R417
 chain references below). The r526-r553 waves (§§20-23) establish the
 pan-Cretan-vs-site-local partition, its ANTIQUITY (conditional on MM II),
