@@ -1173,9 +1173,92 @@ stock — and the two evidential keystones hold: the chancery reframe survives
 damage-matching, and the KU-RO closure headline now carries a one-sided
 bound. Affiliation untouched throughout.
 
+## 23. r548-r553 wave (complete) — the partition acquires a TIME AXIS; the books close
+
+Six rounds (git rounds 574-579): one major diachronic result, the definitive
+coverage table, and the program's self-reconciliation.
+
+- **r548 (Phaistos early archive) — THE PARTITION IS ANCIENT (conditional).**
+  The JSON's context field is populated: PH carries 25 MMII + 3 MMIII stamps
+  and ZERO LM — though only 9/45 tablet-series records are stamped, so the
+  MM II dating is treated as CONDITIONAL throughout. On the dated reading,
+  the pan-Cretan layer was **already fixed at MM II**: entry template
+  ALREADY-PRESENT (C=0.923, perm p=0.0003; HT-trained order predicts PH
+  entries 29/30), syllabary (0 PH-only signs), fraction notation including
+  ALL THREE spine rungs (J/E/F), and the divider dot. The HT chancery is
+  ABSENT beyond sampling (SA-RA2 P≤0.023, KU-RO-rate P≤0.028), and PH's own
+  doubling-compound metrological accent is already present (p=0.0014).
+  **The HT chancery is therefore an LM IB local development on a much older
+  shared platform.** (The one early KU-RO — PH(?)31a, canonical slot — closes
+  EXACT but is n=1 and triply conditional.)
+- **r553 (coverage scorecard v2) — the paper-citable line.** v1 reproduced
+  exactly (15/15 anchors); the integrated v2: **TYPES 1237 = 6.5% READ /
+  73.1% FUNCTION / 20.4% OPAQUE; TOKENS 3591 = 15.9% / 52.7% / 31.4%
+  [29.3-33.6]**. The pronounceability line sharpened: READ signs carry
+  **85.8% of sign occurrences** while only 15.9% of lexical tokens are
+  understood. The ZA gate moves shares by exactly ZERO; r537's validated
+  classes are the only mover. **Per-regime surprise (first computed): HT —
+  the best-understood archive — is the MOST opaque major group at token
+  level** (36.6% vs ZA 22.2%, KH 21.4%): opacity is REGISTER-concentrated
+  (sealing WHO-tags 58.3% opaque; 72% of all opaque tokens sit at HT), not
+  site-concentrated; the libation register is value-dark but
+  function-transparent. **Hard bound:** maximum coverage reachable by ANY
+  method = 83.2% of types / 93.5% of tokens (the hapax+occ-2 wall); READ
+  stays 6.5% under any function-level method.
+- **r550 (cross-round consistency audit) — the ledger RECONCILES.** 143
+  results files scanned; 31-item adjudicated register: **17 OK, 9
+  definitional, 3 superseded-flagged, 2 unflagged drifts, 0 ERRORS.** The
+  two drifts are minor (r533's "KU-RO docs=33" is 32 — HT131b double-counted
+  via a KU-RO-inside-PO-TO-KU-RO substring match, cosmetic; r544's genre
+  print tables drop one row to a print cap). Standing hazard registered:
+  same-number collisions across different populations — always cite the
+  population with the number.
+- **r552 (survivorship-corrected economy):** HT entry-tier corrects 19,136 →
+  **23,754 notational units [22.8k-27.5k], inflation 1.24×**; factors
+  site-skewed exactly as the damage map predicts (KH 1.97× worst). **Nothing
+  flips** (ladder ρ≥0.97; ZA stays wine-led); HT-over-KH narrows 9.6×→6.0×;
+  HT's corpus share 62%→59%. The damaged-block internal check shows the
+  correction is a LOWER bound (κ≈6 on wide breaks, n=4).
+- **r549 (marked minors):** **MA is promoted to own-regime candidate**
+  (hide-ledger specialist: 13/17 corpus HIDE tokens, integer-only in both
+  streams, no totals — yet template C=1.0, the pan-Cretan layer intact even
+  there; only its mass blocks regime status). **KN's KH-lean is OVERTURNED**
+  by a content test: KN roundels carry pure-syllabic words 3/8 vs KH 1/101
+  (Fisher p=0.001) and are MMIIIB — a phase EARLIER than KH's LM IB bench
+  (the roundel instrument predates the system that perfected it). **KH has
+  NO confirmed satellite** — receipt bureaucracy at scale is a Khania house
+  system. TY confirmed as the HT satellite; GO anti-KH (on-text numerals,
+  p=0.003).
+- **r551 (*188 dossier):** a SPLIT-PROFILE sign — TAG-like in the sealing
+  register (numeral-adjacent 0/17; the *86/*337 sealing circle),
+  COMMODITY-like WHAT-column object on tablets (own column, own KU-RO, own
+  KI-RO; referent unrecovered); independent of the *301 system (p=0.0042).
+  The famous deficit concentration is HT15's standalone booked 400 — one
+  document's entry, not the sign's ordinary economy (entry median 4.0).
+  Encoding note: four precomposed ligature codepoints — glyph-only searches
+  miss every ligature.
+
+Net: the partition now has a time dimension (old shared platform, late local
+chanceries), a definitive coverage table with a hard ceiling, a reconciled
+ledger (0 errors across ~150 rounds of parallel work), survivorship-bounded
+economics, and a finished regime map (HT+KH marked; ZA/ARKH default; MA
+own-profile; KN unplaced-early; PH early). The wave was consolidation — the
+empirical signal that the descriptive program is at its ceiling. Affiliation
+untouched throughout.
+
 ---
 
-*Authoritative as of git round R572 (commit chain through 04fe3b9; supersedes
+*Authoritative as of git round R579 (commit chain through ecf34d9; supersedes
+the R572/R565/R525/R519/R511/R502/R494/R490/R487/R484/R480/R475/R452/R417
+chain references below). The r526-r553 waves (§§20-23) establish the
+pan-Cretan-vs-site-local partition, its ANTIQUITY (conditional on MM II),
+the damage-robust chancery reframe, the [61.5%, 80%] closure bound, the
+coverage v2 line (6.5/73.1/20.4 types; 15.9/52.7/31.4 tokens; 85.8%
+pronounceability-by-occurrence; ceiling 83.2%/93.5%), and a reconciled
+program ledger (r550: 0 errors). Descriptive findings are robust; the
+affiliation inference is a ~16%-posterior (range) hypothesis.
+
+(prior footer:) Authoritative as of git round R572 (commit chain through 04fe3b9; supersedes
 the R565/R525/R519/R511/R502/R494/R490/R487/R484/R480/R475/R452/R417 chain
 references below). The r526-r541 waves (§§20-21) establish the pan-Cretan-
 vs-site-local partition; the r542-r547 wave (§22) completes the regime map
