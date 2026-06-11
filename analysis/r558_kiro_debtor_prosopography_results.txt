@@ -1,0 +1,787 @@
+==============================================================================
+R558 -- THE KI-RO DEBTOR LISTS: A PROSOPOGRAPHY OF THE ARREARS POPULATION
+==============================================================================
+
+Corpus: E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed=5582026   permutations per null >= 2000
+
+  WHAT IS NEW. r469 mapped KI-RO document-structurally (6 sub-forms); r533
+  reconciled the archive flows (11 dossiers; operators are tiers, not a flow
+  system); r526 priced the deficit numerals (ragged = exact arrears); r520
+  found NO cross-document transaction linkage beyond hub recurrence. R558 is
+  the first study of the DEBTOR POPULATION itself: the per-person (name-form,
+  deficit) ledger rows, the census of who owes what, the repeat-debtor test
+  against the r520 hub-recurrence baseline (degree-preserving rewiring), r538
+  variant adjudication of every candidate match, an r545-machinery composition
+  comparison of debtor names vs the general admin onomasticon, and the
+  people-vs-goods split of what is owed.
+
+  FIREWALL. Function-level claims only. 'Debtor name-form' = a sign sequence
+  in a personal-name slot of an arrears context. No identity, no phonetic
+  reading, no affiliation claim.
+
+==============================================================================
+0.  THE ARREARS CORPUS -- EXACT-TOKEN CENSUS  (r550 discipline)
+==============================================================================
+
+  exact-token KI-RO occurrences : 16   (published r477/r493/r550: 16)
+  KI-RO face-documents          : 12   (published: 12)
+  docs: HT1, HT117a, HT123+124a, HT123+124b, HT15, HT30, HT34, HT37, HT55a, HT88, HT93b, HT94b
+  physical tablets (a/b merged) : 11   (r550/r534/r535: 11)
+  dossiers (sides joined, r533) : 11   (r533: 11)
+  site distribution             : Haghia Triada=16
+  support distribution          : Tablet=16
+  ZA gate (r529/r534): 44 ZA<digit> ledger-tablet records in corpus;
+     exact-token KI-RO on them: 0 -> the deficit operator is absent from
+     the (gated) Zakros tablet archive, as from KH (r533 E1).
+  NEAR-MISS tokens containing 'KI-RO' as a substring (NEVER counted --
+     the r550 lesson; a substring flag would silently inflate the census):
+       A-KI-RO              x1
+  REPRODUCTION VERDICT: PASS -- 16 occ / 12 docs / 11 tablets / 11 dossiers
+
+==============================================================================
+1.  REFERENCE DOSSIER -- EVERY KI-RO DOCUMENT, PARSED AND PRINTED
+==============================================================================
+
+  Per document: raw lines (lacuna marks kept; '[dmg]' = damage flag on token
+  or parallel glyph, r547 protocol), the structural class, and the extracted
+  (name-form, deficit) pairs. Structure tags: NAME-LIST SECTION = KI-RO heads
+  (or is inline-header of) a roster of name+number rows; VALUED = KI-RO
+  carries its own amount; ROW-RESIDUAL = per-row owed figure in the HT123+124a
+  table; CLOSING-RESID = closing figure after KU-RO; BARE = damaged tail.
+
+------------------------------------------------------------------------------
+HT1   scribe=HT Scribe 21   VALUED-PREVLINE-NAME
+------------------------------------------------------------------------------
+    L0   QE-RA₂-U 𐄁
+    L1   KI-RO 197
+    L2   ZU-SU 70
+    L3   DI-DI-ZA-KE 52
+    L4   KU-PA₃-NU 109
+    L5   A-RA-NA-RE 105
+  KI-RO @L1  mode=VALUED-PREVLINE-NAME
+      on-line value = 197
+      attached to: QE-RA2-U         kind=PN
+------------------------------------------------------------------------------
+HT117a   scribe=HT Scribe 9   HEADER-INLINE-SECTION
+------------------------------------------------------------------------------
+    L0   MA-KA-RI-TE 𐄁 KI-RO 𐄁 U-MI-NA-SI 𐄁
+    L1   U-SU 1
+    L2   MI-TU 1
+    L3   KU-RA-MU 1
+    L4   MA-RU 1
+    L5   KU-PA₃-NU 1
+    L6   TU-JU-MA 1
+    L7   U-DI-MI 1
+    L8   MI-RU-TA-RA-RE 1
+    L9   TE-JA-RE 1
+    L10  NA-DA-RE 1
+    L11  KU-RO 10
+    L12  —
+    L13  SA-TA 𐄁
+    L14  KU-KU-DA-RA 1
+    L15  KO-SA-I-TI 1
+    L16  DA-MI-NU 1
+    L17  DA-NE-KU-TI 1
+    L18  KI-DA-RO 1
+  KI-RO @L0  mode=HEADER-INLINE-SECTION
+      header-line co-tokens: MA-KA-RI-TE(FUNC-WORD(r461)), U-MI-NA-SI(TOPONYM-ANCHOR)
+      row L1   U-SU             PN             val=1       
+      row L2   MI-TU            PN             val=1       
+      row L3   KU-RA-MU         PN             val=1       
+      row L4   MA-RU            PN             val=1       
+      row L5   KU-PA3-NU        PN             val=1       
+      row L6   TU-JU-MA         PN             val=1       
+      row L7   U-DI-MI          PN             val=1       
+      row L8   MI-RU-TA-RA-RE   PN             val=1       
+      row L9   TE-JA-RE         PN             val=1       
+      row L10  NA-DA-RE         PN             val=1       
+      section closed by KU-RO = 10
+------------------------------------------------------------------------------
+HT123+124a   scribe=HT Scribe 6   ROW-RESIDUAL+ROW-RESIDUAL+ROW-RESIDUAL+ROW-RESIDUAL+VALUED-UNTAGGED   [doc bears lacunae]
+------------------------------------------------------------------------------
+    L0   KI-TA-I 𐄁 OLIV 31
+    L1   *308 8 ¹⁄₄
+    L2   KI-RO 1 .3
+    L3   PU-VIN OLIV 31 ¹⁄₂
+    L4   *308 8 ³⁄₄
+    L5   KI-RO .3
+    L6   SA-RU OLIV 16
+    L7   *308 4 ≈ ¹⁄₆[dmg]
+    L8   KI-RO[dmg] ³⁄₄
+    L9   DA-TU OLIV 15
+    L10  *308 4 ¹⁄₄
+    L11  KI-RO ³⁄₄
+    L12  KU-RO OLIV 93 ¹⁄₂
+    L13  *308 𐄁
+    L14  KU-RO 25[dmg] ≈ ¹⁄₆
+    L15  KI-RO 6[dmg]
+  KI-RO @L2  mode=ROW-RESIDUAL
+      on-line value = 1+3/10  (fraction-bearing)
+      attached to: KI-TA-I          kind=PN  row-commodity=OLIV
+  KI-RO @L5  mode=ROW-RESIDUAL
+      on-line value = 3/10  (fraction-bearing)
+      attached to: PU-VIN           kind=LOGO-BEARING  row-commodity=OLIV
+  KI-RO @L8  mode=ROW-RESIDUAL
+      on-line value = 3/4  (fraction-bearing)
+      attached to: SA-RU            kind=PN  row-commodity=OLIV
+  KI-RO @L11  mode=ROW-RESIDUAL
+      on-line value = 3/4  (fraction-bearing)
+      attached to: DA-TU            kind=PN  row-commodity=OLIV
+  KI-RO @L15  mode=VALUED-UNTAGGED
+      on-line value = 6  [value dmg]
+------------------------------------------------------------------------------
+HT123+124b   scribe=HT Scribe 6   VALUED-UNTAGGED   [doc bears lacunae]
+------------------------------------------------------------------------------
+    L0   *188-*308 11
+    L1   *312 1 ³⁄₄
+    L2   TI-DA-TA 𐄁
+    L3   PI-SA 4
+    L4   *188 1
+    L5   *188-DU 𐄁 10
+    L6   TU-PA-DI-DA 13/20
+    L7   KA-NA[dmg]
+    L8   SI-DU[dmg] ≈ ¹⁄₆
+    L9   DU-MA-I-NA ³⁄₈
+    L10  KU-RO 20
+    L11  KI-RO 5[dmg]
+  KI-RO @L11  mode=VALUED-UNTAGGED
+      on-line value = 5  [value dmg]
+------------------------------------------------------------------------------
+HT15   scribe=(unattributed)   VALUED-LEFT-ATTACH   [doc bears lacunae]
+------------------------------------------------------------------------------
+    L0   U-*34-SI GRA
+    L1   DU-AROM-A 684
+    L2   GRA+L4+L4 570
+    L3   *188 𐄁 KI-RO 400
+    L4   𐝫[dmg]
+  KI-RO @L3  mode=VALUED-LEFT-ATTACH
+      on-line value = 400
+      attached to: *188             kind=STAR/OBJECT
+------------------------------------------------------------------------------
+HT30   scribe=HT Scribe 1   VALUED-COMMODITY   [doc bears lacunae]
+------------------------------------------------------------------------------
+    L0   SI 4
+    L1   SA-RA₂ CYP[dmg]
+    L2   14[dmg] ¹⁄₂
+    L3   NI 7 ¹⁄₅
+    L4   VIN 8 ¹⁄₂
+    L5   OLE+TA 𐝓
+    L6   QA2+[?]+PU[dmg] ¹⁄₅
+    L7   SA-RA-RA ¹⁄₂
+    L8   *23M 1
+    L9   KI-RO 𐄁 CYP 8
+    L10  NI 𐝓
+    L11  VIN ¹⁄₂
+    L12  *23M 1[dmg]
+    L13  ¹⁄₅[dmg]
+    L14  OLE+TA ¹⁄₅
+    L15  𐝫[dmg]
+  KI-RO @L9  mode=VALUED-COMMODITY
+      on-line value = 8
+      attached to: CYP              kind=COMMODITY
+------------------------------------------------------------------------------
+HT34   scribe=(unattributed)   VALUED-UNTAGGED   [doc bears lacunae]
+------------------------------------------------------------------------------
+    L0   DA-JU-TE 𐄁 SI-*516 𐄁
+    L1   SA-RA₂ 𐄁 MI+JA+KA[dmg]
+    L2   𐝫[dmg]
+    L3   ¹⁄₃[dmg]
+    L4   E 𐄁 GRA 200[dmg]
+    L5   E+[ ][dmg] 2 𐝅𐝇
+    L6   QA2+[?]+PU[dmg] ≈ ¹⁄₆
+    L7   QA2+[?]+RE[dmg] ¹⁄₄
+    L8   MI+JA+I 245
+    L9   SA+MU+KU 100
+    L10  PA₃ 70
+    L11  KI-RO 37
+    L12  E+KA ¹⁄₁₆
+    L13  PU ¹⁄₈
+  KI-RO @L11  mode=VALUED-UNTAGGED
+      on-line value = 37
+------------------------------------------------------------------------------
+HT37   scribe=(unattributed)   SECTION-HEAD   [doc bears lacunae]
+------------------------------------------------------------------------------
+    L0   MI+JA+I 𐄁
+    L1   KA-KI 𐄁 𐄁 SU[dmg]
+    L2   RE-SU[dmg]
+    L3   𐝫[dmg]
+    L4   6[dmg]
+    L5   𐝫[dmg]
+    L6   KI-*310-RE 1
+    L7   KI-RO 𐄁
+    L8   KA-KI 11
+    L9   A 15
+    L10  𐄁 QE[dmg] 17
+  KI-RO @L7  mode=SECTION-HEAD
+      row L8   KA-KI            PN             val=11      
+      row L9   A                SIGLUM-1SIGN   val=15      
+      row L10  QE               SIGLUM-1SIGN   val=17       [name dmg]
+      section NOT closed (no KU-RO survives; damaged tail)
+------------------------------------------------------------------------------
+HT55a   scribe=(unattributed)   SECTION-HEAD   [doc bears lacunae]
+------------------------------------------------------------------------------
+    L0   KI-RO[dmg] 𐄁
+    L1   MA-RE 1[dmg]
+    L2   *301[dmg] 1
+    L3   SI-RU 1
+    L4   NE[dmg]
+    L5   TU[dmg] 1[dmg]
+    L6   𐝫[dmg]
+    L7   𐝫[dmg]
+  KI-RO @L0  mode=SECTION-HEAD
+      row L1   MA-RE            PN             val=1        [val dmg]
+      row L2   *301             STAR/OBJECT    val=1        [name dmg]
+      row L3   SI-RU            FORMULA-HOMOGRAPH val=1       
+      row L4   NE               SIGLUM-1SIGN   val=--       [name dmg]
+      row L5   TU               SIGLUM-1SIGN   val=1        [name dmg] [val dmg]
+      section NOT closed (no KU-RO survives; damaged tail)
+------------------------------------------------------------------------------
+HT88   scribe=HT Scribe 7   SECTION-HEAD
+------------------------------------------------------------------------------
+    L0   A-DU VIR+KA 20
+    L1   RE-ZA 6
+    L2   NI 𐄁 KI-KI-NA 7
+    L3   KI-RO 𐄁
+    L4   KU-PA₃-PA₃ 1
+    L5   KA-JU 1
+    L6   KU-PA₃-NU 1
+    L7   PA-JA-RE 1
+    L8   SA-MA-RO 1
+    L9   DA-TA-RE 1
+    L10  KU-RO 6
+  KI-RO @L3  mode=SECTION-HEAD
+      row L4   KU-PA3-PA3       PN             val=1       
+      row L5   KA-JU            PN             val=1       
+      row L6   KU-PA3-NU        PN             val=1       
+      row L7   PA-JA-RE         PN             val=1       
+      row L8   SA-MA-RO         PN             val=1       
+      row L9   DA-TA-RE         PN             val=1       
+      section closed by KU-RO = 6
+------------------------------------------------------------------------------
+HT93b   scribe=HT Scribe 5   BARE   [doc bears lacunae]
+------------------------------------------------------------------------------
+    L0   165[dmg] ≈ ¹⁄₆
+    L1   KI-RO[dmg]
+  KI-RO @L1  mode=BARE
+------------------------------------------------------------------------------
+HT94b   scribe=HT Scribe 9   SECTION-HEAD   [doc bears lacunae]
+------------------------------------------------------------------------------
+    L0   KI-RO 𐄁
+    L1   TU-MA 1
+    L2   PA-TA-NE 1
+    L3   DE-DI 1
+    L4   KE-KI-RU 1
+    L5   SA-RU 1
+    L6   KU-RO 5
+    L7   *86 𐄁
+    L8   RA[dmg] 𐄁 DE-ME-TE[dmg] 1
+    L9   *21F-TU[dmg] 𐄁 1
+  KI-RO @L0  mode=SECTION-HEAD
+      row L1   TU-MA            PN             val=1       
+      row L2   PA-TA-NE         PN             val=1       
+      row L3   DE-DI            PN             val=1       
+      row L4   KE-KI-RU         PN             val=1       
+      row L5   SA-RU            PN             val=1       
+      section closed by KU-RO = 5
+
+------------------------------------------------------------------------------
+1b. CROSS-ROUND REPRODUCTIONS (exact-token, this parse)
+------------------------------------------------------------------------------
+  valued KI-RO lines (on-line value)      : 10   (r533 KIRO lines: 10)
+  KI-RO-headed section rows, valued       : 28
+    of which inside KU-RO-closed sections
+    on HT88/HT94b (r533's KIROSUB gate)   : 11   (r533 KIROSUB: 11)
+  section rows, numeral-clean             : 26   (r526 KIRO-SECT undamaged: 26)
+    clean row values: 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 11 15 17
+    (r526: 23x1 + 11/15/17 -- REPRODUCED)
+  r469 debtor-type count was 17 -- DEFINITIONAL: r469 harvested only the
+  HT1 whole-doc names, the HT117a header pair and the HT88/HT94b sub-
+  lists; R558 harvests every per-row (name, deficit) pair incl. HT37,
+  HT55a, the HT117a roster and the HT123+124a table rows (NEW).
+
+==============================================================================
+2.  THE DEBTOR CENSUS  (research question b)
+==============================================================================
+
+  TIER-A = a name-form personally carrying a deficit in a KI-RO context
+  (section row under a KI-RO head(er), the name over which a valued KI-RO line
+  is booked, or a per-row residual in the HT123+124a table). Unit classes:
+  UNIT-1 = the x1 head-count rows (r469/r526: deficits of people-leaning
+  units); AMOUNT = integer >1 (untagged unit); FRACTIONAL = sub-unit exact
+  arrears. Eligibility flags mark forms the linkage machinery must exclude
+  (single-sign sigla cannot individuate; star/object heads are not name-forms;
+  formula/toponym/function homographs per r545 inventory).
+
+  TIER-A rows (N=34):
+  doc          dossier    name-form         kind          value     unit   flags
+  HT1          HT1        QE-RA2-U          PN            197       AMOUNT 
+  HT117a       HT117      KU-PA3-NU         PN            1         UNIT-1 
+  HT117a       HT117      KU-RA-MU          PN            1         UNIT-1 
+  HT117a       HT117      MA-RU             PN            1         UNIT-1 
+  HT117a       HT117      MI-RU-TA-RA-RE    PN            1         UNIT-1 
+  HT117a       HT117      MI-TU             PN            1         UNIT-1 
+  HT117a       HT117      NA-DA-RE          PN            1         UNIT-1 
+  HT117a       HT117      TE-JA-RE          PN            1         UNIT-1 
+  HT117a       HT117      TU-JU-MA          PN            1         UNIT-1 
+  HT117a       HT117      U-DI-MI           PN            1         UNIT-1 
+  HT117a       HT117      U-SU              PN            1         UNIT-1 
+  HT123+124a   HT123+124  DA-TU             PN            3/4       FRACTIONAL comm=OLIV
+  HT123+124a   HT123+124  KI-TA-I           PN            1+3/10    FRACTIONAL comm=OLIV
+  HT123+124a   HT123+124  PU-VIN            LOGO-BEARING  3/10      FRACTIONAL comm=OLIV
+  HT123+124a   HT123+124  SA-RU             PN            3/4       FRACTIONAL comm=OLIV
+  HT37         HT37       A                 SIGLUM-1SIGN  15        AMOUNT 
+  HT37         HT37       KA-KI             PN            11        AMOUNT 
+  HT37         HT37       QE                SIGLUM-1SIGN  17        AMOUNT name-dmg
+  HT55a        HT55       *301              STAR/OBJECT   1         UNIT-1 name-dmg
+  HT55a        HT55       MA-RE             PN            1         UNIT-1 val-dmg
+  HT55a        HT55       NE                SIGLUM-1SIGN  --        NO-VALUE(dmg) name-dmg
+  HT55a        HT55       SI-RU             FORMULA-HOMOGRAPH 1         UNIT-1 
+  HT55a        HT55       TU                SIGLUM-1SIGN  1         UNIT-1 name-dmg val-dmg
+  HT88         HT88       DA-TA-RE          PN            1         UNIT-1 
+  HT88         HT88       KA-JU             PN            1         UNIT-1 
+  HT88         HT88       KU-PA3-NU         PN            1         UNIT-1 
+  HT88         HT88       KU-PA3-PA3        PN            1         UNIT-1 
+  HT88         HT88       PA-JA-RE          PN            1         UNIT-1 
+  HT88         HT88       SA-MA-RO          PN            1         UNIT-1 
+  HT94b        HT94       DE-DI             PN            1         UNIT-1 
+  HT94b        HT94       KE-KI-RU          PN            1         UNIT-1 
+  HT94b        HT94       PA-TA-NE          PN            1         UNIT-1 
+  HT94b        HT94       SA-RU             PN            1         UNIT-1 
+  HT94b        HT94       TU-MA             PN            1         UNIT-1 
+
+  distinct TIER-A name-forms        : 32
+  linkage-ELIGIBLE forms (pn-shape) : 25
+      DA-TA-RE, DA-TU, DE-DI, KA-JU, KA-KI, KE-KI-RU, KI-TA-I, KU-PA3-NU,
+      KU-PA3-PA3, KU-RA-MU, MA-RE, MA-RU, MI-RU-TA-RA-RE, MI-TU, NA-DA-RE,
+      PA-JA-RE, PA-TA-NE, QE-RA2-U, SA-MA-RO, SA-RU, TE-JA-RE, TU-JU-MA,
+      TU-MA, U-DI-MI, U-SU
+  flagged/excluded forms            : 7
+      *301           STAR/OBJECT
+      A              SIGLUM-1SIGN
+      NE             SIGLUM-1SIGN
+      PU-VIN         LOGO-BEARING
+      QE             SIGLUM-1SIGN
+      SI-RU          FORMULA-HOMOGRAPH (formula-homograph: admin row here, cult word elsewhere -- r462/r538)
+      TU             SIGLUM-1SIGN
+
+  unit-class distribution of TIER-A rows: UNIT-1=25, AMOUNT=4, FRACTIONAL=4, NO-VALUE(dmg)=1
+  valued rows=33  fraction-bearing=12%  (r526: KI-RO leans ragged/exact;
+     the UNIT-1 mode (x1 head-counts) carries no roundness information)
+  AMOUNT-class deficits (untagged units): 197, 17, 15, 11
+  FRACTIONAL deficits: 1+3/10, 3/10, 3/4, 3/4
+  commodity attached on the person's row : 4/34 rows (HT123+124a OLIV rows)
+
+  NON-PERSONAL arrears bookings (commodity/object/untagged KI-RO values):
+    HT123+124a   (untagged)     UNTAGGED     val=6        valued KI-RO line
+    HT123+124b   (untagged)     UNTAGGED     val=5        valued KI-RO line
+    HT15         *188           STAR/OBJECT  val=400      valued KI-RO line
+    HT30         CYP            COMMODITY    val=8        valued KI-RO line
+    HT34         (untagged)     UNTAGGED     val=37       valued KI-RO line
+    + HT30 trailing commodity rows after 'KI-RO . CYP 8' (NI ?frac, VIN
+      1/2, MU 1, 1/5, OLE 1/5): AMBIG owed-list continuation -- the doc
+      tail is damaged; flagged, not counted in headline masses (r533's
+      valued-KIRO-line gate counts only CYP 8 here).
+
+  TIER-B (name-forms elsewhere on the SAME arrears documents -- plain
+  rows, headers, second sections; not personally KI-RO-marked):
+    HT1          A-RA-NA-RE       PN            val=105
+    HT1          DI-DI-ZA-KE      PN            val=52
+    HT1          KU-PA3-NU        PN            val=109
+    HT1          ZU-SU            PN            val=70
+    HT117a       DA-MI-NU         PN            val=1
+    HT117a       DA-NE-KU-TI      PN            val=1
+    HT117a       KI-DA-RO         PN            val=1
+    HT117a       KO-SA-I-TI       PN            val=1
+    HT117a       KU-KU-DA-RA      PN            val=1
+    HT117a       SA-TA            PN            
+    HT123+124b   DU-MA-I-NA       PN            val=3/8
+    HT123+124b   KA-NA            PN            dmg
+    HT123+124b   PI-SA            PN            val=4
+    HT123+124b   SI-DU            PN            dmg val=1/6
+    HT123+124b   TI-DA-TA         PN            
+    HT123+124b   TU-PA-DI-DA      PN            val=13/20
+    HT15         DU-AROM-A        LOGO-BEARING  val=684
+    HT30         SA-RA-RA         PN            val=1/2
+    HT34         DA-JU-TE         PN            
+    HT37         RE-SU            PN            dmg
+    HT88         KI-KI-NA         PN            
+    HT88         RE-ZA            PN            val=6
+    HT94b        DE-ME-TE         PN            dmg
+
+  HT1 SCOPE AMBIGUITY (stated): r469 read 'KI-RO 197' as the owed amount
+  of the name above it (the TIER-A row); whether KI-RO also scopes the
+  four following name+amount rows (70/52/109/105) is AMBIG -- they are
+  kept TIER-B-with-amounts, and the repeat test is run dossier-level, so
+  the verdicts below do not depend on this choice.
+
+==============================================================================
+3.  REPEAT DEBTORS -- PROSOPOGRAPHY AND THE HUB-RECURRENCE BASELINE
+==============================================================================
+
+  LINKAGE UNIVERSE (the co-deposited archive, r520 sec.3 discipline):
+    HT tablet face-documents scanned        : 207
+    clean PN-shape (doc,type) edges         : 307
+    distinct name-form types                : 224
+    multi-document types (df>=2)            : 46  (20.5% -- the r520-style
+       hapax-dominated linkable population)
+    token exclusions: not PN-shape=385, glyph lacuna (guard ii)=298, ligature=228, damaged/nonclean token (guard i)=200, function/operator/toponym/formula=86
+    name-form types touching arrears docs   : 42
+    TIER-A eligible forms missing from the clean universe scan: (none -- full coverage)
+
+------------------------------------------------------------------------------
+3a. PER-DEBTOR PROSOPOGRAPHY (every eligible TIER-A form; all clean HT-
+    tablet attestations; r520 caveat: names are SITE-FAITHFUL, non-HT
+    same-shaped tokens are NOT the same party and are not listed)
+------------------------------------------------------------------------------
+  UNIT NOTE (r550 vigilance): df here = clean HT-tablet FACE-document
+  frequency under the r538 damage guards (i)+(ii); it can sit below r520's
+  corpus-wide doc frequency (all sites, looser gates) -- e.g. KU-PA3-NU df=5
+  here vs 7 in r520. Definitional, not a discrepancy.
+  DA-TA-RE         df=1 doc(s)
+      ARREARS  HT88          owes 1        unit=UNIT-1     
+  DA-TU            df=1 doc(s)
+      ARREARS  HT123+124a    owes 3/4      unit=FRACTIONAL comm=OLIV
+  DE-DI            df=1 doc(s)
+      ARREARS  HT94b         owes 1        unit=UNIT-1     
+  KA-JU            df=1 doc(s)
+      ARREARS  HT88          owes 1        unit=UNIT-1     
+  KA-KI            df=1 doc(s)
+      ARREARS  HT37          owes 11       unit=AMOUNT     
+  KE-KI-RU         df=1 doc(s)
+      ARREARS  HT94b         owes 1        unit=UNIT-1     
+  KI-TA-I          df=1 doc(s)
+      ARREARS  HT123+124a    owes 1+3/10   unit=FRACTIONAL comm=OLIV
+  KU-PA3-NU        df=5 doc(s)  [r433 HUB]
+      ARREARS  HT117a        owes 1        unit=UNIT-1     
+      ARREARS  HT88          owes 1        unit=UNIT-1     
+      ARREARS  HT1           row-head val=109
+      elsewhere HT122a        row-head val=1
+      elsewhere HT122a        row-head val=1
+      elsewhere HT49a         row-head val=1
+  KU-PA3-PA3       df=1 doc(s)
+      ARREARS  HT88          owes 1        unit=UNIT-1     
+  KU-RA-MU         df=1 doc(s)
+      ARREARS  HT117a        owes 1        unit=UNIT-1     
+  MA-RE            df=1 doc(s)
+      ARREARS  HT55a         owes 1        unit=UNIT-1     
+  MA-RU            df=1 doc(s)
+      ARREARS  HT117a        owes 1        unit=UNIT-1     
+  MI-RU-TA-RA-RE   df=1 doc(s)
+      ARREARS  HT117a        owes 1        unit=UNIT-1     
+  MI-TU            df=1 doc(s)
+      ARREARS  HT117a        owes 1        unit=UNIT-1     
+  NA-DA-RE         df=1 doc(s)
+      ARREARS  HT117a        owes 1        unit=UNIT-1     
+  PA-JA-RE         df=3 doc(s)  [r433 HUB]
+      ARREARS  HT88          owes 1        unit=UNIT-1     
+      elsewhere HT29          row-head val=2
+      elsewhere HT8b          row-head val=1+1/8
+  PA-TA-NE         df=2 doc(s)
+      ARREARS  HT94b         owes 1        unit=UNIT-1     
+      elsewhere HT122a        row-head val=1
+  QE-RA2-U         df=3 doc(s)  [r433 HUB]
+      ARREARS  HT1           owes 197      unit=AMOUNT     
+      elsewhere HT95a         row-head val=7
+      elsewhere HT95b         row-head val=10
+  SA-MA-RO         df=1 doc(s)
+      ARREARS  HT88          owes 1        unit=UNIT-1     
+  SA-RU            df=6 doc(s)
+      ARREARS  HT123+124a    owes 3/4      unit=FRACTIONAL comm=OLIV
+      ARREARS  HT94b         owes 1        unit=UNIT-1     
+      elsewhere HT86a         row-head val=20
+      elsewhere HT86b         row-head val=20
+      elsewhere HT95a         row-head val=20
+      elsewhere HT95b         row-head val=10
+  TE-JA-RE         df=1 doc(s)
+      ARREARS  HT117a        owes 1        unit=UNIT-1     
+  TU-JU-MA         df=1 doc(s)
+      ARREARS  HT117a        owes 1        unit=UNIT-1     
+  TU-MA            df=1 doc(s)
+      ARREARS  HT94b         owes 1        unit=UNIT-1     
+  U-DI-MI          df=1 doc(s)
+      ARREARS  HT117a        owes 1        unit=UNIT-1     
+  U-SU             df=1 doc(s)
+      ARREARS  HT117a        owes 1        unit=UNIT-1     
+
+------------------------------------------------------------------------------
+3b. EXACT CROSS-DOSSIER REPEATS inside the arrears corpus
+------------------------------------------------------------------------------
+  STRICT (personally deficit-marked, TIER-A, on >=2 dossiers): 2
+    KU-PA3-NU      on HT117, HT88
+        HT117a       owes 1        unit=UNIT-1     
+        HT88         owes 1        unit=UNIT-1     
+    SA-RU          on HT123+124, HT94
+        HT123+124a   owes 3/4      unit=FRACTIONAL comm=OLIV
+        HT94b        owes 1        unit=UNIT-1     
+  WIDE (any position on >=2 arrears dossiers, TIER-A or TIER-B): 2
+    KU-PA3-NU      dossiers: HT1, HT117, HT88
+    SA-RU          dossiers: HT123+124, HT94
+
+------------------------------------------------------------------------------
+3c. VARIANT-FAMILY ADJUDICATION (r538 rules) -- could variant spellings
+    hide further repeat debtors?
+------------------------------------------------------------------------------
+  One-edit (sign-level) cross-dossier pairs among TIER-A eligible forms:
+  7 pairs:
+    DA-TU          ~ MI-TU           INITIAL-sub   
+    KA-JU          ~ KA-KI           FINAL-sub     
+    KU-PA3-NU      ~ KU-PA3-PA3      FINAL-sub      [r538 SAME-FAMILY members]  CO-LISTED on HT88 -> identity FALSIFIED (two parties on one list)
+    MA-RE          ~ MA-RU           FINAL-sub     
+    MA-RU          ~ SA-RU           INITIAL-sub   
+    PA-JA-RE       ~ TE-JA-RE        INITIAL-sub    [r538 SAME-FAMILY members]
+    TU-JU-MA       ~ TU-MA           MEDIAL-indel  
+  Adjudication per r538: FINAL-only pairs are inflection-ambiguous,
+  INITIAL-only prefix-ambiguous, MEDIAL pairs spelling-or-lexicon; family
+  membership is an UPPER BOUND on identity (lexical neighbours cannot be
+  excluded without readings). The ONE r538-certified family pair across
+  arrears dossiers (PA-JA-RE HT88 ~ TE-JA-RE HT117a, INITIAL-only, CHAIN-RISK
+  family) is POSSIBLE but not certifiable. Counter-case inside the corpus:
+  KU-PA3-NU and KU-PA3-PA3 are an r538 family pair CO-LISTED on the same HT88
+  arrears list -- proof that one-edit neighbours can be two distinct parties,
+  so no variant pair is promoted to a repeat. Note also KI-DA-RO (HT117a
+  roster) is one edit from the operator KI-RO itself (r538 flagged it) -- pure
+  lexical contamination illustration.
+
+  TYPE-DRAW NULL (2000 draws; each arrears dossier's eligible-name slots
+  refilled by uniform draws from the 224-type HT name pool):
+    exact-match cross-dossier incidences: obs=2  null mean=1.26  p=0.3578
+    one-edit   cross-dossier incidences: obs=8  null mean=2.24  p=0.0165
+    (incidences count dossier-pair collisions; a type-pair spanning 3
+     dossiers contributes more than once, hence 8 incidences from 7
+     type-pairs)
+  LENGTH-MATCHED TYPE-DRAW NULL (same draws, but each dossier's slots are
+  refilled within the sign-length profile of its observed debtor names --
+  short names have more one-edit neighbours, the #1 confound):
+    exact-match incidences: obs=2  null mean=1.46  p=0.4228
+    one-edit   incidences: obs=8  null mean=3.73  p=0.0585
+  (Type-frequency-blind nulls: they ask how likely random distinct name-forms
+  would collide exactly or near-exactly across the arrears dossiers. The
+  frequency-AWARE null is the rewiring below. Whatever one-edit excess
+  survives the length control is read per r538 as an UPPER-BOUND mix of (i)
+  onomastic family clustering in the roster genre and (ii) possible variant
+  spellings -- not certifiable as repeat individuals, see the CO-LISTED
+  counter-case above.)
+
+------------------------------------------------------------------------------
+3d. DEGREE-PRESERVING REWIRING NULL (the r520 hub-recurrence baseline)
+------------------------------------------------------------------------------
+  Null: the HT name<->document incidence is rewired by double edge swaps (1535
+  swaps per replicate, 2000 replicates); every name-form keeps its document
+  count (hubs stay hubs) and every document keeps its name-slot count. The
+  only thing destroyed is WHICH documents a name sits on. So a positive result
+  would mean debtors recur across arrears documents MORE than their general
+  (hub) recurrence predicts -- i.e., the arrears office disproportionately
+  tracks individuals.
+
+  S1 #name-forms on >=2 arrears dossiers        obs= 2  null=2.14+-1.30  p(>=obs)=0.6702  p(<=obs)=0.6357
+  S2 excess arrears-dossier incidences          obs= 3  null=2.27+-1.42  p(>=obs)=0.4023  p(<=obs)=0.8046
+  S3 #multi-doc (df>=2) forms touching arrears  obs= 6  null=16.29+-2.54  p(>=obs)=1.0000  p(<=obs)=0.0005
+  (arrears-touching name-forms observed: 42)
+
+  multi-doc share among arrears names: 14.3%  vs  20.5% across all HT
+  name-form types (descriptive; token-sampling favours frequent types,
+  which is exactly what the rewiring null prices).
+
+  DIRECTION READING. S1/S2 (the repeat-debtor counts) sit AT the rewiring
+  null: the two observed repeats are exactly what the hub recurrence of
+  KU-PA3-NU/SA-RU-class names predicts by chance. S3 is significantly BELOW
+  the null (obs 6 vs 16.3+-2.5, z=-4.1, p(<=obs)=0.0005): the arrears rosters
+  are disproportionately ONE-OFF name-forms -- multi-document (hub-class)
+  names are UNDER-represented among debtors relative to degree-preserving
+  chance. Direction parallel to r520's site-faithfulness finding: not only is
+  there no extra individual tracking, the debtor population leans into the
+  hapax tail of the onomasticon (roster-genre effect; damage-filtered
+  universe, hedged).
+
+  r433-HUB members among the 25 eligible TIER-A debtor forms: 3 (KU-PA3-NU, PA-JA-RE, QE-RA2-U)
+    uniform type-draw null: 2.02+-1.27   p(>=obs)=0.3308
+
+==============================================================================
+4.  DEBTOR NAMES vs THE GENERAL ADMIN ONOMASTICON  (r545 machinery)
+==============================================================================
+
+  debtor set: 25 eligible forms in universe; pool: 199 non-debtor HT forms
+  name length (signs): debtors mean=2.68  pool mean=2.93
+    KS distance=0.1711  label-perm p=0.1544  (2000 perms)
+  sign-unigram composition (collapsed, size-matched JSD):
+    obs=0.1339  null=0.1171+-0.0134  p=0.1119
+  word-initial onset-class TVD=0.1530 p=0.4663 ; final-vowel TVD=0.3483 p=0.0040
+  (4 tests; Bonferroni-style strong-claim bar ~0.0125)
+
+  final-vowel distributions (the one test crossing the bar):
+                a     e     i     o     u
+    debtors   12%   28%   16%    4%   40%
+    pool      40%   16%   22%    5%   17%
+    debtor -e forms: DA-TA-RE, MA-RE, MI-RU-TA-RA-RE, NA-DA-RE, PA-JA-RE, PA-TA-NE, TE-JA-RE
+    debtor -u forms: DA-TU, KA-JU, KE-KI-RU, KU-PA3-NU, KU-RA-MU, MA-RU, MI-TU, QE-RA2-U, SA-RU, U-SU
+  CLUSTER CAVEAT (why the final-vowel cell is FLAGGED, not hardened): 16 of
+  the 25 debtor forms come from just TWO rosters (HT88+HT117a, one scribe
+  each), and the -E excess is carried by the -RE/-NE tail cluster on those
+  lists (TE-JA-RE, NA-DA-RE, DA-TA-RE, PA-JA-RE...). The label permutation
+  treats name TYPES as exchangeable, but types co-listed on one tablet are not
+  independent draws (same office, same moment, possibly morphologically
+  related forms -- final-sign variation is the inflection-ambiguous stream per
+  r538/r510). A same-list clustering effect can manufacture exactly this kind
+  of edge-of-word signal, so it is recorded as a LEAD, not a finding.
+
+------------------------------------------------------------------------------
+4b. DEFICIT MAGNITUDE vs LIST POSITION AND NAME LENGTH (r525 tie-in)
+------------------------------------------------------------------------------
+  HT1 (KI-RO row + name rows; scope AMBIG, see 2)
+    rows: QE-RA2-U=197, ZU-SU=70, DI-DI-ZA-KE=52, KU-PA3-NU=109, A-RA-NA-RE=105
+    position~magnitude Spearman=-0.200 p=0.774 ; head-is-max: YES
+    name-length~magnitude Spearman=-0.264 p=0.662
+  HT37 (KI-RO section)
+    rows: KA-KI=11, A=15, QE=17
+    position~magnitude Spearman=1.000 p=0.352 ; head-is-max: no
+    name-length~magnitude Spearman=-0.866 p=0.659
+  HT123+124a (per-row residuals)
+    rows: KI-TA-I=1.3, PU-VIN=0.3, SA-RU=0.75, DA-TU=0.75
+    position~magnitude Spearman=-0.316 p=1.000 ; head-is-max: YES
+    name-length~magnitude Spearman=0.816 p=0.501
+  UNIT-1 lists (HT55a/HT88/HT94b/HT117a) carry constant x1 values -- no
+  magnitude ordering exists to test.  VERDICT: no sort discipline in the
+  arrears lists either (r525's archive-wide no-sort finding extends to
+  the deficit genre; N tiny, descriptive).
+
+==============================================================================
+5.  THE ACCOUNTABILITY QUESTION  (research question e)
+==============================================================================
+
+  WITHIN-DOCUMENT lifecycle checks (deliverers vs debtors on one tablet):
+    HT88   deliverers {RE-ZA 6, KI-KI-NA 7} vs 6 debtors x1:
+           overlap = NONE -> deliverers and debtors are DISJOINT name sets
+           (the r533 flow doc: A-DU VIR+KA 20 = 13 delivered + 6 owed +1;
+           the lifecycle closes at DOCUMENT level, not per person)
+    HT117a KI-RO list (10 forms) vs SA-TA section (5 forms):
+           overlap = NONE -> parallel rosters, no shared individual
+    HT37   KA-KI appears in the damaged upper section AND owes 11 in the
+           KI-RO section -- the ONE within-document repeated name-form in
+           an arrears context; upper amount lost (lacuna), so even here
+           no delivered-vs-owed pair of numbers survives.  [dmg-limited]
+
+  CROSS-DOCUMENT repeat adjudication (the headline):
+    KU-PA3-NU    HT117a@1 vs HT88@1
+        both arrears bookings are x1 roster units (every member of
+        those lists owes 1) -- 'same value' is the list format, not
+        a tracked balance; plus an unmarked 109 row on HT1 (AMBIG
+        scope) and roster rows elsewhere (HT49a, HT122a).  A hub
+        name-form recurring, NOT an account being carried forward.
+    SA-RU        HT123+124a@3/4(OLIV) vs HT94b@1
+        units are INCOMMENSURABLE: 1 roster unit (HT94b) vs 3/4
+        OLIV-row residual fraction (HT123+124a); also a GRA
+        contributor elsewhere (r469: HT86a/b, HT95a/b).  No
+        assessed->delivered->owed pair of figures links the two.
+
+  VERDICT (e): NO cross-document individual tracking. The strict repeat-debtor
+  count (2 name-forms on >=2 arrears dossiers) sits at its rewiring-null
+  expectation (sec. 3d) -- i.e., exactly the level the archive-wide HUB
+  recurrence (r520/r433) predicts -- and neither repeat carries commensurable
+  amounts, never mind an updated balance. Each KI-RO list is an INDEPENDENT
+  SNAPSHOT: deficits are booked per person within one document, summed by the
+  document's own KU-RO (HT88/HT94b/HT117a EXACT), and never reconciled across
+  documents. This completes the r533 flow story from the person side: the one
+  assessed=delivered+owed document (HT88) closes at document level with
+  DISJOINT deliverer and debtor name sets.
+
+==============================================================================
+6.  WHAT IS OWED -- PEOPLE-UNITS vs GOODS  (research question f)
+==============================================================================
+
+  TIER-A per-person deficits by unit class:
+    UNIT-1 head-count rows : 25 rows = 25 units  (HT55a/HT88/HT94b/HT117a)
+    AMOUNT rows (int>1)    : 4 rows, mass 240  (HT1 197; HT37 11/15/17)
+    FRACTIONAL rows        : 4 rows, mass 3.10  (HT123+124a OLIV table)
+  NON-PERSONAL arrears values: *188 400 (HT15), CYP 8 (HT30), untagged 37
+  (HT34), closing residuals 6/5 (HT123+124a/b), damaged tail (HT93b).
+
+  VIR on KI-RO face-docs      : HT88
+  VIR on arrears DOSSIERS     : HT88(via HT88), HT93(via HT93a), HT94(via HT94a)
+  *307 (r504 people-classifier) on KI-RO docs: NONE -- the personnel classifier never enters
+    the deficit subsystem; people-arrears ride on VIR+KA (HT88) and the
+    bare x1 roster format.
+
+  mass arithmetic: non-person-unit arrears (AMOUNT 240 + FRACTIONAL 3.1
+  + non-personal bookings 456) = 699.1 notational units, vs 25 person-
+  unit rows (= 28x) -- unit sizes unknown (r475 caveat), so this is a
+  bookkeeping-mass ratio, not an economic-value ratio.
+
+  READING (f): labor IS owed as well as goods, but through ONE explicit
+  document only -- HT88 books a VIR+KA head-count quota (A-DU VIR+KA 20) whose
+  deficit side is 6 named persons x1 (people owed). The HT94b/HT117a/HT55a x1
+  lists share the format (and HT94's other face is a VIR personnel summary)
+  but are commodity-untagged, so their 'people-unit' reading is
+  FORMAT-LEANING, not certified: only HT88's 6 are VIR-certified people.
+  Goods/untagged arrears (*188 400, CYP 8, OLIV residual fractions, untagged
+  197/37/11/15/17 and closing 6/5) dominate the booked mass ~28:1 over the
+  person-unit rows. No KI-RO ever attaches to *307.
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+  1. CORPUS (a). Exact-token census REPRODUCES the published numbers with no
+  substring leakage: 16 KI-RO occurrences / 12 face-documents / 11 physical
+  tablets / 11 dossiers, all HT (ZA gated absent; KH absent). Structures: 6
+  name-list documents (HT1, HT37, HT55a, HT88, HT94b, HT117a), 1 per-name
+  residual table (HT123+124a), plus commodity-booked (HT15 *188 400; HT30 CYP
+  8), untagged (HT34 37), closing-residual (HT123+124b) and damaged-bare
+  (HT93b) forms. r533's valued-line (10) and KIROSUB (11) counts and r526's
+  23x1 + 11/15/17 row inventory all re-derive.
+
+  2. DEBTOR CENSUS (b). 34 per-person deficit rows; 32 distinct name-forms, 25
+  linkage-eligible (excluded: single-sign sigla A/QE/TU/NE, object-heads
+  *301/PU-VIN, formula-homograph SI-RU). The deficit ledger is overwhelmingly
+  the UNIT-1 roster mode (25 rows of x1), with one large untagged personal
+  debt (197), three mid-size untagged (11/15/17, ragged -- r526), and four
+  exact sub-unit OLIV residuals. Debtors' deficits are exact/ragged, never
+  round quotas.
+
+  3. REPEAT DEBTORS (c). STRICT repeats (personally deficit-marked on >=2
+  dossiers): 2 -- KU-PA3-NU (HT88, HT117a, both x1 roster units; plus an AMBIG
+  109 row on HT1) and SA-RU (HT94b x1 vs HT123+124a 3/4 OLIV). Against the
+  degree-preserving rewiring null (B=2000) the repeat counts sit AT the
+  hub-recurrence baseline: S1 obs=2 vs 2.14+-1.30 (p=0.670), S2 p=0.402. The
+  one significant deviation runs the OTHER way: multi-document (hub-class)
+  name-forms are UNDER-represented among arrears names (S3 obs=6 vs
+  16.29+-2.54, p(<=obs)=0.0005) -- debtor lists draw disproportionately from
+  the hapax tail. Variant channel (r538): one-edit cross-dossier collisions
+  exceed a uniform type-draw (obs=8 vs 2.24, p=0.0165) but the excess is read
+  as roster-genre/onomastic-family clustering at upper bound (length-matched
+  p=0.0585); the one r538 family pair (PA-JA-RE~TE-JA-RE) is uncertifiable,
+  and KU-PA3-NU~KU-PA3-PA3 CO-LISTED on HT88 proves one-edit neighbours can be
+  two parties. Debtors are NOT disproportionately tracked: arrears recurrence
+  IS hub recurrence (and slightly less), nothing more.
+
+  4. COMPOSITION (d). Debtor name-forms are compositionally ORDINARY admin
+  names on 3 of 4 grains: length KS p=0.154, unigram JSD p=0.112, initial
+  onset-class TVD p=0.466 -- all null. The final-vowel TVD (p=0.0040) crosses
+  the bar but is FLAGGED as a lead, not hardened: 16/25 debtor forms come from
+  two rosters and the -E excess rides on their -RE/-NE tail cluster (same-list
+  non-independence; final-sign stream is inflection-ambiguous per r538/r510).
+  No magnitude sort: biggest-debt-first holds in 2 of 3 testable lists with
+  tiny N and p>0.3 (r525's no-sort discipline extends to arrears).
+
+  5. ACCOUNTABILITY (e) -- the headline. The arrears subsystem shows NO
+  cross-document individual tracking: no name-form carries commensurable
+  amounts on two tablets, no balance is updated, deliverer and debtor name
+  sets are disjoint even inside HT88 (the one assessed=delivered+owed
+  document), and the only within-document repeated form (HT37 KA-KI) has its
+  second amount lost to damage. Each KI-RO list is an independent snapshot
+  whose only arithmetic closure is its own KU-RO (x1 rosters summed EXACTLY).
+  This is the person-level completion of r520/r533: the archive tracks
+  DOCUMENTS, not individuals.
+
+  6. PEOPLE vs GOODS (f). Labor is owed once, explicitly: HT88's VIR+KA quota
+  with 6 persons x1 outstanding. The other x1 rosters share the format
+  (people-LEANING, uncertified); goods/untagged arrears dominate the booked
+  mass ~28:1 over the 25 person-unit rows (unit sizes unknown -- r475 caveat);
+  *307 never meets KI-RO.
+
+All claims functional/administrative.  Small N hard-hedged throughout;
+nulls reported as nulls.  No identity, reading, or affiliation claims.
+
+==============================================================================
+END OF R558 RESULTS
+==============================================================================
