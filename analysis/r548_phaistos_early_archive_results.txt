@@ -1,0 +1,707 @@
+==============================================================================
+R548 -- THE PHAISTOS ARCHIVE AS THE EARLY WITNESS
+       was the pan-Cretan / site-local partition already in place
+       in MM II, two centuries before the LM IB bulk?
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed=548; permutations/bootstraps B=2000 (template null 3000).
+R464 NUMERAL GUARD active in every numeral parse; Zakros ID-series
+gate (r529 gate B) wherever ZA enters a comparison; faces merged to
+physical-document CLUSTERS for every resampling unit.
+
+NEW vs prior rounds: r543 matrixed PH SYNCHRONICALLY (one row of a
+13-site matrix); r458 pooled PH+PE vs HT+KH on five axes, pre-
+corrected-gate and before the pan-Cretan/site-local machinery
+existed.  R548 is the first REGIME-WISE DIACHRONIC read: each pan-
+Cretan feature and each site-local regime marker scored separately
+on the MM II witness; plus the first per-record PH inventory with
+r547 damage scores, the first PH orthographic-conformity and
+syllabary-rarefaction tests, and the first explicit audit of the
+dataset's `context` period field.  FIREWALL: administrative/script-
+practice claims only; no phonetic readings; no affiliation.
+
+==============================================================================
+SECTION 0 -- THE DATING EVIDENCE IN THE DATASET (question e)
+==============================================================================
+
+  `context` field census, corpus-wide:
+     LMIB       1310
+     (none)     331
+     MMII       27
+     LMIA       20
+     LMI        10
+     MMIII      8
+     MMIIIB     7
+     LMIIIA     4
+     Geometric  1
+     LBI        1
+     MMIIIA     1
+     MMIA       1
+
+  site x phase-class cross-tab (records; sites with any MM* stamp
+  or >=20 records):
+     site                 MM*  LM*/LB*  other  (none)
+     Haghia Triada          0     1110      0       0
+     Khania                 1      179      1      45
+     Phaistos              28        0      0      38
+     Knossos                5        6      0      48
+     Zakros                 0        9      0      44
+     Palaikastro            0        1      0      24
+     Malia                  2        1      0      19
+     Arkhalkhori            1        5      0       9
+     Syme                   2        8      0       2
+     Kea                    3        2      0       3
+     Samothrace             1        0      0       1
+     Armenoi                1        0      0       0
+
+  ALL MM*-stamped records OUTSIDE Phaistos (verbatim):
+     ARKHZc8        Arkhalkhori      ctx=MMIA     support=Inked inscription
+     ARMZg1         Armenoi          ctx=MMII     support=Stone object
+     KE1            Kea              ctx=MMIII    support=Tablet
+     KEWc2          Kea              ctx=MMIII    support=Roundel
+     KEZb4          Kea              ctx=MMIII    support=Clay vessel
+     KHZb98         Khania           ctx=MMIII    support=Clay vessel
+     KNWc29         Knossos          ctx=MMIIIB   support=Roundel
+     KNWc3          Knossos          ctx=MMIIIB   support=Roundel
+     KNWc30         Knossos          ctx=MMIIIB   support=Roundel
+     KNZb5          Knossos          ctx=MMIIIB   support=Clay vessel
+     KNZb<27>       Knossos          ctx=MMIIIB   support=Clay vessel
+     MA9            Malia            ctx=MMIII    support=Tablet
+     MAWc7          Malia            ctx=MMIIIB   support=Roundel
+     SAMWa1         Samothrace       ctx=MMII     support=Nodule
+     SYZa1          Syme             ctx=MMIIIB   support=Stone vessel
+     SYZa6          Syme             ctx=MMIIIA   support=Stone vessel
+
+  Phaistos context stamps: {'(none)': 38, 'MMII': 25, 'MMIII': 3}
+    tablet series (n=45): {'(none)': 36, 'MMII': 9}
+    W-series      (n=17): {'MMIII': 1, 'MMII': 16}
+    Z-series      (n=4): {'(none)': 2, 'MMIII': 2}
+
+  DATING CAVEAT (stated prominently, before any diachronic claim):
+  the dataset DOES carry a coarse archaeological-phase field, and it
+  is one-sided in the right direction: Phaistos has 25 MMII + 3
+  MMIII stamps and ZERO LM* stamps, against an LM IB-stamped bulk at
+  HT/KH/ZA (r458 saw the same).  But (i) only 9/45 PH TABLET-series
+  records are MMII-stamped -- the famous big tablets (PH1/2/3/7/8/
+  28/31) carry EMPTY context fields, so their MM II date is the
+  conventional stratigraphic one (GORILA: vano XXV / piazzale I
+  deposits), not data-internal; (ii) the field is a single string,
+  no excavation citation; (iii) Petras, r458's other 'early' site,
+  has NO MM stamp in the data at all (its MM II dating is purely
+  conventional) -- so PH alone is the usable early witness and is
+  treated as ONE MM II-horizon archive CONDITIONALLY.  A sensitivity
+  pass on the MMII-STAMPED subset only is reported in Section 4.9.
+
+==============================================================================
+SECTION 1 -- THE CORRECTED PH INVENTORY (question a)
+==============================================================================
+
+  Phaistos records: 66  (all PH-prefixed; key==name mismatches: 0)
+  ID-series gate (r534/r543): TABLET series=45  W-series=17  Z-series=4
+  ADMIN population = tablet series + W-series = 62
+  physical tablet-series documents (face-merged clusters): 27
+
+  SERIES/SUPPORT MISTAG AUDIT at PH (support diagnosed, never gate):
+     PH10       support='Label'      <-- FLIPS INTO the ledger series (tablet-series ID, 'Label' support)
+     PH25       support='Label'      <-- FLIPS INTO the ledger series (tablet-series ID, 'Label' support)
+     PHWg45     support='Tablet'     <-- instrument mis-supported 'Tablet' (W-series ID): admin INSTRUMENT, not ledger
+     PHWy42     support='Tablet'     <-- instrument mis-supported 'Tablet' (W-series ID): admin INSTRUMENT, not ledger
+     (PH10/PH25: the r529/r543 'Label' mistag -- plain-number IDs =
+      GORILA tablet series; PHWg45/PHWy42: W-series instruments
+      support-tagged 'Tablet'.  PH12-PH17 carry plain-number IDs
+      with 'Lames' supports: ledger lamellae, kept in the tablet
+      series as in r543; a Lames-excluded sensitivity is given in
+      Section 2.1.)
+
+  PER-RECORD ROSTER with r547 damage score
+  S = 0.5*(damaged slots/slots) + 0.5*(truncated lines/lines):
+     id          series  support                     ctx       T   D lines trunc      S  band
+     PH(?)31a    TAB     Tablet                      -        23   8    11     7   0.49  HEAVY
+     PH(?)31b    TAB     Tablet                      -        22   9    12     9   0.58  HEAVY
+     PH10        TAB     Label                       MMII      3   0     1     0   0.00  INTACT
+     PH11        TAB     Tablet                      MMII      1   0     1     0   0.00  INTACT
+     PH12a       TAB     Lames (short thin tablet)   -         3   1     1     0   0.17  MODERATE
+     PH12b       TAB     Lames (short thin tablet)   -         2   2     2     2   1.00  GUTTED
+     PH12c       TAB     Lames (short thin tablet)   -         1   0     1     0   0.00  INTACT
+     PH13a       TAB     Lames (short thin tablet)   -         2   2     1     1   1.00  GUTTED
+     PH13b       TAB     Lames (short thin tablet)   -         1   1     1     1   1.00  GUTTED
+     PH13c       TAB     Lames (short thin tablet)   -         2   2     1     1   1.00  GUTTED
+     PH14a       TAB     Lames (short thin tablet)   -         2   1     1     1   0.75  HEAVY
+     PH14b       TAB     Lames (short thin tablet)   -         1   1     1     1   1.00  GUTTED
+     PH15a       TAB     Lames (short thin tablet)   -         3   2     1     1   0.83  HEAVY
+     PH15b       TAB     Lames (short thin tablet)   -         2   2     1     1   1.00  GUTTED
+     PH16a       TAB     Lames (short thin tablet)   -         2   2     2     2   1.00  GUTTED
+     PH16b       TAB     Lames (short thin tablet)   -         2   2     2     2   1.00  GUTTED
+     PH17a       TAB     Lames (short thin tablet)   -         1   1     1     1   1.00  GUTTED
+     PH17b       TAB     Lames (short thin tablet)   -         1   1     1     1   1.00  GUTTED
+     PH18a       TAB     Tablet                      -         2   2     2     2   1.00  GUTTED
+     PH18b       TAB     Tablet                      -         2   2     2     2   1.00  GUTTED
+     PH19        TAB     Tablet                      MMII      2   2     2     2   1.00  GUTTED
+     PH1a        TAB     Tablet                      -         9   3     4     3   0.54  HEAVY
+     PH1b        TAB     Tablet                      -         6   3     3     3   0.75  HEAVY
+     PH2         TAB     Tablet                      -         9   1     5     1   0.16  MODERATE
+     PH22a       TAB     Tablet                      -         1   1     1     1   1.00  GUTTED
+     PH22b       TAB     Tablet                      -         1   1     1     1   1.00  GUTTED
+     PH24        TAB     Tablet                      MMII      1   0     1     0   0.00  INTACT
+     PH25        TAB     Label                       MMII      4   3     3     3   0.88  HEAVY
+     PH26        TAB     Tablet                      MMII      2   2     1     1   1.00  GUTTED
+     PH27        TAB     Tablet                      MMII      4   4     4     4   1.00  GUTTED
+     PH28a       TAB     Tablet                      -         4   4     4     4   1.00  GUTTED
+     PH28b       TAB     Tablet                      -         7   4     2     2   0.79  HEAVY
+     PH29a       TAB     Tablet                      -         3   3     3     3   1.00  GUTTED
+     PH29b       TAB     Tablet                      -         2   2     2     2   1.00  GUTTED
+     PH30        TAB     Tablet                      MMII      4   4     3     3   1.00  GUTTED
+     PH3a        TAB     Tablet                      -        14   6     9     6   0.55  HEAVY
+     PH3b        TAB     Tablet                      -         9   8     5     5   0.94  HEAVY
+     PH54        TAB     Tablet                      -         1   0     1     0   0.00  INTACT
+     PH6         TAB     Tablet                      MMII      5   0     5     0   0.00  INTACT
+     PH7a        TAB     Tablet                      -         5   5     5     5   1.00  GUTTED
+     PH7b        TAB     Tablet                      -         9   7     5     5   0.89  HEAVY
+     PH8a        TAB     Tablet                      -        11   5     7     5   0.58  HEAVY
+     PH8b        TAB     Tablet                      -         5   4     4     4   0.90  HEAVY
+     PH9a        TAB     Tablet                      -         2   0     1     0   0.00  INTACT
+     PH9b        TAB     Tablet                      -         3   1     1     1   0.67  HEAVY
+     PHWa32      Wa      Nodule                      MMIII     1   0     1     0   0.00  INTACT
+     PHWa52      Wa      Nodule                      MMII      1   0     1     0   0.00  INTACT
+     PHWb33      Wb      Sealing                     MMII      1   1     1     1   1.00  GUTTED
+     PHWb34      Wb      Sealing                     MMII      1   1     1     1   1.00  GUTTED
+     PHWb35      Wb      Sealing                     MMII      1   1     1     1   1.00  GUTTED
+     PHWb36      Wb      Sealing                     MMII      1   0     1     0   0.00  INTACT
+     PHWb55      Wb      Sealing                     MMII      1   1     1     1   1.00  GUTTED
+     PHWc37      Wc      Roundel                     MMII      2   0     1     0   0.00  INTACT
+     PHWc38      Wc      Roundel                     MMII      1   0     1     0   0.00  INTACT
+     PHWc39      Wc      Roundel                     MMII      2   0     1     0   0.00  INTACT
+     PHWc40      Wc      Roundel                     MMII      2   0     1     0   0.00  INTACT
+     PHWc41      Wc      Roundel                     MMII      3   0     1     0   0.00  INTACT
+     PHWc43      Wc      Roundel                     MMII      1   0     1     0   0.00  INTACT
+     PHWc44      Wc      Roundel                     MMII      1   0     1     0   0.00  INTACT
+     PHWc46      Wc      Roundel                     MMII      3   0     1     0   0.00  INTACT
+     PHWg45      Wg      Tablet                      MMII      1   0     1     0   0.00  INTACT
+     PHWy42      Wy      Tablet                      MMII      1   0     1     0   0.00  INTACT
+     PHZb4       Zb      Clay vessel                 -         2   0     1     0   0.00  INTACT
+     PHZb48      Zb      Clay vessel                 MMIII     1   1     1     1   1.00  GUTTED
+     PHZb5       Zb      Clay vessel                 -         1   0     1     0   0.00  INTACT
+     PHZb<47>    Zb      Clay vessel                 MMIII     1   0     1     0   0.00  INTACT
+
+  DAMAGE PROFILE, tablet series, PH vs the LM IB tablet archives
+  (unit = record/face, as in r547):
+     pop          n  mean S  median  bands INTACT/LIGHT/MODERATE/HEAVY/GUTTED
+     PH          45   0.721   0.944  7/0/2/14/22
+     HT         199   0.492   0.460  37/21/35/73/33
+     KH         104   0.842   0.929  2/2/5/48/47
+     ZA          44   0.678   0.845  3/3/4/19/15
+     mean-S diff PH-HT = +0.229   record-perm two-sided p=0.0005
+     mean-S diff PH-KH = -0.121   record-perm two-sided p=0.0225
+     mean-S diff PH-ZA = +0.044   record-perm two-sided p=0.5982
+  -> read: where PH is MORE damaged than an anchor, PH absences are
+     weaker evidence; the operator nulls in Sec. 3 are therefore
+     also given on the damage-lightened subset.
+
+  ANCHOR-POPULATION AUDIT (transparency on the comparison gates):
+     HT: records=1110  TAB=199  W=887  Z=18  unparsed=6  unparsed ids: ['HTW231a', 'HTW231b', 'HTW231c', 'HTW231d', 'HTW231e', 'HTW231f']
+     KH: records=226  TAB=104  W=121  Z=1  unparsed=0
+     ZA: records=53  TAB=44  W=4  Z=5  unparsed=0
+     (unparsed ids -- editorial sigla or letterless W-numbers like
+      HTW231* -- are excluded from the anchors; r543's strict-regex
+      fallback put them in a 'W?' bucket, hence small count deltas
+      vs its table.  ZA tablet anchor = r529 gate B.)
+
+==============================================================================
+SECTION 2 -- THE PH ARCHIVE PROFILE (question b; anchors HT/KH/ZA)
+==============================================================================
+
+  2.1  VOLUME / QUANTITY SATURATION / STYLE  (tablet series only;
+       damaged lines included -- descriptive, r543-comparable)
+     pop    clus lines qlines  q-rate  tok/l  wd-dens  logix  ints fracs  dm
+     PH       27    97     55    0.57   1.75    0.040  0.494    41    21   0
+     HT      145  1179    947    0.80   2.00    0.088  0.430   836   211   5
+     KH      102   347    222    0.64   1.63    0.055  0.681   124   109   0
+     ZA       31   186    135    0.73   1.88    0.064  0.288   127    16   3
+     PH minus Lames sensitivity: clus=21 lines=80 q-rate=0.61 numerals=55 fracs=16
+     CALIBRATION vs r543 2a (PH 27 clus / 128 lines / 51 qlines /
+     q 40% / wd-d 0.041 / logix 0.463): cluster count, divider
+     density and logix agree; LEVELS of lines/q-rate/tok-per-line
+     sit higher here because THIS round's line filter drops pure-
+     lacuna lines and tokens from the denominators (r543 kept
+     them).  The cross-site ORDERING -- the load-bearing read --
+     replicates on both filters: PH has the LOWEST q-rate and the
+     LOWEST divider density of the four archives, with a mid
+     logix between ZA (spelled-out) and KH (logogram-heavy).
+
+  2.2  CLUSTER-PERMUTATION CONTRASTS, PH vs each anchor
+       (two-sided label shuffles over clusters, B=2000):
+     q-rate (qlines/lines)              PH=0.567 vs HT=0.803   p=0.0005
+     q-rate (qlines/lines)              PH=0.567 vs KH=0.640   p=0.3138
+     q-rate (qlines/lines)              PH=0.567 vs ZA=0.726   p=0.0685
+     divider density WD/(WD+content)    PH=0.040 vs HT=0.088   p=0.0055
+     divider density WD/(WD+content)    PH=0.040 vs KH=0.055   p=0.5297
+     divider density WD/(WD+content)    PH=0.040 vs ZA=0.064   p=0.3533
+     fraction share of numerals         PH=0.339 vs HT=0.201   p=0.0255
+     fraction share of numerals         PH=0.339 vs KH=0.468   p=0.2044
+     fraction share of numerals         PH=0.339 vs ZA=0.110   p=0.0085
+     logix L/(L+P)                      PH=0.494 vs HT=0.430   p=0.4398
+     logix L/(L+P)                      PH=0.494 vs KH=0.681   p=0.0290
+     logix L/(L+P)                      PH=0.494 vs ZA=0.288   p=0.0665
+
+  2.3  NUMERAL MAGNITUDES (integer tokens, R464-guarded)
+     pop       n  median    P90    max     sum   >=20  >=100
+     PH       41     1.0     16    102     394   9.8%   2.4%
+     HT      836     5.0     50   3000   23687  23.0%   5.5%
+     KH      124     2.5     19   1000    1968  10.5%   1.6%
+     ZA      127     4.0     41    180    1826  19.7%   3.9%
+     largest PH integers: [102, 60, 60, 60, 16, 11, 11, 10]   ['double mina' weight tokens at PH: 0]
+     median diff PH-HT = -4.0   cluster-perm two-sided p=0.1249
+     median diff PH-KH = -1.5   cluster-perm two-sided p=0.2429
+     median diff PH-ZA = -3.0   cluster-perm two-sided p=0.2669
+
+  2.4  COMMODITY PROFILE (9-rung r543 ladder; qty to FIRST commodity
+       token on the line, no hoisting; descriptive, PH cells tiny)
+     PH (tablet series):
+       wine        qty=    2  tokens=  1  docs= 1   [n]
+       livestock   qty=    2  tokens=  2  docs= 1   [n]
+       figs        qty=    2  tokens=  2  docs= 2   [n]
+       hide        qty=    0  tokens=  3  docs= 3   [n]
+       aromatics   qty=    0  tokens=  1  docs= 1   [n]
+     (calibration r543 2f: PH wine 2/figs 2/livestock 2 -- a near-
+      empty ladder; PH's quantity lines mostly ride classifier star-
+      signs and bare numerals, not the staple logograms)
+
+  2.5  NAME / HAPAX STRUCTURE (PN-shaped multi-sign words,
+       operators excluded; r534 2g method)
+     PH   word tokens=  41  types=  39  once-in-pop= 95%  corpus-hapax= 79%  site-exclusive= 82%
+     HT   word tokens= 499  types= 373  once-in-pop= 82%  corpus-hapax= 76%  site-exclusive= 93%
+     KH   word tokens=  73  types=  73  once-in-pop=100%  corpus-hapax= 85%  site-exclusive= 85%
+     ZA   word tokens= 108  types=  94  once-in-pop= 88%  corpus-hapax= 78%  site-exclusive= 86%
+
+  2.6  W-SERIES INSTRUMENTS AND PAYLOADS (descriptive; instrument
+       counts are excavation-dependent -- NO sampling null)
+     PH instrument kit: Wa=2  Wb=5  Wc=8  Wg=1  Wy=1
+     corpus benches for scale (r543 2b): HT Wa=858 nodule-led;
+     KH Wc=101 roundel-led; PH's 17 instruments are a MIXED KIT --
+     the broadest non-KH spread (Wa+Wb+Wc+Wg+Wy), at no scale.
+       PHWa32     Wa  ctx=MMIII  payload: SU-KI-RI-TA
+       PHWa52     Wa  ctx=MMII   payload: VIN
+       PHWb33     Wb  ctx=MMII   payload: 𐝫
+       PHWb34     Wb  ctx=MMII   payload: 𐝫
+       PHWb35     Wb  ctx=MMII   payload: 𐝫
+       PHWb36     Wb  ctx=MMII   payload: TE
+       PHWb55     Wb  ctx=MMII   payload: 𐝫
+       PHWc37     Wc  ctx=MMII   payload: KA-*314-SI *320
+       PHWc38     Wc  ctx=MMII   payload: *314-TA-MA
+       PHWc39     Wc  ctx=MMII   payload: JA-DI RO
+       PHWc40     Wc  ctx=MMII   payload: TI-TI-MA NA
+       PHWc41     Wc  ctx=MMII   payload: VIN 1 ¹⁄₂
+       PHWc43     Wc  ctx=MMII   payload: VIN
+       PHWc44     Wc  ctx=MMII   payload: QI
+       PHWc46     Wc  ctx=MMII   payload: *328-E ≈ TI
+       PHWg45     Wg  ctx=MMII   payload: E-TA₂-QE
+       PHWy42     Wy  ctx=MMII   payload: VIN
+
+==============================================================================
+SECTION 3 -- THE EARLY KU-RO AND THE OPERATOR NULLS (question c)
+==============================================================================
+
+  HT per-cluster doc-rates (n=145 HT tablet clusters):
+     KU-RO         27 clusters   rate=0.186
+     KI-RO         11 clusters   rate=0.076
+     PO-TO-KU-RO    2 clusters   rate=0.014
+     SA-RA2        19 clusters   rate=0.131
+     A-DU           7 clusters   rate=0.048
+     ANY-op        51 clusters   rate=0.352
+     (calibration r543 2d: KU-RO .184 KI-RO .075 PTKR .014 SA-RA2
+      .129 A-DU .048 ANY .347 on 147 clusters)
+
+  PH operator census over ALL 44 admin clusters (tab 27 + W):
+     operator       PH clus   binomial P(X<=obs | n=27, HT rate)
+     KU-RO                1   P<=0.028*
+     KI-RO                0   P<=0.119
+     PO-TO-KU-RO          0   P<=0.687
+     SA-RA2               0   P<=0.023*
+     A-DU                 0   P<=0.263
+     ANY-op               1   P<=0.000*
+  damage-lightened sensitivity (clusters with mean S<=0.40): n=8
+     KU-RO                0   P<=0.192
+     KI-RO                0   P<=0.532
+     PO-TO-KU-RO          0   P<=0.895
+     SA-RA2               0   P<=0.325
+     A-DU                 0   P<=0.673
+     NB the lightened subset EXCLUDES PH(?)31 itself (S~0.54,
+     HEAVY), so KU-RO drops to 0 there; at n=8 NO absence is
+     powered -- the full-archive SA-RA2/KU-RO deficits (*) above
+     carry the absence claim, and damage could only have HIDDEN
+     operators, not forged the ones we see.
+
+  THE EARLY KU-RO -- the document, verbatim:
+     PH(?)31a  support='Tablet'  ctx=(empty)  damage S=0.49 (HEAVY)
+        line  1: 𐝫
+        line  2: A
+        line  3: RU CAPm+KU 1
+        line  4: MA-DI *21M 1
+        line  5: *22F
+        line  6: 𐄁 NE 1
+        line  7: KU-PA₃-NU AU-SI-RE 1
+        line  8: PA-TA-DA 1
+        line  9: KU-RO CAPm+KU 1
+        line 10: *21M 5
+        line 11: *21F 3
+     PH(?)31b  support='Tablet'  ctx=(empty)  damage S=0.58 (HEAVY)
+        line  1: 𐝫
+        line  2: *22F 2
+        line  3: *21F 1
+        line  4: DU-RI *22M 1
+        line  5: TU
+        line  6: NE-*22M 1
+        line  7: *22F 5
+        line  8: TE-RI *21M
+        line  9: 1
+        line 10: RI-RU-MA-TI *21M
+        line 11: AU-SI-RE
+        line 12: A-MI-DA-O *22M 1
+     KU-RO section: line 9/11  model=column  KU-RO value=1  items sum=1  verdict=EXACT
+        item: RU CAPm+KU 1   (q=1)
+     READ: the one PH KU-RO heads 'KU-RO CAPm+KU 1' in the canonical
+     HT slot (line-initial + numeral); under the r459 structural
+     read the CAPm+KU column above it sums to 1 -> the section
+     CLOSES EXACT (reproduces r529).  The two lines AFTER it
+     (*21M 5 / *21F 3) are caprid sub-tallies outside the totalled
+     column.  n=1: an anecdote, not a closure rate (binomial 95% CI
+     on 1/1 spans [2.5, 100]%).
+
+     HONESTY BOX on the early KU-RO (three conditions):
+       (i)  the document is PH(?)31 -- the '(?)' marks UNCERTAIN
+            FINDSPOT ATTRIBUTION to Phaistos (r547 Sec. 0);
+            all '(?)' ids corpus-wide: ['CR(?)Zf1', 'HTWc3022(?)', 'KO(?)Zf2', 'PH(?)31a', 'PH(?)31b']
+       (ii) its context field is EMPTY -- no MMII stamp; the MM II
+            date rides on the conventional dating of the deposit;
+       (iii) GORILA assigns PH(?) pieces to Phaistos on fabric/
+            hand grounds we cannot audit here.  The 'early KU-RO'
+            is therefore a CONDITIONAL anchor: IF PH(?)31 is
+            Phaistian-MM II, the total-slot convention predates
+            LM IB; the dataset alone cannot force that premise.
+
+  NEAR-MISS operator-shaped tokens at PH (listed, NEVER counted):
+     PH14b      A-MI         (1 unit from A-DU)  line: A-MI
+     PH28a      A-PA3        (1 unit from A-DU)  line: A-PA₃ 𐄁
+     PH6        A-RI         (1 unit from A-DU)  line: A-RI
+     PH6        A-RI         (1 unit from A-DU)  line: A-RI
+     (caveat: any 2-unit A-... word trivially sits one unit from
+      A-DU -- the informative scan result is the NEGATIVE one:
+      nothing at PH is one unit from KU-RO / KI-RO / SA-RA2 /
+      PO-TO-KU-RO, unlike Zakros's KU-RA/KI-RA/KA-I-RO cluster,
+      r534 3b.)
+
+==============================================================================
+SECTION 4 -- THE DIACHRONIC SCORE-CARD (question d, the headline)
+==============================================================================
+
+  Verdict rules (registered before the cells):
+    ALREADY-PRESENT : positively attested at PH with the feature's
+                      null beaten where a null applies
+    PRESENT-AT-TRACE: attested below anchor scale (slot w/o system)
+    ABSENT-AT-PH    : zero attestation AND deficit beyond sampling
+                      at anchor rates (P<=0.05)
+    UNDERPOWERED    : absence/weakness within sampling, or cell
+                      below the small-N bar (20 lines/10 numerals/
+                      10 pairs/20 tokens)
+
+------------------------------------------------------------------------------
+  4.1  PAN-CRETAN F1 -- ENTRY TEMPLATE  PN < CLF < COM < NUM
+       (r478/r529 pair method; undamaged lines, operator lines out)
+     HT   tablets=119  entries=642  conc/disc=773/4  C=0.9949  perm p=0.00033  boot95 [0.990,0.999]
+     KH   tablets= 49  entries=128  conc/disc=157/1  C=0.9937  perm p=0.00033  boot95 [0.976,1.000]
+     ZA   tablets= 17  entries= 91  conc/disc=107/6  C=0.9469  perm p=0.00033  boot95 [0.854,1.000]
+     PH   tablets= 11  entries= 30  conc/disc=36/3  C=0.9231  perm p=0.00033  boot95 [0.750,1.000]
+     HT-trained order: PN < CLF < COM < NUM
+     PH exact-order accuracy: 29/30 = 96.7%  (repeat-slot auto-fails: 1; random baseline = 45.0%)
+       discordant PH entry: PH28  slot seq: NUM-CLF-NUM-CLF
+     >>> F1 verdict: ALREADY-PRESENT  (C=0.923 on 39 pairs; the MM II witness already writes the shared
+         entry grammar; calibration r543 2c: PH C=0.9455, 52/3)
+
+------------------------------------------------------------------------------
+  4.2  PAN-CRETAN F2 -- SYLLABARY USAGE (r524 mirror at PH)
+     corpus clean syllabogram unit tokens: 3297 (59 distinct);  PH admin: 90 tokens, 39 distinct
+     (calibration: r524's admin syllabary census = 59 signs, 0
+      site-restricted beyond sampling -- this round reproduces the
+      59-sign inventory from its own clean-word pool)
+     rarefaction (draw 90 from corpus bag, B=2000): expected distinct=36.4(sd 2.5)  obs=39  z=+1.04
+     PH-only syllabograms: NONE -- every syllabogram PH uses is
+     attested at other sites (r524's pan-Cretan inventory holds
+     for the MM II witness)
+     PH standalone star-sign ids: 20 types, of which 12 PH-only:
+       ['*314', '*320', '*328', '*339', '*356', '*357', '*359', '*360', '*556', '*557', '*563', '*811']
+     -> the LOCAL sign residue at Phaistos lives in the OPAQUE
+        star/classifier layer (incl. the *55x/*8xx composite-id
+        cluster on PH3a/PH28b, r546 Sec. 0), NOT in the syllabary
+        (0 PH-only) -- descriptive; star ids are catalogue-
+        sensitive and carry no sampling null here.
+     >>> F2 verdict: ALREADY-PRESENT  (PH writes the shared syllabary: 100% of its 39 signs corpus-shared,
+         repertoire size in rarefaction band)
+
+------------------------------------------------------------------------------
+  4.3  PAN-CRETAN F3 -- FRACTION REPERTOIRE & THE DOUBLING HABIT
+       (r541 mirror; klasmatogram cps U+10740..U+1075F; letters are
+        r541 DISPLAY labels; '=value' strings are the dataset
+        editor's decimal readings learned from aligned positions --
+        corpus-SECURE values remain only J=1/2 pinned, F=1/8 firm,
+        E=1/4 + L2=3/20 weak, per r468/r507/r521)
+     corpus fraction components: 481  (calibration r541: 481);  PH components: 36 (10 distinct signs; r541: 36/10)
+     PH sign list (r541 display letter = learned value | PH count |
+     corpus count | sites; '≈'-values rest ONLY on approx readings):
+       E=¹⁄₄          PH=12  corpus= 76  sites=7
+       L              PH= 7  corpus= 10  sites=4
+       J=¹⁄₂          PH= 5  corpus=136  sites=8
+       Y=≈¹⁄₄         PH= 4  corpus=  4  sites=1   <- PH-ONLY
+       DD             PH= 3  corpus=  6  sites=2
+       L2             PH= 1  corpus= 30  sites=4
+       H=≈¹⁄₆         PH= 1  corpus= 16  sites=2
+       F=¹⁄₈          PH= 1  corpus= 19  sites=5
+       K=¹⁄₁₆         PH= 1  corpus= 34  sites=5
+       JE=³⁄₄         PH= 1  corpus= 31  sites=4
+     binary spine at PH (canonical sign per rung, exact-read only):
+       ¹⁄₂    sign J    PH components=5  PRESENT
+       ¹⁄₄    sign E    PH components=12  PRESENT
+       ¹⁄₈    sign F    PH components=1  PRESENT
+       (NB the PH-only sign Y also carries an editorial ~1/4 -- one
+        APPROX reading on PH9a -- it is NOT pooled into the spine.)
+     core-sign absences at PH vs sampling (binomial (1-f)^K,
+     f=PH component share):
+       D=¹⁄₅          K= 42  P(0 at PH)=0.038  <- beyond sampling
+       B=¹⁄₃          K= 41  P(0 at PH)=0.041  <- beyond sampling
+       A=≈¹⁄₆         K= 18  P(0 at PH)=0.247
+     PH-only sign Y=≈¹⁄₄: K=4 on 2 PH docs; f^K=3.14e-05  <- beyond sampling (r541: doc-level holds at 0.008)
+     repertoire rarefaction: expected 11.3(sd 1.4) distinct at PH depth; obs=10  z=-0.93
+     COMPOUND PRACTICE (multi-sign fraction tokens):
+     site       multi doubling hetero
+     Haghia Tr     21        6     15
+     Khania        19        0     19
+     Phaistos      10        7      3
+     Zakros        10        6      4
+     PH doubling lean vs HT+KH: PH 7/10 vs HT+KH 6/40; hypergeom P(>= obs)=0.0014
+     PH multi-sign tokens verbatim (doc-clustering visible):
+       PH1b     HETERO    F=¹⁄₈+K=¹⁄₁₆   tw='𐝄𐝇'
+       PH7b     HETERO    L+E=¹⁄₄   tw='𐝈𐝃'
+       PH9b     DOUBLING  J=¹⁄₂+J=¹⁄₂   tw='𐝆𐝆'
+       PH10     DOUBLING  L+L   tw='𐝈𐝈'
+       PH12a    DOUBLING  L+L   tw='𐝈𐝈'
+       PH12b    DOUBLING  E=¹⁄₄+E=¹⁄₄   tw='\U0001076b𐝃𐝃\U0001076b'
+       PH13a    DOUBLING  E=¹⁄₄+E=¹⁄₄   tw='\U0001076b𐝃𐝃'
+       PH13c    DOUBLING  E=¹⁄₄+E=¹⁄₄   tw='𐝃𐝃\U0001076b'
+       PH22a    DOUBLING  J=¹⁄₂+J=¹⁄₂   tw='\U0001076b𐝆𐝆'
+       PH26     HETERO    E=¹⁄₄+Y=≈¹⁄₄+Y=≈¹⁄₄+Y=≈¹⁄₄   tw='𐝃𐝏𐝏𐝏\U0001076b'
+     PH fraction-bearing records: 16;  with BINARY-SPINE
+     CO-USE (>=2 distinct rungs of 1/2,1/4,1/8 in one document): NONE (r541: 0/16 fraction docs)
+     >>> F3 verdict: ALREADY-PRESENT (with local texture)
+         ALL THREE spine rungs attested at PH (J 1/2, E 1/4, F 1/8)
+         and repertoire size in rarefaction band -- the shared
+         notation is in MM II hands.  The local accent: rungs never
+         CO-DEPLOYED in one document (0 spine pairs), D(1/5)/B(1/3)
+         absent beyond sampling, one PH-only sign (Y), and the
+         doubling-compound habit -- a local accent on the shared
+         system, already two centuries before the LM IB books
+
+------------------------------------------------------------------------------
+  4.4  PAN-CRETAN F4 -- THE WORD-DIVIDER INSTITUTION
+     PH admin records using the dot: 5/62; density 7/177 = 0.040
+     vs HT 0.089 / KH 0.060 / ZA 0.065 (Sec. 2.2 carries the perm
+     p-values).  r458 already flagged divider density as the ONE
+     early->late drift axis (early ~0.06 per-tablet vs late ~0.19)
+     that PARTLY survives the place test.
+     >>> F4 verdict: ALREADY-PRESENT (instrument); rate below LM norm
+
+------------------------------------------------------------------------------
+  4.5  PAN-CRETAN F5 -- ORTHOGRAPHIC CONFORMITY OF SHARED WORDS
+       (r538 machinery conceptually: clean tokens only, damage
+        guards (i)-(iii); identity = exact sign sequence)
+     PH clean multi-sign phonetic word types: 30
+       A-MI-DA-O          d<=1 neighbours elsewhere: A-MI-DA-U @Zakros
+       A-RI               d<=1 neighbours elsewhere: A-RI-SU @Haghia Triada; A-RI-PA @Petras
+       I-JA-TE            d<=1 neighbours elsewhere: I-JA @Crete
+       KA-*314-SI         d<=1 neighbours elsewhere: KA-SI @Haghia Triada
+       KU-PA3-NU          IDENTICAL elsewhere: Haghia Triada x6
+       KU-RO              IDENTICAL elsewhere: Haghia Triada x27, Zakros x1
+       MA-DI              IDENTICAL elsewhere: Haghia Triada x3
+       PA-RA              IDENTICAL elsewhere: Haghia Triada x1
+       RI-RU-MA-TI        d<=1 neighbours elsewhere: RI-RU-MA @Haghia Triada
+       TE-RI              IDENTICAL elsewhere: Haghia Triada x1
+       TI-TI-MA           d<=1 neighbours elsewhere: TI-TI-KU @Haghia Triada/Zakros; TI-MA @Haghia Triada
+     summary: IDENTICAL-elsewhere=5  NEIGHBOUR-only=6  PH-only=19
+     conformity among testable types (identical or neighbour): 5/11 = 45%
+     CAVEAT: a d<=1 neighbour can be a DIFFERENT word (r538's
+     lexical-contamination bound), so the conformity share is a
+     LOWER bound read on noisy ground; the clean datum is that the
+     words PH shares with the LM archives are spelled IDENTICALLY
+     (r538: MA-DI x4 HT+PH single-spelling; KU-PA3-NU's PH
+     occurrence uses the HT-majority spelling).
+     >>> F5 verdict: PRESENT-AT-TRACE (underpowered)
+         5 PH word types recur at LM sites in the EXACT
+         same spelling (incl. the structural total-word and the
+         r538 stable families MA-DI / KU-PA3-NU); the neighbour-
+         only cells cannot count AGAINST conformity (lexical
+         contamination, no null available), and an ABSENT verdict
+         is barred by the registered rule (positive attestations
+         exist).  Tiny N keeps this a trace, not a powered test.
+
+------------------------------------------------------------------------------
+  4.6  SITE-LOCAL G1 -- THE HT CHANCERY OPERATOR SYSTEM
+     KU-RO slot: 1 cluster (PH(?)31, closes EXACT) -- the SLOT is
+     attested; the RATE is a deficit beyond sampling (P<=0.028).
+     SA-RA2 0 (P<=0.023*), KI-RO 0 (P<=0.119), A-DU 0 (P<=0.263), PO-TO-KU-RO 0 (P<=0.687).
+     >>> G1 verdict: SYSTEM ABSENT-AT-PH / SLOT PRESENT-AT-TRACE
+         (SA-RA2 + KU-RO-rate deficits beat sampling; KI-RO/A-DU/
+         PO-TO-KU-RO absences UNDERPOWERED).  Same architecture as
+         every LM IB non-HT archive (r529/r533/r543): the chancery
+         is an HT house system in BOTH periods.
+
+------------------------------------------------------------------------------
+  4.7  SITE-LOCAL G2 -- SEALING-INSTRUMENT BENCHES
+     PH kit: {'a': 2, 'b': 5, 'c': 8, 'g': 1, 'y': 1} (17 instruments, 16/17
+     MMII-stamped) -- every instrument CLASS of the LM IB world
+     (hanging nodule Wa, sealing Wb, roundel Wc) already exists at
+     MM II Phaistos, plus Wg/Wy odd pieces.  What does NOT exist is
+     a BENCH: KH runs 101 roundels, HT 858 nodules; PH max class
+     count is 8.  NO sampling null (survival/excavation-dependent,
+     r543 2b discipline) -- descriptive cells only.
+     >>> G2 verdict: instrument CLASSES ALREADY-PRESENT;
+         site BENCHES ABSENT-AT-PH (descriptive, no null)
+
+------------------------------------------------------------------------------
+  4.8  SITE-LOCAL G3 -- LIGATURE COMBINATIONS (r546 mirror)
+     PH logogram-headed ligature tokens (verbatim):
+       PH(?)31a   CAPm+KU
+       PH(?)31a   CAPm+KU
+       PH10       HIDE+[?]
+       PH12a      VIR+[?]-*339-HIDE+[?]
+       PH13a      HIDE+[?]-*328
+       PH15b      HIDE+[?]
+       PH8a       *416+L2
+       PH8a       VIR+[?]
+       PH8a       *418+L2
+       PH8b       *318+[ ]
+     r546: PH eligible types CAPm+KU (PH-only; on the KU-RO tablet
+     PH(?)31), *416+L2 and *418+L2 (the L2 adjunct shared with
+     KN/PK on star bases) + HIDE+? ('?' excluded).  PH thus shows
+     BOTH r546 layers at MM II: a shared adjunct palette (L2, KU)
+     and a local combination (CAPm+KU) -- 4 eligible tokens:
+     UNDERPOWERED for any site-level test (r546 PH cells n.s.).
+     >>> G3 verdict: UNDERPOWERED (two-layer pattern visible at
+         trace scale)
+
+------------------------------------------------------------------------------
+  4.9  SENSITIVITY -- THE MMII-STAMPED SUBSET ONLY
+     MMII/MMIII-stamped admin records: 26 (tablet-series 9, W 17)
+     stamped tablet subset: lines=15 qlines=4 numerals=4 fracs=3 dividers=1
+     template pairs in stamped subset: conc/disc=4/0  (entries=2)
+     fraction signs on stamped records: ['E=¹⁄₄', 'J=¹⁄₂', 'L', 'Y=≈¹⁄₄']
+     -> the stamped core (which includes the W-kit and the small
+        tablets) carries numerals, fractions, dividers, template-
+        concordant entries: the pan-Cretan layer is visible INSIDE
+        the data-stamped MM II stratum, not only in the
+        conventionally-dated big tablets.  All cells [n]-tiny:
+        confirmation is qualitative, not a powered test.
+
+==============================================================================
+SECTION 5 -- SYNTHESIS: PARTITION-ANCIENT OR LM CONVERGENCE?
+==============================================================================
+
+  THE SCORE-CARD (PAN = pan-Cretan layer feature; LOC = site-local
+  regime marker):
+     layer feature                                       verdict                                   
+     PAN   F1 entry template PN<CLF<COM<NUM              ALREADY-PRESENT                           
+             basis: C=0.923, 39 pairs, perm p=0.0003; HT-trained acc 29/30
+     PAN   F2 syllabary inventory                        ALREADY-PRESENT                           
+             basis: 39 signs, 0 PH-only, rarefaction z=+1.0
+     PAN   F3 fraction notation (signs + spine rungs)    ALREADY-PRESENT                           
+             basis: 10 signs; J/E/F all attested; rarefaction z=-0.9
+     PAN   F4 word-divider dot institution               ALREADY-PRESENT (low rate)                
+             basis: 5/62 docs; density 0.04 vs HT 0.09
+     PAN   F5 orthographic conformity (shared words)     PRESENT-AT-TRACE (underpowered)           
+             basis: 5 identical / 6 neighbour-only / 19 PH-only; no null possible at this N
+     LOC   F3b PH doubling-compound habit (local accent) ALREADY-PRESENT                           
+             basis: 7/10 doublings vs HT+KH 6/40, P>=0.0014
+     LOC   G1 HT chancery operator system                ABSENT-AT-PH (system); TRACE (KU-RO slot) 
+             basis: SA-RA2 P<=0.023, KU-RO<=1 P<=0.028; KI-RO/A-DU/PTKR underpowered
+     LOC   G2 instrument benches (KH-Wc / HT-Wa style)   classes PRESENT, benches ABSENT (descr.)  
+             basis: PH Wa2/Wb5/Wc8/Wg1/Wy1 vs KH Wc=101, HT Wa=858
+     LOC   G3 ligature combination locality              UNDERPOWERED (trace of both layers)       
+             basis: 4 eligible tokens; CAPm+KU local, L2 palette shared
+
+  READING (hedged; one site, 27 tablet clusters, heavy damage,
+  dating partly conventional):
+
+  * THE PAN-CRETAN LAYER IS ALREADY IN PLACE AT MM II.  Every
+    feature the programme has certified as island-wide in LM IB is
+    positively attested in the Phaistos archive: the entry template
+    (C=0.92, perm p=0.0003; HT-trained order predicts PH entries at
+    97% vs a 45% random baseline), the shared syllabary (zero PH-
+    only syllabograms; repertoire in rarefaction band), the fraction
+    notation with ALL THREE binary-spine rungs attested, the word-
+    divider dot, and -- at trace level -- identical spellings of
+    the words PH shares with the LM archives.  On the present
+    record the shared layer is NOT an LM IB convergence: it is at
+    least as old as the earliest surviving Linear A books.
+
+  * THE SITE-LOCAL PARTITION IS ALSO ALREADY VISIBLE.  MM II
+    Phaistos behaves exactly like an LM IB non-HT archive: the HT
+    chancery SYSTEM is absent (SA-RA2 and the KU-RO doc-rate are
+    deficits beyond sampling; the one KU-RO is a slot-conformant,
+    arithmetically closing TRACE), no instrument BENCH exists, and
+    PH writes its own accent on the shared metrology (doubling
+    compounds, a PH-only sign, no spine co-use).  The partition --
+    shared script layer + local accounting regime -- is therefore
+    ANCIENT on this evidence, not an LM IB administrative reform.
+
+  * WHAT WOULD OVERTURN THIS.  (i) If PH(?)31 is not Phaistian/MM,
+    the early KU-RO trace vanishes (the pan-Cretan verdicts do not
+    depend on it).  (ii) If the unstamped big tablets are later
+    than MM II, the powered cells (template, fractions, syllabary)
+    thin to the MMII-stamped scraps of 4.9 -- still concordant but
+    no longer powered.  (iii) Absence claims (chancery, benches)
+    remain absences in a damaged 62-record archive; only the
+    SA-RA2/KU-RO-rate cells beat sampling.
+
+  * BOTTOM LINE.  Conditional on the conventional MM II dating of
+    the Phaistos deposit, the pan-Cretan layer (template, syllabary,
+    fraction signs, divider) was FIXED BEFORE the LM IB bulk, and
+    the site-local-regime structure (chancery = HT house practice;
+    instrument benches = local choices; local metrological accents)
+    already existed.  PARTITION-ANCIENT is the supported verdict;
+    LM-CONVERGENCE is disfavoured wherever the data have power.
+    The HT chancery system, on this reading, is an LM IB (or at
+    least post-PH, HT-bound) ELABORATION on an old shared base --
+    consistent with r529/r533/r543 and with r458's 'totaling
+    convention attested early' note, now made regime-wise.
+
+==============================================================================
+SELF-AUDIT
+==============================================================================
+  (a) Gates: ID-series everywhere (r534/r543); support diagnosed,
+      never gating; PH10/PH25 flips and PHWg45/PHWy42 reverse flips
+      listed verbatim; Lames kept in the tablet series (r543) with
+      a Lames-excluded sensitivity row.
+  (b) Anchors (HT/KH/ZA) recomputed with THIS round's classifiers;
+      published r543/r534/r541 figures quoted as calibration only;
+      cross-site cells are same-classifier reads.
+  (c) Damage: r547 formula verbatim; PH-vs-anchor damage gap
+      quantified; operator nulls re-run on the damage-lightened
+      subset.
+  (d) Nulls: template permutation (B=3000) + cluster bootstrap;
+      cluster-label permutations for every rate contrast (B=2000);
+      binomial sampling-expectations at HT doc-rates for operator
+      absences; hypergeometric/f^K for sign absences and the
+      doubling lean; rarefaction draws (B=2000) for repertoires.
+      Instrument counts carry NO null (excavation-dependent).
+  (e) Small-N: [n] flags; UNDERPOWERED verdicts are first-class;
+      PH-cell thresholds follow r543 (20 lines/10 numerals/10
+      pairs/20 tokens).
+  (f) Dating: the context field is audited in Sec. 0 and the MM II
+      premise is stated as CONDITIONAL; a stamped-subset
+      sensitivity is run (4.9).  Site-as-date inherits r458's
+      stated assumption.
+  (g) Firewall: no phonetic readings (operator labels are
+      structural tokens); no affiliation claims; survival caveat
+      on every absence.
+
+==============================================================================
+END OF R548
+==============================================================================
