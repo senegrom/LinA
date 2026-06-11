@@ -1,0 +1,815 @@
+==============================================================================
+R554 -- THE CHRONOLOGICAL STRATA
+       corpus-wide census of the context/period field and the
+       stratified persistence tests MM II -> LM IB
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed=554; permutations/draws B=2000 (template null 3000).
+R464 numeral guard (+ r554 bare-approx refinement, declared); generic
+ID-series gate incl. ZA gate B; r547 damage protocol; faces merged to
+clusters for resampling.  FIREWALL: script/administrative-tradition
+claims only; no phonetic readings; no affiliation.
+
+NEW vs prior rounds: r548 audited the `context` field for PH only and
+scored PH regime-wise; r458 used SITE-AS-DATE (EARLY=PH+PE) with the
+field as a pooled cross-check; r549 dated the KN roundels.  R554 is
+the first full SCHEMA ENUMERATION, the first corpus-wide stamp census
+(site x period x support x series x register), the first registered
+STRATA definition on the data's own field, and the first stratified
+persistence tests (lexicon/signs/format/instruments) EARLY vs LATE,
+plus the MMIII-bridge dossier and the Lames document-form test.
+
+==============================================================================
+SECTION 0 -- THE RECORD SCHEMA, ENUMERATED
+==============================================================================
+
+  field                  present nonempty  type      dating-relevant?
+  context                   1721     1390  str       YES -- the ONLY period field (archaeological phase string)
+  facsimileImages           1721     1678  list      no
+  findspot                  1721     1063  str       no (architectural locus; populated almost only at HT)
+  imageRights               1721     1391  str       no
+  imageRightsURL            1721     1534  str       no (publication volume, NOT a date)
+  images                    1721     1689  list      no
+  name                      1721     1721  str       no
+  names                     1721     1721  list      no (alias list; 30 records have >1)
+  parsedInscription         1721     1708  str       no
+  scribe                    1721      592  str       no (hand attributions, LM-site records only -- see 0.2)
+  site                      1721     1718  str       indirectly (site-as-date proxy, r458's axis)
+  support                   1721     1721  str       no (document form)
+  transcription             1721      826  str       no
+  translatedWords           1721     1712  list      no
+  transliteratedWords       1721     1712  list      no
+  words                     1721     1713  list      no
+
+  0.1  THE DATING-RELEVANT FIELDS, AUDITED
+     findspot: 1063/1721 filled, of which HT=1059 (+ Malia 4); all values are architectural
+        'Portico 11 and Room 13'                 863
+        'Villa Magazine'                         96
+        'Casa Room 7'                            42
+        'Casa del Lebete'                        38
+        'Casa Room 9'                            16
+        'Corridor 9 and Vestibule 26'            2
+        'Villa Magazine Room 5'                  2
+        'Malia Palace Room III 8'                2
+        'Bastion E'                              1
+        'Malia South NW Corridor'                1
+     -> findspot carries NO period token anywhere; it cannot date.
+     imageRightsURL: top bases papers/GORILA-Vol2.pdf=868, papers/GORILA-Vol1.pdf=257, papers/GORILA-Vol3.pdf=244, (none)=187
+     -> encodes the GORILA volume (publication unit), not a date.
+     => `context` (single free string, no excavation citation) is the
+        corpus's ENTIRE internal dating evidence.
+
+  0.2  scribe x context (can hands be dated?):
+     scribe-attributed records by stratum: {'LATE': 554, 'UNSTAMPED': 38}
+     -> NO MM-stamped record carries a scribe attribution: hand-level
+        diachrony is untestable in this dataset.
+
+  0.3  WHAT r458 ACTUALLY USED (the mandated check):
+     r458's partition was SITE-AS-DATE ('STATED ASSUMPTION'): EARLY =
+     Phaistos+Petras, LATE = HT+ZA+KH; `context` appeared only as a
+     pooled cross-check table.  Three consequences now visible:
+     (i) its EARLY included 12 Petras records -- the data stamp ZERO
+         Petras records MM; the only dated PE records are 5x LMIB
+         (all object-register: Zb/Zc/Zg; the PE tablets are UNdated);
+     (ii) its LATE pools included KH100/KH102 (LMIIIA) and the
+         Geometric roundel -- post-LM IB deposits;
+     (iii) the 'flat corpus' verdict was therefore a SITE contrast,
+         not a dated-strata contrast.  R554 is the first read on the
+         field itself.
+
+==============================================================================
+SECTION 1 -- THE CENSUS OF THE CONTEXT FIELD
+==============================================================================
+
+  1.1  context values corpus-wide (12 distinct incl. empty):
+     LMIB        1310   -> class LATE
+     (none)       331   -> class UNSTAMPED
+     MMII          27   -> class EARLY
+     LMIA          20   -> class LATE
+     LMI           10   -> class LATE
+     MMIII          8   -> class EARLY
+     MMIIIB         7   -> class EARLY
+     LMIIIA         4   -> class POST
+     Geometric      1   -> class POST
+     LBI            1   -> class LATE
+     MMIIIA         1   -> class EARLY
+     MMIA           1   -> class SUSPECT
+     dated share: 1390/1721 = 80.8%
+     ... but HT is BLANKET-stamped (1110/1110 'LMIB', one value, zero
+     variance -> a site-level assignment, near-zero per-record info).
+     dated share OUTSIDE HT: 280/611 = 45.8%
+
+  1.2  site x context (every site with >=2 records or any stamp):
+     site                 MMIA   MMII  MMIII MMIIIA MMIIIB   LMIA    LMI   LMIB    LBI LMIIIA Geomet  (none)
+     Haghia Triada                                                         1110                            0
+     Khania                                1                                176             3      1      45
+     Phaistos                      25      3                                                              38
+     Knossos                                             5      5      1                                  48
+     Zakros                                                     1             8                           44
+     Palaikastro                                                       1                                  24
+     Malia                                 1             1      1                                         19
+     Thera                                                      3                                         15
+     Iouktas                                                    1      4                                  11
+     Arkhalkhori             1                                         1      4                            9
+     Petras                                                                   5                            7
+     Syme                                         1      1      7      1                                   2
+     Kea                                   3                                  2                            3
+     Tylissos                                                          1                                   5
+     Gournia                                                                  1                            4
+     Miletos                                                                                               4
+     Pyrgos                                                            1      1                            2
+     Crete                                                                                                 4
+     Milos                                                                           1                     2
+     Mokhilos                                                                                              3
+     Mycenae                                                                                               3
+     Psykhro                                                                  2                            1
+     Vrysinas                                                                                              3
+     (none)                                                                                                3
+     Apodoulou                                                                                             3
+     Kophinas                                                                                              2
+     Kythera                                                    1                                          1
+     Larani                                                                                                2
+     Poros Herakleiou                                                                       1              1
+     Samothrace                     1                                                                      1
+     Troy                                                                                                  2
+     Zominthos                                                                                             2
+     Prassa                                                     1                                          0
+     Armenoi                        1                                                                      0
+     Kalo Chorafi                                                             1                            0
+
+  1.3  ID-series x stratum / support x stratum / register x stratum:
+     series            EARLY       LATE       POST    SUSPECT  UNSTAMPED
+     Wa                    3        871                               12
+     TAB                  11        297          2                   143
+     Wc                   13        108          2                    27
+     Zb                    6         23                               50
+     Za                    2         16                               41
+     Zg                    1          7                               18
+     Zf                              10                               13
+     Wb                    5          3                                4
+     Zc                               1          1          1          6
+     UNPARSED                                                          7
+     Ze                                                                6
+     Zd                               2                                1
+     Wd                               2                                 
+     We                               1                                1
+     Wy                    1                                           1
+     Ws                                                                1
+     Wg                    1                                            
+
+     support                           EARLY       LATE       POST    SUSPECT  UNSTAMPED
+     Nodule                                3        871                               12
+     Tablet                               11        294          2                    86
+     Roundel                              13        109          2                    27
+     Stone vessel                          2         23                               82
+     Clay vessel                           6         21                               47
+     Metal object                                    10                               13
+     Stone object                          1          6                               12
+     Lames (short thin tablet)                                                        18
+     Sealing                               5          3                                4
+     Inked inscription                                1          1          1          6
+     Architecture                                                                      6
+     3-sided bar                                                                       5
+     4-sided bar                                                                       5
+     Graffito                                         2                                1
+     Label                                 2          1                                 
+     ivory object                                                                      3
+     clay vessel                                                                       2
+     Loom weight                                                                       1
+     Triton                                                                            1
+
+     register          EARLY       LATE       POST    SUSPECT  UNSTAMPED
+     ADMIN                34       1282          4                   189
+     OBJECT                9         59          1          1        135
+     UNPARSED                                                          7
+     unparsed ids (excluded from register stats, all unstamped or
+     listed): ['KNsceau', 'THEfr.1', 'THEfr.2', 'THEfr.3', 'THEtab.4', 'THEtab.5', 'THEtab.6']
+
+  1.4  single-period vs mixed archives (sites with >=2 stamps):
+     Haghia Triada    stamps=1110  SINGLE-LATE            {'LMIB': 1110}
+     Khania           stamps= 181  MIXED EARLY+LATE+POST  {'Geometric': 1, 'LMIB': 176, 'LMIIIA': 3, 'MMIII': 1}
+     Phaistos         stamps=  28  SINGLE-EARLY           {'MMII': 25, 'MMIII': 3}
+     Knossos          stamps=  11  MIXED EARLY+LATE       {'LMI': 1, 'LMIA': 5, 'MMIIIB': 5}
+     Zakros           stamps=   9  SINGLE-LATE            {'LMIA': 1, 'LMIB': 8}
+     Malia            stamps=   3  MIXED EARLY+LATE       {'LMIA': 1, 'MMIII': 1, 'MMIIIB': 1}
+     Thera            stamps=   3  SINGLE-LATE            {'LMIA': 3}
+     Iouktas          stamps=   5  SINGLE-LATE            {'LMI': 4, 'LMIA': 1}
+     Arkhalkhori      stamps=   6  MIXED LATE+SUSPECT     {'LMI': 1, 'LMIB': 4, 'MMIA': 1}
+     Petras           stamps=   5  SINGLE-LATE            {'LMIB': 5}
+     Syme             stamps=  10  MIXED EARLY+LATE       {'LMI': 1, 'LMIA': 7, 'MMIIIA': 1, 'MMIIIB': 1}
+     Kea              stamps=   5  MIXED EARLY+LATE       {'LMIB': 2, 'MMIII': 3}
+     Pyrgos           stamps=   2  SINGLE-LATE            {'LMI': 1, 'LMIB': 1}
+     Psykhro          stamps=   2  SINGLE-LATE            {'LMIB': 2}
+     reading: HT single-LMIB (blanket); PH the only SINGLE-EARLY
+     archive (MM stamps only, zero LM); KN dated material is entirely
+     PRE-LM IB (MMIIIB+LMIA/LMI, no LMIB stamp at all); SY spans
+     MMIIIA->LMI on one support class (stone vessels) -- the longest
+     continuously dated CULT bench; KH spans MMIII->Geometric.
+
+  1.5  SURPRISES / MIS-STAMP AUDIT (verbatim):
+     (a) HT blanket: every single HT record stamped 'LMIB' -- a site-
+         level assignment; per-record dating information ~ zero;
+         site and period are perfectly confounded at HT.
+     (b) Knossos has NO LMIB stamp: dated KN = 5x MMIIIB + 5x LMIA +
+         1x LMI.  Within this dataset, dated KN Linear A is entirely
+         pre-LM IB (48/59 KN records undated: a lean, not a law).
+     (c) Petras: PE1/PE2 tablets UNDATED; the 5 dated PE records are
+         LMIB object-register pieces.  r458's 'EARLY=PH+PE' rested on
+         convention; the field supports PH only.
+     (d) ARKHZc8 ctx='MMIA' (Inked inscription, payload '*306-TA-JE'): MM IA predates the conventional emergence
+         of Linear A -- a mis-stamp suspect; parked as SUSPECT stratum
+         (sensitivity: 1 record, 1 star-headed word; no test moves).
+     (e) post-LM IB stamps (Linear A in later deposits):
+         KH100        Khania             ctx=LMIIIA     Tablet               '*352-*306 // RO VIN // KE ¹⁄₄ // 𐝫'
+         KH102        Khania             ctx=LMIIIA     Tablet               'A-MI'
+         KHWc2117     Khania             ctx=LMIIIA     Roundel              'VIR+[?] // *86+'*188''
+         KHWc2123     Khania             ctx=Geometric  Roundel              '*810-PI-KA'
+         POZc1        Poros Herakleiou   ctx=LMIIIA     Inked inscription    'RI-QE-TI-A-SA-SA-RA-*325 𐄁'
+         KH100/KH102 are real ledger scraps in LM IIIA contexts; the
+         Geometric roundel is centuries adrift.  PROOF the field dates
+         the DEPOSIT, not the writing event.
+     (f) MI2 ctx='LBI' -- the mainland/Cycladic phase label for the
+         LM IB horizon (kept in LATE; flagged).
+     (g) ZAZg35: Zg object-series id stamped LMIA with support
+         'Label' -- series/support tension (r543 cross-tab case).
+     (h) KHZc106 carries a KH id but site='Knossos' (r549 quirk);
+         unstamped, so no stratum moves.
+
+  1.6  EPISTEMICS OF THE STAMP (stated before any persistence claim):
+     the context value is the phase of the archaeological DEPOSIT.
+     For unbaked clay administrative documents (tablets, sealings,
+     roundels: accidentally fired in destructions) deposit ~ use, so
+     an MMII stamp bounds the writing tightly.  For durable OBJECTS
+     (stone vessels, metal, redeposited clay) a late deposit does NOT
+     date the writing (heirlooms; see 1.5e).  Early stamps are strong
+     evidence; late stamps are weak upper bounds per record.
+
+==============================================================================
+SECTION 2 -- THE USABLE STRATA (registered definitions)
+==============================================================================
+
+  STRATUM    = context classes                           records
+  EARLY      = MMII+MMIII+MMIIIA+MMIIIB                     43
+    MMII-CORE    (MMII)                                     27
+    MMIII-BRIDGE (MMIII+MMIIIA+MMIIIB)                      16
+  LATE       = LMIA+LMI+LMIB+LBI                          1341
+    LMI-EARLY    (LMIA+LMI)                                 30
+    LMIB-BULK    (LMIB+LBI)                               1311
+  POST       = LMIIIA+Geometric (excluded from tests)        5
+  SUSPECT    = MMIA (ARKHZc8; parked)                        1
+  UNSTAMPED  = empty context                               331
+
+  composition of the test strata (site / series / register):
+     EARLY  sites: Phaistos=28, Knossos=5, Kea=3, Malia=2, Syme=2, Armenoi=1, Khania=1, Samothrace=1
+            series: Wc=13, TAB=11, Zb=6, Wb=5, Wa=3, Za=2, Zg=1, Wg=1, Wy=1
+            register: {'OBJECT': 9, 'ADMIN': 34}
+     LATE   sites: Haghia Triada=1110, Khania=176, Zakros=9, Syme=8, Knossos=6, Arkhalkhori=5, Iouktas=5, Petras=5
+            series: Wa=871, TAB=297, Wc=108, Zb=23, Za=16, Zf=10, Zg=7, Wb=3, Wd=2, Zd=2
+            register: {'ADMIN': 1282, 'OBJECT': 59}
+
+  EARLY records, complete roster (id / site / ctx / series / support /
+  r547 damage band / payload):
+     ARMZg1       Armenoi        MMII    Zg    Stone object           INTACT    '*301+*311'
+     KE1          Kea            MMIII   TAB   Tablet                 GUTTED    'KA-SA // 𐝫 // 𐝫'
+     KEWc2        Kea            MMIII   Wc    Roundel                INTACT    '¹⁄₅ // ?'
+     KEZb4        Kea            MMIII   Zb    Clay vessel            INTACT    '𐄁 JA-SI-E'
+     KHZb98       Khania         MMIII   Zb    Clay vessel            INTACT    'NI'
+     KNWc29       Knossos        MMIIIB  Wc    Roundel                INTACT    '*21M'
+     KNWc3        Knossos        MMIIIB  Wc    Roundel                GUTTED    'KA-I-KA'
+     KNWc30       Knossos        MMIIIB  Wc    Roundel                GUTTED    'JA-RA'
+     KNZb5        Knossos        MMIIIB  Zb    Clay vessel            INTACT    'A-TU-RI-SI-TI 𐄁'
+     KNZb<27>     Knossos        MMIIIB  Zb    Clay vessel            INTACT    'DI-NA-U 𐄁 VIN 17'
+     MA9          Malia          MMIII   TAB   Tablet                 GUTTED    '2000'
+     MAWc7        Malia          MMIIIB  Wc    Roundel                INTACT    'HIDE+[?]'
+     PH10         Phaistos       MMII    TAB   Label                  INTACT    '*355-E-*354 HIDE+[?] 𐝈𐝈'
+     PH11         Phaistos       MMII    TAB   Tablet                 INTACT    '— // ||||||||||||| // —'
+     PH19         Phaistos       MMII    TAB   Tablet                 GUTTED    'PI-O // 𐝫'
+     PH24         Phaistos       MMII    TAB   Tablet                 INTACT    'RO-E'
+     PH25         Phaistos       MMII    TAB   Label                  HEAVY     'VIN 2 // 𐝫 // 𐝫'
+     PH26         Phaistos       MMII    TAB   Tablet                 GUTTED    '*314 𐝃𐝏𐝏𐝏𐝫'
+     PH27         Phaistos       MMII    TAB   Tablet                 GUTTED    '𐝫 // TE // A // 𐝫'
+     PH30         Phaistos       MMII    TAB   Tablet                 GUTTED    '𐝫 // TI ¹⁄₄ // MA-RE-RI-MI-DE'
+     PH6          Phaistos       MMII    TAB   Tablet                 INTACT    'I-NA-WA 𐄁 // A-RI // I-ZU-RI-NI-TA // A-RI // …'
+     PHWa32       Phaistos       MMIII   Wa    Nodule                 INTACT    'SU-KI-RI-TA'
+     PHWa52       Phaistos       MMII    Wa    Nodule                 INTACT    'VIN'
+     PHWb33       Phaistos       MMII    Wb    Sealing                GUTTED    '𐝫'
+     PHWb34       Phaistos       MMII    Wb    Sealing                GUTTED    '𐝫'
+     PHWb35       Phaistos       MMII    Wb    Sealing                GUTTED    '𐝫'
+     PHWb36       Phaistos       MMII    Wb    Sealing                INTACT    'TE'
+     PHWb55       Phaistos       MMII    Wb    Sealing                GUTTED    '𐝫'
+     PHWc37       Phaistos       MMII    Wc    Roundel                INTACT    'KA-*314-SI *320'
+     PHWc38       Phaistos       MMII    Wc    Roundel                INTACT    '*314-TA-MA'
+     PHWc39       Phaistos       MMII    Wc    Roundel                INTACT    'JA-DI RO'
+     PHWc40       Phaistos       MMII    Wc    Roundel                INTACT    'TI-TI-MA NA'
+     PHWc41       Phaistos       MMII    Wc    Roundel                INTACT    'VIN 1 ¹⁄₂'
+     PHWc43       Phaistos       MMII    Wc    Roundel                INTACT    'VIN'
+     PHWc44       Phaistos       MMII    Wc    Roundel                INTACT    'QI'
+     PHWc46       Phaistos       MMII    Wc    Roundel                INTACT    '*328-E ≈ TI'
+     PHWg45       Phaistos       MMII    Wg    Tablet                 INTACT    'E-TA₂-QE'
+     PHWy42       Phaistos       MMII    Wy    Tablet                 INTACT    'VIN'
+     PHZb48       Phaistos       MMIII   Zb    Clay vessel            GUTTED    'QA-*305 𐄁'
+     PHZb<47>     Phaistos       MMIII   Zb    Clay vessel            INTACT    '*328'
+     SAMWa1       Samothrace     MMII    Wa    Nodule                 INTACT    'JA-SA SA-RA TE 10 ¹⁄₁₆'
+     SYZa1        Syme           MMIIIB  Za    Stone vessel           HEAVY     'A-TA-I-*301-WA-JA 𐄁 I-DA-MI 𐄁 JA'
+     SYZa6        Syme           MMIIIA  Za    Stone vessel           INTACT    'DA-SE-RA-TE'
+
+  SELECTION BIASES, stated plainly:
+     (i)   EARLY is 26/34 Phaistos on the admin side:
+           EARLY-vs-LATE is inseparable from PH-vs-(HT/KH/ZA); every
+           r543 site-regime difference rides along.  Likewise LATE is
+           HT-dominated and HT is blanket-stamped: at HT, site=period.
+     (ii)  outside HT only ~46% of records are dated: the strata are
+           samples of DEPOSITS that excavators could phase, not of the
+           corpus; stamped records skew toward distinctive contexts.
+     (iii) the LMI-EARLY sub-stratum is 29/30 object-register
+           (libation vessels etc.): PERIOD and REGISTER are confounded
+           in the dated subset; persistence tests below are register-
+           gated wherever stated.
+     (iv)  deposit-vs-writing (1.6): late stamps are upper bounds.
+     (v)   the famous PH big tablets (PH1/2/3/7/8/28/31, the KU-RO
+           witness) are context-EMPTY: the powered r548 cells ride on
+           conventional dating and are NOT re-claimed here; r554 tests
+           use STAMPED records only.
+
+==============================================================================
+SECTION 3 -- PERSISTENCE TESTS, EARLY vs LATE (stamped records only)
+==============================================================================
+
+  3.1  LEXICON SURVIVAL
+       clean multi-sign word types (r538 guards: charset-clean token,
+       no aligned-glyph lacuna, no lacuna neighbour) on EARLY records;
+       recurrence = exact normalized type attested on LATE records.
+
+     EARLY clean word tokens=21  types=20   [n]
+     LATE  clean word tokens=619  types=408
+
+     every EARLY type, classed, with its LATE fate:
+     type                  class        E-occ LATE-occ  LATE sites / d<=1 neighbours
+     *314-TA-MA            STAR-SEQ         1        0  --
+     *328-E                STAR-SEQ         1        0  --
+     *355-E-*354           STAR-SEQ         1        0  --
+     A-RI                  PN-SHAPED        2        0  d1: A-RI-SU
+     A-TU-RI-SI-TI         PN-SHAPED        1        0  --
+     DA-SE-RA-TE           PN-SHAPED        1        0  --
+     DI-NA-U               PN-SHAPED        1        4  @Ha
+     E-TA2-QE              PN-SHAPED        1        0  --
+     I-DA-MI               PN-SHAPED        1        0  --
+     I-DA-PA3-I-SA-RI      PN-SHAPED        1        0  --
+     I-NA-WA               PN-SHAPED        1        0  --
+     I-ZU-RI-NI-TA         PN-SHAPED        1        0  --
+     JA-DI                 PN-SHAPED        1        0  --
+     JA-SA                 PN-SHAPED        1        1  @Io
+     JA-SI-E               PN-SHAPED        1        0  --
+     KA-*314-SI            STAR-SEQ         1        0  d1: KA-SI
+     RO-E                  PN-SHAPED        1        0  --
+     SA-RA                 PN-SHAPED        1        0  d1: SA-RA-ME; SA-RA-RA
+     SU-KI-RI-TA           TOPONYM-C        1        0  --
+     TI-TI-MA              PN-SHAPED        1        0  d1: TI-MA; TI-TI-KU
+
+     EXACT recurrence: 2/20 EARLY types attested in LATE
+        PN-SHAPED    2/15 recur
+        STAR-SEQ     0/4 recur
+        TOPONYM-C    0/1 recur
+     PN-shaped vs other classes recurrence: 2/15 vs 0/5; Fisher two-sided p=1.000  [n]
+
+     ANNOTATIONS on the two exact survivors (audited token-by-token):
+     * DI-NA-U: the SOLID one.  MMIIIB owner-slot vessel text
+       (KNZb<27> 'DI-NA-U 𐄁 VIN 17') -> HT LM IB ledger rows (HT9a/
+       HT9b/HT16/HT25a; 5 raw tokens, 4 pass the clean guard).  An
+       r433/r435-curated PN-functional word: a recurrent DESIGNATION
+       can outlive a person, so this is lexical persistence, not a
+       200-year individual.
+     * JA-SA: counts with an ASTERISK.  Its one clean LATE witness is
+       IOZa12, where JA-SA is the first half of the LINE-SPLIT formula
+       'JA-SA / SA-RA-ME'; the freestanding LMIA witness (MAZb8) is
+       glyph-lacuna-excluded by the registered guard.  As a free word
+       the recurrence is 1 solid type, not 2.
+     * segmentation curiosity, listed not counted: the MMII nodule
+       SAMWa1 opens 'JA-SA SA-RA' -- the adjacent pair concatenates to
+       the formula core (cf. IOZa12's split); equally readable as two
+       short names.  Descriptive only.
+
+     >=3-sign sensitivity (2-sign types are r538 contamination-prone):
+        1/14 recur: ['DI-NA-U']
+
+     the toponym-anchor highlight (descriptive; prefix family, not an
+     exact match -- printed verbatim):
+        HTZb158b     Haghia Triada  ctx=LMIB    SU-KI-RI-TE-I-JA
+        PHWa32       Phaistos       ctx=MMIII   SU-KI-RI-TA
+     -> SU-KI-RI-TA (MMIII nodule payload) has no exact LATE match;
+        the LM IB witness is the suffixed SU-KI-RI-TE-I-JA (HT vessel)
+        -- a stem recurrence across two centuries, listed not counted.
+
+     OPERATORS on EARLY-stamped records: 0 tokens
+     -> the chancery operator family (KU-RO/KI-RO/PO-TO-KU-RO/SA-RA2/
+        A-DU) has ZERO MM-stamped attestation; the 'early KU-RO'
+        (PH(?)31) is context-EMPTY (r548 honesty box).  Operator
+        persistence is UNTESTABLE on stamps alone.
+
+     SAMPLING NULLS (cluster-respecting, B=2000):
+     (A) LATE-internal null: draw LATE clusters to ~21 tokens,
+         share of sampled types recurring in the REST of LATE:
+         null mean=0.419 (sd 0.157);  EARLY observed=0.100
+         P(null <= obs) = 0.0250
+         -> asks: does the EARLY lexicon recur in LATE *less* than a
+            same-sized LATE sample recurs in its own period?
+     (B) EARLY-internal split-half: cross-half type overlap mean=0.000 (sd 0.000) over 16 clusters
+         -> the early lexicon barely recurs within ITSELF (hapax-
+            dominated, r444): low cross-stratum overlap is the
+            expected texture of names, not evidence of turnover.
+     (C) ADMIN-only sensitivity: EARLY 16 tokens/15 types; recur in LATE-admin: 0 (none)  [n]
+
+     >>> 3.1 verdict: PN-shaped early words essentially do NOT recur
+         (exact survivors: DI-NA-U + asterisked JA-SA = 2/20
+         types), and EARLY recurrence (0.10) falls BELOW the
+         late-internal null (0.42+/-0.16, p=0.025) -- a
+         nominal turnover signal consistent with 'names are people',
+         but inseparable from the site shift (EARLY words are PH/KN/
+         SY stock, the LATE bag is HT-dominated) and from the register
+         mix; at ~21 clean tokens it stays a LEAN, not a law.  The
+         word-families that DO cross the bridge are non-personal:
+         the SU-KI-RI- stem, DI-NA-U, the libation formula (3.5).
+
+------------------------------------------------------------------------------
+  3.2  SIGN SURVIVAL (syllabary / fractions / logogram heads)
+
+     (a) SYLLABARY: EARLY units=67 distinct=30  [n<100]
+                    LATE  units=2458 distinct=58
+         EARLY signs absent from LATE: NONE
+         -> no early syllabogram dies: the MM-stamped repertoire is a
+            subset of the LM-stamped repertoire.
+         rarefaction (draw 67 from LATE bag, B=2000):
+         expected distinct=30.7 (sd 2.6);  EARLY obs=30  z=-0.26
+         LATE-core signs missing from EARLY (hypergeometric P(0)
+         under draw-from-LATE; P<0.05 = absence beyond sampling):
+            KU    LATE K= 239  P(0 in EARLY)=0.0010  <- beyond sampling
+         NB r524: PH is DEPLETED in KA/KU beyond FDR as a site-
+         usage skew; any flagged sign here is read as the same
+         genre/onomastic skew (EARLY~PH), NOT as a younger sign.
+
+     (b) FRACTIONS (klasmatogram codepoints; r541 display letters):
+         EARLY components=12 (7 signs)   [n] ;  LATE components=376 (15 signs);  UNSTAMPED=92
+         sign         EARLY  LATE  corpus  fate / EARLY carriers
+         Y                3     0       4  EARLY-ONLY (corpus-wide: PH-only -- site & period inseparable)  [PH26]
+         B=¹⁄₃            2    31      41  PERSISTS  [KEWc2]
+         L                2     0      10  EARLY-only in dated subset (survives on UNSTAMPED records)  [PH10]
+         E=¹⁄₄            2    55      76  PERSISTS  [PH26,PH30]
+         D=¹⁄₅            1    33      42  PERSISTS  [KEWc2]
+         J=¹⁄₂            1   112     136  PERSISTS  [PHWc41]
+         K=¹⁄₁₆           1    30      34  PERSISTS  [SAMWa1]
+         FRAGILITY FLAG: B's two EARLY components are the doubled
+         glyph 𐝁𐝁 on KEWc2 aligned with transliteration '?' -- an
+         UNCERTAIN editor reading on the Kea MMIII roundel.  r548's
+         'B absent at PH beyond sampling' is untouched (no PH B
+         anywhere); and if the reading holds, KEWc2 carries a
+         DOUBLING compound -- the r548 PH doubling habit echoed off-
+         island in MMIII (one uncertain token: listed, not counted).
+         value-pinned rungs by stratum (exact-read canonical cps):
+            ¹⁄₂    sign J    EARLY= 1 LATE=112
+            ¹⁄₄    sign E    EARLY= 2 LATE= 55
+            ¹⁄₈    sign F    EARLY= 0 LATE= 14
+            ¹⁄₅    sign D    EARLY= 1 LATE= 33
+            ¹⁄₁₆   sign K    EARLY= 1 LATE= 30
+         the dead sign: Y K=4 corpus tokens, all PH,
+         3 MMII-stamped, 0 LATE; P(0 in LATE | blind alloc)=2.27e-03
+         -> 'beyond sampling', BUT Phaistos has no LM stratum at
+            all: a PH-local sign and an MM-only sign are the SAME
+            fact here; cannot separate sign-death from site-death.
+         note: 1/16 (K) is MMII-stamped OFF-ISLAND (SAMWa1) and 1/5
+         (D) is MMIII-stamped off-island (KEWc2): the rare tail of the
+         shared notation already travels in MM II-III.
+
+     (c) COMMODITY / LOGOGRAM HEADS by stratum (token census of
+         commodity-classified tokens; descriptive + exact tests):
+         EARLY heads (10 tokens): VIN=6, NI=2, HIDE=2
+         LATE  heads (502 tokens), top 12: OLE=105, NI=104, GRA=91, CYP=81, VIR=46, VIN=42, OLIV=21, AROM=7, CAP=3, TELA=2
+         EARLY heads with ZERO LATE tokens: ['HIDE']
+         HIDE: EARLY 2/10 vs LATE 0/502; Fisher two-sided p=0.0003
+         corpus HIDE by site: {'Malia': 13, 'Phaistos': 3} -- the head is a
+         PH+MA commodity (r549); MA is essentially unstamped, PH
+         has no LM stratum: the 'death' of HIDE in LATE is again
+         site-confounded; flagged, not certified as diachrony.
+         'double mina' weight tokens: EARLY=0  LATE=6
+
+     >>> 3.2 verdict: NOTHING IN THE WRITING SYSTEM DIES.  Every
+         EARLY-stamped syllabogram, every value-pinned fraction rung
+         (1/2, 1/4, 1/16 stamped MMII; 1/5 MMIII) and every commodity
+         head except HIDE recurs in the LM I-stamped bulk; the two
+         early-only items (sign Y, head HIDE) are exactly the site-
+         local accents of PH/MA and cannot be separated from site.
+
+------------------------------------------------------------------------------
+  3.3  FORMAT SURVIVAL (template / dividers / numeral practice)
+
+     (a) ENTRY TEMPLATE  PN < CLF < COM < NUM  (r478/r529 pair rule;
+         EARLY = ALL stamped admin records incl. non-PH -- extends
+         r548 Sec 4.9 beyond Phaistos):
+         EARLY entries verbatim:
+            PH10         CLF<COM<NUM
+            PH25         COM<NUM
+            PHWc41       COM<NUM
+            SAMWa1       PN<NUM
+         EARLY: entries=4  conc/disc=6/0  perm p=0.01933   [n] UNDERPOWERED bar=10 pairs
+         LATE (TAB series): tablets=168  entries=786  conc/disc=941/4  C=0.9958  perm p=0.00033
+         (the MMIIIB vessel KNZb<27> 'DI-NA-U VIN 17' = PN<COM<NUM on
+         an OBJECT-register piece: template-concordant, outside the
+         admin gate -- listed, not counted.)
+
+     (b) WORD-DIVIDER DENSITY (dot tokens / (dots+content)):
+         TAB    EARLY=0.043 (n tok 23) vs LATE=0.082 (n tok 3198)  cluster-perm p=0.1539
+         ADMIN  EARLY=0.019 (n tok 53) vs LATE=0.064 (n tok 4203)  cluster-perm p=0.1544
+         ALL    EARLY=0.097 (n tok 72) vs LATE=0.068 (n tok 4341)  cluster-perm p=0.3053
+         r458/r548 calibration: the divider institution exists in both
+         strata (PH6 MMII; vessels PHZb48/KNZb5/KEZb4/SYZa1 carry the
+         dot in MMIII deposits); the density gap is the one axis r458
+         flagged, and it only PARTLY survives the place test there.
+
+     (c) NUMERAL PRACTICE by stratum (R464-guarded; all stamped
+         records, split by register):
+                   ints  fracs frac-share  median   P90    max
+         EARLY        5      6      0.545    10.0    17   2000
+         LATE       990    325      0.247     4.0    43   3000
+         EARLY integers verbatim: [1, 2, 10, 17, 2000]
+         EARLY by register (ints, fracs): {'ADMIN': [4, 6], 'OBJECT': [1, 0]}
+         note MA9 '2000' (MMIII): a bare round tally is already the
+         largest EARLY integer; LATE max 3000 (HT).  PH11 (MMII) carries a 13-stroke
+         '|||||||||||||' token the numeral guard refuses -- a tally-
+         row curiosity on an MMII tablet, listed not parsed.
+         fraction share EARLY=0.545 vs LATE=0.247  record-perm p=0.0070   [n EARLY numerals=11]
+
+     >>> 3.3 verdict: the FORMS persist -- template-concordant entries,
+         the divider dot, integer+fraction notation and even the bare
+         round-number tally are all inside the MM-stamped stratum.
+         Template and divider DRIFT cells are UNDERPOWERED (EARLY
+         [n]-flagged).  The ONE format contrast that beats its null is
+         the numeral MIX (fraction share 0.55 vs 0.25, p=0.007,
+         11 EARLY numerals = exactly the r543 bar): early stamped
+         numeracy is fraction-leaning vs the LM ledger integer mass --
+         read as GENRE+SITE mix (dockets/roundels vs HT books; r548
+         found the same PH fraction lean on the conventional dating),
+         NOT certified as diachronic drift.
+
+------------------------------------------------------------------------------
+  3.4  INSTRUMENT CLASSES PER STRATUM (descriptive census -- counts
+       are excavation-dependent, NO sampling null, r543 discipline)
+
+     class         EARLY       LATE       POST    SUSPECT  UNSTAMPED
+     Wa                3        871                               12
+     Wb                5          3                                4
+     Wc               13        108          2                    27
+     Wd                           2                                 
+     We                           1                                1
+     Wg                1                                            
+     Ws                                                            1
+     Wy                1                                           1
+
+     the ROUNDEL TIMELINE (r549's question, corpus-wide; dated only):
+        MMII       Phaistos=8
+        MMIII      Kea=1
+        MMIIIB     Knossos=3, Malia=1
+        LMIB       Khania=83, Haghia Triada=23, Zakros=1, Gournia=1
+        LMIIIA     Khania=1
+        Geometric  Khania=1
+        (undated)  Khania=16, Knossos=5, Gournia=2, Malia=1, Petras=1, Pyrgos=1, Tylissos=1
+     -> the roundel is NOT an MMIII innovation: Phaistos has EIGHT
+        MMII-stamped roundels; KN/MA/KE MMIII(B) continue the class;
+        what is LM IB is the BENCH (KH 83 dated roundels, HT 23).
+        r549's 'KN roundels predate the KH bench' generalizes to:
+        the dated roundel series is CONTINUOUS MMII -> LM IB.
+
+     roundel CONTENT GRAMMAR across strata (r549 strict classes:
+     WORD = pure multi-sign syllabic; star-seqs are STAR):
+        word-bearing : EARLY 4/13 vs LATE 16/108  Fisher p=0.226
+        numeral-bear.: EARLY 2/13 vs LATE 3/108  Fisher p=0.089
+        -> NO powered period effect: the late pool mixes the KH WHAT-
+           discipline (1/83 words) with HT's word-habit (15/23), and
+           the early roundels sit in between.  Roundel content varies
+           BY SITE (r549's regimes), not by period.  The chronological
+           residue stands where r549 left it: every dated KN roundel
+           is MMIIIB and none follows the KH grammar.
+
+     >>> 3.4 verdict: all three instrument CLASSES (nodule Wa, sealing
+         Wb, roundel Wc) are already in the MMII-stamped stratum; the
+         LM IB novelty is SCALE (benches), a descriptive fact with no
+         null.  The roundel is a MM II-old class that KH industrial-
+         ized in LM IB on the surviving record.
+
+------------------------------------------------------------------------------
+  3.5  THE CULT REGISTER ACROSS STRATA (the one register dated on
+       BOTH sides of the bridge; formula tokens are structural)
+
+     libation-formula family tokens (SA-SA-RA core / -*301-WA-JA tail /
+     curated members) on DATED records, by phase:
+        MMIIIB   SYZa1        Syme           A-TA-I-*301-WA-JA
+        LMIA     IOZa6        Iouktas        JA-SA-SA-RA-ME
+        LMIA     IOZa6        Iouktas        TA-NA-I-*301-U-TI-NU
+        LMIA     KNZa10       Knossos        JA-SA-SA-RA-MA
+        LMIA     SYZa3        Syme           A-TA-I-*301-WA-JA
+        LMIA     SYZa3        Syme           SI-RU-TE
+        LMIA     SYZa4        Syme           A-TA-I-*301-WA-JA
+        LMIA     SYZa8        Syme           A-TA-I-*301-WA-JA
+        LMI      IOZa7        Iouktas        A-TA-I-*301-WA-JA
+        LMI      IOZa8        Iouktas        A-NA-TI-*301-WA-JA
+        LMI      IOZb10       Iouktas        A-SA-SA-RA-ME
+        LMI      SYZa2        Syme           A-TA-I-*301-WA-JA
+        LMIIIA   POZc1        Poros Herakleiou RI-QE-TI-A-SA-SA-RA-*325
+     -> the formula institution is dated MMIIIB (SYZa1) -> LMIA (SY/
+        IO/PR) -> LMI (SY/IO) -> LMIIIA deposit (POZc1), always on
+        the object register; with KNZb5's MMIIIB dotted vessel text,
+        the CULT register is the only one whose dated series crosses
+        the MM/LM line at more than one site.  Descriptive (the
+        formula's identification is prior art, r476/r490 line).
+
+==============================================================================
+SECTION 4 -- THE MMIII BRIDGE (all MMIII/MMIIIA/MMIIIB records)
+==============================================================================
+
+  16 records, verbatim:
+     KE1          Kea           MMIII   TAB   Tablet               GUTTED   'KA-SA // 𐝫 // 𐝫'
+     KEWc2        Kea           MMIII   Wc    Roundel              INTACT   '¹⁄₅ // ?'
+     KEZb4        Kea           MMIII   Zb    Clay vessel          INTACT   '𐄁 JA-SI-E'
+     KHZb98       Khania        MMIII   Zb    Clay vessel          INTACT   'NI'
+     MA9          Malia         MMIII   TAB   Tablet               GUTTED   '2000'
+     PHWa32       Phaistos      MMIII   Wa    Nodule               INTACT   'SU-KI-RI-TA'
+     PHZb48       Phaistos      MMIII   Zb    Clay vessel          GUTTED   'QA-*305 𐄁'
+     PHZb<47>     Phaistos      MMIII   Zb    Clay vessel          INTACT   '*328'
+     SYZa6        Syme          MMIIIA  Za    Stone vessel         INTACT   'DA-SE-RA-TE'
+     KNWc29       Knossos       MMIIIB  Wc    Roundel              INTACT   '*21M'
+     KNWc3        Knossos       MMIIIB  Wc    Roundel              GUTTED   'KA-I-KA'
+     KNWc30       Knossos       MMIIIB  Wc    Roundel              GUTTED   'JA-RA'
+     KNZb5        Knossos       MMIIIB  Zb    Clay vessel          INTACT   'A-TU-RI-SI-TI 𐄁'
+     KNZb<27>     Knossos       MMIIIB  Zb    Clay vessel          INTACT   'DI-NA-U 𐄁 VIN 17'
+     MAWc7        Malia         MMIIIB  Wc    Roundel              INTACT   'HIDE+[?]'
+     SYZa1        Syme          MMIIIB  Za    Stone vessel         HEAVY    'A-TA-I-*301-WA-JA 𐄁 I-DA-MI 𐄁 JA'
+
+  composition: sites={'Kea': 3, 'Khania': 1, 'Malia': 2, 'Phaistos': 3, 'Syme': 2, 'Knossos': 5}
+               series={'TAB': 2, 'Wc': 5, 'Zb': 6, 'Wa': 1, 'Za': 2}  register={'ADMIN': 8, 'OBJECT': 8}
+
+  WHAT THE BRIDGE CONTAINS (descriptive; every cell [n]-tiny):
+     * GEOGRAPHY: six sites incl. OFF-ISLAND Kea -- between the PH-
+       only MMII horizon and the LM IB bulk, the dated record already
+       shows island-wide+Aegean dispersal.
+     * INSTRUMENTS: 5 roundels (KN x3, MA, KE) + 1 nodule (PHWa32):
+       the sealing apparatus continues without a gap.
+     * LEDGER: essentially absent -- the two 'tablets' are MA9 (a
+       bare '2000' tally) and KE1 (a one-word scrap).  No MMIII book
+       survives; the MMIII stratum is instruments+vessels.
+     * CONTINUITY ITEMS: the divider dot (KNZb5, KEZb4, PHZb48), the
+       quantified commodity formula on a vessel (KNZb<27> DI-NA-U 𐄁
+       VIN 17, template-concordant), fraction D=1/5 (KEWc2), the
+       libation formula (SYZa1), name-payload roundels (KNWc3/30 --
+       exactly the PH MMII Wc texture, r549).
+     * NO operator, no KU-RO, no bench, no big ledger -- whether that
+       is absence-of-system or absence-of-survival is UNDECIDABLE:
+       the bridge holds 2 tablet clusters; binomial vs the HT
+       any-operator doc-rate 0.347 (operators are a TABLET behaviour)
+       gives P(0)=0.43 -- UNDERPOWERED.
+
+  >>> MMIII verdict: a REAL but THIN stratum; coherent in the weak
+      sense (same apparatus, wider geography, no chancery), and every
+      'transitional' metric is below the power bar.  The bridge shows
+      CONTINUITY of the instrument-and-vessel layer; it cannot show
+      when the LM IB ledger superstructure (operators, benches) arose.
+
+==============================================================================
+SECTION 5 -- THE LAMES AS A DOCUMENT-FORM STRATUM?
+==============================================================================
+
+  corpus Lames census: 18 records: KN22a(Kn), KN22b(Kn), KN22c(Kn), PH12a(Ph), PH12b(Ph), PH12c(Ph), PH13a(Ph), PH13b(Ph), PH13c(Ph), PH14a(Ph), PH14b(Ph), PH15a(Ph), PH15b(Ph), PH16a(Ph), PH16b(Ph), PH17a(Ph), PH17b(Ph), PYR2(Py)
+  -> three sites: PH x14, KN x3 (KN22a-c), PYR x1 (PYR2).  All 18
+     UNSTAMPED (the form itself is undated by the field).
+     PYR2 payload: '*304 ¹⁄₂'
+
+  PH Lames records=14 (clusters=6); PH tablet-series rest=31 (clusters=21)
+
+  format profile (damaged lines included, r543-comparable):
+     pop          lines  q-rate  ints  fracs frac-share  tok/l  dots  words  HIDE
+     PH-Lames        17    0.35     2      5       0.71   1.47     0      7     2   [n]
+     PH-tablets      80    0.61    39     16       0.29   1.81     7     37     1
+     q-rate cluster-perm: Lames=0.35 vs tablets=0.61  p=0.1904
+     tok/line line-perm: diff=-0.34  p=0.1409
+     fraction-share cluster-perm: Lames=0.71 vs tablets=0.29  p=0.1869
+     strict-head HIDE tokens on Lames: 2/3 on 17/97 lines; hypergeom P(>=obs)=0.078
+     (the 4th HIDE-BEARING token, PH12a 'VIR+[?]-*339-HIDE+[?]', heads
+      as VIR under the first-head rule; r549's HIDE-bearing census =
+      3 Lames + 1 Label -- the Lames lean is 3/4 on that count.)
+     doubling-compound tokens: 4/7 on Lames
+     damage: Lames mean S=0.84 vs tablets 0.67  perm p=0.1614
+
+  KN22a-c (the only non-PH/PYR Lames) for contrast: PN + LARGE-integer
+  roster rows (SU-JU-TA 20; PO-DI-PA3 110) -- not the PH texture.
+
+  >>> LAMES verdict: at Phaistos the Lames lean fraction-heavy
+      (frac-share 0.71 vs 0.29 on the page tablets), carry the
+      HIDE concentration (2/3 strict-head, 3/4 HIDE-bearing) and 4/7
+      of PH's doubling compounds, BUT (i) NO contrast passes its null
+      at 6 clusters (fraction lean p=0.19; q-rate p=0.19; HIDE
+      P=0.08) -- all UNDERPOWERED; (ii) Lames are the most damaged
+      class (mean S 0.84 vs 0.67; 10/14 GUTTED), so single-
+      line 'format' partly = breakage; (iii) all Lames are unstamped.
+      A coherent document-form LEAN (small-commodity / fraction
+      dockets vs page ledgers), NOT a certified stratum.  KN's Lames
+      carry a different (roster) content: the form does not bind the
+      content corpus-wide.
+
+==============================================================================
+SECTION 6 -- HONEST SYNTHESIS: WHAT THE STAMPS CAN AND CANNOT SAY
+==============================================================================
+
+  THE CENSUS HEADLINE:
+   * 1390/1721 records (80.8%) carry a phase stamp, but the value
+     is HT's blanket 'LMIB' for 1110 of them; outside HT the dated
+     share is 280/611 (45.8%).  The usable early evidence is 43
+     MM-stamped records (27 MMII, 16 MMIII*), i.e. 2.5% of the corpus,
+     vs 1341 LM I-stamped; 331 unstamped; 5 post-LM I; 1 suspect.
+   * the dated strata are GENRE-SKEWED: MMII ~ PH admin+instruments;
+     MMIII ~ instruments+vessels (6 sites incl. Kea); LMIA/LMI ~ cult
+     objects (28/30); LMIB ~ the admin bulk.  Period, site and
+     register are pairwise confounded in the dated subset.
+
+  PERSISTENCE VERDICTS (EARLY=MM-stamped vs LATE=LM I-stamped):
+   * SIGNS PERSIST WHOLESALE: no early syllabogram, no value-pinned
+     fraction rung, and no commodity head except HIDE fails to recur
+     in LATE; the only early-only items (fraction sign Y; head HIDE)
+     are PH/MA site-locals -- site-death and sign-death inseparable.
+   * WORDS BEHAVE AS NAMES SHOULD: PN-shaped early types essentially
+     do not recur (early recurrence 0.10 vs late-internal null 0.42,
+     p=0.025 -- nominal, site-confounded); what crosses the bridge is
+     non-personal: DI-NA-U (MMIIIB vessel -> HT LM IB ledgers, the one
+     solid survivor), the SU-KI-RI- stem, and the libation formula
+     A-TA-I-*301-WA-JA from MMIIIB on.
+   * FORMATS PERSIST AS POSITIVE ATTESTATION: template-concordant
+     entries, the divider dot, integer+fraction notation, the round-
+     number tally -- all inside MM-stamped records; template/divider
+     drift cells are unpowered; the one significant contrast (numeral
+     mix, p=0.007) reads as genre+site, not time.  Operator persist-
+     ence is UNTESTABLE on stamps (zero MM-stamped operator tokens;
+     PH(?)31 is context-empty).
+   * INSTRUMENT CLASSES are MM II-old (Wa/Wb/Wc all stamped at PH);
+     the LM IB novelty is bench SCALE; roundel content grammar varies
+     by SITE not period.
+
+  THE MMIII BRIDGE: real, thin (16 records, 6 sites incl. off-island
+  Kea), instrument-and-vessel shaped, ledger-free; it carries the
+  divider, fraction D, a template-concordant quantified vessel text,
+  name-payload roundels and the libation formula across the MM/LM
+  line -- continuity of apparatus, silence on the chancery.
+
+  WHAT CANNOT BE SAID (hard limits):
+   * HT = LM IB by blanket: any HT-specific institution (the chancery
+     operator system) cannot be dated against HT itself; 'LM IB
+     elaboration' (r548) remains conditional on the PH comparison.
+   * EARLY ~ Phaistos: every EARLY-vs-LATE contrast is also PH-vs-
+     (HT/KH/ZA).  With one early archive there is NO degree of
+     freedom to separate time from place; r458's 'flat' verdict and
+     r548's 'partition-ancient' verdict both survive this round, but
+     neither gains power from the stamps.
+   * the unstamped majority outside HT (54%) and deposit-vs-writing
+     (Geometric/LMIIIA stamps on Linear A) cap every claim: strata
+     are deposit samples, late stamps are upper bounds only.
+
+  BOTTOM LINE: the data-internal chronology, read for the first time
+  corpus-wide, shows ONE writing-and-accounting apparatus present from
+  the MMII deposits onward -- syllabary, fraction system incl. the
+  rare tail, commodity logography, entry template, divider, sealing
+  classes, even off-island use -- with ZERO powered counterexample to
+  continuity, and a personnel layer (names) that turns over exactly
+  as a personnel layer should.  Diachronic CHANGE claims (operator
+  rise, bench industrialization, divider densification) remain
+  conditional/underpowered because the early stratum is one site and
+  43 records.  PARTITION-ANCIENT stands; nothing here can promote it
+  to a powered law.
+
+==============================================================================
+SELF-AUDIT
+==============================================================================
+  (a) Schema enumerated BEFORE use; context shown to be the only
+      dating field; findspot/imageRightsURL ruled out explicitly.
+  (b) Strata registered before tests (Sec. 2); MMIA parked as
+      SUSPECT with sensitivity note; POST excluded and listed.
+  (c) Gates: generic ID-series parse (ZA gate B emerges from it);
+      register gating stated per test; support diagnosed never gating;
+      unparsed ids listed.  R464 guard + declared bare-approx
+      refinement (PHWc46 '≈' no longer counts as a numeral; r548's
+      PH fraction counts shift by that one token where relevant).
+  (d) Damage: r547 protocol; bands printed in every roster; the Lames
+      damage confound quantified and folded into the verdict.
+  (e) Nulls: cluster-respecting draws/permutations B=2000 (template
+      3000); exact hypergeometric/Fisher where cells are tiny; the
+      lexicon test carries BOTH a late-internal null and an early-
+      internal split-half control.  Instrument counts carry NO null.
+      Token-level audits behind the headline cells: JA-SA's late
+      witness re-read as a formula fragment; KEWc2's B-components
+      flagged as an uncertainty-marked reading.
+  (f) Small-N: [n] flags on every EARLY cell; UNDERPOWERED verdicts
+      kept first-class (lexical turnover, MMIII transition, Lames,
+      roundel grammar, operator persistence = UNTESTABLE).
+  (g) Site/period/register confounds stated at every load-bearing
+      step; no claim promoted past them.
+  (h) FIREWALL intact: structural tokens only; no phonetic readings;
+      no affiliation.
+
+==============================================================================
+END OF R554
+==============================================================================
