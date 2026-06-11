@@ -1,0 +1,667 @@
+==============================================================================
+R562 -- LINEAR A ABROAD: THE OFF-ISLAND CORPUS UNDER THE PARTITION
+        FRAMEWORK (census + layer scoring + regime null + Thera
+        re-read + period structure)
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed=562; draws/permutations B=2000 (template null 3000).
+R464 numeral guard (+ r554 bare-approx refinement); generic ID-series
+gate (r543; ZA gate B implicit) + DECLARED r562 extension: THEfr.N /
+THEtab.N ids -> tablet-series 'TAB*'; r547 damage protocol; faces
+merged to clusters for resampling; split-half calibration MANDATORY
+for overlap claims (the R403/R416 audit lesson).
+
+FIREWALL (read first): everything below is a SCRIPT-TRADITION /
+administrative-practice claim.  That Linear A appears off-Crete is a
+fact about where the writing system was used -- it is NOT a language,
+population, ethnicity or affiliation claim about the people who wrote
+it, and no phonetic reading is made.  The pre-audit overseas round's
+Wanderwort comparisons (KA-A-SI-TE, A-TA-NA-JE, DA-MA-TE) are outside
+this firewall and are NOT renewed.  Fabric/provenance labels (local
+clay vs Cretan fabric) are EXTERNAL literature context, not data-
+internal facts; they gate nothing.
+
+NEW vs prior rounds: overseas_inscriptions (early-era) is PRE-AUDIT
+and is used as historical inventory only; r541/r554/r557/r502 each
+touched single off-island items.  R562 is the first registered census
+of the off-island corpus on the data's own site field and the first
+post-audit scoring of that corpus against the pan-Cretan/site-local
+partition checklist (r548's method).
+
+==============================================================================
+SECTION 0 -- THE SITE FIELD, ENUMERATED (gate definition)
+==============================================================================
+
+  distinct site values: 53 (incl. empty)
+  full vocabulary (count | class):
+     Haghia Triada         1110   CRETE
+     Khania                 226   CRETE
+     Phaistos                66   CRETE
+     Knossos                 59   CRETE
+     Zakros                  53   CRETE
+     Palaikastro             25   CRETE
+     Malia                   22   CRETE
+     Thera                   18   OFF-ISLAND/AEGEAN-LOCAL
+     Iouktas                 16   CRETE
+     Arkhalkhori             15   CRETE
+     Petras                  12   CRETE
+     Syme                    12   CRETE
+     Kea                      8   OFF-ISLAND/AEGEAN-LOCAL
+     Tylissos                 6   CRETE
+     Gournia                  5   CRETE
+     Miletos                  4   OFF-ISLAND/AEGEAN-LOCAL
+     Pyrgos                   4   CRETE
+     Crete                    4   CRETE (generic, unprovenanced)
+     Milos                    3   OFF-ISLAND/AEGEAN-LOCAL
+     Mokhilos                 3   CRETE
+     Mycenae                  3   OFF-ISLAND/MAINLAND-FIND
+     Psykhro                  3   CRETE
+     Vrysinas                 3   CRETE
+     (none)                   3   PARKED (empty site)
+     Apodoulou                3   CRETE
+     Kophinas                 2   CRETE
+     Kythera                  2   OFF-ISLAND/CULT-OUTPOST
+     Larani                   2   CRETE
+     Poros Herakleiou         2   CRETE
+     Samothrace               2   OFF-ISLAND/AEGEAN-LOCAL
+     Troy                     2   OFF-ISLAND/CONTESTED-ID
+     Zominthos                2   CRETE
+     Kardamoutsa              1   CRETE
+     Kamilari                 1   CRETE
+     Kannia                   1   CRETE
+     Margiana                 1   OFF-ISLAND/CONTESTED-ID
+     Nerokurou                1   CRETE
+     Papourou                 1   CRETE
+     Platanos                 1   CRETE
+     Prassa                   1   CRETE
+     Selakanos                1   CRETE
+     Sitia                    1   CRETE
+     Skhinia                  1   CRETE
+     Skoteino Cave            1   CRETE
+     Tel Haror                1   OFF-ISLAND/EXPORT
+     Tiryns                   1   OFF-ISLAND/MAINLAND-FIND
+     Troullos                 1   CRETE
+     Traostalos               1   CRETE
+     Trypiti                  1   CRETE
+     Armenoi                  1   CRETE
+     Fourni                   1   CRETE
+     Haghios Stehanos         1   OFF-ISLAND/MAINLAND-FIND
+     Kalo Chorafi             1   CRETE
+
+  OFF-ISLAND records: 46  |  CRETE records: 1672 (incl. 4 generic 'Crete')  |  PARKED empty-site: 3 ['ANZb1', 'DRAZg1', 'INZb1']
+  parked records are excluded from BOTH pools (unlocatable).
+
+  REGISTERED POOLS (off-island analysis sets):
+     ALL-OFF        n=46  sites: Haghios Stehanos, Kea, Kythera, Margiana, Miletos, Milos, Mycenae, Samothrace, Tel Haror, Thera, Tiryns, Troy
+     AEGEAN-OFF     n=42  sites: Haghios Stehanos, Kea, Kythera, Miletos, Milos, Mycenae, Samothrace, Thera, Tiryns
+     LOCAL-WRITING  n=35  sites: Kea, Miletos, Milos, Samothrace, Thera
+     headline pool = AEGEAN-OFF (drops the two CONTESTED-ID sites and
+     the Tel Haror EXPORT, whose writing event is Cretan per external
+     petrography); ALL-OFF and LOCAL-WRITING are sensitivity pools.
+
+==============================================================================
+SECTION 1 -- THE OFF-ISLAND CENSUS (every record, full text)
+==============================================================================
+
+  columns: id / series / support / period stamp (r554 field) / r547
+  damage band (EMPTY* = no legible slot at all) / full text.
+
+  ### Thera  [Cyclades; class AEGEAN-LOCAL; prefix THE]  n=18
+     THEZb1       Zb    Clay vessel              ctx=-       GUTTED    'SI-NI'
+     THEZb13      Zb    Clay vessel              ctx=-       LIGHT     'QI-VIN+TE 120 KA-A-SI-TE 120'
+     THEZb15      Zb    Clay vessel              ctx=-       INTACT    'RE-SA 2'
+     THEZb2       Zb    Clay vessel              ctx=LMIA    INTACT    'A-RE-SA-NA'
+     THEZb3       Zb    Clay vessel              ctx=LMIA    GUTTED    'A-NE'
+     THEZb4       Zb    Clay vessel              ctx=LMIA    GUTTED    'A-RE'
+     THEZb5       Zb    Clay vessel              ctx=-       INTACT    'JE'
+     THEZb6       Zb    Clay vessel              ctx=-       INTACT    'A-TA-NA-JE'
+     THEZb7       Zb    Clay vessel              ctx=-       INTACT    'A-JE'
+     THEZg15      Zg    Loom weight              ctx=-       INTACT    '*164-RI-DA'
+     THEZg16      Zg    Triton                   ctx=-       INTACT    'QE I-KI-RU-QE'
+     THEZg5       Zg    Stone object             ctx=-       INTACT    'MA 40 PU 5 // *171 7 ZO 9 TA 4'
+     THEfr.1      TAB*  Tablet                   ctx=-       GUTTED    'KI'
+     THEfr.2      TAB*  Tablet                   ctx=-       GUTTED    'OLE'
+     THEfr.3      TAB*  Tablet                   ctx=-       GUTTED    'OLE'
+     THEtab.4     TAB*  Tablet                   ctx=-       GUTTED    'CAP 7 // CAP 46'
+     THEtab.5     TAB*  Tablet                   ctx=-       GUTTED    '𐄁 TE-ME-DA-I'
+     THEtab.6     TAB*  Tablet                   ctx=-       GUTTED    '10 // *801 200'
+
+  ### Kea  [Cyclades; class AEGEAN-LOCAL; prefix KE]  n=8
+     KE1          TAB   Tablet                   ctx=MMIII   GUTTED    'KA-SA // 𐝫 // 𐝫'
+     KE6          TAB   Tablet                   ctx=-       EMPTY*    ''
+     KEWc2        Wc    Roundel                  ctx=MMIII   INTACT    '¹⁄₅ // ?'
+     KEZb3        Zb    Clay vessel              ctx=LMIB    INTACT    'KI'
+     KEZb4        Zb    Clay vessel              ctx=MMIII   INTACT    '𐄁 JA-SI-E'
+     KEZb5        Zb    Clay vessel              ctx=LMIB    INTACT    'VIN+RA'
+     KEZb6        Zb    Clay vessel              ctx=-       GUTTED    'PU₂'
+     KEZb7        Zb    Clay vessel              ctx=-       GUTTED    'PI'
+
+  ### Miletos  [W Anatolia; class AEGEAN-LOCAL; prefix MIL]  n=4
+     MILZb1       Zb    Clay vessel              ctx=-       GUTTED    'PA₃-SI-*47'
+     MILZb2       Zb    Clay vessel              ctx=-       INTACT    'PA₃-PU₂'
+     MILZb3       Zb    Clay vessel              ctx=-       INTACT    'SI-TE'
+     MILZb4       Zb    Clay vessel              ctx=-       INTACT    'RE-*86'
+
+  ### Milos  [Cyclades; class AEGEAN-LOCAL; prefix MI]  n=3
+     MI2          TAB   Tablet                   ctx=LBI     HEAVY     'PU // — // DU-KA // 𐄁 // // // *401+RO — KA 𐝫'
+     MIZb1        Zb    Clay vessel              ctx=-       INTACT    'KI-RU'
+     MIZb3        Zb    Clay vessel              ctx=-       INTACT    'RE-TI'
+
+  ### Mycenae  [Argolid mainland; class MAINLAND-FIND; prefix MY]  n=3
+     MYZf1        Zf    Metal object             ctx=-       INTACT    'SI+SE'
+     MYZf2        Zf    Metal object             ctx=-       INTACT    '𐁁'
+     MYZg1        Zg    Stone object             ctx=-       INTACT    'SU'
+
+  ### Samothrace  [N Aegean; class AEGEAN-LOCAL; prefix SAM]  n=2
+     SAMWa1       Wa    Nodule                   ctx=MMII    INTACT    'JA-SA SA-RA TE 10 ¹⁄₁₆'
+     SAMWe4       We    Tablet                   ctx=-       INTACT    '*800'
+
+  ### Kythera  [Laconian Sea; class CULT-OUTPOST; prefix KY]  n=2
+     KYZa2        Za    Stone vessel             ctx=-       INTACT    'DA-MA-TE'
+     KYZg1        Zg    Stone object             ctx=LMIA    INTACT    'GRA+E'
+
+  ### Troy  [NW Anatolia; class CONTESTED-ID; prefix TRO]  n=2
+     TROZg1       Zg    Stone object             ctx=-       INTACT    'PI-MI-TA-TI-RA₂'
+     TROZg2       Zg    Stone object             ctx=-       INTACT    'DU-MI-TA-TI-RA₂'
+
+  ### Tiryns  [Argolid mainland; class MAINLAND-FIND; prefix TI]  n=1
+     TIZb1        Zb    Clay vessel              ctx=-       GUTTED    '*301-SI'
+
+  ### Haghios Stehanos  [Laconia mainland; class MAINLAND-FIND; prefix HS]  n=1
+     HSZg1        Zg    Stone object             ctx=-       INTACT    'A-MA'
+
+  ### Tel Haror  [Levant; class EXPORT; prefix TEL]  n=1
+     TELZb1       Zb    Clay vessel              ctx=-       INTACT    'MU ≈ WA-TE ≈ NI'
+
+  ### Margiana  [Central Asia; class CONTESTED-ID; prefix MARG]  n=1
+     MARGWa1-26   Wa    Nodule                   ctx=-       INTACT    'KA'
+
+  1.1  CENSUS TOTALS
+     records: 46 = 2.7% of the corpus (Crete: 1672)
+     support: Clay vessel=22, Tablet=10, Stone object=6, Nodule=2, Metal object=2, Roundel=1, Stone vessel=1, Loom weight=1, Triton=1
+     series : Zb=22, Zg=8, TAB*=6, TAB=3, Wa=2, Zf=2, Wc=1, Za=1, We=1
+     register (id gate): OBJECT=33, ADMIN=13
+     period stamps: UNSTAMPED=35, LATE=7, EARLY=4
+     damage bands : INTACT=29, GUTTED=14, EMPTY*=1, HEAVY=1, LIGHT=1
+     dated share off-island: 11/46 = 23.9%  (Crete outside HT: 45.8%, r554)
+
+  1.2  WHAT KIND OF CORPUS IS THIS?  (descriptive)
+     It is a LABEL-AND-INSTRUMENT corpus: clay-vessel labels (22), tablets/fragments (10), sealing instruments (nodule 2 + roundel 1), small stone/metal objects (6+2),
+     one stone vessel (KYZa2), one loom weight, one triton.  No page
+     ledger, no archive bench, no multi-entry book anywhere abroad.
+
+==============================================================================
+SECTION 2 -- THE PARTITION CHECKLIST ABROAD (r548 layer method)
+==============================================================================
+
+  2.1  L1 -- SYLLABARY CONFORMITY (r524 mirror)
+       unit harvest: tokens split on '-' after normalization;
+       '+'-ligature tokens excluded whole; numerals (R464), star ids,
+       logogram names excluded; damage cp stripped from units.
+     calibration: corpus harvest = 4764 units, 59 distinct (r524: 4778 units / 59 distinct;
+     deltas come from the unit-level mirror -- ligature exclusion and
+     mixed star-word units -- and are stated, not hidden).
+     AEGEAN-OFF: 74 units, 30 distinct  [n]
+     ALL-OFF   : 89 units, 34 distinct  [n]
+        Thera              units= 39 distinct= 21  
+        Kea                units=  8 distinct=  8  [n]
+        Miletos            units=  7 distinct=  5  [n]
+        Milos              units=  8 distinct=  7  [n]
+        Mycenae            units=  1 distinct=  1  [n]
+        Samothrace         units=  5 distinct=  4  [n]
+        Kythera            units=  3 distinct=  3  [n]
+        Troy               units= 10 distinct=  6  [n]
+        Tiryns             units=  1 distinct=  1  [n]
+        Haghios Stehanos   units=  2 distinct=  2  [n]
+        Tel Haror          units=  4 distinct=  4  [n]
+        Margiana           units=  1 distinct=  1  [n]
+
+     OFF-ISLAND-ONLY signs (zero Crete tokens): 0
+        NONE -- every syllabogram used abroad is attested on
+        Crete: the off-island syllabary is a SUBSET of the pan-
+        Cretan inventory (r524's 0/59 extends off-island).
+     corpus core (90% coverage) = 36 signs; absent from
+     AEGEAN-OFF: 12; hypergeometric P(0 | draw 74):
+        KU    corpus K= 305  P(0)=0.0072 <- absence beyond sampling
+        RO    corpus K= 186  P(0)=0.0513
+        DI    corpus K= 109  P(0)=0.1780
+        PA    corpus K= 100  P(0)=0.2055
+        MI    corpus K=  96  P(0)=0.2191
+        TU    corpus K=  73  P(0)=0.3161
+        U     corpus K=  68  P(0)=0.3423
+        SE    corpus K=  67  P(0)=0.3477
+        NU    corpus K=  60  P(0)=0.3886
+        RA2   corpus K=  52  P(0)=0.4411
+        WA    corpus K=  48  P(0)=0.4699
+        ZE    corpus K=  47  P(0)=0.4774
+     NB r524/r554 discipline: a beyond-sampling absence on a SHARED
+     inventory reads as usage-frequency/genre skew (the off-island
+     corpus is labels+names, not HT ledger vocabulary), NOT as a
+     missing letter.  KU is the HT-enriched ledger sign (r524) and
+     was likewise absent-beyond-sampling in the EARLY stratum (r554).
+     rarefaction (draw 74 from corpus bag, B=2000): expected distinct=34.0(sd 2.5)  obs=30  z=-1.57
+        Thera  n= 39: expected 24.4(sd 2.3)  obs=21  z=-1.50
+        Kea    n=  8: expected 7.2(sd 0.8)  obs=8  z=+0.97
+     >>> L1 verdict: CONFORMS.  Zero off-island-only syllabograms;
+         repertoire sizes inside the sampling band; the absences that
+         beat sampling are the familiar genre-skew signs.  The pan-
+         Cretan syllabary is, on this evidence, pan-AEGEAN.  [n]
+
+  2.2  L2 -- ENTRY TEMPLATE  PN < CLF < COM < NUM (r478/r529 rule)
+       expectation stated up front: the off-island corpus is labels
+       and instruments -- quantity-bearing LINES are nearly absent.
+     2.2a  every numeral-bearing line abroad (damage-included census):
+        KEWc2        Kea         Wc    INTACT   | ¹⁄₅
+        SAMWa1       Samothrace  Wa    INTACT   | JA-SA SA-RA TE 10 ¹⁄₁₆
+        THEZb13      Thera       Zb    LIGHT    | QI-VIN+TE 120 KA-A-SI-TE 120
+        THEZb15      Thera       Zb    INTACT   | RE-SA 2
+        THEZg5       Thera       Zg    INTACT   | MA 40 PU 5
+        THEZg5       Thera       Zg    INTACT   | *171 7 ZO 9 TA 4
+        THEtab.4     Thera       TAB*  GUTTED   | CAP 7
+        THEtab.4     Thera       TAB*  GUTTED   | CAP 46
+        THEtab.6     Thera       TAB*  GUTTED   | 10
+        THEtab.6     Thera       TAB*  GUTTED   | *801 200
+        TOTAL quantity-bearing lines abroad: 10 (on 7 records)  [n]
+     2.2b  scorable entries (undamaged-tw lines, >=2 distinct slot
+           classes; r554 machinery verbatim), ADMIN gate then ALL:
+        ADMIN:
+           SAMWa1       PN<NUM               | JA-SA SA-RA TE 10 ¹⁄16
+           THEtab.4     COM<NUM              | CAP 7
+           THEtab.4     COM<NUM              | CAP 46
+           THEtab.6     CLF<NUM              | *801 200
+           conc/disc=4/0  perm p=0.0650  UNDERPOWERED (<10 pairs)
+        ALL-OFF:
+           SAMWa1       PN<NUM               | JA-SA SA-RA TE 10 ¹⁄16
+           TELZb1       PN<COM               | MU ≈ WA-TE ≈ NI
+           THEZb13      COM<NUM<PN<NUM       | QI-VIN+TE 120 KA-A-SI-TE 120
+           THEZb15      PN<NUM               | RE-SA 2
+           THEZg5       CLF<NUM              | *171 7 ZO 9 TA 4
+           THEtab.4     COM<NUM              | CAP 7
+           THEtab.4     COM<NUM              | CAP 46
+           THEtab.6     CLF<NUM              | *801 200
+           conc/disc=10/2  perm p=0.0320  
+     2.2c  the discordances are CYCLE artifacts: 'QI-VIN+TE 120 //
+           KA-A-SI-TE 120' (THEZb13) and 'CAP 7 CAP 46' (THEtab.4)
+           are TWO label+quantity entries on one physical line; read
+           per cycle (split at each NUM -> non-NUM boundary) every
+           off-island cycle is template-concordant:
+           per-cycle conc/disc = 9/0   [n]
+     >>> L2 verdict: CONFORMS-AT-TRACE.  The handful of quantity
+         lines abroad (incl. the MMII Samothrace nodule PN<NUM and
+         the Thera vessel/tablet label+NUM cycles) follow the shared
+         entry grammar; zero counter-template lines.  UNDERPOWERED
+         by construction -- no ledger exists off-island to test.
+
+  2.3  L3 -- METROLOGY (fraction signs; r541/r521 mirror)
+     calibration: corpus fraction glyph tokens=414 components=481 (r541: 414/481; r541 excluded 4 mixed tokens
+     this whole-token harvest never sees -- match expected).
+     off-island fraction tokens, verbatim:
+        KEWc2      Kea          ctx=MMIII   Wc   sign(s)=D      [ed.1/5]  tw='¹⁄₅'
+        KEWc2      Kea          ctx=MMIII   Wc   sign(s)=B+B    [ed.1/3, ed.1/3]  tw='?'
+        SAMWa1     Samothrace   ctx=MMII    Wa   sign(s)=K      [ed.1/16]  tw='¹⁄₁₆'
+     reading (against r541's matrix and r521's system):
+     * KEWc2 (Kea, MMIII roundel)   : D = ed.1/5  -- a corpus-standard
+       sign attested at 6 sites on Crete (HT/KH/ZA/TY/ARKH...); the
+       editor value places it in the FIFTHS family (1/5 = 4/20) next
+       to the /20 refinement L2=3/20 (r521); plus the doubled B+B
+       token aligned with tw='?' -- an UNCERTAIN editor reading; if
+       real it echoes the PH doubling habit off-island (r554 flag).
+     * SAMWa1 (Samothrace, MMII nodule): K = ed.1/16 -- corpus-
+       standard, 5 Cretan sites; the editor value extends the binary
+       halving spine {1/2,1/4,1/8} one rung down (1/16 = 1/2^4).
+     => BOTH off-island rungs are WITHIN-SYSTEM signs of the shared
+        notation, not off-island inventions: zero off-island-only
+        fraction signs.  Caveat (r468/r507/r521): only J=1/2 is
+        corpus-PINNED; D and K values are editor readings.
+     * spine CO-USE abroad: NONE (each doc carries one fraction
+       token) -- tier T2 'signs present, system unattested' for KEA
+       and SAM in r541 4.3, both [UNDERPOWERED]: 1 fraction doc each.
+     >>> L3 verdict: CONFORMS-AT-TRACE.  The shared klasmatogram
+         inventory travels (both tokens corpus-standard, one MMII-
+         stamped, one MMIII-stamped); system-level co-use is
+         untestable at N=2 fraction docs.  UNDERPOWERED.
+
+  2.4  L4 -- WORD-DIVIDER CONVENTION
+     divider-bearing off-island records, verbatim:
+        KEZb4        Kea        ctx=MMIII   dots=1  '𐄁 JA-SI-E'
+        MI2          Milos      ctx=LBI     dots=1  'PU // — // DU-KA // 𐄁 // // // *401+RO — KA 𐝫'
+        THEtab.5     Thera      ctx=-       dots=1  '𐄁 TE-ME-DA-I'
+     off-island density: 3/80 = 0.037 vs Crete 465/5767 = 0.081
+     >>> L4 verdict: PRESENT.  The dot institution travels (Kea MMIII
+         vessel KEZb4 leads with the dot exactly like the Cretan
+         MMIII vessels KNZb5/PHZb48, r554; Thera tablet THEtab.5 and
+         the Milos tablet MI2 use it word-internally).  Density
+         comparisons are uninformative at 3 tokens.  [n]
+
+  2.5  L5 -- SHARED WORDS AND ORTHOGRAPHIC CONFORMITY (r538 rules)
+       grain-1 (R403-comparable): ALL syllabic token types (single
+       signs included, damage-blind -- declared); grain-2: r538-
+       guarded clean multi-sign types.  Exact identity first;
+       d<=1 variants listed NEVER counted (lexical contamination).
+     grain-1: AEGEAN-OFF types=33  shared with Crete=18 (54.5%)
+        shared MULTI-sign forms (6):
+           A-MA           Crete: Malia, Zakros
+           A-NE           Crete: Palaikastro
+           JA-SA          Crete: Iouktas, Malia, Phaistos
+           RE-TI          Crete: Malia
+           SA-RA          Crete: Haghia Triada
+           SI-TE          Crete: Zakros
+        shared single signs (12): JE, KA, KI, MA, PI, PU, PU2, QE, SU, TA, TE, ZO
+     grain-2 (clean multi-sign): AEGEAN-OFF types=16  shared=3: ['A-MA', 'JA-SA', 'SI-TE']
+     orthographic read: every shared form is shared in the EXACT
+     same sign sequence (identity is the match criterion); no
+     off-island alternation family contradicts an r538 rule.  The
+     known exact cult/admin bridges sit here: A-MA (Haghios
+     Stehanos = MA1b Malia admin slot, r557) and SI-TE (Miletos =
+     ZA26a Zakros, r557) -- both off-island finds.
+     d<=1 variant RESEMBLANCES (listed, never counted; FINAL-position
+     cases inflection-ambiguous per r510/r538):
+           A-JE             ~ A-JE-SA
+           A-RE             ~ A-TA-RE, A-DU-RE
+           A-TA-NA-JE       ~ A-TA-NA-TE, A-TA-NA
+           DA-MA-TE         ~ DA-JU-TE, I-DA-MA-TE
+           JA-SI-E          ~ JA-SI
+           KA-SA            ~ KA-SA-RU
+           KI-RU            ~ KE-KI-RU, KI-MA-RU
+
+     2.5b  SPLIT-HALF-CALIBRATED OVERLAP (mandatory post-R403):
+           statistic = share of a pool's grain-1 types attested in
+           the REST of Crete; null = support-matched same-size draws
+           of Cretan clusters (B=2000).
+        AEGEAN-OFF pooled: clusters=42 profile={'other': 11, 'tablet': 10, 'clay': 21}
+           obs attested-in-Crete share = 0.545 (types=33)
+           null mean=0.467 sd=0.070 95% band [0.333, 0.604]  obs percentile=86.8%
+           Jaccard vs Crete: obs=0.0221; null median=0.0287 band [0.0175, 0.0462] pct=14.5%
+           -> INSIDE the within-Crete band -- indistinguishable from a same-shaped Cretan sample
+     >>> L5 verdict: the off-island lexicon is hapax-dominated and
+         local exactly as Cretan sites are (r520 site-faithfulness);
+         its overlap with Crete sits where same-sized within-Crete
+         draws sit (calibrated above).  The words that DO recur are
+         spelled identically.  No lexical wall, no lexical pipeline:
+         the R403 lesson, applied prospectively.
+
+  2.6  L6 -- THE LIBATION PERICOPE ABROAD (r462/r502 mirror)
+     corpus Z-series formula-token records: 28 (r462 primary corpus = 34; family-match approximation)
+     off-island formula-token records: 0 
+     blind-allocation null: P(0 formula records in 46 draws of 1721) = 0.465 -> absence is SAMPLING-
+     COMPATIBLE; support-matched: the formula lives on stone vessels
+     (24/28); off-island has 1 stone-vessel record(s) (KYZa2);
+     P(that record is formula-free under blind allocation among 107 stone vessels) = 0.776.
+     the one candidate, verbatim: KYZa2 (Kythera peak sanctuary,
+     Za-series stone vessel, ctx=-): 'DA-MA-TE'
+     -> a single-word Za text; NOT a pericope member; slot-order
+        conformity is NON-TESTABLE off-island (zero formula
+        tokens; the r462 template needs >=2 core slots).
+     descriptive listing (r554's segmentation curiosity, NOT counted):
+     SAMWa1 opens 'JA-SA SA-RA' -- adjacent words that concatenate to
+     the formula core; equally readable as two short names.
+     >>> L6 verdict: ABSENT-BUT-EXPECTED-ABSENT.  Zero formula tokens
+         abroad, but the corpus offers ~1 expected under the blind
+         null and ~0.3 under the support-matched null: UNDERPOWERED;
+         no off-island claim about the cult register is licensed
+         either way.  (r502: Thera carries ZERO formula tokens; its
+         famous -(J)E tails are a general vessel-text phenomenon.)
+
+  2.7  L7 -- SEALING INSTRUMENTS ABROAD (W-series; r549/r543 mirror)
+     off-island W-series, verbatim:
+        KEWc2        Wc   Kea          ctx=MMIII   sup=Roundel    '¹⁄₅ // ?'
+        MARGWa1-26   Wa   Margiana     ctx=-       sup=Nodule     'KA'
+        SAMWa1       Wa   Samothrace   ctx=MMII    sup=Nodule     'JA-SA SA-RA TE 10 ¹⁄₁₆'
+        SAMWe4       We   Samothrace   ctx=-       sup=Tablet     '*800'
+     Wa-class reference: 886 nodules corpus-wide; numeral-bearing: 7 (0.8%)
+        numeral-bearing Wa ids: ['HTWa1020', 'HTWa1021', 'HTWa1021bis', 'HTWa1023', 'HTWa1024', 'KHWa1019', 'SAMWa1']
+        SAMWa1 payload = 5 content slots; Wa records with >= that many: 1/886 (0.11%)
+     Wc-class reference: 150 roundels; word-bearing 25 (16.7%); numeral-bearing 7 (4.7%)
+     placement of the off-island instruments:
+     * SAMWa1 (MMII): a NODULE carrying a full quantified entry
+       (PN-shaped word x2 + sign + 10 + 1/16) -- 1/886 Wa records
+       are that complex and only 7 Wa records corpus-wide carry a numeral at
+       all: the Samothrace nodule sits at the EXTREME complex tail
+       of nodule practice (or is a micro-document of its own kind).
+     * KEWc2 (MMIII): a fraction-only roundel -- numeral-bearing
+       roundels are rare everywhere (7/150); its nearest parallel is the MMII
+       Phaistos quantity roundel PHWc41 'VIN 1 1/2' (r554), i.e. the
+       EARLY roundel grammar, not the LM IB Khania WHAT-discipline.
+     * SAMWe4 (*800 single sign) and MARGWa1-26 (single 'KA';
+       CONTESTED-ID) complete the list.  No Wb sealing, no bench.
+     >>> L7 verdict: the instrument CLASSES travel (Wa nodule MMII,
+         Wc roundel MMIII -- exactly the classes r554 shows are
+         MM-old on Crete); no BENCH and no class grammar testable at
+         N=4 instruments.  UNDERPOWERED; presence is the datum.
+
+==============================================================================
+SECTION 3 -- ANY OPERATOR/CHANCERY TRACE ABROAD? (regime null)
+==============================================================================
+
+  exact operator tokens (KU-RO / KI-RO / PO-TO-KU-RO / SA-RA2 /
+  A-DU) on off-island records: 0 
+  near-miss scan (plain one unit-edit, r548 style; LISTED, NEVER
+  COUNTED; final-position substitutions inflection-ambiguous per
+  r510/r538, and any 2-unit word trivially sits one edit from a
+  2-unit operator):
+     HSZg1        A-MA       ~ A-DU   (vessel/nodule label; no total-slot context)
+     MIZb1        KI-RU      ~ KI-RO   (vessel/nodule label; no total-slot context)
+     SAMWa1       SA-RA      ~ SA-RA2   (vessel/nodule label; no total-slot context)
+     THEZb3       A-NE       ~ A-DU   (vessel/nodule label; no total-slot context)
+     THEZb4       A-RE       ~ A-DU   (vessel/nodule label; no total-slot context)
+     THEZb7       A-JE       ~ A-DU   (vessel/nodule label; no total-slot context)
+  the informative scan result is the NEGATIVE one: nothing abroad
+  sits one edit from KU-RO or PO-TO-KU-RO, and no off-island token
+  of any distance stands line-initial before a quantity column (the
+  total-slot configuration, r459/r529).
+
+  null A (an HT-style chancery abroad): off-island tablet-ish
+  clusters n=9 ['KE1', 'KE6', 'MI2', 'THEfr.1', 'THEfr.2', 'THEfr.3', 'THEtab.4', 'THEtab.5', 'THEtab.6']
+     P(0 operator docs | HT any-op cluster rate 0.352) = 0.0201  -> IF off-island tablets were HT-regime documents,
+     seeing zero would be unlikely; the data reject a TRAVELLING HT
+     CHANCERY (with the damage caveat below).
+  null B (the non-HT Cretan norm): non-HT Crete tablet clusters=192, any-operator rate=0.0260 (5 clusters)
+     P(0 | non-HT rate) = 0.789  -> zero abroad is exactly
+     what the non-HT norm predicts: UNDERPOWERED, expected absence.
+  damage caveat: 9/9 off-island tablet-series records are HEAVY/GUTTED/empty -- absences
+  on fragments are weak evidence (r547); null A is an upper-bound read.
+
+  roundel/nodule practice abroad: YES (Section 2.7) -- the sealing
+  APPARATUS travels; the operator ARITHMETIC does not appear.
+  SA-RA2 / KI-RO / PO-TO-KU-RO: 0 off-island docs, consistent with
+  their 100%-HT distribution (r529).
+
+  >>> REGIME verdict: ZERO chancery trace abroad (0 operator tokens,
+      0 totals, 0 benches).  Off-island archives behave like every
+      non-HT Cretan site: the platform WITHOUT the HT house regime.
+      Power: real but bounded -- the absence beats the 'travelling
+      chancery' null (P~0.020) and is expected under the non-HT norm.
+
+==============================================================================
+SECTION 4 -- THERA RE-READ, POST-AUDIT (R403 DOWNGRADED; r502 no
+             cult-dialect geography; what IS Thera, honestly?)
+==============================================================================
+
+  4.1  register census (n=18): Clay vessel=9, Tablet=6, Loom weight=1, Triton=1, Stone object=1
+       series: Zb=9, TAB*=6, Zg=3
+       stamps: (none)=15, LMIA=3
+       damage: GUTTED=9, INTACT=8, LIGHT=1
+
+  4.2  platform layers at Thera (from Section 2, THE rows):
+       syllabary: 39 units, 21 distinct, ALL corpus-shared (0 Thera-only)
+       commodity heads: {'NI': 1, 'VIN': 1, 'OLE': 2, 'CAP': 2} -- the standard pan-Cretan
+       logograms (OLE, CAP, VIN-ligature), nothing local
+       numerals: [2, 4, 5, 7, 7, 9, 10, 40, 46, 120, 120, 200] -- integers only, zero
+       fractions (count-commodity genre; r541: THE carries no
+       klasmatogram); divider dot on THEtab.5
+       template: the label+NUM cycles of THEZb13/THEZb15/THEtab.4/
+       THEtab.6/THEZg5 are concordant per cycle (Sec. 2.2c)
+       formula: ZERO tokens (r502); -(J)E tails are non-formula and
+       multi-site (THE 3/7 tokens; perm p=0.23, r502 -- a lean at
+       best, never certified)
+
+  4.3  vocabulary overlap, SPLIT-HALF-CALIBRATED (the R403 lesson):
+        Thera (18 records): clusters=18 profile={'clay': 9, 'other': 3, 'tablet': 6}
+           obs attested-in-Crete share = 0.471 (types=17)
+           null mean=0.507 sd=0.103 95% band [0.312, 0.710]  obs percentile=37.5%
+           Jaccard vs Crete: obs=0.0099; null median=0.0162 band [0.0075, 0.0325] pct=8.1%
+           -> INSIDE the within-Crete band -- indistinguishable from a same-shaped Cretan sample
+       cross-cite R416 (the audit instrument itself): observed
+       Thera/CRP Jaccard 0.0272 sits INSIDE the within-Crete 18v18
+       null band [0.0147, 0.1216] (8.0% of same-culture Cretan draws
+       score lower) -> R403's exclusivity claim stays DOWNGRADED.
+
+  4.4  THE HONEST CHARACTERIZATION (post-audit):
+       Thera is a small mixed-register Linear A community of the
+       LM IA horizon: storage-jar owner/content labels (9 clay
+       vessels), a household-scale tablet group (6 fragments with
+       OLE/CAP logograms and integer tallies -- the only off-island
+       tablet cluster), and three small object texts.  Every layer
+       it shows is the pan-Cretan platform (signs, logograms,
+       integer notation, divider, label grammar); it shows NO
+       chancery, NO formula, NO fraction.  Its lexicon is hapax-
+       dominated and locally faithful exactly like same-sized
+       Cretan samples (calibration above), so neither a 'distinct
+       cult system' (R403, downgraded) nor a 'Cretan colony writing
+       Cretan vocabulary' is certifiable: Thera looks like ANY
+       small Linear A site, which is itself the partition-framework
+       prediction.  The -(J)E tail cluster remains a qualitative,
+       uncertified lean (3 of 7 corpus tokens; p=0.23).
+
+==============================================================================
+SECTION 5 -- THE OFF-ISLAND TIME AXIS (r554 field)
+==============================================================================
+
+  5.1  stamp census abroad (site x context):
+     Thera              (none)=15, LMIA=3
+     Kea                (none)=3, LMIB=2, MMIII=3
+     Miletos            (none)=4
+     Milos              (none)=2, LBI=1
+     Mycenae            (none)=3
+     Samothrace         (none)=1, MMII=1
+     Kythera            (none)=1, LMIA=1
+     Troy               (none)=2
+     Tiryns             (none)=1
+     Haghios Stehanos   (none)=1
+     Tel Haror          (none)=1
+     Margiana           (none)=1
+
+  5.2  the dated off-island roster, verbatim:
+     MI2        Milos        ctx=LBI     TAB   HEAVY    'PU // — // DU-KA // 𐄁 // // // *401+RO — KA 𐝫'
+     KYZg1      Kythera      ctx=LMIA    Zg    INTACT   'GRA+E'
+     THEZb2     Thera        ctx=LMIA    Zb    INTACT   'A-RE-SA-NA'
+     THEZb3     Thera        ctx=LMIA    Zb    GUTTED   'A-NE'
+     THEZb4     Thera        ctx=LMIA    Zb    GUTTED   'A-RE'
+     KEZb3      Kea          ctx=LMIB    Zb    INTACT   'KI'
+     KEZb5      Kea          ctx=LMIB    Zb    INTACT   'VIN+RA'
+     SAMWa1     Samothrace   ctx=MMII    Wa    INTACT   'JA-SA SA-RA TE 10 ¹⁄₁₆'
+     KE1        Kea          ctx=MMIII   TAB   GUTTED   'KA-SA // 𐝫 // 𐝫'
+     KEWc2      Kea          ctx=MMIII   Wc    INTACT   '¹⁄₅ // ?'
+     KEZb4      Kea          ctx=MMIII   Zb    INTACT   '𐄁 JA-SI-E'
+
+  5.3  reading (r554 epistemics: MM stamps on unbaked clay bind the
+       writing tightly; LM stamps are upper bounds):
+     * MMII (Samothrace): the OLDEST dated off-island piece is a
+       sealing nodule whose payload already carries the full shared
+       kit -- syllabary words, an entry-concordant PN<NUM line, the
+       1/16 rung of the fraction notation.  (SAMWe4 is unstamped in
+       the data; the external catalogue calls it MMII -- listed,
+       not counted.)
+     * MMIII (Kea): tablet scrap + 1/5-roundel + dot-led vessel --
+       the instrument-and-vessel bridge stratum of r554, off-island.
+     * LM IA/LB I (Thera, Kythera, Milos) and LM IB (Kea x2): the
+       bulk, matching the corpus-wide LM I mass.
+     => the off-island record reproduces the Cretan time structure:
+        the shared PLATFORM is present abroad from the earliest
+        dated horizon (MMII -- as old as the oldest Cretan stamps),
+        through the MMIII bridge, into the LM I bulk; the chancery
+        never appears at any date.  PARTITION-ANCIENT (r548/r554)
+        extends off-island on 11 dated records: the platform is
+        not just pan-Cretan and old -- it is pan-AEGEAN and old.
+        [n] flags apply to every cell in this section.
+
+==============================================================================
+SECTION 6 -- VERDICT: WHAT TRAVELS?
+==============================================================================
+
+  layer-by-layer score-card (PAN = pan-Cretan platform layer; LOC =
+  site-local regime layer; every N stated; AEGEAN-OFF pool):
+
+  layer                         off-island status          N (evidence)
+  ----------------------------------------------------------------------
+  PAN syllabary inventory       CONFORMS (0 off-only)      74 units, 30 signs
+  PAN entry template            CONFORMS-AT-TRACE          10 q-lines; pairs tiny
+  PAN fraction notation         CONFORMS-AT-TRACE          2 tokens (D@KEA, K@SAM)
+  PAN word-divider dot          PRESENT                    3 dot tokens, 3 docs
+  PAN orthography/shared words  IDENTICAL where shared     18 shared types (g1)
+  PAN sealing instruments       CLASSES PRESENT, no bench  4 instruments (Wa,Wc,We)
+  CULT libation pericope        ABSENT, expected absent    0 tokens; exp ~1 blind/0.3 matched
+  LOC operator chancery         ZERO TRACE                 0 tokens on 9 tablet clusters
+  LOC archive benches           ABSENT (descriptive)       max class count = 1-2
+
+  EVERY cell is small-N ([n]); 'CONFORMS' means positively attested
+  with zero counterexample, not a powered law.
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+VERDICT: PAN-AEGEAN EXTENSION OF THE PLATFORM, AT TRACE SCALE -- NOT
+a cult-register diaspora.  The off-island corpus (46 records, 12
+sites; 42 in the headline AEGEAN-OFF pool; 2.7% of the corpus) is a
+label-and-instrument corpus: vessel labels, a household tablet group
+at Thera, sealing instruments at Samothrace/Kea, small objects.  On
+the partition checklist every PLATFORM layer that is testable abroad
+is positively attested and conformant -- syllabary (zero off-island-
+only signs; rarefaction in band), entry grammar (all quantity cycles
+concordant), fraction notation (two corpus-standard rungs, MMII/MMIII
+stamped), the divider dot, identical spellings of the shared words
+(A-MA, SI-TE the cult-admin bridges), and the MM-old instrument
+classes (Wa nodule, Wc roundel) -- while BOTH regime layers are
+absent: zero operator/chancery tokens (expected under the non-HT
+norm; rejecting only a 'travelling HT chancery'), zero benches, and
+zero libation-formula tokens (an EXPECTED absence at this support
+mix: ~1 record expected blind, ~0.3 support-matched).  The cult
+register did NOT measurably travel; the working platform did.
+Chronologically the off-island stamps reproduce the Cretan time
+structure -- the platform is abroad by MMII (Samothrace nodule with
+template-concordant quantified payload and the 1/16 rung), through
+the MMIII Kea bridge, into the LM I bulk -- so PARTITION-ANCIENT
+extends off-island: one old shared writing-and-accounting platform,
+everywhere, with regimes (HT chancery, KH bench, PH accent) that
+stay home.  Thera, post-audit, is simply a small ordinary Linear A
+site on that platform: its lexical distinctness is exactly what
+same-sized within-Crete draws produce (calibrated here; R403 stays
+DOWNGRADED), and its -(J)E cluster stays an uncertified lean.
+Power: UNDERPOWERED is part of this verdict everywhere -- no
+off-island cell reaches a powered-law bar; the census itself is the
+deliverable.  FIREWALL: all of this is script-tradition/administrative
+practice; no language, population or affiliation claim is made or
+implied by 'pan-Aegean'.
+
+==============================================================================
+SELF-AUDIT
+==============================================================================
+  (a) Gates: site field enumerated BEFORE use (Sec. 0); off-island
+      pools registered with the contested/export records quarantined;
+      generic ID-series gate + the THEfr/THEtab extension DECLARED;
+      empty-site records parked and listed.
+  (b) Census deliverable: all 46 records printed verbatim with
+      series/support/stamp/damage band/full text (Sec. 1).
+  (c) Damage: r547 protocol; EMPTY* records flagged; the operator
+      null carries the fragment-damage caveat explicitly.
+  (d) Nulls: rarefaction + hypergeometric absences (B=2000) for the
+      syllabary; blind + support-matched hypergeometric for the
+      formula absence; binomial cluster nulls (HT rate AND non-HT
+      rate) for the chancery; support-matched cluster split-half
+      calibration (B=2000) for EVERY overlap claim (R403/R416
+      mandate).  Instrument counts carry NO null (excavation-
+      dependent, r543 discipline).
+  (e) Small-N: [n] flags throughout; UNDERPOWERED first-class; the
+      template and metrology verdicts are explicitly trace-level.
+  (f) Pre-audit material: overseas_inscriptions used as inventory
+      context only; its phonetic/Wanderwort claims are NOT renewed;
+      its provenance labels are marked EXTERNAL.
+  (g) FIREWALL intact: script/administrative-tradition claims only;
+      no phonetic readings; no affiliation; 'pan-Aegean' qualifies
+      the SCRIPT PLATFORM, nothing else.
+
+==============================================================================
+END OF R562
+==============================================================================
