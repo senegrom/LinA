@@ -1,0 +1,637 @@
+==============================================================================
+R570 -- TARGET ASSAULT #7: *336 (THE KHANIA BARE-STAR ENTRY HEAD)
+       r561 final-target-list #4; the first single-site-KH target of
+       the assault series; all five stages
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed=570; permutations/simulations B=4000; stdlib only.
+
+FIREWALL: FUNCTION-class claims only (established class vocabulary or a
+precisely defined sub-class).  NO phonetic readings, NO meaning-glosses,
+NO affiliation claims.
+
+------------------------------------------------------------------------------
+SECTION 0 -- GUARDS + TARGET DELIMITATION, VERIFIED LIVE
+------------------------------------------------------------------------------
+R464 numeral guard:
+  tokens containing '*' ever classified INT/FRAC        : 0 (must be 0)
+  subscripted sign-names (PA3/RA2-type) classified INT  : 0 (must be 0)
+  '2' -> INT | '*336' -> LEX | '*315' -> LEX | '¹⁄₄' -> FRAC
+Stream integer cross-check: corpus-wide disagreements 5 ; on the host
+  documents (KH14, KH82): 0 -> every host quantity agrees stream-to-
+  stream (KH14: 6, 2, 2 ; KH82: 1).
+ZA ID-series gate: 44 ZA tablet-series records support-mistagged 'Stone
+  vessel' are classed TAB by ID series (r543 gate active; no ZA record
+  is load-bearing this round).  Host classes: KH14=TAB  KH82=TAB
+
+ENCODING CENSUS (r551 lesson -- BOTH streams; r565 multi-id-per-codepoint
+check).
+
+Unicode codepoints in the Linear A block whose name carries '336': U+1067C LINEAR A SIGN A336
+  -> the codepoint is 'A'-series (A336): no AB-paired doublet exists in
+     the block (an encoding-census fact, recorded WITHOUT any script-
+     affiliation inference; firewall).
+
+*336 census:
+  transliteration stream (unit *336, any variant letter): 2 tokens: KH14[*336], KH82[*336]
+  glyph stream (codepoint A336): 2 tokens ; stream agreement: EXACT
+  variant-letter forms (*336B etc.): none ; '+'-ligature forms: 0 ;
+  in-word (hyphenated) occurrences: 0 -- *336 is STANDALONE-ONLY (2/2)
+r565 multi-id-per-codepoint check:
+  U+1067C (A336) <- single-sign translit ids in corpus: ['*336']
+  all token types whose glyphs CONTAIN A336: ['*336']
+  -> A336 has ONE codepoint, ONE translit id (*336), no variant letters,
+     no ligatures, and appears ONLY as the standalone type '*336':
+     bijection at sign level CONFIRMED.
+
+BANKED-STATUS CLARIFICATION (what this round must NOT re-prove):
+  *336 : r561 target #4 'counted/measured entry head (slot known); value
+         unread; below the occ>=3 floor' -- KH14 L04 HEAD+NUM (q=2),
+         KH82 L05 HEAD-BARE; morph STAR1; ADMIN; KH-only.
+  r440 : MARGINAL -- 2 standalone uses, 1 standalone+numeral, 0 word-
+         building, 0 ligature: below BOTH r440 class floors; *336 was
+         NEVER banked as a count-unit.  (Neighbour *334 IS a banked
+         PURE-COUNT-UNIT -- a different sign; no claim transfer.)
+  r501 / r537 : zero matches -- NOTHING banked for the sign itself.
+  r563 : zero matches -- no prior forward prediction names *336.
+  r475 : legacy 'vessel/object' BUCKET label (catch-all shared with
+         *370/*317/*343...) -- pre-firewall descriptive tag, NOT a
+         validated class, expressly NOT inherited (r490 convention).
+  r374 : LOW-N candidate-logogram row (2/2, pre-R464 parsing) --
+         superseded by r440/r561.
+  r555 : host damage tiers banked: KH14 HEAVY (0.69, KH Scribe 1);
+         KH82 GUTTED (1.00, no scribe).  KH14 is one of only 4 KH
+         tablets carrying BOTH VIR and CYP material.
+  THE ROUND'S JOB: the decimals reachable at occ=2 -- (i) the slot
+  re-verification with the r547 as-preserved discipline applied to the
+  GUTTED second host; (ii) the COLUMN-CONTEXT question (KH14's co-heads
+  are ALL READ commodity heads -- is that embedding WHAT-typical beyond
+  the WHO base rate?); (iii) the COMPOSITION axis (standalone-only =
+  the *309/*815/*327 side, opposite of r569's *49); (iv) the SITE-
+  LOCALITY question (2/2 KH) -- each with a pre-declared power gate.
+
+==============================================================================
+SECTION 1 -- DOSSIER: every occurrence, both streams; the host documents
+==============================================================================
+
+*336 -- all corpus occurrences (damage codes: W leading / v trailing on the WORD glyphs;
+  doc     cls  site           support       scribe        ln  pos  q      dam      prev>next  glyphs
+  --------------------------------------------------------------------------------------------------------
+  KH14    TAB  Khania         Tablet        KH Scribe 1   L04 I    2      -        BOL>INT  A336
+          line: *336 2
+  KH82    TAB  Khania         Tablet        (none)        L05 I    --     Wv       BOL>EOL  [dam] A336 [dam]
+          line: *336
+
+  (damage codes: W leading damage mark attached to the word glyphs; v
+   trailing; t/l damage on the quantity run; n NUMnl damage-adjacent)
+
+NEW DAMAGE FACTS (r547 discipline):
+  - KH82's token glyph string is [dam]+A336+[dam]: the sign is DAMAGE-
+    FLANKED on both sides.  Neither its BARE-standing (a longer or
+    compound spelling cannot be excluded) nor its QUANTITY status (a
+    numeral could be lost in the trailing break and the following line
+    is a pure lacuna) is recoverable: the KH82 attestation certifies
+    SIGN PRESENCE at a second KH document and nothing else securely.
+    -> SECURE occurrence count = 1 (KH14); AS-PRESERVED count = 2.
+  - KH14's token AND its quantity run are glyph-clean (A336 + N2, no
+    damage marks): L04 '*336 2' is the ONLY fully damage-free line of
+    the 9-line host (the other 8 lines all carry damage marks).
+
+HOST DOCUMENT CLOSE READS
+------------------------------------------------------------------------------
+
+KH14  site=Khania support=Tablet scribe=KH Scribe 1 cls=TAB lines=9 damage-marked tokens=8 (damaged lines 8/9)
+  text: RA 𐄁 / A-MA-JA 𐄁 CYP 6 / CYP ¹⁄₄ / *336 2 / CYP ¹⁄₁₆ / NI ¹⁄₄ / VIR+*307 2 / CYP / 𐝫
+  TOTAL line: NONE (no KU-RO/KI-RO/PO-TO-KU-RO on this face; r527
+    closure status: UNCLOSED list)
+  quantified entry heads in written order (n=6; fraction-quantified
+  rows count as quantified):
+        L01 RA             UNQUANTIFIED head (excluded from rank universe)
+        L02 A-MA-JA        UNQUANTIFIED head (excluded from rank universe)
+    #01 L02 CYP            q=6     t    frac=-  class=READ-logogram
+    #02 L03 CYP            q=(frac) -    frac=Y  class=READ-logogram
+    #03 L04 *336           q=2     -    frac=-  class=TARGET-*336
+    #04 L05 CYP            q=(frac) t    frac=Y  class=READ-logogram
+    #05 L06 NI             q=(frac) -    frac=Y  class=READ-logogram
+    #06 L07 VIR+*307       q=2     t    frac=-  class=READ-logogram
+        L08 CYP            UNQUANTIFIED head (excluded from rank universe)
+
+KH82  site=Khania support=Tablet scribe=(none) cls=TAB lines=6 damage-marked tokens=8 (damaged lines 6/6)
+  text: 𐝫 / 𐝫 / OLE+RI 𐝉𐝫 / *315 1 / *336 / 𐝫
+  TOTAL line: NONE (no KU-RO/KI-RO/PO-TO-KU-RO on this face; r527
+    closure status: UNCLOSED list)
+  quantified entry heads in written order (n=2; fraction-quantified
+  rows count as quantified):
+    #01 L03 OLE+RI         q=(frac) t    frac=Y  class=READ-logogram
+    #02 L04 *315           q=1     t    frac=-  class=STAR1
+        L05 *336           UNQUANTIFIED head (excluded from rank universe)
+
+CLOSURE + FRAME NOTES:
+  KH14: 9-line mixed-commodity tablet, KH Scribe 1, r561 genre MUSTER,
+    r555 damage tier HEAVY (0.69).  L01 is a leading-damaged header-
+    position word ([dam]RA + word-separator dot: [X-]RA not excludable,
+    r547); L02 is the r478 named-allocation template (A-MA-JA <dot>
+    CYP 6[trail-dam]); then commodity lines.  Quantified column n=6:
+    CYP 6t / CYP 1/4 / *336 2 / CYP 1/16t / NI 1/4 / VIR+*307 2t.
+    *336 is the ONLY non-READ quantified head on the face; its q=2 is
+    one of only two integer entries ({*336, VIR+*307} vs the fraction-
+    bearing CYP/NI lines).  L08 trail-damaged CYP + L09 pure lacuna:
+    lost entries below are possible (rank universe is as-preserved).
+    No KU-RO: UNCLOSED.
+  KH82: 6-line GUTTED fragment (r555 tier 1.00; damage marks on every
+    line; no scribe attribution).  As-preserved entry column: OLE+RI
+    (fraction, trail-dam) / *315 1(trail-dam: hidden fraction risk) /
+    *336 [flanked, no quantity as-preserved].  L01/L02/L06 are pure
+    lacuna lines: lost heads are CERTAIN-grade (r547).  *315 is itself
+    an unbanked rare star (occ=2 corpus-wide; r561 context-rich list)
+    -- an OO co-head, no validated mates on this face except OLE+RI's
+    READ base.  No KU-RO: UNCLOSED.  Genre (r561): LEDGER.
+
+==============================================================================
+SECTION 2 -- STRUCTURE: composition, neighbourhood, column, economy frame
+==============================================================================
+
+2a. COMPOSITION GRID (the whole corpus life of the sign):
+      form         tokens  docs         position         slot
+      *336 (bare)  2       KH14, KH82   standalone x2    HEAD+NUM / HEAD-BARE(dam)
+      in-word      0       --           --               --
+      '+'-ligature 0       --           --               --
+      variant ltr  0       --           --               --
+    *336 is STANDALONE-ONLY (2/2) -- prima facie the *309/*815/*327
+    FUNCTION_STAR side of the composition axis and the exact OPPOSITE
+    of r569's *49 (0/4 standalone).  H3 states the base-rate arithmetic
+    -- at n=2 the axis test is structurally underpowered (pre-declared).
+
+2b. THE *33x CODE-NEIGHBOURHOOD (GORILA numbering artifact -- context
+    only, NO claim transfer between distinct signs):
+      *334  occ=2 docs=KH6,KH7a sites=Khania  <- banked PURE-COUNT-UNIT (r440)
+      *335  occ=2 docs=KH12,KH44 sites=Khania
+      *336  occ=2 docs=KH14,KH82 sites=Khania  <- THE TARGET
+      *337  occ=2 docs=KHWc2056,KHWc2057 sites=Khania
+      *338  occ=2 docs=KHWc2067,KHWc2068 sites=Khania
+      *339  occ=2 docs=PH12a,PH15a sites=Phaistos
+    Adjacent GORILA numbers cluster in the KH archive (a cataloguing
+    fact about rare-sign numbering, not a paradigm claim); *334's
+    banked count-unit status transfers NOTHING to *336.
+
+2c. THE KH14 COLUMN CONFIGURATION (descriptive):
+    integer-bearing heads : *336 (2, clean), VIR+*307 (2, trail-dam)
+    fraction-bearing heads: CYP (1/4), CYP (1/16, trail-dam), NI (1/4)
+    integer-with-trail-dam: CYP (6 -- more numerals/fractions could be
+    lost).  On the one face where fractions were demonstrably in use,
+    *336's quantity is a clean small INTEGER -- direction only (n=1),
+    the C1 companion states the exact structural power.
+
+2d. POSITION-IN-COLUMN: *336 is quantified entry #3 of 6 as-preserved
+    (KH14) -- prima facie MID-COLUMN; on KH82 it has NO rank (no
+    quantity as-preserved).  The pole instrument (r568 H3 / r569 H4)
+    is STRUCTURALLY UNDERPOWERED at one usable rank: the extreme poles
+    reach only p = 2/6 = 0.333 > .05 -> C4 companion, NOT registered
+    as a primary (the honest-power rule; contrast r569 where two ranks
+    made the poles decisive at 2/52).
+
+2e. POST-HOC observations (r564-2d convention -- NOTICED during dossier
+    assembly, NOT registered, NOT tested):
+    - KH14's two integer entries share the same value (q=2 for both
+      *336 and VIR+*307); at n=2 integers this is chance-grade.
+    - the *33x neighbours *334/*335/*337/*338 are also KH-cluster rare
+      stars at occ=2 -- 'occ=2 single-site' may be COHORT-TYPICAL
+      (quantified honestly in H4's cohort companion below).
+
+2f. ECONOMY DESCRIPTIVES (companions, registered as NOT BH-counted; the
+    r504/r512 fraction protocol and r539/r564 magnitude pools; hosts
+    excluded from every pool):
+    C1 FRACTION ATTACHMENT: p_measure = 140/342 = 0.409 ; head-count floor
+       = 5/60 = 0.083.  *336: k=0 fractions on n=1 clean run {2} ->
+       p_min = (1-p_m)^1 = 0.591 -- the divisible-measure rejection CANNOT
+       reach .05 at n=1: STRUCTURALLY UNDERPOWERED, declared, not
+       BH-counted.  Directional note only: the clean integer sits on a
+       face that demonstrably writes fractions (Sec.2c).
+    C2 MAGNITUDE (percentile of the target value in each class pool):
+       *336  vs VIR        (n=26  median=24  ): 2->4%
+       *336  vs LIVESTOCK  (n=21  median=2   ): 2->57%
+       *336  vs STAPLES    (n=203 median=5   ): 2->30%
+       *336  vs STAR-UNITS (n=90  median=5   ): 2->33%
+       *336  vs PN-headed  (n=261 median=3   ): 2->47%
+       READING (descriptive): 2 is a small-integer value common to EVERY
+       class pool -- magnitude is band-uninformative at this size (the
+       r568 DE lesson).  No magnitude test is registered.
+    C3 ROUNDNESS: {2}: 0/1 divisible by 10; a band-1 value, and the
+       band-1 round-rate is 0.00 (n=590) -> P(0 of 1 round) = 1.0:
+       UNINFORMATIVE by construction; no roundness test is registered.
+    C4 POLE POSITION: KH14 rank 3/6 as-preserved; exact two-sided pole
+       p would be 2*min(3/6, 4/6) = 1.0 and the FLOOR at either pole is
+       2/6 = 0.333 > .05 -> STRUCTURALLY UNDERPOWERED with ONE usable
+       rank (KH82 rankless as-preserved); descriptive: prima facie a
+       floating mid-column member, NOT a lead-entry (*327-mode) sign;
+       not bankable at this power.
+    C5 SITE RECURRENCE: 2/2 tokens at Khania on two documents -- the
+       first single-site-KH target of the series (H4 tests locality;
+       its cohort companion states how typical single-siteness is).
+
+==============================================================================
+SECTION 3 -- PRE-REGISTRATION (4 anchors + 4 BH-counted primaries)
+==============================================================================
+
+DISCLOSURE (order of operations, r564/r566 convention): the Stage-1/2
+dossier necessarily displayed the raw documents, positions, ranks and
+column compositions the tests below use.  Registered BEFORE any null
+distribution, simulation, or reference/base rate was computed: every
+statistic, null model, threshold, power plan and the adjudication rule.
+The Sec.2e items were NOTICED post-hoc and are NOT registered.  Small N
+is never tortured: every primary carries a pre-declared power gate, so
+UNDERPOWERED is a registered outcome, never a post-hoc excuse.
+
+DETERMINISTIC ANCHORS (checklist evidence, not BH-counted):
+A1 ENCODING: *336 <-> A336 (single codepoint) bijection; no variant
+   letters; no '+'-ligatures; no in-word occurrences; stream census
+   EXACT both directions; no AB-paired doublet in the block.
+   CONFIRM/FAIL from Sec.0.
+A2 SLOT (the r561 banked fact, re-verified live under r547): the KH14
+   token is a LINE-INITIAL COUNTED ENTRY HEAD (strict same-line clean
+   integer run, q=2) on a >=3-line TAB list -- the SECURE attestation.
+   The KH82 token is line-initial as-preserved but DAMAGE-FLANKED:
+   HEAD-BARE is an AS-PRESERVED description, not a preserved fact --
+   permanent qualifier.  CONFIRM requires the KH14 facts to hold;
+   KH82 is recorded with the qualifier either way.
+A3 DELIMITATION: three empty streams verified -- (i) in-word *336: 0;
+   (ii) '+'-ligature *336: 0; (iii) variant letters: 0.  The *33x
+   code-neighbours (*334/*335/*337/*338/*339) are SEPARATE signs on
+   separate codepoints; no test pools them; no claim transfers.
+   CONFIRM = all three streams empty + neighbour codepoints distinct.
+A4 HOST FRAME + SCOPE: KH14 = HEAVY-damage mixed-commodity MUSTER-
+   genre tablet (KH Scribe 1); KH82 = GUTTED LEDGER-genre fragment;
+   both UNCLOSED (no KU-RO family word).  Scope of every verdict:
+   TAB support, site KH, LMIB context, as-preserved states.
+   CONFIRM(scope).
+
+BH-COUNTED PRIMARIES (alpha .05; BH over the four):
+
+H1 SLOT-GRAMMAR (r564 LLR instrument; SECURE token only, n=1).  CLAIM
+   under test: *336's head profile matches WHAT/category-head rates
+   and rejects WHO/PN rates.  Statistic: 4-cell profile (line-initial
+   x numeral-follows, strict run) LLR under WHAT vs WHO rates
+   (Laplace .5; pools TAB, hosts excluded; WHAT = R440/R451 heads;
+   WHO = PN-proxy).  Null: multinomial simulation from WHO cells
+   (B=4000, n=1); p_rejWHO = P(LLR_sim >= obs | WHO); symmetric
+   p_rejWHAT.  PASS = p_rejWHO <= .05 AND p_rejWHAT > .05.  POWER
+   GATE: power = P(reject WHO at .05 | drawn from WHAT rates); power
+   < 0.5 -> UNDERPOWERED.  r566's n=1 precedent: expected honest
+   outcome UNDERPOWERED (the I&N cell is the modal cell of BOTH
+   classes).  DAMAGE RULE (pre-declared): the KH82 token's missing
+   numeral is a lacuna artifact, so the PRIMARY uses the secure KH14
+   token only; SENSITIVITY (declared, not BH-counted): as-written
+   n=2 (KH82 counted I&~N as preserved).
+
+H2 COLUMN-CONTEXT / EMBEDDING (the round's powered instrument; an
+   r564-5c-style empirical percentile test).  CLAIM: the secure *336
+   attestation is embedded in a WHAT-side (READ commodity) column --
+   its quantified co-heads match the embedding profile of WHAT-class
+   heads and reject the embedding profile of WHO/PN heads.
+   Statistic: x_obs = share of *336's quantified non-total co-heads
+   on KH14 whose base folds into WHAT_HEADS (R440 count-units + R451
+   commodity logograms; VIR+ compounds via their VIR base) -- from
+   Sec.1, x_obs = 5/5 = 1.00 (co-universe m=5).
+   Null: for EVERY quantified non-total entry head occurrence on TAB
+   documents (hosts excluded; r568 entry-head rule) of class WHO
+   (PN-proxy) with >=3 quantified co-heads, compute the same x; the
+   WHO x-distribution is the null; p_rejWHO = (#{x_WHO >= x_obs}+1)/
+   (N_WHO+1).  Symmetric check on the WHAT x-distribution:
+   p_rejWHAT = (#{x_WHAT <= x_obs}+1)/(N_WHAT+1).  PASS = p_rejWHO
+   <= .05 AND p_rejWHAT > .05.  POWER GATE: x_min = smallest
+   achievable x with WHO-tail <= .05 (if none exists, power = 0);
+   power = P(x_WHAT >= x_min); power < 0.5 -> UNDERPOWERED.
+   FLOOR NOTE (bias against ourselves): the >=3 co-head floor lets
+   small columns into the WHO pool, where x=1.00 is EASIER by luck --
+   conservative for rejection.  SENSITIVITY (declared): WHO pool
+   restricted to KH14-like co-universes (m in [4,8]).
+   CIRCULARITY DISCLOSURE (pre-declared): r561's frame-richness score
+   counted 'validated mates', so the PRESENCE of banked co-heads on
+   KH14 contributed to *336 being listed; the EXACT statistic (the
+   all-WHAT share x=1.00) was not a selection input.  COMPANION
+   (descriptive): x computed for every other top-10 target occurrence
+   -- showing the selection did NOT force x=1.00.
+   SCOPE (pre-declared): a PASS banks an OCCURRENCE-LEVEL annotation
+   (single-witness, KH14): 'WHAT-column-embedded counted entry head';
+   sign-level class assignment still requires occ>=3 (r537 wall).
+
+H3 COMPOSITION MODE (r569 H2 instrument, axis reversed).  CLAIM under
+   test: *336 patterns with the standalone-capable count-unit stars
+   (*301/*309/*815/*327 mode), NOT with the in-word signary.
+   Statistic: k = 2 of n = 2 corpus tokens standalone-or-word-initial
+   (both standalone).  Null: occurrence-level base rate p0 = share of
+   standalone-or-word-initial positions among ALL folded *NNN unit
+   occurrences in clean tokens (no '+') on TAB documents, *336
+   excluded, hosts excluded.  p = p0^2.  PASS <= .05.  POWER GATE:
+   powered iff p0 <= 0.2236 (else p0^2 > .05 is unreachable ->
+   UNDERPOWERED).  r569 measured p0 = 0.744 on the near-identical
+   pool -> UNDERPOWERED is the EXPECTED registered outcome; the test
+   is registered because its BREAKER (an in-word *336) must be armed
+   and because the cohort companion places *336 on the axis
+   descriptively.  CIRCULARITY (pre-declared, FULL): the r561 morph
+   bucket STAR1 -- i.e. the standalone shape itself -- was a selection
+   input; there are NO non-target tokens to fall back on (contrast
+   r569's n=2 sensitivity).  Both flags mean H3 can only ever be a
+   for-the-record decimal at occ=2.  SENSITIVITY: secure token only
+   (n=1, p = p0).  COMPANION (descriptive): the sign-level cohort
+   (folded *NNN with >=4 clean-token occurrences): where 1.00 sits.
+
+H4 SITE-LOCALITY (exact base-rate test).  CLAIM: *336's use is
+   KH-archive-local beyond occurrence-level site chance.  Statistic:
+   k = 2 of 2 tokens at Khania (sign identity is damage-immune on
+   both).  Null: iid site assignment with s = KH share of ALL
+   standalone folded-*NNN LEX occurrences on TAB documents (clean
+   translit tokens; hosts excluded; *336 excluded).  p = s^2.  PASS
+   <= .05.  POWER GATE: powered iff s <= 0.2236 (else s^2 > .05
+   unreachable -> UNDERPOWERED).  PRE-DECLARED CONFOUND (the r544-
+   style keying caution): sign repertoires are known to key by site
+   AS A CLASS; COMPANION (descriptive, mandatory): among all folded
+   *NNN signs with exactly 2 standalone TAB occurrences, the fraction
+   that are single-site -- if that cohort rate is high, a PASS is
+   REAL but UNREMARKABLE, and the banked annotation must say so.
+   SCOPE (pre-declared): a PASS banks 'KH-archive-local AS ATTESTED'
+   (usage-locality within the corpus) -- NEVER an affiliation claim.
+   SENSITIVITY: s recomputed over ALL star-unit occurrences (in-word
+   included).
+
+ADJUDICATION RULE (registered):
+  A1+A2 must CONFIRM (else stop).
+  IF H2 passes after BH -> bank the EMBEDDING refinement (occurrence-
+    level, single-witness, scoped KH14): 'the secure *336 attestation
+    is a WHAT-COLUMN-EMBEDDED counted entry head -- it sits inside an
+    all-READ commodity column, the commodity-side embedding, not the
+    PN-roster embedding'; the r561 slot gains this sub-annotation;
+    the sign-level class stays open (occ>=3 wall).
+  IF H4 passes after BH -> bank the LOCALITY annotation: 'KH-archive-
+    local as attested', stated WITH the cohort-typicality companion.
+  IF H1 or H3 pass (not expected at this N) -> slot/composition
+    decimals as achieved.
+  IF none -> r561 status stands unchanged; *336 formally EXHAUSTED at
+    secure-occ=1 / as-preserved-occ=2 pending new attestations (the
+    r566 honest-exhaustion model); deterministic decimals bank
+    regardless.
+  BREAKERS (armed for the r563 ledger): an in-word or '+'-ligatured
+    *336 anywhere (voids the standalone-only profile); a fraction-
+    bearing *336 quantity (kills the integer-count direction); a *336
+    attestation outside KH (voids locality); a *336 head inside a
+    PN-dominated column (breaks the embedding annotation if banked);
+    a second A336 codepoint or variant letter; a third attestation
+    (re-opens everything with power).
+
+==============================================================================
+SECTION 4 -- TESTS
+==============================================================================
+
+A1 ENCODING: stream agreement EXACT; codepoints named '336': 1;
+   ligatures 0; variant letters none; in-word occurrences 0; A336 host
+   types: ['*336']; single-sign id set: ['*336']
+   -> CONFIRMED
+A2 SLOT: KH14[*336]: line-initial True, clean strict integer run q=2
+   (trail-dam False / lead-dam False), host lines 9, TAB True -> secure-token
+   slot facts hold.  KH82[*336]: line-initial as-preserved True, DAMAGE-
+   FLANKED (lead True / trail True), no quantity as-preserved, host lines 6
+   -> recorded with the PERMANENT as-preserved qualifier.
+   VERDICT A2: CONFIRMED (secure attestation = KH14; KH82 qualifier permanent)
+A3 DELIMITATION: in-word 0 True / ligature 0 True / variants 0 True;
+   neighbour codepoints distinct from A336: *334->U+1067A, *335->U+1067B, *337->U+1067D, *338->U+1067E, *339->U+1067F
+   VERDICT A3: CONFIRMED
+A4 HOST FRAME: KH14 total-line words: NONE ; KH82 total-line words: NONE
+   -> both UNCLOSED; scope = TAB / KH / LMIB / as-preserved.
+   VERDICT A4: CONFIRMED(scope)
+
+H1 SLOT-GRAMMAR (secure token only, n=1)
+  WHAT pool: 725 occ  cells I&N=0.567 I&~N=0.131 ~I&N=0.236 ~I&~N=0.065
+  WHO  pool: 646 occ  cells I&N=0.493 I&~N=0.465 ~I&N=0.015 ~I&~N=0.027
+  *336 secure cells: I&N=1 I&~N=0 ~I&N=0 ~I&~N=0 ; LLR_obs = +0.140
+  p_rejWHO = 0.5409  p_rejWHAT = 0.7111  power(alpha=.05, from WHAT) = 0.29
+  (power uses the tie-safe VALID rejection region -- smallest LLR cut
+  with WHO-tail <= .05 -- per the registered definition; the sorted-
+  index shortcut would overstate power under the n=1 discrete ties)
+  VERDICT H1: UNDERPOWERED -- n=1 cannot separate the slots (registered gate); the I&N cell is
+  the MODAL cell of BOTH classes (r566/r568 lesson); a NO-EVIDENCE
+  outcome, not a WHO assignment.
+  sensitivity (as-written n=2, KH82 I&~N damage-artifact cell declared):
+  cells I&N=1 I&~N=1 ~I&N=0 ~I&~N=0 ; LLR = -1.124 ;
+  p_rejWHO = 0.7818 ; p_rejWHAT = 0.1700 ; power = 0.42  (the I&~N cell is
+  a lacuna artifact -- direction only, never bankable)
+
+H2 COLUMN-CONTEXT / EMBEDDING (empirical percentile test)
+  observed: co-universe m=5: CYP(WHAT), CYP(WHAT), CYP(WHAT), NI(WHAT), VIR+*307(WHAT)
+  x_obs = 5/5 = 1.000
+  WHO  x-pool: N=272  mean=0.135  median=0.000  P(x=1.00)=0.000
+  WHAT x-pool: N=386  mean=0.708  median=0.800  P(x=1.00)=0.345
+  p_rejWHO = (0+1)/(272+1) = 0.0037 ; p_rejWHAT = (386+1)/(386+1) = 1.0000
+  power: x_min(WHO tail <= .05) = 0.700 ; power = P(x_WHAT >= x_min) = 0.63
+  sensitivity (WHO pool restricted to co-universes m in [4,8], KH14-
+  like): N=180 ; p_rejWHO = 0.0055
+  VERDICT H2: PASS -- the secure *336 attestation is WHAT-COLUMN-EMBEDDED: an all-READ
+  commodity column is WHO-atypical (p=0.0037) and WHAT-typical
+  (p_rejWHAT=1.0000); occurrence-level, single-witness, scoped KH14.
+  companion (descriptive; x at the other r561 top-10 target occurrences,
+  same rule, m>=1 shown):
+    *327   @HT119    m=8  x=0.38
+    *327   @HT97a    m=11 x=0.00
+    *370   @HT49a    m=12 x=0.08
+    WI     @HT102    m=6  x=0.50
+    *335   @KH12     m=6  x=0.33
+    *317   @ARKH3a   m=7  x=0.71
+    *317   @ARKH3a   m=7  x=0.71
+    DE     @HT97a    m=11 x=0.09
+    DE     @HT98a    m=6  x=0.00
+    U-*49  @HT126a   m=3  x=0.00
+    U-*49  @ZA10b    m=12 x=0.08
+    TWE    @HT126b   m=2  x=0.50
+    *343   @HT93a    m=12 x=0.17
+  -> the r561 selection did NOT force x=1.00 (the target occurrences
+     span the whole range); the H2 direction was partially selection-
+     loaded (validated-mates scoring) -- disclosed at registration.
+
+H3 COMPOSITION MODE (standalone-capable side; n=2)
+  base-rate pool: 357 folded *NNN unit occurrences in clean tokens on
+  TAB docs (hosts + *336 excluded): standalone 181, word-initial 79,
+  word-internal 97 -> p0 = P(standalone-or-initial) = 260/357 = 0.728
+  observed: k = 2 standalone of n = 2 *336 tokens
+  p = p0^2 = 0.5304 ; power gate p0 <= 0.2236: NOT met (p0 = 0.728)
+  sensitivities: strict-standalone rate p0s = 0.507 -> p0s^2 = 0.2571 ;
+  secure token only (n=1): p = p0 = 0.7283
+  VERDICT H3: UNDERPOWERED -- standalone use IS the majority star position (p0=0.73): at n=2 the
+  axis CANNOT reject chance placement (pre-declared gate; expected).
+  Directional note: *336's 2/2 standalone sits at the FUNCTION_STAR
+  end -- the exact opposite of r569's *49 (0/4) -- descriptive only.
+  companion (sign-level cohort, folded *NNN with >=4 tokens in the pool):
+    cohort size 28 signs; share=1.00 signs: 8 (*316(n=4), *318(n=4), *560(n=4), *815(n=4), *23(n=5), *307(n=5), *131(n=10), *309(n=12))
+    cohort shares (low end): *325=0.00(n=4)  *49=0.00(n=4)  *310=0.11(n=9)  *34=0.14(n=7)  *118=0.17(n=23)  *323=0.50(n=4)
+    cohort shares (high end): *560=1.00(n=4)  *815=1.00(n=4)  *23=1.00(n=5)  *307=1.00(n=5)  *131=1.00(n=10)  *309=1.00(n=12)
+    -> *336 at 2/2 = 1.00 would sit in the share=1.00 group -- the
+       *309/*131/*815 standalone-capable end; at n=2 this is a
+       DESCRIPTIVE placement, not a validated membership.
+
+H4 SITE-LOCALITY (exact base-rate test; n=2, damage-immune)
+  standalone folded-*NNN occurrence pool (clean LEX, TAB, hosts + *336
+  excluded): N = 181 ; by site: Haghia Triada 92 (0.508), Phaistos 28 (0.155), Khania 27 (0.149), Zakros 14 (0.077), Arkhalkhori 7 (0.039), Knossos 4 (0.022), Malia 4 (0.022), Tylissos 3 (0.017), Pyrgos 1 (0.006), Thera 1 (0.006)
+  observed: k = 2/2 tokens at Khania (KH14, KH82 -- two documents)
+  s = P(KH) = 0.1492 ; p = s^2 = 0.0223 ; power gate s <= 0.2236: met
+  sensitivity (all star-unit occurrences, in-word included): s = 0.1261
+  -> p = 0.0159
+  VERDICT H4: PASS -- 2/2 KH exceeds the iid site base rate: KH-ARCHIVE-LOCAL AS ATTESTED
+  companion (MANDATORY cohort context): folded *NNN signs with exactly
+  2 standalone TAB occurrences (hosts/*336 excluded): 6 signs;
+  single-site: 6/6 = 1.00
+    *317=1site(Ar); *327=1site(Ha); *334=1site(Kh); *335=1site(Kh); *47=1site(Ma); *659=1site(Ma)
+  -> single-siteness is COHORT-TYPICAL for occ=2 standalone stars:
+     any locality annotation must carry this qualifier (registered).
+  ASYMMETRY NOTE: the iid null is share-dependent -- an HT-sited pair
+  (*327-type, s=0.51) would give p=0.26 and could NEVER clear .05;
+  the PASS is carried by KH's MINORITY share, not by single-siteness
+  per se -- which is exactly what 'archive-local' means here.
+
+==============================================================================
+SECTION 5 -- SELF-SKEPTIC (confound checklist + BH)
+==============================================================================
+
+5a. MULTIPLE COMPARISONS (BH over the four primaries; an UNDERPOWERED
+    verdict can never be rescued into PASS by BH):
+    test  raw p        BH-adj p     verdict          survives q=.05
+    H1    0.54086      0.54086      UNDERPOWERED     no
+    H2    0.003663     0.014652     PASS             YES
+    H3    0.53041      0.54086      UNDERPOWERED     no
+    H4    0.022252     0.044504     PASS             YES
+
+5b. r544 ATTRACTOR-CLASS GUARD (H1/H2 axis sanity, leave-one-type-out):
+    WHAT types (occ>=6) WHAT-side: 16/21 ; WHO types WHO-side: 4/4 ->
+    combined accuracy 0.80 -- the slot axis is sound; H1's outcome is an
+    N problem, not an instrument problem.  For H2 the attractor concern
+    runs the OTHER way: *336 is NOT word-shaped (a bare star), so the
+    r544 word-shape pull toward WHO does not apply; the live H2 concern
+    is selection loading, handled in 5f.
+
+5c. SINGLE-DOCUMENT DOMINANCE: the 2 tokens sit on 2 documents, BUT the
+    only SECURE slot/quantity/embedding facts all come from KH14 -- H1,
+    H2, C1-C4 are SINGLE-WITNESS (KH14) through and through; KH82
+    contributes sign-presence + site only.  Every PASS this round is
+    therefore an occurrence-level fact awaiting a second witness; the
+    registered H2 scope says exactly that.
+
+5d. DAMAGE (r547, marker U+1076B; as-preserved floors):
+    - KH82's token is DAMAGE-FLANKED: bare-standing, quantity, and any
+      compound spelling are all unrecoverable; used ONLY for sign-
+      presence (A1) and site (H4) -- both damage-immune facts.  Its
+      HEAD-BARE cell was EXCLUDED from H1's primary (lacuna artifact),
+      reported only as a declared sensitivity.
+    - KH14: the *336 line is the host's only damage-free line; the
+      quantity run {2} is clean (no hidden-fraction risk ON the run).
+      Co-head damage (CYP 6t, CYP 1/16t, VIR+*307 2t) does not move
+      H2's x (class identity of every co-head is glyph-secure).
+    - KH14 L08-L09 (trail-damaged CYP + lacuna) and KH82 L01/L02/L06
+      (pure lacunae): lost entries are possible-to-certain; all rank/
+      column universes are AS-PRESERVED floors (C4 descriptive only).
+    - The r374 legacy '100% numeral-adjacent' row conflicts with the
+      as-preserved HEAD-BARE at KH82 -- superseded parsing, cited in
+      the audit, used nowhere.
+
+5e. GENRE/SUPPORT/SITE KEYING: all pools TAB-only (ZA gate active),
+    hosts excluded.  The target is SINGLE-SITE by construction (that is
+    H4's question, not a hidden stratifier); genre splits 1/1 (MUSTER
+    vs LEDGER per r561) -- no genre keying is testable at n=2.  H2's
+    pools span all TAB sites; a KH-only H2 recount is reported here as
+    the honest keying check: N_WHO(KH)=0, p=n/a (no KH WHO occurrence reaches the floor)
+    (KH tablets are commodity-column-heavy: as preserved, the PN-roster
+    frame is rare-to-absent at KH, so H2's WHO-embedding null is
+    HT/ZA-carried.  The PASS therefore certifies WHAT KIND of column
+    the KH14 occurrence sits in; it says NOTHING about *336 'choosing'
+    WHAT-columns over available WHO-columns at KH -- scope-tightened.)
+
+5f. SELECTION CIRCULARITY (disclosed at registration, restated):
+    - A2 re-verifies the r561 selection basis (not discovery).
+    - H3's statistic IS the r561 morph bucket (STAR1 = standalone):
+      fully circular AND structurally underpowered -- carried for the
+      record and the breaker only; nothing banked from H3.
+    - H2's direction (banked co-heads present) was a frame-richness
+      scoring input; the exact all-WHAT share was not; the top-10
+      companion shows x spans the full range across selected targets.
+    - H4 (site) and C4 (rank) were NOT r561 scoring inputs.
+
+5g. R464/ENCODING RECAP: star-as-numeral 0; subscript-as-numeral 0; one
+    codepoint (A336, U+1067C), one translit id, no variants, no
+    ligatures, standalone-only; stream census EXACT both directions;
+    host quantities agree stream-to-stream (6, 2, 2 ; 1).
+
+5h. NEIGHBOURHOOD GUARD: the *33x GORILA-number cluster (*334 banked
+    count-unit; *335/*337/*338/*339 unread) shares NOTHING with *336
+    beyond catalogue adjacency; no test pooled them; no claim
+    transfers in either direction.
+
+==============================================================================
+SECTION 6 -- FINAL ADJUDICATED VERDICT (registered rule applied)
+==============================================================================
+
+Anchors: A1=CONFIRMED ; A2=CONFIRMED ; A3=CONFIRMED ; A4=CONFIRMED(scope)
+Per-test: H1=UNDERPOWERED(p=0.541) ; H2=PASS(p=0.0037,BH-ok) ; H3=UNDERPOWERED(p=0.5304,BH-no) ;
+H4=PASS(p=0.0223,BH-ok)
+
+------------------------------------------------------------------------------
+*336 -- PARTIAL REFINEMENT (EMBEDDING + LOCALITY): the secure *336
+    attestation (KH14) is a WHAT-COLUMN-EMBEDDED counted entry
+    head -- it heads a clean integer inside an all-READ commodity
+    column (H2: WHO-embedding rejected), and the sign's use is
+    KH-archive-local as attested (H4; stated WITH the cohort-
+    typicality qualifier).  Occurrence-level, single-witness;
+    the sign-level class stays open (occ>=3 wall).
+    Deterministic decimals banked regardless:
+      D1 encoding bijection (A1): A336 <-> *336, ONE codepoint
+         (U+1067C), no variant letters, no ligatures, no in-word use,
+         exactly 2 tokens corpus-wide; no AB-paired doublet exists in
+         the block (encoding fact, no affiliation inference).
+      D2 slot re-verification (A2): KH14 = line-initial standalone
+         counted entry head, CLEAN strict integer run q=2 -- the
+         sign's only secure quantity; 0 fractions on n=1 clean run
+         (structurally underpowered for the measure test -- declared).
+      D3 the KH82 FLANKING qualifier (NEW this round): [dam]+A336+
+         [dam] -- bare-standing, quantity and compound spelling all
+         unrecoverable; the r561 'HEAD-BARE' cell is an as-preserved
+         description; SECURE occ = 1, AS-PRESERVED occ = 2 (a
+         sharpened census relative to r561's flat occ=2).
+      D4 the KH14 clean-line fact (NEW): '*336 2' is the only damage-
+         free line of its 9-line host (8/9 lines damage-marked).
+      D5 host frame: both hosts UNCLOSED (no KU-RO family); KH14
+         column config = {*336, VIR+*307} integers vs {CYP, NI}
+         fractions; *336 = the only non-READ quantified head there.
+      D6 site fact: 2/2 tokens at KH on two documents (H4 adjudicates
+         what that licenses).
+    H1 axis check: UNDERPOWERED at n=1 (pre-declared expectation; the KH82 cell
+    is a lacuna artifact, excluded from the primary).  H3: UNDERPOWERED
+    (registered gate; the standalone-capable direction is descriptive
+    only).  C4: mid-column as preserved (rank 3/6), below test power.
+    Scope: TAB, KH, LMIB, as-preserved states.
+------------------------------------------------------------------------------
+
+COVERAGE IMPACT: partial -- the 2 *336 tokens gain validated
+annotations on the passing axis/axes (2/228 OO tokens = 0.9%); no
+token moves class by the strict r490 convention; the r537 occ>=3
+wall for sign-level class assignment is UNTOUCHED.
+
+FORWARD PREDICTIONS (for the r563 ledger; falsifiable):
+P1 composition: any future *336 token appears STANDALONE -- never
+   in-word, never in a '+'-ligature.  BREAKER: an in-word or ligatured
+   *336 (voids the standalone-only profile and H3's direction).
+P2 slot+economy: the next *336 attests as a line-initial counted entry
+   head governing a small clean INTEGER (1-9 band) on an unclosed TAB
+   list.  BREAKER: a fraction-bearing *336 quantity or a non-head
+   *336 (re-opens the measure/adjunct readings).
+P3 locality: the next attestation is KH-region.  BREAKER: a *336
+   outside KH (voids the locality annotation; two non-KH finds would
+   invert it).
+P4 embedding: the next quantified *336 sits among READ/WHAT co-heads,
+   not inside a PN-roster column.  BREAKER: a *336 entry head whose
+   quantified co-heads are PN-majority.
+P5 encoding: no variant letter, no second codepoint, no ligature for
+   A336.  BREAKER: any *336B-style or *336+X token.
+
+r561 target-list status: TARGET #4 (*336) -- refined on the embedding + locality axes (occurrence-level + as-attested)
+referent value formally EXHAUSTED at secure-occ=1 / as-preserved-occ=2
+-- a new attestation is the only path forward.
+
+==============================================================================
+END OF R570 RESULTS
+==============================================================================
