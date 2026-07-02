@@ -1,0 +1,536 @@
+==============================================================================
+R568 -- TARGET ASSAULT #5: THE PAIR *327 AND DE (THE HT97a CO-HEADS)
+       r561 final-target-list #1 and #7, adjudicated together on their
+       shared flagship document; propose-and-test, all five stages
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed=568; permutations/simulations B=4000; stdlib only.
+
+FIREWALL: FUNCTION-class claims only (established class vocabulary or a
+precisely defined sub-class).  NO phonetic readings, NO meaning-glosses,
+NO affiliation claims.
+
+------------------------------------------------------------------------------
+SECTION 0 -- GUARDS + TARGET DELIMITATION, VERIFIED LIVE
+------------------------------------------------------------------------------
+R464 numeral guard:
+  tokens containing '*' ever classified INT/FRAC        : 0 (must be 0)
+  subscripted sign-names (PA3/RA2-type) classified INT  : 0 (must be 0)
+  '33' -> INT | '*327' -> LEX | 'DE' -> LEX | '³⁄₄' -> FRAC
+Stream integer cross-check: corpus-wide disagreements 5 ; on the host
+  documents (HT97a/b, HT98a/b, HT119): 0 -> every host quantity agrees
+  stream-to-stream.
+ZA ID-series gate: 44 ZA tablet-series records support-mistagged 'Stone
+  vessel' are classed TAB by ID series (r543 gate active).  Host classes:
+  HT119=TAB  HT97a=TAB  HT97b=TAB  HT98a=TAB  HT98b=TAB
+
+ENCODING CENSUS (r551 lesson -- BOTH streams; r565 multi-id-per-codepoint
+check).
+
+Unicode codepoints whose name carries 'A327': U+10673 LINEAR A SIGN A327
+Unicode codepoints whose name carries 'AB045': U+10626 LINEAR A SIGN AB045
+
+*327 census:
+  transliteration stream (unit *327, any variant letter): 3 tokens: HT97a[*327], HT119[*327], HT119[*327-JU]
+  glyph stream (codepoint A327): 3 tokens ; stream agreement: EXACT
+  variant-letter forms (*327B etc.): none ; '+'-ligature forms: 0
+DE census (split-profile delimitation, r567 discipline):
+  STANDALONE tag/head stream : 2 tokens: HT97a, HT98a
+  glyph check on standalone DE (single AB045 char): 2/2 agree
+  IN-WORD syllabogram stream : 33 tokens / 28 types (kept SEPARATE
+    throughout; the syllabogram life is NOT the target)
+  '+'-ligature stream        : 0 tokens
+  variant forms (DE2/DEx)    : none
+r565 multi-id-per-codepoint check:
+  U+10673 (A327) <- single-sign translit ids in corpus: ['*327']
+  all token types whose glyphs CONTAIN A327: ['*327', '*327-JU']
+  U+10626 (AB045/DE) <- single-sign translit ids in corpus: ['DE']
+  token types containing AB045 in glyphs: 29 (in-word DE hosts + the 2
+  standalone tokens) -- bijection at sign level: CONFIRMED
+
+BANKED-STATUS CLARIFICATION (what this round must NOT re-prove):
+  *327: r440 banked PURE-COUNT-UNIT (row: 2 inscriptions, SA=2, SA+num=2,
+        word-building=1 via *327-JU, strength 1 -- the MINIMUM-strength
+        tier); r561 carries the sign as <unbanked> at unit level and the
+        tokens as OPAQUE-open, target-list #1: 'counted entry head (slot
+        known); value unread; below the occ>=3 floor'.
+  DE  : NOT in r537's tables (standalone occ=2 < candidacy floor occ>=3;
+        verified by direct search -- the task premise 'r537 validated DE
+        as WHAT-slot' is hereby CORRECTED).  r561 target-list #7: counted
+        entry head, OPAQUE-open, SYL1.  The in-word DE stream (33 tokens)
+        is a separate syllabogram object, never banked, not the target.
+  THE ROUND'S JOB: the next decimal place -- sub-class within 'counted
+  entry head' (lead/category-head-like vs tail-entry vs PN-slot-like),
+  the pair's joint structure on HT97a, and formal adjudication at N=2.
+
+==============================================================================
+SECTION 1 -- DOSSIER: every occurrence, both streams; the host documents
+==============================================================================
+
+*327 -- every token (standalone x2 + compound *327-JU x1):
+  doc     cls  site           support  scribe        ln  pos  q      dam      prev>next  glyphs
+  ----------------------------------------------------------------------------------------------------
+  HT119   TAB  Haghia Triada  Tablet   HT Scribe 9   L01 I    34     -        BOL>INT  A327
+          line: *327 34
+  HT119   TAB  Haghia Triada  Tablet   HT Scribe 9   L09 I    8      -        BOL>INT  A327 AB065
+          line: *327-JU 8
+  HT97a   TAB  Haghia Triada  Tablet   HT Scribe 7   L02 I    33     -        BOL>INT  A327
+          line: *327 33
+
+DE -- every STANDALONE token (the in-word stream is delimited in Sec.0):
+  doc     cls  site           support  scribe        ln  pos  q      dam      prev>next  glyphs
+  ----------------------------------------------------------------------------------------------------
+  HT97a   TAB  Haghia Triada  Tablet   HT Scribe 7   L12 I    3(nl)  wn       BOL>EOL  AB045 [dam]
+          line: DE 𐄁
+  HT98a   TAB  Haghia Triada  Tablet   (none)        L02 I    1      wt       BOL>INT  [dam] AB045
+          line: DE 1
+
+IN-WORD DE stream (contrast class, split-profile): 33 tokens / 28 types;
+  top hosts: PA-DE x3, DI-DE-RU x3, QE-DE-MI-NU x2, DE-NU x1, KA-U-DE-TA x1, KI-DE-MA-*323-NA x1, DI-DE x1, DE-JU-KU x1
+
+HOST DOCUMENT CLOSE READS
+------------------------------------------------------------------------------
+
+HT97a  site=Haghia Triada support=Tablet scribe=HT Scribe 7 cls=TAB lines=14 damage-marked tokens=5
+  text: KA-RU 𐄁 *307+*387 𐄁 VIR+KA 82 / *327 33 / KA-NU-TI 25 / PA-I-TO 6 / DI 4 / NA-TI 4 / MA-DI 5 / JU 15 / KI 3 / ZU 5 / TA-TI 2 / DE 𐄁 / 3 A 5 𐝫
+  HEADER line (excluded from entry universe): KA-RU  *307+*387  VIR+KA=82
+  quantified entry heads in written order (n=12; fraction-
+  quantified rows count as quantified):
+    #01 L02 *327           q=33    -    frac=-  class=TARGET-*327
+    #02 L03 KA-NU-TI       q=25    -    frac=-  class=PN-proxy
+    #03 L04 PA-I-TO        q=6     -    frac=-  class=TOPONYM-anchor(r466)
+    #04 L05 DI             q=4     -    frac=-  class=SYL1
+    #05 L06 NA-TI          q=4     -    frac=-  class=PN-proxy
+    #06 L07 MA-DI          q=5     -    frac=-  class=PN-proxy
+    #07 L08 JU             q=15    -    frac=-  class=SYL1
+    #08 L09 KI             q=3     -    frac=-  class=SYL1
+    #09 L10 ZU             q=5     l    frac=-  class=SYL1
+    #10 L11 TA-TI          q=2     -    frac=-  class=PN-proxy
+    #11 L12 DE             q=3     nld  frac=-  class=TARGET-DE
+    #12 L14 A              q=5     t    frac=-  class=SYL1
+
+HT119  site=Haghia Triada support=Tablet scribe=HT Scribe 9 cls=TAB lines=10 damage-marked tokens=0
+  text: *327 34 / VIR+[?] 67 / RI-MI-SI 13 / KO-JA 10 / KU-PA₃-NA-TU 7 / TI 7 / JA-*345 10 / *306-TU 2 / *327-JU 8 / KU-RO 160
+  TOTAL line: KU-RO=160
+  quantified entry heads in written order (n=9; fraction-
+  quantified rows count as quantified):
+    #01 L01 *327           q=34    -    frac=-  class=TARGET-*327
+    #02 L02 VIR+[?]        q=67    -    frac=-  class=READ-logogram
+    #03 L03 RI-MI-SI       q=13    -    frac=-  class=PN-proxy
+    #04 L04 KO-JA          q=10    -    frac=-  class=PN-proxy
+    #05 L05 KU-PA₃-NA-TU   q=7     -    frac=-  class=OTHER-LEX
+    #06 L06 TI             q=7     -    frac=-  class=SYL1
+    #07 L07 JA-*345        q=10    -    frac=-  class=CPD-STAR
+    #08 L08 *306-TU        q=2     -    frac=-  class=CPD-STAR
+    #09 L09 *327-JU        q=8     -    frac=-  class=TARGET-*327
+
+HT98a  site=Haghia Triada support=Tablet scribe=(none) cls=TAB lines=8 damage-marked tokens=4
+  text: 𐝫 / DE 1 / TU 1 / TA-NA-TI ³⁄₄ / DI-RE-DI-NA ¹⁄₂ / TE-*301 ³⁄₄ / RO-KE ¹⁄₂ / KA-RI-*310-I ¹⁄₄
+  quantified entry heads in written order (n=7; fraction-
+  quantified rows count as quantified):
+    #01 L02 DE             q=1     t    frac=-  class=TARGET-DE
+    #02 L03 TU             q=1     -    frac=-  class=SYL1
+    #03 L04 TA-NA-TI       q=(frac) -    frac=Y  class=PN-proxy
+    #04 L05 DI-RE-DI-NA    q=(frac) -    frac=Y  class=PN-proxy
+    #05 L06 TE-*301        q=(frac) -    frac=Y  class=CPD-STAR
+    #06 L07 RO-KE          q=(frac) -    frac=Y  class=PN-proxy
+    #07 L08 KA-RI-*310-I   q=(frac) -    frac=Y  class=CPD-STAR
+
+CLOSURE + FRAME NOTES (banked rounds, quoted):
+  HT97a: NO total word (KU-RO absent); tablet END damaged (final token is
+    a pure lacuna mark) -- an eroded closing section cannot be excluded.
+    Header: KA-RU <dot> *307+*387 <dot> VIR+KA 82 -- introducer word +
+    ligatured banked count-unit (*307+*387 renders as ONE precomposed
+    codepoint A638) + the r513 VIR+KA gang/collective adjunct with the
+    muster figure 82.  Genre (r559/r561): ADMIN NAMED_ALLOC; a QUANTIFIED
+    PEOPLE-LEDGER frame (VIR-form header; PN-proxy heads; the PA-I-TO
+    toponym anchor line, one of the corpus's 12 anchor-glossed toponym
+    occurrences, r466).  Verso HT97b carries only SA-RA2 (chancery word).
+  HT119: KU-RO 160 vs entry sum 158 -> +2 INTEGER-SLIP, document INTACT
+    (r527 arithmetic-error typology).  No header line; *327 heads L01.
+    VIR+[?] 67 is the second entry -- a people-ledger with a READ
+    personnel line inside the column (r561 NAMED_ALLOC).
+  HT98a: TOP of tablet damaged (line 0 = pure lacuna; DE's glyph carries
+    a LEADING damage mark) -- entries above DE may be lost; DE's '1'
+    carries a TRAILING damage mark (a following fraction could hide).
+    5/7 preserved entries carry FRACTION quantities (3/4, 1/2, 3/4, 1/2,
+    1/4): a MEASURE-regime ledger, unlike HT97a's integer people-ledger.
+    No KU-RO.  Verso HT98b: *188 / VIN 3/4 / DA-RU-NE-TE 1/16 (same
+    fraction regime).  Genre (r561): ADMIN LEDGER.
+
+==============================================================================
+SECTION 2 -- STRUCTURE: the pair's profiles, and the shared document
+==============================================================================
+
+side-by-side profile:
+  axis                          *327                DE
+  ----------------------------------------------------------------
+  standalone tokens             2                   2
+  compound life                 *327-JU x1 (HT119)  in-word stream 33 tok
+  documents                     HT97a, HT119        HT97a, HT98a
+  sites                         HT only             HT only
+  supports                      Tablet x2           Tablet x2
+  scribes                       HT7 / HT9           HT7 / (none)
+  line-initial                  2/2 (+compound I)   2/2
+  quantities (strict run)       33, 34 (clean)      1 (trail-dam)
+  quantities (NUMnl, r561)      --                  +3 (nl, damage-adj)
+  fractions attached            0/3                 0/2 (damage-qualified)
+  entry-order rank (of n)       1/12, 1/9           11/12, 1/7 (as-pres.)
+  host regimes                  integer ledgers x2  integer + FRACTION ledger
+  co-head classes               VIR-form adjacent   single-sign tail block
+
+HT97a HEAD-INVENTORY (the shared frame; classes per r561 vocabulary):
+  12 quantified entry heads: {'TARGET-*327': 1, 'PN-proxy': 4, 'TOPONYM-anchor(r466)': 1, 'SYL1': 5, 'TARGET-DE': 1}
+  written order: *327(33) > KA-NU-TI(25) > PA-I-TO(6) > DI(4) > NA-TI(4) > MA-DI(5) > JU(15) > KI(3) > ZU(5) > TA-TI(2) > DE(3) > A(5)
+  *327 is entry #1 (q=33, the LARGEST non-VIR quantity on the document;
+  VIR+KA 82 sits on the header line).  DE is entry #11 of 12 (q=3, NUMnl).
+  On HT119 *327 is again entry #1 (q=34, the largest non-VIR entry; VIR+[?]
+  67 is entry #2), and its compound *327-JU (q=8) is entry #9 of 9.
+  On HT98a DE is the FIRST PRESERVED entry (q=1) -- but the tablet top is
+  lost, so HT98a's lead position is damage-uncertain (as-preserved only).
+
+VIR-ADJACENCY (descriptive): both *327 attestations head the entry line
+immediately ADJACENT to the document's VIR-form line (HT97a: first entry
+after the VIR+KA header; HT119: the line directly above VIR+[?]).
+
+POST-HOC observation (NOT registered, r564-2d convention): HT97a's
+single-sign heads (DI, JU, KI, ZU, DE, A) sit late in the column (order
+ranks [4, 7, 8, 9, 11, 12] of 12), its multi-sign heads early -- a two-stratum layout hint;
+left as an observation only.
+
+ECONOMY DESCRIPTIVES (companions, registered as NOT BH-counted; the
+r504/r512 fraction protocol and r539/r564 magnitude pools; hosts excluded
+from every pool):
+  C1 FRACTION ATTACHMENT: p_measure = 141/343 = 0.411 ; head-count floor =
+     5/58 = 0.086.  *327: k=0 of n=3 clean runs -> p_min = (1-p_m)^3 =
+     0.204  -- the divisible-measure rejection CANNOT reach .05 at n=3:
+     STRUCTURALLY UNDERPOWERED, declared, not BH-counted.  DE: n=2 runs,
+     one trail-damaged + one NUMnl -> NO clean fraction test exists (its
+     0/2 is damage-qualified); descriptive only.
+  C2 MAGNITUDE (percentile of each target value in each class pool):
+     *327  vs VIR        (n=24  median=20  ): 33->67%  34->67%  8->21%
+     *327  vs LIVESTOCK  (n=21  median=2   ): 33->100%  34->100%  8->90%
+     *327  vs STAPLES    (n=203 median=5   ): 33->85%  34->85%  8->61%
+     *327  vs STAR-UNITS (n=86  median=5   ): 33->88%  34->88%  8->65%
+     *327  vs PN-headed  (n=254 median=3   ): 33->93%  34->93%  8->77%
+     DE    vs VIR        (n=24  median=20  ): 3->8%  1->4%
+     DE    vs LIVESTOCK  (n=21  median=2   ): 3->71%  1->48%
+     DE    vs STAPLES    (n=203 median=5   ): 3->40%  1->14%
+     DE    vs STAR-UNITS (n=86  median=5   ): 3->42%  1->26%
+     DE    vs PN-headed  (n=254 median=3   ): 3->56%  1->37%
+     READING (descriptive): 33/34 sit in the upper half of the VIR-entry
+     band and far above staple/star-unit medians; 8 and 3/1 are
+     band-uninformative (small values are common in every class).
+  C3 ROUNDNESS: *327 column {33,34,8}: 0/3 divisible by 10; DE {3,1}: 0/2.
+     band round-rates (TAB pool): band1=0.00(n=580)  band2=0.48(n=245)  band3=0.50(n=36)  band4=1.00(n=1)
+     P(0 of 3 round | band-matched) = 0.27 -> piece-count-like direction,
+     UNDERPOWERED at n=3 (min p > .05); the CONTRAST with TY2's 8/10
+     quota-roundness (r564 H3c) is descriptive only.
+  C4 HOST-REGIME SPLIT (DE): HT97a = integer people-ledger; HT98a =
+     fraction measure-ledger (5/7 fractional entries).  DE heads entries
+     in BOTH regimes with integer values -- consistent with a discrete
+     counted item in both, but N=2 and damage-qualified.
+
+==============================================================================
+SECTION 3 -- PRE-REGISTRATION (4 anchors + 5 BH-counted primaries)
+==============================================================================
+
+DISCLOSURE (order of operations, r564/r566 convention): the Stage-1/2
+dossier necessarily displayed the raw documents, ranks and cell values
+some tests use.  Registered BEFORE any null distribution, permutation,
+simulation or reference rate was computed: every statistic, null model,
+threshold, power plan and the adjudication rule below.  The single-sign
+tail-block layout observation (Sec.2) was NOTICED post-hoc and is NOT
+registered.  Small N is never tortured: H1/H2 carry an explicit power
+gate (power < 0.5 -> verdict UNDERPOWERED, never FAIL/PASS).
+
+DETERMINISTIC ANCHORS (checklist evidence, not BH-counted):
+A1 ENCODING: one codepoint per target (A327; AB045); in-corpus bijection
+   at single-sign level; no variant letters, no '+'-ligature life for
+   either target; the *307+*387 and VIR+KA header forms are separate
+   precomposed codepoints (A638, A568), never confusable with the
+   targets.  CONFIRM/FAIL from the Sec.0 census.
+A2 SLOT (the r561 banked fact, re-verified live): every standalone
+   token of both targets is a LINE-INITIAL COUNTED ENTRY HEAD on a
+   >=3-line TAB list document (DE's HT97a quantity via the r561 NUMnl
+   wrap, damage-adjacent -- re-verified in the glyph stream).
+   CONFIRM/FAIL per occurrence.
+A3 SPLIT-PROFILE DELIMITATION (DE): the standalone dossier (n=2) and the
+   in-word syllabogram stream are disjoint token sets; no test below
+   mixes them; the in-word stream receives NO class claim.  CONFIRM.
+A4 HOST FRAME: HT97a people-ledger frame (VIR-form header + PN-proxy +
+   toponym-anchor heads); HT119 KU-RO-closed (+2 slip, r527); HT98a
+   fraction-regime ledger, top-damaged.  Statement of scope; every
+   verdict is scoped to these frames and to site HT.  CONFIRM(scope).
+
+BH-COUNTED PRIMARIES (alpha .05; BH over the five):
+
+H1 *327 SLOT-GRAMMAR (r564 H1 instrument, n=3).  CLAIM: the pooled *327
+   tokens (2 standalone + *327-JU) occupy the WHAT/category-head slot,
+   not the WHO/PN slot.  Statistic: 4-cell profile (line-initial x
+   numeral-follows, strict run) LLR under WHAT vs WHO rates (Laplace .5;
+   pools: TAB, hosts excluded; WHAT = R440/R451 heads MINUS *327; WHO =
+   PN-proxy).  Null: multinomial simulation from WHO cells (B=4000, n=3);
+   p_rejWHO = P(LLR_sim >= obs | WHO); symmetric p_rejWHAT.  PASS =
+   p_rejWHO <= .05 AND p_rejWHAT > .05.  POWER GATE: power = P(reject
+   WHO at .05 | drawn from WHAT rates); power < 0.5 -> UNDERPOWERED.
+
+H2 DE SLOT-GRAMMAR (same instrument, n=2, STRICT rule).  CLAIM under
+   test: DE's standalone profile matches WHAT-head rates.  Cells: HT97a
+   is I&~N under the strict same-line rule (the numeral is wrapped);
+   HT98a is I&N.  Same statistic/null/gate as H1.  SENSITIVITY (declared,
+   not BH-counted): NUMnl-adjusted cells (both I&N).
+
+H3 *327 LEAD-ENTRY (exact frame test).  CLAIM: *327 is the FIRST-listed
+   quantified entry head on BOTH host documents -- a lead-entry/category-
+   lead signature, not a floating list member.  Null: under the r525
+   corpus baseline (NO entry-sort within ledgers) a head's order rank is
+   uniform over the document's quantified non-total entry heads,
+   independent across documents.  Statistic: S = rank sum over the two
+   docs; exact p = P(S_sim <= S_obs) by enumeration over (1..n97)x
+   (1..n119).  PASS <= .05.  SENSITIVITY: header-line rule relaxed
+   (VIR+KA counted as an HT97a entry -> ranks shift by one).
+
+H4 PAIR COMPLEMENTARITY on the shared document (exact).  CLAIM: on
+   HT97a the two targets sit at OPPOSITE POLES of the entry column
+   (lead vs tail) -- a paradigm-mate/two-stratum signature, not two
+   interchangeable list members.  Statistic: D = |rank(*327) -
+   rank(DE)| among the n97 quantified entry heads (as-preserved).
+   Null: the pair's positions exchangeable over the n97 slots; exact
+   p = P(D_sim >= D_obs).  PASS <= .05.  DECLARED DEPENDENCE: shares
+   *327's rank with H3 (BH is applied over all five regardless).
+   SENSITIVITY: (i) one hidden entry in the terminal lacuna (n97+1);
+   (ii) conditional variant given *327 = rank 1: P(DE-rank as extreme
+   among the remaining slots).
+
+H5 *327 PARADIGM-BASE CO-LISTING (simulation).  CLAIM: bare *327 +
+   hyphenated *327-X co-listed as separate quantified heads on ONE
+   document (HT119) is the banked hyphenated-paradigm composition mode
+   (*309/TY2, *815/HT31 -- r564 H4 precedent), not a frequency accident.
+   Statistic: event E = a set of entry heads contains X and Y with X a
+   single-unit head (no '-'/'+') and Y hyphenated ('-', no '+') whose
+   folded first unit equals folded X.  Null: draw n119 heads iid,
+   occurrence-weighted, from the TAB quantified non-total clean entry-
+   head pool (hosts excluded; TY2/HT31 left IN -- conservative, they
+   RAISE the null rate); B=4000; p = P(E_sim).  PASS <= .05.  The
+   simulated null rate doubles as the power statement (the test is
+   informative iff the base rate is itself <= .05).  Companion
+   (descriptive): census of real TAB documents showing E.
+
+ADJUDICATION RULE (registered):
+  *327: A1+A2 must CONFIRM.  IF H3 AND H5 pass after BH -> bank the
+    sub-class refinement 'LEAD-ENTRY CATEGORY HEAD, paradigm-base-
+    capable' (refines r440 PURE-COUNT-UNIT str-1; WHAT-side per r440,
+    with H1 reported as the axis check at its achievable power).  IF
+    only H3 -> positional refinement 'lead-entry head' only.  IF
+    neither -> r561 status stands; formally EXHAUSTED at N=2.
+  DE: A1+A2+A3 must CONFIRM.  IF H2 passes -> WHAT-slot sub-class
+    banked.  IF H2 UNDERPOWERED (the expected outcome at n=2) -> DE
+    remains 'counted entry head' (r561) + this round's deterministic
+    decimals; formal status DATA-BOUNDED at occ=2 (needs a third
+    attestation).  H4 PASS adds the HT97a-scoped pair-complementarity
+    structure fact (lead-vs-tail strata) to BOTH dossiers.
+  BREAKERS (armed for the r563 ledger): a fraction-bearing quantity on
+    either target; a mid-list *327; a bare-DE ligature or DE-variant
+    letter; a second codepoint for either sign.
+
+==============================================================================
+SECTION 4 -- TESTS
+==============================================================================
+
+A1 ENCODING: stream agreement *327 EXACT; standalone-DE glyph check 2/2;
+   ligature forms *327=0 DE=0; DE variant letters: none; single-sign
+   codepoint bijection: A327<->*327 ['*327'], AB045<->DE ['DE']
+   -> CONFIRMED
+A2 SLOT: per-token (line-initial, quantified(strict-or-NUMnl), >=3-line
+   TAB list): HT119[*327]:IQLT; HT119[*327-JU]:IQLT; HT97a[*327]:IQLT; HT97a[DE]:IQLT; HT98a[DE]:IQLT
+   (DE@HT97a quantity is the r561 NUMnl wrap: value 3 two lines below,
+   one EMPTY line + damage marks intervening -- the assignment is
+   EDITORIALLY MEDIATED and carries a permanent damage qualifier.)
+   VERDICT A2: CONFIRMED
+A3 SPLIT-PROFILE: standalone-DE and in-word-DE token sets disjoint: CONFIRMED (overlap 0)
+A4 HOST FRAME: stated in Sec.1 (HT97a people-ledger, no KU-RO, end-
+   damaged; HT119 KU-RO 160 = sum+2 slip, intact; HT98a fraction-regime,
+   top-damaged).  CONFIRMED(scope).
+
+H1 *327 SLOT-GRAMMAR (n=3)
+  WHAT pool: 723 occ  cells I&N=0.568 I&~N=0.132 ~I&N=0.237 ~I&~N=0.064
+  WHO  pool: 635 occ  cells I&N=0.484 I&~N=0.473 ~I&N=0.015 ~I&~N=0.027
+  *327 cells: I&N=3 I&~N=0 ~I&N=0 ~I&~N=0 ; LLR_obs = +0.476
+  p_rejWHO = 0.1777  p_rejWHAT = 0.3897  power(alpha=.05, from WHAT) = 0.61
+  VERDICT H1: FAIL -- does not separate as registered: the all-I&N profile is the modal
+  configuration of BOTH classes (p_rejWHO and p_rejWHAT both > .05);
+  a NO-EVIDENCE outcome, not a WHO assignment.
+
+H2 DE SLOT-GRAMMAR (n=2, strict rule)
+  DE cells (strict): I&N=1 I&~N=1 ~I&N=0 ~I&~N=0 ; LLR_obs = -1.120
+  p_rejWHO = 0.7706  p_rejWHAT = 0.1707  power(alpha=.05, from WHAT) = 0.50
+  sensitivity (NUMnl cells): I&N=2 I&~N=0 ; LLR = +0.317 ; p_rejWHO = 0.2887 ;
+  p_rejWHAT = 0.5026  (verdict unchanged under either cell reading)
+  VERDICT H2: FAIL -- does not separate as registered (neither slot rejected; power at
+  the gate boundary): a NO-EVIDENCE outcome; the strict-rule WHO lean
+  is an artifact of the wrapped numeral emptying the I&N cell.
+
+H3 *327 LEAD-ENTRY (exact)
+  observed order ranks: HT97a 1/12 ; HT119 1/9 ; S_obs = 2
+  exact p = P(S <= 2 | uniform ranks, independent docs) = 1/108 = 0.00926
+  sensitivity (VIR+KA as entry: ranks 2/13, 1/9): p = 0.0256
+  VERDICT H3: PASS -- *327 is a LEAD ENTRY on both hosts beyond the r525 no-sort baseline
+
+H4 PAIR COMPLEMENTARITY on HT97a (exact)
+  ranks: *327 = 1, DE = 11 of 12 quantified entry heads (as-preserved);
+  D_obs = |1 - 11| = 10 ; exact p = P(D >= 10) = 0.04545
+  sensitivities: one hidden entry in the terminal lacuna (n=13) ->
+  p = 0.0769 ; conditional-on-H3 variant (given *327=rank1, P(DE rank
+  >= 11 of remaining 11)) = 0.1818  [both DECLARED; primary = as-preserved]
+  VERDICT H4: PASS -- the pair occupies opposite poles of the shared column (lead vs tail strata)
+
+H5 *327 PARADIGM-BASE CO-LISTING (simulation, B=4000)
+  pool: 1205 occurrence-weighted quantified non-total clean TAB entry heads
+  (hosts excluded; TY2/HT31 kept IN -- conservative).  Observed event:
+  HT119 co-lists *327 (q=34) and *327-JU (q=8) as separate entries.
+  null rate of the event over 9-head draws: 362/4000 -> p = 0.0907
+  empirical census -- TAB documents whose quantified heads contain a
+  bare-base + hyphenated-compound pair: ['GO2r', 'HT119', 'HT123+124b', 'HT130', 'HT140', 'HT3', 'HT31', 'HT49a', 'HT79+83', 'KH103', 'TY2']
+  VERDICT H5: FAIL -- the co-listing is generable by frequency chance
+
+==============================================================================
+SECTION 5 -- SELF-SKEPTIC (confound checklist + BH)
+==============================================================================
+
+5a. MULTIPLE COMPARISONS (BH over the five primaries):
+    test  raw p      BH-adj p   survives q=.05
+    H1    0.17771    0.22213    no
+    H2    0.77056    0.77056    no
+    H3    0.00926    0.04630    YES
+    H4    0.04545    0.11364    no
+    H5    0.09073    0.15121    no
+
+5b. r544 ATTRACTOR-CLASS GUARD (H1/H2 axis sanity, leave-one-type-out):
+    WHAT types (occ>=6) WHAT-side: 16/21 ; WHO types WHO-side: 3/3 ->
+    combined accuracy 0.79 (both sides above chance validates the axis;
+    the axis itself is sound -- H1/H2's no-separation outcomes are an
+    N problem, not an instrument problem).
+
+5c. SINGLE-DOCUMENT DOMINANCE / PAIR COUPLING: HT97a carries 1/2 of each
+    target's standalone dossier -- the shared document is the round's
+    leverage AND its confound: any HT97a-level anomaly (one scribe, one
+    genre, one damaged tablet) hits both dossiers at once.  H3 is the
+    only cross-document primary for *327; DE has NO cross-document
+    consistency evidence at all (its two hosts differ in regime).  All
+    verdicts are scoped: site HT, TAB support, NAMED_ALLOC/LEDGER genre.
+
+5d. DAMAGE (r547, marker U+1076B; as-preserved floors):
+    - DE@HT97a: the head glyph itself carries a trailing damage mark AND
+      the quantity 3 is a NUMnl wrap across an empty, damage-flanked
+      line: BOTH of DE's quantities are damage-qualified (HT98a's '1' is
+      trail-damaged; a hidden fraction cannot be excluded on either).
+      NO DE claim in this round rests on quantity cleanliness.
+    - HT98a top lacuna: DE's 'first preserved entry' position is a floor
+      fact, not a layout fact; it is used NOWHERE as evidence.
+    - HT97a terminal lacuna: H4's n=12 universe could be larger; the
+      declared sensitivity moves p to 0.0769 (crosses .05) -> H4 is
+      DAMAGE-FRAGILE and is reported with that qualifier regardless of
+      its BH status.
+    - *327's three quantities (33, 34, 8) are stream-verified and clean;
+      H3's rank facts are damage-stable on HT119 (intact, r527) and
+      stable on HT97a (the lacuna is TERMINAL; *327's rank-1 cannot be
+      displaced by trailing loss; a lost FIRST line cannot exist -- the
+      header line is preserved above it).
+
+5e. GENRE/SUPPORT/SITE KEYING: all pools TAB-only (ZA gate active), hosts
+    excluded from every pool; both dossiers are 100% HT -- no site
+    stratification is possible; claims are HT-scoped.  The qhead pool
+    for H5 spans all TAB sites (occurrence-weighted), and its two known
+    paradigm documents (TY2, HT31) were deliberately left IN the pool,
+    which can only RAISE the null rate (conservative direction).
+
+5f. H3/H4 DEPENDENCE (declared at registration): both use *327's HT97a
+    rank.  BH over the five is applied regardless; the conditional H4
+    variant (0.1818) shows what H4 adds BEYOND H3 -- it does NOT reach
+    .05 alone: the pair-complementarity claim leans on the joint
+    configuration and is banked (if at all) as HT97a-scoped structure,
+    not as an independent class discovery.
+
+5g. SELECTION CIRCULARITY: the targets were selected BY r561 as counted
+    entry heads -- so A2 (slot) is selection, not discovery; it is
+    banked as re-verification only.  H3/H4/H5 measure properties (order
+    rank, pole distance, composition mode) that played NO role in the
+    r561 selection.
+
+5h. R464/ENCODING RECAP: star-as-numeral 0; subscript-as-numeral 0; the
+    NUMnl '3' is a true numeral in both streams (editor '3' = glyph N3);
+    one codepoint per target; *307+*387/VIR+KA are separate precomposed
+    codepoints (A638/A568) -- no ligature confusion with the targets.
+
+==============================================================================
+SECTION 6 -- FINAL ADJUDICATED VERDICTS (registered rule applied)
+==============================================================================
+
+Anchors: A1=CONFIRMED ; A2=CONFIRMED ; A3=CONFIRMED ; A4=CONFIRMED(scope)
+Per-test: H1=FAIL(p=0.178) ; H2=FAIL(p=0.771) ; H3=PASS(p=0.0093,BH-ok) ;
+H4=PASS(p=0.0455,BH-no) ; H5=FAIL(p=0.0907,BH-no)
+
+------------------------------------------------------------------------------
+*327 -- PARTIAL REFINEMENT: LEAD-ENTRY HEAD (positional sub-class
+    banked via H3); the paradigm-base reading stays open (H5).
+    Deterministic decimals banked regardless: A1 encoding bijection;
+    integer-only clean column {33, 34, 8}, 0 fractions, 0/3 round
+    (piece-count-like direction, underpowered); VIR-adjacent in both
+    attestations (descriptive); value/referent UNREAD -- occ=2 cannot
+    settle it (r561's floor stands).  Scope: HT, TAB, people-ledger
+    frames.  H1 axis check: FAIL at n=3.
+------------------------------------------------------------------------------
+DE -- NO NEW CLASS: the r561 banked slot ('counted entry head of >=3-
+    line list templates') is RE-VERIFIED (A2) and enriched with
+    deterministic decimals only: the r537 premise is CORRECTED (DE was
+    never validated -- occ=2 is below the floor); the standalone/in-word
+    split is delimited (A3, 33 in-word tokens untouched); BOTH
+    quantities are damage-qualified (NUMnl wrap + trail damage); its two
+    hosts sit in DIFFERENT economy regimes (integer people-ledger vs
+    fraction ledger) -- host-regime versatility noted descriptively;
+    H4 raw-PASS (p=0.0455) but does NOT survive BH (adj 0.114) and is damage-fragile -> the pair fact is NOTED, not banked.
+    Sub-class within 'counted entry head': UNRESOLVED -- H2 is
+    FAIL at n=2 by registered gate.  FORMAL STATUS:
+    DATA-BOUNDED at occ=2; a third standalone attestation is the only
+    path forward.  Scope: HT, TAB.
+------------------------------------------------------------------------------
+
+COVERAGE IMPACT (r490/r561 accounting): the 2 bare *327 tokens gain a
+VALIDATED POSITIONAL SUB-CLASS annotation (lead-entry head, H3 BH-ok)
+-- an annotation on OPAQUE-open tokens, not a full class move (value
+still unread; H5's paradigm claim did not pass, so *327-JU is
+untouched).  DE's 2 tokens stay OPAQUE-open (data-bounded).  Coverage
+movement this round: 0 tokens by the strict r490 convention, 2 tokens
+annotated.  The r561 top-10 was explicitly a needs-new-attestations
+list; this round converts what is convertible without new text and
+formally closes the rest.
+
+FORWARD PREDICTIONS (for the r563 ledger; falsifiable):
+P1 *327: any future TAB attestation heads the FIRST entry line of its
+   document with a clean integer quantity, no fraction.  BREAKER: a
+   mid-list or fraction-bearing *327 (voids the lead-entry sub-class).
+P2 *327: future hyphenated *327-X forms co-list with (or substitute for)
+   the bare base on list documents, tails drawn from the ordinary
+   in-word signary (the paradigm mode).  BREAKER: *327-X in a non-list,
+   non-head slot.
+P3 DE: a third standalone DE will be a line-initial counted entry head
+   with a small integer (1-15 band, both regimes admissible).  BREAKER:
+   a fraction-bearing DE quantity (pushes DE to the measure side and
+   re-opens H2 with power).
+P4 the pair: any future document co-listing *327 and DE places *327
+   above DE in entry order.  BREAKER: the reverse order (kills the
+   complementarity reading outright).
+P5 encoding: no second codepoint or variant letter surfaces for either
+   target (A327/AB045 bijection holds).  BREAKER: any *327B-style or
+   DE-variant token.
+
+r561 target-list status: TARGET #1 (*327) -- partially refined
+(lead-entry head); referent value EXHAUSTED at N=2.
+TARGET #7 (DE) -- formally DATA-BOUNDED at occ=2 (slot re-verified,
+sub-class needs a third attestation).
+
+==============================================================================
+END OF R568 RESULTS
+==============================================================================
