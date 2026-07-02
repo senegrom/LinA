@@ -1,0 +1,517 @@
+==============================================================================
+R565 -- TARGET ASSAULT #2: THE *815-FAMILY (THE HT31 VESSEL LIST)
+       propose-and-test protocol, all five stages, one self-contained run
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed=565; permutations/simulations B=4000; stdlib only.
+
+FIREWALL: FUNCTION-class claims only (established class vocabulary or a
+precisely defined sub-class; 'vessel-ideogram-class, pictorial anchor' is
+the r505-sanctioned form -- never a word-gloss).  NO phonetic readings,
+NO meaning-glosses, NO affiliation claims.  The pre-audit rendering in
+analysis/full_translation_HT31_results.txt (substrate glosses etc.) is
+HISTORICAL ONLY; nothing from it is imported.
+
+------------------------------------------------------------------------------
+SECTION 0 -- GUARDS + FAMILY DELIMITATION, VERIFIED LIVE
+------------------------------------------------------------------------------
+R464 numeral guard:
+  tokens containing '*' ever classified INT/FRAC : 0   (must be 0)
+  '3000' classifies as INT (numeral)  |  '*815' as LEX  |  'PA₃'-bearing
+  token '*815-QA-PA₃' as LEX (subscript digits are sign indices, not
+  magnitudes).
+Stream integer cross-check (editor decimal vs Aegean glyph decode):
+  corpus-wide disagreements: 5  (HT67 idx5 402/420; HT107 idx7 84/86; HT127b idx27 291/292; HT131b idx13 451/452; TY2 idx22 82/84)
+  -> NONE is on HT31; family quantities are checked per-row below.
+ZA ID-series gate: 44 ZA tablet-series records support-mistagged 'Stone
+  vessel' are classed TAB by ID series (r543 gate active).  HT31 class = TAB.
+
+FAMILY DELIMITATION (which sign-ids belong -- decided BEFORE any test):
+
+(i) transliteration stream: '*815' as a unit -> 4 tokens, all on HT31;
+    variant letters (*815A/B/...): none ; '*816'/'*817' units corpus-wide: 0
+(ii) glyph stream: U+106A2 (LINEAR A SIGN A402-VAS) -> 4 tokens, all on HT31
+(iii) mapping authority (ideograms.js, the SAME file r505 used to anchor
+    the *4NN-VS series): codepoint U+106A2 '𐚢' carries 5 catalogue ids:
+      line 164   -> '*402-VS'
+      line 410   -> '*812'
+      line 413   -> '*815'
+      line 414   -> '*816'
+      line 415   -> '*817'
+    i.e. the encoder renders a BAND of vase-sign catalogue ids (*812/
+    *815/*816/*817, plus the GORILA id *402-VS) with ONE vessel-block
+    codepoint -- Unicode has no separate codepoints for these vase-sign
+    variants.  Only *815 is attested in the corpus text (0 tokens for
+    each of the others), so the identification that matters is: the
+    HT31 sign transliterated '*815' is FILED IN THE VESSEL BLOCK (a
+    class claim, NOT an identity claim of *815 = GORILA *402VAS).
+    In the corpus text the
+    id '*402-VS' is NEVER used (0 tokens); '*402' appears only inside the
+    unrelated ligature '*402+A' (MA10b), which is encoded with a DIFFERENT
+    codepoint (U+1072C).
+(iv) the *8NN id-space (r551 lesson -- delimitation by BOTH streams):
+      GOWc3      *809               U+1076C                      Roundel, Gournia
+      KH74       SI-*805-MI         U+1076B U+10624 U+10765 U+1063B Tablet, Khania
+      KHWc2054   *805-MI            U+10765 U+1063B              Roundel, Khania
+      KHWc2055   *805-MI            U+10765 U+1063B              Roundel, Khania
+      KHWc2065   *805-*351          U+10765 U+1068B              Roundel, Khania
+      KHWc2123   *810-PI-KA         U+1076D U+10622 U+1063E      Roundel, Khania
+      PH28b      *811               U+1076E                      Tablet, Phaistos
+      PRZa1      A-SA-SA-*802-ME    U+10607 U+1061E U+1061E U+10762 U+1060B Stone vessel, Prassa
+      PYR1       *806-VIN           U+10766 U+1064D              Tablet, Pyrgos
+      SAMWe4     *800               U+10760                      Tablet, Samothrace
+      THEtab.6   *801               U+1076B U+10761              Tablet, Thera
+    *8NN ids other than *815 mapping into the vessel block U+106A0..106B2:
+    0  -> the *800-*811 ids live in the A800-series / unassigned range
+    (U+10760..U+1076E), NOT the vessel block; they are unrelated one-off
+    signs at other sites and are EXCLUDED from the family.
+(v) '+'-ligature forms of *815 corpus-wide: 0 ; other A402-named
+    codepoints in the corpus: none
+(vi) stream agreement: EXACT (same token set) -- the transliteration id *815 and the codepoint
+    U+106A2 are BIJECTIVE in the corpus TEXT (each occurs only as the
+    other); the catalogue-level many-to-one rendering is documented in
+    (iii) and weighed in 5f/A1.
+
+FAMILY = the four *815/A402-VAS tokens.  FAMILY EXTENT: 4 tokens on 1
+document(s): HT31 -- a SINGLE-DOCUMENT family (HT31, Haghia Triada, Tablet,
+TAB-series, HT Scribe 12, context LMIB, findspot Villa Magazine; r476
+genre NAMED_ALLOC; r547 damage tier MARGINAL).  Every claim below is
+scoped to the family AS USED ON HT31; no cross-document generalization.
+
+==============================================================================
+SECTION 1 -- DOSSIER: every occurrence, both streams
+==============================================================================
+
+HT31  site=Haghia Triada  support=Tablet  scribe=HT Scribe 12  ID-class=TAB  lines=11
+prior work: r505 banked the *4NN-VS series ON THIS TABLET as counted
+VESSEL/CONTAINER types (class-level SUPPORTED: Unicode vessel block +
+ledger counting + R440 disjointness); the *815 group stayed OUTSIDE that
+round because its universe was built from '-VS'/VAS-classified and
+roundel-label signs -- *815 lacks the VS classifier in transliteration,
+so it never entered r505's 32-type universe.  r561 close-read HT31: the
+residue IS the *815 group + KI-DE-MA-*323-NA (5 OO tokens).  r564 Sec.5c:
+HT31 ranks 9th of 65 TAB docs in initial-sign concentration (share 0.364,
+dominant initial *815, classed 'other *NNN' amid READ-logogram column
+documents).  analysis/full_translation_HT31_results.txt exists as a
+PRE-AUDIT attempt (historical; its glosses are firewalled out).
+
+Per-occurrence table (4 tokens; position I=line-initial; q=governed
+quantity by the strict same-line R464-guarded run; dam flags: w=in-word
+damage mark, t=trailing damage at run end, l=leading damage on the
+numeral; '-' = no damage touches the row in either stream):
+
+  ln  token             base   tail          pos  q      dam  prev>next   glyphs
+  ----------------------------------------------------------------------------------------------------
+  L03 *815-QA-PA₃       *815   QA-PA₃        I    10     -    BOL>INT     A402VAS AB016 AB056
+  L09 *815              *815   (bare)        I    400    -    BOL>INT     A402VAS
+  L10 *815-SU-PA₃-RA    *815   SU-PA₃-RA     I    300    -    BOL>INT     A402VAS AB058 AB056 AB060
+  L11 *815-PA-TA-QE     *815   PA-TA-QE      I    3000   -    BOL>INT     A402VAS AB003 AB059 AB078
+
+Quantified family rows: 4/4 ; values [10, 400, 300, 3000]
+Stream check on family quantities: translit decimal vs Aegean glyph decode
+agree 4/4 (10=U+10110, 400=U+1011C, 300=U+1011B, 3000=U+10124).
+Fractions attached to family quantities: 0/4.  Damage marks on family
+rows (token or quantity run, either stream): 0/4 -- the family rows are
+the CLEAN part of a MARGINAL-tier tablet (HT31's damage sits on non-family
+rows; per-line census in Section 2).  Caveat: L11's 3000 is the tablet's
+final token -- a further token after it cannot be excluded by completeness
+alone, but no damage marker follows and the line prints as complete.
+
+==============================================================================
+SECTION 2 -- STRUCTURE: HT31 read closely
+==============================================================================
+
+2a. DOCUMENT ARCHITECTURE (11 lines; classes computed live; VS = banked
+    r505 vessel-ideogram module; FAM = *815 family):
+
+    ln   series   head token          q      row content (translit)
+    ----------------------------------------------------------------------------------------
+    L01  HEADER+VS TI-SA               --     𐄁 TI-SA 𐄁 PU-KO 𐄁 *410-VS 𐝫   [dam x2]
+    L02  ORPHAN-NUM 5                   5      5   [dam x1]
+    L03  FAM      *815-QA-PA₃         10     *815-QA-PA₃ 10
+    L04  VS       *415-VS-SU-PU       10     *415-VS-SU-PU 10
+    L05  VS       *416-VS-KA-RO-PA₃   10     *416-VS-KA-RO-PA₃ 10   [dam x1]
+    L06  PN       SA-JA-MA            30     SA-JA-MA 30   [dam x1]
+    L07  ORPHAN-NUM 10                  10     10   [dam x1]
+    L08  STAR-CPD KI-DE-MA-*323-NA    --     KI-DE-MA-*323-NA
+    L09  FAM      *815                400    *815 400
+    L10  FAM      *815-SU-PA₃-RA      300    *815-SU-PA₃-RA 300
+    L11  FAM      *815-PA-TA-QE       3000   *815-PA-TA-QE 3000
+
+    READING (descriptive): two sections.  SECTION A (L01-L05) = the
+    header (TI-SA PU-KO, dotted) + the counted VESSEL-CLASS block:
+    *410-VS [5], *815-QA-PA₃ 10, *415-VS-SU-PU 10, *416-VS-KA-RO-PA₃ 10
+    -- the family's first token sits INSIDE the banked VS series, in the
+    identical [sole head + NUM] template, at the identical magnitude (10).
+    BREAK (L06-L08): SA-JA-MA 30 (PN-proxy entry line), an orphan eroded
+    numeral 10, and KI-DE-MA-*323-NA (bare star-compound, star MEDIAL --
+    the same-tablet contrast case: not the head template).  SECTION B
+    (L09-L11) = the family block: *815 400, *815-SU-PA₃-RA 300,
+    *815-PA-TA-QE 3000.  The family STRADDLES the two sections; the two
+    magnitude regimes (5-30 vs 300-3000) split between them.
+
+2b. BASE x TAIL GRID (one base sign, no variant letters, no ligatures):
+  *815   x4 : QA-PA₃=10  (bare)=400  SU-PA₃-RA=300  PA-TA-QE=3000
+  tail slot inventory (3 modified forms, 8 slots, 7 distinct signs):
+    all tail signs : {'PA₃': 2, 'QA': 1, 'SU': 1, 'RA': 1, 'PA': 1, 'TA': 1, 'QE': 1}
+    first slot     : {'QA': 1, 'SU': 1, 'PA': 1}   final slot: {'PA₃': 1, 'RA': 1, 'QE': 1}
+  -> NO final-slot concentration (3 distinct finals on 3 forms): the
+     r564-H4 final-slot test is structurally unavailable at N=3; the only
+     recurrent tail sign is PA₃ (x2, once final once medial).
+
+2c. TAIL PARALLELISM WITH THE BANKED MODULE (same tablet, descriptive):
+    VS-module tailed forms: ['SU-PU', 'KA-RO-PA₃'] -> tails ['KA', 'PA₃', 'PU', 'RO', 'SU']
+    family tails: ['PA-TA-QE', 'QA-PA₃', 'SU-PA₃-RA'] ; SHARED tail signs: ['PA₃', 'SU']
+    Both series are [ideogram base + 2-3-sign hyphenated syllabic tail] --
+    r505 already read the VS versions as 'vessel + phonetic qualification'
+    forms.  The *815 compounds are built in EXACTLY that composition mode
+    (hyphenated qualifier, not '+'-ligature; the mode r564 named 'the
+    *815/HT31 mode' when the *309 paradigm matched it).
+
+2d. BARE BASE: *815 stands alone on L09 heading 400 -- and that row is
+    DAMAGE-FREE in both streams.  Unlike TY2 (where every bare *309 row
+    carried trailing erosion), 'the base can stand alone' is SECURE here.
+
+2e. THE QUANTITY COLUMN (family rows, written order): L03:10  L09:400  L10:300  L11:3000
+    document small-count block (L02-L07: VS, PN, orphan rows AND the
+    family's own L03): [5, 10, 10, 10, 30, 10]
+    family big block (L09-L11): [400, 300, 3000] -- 30x to 300x the small-block median.
+    internal order of the big block: 400 > 300 < 3000 -- not sorted;
+    consistent with r525 (no entry-sort within ledgers).  POST-HOC note,
+    not a registered test.
+    arithmetic-total scan (any family value = a consecutive block-sum of
+    other HT31 quantities, KU-RO-style): 0 hits -- no family value totals the document
+    KU-RO/KI-RO/PO-TO-KU-RO tokens on HT31: 0 -- HT31 does NOT close
+    with a total line (consistently, it is absent from the r527 totals/
+    arithmetic census).  The 400/300/3000 block is therefore NOT an
+    in-document summary tier: it neither carries a total word nor equals
+    any block-sum of the other quantities (deterministic anchor A3).
+
+==============================================================================
+SECTION 3 -- PRE-REGISTRATION (anchors + five primary hypotheses)
+==============================================================================
+
+Registered AFTER dossier assembly (the raw tablet is necessarily seen
+while building it) but BEFORE any null distribution or reference rate
+below was computed.  One primary statistic per hypothesis; B=4000; seed=565;
+BH correction over the five primary p-values; verdicts PASS / FAIL /
+UNDERPOWERED -- N=4 is never tortured: power gates are declared here and
+an expected-underpowered test stays registered (it can still surprise).
+Reference populations: TAB-series records only (ZA gate active), HT31
+excluded from every pool; TY2 remains IN the pools (its column was
+adjudicated r564; sensitivity variants without it are reported).
+
+DETERMINISTIC ANCHORS (checklist evidence, not BH-counted):
+A1 PICTORIAL BLOCK (the r505 external anchor applied to the family base):
+   the family codepoint U+106A2 lies inside the Unicode/GORILA vessel-
+   ideogram block U+106A0..106B2 that r505 validated for the *4NN-VS
+   series; the mapping authority (ideograms.js) files the id *815 at a
+   vessel-block codepoint (shared, at catalogue level, with the corpus-
+   unattested vase ids *812/*816/*817 and GORILA *402-VS -- a CLASS
+   anchor, not a sign-identity anchor); the mapping is bijective in the
+   corpus text; no other *8NN id enters the block.  CONFIRM/FAIL.
+A2 DISJOINTNESS (r505 prediction (c)): *815 is in neither the R440
+   count-unit set nor the commodity-logogram inventory.  CONFIRM/FAIL.
+A3 NON-SUMMARY: no KU-RO/KI-RO/PO-TO-KU-RO on HT31 and no family value
+   equals a consecutive block-sum of the document's other quantities
+   (already shown, Sec. 2e).  CONFIRM/FAIL.
+
+BH-COUNTED PRIMARIES:
+
+H1 SLOT-GRAMMAR (counted-head slot).  CLAIM: pooled family tokens occupy
+   the WHAT/commodity-column head slot, not the WHO/PN slot.  Instrument
+   IDENTICAL to r564-H1: 4-cell profile (line-initial x numeral-follows)
+   of the 4 tokens; LLR = LL(cells|WHAT) - LL(cells|WHO), Laplace 0.5;
+   null: parametric multinomial from WHO cells (B draws of n=4);
+   p_rejWHO = P(LLR_sim >= LLR_obs | WHO); symmetric p_rejWHAT.
+   PASS = p_rejWHO <= .05 AND p_rejWHAT > .05.  Power plan: P(reject WHO
+   at .05 | family drawn from WHAT rates); if not-PASS and power < 0.5 ->
+   UNDERPOWERED (n=4 is 1/3 of r564's n; separation may be unreachable).
+   Companion (not BH-counted): the r505 counting prediction -- 4/4
+   numeral-followed vs the all-LEX TAB baseline rate, p = rate^4.
+
+H2 ECONOMY (fraction attachment; measure-class rejection).  CLAIM: the
+   family column rejects the divisible-measure class (r504/r512 protocol;
+   registered basis: the whole 4-value column is one head-family's
+   governed quantities).  Statistic: k=0 fractions on n=4 quantified
+   rows.  Null: Binomial(n, p_measure), p_measure = fraction-attachment
+   rate of MEASURE_HEADS entries (clean runs).  p = (1-p_measure)^n.
+   PASS <= .05.  POWER GATE (declared): powered iff p_measure >= 0.527
+   (= 1 - .05^(1/4)); r564 measured 0.413 on the same pool minus HT31,
+   so the EXPECTED verdict is UNDERPOWERED -- registered anyway; any
+   observed fraction would positively BREAK the tally reading (used in
+   the adjudication rule).  Sensitivity: off-HT rate; worst-case damage.
+
+H3 ECONOMY (magnitude tier; the 400/300/3000 question).  CLAIM: the
+   family big block (L09-L11 = {400, 300, 3000}, a contiguous document
+   section, not a value-picked subset) sits in the corpus's TOP magnitude
+   band -- a bulk-tally regime unlike ordinary per-line entries of any
+   class.  Statistic: mean-rank of the 3 values in the pooled all-class
+   TAB clean entry pool (totals excluded, HT31 excluded); two-sided
+   permutation (B=4000), direction must be HIGH.  PASS <= .05.  Power:
+   at n=3 only extreme location shifts are detectable; the claim IS an
+   extremity claim, so the test is adequately powered for it; percentile
+   placement, the top-10 corpus entries, per-class pool comparisons
+   (r564-H3 style), and the TOTALS-pool percentile (r539/r475 scale
+   context) are reported as descriptives.  Sensitivity: all 4 family
+   values; pool without TY2.
+
+H3c ECONOMY (round-number bias).  CLAIM: the family column is quota/
+   allocation-style round tallies, not piece-exact counts.  Statistic:
+   R = 4/4 quantified values are ONE-SIGNIFICANT-FIGURE round numbers
+   (v = d*10^k, d in 1..9, k>=1: 10, 400, 300, 3000).  Null: band-matched
+   draws from the TAB entry pool (bands 1-9/10-99/100-999/1000+; a band
+   with pool n<5 borrows the nearest populated LOWER band -- registered
+   fallback, needed because HT31's own 3000 is the corpus's only 1000+
+   entry); B sims; p = P(R_sim >= 4).  PASS <= .05.  UNDERPOWERED if the
+   null mean >= 2.6 (bands already >=65% one-sig-fig round).  Companion:
+   divisible-by-10 rate.
+
+H4 PARADIGM (base-slot anchoring; anti-PN).  CLAIM: the base sign is a
+   HEAD/classifier slot item, word-initial by rule -- 3/3 compound forms
+   carry *815 in slot 1 (the same-tablet contrast KI-DE-MA-*323-NA shows
+   stars CAN sit medially).  Statistic: 3/3 star-initial.  Null: the
+   occurrence-weighted star-initial share r among clean hyphenated words
+   mixing >=1 *NNN unit with >=1 syllabogram (TAB, HT31 excluded,
+   '+'-ligatures excluded; banked-star and VS words KEPT -- conservative,
+   they inflate r).  p = r^3 (analytic) + B-sim check.  PASS <= .05.
+   POWER GATE (declared): powered iff r <= 0.368 (else even 3/3 cannot
+   reach .05 -> UNDERPOWERED).  Sensitivity: unbanked-star-only pool.
+
+ADJUDICATION RULE (registered): the family is called a QUANTIFIED
+VESSEL-IDEOGRAM-CLASS HEAD GROUP (pictorial anchor, r505-inherited; base
++ hyphenated-qualifier forms; governed column = discrete integer tallies
+in a two-regime magnitude structure) iff
+  (i)   A1 AND A2 confirm, AND
+  (ii)  H3 PASSES after BH (the big block is top-band), AND
+  (iii) no powered contradiction: NOT (p_rejWHAT <= .05 with p_rejWHO >
+        .05) in H1, and k=0 fractions observed in H2.
+CONFIDENCE: MODERATE on (i)-(iii); HIGH if additionally >=2 of {H1, H3c,
+H4} PASS after BH.  If (ii) fails: 'vessel-ideogram-class, pictorial
+anchor (r505-inherited); column economy UNDETERMINED at N=4'.  If A1
+fails: the pictorial claim is dropped and the family is declared
+formally EXHAUSTED at current N.  Regardless of outcome: per-type
+referent identity stays UNDETERMINED (r505's per-member ceiling), and
+container-tally vs contents-unit at 400/300/3000 is adjudicated ONLY as
+far as tally-vs-divisible-measure (H2/H3c); beyond that, EXHAUSTED.
+
+==============================================================================
+SECTION 4 -- TESTS
+==============================================================================
+
+A1 PICTORIAL BLOCK: U+106A2 in U+106A0..106B2 = True ; ideograms.js ids on
+   the codepoint = ['*402-VS', '*812', '*815', '*816', '*817'] ; in-corpus bijection = True ; other *8NN in block = 0
+   -> CONFIRMED.  Evidential status: ONE encoding-authority classification (the
+   same authority and the same block that carried r505's class-level bank),
+   not per-token independent evidence; and a CLASS anchor only -- the
+   codepoint is a catalogue-level many-to-one rendering (Sec. 0 iii), so
+   nothing here identifies *815 with GORILA *402VAS specifically.
+A2 DISJOINTNESS: *815 in R440 count-units = False ; in commodity-logogram
+   inventory = False -> CONFIRMED.
+A3 NON-SUMMARY: total words on HT31 = 0 ; block-sum hits = 0 -> CONFIRMED.
+
+H1 SLOT-GRAMMAR
+  family 4-cell profile (n=4): I&N=4  I&~N=0  ~I&N=0  ~I&~N=0
+  WHAT pool: 720 occurrences  cells I&N=0.566 I&~N=0.131 ~I&N=0.238 ~I&~N=0.066
+  WHO  pool: 644 occurrences  cells I&N=0.493 I&~N=0.467 ~I&N=0.015 ~I&~N=0.026
+  LLR_obs (WHAT-positive axis) = +0.551
+  p_rejWHO  = 0.1092   p_rejWHAT = 0.3284   power(from WHAT, alpha=.05) = 0.67
+  companion (r505 counting prediction, not BH-counted): 4/4 numeral-
+  followed; all-LEX TAB baseline = 0.612 -> p = 0.1406 (CONSISTENT with the r505 counted-head prediction but not separable from the generic baseline at n=4 -- TAB rows are mostly counted)
+  VERDICT H1: FAIL -- does not separate as registered
+  READING: the family profile is the WHAT-modal cell (4/4 I&N) and is
+  fully WHAT-compatible (p_rejWHAT = 0.33); it fails to REJECT the WHO
+  null because WHO heads are also ~49% I&N -- on four sole-head+NUM
+  lines the informative anti-WHO cells cannot occur.  Formal FAIL on
+  separation (power 0.67); contradiction flag = False (no evidence the
+  family is PN-slot-like).
+
+H2 ECONOMY -- fraction attachment
+  family: k=0 fractions on n=4 quantified rows (integer-only column).
+  measure-class rate p_measure = 142/344 = 0.413  (clean runs, MEASURE_HEADS)
+  head-count floor rate         = 5/60 = 0.083  (COUNT_FLOOR_HEADS)
+  p(0 of 4 | measure class) = 0.1189    p(0 of 4 | floor) = 0.706
+  power gate: p_measure >= 0.527 required -> NOT met (as pre-declared)
+  sensitivity: trail-damaged family runs = 0 -> worst-case p = 0.1189 ;
+  off-HT measure rate = 0.585 -> p = 0.0297 ; fraction tokens on other HT
+  documents = 227 (the site writes fractions constantly: 0/4 is a choice).
+  VERDICT H2: UNDERPOWERED -- as pre-declared, n=4 cannot reject the measure class at rate 0.41;
+  the DIRECTION is clean (0/4, no fraction breaker fired) and floor-
+  compatibility holds (0.71) -- usable in the adjudication rule only
+  as the absence-of-breaker condition, never as a PASS.
+
+H3 ECONOMY -- magnitude tier (the 400/300/3000 block)
+  entry pool: 876 all-class TAB clean entries (totals excluded, HT31
+  excluded); big-block mean-rank = 873.5 (expected 440.0, N=879); direction
+  HIGH = True ; two-sided perm p = 0.0002
+  percentiles: 300 -> 99.2%  400 -> 99.3%  3000 -> 100.0%
+  pool max entry = 976 ; max TOTAL (KU-RO-line) = 1060 ; 3000 EXCEEDS both
+  (the only larger-than-1000 free integer anywhere, an unheaded 2000 on
+  MA9, is an orphan numeral outside the head-governed pool by
+  construction -- 3000 is the largest number written in the corpus).
+  top-10 TAB entries (value, head, doc): 976 GRA HT102; 941 HIDE MA6a; 684 DU HT15; 680 GRA HT92; 570 GRA HT15; 500 *309 TY2; 400 KI HT15; 290 *309 TY2; 250 *309 TY2; 245 MI HT34
+  TOTALS pool (KU-RO/KI-RO/PO-TO-KU-RO lines, n=34): median=78 max=1060 ;
+  family big block sits at the top of even the TOTALS scale (400/300 mid-
+  band, 3000 above the max total) -- bulk-tally magnitudes, r539/r475
+  scale context (descriptive).
+  vs VIR       : n=26   median=24    big-block mean-rank 28.0 (exp 15.0)  p=0.0010 -> band-DIFFERENT
+  vs LIVESTOCK : n=21   median=2     big-block mean-rank 23.0 (exp 12.5)  p=0.0010 -> band-DIFFERENT
+  vs STAPLES   : n=203  median=5     big-block mean-rank 203.0 (exp 103.5)  p=0.0002 -> band-DIFFERENT
+  vs STAR-UNITS: n=82   median=5     big-block mean-rank 84.0 (exp 43.0)  p=0.0002 -> band-DIFFERENT
+  vs PN-headed : n=261  median=3     big-block mean-rank 263.0 (exp 132.5)  p=0.0002 -> band-DIFFERENT
+  sensitivity: all 4 family values (incl. the small-block 10) -> p = 0.0010 ;
+  pool without TY2 -> p = 0.0002
+  VERDICT H3: PASS -- the L09-L11 sub-column occupies the corpus's TOP magnitude band; a bulk-
+  tally regime distinct from ordinary per-line entries of every class
+  (magnitude alone cannot name the referent; that is not claimed).
+
+H3c ECONOMY -- round-number bias (one-significant-figure)
+  R_obs = 4/4 one-sig-fig (10, 400, 300, 3000); divisible-by-10: 4/4.
+  band pools (1-9/10-99/100-999/1000+): n = {1: 591, 2: 251, 3: 34, 4: 0} ; one-sig-fig rates: {1: '0/591', 2: '116/251', 3: '6/34', 4: '0/0'}
+  registered fallback engaged for 3000 (band-4 pool n=0 < 5 -> borrows
+  band 3).  band-matched null: mean R = 0.99 ; p = P(R >= 4) = 0.0040
+  VERDICT H3c: PASS -- the column is round-tally (quota/allocation-style) beyond its bands' base rate
+
+H4 PARADIGM -- base-slot anchoring (star-initial by rule)
+  family: 3/3 compound forms carry *815 in slot 1 (same-tablet contrast:
+  KI-DE-MA-*323-NA holds its star MEDIALLY).
+  null pool: 141 occurrence-weighted clean star+syllabogram hyphenated
+  words (TAB, HT31 excluded, ligatures excluded, banked/VS words kept --
+  conservative); star-initial share r = 0.440
+  p = r^3 = 0.0850 (analytic) ; simulation check = 0.0797
+  power gate: r <= 0.368 required -> NOT met (even 3/3 cannot reach .05)
+  sensitivity (unbanked-star, non-VS words only, n=86): r = 0.395 -> p = 0.0618
+  VERDICT H4: UNDERPOWERED -- as gated: star-initial is too common corpus-wide for n=3 to discriminate
+
+==============================================================================
+SECTION 5 -- SELF-SKEPTIC (confound checklist + BH correction)
+==============================================================================
+
+5a. MULTIPLE COMPARISONS (BH over the five primary p-values; an
+    UNDERPOWERED verdict can never be rescued into PASS by BH):
+    test  raw p      BH-adj p   verdict        survives q=.05
+    H1    0.10922    0.11890    FAIL           no
+    H2    0.11890    0.11890    UNDERPOWERED   no
+    H3    0.00025    0.00125    PASS           YES
+    H3c   0.00400    0.01000    PASS           YES
+    H4    0.08502    0.11890    UNDERPOWERED   no
+
+5b. r544 ATTRACTOR-CLASS GUARD (H1 classifier sanity, leave-one-type-out):
+    WHAT types (occ>=6) correctly WHAT-side: 15/20 ; WHO types correctly
+    WHO-side: 4/4 -> combined accuracy 0.79 -- the instrument axis is
+    sound; H1's non-separation is an n=4 power fact, not an axis fact.
+
+5c. DOC-LEVEL INITIAL-CONCENTRATION PANEL (descriptive; TAB docs with
+    >=10 clean lexical tokens + HT31 marked '*'):
+    HT31 share = 4/11 = 0.364 (dominant initial *815) -> rank 10 of 66.
+      0.923  TY2        *309     (n=13)  other *NNN
+      0.619  TY3a       OLE      (n=21)  READ commodity logogram
+      0.533  HT42+59    OLE      (n=15)  READ commodity logogram
+      0.417  HT128a     GRA      (n=12)  READ commodity logogram
+      0.400  HT120      GRA      (n=10)  READ commodity logogram
+      0.400  HT11b      KA       (n=10)  syllabogram
+      0.400  HT101      OLE      (n=15)  READ commodity logogram
+      0.389  HT28a      OLE      (n=18)  READ commodity logogram
+      0.381  KH6        CYP      (n=21)  READ commodity logogram
+      0.364  HT31*      *815     (n=11)  other *NNN
+    READING: HT31 sits inside the logogram/count-unit COLUMN regime of
+    this panel (r564 5c found the same placement), not the PN-roster
+    regime -- converges with the head-slot reading without being a test.
+
+5d. DAMAGE (r547, marker U+1076B; HT31 tier MARGINAL):
+    damage marks by line: L01 x2, L02 x1, L05 x1, L06 x1, L07 x1
+    - ALL of HT31's damage sits on NON-family rows (header L01, the
+      orphan numerals L02/L07, the *416-VS head L05, SA-JA-MA's 30 L06).
+    - family rows: 0 damage marks in either stream; quantities agree
+      stream-to-stream 4/4; trail-damage worst case never fires (0 rows).
+    - the L05 *416-VS quantity and L02 '5' are damage-flagged: VS-module
+      counts are partly lower-bounded -- affects only descriptive small-
+      block contrasts, no registered statistic.
+    - L11's 3000 ends the tablet: completeness is an edge assumption
+      (stated in Section 1); GORILA prints the line complete.
+
+5e. GENRE / SUPPORT / SITE KEYING:
+    - all reference pools are TAB-series only (support-matched to HT31);
+      ZA gate active throughout.
+    - single-site, single-document, single-genre (HT, HT31, NAMED_ALLOC):
+      the verdict is scoped accordingly; no site stratification possible.
+    - HT itself is fraction-dense (227 fraction tokens on other HT docs):
+      the family's 0/4 integers are a scribal choice, not orthography.
+    - attractor note: HT31's OWN banked VS rows are in no pool (HT31 is
+      excluded wholesale), so the family is never compared to itself.
+
+5f. ENCODING (r551 lesson; the dual-ID trap): the family is written with
+    ONE precomposed codepoint (U+106A2) that the mapping authority files
+    under FIVE catalogue ids ('*402-VS', '*812', '*815', '*816', '*817').
+    A glyph-only search would call this 'the *402-VS family'; a
+    transliteration-only search would never see its vessel-block
+    membership; and the many-to-one catalogue rendering means A1 is a
+    CLASS anchor only (no *815 = *402VAS identity is claimed anywhere).
+    Both streams were censused: bijective in the text, 4 tokens, HT31
+    only; 0 '+'-ligature forms; no *815 variant letters; no *812/*816/
+    *817 token anywhere; the *800-*811 ids map OUTSIDE the block and are
+    excluded.  The family is an ENCODING-UNIFIED single-sign family.
+
+5g. R464: verified live in Section 0 (0 star-tokens numeral-classified;
+    subscript PA₃ never a magnitude; the 5 corpus stream-integer flags
+    are all off-HT31; family quantities agree 4/4).
+
+5h. SCOPE HONESTY (the r564 discipline): N=4 on one document.  H2 and
+    H4 hit their pre-declared power gates (UNDERPOWERED -- never tortured
+    into PASSes); H1 is a formal FAIL-to-separate (power 0.67, family in
+    the WHAT-modal cell, contradiction flag False).  The verdict below
+    leans on: deterministic anchors (A1-A3), the one adequately-powered
+    magnitude test (H3), the roundness test (H3c), and structure facts
+    -- nothing else.
+
+==============================================================================
+SECTION 6 -- FINAL ADJUDICATED VERDICT (registered rule applied)
+==============================================================================
+
+Anchors: A1=CONFIRMED ; A2=CONFIRMED ; A3=CONFIRMED
+Per-test: H1=FAIL ; H2=UNDERPOWERED ; H3=PASS(BH-ok) ; H3c=PASS(BH-ok) ; H4=UNDERPOWERED
+
+VERDICT: the *815-family is a QUANTIFIED VESSEL-IDEOGRAM-CLASS HEAD
+GROUP (pictorial anchor) -- one ideogram base rendered in the Unicode/
+GORILA vessel block (U+106A2; class anchor, not a sign-identity claim)
+by the same mapping authority that carried r505's *4NN-VS bank, used
+in the same row template as the banked module beside it: line-initial
+counted head, bare or carrying a 2-3-sign hyphenated syllabic
+qualifier (the r505 'vessel + phonetic qualification' composition
+mode, with tail-sign overlap SU/PA₃ across the two series on the same
+tablet), governing a discrete integer tally column.  The column runs
+in TWO magnitude regimes: one token inside the small per-type block
+(10, interleaved with the VS rows) and a closing three-line block
+(400 / 300 / 3000) in the corpus's TOP magnitude band -- bulk tallies
+(round, fraction-free, the block's peak 3000 exceeding every KU-RO
+total in the corpus), NOT an in-document summary tier (A3) and NOT a
+divisible-measure column as far as N=4 can see (0/4 fractions; H2
+direction clean but underpowered).
+
+CONFIDENCE: MODERATE within its scope -- ONE document, ONE site, ONE genre
+(HT31, Haghia Triada, NAMED_ALLOC).  In the established class
+vocabulary: vessel-ideogram-class head (pictorial anchor, r505-
+inherited) + qualifier tails, over a DISCRETE-TALLY column.  WHICH
+vessel type the base depicts, and whether the 400/300/3000 count
+containers or standardized container-loads, is FORMALLY EXHAUSTED at
+current N: no within-corpus test can separate those referent-level
+readings on a single document.  NO phonetic reading, NO gloss, NO
+affiliation.
+
+FORWARD PREDICTION (for the r563 ledger, falsifiable by the next find):
+any future attestation of *815 / A402-VAS should (i) appear on an
+administrative support as a line-initial counted head (or as a bare
+label on a sealing-class support, the r505 VS-series roundel mode),
+(ii) carry an integer, round-biased, fraction-free quantity, and (iii)
+hold slot 1 of any compound, with a 2-3-sign hyphenated syllabic tail.
+BREAKERS: a fraction-bearing *815 quantity; *815 in word-medial/final
+slot; *815 inside a PN-slot word.  Any one of these would void the
+class assignment registered here.
+
+r561 target-list status: TARGET #2 (*815-family / HT31) -- CLOSED at
+function-class level; referent level EXHAUSTED at current N.
+
+==============================================================================
+END OF R565 RESULTS
+==============================================================================
