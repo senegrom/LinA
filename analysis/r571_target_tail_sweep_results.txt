@@ -1,0 +1,1043 @@
+==============================================================================
+R571 -- TARGET ASSAULT #8: THE TAIL SWEEP (*335, *317, WI, TWE, *343)
+       the final five targets of the r561 top-10 list in one batched
+       round; batch-wide BH; all five stages per target
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed=571 fixed; B=4000 available; every registered test in this round is
+EXACT (binomial / finite enumeration / base-rate) at the tail's N --
+no Monte Carlo is drawn; stdlib only.
+(r570 / *336 runs concurrently elsewhere -- target #4 and its hosts
+ KH14/KH82 are not touched by this round.)
+
+FIREWALL: FUNCTION-class claims only (established class vocabulary or a
+precisely defined sub-class).  NO phonetic readings, NO meaning-glosses,
+NO affiliation claims.
+
+------------------------------------------------------------------------------
+SECTION 0 -- GUARDS + TARGET DELIMITATION, VERIFIED LIVE
+------------------------------------------------------------------------------
+R464 numeral guard:
+  tokens containing '*' ever classified INT/FRAC        : 0 (must be 0)
+  subscripted sign-names (PA3/RA2-type) classified INT  : 0 (must be 0)
+  '2' -> INT | '*335' -> LEX | 'TWE' -> LEX | '¹⁄₃' -> FRAC
+Stream integer cross-check: corpus-wide disagreements 5 ; on the 7 host
+  + 3 context documents: 0 -> every host/context quantity agrees
+  stream-to-stream.
+ZA ID-series gate: 44 ZA tablet-series records support-mistagged 'Stone
+  vessel' are classed TAB by ID series (r543 gate active).  No r571 host
+  is a ZA record, but ZA9/ZA14 (WI in-word hosts) are gated: TAB / TAB.
+  Host classes: ARKH3a=TAB  HT102=TAB  HT126b=TAB  HT93a=TAB  KH12=TAB  KH37=TAB  KH44=TAB
+
+ENCODING CENSUS (r551 lesson -- BOTH streams; r565 multi-id-per-codepoint
+check), all five targets at once.
+
+Codepoints named 'A335' (*335): U+1067B LINEAR A SIGN A335
+Codepoints named 'A317' (*317): U+10669 LINEAR A SIGN A317
+Codepoints named 'AB040' (WI): U+10623 LINEAR A SIGN AB040
+Codepoints named 'AB087' (TWE): U+10646 LINEAR A SIGN AB087
+Codepoints named 'A343' (*343): U+10683 LINEAR A SIGN A343
+
+Per-target census (translit stream vs glyph stream; corpus-wide, ALL
+record classes; 'stand'=single-unit token, 'in-word'=hyphenated unit,
+'lig'='+'-bound unit; stream agreement is evaluated on NON-'+' tokens
+because '+'-ligatures render as PRECOMPOSED codepoints -- the r568
+A638 precedent, verified per ligature in anchor A1):
+  target  stand  in-word  lig  glyph-tokens  stream(non-lig)  variant-letters
+  *335    2      0        0    2             EXACT            none
+  *317    2      2        1    4             EXACT            none
+  WI      2      20       2    22            EXACT            none
+  TWE     2      0        0    2             EXACT            none
+  *343    1      0        0    1             EXACT            none
+
+r565 multi-id-per-codepoint check (single-sign translit ids per
+codepoint + full type inventory per codepoint):
+  U+1067B (A335) <- ids ['*335'] ; host types (1): *335
+  U+10669 (A317) <- ids ['*317'] ; host types (3): *317, *317-QE-*353, *323-*317
+  U+10623 (AB040) <- ids ['WI'] ; host types (21): *903-I-DU-WI, DU-RU-WI, JA-DI-WI, JA-WI, NU-WI, PA₃-NI-WI, RI-TA-MA-NU-WI, TI-MA-RU-WI-TE ...
+  U+10646 (AB087) <- ids ['TWE'] ; host types (1): TWE
+  U+10683 (A343) <- ids ['*343'] ; host types (1): *343
+  -> one codepoint per target, one translit id per codepoint, no
+     variant letters anywhere: sign-level bijection CONFIRMED x5 (the
+     formal check is anchor A1).
+
+SPLIT-PROFILE DELIMITATION (r567 discipline -- decided BEFORE any test):
+  *335 : single stream.  In-word life 0, ligature life 0 corpus-wide.
+  *317 : THREE streams -- (i) standalone head tokens x2 (TARGET; both
+         ARKH3a); (ii) in-word life x2 (*323-*317 HT96a word-FINAL;
+         *317-QE-*353 PH9a word-INITIAL) -- separate lexemes, context
+         only; (iii) '+'-ligature life x1 (JU+*317+QE HT89) -- the r546
+         composition system, delimited.  No claim transfers.
+  WI   : THREE streams -- (i) standalone tokens x2 (TARGET; HT102,
+         KH37); (ii) in-word syllabogram life x20 tokens/20 types
+         (baseline for H2); (iii) '+'-ligature life x2 (VINb+WI KH5 --
+         an r546 commodity-subtype adjunct; WI+ZE[ KH43 damaged) --
+         delimited, not the target.
+  TWE  : single stream -- the in-word AND ligature streams are EMPTY
+         (0 tokens corpus-wide, all record classes): TWE has NO
+         syllabogram life anywhere in the corpus.  This is the r567 ZE
+         precedent ('ZE has NO syllabogram life') repeated on a TAB-
+         only sign; it becomes anchor A3 and the H1 statistic.
+  *343 : single stream.  In-word life 0, ligature life 0 corpus-wide.
+
+BANKED-STATUS CLARIFICATION (quoted from the archives; what this round
+must NOT re-prove):
+  *335 : r440 MARGINAL (SA=2, SA+num=1, WB=0, str 0).  Nothing else.
+  *317 : r440 CONFIRMED count-unit member, strength 2 (SA+num=2, WB=2:
+         *317-QE-*353 + JU+*317+QE); ADMIN-only 1.00; LinA-innovation;
+         ligature-ADJUNCT-only list.  The r561 '<unbanked>' unit tag is
+         SUPERSEDED by the r440 bank (r568 *327 precedent).  THE ROUND'S
+         JOB for *317 is the next decimal, not the class.
+  WI   : no banked state (r440/r501/r537/r567 direct searches: 0).
+  TWE  : no banked state (direct searches: 0).
+  *343 : r440 MARGINAL (SA=1, SA+num=1, str 0).  Nothing else.
+  All five: r561 'counted entry head (slot known); value unread; below
+  the occ>=3 floor' -- THE ROUND'S JOB: composition-mode and
+  distribution decimals achievable at occ<=2, honest exhaustion where
+  nothing is achievable.
+
+==============================================================================
+SECTION 1 -- DOSSIER: every occurrence, both streams; the host documents
+==============================================================================
+
+(damage codes: W leading damage INSIDE the word glyphs; v trailing;
+ w internal; t/l damage on the quantity run; n NUMnl damage-adjacent)
+
+1a. *335 -- the exact-type stream (THE TARGET):
+  doc     cls  site           support       scribe        ln  pos  q      dam      prev>next  glyphs
+  --------------------------------------------------------------------------------------------------------
+  KH12    TAB  Khania         Tablet        KH Scribe 1   L05 I    (frac) v        BOL>FRAC  A335 [dam]
+          line: *335 ¹⁄₃
+  KH44    TAB  Khania         Tablet        KH Scribe 1   L03 I    --     Wv       BOL>EOL  [dam] A335 [dam]
+          line: *335
+
+1b. *317 -- standalone stream (THE TARGET):
+  doc     cls  site           support       scribe        ln  pos  q      dam      prev>next  glyphs
+  --------------------------------------------------------------------------------------------------------
+  ARKH3a  TAB  Arkhalkhori    Tablet        ARKH Scribe 1 L06 I    2      -        BOL>INT  A317
+          line: *317 2
+  ARKH3a  TAB  Arkhalkhori    Tablet        ARKH Scribe 1 L10 I    2      -        BOL>INT  A317
+          line: *317 2
+
+    *317-family compounds/ligature (CONTEXT ONLY -- separate lexemes/system):
+  doc     cls  site           support       scribe        ln  pos  q      dam      prev>next  glyphs
+  --------------------------------------------------------------------------------------------------------
+  HT89    TAB  Haghia Triada  Tablet        HT Scribe 2   L02 I    22     -        BOL>INT  A542
+          line: JU+*317+QE 22
+  HT96a   TAB  Haghia Triada  Tablet        HT Scribe 8   L04 I    1      -        BOL>INT  A323 A317
+          line: *323-*317 1
+  PH9a    TAB  Phaistos       Tablet        (none)        L01 I    (frac) -        BOL>FRAC  A317 AB078 A353
+          line: *317-QE-*353 ≈ ¹⁄₄
+
+1c. WI -- standalone stream (THE TARGET):
+  doc     cls  site           support       scribe        ln  pos  q      dam      prev>next  glyphs
+  --------------------------------------------------------------------------------------------------------
+  HT102   TAB  Haghia Triada  Tablet        HT Scribe 5   L07 I    10     -        BOL>INT  AB040
+          line: WI 10
+  KH37    TAB  Khania         Tablet        (none)        L02 I    --     v        BOL>EOL  AB040 [dam]
+          line: WI
+
+    WI in-word stream (contrast class, split-profile): 20 tokens / 20
+    types (every one a hapax): *903-I-DU-WI, DU-RU-WI, JA-DI-WI, JA-WI, NU-WI, PA₃-NI-WI, RI-TA-MA-NU-WI, TI-MA-RU-WI-TE, U-RE-WI, WI-DI-NA, WI-DU, WI-JA, WI-JA-SU-MA-TI-TI, WI-NA-DU, WI-PI, WI-RA-RE-MI-TE, WI-SA, WI-SA-SA-NE, WI-TE-JA-MU, WI-TE-RO
+    in-word host sites (9): Haghia Triada, Khania, Knossos, Malia, Phaistos, Platanos, Pyrgos, Syme, Zakros
+    ligature stream: VINb+WI (KH5), WI+ZE[ (KH43, damaged) -- r546
+    commodity-adjunct system, delimited.
+
+1d. TWE -- the exact-type stream (THE TARGET; the corpus's ENTIRE TWE inventory):
+  doc     cls  site           support       scribe        ln  pos  q      dam      prev>next  glyphs
+  --------------------------------------------------------------------------------------------------------
+  HT126b  TAB  Haghia Triada  Tablet        (none)        L03 I    4      -        BOL>INT  AB087
+          line: TWE 4
+  HT126b  TAB  Haghia Triada  Tablet        (none)        L06 I    --     Wv       BOL>EOL  [dam] AB087 [dam]
+          line: TWE
+
+1e. *343 -- the exact-type stream (THE TARGET; occ=1):
+  doc     cls  site           support       scribe        ln  pos  q      dam      prev>next  glyphs
+  --------------------------------------------------------------------------------------------------------
+  HT93a   TAB  Haghia Triada  Tablet        HT Scribe 5   L11 I    2      -        BOL>INT  A343
+          line: *343 2
+
+DAMAGE FACTS AT TOKEN LEVEL (r547 discipline; permanent qualifiers):
+  *335@KH12  : TRAILING damage inside the word glyphs (A335+[dam]) -- a
+               longer *335-X form cannot be excluded; the quantity ¹⁄₃
+               is itself damage-marked (as-preserved value).
+  *335@KH44  : damage marks on BOTH sides ([dam]+A335+[dam]) -- type
+               identity fully as-preserved ([X-]*335[-X] not excludable).
+  WI@KH37    : TRAILING damage (AB040+[dam]) -- the r569 standalone-U
+               precedent: a truncated word-start (WI-[...]) cannot be
+               excluded; the SECURE standalone-WI census is therefore 1
+               (HT102), occ=2 only as-preserved.
+  TWE@HT126b L06: damage on BOTH sides ([dam]+AB087+[dam]) -- type
+               identity as-preserved; the secure clean TWE census is 1
+               (L03).  This token is HEAD-BARE (no quantity).
+  *317 x2, WI@HT102, TWE@HT126b L03, *343@HT93a: glyph-clean.
+
+HOST DOCUMENT CLOSE READS (7 hosts; then 3 context documents)
+------------------------------------------------------------------------------
+
+KH12  site=Khania support=Tablet scribe=KH Scribe 1 cls=TAB lines=11 damage-marked tokens=9
+  text: CYP 2 / *308 ¹⁄₂ / MI+JA+RU ¹⁄₂ / ¹⁄₃ / *335 ¹⁄₃ / *516 / ¹⁄₁₆ / *401+*304 ¹⁄₅ / *401+RU 𐝍𐝫 / *401+RU 𐝍𐝫 / 𐝫
+  TOTAL line: NONE (r527 closure status: UNCLOSED as preserved)
+  quantified entry heads in written order (n=7):
+    #01 L01 CYP            q=2     -    frac=-  class=READ-logogram
+    #02 L02 *308           q=(frac) -    frac=Y  class=STAR1
+    #03 L03 MI+JA+RU       q=(frac) -    frac=Y  class=OTHER-LEX
+    #04 L05 *335           q=(frac) -    frac=Y  class=TARGET-*335
+        L06 *516           UNQUANTIFIED head (excluded from rank universe)
+    #05 L08 *401+*304      q=(frac) -    frac=Y  class=CPD-STAR
+    #06 L09 *401+RU        q=(frac) t    frac=Y  class=CPD-STAR
+    #07 L10 *401+RU        q=(frac) t    frac=Y  class=CPD-STAR
+
+KH44  site=Khania support=Tablet scribe=KH Scribe 1 cls=TAB lines=4 damage-marked tokens=4
+  text: 𐝫 / 𐝫 / *335 / 𐝫
+  TOTAL line: NONE (r527 closure status: UNCLOSED as preserved)
+  quantified entry heads in written order (n=0):
+        L03 *335           UNQUANTIFIED head (excluded from rank universe)
+
+ARKH3a  site=Arkhalkhori support=Tablet scribe=ARKH Scribe 1 cls=TAB lines=12 damage-marked tokens=11
+  text: KA-NE GRA / ¹⁄₅ / OLIV 3 ¹⁄₅ / *131B 2 / 2 / *317 2 / 𐝫 / KI-NU GRA 13 / TE 2 / *317 2 / *312 2 / KU 3
+  HEADER line (r568 rule; excluded from entry universe): KA-NE  GRA
+  TOTAL line: NONE (r527 closure status: UNCLOSED as preserved)
+  quantified entry heads in written order (n=8):
+    #01 L03 OLIV           q=3     -    frac=Y  class=READ-logogram
+    #02 L04 *131B          q=2     t    frac=-  class=STAR1
+    #03 L06 *317           q=2     -    frac=-  class=TARGET-*317
+        L08 KI-NU          UNQUANTIFIED head (excluded from rank universe)
+    #04 L08 GRA            q=13    t    frac=-  class=READ-logogram
+    #05 L09 TE             q=2     -    frac=-  class=SYL1
+    #06 L10 *317           q=2     -    frac=-  class=TARGET-*317
+    #07 L11 *312           q=2     t    frac=-  class=STAR1
+    #08 L12 KU             q=3     -    frac=-  class=SYL1
+
+HT102  site=Haghia Triada support=Tablet scribe=HT Scribe 5 cls=TAB lines=9 damage-marked tokens=2
+  text: KA-PA / SA-RA₂ GRA 976 / PA₃-NI GRA+PA 33 / VIR+[?] GRA+PA 33 / DI-RI-NA 10 / MA-ZU 3 / WI 10 / I-KA 5 / KU-RO 1060
+  TOTAL line: KU-RO=1060
+  quantified entry heads in written order (n=7):
+        L01 KA-PA          UNQUANTIFIED head (excluded from rank universe)
+        L02 SA-RA₂         UNQUANTIFIED head (excluded from rank universe)
+    #01 L02 GRA            q=976   -    frac=-  class=READ-logogram
+        L03 PA₃-NI         UNQUANTIFIED head (excluded from rank universe)
+    #02 L03 GRA+PA         q=33    t    frac=-  class=READ-logogram
+        L04 VIR+[?]        UNQUANTIFIED head (excluded from rank universe)
+    #03 L04 GRA+PA         q=33    -    frac=-  class=READ-logogram
+    #04 L05 DI-RI-NA       q=10    -    frac=-  class=PN-proxy
+    #05 L06 MA-ZU          q=3     -    frac=-  class=PN-proxy
+    #06 L07 WI             q=10    -    frac=-  class=TARGET-WI
+    #07 L08 I-KA           q=5     -    frac=-  class=PN-proxy
+
+KH37  site=Khania support=Tablet scribe=(none) cls=TAB lines=4 damage-marked tokens=2
+  text: *304+[ ] 2 / WI / *304+[ ] / 𐝫
+  TOTAL line: NONE (r527 closure status: UNCLOSED as preserved)
+  quantified entry heads in written order (n=1):
+    #01 L01 *304+[ ]       q=2     -    frac=-  class=CPD-STAR
+        L02 WI             UNQUANTIFIED head (excluded from rank universe)
+        L03 *304+[ ]       UNQUANTIFIED head (excluded from rank universe)
+
+HT126b  site=Haghia Triada support=Tablet scribe=(none) cls=TAB lines=8 damage-marked tokens=7
+  text: *305 3 / 6 / TWE 4 / 𐄁 *21F / 𐝫 / TWE / TU 6 / 𐝫
+  TOTAL line: NONE (r527 closure status: UNCLOSED as preserved)
+  quantified entry heads in written order (n=3):
+    #01 L01 *305           q=3     -    frac=-  class=STAR1
+    #02 L03 TWE            q=4     -    frac=-  class=TARGET-TWE
+        L04 *21F           UNQUANTIFIED head (excluded from rank universe)
+        L06 TWE            UNQUANTIFIED head (excluded from rank universe)
+    #03 L07 TU             q=6     -    frac=-  class=SYL1
+
+HT93a  site=Haghia Triada support=Tablet scribe=HT Scribe 5 cls=TAB lines=15 damage-marked tokens=5
+  text: PA₃-NI-NA 𐄁 GRA-PA₃ 𐄁 RE+SE 12 / DI-RI-NA 𐄁 DA+RE+SE 43 ¹⁄₂ / KI-DI-NI 5 𐝆𐝅 / A-SE 𐄁 I-GRA+PA 26 ³⁄₄ / SA-RA₂ 20 / QA-QA-RU 𐄁 I-GRA+PA 5 / VIR+[?]-I 6 / DE-JU-KU 1 ¹⁄₂ / O-TI 𐄁 3 / DA-RI-DA *406-VS 2 / *343 2 / PA₃-NI-NA / PA-SE-JA 20 / VIR+[?] 10 ¹⁄₈ / KA 4
+  HEADER line (r568 rule; excluded from entry universe): PA₃-NI-NA  GRA-PA₃  RE+SE=12
+  TOTAL line: NONE (r527 closure status: UNCLOSED as preserved)
+  quantified entry heads in written order (n=13):
+        L02 DI-RI-NA       UNQUANTIFIED head (excluded from rank universe)
+    #01 L02 DA+RE+SE       q=43    -    frac=Y  class=OTHER-LEX
+    #02 L03 KI-DI-NI       q=5     -    frac=Y  class=PN-proxy
+        L04 A-SE           UNQUANTIFIED head (excluded from rank universe)
+    #03 L04 I-GRA+PA       q=26    -    frac=Y  class=OTHER-LEX
+    #04 L05 SA-RA₂         q=20    -    frac=-  class=OTHER-LEX
+        L06 QA-QA-RU       UNQUANTIFIED head (excluded from rank universe)
+    #05 L06 I-GRA+PA       q=5     -    frac=-  class=OTHER-LEX
+    #06 L07 VIR+[?]-I      q=6     -    frac=-  class=READ-logogram
+    #07 L08 DE-JU-KU       q=1     -    frac=Y  class=PN-proxy
+    #08 L09 O-TI           q=3     -    frac=-  class=PN-proxy
+        L10 DA-RI-DA       UNQUANTIFIED head (excluded from rank universe)
+    #09 L10 *406-VS        q=2     -    frac=-  class=CPD-STAR
+    #10 L11 *343           q=2     -    frac=-  class=TARGET-*343
+        L12 PA₃-NI-NA      UNQUANTIFIED head (excluded from rank universe)
+    #11 L13 PA-SE-JA       q=20    -    frac=-  class=PN-proxy
+    #12 L14 VIR+[?]        q=10    t    frac=Y  class=READ-logogram
+    #13 L15 KA             q=4     -    frac=-  class=SYL1
+
+HT96a (CONTEXT)  site=Haghia Triada support=Tablet scribe=HT Scribe 8 cls=TAB lines=11 damage-marked tokens=3
+  text: I-TI-TI-KU-NI 𐄁 A-PA-RA-NE 𐄁 A-AROM-TE 𐄁 / SI-MI-TA GRA 5 / RU-SA 4 / *323-*317 1 / PI-TA-RA 𐄁 1 / *323-*344 1 / — / KU-MA-RO 𐄁 𐄁 TE-NI 20 / NI 2 / — / 𐝫
+  HEADER line (r568 rule; excluded from entry universe): I-TI-TI-KU-NI  A-PA-RA-NE  A-AROM-TE
+  TOTAL line: NONE (r527 closure status: UNCLOSED as preserved)
+  quantified entry heads in written order (n=7):
+        L02 SI-MI-TA       UNQUANTIFIED head (excluded from rank universe)
+    #01 L02 GRA            q=5     -    frac=-  class=READ-logogram
+    #02 L03 RU-SA          q=4     -    frac=-  class=PN-proxy
+    #03 L04 *323-*317      q=1     -    frac=-  class=CPD-STAR
+    #04 L05 PI-TA-RA       q=1     -    frac=-  class=PN-proxy
+    #05 L06 *323-*344      q=1     -    frac=-  class=CPD-STAR
+        L08 KU-MA-RO       UNQUANTIFIED head (excluded from rank universe)
+    #06 L08 TE-NI          q=20    -    frac=-  class=PN-proxy
+    #07 L09 NI             q=2     -    frac=-  class=READ-logogram
+
+PH9a (CONTEXT)  site=Phaistos support=Tablet scribe=(none) cls=TAB lines=1 damage-marked tokens=0
+  text: *317-QE-*353 ≈ ¹⁄₄
+  TOTAL line: NONE (r527 closure status: UNCLOSED as preserved)
+  quantified entry heads in written order (n=1):
+    #01 L01 *317-QE-*353   q=(frac) -    frac=Y  class=CPD-STAR
+
+HT89 (CONTEXT)  site=Haghia Triada support=Tablet scribe=HT Scribe 2 cls=TAB lines=9 damage-marked tokens=1
+  text: A-SA-RA₂ 𐄁 *307 𐄁 *305 23 / JU+*317+QE 22 / MA-I-MI 24 / VIR+*313a 13 / TA-RA 5 / KU-RO 87 / CYP 2 ³⁄₄ / NI 2 ¹⁄₄ / VIN 6
+  HEADER line (r568 rule; excluded from entry universe): A-SA-RA₂  *307  *305=23
+  TOTAL line: KU-RO=87
+  quantified entry heads in written order (n=7):
+    #01 L02 JU+*317+QE     q=22    -    frac=-  class=CPD-STAR
+    #02 L03 MA-I-MI        q=24    -    frac=-  class=PN-proxy
+    #03 L04 VIR+*313a      q=13    -    frac=-  class=READ-logogram
+    #04 L05 TA-RA          q=5     -    frac=-  class=PN-proxy
+    #05 L07 CYP            q=2     -    frac=Y  class=READ-logogram
+    #06 L08 NI             q=2     -    frac=Y  class=READ-logogram
+    #07 L09 VIN            q=6     t    frac=-  class=READ-logogram
+
+CLOSURE + FRAME NOTES:
+  KH12  : an ALL-WHAT fraction ledger (KH Scribe 1): every preserved head
+    is a commodity logogram / banked star / '+'-ligature form (CYP 2,
+    *308 1/2, MI+JA+RU 1/2, *516, *401+*304 1/5, *401+RU x2) -- ZERO
+    PN-shaped heads; 6 of 9 preserved quantity slots are FRACTIONS.
+    *335 1/3 sits mid-column in a divisible-measure regime.  Two
+    decapitated fraction lines (L04 1/3; L07 1/16) mean lost heads are
+    possible.  No total; UNCLOSED.  Genre (r561): LEDGER.
+  KH44  : a 4-line scrap; three lines are pure lacunae; *335 (damage-
+    flanked) is the ONLY surviving token: an as-preserved single-head
+    fragment -- the r561 '>=3-line list' template is NOT verifiable
+    here (A2 carries that qualifier).  Genre (r561): UNCLASSIFIABLE.
+  ARKH3a: a TWO-SECTION allocation document (ARKH Scribe 1): section 1
+    opens KA-NE GRA (header rule), then OLIV 3 1/5, *131B 2, [2], *317 2;
+    section 2 opens KI-NU GRA 13 (mid-document), then TE 2, *317 2,
+    *312 2, KU 3.  *317 appears ONCE PER SECTION, both times with q=2,
+    among banked count-unit/logogram co-heads (*131B, *312, OLIV, GRA)
+    and sigla (TE, KU).  No PN-shaped head anywhere.  No total;
+    UNCLOSED.  Site Arkhalkhori -- the only non-HT/KH host in the batch.
+  HT102 : a GRA ledger (HT Scribe 5), KU-RO-CLOSED: KA-PA header word;
+    SA-RA2 GRA 976; PA3-NI / VIR+[?] GRA+PA 33+33; then a direct-head
+    tail section DI-RI-NA 10 / MA-ZU 3 / WI 10 / I-KA 5; KU-RO 1060.
+    Entry sum as preserved = 1070 vs KU-RO 1060 -> -10; r527 banked
+    typology: ENTRY-MATCH (the discrepancy equals one entry value; two
+    candidate '10' entries exist, DI-RI-NA and WI -- indeterminate,
+    noted only), document INTACT[w] (L03's '33' is damage-marked).
+    WI 10 sits in the PN-proxy tail section (r544 attractor frame).
+  KH37  : a 3-inscribed-line mini-list: *304+[ ] 2 / WI[dam] /
+    *304+[ ] -- both co-heads are forms of the r440 top-strength
+    count-unit *304 (damaged ligature adjuncts, unreadable).  WI is a
+    bare head between them, trail-damaged.  UNCLOSED.
+  HT126b: the VERSO of HT126a (r569's U-*49 host document -- one
+    physical tablet carries TWO tail targets): *305[dam] 3 / [6] /
+    TWE 4 / <dot> *21F[dam] / lacuna / TWE[dam] / TU 6 / lacuna.
+    Co-heads are the banked count-units *305 and *21F plus the sigla
+    TU: a WHAT-flavored small-integer column.  One decapitated numeral
+    (L02 '6', damage-adjacent).  No total; UNCLOSED.  Genre: LEDGER.
+  HT93a : a 15-line mixed ledger (HT Scribe 5 -- the same hand as
+    HT102): PN + ligature-commodity entries (RE+SE, DA+RE+SE, I-GRA+PA,
+    *406-VS), SA-RA2 20, VIR-form entries, single-sign entries (KA 4),
+    fractions on 5 lines.  *343 2 is entry #10 of 13 quantified, a
+    direct head+integer line.  No total; UNCLOSED.  PA3-NI-NA repeats
+    (L01 header + L12 bare).  Genre (r561): NAMED_ALLOC.
+  CONTEXT HT96a: NAMED_ALLOC; *323-*317 1 and *323-*344 1 co-listed --
+    the *323-X compound pair (r501); separate lexemes, no transfer.
+  CONTEXT PH9a : single-line docket; *317-QE-*353 heads a FRACTION
+    (1/4-run) -- the compound lives in a measure regime while the
+    standalone *317 heads integers (descriptive family split only).
+  CONTEXT HT89 : KU-RO-closed list (header A-SA-RA2 *307 *305 23);
+    JU+*317+QE 22 is entry #1; KU-RO 87 = 23+22+24+13+5 EXACT (closure
+    INTACT).  The ligature is r546-system material, not the target.
+
+==============================================================================
+SECTION 2 -- STRUCTURE: split profiles, positions, economy frame
+==============================================================================
+
+2a. COMPOSITION GRID (all five targets; corpus-wide, both streams):
+      target  stand  in-word  lig   in-word positions           sites(stand)
+      *335    2      0        0     --                          KH
+      *317    2      2        1     initial x1  final x1        ARKH
+      WI      2      20       2     initial x11  medial x1  final x8  HT+KH
+      TWE     2      0        0     --                          HT
+      *343    1      0        0     --                          HT
+    -> *335/*343/TWE are STANDALONE-ONLY signs; *317 adds a two-sided
+       in-word life + a ligature life; WI is a full ordinary syllabogram
+       (in-word life at 9 sites) with two standalone TAB tokens.
+
+2b. POSITION-IN-COLUMN (as-preserved rank among quantified non-total
+    entry heads, r568 extraction):
+      *335 : KH12 #4/7 (mid-column); KH44 no rank universe (bare
+             fragment head).
+      *317 : ARKH3a #3 and #6 of 8 -- once per GRA-section, mid-
+             column both times.
+      WI   : HT102 #6/7 (tail section); KH37 unquantified (no rank).
+      TWE  : HT126b #2/3 as-preserved; second token bare (no rank).
+      *343 : HT93a #10/13 (lower-mid column).
+    NO target holds a lead-entry slot anywhere (contrast *327, r568 H3).
+
+2c. POST-HOC observations (r564-2d convention -- NOTICED during dossier
+    assembly, NOT registered, NOT tested):
+    - ARKH3a: both *317 entries carry the SAME quantity (2) and sit in
+      symmetric section positions (section-final in 1, second in 2);
+      with 6 of 8 quantified heads carrying q=2..3 the repeat quantity
+      is unremarkable; left as an observation.
+    - HT102's r527 ENTRY-MATCH slip (-10) numerically equals WI's own
+      quantity (and DI-RI-NA's) -- indeterminate, NOT evidence.
+    - HT126a+HT126b: one physical tablet hosts two tail targets (U-*49
+      r569; TWE here) on opposite faces.
+    - HT93a L01/L12: PA3-NI-NA repeats as header + bare head on *343's
+      host -- a within-document head repeat OUTSIDE the target set.
+
+2d. ECONOMY DESCRIPTIVES (companions, registered as NOT BH-counted;
+    r504/r512 fraction protocol, r539/r564 magnitude pools; hosts +
+    context docs excluded from every pool):
+    C1 FRACTION ATTACHMENT: p_measure = 138/334 = 0.413 ; head-count floor
+       = 5/58 = 0.086.
+       *335: k=1 fraction on n=1 preserved run (the KH12 1/3, damage-
+       marked).  Direction: MEASURE-side -- the only tail target with a
+       fraction-bearing quantity.  Rejecting the head-count-floor class
+       needs p = p_floor = 0.086 at n=1 > .05: STRUCTURALLY UNDERPOWERED,
+       declared, not BH-counted.  Rejecting the measure class from the
+       OTHER side is likewise impossible at n=1 (min p = 0.587).
+       *317: k=0 fractions on n=2 clean runs {2, 2} -> min p =
+       (1-p_m)^2 = 0.344 > .05: structurally underpowered.  WI: n=1
+       clean run {10} -> min p = 0.587.  TWE: n=1 clean run {4} -> same.
+       *343: n=1 clean run {2} -> same.  NO fraction test is BH-counted
+       anywhere in this round.
+    C2 MAGNITUDE (percentile of each target integer in each class pool;
+       *335 has no integer -- skipped):
+       *317  vs VIR        (n=24  median=24  ): 2->4%
+       *317  vs LIVESTOCK  (n=21  median=2   ): 2->57%
+       *317  vs STAPLES    (n=196 median=5   ): 2->29%
+       *317  vs STAR-UNITS (n=85  median=5   ): 2->32%
+       *317  vs PN-headed  (n=249 median=3   ): 2->48%
+       WI    vs VIR        (n=24  median=24  ): 10->29%
+       WI    vs LIVESTOCK  (n=21  median=2   ): 10->90%
+       WI    vs STAPLES    (n=196 median=5   ): 10->69%
+       WI    vs STAR-UNITS (n=85  median=5   ): 10->73%
+       WI    vs PN-headed  (n=249 median=3   ): 10->84%
+       TWE   vs VIR        (n=24  median=24  ): 4->12%
+       TWE   vs LIVESTOCK  (n=21  median=2   ): 4->71%
+       TWE   vs STAPLES    (n=196 median=5   ): 4->44%
+       TWE   vs STAR-UNITS (n=85  median=5   ): 4->44%
+       TWE   vs PN-headed  (n=249 median=3   ): 4->63%
+       *343  vs VIR        (n=24  median=24  ): 2->4%
+       *343  vs LIVESTOCK  (n=21  median=2   ): 2->57%
+       *343  vs STAPLES    (n=196 median=5   ): 2->29%
+       *343  vs STAR-UNITS (n=85  median=5   ): 2->32%
+       *343  vs PN-headed  (n=249 median=3   ): 2->48%
+       READING (descriptive): 2/4/10 are small values common to every
+       class pool -- magnitude is band-uninformative at these sizes (the
+       r568 DE lesson).  No magnitude test is registered.
+    C3 ROUNDNESS: band-1 round-rate 0.00 (n=562), band-2 0.47 (n=241).
+       {2,2,4,2} are band-1 (round-rate 0.00 -> P(0 round)=1.0,
+       uninformative); WI's single 10 is band-2 round (P = 0.47 at n=1,
+       uninformative).  No roundness test is registered.
+    C4 HOST-REGIME SPLIT: KH12 = fraction/measure regime (*335 carries
+       the fraction); ARKH3a, HT102, HT126b, HT93a = integer regimes
+       (targets carry integers); KH37/KH44 = bare.  Each target is
+       regime-consistent WITHIN its hosts; N forbids more.
+    C5 CO-HEAD CLASS CENSUS (descriptive ONLY -- see 5f: co-head
+       banked-ness was an r561 SELECTION input, so it is NOT testable):
+       KH12    (*335 co-heads): CPD-STAR x3, OTHER-LEX x1, READ-logogram x1, STAR1 x2
+       ARKH3a  (*317 co-heads): PN-proxy x1, READ-logogram x2, STAR1 x2, SYL1 x2
+       HT102   (WI co-heads): OTHER-LEX x2, PN-proxy x4, READ-logogram x4
+       KH37    (WI co-heads): CPD-STAR x2
+       HT126b  (TWE co-heads): STAR1 x2, SYL1 x1
+       HT93a   (*343 co-heads): CPD-STAR x1, OTHER-LEX x5, PN-proxy x8, READ-logogram x2, SYL1 x1
+       -> KH12/ARKH3a/KH37/HT126b park their targets among logogram/
+          star/sigla heads (zero PN-proxy co-heads); HT102/HT93a are
+          mixed columns with PN-proxy sections.
+
+==============================================================================
+SECTION 3 -- BATCH PRE-REGISTRATION (anchors + 4 BH-counted primaries +
+             the declared-underpowered ledger)
+==============================================================================
+
+DISCLOSURE (order of operations, r564/r566 convention): the Stage-1/2
+dossier necessarily displayed the raw documents, ranks, censuses and
+stream facts used below.  Registered BEFORE any null distribution,
+simulation or base rate was computed: every statistic, null model,
+threshold, power plan, and the adjudication rules.  The Sec.2c items
+were NOTICED post-hoc and are NOT registered.  Small N is never
+tortured: every axis a target's N cannot carry is DECLARED here with
+its minimum achievable p (computed live in Sec.4c) and is NOT
+BH-counted; UNDERPOWERED is a registered outcome, not a failure mode.
+
+TEST-SELECTION RULE (stated per target, per axis):
+  slot-LLR (r564 instrument): the r568/r569 precedent puts its power at
+    0.49-0.50 for n=2 and below that for n=1 -- UNDER the registered 0.5
+    gate for EVERY tail target.  It is therefore run as a DESCRIPTIVE
+    COMPANION for all five (direction only) with the gate verified
+    live; it is BH-counted for NONE.  (r544 attractor confound pre-
+    declared: HT102's WI sits in a PN-proxy tail section; all other
+    hosts are WHAT/sigla-flavored columns.)
+  composition mode (r569 H2 instrument): POWERED for the two
+    syllabogram targets (H1 TWE, H2 WI) against the TAB syllabary base
+    rate; STRUCTURALLY UNDERPOWERED for the three stars (*335/*343
+    all-standalone at n<=2 cannot beat the star base rate p0_star ~ 0.5;
+    *317's 3-of-4 standalone/initial share sits AT the r569 cohort
+    rate) -- stars get the declared-ledger entry, not a test.
+  distribution (NEW instrument, H3/H4): the same-document head-
+    recurrence base-rate test is defined for the two occ=2-single-doc
+    targets (*317, TWE); it has the r568-H5 property that the null
+    rate doubles as the power statement.
+  economy (fraction/magnitude/roundness/pole): structurally under-
+    powered for every tail target at n<=2 quantities -- all declared
+    (Sec.2d, Sec.4c), none BH-counted.
+
+DETERMINISTIC ANCHORS (checklist evidence, not BH-counted):
+A1 ENCODING x5: one codepoint per target (A335 / A317 / AB040 / AB087 /
+   A343), single-sign translit id bijection, no variant letters; the
+   two '+'-ligature lives (JU+*317+QE; VINb+WI, WI+ZE[) belong to the
+   r546 system and are delimited, not confusable.  CONFIRM/FAIL from
+   the Sec.0 census.
+A2 SLOT x5 (the r561 banked fact, re-verified live, with as-preserved
+   qualifiers): every target token is a LINE-INITIAL head; quantified
+   tokens carry strict same-line runs; host list-template status per
+   token: KH12 yes / KH44 NOT VERIFIABLE (single-head scrap) / ARKH3a
+   yes x2 / HT102 yes / KH37 yes (3 inscribed lines, as-preserved) /
+   HT126b yes x2 / HT93a yes.  Damage qualifiers of Sec.1 are
+   PERMANENT: KH44 + KH37 + HT126b-L06 tokens are as-preserved
+   identities.  CONFIRM/FAIL per token on the slot facts.
+A3 SPLIT-PROFILE DELIMITATION: *317 three streams and WI three streams
+   pairwise disjoint; TWE/-335/-343 in-word and ligature streams EMPTY
+   corpus-wide (for TWE this is the r567 ZE-precedent absence fact --
+   deterministic, damage-independent).  No test mixes streams; context
+   lexemes (*323-*317, *317-QE-*353, JU+*317+QE, VINb+WI) receive NO
+   class claim.  CONFIRM = disjoint + absences verified.
+A4 HOST FRAME + SCOPE: KH12 all-WHAT fraction ledger (UNCLOSED); KH44
+   scrap; ARKH3a two-section GRA/OLIV allocation doc (UNCLOSED; site
+   Arkhalkhori); HT102 KU-RO-closed GRA ledger (r527 ENTRY-MATCH -10,
+   INTACT[w]); KH37 *304-frame mini-list (UNCLOSED); HT126b verso
+   ledger (UNCLOSED); HT93a mixed ledger (UNCLOSED).  Scope of every
+   verdict: TAB support; sites HT+KH+ARKH per target as attested.
+   CONFIRM(scope).
+
+BH-COUNTED PRIMARIES (alpha .05; BH pooled over ALL FOUR across the
+batch -- the stricter, correct choice for a batched round: one family
+of inferences, one correction):
+
+H1 TWE COMPOSITION -- STANDALONE-ONLY SIGN (sign-level).  CLAIM: TWE
+   patterns with the standalone head/tag stratum (the FUNCTION_STAR /
+   pure-tag composition mode), NOT with the in-word syllabary.
+   Statistic: k = 2 of n = 2 corpus tokens of TWE are standalone
+   single-sign tokens (in-word life = 0, Sec.0).  Null: occurrence-
+   level syllabary base rate p0_syl = P(a syllabogram unit occurrence
+   is a standalone single-sign token) over all clean no-'+' LEX tokens
+   on TAB documents, hosts+context excluded, WI and TWE excluded from
+   the pool, units matching the syllabogram shape and not commodity-
+   logogram ids.  p = P(K >= 2 | n=2, p0_syl) = p0_syl^2.  PASS <= .05.
+   POWER GATE: powered iff p0_syl <= 0.2236 (else p0^2 > .05 is
+   unreachable); alternative for the power statement = standalone-ONLY
+   usage (p_alt = 1, the class claimed; the r567 ZE empirical profile)
+   -> power = 1.0 when the gate is met.  DAMAGE FRAGILITY (declared):
+   token #2 is damage-flanked; SENSITIVITY S1 = glyph-secure tokens
+   only (n=1): p = p0_syl.  SENSITIVITY S2 = document-collapsed (both
+   tokens are ONE document's usage; harshest collapse n_eff=1): p =
+   p0_syl.  If S1/S2 cross .05 the verdict carries a permanent
+   qualifier.  COMPANION (descriptive): sign-level cohort -- for every
+   syllabogram with >=2 tokens in the TAB pool (targets shown beside
+   it), its standalone share; how many signs are 100-percent-standalone.
+   CIRCULARITY DISCLOSURE: r561 selection conditioned on the two
+   standalone head tokens EXISTING; it did NOT condition on the
+   absence of in-word life, which is the informative content here.
+
+H2 WI COMPOSITION -- STANDALONE-ENRICHMENT TEST (sign-level).  CLAIM
+   under test: WI's standalone share exceeds the syllabary base rate
+   (a FUNCTION_STAR-mode signature).  Statistic: k = 2 standalone of
+   n = 2 + (TAB in-word WI unit occurrences, hosts+context excluded).
+   Null: same p0_syl as H1.  p = P(K >= 2 | n, p0_syl) exact binomial
+   upper tail.  PASS <= .05 (enrichment); FAIL = WI is an ORDINARY
+   IN-WORD SYLLABOGRAM whose two standalone tokens stay in the r567
+   sigla stratum -- the informative NEGATIVE, mirroring r569-H2's
+   direction.  POWER: alternative = star-mode standalone rate p0_star
+   (the r569 star pool share, computed live); power = P(K >= k_crit |
+   n, p0_star) -- reported; expected ~1 at n ~ 17, so a FAIL is a
+   REAL negative, not absence of evidence.  DAMAGE SENSITIVITY
+   (declared): KH37's token counted as a truncated in-word start
+   instead (k=1, n unchanged +0/-0 composition) -- direction only.
+
+H3 *317 DISTRIBUTION -- SAME-DOCUMENT HEAD RECURRENCE (exact base-rate
+   test).  CLAIM: *317's two standalone tokens heading two entries of
+   ONE document (once per section) is a document-bound repeated-
+   category-line signature beyond type-locality chance.  Statistic:
+   the indicator (=1).  Null: base rate q0 = share of ALL clean LEX
+   types with exactly 2 corpus token occurrences, both on TAB-class
+   records, whose two tokens sit on ONE document.  p = q0 (one-draw
+   Bernoulli).  PASS <= .05.  The null rate doubles as the power
+   statement (r568-H5 convention): informative iff q0 <= .05, else
+   FAIL = the recurrence is ordinary type-locality.  SENSITIVITIES
+   (declared): (i) single-sign-shape types only; (ii) head-conditioned
+   (both tokens line-initial).  CIRCULARITY: r561's richness score
+   used DOCUMENT SPREAD as an input (more docs scored higher), so
+   single-doc targets were, if anything, UNDER-selected -- the test is
+   conservative w.r.t. that gate; disclosed in 5f.
+
+H4 TWE DISTRIBUTION -- SAME-DOCUMENT HEAD RECURRENCE.  Identical
+   instrument, statistic and null as H3, applied to TWE (both tokens
+   on HT126b).  DECLARED DEPENDENCE: H1 and H4 concern the same two
+   tokens on different axes (composition vs distribution); BH is
+   applied over all four primaries regardless.
+
+ADJUDICATION RULES (registered):
+  Per target, A1+A2 must CONFIRM (else stop for that target).
+  TWE : IF H1 passes after batch-BH -> bank the SIGN-LEVEL refinement:
+        'TWE is a STANDALONE-ONLY sign in Linear A usage -- no in-word
+        syllabogram life corpus-wide (ZE precedent, r567); its head
+        use patterns with the FUNCTION_STAR/tag stratum, not the
+        syllabary' -- the MIRROR decimal of r569-H2 (*49 = in-word
+        member).  S1/S2 divergence adds a permanent as-preserved
+        qualifier.  IF H4 also passes -> add 'document-bound repeated
+        head' annotation.  Referent value EXHAUSTED at occ=2 either
+        way.
+  WI  : H2 PASS -> standalone-enrichment refinement (unexpected).  H2
+        FAIL (powered) -> bank the informative NEGATIVE: WI is an
+        ordinary in-word syllabogram; its two standalone tokens stay
+        sigla-stratum members (r567), OPAQUE-open; formally DATA-
+        BOUNDED at occ=2 (the r568 DE model).
+  *317: IF H3 passes after BH -> bank the positional/distributional
+        annotation 'document-bound repeated category line' on the
+        ARKH3a pair.  Else -> the r440 CONFIRMED bank simply stands;
+        this round adds deterministic decimals; referent value
+        formally EXHAUSTED at occ=2 standalone.
+  *335: NO BH-counted test exists at its N (declared ledger).  Verdict
+        = formally EXHAUSTED at occ=2 with deterministic decimals
+        (measure-side direction, all-WHAT host column, KH-only, dual
+        damage qualifiers).
+  *343: NO BH-counted test exists at occ=1.  Verdict = formally
+        EXHAUSTED at occ=1 -- the program's minimal-evidence case;
+        deterministic decimals only.
+  BREAKERS (armed for the r563 ledger): an in-word TWE anywhere (voids
+        H1's class); a standalone-WI enrichment run (>=2 further clean
+        standalone heads) re-opens H2; a fraction-free integer *335
+        run (weakens the measure direction); any second *343; encoding:
+        any variant letter or new ligature for the five.
+
+==============================================================================
+SECTION 4 -- TESTS
+==============================================================================
+
+4a. ANCHORS
+
+A1.*335 : codepoints 1; stream(non-lig) EXACT; lig-precomposed n/a;
+          variants none; single-sign ids ['*335'] -> CONFIRMED
+A1.*317 : codepoints 1; stream(non-lig) EXACT; lig-precomposed OK;
+          variants none; single-sign ids ['*317'] -> CONFIRMED
+A1.WI   : codepoints 1; stream(non-lig) EXACT; lig-precomposed OK;
+          variants none; single-sign ids ['WI'] -> CONFIRMED
+A1.TWE  : codepoints 1; stream(non-lig) EXACT; lig-precomposed n/a;
+          variants none; single-sign ids ['TWE'] -> CONFIRMED
+A1.*343 : codepoints 1; stream(non-lig) EXACT; lig-precomposed n/a;
+          variants none; single-sign ids ['*343'] -> CONFIRMED
+   ligature renderings (each a SEPARATE precomposed codepoint, never
+   containing the raw target sign -- the r568 A638 precedent):
+     HT89[JU+*317+QE] -> A542
+     KH5[VINb+WI] -> A598
+     KH43[WI+ZE[] -> A527 [dam]
+   VERDICT A1: CONFIRMED (bijection at sign level x5 on the non-ligature
+   streams; the three '+'-forms are separate precomposed codepoints,
+   delimited r546-system material -- never confusable with the targets)
+
+A2 SLOT (I=line-initial, Q=strict same-line quantity run, L=>=3
+   inscribed lines, T=TAB; '.'=bare head, dam=as-preserved identity):
+   *335  KH12    L05 : IQLT  [dam: identity as-preserved]
+   *335  KH44    L03 : I.xT  [dam: identity as-preserved]
+   *317  ARKH3a  L06 : IQLT
+   *317  ARKH3a  L10 : IQLT
+   WI    HT102   L07 : IQLT
+   WI    KH37    L02 : I.LT  [dam: identity as-preserved]
+   TWE   HT126b  L03 : IQLT
+   TWE   HT126b  L06 : I.LT  [dam: identity as-preserved]
+   *343  HT93a   L11 : IQLT
+   VERDICT A2: CONFIRMED -- all 9 tokens line-initial on TAB documents;
+   quantified: 6/9 (KH44, KH37, HT126b-L06 are bare heads, the r561
+   HEAD-BARE states); KH44's '>=3-line list' clause NOT VERIFIABLE
+   (single-head scrap) -- permanent qualifier; KH37/HT126b-L06/KH44
+   token identities as-preserved (Sec.1 damage facts).
+
+A3 SPLIT-PROFILE: streams pairwise disjoint x5: CONFIRMED; TWE in-word+ligature
+   streams EMPTY corpus-wide (0 tokens; the ZE-precedent absence);
+   *335/*343 in-word+ligature streams EMPTY (0/0).  CONFIRMED.
+A4 HOST FRAME: stated in Sec.1 -- six UNCLOSED hosts + HT102 KU-RO-
+   closed (r527 ENTRY-MATCH restated); scope TAB, sites as attested.
+   CONFIRMED(scope).
+
+4b. BH-COUNTED PRIMARIES
+
+SHARED BASE RATES (computed once, used as declared):
+  syllabary pool (TAB, hosts+context excluded, WI/TWE excluded, clean
+  no-'+' tokens, non-logogram syllabogram units): standalone 343 /
+  in-word 2248 -> p0_syl = 0.1324
+  (the standalone side INCLUDES damage-truncated single signs -- e.g.
+  the r569 bare-U tokens; that INFLATES p0_syl and is CONSERVATIVE for
+  H1's PASS direction.)
+  star pool (same filters, *317/*335/*343 excluded): standalone 171 /
+  initial 75 / internal 94 -> p0_star(standalone) = 0.5029 ;
+  p0_star(standalone-or-initial) = 0.7235
+
+H1 TWE COMPOSITION -- STANDALONE-ONLY SIGN (n=2)
+  observed: k = 2 standalone of n = 2 corpus TWE tokens; in-word life
+  0, ligature life 0 (corpus-wide, all classes -- anchor A3).
+  p = p0_syl^2 = 0.1324^2 = 0.01752 ; power gate p0_syl <= 0.2236: met (power 1.0 under the standalone-only alternative)
+  sensitivity S1 (glyph-secure tokens only, n=1): p = 0.1324 > .05
+  sensitivity S2 (document-collapsed, n_eff=1):   p = 0.1324 > .05
+  VERDICT H1: PASS -- TWE patterns with the STANDALONE-ONLY head/tag stratum: zero in-word use
+  for a sign whose signary-mates are overwhelmingly in-word -- the
+  MIRROR image of r569-H2 (*49 = in-word member, never standalone).
+  (S1/S2 qualifier: at n_eff=1 the rejection does not hold --
+  the claim is as-preserved on the two-token census.)
+  companion (sign-level cohort, syllabograms with >=2 TAB tokens;
+  targets shown WITH their host tokens):
+    cohort size 50 signs; 100-percent-standalone members: 1 (TWE(n=2))
+    -> empirical sign-level rate of all-standalone at n>=2: 1/50 = 0.020
+    high end: JE=0.25(n=8)  MU=0.25(n=8)  TE=0.32(n=81)  AU=0.40(n=5)  E=0.40(n=25)  TWE=1.00(n=2)
+    WI's row: share 0.118 (n=17) -- rank 28 of 50 from the top
+
+H2 WI COMPOSITION -- STANDALONE-ENRICHMENT (n=17)
+  observed: k = 2 standalone; TAB in-word WI units (hosts+context
+  excluded) = 15 -> n = 17
+  p = P(K>=2 | n=17, p0_syl=0.1324) = 0.6785
+  k_crit(.05) = 6 ; power under star-mode alternative (p0_star=0.503)
+  = 0.9315 -> the test is POWERED: a FAIL is a real negative.
+  damage sensitivity (KH37 token as truncated in-word start: k=1):
+  p = P(K>=1) = 0.9105 (direction unchanged)
+  VERDICT H2: FAIL -- WI is an ORDINARY IN-WORD SYLLABOGRAM: its standalone share sits at the
+  syllabary base rate with power 0.93 to have detected star-mode
+  enrichment -- the informative negative: the two standalone tokens
+  remain r567 SIGLA-STRATUM members; no FUNCTION_STAR-mode signature.
+
+H3/H4 SAME-DOCUMENT HEAD RECURRENCE (*317; TWE)
+  universe: 89 clean LEX types with occ=2, both tokens on TAB records;
+  single-document types: 10 -> q0 = 0.1124
+  strata (declared sensitivities):
+    single-sign-shape types : 3/11 = 0.2727
+    head-conditioned (both line-initial): 7/73 = 0.0959
+  single-doc single-sign company (the set *317/TWE sit in): *309, *317, TWE
+  p(H3, *317) = q0 = 0.1124 -> FAIL
+  p(H4, TWE)  = q0 = 0.1124 -> FAIL
+  VERDICT H3/H4: both FAIL -- same-document recurrence at occ=2 is ORDINARY TYPE-LOCALITY (q0 ~ 11% of occ=2 TAB types are single-document): the ARKH3a section-repeat and the HT126b pair are within base rate; no document-bound annotation is banked.
+  (r568-H5 convention: the base rate doubles as the power statement --
+  q0 > .05 means the indicator test cannot reject; registered outcome.)
+
+4c. DECLARED-UNDERPOWERED LEDGER (registered in Sec.3; minimum
+    achievable p computed live; NONE BH-counted):
+    axis                        target  N    min-p    note
+    --------------------------------------------------------------------------
+    composition vs star rate    *335    2    0.253    P(2/2 standalone)=p0_star^2
+    composition vs star rate    *343    1    0.503    p0_star^1
+    composition (star cohort)   *317    4    --       share 3/4 = 0.75 sits AT the
+                                                      r569 cohort value (0.75); no test
+    fraction-attachment         *335    1    0.086    reject-floor needs p_floor
+    fraction-attachment         *317    2    0.344    (1-p_m)^2
+    fraction-attachment         WI      1    0.587    (1-p_m)^1
+    fraction-attachment         TWE     1    0.587    same
+    fraction-attachment         *343    1    0.587    same
+    list-pole (two-sided)       *335    1    0.286    KH12 rank floor 2/7
+    list-pole pair (ARKH3a)     *317    2    0.071    floor 2/C(8,2)
+    list-pole (two-sided)       WI      1    0.286    HT102 rank floor 2/7
+    list-pole (two-sided)       TWE     1    0.667    HT126b rank floor 2/3
+    list-pole (two-sided)       *343    1    0.154    HT93a rank floor 2/13
+    -> every entry's minimum achievable p exceeds .05: these axes are
+       STRUCTURALLY UNDERPOWERED at the tail's N and were never
+       BH-counted (registered outcome, not a failure).
+
+4d. SLOT-LLR COMPANION (descriptive, direction only -- declared in
+    Sec.3; NOT BH-counted; verifies the power-gate declaration live.
+    At n<=2 the 4-cell config space is FINITE, so the r564 instrument
+    reduces to EXACT enumeration -- p-values, the .05 threshold and
+    power are computed without Monte Carlo.  (The r568/r569 simulated
+    powers 0.49-0.50 at n=2 sat on a discreteness atom at the .05
+    threshold; the exact values below remove that instability.  The
+    gate conclusion is unchanged.)
+  WHAT pool: 703 occ  cells I&N=0.568 I&~N=0.133 ~I&N=0.236 ~I&~N=0.063
+  WHO  pool: 624 occ  cells I&N=0.493 I&~N=0.467 ~I&N=0.014 ~I&~N=0.026
+  (WHAT = R440/R451 heads MINUS *317 -- a target cannot referee itself.)
+  target  n  cells(IN,In,nN,nn)  LLR      p_rejWHO  p_rejWHAT  power(exact)
+  *335    2  1,1,0,0              -1.117  0.7817    0.1683     0.421  << 0.5 gate
+  *317    2  2,0,0,0              +0.284  0.2965    0.5077     0.421  << 0.5 gate
+  WI      2  1,1,0,0              -1.117  0.7817    0.1683     0.421  << 0.5 gate
+  TWE     2  1,1,0,0              -1.117  0.7817    0.1683     0.421  << 0.5 gate
+  *343    1  1,0,0,0              +0.142  0.5327    0.7007     0.299  << 0.5 gate
+  -> the 0.5 power gate FAILS at n=1 and n=2 for every target, exactly
+     as pre-declared from the r568/r569 precedent: NO slot verdict is
+     available for the tail; every direction-lean above is a
+     NO-EVIDENCE outcome (the r568 lesson: bare-head tokens empty the
+     I&N cell and mimic WHO; all-I&N pairs are modal for BOTH classes).
+
+==============================================================================
+SECTION 5 -- BATCH SELF-SKEPTIC (confound checklist + batch BH)
+==============================================================================
+
+5a. MULTIPLE COMPARISONS -- BENJAMINI-HOCHBERG POOLED ACROSS THE BATCH
+    (all four registered primaries from all targets in ONE family; the
+    stricter choice for a batched round):
+    test              raw p      BH-adj p   survives q=.05
+    H1 TWE-COMP       0.01752    0.07010    no
+    H2 WI-COMP        0.67852    0.67852    no
+    H3 *317-REC       0.11236    0.14981    no
+    H4 TWE-REC        0.11236    0.14981    no
+
+5b. r544 ATTRACTOR-CLASS GUARD (LLR axis sanity, leave-one-type-out):
+    WHAT types (occ>=6) WHAT-side: 17/21 ; WHO types WHO-side: 3/3 ->
+    combined accuracy 0.83 -- the axis is sound; the tail's LLR non-
+    verdicts are an N problem, not an instrument problem.  The r544
+    attractor is LIVE only on HT102 (WI in a PN tail section) and
+    HT93a (*343 in a mixed column) -- declared, no slot claim made.
+
+5c. SINGLE-DOCUMENT / SINGLE-HAND DOMINANCE:
+    *317: BOTH standalone tokens on ONE document (ARKH3a) -- every
+      *317 slot fact is single-witness at document level; H3 measured
+      exactly this and found it within base rate.
+    TWE : BOTH tokens on ONE document (HT126b) -- same status; ALSO
+      the H1 statistic's two draws share one document/hand: declared
+      at registration, S2 collapses to n_eff=1 and does NOT reject.
+    *335: two documents but ONE HAND (KH Scribe 1 on both KH12 and
+      KH44) -- a single-scribe dossier; site-keyed to KH.
+    WI  : two documents, two sites (HT+KH) -- the batch's only cross-
+      site dossier (damage-qualified: the KH37 witness is as-
+      preserved).  *343: one token; no dominance concept applies.
+    HT126a/HT126b: one physical tablet hosts both r569's and this
+      round's single-doc targets -- findspot coupling noted.
+
+5d. DAMAGE (r547, marker U+1076B; as-preserved floors):
+    - 4 of 9 target tokens are damage-flanked (KH12-*335 trailing;
+      KH44-*335 both sides; KH37-WI trailing; HT126b-L06-TWE both
+      sides): the exact-type censuses occ=2 for *335 and occ=2 for
+      the BARE tokens of WI/TWE are AS-PRESERVED (longer forms not
+      excludable).  Secure clean censuses: *335 0 (!), *317 2, WI 1,
+      TWE 1, *343 1.
+    - H1 impact: declared at registration; S1 (secure-only) reported
+      beside the primary.  H2 impact: KH37-as-truncation sensitivity
+      reported (direction unchanged).  H3/H4 are damage-IMMUNE (type
+      strings are clean; recurrence is a translit-level relation).
+    - Quantity damage: *335's 1/3 is damage-marked (value as-
+      preserved); *131B/*312 runs on ARKH3a damage-marked (host
+      facts only); L02-'6' on HT126b is a decapitated numeral (a lost
+      head above TWE#1 is possible -- rank facts as-preserved).
+    - KH44/KH37 scraps and KH12's two decapitated fraction lines:
+      lost co-heads possible everywhere; no rank/pole claim was
+      registered on those universes.
+
+5e. GENRE/SUPPORT/SITE KEYING: all pools TAB-only (ZA gate active),
+    hosts+context excluded.  *335 is KH-keyed (one hand), *317 is
+    ARKH-keyed (one doc), TWE is HT-keyed (one doc), *343 is HT-keyed
+    (one doc): no site stratification of any test is possible -- every
+    verdict is scoped to its attested site(s).  WI's H2 pool spans
+    9 sites in-word (incl. gated ZA9/ZA14) -- the one target whose
+    composition verdict is genuinely corpus-wide.  KH hosts sit in the
+    KH fraction-heavy orthography (r549 frame): *335's measure-side
+    direction could be site style as much as sign function -- declared,
+    direction only, never tested.
+
+5f. SELECTION CIRCULARITY (the r561 route):
+    - A2 re-verifies the r561 selection basis (not discovery).
+    - H1/H2 statistics condition on the standalone tokens EXISTING
+      (selection) -- but their informative content is the size of the
+      IN-WORD complement (0 for TWE, 15 for WI), which r561 never
+      scored.  Disclosed at registration.
+    - H3/H4: r561's richness ranking scored DOCUMENT SPREAD upward, so
+      single-doc targets were under-favored: the recurrence test runs
+      AGAINST the selection gradient (conservative).
+    - CO-HEAD composition (C5) was NOT tested at all BECAUSE 'banked/
+      validated co-heads' was an explicit r561 scoring input -- any
+      WHAT-column enrichment test would be circular; C5 stays
+      descriptive with this warning attached.
+
+5g. R464/ENCODING RECAP: star-as-numeral 0; subscript-as-numeral 0;
+    one codepoint per target (A335/A317/AB040/AB087/A343), one
+    translit id per codepoint, no variant letters; both streams agree
+    on every target token and every host quantity; the '+'-forms
+    (JU+*317+QE, VINb+WI, WI+ZE[) are r546-system material, delimited
+    from all five dossiers.
+
+==============================================================================
+SECTION 6 -- FINAL ADJUDICATED VERDICTS (registered rules applied) +
+             BATCH SYNTHESIS
+==============================================================================
+
+Anchors: A1=CONFIRMED ; A2=CONFIRMED (with the KH44 list-clause and the three
+as-preserved identity qualifiers) ; A3=CONFIRMED ; A4=CONFIRMED(scope)
+Per-test: H1=PASS(p=0.01752,BH-no) ; H2=FAIL(p=0.6785,BH-no) ;
+H3=FAIL(p=0.1124,BH-no) ; H4=FAIL(p=0.1124,BH-no)
+
+------------------------------------------------------------------------------
+*335 -- formally EXHAUSTED at occ=2 (no test its N can carry; declared
+    ledger 4c).  Deterministic decimals banked:
+      D1 encoding: A335 <-> *335 (U+1067B), one codepoint, no variants,
+         no ligatures, no in-word life corpus-wide.
+      D2 slot: line-initial head x2; the KH12 token heads a FRACTION
+         quantity (1/3, damage-marked) -- the ONLY tail target on the
+         measure side; direction only (min p 0.086 at n=1, 4c).
+      D3 frame: KH12 is an ALL-WHAT fraction ledger (0 PN-proxy heads);
+         mid-column rank #4/7; KH44 is a single-head scrap.
+      D4 keying: KH-only, ONE HAND (KH Scribe 1 x2) -- a site+scribe-
+         bound dossier.
+      D5 damage: BOTH tokens damage-flanked; secure clean census 0;
+         occ=2 is an as-preserved floor-and-ceiling.
+    r561 status stands: counted/measured entry head, value unread.
+------------------------------------------------------------------------------
+*317 -- r440 CONFIRMED bank RESTATED (dual-role count-unit, strength 2;
+    this round re-proves nothing); H3 FAIL: the ARKH3a same-document
+    recurrence (once per GRA-section, q=2 both) is WITHIN the occ=2
+    type-locality base rate (q0=0.112) -- no distribution annotation.
+    Deterministic decimals banked:
+      D1 encoding: A317 <-> *317 (U+10669); family = 5 tokens / 4 types
+         / 4 docs / 3 sites; standalone x2 + word-initial x1 (PH9a,
+         FRACTION docket) + word-final x1 (HT96a, *323-paradigm mate) +
+         ligature-medial x1 (HT89, KU-RO-closed doc, integer 22).
+      D2 slot: clean IQLT x2, integers {2, 2}, 0 fractions (n=2,
+         structurally underpowered for the measure test -- declared);
+         mid-column both times (#3, #6 of 8); the composition share
+         3/4 standalone-or-initial sits AT the r569 star-cohort value.
+      D3 frame: ARKH3a two-section allocation doc; co-heads are banked
+         count-units/logograms + sigla (0 PN-proxy); the only non-
+         HT/KH host in the batch (Arkhalkhori).
+    Referent value formally EXHAUSTED at occ=2 standalone.
+------------------------------------------------------------------------------
+WI -- INFORMATIVE NEGATIVE BANKED: WI is an ORDINARY IN-WORD SYLLABOGRAM (H2 FAIL at power 0.93:
+    standalone share 2/17 = 0.118 vs syllabary base rate 0.1324 -- no
+    FUNCTION_STAR-mode signature).  Its two standalone tokens remain
+    r567 SIGLA-STRATUM members: OPAQUE-open, formally DATA-BOUNDED at
+    occ=2 (the r568 DE model).  Deterministic decimals banked:
+      D1 encoding: AB040 <-> WI (U+10623); in-word life 20 tokens/20
+         types (every type a hapax) at 9 sites; r546 ligature life
+         (VINb+WI) delimited.
+      D2 slot: HT102 clean IQLT (10 -- the only round band-2 quantity
+         in the tail) on a KU-RO-CLOSED ledger (r527 ENTRY-MATCH -10,
+         INTACT[w]); rank #6/7 in the PN tail section (r544
+         attractor declared); KH37 bare head between two *304-ligature
+         co-heads, TRAIL-DAMAGED (truncated word-start not excludable
+         -- the r569 bare-U precedent): secure standalone census = 1.
+      D3 cross-site: HT+KH -- the batch's only cross-site dossier,
+         damage-qualified on the KH witness.
+------------------------------------------------------------------------------
+TWE -- RAW-PASS, NOT BANKED (the r568-H4 convention applied):
+    H1's composition statistic rejects the syllabary base rate raw
+    (p = p0_syl^2 = 0.0175) but does NOT survive the batch-wide BH
+    (adj p = 0.070 > q=.05), and its registered damage sensitivities
+    already flagged fragility (S1 secure-token-only and S2 document-
+    collapsed both = p0_syl = 0.132 > .05).  The INFERENTIAL claim
+    'TWE patterns with the standalone-only head/tag stratum' is
+    therefore NOTED with breakers armed -- not banked.  What IS
+    banked is deterministic (anchor A3, damage-independent): TWE has
+    ZERO in-word and ZERO ligature life corpus-wide (the r567 ZE-
+    precedent absence) and is the SOLE 100-percent-standalone member
+    of the 50-sign TAB syllabogram cohort (n>=2) -- census facts,
+    not inferences; a third attestation converts or breaks the
+    noted direction.
+    What the sign DENOTES stays unread; sub-class within the standalone
+    stratum (count-unit-like vs tag-like) is NOT separable at occ=2
+    (declared).  H4 FAIL: the single-document pair is within type-
+    locality; no document-bound annotation.  Deterministic decimals:
+      D1 encoding: AB087 <-> TWE (U+10646), one codepoint, no variants,
+         no ligatures; the corpus's ENTIRE TWE inventory is 2 tokens.
+      D2 slot: clean IQLT (4) + bare damage-flanked head, both HT126b
+         (verso of r569's HT126a -- one tablet, two tail targets);
+         co-heads *305/*21F (banked count-units) + TU (sigla).
+      D3 damage: token #2 identity as-preserved; secure clean census 1.
+    Referent value formally EXHAUSTED at occ=2.
+------------------------------------------------------------------------------
+*343 -- formally EXHAUSTED at occ=1 -- the program's minimal-evidence
+    case: every axis is structurally out of reach (ledger 4c: min-p
+    range 0.154-0.587).  Deterministic decimals banked:
+      D1 encoding: A343 <-> *343 (U+10683), one codepoint, no variants,
+         no ligatures, no in-word life.
+      D2 slot: clean IQLT, integer 2, rank #10/13 on HT93a's 15-line
+         mixed ledger; scribe HT Scribe 5 = HT102's hand (a cross-
+         target hand link, descriptive).
+      D3 the only occ=1 member of the r561 top-10: a second attestation
+         is the ONLY path forward (r553 floor restated).
+------------------------------------------------------------------------------
+
+COVERAGE IMPACT (r490/r561 accounting): 0 tokens move class.
+ZERO annotations bank from the batch primaries: the one raw positive
+(H1, TWE) fails the batch BH and is damage-fragile -- noted only.
+WI's 2 tokens gain the banked POWERED NEGATIVE (ordinary in-word
+syllabogram, H2 power 0.93 -- a null-consistent annotation, not a
+positive claim, hence outside the BH family).  All nine target
+tokens keep their deterministic decimals (D-facts above).  The r537
+occ>=3 wall is untouched; the r561 residue accounting is unchanged.
+
+FORWARD PREDICTIONS (for the r563 ledger; falsifiable):
+P1 TWE stays standalone-only: any future TWE token is a standalone
+   single-sign token, never an in-word unit.  BREAKER: one in-word or
+   ligature TWE (voids the A3 absence census and the noted H1
+   direction).
+P2 TWE's next attestation is a line-initial head with a small integer
+   (1-15 band) on a TAB list.  BREAKER: a fraction-bearing TWE.
+P3 WI's in-word life keeps growing at ordinary syllabary rates while
+   its standalone life stays rare-and-bare (sigla).  BREAKER: two
+   further CLEAN standalone WI+NUM heads (re-opens H2 with power).
+P4 *335 attests next in a KH-style fraction/measure frame with a
+   fraction or small-unit quantity.  BREAKER: a clean integer *335 run
+   >= 10, or any in-word *335.
+P5 *317's next standalone token heads a small clean integer among
+   WHAT/sigla co-heads (not a PN roster).  BREAKER: a fraction-bearing
+   standalone *317 (collapses the observed integer-standalone vs
+   fraction-compound regime split in the *317 family).
+P6 *343's second attestation (if any) is a line-initial small-integer
+   head on an HT mixed ledger.  BREAKER: in-word or fraction use.
+P7 encoding: no variant letter or new ligature surfaces for any of the
+   five (A335/A317/AB040/AB087/A343 bijections hold).
+
+==============================================================================
+BATCH SYNTHESIS -- THE TARGET LIST AT CLOSE
+==============================================================================
+
+Target-list completion (r561 top-10):
+  #1  *327   r568  partially refined (lead-entry head); EXHAUSTED N=2
+  #2  *370   r566  honest exhaustion; deterministic decimals
+  #3  WI     r571  informative negative (ordinary syllabogram; sigla)
+  #4  *336   r570  PENDING (concurrent round -- not touched here)
+  #5  *335   r571  formally EXHAUSTED at occ=2 (measure-side direction)
+  #6  *317   r571  r440 bank restated; EXHAUSTED at occ=2 standalone
+  #7  DE     r568  formally DATA-BOUNDED at occ=2
+  #8  U-*49  r569  sign-level refinement (*49 = in-word member)
+  #9  TWE    r571  raw-PASS noted (standalone-only), BH-no; EXHAUSTED at occ=2
+  #10 *343   r571  formally EXHAUSTED at occ=1
+  (extended-list paradigm families: *309 r564, *815 r565, WHO-tags r567)
+
+WHAT THE TAIL SHOWS ABOUT THE RESIDUE (r561's reading tested one last
+time):
+  1. The data-bounded diagnosis HOLDS.  Across five targets and nine
+     tokens, not one referent value moved.  The one raw positive (TWE standalone-only, p=0.0175) FAILED the
+     stricter batch BH (adj 0.070) it was itself registered under,
+     and its damage sensitivities had already flagged fragility --
+     NOTED, not banked: the round's own guards did their job.  At
+     occ<=2 the corpus yields at most
+     composition-mode and distribution decimals, never values --
+     r561's occ>=3 wall is now EMPIRICALLY mapped end to end.
+  2. The power walls are now measured, not asserted: slot-LLR exact
+     power 0.30 (n=1) / 0.42 (n=2), both under the 0.5 gate (4d);
+     fraction tests min-p 0.086-0.59 at n<=2; pole floors 0.07-0.67
+     on the tail's rank universes (4c).  Honest exhaustion is a
+     REGISTERED outcome, and three of five targets end there.
+  3. The composition instrument is base-rate-driven, not shape-driven:
+     the SAME observed configuration (2/2 standalone) is decisive at
+     raw level for a syllabogram (p0_syl=0.132 -> p=0.0175) and vacuous
+     for a star (p0_star=0.50 -> min-p 0.25): what a sign's OWN
+     population does determines what its absence-pattern can prove.
+  4. The tail's hosts are mostly WHAT/sigla-flavored columns (C5) --
+     but that fact is selection-tinged (5f) and stays descriptive.
+  5. Cross-site recurrence stays the scarcest resource: WI is the only
+     tail target attested at two sites (damage-qualified), repeating
+     the U-*49 lesson that site-keying bounds almost every dossier.
+
+COVERAGE: the r561 residue accounting is unchanged (0 class moves);
+the assault series has now converted the top-10 into: 1 sign-level
+refinement (U-*49), 1 positional partial (*327), 1 powered
+informative negative (WI), 6 formal exhaustions / data-bounded
+closures with banked decimals and armed breakers (*370, *335, *317,
+DE, TWE, *343 -- TWE's raw-passed direction among the armed breakers), and 1 pending adjudication (*336, r570) -- the target
+list is CLOSED as a work queue; only new attestations (r563 ledger)
+can re-open it.
+
+==============================================================================
+END OF R571 RESULTS
+==============================================================================
