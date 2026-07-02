@@ -1,0 +1,609 @@
+==============================================================================
+R566 -- TARGET ASSAULT #3: THE SIGN *370 (THE CROSS-REGISTER TARGET)
+       propose-and-test protocol, all five stages, one self-contained run
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed=566; permutations/simulations B=4000; stdlib only.
+
+FIREWALL: FUNCTION-class claims only (WHO-tag, WHAT-label, category-tag,
+commodity-logogram-like, count-unit, classifier, category-head, PN-slot-
+like, split-profile, or a precisely defined sub-class).  NO phonetic
+readings, NO meaning-glosses, NO affiliation claims.
+
+------------------------------------------------------------------------------
+SECTION 0 -- GUARDS + TARGET DELIMITATION, VERIFIED LIVE
+------------------------------------------------------------------------------
+R464 numeral guard:
+  tokens containing '*' ever classified INT/FRAC : 0   (must be 0)
+  '1' classifies as INT (numeral)  |  '*370' classifies as LEX (sign)
+Stream integer cross-check (editor decimal vs Aegean glyph decode):
+  corpus-wide disagreements: 5  (HT67 idx5 402/420; HT107 idx7 84/86; HT127b idx27 291/292; HT131b idx13 451/452; TY2 idx22 82/84)
+  -> on the two host documents: 0; target quantities are checked per-row
+  below.
+ZA ID-series gate: 44 ZA tablet-series records support-mistagged 'Stone
+  vessel' are classed TAB by ID series (r543 gate active).
+  Host classes: HT49a = TAB ; HTWa1854 = Wa.
+
+TARGET DELIMITATION (which sign-ids belong -- decided BEFORE any test):
+
+(i) transliteration stream: '*370' as a unit -> 2 tokens, on HT49a, HTWa1854;
+    variant letters (*370A/B/C...): none ; every hit is the BARE token
+    '*370' (it is never a unit inside a hyphenated compound).
+(ii) glyph stream: U+1069E (LINEAR A SIGN A370) -> 2 tokens, on HT49a, HTWa1854
+(iii) mapping authority (ideograms.js, the r505/r565 file): codepoint
+    U+1069E carries 1 catalogue id(s): ['*370'] -- a ONE-TO-ONE mapping;
+    the r565 many-to-one trap (five vase ids on one codepoint) does NOT
+    recur here.
+    neighbour ids (the HTWa1849-53 tags + the KH analogue *371):
+      *365=U+10699  *366=U+1069A  *367=U+1069B  *368=U+1069C  *369=U+1069D  *371=U+1069F
+    -> six DISTINCT codepoints U+10699..U+1069F; no conflation risk with
+    *370; each neighbour is its own sign id in both streams.
+(iv) '+'-ligature forms of *370 corpus-wide: 0 ; lexicon.json entries
+    containing *370: 0 ; wordsInCorpus.json entries: 0 (the side files
+    add no attestation beyond the two corpus tokens).
+(v) stream agreement: EXACT (same token set) -- the transliteration id *370 and the codepoint
+    U+1069E are BIJECTIVE in the corpus text.
+
+TARGET EXTENT: 2 tokens on 2 documents in 2 REGISTERS:
+  HT49a (Haghia Triada, Tablet, ID-class TAB)  --  the tablet register
+  HTWa1854 (Haghia Triada, Nodule, ID-class Wa)  --  the sealing register (Wa = single-hole
+  hanging nodule, the r556 instrument grammar)
+
+*** HONEST-N STATEMENT (governs everything below): N = 1 TOKEN PER
+*** REGISTER.  This is the program's only cross-register target, and it
+*** is minimal.  The pre-registration (Section 3) declares, BEFORE any
+*** null is computed, which tests can reach alpha=.05 at this N; verdicts
+*** of UNDERPOWERED or VOID-BY-SUPPORT are allowed to stand untortured.
+
+==============================================================================
+SECTION 1 -- DOSSIER: every occurrence, both streams, both hosts
+==============================================================================
+
+prior work: r561 target list rank #2 (the only W-twin residue type that
+is NOT a pure sole-tag type: 'cross-register: the same type heads a
+tablet entry AND tags an instrument', flags NL.PVW..2, verdict RICH);
+r551 is the split-profile precedent (*188: WHAT-column object on tablets,
+TAG on sealings); r556 is the instrument grammar (HT-Wa bench: 'one-slot,
+commodity-free, near-unquantified tag carriers'); *370 is in NO banked
+set (R440, commodity inventory, r537-validated, r556 WHO stock, r551
+circle -- verified live as anchor A2 below).
+
+Per-occurrence table (2 tokens; position I=line-initial; q=governed
+quantity by the strict same-line R464-guarded run; dam flags: w=in-word,
+t=trailing at run end, l=leading on the numeral; '-' = no damage touches
+the row in either stream; sole = only lexical token on the document):
+
+  doc        ln  register  token  pos  q    dam  sole  prev>next   glyphs
+  ----------------------------------------------------------------------------
+  HT49a      L12 TAB       *370   I    1    -    no    BOL>INT     A370
+  HTWa1854   L01 Wa        *370   I    --   -    yes   BOL>EOL     A370
+
+Stream check on the governed quantity: HT49a L12 translit '1' vs glyph
+decode 1 (U+10107) -> agree.  Fractions attached: 0.  Damage on either
+target row, either stream: 0.
+
+------------------------------------------------------------------------------
+HOST A -- HT49a  site=Haghia Triada  support=Tablet  scribe=(none)  context=LMIB
+findspot=Villa Magazine  ID-class=TAB  r476 genre: LEDGER (r561)
+------------------------------------------------------------------------------
+
+    ln   class      head          q    row content (translit)
+    ------------------------------------------------------------------
+    L01  (sep only)               --   𐝫   [dam x1]
+    L02  PN-shaped  RA₂-DU        --   𐄁 RA₂-DU   [dam x2]
+    L03  PN-shaped  TA-NA-TI      1    TA-NA-TI 𐄁 1   [dam x2]
+    L04  (sep only)               --   𐝫   [dam x1]
+    L05  SYL        RI            1    RI 1   [dam x1]
+    L06  PN-shaped  SU-KI         --   SU-KI   [dam x1]
+    L07  ORPHAN-NUM 1             1    𐝫 1   [dam x1]
+    L08  PN-shaped  TI-DU-NI      1    TI-DU-NI 1   [dam x1]
+    L09  (sep only)               --   𐝫   [dam x1]
+    L10  PN-shaped  SI-RA         1    SI-RA 1   [dam x1]
+    L11  PN-shaped  A-RU          1    A-RU 1
+    L12  TARGET     *370          1    *370 1
+    L13  r537-WHAT  *312          1    *312 1
+    L14  PN-shaped  KU-PA₃-NU     1    KU-PA₃-NU 1
+    L15  PN-shaped  TU-SU-PU₂     1    TU-SU-PU₂ 1
+    L16  r537-WHAT  KI            1    KI 1
+    L17  (sep only)               --   —
+    L18  ORPHAN-NUM 5             5    𐝫 5   [dam x1]
+    L19  SYL        TU            4    TU 4
+    L20  r537-WHAT  KI            1    KI 1   [dam x1]
+    L21  (sep only)               --   𐝫   [dam x1]
+
+COMPANY (clean co-heads besides the target): 13 -- PN-shaped 8 (RA₂-DU, TA-NA-TI, SU-KI, TI-DU-NI, SI-RA, A-RU, KU-PA₃-NU, TU-SU-PU₂;
+dossier shape rule admits subscript units RA₂/PA₃/PU₂ -- the H1 WHO pool
+keeps the verbatim subscript-free r564 proxy),
+r537-cited WHAT-slot 3 (*312, KI, KI), other single syllabograms 2 (RI, TU).
+A MIXED roster company: PN-shaped heads and validated WHAT-sigla counted
+side by side; the company cannot pin the target's own sub-class.
+ORPHAN numerals (head lost to lacuna): 2 (L07=1, L18=5) -- the roster had at least
+2 more entries whose heads are gone (damage floor on every company count).
+QUANTITY COLUMN: head-governed clean values [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 4, 1] ;
+with orphans [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5, 4, 1].  KU-RO/KI-RO on the document: 0.
+The section divider '—' splits an 11-entry unit block from a short tail
+(5 / 4 / 1).  The other face (HT49b: KU / I-KI / TA / — / KA) is a short damaged list -- same
+object, no *370.
+POST-HOC descriptive: the two star-sign heads on the tablet (*370 L12,
+*312 L13) are ADJACENT lines; among the 14 head-bearing entry lines
+P(two marked heads adjacent | random order) = 2/14 = 0.143 -- NOT a
+registered test, noted for the record.
+
+------------------------------------------------------------------------------
+HOST B -- HTWa1854  site=Haghia Triada  support=Nodule  context=LMIB  findspot=Portico 11 and Room 13
+W-type per r556: Wa (single-hole hanging nodule); the HT-Wa bench
+------------------------------------------------------------------------------
+
+HT-Wa bench: 858 records (ID range 1001-1861), inscribed 851, lacuna-only 7,
+numeral-bearing 5 (HTWa1020, HTWa1021, HTWa1021bis, HTWa1023, HTWa1024) -> on-text quantity rate 0.0059; single findspot
+'Portico 11 and Room 13' for ALL 858 records; context LMIB for all.
+TAG ECONOMY (lexical tag tokens 852, types 33):
+  repeat stock (mult>=3, the r556 WHO set): *301 x225, KU x151, KA x149, SI x92, RO x88, ZE x40, TE x25, I x25, TA x12, I-RA₂ x8, SI-KA x6, DA-KA x5, A x3, O x3
+  mult-2 types: *301-*301 x2
+  one-off tags (18): *188-DU, *304+PA-CYP+D, *304+PA-KU-PA, *365, *366, *367, *368, *369, *370, *905-*301, DA, E-*301, I+*301, JE-TA-NA, KA-SI, PA-TA-NE, SI+SE-RA+KA, SI-TU
+  -> the bench tag economy is REPEAT-DOMINATED: one-off tag tokens are
+  18 of 852 (2.1%), of which 11 are SOLE-SIGN numeral-free payloads
+  (*365, *366, *367, *368, *369, *370, *905-*301, DA, E-*301, I+*301, KA-SI);
+  the rest sit on the numeral-bearing/multi-token transition-zone
+  records (HTWa1019-1021bis).  *370 is one of the 11 sole-sign one-off
+  payloads.
+
+CATALOGUE-SORTING CHECK (run BEFORE pre-registration; it voids any
+'series' test): the bench ID numbering is CONTENT-SORTED -- 33 maximal
+same-tag runs over 858 records with 32 distinct tag values (a random
+ordering would give hundreds of runs; perfect sorting gives ~32).  Every
+tag occupies ONE contiguous ID block (RO 1032-1121 ... *301 1623-1848);
+the six one-off signs *365-*370 close the sequence at 1849-1854, followed
+only by the 7 lacuna-only records.  CONSEQUENCE: the ID adjacency of
+HTWa1849-54 is an EDITORIAL SORTING ARTIFACT (one-offs filed at the end),
+NOT evidence of an ancient six-piece set; the shared findspot covers the
+whole 858-nodule deposit and distinguishes nothing.  NO series-structure
+test is registered (decided here, before Section 3).
+
+The five ID-neighbour tags *365-*369 are, like *370, corpus-hapax signs
+sole-tagging one nodule each; the phenomenon recurs OFF-site: *371 sole-
+tags KHWa1018 (Khania Wa).  The one-off-sign Wa tag is a cross-site slot.
+r551/r556 CONTEXT: *370 is NOT in the r556 HT-Wa WHO stock (*301, A, DA-KA, I, I-RA₂, KA...),
+NOT in the *86/*337/*188 circle, and -- being a singleton -- shares a tag
+with NO other instrument cell: it sits in NO r556 sign-sociology
+community (the *188 contrast: 32 occurrences across supports, IN the
+circle communities).
+
+------------------------------------------------------------------------------
+CROSS-REGISTER REFERENCE CENSUS (the *370 peer group): every folded type
+attested BOTH as a clean TAB line-initial counted head (strict run) AND
+as a full lexical token on any W-class record:
+------------------------------------------------------------------------------
+
+  type        TABheads  Wtokens  class
+  ------------------------------------------------------------------
+  *301        5         232      r556 WHO-stock tag
+  KU          8         153      r556 WHO-stock tag
+  KA          7         151      r556 WHO-stock tag
+  SI          10        93       r556 WHO-stock tag
+  RO          1         92       r556 WHO-stock tag
+  CYP         32        1        commodity logogram (banked WHAT)
+  TE          5         28       r556 WHO-stock tag
+  VIN         24        4        commodity logogram (banked WHAT)
+  I           2         25       r556 WHO-stock tag
+  TA          7         12       r556 WHO-stock tag
+  CYP+D       10        2        commodity logogram (banked WHAT)
+  *22F        7         1        banked count-unit *NNN
+  TI          6         2        syllabogram (unbanked)
+  *23M        5         2        banked count-unit *NNN
+  VIR+KA      1         5        commodity logogram (banked WHAT)
+  *188        2         3        r551 circle (*188 split-profile group)
+  *21M        4         1        banked count-unit *NNN
+  *409-VS     1         4        vessel-ideogram class (r505 VS series)
+  CAP         3         2        commodity logogram (banked WHAT)
+  NA          3         2        syllabogram (unbanked)
+  A           1         3        r556 WHO-stock tag
+  SE          2         2        syllabogram (unbanked)
+  WA          2         2        syllabogram (unbanked)
+  *188-DU     1         2        r551 circle (*188 split-profile group)
+  *86+'*188'  1         2        r551 circle (*188 split-profile group)
+  PA-SE-JA    1         2        PN-proxy word
+  PA-TA-NE    2         1        PN-proxy word
+  *370        1         1        UNBANKED star sign
+  I+*301      1         1        r556 WHO-stock tags (ligature)
+  MI          1         1        syllabogram (unbanked)
+  SI-TU       1         1        PN-proxy word
+
+READING (descriptive): the cross-register phenomenon is otherwise carried
+by (a) the r556 WHO-stock syllabogram tags, (b) banked WHAT types --
+commodity logograms, count-units, the r551 circle, and the r505 VS-series
+vessel signs (*409-VS: the UNIFIED-label exemplar, counted on TAB and
+stamped on W) -- and (c) PN-shaped words.  Unbanked star types in the
+census: 1 (*370); of these, hapax-per-register (TABheads=1, Wtokens=1):
+*370 -- *370's peer group offers NO same-class model to borrow a
+profile from.
+
+==============================================================================
+SECTION 2 -- STRUCTURE: the two register profiles side by side
+==============================================================================
+
+  axis                     TABLET (HT49a)             SEALING (HTWa1854)
+  --------------------------------------------------------------------------
+  slot                     line-initial sole head    sole sign on nodule
+  numeral                  YES: integer 1 follows    none (bench rate 0.006)
+  fraction                 none                      none
+  modifier structure       bare sign; no tail        bare sign; no tail
+  ligature / variant       none corpus-wide          none corpus-wide
+  company                  mixed roster: 8 PN-      858-nodule bench:
+                           shaped + RI/TU sigla +    14 repeated WHO-stock
+                           KI/*312 (r537 WHAT)       tags + 18 one-off
+                                                     tag tokens
+  repetition               hapax as tablet head      hapax as Wa tag
+  banked-set membership    none                      none (not WHO stock,
+                                                     not r551 circle)
+  damage on the row        clean both streams        clean both streams
+
+MORPHOLOGICAL INERTNESS: in both registers the sign is bare -- no
+hyphenated tail (the *309/*815 paradigm mode never fires), no '+'-
+ligature (the r546 palette never touches it), no variant letters.  The
+only structure available is positional/contextual, and each register
+supplies exactly one token of it.
+
+==============================================================================
+SECTION 3 -- PRE-REGISTRATION (anchors + five primary hypotheses)
+==============================================================================
+
+Registered AFTER dossier assembly (the raw documents are necessarily seen
+while building it; the catalogue-sorting check of Section 1 was likewise
+run BEFORE this block and voided any series test) but BEFORE any null
+distribution or reference rate below was computed.  One primary statistic
+per hypothesis; B=4000; seed=566; BH correction over the five primary
+p-values; verdicts PASS / FAIL / UNDERPOWERED / VOID-BY-SUPPORT.
+Reference populations: TAB-series records only for tablet-side pools (ZA
+gate active), HT49a excluded; HT-Wa inscribed records for sealing-side
+rates, HTWa1854 excluded.  TY2/HT31 stay in the pools (instrument stability;
+their r564/r565 adjudications are not promoted into the instrument).
+
+POWER TRUTH TABLE AT N=1+1 (declared in advance):
+  H1: at n=1 the LLR rejection region is {~I cells}; a line-initial
+      counted token can NEVER reject the WHO null -> expected UNDERPOWERED.
+  H2: the 2x2 Fisher minimum achievable p at margins (1,1)x(1,1) is 0.5
+      -> structurally UNDERPOWERED (needs >=3 tokens per register).
+  H3: fraction test at n=1 needs p_measure >= 0.95 -> expected
+      UNDERPOWERED; registered because a FRACTION would be a breaker.
+  H4: if the W-side feature marginal is degenerate (modal vector share
+      >= 0.95), the axis is support-saturated -> VOID-BY-SUPPORT.
+  H5: n=12 host-column entries -> the ONLY adequately powered test.
+
+DETERMINISTIC ANCHORS (checklist evidence, not BH-counted):
+A1 ENCODING-UNIFIED: one codepoint (U+1069E), ONE catalogue id on it,
+   bijective in both streams, 0 ligature forms, 0 variant letters, the
+   *365-*369/*371 neighbours on distinct codepoints.  CONFIRM/FAIL.
+A2 DISJOINTNESS: *370 in NONE of: R440 count-units, commodity-logogram
+   inventory, r537-validated set, r556 HT-Wa WHO stock, r551 circle.
+   CONFIRM/FAIL.
+A3 REGISTER-SLOT FACTS (deterministic dossier facts): (a) the tablet
+   token is a line-initial sole head governing integer 1, fraction-free,
+   damage-free; (b) the sealing token is the sole sign of a Wa nodule,
+   numeral-free, damage-free, on a bench whose on-text quantity rate is
+   <0.01.  CONFIRM/FAIL.
+
+BH-COUNTED PRIMARIES:
+
+H1 SLOT-GRAMMAR (tablet register).  CLAIM to probe: the tablet token
+   occupies the WHAT/commodity-column head slot rather than the WHO/PN
+   slot.  Instrument IDENTICAL to r564/r565-H1: 4-cell profile (line-
+   initial x numeral-follows) of the n=1 tablet occurrence; LLR =
+   LL(cells|WHAT) - LL(cells|WHO), Laplace 0.5; null: parametric
+   multinomial from WHO cells (B draws of n=1); p_rejWHO = P(LLR_sim >=
+   LLR_obs | WHO); symmetric p_rejWHAT.  PASS = p_rejWHO <= .05 AND
+   p_rejWHAT > .05.  SYMMETRY NOTE (pre-stated): on THIS host a WHO-side
+   result would read 'roster-entry-like', not a contradiction of A3a;
+   the host column is a mixed roster.  Power plan: P(reject WHO | WHAT)
+   at n=1; expected ~0.3 -> UNDERPOWERED expected.
+
+H2 CROSS-REGISTER QUANTITY SPLIT (the r551 *188 instrument applied to
+   the sign's own tokens).  CLAIM to probe: the sign takes quantities on
+   tablets but refuses them on sealings (the split-profile signature).
+   Statistic: 2x2 register x numeral-bearing = [[1,0],[0,1]]; Fisher
+   exact, one-sided.  PASS <= .05.  Pre-declared: the minimum achievable
+   p at these margins is 0.5 -> the verdict can only be UNDERPOWERED;
+   registered to put the split-signature on record and to arm its
+   breaker (a numeral-bearing sealing attestation would break it).
+   Companions (not BH-counted): register base rates -- P(numeral-follow |
+   TAB LEX) and P(numeral-bearing | HT-Wa record) -- to measure how much
+   of the 2x2 is forced by the supports alone (support-saturation).
+
+H3 ECONOMY (tablet register; fraction attachment, r504/r512 protocol).
+   CLAIM to probe: the governed quantity rejects the divisible-measure
+   class.  Statistic: k=0 fractions on n=1 quantified run.  Null:
+   Binomial(1, p_measure), p_measure = fraction-attachment rate of
+   MEASURE_HEADS entries (clean runs, HT49a excluded).  p = 1-p_measure.
+   PASS <= .05.  POWER GATE: powered iff p_measure >= 0.95 -> from r564/
+   r565 p_measure ~ 0.41: UNDERPOWERED expected.  Breaker armed: an
+   observed fraction would positively break the count/tally reading.
+   Companions: magnitude placement of the value 1 (descriptive; roundness
+   is undefined below 10 and is NOT tested).
+
+H4 CROSS-REGISTER FEATURE CONCORDANCE (the r537-style reduced token
+   feature space; the SPLIT-vs-UNIFIED probe).  Features per token:
+   (line-initial, numeral-follows, sole-lexical-token-on-document,
+   compound).  Statistic: D_obs = L1 distance between the tablet-token
+   vector and the sealing-token vector.  Null: D for B random cross-
+   register pairs (clean TAB LEX occurrence x inscribed HT-Wa tag
+   token), hosts excluded.  p_concord = P(D_null <= D_obs) probes
+   UNIFIED (more concordant than chance); p_discord = P(D_null >= D_obs)
+   probes SPLIT.  PASS(UNIFIED) if p_concord <= .05; PASS(SPLIT) if
+   p_discord <= .05.  VOID GATE (pre-declared): if the W-side modal
+   vector share >= 0.95 the axis is support-saturated and the verdict is
+   VOID-BY-SUPPORT regardless of p (the register, not the sign, sets the
+   vector).  Primary BH p = p_concord.
+
+H5 ECONOMY (host-column unit-enumeration; the powered test).  CLAIM: the
+   host column of the tablet occurrence is a UNIT-ENUMERATION roster
+   (quantity regime = per-item/per-head 1s), i.e. the economic frame of
+   the *370 entry is enumerative, not amount-measuring.  Registered
+   basis: the whole head-governed clean quantity column of HT49a is the
+   frame of the target entry (r564-H2 scoping precedent).  Statistic:
+   k = (number of head-governed clean fraction-free runs with value
+   exactly 1) over n = (all head-governed clean quantified runs on the
+   document, orphan numerals excluded).  Null: Binomial(n, p1), p1 =
+   share of value-1 fraction-free entries among all-class TAB clean
+   head-governed entries (totals and HT49a excluded).  p = P(X >= k).
+   PASS <= .05.  Power: p1 expected well below 0.6 -> powered at n~12.
+   Sensitivities: orphan numerals included; doc-level empirical variant
+   (share of TAB documents with >=8 clean entries whose unit-share >=
+   the host's -- guards the iid-vs-clustering objection).  SCOPE (pre-
+   stated): H5 classifies the COLUMN the entry lives in; it does NOT by
+   itself decide WHO vs WHAT for the *370 entry (both people-rosters and
+   object-inventories use unit entries).
+
+ADJUDICATION RULE (registered):
+  (a) anchors A1-A3 must all CONFIRM for any class claim;
+  (b) banked deterministically on A3 (no statistics needed): the
+      register-specific SLOT facts -- tablet: counted-entry-head slot;
+      sealing: Wa sole-tag slot;
+  (c) the tablet-side entry is additionally called a UNIT-ENUMERATION
+      ENTRY iff H5 passes after BH;
+  (d) WHO-vs-WHAT sub-class within each register: adjudicated only if
+      H1 separates after BH (expected not to);
+  (e) SPLIT vs UNIFIED across registers: adjudicated only if H2 or H4
+      is BOTH powered AND separating after BH; pre-declared expectation
+      is UNDERPOWERED (H2) and VOID-BY-SUPPORT (H4), in which case the
+      cross-register question is declared FORMALLY EXHAUSTED AT CURRENT
+      N, with the decisive future observations named in the forward-
+      prediction block;
+  (f) breakers: a fraction on the tablet quantity (voids (c)); *370
+      found in any banked set (voids A2); a numeral-bearing or repeated
+      *370 sealing attestation (would re-open (e) -- and is exactly what
+      the r563 ledger should watch for).
+
+==============================================================================
+SECTION 4 -- TESTS
+==============================================================================
+
+A1 ENCODING-UNIFIED: ids on U+1069E = 1 (['*370']); stream bijection = True ;
+   ligature forms = 0 ; variant letters = none ; neighbours on own
+   codepoints = True -> CONFIRMED.
+A2 DISJOINTNESS: R440 count-units=False commodity=False r537=False r556-WHO=False
+   r551-circle=False -> CONFIRMED.
+A3 REGISTER-SLOT FACTS: (a) tablet = line-initial sole head, q=1 integer,
+   fraction-free, damage-free -> CONFIRMED ; (b) sealing = sole Wa sign, no
+   numeral, damage-free, bench on-text quantity rate 0.0059 (<0.01) -> CONFIRMED.
+
+H1 SLOT-GRAMMAR (tablet register)
+  target cell profile (n=1): IN (line-initial, numeral-follows)
+  WHAT pool: 719 occurrences  cells I&N=0.565 I&~N=0.131 ~I&N=0.238 ~I&~N=0.066
+  WHO  pool: 642 occurrences  cells I&N=0.490 I&~N=0.468 ~I&N=0.015 ~I&~N=0.027
+  LLR_obs = +0.143 ; p_rejWHO = 0.5249 ; p_rejWHAT = 0.7141 ; power = 0.29
+  VERDICT H1: UNDERPOWERED -- as pre-declared: the I&N cell is the MODAL cell of
+  BOTH classes (WHAT 0.565, WHO 0.490); one token cannot separate them;
+  no contradiction either way (contradiction flag = False).  The tablet-
+  side WHO-vs-WHAT sub-class is UNDETERMINED at n=1.
+
+H2 CROSS-REGISTER QUANTITY SPLIT (the r551 instrument on the sign's own
+  tokens)
+  2x2 register x numeral-bearing: tablet 1/1, sealing 0/1 -> Fisher exact
+  one-sided p = 0.500 (the exact minimum achievable at these margins --
+  pre-declared).
+  companions (support-saturation measurement, not BH-counted):
+    P(numeral-follows | TAB LEX occurrence)   = 0.611  (n=2161)
+    P(numeral-bearing | HT-Wa record)         = 0.0059  (5/851)
+    joint P(the observed 2x2 | register base rates alone) = 0.607 --
+    the sign's own 2 tokens are EXACTLY what the two supports predict
+    for ANY sign; at N=1+1 the axis measures the registers, not *370.
+    (r551's *188 separated on this axis with 32 tokens: 10/32 vs 0/17.)
+  VERDICT H2: UNDERPOWERED -- structurally (min p = 0.5); the split-profile
+  SIGNATURE is on record and its breaker is armed (a numeral-bearing
+  sealing attestation would break it), but nothing is adjudicated.
+
+H3 ECONOMY (tablet register; fraction attachment)
+  target: k=0 fractions on n=1 quantified run (the integer 1).
+  measure-class rate p_measure = 142/344 = 0.413 (clean runs, MEASURE_HEADS)
+  head-count floor rate         = 5/60 = 0.083 (COUNT_FLOOR_HEADS)
+  p(0 of 1 | measure class) = 0.5872 ; power gate p_measure >= 0.95: NOT met (as pre-declared)
+  breaker check: no fraction observed -> the count/tally reading is not
+  broken; floor-compatibility p(0 of 1 | floor) = 0.917.
+  VERDICT H3: UNDERPOWERED -- n=1 cannot reject the measure class at rate 0.41;
+  direction clean (no breaker fired).
+  companion (descriptive): the value 1 sits at the 26.1%-ile of the
+  clean TAB integer entry pool (n=771) -- the corpus's BOTTOM magnitude
+  band; roundness is undefined below 10 (not tested).
+
+H4 CROSS-REGISTER FEATURE CONCORDANCE (r537-style reduced space)
+  vectors (line-initial, numeral-follows, sole-on-doc, compound):
+    *370 tablet  = (1, 1, 0, 0) ; *370 sealing = (1, 0, 1, 0) ; D_obs (L1) = 2
+  null pairs: 2084 TAB occurrences x 851 HT-Wa tag tokens; D_null
+  distribution: {0: 58, 1: 497, 2: 1684, 3: 1573, 4: 188}
+  p_concord = P(D <= 2) = 0.5599 ; p_discord = P(D >= 2) = 0.8613
+  VOID GATE: W-side modal vector (1, 0, 1, 0) share = 0.962 (>= 0.95: True)
+  VERDICT H4: VOID-BY-SUPPORT -- as pre-declared: 96.2% of HT-Wa tag tokens carry
+  the IDENTICAL feature vector; the register fixes the sealing-side
+  profile for every sign, so token-level concordance carries no sign-
+  level information at N=1 per register.  The r537 feature-space
+  identity question needs >=3 tokens per register (pre-stated).
+
+H5 ECONOMY -- host-column unit-enumeration (the powered test)
+  host column (head-governed clean runs, orphans excluded): n=12 values
+  [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 4, 1]
+  k = 11 of 12 are fraction-free value-1 entries (the off-1 values: [4])
+  TAB base rate p1 = 201/1037 = 0.194 (value-1 fraction-free share of clean
+  head-governed entries, totals and HT49a excluded)
+  p = P(X >= 11 | Binomial(12, 0.194)) = 1.432e-07
+  sensitivity (orphan numerals included): k=12/14 -> p = 1.726e-07
+  doc-level empirical variant: 33 TAB docs with >=8 clean entries;
+  docs with unit-share >= host's 0.92: 3 -> empirical p = 0.1176
+  top unit-share documents: HT85b 1.00(n=11); HT117a 1.00(n=15); PK1 0.92(n=13); HT122a 0.80(n=15); ZA10a 0.75(n=8); HT88 0.67(n=9); HT140 0.38(n=8); KH6 0.36(n=11)
+  READING of the doc-level number (pre-registered as the clustering
+  guard): it is GENRE PLACEMENT, not contradiction -- unit-dominated
+  columns are an established minority document genre (3 of 33 big TAB
+  docs run at or above the host's share; HT85b/HT117a run all-1 columns)
+  and the host column belongs to it.  The binomial PASS rejects the iid
+  entry-pool null; the registered CLAIM -- this column is a unit-
+  enumeration regime -- is supported on both views.
+  VERDICT H5: PASS -- the host column is a UNIT-ENUMERATION roster regime
+  (per-item/per-head 1s beyond the corpus entry base rate); the *370
+  entry's economic frame is enumerative.  SCOPE: classifies the column,
+  not the WHO/WHAT identity of the entry (pre-stated).
+
+==============================================================================
+SECTION 5 -- SELF-SKEPTIC (confound checklist + BH correction)
+==============================================================================
+
+5a. MULTIPLE COMPARISONS (BH over the five primary p-values; an
+    UNDERPOWERED/VOID verdict can never be rescued into PASS by BH):
+    test  raw p        BH-adj p     verdict          survives q=.05
+    H1    0.52487      0.58721      UNDERPOWERED     no
+    H2    0.5          0.58721      UNDERPOWERED     no
+    H3    0.58721      0.58721      UNDERPOWERED     no
+    H4    0.55986      0.58721      VOID-BY-SUPPORT  no
+    H5    1.4316e-07   7.1579e-07   PASS             YES
+
+5b. r544 ATTRACTOR-CLASS GUARD (H1 instrument sanity, leave-one-type-out):
+    WHAT types (occ>=6) correctly WHAT-side: 15/20 ; WHO types correctly
+    WHO-side: 4/4 -> combined accuracy 0.79 -- the axis is sound; H1's
+    non-separation is an n=1 power fact, not an axis fact.  At n=1 the
+    target sits in the modal cell of BOTH classes -- no attractor pull
+    occurred (nothing was classified).
+
+5c. SELECTION CIRCULARITY (the *370-specific trap, disclosed): the r561
+    route selected *370 as the residue's unique cross-register type; the
+    residue requires corpus occurrence < 3.  GIVEN a tablet attestation
+    exists, the selection FORCES the sealing-side attestation to be a
+    bench singleton (multiplicity 1).  Therefore no p-value was (or may
+    be) attached to '*370 is a one-off tag on an 858-nodule bench' --
+    P(singleton | selection) = 1.  Its one-off-fringe placement (18
+    singleton tag tokens, 2.1% of the bench's 852; 11 of them sole-sign
+    payloads) is reported as a DESCRIPTIVE dossier fact only.
+
+5d. CATALOGUE-SORTING VOID (checked BEFORE registration, Section 1): the
+    HT-Wa ID numbering is perfectly content-sorted (33 runs / 32 tag
+    values); ID adjacency of HTWa1849-54 is an editorial artifact; the
+    single shared findspot covers all 858 nodules.  NO series test was
+    registered; nothing in Section 4 uses the 'six-set'.
+
+5e. DAMAGE (r547, marker U+1076B):
+    HT49a damage by line: L01 x1, L02 x2, L03 x2, L04 x1, L05 x1, L06 x1, L07 x1, L08 x1, L09 x1, L10 x1, L18 x1, L20 x1, L21 x1 ; standalone-lacuna lines 4; the *370 row
+    (L12) is CLEAN in both streams, as is its numeral.  The host lost
+    >=2 entry heads (orphan numerals) -> all company censuses are floors;
+    no registered statistic depends on the lost heads (H5 primary
+    excludes orphans; sensitivity includes them and does not move).
+    HTWa1854: no damage in either stream; the bench's 7 lacuna-only records
+    are excluded from every rate.  Damage CANNOT hide a numeral on the
+    nodule (single-sign face, no damage marker) -- but a SECOND *370
+    nodule lost to preservation can never be excluded; the singleton
+    fact is an as-preserved fact (standard r547 scope).
+
+5f. GENRE / SUPPORT / SITE KEYING: tablet-side pools are TAB-only (ZA
+    gate active), sealing-side rates HT-Wa-only -- register-matched by
+    construction.  Both hosts are Haghia Triada LMIB: the cross-register
+    comparison is SITE-UNCONFOUNDED (same administration), and site-
+    SCOPED (nothing generalizes off HT).  The H2/H4 voids are themselves
+    support-keying findings, pre-declared as such: on this axis the
+    supports saturate the signal at N=1+1.
+
+5g. ENCODING (r551/r565 lesson): single codepoint, single catalogue id
+    (the r565 five-id trap checked and absent), bijective streams, no
+    ligatures, no variants, neighbours on distinct codepoints; lexicon/
+    wordsInCorpus side files add nothing.  ENCODING-UNIFIED single-sign
+    target; no conflation anywhere.
+
+5h. R464: verified live in Section 0 (0 star-tokens numeral-classified;
+    the governed '1' agrees stream-to-stream; the 5 corpus stream-integer
+    flags are all off-host).
+
+5i. SCOPE HONESTY: N = 1 token per register.  Exactly ONE registered
+    test was powered (H5, n=12 host-column entries) and it alone may
+    carry a PASS; H1/H2/H3 stand as UNDERPOWERED (pre-declared), H4 as
+    VOID-BY-SUPPORT (pre-declared).  The verdict below leans on: the
+    deterministic anchors, H5, and the dossier/census facts -- nothing
+    else.  No UNDERPOWERED verdict was tortured.
+
+==============================================================================
+SECTION 6 -- FINAL ADJUDICATED VERDICT (registered rule applied)
+==============================================================================
+
+Anchors: A1=CONFIRMED ; A2=CONFIRMED ; A3=CONFIRMED
+Per-test: H1=UNDERPOWERED ; H2=UNDERPOWERED ; H3=UNDERPOWERED ; H4=VOID-BY-SUPPORT ; H5=PASS(BH-ok)
+
+VERDICT (per the registered rule):
+
+(b) BANKED, register-specific SLOT facts (deterministic, A3):
+    TABLET register: *370 is a LINE-INITIAL COUNTED-ENTRY HEAD -- one
+    bare-sign entry head governing an integer unit on a mixed roster
+    ledger (HT49a).
+    SEALING register: *370 is a SOLE-SIGN Wa TAG -- the one-slot,
+    numeral-free hanging-nodule idiom of the HT-Wa bench (r556), used
+    OUTSIDE the bench's 14-type repeated WHO stock (a one-off tag).
+(c) the tablet-side entry is a UNIT-ENUMERATION ENTRY: its host
+    column runs 11/12 fraction-free 1s (p=1.4e-07, BH-ok; the doc-
+    level companion places the host inside the established unit-
+    roster document genre, top 3 of 33 big TAB docs) -- an
+    enumerative (per-item/per-head) economic frame, not an amount-
+    measuring one.
+(d) WHO-vs-WHAT sub-class within each register: UNDETERMINED (H1
+    underpowered at n=1, as pre-declared; the host company is
+    itself mixed -- 8 PN-shaped heads beside KI/*312 WHAT-sigla).
+(e) SPLIT vs UNIFIED across registers: FORMALLY EXHAUSTED AT
+    CURRENT N (= 1 token per register).  H2 is structurally
+    underpowered (min p 0.5) and H4 is VOID-BY-SUPPORT (96.2% of
+    sealing tag tokens share one feature vector): every axis that
+    separated the r551 *188 split is either unavailable or
+    saturated by the supports here.  The observed configuration --
+    counted on the tablet, bare on the nodule -- is equally the
+    r551 SPLIT signature and the r505 unified-label signature
+    (VS-mode: same sign counted on tablets, stamped on sealings);
+    at N=1+1 the two models make IDENTICAL predictions on every
+    testable axis.  No within-corpus test can split them.
+
+CLASS SUMMARY (function-class vocabulary only): *370 = an ENCODING-
+UNIFIED, MORPHOLOGICALLY INERT one-off sign holding two register-
+specific slots at one site (HT, LMIB): counted-entry head (unit-
+enumeration column) on TAB / one-off sole tag on Wa, outside every
+banked class (A2).  Whether the two slots realize ONE class (unified
+label) or TWO (r551-style split) is undecidable at current N --
+*370 remains the program's only cross-register target and is now
+formally EXHAUSTED as such, with the decisive future observations
+named below.  CONFIDENCE: the slot facts and the exhaustion are
+deterministic; the unit-enumeration frame carries HIGH confidence within single-document scope.
+NO phonetic reading, NO gloss, NO affiliation.
+
+FORWARD PREDICTIONS (for the r563 ledger, falsifiable by the next find):
+P1 any future TABLET attestation of *370 will be a line-initial counted
+   head; its quantity will be a small fraction-free integer.  BREAKER: a
+   fraction-bearing *370 quantity (voids the enumeration frame), or
+   *370 word-medial inside a compound (voids morphological inertness).
+P2 any future SEALING attestation will be a bare sole tag without on-
+   text numeral.  BREAKER: a numeral-bearing *370 sealing (would flip
+   the sign toward the WHAT-label/docket class and re-open (e)).
+P3 the SPLIT-vs-UNIFIED question becomes testable at >=3 tokens in
+   either register: REPEATED *370 Wa tags (label-like repetition would
+   argue UNIFIED WHAT-label, r505 VS roundel mode) vs continued one-off
+   scatter beside new counted tablet heads (r551-style split).  Any
+   third attestation of ANY *365-*370 sign on a NON-Wa support would
+   also break the 'one-off Wa tag' characterization of that group.
+
+r561 target-list status: TARGET #3 (*370 / HT49a + HTWa1854) -- slot
+facts BANKED per register; cross-register class question FORMALLY
+EXHAUSTED at current N (the first target closed by exhaustion rather
+than adjudication -- the honest boundary of a 2-token dossier).
+
+==============================================================================
+END OF R566 RESULTS
+==============================================================================
