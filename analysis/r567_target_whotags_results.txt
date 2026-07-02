@@ -1,0 +1,636 @@
+==============================================================================
+R567 -- TARGET ASSAULT #4: THE WHO-TAG CLUSTER (KU / KA / RO / ZE)
+       the four heavy single-sign tags of the HT-Wa bench -- the largest
+       opaque-token mass on the final target list; propose-and-test
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed=567; permutations B=4000; generative simulations B=2000; stdlib only.
+
+FIREWALL: FUNCTION-class claims only (WHO-tag, category-tag, person-
+abbreviation-tag, WHAT-label, or precisely defined sub-classes).  An
+abbreviation finding is a class-level practice claim, never a reading of
+any specific tag.  NO phonetic readings, NO glosses, NO affiliation.
+
+------------------------------------------------------------------------------
+SECTION 0 -- GUARDS + TARGET DELIMITATION, VERIFIED LIVE
+------------------------------------------------------------------------------
+R464 numeral guard:
+  tokens containing '*' ever classified INT/FRAC        : 0 (must be 0)
+  subscripted sign-names (RA2-type) classified INT/FRAC : 0 (must be 0)
+  '1' -> INT | 'KU' -> LEX | 'I-RA₂' -> LEX | '¹⁄₄' -> FRAC
+ZA ID-series gate: 44 ZA tablet-series records support-mistagged 'Stone
+  vessel' are classed TAB by ID series (r543 gate active; e.g. the RO
+  attestation on ZA1b is a TAB-class token, not a vessel token).
+Fallback-gate spot checks: HTWc<3018> -> Wc ; MARGWa1-26 -> Wa ;
+  HTWd1617 -> Wd ; PKZb23 -> Zb ; ZA1b -> TAB ; HTWa1845+1733 -> Wa.
+
+TARGET DELIMITATION (decided BEFORE any test):
+
+The four targets are the STANDALONE single-sign tokens 'KU', 'KA', 'RO',
+'ZE' (exact transliteration match).  Two contrast streams are delimited
+with them and kept SEPARATE throughout (split-profile discipline):
+  IN-WORD stream  : the same signs as units inside hyphenated words
+                    (KU-RO, SI-KA, ...) -- the syllabogram life;
+  LIGATURE stream : '+'-bound forms (VIR+KA, GRA+KU, *401+RO, ...).
+
+(i) variant forms (KU2/KA3/RO2-style subscripted or lettered variants of
+    the four): NONE corpus-wide
+(ii) glyph stream: each target maps to ONE codepoint across all its
+    standalone tokens:
+      KU  -> 𐙂 (U+10642) x170
+      KA  -> 𐘾 (U+1063E) x169
+      RO  -> 𐘁 (U+10601) x95
+      ZE  -> 𐘼 (U+1063C) x47
+    -> one-to-one transliteration<->codepoint mapping: CONFIRMED
+(iii) standalone census by ID-series register (both streams agree; the
+    transliteration count is authoritative):
+      tag   total  HT-Wa-bench  other-W  TAB  other
+      KU    170    151          2        17   0
+      KA    169    149          2        17   1
+      RO    95     88           4        3    0
+      ZE    47     40           6        1    0
+(iv) in-word (hyphen) stream sizes: KU: 134 tokens/73 types; KA: 115 tokens/83 types; RO: 92 tokens/32 types; ZE: 0 tokens/0 types
+    ligature ('+') stream sizes: KU: 14 tokens/6 types; KA: 15 tokens/6 types; RO: 7 tokens/4 types; ZE: 0 tokens/0 types
+    ZE: the in-word AND ligature streams are EMPTY (0 tokens corpus-wide)
+    -- ZE has NO syllabogram life anywhere in the corpus (delimitation
+    census; becomes anchor A3 below).
+
+==============================================================================
+SECTION 1 -- DOSSIER
+==============================================================================
+
+Prior work loaded (quoted, not re-run): r537 calibration cell for the four
+(KU vote 0.61 conf 0.60; KA 0.61/0.60; RO 0.62/0.60; ZE 0.62/0.60; nearest
+anchors *301/SI-KA/I-RA2 -- SUGGESTIVE, under the 0.70 bar); r464 block
+structure (858 nodules, contiguous single-tag blocks, 43/51 hands tag-pure;
+multi-sign per-PERSON head blocks DA-KA/I-RA2/SI-KA vs single-sign bulk);
+r460 (I-RA2 = per-person dossier exemplar); r516 (external denotation of
+the single-sign tags: NULL across H1-H4; filing-index not excluded --
+NOT re-run here); r556 (instrument grammar; the four are r556 WHO-stock);
+r540 (site-level tag-initial test WEAK/UNSTABLE: primary p=.015 not robust
+across variants, V2 conservative unit variant p=.67); r513 (VIR+KA =
+collective/gang-total adjunct, SUPPORTED-weak); r531 (onomasticon: open,
+hapax-heavy, ZM s=0.88).
+
+------------------------------------------------------------------------------
+1a. THE HT-Wa BENCH (the frame): 858 records, inscribed 851, lacuna-only 7,
+    numeral-bearing 5 (rate 0.0059), commodity-bearing 2 -- all in the
+    HTWa1019-1024 transition zone (r464); single findspot ('Portico 11 and
+    Room 13') and context LMIB for ALL records.  Tag tokens 852, types 33.
+
+SHAPE PARTITION of the 33 bench tag types (structural, pre-analysis):
+  SINGLE-SIGN (18 types, 820 tokens): *301 x225, KU x151, KA x149, SI x92, RO x88, ZE x40, TE x25, I x25, TA x12, A x3, O x3, DA x1, *365 x1, *366 x1, *367 x1, *368 x1, *369 x1, *370 x1
+  MULTI-SIGN SYLLABIC / person-name-shaped (7 types, 23 tokens): I-RA₂ x8, SI-KA x6, DA-KA x5, PA-TA-NE x1, SI-TU x1, JE-TA-NA x1, KA-SI x1
+  COMPOUND/LIGATURE (8 types, 9 tokens; a third shape class, excluded
+  from the two-class contrast): *301-*301 x2, *304+PA-KU-PA x1, *188-DU x1, SI+SE-RA+KA x1, *304+PA-CYP+D x1, I+*301 x1, *905-*301 x1, E-*301 x1
+
+PER-TAG HAND STRUCTURE (attributed nodules only; E4 = expected distinct
+hands in 4 draws, exact rarefaction -- the volume-controlled diversity):
+  tag      n    att  hands  E4     top hand
+  DA-KA   5    5    2      1.80   HT Wa Scribe 50 x4
+  I-RA₂   8    7    2      1.97   HT Wa Scribe 53 x4
+  SI-KA   6    4    2      2.00   HT Wa Scribe 54 x3
+  *301    225  118  4      1.47   HT Wa Scribe 10 x103
+  KU      151  107  12     3.02   HT Wa Scribe 84 x41
+  KA      149  0    0      n/a    (none)
+  SI      92   52   3      1.73   HT Wa Scribe 68 x40
+  RO      88   5    5      4.00   HT Wa Scribe 34 x1
+  ZE      40   19   8      3.22   HT Wa Scribe 76 x7
+  TE      25   7    6      3.71   HT Wa Scribe 59 x2
+  I       25   22   5      1.88   HT Wa Scribe 63 x17
+  TA      12   10   3      1.80   HT Wa Scribe 71 x8
+  A       3    2    2      n/a    HT Wa Scribe 61 x1
+  O       3    3    2      n/a    HT Wa Scribe 74 x2
+  READ (descriptive; becomes a self-skeptic finding in 5f): the hand axis
+  does NOT sort by shape class -- *301 (225 nodules) is written almost
+  entirely by ONE hand (103/118 attributed) while KU/RO/ZE spread over
+  5-12 hands, and the person-heads sit at 2 hands each.  Hands are
+  CHANCERY WRITERS, not sealing parties; the axis cannot adjudicate
+  person-vs-category and is NOT registered as a primary.
+
+1b. SEAL-IMPRESSION AXIS (task item (c), inspected): the dataset has NO
+    seal/impression field.  The only candidate encoding -- superscripted
+    cross-reference ids inside 'transcription' -- covers 8 leader records
+    referencing 18 others (3.0% of the bench), and those GORILA plate-
+    groupings CROSS the scribe labels (e.g. HTWa1471's group spans hands
+    84/87/89/91), so they are same-inscription publication groups, not a
+    seal-type variable.  VERDICT: the seal-owner/party-count axis is NOT
+    ENCODED in this dataset -- the direct party-count test (category-tag =
+    many seals per tag vs person-tag = one) is DATA-BLOCKED and goes to
+    the forward ledger (P-item below), pending a CMS concordance.
+
+1c. CATALOGUE-ORDER VOID (r566 finding, reproduced): 33 maximal same-tag
+    runs over 858 records with 32 distinct tag values -- the ID numbering is
+    CONTENT-SORTED.  NO registered test below uses catalogue order, block
+    contiguity, or ID adjacency (decided here, before Section 3).
+
+------------------------------------------------------------------------------
+1d. PER-TARGET DOSSIERS: every standalone occurrence OFF the bench
+    (per row: register class, site, position I=line-initial, governed
+    quantity by the strict R464 run, dam = damage touching the row,
+    sole = only lexical token on the document, co = other lexical tokens)
+------------------------------------------------------------------------------
+
+KU -- bench block 151 nodules; off-bench standalone rows (19):
+  doc          cls  site           pos  q     frac  dam  sole  co-payload
+  ARKH3a       TAB  Arkhalkhori    I    3     -     D    no    KA-NE GRA OLIV *131B *317 KI-N
+  ARKH6        TAB  Arkhalkhori    ~I   --    -     D    no    DA-NA-TU TE-RI
+  HT127b       TAB  Haghia Triada  I    72    -     -    no    NE KU-RO *307 VIR+*313c KI+MU 
+  HT131a       TAB  Haghia Triada  I    --    -     D    no    NI I-QA-*118 GRA OLE *304
+  HT154a       TAB  Haghia Triada  I    6     -     D    no    TU-ME-PA-JA OLIV GRA TA
+  HT39         TAB  Haghia Triada  I    --    -     D    no    TA-I-AROM KU-RE-JU SA-MA-TI KU
+  HT40         TAB  Haghia Triada  I    --    -     D    no    NU-DU-*331 TE GRA KI-DA-TA GRA
+  HT42+59      TAB  Haghia Triada  I    --    -     D    no    TA SI+SE TE OLE+KI OLE+U SA-RO
+  HT45b        TAB  Haghia Triada  I    --    Y     D    no    QA2+[?]+RE+PU *318 *305 QA2+[?
+  HT45b        TAB  Haghia Triada  I    --    Y     -    no    QA2+[?]+RE+PU KU *318 *305 QA2
+  HT45b        TAB  Haghia Triada  I    --    Y     -    no    QA2+[?]+RE+PU KU *318 *305 QA2
+  HT49b        TAB  Haghia Triada  I    --    -     D    no    I-KI TA KA
+  HT62+73      TAB  Haghia Triada  I    --    -     D    no    SA-RA TE VIN NA GRA KA-KU *28B
+  KH18         TAB  Khania         I    22    -     -    no    *401+[ ] I-KU-PI *131C SI DA+*
+  KH49         TAB  Khania         I    --    -     D    no    RU
+  KH7a         TAB  Khania         I    --    -     D    no    NE KI *334 CYP+D I CYP+E E-NA-
+  PK3          TAB  Palaikastro    I    3     -     D    no    QE JA DA-RE TI
+  TYWc5        Wc   Tylissos       I    --    -     -    yes   
+  HTWd1617     Wd   Haghia Triada  I    --    -     -    yes   
+
+KA -- bench block 149 nodules; off-bench standalone rows (20):
+  doc          cls  site           pos  q     frac  dam  sole  co-payload
+  GO2r         TAB  Gournia        I    --    Y     -    no    SI SI DA SI-DA-RO SE
+  HT11b        TAB  Haghia Triada  I    30    -     -    no    DE-NU RU-RA₂ *86-KA KA RU-ZU-N
+  HT11b        TAB  Haghia Triada  I    50    -     -    no    DE-NU RU-RA₂ *86-KA KA RU-ZU-N
+  HT11b        TAB  Haghia Triada  ~I   30    -     -    no    DE-NU RU-RA₂ *86-KA KA KA RU-Z
+  HT11b        TAB  Haghia Triada  ~I   30    -     -    no    DE-NU RU-RA₂ *86-KA KA KA RU-Z
+  HT140        TAB  Haghia Triada  I    --    -     D    no    U-*34-SI *86-SI-NI JE-DI OLE+K
+  HT140        TAB  Haghia Triada  I    --    -     D    no    U-*34-SI *86-SI-NI JE-DI OLE+K
+  HT140        TAB  Haghia Triada  I    1     -     -    no    U-*34-SI *86-SI-NI JE-DI OLE+K
+  HT140        TAB  Haghia Triada  I    1     -     D    no    U-*34-SI *86-SI-NI JE-DI OLE+K
+  HT47a        TAB  Haghia Triada  I    --    -     D    no    ]TU+RO KU-PA₃-NA-TU DU U PI KI
+  HT49b        TAB  Haghia Triada  I    --    -     D    no    KU I-KI TA
+  HT62+73      TAB  Haghia Triada  I    --    -     D    no    SA-RA TE VIN NA GRA KA-KU *28B
+  HT79+83      TAB  Haghia Triada  I    --    -     D    no    I *305 DA-PA₃ TU-PA-RI TU KU-N
+  HT85b        TAB  Haghia Triada  I    1     -     -    no    KI-KI-RA-JA KI-RE-TA₂ QE-KA PA
+  HT93a        TAB  Haghia Triada  I    4     -     D    no    PA₃-NI-NA GRA-PA₃ RE+SE DI-RI-
+  KH36         TAB  Khania         I    --    -     D    no    MI+JA+RU NA
+  MI2          TAB  Milos          ~I   --    -     -    no    PU DU-KA *401+RO
+  MARGWa1-26   Wa   Margiana       I    --    -     -    yes   
+  HTWc<3018>   Wc   Haghia Triada  I    --    -     -    no    CYP+D
+  PKZb23       Zb   Palaikastro    I    --    -     D    yes   
+
+RO -- bench block 88 nodules; off-bench standalone rows (7):
+  doc          cls  site           pos  q     frac  dam  sole  co-payload
+  HT110b       TAB  Haghia Triada  I    20    -     D    no    GRA *648 MA NI MA *301
+  KH100        TAB  Khania         I    --    -     D    no    *352-*306 VIN KE
+  ZA1b         TAB  Zakros         I    --    -     D    no    E-MI GRA
+  ZAWa36       Wa   Zakros         I    --    -     -    yes   
+  HTWb2001     Wb   Haghia Triada  I    --    -     -    yes   
+  HTWb2002     Wb   Haghia Triada  I    --    -     -    yes   
+  PHWc39       Wc   Phaistos       ~I   --    -     -    no    JA-DI
+
+ZE -- bench block 40 nodules; off-bench standalone rows (7):
+  doc          cls  site           pos  q     frac  dam  sole  co-payload
+  HT16         TAB  Haghia Triada  ~I   --    Y     -    no    KA-KU-PA DI-NA-U WA *188+KU SA
+  KHWa1005     Wa   Khania         I    --    -     -    yes   
+  KHWa1006     Wa   Khania         I    --    -     -    yes   
+  KHWa1007     Wa   Khania         I    --    -     -    yes   
+  KHWa1008     Wa   Khania         I    --    -     -    yes   
+  KHWa1009     Wa   Khania         I    --    -     -    yes   
+  KHWa1010     Wa   Khania         I    --    -     -    yes   
+
+W-REGISTER OFF-BENCH SUMMARY (Cretan): KU: HTWd1617 (Wd, sole), TYWc5
+(Wc, sole); KA: HTWc<3018> (Wc, KA + CYP+D commodity co-payload);
+RO: ZAWa36 (Wa, sole), HTWb2001/2002 (Wb, sole), PHWc39 (Wc, beside the
+word JA-DI); ZE: KHWa1005-1010 (Wa Khania, 6 nodules, ALL sole).
+Off-island: KA sole-tags MARGWa1-26 (Margiana; r562 abroad file).
+Other registers: KA once on a clay vessel (PKZb23, Zb -- vessel graffito
+register, outside the sealing system); RO once each on the TAB-class rows
+HT110b/KH100/ZA1b; ZE once on HT16 (TAB).
+
+IN-WORD (syllabogram) stream, top hosts -- the CONTRAST class:
+  KU  134 tokens / 73 types: KU-RO x37, KU-PA₃-NU x8, KU-NI-SU x5, KU-PA x4, KA-KU-PA x3, KU-ZU-NI x2
+  KA  115 tokens / 83 types: KA-PA x6, SI-KA x6, DA-KA x5, U-NA-KA-NA-SI x4, A-KA-RU x3, KA-KU-PA x3
+  RO   92 tokens / 32 types: KU-RO x37, KI-RO x16, SA-RO x4, *86-RO x4, KI-DA-RO x2, PO-TO-KU-RO x2
+  ZE    0 tokens /  0 types: (none)
+  RO's in-word life is dominated by the operator words KU-RO/KI-RO (r516);
+  KA's ligature life is VIR+KA (r513 gang-total adjunct) -- both handled
+  under the split-profile discipline (separate streams, H7 below).
+
+1e. THE HT NAME-STOCK CENSUS (for the abbreviation axes): 349 PN-shaped
+    multi-sign syllabic types at HT (subscript-tolerant shape rule;
+    chancery words KU-RO/KI-RO/PO-TO-KU-RO/SA-RA2/A-DU excluded).
+    Initial-sign counts for the bench tag signs:
+      KU   tag x151  23/349 initial types (share 0.0659)  e.g. KU-DA, KU-KU-DA-RA, KU-MA-JU
+      KA   tag x149  19/349 initial types (share 0.0544)  e.g. KA-DU-MA-NE, KA-JU, KA-KI
+      SI   tag x92   13/349 initial types (share 0.0372)  e.g. SI-DA-RE, SI-DI-JA, SI-DU
+      RO   tag x88    2/349 initial types (share 0.0057)  e.g. RO-KE, RO-NI
+      ZE   tag x40    0/349 initial types (share 0.0000)  (none)
+      TE   tag x25    6/349 initial types (share 0.0172)  e.g. TE-JA-RE, TE-KE, TE-KI
+      I    tag x25   13/349 initial types (share 0.0372)  e.g. I-DU-NE-SI, I-DU-TI, I-KA
+      TA   tag x12   10/349 initial types (share 0.0287)  e.g. TA-JA, TA-MI, TA-NA-TI
+      A    tag x3    26/349 initial types (share 0.0745)  e.g. A-I, A-JU, A-KA-RU
+      O    tag x3     2/349 initial types (share 0.0057)  e.g. O-RA₂-DI-NE, O-TI
+      DA   tag x1    21/349 initial types (share 0.0602)  e.g. DA-DU-MA-TA, DA-I, DA-JU-TE
+    -> ZE: ZERO ZE-initial PN-shaped types at HT (and ZERO in-word ZE
+    anywhere in the corpus, Section 0).  RO: TWO (RO-KE, RO-NI).
+
+==============================================================================
+SECTION 2 -- STRUCTURE: the four tag profiles side by side
+==============================================================================
+
+  axis                       KU        KA        RO        ZE
+  ------------------------------------------------------------------
+  bench nodules              151       149       88        40
+  bench sole-payload         151/151  149/149  88/88  40/40
+  bench numeral-bearing      0        0        0        0
+  bench damage-marked        0        0        0        0
+  attributed hands           12        0         5         8
+  E4 hand diversity          3.02      n/a       4.00      3.22
+  off-bench W rows           2         2         4         6
+  TAB-class sigla rows       17        17        3         1
+  in-word tokens (corpus)    134       115       92        0
+  ligature tokens (corpus)   14        15        7         0
+  HT PN-initial types        23        19        2         0
+  r537 vote/conf             .61/.60   .61/.60   .62/.60   .62/.60
+  r516 denotation            UNDET     UNDET     UNDET     UNDET
+
+PERSON-HEAD REFERENCE CLASS (the r460/r464 anchors, same table axes):
+  DA-KA n=5 (2 hands, E4=1.80) ; I-RA2 n=8 (2 hands, E4=1.97) ; SI-KA n=6
+  (2 hands, E4=2.00) ; one-off multi-sign payloads KA-SI/PA-TA-NE/SI-TU/
+  JE-TA-NA n=1 each (the 1019-1027 transition/seam zone).
+
+==============================================================================
+SECTION 3 -- PRE-REGISTRATION (anchors + seven BH-counted primaries)
+==============================================================================
+
+DISCLOSURE (order of operations, r566 precedent): the Stage-1/2 dossier
+necessarily displayed the raw cells some tests use -- the per-tag bench
+counts, hand tables, the HT initial-type counts, the off-bench row
+profiles, and the raw KA/VIR contact counts.  Registered BEFORE any null
+distribution, permutation, simulation, or base-rate share was computed:
+every null model, statistic, threshold, and power plan below.  Two
+candidate axes were DROPPED at this stage with their saturation/validity
+evidence disclosed (5f): the hand-diversity axis (hands are writers, not
+parties: the *301 fact) and the off-bench 'tag-idiom consistency' rate
+(the off-bench W register is itself ~80% sole-payload -- support-
+saturated, r566-H4 lesson).  Neither is BH-counted; neither is cited as
+evidence below.
+
+DETERMINISTIC ANCHORS (checklist evidence, not BH-counted):
+A1 ENCODING/DELIMITATION: each target = one codepoint, no variant letters,
+   no subscript variants; the ligature stream (VIR+KA, GRA+KU, *401+RO)
+   is token-distinct from the bare tags.  CONFIRM/FAIL.
+A2 BENCH SLOT GRAMMAR (the r556 instrument facts, per target): every
+   bench occurrence is a SOLE-payload, numeral-free, commodity-free tag;
+   none sits in the HTWa1019-1024 transition zone.  CONFIRM/FAIL.
+A3 NAME-STOCK CENSUS: ZE has 0 in-word tokens corpus-wide AND 0 ZE-
+   initial PN-shaped types at HT (n=349); RO has 2/349.  Deterministic
+   floors for the abbreviation axes (H2/H3-H6).  CONFIRM/FAIL.
+A4 SEAL AXIS: not encoded (1b) -- the party-count test is DATA-BLOCKED;
+   named in the forward ledger.  CONFIRM (statement of scope).
+
+BH-COUNTED PRIMARIES (alpha .05; BH over the seven):
+
+H1 DOSSIER-SIZE CLASS CONTRAST (person-dossier vs category-tag, size
+   axis).  CLAIM: single-sign tag types run LARGER per-type nodule
+   dossiers than the multi-sign person-name-shaped types -- the r464
+   block hypothesis (big blocks per-CATEGORY, small blocks per-PERSON).
+   Units = bench tag TYPES (no pseudo-replication).  Classes = the
+   Section-1a shape partition: SINGLE-SIGN (all 18 types incl. the
+   one-off fringe -- conservative) vs MULTI-SIGN SYLLABIC (7 types);
+   compounds excluded as a third shape class.  Statistic: rank-sum of the
+   multi-sign class (mid-ranks).  Null: shape labels exchangeable over
+   types; permutation B=4000; one-sided p = P(ranksum_multi <= obs).
+   PASS <= .05.  Sensitivity (declared): repeated types only (mult>=2).
+   Power: n=18v7 with the observed margins is adequate for a large
+   effect; a marginal p is an honest possible outcome and stands.
+
+H2 BENCH-INTERNAL TAG-INITIAL TEST (the r540 sharpening).  CLAIM under
+   test (the abbreviation model's): single-sign tag VOLUMES track the
+   site name-stock's initial frequencies.  Pairs = the 10 repeated
+   syllabic bench tags (count>=2; star signs excluded -- a star sign
+   cannot initial a transliterated name).  x = bench nodule count;
+   y = share of HT PN-shaped types with that initial (1e).  Statistic:
+   Spearman rho.  Null: permute y over the pairs, B=4000.  PRIMARY
+   p_pos = P(rho_perm >= rho_obs); PASS(abbreviation-support) <= .05.
+   Companion (not BH-counted): p_neg for an ACTIVE reversal.  Power:
+   n~10 detects rho >= ~0.55 at alpha .05 -- adequate only for a strong
+   link; declared.  NO-SUPPORT (mid p) leaves the mechanism unproven;
+   the exceedance tests below then carry the kill weight.
+
+H3-H6 PER-TARGET VOLUME EXCEEDANCE vs THE PARTY-CLUSTERED ONOMASTICON
+   NULL (one primary per target: H3=KU, H4=KA, H5=RO, H6=ZE).  CLAIM:
+   the tag's bench volume CANNOT be generated by any person-anchored
+   process calibrated on attested behaviour -- killing both person-
+   dossier and person-initial-abbreviation readings.  GENERATIVE NULL
+   (the abbreviation model, maximally favourable): sealing parties are
+   persons; each party's name-initial ~ multinomial over the HT PN-
+   initial TYPE shares (1e), Laplace alpha=0.5 over the inventory of
+   attested initials UNION the repeated syllabic tag signs (so ZE gets
+   a floor share, never zero); each party's sealing volume ~ resample
+   of the bench's own person-dossier sizes {8,6,5,1,1,1,1}; parties are
+   generated until the bench's observed syllabic single-sign tag-token
+   total is reached (overshoot allowed -- conservative).  Statistic per
+   target: total simulated tokens in the target's initial bin;
+   p = (1 + #sims >= observed bench count) / (B+1), B=2000.
+   PASS(non-person volume) <= .05.  ROBUSTNESS CURVE (declared): the
+   volume distribution is the model's weak point, so the null is re-run
+   with all party volumes scaled x m for m in {1,2,3,5,8,13,21}; report
+   m* = smallest m with p > .05 -- 'how super-sized must parties be
+   before the observed volume becomes generable'.  Declared
+   sensitivities: Laplace alpha=1.0 (doubles the ZE floor).  Companion
+   (not BH): system-level Simpson concentration of the syllabic tag-
+   type distribution vs the same null (the frequency-profile
+   discrimination, r531 frame).
+
+H7 THE KA QUESTION (tag-KA vs r513 VIR+KA gang-total adjunct; split-
+   profile discipline: tests the TABLET SIGLA stream, the only stream
+   where transfer is measurable).  CLAIM under test (unification): if
+   bare KA carries the collective/personnel sense of VIR+KA, bare-KA
+   sigla should be ENRICHED on VIR-bearing tablets.  Units = TAB-class
+   DOCUMENTS bearing >=1 clean standalone single-syllabogram token.
+   K = those bearing VIR; n = those bearing standalone KA; k = overlap.
+   Statistic: hypergeometric P(X >= k).  PASS(unification) <= .05.
+   Power (declared): at n~12 docs and base ~0.12 the test detects a
+   ~4x enrichment at ~0.8 power; a null result is therefore evidence
+   against STRONG transfer only.  Sensitivity: HT-only documents.
+
+ADJUDICATION RULE (registered):
+  (a) A1+A2 must CONFIRM for any class claim; the SLOT facts (sole
+      identity-tag on the r450/r556 WHO instrument) bank deterministically
+      on A2, per target;
+  (b) sub-class 'per-PERSON tag' (dossier or initial-abbreviation) is
+      REJECTED for target T iff its exceedance primary (H3-H6) passes
+      after BH AND H2 shows no abbreviation support; A3 sharpens the
+      rejection deterministically for RO/ZE;
+  (c) the CLASS label banked on (a)+(b) is: WHO-INSTRUMENT CATEGORY-TAG
+      (non-person stratum of the sealing WHO system) -- denotation stays
+      UNDETERMINED (r516 untouched); 'category/office' is a slot+stratum
+      claim, not a meaning;
+  (d) H1 supports (b) at CLASS level; if H1 fails but the per-target
+      exceedances pass, (c) still banks per target (H1 is supportive,
+      not necessary);
+  (e) KA is additionally adjudicated on H7: PASS -> tag-KA and VIR+KA
+      unify (one collective class); FAIL -> no measurable transfer, the
+      two KA-uses stay SEPARATE classes (ligature-bound r513 sense);
+  (f) breakers armed: a numeral-bearing or multi-payload bench
+      attestation of a target (voids A2 for it); a future in-word ZE
+      (voids A3); seal-concordance data showing 1-2 seals per big tag
+      (would resurrect the person reading against (b)).
+
+==============================================================================
+SECTION 4 -- TESTS
+==============================================================================
+
+A1 ENCODING/DELIMITATION: one codepoint per target = True ; variant forms =
+   none ; ligature stream token-distinct (VIR+KA etc. are separate token
+   strings, never bare 'KU/KA/RO/ZE') -> CONFIRMED
+A2 BENCH SLOT GRAMMAR per target (n, sole, numeral-bearing, transition-
+   zone members):
+   KU  n=151  sole=151  num=0  tz=0  -> CONFIRMED
+   KA  n=149  sole=149  num=0  tz=0  -> CONFIRMED
+   RO  n=88   sole=88   num=0  tz=0  -> CONFIRMED
+   ZE  n=40   sole=40   num=0  tz=0  -> CONFIRMED
+   (commodity logograms on the four targets' nodules: 0 -- the two
+   commodity-bearing bench records are HTWa1020/1021bis, transition zone.)
+A3 NAME-STOCK CENSUS: ZE in-word+ligature tokens corpus-wide = 0 ;
+   ZE-initial HT PN types = 0/349 ; RO-initial = 2/349 (RO-KE, RO-NI)
+   -> CONFIRMED.  Survivorship bound (r547 scope): a true ZE-initial type
+   share p would survive 0/349 preserved types with P=(1-p)^349; p=2%
+   survives with P=8.7e-04 -- the zero is tight, not a small-sample gap.
+A4 SEAL AXIS NOT ENCODED: CONFIRMED (Section 1b); party-count test
+   DATA-BLOCKED -> forward ledger.
+
+H1 DOSSIER-SIZE CLASS CONTRAST
+   single-sign types (n=18): [225, 151, 149, 92, 88, 40, 25, 25, 12, 3, 3, 1, 1, 1, 1, 1, 1, 1]
+   multi-sign person-shaped types (n=7): [8, 6, 5, 1, 1, 1, 1]
+   medians 12 vs 1 ; multi-class rank-sum = 69.0 (minimum achievable
+   with these ties 42.0 -- the test is not structurally underpowered)
+   one-sided permutation p = 0.0825  (B=4000)
+   sensitivity (repeated types only, 11v3): p = 0.0680
+   VERDICT H1: FAIL
+
+H2 BENCH-INTERNAL TAG-INITIAL TEST
+   pairs (tag: bench count, HT initial share): KU:(151, 0.066); KA:(149, 0.054); SI:(92, 0.037); RO:(88, 0.006); ZE:(40, 0.000); TE:(25, 0.017); I:(25, 0.037); TA:(12, 0.029); A:(3, 0.074); O:(3, 0.006)
+   Spearman rho = +0.196 ; p_pos = 0.2957 ; p_neg (companion) = 0.7066
+   VERDICT H2: NO-SUPPORT -- the abbreviation model gains no support from the
+   sign-identity link
+
+H3-H6 PER-TARGET VOLUME EXCEEDANCE vs PARTY-CLUSTERED ONOMASTICON NULL
+   frame: syllabic single-sign bench tag tokens = 589 (star signs excluded);
+   party volumes resampled from the bench person-dossier sizes [8, 6, 5, 1, 1, 1, 1];
+   initial inventory 48 signs, Laplace alpha=0.5 (ZE floor share 0.00134;
+   KU 0.0630, KA 0.0523, RO 0.0067).
+   observed bench volumes: {'KU': 151, 'KA': 149, 'RO': 88, 'ZE': 40} ; observed type-level Simpson = 0.185
+
+   per-target exceedance p by party-volume multiplier m (B=2000 each):
+   m      m=1       m=2       m=3       m=5       m=8       m=13      m=21      
+   H3 KU 0.0005    0.0005    0.0005    0.0030    0.0185    0.0450    0.1004      m*=21
+   H4 KA 0.0005    0.0005    0.0005    0.0025    0.0115    0.0390    0.0735      m*=21
+   H5 RO 0.0005    0.0005    0.0005    0.0005    0.0030    0.0200    0.0310      m*>21
+   H6 ZE 0.0005    0.0005    0.0005    0.0115    0.0125    0.0060    0.0060      m*>21
+   companion Simpson-concentration p at m=1: 0.0005 (m=21: 0.6322)
+   smoothing sensitivity (alpha=1.0 doubles the ZE floor share to 0.00252),
+   m=1: KU p=0.0005  KA p=0.0005  RO p=0.0005  ZE p=0.0005 -- no verdict moves.
+   READING: at m=1 (attested party behaviour) NO target volume is
+   generable.  m* says how far the party model must be stretched: a
+   party-volume distribution m*x the attested one before the observed
+   bin appears at the right sign with p>.05.
+   VERDICT H3 (KU): PASS(non-person volume) (p=0.0005 at m=1)
+   VERDICT H4 (KA): PASS(non-person volume) (p=0.0005 at m=1)
+   VERDICT H5 (RO): PASS(non-person volume) (p=0.0005 at m=1)
+   VERDICT H6 (ZE): PASS(non-person volume) (p=0.0005 at m=1)
+
+H7 THE KA QUESTION (tag-KA vs VIR+KA; tablet-sigla transfer test)
+   population: 232 TAB-class docs with >=1 clean standalone syllabogram;
+   VIR-bearing K=23 (base 0.099); standalone-KA docs n=11; overlap k=2
+   hypergeometric P(X>=2) = 0.2988 ; HT-only sensitivity: n=8 k=2 p=0.3354
+   power check: k>=4 of 11 needed for p<=.05 (a ~3.7x enrichment)
+   VERDICT H7: FAIL(no transfer) -- bare-KA sigla show no VIR enrichment; the r513
+   collective sense stays LIGATURE-BOUND (VIR+KA), a separate class from
+   the bare tag
+
+==============================================================================
+SECTION 5 -- SELF-SKEPTIC (confound checklist + BH)
+==============================================================================
+
+5a. MULTIPLE COMPARISONS (BH over the seven primaries):
+    test     raw p        BH-adj p     survives q=.05
+    H1       0.082479     0.11547      no
+    H2       0.29568      0.29883      no
+    H3(KU)   0.00049975   0.00087456   YES
+    H4(KA)   0.00049975   0.00087456   YES
+    H5(RO)   0.00049975   0.00087456   YES
+    H6(ZE)   0.00049975   0.00087456   YES
+    H7       0.29883      0.29883      no
+
+5b. SUPPORT SATURATION (the r566 lesson, audited): 96.2% of bench tag
+    tokens share the modal r537-style feature vector -- the generic axes
+    are saturated, which is WHY r537 stalled at 0.60.  Every registered
+    primary uses an axis that VARIES: type-level counts (H1), sign
+    identity vs external name stock (H2-H6), cross-document co-occurrence
+    OFF the bench (H7).  None uses the saturated token feature vector.
+    Two saturated/invalid axes were dropped PRE-registration with the
+    evidence disclosed: off-bench sole-payload rate ~0.80 (the 'tag-idiom
+    consistency' test would measure the register, not the sign) and the
+    hand axis (5f).
+
+5c. CATALOGUE-ORDER ARTIFACTS: the bench numbering is content-sorted (1c);
+    NO registered statistic uses ID order, adjacency, contiguity, or the
+    block map.  H1 uses type COUNTS only; the r464 contiguity finding is
+    cited as background, never as evidence.
+
+5d. DAMAGE (r547 protocol, marker U+1076B): lacuna-only bench records = 7
+    (excluded from every count); damage-marked nodules among the targets:
+    KU 0/151, KA 0/149, RO 0/88, ZE 0/40 -- the sign itself is legible on every counted nodule (single-sign
+    faces; a damage mark beside a legible sign cannot hide a second
+    payload on these supports).  All volumes are AS-PRESERVED floors;
+    the class contrasts compare types WITHIN one deposit, so differential
+    preservation across types has no known mechanism (single findspot,
+    single context).  Off-bench dossier rows carry damage flags per row
+    (1d); none of the H7 counting cells depends on a damaged token.
+
+5e. R464 / ENCODING / GATES: star-as-numeral 0; subscript-as-numeral 0;
+    ZA gate active (ZA1b's RO is TAB-class); fallback gate verified on
+    HTWc<3018>, MARGWa1-26, HTWa1845+1733; one codepoint per target (A1);
+    the ligature stream is token-separated (VIR+KA never counted as KA).
+
+5f. AXIS-VALIDITY FINDING (hands): the hand axis CANNOT adjudicate person-
+    vs-category -- *301 (225 nodules) is written near-entirely by ONE hand
+    while KU spreads over 12; if hands were parties, *301 would be the
+    biggest 'person' on the bench.  Hands are chancery writers; volume-
+    per-writer is an administrative variable.  This also retro-explains
+    the r537 stall: every axis its feature space could see was either
+    register-saturated (5b) or party-uninformative (this).
+
+5g. SELECTION CIRCULARITY (disclosed): the four targets were selected as
+    the LARGEST opaque tag mass -- so 'the targets are big' is selection,
+    not discovery.  Guards: H1 is computed over the FULL shape-defined
+    type population (not the four); H3-H6 are MODEL-FIT statements (can
+    the person model generate this configuration at this sign?), where
+    the sign identity enters through the name-stock share, not through
+    the selection; the Simpson companion covers the whole stock.  The
+    residual caveat stands: exceedance p-values quantify model failure,
+    not sampling surprise about which types are big.
+
+5h. CLUSTERING / PSEUDO-REPLICATION: units are TYPES (H1, H2), DOCUMENTS
+    (H7), and the generative null carries party-level clustering (H3-H6;
+    volumes come in party-sized lumps, the r540-V2 lesson).  The ZE
+    exceedance uses the HT bench volume (40), NOT the +6 KH nodules --
+    cross-site tokens never inflate a bench statistic.
+
+5i. ATTRACTOR / ANCHOR-LABEL CAVEAT (r544, r537 Sec.8): the person-anchor
+    class rests on the r460/r464 reading of the multi-sign head blocks;
+    if that reading fell, H1 would still show 'single-sign types run
+    larger dossiers than multi-sign types' -- a shape-class separation --
+    but the 'person' pole would lose its label.  The banked verdict is
+    therefore worded against the r556 WHO-instrument frame, with the
+    non-person stratum defined by the statistics, not by any reading of
+    the anchors' tags.
+
+5j. MODEL DEPENDENCE OF THE KILL (H3-H6): the party-volume distribution
+    is calibrated on 7 attested person-dossiers (max 8).  The m* curve
+    quantifies the dependence; the honest claim is 'no attested party-
+    size process generates these volumes; a person reading must posit
+    parties m*x beyond any attested dossier AND (for RO/ZE) a name-
+    stock the site does not show'.  The office/institution variant of a
+    single mega-party is NOT excluded by size alone -- it is folded into
+    the banked label ('category/office stratum'), not claimed against.
+
+==============================================================================
+SECTION 6 -- FINAL ADJUDICATED VERDICT (registered rule applied)
+==============================================================================
+
+Anchors: A1=CONFIRMED ; A2=CONFIRMED ; A3=CONFIRMED ; A4=CONFIRMED(scope)
+Per-test: H1=FAIL(p=0.0825) ; H2=NO-SUPPORT ; H3(KU)=PASS ; H4(KA)=PASS ; H5(RO)=PASS ;
+H6(ZE)=PASS ; H7=FAIL(no transfer)
+
+------------------------------------------------------------------------------
+KU -- VALIDATED CLASS
+    banked label: WHO-INSTRUMENT CATEGORY-TAG (non-person stratum of
+    the sealing WHO system): sole-payload identity-slot tag on the Wa
+    instrument (A2, deterministic); per-PERSON sub-classes (dossier or
+    initial-abbreviation) REJECTED (H3 p=0.0004998 at m=1, m*=21; H2 NO-SUPPORT).
+    external denotation: UNDETERMINED (r516 stands untouched).
+    cross-instrument: sole tag also on Wd (HTWd1617) and Wc (TYWc5);
+    richest syllabogram life (134 in-word + 14 ligature tokens;
+    split-profile: that stream stays a separate, undetermined-slot
+    object).
+------------------------------------------------------------------------------
+KA -- VALIDATED CLASS
+    banked label: WHO-INSTRUMENT CATEGORY-TAG (non-person stratum of
+    the sealing WHO system): sole-payload identity-slot tag on the Wa
+    instrument (A2, deterministic); per-PERSON sub-classes (dossier or
+    initial-abbreviation) REJECTED (H4 p=0.0004998 at m=1, m*=21; H2 NO-SUPPORT).
+    external denotation: UNDETERMINED (r516 stands untouched).
+    H7: no VIR transfer -- tag-KA and the r513 VIR+KA gang-total adjunct
+    are SEPARATE classes (the collective sense is ligature-bound).  The
+    Wc roundel row (KA + CYP+D) and the Margiana export (MARGWa1-26,
+    r562) are dossier-flagged watchpoints, not class evidence.
+------------------------------------------------------------------------------
+RO -- VALIDATED CLASS
+    banked label: WHO-INSTRUMENT CATEGORY-TAG (non-person stratum of
+    the sealing WHO system): sole-payload identity-slot tag on the Wa
+    instrument (A2, deterministic); per-PERSON sub-classes (dossier or
+    initial-abbreviation) REJECTED (H5 p=0.0004998 at m=1, m*>21; H2 NO-SUPPORT).
+    external denotation: UNDETERMINED (r516 stands untouched).
+    A3: only 2/349 RO-initial name types -- the person-initial
+    abbreviation reading has essentially no local stock; RO's big
+    in-word mass is the OPERATOR words KU-RO/KI-RO (separate stream).
+    Cross-instrument: sole tag also on Wb (HTWb2001/2002) and Wa-ZA.
+------------------------------------------------------------------------------
+ZE -- VALIDATED CLASS
+    banked label: WHO-INSTRUMENT CATEGORY-TAG (non-person stratum of
+    the sealing WHO system): sole-payload identity-slot tag on the Wa
+    instrument (A2, deterministic); per-PERSON sub-classes (dossier or
+    initial-abbreviation) REJECTED (H6 p=0.0004998 at m=1, m*>21; H2 NO-SUPPORT).
+    external denotation: UNDETERMINED (r516 stands untouched).
+    A3: ZE is a PURE TAG SIGN -- zero in-word/ligature tokens
+    corpus-wide and zero ZE-initial name types; the abbreviation
+    reading is dead by census.  Cross-site: 6 further sole ZE tags on
+    the Khania Wa bench -- the same instrument slot at an independent
+    administration (sign-level, not bench-local, function).
+------------------------------------------------------------------------------
+
+COVERAGE IMPACT (r490/r537/r553 accounting):
+  The four types were 4 of r537's 65 occ>=3 SUGGESTIVE opaque candidates.
+  Banked here: the W-REGISTER TAG-SLOT tokens of all four --
+    HT-Wa bench: 428 tokens (151+149+88+40) = 50.2% of the bench's 852
+    off-bench W-class rows: 14 more (12 sole tags incl. Margiana; 2
+    roundel rows with co-payloads -- PHWc39, HTWc<3018> -- the Wc
+    grammar admits them)  ->  442 W-register tokens total
+  moving OPAQUE -> FUNCTION-assigned ('WHO-instrument category-tag,
+  r567-validated').  Against the R490 token scorecard (OPAQUE = 1409
+  lexical tokens) that is 31.4% of the entire opaque token mass -- the
+  single largest one-round coverage movement available on the target
+  list (cf. r553: the reachable residue is dominated by exactly these
+  tags).  The 38 TAB-class sigla rows + 1 Zb vessel row stay OPAQUE
+  (split-profile: the tablet homographs were never the attachment target).
+  Type-level: under the r537 wholesale convention the 4 types (481 occ)
+  move OPAQUE -> FUNCTION with a split-profile annotation; the class-
+  level result extends the same mechanism to the rest of the repeated
+  single-sign stock (SI/TE/I/TA/A/O, 160 further bench tokens), quoted
+  as a RIDER (not banked per-type in this round).
+
+FORWARD PREDICTIONS (for the r563 ledger; falsifiable):
+P1 any future HT-type Wa nodule bearing KU/KA/RO/ZE will be a sole,
+   numeral-free, commodity-free payload.  BREAKER: a quantified or
+   multi-payload attestation (voids A2 for that tag).
+P2 THE BLOCKED DECISIVE TEST: when a seal-impression concordance (CMS)
+   is linked to the bench, single-sign tags will show MANY distinct seal
+   types per tag (>= 5x the 1-2 of the person-head blocks DA-KA/I-RA2/
+   SI-KA).  BREAKER: 1-2 seals per big tag -- would resurrect the person
+   reading and overturn this round's sub-class verdict.
+P3 ZE stays a pure tag sign: no in-word or ligature ZE will surface at
+   any site.  BREAKER: any hyphenated/ligature ZE (voids A3-ZE).
+P4 new multi-sign Wa payloads will keep running SMALL dossiers (<=~10
+   nodules); new single-sign bench-scale types will exceed them.
+   BREAKER: a multi-sign payload block of 40+ (blurs H1's classes).
+P5 bare-KA sigla will keep failing VIR enrichment on new tablets; the
+   collective sense stays inside VIR+KA.  BREAKER: bare KA heading a
+   VIR muster line (re-opens H7 unification).
+
+r561 target-list status: TARGET #4 (the WHO-tag cluster) -- all four VALIDATED as WHO-instrument category-tags; the r537 suggestive attachment is RESOLVED (slot confirmed, person sub-class killed).
+
+==============================================================================
+END OF R567 RESULTS
+==============================================================================
