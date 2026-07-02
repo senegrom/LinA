@@ -1,0 +1,613 @@
+==============================================================================
+R569 -- TARGET ASSAULT #6: U-*49 (THE MIXED SYLLABIC+*NNN LEXEME)
+       r561 final-target-list #8, the one cross-site target; the *49
+       sign family and the U- onset question; all five stages
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed=569; permutations/simulations B=4000; stdlib only.
+
+FIREWALL: FUNCTION-class claims only (established class vocabulary or a
+precisely defined sub-class).  NO phonetic readings, NO meaning-glosses,
+NO affiliation claims.
+
+------------------------------------------------------------------------------
+SECTION 0 -- GUARDS + TARGET DELIMITATION, VERIFIED LIVE
+------------------------------------------------------------------------------
+R464 numeral guard:
+  tokens containing '*' ever classified INT/FRAC        : 0 (must be 0)
+  subscripted sign-names (PA3/RA2-type) classified INT  : 0 (must be 0)
+  '6' -> INT | '*49' -> LEX | 'U-*49' -> LEX | '¹⁄₂' -> FRAC
+Stream integer cross-check: corpus-wide disagreements 5 ; on the host
+  documents (HT126a, ZA10b, HT120, PE2): 0 -> every host quantity
+  agrees stream-to-stream.
+ZA ID-series gate: 44 ZA tablet-series records support-mistagged 'Stone
+  vessel' are classed TAB by ID series (r543 gate active).  ZA10b is one
+  of them.  Host classes: HT120=TAB  HT126a=TAB  PE2=TAB  ZA10b=TAB
+
+ENCODING CENSUS (r551 lesson -- BOTH streams; r565 multi-id-per-codepoint
+check).
+
+Unicode codepoints whose name carries '049': U+1062A LINEAR A SIGN AB049
+Unicode codepoints whose name carries 'AB010' (U): U+10609 LINEAR A SIGN AB010
+
+*49 census (the sign family):
+  transliteration stream (unit *49, any variant letter): 4 tokens: HT120[DA-U-*49], HT126a[U-*49], PE2[TO-*49-RE], ZA10b[U-*49]
+  glyph stream (codepoint AB049): 4 tokens ; stream agreement: EXACT
+  variant-letter forms (*49B etc.): none ; '+'-ligature forms: 0
+  standalone *49: 0 tokens ; word-initial *49: 0 tokens (all 4 tokens
+  carry *49 in unit position 2 or 3 -- the H2 statistic below)
+U delimitation (split-profile, r567 discipline -- FOUR U-streams):
+  (i)   exact-type U-*49 (THE TARGET)     : 2 tokens: HT126a, ZA10b
+  (ii)  other *49 compounds (context)     : DA-U-*49 x1 (HT120),
+        TO-*49-RE x1 (PE2) -- separate lexemes, no claim transfer
+  (iii) U-initial hyphenated population   : baseline only (census in
+        Sec.1; the r523 onset frame)
+  (iv)  standalone U tokens               : 4, at HT47a, HT56a, HT126a, ARKH4b
+        -- 4/4 carry a TRAILING damage mark: every standalone U is a
+        truncated word-start (r547), NOT a secure one-sign word; excluded.
+  (v)   '+'-ligature life of sign U       : OLE+KI+U x1, OLE+U x22
+        -- the r546 commodity-subtype palette (OLE+U oil sub-type), a
+        SEPARATE composition system; delimited, not the target.
+r565 multi-id-per-codepoint check:
+  U+1062A (AB049) <- single-sign translit ids in corpus: (never standalone)
+  all token types whose glyphs CONTAIN AB049: ['DA-U-*49', 'TO-*49-RE', 'U-*49']
+  U+10609 (AB010/U) <- single-sign translit ids in corpus: ['U']
+  -> AB049 has ONE codepoint, ONE translit id (*49), no variants, no
+     ligatures, and exactly 3 host types; AB010 maps only to 'U':
+     bijection at sign level CONFIRMED for both units.
+
+BANKED-STATUS CLARIFICATION (what this round must NOT re-prove):
+  U-*49: r561 target #8 'counted entry head (slot known); value unread;
+         below the occ>=3 floor' -- HEAD+NUM on both hosts.
+  *49  : NO banked state (direct search of r501 and r537: zero matches).
+  r534 : U-*49 = 1 of the 7 ZA-and-HT shared lexical types (banked; the
+         only cross-site target in the assault series).
+  r500 : 'mixed register' row for U-*49 SUPERSEDED by the r543 ZA gate
+         (ZA10b parses ADMIN-TAB; both hosts are admin tablets).
+  r523 : A- = frequent onset, not a morpheme; U = onset #7 (26 name-pool
+         types, 3.4%) -- U- is NOT assumed a morpheme anywhere below.
+  THE ROUND'S JOB: the paradigm decimal -- is *49 a category-head-like
+  sign (the *309/*815/*327 mode) or an in-word signary member?  Is U-X
+  a productive series or onset coincidence?  Is DA-U-*49 a stem-mate?
+  Plus the slot/economy decimals achievable at occ=2.
+
+==============================================================================
+SECTION 1 -- DOSSIER: every occurrence, both streams; the host documents
+==============================================================================
+
+U-*49 -- the exact-type stream (THE TARGET; damage code: W=leading in-word
+  doc     cls  site           support       scribe        ln  pos  q      dam      prev>next  glyphs
+  --------------------------------------------------------------------------------------------------------
+  HT126a  TAB  Haghia Triada  Tablet        (none)        L06 I    1      W        BOL>INT  [dam] AB010 AB049
+          line: U-*49 1
+  ZA10b   TAB  Zakros         Stone vessel  ZA Scribe 4   L03 I    6      -        BOL>INT  AB010 AB049
+          line: U-*49 6
+
+  (damage codes: W leading damage INSIDE the word glyphs; v trailing;
+   t/l damage on the quantity run; n NUMnl damage-adjacent)
+
+*49-family compounds (CONTEXT ONLY -- separate lexemes):
+  doc     cls  site           support       scribe        ln  pos  q      dam      prev>next  glyphs
+  --------------------------------------------------------------------------------------------------------
+  HT120   TAB  Haghia Triada  Tablet        HT Scribe 6   L04 I    --     -        BOL>LEX  AB001 AB010 AB049
+          line: DA-U-*49 𐄁 I-GRA+PA 20
+  PE2     TAB  Petras         Tablet        (none)        L08 I    1      -        BOL>INT  AB005 AB049 AB027
+          line: TO-*49-RE 1
+
+NEW DAMAGE FACT (r547 discipline): the HT126a token's glyph string is
+[dam]+AB010+AB049 -- a LEADING damage mark INSIDE the word: a longer
+[X-]U-*49 form (the DA-U-*49 shape) CANNOT be excluded there.  The
+exact-type census 'occ=2' is therefore AS-PRESERVED; the ZA10b token is
+glyph-clean.  Both quantity runs (1; 6) are themselves clean.
+
+U-INITIAL POPULATION (stream iii, the r523 onset baseline; clean
+hyphenated words, first unit U):
+  types 30 / tokens 39 ; with a *NNN unit anywhere: 4 types (U-*325-ZA, U-*34-SI, U-*49, U-NU-*21F);
+  with *NNN in SECOND position (the U-*49 shape): 3 types: U-*325-ZA x3, U-*34-SI x3, U-*49 x2
+  top U-initial types: U-NA-KA-NA-SI x4, U-*325-ZA x3, U-*34-SI x3, U-MI-NA-SI x2, U-*49 x2, U-TI x1
+  ONSET-ALTERNATION notes (r523 strict-stem check, U- rows):
+    U-*49      : bare stem *49 UNATTESTED (never standalone) -> zero
+                 alternation evidence; the onset null stands by default.
+    U-*325-ZA  : stem *325-ZA ; other-onset mates: A-*325-ZA
+    U-*34-SI   : stem *34-SI ; other-onset mates: none
+  -> the one real onset-pair in the U-*NNN set (U-*325-ZA ~ A-*325-ZA)
+     belongs to *325's dossier, not *49's; it licenses NOTHING for U-*49.
+
+HOST DOCUMENT CLOSE READS
+------------------------------------------------------------------------------
+
+ZA10b  site=Zakros support=Stone vessel scribe=ZA Scribe 4 cls=TAB lines=13 damage-marked tokens=1
+  text: WA-*362 2 / DU-RE-ZA-SE *131B 5 / U-*49 6 / MA-ZA 5 / MA-KI-DE-TE 5 / SA-MA 5 / A-DE 4 / A-MI-TA 3 / RA₂-RO-RE 2 / PA-JA-RE 1 / KA-KU-NE-TE ¹⁄₂ / TA 2 / DU 1
+  TOTAL line: NONE (no KU-RO/KI-RO/PO-TO-KU-RO on this face; r527
+    closure status: UNCLOSED list)
+  quantified entry heads in written order (n=13; fraction-quantified
+  rows count as quantified):
+    #01 L01 WA-*362        q=2     -    frac=-  class=CPD-STAR
+        L02 DU-RE-ZA-SE    UNQUANTIFIED head (excluded from rank universe)
+    #02 L02 *131B          q=5     -    frac=-  class=STAR1
+    #03 L03 U-*49          q=6     -    frac=-  class=TARGET-U*49
+    #04 L04 MA-ZA          q=5     -    frac=-  class=PN-proxy
+    #05 L05 MA-KI-DE-TE    q=5     -    frac=-  class=PN-proxy
+    #06 L06 SA-MA          q=5     -    frac=-  class=PN-proxy
+    #07 L07 A-DE           q=4     -    frac=-  class=PN-proxy
+    #08 L08 A-MI-TA        q=3     -    frac=-  class=PN-proxy
+    #09 L09 RA₂-RO-RE      q=2     -    frac=-  class=OTHER-LEX
+    #10 L10 PA-JA-RE       q=1     -    frac=-  class=PN-proxy
+    #11 L11 KA-KU-NE-TE    q=(frac) -    frac=Y  class=PN-proxy
+    #12 L12 TA             q=2     -    frac=-  class=SYL1
+    #13 L13 DU             q=1     t    frac=-  class=SYL1
+
+HT126a  site=Haghia Triada support=Tablet scribe=(none) cls=TAB lines=10 damage-marked tokens=10
+  text: DA-NA-SI 𐄁 *318 𐄁 / A-NA 𐄁 1 / U / ¹⁄₂ / SI-DI-JA 1 / U-*49 1 / PI / 62 / 2 / 𐝫
+  HEADER line (excluded from entry universe): DA-NA-SI  *318
+  TOTAL line: NONE (no KU-RO/KI-RO/PO-TO-KU-RO on this face; r527
+    closure status: UNCLOSED list)
+  quantified entry heads in written order (n=4; fraction-quantified
+  rows count as quantified):
+    #01 L02 A-NA           q=1     l    frac=-  class=PN-proxy
+        L03 U              UNQUANTIFIED head (excluded from rank universe)
+    #02 L05 SI-DI-JA       q=1     t    frac=-  class=PN-proxy
+    #03 L06 U-*49          q=1     -    frac=-  class=TARGET-U*49
+    #04 L07 PI             q=62    nld  frac=-  class=SYL1
+
+HT120  site=Haghia Triada support=Tablet scribe=HT Scribe 6 cls=TAB lines=7 damage-marked tokens=0
+  text: DA-QE-RA 𐄁 / DA-ME GRA+K+L 74 / GRA+PA 62 𐝆𐝀 / DA-U-*49 𐄁 I-GRA+PA 20 / KI-RE-TA-NA GRA+B 60 / GRA+PA 48 / PA-I-TO 3 ¹⁄₅
+  TOTAL line: NONE (no KU-RO/KI-RO/PO-TO-KU-RO on this face; r527
+    closure status: UNCLOSED list)
+  quantified entry heads in written order (n=6; fraction-quantified
+  rows count as quantified):
+        L01 DA-QE-RA       UNQUANTIFIED head (excluded from rank universe)
+        L02 DA-ME          UNQUANTIFIED head (excluded from rank universe)
+    #01 L02 GRA+K+L        q=74    -    frac=-  class=READ-logogram
+    #02 L03 GRA+PA         q=62    -    frac=Y  class=READ-logogram
+        L04 DA-U-*49       UNQUANTIFIED head (excluded from rank universe)
+    #03 L04 I-GRA+PA       q=20    -    frac=-  class=OTHER-LEX
+        L05 KI-RE-TA-NA    UNQUANTIFIED head (excluded from rank universe)
+    #04 L05 GRA+B          q=60    -    frac=-  class=READ-logogram
+    #05 L06 GRA+PA         q=48    -    frac=-  class=READ-logogram
+    #06 L07 PA-I-TO        q=3     -    frac=Y  class=TOPONYM-anchor(r466)
+
+PE2  site=Petras support=Tablet scribe=(none) cls=TAB lines=9 damage-marked tokens=3
+  text: 𐝫 / 3 ¹⁄₃ / RU-PI-*305-MI 1 ¹⁄₈ / A-*325-ZA ¹⁄₄ / A-RI-PA ¹⁄₄ / QA-QA-DA ¹⁄₂ / TO-ME ¹⁄₃ / TO-*49-RE 1 / 𐝫
+  TOTAL line: NONE (no KU-RO/KI-RO/PO-TO-KU-RO on this face; r527
+    closure status: UNCLOSED list)
+  quantified entry heads in written order (n=6; fraction-quantified
+  rows count as quantified):
+    #01 L03 RU-PI-*305-MI  q=1     -    frac=Y  class=CPD-STAR
+    #02 L04 A-*325-ZA      q=(frac) -    frac=Y  class=CPD-STAR
+    #03 L05 A-RI-PA        q=(frac) -    frac=Y  class=PN-proxy
+    #04 L06 QA-QA-DA       q=(frac) -    frac=Y  class=PN-proxy
+    #05 L07 TO-ME          q=(frac) -    frac=Y  class=PN-proxy
+    #06 L08 TO-*49-RE      q=1     -    frac=-  class=*49-family
+
+CLOSURE + FRAME NOTES:
+  ZA10b: 13 quantified heads, NO total line; verso-face ZA10a is a
+    separate 8-entry list (TA-NA-TE 2 ... DU-RE-ZA-SE 2) sharing the
+    word DU-RE-ZA-SE with ZA10b (the r391 object).  ZA10b's column:
+    small integers 6..1 with ONE fraction tail entry (KA-KU-NE-TE 1/2);
+    co-heads are overwhelmingly PN-shaped (r544 attractor LIVE); the
+    *131B line carries the only commodity sign.  Genre (r561): LEDGER.
+  HT126a: HEADER line DA-NA-SI <dot> *318; then small-quantity entries;
+    heavy damage (every line but the U-*49 line carries damage marks);
+    a bare U head with TRAILING damage (a truncated word-start -- could
+    itself be U-[*49...]; r547 forbids assuming either way) is followed
+    by a FRACTION-opening line (1/2) that the registered NUMnl rule
+    (INT-only) does NOT assign; two tail lines are decapitated numerals
+    (62; 2).  Genre (r561): LEDGER.  As-preserved rank universe n=4.
+  HT120: a GRA ledger: [recipient-slot word] + GRA-form + integer per
+    line (DA-ME GRA+K+L 74 / [GRA+PA 62 fracs] / DA-U-*49 <dot>
+    I-GRA+PA 20 / KI-RE-TA-NA GRA+B 60 / GRA+PA 48 / PA-I-TO 3 1/5).
+    DA-U-*49 occupies the SAME first-slot column as PN-shaped words and
+    the READ toponym PA-I-TO -- a WHO/recipient-side slot (descriptive;
+    r544 caution applies).  Header DA-QE-RA; no total.
+  PE2: the r549 fine-metrology docket (binary-spine fractions); TOP and
+    BOTTOM lacunae; TO-*49-RE 1 is the LAST preserved entry; co-heads
+    PN-shaped per r549's close read.  No total.
+
+==============================================================================
+SECTION 2 -- STRUCTURE: the *49 family; the U- element; the economy frame
+==============================================================================
+
+2a. THE *49 FAMILY GRID (all 4 tokens / 3 types):
+      type        tokens  docs           *49 unit-position   slot
+      U-*49       2       HT126a, ZA10b  2/2 (final)         HEAD+NUM x2
+      DA-U-*49    1       HT120          3/3 (final)         HEAD-BARE (recipient slot)
+      TO-*49-RE   1       PE2            2/3 (medial)        HEAD+NUM (fraction docket)
+    *49 is NEVER word-initial and NEVER standalone (0/4) -- the exact
+    OPPOSITE of the banked FUNCTION_STAR composition mode (*309/*815/
+    *327: base-INITIAL paradigms with syllabic tails, r564/r568).  H2
+    tests this against the *NNN occurrence base rate.
+
+2b. THE U- ELEMENT (r523 discipline -- onset until proven morpheme):
+    U-initial clean hyphenated population: 30 types / 39 tokens; only
+    3 types have *NNN in second position (U-*325-ZA x3, U-*34-SI x3,
+    U-*49 x2) -- no U-*NNN 'series' beyond what the U onset rate yields
+    (tested nowhere as a morpheme claim; the bare-stem alternation for
+    U-*49 is ZERO: *49 unattested bare).  The cult U-NA-KA-NA-SI family
+    and the toponym U-MI-NA-SI dominate the U-onset list -- lexeme-fixed
+    onsets, the r523 A-X pattern.
+
+2c. THE CONTAINMENT RELATION: U-*49 is the exact FINAL unit-bigram of
+    DA-U-*49 (HT120) -- the only longer type containing it.  Two rival
+    readings, registered as H3: (i) stem-sharing (DA- augmentation of a
+    fixed lexeme -- a paradigm decimal); (ii) bigram coincidence (DA- is
+    onset #5 at 3.8%, r523).  H3 measures the base rate.
+
+2d. POSITION-IN-COLUMN: U-*49 is entry #3 of 13 (ZA10b) and #3 of 4
+    as-preserved (HT126a) -- prima facie MID-COLUMN, unlike *327's
+    lead-entry signature (r568 H3).  H4 tests the poles exactly.
+
+2e. POST-HOC observations (r564-2d convention -- NOTICED during dossier
+    assembly, NOT registered, NOT tested):
+    - ZA10b: U-*49's q=6 is the column MAXIMUM (13 quantified entries;
+      P(max at a fixed entry)=1/13=0.077 under exchangeability -- would
+      not clear .05 even if registered).
+    - ZA10b's column runs nearly monotone-descending after entry #3
+      (6,5,5,5,4,3,2,1,...) -- consistent with r525's corpus verdict of
+      no strict entry-sort; left as an observation.
+
+2f. ECONOMY DESCRIPTIVES (companions, registered as NOT BH-counted; the
+    r504/r512 fraction protocol and r539/r564 magnitude pools; hosts
+    excluded from every pool):
+    C1 FRACTION ATTACHMENT: p_measure = 141/340 = 0.415 ; head-count floor
+       = 5/60 = 0.083.  U-*49: k=0 fractions on n=2 clean runs {1, 6} ->
+       p_min = (1-p_m)^2 = 0.343 -- the divisible-measure rejection CANNOT
+       reach .05 at n=2: STRUCTURALLY UNDERPOWERED, declared, not
+       BH-counted.  (TO-*49-RE's '1' on the all-fraction PE2 docket and
+       DA-U-*49's bare slot are other lexemes -- not pooled.)
+    C2 MAGNITUDE (percentile of each target value in each class pool):
+       U-*49 vs VIR        (n=26  median=24  ): 1->4%  6->19%
+       U-*49 vs LIVESTOCK  (n=21  median=2   ): 1->48%  6->86%
+       U-*49 vs STAPLES    (n=199 median=5   ): 1->15%  6->57%
+       U-*49 vs STAR-UNITS (n=89  median=5   ): 1->25%  6->56%
+       U-*49 vs PN-headed  (n=254 median=3   ): 1->37%  6->72%
+       READING (descriptive): 1 and 6 are small-integer values common to
+       EVERY class pool -- magnitude is band-uninformative at these sizes
+       (the r568 DE lesson).  No magnitude test is registered.
+    C3 ROUNDNESS: {1, 6}: 0/2 divisible by 10; both are band-1 values
+       and the band-1 round-rate is 0.00 (n=576) -> P(0 of 2 round) = 1.0:
+       UNINFORMATIVE by construction; no roundness test is registered.
+    C4 HOST-REGIME SPLIT: ZA10b = small-integer roster with one fraction
+       tail (people-roster-like); HT126a = mixed integer+fraction
+       fragment.  U-*49 carries integers in both -- consistent with a
+       discrete counted item, N=2, descriptive only.
+    C5 CROSS-SITE RECURRENCE (r534 banked, restated): U-*49 is the only
+       assault-series target attested at TWO SITES (HT + ZA).
+
+==============================================================================
+SECTION 3 -- PRE-REGISTRATION (4 anchors + 4 BH-counted primaries)
+==============================================================================
+
+DISCLOSURE (order of operations, r564/r566 convention): the Stage-1/2
+dossier necessarily displayed the raw documents, unit positions, ranks
+and containment facts the tests below use.  Registered BEFORE any null
+distribution, simulation, or reference/base rate was computed: every
+statistic, null model, threshold, power plan and the adjudication rule.
+The two Sec.2e items were NOTICED post-hoc and are NOT registered.
+Small N is never tortured: H1 carries the r568 power gate (power < 0.5
+-> UNDERPOWERED, never FAIL/PASS); H2 carries a base-rate power gate.
+
+DETERMINISTIC ANCHORS (checklist evidence, not BH-counted):
+A1 ENCODING: *49 <-> AB049 (U+1062A) bijection, ONE codepoint, no
+   variant letters, no '+'-ligatures, never standalone; U <-> AB010;
+   exactly 3 corpus types contain AB049.  CONFIRM/FAIL from Sec.0.
+A2 SLOT (the r561 banked fact, re-verified live): both exact-type
+   tokens are LINE-INITIAL COUNTED ENTRY HEADS (strict same-line
+   integer run) on >=3-line TAB list documents.  The HT126a token
+   carries a LEADING in-word damage mark: its TYPE IDENTITY (exactly
+   U-*49, not [X-]U-*49) is as-preserved -- permanent qualifier,
+   CONFIRM/FAIL per occurrence on the slot facts.
+A3 SPLIT-PROFILE DELIMITATION (r567 discipline): five delimited
+   streams -- (i) exact-type U-*49 n=2 (TARGET); (ii) other *49
+   compounds n=2 (context, separate lexemes); (iii) U-initial
+   population (baseline only); (iv) standalone-U tokens n=4 (ALL
+   trail-damaged truncations, excluded); (v) OLE+U ligature life
+   (r546 palette, excluded).  No test mixes streams; (ii)-(v) receive
+   NO class claim.  CONFIRM = pairwise disjoint.
+A4 HOST FRAME + SCOPE: ZA10b PN-roster ledger (ZA gate: TAB), no
+   total; HT126a damaged ledger fragment, no total; HT120 GRA
+   recipient-ledger; PE2 fraction docket.  All four UNCLOSED (no
+   KU-RO family word).  Scope of every verdict: TAB support, sites
+   HT+ZA(+PE for family context).  CONFIRM(scope).
+
+BH-COUNTED PRIMARIES (alpha .05; BH over the four):
+
+H1 SLOT-GRAMMAR (r564 LLR instrument, exact-type n=2).  CLAIM under
+   test: U-*49's standalone profile matches WHAT/category-head rates
+   and rejects WHO/PN rates.  Statistic: 4-cell profile (line-initial
+   x numeral-follows, strict run) LLR under WHAT vs WHO rates
+   (Laplace .5; pools TAB, hosts excluded; WHAT = R440/R451 heads;
+   WHO = PN-proxy).  Null: multinomial simulation from WHO cells
+   (B=4000, n=2); p_rejWHO = P(LLR_sim >= obs | WHO); symmetric
+   p_rejWHAT.  PASS = p_rejWHO <= .05 AND p_rejWHAT > .05.  POWER
+   GATE: power = P(reject WHO at .05 | drawn from WHAT rates); power
+   < 0.5 -> UNDERPOWERED.  PRE-DECLARED CONFOUND (r544): U-*49 is
+   word-shaped (2 units) and its ZA10b co-heads are PN-dominated --
+   the PN-attractor pulls word-shaped heads WHO-ward; the r568
+   precedent says n=2 cannot separate (expected honest outcome).
+   SENSITIVITY (declared, not BH-counted): family-pooled n=4 cells
+   (adds DA-U-*49 I&~N, TO-*49-RE I&N) -- pooling across lexemes is
+   assumption-laden; reported for direction only.
+
+H2 PARADIGM -- *49 IS AN IN-WORD SIGNARY MEMBER (sign-level).  CLAIM:
+   *49 patterns with the in-word syllabary (never standalone, never
+   word-initial), NOT with the standalone-capable count-unit stars
+   (*301/*309/*815/*327 mode).  Statistic: k = 0 standalone-or-word-
+   initial occurrences of folded *49 out of n = 4 corpus tokens.
+   Null: occurrence-level base rate p0 = share of standalone-or-word-
+   initial positions among ALL folded *NNN unit occurrences in clean
+   hyphen-word tokens (no '+'; ligature composition is the r546
+   system, out of scope) on TAB documents, *49 excluded, hosts
+   excluded.  p = (1-p0)^4.  PASS <= .05.  POWER GATE: powered iff
+   p0 >= 0.527 (else (1-p0)^4 > .05 is unreachable -> UNDERPOWERED).
+   CIRCULARITY DISCLOSURE: 2 of the 4 tokens are the target type
+   itself, whose U-initial shape r561 selection conditioned on;
+   SENSITIVITY (declared): non-target tokens only (n=2, DA-U-*49 +
+   TO-*49-RE), p = (1-p0)^2.  COMPANION (descriptive): the sign-level
+   cohort -- for every folded *NNN sign with >=4 clean-word tokens,
+   its initial/standalone share; where *49's 0.00 sits.
+
+H3 PARADIGM -- STEM-SHARING CONTAINMENT (exact base-rate test).
+   CLAIM: {U-*49, DA-U-*49} is a stem-shared pair (the 2-unit lexeme
+   recurring as the FINAL bigram of a distinct longer type) beyond
+   what bigram coincidence yields.  Statistic: the indicator (=1 for
+   U-*49).  Null: base rate q0 = share of ALL clean 2-unit hyphenated
+   LEX types (corpus-wide, no '+') that occur as the final unit-
+   bigram of >=1 distinct clean >=3-unit type.  p = q0 (one-draw
+   Bernoulli under 'U-*49 is an ordinary 2-unit type').  PASS <= .05.
+   SENSITIVITIES (declared): (i) frequency-matched pool (2-unit types
+   with total occ <= 2); (ii) any-position contiguous containment.
+   R523 COUNTER-READING (pre-declared): DA- is onset #5 (3.8%); a
+   PASS licenses only 'stem-shared pair' -- NEVER 'DA- is a prefix
+   morpheme'; a FAIL = the containment is onset-frequency coincidence.
+
+H4 POSITION -- LIST-POLE TEST (two-sided exact, r568 H3 adapted).
+   CLAIM under test: U-*49 sits at an extreme pole (lead OR tail) of
+   its host columns.  Statistic: S = rank sum of U-*49 among the
+   quantified non-total entry heads, written order (ZA10b rank of
+   n=13; HT126a rank of n=4 as-preserved).  Null: r525 no-sort
+   baseline -- ranks uniform, independent across documents; exact
+   two-sided p = 2 * min(P(S <= S_obs), P(S >= S_obs)), capped at 1.
+   PASS <= .05 (pole signature); FAIL = floating mid-column member --
+   an informative NEGATIVE that separates U-*49 from *327's lead-
+   entry sub-class (r568).  POWER: the extreme poles reach p = 2/52 =
+   .038 < .05, so the test is decisive at both poles.  SENSITIVITY
+   (declared): HT126a's decapitated '2'-line counted as a lost-head
+   entry (n=5).
+
+ADJUDICATION RULE (registered):
+  A1+A2 must CONFIRM (else stop).
+  IF H2 AND H3 pass after BH -> bank the compositional refinement:
+    'U-*49 is a FIXED MULTI-SIGN LEXEME: its *49 element is an in-word
+    signary member (not a count-unit/category sign), and the lexeme
+    has one onset-augmented stem-mate (DA-U-*49, HT120)' -- i.e. the
+    LEXEME-type counted entry head (name-like word built with an
+    unvalued sign), explicitly NOT the *309/*815/*327 category-head
+    mode.  H1/H4 add slot decimals at whatever power they achieve.
+  IF only H2 -> bank the SIGN-level decimal (*49 = in-word signary
+    member, scoped to 4 tokens); U-*49's type status unchanged.
+  IF only H3 -> bank the PAIR fact (stem-shared with DA-U-*49);
+    sign question stays open.
+  IF H4 passes -> positional sub-class annotation on the r561 slot.
+  IF none -> r561 status stands unchanged; U-*49 formally EXHAUSTED
+    at occ=2 pending new attestations (the r566 honest-exhaustion
+    model); deterministic decimals bank regardless.
+  BREAKERS (armed for the r563 ledger): a standalone or word-initial
+    *49 anywhere (voids H2's class); a bare *49 heading a numeral
+    (re-opens the count-unit reading); a fraction-bearing U-*49
+    quantity; a second AB049 codepoint or variant letter; a third
+    U-*49 attestation (re-opens everything with power).
+
+==============================================================================
+SECTION 4 -- TESTS
+==============================================================================
+
+A1 ENCODING: stream agreement *49 EXACT; codepoints named '049': 1;
+   ligatures 0; variant letters none; standalone *49: none; AB049 host
+   types: ['DA-U-*49', 'TO-*49-RE', 'U-*49']; AB010 single-sign id: ['U']
+   -> CONFIRMED
+A2 SLOT: per-token (line-initial, strict integer run, >=3-line TAB
+   list): HT126a[U-*49]:IQLT LEAD-DAM(type-identity as-preserved); ZA10b[U-*49]:IQLT
+   VERDICT A2: CONFIRMED (HT126a with the permanent leading-damage qualifier)
+A3 SPLIT-PROFILE: streams (i)/(ii)/(iv) pairwise disjoint: CONFIRMED (overlap 0);
+   stream (iii) shares only the U onset (population baseline); stream
+   (v) is '+'-ligature material (never hyphen-word tokens).  CONFIRMED.
+A4 HOST FRAME: stated in Sec.1 -- four UNCLOSED lists (no KU-RO family
+   word on any host face); ZA gate applied to ZA10b.  CONFIRMED(scope).
+
+H1 SLOT-GRAMMAR (exact-type, n=2)
+  WHAT pool: 727 occ  cells I&N=0.570 I&~N=0.132 ~I&N=0.233 ~I&~N=0.065
+  WHO  pool: 629 occ  cells I&N=0.486 I&~N=0.471 ~I&N=0.015 ~I&~N=0.028
+  U-*49 cells: I&N=2 I&~N=0 ~I&N=0 ~I&~N=0 ; LLR_obs = +0.320
+  p_rejWHO = 0.2984  p_rejWHAT = 0.5069  power(alpha=.05, from WHAT) = 0.49
+  VERDICT H1: UNDERPOWERED -- n=2 cannot separate the slots (registered gate); the all-I&N
+  configuration of BOTH classes (the r568 lesson); a NO-EVIDENCE
+  outcome, not a WHO assignment.  The r544 attractor confound was
+  pre-declared and remains live either way.
+  sensitivity (family-pooled n=4, direction only): cells I&N=3 I&~N=1
+  ~I&N=0 ~I&~N=0 ; LLR = -0.791 ; p_rejWHO = 0.3727 ; p_rejWHAT = 0.1480 ;
+  power = 0.78  (pooling across 3 distinct lexemes -- direction only)
+
+H2 *49 IN-WORD SIGNARY MEMBERSHIP (sign-level, n=4)
+  base-rate pool: 351 folded *NNN unit occurrences in clean hyphen-word
+  tokens on TAB docs (hosts + *49 excluded): standalone 182, word-initial
+  79, word-internal 90 -> p0 = P(standalone-or-initial) = 261/351 = 0.744
+  observed: k = 0 standalone-or-initial of n = 4 *49 tokens (2x final,
+  1x final in DA-U-*49, 1x medial in TO-*49-RE)
+  p = (1-p0)^4 = 0.0043 ; power gate p0 >= 0.527: met
+  sensitivity (non-target tokens only, n=2): p = 0.0657
+  VERDICT H2: PASS -- *49 patterns as an IN-WORD SIGNARY MEMBER: zero standalone/initial use in a
+  population where standalone/initial is the MAJORITY star position --
+  the opposite of the *309/*815/*327 category-head mode.
+  companion (sign-level cohort, folded *NNN with >=4 tokens in the pool):
+    cohort size 25 signs; never-standalone/initial: 0 (none)
+    cohort shares (low end): *310=0.11(n=9)  *34=0.14(n=7)  *118=0.17(n=23)  *323=0.50(n=4)  *301=0.62(n=13)  *21=0.69(n=29)  *317=0.75(n=4)  *305=0.78(n=18)
+    cohort shares (high end): *304=0.96(n=27)  *316=1.00(n=4)  *560=1.00(n=4)  *815=1.00(n=4)  *23=1.00(n=5)  *307=1.00(n=5)  *131=1.00(n=9)  *309=1.00(n=12)
+    -> empirical sign-level rate of 'never initial/standalone' at n>=4:
+       0/25 = 0.000  (the honest cohort context for H2's occurrence-
+       level p; *49 with 0/4 would join this minority set)
+
+H3 STEM-SHARING CONTAINMENT (exact base-rate test)
+  universe: 366 clean 2-unit hyphenated types; 604 clean >=3-unit types
+  observed: U-*49's final-bigram parents = ['DA-U-*49'] -> indicator = 1
+  base rate q0 (2-unit type has a distinct final-bigram parent):
+    all 2-unit types      : 97/366 = 0.2650
+    occ<=2 matched (sens.): 83/332 = 0.2500
+    any-position (sens.)  : 172/366 = 0.4699
+  2-unit types WITH final-bigram parents (the company U-*49 keeps):
+    *21F-*118<ZU-*301-SE-DE-*21F-*118, *805-MI<SI-*805-MI, A-JA<RE-A-JA, A-NE<A-KO-A-NE, A-PA₃<NA-A-PA₃, A-RE<*306-TI-KA-A-RE, DA-DA<I-DA-DA, DA-I<A-RE-DA-I,TE-ME-DA-I, DA-KA<A-SA-DA-KA, DA-RA<A-DA-RA,A-RU-DA-RA,JA-SI-DA-RA,KU-KU-DA-RA,MI-DA-RA, DA-RE<JA-MI-DA-RE,NA-DA-RE,SI-DA-RE, DI-KI<RA-O-DI-KI, DI-NA<DI-RA-DI-NA,DI-RE-DI-NA,WI-DI-NA, I-DA<I-NA-I-DA,JA-U-PA-MA-I-DA, I-JA<SE-TO-I-JA,SU-KI-RI-TE-I-JA, I-KA<KA-I-KA, I-KI<PA-I-KI, I-NA<DU-MA-I-NA,O-KA-MI-ZA-SI-I-NA, I-SE<A-SA-SU-MA-I-SE,MA-KA-I-SE,U-TA-I-SE, I-SI<SI-I-SI,U-TA-I-SI, I-TI<KO-SA-I-TI, JA-KU<A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU, JA-PA<I-JA-PA, JA-PI<WA-JA-PI, JA-RE<PA-JA-RE,TE-JA-RE, JA-SI<U-NA-RU-KA-JA-SI, KA-KI<DI-KA-KI, KA-NA<U-NA-KA-NA, KA-RU<A-KA-RU, KI-NU<JA-KI-SI-KI-NU, KI-RA<A-SI-KI-RA,I-KI-RA,SI-KI-RA, KI-RO<A-KI-RO, KI-RU<KE-KI-RU, KU-NI<I-TI-TI-KU-NI, KU-PA<KA-KU-PA, KU-PI<I-KU-PI, KU-RE<QA-KU-RE,QE-KU-RE, KU-RO<PO-TO-KU-RO, KU-TA<I-KU-TA, MA-JU<KU-MA-JU, MA-RE<*28B-NU-MA-RE,WA-TU-MA-RE, MA-RU<KI-MA-RU, MA-SI<RA-MA-SI, MI-NA<*118-MI-NA,A-DU-KU-MI-NA,A-KU-MI-NA,I-PI-NA-MI-NA,NA-*21F-NE-MI-NA,NE-MI-NA, MI-NE<DA-DU-MI-NE, MI-TA<A-MI-TA,SI-MI-TA, NA-SI<DA-NA-SI,E-NA-SI,JA-SA-U-NA-KA-NA-SI,RA-KI-TA-NA-SI,SE-KA-NA-SI,U-MI-NA-SI,U-NA-KA-NA-SI,U-NA-RU-KA-NA-SI, NA-TI<TA-NA-TI,U-NA-RU-KA-NA-TI, NE-MI<DU-NE-MI, NE-TI<DA-KU-SE-NE-TI, NI-MI<WA-DU-NI-MI, NI-TA<A-RI-NI-TA,I-ZU-RI-NI-TA,TI-NI-TA, NU-TE<MI-NU-TE, NU-TI<KA-NU-TI,QA-KI-SE-NU-TI, NU-WI<RI-TA-MA-NU-WI, O-MI<WA-O-MI, PA-JA<DI-PA-JA,KU-PA-JA,TU-ME-PA-JA, PU₂-RE<JA-DI-KI-TE-TE-*307-PU₂-RE,JA-DI-KI-TE-TE-DU-PU₂-RE,PA-TA-DA-DU-PU₂-RE, QA-*118<I-QA-*118, QA-RU<QA-QA-RU, QE-TI<U-QE-TI, RA-ME<A-SA-SA-RA-ME,JA-SA-SA-RA-ME,SA-RA-ME,SA-SA-RA-ME, RA-TE<DA-SE-RA-TE, RE-JA<PU₂-RE-JA, RE-RO<KA-RE-RO, RE-TA₂<KI-RE-TA₂, RE-ZA<A-SE-RE-ZA,DU-RE-ZA,KI-RE-ZA, RI-JA<A-RI-JA,KU-PA₃-RI-JA,NU-RI-JA,PA-SA-RI-JA, RU-JA<I-RU-JA, RU-MA<KU-RU-MA,RI-RU-MA, RU-SA<TU-RU-SA, SA-NE<KI-SA-NE,MI-KI-SA-NE,WI-SA-SA-NE, SA-RA<A-SA-SA-RA,I-MI-SA-RA,JA-SA-SA-RA, SA-RA₂<A-SA-RA₂, SA-RI<I-DA-PA₃-I-SA-RI, SA-RU<KA-SA-RU, SI-DU<MA-SI-DU, SI-KA<A-DA-KI-SI-KA,I-NA-TA-I-ZU-DI-SI-KA, SI-NA<U-KA-RE-A-SE-SI-NA, SI-NI<*86-SI-NI, SI-RA<RO-SI-RA, SI-TE<KA-A-SI-TE,KE-SI-TE,QE-SI-TE, SU-KI<TU-SE-SU-KI, SU-PU₂<TU-SU-PU₂, TA-JA<I-TA-JA,PI-TA-JA, TA-NE<PA-TA-NE, TA-RA<DA-TA-RA,PI-TA-RA, TE-JA<O-TE-JA, TE-KE<TA-NA-SU-TE-KE, TE-RI<PI-TE-RI, TE-TE<*312-TE-TE,A-DI-KI-TE-TE, TE-TU<SI-TE-TU, TI-MA<TI-TI-MA, TU-ME<A-RA-TU-ME, TU-SU<RA-NA-TU-SU, U-*49<DA-U-*49, U-TI<JA-MA-U-TI
+  p = q0 = 0.2650
+  VERDICT H3: FAIL -- the DA-U-*49 containment is within the bigram-coincidence base rate (onset-frequency null
+  stands, the r523 lesson repeated on DA-).
+
+H4 LIST-POLE TEST (two-sided exact)
+  observed order ranks: ZA10b 3/13 ; HT126a 3/4 (as-preserved) ;
+  S_obs = 6 ; P(S<=6) = 0.2692 ; P(S>=6) = 0.8077 ;
+  two-sided exact p = 0.5385  (pole floor: 2/52 = 0.0385 -- test decisive)
+  sensitivity (HT126a decapitated '2'-line as lost-head entry, n=5):
+  p = 0.4615  (verdict unchanged)
+  VERDICT H4: FAIL -- U-*49 is a FLOATING MID-COLUMN list member (no pole signature) -- the
+  informative negative: unlike *327 (lead-entry sub-class, r568 H3),
+  U-*49 shows NO positional specialization; it behaves as an ordinary
+  list entry among PN-shaped co-heads.
+
+==============================================================================
+SECTION 5 -- SELF-SKEPTIC (confound checklist + BH)
+==============================================================================
+
+5a. MULTIPLE COMPARISONS (BH over the four primaries):
+    test  raw p      BH-adj p   survives q=.05
+    H1    0.29843    0.39790    no
+    H2    0.00432    0.01729    YES
+    H3    0.26503    0.39790    no
+    H4    0.53846    0.53846    no
+
+5b. r544 ATTRACTOR-CLASS GUARD (H1 axis sanity, leave-one-type-out):
+    WHAT types (occ>=6) WHAT-side: 16/21 ; WHO types WHO-side: 4/4 ->
+    combined accuracy 0.80 -- the axis is sound; H1's outcome is an N
+    problem, not an instrument problem.  The r544 attractor confound
+    (word-shaped heads pull WHO-ward) was PRE-DECLARED for this target:
+    U-*49's hosts are PN-roster (ZA10b) and PN/toponym-recipient (HT120,
+    family) frames -- every direction-level lean in this round points
+    WHO-ward, and NONE of it is bankable at n=2 (declared, not claimed).
+
+5c. SINGLE-DOCUMENT DOMINANCE: none -- the 4 family tokens sit on 4
+    documents at 3 sites (HT x2, ZA, PE); the exact-type tokens sit on
+    2 documents at 2 sites.  No shared-document coupling (contrast
+    r568's HT97a).  BUT each host contributes exactly one token: every
+    per-token fact is single-witness; only convergence across hosts
+    carries weight.
+
+5d. DAMAGE (r547, marker U+1076B; as-preserved floors):
+    - HT126a's U-*49 carries a LEADING in-word damage mark: the TYPE
+      IDENTITY of token #1 is as-preserved ([X-]U-*49 cannot be
+      excluded; DA-U-*49 shows the shape exists).  Downstream: the
+      exact-type census occ=2 is a FLOOR-and-CEILING claim only as
+      preserved; H1's n=2 cells and H4's HT126a rank use the token
+      AS WRITTEN.  H2 is IMMUNE (a longer form would keep *49 non-
+      initial -- damage runs WITH the claim, not against it).  H3 is
+      IMMUNE (the containment pair is HT120/HT126a-independent... the
+      pair is U-*49-type vs DA-U-*49-type; if HT126a's token were
+      really DA-U-*49, the 2-unit type would still be attested at
+      ZA10b and the parent at HT120; the indicator stands).
+    - HT126a rank universe: two decapitated numeral lines (62; 2) mean
+      lost heads are POSSIBLE above/below; H4's sensitivity (n=5)
+      declared; the '62' is assigned to PI by the registered NUMnl
+      rule and does not touch U-*49.
+    - Both U-*49 quantity runs are glyph-clean (1; 6): no hidden-
+      fraction risk ON the runs themselves (trail damage absent).
+    - PE2 top/bottom lacunae: TO-*49-RE's 'last entry' position is a
+      floor fact; used nowhere as evidence.
+    - Standalone-U stream: 4/4 trail-damaged -- treated as truncations,
+      excluded everywhere (a secure bare-U word does NOT exist in this
+      corpus; stated as a delimitation fact, not a claim about U).
+
+5e. GENRE/SUPPORT/SITE KEYING: all pools TAB-only (ZA gate active),
+    hosts excluded.  The exact-type stream is CROSS-SITE (HT+ZA, r534
+    banked) -- the one assault target where site-keying CANNOT explain
+    the distribution; but 2 sites x 1 token each also means no site
+    stratification of any test is possible.  H3's type universe is
+    corpus-wide by design (containment is a lexicon-level relation);
+    a TAB-only recount is reported: 74/289 = 0.2561
+
+5f. SELECTION CIRCULARITY: A2 re-verifies the r561 selection basis (not
+    discovery).  H2's primary uses all 4 tokens, 2 of which are the
+    target type whose U-initial (hence *49-non-initial) shape the r561
+    selection conditioned on -- DISCLOSED at registration with the n=2
+    non-target sensitivity reported beside it; the sign-level cohort
+    companion gives the honest empirical context.  H3/H4 measure
+    relations (containment, order rank) that played no role in the
+    r561 selection.
+
+5g. R464/ENCODING RECAP: star-as-numeral 0; subscript-as-numeral 0;
+    one codepoint (AB049), one translit id, no variants, no ligatures;
+    stream census EXACT both directions; host quantities agree stream-
+    to-stream.
+
+5h. r523 ONSET DISCIPLINE (the round's standing guard): NO U- morpheme
+    claim is made anywhere; the U-*NNN 'series' (3 second-position
+    types) is left as an onset-rate phenomenon; the single onset-
+    alternation pair in the neighborhood (U-*325-ZA ~ A-*325-ZA) is
+    logged for *325's dossier, not used here.
+
+==============================================================================
+SECTION 6 -- FINAL ADJUDICATED VERDICT (registered rule applied)
+==============================================================================
+
+Anchors: A1=CONFIRMED ; A2=CONFIRMED ; A3=CONFIRMED ; A4=CONFIRMED(scope)
+Per-test: H1=UNDERPOWERED(p=0.298) ; H2=PASS(p=0.0043,BH-ok) ; H3=FAIL(p=0.2650,BH-no) ;
+H4=FAIL(p=0.5385,BH-no)
+
+------------------------------------------------------------------------------
+U-*49 -- PARTIAL REFINEMENT (SIGN LEVEL): *49 is an IN-WORD SIGNARY
+    MEMBER (H2) -- the sign is removed from the count-unit/
+    category-head candidate space; the U-*49 lexeme's own class
+    is unchanged (H3 did not pass).
+    Deterministic decimals banked regardless:
+      D1 encoding bijection (A1): AB049 <-> *49, one codepoint, no
+         variants/ligatures, exactly 3 host types corpus-wide.
+      D2 slot re-verification (A2): line-initial counted entry head
+         x2, clean integer runs {1, 6}, 0 fractions (n=2, structurally
+         underpowered for the measure test -- declared).
+      D3 the HT126a LEADING-damage qualifier: exact-type occ=2 is
+         as-preserved; [X-]U-*49 not excludable there (NEW this round).
+      D4 cross-site fact (r534 restated): the only top-10 target
+         attested at two sites (HT + ZA).
+      D5 U-delimitation: standalone U is always damage-truncated (4/4);
+         OLE+U is r546 palette material; U-onset population = 30 types
+         (r523 onset frame; no morpheme claim).
+    H4 adds: NO pole specialization -- a floating mid-column
+    list member (ZA10b #3/13, HT126a #3/4) -- separates U-*49 from
+    *327's lead-entry sub-class within 'counted entry head'.
+    H1 axis check: UNDERPOWERED at n=2 (pre-declared expectation; r544 confound
+    live).  Scope: TAB, HT+ZA, unclosed small-integer list frames.
+------------------------------------------------------------------------------
+
+COVERAGE IMPACT: partial -- annotations on the passing axis only;
+no class movement by the strict r490 convention.
+
+FORWARD PREDICTIONS (for the r563 ledger; falsifiable):
+P1 *49 stays in-word: any future *49 token sits word-internally or
+   word-finally, never standalone, never word-initial.  BREAKER: a
+   standalone or word-initial *49 (voids H2's class).
+P2 U-*49 attests next as a line-initial counted entry head with a
+   small clean integer (1-15 band) on an unclosed TAB list, at ANY
+   site (the cross-site fact predicts non-HT-keying).  BREAKER: a
+   fraction-bearing or non-head U-*49.
+P3 the stem family grows by AUGMENTATION, not truncation: new *49
+   forms will CONTAIN the U-*49 bigram (X-U-*49 shapes) rather than
+   truncate it (*49-X shapes).  BREAKER: a *49-initial compound.
+P4 mid-column persistence: future U-*49 attestations do NOT take the
+   lead-entry slot of their documents.  BREAKER: two independent
+   lead-entry U-*49 attestations (would re-open the *327 analogy).
+P5 encoding: no second codepoint, variant letter, or ligature for
+   AB049.  BREAKER: any *49B-style or *49+X token.
+
+r561 target-list status: TARGET #8 (U-*49) -- partially refined (one axis)
+referent value formally EXHAUSTED at occ=2 -- a third attestation
+is the only path forward.
+
+==============================================================================
+END OF R569 RESULTS
+==============================================================================
