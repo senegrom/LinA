@@ -1,0 +1,391 @@
+==============================================================================
+R564 -- TARGET ASSAULT #1: THE *309-FAMILY (THE TY2 MUSTER PARADIGM)
+       propose-and-test protocol, all five stages, one self-contained run
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed=564; permutations/simulations B=4000; stdlib only.
+
+FIREWALL: FUNCTION-class claims only (established class vocabulary or a
+precisely defined sub-class).  NO phonetic readings, NO meaning-glosses,
+NO affiliation claims.
+
+------------------------------------------------------------------------------
+SECTION 0 -- GUARDS, VERIFIED LIVE
+------------------------------------------------------------------------------
+R464 numeral guard:
+  tokens containing '*' ever classified INT/FRAC : 0   (must be 0)
+  '500' classifies as INT (numeral)  |  'PA3' classifies as LEX (sign)
+Stream integer cross-check (editor decimal vs Aegean glyph decode):
+  corpus-wide disagreements: 5
+    HT67       idx=5   translit=402    glyphs=420   -> FLAG (translit value used)
+    HT107      idx=7   translit=84     glyphs=86   -> FLAG (translit value used)
+    HT127b     idx=27  translit=291    glyphs=292   -> FLAG (translit value used)
+    HT131b     idx=13  translit=451    glyphs=452   -> FLAG (translit value used)
+    TY2        idx=22  translit=82     glyphs=84   -> FLAG (translit value used)
+  NOTE: TY2 L08 (the VIR line) is the flagged case: translit '82' vs glyph
+  decode 80+4=84.  It is NOT a family line; family quantities are checked
+  below and agree stream-to-stream 10/10.
+ZA ID-series gate: 44 ZA tablet-series records support-mistagged 'Stone
+  vessel' are classed TAB by ID series (r543 gate active).  TY2 class = TAB.
+Encoding census (r551 lesson -- run BOTH streams):
+  transliteration stream ('*309[A-C]' as a unit): 12 tokens
+  glyph stream (U+1065D A309A / U+1065E A309B / U+1065F A309C): 12 tokens
+  stream agreement: EXACT (same token set)
+  '+'-ligature forms of *309 corpus-wide: 0 ; other A309-named codepoints: none
+
+FAMILY EXTENT: 12 tokens on 1 document(s): TY2 -- the family is a
+SINGLE-DOCUMENT family (TY2, Tylissos, Tablet, TAB-series; r476 genre
+MUSTER; r547 damage tier MARGINAL).  Every claim below is scoped to the
+family AS USED ON TY2; no cross-document generalization is possible.
+
+==============================================================================
+SECTION 1 -- DOSSIER: every occurrence, both streams
+==============================================================================
+
+TY2  site=Tylissos  support=Tablet  scribe=(none)  ID-class=TAB  lines=14
+prior work: r561 close-read (10/14 lexical tokens are the *309 paradigm);
+r512 tested BARE *309 only (b+q=2: 290, 6) -> H1 volume-measure REJECTED-
+weak, H2 head-count UNDETERMINED at N=2; R440 banked *309 as a dual-role
+count-unit (strength 2); r537 used *309 as a banked FUNCTION_STAR anchor
+(it is *312's nearest anchor at cos 0.81, WHAT-slot side); r501 notes
+*34 (the L01 tail sign) as an inherited syllabogram, *309B-*34-PU-PI cited.
+
+Per-occurrence table (12 tokens; position I=line-initial; q=governed
+quantity by the strict same-line R464-guarded run; dam flags: w=in-word
+damage mark, t=trailing damage at run end (a fraction could hide),
+l=leading damage on the numeral (magnitude lower-bounded)):
+
+  ln  token             base   tail        pos  q     dam  prev>next        glyphs
+  ----------------------------------------------------------------------------------------------------------
+  L01 *309B-*34-PU-PI   *309B  *34-PU-PI   I    500   w    BOL>INT          A309B [dam] AB034 AB050 AB039
+  L02 *309              *309   (bare)      I    290   w    BOL>INT          A309A [dam]
+  L03 *309B-KI-PU       *309B  KI-PU       I    50    -    BOL>INT          A309B AB067 AB050
+  L04 *309-DA-PU        *309   DA-PU       I    10    w    BOL>INT          A309A AB001 AB050 [dam]
+  L05 *309-JU-KI        *309   JU-KI       ~I   100   -    PN-proxy>INT     A309A AB065 AB067
+  L06 *309-RI-JU        *309   RI-JU       I    --    w    BOL>EOL          A309A AB053 AB065 [dam]
+  L07 *309              *309   (bare)      I    6     wl   BOL>INT          A309A [dam]
+  L09 *309C-DA-JU       *309C  DA-JU       I    17    t    BOL>INT          A309C AB001 AB065
+  L10 *309C-RU-KA       *309C  RU-KA       I    30    -    BOL>INT          A309C AB026 AB077
+  L11 *309-RI-WA-JU     *309   RI-WA-JU    I    160   -    BOL>INT          A309A AB053 AB054 AB065
+  L12 *309B-RI-JU       *309B  RI-JU       I    250   w    BOL>INT          [dam] A309B AB053 AB065
+  L13 *309B             *309B  (bare)      I    --    w    BOL>EOL          A309B [dam]
+
+Quantified family rows: 10 ; values [500, 290, 50, 10, 100, 6, 17, 30, 160, 250]
+Stream check on family quantities: translit decimal vs Aegean glyphs agree
+10/10 (the 82/84 flag is the VIR line, outside the family).
+Fractions attached to family quantities: 0/10.
+
+The non-family lexical tokens on TY2: PA-DA-RU (L05, PN-proxy shape, heads
+the one 'PN + family-form + count' line -- the r478 entry template) and
+VIR+[?] 82 (L08 -- a READ head-count line INSIDE the paradigm column).
+The final line L14 is a standalone damage mark (lacuna; r547).
+
+==============================================================================
+SECTION 2 -- STRUCTURE: the paradigm
+==============================================================================
+
+2a. BASE-VARIANT x TAIL GRID (GORILA sub-variants are distinct precomposed
+    codepoints; translit '*309' = A309A):
+
+  *309   x6 : (bare)=290  DA-PU=10  JU-KI=100  RI-JU  (bare)=6  RI-WA-JU=160
+  *309B  x4 : *34-PU-PI=500  KI-PU=50  RI-JU=250  (bare)
+  *309C  x2 : DA-JU=17  RU-KA=30
+
+2b. TAIL SLOT INVENTORIES (9 modified forms, 20 tail-sign slots, 10
+    distinct tail signs):
+    all tail signs : {'JU': 5, 'PU': 3, 'RI': 3, 'KI': 2, 'DA': 2, '*34': 1, 'PI': 1, 'RU': 1, 'KA': 1, 'WA': 1}
+    first slot     : {'RI': 3, 'DA': 2, '*34': 1, 'KI': 1, 'JU': 1, 'RU': 1}
+    final slot     : {'JU': 4, 'PU': 2, 'PI': 1, 'KI': 1, 'KA': 1}
+    max final-slot concentration: JU x4 of 9 forms
+    CROSSING NOTE: tail RI-JU attaches to BOTH A309A (L06) and A309B (L12);
+    DA- opens tails on A309A (DA-PU) and A309C (DA-JU); KI serves as tail
+    opener (B: KI-PU) and closer (A: JU-KI).  The variant letter does NOT
+    partition the tail lexicon -> A/B/C behave as allograph-like sub-marks,
+    not as three separate paradigms (descriptive; N too small for a test).
+
+2c. BARE-BASE ROWS AND THE DAMAGE CAVEAT: three tokens are transliterated
+    bare (*309 L02 =290, *309 L07 =6, *309B L13 unquantified), BUT each of
+    the three carries an in-word trailing damage mark -- an eroded tail
+    cannot be excluded on any of them (r547 discipline).  'The base can
+    stand alone' is therefore DAMAGE-QUALIFIED evidence, not secure.
+
+2d. THE QUANTITY COLUMN in written order (family rows):
+    L01:500  L02:290  L03:50  L04:10  L05:100  L06:--  L07:6  L09:17  L10:30  L11:160  L12:250  L13:--
+    monotone segments: 4 ; longest ascending run 5 ; longest descending
+    run 4.  POST-HOC descriptive check (observed while assembling the
+    dossier, NOT a registered test): P(longest monotone run >= 5 | random
+    order) = 0.0930 -> no significant internal sort; consistent with the r525 corpus result (no entry-
+    sort within ledgers).
+    arithmetic-total scan (any family value = a consecutive block-sum of
+    the others, KU-RO-style): 1 hits [(160, [50, 10, 100])] -- numerology guard: single doc, treat as chance.  No KU-RO/KI-RO word appears on TY2.
+
+2e. PALETTE QUESTION (r546): the family's tails are HYPHENATED syllabic
+    units, not '+'-ligature adjuncts -- a different composition mode from
+    the r546 ligature system.  Tail-sign set (10 folded): ['*34', 'DA', 'JU', 'KA', 'KI', 'PI', 'PU', 'RI', 'RU', 'WA']
+    corpus '+'-adjunct palette (61 signs, TY2 excluded): overlap = ['DA', 'KA', 'KI', 'PI', 'RI', 'RU', 'WA'] (7/10)
+    -> descriptive only: the tails draw on the ordinary in-word signary
+    (JU, PU, PI, DA, RI, WA, RU never head ligature adjuncts of this shape
+    except where listed); the *309 paradigm is the *815/HT31 hyphenated-
+    paradigm mode, not the OLE+x ligature mode.
+
+==============================================================================
+SECTION 3 -- PRE-REGISTRATION (five primary hypotheses; three lenses)
+==============================================================================
+
+Registered AFTER dossier assembly (the raw tablet is necessarily seen while
+building it) but BEFORE any null distribution or reference rate below was
+computed.  One primary statistic per hypothesis; B=4000; seed=564; BH
+correction over the five primary rejection p-values; verdicts PASS / FAIL /
+UNDERPOWERED (small N is never tortured).  Reference populations: TAB-
+series records only (ZA gate active), TY2 excluded from every pool.
+
+H1 SLOT-GRAMMAR (roster-category head).  CLAIM: pooled family tokens
+   occupy the WHAT/commodity-column head slot (the r513 *313a/b/c and r537
+   FUNCTION_STAR precedent), not the WHO/PN slot.
+   Statistic: 4-cell position profile of the 12 tokens over (line-initial x
+   numeral-follows, strict same-line run); LLR = LL(cells|WHAT rates) -
+   LL(cells|WHO rates), Laplace 0.5.  WHAT = occurrences headed by an R440
+   count-unit or R451 commodity logogram; WHO = clean all-syllabogram
+   hyphenated words (PN proxy; chancery words excluded).  Null: parametric
+   multinomial simulation from WHO cells (B draws of n=12);
+   p_rejWHO = P(LLR_sim >= LLR_obs | WHO).  Symmetric check p_rejWHAT =
+   P(LLR_sim <= LLR_obs | WHAT).  PASS = p_rejWHO <= .05 AND p_rejWHAT > .05.
+   Power plan: P(reject WHO at .05 | family drawn from WHAT rates), same
+   simulation; report LOO type-level sanity accuracy (r544 attractor guard).
+
+H2 ECONOMY (integer-only column -> not a divisible-measure unit).  CLAIM:
+   the family column rejects the divisible-measure class (r504/r512
+   protocol upgraded from r512's N=2 to the full 10-quantity column --
+   registered basis: the whole column is one head-family's governed
+   quantities).  Statistic: k=0 fractions on n=10 quantified rows.  Null:
+   Binomial(10, p_measure), p_measure = fraction-attachment rate of
+   MEASURE_HEADS entries (clean runs).  p = (1-p_measure)^10.  PASS <= .05.
+   Companion (not BH-counted): consistency with the head-count floor rate.
+   Power plan: powered iff p_measure >= 0.26 (else UNDERPOWERED).
+   Sensitivity: worst-case damage (every trail-damaged family run counted
+   as a hidden fraction); off-HT measure rate; TY-site fraction existence.
+
+H3 ECONOMY (magnitude band).  COMPATIBILITY CHECKS (weak by design, not
+   BH-counted): H3a family vs VIR-personnel entry magnitudes; H3b family
+   vs staple-measure entry magnitudes; two-sided mean-rank permutation
+   (B=4000).  'Compatible' = p > .05; at n=10 only large shifts (AUC ~.85)
+   are detectable -- absence of rejection is NOT positive evidence.
+   Descriptive: family percentile within each class pool; count of family
+   values above the corpus-max VIR entry.
+
+H3c ECONOMY (round-number bias; BH-counted).  CLAIM: the column is quota/
+   allocation-style (round tallies), not piece-count-style.  Statistic:
+   R = 8/10 values divisible by 10.  Null: decade-band-matched draws from
+   the all-class TAB entry pool (each family value replaced by a random
+   same-band entry; B sims); p = P(R_sim >= R_obs).  PASS <= .05.
+   Power plan: if same-band corpus round-rates are ~0.4-0.6 the null
+   concentrates at R~4-6, giving usable power at R_obs=8; report the null
+   mean so the reader can judge.
+
+H4 PARADIGM (closed tail grammar).  CLAIM: the 9 modified forms share a
+   structured tail slot system (category+subcategory-like OR a morphological
+   family on one stem -- the test CANNOT split those two; both entail a
+   paradigm, not 9 unrelated lexemes).  Statistic: T = max final-sign
+   concentration = 4/9 ('JU').  Null: 9 final signs drawn iid from the
+   corpus final-sign distribution of clean hyphenated lexical words (TAB,
+   TY2 excluded, occurrence-weighted); p = P(T_sim >= T_obs).  PASS <= .05.
+   Power plan: null max-share should sit at 2-3/9 unless some corpus-common
+   final dominates; report the null distribution.
+
+H5 PARADIGM / ANTI-PN (initial-sharing).  CLAIM: the head column is NOT a
+   personal-name column that happens to share an initial: 12 of the 13
+   clean lexical tokens on TY2 share the folded initial *309.  Statistic:
+   M = max folded-initial share among the 13 tokens = 12/13.  Null: 13
+   initials drawn iid from the WHO-proxy occurrence initial distribution;
+   p = P(M_sim >= 12/13), plus the analytic bound Sum_s[C(13,12)p^12(1-p)+
+   p^13].  PASS <= .05.  Empirical doc-level variant (skeptic section):
+   percentile of TY2's concentration among all TAB documents with >=10
+   clean lexical tokens, with the top documents' dominant initials classed
+   (READ logogram / banked count-unit / syllabogram).
+
+ADJUDICATION RULE (registered): the family is called a MUSTER-PARADIGM
+CATEGORY HEAD (roster-category head, count-unit-like, WHAT-slot) iff H5
+and H1 PASS after BH and at least one of {H2, H4} PASSES after BH; if all
+of H1/H2/H4/H5 pass, confidence HIGH (within single-doc scope); referent
+denotation is declared EXHAUSTED at current N regardless (single document).
+
+==============================================================================
+SECTION 4 -- TESTS
+==============================================================================
+
+H1 SLOT-GRAMMAR
+  family 4-cell profile (n=12): I&N=9  I&~N=2  ~I&N=1  ~I&~N=0
+  WHAT pool: 719 occurrences  cells I&N=0.565 I&~N=0.131 ~I&N=0.238 ~I&~N=0.066
+  WHO  pool: 646 occurrences  cells I&N=0.493 I&~N=0.465 ~I&N=0.015 ~I&~N=0.027
+  LLR_obs (WHAT-positive axis) = +1.482
+  p_rejWHO  = 0.0137   p_rejWHAT = 0.1002   power(from WHAT, alpha=.05) = 0.97
+  VERDICT H1: PASS -- the family profile matches the WHAT/category-head slot and rejects the WHO/PN slot
+
+H2 ECONOMY -- fraction attachment
+  family: k=0 fractions on n=10 quantified rows (integer-only column).
+  measure-class rate p_measure = 142/344 = 0.413  (clean runs, MEASURE_HEADS)
+  head-count floor rate         = 5/59 = 0.085  (COUNT_FLOOR_HEADS)
+  p(0 of 10 | measure class) = 0.00487    p(0 of 10 | floor) = 0.412
+  power gate: p_measure >= 0.26 required -> met
+  sensitivity: trail-damaged family runs = 1 -> worst-case p = 0.0391 ;
+  off-HT measure rate = 0.585 -> p = 0.0002 ; fraction tokens on other TY
+  documents = 6 (the site does write fractions).
+  VERDICT H2: PASS -- divisible-measure-unit class REJECTED for this column; head-count-floor
+  compatibility: consistent (p_floor-consistency 0.41).
+
+H3 ECONOMY -- magnitude bands (compatibility checks + descriptives)
+  vs VIR       : n=25   median=20    fam-median=100 fam mean-rank 23.1 (exp 18.0)
+       two-sided perm p = 0.0637 -> band-compatible  [H3a]
+  vs LIVESTOCK : n=21   median=2     fam-median=100 fam mean-rank 25.9 (exp 16.0)
+       two-sided perm p = 0.0002 -> band-DIFFERENT
+  vs STAPLES   : n=203  median=5     fam-median=100 fam mean-rank 179.6 (exp 107.0)
+       two-sided perm p = 0.0002 -> band-DIFFERENT  [H3b]
+  vs STAR-UNITS: n=82   median=5     fam-median=100 fam mean-rank 80.4 (exp 46.5)
+       two-sided perm p = 0.0002 -> band-DIFFERENT
+  vs PN-headed : n=261  median=3     fam-median=100 fam mean-rank 246.9 (exp 136.0)
+       two-sided perm p = 0.0002 -> band-DIFFERENT
+  corpus-max VIR entry (TAB, clean, totals excluded) = 235 ; family values
+  exceeding it: 3/10 ([250, 290, 500]) -- the column sits at/above the TOP of the
+  personnel scale; magnitude alone cannot pick people vs animals vs items.
+  VERDICT H3: DESCRIPTIVE/UNDERPOWERED by design (compatibility checks;
+  n=10 detects only large shifts).
+
+H3c ECONOMY -- round-number bias
+  R_obs = 8/10 divisible by 10 (non-round: 6, 17).  Band pools (1-9/
+  10-99/100-999/1000+): n = {1: 591, 2: 250, 3: 31, 4: 1}
+  band-matched null: mean R = 3.95 ; p = P(R >= 8) = 0.0070
+  VERDICT H3c: PASS -- the column is round-tally (quota/allocation-style) beyond its bands' base rate
+
+H4 PARADIGM -- closed tail grammar (final-slot concentration)
+  T_obs = 4/9 forms end in 'JU' (family finals: JU x4, PU x2, PI, KI, KA).
+  corpus final-sign distribution: 964 occurrences, 88 types; top: ['RO 0.073', 'RE 0.050', 'NA 0.047', 'RA 0.038', 'TI 0.036'] ;
+  corpus P(final = JU) = 0.0124
+  null max-share over 9 draws: {1: 1566, 2: 2166, 3: 251, 4: 15, 5: 2} ; p = P(T >= 4) = 0.0045
+  (conservative: the final-sign pool deliberately keeps KU-RO/KI-RO etc.,
+  whose common -RO finals CONCENTRATE the null; removing them would only
+  lower p.)
+  VERDICT H4: PASS -- the tails share a closed final slot beyond chance: a PARADIGM (subcategory
+  tails or a morphological family on one stem -- the two cannot be split
+  at N=9, and neither is a phonetic claim).
+
+H5 ANTI-PN -- initial-sign sharing
+  M_obs = 12/13 clean lexical tokens on TY2 share folded initial *309
+  (the remaining token is PA-DA-RU; VIR+[?] is excluded by the clean rule --
+  with it, 12/14 = 0.857).  WHO-proxy initial distribution: 646 occurrences,
+  48 types; top initials: ['A 0.111', 'DA 0.062', 'KU 0.056', 'KA 0.051', 'SA 0.050', 'MA 0.048']
+  simulated p = P(max-share >= 12/13) = 0.00025  (floor 1/(B+1) = 0.00025)
+  analytic bound (iid draw from WHO initials): p ~= 4.29e-11
+  VERDICT H5: PASS -- a personal-name column sharing one initial at 12/13 is
+  excluded; the head column is a one-sign PARADIGM COLUMN, the structure
+  otherwise carried by commodity-logogram / count-unit columns.
+
+==============================================================================
+SECTION 5 -- SELF-SKEPTIC (confound checklist + BH correction)
+==============================================================================
+
+5a. MULTIPLE COMPARISONS (BH over the five primary rejection p-values):
+    test  raw p      BH-adj p   survives q=.05
+    H1    0.01375    0.01375    YES
+    H2    0.00487    0.00812    YES
+    H3c   0.00700    0.00875    YES
+    H4    0.00450    0.00812    YES
+    H5    0.00025    0.00125    YES
+
+5b. r544 ATTRACTOR-CLASS GUARD (H1 classifier sanity, leave-one-type-out):
+    WHAT types (occ>=6) correctly WHAT-side: 15/20 ; WHO types correctly
+    WHO-side: 4/4 -> combined accuracy 0.79 (a rubber-stamp classifier
+    would score ~0.5 on one side; both sides above chance validates the
+    H1 axis).  Disclosed asymmetry: WHAT membership is read off the head
+    sign (damage-marked tokens admitted), the WHO proxy is clean-token
+    only -- a shape constraint, not a damage filter; the family's own 12
+    tokens would qualify under either regime.
+
+5c. DOC-LEVEL EMPIRICAL NULL for H5 (all TAB docs with >=10 clean lexical
+    tokens, n=65; TY2 share=0.923):
+    docs at/above TY2's concentration: 0 -> empirical p = 0.0152
+    top-10 concentrated documents (share, doc, dominant initial, class):
+      0.619  TY3a       OLE      (n=21)  READ commodity logogram
+      0.533  HT42+59    OLE      (n=15)  READ commodity logogram
+      0.417  HT128a     GRA      (n=12)  READ commodity logogram
+      0.400  HT120      GRA      (n=10)  READ commodity logogram
+      0.400  HT11b      KA       (n=10)  syllabogram
+      0.400  HT101      OLE      (n=15)  READ commodity logogram
+      0.389  HT28a      OLE      (n=18)  READ commodity logogram
+      0.381  KH6        CYP      (n=21)  READ commodity logogram
+      0.364  HT31       *815     (n=11)  other *NNN
+      0.364  HT118      KI       (n=11)  syllabogram
+    READING: high-concentration documents are logogram/count-unit COLUMN
+    documents; PN-roster documents live at low concentration.  TY2 sits
+    at the top of the logogram-column regime -- the *309 paradigm behaves
+    like a category-head column, not a name list (converges with H5).
+
+5d. DAMAGE (r547, marker U+1076B):
+    - the three 'bare base' rows all carry trailing in-word damage: the
+      bare-vs-modified contrast is damage-uncertain (Section 2c); no claim
+      rests on it.
+    - H2 worst-case: 1 trail-damaged run(s) counted as hidden fractions ->
+      p = 0.0391 (still rejects measure class).
+    - L07's '6' carries a LEADING damage mark: its magnitude is a lower
+      bound (hundreds glyphs could be lost) -- affects H3 descriptives only;
+      H3 is already declared descriptive.  Sensitivity: dropping the two
+      damage-flagged values (6, 17) leaves 8/8 round -> H3c direction
+      unchanged.
+    - L14 is a pure lacuna line; nothing was counted from it.
+
+5e. GENRE / SUPPORT / SITE KEYING:
+    - all reference pools are TAB-series only (support-matched to TY2);
+      the ZA gate prevents the 44 mistagged ZA tablets from being dropped.
+    - site skew INSIDE the family is total (TY2 = 100% of tokens): this is
+      a single-site, single-document, single-genre (MUSTER) family; the
+      verdict is scoped accordingly and cannot be site-stratified.
+    - off-HT H2 rate reported above (0.585); the fraction system exists at
+      TY (6 fraction tokens on other TY documents), so the family's 0/10
+      integers are a choice, not a site orthography gap.
+
+5f. ENCODING (r551): the family is written with PRECOMPOSED VARIANT
+    codepoints (A309A/B/C), not '+'-ligatures; both streams give the same
+    12-token census; no other A309-named codepoint exists in the corpus;
+    0 '+'-ligature forms.  The r512 b+q=2 undercount is explained: it
+    counted only BARE *309 heads -- the paradigm's 8 modified forms carry
+    the other governed quantities.
+
+5g. R464: verified in Section 0 (0 star-tokens ever numeral-classified;
+    subscripts never magnitudes; the one stream discrepancy -- VIR line
+    82 vs 84 -- is flagged and outside the family; family quantities
+    agree stream-to-stream 10/10).
+
+==============================================================================
+SECTION 6 -- FINAL ADJUDICATED VERDICT (registered rule applied)
+==============================================================================
+
+Per-test: H1=PASS(BH-ok) ; H2=PASS(BH-ok) ; H3c=PASS(BH-ok) ; H4=PASS(BH-ok) ; H5=PASS(BH-ok)
+
+VERDICT: the *309-family is a MUSTER-PARADIGM CATEGORY HEAD --
+a roster-category head column (WHAT-slot, count-unit-like): one banked
+head sign carrying a closed set of subcategory tails, whose governed
+column is integer-only large tallies.  In the established class
+vocabulary: CATEGORY-TAG head + subcategory-classifier tails over a
+DISCRETE-COUNT (head-count-unit-like) column; the r513 *313a/b/c
+occupation-class precedent generalized from ligature adjuncts to a
+hyphenated tail paradigm (the *815/HT31 mode).
+
+CONFIDENCE: HIGH within its scope -- ONE document, ONE site, ONE genre
+(TY2, Tylissos, MUSTER).  What the family DENOTES (which persons/
+animals/items are being mustered in the hundreds) is FORMALLY EXHAUSTED
+at current N: no within-corpus test can settle a referent attested on a
+single document.  NO phonetic reading, NO gloss, NO affiliation.
+
+FORWARD PREDICTION (r563 ledger style, falsifiable by the next find):
+any future document carrying an A309-series sign should (i) use it line-
+initially heading an integer quantity, (ii) draw any tail from a small
+closed sub-palette (JU/PU-final bias), and (iii) show no fraction on its
+quantity.  A single fraction-bearing or line-final *309 attestation would
+break the class assignment registered here.
+
+r561 target-list status: TARGET #1 (*309-family / TY2) -- CLOSED at
+function-class level; referent level EXHAUSTED at current N.
+
+==============================================================================
+END OF R564 RESULTS
+==============================================================================
