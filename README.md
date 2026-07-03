@@ -3,7 +3,7 @@
 > **The Bronze-Age script of Minoan Crete, attacked with 500+ rounds of deterministic Python analysis, formal Bayesian inference, and repeated adversarial self-audit.**
 
 ![status](https://img.shields.io/badge/status-function%20recovered%2C%20language%20mostly%20not-brightgreen)
-![rounds](https://img.shields.io/badge/rounds-572%2B-blue)
+![rounds](https://img.shields.io/badge/rounds-573%2B-blue)
 ![analyses](https://img.shields.io/badge/analyses-200%2B-blue)
 ![dashboard](https://img.shields.io/badge/dashboard-v3%20available-success)
 ![paper](https://img.shields.io/badge/paper-PAPER__admin__system-informational)
@@ -16,7 +16,7 @@
 
 ## TL;DR
 
-Linear A is the writing system of Minoan Crete (c. 1800–1450 BCE). It has been undeciphered for over a century. This project is a long-running, **572-round, 200+ analysis** computational investigation of the entire 1,721-inscription corpus. The converged headline is **"function recovered, language mostly not."** It does not claim to "solve" Linear A in the sense of word-for-word translation — that requires a bilingual inscription, which does not exist. What it does claim, after the **R410–R417 critical self-audit** corrected several earlier overstatements:
+Linear A is the writing system of Minoan Crete (c. 1800–1450 BCE). It has been undeciphered for over a century. This project is a long-running, **573-round, 200+ analysis** computational investigation of the entire 1,721-inscription corpus. The converged headline is **"function recovered, language mostly not."** It does not claim to "solve" Linear A in the sense of word-for-word translation — that requires a bilingual inscription, which does not exist. What it does claim, after the **R410–R417 critical self-audit** corrected several earlier overstatements:
 
 1. **The administrative *function* is substantially recovered.** KU-RO = "total" verifies arithmetically across the corpus (p ≈ 0.001). Commodity logograms, the `PN < CLASSIFIER < COMMODITY < NUMERAL` entry template (held-out accuracy 99.3%, R485), decimal+fractional metrology, the rigid libation-formula slot order, place names, and personnel records are all parseable. About **74.8% of word-types can be assigned a function or class**, 6.5% are securely *read*, and 18.7% remain opaque (coverage v3, r572; **token-level opacity 16.0%** after the final-target assault validated the sealing category-tags KU/KA/RO/ZE/SI and classed the *309/*815 families; no method can exceed 84.5% of types / 94.0% of tokens on this corpus). A full function-level rendering of every inscription is in **`CORPUS_TRANSLATION.md`**. At the *sign* level the script is overwhelmingly pronounceable — READ signs carry **85.8% of sign occurrences**. The deeper geography is a **partition** (r526–r553): the script, entry template, orthographic convention, and metrology are **pan-Cretan** — and, conditional on Phaistos's MM II dating, that shared platform is *centuries older* than the LM IB archives (r548) — while the accounting regimes are **site-local**: the operator chancery is a late Hagia Triada house practice (damage-robust, r547), Khania runs a roundel-receipt regime with no confirmed satellite, and Zakros — with Arkhanes — represents the island-default configuration (shared format, no chancery). KU-RO closure is bounded **[61.5%, 80%]** with one-sided damage bias. The capstone bound (r559): **95.5% of everything written is formula + names + numbers** — the open-and-opaque residue where new linguistic content could hide is **4.3%**.
 

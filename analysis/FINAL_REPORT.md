@@ -1,6 +1,6 @@
 # Linear A: Final Report
 
-> ⚠ **SUPERSEDED — pre-audit "final report" (~Round 30).** Neither final nor current: the project ran to ~Round 545, and the R410-R417 self-audit retired this report's headline (affiliation re-bounded to a prior-dominated ~16% [0.05-0.30] range; inflated statistics corrected). The `LA_CORE_REFERENCE.html` / `WHITE_PAPER.md` it cites have been archived. Current state: `../STATE_R417.md`, `../PAPER_admin_system.md`, `../FINDINGS.md`.
+> ⚠ **SUPERSEDED — pre-audit "final report" (~Round 30).** Neither final nor current: the project ran to ~Round 573, and the R410-R417 self-audit retired this report's headline (affiliation re-bounded to a prior-dominated ~16% [0.05-0.30] range; inflated statistics corrected). The `LA_CORE_REFERENCE.html` / `WHITE_PAPER.md` it cites have been archived. Current state: `../STATE_R417.md`, `../PAPER_admin_system.md`, `../FINDINGS.md`.
 
 A comprehensive computational investigation of the Linear A script.
 Project consists of **130+ analysis scripts** producing **120+ result

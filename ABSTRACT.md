@@ -6,6 +6,8 @@
 *Project period: Rounds 1-417 (2025-2026); snapshot 2026-05-21, corrected 2026-05-28 (R410-R417 critical self-audit)*
 *Source state document: STATE_R417.md (earlier STATE_R* snapshots archived); final Bayesian refresh R311, re-synthesis R415*
 
+> **Scope note (2026-07-03).** This abstract covers the substrate-LOCALIZATION program through R417 with its audit corrections. The project then continued to ~Round 573 as a purely **descriptive** program — the pan-Cretan/site-local partition and its MM II antiquity, the final-target assault, coverage v3 (the role of ~84% of written tokens understood; token opacity 16.0%), and the full function-level rendering in `CORPUS_TRANSLATION.md`. For that arc see `STATE_R417.md` §§20-25, `PAPER_admin_system.md`, and `FINDINGS.md`; the affiliation posterior below remains where the audit left it ([0.05-0.30], prior-dominated).
+
 ---
 
 > **CORRECTION NOTE (R410-R417 critical self-audit, 2026-05-28).** A

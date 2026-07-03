@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Linear A &mdash; Decipherment Dashboard v3 (current through Round 525)</title>
+<title>Linear A &mdash; Decipherment Dashboard v3 (current through Round 573)</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Linear A decipherment v3: H_NEO model, formal Bayesian synthesis, knowledge graph, 1721-inscription corpus browser, 71-entry glossary, libation-formula decoder.">
 <meta name="color-scheme" content="light dark">
@@ -283,7 +283,7 @@ dialog .d-body th { width: 130px; color: var(--muted); font-weight: 500; }
 <aside class="nav">
   <div class="brand">
     <div class="title">LINEAR A</div>
-    <div class="sub">Decipherment dashboard &middot; v3 (current through Round 525)</div>
+    <div class="sub">Decipherment dashboard &middot; v3 (current through Round 573)</div>
   </div>
   <div class="nav-group">Browse</div>
   <ul class="nav-list">
@@ -302,7 +302,7 @@ dialog .d-body th { width: 130px; color: var(--muted); font-weight: 500; }
   </ul>
   <div class="nav-group">Project</div>
   <ul class="nav-list">
-    <li><a href="#" data-nav="timeline">Timeline (R1-R572)</a></li>
+    <li><a href="#" data-nav="timeline">Timeline (R1-R573)</a></li>
     <li><a href="#" data-nav="methodology">Methodology</a></li>
     <li><a href="#" data-nav="case-studies">Case studies</a></li>
     <li><a href="#" data-nav="citations">All analyses</a></li>
@@ -335,10 +335,12 @@ dialog .d-body th { width: 130px; color: var(--muted); font-weight: 500; }
 <div id="page-overview" class="page active">
   <h1>Linear A &mdash; Decipherment Dashboard <span style="color:var(--muted); font-size:14px; font-weight:400; margin-left:8px;">v3</span></h1>
   <p class="lead">Computational decipherment of Minoan, the language of Bronze Age Crete (c. 1800-1450 BCE).
-    ~525 analysis rounds over 1,721 inscriptions. The programme has <strong>recovered the FUNCTION</strong> of
-    the corpus &mdash; its administrative system, structure, arithmetic, metrology, and genres &mdash; while its
-    <strong>language remains mostly opaque</strong>. Current through Round 525; the standalone synthesis is
-    <code>PAPER_admin_system.md</code> and the authoritative state is <code>STATE_R417.md</code> (&sect;&sect;1-19).</p>
+    ~573 analysis rounds over 1,721 inscriptions. The programme has <strong>recovered the FUNCTION</strong> of
+    the corpus &mdash; its administrative system, structure, arithmetic, metrology, and genres &mdash; while the
+    <strong>language's values remain mostly unread</strong> (the ROLE of ~84% of written tokens is understood).
+    Current through Round 573; the standalone synthesis is <code>PAPER_admin_system.md</code>, the full
+    function-level rendering is <code>CORPUS_TRANSLATION.md</code>, and the authoritative state is
+    <code>STATE_R417.md</code> (&sect;&sect;1-25).</p>
 
   <div class="heroneo">
     <div class="lbl">Current position (post-R410 critical self-audit; supersedes the pre-audit "H_NEO 99.99%" framing shown lower on this page)</div>
@@ -370,7 +372,7 @@ dialog .d-body th { width: 130px; color: var(--muted); font-weight: 500; }
       <div class="kpi"><div class="v">91%</div><div class="l">Inscriptions given a positive functional genre (R476)</div></div>
       <div class="kpi"><div class="v">[0.05-0.30]</div><div class="l">Affiliation posterior range (prior-dominated; R415/R491)</div></div>
       <div class="kpi"><div class="v">J = 1/2</div><div class="l">Only fraction value pinned by pure arithmetic (R468)</div></div>
-      <div class="kpi"><div class="v">~572</div><div class="l">Analysis rounds (each script + saved output committed)</div></div>
+      <div class="kpi"><div class="v">~573</div><div class="l">Analysis rounds (each script + saved output committed)</div></div>
     </div>
   </div>
 
@@ -478,10 +480,10 @@ dialog .d-body th { width: 130px; color: var(--muted); font-weight: 500; }
    honest position see the <a href="#" data-nav="overview">Overview</a>, the note stream on the
    <a href="#" data-nav="hypotheses">Hypothesis tracker</a>, and <code>PAPER_admin_system.md</code> / <code>STATE_R417.md</code>.</div>
 
-  <div class="note good"><strong>CURRENT glossary (R490 coverage scorecard, updated by r537).</strong> Of ~1,252 word-types only <strong>~6.5% are SECURELY READ</strong>
-   (~28 distinct meanings), <strong>73.3%</strong> are <strong>FUNCTION-ASSIGNED</strong> (role known, value not &mdash; mostly personal-name slots; 21 opaque types
-   gained validated slot-classes under r537's held-out gate), <strong>20.2%</strong> OPAQUE (token-level opacity 31.3%; 76% of the remaining opaque tail
-   sits below the occ&ge;3 data floor &mdash; data-bounded, not method-bounded).
+  <div class="note good"><strong>CURRENT glossary (coverage v3, r572).</strong> Of 1,237 word-types only <strong>6.5% are SECURELY READ</strong>
+   (~28 distinct meanings), <strong>74.8%</strong> are <strong>FUNCTION-ASSIGNED</strong> (role known, value not &mdash; personal-name slots, validated slot-classes,
+   the r567/r572 sealing category-tags KU/KA/RO/ZE/SI, and the r564/r565 family heads), <strong>18.7%</strong> OPAQUE (token-level opacity <strong>16.0%</strong>;
+   sealing-register opacity collapsed to 8.0%; the open-and-opaque core is 210 individually-examined tokens &mdash; data-bounded, not method-bounded).
    <ul style="margin:8px 0 0;">
      <li><strong>Read &mdash; chancery operators:</strong> <code>KU-RO</code> total (arithmetic), <code>PO-TO-KU-RO</code> grand total, <code>KI-RO</code> deficit/owed.</li>
      <li><strong>Read &mdash; commodities:</strong> the logogram set GRA grain, OLE/OLIV oil, VIN wine, NI figs, CYP Cyperus/aromatic, VIR personnel, the livestock + textile signs.</li>
@@ -1309,9 +1311,9 @@ dialog .d-body th { width: 130px; color: var(--muted); font-weight: 500; }
 </div>
 
 <div id="page-timeline" class="page">
-  <h1>Project timeline (R1 - R572)</h1>
+  <h1>Project timeline (R1 - R573)</h1>
   <p class="lead">The phase cards below cover only the <strong>first 31 rounds</strong> (the early affiliation-decipherment era).
-    The project then ran to ~Round 572; the decisive later arc is summarised here and detailed in the
+    The project then ran to ~Round 573; the decisive later arc is summarised here and detailed in the
     <a href="#" data-nav="hypotheses">Hypothesis-tracker note stream</a>, <code>STATE_R417.md</code>, and <code>FINDINGS.md</code>.</p>
   <div class="note warn"><strong>What happened after R31 (the early cards below are pre-audit).</strong>
    <strong>R410-R417 critical self-audit:</strong> the headline statistics were corrected/retired (the 16-event chain p=1.36e-42
@@ -1485,7 +1487,7 @@ dialog .d-body th { width: 130px; color: var(--muted); font-weight: 500; }
 <div id="page-citations" class="page">
   <h1>Citations &mdash; analyses</h1>
   <p class="lead">The list below indexes the <strong>early (R1-R31) analysis scripts</strong>. The full programme is ~525 rounds:
-    every later round R32-R572 is committed as <code>analysis/rNNN_*.py</code> with a matching <code>*_results.txt</code>, indexed
+    every later round R32-R573 is committed as <code>analysis/rNNN_*.py</code> with a matching <code>*_results.txt</code>, indexed
     by section in <code>PAPER_admin_system.md</code> &sect;11 and narrated in <code>FINDINGS.md</code> / <code>STATE_R417.md</code>.
     Many early scripts marked here pursue the pre-audit affiliation decipherment that the R410 audit later retired.</p>
 

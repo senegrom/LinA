@@ -1331,10 +1331,13 @@ pre-registration → null tests → BH → self-skeptic), ending in a re-baselin
 coverage table.
 
 - **r560 (CORPUS_TRANSLATION.md):** the best-attempt function-level rendering
-  of all 1,721 inscriptions (585 KB, generated end-to-end by a deterministic
-  engine; 16/16 reconciliation anchors vs coverage v2; braces = role known,
-  double brackets = opaque; no theonyms, no unanchored toponyms). Supersedes
-  every pre-audit translation file.
+  of all 1,721 inscriptions (generated end-to-end by a deterministic engine;
+  braces = role known, double brackets = opaque; no theonyms, no unanchored
+  toponyms). Supersedes every pre-audit translation file. **Regenerated as
+  EDITION 2 under the v3 tiers (r573):** the validated tags KU/KA/RO/ZE/SI
+  carry full FUNCTION braces, the *309/*815 families their class braces, the
+  *317/*327 corrections applied — 553 attributed re-renderings, READ grew by
+  zero tokens, 33/33 anchors.
 - **r561-r563:** the 4.3% residue close-read (half of it genuinely
   context-rich-but-unread; the top-10 target list), Linear A abroad (a
   pan-Aegean extension of the platform at trace scale; the chancery never
@@ -1383,13 +1386,14 @@ still yield. Affiliation untouched throughout ([0.05-0.30], R491).
 
 ---
 
-*Authoritative as of git round R600 (commit chain through ae51228; supersedes
-the R586/R579/R572/R565/R525 and earlier chain references below). The
+*Authoritative as of git round R602 (commit chain through f31f43d; supersedes
+the R600/R586/R579/R572/R565/R525 and earlier chain references below). The
 r526-r559 waves establish the partition, its antiquity, and the capstone
-bound; the r560-r572 closing arc (§25) delivers the corpus translation, the
-adjudicated target list, and coverage v3 (tokens 15.9/68.1/16.0; sealing
-opacity collapsed to 8.0%; ceiling ≤84.5%/94.0%). Descriptive findings are
-robust; the affiliation inference is a ~16%-posterior (range) hypothesis.
+bound; the r560-r573 closing arc (§25) delivers the corpus translation
+(edition 2 under v3 tiers), the adjudicated target list, and coverage v3
+(tokens 15.9/68.1/16.0; sealing opacity collapsed to 8.0%; ceiling
+≤84.5%/94.0%). Descriptive findings are robust; the affiliation inference is
+a ~16%-posterior (range) hypothesis.
 
 (prior footer:) Authoritative as of git round R586 (commit chain through c53814e; supersedes
 the R579/R572/R565/R525/R519/R511/R502/R494/R490/R487/R484/R480/R475/R452/
