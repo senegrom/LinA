@@ -1,0 +1,542 @@
+==============================================================================
+R573 -- BEST-ATTEMPT WHOLE-CORPUS TRANSLATION, EDITION 2 (coverage v3)
+       (function-level structured rendering of all 1,721 inscriptions
+        under the r572 v3 tiers; engine validation + statistics + the
+        edition-1 -> edition-2 delta census; the rendering itself is
+        CORPUS_TRANSLATION.md, regenerated in place by this script)
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed   : 573 (deterministic engine; no sampling)
+Outputs: E:/OneDrive/Coding/LinA/CORPUS_TRANSLATION.md
+         E:/OneDrive/Coding/LinA/analysis/r573_corpus_translation_v3_results.txt
+
+WHAT THIS ROUND IS.  EDITION 2 of the flagship deliverable: the r560
+engine with surgical coverage-v3 (r572) changes only.  Every
+inscription is rendered at the level the evidence supports -- READ
+values translated, FUNCTION roles labelled in braces (never glossed),
+OPAQUE tokens shown in double brackets, numerals as values under the
+r507/r521 fraction pin list, damage flagged per r547, libation texts
+as r462 slot structures, KU-RO documents with their r527 closure
+status, and the 44 ZA register-mistagged records corrected and
+flagged (r529/r534).
+
+NEW IN THIS EDITION (r564-r571 assault, folded by r572): the
+validated WHO-instrument category-tags KU/KA/RO/ZE (r567) + SI (r572)
+render as FUNCTION braces on their W-register standalone tag slots
+(split-profile: TAB/Z homograph sigla stay opaque); the *309-family
+renders as muster-paradigm category heads on TY2 (r564, HIGH within
+its one-document scope); the *815-family as vessel-ideogram-class
+heads on HT31 (r565, MODERATE within scope); standalone *317/*327
+are restored to their r440 count-unit bank (v2 accounting erratum,
+r568/r571).  It is a FUNCTION-LEVEL STRUCTURED RENDERING, not a
+phonetic decipherment; the honesty header of CORPUS_TRANSLATION.md
+says so.  This edition supersedes edition 1's tier accounting (r560,
+kept as the edition-1 record) and the pre-audit translation files
+(tablet_translations / formula_full_translation / full_translation_HT31).
+
+FIREWALL: no phonetic readings beyond the READ tier; no theonym glosses
+(r518: all fail); no toponyms beyond the r466 anchors; no affiliation
+claim; the dataset's own `translatedWords` glosses are never consulted.
+
+==============================================================================
+1.  ACCOUNTING-LAYER ANCHORS (stop-the-line gate; r553 v2 + r572 v3)
+==============================================================================
+
+  The rendering sits on the EXACT r553 v2 accounting pipeline (R490
+  tier rules + r537 validated slot moves + r547 damage rules + ZA
+  register gate) plus the r527 closure engine and the r547 damage
+  bands, with the r572 v3 movements folded in token by token (WHO-4 +
+  SI register census, r440 restoration, r564/r565 families) and
+  asserted step by step against the published r572 ledger.  Every
+  imported instrument is re-derived fresh and asserted:
+
+  [PASS] v1 TYPE 1252=81/897/274
+  [PASS] v1 TOKEN 3610=570/1631/1409 (+1705 num)
+  [PASS] v2 @D0 TYPE 1252=81/918/253
+  [PASS] v2 @D0 TOKEN 3610=570/1911/1129
+  [PASS] v2 @D1 TYPE 1237=81/904/252
+  [PASS] v2 @D1 TOKEN 3591=570/1893/1128 (+1675 num)
+  [PASS] v2-six @D1 TOKEN 3591=570/1639/1382
+  [PASS] r537 moved types (21)
+  [PASS] ZA gate = 44 records
+  [PASS] r547 bands INTACT/LIGHT/MOD/HEAVY/GUTTED = 1188/29/56/211/237
+  [PASS] r527 closure 26 testable / 16 closed / 5 near-miss / 10 non-closing
+  [PASS] r527 imperfect-section tablets (15 ids)
+  [PASS] v2 DOC @D1+gate 60/1508/153
+  [PASS] ZA44 genres pre-gate LIBATION=42/UNCLASS=2
+  [PASS] ZA44 genres post-gate LEDGER=26/NAMED=6/UNCLASS=12
+  [PASS] v3 precondition: five tag types v2-OPAQUE @D1 (split-profile)
+  [PASS] v3 tag census @D1: W-register KU/KA/RO/ZE = 153/151/92/46 (sum 442)
+  [PASS] v3 tag census @D1: W-register SI = 93
+  [PASS] v3 split-profile remainders @D1: WHO-4 TAB=38/other=1; SI TAB=21/other=4
+  [PASS] v3 r440 restoration @D1: *317 occ 2 on 1 doc / *327 occ 2 on 2 docs
+  [PASS] v3 families @D1: 14 moved tokens; hosts TY2 / HT31 only; 0 off-scope
+  [PASS] v3 pre-move tiers @D1: *317/*327 + 13 family types OPAQUE; *309 FUNCTION
+  [PASS] v3 step (a) + r440 restoration: tokens 570/1897/1124
+  [PASS] v3 step (b) + WHO-4 tags: tokens 570/2339/682
+  [PASS] v3 step (c) + rider SI: tokens 570/2432/589
+  [PASS] v3 == r572 TOKEN line: 3591 = 570/2446/575
+  [PASS] v3 == r572 TYPE line: 1237 = 81/925/231 (21 types moved)
+  [PASS] v3 W-register (series gate): 1064 lex / 620 v2-opaque / 85 v3-opaque (8.0%)
+  [PASS] v3 rendering: validated who-tag braces == D0 W-census (WHO-4, SI)
+  [PASS] v3 rendering: count-unit / muster / vessel braces == D0 census
+  [PASS] v3 rendering: delta-ledger total == D0 tier-moving census
+  [PASS] v3 cross-tab rows == v3 @D0 tallies (READ / FUNC+movers / OPQ-movers)
+
+  ALL ANCHORS: PASS -- the accounting layer reproduces r553 v2, r547 and r527 EXACTLY.
+
+  V2 HEADLINE (r553, reproduced): TYPES 1237 = 6.5% READ / 73.1%
+  FUNCTION / 20.4% OPAQUE; TOKENS 3591 = 15.9% READ / 52.7% FUNCTION /
+  31.4% OPAQUE (slot granularity, D1).  DOCS 60/1508/153.
+
+  V3 HEADLINE (r572, reproduced from the base pipeline + the anchored
+  movements above): TYPES 1237 = 81 (6.5%) / 925 (74.8%) / 231 (18.7%);
+  TOKENS 3591 = 570 (15.9%) / 2446 (68.1%) / 575 (16.0%) [OPAQUE 95%
+  CI 14.5-17.5]; W-register sealing opacity 620/1064 (58.3%) ->
+  85/1064 (8.0%); DOCS 60/1508/153 (unchanged -- FUNCTION-tier moves
+  cannot create fully-READ documents); capstone 95.5%, open-and-
+  opaque core 210 tokens (3.99%), ceiling <=84.5% of types / 94.0% of
+  tokens: quoted from r572 (verified there; not recomputed here).
+
+  v3 movers vs the rendering universe: D1 (accounting) tier-moving
+  tokens = 553 (r572 ledger: 553 = 4 + 442 + 93 + 14); D0
+  (rendering) tier-moving tokens = 553; the difference is
+  damage-marked movers, itemised in the delta census (Sec. 3).
+
+==============================================================================
+2.  UNIVERSE STATEMENT (rendering vs r553 headline)
+==============================================================================
+
+  r553's headline tiers use the D1 damage rule (damage-marked tokens
+  EXCLUDED: 3,591 lexical + 1,675 numeral tokens).  The RENDERING
+  covers ALL records and ALL surviving tokens (the D0 universe: 3,610
+  lexical + 1,705 numeral tokens) because a translation must show
+  damaged material -- it renders it and FLAGS it (‹dmg›; <...> for
+  pure lacunae).  Delta D0-D1 = 19 lexical + 30 numeral damage-marked
+  tokens; their tier composition is the r547/r553 published one and
+  moves no share by more than 0.3 points.  v3 shares the v2
+  denominators exactly (r572 changed no damage rule and no gate), so
+  the same universe statement carries to the v3 line unchanged.
+
+  rendering universe: lexical tokens rendered = 3610 (D0 = 3610); numerals = 1705 (D0 = 1705)
+  [PASS] every D0 content token rendered exactly once
+
+==============================================================================
+3.  RENDERING-LAYER ACCOUNTING (and its declared divergences from v2)
+==============================================================================
+
+  Macro-classes over the rendered lexical tokens (D0 universe):
+     READ-rendered            636  ( 17.6%)
+     FUNCTION-labelled       2405  ( 66.6%)
+     OPAQUE(role-tagged)       66  (  1.8%)
+     OPAQUE[[..]]             503  ( 13.9%)
+     (lexical total)         3610
+     NUMERAL                 1705   (transparent quantities)
+
+  Reconciliation with the accounting tier shares (same universe, D0):
+     v2 @D0:     READ 570 / FUNCTION 1911 / OPAQUE 1129
+     v3 @D0:     READ 570 / FUNCTION 2464 / OPAQUE 576   (v3 movers @D0 = 553)
+     rendering:  READ-rendered 636 / FUNCTION-labelled 2405 / role-tagged 66 / [[..]] 503
+
+  EXACT CROSS-TAB -- v3 token-level accounting tier (rows) x rendering
+  macro-class (columns), every D0 lexical token counted once:
+
+     v2 tier           READ-rendered    FUNCTION-labelled  OPAQUE(role-tagged)         OPAQUE[[..]]    total
+     -----------------------------------------------------------------------
+     READ                        560                   10                    0                    0      570
+     FUNCTION                     76                 2388                    0                    0     2464
+     OPAQUE                        0                    7                   66                  503      576
+
+  EDITION-1 -> EDITION-2 DELTA CENSUS (every token whose rendering
+  changed vs the r560 output, attributed by cause; D0 rendering
+  universe; '[n D0-only]' = damage-marked tokens outside the D1
+  accounting, i.e. beyond the r572 ledger's 553):
+
+       151  WHO-instrument category-tag KU (r567)        opaque.role-who -> func.who-tag-r567
+       150  WHO-instrument category-tag KA (r567)        opaque.role-who -> func.who-tag-r567
+        93  WHO-instrument category-tag SI (r572)        opaque.role-who -> func.who-tag-r572
+        91  WHO-instrument category-tag RO (r567)        opaque.role-who -> func.who-tag-r567
+        46  WHO-instrument category-tag ZE (r567)        opaque.role-who -> func.who-tag-r567
+         2  count-unit *317 (r440/r571)                  opaque.bracket -> func.count-unit-r440
+         2  count-unit *327 (r440/r568)                  opaque.bracket -> func.count-unit-r440
+         1  *309-family head *309-DA-PU (r564; TY2)      opaque.bracket -> func.muster-head-r564
+         1  *309-family head *309-JU-KI (r564; TY2)      opaque.bracket -> func.muster-head-r564
+         1  *309-family head *309-RI-JU (r564; TY2)      opaque.bracket -> func.muster-head-r564
+         1  *309-family head *309-RI-WA-JU (r564; TY2)   opaque.bracket -> func.muster-head-r564
+         1  *309-family head *309B (r564; TY2)           opaque.bracket -> func.muster-head-r564
+         1  *309-family head *309B-*34-PU-PI (r564; TY2) opaque.bracket -> func.muster-head-r564
+         1  *309-family head *309B-KI-PU (r564; TY2)     opaque.bracket -> func.muster-head-r564
+         1  *309-family head *309B-RI-JU (r564; TY2)     opaque.bracket -> func.muster-head-r564
+         1  *309-family head *309C-DA-JU (r564; TY2)     opaque.bracket -> func.muster-head-r564
+         1  *309-family head *309C-RU-KA (r564; TY2)     opaque.bracket -> func.muster-head-r564
+         1  *815-family head *815 (r565; HT31)           opaque.bracket -> func.vessel-head-r565
+         1  *815-family head *815-PA-TA-QE (r565; HT31)  opaque.bracket -> func.vessel-head-r565
+         1  *815-family head *815-QA-PA3 (r565; HT31)    opaque.bracket -> func.vessel-head-r565
+         1  *815-family head *815-SU-PA3-RA (r565; HT31) opaque.bracket -> func.vessel-head-r565
+         1  WHO-instrument category-tag KA (r567)        opaque.role-what -> func.who-tag-r567
+         1  WHO-instrument category-tag KU (r567)        opaque.bracket -> func.who-tag-r567
+         1  WHO-instrument category-tag KU (r567)        opaque.role-what -> func.who-tag-r567
+         1  WHO-instrument category-tag RO (r567)        opaque.role-what -> func.who-tag-r567
+       553  TOTAL tier-moving re-renderings
+            (r572 D1 ledger: 553 = 442 WHO-4 + 93 SI + 4 count-unit
+             + 14 family; this run: D1 553 / D0 553)
+         2  *309 head label (r564)                       func.classifier -> func.muster-head-r564   [label-only; tier unchanged]
+
+  THE DECLARED ADJUSTMENT LEDGER (off-diagonal cells + gloss-policy
+  notes; everything else renders at its v2 tier):
+        76  NI -> FIGS (standard reading; v2 files r537 WHAT-slot)
+        57  NI-as-syllable word (v2 'commodity slot') rendered {PN} (r530)
+        51  single-sign sealing tag -> {WHO-tag}° (r464 doc grammar; v2 tier OPAQUE)
+        12  single-sign roundel tag -> {WHAT-label}° (r467 doc grammar; v2 tier OPAQUE)
+        10  READ-tier divine title rendered as its r462 slot, not glossed (r518)
+         7  OPAQUE-tier formula variant slot-rendered via the r413/r462 filler table
+         6  cult-homograph in admin register -> {PN?} (r534 gate reading)
+         3  L -> fraction-sign rendering (r521; v2 tier OPAQUE)
+         3  cult divine-title rendered as slot, not glossed (r518)
+
+    * NI -> FIGS moves r537-FUNCTION tokens into READ-rendered (the
+      standard fig-logogram reading; the v2 ACCOUNTING is unchanged --
+      at type level NI remains FUNCTION 'r537 WHAT-slot 0.90').
+    * {WHO-tag°}/{WHAT-label°} now cover ONLY the non-validated
+      single-sign payloads (I, TA, A, the one-off star tags, etc. --
+      the r572 rider FAILs stay here); the ° marks the below-bar
+      warrant.  They are counted as OPAQUE(role-tagged), NOT as
+      FUNCTION.  The validated tags KU/KA/RO/ZE/SI left this
+      population in edition 2 (delta census above); their TAB/Z
+      homograph sigla remain [[..]] (split-profile, r567/r572).
+    * Divine titles are READ-tier but rendered as ⟨divine-title⟩
+      slots, never theonym-glossed (r518).
+    * Bare 'L' (3 damaged tokens) renders as a fraction sign (r521);
+      v2 files the type OPAQUE.
+    * Cult-register homographs on gated-ZA/admin documents render as
+      {PN?} entry-heads (r534 corrected register), tier unchanged.
+
+  FULL CONVENTION-USAGE CENSUS (every rendering category, all tokens):
+     num.integer                   1297
+     func.pn                        652
+     other.lacuna                   552
+     opaque.bracket                 503
+     read.commodity                 490
+     other.divider                  468
+     func.who-tag-r567              442
+     func.who-tag                   237
+     func.what-slot-r537            204
+     func.classifier                155
+     func.pn-dedicant               154
+     num.frac-firm                  133
+     num.frac-unpinned              131
+     func.pn-weak                   116
+     func.who-tag-r572               93
+     func.ligature                   86
+     num.frac-weak                   78
+     read.commodity-NI               76
+     func.vessel-class               67
+     num.frac-unpriced               57
+     other.rule                      56
+     read.operator                   55
+     opaque.role-who                 51
+     func.livestock                  36
+     func.commodity-slot             28
+     func.cult-slot-S3               20
+     func.sara2                      20
+     func.cult-slot-S1               17
+     func.cult-slot-S4               13
+     func.muster-head-r564           12
+     opaque.role-what                12
+     read.toponym                    12
+     func.adu                        10
+     func.cult-slot-S5                9
+     func.cult-slot-S6                8
+     func.cult-word                   8
+     num.weight                       8
+     other.sep                        8
+     func.cult-slot-S2                5
+     func.count-unit-r440             4
+     func.vessel-head-r565            4
+     func.what-label                  4
+     other.querymark                  4
+     opaque.role-fraction-sign        3
+     other.artifact                   3
+     read.cult-title-slot             3
+     func.cult-slot-S7                1
+     num.tally                        1
+
+==============================================================================
+4.  PER-SITE AND PER-REGISTER RENDERING COVERAGE (D0, all tokens)
+==============================================================================
+
+  site   lexN   READ-rend%   FUNC-lab%   role-tag%   [[opaque]]%   numerals
+  --------------------------------------------------------------------------
+  HT      2223       16.8       70.5        2.2         10.5       1068
+  KH       449       30.5       49.7        1.6         18.3        234
+  ZA       221       14.5       64.3        0.0         21.3        148
+  PH       129       13.2       57.4        3.9         25.6         65
+  REST     588       12.9       67.9        1.0         18.2        190
+
+  register        lexN   READ-rend%   FUNC-lab%   role-tag%   [[opaque]]%
+  --------------------------------------------------------------------------
+  LEDGER(TAB)     2174       26.9       54.3        0.1         18.7
+  SEALING(W)      1064        2.2       89.8        5.9          2.1
+  OBJECT/CULT(Z)   372        7.8       72.0        0.0         20.2
+
+  (Cross-check r572 Sec.5: same shape -- in edition 2 the W-series
+   sealing register is FUNCTION-dominated: the validated tag stream
+   (KU/KA/RO/ZE/SI) is FUNCTION-labelled; the unvalidated remainder
+   keeps the role-tag {WHO-tag°}; and the naked [[..]] mass is now
+   mostly tablet-side -- unread *NNN-compounds, the hapax name tail,
+   and the sigla homographs of W-validated types (split-profile).
+   Differences vs r572's READ/FUNC/OPQ table: D0-vs-D1 universe +
+   the NI promotion + the role-tag subdivision; all stated above.)
+
+==============================================================================
+5.  DOCUMENT-HEADER INSTRUMENTS (genre / damage / closure / gate)
+==============================================================================
+
+  genre census (gate-corrected, used in headers):
+     SEAL_TAG           854
+     LEDGER             217
+     LIBATION           196
+     UNCLASSIFIABLE     164
+     SEAL_WHAT          123
+     NAMED_ALLOC         83
+     SEAL_WHO            45
+     MUSTER              17
+     MIXED               11
+     SEAL_OTHER           5
+     LABEL_TAG            3
+     TOTAL_ONLY           2
+     ARREARS              1
+
+  damage bands (r547, used in headers): INTACT=1188  LIGHT=29  MODERATE=56  HEAVY=211  GUTTED=237
+
+  closure statuses written into headers: 34 documents carry a
+  KU-RO section status (CLOSES / NEAR-MISS / does NOT close /
+  untestable).  The r527 26/16 census is reproduced above; gated-ZA
+  documents additionally analysed under the corrected register: ['ZA15b']
+
+  ZA ID-series gate: the 44 ^ZA<number>[ab]?$ records are rendered as
+  TABLETS with the support mistag flagged in their headers, and their
+  genre is computed on the corrected support (r529/r534/r553).
+
+  fully-blank records (nothing renderable at all): 13;
+  records with NO content token (only lacunae/structure shown): 50
+  (r547: 50 docs corpus-wide carry no readable content token; the
+   rendering still SHOWS their lacuna structure where any exists.)
+
+==============================================================================
+6.  SAMPLE RENDERINGS -- the five canonical spot-checks + TY2 + one
+    validated-tag Wa nodule (the edition-2 additions)
+==============================================================================
+  (rendered exactly as in CORPUS_TRANSLATION.md, then verified against
+   the published record of each document)
+
+------------------------------------------------------------------------------
+  HT13  ·  Haghia Triada  ·  Tablet  ·  LMIB  ·  genre NAMED_ALLOC  ·  damage LIGHT
+  Closure (r527): NEAR-MISS — KU-RO 130+1/2 vs sum 131 (residual -1/2; counted as closing in the 61.5% headline)
+  Summary: Named-allocation roster; 6 quantified entry-line(s); commodities: WINE; total NEAR-MISS at 130+1/2 (residual -1/2).
+  Original (transliteration) vs rendering:
+     1| KA-U-DE-TA VIN 𐄁 TE 𐄁
+      | {PN: KA-U-DE-TA} WINE · {commodity-class*: TE} ·
+     2| RE-ZA 5 ¹⁄₂
+      | {PN: RE-ZA} 5 1/2
+     3| TE-TU 56
+      | {PN: TE-TU} 56
+     4| TE-KI 27 ¹⁄₂
+      | {PN: TE-KI} 27 1/2
+     5| KU-ZU-NI 18
+      | {PN: KU-ZU-NI} 18
+     6| DA-SI-*118 19
+      | [[DA-SI-*118]] 19
+     7| I-DU-NE-SI 5
+      | {PN: I-DU-NE-SI} 5
+     8| KU-RO 130 ¹⁄₂
+      | TOTAL 130 1/2
+
+------------------------------------------------------------------------------
+  HT31  ·  Haghia Triada  ·  Tablet  ·  LMIB  ·  genre NAMED_ALLOC  ·  damage MODERATE
+  Summary: Named-allocation roster; 9 quantified entry-line(s).
+  Original (transliteration) vs rendering:
+     1| 𐄁 TI-SA 𐄁 PU-KO 𐄁 *410-VS 𐝫
+      | · {PN: TI-SA} · {PN: PU-KO} · {vessel-class: *410-VS | r505} <...>
+     2| 5
+      | 5
+     3| *815-QA-PA₃ 10
+      | {vessel-class head: *815-QA-PA₃ | r565 HT31-scope} 10
+     4| *415-VS-SU-PU 10
+      | {vessel-class: *415-VS-SU-PU | r505} 10
+     5| *416-VS-KA-RO-PA₃ 10
+      | {vessel-class: *416-VS-KA-RO-PA₃ | r505} 10
+     6| SA-JA-MA 30
+      | {PN: SA-JA-MA} 30
+     7| 10
+      | 10
+     8| KI-DE-MA-*323-NA
+      | [[KI-DE-MA-*323-NA]]
+     9| *815 400
+      | {vessel-class head: *815 | r565 HT31-scope} 400
+    10| *815-SU-PA₃-RA 300
+      | {vessel-class head: *815-SU-PA₃-RA | r565 HT31-scope} 300
+    11| *815-PA-TA-QE 3000
+      | {vessel-class head: *815-PA-TA-QE | r565 HT31-scope} 3000
+
+------------------------------------------------------------------------------
+  HT88  ·  Haghia Triada  ·  Tablet  ·  LMIB  ·  genre MIXED  ·  damage INTACT
+  Closure (r527): CLOSES — KU-RO 6 = entry sum (local model, 6 addend(s))
+  Summary: Mixed account (ARREARS+NAMED_ALLOC); 9 quantified entry-line(s); commodities: FIGS+PERSONNEL; header op.: A-DU; total CLOSES at 6.
+  Original (transliteration) vs rendering:
+     1| A-DU VIR+KA 20
+      | {header: toponym-or-operator, unresolved | r544} PERSONNEL{gang-total +KA | r513} 20
+     2| RE-ZA 6
+      | {PN: RE-ZA} 6
+     3| NI 𐄁 KI-KI-NA 7
+      | FIGS · {PN: KI-KI-NA} 7
+     4| KI-RO 𐄁
+      | OWED/DEFICIT ·
+     5| KU-PA₃-PA₃ 1
+      | {PN: KU-PA₃-PA₃} 1
+     6| KA-JU 1
+      | {PN: KA-JU} 1
+     7| KU-PA₃-NU 1
+      | {PN: KU-PA₃-NU} 1
+     8| PA-JA-RE 1
+      | {PN: PA-JA-RE} 1
+     9| SA-MA-RO 1
+      | {PN: SA-MA-RO} 1
+    10| DA-TA-RE 1
+      | {PN: DA-TA-RE} 1
+    11| KU-RO 6
+      | TOTAL 6
+
+------------------------------------------------------------------------------
+  ZA15a  ·  Zakros  ·  Tablet [mistag corrected, r534]  ·  no period stamp  ·  genre LEDGER  ·  damage INTACT
+  Summary: Ledger; 8 quantified entry-line(s).
+  Original (transliteration) vs rendering:
+     1| *47-KU-NA SA-VIN
+      | [[*47-KU-NA]] SA-WINE{commodity-slot}
+     2| QE-SI-ZU-E 57
+      | {PN: QE-SI-ZU-E} 57
+     3| I-TI-NI-SA 10
+      | {PN: I-TI-NI-SA} 10
+     4| ME-VIN
+      | ME-WINE{commodity-slot}
+     5| MI-ZA-SE 3
+      | {PN: MI-ZA-SE} 3
+     6| *28B-NU-MA-RE 6
+      | {PN?: *28B-NU-MA-RE} 6
+     7| SI-PI-KI 2 ¹⁄₂
+      | {PN: SI-PI-KI} 2 1/2
+     8| JA-SA-MU 5
+      | {PN?: JA-SA-MU} 5
+     9| SA-MI-DA-E 4
+      | {PN: SA-MI-DA-E} 4
+    10| *363-KE-MA-SE 5
+      | [[*363-KE-MA-SE]] 5
+
+------------------------------------------------------------------------------
+  IOZa2  ·  Iouktas  ·  Stone vessel  ·  no period stamp  ·  genre LIBATION  ·  damage HEAVY
+  Summary: Libation/cult text: r462 formula slots present: S1 invocation, S2 place-dedicand, S3 deity-vocative, S4 predicate, S5 petition, S6 closing, S7 extended-close.
+  Original (transliteration) vs rendering:
+     1| A-TA-I-*301-WA-JA 𐄁 JA-DI-KI-TU 𐄁 JA-SA-SA-RA-ME 𐄁 U-NA-KA-NA-SI 𐄁 I-PI-NA-MA 𐄁
+      | ⟨S1 invocation: A-TA-I-*301-WA-JA⟩ · ⟨S2 place-dedicand: JA-DI-KI-TU⟩ · ⟨S3 deity-vocative: JA-SA-SA-RA-ME⟩ · ⟨S4 predicate: U-NA-KA-NA-SI⟩ · ⟨S5 petition: I-PI-NA-MA⟩ ·
+     2| SI-RU-TE 𐄁 TA-NA-RA-TE-U-TI-NU 𐄁 I 𐄁
+      | ⟨S6 closing: SI-RU-TE⟩ · ⟨S7 extended-close: TA-NA-RA-TE-U-TI-NU⟩ · [[I]] ·
+
+------------------------------------------------------------------------------
+  TY2  ·  Tylissos  ·  Tablet  ·  no period stamp  ·  genre MUSTER  ·  damage HEAVY
+  Summary: Personnel muster; 11 quantified entry-line(s); commodities: PERSONNEL.
+  Original (transliteration) vs rendering:
+     1| *309B-*34-PU-PI 500
+      | {muster-category head: *309B-*34-PU-PI | r564 TY2-scope} 500
+     2| *309 290
+      | {muster-category head: *309 | r564 TY2-scope} 290
+     3| *309B-KI-PU 50
+      | {muster-category head: *309B-KI-PU | r564 TY2-scope} 50
+     4| *309-DA-PU 10
+      | {muster-category head: *309-DA-PU | r564 TY2-scope} 10
+     5| PA-DA-RU *309-JU-KI 100
+      | {PN: PA-DA-RU} {muster-category head: *309-JU-KI | r564 TY2-scope} 100
+     6| *309-RI-JU
+      | {muster-category head: *309-RI-JU | r564 TY2-scope}
+     7| *309 6
+      | {muster-category head: *309 | r564 TY2-scope} 6
+     8| VIR+[?] 82
+      | PERSONNEL(+unread-adjunct) 82
+     9| *309C-DA-JU 17
+      | {muster-category head: *309C-DA-JU | r564 TY2-scope} 17
+    10| *309C-RU-KA 30
+      | {muster-category head: *309C-RU-KA | r564 TY2-scope} 30
+    11| *309-RI-WA-JU 160
+      | {muster-category head: *309-RI-WA-JU | r564 TY2-scope} 160
+    12| *309B-RI-JU 250
+      | {muster-category head: *309B-RI-JU | r564 TY2-scope} 250
+    13| *309B
+      | {muster-category head: *309B | r564 TY2-scope}
+    14| 𐝫
+      | <...>
+
+------------------------------------------------------------------------------
+  HTWa1032  ·  Haghia Triada  ·  Nodule  ·  LMIB  ·  genre SEAL_TAG  ·  damage INTACT
+  Summary: Sealing: identity tag RO (WHO system, r464); tag class VALIDATED as WHO-instrument category-tag (non-person stratum, r567/r572); quantity off-text (sealed object); denotation undetermined.
+  Original (transliteration) vs rendering:
+     1| RO
+      | {WHO-tag: RO | r567}
+
+  SPOT-CHECK VERIFICATION:
+  HT13  -- wine ledger: VIN->WINE; TE renders {commodity-class*} (r537,
+           kept: the r572 rider did NOT bank TE as a WHO-tag); entry
+           heads {PN}; KU-RO 130 1/2 vs sum 131 -> NEAR-MISS -1/2,
+           matching r527's published HT13 row (PURE-FRACTIONAL, -1/2).
+  HT31  -- vessel tablet: *410-VS etc render {vessel-class} (r505);
+           NEW IN EDITION 2: the four *815-family tokens render as
+           {vessel-class head | r565 HT31-scope} braces (edition 1:
+           [[..]]); the large round quantities (400/300/3000) render
+           as numerals; the lacuna and MODERATE band flagged.
+  HT88  -- A-DU header {header: toponym-or-operator, unresolved} (r544);
+           VIR+KA -> PERSONNEL{gang-total} (r513); NI -> FIGS; KI-RO ->
+           OWED/DEFICIT heading the deficit block; KU-RO 6 = 6x1 CLOSES.
+  ZA15a -- register-corrected ZA tablet (r534): rendered as a LEDGER;
+           wine-modifier tokens render as commodity-slots (SA-VIN);
+           I-TI-NI-SA is rendered {PN} -- NOT the pre-audit 'Itanos'
+           toponym gloss (outside the r466 anchor set).
+  IOZa2 -- the type-specimen libation text: full slot chain S1->S7
+           rendered as ⟨slot⟩ labels incl. ⟨divine-title:
+           JA-SA-SA-RA-ME⟩ with NO theonym gloss (r462; r518).
+  TY2   -- NEW IN EDITION 2: the *309-family muster paradigm renders
+           as {muster-category head | r564 TY2-scope} braces (edition
+           1: [[..]]); bare *309 upgraded from its r440 count-unit
+           label to the family-head label (label-only -- FUNCTION in
+           both editions); PERSONNEL adjunct + quantities unchanged.
+  HTWa1032 -- NEW IN EDITION 2: the standalone validated tag
+           renders as a {WHO-tag: X | r567 or r572} FUNCTION brace
+           with NO degree-mark (edition 1: {WHO-tag°: X}); the
+           header summary states the validated class and that the
+           denotation stays undetermined.  TAB-side homographs of
+           the same sign remain [[..]] (split-profile).
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+  CORPUS_TRANSLATION.md (EDITION 2) renders all 1721 inscriptions
+  (3610 lexical + 1705 numeral tokens, D0 universe) under the
+  coverage-v3 evidence tiers, with every convention cited and counted.
+  The accounting layer reproduces r553 v2 EXACTLY and folds in the
+  r572 v3 movements token by token, all anchors PASS: TOKENS 3591 =
+  15.9% READ / 68.1% FUNCTION / 16.0% OPAQUE at D1 (v2: 31.4% OPAQUE);
+  sealing-register opacity 8.0% (v2: 58.3%).  The rendering layer's
+  visible coverage is 17.6% READ-rendered, 66.6% FUNCTION-labelled,
+  1.8% opaque-but-role-tagged, 13.9% fully opaque.  553 tokens changed
+  rendering vs edition 1 (delta census, Sec. 3): the validated
+  WHO-instrument tags (r567/r572), the r564/r565 family heads, and
+  the r440 count-unit restoration -- plus 2 label-only
+  refinements (bare *309 on TY2).  READ did not grow by a single
+  token: every edition-2 gain is a ROLE, not a reading; denotations
+  stay undetermined; the firewall held (no theonyms, no unanchored
+  toponyms, no affiliation).  What is translated is what the program
+  can defend; what is labelled is what it can place; what is double-
+  bracketed is what it cannot.
+
+==============================================================================
+END OF R573
+==============================================================================
