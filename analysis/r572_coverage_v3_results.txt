@@ -1,0 +1,589 @@
+==============================================================================
+R572 -- COVERAGE SCORECARD V3
+       the post-assault reckoning: v2 reproduced exactly; the r564-
+       r571 outcomes folded in one change at a time; the r567 rider
+       (SI/TE/I/TA/A/O) adjudicated; the definitive v3 table
+==============================================================================
+
+Corpus : E:/OneDrive/Coding/LinA/data/lineara.xyz/inscriptions.json  (1721 records)
+Seed=572; bootstrap B=2000 document-clustered (physical documents, face
+letters merged); rider simulations B=2000; stdlib only; deterministic.
+
+TIERS (R490, unchanged): READ = defensible phonetic/semantic VALUE
+(standard scholarly readings only); FUNCTION = recovered ROLE/SLOT, no
+value; OPAQUE = neither.  R464 numeral guard + ZA ID-series gate + r547
+D1 damage rule active throughout.  FIREWALL: every v3 movement enters
+FUNCTION -- READ is not grown by any step; no reading, no gloss, no
+affiliation claim anywhere in this round.
+
+SPLIT-PROFILE CONVENTION (new to v3, stated up front): the r567/r572
+WHO-tag validations are REGISTER-SCOPED -- the banked class covers the
+W-register standalone tag stream only.  v3 therefore assigns tiers at
+TOKEN level for those types: W-register tokens FUNCTION, tablet-sigla
+homographs stay OPAQUE.  At TYPE level the validated types move with a
+split-profile annotation (the r567 published convention).  Everything
+else in the table remains strictly type-level, as in v1/v2.
+
+==============================================================================
+1.  V2 EXACT REPRODUCTION + INSTRUMENT ANCHORS (stop-the-line gate)
+==============================================================================
+
+  Every instrument is re-derived fresh and checked against published
+  figures (R490 v1; r537; r547; r534/r543 gates; r553 v2; r567 frame;
+  r559/r561 residue).  ANY failure invalidates the round.
+
+  [PASS] v1 TYPE 1252=81/897/274
+  [PASS] v1 TOKEN 3610=570/1631/1409 (+1705 numerals)
+  [PASS] v1 SIGN 305=120/92/93 (59 syll/129 logo/117 star)
+  [PASS] v1 SIGN occurrences 4777/6257
+  [PASS] v1 DOC 1721=59/1518/144
+  [PASS] v1 GENRES LIB 238 / LED 191 / UNC 154 / ST 854
+  [PASS] ZA gate 44 records (Zakros x 'Stone vessel')
+  [PASS] r543 gate: strict 1698 / ADMIN 1515 / TABxSV 44
+  [PASS] r537 moves: 21 opaque in v1; token sum 280
+  [PASS] r537 slot @D0: types 81/918/253, tokens 570/1911/1129
+  [PASS] r547 D1: types 1237 @6.5/71.4/22.1; tokens 3591 @15.9/44.9/39.2
+  [PASS] r547 D2: types 871 @8.6/67.7/23.7; tokens 2648 @15.5/45.2/39.3
+  [PASS] V2 TYPE 1237 = 81/904/252
+  [PASS] V2 TOKEN 3591 = 570/1893/1128
+  [PASS] V2 SIGN 291 = 120/86/85; READ signs carry 85.8 pct of occurrences
+  [PASS] V2 DOC 60/1508/153
+  [PASS] V2 bound: floor 183+25=208 types / 233 tokens; reach 44 / 895
+  [PASS] token walk == V2 denominators (3591 lex / 1675 num)
+  [PASS] V2 SEALING 1064 lex / 620 opaque (58.3%); HT 2216 / 812 (36.6%)
+  [PASS] r567 bench frame: 858 records; single-sign 18 types / 820 tokens
+  [PASS] r567 bench volumes KU 151 KA 149 SI 92 RO 88 ZE 40 TE 25 I 25 TA 12 A 3 O 3; syllabic total 589
+  [PASS] r567 person-dossier sizes [8,6,5,1,1,1,1]
+  [PASS] r567 null: n_pn 349; inventory 48; ZE floor .00134; KU .0630; KA .0523; RO .0067
+  [PASS] r567 WHO-4 recount: 442 W-register (428 bench + 14 off-bench); 38 TAB sigla; 1 other (Zb)
+  [PASS] rider SI: norm-walk bench == exact-string bench (92)
+  [PASS] rider TE: norm-walk bench == exact-string bench (25)
+  [PASS] rider I: norm-walk bench == exact-string bench (25)
+  [PASS] rider TA: norm-walk bench == exact-string bench (12)
+  [PASS] rider A: norm-walk bench == exact-string bench (3)
+  [PASS] rider O: norm-walk bench == exact-string bench (3)
+  [PASS] r559 stream: lex 3591 / num 1675; repeated n-grams 11
+  [PASS] r559 residue 938 = PN 701 / OO 228 / READ 7 / FU 2
+  [PASS] r559 OO = 228 tokens / 204 types; by register 160/32/8/28
+
+  ALL 33 ANCHORS PASS (r553 matched 15/15, r560 16/16; r572 holds
+  the line).  v2 is reproduced EXACTLY; the r567 bench frame, the
+  WHO-4 register census (442/38/1), the generative-null parameters
+  and the r559/r561 open-and-opaque residue all census-match their
+  published sources.  The v3 integration starts from a certified
+  baseline.
+
+  V2 BASELINE (r553, slot granularity, D1):
+    TYPES  1237 = 81 READ (6.5%) / 904 FUNCTION (73.1%) / 252 OPAQUE (20.4%)
+    TOKENS 3591 = 570 READ (15.9%) / 1893 FUNCTION (52.7%) / 1128 OPAQUE (31.4%)
+    SIGNS  291 = 120 READ (41.2%) / 86 FUNC / 85 OPAQUE; READ signs carry 85.8% of occ
+    DOCS   1721 = 60 READ / 1508 FUNCTION / 153 OPAQUE
+
+==============================================================================
+2.  THE RIDER ADJUDICATION -- SI / TE / I / TA / A / O on the
+    W-register (the round's one piece of new testing)
+==============================================================================
+
+  r567 validated KU/KA/RO/ZE as WHO-INSTRUMENT CATEGORY-TAGS and
+  flagged (did NOT bank) a rider: the same mechanism plausibly extends
+  to the remaining repeated single-sign bench tags SI/TE/I/TA/A/O
+  (160 further bench tokens).  r572 adjudicates that rider with
+  r567's PRE-REGISTERED instrument, unchanged: the per-tag volume
+  exceedance against the party-clustered onomasticon generative null
+  (r567 H3-H6 design), seed 572, B=2000, BH over the six.
+
+  SPLIT-PROFILE DISCIPLINE (all six are live syllabograms): only the
+  STANDALONE W-register tag tokens are in scope.  In-word tokens and
+  tablet sigla are untouched whatever happens here.  TWO of the six
+  (TE, O) are r537-validated WHAT-slot types already counted FUNCTION
+  in v2 -- for them a PASS sharpens the W-stream label (adds the
+  WHO-instrument category-tag badge to the tag stream) but moves ZERO
+  coverage; only SI / I / TA / A (v2-OPAQUE) can move tokens.
+
+  2a. CENSUS (register partition of every standalone token; the norm-
+      walk and the r567 exact-string census agree on the bench --
+      anchor-checked above):
+      tag  corpus  bench  off-bench-W  TAB  other   v2 tier
+      SI   118     92     1            21   4       OPAQUE
+            off-bench row: KNZb4          Zb  Knossos
+            off-bench row: PKZa10         Za  Palaikastro
+            off-bench row: PKZa10         Za  Palaikastro
+            off-bench row: PKZa12         Za  Palaikastro
+            off-bench row: ZAWb37         Wb  Zakros
+      TE   58      25     3            27   3       FUNCTION (r537 slot-validated)
+            off-bench row: KNWc48         Wc  Knossos
+            off-bench row: PEZg6          Zg  Petras
+            off-bench row: PHWb36         Wb  Phaistos
+            off-bench row: PKZa18         Za  Palaikastro
+            off-bench row: SAMWa1         Wa  Samothrace
+            off-bench row: ANZb1          Zb  (none)
+      I    39      25     0            9    5       OPAQUE
+            off-bench row: HTZf165        Zf  Haghia Triada
+            off-bench row: IOZa2          Za  Iouktas
+            off-bench row: KANZa1         Za  Kannia
+            off-bench row: PKZa14         Za  Palaikastro
+            off-bench row: PLZf1          Zf  Platanos
+      TA   29      12     0            15   2       OPAQUE
+            off-bench row: PLZf1          Zf  Platanos
+            off-bench row: THEZg5         Zg  Thera
+      A    25      3      0            16   6       OPAQUE
+            off-bench row: KANZa1         Za  Kannia
+            off-bench row: PEZb7          Zb  Petras
+            off-bench row: PEZb8          Zb  Petras
+            off-bench row: PKZa11         Za  Palaikastro
+            off-bench row: SIZg1          Zg  Sitia
+            off-bench row: SYZa12         Za  Syme
+      O    17      3      12           2    0       FUNCTION (r537 slot-validated)
+            off-bench row: KHWc2001       Wc  Khania
+            off-bench row: KHWc2002       Wc  Khania
+            off-bench row: KHWc2033       Wc  Khania
+            off-bench row: KHWc2034       Wc  Khania
+            off-bench row: KHWc2035       Wc  Khania
+            off-bench row: KHWc2101       Wc  Khania
+            off-bench row: KHWc2104       Wc  Khania
+            off-bench row: KHWc2105       Wc  Khania
+            off-bench row: KHWc2110       Wc  Khania
+            off-bench row: KHWc2115       Wc  Khania
+            off-bench row: KHWc2118       Wc  Khania
+            off-bench row: KNWc42         Wc  Knossos
+
+  2b. DETERMINISTIC ANCHORS (r567 A1/A2 applied to the six):
+      A1' one codepoint per tag across all standalone tokens: CONFIRMED
+        SI  -> U+10624 x118
+        TE  -> U+10603 x58
+        I   -> U+1061A x39
+        TA  -> U+10633 x29
+        A   -> U+10607 x25
+        O   -> U+10635 x17
+      variant-letter census: {'TA₂': 3, 'AU': 3}
+      (TA2 / A2-class ids exist in the SIGNARY as distinct signs with
+      their own codepoints and their own types -- e.g. TA2 is itself an
+      r537-moved type -- so delimitation by exact match is unaffected;
+      no standalone variant-lettered token shadows any of the six.)
+      A2' bench slot grammar (sole / numeral-free / outside the
+      HTWa1019-1024 transition zone), per tag:
+        SI  n=92  sole=92  num=0  tz=0  -> CONFIRMED
+        TE  n=25  sole=25  num=0  tz=0  -> CONFIRMED
+        I   n=25  sole=25  num=0  tz=0  -> CONFIRMED
+        TA  n=12  sole=12  num=0  tz=0  -> CONFIRMED
+        A   n=3   sole=3   num=0  tz=0  -> CONFIRMED
+        O   n=3   sole=3   num=0  tz=0  -> CONFIRMED
+
+  2c. PRE-REGISTRATION (declared before any simulation was drawn):
+      R1-R6, one primary per tag (R1=SI, R2=TE, R3=I, R4=TA, R5=A,
+      R6=O).  CLAIM under test (the person-model's): the tag's bench
+      volume is generable by a person-anchored process calibrated on
+      attested party behaviour.  NULL (r567 H3-H6, verbatim): parties
+      are persons; initials ~ multinomial over the HT PN-initial type
+      shares (n_pn=349, inventory 48, Laplace alpha=0.5); party
+      volumes ~ resample of the bench person-dossier sizes [8, 6, 5, 1, 1, 1, 1];
+      parties generated until the observed syllabic tag-token total
+      (589) is reached (overshoot allowed -- conservative).  Statistic:
+      simulated tokens in the tag's initial bin; p = (1 + #sims >=
+      observed bench count) / (B+1), B=2000, seed 572.  PASS(non-person
+      volume) <= .05 after BH over the six.  Robustness curve: party
+      volumes scaled x m in {1,2,3,5,8,13,21} (m* = smallest m with
+      p > .05); smoothing sensitivity alpha=1.0; damage sensitivity:
+      exceedance re-evaluated at the D2-surviving bench volume (the
+      as-preserved floor under the harsh rule).
+      POWER (declared): the instrument KILLS person-generation only at
+      LARGE volumes.  For A (obs 3, null expectation ~42) and O
+      (obs 3, ~4) a FAIL means 'person-generable volume', NOT
+      'person-tag confirmed' -- an honest registered outcome.
+      ADJUDICATION RULE (registered): tag T banks the label
+      'WHO-INSTRUMENT CATEGORY-TAG (non-person stratum), r572-
+      validated' iff A1'+A2' CONFIRM for T AND its exceedance primary
+      survives BH AND r567-H2 shows no abbreviation support (H2 was
+      computed over these very ten pairs in r567: rho=+0.196,
+      p_pos=0.2957 -> NO-SUPPORT; quoted, not re-run).  Banked tags
+      move their W-register standalone tokens (bench + off-bench W)
+      OPAQUE -> FUNCTION; tablet sigla stay OPAQUE (split-profile).
+
+  2d. TEST RESULTS (per-tag exceedance p by party-volume multiplier m;
+      null expectation E[bin] at m=1 shown for scale):
+      tag  obs  E[bin]  m=1      m=2      m=3      m=5      m=8      m=13     m=21     m*
+      SI   92   21.3    0.0005   0.0015   0.0030   0.0130   0.0360   0.0825   0.1454   m*=13
+      TE   25   10.3    0.0515   0.1000   0.1159   0.2304   0.1534   0.1149   0.0780   m*=1
+      I    25   21.3    0.3563   0.3548   0.3403   0.4498   0.2999   0.2289   0.1574   m*=1
+      TA   12   16.6    0.6662   0.6562   0.5237   0.3728   0.2859   0.3468   0.2289   m*=1
+      A    3    41.8    0.9995   0.9935   0.9885   0.9320   0.8166   0.6527   0.4803   m*=1
+      O    3    3.9     0.4263   0.2679   0.3148   0.2229   0.1424   0.1039   0.0770   m*=1
+
+      BH over the six primaries (q=.05):
+      tag  raw p     BH-adj p  survives
+      SI   0.0005    0.0030    YES
+      TE   0.0515    0.1544    no
+      I    0.3563    0.6394    no
+      TA   0.6662    0.7994    no
+      A    0.9995    0.9995    no
+      O    0.4263    0.6394    no
+
+      sensitivities: alpha=1.0 smoothing at m=1: SI 0.0005  TE 0.0480  I 0.3383  TA 0.6612  A 1.0000  O 0.4508
+      D2 as-preserved bench volumes: SI 92  TE 25  I 25  TA 12  A 3  O 3
+      exceedance at D2 volumes (m=1): SI 0.0005  TE 0.0445  I 0.3643  TA 0.6567  A 1.0000  O 0.4288
+      companion (descriptive, not BH-counted): the SHORTFALL side --
+      P(bin <= obs) at m=1: SI 1.000  TE 0.958  I 0.675  TA 0.375  A 0.001  O 0.589
+      A's shortfall is itself informative: A is the LARGEST name-
+      initial class at HT (26/349) yet carries only 3 bench tags --
+      the person-abbreviation model OVER-predicts A ~14x, echoing
+      r567-H2's corpus-wide null coupling (rho=+0.196, NO-SUPPORT).
+
+  2e. SELF-SKEPTIC (r567 checklist applied to the passes):
+      * SATURATION: no registered statistic uses the saturated bench
+        feature vector (96.2% modal, r566/r567 5b) -- the exceedance
+        axis is sign identity vs the EXTERNAL name stock.
+      * CATALOGUE ORDER: VOID (r566: bench numbering content-sorted);
+        no test here uses ID order, adjacency, or block structure.
+      * DAMAGE: volumes are as-preserved floors; lacuna-only records
+        excluded; the D2 harsh-rule floors move no verdict (table
+        above); single findspot/context -> no differential-
+        preservation mechanism across types (r567 5d).
+      * SELECTION CIRCULARITY: the six were NOT selected for size --
+        they are the pre-registered COMPLEMENT of r567's four (the
+        rest of the repeated syllabic stock, named in r567's rider
+        before any r572 computation).  The exceedance is a model-fit
+        statement; small tags get honest FAILs (A, O, TA below).
+      * CLUSTERING: the null generates volumes in party-sized lumps
+        (r540-V2 lesson); bench statistics use HT bench volumes only
+        (off-bench W rows never inflate a bench count).
+      * ANCHOR-LABEL CAVEAT (r567 5i): the 'person' pole rests on the
+        r460/r464 reading of the multi-sign head blocks; the banked
+        wording is against the r556 WHO-instrument frame, non-person
+        stratum defined by the statistics, not by any reading.
+
+  2f. PER-TAG VERDICTS (registered rule applied):
+      SI   VALIDATED CLASS -- WHO-INSTRUMENT CATEGORY-TAG (non-person stratum,
+        r572-validated); moves 93 W-register tokens (92 bench + 1 off-
+        bench W) OPAQUE -> FUNCTION; 21 TAB sigla + 4 other stay OPAQUE
+        (split-profile).
+      TE   NOT BANKED (exceedance BH-adj p=0.154 > .05 (volume person-generable at m=1)) -- stays FUNCTION (r537); the WHO-slot description remains
+        descriptive (r537-SUGGESTIVE tier), unmoved.
+      I    NOT BANKED (exceedance BH-adj p=0.639 > .05 (volume person-generable at m=1)) -- stays OPAQUE; the WHO-slot description remains
+        descriptive (r537-SUGGESTIVE tier), unmoved.
+      TA   NOT BANKED (exceedance BH-adj p=0.799 > .05 (volume person-generable at m=1)) -- stays OPAQUE; the WHO-slot description remains
+        descriptive (r537-SUGGESTIVE tier), unmoved.
+      A    NOT BANKED (exceedance BH-adj p=1.000 > .05 (volume person-generable at m=1)) -- stays OPAQUE; the WHO-slot description remains
+        descriptive (r537-SUGGESTIVE tier), unmoved.
+      O    NOT BANKED (exceedance BH-adj p=0.639 > .05 (volume person-generable at m=1)) -- stays FUNCTION (r537); the WHO-slot description remains
+        descriptive (r537-SUGGESTIVE tier), unmoved.
+
+      RIDER OUTCOME: 1 of 6 tags pass the exceedance+anchors gate
+      (SI); coverage-moving: SI (TE/O passes, if any, are label-
+      only).  The honest headline: the rider does NOT sweep all 160
+      tokens -- only the tags whose volumes exceed any person-
+      generable configuration move; the failed tags stay exactly
+      where v2 put them.
+
+==============================================================================
+3.  THE V3 INTEGRATION -- one change at a time, every delta attributed
+==============================================================================
+
+  STEP (a) -- V2 CORRECTIONS (banked-status restorations; NOT assault
+  deltas).  The assault surfaced two r440 bank rows that R490's
+  FUNCTION_STAR curation omitted:
+
+    *317 : v2 classed it OPAQUE ('undeciphered *NNN (no catalogued referent)')
+           occ@D1=2 on 1 doc(s); in R490.FUNCTION_STAR: False
+    *327 : v2 classed it OPAQUE ('undeciphered *NNN (no catalogued referent)')
+           occ@D1=2 on 2 doc(s); in R490.FUNCTION_STAR: False
+    r440 evidence (r440_count_unit_class_consolidation_results.txt):
+      line 37 : '*317  4  2  2  1  1  2  0  4  0  CONFIRMED   2'
+      line 149: '*317  strength=2  [SA+num=2, WB=2] LinA-innov(*300+)'
+      line 46 : '*327  2  2  2  1  0  1  0  2  0  PURE-COUNT-UNIT  1'
+      line 371: PURE count-units list includes *327
+    restatements: r571 ('#6 *317 r440 bank restated'); r568 ('*327:
+    r440 banked PURE-COUNT-UNIT').  R490's set includes OTHER members
+    of the same r440 strength bands (*308, *21M, *23M... from the
+    PURE list; *307, *309, *86... from the strength-2 list), so the
+    omission of *317/*327 is curation inconsistency, not a judgment
+    call the table can stand on.  ADJUDICATION: v2 counted both
+    OPAQUE -> that was an ERROR against the program's own bank; v3
+    CORRECTS it (bank restoration).  Scope: the STANDALONE types only
+    -- the r571 split-profile delimitation ('no claim transfers')
+    keeps the in-word hosts (*317-QE-*353; *327-JU) untouched:
+      *317-QE-*353   stays OPAQUE (in-word host, split-profile)
+      *323-*317      stays OPAQUE (in-word host, split-profile)
+      *327-JU        stays OPAQUE (in-word host, split-profile)
+
+  STEP (b) -- THE r567 WHO-TAG MOVEMENT (KU/KA/RO/ZE).  Banked label:
+  WHO-INSTRUMENT CATEGORY-TAG (non-person stratum of the sealing WHO
+  system), r567-validated (exceedance p=0.0005 at m=1 all four, BH-ok;
+  anchors A1/A2 deterministic; H2 NO-SUPPORT; H7: tag-KA separate from
+  VIR+KA).  Recounted from the corpus this round (anchor-checked):
+    KU : 153 W-register (151 bench + 2 off-bench W), 17 TAB sigla, 0 other
+    KA : 151 W-register (149 bench + 2 off-bench W), 17 TAB sigla, 1 other
+    RO : 92 W-register (88 bench + 4 off-bench W), 3 TAB sigla, 0 other
+    ZE : 46 W-register (40 bench + 6 off-bench W), 1 TAB sigla, 0 other
+    -> 442 W-register tokens move OPAQUE -> FUNCTION ('WHO-instrument
+    category-tag, r567-validated'); the 38 TAB sigla + 1 Zb vessel
+    token stay OPAQUE (split-profile: the tablet homographs were
+    never the attachment target).  TYPE level: the 4 types move with
+    the split-profile annotation (r567 published convention).
+
+  STEP (c) -- THE RIDER TAGS THAT PASSED (Section 2 verdicts):
+    SI : 93 W-register tokens move (92 bench + 1 off-bench W); 21 TAB + 4 other stay OPAQUE
+
+  STEP (d) -- THE r564/r565 FAMILY MOVEMENTS.  Convention adjudicated
+  honestly: r537-validated classes moved in v2, so round-validated
+  classes move in v3 -- WITH their confidence scopes carried into the
+  table note: *309-family = MUSTER-PARADIGM CATEGORY HEAD (r564; all
+  5 primaries BH-ok; HIGH confidence WITHIN a one-document scope:
+  TY2, Tylissos, MUSTER); *815-family = QUANTIFIED VESSEL-IDEOGRAM-
+  CLASS HEAD GROUP (r565; MODERATE confidence within one document:
+  HT31, HT, NAMED_ALLOC).
+    adjudicated type by type against the v2 ledger:
+      *309             occ@D1=2  already FUNCTION in v2 -- r440-banked count-unit head; NO delta
+      *309-DA-PU       occ@D1=1  MOVES (was OPAQUE)
+      *309-JU-KI       occ@D1=1  MOVES (was OPAQUE)
+      *309-RI-JU       occ@D1=1  MOVES (was OPAQUE)
+      *309-RI-WA-JU    occ@D1=1  MOVES (was OPAQUE)
+      *309B            occ@D1=1  MOVES (was OPAQUE)
+      *309B-*34-PU-PI  occ@D1=1  MOVES (was OPAQUE)
+      *309B-KI-PU      occ@D1=1  MOVES (was OPAQUE)
+      *309B-RI-JU      occ@D1=1  MOVES (was OPAQUE)
+      *309C-DA-JU      occ@D1=1  MOVES (was OPAQUE)
+      *309C-RU-KA      occ@D1=1  MOVES (was OPAQUE)
+      *815             occ@D1=1  MOVES (was OPAQUE)
+      *815-QA-PA3      occ@D1=1  MOVES (was OPAQUE)
+      *815-SU-PA3-RA   occ@D1=1  MOVES (was OPAQUE)
+      *815-PA-TA-QE    occ@D1=1  MOVES (was OPAQUE)
+    -> 14 types / 14 tokens move OPAQUE -> FUNCTION; the published
+    '12 + 4 tokens' resolve to 14 moved + 2 already-banked (the two
+    bare *309 tokens were r440-banked FUNCTION all along).
+
+  STEP (e) -- ANNOTATIONS ONLY, NOT MOVED (strict r490 convention).
+  Listed for the ledger; coverage delta ZERO by construction:
+    *336   (r570) 2 token(s) @D1, stays OPAQUE   -- embedding+locality annotations (2/228 OO tokens)
+    DE     (r568) 2 token(s) @D1, stays OPAQUE   -- slot re-verified; DATA-BOUNDED at occ=2
+    U-*49  (r569) 2 token(s) @D1, stays OPAQUE   -- sign-level refinement only (*49 = in-word member)
+    *335   (r571) 2 token(s) @D1, stays OPAQUE   -- measure-side direction; EXHAUSTED at occ=2
+    WI     (r571) 2 token(s) @D1, stays OPAQUE   -- powered negative (ordinary syllabogram; sigla)
+    TWE    (r571) 2 token(s) @D1, stays OPAQUE   -- standalone-only direction raw-PASS, BH-no; NOTED
+    *343   (r571) 1 token(s) @D1, stays OPAQUE   -- occ=1; formally EXHAUSTED
+
+  TYPE-level ledger (N=1237 throughout; slot granularity, D1):
+  step                                                   READ       FUNCTION       OPAQUE
+  ------------------------------------------------------------------------------
+  V2 (r553 baseline)                                81 ( 6.5%)    904 (73.1%)   252 (20.4%)
+  (a) + r440 bank restoration (*317, *327)          81 ( 6.5%)    906 (73.2%)   250 (20.2%)
+  (b) + r567 WHO-tags (442 W-tokens)                81 ( 6.5%)    910 (73.6%)   246 (19.9%)
+  (c) + rider passes (SI)                           81 ( 6.5%)    911 (73.6%)   245 (19.8%)
+  (d) + r564/r565 families == V3                    81 ( 6.5%)    925 (74.8%)   231 (18.7%)
+
+  TOKEN-level ledger (N=3591 lexical tokens throughout):
+  step                                                   READ       FUNCTION       OPAQUE
+  ------------------------------------------------------------------------------
+  V2 (r553 baseline)                               570 (15.9%)   1893 (52.7%)  1128 (31.4%)
+  (a) + r440 bank restoration (*317, *327)         570 (15.9%)   1897 (52.8%)  1124 (31.3%)   (OPAQUE -4)
+  (b) + r567 WHO-tags (442 W-tokens)               570 (15.9%)   2339 (65.1%)   682 (19.0%)   (OPAQUE -442)
+  (c) + rider passes (SI)                          570 (15.9%)   2432 (67.7%)   589 (16.4%)   (OPAQUE -93)
+  (d) + r564/r565 families == V3                   570 (15.9%)   2446 (68.1%)   575 (16.0%)   (OPAQUE -14)
+
+  ATTRIBUTION: (a) is a CORRECTION (+4 tokens FUNCTION -- belongs to
+  the v2 erratum line, not to the assault); (b) is THE mover (+442
+  tokens, -12.3 token-points of OPAQUE); (c) adds +93 tokens; (d)
+  adds +14 tokens across 2 one-document families; (e) adds zero by
+  the strict convention.  Denominators NEVER change (no new damage
+  rule, no new gate): every v3 share is v2-comparable line by line.
+
+==============================================================================
+4.  THE V3 SCORECARD (paper-citable; slot granularity, D1 damage rule)
+==============================================================================
+
+  granularity       N             READ           FUNCTION           OPAQUE
+  ----------------------------------------------------------------------------
+  SIGN            291        120 (41.2%)          91 (31.3%)        80 (27.5%)
+  TYPE           1237         81 ( 6.5%)         925 (74.8%)       231 (18.7%)
+                      boot 95% CI [ 6.5, 8.2]    [72.1,75.5]   [17.4,20.3]
+  TOKEN(lex)     3591        570 (15.9%)        2446 (68.1%)       575 (16.0%)
+                      boot 95% CI [13.7,18.1]    [65.9,70.4]   [14.5,17.5]
+  DOCUMENT       1721         60 ( 3.5%)        1508 (87.6%)       153 ( 8.9%)
+  ----------------------------------------------------------------------------
+  CI honesty note (r553, unchanged): TOKEN CIs are location-valid;
+  TYPE-share CIs are STABILITY BANDS (document resampling thins the
+  hapax tail, biasing the resampled type universe toward the high-
+  frequency tiers).  DOCUMENT row: unchanged from v2 -- FUNCTION-tier
+  moves cannot create fully-READ documents (verified: identical).
+  TOKEN(all content, 5266 = lex + 1675 numerals): READ 10.8% + QUANTITY
+  31.8% -> READ+QUANTITY = 42.6% of everything written (v2: 42.6%).
+
+  FUNCTION composition at TYPE level (925 types): 883 curated rule-
+  layer + 21 r537 slot-validated (cal. error 0.10-0.28) + 2 r440-
+  restored count-units (*317, *327) + 4 r567 WHO-instrument category-
+  tags (split-profile) + 1 r572 rider tag(s) (SI) + 14 single-
+  document family types (*309-family @TY2 [r564, HIGH-in-scope];
+  *815-family @HT31 [r565, MODERATE-in-scope]).
+
+  SPLIT-PROFILE REMAINDERS inside the OPAQUE token cell: 64 tokens
+  belong to W-validated types but sit on other registers (38 WHO-4
+  TAB sigla + 1 Zb; + 25 rider-tag sigla) -- carried OPAQUE by the strict convention.
+
+  THE V3 HEADLINE:
+    TYPES :  6.5% READ / 74.8% FUNCTION / 18.7% OPAQUE   (N=1237)
+    TOKENS: 15.9% READ / 68.1% FUNCTION / 16.0% OPAQUE   (N=3591)
+
+  SENSITIVITY BLOCK (each = the headline with ONE switch flipped):
+  variant                                              TOKEN R/F/O %
+  ----------------------------------------------------------------------------
+  v3 headline (split-profile, D1)                      15.9/68.1/16.0
+  wholesale types (sigla move too; r537 convention)    15.9/69.9/14.2
+  conservative: WHO-4 + corrections + families only    15.9/65.5/18.6
+  D2 harsh eroded-glyph rule                           15.5/73.1/11.4  (N=2648)
+  ----------------------------------------------------------------------------
+  The v3 OPAQUE token share sits at 11.4-18.6% across every variant.
+
+  SIGN-LEVEL LEDGER: v2 291 = 120 READ / 86 FUNCTION / 85 OPAQUE;
+  v3 moves the ROLE of 5 further star signs to FUNCTION (*317, *327 =
+  r440-restored count-units; *309B, *309C = r564 paradigm heads; *815
+  = r565 vessel-class head):
+    v3 SIGNS 291 = 120 READ (41.2%) / 91 FUNCTION (31.3%) / 80 OPAQUE (27.5%)
+    (KU/KA/RO/ZE/SI are syllabograms -- already READ at sign level;
+    the WHO-tag movement is invisible on this axis by construction.)
+
+==============================================================================
+5.  PER-REGIME / PER-SITE COVERAGE, V2 -> V3 (token level, D1)
+==============================================================================
+
+  5a. BY REGISTER (generalized ID-series gate, r543):
+  register                     lexN |    v2 OPQ% ->    v3 OPQ% | moved
+  ------------------------------------------------------------------------
+  LEDGER (TAB-series)          2155 |   19.8%    ->   18.9%    | -18 tokens
+  SEALING (W-series)           1064 |   58.3%    ->    8.0%    | -535 tokens
+  LIBATION (Za)                 158 |   19.6%    ->   19.6%    | +0 tokens
+  OBJECT/CULT other + rest      214 |   23.8%    ->   23.8%    | +0 tokens
+
+  THE SEALING COLLAPSE: the W-register was v2's opacity core (58.3%
+  opaque -- the unbanked single-sign WHO tags).  After the WHO-tag +
+  rider movement it stands at 8.0% -- the sealing register is now
+  structurally READ/FUNCTION-covered to 92.0%, and what remains
+  opaque there is the small-tag fringe (the failed rider tags I/TA/A
+  on the bench -- 40 tokens; O's tokens are FUNCTION via its r537
+  type), the one-off star tags *365-*370 + DA, and rare/hapax sealing
+  words -- not a system.  The LEDGER register barely moves (its
+  opacity is hapax-carried); the 59 sigla homographs (38 WHO-4 + 21
+  SI) stay in its OPAQUE cell.
+
+  5b. BY SITE:
+  site    lexN |    v2 OPQ% ->    v3 OPQ%
+  ------------------------------------------------
+  HT      2216 |   36.6%    ->   12.7%
+  KH       440 |   21.4%    ->   20.0%
+  ZA       221 |   22.2%    ->   21.3%
+  PH       127 |   30.7%    ->   29.9%
+  REST     587 |   22.8%    ->   20.4%
+
+  HT -- v2's most-opaque major site (36.6%, the sealing bench) --
+  drops to 12.7%: the per-regime surprise of r553 is RESOLVED, not
+  just relocated: the HT residue is no longer register-concentrated;
+  the nominally most opaque major group is now PH (29.9%; small-N,
+  127 lexical tokens -- flagged [small-N] already in r553's table).
+
+==============================================================================
+6.  LEDGER INTERACTIONS (capstone / ceiling / pronounceability)
+==============================================================================
+
+  6a. THE r559 CAPSTONE (95.5% formula+names+numbers / 4.3% open-and-
+      opaque; the 228-token OO core).
+      * WHO-tags vs the 228: the ten tag types (KU/KA/RO/ZE + the six
+        rider tags) are all corpus freq >= 3 -> F2-formulaic ->
+        EXCLUDED from the open residue by construction.  Verified on
+        the reproduced OO stream: 0 of the 228 OO tokens belong to a
+        tag type (must be 0: OK).  The WHO-tag movement therefore
+        moves the capstone by EXACTLY ZERO: the tags were formulaic-
+        but-opaque, and 95.5% stays 95.5%.
+      * what the assault DID touch in the 228: the family moves and
+        the r440 corrections live exactly there --
+          *309-DA-PU       1 OO token(s) -> now FUNCTION-classed
+          *309-JU-KI       1 OO token(s) -> now FUNCTION-classed
+          *309-RI-JU       1 OO token(s) -> now FUNCTION-classed
+          *309-RI-WA-JU    1 OO token(s) -> now FUNCTION-classed
+          *309B            1 OO token(s) -> now FUNCTION-classed
+          *309B-*34-PU-PI  1 OO token(s) -> now FUNCTION-classed
+          *309B-KI-PU      1 OO token(s) -> now FUNCTION-classed
+          *309B-RI-JU      1 OO token(s) -> now FUNCTION-classed
+          *309C-DA-JU      1 OO token(s) -> now FUNCTION-classed
+          *309C-RU-KA      1 OO token(s) -> now FUNCTION-classed
+          *317             2 OO token(s) -> now FUNCTION-classed
+          *327             2 OO token(s) -> now FUNCTION-classed
+          *815             1 OO token(s) -> now FUNCTION-classed
+          *815-PA-TA-QE    1 OO token(s) -> now FUNCTION-classed
+          *815-QA-PA3      1 OO token(s) -> now FUNCTION-classed
+          *815-SU-PA3-RA   1 OO token(s) -> now FUNCTION-classed
+        -> 18 of the 228 OO tokens are no longer opaque; the open-
+        and-opaque core shrinks 228 -> 210 tokens (4.3% -> 3.99% of
+        everything written; lexical-share 6.3% -> 5.85%).  NOTE:
+        these tokens remain OPEN (unrepeated) -- they left the OPAQUE
+        axis, not the residue: the 95.5% formula+names+numbers line
+        is untouched; only its opaque complement thins.
+      * annotations in place (still open-and-opaque, now carrying
+        validated annotations/deterministic decimals): *335 2, *336 2, *343 1, DE 2, TWE 2, U-*49 2, WI 2
+        = 13 of the remaining 210 (6.2%).
+
+  6b. THE HARD CEILING, RESTATED UNDER V3 DENOMINATORS.
+      The r537 WALL is untouched: no distributional method assigns a
+      class below occ>=3, and READ cannot grow by any function-level
+      method (firewall).  But the FLOOR is a census, and the assault
+      changed the census by NON-distributional routes (bank
+      restoration; single-document paradigm structure):
+      v2: OPAQUE 252 types = 183 hapax + 25 occ-2 (floor 208 / 233
+          tokens) + 44 occ>=3 (895 tokens); ceiling 83.2% / 93.5%.
+      v3: OPAQUE 231 types = 169 hapax + 23 occ-2 (floor 192 / 215
+          tokens) + 39 occ>=3 types (296 tokens as whole types) +
+          64 split-profile remainder tokens (sigla streams of W-
+          validated types -- reachable only via their own register).
+      -> opacity floor 192 types (15.5% of 1237) / 215 tokens (6.0%);
+         ceiling READ+FUNCTION <= 1045 types (84.5%) / 94.0% of tokens.
+      the remaining occ>=3 opaque residue (top, by occurrences):
+        I(39)  TA(29)  A(25)  PA(16)  NA(13)  JA(11)  TU(11)  MA(11)  RA(9)  DA(9)  RU(8)  QE(8)
+      After the assault this list is no longer WHO-tag-dominated: it
+      is the small-tag fringe + formula-adjacent singletons -- and the
+      assault showed (r568-r571) that at occ<=2, and (r572) that at
+      person-generable volumes, only new attestations can move them.
+
+  6c. PRONOUNCEABILITY: v3 READ signs carry 85.8% of sign occurrences
+      (v2: 85.8%; occurrences 5350/6239 -- IDENTICAL: yes).  No v3 step
+      adds or removes a sound-valued sign; the pronounce-vs-
+      understand gap (~86% of the stream pronounceable, 15.9% of
+      lexical tokens READ) survives v3 unchanged -- READ was not
+      grown by a single token anywhere in the assault.
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+  V2 REPRODUCED EXACTLY (33/33 anchors), then the assault folded in,
+  one change at a time:
+    (a) v2 CORRECTION: *317/*327 r440-bank restoration (+4 tokens
+        FUNCTION) -- an erratum against the program's own bank;
+    (b) r567 WHO-tags: 442 W-register tokens (KU/KA/RO/ZE) OPAQUE ->
+        FUNCTION; 38 sigla + 1 Zb stay (split-profile);
+    (c) the rider, adjudicated here: SI moves 93 W-tokens;
+        TE/O label-only where passed; A/O/TA/I volumes are person-
+        generable -- NOT banked (honest FAILs);
+    (d) r564/r565 families: +14 tokens across 14 one-document types;
+    (e) annotations-only: 0 tokens by the strict convention.
+
+  THE V3 LINE (slot granularity, D1; document-clustered 95% CIs):
+    TYPES  1237 = 81 READ (6.5%) / 925 FUNCTION (74.8%) / 231 OPAQUE (18.7%)
+    TOKENS 3591 = 570 READ (15.9%) / 2446 FUNCTION (68.1%) / 575 OPAQUE (16.0%)
+    TOKEN OPAQUE 95% CI [14.5, 17.5]; FUNCTION [65.9, 70.4]
+    SIGNS  291 = 120 READ (41.2%); READ signs carry 85.8% of occurrences
+    DOCS   60 READ / 1508 FUNCTION / 153 OPAQUE of 1721 (unchanged)
+
+  STATUS, IN ONE HONEST BREATH.  After the target assault the corpus
+  stands at 15.9% of lexical tokens READ (unchanged -- nothing in the
+  assault reads a single word), 68.1% carrying a validated function
+  or slot, and 16.0% opaque (v2: 31.4%); the sealing register --
+  v2's opacity core at 58.3% -- has collapsed to 8.0%, HT to 12.7%,
+  and the residue is now what the ledger always said it would be at
+  the end: a hapax-and-rare floor (215 tokens, 6.0%), a thinned open-
+  and-opaque core (210 of the old 228), the small-tag fringe the
+  person-model can still generate, and the sigla homograph streams --
+  all of it waiting on NEW TEXT, none of it on a better method; the
+  pronounceability line (85.8%) and the READ tier are exactly where
+  v2 left them, because the firewall held: every assault gain is a
+  ROLE, not a reading.
+
+==============================================================================
+END OF R572
+==============================================================================
