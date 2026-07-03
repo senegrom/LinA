@@ -1323,9 +1323,75 @@ tracking documents rather than individuals, with one naming culture across
 its registers — and a 4.3% open-and-opaque residue as the complete remaining
 frontier. Affiliation untouched throughout.
 
+## 25. The target assault + coverage v3 (r560-r572, complete) — the frontier formally worked
+
+The closing arc: the flagship corpus translation, the final-target list, and
+its one-by-one adjudication under the propose-and-test protocol (per-target
+pre-registration → null tests → BH → self-skeptic), ending in a re-baselined
+coverage table.
+
+- **r560 (CORPUS_TRANSLATION.md):** the best-attempt function-level rendering
+  of all 1,721 inscriptions (585 KB, generated end-to-end by a deterministic
+  engine; 16/16 reconciliation anchors vs coverage v2; braces = role known,
+  double brackets = opaque; no theonyms, no unanchored toponyms). Supersedes
+  every pre-audit translation file.
+- **r561-r563:** the 4.3% residue close-read (half of it genuinely
+  context-rich-but-unread; the top-10 target list), Linear A abroad (a
+  pan-Aegean extension of the platform at trace scale; the chancery never
+  travels), and the 35-item pre-registered predictions ledger.
+- **The assault (r564-r571, all 13 targets adjudicated; list CLOSED):**
+  - *VALIDATED/CONFIRMED:* the ***309-family** = muster-paradigm category
+    head (all 5 primaries pass; closed -JU tail slot; upgrades r512);
+    the ***815-family** = quantified vessel-ideogram-class head group
+    (pictorial anchor inside the r505 Unicode vessel block; its 3000 is the
+    largest number in the corpus); **the WHO-tags KU/KA/RO/ZE** =
+    WHO-instrument category-tags, non-person stratum (the person/abbreviation
+    reading killed at p=0.0005 each; ZE has zero syllabogram life; 428/428
+    sole payloads; the denotation stays undetermined — the decisive test
+    needs CMS seal collation, not encoded in this corpus); ***327** =
+    lead-entry head (rank 1 on both hosts); ***49** = in-word signary member
+    (sign-level; the opposite composition mode from the base-initial
+    paradigms); ***336** = WHAT-column-embedded counted head, KH-local as
+    attested; ***317** = the r440 count-unit bank restated.
+  - *HONEST EXHAUSTIONS (facts banked, referents unmoved):* *370 (N=1+1;
+    its host column is a unit-enumeration roster, p=1.4e-7; the HT-Wa
+    catalogue numbering is CONTENT-SORTED — editorial-series tests are
+    void, a standing method fact), DE and the U-*49 lexeme (occ=2,
+    data-bounded), *335 (the tail's one fraction-bearer), WI (a POWERED
+    negative at 0.93 — an ordinary syllabogram), TWE (zero in-word life,
+    like ZE; its raw pass died correctly under batch-BH), *343 (occ=1).
+  - The tail sweep's batch-BH returned NO survivor — the protocol's
+    strictness held; r561's data-bounded reading is confirmed end-to-end.
+- **r572 (coverage v3) — THE CURRENT PAPER-CITABLE LINE:** v2 reproduced at
+  33/33 anchors, then integrated with a one-change-at-a-time delta ledger
+  (incl. a v2 *correction*: *317/*327 were r440-banked count-units v2 had
+  miscounted opaque). The rider adjudication validated **SI as the fifth
+  tag** (p=0.0005, +93 tokens); TE failed narrowly-and-honestly; I/TA/O are
+  person-generable; A's null over-predicts 14× (informative shortfall,
+  logged). **TYPES 1237 = 6.5% READ / 74.8% FUNCTION / 18.7% OPAQUE
+  [17.4-20.3]; TOKENS 3591 = 15.9% READ / 68.1% FUNCTION / 16.0% OPAQUE
+  [14.5-17.5] — token opacity nearly HALVED from v2's 31.4%.** Per-regime:
+  sealing opacity 58.3% → 8.0%; HT 36.6% → 12.7% — the r553 per-regime
+  surprise is RESOLVED, not relocated. The r559 capstone stands verified
+  (95.5%; the open-and-opaque core shrinks 228 → 210 tokens = 3.99%).
+  Ceiling restated: reachable ≤ 84.5% of types / 94.0% of tokens.
+
+Net: the program now understands the ROLE of ~84% of what Linear A scribes
+wrote, reads the VALUE of ~16%, and has formally measured — target by
+target, with pre-registered tests — everything the surviving corpus can
+still yield. Affiliation untouched throughout ([0.05-0.30], R491).
+
 ---
 
-*Authoritative as of git round R586 (commit chain through c53814e; supersedes
+*Authoritative as of git round R600 (commit chain through ae51228; supersedes
+the R586/R579/R572/R565/R525 and earlier chain references below). The
+r526-r559 waves establish the partition, its antiquity, and the capstone
+bound; the r560-r572 closing arc (§25) delivers the corpus translation, the
+adjudicated target list, and coverage v3 (tokens 15.9/68.1/16.0; sealing
+opacity collapsed to 8.0%; ceiling ≤84.5%/94.0%). Descriptive findings are
+robust; the affiliation inference is a ~16%-posterior (range) hypothesis.
+
+(prior footer:) Authoritative as of git round R586 (commit chain through c53814e; supersedes
 the R579/R572/R565/R525/R519/R511/R502/R494/R490/R487/R484/R480/R475/R452/
 R417 chain references below). The r526-r559 waves (§§20-24) establish the
 pan-Cretan-vs-site-local partition and its antiquity, the damage-robust
