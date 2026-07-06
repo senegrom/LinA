@@ -1384,6 +1384,10 @@ wrote, reads the VALUE of ~16%, and has formally measured — target by
 target, with pre-registered tests — everything the surviving corpus can
 still yield. Affiliation untouched throughout ([0.05-0.30], R491).
 
+## Note on period-correct figures
+
+The numbers inside the round-by-round / wave sections above (§§6-25) are **period-correct**: each records what a round found *at the time*. Successive coverage figures — the R490 `6/72/22` scorecard, the r537 `6.5/73.3/20.2`, the r553 v2 `15.9/52.7/31.4` tokens — are milestones in the arc, **not** competing current claims. **The one current coverage line is v3 (r572): word-types 6.5% READ / 74.8% FUNCTION / 18.7% OPAQUE; lexical tokens 15.9% / 68.1% / 16.0%** (read signs carry 85.8% of sign occurrences; ceiling ≤84.5% types / 94.0% tokens) — restated in §1 and the footer below. Read any earlier value as of its round.
+
 ---
 
 *Authoritative as of git round R602 (commit chain through f31f43d; supersedes

@@ -287,6 +287,8 @@ Linear A is best understood today as a **recovered administrative system on a pr
 
 **External works relied on (cited, not re-derived).** GORILA (Godart & Olivier 1976-85); the Younger AB sign-value tables; CHIC (Olivier & Godart 1996) for the Cretan Hieroglyphic comparison (§8, R488); Ventris & Chadwick, *Documents in Mycenaean Greek* and the standard Linear B lexicon for the Linear B comparison (§8, R481) and transfer tests (R508); the Kom-el-Hetan Aegean list for the Egyptian-Keftiu toponym anchors (§7, R426); and, for the comparand phonetic tests (R508/R517/R518/R519), the standard etymological lexica — Kloekhorst (EDHIL), Melchert, Laroche (for Anatolian/Luwian and Hurrian/GLH), Beekes (EDG, Greek), and CAD / HALOT / Huehnergard / DUL (Semitic). All such facts are flagged in-text as external; no comparand corpus is held in the repository, and no comparand figure was fabricated.
 
+**Note on period-correct figures.** Where the wave-scoped sections (§§9.5-9.9) cite an interim coverage figure — the R490 `6/72/22`, the r537 `6.5/73.3/20.2`, or the r553 v2 `15.9/52.7/31.4` tokens — read it as of its round. **The definitive, current coverage table is §9.3 (v3, r572): word-types 6.5% read / 74.8% function-assigned / 18.7% opaque; lexical tokens 15.9% / 68.1% / 16.0%;** ceiling ≤84.5% types / 94.0% tokens. Earlier figures are milestones in the arc, not competing claims.
+
 ---
 
 *Programme provenance: drafted R492; extended with the R503-R519 propose-and-test results (§9.5), the R520-R525 structural-stability probes (§9.6), and the R493/R522 negative-space, R521 fraction-structure, and R523 onomastic refinements; brought to standalone form June 2026. Generated within the LinA computational-decipherment programme with Claude (Anthropic).*
