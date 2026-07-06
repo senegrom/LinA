@@ -341,7 +341,7 @@ Calibrated confidence (extraordinary-claim adjusted, LOOSE): **6–7 / 10**.
 | **5-minute version** | [`ABSTRACT.md`](ABSTRACT.md) |
 | **Browse interactively** (514 KB self-contained HTML) | [`dashboard_v3.html`](dashboard_v3.html) |
 | **Browse the older dashboard** (with knowledge graph) | [`analysis/dashboard.html`](analysis/dashboard.html) · [`analysis/knowledge_graph.html`](analysis/knowledge_graph.html) |
-| **All 11 interactive visualisations** (geo, chrono, browser, sankey, network, ...) | [`analysis/viz/index.html`](analysis/viz/index.html) |
+| **Interactive visualisations** (map, timeline, browser, Sankey, network, ... — full set in the dashboard's Viz menu) | [`analysis/viz/interactive_map.html`](analysis/viz/interactive_map.html) |
 | **Geographic map of the corpus** (53 sites, click to inspect) | [`analysis/viz/interactive_map.html`](analysis/viz/interactive_map.html) |
 | **Chronological timeline** (MMIA → LMIIIA, click a period) | [`analysis/viz/interactive_timeline.html`](analysis/viz/interactive_timeline.html) |
 | **Inscription browser** (all 1,721 inscriptions, filter & search) | [`analysis/viz/inscription_browser.html`](analysis/viz/inscription_browser.html) |
