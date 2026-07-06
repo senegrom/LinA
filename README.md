@@ -40,13 +40,13 @@ The narrative further below records the round-by-round hypothesis-testing trail 
 
 | Read | For |
 |---|---|
-| [`STATE_R417.md`](STATE_R417.md) | **Definitive consolidated state** (§§1-19), the canonical entry point |
+| [`STATE_R417.md`](STATE_R417.md) | **Definitive consolidated state** (§§1-25), the canonical entry point |
 | [`PAPER_admin_system.md`](PAPER_admin_system.md) | The standalone publishable paper on the recovered administrative system |
 | [`FINDINGS.md`](FINDINGS.md) | Current findings ledger |
+| [`CORPUS_TRANSLATION.md`](CORPUS_TRANSLATION.md) | Function-level rendering of all 1,721 inscriptions |
 | [`dashboard_v3.html`](dashboard_v3.html) | Self-contained interactive reference (post-audit) |
-| [`PEER_REVIEW_BRIEF.md`](PEER_REVIEW_BRIEF.md) | Concise brief for academic reviewers (pre-audit — see its header) |
 
-**Honest framing.** The project delivers a securely reconstructed Bronze-Age administrative system, a coverage scorecard graded READ / FUNCTION-ASSIGNED / OPAQUE, a falsifier ledger several of whose criteria actually *fired* (the audit retired the affiliation headline and the inflated `Fisher p = 1.36e-42` / `ROC AUC = 1.0` statistics), and Bayesian syntheses reproducible from the scripts. It does **not** deliver decipherment-strength reading in the Ventris–Chadwick sense. The chronological R-callouts below are preserved pre-audit provenance.
+**Honest framing.** The project delivers a securely reconstructed Bronze-Age administrative system, a coverage scorecard graded READ / FUNCTION-ASSIGNED / OPAQUE, and a pre-registered predictions ledger for future finds (`analysis/r563_predictions_ledger_results.txt`, the post-audit successor to an earlier falsifier statement several of whose criteria actually *fired* — the audit retired the affiliation headline and the inflated `Fisher p = 1.36e-42` / `ROC AUC = 1.0` statistics), all reproducible from the scripts. It does **not** deliver decipherment-strength reading in the Ventris–Chadwick sense. The chronological R-callouts below are preserved pre-audit provenance.
 
 ---
 
@@ -336,8 +336,9 @@ Calibrated confidence (extraordinary-claim adjusted, LOOSE): **6–7 / 10**.
 
 | What you want | Where to go |
 |---|---|
-| **Read the full thing** (academic monograph, ~19k words, 50+ refs) | [`WHITE_PAPER_v3.md`](WHITE_PAPER_v3.md) |
-| **5-minute version** | [`EXECUTIVE_SUMMARY.md`](EXECUTIVE_SUMMARY.md) |
+| **Read the standalone paper** (the administrative system, review-ready) | [`PAPER_admin_system.md`](PAPER_admin_system.md) |
+| **Function-level rendering of every inscription** | [`CORPUS_TRANSLATION.md`](CORPUS_TRANSLATION.md) |
+| **5-minute version** | [`ABSTRACT.md`](ABSTRACT.md) |
 | **Browse interactively** (514 KB self-contained HTML) | [`dashboard_v3.html`](dashboard_v3.html) |
 | **Browse the older dashboard** (with knowledge graph) | [`analysis/dashboard.html`](analysis/dashboard.html) · [`analysis/knowledge_graph.html`](analysis/knowledge_graph.html) |
 | **All 11 interactive visualisations** (geo, chrono, browser, sankey, network, ...) | [`analysis/viz/index.html`](analysis/viz/index.html) |
@@ -346,10 +347,8 @@ Calibrated confidence (extraordinary-claim adjusted, LOOSE): **6–7 / 10**.
 | **Inscription browser** (all 1,721 inscriptions, filter & search) | [`analysis/viz/inscription_browser.html`](analysis/viz/inscription_browser.html) |
 | **Commodity flow explorer** (sites → logograms → recipients) | [`analysis/viz/commodity_explorer.html`](analysis/viz/commodity_explorer.html) |
 | **Find a specific analysis** (tiered catalogue of 138 scripts) | [`analysis/MASTER_INDEX.md`](analysis/MASTER_INDEX.md) |
-| **See the timeline** (32-round narrative arc) | [`TIMELINE.md`](TIMELINE.md) |
+| **See the timeline** (full-program arc, R1-R573) | [`TIMELINE.md`](TIMELINE.md) |
 | **Calibrated findings** (with confidence levels) | [`FINDINGS.md`](FINDINGS.md) |
-| **Case studies** (specific inscriptions read in detail) | [`CASE_STUDIES.md`](CASE_STUDIES.md) |
-| **Consolidated report** (pre-audit — see its header) | [`REPORT.md`](REPORT.md) |
 | **Reconstructed Minoan grammar** | [`analysis/MINOAN_GRAMMAR.md`](analysis/MINOAN_GRAMMAR.md) |
 | **Sign inventory & syllabary tables** | [`sign-inventory.md`](sign-inventory.md) |
 | **Inscription catalogue** | [`inscriptions.md`](inscriptions.md) |
@@ -460,11 +459,10 @@ LinA/
 ├── PAPER_admin_system.md              ← standalone post-audit paper
 ├── ABSTRACT.md                        ← 5-minute briefing (corrected)
 ├── FINDINGS.md                        ← full calibrated findings ledger
-├── TIMELINE.md                        ← 32-round narrative arc
-├── WHITE_PAPER_v3.md                  ← full academic monograph (~19k words)
-├── REPORT.md                          ← consolidated report (pre-audit, headered)
-├── CASE_STUDIES.md                    ← inscription readings (HT 31, IOZa2, ...)
-├── dashboard_v3.html                  ← interactive 515 KB self-contained HTML
+├── TIMELINE.md                        ← full-program timeline (R1-R573)
+├── CORPUS_TRANSLATION.md              ← function-level rendering of all 1,721 inscriptions
+├── MONOGRAPH.md                       ← book-length historical synthesis (R1-R32; §§35.7-35.10 current)
+├── dashboard_v3.html                  ← interactive self-contained HTML
 ├── linear-a-compendium.md             ← background: discovery, script, language
 ├── sign-inventory.md                  ← syllabary tables, logograms, fractions
 ├── inscriptions.md                    ← key inscription catalogue
@@ -567,11 +565,11 @@ This project synthesises ~50 scholarly references; full bibliography in [`biblio
 - Benjamini & Hochberg (1995) — BH-FDR multiple-testing correction
 - Kullback-Leibler, Jensen-Shannon, gzip-NCD — distribution-divergence metrics
 
-If you use this work, please cite the white paper:
+If you use this work, please cite the standalone paper:
 ```
-Heise, G. (2026). Linear A: A Computational Decipherment Project.
-Bayesian Synthesis and Falsifiability Audit (Round 32).
-github.com/senegrom/LinA, WHITE_PAPER_v3.md.
+Heise, G. (2026). The Linear A Administrative System:
+A Recovered Bureaucracy on a Pronounceable but Largely Un-understood Script.
+github.com/senegrom/LinA, PAPER_admin_system.md.
 ```
 
 **Rounds 434-489 administrative-system synthesis (June 2026, Opus 4.8):**
