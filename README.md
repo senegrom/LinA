@@ -63,17 +63,14 @@ This README leads with the current converged state. The round-by-round history i
 | **Read the standalone paper** (the administrative system, review-ready) | [`PAPER_admin_system.md`](PAPER_admin_system.md) |
 | **Function-level rendering of every inscription** | [`CORPUS_TRANSLATION.md`](CORPUS_TRANSLATION.md) |
 | **5-minute version** | [`ABSTRACT.md`](ABSTRACT.md) |
-| **Browse interactively** (514 KB self-contained HTML) | [`dashboard_v3.html`](dashboard_v3.html) |
-| **Browse the older dashboard** (with knowledge graph) | [`analysis/dashboard.html`](analysis/dashboard.html) · [`analysis/knowledge_graph.html`](analysis/knowledge_graph.html) |
+| **Browse interactively** (self-contained HTML) | [`dashboard_v3.html`](dashboard_v3.html) |
 | **Interactive visualisations** (map, timeline, browser, Sankey, network, ... — full set in the dashboard's Viz menu) | [`analysis/viz/interactive_map.html`](analysis/viz/interactive_map.html) |
 | **Geographic map of the corpus** (53 sites, click to inspect) | [`analysis/viz/interactive_map.html`](analysis/viz/interactive_map.html) |
 | **Chronological timeline** (MMIA → LMIIIA, click a period) | [`analysis/viz/interactive_timeline.html`](analysis/viz/interactive_timeline.html) |
 | **Inscription browser** (all 1,721 inscriptions, filter & search) | [`analysis/viz/inscription_browser.html`](analysis/viz/inscription_browser.html) |
 | **Commodity flow explorer** (sites → logograms → recipients) | [`analysis/viz/commodity_explorer.html`](analysis/viz/commodity_explorer.html) |
-| **Find a specific analysis** (tiered catalogue) | [`analysis/MASTER_INDEX.md`](analysis/MASTER_INDEX.md) |
 | **How the program got here** (two eras) | [`TIMELINE.md`](TIMELINE.md) |
 | **Calibrated findings** (with confidence levels) | [`FINDINGS.md`](FINDINGS.md) |
-| **Reconstructed Minoan grammar** | [`analysis/MINOAN_GRAMMAR.md`](analysis/MINOAN_GRAMMAR.md) |
 | **Sign inventory & syllabary tables** | [`sign-inventory.md`](sign-inventory.md) |
 | **Inscription catalogue** | [`inscriptions.md`](inscriptions.md) |
 | **The pre-registered predictions ledger** (35 falsifiable predictions for future finds) | [`analysis/r563_predictions_ledger_results.txt`](analysis/r563_predictions_ledger_results.txt) |
@@ -160,7 +157,6 @@ LinA/
 ├── FINDINGS.md                        ← calibrated findings ledger
 ├── TIMELINE.md                        ← two-era orientation + current state
 ├── CORPUS_TRANSLATION.md              ← function-level rendering of all 1,721 inscriptions
-├── MONOGRAPH.md                       ← book-length historical synthesis (R1-R32; §§35.7-35.10 current)
 ├── dashboard_v3.html                  ← interactive self-contained HTML
 ├── linear-a-compendium.md             ← background: discovery, script, language
 ├── sign-inventory.md                  ← syllabary tables, logograms, fractions
@@ -169,13 +165,8 @@ LinA/
 ├── approaches.md                      ← methodology overview
 │
 ├── analysis/                          ← ~570 standard-library Python scripts (one per round) + *_results.txt
-│   ├── MASTER_INDEX.md                ← tiered catalogue
-│   ├── CONCLUSIONS.md                 ← round-by-round conclusions log
-│   ├── MINOAN_GRAMMAR.md              ← reconstructed grammatical typology
 │   ├── rNNN_*.py                      ← one self-contained script per round, each with a sibling *_results.txt
 │   ├── r563_predictions_ledger_results.txt  ← 35 pre-registered predictions for future finds
-│   ├── dashboard.html                 ← v2 dashboard (superseded)
-│   ├── knowledge_graph.html           ← knowledge-graph viz
 │   ├── viz/                           ← 11 interactive HTML visualisations
 │   │   ├── interactive_map.html       ← geographic map (53 sites)
 │   │   ├── inscription_browser.html   ← 1,721-inscription browser
@@ -246,111 +237,6 @@ Heise, G. (2026). The Linear A Administrative System:
 A Recovered Bureaucracy on a Pronounceable but Largely Un-understood Script.
 github.com/senegrom/LinA, PAPER_admin_system.md.
 ```
-
-**Rounds 434-489 administrative-system synthesis (June 2026, Opus 4.8):**
-A long arc that assembled the descriptive layer into one coherent picture
-(full detail in STATE_R417.md, FINDINGS.md, dashboard_v3.html;
-MONOGRAPH.md §35.10). A whole-corpus genre classifier (R476) shows the corpus
-is a palace ECONOMY (the HT account spine) wrapped in two SEALING subsystems —
-the HT nodule = person/WHO, the Khania roundel = commodity/WHAT (R450) — and a
-CULT register. Both administrative registers obey rigid positional slot
-templates: the libation pericope (R462, C=1.0) and the ledger entry
-PN<CLF<COM<NUM (R478, C=0.992); the chancery is a ~5-operator functional
-closed class (KU-RO/PO-TO-KU-RO/KI-RO/SA-RA2/A-DU; R477). The commodity ladder
-is complete (grain > oil > wine ≈ figs ≈ olives > Cyperus/aromatics >
-livestock > textile=NULL; R445/R448/R457/R470/R479/R480/R484); integers are
-additive Aegean (R475), only J=½ pinned among fractions (R468). A LinA-vs-LinB
-admin-format comparison (R481) finds the SAME bookkeeping system with specific
-Mycenaean reforms (split metrology; human gender) — a SCRIPT-ADMINISTRATIVE
-continuity that is explicitly **firewalled** from the linguistic-affiliation
-question (still a ~16%-posterior hypothesis, untouched). Two more corrections:
-the SE-TO-I-JA anchor is a Prassa cult-vessel ethnikon, not an HT admin
-toponym (R466); the "Khania textile hub" collapses under a roundel baseline
-(R480). The opaque lexical frontier is now precisely diagnosed at ~10 slots,
-blocked by LinA's own name-shaped slot grammar, with zero phonetic value
-recovered — consistent with the R350/R441 function-not-phonetics ceiling.
-
-**Rounds 410-415 critical self-audit (May 2026, Opus 4.8):** A max-effort
-internal red-team (R410) corrected several headline framings, and the
-project endorses the corrections. (a) The **16-event chain Fisher
-p=1.36e-42 is overstated** (non-independent tests + truncated p's +
-tuned-event inclusion); the defensible value is the project's own
-Brown-corrected ~1e-14 (R326) or ~1e-4. (b) R178's **AUC=1.0 is in-sample**
-(held-out test in R417). (c) **KU-RO=total is bedrock** but its 15.8x-null
-headline overstates (~4-6x against a scale-aware null). (d) The 3-stratum
-joint posterior (~0.16 after R415) is a sub-16% event driven by analyst-set
-likelihood ratios. (e) H_AEG_CYCLADIC (Thera n=18) is sample-size-fragile
-(null test R416). New methods: R411 types LinA **isolating-leaning, weakly
-inflecting** (information theory, independent of the morphology work); R413
-gives a rigid 7-slot libation slot-grammar (100% coverage); R412 confirms
-graph-separated cult/admin registers. R415's honest verdict: 70 rounds of
-post-R340 evidence sharpen TYPOLOGY/REGISTER but barely move family
-AFFILIATION. The **descriptive layer is robust and stands without the
-Bayesian frame**; the affiliation inference does not.
-
-**Rounds 418-424 discovery batch + toponym-anchor correction (May 2026):**
-Built on the descriptive layer, all carrying the within-corpus-null
-discipline. R418: LinA has a categorical phonotactic sign-adjacency grammar
-(z=+11.45 vs null; no vowel harmony). R419 (honest null): only J=½ is
-arithmetically pinned; the fraction system is not reconstructable from the
-corpus. R420: a document-class-stratified administration (nodule-taggers vs
-tablet-accountants; 7 scribe specializations survive the null). R421 (honest
-null): the LinB-transfer phonetic frontier is real but exhausted — zero new
-readings beat the skeleton-match null. **R424 corrected the toponym anchors:
-RU-KI-TO is absent from the working corpus (GORILA + external-only); the
-corpus-internal-secure anchors are PA-I-TO=Phaistos / SE-TO-I-JA=Setoia /
-SU-KI-RI-TA=Sybrita; "Dikte" is cult-string segmentation.** R422: a grain-
-centred redistributive palace economy (HT = 63% of recorded volume). R423:
-R353's register partition is asymmetric — admin leaks onto cult vessels but
-not vice versa.
-
-**Rounds 425-433 (May 2026) — 2 refinements + 3 positives:** R425 refines
-R423 — the register asymmetry is half artifact (~70% of admin-on-cult-vessel
-cases are Zakros, which has no clay tablets), the robust half being that the
-libation formula is medium-bound to votive vessels. R426: 2/5 Kom el-Hetan
-Cretan toponyms are gold-standard (PA-I-TO, U-MI-NA-SI — the latter added to
-the secure anchor set: PA-I-TO / U-MI-NA-SI / SE-TO-I-JA / SU-KI-RI-TA).
-R428: the ligature system is two modules (commodity-subtype + *NNN classifier
-core). R431 (positive): the numerals carry the full genuine-accounting
-signature (round bulk estimates, measure-only fractions, Benford-like) —
-orthogonal to R397. R432 (positive): the onomastic layer is phonotactically
-separable (AUC ~0.75), giving a tool to down-weight likely-PNs. R433
-(positive, validated): content-defined HT dossiers recover the physical
-find-spot deposits (1.87x, p<0.001).
-
-**Rounds 378-389 update (R363-R378, May 2026):** Twelve follow-up
-rounds calibrated and confirmed corpus-internal claims. (a) The
-R348/R362 9-suffix productive system DEFLATED to 1 TIER-1 unified
-(-TE allative), 2 TIER-2 register-bounded (-ME Sharruma vocative,
--DU admin-bounded), 7 TIER-3 polysemous phonotactic. (b) NI=fig
-elevated to TIER-1 LOGOGRAM via bifurcation analysis (71 standalone
-LOGOGRAM-NI attestations show 100% numerical adjacency, peer-
-commodity neighbours; CH 024+155 fig-tree palaeographic descent +
-LinB *30 nikuleon match). (c) Khania textile-vessel (CYP/*164/
-*411-VS/*401) + Malia hide-processing (HIDE 51.99x, strongest cell
-in corpus) regional specialization CONFIRMED at Bonferroni p<0.01
-over 504 tests; HT broad-portfolio center with Bonferroni-significant
-depletion in Khania/Malia specialty tokens. (d) 28 of 212 candidate
-LinA logograms confirmed as commodity ideograms; 6 NEW logogram
-candidates (NI, QA2, DI, PA, E, *308). (e) Zakros R374 enrichment
-RECLASSIFIED as libation-register signal on stone vessels, not
-admin specialization.
-
-**Rounds 366-376 update (R345-R362, May 2026):** Eleven follow-up
-rounds corroborated the corpus-internal architecture at TIER-1
-across orthogonal axes: (i) R338 -TE allative independently confirmed
-by R348 positional-bias chi-square (p=1.8e-06) and -RO emerges as
-strongest suffix-marker at p=1.4e-22; (ii) R362 confirmed a productive
-9-suffix system across 28 variant families; (iii) R353 confirmed near-
-perfect register partition (34/35 cult-tokens DEDICATORY-dominant
-with ZERO tablet attestations); (iv) R354+R361 discovered a Zakros-
-LOCAL administrative documentary tradition (11 stone vessels with
-0% cult-formula, 48 NEW unique lexemes); (v) R346 benchmarked the
-R178 +60pp substrate-loss threshold as WITHIN NORMAL RANGE versus
-Iberian-Latin/Hattic/Coptic/Pictish published comparators; (vi) R347
-anchored RU-KI-TO=Lyttos via TRIPLE attestation (LinA + LinB +
-Egyptian Kom el-Hetan, c. 1390 BCE); (vii) R350 confirmed CH->LinA
-semantic continuity for LOGOGRAMS but NULL for all syllabograms tested.
 
 ---
 
