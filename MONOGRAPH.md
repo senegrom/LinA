@@ -11,7 +11,7 @@
 
 ---
 
-> ⚠ **SUPERSEDED PREFACE / pre-audit Bayesian numbers (Round 32).** This monograph predates the **R410-R417 critical self-audit**. Its headline posteriors — `P(H_NEO) = 98.60%`, the `{H_NEO, H_TYR}` credible set, the `Fisher p = 1.36e-42` composite, `ROC AUC = 1.0` — were corrected or retired by that audit; affiliation now sits in a prior-dominated **~16% [0.05-0.30]** range (R415/R491). The descriptive results (KU-RO arithmetic, metrology, admin templates, Cretan-Hieroglyphic continuity, sealing systems) survived intact; the genetic/lexical readings did not. Kept as the detailed **historical** synthesis of R1-R32. For the current state read **`STATE_R417.md`** (§§1-19), **`FINDINGS.md`**, and the standalone **`PAPER_admin_system.md`**.
+> ⚠ **SUPERSEDED PREFACE / pre-audit Bayesian numbers (Round 32).** This monograph predates the **R410-R417 critical self-audit**. Its headline posteriors — `P(H_NEO) = 98.60%`, the `{H_NEO, H_TYR}` credible set, the `Fisher p = 1.36e-42` composite, `ROC AUC = 1.0` — were corrected or retired by that audit; affiliation now sits in a prior-dominated **~16% [0.05-0.30]** range (R415/R491). The descriptive results (KU-RO arithmetic, metrology, admin templates, Cretan-Hieroglyphic continuity, sealing systems) survived intact; the genetic/lexical readings did not. Kept as the detailed **historical** synthesis of R1-R32. For the current state read **`STATE_R417.md`**, **`FINDINGS.md`**, and the standalone **`PAPER_admin_system.md`**.
 
 ## Preface
 

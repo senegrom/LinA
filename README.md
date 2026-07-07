@@ -40,7 +40,7 @@ The narrative further below records the round-by-round hypothesis-testing trail 
 
 | Read | For |
 |---|---|
-| [`STATE_R417.md`](STATE_R417.md) | **Definitive consolidated state** (§§1-25), the canonical entry point |
+| [`STATE_R417.md`](STATE_R417.md) | **Definitive current-state doc**, the canonical entry point |
 | [`PAPER_admin_system.md`](PAPER_admin_system.md) | The standalone publishable paper on the recovered administrative system |
 | [`FINDINGS.md`](FINDINGS.md) | Current findings ledger |
 | [`CORPUS_TRANSLATION.md`](CORPUS_TRANSLATION.md) | Function-level rendering of all 1,721 inscriptions |
@@ -574,7 +574,7 @@ github.com/senegrom/LinA, PAPER_admin_system.md.
 
 **Rounds 434-489 administrative-system synthesis (June 2026, Opus 4.8):**
 A long arc that assembled the descriptive layer into one coherent picture
-(full detail in STATE_R417.md §8-12, FINDINGS.md, dashboard_v3.html;
+(full detail in STATE_R417.md, FINDINGS.md, dashboard_v3.html;
 MONOGRAPH.md §35.10). A whole-corpus genre classifier (R476) shows the corpus
 is a palace ECONOMY (the HT account spine) wrapped in two SEALING subsystems —
 the HT nodule = person/WHO, the Khania roundel = commodity/WHAT (R450) — and a

@@ -3,7 +3,7 @@
 ## Function recovered, language mostly not — a descriptive program over the 1,721-inscription corpus
 
 *Author: G. Heise (project lead, computational analysis)*
-*Program period: Rounds 1-573 (2025-2026). Authoritative state: `STATE_R417.md` (§§1-25); standalone paper: `PAPER_admin_system.md`; full corpus rendering: `CORPUS_TRANSLATION.md`.*
+*Program period: Rounds 1-573 (2025-2026). Authoritative state: `STATE_R417.md`; standalone paper: `PAPER_admin_system.md`; full corpus rendering: `CORPUS_TRANSLATION.md`.*
 
 > **This abstract was rewritten (2026-07-06) to describe the current program.** The project's early phase (Rounds 1-417) pursued a probabilistic *substrate-affiliation localization*. The **R410-R417 critical self-audit** corrected that program's headline statistics (a 16-event Fisher composite, a "perfect classifier" AUC) and re-bounded its central posterior to a prior-dominated ~16% range; the project then ran as a purely **descriptive** reconstruction. The affiliation inference is retained below only as the modest, firewalled hypothesis it now is — it is not the program's result. The earlier affiliation abstract is preserved in the project's git history.
 
@@ -27,7 +27,7 @@
 
 - **`PAPER_admin_system.md`** — the standalone, review-ready synthesis of the administrative system, every figure traced to a committed round.
 - **`CORPUS_TRANSLATION.md`** — a best-attempt *function-level* rendering of all 1,721 inscriptions under the evidence tiers (secure values translated, recovered roles braced, everything else shown untranslated; no phonetic readings, no theonyms).
-- **`STATE_R417.md`** (§§1-25) — the authoritative running state; **`FINDINGS.md`** — the calibrated findings ledger.
+- **`STATE_R417.md`** — the authoritative current-state doc; **`FINDINGS.md`** — the calibrated findings ledger.
 - The pre-registered **predictions ledger** (`analysis/r563_predictions_ledger_results.txt`) — 35 falsifiable predictions for future finds, the post-audit successor to a Popperian falsifier statement.
 
 ## Citations
@@ -47,4 +47,4 @@
 
 ---
 
-*Project archive: `E:/OneDrive/Coding/LinA/`. Definitive state document: `STATE_R417.md` (§§1-25). Round-by-round analysis scripts and saved outputs: `analysis/`. The affiliation inference remains a ~16%-posterior (prior-dominated, [0.05-0.30]) hypothesis, firewalled from the descriptive reconstruction and held lightly.*
+*Project archive: `E:/OneDrive/Coding/LinA/`. Definitive state document: `STATE_R417.md`. Round-by-round analysis scripts and saved outputs: `analysis/`. The affiliation inference remains a ~16%-posterior (prior-dominated, [0.05-0.30]) hypothesis, firewalled from the descriptive reconstruction and held lightly.*
