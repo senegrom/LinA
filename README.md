@@ -24,7 +24,7 @@ Linear A is the writing system of Minoan Crete (c. 1800–1450 BCE). It has been
 
 3. **The propose-and-test program found a sharp dichotomy.** *Class-level* function / metrology / sub-typing hypotheses can pass within-corpus null tests; **every specific phonetic/lexical reading of an opaque item fails its null** (tested against Linear B, Anatolian, Semitic, Hurrian, theonyms, and operator etymologies — R508/R517/R518/R519). The retired headline statistics (`Fisher p = 1.36e-42`, `ROC AUC = 1.0`, `P(H_NEO) ≈ 98.6%`) are documented as corrected, not quietly dropped.
 
-This was framed as an **extraordinary claim** in earlier drafts — and the project's own red-team subsequently retired the extraordinary part. What survives is an ordinary but solid result: the recovered administrative machinery of a Bronze-Age chancery, with the language itself still mostly locked. For the current state see **`PAPER_admin_system.md`**, **`STATE_R417.md`**, and **`FINDINGS.md`**.
+This was framed as an **extraordinary claim** in earlier drafts — and the project's own red-team subsequently retired the extraordinary part. What survives is an ordinary but solid result: the recovered administrative machinery of a Bronze-Age chancery, with the language itself still mostly locked. For the current state see **`PAPER_admin_system.md`**, **`STATE.md`**, and **`FINDINGS.md`**.
 
 ---
 
@@ -40,7 +40,7 @@ This README leads with the current converged state. The round-by-round history i
 
 | Read | For |
 |---|---|
-| [`STATE_R417.md`](STATE_R417.md) | **Definitive current-state doc**, the canonical entry point |
+| [`STATE.md`](STATE.md) | **Definitive current-state doc**, the canonical entry point |
 | [`PAPER_admin_system.md`](PAPER_admin_system.md) | The standalone publishable paper on the recovered administrative system |
 | [`FINDINGS.md`](FINDINGS.md) | Current findings ledger |
 | [`CORPUS_TRANSLATION.md`](CORPUS_TRANSLATION.md) | Function-level rendering of all 1,721 inscriptions |
@@ -52,7 +52,7 @@ This README leads with the current converged state. The round-by-round history i
 
 ## The Bottom Line
 
-**Function recovered, language mostly not.** Linear A's administrative *system* is substantially reconstructed — two sealing subsystems (HT-nodule *WHO* / Khania-roundel *WHAT*), two rigid slot grammars (the libation pericope and the `PN < CLASSIFIER < COMMODITY < NUMERAL` ledger entry, which predicts held-out entries at 99.3%), a closed ~5-operator chancery whose arithmetic (KU-RO = total) closes on a bounded 61.5–80% of testable sections, a full commodity ladder, and an additive metrology — split into a **pan-Cretan layer that travels with the script** and **site-local accounting regimes**, on an ancient shared platform (conditional on the MM II dating of Phaistos). Coverage v3: **6.5% of word-types read, 74.8% function-assigned, 18.7% opaque** (lexical tokens 15.9 / 68.1 / 16.0); read signs carry **85.8% of sign occurrences**; **95.5% of everything written is formula, names, and numbers**, leaving a 3.99% open-and-opaque residue. Which substrate *language* the script encodes is a separate, **firewalled, prior-dominated ~16% [0.05–0.30] hypothesis** — held lightly, moved by no reading. See `STATE_R417.md` / `PAPER_admin_system.md`.
+**Function recovered, language mostly not.** Linear A's administrative *system* is substantially reconstructed — two sealing subsystems (HT-nodule *WHO* / Khania-roundel *WHAT*), two rigid slot grammars (the libation pericope and the `PN < CLASSIFIER < COMMODITY < NUMERAL` ledger entry, which predicts held-out entries at 99.3%), a closed ~5-operator chancery whose arithmetic (KU-RO = total) closes on a bounded 61.5–80% of testable sections, a full commodity ladder, and an additive metrology — split into a **pan-Cretan layer that travels with the script** and **site-local accounting regimes**, on an ancient shared platform (conditional on the MM II dating of Phaistos). Coverage v3: **6.5% of word-types read, 74.8% function-assigned, 18.7% opaque** (lexical tokens 15.9 / 68.1 / 16.0); read signs carry **85.8% of sign occurrences**; **95.5% of everything written is formula, names, and numbers**, leaving a 3.99% open-and-opaque residue. Which substrate *language* the script encodes is a separate, **firewalled, prior-dominated ~16% [0.05–0.30] hypothesis** — held lightly, moved by no reading. See `STATE.md` / `PAPER_admin_system.md`.
 
 ---
 
@@ -69,7 +69,6 @@ This README leads with the current converged state. The round-by-round history i
 | **Chronological timeline** (MMIA → LMIIIA, click a period) | [`analysis/viz/interactive_timeline.html`](analysis/viz/interactive_timeline.html) |
 | **Inscription browser** (all 1,721 inscriptions, filter & search) | [`analysis/viz/inscription_browser.html`](analysis/viz/inscription_browser.html) |
 | **Commodity flow explorer** (sites → logograms → recipients) | [`analysis/viz/commodity_explorer.html`](analysis/viz/commodity_explorer.html) |
-| **How the program got here** (two eras) | [`TIMELINE.md`](TIMELINE.md) |
 | **Calibrated findings** (with confidence levels) | [`FINDINGS.md`](FINDINGS.md) |
 | **Sign inventory & syllabary tables** | [`sign-inventory.md`](sign-inventory.md) |
 | **Inscription catalogue** | [`inscriptions.md`](inscriptions.md) |
@@ -151,11 +150,10 @@ The full corpus is in `data/lineara.xyz/inscriptions.json` (1,721 inscriptions, 
 ```
 LinA/
 ├── README.md                          ← you are here
-├── STATE_R417.md                      ← authoritative current state (start here)
+├── STATE.md                      ← authoritative current state (start here)
 ├── PAPER_admin_system.md              ← standalone post-audit paper
 ├── ABSTRACT.md                        ← 5-minute briefing (corrected)
 ├── FINDINGS.md                        ← calibrated findings ledger
-├── TIMELINE.md                        ← two-era orientation + current state
 ├── CORPUS_TRANSLATION.md              ← function-level rendering of all 1,721 inscriptions
 ├── dashboard_v3.html                  ← interactive self-contained HTML
 ├── linear-a-compendium.md             ← background: discovery, script, language
@@ -192,7 +190,7 @@ LinA/
 
 ## How the rounds played out
 
-The program ran in two eras: an early **affiliation-localization** effort (rejecting candidate language families in turn), and — from the **R410–R417 critical self-audit** onward — the **descriptive reconstruction** that is its actual result. The audit corrected the affiliation program's inflated statistics and re-bounded its central posterior to a prior-dominated ~16%. See [`TIMELINE.md`](TIMELINE.md) and [`STATE_R417.md`](STATE_R417.md).
+The program ran in two eras: an early **affiliation-localization** effort (rejecting candidate language families in turn), and — from the **R410–R417 critical self-audit** onward — the **descriptive reconstruction** that is its actual result. The audit corrected the affiliation program's inflated statistics and re-bounded its central posterior to a prior-dominated ~16%. See [`STATE.md`](STATE.md).
 
 ---
 
@@ -254,4 +252,4 @@ github.com/senegrom/LinA, PAPER_admin_system.md.
 
 > *"95.5% of everything written is formula, names, and numbers; the open-and-opaque residue is 3.99% of the corpus."* — the capstone bound
 
-> *"The substrate-affiliation hypothesis is a prior-dominated ~16% [0.05–0.30] range, firewalled from every descriptive result and moved by no reading."* — `STATE_R417.md`
+> *"The substrate-affiliation hypothesis is a prior-dominated ~16% [0.05–0.30] range, firewalled from every descriptive result and moved by no reading."* — `STATE.md`

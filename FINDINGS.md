@@ -1,6 +1,6 @@
 # Linear A — Project Findings (calibrated)
 
-*The findings at their proper confidence level, current as of ~Round 573. Simplified 2026-07 to the surviving results only — the round-by-round history lives in git and in `PAPER_admin_system.md`'s per-round citations. Current-state companion: `STATE_R417.md`. Full synthesis: `PAPER_admin_system.md`. Function-level rendering of every inscription: `CORPUS_TRANSLATION.md`.*
+*The findings at their proper confidence level, current as of ~Round 573. Simplified 2026-07 to the surviving results only — the round-by-round history lives in git and in `PAPER_admin_system.md`'s per-round citations. Current-state companion: `STATE.md`. Full synthesis: `PAPER_admin_system.md`. Function-level rendering of every inscription: `CORPUS_TRANSLATION.md`.*
 
 **One line:** *function recovered, language mostly not* — the administrative system is reconstructed; the *role* of ~84% of written tokens is understood, the *value* of ~16% is read.
 
