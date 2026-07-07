@@ -71,7 +71,6 @@ This README leads with the current converged state. The round-by-round history i
 | **Commodity flow explorer** (sites → logograms → recipients) | [`analysis/viz/commodity_explorer.html`](analysis/viz/commodity_explorer.html) |
 | **Calibrated findings** (with confidence levels) | [`FINDINGS.md`](FINDINGS.md) |
 | **Sign inventory & syllabary tables** | [`sign-inventory.md`](sign-inventory.md) |
-| **Inscription catalogue** | [`inscriptions.md`](inscriptions.md) |
 | **The pre-registered predictions ledger** (35 falsifiable predictions for future finds) | [`analysis/r563_predictions_ledger_results.txt`](analysis/r563_predictions_ledger_results.txt) |
 | **Bibliography** | [`bibliography.md`](bibliography.md) · [`bibliography_complete.md`](bibliography_complete.md) |
 
@@ -158,9 +157,7 @@ LinA/
 ├── dashboard_v3.html                  ← interactive self-contained HTML
 ├── linear-a-compendium.md             ← background: discovery, script, language
 ├── sign-inventory.md                  ← syllabary tables, logograms, fractions
-├── inscriptions.md                    ← key inscription catalogue
 ├── bibliography.md                    ← scholarly references
-├── approaches.md                      ← methodology overview
 │
 ├── analysis/                          ← ~570 standard-library Python scripts (one per round) + *_results.txt
 │   ├── rNNN_*.py                      ← one self-contained script per round, each with a sibling *_results.txt
