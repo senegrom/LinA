@@ -1,6 +1,6 @@
 # STATE — Linear A program, current state
 
-*Authoritative current-state snapshot, maintained through ~Round 573 (2026). The filename `STATE_R417.md` is retained for continuity; "R417" marks the critical self-audit that pivoted the program from affiliation-localization to descriptive reconstruction. Full thematic synthesis: `PAPER_admin_system.md`. Function-level rendering of every inscription: `CORPUS_TRANSLATION.md`.*
+*Authoritative current-state snapshot, maintained through ~Round 573 (2026). Full thematic synthesis: `PAPER_admin_system.md`. Function-level rendering of every inscription: `CORPUS_TRANSLATION.md`.*
 
 This document states only **what is correct now and survived** — the findings that held across the program's rounds and were not later refuted. The round-by-round history is not reproduced here; it lives in git and in `PAPER_admin_system.md`'s per-round citations.
 
