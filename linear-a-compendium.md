@@ -314,6 +314,8 @@ The **Eteocretan language**, attested ~1,000 years after Linear A in alphabetic 
 
 Despite the language remaining undeciphered, significant aspects of Linear A are understood from context, structural analysis, and comparison with Linear B.
 
+*The readings below are the field's traditional/proposed identifications, compiled as background. For this project's own tested position — which of these survive a within-corpus null (the arithmetic operators, logograms, and core toponyms do; the theonym and vessel-word readings do not) — see `PAPER_admin_system.md` and `README.md`.*
+
 ### Administrative / Accounting Nature
 
 The majority of Linear A documents are administrative: inventory records, trade transactions, personnel data, goods distribution, and possibly taxes. Dedicated archive rooms existed at sites like Zakros and Hagia Triada.
