@@ -158,6 +158,7 @@ LinA/
 ├── linear-a-compendium.md             ← background: discovery, script, language
 ├── sign-inventory.md                  ← syllabary tables, logograms, fractions
 ├── bibliography.md                    ← scholarly references
+├── bibliography_complete.md           ← full external academic bibliography
 │
 ├── analysis/                          ← ~570 standard-library Python scripts (one per round) + *_results.txt
 │   ├── rNNN_*.py                      ← one self-contained script per round, each with a sibling *_results.txt
