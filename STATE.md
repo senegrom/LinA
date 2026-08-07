@@ -1,6 +1,6 @@
 # STATE — Linear A program, current state
 
-*Authoritative current-state snapshot, maintained through ~Round 573 (2026). Full thematic synthesis: `PAPER_admin_system.md`. Function-level rendering of every inscription: `CORPUS_TRANSLATION.md`.*
+*Authoritative current-state snapshot, maintained through Round 621 (2026). The core whole-corpus synthesis remains the r573 result; r617–r621 add controlled external-evidence and data-quality tests. Full thematic synthesis: `PAPER_admin_system.md`. Function-level rendering of every inscription: `CORPUS_TRANSLATION.md`.*
 
 This document states only **what is correct now and survived** — the findings that held across the program's rounds and were not later refuted. The round-by-round history is not reproduced here; it lives in git and in `PAPER_admin_system.md`'s per-round citations.
 
@@ -8,7 +8,7 @@ This document states only **what is correct now and survived** — the findings 
 
 ## Headline
 
-**Function recovered, language mostly not.** Linear A is the undeciphered administrative and cult script of Minoan Crete (c. 1800-1450 BCE; GORILA corpus via lineara.xyz, 1,721 inscriptions). The program is a descriptive reconstruction, not a phonetic decipherment: the administrative *system* is substantially recovered while most word *values* remain unread. The honest calibration anchor is Kober's tripod (1948) — a partial sign grid and an administrative skeleton — not Ventris–Chadwick decipherment (1952).
+**Function recovered, language mostly not.** Linear A is the undeciphered administrative and cult script of Minoan Crete (c. 1800-1450 BCE; committed GORILA/lineara.xyz snapshot, 1,721 database records). The program is a descriptive reconstruction, not a phonetic decipherment: the administrative *system* is substantially recovered while most word *values* remain unread. The honest calibration anchor is Kober's tripod (1948) — a partial sign grid and an administrative skeleton — not Ventris–Chadwick decipherment (1952).
 
 ## The recovered administrative system
 
@@ -31,6 +31,18 @@ The current coverage line (v3): **word-types 6.5% READ / 74.8% FUNCTION-assigned
 
 Directed propose-and-test made the program's central dichotomy decisive: **class-level function / metrology / sub-typing hypotheses can pass a within-corpus null; every specific phonetic or lexical reading of an opaque item fails one** — across Linear B, Anatolian, Semitic, and Hurrian comparanda, theonyms, and operator etymologies (the two most-cited field readings, KU-RO ~ Semitic *"all"* and JA-SA-SA-RA-ME = Asherah, both fail at chance). A final one-target-at-a-time assault worked the residue to completion: it **validated the sealing category-tags KU / KA / RO / ZE / SI** (a non-person stratum; denotations undetermined), classed the **`*309` family** (a muster-paradigm category head) and the **`*815` family** (a quantified vessel-class head group), and formally exhausted the remainder at its attestation counts.
 
+## External-evidence programme (R617–R621)
+
+The next programme did not reopen unconstrained cognate hunting. It froze the r573 model, ingested only auditable external or revised evidence, and made non-identifiability and data leakage first-class outcomes.
+
+- **R617 — public-corpus reconciliation.** Against the pinned public `lineara.xyz` source, the committed 1,721-record snapshot has **0 additions, 0 removals, 6 changed transcriptions, 53 metadata changes, and 0 recurrence-threshold crossings**. These are re-editions/corrections (**FC-H**), not newly excavated HT or non-HT tablets. Three r563 prediction rows are therefore marked `TRIGGERED_REQUIRES_NAMED_TEST`; none is automatically scored support, contradiction, or underpowered from a generic record-count proxy. The upstream JavaScript also contains one conflicting duplicate key, **KH101**; JavaScript's last-value rule is reproduced only under an explicit policy and both versions are fingerprinted in `reports/r617_upstream_duplicate_keys.json`. The full **107-document RILA-S1** crosswalk remains open because no exact, authoritative, redistribution-permitted machine-readable edition was available; database records are not treated as physical-document counts.
+- **R618 — KN Zg 58 fraction constraints.** The preliminary publication identifies six distinct fraction signs but supplies neither their exact identities nor explicit inequalities or values. Consequently all **6! = 720** relative orders remain possible; the secure J = 1/2 anchor cannot constrain an anonymous sequence. Verdict: **non-identifiable**, with no inferred fraction value.
+- **R619 — KN Zg 57 iconographic transfer.** PA→vessel and KA→textile are underpowered in the frozen corpus. RU is sharply enriched beside vessel-class bases at token level, but all target evidence comes from **one distinct vessel base** and repeated tokens are dependent. It remains a priority, document/base-clustered follow-up—not a semantic reading, sound value, or language-family result.
+- **R620 — sign/allograph layer.** Exact transliteration↔glyph alignment yields **267 mapping rows, 260 canonical labels, and 262 Linear A codepoints**; seven labels map to multiple codepoints and five codepoints map to multiple catalogue labels. These are separated as allograph candidates versus catalogue aliases rather than normalized away. Nine of ten visible KN Zg 57b glyphs receive strict provisional corpus suggestions, trained with **all KN Zg 57/58 records excluded**; they remain provisional until a full epigraphic edition.
+- **R621 — recurrence unlock.** The revised public snapshot creates **zero** standard recurrence-threshold crossings, zero function-retest candidates, zero READ candidates, and zero automatic promotions. Frequency remains an unlock condition, not evidence of meaning.
+
+**Net result:** the new evidence programme improves provenance, catches real corrections and encoding hazards, and creates executable tests for the Knossos objects, but it changes **none** of the r573 coverage, affiliation, or lexical-reading headlines.
+
 ## What the R410–R417 audit corrected (do not re-inflate)
 
 - The 16-event chain "Fisher p = 1.36e-42" was **inflated** (non-independent events) → the defensible figure is the program's own Brown-corrected ~1e-14.
@@ -48,8 +60,9 @@ The distinct question of which substrate *language* Linear A encodes is a **stru
 2. Mandatory **within-corpus nulls** (with the split-half baseline for any distinctiveness claim) plus held-out validation; report small-N caveats.
 3. **Resist narrative hardening** — error bars must not shrink as rhetoric grows; analyst priors are not measured posteriors.
 4. **Positional bias ≠ morpheme** — a final-biased sign needs an independent semantic test before grammatical-suffix status.
-5. **Data guards:** the "R464 guard" (`*NNN` sign-ids and subscript digits are *not* numerals) and the "ZA support-tag guard" (all 44 Zakros tablet-series records are mis-tagged 'Stone vessel' in lineara.xyz — gate Zakros by ID series).
+5. **Snapshot-aware data gates:** the committed baseline mis-tags all 44 Zakros tablet-series records as `Stone vessel`; gate them by ID series. The pinned public revision corrects this metadata, but historical analyses must retain their declared snapshot.
+6. **Encoding/identity guards:** `*NNN` sign IDs and subscript digits are not numerals; duplicate JavaScript `Map` keys, many-to-one codepoints, and one-to-many sign labels must be surfaced rather than silently collapsed.
 
 ## Deliverables
 
-`PAPER_admin_system.md` (standalone synthesis) · `CORPUS_TRANSLATION.md` (function-level rendering of all 1,721 inscriptions) · `FINDINGS.md` (calibrated findings) · `analysis/r563_predictions_ledger_results.txt` (35 pre-registered predictions for future finds) · `analysis/` (every round's script + saved output).
+`PAPER_admin_system.md` (standalone synthesis) · `CORPUS_TRANSLATION.md` (function-level rendering of all 1,721 inscriptions) · `FINDINGS.md` (calibrated findings) · `analysis/r563_predictions_ledger_results.txt` (35 pre-registered predictions) · `analysis/r617_external_corpus_reconciliation_results.txt` through `analysis/r621_recurrence_unlock_results.txt` (external-evidence programme) · `reports/r617_*` through `reports/r621_*` (machine-readable audits) · `analysis/` (the scientific script/result ledger).
