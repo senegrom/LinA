@@ -1,28 +1,30 @@
 # Linear A — A Computational Decipherment Project
 
-> **The Bronze-Age script of Minoan Crete, attacked with ~573 rounds of deterministic Python analysis and repeated adversarial self-audit.**
+> **The Bronze-Age script of Minoan Crete: a frozen r573 whole-corpus model followed by controlled r617–r621 external-evidence tests.**
 
 ![status](https://img.shields.io/badge/status-function%20recovered%2C%20language%20mostly%20not-brightgreen)
-![rounds](https://img.shields.io/badge/rounds-573%2B-blue)
-![analyses](https://img.shields.io/badge/analyses-570%2B-blue)
+![rounds](https://img.shields.io/badge/programme-r621-blue)
+![analyses](https://img.shields.io/badge/scientific%20scripts-575%2B-blue)
 ![dashboard](https://img.shields.io/badge/dashboard-v3%20available-success)
 ![paper](https://img.shields.io/badge/paper-PAPER__admin__system-informational)
 ![affiliation](https://img.shields.io/badge/affiliation-~16%25%20%5B0.05--0.30%5D%20prior--dominated-orange)
 ![coverage](https://img.shields.io/badge/types-74.8%25%20function--assigned%2C%206.5%25%20read-orange)
-![corpus](https://img.shields.io/badge/corpus-1721%20inscriptions-lightgrey)
-![python](https://img.shields.io/badge/python-3.14-blue)
+![corpus](https://img.shields.io/badge/snapshot-1721%20records-lightgrey)
+![python](https://img.shields.io/badge/python-3.12%2B-blue)
 
 ---
 
 ## TL;DR
 
-Linear A is the writing system of Minoan Crete (c. 1800–1450 BCE). It has been undeciphered for over a century. This project is a long-running, **573-round, 200+ analysis** computational investigation of the entire 1,721-inscription corpus. The converged headline is **"function recovered, language mostly not."** It does not claim to "solve" Linear A in the sense of word-for-word translation — that requires a bilingual inscription, which does not exist. What it does claim, after the **R410–R417 critical self-audit** corrected several earlier overstatements:
+Linear A is the writing system of Minoan Crete (c. 1800–1450 BCE). It has been undeciphered for over a century. This project is a long-running, **numbered programme through r621**: a whole-corpus descriptive investigation through r573 followed by controlled external-evidence rounds r617–r621 over the committed 1,721-record snapshot. The converged headline is **"function recovered, language mostly not."** It does not claim to "solve" Linear A in the sense of word-for-word translation — that requires a bilingual inscription, which does not exist. What it does claim, after the **R410–R417 critical self-audit** corrected several earlier overstatements:
 
 1. **The administrative *function* is substantially recovered.** KU-RO = "total" verifies arithmetically across the corpus (p ≈ 0.001). Commodity logograms, the `PN < CLASSIFIER < COMMODITY < NUMERAL` entry template (held-out accuracy 99.3%, R485), decimal+fractional metrology, the rigid libation-formula slot order, place names, and personnel records are all parseable. About **74.8% of word-types can be assigned a function or class**, 6.5% are securely *read*, and 18.7% remain opaque (coverage v3, r572; **token-level opacity 16.0%** after the final-target assault validated the sealing category-tags KU/KA/RO/ZE/SI and classed the *309/*815 families; no method can exceed 84.5% of types / 94.0% of tokens on this corpus). A full function-level rendering of every inscription is in **`CORPUS_TRANSLATION.md`**. At the *sign* level the script is overwhelmingly pronounceable — READ signs carry **85.8% of sign occurrences**. The deeper geography is a **partition** (r526–r553): the script, entry template, orthographic convention, and metrology are **pan-Cretan** — and, conditional on Phaistos's MM II dating, that shared platform is *centuries older* than the LM IB archives (r548) — while the accounting regimes are **site-local**: the operator chancery is a late Hagia Triada house practice (damage-robust, r547), Khania runs a roundel-receipt regime with no confirmed satellite, and Zakros — with Arkhanes — represents the island-default configuration (shared format, no chancery). KU-RO closure is bounded **[61.5%, 80%]** with one-sided damage bias. The capstone bound (r559/r572): **95.5% of everything written is formula + names + numbers** — the open-and-opaque residue where new linguistic content could hide is **3.99%** (210 tokens).
 
 2. **Specific genetic affiliation remains unproven and is treated as such.** Earlier rounds led with a Tyrsenian-areal / Neolithic-Anatolian-substrate thesis; the audit re-bounded affiliation to a **prior-dominated ~16% credible range [0.05–0.30]** (R415/R491). A strict descriptive-vs-affiliation **firewall** is now enforced: no proposed phonetic or lexical reading moves the affiliation posterior. Sound correspondences fail the Ringe/Bomhard test and Swadesh-100 returns no basic-vocabulary matches against any candidate family.
 
 3. **The propose-and-test program found a sharp dichotomy.** *Class-level* function / metrology / sub-typing hypotheses can pass within-corpus null tests; **every specific phonetic/lexical reading of an opaque item fails its null** (tested against Linear B, Anatolian, Semitic, Hurrian, theonyms, and operator etymologies — R508/R517/R518/R519). The retired headline statistics (`Fisher p = 1.36e-42`, `ROC AUC = 1.0`, `P(H_NEO) ≈ 98.6%`) are documented as corrected, not quietly dropped.
+
+**2026 external-evidence update (R617–R621).** The pinned public source adds no records but supplies six transcription and 53 metadata corrections; KN Zg 58 remains non-identifiable at the published resolution; KN Zg 57 yields a single-base RU–vessel lead rather than a reading; the allograph/codepoint layer is now explicit; and no recurrence threshold or lexical promotion fires. None of the r573 headline percentages or affiliation bounds changes. See [`START_HERE.md`](START_HERE.md) and [`STATE.md`](STATE.md).
 
 This was framed as an **extraordinary claim** in earlier drafts — and the project's own red-team subsequently retired the extraordinary part. What survives is an ordinary but solid result: the recovered administrative machinery of a Bronze-Age chancery, with the language itself still mostly locked. For the current state see **`PAPER_admin_system.md`**, **`STATE.md`**, and **`FINDINGS.md`**.
 
@@ -40,7 +42,8 @@ This README leads with the current converged state. The round-by-round history i
 
 | Read | For |
 |---|---|
-| [`STATE.md`](STATE.md) | **Definitive current-state doc**, the canonical entry point |
+| [`START_HERE.md`](START_HERE.md) | Operational repository map, maintained commands, and r617–r621 outputs |
+| [`STATE.md`](STATE.md) | **Definitive current-state doc**, the canonical scientific entry point |
 | [`PAPER_admin_system.md`](PAPER_admin_system.md) | The standalone publishable paper on the recovered administrative system |
 | [`FINDINGS.md`](FINDINGS.md) | Current findings ledger |
 | [`CORPUS_TRANSLATION.md`](CORPUS_TRANSLATION.md) | Function-level rendering of all 1,721 inscriptions |
@@ -60,6 +63,7 @@ This README leads with the current converged state. The round-by-round history i
 
 | What you want | Where to go |
 |---|---|
+| **Operational map and latest evidence rounds** | [`START_HERE.md`](START_HERE.md) |
 | **Read the standalone paper** (the administrative system, review-ready) | [`PAPER_admin_system.md`](PAPER_admin_system.md) |
 | **Function-level rendering of every inscription** | [`CORPUS_TRANSLATION.md`](CORPUS_TRANSLATION.md) |
 | **5-minute version** | [`ABSTRACT.md`](ABSTRACT.md) |
@@ -83,8 +87,8 @@ This README leads with the current converged state. The round-by-round history i
 | **Corpus** | 1,721 inscriptions (GORILA via lineara.xyz); ~1,237 word-types, ~3,591 lexical tokens, hapax-dominated |
 | **Sites** | 53 findspots — Hagia Triada (~64% of tokens), Khania, Zakros, Phaistos, and ~40 further Cretan sites, plus a small off-island tail |
 | **Scribes** | 102 hands identified (51 with 5+ tablets) |
-| **Rounds** | ~573 incremental analysis cycles; from R410–R417 on, under a descriptive-vs-affiliation firewall |
-| **Analysis code** | standard-library Python 3 only, one self-contained script per round in [`analysis/`](analysis/), each with saved stdout |
+| **Rounds** | Numbered programme through r621: scientific scripts r1–r573 and r617–r621; r574–r616 were maintenance-only |
+| **Analysis code** | standard-library Python 3 only; numbered self-contained scripts and sibling results in [`analysis/`](analysis/), with historical paths frozen |
 | **Method** | mandatory within-corpus null tests + held-out validation; no third-party numerics; no phonetic decipherment beyond standard readings |
 | **Coverage grading** | every word-type graded READ / FUNCTION-ASSIGNED / OPAQUE (coverage v3) |
 
@@ -140,7 +144,7 @@ cd LinA
 python analysis/<round-script>.py     # any analysis/rNNN_*.py — prints and writes *_results.txt
 ```
 
-The full corpus is in `data/lineara.xyz/inscriptions.json` (1,721 inscriptions, JSON) and `data/linear_a_corpus.tsv` (compact TSV). No API calls, no network dependencies — everything is local and deterministic. The pre-registered predictions ledger is `analysis/r563_predictions_ledger_results.txt`.
+The committed corpus snapshot is in `data/lineara.xyz/inscriptions.json` (1,721 database records, JSON) and `data/linear_a_corpus.tsv` (compact TSV). No API calls, no network dependencies — everything is local and deterministic. The pre-registered predictions ledger is `analysis/r563_predictions_ledger_results.txt`.
 
 ---
 
@@ -148,8 +152,9 @@ The full corpus is in `data/lineara.xyz/inscriptions.json` (1,721 inscriptions, 
 
 ```
 LinA/
-├── README.md                          ← you are here
-├── STATE.md                      ← authoritative current state (start here)
+├── README.md                          ← project overview
+├── START_HERE.md                     ← operational map and maintained commands
+├── STATE.md                          ← authoritative current scientific state
 ├── PAPER_admin_system.md              ← standalone post-audit paper
 ├── ABSTRACT.md                        ← 5-minute briefing (corrected)
 ├── FINDINGS.md                        ← calibrated findings ledger
@@ -159,10 +164,15 @@ LinA/
 ├── sign-inventory.md                  ← syllabary tables, logograms, fractions
 ├── bibliography.md                    ← scholarly references
 ├── bibliography_complete.md           ← full external academic bibliography
+├── docs/                              ← provenance, governance, and research roadmap
+├── tools/                             ← maintained corpus/audit/export utilities
+├── tests/                             ← standard-library regression suite
+├── .github/workflows/                 ← direct-master audit and research automation
 │
-├── analysis/                          ← ~570 standard-library Python scripts (one per round) + *_results.txt
+├── analysis/                          ← ~575 numbered scientific scripts + sibling results
 │   ├── rNNN_*.py                      ← one self-contained script per round, each with a sibling *_results.txt
 │   ├── r563_predictions_ledger_results.txt  ← 35 pre-registered predictions for future finds
+│   ├── r617_* … r621_*                ← external-evidence programme and saved outputs
 │   ├── viz/                           ← 11 interactive HTML visualisations
 │   │   ├── interactive_map.html       ← geographic map (53 sites)
 │   │   ├── inscription_browser.html   ← 1,721-inscription browser
@@ -178,8 +188,11 @@ LinA/
 │   └── *_results.txt                  ← machine-readable outputs
 │
 └── data/
-    ├── lineara.xyz/inscriptions.json  ← primary corpus (1,721 inscriptions)
+    ├── lineara.xyz/inscriptions.json  ← committed 1,721-record baseline snapshot
     ├── lineara2-inscriptions/         ← secondary cross-validation source
+    ├── intake/                        ← quarantined external-evidence inputs
+    ├── provenance/                    ← source and artefact crosswalk ledgers
+    ├── allographs/                    ← sign/codepoint and manual-observation layers
     ├── linear_a_corpus.tsv            ← compact TSV export
     └── sigla/                         ← sign-shape databases
 ```
@@ -188,7 +201,7 @@ LinA/
 
 ## How the rounds played out
 
-The program ran in two eras: an early **affiliation-localization** effort (rejecting candidate language families in turn), and — from the **R410–R417 critical self-audit** onward — the **descriptive reconstruction** that is its actual result. The audit corrected the affiliation program's inflated statistics and re-bounded its central posterior to a prior-dominated ~16%. See [`STATE.md`](STATE.md).
+The programme ran through an early **affiliation-localization** era, the **R410–R417 critical self-audit**, and the post-audit **descriptive reconstruction** that is its actual result. R617–R621 then froze that model and tested revised public data plus the preliminary Knossos evidence without reopening unconstrained cognate search. The audit-corrected affiliation hypothesis remains prior-dominated at ~16%; see [`STATE.md`](STATE.md).
 
 ---
 
