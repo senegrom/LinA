@@ -6,9 +6,10 @@ venv/
 .claude/
 .DS_Store
 
-# Local or rights-restricted source intake. Commit only permitted,
-# provenance-complete snapshots outside this local/ directory.
+# Local, generated, or rights-restricted source intake. The pinned public
+# upstream snapshot is downloaded by CI and is not duplicated in git.
 data/intake/local/
+data/intake/upstream/
 *.local.json
 *.local.tsv
 

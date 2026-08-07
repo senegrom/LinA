@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "source": {
+    "citation": "Kanta, A.; Nakassis, D.; Palaima, T. G.; Perna, M. (2024), 'An archaeological and epigraphical overview of some inscriptions found in the Cult Center of the city of Knossos (Anetaki plot)', Ariadne 29, 27-43.",
+    "article_url": "https://ejournals.lib.uoc.gr/Ariadne/article/view/1841",
+    "scope_note": "The article is explicitly preliminary; a fuller publication is announced as forthcoming.",
+    "evidence_cutoff": "2026-08-07"
+  },
+  "documents": {
+    "KNZg57": {
+      "physical_document": "ivory ring",
+      "site": "Knossos",
+      "register": "ritual/iconographic",
+      "faces": {
+        "A": {
+          "direction": "circular; local direction partly inferable",
+          "metopes": "at least 25 object/sign compartments across preserved description; exact full segmentation not published",
+          "observations": [
+            {
+              "class": "animal",
+              "count": 12,
+              "status": "published aggregate",
+              "note": "quadrupeds, one per metope"
+            },
+            {
+              "class": "vessel",
+              "count_min": 10,
+              "status": "published aggregate"
+            },
+            {
+              "class": "amphora",
+              "count": 6,
+              "status": "published aggregate",
+              "note": "same broad vessel typology"
+            },
+            {
+              "class": "rhyton",
+              "count": 1,
+              "status": "published statement",
+              "adjunct_present": false
+            },
+            {
+              "class": "tripod",
+              "count": 1,
+              "status": "published statement",
+              "adjunct_present": false
+            }
+          ],
+          "secure_ligature_adjunct_examples": [
+            "PA",
+            "RU"
+          ]
+        },
+        "B": {
+          "direction": "probably left-to-right",
+          "observations": [
+            {
+              "class": "sign_group",
+              "count": 6,
+              "status": "published aggregate"
+            },
+            {
+              "class": "logogram",
+              "count": 3,
+              "status": "published aggregate",
+              "candidates": [
+                "GRA",
+                "FIG?",
+                "OLIV?"
+              ]
+            }
+          ],
+          "numerals_present": false
+        },
+        "C": {
+          "direction": "left-to-right",
+          "damage_fraction_min": 0.4,
+          "observations": [
+            {
+              "class": "sign_group",
+              "count_min": 9,
+              "status": "published aggregate"
+            },
+            {
+              "class": "textile_logogram",
+              "count": 5,
+              "status": "published aggregate",
+              "note": "distinguished by fringes"
+            }
+          ],
+          "secure_ligature_adjunct_examples": [
+            "KA"
+          ]
+        },
+        "D": {
+          "damage": "extreme",
+          "observations": [
+            {
+              "class": "hide_logogram",
+              "count_approx": 9,
+              "status": "published aggregate"
+            }
+          ],
+          "uncertain_ligature_restorations": [
+            "KA",
+            "QE",
+            "KO"
+          ]
+        }
+      },
+      "sign_totals": {
+        "complete_or_partial": 84,
+        "traces_or_space_restorations": 35,
+        "estimated_total": 119,
+        "numerals": 0
+      },
+      "repeated_signs_noted_by_article": [
+        "A",
+        "KU",
+        "DI",
+        "KA"
+      ],
+      "public_transcription_status": "partial/preliminary in lineara.xyz; the article does not publish a full sign-by-sign edition"
+    },
+    "KNZg58": {
+      "physical_document": "ivory handle",
+      "site": "Knossos",
+      "register": "accounting",
+      "faces": {
+        "alpha": "two probable vessel logograms with phonetic ligatures, followed by ten; probable new sign; rare *180 and *181",
+        "beta": "four-sign sequence at right, first damaged; probable hide sign at left",
+        "gamma": "boar and probable pig signs, without numerals",
+        "delta": "two ligatured vessel signs followed by units and a sequence of six distinct fraction signs"
+      },
+      "fraction_sequence": {
+        "count": 6,
+        "distinct": true,
+        "published_sign_ids": [],
+        "published_explicit_inequalities": [],
+        "absolute_values_published": false,
+        "note": "The preliminary article says the sequence may reveal relative values and differs from prior proposals, but does not print the six sign identities or a formal ordering."
+      },
+      "public_transcription_status": "empty placeholder in lineara.xyz at the pinned upstream snapshot"
+    }
+  },
+  "hand_observations": [
+    {
+      "canonical_sign": "A",
+      "catalogue": "AB08",
+      "KNZg57": "consistent calligraphic form on the ring",
+      "KNZg58": "linearized form on the handle"
+    },
+    {
+      "canonical_sign": "KA",
+      "catalogue": "AB77",
+      "KNZg57": "consistent calligraphic form on the ring",
+      "KNZg58": "different orientation of internal strokes on the handle"
+    },
+    {
+      "canonical_sign": "A+KA",
+      "catalogue": "ligature",
+      "KNZg57": "A above KA",
+      "KNZg58": "A below KA"
+    }
+  ]
+}

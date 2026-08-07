@@ -1,19 +1,18 @@
 # Analysis archive
 
-This directory is the project's append-only experiment ledger. It is
-intentionally flat: `rNNN_*` filenames are stable citation addresses used by
-prose, outputs, visualisations, and the git history.
+This directory is the project's experiment ledger. Historical `rNNN_*`
+filenames are stable scientific addresses used by prose, outputs,
+visualisations, and git history. Do not mass-renumber or move them.
 
 ## Numbering state
 
-- Numbered scientific scripts currently run through **r573**.
-- Project maintenance continued through git-log round **616** without adding
-  numbered scientific scripts.
-- The next scientific script is **r617**. The r574–r616 filename gap is
-  intentional and records a maintenance-only interval.
+- Historical scientific analysis: `r001`–`r573`.
+- Maintenance-only git-log interval: project rounds 574–616.
+- New-evidence programme: `r617`–`r621`.
 
-Never renumber, move, or rewrite an old round merely to make the directory look
-cleaner. A substantive correction should be a new round that cites the old one.
+The filename gap is intentional. A substantive correction belongs in a new
+round that cites the old one; cosmetic rewrites of historical scripts destroy
+provenance.
 
 ## File convention
 
@@ -22,59 +21,35 @@ rNNN_descriptive_name.py
 rNNN_descriptive_name_results.txt
 ```
 
-The Python file is the method. The sibling result file is the saved run record.
-Additional probes are non-canonical and use `_probe_rNNN_*` or an equivalent
-clearly subordinate name.
+The script is the method and the sibling result is the saved run record. New
+rounds use `pathlib`, repository-relative paths, deterministic output, and the
+standard library.
 
-Not every early file follows the mature convention. The audit tool reports
-those exceptions without silently rewriting history:
-
-```bash
-python tools/repo_audit.py
-```
-
-## Current endpoint and key milestones
+## Current endpoint
 
 | Round | Role |
 |---|---|
-| [`r490_decipherment_scorecard.py`](r490_decipherment_scorecard.py) | Baseline READ / FUNCTION / OPAQUE tier machinery |
-| [`r503_opaque_word_meaning_tests.py`](r503_opaque_word_meaning_tests.py)–[`r519_operator_etymology_tests.py`](r519_operator_etymology_tests.py) | Direct propose-and-falsify batch; class/function proposals sometimes pass, lexical readings do not |
-| [`r547_damage_survivorship_audit.py`](r547_damage_survivorship_audit.py) | Damage and survivorship correction |
-| [`r553_coverage_scorecard_v2.py`](r553_coverage_scorecard_v2.py) | Coverage v2 |
-| [`r559_formulaicity_index.py`](r559_formulaicity_index.py) | Formula/name/number capstone and open residue |
-| [`r560_corpus_translation.py`](r560_corpus_translation.py) | Whole-corpus structured rendering, edition 1 |
-| [`r561_compositional_residue.py`](r561_compositional_residue.py) | Open-and-opaque residue decomposition |
-| [`r563_predictions_ledger.py`](r563_predictions_ledger.py) | Pre-registered predictions for genuinely new evidence |
-| `r564`–`r571` | Targeted assault on the final recurring opaque classes |
-| [`r572_coverage_v3.py`](r572_coverage_v3.py) | Current coverage scorecard |
-| [`r573_corpus_translation_v3.py`](r573_corpus_translation_v3.py) | Current whole-corpus function-level rendering engine |
+| `r490` | READ / FUNCTION / OPAQUE baseline machinery |
+| `r503`–`r519` | Direct propose-and-falsify programme; class hypotheses can pass, specific readings do not |
+| `r547` | Damage and survivorship audit |
+| `r559` | Formula/name/number capstone and open residue |
+| `r563` | 35 pre-registered predictions for genuinely new evidence |
+| `r572` | Current coverage scorecard |
+| `r573` | Current whole-corpus function-level rendering engine |
+| `r617` | Public external corpus delta and frozen-prediction scoring |
+| `r618` | KN Zg 58 fraction-constraint identifiability |
+| `r619` | KN Zg 57 iconographic broad-class transfer |
+| `r620` | Sign/allograph/codepoint layer |
+| `r621` | Recurrence-gated lexical/function follow-up queue |
 
-The canonical scientific synthesis remains [`../STATE.md`](../STATE.md), not
-this index.
-
-## Running historical code
-
-Many archived scripts embed the original workstation's absolute paths. Those
-paths are a reproducibility defect, but editing hundreds of old rounds in place
-would destroy the exact historical record. Preferred options are:
-
-1. run the script in a compatibility checkout that mirrors the old layout;
-2. create a small external wrapper that redirects inputs; or
-3. for a substantive rerun, create a new numbered round with repo-relative
-   paths and explicit equivalence assertions against the old saved output.
-
-Every new round must use `pathlib` and resolve from the repository root.
+The canonical synthesis remains [`../STATE.md`](../STATE.md). The new rounds do
+not replace it unless they produce a fully adjudicated scientific change.
 
 ## Interpretation firewall
 
-A result can recover a distributional role without recovering a phonetic value
-or lexical meaning. New rounds must preserve the three-way distinction:
-
-- **READ** — defensible value under the repository's strict evidence gates;
-- **FUNCTION** — role, class, slot, or document grammar recovered without a
-  value claim;
+- **READ** — defensible value under all promotion gates.
+- **FUNCTION** — role, class, slot, or document grammar without a value claim.
 - **OPAQUE** — neither value nor reliable role recovered.
 
-External resemblance alone cannot promote a type. The source dataset's
-`translatedWords` field is not an evidentiary input because it contains legacy,
-pre-audit glosses.
+External resemblance, frequency growth, or a pictorial association alone cannot
+promote a type. The source `translatedWords` field is never evidentiary.

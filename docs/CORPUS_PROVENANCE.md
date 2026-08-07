@@ -2,50 +2,50 @@
 
 ## Current computational baseline
 
-The current analyses load
+The analyses load
 [`data/lineara.xyz/inscriptions.json`](../data/lineara.xyz/inscriptions.json), a
-repository snapshot of the lineara.xyz corpus. Current project prose counts
-**1,721 source records**. That number is a database-record count, not safely an
-edition-level count of physical documents: recto/verso faces, fragments, joined
-pieces, uncertain texts, and source-specific segmentation can change the unit.
+frozen repository snapshot of lineara.xyz containing **1,721 source records**.
+That is not safely equivalent to a count of physical documents: faces,
+fragments, joins, doubtful texts, and source-specific segmentation differ.
 
-Consequently, do not describe the difference between 1,721 records and another
-edition's document total as “missing inscriptions” until an artefact-level
-crosswalk exists.
+Never describe the numerical difference between this record count and an
+edition's document total as “missing inscriptions” without an artefact-level
+crosswalk.
 
-## Authoritative corpus expansion target
+## RILA Supplement 1
 
 Maurizio Del Freo and Julien Zurbach, *Recueil des inscriptions en linéaire A.
 Supplément 1* (Études Crétoises 21.6, Athens, 2024; ISBN
-978-2-86958-642-0), incorporates texts discovered since 1985 and published
-through 2023. The official CNR description reports **107 added documents and
-427 signs**, bringing that edition's corpus to **1,534 documents and 7,574
-signs**. It also supplies a revised sign index, palaeographic tables, and a
-separate doubtful-text section.
+978-2-86958-642-0), covers discoveries and re-editions published through 2023.
+The institutional description reports **107 added documents and 427 signs**,
+bringing that edition to **1,534 documents and 7,574 signs**, with a doubtful-
+text section, revised sign index, and palaeographic tables.
 
-References:
+The repository has provenance and crosswalk schemas ready, but it does **not**
+claim the 107-document reconciliation is complete. The available institutional
+file is access-restricted, and no exact redistribution-permitted
+machine-readable edition has been supplied. `r617` therefore compares the
+frozen baseline to a pinned public upstream snapshot while keeping RILA-S1 as a
+separate blocked authority target.
 
-- CNR announcement: https://www.cnr.it/en/news/13529/a-major-addition-to-the-linear-a-corpus
-- Institutional record: https://hdl.handle.net/20.500.14243/544142
+## KN Zg 57 and KN Zg 58
 
-RILA-S1 is the preferred authority for the next corpus reconciliation. Its
-numbers must be compared at document level, not subtracted directly from the
-lineara.xyz record count.
+Kanta, Nakassis, Palaima, and Perna, “An archaeological and epigraphical
+overview of some inscriptions found in the Cult Center of the city of Knossos
+(Anetaki plot),” *Ariadne* 29 (2024), 27–43, is explicitly preliminary.
 
-## Post-RILA high-value documents
+The article provides aggregate and qualitative evidence but not a complete
+sign-by-sign edition:
 
-Kanta, Nakassis, Palaima, and Perna published a preliminary epigraphic account
-of **KN Zg 57** (the ivory ring) and **KN Zg 58** (the handle) in 2025:
-https://doi.org/10.26248/ariadne.vi.1841.
+- KN Zg 57: an ivory ring, approximately 119 complete/partial/restored signs,
+  metope-organised object/sign associations, and no numerals;
+- KN Zg 58: an accounting handle including six distinct fraction signs, without
+  published sign identities or a formal value ordering.
 
-The publication describes KN Zg 57 as an approximately 119-sign inscription
-organised into metopes, without numerals, and KN Zg 58 as a separate accounting
-text whose sequence includes six fraction signs. These documents are especially
-valuable because they add long, non-tablet contexts and direct iconographic or
-metrological constraints. The current intake status is **pending an exact,
-licensed machine-readable transcription and artefact crosswalk**; the
-preliminary prose description must not be reverse-engineered into invented sign
-sequences.
+`data/intake/anetaki_constraints.json` records only facts present in that
+publication. Public lineara.xyz entries for `KNZg57a`, `KNZg57b`, and `KNZg58`
+are treated as provisional; the empty `KNZg58` placeholder is not evidence of
+an empty inscription.
 
 ## Crosswalk schema
 
@@ -54,31 +54,30 @@ uses one row per source-to-baseline relationship.
 
 | Field | Meaning |
 |---|---|
-| `baseline_id` | Current lineara.xyz record id, blank for genuinely new items |
+| `baseline_id` | Frozen lineara.xyz record id, blank for a genuinely new item |
 | `candidate_id` | Identifier in the candidate source |
-| `canonical_artifact_id` | Stable physical-document identifier chosen for the project |
+| `canonical_artifact_id` | Stable physical-document identifier |
 | `status` | `exact`, `alias`, `split`, `join`, `new`, `dubious`, or `pending` |
 | `source_page` | Edition page/table/figure supporting the mapping |
-| `source_edition` | Short source id from `corpus_sources.tsv` |
+| `source_edition` | Source id from `corpus_sources.tsv` |
 | `confidence` | `high`, `medium`, or `low` |
-| `notes` | Face, fragment, restoration, or uncertainty details |
+| `notes` | Face, fragment, restoration, and uncertainty details |
 
-For `split` and `join` mappings, multiple rows may share a canonical artefact id.
-Any analysis requiring independent documents must collapse to that canonical id
-before resampling.
+For splits and joins, multiple rows may share a canonical artefact id. Any
+resampling analysis must collapse to physical document before treating records
+as independent.
 
 ## Intake procedure
 
-1. Register the source in `corpus_sources.tsv` and record access/licence terms.
-2. Enter candidate metadata and transcription only from the authoritative
-   edition; retain uncertainty marks.
-3. Build the crosswalk before looking at headline frequency changes.
-4. Run `tools/corpus_delta.py` and save both Markdown and JSON outputs.
-5. Manually adjudicate every changed transliteration and every threshold
-   crossing against edition pages.
-6. Freeze the accepted candidate snapshot and its SHA-256 hash.
-7. Only then run r617's held-out prediction and coverage tests.
+1. register the source and licence/access terms;
+2. preserve editorial uncertainty exactly;
+3. build the identifier crosswalk before inspecting headline changes;
+4. freeze the candidate snapshot and source commit/hash;
+5. run `tools/corpus_delta.py` / `r617` and publish the full delta;
+6. score r563 predictions before changing any model;
+7. adjudicate changed readings against edition pages; and
+8. only then update the accepted corpus baseline.
 
-The source dataset's `translatedWords` glosses are excluded from evidence. They
-may be retained for provenance, but neither the delta tool nor a new analysis
-may use them to validate a reading.
+The source field `translatedWords` is excluded from evidentiary analysis because
+it contains legacy glosses. It may remain for provenance, but it cannot validate
+a reading.

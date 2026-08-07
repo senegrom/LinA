@@ -1,53 +1,60 @@
-# Start here: repository map and next research step
+# Start here: repository map and current research programme
 
 For the scientific result, [`STATE.md`](STATE.md) remains canonical. For the
 publishable administrative argument, read
 [`PAPER_admin_system.md`](PAPER_admin_system.md). This file is the operational
-entry point for contributors and future analysis rounds.
+entry point for maintained code and new analysis rounds.
 
 ## Current numbering
 
-- **Scientific analysis ledger:** scripts and saved outputs through **r573**.
-- **Project maintenance history:** subsequent git-log rounds through **616**
-  audited prose, links, visualisations, and generated surfaces without adding
-  new `analysis/rNNN_*.py` experiments.
-- **Next scientific round:** **r617**. The gap is intentional. It prevents a new
-  experiment from reusing numbers already present in project history.
-
-Do not rename or reorganise the flat historical `analysis/` archive: filenames
-are cited throughout the repository and function as stable research addresses.
-New structure is additive.
+- **Scientific analysis ledger:** historical scripts through `r573`, followed by
+  the new evidence-intake programme `r617`–`r621`.
+- **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
+  generated surfaces, and audits without adding scientific scripts.
+- The numbering gap is intentional; old scientific filenames remain stable
+  citation addresses.
 
 ## Operational reading order
 
 1. [`docs/REPOSITORY_GUIDE.md`](docs/REPOSITORY_GUIDE.md) — sources of truth,
-   directory responsibilities, and numbering rules.
-2. [`analysis/README.md`](analysis/README.md) — how the historical experiment
-   ledger is organised.
-3. [`docs/CORPUS_PROVENANCE.md`](docs/CORPUS_PROVENANCE.md) — corpus scope,
-   source granularity, and the authoritative-source crosswalk.
-4. [`docs/DECIPHERMENT_ROADMAP.md`](docs/DECIPHERMENT_ROADMAP.md) — the proposed
-   r617 data-intake and held-out prediction programme.
-5. [`CONTRIBUTING.md`](CONTRIBUTING.md) — the evidence and reproducibility gates
-   for any new claim.
+   generated files, and correction rules.
+2. [`analysis/README.md`](analysis/README.md) — the experiment ledger and current
+   endpoint.
+3. [`docs/CORPUS_PROVENANCE.md`](docs/CORPUS_PROVENANCE.md) — source granularity,
+   RILA-S1 status, and identifier policy.
+4. [`docs/DECIPHERMENT_ROADMAP.md`](docs/DECIPHERMENT_ROADMAP.md) — what
+   `r617`–`r621` now implement and which evidence remains blocked.
+5. [`CONTRIBUTING.md`](CONTRIBUTING.md) — evidence and reproducibility gates.
 
-## Maintenance commands
+## Maintained commands
 
 ```bash
-python tools/repo_audit.py
 python -m unittest discover -s tests -v
+python tools/repo_audit.py
+python tools/build_corpus_exports.py
 ```
 
-When a new scholarly corpus snapshot is available:
+To refresh the public upstream comparison at the pinned source commit:
 
 ```bash
-python tools/corpus_delta.py \
-  data/lineara.xyz/inscriptions.json \
-  data/intake/candidate.json \
-  --crosswalk data/provenance/rila_s1_crosswalk.tsv \
-  --markdown reports/r617_corpus_delta.md \
-  --json reports/r617_corpus_delta.json
+mkdir -p data/intake/upstream
+curl -fL \
+  https://raw.githubusercontent.com/mwenge/lineara.xyz/43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a/LinearAInscriptions.js \
+  -o data/intake/upstream/LinearAInscriptions.js
+python tools/lineara_js_to_json.py \
+  data/intake/upstream/LinearAInscriptions.js \
+  --map inscriptions \
+  --output data/intake/upstream/inscriptions.json
+python analysis/r617_external_corpus_reconciliation.py
+python analysis/r618_knzg58_fraction_constraints.py
+python analysis/r619_knzg57_iconographic_transfer.py
+python analysis/r620_allograph_layer.py
+python analysis/r621_recurrence_unlock.py
 ```
 
-The delta report identifies newly testable evidence. It does not itself promote
-any token to READ or FUNCTION.
+The GitHub Actions workflow `.github/workflows/research-rounds.yml` performs the
+same pinned run and commits deterministic outputs directly to `master` with a
+loop-suppression marker.
+
+A frequency increase or iconographic resemblance is an invitation to run a
+registered test. It is not, by itself, a new READ or FUNCTION assignment.

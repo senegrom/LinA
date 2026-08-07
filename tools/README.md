@@ -1,37 +1,40 @@
 # Repository tools
 
-All maintained tools are standard-library Python and resolve paths relative to
-the checkout.
+Maintained tools use only Python's standard library and resolve paths relative
+to the checkout.
 
-## `repo_audit.py`
+## Structural and corpus tools
 
-Checks canonical entry points, analysis script/result pairing, duplicate round
-ids, local Markdown links, and machine-specific paths.
+- `repo_audit.py` — entry points, script/result pairing, duplicate round ids,
+  Markdown links, and machine-specific paths.
+- `corpus_delta.py` — exact JSON/TSV corpus comparison, changed records and
+  metadata, new sites/supports, and recurrence-threshold crossings. It never
+  fuzzy-matches identifiers or infers meanings.
+- `lineara_js_to_json.py` — safely extracts a named `new Map([...])` from the
+  public lineara.xyz JavaScript without executing JavaScript.
+- `build_corpus_exports.py` — repo-relative replacement for the deleted
+  workstation-specific export scripts; regenerates the compact TSV and merged
+  JSON views.
 
 ```bash
 python tools/repo_audit.py
-python tools/repo_audit.py --json reports/repo_audit.json
 python tools/repo_audit.py --strict
+python tools/build_corpus_exports.py
 ```
 
-Absolute paths inside the frozen historical `analysis/` ledger are aggregated
-as a non-failing legacy note. New maintained code is warned line by line.
-
-## `corpus_delta.py`
-
-Compares JSON or TSV corpus snapshots and reports:
-
-- added, removed, and matched records;
-- changed transliterations and metadata;
-- new sites and support types; and
-- lexical types crossing recurrence thresholds.
+## Public-upstream research refresh
 
 ```bash
-python tools/corpus_delta.py BASELINE.json CANDIDATE.tsv \
-  --crosswalk data/provenance/rila_s1_crosswalk.tsv \
-  --markdown reports/r617_corpus_delta.md \
-  --json reports/r617_corpus_delta.json
+mkdir -p data/intake/upstream
+curl -fL \
+  https://raw.githubusercontent.com/mwenge/lineara.xyz/43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a/LinearAInscriptions.js \
+  -o data/intake/upstream/LinearAInscriptions.js
+python tools/lineara_js_to_json.py \
+  data/intake/upstream/LinearAInscriptions.js \
+  --map inscriptions \
+  --output data/intake/upstream/inscriptions.json
+python analysis/r617_external_corpus_reconciliation.py
 ```
 
-The tool deliberately performs no fuzzy identifier matching and no semantic
-inference. Ambiguous identifiers must be resolved in the crosswalk.
+The GitHub Actions research workflow runs the full `r617`–`r621` sequence and
+commits deterministic outputs to `master`.
