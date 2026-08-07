@@ -1,6 +1,26 @@
-PENDING FIRST PINNED AUTOMATED RUN
+==============================================================================
+R619 -- KN Zg 57 ICONOGRAPHIC TRANSFER TO THE FROZEN CORPUS
+==============================================================================
 
-This transparent placeholder exists only to preserve script/result pairing on
-the initial source commit. The workflow `.github/workflows/research-rounds.yml`
-replaces it with deterministic corpus-derived output from the pinned public
-upstream snapshot before the implementation is considered complete.
+Baseline compound occurrences: 383
+Baseline compound types: 118
+KN Zg 57 records excluded from the statistical corpus: yes
+Primary hypotheses: PA/RU -> vessel class; KA -> textile class
+Uncertain face-D hide restorations excluded from the primary battery: yes
+
+RESULTS
+    PA on vessel    table=[0,27;25,331] OR=0.000 p=1 q=1 bases=0 -> UNDERPOWERED
+    RU on vessel    table=[7,20;1,355] OR=124.250 p=2.98405e-08 q=8.95216e-08 bases=1 -> ENRICHED_SINGLE_BASE_ONLY
+    KA on textile   table=[0,2;12,369] OR=0.000 p=1 q=1 bases=0 -> UNDERPOWERED
+
+ADJUDICATION
+  A pictorial association is treated as an independently generated class
+  hypothesis and tested against old corpus compounds. Significance alone is
+  insufficient: promotion requires power and recurrence on at least two
+  independently classified target bases. A single-base enrichment remains a
+  local spelling fact, not a semantic decipherment.
+
+  No result here licenses a word meaning, sound value, or language-family
+  update. The descriptive-versus-affiliation firewall remains absolute.
+
+END R619

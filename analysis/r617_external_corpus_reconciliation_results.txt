@@ -1,6 +1,54 @@
-PENDING FIRST PINNED AUTOMATED RUN
+==============================================================================
+R617 -- EXTERNAL CORPUS RECONCILIATION AND FROZEN-PREDICTION SCORING
+==============================================================================
 
-This transparent placeholder exists only to preserve script/result pairing on
-the initial source commit. The workflow `.github/workflows/research-rounds.yml`
-replaces it with deterministic corpus-derived output from the pinned public
-upstream snapshot before the implementation is considered complete.
+Baseline:  /home/runner/work/LinA/LinA/data/lineara.xyz/inscriptions.json
+Candidate: /home/runner/work/LinA/LinA/data/intake/upstream/inscriptions.json
+Pinned public upstream commit: 43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a
+
+CORPUS DELTA
+  baseline records : 1721
+  candidate records: 1721
+  matched records  : 1721
+  added            : 0
+  removed          : 0
+  changed text     : 6
+  metadata changes : 53
+  threshold crosses: 0
+
+EVENT CLASSIFICATION
+  registered find classes fired: FC-A, FC-B, FC-H, FC-J
+  added: 0
+  removed: 0
+  changed: 6
+  new_ht_tablets: 5
+  new_non_ht_tablets: 1
+  new_kh_tablets: 0
+  new_kh_roundels: 0
+  new_libation_or_z: 0
+  new_mm: 0
+  new_off_island: 0
+  new_sealings_by_site: {}
+
+R563 SCORECARD
+  NON_PREDICTION: 1
+  NOT_TRIGGERED: 5
+  TRIGGERED_REQUIRES_NAMED_TEST: 20
+  UNDERPOWERED: 9
+
+ADJUDICATION
+  No prediction is scored SUPPORT merely because its find class fired.
+  TRIGGERED rows require the exact named test from R563; UNDERPOWERED is
+  first-class and does not count against or in favour of the prediction.
+  FC-I (bilingual/protocol-passing reading) is never inferred from ordinary
+  corpus growth. The affiliation firewall therefore remains intact.
+
+RILA-S1 STATUS
+  The full 107-document RILA-S1 reconciliation is not claimed here. The
+  authoritative frontmatter/index is access-restricted and no exact,
+  redistribution-permitted machine-readable transcription has been supplied.
+  This round establishes the deterministic crosswalk/delta machinery and
+  scores the currently public upstream additions without silently treating
+  database record counts as physical-document counts.
+
+END R617

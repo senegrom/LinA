@@ -1,0 +1,55 @@
+{
+  "compound_tokens": 383,
+  "compound_types": 118,
+  "object_class_counts": {
+    "other": 341,
+    "vessel": 27,
+    "textile": 2,
+    "hide": 13
+  },
+  "results": [
+    {
+      "object_class": "vessel",
+      "adjunct": "PA",
+      "target_hit": 0,
+      "target_other": 27,
+      "other_hit": 25,
+      "other_other": 331,
+      "odds_ratio": 0.0,
+      "p_value": 0.9999999999999999,
+      "q_value": 1.0,
+      "target_bases": 0,
+      "total_occurrences": 25,
+      "verdict": "UNDERPOWERED"
+    },
+    {
+      "object_class": "vessel",
+      "adjunct": "RU",
+      "target_hit": 7,
+      "target_other": 20,
+      "other_hit": 1,
+      "other_other": 355,
+      "odds_ratio": 124.25,
+      "p_value": 2.9840521381237504e-08,
+      "q_value": 8.952156414371251e-08,
+      "target_bases": 1,
+      "total_occurrences": 8,
+      "verdict": "ENRICHED_SINGLE_BASE_ONLY"
+    },
+    {
+      "object_class": "textile",
+      "adjunct": "KA",
+      "target_hit": 0,
+      "target_other": 2,
+      "other_hit": 12,
+      "other_other": 369,
+      "odds_ratio": 0.0,
+      "p_value": 1.0,
+      "q_value": 1.0,
+      "target_bases": 0,
+      "total_occurrences": 12,
+      "verdict": "UNDERPOWERED"
+    }
+  ],
+  "firewall": "broad class/function only; no phonetic, lexical, or affiliation inference"
+}
