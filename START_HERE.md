@@ -8,11 +8,28 @@ entry point for maintained code and new analysis rounds.
 ## Current numbering
 
 - **Scientific analysis ledger:** historical scripts through `r573`, followed by
-  the new evidence-intake programme `r617`–`r621`.
+  the external-evidence programme `r617`–`r621`.
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
   generated surfaces, and audits without adding scientific scripts.
 - The numbering gap is intentional; old scientific filenames remain stable
   citation addresses.
+
+## Current r617–r621 outcome
+
+- `r617`: the pinned public source contains no new records relative to the
+  committed 1,721-record snapshot; it supplies six transcription corrections,
+  53 metadata corrections, and one audited conflicting duplicate (`KH101`).
+- `r618`: KN Zg 58 is non-identifying at the published resolution; all 720
+  relative orders of its six anonymous fraction signs remain possible.
+- `r619`: RU beside a vessel base is a strong single-base lead, not a semantic
+  reading; PA and KA tests are underpowered.
+- `r620`: an exact sign/codepoint/allograph crosswalk is now maintained, with
+  target-excluded provisional suggestions for KN Zg 57b.
+- `r621`: no recurrence threshold crossing and no lexical promotion.
+
+The core r573 coverage and affiliation statements are unchanged. Full outputs
+are `analysis/r617_*_results.txt` through `analysis/r621_*_results.txt`, with
+machine-readable companion files under `reports/` and `data/allographs/`.
 
 ## Operational reading order
 
@@ -23,7 +40,7 @@ entry point for maintained code and new analysis rounds.
 3. [`docs/CORPUS_PROVENANCE.md`](docs/CORPUS_PROVENANCE.md) — source granularity,
    RILA-S1 status, and identifier policy.
 4. [`docs/DECIPHERMENT_ROADMAP.md`](docs/DECIPHERMENT_ROADMAP.md) — what
-   `r617`–`r621` now implement and which evidence remains blocked.
+   `r617`–`r621` implement and which evidence remains blocked.
 5. [`CONTRIBUTING.md`](CONTRIBUTING.md) — evidence and reproducibility gates.
 
 ## Maintained commands
@@ -37,20 +54,27 @@ python tools/build_corpus_exports.py
 To refresh the public upstream comparison at the pinned source commit:
 
 ```bash
-mkdir -p data/intake/upstream
+mkdir -p data/intake/upstream reports
 curl -fL \
   https://raw.githubusercontent.com/mwenge/lineara.xyz/43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a/LinearAInscriptions.js \
   -o data/intake/upstream/LinearAInscriptions.js
 python tools/lineara_js_to_json.py \
   data/intake/upstream/LinearAInscriptions.js \
   --map inscriptions \
-  --output data/intake/upstream/inscriptions.json
+  --output data/intake/upstream/inscriptions.json \
+  --duplicate-policy last \
+  --duplicates-report reports/r617_upstream_duplicate_keys.json
 python analysis/r617_external_corpus_reconciliation.py
 python analysis/r618_knzg58_fraction_constraints.py
 python analysis/r619_knzg57_iconographic_transfer.py
 python analysis/r620_allograph_layer.py
 python analysis/r621_recurrence_unlock.py
 ```
+
+The explicit duplicate policy is intentional: the upstream JavaScript contains
+two conflicting `KH101` entries. The parser's default remains fail-closed; the
+pinned workflow reproduces JavaScript `Map` last-value semantics only while
+writing hashes and differing fields to the audit report.
 
 The GitHub Actions workflow `.github/workflows/research-rounds.yml` performs the
 same pinned run and commits deterministic outputs directly to `master` with a
