@@ -12,6 +12,43 @@ Never describe the numerical difference between this record count and an
 edition's document total as “missing inscriptions” without an artefact-level
 crosswalk.
 
+## Pinned public-source reconciliation (R617)
+
+The maintained workflow compares the baseline with the public lineara.xyz
+JavaScript at commit
+`43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a`. The adjudicated delta is:
+
+- baseline records: 1,721;
+- candidate records: 1,721;
+- additions/removals: 0 / 0;
+- changed transcriptions: 6;
+- records with metadata changes: 53; and
+- standard recurrence-threshold crossings: 0.
+
+These are **re-editions/corrections (`FC-H`)**, not newly excavated HT or
+non-HT tablets. The six transcription changes and all metadata changes are
+listed in `reports/r617_corpus_delta.md` and the machine-readable companion
+JSON. Three r563 predictions have a relevant correction class and are marked
+`TRIGGERED_REQUIRES_NAMED_TEST`; no generic record count is substituted for
+their registered units of analysis.
+
+### Conflicting duplicate `KH101`
+
+The public JavaScript constructs a `Map` containing two non-identical `KH101`
+entries. Ordinary JavaScript silently retains the last value. Repository tools
+instead behave as follows:
+
+1. duplicate keys fail by default;
+2. the pinned import explicitly requests last-value semantics to reproduce the
+   public application;
+3. both values are canonicalized and SHA-256 fingerprinted;
+4. source positions and differing top-level fields are committed in
+   `reports/r617_upstream_duplicate_keys.json`; and
+5. neither value is presented as independently adjudicated epigraphy.
+
+This is a source-data conflict, not two physical documents and not evidence for
+a reading.
+
 ## RILA Supplement 1
 
 Maurizio Del Freo and Julien Zurbach, *Recueil des inscriptions en linéaire A.
@@ -25,8 +62,13 @@ The repository has provenance and crosswalk schemas ready, but it does **not**
 claim the 107-document reconciliation is complete. The available institutional
 file is access-restricted, and no exact redistribution-permitted
 machine-readable edition has been supplied. `r617` therefore compares the
-frozen baseline to a pinned public upstream snapshot while keeping RILA-S1 as a
-separate blocked authority target.
+frozen baseline to the pinned public upstream snapshot while keeping RILA-S1 as
+a separate blocked authority target.
+
+The 107-document edition statement cannot be compared arithmetically with the
+1,721 database-record count: the two sources use different units and
+segmentation rules. Only the artefact-level crosswalk can determine additions,
+joins, splits, aliases, and doubtful texts.
 
 ## KN Zg 57 and KN Zg 58
 
@@ -46,6 +88,11 @@ sign-by-sign edition:
 publication. Public lineara.xyz entries for `KNZg57a`, `KNZg57b`, and `KNZg58`
 are treated as provisional; the empty `KNZg58` placeholder is not evidence of
 an empty inscription.
+
+The r620 suggestion model excludes every KN Zg 57/58 record from its training
+set before proposing glyph identities for `KNZg57b`. Suggestions remain
+provisional until the full edition can adjudicate sign identity, restoration,
+orientation, and allography.
 
 ## Crosswalk schema
 
