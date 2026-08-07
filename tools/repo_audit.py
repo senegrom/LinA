@@ -1,0 +1,435 @@
+#!/usr/bin/env python3
+"""Audit the LinA repository without rewriting its historical archive.
+
+The flat ``analysis/`` directory is an intentional, cited research ledger.  This
+utility adds guardrails around that ledger while preserving its paths.  It
+checks:
+
+* canonical project entry points;
+* ``rNNN_name.py`` / ``rNNN_name_results.txt`` pairing;
+* duplicate analysis-round identifiers;
+* broken local Markdown links; and
+* machine-specific absolute paths.
+
+Historical absolute paths inside ``analysis/`` are summarised as legacy notes,
+not emitted one-by-one.  New maintained code outside that archive is held to the
+stricter portable-path rule.  The audit is read-only, deterministic, and uses
+only the Python standard library.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from collections import defaultdict
+from dataclasses import asdict, dataclass
+from pathlib import Path
+from typing import Iterable, Sequence
+from urllib.parse import unquote
+
+ROUND_SCRIPT_RE = re.compile(r"^r(?P<round>\d{3})_(?P<stem>.+)\.py$")
+ROUND_RESULT_RE = re.compile(r"^r(?P<round>\d{3})_(?P<stem>.+)_results\.txt$")
+MARKDOWN_LINK_RE = re.compile(r"!?\[[^\]]*\]\((?P<target>[^)]+)\)")
+WINDOWS_ABS_RE = re.compile(
+    r"(?<![A-Za-z0-9_])(?:[A-Za-z]:[\\/]|\\\\[A-Za-z0-9_.-]+[\\/])"
+)
+POSIX_HOME_RE = re.compile(r"(?<![A-Za-z0-9_])/(?:Users|home)/[A-Za-z0-9_.-]+/")
+
+CANONICAL_PATHS = (
+    "README.md",
+    "STATE.md",
+    "FINDINGS.md",
+    "PAPER_admin_system.md",
+    "CORPUS_TRANSLATION.md",
+    "analysis",
+    "analysis/README.md",
+    "docs/README.md",
+    "docs/REPOSITORY_GUIDE.md",
+    "docs/CORPUS_PROVENANCE.md",
+    "docs/DECIPHERMENT_ROADMAP.md",
+    "data/lineara.xyz/inscriptions.json",
+    "data/provenance/corpus_sources.tsv",
+    "tools/repo_audit.py",
+    "tools/corpus_delta.py",
+)
+
+SKIP_LINK_SCHEMES = (
+    "http://",
+    "https://",
+    "mailto:",
+    "tel:",
+    "data:",
+    "javascript:",
+)
+
+
+@dataclass(frozen=True, order=True)
+class Finding:
+    severity: str
+    code: str
+    path: str
+    detail: str
+    line: int | None = None
+
+
+@dataclass
+class AuditReport:
+    root: str
+    round_scripts: int
+    result_files: int
+    highest_analysis_round: int | None
+    findings: list[Finding]
+
+    @property
+    def errors(self) -> int:
+        return sum(item.severity == "ERROR" for item in self.findings)
+
+    @property
+    def warnings(self) -> int:
+        return sum(item.severity == "WARNING" for item in self.findings)
+
+    @property
+    def notes(self) -> int:
+        return sum(item.severity == "NOTE" for item in self.findings)
+
+    def to_jsonable(self) -> dict[str, object]:
+        return {
+            "root": self.root,
+            "round_scripts": self.round_scripts,
+            "result_files": self.result_files,
+            "highest_analysis_round": self.highest_analysis_round,
+            "summary": {
+                "errors": self.errors,
+                "warnings": self.warnings,
+                "notes": self.notes,
+            },
+            "findings": [asdict(item) for item in self.findings],
+        }
+
+
+def _read_text(path: Path) -> str | None:
+    try:
+        return path.read_text(encoding="utf-8")
+    except (OSError, UnicodeDecodeError):
+        return None
+
+
+def _line_number(text: str, offset: int) -> int:
+    return text.count("\n", 0, offset) + 1
+
+
+def _strip_markdown_target(raw: str) -> str:
+    """Return the path portion of a Markdown target."""
+
+    target = raw.strip()
+    if target.startswith("<") and ">" in target:
+        target = target[1 : target.index(">")]
+    else:
+        # A quoted title follows whitespace.  Paths containing spaces should be
+        # percent-encoded in project docs; this keeps the rule deterministic.
+        target = re.split(r"\s+[\"']", target, maxsplit=1)[0]
+    target = unquote(target)
+    target = target.split("#", 1)[0].split("?", 1)[0]
+    return target.strip()
+
+
+def audit_canonical_paths(root: Path) -> list[Finding]:
+    findings: list[Finding] = []
+    for rel in CANONICAL_PATHS:
+        if not (root / rel).exists():
+            findings.append(
+                Finding(
+                    "ERROR",
+                    "CANONICAL_MISSING",
+                    rel,
+                    "required project entry point is absent",
+                )
+            )
+    return findings
+
+
+def audit_round_pairs(root: Path) -> tuple[list[Finding], int, int, int | None]:
+    analysis = root / "analysis"
+    if not analysis.is_dir():
+        return [], 0, 0, None
+
+    scripts: dict[str, tuple[int, Path]] = {}
+    results: dict[str, tuple[int, Path]] = {}
+    by_round: dict[int, list[Path]] = defaultdict(list)
+
+    for path in sorted(analysis.iterdir()):
+        if not path.is_file():
+            continue
+        script_match = ROUND_SCRIPT_RE.match(path.name)
+        if script_match:
+            round_id = int(script_match.group("round"))
+            stem = script_match.group("stem")
+            scripts[f"{round_id:03d}:{stem}"] = (round_id, path)
+            by_round[round_id].append(path)
+            continue
+        result_match = ROUND_RESULT_RE.match(path.name)
+        if result_match:
+            round_id = int(result_match.group("round"))
+            stem = result_match.group("stem")
+            results[f"{round_id:03d}:{stem}"] = (round_id, path)
+
+    findings: list[Finding] = []
+    for key, (_round_id, path) in scripts.items():
+        if key not in results:
+            expected = path.with_name(f"{path.stem}_results.txt")
+            findings.append(
+                Finding(
+                    "WARNING",
+                    "ROUND_RESULT_MISSING",
+                    path.relative_to(root).as_posix(),
+                    f"expected sibling output {expected.name!r}",
+                )
+            )
+
+    for key, (_round_id, path) in results.items():
+        if key not in scripts:
+            expected = path.with_name(path.name.removesuffix("_results.txt") + ".py")
+            findings.append(
+                Finding(
+                    "WARNING",
+                    "ROUND_SCRIPT_MISSING",
+                    path.relative_to(root).as_posix(),
+                    f"expected sibling script {expected.name!r}",
+                )
+            )
+
+    for round_id, paths in sorted(by_round.items()):
+        if len(paths) > 1:
+            names = ", ".join(path.name for path in paths)
+            findings.append(
+                Finding(
+                    "NOTE",
+                    "DUPLICATE_ANALYSIS_ROUND",
+                    "analysis",
+                    f"r{round_id:03d} is used by multiple scripts: {names}",
+                )
+            )
+
+    highest = max(by_round, default=None)
+    return findings, len(scripts), len(results), highest
+
+
+def _iter_markdown_files(root: Path) -> Iterable[Path]:
+    excluded = {".git", ".venv", "venv", "__pycache__"}
+    for path in root.rglob("*.md"):
+        if excluded.intersection(path.parts):
+            continue
+        if path.is_file():
+            yield path
+
+
+def audit_markdown_links(root: Path) -> list[Finding]:
+    findings: list[Finding] = []
+    root_resolved = root.resolve()
+    for path in sorted(_iter_markdown_files(root)):
+        text = _read_text(path)
+        if text is None:
+            continue
+        for match in MARKDOWN_LINK_RE.finditer(text):
+            raw_target = match.group("target").strip()
+            lowered = raw_target.lower()
+            if (
+                not raw_target
+                or raw_target.startswith("#")
+                or lowered.startswith(SKIP_LINK_SCHEMES)
+            ):
+                continue
+            target = _strip_markdown_target(raw_target)
+            if not target:
+                continue
+            if target.startswith("/"):
+                candidate = (root / target.lstrip("/")).resolve()
+            else:
+                candidate = (path.parent / target).resolve()
+            try:
+                candidate.relative_to(root_resolved)
+            except ValueError:
+                findings.append(
+                    Finding(
+                        "WARNING",
+                        "LINK_ESCAPES_REPO",
+                        path.relative_to(root).as_posix(),
+                        f"local link points outside repository: {raw_target!r}",
+                        _line_number(text, match.start()),
+                    )
+                )
+                continue
+            if not candidate.exists():
+                findings.append(
+                    Finding(
+                        "ERROR",
+                        "BROKEN_LOCAL_LINK",
+                        path.relative_to(root).as_posix(),
+                        f"target does not exist: {raw_target!r}",
+                        _line_number(text, match.start()),
+                    )
+                )
+    return findings
+
+
+def _iter_python_files(root: Path) -> Iterable[Path]:
+    excluded = {".git", ".venv", "venv", "__pycache__"}
+    for path in root.rglob("*.py"):
+        if excluded.intersection(path.parts):
+            continue
+        if path.is_file():
+            yield path
+
+
+def _path_hits(text: str) -> list[tuple[int, str]]:
+    hits: list[tuple[int, str]] = []
+    seen_lines: set[int] = set()
+    for pattern in (WINDOWS_ABS_RE, POSIX_HOME_RE):
+        for match in pattern.finditer(text):
+            line = _line_number(text, match.start())
+            if line in seen_lines:
+                continue
+            seen_lines.add(line)
+            excerpt = text.splitlines()[line - 1].strip()
+            if len(excerpt) > 180:
+                excerpt = excerpt[:177] + "..."
+            hits.append((line, excerpt))
+    return hits
+
+
+def audit_absolute_paths(root: Path) -> list[Finding]:
+    findings: list[Finding] = []
+    legacy_files = 0
+    legacy_hits = 0
+
+    for path in sorted(_iter_python_files(root)):
+        text = _read_text(path)
+        if text is None:
+            continue
+        hits = _path_hits(text)
+        if not hits:
+            continue
+        rel = path.relative_to(root)
+        if rel.parts and rel.parts[0] == "analysis":
+            legacy_files += 1
+            legacy_hits += len(hits)
+            continue
+        for line, excerpt in hits:
+            findings.append(
+                Finding(
+                    "WARNING",
+                    "MACHINE_SPECIFIC_PATH",
+                    rel.as_posix(),
+                    excerpt,
+                    line,
+                )
+            )
+
+    if legacy_files:
+        findings.append(
+            Finding(
+                "NOTE",
+                "LEGACY_ABSOLUTE_PATHS",
+                "analysis",
+                (
+                    f"{legacy_hits} machine-specific path occurrence(s) in "
+                    f"{legacy_files} frozen archive script(s); preserve the "
+                    "record, but require repo-relative paths in new rounds"
+                ),
+            )
+        )
+    return findings
+
+
+def run_audit(root: Path, *, check_links: bool = True, check_paths: bool = True) -> AuditReport:
+    root = root.resolve()
+    findings = audit_canonical_paths(root)
+    pair_findings, scripts, results, highest = audit_round_pairs(root)
+    findings.extend(pair_findings)
+    if check_links:
+        findings.extend(audit_markdown_links(root))
+    if check_paths:
+        findings.extend(audit_absolute_paths(root))
+    findings.sort()
+    return AuditReport(
+        root=str(root),
+        round_scripts=scripts,
+        result_files=results,
+        highest_analysis_round=highest,
+        findings=findings,
+    )
+
+
+def print_report(report: AuditReport) -> None:
+    print("LinA repository audit")
+    print(f"root: {report.root}")
+    if report.highest_analysis_round is None:
+        print("analysis archive: no numbered scripts found")
+    else:
+        print(
+            "analysis archive: "
+            f"{report.round_scripts} numbered scripts, "
+            f"{report.result_files} numbered result files, "
+            f"highest r{report.highest_analysis_round:03d}"
+        )
+    print(
+        f"findings: {report.errors} error(s), "
+        f"{report.warnings} warning(s), {report.notes} note(s)"
+    )
+    if not report.findings:
+        print("PASS: no findings")
+        return
+    print()
+    for item in report.findings:
+        location = item.path if item.line is None else f"{item.path}:{item.line}"
+        print(f"[{item.severity}] {item.code} {location} -- {item.detail}")
+
+
+def build_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--root",
+        type=Path,
+        default=Path(__file__).resolve().parents[1],
+        help="repository root (default: parent of tools/)",
+    )
+    parser.add_argument("--json", type=Path, help="write a JSON report to this path")
+    parser.add_argument(
+        "--strict",
+        action="store_true",
+        help="treat warnings as a failing exit status (notes remain non-failing)",
+    )
+    parser.add_argument("--no-links", action="store_true", help="skip local Markdown-link checks")
+    parser.add_argument(
+        "--no-absolute-paths",
+        action="store_true",
+        help="skip machine-specific path checks",
+    )
+    return parser
+
+
+def main(argv: Sequence[str] | None = None) -> int:
+    args = build_parser().parse_args(argv)
+    report = run_audit(
+        args.root,
+        check_links=not args.no_links,
+        check_paths=not args.no_absolute_paths,
+    )
+    print_report(report)
+    if args.json:
+        args.json.parent.mkdir(parents=True, exist_ok=True)
+        args.json.write_text(
+            json.dumps(report.to_jsonable(), indent=2, ensure_ascii=False) + "\n",
+            encoding="utf-8",
+        )
+    if report.errors:
+        return 1
+    if args.strict and report.warnings:
+        return 2
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
