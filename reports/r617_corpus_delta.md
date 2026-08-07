@@ -5,9 +5,9 @@
 
 ## Inputs
 
-- Baseline: `/home/runner/work/LinA/LinA/data/lineara.xyz/inscriptions.json`
-- Candidate: `/home/runner/work/LinA/LinA/data/intake/upstream/inscriptions.json`
-- Crosswalk: `/home/runner/work/LinA/LinA/data/provenance/rila_s1_crosswalk.tsv`
+- Baseline: `data/lineara.xyz/inscriptions.json`
+- Candidate: `data/intake/upstream/inscriptions.json`
+- Crosswalk: `data/provenance/rila_s1_crosswalk.tsv`
 
 ## Summary
 
