@@ -38,10 +38,39 @@ class JavaScriptParserTests(unittest.TestCase):
         self.assertEqual(list(result), ["A1"])
         self.assertEqual(result["A1"]["words"], [chr(0x10600)])
 
-    def test_duplicate_key_rejected(self):
+    def test_duplicate_key_rejected_by_default(self):
         source = 'var inscriptions = new Map([["A", 1], ["A", 2]]);'
         with self.assertRaises(js_parser.JavaScriptMapError):
             js_parser.extract_map(source, "inscriptions")
+
+    def test_duplicate_key_last_wins_and_is_audited(self):
+        source = 'var inscriptions = new Map([["A", 1], ["B", 3], ["A", 2]]);'
+        duplicate_log = []
+        result = js_parser.extract_map(
+            source,
+            "inscriptions",
+            duplicate_policy="last",
+            duplicate_log=duplicate_log,
+        )
+        self.assertEqual(list(result), ["A", "B"])
+        self.assertEqual(result["A"], 2)
+        self.assertEqual(
+            duplicate_log,
+            [
+                {
+                    "key": "A",
+                    "first_entry": 1,
+                    "duplicate_entry": 3,
+                    "values_identical": False,
+                    "policy": "last",
+                }
+            ],
+        )
+
+    def test_identical_policy_rejects_conflicting_duplicate(self):
+        source = 'var inscriptions = new Map([["A", 1], ["A", 2]]);'
+        with self.assertRaises(js_parser.JavaScriptMapError):
+            js_parser.extract_map(source, "inscriptions", duplicate_policy="identical")
 
 
 class PredictionLedgerTests(unittest.TestCase):
