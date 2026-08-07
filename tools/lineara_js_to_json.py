@@ -21,6 +21,7 @@ python tools/lineara_js_to_json.py LinearAInscriptions.js \
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -77,6 +78,23 @@ def _balanced_array(source: str, start: int) -> str:
     raise JavaScriptMapError("unterminated map array")
 
 
+def _value_sha256(value: Any) -> str:
+    canonical = json.dumps(
+        value,
+        ensure_ascii=False,
+        sort_keys=True,
+        separators=(",", ":"),
+    ).encode("utf-8")
+    return hashlib.sha256(canonical).hexdigest()
+
+
+def _differing_top_level_fields(first: Any, second: Any) -> list[str]:
+    if not isinstance(first, dict) or not isinstance(second, dict):
+        return ["<value>"] if first != second else []
+    keys = set(first) | set(second)
+    return sorted(str(key) for key in keys if first.get(key) != second.get(key))
+
+
 def extract_map(
     source: str,
     map_name: str,
@@ -94,6 +112,9 @@ def extract_map(
     - ``last``: retain the last value, matching JavaScript ``Map`` semantics.
 
     Every accepted duplicate is appended to ``duplicate_log`` when supplied.
+    The report fingerprints both values and lists differing top-level fields,
+    allowing a conflicting duplicate to be audited without copying its full
+    payload into a summary document.
     """
 
     if duplicate_policy not in _DUPLICATE_POLICIES:
@@ -146,12 +167,16 @@ def extract_map(
             first_entry[key] = index
             continue
 
-        identical = result[key] == value
+        first_value = result[key]
+        identical = first_value == value
         record = {
             "key": key,
             "first_entry": first_entry[key],
             "duplicate_entry": index,
             "values_identical": identical,
+            "first_value_sha256": _value_sha256(first_value),
+            "duplicate_value_sha256": _value_sha256(value),
+            "differing_top_level_fields": _differing_top_level_fields(first_value, value),
             "policy": duplicate_policy,
         }
 
