@@ -1,6 +1,6 @@
 # Linear A — Project Findings (calibrated)
 
-*The findings at their proper confidence level, current as of ~Round 573. Simplified 2026-07 to the surviving results only — the round-by-round history lives in git and in `PAPER_admin_system.md`'s per-round citations. Current-state companion: `STATE.md`. Full synthesis: `PAPER_admin_system.md`. Function-level rendering of every inscription: `CORPUS_TRANSLATION.md`.*
+*The findings at their proper confidence level, current through Round 621. The core whole-corpus synthesis is the r573 result; r617–r621 add controlled external-evidence and data-quality tests. The round-by-round history lives in git and in `PAPER_admin_system.md`'s per-round citations. Current-state companion: `STATE.md`. Full synthesis: `PAPER_admin_system.md`. Function-level rendering of every inscription: `CORPUS_TRANSLATION.md`.*
 
 **One line:** *function recovered, language mostly not* — the administrative system is reconstructed; the *role* of ~84% of written tokens is understood, the *value* of ~16% is read.
 
@@ -30,6 +30,16 @@ No calendar; no traceable cross-document transaction flow (the archive is indepe
 ## The propose-and-test dichotomy
 
 Class-level function / metrology / sub-typing hypotheses can pass a within-corpus null; **every specific phonetic or lexical reading of an opaque item fails one** — across Linear B, Anatolian, Semitic, and Hurrian comparanda, theonyms, and operator etymologies (the two most-cited field readings, KU-RO ~ Semitic "all" and JA-SA-SA-RA-ME = Asherah, both fail at chance). The final one-target-at-a-time assault validated the sealing category-tags **KU / KA / RO / ZE / SI** and classed the **`*309`** (muster-paradigm category head) and **`*815`** (quantified vessel-class head group) sign-families, then formally exhausted the remainder.
+
+## EXTERNAL-EVIDENCE UPDATE (R617–R621; no headline movement)
+
+- **Public-source reconciliation (robust data result).** The pinned public source and the committed baseline both contain 1,721 records: **0 additions, 0 removals, 6 changed transcriptions, 53 metadata changes, 0 recurrence-threshold crossings**. These are FC-H re-editions/corrections, not new HT or non-HT finds. The public JavaScript contains one conflicting duplicate `KH101`; both values are fingerprinted and JavaScript last-value semantics are used only under an explicit audited policy. The full 107-document RILA-S1 artefact crosswalk remains uncompleted because an exact, authoritative, redistribution-permitted machine-readable edition was unavailable.
+- **KN Zg 58 fractions (robust non-identifiability).** Six distinct fraction signs are reported, but their identities, values, and explicit inequalities are unpublished. All **720 relative rank orders** remain possible; no fraction value is inferred.
+- **KN Zg 57 RU–vessel relation (strong lead, not a finding of meaning).** Token-level enrichment is extreme, but the target evidence is confined to **one distinct vessel base** and repeated observations are dependent. PA→vessel and KA→textile are underpowered. RU therefore remains a prioritized document/base-clustered test, not a semantic assignment.
+- **Allograph/codepoint layer (robust descriptive inventory, provisional transfer).** The exact crosswalk contains **267 mapping rows / 260 labels / 262 codepoints**, with seven one-to-many labels and five many-to-one codepoints. Nine of ten KN Zg 57b glyphs receive strict provisional suggestions from a training corpus that excludes all KN Zg 57/58 records. No sign identity is normalized automatically and no reading is promoted.
+- **Recurrence unlock (null).** No revised form crosses a standard recurrence threshold; there are **0 function-retest candidates, 0 READ candidates, and 0 promotions**. Frequency remains an unlock condition, not lexical evidence.
+
+These rounds change no coverage percentage, no lexical READ, and no affiliation probability. Their positive result is methodological: the repository can now ingest revised evidence, score pre-registered predictions without proxy power claims, separate allographs from aliases, and stop cleanly when the published information is non-identifying.
 
 ## Corrected / retired by the R410–R417 audit (do not re-inflate)
 
