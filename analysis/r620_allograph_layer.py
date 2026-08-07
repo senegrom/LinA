@@ -335,6 +335,7 @@ def write_results(
         "manual_observations": manual_count,
         "knzg57b_glyphs_examined": suggestion_total,
         "knzg57b_suggestions": suggestion_accepted,
+        "suggestion_training_excludes_knzg57_58": True,
     }
     json_path.parent.mkdir(parents=True, exist_ok=True)
     json_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -352,6 +353,7 @@ def write_results(
         f"Manual KN Zg 57/58 hand observations: {manual_count}",
         f"KNZg57b glyphs examined: {suggestion_total}",
         f"KNZg57b suggestions above strict gate: {suggestion_accepted}",
+        "KN Zg 57/58 excluded from suggestion training: yes",
         "",
         "ALLOGRAPH-CANDIDATE LABELS (first 40)",
         "  " + (", ".join(allograph_candidates[:40]) if allograph_candidates else "none"),
@@ -363,7 +365,8 @@ def write_results(
         "  The crosswalk is empirical, not a normalized sign list. A one-to-many",
         "  label mapping is an allograph candidate; a many-to-one codepoint mapping",
         "  may instead be a catalogue alias. Neither is collapsed automatically.",
-        "  KNZg57b suggestions require a unique one-to-one mapping with at least three",
+        "  KNZg57b suggestions are trained with every KN Zg 57/58 record excluded and",
+        "  require a unique one-to-one mapping with at least three",
         "  corpus occurrences and remain provisional until a full epigraphic edition.",
         "",
         "END R620",
@@ -385,6 +388,18 @@ def build_parser() -> argparse.ArgumentParser:
     return parser
 
 
+def suggestion_training_corpus(
+    corpus: Mapping[str, Mapping[str, Any]],
+) -> dict[str, Mapping[str, Any]]:
+    """Return a leakage-free corpus for KN Zg 57b sign suggestions."""
+
+    return {
+        str(record_id): record
+        for record_id, record in corpus.items()
+        if not str(record_id).upper().startswith(("KNZG57", "KNZG58"))
+    }
+
+
 def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
     corpus = json.loads(args.corpus.read_text(encoding="utf-8"))
@@ -392,9 +407,12 @@ def main(argv: list[str] | None = None) -> int:
         raise ValueError("corpus must be a JSON object")
     rows, _signs_to_codepoints, _codepoints_to_signs = build_crosswalk(corpus)
     write_crosswalk(rows, args.crosswalk)
+    training_rows, _training_signs, _training_codepoints = build_crosswalk(
+        suggestion_training_corpus(corpus)
+    )
     manual_count = write_manual_observations(args.constraints, args.manual)
     suggestion_total, suggestion_accepted = write_knzg57b_suggestions(
-        args.candidate, rows, args.suggestions
+        args.candidate, training_rows, args.suggestions
     )
     write_results(
         rows,

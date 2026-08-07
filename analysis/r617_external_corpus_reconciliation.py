@@ -127,10 +127,14 @@ def _is_sealing(record: Mapping[str, Any]) -> bool:
 
 
 def _is_libation_or_z(record_id: str, record: Mapping[str, Any]) -> bool:
+    """Identify cult/libation evidence without treating every Zg/Zb object as Za."""
+
     support = _upper(record.get("support"))
-    return "Z" in record_id.upper() or any(
-        marker in support for marker in ("STONE", "LIBATION", "OFFERING", "VESSEL")
-    )
+    # True Za series use a mixed-case series marker after a site prefix
+    # (for example IOZa2 or PRZa1). Zakros tablets start with uppercase
+    # ZA and must not be swept into the cult register.
+    za_series = bool(re.match(r"^[A-Z]{2,5}Za\d", record_id))
+    return za_series or any(marker in support for marker in ("STONE", "LIBATION", "OFFERING"))
 
 
 def _is_mm(record: Mapping[str, Any]) -> bool:
@@ -151,70 +155,87 @@ def _candidate_record(candidate: Mapping[str, dict[str, Any]], record_id: str) -
 
 
 def infer_find_classes(delta: Mapping[str, Any], candidate: Mapping[str, dict[str, Any]]) -> tuple[set[str], dict[str, Any]]:
+    """Classify additions separately from corrections and re-editions.
+
+    R563 defines FC-A--G and FC-J as genuinely new written material.
+    Transcription, join, support, and attribution corrections belong to
+    FC-H. Mixing those channels would falsely turn six corrected numbers
+    into six newly excavated tablets.
+    """
+
     added = [str(item) for item in delta.get("added_records", [])]
     removed = [str(item) for item in delta.get("removed_records", [])]
     changed = [str(item.get("candidate_id", "")) for item in delta.get("changed_records", [])]
-    event_ids = [item for item in added + changed if item]
-    event_records = [(record_id, _candidate_record(candidate, record_id)) for record_id in event_ids]
+    metadata_ids = sorted(
+        {
+            str(item.get("candidate_id", ""))
+            for item in delta.get("metadata_changes", [])
+            if str(item.get("candidate_id", ""))
+        }
+    )
+    added_records = [(record_id, _candidate_record(candidate, record_id)) for record_id in added]
+    correction_ids = sorted(set(changed) | set(metadata_ids) | set(removed))
 
     classes: set[str] = set()
     diagnostics: dict[str, Any] = {
         "added": len(added),
         "removed": len(removed),
-        "changed": len(changed),
-        "new_ht_tablets": 0,
-        "new_non_ht_tablets": 0,
-        "new_kh_tablets": 0,
-        "new_kh_roundels": 0,
-        "new_libation_or_z": 0,
-        "new_mm": 0,
-        "new_off_island": 0,
-        "new_sealings_by_site": {},
+        "changed_text": len(changed),
+        "metadata_change_records": len(metadata_ids),
+        "corrected_or_reclassified_records": len(correction_ids),
+        "added_ht_tablets": 0,
+        "added_non_ht_tablets": 0,
+        "added_kh_tablets": 0,
+        "added_kh_roundels": 0,
+        "added_libation_or_za": 0,
+        "added_mm": 0,
+        "added_off_island": 0,
+        "added_sealings_by_site": {},
     }
 
-    if event_ids or removed:
+    if added:
         classes.add("FC-J")
-    if changed or removed:
+    if correction_ids:
         classes.add("FC-H")
 
     sealings_by_site: Counter[str] = Counter()
-    for record_id, record in event_records:
+    for record_id, record in added_records:
         site = _upper(record.get("site"))
         rid = record_id.upper()
         if rid.startswith("HT") and _is_tablet(record):
-            diagnostics["new_ht_tablets"] += 1
+            diagnostics["added_ht_tablets"] += 1
         if not rid.startswith("HT") and _is_tablet(record):
-            diagnostics["new_non_ht_tablets"] += 1
+            diagnostics["added_non_ht_tablets"] += 1
         if rid.startswith("KH") and _is_tablet(record):
-            diagnostics["new_kh_tablets"] += 1
+            diagnostics["added_kh_tablets"] += 1
         if rid.startswith("KH") and (_is_sealing(record) or "WC" in rid):
-            diagnostics["new_kh_roundels"] += 1
+            diagnostics["added_kh_roundels"] += 1
         if _is_libation_or_z(record_id, record):
-            diagnostics["new_libation_or_z"] += 1
+            diagnostics["added_libation_or_za"] += 1
         if _is_mm(record):
-            diagnostics["new_mm"] += 1
+            diagnostics["added_mm"] += 1
         if site in OFF_ISLAND_SITES:
-            diagnostics["new_off_island"] += 1
+            diagnostics["added_off_island"] += 1
         if _is_sealing(record):
             sealings_by_site[site or "<UNKNOWN>"] += 1
 
-    diagnostics["new_sealings_by_site"] = dict(sorted(sealings_by_site.items()))
-    if diagnostics["new_ht_tablets"]:
+    diagnostics["added_sealings_by_site"] = dict(sorted(sealings_by_site.items()))
+    if diagnostics["added_ht_tablets"]:
         classes.add("FC-B")
-    if diagnostics["new_non_ht_tablets"]:
+    if diagnostics["added_non_ht_tablets"]:
         classes.add("FC-A")
-    if diagnostics["new_kh_tablets"] and diagnostics["new_kh_roundels"]:
+    if diagnostics["added_kh_tablets"] and diagnostics["added_kh_roundels"]:
         classes.add("FC-C")
     if any(count >= 15 for count in sealings_by_site.values()):
         classes.add("FC-D")
-    if diagnostics["new_libation_or_z"]:
+    if diagnostics["added_libation_or_za"]:
         classes.add("FC-E")
-    if diagnostics["new_mm"]:
+    if diagnostics["added_mm"]:
         classes.add("FC-F")
-    if diagnostics["new_off_island"]:
+    if diagnostics["added_off_island"]:
         classes.add("FC-G")
-    # FC-I can only be triggered by a bilingual/digraphic publication or a
-    # protocol-passing reading; corpus growth alone never triggers it.
+    # FC-I can only be triggered by a bilingual/digraphic publication or
+    # a protocol-passing reading; corpus growth alone never triggers it.
     return classes, diagnostics
 
 
@@ -226,20 +247,13 @@ def _status_for_prediction(entry: Mapping[str, Any], event_classes: set[str], di
     if not relevant:
         return "NOT_TRIGGERED", "No registered find class for this prediction occurred in the candidate delta."
 
-    # The public upstream additions are tiny and preliminary.  Do not turn a
-    # class intersection into evidential support.  Known quantitative gates
-    # are reported where they can be read safely from the R563 trigger text.
-    trigger = str(entry.get("trigger", ""))
-    numeric_thresholds = [int(value) for value in re.findall(r">=\s*(\d+)", trigger)]
-    observed_scale = int(diagnostics.get("added", 0)) + int(diagnostics.get("changed", 0))
-    if numeric_thresholds and observed_scale < min(numeric_thresholds):
-        return (
-            "UNDERPOWERED",
-            f"Relevant find class {','.join(relevant)} occurred, but event scale {observed_scale} is below the smallest explicit trigger gate {min(numeric_thresholds)}.",
-        )
+    # Trigger text contains heterogeneous quantities (documents, clean
+    # entries, slot pairs, hands, signs). A generic record count cannot
+    # establish any of those power gates. Register the exact named test as
+    # due instead of manufacturing a power or evidential verdict.
     return (
         "TRIGGERED_REQUIRES_NAMED_TEST",
-        f"Relevant find class {','.join(relevant)} occurred. Score only with the prediction's registered instrument; no automatic support/contradiction assigned.",
+        f"Relevant find class {','.join(relevant)} occurred. Run the prediction's registered instrument at its stated unit of analysis; no automatic support, contradiction, or power verdict assigned.",
     )
 
 
@@ -278,6 +292,13 @@ def write_scorecard(path: Path, ledger: Iterable[Mapping[str, Any]], event_class
     return counts
 
 
+def _display_path(path: Path) -> str:
+    try:
+        return path.resolve().relative_to(ROOT.resolve()).as_posix()
+    except ValueError:
+        return str(path)
+
+
 def run_delta_tool(
     baseline: Path,
     candidate: Path,
@@ -288,15 +309,15 @@ def run_delta_tool(
     command = [
         sys.executable,
         str(ROOT / "tools/corpus_delta.py"),
-        str(baseline),
-        str(candidate),
+        _display_path(baseline),
+        _display_path(candidate),
         "--markdown",
-        str(delta_md),
+        _display_path(delta_md),
         "--json",
-        str(delta_json),
+        _display_path(delta_json),
     ]
     if crosswalk is not None and crosswalk.exists():
-        command.extend(["--crosswalk", str(crosswalk)])
+        command.extend(["--crosswalk", _display_path(crosswalk)])
     completed = subprocess.run(command, cwd=ROOT, text=True, capture_output=True)
     if completed.returncode != 0:
         raise ReconciliationError(
@@ -319,9 +340,10 @@ def write_results(
         "R617 -- EXTERNAL CORPUS RECONCILIATION AND FROZEN-PREDICTION SCORING",
         "=" * 78,
         "",
-        f"Baseline:  {baseline}",
-        f"Candidate: {candidate}",
+        f"Baseline:  {_display_path(baseline)}",
+        f"Candidate: {_display_path(candidate)}",
         f"Pinned public upstream commit: {PINNED_UPSTREAM_SHA}",
+        "Upstream duplicate-key audit: reports/r617_upstream_duplicate_keys.json",
         "",
         "CORPUS DELTA",
         f"  baseline records : {delta.get('baseline_records')}",
@@ -361,7 +383,7 @@ def write_results(
             "  authoritative frontmatter/index is access-restricted and no exact,",
             "  redistribution-permitted machine-readable transcription has been supplied.",
             "  This round establishes the deterministic crosswalk/delta machinery and",
-            "  scores the currently public upstream additions without silently treating",
+            "  scores the currently public upstream revisions without silently treating",
             "  database record counts as physical-document counts.",
             "",
             "END R617",

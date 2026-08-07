@@ -62,6 +62,9 @@ class JavaScriptParserTests(unittest.TestCase):
                     "first_entry": 1,
                     "duplicate_entry": 3,
                     "values_identical": False,
+                    "first_value_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+                    "duplicate_value_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+                    "differing_top_level_fields": ["<value>"],
                     "policy": "last",
                 }
             ],
@@ -93,7 +96,24 @@ class PredictionLedgerTests(unittest.TestCase):
         candidate = {"KNZg57a": {"site": "Knossos", "support": "Ivory ring"}}
         classes, _ = r617.infer_find_classes(delta, candidate)
         self.assertIn("FC-J", classes)
+        self.assertNotIn("FC-E", classes)
         self.assertNotIn("FC-I", classes)
+
+    def test_correction_only_triggers_reedition_class(self):
+        delta = {
+            "added_records": [],
+            "removed_records": [],
+            "changed_records": [{"candidate_id": "HT107"}],
+            "metadata_changes": [{"candidate_id": "ZA10a", "field": "support"}],
+        }
+        candidate = {
+            "HT107": {"site": "Haghia Triada", "support": "Tablet"},
+            "ZA10a": {"site": "Zakros", "support": "Tablet"},
+        }
+        classes, diagnostics = r617.infer_find_classes(delta, candidate)
+        self.assertEqual(classes, {"FC-H"})
+        self.assertEqual(diagnostics["added_ht_tablets"], 0)
+        self.assertEqual(diagnostics["corrected_or_reclassified_records"], 2)
 
 
 class FractionConstraintTests(unittest.TestCase):
@@ -139,6 +159,16 @@ class AllographTests(unittest.TestCase):
         }
         rows, _, _ = r620.build_crosswalk(corpus)
         self.assertTrue(all(row.sign_mapping_status == "allograph_candidate" for row in rows))
+
+
+    def test_knossos_target_records_excluded_from_suggestion_training(self):
+        corpus = {
+            "KNZg57a": {"site": "Knossos"},
+            "KNZg58": {"site": "Knossos"},
+            "HT1": {"site": "Haghia Triada"},
+        }
+        filtered = r620.suggestion_training_corpus(corpus)
+        self.assertEqual(set(filtered), {"HT1"})
 
 
 class RecurrenceGateTests(unittest.TestCase):

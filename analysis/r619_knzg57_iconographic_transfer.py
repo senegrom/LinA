@@ -201,7 +201,7 @@ def analyse_hypotheses(
             and row["other_hit"] + row["other_other"] >= 10
         )
         if powered and q_value <= 0.05 and row["odds_ratio"] > 1 and row["target_bases"] >= 2:
-            verdict = "SUPPORTED_BROAD_CLASS"
+            verdict = "CANDIDATE_BROAD_CLASS_NEEDS_CLUSTER_TEST"
         elif powered and q_value <= 0.05 and row["odds_ratio"] > 1:
             verdict = "ENRICHED_SINGLE_BASE_ONLY"
         elif not powered:
@@ -286,16 +286,22 @@ def write_outputs(
         lines.append(
             f"  {row.adjunct:>4} on {row.object_class:<8}  table="
             f"[{row.target_hit},{row.target_other};{row.other_hit},{row.other_other}] "
-            f"OR={odds} p={row.p_value:.6g} q={row.q_value:.6g} "
+            f"OR={odds} token_p={row.p_value:.6g} token_q={row.q_value:.6g} "
             f"bases={row.target_bases} -> {row.verdict}"
         )
     lines.extend(
         [
             "",
+            "TOKEN-DEPENDENCE GUARD",
+            "  Fisher p/q values use compound-token cells and are descriptive screening",
+            "  statistics: repeated spellings on one base or document are not independent.",
+            "  No semantic promotion can rely on them unless the >=2 target-base gate",
+            "  also passes and a document/base-clustered follow-up reproduces the effect.",
+            "",
             "ADJUDICATION",
             "  A pictorial association is treated as an independently generated class",
             "  hypothesis and tested against old corpus compounds. Significance alone is",
-            "  insufficient: promotion requires power and recurrence on at least two",
+            "  insufficient: candidate status requires power and recurrence on at least two",
             "  independently classified target bases. A single-base enrichment remains a",
             "  local spelling fact, not a semantic decipherment.",
             "",
