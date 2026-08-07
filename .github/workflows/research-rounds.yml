@@ -44,14 +44,16 @@ jobs:
 
       - name: Download pinned public upstream
         run: |
-          mkdir -p data/intake/upstream
+          mkdir -p data/intake/upstream reports
           curl --fail --location --retry 3 \
             "https://raw.githubusercontent.com/mwenge/lineara.xyz/${UPSTREAM_SHA}/LinearAInscriptions.js" \
             --output data/intake/upstream/LinearAInscriptions.js
           python tools/lineara_js_to_json.py \
             data/intake/upstream/LinearAInscriptions.js \
             --map inscriptions \
-            --output data/intake/upstream/inscriptions.json
+            --output data/intake/upstream/inscriptions.json \
+            --duplicate-policy last \
+            --duplicates-report reports/r617_upstream_duplicate_keys.json
 
       - name: Run scientific evidence-intake sequence
         run: |
