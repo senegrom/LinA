@@ -31,6 +31,17 @@ jobs:
       - name: Apply and validate source corrections
         run: |
           set -euo pipefail
+          python - <<'PY'
+          from pathlib import Path
+
+          path = Path('.bootstrap/patch_r617_r620.py')
+          text = path.read_text(encoding='utf-8')
+          old = '"corpus_delta failed:\\n" + completed.stdout + "\\n" + completed.stderr'
+          new = '"corpus_delta failed:\\\\n" + completed.stdout + "\\\\n" + completed.stderr'
+          if text.count(old) != 1:
+              raise SystemExit(f'newline escape repair expected one match, found {text.count(old)}')
+          path.write_text(text.replace(old, new, 1), encoding='utf-8')
+          PY
           python .bootstrap/patch_r617_r620.py
           python -m py_compile \
             analysis/r617_external_corpus_reconciliation.py \
