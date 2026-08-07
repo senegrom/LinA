@@ -1,5 +1,16 @@
-analysis/__pycache__/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
 .claude/
+.DS_Store
+
+# Local or rights-restricted source intake. Commit only permitted,
+# provenance-complete snapshots outside this local/ directory.
+data/intake/local/
+*.local.json
+*.local.tsv
 
 # OneDrive sync conflict files
 *-Dandelion.*
