@@ -1,0 +1,196 @@
+name: Bootstrap RILA-S1 concordance intake
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - ".github/workflows/bootstrap-rila-s1-frontmatter.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    env:
+      EFA_PAGE: https://editions.efa.gr/?id=1050&r=publication
+      EFA_FRONTMATTER: https://editions.efa.gr/action.php?id_fiche=1050&r=download_public_files&type_fichier=SOMMAIRE
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install PDF tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils
+          python -m pip install --disable-pip-version-check --quiet pypdf pymupdf
+
+      - name: Download publisher frontmatter and concordances
+        run: |
+          set -euo pipefail
+          mkdir -p .private-source data/intake/rila_s1_private reports/rila_s1_private
+          curl --fail --location --retry 4 --retry-all-errors \
+            --user-agent 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/128 Safari/537.36' \
+            --referer "$EFA_PAGE" \
+            --dump-header .private-source/efa_headers.txt \
+            "$EFA_FRONTMATTER" \
+            --output .private-source/rila_s1_frontmatter.pdf
+          file .private-source/rila_s1_frontmatter.pdf
+          test "$(head -c 5 .private-source/rila_s1_frontmatter.pdf)" = '%PDF-'
+          sha256sum .private-source/rila_s1_frontmatter.pdf | tee .private-source/frontmatter_sha256.txt
+          pdfinfo .private-source/rila_s1_frontmatter.pdf | tee .private-source/pdfinfo.txt
+
+      - name: Extract and index concordance text
+        run: |
+          set -euo pipefail
+          pdftotext -layout -enc UTF-8 \
+            .private-source/rila_s1_frontmatter.pdf \
+            data/intake/rila_s1_private/rila_s1_frontmatter.txt
+
+          python - <<'PY'
+          from __future__ import annotations
+
+          import hashlib
+          import json
+          import re
+          from collections import Counter
+          from pathlib import Path
+
+          import fitz
+          from pypdf import PdfReader
+
+          pdf = Path('.private-source/rila_s1_frontmatter.pdf')
+          out = Path('data/intake/rila_s1_private')
+          reports = Path('reports/rila_s1_private')
+          out.mkdir(parents=True, exist_ok=True)
+          reports.mkdir(parents=True, exist_ok=True)
+
+          data = pdf.read_bytes()
+          reader = PdfReader(str(pdf))
+          doc = fitz.open(str(pdf))
+          pages = []
+          with (out / 'rila_s1_frontmatter_pages.jsonl').open('w', encoding='utf-8') as handle:
+              for pdf_page, page in enumerate(doc, 1):
+                  text = page.get_text('text')
+                  row = {'pdf_page': pdf_page, 'characters': len(text), 'text': text}
+                  pages.append(row)
+                  handle.write(json.dumps(row, ensure_ascii=False) + '\n')
+
+          source = {
+              'title': 'RILA-S1 public frontmatter and concordances',
+              'work': 'Del Freo and Zurbach, Recueil des inscriptions en linéaire A. Supplément 1',
+              'edition_year': 2024,
+              'publisher': 'École française d’Athènes',
+              'isbn': '978-2-86958-642-0',
+              'publication_page': 'https://editions.efa.gr/?id=1050&r=publication',
+              'download_url': 'https://editions.efa.gr/action.php?id_fiche=1050&r=download_public_files&type_fichier=SOMMAIRE',
+              'scope': 'publisher-supplied public frontmatter/sommaire; expected to include introduction and concordances, not inscription plates',
+              'sha256': hashlib.sha256(data).hexdigest(),
+              'bytes': len(data),
+              'pages_pypdf': len(reader.pages),
+              'pages_pymupdf': len(doc),
+              'text_characters': sum(row['characters'] for row in pages),
+              'pages_with_text': sum(bool(row['text'].strip()) for row in pages),
+          }
+          (out / 'rila_s1_frontmatter_source.json').write_text(
+              json.dumps(source, ensure_ascii=False, indent=2) + '\n',
+              encoding='utf-8',
+          )
+
+          joined = '\n\f\n'.join(row['text'] for row in pages)
+          # RILA sigla can include a site code, optional support-class letters,
+          # serial number, and face/fragment suffix. Keep candidates broad and
+          # publish page provenance; later adjudication is deliberately separate.
+          patterns = [
+              re.compile(r'(?<![A-Za-z0-9])([A-Z]{2,6}(?:\(\?\))?\s*(?:W[abcdeyg]|Z[abcefg]|T)?\s*\d+(?:[a-z]|bis|ter)?)(?![A-Za-z0-9])'),
+              re.compile(r'(?<![A-Za-z0-9])([A-Z]{2,6}\s*\d+[a-z]?)(?![A-Za-z0-9])'),
+          ]
+          mentions = []
+          for row in pages:
+              seen = set()
+              for pattern in patterns:
+                  for match in pattern.finditer(row['text']):
+                      raw = ' '.join(match.group(1).split())
+                      if raw in seen:
+                          continue
+                      seen.add(raw)
+                      mentions.append({'pdf_page': row['pdf_page'], 'raw': raw})
+          (reports / 'rila_s1_frontmatter_siglum_mentions.json').write_text(
+              json.dumps(mentions, ensure_ascii=False, indent=2) + '\n',
+              encoding='utf-8',
+          )
+
+          counts = Counter(item['raw'] for item in mentions)
+          with (reports / 'rila_s1_frontmatter_siglum_counts.tsv').open('w', encoding='utf-8') as handle:
+              handle.write('raw_siglum\tmentions\n')
+              for siglum, count in sorted(counts.items()):
+                  handle.write(f'{siglum}\t{count}\n')
+
+          headings = []
+          for row in pages:
+              for line in row['text'].splitlines():
+                  cleaned = ' '.join(line.split())
+                  if not cleaned or len(cleaned) > 150:
+                      continue
+                  if cleaned.isupper() or re.match(
+                      r'^(Introduction|Concordance|I+\.|Table des matières|Abréviations)', cleaned
+                  ):
+                      headings.append({'pdf_page': row['pdf_page'], 'text': cleaned})
+          (reports / 'rila_s1_frontmatter_headings.json').write_text(
+              json.dumps(headings, ensure_ascii=False, indent=2) + '\n',
+              encoding='utf-8',
+          )
+
+          # Capture the full plain text hash separately: this makes accidental
+          # extraction drift visible even when the PDF itself is unchanged.
+          text_path = out / 'rila_s1_frontmatter.txt'
+          text_hash = hashlib.sha256(text_path.read_bytes()).hexdigest()
+          source['text_sha256'] = text_hash
+          source['siglum_mentions'] = len(mentions)
+          source['distinct_raw_sigla'] = len(counts)
+          (out / 'rila_s1_frontmatter_source.json').write_text(
+              json.dumps(source, ensure_ascii=False, indent=2) + '\n',
+              encoding='utf-8',
+          )
+          print(json.dumps(source, ensure_ascii=False, indent=2))
+          PY
+
+          cat > data/intake/rila_s1_private/README.md <<'EOF'
+          # Private RILA-S1 intake
+
+          This private-repository directory contains reproducible text products
+          from RILA-S1 sources. The publisher's public frontmatter/concordance PDF
+          is indexed page by page and hashed. Any full-edition or secondary
+          transcription added later must retain exact source and page provenance.
+
+          The concordance is an artefact-identity source, not automatically a
+          trustworthy machine transcription. Candidate sigla are parsed broadly
+          and require reconciliation against the committed corpus before they can
+          change document counts or scientific claims.
+          EOF
+
+      - name: Upload publisher PDF as a short-lived private artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: rila-s1-publisher-frontmatter
+          path: .private-source/rila_s1_frontmatter.pdf
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Commit intake and remove the bootstrap workflow
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm .github/workflows/bootstrap-rila-s1-frontmatter.yml
+          git add data/intake/rila_s1_private reports/rila_s1_private
+          git diff --cached --check
+          git commit -m 'Data: ingest RILA-S1 publisher concordances [skip research]'
+          git push origin HEAD:master
