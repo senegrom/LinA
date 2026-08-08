@@ -1,0 +1,230 @@
+name: Private RILA-S1 ingest
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - ".github/workflows/rila-s1-private-ingest.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lina-rila-s1-private-ingest
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    env:
+      PAPER_PAGE: https://www.academia.edu/129369967/Recueil_des_inscriptions_en_lin%C3%A9aire_A_Suppl%C3%A9ment_1
+      ATTACHMENT_URL: https://www.academia.edu/attachments/122801448/download_file?s=profile
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install extraction tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils
+          python -m pip install --disable-pip-version-check --quiet pypdf pymupdf
+
+      - name: Download the author-uploaded Academia attachment
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p .private-source data/intake/rila_s1_private reports/rila_s1_private
+
+          UA='Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/128 Safari/537.36'
+          curl --fail --location --retry 3 --retry-all-errors \
+            --user-agent "$UA" \
+            --cookie-jar .private-source/cookies.txt \
+            "$PAPER_PAGE" \
+            --output .private-source/paper.html
+
+          set +e
+          curl --fail --location --retry 3 --retry-all-errors \
+            --user-agent "$UA" \
+            --referer "$PAPER_PAGE" \
+            --cookie .private-source/cookies.txt \
+            --dump-header .private-source/download_headers.txt \
+            --write-out '%{url_effective}\n' \
+            "$ATTACHMENT_URL" \
+            --output .private-source/rila_s1.pdf \
+            > .private-source/final_url.txt
+          curl_status=$?
+          set -e
+
+          if [ "$curl_status" -ne 0 ] || ! head -c 5 .private-source/rila_s1.pdf 2>/dev/null | grep -q '%PDF-'; then
+            echo "Direct attachment request did not yield a PDF; trying a browser-context request."
+            python -m pip install --disable-pip-version-check --quiet playwright
+            python -m playwright install --with-deps chromium >/dev/null
+            cat > .private-source/browser_download.py <<'PY'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+
+          page_url = "https://www.academia.edu/129369967/Recueil_des_inscriptions_en_lin%C3%A9aire_A_Suppl%C3%A9ment_1"
+          attachment_url = "https://www.academia.edu/attachments/122801448/download_file?s=profile"
+          output = Path(".private-source/rila_s1.pdf")
+          with sync_playwright() as p:
+              browser = p.chromium.launch(headless=True)
+              context = browser.new_context(
+                  accept_downloads=True,
+                  user_agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/128 Safari/537.36",
+              )
+              page = context.new_page()
+              page.goto(page_url, wait_until="domcontentloaded", timeout=120_000)
+              response = context.request.get(
+                  attachment_url,
+                  headers={"Referer": page_url},
+                  timeout=120_000,
+                  fail_on_status_code=False,
+              )
+              Path(".private-source/browser_status.txt").write_text(
+                  f"status={response.status}\nurl={response.url}\ncontent-type={response.headers.get('content-type')}\n",
+                  encoding="utf-8",
+              )
+              body = response.body()
+              output.write_bytes(body)
+              browser.close()
+          PY
+            python .private-source/browser_download.py
+          fi
+
+          file .private-source/rila_s1.pdf
+          test "$(head -c 5 .private-source/rila_s1.pdf)" = '%PDF-'
+          sha256sum .private-source/rila_s1.pdf | tee .private-source/sha256.txt
+          ls -lh .private-source/rila_s1.pdf
+
+      - name: Extract page text, metadata, and private transcription source
+        run: |
+          set -euo pipefail
+          pdftotext -layout -enc UTF-8 .private-source/rila_s1.pdf data/intake/rila_s1_private/rila_s1_raw.txt
+
+          python - <<'PY'
+          from __future__ import annotations
+
+          import hashlib
+          import json
+          import re
+          from pathlib import Path
+
+          import fitz
+          from pypdf import PdfReader
+
+          pdf_path = Path('.private-source/rila_s1.pdf')
+          out_dir = Path('data/intake/rila_s1_private')
+          report_dir = Path('reports/rila_s1_private')
+          out_dir.mkdir(parents=True, exist_ok=True)
+          report_dir.mkdir(parents=True, exist_ok=True)
+
+          pdf_bytes = pdf_path.read_bytes()
+          digest = hashlib.sha256(pdf_bytes).hexdigest()
+          reader = PdfReader(str(pdf_path))
+          doc = fitz.open(str(pdf_path))
+
+          pages_path = out_dir / 'rila_s1_pages.jsonl'
+          page_rows = []
+          with pages_path.open('w', encoding='utf-8') as handle:
+              for index, page in enumerate(doc, 1):
+                  text = page.get_text('text')
+                  row = {
+                      'pdf_page': index,
+                      'printed_page_candidates': re.findall(r'(?m)^\s*([ivxlcdm]+|\d{1,3})\s*$', text, flags=re.I)[:4],
+                      'characters': len(text),
+                      'text': text,
+                  }
+                  page_rows.append(row)
+                  handle.write(json.dumps(row, ensure_ascii=False) + '\n')
+
+          source = {
+              'title': 'Recueil des inscriptions en linéaire A. Supplément 1 (RILA-S1)',
+              'authors': ['Maurizio Del Freo', 'Julien Zurbach'],
+              'publisher': "École française d’Athènes",
+              'publication_year': 2024,
+              'isbn': '978-2-86958-642-0',
+              'source_page': 'https://www.academia.edu/129369967/Recueil_des_inscriptions_en_lin%C3%A9aire_A_Suppl%C3%A9ment_1',
+              'attachment_url': 'https://www.academia.edu/attachments/122801448/download_file?s=profile',
+              'access_note': 'Author-uploaded Academia attachment; retained only in this private repository/workflow.',
+              'pdf_sha256': digest,
+              'pdf_bytes': len(pdf_bytes),
+              'pdf_pages_pypdf': len(reader.pages),
+              'pdf_pages_pymupdf': len(doc),
+              'text_characters': sum(row['characters'] for row in page_rows),
+              'pages_with_text': sum(bool(row['text'].strip()) for row in page_rows),
+          }
+          (out_dir / 'source.json').write_text(
+              json.dumps(source, ensure_ascii=False, indent=2) + '\n',
+              encoding='utf-8',
+          )
+
+          # Small diagnostic extracts avoid forcing future tooling to rescan the
+          # entire private raw text merely to locate the front matter and index.
+          headings = []
+          siglum_pattern = re.compile(r'\b[A-Z]{2,6}\s*(?:W[a-z]|Z[a-z])?\s*\d+[a-z]?\b')
+          for row in page_rows:
+              lines = [line.strip() for line in row['text'].splitlines() if line.strip()]
+              for line in lines:
+                  if len(line) <= 120 and (line.isupper() or re.match(r'^(CONCORDANCE|INSCRIPTIONS|INDEX|PLANCHES)', line)):
+                      headings.append({'pdf_page': row['pdf_page'], 'text': line})
+          (report_dir / 'headings.json').write_text(
+              json.dumps(headings, ensure_ascii=False, indent=2) + '\n',
+              encoding='utf-8',
+          )
+
+          sigla = []
+          for row in page_rows:
+              for match in siglum_pattern.finditer(row['text']):
+                  sigla.append({'pdf_page': row['pdf_page'], 'raw': match.group(0)})
+          (report_dir / 'siglum_mentions.json').write_text(
+              json.dumps(sigla, ensure_ascii=False, indent=2) + '\n',
+              encoding='utf-8',
+          )
+
+          print(json.dumps(source, ensure_ascii=False, indent=2))
+          print(f"siglum mentions: {len(sigla)}")
+          PY
+
+          cat > data/intake/rila_s1_private/README.md <<'EOF'
+          # Private RILA-S1 intake
+
+          This directory contains text extracted from the author-uploaded copy of
+          Del Freo and Zurbach, *Recueil des inscriptions en linéaire A.
+          Supplément 1* (2024). The repository is private; these files are retained
+          solely for research, source reconciliation, and reproducible analysis.
+
+          - `source.json` records provenance, source URL, PDF hash, size, and page count.
+          - `rila_s1_raw.txt` is the private layout-preserving extraction.
+          - `rila_s1_pages.jsonl` stores page-numbered text for deterministic parsing.
+
+          Do not publish or mirror the private source extraction. Derived corpus
+          records and statistical results must retain edition/page provenance.
+          EOF
+
+      - name: Upload the source PDF as a private workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: rila-s1-private-source-pdf
+          path: .private-source/rila_s1.pdf
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Commit private extraction directly to master
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/intake/rila_s1_private reports/rila_s1_private
+          if git diff --cached --quiet; then
+            echo "Private RILA-S1 extraction already current."
+          else
+            git commit -m "Data: ingest private RILA-S1 text and page index [skip research]"
+            git push origin HEAD:master
+          fi
