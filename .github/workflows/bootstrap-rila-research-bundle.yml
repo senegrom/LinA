@@ -1,0 +1,74 @@
+name: Bootstrap private RILA research bundle
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - ".github/workflows/bootstrap-rila-research-bundle.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  bundle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Assemble source bundle
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/rila-bundle/data/lineara.xyz \
+                   /tmp/rila-bundle/data/lineara2-inscriptions \
+                   /tmp/rila-bundle/data/provenance \
+                   /tmp/rila-bundle/data/intake/rila_s1_private \
+                   /tmp/rila-bundle/data/allographs \
+                   /tmp/rila-bundle/analysis \
+                   /tmp/rila-bundle/tools \
+                   /tmp/rila-bundle/tests \
+                   /tmp/rila-bundle/docs \
+                   /tmp/rila-bundle/reports
+
+          cp data/lineara.xyz/inscriptions.json /tmp/rila-bundle/data/lineara.xyz/
+          cp data/lineara.xyz/LinearAInscriptions.json /tmp/rila-bundle/data/lineara.xyz/ 2>/dev/null || true
+          cp data/lineara.xyz/wordsInCorpus.json /tmp/rila-bundle/data/lineara.xyz/ 2>/dev/null || true
+          cp data/lineara.xyz/sequences.json /tmp/rila-bundle/data/lineara.xyz/ 2>/dev/null || true
+          cp data/lineara2-inscriptions/* /tmp/rila-bundle/data/lineara2-inscriptions/
+          cp data/provenance/* /tmp/rila-bundle/data/provenance/
+          cp -r data/intake/rila_s1_private/. /tmp/rila-bundle/data/intake/rila_s1_private/
+          cp -r data/allographs/. /tmp/rila-bundle/data/allographs/ 2>/dev/null || true
+          cp data/linear_a_corpus.tsv /tmp/rila-bundle/data/ 2>/dev/null || true
+          cp data/linear_a_corpus_merged.json /tmp/rila-bundle/data/ 2>/dev/null || true
+          cp analysis/r563_predictions_ledger.py /tmp/rila-bundle/analysis/
+          cp analysis/r617_external_corpus_reconciliation.py /tmp/rila-bundle/analysis/
+          cp analysis/r618_knzg58_fraction_constraints.py /tmp/rila-bundle/analysis/
+          cp analysis/r619_knzg57_iconographic_transfer.py /tmp/rila-bundle/analysis/
+          cp analysis/r620_allograph_layer.py /tmp/rila-bundle/analysis/
+          cp analysis/r621_recurrence_unlock.py /tmp/rila-bundle/analysis/
+          cp analysis/r*_results.txt /tmp/rila-bundle/analysis/ 2>/dev/null || true
+          cp tools/*.py /tmp/rila-bundle/tools/
+          cp tests/*.py /tmp/rila-bundle/tests/
+          cp docs/CORPUS_PROVENANCE.md docs/DECIPHERMENT_ROADMAP.md /tmp/rila-bundle/docs/
+          cp reports/r617_* reports/r618_* reports/r619_* reports/r620_* reports/r621_* /tmp/rila-bundle/reports/ 2>/dev/null || true
+          cp STATE.md FINDINGS.md START_HERE.md README.md /tmp/rila-bundle/
+          find /tmp/rila-bundle -type f -print0 | sort -z | xargs -0 sha256sum > /tmp/rila-bundle/MANIFEST.sha256
+          du -ah /tmp/rila-bundle | sort -h | tail -30
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: private-rila-research-bundle
+          path: /tmp/rila-bundle
+          retention-days: 7
+          if-no-files-found: error
+
+      - name: Remove one-use workflow
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm .github/workflows/bootstrap-rila-research-bundle.yml
+          git commit -m 'Maintenance: remove completed RILA bundle bootstrap [skip research]'
+          git push origin HEAD:master
