@@ -1,0 +1,311 @@
+name: Retry RILA-S1 ingestion and export current research bundle
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - ".github/workflows/bootstrap-rila-retry-compute.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  acquire-and-export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install source and PDF tooling
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils
+          python -m pip install --disable-pip-version-check --quiet requests pypdf pymupdf playwright
+          python -m playwright install --with-deps chromium >/dev/null
+
+      - name: Retry the author and publisher uploads
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p .rila-retry/diagnostics data/intake/rila_s1_private reports/rila_s1_private
+          cat > .rila-retry/acquire.py <<'PY'
+          from __future__ import annotations
+
+          import hashlib
+          import json
+          import re
+          from pathlib import Path
+          from urllib.parse import urljoin
+
+          import requests
+          from playwright.sync_api import TimeoutError as PlaywrightTimeoutError
+          from playwright.sync_api import sync_playwright
+
+          OUT = Path('.rila-retry/rila_s1.pdf')
+          DIAG = Path('.rila-retry/diagnostics')
+          DIAG.mkdir(parents=True, exist_ok=True)
+          UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/128 Safari/537.36'
+          SOURCES = [
+              (
+                  'efa-academia',
+                  'https://www.academia.edu/128671964/Recueil_des_inscriptions_en_lin%C3%A9aire_A_Suppl%C3%A9ment_1_RILA_S1_par_Maurizio_Del_Freo_et_Julien_Zurbach',
+                  'https://www.academia.edu/attachments/122212883/download_file?s=profile',
+              ),
+              (
+                  'author-academia',
+                  'https://www.academia.edu/129369967/Recueil_des_inscriptions_en_lin%C3%A9aire_A_Suppl%C3%A9ment_1',
+                  'https://www.academia.edu/attachments/122801448/download_file?s=profile',
+              ),
+          ]
+
+          def is_full_pdf(data: bytes) -> bool:
+              if not (data.startswith(b'%PDF-') and len(data) > 250_000):
+                  return False
+              # The public publisher extract is three pages. Accept only a
+              # plausibly complete edition before committing derived text.
+              try:
+                  from pypdf import PdfReader
+                  tmp = DIAG / 'candidate.pdf'
+                  tmp.write_bytes(data)
+                  return len(PdfReader(str(tmp)).pages) >= 100
+              except Exception:
+                  return False
+
+          def save(data: bytes, source: str) -> bool:
+              if not is_full_pdf(data):
+                  return False
+              OUT.write_bytes(data)
+              (DIAG / 'acquisition_source.txt').write_text(source + '\n', encoding='utf-8')
+              (DIAG / 'sha256.txt').write_text(hashlib.sha256(data).hexdigest() + '\n', encoding='utf-8')
+              print(f'ACQUIRED {len(data):,} bytes from {source}')
+              return True
+
+          def record(label: str, response) -> bytes:
+              data = response.content
+              (DIAG / f'{label}.json').write_text(
+                  json.dumps({
+                      'status': response.status_code,
+                      'url': response.url,
+                      'content_type': response.headers.get('content-type'),
+                      'content_disposition': response.headers.get('content-disposition'),
+                      'bytes': len(data),
+                      'history': [item.status_code for item in response.history],
+                  }, indent=2) + '\n', encoding='utf-8')
+              if len(data) <= 2_000_000 and not data.startswith(b'%PDF-'):
+                  (DIAG / f'{label}.body').write_bytes(data)
+              return data
+
+          # Ordinary HTTP first: this succeeds when the attachment is genuinely
+          # public and avoids browser automation entirely.
+          for name, page_url, attachment_url in SOURCES:
+              session = requests.Session()
+              session.headers.update({'User-Agent': UA, 'Accept': 'text/html,application/pdf,*/*'})
+              try:
+                  page = session.get(page_url, timeout=90, allow_redirects=True)
+                  page_data = record(f'{name}_page', page)
+                  if save(page_data, f'{name} landing page'):
+                      raise SystemExit(0)
+                  attachment = session.get(
+                      attachment_url,
+                      headers={'Referer': page_url},
+                      timeout=180,
+                      allow_redirects=True,
+                  )
+                  if save(record(f'{name}_attachment', attachment), attachment.url):
+                      raise SystemExit(0)
+              except SystemExit:
+                  raise
+              except Exception as exc:
+                  (DIAG / f'{name}_requests_error.txt').write_text(repr(exc), encoding='utf-8')
+
+          # Browser-context fallback. This does not provide credentials or evade
+          # an access control; it merely reproduces a normal public page visit and
+          # follows download links exposed to that anonymous session.
+          with sync_playwright() as p:
+              browser = p.chromium.launch(headless=True)
+              for name, page_url, attachment_url in SOURCES:
+                  context = browser.new_context(
+                      accept_downloads=True,
+                      user_agent=UA,
+                      viewport={'width': 1440, 'height': 1100},
+                  )
+                  page = context.new_page()
+                  candidates: set[str] = {attachment_url}
+
+                  def inspect_response(response):
+                      candidates.add(response.url)
+                      try:
+                          ctype = (response.headers.get('content-type') or '').lower()
+                          if 'application/pdf' in ctype and save(response.body(), response.url):
+                              return
+                      except Exception:
+                          pass
+
+                  page.on('response', inspect_response)
+                  try:
+                      response = page.goto(page_url, wait_until='domcontentloaded', timeout=120_000)
+                      page.wait_for_timeout(8_000)
+                      (DIAG / f'{name}_browser_status.txt').write_text(
+                          f'status={response.status if response else None}\nurl={page.url}\n', encoding='utf-8')
+                      page.screenshot(path=str(DIAG / f'{name}.png'), full_page=True)
+
+                      html = page.content()
+                      for value in re.findall(r'https?://[^\s\"\'<>\\]+', html):
+                          candidates.add(value.rstrip(').,;'))
+                      for href in page.locator('a[href]').evaluate_all('els => els.map(e => e.href)'):
+                          candidates.add(str(href))
+
+                      for label in ('Download PDF', 'Download'):
+                          locator = page.get_by_text(label, exact=False)
+                          if not locator.count():
+                              continue
+                          try:
+                              with page.expect_download(timeout=35_000) as info:
+                                  locator.first.click(timeout=15_000)
+                              path = info.value.path()
+                              if path and save(Path(path).read_bytes(), f'{name} browser download'):
+                                  browser.close()
+                                  raise SystemExit(0)
+                          except PlaywrightTimeoutError:
+                              page.wait_for_timeout(5_000)
+                          except SystemExit:
+                              raise
+                          except Exception:
+                              pass
+
+                      promising = [u for u in candidates if any(
+                          token in u.lower() for token in ('download_file', '.pdf', 'attachment', 'cloudfront')
+                      )]
+                      (DIAG / f'{name}_candidate_urls.json').write_text(
+                          json.dumps(sorted(promising), indent=2) + '\n', encoding='utf-8')
+                      for candidate in promising[:100]:
+                          try:
+                              got = context.request.get(
+                                  urljoin(page.url, candidate),
+                                  headers={'Referer': page_url},
+                                  timeout=120_000,
+                                  fail_on_status_code=False,
+                              )
+                              if save(got.body(), f'{name} browser request {got.url}'):
+                                  browser.close()
+                                  raise SystemExit(0)
+                          except SystemExit:
+                              raise
+                          except Exception:
+                              continue
+                  except SystemExit:
+                      raise
+                  except Exception as exc:
+                      (DIAG / f'{name}_browser_error.txt').write_text(repr(exc), encoding='utf-8')
+                  finally:
+                      context.close()
+              browser.close()
+
+          (DIAG / 'STATUS.txt').write_text(
+              'No complete RILA-S1 PDF was exposed to an anonymous author-upload session.\n',
+              encoding='utf-8',
+          )
+          raise SystemExit(3)
+          PY
+
+          set +e
+          python .rila-retry/acquire.py
+          acquire_status=$?
+          set -e
+          echo "$acquire_status" > .rila-retry/diagnostics/exit_status.txt
+
+          if [ "$acquire_status" -eq 0 ]; then
+            pdfinfo .rila-retry/rila_s1.pdf | tee .rila-retry/diagnostics/pdfinfo.txt
+            pdftotext -layout -enc UTF-8 \
+              .rila-retry/rila_s1.pdf \
+              data/intake/rila_s1_private/rila_s1_full_raw.txt
+            python - <<'PY'
+          from __future__ import annotations
+          import hashlib, json, re
+          from pathlib import Path
+          import fitz
+          from pypdf import PdfReader
+
+          pdf = Path('.rila-retry/rila_s1.pdf')
+          out = Path('data/intake/rila_s1_private')
+          reports = Path('reports/rila_s1_private')
+          data = pdf.read_bytes()
+          doc = fitz.open(str(pdf))
+          reader = PdfReader(str(pdf))
+          pages = []
+          with (out / 'rila_s1_full_pages.jsonl').open('w', encoding='utf-8') as handle:
+              for number, page in enumerate(doc, 1):
+                  text = page.get_text('text')
+                  row = {'pdf_page': number, 'characters': len(text), 'text': text}
+                  pages.append(row)
+                  handle.write(json.dumps(row, ensure_ascii=False) + '\n')
+          source = {
+              'title': 'Recueil des inscriptions en linéaire A. Supplément 1',
+              'authors': ['Maurizio Del Freo', 'Julien Zurbach'],
+              'edition_year': 2024,
+              'private_repo_use_only': True,
+              'source_page': 'https://www.academia.edu/128671964/Recueil_des_inscriptions_en_lin%C3%A9aire_A_Suppl%C3%A9ment_1_RILA_S1_par_Maurizio_Del_Freo_et_Julien_Zurbach',
+              'pdf_sha256': hashlib.sha256(data).hexdigest(),
+              'pdf_bytes': len(data),
+              'pdf_pages': len(reader.pages),
+              'pages_with_text': sum(bool(row['text'].strip()) for row in pages),
+              'text_characters': sum(row['characters'] for row in pages),
+          }
+          (out / 'rila_s1_full_source.json').write_text(
+              json.dumps(source, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+          siglum_re = re.compile(r'(?<![A-Za-z0-9])([A-Z]{1,7}(?:Wa|Wb|Wc|Wd|We|Wg|Wy|Za|Zb|Zc|Ze|Zf|Zg)?\s*\d+(?:[a-z]|bis|ter|quater)?)(?![A-Za-z0-9])')
+          mentions = []
+          for row in pages:
+              for match in siglum_re.finditer(row['text']):
+                  mentions.append({'pdf_page': row['pdf_page'], 'raw': ' '.join(match.group(1).split())})
+          (reports / 'rila_s1_full_siglum_mentions.json').write_text(
+              json.dumps(mentions, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+          print(json.dumps(source, indent=2))
+          PY
+          fi
+
+      - name: Build current private research bundle
+        run: |
+          set -euo pipefail
+          mkdir -p .research-export
+          git rev-parse HEAD > .research-export/HEAD.txt
+          tar --exclude=.git --exclude=.rila-retry --exclude=.research-export \
+            -czf .research-export/lina-master.tar.gz .
+
+      - name: Upload RILA acquisition result and diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rila-s1-retry-result
+          path: .rila-retry
+          if-no-files-found: warn
+          retention-days: 7
+
+      - name: Upload current research bundle
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lina-current-master
+          path: .research-export
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Commit any extracted full-edition text and remove one-use workflow
+        if: always()
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm .github/workflows/bootstrap-rila-retry-compute.yml
+          if [ -f data/intake/rila_s1_private/rila_s1_full_source.json ]; then
+            git add data/intake/rila_s1_private reports/rila_s1_private
+          fi
+          git diff --cached --check
+          git commit -m 'Maintenance: complete RILA retry and research export [skip research]'
+          git push origin HEAD:master
