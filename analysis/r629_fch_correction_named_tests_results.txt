@@ -1,0 +1,200 @@
+==============================================================================
+R629 -- FC-H CORRECTION NAMED TESTS
+       (running the registered instruments for the three r563 rows
+        marked TRIGGERED_REQUIRES_NAMED_TEST by r617)
+==============================================================================
+
+Baseline corpus : data/lineara.xyz/inscriptions.json (1721 records; FROZEN)
+Correction set  : reports/r617_corpus_delta.json (pinned upstream commit
+                  43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a)
+Instrument      : analysis/r459_total_hierarchy_arithmetic.py, imported
+                  and executed UNCHANGED (analyse_single_level /
+                  analyse_potokuro / summarise_single).
+Scope           : prediction scoring only.  The committed baseline is
+                  not rebased; intake steps 7-8 (edition-page
+                  adjudication) remain open.
+
+==============================================================================
+THE CORRECTION SET  (verified: 6 records, each a single-token,
+integer-numeral substitution)
+==============================================================================
+
+  record    context word     old -> new     delta   line type
+  HT107     TE                84 -> 86        +2   entry line (TE)
+  HT119     VIR               67 -> 68        +1   entry line (VIR)
+  HT127b    KU-RO            291 -> 292       +1   KU-RO grand-total line
+  HT131b    PO-TO-KU-RO      451 -> 452       +1   PO-TO-KU-RO grand-total line
+  HT67      KU-RO            402 -> 420      +18   KU-RO total line (damaged tablet)
+  TY2       VIR               82 -> 84        +2   entry line (VIR)
+
+  All six corrections are UPWARD; none is downward.  Five sit on
+  Haghia Triada records, one at Tylissos (TY2).
+
+==============================================================================
+P12 -- "KU-RO closure rate stays in [61.5%, 80%]"   [CALIBRATION]
+==============================================================================
+
+Instrument-reproduction gate (baseline, full policy):
+  STRUCTURAL 16/26 = 61.5%  LOCAL 12/24 = 50.0%   -> matches the
+  registered r459 output exactly; the instrument has not drifted.
+
+Closure rates, baseline vs corrected-candidate, all cells:
+
+  policy | read       | baseline           | corrected          
+  full   | STRUCTURAL | 16/26 =  61.5%     | 17/26 =  65.4%
+  full   | LOCAL      | 12/24 =  50.0%     | 13/24 =  54.2%
+  half   | STRUCTURAL | 16/26 =  61.5%     | 17/26 =  65.4%
+  half   | LOCAL      | 12/24 =  50.0%     | 13/24 =  54.2%
+  int    | STRUCTURAL | 15/26 =  57.7%     | 16/26 =  61.5%
+  int    | LOCAL      | 11/24 =  45.8%     | 12/24 =  50.0%
+
+Per-section changes (full policy):
+
+  tablet      read        sum before  KU-RO before  r before -> sum after  KU-RO after  r after   verdict
+  HT67        STRUCTURAL    --        402            n/a     ->   --       420           n/a      NO-ITEMS -> NO-ITEMS
+              LOCAL         --        402            n/a     ->   --       420           n/a      NO-ITEMS -> NO-ITEMS
+  HT119       STRUCTURAL  158         160           -2       -> 159        160          -1        MISMATCH -> NEAR-FRAC
+              LOCAL       158         160           -2       -> 159        160          -1        MISMATCH -> NEAR-FRAC
+  HT127b      STRUCTURAL  292         291           +1       -> 292        292          +0        NEAR-FRAC -> EXACT
+              LOCAL       136         291           -155     -> 136        292          -156      MISMATCH -> MISMATCH
+
+PO-TO-KU-RO nesting (instrument test A, full policy):
+  HT122b   baseline: poto=97       subs=96     verdict=NEAR-FRAC    
+           corrected: poto=97       subs=96     verdict=NEAR-FRAC    
+  HT131b   baseline: poto=451+1/2  subs=  --   verdict=NO-SUBTOTALS 
+           corrected: poto=452+1/2  subs=  --   verdict=NO-SUBTOTALS 
+  HT131b's grand total moves 451 1/2 -> 452 1/2 but the tablet still
+  carries no surviving KU-RO subtotals: the nesting test stays N=1
+  (HT122), unaffected by this event.
+
+P12 VERDICT: SUPPORT
+  Registered band: [61.5%, 80.0%].  Corrected-candidate STRUCTURAL
+  closure (full policy): 17/26 = 65.4% -- inside the band.
+  The event moves the instrument UP within its one-sided bound
+  (61.5% was registered as the damage-deflated floor), and is
+  robust to the fraction policy (all three policies agree).
+
+==============================================================================
+P33 -- "Loss-premise internal checks hold on new joins"  [CALIBRATION]
+==============================================================================
+
+  Registered unit of analysis: NEW JOINS (r552 Section 7.4 named new
+  joins as the source of additional damaged-block sections for the
+  kappa check; r547 supplies the damage map).
+  This delta contains 0 added and 0 removed records -> 0 joins.
+
+P33 VERDICT: UNDERPOWERED (no instances of the registered unit;
+  first-class outcome, counts neither for nor against).
+  Note (not a score): the one correction on a damaged total line,
+  HT67 KU-RO 402 -> 420 (+18), is a direct instance of the loss mode
+  r552 Section 7.2(iv) declared unrestorable -- a partially damaged
+  numeral whose editorial reading undercounted strokes.
+
+==============================================================================
+P34 -- "Corrected economy totals behave as lower bounds; archive
+        order is stable"                              [CALIBRATION]
+==============================================================================
+
+(i) LOWER-BOUND DIRECTION.  The lower-bound premise (r552 Section 7:
+    surviving/edited figures can only undercount what was written)
+    predicts editorial corrections move numerals UP.
+    Observed: 6 up / 0 down out of 6.
+    One-sided sign test vs a direction-symmetric null: p = 0.015625
+    (n=6 editorial acts treated as exchangeable; they are six
+    separate records but one upstream revision batch -- read the
+    p-value as descriptive calibration, not survey sampling.)
+
+(ii) ARCHIVE ORDER.  Raw ink-sum proxy (all numeral tokens on admin
+     records, full policy; includes total lines -- an order statistic
+     only, NOT the r552 imputed economy, which is not re-run here):
+
+     site rank order, baseline : Haghia Triada > Malia > Khania > Tylissos > Phaistos > Knossos > Arkhalkhori > Petras
+     site rank order, corrected: Haghia Triada > Malia > Khania > Tylissos > Phaistos > Knossos > Arkhalkhori > Petras
+     Haghia Triada  23765+61/120 -> 23788+61/120  (+23)
+     Tylissos       1890+3/20 -> 1892+3/20  (+2)
+     Rank order identical: YES
+
+P34 VERDICT: SUPPORT
+  Both registered components hold: every corrected numeral moved up
+  (lower-bound behaviour), and no archive rank flips.
+
+==============================================================================
+POST-HOC OBSERVATIONS  (not scored; motivate the forward registration)
+==============================================================================
+
+1. FLAG-LIST HIT.  r459 (committed long before the upstream revision
+   was observed) published a flag list of undamaged sections that
+   MISMATCH under BOTH reads -- 'candidates for epigraphic
+   re-examination'.  That list comprises 10 tablets:
+     HT102, HT110a, HT118, HT119, HT11a, HT122a, HT122b, HT123+124b, HT27a, HT39
+   Corrected records on that list: 1 (HT119).
+   Under a uniform-draw null (6 draws from 1721 records, 10 flagged),
+   P(>=1 hit) = 0.0344.  Post-hoc; uniform-draw is generous to the
+   claim (corrections are not uniform draws); recorded, not scored.
+
+2. EXACT LANDING.  r459's two-level nest on HT127b computed
+   subtotal 156 + entries 136 = 292 against a stated grand KU-RO of
+   291 ('off by one unit').  The upstream correction changes the
+   stated total to exactly 292: the nest now closes EXACT, at the
+   value the instrument precomputed.  HT119 (on the flag list)
+   moved -2 -> -1, toward closure.  Within the r459-testable set,
+   corrections touched 2 sections and reduced |residual| in 2/2
+   (sign test p = 0.25 -- weak alone; that is why this is registered
+   forward instead of scored).
+
+3. CIRCULARITY CAVEAT.  The upstream commit does not document WHY
+   these numerals changed (photograph re-reading, GORILA checking,
+   or arithmetic-motivated emendation).  If the maintainers corrected
+   291 -> 292 BECAUSE the column sums to 292, the exact landing is
+   agreement about the arithmetic model, not independent epigraphy.
+   Edition-page adjudication (intake step 7) stays mandatory before
+   the baseline is rebased or any tier moves.
+
+==============================================================================
+FORWARD REGISTRATION -- P36 (frozen at r629; new register, r563's 35
+rows are untouched)
+==============================================================================
+
+P36: ARITHMETIC-RESIDUAL FLAGS ANTICIPATE EDITORIAL CORRECTIONS.
+  At the next FC-H event (a new pinned upstream revision or the
+  RILA-S1 crosswalk), among corrections that touch r459-testable
+  KU-RO / PO-TO-KU-RO sections:
+    (a) the majority reduce |residual| (one-sided sign test,
+        alpha = 0.05), and
+    (b) corrected records hit the standing flag list (frozen below)
+        above the uniform-draw null (hypergeometric, alpha = 0.05).
+  Instrument: THIS script re-run on the next delta; unit of analysis:
+  corrected records intersecting r459-testable sections.
+  Falsifier: corrections that systematically INCREASE residuals or
+  avoid flagged sections kill the premise that the closure model's
+  mismatches are partly data error rather than scribal behaviour.
+
+  Standing flag list AFTER this event (corrected-candidate corpus,
+  9 tablets): HT102, HT110a, HT118, HT11a, HT122a, HT122b, HT123+124b, HT27a, HT39
+  (HT119 leaves the list -- its residual is now within one unit.)
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+  P12  SUPPORT       closure 61.5% -> 65.4% on the corrected
+                     candidate; inside the registered [61.5, 80]
+                     band; policy-robust.  First live FC-H trigger
+                     survived.
+  P33  UNDERPOWERED  0 new joins in the event; no test instances.
+  P34  SUPPORT       6/6 corrections upward (sign p = 0.0156);
+                     archive rank order unchanged.
+
+  The corrections consistently move the data TOWARD the frozen
+  arithmetic model (two touched sections both close tighter; one
+  lands exactly on the precomputed sum).  The baseline stays frozen
+  pending edition-page adjudication; P36 turns the residual flags
+  into a standing falsifiable forecast for the next FC-H event.
+
+  FIREWALL: this round is arithmetic calibration only.  No phonetic
+  value, no lexical gloss, and no language-affiliation update is
+  licensed by any of it.
+
+==============================================================================
+END OF R629 RESULTS
+==============================================================================

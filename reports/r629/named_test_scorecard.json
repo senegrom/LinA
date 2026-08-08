@@ -1,0 +1,168 @@
+{
+ "round": "r629",
+ "event": "FC-H (r617 pinned upstream corrections)",
+ "upstream_commit": "43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a",
+ "baseline_frozen": true,
+ "corrections": [
+  {
+   "record": "HT107",
+   "prev_context": "TE",
+   "old": "84",
+   "new": "86",
+   "delta": 2
+  },
+  {
+   "record": "HT119",
+   "prev_context": "VIR",
+   "old": "67",
+   "new": "68",
+   "delta": 1
+  },
+  {
+   "record": "HT127b",
+   "prev_context": "KU-RO",
+   "old": "291",
+   "new": "292",
+   "delta": 1
+  },
+  {
+   "record": "HT131b",
+   "prev_context": "PO-TO-KU-RO",
+   "old": "451",
+   "new": "452",
+   "delta": 1
+  },
+  {
+   "record": "HT67",
+   "prev_context": "KU-RO",
+   "old": "402",
+   "new": "420",
+   "delta": 18
+  },
+  {
+   "record": "TY2",
+   "prev_context": "VIR",
+   "old": "82",
+   "new": "84",
+   "delta": 2
+  }
+ ],
+ "p12": {
+  "title": "KU-RO closure rate stays in [61.5%, 80%]",
+  "instrument": "analysis/r459_total_hierarchy_arithmetic.py",
+  "band_pct": [
+   61.5,
+   80.0
+  ],
+  "cells": {
+   "full/struct": {
+    "baseline": {
+     "n_closed": 16,
+     "n_testable": 26,
+     "closure_rate_pct": 61.5385
+    },
+    "corrected": {
+     "n_closed": 17,
+     "n_testable": 26,
+     "closure_rate_pct": 65.3846
+    }
+   },
+   "full/local": {
+    "baseline": {
+     "n_closed": 12,
+     "n_testable": 24,
+     "closure_rate_pct": 50.0
+    },
+    "corrected": {
+     "n_closed": 13,
+     "n_testable": 24,
+     "closure_rate_pct": 54.1667
+    }
+   },
+   "half/struct": {
+    "baseline": {
+     "n_closed": 16,
+     "n_testable": 26,
+     "closure_rate_pct": 61.5385
+    },
+    "corrected": {
+     "n_closed": 17,
+     "n_testable": 26,
+     "closure_rate_pct": 65.3846
+    }
+   },
+   "half/local": {
+    "baseline": {
+     "n_closed": 12,
+     "n_testable": 24,
+     "closure_rate_pct": 50.0
+    },
+    "corrected": {
+     "n_closed": 13,
+     "n_testable": 24,
+     "closure_rate_pct": 54.1667
+    }
+   },
+   "int/struct": {
+    "baseline": {
+     "n_closed": 15,
+     "n_testable": 26,
+     "closure_rate_pct": 57.6923
+    },
+    "corrected": {
+     "n_closed": 16,
+     "n_testable": 26,
+     "closure_rate_pct": 61.5385
+    }
+   },
+   "int/local": {
+    "baseline": {
+     "n_closed": 11,
+     "n_testable": 24,
+     "closure_rate_pct": 45.8333
+    },
+    "corrected": {
+     "n_closed": 12,
+     "n_testable": 24,
+     "closure_rate_pct": 50.0
+    }
+   }
+  },
+  "verdict": "SUPPORT"
+ },
+ "p33": {
+  "title": "Loss-premise internal checks hold on new joins",
+  "n_joins": 0,
+  "verdict": "UNDERPOWERED"
+ },
+ "p34": {
+  "title": "Corrected economy totals behave as lower bounds; archive order is stable",
+  "n_up": 6,
+  "n_down": 0,
+  "sign_test_one_sided_p": 0.015625,
+  "rank_order_stable": true,
+  "verdict": "SUPPORT"
+ },
+ "posthoc": {
+  "flag_list_baseline": [
+   "HT102",
+   "HT110a",
+   "HT118",
+   "HT119",
+   "HT11a",
+   "HT122a",
+   "HT122b",
+   "HT123+124b",
+   "HT27a",
+   "HT39"
+  ],
+  "flag_hits": [
+   "HT119"
+  ],
+  "hypergeom_p_at_least_one": 0.03441021019422508,
+  "testable_sections_touched": 2,
+  "residual_reduced": 2,
+  "exact_landing": "HT127b grand KU-RO corrected to precomputed 292",
+  "scored": false
+ }
+}

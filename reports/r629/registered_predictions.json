@@ -1,0 +1,30 @@
+[
+ {
+  "prediction_id": "P36",
+  "frozen_at": "r629",
+  "title": "Arithmetic-residual flags anticipate editorial corrections",
+  "severity": "CALIBRATION",
+  "registered_find_classes": [
+   "FC-H"
+  ],
+  "statement": "At the next FC-H event, corrections touching r459-testable KU-RO/PO-TO-KU-RO sections (a) reduce |residual| in the majority (one-sided sign test, alpha=0.05) and (b) hit the standing flag list above the uniform-draw null (hypergeometric, alpha=0.05).",
+  "instrument": "analysis/r629_fch_correction_named_tests.py",
+  "unit_of_analysis": "corrected records intersecting r459-testable sections",
+  "standing_flag_list": [
+   "HT102",
+   "HT110a",
+   "HT118",
+   "HT11a",
+   "HT122a",
+   "HT122b",
+   "HT123+124b",
+   "HT27a",
+   "HT39"
+  ],
+  "sources": [
+   "r459",
+   "r617",
+   "r629"
+  ]
+ }
+]

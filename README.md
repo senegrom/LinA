@@ -1,9 +1,9 @@
 # Linear A — A Computational Decipherment Project
 
-> **The Bronze-Age script of Minoan Crete: a frozen r573 whole-corpus model followed by controlled r617–r621 external-evidence tests.**
+> **The Bronze-Age script of Minoan Crete: a frozen r573 whole-corpus model followed by controlled r617–r629 external-evidence tests.**
 
 ![status](https://img.shields.io/badge/status-function%20recovered%2C%20language%20mostly%20not-brightgreen)
-![rounds](https://img.shields.io/badge/programme-r621-blue)
+![rounds](https://img.shields.io/badge/programme-r629-blue)
 ![analyses](https://img.shields.io/badge/scientific%20scripts-575%2B-blue)
 ![dashboard](https://img.shields.io/badge/dashboard-v3%20available-success)
 ![paper](https://img.shields.io/badge/paper-PAPER__admin__system-informational)
@@ -16,7 +16,7 @@
 
 ## TL;DR
 
-Linear A is the writing system of Minoan Crete (c. 1800–1450 BCE). It has been undeciphered for over a century. This project is a long-running, **numbered programme through r621**: a whole-corpus descriptive investigation through r573 followed by controlled external-evidence rounds r617–r621 over the committed 1,721-record snapshot. The converged headline is **"function recovered, language mostly not."** It does not claim to "solve" Linear A in the sense of word-for-word translation — that requires a bilingual inscription, which does not exist. What it does claim, after the **R410–R417 critical self-audit** corrected several earlier overstatements:
+Linear A is the writing system of Minoan Crete (c. 1800–1450 BCE). It has been undeciphered for over a century. This project is a long-running, **numbered programme through r629**: a whole-corpus descriptive investigation through r573 followed by controlled external-evidence rounds r617–r629 over the committed 1,721-record snapshot. The converged headline is **"function recovered, language mostly not."** It does not claim to "solve" Linear A in the sense of word-for-word translation — that requires a bilingual inscription, which does not exist. What it does claim, after the **R410–R417 critical self-audit** corrected several earlier overstatements:
 
 1. **The administrative *function* is substantially recovered.** KU-RO = "total" verifies arithmetically across the corpus (p ≈ 0.001). Commodity logograms, the `PN < CLASSIFIER < COMMODITY < NUMERAL` entry template (held-out accuracy 99.3%, R485), decimal+fractional metrology, the rigid libation-formula slot order, place names, and personnel records are all parseable. About **74.8% of word-types can be assigned a function or class**, 6.5% are securely *read*, and 18.7% remain opaque (coverage v3, r572; **token-level opacity 16.0%** after the final-target assault validated the sealing category-tags KU/KA/RO/ZE/SI and classed the *309/*815 families; no method can exceed 84.5% of types / 94.0% of tokens on this corpus). A full function-level rendering of every inscription is in **`CORPUS_TRANSLATION.md`**. At the *sign* level the script is overwhelmingly pronounceable — READ signs carry **85.8% of sign occurrences**. The deeper geography is a **partition** (r526–r553): the script, entry template, orthographic convention, and metrology are **pan-Cretan** — and, conditional on Phaistos's MM II dating, that shared platform is *centuries older* than the LM IB archives (r548) — while the accounting regimes are **site-local**: the operator chancery is a late Hagia Triada house practice (damage-robust, r547), Khania runs a roundel-receipt regime with no confirmed satellite, and Zakros — with Arkhanes — represents the island-default configuration (shared format, no chancery). KU-RO closure is bounded **[61.5%, 80%]** with one-sided damage bias. The capstone bound (r559/r572): **95.5% of everything written is formula + names + numbers** — the open-and-opaque residue where new linguistic content could hide is **3.99%** (210 tokens).
 
@@ -24,7 +24,7 @@ Linear A is the writing system of Minoan Crete (c. 1800–1450 BCE). It has been
 
 3. **The propose-and-test program found a sharp dichotomy.** *Class-level* function / metrology / sub-typing hypotheses can pass within-corpus null tests; **every specific phonetic/lexical reading of an opaque item fails its null** (tested against Linear B, Anatolian, Semitic, Hurrian, theonyms, and operator etymologies — R508/R517/R518/R519). The retired headline statistics (`Fisher p = 1.36e-42`, `ROC AUC = 1.0`, `P(H_NEO) ≈ 98.6%`) are documented as corrected, not quietly dropped.
 
-**2026 external-evidence update (R617–R621).** The pinned public source adds no records but supplies six transcription and 53 metadata corrections; KN Zg 58 remains non-identifiable at the published resolution; KN Zg 57 yields a single-base RU–vessel lead rather than a reading; the allograph/codepoint layer is now explicit; and no recurrence threshold or lexical promotion fires. None of the r573 headline percentages or affiliation bounds changes. See [`START_HERE.md`](START_HERE.md) and [`STATE.md`](STATE.md).
+**2026 external-evidence update (R617–R629).** The pinned public source adds no records but supplies six transcription and 53 metadata corrections; KN Zg 58 remains non-identifiable at the published resolution; KN Zg 57 yields a single-base RU–vessel lead rather than a reading; the allograph/codepoint layer is now explicit; and no recurrence threshold or lexical promotion fires. A literature audit (Davis 2026) replicates the formula-architecture claims at class level while every specific lexical reading fails its null; terminal **-JE** survives as a robust unnamed relational-ending *candidate* bounded by negative paradigm gates. The six numeral corrections were then scored against the frozen r563 predictions (r629): closure stays inside its registered band (61.5% → 65.4%, **P12 SUPPORT**), all corrections are upward (**P34 SUPPORT**), and the two touching testable arithmetic both move *toward* the model — HT127b's grand total corrected to exactly the precomputed 292. None of the r573 headline percentages or affiliation bounds changes. See [`START_HERE.md`](START_HERE.md) and [`STATE.md`](STATE.md).
 
 This was framed as an **extraordinary claim** in earlier drafts — and the project's own red-team subsequently retired the extraordinary part. What survives is an ordinary but solid result: the recovered administrative machinery of a Bronze-Age chancery, with the language itself still mostly locked. For the current state see **`PAPER_admin_system.md`**, **`STATE.md`**, and **`FINDINGS.md`**.
 
@@ -42,7 +42,7 @@ This README leads with the current converged state. The round-by-round history i
 
 | Read | For |
 |---|---|
-| [`START_HERE.md`](START_HERE.md) | Operational repository map, maintained commands, and r617–r621 outputs |
+| [`START_HERE.md`](START_HERE.md) | Operational repository map, maintained commands, and r617–r629 outputs |
 | [`STATE.md`](STATE.md) | **Definitive current-state doc**, the canonical scientific entry point |
 | [`PAPER_admin_system.md`](PAPER_admin_system.md) | The standalone publishable paper on the recovered administrative system |
 | [`FINDINGS.md`](FINDINGS.md) | Current findings ledger |
@@ -87,7 +87,7 @@ This README leads with the current converged state. The round-by-round history i
 | **Corpus** | 1,721 inscriptions (GORILA via lineara.xyz); ~1,237 word-types, ~3,591 lexical tokens, hapax-dominated |
 | **Sites** | 53 findspots — Hagia Triada (~64% of tokens), Khania, Zakros, Phaistos, and ~40 further Cretan sites, plus a small off-island tail |
 | **Scribes** | 102 hands identified (51 with 5+ tablets) |
-| **Rounds** | Numbered programme through r621: scientific scripts r1–r573 and r617–r621; r574–r616 were maintenance-only |
+| **Rounds** | Numbered programme through r629: scientific scripts r1–r573 and r617–r629; r574–r616 were maintenance-only |
 | **Analysis code** | standard-library Python 3 only; numbered self-contained scripts and sibling results in [`analysis/`](analysis/), with historical paths frozen |
 | **Method** | mandatory within-corpus null tests + held-out validation; no third-party numerics; no phonetic decipherment beyond standard readings |
 | **Coverage grading** | every word-type graded READ / FUNCTION-ASSIGNED / OPAQUE (coverage v3) |
@@ -172,7 +172,7 @@ LinA/
 ├── analysis/                          ← ~575 numbered scientific scripts + sibling results
 │   ├── rNNN_*.py                      ← one self-contained script per round, each with a sibling *_results.txt
 │   ├── r563_predictions_ledger_results.txt  ← 35 pre-registered predictions for future finds
-│   ├── r617_* … r621_*                ← external-evidence programme and saved outputs
+│   ├── r617_* … r629_*                ← external-evidence programme and saved outputs
 │   ├── viz/                           ← 11 interactive HTML visualisations
 │   │   ├── interactive_map.html       ← geographic map (53 sites)
 │   │   ├── inscription_browser.html   ← 1,721-inscription browser

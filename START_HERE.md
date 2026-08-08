@@ -8,13 +8,13 @@ entry point for maintained code and new analysis rounds.
 ## Current numbering
 
 - **Scientific analysis ledger:** historical scripts through `r573`, followed by
-  the external-evidence programme `r617`–`r621`.
+  the external-evidence programme `r617`–`r629`.
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
   generated surfaces, and audits without adding scientific scripts.
 - The numbering gap is intentional; old scientific filenames remain stable
   citation addresses.
 
-## Current r617–r621 outcome
+## Current r617–r629 outcome
 
 - `r617`: the pinned public source contains no new records relative to the
   committed 1,721-record snapshot; it supplies six transcription corrections,
@@ -26,9 +26,23 @@ entry point for maintained code and new analysis rounds.
 - `r620`: an exact sign/codepoint/allograph crosswalk is now maintained, with
   target-excluded provisional suggestions for KN Zg 57b.
 - `r621`: no recurrence threshold crossing and no lexical promotion.
+- `r623`/`r624`: literature audit (Davis 2026) — formula architecture replicates
+  at class level; every specific lexical/syntactic reading fails its null;
+  terminal `-JE` emerges as a positional candidate (results committed; the
+  original scripts were not recovered from the stalled CI batch).
+- `r625`–`r628`: `-JE` survives source/site/genre robustness screens as a
+  robust unnamed relational-ending *candidate*; paradigm-network, uncertainty,
+  held-out-productivity, and formula-gap gates are all negative — no promotion.
+- `r629`: the three r563 predictions triggered by the r617 corrections are
+  scored with their registered instruments — P12 SUPPORT (closure 61.5% →
+  65.4% on the corrected candidate, inside the registered band), P34 SUPPORT
+  (all six corrections upward; archive order stable), P33 UNDERPOWERED (no
+  joins); forward prediction P36 registered in
+  `reports/r629/registered_predictions.json`. The committed baseline stays
+  frozen pending edition-page adjudication.
 
 The core r573 coverage and affiliation statements are unchanged. Full outputs
-are `analysis/r617_*_results.txt` through `analysis/r621_*_results.txt`, with
+are `analysis/r617_*_results.txt` through `analysis/r629_*_results.txt`, with
 machine-readable companion files under `reports/` and `data/allographs/`.
 
 ## Operational reading order
@@ -40,7 +54,7 @@ machine-readable companion files under `reports/` and `data/allographs/`.
 3. [`docs/CORPUS_PROVENANCE.md`](docs/CORPUS_PROVENANCE.md) — source granularity,
    RILA-S1 status, and identifier policy.
 4. [`docs/DECIPHERMENT_ROADMAP.md`](docs/DECIPHERMENT_ROADMAP.md) — what
-   `r617`–`r621` implement and which evidence remains blocked.
+   `r617`–`r629` implement and which evidence remains blocked.
 5. [`CONTRIBUTING.md`](CONTRIBUTING.md) — evidence and reproducibility gates.
 
 ## Maintained commands
@@ -69,7 +83,11 @@ python analysis/r618_knzg58_fraction_constraints.py
 python analysis/r619_knzg57_iconographic_transfer.py
 python analysis/r620_allograph_layer.py
 python analysis/r621_recurrence_unlock.py
+python analysis/r629_fch_correction_named_tests.py
 ```
+
+`r629` needs only committed inputs (the frozen baseline plus
+`reports/r617_corpus_delta.json`), so it runs without the upstream download.
 
 The explicit duplicate policy is intentional: the upstream JavaScript contains
 two conflicting `KH101` entries. The parser's default remains fail-closed; the

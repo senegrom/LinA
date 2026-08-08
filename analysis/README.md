@@ -8,7 +8,9 @@ visualisations, and git history. Do not mass-renumber or move them.
 
 - Historical scientific analysis: `r001`–`r573`.
 - Maintenance-only git-log interval: project rounds 574–616.
-- New-evidence programme: `r617`–`r621`.
+- New-evidence programme: `r617`–`r629` (`r622` unused; `r623`/`r624` have
+  committed results whose original scripts were not recovered from the stalled
+  CI batch).
 
 The filename gap is intentional. A substantive correction belongs in a new
 round that cites the old one; cosmetic rewrites of historical scripts destroy
@@ -41,6 +43,9 @@ standard library.
 | `r619` | KN Zg 57 iconographic broad-class transfer |
 | `r620` | Sign/allograph/codepoint layer |
 | `r621` | Recurrence-gated lexical/function follow-up queue |
+| `r623`/`r624` | Literature audit (Davis 2026): class-level replication, lexical failure, terminal `-JE` screen |
+| `r625`–`r628` | `-JE` robustness + negative paradigm/productivity/formula-gap gates |
+| `r629` | FC-H named tests: P12/P34 SUPPORT, P33 UNDERPOWERED, P36 forward-registered |
 
 The canonical synthesis remains [`../STATE.md`](../STATE.md). The new rounds do
 not replace it unless they produce a fully adjudicated scientific change.
