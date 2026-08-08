@@ -1,0 +1,92 @@
+{
+  "batch": "r631_r634_source_reconciliation_and_2026_hypothesis_audit",
+  "rounds": [
+    "r631_sigla_thera_reconciliation",
+    "r632_downstream_prediction_adjudication",
+    "r633_wola_named_hypotheses",
+    "r634_epigraphic_3d_audit"
+  ],
+  "r631": {
+    "face_records": 7,
+    "physical_objects": 6,
+    "exact_objects": 1,
+    "conflicting_objects": 5,
+    "split_objects": 1,
+    "baseline_overwritten": false,
+    "promotion": false
+  },
+  "r632": {
+    "prior_r629_reconciliation": {
+      "p12_text_only_measurement": "17/26",
+      "p12_prior_verdict": "SUPPORT",
+      "p34_prior_verdict": "SUPPORT",
+      "resolution": "measurements retained; SUPPORT labels reclassified as sensitivities because exact r563 triggers were not met"
+    },
+    "P12": {
+      "baseline": "16/26",
+      "candidate": "17/27",
+      "new_registered_units": 1,
+      "registered_units_required": 10,
+      "trigger_met": false,
+      "within_registered_bound": true
+    },
+    "P33": {
+      "baseline": "4/4 positive residuals",
+      "candidate": "4/4 positive residuals",
+      "trigger_met": false
+    },
+    "P34": {
+      "trigger_met": false,
+      "archive_order_unchanged": true,
+      "ht_fixed_correction_candidate": 23756.9,
+      "ht_fixed_correction_stress_upper": 38730.6
+    },
+    "terminal_je": {
+      "types": 7,
+      "occurrences": 8,
+      "changed_by_thera_overlay": false
+    },
+    "formula": {
+      "documents": 16,
+      "comparisons": 50,
+      "inversions": 0,
+      "changed_by_thera_overlay": false
+    }
+  },
+  "r633": {
+    "registered_claims": 31,
+    "registered_forms": 70,
+    "exact_forms_found": 60,
+    "incomplete_claim_sets": 9,
+    "i_301_source_forms": 7,
+    "i_301_literal_forms": 6,
+    "vso_identified": false,
+    "roundel_records": 151,
+    "roundel_parsable_first_multisign_records": 61,
+    "roundel_a_targets": 4,
+    "roundel_independent_sites": 4,
+    "roundel_raw_post_selection_probability": 1.916241101455385e-06,
+    "heldout_affix_gates": "0/100",
+    "promotion": false
+  },
+  "r634": {
+    "manifest_targets": 11,
+    "artifact_targets": 9,
+    "project_or_collection_targets": 2,
+    "direct_published_drawing_checks": 7,
+    "static_photo_facsimile_checks": 2,
+    "published_3d_metadata_checks": 2,
+    "direct_3d_model_visual_checks": 0,
+    "direct_artifact_autopsies": 0,
+    "sigla_overlay_matches": "7/7",
+    "rights_firewalls": "11/11",
+    "promotion": false
+  },
+  "overall": {
+    "prediction_triggers_met": [],
+    "strongest_exploratory_lead": "four-site roundel A- pattern",
+    "new_lexical_phonetic_named_grammatical_or_affiliation_promotions": [],
+    "coverage_headline_changed": false,
+    "affiliation_headline_changed": false
+  }
+}

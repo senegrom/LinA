@@ -45,7 +45,10 @@ A commit message or presentation page cannot promote a claim.
 ## Numbering and commits
 
 Historical science runs through `r573`; the maintenance-only project interval
-574–616 is followed by the new evidence-intake science `r617`–`r621`.
+574–616 is followed by evidence-intake and controlled follow-up science
+`r617`–`r634`. The missing `r622` address is intentional, and `r625`–`r628`
+contain parallel registered scripts rather than a forced renumbering of work
+that was independently queued.
 
 Use:
 
@@ -79,12 +82,20 @@ not add them.
 
 Generated files should identify their generator, input snapshot, and whether
 manual edits will be overwritten. The `r617`–`r621` Actions workflow downloads
-the pinned public candidate snapshot, runs the sequence, uploads an artifact,
+the pinned public candidate snapshot, runs that sequence, uploads an artifact,
 and commits changed deterministic outputs directly to `master` using a
-`[skip research]` loop guard.
+`[skip research]` loop guard. R623–R634 consume committed derived manifests and
+rights-aware source metadata; protected PDFs, photographs, drawings, RTI files,
+and 3D datasets never become generated repository outputs.
 
 ## Corrections
 
 A correction must state the superseded claim, failure mode, corrected method,
 affected downstream surfaces, and dependency impact. Old evidence remains in
 the historical ledger but must be marked retired on current-state surfaces.
+
+R632 is such a correction layer for r629's provisional P12/P34 `SUPPORT`
+labels. It preserves r629's text-only measurements, identifies the omitted
+metadata scope and exact-trigger failure, and reclassifies the scores as
+sensitivities. The original r629 result and r630 source adjudication remain in
+place as cited evidence rather than being rewritten.

@@ -1,0 +1,531 @@
+{
+  "round": "r631",
+  "generator": "analysis/r631_sigla_thera_reconciliation.py",
+  "baseline": "data/lineara.xyz/inscriptions.json",
+  "source_overlay": "data/provenance/r631_sigla_thera_overlay.tsv",
+  "source_release": "2026-06-26",
+  "source_license": "CC BY-NC-SA 4.0",
+  "unit_of_independence": "physical_inscribed_object",
+  "summary": {
+    "face_records": 7,
+    "physical_objects": 6,
+    "exact_objects": 1,
+    "conflicting_objects": 5,
+    "split_objects": 1
+  },
+  "validation": {
+    "face_records": 7,
+    "physical_objects": 6,
+    "legacy_records": 6,
+    "sigla_document_index_matches": 7
+  },
+  "face_rows": [
+    {
+      "sigla_id": "THE 7a",
+      "sigla_id_norm": "THE7A",
+      "legacy_id": "THEtab.4",
+      "physical_object_id": "THE7",
+      "source_release": "2026-06-26",
+      "period": "LM IA",
+      "candidate_tokens": "UNKNOWN;AB21f",
+      "sign_codes": "UNKNOWN;AB21f",
+      "sign_roles": "LOGOGRAM;LOGOGRAM",
+      "legacy_tokens": "CAP;7;NEWLINE;CAP;46",
+      "reconciliation": "CONFLICT_AND_ONE_TO_MANY_SPLIT",
+      "source_url": "https://sigla.phis.me/document/THE%207a/",
+      "drawing_url": "https://sigla.phis.me/document/THE%207a/THE%207a.png",
+      "license": "CC BY-NC-SA 4.0",
+      "notes": "SigLA treats THE 7a and THE 7b as separate face records; the legacy alias THE7 does not preserve that split.",
+      "candidate_tokens_list": [
+        "UNKNOWN",
+        "AB21f"
+      ],
+      "sign_codes_list": [
+        "UNKNOWN",
+        "AB21f"
+      ],
+      "sign_roles_list": [
+        "LOGOGRAM",
+        "LOGOGRAM"
+      ],
+      "legacy_tokens_list": [
+        "CAP",
+        "7",
+        "NEWLINE",
+        "CAP",
+        "46"
+      ],
+      "baseline_aliases": [
+        "THE7",
+        "THETAB4"
+      ],
+      "alias_valid": true,
+      "zolden_indexed_sign_codes": [],
+      "zolden_is_documented_subset": true
+    },
+    {
+      "sigla_id": "THE 7b",
+      "sigla_id_norm": "THE7B",
+      "legacy_id": "THEtab.4",
+      "physical_object_id": "THE7",
+      "source_release": "2026-06-26",
+      "period": "LM IA",
+      "candidate_tokens": "UNKNOWN",
+      "sign_codes": "UNKNOWN",
+      "sign_roles": "LOGOGRAM",
+      "legacy_tokens": "CAP;7;NEWLINE;CAP;46",
+      "reconciliation": "CONFLICT_AND_ONE_TO_MANY_SPLIT",
+      "source_url": "https://sigla.phis.me/document/THE%207b/",
+      "drawing_url": "https://sigla.phis.me/document/THE%207b/THE%207b.png",
+      "license": "CC BY-NC-SA 4.0",
+      "notes": "Unknown sign; no lexical or phonetic value is imputed.",
+      "candidate_tokens_list": [
+        "UNKNOWN"
+      ],
+      "sign_codes_list": [
+        "UNKNOWN"
+      ],
+      "sign_roles_list": [
+        "LOGOGRAM"
+      ],
+      "legacy_tokens_list": [
+        "CAP",
+        "7",
+        "NEWLINE",
+        "CAP",
+        "46"
+      ],
+      "baseline_aliases": [
+        "THE7",
+        "THETAB4"
+      ],
+      "alias_valid": true,
+      "zolden_indexed_sign_codes": [],
+      "zolden_is_documented_subset": true
+    },
+    {
+      "sigla_id": "THE 8",
+      "sigla_id_norm": "THE8",
+      "legacy_id": "THEtab.6",
+      "physical_object_id": "THE8",
+      "source_release": "2026-06-26",
+      "period": "LM IA",
+      "candidate_tokens": "RO;A559;A534c",
+      "sign_codes": "AB02;A559;A534c",
+      "sign_roles": "SYLLABOGRAM;LOGOGRAM;LOGOGRAM",
+      "legacy_tokens": "10;NEWLINE;*801;200",
+      "reconciliation": "SUBSTANTIVE_TRANSCRIPTION_CONFLICT",
+      "source_url": "https://sigla.phis.me/document/THE%208/",
+      "drawing_url": "https://sigla.phis.me/document/THE%208/THE%208.png",
+      "license": "CC BY-NC-SA 4.0",
+      "notes": "RO is a conventional syllabogram label; A559 and A534c are conventional logogram identifiers.",
+      "candidate_tokens_list": [
+        "RO",
+        "A559",
+        "A534c"
+      ],
+      "sign_codes_list": [
+        "AB02",
+        "A559",
+        "A534c"
+      ],
+      "sign_roles_list": [
+        "SYLLABOGRAM",
+        "LOGOGRAM",
+        "LOGOGRAM"
+      ],
+      "legacy_tokens_list": [
+        "10",
+        "NEWLINE",
+        "*801",
+        "200"
+      ],
+      "baseline_aliases": [
+        "THE8",
+        "THETAB6"
+      ],
+      "alias_valid": true,
+      "zolden_indexed_sign_codes": [
+        "AB02"
+      ],
+      "zolden_is_documented_subset": true
+    },
+    {
+      "sigla_id": "THE 9",
+      "sigla_id_norm": "THE9",
+      "legacy_id": "THEtab.5",
+      "physical_object_id": "THE9",
+      "source_release": "2026-06-26",
+      "period": "LM IA",
+      "candidate_tokens": "TE-MU-SA-SE",
+      "sign_codes": "AB04;AB23;AB31;AB09",
+      "sign_roles": "SYLLABOGRAM;SYLLABOGRAM;SYLLABOGRAM;SYLLABOGRAM",
+      "legacy_tokens": "WORD_DIVIDER;TE-ME-DA-I",
+      "reconciliation": "SUBSTANTIVE_TRANSCRIPTION_CONFLICT",
+      "source_url": "https://sigla.phis.me/document/THE%209/",
+      "drawing_url": "https://sigla.phis.me/document/THE%209/THE%209.png",
+      "license": "CC BY-NC-SA 4.0",
+      "notes": "One source word; all values remain conventional sign labels.",
+      "candidate_tokens_list": [
+        "TE-MU-SA-SE"
+      ],
+      "sign_codes_list": [
+        "AB04",
+        "AB23",
+        "AB31",
+        "AB09"
+      ],
+      "sign_roles_list": [
+        "SYLLABOGRAM",
+        "SYLLABOGRAM",
+        "SYLLABOGRAM",
+        "SYLLABOGRAM"
+      ],
+      "legacy_tokens_list": [
+        "WORD_DIVIDER",
+        "TE-ME-DA-I"
+      ],
+      "baseline_aliases": [
+        "THE9",
+        "THETAB5"
+      ],
+      "alias_valid": true,
+      "zolden_indexed_sign_codes": [
+        "AB04",
+        "AB23",
+        "AB31",
+        "AB09"
+      ],
+      "zolden_is_documented_subset": true
+    },
+    {
+      "sigla_id": "THE 10",
+      "sigla_id_norm": "THE10",
+      "legacy_id": "THEfr.1",
+      "physical_object_id": "THE10",
+      "source_release": "2026-06-26",
+      "period": "LM IA",
+      "candidate_tokens": "KI",
+      "sign_codes": "AB67",
+      "sign_roles": "SYLLABOGRAM",
+      "legacy_tokens": "KI",
+      "reconciliation": "EXACT_TRANSCRIPTION_AGREEMENT",
+      "source_url": "https://sigla.phis.me/document/THE%2010/",
+      "drawing_url": "https://sigla.phis.me/document/THE%2010/THE%2010.png",
+      "license": "CC BY-NC-SA 4.0",
+      "notes": "The only exact transcription agreement in the six-object reconciliation.",
+      "candidate_tokens_list": [
+        "KI"
+      ],
+      "sign_codes_list": [
+        "AB67"
+      ],
+      "sign_roles_list": [
+        "SYLLABOGRAM"
+      ],
+      "legacy_tokens_list": [
+        "KI"
+      ],
+      "baseline_aliases": [
+        "THE10",
+        "THEFR1"
+      ],
+      "alias_valid": true,
+      "zolden_indexed_sign_codes": [
+        "AB67"
+      ],
+      "zolden_is_documented_subset": true
+    },
+    {
+      "sigla_id": "THE 11",
+      "sigla_id_norm": "THE11",
+      "legacy_id": "THEfr.2",
+      "physical_object_id": "THE11",
+      "source_release": "2026-06-26",
+      "period": "LM IA",
+      "candidate_tokens": "A614;ERASURE_UNKNOWN",
+      "sign_codes": "A614;UNKNOWN",
+      "sign_roles": "LOGOGRAM;ERASURE",
+      "legacy_tokens": "OLE",
+      "reconciliation": "SUBSTANTIVE_TRANSCRIPTION_CONFLICT",
+      "source_url": "https://sigla.phis.me/document/THE%2011/",
+      "drawing_url": "https://sigla.phis.me/document/THE%2011/THE%2011.png",
+      "license": "CC BY-NC-SA 4.0",
+      "notes": "The second trace is classified as an erasure with unknown reading, not a word.",
+      "candidate_tokens_list": [
+        "A614",
+        "ERASURE_UNKNOWN"
+      ],
+      "sign_codes_list": [
+        "A614",
+        "UNKNOWN"
+      ],
+      "sign_roles_list": [
+        "LOGOGRAM",
+        "ERASURE"
+      ],
+      "legacy_tokens_list": [
+        "OLE"
+      ],
+      "baseline_aliases": [
+        "THE11",
+        "THEFR2"
+      ],
+      "alias_valid": true,
+      "zolden_indexed_sign_codes": [],
+      "zolden_is_documented_subset": true
+    },
+    {
+      "sigla_id": "THE 12",
+      "sigla_id_norm": "THE12",
+      "legacy_id": "THEfr.3",
+      "physical_object_id": "THE12",
+      "source_release": "2026-06-26",
+      "period": "LM IA",
+      "candidate_tokens": "AB22f",
+      "sign_codes": "AB22f",
+      "sign_roles": "LOGOGRAM",
+      "legacy_tokens": "OLE",
+      "reconciliation": "SUBSTANTIVE_TRANSCRIPTION_CONFLICT",
+      "source_url": "https://sigla.phis.me/document/THE%2012/",
+      "drawing_url": "https://sigla.phis.me/document/THE%2012/THE%2012.png",
+      "license": "CC BY-NC-SA 4.0",
+      "notes": "AB22/CAPf is a conventional logogram identification, not a proved spoken form.",
+      "candidate_tokens_list": [
+        "AB22f"
+      ],
+      "sign_codes_list": [
+        "AB22f"
+      ],
+      "sign_roles_list": [
+        "LOGOGRAM"
+      ],
+      "legacy_tokens_list": [
+        "OLE"
+      ],
+      "baseline_aliases": [
+        "THE12",
+        "THEFR3"
+      ],
+      "alias_valid": true,
+      "zolden_indexed_sign_codes": [],
+      "zolden_is_documented_subset": true
+    }
+  ],
+  "physical_overlay": {
+    "THE10": {
+      "canonical_artifact_id": "THE10",
+      "legacy_id": "THEfr.1",
+      "source_face_records": 1,
+      "candidate_tokens": [
+        "KI"
+      ],
+      "faces": [
+        {
+          "sigla_id": "THE 10",
+          "sigla_id_norm": "THE10",
+          "candidate_tokens": [
+            "KI"
+          ],
+          "sign_codes": [
+            "AB67"
+          ],
+          "sign_roles": [
+            "SYLLABOGRAM"
+          ],
+          "source_url": "https://sigla.phis.me/document/THE%2010/",
+          "drawing_url": "https://sigla.phis.me/document/THE%2010/THE%2010.png"
+        }
+      ],
+      "reconciliation": "EXACT_TRANSCRIPTION_AGREEMENT",
+      "source_release": "2026-06-26",
+      "license": "CC BY-NC-SA 4.0",
+      "promotion_firewall": "SOURCE_OVERLAY_ONLY_NO_LEXICAL_OR_PHONETIC_PROMOTION"
+    },
+    "THE11": {
+      "canonical_artifact_id": "THE11",
+      "legacy_id": "THEfr.2",
+      "source_face_records": 1,
+      "candidate_tokens": [
+        "A614",
+        "ERASURE_UNKNOWN"
+      ],
+      "faces": [
+        {
+          "sigla_id": "THE 11",
+          "sigla_id_norm": "THE11",
+          "candidate_tokens": [
+            "A614",
+            "ERASURE_UNKNOWN"
+          ],
+          "sign_codes": [
+            "A614",
+            "UNKNOWN"
+          ],
+          "sign_roles": [
+            "LOGOGRAM",
+            "ERASURE"
+          ],
+          "source_url": "https://sigla.phis.me/document/THE%2011/",
+          "drawing_url": "https://sigla.phis.me/document/THE%2011/THE%2011.png"
+        }
+      ],
+      "reconciliation": "SUBSTANTIVE_TRANSCRIPTION_CONFLICT",
+      "source_release": "2026-06-26",
+      "license": "CC BY-NC-SA 4.0",
+      "promotion_firewall": "SOURCE_OVERLAY_ONLY_NO_LEXICAL_OR_PHONETIC_PROMOTION"
+    },
+    "THE12": {
+      "canonical_artifact_id": "THE12",
+      "legacy_id": "THEfr.3",
+      "source_face_records": 1,
+      "candidate_tokens": [
+        "AB22f"
+      ],
+      "faces": [
+        {
+          "sigla_id": "THE 12",
+          "sigla_id_norm": "THE12",
+          "candidate_tokens": [
+            "AB22f"
+          ],
+          "sign_codes": [
+            "AB22f"
+          ],
+          "sign_roles": [
+            "LOGOGRAM"
+          ],
+          "source_url": "https://sigla.phis.me/document/THE%2012/",
+          "drawing_url": "https://sigla.phis.me/document/THE%2012/THE%2012.png"
+        }
+      ],
+      "reconciliation": "SUBSTANTIVE_TRANSCRIPTION_CONFLICT",
+      "source_release": "2026-06-26",
+      "license": "CC BY-NC-SA 4.0",
+      "promotion_firewall": "SOURCE_OVERLAY_ONLY_NO_LEXICAL_OR_PHONETIC_PROMOTION"
+    },
+    "THE7": {
+      "canonical_artifact_id": "THE7",
+      "legacy_id": "THEtab.4",
+      "source_face_records": 2,
+      "candidate_tokens": [
+        "UNKNOWN",
+        "AB21f",
+        "NEWLINE",
+        "UNKNOWN"
+      ],
+      "faces": [
+        {
+          "sigla_id": "THE 7a",
+          "sigla_id_norm": "THE7A",
+          "candidate_tokens": [
+            "UNKNOWN",
+            "AB21f"
+          ],
+          "sign_codes": [
+            "UNKNOWN",
+            "AB21f"
+          ],
+          "sign_roles": [
+            "LOGOGRAM",
+            "LOGOGRAM"
+          ],
+          "source_url": "https://sigla.phis.me/document/THE%207a/",
+          "drawing_url": "https://sigla.phis.me/document/THE%207a/THE%207a.png"
+        },
+        {
+          "sigla_id": "THE 7b",
+          "sigla_id_norm": "THE7B",
+          "candidate_tokens": [
+            "UNKNOWN"
+          ],
+          "sign_codes": [
+            "UNKNOWN"
+          ],
+          "sign_roles": [
+            "LOGOGRAM"
+          ],
+          "source_url": "https://sigla.phis.me/document/THE%207b/",
+          "drawing_url": "https://sigla.phis.me/document/THE%207b/THE%207b.png"
+        }
+      ],
+      "reconciliation": "CONFLICT_AND_ONE_TO_MANY_SPLIT",
+      "source_release": "2026-06-26",
+      "license": "CC BY-NC-SA 4.0",
+      "promotion_firewall": "SOURCE_OVERLAY_ONLY_NO_LEXICAL_OR_PHONETIC_PROMOTION"
+    },
+    "THE8": {
+      "canonical_artifact_id": "THE8",
+      "legacy_id": "THEtab.6",
+      "source_face_records": 1,
+      "candidate_tokens": [
+        "RO",
+        "A559",
+        "A534c"
+      ],
+      "faces": [
+        {
+          "sigla_id": "THE 8",
+          "sigla_id_norm": "THE8",
+          "candidate_tokens": [
+            "RO",
+            "A559",
+            "A534c"
+          ],
+          "sign_codes": [
+            "AB02",
+            "A559",
+            "A534c"
+          ],
+          "sign_roles": [
+            "SYLLABOGRAM",
+            "LOGOGRAM",
+            "LOGOGRAM"
+          ],
+          "source_url": "https://sigla.phis.me/document/THE%208/",
+          "drawing_url": "https://sigla.phis.me/document/THE%208/THE%208.png"
+        }
+      ],
+      "reconciliation": "SUBSTANTIVE_TRANSCRIPTION_CONFLICT",
+      "source_release": "2026-06-26",
+      "license": "CC BY-NC-SA 4.0",
+      "promotion_firewall": "SOURCE_OVERLAY_ONLY_NO_LEXICAL_OR_PHONETIC_PROMOTION"
+    },
+    "THE9": {
+      "canonical_artifact_id": "THE9",
+      "legacy_id": "THEtab.5",
+      "source_face_records": 1,
+      "candidate_tokens": [
+        "TE-MU-SA-SE"
+      ],
+      "faces": [
+        {
+          "sigla_id": "THE 9",
+          "sigla_id_norm": "THE9",
+          "candidate_tokens": [
+            "TE-MU-SA-SE"
+          ],
+          "sign_codes": [
+            "AB04",
+            "AB23",
+            "AB31",
+            "AB09"
+          ],
+          "sign_roles": [
+            "SYLLABOGRAM",
+            "SYLLABOGRAM",
+            "SYLLABOGRAM",
+            "SYLLABOGRAM"
+          ],
+          "source_url": "https://sigla.phis.me/document/THE%209/",
+          "drawing_url": "https://sigla.phis.me/document/THE%209/THE%209.png"
+        }
+      ],
+      "reconciliation": "SUBSTANTIVE_TRANSCRIPTION_CONFLICT",
+      "source_release": "2026-06-26",
+      "license": "CC BY-NC-SA 4.0",
+      "promotion_firewall": "SOURCE_OVERLAY_ONLY_NO_LEXICAL_OR_PHONETIC_PROMOTION"
+    }
+  },
+  "promotion_verdict": "NO_LEXICAL_PHONETIC_GRAMMATICAL_OR_AFFILIATION_PROMOTION"
+}

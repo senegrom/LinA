@@ -1,0 +1,2188 @@
+{
+  "round": "r633",
+  "source": {
+    "source_id": "wola_2026",
+    "title": "The Wor(l)ds of Linear A",
+    "editors": [
+      "Ester Salgarella",
+      "Vassilis Petrakis"
+    ],
+    "series": "AURA Supplement 15",
+    "volume_imprint_year": 2025,
+    "online_publication_year": 2026,
+    "official_article_url": "https://epub.lib.uoa.gr/index.php/aura/article/view/2642",
+    "official_pdf_url": "https://epub.lib.uoa.gr/index.php/aura/article/download/2642/pdf_73/5535",
+    "license": "CC BY-NC-ND 4.0",
+    "peer_review_statement": "The volume states that AURA is an international peer-reviewed journal.",
+    "retrieved_utc_date": "2026-08-08",
+    "pdf_sha256_at_retrieval": "339A38A0D8D2B8939110B950AA773C2CE8F7AC17207AFBED5417C95149EFBF2B",
+    "pages_audited": [
+      41,
+      46,
+      47,
+      48,
+      55,
+      56,
+      125
+    ],
+    "rights_note": "The PDF is verification-only and is not redistributed in this repository. The committed audit contains only short conventional sign strings and derived measurements.",
+    "dating_note": "This audit calls the source a 2026 online publication while retaining its 2025 volume imprint."
+  },
+  "loader": {
+    "selected": "data\\lineara.xyz\\inscriptions.json",
+    "documents": 1721,
+    "anchor_matches": 8,
+    "attempts": [
+      {
+        "path": "data\\lineara.xyz\\inscriptions.json",
+        "documents": 1721,
+        "anchor_matches": 8,
+        "total_words": 1380,
+        "score": [
+          8,
+          0,
+          1380,
+          -34
+        ]
+      },
+      {
+        "path": "analysis\\indexes\\inscription_index.json",
+        "documents": 1721,
+        "anchor_matches": 8,
+        "total_words": 1376,
+        "score": [
+          8,
+          0,
+          1376,
+          -39
+        ]
+      },
+      {
+        "path": "data\\lineara.xyz\\LinearAInscriptions.json",
+        "documents": 1721,
+        "anchor_matches": 8,
+        "total_words": 1380,
+        "score": [
+          8,
+          0,
+          1380,
+          -41
+        ]
+      },
+      {
+        "path": "data\\external\\zolden\\corpus_supplement.json",
+        "documents": 1,
+        "anchor_matches": 0,
+        "total_words": 1,
+        "score": [
+          0,
+          -1720,
+          1,
+          -43
+        ]
+      },
+      {
+        "path": "data\\linear_a_corpus_merged.json",
+        "documents": 1727,
+        "anchor_matches": 8,
+        "total_words": 1376,
+        "score": [
+          8,
+          -6,
+          1376,
+          -32
+        ]
+      },
+      {
+        "path": "data\\lineara.xyz\\wordsInCorpus.json",
+        "documents": 0,
+        "anchor_matches": 0,
+        "total_words": 0,
+        "score": [
+          0,
+          -1721,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "claim_inventory": {
+    "claims": 31,
+    "named_status_counts": {
+      "CENTRAL_BIGRAM_RECURRENT_SEMANTICS_UNIDENTIFIED": 1,
+      "DESCRIPTIVE_FORMAL_RESEMBLANCE_ONLY": 18,
+      "DESCRIPTIVE_SHARED_SEQUENCE_NO_HELDOUT": 3,
+      "SOURCE_FORM_SET_NOT_FULLY_REPRODUCED": 9
+    },
+    "all_claims_post_selection": true
+  },
+  "named_form_audit": [
+    {
+      "claim_id": "WOLA01",
+      "category": "affix_pair",
+      "form_count": 2,
+      "exact_forms_found": 2,
+      "missing_forms": "",
+      "corpus_occurrences": 2,
+      "sites": "HAGHIA TRIADA;PHAISTOS",
+      "flagged_occurrences": 1,
+      "minimum_pairwise_run": 3,
+      "strongest_pairwise_run": 3,
+      "strongest_shared_sequence": "RI-RU-MA",
+      "four_sign_run_observed": false,
+      "matched_empirical_p": 0.00028603437179701094,
+      "bh_q": 0.002216766381426835,
+      "status": "DESCRIPTIVE_FORMAL_RESEMBLANCE_ONLY",
+      "source_pages": "46",
+      "source_claim": "formal alternation",
+      "source_notes": "RI in the first form is printed uncertain"
+    },
+    {
+      "claim_id": "WOLA02",
+      "category": "affix_pair",
+      "form_count": 2,
+      "exact_forms_found": 2,
+      "missing_forms": "",
+      "corpus_occurrences": 3,
+      "sites": "HAGHIA TRIADA",
+      "flagged_occurrences": 1,
+      "minimum_pairwise_run": 4,
+      "strongest_pairwise_run": 4,
+      "strongest_shared_sequence": "DA-KU-SE-NE",
+      "four_sign_run_observed": true,
+      "matched_empirical_p": 0.003264417845484222,
+      "bh_q": 0.00773144453312051,
+      "status": "DESCRIPTIVE_SHARED_SEQUENCE_NO_HELDOUT",
+      "source_pages": "46",
+      "source_claim": "formal alternation",
+      "source_notes": "KU in the first form is printed uncertain"
+    },
+    {
+      "claim_id": "WOLA03",
+      "category": "affix_pair",
+      "form_count": 2,
+      "exact_forms_found": 2,
+      "missing_forms": "",
+      "corpus_occurrences": 3,
+      "sites": "HAGHIA TRIADA;ZAKROS",
+      "flagged_occurrences": 0,
+      "minimum_pairwise_run": 3,
+      "strongest_pairwise_run": 3,
+      "strongest_shared_sequence": "RU-MA-TA",
+      "four_sign_run_observed": false,
+      "matched_empirical_p": 0.0007243752263672582,
+      "bh_q": 0.002806954002173126,
+      "status": "DESCRIPTIVE_FORMAL_RESEMBLANCE_ONLY",
+      "source_pages": "46",
+      "source_claim": "formal alternation",
+      "source_notes": "none"
+    },
+    {
+      "claim_id": "WOLA04",
+      "category": "affix_pair",
+      "form_count": 2,
+      "exact_forms_found": 2,
+      "missing_forms": "",
+      "corpus_occurrences": 2,
+      "sites": "HAGHIA TRIADA;ZAKROS",
+      "flagged_occurrences": 0,
+      "minimum_pairwise_run": 3,
+      "strongest_pairwise_run": 3,
+      "strongest_shared_sequence": "A-RA-TU",
+      "four_sign_run_observed": false,
+      "matched_empirical_p": 0.00028603437179701094,
+      "bh_q": 0.002216766381426835,
+      "status": "DESCRIPTIVE_FORMAL_RESEMBLANCE_ONLY",
+      "source_pages": "46",
+      "source_claim": "formal alternation",
+      "source_notes": "ME in the second form is printed uncertain"
+    },
+    {
+      "claim_id": "WOLA05",
+      "category": "affix_pair",
+      "form_count": 2,
+      "exact_forms_found": 2,
+      "missing_forms": "",
+      "corpus_occurrences": 3,
+      "sites": "PALAIKASTRO;ZAKROS",
+      "flagged_occurrences": 0,
+      "minimum_pairwise_run": 3,
+      "strongest_pairwise_run": 3,
+      "strongest_shared_sequence": "MA-KA-I",
+      "four_sign_run_observed": false,
+      "matched_empirical_p": 0.0021303792074989347,
+      "bh_q": 0.005503479619372247,
+      "status": "DESCRIPTIVE_FORMAL_RESEMBLANCE_ONLY",
+      "source_pages": "46",
+      "source_claim": "formal alternation",
+      "source_notes": "none"
+    },
+    {
+      "claim_id": "WOLA06",
+      "category": "affix_pair",
+      "form_count": 2,
+      "exact_forms_found": 2,
+      "missing_forms": "",
+      "corpus_occurrences": 2,
+      "sites": "PHAISTOS;ZAKROS",
+      "flagged_occurrences": 0,
+      "minimum_pairwise_run": 3,
+      "strongest_pairwise_run": 3,
+      "strongest_shared_sequence": "A-MI-DA",
+      "four_sign_run_observed": false,
+      "matched_empirical_p": 0.0005288766659614978,
+      "bh_q": 0.002570267805322942,
+      "status": "DESCRIPTIVE_FORMAL_RESEMBLANCE_ONLY",
+      "source_pages": "46",
+      "source_claim": "formal alternation",
+      "source_notes": "none"
+    },
+    {
+      "claim_id": "WOLA07",
+      "category": "affix_pair",
+      "form_count": 2,
+      "exact_forms_found": 2,
+      "missing_forms": "",
+      "corpus_occurrences": 2,
+      "sites": "KHANIA",
+      "flagged_occurrences": 0,
+      "minimum_pairwise_run": 3,
+      "strongest_pairwise_run": 3,
+      "strongest_shared_sequence": "U-TA-I",
+      "four_sign_run_observed": false,
+      "matched_empirical_p": 0.0005288766659614978,
+      "bh_q": 0.002570267805322942,
+      "status": "DESCRIPTIVE_FORMAL_RESEMBLANCE_ONLY",
+      "source_pages": "46",
+      "source_claim": "formal alternation",
+      "source_notes": "none"
+    },
+    {
+      "claim_id": "WOLA08",
+      "category": "affix_pair",
+      "form_count": 2,
+      "exact_forms_found": 2,
+      "missing_forms": "",
+      "corpus_occurrences": 8,
+      "sites": "APODOULOU;IOUKTAS;KOPHINAS;PALAIKASTRO;TROULLOS;VRYSINAS",
+      "flagged_occurrences": 2,
+      "minimum_pairwise_run": 3,
+      "strongest_pairwise_run": 3,
+      "strongest_shared_sequence": "I-PI-NA",
+      "four_sign_run_observed": false,
+      "matched_empirical_p": 1.0,
+      "bh_q": 1.0,
+      "status": "DESCRIPTIVE_FORMAL_RESEMBLANCE_ONLY",
+      "source_pages": "46",
+      "source_claim": "formal alternation",
+      "source_notes": "none"
+    },
+    {
+      "claim_id": "WOLA09",
+      "category": "affix_pair",
+      "form_count": 2,
+      "exact_forms_found": 1,
+      "missing_forms": "JA-SA-SA-RA-MA-NA",
+      "corpus_occurrences": 7,
+      "sites": "IOUKTAS;PALAIKASTRO;PLATANOS;PSYKHRO;TROULLOS",
+      "flagged_occurrences": 2,
+      "minimum_pairwise_run": 4,
+      "strongest_pairwise_run": 4,
+      "strongest_shared_sequence": "JA-SA-SA-RA",
+      "four_sign_run_observed": true,
+      "matched_empirical_p": 1.0,
+      "bh_q": 1.0,
+      "status": "SOURCE_FORM_SET_NOT_FULLY_REPRODUCED",
+      "source_pages": "46",
+      "source_claim": "formal alternation",
+      "source_notes": "none"
+    },
+    {
+      "claim_id": "WOLA10",
+      "category": "affix_pair",
+      "form_count": 2,
+      "exact_forms_found": 2,
+      "missing_forms": "",
+      "corpus_occurrences": 2,
+      "sites": "HAGHIA TRIADA;PHAISTOS",
+      "flagged_occurrences": 0,
+      "minimum_pairwise_run": 3,
+      "strongest_pairwise_run": 3,
+      "strongest_shared_sequence": "SU-KI-RI",
+      "four_sign_run_observed": false,
+      "matched_empirical_p": 0.001975633849193283,
+      "bh_q": 0.005503479619372247,
+      "status": "DESCRIPTIVE_FORMAL_RESEMBLANCE_ONLY",
+      "source_pages": "46",
+      "source_claim": "formal alternation",
+      "source_notes": "none"
+    },
+    {
+      "claim_id": "WOLA11",
+      "category": "affix_pair",
+      "form_count": 2,
+      "exact_forms_found": 1,
+      "missing_forms": "JA-DI-KI-TE-TE",
+      "corpus_occurrences": 1,
+      "sites": "IOUKTAS",
+      "flagged_occurrences": 0,
+      "minimum_pairwise_run": 3,
+      "strongest_pairwise_run": 3,
+      "strongest_shared_sequence": "JA-DI-KI",
+      "four_sign_run_observed": false,
+      "matched_empirical_p": 1.0,
+      "bh_q": 1.0,
+      "status": "SOURCE_FORM_SET_NOT_FULLY_REPRODUCED",
+      "source_pages": "46",
+      "source_claim": "formal alternation",
+      "source_notes": "none"
+    },
+    {
+      "claim_id": "WOLA12",
+      "category": "affix_pair",
+      "form_count": 2,
+      "exact_forms_found": 2,
+      "missing_forms": "",
+      "corpus_occurrences": 2,
+      "sites": "HAGHIA TRIADA",
+      "flagged_occurrences": 0,
+      "minimum_pairwise_run": 1,
+      "strongest_pairwise_run": 1,
+      "strongest_shared_sequence": "*312",
+      "four_sign_run_observed": false,
+      "matched_empirical_p": 0.10395926742153659,
+      "bh_q": 0.16113686450338172,
+      "status": "DESCRIPTIVE_FORMAL_RESEMBLANCE_ONLY",
+      "source_pages": "46",
+      "source_claim": "formal alternation",
+      "source_notes": "none"
+    },
+    {
+      "claim_id": "WOLA13",
+      "category": "affix_pair",
+      "form_count": 2,
+      "exact_forms_found": 2,
+      "missing_forms": "",
+      "corpus_occurrences": 2,
+      "sites": "APODOULOU;PALAIKASTRO",
+      "flagged_occurrences": 1,
+      "minimum_pairwise_run": 3,
+      "strongest_pairwise_run": 3,
+      "strongest_shared_sequence": "I-NA-JA",
+      "four_sign_run_observed": false,
+      "matched_empirical_p": 0.0034916201117318434,
+      "bh_q": 0.00773144453312051,
+      "status": "DESCRIPTIVE_FORMAL_RESEMBLANCE_ONLY",
+      "source_pages": "46",
+      "source_claim": "formal alternation",
+      "source_notes": "TA in the first form is printed uncertain"
+    },
+    {
+      "claim_id": "WOLA14",
+      "category": "affix_pair",
+      "form_count": 2,
+      "exact_forms_found": 1,
+      "missing_forms": "KI-TA-NA-SI-JA-SE",
+      "corpus_occurrences": 1,
+      "sites": "HAGHIA TRIADA",
+      "flagged_occurrences": 0,
+      "minimum_pairwise_run": 3,
+      "strongest_pairwise_run": 3,
+      "strongest_shared_sequence": "SI-JA-SE",
+      "four_sign_run_observed": false,
+      "matched_empirical_p": 1.0,
+      "bh_q": 1.0,
+      "status": "SOURCE_FORM_SET_NOT_FULLY_REPRODUCED",
+      "source_pages": "46",
+      "source_claim": "shared final sequence",
+      "source_notes": "none"
+    },
+    {
+      "claim_id": "WOLA15",
+      "category": "prefix_pair",
+      "form_count": 2,
+      "exact_forms_found": 2,
+      "missing_forms": "",
+      "corpus_occurrences": 4,
+      "sites": "HAGHIA TRIADA",
+      "flagged_occurrences": 0,
+      "minimum_pairwise_run": 3,
+      "strongest_pairwise_run": 3,
+      "strongest_shared_sequence": "PA-RA-NE",
+      "four_sign_run_observed": false,
+      "matched_empirical_p": 0.005865102639296188,
+      "bh_q": 0.011905523907060105,
+      "status": "DESCRIPTIVE_FORMAL_RESEMBLANCE_ONLY",
+      "source_pages": "46",
+      "source_claim": "formal prefix alternation",
+      "source_notes": "none"
+    },
+    {
+      "claim_id": "WOLA16",
+      "category": "prefix_pair",
+      "form_count": 2,
+      "exact_forms_found": 2,
+      "missing_forms": "",
+      "corpus_occurrences": 2,
+      "sites": "HAGHIA TRIADA;KHANIA",
+      "flagged_occurrences": 0,
+      "minimum_pairwise_run": 3,
+      "strongest_pairwise_run": 3,
+      "strongest_shared_sequence": "SI-KI-RA",
+      "four_sign_run_observed": false,
+      "matched_empirical_p": 0.00028603437179701094,
+      "bh_q": 0.002216766381426835,
+      "status": "DESCRIPTIVE_FORMAL_RESEMBLANCE_ONLY",
+      "source_pages": "46",
+      "source_claim": "formal prefix alternation",
+      "source_notes": "none"
+    },
+    {
+      "claim_id": "WOLA17",
+      "category": "prefix_pair",
+      "form_count": 2,
+      "exact_forms_found": 2,
+      "missing_forms": "",
+      "corpus_occurrences": 2,
+      "sites": "ZAKROS",
+      "flagged_occurrences": 0,
+      "minimum_pairwise_run": 3,
+      "strongest_pairwise_run": 3,
+      "strongest_shared_sequence": "TA-NA-TE",
+      "four_sign_run_observed": false,
+      "matched_empirical_p": 0.00028603437179701094,
+      "bh_q": 0.002216766381426835,
+      "status": "DESCRIPTIVE_FORMAL_RESEMBLANCE_ONLY",
+      "source_pages": "47",
+      "source_claim": "formal prefix alternation",
+      "source_notes": "none"
+    },
+    {
+      "claim_id": "WOLA18",
+      "category": "prefix_pair",
+      "form_count": 2,
+      "exact_forms_found": 1,
+      "missing_forms": "A-KI-DA-RO",
+      "corpus_occurrences": 2,
+      "sites": "HAGHIA TRIADA",
+      "flagged_occurrences": 1,
+      "minimum_pairwise_run": 3,
+      "strongest_pairwise_run": 3,
+      "strongest_shared_sequence": "KI-DA-RO",
+      "four_sign_run_observed": false,
+      "matched_empirical_p": 1.0,
+      "bh_q": 1.0,
+      "status": "SOURCE_FORM_SET_NOT_FULLY_REPRODUCED",
+      "source_pages": "47",
+      "source_claim": "formal prefix alternation",
+      "source_notes": "none"
+    },
+    {
+      "claim_id": "WOLA19",
+      "category": "prefix_pair",
+      "form_count": 2,
+      "exact_forms_found": 2,
+      "missing_forms": "",
+      "corpus_occurrences": 3,
+      "sites": "ARKHALKHORI;KYTHERA",
+      "flagged_occurrences": 0,
+      "minimum_pairwise_run": 3,
+      "strongest_pairwise_run": 3,
+      "strongest_shared_sequence": "DA-MA-TE",
+      "four_sign_run_observed": false,
+      "matched_empirical_p": 0.0005803830528148578,
+      "bh_q": 0.002570267805322942,
+      "status": "DESCRIPTIVE_FORMAL_RESEMBLANCE_ONLY",
+      "source_pages": "47",
+      "source_claim": "formal prefix alternation",
+      "source_notes": "none"
+    },
+    {
+      "claim_id": "WOLA20",
+      "category": "prefix_pair",
+      "form_count": 2,
+      "exact_forms_found": 2,
+      "missing_forms": "",
+      "corpus_occurrences": 8,
+      "sites": "IOUKTAS;PALAIKASTRO;PLATANOS;PSYKHRO;TROULLOS",
+      "flagged_occurrences": 2,
+      "minimum_pairwise_run": 4,
+      "strongest_pairwise_run": 4,
+      "strongest_shared_sequence": "SA-SA-RA-ME",
+      "four_sign_run_observed": true,
+      "matched_empirical_p": 0.05454545454545454,
+      "bh_q": 0.09393939393939393,
+      "status": "DESCRIPTIVE_SHARED_SEQUENCE_NO_HELDOUT",
+      "source_pages": "47",
+      "source_claim": "formal prefix alternation",
+      "source_notes": "The source notes a possible I-A reading for the first form"
+    },
+    {
+      "claim_id": "WOLA21",
+      "category": "prefix_pair",
+      "form_count": 2,
+      "exact_forms_found": 1,
+      "missing_forms": "JA-DI-KI-TE-TE",
+      "corpus_occurrences": 1,
+      "sites": "PALAIKASTRO",
+      "flagged_occurrences": 0,
+      "minimum_pairwise_run": 4,
+      "strongest_pairwise_run": 4,
+      "strongest_shared_sequence": "DI-KI-TE-TE",
+      "four_sign_run_observed": true,
+      "matched_empirical_p": 1.0,
+      "bh_q": 1.0,
+      "status": "SOURCE_FORM_SET_NOT_FULLY_REPRODUCED",
+      "source_pages": "47",
+      "source_claim": "formal prefix alternation",
+      "source_notes": "none"
+    },
+    {
+      "claim_id": "WOLA22",
+      "category": "shared_sequence_pair",
+      "form_count": 2,
+      "exact_forms_found": 2,
+      "missing_forms": "",
+      "corpus_occurrences": 3,
+      "sites": "HAGHIA TRIADA;PHAISTOS;ZAKROS",
+      "flagged_occurrences": 0,
+      "minimum_pairwise_run": 3,
+      "strongest_pairwise_run": 3,
+      "strongest_shared_sequence": "RI-NI-TA",
+      "four_sign_run_observed": false,
+      "matched_empirical_p": 0.006528835690968444,
+      "bh_q": 0.011905523907060105,
+      "status": "DESCRIPTIVE_FORMAL_RESEMBLANCE_ONLY",
+      "source_pages": "47",
+      "source_claim": "shared internal or final sequence",
+      "source_notes": "none"
+    },
+    {
+      "claim_id": "WOLA23",
+      "category": "shared_sequence_pair",
+      "form_count": 2,
+      "exact_forms_found": 0,
+      "missing_forms": "WI-JA-SU-MA-TI-TI-*319;NA-MA-MA-TI-TI-*319",
+      "corpus_occurrences": 0,
+      "sites": "",
+      "flagged_occurrences": 0,
+      "minimum_pairwise_run": 4,
+      "strongest_pairwise_run": 4,
+      "strongest_shared_sequence": "MA-TI-TI-*319",
+      "four_sign_run_observed": true,
+      "matched_empirical_p": 1.0,
+      "bh_q": 1.0,
+      "status": "SOURCE_FORM_SET_NOT_FULLY_REPRODUCED",
+      "source_pages": "47",
+      "source_claim": "shared final sequence",
+      "source_notes": "MA in the second form is printed uncertain"
+    },
+    {
+      "claim_id": "WOLA24",
+      "category": "shared_sequence_pair",
+      "form_count": 2,
+      "exact_forms_found": 2,
+      "missing_forms": "",
+      "corpus_occurrences": 3,
+      "sites": "HAGHIA TRIADA;ZAKROS",
+      "flagged_occurrences": 1,
+      "minimum_pairwise_run": 3,
+      "strongest_pairwise_run": 3,
+      "strongest_shared_sequence": "TI-TI-KU",
+      "four_sign_run_observed": false,
+      "matched_empirical_p": 0.0018501387604070306,
+      "bh_q": 0.005503479619372247,
+      "status": "DESCRIPTIVE_FORMAL_RESEMBLANCE_ONLY",
+      "source_pages": "47",
+      "source_claim": "shared internal sequence",
+      "source_notes": "Initial I in the second form is printed uncertain"
+    },
+    {
+      "claim_id": "WOLA25",
+      "category": "shared_sequence_pair",
+      "form_count": 2,
+      "exact_forms_found": 2,
+      "missing_forms": "",
+      "corpus_occurrences": 2,
+      "sites": "KNOSSOS;PHAISTOS",
+      "flagged_occurrences": 1,
+      "minimum_pairwise_run": 3,
+      "strongest_pairwise_run": 3,
+      "strongest_shared_sequence": "ZU-RI-NI",
+      "four_sign_run_observed": false,
+      "matched_empirical_p": 0.0012075674225144237,
+      "bh_q": 0.004159398899771904,
+      "status": "DESCRIPTIVE_FORMAL_RESEMBLANCE_ONLY",
+      "source_pages": "47",
+      "source_claim": "shared internal sequence",
+      "source_notes": "RI in the first form is printed uncertain"
+    },
+    {
+      "claim_id": "WOLA26",
+      "category": "shared_sequence_pair",
+      "form_count": 2,
+      "exact_forms_found": 1,
+      "missing_forms": "A-DU-RE-ZA",
+      "corpus_occurrences": 3,
+      "sites": "ZAKROS",
+      "flagged_occurrences": 1,
+      "minimum_pairwise_run": 3,
+      "strongest_pairwise_run": 3,
+      "strongest_shared_sequence": "DU-RE-ZA",
+      "four_sign_run_observed": false,
+      "matched_empirical_p": 1.0,
+      "bh_q": 1.0,
+      "status": "SOURCE_FORM_SET_NOT_FULLY_REPRODUCED",
+      "source_pages": "47",
+      "source_claim": "shared internal sequence",
+      "source_notes": "RE in the first form is printed uncertain"
+    },
+    {
+      "claim_id": "WOLA27",
+      "category": "shared_sequence_group",
+      "form_count": 3,
+      "exact_forms_found": 3,
+      "missing_forms": "",
+      "corpus_occurrences": 4,
+      "sites": "HAGHIA TRIADA;ZAKROS",
+      "flagged_occurrences": 0,
+      "minimum_pairwise_run": 3,
+      "strongest_pairwise_run": 3,
+      "strongest_shared_sequence": "KU-MI-NA",
+      "four_sign_run_observed": false,
+      "matched_empirical_p": 0.006528835690968444,
+      "bh_q": 0.011905523907060105,
+      "status": "DESCRIPTIVE_FORMAL_RESEMBLANCE_ONLY",
+      "source_pages": "47",
+      "source_claim": "shared internal sequence",
+      "source_notes": "none"
+    },
+    {
+      "claim_id": "WOLA28",
+      "category": "shared_sequence_pair",
+      "form_count": 2,
+      "exact_forms_found": 1,
+      "missing_forms": "JA-SU-MA-TU",
+      "corpus_occurrences": 1,
+      "sites": "HAGHIA TRIADA",
+      "flagged_occurrences": 0,
+      "minimum_pairwise_run": 3,
+      "strongest_pairwise_run": 3,
+      "strongest_shared_sequence": "JA-SU-MA",
+      "four_sign_run_observed": false,
+      "matched_empirical_p": 1.0,
+      "bh_q": 1.0,
+      "status": "SOURCE_FORM_SET_NOT_FULLY_REPRODUCED",
+      "source_pages": "47",
+      "source_claim": "shared internal sequence",
+      "source_notes": "none"
+    },
+    {
+      "claim_id": "WOLA29",
+      "category": "shared_sequence_group",
+      "form_count": 3,
+      "exact_forms_found": 3,
+      "missing_forms": "",
+      "corpus_occurrences": 11,
+      "sites": "APODOULOU;HAGHIA TRIADA;PHAISTOS",
+      "flagged_occurrences": 2,
+      "minimum_pairwise_run": 2,
+      "strongest_pairwise_run": 4,
+      "strongest_shared_sequence": "KU-PA3-NA-TU",
+      "four_sign_run_observed": true,
+      "matched_empirical_p": 0.08,
+      "bh_q": 0.13052631578947368,
+      "status": "DESCRIPTIVE_SHARED_SEQUENCE_NO_HELDOUT",
+      "source_pages": "47",
+      "source_claim": "shared internal sequence",
+      "source_notes": "Initial I in the third form is printed uncertain"
+    },
+    {
+      "claim_id": "WOLA30",
+      "category": "shared_sequence_group",
+      "form_count": 3,
+      "exact_forms_found": 2,
+      "missing_forms": "U-NA-RU-KA-NA-JA-SI",
+      "corpus_occurrences": 5,
+      "sites": "IOUKTAS;KOPHINAS;PALAIKASTRO",
+      "flagged_occurrences": 1,
+      "minimum_pairwise_run": 2,
+      "strongest_pairwise_run": 5,
+      "strongest_shared_sequence": "U-NA-RU-KA-NA",
+      "four_sign_run_observed": true,
+      "matched_empirical_p": 1.0,
+      "bh_q": 1.0,
+      "status": "SOURCE_FORM_SET_NOT_FULLY_REPRODUCED",
+      "source_pages": "47",
+      "source_claim": "shared internal sequence",
+      "source_notes": "NA in the third form is printed uncertain"
+    },
+    {
+      "claim_id": "WOLA31",
+      "category": "central_root_group",
+      "form_count": 7,
+      "exact_forms_found": 7,
+      "missing_forms": "",
+      "corpus_occurrences": 17,
+      "sites": "APODOULOU;IOUKTAS;KOPHINAS;PALAIKASTRO;PSYKHRO;SYME;TROULLOS;ZAKROS",
+      "flagged_occurrences": 5,
+      "minimum_pairwise_run": 1,
+      "strongest_pairwise_run": 5,
+      "strongest_shared_sequence": "A-TA-I-*301-WA",
+      "four_sign_run_observed": true,
+      "matched_empirical_p": 0.8270676691729323,
+      "bh_q": 1.0,
+      "status": "CENTRAL_BIGRAM_RECURRENT_SEMANTICS_UNIDENTIFIED",
+      "source_pages": "48",
+      "source_claim": "I-*301 is proposed as a central verbal root",
+      "source_notes": "Some source signs are printed uncertain; A-NA-TI-*301-WA-JA does not contain literal I-*301 at the conventional sign-label level; grammatical and language-family interpretations are audited separately from recurrence"
+    }
+  ],
+  "named_form_controls": {
+    "claim_pair_controls": {
+      "WOLA01": [
+        {
+          "left": "RI-RU-MA",
+          "right": "RI-RU-MA-TI",
+          "run": 3,
+          "shared": "RI-RU-MA",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                3,
+                "1"
+              ],
+              [
+                4,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 41952,
+            "tail_pairs": 11,
+            "empirical_p": 0.00028603437179701094
+          }
+        }
+      ],
+      "WOLA02": [
+        {
+          "left": "DA-KU-SE-NE",
+          "right": "DA-KU-SE-NE-TI",
+          "run": 4,
+          "shared": "DA-KU-SE-NE",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                4,
+                "2"
+              ],
+              [
+                5,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 918,
+            "tail_pairs": 2,
+            "empirical_p": 0.003264417845484222
+          }
+        }
+      ],
+      "WOLA03": [
+        {
+          "left": "RU-MA-TA",
+          "right": "RU-MA-TA-SE",
+          "run": 3,
+          "shared": "RU-MA-TA",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                3,
+                "2"
+              ],
+              [
+                4,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 2760,
+            "tail_pairs": 1,
+            "empirical_p": 0.0007243752263672582
+          }
+        }
+      ],
+      "WOLA04": [
+        {
+          "left": "A-RA-TU",
+          "right": "A-RA-TU-ME",
+          "run": 3,
+          "shared": "A-RA-TU",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                3,
+                "1"
+              ],
+              [
+                4,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 41952,
+            "tail_pairs": 11,
+            "empirical_p": 0.00028603437179701094
+          }
+        }
+      ],
+      "WOLA05": [
+        {
+          "left": "MA-KA-I-TA",
+          "right": "MA-KA-I-SE",
+          "run": 3,
+          "shared": "MA-KA-I",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                4,
+                "2"
+              ],
+              [
+                4,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 2346,
+            "tail_pairs": 4,
+            "empirical_p": 0.0021303792074989347
+          }
+        }
+      ],
+      "WOLA06": [
+        {
+          "left": "A-MI-DA-O",
+          "right": "A-MI-DA-U",
+          "run": 3,
+          "shared": "A-MI-DA",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                4,
+                "1"
+              ],
+              [
+                4,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 9453,
+            "tail_pairs": 4,
+            "empirical_p": 0.0005288766659614978
+          }
+        }
+      ],
+      "WOLA07": [
+        {
+          "left": "U-TA-I-SI",
+          "right": "U-TA-I-SE",
+          "run": 3,
+          "shared": "U-TA-I",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                4,
+                "1"
+              ],
+              [
+                4,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 9453,
+            "tail_pairs": 4,
+            "empirical_p": 0.0005288766659614978
+          }
+        }
+      ],
+      "WOLA08": [
+        {
+          "left": "I-PI-NA-MA",
+          "right": "I-PI-NA-MI-NA",
+          "run": 3,
+          "shared": "I-PI-NA",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                4,
+                "5-9"
+              ],
+              [
+                5,
+                "2"
+              ]
+            ],
+            "eligible_pairs": 1,
+            "tail_pairs": 1,
+            "empirical_p": 1.0
+          }
+        }
+      ],
+      "WOLA09": [
+        {
+          "left": "JA-SA-SA-RA-ME",
+          "right": "JA-SA-SA-RA-MA-NA",
+          "run": 4,
+          "shared": "JA-SA-SA-RA",
+          "matched_control": {
+            "eligible_pairs": 0,
+            "tail_pairs": 0,
+            "empirical_p": 1.0,
+            "length_frequency_signature": []
+          }
+        }
+      ],
+      "WOLA10": [
+        {
+          "left": "SU-KI-RI-TA",
+          "right": "SU-KI-RI-TE-I-JA",
+          "run": 3,
+          "shared": "SU-KI-RI",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                4,
+                "1"
+              ],
+              [
+                6,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 3036,
+            "tail_pairs": 5,
+            "empirical_p": 0.001975633849193283
+          }
+        }
+      ],
+      "WOLA11": [
+        {
+          "left": "JA-DI-KI-TU",
+          "right": "JA-DI-KI-TE-TE",
+          "run": 3,
+          "shared": "JA-DI-KI",
+          "matched_control": {
+            "eligible_pairs": 0,
+            "tail_pairs": 0,
+            "empirical_p": 1.0,
+            "length_frequency_signature": []
+          }
+        }
+      ],
+      "WOLA12": [
+        {
+          "left": "*312-TA",
+          "right": "*312-TE-TE",
+          "run": 1,
+          "shared": "*312",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                2,
+                "1"
+              ],
+              [
+                3,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 92112,
+            "tail_pairs": 9575,
+            "empirical_p": 0.10395926742153659
+          }
+        }
+      ],
+      "WOLA13": [
+        {
+          "left": "I-NA-JA-RE-TA",
+          "right": "I-NA-JA-PA-QA",
+          "run": 3,
+          "shared": "I-NA-JA",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                5,
+                "1"
+              ],
+              [
+                5,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 1431,
+            "tail_pairs": 4,
+            "empirical_p": 0.0034916201117318434
+          }
+        }
+      ],
+      "WOLA14": [
+        {
+          "left": "A-NA-NU-SI-JA-SE",
+          "right": "KI-TA-NA-SI-JA-SE",
+          "run": 3,
+          "shared": "SI-JA-SE",
+          "matched_control": {
+            "eligible_pairs": 0,
+            "tail_pairs": 0,
+            "empirical_p": 1.0,
+            "length_frequency_signature": []
+          }
+        }
+      ],
+      "WOLA15": [
+        {
+          "left": "PA-RA-NE",
+          "right": "A-PA-RA-NE",
+          "run": 3,
+          "shared": "PA-RA-NE",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                3,
+                "2"
+              ],
+              [
+                4,
+                "2"
+              ]
+            ],
+            "eligible_pairs": 340,
+            "tail_pairs": 1,
+            "empirical_p": 0.005865102639296188
+          }
+        }
+      ],
+      "WOLA16": [
+        {
+          "left": "SI-KI-RA",
+          "right": "A-SI-KI-RA",
+          "run": 3,
+          "shared": "SI-KI-RA",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                3,
+                "1"
+              ],
+              [
+                4,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 41952,
+            "tail_pairs": 11,
+            "empirical_p": 0.00028603437179701094
+          }
+        }
+      ],
+      "WOLA17": [
+        {
+          "left": "TA-NA-TE",
+          "right": "A-TA-NA-TE",
+          "run": 3,
+          "shared": "TA-NA-TE",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                3,
+                "1"
+              ],
+              [
+                4,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 41952,
+            "tail_pairs": 11,
+            "empirical_p": 0.00028603437179701094
+          }
+        }
+      ],
+      "WOLA18": [
+        {
+          "left": "KI-DA-RO",
+          "right": "A-KI-DA-RO",
+          "run": 3,
+          "shared": "KI-DA-RO",
+          "matched_control": {
+            "eligible_pairs": 0,
+            "tail_pairs": 0,
+            "empirical_p": 1.0,
+            "length_frequency_signature": []
+          }
+        }
+      ],
+      "WOLA19": [
+        {
+          "left": "DA-MA-TE",
+          "right": "I-DA-MA-TE",
+          "run": 3,
+          "shared": "DA-MA-TE",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                3,
+                "1"
+              ],
+              [
+                4,
+                "2"
+              ]
+            ],
+            "eligible_pairs": 5168,
+            "tail_pairs": 2,
+            "empirical_p": 0.0005803830528148578
+          }
+        }
+      ],
+      "WOLA20": [
+        {
+          "left": "A-SA-SA-RA-ME",
+          "right": "JA-SA-SA-RA-ME",
+          "run": 4,
+          "shared": "SA-SA-RA-ME",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                5,
+                "1"
+              ],
+              [
+                5,
+                "5-9"
+              ]
+            ],
+            "eligible_pairs": 54,
+            "tail_pairs": 2,
+            "empirical_p": 0.05454545454545454
+          }
+        }
+      ],
+      "WOLA21": [
+        {
+          "left": "A-DI-KI-TE-TE",
+          "right": "JA-DI-KI-TE-TE",
+          "run": 4,
+          "shared": "DI-KI-TE-TE",
+          "matched_control": {
+            "eligible_pairs": 0,
+            "tail_pairs": 0,
+            "empirical_p": 1.0,
+            "length_frequency_signature": []
+          }
+        }
+      ],
+      "WOLA22": [
+        {
+          "left": "A-RI-NI-TA",
+          "right": "I-ZU-RI-NI-TA",
+          "run": 3,
+          "shared": "RI-NI-TA",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                4,
+                "2"
+              ],
+              [
+                5,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 918,
+            "tail_pairs": 5,
+            "empirical_p": 0.006528835690968444
+          }
+        }
+      ],
+      "WOLA23": [
+        {
+          "left": "WI-JA-SU-MA-TI-TI-*319",
+          "right": "NA-MA-MA-TI-TI-*319",
+          "run": 4,
+          "shared": "MA-TI-TI-*319",
+          "matched_control": {
+            "eligible_pairs": 0,
+            "tail_pairs": 0,
+            "empirical_p": 1.0,
+            "length_frequency_signature": []
+          }
+        }
+      ],
+      "WOLA24": [
+        {
+          "left": "TI-TI-KU",
+          "right": "I-TI-TI-KU-NI",
+          "run": 3,
+          "shared": "TI-TI-KU",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                3,
+                "2"
+              ],
+              [
+                5,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 1080,
+            "tail_pairs": 1,
+            "empirical_p": 0.0018501387604070306
+          }
+        }
+      ],
+      "WOLA25": [
+        {
+          "left": "ZU-RI-NI-MA",
+          "right": "I-ZU-RI-NI-TA",
+          "run": 3,
+          "shared": "ZU-RI-NI",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                4,
+                "1"
+              ],
+              [
+                5,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 7452,
+            "tail_pairs": 8,
+            "empirical_p": 0.0012075674225144237
+          }
+        }
+      ],
+      "WOLA26": [
+        {
+          "left": "A-DU-RE-ZA",
+          "right": "DU-RE-ZA-SE",
+          "run": 3,
+          "shared": "DU-RE-ZA",
+          "matched_control": {
+            "eligible_pairs": 0,
+            "tail_pairs": 0,
+            "empirical_p": 1.0,
+            "length_frequency_signature": []
+          }
+        }
+      ],
+      "WOLA27": [
+        {
+          "left": "A-KU-MI-NA",
+          "right": "A-DU-KU-MI-NA",
+          "run": 3,
+          "shared": "KU-MI-NA",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                4,
+                "1"
+              ],
+              [
+                5,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 7452,
+            "tail_pairs": 8,
+            "empirical_p": 0.0012075674225144237
+          }
+        },
+        {
+          "left": "A-KU-MI-NA",
+          "right": "KU-MI-NA-QE",
+          "run": 3,
+          "shared": "KU-MI-NA",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                4,
+                "1"
+              ],
+              [
+                4,
+                "2"
+              ]
+            ],
+            "eligible_pairs": 2346,
+            "tail_pairs": 4,
+            "empirical_p": 0.0021303792074989347
+          }
+        },
+        {
+          "left": "A-DU-KU-MI-NA",
+          "right": "KU-MI-NA-QE",
+          "run": 3,
+          "shared": "KU-MI-NA",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                5,
+                "1"
+              ],
+              [
+                4,
+                "2"
+              ]
+            ],
+            "eligible_pairs": 918,
+            "tail_pairs": 5,
+            "empirical_p": 0.006528835690968444
+          }
+        }
+      ],
+      "WOLA28": [
+        {
+          "left": "JA-SU-MA-TU",
+          "right": "WI-JA-SU-MA-TI-TI",
+          "run": 3,
+          "shared": "JA-SU-MA",
+          "matched_control": {
+            "eligible_pairs": 0,
+            "tail_pairs": 0,
+            "empirical_p": 1.0,
+            "length_frequency_signature": []
+          }
+        }
+      ],
+      "WOLA29": [
+        {
+          "left": "KU-PA3-NU",
+          "right": "KU-PA3-NA-TU",
+          "run": 2,
+          "shared": "KU-PA3",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                3,
+                "5-9"
+              ],
+              [
+                4,
+                "2"
+              ]
+            ],
+            "eligible_pairs": 68,
+            "tail_pairs": 1,
+            "empirical_p": 0.028985507246376812
+          }
+        },
+        {
+          "left": "KU-PA3-NU",
+          "right": "I-KU-PA3-NA-TU-NA-TE",
+          "run": 2,
+          "shared": "KU-PA3",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                3,
+                "5-9"
+              ],
+              [
+                7,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 24,
+            "tail_pairs": 1,
+            "empirical_p": 0.08
+          }
+        },
+        {
+          "left": "KU-PA3-NA-TU",
+          "right": "I-KU-PA3-NA-TU-NA-TE",
+          "run": 4,
+          "shared": "KU-PA3-NA-TU",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                4,
+                "2"
+              ],
+              [
+                7,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 102,
+            "tail_pairs": 1,
+            "empirical_p": 0.019417475728155338
+          }
+        }
+      ],
+      "WOLA30": [
+        {
+          "left": "U-NA-KA-NA-SI",
+          "right": "U-NA-RU-KA-NA-TI",
+          "run": 2,
+          "shared": "KA-NA",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                5,
+                "3-4"
+              ],
+              [
+                6,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 22,
+            "tail_pairs": 4,
+            "empirical_p": 0.21739130434782608
+          }
+        },
+        {
+          "left": "U-NA-KA-NA-SI",
+          "right": "U-NA-RU-KA-NA-JA-SI",
+          "run": 2,
+          "shared": "KA-NA",
+          "matched_control": {
+            "eligible_pairs": 0,
+            "tail_pairs": 0,
+            "empirical_p": 1.0,
+            "length_frequency_signature": []
+          }
+        },
+        {
+          "left": "U-NA-RU-KA-NA-TI",
+          "right": "U-NA-RU-KA-NA-JA-SI",
+          "run": 5,
+          "shared": "U-NA-RU-KA-NA",
+          "matched_control": {
+            "eligible_pairs": 0,
+            "tail_pairs": 0,
+            "empirical_p": 1.0,
+            "length_frequency_signature": []
+          }
+        }
+      ],
+      "WOLA31": [
+        {
+          "left": "A-TA-I-*301-WA-E",
+          "right": "A-NA-TI-*301-WA-JA",
+          "run": 2,
+          "shared": "*301-WA",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                6,
+                "1"
+              ],
+              [
+                6,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 231,
+            "tail_pairs": 19,
+            "empirical_p": 0.08620689655172414
+          }
+        },
+        {
+          "left": "A-TA-I-*301-WA-E",
+          "right": "A-TA-I-*301-WA-JA",
+          "run": 5,
+          "shared": "A-TA-I-*301-WA",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                6,
+                "1"
+              ],
+              [
+                6,
+                "10+"
+              ]
+            ],
+            "eligible_pairs": 22,
+            "tail_pairs": 1,
+            "empirical_p": 0.08695652173913043
+          }
+        },
+        {
+          "left": "A-TA-I-*301-WA-E",
+          "right": "JA-TA-I-*301-U-JA",
+          "run": 3,
+          "shared": "TA-I-*301",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                6,
+                "1"
+              ],
+              [
+                6,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 231,
+            "tail_pairs": 8,
+            "empirical_p": 0.03879310344827586
+          }
+        },
+        {
+          "left": "A-TA-I-*301-WA-E",
+          "right": "TA-NA-I-*301-TI",
+          "run": 2,
+          "shared": "I-*301",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                6,
+                "1"
+              ],
+              [
+                5,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 1188,
+            "tail_pairs": 21,
+            "empirical_p": 0.018502943650126155
+          }
+        },
+        {
+          "left": "A-TA-I-*301-WA-E",
+          "right": "TA-NA-I-*301-U-TI-NU",
+          "run": 2,
+          "shared": "I-*301",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                6,
+                "1"
+              ],
+              [
+                7,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 132,
+            "tail_pairs": 8,
+            "empirical_p": 0.06766917293233082
+          }
+        },
+        {
+          "left": "A-TA-I-*301-WA-E",
+          "right": "A-TA-I-*301-DE-KA",
+          "run": 4,
+          "shared": "A-TA-I-*301",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                6,
+                "1"
+              ],
+              [
+                6,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 231,
+            "tail_pairs": 4,
+            "empirical_p": 0.021551724137931036
+          }
+        },
+        {
+          "left": "A-NA-TI-*301-WA-JA",
+          "right": "A-TA-I-*301-WA-JA",
+          "run": 3,
+          "shared": "*301-WA-JA",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                6,
+                "1"
+              ],
+              [
+                6,
+                "10+"
+              ]
+            ],
+            "eligible_pairs": 22,
+            "tail_pairs": 4,
+            "empirical_p": 0.21739130434782608
+          }
+        },
+        {
+          "left": "A-NA-TI-*301-WA-JA",
+          "right": "JA-TA-I-*301-U-JA",
+          "run": 1,
+          "shared": "*301",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                6,
+                "1"
+              ],
+              [
+                6,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 231,
+            "tail_pairs": 140,
+            "empirical_p": 0.6077586206896551
+          }
+        },
+        {
+          "left": "A-NA-TI-*301-WA-JA",
+          "right": "TA-NA-I-*301-TI",
+          "run": 1,
+          "shared": "*301",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                6,
+                "1"
+              ],
+              [
+                5,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 1188,
+            "tail_pairs": 657,
+            "empirical_p": 0.5534062237174096
+          }
+        },
+        {
+          "left": "A-NA-TI-*301-WA-JA",
+          "right": "TA-NA-I-*301-U-TI-NU",
+          "run": 1,
+          "shared": "*301",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                6,
+                "1"
+              ],
+              [
+                7,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 132,
+            "tail_pairs": 109,
+            "empirical_p": 0.8270676691729323
+          }
+        },
+        {
+          "left": "A-NA-TI-*301-WA-JA",
+          "right": "A-TA-I-*301-DE-KA",
+          "run": 1,
+          "shared": "*301",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                6,
+                "1"
+              ],
+              [
+                6,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 231,
+            "tail_pairs": 140,
+            "empirical_p": 0.6077586206896551
+          }
+        },
+        {
+          "left": "A-TA-I-*301-WA-JA",
+          "right": "JA-TA-I-*301-U-JA",
+          "run": 3,
+          "shared": "TA-I-*301",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                6,
+                "10+"
+              ],
+              [
+                6,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 22,
+            "tail_pairs": 4,
+            "empirical_p": 0.21739130434782608
+          }
+        },
+        {
+          "left": "A-TA-I-*301-WA-JA",
+          "right": "TA-NA-I-*301-TI",
+          "run": 2,
+          "shared": "I-*301",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                6,
+                "10+"
+              ],
+              [
+                5,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 54,
+            "tail_pairs": 2,
+            "empirical_p": 0.05454545454545454
+          }
+        },
+        {
+          "left": "A-TA-I-*301-WA-JA",
+          "right": "TA-NA-I-*301-U-TI-NU",
+          "run": 2,
+          "shared": "I-*301",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                6,
+                "10+"
+              ],
+              [
+                7,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 6,
+            "tail_pairs": 1,
+            "empirical_p": 0.2857142857142857
+          }
+        },
+        {
+          "left": "A-TA-I-*301-WA-JA",
+          "right": "A-TA-I-*301-DE-KA",
+          "run": 4,
+          "shared": "A-TA-I-*301",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                6,
+                "10+"
+              ],
+              [
+                6,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 22,
+            "tail_pairs": 2,
+            "empirical_p": 0.13043478260869565
+          }
+        },
+        {
+          "left": "JA-TA-I-*301-U-JA",
+          "right": "TA-NA-I-*301-TI",
+          "run": 2,
+          "shared": "I-*301",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                6,
+                "1"
+              ],
+              [
+                5,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 1188,
+            "tail_pairs": 21,
+            "empirical_p": 0.018502943650126155
+          }
+        },
+        {
+          "left": "JA-TA-I-*301-U-JA",
+          "right": "TA-NA-I-*301-U-TI-NU",
+          "run": 3,
+          "shared": "I-*301-U",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                6,
+                "1"
+              ],
+              [
+                7,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 132,
+            "tail_pairs": 3,
+            "empirical_p": 0.03007518796992481
+          }
+        },
+        {
+          "left": "JA-TA-I-*301-U-JA",
+          "right": "A-TA-I-*301-DE-KA",
+          "run": 3,
+          "shared": "TA-I-*301",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                6,
+                "1"
+              ],
+              [
+                6,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 231,
+            "tail_pairs": 8,
+            "empirical_p": 0.03879310344827586
+          }
+        },
+        {
+          "left": "TA-NA-I-*301-TI",
+          "right": "TA-NA-I-*301-U-TI-NU",
+          "run": 4,
+          "shared": "TA-NA-I-*301",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                5,
+                "1"
+              ],
+              [
+                7,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 324,
+            "tail_pairs": 1,
+            "empirical_p": 0.006153846153846154
+          }
+        },
+        {
+          "left": "TA-NA-I-*301-TI",
+          "right": "A-TA-I-*301-DE-KA",
+          "run": 2,
+          "shared": "I-*301",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                5,
+                "1"
+              ],
+              [
+                6,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 1188,
+            "tail_pairs": 21,
+            "empirical_p": 0.018502943650126155
+          }
+        },
+        {
+          "left": "TA-NA-I-*301-U-TI-NU",
+          "right": "A-TA-I-*301-DE-KA",
+          "run": 2,
+          "shared": "I-*301",
+          "matched_control": {
+            "length_frequency_signature": [
+              [
+                7,
+                "1"
+              ],
+              [
+                6,
+                "1"
+              ]
+            ],
+            "eligible_pairs": 132,
+            "tail_pairs": 8,
+            "empirical_p": 0.06766917293233082
+          }
+        }
+      ]
+    },
+    "control_design": "Exact enumeration over corpus word-type pairs matched on both sign length and frequency bin. Claim-level p is the maximum pairwise tail probability for multi-form groups. BH q-values are descriptive only because the published forms were selected after inspecting the corpus."
+  },
+  "i_301_audit": {
+    "source_forms": [
+      "A-TA-I-*301-WA-E",
+      "A-NA-TI-*301-WA-JA",
+      "A-TA-I-*301-WA-JA",
+      "JA-TA-I-*301-U-JA",
+      "TA-NA-I-*301-TI",
+      "TA-NA-I-*301-U-TI-NU",
+      "A-TA-I-*301-DE-KA"
+    ],
+    "source_forms_exactly_found": [
+      "A-TA-I-*301-WA-E",
+      "A-NA-TI-*301-WA-JA",
+      "A-TA-I-*301-WA-JA",
+      "JA-TA-I-*301-U-JA",
+      "TA-NA-I-*301-TI",
+      "TA-NA-I-*301-U-TI-NU",
+      "A-TA-I-*301-DE-KA"
+    ],
+    "source_forms_with_literal_i_301": [
+      "A-TA-I-*301-WA-E",
+      "A-TA-I-*301-WA-JA",
+      "JA-TA-I-*301-U-JA",
+      "TA-NA-I-*301-TI",
+      "TA-NA-I-*301-U-TI-NU",
+      "A-TA-I-*301-DE-KA"
+    ],
+    "source_forms_without_literal_i_301": [
+      "A-NA-TI-*301-WA-JA"
+    ],
+    "all_corpus_types_containing_i_301": [
+      "A-TA-I-*301-DE-KA",
+      "A-TA-I-*301-WA-E",
+      "A-TA-I-*301-WA-JA",
+      "JA-TA-I-*301-U-JA",
+      "TA-NA-I-*301-TI",
+      "TA-NA-I-*301-U-TI-NU"
+    ],
+    "type_support": 6,
+    "internal_type_support": 6,
+    "sites": [
+      "APODOULOU",
+      "IOUKTAS",
+      "KOPHINAS",
+      "PALAIKASTRO",
+      "PSYKHRO",
+      "SYME",
+      "TROULLOS",
+      "ZAKROS"
+    ],
+    "eligible_bigrams_with_at_least_literal_source_support": 33,
+    "post_selection_internality_rank_p": 0.058823529411764705,
+    "selection_warning": "The I-*301 bigram and seven forms were selected from the same corpus. The rank is an exploratory recurrence control, not a held-out test of verbhood or linguistic affiliation.",
+    "formal_verdict": "CENTRAL_BIGRAM_RECURRENT",
+    "semantic_verdict": "VERBHOOD_AND_LANGUAGE_FAMILY_NOT_IDENTIFIED"
+  },
+  "vso_audit": {
+    "source_exemplars": [
+      "TLZa1",
+      "SYZa2"
+    ],
+    "ordered_formula_documents": 16,
+    "pairwise_comparisons": 50,
+    "inversions": 0,
+    "local_tlza1_words": [
+      "A-TA-I-*301-WA-JA",
+      "O-SU-QA-RE",
+      "JA-SA-SA-RA-ME",
+      "U-NA-KA-NA",
+      "I-PI-NA-MA",
+      "SI-RU-TE"
+    ],
+    "local_syza2_words": [
+      "A-TA-I-*301-WA-JA",
+      "JA-SU-MA-TU-OLIV",
+      "U-NA-KA-NA-SI-OLE",
+      "A-JA"
+    ],
+    "tlza1_source_local_discrepancy": {
+      "source_form": "U-NA-KA-NA-SI",
+      "local_form": "U-NA-KA-NA",
+      "present": true
+    },
+    "syza2_segmentation_dependency": {
+      "source_words": [
+        "JA-SU-MA-TU",
+        "OLIV",
+        "U-NA-KA-NA-SI",
+        "OLE"
+      ],
+      "local_concatenated_forms": [
+        "JA-SU-MA-TU-OLIV",
+        "U-NA-KA-NA-SI-OLE"
+      ],
+      "present": true
+    },
+    "independent_semantic_anchors": {
+      "verb": 0,
+      "subject": 0,
+      "commodity_object": 1
+    },
+    "held_out_sentence_level_semantic_validations": 0,
+    "model_count": 6,
+    "all_models_same_structural_score": true,
+    "verdict": "ORDERED_FORMULA_CONFIRMED_VSO_NOT_IDENTIFIED",
+    "interpretive_note": "The five-slot formula order is stable, but relabelling structural slots as V, S, or O leaves the same corpus score. The commodity sign in SYZa2 does not independently identify the other roles."
+  },
+  "roundel_a_audit": {
+    "roundel_records": 151,
+    "roundels_with_parsable_multisign_word": 61,
+    "conditional_opportunity_records": 61,
+    "first_multisign_words_beginning_a": {
+      "GOWC1A": "A-SA-SU-MA-I-SE",
+      "HTWC3024": "A-RA-TU-ME",
+      "MAWC5": "A-SA-DA-KA",
+      "ZAWC2": "A-TI-KA-A-DU-KO-MI"
+    },
+    "target_forms": {
+      "HTWC3024": "A-RA-TU-ME",
+      "GOWC1A": "A-SA-SU-MA-I-SE",
+      "MAWC5": "A-SA-DA-KA",
+      "ZAWC2": "A-TI-KA-A-DU-KO-MI"
+    },
+    "target_match_exact": true,
+    "target_sites": {
+      "GOWC1A": "GOURNIA",
+      "HTWC3024": "HAGHIA TRIADA",
+      "MAWC5": "MALIA",
+      "ZAWC2": "ZAKROS"
+    },
+    "independent_site_count": 4,
+    "raw_conditional_probability": 1.916241101455385e-06,
+    "selection_warning": "The 1/C(N_parsable,4) value conditions on the 61 roundels with a parsable first multi-sign word and was calculated after the four forms were noticed. There is no held-out roundel set and corpus completeness is source-dependent.",
+    "verdict": "EXPLORATORY_STRONG_PATTERN_NO_HELDOUT"
+  },
+  "acrophonic_audit": [
+    {
+      "logogram_label": "SA",
+      "linear_b_logogram_code": "AB31",
+      "proposed_syllabogram_code": "AB31",
+      "proposed_referent": "flax",
+      "proposed_initial": "sa-",
+      "matching_content_occurrences": 10,
+      "matching_documents": 6,
+      "observed_labels": "*330+SA;HIDE+SA+B;HIDE+SA+L;SA;SA+MU+KU;VIN+SA",
+      "r631_sigla_logogram_hits": 0,
+      "r631_sigla_sign_codes": "",
+      "verdict": "LABEL_COLLISION_NO_INDEPENDENT_ACROPHONIC_TEST",
+      "control_note": "Linear A label collides with the proposed one-sign syllabogram"
+    },
+    {
+      "logogram_label": "NI",
+      "linear_b_logogram_code": "AB30",
+      "proposed_syllabogram_code": "AB30",
+      "proposed_referent": "fig",
+      "proposed_initial": "ni-",
+      "matching_content_occurrences": 76,
+      "matching_documents": 67,
+      "observed_labels": "NI",
+      "r631_sigla_logogram_hits": 0,
+      "r631_sigla_sign_codes": "",
+      "verdict": "LABEL_COLLISION_NO_INDEPENDENT_ACROPHONIC_TEST",
+      "control_note": "later Cretan gloss nikyleon is external compatibility, not a Bronze Age control"
+    },
+    {
+      "logogram_label": "CROC",
+      "linear_b_logogram_code": "*144",
+      "proposed_syllabogram_code": "B33",
+      "proposed_referent": "saffron",
+      "proposed_initial": "ra3-",
+      "matching_content_occurrences": 0,
+      "matching_documents": 0,
+      "observed_labels": "",
+      "r631_sigla_logogram_hits": 0,
+      "r631_sigla_sign_codes": "",
+      "verdict": "NO_LINEAR_A_ATTESTATION_IN_BASELINE",
+      "control_note": "source says the pictogram is documented in Cretan Hieroglyphic, not Linear A"
+    },
+    {
+      "logogram_label": "OVIS",
+      "linear_b_logogram_code": "AB106",
+      "proposed_syllabogram_code": "AB21",
+      "proposed_referent": "sheep",
+      "proposed_initial": "qi-",
+      "matching_content_occurrences": 0,
+      "matching_documents": 0,
+      "observed_labels": "",
+      "r631_sigla_logogram_hits": 1,
+      "r631_sigla_sign_codes": "AB21F",
+      "verdict": "NO_LINEAR_A_ATTESTATION_IN_BASELINE",
+      "control_note": "no independently deciphered Minoan commodity word"
+    },
+    {
+      "logogram_label": "CAP",
+      "linear_b_logogram_code": "AB107",
+      "proposed_syllabogram_code": "AB22",
+      "proposed_referent": "goat",
+      "proposed_initial": "mi-?",
+      "matching_content_occurrences": 7,
+      "matching_documents": 5,
+      "observed_labels": "CAP;CAPM+KU",
+      "r631_sigla_logogram_hits": 1,
+      "r631_sigla_sign_codes": "AB22F",
+      "verdict": "LOGOGRAM_ATTESTED_NO_INDEPENDENT_MINOAN_WORD",
+      "control_note": "later Greek gloss miklas is external compatibility, not a Bronze Age control"
+    },
+    {
+      "logogram_label": "BOS",
+      "linear_b_logogram_code": "AB109",
+      "proposed_syllabogram_code": "AB23",
+      "proposed_referent": "ox",
+      "proposed_initial": "mu-",
+      "matching_content_occurrences": 1,
+      "matching_documents": 1,
+      "observed_labels": "GRA+BOSM",
+      "r631_sigla_logogram_hits": 0,
+      "r631_sigla_sign_codes": "",
+      "verdict": "LOGOGRAM_ATTESTED_NO_INDEPENDENT_MINOAN_WORD",
+      "control_note": "no independently deciphered Minoan commodity word"
+    },
+    {
+      "logogram_label": "SUS",
+      "linear_b_logogram_code": "AB108",
+      "proposed_syllabogram_code": "AB85",
+      "proposed_referent": "pig",
+      "proposed_initial": "au-",
+      "matching_content_occurrences": 0,
+      "matching_documents": 0,
+      "observed_labels": "",
+      "r631_sigla_logogram_hits": 0,
+      "r631_sigla_sign_codes": "",
+      "verdict": "NO_LINEAR_A_ATTESTATION_IN_BASELINE",
+      "control_note": "no independently deciphered Minoan commodity word"
+    },
+    {
+      "logogram_label": "FAR",
+      "linear_b_logogram_code": "AB129",
+      "proposed_syllabogram_code": "AB65",
+      "proposed_referent": "flour?",
+      "proposed_initial": "ju-?",
+      "matching_content_occurrences": 0,
+      "matching_documents": 0,
+      "observed_labels": "",
+      "r631_sigla_logogram_hits": 0,
+      "r631_sigla_sign_codes": "",
+      "verdict": "NO_LINEAR_A_ATTESTATION_IN_BASELINE",
+      "control_note": "commodity identification and proposed initial are both uncertain"
+    }
+  ],
+  "acrophonic_interpretive_boundary": "The source itself describes pictographic and acrophonic origins as increasingly speculative. The r631 source overlay adds AB21f and AB22f logogram attestations, but supplies no independently known Minoan commodity word with which to test qi- or mi-.",
+  "global_heldout_affix_control": {
+    "registered_tests": 100,
+    "productivity_gates_passed": 0,
+    "prefix_a": {
+      "orientation": "prefix",
+      "affix": "A",
+      "types": "111",
+      "fold_trials": "99",
+      "fold_successes": "32",
+      "success_folds": "5",
+      "success_sites": "10",
+      "site_trials": "99",
+      "site_successes": "28",
+      "site_success_sites": "10",
+      "p_productivity": "0.07315853682926342",
+      "q_productivity": "1.0",
+      "productivity_gate": "False"
+    },
+    "verdict": "NO_GENERAL_HELDOUT_AFFIX_PRODUCTIVITY"
+  },
+  "promotion_verdict": "NO_LEXICAL_PHONETIC_GRAMMATICAL_OR_LANGUAGE_FAMILY_PROMOTION",
+  "research_verdict": "Formal shared sequences and the ordered offering-formula skeleton reproduce. The four-site roundel A-pattern is a strong exploratory lead. None has an independent held-out semantic identification."
+}

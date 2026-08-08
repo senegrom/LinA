@@ -1,0 +1,2489 @@
+{
+  "round": "r632",
+  "generator": "analysis/r632_downstream_prediction_adjudication.py",
+  "baseline": "data/lineara.xyz/inscriptions.json",
+  "public_delta": "reports/r617_corpus_delta.json",
+  "thera_overlay": "reports/r631/sigla_thera_overlay.json",
+  "axes": [
+    "public",
+    "sigla",
+    "combined"
+  ],
+  "public_application": {
+    "text_records_changed": 6,
+    "token_positions_changed": 6,
+    "metadata_fields_changed": 53,
+    "added_records": 0,
+    "removed_records": 0,
+    "changed_positions": [
+      {
+        "record_id": "HT107",
+        "normalised_position": 4,
+        "raw_position": 7,
+        "before": "84",
+        "after": "86",
+        "raw_before": "84"
+      },
+      {
+        "record_id": "HT119",
+        "normalised_position": 3,
+        "raw_position": 4,
+        "before": "67",
+        "after": "68",
+        "raw_before": "67"
+      },
+      {
+        "record_id": "HT127b",
+        "normalised_position": 18,
+        "raw_position": 27,
+        "before": "291",
+        "after": "292",
+        "raw_before": "291"
+      },
+      {
+        "record_id": "HT131b",
+        "normalised_position": 8,
+        "raw_position": 13,
+        "before": "451",
+        "after": "452",
+        "raw_before": "451"
+      },
+      {
+        "record_id": "HT67",
+        "normalised_position": 3,
+        "raw_position": 5,
+        "before": "402",
+        "after": "420",
+        "raw_before": "402"
+      },
+      {
+        "record_id": "TY2",
+        "normalised_position": 15,
+        "raw_position": 22,
+        "before": "82",
+        "after": "84",
+        "raw_before": "82"
+      }
+    ],
+    "metadata_changes": [
+      {
+        "record_id": "HTWd1617",
+        "field": "support",
+        "before": "Tablet",
+        "after": "Nodule"
+      },
+      {
+        "record_id": "HTWd1663",
+        "field": "support",
+        "before": "Tablet",
+        "after": "Nodule"
+      },
+      {
+        "record_id": "PH10",
+        "field": "support",
+        "before": "Label",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "PH25",
+        "field": "support",
+        "before": "Label",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "PHWg45",
+        "field": "support",
+        "before": "Tablet",
+        "after": "Nodule"
+      },
+      {
+        "record_id": "SAMWe4",
+        "field": "support",
+        "before": "Tablet",
+        "after": "Nodule"
+      },
+      {
+        "record_id": "ZA10a",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA10b",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA11a",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA11b",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA12a",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA12b",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA13",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA14",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA15a",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA15b",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA16",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA17",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA18a",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA18b",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA19",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA1a",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA1b",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA20",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA21a",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA21b",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA22",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA23",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA24a",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA24b",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA25",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA26a",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA26b",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA27",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA28",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA29",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA30",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA31",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA32",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA33",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA4a",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA4b",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA5a",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA5b",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA6a",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA6b",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA7a",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA7b",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA8",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZA9",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Tablet"
+      },
+      {
+        "record_id": "ZAZb3",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Clay vessel"
+      },
+      {
+        "record_id": "ZAZb34",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Clay vessel"
+      },
+      {
+        "record_id": "ZAZb39",
+        "field": "support",
+        "before": "Stone vessel",
+        "after": "Clay vessel"
+      }
+    ],
+    "line_or_token_topology_changed": false
+  },
+  "thera_changes": [
+    {
+      "physical_object_id": "THE10",
+      "legacy_id": "THEfr.1",
+      "before": [
+        "KI"
+      ],
+      "after": [
+        "KI"
+      ],
+      "reconciliation": "EXACT_TRANSCRIPTION_AGREEMENT"
+    },
+    {
+      "physical_object_id": "THE11",
+      "legacy_id": "THEfr.2",
+      "before": [
+        "OLE"
+      ],
+      "after": [
+        "A614",
+        "ERASURE_UNKNOWN"
+      ],
+      "reconciliation": "SUBSTANTIVE_TRANSCRIPTION_CONFLICT"
+    },
+    {
+      "physical_object_id": "THE12",
+      "legacy_id": "THEfr.3",
+      "before": [
+        "OLE"
+      ],
+      "after": [
+        "AB22f"
+      ],
+      "reconciliation": "SUBSTANTIVE_TRANSCRIPTION_CONFLICT"
+    },
+    {
+      "physical_object_id": "THE7",
+      "legacy_id": "THEtab.4",
+      "before": [
+        "CAP",
+        "7",
+        "\n",
+        "CAP",
+        "46"
+      ],
+      "after": [
+        "UNKNOWN",
+        "AB21f",
+        "\n",
+        "UNKNOWN"
+      ],
+      "reconciliation": "CONFLICT_AND_ONE_TO_MANY_SPLIT"
+    },
+    {
+      "physical_object_id": "THE8",
+      "legacy_id": "THEtab.6",
+      "before": [
+        "10",
+        "\n",
+        "*801",
+        "200"
+      ],
+      "after": [
+        "RO",
+        "A559",
+        "A534c"
+      ],
+      "reconciliation": "SUBSTANTIVE_TRANSCRIPTION_CONFLICT"
+    },
+    {
+      "physical_object_id": "THE9",
+      "legacy_id": "THEtab.5",
+      "before": [
+        "𐄁",
+        "TE-ME-DA-I"
+      ],
+      "after": [
+        "TE-MU-SA-SE"
+      ],
+      "reconciliation": "SUBSTANTIVE_TRANSCRIPTION_CONFLICT"
+    }
+  ],
+  "inventories": {
+    "baseline": {
+      "records": 1721,
+      "all_token_occurrences": 6443,
+      "all_token_types": 1440,
+      "lexical_occurrences": 3626,
+      "lexical_types": 1252,
+      "word_occurrences": 1381,
+      "word_types": 995,
+      "numeral_tokens": 1304,
+      "numeral_value_sum": "36665",
+      "terminal_je_occurrences": 8,
+      "terminal_je_types": 7,
+      "ending_counts": {
+        "*118": 18,
+        "*188": 2,
+        "*21F": 4,
+        "*22M": 1,
+        "*28B": 1,
+        "*301": 8,
+        "*304": 2,
+        "*304+PA": 1,
+        "*305": 5,
+        "*306": 3,
+        "*307": 1,
+        "*308": 2,
+        "*310": 2,
+        "*312": 1,
+        "*314": 1,
+        "*317": 1,
+        "*321": 4,
+        "*325": 1,
+        "*328": 1,
+        "*329": 2,
+        "*331": 2,
+        "*344": 1,
+        "*345": 1,
+        "*350": 1,
+        "*351": 1,
+        "*353": 1,
+        "*354": 1,
+        "*361": 1,
+        "*362": 1,
+        "*363": 1,
+        "*47": 2,
+        "*49": 3,
+        "*516": 1,
+        "*82": 1,
+        "*86": 2,
+        "*904": 1,
+        "*906": 1,
+        "A": 8,
+        "AROM": 5,
+        "CYP": 5,
+        "CYP+D": 3,
+        "CYP+E": 1,
+        "DA": 23,
+        "DE": 12,
+        "DI": 27,
+        "DU": 26,
+        "E": 11,
+        "GRA+F": 1,
+        "GRA+PA": 3,
+        "GRA+QE": 1,
+        "HIDE": 1,
+        "HIDE+B": 1,
+        "I": 22,
+        "JA": 65,
+        "JE": 8,
+        "JU": 17,
+        "KA": 35,
+        "KE": 7,
+        "KI": 24,
+        "KO": 2,
+        "KU": 14,
+        "MA": 32,
+        "ME": 26,
+        "MI": 33,
+        "MU": 6,
+        "NA": 54,
+        "NE": 35,
+        "NI": 23,
+        "NU": 22,
+        "O": 2,
+        "OLE": 1,
+        "OLE+MI": 1,
+        "OLIV": 2,
+        "PA": 25,
+        "PA3": 12,
+        "PI": 13,
+        "PO": 1,
+        "PU": 9,
+        "PU2": 4,
+        "QA": 5,
+        "QE": 9,
+        "RA": 48,
+        "RA+KA": 1,
+        "RA2": 39,
+        "RE": 58,
+        "RI": 19,
+        "RO": 78,
+        "RU": 36,
+        "SA": 19,
+        "SE": 31,
+        "SI": 36,
+        "SU": 16,
+        "TA": 37,
+        "TA2": 10,
+        "TE": 56,
+        "TI": 49,
+        "TO": 4,
+        "TU": 24,
+        "U": 12,
+        "VIN": 9,
+        "VIN+TE": 1,
+        "VIR": 1,
+        "VIR+*307": 1,
+        "VIR+KA": 1,
+        "VS": 30,
+        "WA": 9,
+        "WI": 8,
+        "ZA": 22,
+        "ZU": 6
+      },
+      "formula_inventory": {
+        "documents": 16,
+        "comparisons": 50,
+        "inversions": 0,
+        "document_ids": [
+          "APZa2",
+          "IOZa15",
+          "IOZa16",
+          "IOZa2",
+          "IOZa6",
+          "IOZa9",
+          "KOZa1",
+          "PKZa11",
+          "PKZa12",
+          "PKZa27",
+          "PKZa8",
+          "PSZa2",
+          "SYZa2",
+          "SYZa3",
+          "TLZa1",
+          "VRYZa1"
+        ]
+      }
+    },
+    "public": {
+      "records": 1721,
+      "all_token_occurrences": 6443,
+      "all_token_types": 1441,
+      "lexical_occurrences": 3626,
+      "lexical_types": 1252,
+      "word_occurrences": 1381,
+      "word_types": 995,
+      "numeral_tokens": 1304,
+      "numeral_value_sum": "36690",
+      "terminal_je_occurrences": 8,
+      "terminal_je_types": 7,
+      "ending_counts": {
+        "*118": 18,
+        "*188": 2,
+        "*21F": 4,
+        "*22M": 1,
+        "*28B": 1,
+        "*301": 8,
+        "*304": 2,
+        "*304+PA": 1,
+        "*305": 5,
+        "*306": 3,
+        "*307": 1,
+        "*308": 2,
+        "*310": 2,
+        "*312": 1,
+        "*314": 1,
+        "*317": 1,
+        "*321": 4,
+        "*325": 1,
+        "*328": 1,
+        "*329": 2,
+        "*331": 2,
+        "*344": 1,
+        "*345": 1,
+        "*350": 1,
+        "*351": 1,
+        "*353": 1,
+        "*354": 1,
+        "*361": 1,
+        "*362": 1,
+        "*363": 1,
+        "*47": 2,
+        "*49": 3,
+        "*516": 1,
+        "*82": 1,
+        "*86": 2,
+        "*904": 1,
+        "*906": 1,
+        "A": 8,
+        "AROM": 5,
+        "CYP": 5,
+        "CYP+D": 3,
+        "CYP+E": 1,
+        "DA": 23,
+        "DE": 12,
+        "DI": 27,
+        "DU": 26,
+        "E": 11,
+        "GRA+F": 1,
+        "GRA+PA": 3,
+        "GRA+QE": 1,
+        "HIDE": 1,
+        "HIDE+B": 1,
+        "I": 22,
+        "JA": 65,
+        "JE": 8,
+        "JU": 17,
+        "KA": 35,
+        "KE": 7,
+        "KI": 24,
+        "KO": 2,
+        "KU": 14,
+        "MA": 32,
+        "ME": 26,
+        "MI": 33,
+        "MU": 6,
+        "NA": 54,
+        "NE": 35,
+        "NI": 23,
+        "NU": 22,
+        "O": 2,
+        "OLE": 1,
+        "OLE+MI": 1,
+        "OLIV": 2,
+        "PA": 25,
+        "PA3": 12,
+        "PI": 13,
+        "PO": 1,
+        "PU": 9,
+        "PU2": 4,
+        "QA": 5,
+        "QE": 9,
+        "RA": 48,
+        "RA+KA": 1,
+        "RA2": 39,
+        "RE": 58,
+        "RI": 19,
+        "RO": 78,
+        "RU": 36,
+        "SA": 19,
+        "SE": 31,
+        "SI": 36,
+        "SU": 16,
+        "TA": 37,
+        "TA2": 10,
+        "TE": 56,
+        "TI": 49,
+        "TO": 4,
+        "TU": 24,
+        "U": 12,
+        "VIN": 9,
+        "VIN+TE": 1,
+        "VIR": 1,
+        "VIR+*307": 1,
+        "VIR+KA": 1,
+        "VS": 30,
+        "WA": 9,
+        "WI": 8,
+        "ZA": 22,
+        "ZU": 6
+      },
+      "formula_inventory": {
+        "documents": 16,
+        "comparisons": 50,
+        "inversions": 0,
+        "document_ids": [
+          "APZa2",
+          "IOZa15",
+          "IOZa16",
+          "IOZa2",
+          "IOZa6",
+          "IOZa9",
+          "KOZa1",
+          "PKZa11",
+          "PKZa12",
+          "PKZa27",
+          "PKZa8",
+          "PSZa2",
+          "SYZa2",
+          "SYZa3",
+          "TLZa1",
+          "VRYZa1"
+        ]
+      }
+    },
+    "sigla": {
+      "records": 1721,
+      "all_token_occurrences": 6442,
+      "all_token_types": 1445,
+      "lexical_occurrences": 3630,
+      "lexical_types": 1258,
+      "word_occurrences": 1381,
+      "word_types": 995,
+      "numeral_tokens": 1300,
+      "numeral_value_sum": "36402",
+      "terminal_je_occurrences": 8,
+      "terminal_je_types": 7,
+      "ending_counts": {
+        "*118": 18,
+        "*188": 2,
+        "*21F": 4,
+        "*22M": 1,
+        "*28B": 1,
+        "*301": 8,
+        "*304": 2,
+        "*304+PA": 1,
+        "*305": 5,
+        "*306": 3,
+        "*307": 1,
+        "*308": 2,
+        "*310": 2,
+        "*312": 1,
+        "*314": 1,
+        "*317": 1,
+        "*321": 4,
+        "*325": 1,
+        "*328": 1,
+        "*329": 2,
+        "*331": 2,
+        "*344": 1,
+        "*345": 1,
+        "*350": 1,
+        "*351": 1,
+        "*353": 1,
+        "*354": 1,
+        "*361": 1,
+        "*362": 1,
+        "*363": 1,
+        "*47": 2,
+        "*49": 3,
+        "*516": 1,
+        "*82": 1,
+        "*86": 2,
+        "*904": 1,
+        "*906": 1,
+        "A": 8,
+        "AROM": 5,
+        "CYP": 5,
+        "CYP+D": 3,
+        "CYP+E": 1,
+        "DA": 23,
+        "DE": 12,
+        "DI": 27,
+        "DU": 26,
+        "E": 11,
+        "GRA+F": 1,
+        "GRA+PA": 3,
+        "GRA+QE": 1,
+        "HIDE": 1,
+        "HIDE+B": 1,
+        "I": 21,
+        "JA": 65,
+        "JE": 8,
+        "JU": 17,
+        "KA": 35,
+        "KE": 7,
+        "KI": 24,
+        "KO": 2,
+        "KU": 14,
+        "MA": 32,
+        "ME": 26,
+        "MI": 33,
+        "MU": 6,
+        "NA": 54,
+        "NE": 35,
+        "NI": 23,
+        "NU": 22,
+        "O": 2,
+        "OLE": 1,
+        "OLE+MI": 1,
+        "OLIV": 2,
+        "PA": 25,
+        "PA3": 12,
+        "PI": 13,
+        "PO": 1,
+        "PU": 9,
+        "PU2": 4,
+        "QA": 5,
+        "QE": 9,
+        "RA": 48,
+        "RA+KA": 1,
+        "RA2": 39,
+        "RE": 58,
+        "RI": 19,
+        "RO": 78,
+        "RU": 36,
+        "SA": 19,
+        "SE": 32,
+        "SI": 36,
+        "SU": 16,
+        "TA": 37,
+        "TA2": 10,
+        "TE": 56,
+        "TI": 49,
+        "TO": 4,
+        "TU": 24,
+        "U": 12,
+        "VIN": 9,
+        "VIN+TE": 1,
+        "VIR": 1,
+        "VIR+*307": 1,
+        "VIR+KA": 1,
+        "VS": 30,
+        "WA": 9,
+        "WI": 8,
+        "ZA": 22,
+        "ZU": 6
+      },
+      "formula_inventory": {
+        "documents": 16,
+        "comparisons": 50,
+        "inversions": 0,
+        "document_ids": [
+          "APZa2",
+          "IOZa15",
+          "IOZa16",
+          "IOZa2",
+          "IOZa6",
+          "IOZa9",
+          "KOZa1",
+          "PKZa11",
+          "PKZa12",
+          "PKZa27",
+          "PKZa8",
+          "PSZa2",
+          "SYZa2",
+          "SYZa3",
+          "TLZa1",
+          "VRYZa1"
+        ]
+      }
+    },
+    "combined": {
+      "records": 1721,
+      "all_token_occurrences": 6442,
+      "all_token_types": 1446,
+      "lexical_occurrences": 3630,
+      "lexical_types": 1258,
+      "word_occurrences": 1381,
+      "word_types": 995,
+      "numeral_tokens": 1300,
+      "numeral_value_sum": "36427",
+      "terminal_je_occurrences": 8,
+      "terminal_je_types": 7,
+      "ending_counts": {
+        "*118": 18,
+        "*188": 2,
+        "*21F": 4,
+        "*22M": 1,
+        "*28B": 1,
+        "*301": 8,
+        "*304": 2,
+        "*304+PA": 1,
+        "*305": 5,
+        "*306": 3,
+        "*307": 1,
+        "*308": 2,
+        "*310": 2,
+        "*312": 1,
+        "*314": 1,
+        "*317": 1,
+        "*321": 4,
+        "*325": 1,
+        "*328": 1,
+        "*329": 2,
+        "*331": 2,
+        "*344": 1,
+        "*345": 1,
+        "*350": 1,
+        "*351": 1,
+        "*353": 1,
+        "*354": 1,
+        "*361": 1,
+        "*362": 1,
+        "*363": 1,
+        "*47": 2,
+        "*49": 3,
+        "*516": 1,
+        "*82": 1,
+        "*86": 2,
+        "*904": 1,
+        "*906": 1,
+        "A": 8,
+        "AROM": 5,
+        "CYP": 5,
+        "CYP+D": 3,
+        "CYP+E": 1,
+        "DA": 23,
+        "DE": 12,
+        "DI": 27,
+        "DU": 26,
+        "E": 11,
+        "GRA+F": 1,
+        "GRA+PA": 3,
+        "GRA+QE": 1,
+        "HIDE": 1,
+        "HIDE+B": 1,
+        "I": 21,
+        "JA": 65,
+        "JE": 8,
+        "JU": 17,
+        "KA": 35,
+        "KE": 7,
+        "KI": 24,
+        "KO": 2,
+        "KU": 14,
+        "MA": 32,
+        "ME": 26,
+        "MI": 33,
+        "MU": 6,
+        "NA": 54,
+        "NE": 35,
+        "NI": 23,
+        "NU": 22,
+        "O": 2,
+        "OLE": 1,
+        "OLE+MI": 1,
+        "OLIV": 2,
+        "PA": 25,
+        "PA3": 12,
+        "PI": 13,
+        "PO": 1,
+        "PU": 9,
+        "PU2": 4,
+        "QA": 5,
+        "QE": 9,
+        "RA": 48,
+        "RA+KA": 1,
+        "RA2": 39,
+        "RE": 58,
+        "RI": 19,
+        "RO": 78,
+        "RU": 36,
+        "SA": 19,
+        "SE": 32,
+        "SI": 36,
+        "SU": 16,
+        "TA": 37,
+        "TA2": 10,
+        "TE": 56,
+        "TI": 49,
+        "TO": 4,
+        "TU": 24,
+        "U": 12,
+        "VIN": 9,
+        "VIN+TE": 1,
+        "VIR": 1,
+        "VIR+*307": 1,
+        "VIR+KA": 1,
+        "VS": 30,
+        "WA": 9,
+        "WI": 8,
+        "ZA": 22,
+        "ZU": 6
+      },
+      "formula_inventory": {
+        "documents": 16,
+        "comparisons": 50,
+        "inversions": 0,
+        "document_ids": [
+          "APZa2",
+          "IOZa15",
+          "IOZa16",
+          "IOZa2",
+          "IOZa6",
+          "IOZa9",
+          "KOZa1",
+          "PKZa11",
+          "PKZa12",
+          "PKZa27",
+          "PKZa8",
+          "PSZa2",
+          "SYZa2",
+          "SYZa3",
+          "TLZa1",
+          "VRYZa1"
+        ]
+      }
+    }
+  },
+  "ending_deltas": {
+    "I": -1,
+    "SE": 1
+  },
+  "affected_tokens": [
+    {
+      "axis": "public",
+      "token_class": "all",
+      "token": "291",
+      "baseline_count": 1,
+      "candidate_count": 0,
+      "delta": -1
+    },
+    {
+      "axis": "public",
+      "token_class": "all",
+      "token": "292",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "public",
+      "token_class": "all",
+      "token": "402",
+      "baseline_count": 1,
+      "candidate_count": 0,
+      "delta": -1
+    },
+    {
+      "axis": "public",
+      "token_class": "all",
+      "token": "420",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "public",
+      "token_class": "all",
+      "token": "451",
+      "baseline_count": 1,
+      "candidate_count": 0,
+      "delta": -1
+    },
+    {
+      "axis": "public",
+      "token_class": "all",
+      "token": "452",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "public",
+      "token_class": "all",
+      "token": "67",
+      "baseline_count": 1,
+      "candidate_count": 0,
+      "delta": -1
+    },
+    {
+      "axis": "public",
+      "token_class": "all",
+      "token": "68",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "public",
+      "token_class": "all",
+      "token": "82",
+      "baseline_count": 2,
+      "candidate_count": 1,
+      "delta": -1
+    },
+    {
+      "axis": "public",
+      "token_class": "all",
+      "token": "86",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "sigla",
+      "token_class": "all",
+      "token": "*801",
+      "baseline_count": 1,
+      "candidate_count": 0,
+      "delta": -1
+    },
+    {
+      "axis": "sigla",
+      "token_class": "all",
+      "token": "10",
+      "baseline_count": 70,
+      "candidate_count": 69,
+      "delta": -1
+    },
+    {
+      "axis": "sigla",
+      "token_class": "all",
+      "token": "200",
+      "baseline_count": 3,
+      "candidate_count": 2,
+      "delta": -1
+    },
+    {
+      "axis": "sigla",
+      "token_class": "all",
+      "token": "46",
+      "baseline_count": 1,
+      "candidate_count": 0,
+      "delta": -1
+    },
+    {
+      "axis": "sigla",
+      "token_class": "all",
+      "token": "7",
+      "baseline_count": 30,
+      "candidate_count": 29,
+      "delta": -1
+    },
+    {
+      "axis": "sigla",
+      "token_class": "all",
+      "token": "A534C",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "sigla",
+      "token_class": "all",
+      "token": "A559",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "sigla",
+      "token_class": "all",
+      "token": "A614",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "sigla",
+      "token_class": "all",
+      "token": "AB21F",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "sigla",
+      "token_class": "all",
+      "token": "AB22F",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "sigla",
+      "token_class": "all",
+      "token": "CAP",
+      "baseline_count": 5,
+      "candidate_count": 3,
+      "delta": -2
+    },
+    {
+      "axis": "sigla",
+      "token_class": "all",
+      "token": "ERASURE_UNKNOWN",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "sigla",
+      "token_class": "all",
+      "token": "OLE",
+      "baseline_count": 22,
+      "candidate_count": 20,
+      "delta": -2
+    },
+    {
+      "axis": "sigla",
+      "token_class": "all",
+      "token": "RO",
+      "baseline_count": 95,
+      "candidate_count": 96,
+      "delta": 1
+    },
+    {
+      "axis": "sigla",
+      "token_class": "all",
+      "token": "TE-ME-DA-I",
+      "baseline_count": 1,
+      "candidate_count": 0,
+      "delta": -1
+    },
+    {
+      "axis": "sigla",
+      "token_class": "all",
+      "token": "TE-MU-SA-SE",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "sigla",
+      "token_class": "all",
+      "token": "UNKNOWN",
+      "baseline_count": 0,
+      "candidate_count": 2,
+      "delta": 2
+    },
+    {
+      "axis": "sigla",
+      "token_class": "all",
+      "token": "𐄁",
+      "baseline_count": 468,
+      "candidate_count": 467,
+      "delta": -1
+    },
+    {
+      "axis": "sigla",
+      "token_class": "lexical",
+      "token": "*801",
+      "baseline_count": 1,
+      "candidate_count": 0,
+      "delta": -1
+    },
+    {
+      "axis": "sigla",
+      "token_class": "lexical",
+      "token": "A534C",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "sigla",
+      "token_class": "lexical",
+      "token": "A559",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "sigla",
+      "token_class": "lexical",
+      "token": "A614",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "sigla",
+      "token_class": "lexical",
+      "token": "AB21F",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "sigla",
+      "token_class": "lexical",
+      "token": "AB22F",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "sigla",
+      "token_class": "lexical",
+      "token": "CAP",
+      "baseline_count": 5,
+      "candidate_count": 3,
+      "delta": -2
+    },
+    {
+      "axis": "sigla",
+      "token_class": "lexical",
+      "token": "ERASURE_UNKNOWN",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "sigla",
+      "token_class": "lexical",
+      "token": "OLE",
+      "baseline_count": 22,
+      "candidate_count": 20,
+      "delta": -2
+    },
+    {
+      "axis": "sigla",
+      "token_class": "lexical",
+      "token": "RO",
+      "baseline_count": 95,
+      "candidate_count": 96,
+      "delta": 1
+    },
+    {
+      "axis": "sigla",
+      "token_class": "lexical",
+      "token": "TE-ME-DA-I",
+      "baseline_count": 1,
+      "candidate_count": 0,
+      "delta": -1
+    },
+    {
+      "axis": "sigla",
+      "token_class": "lexical",
+      "token": "TE-MU-SA-SE",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "sigla",
+      "token_class": "lexical",
+      "token": "UNKNOWN",
+      "baseline_count": 0,
+      "candidate_count": 2,
+      "delta": 2
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "*801",
+      "baseline_count": 1,
+      "candidate_count": 0,
+      "delta": -1
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "10",
+      "baseline_count": 70,
+      "candidate_count": 69,
+      "delta": -1
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "200",
+      "baseline_count": 3,
+      "candidate_count": 2,
+      "delta": -1
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "291",
+      "baseline_count": 1,
+      "candidate_count": 0,
+      "delta": -1
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "292",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "402",
+      "baseline_count": 1,
+      "candidate_count": 0,
+      "delta": -1
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "420",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "451",
+      "baseline_count": 1,
+      "candidate_count": 0,
+      "delta": -1
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "452",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "46",
+      "baseline_count": 1,
+      "candidate_count": 0,
+      "delta": -1
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "67",
+      "baseline_count": 1,
+      "candidate_count": 0,
+      "delta": -1
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "68",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "7",
+      "baseline_count": 30,
+      "candidate_count": 29,
+      "delta": -1
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "82",
+      "baseline_count": 2,
+      "candidate_count": 1,
+      "delta": -1
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "86",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "A534C",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "A559",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "A614",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "AB21F",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "AB22F",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "CAP",
+      "baseline_count": 5,
+      "candidate_count": 3,
+      "delta": -2
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "ERASURE_UNKNOWN",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "OLE",
+      "baseline_count": 22,
+      "candidate_count": 20,
+      "delta": -2
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "RO",
+      "baseline_count": 95,
+      "candidate_count": 96,
+      "delta": 1
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "TE-ME-DA-I",
+      "baseline_count": 1,
+      "candidate_count": 0,
+      "delta": -1
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "TE-MU-SA-SE",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "UNKNOWN",
+      "baseline_count": 0,
+      "candidate_count": 2,
+      "delta": 2
+    },
+    {
+      "axis": "combined",
+      "token_class": "all",
+      "token": "𐄁",
+      "baseline_count": 468,
+      "candidate_count": 467,
+      "delta": -1
+    },
+    {
+      "axis": "combined",
+      "token_class": "lexical",
+      "token": "*801",
+      "baseline_count": 1,
+      "candidate_count": 0,
+      "delta": -1
+    },
+    {
+      "axis": "combined",
+      "token_class": "lexical",
+      "token": "A534C",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "combined",
+      "token_class": "lexical",
+      "token": "A559",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "combined",
+      "token_class": "lexical",
+      "token": "A614",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "combined",
+      "token_class": "lexical",
+      "token": "AB21F",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "combined",
+      "token_class": "lexical",
+      "token": "AB22F",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "combined",
+      "token_class": "lexical",
+      "token": "CAP",
+      "baseline_count": 5,
+      "candidate_count": 3,
+      "delta": -2
+    },
+    {
+      "axis": "combined",
+      "token_class": "lexical",
+      "token": "ERASURE_UNKNOWN",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "combined",
+      "token_class": "lexical",
+      "token": "OLE",
+      "baseline_count": 22,
+      "candidate_count": 20,
+      "delta": -2
+    },
+    {
+      "axis": "combined",
+      "token_class": "lexical",
+      "token": "RO",
+      "baseline_count": 95,
+      "candidate_count": 96,
+      "delta": 1
+    },
+    {
+      "axis": "combined",
+      "token_class": "lexical",
+      "token": "TE-ME-DA-I",
+      "baseline_count": 1,
+      "candidate_count": 0,
+      "delta": -1
+    },
+    {
+      "axis": "combined",
+      "token_class": "lexical",
+      "token": "TE-MU-SA-SE",
+      "baseline_count": 0,
+      "candidate_count": 1,
+      "delta": 1
+    },
+    {
+      "axis": "combined",
+      "token_class": "lexical",
+      "token": "UNKNOWN",
+      "baseline_count": 0,
+      "candidate_count": 2,
+      "delta": 2
+    }
+  ],
+  "adjudication": {
+    "closure": {
+      "baseline": {
+        "full": {
+          "local": {
+            "closed": 12,
+            "testable": 24,
+            "rate": 0.5
+          },
+          "structural": {
+            "closed": 16,
+            "testable": 26,
+            "rate": 0.6153846153846154
+          }
+        },
+        "half": {
+          "local": {
+            "closed": 12,
+            "testable": 24,
+            "rate": 0.5
+          },
+          "structural": {
+            "closed": 16,
+            "testable": 26,
+            "rate": 0.6153846153846154
+          }
+        },
+        "int": {
+          "local": {
+            "closed": 11,
+            "testable": 24,
+            "rate": 0.45833333333333337
+          },
+          "structural": {
+            "closed": 15,
+            "testable": 26,
+            "rate": 0.576923076923077
+          }
+        }
+      },
+      "public": {
+        "full": {
+          "local": {
+            "closed": 13,
+            "testable": 24,
+            "rate": 0.5416666666666666
+          },
+          "structural": {
+            "closed": 17,
+            "testable": 27,
+            "rate": 0.6296296296296297
+          }
+        },
+        "half": {
+          "local": {
+            "closed": 13,
+            "testable": 24,
+            "rate": 0.5416666666666666
+          },
+          "structural": {
+            "closed": 17,
+            "testable": 27,
+            "rate": 0.6296296296296297
+          }
+        },
+        "int": {
+          "local": {
+            "closed": 12,
+            "testable": 24,
+            "rate": 0.5
+          },
+          "structural": {
+            "closed": 16,
+            "testable": 27,
+            "rate": 0.5925925925925926
+          }
+        }
+      },
+      "combined": {
+        "full": {
+          "local": {
+            "closed": 13,
+            "testable": 24,
+            "rate": 0.5416666666666666
+          },
+          "structural": {
+            "closed": 17,
+            "testable": 27,
+            "rate": 0.6296296296296297
+          }
+        },
+        "half": {
+          "local": {
+            "closed": 13,
+            "testable": 24,
+            "rate": 0.5416666666666666
+          },
+          "structural": {
+            "closed": 17,
+            "testable": 27,
+            "rate": 0.6296296296296297
+          }
+        },
+        "int": {
+          "local": {
+            "closed": 12,
+            "testable": 24,
+            "rate": 0.5
+          },
+          "structural": {
+            "closed": 16,
+            "testable": 27,
+            "rate": 0.5925925925925926
+          }
+        }
+      },
+      "public_section_changes": [
+        {
+          "key": "HT119#1",
+          "before": {
+            "key": "HT119#1",
+            "record_id": "HT119",
+            "kuro": "160",
+            "computed_sum": "158",
+            "residual_sum_minus_total": "-2",
+            "verdict": "MISMATCH",
+            "damaged": false,
+            "model": "local"
+          },
+          "after": {
+            "key": "HT119#1",
+            "record_id": "HT119",
+            "kuro": "160",
+            "computed_sum": "159",
+            "residual_sum_minus_total": "-1",
+            "verdict": "NEAR-FRAC",
+            "damaged": false,
+            "model": "local"
+          }
+        },
+        {
+          "key": "HT127b#2",
+          "before": {
+            "key": "HT127b#2",
+            "record_id": "HT127b",
+            "kuro": "291",
+            "computed_sum": "292",
+            "residual_sum_minus_total": "1",
+            "verdict": "NEAR-FRAC",
+            "damaged": false,
+            "model": "grand"
+          },
+          "after": {
+            "key": "HT127b#2",
+            "record_id": "HT127b",
+            "kuro": "292",
+            "computed_sum": "292",
+            "residual_sum_minus_total": "0",
+            "verdict": "EXACT",
+            "damaged": false,
+            "model": "grand"
+          }
+        },
+        {
+          "key": "HT67#1",
+          "before": {
+            "key": "HT67#1",
+            "record_id": "HT67",
+            "kuro": "402",
+            "computed_sum": null,
+            "residual_sum_minus_total": null,
+            "verdict": "NO-ITEMS",
+            "damaged": true,
+            "model": "local"
+          },
+          "after": {
+            "key": "HT67#1",
+            "record_id": "HT67",
+            "kuro": "420",
+            "computed_sum": null,
+            "residual_sum_minus_total": null,
+            "verdict": "NO-ITEMS",
+            "damaged": true,
+            "model": "local"
+          }
+        },
+        {
+          "key": "ZA15b#1",
+          "before": null,
+          "after": {
+            "key": "ZA15b#1",
+            "record_id": "ZA15b",
+            "kuro": "78",
+            "computed_sum": "3",
+            "residual_sum_minus_total": "-75",
+            "verdict": "MISMATCH",
+            "damaged": false,
+            "model": "column"
+          }
+        }
+      ]
+    },
+    "damaged_blocks": {
+      "baseline": {
+        "computable_sections": 4,
+        "positive_residuals": 4,
+        "rows": [
+          {
+            "key": "HT46a#1",
+            "record_id": "HT46a",
+            "kuro": "87/2",
+            "surviving_sum": "1",
+            "loss_residual": "85/2",
+            "positive": true,
+            "model": "local"
+          },
+          {
+            "key": "HT100#1",
+            "record_id": "HT100",
+            "kuro": "97",
+            "surviving_sum": "93",
+            "loss_residual": "4",
+            "positive": true,
+            "model": "local"
+          },
+          {
+            "key": "HT109#1",
+            "record_id": "HT109",
+            "kuro": "129",
+            "surviving_sum": "8",
+            "loss_residual": "121",
+            "positive": true,
+            "model": "local"
+          },
+          {
+            "key": "HT127b#1",
+            "record_id": "HT127b",
+            "kuro": "156",
+            "surviving_sum": "13",
+            "loss_residual": "143",
+            "positive": true,
+            "model": "local"
+          }
+        ]
+      },
+      "public": {
+        "computable_sections": 4,
+        "positive_residuals": 4,
+        "rows": [
+          {
+            "key": "HT46a#1",
+            "record_id": "HT46a",
+            "kuro": "87/2",
+            "surviving_sum": "1",
+            "loss_residual": "85/2",
+            "positive": true,
+            "model": "local"
+          },
+          {
+            "key": "HT100#1",
+            "record_id": "HT100",
+            "kuro": "97",
+            "surviving_sum": "93",
+            "loss_residual": "4",
+            "positive": true,
+            "model": "local"
+          },
+          {
+            "key": "HT109#1",
+            "record_id": "HT109",
+            "kuro": "129",
+            "surviving_sum": "8",
+            "loss_residual": "121",
+            "positive": true,
+            "model": "local"
+          },
+          {
+            "key": "HT127b#1",
+            "record_id": "HT127b",
+            "kuro": "156",
+            "surviving_sum": "13",
+            "loss_residual": "143",
+            "positive": true,
+            "model": "local"
+          }
+        ]
+      }
+    },
+    "economy": {
+      "public": {
+        "method": "r552_published_correction_held_fixed_plus_direct_entry_tier_reedition_delta",
+        "reason": "No line-count or damage-marker topology changes; this is an order/scale sensitivity, not a refitted R552 estimator.",
+        "direct_reedition_delta": {
+          "HT": 3.0,
+          "KH": 0.0,
+          "ZA": 0.0,
+          "PH": 0.0,
+          "MA": 0.0,
+          "REST": 2.0
+        },
+        "archives": {
+          "HT": {
+            "observed": 19136.1,
+            "correction": 4617.7,
+            "corrected": 23753.9,
+            "stress_upper": 38727.6,
+            "direct_reedition_delta": 3.0,
+            "fixed_correction_candidate": 23756.9,
+            "fixed_correction_stress_upper": 38730.6
+          },
+          "KH": {
+            "observed": 1997.1,
+            "correction": 1939.4,
+            "corrected": 3936.5,
+            "stress_upper": 9784.8,
+            "direct_reedition_delta": 0.0,
+            "fixed_correction_candidate": 3936.5,
+            "fixed_correction_stress_upper": 9784.8
+          },
+          "ZA": {
+            "observed": 1754.3,
+            "correction": 913.1,
+            "corrected": 2667.4,
+            "stress_upper": 5445.3,
+            "direct_reedition_delta": 0.0,
+            "fixed_correction_candidate": 2667.4,
+            "fixed_correction_stress_upper": 5445.3
+          },
+          "PH": {
+            "observed": 377.6,
+            "correction": 345.0,
+            "corrected": 722.6,
+            "stress_upper": 1515.9,
+            "direct_reedition_delta": 0.0,
+            "fixed_correction_candidate": 722.6,
+            "fixed_correction_stress_upper": 1515.9
+          },
+          "MA": {
+            "observed": 4673.0,
+            "correction": 478.0,
+            "corrected": 5151.0,
+            "stress_upper": 5876.5,
+            "direct_reedition_delta": 0.0,
+            "fixed_correction_candidate": 5151.0,
+            "fixed_correction_stress_upper": 5876.5
+          },
+          "REST": {
+            "observed": 2843.8,
+            "correction": 1200.3,
+            "corrected": 4044.1,
+            "stress_upper": 7014.2,
+            "direct_reedition_delta": 2.0,
+            "fixed_correction_candidate": 4046.1,
+            "fixed_correction_stress_upper": 7016.2
+          }
+        },
+        "candidate_order": [
+          "HT",
+          "MA",
+          "REST",
+          "KH",
+          "ZA",
+          "PH"
+        ],
+        "order_unchanged": true,
+        "ht_order_of_magnitude_1e4": true,
+        "ht_stress_below_1e5": true
+      },
+      "combined": {
+        "method": "r552_published_correction_held_fixed_plus_direct_entry_tier_reedition_delta",
+        "reason": "No line-count or damage-marker topology changes; this is an order/scale sensitivity, not a refitted R552 estimator.",
+        "direct_reedition_delta": {
+          "HT": 3.0,
+          "KH": 0.0,
+          "ZA": 0.0,
+          "PH": 0.0,
+          "MA": 0.0,
+          "REST": 2.0
+        },
+        "archives": {
+          "HT": {
+            "observed": 19136.1,
+            "correction": 4617.7,
+            "corrected": 23753.9,
+            "stress_upper": 38727.6,
+            "direct_reedition_delta": 3.0,
+            "fixed_correction_candidate": 23756.9,
+            "fixed_correction_stress_upper": 38730.6
+          },
+          "KH": {
+            "observed": 1997.1,
+            "correction": 1939.4,
+            "corrected": 3936.5,
+            "stress_upper": 9784.8,
+            "direct_reedition_delta": 0.0,
+            "fixed_correction_candidate": 3936.5,
+            "fixed_correction_stress_upper": 9784.8
+          },
+          "ZA": {
+            "observed": 1754.3,
+            "correction": 913.1,
+            "corrected": 2667.4,
+            "stress_upper": 5445.3,
+            "direct_reedition_delta": 0.0,
+            "fixed_correction_candidate": 2667.4,
+            "fixed_correction_stress_upper": 5445.3
+          },
+          "PH": {
+            "observed": 377.6,
+            "correction": 345.0,
+            "corrected": 722.6,
+            "stress_upper": 1515.9,
+            "direct_reedition_delta": 0.0,
+            "fixed_correction_candidate": 722.6,
+            "fixed_correction_stress_upper": 1515.9
+          },
+          "MA": {
+            "observed": 4673.0,
+            "correction": 478.0,
+            "corrected": 5151.0,
+            "stress_upper": 5876.5,
+            "direct_reedition_delta": 0.0,
+            "fixed_correction_candidate": 5151.0,
+            "fixed_correction_stress_upper": 5876.5
+          },
+          "REST": {
+            "observed": 2843.8,
+            "correction": 1200.3,
+            "corrected": 4044.1,
+            "stress_upper": 7014.2,
+            "direct_reedition_delta": 2.0,
+            "fixed_correction_candidate": 4046.1,
+            "fixed_correction_stress_upper": 7016.2
+          }
+        },
+        "candidate_order": [
+          "HT",
+          "MA",
+          "REST",
+          "KH",
+          "ZA",
+          "PH"
+        ],
+        "order_unchanged": true,
+        "ht_order_of_magnitude_1e4": true,
+        "ht_stress_below_1e5": true
+      }
+    },
+    "predictions": {
+      "P12": {
+        "registered_trigger": "at least 10 new undamaged computable KU-RO sections",
+        "trigger_met": false,
+        "baseline": {
+          "closed": 16,
+          "testable": 26,
+          "rate": 0.6153846153846154
+        },
+        "public_candidate": {
+          "closed": 17,
+          "testable": 27,
+          "rate": 0.6296296296296297
+        },
+        "combined_candidate": {
+          "closed": 17,
+          "testable": 27,
+          "rate": 0.6296296296296297
+        },
+        "new_undamaged_computable_sections": [
+          "ZA15b#1"
+        ],
+        "new_registered_unit_count": 1,
+        "registered_unit_count_required": 10,
+        "sensitivity_within_registered_bound": true,
+        "verdict": "TRIGGER_NOT_MET_SENSITIVITY_WITHIN_BOUND"
+      },
+      "P33": {
+        "registered_trigger": "new join/re-edition adds computable KU-RO sections over lacuna-bearing blocks",
+        "trigger_met": false,
+        "baseline": {
+          "computable_sections": 4,
+          "positive_residuals": 4,
+          "rows": [
+            {
+              "key": "HT46a#1",
+              "record_id": "HT46a",
+              "kuro": "87/2",
+              "surviving_sum": "1",
+              "loss_residual": "85/2",
+              "positive": true,
+              "model": "local"
+            },
+            {
+              "key": "HT100#1",
+              "record_id": "HT100",
+              "kuro": "97",
+              "surviving_sum": "93",
+              "loss_residual": "4",
+              "positive": true,
+              "model": "local"
+            },
+            {
+              "key": "HT109#1",
+              "record_id": "HT109",
+              "kuro": "129",
+              "surviving_sum": "8",
+              "loss_residual": "121",
+              "positive": true,
+              "model": "local"
+            },
+            {
+              "key": "HT127b#1",
+              "record_id": "HT127b",
+              "kuro": "156",
+              "surviving_sum": "13",
+              "loss_residual": "143",
+              "positive": true,
+              "model": "local"
+            }
+          ]
+        },
+        "public_candidate": {
+          "computable_sections": 4,
+          "positive_residuals": 4,
+          "rows": [
+            {
+              "key": "HT46a#1",
+              "record_id": "HT46a",
+              "kuro": "87/2",
+              "surviving_sum": "1",
+              "loss_residual": "85/2",
+              "positive": true,
+              "model": "local"
+            },
+            {
+              "key": "HT100#1",
+              "record_id": "HT100",
+              "kuro": "97",
+              "surviving_sum": "93",
+              "loss_residual": "4",
+              "positive": true,
+              "model": "local"
+            },
+            {
+              "key": "HT109#1",
+              "record_id": "HT109",
+              "kuro": "129",
+              "surviving_sum": "8",
+              "loss_residual": "121",
+              "positive": true,
+              "model": "local"
+            },
+            {
+              "key": "HT127b#1",
+              "record_id": "HT127b",
+              "kuro": "156",
+              "surviving_sum": "13",
+              "loss_residual": "143",
+              "positive": true,
+              "model": "local"
+            }
+          ]
+        },
+        "new_computable_section_keys": [],
+        "verdict": "TRIGGER_NOT_MET_INTERNAL_CHECK_UNCHANGED"
+      },
+      "P34": {
+        "registered_trigger": "fragment tier shrinks or a damaged archive is substantially extended",
+        "trigger_met": false,
+        "public_candidate": {
+          "method": "r552_published_correction_held_fixed_plus_direct_entry_tier_reedition_delta",
+          "reason": "No line-count or damage-marker topology changes; this is an order/scale sensitivity, not a refitted R552 estimator.",
+          "direct_reedition_delta": {
+            "HT": 3.0,
+            "KH": 0.0,
+            "ZA": 0.0,
+            "PH": 0.0,
+            "MA": 0.0,
+            "REST": 2.0
+          },
+          "archives": {
+            "HT": {
+              "observed": 19136.1,
+              "correction": 4617.7,
+              "corrected": 23753.9,
+              "stress_upper": 38727.6,
+              "direct_reedition_delta": 3.0,
+              "fixed_correction_candidate": 23756.9,
+              "fixed_correction_stress_upper": 38730.6
+            },
+            "KH": {
+              "observed": 1997.1,
+              "correction": 1939.4,
+              "corrected": 3936.5,
+              "stress_upper": 9784.8,
+              "direct_reedition_delta": 0.0,
+              "fixed_correction_candidate": 3936.5,
+              "fixed_correction_stress_upper": 9784.8
+            },
+            "ZA": {
+              "observed": 1754.3,
+              "correction": 913.1,
+              "corrected": 2667.4,
+              "stress_upper": 5445.3,
+              "direct_reedition_delta": 0.0,
+              "fixed_correction_candidate": 2667.4,
+              "fixed_correction_stress_upper": 5445.3
+            },
+            "PH": {
+              "observed": 377.6,
+              "correction": 345.0,
+              "corrected": 722.6,
+              "stress_upper": 1515.9,
+              "direct_reedition_delta": 0.0,
+              "fixed_correction_candidate": 722.6,
+              "fixed_correction_stress_upper": 1515.9
+            },
+            "MA": {
+              "observed": 4673.0,
+              "correction": 478.0,
+              "corrected": 5151.0,
+              "stress_upper": 5876.5,
+              "direct_reedition_delta": 0.0,
+              "fixed_correction_candidate": 5151.0,
+              "fixed_correction_stress_upper": 5876.5
+            },
+            "REST": {
+              "observed": 2843.8,
+              "correction": 1200.3,
+              "corrected": 4044.1,
+              "stress_upper": 7014.2,
+              "direct_reedition_delta": 2.0,
+              "fixed_correction_candidate": 4046.1,
+              "fixed_correction_stress_upper": 7016.2
+            }
+          },
+          "candidate_order": [
+            "HT",
+            "MA",
+            "REST",
+            "KH",
+            "ZA",
+            "PH"
+          ],
+          "order_unchanged": true,
+          "ht_order_of_magnitude_1e4": true,
+          "ht_stress_below_1e5": true
+        },
+        "combined_candidate": {
+          "method": "r552_published_correction_held_fixed_plus_direct_entry_tier_reedition_delta",
+          "reason": "No line-count or damage-marker topology changes; this is an order/scale sensitivity, not a refitted R552 estimator.",
+          "direct_reedition_delta": {
+            "HT": 3.0,
+            "KH": 0.0,
+            "ZA": 0.0,
+            "PH": 0.0,
+            "MA": 0.0,
+            "REST": 2.0
+          },
+          "archives": {
+            "HT": {
+              "observed": 19136.1,
+              "correction": 4617.7,
+              "corrected": 23753.9,
+              "stress_upper": 38727.6,
+              "direct_reedition_delta": 3.0,
+              "fixed_correction_candidate": 23756.9,
+              "fixed_correction_stress_upper": 38730.6
+            },
+            "KH": {
+              "observed": 1997.1,
+              "correction": 1939.4,
+              "corrected": 3936.5,
+              "stress_upper": 9784.8,
+              "direct_reedition_delta": 0.0,
+              "fixed_correction_candidate": 3936.5,
+              "fixed_correction_stress_upper": 9784.8
+            },
+            "ZA": {
+              "observed": 1754.3,
+              "correction": 913.1,
+              "corrected": 2667.4,
+              "stress_upper": 5445.3,
+              "direct_reedition_delta": 0.0,
+              "fixed_correction_candidate": 2667.4,
+              "fixed_correction_stress_upper": 5445.3
+            },
+            "PH": {
+              "observed": 377.6,
+              "correction": 345.0,
+              "corrected": 722.6,
+              "stress_upper": 1515.9,
+              "direct_reedition_delta": 0.0,
+              "fixed_correction_candidate": 722.6,
+              "fixed_correction_stress_upper": 1515.9
+            },
+            "MA": {
+              "observed": 4673.0,
+              "correction": 478.0,
+              "corrected": 5151.0,
+              "stress_upper": 5876.5,
+              "direct_reedition_delta": 0.0,
+              "fixed_correction_candidate": 5151.0,
+              "fixed_correction_stress_upper": 5876.5
+            },
+            "REST": {
+              "observed": 2843.8,
+              "correction": 1200.3,
+              "corrected": 4044.1,
+              "stress_upper": 7014.2,
+              "direct_reedition_delta": 2.0,
+              "fixed_correction_candidate": 4046.1,
+              "fixed_correction_stress_upper": 7016.2
+            }
+          },
+          "candidate_order": [
+            "HT",
+            "MA",
+            "REST",
+            "KH",
+            "ZA",
+            "PH"
+          ],
+          "order_unchanged": true,
+          "ht_order_of_magnitude_1e4": true,
+          "ht_stress_below_1e5": true
+        },
+        "verdict": "TRIGGER_NOT_MET_ORDER_AND_SCALE_SENSITIVITY_PASS"
+      }
+    }
+  },
+  "prior_r629_reconciliation": {
+    "prior_round": "r629_fch_correction_named_tests",
+    "scope_difference": "r629 applied the six text substitutions only; r632 applies those substitutions plus all 53 registered metadata changes, including ZA15b support Stone vessel -> Tablet.",
+    "p12": {
+      "prior_text_only_measurement": {
+        "closed": 17,
+        "testable": 26
+      },
+      "full_delta_measurement": {
+        "closed": 17,
+        "testable": 27,
+        "rate": 0.6296296296296297
+      },
+      "prior_verdict": "SUPPORT",
+      "exact_trigger_met": false,
+      "relation": "PRIOR_SUPPORT_RECLASSIFIED_AS_SENSITIVITY_EXACT_TRIGGER_NOT_MET"
+    },
+    "p33": {
+      "prior_verdict": "UNDERPOWERED",
+      "exact_trigger_met": false,
+      "relation": "CONSISTENT_NO_NEW_REGISTERED_UNIT"
+    },
+    "p34": {
+      "prior_verdict": "SUPPORT",
+      "prior_measurements_retained": {
+        "upward_corrections": 6,
+        "downward_corrections": 0,
+        "raw_rank_order_stable": true
+      },
+      "exact_trigger_met": false,
+      "relation": "PRIOR_SUPPORT_RECLASSIFIED_AS_SENSITIVITY_EXACT_TRIGGER_NOT_MET"
+    },
+    "scientific_resolution": "The r629 measurements remain useful descriptive calibration. They are not scored prediction confirmations because the exact r563 triggers did not occur."
+  },
+  "promotion_verdict": "NO_LEXICAL_GRAMMATICAL_PHONETIC_OR_AFFILIATION_PROMOTION"
+}

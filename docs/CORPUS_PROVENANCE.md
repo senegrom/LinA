@@ -49,6 +49,34 @@ instead behave as follows:
 This is a source-data conflict, not two physical documents and not evidence for
 a reading.
 
+## 2026 source overlays and rights boundary (R631–R634)
+
+Later rounds do not mutate the frozen baseline. They register evidence in
+`data/provenance/`, generate explicit overlays under `reports/`, and carry
+source changes through named downstream tests before considering promotion.
+
+- **SigLA June 2026 release.** `r631` maps seven Theran face records to six
+  physical objects and their legacy identifiers. THE7 is one artifact with two
+  faces; resampling must not count those faces as independent objects. The
+  release is CC BY-NC-SA 4.0, but the repository commits only factual mappings,
+  conventional labels, URLs, and derived comparisons. The baseline remains
+  intact because five of six objects have substantive source conflicts.
+- ***The Wor(l)ds of Linear A*.** `r633` uses the official open AURA Supplement
+  15 PDF (2025 volume imprint, published online in 2026; CC BY-NC-ND 4.0) for
+  verification. The PDF is not redistributed. Its SHA-256 at retrieval and the
+  audited pages are registered in `r633_wola_source.json`; only short sign
+  strings and derived tests are committed.
+- **INSCRIBE and pa-i-to.** Their 3D/RTI datasets are rights-restricted.
+  `r634` records landing-page metadata, temporary static-image fingerprints,
+  and evidence grades without committing any model or image. A public model
+  button is `PUBLISHED_3D_METADATA`, not a direct 3D autopsy. The run completed
+  seven published-drawing checks, two static photograph/facsimile checks, and
+  zero direct 3D visual checks.
+
+Every asset-level row in `r634_epigraphic_targets.tsv` has a redistribution
+firewall. Temporary verification copies must be deleted after the audit; hashes
+remain only to identify what was inspected.
+
 ## RILA Supplement 1
 
 Maurizio Del Freo and Julien Zurbach, *Recueil des inscriptions en linéaire A.

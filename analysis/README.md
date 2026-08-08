@@ -8,9 +8,10 @@ visualisations, and git history. Do not mass-renumber or move them.
 
 - Historical scientific analysis: `r001`–`r573`.
 - Maintenance-only git-log interval: project rounds 574–616.
-- New-evidence programme: `r617`–`r630` (`r622` unused; `r623`/`r624` have
-  committed results whose original scripts were not recovered from the stalled
-  CI batch).
+- New-evidence and controlled follow-up programme: `r617`–`r634`, with
+  `r622` unused, `r623`/`r624` results whose original scripts were not
+  recovered from the stalled CI batch, and parallel registered scripts under
+  `r625`–`r628`.
 
 The filename gap is intentional. A substantive correction belongs in a new
 round that cites the old one; cosmetic rewrites of historical scripts destroy
@@ -45,8 +46,12 @@ standard library.
 | `r621` | Recurrence-gated lexical/function follow-up queue |
 | `r623`/`r624` | Literature audit (Davis 2026): class-level replication, lexical failure, terminal `-JE` screen |
 | `r625`–`r628` | `-JE` robustness + negative paradigm/productivity/formula-gap gates |
-| `r629` | FC-H named tests: P12/P34 SUPPORT, P33 UNDERPOWERED, P36 forward-registered |
+| `r629` | FC-H text-only named tests: provisional P12/P34 `SUPPORT`, P33 `UNDERPOWERED`, P36 forward-registered; exact-trigger status corrected by `r632` |
 | `r630` | Independent-source adjudication: HT119 edition-anchored; pending errata pre-declared; P36 blindness amendment |
+| `r631` | SigLA June 2026 Theran face/physical-object reconciliation |
+| `r632` | Full-delta source sensitivity and exact P12/P33/P34 trigger adjudication; the registered thresholds are not met |
+| `r633` | Direct named-hypothesis audit of *The Wor(l)ds of Linear A* |
+| `r634` | Rights-aware drawing, static-image, and 3D evidence audit |
 
 The canonical synthesis remains [`../STATE.md`](../STATE.md). The new rounds do
 not replace it unless they produce a fully adjudicated scientific change.

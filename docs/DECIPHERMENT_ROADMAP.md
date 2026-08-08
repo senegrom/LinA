@@ -9,9 +9,11 @@ opaque forms have not. Repeating unconstrained cognate searches would increase
 the look-elsewhere problem faster than it increases information.
 
 The next programme therefore used **new or revised evidence under a frozen
-model**. It is implemented as scientific rounds `r617`–`r621`. Those rounds are
-complete at the resolution of the currently available public evidence. They
-improve provenance and future testability but move no r573 headline.
+model**. Its first phase is `r617`–`r621`; registered formula/morphology controls
+and 2026 source audits continue through `r634` (with an intentional `r622` gap
+and parallel scripts in `r625`–`r628`). These rounds are complete at the
+resolution of the currently inspected evidence. They improve provenance and
+future testability but move no r573 headline.
 
 ## Adjudicated status
 
@@ -22,6 +24,14 @@ improve provenance and future testability but move no r573 headline.
 | `r619` | KN Zg 57 iconographic adjunct hypotheses tested out-of-sample against frozen corpus compounds | PA→vessel and KA→textile are underpowered. RU→vessel is strongly enriched at token level but occurs on only **one distinct vessel base**, so it remains a clustered follow-up lead rather than a semantic reading. |
 | `r620` | Empirical transliteration ↔ Unicode-codepoint crosswalk, ambiguity flags, and manual KN Zg 57/58 observations | **267 rows / 260 labels / 262 codepoints**; seven one-to-many label mappings and five many-to-one codepoint mappings are retained rather than collapsed. Nine of ten KN Zg 57b glyphs receive provisional suggestions from training data that excludes all KN Zg 57/58 records. |
 | `r621` | Recurrence-threshold queue and six-gate lexical promotion audit | **0 evidence increases / 0 threshold crossings / 0 function retests / 0 READ candidates / 0 promotions.** |
+| `r623`–`r624` | Direct audit of the 2026 offering-formula and terminal `-JE` proposals | Formula order is real (16 documents / 50 comparisons / 0 inversions); `-JE` is an unnamed non-counted edge/relational candidate, not a named case or reading. |
+| `r625`–`r628` | Source robustness, deletion grammar, morphology/productivity, isolated-label, and formula-gap controls | No general paradigm, productive affix, gap token, or isolated-label meaning passes all registered gates; global held-out productivity is 0/100. |
+| `r629` | Text-only FC-H named tests plus P36 registration | Useful measurements (17/26 closure, 6 upward edits, stable raw order), but the provisional P12/P34 `SUPPORT` labels are reclassified by r632 because r629 omitted metadata effects and the exact event thresholds did not fire. |
+| `r630` | Independent-source correction adjudication and P36 blindness amendment | HT119 is edition-anchored; five corrections remain unadjudicated in-repo; the known HT27a counter-instance is pre-declared and excluded from future blind P36 scoring. |
+| `r631` | June 2026 SigLA Theran face/physical-object reconciliation | 7 face records / 6 objects / 1 exact object / 5 conflicts / 1 split object; source overlay only. |
+| `r632` | Exact downstream sensitivity plus P12/P33/P34 adjudication | All three registered triggers remain unmet. P12 moves 16/26 to 17/27 inside its bound; P33 remains 4/4; P34 archive order and scale remain stable. |
+| `r633` | Direct audit of 31 named hypotheses in *The Wor(l)ds of Linear A* | 60/70 cited forms reproduce; only 6/7 central-root forms literally contain `I-*301`; VSO/acrophony are not identified; the four-site roundel `A-` result is exploratory and post-selected. |
+| `r634` | Rights-aware drawing/static-image/3D evidence audit | 7 drawing checks, 2 static checks, 2 3D metadata checks, 0 direct 3D checks/autopsies; no protected asset redistribution. |
 
 ## r617 — authoritative corpus delta and frozen predictions
 
@@ -124,14 +134,61 @@ crossing. Passing internal gates could justify a function-level follow-up.
 Passing all six would create only a human-review READ candidate; the script
 performs zero automatic READ promotions.
 
+## r623–r628 — formula and morphology stress tests
+
+The fixed offering-formula family order survives, while successor, deletion,
+gap, and segmentation tests block turning that order into a sentence-level
+translation. Terminal `-JE` has a reproducible edge/non-counted distribution,
+but Thera sensitivity, underdotted-source loss, corrected triplet tests, and
+held-out productivity all prevent a named case or general inflection claim.
+The two parallel controlled batches are summarised in
+`reports/batches/R625_R628_SOURCE_ROBUSTNESS_SUMMARY.md` and
+`reports/batches/R625_R628_SUMMARY.md`.
+
+## r629–r630 — useful calibration, qualified scoring
+
+R629 applied the six transcription substitutions and reproduced the frozen
+arithmetic instrument. Its 17/26 closure cell, six upward edits, stable raw
+archive order, and two tighter touched residuals remain valid descriptive
+measurements. Its P12/P34 `SUPPORT` labels do not: the run omitted the 53
+metadata changes and scored the coarse FC-H routing event even though the exact
+r563 triggers were absent. R632 records this as an explicit reclassification,
+not a deletion of the earlier ledger.
+
+R630 independently anchors HT119 to the printed GORILA value, leaves the other
+five corrections unresolved at the available in-repo image/sign resolution,
+and pre-declares an HT27a correction that would move its residual away from
+closure. Those source findings and the append-only P36 blindness amendment are
+retained unchanged.
+
+## r631–r634 — source overlay, exact triggers, and direct published claims
+
+SigLA is represented as a face-to-physical-object overlay rather than a silent
+replacement corpus. Its changes are propagated separately from the public
+lineara.xyz corrections through P12, P33, P34, terminal `-JE`, formula order,
+and archive-size sensitivities. None of the registered prediction triggers
+fires.
+
+The 2026 AURA volume is then audited claim by claim. Shared sequences and the
+formula skeleton reproduce; VSO, verbhood, Hattic likeness, and acrophonic
+commodity initials lack independent semantic controls. The roundel `A-` pattern
+is retained as an explicitly post-selected lead. Finally, R634 grades drawings,
+static edition images, model metadata, and direct 3D inspection as distinct
+evidence surfaces and records zero direct 3D autopsies. Full batch summary:
+`reports/batches/R631_R634_SOURCE_AND_2026_AUDIT.md`.
+
 ## Remaining high-information inputs
 
 1. an authorised RILA-S1 frontmatter/index and exact text transcription, with
    edition pages and redistribution terms;
 2. the full sign-by-sign publication of KN Zg 57 and KN Zg 58;
-3. image-level palaeographic crops or measurements licensed for analysis; and
-4. genuinely new multi-entry archives capable of firing the quantitative r563
-   triggers at adequate power.
+3. authorised direct manipulation or measurements from the INSCRIBE/pa-i-to
+   3D and RTI surfaces, especially KH6, IOZa2, and contested Theran forms;
+4. a held-out roundel sample capable of testing the four-site `A-` pattern;
+5. genuinely new multi-entry archives capable of firing the quantitative r563
+   triggers at adequate power; and
+6. an independent semantic anchor (ideally a bilingual) capable of breaking
+   the free relabelling of formula slots.
 
 Until those inputs exist, the correct result for several cells is
 `UNDERPOWERED`, `ENRICHED_SINGLE_BASE_ONLY`, or `NON-IDENTIFIABLE`, not an

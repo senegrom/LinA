@@ -1,0 +1,32 @@
+==============================================================================
+R631 -- SIGLA 2026 THERAN SOURCE RECONCILIATION
+==============================================================================
+
+UNIT: physical inscribed object (THE 7a/7b count as one object).
+SOURCE: SigLA release 2026-06-26; dataset/drawings CC BY-NC-SA 4.0.
+BASELINE: frozen lineara.xyz snapshot; not modified.
+
+SigLA face records checked : 7
+Physical objects checked   : 6
+Exact agreements           : 1
+Substantive conflicts      : 5
+One-to-many source split   : 1
+
+OBJECT VERDICTS
+  THE10  <- THEfr.1  : EXACT_TRANSCRIPTION_AGREEMENT ; candidate=KI
+  THE11  <- THEfr.2  : SUBSTANTIVE_TRANSCRIPTION_CONFLICT ; candidate=A614 ERASURE_UNKNOWN
+  THE12  <- THEfr.3  : SUBSTANTIVE_TRANSCRIPTION_CONFLICT ; candidate=AB22f
+  THE7   <- THEtab.4 : CONFLICT_AND_ONE_TO_MANY_SPLIT ; candidate=UNKNOWN AB21f NEWLINE UNKNOWN
+  THE8   <- THEtab.6 : SUBSTANTIVE_TRANSCRIPTION_CONFLICT ; candidate=RO A559 A534c
+  THE9   <- THEtab.5 : SUBSTANTIVE_TRANSCRIPTION_CONFLICT ; candidate=TE-MU-SA-SE
+
+ADJUDICATION
+  Five of six physical objects conflict substantively with the legacy
+  transcription. THE10/THEfr.1 = KI is the sole exact agreement.
+  THE7 is additionally a one-to-two face-record reconciliation.
+  The overlay is a candidate source layer for sensitivity analysis; it
+  is not an automatic correction of the frozen corpus.
+  Sign readings are conventional catalogue labels. No sound, gloss,
+  grammatical function, or language-family claim is promoted.
+
+END R631

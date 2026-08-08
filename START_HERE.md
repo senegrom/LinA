@@ -8,13 +8,14 @@ entry point for maintained code and new analysis rounds.
 ## Current numbering
 
 - **Scientific analysis ledger:** historical scripts through `r573`, followed by
-  the external-evidence programme `r617`–`r630`.
+  external-evidence and controlled follow-up work `r617`–`r634` (with
+  intentional gaps and some round numbers containing parallel registered tests).
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
   generated surfaces, and audits without adding scientific scripts.
 - The numbering gap is intentional; old scientific filenames remain stable
   citation addresses.
 
-## Current r617–r630 outcome
+## Current r617–r634 outcome
 
 - `r617`: the pinned public source contains no new records relative to the
   committed 1,721-record snapshot; it supplies six transcription corrections,
@@ -33,23 +34,36 @@ entry point for maintained code and new analysis rounds.
 - `r625`–`r628`: `-JE` survives source/site/genre robustness screens as a
   robust unnamed relational-ending *candidate*; paradigm-network, uncertainty,
   held-out-productivity, and formula-gap gates are all negative — no promotion.
-- `r629`: the three r563 predictions triggered by the r617 corrections are
-  scored with their registered instruments — P12 SUPPORT (closure 61.5% →
-  65.4% on the corrected candidate, inside the registered band), P34 SUPPORT
-  (all six corrections upward; archive order stable), P33 UNDERPOWERED (no
-  joins); forward prediction P36 registered in
-  `reports/r629/registered_predictions.json`. The committed baseline stays
-  frozen pending edition-page adjudication.
+- `r629`: the text-only named tests measure 17/26 closure, six upward corrections,
+  stable raw archive order, and tighter residuals in both touched testable
+  sections; they provisionally label P12/P34 `SUPPORT`, P33 `UNDERPOWERED`, and
+  register P36. R632 preserves the measurements but corrects the score because
+  the full metadata delta and exact r563 trigger thresholds were not applied.
 - `r630`: the independent GORILA-errata layer edition-anchors HT119's
   corrected 68 (the one P12 verdict flip); the other five corrections have no
   in-repo numeral surface. Pending errata are pre-declared with today's
   impact computation — including HT27a, whose GORILA value would move a
   residual *away* from closure — and P36's blind-scoring set excludes the
   known errata records (`reports/r630/p36_amendment.json`).
+- `r631`: the June 2026 SigLA Theran overlay resolves seven faces to six
+  physical objects, with one exact agreement and five substantive conflicts;
+  the frozen baseline is not overwritten.
+- `r632`: P12/P33/P34 receive their exact downstream checks. All three triggers
+  remain unmet; KU-RO closure moves only from 16/26 to 17/27 under public
+  corrections, while terminal `-JE` and the 16/50/0 formula inventory do not
+  move under the Theran overlay.
+- `r633`: 31 named 2026 hypotheses are audited directly. Formal recurrence and
+  formula order reproduce, VSO and acrophonic meanings do not identify, and a
+  four-site roundel `A-` pattern remains a strong post-selected lead without a
+  held-out sample.
+- `r634`: seven drawings, two static image pairs, and two 3D model pages are
+  graded separately. There are zero direct 3D autopsies and no protected asset
+  is redistributed.
 
 The core r573 coverage and affiliation statements are unchanged. Full outputs
-are `analysis/r617_*_results.txt` through `analysis/r630_*_results.txt`, with
-machine-readable companion files under `reports/` and `data/allographs/`.
+are the numbered `analysis/r617_*` through `analysis/r634_*` ledger (with the
+  declared gaps), machine-readable companions under `reports/`, and batch
+  summaries under `reports/batches/`.
 
 ## Operational reading order
 
@@ -60,7 +74,7 @@ machine-readable companion files under `reports/` and `data/allographs/`.
 3. [`docs/CORPUS_PROVENANCE.md`](docs/CORPUS_PROVENANCE.md) — source granularity,
    RILA-S1 status, and identifier policy.
 4. [`docs/DECIPHERMENT_ROADMAP.md`](docs/DECIPHERMENT_ROADMAP.md) — what
-   `r617`–`r630` implement and which evidence remains blocked.
+   `r617`–`r634` implement and which evidence remains blocked.
 5. [`CONTRIBUTING.md`](CONTRIBUTING.md) — evidence and reproducibility gates.
 
 ## Maintained commands
@@ -89,13 +103,25 @@ python analysis/r618_knzg58_fraction_constraints.py
 python analysis/r619_knzg57_iconographic_transfer.py
 python analysis/r620_allograph_layer.py
 python analysis/r621_recurrence_unlock.py
+python analysis/r625_terminal_je_source_robustness.py
+python analysis/r625_suffix_paradigm_network.py
+python analysis/r626_formula_deletion_grammar.py
+python analysis/r626_morphology_uncertainty_audit.py
+python analysis/r627_suffix_slot_network.py
+python analysis/r627_heldout_affix_productivity.py
+python analysis/r628_cross_site_isolated_labels.py
+python analysis/r628_formula_gap_induction.py
 python analysis/r629_fch_correction_named_tests.py
 python analysis/r630_independent_source_adjudication.py
+python analysis/r631_sigla_thera_reconciliation.py
+python analysis/r632_downstream_prediction_adjudication.py
+python analysis/r633_wola_named_hypotheses.py
+python analysis/r634_epigraphic_3d_audit.py
 ```
 
-`r629` and `r630` need only committed inputs (the frozen baseline,
-`reports/r617_corpus_delta.json`, and `data/external/zolden/`), so they run
-without the upstream download.
+`r629`–`r634` need only committed inputs (the frozen baseline, derived source
+manifests, `reports/r617_corpus_delta.json`, and `data/external/zolden/`), so
+they run without the upstream download or any protected source asset.
 
 The explicit duplicate policy is intentional: the upstream JavaScript contains
 two conflicting `KH101` entries. The parser's default remains fail-closed; the
@@ -103,8 +129,11 @@ pinned workflow reproduces JavaScript `Map` last-value semantics only while
 writing hashes and differing fields to the audit report.
 
 The GitHub Actions workflow `.github/workflows/research-rounds.yml` performs the
-same pinned run and commits deterministic outputs directly to `master` with a
-loop-suppression marker.
+pinned `r617`–`r621` public-upstream run and commits deterministic outputs
+directly to `master` with a loop-suppression marker. Later source audits are run
+locally because they depend on separately registered, rights-sensitive source
+surfaces; their committed outputs remain fully deterministic from the derived
+manifests.
 
 A frequency increase or iconographic resemblance is an invitation to run a
 registered test. It is not, by itself, a new READ or FUNCTION assignment.

@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import math
 import random
 import tempfile
 import unittest
@@ -48,6 +49,10 @@ r618 = load_module("r618", "analysis/r618_knzg58_fraction_constraints.py")
 r619 = load_module("r619", "analysis/r619_knzg57_iconographic_transfer.py")
 r620 = load_module("r620", "analysis/r620_allograph_layer.py")
 r621 = load_module("r621", "analysis/r621_recurrence_unlock.py")
+r631 = load_module("r631", "analysis/r631_sigla_thera_reconciliation.py")
+r632 = load_module("r632", "analysis/r632_downstream_prediction_adjudication.py")
+r633 = load_module("r633", "analysis/r633_wola_named_hypotheses.py")
+r634 = load_module("r634", "analysis/r634_epigraphic_3d_audit.py")
 
 
 class ResearchCorpusLoaderTests(unittest.TestCase):
@@ -317,6 +322,185 @@ class RecurrenceGateTests(unittest.TestCase):
         self.assertEqual(rows[0].verdict, "FUNCTION_RETEST_ELIGIBLE")
         self.assertFalse(rows[0].gate4_two_correspondences_one_rule)
         self.assertNotEqual(rows[0].verdict, "READ_CANDIDATE_HUMAN_REVIEW")
+
+
+class SiglaTheraReconciliationTests(unittest.TestCase):
+    def test_source_overlay_preserves_physical_object_unit(self):
+        report = r631.run(
+            r631.DEFAULT_BASELINE,
+            r631.DEFAULT_SOURCE,
+            r631.DEFAULT_SIGLA_DOCS,
+            r631.DEFAULT_SIGLA_SIGNS,
+        )
+        self.assertEqual(report["summary"]["face_records"], 7)
+        self.assertEqual(report["summary"]["physical_objects"], 6)
+        self.assertEqual(report["summary"]["exact_objects"], 1)
+        self.assertEqual(report["summary"]["conflicting_objects"], 5)
+        self.assertEqual(report["physical_overlay"]["THE7"]["source_face_records"], 2)
+
+    def test_conventional_labels_never_promote_a_reading(self):
+        report = r631.run(
+            r631.DEFAULT_BASELINE,
+            r631.DEFAULT_SOURCE,
+            r631.DEFAULT_SIGLA_DOCS,
+            r631.DEFAULT_SIGLA_SIGNS,
+        )
+        self.assertEqual(
+            report["promotion_verdict"],
+            "NO_LEXICAL_PHONETIC_GRAMMATICAL_OR_AFFILIATION_PROMOTION",
+        )
+        self.assertEqual(report["physical_overlay"]["THE10"]["candidate_tokens"], ["KI"])
+        self.assertIn("ERASURE_UNKNOWN", report["physical_overlay"]["THE11"]["candidate_tokens"])
+
+
+class DownstreamPredictionAdjudicationTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.report = r632.run(
+            r632.DEFAULT_BASELINE,
+            r632.DEFAULT_PUBLIC_DELTA,
+            r632.DEFAULT_THERA_OVERLAY,
+            r632.DEFAULT_R552_RESULTS,
+        )
+
+    def test_registered_calibrations_and_exact_triggers(self):
+        predictions = self.report["adjudication"]["predictions"]
+        self.assertEqual(
+            (predictions["P12"]["baseline"]["closed"], predictions["P12"]["baseline"]["testable"]),
+            (16, 26),
+        )
+        self.assertEqual(
+            (
+                predictions["P33"]["baseline"]["positive_residuals"],
+                predictions["P33"]["baseline"]["computable_sections"],
+            ),
+            (4, 4),
+        )
+        self.assertFalse(predictions["P12"]["trigger_met"])
+        self.assertFalse(predictions["P33"]["trigger_met"])
+        self.assertFalse(predictions["P34"]["trigger_met"])
+        self.assertEqual(predictions["P12"]["new_undamaged_computable_sections"], ["ZA15b#1"])
+        self.assertEqual(predictions["P12"]["new_registered_unit_count"], 1)
+
+    def test_prior_support_labels_are_reclassified_not_erased(self):
+        reconciliation = self.report["prior_r629_reconciliation"]
+        self.assertEqual(reconciliation["p12"]["prior_text_only_measurement"], {"closed": 17, "testable": 26})
+        self.assertEqual(
+            (
+                reconciliation["p12"]["full_delta_measurement"]["closed"],
+                reconciliation["p12"]["full_delta_measurement"]["testable"],
+            ),
+            (17, 27),
+        )
+        self.assertEqual(reconciliation["p12"]["prior_verdict"], "SUPPORT")
+        self.assertIn("RECLASSIFIED_AS_SENSITIVITY", reconciliation["p12"]["relation"])
+        self.assertIn("RECLASSIFIED_AS_SENSITIVITY", reconciliation["p34"]["relation"])
+
+    def test_thera_overlay_does_not_move_je_or_formula_calibrations(self):
+        inventories = self.report["inventories"]
+        self.assertEqual(
+            (
+                inventories["baseline"]["terminal_je_types"],
+                inventories["baseline"]["terminal_je_occurrences"],
+            ),
+            (
+                inventories["combined"]["terminal_je_types"],
+                inventories["combined"]["terminal_je_occurrences"],
+            ),
+        )
+        for key in ("documents", "comparisons", "inversions"):
+            self.assertEqual(
+                inventories["baseline"]["formula_inventory"][key],
+                inventories["combined"]["formula_inventory"][key],
+            )
+
+    def test_public_patch_preserves_raw_line_separators(self):
+        baseline = r632.load_json(r632.DEFAULT_BASELINE)
+        public, diagnostics = r632.apply_public_delta(
+            baseline,
+            r632.load_json(r632.DEFAULT_PUBLIC_DELTA),
+        )
+        self.assertEqual(
+            baseline["HT119"]["transliteratedWords"].count("\n"),
+            public["HT119"]["transliteratedWords"].count("\n"),
+        )
+        self.assertEqual(diagnostics["text_records_changed"], 6)
+        self.assertFalse(diagnostics["line_or_token_topology_changed"])
+
+
+class WolaNamedHypothesisAuditTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.report = r633.run()
+
+    def test_named_inventory_and_literal_root_boundary(self):
+        inventory = self.report["claim_inventory"]
+        root = self.report["i_301_audit"]
+        self.assertEqual(inventory["claims"], 31)
+        self.assertEqual(len(root["source_forms_exactly_found"]), 7)
+        self.assertEqual(root["source_forms_without_literal_i_301"], ["A-NA-TI-*301-WA-JA"])
+        self.assertEqual(root["type_support"], 6)
+        self.assertEqual(root["semantic_verdict"], "VERBHOOD_AND_LANGUAGE_FAMILY_NOT_IDENTIFIED")
+
+    def test_vso_role_labels_are_not_identified_by_order(self):
+        vso = self.report["vso_audit"]
+        models = r633.audit_vso(
+            r633.load_documents()[0],
+            r633.DEFAULT_FORMULA_REPORT,
+        )[1]
+        self.assertEqual((vso["ordered_formula_documents"], vso["pairwise_comparisons"], vso["inversions"]), (16, 50, 0))
+        self.assertEqual(len(models), 6)
+        self.assertEqual(len({row["structural_order_score"] for row in models}), 1)
+        self.assertTrue(all(not row["independent_role_identification"] for row in models))
+
+    def test_roundel_pattern_is_exact_but_exploratory(self):
+        roundel = self.report["roundel_a_audit"]
+        self.assertEqual(roundel["roundel_records"], 151)
+        self.assertEqual(roundel["roundels_with_parsable_multisign_word"], 61)
+        self.assertEqual(roundel["first_multisign_words_beginning_a"], r633.ROUNDEL_TARGETS)
+        self.assertEqual(roundel["verdict"], "EXPLORATORY_STRONG_PATTERN_NO_HELDOUT")
+        self.assertAlmostEqual(roundel["raw_conditional_probability"], 1 / math.comb(61, 4))
+
+    def test_global_controls_block_semantic_promotion(self):
+        heldout = self.report["global_heldout_affix_control"]
+        self.assertEqual((heldout["productivity_gates_passed"], heldout["registered_tests"]), (0, 100))
+        self.assertEqual(
+            self.report["promotion_verdict"],
+            "NO_LEXICAL_PHONETIC_GRAMMATICAL_OR_LANGUAGE_FAMILY_PROMOTION",
+        )
+
+
+class Epigraphic3DAuditTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.report = r634.run()
+
+    def test_evidence_surfaces_are_not_conflated(self):
+        summary = self.report["summary"]
+        self.assertEqual(summary["manifest_targets"], 11)
+        self.assertEqual(summary["direct_published_drawing_checks"], 7)
+        self.assertEqual(summary["static_photo_facsimile_checks"], 2)
+        self.assertEqual(summary["published_3d_metadata_checks"], 2)
+        self.assertEqual(summary["direct_3d_model_visual_checks"], 0)
+        self.assertEqual(summary["direct_artifact_autopsies"], 0)
+
+    def test_sigla_drawings_reconcile_to_face_overlay(self):
+        sigla = [row for row in self.report["targets"] if row["source_system"] == "SigLA"]
+        self.assertEqual(len(sigla), 7)
+        self.assertTrue(all(row["overlay_target_match"] is True for row in sigla))
+        self.assertTrue(all(row["evidence_grade"].startswith("B_") for row in sigla))
+
+    def test_static_targets_reproduce_registered_corpus_forms(self):
+        by_id = {row["artifact_id"]: row for row in self.report["targets"]}
+        self.assertEqual(by_id["KH6"]["corpus_target_form_count"], 1)
+        self.assertEqual(by_id["IOZA2"]["corpus_target_form_count"], 6)
+
+    def test_rights_firewall_and_no_promotion(self):
+        self.assertTrue(all(row["rights_firewall"] for row in self.report["targets"]))
+        self.assertEqual(
+            self.report["promotion_verdict"],
+            "NO_LEXICAL_PHONETIC_GRAMMATICAL_OR_LANGUAGE_FAMILY_PROMOTION",
+        )
 
 
 if __name__ == "__main__":

@@ -23,6 +23,7 @@
 
 - **Salgarella, E.** *Aegean Linear Script(s): Rethinking the Relationship Between Linear A and Linear B*. Cambridge University Press, 2020.
 - **Salgarella, E.** *Writing in Bronze Age Crete: 'Minoan' Linear A*. Cambridge Elements in Ancient Languages, 2024.
+- **Salgarella, E. and Petrakis, V.** (eds.) *ASASA(RAME) Vol. 1. The Wor(l)ds of Linear A: Interdisciplinary Approaches to Documents and Inscriptions of a Cretan Bronze Age Script*. *Athens University Review of Archaeology* supplement, published online 2026. [Official open volume](https://epub.lib.uoa.gr/index.php/aura/article/view/2642).
 - **Davis, B.** *Minoan Stone Vessels with Linear A Inscriptions*. Aegaeum 36. Peeters, 2014.
 - **Gordon, C.H.** *Evidence for the Minoan Language*. Ventnor Publishers, 1966.
 - **Gordon, C.H.** *Forgotten Scripts*. 1968; revised and enlarged 1982.
@@ -57,6 +58,8 @@
 |----------|-----|-------------|
 | **SigLA** (Signs of Linear A) | [sigla.phis.me](https://sigla.phis.me/) | Open-access palaeographic database of 3,000+ individual signs from 400+ inscriptions. Created by E. Salgarella (Cambridge) and S. Castellan (INRIA Rennes), launched 2020. JSON database, web interface in OCaml→JS. |
 | **lineara.xyz** | [lineara.xyz](https://lineara.xyz/) | 1,800+ inscriptions with interactive word filtering, regex search, scribal analysis, frequency analysis. Related: linearb.xyz. |
+| **INSCRIBE Linear A models** | [inscribercproject.com/Linear_A.php](https://www.inscribercproject.com/Linear_A.php) | Interactive 3D model catalogue from the University of Bologna ERC INSCRIBE project; scientific non-profit access, with model datasets all rights reserved. |
+| **pa-i-to Linear A Epigraphic Project** | [paitoproject.it](https://www.paitoproject.it/the-pa-i-to-linear-a-epigraphic-project/) | RTI, 3D, vector-drawing, and palaeographic programme for the Phaistos corpus and related collections; 2D+/3D datasets rights-restricted. |
 | **Mnamon** | [mnamon.sns.it](https://mnamon.sns.it/index.php?page=Scrittura&id=19&lang=en) | Comprehensive reference pages on Linear A with sign lists, examples, bibliography. Scuola Normale Superiore, Pisa. |
 | **John Younger's Linear A Texts** | [academia.edu](https://www.academia.edu/) (multiple PDFs) | Complete transliterations in phonetic transcription, based on GORILA. Checked by J.-P. Olivier. Maintained since March 1994. Previously at University of Kansas servers. |
 | **Unicode Linear A block** | U+10600–U+1077F | 341 assigned characters (Unicode 7.0+, June 2014) |
