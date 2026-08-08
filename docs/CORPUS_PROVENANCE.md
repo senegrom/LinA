@@ -58,12 +58,43 @@ The institutional description reports **107 added documents and 427 signs**,
 bringing that edition to **1,534 documents and 7,574 signs**, with a doubtful-
 text section, revised sign index, and palaeographic tables.
 
+Those three figures are cited from the publisher's and depositor's public
+descriptions, not from the edition itself:
+[CNR announcement](https://www.cnr.it/en/news/13529/a-major-addition-to-the-linear-a-corpus),
+[ISPC notice](https://www.ispc.cnr.it/en/2025/05/23/recueil-des-inscriptions-en-lineaire-a/),
+[EFA publication page](https://editions.efa.gr/?id=1050&r=publication) (255 pp.).
+**1,534 is the target document total** any completed crosswalk must reconcile
+to.
+
 The repository has provenance and crosswalk schemas ready, but it does **not**
-claim the 107-document reconciliation is complete. The available institutional
-file is access-restricted, and no exact redistribution-permitted
-machine-readable edition has been supplied. `r617` therefore compares the
+claim the 107-document reconciliation is complete. `r617` therefore compares the
 frozen baseline to the pinned public upstream snapshot while keeping RILA-S1 as
-a separate blocked authority target.
+a separate open authority target.
+
+### Access status: redistribution blocked, acquisition available
+
+These are different constraints and must not be conflated:
+
+- **Redistribution is not permitted.** No authorised machine-readable edition
+  has been supplied, and the edition's text, apparatus, and plates may not be
+  committed to this repository under any circumstances.
+- **Acquisition is available through ordinary channels** — print at €55 from
+  [EFA](https://editions.efa.gr/?id=1050&r=publication)/Peeters, a licensed PDF
+  of the same ISBN via [Casalini](https://digital.casalini.it/9782869586420), the
+  CNR IRIS *request-a-copy* form on the deposit record, or an author request.
+  The reconciliation is therefore **pending procurement, not impossible**.
+
+Only the publisher's free *sommaire* is held here
+(`data/intake/rila_s1_private/`, hashed and page-indexed). Per that table of
+contents, the crosswalk-relevant material is the **concordance block, pp.
+xxv–xlviii** — *Concordance générale* xxvi–xxxv, *typologique* xxxvi–xxxvii,
+*géographique* xxxviii–xxxix, *muséographique* xl–xlii, and *inscriptions
+douteuses* xliii–xlviii — roughly nineteen pages of the 255.
+
+When a lawfully obtained copy is available, keep the file **outside git**
+(`data/intake/local/` is ignored) and extract only the factual identifier
+mappings into `rila_s1_crosswalk.tsv` with page-level citations. A factual
+siglum-to-artefact concordance is the deliverable; the edition is not.
 
 The 107-document edition statement cannot be compared arithmetically with the
 1,721 database-record count: the two sources use different units and
@@ -116,7 +147,9 @@ as independent.
 
 ## Intake procedure
 
-1. register the source and licence/access terms;
+1. register the source and licence/access terms, acquiring it only through
+   licensed or authorised channels — never by bypassing a publisher's or
+   repository's access controls;
 2. preserve editorial uncertainty exactly;
 3. build the identifier crosswalk before inspecting headline changes;
 4. freeze the candidate snapshot and source commit/hash;
