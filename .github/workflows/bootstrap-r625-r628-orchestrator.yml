@@ -1,0 +1,343 @@
+name: Finalize and summarize r625-r628 research batch
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - ".github/workflows/bootstrap-r625-r628-orchestrator.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lina-r625-r628-finalizer
+  cancel-in-progress: false
+
+jobs:
+  finalize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Allow prerequisite jobs to finish
+        run: |
+          set -euo pipefail
+          for attempt in $(seq 1 30); do
+            git fetch origin master
+            complete=1
+            for file in \
+              analysis/r625_suffix_paradigm_network_results.txt \
+              analysis/r626_morphology_uncertainty_audit_results.txt \
+              analysis/r627_heldout_affix_productivity_results.txt \
+              analysis/r628_formula_gap_induction_results.txt; do
+              git show "origin/master:$file" >/dev/null 2>&1 || complete=0
+            done
+            if [ "$complete" -eq 1 ]; then
+              git reset --hard origin/master
+              exit 0
+            fi
+            echo "Waiting for independent jobs ($attempt/30)"
+            sleep 20
+          done
+          git reset --hard origin/master
+
+      - name: Reconstruct and run any missing round
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          from __future__ import annotations
+
+          import subprocess
+          import textwrap
+          from pathlib import Path
+
+          ROOT = Path.cwd()
+
+          def source_at_or_before(path: str) -> str:
+              p = Path(path)
+              if p.exists():
+                  return p.read_text(encoding='utf-8')
+              sha = subprocess.check_output(
+                  ['git', 'log', '-1', '--format=%H', '--all', '--', path],
+                  text=True,
+              ).strip()
+              if not sha:
+                  raise RuntimeError(f'No historical source for {path}')
+              return subprocess.check_output(['git', 'show', f'{sha}:{path}'], text=True)
+
+          def extract(workflow_path: str, destination: str, invocation: str) -> str:
+              text = source_at_or_before(workflow_path)
+              marker = f"          cat > {destination} <<'PY'\n"
+              end = f"\n          PY\n\n          {invocation}"
+              if marker not in text or end not in text:
+                  raise RuntimeError(f'Cannot extract {destination} from {workflow_path}')
+              return textwrap.dedent(text.split(marker, 1)[1].split(end, 1)[0])
+
+          def register_dynamic_module(source: str) -> str:
+              needle = (
+                  'r625 = importlib.util.module_from_spec(spec)\n'
+                  'spec.loader.exec_module(r625)\n'
+              )
+              replacement = (
+                  'r625 = importlib.util.module_from_spec(spec)\n'
+                  'import sys\n'
+                  'sys.modules[spec.name] = r625\n'
+                  'spec.loader.exec_module(r625)\n'
+              )
+              return source.replace(needle, replacement, 1)
+
+          def optimized_r625(source: str) -> str:
+              source = source.replace('N_PERM = 100_000', 'N_PERM = 25_000', 1)
+              begin = source.index('    # Global paradigm-network null.')
+              end = source.index('    # Five-fold nomination-held-out direction checks.')
+              replacement = '''    # Global paradigm-network null. Keep word lengths and the observed
+    # ending-frequency vector fixed; permute endings among type stems. The
+    # sufficient-statistic implementation visits each assigned stem once.
+    observed_edges = {}
+    for row in rows:
+        observed_edges[row["ending"]] = row["bare_stems"] + row["alternant_stems"]
+    eligible_types = [pieces for pieces in types.values() if pieces[-1] in eligible]
+    observed_endings = [pieces[-1] for pieces in eligible_types]
+    stems = [pieces[:-1] for pieces in eligible_types]
+    lengths = [len(pieces) for pieces in eligible_types]
+    rng = random.Random(SEED)
+    null_ge = Counter()
+    bands: dict[int, list[int]] = defaultdict(list)
+    for i, length in enumerate(lengths):
+        bands[length].append(i)
+    for _ in range(N_PERM):
+        perm = list(observed_endings)
+        for indexes in bands.values():
+            vals = [perm[i] for i in indexes]
+            rng.shuffle(vals)
+            for i, value in zip(indexes, vals):
+                perm[i] = value
+        endings_at_stem: dict[tuple[str, ...], set[str]] = defaultdict(set)
+        stems_at_ending: dict[str, set[tuple[str, ...]]] = defaultdict(set)
+        for stem, ending in zip(stems, perm):
+            endings_at_stem[stem].add(ending)
+            stems_at_ending[ending].add(stem)
+        for ending in eligible:
+            score = 0
+            for stem in stems_at_ending.get(ending, ()):
+                score += int(stem in type_piece_set)
+                score += int(bool(endings_at_stem[stem] - {ending}))
+            if score >= observed_edges[ending]:
+                null_ge[ending] += 1
+    for row in rows:
+        row["p_paradigm"] = (null_ge[row["ending"]] + 1) / (N_PERM + 1)
+    bh_adjust(rows, "p_paradigm", "q_paradigm")
+
+'''
+              return source[:begin] + replacement + source[end:]
+
+          rounds = [
+              {
+                  'result': Path('analysis/r625_suffix_paradigm_network_results.txt'),
+                  'script': Path('analysis/r625_suffix_paradigm_network.py'),
+                  'workflow': '.github/workflows/bootstrap-r625-morphology-network.yml',
+                  'invocation': 'python analysis/r625_suffix_paradigm_network.py',
+                  'patch': optimized_r625,
+              },
+              {
+                  'result': Path('analysis/r626_morphology_uncertainty_audit_results.txt'),
+                  'script': Path('analysis/r626_morphology_uncertainty_audit.py'),
+                  'workflow': '.github/workflows/bootstrap-r626-uncertainty-audit.yml',
+                  'invocation': 'python analysis/r626_morphology_uncertainty_audit.py',
+                  'patch': lambda s: register_dynamic_module(s)
+                      .replace('scenario_result(records, excluded, 50_000)', 'scenario_result(records, excluded, 10_000)')
+                      .replace('Each scenario uses 50,000 length-conditioned permutations.', 'Each scenario uses 10,000 length-conditioned permutations.'),
+              },
+              {
+                  'result': Path('analysis/r627_heldout_affix_productivity_results.txt'),
+                  'script': Path('analysis/r627_heldout_affix_productivity.py'),
+                  'workflow': '.github/workflows/bootstrap-r627-heldout-affix-productivity.yml',
+                  'invocation': 'python analysis/r627_heldout_affix_productivity.py',
+                  'patch': lambda s: register_dynamic_module(s).replace('N_PERM = 100_000', 'N_PERM = 50_000', 1),
+              },
+              {
+                  'result': Path('analysis/r628_formula_gap_induction_results.txt'),
+                  'script': Path('analysis/r628_formula_gap_induction.py'),
+                  'workflow': '.github/workflows/bootstrap-r628-formula-gap-induction.yml',
+                  'invocation': 'python analysis/r628_formula_gap_induction.py',
+                  'patch': register_dynamic_module,
+              },
+          ]
+
+          for round_spec in rounds:
+              if round_spec['result'].exists():
+                  print(f"preserving {round_spec['result']}")
+                  continue
+              source = extract(
+                  round_spec['workflow'],
+                  str(round_spec['script']),
+                  round_spec['invocation'],
+              )
+              source = round_spec['patch'](source)
+              round_spec['script'].parent.mkdir(parents=True, exist_ok=True)
+              round_spec['script'].write_text(source, encoding='utf-8')
+              subprocess.run(['python', str(round_spec['script'])], check=True)
+          PY
+
+      - name: Build calibrated batch summary
+        run: |
+          set -euo pipefail
+          mkdir -p reports/batches
+          python - <<'PY'
+          from __future__ import annotations
+
+          import json
+          from pathlib import Path
+
+          def load(path):
+              return json.loads(Path(path).read_text(encoding='utf-8'))
+
+          r625 = load('reports/r625/suffix_paradigm_network.json')
+          r626 = load('reports/r626/morphology_uncertainty_audit.json')
+          r627 = load('reports/r627/heldout_affix_productivity.json')
+          r628 = load('reports/r628/formula_gap_induction.json')
+
+          fixed625 = {r['ending']: r for r in r625['rows'] if r['ending'] in {'TE', 'JE', 'TI'}}
+          fixed626 = {r['ending']: r for r in r626['candidate_comparison']}
+          fixed627 = {
+              r['affix']: r for r in r627['rows']
+              if r['orientation'] == 'suffix' and r['affix'] in {'TE', 'JE', 'TI'}
+          }
+          summary = {
+              'rounds': ['r625', 'r626', 'r627', 'r628'],
+              'r625_promotions': r625['promotions'],
+              'r626_robust_candidates': r626['robust_candidates'],
+              'r627_productive_affixes': r627['productive_affixes'],
+              'r628_slot_candidates': r628['slot_candidates'],
+              'fixed_endings': {},
+          }
+          for ending in ('TE', 'JE', 'TI'):
+              a = fixed625.get(ending)
+              b = fixed626.get(ending)
+              c = fixed627.get(ending)
+              summary['fixed_endings'][ending] = {
+                  'r625': None if not a else {
+                      'types': a['types'], 'occurrences': a['occurrences'],
+                      'bare_stems': a['bare_stems'], 'alternant_stems': a['alternant_stems'],
+                      'q_paradigm': a['q_paradigm'], 'q_final': a['q_final'],
+                      'q_num_deplete': a['q_num_deplete'], 'promotion_gate': a['promotion_gate'],
+                  },
+                  'r626_robust': None if not b else b['robust_function_candidate'],
+                  'r627': None if not c else {
+                      'fold_trials': c['fold_trials'], 'fold_successes': c['fold_successes'],
+                      'success_folds': c['success_folds'], 'success_sites': c['success_sites'],
+                      'q_productivity': c['q_productivity'],
+                      'productivity_gate': c['productivity_gate'],
+                  },
+              }
+          Path('reports/batches/r625_r628_summary.json').write_text(
+              json.dumps(summary, ensure_ascii=False, indent=2) + '\n', encoding='utf-8'
+          )
+
+          lines = [
+              '# R625–R628 controlled decipherment batch',
+              '',
+              'This batch tests morphology and ritual-slot function without assigning',
+              'phonetic values, lexical glosses, named grammatical cases, or language affiliation.',
+              '',
+              '## Machine verdicts',
+              '',
+              f"- R625 full-inventory morphology gates: {', '.join(r625['promotions']) or 'none'}",
+              f"- R626 uncertainty-robust gates: {', '.join(r626['robust_candidates']) or 'none'}",
+              f"- R627 held-out productive affixes: {', '.join(r627['productive_affixes']) or 'none'}",
+              f"- R628 held-out formula-gap candidates: {', '.join(r628['slot_candidates']) or 'none'}",
+              '',
+              '## Fixed endings',
+              '',
+          ]
+          for ending in ('TE', 'JE', 'TI'):
+              entry = summary['fixed_endings'][ending]
+              lines.append(f"### `-{ending}`")
+              a, c = entry['r625'], entry['r627']
+              if a:
+                  lines.append(
+                      f"R625: {a['types']} types, {a['occurrences']} occurrences, "
+                      f"{a['bare_stems']} bare-stem links, {a['alternant_stems']} alternant-stem links; "
+                      f"q(paradigm)={a['q_paradigm']:.6g}; gate={'PASS' if a['promotion_gate'] else 'FAIL'}."
+                  )
+              else:
+                  lines.append('R625: below the fixed inventory threshold.')
+              lines.append(f"R626 uncertainty-robust gate: {'PASS' if entry['r626_robust'] else 'FAIL'}.")
+              if c:
+                  lines.append(
+                      f"R627: {c['fold_successes']}/{c['fold_trials']} unseen-form stem recoveries "
+                      f"across {c['success_folds']} folds and {c['success_sites']} sites; "
+                      f"q={c['q_productivity']:.6g}; gate={'PASS' if c['productivity_gate'] else 'FAIL'}."
+                  )
+              else:
+                  lines.append('R627: below the held-out inventory threshold.')
+              lines.append('')
+          lines += [
+              '## Interpretation guard',
+              '',
+              'A pass supports only distributional segmentation or an anchor-relative formula',
+              'slot. It cannot by itself establish the spoken value, exact denotation, a named',
+              'case, or the language family. A failure is retained as a negative result.',
+              '',
+          ]
+          Path('reports/batches/R625_R628_SUMMARY.md').write_text('\n'.join(lines), encoding='utf-8')
+          print('\n'.join(lines))
+          PY
+
+      - name: Validate and commit directly to master
+        run: |
+          set -euo pipefail
+          python -m unittest discover -s tests -v
+          python tools/repo_audit.py --no-links
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm -f --ignore-unmatch \
+            .github/workflows/bootstrap-r625-r628-orchestrator.yml \
+            .github/workflows/bootstrap-r625-fast-retry.yml \
+            .github/workflows/bootstrap-r625-morphology-network.yml \
+            .github/workflows/bootstrap-r626-uncertainty-audit.yml \
+            .github/workflows/bootstrap-r627-heldout-affix-productivity.yml \
+            .github/workflows/bootstrap-r628-formula-gap-induction.yml \
+            .github/workflows/bootstrap-fix-r625-imports.yml \
+            .github/workflows/bootstrap-fix-research-queues.yml \
+            .github/workflows/bootstrap-tune-research-permutations.yml
+          git add analysis/r625_suffix_paradigm_network.py \
+                  analysis/r625_suffix_paradigm_network_results.txt \
+                  analysis/r626_morphology_uncertainty_audit.py \
+                  analysis/r626_morphology_uncertainty_audit_results.txt \
+                  analysis/r627_heldout_affix_productivity.py \
+                  analysis/r627_heldout_affix_productivity_results.txt \
+                  analysis/r628_formula_gap_induction.py \
+                  analysis/r628_formula_gap_induction_results.txt \
+                  reports/r625 reports/r626 reports/r627 reports/r628 reports/batches
+          git diff --cached --check
+          git commit -m 'Analysis r625-r628: controlled morphology and ritual-slot batch'
+          git pull --rebase origin master
+          git push origin HEAD:master
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r625-r628-final-batch
+          path: |
+            analysis/r625_*results.txt
+            analysis/r626_*results.txt
+            analysis/r627_*results.txt
+            analysis/r628_*results.txt
+            reports/r625
+            reports/r626
+            reports/r627
+            reports/r628
+            reports/batches
+          retention-days: 21
+          if-no-files-found: warn
