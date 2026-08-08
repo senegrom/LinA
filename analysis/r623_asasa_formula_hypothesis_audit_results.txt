@@ -1,0 +1,157 @@
+ROUND r623 — AUDIT OF 2026 FORMULA AND TERMINAL -JE HYPOTHESES
+==============================================================================
+
+DATA AND SCOPE
+------------------------------------------------------------------------------
+Committed corpus records: 1,721
+External hypothesis source: Brent Davis, “Recent linguistics-based advances in
+the study of Linear A”, ASASA(RAME) 1 (2026), pp. 43–60.
+
+The tests below use only structural predictions that can be checked in the
+committed corpus. Proposed English glosses are not used to define the tests.
+Conventional transliteration values are labels, not claimed phonetic readings.
+
+A. OFFERING-FORMULA ORDER: STRONG STRUCTURE, NO LEXICAL READ
+------------------------------------------------------------------------------
+Five recurrent families were fixed before scoring:
+  S1 = canonical I-*301 head family
+  S3 = SA-SA-RA-ME family
+  S4 = U-NA-/KA-/NA-SI family
+  S5 = I-PI-NA-MA / I-PI family
+  S6 = SI-RU family
+
+Documents with at least two recognised families: 16
+All ten possible family pairs are directly witnessed.
+Pairwise family comparisons: 50
+Inversions against S1 < S3 < S4 < S5 < S6: 0
+
+Conditioning on the family definitions and the set of families present in each
+document, the exact probability that independently random within-document
+orders would be compatible with some single global order is:
+
+  120 / 509,607,936,000 = 2.35475139853e-10
+
+This strongly validates a rigid formula architecture. It does not identify the
+lexical meaning of S1, prove that S1 means “gives”, establish a complete English
+translation, or establish VSO word order. The probability is conditional on the
+scholarly pre-selection of the five families and therefore is not a discovery
+p-value for the families themselves.
+
+B. CLAIM THAT THE ITEM AFTER S1 IS ALWAYS THE DEDICANT/SUBJECT
+------------------------------------------------------------------------------
+Exact canonical head: A-TA-I-*301-WA-JA
+Occurrences with a following content token: 11
+Distinct following tokens: 11
+
+Following tokens:
+  IOZa2  JA-DI-KI-TU
+  IOZa3  AU
+  IOZa7  JA-TI-*321
+  KOZa1  TU-RU-SA
+  PKZa12 A-DI-KI-TE
+  SYZa1  I-DA-MI
+  SYZa2  JA-SU-MA-TU-OLIV
+  SYZa3  SE-KA-NA-SI
+  SYZa4  JA-I-NWA-ZA
+  SYZa8  JA-JA
+  TLZa1  O-SU-QA-RE
+
+A matched rough null sampled successors from other content-token transitions on
+non-administrative supports. Eleven distinct successors out of eleven were not
+unusual under that null:
+
+  empirical p = 0.850961
+
+More importantly, SY Za 3 places SE-KA-NA-SI, an S4-family form, directly after
+the canonical S1 head. This demonstrates optional-slot compression: the second
+written item is not invariably a subject or dedicant. A dedicant/subject slot in
+fuller versions remains plausible, but surface position 2 cannot be equated with
+that function mechanically.
+
+C. SY ZA 2 OLIV/OLE SEGMENTATION AND A-JA
+------------------------------------------------------------------------------
+Committed tokenisation:
+
+  A-TA-I-*301-WA-JA | divider | JA-SU-MA-TU-OLIV | 1 |
+  newline | U-NA-KA-NA-SI-OLE | newline | A-JA
+
+OLIV and OLE are not separately divided words. They terminate the undivided
+sequences JA-SU-MA-TU-OLIV and U-NA-KA-NA-SI-OLE. Their syllabic/sign prefixes
+contain four and five elements respectively. Every other commodity-bearing
+token in the committed corpus has at most two preceding elements.
+
+Consequently, treating OLIV and OLE as clean substitutions for formula slots 3
+and 5 is plausible but requires two segmentation decisions in one inscription;
+it is not two independent lexical equations.
+
+Exact A-JA occurs in three materially different contexts:
+  MA4b   tablet; before HIDE+[?] and numerical material
+  PEZc4  inked inscription; paired with JA-SI
+  SYZa2  final after the OLE compound
+
+The corpus therefore does not independently support the exact gloss A-JA =
+“much”. Such a reading would require context-dependent polysemy, homography, or
+a segmentation argument not established by the present evidence.
+
+D. CORPUS-WIDE TERMINAL-ENDING SCREEN: -JE
+------------------------------------------------------------------------------
+Screen design:
+  • all endings represented by at least four distinct word types;
+  • 56 endings tested;
+  • matched randomisation by type frequency bin and word length;
+  • 50,000 permutations per ending;
+  • joint statistic = number of types confined to non-administrative supports
+    plus number of types always in document-final word position;
+  • Benjamini–Hochberg and Bonferroni correction across all 56 endings.
+
+Only two endings survive both corrections:
+
+  ending  types  empirical p   BH q        Bonferroni p
+  -TE       44   0.000179996   0.00615988  0.0100798
+  -JE        7   0.000219996   0.00615988  0.0123198
+
+Occurrence-level checks for -JE:
+  non-administrative support: 6/8 versus 374/1,310; Fisher p = 0.00894544
+  document-final word:        7/8 versus 539/1,310; Fisher p = 0.0104844
+
+-JE forms and documents:
+  *306-TA-JE  ARKHZc8, FOZc1
+  A-JE        THEZb7
+  A-TA-NA-JE  THEZb6
+  KA-JE       KN22a
+  RI-TA-JE    KH6
+  SE-JE       LACHZa1
+  TA-NA-MA-JE PEZg6
+
+Sensitivity of the matched-type test:
+  all -JE types:                  p = 0.000219996
+  remove Theran types:            p = 0.00649987
+  remove repeated *306-TA-JE:     p = 0.00627987
+  remove both clusters:           p = 0.0948781
+
+Interpretation: -JE should be upgraded from a purely phonotactic-looking ending
+to a low-to-moderate-confidence edge/relational or label-forming ending
+candidate. The signal is cluster-sensitive and does not establish a case value,
+phonetic value, English translation, or language affiliation. The repeated
+*306-TA-JE labels at Arkalokhori and Fourni are especially important, but their
+short isolated contexts prevent a denotational reading.
+
+VERDICT
+------------------------------------------------------------------------------
+Strengthened:
+  • a rigid, globally ordered offering-formula architecture;
+  • -JE as a real functional/morphological candidate worthy of epigraphic audit.
+
+Not established:
+  • S1 = “gives” as a lexical read;
+  • every second written item = subject/dedicant;
+  • A-JA = “much”;
+  • the proposed complete English rendering;
+  • VSO as a deciphered grammatical fact;
+  • any new phonetic value or language-family assignment.
+
+Highest-value checks once full RILA-S1 is available:
+  1. authoritative segmentation and facsimile of SY Za 2;
+  2. every -JE form and its line/word boundary in the new edition;
+  3. fragments immediately following S1 heads, to test omitted slots;
+  4. palaeographic identity and object context of *306-TA-JE at both sites.
