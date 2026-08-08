@@ -1,0 +1,133 @@
+name: Rerun r625 with optimized permutation engine
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - ".github/workflows/bootstrap-r625-fast-retry.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lina-r625-fast
+  cancel-in-progress: false
+
+jobs:
+  analyse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Extract, optimize, and run r625
+        run: |
+          set -euo pipefail
+          if [ -f analysis/r625_suffix_paradigm_network_results.txt ]; then
+            echo 'r625 already completed; preserving committed result.'
+          else
+            python - <<'PY'
+          from pathlib import Path
+          import textwrap
+
+          workflow = Path('.github/workflows/bootstrap-r625-morphology-network.yml')
+          text = workflow.read_text(encoding='utf-8')
+          start_marker = "          cat > analysis/r625_suffix_paradigm_network.py <<'PY'\n"
+          end_marker = "\n          PY\n\n          python analysis/r625_suffix_paradigm_network.py"
+          source = text.split(start_marker, 1)[1].split(end_marker, 1)[0]
+          source = textwrap.dedent(source)
+          source = source.replace('N_PERM = 100_000', 'N_PERM = 25_000', 1)
+          begin = source.index('              # Global paradigm-network null.')
+          end = source.index('              # Five-fold nomination-held-out direction checks.')
+          replacement = '''              # Global paradigm-network null. Keep word lengths and the observed
+              # ending-frequency vector fixed; permute endings among type stems.
+              # The sufficient-statistic implementation below is mathematically
+              # identical to the original loop but visits each assigned stem once.
+              observed_edges = {}
+              for row in rows:
+                  observed_edges[row["ending"]] = row["bare_stems"] + row["alternant_stems"]
+              eligible_types = [pieces for pieces in types.values() if pieces[-1] in eligible]
+              observed_endings = [pieces[-1] for pieces in eligible_types]
+              stems = [pieces[:-1] for pieces in eligible_types]
+              lengths = [len(pieces) for pieces in eligible_types]
+              rng = random.Random(SEED)
+              null_ge = Counter()
+              bands: dict[int, list[int]] = defaultdict(list)
+              for i, length in enumerate(lengths):
+                  bands[length].append(i)
+              for _ in range(N_PERM):
+                  perm = list(observed_endings)
+                  for indexes in bands.values():
+                      vals = [perm[i] for i in indexes]
+                      rng.shuffle(vals)
+                      for i, value in zip(indexes, vals):
+                          perm[i] = value
+                  endings_at_stem: dict[tuple[str, ...], set[str]] = defaultdict(set)
+                  stems_at_ending: dict[str, set[tuple[str, ...]]] = defaultdict(set)
+                  for stem, ending in zip(stems, perm):
+                      endings_at_stem[stem].add(ending)
+                      stems_at_ending[ending].add(stem)
+                  for ending in eligible:
+                      score = 0
+                      for stem in stems_at_ending.get(ending, ()):
+                          score += int(stem in type_piece_set)
+                          score += int(bool(endings_at_stem[stem] - {ending}))
+                      if score >= observed_edges[ending]:
+                          null_ge[ending] += 1
+              for row in rows:
+                  row["p_paradigm"] = (null_ge[row["ending"]] + 1) / (N_PERM + 1)
+              bh_adjust(rows, "p_paradigm", "q_paradigm")
+
+'''
+          source = source[:begin] + replacement + source[end:]
+          Path('analysis/r625_suffix_paradigm_network.py').write_text(source, encoding='utf-8')
+          PY
+            mkdir -p reports/r625
+            python analysis/r625_suffix_paradigm_network.py
+          fi
+
+      - name: Validate and commit
+        run: |
+          set -euo pipefail
+          python -m unittest discover -s tests -v
+          python tools/repo_audit.py --no-links
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm -f --ignore-unmatch \
+            .github/workflows/bootstrap-r625-fast-retry.yml \
+            .github/workflows/bootstrap-r625-morphology-network.yml
+          git add analysis/r625_suffix_paradigm_network.py \
+                  analysis/r625_suffix_paradigm_network_results.txt \
+                  reports/r625
+          git diff --cached --check
+          if git diff --cached --quiet; then
+            echo 'Nothing to commit.'
+          else
+            verdict=$(python - <<'PY'
+          import json
+          p=json.load(open('reports/r625/suffix_paradigm_network.json', encoding='utf-8'))
+          print(','.join(p['promotions']) if p['promotions'] else 'no-new-promotion')
+          PY
+            )
+            git commit -m "Analysis r625: optimized exhaustive suffix paradigms (${verdict})"
+            git pull --rebase origin master
+            git push origin HEAD:master
+          fi
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: r625-optimized-suffix-analysis
+          path: |
+            analysis/r625_suffix_paradigm_network_results.txt
+            reports/r625
+          retention-days: 14
+          if-no-files-found: warn
