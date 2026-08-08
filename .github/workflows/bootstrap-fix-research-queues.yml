@@ -1,0 +1,51 @@
+name: Isolate prerequisite research workflow queues
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - ".github/workflows/bootstrap-fix-research-queues.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Give prerequisite rounds independent queues
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          from pathlib import Path
+          replacements = {
+              '.github/workflows/bootstrap-r626-uncertainty-audit.yml': 'lina-r626-morphology',
+              '.github/workflows/bootstrap-r627-heldout-affix-productivity.yml': 'lina-r627-productivity',
+              '.github/workflows/bootstrap-r628-formula-gap-induction.yml': 'lina-r628-formula',
+          }
+          for raw, group in replacements.items():
+              path = Path(raw)
+              if not path.exists():
+                  continue
+              text = path.read_text(encoding='utf-8')
+              text = text.replace('group: lina-research-serial', f'group: {group}')
+              path.write_text(text, encoding='utf-8')
+          PY
+
+      - name: Commit patch and remove fixer
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm .github/workflows/bootstrap-fix-research-queues.yml
+          git add .github/workflows/bootstrap-r626-uncertainty-audit.yml \
+                  .github/workflows/bootstrap-r627-heldout-affix-productivity.yml \
+                  .github/workflows/bootstrap-r628-formula-gap-induction.yml
+          git diff --cached --check
+          git commit -m 'Maintenance: isolate queued research prerequisites [skip research]'
+          git push origin HEAD:master
