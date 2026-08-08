@@ -1,0 +1,391 @@
+name: Bootstrap RILA-S1 from correct EFA Academia upload
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - ".github/workflows/bootstrap-rila-s1-correct-academia.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rila-s1-correct-academia
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    env:
+      PAPER_PAGE: https://www.academia.edu/128671964/Recueil_des_inscriptions_en_lin%C3%A9aire_A_Suppl%C3%A9ment_1_RILA_S1_par_Maurizio_Del_Freo_et_Julien_Zurbach
+      ATTACHMENT_URL: https://www.academia.edu/attachments/122212883/download_file?s=profile
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install acquisition and extraction tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils
+          python -m pip install --disable-pip-version-check --quiet requests pypdf pymupdf playwright
+          python -m playwright install --with-deps chromium >/dev/null
+
+      - name: Retrieve the correct EFA author/publisher upload
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p .private-source/diagnostics data/intake/rila_s1_private reports/rila_s1_private
+
+          cat > .private-source/acquire_correct.py <<'PY'
+          from __future__ import annotations
+
+          import json
+          import re
+          import sys
+          from pathlib import Path
+          from urllib.parse import urljoin
+
+          import fitz
+          import requests
+          from playwright.sync_api import TimeoutError as PlaywrightTimeoutError
+          from playwright.sync_api import sync_playwright
+
+          PAPER = "https://www.academia.edu/128671964/Recueil_des_inscriptions_en_lin%C3%A9aire_A_Suppl%C3%A9ment_1_RILA_S1_par_Maurizio_Del_Freo_et_Julien_Zurbach"
+          ATTACHMENT = "https://www.academia.edu/attachments/122212883/download_file?s=profile"
+          OUT = Path(".private-source/rila_s1_full.pdf")
+          DIAG = Path(".private-source/diagnostics")
+          DIAG.mkdir(parents=True, exist_ok=True)
+          UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/128 Safari/537.36"
+
+          def validate_pdf(data: bytes, source: str) -> bool:
+              if not data.startswith(b"%PDF-") or len(data) < 500_000:
+                  return False
+              probe = DIAG / "candidate.pdf"
+              probe.write_bytes(data)
+              try:
+                  doc = fitz.open(str(probe))
+                  pages = len(doc)
+                  doc.close()
+              except Exception as exc:
+                  (DIAG / "pdf_validation_error.txt").write_text(repr(exc), encoding="utf-8")
+                  return False
+              (DIAG / "candidate_validation.json").write_text(
+                  json.dumps({"source": source, "bytes": len(data), "pages": pages}, indent=2) + "\n",
+                  encoding="utf-8",
+              )
+              # The full edition is roughly 300 pages. Reject the 3-page public
+              # frontmatter and any other partial preview.
+              if pages < 100:
+                  return False
+              OUT.write_bytes(data)
+              (DIAG / "acquisition_source.txt").write_text(source + "\n", encoding="utf-8")
+              print(f"Acquired full RILA-S1: {pages} pages, {len(data):,} bytes, from {source}")
+              return True
+
+          def record_response(label: str, response: requests.Response) -> bytes:
+              data = response.content
+              (DIAG / f"{label}.json").write_text(
+                  json.dumps(
+                      {
+                          "requested": response.request.url,
+                          "status": response.status_code,
+                          "effective_url": response.url,
+                          "content_type": response.headers.get("content-type"),
+                          "content_disposition": response.headers.get("content-disposition"),
+                          "bytes": len(data),
+                          "history": [item.status_code for item in response.history],
+                      },
+                      indent=2,
+                  )
+                  + "\n",
+                  encoding="utf-8",
+              )
+              if len(data) <= 3_000_000 and not data.startswith(b"%PDF-"):
+                  (DIAG / f"{label}.body").write_bytes(data)
+              return data
+
+          def direct() -> bool:
+              session = requests.Session()
+              session.headers.update(
+                  {
+                      "User-Agent": UA,
+                      "Accept": "text/html,application/pdf,application/octet-stream,*/*",
+                      "Accept-Language": "en-GB,en;q=0.9",
+                  }
+              )
+              try:
+                  page = session.get(PAPER, timeout=90, allow_redirects=True)
+                  page_data = record_response("paper_page", page)
+                  if validate_pdf(page_data, page.url):
+                      return True
+              except Exception as exc:
+                  (DIAG / "paper_page.error.txt").write_text(repr(exc), encoding="utf-8")
+
+              for suffix, url in (
+                  ("attachment_profile", ATTACHMENT),
+                  ("attachment_download", ATTACHMENT.replace("s=profile", "s=download")),
+                  ("attachment_none", ATTACHMENT.split("?", 1)[0]),
+              ):
+                  try:
+                      response = session.get(
+                          url,
+                          headers={"Referer": PAPER},
+                          timeout=180,
+                          allow_redirects=True,
+                      )
+                      data = record_response(suffix, response)
+                      if validate_pdf(data, response.url):
+                          return True
+                  except Exception as exc:
+                      (DIAG / f"{suffix}.error.txt").write_text(repr(exc), encoding="utf-8")
+              return False
+
+          def browser() -> bool:
+              with sync_playwright() as p:
+                  browser = p.chromium.launch(headless=True)
+                  context = browser.new_context(
+                      accept_downloads=True,
+                      user_agent=UA,
+                      viewport={"width": 1440, "height": 1100},
+                  )
+                  page = context.new_page()
+                  candidates: set[str] = {ATTACHMENT}
+                  pdf_bodies: list[tuple[str, bytes]] = []
+
+                  def inspect_response(response):
+                      candidates.add(response.url)
+                      ctype = (response.headers.get("content-type") or "").lower()
+                      if "application/pdf" in ctype or response.url.lower().endswith(".pdf"):
+                          try:
+                              pdf_bodies.append((response.url, response.body()))
+                          except Exception:
+                              pass
+
+                  page.on("response", inspect_response)
+                  try:
+                      response = page.goto(PAPER, wait_until="domcontentloaded", timeout=120_000)
+                      (DIAG / "browser_status.txt").write_text(
+                          f"status={response.status if response else None}\nurl={page.url}\n",
+                          encoding="utf-8",
+                      )
+                      page.wait_for_timeout(8_000)
+                      page.screenshot(path=str(DIAG / "academia_page.png"), full_page=True)
+
+                      for label in ("Accept all", "Accept", "I agree"):
+                          loc = page.get_by_text(label, exact=False)
+                          if loc.count():
+                              try:
+                                  loc.first.click(timeout=3_000)
+                                  break
+                              except Exception:
+                                  pass
+
+                      html = page.content()
+                      (DIAG / "academia_page.html").write_text(html, encoding="utf-8")
+                      for found in re.findall(r"https?://[^\s\"'<>\\]+", html):
+                          candidates.add(found.rstrip(").,;"))
+                      for href in page.locator("a[href]").evaluate_all("els => els.map(e => e.href)"):
+                          candidates.add(str(href))
+
+                      # First use browser cookies against every attachment/PDF-like URL.
+                      promising = [
+                          u for u in candidates
+                          if any(t in u.lower() for t in ("122212883", "attachment", "download_file", ".pdf", "cloudfront", "amazonaws"))
+                      ]
+                      (DIAG / "browser_candidate_urls.json").write_text(
+                          json.dumps(sorted(promising), indent=2) + "\n", encoding="utf-8"
+                      )
+                      for url in promising[:200]:
+                          try:
+                              r = context.request.get(
+                                  urljoin(page.url, url),
+                                  headers={"Referer": page.url},
+                                  timeout=180_000,
+                                  fail_on_status_code=False,
+                              )
+                              body = r.body()
+                              if validate_pdf(body, f"browser request {r.url}"):
+                                  browser.close()
+                                  return True
+                          except Exception:
+                              continue
+
+                      # Then click the visible download controls, accepting either a
+                      # browser download event or an intercepted PDF response.
+                      labels = ("Download free PDF", "Download PDF", "Download")
+                      for label in labels:
+                          loc = page.get_by_text(label, exact=False)
+                          if not loc.count():
+                              continue
+                          try:
+                              with page.expect_download(timeout=60_000) as info:
+                                  loc.first.click(timeout=15_000)
+                              download = info.value
+                              path = download.path()
+                              if path and validate_pdf(Path(path).read_bytes(), f"download event {download.url}"):
+                                  browser.close()
+                                  return True
+                          except PlaywrightTimeoutError:
+                              page.wait_for_timeout(15_000)
+                          except Exception:
+                              continue
+
+                      for url, body in pdf_bodies:
+                          if validate_pdf(body, f"intercepted response {url}"):
+                              browser.close()
+                              return True
+                  except Exception as exc:
+                      (DIAG / "browser.error.txt").write_text(repr(exc), encoding="utf-8")
+                  finally:
+                      if not OUT.exists():
+                          browser.close()
+              return False
+
+          if not (direct() or browser()):
+              print("Correct EFA Academia upload did not yield the full PDF; diagnostics retained.", file=sys.stderr)
+              raise SystemExit(2)
+          PY
+
+          python .private-source/acquire_correct.py
+          file .private-source/rila_s1_full.pdf
+          test "$(head -c 5 .private-source/rila_s1_full.pdf)" = '%PDF-'
+          sha256sum .private-source/rila_s1_full.pdf | tee .private-source/rila_s1_full.sha256
+          pdfinfo .private-source/rila_s1_full.pdf | tee .private-source/rila_s1_full.pdfinfo
+
+      - name: Extract page-indexed private transcription
+        run: |
+          set -euo pipefail
+          pdftotext -layout -enc UTF-8 \
+            .private-source/rila_s1_full.pdf \
+            data/intake/rila_s1_private/rila_s1_raw.txt
+
+          python - <<'PY'
+          from __future__ import annotations
+
+          import hashlib
+          import json
+          import re
+          from collections import Counter
+          from pathlib import Path
+
+          import fitz
+          from pypdf import PdfReader
+
+          pdf = Path('.private-source/rila_s1_full.pdf')
+          out = Path('data/intake/rila_s1_private')
+          reports = Path('reports/rila_s1_private')
+          data = pdf.read_bytes()
+          doc = fitz.open(str(pdf))
+          reader = PdfReader(str(pdf))
+
+          pages = []
+          with (out / 'rila_s1_pages.jsonl').open('w', encoding='utf-8') as handle:
+              for pdf_page, page in enumerate(doc, 1):
+                  text = page.get_text('text')
+                  row = {
+                      'pdf_page': pdf_page,
+                      'characters': len(text),
+                      'printed_page_candidates': re.findall(
+                          r'(?m)^\s*([ivxlcdm]+|\d{1,3})\s*$', text, flags=re.I
+                      )[:6],
+                      'text': text,
+                  }
+                  pages.append(row)
+                  handle.write(json.dumps(row, ensure_ascii=False) + '\n')
+
+          source = {
+              'title': 'Recueil des inscriptions en linéaire A. Supplément 1 (RILA-S1)',
+              'authors': ['Maurizio Del Freo', 'Julien Zurbach'],
+              'publisher': "École française d’Athènes",
+              'publication_year': 2024,
+              'isbn': '978-2-86958-642-0',
+              'source_page': 'https://www.academia.edu/128671964/Recueil_des_inscriptions_en_lin%C3%A9aire_A_Suppl%C3%A9ment_1_RILA_S1_par_Maurizio_Del_Freo_et_Julien_Zurbach',
+              'attachment_url': 'https://www.academia.edu/attachments/122212883/download_file?s=profile',
+              'access_note': 'EFA author/publisher Academia upload; private-repository research transcription only.',
+              'pdf_sha256': hashlib.sha256(data).hexdigest(),
+              'pdf_bytes': len(data),
+              'pdf_pages_pypdf': len(reader.pages),
+              'pdf_pages_pymupdf': len(doc),
+              'text_characters': sum(row['characters'] for row in pages),
+              'pages_with_text': sum(bool(row['text'].strip()) for row in pages),
+          }
+          (out / 'source.json').write_text(
+              json.dumps(source, ensure_ascii=False, indent=2) + '\n', encoding='utf-8'
+          )
+
+          siglum_re = re.compile(
+              r'(?<![A-Za-z0-9])([A-Z]{1,8}(?:\(\?\))?\s*'
+              r'(?:Wa|Wb|Wc|Wd|We|Wg|Wy|Za|Zb|Zc|Ze|Zf|Zg)?\s*'
+              r'\d+(?:[a-z]|bis|ter|quater|<\d+>)?)(?![A-Za-z0-9])'
+          )
+          mentions = []
+          headings = []
+          for row in pages:
+              for match in siglum_re.finditer(row['text']):
+                  mentions.append({'pdf_page': row['pdf_page'], 'raw': ' '.join(match.group(1).split())})
+              for line in row['text'].splitlines():
+                  clean = ' '.join(line.split())
+                  if clean and len(clean) <= 180 and (
+                      clean.isupper()
+                      or re.match(r'^(Introduction|Concordance|Abréviations|INSCRIPTIONS|INDEX|PLANCHES)', clean)
+                  ):
+                      headings.append({'pdf_page': row['pdf_page'], 'text': clean})
+
+          counts = Counter(item['raw'] for item in mentions)
+          (reports / 'rila_s1_siglum_mentions.json').write_text(
+              json.dumps(mentions, ensure_ascii=False, indent=2) + '\n', encoding='utf-8'
+          )
+          (reports / 'rila_s1_headings.json').write_text(
+              json.dumps(headings, ensure_ascii=False, indent=2) + '\n', encoding='utf-8'
+          )
+          with (reports / 'rila_s1_siglum_counts.tsv').open('w', encoding='utf-8') as handle:
+              handle.write('raw_siglum\tmentions\n')
+              for siglum, count in sorted(counts.items()):
+                  handle.write(f'{siglum}\t{count}\n')
+
+          source['candidate_siglum_mentions'] = len(mentions)
+          source['distinct_candidate_sigla'] = len(counts)
+          source['text_sha256'] = hashlib.sha256((out / 'rila_s1_raw.txt').read_bytes()).hexdigest()
+          (out / 'source.json').write_text(
+              json.dumps(source, ensure_ascii=False, indent=2) + '\n', encoding='utf-8'
+          )
+          print(json.dumps(source, ensure_ascii=False, indent=2))
+          PY
+
+      - name: Upload the full source and diagnostics as a private short-lived artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rila-s1-correct-academia-source-and-diagnostics
+          path: |
+            .private-source/rila_s1_full.pdf
+            .private-source/rila_s1_full.sha256
+            .private-source/rila_s1_full.pdfinfo
+            .private-source/diagnostics
+          retention-days: 7
+          if-no-files-found: warn
+
+      - name: Commit extraction and clean obsolete acquisition workflows
+        if: success()
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm .github/workflows/bootstrap-rila-s1-correct-academia.yml
+          for obsolete in \
+            .github/workflows/rila-s1-private-ingest.yml \
+            .github/workflows/bootstrap-rila-downacademia.yml \
+            .github/workflows/bootstrap-rila-cnr-concordance.yml; do
+            if [ -f "$obsolete" ]; then git rm "$obsolete"; fi
+          done
+          git add data/intake/rila_s1_private reports/rila_s1_private
+          git diff --cached --check
+          git commit -m 'Data: ingest full private RILA-S1 transcription [skip research]'
+          git push origin HEAD:master
