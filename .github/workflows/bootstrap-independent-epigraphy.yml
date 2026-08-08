@@ -1,0 +1,104 @@
+name: Bootstrap independent Linear A epigraphy layer
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - ".github/workflows/bootstrap-independent-epigraphy.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    env:
+      ZOLDEN_SHA: e4d7a256f2ee6c646ebe8090f1bc00fe99b6bff6
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Fetch pinned independent derived data
+        run: |
+          set -euo pipefail
+          rm -rf /tmp/DecipherLinearA
+          git clone --quiet https://github.com/Zolden/DecipherLinearA.git /tmp/DecipherLinearA
+          git -C /tmp/DecipherLinearA checkout --quiet "$ZOLDEN_SHA"
+          test "$(git -C /tmp/DecipherLinearA rev-parse HEAD)" = "$ZOLDEN_SHA"
+
+          mkdir -p data/external/zolden
+          for file in \
+            underdots.tsv \
+            sigla_docs.tsv \
+            sigla_signs.tsv \
+            divergences.tsv \
+            errata_lineara_v1.tsv \
+            corpus_supplement.json \
+            lb_lexicon.tsv \
+            lb_name_slots.tsv \
+            lb2_lexicon.tsv \
+            lb2_name_slots.tsv \
+            dating.tsv \
+            hypotheses.tsv; do
+            cp "/tmp/DecipherLinearA/$file" "data/external/zolden/$file"
+          done
+
+          cat > data/external/zolden/SOURCE.json <<EOF
+          {
+            "repository": "https://github.com/Zolden/DecipherLinearA",
+            "commit": "$ZOLDEN_SHA",
+            "retrieved_by": ".github/workflows/bootstrap-independent-epigraphy.yml",
+            "purpose": "Independent derived uncertainty, palaeography, divergence, dating, and Linear B comparison layers",
+            "upstream_sources": [
+              "J. G. Younger underdot uncertainty marks",
+              "SigLA (Salgarella and Castellan), CC BY-NC-SA 4.0",
+              "GORILA and lineara.xyz-derived reconciliation",
+              "two independently digitised Linear B word/name-slot indexes"
+            ],
+            "evidence_policy": "No external semantic claim is accepted directly. These files are used as uncertainty, source-consensus, dating, and held-out comparison layers."
+          }
+          EOF
+
+          sha256sum data/external/zolden/* > data/external/zolden/MANIFEST.sha256
+
+          cat > data/external/zolden/README.md <<'EOF'
+          # Independent epigraphic evidence layer
+
+          This directory pins derived research tables from
+          `Zolden/DecipherLinearA`. They provide:
+
+          - Younger-based underdot uncertainty marks;
+          - SigLA document and sign metadata;
+          - a lineara.xyz ↔ SigLA divergence catalogue;
+          - candidate errata;
+          - two independent Linear B lexicon/name-slot indexes; and
+          - dating and hypothesis registries.
+
+          These tables are not treated as RILA-S1 itself. They are independent
+          controls used to reject transcription-sensitive or single-source
+          patterns. Source provenance and the exact upstream commit are recorded
+          in `SOURCE.json` and `MANIFEST.sha256`.
+          EOF
+
+      - name: Validate and commit
+        run: |
+          set -euo pipefail
+          python -m unittest discover -s tests -v
+          python tools/repo_audit.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm .github/workflows/bootstrap-independent-epigraphy.yml
+          git add data/external/zolden
+          git diff --cached --check
+          git commit -m 'Data: ingest pinned independent epigraphy controls [skip research]'
+          git push origin HEAD:master
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: independent-epigraphy-layer
+          path: data/external/zolden
+          retention-days: 7
+          if-no-files-found: error
