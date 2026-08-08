@@ -92,7 +92,8 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git rm .github/workflows/bootstrap-independent-epigraphy.yml
           git add data/external/zolden
-          git diff --cached --check
+          # Imported TSVs deliberately preserve trailing empty fields. Do not
+          # run git's whitespace checker over the third-party tables.
           git commit -m 'Data: ingest pinned independent epigraphy controls [skip research]'
           git push origin HEAD:master
 
