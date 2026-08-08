@@ -1,0 +1,113 @@
+{
+ "round": "r630",
+ "adjudication_layer": "data/external/zolden/errata_lineara_v1.tsv",
+ "verdicts": [
+  {
+   "record": "HT107",
+   "old": "84",
+   "new": "86",
+   "verdict": "UNADJUDICABLE-IN-REPO",
+   "detail": "no errata row; SigLA table has 0 sign rows for this document, 0 of them numerals"
+  },
+  {
+   "record": "HT119",
+   "old": "67",
+   "new": "68",
+   "verdict": "EDITION-ANCHORED",
+   "detail": "errata row matches exactly: corpus 67 vs GORILA 68 (word VIR+[?])"
+  },
+  {
+   "record": "HT127b",
+   "old": "291",
+   "new": "292",
+   "verdict": "UNADJUDICABLE-IN-REPO",
+   "detail": "no errata row; SigLA table has 5 sign rows for this document, 0 of them numerals"
+  },
+  {
+   "record": "HT131b",
+   "old": "451",
+   "new": "452",
+   "verdict": "UNADJUDICABLE-IN-REPO",
+   "detail": "no errata row; SigLA table has 4 sign rows for this document, 0 of them numerals"
+  },
+  {
+   "record": "HT67",
+   "old": "402",
+   "new": "420",
+   "verdict": "UNADJUDICABLE-IN-REPO",
+   "detail": "no errata row; SigLA table has 0 sign rows for this document, 0 of them numerals"
+  },
+  {
+   "record": "TY2",
+   "old": "82",
+   "new": "84",
+   "verdict": "UNADJUDICABLE-IN-REPO",
+   "detail": "no errata row; SigLA table has 37 sign rows for this document, 0 of them numerals"
+  }
+ ],
+ "n_edition_anchored": 1,
+ "pending_errata": [
+  {
+   "doc": "HT9a",
+   "word": "KU-RO",
+   "corpus_value": "127/4",
+   "gorila_value": "156/5",
+   "in_fullD": "True",
+   "note": "сайт 31 3/4 (тихая правка) против GORILA 31 1/5",
+   "status": "CANDIDATE (ждёт апстрима Хогана)"
+  },
+  {
+   "doc": "HT13",
+   "word": "RE-ZA",
+   "corpus_value": "11/2",
+   "gorila_value": "None",
+   "in_fullD": "False",
+   "note": "сайт 5 1/2 против GORILA 5[]J — лакуна, значение неопределимо",
+   "status": "CANDIDATE (ждёт апстрима Хогана)"
+  },
+  {
+   "doc": "HT27a",
+   "word": "KU-RO",
+   "corpus_value": "335",
+   "gorila_value": "355",
+   "in_fullD": "False",
+   "note": "сайт 335 против GORILA 355",
+   "status": "CANDIDATE (ждёт апстрима Хогана)"
+  },
+  {
+   "doc": "HT123a",
+   "word": "SA-RU (дробь)",
+   "corpus_value": "None",
+   "gorila_value": "None",
+   "in_fullD": "True",
+   "note": "кодировка A701 против A711-X по прорисовке (Montecchi 2019)",
+   "status": "CANDIDATE (ждёт апстрима Хогана)"
+  }
+ ],
+ "pending_impact_scenarios": {
+  "corrected (r629 state)": {
+   "n_closed": 17,
+   "n_testable": 26,
+   "closure_rate_pct": 65.3846
+  },
+  "+ HT27a 335->355": {
+   "n_closed": 17,
+   "n_testable": 26,
+   "closure_rate_pct": 65.3846
+  },
+  "+ HT9a 3/4->1/5": {
+   "n_closed": 17,
+   "n_testable": 26,
+   "closure_rate_pct": 65.3846
+  },
+  "+ both": {
+   "n_closed": 17,
+   "n_testable": 26,
+   "closure_rate_pct": 65.3846
+  }
+ },
+ "notes": [
+  "SigLA sign rows carry word signs only; no numeral surface exists in-repo for the five unadjudicated corrections.",
+  "HT27a pre-declared: GORILA 355 would move the residual -13 -> -33 (away in magnitude, verdict unchanged, still an upward correction)."
+ ]
+}

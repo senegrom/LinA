@@ -8,13 +8,13 @@ entry point for maintained code and new analysis rounds.
 ## Current numbering
 
 - **Scientific analysis ledger:** historical scripts through `r573`, followed by
-  the external-evidence programme `r617`–`r629`.
+  the external-evidence programme `r617`–`r630`.
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
   generated surfaces, and audits without adding scientific scripts.
 - The numbering gap is intentional; old scientific filenames remain stable
   citation addresses.
 
-## Current r617–r629 outcome
+## Current r617–r630 outcome
 
 - `r617`: the pinned public source contains no new records relative to the
   committed 1,721-record snapshot; it supplies six transcription corrections,
@@ -40,9 +40,15 @@ entry point for maintained code and new analysis rounds.
   joins); forward prediction P36 registered in
   `reports/r629/registered_predictions.json`. The committed baseline stays
   frozen pending edition-page adjudication.
+- `r630`: the independent GORILA-errata layer edition-anchors HT119's
+  corrected 68 (the one P12 verdict flip); the other five corrections have no
+  in-repo numeral surface. Pending errata are pre-declared with today's
+  impact computation — including HT27a, whose GORILA value would move a
+  residual *away* from closure — and P36's blind-scoring set excludes the
+  known errata records (`reports/r630/p36_amendment.json`).
 
 The core r573 coverage and affiliation statements are unchanged. Full outputs
-are `analysis/r617_*_results.txt` through `analysis/r629_*_results.txt`, with
+are `analysis/r617_*_results.txt` through `analysis/r630_*_results.txt`, with
 machine-readable companion files under `reports/` and `data/allographs/`.
 
 ## Operational reading order
@@ -54,7 +60,7 @@ machine-readable companion files under `reports/` and `data/allographs/`.
 3. [`docs/CORPUS_PROVENANCE.md`](docs/CORPUS_PROVENANCE.md) — source granularity,
    RILA-S1 status, and identifier policy.
 4. [`docs/DECIPHERMENT_ROADMAP.md`](docs/DECIPHERMENT_ROADMAP.md) — what
-   `r617`–`r629` implement and which evidence remains blocked.
+   `r617`–`r630` implement and which evidence remains blocked.
 5. [`CONTRIBUTING.md`](CONTRIBUTING.md) — evidence and reproducibility gates.
 
 ## Maintained commands
@@ -84,10 +90,12 @@ python analysis/r619_knzg57_iconographic_transfer.py
 python analysis/r620_allograph_layer.py
 python analysis/r621_recurrence_unlock.py
 python analysis/r629_fch_correction_named_tests.py
+python analysis/r630_independent_source_adjudication.py
 ```
 
-`r629` needs only committed inputs (the frozen baseline plus
-`reports/r617_corpus_delta.json`), so it runs without the upstream download.
+`r629` and `r630` need only committed inputs (the frozen baseline,
+`reports/r617_corpus_delta.json`, and `data/external/zolden/`), so they run
+without the upstream download.
 
 The explicit duplicate policy is intentional: the upstream JavaScript contains
 two conflicting `KH101` entries. The parser's default remains fail-closed; the

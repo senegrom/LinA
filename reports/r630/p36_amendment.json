@@ -1,0 +1,13 @@
+{
+ "amends": "P36 (reports/r629/registered_predictions.json)",
+ "issued_at": "r630",
+ "append_only": true,
+ "reason": "The independent errata layer's pending rows are known to the project as of r630 and are no longer blind forecasts.",
+ "excluded_records": [
+  "HT123a",
+  "HT13",
+  "HT27a",
+  "HT9a"
+ ],
+ "rule": "At the next FC-H event, P36 is scored only on corrections to records NOT listed in excluded_records."
+}

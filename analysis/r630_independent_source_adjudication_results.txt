@@ -1,0 +1,103 @@
+==============================================================================
+R630 -- INDEPENDENT-SOURCE ADJUDICATION OF THE FC-H CORRECTIONS
+        (and the P36 blindness amendment)
+==============================================================================
+
+Adjudication layer : data/external/zolden/errata_lineara_v1.tsv
+                     (independent GORILA-vs-database value catalogue,
+                     provenance pinned in SOURCE.json / MANIFEST.sha256;
+                     compiled while the database still carried the old
+                     values -- rows are marked 'awaiting upstream').
+Secondary surface  : sigla_signs.tsv (SigLA sign-level table).
+Corrections        : the six r617 single-token numeral revisions
+                     (scored in r629).
+
+==============================================================================
+1.  ADJUDICATION OF THE SIX CORRECTIONS
+==============================================================================
+
+  HT107       84 -> 86     UNADJUDICABLE-IN-REPO  no errata row; SigLA table has 0 sign rows for this document, 0 of them numerals
+  HT119       67 -> 68     EDITION-ANCHORED       errata row matches exactly: corpus 67 vs GORILA 68 (word VIR+[?])
+  HT127b     291 -> 292    UNADJUDICABLE-IN-REPO  no errata row; SigLA table has 5 sign rows for this document, 0 of them numerals
+  HT131b     451 -> 452    UNADJUDICABLE-IN-REPO  no errata row; SigLA table has 4 sign rows for this document, 0 of them numerals
+  HT67       402 -> 420    UNADJUDICABLE-IN-REPO  no errata row; SigLA table has 0 sign rows for this document, 0 of them numerals
+  TY2         82 -> 84     UNADJUDICABLE-IN-REPO  no errata row; SigLA table has 37 sign rows for this document, 0 of them numerals
+
+  1/6 corrections are EDITION-ANCHORED by the independent layer.
+  HT119 is the correction that flipped a P12 closure verdict
+  (MISMATCH -> NEAR-FRAC): its corrected value 68 is GORILA's printed
+  reading per an independent compiler, so THAT flip is anchored to
+  the edition, not to arithmetic.  The HT127b exact landing (291 ->
+  292 = the instrument's precomputed sum) remains unadjudicated:
+  SigLA sign rows carry word signs only -- zero numeral tokens exist
+  for any of the six documents -- so the circularity caveat stands
+  for HT127b until an edition page or photograph is consulted.
+
+==============================================================================
+2.  KNOWN PENDING ERRATA (GORILA-anchored, not yet adopted upstream)
+==============================================================================
+
+  HT9a     KU-RO          corpus=127/4    gorila=156/5    сайт 31 3/4 (тихая правка) против GORILA 31 1/5
+  HT13     RE-ZA          corpus=11/2     gorila=None     сайт 5 1/2 против GORILA 5[]J — лакуна, значение неопределимо
+  HT27a    KU-RO          corpus=335      gorila=355      сайт 335 против GORILA 355
+  HT123a   SA-RU (дробь)  corpus=None     gorila=None     кодировка A701 против A711-X по прорисовке (Montecchi 2019)
+
+  P12 impact if adopted (applied on top of the corrected-candidate
+  corpus; registered instrument, full policy, STRUCTURAL read):
+
+    corrected (r629 state)   17/26 =  65.4%
+    + HT27a 335->355         17/26 =  65.4%
+    + HT9a 3/4->1/5          17/26 =  65.4%
+    + both                   17/26 =  65.4%
+
+  Per-tablet residuals under each scenario:
+    corrected (r629 state)   HT27a: r=-13 MISMATCH;  HT9a: r=-3/4 NEAR-FRAC
+    + HT27a 335->355         HT27a: r=-33 MISMATCH;  HT9a: r=-3/4 NEAR-FRAC
+    + HT9a 3/4->1/5          HT27a: r=-13 MISMATCH;  HT9a: r=-1/5 NEAR-FRAC
+    + both                   HT27a: r=-33 MISMATCH;  HT9a: r=-1/5 NEAR-FRAC
+
+  PRE-DECLARED COUNTER-INSTANCE.  If upstream adopts GORILA's HT27a
+  355, the residual moves -13 -> -33: AWAY from closure in magnitude
+  (the verdict stays MISMATCH, so the P12 rate does not move; the
+  correction is still UPWARD, so P34's lower-bound reading is
+  unaffected; HT9a's fraction revision belongs to the r419-unpinned
+  fraction category and is policy-invisible).  Recording this today,
+  before any future event, is the anti-narrative-hardening move:
+  editorial corrections do NOT uniformly favour the arithmetic
+  model, and P36 must not be scored on cases this project has
+  already seen.
+
+==============================================================================
+3.  P36 BLINDNESS AMENDMENT (append-only)
+==============================================================================
+
+  P36 (frozen r629) forecasts that future FC-H corrections hitting
+  r459-testable sections reduce |residual| and preferentially hit the
+  standing flag list.  The pending errata above are now KNOWN to this
+  project, hence no longer blind.  Amendment: corrections to the
+  records HT123a, HT13, HT27a, HT9a are EXCLUDED from P36's
+  future scoring set.  reports/r629/registered_predictions.json is
+  unchanged; the amendment lives in reports/r630/p36_amendment.json.
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+  1. HT119 -- the one correction that changed a P12 verdict -- is
+     EDITION-ANCHORED: corrected value 68 = GORILA's printed reading
+     per the independent errata layer.  Circularity retired there.
+  2. The other five corrections, including HT127b's exact landing on
+     the precomputed 292, remain unadjudicable with in-repo sources;
+     that caveat stands until edition pages/photographs are consulted.
+  3. Two GORILA-anchored errata are pending upstream adoption; their
+     P12 impact is nil at verdict level under every scenario, and the
+     HT27a residual-magnitude counter-instance is pre-declared.
+  4. P36's blind-scoring set now formally excludes the known errata
+     records (HT123a, HT13, HT27a, HT9a).
+
+  FIREWALL: adjudication and calibration only; nothing here assigns
+  a phonetic value, a gloss, or a language affiliation.
+
+==============================================================================
+END OF R630 RESULTS
+==============================================================================
