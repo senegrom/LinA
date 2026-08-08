@@ -1,0 +1,109 @@
+{
+  "round": "r623",
+  "title": "Audit of 2026 offering-formula and terminal -JE hypotheses",
+  "corpus_records": 1721,
+  "external_hypothesis_source": {
+    "author": "Brent Davis",
+    "title": "Recent linguistics-based advances in the study of Linear A",
+    "publication": "ASASA(RAME) 1",
+    "year": 2026,
+    "pages": "43-60"
+  },
+  "formula_order": {
+    "families": ["S1", "S3", "S4", "S5", "S6"],
+    "canonical_order": ["S1", "S3", "S4", "S5", "S6"],
+    "documents_with_two_or_more_families": 16,
+    "all_ten_family_pairs_witnessed": true,
+    "pairwise_comparisons": 50,
+    "inversions": 0,
+    "random_order_total_configurations": 509607936000,
+    "globally_consistent_unique_configurations": 120,
+    "exact_p_some_global_order": 2.35475139853e-10,
+    "verdict": "Strong rigid formula architecture; no lexical reading or VSO conclusion follows."
+  },
+  "canonical_head_successors": {
+    "head": "A-TA-I-*301-WA-JA",
+    "occurrences_with_content_successor": 11,
+    "distinct_successors": 11,
+    "rough_matched_null_empirical_p": 0.850961,
+    "slot_compression_counterexample": {
+      "document": "SYZa3",
+      "successor": "SE-KA-NA-SI",
+      "family": "S4"
+    },
+    "verdict": "A subject/dedicant slot remains possible in fuller formulae, but surface word 2 is not mechanically that slot."
+  },
+  "SYZa2": {
+    "committed_tokens": [
+      "A-TA-I-*301-WA-JA",
+      "JA-SU-MA-TU-OLIV",
+      "1",
+      "U-NA-KA-NA-SI-OLE",
+      "A-JA"
+    ],
+    "OLIV_prefix_signs": 4,
+    "OLE_prefix_signs": 5,
+    "maximum_prefix_signs_other_commodity_tokens": 2,
+    "A_JA_exact_occurrences": ["MA4b", "PEZc4", "SYZa2"],
+    "verdict": "The slot-substitution analysis needs two segmentation decisions; A-JA = much is not independently established."
+  },
+  "terminal_JE": {
+    "ending_screen_minimum_types": 4,
+    "endings_tested": 56,
+    "permutations_per_ending": 50000,
+    "multiple_testing_survivors": [
+      {
+        "ending": "TE",
+        "types": 44,
+        "empirical_p": 0.000179996,
+        "bh_q": 0.00615988,
+        "bonferroni_p": 0.0100798
+      },
+      {
+        "ending": "JE",
+        "types": 7,
+        "empirical_p": 0.000219996,
+        "bh_q": 0.00615988,
+        "bonferroni_p": 0.0123198
+      }
+    ],
+    "JE_occurrences": 8,
+    "JE_types": [
+      "*306-TA-JE",
+      "A-JE",
+      "A-TA-NA-JE",
+      "KA-JE",
+      "RI-TA-JE",
+      "SE-JE",
+      "TA-NA-MA-JE"
+    ],
+    "occurrence_tests": {
+      "non_administrative": {
+        "JE": "6/8",
+        "other": "374/1310",
+        "fisher_right_p": 0.00894544
+      },
+      "document_final": {
+        "JE": "7/8",
+        "other": "539/1310",
+        "fisher_right_p": 0.0104844
+      }
+    },
+    "sensitivity": {
+      "all": 0.000219996,
+      "drop_Thera": 0.00649987,
+      "drop_star306": 0.00627987,
+      "drop_Thera_and_star306": 0.0948781
+    },
+    "verdict": "Low-to-moderate-confidence edge/relational or label-forming ending candidate; cluster-sensitive; no case value, sound or translation assigned."
+  },
+  "new_lexical_reads": 0,
+  "new_phonetic_values": 0,
+  "language_affiliation_update": false,
+  "highest_value_RILA_S1_checks": [
+    "SY Za 2 authoritative segmentation and facsimile",
+    "Every -JE form and boundary",
+    "Fragments immediately following S1 heads",
+    "Palaeographic identity and context of *306-TA-JE at Arkalokhori and Fourni"
+  ]
+}
