@@ -1,0 +1,186 @@
+name: Bootstrap CNR RILA-S1 concordance retrieval
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - ".github/workflows/bootstrap-rila-cnr-concordance.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  retrieve:
+    runs-on: ubuntu-latest
+    env:
+      ITEM_PAGE: https://iris.cnr.it/handle/20.500.14243/544142
+      RETRIEVE_URL: https://iris.cnr.it/retrieve/0baf17ec-7092-43c3-a5c2-58e9d63812dc/Recueil_des_inscriptions_en_lineaire_A_Supplement1.pdf
+      REQUEST_URL: https://iris.cnr.it/request-item?bitstreamId=0baf17ec-7092-43c3-a5c2-58e9d63812dc&handle=20.500.14243%2F544142
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install extraction tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils
+          python -m pip install --disable-pip-version-check --quiet pypdf pymupdf requests
+
+      - name: Retrieve CNR frontmatter/concordance bitstream
+        run: |
+          set -euo pipefail
+          mkdir -p .private-source/cnr data/intake/rila_s1_private reports/rila_s1_private
+          UA='Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/128 Safari/537.36'
+
+          curl --location --retry 3 --retry-all-errors \
+            --user-agent "$UA" \
+            --cookie-jar .private-source/cnr/cookies.txt \
+            --dump-header .private-source/cnr/item_headers.txt \
+            "$ITEM_PAGE" \
+            --output .private-source/cnr/item.html
+
+          set +e
+          curl --location --retry 3 --retry-all-errors \
+            --user-agent "$UA" \
+            --referer "$ITEM_PAGE" \
+            --cookie .private-source/cnr/cookies.txt \
+            --dump-header .private-source/cnr/retrieve_headers.txt \
+            --write-out 'status=%{http_code}\nurl=%{url_effective}\ncontent_type=%{content_type}\nbytes=%{size_download}\n' \
+            "$RETRIEVE_URL" \
+            --output .private-source/cnr/rila_s1_cnr.pdf \
+            > .private-source/cnr/retrieve_status.txt
+          status=$?
+          set -e
+
+          file .private-source/cnr/rila_s1_cnr.pdf | tee .private-source/cnr/file.txt
+          cat .private-source/cnr/retrieve_status.txt
+          if [ "$status" -ne 0 ] || [ "$(head -c 5 .private-source/cnr/rila_s1_cnr.pdf 2>/dev/null || true)" != '%PDF-' ]; then
+            echo 'CNR bitstream did not return a PDF.'
+            head -c 1000 .private-source/cnr/rila_s1_cnr.pdf > .private-source/cnr/retrieve_body_prefix.txt 2>/dev/null || true
+            exit 2
+          fi
+
+          sha256sum .private-source/cnr/rila_s1_cnr.pdf | tee .private-source/cnr/sha256.txt
+          pdfinfo .private-source/cnr/rila_s1_cnr.pdf | tee .private-source/cnr/pdfinfo.txt
+
+      - name: Extract full CNR concordance source
+        run: |
+          set -euo pipefail
+          pdftotext -layout -enc UTF-8 \
+            .private-source/cnr/rila_s1_cnr.pdf \
+            data/intake/rila_s1_private/rila_s1_cnr_frontmatter.txt
+
+          python - <<'PY'
+          from __future__ import annotations
+
+          import hashlib
+          import json
+          import re
+          from collections import Counter
+          from pathlib import Path
+
+          import fitz
+          from pypdf import PdfReader
+
+          pdf = Path('.private-source/cnr/rila_s1_cnr.pdf')
+          out = Path('data/intake/rila_s1_private')
+          reports = Path('reports/rila_s1_private')
+          data = pdf.read_bytes()
+          doc = fitz.open(str(pdf))
+          reader = PdfReader(str(pdf))
+          pages = []
+          with (out / 'rila_s1_cnr_frontmatter_pages.jsonl').open('w', encoding='utf-8') as handle:
+              for pdf_page, page in enumerate(doc, 1):
+                  text = page.get_text('text')
+                  row = {'pdf_page': pdf_page, 'characters': len(text), 'text': text}
+                  pages.append(row)
+                  handle.write(json.dumps(row, ensure_ascii=False) + '\n')
+
+          source = {
+              'title': 'RILA-S1 CNR frontmatter and index',
+              'work': 'Del Freo and Zurbach, Recueil des inscriptions en linéaire A. Supplément 1',
+              'edition_year': 2024,
+              'item_page': 'https://iris.cnr.it/handle/20.500.14243/544142',
+              'bitstream_id': '0baf17ec-7092-43c3-a5c2-58e9d63812dc',
+              'retrieve_url': 'https://iris.cnr.it/retrieve/0baf17ec-7092-43c3-a5c2-58e9d63812dc/Recueil_des_inscriptions_en_lineaire_A_Supplement1.pdf',
+              'repository_access_label': 'solo utenti autorizzati / NON PUBBLICO - accesso privato/ristretto',
+              'private_repo_use_only': True,
+              'sha256': hashlib.sha256(data).hexdigest(),
+              'bytes': len(data),
+              'pages_pypdf': len(reader.pages),
+              'pages_pymupdf': len(doc),
+              'text_characters': sum(row['characters'] for row in pages),
+              'pages_with_text': sum(bool(row['text'].strip()) for row in pages),
+          }
+
+          # Broad candidate sigla, retaining exact PDF page provenance.
+          siglum_re = re.compile(
+              r'(?<![A-Za-z0-9])('
+              r'[A-Z]{1,7}(?:\(\?\))?'
+              r'(?:Wa|Wb|Wc|Wd|We|Wg|Wy|Za|Zb|Zc|Ze|Zf|Zg)?'
+              r'\s*\d+(?:[a-z]|bis|ter|quater|<\d+>)?'
+              r')(?![A-Za-z0-9])'
+          )
+          mentions = []
+          headings = []
+          for row in pages:
+              for match in siglum_re.finditer(row['text']):
+                  mentions.append({'pdf_page': row['pdf_page'], 'raw': ' '.join(match.group(1).split())})
+              for line in row['text'].splitlines():
+                  clean = ' '.join(line.split())
+                  if clean and len(clean) <= 160 and (
+                      clean.isupper()
+                      or re.match(r'^(Introduction|Concordance|Abréviations|INSCRIPTIONS|INDEX|PLANCHES)', clean)
+                  ):
+                      headings.append({'pdf_page': row['pdf_page'], 'text': clean})
+
+          counts = Counter(item['raw'] for item in mentions)
+          source['candidate_siglum_mentions'] = len(mentions)
+          source['distinct_candidate_sigla'] = len(counts)
+          source['text_sha256'] = hashlib.sha256(
+              (out / 'rila_s1_cnr_frontmatter.txt').read_bytes()
+          ).hexdigest()
+
+          (out / 'rila_s1_cnr_frontmatter_source.json').write_text(
+              json.dumps(source, ensure_ascii=False, indent=2) + '\n', encoding='utf-8'
+          )
+          (reports / 'rila_s1_cnr_siglum_mentions.json').write_text(
+              json.dumps(mentions, ensure_ascii=False, indent=2) + '\n', encoding='utf-8'
+          )
+          (reports / 'rila_s1_cnr_headings.json').write_text(
+              json.dumps(headings, ensure_ascii=False, indent=2) + '\n', encoding='utf-8'
+          )
+          with (reports / 'rila_s1_cnr_siglum_counts.tsv').open('w', encoding='utf-8') as handle:
+              handle.write('raw_siglum\tmentions\n')
+              for siglum, count in sorted(counts.items()):
+                  handle.write(f'{siglum}\t{count}\n')
+          print(json.dumps(source, ensure_ascii=False, indent=2))
+          PY
+
+      - name: Upload private source PDF and diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rila-s1-cnr-frontmatter
+          path: .private-source/cnr
+          retention-days: 7
+          if-no-files-found: warn
+
+      - name: Commit extraction and remove bootstrap
+        if: success()
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm .github/workflows/bootstrap-rila-cnr-concordance.yml
+          git add data/intake/rila_s1_private reports/rila_s1_private
+          git diff --cached --check
+          git commit -m 'Data: ingest CNR RILA-S1 frontmatter and index [skip research]'
+          git push origin HEAD:master
