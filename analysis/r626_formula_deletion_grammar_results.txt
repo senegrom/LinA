@@ -1,0 +1,39 @@
+ROUND r626 — DELETION-AWARE OFFERING-FORMULA GRAMMAR
+==============================================================================
+
+CALIBRATION
+------------------------------------------------------------------------------
+Corpus: data\lineara.xyz\inscriptions.json (1,721 documents)
+Family-definition source: {'source': 'embedded frozen r413/r623 inventory', 'mapping_name': None, 'function_name': None}
+Documents with >=2 known families: 16
+Pairwise comparisons: 50
+Inversions: 0
+
+SLOT PRESENCE
+------------------------------------------------------------------------------
+S1: 9/16 = 0.562 (Wilson 95% 0.332–0.769)
+S3: 8/16 = 0.500 (Wilson 95% 0.280–0.720)
+S4: 12/16 = 0.750 (Wilson 95% 0.505–0.898)
+S5: 8/16 = 0.500 (Wilson 95% 0.280–0.720)
+S6: 7/16 = 0.438 (Wilson 95% 0.231–0.668)
+
+DELETION MODEL
+------------------------------------------------------------------------------
+Observed distinct presence patterns: 8
+Documents with an internal slot gap: 4/16
+Independent-deletion bootstrap p(gaps >= observed): 0.99515
+Independent-deletion bootstrap p(distinct <= observed): 0.015741984
+LOO log score, independent slots: -58.284563
+LOO log score, first-order presence dependency: -59.402863
+
+REPEATED UNKNOWN WORDS BY FORMULA INTERVAL
+------------------------------------------------------------------------------
+No unknown token recurs in at least two formula documents.
+
+VERDICT
+------------------------------------------------------------------------------
+ORDERED_OPTIONAL_SLOT_GRAMMAR_WITH_NO_NEW_LEXICAL_FUNCTION
+
+The global order remains a function-level ritual grammar.  Presence and
+deletion structure may identify formula subslots, but cannot by itself
+translate S1 as a verb, identify VSO order, or assign any English gloss.

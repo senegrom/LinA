@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import random
 import tempfile
 import unittest
 import sys
@@ -21,11 +22,144 @@ def load_module(name: str, relative: str):
 
 
 js_parser = load_module("lineara_js_to_json", "tools/lineara_js_to_json.py")
+linear_a_research = load_module("linear_a_research", "tools/linear_a_research.py")
+r625 = load_module(
+    "r625_terminal_je_source_robustness",
+    "analysis/r625_terminal_je_source_robustness.py",
+)
+r626 = load_module(
+    "r626_formula_deletion_grammar",
+    "analysis/r626_formula_deletion_grammar.py",
+)
+r628 = load_module(
+    "r628_cross_site_isolated_labels",
+    "analysis/r628_cross_site_isolated_labels.py",
+)
+r625_network = load_module(
+    "r625_suffix_paradigm_network",
+    "analysis/r625_suffix_paradigm_network.py",
+)
+r628_gap = load_module(
+    "r628_formula_gap_induction",
+    "analysis/r628_formula_gap_induction.py",
+)
 r617 = load_module("r617", "analysis/r617_external_corpus_reconciliation.py")
 r618 = load_module("r618", "analysis/r618_knzg58_fraction_constraints.py")
 r619 = load_module("r619", "analysis/r619_knzg57_iconographic_transfer.py")
 r620 = load_module("r620", "analysis/r620_allograph_layer.py")
 r621 = load_module("r621", "analysis/r621_recurrence_unlock.py")
+
+
+class ResearchCorpusLoaderTests(unittest.TestCase):
+    def test_conventional_transliteration_precedes_native_sign_text(self):
+        record = {
+            "transcription": "\U0001063f\U0001063d\U00010609",
+            "transliteratedWords": ["RI-TA-JE", "1"],
+        }
+        text = linear_a_research._first_text(
+            record,
+            linear_a_research.TEXT_KEYS,
+        )
+        self.assertEqual(text, "RI-TA-JE\n1")
+
+
+class R625PermutationEngineTests(unittest.TestCase):
+    def test_precomputed_matcher_reproduces_reference_draws(self):
+        rows = {
+            "A-JE": {
+                "ending": "JE", "frequency": 2, "length": 2,
+                "frequency_bin": "2", "site_breadth": 1,
+                "always_final": True, "always_nonadmin": True,
+                "never_numeral_followed": True,
+            },
+            "B-C-JE": {
+                "ending": "JE", "frequency": 1, "length": 3,
+                "frequency_bin": "1", "site_breadth": 2,
+                "always_final": True, "always_nonadmin": False,
+                "never_numeral_followed": True,
+            },
+        }
+        for index, suffix in enumerate(("TE", "TI", "NA", "SI", "RA", "KA")):
+            rows[f"X{index}-{suffix}"] = {
+                "ending": suffix,
+                "frequency": 1 + index % 3,
+                "length": 2 + index % 2,
+                "frequency_bin": ("1", "2", "3-4")[index % 3],
+                "site_breadth": 1 + index % 2,
+                "always_final": index % 2 == 0,
+                "always_nonadmin": index % 3 == 0,
+                "never_numeral_followed": index % 4 != 0,
+            }
+
+        permutations = 250
+        seed = 62599
+        target = [row for row in rows.values() if row["ending"] == "JE"]
+        universe = [row for row in rows.values() if row["ending"] != "JE"]
+        observed_score = sum(r625.composite(row) for row in target)
+        rng = random.Random(seed)
+        reference_distribution = {}
+        reference_extreme = 0
+        for _ in range(permutations):
+            value = r625.matched_group_score(target, universe, rng)
+            reference_distribution[value] = reference_distribution.get(value, 0) + 1
+            reference_extreme += value >= observed_score
+
+        result = r625.matched_type_test(rows, "JE", permutations, seed)
+        self.assertEqual(result["null_distribution"], reference_distribution)
+        self.assertEqual(
+            result["empirical_p"],
+            (reference_extreme + 1) / (permutations + 1),
+        )
+
+
+class R626FormulaFamilyTests(unittest.TestCase):
+    def test_frozen_fragment_and_ipina_variants_are_classified(self):
+        self.assertEqual(r626.fallback_family("JA-SA-SA-RA"), "S3")
+        self.assertEqual(r626.fallback_family("I-PI-NA-MI-NA"), "S5")
+
+
+class R628GlobalNullTests(unittest.TestCase):
+    def test_unknown_provenance_cannot_satisfy_cross_site_gate(self):
+        sites = ["Kamilari", "Unknown", "", "N/A"]
+        self.assertEqual(r628.known_site_names(sites), ["KAMILARI"])
+        self.assertFalse(r628.has_cross_site_evidence(sites))
+        self.assertTrue(r628.has_cross_site_evidence(["Kamilari", "Fourni"]))
+
+    def test_circular_global_null_is_retired_before_execution(self):
+        result = r628.retired_global_test(2)
+        self.assertEqual(
+            result["status"],
+            "RETIRED_BEFORE_EXECUTION_CIRCULAR_SELECTION_NULL",
+        )
+        self.assertEqual(result["permutations"], 0)
+        self.assertEqual(result["observed_promoted_candidates"], 2)
+        self.assertEqual(
+            r628.verdict_for_promotions([{"token": "X"}]),
+            "ONE_OR_MORE_SOURCE_CLEAN_CROSS_SITE_LABEL_CANDIDATES",
+        )
+
+
+class QueuedMorphologyWorkflowTests(unittest.TestCase):
+    def test_utf8_sign_and_fraction_tables_survive_workflow_extraction(self):
+        self.assertEqual(r625_network.canonical_piece("RA₂"), "RA2")
+        self.assertTrue(r625_network.is_numeral("¼"))
+
+    def test_formula_gap_uses_frozen_split_s3_and_strict_metadata_gates(self):
+        self.assertEqual(r628_gap.family("JA-SA-SA-RA"), "S3")
+        self.assertEqual(
+            r628_gap.known_site_names(["Kamilari", "Unknown", "", "N/A"]),
+            ["KAMILARI"],
+        )
+        self.assertIsNone(r628_gap.unique_mode(r628_gap.Counter({"A": 2, "B": 2})))
+        self.assertEqual(r628_gap.unique_mode(r628_gap.Counter({"A": 3, "B": 1})), "A")
+
+    def test_formula_gap_anchor_inventory_reproduces_r623_document_count(self):
+        records, _ = r625_network.load_records()
+        ordered = [record for record in records if r628_gap.ordered_document(record)]
+        self.assertEqual(
+            {record.doc for record in ordered},
+            r628_gap.FROZEN_ORDERED_DOCS,
+        )
 
 
 class JavaScriptParserTests(unittest.TestCase):

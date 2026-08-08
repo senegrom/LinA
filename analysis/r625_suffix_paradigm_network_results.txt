@@ -1,0 +1,89 @@
+ROUND r625 — EXHAUSTIVE SUFFIX-PARADIGM NETWORK
+==============================================================================
+
+PURPOSE
+------------------------------------------------------------------------------
+Test every adequately represented final syllabogram for detachable,
+stem-preserving morphology under a length-conditioned permutation null,
+multiple-testing correction, physical-artifact clustering, and five-fold
+held-out context-direction checks. No gloss or language family is assumed.
+
+CORPUS AND GUARDS
+------------------------------------------------------------------------------
+Corpus source: data\lineara.xyz\inscriptions.json (root)
+Raw records: 1,721
+Tokenised records: 1,662
+Eligible phonetic-word occurrences: 1,305
+Eligible word types: 932
+Ending inventory tested: 54
+Length-conditioned permutations per ending: 25,000
+Legacy translatedWords are never read; compounds/logograms, numerals, and
+malformed or damaged tokens are excluded. a/b faces are clustered only when
+a sibling face exists in the corpus.
+
+TOP COMPLETE-INVENTORY RESULTS
+------------------------------------------------------------------------------
+end  typ occ art site bare alt  p(par) q(par) q(final) q(num) held-out gate
+ME    14  26  23   10    6   7 0.00064 0.03456 0.9999 0.1725      4/5 -
+PA    13  24  23    8    3   9 0.06356 0.889 0.9999 0.07892      5/5 -
+RO    17  74  51    7    4  12 0.04196 0.889 0.1771 1      5/5 -
+A      7   7   7    6    2   3 0.1628 0.889 0.5944 0.1725      4/4 -
+DA    16  24  21   12    2  10 0.1536 0.889 0.9999 0.9048      3/5 -
+RA    37  48  44   10    6  19 0.1192 0.889 0.9999 0.9661      3/5 -
+SA    15  19  19   12    3  10 0.1646 0.889 0.9999 0.9661      3/5 -
+SE    23  31  26    7    5   7 0.1204 0.889 0.9999 1      1/5 -
+TU    17  25  22    6    3  11 0.1487 0.889 0.9999 1      5/5 -
+SU    11  15  12    5    2   8 0.1464 0.889 0.9999 1      3/4 -
+JA    47  64  57   17    8  20 0.2756 0.9194 0.887 0.04269      5/5 -
+JE     7   8   8    7    1   4 0.356 0.9194 0.1764 0.1545      4/4 -
+SI    28  34  34   17    1  14 0.3649 0.9194 0.9999 0.1545      5/5 -
+TE    41  53  47   20    6  11 0.5181 0.9194 0.2483 0.1545      4/5 -
+ZU     6   6   6    6    1   3 0.5251 0.9194 0.35 1      4/4 -
+TA2    8  10  10    2    0   5 0.5751 0.9194 0.9999 0.7791      3/4 -
+DI    17  27  27    5    2  10 0.4705 0.9194 0.9999 1      3/5 -
+NA    45  54  48   12    7  14 0.4583 0.9194 0.9999 0.9661      5/5 -
+PI    13  13  13    8    1  10 0.3345 0.9194 0.9999 0.9661      4/5 -
+NE    27  35  31   11    4   9 0.3364 0.9194 0.9999 0.9661      5/5 -
+
+FIXED CANDIDATES
+------------------------------------------------------------------------------
+-TE
+  41 types / 53 occurrences / 47 artifacts / 20 sites
+  bare-stem links: 6; other-ending links: 11
+  paradigm p=0.51809928, BH q=0.91936087
+  final-position BH q=0.24830107; numeral-depletion BH q=0.15446297
+  held-out directional replication: final 3/5; numeral 4/5
+  promotion gate: FAIL
+  bare examples: A-DI-KI-TE, A-TA-NA, DU-RI, I-JA, KU-NI, SI-RU
+  alternant-stem examples: A-TA-NA, I-JA, KU-NI, MI-NU, NU, RA, SI, SI-DA, TA-NA, TE, U
+-JE
+  7 types / 8 occurrences / 8 artifacts / 7 sites
+  bare-stem links: 1; other-ending links: 4
+  paradigm p=0.35598576, BH q=0.91936087
+  final-position BH q=0.17635213; numeral-depletion BH q=0.15446297
+  held-out directional replication: final 4/4; numeral 4/4
+  promotion gate: FAIL
+  bare examples: A-TA-NA
+  alternant-stem examples: A, A-TA-NA, KA, SE
+-TI
+  42 types / 49 occurrences / 39 artifacts / 13 sites
+  bare-stem links: 5; other-ending links: 17
+  paradigm p=0.22127115, BH q=0.91936087
+  final-position BH q=0.99992273; numeral-depletion BH q=0.99999602
+  held-out directional replication: final 3/5; numeral 4/5
+  promotion gate: FAIL
+  bare examples: DA-KU-SE-NE, JA-KU, QA-KI, RI-RU-MA, SA-MA
+  alternant-stem examples: I, JA, KA, MA-TE, MI, NA, NE, NU, O, QE, RA2, RE
+
+VERDICT
+------------------------------------------------------------------------------
+No new ending passes every conservative morphology/function gate.
+Any local paradigm remains a prioritised clue rather than a promoted function.
+
+INTERPRETIVE LIMITS
+------------------------------------------------------------------------------
+A stem-preserving edge is evidence of distributional segmentation, not proof
+that the visible base has one lexeme or that the ending has one meaning.
+Sparse inscriptions, uncertain boundaries, allography, homography, and genre
+mixture remain possible. Results must be re-run against the full RILA-S1
+edition before any lexical READ or named grammatical case is proposed.

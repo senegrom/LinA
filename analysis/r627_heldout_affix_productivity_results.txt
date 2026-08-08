@@ -1,0 +1,65 @@
+ROUND r627 — HELD-OUT AFFIX PRODUCTIVITY
+==============================================================================
+
+QUESTION
+------------------------------------------------------------------------------
+When a complete word form is unseen in training, does stripping a proposed
+prefix or suffix recover a stem independently attested bare or with another
+edge? This tests productive segmentation, not semantic interpretation.
+
+DESIGN
+------------------------------------------------------------------------------
+Physical-artifact folds: 5
+Length/frequency-matched permutations per test: 50,000
+Prefix + suffix inventory tests: 100
+Full word types seen in training are excluded from each held-out trial.
+Leave-one-site-out is an additional transfer requirement.
+
+TOP RESULTS
+------------------------------------------------------------------------------
+kind    affix typ trials succ folds sites site-succ p          q          gate
+prefix  A     111     99   32     5    10        28 0.0731585 1 -
+suffix  JA     47     42   20     5     8        14 0.52083 1 -
+prefix  I      51     44   18     5     8        17 0.220816 1 -
+prefix  KU     35     28   17     4     4        14 0.174437 1 -
+suffix  TI     42     38   17     5     8        15 0.206836 1 -
+prefix  KA     35     30   16     5     6        19 0.184636 1 -
+suffix  NA     45     41   16     5     8        17 0.400592 1 -
+suffix  RA     37     31   16     5     7        12 0.396232 1 -
+suffix  RE     43     39   14     4     7        14 0.813344 1 -
+suffix  TA     32     29   14     5     6        13 0.646347 1 -
+prefix  DA     36     29   13     5     7        17 0.457911 1 -
+prefix  JA     50     46   13     5     8        14 0.99076 1 -
+suffix  MI     29     26   13     5     7        12 0.763105 1 -
+suffix  KI     20     18   12     4     5        13 0.51831 1 -
+suffix  TE     41     36   12     5     8        11 0.541549 1 -
+prefix  MI     18     16   11     5     7        12 0.0822584 1 -
+suffix  SI     28     25   11     5     8        11 0.598848 1 -
+prefix  SI     27     18   10     5     5        12 0.244695 1 -
+suffix  PI     13     13   10     4     7        10 0.422972 1 -
+suffix  SA     15     13   10     5     5        10 0.355493 1 -
+prefix  KI     25     20    9     5     4         8 0.657467 1 -
+prefix  MA     25     22    9     4     3         9 0.891762 1 -
+prefix  QA     23     20    9     5     4         9 0.842043 1 -
+prefix  TA     26     24    9     4     4        10 0.821364 1 -
+prefix  TU     18     18    9     3     5         8 0.258815 1 -
+suffix  NI     18     15    9     5     2         8 0.584308 1 -
+prefix  DU     21     20    8     4     7         7 0.772645 1 -
+prefix  PA     24     17    8     3     3         9 0.336013 1 -
+prefix  RU     14     12    8     4     3         7 0.358653 1 -
+prefix  SA     25     18    8     4     4         9 0.867883 1 -
+
+FIXED ENDINGS
+------------------------------------------------------------------------------
+-TE: q=1; 12/36 held-out successes; 5 folds; 8 sites; gate=FAIL
+  successful unseen forms: A-DI-KI-TE-TE, A-TA-NA-TE, DU-RI-TE, I-JA-TE, KU-NI-TE, NU-TE, RA-TE, SI-DA-TE, TA-NA-TE, TE-TE, U-TE, WA-TE
+-JE: q=1; 4/6 held-out successes; 2 folds; 3 sites; gate=FAIL
+  successful unseen forms: A-JE, A-TA-NA-JE, KA-JE, SE-JE
+-TI: q=1; 17/38 held-out successes; 5 folds; 8 sites; gate=FAIL
+  successful unseen forms: DA-KU-SE-NE-TI, JA-KU-TI, JA-TI, KA-TI, MA-TE-TI, MI-TI, NA-TI, NE-TI, O-TI, QA-KI-TI, QE-TI, RA2-TI, RE-TI, RI-RU-MA-TI, SA-MA-TI, U-NA-RU-KA-NA-TI, U-TI
+
+VERDICT
+------------------------------------------------------------------------------
+No candidate passes all held-out productivity gates.
+Passing establishes detachable distributional morphology only. It does not
+name a case or tense, assign a sound or gloss, or identify the language.

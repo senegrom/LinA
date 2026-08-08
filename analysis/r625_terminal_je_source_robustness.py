@@ -192,11 +192,41 @@ def matched_type_test(
     target = [row for row in rows.values() if row["ending"] == target_ending]
     universe = [row for row in rows.values() if row["ending"] != target_ending]
     observed = sum(composite(row) for row in target)
+
+    # The original implementation recomputed every target/candidate distance
+    # for every permutation.  Distances are invariant, so prepare ordered
+    # candidate bands once.  During each draw only the handful of previously
+    # selected candidates need to be excluded.  Preserving target, universe,
+    # and band order makes this deterministic optimisation exactly equivalent
+    # to ``matched_group_score`` for the same random seed.
+    ordered_target = sorted(
+        target,
+        key=lambda row: (row["frequency"], row["length"]),
+        reverse=True,
+    )
+    candidate_scores = [composite(candidate) for candidate in universe]
+    candidate_bands: list[list[list[int]]] = []
+    for target_row in ordered_target:
+        by_distance: dict[tuple[int, int, int], list[int]] = defaultdict(list)
+        for candidate_index, candidate in enumerate(universe):
+            by_distance[distance(target_row, candidate)].append(candidate_index)
+        candidate_bands.append([by_distance[key] for key in sorted(by_distance)])
+
     rng = random.Random(seed)
     extreme = 0
     distribution = Counter()
     for _ in range(permutations):
-        value = matched_group_score(target, universe, rng)
+        removed: set[int] = set()
+        value = 0
+        for bands in candidate_bands:
+            for band in bands:
+                pool = [index for index in band if index not in removed]
+                if not pool:
+                    continue
+                chosen = rng.choice(pool)
+                removed.add(chosen)
+                value += candidate_scores[chosen]
+                break
         distribution[value] += 1
         extreme += value >= observed
     return {
@@ -394,7 +424,10 @@ def main() -> None:
     qvalues = bh_adjust(pvalues)
     for name, result in full_screen["tests"].items():
         result["bh_q"] = qvalues[name]
-        result["bonferroni_p"] = min(1.0, result["empirical_p"] * len(result))
+        result["bonferroni_p"] = min(
+            1.0,
+            result["empirical_p"] * len(full_screen["tests"]),
+        )
 
     flags = load_external_doc_flags()
     scenarios: dict[str, list[Occurrence]] = {
@@ -416,7 +449,10 @@ def main() -> None:
             qvals = bh_adjust(pvals)
             for key, value in screen["tests"].items():
                 value["bh_q"] = qvals[key]
-                value["bonferroni_p"] = min(1.0, value["empirical_p"] * len(value))
+                value["bonferroni_p"] = min(
+                    1.0,
+                    value["empirical_p"] * len(screen["tests"]),
+                )
         sensitivity[name] = {"occurrences": len(scenario_rows), **screen}
 
     payload: dict[str, object] = {

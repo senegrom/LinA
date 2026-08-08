@@ -40,7 +40,11 @@ ID_KEYS = (
 SITE_KEYS = ("site", "findspot", "provenance", "place", "location")
 SUPPORT_KEYS = ("support", "object", "medium", "material", "document_type", "type")
 TEXT_KEYS = (
-    "transcription", "transcriptions", "transliteration", "transliterations",
+    # The committed lineara.xyz snapshot stores Unicode sign glyphs in
+    # ``transcription`` and the conventional sign labels used by the analyses
+    # in ``transliteratedWords``.  Prefer the latter whenever both exist.
+    "transliteratedWords", "transliterated_words",
+    "transliteration", "transliterations", "transcription", "transcriptions",
     "text", "inscribedText", "inscriptionText", "reading", "content",
     "lines", "line", "words", "tokens", "faces", "sides", "inscription",
 )

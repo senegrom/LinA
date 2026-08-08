@@ -1,0 +1,85 @@
+{
+  "batch": "controlled_morphology_and_ritual_slot",
+  "rounds": [
+    "r625_suffix_paradigm_network",
+    "r626_morphology_uncertainty_audit",
+    "r627_heldout_affix_productivity",
+    "r628_formula_gap_induction"
+  ],
+  "r625_promotions": [],
+  "r626_robust_candidates": [],
+  "r627_productive_affixes": [],
+  "r628_slot_candidates": [],
+  "fixed_endings": {
+    "TE": {
+      "r625": {
+        "types": 41,
+        "occurrences": 53,
+        "bare_stems": 6,
+        "alternant_stems": 11,
+        "q_paradigm": 0.9193608726239184,
+        "q_final": 0.24830107464276654,
+        "q_num_deplete": 0.15446297366844283,
+        "promotion_gate": false
+      },
+      "r626_robust": false,
+      "r627": {
+        "fold_trials": 36,
+        "fold_successes": 12,
+        "success_folds": 5,
+        "success_sites": 8,
+        "q_productivity": 1.0,
+        "productivity_gate": false
+      }
+    },
+    "JE": {
+      "r625": {
+        "types": 7,
+        "occurrences": 8,
+        "bare_stems": 1,
+        "alternant_stems": 4,
+        "q_paradigm": 0.9193608726239184,
+        "q_final": 0.17635213313145356,
+        "q_num_deplete": 0.15446297366844283,
+        "promotion_gate": false
+      },
+      "r626_robust": false,
+      "r627": {
+        "fold_trials": 6,
+        "fold_successes": 4,
+        "success_folds": 2,
+        "success_sites": 3,
+        "q_productivity": 1.0,
+        "productivity_gate": false
+      }
+    },
+    "TI": {
+      "r625": {
+        "types": 42,
+        "occurrences": 49,
+        "bare_stems": 5,
+        "alternant_stems": 17,
+        "q_paradigm": 0.9193608726239184,
+        "q_final": 0.9999227282780156,
+        "q_num_deplete": 0.9999960215144781,
+        "promotion_gate": false
+      },
+      "r626_robust": false,
+      "r627": {
+        "fold_trials": 38,
+        "fold_successes": 17,
+        "success_folds": 5,
+        "success_sites": 8,
+        "q_productivity": 1.0,
+        "productivity_gate": false
+      }
+    }
+  },
+  "strongest_nonpromotion": {
+    "ending": "ME",
+    "q_paradigm": 0.034558617655293784,
+    "q_final": 0.9999227282780156,
+    "q_num_deplete": 0.17251750897049403,
+    "promotion_gate": false
+  }
+}

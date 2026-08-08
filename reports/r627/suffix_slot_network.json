@@ -1,0 +1,1106 @@
+{
+  "round": "r627",
+  "loader": {
+    "selected": "data\\lineara.xyz\\inscriptions.json",
+    "documents": 1721,
+    "anchor_matches": 8,
+    "attempts": [
+      {
+        "path": "data\\lineara.xyz\\inscriptions.json",
+        "documents": 1721,
+        "anchor_matches": 8,
+        "total_words": 1380,
+        "score": [
+          8,
+          0,
+          1380,
+          -34
+        ]
+      },
+      {
+        "path": "analysis\\indexes\\inscription_index.json",
+        "documents": 1721,
+        "anchor_matches": 8,
+        "total_words": 1376,
+        "score": [
+          8,
+          0,
+          1376,
+          -39
+        ]
+      },
+      {
+        "path": "data\\lineara.xyz\\LinearAInscriptions.json",
+        "documents": 1721,
+        "anchor_matches": 8,
+        "total_words": 1380,
+        "score": [
+          8,
+          0,
+          1380,
+          -41
+        ]
+      },
+      {
+        "path": "data\\external\\zolden\\corpus_supplement.json",
+        "documents": 1,
+        "anchor_matches": 0,
+        "total_words": 1,
+        "score": [
+          0,
+          -1720,
+          1,
+          -43
+        ]
+      },
+      {
+        "path": "data\\linear_a_corpus_merged.json",
+        "documents": 1727,
+        "anchor_matches": 8,
+        "total_words": 1376,
+        "score": [
+          8,
+          -6,
+          1376,
+          -32
+        ]
+      },
+      {
+        "path": "data\\lineara.xyz\\wordsInCorpus.json",
+        "documents": 0,
+        "anchor_matches": 0,
+        "total_words": 0,
+        "score": [
+          0,
+          -1721,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "word_occurrences": 1380,
+  "word_types": 995,
+  "observed_statistics": {
+    "te_je_same_stem": 1,
+    "bare_je": 1,
+    "bare_te": 6,
+    "bare_te_je_triplet": 1
+  },
+  "permutation": {
+    "permutations": 200000,
+    "strata": {
+      "length=2|freq=1": 303,
+      "length=2|freq=10+": 5,
+      "length=2|freq=2": 51,
+      "length=2|freq=3-4": 22,
+      "length=2|freq=5-9": 9,
+      "length=3|freq=1": 304,
+      "length=3|freq=2": 20,
+      "length=3|freq=3-4": 22,
+      "length=3|freq=5-9": 4,
+      "length=4|freq=1": 138,
+      "length=4|freq=2": 17,
+      "length=4|freq=3-4": 3,
+      "length=4|freq=5-9": 1,
+      "length=5|freq=1": 54,
+      "length=5|freq=2": 1,
+      "length=5|freq=3-4": 1,
+      "length=5|freq=5-9": 1,
+      "length=6|freq=1": 22,
+      "length=6|freq=10+": 1,
+      "length=7|freq=1": 6,
+      "length=7|freq=2": 1,
+      "length=8|freq=1": 4,
+      "length=9|freq=1": 1,
+      "length=10|freq=1": 2,
+      "length=16|freq=1": 1,
+      "length=19|freq=1": 1
+    },
+    "tests": {
+      "te_je_same_stem": {
+        "observed": 1,
+        "empirical_p": 0.33827330863345684,
+        "null_distribution": {
+          "0": 132346,
+          "1": 58794,
+          "2": 8355,
+          "3": 492,
+          "4": 13
+        }
+      },
+      "bare_je": {
+        "observed": 1,
+        "empirical_p": 0.5310973445132774,
+        "null_distribution": {
+          "0": 93781,
+          "1": 82483,
+          "2": 21916,
+          "3": 1781,
+          "4": 39
+        }
+      },
+      "bare_te": {
+        "observed": 6,
+        "empirical_p": 0.7537062314688426,
+        "null_distribution": {
+          "1": 138,
+          "2": 1365,
+          "3": 5936,
+          "4": 14911,
+          "5": 26909,
+          "6": 36626,
+          "7": 38642,
+          "8": 32470,
+          "9": 21920,
+          "10": 12323,
+          "11": 5634,
+          "12": 2208,
+          "13": 688,
+          "14": 191,
+          "15": 33,
+          "16": 5,
+          "17": 1
+        }
+      },
+      "bare_te_je_triplet": {
+        "observed": 1,
+        "empirical_p": 0.017849910750446247,
+        "null_distribution": {
+          "0": 196431,
+          "1": 3548,
+          "2": 21
+        }
+      }
+    }
+  },
+  "te_je_families": [
+    {
+      "stem": "A-TA-NA",
+      "bare_attested": true,
+      "bare": {
+        "token": "A-TA-NA",
+        "stem": "A-TA",
+        "ending": "NA",
+        "frequency": 1,
+        "frequency_bin": "1",
+        "length": 3,
+        "documents": [
+          "ZA9"
+        ],
+        "sites": [
+          "ZAKROS"
+        ],
+        "followed_by_numeral": 0,
+        "document_final": 0,
+        "occurrences": 1
+      },
+      "endings": [
+        "JE",
+        "TE"
+      ],
+      "forms": [
+        {
+          "token": "A-TA-NA-JE",
+          "stem": "A-TA-NA",
+          "ending": "JE",
+          "frequency": 1,
+          "frequency_bin": "1",
+          "length": 4,
+          "documents": [
+            "THEZB6"
+          ],
+          "sites": [
+            "THERA"
+          ],
+          "followed_by_numeral": 0,
+          "document_final": 1,
+          "occurrences": 1
+        },
+        {
+          "token": "A-TA-NA-TE",
+          "stem": "A-TA-NA",
+          "ending": "TE",
+          "frequency": 1,
+          "frequency_bin": "1",
+          "length": 4,
+          "documents": [
+            "ZA10A"
+          ],
+          "sites": [
+            "ZAKROS"
+          ],
+          "followed_by_numeral": 1,
+          "document_final": 0,
+          "occurrences": 1
+        }
+      ],
+      "has_te": true,
+      "has_je": true,
+      "sites": [
+        "THERA",
+        "ZAKROS"
+      ]
+    }
+  ],
+  "bare_je_families": [
+    {
+      "stem": "A-TA-NA",
+      "bare_attested": true,
+      "bare": {
+        "token": "A-TA-NA",
+        "stem": "A-TA",
+        "ending": "NA",
+        "frequency": 1,
+        "frequency_bin": "1",
+        "length": 3,
+        "documents": [
+          "ZA9"
+        ],
+        "sites": [
+          "ZAKROS"
+        ],
+        "followed_by_numeral": 0,
+        "document_final": 0,
+        "occurrences": 1
+      },
+      "endings": [
+        "JE",
+        "TE"
+      ],
+      "forms": [
+        {
+          "token": "A-TA-NA-JE",
+          "stem": "A-TA-NA",
+          "ending": "JE",
+          "frequency": 1,
+          "frequency_bin": "1",
+          "length": 4,
+          "documents": [
+            "THEZB6"
+          ],
+          "sites": [
+            "THERA"
+          ],
+          "followed_by_numeral": 0,
+          "document_final": 1,
+          "occurrences": 1
+        },
+        {
+          "token": "A-TA-NA-TE",
+          "stem": "A-TA-NA",
+          "ending": "TE",
+          "frequency": 1,
+          "frequency_bin": "1",
+          "length": 4,
+          "documents": [
+            "ZA10A"
+          ],
+          "sites": [
+            "ZAKROS"
+          ],
+          "followed_by_numeral": 1,
+          "document_final": 0,
+          "occurrences": 1
+        }
+      ],
+      "has_te": true,
+      "has_je": true,
+      "sites": [
+        "THERA",
+        "ZAKROS"
+      ]
+    }
+  ],
+  "bare_te_families": [
+    {
+      "stem": "A-DI-KI-TE",
+      "bare_attested": true,
+      "bare": {
+        "token": "A-DI-KI-TE",
+        "stem": "A-DI-KI",
+        "ending": "TE",
+        "frequency": 1,
+        "frequency_bin": "1",
+        "length": 4,
+        "documents": [
+          "PKZA12"
+        ],
+        "sites": [
+          "PALAIKASTRO"
+        ],
+        "followed_by_numeral": 0,
+        "document_final": 0,
+        "occurrences": 1
+      },
+      "endings": [
+        "TE"
+      ],
+      "forms": [
+        {
+          "token": "A-DI-KI-TE-TE",
+          "stem": "A-DI-KI-TE",
+          "ending": "TE",
+          "frequency": 1,
+          "frequency_bin": "1",
+          "length": 5,
+          "documents": [
+            "PKZA11"
+          ],
+          "sites": [
+            "PALAIKASTRO"
+          ],
+          "followed_by_numeral": 0,
+          "document_final": 0,
+          "occurrences": 1
+        }
+      ],
+      "has_te": true,
+      "has_je": false,
+      "sites": [
+        "PALAIKASTRO"
+      ]
+    },
+    {
+      "stem": "A-TA-NA",
+      "bare_attested": true,
+      "bare": {
+        "token": "A-TA-NA",
+        "stem": "A-TA",
+        "ending": "NA",
+        "frequency": 1,
+        "frequency_bin": "1",
+        "length": 3,
+        "documents": [
+          "ZA9"
+        ],
+        "sites": [
+          "ZAKROS"
+        ],
+        "followed_by_numeral": 0,
+        "document_final": 0,
+        "occurrences": 1
+      },
+      "endings": [
+        "JE",
+        "TE"
+      ],
+      "forms": [
+        {
+          "token": "A-TA-NA-JE",
+          "stem": "A-TA-NA",
+          "ending": "JE",
+          "frequency": 1,
+          "frequency_bin": "1",
+          "length": 4,
+          "documents": [
+            "THEZB6"
+          ],
+          "sites": [
+            "THERA"
+          ],
+          "followed_by_numeral": 0,
+          "document_final": 1,
+          "occurrences": 1
+        },
+        {
+          "token": "A-TA-NA-TE",
+          "stem": "A-TA-NA",
+          "ending": "TE",
+          "frequency": 1,
+          "frequency_bin": "1",
+          "length": 4,
+          "documents": [
+            "ZA10A"
+          ],
+          "sites": [
+            "ZAKROS"
+          ],
+          "followed_by_numeral": 1,
+          "document_final": 0,
+          "occurrences": 1
+        }
+      ],
+      "has_te": true,
+      "has_je": true,
+      "sites": [
+        "THERA",
+        "ZAKROS"
+      ]
+    },
+    {
+      "stem": "DU-RI",
+      "bare_attested": true,
+      "bare": {
+        "token": "DU-RI",
+        "stem": "DU",
+        "ending": "RI",
+        "frequency": 1,
+        "frequency_bin": "1",
+        "length": 2,
+        "documents": [
+          "PH31B"
+        ],
+        "sites": [
+          "PHAISTOS"
+        ],
+        "followed_by_numeral": 0,
+        "document_final": 0,
+        "occurrences": 1
+      },
+      "endings": [
+        "TE"
+      ],
+      "forms": [
+        {
+          "token": "DU-RI-TE",
+          "stem": "DU-RI",
+          "ending": "TE",
+          "frequency": 1,
+          "frequency_bin": "1",
+          "length": 3,
+          "documents": [
+            "HT4"
+          ],
+          "sites": [
+            "HAGHIA TRIADA"
+          ],
+          "followed_by_numeral": 1,
+          "document_final": 0,
+          "occurrences": 1
+        }
+      ],
+      "has_te": true,
+      "has_je": false,
+      "sites": [
+        "HAGHIA TRIADA"
+      ]
+    },
+    {
+      "stem": "I-JA",
+      "bare_attested": true,
+      "bare": {
+        "token": "I-JA",
+        "stem": "I",
+        "ending": "JA",
+        "frequency": 2,
+        "frequency_bin": "2",
+        "length": 2,
+        "documents": [
+          "CRZF1",
+          "KNZA10"
+        ],
+        "sites": [
+          "CRETE",
+          "KNOSSOS"
+        ],
+        "followed_by_numeral": 0,
+        "document_final": 1,
+        "occurrences": 2
+      },
+      "endings": [
+        "PA",
+        "TE"
+      ],
+      "forms": [
+        {
+          "token": "I-JA-PA",
+          "stem": "I-JA",
+          "ending": "PA",
+          "frequency": 1,
+          "frequency_bin": "1",
+          "length": 3,
+          "documents": [
+            "IOZA5"
+          ],
+          "sites": [
+            "IOUKTAS"
+          ],
+          "followed_by_numeral": 0,
+          "document_final": 1,
+          "occurrences": 1
+        },
+        {
+          "token": "I-JA-TE",
+          "stem": "I-JA",
+          "ending": "TE",
+          "frequency": 1,
+          "frequency_bin": "1",
+          "length": 3,
+          "documents": [
+            "PHZB4"
+          ],
+          "sites": [
+            "PHAISTOS"
+          ],
+          "followed_by_numeral": 0,
+          "document_final": 1,
+          "occurrences": 1
+        }
+      ],
+      "has_te": true,
+      "has_je": false,
+      "sites": [
+        "IOUKTAS",
+        "PHAISTOS"
+      ]
+    },
+    {
+      "stem": "KU-NI",
+      "bare_attested": true,
+      "bare": {
+        "token": "KU-NI",
+        "stem": "KU",
+        "ending": "NI",
+        "frequency": 1,
+        "frequency_bin": "1",
+        "length": 2,
+        "documents": [
+          "HT7983"
+        ],
+        "sites": [
+          "HAGHIA TRIADA"
+        ],
+        "followed_by_numeral": 0,
+        "document_final": 0,
+        "occurrences": 1
+      },
+      "endings": [
+        "SU",
+        "TE"
+      ],
+      "forms": [
+        {
+          "token": "KU-NI-SU",
+          "stem": "KU-NI",
+          "ending": "SU",
+          "frequency": 5,
+          "frequency_bin": "5-9",
+          "length": 3,
+          "documents": [
+            "HT10A",
+            "HT86A",
+            "HT86B",
+            "HT95A",
+            "HT95B"
+          ],
+          "sites": [
+            "HAGHIA TRIADA"
+          ],
+          "followed_by_numeral": 2,
+          "document_final": 0,
+          "occurrences": 5
+        },
+        {
+          "token": "KU-NI-TE",
+          "stem": "KU-NI",
+          "ending": "TE",
+          "frequency": 1,
+          "frequency_bin": "1",
+          "length": 3,
+          "documents": [
+            "KH92"
+          ],
+          "sites": [
+            "KHANIA"
+          ],
+          "followed_by_numeral": 1,
+          "document_final": 0,
+          "occurrences": 1
+        }
+      ],
+      "has_te": true,
+      "has_je": false,
+      "sites": [
+        "HAGHIA TRIADA",
+        "KHANIA"
+      ]
+    },
+    {
+      "stem": "SI-RU",
+      "bare_attested": true,
+      "bare": {
+        "token": "SI-RU",
+        "stem": "SI",
+        "ending": "RU",
+        "frequency": 2,
+        "frequency_bin": "2",
+        "length": 2,
+        "documents": [
+          "HT55A",
+          "PKZA11"
+        ],
+        "sites": [
+          "HAGHIA TRIADA",
+          "PALAIKASTRO"
+        ],
+        "followed_by_numeral": 1,
+        "document_final": 0,
+        "occurrences": 2
+      },
+      "endings": [
+        "TE"
+      ],
+      "forms": [
+        {
+          "token": "SI-RU-TE",
+          "stem": "SI-RU",
+          "ending": "TE",
+          "frequency": 7,
+          "frequency_bin": "5-9",
+          "length": 3,
+          "documents": [
+            "IOZA14",
+            "IOZA15",
+            "IOZA2",
+            "KOZA1",
+            "SYZA3",
+            "TLZA1",
+            "VRYZA1"
+          ],
+          "sites": [
+            "IOUKTAS",
+            "KOPHINAS",
+            "SYME",
+            "TROULLOS",
+            "VRYSINAS"
+          ],
+          "followed_by_numeral": 0,
+          "document_final": 5,
+          "occurrences": 7
+        }
+      ],
+      "has_te": true,
+      "has_je": false,
+      "sites": [
+        "IOUKTAS",
+        "KOPHINAS",
+        "SYME",
+        "TROULLOS",
+        "VRYSINAS"
+      ]
+    }
+  ],
+  "te_context": {
+    "occurrences": 56,
+    "types": 44,
+    "sites": [
+      "APODOULOU",
+      "ARKHALKHORI",
+      "CRETE",
+      "HAGHIA TRIADA",
+      "IOUKTAS",
+      "KHANIA",
+      "KNOSSOS",
+      "KOPHINAS",
+      "KYTHERA",
+      "MALIA",
+      "MILETOS",
+      "PALAIKASTRO",
+      "PHAISTOS",
+      "PYRGOS",
+      "SYME",
+      "TEL HAROR",
+      "THERA",
+      "TROULLOS",
+      "VRYSINAS",
+      "ZAKROS"
+    ],
+    "numeral_followed": 15,
+    "document_final": 22,
+    "documents": [
+      "APZA2",
+      "ARKH2",
+      "ARKH4A",
+      "ARZF1",
+      "ARZF2",
+      "CRZG4",
+      "HT106",
+      "HT116A",
+      "HT117A",
+      "HT12",
+      "HT154JA",
+      "HT26A",
+      "HT34",
+      "HT4",
+      "HT86A",
+      "HT87",
+      "HT94B",
+      "HT95A",
+      "HT95B",
+      "HT96A",
+      "HT98B",
+      "IOZA14",
+      "IOZA15",
+      "IOZA2",
+      "KH10",
+      "KH6",
+      "KH92",
+      "KNZE45",
+      "KNZE49",
+      "KOZA1",
+      "KYZA2",
+      "MAZE11",
+      "MILZB3",
+      "PHZB4",
+      "PK1",
+      "PKZA11",
+      "PKZA12",
+      "PKZB21",
+      "PYR1",
+      "SYZA3",
+      "SYZA6",
+      "TELZB1",
+      "THEZB13",
+      "TLZA1",
+      "VRYZA1",
+      "VRYZB3",
+      "ZA10A",
+      "ZA10B",
+      "ZA19",
+      "ZA23",
+      "ZA26A",
+      "ZA9"
+    ]
+  },
+  "je_context": {
+    "occurrences": 8,
+    "types": 7,
+    "sites": [
+      "ARKHALKHORI",
+      "FOURNI",
+      "KHANIA",
+      "KNOSSOS",
+      "LARANI",
+      "PETRAS",
+      "THERA"
+    ],
+    "numeral_followed": 0,
+    "document_final": 7,
+    "documents": [
+      "ARKHZC8",
+      "FOZC1",
+      "KH6",
+      "KN22A",
+      "LACHZA1",
+      "PEZG6",
+      "THEZB6",
+      "THEZB7"
+    ]
+  },
+  "context_contrast": {
+    "je_more_numeral_depleted_p": 0.10188911360168654,
+    "je_more_document_final_p": 0.013311623064508848
+  },
+  "source_flags_for_te_je_documents": {
+    "APZA2": [
+      "underdot"
+    ],
+    "ARKH2": [
+      "source_divergence",
+      "underdot"
+    ],
+    "ARKH4A": [
+      "source_divergence",
+      "underdot"
+    ],
+    "ARKHZC8": [
+      "underdot"
+    ],
+    "ARZF1": [],
+    "ARZF2": [],
+    "CRZG4": [],
+    "FOZC1": [],
+    "HT106": [
+      "underdot"
+    ],
+    "HT116A": [
+      "source_divergence",
+      "underdot"
+    ],
+    "HT117A": [
+      "source_divergence",
+      "underdot"
+    ],
+    "HT12": [],
+    "HT154JA": [
+      "underdot"
+    ],
+    "HT26A": [
+      "source_divergence"
+    ],
+    "HT34": [
+      "underdot"
+    ],
+    "HT4": [
+      "underdot"
+    ],
+    "HT86A": [],
+    "HT87": [
+      "source_divergence",
+      "underdot"
+    ],
+    "HT94B": [
+      "source_divergence",
+      "underdot"
+    ],
+    "HT95A": [
+      "source_divergence",
+      "underdot"
+    ],
+    "HT95B": [
+      "source_divergence"
+    ],
+    "HT96A": [
+      "source_divergence",
+      "underdot"
+    ],
+    "HT98B": [
+      "underdot"
+    ],
+    "IOZA14": [],
+    "IOZA15": [
+      "underdot"
+    ],
+    "IOZA2": [],
+    "KH10": [
+      "underdot"
+    ],
+    "KH6": [
+      "underdot"
+    ],
+    "KH92": [
+      "source_divergence",
+      "underdot"
+    ],
+    "KN22A": [
+      "underdot"
+    ],
+    "KNZE45": [],
+    "KNZE49": [],
+    "KOZA1": [],
+    "KYZA2": [],
+    "LACHZA1": [],
+    "MAZE11": [],
+    "MILZB3": [],
+    "PEZG6": [],
+    "PHZB4": [],
+    "PK1": [
+      "underdot"
+    ],
+    "PKZA11": [
+      "underdot"
+    ],
+    "PKZA12": [],
+    "PKZB21": [],
+    "PYR1": [],
+    "SYZA3": [],
+    "SYZA6": [
+      "underdot"
+    ],
+    "TELZB1": [],
+    "THEZB13": [],
+    "THEZB6": [],
+    "THEZB7": [],
+    "TLZA1": [
+      "underdot"
+    ],
+    "VRYZA1": [],
+    "VRYZB3": [],
+    "ZA10A": [
+      "underdot"
+    ],
+    "ZA10B": [
+      "source_divergence",
+      "underdot"
+    ],
+    "ZA19": [],
+    "ZA23": [],
+    "ZA26A": [
+      "underdot"
+    ],
+    "ZA9": [
+      "underdot"
+    ]
+  },
+  "source_sensitivity": {
+    "all": {
+      "occurrences": 1380,
+      "statistics": {
+        "te_je_same_stem": 1,
+        "bare_je": 1,
+        "bare_te": 6,
+        "bare_te_je_triplet": 1
+      },
+      "te_je_families": [
+        {
+          "stem": "A-TA-NA",
+          "bare_attested": true,
+          "bare": {
+            "token": "A-TA-NA",
+            "stem": "A-TA",
+            "ending": "NA",
+            "frequency": 1,
+            "frequency_bin": "1",
+            "length": 3,
+            "documents": [
+              "ZA9"
+            ],
+            "sites": [
+              "ZAKROS"
+            ],
+            "followed_by_numeral": 0,
+            "document_final": 0,
+            "occurrences": 1
+          },
+          "endings": [
+            "JE",
+            "TE"
+          ],
+          "forms": [
+            {
+              "token": "A-TA-NA-JE",
+              "stem": "A-TA-NA",
+              "ending": "JE",
+              "frequency": 1,
+              "frequency_bin": "1",
+              "length": 4,
+              "documents": [
+                "THEZB6"
+              ],
+              "sites": [
+                "THERA"
+              ],
+              "followed_by_numeral": 0,
+              "document_final": 1,
+              "occurrences": 1
+            },
+            {
+              "token": "A-TA-NA-TE",
+              "stem": "A-TA-NA",
+              "ending": "TE",
+              "frequency": 1,
+              "frequency_bin": "1",
+              "length": 4,
+              "documents": [
+                "ZA10A"
+              ],
+              "sites": [
+                "ZAKROS"
+              ],
+              "followed_by_numeral": 1,
+              "document_final": 0,
+              "occurrences": 1
+            }
+          ],
+          "has_te": true,
+          "has_je": true,
+          "sites": [
+            "THERA",
+            "ZAKROS"
+          ]
+        }
+      ]
+    },
+    "exclude_any_flag": {
+      "occurrences": 432,
+      "statistics": {
+        "te_je_same_stem": 0,
+        "bare_je": 0,
+        "bare_te": 1,
+        "bare_te_je_triplet": 0
+      },
+      "te_je_families": []
+    },
+    "exclude_underdot": {
+      "occurrences": 505,
+      "statistics": {
+        "te_je_same_stem": 0,
+        "bare_je": 0,
+        "bare_te": 1,
+        "bare_te_je_triplet": 0
+      },
+      "te_je_families": []
+    },
+    "exclude_source_divergence": {
+      "occurrences": 932,
+      "statistics": {
+        "te_je_same_stem": 1,
+        "bare_je": 1,
+        "bare_te": 4,
+        "bare_te_je_triplet": 1
+      },
+      "te_je_families": [
+        {
+          "stem": "A-TA-NA",
+          "bare_attested": true,
+          "bare": {
+            "token": "A-TA-NA",
+            "stem": "A-TA",
+            "ending": "NA",
+            "frequency": 1,
+            "frequency_bin": "1",
+            "length": 3,
+            "documents": [
+              "ZA9"
+            ],
+            "sites": [
+              "ZAKROS"
+            ],
+            "followed_by_numeral": 0,
+            "document_final": 0,
+            "occurrences": 1
+          },
+          "endings": [
+            "JE",
+            "TE"
+          ],
+          "forms": [
+            {
+              "token": "A-TA-NA-JE",
+              "stem": "A-TA-NA",
+              "ending": "JE",
+              "frequency": 1,
+              "frequency_bin": "1",
+              "length": 4,
+              "documents": [
+                "THEZB6"
+              ],
+              "sites": [
+                "THERA"
+              ],
+              "followed_by_numeral": 0,
+              "document_final": 1,
+              "occurrences": 1
+            },
+            {
+              "token": "A-TA-NA-TE",
+              "stem": "A-TA-NA",
+              "ending": "TE",
+              "frequency": 1,
+              "frequency_bin": "1",
+              "length": 4,
+              "documents": [
+                "ZA10A"
+              ],
+              "sites": [
+                "ZAKROS"
+              ],
+              "followed_by_numeral": 1,
+              "document_final": 0,
+              "occurrences": 1
+            }
+          ],
+          "has_te": true,
+          "has_je": true,
+          "sites": [
+            "THERA",
+            "ZAKROS"
+          ]
+        }
+      ]
+    }
+  },
+  "verdict": "SINGLE_HIGH_VALUE_TRIPLET_NOT_A_GENERAL_PARADIGM",
+  "triplet_empirical_p": 0.017849910750446247
+}

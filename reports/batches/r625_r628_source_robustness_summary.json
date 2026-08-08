@@ -1,0 +1,47 @@
+{
+  "batch": "source_robustness_formula_deletion_suffix_network_isolated_labels",
+  "rounds": [
+    "r625_terminal_je_source_robustness",
+    "r626_formula_deletion_grammar",
+    "r627_suffix_slot_network",
+    "r628_cross_site_isolated_labels"
+  ],
+  "r625": {
+    "verdict": "ROBUST_UNNAMED_RELATIONAL_ENDING_CANDIDATE",
+    "je_types": 7,
+    "je_occurrences": 8,
+    "permutations": 1000000,
+    "empirical_p": 0.000040999959000041,
+    "bh_q": 0.002336997663002337,
+    "exclude_thera_bh_q": 0.04056486478378405,
+    "leave_thera_out_nonadministrative_p": 0.061474307675756006
+  },
+  "r626": {
+    "verdict": "ORDERED_OPTIONAL_SLOT_GRAMMAR_WITH_NO_NEW_LEXICAL_FUNCTION",
+    "formula_documents": 16,
+    "pairwise_comparisons": 50,
+    "inversions": 0,
+    "gap_tail_p": 0.9951500048499952,
+    "distinct_pattern_low_tail_p": 0.01574198425801574,
+    "promotions": []
+  },
+  "r627": {
+    "verdict": "SINGLE_HIGH_VALUE_TRIPLET_NOT_A_GENERAL_PARADIGM",
+    "general_te_je_same_stem_p": 0.33827330863345684,
+    "triplet_empirical_p": 0.017849910750446247,
+    "triplet_four_test_bonferroni_p": 0.07139964300178499,
+    "promotions": []
+  },
+  "r628": {
+    "verdict": "NO_NEW_ISOLATED_LABEL_FUNCTION_PROMOTION",
+    "recurring_types_screened": 18,
+    "promotions": [],
+    "nuro_known_sites": ["KAMILARI"],
+    "target_306_ta_je_source_clean_artifacts": 1,
+    "global_null_status": "RETIRED_BEFORE_EXECUTION_CIRCULAR_SELECTION_NULL"
+  },
+  "overall": {
+    "strengthened_distributional_candidates": ["JE"],
+    "new_lexical_or_named_grammatical_promotions": []
+  }
+}

@@ -1,0 +1,58 @@
+ROUND r626 — UNCERTAINTY-ROBUST MORPHOLOGY AUDIT
+==============================================================================
+
+DESIGN
+------------------------------------------------------------------------------
+Rerun the complete r625 candidate analysis after excluding whole physical
+objects mentioned in independent underdot, source-divergence, or errata
+tables. A strict scenario additionally retains only SigLA-represented
+objects. Each scenario uses 10,000 length-conditioned permutations.
+
+EXCLUSIONS
+------------------------------------------------------------------------------
+underdots: 300 physical artifacts
+divergences: 79 physical artifacts
+errata: 5 physical artifacts
+union: 319 physical artifacts
+SigLA-represented: 574 physical artifacts
+strict scenario exclusions: 1240 physical artifacts
+
+FIXED CANDIDATE SENSITIVITY
+------------------------------------------------------------------------------
+-JE
+  baseline_reproduction: types=7, occ=8, bare=1, alt=4, q_par=0.91505, q_final=0.176352, q_num=0.154463, gate=-
+  remove_underdotted: types=5, occ=5, bare=0, alt=2, q_par=0.999597, q_final=0.73811, q_num=0.999524, gate=-
+  remove_source_divergences: types=7, occ=8, bare=1, alt=3, q_par=0.96641, q_final=0.461354, q_num=0.555218, gate=-
+  remove_candidate_errata: types=7, occ=8, bare=1, alt=4, q_par=0.931245, q_final=0.198313, q_num=0.192246, gate=-
+  remove_union: types=5, occ=5, bare=0, alt=1, q_par=0.991584, q_final=0.655226, q_num=0.999921, gate=-
+  strict_sigla_consensus: below eligibility threshold
+  uncertainty-robust function gate: FAIL
+-TE
+  baseline_reproduction: types=41, occ=53, bare=6, alt=11, q_par=0.91505, q_final=0.248301, q_num=0.154463, gate=-
+  remove_underdotted: types=19, occ=22, bare=1, alt=5, q_par=0.999597, q_final=0.73811, q_num=0.723046, gate=-
+  remove_source_divergences: types=32, occ=41, bare=3, alt=7, q_par=0.96641, q_final=0.341667, q_num=0.486103, gate=-
+  remove_candidate_errata: types=40, occ=52, bare=6, alt=11, q_par=0.931245, q_final=0.291023, q_num=0.228777, gate=-
+  remove_union: types=18, occ=21, bare=1, alt=4, q_par=0.991584, q_final=0.655226, q_num=0.999921, gate=-
+  strict_sigla_consensus: types=4, occ=4, bare=0, alt=0, q_par=1, q_final=1, q_num=0.999056, gate=-
+  uncertainty-robust function gate: FAIL
+-TI
+  baseline_reproduction: types=42, occ=49, bare=5, alt=17, q_par=0.91505, q_final=0.999923, q_num=0.999996, gate=-
+  remove_underdotted: types=17, occ=18, bare=0, alt=5, q_par=0.999597, q_final=0.99904, q_num=0.999524, gate=-
+  remove_source_divergences: types=24, occ=26, bare=3, alt=9, q_par=0.96641, q_final=1, q_num=1, gate=-
+  remove_candidate_errata: types=42, occ=49, bare=5, alt=17, q_par=0.862047, q_final=0.99992, q_num=0.999986, gate=-
+  remove_union: types=10, occ=10, bare=0, alt=2, q_par=0.991584, q_final=0.999675, q_num=0.999921, gate=-
+  strict_sigla_consensus: types=6, occ=6, bare=0, alt=0, q_par=1, q_final=1, q_num=0.999056, gate=-
+  uncertainty-robust function gate: FAIL
+
+A-TA-NA / -TE / -JE TRIPLET
+------------------------------------------------------------------------------
+underdots: ZA10, ZA9
+divergences: ZA10
+errata: no triplet artifact flagged
+union: ZA10, ZA9
+
+VERDICT
+------------------------------------------------------------------------------
+No new candidate survives every original and uncertainty-robust promotion gate.
+This audit can strengthen segmentation/function only. It cannot establish a
+specific grammatical case, phonetic value, lexical gloss, or affiliation.

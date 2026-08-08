@@ -1,0 +1,785 @@
+{
+  "round": "r626",
+  "loader": {
+    "selected": "data\\lineara.xyz\\inscriptions.json",
+    "documents": 1721,
+    "anchor_matches": 8,
+    "attempts": [
+      {
+        "path": "data\\lineara.xyz\\inscriptions.json",
+        "documents": 1721,
+        "anchor_matches": 8,
+        "total_words": 1380,
+        "score": [
+          8,
+          0,
+          1380,
+          -34
+        ]
+      },
+      {
+        "path": "analysis\\indexes\\inscription_index.json",
+        "documents": 1721,
+        "anchor_matches": 8,
+        "total_words": 1376,
+        "score": [
+          8,
+          0,
+          1376,
+          -39
+        ]
+      },
+      {
+        "path": "data\\lineara.xyz\\LinearAInscriptions.json",
+        "documents": 1721,
+        "anchor_matches": 8,
+        "total_words": 1380,
+        "score": [
+          8,
+          0,
+          1380,
+          -41
+        ]
+      },
+      {
+        "path": "data\\external\\zolden\\corpus_supplement.json",
+        "documents": 1,
+        "anchor_matches": 0,
+        "total_words": 1,
+        "score": [
+          0,
+          -1720,
+          1,
+          -43
+        ]
+      },
+      {
+        "path": "data\\linear_a_corpus_merged.json",
+        "documents": 1727,
+        "anchor_matches": 8,
+        "total_words": 1376,
+        "score": [
+          8,
+          -6,
+          1376,
+          -32
+        ]
+      },
+      {
+        "path": "data\\lineara.xyz\\wordsInCorpus.json",
+        "documents": 0,
+        "anchor_matches": 0,
+        "total_words": 0,
+        "score": [
+          0,
+          -1721,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "classifier": {
+    "source": "embedded frozen r413/r623 inventory",
+    "mapping_name": null,
+    "function_name": null
+  },
+  "formula_documents": 16,
+  "pairwise_comparisons": 50,
+  "inversions": 0,
+  "documents": [
+    {
+      "doc_id": "APZA2",
+      "site": "APODOULOU",
+      "support": "Stone vessel",
+      "present": [
+        "S4",
+        "S5"
+      ],
+      "text_order": [
+        "S4",
+        "S5"
+      ],
+      "positions": {
+        "S4": 0,
+        "S5": 1
+      },
+      "tokens": {
+        "S4": "NA-SI",
+        "S5": "I-PI-NA-MA"
+      },
+      "inversions": 0
+    },
+    {
+      "doc_id": "IOZA15",
+      "site": "IOUKTAS",
+      "support": "Stone vessel",
+      "present": [
+        "S5",
+        "S6"
+      ],
+      "text_order": [
+        "S5",
+        "S6"
+      ],
+      "positions": {
+        "S5": 0,
+        "S6": 1
+      },
+      "tokens": {
+        "S5": "I-PI-NA-MA",
+        "S6": "SI-RU-TE"
+      },
+      "inversions": 0
+    },
+    {
+      "doc_id": "IOZA16",
+      "site": "IOUKTAS",
+      "support": "Stone vessel",
+      "present": [
+        "S3",
+        "S4"
+      ],
+      "text_order": [
+        "S3",
+        "S4"
+      ],
+      "positions": {
+        "S3": 0,
+        "S4": 1
+      },
+      "tokens": {
+        "S3": "JA-SA-SA-RA",
+        "S4": "U-NA-RU-KA-NA-SI"
+      },
+      "inversions": 0
+    },
+    {
+      "doc_id": "IOZA2",
+      "site": "IOUKTAS",
+      "support": "Stone vessel",
+      "present": [
+        "S1",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "text_order": [
+        "S1",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "positions": {
+        "S1": 0,
+        "S3": 2,
+        "S4": 3,
+        "S5": 4,
+        "S6": 5
+      },
+      "tokens": {
+        "S1": "A-TA-I-*301-WA-JA",
+        "S3": "JA-SA-SA-RA-ME",
+        "S4": "U-NA-KA-NA-SI",
+        "S5": "I-PI-NA-MA",
+        "S6": "SI-RU-TE"
+      },
+      "inversions": 0
+    },
+    {
+      "doc_id": "IOZA6",
+      "site": "IOUKTAS",
+      "support": "Stone vessel",
+      "present": [
+        "S1",
+        "S3"
+      ],
+      "text_order": [
+        "S1",
+        "S3"
+      ],
+      "positions": {
+        "S1": 0,
+        "S3": 2
+      },
+      "tokens": {
+        "S1": "TA-NA-I-*301-U-TI-NU",
+        "S3": "JA-SA-SA-RA-ME"
+      },
+      "inversions": 0
+    },
+    {
+      "doc_id": "IOZA9",
+      "site": "IOUKTAS",
+      "support": "Stone vessel",
+      "present": [
+        "S3",
+        "S4"
+      ],
+      "text_order": [
+        "S3",
+        "S4"
+      ],
+      "positions": {
+        "S3": 0,
+        "S4": 1
+      },
+      "tokens": {
+        "S3": "JA-SA-SA-RA-ME",
+        "S4": "U-NA-KA-NA-SI"
+      },
+      "inversions": 0
+    },
+    {
+      "doc_id": "KOZA1",
+      "site": "KOPHINAS",
+      "support": "Stone vessel",
+      "present": [
+        "S1",
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "text_order": [
+        "S1",
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "positions": {
+        "S1": 0,
+        "S4": 4,
+        "S5": 5,
+        "S6": 6
+      },
+      "tokens": {
+        "S1": "A-TA-I-*301-WA-JA",
+        "S4": "U-NA-KA-NA-SI",
+        "S5": "I-PI-NA-MA",
+        "S6": "SI-RU-TE"
+      },
+      "inversions": 0
+    },
+    {
+      "doc_id": "PKZA11",
+      "site": "PALAIKASTRO",
+      "support": "Stone vessel",
+      "present": [
+        "S1",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "text_order": [
+        "S1",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "positions": {
+        "S1": 0,
+        "S3": 4,
+        "S4": 5,
+        "S5": 6,
+        "S6": 7
+      },
+      "tokens": {
+        "S1": "A-TA-I-*301-WA-E",
+        "S3": "SA-SA-RA-ME",
+        "S4": "U-NA-RU-KA-NA-TI",
+        "S5": "I-PI-NA-MI-NA",
+        "S6": "SI-RU"
+      },
+      "inversions": 0
+    },
+    {
+      "doc_id": "PKZA12",
+      "site": "PALAIKASTRO",
+      "support": "Stone vessel",
+      "present": [
+        "S1",
+        "S4"
+      ],
+      "text_order": [
+        "S1",
+        "S4"
+      ],
+      "positions": {
+        "S1": 0,
+        "S4": 4
+      },
+      "tokens": {
+        "S1": "A-TA-I-*301-WA-JA",
+        "S4": "U-NA-RU-KA-JA-SI"
+      },
+      "inversions": 0
+    },
+    {
+      "doc_id": "PKZA27",
+      "site": "PALAIKASTRO",
+      "support": "Stone vessel",
+      "present": [
+        "S3",
+        "S4"
+      ],
+      "text_order": [
+        "S3",
+        "S4"
+      ],
+      "positions": {
+        "S3": 0,
+        "S4": 1
+      },
+      "tokens": {
+        "S3": "JA-SA-SA-RA-ME",
+        "S4": "U-NA-KA-NA-SI"
+      },
+      "inversions": 0
+    },
+    {
+      "doc_id": "PKZA8",
+      "site": "PALAIKASTRO",
+      "support": "Stone vessel",
+      "present": [
+        "S4",
+        "S5"
+      ],
+      "text_order": [
+        "S4",
+        "S5"
+      ],
+      "positions": {
+        "S4": 3,
+        "S5": 4
+      },
+      "tokens": {
+        "S4": "JA-SA-U-NA-KA-NA-SI",
+        "S5": "I-PI"
+      },
+      "inversions": 0
+    },
+    {
+      "doc_id": "PSZA2",
+      "site": "PSYKHRO",
+      "support": "Stone vessel",
+      "present": [
+        "S1",
+        "S3"
+      ],
+      "text_order": [
+        "S1",
+        "S3"
+      ],
+      "positions": {
+        "S1": 1,
+        "S3": 3
+      },
+      "tokens": {
+        "S1": "TA-NA-I-*301-TI",
+        "S3": "JA-SA-SA-RA-ME"
+      },
+      "inversions": 0
+    },
+    {
+      "doc_id": "SYZA2",
+      "site": "SYME",
+      "support": "Stone vessel",
+      "present": [
+        "S1",
+        "S4"
+      ],
+      "text_order": [
+        "S1",
+        "S4"
+      ],
+      "positions": {
+        "S1": 0,
+        "S4": 2
+      },
+      "tokens": {
+        "S1": "A-TA-I-*301-WA-JA",
+        "S4": "U-NA-KA-NA-SI-OLE"
+      },
+      "inversions": 0
+    },
+    {
+      "doc_id": "SYZA3",
+      "site": "SYME",
+      "support": "Stone vessel",
+      "present": [
+        "S1",
+        "S4",
+        "S6"
+      ],
+      "text_order": [
+        "S1",
+        "S4",
+        "S6"
+      ],
+      "positions": {
+        "S1": 0,
+        "S4": 1,
+        "S6": 2
+      },
+      "tokens": {
+        "S1": "A-TA-I-*301-WA-JA",
+        "S4": "SE-KA-NA-SI",
+        "S6": "SI-RU-TE"
+      },
+      "inversions": 0
+    },
+    {
+      "doc_id": "TLZA1",
+      "site": "TROULLOS",
+      "support": "Stone vessel",
+      "present": [
+        "S1",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "text_order": [
+        "S1",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "positions": {
+        "S1": 0,
+        "S3": 2,
+        "S4": 3,
+        "S5": 4,
+        "S6": 5
+      },
+      "tokens": {
+        "S1": "A-TA-I-*301-WA-JA",
+        "S3": "JA-SA-SA-RA-ME",
+        "S4": "U-NA-KA-NA",
+        "S5": "I-PI-NA-MA",
+        "S6": "SI-RU-TE"
+      },
+      "inversions": 0
+    },
+    {
+      "doc_id": "VRYZA1",
+      "site": "VRYSINAS",
+      "support": "Stone vessel",
+      "present": [
+        "S5",
+        "S6"
+      ],
+      "text_order": [
+        "S5",
+        "S6"
+      ],
+      "positions": {
+        "S5": 0,
+        "S6": 1
+      },
+      "tokens": {
+        "S5": "I-PI-NA-MA",
+        "S6": "SI-RU-TE"
+      },
+      "inversions": 0
+    }
+  ],
+  "pattern_counts": {
+    "S1+S3": 2,
+    "S1+S3+S4+S5+S6": 3,
+    "S1+S4": 2,
+    "S1+S4+S5+S6": 1,
+    "S1+S4+S6": 1,
+    "S3+S4": 3,
+    "S4+S5": 2,
+    "S5+S6": 2
+  },
+  "slot_presence": {
+    "S1": {
+      "present": 9,
+      "documents": 16,
+      "rate": 0.5625,
+      "interval": [
+        0.33178195606776517,
+        0.7690163666481448
+      ]
+    },
+    "S3": {
+      "present": 8,
+      "documents": 16,
+      "rate": 0.5,
+      "interval": [
+        0.2799923761135083,
+        0.7200076238864916
+      ]
+    },
+    "S4": {
+      "present": 12,
+      "documents": 16,
+      "rate": 0.75,
+      "interval": [
+        0.5050123107060135,
+        0.8981809801576265
+      ]
+    },
+    "S5": {
+      "present": 8,
+      "documents": 16,
+      "rate": 0.5,
+      "interval": [
+        0.2799923761135083,
+        0.7200076238864916
+      ]
+    },
+    "S6": {
+      "present": 7,
+      "documents": 16,
+      "rate": 0.4375,
+      "interval": [
+        0.2309836333518552,
+        0.6682180439322347
+      ]
+    }
+  },
+  "observed_internal_gap_documents": 4,
+  "observed_distinct_patterns": 8,
+  "independent_presence_probabilities": {
+    "S1": 0.5625,
+    "S3": 0.5,
+    "S4": 0.75,
+    "S5": 0.5,
+    "S6": 0.4375
+  },
+  "bootstrap": {
+    "simulations": 1000000,
+    "internal_gap_distribution": {
+      "0": 4,
+      "1": 82,
+      "2": 746,
+      "3": 4018,
+      "4": 15022,
+      "5": 41786,
+      "6": 88246,
+      "7": 145071,
+      "8": 188547,
+      "9": 193271,
+      "10": 156174,
+      "11": 98562,
+      "12": 46881,
+      "13": 16827,
+      "14": 4110,
+      "15": 603,
+      "16": 50
+    },
+    "distinct_pattern_distribution": {
+      "5": 5,
+      "6": 125,
+      "7": 1775,
+      "8": 13836,
+      "9": 62571,
+      "10": 164329,
+      "11": 268283,
+      "12": 266253,
+      "13": 158292,
+      "14": 54470,
+      "15": 9402,
+      "16": 659
+    }
+  },
+  "gap_tail_p": 0.9951500048499952,
+  "distinct_low_tail_p": 0.01574198425801574,
+  "loo_log_score_independent": -58.284563403862975,
+  "loo_log_score_markov": -59.40286282771005,
+  "interval_rows": [
+    {
+      "doc_id": "APZA2",
+      "site": "APODOULOU",
+      "token": "I-KU-PA3-NA-TU-NA-TE",
+      "interval": "S5>END",
+      "word_index": 2
+    },
+    {
+      "doc_id": "APZA2",
+      "site": "APODOULOU",
+      "token": "PI-MI-NA-TE",
+      "interval": "S5>END",
+      "word_index": 3
+    },
+    {
+      "doc_id": "APZA2",
+      "site": "APODOULOU",
+      "token": "I-NA-JA-RE-TA",
+      "interval": "S5>END",
+      "word_index": 4
+    },
+    {
+      "doc_id": "IOZA2",
+      "site": "IOUKTAS",
+      "token": "JA-DI-KI-TU",
+      "interval": "S1>S3",
+      "word_index": 1
+    },
+    {
+      "doc_id": "IOZA2",
+      "site": "IOUKTAS",
+      "token": "TA-NA-RA-TE-U-TI-NU",
+      "interval": "S6>END",
+      "word_index": 6
+    },
+    {
+      "doc_id": "IOZA6",
+      "site": "IOUKTAS",
+      "token": "I-NA-TA-I-ZU-DI-SI-KA",
+      "interval": "S1>S3",
+      "word_index": 1
+    },
+    {
+      "doc_id": "KOZA1",
+      "site": "KOPHINAS",
+      "token": "TU-RU-SA",
+      "interval": "S1>S4",
+      "word_index": 1
+    },
+    {
+      "doc_id": "KOZA1",
+      "site": "KOPHINAS",
+      "token": "DU-*314-RE",
+      "interval": "S1>S4",
+      "word_index": 2
+    },
+    {
+      "doc_id": "KOZA1",
+      "site": "KOPHINAS",
+      "token": "I-DA-A",
+      "interval": "S1>S4",
+      "word_index": 3
+    },
+    {
+      "doc_id": "PKZA11",
+      "site": "PALAIKASTRO",
+      "token": "A-DI-KI-TE-TE",
+      "interval": "S1>S3",
+      "word_index": 1
+    },
+    {
+      "doc_id": "PKZA11",
+      "site": "PALAIKASTRO",
+      "token": "PI-TE-RI",
+      "interval": "S1>S3",
+      "word_index": 2
+    },
+    {
+      "doc_id": "PKZA11",
+      "site": "PALAIKASTRO",
+      "token": "A-KO-A-NE",
+      "interval": "S1>S3",
+      "word_index": 3
+    },
+    {
+      "doc_id": "PKZA11",
+      "site": "PALAIKASTRO",
+      "token": "I-NA-JA-PA-QA",
+      "interval": "S6>END",
+      "word_index": 8
+    },
+    {
+      "doc_id": "PKZA12",
+      "site": "PALAIKASTRO",
+      "token": "A-DI-KI-TE",
+      "interval": "S1>S4",
+      "word_index": 1
+    },
+    {
+      "doc_id": "PKZA12",
+      "site": "PALAIKASTRO",
+      "token": "RA-ME",
+      "interval": "S1>S4",
+      "word_index": 2
+    },
+    {
+      "doc_id": "PKZA12",
+      "site": "PALAIKASTRO",
+      "token": "A-NE",
+      "interval": "S1>S4",
+      "word_index": 3
+    },
+    {
+      "doc_id": "PKZA12",
+      "site": "PALAIKASTRO",
+      "token": "A-PA-DU-PA",
+      "interval": "S4>END",
+      "word_index": 5
+    },
+    {
+      "doc_id": "PKZA12",
+      "site": "PALAIKASTRO",
+      "token": "JA-PA-QA",
+      "interval": "S4>END",
+      "word_index": 6
+    },
+    {
+      "doc_id": "PKZA8",
+      "site": "PALAIKASTRO",
+      "token": "PA3-E",
+      "interval": "START>S4",
+      "word_index": 0
+    },
+    {
+      "doc_id": "PKZA8",
+      "site": "PALAIKASTRO",
+      "token": "JA-DI-KI-TE-TE-*307-PU2-RE",
+      "interval": "START>S4",
+      "word_index": 1
+    },
+    {
+      "doc_id": "PKZA8",
+      "site": "PALAIKASTRO",
+      "token": "TU-ME-I",
+      "interval": "START>S4",
+      "word_index": 2
+    },
+    {
+      "doc_id": "PSZA2",
+      "site": "PSYKHRO",
+      "token": "RE-I-KE",
+      "interval": "START>S1",
+      "word_index": 0
+    },
+    {
+      "doc_id": "PSZA2",
+      "site": "PSYKHRO",
+      "token": "JA-TI",
+      "interval": "S1>S3",
+      "word_index": 2
+    },
+    {
+      "doc_id": "SYZA2",
+      "site": "SYME",
+      "token": "JA-SU-MA-TU-OLIV",
+      "interval": "S1>S4",
+      "word_index": 1
+    },
+    {
+      "doc_id": "SYZA2",
+      "site": "SYME",
+      "token": "A-JA",
+      "interval": "S4>END",
+      "word_index": 3
+    },
+    {
+      "doc_id": "TLZA1",
+      "site": "TROULLOS",
+      "token": "O-SU-QA-RE",
+      "interval": "S1>S3",
+      "word_index": 1
+    }
+  ],
+  "interval_candidates": [],
+  "promoted_function_candidates": [],
+  "verdict": "ORDERED_OPTIONAL_SLOT_GRAMMAR_WITH_NO_NEW_LEXICAL_FUNCTION"
+}

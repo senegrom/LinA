@@ -1,0 +1,58 @@
+ROUND r625 — TERMINAL -JE SOURCE, SITE, AND GENRE ROBUSTNESS
+==============================================================================
+
+SCOPE
+------------------------------------------------------------------------------
+Corpus surface: data\lineara.xyz\inscriptions.json
+Documents: 1,721
+Valid phonetic-word occurrences: 1,380
+The conventional label JE is not treated as a proved sound value.
+
+FROZEN r623/r624 CALIBRATION
+------------------------------------------------------------------------------
+-JE occurrences: 8
+-JE word types: 7
+Non-administrative: 6/8
+Document-final content word: 7/8
+Directly followed by numeral: 0/8
+
+OCCURRENCE-LEVEL EXACT TESTS
+------------------------------------------------------------------------------
+Numeral depletion p = 0.02007148618
+Document-final enrichment p = 0.000881744151
+Non-administrative enrichment p = 0.009982168802
+
+MATCHED TYPE-LEVEL MULTIPLE-ENDING SCREEN
+------------------------------------------------------------------------------
+Eligible endings: 57
+JE types: 7
+JE composite: 18/21
+JE empirical p = 4.0999959e-05
+JE BH q = 0.002336997663
+JE Bonferroni p = 0.002336997663
+
+SENSITIVITY
+------------------------------------------------------------------------------
+exclude_any_external_flag: n=432, JE types=5, p=0.00115333, q=0.0190299
+exclude_underdot_docs: n=505, JE types=5, p=0.000549998, q=0.01045
+exclude_source_divergence_docs: n=932, JE types=7, p=0.000193333, q=0.00512332
+exclude_thera: n=1,368, JE types=5, p=0.00142333, q=0.0405649
+collapse_type_by_site: n=1,076, JE types=7, p=9.99997e-06, q=0.000569998
+
+LEAVE-ONE-JE-SITE-OUT
+------------------------------------------------------------------------------
+exclude ARKHALKHORI: n=7; p(num depletion)=0.031905; p(final)=0.0027411; p(non-admin)=0.027303
+exclude FOURNI: n=7; p(num depletion)=0.032664; p(final)=0.0027272; p(non-admin)=0.025936
+exclude KHANIA: n=7; p(num depletion)=0.025016; p(final)=9.2588e-05; p(non-admin)=0.005601
+exclude KNOSSOS: n=7; p(num depletion)=0.027257; p(final)=0.0023458; p(non-admin)=0.0022022
+exclude LARANI: n=7; p(num depletion)=0.032454; p(final)=0.00271; p(non-admin)=0.025541
+exclude PETRAS: n=7; p(num depletion)=0.033335; p(final)=0.0026797; p(non-admin)=0.025647
+exclude THERA: n=6; p(num depletion)=0.052472; p(final)=0.0075969; p(non-admin)=0.061474
+
+VERDICT
+------------------------------------------------------------------------------
+ROBUST_UNNAMED_RELATIONAL_ENDING_CANDIDATE
+
+The only permitted promotion is an unnamed distributional/morphological
+candidate.  This round cannot identify a genitive, possessive, allative,
+adjectival, dedicatory, phonetic, lexical, or language-family value.

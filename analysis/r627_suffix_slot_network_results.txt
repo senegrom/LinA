@@ -1,0 +1,42 @@
+ROUND r627 — TERMINAL -TE / -JE STEM-SLOT NETWORK
+==============================================================================
+
+SCOPE
+------------------------------------------------------------------------------
+Corpus surface: data\lineara.xyz\inscriptions.json
+Documents: 1,721
+Word occurrences: 1,380
+Word types: 995
+
+OBSERVED STEM RELATIONS
+------------------------------------------------------------------------------
+te_je_same_stem: 1; matched permutation p=0.3382733086
+bare_je: 1; matched permutation p=0.5310973445
+bare_te: 6; matched permutation p=0.7537062315
+bare_te_je_triplet: 1; matched permutation p=0.01784991075
+
+STEMS WITH BOTH -TE AND -JE
+------------------------------------------------------------------------------
+A-TA-NA: bare=yes; forms=A-TA-NA-JE, A-TA-NA-TE; sites=THERA,ZAKROS
+
+ENDING CONTEXT
+------------------------------------------------------------------------------
+-TE: 56 occurrences / 44 types; numeral-followed=15; final=22
+-JE: 8 occurrences / 7 types; numeral-followed=0; final=7
+JE more numeral-depleted than TE: p=0.10188911
+JE more document-final than TE: p=0.013311623
+
+SOURCE SENSITIVITY
+------------------------------------------------------------------------------
+all: {'te_je_same_stem': 1, 'bare_je': 1, 'bare_te': 6, 'bare_te_je_triplet': 1}
+exclude_any_flag: {'te_je_same_stem': 0, 'bare_je': 0, 'bare_te': 1, 'bare_te_je_triplet': 0}
+exclude_underdot: {'te_je_same_stem': 0, 'bare_je': 0, 'bare_te': 1, 'bare_te_je_triplet': 0}
+exclude_source_divergence: {'te_je_same_stem': 1, 'bare_je': 1, 'bare_te': 4, 'bare_te_je_triplet': 1}
+
+VERDICT
+------------------------------------------------------------------------------
+SINGLE_HIGH_VALUE_TRIPLET_NOT_A_GENERAL_PARADIGM
+
+A repeated TE/JE stem slot would support morphology.  It would still not
+identify either suffix as a named case or justify a phonetic, lexical,
+theonymic, toponymic, or language-family interpretation.

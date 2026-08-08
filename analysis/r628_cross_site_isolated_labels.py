@@ -15,7 +15,7 @@ import re
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
-from typing import Sequence
+from typing import Iterable, Sequence
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
@@ -38,12 +38,41 @@ ROUND = "r628"
 RESULT = ROOT / "analysis" / "r628_cross_site_isolated_labels_results.txt"
 REPORT = ROOT / "reports" / ROUND / "cross_site_isolated_labels.json"
 SEED = 6282026
+UNKNOWN_SITE_LABELS = frozenset({
+    "?",
+    "N/A",
+    "NA",
+    "NONE",
+    "NOT RECORDED",
+    "UNKNOWN",
+    "UNKNOWN SITE",
+    "UNK",
+    "UNRECORDED",
+    "UNSPECIFIED",
+})
 
 
 def canonical_artifact_id(doc_id: str) -> str:
     # Collapse a/b/c faces only when the suffix follows the serial number.
     # Support-class letters before the number (Za, Zb, Wa...) remain intact.
     return re.sub(r"(?<=\d)[A-Z]$", "", doc_id)
+
+
+def known_site_names(sites: Iterable[object]) -> list[str]:
+    """Return distinct recorded provenances, excluding metadata placeholders."""
+    known = set()
+    for value in sites:
+        if value is None:
+            continue
+        site = str(value).strip().upper()
+        if site and site not in UNKNOWN_SITE_LABELS:
+            known.add(site)
+    return sorted(known)
+
+
+def has_cross_site_evidence(sites: Iterable[object]) -> bool:
+    """Require two positively recorded sites for the cross-site promotion gate."""
+    return len(known_site_names(sites)) >= 2
 
 
 def logchoose(n: int, k: int) -> float:
@@ -160,6 +189,7 @@ def candidate_rows(
     for token, rows in isolated_by_token.items():
         artifacts = {str(row["artifact_id"]) for row in rows}
         sites = {str(row["site"]) for row in rows}
+        known_sites = known_site_names(sites)
         if len(artifacts) < 2:
             continue
         a = len(rows)
@@ -179,6 +209,7 @@ def candidate_rows(
             "isolated_occurrences": len(rows),
             "artifacts": sorted(artifacts),
             "sites": sorted(sites),
+            "known_sites": known_sites,
             "documents": sorted({str(row["doc_id"]) for row in rows}),
             "strict_documents": sorted(str(row["doc_id"]) for row in rows if row["strict_one_content_item"]),
             "nonadministrative_documents": sorted(str(row["doc_id"]) for row in rows if not row["administrative_support"]),
@@ -190,7 +221,7 @@ def candidate_rows(
     for token, qvalue in qvalues.items():
         row = candidates[token]
         row["bh_q"] = qvalue
-        row["cross_site"] = len(row["sites"]) >= 2
+        row["cross_site"] = has_cross_site_evidence(row["sites"])
         row["source_clean_artifacts"] = len(row["artifacts"]) - len(row["flagged_documents"])
         row["function_candidate"] = (
             qvalue < 0.05
@@ -207,6 +238,12 @@ def matched_global_test(
     candidates: Sequence[dict[str, object]],
     permutations: int,
 ) -> dict[str, object]:
+    """Historical circular screen, retained only to document its retirement.
+
+    The candidate set itself is selected by isolated recurrence, so excluding
+    every selected candidate from the comparison universe makes this global
+    statistic invalid.  ``main`` must use ``retired_global_test`` instead.
+    """
     observed = sum(bool(row["function_candidate"]) for row in candidates)
     candidate_tokens = {str(row["token"]) for row in candidates}
     target_rows = [inventory[token] for token in candidate_tokens if token in inventory]
@@ -251,6 +288,23 @@ def matched_global_test(
     }
 
 
+def retired_global_test(promoted_candidates: int) -> dict[str, object]:
+    return {
+        "observed_promoted_candidates": promoted_candidates,
+        "matched_types_per_draw": 0,
+        "permutations": 0,
+        "empirical_p": 1.0,
+        "null_distribution": {},
+        "status": "RETIRED_BEFORE_EXECUTION_CIRCULAR_SELECTION_NULL",
+    }
+
+
+def verdict_for_promotions(promoted: Sequence[dict[str, object]]) -> str:
+    if promoted:
+        return "ONE_OR_MORE_SOURCE_CLEAN_CROSS_SITE_LABEL_CANDIDATES"
+    return "NO_NEW_ISOLATED_LABEL_FUNCTION_PROMOTION"
+
+
 def render(payload: dict[str, object]) -> str:
     lines = [
         "ROUND r628 — CROSS-SITE ISOLATED, UNCOUNTED LABEL SCREEN",
@@ -272,16 +326,23 @@ def render(payload: dict[str, object]) -> str:
         marker = "FUNCTION-CANDIDATE" if row["function_candidate"] else "screen"
         lines.append(
             f"{marker:18s} {row['token']:24s} isolated={row['isolated_occurrences']}/"
-            f"{row['all_occurrences']} artifacts={len(row['artifacts'])} sites={','.join(row['sites'])} "
+            f"{row['all_occurrences']} artifacts={len(row['artifacts'])} "
+            f"known-sites={','.join(row['known_sites']) or '(none recorded)'} "
             f"q={row['bh_q']:.6g}"
         )
-        lines.append(f"  docs={','.join(row['documents'])}; supports={row['support_counts']}")
+        metadata_note = ""
+        if row["known_sites"] != row["sites"]:
+            metadata_note = f"; raw-site-metadata={','.join(row['sites']) or '(blank)'}"
+        lines.append(
+            f"  docs={','.join(row['documents'])}; supports={row['support_counts']}"
+            f"{metadata_note}"
+        )
     lines.extend([
         "",
         "MATCHED GLOBAL CHECK",
         "-" * 78,
         f"Promoted candidates: {payload['matched_global_test']['observed_promoted_candidates']}",
-        f"Matched empirical p: {payload['matched_global_test']['empirical_p']:.8g}",
+        f"Global matched test: {payload['matched_global_test'].get('status', 'not run')}",
         "",
         "VERDICT",
         "-" * 78,
@@ -305,27 +366,15 @@ def main() -> None:
     isolated = isolated_rows(documents, occurrences)
     flags = load_external_doc_flags()
     candidates = candidate_rows(occurrences, isolated, flags)
-    inventory = type_inventory(occurrences)
-    global_test = matched_global_test(inventory, candidates, args.permutations) if candidates else {
-        "observed_promoted_candidates": 0,
-        "matched_types_per_draw": 0,
-        "permutations": args.permutations,
-        "empirical_p": 1.0,
-        "null_distribution": {0: args.permutations},
-    }
 
     # Frozen high-priority check from r623-r624.
     target = next((row for row in candidates if row["token"] == "*306-TA-JE"), None)
-    if target is None or len(target["artifacts"]) < 2 or len(target["sites"]) < 2:
+    if target is None or len(target["artifacts"]) < 2 or len(target["known_sites"]) < 2:
         raise RuntimeError(f"cross-site *306-TA-JE calibration failed: {target}")
 
     promoted = [row for row in candidates if row["function_candidate"]]
-    if promoted and global_test["empirical_p"] < 0.05:
-        verdict = "ONE_OR_MORE_CONVENTIONAL_CROSS_SITE_LABEL_FUNCTIONS"
-    elif promoted:
-        verdict = "INDIVIDUAL_LABEL_CANDIDATE_WITH_WEAK_GLOBAL_SCREEN"
-    else:
-        verdict = "NO_NEW_ISOLATED_LABEL_FUNCTION_PROMOTION"
+    global_test = retired_global_test(len(promoted))
+    verdict = verdict_for_promotions(promoted)
 
     payload: dict[str, object] = {
         "round": ROUND,

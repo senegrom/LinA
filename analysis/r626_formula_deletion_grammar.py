@@ -42,11 +42,14 @@ SEED = 6262026
 def fallback_family(token: str) -> str | None:
     if "*301" in token:
         return "S1"
-    if "SA-SA-RA-ME" in token:
+    if "SA-SA-RA-ME" in token or token == "JA-SA-SA-RA":
+        # IO Za 16 writes JA-SA-SA-RA | ME across a documented boundary.
+        # The frozen r413/r623 inventory treats the first fragment as the
+        # attested S3 family after reconstruction.
         return "S3"
     if token.startswith("U-NA-") or "KA-NA-SI" in token or token.endswith("NA-SI"):
         return "S4"
-    if token == "I-PI" or token.startswith("I-PI-NA-MA"):
+    if token == "I-PI" or token.startswith(("I-PI-NA-MA", "I-PI-NA-MI")):
         return "S5"
     if token.startswith("SI-RU"):
         return "S6"
@@ -81,7 +84,11 @@ def _value_matcher(value: Any, slot: str) -> Callable[[str], bool] | None:
 def discover_family_classifier() -> tuple[Callable[[str], str | None], dict[str, object]]:
     """Reuse frozen r623 definitions when they are exposed as module globals."""
     path = ROOT / "analysis" / "r623_asasa_formula_hypothesis_audit.py"
-    diagnostics: dict[str, object] = {"source": "fallback", "mapping_name": None, "function_name": None}
+    diagnostics: dict[str, object] = {
+        "source": "embedded frozen r413/r623 inventory",
+        "mapping_name": None,
+        "function_name": None,
+    }
     if path.exists():
         try:
             spec = importlib.util.spec_from_file_location("r623_frozen", path)
