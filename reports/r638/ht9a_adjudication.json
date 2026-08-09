@@ -1,0 +1,182 @@
+{
+ "round": "r638",
+ "target": "HT 9a total line (KU-RO 31 3/4)",
+ "sigla_words_ht9a": [
+  {
+   "word": "SA-RO",
+   "codes": [
+    "AB31",
+    "AB02"
+   ]
+  },
+  {
+   "word": "PA-DE",
+   "codes": [
+    "AB03",
+    "AB45"
+   ]
+  },
+  {
+   "word": "*306-TU",
+   "codes": [
+    "A306",
+    "AB69"
+   ]
+  },
+  {
+   "word": "DI-NA-U",
+   "codes": [
+    "AB07",
+    "AB06",
+    "AB10"
+   ]
+  },
+  {
+   "word": "QE-PU",
+   "codes": [
+    "AB78",
+    "AB50"
+   ]
+  },
+  {
+   "word": "*324-DI-RA",
+   "codes": [
+    "A324",
+    "AB07",
+    "AB60"
+   ]
+  },
+  {
+   "word": "TA-I-AROM",
+   "codes": [
+    "AB59",
+    "AB28",
+    "AB123"
+   ]
+  },
+  {
+   "word": "A-RU-KU-RO",
+   "codes": [
+    "AB08",
+    "AB26",
+    "AB81",
+    "AB02"
+   ]
+  }
+ ],
+ "sigla_words_ht9b": [
+  {
+   "word": "WA-JA-PI",
+   "codes": [
+    "AB54",
+    "AB57",
+    "AB39"
+   ]
+  },
+  {
+   "word": "KA-*305",
+   "codes": [
+    "AB77",
+    "A305"
+   ]
+  },
+  {
+   "word": "PA-DE",
+   "codes": [
+    "AB03",
+    "AB45"
+   ]
+  },
+  {
+   "word": "A-SI",
+   "codes": [
+    "AB08",
+    "AB41"
+   ]
+  },
+  {
+   "word": "*306-TU",
+   "codes": [
+    "A306",
+    "AB69"
+   ]
+  },
+  {
+   "word": "*324-DI-RA",
+   "codes": [
+    "A324",
+    "AB07",
+    "AB60"
+   ]
+  },
+  {
+   "word": "QE-PU",
+   "codes": [
+    "AB78",
+    "AB50"
+   ]
+  },
+  {
+   "word": "TA-I-AROM",
+   "codes": [
+    "AB59",
+    "AB28",
+    "AB123"
+   ]
+  },
+  {
+   "word": "DI-NA-U",
+   "codes": [
+    "AB07",
+    "AB06",
+    "AB10"
+   ]
+  },
+  {
+   "word": "KU-RO",
+   "codes": [
+    "AB81",
+    "AB02"
+   ]
+  }
+ ],
+ "mechanical_checks": {
+  "sa_ro_occurs_once_in_sigla_ht9a": true,
+  "sa_ro_is_word_0_the_header": true,
+  "baseline_word_0_is_also_sa_ro": true,
+  "kuro_signs_present_in_ht9a_join": true,
+  "join_is_a_ru_ku_ro": true,
+  "plain_kuro_on_ht9b": true
+ },
+ "inventory_match_under_split": true,
+ "verdict": "SA_RO_DIVERGENCE_IS_ALIGNMENT_ARTIFACT",
+ "r637_sensitivity": "RETIRED",
+ "closure_operator_exposure": "ZERO_POSITIVE_SCENARIOS_REMAIN",
+ "gorila_fraction_erratum": "OPEN_PLATE_COLLATION_REQUIRED",
+ "drawing_checks": [
+  {
+   "target": "HT 9a",
+   "url": "https://sigla.phis.me/document/HT%209a/",
+   "asset_url": "https://sigla.phis.me/document/HT%209a/HT%209a.png",
+   "sha256": "4fa3884999a9c9c0419b8fa33e268ce8e990e342406e261487140e52d9d0194b",
+   "rights": "CC BY-NC-SA 4.0",
+   "evidence_surface": "DIRECT_PUBLISHED_DRAWING_VISUAL_CHECK",
+   "visual_observation": "Header line opens with the trident-shaped sign + cross (SA-RO-consistent) before a word divider. The final register opens with a curl-bearing sign + cross (KU-RO-consistent; same shape family as HT 9b's uncontested KU-RO) followed by a decade-bar cluster consistent with 30; the single unit stroke of 31 is not clearly separable in the tracing. The omega-shaped RU ends the register directly above the total register (with the wrapped 4 + one fraction hook opening the final register) -- the layout adjacency that explains the extraction's A-RU-KU-RO word grouping. The fraction tail after the decade bars shows TWO distinguishable marks (an S-curve above a horizontal hook): compatible with the corpus's composite 3/4; a single-sign 1/5 reading would require taking the pair as one ligature.",
+   "crosscheck_status": "DRAWING_CONSISTENT_WITH_HEADER_SA-RO_AND_TOTAL-LINE_KU-RO; FRACTION_NOT_DECIDED",
+   "redistribution": "LINK_ONLY_NO_ASSET_REDISTRIBUTION",
+   "audited_utc_date": "2026-08-09"
+  },
+  {
+   "target": "HT 9b",
+   "url": "https://sigla.phis.me/document/HT%209b/",
+   "asset_url": "https://sigla.phis.me/document/HT%209b/HT%209b.png",
+   "sha256": "5cfc77c7c383a7db3b8fa38da05ac87207b352d724b0dda7df69efc01931fe29",
+   "rights": "CC BY-NC-SA 4.0",
+   "evidence_surface": "DIRECT_PUBLISHED_DRAWING_VISUAL_CHECK",
+   "visual_observation": "Bottom line shows the curl-bearing sign + cross (KU-RO) followed by two decade bars + four unit strokes, matching the uncontested baseline total KU-RO 24. Serves as the same-tablet shape control for the HT 9a total-line onset. The baseline's PA3 header mark has no sign row in the committed extraction (partial extraction, not a conflict).",
+   "crosscheck_status": "DRAWING_CONSISTENT_WITH_BASELINE_KU-RO_24",
+   "redistribution": "LINK_ONLY_NO_ASSET_REDISTRIBUTION",
+   "audited_utc_date": "2026-08-09"
+  }
+ ]
+}
