@@ -8,7 +8,7 @@ visualisations, and git history. Do not mass-renumber or move them.
 
 - Historical scientific analysis: `r001`–`r573`.
 - Maintenance-only git-log interval: project rounds 574–616.
-- New-evidence and controlled follow-up programme: `r617`–`r634`, with
+- New-evidence and controlled follow-up programme: `r617`–`r635`, with
   `r622` unused, `r623`/`r624` results whose original scripts were not
   recovered from the stalled CI batch, and parallel registered scripts under
   `r625`–`r628`.
@@ -52,6 +52,7 @@ standard library.
 | `r632` | Full-delta source sensitivity and exact P12/P33/P34 trigger adjudication; the registered thresholds are not met |
 | `r633` | Direct named-hypothesis audit of *The Wor(l)ds of Linear A* |
 | `r634` | Rights-aware drawing, static-image, and 3D evidence audit |
+| `r635` | SigLA 2026 remainder reconciliation + standing correction-candidate queue |
 
 The canonical synthesis remains [`../STATE.md`](../STATE.md). The new rounds do
 not replace it unless they produce a fully adjudicated scientific change.

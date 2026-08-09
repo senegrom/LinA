@@ -1,0 +1,227 @@
+==============================================================================
+R635 -- SIGLA 2026 REMAINDER RECONCILIATION AND THE CORRECTION QUEUE
+==============================================================================
+
+Scope   : the 18 non-Theran documents of the SigLA 2026-05-21 and
+          2026-06-26 releases (r631 covered THE 7-12).
+Sources : committed layers only -- data/external/zolden/ (SigLA
+          derivation, CC BY-NC-SA 4.0) + the frozen baseline.
+          Several June targets cite the EFA RILA-S1 publication page
+          as their source edition: this release is RILA-S1 content
+          surfacing through SigLA's licensed public encoding.
+Numerals: the SigLA sign extraction carries NO numeral tokens, so
+          this layer can adjudicate WORDS only; numeral corrections
+          continue to flow through the GORILA/RILA/errata path
+          (r617/r629/r630).
+
+==============================================================================
+1.  PER-TARGET RECONCILIATION (word level)
+==============================================================================
+
+PE 1       release=2026-06-26  faces=PE 1  baseline=PE1
+  SigLA words   : U-KA-RE; A-SE-SI-NA; KU-PA-RI; E-KA
+  baseline words: U-KA-RE-A-SE-SI-NA; KU-PA-RI; VIR+[?]; GRA+PA; E-KA; VIR+[?]; GRA+PA
+  catalogued divergence rows: 6
+  verdict: CONFLICT_CATALOGUED
+
+PE 2       release=2026-06-26  faces=PE 2  baseline=PE2
+  SigLA words   : RU-PI; SA-A305-MI; A-A325-ZA; A-RI-PA; QA-QA-DA; TO-ME; TO-AB49-RE
+  baseline words: RU-PI-*305-MI; A-*325-ZA; A-RI-PA; QA-QA-DA; TO-ME; TO-*49-RE
+  catalogued divergence rows: 8
+  verdict: CONFLICT_CATALOGUED
+
+PK 1       release=2026-06-26  faces=PK 1a,PK 1b  baseline=PK1
+  SigLA words   : A-NE-TI; KA-QA; A-DU-ZA; TA-TA-RE; TA-TI-TE; O-KA-MI-ZA-I-NA; O-TE-JA; RA-NA-TU-SU; NI-MI; TU-SU; MA-TI-ZA-I-TE; MA-TE-TI; MA-KA-I-TA; SI
+  baseline words: SI; NE-TI; KA-QA; A-DU-ZA; TA₂-TA-RE; TA₂-TI-TE; O-KA-MI-ZA-SI-I-NA; O-TE-JA; RA-NA-TU-SU; NI-MI; TU-SU; MA-TI-ZA-I-TE; MA-TE-TI; MA-KA-I-TA
+  catalogued divergence rows: 0
+  verdict: CONFLICT_OBSERVED_UNCATALOGUED
+
+GO 2       release=2026-06-26  faces=GO 2a,GO 2b  baseline=GO2r,GO2v
+  SigLA words   : SI-TE; RO; KA; SI-RO-PA; KU-SE; DA; SE-SI; RE
+  baseline words: SI; KA; SI; DA; SI-DA-RO; SE; DA; RE; SE-SI
+  catalogued divergence rows: 0
+  verdict: CONFLICT_OBSERVED_UNCATALOGUED
+
+KE 6       release=2026-06-26  faces=KE 6a,KE 6b  baseline=KE6
+  SigLA words   : (none extracted)
+  baseline words: (none)
+  catalogued divergence rows: 0
+  verdict: EXTRACTION_MISSING
+
+KH 93      release=2026-06-26  faces=KH 93a,KH 93b  baseline=KH93
+  SigLA words   : (none extracted)
+  baseline words: (none)
+  catalogued divergence rows: 0
+  verdict: EXTRACTION_MISSING
+
+KH 101     release=2026-06-26  faces=KH 101  baseline=KH101
+  SigLA words   : A303
+  baseline words: CYP
+  catalogued divergence rows: 0
+  verdict: UNADJUDICABLE_LABEL_SCHEME
+
+KH 102     release=2026-06-26  faces=KH 102  baseline=KH102
+  SigLA words   : A-MI
+  baseline words: A-MI
+  catalogued divergence rows: 0
+  verdict: EXACT_WORD_AGREEMENT
+
+KH 103     release=2026-06-26  faces=KH 103  baseline=KH103
+  SigLA words   : (none extracted)
+  baseline words: OLE; OLE-JA; OLE-TA; NI; CYP; VIN
+  catalogued divergence rows: 0
+  verdict: EXTRACTION_MISSING
+
+KH 104     release=2026-06-26  faces=KH 104  baseline=KH104
+  SigLA words   : PA-AB47; SE; DA-RE
+  baseline words: GRA; DA-RE; GRA
+  catalogued divergence rows: 0
+  verdict: CONFLICT_OBSERVED_UNCATALOGUED
+
+KH 105     release=2026-06-26  faces=KH 105  baseline=KH105
+  SigLA words   : KI-TI
+  baseline words: DE-KI-TI
+  catalogued divergence rows: 4
+  verdict: CONFLICT_CATALOGUED
+
+KN 49      release=2026-06-26  faces=KN 49  baseline=KN49
+  SigLA words   : (none extracted)
+  baseline words: L
+  catalogued divergence rows: 0
+  verdict: EXTRACTION_MISSING
+
+KN 54      release=2026-06-26  faces=KN 54  baseline=KN54
+  SigLA words   : (none extracted)
+  baseline words: PU-RA; *131C
+  catalogued divergence rows: 0
+  verdict: EXTRACTION_MISSING
+
+PH 54      release=2026-06-26  faces=PH 54  baseline=PH54
+  SigLA words   : I-SA-RI-KE; DU-TI
+  baseline words: I-SA-RI-KE
+  catalogued divergence rows: 2
+  verdict: CONFLICT_CATALOGUED
+
+HT Zb 161  release=2026-05-21  faces=HT Zb 161  baseline=HTZb161
+  SigLA words   : SI-PU
+  baseline words: SI-PU
+  catalogued divergence rows: 0
+  verdict: EXACT_WORD_AGREEMENT
+
+KN Za 10   release=2026-05-21  faces=KN Za 10a,KN Za 10b  baseline=KNZa10
+  SigLA words   : JA-SA-SA-RA-MA; TA-NU-MU-TI; DA-WA-DU-WA-TO; I-JA; NA
+  baseline words: TA-NU-MU-TI; JA-SA-SA-RA-MA; NA; DA-WA; DU-WA-TO; I-JA
+  catalogued divergence rows: 0
+  verdict: CONFLICT_OBSERVED_UNCATALOGUED
+
+KN Za 17   release=2026-05-21  faces=KN Za 17  baseline=KNZa17
+  SigLA words   : JA-QE
+  baseline words: JA-QE
+  catalogued divergence rows: 0
+  verdict: EXACT_WORD_AGREEMENT
+
+KN Za 18   release=2026-05-21  faces=KN Za 18  baseline=KNZa18
+  SigLA words   : JA; JA; JA-WA
+  baseline words: JA; JA; JA-WA
+  catalogued divergence rows: 0
+  verdict: EXACT_WORD_AGREEMENT
+
+  Tally: 4 exact, 8 conflict, 1 partial/label-scheme, 5 extraction-missing
+
+  Method notes: comparison folds editorial subscripts (TA₂ -> TA;
+  the distinction is carried by SigLA sign CODES, e.g. AB66 = ta₂,
+  so a subscript difference alone is a rendering artefact) and
+  renders bare sign codes in the baseline's *NNN form (A305 -> *305).
+  A SigLA word list SHORTER than the baseline is never read as an
+  omission claim (the drawing-based extraction can be partial).
+
+==============================================================================
+2.  KH 101 -- REGISTERED DUPLICATE ADJUDICATION ATTEMPT
+==============================================================================
+
+  r617 fingerprinted two conflicting upstream KH101 values
+  (sha256 99645381... vs 099b64a3...);
+  differing fields include transcription and transliteratedWords.
+  The committed SigLA extraction for KH 101 contains 1 sign row(s):
+    line=1 word=1 pos=0 code=A303 reading=''
+  Baseline KH101 word/numeral stream: '32' | 'CYP' | '\n' | '³⁄₄'
+
+  VERDICT: UNDERPOWERED.  One extracted logogram (A303) is consistent
+  with the commodity sign both duplicate variants carry; the variants
+  differ in their numeral content, which this layer never encodes.
+  The duplicate stays open; its adjudication needs the SigLA drawing
+  or an edition page with the numeral strokes.
+
+==============================================================================
+3.  COMMITTED DIVERGENCE CATALOGUE -- HEADLINE-RELEVANT TRIAGE
+==============================================================================
+
+  Catalogue size: 218 rows across 88 documents (lineara.xyz vs SigLA,
+  compiled in the committed external layer; r631/r635 cover only the
+  2026 additions -- the rest is the standing correction queue).
+
+  Headline-relevant divergence rows: 8
+    [OPERATOR        ] HT130    side=corpus word=KU-RO                  class=прочее match=
+    [OPERATOR        ] HT28a    side=corpus word=SA-RA2                 class=прочее match=
+    [OPERATOR        ] HT9a     side=corpus word=KU-RO                  class=чтение-1 match=('SA', 'RO')
+    [OPERATOR        ] KH11     side=corpus word=A-DU                   class=край±1 match=('A', 'DU', 'ZA')
+    [TERMINAL_TE     ] ARKH4a   side=corpus word=*47-TE                 class=прочее match=
+    [TERMINAL_TE     ] HT116a   side=corpus word=PI-*34-TE              class=прочее match=
+    [TERMINAL_TE     ] HT94b    side=SigLA  word=RA-DE-ME-TE            class=край±1 match=('DE', 'ME', 'TE')
+    [TERMINAL_TE     ] HT94b    side=corpus word=DE-ME-TE               class=край±1 match=('RA', 'DE', 'ME', 'TE')
+
+  NOTE the operator hit: the catalogue records SigLA reading SA-RO
+  where the baseline reads HT9a's KU-RO -- the same tablet whose
+  KU-RO fraction is a pending GORILA erratum (r630).  HT9a is now
+  flagged from two independent directions and is the single most
+  correction-exposed total line in the corpus.  Its closure verdict
+  is NEAR-FRAC either way (r630 impact table), so no headline moves.
+
+==============================================================================
+4.  PUBLISHED-CORRECTIONS LANDSCAPE (what else exists, 2024-2026)
+==============================================================================
+
+  a. SigLA changelog (sigla.phis.me/about.html) -- the live public
+     correction feed.  2026-05-21 and 2026-06-26 releases: Thera
+     reconciled in r631, the 18-document remainder here.  License
+     CC BY-NC-SA 4.0; overlays only, baseline frozen.
+  b. RILA-S1 (Del Freo & Zurbach 2024) -- the authoritative 107-
+     document supplement; acquisition pending (r629 provenance).
+     Several June SigLA targets cite the EFA RILA-S1 page as their
+     edition, so part of RILA-S1's content is now legitimately
+     reaching the project through SigLA's licensed encoding.
+  c. Younger, corpus of transliterated Linear A texts -- revised
+     PDF editions (2024-, Academia) after the KU server retired;
+     the author posts corrections in subsequent revisions.  A
+     candidate comparison source; not yet registered in
+     corpus_sources.tsv; factual reading comparisons only.
+  d. Zolden GORILA errata (committed) -- two pending corrections
+     pre-declared with impact in r630 (HT27a 335->355, HT9a 3/4->1/5).
+  e. Web sweep for further 2025-2026 print re-editions (Kadmos/SMEA
+     class): nothing new surfaced beyond the sources above.
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+  1. The 2026 SigLA remainder is reconciled from committed data:
+     4 exact, 8 word-level conflicts, 1 partial, 5 extraction gaps.
+  2. Substantive word-level correction candidates include PE1
+     (segmentation split), PE2 (segmentation + sign identity), PH54
+     (SigLA adds DU-TI), KH105 (KI-TI vs DE-KI-TI), PK1 (face split;
+     A- vs SI- onset; sign-count), KN Za 10 (face split; DA-WA-DU-WA-TO
+     join -- libation-adjacent, JA-SA-SA-RA-MA itself sign-identical).
+  3. KH 101's registered duplicate stays open (no numeral surface).
+  4. The committed divergence catalogue holds the standing queue
+     (88 documents), including one operator-level divergence (HT9a
+     KU-RO vs SA-RO) now flagged from two independent directions.
+  5. Every item is an overlay/queue artefact.  The frozen baseline is
+     unchanged; adoption follows the intake procedure (adjudicate
+     against drawings/edition pages, then rebase).
+
+  FIREWALL: conventional sign labels throughout; no phonetic value,
+  no gloss, no grammatical function, no language-family claim.
+
+==============================================================================
+END OF R635 RESULTS
+==============================================================================

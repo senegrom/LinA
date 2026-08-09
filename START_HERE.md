@@ -8,14 +8,14 @@ entry point for maintained code and new analysis rounds.
 ## Current numbering
 
 - **Scientific analysis ledger:** historical scripts through `r573`, followed by
-  external-evidence and controlled follow-up work `r617`–`r634` (with
+  external-evidence and controlled follow-up work `r617`–`r635` (with
   intentional gaps and some round numbers containing parallel registered tests).
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
   generated surfaces, and audits without adding scientific scripts.
 - The numbering gap is intentional; old scientific filenames remain stable
   citation addresses.
 
-## Current r617–r634 outcome
+## Current r617–r635 outcome
 
 - `r617`: the pinned public source contains no new records relative to the
   committed 1,721-record snapshot; it supplies six transcription corrections,
@@ -59,9 +59,16 @@ entry point for maintained code and new analysis rounds.
 - `r634`: seven drawings, two static image pairs, and two 3D model pages are
   graded separately. There are zero direct 3D autopsies and no protected asset
   is redistributed.
+- `r635`: the 18 non-Theran documents of the 2026 SigLA releases are
+  reconciled from committed layers — 4 exact, 8 word-level conflicts, KH 101
+  label-scheme-open, 5 extraction gaps — and the committed 218-row divergence
+  catalogue is triaged into `reports/r635/correction_candidate_queue.tsv`
+  (four operator-level rows, including SigLA SA-RO vs HT9a KU-RO). The SigLA
+  layer carries no numerals, so numeral corrections stay on the
+  GORILA/RILA/errata path; the baseline is unchanged.
 
 The core r573 coverage and affiliation statements are unchanged. Full outputs
-are the numbered `analysis/r617_*` through `analysis/r634_*` ledger (with the
+are the numbered `analysis/r617_*` through `analysis/r635_*` ledger (with the
   declared gaps), machine-readable companions under `reports/`, and batch
   summaries under `reports/batches/`.
 
@@ -74,7 +81,7 @@ are the numbered `analysis/r617_*` through `analysis/r634_*` ledger (with the
 3. [`docs/CORPUS_PROVENANCE.md`](docs/CORPUS_PROVENANCE.md) — source granularity,
    RILA-S1 status, and identifier policy.
 4. [`docs/DECIPHERMENT_ROADMAP.md`](docs/DECIPHERMENT_ROADMAP.md) — what
-   `r617`–`r634` implement and which evidence remains blocked.
+   `r617`–`r635` implement and which evidence remains blocked.
 5. [`CONTRIBUTING.md`](CONTRIBUTING.md) — evidence and reproducibility gates.
 
 ## Maintained commands
@@ -117,9 +124,10 @@ python analysis/r631_sigla_thera_reconciliation.py
 python analysis/r632_downstream_prediction_adjudication.py
 python analysis/r633_wola_named_hypotheses.py
 python analysis/r634_epigraphic_3d_audit.py
+python analysis/r635_sigla_2026_remainder_reconciliation.py
 ```
 
-`r629`–`r634` need only committed inputs (the frozen baseline, derived source
+`r629`–`r635` need only committed inputs (the frozen baseline, derived source
 manifests, `reports/r617_corpus_delta.json`, and `data/external/zolden/`), so
 they run without the upstream download or any protected source asset.
 

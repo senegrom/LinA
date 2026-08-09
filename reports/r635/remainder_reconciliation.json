@@ -1,0 +1,627 @@
+{
+ "round": "r635",
+ "scope": "SigLA 2026-05-21 + 2026-06-26 releases minus THE 7-12 (r631)",
+ "sources": [
+  "data/external/zolden/ (CC BY-NC-SA 4.0)",
+  "data/lineara.xyz/inscriptions.json (frozen)"
+ ],
+ "tally": {
+  "exact": 4,
+  "conflict": 8,
+  "partial_extraction": 1,
+  "extraction_missing": 5
+ },
+ "reconciliation": [
+  {
+   "physical_id": "PE 1",
+   "release": "2026-06-26",
+   "faces": [
+    "PE 1"
+   ],
+   "baseline_ids": [
+    "PE1"
+   ],
+   "sigla_words": [
+    {
+     "face": "PE 1",
+     "word": "U-KA-RE",
+     "codes": "AB10;AB77;AB27"
+    },
+    {
+     "face": "PE 1",
+     "word": "A-SE-SI-NA",
+     "codes": "AB08;AB09;AB41;AB06"
+    },
+    {
+     "face": "PE 1",
+     "word": "KU-PA-RI",
+     "codes": "AB81;AB03;AB53"
+    },
+    {
+     "face": "PE 1",
+     "word": "E-KA",
+     "codes": "AB38;AB77"
+    }
+   ],
+   "baseline_words": [
+    "U-KA-RE-A-SE-SI-NA",
+    "KU-PA-RI",
+    "VIR+[?]",
+    "GRA+PA",
+    "E-KA",
+    "VIR+[?]",
+    "GRA+PA"
+   ],
+   "divergence_rows_catalogued": 6,
+   "verdict": "CONFLICT_CATALOGUED"
+  },
+  {
+   "physical_id": "PE 2",
+   "release": "2026-06-26",
+   "faces": [
+    "PE 2"
+   ],
+   "baseline_ids": [
+    "PE2"
+   ],
+   "sigla_words": [
+    {
+     "face": "PE 2",
+     "word": "RU-PI",
+     "codes": "AB26;AB39"
+    },
+    {
+     "face": "PE 2",
+     "word": "SA-A305-MI",
+     "codes": "AB31;A305;AB73"
+    },
+    {
+     "face": "PE 2",
+     "word": "A-A325-ZA",
+     "codes": "AB08;A325;AB17"
+    },
+    {
+     "face": "PE 2",
+     "word": "A-RI-PA",
+     "codes": "AB08;AB53;AB03"
+    },
+    {
+     "face": "PE 2",
+     "word": "QA-QA-DA",
+     "codes": "AB16;AB16;AB01"
+    },
+    {
+     "face": "PE 2",
+     "word": "TO-ME",
+     "codes": "AB05;AB13"
+    },
+    {
+     "face": "PE 2",
+     "word": "TO-AB49-RE",
+     "codes": "AB05;AB49;AB27"
+    }
+   ],
+   "baseline_words": [
+    "RU-PI-*305-MI",
+    "A-*325-ZA",
+    "A-RI-PA",
+    "QA-QA-DA",
+    "TO-ME",
+    "TO-*49-RE"
+   ],
+   "divergence_rows_catalogued": 8,
+   "verdict": "CONFLICT_CATALOGUED"
+  },
+  {
+   "physical_id": "PK 1",
+   "release": "2026-06-26",
+   "faces": [
+    "PK 1a",
+    "PK 1b"
+   ],
+   "baseline_ids": [
+    "PK1"
+   ],
+   "sigla_words": [
+    {
+     "face": "PK 1a",
+     "word": "A-NE-TI",
+     "codes": "AB08;AB24;AB37"
+    },
+    {
+     "face": "PK 1a",
+     "word": "KA-QA",
+     "codes": "AB77;AB16"
+    },
+    {
+     "face": "PK 1a",
+     "word": "A-DU-ZA",
+     "codes": "AB08;AB51;AB17"
+    },
+    {
+     "face": "PK 1a",
+     "word": "TA-TA-RE",
+     "codes": "AB66;AB59;AB27"
+    },
+    {
+     "face": "PK 1a",
+     "word": "TA-TI-TE",
+     "codes": "AB66;AB37;AB04"
+    },
+    {
+     "face": "PK 1a",
+     "word": "O-KA-MI-ZA-I-NA",
+     "codes": "AB61;AB77;AB73;AB17;AB28;AB06"
+    },
+    {
+     "face": "PK 1a",
+     "word": "O-TE-JA",
+     "codes": "AB61;AB04;AB57"
+    },
+    {
+     "face": "PK 1a",
+     "word": "RA-NA-TU-SU",
+     "codes": "AB60;AB06;AB69;AB58"
+    },
+    {
+     "face": "PK 1a",
+     "word": "NI-MI",
+     "codes": "AB30;AB73"
+    },
+    {
+     "face": "PK 1a",
+     "word": "TU-SU",
+     "codes": "AB69;AB58"
+    },
+    {
+     "face": "PK 1a",
+     "word": "MA-TI-ZA-I-TE",
+     "codes": "AB80;AB37;AB17;AB28;AB04"
+    },
+    {
+     "face": "PK 1a",
+     "word": "MA-TE-TI",
+     "codes": "AB80;AB04;AB37"
+    },
+    {
+     "face": "PK 1a",
+     "word": "MA-KA-I-TA",
+     "codes": "AB80;AB77;AB28;AB59"
+    },
+    {
+     "face": "PK 1b",
+     "word": "SI",
+     "codes": "AB41"
+    }
+   ],
+   "baseline_words": [
+    "SI",
+    "NE-TI",
+    "KA-QA",
+    "A-DU-ZA",
+    "TA₂-TA-RE",
+    "TA₂-TI-TE",
+    "O-KA-MI-ZA-SI-I-NA",
+    "O-TE-JA",
+    "RA-NA-TU-SU",
+    "NI-MI",
+    "TU-SU",
+    "MA-TI-ZA-I-TE",
+    "MA-TE-TI",
+    "MA-KA-I-TA"
+   ],
+   "divergence_rows_catalogued": 0,
+   "verdict": "CONFLICT_OBSERVED_UNCATALOGUED"
+  },
+  {
+   "physical_id": "GO 2",
+   "release": "2026-06-26",
+   "faces": [
+    "GO 2a",
+    "GO 2b"
+   ],
+   "baseline_ids": [
+    "GO2r",
+    "GO2v"
+   ],
+   "sigla_words": [
+    {
+     "face": "GO 2a",
+     "word": "SI-TE",
+     "codes": "AB41;AB04"
+    },
+    {
+     "face": "GO 2a",
+     "word": "RO",
+     "codes": "AB02"
+    },
+    {
+     "face": "GO 2a",
+     "word": "KA",
+     "codes": "AB77"
+    },
+    {
+     "face": "GO 2a",
+     "word": "SI-RO-PA",
+     "codes": "AB41;AB02;AB03"
+    },
+    {
+     "face": "GO 2a",
+     "word": "KU-SE",
+     "codes": "AB81;AB09"
+    },
+    {
+     "face": "GO 2b",
+     "word": "DA",
+     "codes": "AB01"
+    },
+    {
+     "face": "GO 2b",
+     "word": "SE-SI",
+     "codes": "AB09;AB41"
+    },
+    {
+     "face": "GO 2b",
+     "word": "RE",
+     "codes": "AB27"
+    }
+   ],
+   "baseline_words": [
+    "SI",
+    "KA",
+    "SI",
+    "DA",
+    "SI-DA-RO",
+    "SE",
+    "DA",
+    "RE",
+    "SE-SI"
+   ],
+   "divergence_rows_catalogued": 0,
+   "verdict": "CONFLICT_OBSERVED_UNCATALOGUED"
+  },
+  {
+   "physical_id": "KE 6",
+   "release": "2026-06-26",
+   "faces": [
+    "KE 6a",
+    "KE 6b"
+   ],
+   "baseline_ids": [
+    "KE6"
+   ],
+   "sigla_words": [],
+   "baseline_words": [],
+   "divergence_rows_catalogued": 0,
+   "verdict": "EXTRACTION_MISSING"
+  },
+  {
+   "physical_id": "KH 93",
+   "release": "2026-06-26",
+   "faces": [
+    "KH 93a",
+    "KH 93b"
+   ],
+   "baseline_ids": [
+    "KH93"
+   ],
+   "sigla_words": [],
+   "baseline_words": [],
+   "divergence_rows_catalogued": 0,
+   "verdict": "EXTRACTION_MISSING"
+  },
+  {
+   "physical_id": "KH 101",
+   "release": "2026-06-26",
+   "faces": [
+    "KH 101"
+   ],
+   "baseline_ids": [
+    "KH101"
+   ],
+   "sigla_words": [
+    {
+     "face": "KH 101",
+     "word": "A303",
+     "codes": "A303"
+    }
+   ],
+   "baseline_words": [
+    "CYP"
+   ],
+   "divergence_rows_catalogued": 0,
+   "verdict": "UNADJUDICABLE_LABEL_SCHEME"
+  },
+  {
+   "physical_id": "KH 102",
+   "release": "2026-06-26",
+   "faces": [
+    "KH 102"
+   ],
+   "baseline_ids": [
+    "KH102"
+   ],
+   "sigla_words": [
+    {
+     "face": "KH 102",
+     "word": "A-MI",
+     "codes": "AB08;AB73"
+    }
+   ],
+   "baseline_words": [
+    "A-MI"
+   ],
+   "divergence_rows_catalogued": 0,
+   "verdict": "EXACT_WORD_AGREEMENT"
+  },
+  {
+   "physical_id": "KH 103",
+   "release": "2026-06-26",
+   "faces": [
+    "KH 103"
+   ],
+   "baseline_ids": [
+    "KH103"
+   ],
+   "sigla_words": [],
+   "baseline_words": [
+    "OLE",
+    "OLE-JA",
+    "OLE-TA",
+    "NI",
+    "CYP",
+    "VIN"
+   ],
+   "divergence_rows_catalogued": 0,
+   "verdict": "EXTRACTION_MISSING"
+  },
+  {
+   "physical_id": "KH 104",
+   "release": "2026-06-26",
+   "faces": [
+    "KH 104"
+   ],
+   "baseline_ids": [
+    "KH104"
+   ],
+   "sigla_words": [
+    {
+     "face": "KH 104",
+     "word": "PA-AB47",
+     "codes": "AB03;AB47"
+    },
+    {
+     "face": "KH 104",
+     "word": "SE",
+     "codes": "AB09"
+    },
+    {
+     "face": "KH 104",
+     "word": "DA-RE",
+     "codes": "AB01;AB27"
+    }
+   ],
+   "baseline_words": [
+    "GRA",
+    "DA-RE",
+    "GRA"
+   ],
+   "divergence_rows_catalogued": 0,
+   "verdict": "CONFLICT_OBSERVED_UNCATALOGUED"
+  },
+  {
+   "physical_id": "KH 105",
+   "release": "2026-06-26",
+   "faces": [
+    "KH 105"
+   ],
+   "baseline_ids": [
+    "KH105"
+   ],
+   "sigla_words": [
+    {
+     "face": "KH 105",
+     "word": "KI-TI",
+     "codes": "AB67;AB37"
+    }
+   ],
+   "baseline_words": [
+    "DE-KI-TI"
+   ],
+   "divergence_rows_catalogued": 4,
+   "verdict": "CONFLICT_CATALOGUED"
+  },
+  {
+   "physical_id": "KN 49",
+   "release": "2026-06-26",
+   "faces": [
+    "KN 49"
+   ],
+   "baseline_ids": [
+    "KN49"
+   ],
+   "sigla_words": [],
+   "baseline_words": [
+    "L"
+   ],
+   "divergence_rows_catalogued": 0,
+   "verdict": "EXTRACTION_MISSING"
+  },
+  {
+   "physical_id": "KN 54",
+   "release": "2026-06-26",
+   "faces": [
+    "KN 54"
+   ],
+   "baseline_ids": [
+    "KN54"
+   ],
+   "sigla_words": [],
+   "baseline_words": [
+    "PU-RA",
+    "*131C"
+   ],
+   "divergence_rows_catalogued": 0,
+   "verdict": "EXTRACTION_MISSING"
+  },
+  {
+   "physical_id": "PH 54",
+   "release": "2026-06-26",
+   "faces": [
+    "PH 54"
+   ],
+   "baseline_ids": [
+    "PH54"
+   ],
+   "sigla_words": [
+    {
+     "face": "PH 54",
+     "word": "I-SA-RI-KE",
+     "codes": "AB28;AB31;AB53;AB44"
+    },
+    {
+     "face": "PH 54",
+     "word": "DU-TI",
+     "codes": "AB51;AB37"
+    }
+   ],
+   "baseline_words": [
+    "I-SA-RI-KE"
+   ],
+   "divergence_rows_catalogued": 2,
+   "verdict": "CONFLICT_CATALOGUED"
+  },
+  {
+   "physical_id": "HT Zb 161",
+   "release": "2026-05-21",
+   "faces": [
+    "HT Zb 161"
+   ],
+   "baseline_ids": [
+    "HTZb161"
+   ],
+   "sigla_words": [
+    {
+     "face": "HT Zb 161",
+     "word": "SI-PU",
+     "codes": "AB41;AB50"
+    }
+   ],
+   "baseline_words": [
+    "SI-PU"
+   ],
+   "divergence_rows_catalogued": 0,
+   "verdict": "EXACT_WORD_AGREEMENT"
+  },
+  {
+   "physical_id": "KN Za 10",
+   "release": "2026-05-21",
+   "faces": [
+    "KN Za 10a",
+    "KN Za 10b"
+   ],
+   "baseline_ids": [
+    "KNZa10"
+   ],
+   "sigla_words": [
+    {
+     "face": "KN Za 10a",
+     "word": "JA-SA-SA-RA-MA",
+     "codes": "AB57;AB31;AB31;AB60;AB80"
+    },
+    {
+     "face": "KN Za 10a",
+     "word": "TA-NU-MU-TI",
+     "codes": "AB59;AB55;AB23;AB37"
+    },
+    {
+     "face": "KN Za 10b",
+     "word": "DA-WA-DU-WA-TO",
+     "codes": "AB01;AB54;AB51;AB54;AB05"
+    },
+    {
+     "face": "KN Za 10b",
+     "word": "I-JA",
+     "codes": "AB28;AB57"
+    },
+    {
+     "face": "KN Za 10b",
+     "word": "NA",
+     "codes": "AB06"
+    }
+   ],
+   "baseline_words": [
+    "TA-NU-MU-TI",
+    "JA-SA-SA-RA-MA",
+    "NA",
+    "DA-WA",
+    "DU-WA-TO",
+    "I-JA"
+   ],
+   "divergence_rows_catalogued": 0,
+   "verdict": "CONFLICT_OBSERVED_UNCATALOGUED"
+  },
+  {
+   "physical_id": "KN Za 17",
+   "release": "2026-05-21",
+   "faces": [
+    "KN Za 17"
+   ],
+   "baseline_ids": [
+    "KNZa17"
+   ],
+   "sigla_words": [
+    {
+     "face": "KN Za 17",
+     "word": "JA-QE",
+     "codes": "AB57;AB78"
+    }
+   ],
+   "baseline_words": [
+    "JA-QE"
+   ],
+   "divergence_rows_catalogued": 0,
+   "verdict": "EXACT_WORD_AGREEMENT"
+  },
+  {
+   "physical_id": "KN Za 18",
+   "release": "2026-05-21",
+   "faces": [
+    "KN Za 18"
+   ],
+   "baseline_ids": [
+    "KNZa18"
+   ],
+   "sigla_words": [
+    {
+     "face": "KN Za 18",
+     "word": "JA",
+     "codes": "AB57"
+    },
+    {
+     "face": "KN Za 18",
+     "word": "JA",
+     "codes": "AB57"
+    },
+    {
+     "face": "KN Za 18",
+     "word": "JA-WA",
+     "codes": "AB57;AB54"
+    }
+   ],
+   "baseline_words": [
+    "JA",
+    "JA",
+    "JA-WA"
+   ],
+   "divergence_rows_catalogued": 0,
+   "verdict": "EXACT_WORD_AGREEMENT"
+  }
+ ],
+ "kh101_duplicate": "UNDERPOWERED (no numeral surface in this layer)",
+ "divergence_catalogue": {
+  "rows": 218,
+  "documents": 88,
+  "headline_relevant_rows": 8
+ }
+}
