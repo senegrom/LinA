@@ -1,0 +1,160 @@
+==============================================================================
+R637 -- SIGLA WORD-OVERLAY SENSITIVITY OF THE REGISTERED HEADLINES
+==============================================================================
+
+Question: if the SigLA-side readings in the committed divergence
+catalogue and the r635 conflicts are right, which headlines move?
+All scenarios are in-memory overlays; the frozen baseline is not
+modified, and adjudication (drawings/plates) still decides adoption.
+
+==============================================================================
+1.  KU-RO CLOSURE UNDER OPERATOR-IDENTITY UNCERTAINTY
+==============================================================================
+
+  Catalogue rows touching operator words:
+    HT9a  : corpus KU-RO, SigLA aligned reading (SA, RO) -- the one
+            POSITIVE divergent operator reading.
+    HT130 : corpus KU-RO row with NO aligned SigLA reading;
+    HT28a : corpus SA-RA2 row with NO aligned SigLA reading.
+            Extraction absence is not an absence claim (r635 rule):
+            exposure only, no scenario.
+
+  HT130 baseline check: KU-RO present=True; r459 admin filter=True;
+  r459 sections on HT130: 1 (NO-TOTAL [DMG]); on HT9a: 1 (verdict NEAR-FRAC, resid -3/4)
+
+  STRUCTURAL closure (full policy) under each scenario:
+    frozen baseline                    16/26 =  61.5%
+    baseline + HT9a KU-RO->SA-RO       15/25 =  60.0%
+    full r617 delta (r632 state)       17/27 =  63.0%
+    full delta + HT9a demotion         16/26 =  61.5%
+
+  Reading: demoting HT9a's total line removes one CLOSING
+  (NEAR-FRAC) section, so the rate moves DOWN by ~1.5 points in
+  either corpus state, and stays inside the registered one-sided
+  band [61.5%, 80%] measured on its own corpus state only in the
+  full-delta case; on the frozen baseline it would sit just below
+  the floor -- see the exact cells above.  This is a SENSITIVITY,
+  not an adopted reading: a SigLA drawing/plate check of HT9a's
+  total line is now the single highest-value adjudication in the
+  queue (it is also the tablet with the pending GORILA fraction
+  erratum, r630).  KU-RO = 'total' as a FUNCTION result does not
+  depend on any single tablet: the exact-closure core (11 EXACT
+  sections) contains HT9a only as one member, and the operator's
+  arithmetic behaviour is carried by the whole section family.
+
+==============================================================================
+2.  A-DU FOOTPRINT IF KH11 READS A-DU-ZA
+==============================================================================
+
+  Baseline A-DU tokens by site:
+    Haghia Triada    7  (HT133, HT85a, HT86a, HT88, HT92, HT95b, HT99a)
+    Khania           2  (KH11, KH23)
+    Tylissos         1  (TY3a)
+
+  The SigLA edge+1 reading turns KH11's A-DU into A-DU-ZA -- a form
+  attested as an ordinary entry-name (PK 1).  Scenario consequence:
+  Khania's A-DU count drops 2 -> 1 (KH23 remains); the off-HT
+  footprint outside Khania (TY3a) is untouched.  Direction of impact:
+  one of the few off-HT A-DU attestations would become an ordinary
+  entry-name, marginally sharpening the HT concentration of the
+  operator class.  No headline depends on the KH11 token -- the
+  chancery-partition claim rests on the operator FAMILY's site
+  distribution, which this scenario nudges in the already-claimed
+  direction.  (r563 P21 registered the reverse risk: a NEW non-
+  header Khania A-DU slot would reopen homography; this candidate
+  narrows it instead.)  Function-level only; adjudication pending.
+
+==============================================================================
+3.  LIBATION-FORMULA EXPOSURE (16 docs / 50 comparisons / 0 inversions)
+==============================================================================
+
+  Divergence-catalogue rows on formula-family variants: 0
+  r635 conflicts removing a formula token: 0
+  => ZERO exposure.  Across 218 divergence rows and all r635
+     conflicts, no formula-family token is contested (KN Za 10's
+     JA-SA-SA-RA-MA is sign-identical in SigLA; its DA-WA-
+     DU-WA-TO segmentation touches non-family words only).
+     The formula-order headline (C = 1.0; 16/50/0) is source-
+     robust at the word level BY MEASUREMENT, not assumption.
+
+==============================================================================
+4.  TERMINAL -TE / -JE UNDER THE DIVERGENCE CATALOGUE
+==============================================================================
+
+  Rows whose word ends in -TE: 4; in -JE: 0
+  The one aligned -TE substitution is HT94b DE-ME-TE <-> RA-DE-ME-TE:
+  both readings are -TE-final, so ending-level counts (occurrences,
+  numeral-following, document-final) are INVARIANT; only the type
+  identity shifts.  The other -TE rows carry no aligned reading
+  (exposure only).  -JE has zero divergence rows, and the r625
+  screen already showed the -JE result survives EXCLUDING every
+  source-divergent document (p = 1.9e-4 under that exclusion).
+  Note: DE-ME-TE is the corpus's one Demeter-shaped string; if the
+  SigLA reading is adjudicated in, that string leaves the corpus
+  entirely.  The propose-and-test theonym verdicts do not depend on
+  it (they already fail at chance), but citations of DE-ME-TE should
+  carry the contested-transcription flag from now on.
+
+==============================================================================
+5.  ENTRY-TEMPLATE EVIDENCE EXPOSURE (r485 surface)
+==============================================================================
+
+  Divergence documents that are admin records with numerals
+  (i.e. entry-template evidence carriers): 60 of 88 catalogue docs.
+  Divergence classes there are segmentation / edge+-1 / sign-value;
+  none reorders the PN < CLASSIFIER < COMMODITY < NUMERAL role
+  sequence by construction (splitting or resegmenting a name leaves
+  role order intact), but the registered instrument has not been
+  re-run under a full adopted overlay -- that is follow-up work
+  gated on adjudication, recorded here as exposure, not as a
+  verdict.  Template C = 0.992 stands on the frozen baseline.
+
+==============================================================================
+6.  KNOWN-PENDING CANDIDATES FROM THE R636 QUEUE (blindness update)
+==============================================================================
+
+  doc      kind                     baseline -> candidate   direction   in r459 section set?
+  APZa2    D11_SIGN_IDENTITY_DIVERGENCE I-NA-JA-RE-TA -> I-NA-JA-RE-NU n/a (sign identity) no
+  HT10a    D7_NUMERAL_DIVERGENCE          14 -> 104        UP          no
+  HT113    D7_NUMERAL_DIVERGENCE          30 -> 2          DOWN        no
+  HT17     D7_NUMERAL_DIVERGENCE          37 -> 38         UP          no
+  HT4      D7_NUMERAL_DIVERGENCE           1 -> 2          UP          no
+
+  Consequences, pre-declared today:
+  - HT113 30 -> 2 is a DOWNWARD candidate.  If plate collation adopts
+    it, the six-for-six upward streak that fed r629's P34 sensitivity
+    BREAKS, and the 'corrected totals behave as lower bounds' reading
+    must absorb a genuine counter-instance.  Recording this before
+    any adjudication is the anti-narrative-hardening obligation.
+  - None of the four D7 records carries a KU-RO section, so P36's
+    registered unit (corrections intersecting r459-testable sections)
+    is NOT exposed; no P36 scoring impact is possible from them.
+  - All five rows are now KNOWN to the project: any future event
+    adopting them is scored as non-blind (second append-only
+    amendment, reports/r637/p36_amendment_2.json).
+
+==============================================================================
+BOTTOM LINE -- what the SigLA corrections mean for the theories
+==============================================================================
+
+  UNAFFECTED BY CONSTRUCTION: all numeral arithmetic (the SigLA
+    layer carries no numerals) -- closure values, fraction system,
+    archive economy, metrology.
+  MEASURED ZERO EXPOSURE: the libation-formula inventory (16/50/0)
+    and terminal -JE; -TE is ending-invariant under its one aligned
+    substitution.
+  NUDGED IN THE CLAIMED DIRECTION IF ADOPTED: KH11's A-DU becoming
+    A-DU-ZA would remove one of Khania's two A-DU tokens, sharpening
+    the operator class's HT concentration; no headline depends on it.
+  ONE REAL SENSITIVITY: HT9a's total line (SigLA SA-RO vs KU-RO).
+    Demotion costs one closing section (~1.5 points of closure rate).
+    HT9a is now flagged from three independent directions (SigLA
+    word identity, GORILA fraction erratum, r459 arithmetic) and is
+    the highest-value single adjudication target in the programme.
+  PRE-DECLARED RISK: HT113's pending DOWNWARD numeral candidate
+    breaks the upward-corrections streak if adopted.
+  No reading, value, or affiliation moves in any scenario.
+
+==============================================================================
+END OF R637 RESULTS
+==============================================================================

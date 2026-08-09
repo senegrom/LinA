@@ -8,14 +8,14 @@ entry point for maintained code and new analysis rounds.
 ## Current numbering
 
 - **Scientific analysis ledger:** historical scripts through `r573`, followed by
-  external-evidence and controlled follow-up work `r617`–`r636` (with
+  external-evidence and controlled follow-up work `r617`–`r637` (with
   intentional gaps and some round numbers containing parallel registered tests).
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
   generated surfaces, and audits without adding scientific scripts.
 - The numbering gap is intentional; old scientific filenames remain stable
   citation addresses.
 
-## Current r617–r636 outcome
+## Current r617–r637 outcome
 
 - `r617`: the pinned public source contains no new records relative to the
   committed 1,721-record snapshot; it supplies six transcription corrections,
@@ -73,9 +73,18 @@ entry point for maintained code and new analysis rounds.
   damage-marker annex makes the r547 parallel-layer issue machine-readable.
   Recent thesis/preprint results add methodological controls only: no lexical,
   phonetic, grammatical, or affiliation promotion.
+- `r637`: instrument-level sensitivity of the headlines to the contested SigLA
+  readings. Numeral arithmetic is unaffected by construction; the formula
+  inventory and terminal `-JE` show measured zero exposure; `-TE` is
+  ending-invariant (DE-ME-TE ↔ RA-DE-ME-TE is now a flagged contested string);
+  KH11's A-DU → A-DU-ZA would only sharpen the chancery's HT concentration.
+  The one real sensitivity is HT9a's total line (SigLA SA-RO vs KU-RO,
+  ≈1.5 closure points if demoted) — the programme's top adjudication target.
+  The r636 pending numerals are pre-declared with directions (HT113 30 → 2 is
+  DOWNWARD) and marked non-blind in `reports/r637/p36_amendment_2.json`.
 
 The core r573 coverage and affiliation statements are unchanged. Full outputs
-are the numbered `analysis/r617_*` through `analysis/r636_*` ledger (with the
+are the numbered `analysis/r617_*` through `analysis/r637_*` ledger (with the
   declared gaps), machine-readable companions under `reports/`, and batch
   summaries under `reports/batches/`.
 
@@ -88,7 +97,7 @@ are the numbered `analysis/r617_*` through `analysis/r636_*` ledger (with the
 3. [`docs/CORPUS_PROVENANCE.md`](docs/CORPUS_PROVENANCE.md) — source granularity,
    RILA-S1 status, and identifier policy.
 4. [`docs/DECIPHERMENT_ROADMAP.md`](docs/DECIPHERMENT_ROADMAP.md) — what
-   `r617`–`r636` implement and which evidence remains blocked.
+   `r617`–`r637` implement and which evidence remains blocked.
 5. [`CONTRIBUTING.md`](CONTRIBUTING.md) — evidence and reproducibility gates.
 
 ## Maintained commands
@@ -133,9 +142,10 @@ python analysis/r633_wola_named_hypotheses.py
 python analysis/r634_epigraphic_3d_audit.py
 python analysis/r635_sigla_2026_remainder_reconciliation.py
 python analysis/r636_recent_results_and_corpus_corrections.py
+python analysis/r637_sigla_overlay_theory_sensitivity.py
 ```
 
-`r629`–`r636` need only committed inputs (the frozen baseline, derived source
+`r629`–`r637` need only committed inputs (the frozen baseline, derived source
 manifests, `reports/r617_corpus_delta.json`, and `data/external/zolden/`), so
 they run without the upstream download or any protected source asset.
 
