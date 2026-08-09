@@ -8,14 +8,14 @@ entry point for maintained code and new analysis rounds.
 ## Current numbering
 
 - **Scientific analysis ledger:** historical scripts through `r573`, followed by
-  external-evidence and controlled follow-up work `r617`–`r638` (with
+  external-evidence and controlled follow-up work `r617`–`r639` (with
   intentional gaps and some round numbers containing parallel registered tests).
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
   generated surfaces, and audits without adding scientific scripts.
 - The numbering gap is intentional; old scientific filenames remain stable
   citation addresses.
 
-## Current r617–r638 outcome
+## Current r617–r639 outcome
 
 - `r617`: the pinned public source contains no new records relative to the
   committed 1,721-record snapshot; it supplies six transcription corrections,
@@ -91,9 +91,17 @@ entry point for maintained code and new analysis rounds.
   sensitivity is retired — operator-word closure exposure is now zero.
   The GORILA fraction erratum on the same line stays open for plate
   collation (closure verdict-invariant either way).
+- `r639`: the fraction pins are correction-robust — J = 1/2 (HT104) and the
+  additivity-dependent 1/8 (HT51b's 5/8 ligature) survive the GORILA HT9a
+  erratum, the HT13 lacuna, and the HT123a sign-identity dispute, singly
+  and combined; HT9a's jackknife is a non-pin under either total reading.
+  Sign-level: HT 6a's A717 agrees with the baseline's 𐝓; HT 115a's A718 is
+  queued (arithmetic impact zero). Sweep: master is the only branch; the
+  corrupt bootstrap payload is removed (unrecoverable); the external
+  hypothesis register and dating layer are queued as named audit targets.
 
 The core r573 coverage and affiliation statements are unchanged. Full outputs
-are the numbered `analysis/r617_*` through `analysis/r638_*` ledger (with the
+are the numbered `analysis/r617_*` through `analysis/r639_*` ledger (with the
   declared gaps), machine-readable companions under `reports/`, and batch
   summaries under `reports/batches/`.
 
@@ -106,7 +114,7 @@ are the numbered `analysis/r617_*` through `analysis/r638_*` ledger (with the
 3. [`docs/CORPUS_PROVENANCE.md`](docs/CORPUS_PROVENANCE.md) — source granularity,
    RILA-S1 status, and identifier policy.
 4. [`docs/DECIPHERMENT_ROADMAP.md`](docs/DECIPHERMENT_ROADMAP.md) — what
-   `r617`–`r638` implement and which evidence remains blocked.
+   `r617`–`r639` implement and which evidence remains blocked.
 5. [`CONTRIBUTING.md`](CONTRIBUTING.md) — evidence and reproducibility gates.
 
 ## Maintained commands
@@ -153,9 +161,10 @@ python analysis/r635_sigla_2026_remainder_reconciliation.py
 python analysis/r636_recent_results_and_corpus_corrections.py
 python analysis/r637_sigla_overlay_theory_sensitivity.py
 python analysis/r638_ht9a_adjudication.py
+python analysis/r639_fraction_audit_and_ingestion_sweep.py
 ```
 
-`r629`–`r638` need only committed inputs (the frozen baseline, derived source
+`r629`–`r639` need only committed inputs (the frozen baseline, derived source
 manifests, `reports/r617_corpus_delta.json`, and `data/external/zolden/`), so
 they run without the upstream download or any protected source asset.
 

@@ -1,0 +1,130 @@
+==============================================================================
+R639 -- FRACTION SYSTEM UNDER CONTESTED READINGS + INGESTION SWEEP
+==============================================================================
+
+==============================================================================
+1.  THE TWO ARITHMETIC PINS UNDER EVERY CONTESTED READING
+==============================================================================
+
+  Instrument-reproduction gate: 5 fraction-bearing KU-RO equations
+  harvested (registered r468 count: 5) -- no drift.
+  Equations: HT104, HT123+124b, HT13, HT46a, HT9a
+
+  J = 1/2 single-sign evidence per scenario:
+    S0 frozen baseline       HT104 (2J=1 -> J=1/2)
+    S1 HT9a 3/4->1/5         HT104 (2J=1 -> J=1/2)
+    S2 drop HT13             HT104 (2J=1 -> J=1/2)
+    S3 drop HT123+124a/b     HT104 (2J=1 -> J=1/2)
+    S4 all combined          HT104 (2J=1 -> J=1/2)
+
+  5/8-ligature (the 1/8 pin's sole source): document HT51b
+    contested via errata                 : no
+    contested via divergence_catalogue   : no
+    contested via r617_text_corrections  : no
+    contested via r636_pending_D7_D11    : no
+
+  HT9a jackknife (all other signs at editor values; solve the
+  remaining unknown):
+    S0 (total 31 3/4): val(U+10743) forced to 1  -> NON-PIN
+    S1 (total 31 1/5): the jackknife no longer isolates one
+    sign -- swapping the total's 3/4 for 1/5 breaks the
+    cancellation of PA-DE's 3/4 against it, leaving a coupled
+    3-unknown row (3/4-, 1/4-, 1/5-signs after J-substitution):
+    fully DEGENERATE, no pin.
+    Neither reading closes HT9a exactly; the section stays the
+    textbook sub-unit discrepancy under BOTH totals, and no
+    fraction value gains or loses a pin from the choice.
+
+  VERDICT: BOTH PINS SURVIVE EVERY SCENARIO
+  J = 1/2 rests on HT104 (2J = 1, undamaged), which no contested
+  reading touches; the 1/8 pin rests on HT51b's 5/8 ligature plus
+  additivity, and HT51b appears in no contested list.  The
+  fraction system's recovered core is correction-robust; everything
+  beyond it remains underdetermined exactly as r468 stated.
+
+==============================================================================
+2.  SIGN-LEVEL FRACTION SURFACES IN THE EXTERNAL LAYER
+==============================================================================
+
+  The committed SigLA sign table holds exactly TWO fraction-sign
+  rows corpus-wide: A717 on HT 6a and A718 on HT 115a.
+  - HT 6a / A717: the r620 crosswalk maps U+10753 (𐝓) = A717 DD;
+    the baseline carries exactly 1 such token on HT6a (index 14,
+    the JA+RU line).  SIGN-LEVEL AGREEMENT between the two sources.
+  - HT 115a / A718: the baseline has 0 A718-mappable token(s);
+    the SigLA row sits at position 3 of a numeral-fraction group,
+    i.e. SigLA reads the final sign of the baseline's UNVALUED
+    quadruple cluster (four U+10742) differently.  This is the
+    queue's first concrete fraction-SIGN divergence -- arithmetic
+    impact ZERO (the cluster carries no editorial value), queued
+    for drawing/plate adjudication.
+
+  Compound inventory (context): 3/8 ligature on 5 documents, the
+  5/8 ligature on HT51b alone, 13/20 on KH91 and HT123+124b, and the
+  'double mina' pairs -- all as registered by r521/r541; nothing
+  contested touches them.
+
+==============================================================================
+3.  REPOSITORY INGESTION SWEEP
+==============================================================================
+
+  git branches                                   CLEAN
+      master only, local and remote; remote HEAD = current tip
+      -> nothing to merge
+  git tags / stashes                             CLEAN
+      none
+  .bootstrap/rila_followup_payload.part00-04     CORRUPT_AT_CREATION_UNRECOVERABLE
+      base64+gzip payload, 63,667 chars; every reassembly (part order permutations and 8,000-char block DFS with a zlib oracle) fails inside the FIRST deflate block
+      -> REMOVED this round; the r623/r624 scripts it once carried stay lost and the ledger gap stays documented
+  data/intake/fraction_anchors.tsv               CONSISTENT_INGESTED
+      single row: J = 1/2 (r468 anchor)
+  data/intake/knzg58_fraction_sequence.tsv       CONSISTENT_INGESTED
+      six UNPUBLISHED/blocked slots (r618 non-identifiability)
+      -> unlocks only with the full edition
+  data/intake/lexical_hypotheses.tsv             EMPTY_SCHEMA
+      header only, no rows
+  data/external/zolden/hypotheses.tsv            NOT_YET_AUDITED
+      27-row external hypothesis register (own audit trail, incl. claimed CONFIRMED families)
+      -> queued: r633-pattern direct audit against our nulls
+  data/external/zolden/dating.tsv                NOT_YET_CROSS-CHECKED
+      1,721-row per-document dating layer
+      -> queued: cross-check against the r554 chronological strata
+  data/external/zolden/corpus_supplement.json    COVERED_ELSEWHERE
+      one pending document (KN Zg 57 ivory sceptre), zero tokens
+      -> anetaki_constraints.json already encodes it
+  data/external/zolden/lb_lexicon.tsv + lb2_*    IN_USE_AS_DECLARED
+      Linear B comparison indexes
+      -> comparison layers only
+  data/external/zolden/underdots.tsv             IN_USE
+      Younger underdot uncertainty flags
+      -> r625+ robustness screens
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+  1. The fraction system's recovered core is CORRECTION-ROBUST:
+     J = 1/2 (HT104) and the additivity-dependent 1/8 (HT51b 5/8
+     ligature) survive the GORILA HT9a erratum, the HT13 lacuna,
+     and the HT123a sign-identity dispute, singly and combined.
+     HT9a's jackknife forces an absurd value under EITHER total
+     reading -- the choice between 3/4 and 1/5 moves no pin and
+     no closure verdict.
+  2. Everything beyond the two pins remains arithmetically
+     underdetermined (r468's wall stands); the unlock is sign-level
+     palaeography -- RILA-S1's palaeographic tables and plate
+     collation -- not more corpus arithmetic.
+  3. One new sign-level fraction divergence is queued (HT 115a
+     A718 vs the unvalued quadruple cluster); HT 6a's A717 is a
+     sign-level agreement.
+  4. Repository state: master is the only branch anywhere; no tags
+     or stashes; the corrupt bootstrap payload is removed; the two
+     remaining un-ingested side tables (external hypothesis
+     register, dating layer) are queued with named audit patterns.
+
+  FIREWALL: metrology and stewardship only; no phonetic value, no
+  gloss, no affiliation.
+
+==============================================================================
+END OF R639 RESULTS
+==============================================================================

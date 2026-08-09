@@ -1,0 +1,12 @@
+asset	content	status	action
+git branches	master only, local and remote; remote HEAD = current tip	CLEAN	nothing to merge
+git tags / stashes	none	CLEAN	-
+.bootstrap/rila_followup_payload.part00-04	base64+gzip payload, 63,667 chars; every reassembly (part order permutations and 8,000-char block DFS with a zlib oracle) fails inside the FIRST deflate block	CORRUPT_AT_CREATION_UNRECOVERABLE	REMOVED this round; the r623/r624 scripts it once carried stay lost and the ledger gap stays documented
+data/intake/fraction_anchors.tsv	single row: J = 1/2 (r468 anchor)	CONSISTENT_INGESTED	-
+data/intake/knzg58_fraction_sequence.tsv	six UNPUBLISHED/blocked slots (r618 non-identifiability)	CONSISTENT_INGESTED	unlocks only with the full edition
+data/intake/lexical_hypotheses.tsv	header only, no rows	EMPTY_SCHEMA	-
+data/external/zolden/hypotheses.tsv	27-row external hypothesis register (own audit trail, incl. claimed CONFIRMED families)	NOT_YET_AUDITED	queued: r633-pattern direct audit against our nulls
+data/external/zolden/dating.tsv	1,721-row per-document dating layer	NOT_YET_CROSS-CHECKED	queued: cross-check against the r554 chronological strata
+data/external/zolden/corpus_supplement.json	one pending document (KN Zg 57 ivory sceptre), zero tokens	COVERED_ELSEWHERE	anetaki_constraints.json already encodes it
+data/external/zolden/lb_lexicon.tsv + lb2_*	Linear B comparison indexes	IN_USE_AS_DECLARED	comparison layers only
+data/external/zolden/underdots.tsv	Younger underdot uncertainty flags	IN_USE	r625+ robustness screens
