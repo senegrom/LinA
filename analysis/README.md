@@ -8,7 +8,7 @@ visualisations, and git history. Do not mass-renumber or move them.
 
 - Historical scientific analysis: `r001`–`r573`.
 - Maintenance-only git-log interval: project rounds 574–616.
-- New-evidence and controlled follow-up programme: `r617`–`r641`, with
+- New-evidence and controlled follow-up programme: `r617`–`r643`, with
   `r622` unused, `r623`/`r624` results whose original scripts were not
   recovered from the stalled CI batch, and parallel registered scripts under
   `r625`–`r628`.
@@ -46,22 +46,31 @@ standard library.
 | `r621` | Recurrence-gated lexical/function follow-up queue |
 | `r623`/`r624` | Literature audit (Davis 2026): class-level replication, lexical failure, terminal `-JE` screen |
 | `r625`–`r628` | `-JE` robustness + negative paradigm/productivity/formula-gap gates |
-| `r629` | FC-H text-only named tests: provisional P12/P34 `SUPPORT`, P33 `UNDERPOWERED`, P36 forward-registered; exact-trigger status corrected by `r632` |
+| `r629` | FC-H text-only named tests; exact-trigger status corrected by `r632` |
 | `r630` | Independent-source adjudication: HT119 edition-anchored; pending errata pre-declared; P36 blindness amendment |
 | `r631` | SigLA June 2026 Theran face/physical-object reconciliation |
-| `r632` | Full-delta source sensitivity and exact P12/P33/P34 trigger adjudication; the registered thresholds are not met |
+| `r632` | Full-delta source sensitivity and exact P12/P33/P34 trigger adjudication; registered thresholds not met |
 | `r633` | Direct named-hypothesis audit of *The Wor(l)ds of Linear A* |
 | `r634` | Rights-aware drawing, static-image, and 3D evidence audit |
 | `r635` | SigLA 2026 remainder reconciliation + standing correction-candidate queue |
-| `r636` | Current-source correction audit: exact AB21/AB22 overlay, KH101 adjudication, damage sidecar, and recent computational controls |
-| `r637` | Headline sensitivity of the SigLA word layer: HT9a operator scenario, zero formula/-JE exposure, pending-numeral blindness update |
-| `r638` | HT9a adjudicated: SA-RO divergence retired as an alignment artifact; operator-word closure exposure zero; fraction erratum stays open |
-| `r639` | Fraction pins correction-robust (J = 1/2, 1/8-via-ligature); sign-level A717/A718 surfaces; ingestion sweep + corrupt payload removal |
-| `r640` | External (Zolden) hypothesis register audited: zero contradictions; vowel-onset bias re-tested convergent; anchor-set convergence |
-| `r641` | SigLA dating layer cross-check: 99.3% era agreement; strata untouched; PH splits 46 MM II / 6 MM III — P31 conditionality intact |
+| `r636` | Current-source correction audit: exact AB21/AB22 overlay, KH101 adjudication, damage sidecar, recent controls |
+| `r637` | Headline sensitivity of the SigLA word layer; HT9a operator scenario; zero formula/-JE exposure |
+| `r638` | HT9a adjudicated: SA-RO divergence retired as an alignment artifact |
+| `r639` | Fraction pins correction-robust; sign-level A717/A718 surfaces; ingestion sweep and payload cleanup |
+| `r640` | External Zolden hypothesis register audit: no contradictions; two independent convergences |
+| `r641` | SigLA dating cross-check: 99.3% era agreement; strata and P31 conditionality intact |
+| `r642` | Cretan Hieroglyphic circularity audit: literal `KU-RO` lookup is not independent phonetic evidence |
+| `r643` | Raw-codepoint CH administrative-position screen preregistered; suspect group held out; no promotion yet |
 
 The canonical synthesis remains [`../STATE.md`](../STATE.md). The new rounds do
 not replace it unless they produce a fully adjudicated scientific change.
+
+## Cretan Hieroglyphic legacy guard
+
+The unnumbered `cretan_hieroglyphic*` files are retained as historical research
+records, not current evidence. Their language-continuity, religious-reading and
+Tyrsenian claims predate the raw-sign and held-out controls introduced in r642.
+See [`LEGACY_CH_NOTE.md`](LEGACY_CH_NOTE.md).
 
 ## Interpretation firewall
 
@@ -69,5 +78,7 @@ not replace it unless they produce a fully adjudicated scientific change.
 - **FUNCTION** — role, class, slot, or document grammar without a value claim.
 - **OPAQUE** — neither value nor reliable role recovered.
 
-External resemblance, frequency growth, or a pictorial association alone cannot
-promote a type. The source `translatedWords` field is never evidentiary.
+External resemblance, frequency growth, a pictorial association, or a modern
+homomorphic transcription alone cannot promote a type. The source
+`translatedWords` and Cretan Hieroglyphic homomorphic-annotation fields are
+never evidentiary for sound or meaning.

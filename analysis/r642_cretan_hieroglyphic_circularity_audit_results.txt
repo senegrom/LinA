@@ -1,0 +1,59 @@
+ROUND r642 — CRETAN HIEROGLYPHIC TRANSLITERATION CIRCULARITY AUDIT
+==============================================================================
+
+PURPOSE
+------------------------------------------------------------------------------
+Test whether the reported Cretan Hieroglyphic ‘KU-RO confirmation’ is
+independent evidence or a literal lookup in a secondary transcription that
+already assigns Linear-A-style values. Raw glyph identity and function are
+kept separate from the homomorphic annotation.
+
+TARGET ACCOUNTING
+------------------------------------------------------------------------------
+Rows carrying the exact secondary annotation KU-RO: 2
+Exact-token rows for raw group U+F2025 U+F20B1: 2
+Embedded KU-RO substrings in longer proposed parses: 2
+Independent physical documents: 118, 321
+Sites: Malia
+Position counts: {"document_initial": 1, "isolated": 1}
+Context counts: {"isolated_or_other": 1, "list_like": 1}
+
+ADJUDICATION
+------------------------------------------------------------------------------
+Phonetic verdict: PHONETIC_COGNATE_NOT_TESTED
+Functional verdict: RAW_GROUP_FUNCTION_UNDERPOWERED_AND_CONTEXT_MIXED
+
+The raw two-sign group recurs exactly on two Malia objects: once at the start of a numerical list and once as an isolated label. This is compatible with a conventional administrative sign group but does not identify a total, sound sequence, word meaning, or language relationship.
+
+WHY THE PHONETIC CLAIM FAILS
+------------------------------------------------------------------------------
+The syllables KU-RO are already supplied by the secondary digital source.
+Looking up that same string cannot independently recover either sign value.
+All four audited rows explicitly lack an independent phonetic anchor; the
+two exact raw-group attestations are both from Malia and have different
+surface roles (list-initial versus isolated).
+
+METHOD CONTROLS REQUIRED FOR THE NEXT ROUND
+------------------------------------------------------------------------------
+• literal_cognate_lookup: CIRCULAR_FOR_PHONETICS
+  Problem: The compared value is already present in the input annotation; no CH value was inferred.
+  Replacement: Discover on raw sign IDs, freeze candidates, then reveal annotations only as a held-out diagnostic.
+• document_wide_commodity_profile: NON_IDENTIFYING
+  Problem: Document-level co-occurrence leaks unrelated lines and repeated tokens into the same semantic profile.
+  Replacement: Use line/entry adjacency, object-clustered units, and support/genre-matched controls.
+• line_sum_total_check: NON_IDENTIFYING
+  Problem: No operator, section, unit, fraction, damage, or subtotal segmentation is established.
+  Replacement: Infer sections from layout first and test every candidate operation against held-out closures.
+• token_independence: PSEUDOREPLICATION_RISK
+  Problem: Faces, lines, repeated impressions, and signs on one object are dependent evidence.
+  Replacement: Use physical objects as the primary unit and cluster by site/support/hand.
+• search_space_correction: LOOK_ELSEWHERE_RISK
+  Problem: Post-selection can make ordinary matches appear exceptional.
+  Replacement: Register the full raw-group inventory and apply family-wise or false-discovery correction.
+
+PROMOTION FIREWALL
+------------------------------------------------------------------------------
+Not promoted: KU-RO, ‘total’, any sound value, any English gloss, or
+a same-language conclusion. The exact raw group remains an underpowered
+administrative label/header candidate to be tested in r643 without its
+secondary transliteration visible during candidate discovery.
