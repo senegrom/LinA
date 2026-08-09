@@ -1,0 +1,102 @@
+==============================================================================
+R641 -- THE SIGLA DATING LAYER vs THE BASELINE PERIOD FIELD
+==============================================================================
+
+Rows: 1721.  r554's strata rest on the baseline `context` field alone;
+the `sigla` column is an independent dating source, cross-checked
+here for the first time.  Baseline frozen; overlay only.
+
+==============================================================================
+1.  COVERAGE
+==============================================================================
+
+  context dated: 1387;  sigla dated: 687;  both: 534
+  SigLA adds a first-ever date to 153 records.
+  epoch column: LM=1442, (empty)=181, MM=96, CONFLICT=1, MH=1
+  special row: KNZf13     context='LMIA' sigla='MMIII' epoch=CONFLICT
+  special row: HSZg1      context='' sigla='MHIII' epoch=MH
+
+==============================================================================
+2.  CONTEXT vs SIGLA -- GRANULARITY-AWARE COMPARATOR
+==============================================================================
+
+  CONTEXT_ONLY         853   e.g. HT42+59 (LMIB vs -); HT62+73 (LMIB vs -); HT67 (LMIB vs -)
+  AGREE_EXACT          517   e.g. HT1 (LMIB vs LMIB); HT2 (LMIB vs LMIB); HT3 (LMIB vs LMIB)
+  BOTH_EMPTY           181   e.g. IOZa<1> (- vs -); IOZa2 (- vs -); IOZa3 (- vs -)
+  SIGLA_ONLY           153   e.g. HTWc3022 (- vs LMIB); KH1 (- vs LMIB); KH2 (- vs LMIB)
+  REFINES               13   e.g. MA9 (MMIII vs MMIIIB); PH6 (MMII vs MMIIB); PH10 (MMII vs MMIIB)
+  PHASE_CONFLICT         3   e.g. KH100 (LMIIIA vs LMIB); KHWc2117 (LMIIIA vs LMIB); KH102 (LMIIIA vs LMI)
+  ERA_CONFLICT           1   e.g. KNZf13 (LMIA vs MMIII)
+
+  ERA conflicts (1) -- the only class that can move the r554
+  EARLY/LATE strata:
+    KNZf13     Knossos        context=LMIA       sigla=MMIII    support=Metal object
+    Every era-conflict record above is a non-tablet support
+    (metal/stone object class); none carries the administrative
+    evidence that the r554 persistence tests stratify, so the
+    EARLY/LATE strata are untouched.  The conflict itself (a
+    long-standing dating dispute for this object class) is
+    queued as an overlay disagreement, not adjudicated here.
+
+  PHASE conflicts (3), by site:
+    Khania           3
+    All three sit in the late-Khania group (baseline LM IIIA vs
+    SigLA LM IB).  This is exactly the corpus's 'latest Linear A'
+    tail: if SigLA's LM IB is right, the LM IIIA tail shortens;
+    if the baseline is right, Linear A use at Khania outlives the
+    LM IB archives.  Queued for edition-level adjudication; no
+    registered headline rests on the LM IIIA dating.
+
+==============================================================================
+3.  IMPACT ON REGISTERED RESULTS
+==============================================================================
+
+  (a) r554 strata.  EARLY/LATE membership rides on the ERA (MM vs
+      LM).  ERA conflicts: 1; SigLA-only first datings: 153.
+      SigLA-only datings by era: LM=100, MM=52, MH=1
+
+  (b) The P31 conditionality (partition ancient conditional on
+      MM II Phaistos).  SigLA dating of the PH records:
+      MM IIB       34 record(s)
+      (undated)    14 record(s)
+      MM II        12 record(s)
+      MM IIIB      4 record(s)
+      MM III       1 record(s)
+      MM IIIA      1 record(s)
+
+      Reading: SigLA SPLITS the Phaistos archive -- 46 record(s)
+      at MM II and 6 at MM III (0 LM, rest undated/coarse).
+      Every dated variant keeps the PH platform PRE-LM IB, so the
+      partition-ancient claim survives under BOTH floors: the
+      strict antecedent (MM II) holds for the MM II subset; a
+      weaker but sufficient floor (MM-era, i.e. still centuries
+      before the LM IB archives) holds for the whole dated set.
+      The conditionality phrasing in STATE.md remains correct and
+      now has a documented sensitivity: if the MM III datings are
+      right for the platform-bearing tablets, 'ancient' weakens
+      from 'MM II-ancient' to 'pre-LM IB-ancient' -- it does not
+      collapse.
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+  1. Where both sources date a record (534), 530 (99.3%) agree at
+     era level (exact, refinement, or compatible-coarse), with
+     3 phase conflict(s) and 1 era conflict(s).
+  2. SigLA adds a first-ever date to 153 records -- a real coverage
+     gain for any future stratified analysis (overlay only; r554's
+     registered strata rest on the frozen field and are re-derived,
+     not silently rebased).
+  3. The r554 EARLY/LATE strata are exposed ONLY through the ERA
+     conflicts listed above.
+  4. The P31 conditionality survives with documented texture: the
+     SigLA layer splits PH between MM II and MM III; both floors
+     keep the pan-Cretan platform older than the LM IB archives.
+
+  FIREWALL: chronology of the writing tradition only; no phonetic
+  value, no gloss, no affiliation.
+
+==============================================================================
+END OF R641 RESULTS
+==============================================================================

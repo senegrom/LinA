@@ -8,14 +8,14 @@ entry point for maintained code and new analysis rounds.
 ## Current numbering
 
 - **Scientific analysis ledger:** historical scripts through `r573`, followed by
-  external-evidence and controlled follow-up work `r617`–`r639` (with
+  external-evidence and controlled follow-up work `r617`–`r641` (with
   intentional gaps and some round numbers containing parallel registered tests).
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
   generated surfaces, and audits without adding scientific scripts.
 - The numbering gap is intentional; old scientific filenames remain stable
   citation addresses.
 
-## Current r617–r639 outcome
+## Current r617–r641 outcome
 
 - `r617`: the pinned public source contains no new records relative to the
   committed 1,721-record snapshot; it supplies six transcription corrections,
@@ -99,9 +99,23 @@ entry point for maintained code and new analysis rounds.
   queued (arithmetic impact zero). Sweep: master is the only branch; the
   corrupt bootstrap payload is removed (unrecoverable); the external
   hypothesis register and dating layer are queued as named audit targets.
+- `r640`: the Zolden hypothesis register (27 rows) maps onto ours with zero
+  contradictions. Convergences: the vowel-onset bias reproduces under a
+  fully enumerated exact null (p = 0.0074 on our declared universe), and
+  their DĀMOS-holdout onomasticon lands on three of our four registered
+  anchors (PA-I-TO, SE-TO-I-JA, SU-KI-RI-TA) by an independent route.
+  Their kober_grid vs our negative paradigm gates is different-endpoints,
+  not contradiction; both programmes refuse the paradigm promotion.
+- `r641`: the SigLA dating layer agrees with the baseline period field at
+  era level on 99.3% of the 534 doubly-dated records; the one era conflict
+  (KN Zf 13, metal object) is outside the administrative evidence, the
+  three phase conflicts are the late-Khania LM IIIA tail (queued), and 153
+  records gain a first-ever date (overlay only). Phaistos splits 46 MM II
+  vs 6 MM III: the partition-ancient conditionality holds under both
+  floors.
 
 The core r573 coverage and affiliation statements are unchanged. Full outputs
-are the numbered `analysis/r617_*` through `analysis/r639_*` ledger (with the
+are the numbered `analysis/r617_*` through `analysis/r641_*` ledger (with the
   declared gaps), machine-readable companions under `reports/`, and batch
   summaries under `reports/batches/`.
 
@@ -114,7 +128,7 @@ are the numbered `analysis/r617_*` through `analysis/r639_*` ledger (with the
 3. [`docs/CORPUS_PROVENANCE.md`](docs/CORPUS_PROVENANCE.md) — source granularity,
    RILA-S1 status, and identifier policy.
 4. [`docs/DECIPHERMENT_ROADMAP.md`](docs/DECIPHERMENT_ROADMAP.md) — what
-   `r617`–`r639` implement and which evidence remains blocked.
+   `r617`–`r641` implement and which evidence remains blocked.
 5. [`CONTRIBUTING.md`](CONTRIBUTING.md) — evidence and reproducibility gates.
 
 ## Maintained commands
@@ -162,9 +176,11 @@ python analysis/r636_recent_results_and_corpus_corrections.py
 python analysis/r637_sigla_overlay_theory_sensitivity.py
 python analysis/r638_ht9a_adjudication.py
 python analysis/r639_fraction_audit_and_ingestion_sweep.py
+python analysis/r640_external_hypothesis_register_audit.py
+python analysis/r641_sigla_dating_crosscheck.py
 ```
 
-`r629`–`r639` need only committed inputs (the frozen baseline, derived source
+`r629`–`r641` need only committed inputs (the frozen baseline, derived source
 manifests, `reports/r617_corpus_delta.json`, and `data/external/zolden/`), so
 they run without the upstream download or any protected source asset.
 

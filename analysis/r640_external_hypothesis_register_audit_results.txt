@@ -1,0 +1,156 @@
+==============================================================================
+R640 -- AUDIT OF THE EXTERNAL (ZOLDEN) HYPOTHESIS REGISTER
+==============================================================================
+
+Register: data/external/zolden/hypotheses.tsv (27 rows; independent
+          programme with its own pre-registrations, audits, and
+          retractions).  Audit pattern: r633 (direct testing and
+          relation-mapping against our registered results).
+
+==============================================================================
+1.  RE-TEST: VOWEL-ONLY SIGNS ARE WORD-INITIAL-BIASED
+==============================================================================
+
+  Universe (declared here, not copied from their register):
+  phonetic sign labels with >= 20 occurrences inside multi-sign
+  words -> n = 45 signs; vowel-only signs present: A, I, U, E.
+  Word-initial share per vowel sign: A=155/177; I=83/153; U=40/64; E=10/22
+  Observed mean initial share of the vowel set: 0.6244
+  Exact null: all C(45,4) = 148,995 sign subsets, fully enumerated.
+  One-sided exact p = 1104 / 148,995 = 0.007410
+
+  VERDICT: CONVERGENT with their CONFIRMED status (their exact p = 0.00049
+  on their 53-sign universe).  Universes differ by declaration, so
+  this is convergence, not replication.  Interpretation stays at
+  orthographic/positional FUNCTION: vowel signs favour word onset;
+  no sound value beyond the conventional labels is asserted.
+
+==============================================================================
+2.  THEIR DAMOS-HOLDOUT ONOMASTICON vs OUR ANCHOR SET
+==============================================================================
+
+  Their strongest result (CONFIRMED-HOLDOUT, pre-registered before
+  download, one run, p = 0.0002): six exact LA homographs of length
+  >= 3 concentrate in frozen LB name slots.  The six, in our frozen
+  corpus:
+
+  form          occurrences  records (sites)                   our status
+  I-JA-TE            1       PHZb4 (Phaistos)                  onomasticon form (name-type)
+  I-TA-JA            1       HT28a (Haghia Triada)             onomasticon form (name-type)
+  PA-I-TO            2       HT120, HT97a (Haghia Triada)      REGISTERED ANCHOR (toponym)
+  PA-RA-NE           2       HT115a, HT115b (Haghia Triada)    onomasticon form (name-type)
+  SE-TO-I-JA         1       PRZa1 (Prassa)                    REGISTERED ANCHOR (toponym)
+  SU-KI-RI-TA        1       PHWa32 (Phaistos)                 REGISTERED ANCHOR (toponym)
+
+  CONVERGENCE: 3 of their 6 holdout forms (PA-I-TO, SE-TO-I-JA, SU-KI-RI-TA)
+  are our corpus-internal-secure anchors, reached by a DIFFERENT
+  method (LB name-slot concentration vs our internal anchoring).
+  Our fourth anchor, U-MI-NA-SI, is not in their six; their other
+  three (I-JA-TE, I-TA-JA, PA-RA-NE) are name-type forms consistent
+  with our one-naming-culture register-seal result.
+  FIREWALL (both programmes, independently): names travelling into
+  LB name slots is an onomasticon fact, NOT a language-affiliation
+  argument; their register itself blocks new LA<->LB family-type
+  claims pending an areal control.
+
+==============================================================================
+3.  THEIR la_curator_class CANDIDATES IN THE FROZEN CORPUS
+==============================================================================
+
+  KA-PA        6 occurrence(s): HT102, HT105, HT140, HT6a, HT8b, HT94a
+  A-KA-RU      3 occurrence(s): HT2, HT86a, HT86b
+  JE-DI        4 occurrence(s): HT122b, HT140, HT36, HT8a
+  *21F-TU-NE   3 occurrence(s): HT117b, HT7b, HT87
+  Their own history marks the class post-hoc (candidates chosen
+  from data; no confirming test).  Consistent with our formulaic
+  header stratum; neither side promotes a class.
+
+==============================================================================
+4.  RELATION MAP -- ALL 27 REGISTER ROWS
+==============================================================================
+
+  vcv_positional                     RE-TESTED-CONVERGENT*
+      our exact-enumeration re-test, section 1
+  onomasticon_slot                   CONVERGENT*
+      their holdout anchors overlap our registered anchor set; see table
+  grain_class                        THEIR-RETRACTION-CONSISTENT
+      their unit-of-analysis retraction (physical tablet) mirrors our face-collapse discipline; KU-NI-SU stays a cereal candidate, not Knossos, on both sides
+  record_syntax_core                 OVERLAPS-REGISTERED
+      KU-RO finality and formula-opening initiality are our r456/r462/r529 results under different instruments
+  record_syntax_second               OVERLAPS-REGISTERED (their own downgrade)
+      TE/SA-RA2 second-position is filter-sensitive by their audit; our function layer assigns both without positional promotion
+  o_rule                             OUT-OF-SCOPE-AFFILIATION-ADJACENT
+      LA-final ~ LB -o correspondence; exploratory by their own status, not confirmed on their curated base; our firewall does not admit sound-correspondence promotion
+  prereg_roundel_repetition_result   CONVERGENT
+      inter-sealing repetition of clean words = our HT-nodule WHO tier (names repeat across sealings)
+  lb_record_grammar                  OUT-OF-SCOPE-LB
+      LB-internal (DAMOS)
+  genre_openness                     CONVERGENT
+      admin/religious openness split matches our sealed-register result at slot granularity
+  kober_grid                         TENSION-RECONCILED
+      alternation above chance (their endpoint) is compatible with our negative held-out productivity/promotion gates (r625-r628); both programmes refuse the paradigm promotion
+  onomasticon_confirmatory_damos     CONVERGENT*
+      see anchor table
+  prereg_anastasiadou                THEIR-INFORMATIVE-FAILURE
+      their proxy failure; corrected endpoint became row 8/15
+  sign306_row                        OVERLAPS-OPEN
+      *306 row-membership is a catalogue question; our layer keeps *306 compounds at FUNCTION tier without row assignment
+  prereg_roundel_repetition          CONVERGENT
+      the locked version of row 8
+  prereg_donnelly                    PENDING-THEIRS
+      awaits a CM corpus
+  prereg_nosch                       CONVERGENT-NOT-VIABLE
+      their textile-power verdict matches our textile-null (commodity ladder: textile a null)
+  skeletal_pairs                     THEIR-NEGATIVE-CONSISTENT
+      technique does not transfer at LA corpus size; consistent with our small-N discipline
+  restoration_ruler                  CONVERGENT
+      LA formulaicity restores operators weakly and names at 0% -- an independent measurement of our hapax-wall/ceiling result
+  genre_openness_lb                  OUT-OF-SCOPE-LB
+      LB-internal
+  prereg_dseries_slots               OUT-OF-SCOPE-LB
+      LB-internal
+  la_curator_class                   OVERLAPS-EXPLORATORY
+      repeated non-operator HT first words; post-hoc by their own history; attestations tabulated below, no class promotion either side
+  lb_toso_arithmetic                 OUT-OF-SCOPE-LB (their NOT-VIABLE)
+      their honesty about a 1-document filter mirrors our small-N rules
+  prereg_schoep                      PENDING-THEIRS
+      continuous regional chronology; adjacent to our r641 dating cross-check
+  kuro_regional_holdout              CONVERGENT-NOT-VIABLE
+      their non-HT KU-RO inventory (PH31a, ZA15b only) is exactly our r459/r632 inventory
+  prereg_fp_recipients               OUT-OF-SCOPE-LB
+      LB-internal; their size-confound failure self-corrected in v2
+  prereg_fp_recipients_v2            OUT-OF-SCOPE-LB
+      LB-internal
+  areal_control_cypriot              CONVERGENT-DISCIPLINE
+      their no-new-LA<->LB-claims-without-a-control rule is our descriptive/affiliation firewall in their vocabulary
+
+  Tally: CONVERGENT x6; OUT-OF-SCOPE-LB x5; PENDING-THEIRS x2; CONVERGENT-NOT-VIABLE x2; RE-TESTED-CONVERGENT x1; THEIR-RETRACTION-CONSISTENT x1; OVERLAPS-REGISTERED x1; OVERLAPS-REGISTERED (their own downgrade) x1; OUT-OF-SCOPE-AFFILIATION-ADJACENT x1; TENSION-RECONCILED x1; THEIR-INFORMATIVE-FAILURE x1; OVERLAPS-OPEN x1; THEIR-NEGATIVE-CONSISTENT x1; OVERLAPS-EXPLORATORY x1; OUT-OF-SCOPE-LB (their NOT-VIABLE) x1; CONVERGENT-DISCIPLINE x1
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+  1. The independent programme's two strongest corpus-internal
+     results CONVERGE with ours: the vowel-onset bias reproduces
+     on our corpus under a fully enumerated exact null
+     (p = 0.007410), and their DAMOS-holdout onomasticon lands on
+     three of our four registered anchors by an independent route.
+  2. No register row contradicts a registered result of ours.  The
+     one apparent tension (kober_grid vs our negative paradigm
+     gates) dissolves: above-chance alternation and failed
+     held-out productivity are different endpoints, and BOTH
+     programmes refuse the paradigm promotion.
+  3. Their retractions and not-viable verdicts (grain family,
+     textile power, non-HT KU-RO inventory, to-so arithmetic)
+     independently reproduce our units-of-analysis and small-N
+     disciplines -- including the exact PH31a/ZA15b inventory.
+  4. Nothing here moves READ, coverage, closure, or affiliation.
+     The convergences are FUNCTION-level corroboration from a
+     methodologically independent programme.
+
+  FIREWALL: onomasticon and positional function only; no phonetic
+  value, no gloss, no named case, no language family.
+
+==============================================================================
+END OF R640 RESULTS
+==============================================================================
