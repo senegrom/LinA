@@ -49,7 +49,7 @@ instead behave as follows:
 This is a source-data conflict, not two physical documents and not evidence for
 a reading.
 
-## 2026 source overlays and rights boundary (R631–R634)
+## 2026 source overlays and rights boundary (R631–R636)
 
 Later rounds do not mutate the frozen baseline. They register evidence in
 `data/provenance/`, generate explicit overlays under `reports/`, and carry
@@ -72,10 +72,26 @@ source changes through named downstream tests before considering promotion.
   button is `PUBLISHED_3D_METADATA`, not a direct 3D autopsy. The run completed
   seven published-drawing checks, two static photograph/facsimile checks, and
   zero direct 3D visual checks.
+- **Current SigLA correction witness.** `r636` rechecked the current public
+  database and drawings under CC BY-NC-SA 4.0. It commits no database or image,
+  only source hashes and factual mappings. The resulting overlay identifies 18
+  exact AB21/AB22 family-level corrections across 14 documents; M/F suffixes
+  are retained because SigLA adjudicates the family, not those variants.
+- **Recent computational work.** The Briakos thesis, the Logos preprint, and
+  Tsirkas corpus-validation release are registered with exact versions and
+  hashes. Only the independently reproduced correction facts and methodological
+  comparisons are ingested. External code, protected corpora, and PDFs are not
+  redistributed.
 
 Every asset-level row in `r634_epigraphic_targets.tsv` has a redistribution
 firewall. Temporary verification copies must be deleted after the audit; hashes
 remain only to identify what was inspected.
+
+The r636 overlay follows the same rule. Its SigLA-derived facts are attributed
+to Ester Salgarella and Simon Castellan and remain subject to CC BY-NC-SA 4.0.
+The immutable baseline preserves the historical analysis address; consumers
+that need corrected livestock identities should apply
+`reports/r636/ab21_ab22_correction_overlay.tsv` explicitly.
 
 ## RILA Supplement 1
 

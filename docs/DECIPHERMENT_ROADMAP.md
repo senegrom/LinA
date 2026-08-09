@@ -10,7 +10,7 @@ the look-elsewhere problem faster than it increases information.
 
 The next programme therefore used **new or revised evidence under a frozen
 model**. Its first phase is `r617`–`r621`; registered formula/morphology controls
-and 2026 source audits continue through `r634` (with an intentional `r622` gap
+and 2026 source audits continue through `r636` (with an intentional `r622` gap
 and parallel scripts in `r625`–`r628`). These rounds are complete at the
 resolution of the currently inspected evidence. They improve provenance and
 future testability but move no r573 headline.
@@ -32,6 +32,8 @@ future testability but move no r573 headline.
 | `r632` | Exact downstream sensitivity plus P12/P33/P34 adjudication | All three registered triggers remain unmet. P12 moves 16/26 to 17/27 inside its bound; P33 remains 4/4; P34 archive order and scale remain stable. |
 | `r633` | Direct audit of 31 named hypotheses in *The Wor(l)ds of Linear A* | 60/70 cited forms reproduce; only 6/7 central-root forms literally contain `I-*301`; VSO/acrophony are not identified; the four-site roundel `A-` result is exploratory and post-selected. |
 | `r634` | Rights-aware drawing/static-image/3D evidence audit | 7 drawing checks, 2 static checks, 2 3D metadata checks, 0 direct 3D checks/autopsies; no protected asset redistribution. |
+| `r635` | SigLA 2026 remainder reconciliation and correction queue | 4 exact / 8 conflicts / 1 label-scheme-open / 5 extraction gaps; baseline unchanged. |
+| `r636` | Current-source correction and recent-results audit | 18 exact AB21/AB22 family corrections across 14 documents; KH101 resolved in favour of the populated record; 1,378-row damage sidecar; no lexical, phonetic, grammatical, or affiliation promotion. |
 
 ## r617 — authoritative corpus delta and frozen predictions
 
@@ -161,7 +163,7 @@ and pre-declares an HT27a correction that would move its residual away from
 closure. Those source findings and the append-only P36 blindness amendment are
 retained unchanged.
 
-## r631–r634 — source overlay, exact triggers, and direct published claims
+## r631–r636 — source overlays, exact triggers, and current corrections
 
 SigLA is represented as a face-to-physical-object overlay rather than a silent
 replacement corpus. Its changes are propagated separately from the public
@@ -176,6 +178,15 @@ is retained as an explicitly post-selected lead. Finally, R634 grades drawings,
 static edition images, model metadata, and direct 3D inspection as distinct
 evidence surfaces and records zero direct 3D autopsies. Full batch summary:
 `reports/batches/R631_R634_SOURCE_AND_2026_AUDIT.md`.
+
+R635 reconciles the remainder of SigLA's May/June releases and materializes the
+standing correction queue. R636 then checks the current sources rather than
+assuming that queue is static: 18 exact AB21/AB22 family-level positions are
+confirmed across 14 documents, `KH101` is resolved in favour of the populated
+record already in the baseline, and five further high-value disagreements are
+added for plate collation. The 1,378-row damage-marker annex reconciles exactly
+to r547. Recent computational work strengthens adequacy/falsification controls
+but supplies no new decipherment result.
 
 ## Remaining high-information inputs
 

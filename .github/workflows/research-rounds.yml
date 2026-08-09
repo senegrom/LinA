@@ -1,4 +1,4 @@
-name: Research rounds 617-621
+name: Research rounds 617-621 and 636
 
 # Direct-master scientific refresh; committed outputs must be deterministic.
 on:
@@ -8,6 +8,7 @@ on:
     paths:
       - "analysis/r61*.py"
       - "analysis/r62*.py"
+      - "analysis/r63*.py"
       - "tools/lineara_js_to_json.py"
       - "tools/corpus_delta.py"
       - "data/intake/**"
@@ -38,7 +39,7 @@ jobs:
 
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: "3.14"
 
       - name: Unit tests
         run: python -m unittest discover -s tests -v
@@ -63,6 +64,7 @@ jobs:
           python analysis/r619_knzg57_iconographic_transfer.py
           python analysis/r620_allograph_layer.py
           python analysis/r621_recurrence_unlock.py
+          python analysis/r636_recent_results_and_corpus_corrections.py
 
       - name: Repository audit
         run: python tools/repo_audit.py
@@ -70,7 +72,7 @@ jobs:
       - name: Upload deterministic outputs
         uses: actions/upload-artifact@v4
         with:
-          name: research-rounds-617-621
+          name: research-rounds-617-621-and-636
           if-no-files-found: error
           path: |
             analysis/r617_external_corpus_reconciliation_results.txt
@@ -78,13 +80,16 @@ jobs:
             analysis/r619_knzg57_iconographic_transfer_results.txt
             analysis/r620_allograph_layer_results.txt
             analysis/r621_recurrence_unlock_results.txt
+            analysis/r636_recent_results_and_corpus_corrections_results.txt
             reports/r617_*
             reports/r618_*
             reports/r619_*
             reports/r620_*
             reports/r621_*
+            reports/r636/**
             data/allographs/*.tsv
             data/lexical_unlock_queue.tsv
+            data/provenance/r636_*.tsv
 
       - name: Commit deterministic outputs to master
         run: |
@@ -96,6 +101,7 @@ jobs:
             analysis/r619_knzg57_iconographic_transfer_results.txt \
             analysis/r620_allograph_layer_results.txt \
             analysis/r621_recurrence_unlock_results.txt \
+            analysis/r636_recent_results_and_corpus_corrections_results.txt \
             reports \
             data/allographs/sign_codepoint_crosswalk.tsv \
             data/allographs/manual_observations.tsv \
@@ -104,6 +110,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Generated outputs already current."
           else
-            git commit -m "Research rounds 617-621: refresh deterministic outputs [skip research]"
+            git commit -m "Research rounds 617-621 and 636: refresh deterministic outputs [skip research]"
             git push origin HEAD:master
           fi

@@ -8,14 +8,14 @@ entry point for maintained code and new analysis rounds.
 ## Current numbering
 
 - **Scientific analysis ledger:** historical scripts through `r573`, followed by
-  external-evidence and controlled follow-up work `r617`–`r635` (with
+  external-evidence and controlled follow-up work `r617`–`r636` (with
   intentional gaps and some round numbers containing parallel registered tests).
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
   generated surfaces, and audits without adding scientific scripts.
 - The numbering gap is intentional; old scientific filenames remain stable
   citation addresses.
 
-## Current r617–r635 outcome
+## Current r617–r636 outcome
 
 - `r617`: the pinned public source contains no new records relative to the
   committed 1,721-record snapshot; it supplies six transcription corrections,
@@ -66,9 +66,16 @@ entry point for maintained code and new analysis rounds.
   (four operator-level rows, including SigLA SA-RO vs HT9a KU-RO). The SigLA
   layer carries no numerals, so numeral corrections stay on the
   GORILA/RILA/errata path; the baseline is unchanged.
+- `r636`: a current-source sweep finds no newer SigLA release or lineara.xyz
+  revision, but independently confirms **18 exact AB21/AB22 family-level
+  corrections across 14 documents** and resolves `KH101` in favour of the
+  populated last entry already present in the baseline. A 1,378-row
+  damage-marker annex makes the r547 parallel-layer issue machine-readable.
+  Recent thesis/preprint results add methodological controls only: no lexical,
+  phonetic, grammatical, or affiliation promotion.
 
 The core r573 coverage and affiliation statements are unchanged. Full outputs
-are the numbered `analysis/r617_*` through `analysis/r635_*` ledger (with the
+are the numbered `analysis/r617_*` through `analysis/r636_*` ledger (with the
   declared gaps), machine-readable companions under `reports/`, and batch
   summaries under `reports/batches/`.
 
@@ -81,7 +88,7 @@ are the numbered `analysis/r617_*` through `analysis/r635_*` ledger (with the
 3. [`docs/CORPUS_PROVENANCE.md`](docs/CORPUS_PROVENANCE.md) — source granularity,
    RILA-S1 status, and identifier policy.
 4. [`docs/DECIPHERMENT_ROADMAP.md`](docs/DECIPHERMENT_ROADMAP.md) — what
-   `r617`–`r635` implement and which evidence remains blocked.
+   `r617`–`r636` implement and which evidence remains blocked.
 5. [`CONTRIBUTING.md`](CONTRIBUTING.md) — evidence and reproducibility gates.
 
 ## Maintained commands
@@ -125,9 +132,10 @@ python analysis/r632_downstream_prediction_adjudication.py
 python analysis/r633_wola_named_hypotheses.py
 python analysis/r634_epigraphic_3d_audit.py
 python analysis/r635_sigla_2026_remainder_reconciliation.py
+python analysis/r636_recent_results_and_corpus_corrections.py
 ```
 
-`r629`–`r635` need only committed inputs (the frozen baseline, derived source
+`r629`–`r636` need only committed inputs (the frozen baseline, derived source
 manifests, `reports/r617_corpus_delta.json`, and `data/external/zolden/`), so
 they run without the upstream download or any protected source asset.
 
@@ -137,9 +145,10 @@ pinned workflow reproduces JavaScript `Map` last-value semantics only while
 writing hashes and differing fields to the audit report.
 
 The GitHub Actions workflow `.github/workflows/research-rounds.yml` performs the
-pinned `r617`–`r621` public-upstream run and commits deterministic outputs
-directly to `master` with a loop-suppression marker. Later source audits are run
-locally because they depend on separately registered, rights-sensitive source
+pinned `r617`–`r621` public-upstream run plus the committed-input `r636` audit,
+uploads their deterministic artifacts, and commits refreshed outputs directly
+to `master` with a loop-suppression marker. Other source audits are run locally
+because they depend on separately registered, rights-sensitive source
 surfaces; their committed outputs remain fully deterministic from the derived
 manifests.
 

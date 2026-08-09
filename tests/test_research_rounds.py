@@ -53,6 +53,10 @@ r631 = load_module("r631", "analysis/r631_sigla_thera_reconciliation.py")
 r632 = load_module("r632", "analysis/r632_downstream_prediction_adjudication.py")
 r633 = load_module("r633", "analysis/r633_wola_named_hypotheses.py")
 r634 = load_module("r634", "analysis/r634_epigraphic_3d_audit.py")
+r636 = load_module(
+    "r636",
+    "analysis/r636_recent_results_and_corpus_corrections.py",
+)
 
 
 class ResearchCorpusLoaderTests(unittest.TestCase):
@@ -500,6 +504,63 @@ class Epigraphic3DAuditTests(unittest.TestCase):
         self.assertEqual(
             self.report["promotion_verdict"],
             "NO_LEXICAL_PHONETIC_GRAMMATICAL_OR_LANGUAGE_FAMILY_PROMOTION",
+        )
+
+
+class RecentResultsAndCorpusCorrectionTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.report = r636.run()
+
+    def test_ab21_ab22_overlay_is_exact_and_bidirectional(self):
+        overlay = self.report["ab21_ab22_overlay"]
+        self.assertEqual((overlay["correction_sites"], overlay["documents"]), (18, 14))
+        self.assertEqual(
+            overlay["direction_counts"],
+            {"AB021->AB022": 4, "AB022->AB021": 14},
+        )
+        self.assertEqual(overlay["scope"], "AB021_AB022_FAMILY_IDENTITY_ONLY")
+        self.assertFalse(overlay["frozen_baseline_modified"])
+
+    def test_every_registered_correction_matches_the_frozen_codepoint(self):
+        corpus = r636.load_json(r636.DEFAULT_BASELINE)
+        rows = r636.read_tsv(r636.DEFAULT_CORRECTIONS)
+        validated = r636.validate_corrections(corpus, rows)
+        self.assertEqual(validated["correction_sites"], len(rows))
+        self.assertTrue(
+            all(
+                row["baseline_sign_id"] == row["observed_baseline_sign_id"]
+                for row in validated["rows"]
+            )
+        )
+
+    def test_kh101_duplicate_is_resolved_without_a_baseline_rewrite(self):
+        kh101 = self.report["kh101_adjudication"]
+        self.assertEqual(
+            kh101["outcome"],
+            "RESOLVED_POPULATED_LAST_ENTRY_SOURCE_SUPPORTED",
+        )
+        self.assertTrue(kh101["baseline_already_contains_supported_variant"])
+        self.assertFalse(kh101["baseline_content_change_required"])
+        self.assertTrue(kh101["duplicate_parser_hazard_remains"])
+
+    def test_damage_annex_reconciles_exactly_to_r547(self):
+        damage = self.report["damage_marker_audit"]
+        for key, expected in r636.EXPECTED_DAMAGE.items():
+            self.assertEqual(damage[key], expected)
+        self.assertEqual(damage["r547_reconciliation"], "EXACT")
+        self.assertFalse(damage["mechanism_new_to_project"])
+        self.assertFalse(damage["headline_retest_required"])
+
+    def test_recent_work_changes_method_and_corrections_not_decipherment(self):
+        self.assertFalse(self.report["source_currency"]["new_public_lineara_delta"])
+        self.assertEqual(self.report["recent_results"]["lexical_or_phonetic_promotions"], 0)
+        self.assertEqual(self.report["correction_queue"]["resolved_docs"], ["KH 101"])
+        self.assertEqual(self.report["correction_queue"]["new_open_candidates"], 5)
+        self.assertEqual(
+            self.report["promotion_verdict"],
+            "INGEST_EXACT_CORRECTION_OVERLAYS_AND_METHOD_CONTROLS; "
+            "FROZEN_BASELINE_AND_DECIPHERMENT_HEADLINES_UNCHANGED",
         )
 
 

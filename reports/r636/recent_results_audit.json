@@ -1,0 +1,192 @@
+{
+  "ab21_ab22_overlay": {
+    "correction_sites": 18,
+    "direction_counts": {
+      "AB021->AB022": 4,
+      "AB022->AB021": 14
+    },
+    "document_ids": [
+      "HT132",
+      "HT136a",
+      "HT20",
+      "HT38",
+      "HT64",
+      "KH6",
+      "KN28a",
+      "KNWc29",
+      "PH(?)31a",
+      "PH(?)31b",
+      "ZA22",
+      "ZA26a",
+      "ZA26b",
+      "ZA9"
+    ],
+    "documents": 14,
+    "frozen_baseline_modified": false,
+    "scope": "AB021_AB022_FAMILY_IDENTITY_ONLY",
+    "sex_variant_policy": "PRESERVE_BASELINE_M_OR_F_SUFFIX_PENDING_VARIANT_LEVEL_WITNESS"
+  },
+  "baseline": {
+    "modified": false,
+    "path": "data/lineara.xyz/inscriptions.json",
+    "records": 1721,
+    "sha256": "c569045c663c68bf7bba24ddccb2255af7b354810d197e141fd0377becd80df3"
+  },
+  "correction_queue": {
+    "new_open_candidates": 5,
+    "partial_resolution_docs": [
+      "KH 105"
+    ],
+    "r635_rows_carried": 22,
+    "resolved_docs": [
+      "KH 101"
+    ],
+    "source_overlay_candidate_docs": [
+      "PH 54"
+    ],
+    "status_counts": {
+      "OPEN_CARRIED_FORWARD": 19,
+      "OPEN_PLATE_COLLATION_REQUIRED": 5,
+      "PARTIALLY_RESOLVED_BASELINE_LENGTH_SUPPORTED": 1,
+      "RESOLVED_POPULATED_LAST_ENTRY_SOURCE_SUPPORTED": 1,
+      "SOURCE_OVERLAY_CANDIDATE": 1
+    },
+    "total_rows": 27
+  },
+  "damage_marker_audit": {
+    "attached_linear_marker_occurrences": 1267,
+    "attached_linear_preserved_in_transliteration": 31,
+    "attached_linear_tokens": 1054,
+    "attached_other_marker_occurrences": 351,
+    "attached_other_preserved_in_transliteration": 0,
+    "attached_other_tokens": 324,
+    "attached_tokens": 1378,
+    "countable_slots": 5875,
+    "glyph_damaged_slots": 1930,
+    "glyph_only_damaged_slots": 1335,
+    "headline_retest_required": false,
+    "mechanism_new_to_project": false,
+    "partial_words_or_numerals": 1384,
+    "r547_reconciliation": "EXACT",
+    "raw_marker_occurrences": 2171,
+    "standalone_marker_occurrences": 553,
+    "standalone_preserved_in_transliteration": 552,
+    "standalone_tokens": 553,
+    "union_damaged_slots": 1936
+  },
+  "kh101_adjudication": {
+    "baseline_already_contains_supported_variant": true,
+    "baseline_content_change_required": false,
+    "baseline_transliterated_words": [
+      "32",
+      "CYP",
+      "\n",
+      "³⁄₄"
+    ],
+    "doc": "KH101",
+    "drawing_sha256": "6260ebec3ff3a2a2bbd078350096c6b7c70f96c7fe0909593ff1e28762c64557",
+    "duplicate_parser_hazard_remains": true,
+    "outcome": "RESOLVED_POPULATED_LAST_ENTRY_SOURCE_SUPPORTED",
+    "source_attestations": [
+      "UNREADABLE_UNCLASSIFIED",
+      "A303",
+      "A707",
+      "A704"
+    ],
+    "source_certainty": [
+      "unreadable_or_unclassified",
+      "confident",
+      "confident",
+      "confident"
+    ],
+    "source_url": "https://sigla.phis.me/document/KH%20101/"
+  },
+  "promotion_verdict": "INGEST_EXACT_CORRECTION_OVERLAYS_AND_METHOD_CONTROLS; FROZEN_BASELINE_AND_DECIPHERMENT_HEADLINES_UNCHANGED",
+  "recent_results": {
+    "assessments": 8,
+    "lexical_or_phonetic_promotions": 0,
+    "new_computational_studies": 2,
+    "new_corpus_validation_release": 1,
+    "rows": [
+      {
+        "decision": "INGEST_MACHINE_READABLE_DAMAGE_ANNEX_NO_HEADLINE_CHANGE",
+        "finding_id": "R636-C1",
+        "independent_check": "Recomputed directly from the frozen 1721-record corpus and reconciled exactly to r547: 5875 slots, 1936 union-damaged, 1930 glyph-damaged, 1335 glyph-only, 1384 partial.",
+        "limitations": "The mechanism was already known and conditioned in r538/r547; it is not a newly discovered defect in this project.",
+        "reported_result": "D1: raw damage markers can disappear from the parallel transliteration layer.",
+        "source_id": "tsirkas_corpus_validation_20260805"
+      },
+      {
+        "decision": "INGEST_EXACT_SIGN_IDENTITY_OVERLAY",
+        "finding_id": "R636-C2",
+        "independent_check": "Current official SigLA independently confirms 18 exact family-level corrections across 14 documents, including the two Phaistos sites previously unavailable to the published audit.",
+        "limitations": "SigLA adjudicates AB021/AB022 family identity, not the retained M/F variants; unrelated AB21/AB22 occurrences are not blanket-flipped.",
+        "reported_result": "D4: AB21 and AB22 are systematically inverted at registered sites in the public source corpus.",
+        "source_id": "tsirkas_corpus_validation_20260805"
+      },
+      {
+        "decision": "NO_NEW_TRANSCRIPTION_AND_NO_READING_PROMOTION",
+        "finding_id": "R636-T1",
+        "independent_check": "The thesis corpus file hashes exactly to lineara.xyz commit 568f452c7a5ec80fa292cb307ead2fc6f65d07fb from 2025-11-12.",
+        "limitations": "Older corpus snapshot; random tablet-wise split does not hold out sites, archives, or repeated formula families.",
+        "reported_result": "The study analyses a 419-record subset with 2481 sign tokens and reports learnable structural embeddings.",
+        "source_id": "briakos_msc_202605"
+      },
+      {
+        "decision": "EXPLORATORY_ONLY",
+        "finding_id": "R636-T2",
+        "independent_check": "The appendix yields four unique formula words out of nine targets: Recall@50 44.4 percent, Precision@50 10 percent, F1 16.3 percent, enrichment 3.1x.",
+        "limitations": "In-sample and post-hoc; duplicate or multiword matches inflate hit count; no held-out site/formula family or multiplicity-adjusted null.",
+        "reported_result": "A formula detector reports five hits among nine known formula instances in the top 50.",
+        "source_id": "briakos_msc_202605"
+      },
+      {
+        "decision": "USE_FINAL_PDF_VALUES",
+        "finding_id": "R636-T3",
+        "independent_check": "The final PDF instead reports 815430 parameters, loss 2.82 to 0.65, KU-RO 0.591/0.691, and Cohen d 0.623.",
+        "limitations": "The repository abstract is inconsistent with the final deposited PDF and must not be quoted for exact results.",
+        "reported_result": "Repository HTML reports about 2 million parameters, 90.2 percent validation accuracy, KU-RO 0.59 in both directions, and Cohen d 0.692.",
+        "source_id": "briakos_msc_202605"
+      },
+      {
+        "decision": "METHOD_VALIDATION_ONLY",
+        "finding_id": "R636-L1",
+        "independent_check": "Recorded from the versioned gate-calibration output: 0.6 percent.",
+        "limitations": "Synthetic calibration validates a testing protocol, not a Linear A reading.",
+        "reported_result": "Best-of-100 search calibrates a 3/500 false-graduation rate.",
+        "source_id": "logos_falsification_20260702"
+      },
+      {
+        "decision": "NO_GRAMMATICAL_PROMOTION",
+        "finding_id": "R636-L2",
+        "independent_check": "Recorded from the versioned positive-control output.",
+        "limitations": "A successful control plus a no-power result does not identify Linear A morphology.",
+        "reported_result": "Morphology control recovers 9 of 16 Linear B affixes while Linear A remains no-power.",
+        "source_id": "logos_falsification_20260702"
+      },
+      {
+        "decision": "NO_AFFILIATION_MOVEMENT",
+        "finding_id": "R636-L3",
+        "independent_check": "Recorded from the versioned CSA report.",
+        "limitations": "Identifiability bound, not evidence for or against a specific language family.",
+        "reported_result": "Cross-script alignment remains at chance floor at Linear-A scale even with real cognate signal.",
+        "source_id": "logos_falsification_20260702"
+      }
+    ]
+  },
+  "round": "r636",
+  "source_currency": {
+    "lineara_public_head": "43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a",
+    "new_public_lineara_delta": false,
+    "newer_sigla_release_after_2026_06_26": false,
+    "source_ids": [
+      "sigla_current_20260809",
+      "lineara_xyz_public_20260809",
+      "tsirkas_corpus_validation_20260805",
+      "briakos_msc_202605",
+      "logos_falsification_20260702",
+      "sigla_kh101_20260809"
+    ],
+    "sources_reviewed": 6
+  }
+}
