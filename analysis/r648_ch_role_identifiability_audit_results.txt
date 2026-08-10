@@ -1,0 +1,36 @@
+ROUND r648 — R643 ROLE-IDENTIFIABILITY AUDIT
+============================================================================
+
+STATUS: SCORED
+
+COMPLETE VALID BOOLEAN LATTICE
+----------------------------------------------------------------------------
+Valid context cells: 12
+Unique top score: 7
+Tied top score: 5
+Two-way ties: 4
+Three-way ties: 1
+
+UNIQUE-WINNER COUNTS
+----------------------------------------------------------------------------
+LIST_HEADER: 4
+TOTAL_OR_SUBTOTAL: 3
+QUANTIFIED_ENTRY_HEAD: 0
+
+R643 HELD-OUT CONTEXT
+----------------------------------------------------------------------------
+Features: {"doc_initial": true, "followed_numeric": true, "late_line": false, "line_initial": true}
+Scores: {"LIST_HEADER": 3, "QUANTIFIED_ENTRY_HEAD": 3, "TOTAL_OR_SUBTOTAL": 3}
+Top roles: LIST_HEADER, TOTAL_OR_SUBTOTAL, QUANTIFIED_ENTRY_HEAD
+Interpretation: NON_DISCRIMINATING_THREE_WAY_TIE
+
+ADJUDICATION
+----------------------------------------------------------------------------
+SEMANTIC_ROLE_LABELS_NOT_IDENTIFIED_BY_POSITIONAL_SCORES
+
+R643 is a corrected null screen over overlapping positional profiles; its labels do not independently identify header, total/subtotal, or quantified-entry semantics.
+R643 remains 9 candidate-role tests and zero corrected promotions.
+
+NEXT METHOD
+----------------------------------------------------------------------------
+Use atomic observable profiles and require arithmetic closure or independently established section structure before semantic operator labels.
