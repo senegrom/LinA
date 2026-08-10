@@ -60,7 +60,7 @@ standard library.
 | `r640` | External Zolden hypothesis register audit: no contradictions; two independent convergences |
 | `r641` | SigLA dating cross-check: 99.3% era agreement; strata and P31 conditionality intact |
 | `r642` | Cretan Hieroglyphic circularity audit: literal `KU-RO` lookup is not independent phonetic evidence |
-| `r643` | Raw-codepoint CH administrative-position screen preregistered; suspect group held out; no promotion yet |
+| `r643` | Raw-codepoint CH administrative-position screen, scored: 0 corrected candidates; held-out KU-RO-annotated group N = 1 (Malia, header-like) |
 | `r644` | LB name-slot homograph screen: null personal-name enrichment; toponym channel re-finds the LB-visible anchors + A-KA-TA; 4 new candidates at candidate tier; P37 registered |
 | `r645` | Candidate dossiers: TA-NA-TI and KI-DA-RO strengthen, DA-I-PI-TA holds, A-KA-TA ambiguous; PA-I-TO control shows LA slots cannot separate person from place |
 | `r646` | Residue quality-typed: 76/210 source-contested, 38 damage-on-record; CLEAN hard core 93 tokens ≈ 1.77% of everything written |

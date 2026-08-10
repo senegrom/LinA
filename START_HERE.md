@@ -113,11 +113,13 @@ entry point for maintained code and new analysis rounds.
   records gain a first-ever date (overlay only). Phaistos splits 46 MM II
   vs 6 MM III: the partition-ancient conditionality holds under both
   floors.
-- `r642`/`r643`: a raw-sign Cretan Hieroglyphic programme is established --
-  literal KU-RO-style lookup in modern homomorphic CH transcriptions is
-  shown circular (not independent phonetic evidence), legacy CH files are
-  quarantined, and a raw-codepoint administrative-position screen is
-  pre-registered with the suspect group held out; no promotion.
+- `r642`/`r643`: a raw-sign Cretan Hieroglyphic programme -- literal
+  KU-RO-style lookup in homomorphic CH transcriptions is shown circular,
+  legacy CH files are quarantined, and the pre-registered raw-codepoint
+  positional screen, executed unchanged on the pinned 317-document
+  linear0 layer, returns ZERO corrected function candidates; the held-out
+  KU-RO-annotated group is a single Malia occurrence in header-like
+  position (N = 1, unscoreable). No promotion.
 - `r644`: the LB name-slot homograph screen systematizes the proper-name
   channel (the one reading-adjacent route needing no bilingual). Aggregate
   personal-name-slot enrichment is NULL (p = 0.47 vs the 41.3% base rate),

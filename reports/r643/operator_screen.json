@@ -1,0 +1,214 @@
+{
+  "round": "r643",
+  "status": "SCORED",
+  "input_documents": 317,
+  "input_tokens": 1925,
+  "numeral_rich_documents": 17,
+  "candidate_role_tests": 9,
+  "parameters": {
+    "permutations": 10000,
+    "minimum_numeric_lines": 3,
+    "minimum_documents": 3,
+    "minimum_sites": 2,
+    "primary_unit": "physical document hint (equal document weighting)",
+    "held_out_raw_group": "U+F2025 U+F20B1"
+  },
+  "results": [
+    {
+      "raw_group": "U+F204D",
+      "role": "LIST_HEADER",
+      "occurrences": 4,
+      "documents": [
+        "065",
+        "066",
+        "118"
+      ],
+      "sites": [
+        "Knossos",
+        "Malia"
+      ],
+      "observed_score": 0.3333333333333333,
+      "null_95": 1.5,
+      "p": 0.8181181881811819,
+      "bh_q": 0.9203829617038296
+    },
+    {
+      "raw_group": "U+F204D",
+      "role": "TOTAL_OR_SUBTOTAL",
+      "occurrences": 4,
+      "documents": [
+        "065",
+        "066",
+        "118"
+      ],
+      "sites": [
+        "Knossos",
+        "Malia"
+      ],
+      "observed_score": 3.0,
+      "null_95": 3.5,
+      "p": 0.46355364463553644,
+      "bh_q": 0.9203829617038296
+    },
+    {
+      "raw_group": "U+F204D",
+      "role": "QUANTIFIED_ENTRY_HEAD",
+      "occurrences": 4,
+      "documents": [
+        "065",
+        "066",
+        "118"
+      ],
+      "sites": [
+        "Knossos",
+        "Malia"
+      ],
+      "observed_score": 2.3333333333333335,
+      "null_95": 2.8333333333333335,
+      "p": 0.6352364763523648,
+      "bh_q": 0.9203829617038296
+    },
+    {
+      "raw_group": "U+F20A3",
+      "role": "LIST_HEADER",
+      "occurrences": 4,
+      "documents": [
+        "065",
+        "066",
+        "067",
+        "118"
+      ],
+      "sites": [
+        "Knossos",
+        "Malia"
+      ],
+      "observed_score": 0.25,
+      "null_95": 1.75,
+      "p": 0.9205079492050795,
+      "bh_q": 0.9205079492050794
+    },
+    {
+      "raw_group": "U+F20A3",
+      "role": "TOTAL_OR_SUBTOTAL",
+      "occurrences": 4,
+      "documents": [
+        "065",
+        "066",
+        "067",
+        "118"
+      ],
+      "sites": [
+        "Knossos",
+        "Malia"
+      ],
+      "observed_score": 2.75,
+      "null_95": 3.5,
+      "p": 0.7306269373062694,
+      "bh_q": 0.9203829617038296
+    },
+    {
+      "raw_group": "U+F20A3",
+      "role": "QUANTIFIED_ENTRY_HEAD",
+      "occurrences": 4,
+      "documents": [
+        "065",
+        "066",
+        "067",
+        "118"
+      ],
+      "sites": [
+        "Knossos",
+        "Malia"
+      ],
+      "observed_score": 2.25,
+      "null_95": 2.75,
+      "p": 0.801919808019198,
+      "bh_q": 0.9203829617038296
+    },
+    {
+      "raw_group": "U+F20BA",
+      "role": "LIST_HEADER",
+      "occurrences": 3,
+      "documents": [
+        "065",
+        "067",
+        "118"
+      ],
+      "sites": [
+        "Knossos",
+        "Malia"
+      ],
+      "observed_score": 0.3333333333333333,
+      "null_95": 1.6666666666666667,
+      "p": 0.7745225477452254,
+      "bh_q": 0.9203829617038296
+    },
+    {
+      "raw_group": "U+F20BA",
+      "role": "TOTAL_OR_SUBTOTAL",
+      "occurrences": 3,
+      "documents": [
+        "065",
+        "067",
+        "118"
+      ],
+      "sites": [
+        "Knossos",
+        "Malia"
+      ],
+      "observed_score": 3.0,
+      "null_95": 3.6666666666666665,
+      "p": 0.5618438156184381,
+      "bh_q": 0.9203829617038296
+    },
+    {
+      "raw_group": "U+F20BA",
+      "role": "QUANTIFIED_ENTRY_HEAD",
+      "occurrences": 3,
+      "documents": [
+        "065",
+        "067",
+        "118"
+      ],
+      "sites": [
+        "Knossos",
+        "Malia"
+      ],
+      "observed_score": 2.3333333333333335,
+      "null_95": 2.6666666666666665,
+      "p": 0.7676232376762324,
+      "bh_q": 0.9203829617038296
+    }
+  ],
+  "promoted_function_candidates": [],
+  "heldout_target": {
+    "raw_group": "U+F2025 U+F20B1",
+    "status": "HELD_OUT_FROM_DISCOVERY",
+    "documents": [
+      "118"
+    ],
+    "sites": [
+      "Malia"
+    ],
+    "occurrences": 1,
+    "role_scores": {
+      "LIST_HEADER": 3.0,
+      "TOTAL_OR_SUBTOTAL": 3.0,
+      "QUANTIFIED_ENTRY_HEAD": 3.0
+    },
+    "contexts": [
+      {
+        "signature": "U+F2025 U+F20B1",
+        "document_id": "118",
+        "site": "Malia",
+        "support": "",
+        "line_index": 1,
+        "doc_initial": true,
+        "line_initial": true,
+        "followed_numeric": true,
+        "late_line": false
+      }
+    ]
+  },
+  "promotion_firewall": "A pass can name only an administrative position/function class. It cannot assign a sound value, English gloss, language family, or Linear A cognate."
+}

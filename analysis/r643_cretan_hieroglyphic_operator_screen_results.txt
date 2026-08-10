@@ -1,23 +1,46 @@
 ROUND r643 — RAW-SIGN CRETAN HIEROGLYPHIC OPERATOR SCREEN
 ============================================================================
 
-STATUS: PREREGISTERED_NOT_SCORED
+STATUS: SCORED
 
-Derived raw-sign layer absent at /mnt/data/ch_stage/data/external/cretan_hieroglyphic/derived. Initialise the pinned submodule and run tools/import_cretan_hieroglyphic.py first.
+Input documents: 317
+Input tokens: 1925
+Numeral-rich documents: 17
+Candidate-role tests: 9
+Corrected function candidates: 0
 
-REGISTERED DESIGN
+HELD-OUT TARGET
 ----------------------------------------------------------------------------
-• Candidate discovery uses raw codepoint signatures, never proposed
-  Linear-A-like syllabic annotations.
-• Primary unit: physical document hint with equal document weighting;
-  numeral-rich documents require
-  at least three numeral-bearing lines.
-• Roles: LIST_HEADER, TOTAL_OR_SUBTOTAL, QUANTIFIED_ENTRY_HEAD.
-• Null: conditional position sampling inside the same documents.
-• Eligibility: at least three documents and two known sites.
-• Held out until ranking ends: U+F2025 U+F20B1, the raw group
-  secondarily annotated KU-RO.
-• Multiplicity: Benjamini-Hochberg across the complete candidate-role
-  inventory.
+{
+  "raw_group": "U+F2025 U+F20B1",
+  "status": "HELD_OUT_FROM_DISCOVERY",
+  "documents": [
+    "118"
+  ],
+  "sites": [
+    "Malia"
+  ],
+  "occurrences": 1,
+  "role_scores": {
+    "LIST_HEADER": 3.0,
+    "TOTAL_OR_SUBTOTAL": 3.0,
+    "QUANTIFIED_ENTRY_HEAD": 3.0
+  },
+  "contexts": [
+    {
+      "signature": "U+F2025 U+F20B1",
+      "document_id": "118",
+      "site": "Malia",
+      "support": "",
+      "line_index": 1,
+      "doc_initial": true,
+      "line_initial": true,
+      "followed_numeric": true,
+      "late_line": false
+    }
+  ]
+}
 
-No FUNCTION or READ is promoted by this preregistration.
+PROMOTION FIREWALL
+----------------------------------------------------------------------------
+A pass can name only an administrative position/function class. It cannot assign a sound value, English gloss, language family, or Linear A cognate.
