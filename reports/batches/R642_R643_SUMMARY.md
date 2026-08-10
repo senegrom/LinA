@@ -31,26 +31,44 @@ promoted.
 
 ## R643 — raw-sign operator screen
 
-R643 preregisters an administrative-position screen using raw codepoint
-signatures only. It tests three unnamed roles:
+R643 froze and then executed an administrative-position screen using raw
+codepoint signatures only. It tested three unnamed roles:
 
 - `LIST_HEADER`;
 - `TOTAL_OR_SUBTOTAL`;
 - `QUANTIFIED_ENTRY_HEAD`.
 
-The primary unit is the physical-document hint. Candidate discovery is limited
-to documents containing at least three numeral-bearing lines; the null samples
-positions inside the same documents; eligibility requires recurrence on at
-least three documents and two known sites; Benjamini–Hochberg correction is
+The primary unit is the physical-document hint. Candidate discovery was limited
+to documents containing at least three numeral-bearing lines; the null sampled
+positions inside the same documents; eligibility required recurrence on at
+least three documents and two known sites; Benjamini–Hochberg correction was
 applied across the full candidate-role inventory.
 
-The `KU-RO`-annotated raw group is held out until candidate ranking ends. A pass
-can establish only an administrative FUNCTION. It cannot establish a sound
-value, English gloss, Linear A cognate or language family.
+The pinned import contains 317 documents and 1,925 tokens. Seventeen documents
+meet the numeral-rich gate. Three recurrent raw groups yield nine role tests;
+none survives the registered corrected promotion rule. The result is therefore
+`SCORED` with zero promoted function candidates.
 
-The committed result is `PREREGISTERED_NOT_SCORED` because the pinned secondary
-submodule is intentionally not copied into the repository tree. Initialise it
-and generate the raw-sign layer locally before scoring:
+The `KU-RO`-annotated raw group was held out from discovery and ranking. Its two
+counts must be kept separate:
+
+- **whole imported corpus:** two attestations, documents `118` and `321`;
+- **numeral-rich screen:** one eligible attestation, document `118`;
+- **excluded from the screen:** document `321`, because its isolated group has
+  zero numeral-bearing lines against the registered minimum of three.
+
+Document `118` is document- and line-initial and is followed by a numeral. Under
+the frozen heuristic it scores 3.0 in all three registered roles, so that single
+attestation does not distinguish header, total/subtotal, or quantified-entry
+function. It is also below the recurrence and cross-site gates. The held-out
+group therefore remains unscoreable as a function candidate.
+
+This scope reconciliation changes no statistical result: the held-out group
+never entered the nine candidate-role tests, and the corrected-candidate count
+remains zero. It retires only the inaccurate description of one
+screen-eligible attestation as one occurrence in the whole layer.
+
+Reproduce the import and screen with:
 
 ```bash
 git submodule update --init data/external/cretan_hieroglyphic/linear0
@@ -77,4 +95,5 @@ provenance. The secondary source reconciler permits exact declared aliases only.
 
 The cross-script route remains promising because it can test whether document
 grammar, unnamed edge morphology and mixed base–adjunct composition transfer.
-It has not yet produced a new Linear A READ or a Cretan Hieroglyphic sign value.
+R643 supplies a corrected null result, not a new Linear A READ, Cretan
+Hieroglyphic sign value, or independent `KU-RO` confirmation.

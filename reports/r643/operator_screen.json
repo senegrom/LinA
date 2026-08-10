@@ -184,6 +184,7 @@
   "heldout_target": {
     "raw_group": "U+F2025 U+F20B1",
     "status": "HELD_OUT_FROM_DISCOVERY",
+    "scope": "NUMERAL_RICH_SCREEN_ELIGIBLE_ONLY",
     "documents": [
       "118"
     ],
@@ -208,7 +209,52 @@
         "followed_numeric": true,
         "late_line": false
       }
-    ]
+    ],
+    "corpus_attestations": {
+      "documents": [
+        "118",
+        "321"
+      ],
+      "sites": [
+        "Malia"
+      ],
+      "occurrences": 2,
+      "contexts": [
+        {
+          "signature": "U+F2025 U+F20B1",
+          "document_id": "118",
+          "site": "Malia",
+          "support": "",
+          "line_index": 1,
+          "doc_initial": true,
+          "line_initial": true,
+          "followed_numeric": true,
+          "late_line": false
+        },
+        {
+          "signature": "U+F2025 U+F20B1",
+          "document_id": "321",
+          "site": "Malia",
+          "support": "",
+          "line_index": 1,
+          "doc_initial": true,
+          "line_initial": true,
+          "followed_numeric": false,
+          "late_line": true
+        }
+      ]
+    },
+    "excluded_from_screen": [
+      {
+        "document_id": "321",
+        "site": "Malia",
+        "occurrences": 1,
+        "numeric_lines": 0,
+        "minimum_numeric_lines": 3,
+        "reason": "INSUFFICIENT_NUMERAL_BEARING_LINES"
+      }
+    ],
+    "scope_note": "Top-level documents/occurrences/contexts describe only attestations eligible for the numeral-rich screen. corpus_attestations describes all imported documents. The held-out group never enters candidate ranking in either scope."
   },
   "promotion_firewall": "A pass can name only an administrative position/function class. It cannot assign a sound value, English gloss, language family, or Linear A cognate."
 }

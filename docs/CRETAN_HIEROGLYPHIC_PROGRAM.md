@@ -118,10 +118,18 @@ to construct the digital source.
 - **r642:** audits the claimed CH `KU-RO` confirmation. The exact raw group
   recurs on two Malia objects, once list-initial and once isolated. The sound
   values and “total” meaning are not independently established.
-- **r643:** preregisters a raw-codepoint administrative operator screen. The
-  `KU-RO`-labelled raw group is held out until all other candidates have been
-  ranked under document-conditional nulls.
+- **r643:** the preregistered raw-codepoint administrative operator screen has
+  now been executed on the pinned 317-document layer. Seventeen documents meet
+  the numeral-rich gate; nine candidate-role tests produce zero corrected
+  function candidates. The held-out raw group has two corpus attestations
+  (`118`, `321`) but only document `118` is screen-eligible; isolated document
+  `321` has zero numeral-bearing lines against the minimum of three. The one
+  eligible context scores equally in all three registered roles and remains
+  below recurrence and cross-site gates. No function, sound value or READ is
+  promoted.
 
-No result from this programme can affect the Linear A language-affiliation
-estimate unless it predicts held-out ordinary morphemes, not merely document
-layout, proper names or visually selected signs.
+The explicit corpus-versus-screen reconciliation is recorded in
+`reports/r643/heldout_scope_reconciliation.json`. No result from this programme
+can affect the Linear A language-affiliation estimate unless it predicts
+held-out ordinary morphemes, not merely document layout, proper names or
+visually selected signs.
