@@ -8,14 +8,14 @@ entry point for maintained code and new analysis rounds.
 ## Current numbering
 
 - **Scientific analysis ledger:** historical scripts through `r573`, followed by
-  external-evidence and controlled follow-up work `r617`–`r641` (with
+  external-evidence and controlled follow-up work `r617`–`r644` (with
   intentional gaps and some round numbers containing parallel registered tests).
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
   generated surfaces, and audits without adding scientific scripts.
 - The numbering gap is intentional; old scientific filenames remain stable
   citation addresses.
 
-## Current r617–r641 outcome
+## Current r617–r644 outcome
 
 - `r617`: the pinned public source contains no new records relative to the
   committed 1,721-record snapshot; it supplies six transcription corrections,
@@ -113,9 +113,22 @@ entry point for maintained code and new analysis rounds.
   records gain a first-ever date (overlay only). Phaistos splits 46 MM II
   vs 6 MM III: the partition-ancient conditionality holds under both
   floors.
+- `r642`/`r643`: a raw-sign Cretan Hieroglyphic programme is established --
+  literal KU-RO-style lookup in modern homomorphic CH transcriptions is
+  shown circular (not independent phonetic evidence), legacy CH files are
+  quarantined, and a raw-codepoint administrative-position screen is
+  pre-registered with the suspect group held out; no promotion.
+- `r644`: the LB name-slot homograph screen systematizes the proper-name
+  channel (the one reading-adjacent route needing no bilingual). Aggregate
+  personal-name-slot enrichment is NULL (p = 0.47 vs the 41.3% base rate),
+  while the toponym-like channel mechanically re-finds the three
+  LB-visible anchors and adds A-KA-TA (Knossos); three new personal-name
+  candidates (TA-NA-TI, KI-DA-RO, DA-I-PI-TA) carry double keys. All stay
+  at ANCHOR-CANDIDATE tier; nothing moves to READ; P37 (roundel A- blind
+  endpoint) is registered in `reports/r644/registered_predictions.json`.
 
 The core r573 coverage and affiliation statements are unchanged. Full outputs
-are the numbered `analysis/r617_*` through `analysis/r641_*` ledger (with the
+are the numbered `analysis/r617_*` through `analysis/r644_*` ledger (with the
   declared gaps), machine-readable companions under `reports/`, and batch
   summaries under `reports/batches/`.
 
@@ -128,7 +141,7 @@ are the numbered `analysis/r617_*` through `analysis/r641_*` ledger (with the
 3. [`docs/CORPUS_PROVENANCE.md`](docs/CORPUS_PROVENANCE.md) — source granularity,
    RILA-S1 status, and identifier policy.
 4. [`docs/DECIPHERMENT_ROADMAP.md`](docs/DECIPHERMENT_ROADMAP.md) — what
-   `r617`–`r641` implement and which evidence remains blocked.
+   `r617`–`r644` implement and which evidence remains blocked.
 5. [`CONTRIBUTING.md`](CONTRIBUTING.md) — evidence and reproducibility gates.
 
 ## Maintained commands
@@ -178,9 +191,10 @@ python analysis/r638_ht9a_adjudication.py
 python analysis/r639_fraction_audit_and_ingestion_sweep.py
 python analysis/r640_external_hypothesis_register_audit.py
 python analysis/r641_sigla_dating_crosscheck.py
+python analysis/r644_lb_nameslot_homograph_screen.py
 ```
 
-`r629`–`r641` need only committed inputs (the frozen baseline, derived source
+`r629`–`r641` and `r644` need only committed inputs (the frozen baseline, derived source
 manifests, `reports/r617_corpus_delta.json`, and `data/external/zolden/`), so
 they run without the upstream download or any protected source asset.
 

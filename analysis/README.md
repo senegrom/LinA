@@ -8,7 +8,7 @@ visualisations, and git history. Do not mass-renumber or move them.
 
 - Historical scientific analysis: `r001`–`r573`.
 - Maintenance-only git-log interval: project rounds 574–616.
-- New-evidence and controlled follow-up programme: `r617`–`r643`, with
+- New-evidence and controlled follow-up programme: `r617`–`r644`, with
   `r622` unused, `r623`/`r624` results whose original scripts were not
   recovered from the stalled CI batch, and parallel registered scripts under
   `r625`–`r628`.
@@ -61,6 +61,7 @@ standard library.
 | `r641` | SigLA dating cross-check: 99.3% era agreement; strata and P31 conditionality intact |
 | `r642` | Cretan Hieroglyphic circularity audit: literal `KU-RO` lookup is not independent phonetic evidence |
 | `r643` | Raw-codepoint CH administrative-position screen preregistered; suspect group held out; no promotion yet |
+| `r644` | LB name-slot homograph screen: null personal-name enrichment; toponym channel re-finds the LB-visible anchors + A-KA-TA; 4 new candidates at candidate tier; P37 registered |
 
 The canonical synthesis remains [`../STATE.md`](../STATE.md). The new rounds do
 not replace it unless they produce a fully adjudicated scientific change.

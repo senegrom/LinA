@@ -1,0 +1,128 @@
+==============================================================================
+R644 -- THE LB NAME-SLOT HOMOGRAPH SCREEN (anchor-candidate channel)
+==============================================================================
+
+LA side : 482 damage-free pure-phonetic word types of >= 3 signs.
+LB side : personal-name-slot words 1641 (index 1) / 1751 (index 2);
+          union 2053, intersection 1339.  Non-name-slot lexicon: 2962
+          words, of which 107 classify TOPONYM-LIKE (D-series place
+          profile or name-slot ethnic derivative).
+          (two independent LB digitizations; both reported)
+
+==============================================================================
+1.  HOMOGRAPH HARVEST
+==============================================================================
+
+  LA types with an exact LB homograph: 13
+    PERSONAL-NAME-SLOT : 6  (both indexes: 4)
+    TOPONYM-LIKE       : 4
+    OTHER-LEXICON      : 3
+
+  PERSONAL-NAME-SLOT homographs (LA form, occ, sites, line-initial, prior status):
+    TA-NA-TI         occ=4   Haghia Triada                init=4/4  idx=1  NEW
+    DA-I-PI-TA       occ=2   Zakros                       init=2/2  idx=1  NEW
+    KI-DA-RO         occ=2   Haghia Triada                init=2/2  idx=1+2  NEW
+    PA-RA-NE         occ=2   Haghia Triada                init=1/2  idx=1+2  r640 convergence form
+    I-JA-TE          occ=1   Phaistos                     init=0/1  idx=1+2  r640 convergence form
+    I-TA-JA          occ=1   Haghia Triada                init=1/1  idx=1+2  r640 convergence form
+
+  TOPONYM-LIKE homographs (LA form, occ, sites, line-initial, prior status):
+    PA-I-TO          occ=2   Haghia Triada                init=2/2  idx=-  REGISTERED ANCHOR (toponym)
+    A-KA-TA          occ=1   Knossos                      init=1/1  idx=-  NEW
+    SE-TO-I-JA       occ=1   Prassa                       init=1/1  idx=-  REGISTERED ANCHOR (cult ethnikon)
+    SU-KI-RI-TA      occ=1   Phaistos                     init=1/1  idx=-  REGISTERED ANCHOR (toponym)
+
+  OTHER-LEXICON homographs (LA form, occ, sites, line-initial, prior status):
+    A-RO-TE          occ=1   Crete                        init=1/1  idx=-  NEW
+    DA-MA-TE         occ=1   Kythera                      init=1/1  idx=-  NEW
+    MA-TE-RE         occ=1   Phaistos                     init=1/1  idx=-  NEW
+
+  Notes.  The TOPONYM-LIKE channel mechanically re-finds exactly
+  the three registered anchors that are LB-visible (U-MI-NA-SI is
+  not an exact LB homograph: Amnisos is a-mi-ni-so) and adds ONE
+  new candidate, A-KA-TA (Knossos).  The OTHER-LEXICON rows
+  include the literature's Demeter/Mater-shaped strings (DA-MA-TE,
+  MA-TE-RE): their LB homographs are NOT name-slot words, and the
+  theonym readings already fail the r508-r519 nulls -- the screen
+  independently sorts the literature's favourites into the
+  non-candidate bin, which is a useful discrimination check, not
+  a new negative result.
+
+==============================================================================
+2.  NAME-SLOT ENRICHMENT (hypergeometric vs inventory composition)
+==============================================================================
+
+  LB pool (>= 3 signs): 4166 words, of which 1722 (41.3%) are
+  name-slot words.
+  LA homographs drawn: 13; landing in name slots: 6 (46.2%).
+  One-sided hypergeometric P(>= 6) = 0.4651
+
+  Stratum 3 signs   pool=1781 (name 42.6%), drawn=10, name hits=5,
+    one-sided p = 0.4321
+  Stratum >=4 signs pool=2385 (name 40.4%), drawn=3, name hits=1,
+    one-sided p = 0.7887
+
+  Reading: the names-vs-lexicon contrast is the phonotactic control
+  (both LB classes inherit the same sign phonotactics); length
+  strata control the name-length skew.  Interpretation stays at
+  onomasticon level regardless of p.
+
+==============================================================================
+3.  DOUBLE KEY -- LA LINE-INITIAL SHARE BY LB CLASS
+==============================================================================
+
+  NAME-slot homographs : line-initial 10/12 = 0.83
+  non-name homographs  : line-initial 8/8 = 1.00
+  (proxy declared in the header: line-initial content word;
+  the full r485 role classifier is the registered follow-up if any
+  candidate approaches promotion)
+
+==============================================================================
+4.  FORWARD REGISTRATION -- P37 (roundel A- pattern, blind endpoint)
+==============================================================================
+
+  r633 measured a strong but post-selected pattern: among 61
+  roundel records with a parsable first multi-sign word, exactly
+  the four source-targeted forms begin A-, at four sites
+  (raw conditional p = 1.9e-6, no held-out set).  P37 gives it a
+  blind endpoint: at the next corpus addition event (RILA-S1
+  crosswalk or a new pinned public revision) adding >= 5 new
+  roundel records with a parsable first multi-sign word, the
+  A- onset rate among those first words exceeds the corpus
+  baseline rate for non-roundel first words (one-sided exact
+  test, alpha = 0.05).  Scored only on genuinely new records;
+  UNDERPOWERED if fewer than 5 qualify.
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+  1. The systematic screen finds 13 exact LB homographs among 482
+     eligible LA types: 6 personal-name-slot, 4 toponym-like,
+     3 other-lexicon.
+  2. AGGREGATE personal-name-slot enrichment is NULL: 6/13 hits
+     against a 41.3% base rate, one-sided p = 0.4651 (strata agree).
+     Exact homography alone does NOT concentrate in personal-name
+     slots -- shared phonotactics generates matches everywhere.
+     The r640/zolden six-form result used a curated target set and
+     a positional null; this inventory-wide screen is the harder
+     test and it does not generalize their result -- both facts
+     now stand on the record together.
+  3. The TOPONYM-LIKE channel is where the real anchors live: the
+     screen mechanically re-finds them and the candidate table
+     (reports/r644/anchor_candidates.tsv) now carries 4 NEW
+     double-keyed candidates across both channels.  Every one
+     stays at ANCHOR-CANDIDATE (onomasticon/FUNCTION) tier:
+     homography cannot separate coincidence, inherited spelling,
+     or shared naming stock, so nothing moves to READ.  Promotion
+     needs corpus-internal behaviour of the PA-I-TO kind plus the
+     r485 role check -- both registered as the follow-up gates.
+  4. The channel is now a frozen, repeatable instrument for every
+     future corpus addition (RILA-S1 first in line).
+
+  FIREWALL: onomasticon/positional function only; no sound value
+  beyond conventional labels, no gloss, no affiliation update.
+
+==============================================================================
+END OF R644 RESULTS
+==============================================================================
