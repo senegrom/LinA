@@ -1,0 +1,72 @@
+name: Reconcile R643 held-out scope
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - "tools/apply_r643_scope_patch.py"
+      - "data/patches/r643/**"
+      - ".github/workflows/r643-scope-reconciliation.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lina-r643-scope-master
+  cancel-in-progress: false
+
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Apply the narrow code, report, test, and prose migration
+        run: python tools/apply_r643_scope_patch.py --write
+
+      - name: Build the pinned raw-sign layer and regenerate R643
+        run: |
+          git submodule update --init data/external/cretan_hieroglyphic/linear0
+          python tools/import_cretan_hieroglyphic.py
+          python analysis/r643_cretan_hieroglyphic_operator_screen.py
+
+      - name: Run the complete unit-test suite
+        run: python -m unittest discover -s tests -v
+
+      - name: Verify idempotence and verdict invariance
+        run: python tools/apply_r643_scope_patch.py --check
+
+      - name: Structural repository audit
+        run: python tools/repo_audit.py --no-links
+
+      - name: Remove one-time migration payloads
+        run: |
+          rm -rf data/patches/r643
+          rm tools/apply_r643_scope_patch.py
+          rm .github/workflows/r643-scope-reconciliation.yml
+
+      - name: Commit the reconciled evidence record
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A \
+            .github/workflows/r643-scope-reconciliation.yml \
+            tools/apply_r643_scope_patch.py \
+            data/patches/r643 \
+            analysis/README.md \
+            analysis/r643_cretan_hieroglyphic_operator_screen.py \
+            analysis/r643_cretan_hieroglyphic_operator_screen_results.txt \
+            docs/CRETAN_HIEROGLYPHIC_PROGRAM.md \
+            reports/batches/R642_R643_SUMMARY.md \
+            reports/r643 \
+            STATE.md FINDINGS.md START_HERE.md \
+            tests/test_r643_heldout_scope.py
+          git commit -m "fix: reconcile r643 corpus and screen scope [skip research]"
+          git pull --rebase origin master
+          git push origin HEAD:master

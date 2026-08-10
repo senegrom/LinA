@@ -1,0 +1,55 @@
+{
+  "round": "r643",
+  "audit": "heldout_scope_reconciliation",
+  "status": "CORRECTED_REPORTING_SCOPE_NO_VERDICT_CHANGE",
+  "raw_group": "U+F2025 U+F20B1",
+  "whole_imported_corpus": {
+    "documents": [
+      "118",
+      "321"
+    ],
+    "sites": [
+      "Malia"
+    ],
+    "occurrences": 2
+  },
+  "numeral_rich_screen": {
+    "minimum_numeral_bearing_lines": 3,
+    "eligible_documents": [
+      "118"
+    ],
+    "eligible_occurrences": 1,
+    "excluded_documents": [
+      {
+        "document_id": "321",
+        "numeric_lines": 0,
+        "reason": "INSUFFICIENT_NUMERAL_BEARING_LINES"
+      }
+    ]
+  },
+  "eligible_context": {
+    "document_id": "118",
+    "document_initial": true,
+    "line_initial": true,
+    "followed_numeric": true,
+    "late_line": false,
+    "registered_role_scores": {
+      "LIST_HEADER": 3.0,
+      "TOTAL_OR_SUBTOTAL": 3.0,
+      "QUANTIFIED_ENTRY_HEAD": 3.0
+    },
+    "interpretation": "NON_DISCRIMINATING_SINGLE_ATTESTATION"
+  },
+  "statistical_effect": {
+    "candidate_role_tests_before": 9,
+    "candidate_role_tests_after": 9,
+    "promoted_function_candidates_before": 0,
+    "promoted_function_candidates_after": 0,
+    "reason": "The held-out raw group was excluded from candidate discovery and ranking in both implementations."
+  },
+  "retired_claims": [
+    "The held-out raw group occurs once in the whole imported layer.",
+    "The eligible document-118 context uniquely favours a header role over the other registered roles."
+  ],
+  "maximum_claim": "The raw group has two corpus attestations at one site, only one of which enters the numeral-rich diagnostic; it remains underpowered and functionally unresolved."
+}
