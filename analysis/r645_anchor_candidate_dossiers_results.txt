@@ -1,0 +1,123 @@
+==============================================================================
+R645 -- DEEP DOSSIERS FOR THE R644 ANCHOR-CANDIDATES
+==============================================================================
+
+Gates: r485-style slot parse + PA-I-TO-kind behaviour, with
+PA-I-TO as positive control.  Calibration over all 482 eligible
+types: corpus counted-entry share = 0.54 (318/594 occurrences);
+line-initial status at HT is near-structural (one entry per line),
+so it is reported, not tested.
+
+==============================================================================
+TA-NA-TI
+==============================================================================
+  HT7a  site=Haghia Triada  support=Tablet
+    line 3 COUNTED-ENTRY                TA-NA-TI 1
+  HT10b  site=Haghia Triada  support=Tablet
+    line 5 COUNTED-ENTRY                TA-NA-TI 9 ¹⁄₄
+  HT49a  site=Haghia Triada  support=Tablet  [divergence-catalogue doc]
+    line 2 COUNTED-ENTRY                TA-NA-TI 𐄁 1
+  HT98a  site=Haghia Triada  support=Tablet
+    line 3 COUNTED-ENTRY                TA-NA-TI ³⁄₄
+
+  Profile: 4 occurrence(s) on 4 record(s); counted-entry
+  4/4 (corpus base rate 0.54); cross-document recurrence
+  at the 98th percentile of eligible types.
+  LB side: ta-na-ti: name-slot N5, KN Uf (land/orchard series), 1 tablet, index 1 only; LB hapax.
+
+==============================================================================
+KI-DA-RO
+==============================================================================
+  HT47a  site=Haghia Triada  support=Tablet
+    line 5 COUNTED-ENTRY (wrapped numeral) KI-DA-RO
+  HT117a  site=Haghia Triada  support=Tablet  [divergence-catalogue doc]
+    line 18 COUNTED-ENTRY                KI-DA-RO 1
+
+  Profile: 2 occurrence(s) on 2 record(s); counted-entry
+  2/2 (corpus base rate 0.54); cross-document recurrence
+  at the 88th percentile of eligible types.
+  LB side: ki-da-ro: name-slot N7, KN E (grain allocations), 1 tablet, BOTH independent indexes; LB hapax.
+
+==============================================================================
+DA-I-PI-TA
+==============================================================================
+  ZA8  site=Zakros  support=Stone vessel [ZA GUARD: corrected metadata reads Tablet; frozen baseline mis-tag]
+    line 6 COUNTED-ENTRY                DA-I-PI-TA 2 ¹⁄₂
+  ZA10a  site=Zakros  support=Stone vessel [ZA GUARD: corrected metadata reads Tablet; frozen baseline mis-tag]
+    line 6 COUNTED-ENTRY                DA-I-PI-TA 1
+
+  Profile: 2 occurrence(s) on 2 record(s); counted-entry
+  2/2 (corpus base rate 0.54); cross-document recurrence
+  at the 88th percentile of eligible types.
+  LB side: da-i-pi-ta: name-slot N6, KN B (personnel), 1 tablet, index 1; LB hapax.
+
+==============================================================================
+A-KA-TA
+==============================================================================
+  KN32a  site=Knossos  support=Tablet
+    line 2 BARE-LIST                    A-KA-TA
+
+  Profile: 1 occurrence(s) on 1 record(s); counted-entry
+  0/1 (corpus base rate 0.54); cross-document recurrence
+  at the 0th percentile of eligible types.
+  LB side: a-ka-ta: bare form 1x PY En (land tenure); derivative a-ka-ta-jo in name slots N2/N3 (KN Dv, PY Eo).  The derivative key cannot separate ethnic-of-toponym from patronymic-of-personal-name -> NAME-OR-PLACE-AMBIGUOUS.
+
+==============================================================================
+PA-I-TO   [POSITIVE CONTROL]
+==============================================================================
+  HT97a  site=Haghia Triada  support=Tablet  [divergence-catalogue doc]
+    line 3 COUNTED-ENTRY                PA-I-TO 6
+  HT120  site=Haghia Triada  support=Tablet  [divergence-catalogue doc]
+    line 6 COUNTED-ENTRY                PA-I-TO 3 ¹⁄₅
+
+  Profile: 2 occurrence(s) on 2 record(s); counted-entry
+  2/2 (corpus base rate 0.54); cross-document recurrence
+  at the 88th percentile of eligible types.
+  LB side: pa-i-to: 46-47x, KN D-series place slot across 19 series; the registered toponym profile.
+
+==============================================================================
+VERDICTS (all at ANCHOR-CANDIDATE tier; the READ bar -- a bilingual
+or PA-I-TO-strength independent identification -- is not approached)
+==============================================================================
+
+  TA-NA-TI    STRENGTHENED CANDIDATE (personal-name profile).
+    Counted entry on four separate HT tablets -- recurrence at the
+    top of the eligible-type distribution -- amid known personnel
+    lists (I-RU-JA/DU-JA company on HT7a); LB ta-na-ti is a KN Uf
+    name-slot hapax.  A recurring local person is the economical
+    reading; single-index LB support is the stated weakness.
+  KI-DA-RO    STRENGTHENED CANDIDATE (personal-name profile).
+    Counted entries on HT47a and HT117a -- the MA-KA-RI-TE KI-RO
+    list whose header carries the registered anchor U-MI-NA-SI;
+    that section closes EXACT (KU-RO 10, r459).  LB ki-da-ro is a
+    KN E name-slot hapax in BOTH independent indexes.
+  DA-I-PI-TA  CANDIDATE (personal-name profile), the only non-HT
+    one: counted entries on two Zakros TABLETS (ZA guard applied;
+    frozen support mis-tag documented), sharing ZA10a with the
+    A-TA-NA-TE paradigm document.  LB da-i-pi-ta is a KN B
+    personnel name-slot hapax (index 1).  ZA8 carries editorial
+    uncertainty marks ('?') on neighbouring lines -- noted.
+  A-KA-TA     DOWNGRADED to NAME-OR-PLACE-AMBIGUOUS.
+    Single occurrence on a damaged bare-list KN tablet (no numeral
+    survives); the LB derivative key cannot separate ethnic from
+    patronymic, and bare a-ka-ta is one Pylos land-tenure row.
+    Stays on the list; lowest priority.
+  PA-I-TO     CONTROL BEHAVES AS REGISTERED: even the true toponym
+    sits in counted-entry position at HT (place-as-account-line,
+    6 and 3 1/5 units), so LA-internal slot parsing CANNOT separate
+    person from place -- the separator is the LB-side series
+    profile plus cross-site behaviour.  This calibration line is
+    itself a finding: candidate promotion must run through LB
+    profiles and future cross-site attestations, not LA slots.
+
+  Promotion path registered: a RILA-S1 or new-find attestation of
+  any candidate at a second LA site in place-slot behaviour would
+  move it toward the toponym track; further HT recurrences deepen
+  the prosopography track.  Nothing moves to READ on any outcome.
+
+  FIREWALL: onomasticon/positional function only; no gloss, no
+  sound-value claim beyond conventional labels, no affiliation.
+
+==============================================================================
+END OF R645 RESULTS
+==============================================================================
