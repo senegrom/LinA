@@ -1,0 +1,84 @@
+==============================================================================
+R647 -- CLOSING THE FIVE SIGLA EXTRACTION GAPS
+==============================================================================
+
+Surfaces: public SigLA document pages + drawings, fetched
+2026-08-10 (CC BY-NC-SA 4.0; link-only; sha256 recorded in the
+overlay; no asset committed).  Overlay:
+data/provenance/r647_sigla_gap_overlay.tsv (7 face rows).
+
+==============================================================================
+KE6   (baseline: site=Kea, support=Tablet)
+==============================================================================
+  baseline stream : (empty)
+  KE 6a   signs=0 words=0 period=LM IB-II
+          drawing : DIRECT_VISUAL_CHECK: face blank -- outline and edge erosion stippling only, no sign strokes
+  KE 6b   signs=0 words=0 period=LM IB-II
+          drawing : PAGE_METADATA_AND_HASH_ONLY (visual check not performed)
+  VERDICT: RESOLVED_BOTH_SOURCES_EMPTY
+           SigLA 0/0 on both faces; face-a drawing visibly blank; baseline stream empty.
+
+==============================================================================
+KH93   (baseline: site=Khania, support=Tablet)
+==============================================================================
+  baseline stream : '\U0001076b'
+  KH 93a  signs=0 words=0 period=LM IB
+          drawing : PAGE_METADATA_AND_HASH_ONLY (visual check not performed)
+  KH 93b  signs=0 words=0 period=LM IB
+          drawing : PAGE_METADATA_AND_HASH_ONLY (visual check not performed)
+  VERDICT: RESOLVED_NO_CATALOGUED_CONTENT
+           SigLA 0/0 on both faces; baseline holds one damage siglum.
+
+==============================================================================
+KH103   (baseline: site=Khania, support=Tablet)
+==============================================================================
+  baseline stream : 'OLE' | '11' | '\n' | 'OLE-JA' | '1' | '\n' | 'OLE-TA' | '8' | '\n' | 'NI' | '\n' | 'CYP' | '23' | '\n' | 'VIN'
+  KH 103  signs=6 words=0 period=LM I
+          sequence: [?];A548;A615;A303;AB131/VINa;[?]
+          drawing : DIRECT_VISUAL_CHECK: heavily eroded triangular fragment; sparse sign traces across three registers; a lower-register stroke cluster consistent with numerals; no independent sign identification possible from the tracing
+  VERDICT: RESOLVED_SIGN_SEQUENCE_RECOVERED_CONSISTENT_PARTIAL
+           Six logogram stations vs six baseline commodity entries; AB131/VINa ~ VIN agrees; two stations unidentified; numerals only in the baseline.
+
+==============================================================================
+KN49   (baseline: site=Knossos, support=Tablet)
+==============================================================================
+  baseline stream : '𐄁' | 'L'
+  KN 49   signs=2 words=1 period=MM IIA
+          sequence: [?] syllabogram;A709-family fraction
+          drawing : DIRECT_VISUAL_CHECK: mostly eroded; a crossed vertical+horizontal compound left of centre (baseline reads a word-divider, SigLA an unidentified syllabogram -- not separable from the tracing); right field a diagonal stroke with four punched dots, consistent with the dot-formed fraction sign both sources record
+  VERDICT: RESOLVED_PARTIAL_AGREEMENT_PLUS_DATING_ADDITION
+           Fraction-level agreement (L ~ A709-family; four-dot cluster); divider-vs-syllabogram grading difference recorded; SigLA dates MM IIA.
+
+==============================================================================
+KN54   (baseline: site=Knossos, support=Tablet)
+==============================================================================
+  baseline stream : '\U0001076b' | '\n' | 'PU-RA' | '\n' | '*131C' | '¹⁄₁₆' | '\n' | '\U0001076b'
+  KN 54   signs=3 words=1 period=n/a
+          sequence: [?] syllabogram;AB131/VINc;A708
+          drawing : DIRECT_VISUAL_CHECK: small worn piece; central trellis compound consistent with the VIN-family logogram both sources record; a T-shaped mark to its right consistent with a klasmatogram; upper curved traces = syllabogram(s), unidentified by SigLA
+  VERDICT: RESOLVED_CONSISTENT
+           *131C = AB131/VINc and 1/16 = A708 align; syllabogram(s) unidentified vs baseline PU-RA.
+
+==============================================================================
+BOTTOM LINE
+==============================================================================
+
+  All five r635 extraction gaps are CLOSED.  Two were empty on
+  both sides (KE 6, KH 93 -- the gap was catalogue reality, not a
+  defect), one recovers a six-station logogram sequence consistent
+  with the baseline's commodity list (KH 103), and two show
+  sign-level agreement on their identifiable signs (KN 49 fraction;
+  KN 54 VINc + fraction) with SigLA's syllabograms unidentified
+  where the baseline reads a divider or PU-RA.  No conflict entered
+  the correction queue; one dating addition (KN 49 = MM IIA, an
+  early Knossos tablet) feeds the r641 overlay.  With this, every
+  document of the 2026 SigLA releases is reconciled: THE (r631),
+  the 13-document remainder (r635), KH 101/KH 105 (r636), and the
+  five gaps (here).
+
+  FIREWALL: source reconciliation only; conventional labels; no
+  reading, no gloss, no affiliation.
+
+==============================================================================
+END OF R647 RESULTS
+==============================================================================

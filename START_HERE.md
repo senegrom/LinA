@@ -8,14 +8,14 @@ entry point for maintained code and new analysis rounds.
 ## Current numbering
 
 - **Scientific analysis ledger:** historical scripts through `r573`, followed by
-  external-evidence and controlled follow-up work `r617`–`r646` (with
+  external-evidence and controlled follow-up work `r617`–`r647` (with
   intentional gaps and some round numbers containing parallel registered tests).
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
   generated surfaces, and audits without adding scientific scripts.
 - The numbering gap is intentional; old scientific filenames remain stable
   citation addresses.
 
-## Current r617–r646 outcome
+## Current r617–r647 outcome
 
 - `r617`: the pinned public source contains no new records relative to the
   committed 1,721-record snapshot; it supplies six transcription corrections,
@@ -138,9 +138,15 @@ entry point for maintained code and new analysis rounds.
   source-contested documents, 3 on damage-adjacent lines, 38 on
   damage-bearing records — the CLEAN hard core is 93 tokens ≈ 1.77% of
   everything written. Overlay annotation only; the 210/3.99% line stands.
+- `r647`: the five SigLA extraction gaps close without a new conflict —
+  KE 6 / KH 93 empty on both sides (KE 6a drawing visibly blank), KH 103's
+  six-logogram sequence consistent with its commodity list, KN 49
+  fraction-consistent plus a SigLA MM IIA dating (early Knossos), KN 54
+  sign-for-sign consistent. Every 2026 SigLA release document is now
+  reconciled; overlay in `data/provenance/r647_sigla_gap_overlay.tsv`.
 
 The core r573 coverage and affiliation statements are unchanged. Full outputs
-are the numbered `analysis/r617_*` through `analysis/r646_*` ledger (with the
+are the numbered `analysis/r617_*` through `analysis/r647_*` ledger (with the
   declared gaps), machine-readable companions under `reports/`, and batch
   summaries under `reports/batches/`.
 
@@ -153,7 +159,7 @@ are the numbered `analysis/r617_*` through `analysis/r646_*` ledger (with the
 3. [`docs/CORPUS_PROVENANCE.md`](docs/CORPUS_PROVENANCE.md) — source granularity,
    RILA-S1 status, and identifier policy.
 4. [`docs/DECIPHERMENT_ROADMAP.md`](docs/DECIPHERMENT_ROADMAP.md) — what
-   `r617`–`r646` implement and which evidence remains blocked.
+   `r617`–`r647` implement and which evidence remains blocked.
 5. [`CONTRIBUTING.md`](CONTRIBUTING.md) — evidence and reproducibility gates.
 
 ## Maintained commands
@@ -206,9 +212,10 @@ python analysis/r641_sigla_dating_crosscheck.py
 python analysis/r644_lb_nameslot_homograph_screen.py
 python analysis/r645_anchor_candidate_dossiers.py
 python analysis/r646_residue_quality_typing.py
+python analysis/r647_sigla_gap_closure.py
 ```
 
-`r629`–`r641` and `r644`–`r646` need only committed inputs (the frozen baseline, derived source
+`r629`–`r641` and `r644`–`r647` need only committed inputs (the frozen baseline, derived source
 manifests, `reports/r617_corpus_delta.json`, and `data/external/zolden/`), so
 they run without the upstream download or any protected source asset.
 

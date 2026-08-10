@@ -1,0 +1,92 @@
+{
+ "round": "r647",
+ "results": {
+  "KE6": {
+   "verdict": "RESOLVED_BOTH_SOURCES_EMPTY",
+   "why": "SigLA 0/0 on both faces; face-a drawing visibly blank; baseline stream empty.",
+   "faces": [
+    {
+     "sigla_id": "KE 6a",
+     "sign_count": "0",
+     "word_count": "0",
+     "period_sigla": "LM IB-II",
+     "sign_sequence": "",
+     "drawing_sha256_at_audit": "fbc9410c741d2428cbfc000320ad3a0712f3d8a6133f312c89f4eb8bbaacc13e"
+    },
+    {
+     "sigla_id": "KE 6b",
+     "sign_count": "0",
+     "word_count": "0",
+     "period_sigla": "LM IB-II",
+     "sign_sequence": "",
+     "drawing_sha256_at_audit": "b2104815d53c6ee5279acc8a42d01a7211892a92488766672f982e5beeda2068"
+    }
+   ]
+  },
+  "KH93": {
+   "verdict": "RESOLVED_NO_CATALOGUED_CONTENT",
+   "why": "SigLA 0/0 on both faces; baseline holds one damage siglum.",
+   "faces": [
+    {
+     "sigla_id": "KH 93a",
+     "sign_count": "0",
+     "word_count": "0",
+     "period_sigla": "LM IB",
+     "sign_sequence": "",
+     "drawing_sha256_at_audit": "74863eee86b0c917063e41cfcbbcc46d526234d498cec03292d7367e1515e531"
+    },
+    {
+     "sigla_id": "KH 93b",
+     "sign_count": "0",
+     "word_count": "0",
+     "period_sigla": "LM IB",
+     "sign_sequence": "",
+     "drawing_sha256_at_audit": "e1e9f404389b529b46d8588fd41e3dca70091dde698df74586a01139d8ee5306"
+    }
+   ]
+  },
+  "KH103": {
+   "verdict": "RESOLVED_SIGN_SEQUENCE_RECOVERED_CONSISTENT_PARTIAL",
+   "why": "Six logogram stations vs six baseline commodity entries; AB131/VINa ~ VIN agrees; two stations unidentified; numerals only in the baseline.",
+   "faces": [
+    {
+     "sigla_id": "KH 103",
+     "sign_count": "6",
+     "word_count": "0",
+     "period_sigla": "LM I",
+     "sign_sequence": "[?];A548;A615;A303;AB131/VINa;[?]",
+     "drawing_sha256_at_audit": "f5086d350e6af29a05bbb485030ed20a88eff57097cf3698e08932f20e035614"
+    }
+   ]
+  },
+  "KN49": {
+   "verdict": "RESOLVED_PARTIAL_AGREEMENT_PLUS_DATING_ADDITION",
+   "why": "Fraction-level agreement (L ~ A709-family; four-dot cluster); divider-vs-syllabogram grading difference recorded; SigLA dates MM IIA.",
+   "faces": [
+    {
+     "sigla_id": "KN 49",
+     "sign_count": "2",
+     "word_count": "1",
+     "period_sigla": "MM IIA",
+     "sign_sequence": "[?] syllabogram;A709-family fraction",
+     "drawing_sha256_at_audit": "a9d3ebee2a4c23825585519ac64e212543c0e24c72364eccbe713c6bf603cdf7"
+    }
+   ]
+  },
+  "KN54": {
+   "verdict": "RESOLVED_CONSISTENT",
+   "why": "*131C = AB131/VINc and 1/16 = A708 align; syllabogram(s) unidentified vs baseline PU-RA.",
+   "faces": [
+    {
+     "sigla_id": "KN 54",
+     "sign_count": "3",
+     "word_count": "1",
+     "period_sigla": "n/a",
+     "sign_sequence": "[?] syllabogram;AB131/VINc;A708",
+     "drawing_sha256_at_audit": "db45d94192a09ee2b0d3930136a24b89beec19ce6e21306dd18c610b43f8f73e"
+    }
+   ]
+  }
+ },
+ "overlay": "data/provenance/r647_sigla_gap_overlay.tsv"
+}
