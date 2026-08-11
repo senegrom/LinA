@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Linear A corpus translation comparison — R654</title>
+<style>
+:root { color-scheme: light dark; font-family: system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+body { margin: 0; }
+header { position: sticky; top: 0; z-index: 3; padding: .8rem 1rem; background: Canvas; border-bottom: 1px solid GrayText; }
+.controls { display: grid; grid-template-columns: minmax(12rem,1fr) minmax(10rem,2fr) auto; gap: .6rem; align-items: center; }
+input,select,button { font: inherit; padding: .45rem; }
+main { padding: 1rem; }
+.meta { margin-bottom: 1rem; }
+.badge { display: inline-block; padding: .15rem .45rem; border: 1px solid currentColor; border-radius: 999px; margin: .1rem .2rem .1rem 0; font-size: .82rem; }
+.grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .8rem; }
+.panel { border: 1px solid GrayText; border-radius: .5rem; overflow: hidden; }
+.panel h2 { font-size: 1rem; margin: 0; padding: .65rem .8rem; border-bottom: 1px solid GrayText; }
+.line { display: grid; grid-template-columns: 3.2rem minmax(0,1fr); gap: .55rem; padding: .42rem .65rem; border-bottom: 1px dotted color-mix(in srgb, CanvasText 25%, transparent); }
+.line:last-child { border-bottom: 0; }
+.no { text-align: right; opacity: .6; font-variant-numeric: tabular-nums; }
+.txt { white-space: pre-wrap; overflow-wrap: anywhere; }
+.changed { font-weight: 700; }
+.apparatus { margin: .8rem 0; padding: .8rem; border-left: .25rem solid currentColor; }
+.status { margin-left: .5rem; opacity: .75; }
+@media (max-width: 900px) { .grid { grid-template-columns: 1fr; } .controls { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <div><strong>Linear A corpus translation comparison — R654</strong> <span class="status" id="status">loading…</span></div>
+  <div class="controls">
+    <select id="record"></select>
+    <input id="search" type="search" placeholder="Search record ID, site, transcription, English…">
+    <button id="next">Next match</button>
+  </div>
+</header>
+<main>
+  <div class="meta" id="meta"></div>
+  <div class="apparatus" id="apparatus" hidden></div>
+  <div class="grid">
+    <section class="panel"><h2>Frozen R573 control</h2><div id="old"></div></section>
+    <section class="panel"><h2>R654 consensus transcription</h2><div id="consensus"></div></section>
+    <section class="panel"><h2>Consensus-aware interpretive English</h2><div id="interpretive"></div></section>
+  </div>
+</main>
+<script src="data/consensus/corpus_translation_comparison_payload.part00.js"></script>
+<script src="data/consensus/corpus_translation_comparison_payload.part01.js"></script>
+<script src="data/consensus/corpus_translation_comparison_payload.part02.js"></script>
+<script src="data/consensus/corpus_translation_comparison_payload.part03.js"></script>
+<script src="data/consensus/corpus_translation_comparison_payload.part04.js"></script>
+<script src="data/consensus/corpus_translation_comparison_payload.part05.js"></script>
+<script src="data/consensus/corpus_translation_comparison_payload.part06.js"></script>
+<script src="data/consensus/corpus_translation_comparison_payload.part07.js"></script>
+<script>
+const DATA_GZIP_BASE64 = (window.R654_PAYLOAD_PARTS || []).join("");
+let records = [], filtered = [], current = 0, lastQuery = "";
+const $ = id => document.getElementById(id);
+async function loadData() {
+  const bytes = Uint8Array.from(atob(DATA_GZIP_BASE64), c => c.charCodeAt(0));
+  if (!("DecompressionStream" in window)) throw new Error("This browser lacks DecompressionStream support.");
+  const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
+  records = JSON.parse(await new Response(stream).text());
+  filtered = records;
+  populate(records);
+  show(0);
+  $("status").textContent = `${records.length.toLocaleString()} records · one adopted text change · unresolved variants explicit`;
+}
+function populate(list) {
+  const select = $("record"); select.textContent = "";
+  list.forEach((r,i) => { const o=document.createElement("option"); o.value=i; o.textContent=`${r.id} — ${r.site}`; select.appendChild(o); });
+}
+function appendLine(root,n,text,changed=false) {
+  const row=document.createElement("div"); row.className="line";
+  const no=document.createElement("div"); no.className="no"; no.textContent=n;
+  const txt=document.createElement("div"); txt.className="txt"+(changed?" changed":""); txt.textContent=text;
+  row.append(no,txt); root.appendChild(row);
+}
+function show(i) {
+  if (!filtered.length) return;
+  current=Math.max(0,Math.min(i,filtered.length-1)); $("record").value=String(current);
+  const r=filtered[current];
+  $("meta").textContent="";
+  const h=document.createElement("h1"); h.textContent=r.id; $("meta").appendChild(h);
+  [r.header,r.summary,r.closure].filter(Boolean).forEach(t=>{const p=document.createElement("p");p.textContent=t;$("meta").appendChild(p);});
+  const a=$("apparatus"); a.textContent=""; a.hidden=!r.apparatus.length;
+  r.apparatus.forEach(t=>{const p=document.createElement("div");p.textContent=t;a.appendChild(p);});
+  ["old","consensus","interpretive"].forEach(id=>$(id).textContent="");
+  r.lines.forEach(x=>{ appendLine($("old"),x[0],x[1]); appendLine($("consensus"),x[0],x[2],x[1]!==x[2]); appendLine($("interpretive"),x[0],x[3]+(x[4]?` [${x[4]}]`:"")); });
+}
+function runSearch(step=false) {
+  const q=$("search").value.trim().toLocaleLowerCase();
+  const sameQuery = q === lastQuery;
+  if (!q) {
+    filtered=records; populate(filtered);
+    current = step && sameQuery ? (current+1)%filtered.length : 0;
+    lastQuery=q; show(current); return;
+  }
+  const found=records.filter(r=>JSON.stringify(r).toLocaleLowerCase().includes(q));
+  current = step && sameQuery && found.length ? (current+1)%found.length : 0;
+  filtered=found; lastQuery=q; populate(filtered); if(found.length) show(current);
+  $("status").textContent=`${found.length} match${found.length===1?"":"es"} of ${records.length}`;
+}
+$("record").addEventListener("change",e=>show(Number(e.target.value)));
+$("search").addEventListener("input",()=>runSearch(false));
+$("next").addEventListener("click",()=>runSearch(true));
+loadData().catch(err=>{$("status").textContent="load failed: "+err.message; console.error(err);});
+</script>
+</body>
+</html>
