@@ -8,7 +8,7 @@ visualisations, and git history. Do not mass-renumber or move them.
 
 - Historical scientific analysis: `r001`–`r573`.
 - Maintenance-only git-log interval: project rounds 574–616.
-- New-evidence and controlled follow-up programme: `r617`–`r653`, with
+- New-evidence and controlled follow-up programme: `r617`–`r655`, with
   `r622` unused, `r623`/`r624` results whose original scripts were not
   recovered from the stalled CI batch, and parallel registered scripts under
   `r625`–`r628`.
@@ -71,6 +71,7 @@ standard library.
 | `r651` | Davis 2024 pair-overlap audit: CH→LA 32/60 reproduces, but the fixed-inventory null establishes non-random transfer rather than same-language identity |
 | `r652` | Master correction queue + live-prediction register (reports/queue/); stroke-edit typology for the five pending numerals |
 | `r653` | CORPUS_TRANSLATION.md edition 4: one adopted edition-anchored correction (HT119 67→68) + source-trust annotation layer (203 records); folds the r654 consensus decision into the readable flagship |
+| `r655` | CLEAN_CORE.md: the 93-token remaining frontier on one page; finding — 84/93 are uncatalogued `*NNN` signs, 0 multi-sign word candidates (palaeography, not a bilingual) |
 
 The canonical synthesis remains [`../STATE.md`](../STATE.md). R648–R651 produce
 no promotion and are summarized in

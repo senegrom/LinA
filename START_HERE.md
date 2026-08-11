@@ -8,14 +8,14 @@ entry point for maintained code and new analysis rounds.
 ## Current numbering
 
 - **Scientific analysis ledger:** historical scripts through `r573`, followed by
-  external-evidence and controlled follow-up work `r617`–`r653` (with
+  external-evidence and controlled follow-up work `r617`–`r655` (with
   intentional gaps and some round numbers containing parallel registered tests).
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
   generated surfaces, and audits without adding scientific scripts.
 - The numbering gap is intentional; old scientific filenames remain stable
   citation addresses.
 
-## Current r617–r653 outcome
+## Current r617–r655 outcome
 
 - `r617`: the pinned public source contains no new records relative to the
   committed 1,721-record snapshot; it supplies six transcription corrections,
@@ -144,6 +144,13 @@ entry point for maintained code and new analysis rounds.
   decision into master's readable flagship (27 open variants + 4
   partial-consensus kept explicit); idempotent; regeneration r573 →
   r653. The branch's compressed-artifact packaging is not adopted.
+- `r655`: `CLEAN_CORE.md` renders the 93 clean-core residue tokens (r646)
+  as the whole remaining linguistic frontier on one page — each with its
+  full administrative line context and shape. Key finding: the frontier
+  is barely lexical — 84/93 bear an uncatalogued `*NNN` sign (a
+  palaeography/sign-catalogue problem), 0 are multi-sign word candidates;
+  the standing unlock is a completed sign catalogue (RILA-S1 tables), not
+  a bilingual. Every token stays OPAQUE.
 - `r644`: the LB name-slot homograph screen systematizes the proper-name
   channel (the one reading-adjacent route needing no bilingual). Aggregate
   personal-name-slot enrichment is NULL (p = 0.47 vs the 41.3% base rate),
@@ -172,7 +179,7 @@ entry point for maintained code and new analysis rounds.
   reconciled; overlay in `data/provenance/r647_sigla_gap_overlay.tsv`.
 
 The core r573 coverage and affiliation statements are unchanged. Full outputs
-are the numbered `analysis/r617_*` through `analysis/r653_*` ledger (with the
+are the numbered `analysis/r617_*` through `analysis/r655_*` ledger (with the
   declared gaps), machine-readable companions under `reports/`, and batch
   summaries under `reports/batches/`.
 
@@ -185,7 +192,7 @@ are the numbered `analysis/r617_*` through `analysis/r653_*` ledger (with the
 3. [`docs/CORPUS_PROVENANCE.md`](docs/CORPUS_PROVENANCE.md) — source granularity,
    RILA-S1 status, and identifier policy.
 4. [`docs/DECIPHERMENT_ROADMAP.md`](docs/DECIPHERMENT_ROADMAP.md) — what
-   `r617`–`r653` implement and which evidence remains blocked.
+   `r617`–`r655` implement and which evidence remains blocked.
 5. [`CONTRIBUTING.md`](CONTRIBUTING.md) — evidence and reproducibility gates.
 
 ## Maintained commands
@@ -241,9 +248,10 @@ python analysis/r646_residue_quality_typing.py
 python analysis/r647_sigla_gap_closure.py
 python analysis/r652_queue_and_prediction_consolidation.py
 python analysis/r653_corpus_translation_edition3.py
+python analysis/r655_clean_core_reader.py
 ```
 
-`r629`–`r641`, `r644`–`r647`, and `r652`–`r653` need only committed inputs (the frozen baseline, derived source
+`r629`–`r641`, `r644`–`r647`, and `r652`–`r655` need only committed inputs (the frozen baseline, derived source
 manifests, `reports/r617_corpus_delta.json`, and `data/external/zolden/`), so
 they run without the upstream download or any protected source asset.
 
