@@ -8,7 +8,7 @@ visualisations, and git history. Do not mass-renumber or move them.
 
 - Historical scientific analysis: `r001`–`r573`.
 - Maintenance-only git-log interval: project rounds 574–616.
-- New-evidence and controlled follow-up programme: `r617`–`r651`, with
+- New-evidence and controlled follow-up programme: `r617`–`r652`, with
   `r622` unused, `r623`/`r624` results whose original scripts were not
   recovered from the stalled CI batch, and parallel registered scripts under
   `r625`–`r628`.
@@ -69,6 +69,7 @@ standard library.
 | `r649` | Preregistered raw-codepoint replacement using seven atomic observable position profiles; pending generated raw tables |
 | `r650` | Sign 031 materiality audit: five apparent families, but no support-matched securely ordered bare/+031 paradigm; suffix not identified |
 | `r651` | Davis 2024 pair-overlap audit: CH→LA 32/60 reproduces, but the fixed-inventory null establishes non-random transfer rather than same-language identity |
+| `r652` | Master correction queue + live-prediction register (reports/queue/); stroke-edit typology for the five pending numerals |
 
 The canonical synthesis remains [`../STATE.md`](../STATE.md). R648–R651 produce
 no promotion and are summarized in

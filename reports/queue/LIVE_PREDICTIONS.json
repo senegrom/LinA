@@ -1,0 +1,66 @@
+{
+ "round": "r652",
+ "live_predictions": {
+  "P36": {
+   "frozen_at": "r629",
+   "title": "Arithmetic-residual flags anticipate editorial corrections",
+   "register": "reports/r629/registered_predictions.json",
+   "amendments": [
+    "reports/r630/p36_amendment.json (excludes HT9a, HT13, HT27a, HT123a)",
+    "reports/r637/p36_amendment_2.json (excludes HT4, HT10a, HT113, HT17, APZa2)"
+   ],
+   "scoring_event": "next FC-H event with corrections touching r459-testable sections not in the exclusion lists",
+   "standing_flag_list": "reports/r629/flag_list.json (corrected-candidate list, 9 tablets)"
+  },
+  "P37": {
+   "frozen_at": "r644",
+   "title": "Roundel A- onset pattern holds on genuinely new roundels",
+   "register": "reports/r644/registered_predictions.json",
+   "amendments": [],
+   "scoring_event": ">= 5 new roundel records with a parsable first multi-sign word (RILA-S1 crosswalk or new pinned revision); else UNDERPOWERED"
+  }
+ },
+ "pending_numerals": [
+  {
+   "doc": "HT4",
+   "old": 1,
+   "new": 2,
+   "witness": "Younger via r636",
+   "stroke_edit": "ADD_UNITS(1)",
+   "note": ""
+  },
+  {
+   "doc": "HT10a",
+   "old": 14,
+   "new": 104,
+   "witness": "Younger via r636",
+   "stroke_edit": "RECLASSIFY_1(tens<->hundreds)",
+   "note": ""
+  },
+  {
+   "doc": "HT113",
+   "old": 30,
+   "new": 2,
+   "witness": "Younger via r636",
+   "stroke_edit": "REMOVE_TENS(3)+ADD_UNITS(2)",
+   "note": "DOWNWARD -- breaks the upward-corrections streak if adopted (r637)"
+  },
+  {
+   "doc": "HT17",
+   "old": 37,
+   "new": 38,
+   "witness": "Younger via r636",
+   "stroke_edit": "ADD_UNITS(1)",
+   "note": ""
+  },
+  {
+   "doc": "HT27a",
+   "old": 335,
+   "new": 355,
+   "witness": "GORILA via zolden errata (r630)",
+   "stroke_edit": "ADD_TENS(2)",
+   "note": "residual would move -13 -> -33, away from closure (pre-declared)"
+  }
+ ],
+ "r563_status": "31 NOT_TRIGGERED / 1 NON_PREDICTION / P12,P33,P34 TRIGGER_NOT_MET sensitivities (r632)"
+}

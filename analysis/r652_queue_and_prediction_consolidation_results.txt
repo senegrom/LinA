@@ -1,0 +1,93 @@
+==============================================================================
+R652 -- MASTER CORRECTION QUEUE + LIVE-PREDICTION REGISTER
+==============================================================================
+
+Consolidates r630/r635/r636/r637/r638/r639/r641/r647 into single
+regenerable surfaces under reports/queue/.
+
+==============================================================================
+1.  PENDING NUMERAL CANDIDATES -- STROKE-EDIT TYPOLOGY
+==============================================================================
+
+  doc     old -> new   witness                       stroke edit
+  HT4        1 -> 2     Younger via r636              ADD_UNITS(1)
+  HT10a     14 -> 104   Younger via r636              RECLASSIFY_1(tens<->hundreds)
+  HT113     30 -> 2     Younger via r636              REMOVE_TENS(3)+ADD_UNITS(2)
+          DOWNWARD -- breaks the upward-corrections streak if adopted (r637)
+  HT17      37 -> 38    Younger via r636              ADD_UNITS(1)
+  HT27a    335 -> 355   GORILA via zolden errata (r630) ADD_TENS(2)
+          residual would move -13 -> -33, away from closure (pre-declared)
+
+  Reading: HT4/HT17 are single added unit strokes and HT27a two
+  added ten-strokes (lacuna-class questions -- the easiest plate
+  adjudications); HT10a 14 -> 104 is a clean one-stroke
+  ten->hundred reclassification, the same edit class as the
+  adopted HT67 402 -> 420 (units->tens); HT113 30 -> 2 is the one
+  multi-stroke re-read (hardest class).  All five stay non-blind
+  for P34/P36 scoring (r637 amendment).
+
+==============================================================================
+2.  CURRENT QUEUE (one row per item; resolved items retained for
+    traceability)
+==============================================================================
+
+  [closed] HT9a operator word                                   RESOLVED_ALIGNMENT_ARTIFACT
+           kind=word divergence; by r638; closed; SigLA carries KU-RO inside the A-RU-KU-RO join
+  [OPEN  ] HT9a KU-RO fraction 3/4 vs 1/5                       OPEN_PLATE_COLLATION
+           kind=fraction erratum; by r630/r639; closure verdict-invariant; no pin depends on it
+  [closed] KH 101 duplicate                                     RESOLVED_POPULATED_LAST_ENTRY
+           kind=duplicate adjudication; by r636; closed
+  [OPEN  ] KH 105 DE-KI-TI length                               PARTIALLY_RESOLVED_BASELINE_LENGTH
+           kind=word conflict; by r636; three signs supported; exact identities need edition/plate
+  [closed] KE 6 / KH 93 extraction gaps                         RESOLVED_BOTH_SOURCES_EMPTY
+           kind=extraction gap; by r647; closed
+  [closed] KH 103 / KN 49 / KN 54 extraction gaps               RESOLVED_CONSISTENT_OR_PARTIAL
+           kind=extraction gap; by r647; closed; KN 49 adds a SigLA MM IIA dating
+  [OPEN  ] PE 1 / PE 2 / PK 1 / GO 2 / KH 104 word conflicts    OPEN_ADJUDICATION
+           kind=word conflict; by r635/r636; SigLA drawing / edition page per document
+  [OPEN  ] KN Za 10 segmentation (DA-WA-DU-WA-TO)               OPEN_ADJUDICATION
+           kind=segmentation; by r635; libation-adjacent; formula tokens unaffected (r637)
+  [OPEN  ] PH 54 + DU-TI                                        SOURCE_OVERLAY_CANDIDATE
+           kind=source-overlay candidate; by r636; drawing-supported; pending edition-level rebase
+  [OPEN  ] AP Za 2 -TA vs -NU                                   OPEN_PLATE_COLLATION
+           kind=sign identity; by r636; three editors vs GORILA baseline
+  [OPEN  ] HT94b DE-ME-TE vs RA-DE-ME-TE                        OPEN_FLAGGED_CONTESTED
+           kind=word divergence; by r635/r637; ending-invariant; Demeter-shaped string flagged
+  [closed] HT130 KU-RO / HT28a SA-RA2 rows                      NO_ALIGNED_READING
+           kind=exposure only; by r637; extraction absence is not an absence claim; HT130 section is NO-TOTAL [DMG]
+  [OPEN  ] HT 115a A718 vs quadruple 1/5 cluster                OPEN_DRAWING_ADJUDICATION
+           kind=fraction sign; by r639; arithmetic impact zero (cluster unvalued)
+  [OPEN  ] Khania LM IIIA phase conflicts (KH100, KH102, KHWc21 OPEN_EDITION_ADJUDICATION
+           kind=dating conflict; by r641; the 'latest Linear A' tail; no headline rests on it
+  [OPEN  ] KN Zf 13 era conflict (LM IA vs MM III)              OPEN_OBJECT_CLASS_DISPUTE
+           kind=dating conflict; by r641; metal object outside the admin evidence; strata untouched
+
+  Open items: 10 (plus the 5 pending numerals above).
+  Every open item's unlock is a drawing, an edition page, or a
+  GORILA plate -- none is compute-bound.
+
+==============================================================================
+3.  LIVE FORWARD PREDICTIONS
+==============================================================================
+
+  P36 (frozen r629): Arithmetic-residual flags anticipate editorial corrections
+      register: reports/r629/registered_predictions.json
+      amendment: reports/r630/p36_amendment.json (excludes HT9a, HT13, HT27a, HT123a)
+      amendment: reports/r637/p36_amendment_2.json (excludes HT4, HT10a, HT113, HT17, APZa2)
+      scores at: next FC-H event with corrections touching r459-testable sections not in the exclusion lists
+
+  P37 (frozen r644): Roundel A- onset pattern holds on genuinely new roundels
+      register: reports/r644/registered_predictions.json
+      scores at: >= 5 new roundel records with a parsable first multi-sign word (RILA-S1 crosswalk or new pinned revision); else UNDERPOWERED
+
+  r563 P01-P35: 31 NOT_TRIGGERED, 1 NON_PREDICTION (P35, the
+  affiliation firewall), and P12/P33/P34 adjudicated by r632 as
+  TRIGGER_NOT_MET sensitivities (registered thresholds unfired).
+  The full scorecard remains reports/r617_prediction_scorecard.tsv
+  with the r632 adjudication in reports/r632/.
+
+  FIREWALL: stewardship only; no claim moves.
+
+==============================================================================
+END OF R652 RESULTS
+==============================================================================
