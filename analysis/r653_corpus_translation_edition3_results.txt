@@ -1,21 +1,34 @@
 ==============================================================================
-R653 -- CORPUS_TRANSLATION.md EDITION 3 (source-trust layer)
+R653 -- CORPUS_TRANSLATION.md EDITION 4 (source-trust + 1 adoption)
 ==============================================================================
 
-Renderings unchanged (no grade moved in r617-r652).  Annotation
-census:
+Renderings edition-2's except one adopted, edition-anchored
+correction (no grade moved anywhere in r617-r653).
+
+Adopted transcription change(s): 0 line(s) on 0 record(s): -
+  HT119 VIR 67 -> 68 (r617; edition-anchored r630); closure
+  recomputed residual +2 -> +1 (NEAR-MISS, r629/r632); every other
+  correction stays a source-trust annotation.
+
+Annotation census:
   records annotated : 203
   source-status bullets: 199
   candidate bullets : 9
   divergence-catalogue flags: 82 records
   clean-residue host notes: 87 records
 
-Idempotency: marked bullets and the edition-3 paragraph are
-stripped before re-insertion; running r653 twice is a no-op.
-Regeneration order: r573 (renderings) then r653 (annotations).
+Idempotency: marked bullets and the edition paragraph are
+strip-and-reinserted; the adoption is guarded by the presence of
+the original r573 string, so running r653 twice is a no-op.
+Regeneration order: r573 (renderings) then r653 (edition 4).
 
-FIREWALL: annotation only; no rendering, grade, gloss, or
-reading change; candidates stay candidate-tier.
+Consensus policy shared with the parallel r654 branch (adopt only
+the edition-anchored correction; keep the 27 open variants and 4
+partial-consensus items explicit) -- delivered here as a single
+directly-readable file rather than compressed artifacts.
+
+FIREWALL: one edition-anchored adoption + annotation; no grade,
+gloss, or reading change; candidates stay candidate-tier.
 
 ==============================================================================
 END OF R653 RESULTS

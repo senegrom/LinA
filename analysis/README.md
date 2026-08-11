@@ -70,7 +70,7 @@ standard library.
 | `r650` | Sign 031 materiality audit: five apparent families, but no support-matched securely ordered bare/+031 paradigm; suffix not identified |
 | `r651` | Davis 2024 pair-overlap audit: CH→LA 32/60 reproduces, but the fixed-inventory null establishes non-random transfer rather than same-language identity |
 | `r652` | Master correction queue + live-prediction register (reports/queue/); stroke-edit typology for the five pending numerals |
-| `r653` | CORPUS_TRANSLATION.md edition 3: source-trust annotation layer over unchanged renderings (203 records annotated) |
+| `r653` | CORPUS_TRANSLATION.md edition 4: one adopted edition-anchored correction (HT119 67→68) + source-trust annotation layer (203 records); folds the r654 consensus decision into the readable flagship |
 
 The canonical synthesis remains [`../STATE.md`](../STATE.md). R648–R651 produce
 no promotion and are summarized in

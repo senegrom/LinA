@@ -135,12 +135,15 @@ entry point for maintained code and new analysis rounds.
   both blindness amendments, P37, r563 statuses). The five pending
   numerals carry a stroke-edit typology; all stay non-blind for future
   P34/P36 scoring.
-- `r653`: CORPUS_TRANSLATION.md edition 3 — renderings unchanged (no
-  grade moved in r617–r652); 203 records gain the source-trust layer
-  (correction statuses, 82 divergence flags, plate questions, the 87
+- `r653`: CORPUS_TRANSLATION.md edition 4 — one adopted edition-anchored
+  correction inline (HT119 VIR 67→68, closure recomputed to NEAR-MISS)
+  plus the source-trust annotation layer (203 records: remaining
+  correction statuses, 82 divergence flags, plate questions, the 87
   hosts of the 93 clean-core residue tokens named in place, four
-  anchor-candidates at candidate tier). Idempotent post-processor;
-  regeneration order r573 → r653.
+  anchor-candidates). Folds the parallel r654 consensus branch's one
+  decision into master's readable flagship (27 open variants + 4
+  partial-consensus kept explicit); idempotent; regeneration r573 →
+  r653. The branch's compressed-artifact packaging is not adopted.
 - `r644`: the LB name-slot homograph screen systematizes the proper-name
   channel (the one reading-adjacent route needing no bilingual). Aggregate
   personal-name-slot enrichment is NULL (p = 0.47 vs the 41.3% base rate),
