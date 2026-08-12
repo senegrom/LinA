@@ -17,6 +17,12 @@ data/intake/upstream/
 data/external/cretan_hieroglyphic/derived/
 data/intake/cretan_hieroglyphic/*.pdf
 
+# RILA-S1: only the source manifest and factual siglum mappings are
+# committed; extracted text products stay local (see the intake README).
+data/intake/rila_s1_private/*.txt
+data/intake/rila_s1_private/*.jsonl
+data/intake/rila_s1_private/*.pdf
+
 # OneDrive sync conflict files
 *-Dandelion.*
 *-DESKTOP-*.*
