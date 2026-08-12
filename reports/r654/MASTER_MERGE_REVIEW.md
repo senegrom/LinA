@@ -55,11 +55,12 @@ verified, what was fixed at merge time, and the standing caveats.
 
 ## Standing caveats (recorded, not silently accepted)
 
-- **Hash-locked `exec` shims.** The two `analysis/r654_*.py` entry points
-  decode and `exec` their pinned payloads. Integrity is enforced by
-  double SHA-256 pins and the sources have been reviewed clean, but this
-  packaging is below the repository's readable-source convention; a
-  future round should inline the plain sources.
+- **Hash-locked `exec` shims — RESOLVED in the follow-up commit.** The
+  two `analysis/r654_*.py` entry points originally decoded and `exec`ed
+  their pinned payloads — packaging below the repository's
+  readable-source convention even though the sources reviewed clean. The
+  sources are now committed as plain readable Python and every `.b64`
+  payload part is removed; see the addendum below.
 - **One out-of-policy interpretive gloss.** In the interpretive surface,
   IO Za 2 renders `SI-RU-TE` as "ritual closing … perhaps
   'sacred/divine closing'" — a speculative semantic gloss of a
@@ -76,6 +77,37 @@ verified, what was fixed at merge time, and the standing caveats.
   `_INTERPRETIVE`) describe their monoliths as "stored losslessly" under
   `artifacts/r654/…`; those artifacts are rebuild products, not committed
   files. Regenerate with the generator before following those pointers.
+
+## Addendum — blob packaging removed (follow-up commit)
+
+All nine committed `.b64` payload parts are gone; nothing in the
+repository is `exec`'d from an encoded blob any more.
+
+- `analysis/r654_consensus_translation_data.py` is now the **plain pinned
+  source, byte-identical**: sha256 `0d9a75df…` equals the shim's source
+  pin exactly.
+- `analysis/r654_consensus_translation_edition.py` is the plain pinned
+  source (`6b6241ee…`, recoverable from git history at `5c7bc6e`) with
+  exactly one functional packaging change: the frozen interpretive input
+  is read as plain JSON instead of base64 parts (plus the matching
+  manifest/README wording and a docstring provenance note). Converted
+  file sha256 `18a9c1c677eb2ae97e41b899dae8c1b9806384ed3805f2acc7f166759ef866c5`.
+- `data/interpretive/r653_interpretive_records.json` is the decompressed
+  payload committed verbatim: sha256 `0e0420f0…` **unchanged**, so the
+  frozen-input pin and `test_frozen_inputs_are_hash_locked` carry over
+  with no content change.
+- `.gitattributes` (new) marks the byte-exact, hash-gated files `-text`:
+  with `core.autocrlf=true`, a fresh clone would otherwise check out
+  CRLF-rewritten copies and the sha256 gates would abort on first run.
+- Rebuild products under `artifacts/r654/`, `data/consensus/` and
+  `reports/consensus/` keep the round's internal parts framing; they are
+  gitignored and regenerated deterministically.
+- Full suite after conversion: **69 tests pass**; flagship verified
+  intact.
+
+`BRANCH_HANDOFF.md` still describes the original payload packaging; it is
+kept verbatim as the historical delivery record and is superseded on
+master by this addendum.
 
 ## Canonical-surface statement
 

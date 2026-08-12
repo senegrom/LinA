@@ -64,7 +64,7 @@ class ConsensusEditionTests(unittest.TestCase):
         r573 = r654.R573_CONTROL.read_bytes()
         self.assertEqual(r654.sha256_bytes(r573), r654.R573_SHA256)
         self.assertEqual(r654.git_blob_sha1(r573), r654.R573_GIT_BLOB)
-        interpretive = lzma.decompress(r654.read_base64_parts(r654.INTERPRETIVE_PARTS))
+        interpretive = r654.INTERPRETIVE_SOURCE.read_bytes()
         self.assertEqual(r654.sha256_bytes(interpretive), r654.INTERPRETIVE_SOURCE_SHA256)
 
     def test_complete_corpus(self) -> None:
