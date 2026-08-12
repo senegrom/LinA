@@ -149,9 +149,12 @@ entry point for maintained code and new analysis rounds.
   frozen inputs hash-verified). Merge-time fixes: R573 control
   materialized from its pinned blob, payload framing repaired
   losslessly, test-suite surface guard added (69 tests pass);
-  rebuild-only derivatives gitignored; follow-up commit removes the
+  rebuild-only derivatives gitignored; follow-up commits remove the
   blob packaging entirely (plain sources + plain JSON, every content
-  hash preserved). Caveats in `reports/r654/MASTER_MERGE_REVIEW.md`.
+  hash preserved) and neutralize the legacy value-semantic gloss
+  family in the interpretive source (revision 1: 88 entries, 26
+  records, ledgered). Caveat history in
+  `reports/r654/MASTER_MERGE_REVIEW.md`.
 - `r655`: `CLEAN_CORE.md` renders the 93 clean-core residue tokens (r646)
   as the whole remaining linguistic frontier on one page — each with its
   full administrative line context and shape. Key finding: the frontier
