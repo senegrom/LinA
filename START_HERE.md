@@ -144,6 +144,13 @@ entry point for maintained code and new analysis rounds.
   decision into master's readable flagship (27 open variants + 4
   partial-consensus kept explicit); idempotent; regeneration r573 →
   r653. The branch's compressed-artifact packaging is not adopted.
+- `r654`: the consensus-edition branch merged as apparatus beside the
+  flagship (three-surface design; decisions identical to edition 4;
+  frozen inputs hash-verified). Merge-time fixes: R573 control
+  materialized from its pinned blob, payload framing repaired
+  losslessly, test-suite surface guard added (69 tests pass);
+  rebuild-only derivatives gitignored. Caveats in
+  `reports/r654/MASTER_MERGE_REVIEW.md`.
 - `r655`: `CLEAN_CORE.md` renders the 93 clean-core residue tokens (r646)
   as the whole remaining linguistic frontier on one page — each with its
   full administrative line context and shape. Key finding: the frontier

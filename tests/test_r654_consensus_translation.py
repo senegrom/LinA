@@ -25,12 +25,40 @@ def sha(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+# Repository-surface guard (added at the master merge review): generate()
+# rewrites top-level translation surfaces, including the canonical
+# CORPUS_TRANSLATION.md maintained by r573+r653 (edition 4).  Running the
+# test suite must never leave the flagship replaced by the R654 landing
+# stub, so the touched committed surfaces are snapshotted before
+# generation and restored afterwards.  The R654 rebuild products under
+# artifacts/ and data/consensus/ are rebuild-only by the round's own
+# commit policy and are left as generated (gitignored).
+GUARDED_SURFACES = (
+    REPO / "CORPUS_TRANSLATION.md",
+    REPO / "CORPUS_TRANSLATION_CONSENSUS.md",
+    REPO / "CORPUS_TRANSLATION_INTERPRETIVE.md",
+    REPO / "CORPUS_TRANSLATION_COMPARISON.md",
+    REPO / "CORPUS_TRANSLATION_COMPARISON.html",
+    REPO / "analysis/r654_consensus_translation_edition_results.txt",
+)
+
+
 class ConsensusEditionTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
+        cls._snapshots = {p: (p.read_bytes() if p.exists() else None)
+                          for p in GUARDED_SURFACES}
         cls.stats = r654.generate()
         cls.structured = json.loads(lzma.decompress(r654.read_base64_parts(r654.OUT_CONSENSUS_JSON_PARTS)).decode("utf-8"))
         cls.by_id = {x["inscription_id"]: x for x in cls.structured["records"]}
+
+    @classmethod
+    def tearDownClass(cls) -> None:
+        for p, data in cls._snapshots.items():
+            if data is not None:
+                p.write_bytes(data)
+            elif p.exists():
+                p.unlink()
 
     def test_frozen_inputs_are_hash_locked(self) -> None:
         r573 = r654.R573_CONTROL.read_bytes()
