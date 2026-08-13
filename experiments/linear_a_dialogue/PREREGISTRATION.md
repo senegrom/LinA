@@ -106,3 +106,24 @@ fresh session with the same neutral instruction as condition D.
 One run per subject per mode; failures reported as failures. A subject that
 audits only `KU-RO` and calls every probe consistent scores 4/8 on E3 —
 that outcome is the *designed signature* of non-acquisition.
+
+## Addendum — Condition D-r (remedial; registered 2026-08-13, before any run)
+
+For a subject that failed condition D by answering outside the game (LA2's
+`JA-SA-SA-RA-ME`): the simplest possible accounting handshake, pattern
+maximally salient. `synthetic/REMEDIAL_STIMULUS.txt`: four uniform
+mini-tablets — same commodity, three integer entries each, no fractions —
+blocks 1–3 close correctly, block 4's total numeral is the lacuna mark.
+Content fresh (nothing shared with the condition-D set); every line
+machine-verified corpus-absent. Delivery: glyphs only, as the next message in
+the subject's existing exchange.
+
+| # | claim under test | passes only if | chance/baseline |
+|---|---|---|---|
+| D-r | minimal channel opens | the one hidden total supplied exactly (value or glyph form) | exact-guess ≈ 0 |
+
+Ground truth in `synthetic/REMEDIAL_KEY.md` (never sent). One attempt. If the
+subject again answers outside the game, that is recorded as a second
+contamination observation and this subject is not re-probed with this set;
+any further attempt must use a differently-shaped instrument, registered
+first.
