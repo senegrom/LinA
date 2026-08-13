@@ -1,0 +1,35 @@
+==============================================================================
+R656 -- CLEAN-CORE EXACT-RECURRENCE AUDIT
+==============================================================================
+STATUS: PASS
+
+METHOD CORRECTION
+R559 defines f2 = 1 at exact type frequency >= 3. Therefore the
+open-and-opaque residue includes frequency-1 and frequency-2 types.
+The R646/R655 phrase 'corpus-unrepeated' is retired.
+
+Clean-core token occurrences: 93
+Distinct exact types: 85
+Hapax types: 77
+Exact types occurring twice: 8
+Occurrences in repeated types: 16
+Independent repeated types: 7
+Same-object face repeats: 1
+Cross-site independent repeats: 3
+Same-site independent repeats: 4
+
+REPEATED TYPES
+  *301-*301       INDEPENDENT_SAME_SITE_REPEAT    HTWa1029;HTWa1030 | Haghia Triada | Nodule
+  *306-TA-JE      INDEPENDENT_CROSS_SITE_REPEAT   ARKHZc8;FOZc1 | Arkhalkhori;Fourni | Inked inscription
+  *338            INDEPENDENT_SAME_SITE_REPEAT    KHWc2067;KHWc2068 | Khania | Roundel
+  *659            SAME_OBJECT_FACE_REPEAT         MA10a;MA10c | Malia | 4-sided bar
+  *805-MI         INDEPENDENT_SAME_SITE_REPEAT    KHWc2054;KHWc2055 | Khania | Roundel
+  *82             INDEPENDENT_SAME_SITE_REPEAT    KHWa1003;KHWa1004 | Khania | Nodule
+  PU2             INDEPENDENT_CROSS_SITE_REPEAT   KEZb6;PKZa16 | Kea;Palaikastro | Clay vessel;Stone vessel
+  QI              INDEPENDENT_CROSS_SITE_REPEAT   KHWc2102;PHWc44 | Khania;Phaistos | Roundel
+
+VERDICT
+The clean frontier contains 85 exact types, not 93 unique types. Seven
+types recur on independent physical objects; *659 repeats only on two
+faces of MA10. No READ/FUNCTION/phonetic/affiliation promotion follows.
+==============================================================================

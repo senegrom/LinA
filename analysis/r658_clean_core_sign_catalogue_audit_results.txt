@@ -1,0 +1,30 @@
+==============================================================================
+R658 -- CLEAN-CORE SIGN-CATALOGUE / CODEPOINT AUDIT
+==============================================================================
+STATUS: PASS
+
+Star-bearing clean-core token occurrences: 84
+Distinct *NNN sign ids: 55
+*NNN sign occurrences: 93
+Mapped in R620: 48/55 sign ids
+Mapped occurrences: 86/93 (92.5%)
+Fully mapped star-bearing tokens: 77/84 (91.7%)
+Tokens with a genuinely unmapped sign: 7
+
+UNMAPPED R620 CROSSWALK GAPS
+  GOWc3      *809         *809
+  KH6        *347         *347
+  PH13b      *356         *356
+  PH15b      *357         *357
+  PH17a      *359         *359
+  PH17b      *360         *360
+  THEtab.6   *801         *801
+
+VERDICT
+R655's phrase 'uncatalogued *NNN sign' is too broad. Forty-eight of
+55 numbered sign ids, accounting for 86 of 93 sign occurrences and
+77 of 84 star-bearing token occurrences, already have an empirical
+stable codepoint mapping in R620. Their bottleneck is value/function,
+not sign identity. Only seven singleton signs remain outside the R620
+crosswalk. No phonetic or semantic value follows from encoding.
+==============================================================================

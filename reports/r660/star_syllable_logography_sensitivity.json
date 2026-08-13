@@ -1,0 +1,1544 @@
+{
+  "round": "r660",
+  "status": "PASS",
+  "r530_control_counts": {
+    "PHONO": 1334,
+    "NUM": 1717,
+    "LOGO": 1088,
+    "AMBIG": 1126,
+    "MIXED": 56,
+    "EXCL": 9
+  },
+  "star_syllable": {
+    "occurrences": 183,
+    "types": 146,
+    "documents": 139,
+    "sites": 27,
+    "support_groups": {
+      "TABLET": 105,
+      "NODULE": 7,
+      "ROUNDEL": 11,
+      "GRAFFITO": 1,
+      "LIB_VESSEL": 46,
+      "OTHER": 13
+    },
+    "placements": {
+      "STAR_INITIAL": 70,
+      "STAR_FINAL": 55,
+      "STAR_MEDIAL": 53,
+      "MULTIPLE_STAR": 5
+    },
+    "directly_followed_by_numeral": 79,
+    "direct_numeral_share": 0.43169398907103823
+  },
+  "variants": {
+    "R530_PRIMARY": {
+      "counts": {
+        "PHONO": 1334,
+        "NUM": 1717,
+        "LOGO": 1088,
+        "AMBIG": 1126,
+        "MIXED": 56,
+        "EXCL": 9
+      },
+      "index": 0.44921552436003304,
+      "rule": "STAR+SYLL tokens classed PHONO"
+    },
+    "STAR_SYLL_HELD_OUT": {
+      "counts": {
+        "PHONO": 1151,
+        "NUM": 1717,
+        "LOGO": 1088,
+        "AMBIG": 1126,
+        "MIXED": 239,
+        "EXCL": 9
+      },
+      "index": 0.4859312192943278,
+      "rule": "STAR+SYLL tokens excluded from LOGO/PHONO denominator"
+    },
+    "STAR_SYLL_SPLIT_1_PLUS_1": {
+      "counts": {
+        "PHONO": 1334,
+        "NUM": 1717,
+        "LOGO": 1271,
+        "AMBIG": 1126,
+        "MIXED": 56,
+        "EXCL": 9
+      },
+      "index": 0.48790786948176584,
+      "rule": "each STAR+SYLL token contributes one LOGO and one PHONO unit"
+    },
+    "STAR_SYLL_LOGO_BASED": {
+      "counts": {
+        "PHONO": 1151,
+        "NUM": 1717,
+        "LOGO": 1271,
+        "AMBIG": 1126,
+        "MIXED": 56,
+        "EXCL": 9
+      },
+      "index": 0.5247729149463254,
+      "rule": "complete STAR+SYLL token classed logogram-based/morphographic"
+    }
+  },
+  "support_table": [
+    {
+      "support_group": "TABLET",
+      "star_syll_occurrences": 105,
+      "r530_primary": 0.43387622149837135,
+      "held_out": 0.46573426573426574,
+      "split_1_plus_1": 0.47012195121951217,
+      "logo_based": 0.5022801302931597,
+      "logo": 666,
+      "phono": 869
+    },
+    {
+      "support_group": "NODULE",
+      "star_syll_occurrences": 7,
+      "r530_primary": 0.8692579505300353,
+      "held_out": 0.8913043478260869,
+      "split_1_plus_1": 0.8724137931034482,
+      "logo_based": 0.8939929328621908,
+      "logo": 246,
+      "phono": 37
+    },
+    {
+      "support_group": "ROUNDEL",
+      "star_syll_occurrences": 11,
+      "r530_primary": 0.6934306569343066,
+      "held_out": 0.753968253968254,
+      "split_1_plus_1": 0.7162162162162162,
+      "logo_based": 0.7737226277372263,
+      "logo": 95,
+      "phono": 42
+    },
+    {
+      "support_group": "SEALING",
+      "star_syll_occurrences": 0,
+      "r530_primary": 0.6,
+      "held_out": 0.6,
+      "split_1_plus_1": 0.6,
+      "logo_based": 0.6,
+      "logo": 3,
+      "phono": 2
+    },
+    {
+      "support_group": "LIB_VESSEL",
+      "star_syll_occurrences": 46,
+      "r530_primary": 0.1506849315068493,
+      "held_out": 0.1724137931034483,
+      "split_1_plus_1": 0.24574209245742093,
+      "logo_based": 0.27671232876712326,
+      "logo": 55,
+      "phono": 310
+    },
+    {
+      "support_group": "GRAFFITO",
+      "star_syll_occurrences": 1,
+      "r530_primary": 0.5,
+      "held_out": 0.5714285714285714,
+      "split_1_plus_1": 0.5555555555555556,
+      "logo_based": 0.625,
+      "logo": 4,
+      "phono": 4
+    },
+    {
+      "support_group": "OTHER",
+      "star_syll_occurrences": 13,
+      "r530_primary": 0.21348314606741572,
+      "held_out": 0.25,
+      "split_1_plus_1": 0.3137254901960784,
+      "logo_based": 0.3595505617977528,
+      "logo": 19,
+      "phono": 70
+    }
+  ],
+  "type_table": [
+    {
+      "token": "A-TA-I-*301-WA-JA",
+      "occurrences": 11,
+      "documents": 11,
+      "sites": 5,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_MEDIAL:11",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "*306-TU",
+      "occurrences": 4,
+      "documents": 4,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:4",
+      "direct_numeral_occurrences": 4
+    },
+    {
+      "token": "*86-RO",
+      "occurrences": 4,
+      "documents": 4,
+      "sites": 1,
+      "support_groups": "NODULE",
+      "placements": "STAR_INITIAL:4",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "DA-SI-*118",
+      "occurrences": 4,
+      "documents": 4,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:4",
+      "direct_numeral_occurrences": 4
+    },
+    {
+      "token": "QA-*310-I",
+      "occurrences": 4,
+      "documents": 4,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_MEDIAL:4",
+      "direct_numeral_occurrences": 4
+    },
+    {
+      "token": "*188-DU",
+      "occurrences": 3,
+      "documents": 3,
+      "sites": 1,
+      "support_groups": "NODULE;ROUNDEL;TABLET",
+      "placements": "STAR_INITIAL:3",
+      "direct_numeral_occurrences": 2
+    },
+    {
+      "token": "*28B-NU-MA-RE",
+      "occurrences": 3,
+      "documents": 3,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_INITIAL:3",
+      "direct_numeral_occurrences": 3
+    },
+    {
+      "token": "*324-DI-RA",
+      "occurrences": 3,
+      "documents": 3,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:3",
+      "direct_numeral_occurrences": 3
+    },
+    {
+      "token": "U-*325-ZA",
+      "occurrences": 3,
+      "documents": 2,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_MEDIAL:3",
+      "direct_numeral_occurrences": 3
+    },
+    {
+      "token": "U-*34-SI",
+      "occurrences": 3,
+      "documents": 2,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_MEDIAL:3",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "*306-TA-JE",
+      "occurrences": 2,
+      "documents": 2,
+      "sites": 2,
+      "support_groups": "OTHER",
+      "placements": "STAR_INITIAL:2",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "*805-MI",
+      "occurrences": 2,
+      "documents": 2,
+      "sites": 1,
+      "support_groups": "ROUNDEL",
+      "placements": "STAR_INITIAL:2",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "I-QA-*118",
+      "occurrences": 2,
+      "documents": 2,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:2",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "TE-*301",
+      "occurrences": 2,
+      "documents": 2,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:2",
+      "direct_numeral_occurrences": 2
+    },
+    {
+      "token": "U-*49",
+      "occurrences": 2,
+      "documents": 2,
+      "sites": 2,
+      "support_groups": "LIB_VESSEL;TABLET",
+      "placements": "STAR_FINAL:2",
+      "direct_numeral_occurrences": 2
+    },
+    {
+      "token": "*118-MI",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*118-MI-NA",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "*164-RI-DA",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "OTHER",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "*188-DU-SE",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "*28B-TI",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*301-NA",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "*301-SI",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "*301-U-RA",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "*301-WA",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "*304+PA-DA-*47-KU",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "MULTIPLE_STAR:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*304+PA-KU-PA",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "NODULE",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*305-RU",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*305-WA-NA",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "*306-KI-TA₂",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*306-QE-DU",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "*306-TI-KA-A-RE",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "*306-TU-JA",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*309-DA-PU",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*309-JU-KI",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*309-RI-JU",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "*309-RI-WA-JU",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*309B-*34-PU-PI",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "MULTIPLE_STAR:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*309B-KI-PU",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*309B-RI-JU",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*309C-DA-JU",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*309C-RU-KA",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*312-TA",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*312-TA₂",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "*312-TE-TE",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "*314-TA-MA",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "ROUNDEL",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "*317-QE-*353",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "MULTIPLE_STAR:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*322-RI",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*327-JU",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*328-E",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "ROUNDEL",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*333-DI-NA-SU-KA",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "ROUNDEL",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "*333-DI-SU-KA",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "ROUNDEL",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "*333-SA-MU",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "OTHER",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "*34-JU-TE-MI",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*34-TI-RI-A-DI-DA-KI-TI-PA-KU",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "OTHER",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "*355-E-*354",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "OTHER",
+      "placements": "MULTIPLE_STAR:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "*358-NI",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "*363-KE-MA-SE",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*47-KU-NA",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "*47-NU-RA-JA",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "*47-TE",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*560-RE",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*810-PI-KA",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "ROUNDEL",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "*815-PA-TA-QE",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*815-QA-PA₃",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*815-SU-PA₃-RA",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*86-KA",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*86-SI-*118-KA",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "MULTIPLE_STAR:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*86-SI-NI",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "*903-I-DU-WI",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_INITIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "A-*301",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "A-*301-KI-TA-A",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "A-*325-ZA",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "A-KU-JU-PA-*118",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "A-KU-TU-*361",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "A-NA-TI-*301-WA-JA",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "OTHER",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "A-SA-SA-*802-ME",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "A-SI-*118",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "A-SU-MI-*118",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "A-TA-*350",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "A-TA-I-*301-DE-KA",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "A-TA-I-*301-WA-E",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "A-TO-*349-TO-I",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "DA-*118",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "OTHER",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "DA-DU-*301",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "OTHER",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "DA-RU-*329",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "DA-U-*49",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "DI-*306",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "ROUNDEL",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "DU-*314-RE",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "E-*301",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "NODULE",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "E-*82",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "I-*308",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "I-*331",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "I-*47",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "I-KU-JU-TI-*28B",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "JA-*304",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "JA-*345",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "JA-DI-KI-TE-TE-*307-PU₂-RE",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "JA-TA-I-*301-U-JA",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "JA-TI-*321",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "KA-*305",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "KA-*314-SI",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "ROUNDEL",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "KA-RI-*310-I",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "KI-*310",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "KI-*310-RE",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "KI-DE-MA-*323-NA",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "KU-*305",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "KU-*321",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "MA-*321",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "MU-*312",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "NA-MA-MA-TI-TI-*904",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "GRAFFITO",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "NA-TU-*301-NE",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "OTHER",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "NU-DU-*331",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "PA-*342-I",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "PA₃-*188",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "PA₃-SI-*47",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "PI-*310-A",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "PI-*314",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "PI-*34-TE",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "PU-NI-KA-*363",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "QA-*118",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "QA-*118-RA-RE",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "QA-*118-SA",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "QA-*305",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "QA-MI-*47-NA-RA",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "OTHER",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "RA-*164-TI",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "RA-*314-RA",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "ROUNDEL",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "RE-*86",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "RI-*305",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "RI-QE-TI-A-SA-SA-RA-*325",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "OTHER",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "RU-PI-*305-MI",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "SA-*301-RI",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "SA-*323-MI",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "SE-*305",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "SI+ME-KI-*118",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "SI+TA2-*304",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "SI-*516",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "SI-*805-MI",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "SI-DU-*34-KU-MI",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "SI-SI-ZA-NE-*310",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "OTHER",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "SU-PU₂-*188",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "TA-NA-I-*301-TI",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "TA-NA-I-*301-U-TI-NU",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 0
+    },
+    {
+      "token": "TO-*49-RE",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_MEDIAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "WA-*362",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "LIB_VESSEL",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 1
+    },
+    {
+      "token": "ZA-*321",
+      "occurrences": 1,
+      "documents": 1,
+      "sites": 1,
+      "support_groups": "TABLET",
+      "placements": "STAR_FINAL:1",
+      "direct_numeral_occurrences": 0
+    }
+  ],
+  "stable_major_support_rank_order": true,
+  "major_support_rank_orders": [
+    [
+      "NODULE",
+      "ROUNDEL",
+      "TABLET",
+      "OTHER",
+      "LIB_VESSEL"
+    ],
+    [
+      "NODULE",
+      "ROUNDEL",
+      "TABLET",
+      "OTHER",
+      "LIB_VESSEL"
+    ],
+    [
+      "NODULE",
+      "ROUNDEL",
+      "TABLET",
+      "OTHER",
+      "LIB_VESSEL"
+    ],
+    [
+      "NODULE",
+      "ROUNDEL",
+      "TABLET",
+      "OTHER",
+      "LIB_VESSEL"
+    ]
+  ],
+  "all_support_rank_orders": [
+    [
+      "NODULE",
+      "ROUNDEL",
+      "SEALING",
+      "GRAFFITO",
+      "TABLET",
+      "OTHER",
+      "LIB_VESSEL"
+    ],
+    [
+      "NODULE",
+      "ROUNDEL",
+      "SEALING",
+      "GRAFFITO",
+      "TABLET",
+      "OTHER",
+      "LIB_VESSEL"
+    ],
+    [
+      "NODULE",
+      "ROUNDEL",
+      "SEALING",
+      "GRAFFITO",
+      "TABLET",
+      "OTHER",
+      "LIB_VESSEL"
+    ],
+    [
+      "NODULE",
+      "ROUNDEL",
+      "GRAFFITO",
+      "SEALING",
+      "TABLET",
+      "OTHER",
+      "LIB_VESSEL"
+    ]
+  ],
+  "small_n_order_note": "GRAFFITO crosses SEALING only in the LOGO_BASED variant; both are small-N.",
+  "verdict": "R530_POINT_INDEX_SENSITIVE_MAJOR_REGISTER_GRADIENT_STABLE_SMALL_N_ORDER_CHANGES",
+  "promotion": "NONE; methodological sensitivity only"
+}

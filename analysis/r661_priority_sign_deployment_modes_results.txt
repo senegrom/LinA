@@ -1,0 +1,29 @@
+==============================================================================
+R661 -- FULL-CORPUS DEPLOYMENT MODES OF PRIORITY NUMBERED SIGNS
+==============================================================================
+STATUS: PASS
+
+Exact hyphen segments are counted; '+' ligatures are not decomposed.
+All seven signs retain stable unique R620 codepoint mappings.
+
+  sign    stand  initial medial final  types docs sites supports  class
+  *301      238        6     22     8     23  272    16        8  DUAL_DEPLOYMENT_MOBILE_SIGN_CANDIDATE
+  *118        3        2      3    18     18   24     7        3  DUAL_DEPLOYMENT_MOBILE_SIGN_CANDIDATE
+  *306        7       12      0     3     12   21     4        3  DUAL_DEPLOYMENT_MOBILE_SIGN_CANDIDATE
+  *47         2        3      2     2      8    9     6        5  DUAL_DEPLOYMENT_MOBILE_SIGN_CANDIDATE
+  *314        1        1      3     1      6    6     4        3  WORD_MOBILE_WITH_SINGLE_STANDALONE_CANDIDATE
+  *805        0        3      1     0      3    4     1        2  SUPPORT_RESTRICTED_WORD_BASE_CANDIDATE
+  *333        0        3      0     0      3    3     2        2  WORD_BOUND_INITIAL_BASE_CANDIDATE
+
+ADJUDICATION
+*301, *306, *118 and *47 are securely dual-deployment at the canonical
+transliteration/codepoint level: each occurs standalone and inside several
+multi-sign expressions over multiple documents and positions. *314 is
+word-mobile with one standalone occurrence. *333 is an initial word-bound
+base; *805 is a support/site-restricted word base.
+
+This does not decide among phonographic/logographic polyvalence, a
+morphographic classifier, a logographic base with syllabic adjuncts, or
+over-normalised palaeographic homographs. P40 makes that distinction a
+future plate-collation test. All seven values remain unknown.
+==============================================================================

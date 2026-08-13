@@ -1,0 +1,44 @@
+==============================================================================
+R662 -- HELD-OUT DEPLOYMENT CLASSIFIER FOR PRIORITY *NNN SIGNS
+==============================================================================
+
+Controls: 57 syllabograms; 9 named logograms;
+minimum 5 corpus sign occurrences.
+Features: 17 deployment rates; generic *NNN signs excluded from training.
+
+LEAVE-ONE-SIGN-OUT CALIBRATION
+  balanced accuracy: 0.918129
+  confusion: syll->syll 54; syll->logo 3; logo->logo 8; logo->syll 1
+  label-permutation p (10,000): 0.00009999
+  null mean / 95th percentile: 0.492744 / 0.663743
+  95th-percentile control-domain distance: 5.900263
+  held-out errors: NI, QA2, QI, AROM
+
+TARGETS
+  *301  n=290  margin=-1.267  boot-logo=0.000  margin95=[-1.422,-1.121]  OOD=1.000  OUT_OF_DISTRIBUTION_ABSTAIN
+  *306  n= 23  margin=+0.039  boot-logo=0.523  margin95=[-1.277,+1.597]  OOD=0.001  IN_DISTRIBUTION_AMBIGUOUS
+  *118  n= 26  margin=-1.420  boot-logo=0.005  margin95=[-2.375,-0.262]  OOD=0.000  SYLLABOGRAM_CONTROL_LIKE_DEPLOYMENT
+  *314  n=  6  margin=-1.053  boot-logo=0.051  margin95=[-1.814,+0.269]  OOD=0.739  OUT_OF_DISTRIBUTION_ABSTAIN
+  *47   n=  9  margin=-1.461  boot-logo=0.167  margin95=[-2.958,+1.093]  OOD=0.123  IN_DISTRIBUTION_AMBIGUOUS
+  *333  n=  3  margin=-1.671  boot-logo=0.000  margin95=[-1.995,-0.608]  OOD=1.000  OUT_OF_DISTRIBUTION_ABSTAIN
+  *805  n=  4  margin=-1.163  boot-logo=0.000  margin95=[-2.305,-0.744]  OOD=1.000  OUT_OF_DISTRIBUTION_ABSTAIN
+
+ADJUDICATION
+  Only *118 passes the registered target gate, and only at the level
+  SYLLABOGRAM-CONTROL-LIKE DEPLOYMENT. It remains compatible with a
+  phonographic sign, a bound morphographic element, or a polyvalent
+  sign. *306 and *47 are in-domain but ambiguous. *301, *314, *333,
+  and *805 are outside the calibrated control domain and are not forced
+  into either class.
+
+  The control errors are themselves instructive: NI, QA2, and QI are
+  syllabogram-inventory signs whose corpus deployment looks logographic.
+  Therefore this instrument classifies use, not intrinsic sign type.
+
+FIREWALL
+  No sound value, gloss, lexical READ, named morpheme, or affiliation
+  claim is promoted.
+
+==============================================================================
+END OF R662 RESULTS
+==============================================================================

@@ -1,0 +1,267 @@
+{
+  "round": "r662",
+  "status": "SCORED",
+  "controls": {
+    "minimum_occurrences": 5,
+    "syllabograms": [
+      "A",
+      "AU",
+      "DA",
+      "DE",
+      "DI",
+      "DU",
+      "E",
+      "I",
+      "JA",
+      "JE",
+      "JU",
+      "KA",
+      "KE",
+      "KI",
+      "KO",
+      "KU",
+      "MA",
+      "ME",
+      "MI",
+      "MU",
+      "NA",
+      "NE",
+      "NI",
+      "NU",
+      "O",
+      "PA",
+      "PA3",
+      "PI",
+      "PO",
+      "PU",
+      "PU2",
+      "QA",
+      "QA2",
+      "QE",
+      "QI",
+      "RA",
+      "RA2",
+      "RE",
+      "RI",
+      "RO",
+      "RU",
+      "SA",
+      "SE",
+      "SI",
+      "SU",
+      "TA",
+      "TA2",
+      "TE",
+      "TI",
+      "TO",
+      "TU",
+      "U",
+      "WA",
+      "WI",
+      "ZA",
+      "ZE",
+      "ZU"
+    ],
+    "named_logograms": [
+      "AROM",
+      "CAP",
+      "CYP",
+      "GRA",
+      "HIDE",
+      "OLE",
+      "OLIV",
+      "VIN",
+      "VIR"
+    ],
+    "feature_names": [
+      "standalone",
+      "plus",
+      "initial_multi",
+      "medial_multi",
+      "final_multi",
+      "followed_num",
+      "preceded_num",
+      "line_initial",
+      "line_final",
+      "support_TABLET",
+      "support_NODULE",
+      "support_ROUNDEL",
+      "support_LIB_VESSEL",
+      "support_OTHER",
+      "support_SEALING",
+      "support_GRAFFITO",
+      "mean_units"
+    ]
+  },
+  "held_out_validation": {
+    "balanced_accuracy": 0.9181286549707601,
+    "confusion": {
+      "true_syll_pred_syll": 54,
+      "true_syll_pred_logo": 3,
+      "true_logo_pred_syll": 1,
+      "true_logo_pred_logo": 8
+    },
+    "permutations": 10000,
+    "permutation_p": 9.999000099990002e-05,
+    "null_mean": 0.492743567251462,
+    "null_95": 0.6637426900584795,
+    "control_errors": [
+      {
+        "sign": "NI",
+        "true_inventory_class": "SYLLABOGRAM",
+        "true": 0.0,
+        "predicted": 1.0,
+        "distance_syllabogram": 3.4499512538933366,
+        "distance_named_logogram": 3.4388731973984625,
+        "margin_logogram_positive": 0.011078056494874033,
+        "minimum_distance": 3.4388731973984625
+      },
+      {
+        "sign": "QA2",
+        "true_inventory_class": "SYLLABOGRAM",
+        "true": 0.0,
+        "predicted": 1.0,
+        "distance_syllabogram": 7.496461302001319,
+        "distance_named_logogram": 5.943647289376767,
+        "margin_logogram_positive": 1.5528140126245518,
+        "minimum_distance": 5.943647289376767
+      },
+      {
+        "sign": "QI",
+        "true_inventory_class": "SYLLABOGRAM",
+        "true": 0.0,
+        "predicted": 1.0,
+        "distance_syllabogram": 8.210291612619308,
+        "distance_named_logogram": 7.445850828443251,
+        "margin_logogram_positive": 0.764440784176057,
+        "minimum_distance": 7.445850828443251
+      },
+      {
+        "sign": "AROM",
+        "true_inventory_class": "NAMED_LOGOGRAM",
+        "true": 1.0,
+        "predicted": 0.0,
+        "distance_syllabogram": 3.194090473502887,
+        "distance_named_logogram": 5.5887676116516465,
+        "margin_logogram_positive": -2.3946771381487593,
+        "minimum_distance": 3.194090473502887
+      }
+    ],
+    "ood_threshold_95": 5.900263174652905
+  },
+  "targets": [
+    {
+      "sign": "*301",
+      "occurrences": 290,
+      "predicted": 0,
+      "distance_syllabogram": 7.947782540742446,
+      "distance_named_logogram": 9.214337168420132,
+      "margin_logogram_positive": -1.266554627677686,
+      "minimum_distance": 7.947782540742446,
+      "bootstrap_logogram_share": 0.0,
+      "bootstrap_margin_95": [
+        -1.4219245467440758,
+        -1.1210604557786588
+      ],
+      "bootstrap_ood_share": 1.0,
+      "verdict": "OUT_OF_DISTRIBUTION_ABSTAIN"
+    },
+    {
+      "sign": "*306",
+      "occurrences": 23,
+      "predicted": 1,
+      "distance_syllabogram": 3.7120639511797475,
+      "distance_named_logogram": 3.6727799174934965,
+      "margin_logogram_positive": 0.039284033686250996,
+      "minimum_distance": 3.6727799174934965,
+      "bootstrap_logogram_share": 0.523,
+      "bootstrap_margin_95": [
+        -1.277054867037431,
+        1.597380809286612
+      ],
+      "bootstrap_ood_share": 0.0005,
+      "verdict": "IN_DISTRIBUTION_AMBIGUOUS"
+    },
+    {
+      "sign": "*118",
+      "occurrences": 26,
+      "predicted": 0,
+      "distance_syllabogram": 3.3448561602281335,
+      "distance_named_logogram": 4.7649169067984785,
+      "margin_logogram_positive": -1.420060746570345,
+      "minimum_distance": 3.3448561602281335,
+      "bootstrap_logogram_share": 0.0055,
+      "bootstrap_margin_95": [
+        -2.3751092356120336,
+        -0.2618630784218309
+      ],
+      "bootstrap_ood_share": 0.0,
+      "verdict": "SYLLABOGRAM_CONTROL_LIKE_DEPLOYMENT"
+    },
+    {
+      "sign": "*314",
+      "occurrences": 6,
+      "predicted": 0,
+      "distance_syllabogram": 6.986695678652348,
+      "distance_named_logogram": 8.03936875018468,
+      "margin_logogram_positive": -1.0526730715323325,
+      "minimum_distance": 6.986695678652348,
+      "bootstrap_logogram_share": 0.0515,
+      "bootstrap_margin_95": [
+        -1.814134764781234,
+        0.2690185193432013
+      ],
+      "bootstrap_ood_share": 0.7385,
+      "verdict": "OUT_OF_DISTRIBUTION_ABSTAIN"
+    },
+    {
+      "sign": "*47",
+      "occurrences": 9,
+      "predicted": 0,
+      "distance_syllabogram": 3.0446218461336874,
+      "distance_named_logogram": 4.505993296534911,
+      "margin_logogram_positive": -1.461371450401224,
+      "minimum_distance": 3.0446218461336874,
+      "bootstrap_logogram_share": 0.1665,
+      "bootstrap_margin_95": [
+        -2.957692844900887,
+        1.0929375295639199
+      ],
+      "bootstrap_ood_share": 0.1235,
+      "verdict": "IN_DISTRIBUTION_AMBIGUOUS"
+    },
+    {
+      "sign": "*333",
+      "occurrences": 3,
+      "predicted": 0,
+      "distance_syllabogram": 11.601077095735064,
+      "distance_named_logogram": 13.272196471418717,
+      "margin_logogram_positive": -1.6711193756836522,
+      "minimum_distance": 11.601077095735064,
+      "bootstrap_logogram_share": 0.0,
+      "bootstrap_margin_95": [
+        -1.9947491498549912,
+        -0.6077418831193384
+      ],
+      "bootstrap_ood_share": 1.0,
+      "verdict": "OUT_OF_DISTRIBUTION_ABSTAIN"
+    },
+    {
+      "sign": "*805",
+      "occurrences": 4,
+      "predicted": 0,
+      "distance_syllabogram": 11.199192064714278,
+      "distance_named_logogram": 12.361892610554866,
+      "margin_logogram_positive": -1.162700545840588,
+      "minimum_distance": 11.199192064714278,
+      "bootstrap_logogram_share": 0.0,
+      "bootstrap_margin_95": [
+        -2.304819674199514,
+        -0.7442912786023168
+      ],
+      "bootstrap_ood_share": 1.0,
+      "verdict": "OUT_OF_DISTRIBUTION_ABSTAIN"
+    }
+  ],
+  "promotion_firewall": "Deployment similarity only. No phonetic value, semantic class, lexical READ, named morpheme, or language affiliation."
+}

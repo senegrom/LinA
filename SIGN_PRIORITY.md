@@ -1,0 +1,31 @@
+# NUMBERED-SIGN PRIORITY — R658/R659
+
+The clean frontier is not blocked uniformly. R620 already codepoint-maps 
+48 of its 55 numbered sign IDs. The first priority is therefore value and 
+function for recurrent mapped signs; only seven singleton signs still need 
+basic crosswalk completion.
+
+## High-burden mapped signs
+
+| sign | clean tokens | corpus aligned occurrences | sites | supports | positions | class |
+|---|---:|---:|---:|---:|---|---|
+| `*301` | 12 | 263 | 8 | 7 | FINAL, INITIAL, MEDIAL | MOBILE_COMPOSITIONAL_SIGN_CANDIDATE |
+| `*306` | 6 | 12 | 3 | 3 | FINAL, INITIAL | MOBILE_COMPOSITIONAL_SIGN_CANDIDATE |
+| `*118` | 5 | 18 | 5 | 3 | FINAL, INITIAL | MOBILE_COMPOSITIONAL_SIGN_CANDIDATE |
+| `*314` | 4 | 4 | 3 | 2 | INITIAL, MEDIAL | MOBILE_COMPOSITIONAL_SIGN_CANDIDATE |
+| `*333` | 3 | 3 | 2 | 2 | INITIAL | INITIAL_COMPOSITIONAL_BASE_CANDIDATE |
+| `*47` | 3 | 5 | 3 | 3 | FINAL, MEDIAL, SOLE | MOBILE_COMPOSITIONAL_SIGN_CANDIDATE |
+| `*805` | 3 | 3 | 1 | 1 | INITIAL | SUPPORT_RESTRICTED_LABEL_BASE_CANDIDATE |
+
+The top ten mapped signs occur in **42 of 84** star-bearing clean-core 
+token occurrences. Securing their values or broad functions would give at 
+least one internal anchor to half of that frontier; it would not by itself 
+translate those tokens.
+
+### True R620 crosswalk gaps
+
+`*347`, `*356`, `*357`, `*359`, `*360`, `*801`, `*809`.
+
+All seven are singleton gaps. They are the material best suited to RILA-S1 
+sign tables and plate collation. The recurrent mapped signs are instead 
+suited to distributional, allographic and biscriptal testing.
