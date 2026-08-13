@@ -8,7 +8,7 @@ visualisations, and git history. Do not mass-renumber or move them.
 
 - Historical scientific analysis: `r001`–`r573`.
 - Maintenance-only git-log interval: project rounds 574–616.
-- New-evidence and controlled follow-up programme: `r617`–`r655`, with
+- New-evidence and controlled follow-up programme: `r617`–`r663`, with
   `r622` unused, `r623`/`r624` results whose original scripts were not
   recovered from the stalled CI batch, and parallel registered scripts under
   `r625`–`r628`.
@@ -72,7 +72,15 @@ standard library.
 | `r652` | Master correction queue + live-prediction register (reports/queue/); stroke-edit typology for the five pending numerals |
 | `r653` | CORPUS_TRANSLATION.md edition 4: one adopted edition-anchored correction (HT119 67→68) + source-trust annotation layer (203 records); folds the r654 consensus decision into the readable flagship |
 | `r654` | Consensus-edition branch merged as apparatus (three surfaces; 1 adopted change = the edition-4 HT119 adoption; 0 grade moves); merge review + repairs in `reports/r654/`; blob packaging removed — sources committed plain, hashes preserved; interpretive revision 1 neutralizes the legacy ≈-gloss family (88 entries, 26 records) |
-| `r655` | CLEAN_CORE.md: the 93-token remaining frontier on one page; finding — 84/93 are uncatalogued `*NNN` signs, 0 multi-sign word candidates (palaeography, not a bilingual) |
+| `r655` | CLEAN_CORE.md: the 93-token remaining frontier on one page; finding — 84/93 bear `*NNN` signs, 0 multi-sign word candidates (palaeography, not a bilingual); the "uncatalogued"/"hapax" descriptions are corrected by `r656`/`r658` |
+| `r656` | Recurrence correction: r559's flag is frequency ≥ 3, so "open" ≠ hapax; 93 clean-core occurrences = 85 exact types (77 hapax, 8 frequency-2) |
+| `r657` | The seven independent repeats are perfectly support-stable (exact tail 45/135,135 ≈ 1/3,003); support-conditioned low-frequency label candidates, all still OPAQUE; P38 |
+| `r658` | Sign-catalogue audit: the frontier is unvalued, not uncatalogued — r620 maps 48/55 sign IDs and 86/93 occurrences; 77/84 tokens fully mapped; seven true crosswalk gaps |
+| `r659` | Numbered-sign ecology and priority ranking for the mapped high-burden signs; P39 |
+| `r660` | Logography-index sensitivity: r530's 0.4492 spans 0.486–0.525 under transparent alternatives; the support gradient is stable, the point estimate is not |
+| `r661` | Full-corpus deployment modes for the seven priority signs (mobile compositional / initial base / support-restricted); P40 |
+| `r662` | Held-out sign-deployment classifier (balanced accuracy 0.918, permutation p = 0.0001): only `*118` is in-domain, as syllabogram-control-like deployment — not a sound value |
+| `r663` | `*118` dossier: DUAL_DEPLOYMENT_CONFIRMED / PRODUCTIVE_SUFFIX_NOT_IDENTIFIED (terminal-stem p = 0.99; repeated-form p = 0.085); P41/P42 |
 
 The canonical synthesis remains [`../STATE.md`](../STATE.md). R648–R651 produce
 no promotion and are summarized in

@@ -8,14 +8,14 @@ entry point for maintained code and new analysis rounds.
 ## Current numbering
 
 - **Scientific analysis ledger:** historical scripts through `r573`, followed by
-  external-evidence and controlled follow-up work `r617`–`r655` (with
+  external-evidence and controlled follow-up work `r617`–`r663` (with
   intentional gaps and some round numbers containing parallel registered tests).
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
   generated surfaces, and audits without adding scientific scripts.
 - The numbering gap is intentional; old scientific filenames remain stable
   citation addresses.
 
-## Current r617–r655 outcome
+## Current r617–r663 outcome
 
 - `r617`: the pinned public source contains no new records relative to the
   committed 1,721-record snapshot; it supplies six transcription corrections,
@@ -158,10 +158,22 @@ entry point for maintained code and new analysis rounds.
 - `r655`: `CLEAN_CORE.md` renders the 93 clean-core residue tokens (r646)
   as the whole remaining linguistic frontier on one page — each with its
   full administrative line context and shape. Key finding: the frontier
-  is barely lexical — 84/93 bear an uncatalogued `*NNN` sign (a
-  palaeography/sign-catalogue problem), 0 are multi-sign word candidates;
-  the standing unlock is a completed sign catalogue (RILA-S1 tables), not
-  a bilingual. Every token stays OPAQUE.
+  is barely lexical — 84/93 bear a numbered `*NNN` sign (a palaeography
+  problem), 0 are multi-sign word candidates; the standing unlock is
+  plate-level sign adjudication (RILA-S1 tables), not a bilingual. Every
+  token stays OPAQUE.
+- `r656`–`r663`: correct two r655/r646 descriptions and classify sign
+  deployment. "Open" meant *below r559's recurrence threshold of 3*, not
+  hapax — the 93 occurrences are 85 types, and the 7 independent repeats
+  are perfectly support-stable (≈ 1/3,003; P38). The frontier is
+  **unvalued, not uncatalogued**: r620 maps 48/55 sign IDs, leaving
+  77/84 tokens fully mapped and 7 true gaps (P39/P40). A held-out
+  classifier (balanced accuracy 0.918, permutation p = 0.0001) admits
+  only `*118`, as syllabogram-control-like *deployment* — not a sound
+  value; `*118` closes DUAL_DEPLOYMENT_CONFIRMED /
+  PRODUCTIVE_SUFFIX_NOT_IDENTIFIED (P41/P42). r530's logography index
+  must be reported as the band 0.486–0.525. Surfaces:
+  `CLEAN_CORE_RECURRENCE.md`, `SIGN_PRIORITY.md`, `STAR118_DOSSIER.md`.
 - `r644`: the LB name-slot homograph screen systematizes the proper-name
   channel (the one reading-adjacent route needing no bilingual). Aggregate
   personal-name-slot enrichment is NULL (p = 0.47 vs the 41.3% base rate),
@@ -190,7 +202,7 @@ entry point for maintained code and new analysis rounds.
   reconciled; overlay in `data/provenance/r647_sigla_gap_overlay.tsv`.
 
 The core r573 coverage and affiliation statements are unchanged. Full outputs
-are the numbered `analysis/r617_*` through `analysis/r655_*` ledger (with the
+are the numbered `analysis/r617_*` through `analysis/r663_*` ledger (with the
   declared gaps), machine-readable companions under `reports/`, and batch
   summaries under `reports/batches/`.
 
@@ -203,7 +215,7 @@ are the numbered `analysis/r617_*` through `analysis/r655_*` ledger (with the
 3. [`docs/CORPUS_PROVENANCE.md`](docs/CORPUS_PROVENANCE.md) — source granularity,
    RILA-S1 status, and identifier policy.
 4. [`docs/DECIPHERMENT_ROADMAP.md`](docs/DECIPHERMENT_ROADMAP.md) — what
-   `r617`–`r655` implement and which evidence remains blocked.
+   `r617`–`r663` implement and which evidence remains blocked.
 5. [`CONTRIBUTING.md`](CONTRIBUTING.md) — evidence and reproducibility gates.
 
 ## Maintained commands
