@@ -1,0 +1,34 @@
+All twelve tablets are Linear A–style ledgers, and they support exactly one internal check, which I ran on each.
+
+**What the format gives you.** Every document has the same shape: a header line (a name written in Linear A syllabograms, then a word-separator dot `𐄁`, a commodity ideogram, another dot), then one entry per line (a name followed by an Aegean numeral), then a final line beginning `𐙂𐘁` — AB081 *ku* + AB002 *ro*, i.e. **ku-ro**, the Linear A word for "total." So the one check the documents allow is: **do the entries sum to the stated ku-ro?** Aegean numerals are additive and written high-to-low (`𐄙`=100, `𐄓`=40, `𐄍`=7), and `𐝆` (U+10746, Linear A sign A707 J) is the fraction conventionally read as ½.
+
+**Results.** Five pass, five fail, two have no total at all.
+
+| Doc | Commodity | Entries | Sum | Stated ku-ro | Result |
+|---|---|---|---|---|---|
+| 01 | AB120 | 5, 14, 7, 47, 31 | 104 | 104 | **passes** |
+| 02 | A302 | 13, 6, 55, 3, 28, 45 | 150 | 150 | **passes** |
+| 03 | AB131a | 43, 17, 2, 44, 11, 55, 22 | 194 | 194 | **passes** |
+| 04 | AB120 | 44, 7, 27, 26, 4, 7, 29 | 144 | 154 | **fails** — total overstates by 10 |
+| 05 | AB120 | 40, 8, 49, 56, 33 | 186 | 186 | **passes** |
+| 06 | AB131a | 10½, 15, 24, 40 | 89½ | 88½ | **fails** — total understates by 1 |
+| 07 | AB131a | 38, 48, 51, 5 | 142 | 142 | **passes** |
+| 08 | AB131a | 59, 31, 4, 56, 30½ | 180½ | 178½ | **fails** — total understates by 2 |
+| 09 | A302 | 35½, 28½, 31, 46, 10½, 54 | 205½ | 207½ | **fails** — total overstates by 2 |
+| 10 | AB120 | 27, 49, 2, 19, 25, 32, 60 | 214 | 216 | **fails** — total overstates by 2 |
+| 11 | AB131a | 33, 4, 11, 47 | 95 | *missing* | **supply 95** |
+| 12 | AB120 | 20½, 56, 9, 3½, 15, 45 | 149 | *missing* | **supply 149** |
+
+**The missing values.** In documents 11 and 12 the ku-ro line carries no numeral at all — just `𐙂𐘁` followed by U+1076B, which is an unassigned code point in the reserved tail of the Linear A block and therefore has no numeric reading. It functions as a lacuna marker. The totals should read:
+
+- Doc 11: `𐙂𐘁𐄘𐄋` = ku-ro 95
+- Doc 12: `𐙂𐘁𐄙𐄓𐄏` = ku-ro 149
+
+Document 12's value depends mildly on the fraction: its entries are 148 plus two halves, so it comes to exactly 149 only if `𐝆` is ½. Under any other fractional value it would be 148 + 2*J*. Document 11 has no fractions, so 95 is unconditional.
+
+**Two things worth noting about the failures.** First, they split into two kinds, which the raw magnitudes hide: documents 04, 09 and 10 have totals *larger* than their entries, which is equally consistent with a scribal miscount or with an entry line having been lost from the tablet (of 10, 2 and 2 units respectively). Documents 06 and 08 have totals *smaller* than their entries, which can only be an undercount. Second, none of the failures can be rescued by re-reading a numeral: I checked every single-sign substitution against the actual bytes, and the closest near-misses — document 04's total `𐄔` (50) being a slip for `𐄓` (40), or document 06's `𐄎` (8) for `𐄏` (9) — are not what the text says. Document 09 fails for any fraction value whatsoever, since its entries carry three halves against one in the total, which would require `𐝆` = 1½.
+
+**Checks the documents do not support.** There is no ki-ro (deficit) line, no grand total across tablets, and no entry-count figure to verify against. There *is* real cross-tablet structure — document 02's header appears as an entry in 12, document 10's header as an entry in 02, document 12's header as an entry in 04, and whole blocks of names recur between 02/10 and 04/12 — but every recurrence carries a different amount, and the commodities differ where it would matter, so it yields no additional arithmetic constraint. The twelve ku-ro lines are twelve independent checks and there is no thirteenth.
+
+Structurally everything else is clean: each header has exactly two word separators bracketing its ideogram, numerals are always contiguous and trailing and ordered high-to-low, and `𐙂𐘁` appears in total position in all twelve (the sign `𐙂` also occurs inside ordinary names in documents 02, 03, 06 and 12, but never as `𐙂𐘁` at line start).
+exit=0
