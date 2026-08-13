@@ -27,8 +27,15 @@ data/intake/rila_s1_private/*.pdf
 *-Dandelion.*
 *-DESKTOP-*.*
 
-# R654 rebuild-only derivatives (commit policy: rebuild from the
-# hash-locked generator; sizes/hashes ledgered in analysis/r654_*_results.txt)
+# R654 rebuild-only derivatives. The safe wrapper writes the complete browser,
+# sidecars, consensus tables and reports into this one ignored tree.
 artifacts/r654/
 data/consensus/
 reports/consensus/
+
+# Active dialogue prompt/key surfaces are generated locally. Exact surfaces
+# used in a run are frozen under experiments/linear_a_dialogue/runs/<date>/.
+experiments/linear_a_dialogue/PROMPT_CORPUS.md
+experiments/linear_a_dialogue/KEY_DO_NOT_SHOW.md
+experiments/linear_a_dialogue/MESSAGE_PURE.txt
+experiments/linear_a_dialogue/MESSAGE_INDEXED.txt

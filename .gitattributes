@@ -1,7 +1,8 @@
 # Byte-exact, hash-gated frozen inputs and pinned sources.
-# generate() and the R654 tests verify these files by SHA-256 of their raw
-# bytes; EOL conversion on checkout would break the gates on fresh clones.
+# Generators and tests verify these files by SHA-256 or Git blob identity;
+# EOL conversion on checkout would break the gates on fresh clones.
 CORPUS_TRANSLATION_R573.md -text
 data/interpretive/r653_interpretive_records.json -text
 analysis/r654_consensus_translation_data.py -text
 analysis/r654_consensus_translation_edition.py -text
+analysis/r654_consensus_translation_edition_source.txt -text
