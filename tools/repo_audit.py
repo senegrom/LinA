@@ -303,6 +303,8 @@ def audit_absolute_paths(root: Path) -> list[Finding]:
     findings: list[Finding] = []
     legacy_files = 0
     legacy_hits = 0
+    run_record_files = 0
+    run_record_hits = 0
 
     for path in sorted(_iter_python_files(root)):
         text = _read_text(path)
@@ -315,6 +317,13 @@ def audit_absolute_paths(root: Path) -> list[Finding]:
         if rel.parts and rel.parts[0] == "analysis":
             legacy_files += 1
             legacy_hits += len(hits)
+            continue
+        # experiments/*/runs/ hold verbatim transcripts of what a model wrote
+        # in a recorded session; like the frozen analysis archive, they must
+        # not be rewritten to satisfy path style.
+        if rel.parts[0] == "experiments" and "runs" in rel.parts:
+            run_record_files += 1
+            run_record_hits += len(hits)
             continue
         for line, excerpt in hits:
             findings.append(
@@ -337,6 +346,19 @@ def audit_absolute_paths(root: Path) -> list[Finding]:
                     f"{legacy_hits} machine-specific path occurrence(s) in "
                     f"{legacy_files} frozen archive script(s); preserve the "
                     "record, but require repo-relative paths in new rounds"
+                ),
+            )
+        )
+    if run_record_files:
+        findings.append(
+            Finding(
+                "NOTE",
+                "RUN_RECORD_ABSOLUTE_PATHS",
+                "experiments",
+                (
+                    f"{run_record_hits} machine-specific path occurrence(s) in "
+                    f"{run_record_files} archived run-transcript script(s) under "
+                    "experiments/*/runs/; verbatim records, not maintained code"
                 ),
             )
         )
