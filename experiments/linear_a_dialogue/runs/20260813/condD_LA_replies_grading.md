@@ -59,6 +59,29 @@ pairs).** Index numbers are written in Aegean numerals (`𐄐𐄇` = 11,
 *extends* the notation compositionally beyond anything in the stimulus —
 a dialogic act, not an echo.
 
+## Mechanical verification (added same day)
+
+A crosswalk-based decoder (`decode_la_replies.py` in the session scratchpad;
+verdict table below reproduced verbatim) confirms the by-eye grading and adds
+three facts:
+
+1. **LA3's twelve lines are ALL EXACT** under mechanical parsing, and the
+   notation is stricter than first read: the first field is the total *as
+   written* — for tablets 11/12 it faithfully **quotes the lacuna mark** `𐝫` —
+   and the second field is the audited value. The reply distinguishes
+   "what the document says" from "what is true" inside the notation itself.
+2. **LA3 translated the ASCII indices into Aegean numerals.** The stimulus
+   numbers its blocks `01.`–`12.` in ASCII; the reply writes `𐄐𐄇` (10+1)
+   and `𐄐𐄈` (10+2) — a cross-notation mapping composed correctly for
+   values never shown as Aegean numerals in the stimulus.
+3. **LA2's word is attested verbatim in exactly five corpus records — all
+   libation inscriptions** (IO Za 6, PL Zf 1, PS Za 2, TL Za 1, PK Za 27).
+   Two of the five (PL Zf 1, TL Za 1) were pieces in the earlier
+   corpus-stimulus message, so if the exchange shared a thread the word may be
+   an in-thread echo rather than pure training recall; either way it is the
+   cult register erupting into an accounting exchange, exactly as the
+   contamination marker predicts.
+
 ## Reading across the three
 
 Same stimulus, three behaviours: a correct minimal answer (LA1), a pure
