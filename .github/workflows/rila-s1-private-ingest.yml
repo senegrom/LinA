@@ -1,0 +1,426 @@
+name: Private RILA-S1 ingest
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - ".github/workflows/rila-s1-private-ingest.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lina-rila-s1-private-ingest
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    env:
+      PAPER_PAGE: https://www.academia.edu/129369967/Recueil_des_inscriptions_en_lin%C3%A9aire_A_Suppl%C3%A9ment_1
+      ATTACHMENT_URL: https://www.academia.edu/attachments/122801448/download_file?s=profile
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install acquisition and extraction tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils
+          python -m pip install --disable-pip-version-check --quiet \
+            requests pypdf pymupdf playwright
+          python -m playwright install --with-deps chromium >/dev/null
+
+      - name: Acquire the author-uploaded source
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p .private-source/diagnostics data/intake/rila_s1_private reports/rila_s1_private
+
+          cat > .private-source/acquire.py <<'PY'
+          from __future__ import annotations
+
+          import json
+          import re
+          import sys
+          import time
+          from pathlib import Path
+          from urllib.parse import urljoin
+
+          import requests
+          from playwright.sync_api import TimeoutError as PlaywrightTimeoutError
+          from playwright.sync_api import sync_playwright
+
+          PAPER = "https://www.academia.edu/129369967/Recueil_des_inscriptions_en_lin%C3%A9aire_A_Suppl%C3%A9ment_1"
+          ATTACHMENT = "https://www.academia.edu/attachments/122801448/download_file?s=profile"
+          OUT = Path(".private-source/rila_s1.pdf")
+          DIAG = Path(".private-source/diagnostics")
+          DIAG.mkdir(parents=True, exist_ok=True)
+          UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/128 Safari/537.36"
+
+          def is_pdf(data: bytes) -> bool:
+              return data.startswith(b"%PDF-") and len(data) > 10_000
+
+          def save_pdf(data: bytes, source: str) -> bool:
+              if not is_pdf(data):
+                  return False
+              OUT.write_bytes(data)
+              (DIAG / "acquisition_source.txt").write_text(source + "\n", encoding="utf-8")
+              print(f"acquired PDF from {source}: {len(data):,} bytes")
+              return True
+
+          def direct_requests() -> bool:
+              session = requests.Session()
+              session.headers.update({"User-Agent": UA, "Accept": "text/html,application/pdf,*/*"})
+              for index, url in enumerate((PAPER, ATTACHMENT), 1):
+                  try:
+                      response = session.get(
+                          url,
+                          headers={"Referer": PAPER},
+                          allow_redirects=True,
+                          timeout=60,
+                      )
+                      (DIAG / f"direct_{index}.json").write_text(
+                          json.dumps(
+                              {
+                                  "requested": url,
+                                  "status": response.status_code,
+                                  "effective_url": response.url,
+                                  "content_type": response.headers.get("content-type"),
+                                  "bytes": len(response.content),
+                                  "history": [item.status_code for item in response.history],
+                              },
+                              indent=2,
+                          )
+                          + "\n",
+                          encoding="utf-8",
+                      )
+                      if save_pdf(response.content, f"direct request {response.url}"):
+                          return True
+                      if len(response.content) < 2_000_000:
+                          (DIAG / f"direct_{index}.body").write_bytes(response.content)
+                  except Exception as exc:  # diagnostic path
+                      (DIAG / f"direct_{index}.error.txt").write_text(repr(exc), encoding="utf-8")
+              return False
+
+          def jina_reader() -> bool:
+              urls = [
+                  "https://r.jina.ai/http://www.academia.edu/129369967/Recueil_des_inscriptions_en_lin%C3%A9aire_A_Suppl%C3%A9ment_1",
+                  "https://r.jina.ai/http://www.academia.edu/attachments/122801448/download_file?s=profile",
+                  "https://r.jina.ai/https://www.academia.edu/129369967/Recueil_des_inscriptions_en_lin%C3%A9aire_A_Suppl%C3%A9ment_1",
+                  "https://r.jina.ai/https://www.academia.edu/attachments/122801448/download_file?s=profile",
+              ]
+              for index, url in enumerate(urls, 1):
+                  try:
+                      response = requests.get(url, headers={"User-Agent": UA}, timeout=180)
+                      (DIAG / f"jina_{index}.json").write_text(
+                          json.dumps(
+                              {
+                                  "requested": url,
+                                  "status": response.status_code,
+                                  "effective_url": response.url,
+                                  "content_type": response.headers.get("content-type"),
+                                  "bytes": len(response.content),
+                              },
+                              indent=2,
+                          )
+                          + "\n",
+                          encoding="utf-8",
+                      )
+                      if save_pdf(response.content, f"Jina reader {url}"):
+                          return True
+                      if response.status_code == 200 and len(response.content) > 100_000:
+                          (DIAG / f"jina_{index}.txt").write_bytes(response.content)
+                  except Exception as exc:
+                      (DIAG / f"jina_{index}.error.txt").write_text(repr(exc), encoding="utf-8")
+              return False
+
+          def browser_sources() -> bool:
+              sites = [
+                  {
+                      "name": "academia-direct",
+                      "url": PAPER,
+                      "inputs": [],
+                      "buttons": ["Download", "Download PDF"],
+                  },
+                  {
+                      "name": "downacademia",
+                      "url": "https://www.downacademia.net/",
+                      "inputs": ["input[type=url]", "input[type=text]"],
+                      "buttons": ["Get Paper", "Download"],
+                  },
+                  {
+                      "name": "docsdown",
+                      "url": "https://docsdown.online/academia/",
+                      "inputs": ["input[type=url]", "input[type=text]"],
+                      "buttons": ["Analyze Academia Paper", "Download Academic Paper", "Download"],
+                  },
+                  {
+                      "name": "acadownload",
+                      "url": "https://acadownload.com/",
+                      "inputs": ["input[type=url]", "input[type=text]"],
+                      "buttons": ["Start Download", "Download"],
+                  },
+              ]
+
+              with sync_playwright() as p:
+                  browser = p.chromium.launch(headless=True)
+                  for site in sites:
+                      if OUT.exists() and is_pdf(OUT.read_bytes()):
+                          browser.close()
+                          return True
+                      context = browser.new_context(
+                          accept_downloads=True,
+                          user_agent=UA,
+                          viewport={"width": 1440, "height": 1000},
+                      )
+                      page = context.new_page()
+                      candidate_urls: set[str] = set()
+                      response_count = 0
+
+                      def inspect_response(response):
+                          nonlocal response_count
+                          response_count += 1
+                          candidate_urls.add(response.url)
+                          content_type = (response.headers.get("content-type") or "").lower()
+                          try:
+                              if "application/pdf" in content_type:
+                                  save_pdf(response.body(), f"{site['name']} response {response.url}")
+                              elif any(token in content_type for token in ("json", "javascript", "text")):
+                                  body = response.body()
+                                  if len(body) <= 2_000_000:
+                                      path = DIAG / f"{site['name']}_response_{response_count}.txt"
+                                      path.write_bytes(body)
+                                      text = body.decode("utf-8", errors="ignore")
+                                      for found in re.findall(r"https?://[^\s\"'<>\\]+", text):
+                                          candidate_urls.add(found.rstrip(").,;"))
+                          except Exception:
+                              pass
+
+                      page.on("response", inspect_response)
+                      try:
+                          response = page.goto(site["url"], wait_until="domcontentloaded", timeout=120_000)
+                          (DIAG / f"{site['name']}_status.txt").write_text(
+                              f"status={response.status if response else None}\nurl={page.url}\n",
+                              encoding="utf-8",
+                          )
+                          page.screenshot(path=str(DIAG / f"{site['name']}.png"), full_page=True)
+
+                          if site["inputs"]:
+                              filled = False
+                              for selector in site["inputs"]:
+                                  locator = page.locator(selector)
+                                  if locator.count():
+                                      try:
+                                          locator.first.fill(PAPER)
+                                          filled = True
+                                          break
+                                      except Exception:
+                                          continue
+                              if not filled:
+                                  raise RuntimeError("no usable URL input found")
+
+                          clicked = False
+                          for label in site["buttons"]:
+                              button = page.get_by_text(label, exact=False)
+                              if not button.count():
+                                  continue
+                              try:
+                                  with page.expect_download(timeout=45_000) as download_info:
+                                      button.first.click(timeout=20_000)
+                                  download = download_info.value
+                                  path = download.path()
+                                  if path and save_pdf(Path(path).read_bytes(), f"{site['name']} download event"):
+                                      browser.close()
+                                      return True
+                                  clicked = True
+                                  break
+                              except PlaywrightTimeoutError:
+                                  clicked = True
+                                  break
+                              except Exception:
+                                  continue
+
+                          if clicked:
+                              page.wait_for_timeout(25_000)
+                              page.screenshot(path=str(DIAG / f"{site['name']}_after.png"), full_page=True)
+
+                          for href in page.locator("a[href]").evaluate_all("els => els.map(e => e.href)"):
+                              candidate_urls.add(str(href))
+                          for found in re.findall(r"https?://[^\s\"'<>\\]+", page.content()):
+                              candidate_urls.add(found.rstrip(").,;"))
+
+                          promising = [
+                              url for url in candidate_urls
+                              if any(token in url.lower() for token in (".pdf", "download", "cloudfront", "attachment"))
+                          ]
+                          (DIAG / f"{site['name']}_candidate_urls.json").write_text(
+                              json.dumps(sorted(promising), indent=2) + "\n",
+                              encoding="utf-8",
+                          )
+                          for url in promising[:100]:
+                              try:
+                                  request = context.request.get(
+                                      urljoin(page.url, url),
+                                      headers={"Referer": page.url},
+                                      timeout=120_000,
+                                      fail_on_status_code=False,
+                                  )
+                                  if save_pdf(request.body(), f"{site['name']} candidate {request.url}"):
+                                      browser.close()
+                                      return True
+                              except Exception:
+                                  continue
+                      except Exception as exc:
+                          (DIAG / f"{site['name']}.error.txt").write_text(repr(exc), encoding="utf-8")
+                      finally:
+                          context.close()
+                  browser.close()
+              return False
+
+          acquired = direct_requests() or jina_reader() or browser_sources()
+          if not acquired:
+              print("No PDF acquired; diagnostics retained.", file=sys.stderr)
+              raise SystemExit(2)
+          PY
+
+          python .private-source/acquire.py
+          file .private-source/rila_s1.pdf
+          test "$(head -c 5 .private-source/rila_s1.pdf)" = '%PDF-'
+          sha256sum .private-source/rila_s1.pdf | tee .private-source/sha256.txt
+          ls -lh .private-source/rila_s1.pdf
+
+      - name: Extract page text, metadata, and private transcription source
+        run: |
+          set -euo pipefail
+          pdftotext -layout -enc UTF-8 .private-source/rila_s1.pdf data/intake/rila_s1_private/rila_s1_raw.txt
+
+          python - <<'PY'
+          from __future__ import annotations
+
+          import hashlib
+          import json
+          import re
+          from pathlib import Path
+
+          import fitz
+          from pypdf import PdfReader
+
+          pdf_path = Path('.private-source/rila_s1.pdf')
+          out_dir = Path('data/intake/rila_s1_private')
+          report_dir = Path('reports/rila_s1_private')
+          out_dir.mkdir(parents=True, exist_ok=True)
+          report_dir.mkdir(parents=True, exist_ok=True)
+
+          pdf_bytes = pdf_path.read_bytes()
+          digest = hashlib.sha256(pdf_bytes).hexdigest()
+          reader = PdfReader(str(pdf_path))
+          doc = fitz.open(str(pdf_path))
+
+          pages_path = out_dir / 'rila_s1_pages.jsonl'
+          page_rows = []
+          with pages_path.open('w', encoding='utf-8') as handle:
+              for index, page in enumerate(doc, 1):
+                  text = page.get_text('text')
+                  row = {
+                      'pdf_page': index,
+                      'printed_page_candidates': re.findall(r'(?m)^\s*([ivxlcdm]+|\d{1,3})\s*$', text, flags=re.I)[:4],
+                      'characters': len(text),
+                      'text': text,
+                  }
+                  page_rows.append(row)
+                  handle.write(json.dumps(row, ensure_ascii=False) + '\n')
+
+          source = {
+              'title': 'Recueil des inscriptions en linéaire A. Supplément 1 (RILA-S1)',
+              'authors': ['Maurizio Del Freo', 'Julien Zurbach'],
+              'publisher': "École française d’Athènes",
+              'publication_year': 2024,
+              'isbn': '978-2-86958-642-0',
+              'source_page': 'https://www.academia.edu/129369967/Recueil_des_inscriptions_en_lin%C3%A9aire_A_Suppl%C3%A9ment_1',
+              'attachment_url': 'https://www.academia.edu/attachments/122801448/download_file?s=profile',
+              'access_note': 'Author-uploaded Academia attachment; retained only in this private repository/workflow.',
+              'pdf_sha256': digest,
+              'pdf_bytes': len(pdf_bytes),
+              'pdf_pages_pypdf': len(reader.pages),
+              'pdf_pages_pymupdf': len(doc),
+              'text_characters': sum(row['characters'] for row in page_rows),
+              'pages_with_text': sum(bool(row['text'].strip()) for row in page_rows),
+          }
+          (out_dir / 'source.json').write_text(
+              json.dumps(source, ensure_ascii=False, indent=2) + '\n',
+              encoding='utf-8',
+          )
+
+          headings = []
+          siglum_pattern = re.compile(r'\b[A-Z]{2,6}\s*(?:W[a-z]|Z[a-z])?\s*\d+[a-z]?\b')
+          for row in page_rows:
+              lines = [line.strip() for line in row['text'].splitlines() if line.strip()]
+              for line in lines:
+                  if len(line) <= 120 and (line.isupper() or re.match(r'^(CONCORDANCE|INSCRIPTIONS|INDEX|PLANCHES)', line)):
+                      headings.append({'pdf_page': row['pdf_page'], 'text': line})
+          (report_dir / 'headings.json').write_text(
+              json.dumps(headings, ensure_ascii=False, indent=2) + '\n',
+              encoding='utf-8',
+          )
+
+          sigla = []
+          for row in page_rows:
+              for match in siglum_pattern.finditer(row['text']):
+                  sigla.append({'pdf_page': row['pdf_page'], 'raw': match.group(0)})
+          (report_dir / 'siglum_mentions.json').write_text(
+              json.dumps(sigla, ensure_ascii=False, indent=2) + '\n',
+              encoding='utf-8',
+          )
+
+          print(json.dumps(source, ensure_ascii=False, indent=2))
+          print(f"siglum mentions: {len(sigla)}")
+          PY
+
+          cat > data/intake/rila_s1_private/README.md <<'EOF'
+          # Private RILA-S1 intake
+
+          This directory contains text extracted from the author-uploaded copy of
+          Del Freo and Zurbach, *Recueil des inscriptions en linéaire A.
+          Supplément 1* (2024). The repository is private; these files are retained
+          solely for research, source reconciliation, and reproducible analysis.
+
+          - `source.json` records provenance, source URL, PDF hash, size, and page count.
+          - `rila_s1_raw.txt` is the private layout-preserving extraction.
+          - `rila_s1_pages.jsonl` stores page-numbered text for deterministic parsing.
+
+          Do not publish or mirror the private source extraction. Derived corpus
+          records and statistical results must retain edition/page provenance.
+          EOF
+
+      - name: Upload source and acquisition diagnostics as private artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rila-s1-private-ingest-diagnostics
+          path: |
+            .private-source/rila_s1.pdf
+            .private-source/diagnostics
+          if-no-files-found: warn
+          retention-days: 7
+
+      - name: Commit private extraction directly to master
+        if: success()
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/intake/rila_s1_private reports/rila_s1_private
+          if git diff --cached --quiet; then
+            echo "Private RILA-S1 extraction already current."
+          else
+            git commit -m "Data: ingest private RILA-S1 text and page index [skip research]"
+            git push origin HEAD:master
+          fi

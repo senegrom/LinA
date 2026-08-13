@@ -1,0 +1,256 @@
+name: Bootstrap private full RILA-S1 retrieval
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - ".github/workflows/bootstrap-rila-downacademia.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bootstrap-rila-full
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    env:
+      DOCUMENT_ID: "90093"
+      DOCUMENT_SLUG: recueil-des-inscriptions-en-lineaire-a-supplement-1
+      PAPER_PAGE: https://www.academia.edu/129369967/Recueil_des_inscriptions_en_lin%C3%A9aire_A_Suppl%C3%A9ment_1
+      AUTHOR_ATTACHMENT_ID: "122801448"
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install PDF extraction tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils
+          python -m pip install --disable-pip-version-check --quiet requests pypdf pymupdf
+
+      - name: Retrieve full private source through resolved document endpoint
+        run: |
+          set -euo pipefail
+          mkdir -p .private-source data/intake/rila_s1_private reports/rila_s1_private
+          cat > .private-source/retrieve.py <<'PY'
+          from __future__ import annotations
+
+          import json
+          import re
+          import time
+          from pathlib import Path
+          from urllib.parse import urljoin
+
+          import requests
+
+          document_id = "90093"
+          slug = "recueil-des-inscriptions-en-lineaire-a-supplement-1"
+          base = "https://downacademia.net"
+          page_url = f"{base}/download/{document_id}/{slug}"
+          out = Path(".private-source/rila_s1_full.pdf")
+          diag = Path(".private-source")
+          session = requests.Session()
+          session.headers.update({
+              "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/128 Safari/537.36",
+              "Accept": "text/html,application/pdf,application/octet-stream,*/*",
+              "Referer": f"{base}/doc/{slug}/129369967",
+          })
+
+          def is_pdf(data: bytes) -> bool:
+              return data.startswith(b"%PDF-") and len(data) > 100_000
+
+          def record_response(response, label: str) -> bytes:
+              data = response.content
+              (diag / f"{label}.json").write_text(
+                  json.dumps({
+                      "status": response.status_code,
+                      "url": response.url,
+                      "content_type": response.headers.get("content-type"),
+                      "content_disposition": response.headers.get("content-disposition"),
+                      "bytes": len(data),
+                      "history": [r.status_code for r in response.history],
+                  }, indent=2) + "\n",
+                  encoding="utf-8",
+              )
+              if len(data) <= 3_000_000 and not is_pdf(data):
+                  (diag / f"{label}.body").write_bytes(data)
+              return data
+
+          update = session.post(
+              f"{base}/api/update_format",
+              json={"documentId": document_id, "format": "pdf"},
+              timeout=60,
+              allow_redirects=True,
+          )
+          record_response(update, "update_format")
+
+          candidates = [page_url]
+          seen = set()
+          for attempt in range(1, 9):
+              if not candidates:
+                  candidates.append(page_url)
+              url = candidates.pop(0)
+              if url in seen and attempt < 4:
+                  time.sleep(4)
+              seen.add(url)
+              response = session.get(url, timeout=180, allow_redirects=True)
+              data = record_response(response, f"download_attempt_{attempt}")
+              if is_pdf(data):
+                  out.write_bytes(data)
+                  (diag / "acquisition_source.txt").write_text(response.url + "\n", encoding="utf-8")
+                  print(f"Acquired {len(data):,} bytes from {response.url}")
+                  break
+
+              text = data.decode("utf-8", errors="ignore")
+              found = []
+              found.extend(re.findall(r'https?://[^\s\"\'<>\\]+', text))
+              found.extend(urljoin(response.url, item) for item in re.findall(
+                  r'(?:href|src)=["\']([^"\']+)["\']', text, flags=re.I
+              ))
+              refresh = re.findall(
+                  r'url\s*=\s*([^"\'>;]+)', text, flags=re.I
+              )
+              found.extend(urljoin(response.url, item.strip()) for item in refresh)
+              for item in found:
+                  clean = item.rstrip(').,;')
+                  low = clean.lower()
+                  if any(token in low for token in (
+                      '.pdf', '/download/', '/file/', 'cloudfront', 'attachment', 'storage', 'media'
+                  )) and clean not in seen and clean not in candidates:
+                      candidates.append(clean)
+              if page_url not in candidates:
+                  candidates.append(page_url)
+              time.sleep(min(5 * attempt, 20))
+          else:
+              raise SystemExit("resolved endpoint never yielded a PDF")
+
+          if not out.exists() or not is_pdf(out.read_bytes()):
+              raise SystemExit("full RILA-S1 PDF acquisition failed")
+          PY
+          python .private-source/retrieve.py
+          file .private-source/rila_s1_full.pdf
+          test "$(head -c 5 .private-source/rila_s1_full.pdf)" = '%PDF-'
+          sha256sum .private-source/rila_s1_full.pdf | tee .private-source/rila_s1_full.sha256
+          pdfinfo .private-source/rila_s1_full.pdf | tee .private-source/rila_s1_full.pdfinfo
+
+      - name: Extract private page-indexed edition
+        run: |
+          set -euo pipefail
+          pdftotext -layout -enc UTF-8 \
+            .private-source/rila_s1_full.pdf \
+            data/intake/rila_s1_private/rila_s1_full_raw.txt
+
+          python - <<'PY'
+          from __future__ import annotations
+
+          import hashlib
+          import json
+          import re
+          from pathlib import Path
+
+          import fitz
+          from pypdf import PdfReader
+
+          pdf = Path('.private-source/rila_s1_full.pdf')
+          out = Path('data/intake/rila_s1_private')
+          reports = Path('reports/rila_s1_private')
+          data = pdf.read_bytes()
+          reader = PdfReader(str(pdf))
+          doc = fitz.open(str(pdf))
+
+          rows = []
+          with (out / 'rila_s1_full_pages.jsonl').open('w', encoding='utf-8') as handle:
+              for pdf_page, page in enumerate(doc, 1):
+                  text = page.get_text('text')
+                  row = {
+                      'pdf_page': pdf_page,
+                      'characters': len(text),
+                      'text': text,
+                  }
+                  rows.append(row)
+                  handle.write(json.dumps(row, ensure_ascii=False) + '\n')
+
+          source = {
+              'title': 'Recueil des inscriptions en linéaire A. Supplément 1',
+              'authors': ['Maurizio Del Freo', 'Julien Zurbach'],
+              'publisher': 'École française d’Athènes',
+              'publication_year': 2024,
+              'isbn': '978-2-86958-642-0',
+              'author_page': 'https://www.academia.edu/129369967/Recueil_des_inscriptions_en_lin%C3%A9aire_A_Suppl%C3%A9ment_1',
+              'author_attachment_id': '122801448',
+              'retrieval_document_id': '90093',
+              'retrieval_note': 'Private research retrieval from the author-uploaded Academia document resolved through the download endpoint; do not mirror or publish the extracted edition.',
+              'pdf_sha256': hashlib.sha256(data).hexdigest(),
+              'pdf_bytes': len(data),
+              'pdf_pages': len(reader.pages),
+              'text_characters': sum(row['characters'] for row in rows),
+              'pages_with_text': sum(bool(row['text'].strip()) for row in rows),
+              'raw_text_sha256': hashlib.sha256((out / 'rila_s1_full_raw.txt').read_bytes()).hexdigest(),
+          }
+          (out / 'rila_s1_full_source.json').write_text(
+              json.dumps(source, ensure_ascii=False, indent=2) + '\n',
+              encoding='utf-8',
+          )
+
+          # Keep a broad, page-provenanced siglum candidate list. A later
+          # parser/adjudicator will distinguish edition entries, concordance
+          # mentions, bibliographic citations, and false positives.
+          siglum_re = re.compile(
+              r'(?<![A-Za-z0-9])([A-Z]{2,8}(?:\(\?\))?\s*(?:W[a-z]|Z[a-z]|T)?\s*\d+(?:[a-z]|bis|ter)?)(?![A-Za-z0-9])'
+          )
+          mentions = []
+          for row in rows:
+              for match in siglum_re.finditer(row['text']):
+                  mentions.append({
+                      'pdf_page': row['pdf_page'],
+                      'raw': ' '.join(match.group(1).split()),
+                  })
+          (reports / 'rila_s1_full_siglum_mentions.json').write_text(
+              json.dumps(mentions, ensure_ascii=False, indent=2) + '\n',
+              encoding='utf-8',
+          )
+          print(json.dumps(source, ensure_ascii=False, indent=2))
+          print(f"raw siglum mentions: {len(mentions)}")
+          PY
+
+          cat > data/intake/rila_s1_private/FULL_EDITION_README.md <<'EOF'
+          # Private full-edition extraction
+
+          These files are page-indexed private research products from the
+          author-uploaded RILA-S1 edition. They are committed only because this
+          repository is private and are not to be mirrored or published.
+
+          `rila_s1_full_raw.txt` and `rila_s1_full_pages.jsonl` are source
+          material, not automatically accepted corpus data. Every transcription,
+          identifier, restoration, split/join, and doubtful-text decision must be
+          parsed with page provenance and independently adjudicated before it can
+          update the computational baseline.
+          EOF
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rila-s1-private-full-pdf
+          path: .private-source/rila_s1_full.pdf
+          retention-days: 7
+          if-no-files-found: error
+
+      - name: Commit private extraction and remove bootstrap workflow
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm .github/workflows/bootstrap-rila-downacademia.yml
+          git add data/intake/rila_s1_private reports/rila_s1_private
+          git diff --cached --check
+          git commit -m 'Data: ingest private full RILA-S1 edition [skip research]'
+          git push origin HEAD:master
