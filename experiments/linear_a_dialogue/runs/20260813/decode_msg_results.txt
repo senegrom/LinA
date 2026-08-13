@@ -1,0 +1,143 @@
+========================================================================
+PER-SIGN DECODE
+========================================================================
+
+LINE 1  (10 codepoints)
+   0  U+10641  LINEAR A SIGN AB080
+   1  U+1063E  LINEAR A SIGN AB077
+   2  U+1062D  LINEAR A SIGN AB053
+   3  U+10603  LINEAR A SIGN AB004
+   4  U+10101  AEGEAN WORD SEPARATOR DOT
+   5  U+10638  LINEAR A SIGN AB067
+   6  U+10601  LINEAR A SIGN AB002
+   7  U+10101  AEGEAN WORD SEPARATOR DOT
+   8  U+10609  LINEAR A SIGN AB010
+   9  U+1063B  LINEAR A SIGN AB073
+
+LINE 2  (10 codepoints)
+   0  U+10605  LINEAR A SIGN AB006
+   1  U+10624  LINEAR A SIGN AB041
+   2  U+10101  AEGEAN WORD SEPARATOR DOT
+   3  U+10609  LINEAR A SIGN AB010
+   4  U+10632  LINEAR A SIGN AB058
+   5  U+10107  AEGEAN NUMBER ONE
+   6  U+1063B  LINEAR A SIGN AB073
+   7  U+10639  LINEAR A SIGN AB069
+   8  U+10107  AEGEAN NUMBER ONE
+   9  U+10642  LINEAR A SIGN AB081
+
+LINE 3  (11 codepoints)
+   0  U+10634  LINEAR A SIGN AB060
+   1  U+10615  LINEAR A SIGN AB023
+   2  U+10107  AEGEAN NUMBER ONE
+   3  U+10641  LINEAR A SIGN AB080
+   4  U+10618  LINEAR A SIGN AB026
+   5  U+10107  AEGEAN NUMBER ONE
+   6  U+10642  LINEAR A SIGN AB081
+   7  U+10630  LINEAR A SIGN AB056
+   8  U+1062F  LINEAR A SIGN AB055
+   9  U+10107  AEGEAN NUMBER ONE
+  10  U+10639  LINEAR A SIGN AB069
+
+LINE 4  (10 codepoints)
+   0  U+10636  LINEAR A SIGN AB065
+   1  U+10641  LINEAR A SIGN AB080
+   2  U+10107  AEGEAN NUMBER ONE
+   3  U+10609  LINEAR A SIGN AB010
+   4  U+10606  LINEAR A SIGN AB007
+   5  U+1063B  LINEAR A SIGN AB073
+   6  U+10107  AEGEAN NUMBER ONE
+   7  U+1063B  LINEAR A SIGN AB073
+   8  U+10618  LINEAR A SIGN AB026
+   9  U+10633  LINEAR A SIGN AB059
+
+========================================================================
+TOKENISATION
+========================================================================
+
+Two distinct separators appear: U+10101 (word-separator dot) and
+U+10107 (AEGEAN NUMBER ONE). Splitting on BOTH:
+
+LINE 1:  3 tokens, separators = DOT/DOT
+     [4] AB080  AB077  AB053  AB004
+     [2] AB067  AB002
+     [2] AB010  AB073
+
+LINE 2:  4 tokens, separators = DOT/ONE/ONE
+     [2] AB006  AB041
+     [2] AB010  AB058
+     [2] AB073  AB069
+     [1] AB081
+
+LINE 3:  4 tokens, separators = ONE/ONE/ONE
+     [2] AB060  AB023
+     [2] AB080  AB026
+     [3] AB081  AB056  AB055
+     [1] AB069
+
+LINE 4:  3 tokens, separators = ONE/ONE
+     [2] AB065  AB080
+     [3] AB010  AB007  AB073
+     [3] AB073  AB026  AB059
+
+========================================================================
+TOKEN-LENGTH PROFILE
+========================================================================
+
+token lengths in order: [4, 2, 2, 2, 2, 2, 1, 2, 2, 3, 1, 2, 3, 3]
+length histogram:       {1: 2, 2: 8, 3: 3, 4: 1}
+tokens per line:        [3, 4, 4, 3]
+
+========================================================================
+SIGN INVENTORY / FREQUENCY
+========================================================================
+
+total sign tokens (excl. separators): 31
+distinct signs:                       21
+type/token ratio:                     0.677
+
+  4    U+1063B  AB073
+  3    U+10641  AB080
+  3    U+10609  AB010
+  2    U+10639  AB069
+  2    U+10642  AB081
+  2    U+10618  AB026
+  1    U+1063E  AB077
+  1    U+1062D  AB053
+  1    U+10603  AB004
+  1    U+10638  AB067
+  1    U+10601  AB002
+  1    U+10605  AB006
+  1    U+10624  AB041
+  1    U+10632  AB058
+  1    U+10634  AB060
+  1    U+10615  AB023
+  1    U+10630  AB056
+  1    U+1062F  AB055
+  1    U+10636  AB065
+  1    U+10606  AB007
+  1    U+10633  AB059
+
+========================================================================
+POSITIONAL BEHAVIOUR OF REPEATED SIGNS
+========================================================================
+
+  AB073        x4 : L1.t2.p1(final), L2.t2.p0(initial), L4.t1.p2(final), L4.t2.p0(initial)
+  AB080        x3 : L1.t0.p0(initial), L3.t1.p0(initial), L4.t0.p1(final)
+  AB010        x3 : L1.t2.p0(initial), L2.t1.p0(initial), L4.t1.p0(initial)
+  AB069        x2 : L2.t2.p1(final), L3.t3.p0(initial)
+  AB081        x2 : L2.t3.p0(initial), L3.t2.p0(initial)
+  AB026        x2 : L3.t1.p1(final), L4.t2.p1(medial)
+
+========================================================================
+SEPARATOR GRAMMAR
+========================================================================
+
+Per line, which separator type is used:
+  LINE 1:  DOT x2   ONE x0
+  LINE 2:  DOT x1   ONE x2
+  LINE 3:  DOT x0   ONE x3
+  LINE 4:  DOT x0   ONE x2
+
+-> the two separators are in complementary distribution by line:
+   line 1 uses only DOT; lines 2-4 use ONE (line 2 also opens with DOT).

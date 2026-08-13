@@ -1,0 +1,36 @@
+Analysis complete. Scripts and full output are in `experiments/linear_a_dialogue/structural_grouping4–7.py` and the matching `*_results.txt`.
+
+## Criterion
+
+**How the sign-stream is segmented, and whether the segments are quantified.** Three measurable things, in priority order:
+
+1. **Delimiter regime** — rate of the divider mark (U+10101) vs. rate of numeral signs (U+10107–10124), per 100 signs.
+2. **Quantification** — do segments terminate in a number, are there fraction signs (the U+1074x series), what magnitude, and does one sign recur in a fixed pre-number slot.
+3. **Fixed repeated sequences** — sign-strings of length ≥4 shared across texts, and whether they occur in a consistent order.
+
+I treated the recurring U+1076B (168 occurrences, an unassigned codepoint) as a lost-sign placeholder, not a sign. Its density ranges 0–58% and forms a *cross-cutting* axis; average-linkage clustering gives identical cuts with and without it, so the grouping is not preservation-driven.
+
+## Grouping
+
+**Group A — quantified records (15): 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15**
+Sign-groups alternate with numerals (10–40 numerals per 100 signs). Dividers sparse and often confined to the opening line. **No text here shares a single 4-sign sequence with any other text in the corpus.**
+
+- **A1 · unit counts** — 01, 04, 08, 13 (+ 11, 14, heavily damaged). No fractions; mean numeric value 1.1–2.8; most numerals are the single stroke.
+- **A2 · measured / fractional** — 02, 03, 05, 06, 07, 10, 15. Fraction signs present (up to 25% of signs in 05). In 03, 05, 06, 07 one sign recurs 3–7× and is *immediately* followed by a quantity in 67–100% of its occurrences — column-header behaviour.
+- **A3 · high magnitude** — 09, 12. No fractions, but values in the tens-to-thousands (means 94 and 419). 09 is also the only text with zero dividers.
+- *Cross-cutting layout axis:* ruling lines in 08 (after every entry), 07 (every second line), 01 and 13 (one division each).
+
+**Group B — divider-chained continuous text (10): 16 17 18 19 20 21 22 23 24 25**
+Zero numerals; the divider is the only delimiter, recurring every 3–7 signs; no segment anywhere ends in a quantity.
+
+- **B1 · formulaic** — 16, 18, 19, 20, 21, 22, 23, 24. Share an inventory of ≥8 fixed sign-sequences, including a 5-sign opener occupying position 0 in 16/18/19/21/24. Where two or more co-occur they appear in the **same relative order in every text — 0 inversions across all 7 multi-motif texts, and 0 false hits in Group A.**
+- **B2 · non-formulaic** — 17, 25. Same delimiter regime, no shared material. 17 shares no 4-sign sequence with anything; 25 carries 4 of the opener's 5 signs but has a numeral-bearing first line.
+
+## Caveats
+
+**25 is the one genuine straddler** — divider-chained like Group B, with a variant opener, but its first line is quantified like Group A.
+
+Unsupervised clustering on these features reproduces the A/B split as the deepest join (d=4.06) and the B block as by far the tightest cluster (internal merges at d=0.31–2.78). It peels 07/08 and 05 off early, but that is single-feature outlier behaviour (extreme ruling rate, extreme fraction rate), not a third family.
+
+One external assumption: I read the U+101xx characters as dividers and numerals per the Aegean Numbers block they occupy. Everything else is from the strings alone.
+exit=0

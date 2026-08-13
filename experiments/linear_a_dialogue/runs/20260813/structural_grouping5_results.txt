@@ -1,0 +1,98 @@
+================================================================================================
+A. DELIMITER REGIME  (what actually chops the sign-stream into units?)
+================================================================================================
+id   delim=SEP delim=NUM SEP-in-L1  seg.len    %segs w/ number meanNum   allNumEq1?
+1    4         16        2/4        3.0        2/5       1.6       no
+2    6         17        2/6        2.8        5/7       9.4       no
+3    2         6         0/2        5.8        3/3       2.3       no
+4    2         19        1/2        2.5        2/3       2.8       no
+5    2         18        1/2        3.2        2/3       13.4      no
+6    6         7         0/6        3.7        4/7       5.4       no
+7    1         19        0/1        2.9        2/2       7.9       no
+8    1         13        1/1        3.3        1/2       1.1       no
+9    0         16        -          3.8        1/1       93.6      no
+10   2         5         2/2        5.5        1/3       1.4       no
+11   3         13        2/3        3.4        2/4       8.5       no
+12   3         9         3/3        3.4        1/4       419.4     no
+13   2         14        0/2        2.5        1/3       1.5       no
+14   2         12        0/2        3.3        2/3       8.8       no
+15   2         4         2/2        5.7        1/3       2.2       no
+16   10        0         2/10       4.7        0/10      -         -
+17   9         0         9/9        4.3        0/10      -         -
+18   8         0         5/8        4.7        0/9       -         -
+19   3         0         1/3        10.5       0/4       -         -
+20   5         0         2/5        6.0        0/5       -         -
+21   5         0         0/5        4.5        0/6       -         -
+22   3         0         3/3        6.8        0/4       -         -
+23   8         0         8/8        3.0        0/9       -         -
+24   3         0         2/3        6.8        0/4       -         -
+25   4         2         2/4        4.2        1/5       16.0      no
+
+================================================================================================
+B. RECURRING SIGN INSIDE A TEXT  (column-head / commodity behaviour):
+   most-repeated syllabic sign, its count, and how often it is immediately followed by a quantity
+================================================================================================
+1    U+10642 x6 (->qty 0/6)  U+1063B x5 (->qty 1/5)  U+10600 x5 (->qty 0/5)   | frac-signs=0
+2    U+10630 x3 (->qty 0/3)  U+1061D x3 (->qty 1/3)  U+10605 x3 (->qty 0/3)   | frac-signs=7
+3    U+10719 x6 (->qty 4/6)  U+10619 x3 (->qty 0/3)  U+10603 x2 (->qty 0/2)   | frac-signs=7
+4    U+10600 x6 (->qty 2/6)  U+10642 x4 (->qty 0/4)  U+10602 x3 (->qty 0/3)   | frac-signs=0
+5    U+10601 x7 (->qty 5/7)  U+10638 x6 (->qty 0/6)  U+1064B x5 (->qty 5/5)   | frac-signs=12
+6    U+10719 x4 (->qty 4/4)  U+10638 x2 (->qty 0/2)  U+1061A x2 (->qty 0/2)   | frac-signs=8
+7    U+10607 x4 (->qty 0/4)  U+1070B x3 (->qty 3/3)  U+10713 x2 (->qty 2/2)   | frac-signs=6
+8    U+10620 x4 (->qty 2/4)  U+10603 x4 (->qty 2/4)  U+1063E x3 (->qty 0/3)   | frac-signs=0
+9    U+1065D x6 (->qty 0/6)  U+10636 x5 (->qty 3/5)  U+1065E x4 (->qty 0/4)   | frac-signs=0
+10   U+10634 x3 (->qty 0/3)  U+1062F x2 (->qty 0/2)  U+10631 x2 (->qty 1/2)   | frac-signs=6
+11   U+1061E x2 (->qty 0/2)   | frac-signs=1
+12   U+106A2 x4 (->qty 0/4)  U+10630 x3 (->qty 2/3)  U+1061E x2 (->qty 0/2)   | frac-signs=0
+13   U+10638 x3 (->qty 2/3)  U+1062C x2 (->qty 0/2)  U+10620 x2 (->qty 0/2)   | frac-signs=0
+14   U+10621 x3 (->qty 1/3)  U+10631 x3 (->qty 0/3)  U+10622 x2 (->qty 0/2)   | frac-signs=0
+15   U+10633 x4 (->qty 2/4)  U+1061A x4 (->qty 0/4)  U+10607 x2 (->qty 0/2)   | frac-signs=9
+16   U+10607 x5 (->qty 0/5)  U+10605 x5 (->qty 0/5)  U+1061A x3 (->qty 0/3)   | frac-signs=0
+17   U+1060D x3 (->qty 0/3)  U+10603 x3 (->qty 0/3)  U+10624 x2 (->qty 0/2)   | frac-signs=0
+18   U+10605 x4 (->qty 0/4)  U+1061A x3 (->qty 0/3)  U+10631 x3 (->qty 0/3)   | frac-signs=0
+19   U+10607 x4 (->qty 0/4)  U+10631 x4 (->qty 0/4)  U+10618 x2 (->qty 0/2)   | frac-signs=0
+20   U+10605 x6 (->qty 0/6)  U+1061A x3 (->qty 0/3)  U+10622 x2 (->qty 0/2)   | frac-signs=0
+21   U+1061A x3 (->qty 0/3)  U+10605 x3 (->qty 0/3)  U+10607 x2 (->qty 0/2)   | frac-signs=0
+22   U+10631 x2 (->qty 0/2)  U+10603 x2 (->qty 0/2)  U+1061A x2 (->qty 0/2)   | frac-signs=0
+23   U+1061D x3 (->qty 0/3)  U+10633 x2 (->qty 0/2)  U+10631 x2 (->qty 0/2)   | frac-signs=0
+24   U+10605 x3 (->qty 0/3)  U+10631 x2 (->qty 0/2)  U+1061E x2 (->qty 0/2)   | frac-signs=0
+25   U+10607 x4 (->qty 0/4)  U+10606 x2 (->qty 0/2)  U+1063E x2 (->qty 0/2)   | frac-signs=0
+
+================================================================================================
+C. RULING LINES (em dash) -- layout regime
+================================================================================================
+1    n=1 at line idx [6] of 10 lines
+7    n=4 at line idx [2, 5, 8, 10] of 11 lines
+8    n=7 at line idx [1, 3, 5, 7, 9, 11, 13] of 15 lines
+13   n=1 at line idx [8] of 11 lines
+
+================================================================================================
+D. WILDCARD-AWARE FORMULA ALIGNMENT (lacuna = wildcard), texts 16-25
+================================================================================================
+3    len=45  M5@3
+8    len=46  M5@0
+11   len=43  OPEN@23  M2@23  M3@12  M4@23  M5@23  CLOSE@23
+13   len=40  M5@0  CLOSE@0
+14   len=40  M4@3  M5@19  CLOSE@19
+16   len=47  OPEN@0  M5@38  CLOSE@42
+18   len=42  OPEN@0  M2@11  M3@17  M4@25  M5@22  CLOSE@39
+19   len=42  OPEN@0  M5@11  CLOSE@27
+20   len=30  M4@3  CLOSE@22
+21   len=27  OPEN@0  M3@15  M4@20  M5@24
+22   len=27  M3@18
+23   len=27  OPEN@22  M2@9  CLOSE@24
+24   len=27  OPEN@0  M2@10  M3@15  M4@20  M5@19
+
+================================================================================================
+E. ORDER CHECK: sequence of matched motifs per text (16-25)
+================================================================================================
+16   OPEN > M5 > CLOSE
+17   (no motif)
+18   OPEN > M2 > M3 > M5 > M4 > CLOSE
+19   OPEN > M5 > CLOSE
+20   M4 > CLOSE
+21   OPEN > M3 > M4 > M5
+22   M3
+23   M2 > OPEN > CLOSE
+24   OPEN > M2 > M3 > M5 > M4
+25   (no motif)

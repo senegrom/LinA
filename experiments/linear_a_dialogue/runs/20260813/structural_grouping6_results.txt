@@ -1,0 +1,82 @@
+================================================================================================
+F. STRICT MOTIF ALIGNMENT -- ALL 25 TEXTS (control included)
+   <=1 lacuna per match, >=3 literal signs matched
+================================================================================================
+1    lac= 0%  (none)
+2    lac= 8%  (none)
+3    lac=31%  (none)
+4    lac=10%  (none)
+5    lac= 8%  (none)
+6    lac=28%  (none)
+7    lac=24%  (none)
+8    lac= 4%  (none)
+9    lac=20%  (none)
+10   lac= 8%  (none)
+11   lac=58%  (none)
+12   lac=22%  (none)
+13   lac=35%  (none)
+14   lac=28%  (none)
+15   lac= 3%  (none)
+16   lac=11%  OPEN@0 > A@7 > C'@26 > CLOSE@42
+17   lac= 7%  (none)
+18   lac=14%  OPEN@0 > B@11* > C@17 > D@25 > E@29
+19   lac=33%  OPEN@0 > A@7 > C'@23*
+20   lac=23%  D@3 > CLOSE@22
+21   lac= 0%  OPEN@0 > C@15 > D@20 > E@24
+22   lac=15%  A@5 > C@18
+23   lac=19%  B@9
+24   lac=11%  OPEN@0 > B@10 > C@15
+25   lac= 0%  (none)
+
+================================================================================================
+G. MOTIF COVERAGE MATRIX
+================================================================================================
+id   OPEN   A      B      C      C'     D      E      CLOSE   nMotif
+1    .      .      .      .      .      .      .      .       0
+2    .      .      .      .      .      .      .      .       0
+3    .      .      .      .      .      .      .      .       0
+4    .      .      .      .      .      .      .      .       0
+5    .      .      .      .      .      .      .      .       0
+6    .      .      .      .      .      .      .      .       0
+7    .      .      .      .      .      .      .      .       0
+8    .      .      .      .      .      .      .      .       0
+9    .      .      .      .      .      .      .      .       0
+10   .      .      .      .      .      .      .      .       0
+11   .      .      .      .      .      .      .      .       0
+12   .      .      .      .      .      .      .      .       0
+13   .      .      .      .      .      .      .      .       0
+14   .      .      .      .      .      .      .      .       0
+15   .      .      .      .      .      .      .      .       0
+16   X      X      .      .      X      .      .      X       4
+17   .      .      .      .      .      .      .      .       0
+18   X      .      X      X      .      X      X      .       5
+19   X      X      .      .      X      .      .      .       3
+20   .      .      .      .      .      X      .      X       2
+21   X      .      .      X      .      X      X      .       4
+22   .      X      .      X      .      .      .      .       2
+23   .      .      X      .      .      .      .      .       1
+24   X      .      X      X      .      .      .      .       3
+25   .      .      .      .      .      .      .      .       0
+
+================================================================================================
+H. ORDER CONSISTENCY: is the motif sequence the same wherever motifs co-occur?
+================================================================================================
+16   OPEN > A > C' > CLOSE                         inversions vs canonical order = 0
+18   OPEN > B > C > D > E                          inversions vs canonical order = 0
+19   OPEN > A > C'                                 inversions vs canonical order = 0
+20   D > CLOSE                                     inversions vs canonical order = 0
+21   OPEN > C > D > E                              inversions vs canonical order = 0
+22   A > C                                         inversions vs canonical order = 0
+24   OPEN > B > C                                  inversions vs canonical order = 0
+
+================================================================================================
+I. TWO CANDIDATE PARTITIONS, AND HOW MUCH THEY CROSS-CUT
+================================================================================================
+delimiter regime   -> {'QUANTIFIED': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], 'SEP-CHAINED': [16, 17, 18, 19, 20, 21, 22, 23, 24, 25]}
+lacuna load        -> {'light': [1, 2, 4, 5, 8, 10, 15, 16, 17, 18, 21, 22, 23, 24, 25], 'heavy': [3, 6, 7, 9, 11, 12, 13, 14, 19, 20]}
+
+cross-tab:
+   QUANTIFIED     heavy  : 8
+   QUANTIFIED     light  : 7
+   SEP-CHAINED    heavy  : 2
+   SEP-CHAINED    light  : 8

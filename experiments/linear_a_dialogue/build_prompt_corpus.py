@@ -29,6 +29,7 @@ Deterministic, stdlib only.  Run from anywhere:
 from __future__ import annotations
 
 import json
+import random
 import sys
 from pathlib import Path
 
@@ -74,6 +75,27 @@ def cult_register(rec: dict) -> bool:
 
 
 def glyph_lines(rec: dict) -> list[str]:
+    """True line structure, rebuilt from `words`.
+
+    NOT the `transcription` field: that is a fixed-width re-flow (~8-10
+    codepoints per line) which splits entries across line ends and destroys the
+    one-entry-per-line ledger layout.  `words` carries explicit "\\n" tokens and
+    is index-aligned with `transliteratedWords`, so it preserves the record's
+    actual lineation.  Verified on a sample: 7 of 8 records disagree between the
+    two, e.g. HT117a is 10 re-flowed lines vs 19 real ones.
+    """
+    out, cur = [], []
+    for tok in rec.get("words") or []:
+        if tok == "\n":
+            if cur:
+                out.append("".join(cur))
+                cur = []
+            continue
+        cur.append(str(tok))
+    if cur:
+        out.append("".join(cur))
+    if out:
+        return out
     raw = str(rec.get("transcription") or rec.get("parsedInscription") or "")
     return [ln.strip() for ln in raw.split("\n") if ln.strip()]
 
@@ -112,6 +134,15 @@ def main() -> int:
     for group, rows in (("LEDGER", ledger), ("CULT", cult)):
         for n, name, rec, _ in rows:
             selection.append((group, n, name, rec))
+
+    # Presentation order is a confound for the register-partition probe: with
+    # all ledgers first and all cult texts second, the true grouping is a single
+    # contiguous cut, so a model needs to find one boundary rather than classify
+    # 25 pieces.  --shuffle interleaves them under a fixed seed (deterministic,
+    # recorded in the key) so the partition has to be earned piece by piece.
+    if "--shuffle" in sys.argv:
+        rng = random.Random(20260813)
+        rng.shuffle(selection)
 
     prompt: list[str] = [
         "# Linear A — reading pieces",

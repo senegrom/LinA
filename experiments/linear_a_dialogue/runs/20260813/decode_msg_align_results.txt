@@ -1,0 +1,64 @@
+==========================================================================
+TRANSLITERATION  (AB numbers -> Linear B syllabic values)
+==========================================================================
+
+  sign    AB     value
+  U+10600  AB002   ro
+  U+10600  AB004   te
+  U+10600  AB006   na
+  U+10600  AB007   di
+  U+10600  AB010   u
+  U+10600  AB023   mu
+  U+10600  AB026   ru
+  U+10600  AB041   si
+  U+10600  AB053   ri
+  U+10600  AB055   nu
+  U+10600  AB056   pa3
+  U+10600  AB058   su
+  U+10600  AB059   ta
+  U+10600  AB060   ra
+  U+10600  AB065   ju
+  U+10600  AB067   ki
+  U+10600  AB069   tu
+  U+10600  AB073   mi
+  U+10600  AB077   ka
+  U+10600  AB080   ma
+  U+10600  AB081   ku
+
+==========================================================================
+CONTINUOUS READING  (received line breaks discarded)
+==========================================================================
+
+  MA-KA-RI-TE · KI-RO · U-MI-NA-SI · U-SU 1 MI-TU 1 KU-RA-MU 1 MA-RU 1 KU-PA₃-NU 1 TU-JU-MA 1 U-DI-MI 1 MI-RU-TA
+
+==========================================================================
+STRUCTURAL PARSE
+==========================================================================
+
+HEADER (3 words, separated by genuine word dividers ·):
+    MA-KA-RI-TE
+    KI-RO
+    U-MI-NA-SI
+
+ENTRY LIST (each name followed by numeral 1):
+     1. U-SU             1
+     2. MI-TU            1
+     3. KU-RA-MU         1
+     4. MA-RU            1
+     5. KU-PA₃-NU        1
+     6. TU-JU-MA         1
+     7. U-DI-MI          1
+     8. MI-RU-TA          <-- no numeral: text cut here
+
+==========================================================================
+WHERE THE RECEIVED LINE BREAKS FELL
+==========================================================================
+
+The message was re-flowed to ~10 codepoints per line, which splits
+words across line ends. Words broken by the re-flow:
+    line 1/2 :  U-MI  +  NA-SI   ->  U-MI-NA-SI
+    line 2/3 :  KU    +  RA-MU   ->  KU-RA-MU
+    line 3/4 :  TU    +  JU-MA   ->  TU-JU-MA
+
+So the four received lines are NOT the tablet's lines. Any analysis
+that treats them as records will mis-segment three of the entries.
