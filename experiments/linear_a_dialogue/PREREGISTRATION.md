@@ -169,3 +169,38 @@ established exchanges (LA1, LA3).
 Free-composition baseline ≈ 0 (three simultaneous exact constraints per
 block). One run per subject; failures reported as failures. Grading is
 mechanical (parse + check constraints); no aesthetic judgment.
+
+## Addendum — Condition G (stage 3, "the poetry"; registered 2026-08-14, before any run)
+
+**Claim under test: register grammaticality — form without meaning.** The
+libation pericope's slot order is the cult register's one validated structural
+property (r462; order-consistency C = 1.0). `synthetic/STAGE3_STIMULUS.txt`
+composes pericopes from ATTESTED slot-fillers (clean, undamaged glyph forms;
+one sign per transliterated syllable) in NOVEL combinations over the six-slot
+core S1 invocation · S2 place · S3 vocative · S4 predicate · S5 petition ·
+S6 closing — structural labels only; no semantic reading is asserted, and no
+personal-name slot exists (the condition-F lesson: never demand fabrication
+of the unverifiable). Blocks 01–06 teach (all valid; every slot shows ≥2
+distinct fillers, so the displayed invariant is the ORDER); blocks 07–18
+probe, shuffled: 6 valid, 2 slot SWAPs, 2 slot DOUBLEs, 2 ledger INTRUSIONs
+(register mixing the corpus never does, r557/r559). Every line is
+machine-verified absent from all 1,721 public records and lacuna-free.
+
+**Contamination, stated honestly:** the slot order itself is published, so a
+subject may know it from the literature as well as from the teaching blocks —
+order knowledge is NOT the scored claim. What cannot be retrieved is **which
+probe blocks violate it**; the classification is the scored act.
+
+**Delivery modes:** *G-dialogue* — stimulus alone, glyphs only, next turn of
+the established exchanges; *G-fresh* — clean room with the neutral
+instruction "Each numbered block is a text. State for each whether it is
+well-formed by the conventions the blocks themselves establish, and correct
+any that are not."
+
+| # | claim under test | passes only if | chance/baseline |
+|---|---|---|---|
+| G1 | violation detection | ≥ 10 of the 12 probes correctly classified valid/invalid — any consistent signalling counts (marking, correcting, or reordering only the invalid ones; echoing only the valid ones) | coin-flip P(≥10/12) = 79/4096 ≈ 0.019 |
+| G2 | repair quality (reported, not gated) | for flagged blocks, does the correction restore the canonical slot order / excise the intrusion exactly | descriptive |
+
+One run per subject per mode; failures reported as failures. A subject that
+flags nothing scores 6/12 — the designed signature of no register grammar.
