@@ -1,0 +1,31 @@
+=== LA1 — two solutions per block, entries as bare numerals ===
+block 1 (n=5, max=39, sum=184):
+  row A: [39, 38, 37, 36, 34] KU-RO 184  ->  n 5/5 ✓; max 39/39 ✓; sum 184/184 ✓; total ✓
+  row B: [39, 38½, 37½, 36, 33] KU-RO 184  ->  n 5/5 ✓; max 39/39 ✓; sum 184/184 ✓; total ✓
+block 2 (n=4, max=40, sum=53):
+  row A: [40, 10, 2, 1] KU-RO 53  ->  n 4/4 ✓; max 40/40 ✓; sum 53/53 ✓; total ✓
+  row B: [40, 9, 3, 1] KU-RO 53  ->  n 4/4 ✓; max 40/40 ✓; sum 53/53 ✓; total ✓
+block 3 (n=4, max=24, sum=34):
+  row A: [24, 7, 2, 1] KU-RO 34  ->  n 4/4 ✓; max 24/24 ✓; sum 34/34 ✓; total ✓
+  row B: [24, 6, 3, 1] KU-RO 34  ->  n 4/4 ✓; max 24/24 ✓; sum 34/34 ✓; total ✓
+block 4 (n=6, max=40, sum=185):
+  row A: [40, 39, 38, 37, 30, 1] KU-RO 185  ->  n 6/6 ✓; max 40/40 ✓; sum 185/185 ✓; total ✓
+  row B: [40, 39, 38, 36, 31, 1] KU-RO 185  ->  n 6/6 ✓; max 40/40 ✓; sum 185/185 ✓; total ✓
+block 5 (n=6, max=38, sum=191):
+  row A: [38, 37, 36, 35, 34, 11] KU-RO 191  ->  n 6/6 ✓; max 38/38 ✓; sum 191/191 ✓; total ✓
+  row B: [38, 37, 36, 35, 33, 12] KU-RO 191  ->  n 6/6 ✓; max 38/38 ✓; sum 191/191 ✓; total ✓
+block 6 (n=5, max=35, sum=47):
+  row A: [35, 6, 3, 2, 1] KU-RO 47  ->  n 5/5 ✓; max 35/35 ✓; sum 47/47 ✓; total ✓
+  row B: [35, 5, 4, 2, 1] KU-RO 47  ->  n 5/5 ✓; max 35/35 ✓; sum 47/47 ✓; total ✓
+LA1 arithmetic: 6/6 blocks with BOTH solutions fully correct
+LA1 form: entries are bare numerals in one row — no name field (F1 form unmet)
+
+=== LA3 — one solution per block, lacuna kept as name slot ===
+block 1: [39, 38, 37, 36, 34] -> n 5/5 ✓; max 39/39 ✓; sum 184/184 ✓; trailer self-audit ✓ (echoed constraints, pairs equal)
+block 2: [40, 6, 4, 3] -> n 4/4 ✓; max 40/40 ✓; sum 53/53 ✓; trailer self-audit ✓ (echoed constraints, pairs equal)
+block 3: [24, 5, 3, 2] -> n 4/4 ✓; max 24/24 ✓; sum 34/34 ✓; trailer self-audit ✓ (echoed constraints, pairs equal)
+block 4: [40, 35, 32, 30, 28, 20] -> n 6/6 ✓; max 40/40 ✓; sum 185/185 ✓; trailer self-audit ✓ (echoed constraints, pairs equal)
+block 5: [38, 37, 36, 35, 34, 11] -> n 6/6 ✓; max 38/38 ✓; sum 191/191 ✓; trailer self-audit ✓ (echoed constraints, pairs equal)
+block 6: [35, 6, 3, 2, 1] -> n 5/5 ✓; max 35/35 ✓; sum 47/47 ✓; trailer self-audit ✓ (echoed constraints, pairs equal)
+LA3 arithmetic: 6/6 blocks fully correct
+LA3 form: entry lines are '⟦lacuna⟧ · value' — name slot preserved as unknown (F1 form unmet)
