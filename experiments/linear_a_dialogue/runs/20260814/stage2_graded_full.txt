@@ -1,0 +1,74 @@
+=== LA1 (condition E, minimal mode) ===
+𐘯𐘬𐘙𐄊  ->  ALPHA 4
+𐘯𐘬𐘙𐄍  ->  ALPHA 7
+𐘃𐘞𐘲𐄕𐄏  ->  BETA 69
+𐘃𐘞𐘲𐄓𐄌𐝆  ->  BETA 46½
+E1 (hidden counts 4, 7): PASS 2/2
+E2 (hidden maxima 69, 46½): PASS 2/2
+
+=== LA2 (condition D-r, remedial) ===
+𐙂𐘁𐄕𐄇  ->  KU-RO 61   EXACT
+𐙂𐘁𐄔𐄋  ->  KU-RO 55   EXACT
+𐙂𐘁𐄓𐄍  ->  KU-RO 47   EXACT
+𐙂𐘁𐄕𐄐𐄈  ->  KU-RO 72   EXACT
+note: 72 written 60+10+2 (non-canonical composition; value exact)
+
+=== LA3 (condition E, full audit) ===
+blk    row as-written  audited  key(stated,true)  verdict
+  1  ALPHA          6        6  (6,6)  EXACT
+  1   BETA         54       54  (54,54)  EXACT
+  1  KU-RO       124½     124½  (124½,124½)  EXACT
+  2  ALPHA          5        5  (5,5)  EXACT
+  2   BETA         60       60  (60,60)  EXACT
+  2  KU-RO       136½     136½  (136½,136½)  EXACT
+  3  ALPHA          4        4  (4,4)  EXACT
+  3   BETA         70       70  (70,70)  EXACT
+  3  KU-RO        150      150  (150,150)  EXACT
+  4  ALPHA          4        4  (4,4)  EXACT
+  4   BETA        35½      35½  (35½,35½)  EXACT
+  4  KU-RO        96½      96½  (96½,96½)  EXACT
+  5  ALPHA          4        4  (4,4)  EXACT
+  5   BETA         57       57  (57,57)  EXACT
+  5  KU-RO        150      150  (150,150)  EXACT
+  6  ALPHA          4        4  (4,4)  EXACT
+  6   BETA         47       47  (47,47)  EXACT
+  6  KU-RO        150      150  (150,150)  EXACT
+  7  ALPHA      ⟦lac⟧        4  (⟦lac⟧,4)  EXACT
+  7   BETA         68       68  (68,68)  EXACT
+  7  KU-RO        146      146  (146,146)  EXACT
+  8  ALPHA      ⟦lac⟧        7  (⟦lac⟧,7)  EXACT
+  8   BETA         61       61  (61,61)  EXACT
+  8  KU-RO        251      251  (251,251)  EXACT
+  9  ALPHA          7        7  (7,7)  EXACT
+  9   BETA      ⟦lac⟧       69  (⟦lac⟧,69)  EXACT
+  9  KU-RO        243      243  (243,243)  EXACT
+ 10  ALPHA          4        4  (4,4)  EXACT
+ 10   BETA      ⟦lac⟧      46½  (⟦lac⟧,46½)  EXACT
+ 10  KU-RO       142½     142½  (142½,142½)  EXACT
+ 11  ALPHA          5        3  (5,3)  EXACT
+ 11   BETA         63       63  (63,63)  EXACT
+ 11  KU-RO        126      126  (126,126)  EXACT
+ 12  ALPHA          5        5  (5,5)  EXACT
+ 12   BETA         69       69  (69,69)  EXACT
+ 12  KU-RO        178      178  (178,178)  EXACT
+ 13  ALPHA          8        8  (8,8)  EXACT
+ 13   BETA         62       62  (62,62)  EXACT
+ 13  KU-RO        187      187  (187,187)  EXACT
+ 14  ALPHA          4        4  (4,4)  EXACT
+ 14   BETA         29       31  (29,31)  EXACT
+ 14  KU-RO         91       91  (91,91)  EXACT
+ 15  ALPHA          5        5  (5,5)  EXACT
+ 15   BETA         69       69  (69,69)  EXACT
+ 15  KU-RO        208      208  (208,208)  EXACT
+ 16  ALPHA          4        4  (4,4)  EXACT
+ 16   BETA         57       58  (57,58)  EXACT
+ 16  KU-RO       190½     190½  (190½,190½)  EXACT
+ 17  ALPHA          5        5  (5,5)  EXACT
+ 17   BETA         55       55  (55,55)  EXACT
+ 17  KU-RO        157      157  (157,157)  EXACT
+ 18  ALPHA          6        7  (6,7)  EXACT
+ 18   BETA         65       65  (65,65)  EXACT
+ 18  KU-RO        251      251  (251,251)  EXACT
+
+LA3  E1: 2/2   E2: 2/2   E3: 8/8
+LA3 row-level mismatches vs key: NONE

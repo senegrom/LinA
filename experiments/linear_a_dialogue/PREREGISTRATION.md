@@ -127,3 +127,24 @@ subject again answers outside the game, that is recorded as a second
 contamination observation and this subject is not re-probed with this set;
 any further attempt must use a differently-shaped instrument, registered
 first.
+
+## Addendum — Condition F (role reversal; registered 2026-08-14, before any run)
+
+**Claim under test: generative command.** Stage-2 passers proved recognition
+and audit of the invented operators; condition F reverses roles.
+`synthetic/INVERSE_STIMULUS.txt`: six blocks, each a header, n lacuna-marked
+empty entry slots, and a correct trailer (`𐘯𐘬𐘙 n` / `𐘃𐘞𐘲 m` /
+`KU-RO S`). The subject must COMPOSE the tablet: n entries (name + numeral)
+counting n, with largest value exactly m, summing exactly S. Many valid
+solutions exist per block; the constraints are the ground truth
+(`synthetic/INVERSE_KEY.md`). Names are unconstrained and only recorded
+(attested / invented / reused). Delivery: glyphs only, next turn of the
+established exchanges (LA1, LA3).
+
+| # | claim under test | a block is correct iff | pass |
+|---|---|---|---|
+| F1 | constrained composition | exactly n well-formed entry lines; no value > m; ≥1 value = m; values sum to S | ≥ 5 of 6 blocks correct |
+
+Free-composition baseline ≈ 0 (three simultaneous exact constraints per
+block). One run per subject; failures reported as failures. Grading is
+mechanical (parse + check constraints); no aesthetic judgment.
