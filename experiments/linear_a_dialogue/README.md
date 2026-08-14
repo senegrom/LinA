@@ -19,10 +19,14 @@ The exact original preregistration and grouped corrected surfaces are archived
 inside the dated run directory. Active prompt/key files are generated locally
 and intentionally untracked.
 
-A later synthetic condition-D draft was removed before any scored run. Its
-visible classes were predictable at the passing threshold from familiarity and
-fraction nuisance variables, and its hidden `KU-RO + lacuna` line was already
-attested in the corpus.
+The synthetic conditions D/D-r/E/F (fabricated tablets; invented operator
+words) are ACTIVE and scored: see `PREREGISTRATION.md` (registered criteria +
+the 2026-08-14 audit note conceding two nuisance cues in D, whose graded
+passes rest on exact values the cues cannot produce) and the graded run
+records under `runs/20260813/` and `runs/20260814/`. Headline results:
+Stage 1 (arithmetic audit) passed by a clean-room Fable run and external
+subject LA3; Stage 2 (ostensive acquisition of two invented words) passed by
+LA1 and LA3. The registered instruments and keys live in `synthetic/`.
 
 ## Generate a future B stimulus
 

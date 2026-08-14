@@ -1,5 +1,26 @@
 # Pre-registration — written before any model output was seen
 
+> **Audit note (2026-08-14).** A parallel-agent maintenance pass audited this
+> document and the instruments; its valid corrections are recorded here by
+> annotation — the registered text below stands unedited (append-only rule).
+> (1) **Conditions A–C are pilot-only, unscored** — the corrected B surface
+> was one contiguous 15/10 block (boundary-finding, not classification), and
+> C's threshold of 8 exceeded the eligible denominator (only 3 selected
+> ledgers visibly carry `KU-RO`). (2) **B's null was misquoted**: the exact
+> fixed-marginal tail is P(≥21) = 4,876/3,268,760 ≈ 0.00149, not ≈0.0009.
+> (3) **Condition D carries two nuisance cues**, conceded: name-type
+> (4/5 closed tablets use attested names, 4/5 broken invented) and fraction
+> presence (fractions only in broken/hidden tablets). Ceiling analysis: the
+> cues alone reach at most 8/10 on D1 — **below the registered ≥9/10** — and
+> cannot produce D2's exact hidden totals or D3's exact signed deltas, which
+> is where the graded passes rest (Fable 10/10+2/2+5/5; LA3 12/12 lines
+> exact). D verdicts therefore stand, with the caveat on record; any future
+> D-style set must balance class against familiarity and fraction presence.
+> (4) The hidden `KU-RO+lacuna` line is not corpus-novel (damaged corpus
+> totals have the same shape); the novelty claim applies to valued lines.
+> The maintenance pass had deleted the D instruments before the scored runs
+> landed; they are restored, as run-referenced registered instruments.
+
 Session: 2026-08-13. Model: Claude Opus (headless, `claude -p`, fresh
 non-resumed session per condition). Stimulus: `MESSAGE_PURE.txt` (zero-ASCII)
 for condition A, `MESSAGE_INDEXED.txt` for conditions B–C. The grading key was
