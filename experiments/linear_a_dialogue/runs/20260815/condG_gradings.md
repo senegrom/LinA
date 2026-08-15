@@ -69,3 +69,17 @@ any Linear A word means; all of it bears on what a communication channel can
 carry when both sides can verify each other. Form travels; meaning still
 does not — the experiment's mirror of the programme's own conclusion:
 function recovered, language mostly not.
+
+## Addendum — LA1's pericope, source-checked
+
+Every word of LA1's composition is attested verbatim, and each comes from a
+**different real object**: JA-TA-I-*301-U-JA (AP Za 1, Apodoulou),
+JA-DI-KI-TU (IO Za 2, Iouktas), JA-SA-SA-RA-MA (KN Za 10, Knossos),
+U-NA-RU-KA-NA-TI (PK Za 11, Palaikastro), I-PI-NA-MI-NA (PK Za 10,
+Palaikastro), SI-RU-TE (four sites). The line is a cento spanning five
+sanctuaries. And its variant selection is not copied: in slots S1–S3 it
+chose the JA-initial variant of all three formula words — the attested
+(J)A- alternation (r510: bound cult-formant, not a productive prefix) —
+producing an onset sequence (𐘱𐘱𐘱) that occurs in **no teaching block**.
+Onset harmonisation is the one stylistic axis this register offers, and
+LA1 used it. Recorded as observation; nothing semantic follows.
