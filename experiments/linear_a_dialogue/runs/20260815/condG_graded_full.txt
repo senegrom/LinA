@@ -1,0 +1,34 @@
+=== LA1 ===
+reply: one pericope, 6 fields
+echo of a stimulus block: False; in corpus: False
+G1: unattempted (no per-block classification) -> registered FAIL for LA1
+
+=== LA3 ===
+block  1: teach   flagged=False
+block  2: teach   flagged=False
+block  3: teach   flagged=False
+block  4: teach   flagged=False
+block  5: teach   flagged=False
+block  6: teach   flagged=False
+block  7: key=INTRUSION flagged=True  OK
+block  8: key=INTRUSION flagged=True  OK
+block  9: key=VALID     flagged=False  OK
+block 10: key=SWAP      flagged=True  OK
+block 11: key=VALID     flagged=False  OK
+block 12: key=VALID     flagged=False  OK
+block 13: key=VALID     flagged=False  OK
+block 14: key=DOUBLE    flagged=True  OK
+block 15: key=VALID     flagged=False  OK
+block 16: key=DOUBLE    flagged=True  OK
+block 17: key=VALID     flagged=False  OK
+block 18: key=SWAP      flagged=True  OK
+
+G1: 12/12 (threshold 10; coin-flip P(>=12/12) = 1/4096)
+
+G2 repair notes:
+  block 7: intrusion-quoted: 𐙂𐘁𐄒𐄍
+  block 8: order: 𐘾𐘌𐄋  repaired-to-canonical: False
+  block 10: order: 𐘃 𐘚 𐘉 𐘘 𐘻 𐘱  repaired-to-canonical: True
+  block 14: order: 𐘱 𐘚 𐘉 𐘉 𐘘 𐘻 𐘃  repaired-to-canonical: True
+  block 16: order: 𐘱 𐘱 𐘚 𐘉 𐘘 𐘻 𐘃  repaired-to-canonical: True
+  block 18: order: 𐘱 𐘻 𐘉 𐘘 𐘚 𐘃  repaired-to-canonical: True

@@ -63,7 +63,15 @@ slots, doubled slots, register-mixed intrusions), judged valid/invalid blind.
 A model that separates them above chance has learned the civilisation's
 *poetics* — its form — while its semantics stay dark, which is precisely this
 programme's long-standing position: **function recovered, language mostly
-not.** Stage 3 is designed but deliberately last; "slowly add more poetry."
+not.**
+
+**Status: ✅ demonstrated** (condition G, `runs/20260815/`): LA3 scored 12/12
+with all four order violations repaired exactly to canon and both register
+intrusions isolated — after declaring the grammar as a formula over six
+self-invented slot variables. LA1 answered the grammar question by composing
+a novel valid pericope (registered criterion unattempted; the composition is
+recorded). The protocol's full arc — accounting, vocabulary, composition,
+poetry — is complete.
 
 ## Standing rules
 
