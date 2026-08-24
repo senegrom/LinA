@@ -227,6 +227,12 @@ as independent.
 
 ## Intake procedure
 
+The current acquisition targets, lawful routes, redistribution boundaries, and
+claim-specific unlocks are registered in
+[`data/provenance/evidence_acquisition_queue.tsv`](../data/provenance/evidence_acquisition_queue.tsv).
+An item marked `PERMISSION_REQUIRED` or `PENDING_LAWFUL_ACQUISITION` is not
+evidence presently held by the repository.
+
 1. register the source and licence/access terms, acquiring it only through
    licensed or authorised channels — never by bypassing a publisher's or
    repository's access controls;

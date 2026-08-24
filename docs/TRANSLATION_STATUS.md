@@ -48,6 +48,13 @@ records because the units and segmentation differ. A lawfully acquired edition
 may contribute factual identifier mappings with page citations, but neither
 edition text nor plates belong in git.
 
+The open evidence requests are machine-readable in
+`data/provenance/evidence_acquisition_queue.tsv`. It distinguishes ordinary
+lawful acquisition from redistribution permission and records exactly which
+factual, non-reconstructive derivatives may enter the repository. It also
+tracks restricted INSCRIBE/pa-i-to surfaces and the exact CH↔Linear A pair
+metadata required to rerun R670.
+
 ## Semantic-frame contract
 
 Each R665 line keeps five confidence axes independent:

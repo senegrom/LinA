@@ -36,6 +36,34 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
         patterns = (ROOT / ".gitignore").read_text(encoding="utf-8").splitlines()
         self.assertIn("artifacts/r665/", patterns)
 
+    def test_acquisition_queue_separates_access_from_redistribution(self):
+        with (ROOT / "data/provenance/evidence_acquisition_queue.tsv").open(
+            encoding="utf-8", newline=""
+        ) as handle:
+            rows = {
+                row["item_id"]: row
+                for row in csv.DictReader(handle, delimiter="\t")
+            }
+
+        self.assertEqual(
+            rows["rila_s1_concordance"]["status"],
+            "PENDING_LAWFUL_ACQUISITION",
+        )
+        self.assertIn(
+            "Do not commit",
+            rows["rila_s1_concordance"]["redistribution_rule"],
+        )
+        self.assertEqual(
+            rows["inscribe_kh6_ioza2"]["status"], "PERMISSION_REQUIRED"
+        )
+        self.assertEqual(
+            rows["davis_ch_la_pairs"]["status"], "PAIR_METADATA_MISSING"
+        )
+        self.assertIn(
+            "never same-language identity",
+            rows["davis_ch_la_pairs"]["claim_unlock"],
+        )
+
 
 if __name__ == "__main__":
     unittest.main()
