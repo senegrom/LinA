@@ -1,0 +1,65 @@
+==============================================================================
+R669 -- FROZEN LINEAR-B MASKED-VALUE PROCEDURE ON LINEAR A
+==============================================================================
+
+CLAIM CEILING: provisional phonetic feature/value only; never READ/gloss/language.
+No corpus or translation mutation.
+
+FROZEN TRANSFER
+  R668 result=POSITIVE_CONTROL_PASS; candidates=61; min support=16; margin=0.10; no LA retuning.
+  Seed=66920260824; paired-label simulations=10000; Python=3.12.13; stdlib only.
+  Exact Linear B homographs/name slots are diagnostics only and contribute zero primary score.
+
+LINEAR A CENSUS
+  Baseline records=1721; numbered sign types=130.
+  Clean face-collapsed in-word contexts=169; eligible signs=22; searched signs=22.
+  Look-elsewhere family=1342 sign/candidate pairs plus 22 sign maxima.
+
+PREREGISTERED PRIMARY TARGETS
+  *118: clean=14, objects=14, winner=ko, min-support=4, margin=0.000, heldout-common=1 -> UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN
+  *301: clean=32, objects=32, winner=ma, min-support=11, margin=0.171, heldout-common=1 -> UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN
+  *306: clean=9, objects=9, winner=a, min-support=5, margin=0.000, heldout-common=3 -> UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN
+  *314: clean=5, objects=5, winner=a, min-support=3, margin=0.000, heldout-common=2 -> UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN
+  *47: clean=5, objects=4, winner=ki, min-support=3, margin=0.968, heldout-common=0 -> UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN
+
+EXHAUSTIVE SEARCHED POPULATION
+  *118: ko support=4 margin=0.000 dirs=0 objects/sites=8/3 validation=1 -> UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN
+  *164: a support=1 margin=0.000 dirs=1 objects/sites=1/1 validation=1 -> UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN
+  *188: a support=3 margin=0.000 dirs=1 objects/sites=3/1 validation=1 -> UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN
+  *21F: ra support=6 margin=0.188 dirs=0 objects/sites=6/2 validation=3 -> UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN
+  *28B: a support=1 margin=0.000 dirs=1 objects/sites=1/1 validation=0 -> UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN
+  *301: ma support=11 margin=0.171 dirs=1 objects/sites=11/6 validation=1 -> UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN
+  *305: a support=5 margin=0.000 dirs=1 objects/sites=5/3 validation=2 -> UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN
+  *306: a support=5 margin=0.000 dirs=1 objects/sites=5/2 validation=3 -> UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN
+  *310: de support=5 margin=0.000 dirs=1 objects/sites=5/2 validation=1 -> UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN
+  *312: a support=2 margin=0.000 dirs=1 objects/sites=2/1 validation=1 -> UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN
+  *314: a support=3 margin=0.000 dirs=1 objects/sites=3/3 validation=2 -> UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN
+  *321: a support=3 margin=0.000 dirs=1 objects/sites=3/3 validation=0 -> UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN
+  *323: a support=0 margin=0.000 dirs=1 objects/sites=0/0 validation=0 -> UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN
+  *325: a3 support=1 margin=0.000 dirs=1 objects/sites=1/1 validation=2 -> UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN
+  *331: a support=1 margin=0.000 dirs=1 objects/sites=1/1 validation=0 -> UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN
+  *333: a support=1 margin=0.000 dirs=1 objects/sites=1/1 validation=0 -> UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN
+  *34: a support=2 margin=0.000 dirs=1 objects/sites=2/1 validation=1 -> UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN
+  *363: a support=0 margin=0.000 dirs=1 objects/sites=0/0 validation=0 -> UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN
+  *47: ki support=3 margin=0.968 dirs=1 objects/sites=2/2 validation=0 -> UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN
+  *49: a support=3 margin=0.000 dirs=1 objects/sites=3/2 validation=1 -> UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN
+  *805: a2 support=1 margin=0.000 dirs=0 objects/sites=1/1 validation=2 -> UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN
+  *86: do support=3 margin=0.000 dirs=0 objects/sites=3/2 validation=4 -> UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN
+
+VERDICT
+  NO_PROVISIONAL_VALUE_CANDIDATE.
+  Provisional candidates=0. All non-passing signs remain opaque/abstained.
+  Exact homographs cannot rescue a primary-score failure.
+
+INPUT HASHES
+  linear_a_baseline: cb3353688126f77f7f7af3059afed7cd582920fc03926b332057c639c333e660  data/lineara.xyz/LinearAInscriptions.json
+  r668_A_lexicon: ecf9e402677c5835e1814efb6c67c2fd475d3b9bbec1d3e527a23c2d45a37041  data/external/zolden/lb_lexicon.tsv
+  r668_A_names: adecd2b0ea91353840c15378de90117b01451884416b8d9b522869fe101fa3d0  data/external/zolden/lb_name_slots.tsv
+  r668_B_lexicon: 1722773feb2fa96e6425ee2b87d6392c3df38589e8c579b534aad57f4036a8d2  data/external/zolden/lb2_lexicon.tsv
+  r668_B_names: 87d0f4ff0750e3ea5c0490635addafcf62d558c6630b629c4f4457a9ddfc5665  data/external/zolden/lb2_name_slots.tsv
+  r668_frozen_report: 76336efbb5cfc367b59655619172f890d0d75657f13953865ed7c43b0397ea6e  reports/r668/lb_masked_value_calibration.json
+  r668_procedure: 3ddba71295d15e538ecc8ab9ba462e672ab9c9033be895273428541619252c3a  analysis/r668_lb_masked_value_calibration.py
+
+Outputs:
+  reports/r669/numbered_sign_masked_recovery.json
+  reports/r669/numbered_sign_masked_recovery.tsv
