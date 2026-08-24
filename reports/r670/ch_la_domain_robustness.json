@@ -1,0 +1,453 @@
+{
+  "claim_ceiling": "Structural mapping and domain transfer only. No sign value, gloss, named grammatical function, lexical reading, language identity, affiliation update or decipherment.",
+  "corpus_accounting": {
+    "by_material": {
+      "CLAY_ADMIN": {
+        "lines": 2273,
+        "physical_objects": 323,
+        "record_faces": 419,
+        "sites": 17,
+        "supports": [
+          "3-sided bar",
+          "4-sided bar",
+          "Lames (short thin tablet)",
+          "Tablet"
+        ]
+      },
+      "SEALING": {
+        "lines": 1058,
+        "physical_objects": 1046,
+        "record_faces": 1047,
+        "sites": 12,
+        "supports": [
+          "Nodule",
+          "Roundel",
+          "Sealing"
+        ]
+      },
+      "VESSEL": {
+        "lines": 422,
+        "physical_objects": 166,
+        "record_faces": 180,
+        "sites": 34,
+        "supports": [
+          "Clay vessel",
+          "Stone vessel",
+          "Triton",
+          "clay vessel"
+        ]
+      }
+    },
+    "grouped_multiface_objects": 100,
+    "included_physical_objects": 1535,
+    "included_record_faces": 1646
+  },
+  "cross_script_pair_input_audit": {
+    "adjudication": "CROSS_SCRIPT_PAIR_ROBUSTNESS_ABSTAIN_MISSING_IDENTITIES_AND_DOMAIN_METADATA",
+    "committed_homomorphic_context_rows": 4,
+    "committed_homomorphic_context_sites": 1,
+    "degree_preserving_cross_script_null_scoreable": false,
+    "homomorphic_context_is_pair_experiment_input": false,
+    "leave_one_object_or_site_out_cross_script_transfer_scoreable": false,
+    "material_stratified_cross_script_transfer_scoreable": false,
+    "missing_fields": [
+      {
+        "field": "source_pair_edge_identities",
+        "reason": "Only the aggregate target-pair count is committed."
+      },
+      {
+        "field": "target_pair_edge_identities",
+        "reason": "The exact Davis benchmark pair set is not committed."
+      },
+      {
+        "field": "scholarly_sign_mapping",
+        "reason": "The 21-sign mapping used by the experiment is not committed as a machine-readable table."
+      },
+      {
+        "field": "source_and_target_sign_degrees",
+        "reason": "Degree-preserving remapping cannot be defined from overlap totals."
+      },
+      {
+        "field": "pair_to_physical_object",
+        "reason": "Pairs cannot be blocked by faces, fragments or repeated impressions."
+      },
+      {
+        "field": "pair_support_material",
+        "reason": "The published aggregate cannot be stratified into clay, bar, vessel and seal domains."
+      },
+      {
+        "field": "pair_site",
+        "reason": "Leave-one-site-out prediction cannot be scored."
+      },
+      {
+        "field": "physical_order_authority",
+        "reason": "Editorially linearised seal order cannot be separated from physically secure order."
+      }
+    ],
+    "published_aggregate": {
+      "null_mean": 18.944,
+      "null_sd": 4.489,
+      "observed": 32,
+      "published_tail_p": 0.0028,
+      "source_locator": "Davis 2024 ch. 8, Tables 8.19 and 8.23, pp. 184, 187-188",
+      "target_pairs": 60
+    }
+  },
+  "decision_gates": {
+    "all_heldout_materials_pass": false,
+    "degree_preserving_cross_script_inputs_complete": false,
+    "object_site_heldout_cross_script_inputs_complete": false,
+    "sealing_material_transfer_pass": false,
+    "source_positive_control_pass": true,
+    "vessel_material_transfer_pass": false
+  },
+  "evaluations": {
+    "CLAY_TO_SEALING": {
+      "gates": {
+        "empirical_p": false,
+        "minimum_effect_size": false,
+        "minimum_movable_strata": true,
+        "minimum_negative_objects": true,
+        "minimum_physical_objects": true,
+        "minimum_positive_objects": false,
+        "minimum_positive_sites": true,
+        "minimum_positive_supports": true,
+        "minimum_sites": true,
+        "positive_site_concentration": true,
+        "repeated_impression_family_control": false,
+        "simulation_count": true
+      },
+      "metrics": {
+        "balanced_accuracy": 0.5300411025145068,
+        "largest_positive_site": "Haghia Triada",
+        "largest_positive_site_share": 0.5625,
+        "line_confusion": {
+          "false_negative": 16,
+          "false_positive": 4,
+          "true_negative": 1037,
+          "true_positive": 1
+        },
+        "lines": 1058,
+        "negative_objects": 1034,
+        "object_weighted_sensitivity": 0.0625,
+        "object_weighted_specificity": 0.9975822050290135,
+        "physical_objects": 1046,
+        "positive_objects": 16,
+        "positive_objects_by_site": {
+          "Gournia": 2,
+          "Haghia Triada": 9,
+          "Kea": 1,
+          "Khania": 1,
+          "Malia": 1,
+          "Phaistos": 1,
+          "Samothrace": 1
+        },
+        "positive_objects_by_support": {
+          "Nodule": 9,
+          "Roundel": 7
+        },
+        "positive_sites": 7,
+        "positive_supports": 2,
+        "sites": 12
+      },
+      "name": "CLAY_TO_SEALING",
+      "null": {
+        "balanced_accuracy_gain": -0.0029099673597677844,
+        "empirical_upper_tail_p": 1.0,
+        "fixed_objects": 15,
+        "movable_strata": 13,
+        "name": "SITE_SUPPORT_OBJECT_VECTOR_PERMUTATION",
+        "null_mean": 0.5329510698742745,
+        "null_q025": 0.5300411025145066,
+        "null_q975": 0.5617746615087037,
+        "null_sd": 0.009158368350719858,
+        "observed_balanced_accuracy": 0.5300411025145068,
+        "preserves": [
+          "physical-object target vectors",
+          "site",
+          "exact support",
+          "object line count",
+          "target prevalence within each stratum"
+        ],
+        "seed": 67020260826,
+        "simulations": 10000,
+        "strata": 28,
+        "upper_tail_count": 10000
+      },
+      "pass": false
+    },
+    "CLAY_TO_VESSEL": {
+      "gates": {
+        "empirical_p": false,
+        "minimum_effect_size": false,
+        "minimum_movable_strata": true,
+        "minimum_negative_objects": true,
+        "minimum_physical_objects": true,
+        "minimum_positive_objects": true,
+        "minimum_positive_sites": true,
+        "minimum_positive_supports": true,
+        "minimum_sites": true,
+        "positive_site_concentration": false,
+        "repeated_impression_family_control": true,
+        "simulation_count": true
+      },
+      "metrics": {
+        "balanced_accuracy": 0.6933503118216493,
+        "largest_positive_site": "Zakros",
+        "largest_positive_site_share": 0.7027027027027027,
+        "line_confusion": {
+          "false_negative": 24,
+          "false_positive": 91,
+          "true_negative": 181,
+          "true_positive": 126
+        },
+        "lines": 422,
+        "negative_objects": 157,
+        "object_weighted_sensitivity": 0.6013923013923014,
+        "object_weighted_specificity": 0.7853083222509973,
+        "physical_objects": 166,
+        "positive_objects": 37,
+        "positive_objects_by_site": {
+          "Haghia Triada": 1,
+          "Knossos": 2,
+          "Larani": 1,
+          "Malia": 1,
+          "Palaikastro": 1,
+          "Petras": 1,
+          "Psykhro": 1,
+          "Syme": 1,
+          "Thera": 2,
+          "Zakros": 26
+        },
+        "positive_objects_by_support": {
+          "Clay vessel": 8,
+          "Stone vessel": 29
+        },
+        "positive_sites": 10,
+        "positive_supports": 2,
+        "sites": 34
+      },
+      "name": "CLAY_TO_VESSEL",
+      "null": {
+        "balanced_accuracy_gain": 0.00297283944565796,
+        "empirical_upper_tail_p": 0.4336566343365663,
+        "fixed_objects": 37,
+        "movable_strata": 31,
+        "name": "SITE_SUPPORT_OBJECT_VECTOR_PERMUTATION",
+        "null_mean": 0.6903774723759915,
+        "null_q025": 0.658371953117176,
+        "null_q975": 0.7210854876459972,
+        "null_sd": 0.015989213555018797,
+        "observed_balanced_accuracy": 0.6933503118216494,
+        "preserves": [
+          "physical-object target vectors",
+          "site",
+          "exact support",
+          "object line count",
+          "target prevalence within each stratum"
+        ],
+        "seed": 67020260825,
+        "simulations": 10000,
+        "strata": 68,
+        "upper_tail_count": 4336
+      },
+      "pass": false
+    },
+    "SOURCE_CLAY_LEAVE_ONE_SITE_OUT": {
+      "gates": {
+        "empirical_p": true,
+        "minimum_effect_size": true,
+        "minimum_movable_strata": true,
+        "minimum_negative_objects": true,
+        "minimum_physical_objects": true,
+        "minimum_positive_objects": true,
+        "minimum_positive_sites": true,
+        "minimum_positive_supports": true,
+        "minimum_sites": true,
+        "positive_site_concentration": true,
+        "repeated_impression_family_control": true,
+        "simulation_count": true
+      },
+      "metrics": {
+        "balanced_accuracy": 0.6411857686683471,
+        "largest_positive_site": "Haghia Triada",
+        "largest_positive_site_share": 0.525096525096525,
+        "line_confusion": {
+          "false_negative": 165,
+          "false_positive": 396,
+          "true_negative": 498,
+          "true_positive": 1214
+        },
+        "lines": 2273,
+        "negative_objects": 287,
+        "object_weighted_sensitivity": 0.684061659061659,
+        "object_weighted_specificity": 0.5983098782750351,
+        "physical_objects": 323,
+        "positive_objects": 259,
+        "positive_objects_by_site": {
+          "Arkhalkhori": 6,
+          "Gournia": 1,
+          "Haghia Triada": 136,
+          "Khania": 77,
+          "Knossos": 6,
+          "Malia": 5,
+          "Palaikastro": 2,
+          "Papourou": 1,
+          "Petras": 4,
+          "Phaistos": 14,
+          "Pyrgos": 2,
+          "Thera": 2,
+          "Tylissos": 2,
+          "Zominthos": 1
+        },
+        "positive_objects_by_support": {
+          "3-sided bar": 1,
+          "4-sided bar": 2,
+          "Lames (short thin tablet)": 5,
+          "Tablet": 251
+        },
+        "positive_sites": 14,
+        "positive_supports": 4,
+        "sites": 17
+      },
+      "name": "SOURCE_CLAY_LEAVE_ONE_SITE_OUT",
+      "null": {
+        "balanced_accuracy_gain": 0.059968923006161745,
+        "empirical_upper_tail_p": 9.999000099990002e-05,
+        "fixed_objects": 44,
+        "movable_strata": 45,
+        "name": "SITE_SUPPORT_OBJECT_VECTOR_PERMUTATION",
+        "null_mean": 0.5812168456621853,
+        "null_q025": 0.5638733288559072,
+        "null_q975": 0.5988299806748368,
+        "null_sd": 0.008984320136339215,
+        "observed_balanced_accuracy": 0.6411857686683471,
+        "preserves": [
+          "physical-object target vectors",
+          "site",
+          "exact support",
+          "object line count",
+          "target prevalence within each stratum"
+        ],
+        "seed": 67020260824,
+        "simulations": 10000,
+        "strata": 89,
+        "upper_tail_count": 0
+      },
+      "pass": true
+    }
+  },
+  "frozen_source_model": {
+    "centroids": {
+      "0": [
+        0.598434004474273,
+        1.0883668903803132,
+        0.1610738255033557,
+        0.4955257270693512,
+        0.035794183445190156,
+        0.31543624161073824,
+        0.2695749440715884,
+        5.880313199105146
+      ],
+      "1": [
+        1.0398839738941261,
+        1.8005801305293692,
+        0.09934735315445975,
+        0.01015228426395939,
+        0.018129079042784626,
+        0.09934735315445975,
+        0.12907904278462654,
+        7.697606961566352
+      ]
+    },
+    "pooled_means": [
+      0.8662560492740871,
+      1.5204575450945887,
+      0.12362516498020237,
+      0.20105587329520458,
+      0.025076990761108666,
+      0.18433787945446548,
+      0.18433787945446548,
+      6.982842058952926
+    ],
+    "pooled_scales": [
+      0.6442209300217593,
+      1.4464025680911545,
+      0.3914289189750989,
+      0.4051567434455326,
+      0.15635899492985983,
+      0.38775949460032105,
+      0.38775949460032105,
+      2.7357864365553937
+    ],
+    "training_class_counts": {
+      "has_numeral": 1379,
+      "no_numeral": 894
+    },
+    "training_lines": 2273
+  },
+  "inputs": {
+    "davis_aggregate": {
+      "path": "data/cross_script/davis_2024_syllabotactic_results.tsv",
+      "rows": 4,
+      "sha256": "2e6ef324acfd40ccf90f1a68dfeeda25f77a96556fb1bac0f21b1df30eb68f08"
+    },
+    "homomorphic_context_audit": {
+      "path": "data/cross_script/ch_homomorphic_target_audit.tsv",
+      "rows": 4,
+      "sha256": "4c9e2e26027551629b0d44ccdefa73918e0116891444aabfd3659a908503de8e"
+    },
+    "linear_a_corpus": {
+      "path": "data/lineara.xyz/inscriptions.json",
+      "records": 1721,
+      "sha256": "cb3353688126f77f7f7af3059afed7cd582920fc03926b332057c639c333e660"
+    }
+  },
+  "maximum_claim": "The sign-blind Linear A source positive control is detectable, but its topology does not beat the registered site/support/object-stratified null in either held-out material. The aggregate CH-to-Linear-A pair result cannot be rescored with degree-preserving or held-out object/site nulls from the committed evidence.",
+  "next_data_trigger": "Commit the exact Davis source/target pair identities, scholarly mapping, physical-object IDs, support/material, site, order authority and sign-class exclusions; then run degree-preserving remapping with complete object/site/material holdouts.",
+  "preregistered_design": {
+    "discovery_inputs": "committed raw Linear A words plus physical-object, support and site metadata",
+    "face_rule": "group sibling face/recto-verso IDs only when site and support agree",
+    "feature_firewall": "numeral tokens are masked; sign identity, transliteration, gloss, shape and homomorphic annotation are absent",
+    "features": [
+      "raw_sign_groups_capped_5",
+      "raw_sign_glyphs_capped_12",
+      "dividers_capped_2",
+      "other_tokens_capped_2",
+      "singleton_face",
+      "face_initial",
+      "face_final",
+      "face_lines_capped_10"
+    ],
+    "gates": {
+      "maximum_empirical_p": 0.01,
+      "maximum_positive_site_share": 0.6,
+      "minimum_balanced_accuracy_gain": 0.05,
+      "minimum_movable_strata": 10,
+      "minimum_negative_objects": 20,
+      "minimum_physical_objects": 40,
+      "minimum_positive_objects": 20,
+      "minimum_positive_sites": 3,
+      "minimum_positive_supports": 2,
+      "minimum_sites": 3,
+      "repeated_impression_family_control_required_for_sealings": true
+    },
+    "heldout_materials": [
+      "VESSEL",
+      "SEALING"
+    ],
+    "model": "fixed standardized nearest centroid; no fitted hyperparameters or threshold search",
+    "null": "permute complete target vectors between physical objects within site x exact support x line-count strata",
+    "primary_unit": "physical object with equal object weighting inside each class recall",
+    "repeated_impression_rule": "The corpus has no seal-impression-family identifier, so sealing transfer is diagnostic and cannot pass its coverage gates.",
+    "seed": 67020260824,
+    "simulations": 10000,
+    "source_material": "CLAY_ADMIN",
+    "source_validation": "leave one complete site out"
+  },
+  "promotion": false,
+  "promotions": [],
+  "round": "r670",
+  "status": "SCORED_DOMAIN_ROBUSTNESS_WITH_CROSS_SCRIPT_ABSTENTION",
+  "verdict": "CROSS_SCRIPT_STRUCTURAL_TRANSFER_NOT_IDENTIFIED"
+}

@@ -1,0 +1,42 @@
+ROUND r670 — CH ↔ LINEAR A STRUCTURAL-DOMAIN ROBUSTNESS
+==============================================================================
+
+STATUS: SCORED_DOMAIN_ROBUSTNESS_WITH_CROSS_SCRIPT_ABSTENTION
+
+REGISTERED TEST
+------------------------------------------------------------------------------
+A raw-sign-identity-blind topology model is trained on securely linear
+clay administrative objects, validated by complete held-out sites, then
+frozen and transferred to vessels and sealings. Numerals are masked from
+the features. Physical objects receive equal weight.
+
+RESULTS
+------------------------------------------------------------------------------
+SOURCE_CLAY_LEAVE_ONE_SITE_OUT: BA=0.641186; null=0.581217; gain=+0.059969; p=9.999e-05; objects=323; positive=259; sites=17; PASS=True
+  failed gates: none
+CLAY_TO_VESSEL: BA=0.693350; null=0.690377; gain=+0.002973; p=0.433657; objects=166; positive=37; sites=34; PASS=False
+  failed gates: positive_site_concentration, minimum_effect_size, empirical_p
+CLAY_TO_SEALING: BA=0.530041; null=0.532951; gain=-0.002910; p=1; objects=1046; positive=16; sites=12; PASS=False
+  failed gates: minimum_positive_objects, repeated_impression_family_control, minimum_effect_size, empirical_p
+
+CROSS-SCRIPT PAIR INPUT AUDIT
+------------------------------------------------------------------------------
+The committed Davis table contains the 32/60 aggregate and null
+moments, but not the pair identities, sign mapping, degrees, objects,
+supports, sites or physical-order authority required by the registered
+stronger null. The four-row homomorphic-context audit is not the pair
+experiment input.
+Adjudication: CROSS_SCRIPT_PAIR_ROBUSTNESS_ABSTAIN_MISSING_IDENTITIES_AND_DOMAIN_METADATA
+
+VERDICT
+------------------------------------------------------------------------------
+CROSS_SCRIPT_STRUCTURAL_TRANSFER_NOT_IDENTIFIED
+
+The sign-blind Linear A source positive control is detectable, but its topology does not beat the registered site/support/object-stratified null in either held-out material. The aggregate CH-to-Linear-A pair result cannot be rescored with degree-preserving or held-out object/site nulls from the committed evidence.
+
+Promotion: False
+Claim ceiling: Structural mapping and domain transfer only. No sign value, gloss, named grammatical function, lexical reading, language identity, affiliation update or decipherment.
+
+NEXT DATA TRIGGER
+------------------------------------------------------------------------------
+Commit the exact Davis source/target pair identities, scholarly mapping, physical-object IDs, support/material, site, order authority and sign-class exclusions; then run degree-preserving remapping with complete object/site/material holdouts.
