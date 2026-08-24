@@ -20,10 +20,13 @@ from __future__ import annotations
 
 import hashlib
 import importlib.util
+import os
+import shutil
 import sys
+import tempfile
 from importlib.machinery import SourceFileLoader
 from pathlib import Path
-from typing import Iterable
+from typing import Iterable, NamedTuple
 
 REPO = Path(__file__).resolve().parents[1]
 LEGACY_SOURCE = REPO / "analysis/r654_consensus_translation_edition_source.txt"
@@ -52,6 +55,122 @@ _loader.exec_module(_legacy)
 _unsafe_generate = _legacy.generate
 
 
+class _CanonicalSnapshot(NamedTuple):
+    existed: bool
+    contents: bytes | None
+    mode: int | None
+
+
+def _lexists(path: Path) -> bool:
+    """Return true for files, directories, and broken symlinks."""
+
+    return path.exists() or path.is_symlink()
+
+
+def _lexical_absolute(path: Path) -> Path:
+    """Make *path* absolute without accepting explicit parent traversal."""
+
+    if ".." in path.parts:
+        raise ValueError(f"R654 paths may not contain '..': {path}")
+    return path if path.is_absolute() else Path.cwd() / path
+
+
+def _assert_no_symlink_components(path: Path, base: Path, *, label: str) -> None:
+    """Reject symlinks at or below *base*, including a broken final link."""
+
+    try:
+        relative = path.relative_to(base)
+    except ValueError as exc:
+        raise ValueError(f"{label} is not lexically inside {base}: {path}") from exc
+    cursor = base
+    for part in relative.parts:
+        cursor /= part
+        if cursor.is_symlink():
+            raise ValueError(f"{label} contains a symlink component: {cursor}")
+
+
+def _validated_artifact_root(root: Path | str) -> Path:
+    """Return a strict, symlink-free checkout descendant for R654 outputs."""
+
+    repo = REPO.resolve(strict=True)
+    lexical = _lexical_absolute(Path(root))
+    try:
+        relative = lexical.relative_to(repo)
+    except ValueError as exc:
+        raise ValueError(f"R654 artifact root must be inside {repo}: {lexical}") from exc
+    if not relative.parts:
+        raise ValueError("R654 artifact root must be a strict checkout subdirectory")
+    _assert_no_symlink_components(lexical, repo, label="R654 artifact root")
+    resolved = lexical.resolve(strict=False)
+    try:
+        resolved_relative = resolved.relative_to(repo)
+    except ValueError as exc:
+        raise ValueError(f"R654 artifact root must resolve inside {repo}: {resolved}") from exc
+    if not resolved_relative.parts:
+        raise ValueError("R654 artifact root must not resolve to the checkout root")
+    if _lexists(lexical) and not lexical.is_dir():
+        raise ValueError(f"R654 artifact root is not a directory: {lexical}")
+    return resolved
+
+
+def _capture_canonical() -> _CanonicalSnapshot:
+    path = CANONICAL_FLAGSHIP
+    if not _lexists(path):
+        return _CanonicalSnapshot(False, None, None)
+    if path.is_symlink() or not path.is_file():
+        raise AssertionError(f"protected canonical must be a regular file: {path}")
+    stat_result = path.stat()
+    return _CanonicalSnapshot(True, path.read_bytes(), stat_result.st_mode & 0o7777)
+
+
+def _canonical_matches(snapshot: _CanonicalSnapshot) -> bool:
+    path = CANONICAL_FLAGSHIP
+    if not snapshot.existed:
+        return not _lexists(path)
+    if path.is_symlink() or not path.is_file():
+        return False
+    try:
+        return path.read_bytes() == snapshot.contents
+    except OSError:
+        return False
+
+
+def _remove_canonical_entry(path: Path) -> None:
+    if path.is_symlink() or (path.exists() and not path.is_dir()):
+        path.unlink()
+    elif path.is_dir():
+        shutil.rmtree(path)
+
+
+def _restore_canonical(snapshot: _CanonicalSnapshot) -> None:
+    """Restore the exact protected bytes, or restore the protected absence."""
+
+    path = CANONICAL_FLAGSHIP
+    if not snapshot.existed:
+        _remove_canonical_entry(path)
+        return
+
+    assert snapshot.contents is not None
+    path.parent.mkdir(parents=True, exist_ok=True)
+    descriptor, temporary_name = tempfile.mkstemp(
+        prefix=f".{path.name}.r654-restore-", dir=path.parent
+    )
+    temporary = Path(temporary_name)
+    try:
+        with os.fdopen(descriptor, "wb") as stream:
+            stream.write(snapshot.contents)
+            stream.flush()
+            os.fsync(stream.fileno())
+        if snapshot.mode is not None:
+            os.chmod(temporary, snapshot.mode)
+        if path.is_dir() and not path.is_symlink():
+            shutil.rmtree(path)
+        os.replace(temporary, path)
+    finally:
+        if temporary.exists():
+            temporary.unlink()
+
+
 def _parts(root: Path, stem: str, count: int) -> tuple[Path, ...]:
     return tuple(root / f"{stem}.part{i:02d}.b64" for i in range(count))
 
@@ -60,11 +179,7 @@ def configure_artifact_root(root: Path | str) -> Path:
     """Redirect every R654 output to an artifact root inside the checkout."""
 
     global SAFE_ARTIFACT_ROOT
-    resolved = Path(root).resolve()
-    try:
-        resolved.relative_to(REPO.resolve())
-    except ValueError as exc:
-        raise ValueError(f"R654 artifact root must be inside {REPO}: {resolved}") from exc
+    resolved = _validated_artifact_root(root)
     SAFE_ARTIFACT_ROOT = resolved
     r = SAFE_ARTIFACT_ROOT
     mapping: dict[str, object] = {
@@ -107,19 +222,61 @@ def _iter_output_paths() -> Iterable[Path]:
             yield from (item for item in value if isinstance(item, Path))
 
 
+def _validate_output_paths(root: Path) -> None:
+    """Reject traversal, symlink, and inode aliases for every legacy output."""
+
+    canonical_resolved = CANONICAL_FLAGSHIP.resolve(strict=False)
+    canonical_exists = _lexists(CANONICAL_FLAGSHIP)
+    for path in _iter_output_paths():
+        try:
+            lexical = _lexical_absolute(path)
+            lexical.relative_to(root)
+            _assert_no_symlink_components(lexical, root, label="R654 output")
+            resolved = lexical.resolve(strict=False)
+            resolved.relative_to(root)
+        except ValueError as exc:
+            raise AssertionError(f"R654 output escapes artifact root: {path}") from exc
+        if resolved == canonical_resolved:
+            raise AssertionError(f"R654 output aliases protected canonical: {path}")
+        if canonical_exists and _lexists(lexical):
+            try:
+                if lexical.samefile(CANONICAL_FLAGSHIP):
+                    raise AssertionError(
+                        f"R654 output hard-links protected canonical: {path}"
+                    )
+            except FileNotFoundError:
+                pass
+
+
 def generate() -> dict:
     """Generate the R654 derivatives without modifying committed surfaces."""
 
-    before = CANONICAL_FLAGSHIP.read_bytes()
-    root = SAFE_ARTIFACT_ROOT.resolve()
-    for path in _iter_output_paths():
+    root = _validated_artifact_root(SAFE_ARTIFACT_ROOT)
+    _validate_output_paths(root)
+    snapshot = _capture_canonical()
+    try:
+        stats = _unsafe_generate()
+    except BaseException as generation_error:
+        alias_detected = False
         try:
-            path.resolve().relative_to(root)
-        except ValueError as exc:
-            raise AssertionError(f"R654 output escapes artifact root: {path}") from exc
-    stats = _unsafe_generate()
-    after = CANONICAL_FLAGSHIP.read_bytes()
-    if after != before:
+            _validate_output_paths(root)
+        except BaseException as guard_error:
+            alias_detected = True
+            if hasattr(generation_error, "add_note"):
+                generation_error.add_note(f"R654 post-failure guard: {guard_error}")
+        if alias_detected or not _canonical_matches(snapshot):
+            _restore_canonical(snapshot)
+        raise
+
+    try:
+        _validate_output_paths(root)
+    except BaseException:
+        # Replacing the canonical also breaks any hard-link alias manufactured
+        # during the unsafe call, even when its bytes happen to be unchanged.
+        _restore_canonical(snapshot)
+        raise
+    if not _canonical_matches(snapshot):
+        _restore_canonical(snapshot)
         raise AssertionError("R654 generation modified canonical CORPUS_TRANSLATION.md")
     return stats
 
