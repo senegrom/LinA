@@ -1,6 +1,6 @@
 # STATE — Linear A program, current state
 
-*Authoritative current-state snapshot, maintained through Round 655 (2026). The core whole-corpus synthesis remains the r573 result; r617–r655 add controlled external-evidence, source-robustness, and named-hypothesis tests. Full thematic synthesis: `PAPER_admin_system.md`. Function-level rendering of every inscription: `CORPUS_TRANSLATION.md` (edition 4: edition-2 renderings + one adopted edition-anchored correction + the source-trust annotation layer).*
+*Authoritative current-state snapshot, maintained through Round 670 (2026). The core whole-corpus synthesis remains the inherited r573 result; r617–r670 add controlled external evidence, source-critical alignment, semantic-frame editioning, and leakage-safe calibration. Full thematic synthesis: `PAPER_admin_system.md`. `CORPUS_TRANSLATION.md` remains the legacy whole-corpus functional rendering; R664/R665 provide the current source apparatus and non-fluent semantic-frame interface.*
 
 This document states only **what is correct now and survived** — the findings that held across the program's rounds and were not later refuted. The round-by-round history is not reproduced here; it lives in git and in `PAPER_admin_system.md`'s per-round citations.
 
@@ -64,9 +64,54 @@ The next programme did not reopen unconstrained cognate hunting. It froze the r5
 - **R653 — CORPUS_TRANSLATION.md edition 4.** No grade moved anywhere in r617–r653. The translation gains (a) **one adopted rendering change** — HT119 VIR 67→68, the single correction that is independently *edition-anchored* (68 is GORILA's printed reading, r630), adopted inline with an `⟨ed.4 …⟩` marker and its r527 closure recomputed (residual +2 → +1, NEAR-MISS) — and (b) the **source-trust annotation layer**: 203 records carry `Source status (ed.3)` / `Candidate (ed.3)` bullets covering the remaining five upstream corrections, HT9a's artifact retirement, 82 divergence-catalogue flags, the pending plate questions, the 87 records hosting the 93 clean-core residue tokens (each named — the hard linguistic frontier visible in place), and the four anchor-candidates. Applied by an idempotent post-processor (`r653`, edition 4; regeneration order r573 → r653; the adoption guarded by the original string). This folds the one scientific decision of the parallel **r654 consensus-edition branch** (adopt only the edition-anchored correction; keep the 27 open variants + 4 partial-consensus items explicit) into master's readable flagship, rather than the branch's compressed-artifact packaging — the frozen baseline is never silently rebased.
 - **R654 — consensus-edition branch merged (apparatus beside the flagship).** The parallel agent's rebuilt branch fast-forwarded cleanly into master: it contains master through r655, leaves the canonical flagship untouched, and files the R654 material under explicit names — the three-surface design (frozen R573 control / consensus critical text / labeled interpretive English), the decision ledger (**1 adopted text change = the edition-4 HT119 adoption; 27 open variants and 4 partial-consensus items kept explicit; 0 grade moves**), generators with hash-gated frozen inputs, tests, and a handoff. Merge-time fixes (recorded in `reports/r654/MASTER_MERGE_REVIEW.md`): the pinned frozen R573 control materialized from its git blob (both hashes verify); the interpretive payload's corrupted base64 framing repaired losslessly (content hash unchanged); a test-suite guard added so `generate()` can never clobber the flagship (69 tests pass); rebuild-only derivatives gitignored. Standing caveats recorded, not accepted silently: the `exec`-shim packaging was below the readable-source convention — **resolved in the follow-up commit**: all nine `.b64` payload parts removed, sources committed as plain Python (decision-data byte-identical to its pin) and the interpretive records as plain JSON (sha256 unchanged) — and the flagged interpretive gloss (IO Za 2 `SI-RU-TE` "perhaps sacred/divine") proved an **undercount of a systematic family** — 88 legacy value-semantic glosses across 26 libation records, the r518-failed class — **all neutralized by interpretive revision 1** (`analysis/r654_interpretive_gloss_revision.py`, ledgered; canonical slot vocabulary and role-class hedged glosses kept; pin moved `0e0420f0…` → `4059b7a1…`, original recoverable from history).
 - **R656–R663 — the clean frontier corrected; mixed-sign deployment classified.** Two r655/r646 descriptions are **retired**. (a) *"Open" never meant "hapax"*: r559's recurrence flag is frequency ≥ 3, so the 93 clean-core occurrences are **85 exact types** (77 hapax, 8 frequency-2); the **seven independent repeats are perfectly support-stable** (nodule/roundel/vessel/inked; exact tail 45/135,135 ≈ 1/3,003) — exploratory evidence for a support-conditioned low-frequency label system, not seven translations (P38 registers replication). (b) *The frontier is **unvalued**, not **uncatalogued***: r620 already codepoint-maps **48/55 sign IDs and 86/93 sign occurrences**, so **77/84 star-bearing tokens are fully mapped** and only seven singletons (`*347`, `*356`, `*357`, `*359`, `*360`, `*801`, `*809`) are true crosswalk gaps. Priority signs: `*301`, `*306`, `*118`, `*314`, `*47` mobile-compositional; `*333` an initial base; `*805` restricted to Khania roundels (P39/P40). A held-out nearest-centroid **deployment classifier** (trained only on 57 known syllabograms + 9 named logograms; leave-one-sign-out balanced accuracy **0.918**, 10,000-permutation **p = 0.0001**) puts only `*118` in-domain as *syllabogram-control-like in deployment* — never a sound value; its own held-out errors (`NI`, `QA2`, `QI`) show known syllabograms can be used logographically. `*118` closes **DUAL_DEPLOYMENT_CONFIRMED / PRODUCTIVE_SUFFIX_NOT_IDENTIFIED** (terminal-stem p = 0.99; repeated-form p = 0.085; P41/P42). Separately, **r530's logography index 0.4492 is assumption-sensitive** — transparent alternatives span **0.486–0.525**; report the band, not the point. Firewall intact: no READ, sound value, gloss, named morpheme, or affiliation change. Applied from a hash-verified additive bundle and **re-run locally** (87 tests pass; audit 0 errors); committed outputs are this checkout's regenerated record.
+- **R664 — direct multi-source critical alignment.** A full decoder reads the
+  committed SigLA OCaml-Marshal payload and aligns it to the frozen baseline
+  and older Zolden layer at sign, word, line, and physical-artifact levels.
+  Baseline↔SigLA exact/boundary agreement is 965/1,260 (76.59%),
+  baseline↔Zolden 1,067/1,212 (88.04%), and SigLA↔Zolden 1,062/1,175
+  (90.38%). The committed SigLA witness yields 772 documents/4,942 signs,
+  conflicting with the historical 802/5,144 provenance claim; status is
+  `UNRESOLVED_SNAPSHOT_MISMATCH`, not an inferred addition/deletion.
+- **R665 — semantic-frame edition.** The legacy fluent rendering is decomposed
+  into source-linked diplomatic sign tokens, inherited functional rendering,
+  controlled structural paraphrase, and five independent confidence axes.
+  Every inherited lexical or cross-line attachment conjecture is preserved as
+  a disabled hypothesis. This rebuild-only edition cannot promote a grade or
+  overwrite `CORPUS_TRANSLATION.md`.
+- **R666 — cross-line scope is negative.** All 391 *Further entry for* lines are
+  audited. Entity carry is 0/76 held out; commodity carry is 31/81 and no
+  better than its null. No implicit entity or commodity attachment is
+  promoted, so R665's conservative empty-carry rule stands.
+- **R667 — masked role inference is negative.** Five-fold
+  out-of-physical-object macro-F1 improves on the stronger baseline by only
+  0.0021, balanced accuracy by 0.0025, and TOTAL_OPERATOR recall is 0.
+  Despite a small conditional-permutation p-value, the preregistered effect-size
+  and per-class gates fail; all 93 clean-core targets are `ABSTAIN`.
+- **R668–R669 — calibrated value recovery passes the control and fails on
+  Linear A.** The one-terminal-edit, exact-word-excluded procedure reaches
+  38/40 top-1 and 38/38 selective accuracy on held-out Linear B. With its 61
+  candidates and support/margin thresholds then frozen, R669 searches 22
+  eligible Linear A signs (1,342 sign×candidate tests), splits by connected
+  physical-object/form components, and applies 10,000 paired-label simulations
+  plus global Holm correction. **Zero provisional value candidates pass.** The
+  five primary targets all abstain; for example `*301` has only 11 common
+  support contexts against a frozen minimum of 16, and `*118` has four with
+  directional disagreement. No sound value, READ, gloss, or language claim
+  moves.
+- **R670 — structural-domain transfer is not identified.** A raw-sign-blind
+  topology model passes a leave-one-site-out source control on clay
+  administrative objects (balanced accuracy 0.641 vs stratified null 0.581;
+  gain 0.060; p = 0.00009999). The same frozen model fails on vessels (gain
+  0.003; p = 0.434; positive sites concentrated) and sealings (gain -0.003;
+  p = 1; only 16 positive objects). The committed Davis CH→LA table records
+  only the 32/60 aggregate and null moments; without pair identities, exact
+  mapping, degrees, physical objects, materials, sites, or order authority, the
+  stronger degree-preserving cross-script test correctly returns
+  `ABSTAIN_MISSING_IDENTITIES_AND_DOMAIN_METADATA`. Nothing moves toward a
+  structural mapping, sign value, language identity, or decipherment.
 - **R655 — the clean-core reader (`CLEAN_CORE.md`; descriptions corrected by R656–R663 above).** The 93 clean-core residue tokens (r646) rendered as a single readable page — the whole remaining linguistic frontier of the corpus, each token with its full administrative line context, shape, and position. The **key finding is that the frontier is barely lexical**: **84 of 93 bear an uncatalogued `*NNN` sign** (blocked on palaeography / sign catalogue, not translation) and **zero are multi-sign pure-syllabic word candidates** — the readable syllabic word content was almost entirely absorbed into names and recovered roles. So the standing unlock here is a **completed sign catalogue with secure `*NNN` identities** (the RILA-S1 palaeographic tables), not a bilingual. Every token stays OPAQUE; a reading-target list, not readings.
 
-**Net result:** the evidence programme improves provenance, catches real corrections and encoding hazards, strengthens a few distributional and epigraphic leads, and creates executable tests for future editions. It changes **none** of the r573 coverage, affiliation, or lexical-reading headlines. P12/P33/P34 remain untriggered sensitivity checks, not confirmations.
+**Net result:** the evidence programme improves provenance, catches real corrections and encoding hazards, and creates executable tests for future editions. R664–R670 also make the translation interface materially more honest: witness variants, structural roles, attachments, lexical hypotheses, completeness, and transfer domains no longer collapse into one sentence. They change **none** of the inherited r573 coverage, affiliation, or lexical-reading grades, and they add no Linear A value or cross-script structural candidate. P12/P33/P34 remain untriggered sensitivity checks, not confirmations.
 
 ## What the R410–R417 audit corrected (do not re-inflate)
 
@@ -90,4 +135,4 @@ The distinct question of which substrate *language* Linear A encodes is a **stru
 
 ## Deliverables
 
-`PAPER_admin_system.md` (standalone synthesis) · `CORPUS_TRANSLATION.md` (function-level rendering of all 1,721 inscriptions) · `FINDINGS.md` (calibrated findings) · `analysis/r563_predictions_ledger_results.txt` (35 pre-registered predictions) + `reports/r629/registered_predictions.json` (P36) · `analysis/r617_*` through `analysis/r655_*` (external-evidence and follow-up programme, with intentional numbering gaps) · `CLEAN_CORE.md` (the 93-token remaining frontier on one page, r655) · `reports/r617_*` through `reports/r650/`, `reports/queue/`, and `reports/batches/` (machine-readable audits, the living queue, and batch summaries) · `analysis/` (the scientific script/result ledger).
+`PAPER_admin_system.md` (standalone synthesis) · `CORPUS_TRANSLATION.md` (legacy function-level rendering of all 1,721 records) · `docs/SEMANTIC_FRAME_EDITION.md` (current translation-interface contract) · `FINDINGS.md` (calibrated findings) · `analysis/r563_predictions_ledger_results.txt` (35 pre-registered predictions) + `reports/r629/registered_predictions.json` (P36) · `analysis/r617_*` through `analysis/r670_*` (external-evidence and follow-up programme, with intentional numbering gaps) · `CLEAN_CORE.md` (the 93-token remaining frontier on one page, r655) · `reports/r617_*` through `reports/r670/`, `reports/queue/`, and `reports/batches/` (machine-readable audits, the living queue, and batch summaries) · `analysis/` (the scientific script/result ledger).

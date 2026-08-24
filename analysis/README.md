@@ -8,7 +8,7 @@ visualisations, and git history. Do not mass-renumber or move them.
 
 - Historical scientific analysis: `r001`–`r573`.
 - Maintenance-only git-log interval: project rounds 574–616.
-- New-evidence and controlled follow-up programme: `r617`–`r663`, with
+- New-evidence and controlled follow-up programme: `r617`–`r670`, with
   `r622` unused, `r623`/`r624` results whose original scripts were not
   recovered from the stalled CI batch, and parallel registered scripts under
   `r625`–`r628`.
@@ -81,6 +81,13 @@ standard library.
 | `r661` | Full-corpus deployment modes for the seven priority signs (mobile compositional / initial base / support-restricted); P40 |
 | `r662` | Held-out sign-deployment classifier (balanced accuracy 0.918, permutation p = 0.0001): only `*118` is in-domain, as syllabogram-control-like deployment — not a sound value |
 | `r663` | `*118` dossier: DUAL_DEPLOYMENT_CONFIRMED / PRODUCTIVE_SUFFIX_NOT_IDENTIFIED (terminal-stem p = 0.99; repeated-form p = 0.085); P41/P42 |
+| `r664` | Direct multi-source critical alignment: full SigLA Marshal decode, physical-artifact crosswalk, separate sign/boundary/lineation events; historical 802/5,144 claim vs observed 772/4,942 remains unresolved |
+| `r665` | Rebuild-only semantic-frame edition: diplomatic tokens, inherited function rendering, five confidence axes, disabled lexical and attachment hypotheses; canonical translation untouched |
+| `r666` | Section-scope audit of all 391 *Further entry for* lines: entity carry 0/76; commodity carry 31/81 and no better than null; no promotion |
+| `r667` | Target-masked role calibration: negligible effect-size gains, TOTAL_OPERATOR recall 0, all 93 clean-core targets ABSTAIN |
+| `r668` | Linear B positive control for masked one-terminal-edit value recovery: 38/40 held-out top-1, 38/38 selective accuracy; exact overlap diagnostic-only |
+| `r669` | Frozen deployment to all 22 eligible Linear A numbered signs × 61 values: zero provisional candidates after object/form holdout and global Holm control |
+| `r670` | Sign-blind structural-domain robustness: clay LOSO control passes; frozen vessel/sealing transfer fails; degree-preserving CH↔LA test abstains because committed aggregates lack pair/domain metadata |
 
 The canonical synthesis remains [`../STATE.md`](../STATE.md). R648–R651 produce
 no promotion and are summarized in

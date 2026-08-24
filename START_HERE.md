@@ -8,14 +8,14 @@ entry point for maintained code and new analysis rounds.
 ## Current numbering
 
 - **Scientific analysis ledger:** historical scripts through `r573`, followed by
-  external-evidence and controlled follow-up work `r617`–`r663` (with
+  external-evidence and controlled follow-up work `r617`–`r670` (with
   intentional gaps and some round numbers containing parallel registered tests).
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
   generated surfaces, and audits without adding scientific scripts.
 - The numbering gap is intentional; old scientific filenames remain stable
   citation addresses.
 
-## Current r617–r663 outcome
+## Current r617–r670 outcome
 
 - `r617`: the pinned public source contains no new records relative to the
   committed 1,721-record snapshot; it supplies six transcription corrections,
@@ -174,6 +174,38 @@ entry point for maintained code and new analysis rounds.
   PRODUCTIVE_SUFFIX_NOT_IDENTIFIED (P41/P42). r530's logography index
   must be reported as the band 0.486–0.525. Surfaces:
   `CLEAN_CORE_RECURRENCE.md`, `SIGN_PRIORITY.md`, `STAR118_DOSSIER.md`.
+- `r664`: decodes the committed SigLA OCaml-Marshal payload directly and
+  aligns it sign/word/line-wise to the frozen baseline and older Zolden layer.
+  The historical 802-document/5,144-sign provenance claim does not match the
+  committed witness's observed 772/4,942; the discrepancy is explicitly
+  unresolved. Witness disagreement, joins, splits, lineation, and boundaries
+  remain separate apparatus events. No reading or text is promoted.
+- `r665`: builds a source-linked semantic-frame edition beside, not over, the
+  canonical translation. It separates actual diplomatic sign tokens, inherited
+  functional rendering, structural paraphrase, five independent confidence
+  axes, and disabled lexical/attachment hypotheses.
+- `r666`: audits all 391 legacy *Further entry for* lines. No implied
+  cross-line carry passes: entity carry is 0/76 held out; commodity carry is
+  31/81 and no better than its null. All such attachments remain disabled.
+- `r667`: a target-masked, physical-object-grouped three-role classifier
+  fails its predeclared effect-size/per-class gates (TOTAL_OPERATOR recall 0)
+  and therefore abstains on all 93 clean-core occurrences.
+- `r668`: the narrow masked-value procedure passes a known-script positive
+  control on held-out Linear B (38/40 top-1; both errors rejected by its
+  confidence gate; 38/38 selective accuracy). Exact-word overlap is excluded
+  from the primary score and retained only as a diagnostic ceiling.
+- `r669`: freezes the R668 candidate inventory and thresholds before
+  exhaustive Linear A deployment (22 eligible numbered signs × 61 candidates,
+  object/form-disjoint validation, 10,000 paired-label simulations per sign,
+  global Holm control). Every sign—including `*118`, `*301`, `*306`,
+  `*314`, and `*47`—abstains; there are zero provisional value candidates.
+- `r670`: a sign-identity-blind topology model passes its leave-one-site-out
+  clay positive control (balanced accuracy 0.641 vs null 0.581; gain 0.060),
+  but frozen transfer is null on vessels (gain 0.003, p = 0.434) and sealings
+  (gain -0.003, p = 1). The committed Davis CH→LA table has only the 32/60
+  aggregate, not pair identities, degrees, objects, materials, sites, or order
+  authority, so the registered degree-preserving cross-script test abstains.
+  Structural transfer, sign value, and language identity are not identified.
 - `r644`: the LB name-slot homograph screen systematizes the proper-name
   channel (the one reading-adjacent route needing no bilingual). Aggregate
   personal-name-slot enrichment is NULL (p = 0.47 vs the 41.3% base rate),
@@ -202,7 +234,7 @@ entry point for maintained code and new analysis rounds.
   reconciled; overlay in `data/provenance/r647_sigla_gap_overlay.tsv`.
 
 The core r573 coverage and affiliation statements are unchanged. Full outputs
-are the numbered `analysis/r617_*` through `analysis/r663_*` ledger (with the
+are the numbered `analysis/r617_*` through `analysis/r670_*` ledger (with the
   declared gaps), machine-readable companions under `reports/`, and batch
   summaries under `reports/batches/`.
 
@@ -215,7 +247,7 @@ are the numbered `analysis/r617_*` through `analysis/r663_*` ledger (with the
 3. [`docs/CORPUS_PROVENANCE.md`](docs/CORPUS_PROVENANCE.md) — source granularity,
    RILA-S1 status, and identifier policy.
 4. [`docs/DECIPHERMENT_ROADMAP.md`](docs/DECIPHERMENT_ROADMAP.md) — what
-   `r617`–`r663` implement and which evidence remains blocked.
+   `r617`–`r670` implement and which evidence remains blocked.
 5. [`CONTRIBUTING.md`](CONTRIBUTING.md) — evidence and reproducibility gates.
 
 ## Maintained commands

@@ -1,14 +1,14 @@
-# Linear A — A Computational Decipherment Project
+# Linear A — A Source-Critical Computational Study
 
-> **The Bronze-Age script of Minoan Crete: a frozen r573 whole-corpus model followed by controlled r617–r663 external-evidence and source-robustness tests.**
+> **The Bronze-Age script of Minoan Crete: a frozen r573 whole-corpus model followed by controlled r617–r670 external-evidence, source-alignment, and leakage-safe calibration tests.**
 
-![status](https://img.shields.io/badge/status-function%20recovered%2C%20language%20mostly%20not-brightgreen)
-![rounds](https://img.shields.io/badge/programme-r663-blue)
+![status](https://img.shields.io/badge/status-source--aligned%2C%20lexical%20claims%20firewalled-blue)
+![rounds](https://img.shields.io/badge/programme-r670-blue)
 ![analyses](https://img.shields.io/badge/scientific%20scripts-575%2B-blue)
 ![dashboard](https://img.shields.io/badge/dashboard-v3%20available-success)
 ![paper](https://img.shields.io/badge/paper-PAPER__admin__system-informational)
 ![affiliation](https://img.shields.io/badge/affiliation-~16%25%20%5B0.05--0.30%5D%20prior--dominated-orange)
-![coverage](https://img.shields.io/badge/types-74.8%25%20function--assigned%2C%206.5%25%20read-orange)
+![coverage](https://img.shields.io/badge/inherited%20r573%20grades-74.8%25%20function%2C%206.5%25%20read-orange)
 ![corpus](https://img.shields.io/badge/snapshot-1721%20records-lightgrey)
 ![python](https://img.shields.io/badge/python-3.12%2B-blue)
 
@@ -16,7 +16,7 @@
 
 ## TL;DR
 
-Linear A is the writing system of Minoan Crete (c. 1800–1450 BCE). It has been undeciphered for over a century. This project is a long-running, **numbered programme through r663**: a whole-corpus descriptive investigation through r573 followed by controlled external-evidence and source-robustness rounds r617–r663 over the committed 1,721-record snapshot. The converged headline is **"function recovered, language mostly not."** It does not claim to "solve" Linear A in the sense of word-for-word translation — that requires a bilingual inscription, which does not exist. What it does claim, after the **R410–R417 critical self-audit** corrected several earlier overstatements:
+Linear A is the writing system of Minoan Crete (c. 1800–1450 BCE). It has been undeciphered for over a century. This project is a long-running, **numbered programme through r670**: a whole-corpus descriptive investigation through r573 followed by controlled external-evidence, source-alignment, and robustness rounds r617–r670 over the committed 1,721-record snapshot. Its inherited headline is **"function recovered, language mostly not,"** but r664–r670 now expose the evidence behind that rendering instead of presenting it as undifferentiated English. The project does not claim word-for-word decipherment.
 
 1. **The administrative *function* is substantially recovered.** KU-RO = "total" verifies arithmetically across the corpus (p ≈ 0.001). Commodity logograms, the `PN < CLASSIFIER < COMMODITY < NUMERAL` entry template (held-out accuracy 99.3%, R485), decimal+fractional metrology, the rigid libation-formula slot order, place names, and personnel records are all parseable. About **74.8% of word-types can be assigned a function or class**, 6.5% are securely *read*, and 18.7% remain opaque (coverage v3, r572; **token-level opacity 16.0%** after the final-target assault validated the sealing category-tags KU/KA/RO/ZE/SI and classed the *309/*815 families; no method can exceed 84.5% of types / 94.0% of tokens on this corpus). A full function-level rendering of every inscription is in **`CORPUS_TRANSLATION.md`**. At the *sign* level the script is overwhelmingly pronounceable — READ signs carry **85.8% of sign occurrences**. The deeper geography is a **partition** (r526–r553): the script, entry template, orthographic convention, and metrology are **pan-Cretan** — and, conditional on Phaistos's MM II dating, that shared platform is *centuries older* than the LM IB archives (r548) — while the accounting regimes are **site-local**: the operator chancery is a late Hagia Triada house practice (damage-robust, r547), Khania runs a roundel-receipt regime with no confirmed satellite, and Zakros — with Arkhanes — represents the island-default configuration (shared format, no chancery). KU-RO closure is bounded **[61.5%, 80%]** with one-sided damage bias. The capstone bound (r559/r572): **95.5% of everything written is formula + names + numbers** — the open-and-opaque residue where new linguistic content could hide is **3.99%** (210 tokens).
 
@@ -26,7 +26,33 @@ Linear A is the writing system of Minoan Crete (c. 1800–1450 BCE). It has been
 
 **2026 evidence update (R617–R663).** The pinned public source adds no records but supplies six transcription and 53 metadata corrections; KN Zg 58 remains non-identifiable; KN Zg 57 yields a single-base RU–vessel lead; terminal `-JE` and the offering-formula order survive only at unnamed structural/function level; and the June SigLA Theran release creates five source conflicts. R629's text-only run provisionally labelled P12/P34 `SUPPORT`, while r630 independently anchored HT119 and pre-declared an HT27a counter-instance. R632 then applied the complete delta and the exact r563 thresholds: P12/P33/P34 are sensitivities because none of their registered triggers fired. Direct tests of 31 published hypotheses plus graded image/3D surfaces produce no lexical, phonetic, named grammatical, or affiliation promotion. R635 reconciles the remaining 18 documents of the 2026 SigLA releases and creates a standing correction queue. R636 then checks the current sources, confirms 18 exact AB21/AB22 family-level corrections across 14 documents, resolves the KH101 duplicate in favour of the populated baseline record, and records newer computational work as methodological controls only. R637 computes what the contested SigLA readings could move: numeral arithmetic is untouched by construction, the formula inventory and terminal -JE have measured zero exposure, and the one real sensitivity was HT9a's total line (SigLA SA-RO vs KU-RO, ≈1.5 closure points). R638 adjudicates it and retires it as an alignment artifact — SigLA's own sign table carries KU-RO on HT 9a inside an A-RU-KU-RO word-grouping join, SA-RO is the header on both sides, and the public drawings are visually consistent — leaving the closure instrument's word-identity flank clean. R639 shows the metrology core is correction-robust: J = ½ and the additivity-dependent ⅛ survive every contested fraction reading, singly and combined, while everything beyond them stays underdetermined pending sign-level palaeography. R640 audits the independent Zolden hypothesis register — zero contradictions; its holdout onomasticon independently lands on three of our four anchors — and R641 cross-checks the SigLA dating layer: 99.3% era-level agreement, strata untouched, and Phaistos splitting 46 MM II vs 6 MM III keeps the partition-ancient conditionality intact under both floors. R642–R643 establish a raw-sign Cretan Hieroglyphic programme (literal look-alike matching shown circular; a held-out positional screen pre-registered). R644 systematizes the one reading-adjacent channel that needs no bilingual — LB name-slot homography — finding no inventory-wide personal-name enrichment but mechanically re-finding the three LB-visible anchors and adding four double-keyed anchor-candidates, all held at candidate tier. R645 runs the promotion gates: TA-NA-TI and KI-DA-RO strengthen (recurring counted-entry personal-name profiles with LB name-slot hapax twins), DA-I-PI-TA holds at Zakros, A-KA-TA downgrades to ambiguous — and the PA-I-TO control shows LA slots alone cannot separate person from place. R646 quality-types the 210-token opaque residue: 36% sits on source-contested documents and 18% on damage-bearing records, leaving a clean hard core of 93 tokens (≈1.77% of everything written) as the honest measure of untouched linguistic opportunity. R647 closes the five SigLA extraction gaps without a single new conflict, completing the reconciliation of every 2026 SigLA release document. R648–R651 tighten the Cretan Hieroglyphic identification (positional formulae cannot name operator labels; CH→LA sign overlap is transfer, not same-language identity), and R652 consolidates the correction queue and live predictions into regenerable surfaces under reports/queue/. R653 issues CORPUS_TRANSLATION.md edition 4: one adopted edition-anchored correction (HT119 67→68) plus a per-record source-trust layer (remaining correction statuses, divergence flags, plate questions, the clean-core residue hosts, and the anchor-candidates), folding the parallel r654 consensus branch's one decision into the readable flagship. R655 renders the 93-token clean core as `CLEAN_CORE.md` — the whole remaining frontier on one page — with the finding that it is barely lexical: 84/93 bear `*NNN` signs (a palaeography problem), not unknown words. R656–R663 then correct two of those descriptions and classify sign deployment: "open" meant *below r559's recurrence threshold of 3* rather than hapax (85 exact types; the seven independent repeats are perfectly support-stable, ≈ 1/3,003), and the frontier is **unvalued, not uncatalogued** — r620 already maps 48/55 sign IDs, leaving 77/84 tokens fully codepoint-mapped and seven true gaps. A held-out deployment classifier (balanced accuracy 0.918, permutation p = 0.0001) admits only `*118`, as syllabogram-control-like *deployment* rather than a sound value, and r530's logography index is restated as the band 0.486–0.525. None of the r573 headline percentages or affiliation bounds changes. See [`START_HERE.md`](START_HERE.md) and [`STATE.md`](STATE.md).
 
-This was framed as an **extraordinary claim** in earlier drafts — and the project's own red-team subsequently retired the extraordinary part. What survives is an ordinary but solid result: the recovered administrative machinery of a Bronze-Age chancery, with the language itself still mostly locked. For the current state see **`PAPER_admin_system.md`**, **`STATE.md`**, and **`FINDINGS.md`**.
+**Translation-safety update (R664–R670).** R664 builds a sign/word/line critical
+apparatus across the frozen baseline, the directly decoded SigLA witness, and
+the older Zolden layer; it also exposes an unresolved SigLA snapshot mismatch
+(claimed 802 documents/5,144 signs versus observed 772/4,942). R665 replaces
+the single fluent surface with a rebuild-only semantic-frame edition: actual
+diplomatic tokens, inherited functional rendering, five independent confidence
+axes, and disabled lexical/attachment hypotheses. R666 promotes **no** implied
+cross-line carry (entity 0/76; commodity 31/81, no better than null). R667's
+masked context-role model fails its effect-size and per-class gates and
+abstains on all 93 clean-core targets. R668 verifies the narrow masked-value
+procedure on held-out Linear B (38/40 top-1; 38/38 among accepted predictions);
+R669 then freezes it and searches 22 eligible Linear A numbered signs, yielding
+**zero provisional value candidates**. None of these rounds rewrites the
+canonical translation or promotes READ, gloss, grammar, or language identity.
+R670 supplies a final domain check: a sign-blind topology control works inside
+held-out clay sites, but fails when frozen and transferred to vessels or
+sealings; the published aggregate CH→LA pair statistic cannot receive the
+stronger degree/material/object test because the committed table lacks pair
+identities and domain metadata. Cross-script structural transfer therefore
+remains unidentified.
+
+For current translation work, start with
+[`docs/SEMANTIC_FRAME_EDITION.md`](docs/SEMANTIC_FRAME_EDITION.md) and the
+r664 apparatus; treat `CORPUS_TRANSLATION.md` as the legacy whole-corpus
+functional rendering, not a diplomatic or lexical edition.
+
+This was framed as an **extraordinary claim** in earlier drafts — and the project's own red-team subsequently retired the extraordinary part. What survives is an ordinary but solid result: a structural model of Bronze-Age administrative practice, with the language itself still mostly locked. For the current state see **`PAPER_admin_system.md`**, **`STATE.md`**, and **`FINDINGS.md`**.
 
 ---
 
@@ -42,7 +68,9 @@ This README leads with the current converged state. The round-by-round history i
 
 | Read | For |
 |---|---|
-| [`START_HERE.md`](START_HERE.md) | Operational repository map, maintained commands, and r617–r663 outputs |
+| [`START_HERE.md`](START_HERE.md) | Operational repository map, maintained commands, and r617–r670 outputs |
+| [`docs/SEMANTIC_FRAME_EDITION.md`](docs/SEMANTIC_FRAME_EDITION.md) | Source-linked translation interface: diplomatic text, structural rendering, and disabled hypotheses |
+| [`docs/TRANSLATION_STATUS.md`](docs/TRANSLATION_STATUS.md) | Current source alignment, scope tests, masked controls, and claim firewall |
 | [`CLEAN_CORE.md`](CLEAN_CORE.md) | The 93-token remaining linguistic frontier of the corpus on one page (r655; recurrence and sign-catalogue descriptions corrected by r656–r663) |
 | [`CLEAN_CORE_RECURRENCE.md`](CLEAN_CORE_RECURRENCE.md) | The corrected frontier: 85 exact types, seven support-stable independent repeats (r656/r657) |
 | [`SIGN_PRIORITY.md`](SIGN_PRIORITY.md) | Priority numbered signs — mapped-but-unvalued, ranked by deployment burden (r658/r659/r661) |
@@ -50,7 +78,7 @@ This README leads with the current converged state. The round-by-round history i
 | [`STATE.md`](STATE.md) | **Definitive current-state doc**, the canonical scientific entry point |
 | [`PAPER_admin_system.md`](PAPER_admin_system.md) | The standalone publishable paper on the recovered administrative system |
 | [`FINDINGS.md`](FINDINGS.md) | Current findings ledger |
-| [`CORPUS_TRANSLATION.md`](CORPUS_TRANSLATION.md) | Function-level rendering of all 1,721 inscriptions |
+| [`CORPUS_TRANSLATION.md`](CORPUS_TRANSLATION.md) | Legacy function-level rendering of all 1,721 records; consult R664/R665 before reuse |
 | [`dashboard_v3.html`](dashboard_v3.html) | Self-contained interactive reference (post-audit) |
 
 **Honest framing.** The project delivers a securely reconstructed Bronze-Age administrative system, a coverage scorecard graded READ / FUNCTION-ASSIGNED / OPAQUE, and a pre-registered predictions ledger for future finds (`analysis/r563_predictions_ledger_results.txt`, the post-audit successor to an earlier falsifier statement several of whose criteria actually *fired* — the audit retired the affiliation headline and the inflated `Fisher p = 1.36e-42` / `ROC AUC = 1.0` statistics), all reproducible from the scripts. It does **not** deliver decipherment-strength reading in the Ventris–Chadwick sense.
@@ -91,7 +119,7 @@ This README leads with the current converged state. The round-by-round history i
 | **Corpus** | 1,721 inscriptions (GORILA via lineara.xyz); ~1,237 word-types, ~3,591 lexical tokens, hapax-dominated |
 | **Sites** | 53 findspots — Hagia Triada (~64% of tokens), Khania, Zakros, Phaistos, and ~40 further Cretan sites, plus a small off-island tail |
 | **Scribes** | 102 hands identified (51 with 5+ tablets) |
-| **Rounds** | Numbered programme through r663: scientific work r1–r573 and r617–r663 (with intentional gaps); r574–r616 were maintenance-only |
+| **Rounds** | Numbered programme through r670: scientific work r1–r573 and r617–r670 (with intentional gaps); r574–r616 were maintenance-only |
 | **Analysis code** | standard-library Python 3 only; numbered self-contained scripts and sibling results in [`analysis/`](analysis/), with historical paths frozen |
 | **Method** | mandatory within-corpus null tests + held-out validation; no third-party numerics; no phonetic decipherment beyond standard readings |
 | **Coverage grading** | every word-type graded READ / FUNCTION-ASSIGNED / OPAQUE (coverage v3) |
@@ -176,7 +204,7 @@ LinA/
 ├── analysis/                          ← numbered scientific scripts + sibling results
 │   ├── rNNN_*.py                      ← one self-contained script per round, each with a sibling *_results.txt
 │   ├── r563_predictions_ledger_results.txt  ← 35 pre-registered predictions for future finds
-│   ├── r617_* … r663_*                ← external-evidence/follow-up programme and saved outputs (with gaps)
+│   ├── r617_* … r670_*                ← external-evidence/follow-up programme and saved outputs (with gaps)
 │   ├── viz/                           ← 11 interactive HTML visualisations
 │   │   ├── interactive_map.html       ← geographic map (53 sites)
 │   │   ├── inscription_browser.html   ← 1,721-inscription browser
@@ -205,7 +233,7 @@ LinA/
 
 ## How the rounds played out
 
-The programme ran through an early **affiliation-localization** era, the **R410–R417 critical self-audit**, and the post-audit **descriptive reconstruction** that is its actual result. R617–R655 then froze that model and tested revised public data, preliminary Knossos evidence, morphology/formula claims, the 2026 SigLA releases, named published hypotheses, graded image/3D surfaces, exact correction overlays, recent computational controls, the headline-sensitivity of the contested readings — adjudicating the top target (HT9a) and stress-testing the fraction pins — the independent Zolden hypothesis register and SigLA dating layer, a raw-sign Cretan Hieroglyphic programme, and the systematized LB name-slot anchor channel, without reopening unconstrained cognate search. The audit-corrected affiliation hypothesis remains prior-dominated at ~16%; see [`STATE.md`](STATE.md).
+The programme ran through an early **affiliation-localization** era, the **R410–R417 critical self-audit**, and the post-audit **descriptive reconstruction** that is its actual result. R617–R663 froze that model and tested revised public data, named hypotheses, source robustness, and sign deployment without reopening unconstrained cognate search. R664–R670 add a source-critical apparatus, a semantic-frame translation edition, explicit scope tests, calibrated masked controls, and a cross-material/cross-script robustness gate. Those rounds improve traceability and falsification while making zero new lexical, phonetic, grammatical, or affiliation promotions. See [`STATE.md`](STATE.md).
 
 ---
 

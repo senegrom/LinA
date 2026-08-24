@@ -55,7 +55,11 @@ logogram inside an incomplete damaged line.
   `enabled: false`.
 - Legacy *Further entry for X* and *commodity carried from preceding entry?*
   clauses become separate disabled attachment hypotheses. `carried_context` is
-  always empty in R665; the planned scope model must earn any future attachment.
+  always empty in R665. R666 subsequently audited all 391 such lines and
+  promoted none: its held-out entity carry test was 0/76, while commodity carry
+  was 31/81 (0.383) and no better than its null. Future attachments therefore
+  remain explicit, disabled hypotheses unless genuinely new evidence passes a
+  new frozen test.
 - `--include-hypotheses` adds the complete legacy hypothesis-inclusive prose in
   a separately named field. It never changes the conservative field or enables
   a hypothesis object.

@@ -14,7 +14,7 @@ Current structure:
 ```text
 /
 ├── STATE.md, FINDINGS.md, PAPER_admin_system.md   canonical science
-├── CORPUS_TRANSLATION.md, dashboard_v3.html      generated/reference outputs
+├── CORPUS_TRANSLATION.md, dashboard_v3.html      legacy/generated reference outputs
 ├── START_HERE.md, CONTRIBUTING.md                 operational entry points
 ├── docs/                                          governance and research status
 ├── analysis/                                      numbered experiment ledger
@@ -33,12 +33,14 @@ Current structure:
 When surfaces disagree, use this order:
 
 1. identified source snapshot plus numbered analysis script;
-2. sibling numbered `_results.txt` saved run;
-3. `STATE.md`;
-4. `FINDINGS.md`;
-5. `PAPER_admin_system.md`;
-6. corpus translation, dashboards, and visualisations; and
-7. git history.
+2. sibling numbered `_results.txt` and machine-readable report;
+3. source-critical apparatus (`r664`) and semantic-frame contract (`r665`)
+   for translation-facing questions;
+4. `STATE.md`;
+5. `FINDINGS.md`;
+6. `PAPER_admin_system.md`;
+7. legacy corpus translation, dashboards, and visualisations; and
+8. git history.
 
 A commit message or presentation page cannot promote a claim.
 
@@ -46,7 +48,7 @@ A commit message or presentation page cannot promote a claim.
 
 Historical science runs through `r573`; the maintenance-only project interval
 574–616 is followed by evidence-intake and controlled follow-up science
-`r617`–`r634`. The missing `r622` address is intentional, and `r625`–`r628`
+`r617`–`r670`. The missing `r622` address is intentional, and `r625`–`r628`
 contain parallel registered scripts rather than a forced renumbering of work
 that was independently queued.
 
@@ -87,6 +89,12 @@ and commits changed deterministic outputs directly to `master` using a
 `[skip research]` loop guard. R623–R634 consume committed derived manifests and
 rights-aware source metadata; protected PDFs, photographs, drawings, RTI files,
 and 3D datasets never become generated repository outputs.
+
+R665's full semantic-frame JSON/Markdown is rebuild-only under
+`artifacts/r665/`. The checked scientific surface is the generator, schema,
+small audit/report files, and deterministic tests. Generated translation
+surfaces must never overwrite `CORPUS_TRANSLATION.md`; that legacy flagship
+changes only through an explicit, separately reviewed edition decision.
 
 ## Corrections
 

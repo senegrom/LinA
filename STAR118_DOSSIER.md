@@ -36,3 +36,14 @@ are not identified. Competing models remain:
 4. palaeographic conflation to be split by authoritative collation.
 
 P41 and P42 are recorded under `reports/r663/`.
+
+## Frozen value test (R669)
+
+R668's positive-control procedure was frozen before deployment to Linear A.
+For `*118`, the combined diagnostic winner is `ko`, but the two Linear B
+digitizations do not select the same winner, common directional support is
+only 4 against the frozen minimum of 16, and the paired-score margin is 0.
+R669 therefore returns `UNDERPOWERED_FROZEN_SUPPORT_ABSTAIN`.
+
+The string `ko` is not a proposed value. The dual-deployment description
+above remains a distributional statement only.

@@ -5,6 +5,9 @@
 The analyses load
 [`data/lineara.xyz/inscriptions.json`](../data/lineara.xyz/inscriptions.json), a
 frozen repository snapshot of lineara.xyz containing **1,721 source records**.
+`data/lineara.xyz/LinearAInscriptions.json`, used by R664–R669, is a
+byte-identical alias at SHA-256
+`cb3353688126f77f7f7af3059afed7cd582920fc03926b332057c639c333e660`.
 That is not safely equivalent to a count of physical documents: faces,
 fragments, joins, doubtful texts, and source-specific segmentation differ.
 
@@ -77,6 +80,14 @@ source changes through named downstream tests before considering promotion.
   only source hashes and factual mappings. The resulting overlay identifies 18
   exact AB21/AB22 family-level corrections across 14 documents; M/F suffixes
   are retained because SigLA adjudicates the family, not those variants.
+- **R664 direct source-critical witness.** The repository's committed
+  `data/sigla/database.js` is now decoded as its actual OCaml-Marshal payload,
+  rather than estimated from strings. It yields **772 map documents and 4,942
+  sign occurrences** (3,286 assigned inside word groups), at SHA-256
+  `89639e803ac6750b0b0252212d7259851418c85e18b740d7d6099d7bd744105f`.
+  The earlier provenance row claimed 802/5,144 and pinned a different hash.
+  R664 therefore records `UNRESOLVED_SNAPSHOT_MISMATCH`; it does not invent
+  missing records or silently replace either historical statement.
 - **Recent computational work.** The Briakos thesis, the Logos preprint, and
   Tsirkas corpus-validation release are registered with exact versions and
   hashes. Only the independently reproduced correction facts and methodological
@@ -92,6 +103,31 @@ to Ester Salgarella and Simon Castellan and remain subject to CC BY-NC-SA 4.0.
 The immutable baseline preserves the historical analysis address; consumers
 that need corrected livestock identities should apply
 `reports/r636/ab21_ab22_correction_overlay.tsv` explicitly.
+
+## R664 multi-source critical alignment
+
+R664 aligns three committed witnesses without treating any as a translation
+authority: the frozen 1,721-record lineara.xyz baseline, the directly decoded
+SigLA witness above, and the older Zolden-derived tables. RILA-S1 has **zero
+committed crosswalk rows** and is explicitly marked `MISSING_WITNESS`.
+
+The pairwise comparable-word results are:
+
+| Witness pair | Exact or boundary-only | Substitutions |
+|---|---:|---:|
+| baseline ↔ current SigLA | 965 / 1,260 (76.59%) | 294 |
+| baseline ↔ older Zolden layer | 1,067 / 1,212 (88.04%) | 144 |
+| current SigLA ↔ older Zolden layer | 1,062 / 1,175 (90.38%) | 113 |
+
+Join, split, surface-equivalent, source-only, baseline-only, word-boundary, and
+lineation events remain separate in the apparatus. In particular, the HT9a
+control is retained as one boundary-join event, and all 18 named R636 AB21/AB22
+overlays are traceable. These figures describe witness agreement; they do not
+promote a sign identity, reading, gloss, or language assignment.
+
+The reproducible outputs are `reports/r664/source_critical_alignment.json`,
+`alignment_events.tsv`, `document_crosswalk.tsv`, and
+`source_inventory.tsv`.
 
 ## RILA Supplement 1
 

@@ -10,8 +10,8 @@ the look-elsewhere problem faster than it increases information.
 
 The next programme therefore used **new or revised evidence under a frozen
 model**. Its first phase is `r617`–`r621`; registered formula/morphology controls
-and 2026 source audits continue through `r636` (with an intentional `r622` gap
-and parallel scripts in `r625`–`r628`). These rounds are complete at the
+and 2026 source audits continue through `r670` (with intentional gaps
+and parallel registered scripts in several batches). These rounds are complete at the
 resolution of the currently inspected evidence. They improve provenance and
 future testability but move no r573 headline.
 
@@ -187,6 +187,35 @@ record already in the baseline, and five further high-value disagreements are
 added for plate collation. The 1,378-row damage-marker annex reconciles exactly
 to r547. Recent computational work strengthens adequacy/falsification controls
 but supplies no new decipherment result.
+
+## R664–R670 — translation improvement under an evidence firewall
+
+These rounds implement the next translation-facing programme without changing
+the frozen baseline or canonical edition:
+
+1. **align the witnesses before translating** (`r664`): direct Marshal decoding
+   of the committed SigLA source, physical-artifact crosswalk, and separate
+   sign, word-boundary, lineation, join, split, and source-only events;
+2. **replace fluent certainty with typed evidence** (`r665`): diplomatic tokens,
+   inherited functional rendering, structural paraphrase, five confidence axes,
+   and disabled lexical/attachment hypotheses;
+3. **test discourse scope instead of carrying it silently** (`r666`): neither
+   entity nor commodity carry passes its frozen promotion rule;
+4. **mask the target when classifying context** (`r667`): the role model fails
+   effect-size/per-class gates and abstains on the entire clean core;
+5. **require a known-script positive control** (`r668`): a narrow procedure
+   passes held-out Linear B while keeping exact overlap diagnostic-only; and
+6. **freeze before touching Linear A** (`r669`): all 22 eligible numbered signs
+   abstain under object/form-disjoint validation and familywise correction; and
+7. **test domain transfer rather than extrapolating it** (`r670`): the
+   sign-blind clay source control passes, vessel/sealing transfer fails, and the
+   stronger CH↔LA test abstains because the committed aggregate lacks exact
+   pairs and object/material/site metadata.
+
+This sequence narrows the next legitimate translation gain to new evidence,
+not a more expressive paraphraser. The rebuild-only semantic-frame edition is
+the current interface; `CORPUS_TRANSLATION.md` remains a historical functional
+surface and must not be read as a diplomatic or lexical edition.
 
 ## Remaining high-information inputs
 

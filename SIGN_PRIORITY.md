@@ -29,3 +29,27 @@ translate those tokens.
 All seven are singleton gaps. They are the material best suited to RILA-S1 
 sign tables and plate collation. The recurrent mapped signs are instead 
 suited to distributional, allographic and biscriptal testing.
+
+## Frozen value-recovery result (R668–R669)
+
+That test has now been run. R668 first calibrates a narrow masked
+one-terminal-edit procedure on held-out Linear B (38/40 top-1; 38/38 among
+accepted predictions), excluding exact-word overlap from its primary score.
+R669 then freezes the 61-value inventory, minimum common support of 16, and
+relative margin of 0.10 before inspecting Linear A.
+
+All 22 eligible Linear A numbered signs abstain after object/form-disjoint
+validation, leave-one-object stability checks, 10,000 paired-label simulations
+per sign, and global Holm correction. The high-burden targets remain priorities
+for new epigraphic evidence, but none is now a provisional value:
+
+| sign | diagnostic winner | frozen common support | result |
+|---|---|---:|---|
+| `*118` | `ko` | 4 | abstain; directions disagree |
+| `*301` | `ma` | 11 | abstain; below 16 and only one held-out context |
+| `*306` | `a` | 5 | abstain |
+| `*314` | `a` | 3 | abstain |
+| `*47` | `ki` | 3 | abstain; no held-out support |
+
+The displayed winners are audit diagnostics, not readings. Exact Linear B
+homographs cannot rescue a failed primary gate.
