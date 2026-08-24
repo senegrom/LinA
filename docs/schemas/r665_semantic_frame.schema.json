@@ -1,0 +1,209 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/senegrom/LinA/blob/master/docs/schemas/r665_semantic_frame.schema.json",
+  "title": "R665 Linear A semantic-frame edition",
+  "type": "object",
+  "required": [
+    "round",
+    "schema_version",
+    "status",
+    "hypotheses_in_legacy_paraphrase_enabled",
+    "unmapped_source_critical_evidence",
+    "records",
+    "manifest"
+  ],
+  "properties": {
+    "round": {"const": "r665"},
+    "schema_version": {"const": "r665-1"},
+    "status": {"const": "STRUCTURED_SEMANTIC_FRAME_EDITION_NOT_DECIPHERMENT"},
+    "hypotheses_in_legacy_paraphrase_enabled": {"type": "boolean"},
+    "manifest": {"type": "object"},
+    "unmapped_source_critical_evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["r664_record_key", "line_no", "event_ids"],
+        "properties": {
+          "r664_record_key": {"type": "string"},
+          "line_no": {"type": ["integer", "null"]},
+          "event_ids": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "records": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/record"}
+    }
+  },
+  "$defs": {
+    "axis": {
+      "enum": ["HIGH", "MEDIUM", "LOW", "NONE", "NOT_APPLICABLE"]
+    },
+    "record": {
+      "type": "object",
+      "required": ["inscription_id", "document_source_critical_event_ids", "lines"],
+      "properties": {
+        "inscription_id": {"type": "string", "minLength": 1},
+        "site": {"type": ["string", "null"]},
+        "support_header": {"type": ["string", "null"]},
+        "register": {"type": ["string", "null"]},
+        "genre": {"type": ["string", "null"]},
+        "damage": {"type": ["string", "null"]},
+        "inherited_document_confidence": {"type": ["string", "null"]},
+        "document_source_critical_event_ids": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "lines": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/line"}
+        }
+      }
+    },
+    "line": {
+      "type": "object",
+      "required": [
+        "line_no",
+        "diplomatic",
+        "inherited_functional_rendering",
+        "structural_frame",
+        "conservative_paraphrase",
+        "hypotheses",
+        "confidence",
+        "confidence_rationale",
+        "inherited_grade",
+        "opaque_items"
+      ],
+      "properties": {
+        "line_no": {"type": ["integer", "string", "null"]},
+        "diplomatic": {
+          "type": "object",
+          "required": [
+            "transliteration",
+            "transliteration_tokens",
+            "signs",
+            "sign_tokens",
+            "basis",
+            "source_critical_event_ids",
+            "damage_and_uncertainty_preserved"
+          ],
+          "properties": {
+            "transliteration": {"type": "string"},
+            "transliteration_tokens": {
+              "type": "array",
+              "items": {"type": "string"}
+            },
+            "signs": {"type": "string"},
+            "sign_tokens": {
+              "type": "array",
+              "items": {"type": "string"}
+            },
+            "basis": {
+              "enum": [
+                "r664_explicit_source_critical_selection",
+                "lineara.xyz.transliteratedWords"
+              ]
+            },
+            "source_critical_event_ids": {
+              "type": "array",
+              "items": {"type": "string"}
+            },
+            "damage_and_uncertainty_preserved": {"const": true}
+          }
+        },
+        "inherited_functional_rendering": {"type": "string"},
+        "structural_frame": {
+          "type": "object",
+          "required": ["slots", "cross_line_attachment", "carried_context"],
+          "properties": {
+            "slots": {
+              "type": "array",
+              "items": {"$ref": "#/$defs/slot"}
+            },
+            "cross_line_attachment": {"enum": ["UNRESOLVED", "NOT_ASSERTED"]},
+            "carried_context": {"const": []}
+          }
+        },
+        "conservative_paraphrase": {"type": "string"},
+        "hypotheses": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/hypothesis"}
+        },
+        "hypothesis_inclusive_legacy_paraphrase": {"type": "string"},
+        "confidence": {
+          "type": "object",
+          "required": [
+            "source_transcription",
+            "structure",
+            "attachment",
+            "lexical_semantics",
+            "completeness"
+          ],
+          "properties": {
+            "source_transcription": {"$ref": "#/$defs/axis"},
+            "structure": {"$ref": "#/$defs/axis"},
+            "attachment": {"$ref": "#/$defs/axis"},
+            "lexical_semantics": {"$ref": "#/$defs/axis"},
+            "completeness": {"$ref": "#/$defs/axis"}
+          },
+          "additionalProperties": false
+        },
+        "confidence_rationale": {
+          "type": "object",
+          "required": [
+            "source_transcription",
+            "structure",
+            "attachment",
+            "lexical_semantics",
+            "completeness"
+          ],
+          "additionalProperties": {"type": "string"}
+        },
+        "inherited_grade": {"type": "string"},
+        "opaque_items": {"type": "array"}
+      }
+    },
+    "slot": {
+      "type": "object",
+      "required": ["role", "surface", "basis"],
+      "properties": {
+        "role": {
+          "enum": [
+            "ENTITY/HEADING",
+            "COMMODITY/CATEGORY",
+            "UNIT",
+            "OPERATOR",
+            "OPERATOR/HEADING",
+            "CLASSIFIER",
+            "LIGATURE/SIGLUM",
+            "FUNCTION",
+            "PERSONNEL",
+            "LIVESTOCK",
+            "QUANTITY",
+            "OPAQUE"
+          ]
+        },
+        "surface": {"type": "string"},
+        "basis": {"type": "string"},
+        "evidence_rounds": {"type": "string"}
+      }
+    },
+    "hypothesis": {
+      "type": "object",
+      "required": ["kind", "claim", "source", "status", "enabled"],
+      "properties": {
+        "kind": {
+          "enum": [
+            "LEXICAL_OR_ROLE_PROPOSAL",
+            "CROSS_LINE_ATTACHMENT",
+            "CROSS_LINE_COMMODITY_ATTACHMENT"
+          ]
+        },
+        "claim": {"type": "string"},
+        "source": {"type": "string"},
+        "status": {"type": "string"},
+        "enabled": {"const": false}
+      }
+    }
+  }
+}

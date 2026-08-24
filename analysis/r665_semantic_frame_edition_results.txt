@@ -1,0 +1,53 @@
+R665 semantic-frame edition — deterministic run
+
+DECLARED INPUTS
+  R653 path: data/interpretive/r653_interpretive_records.json
+  R653 byte SHA-256: eefaaf18919a2fc2d52a02f540239a04c0ce81a8d775a0f57675228f433084f0
+  R653 normalized JSON SHA-256: 4059b7a1e7435b60c8a4a3e445e85dd5a90158e3adeebc41525732db64626823
+  baseline path: data/lineara.xyz/LinearAInscriptions.json
+  baseline byte SHA-256: cb3353688126f77f7f7af3059afed7cd582920fc03926b332057c639c333e660
+  baseline normalized JSON SHA-256: cb3353688126f77f7f7af3059afed7cd582920fc03926b332057c639c333e660
+  R664 alignment status: LOADED
+  R664 path: reports/r664/source_critical_alignment.json
+  R664 byte SHA-256: 7311e5484c6654a0c33e4850308cbaa7646c8dcaafdb65163fa0dded185c63c5
+  R664 baseline alignment events: 5045
+  R664 events retained in R665: 5045
+  stable exact events compacted: 1211
+
+POPULATION (descriptive; lines are not independence units)
+  records: 1721
+  lines: 3913
+  terminal empty baseline lines ignored: 2
+  lines with source-critical event IDs: 2135
+  line-level event-ID references: 4981
+  documents with record-level evidence: 64
+  record-level event-ID references: 92
+  unmapped source-only loci preserved: 5
+  unmapped source-only entries preserved: 7
+
+SAFETY TRANSFORMATIONS
+  legacy PN labels rewritten to ENTITY/HEADING: 922
+  lexical/role hypotheses isolated: 137
+  cross-line attachment hypotheses isolated: 473
+  hypotheses rendered by default: 0
+
+CONFIDENCE AXES
+  source_transcription: HIGH=139, LOW=2650, MEDIUM=1124
+  structure: HIGH=34, LOW=317, MEDIUM=2504, NONE=1058
+  attachment: HIGH=1687, LOW=391, NOT_APPLICABLE=1835
+  lexical_semantics: HIGH=27, MEDIUM=822, NONE=3064
+  completeness: HIGH=37, LOW=1524, MEDIUM=1294, NONE=1058
+
+INVARIANTS
+  one input record -> one output record: PASS
+  one input line -> one output line: PASS
+  canonical CORPUS_TRANSLATION.md write attempts: 0 (PASS)
+  cross-line context carried into conservative text: 0 (PASS)
+  enabled hypotheses in evidence layer: 0 (PASS)
+  OPAQUE->FUNCTION / FUNCTION->READ promotions: 0 (PASS)
+
+INTERPRETATION
+  R665 changes the edition interface, not the decipherment state. It exposes
+  which wording is transcriptional, structural, attached, lexical, or merely
+  complete, and prevents inherited scope/lexical proposals from becoming
+  unmarked English claims.
