@@ -1,0 +1,86 @@
+{
+  "round": "r674",
+  "status": "LEXICAL_PROVENANCE_GAP_NOT_SEMANTIC_REFUTATION",
+  "question": "Does every non-NONE R665 lexical-semantics confidence carry a typed, independently inspectable lexical-evidence link?",
+  "declared_inputs": {
+    "r653_interpretive_source": {
+      "path": "data/interpretive/r653_interpretive_records.json",
+      "byte_sha256": "4059b7a1e7435b60c8a4a3e445e85dd5a90158e3adeebc41525732db64626823",
+      "normalized_json_sha256": "4059b7a1e7435b60c8a4a3e445e85dd5a90158e3adeebc41525732db64626823"
+    },
+    "baseline": {
+      "path": "data/lineara.xyz/LinearAInscriptions.json",
+      "byte_sha256": "cb3353688126f77f7f7af3059afed7cd582920fc03926b332057c639c333e660",
+      "normalized_json_sha256": "cb3353688126f77f7f7af3059afed7cd582920fc03926b332057c639c333e660"
+    },
+    "r664_alignment": {
+      "status": "LOADED",
+      "path": "reports/r664/source_critical_alignment.json",
+      "byte_sha256": "7311e5484c6654a0c33e4850308cbaa7646c8dcaafdb65163fa0dded185c63c5",
+      "indexed_loci": 5080,
+      "indexed_keys": 2204,
+      "baseline_alignment_events_total": 5045,
+      "retained_alignment_events": 5045,
+      "stable_exact_events_compacted": 1211
+    },
+    "r665_generator": {
+      "path": "analysis/r665_semantic_frame_edition.py",
+      "byte_sha256": "a7ff2bde833e7b5952309381c20d4cc265a61986b073f4dd632b040e4c9df3c3",
+      "schema_version": "r665-1"
+    }
+  },
+  "method": {
+    "inclusion": "all R665 lines whose lexical_semantics axis is not NONE",
+    "typed_lexical_evidence_rule": "only a dedicated lexical_evidence_refs field qualifies; generic round citations and R664 transcription events do not",
+    "display_classes": {
+      "FUNCTIONAL_OPERATOR_LABEL_NOT_LEXEME": "operator/function gloss",
+      "CONVENTIONAL_SIGN_LABEL_REQUIRES_SOURCE_LINK": "catalogue/logogram label",
+      "STRUCTURAL_CATEGORY_LABEL_NOT_LEXEME": "category membership or role label"
+    },
+    "statistics": "coverage counts only; no independence assumption or p-value"
+  },
+  "coverage": {
+    "unit": "R665_PHYSICAL_LINE",
+    "lines_total": 3913,
+    "current_lexical_confidence": {
+      "HIGH": 27,
+      "MEDIUM": 822,
+      "NONE": 3064
+    },
+    "current_non_none_lines": 849,
+    "lexical_trigger_slots": 888,
+    "display_class_slots": {
+      "CONVENTIONAL_SIGN_LABEL_REQUIRES_SOURCE_LINK": 546,
+      "FUNCTIONAL_OPERATOR_LABEL_NOT_LEXEME": 55,
+      "STRUCTURAL_CATEGORY_LABEL_NOT_LEXEME": 287
+    },
+    "lines_with_any_generic_round_reference": 43,
+    "lines_with_all_trigger_slots_generically_referenced": 41,
+    "lines_with_r664_transcription_events": 762,
+    "lines_with_typed_lexical_evidence_refs": 0,
+    "provenance_status_lines": {
+      "NO_TYPED_LEXICAL_EVIDENCE_LINK_IN_INTERFACE": 849
+    }
+  },
+  "r665_cross_check": {
+    "records": 1721,
+    "lines": 3913,
+    "hypotheses_rendered_by_default": 0
+  },
+  "decision": {
+    "typed_link_gate_pass": false,
+    "verdict": "CURRENT_LEXICAL_CONFIDENCE_AXIS_NOT_INDEPENDENTLY_AUDITABLE",
+    "recommended_interface_change": "Set current lexical confidence to NONE/NOT ASSESSED until typed lexical evidence is linked; retain English surfaces only under their display class.",
+    "claim_ceiling": "This audit identifies an interface provenance gap. It does not refute a conventional logogram identification or a functional operator analysis.",
+    "promotion": false,
+    "promotions": []
+  },
+  "invariants": {
+    "canonical_translation_writes": 0,
+    "transliteration_changes": 0,
+    "lexical_or_sign_value_promotions": 0,
+    "r664_events_count_as_transcription_only": true,
+    "generic_round_citations_count_as_lineage_only": true,
+    "ledger_rows_equal_non_none_lines": true
+  }
+}
