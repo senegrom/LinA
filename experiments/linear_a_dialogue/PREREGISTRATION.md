@@ -1,5 +1,21 @@
 # Pre-registration — written before any model output was seen
 
+> **Superseding claim audit (2026-08-24): QUARANTINED.** The registration and
+> raw scores below are preserved, but no condition in this directory is an
+> active evidentiary result. The 2026-08-14 annotation's D cue ceiling is
+> incorrect: combining its two acknowledged cues as "BROKEN iff invented
+> names OR a visible fraction" scores **9/10**, not 8/10, and reaches the
+> registered D1 threshold. D1 therefore has no valid nuisance-controlled
+> inference. D2/D3 remain exact arithmetic observations after a pretrained
+> model retrieved the published code, not proof that a new communication
+> channel was established. Condition G is likewise invalidated as an
+> inferential test: "VALID iff exactly six fields" scores **10/12**, its pass
+> threshold, failing only the two length-preserving SWAP probes. LA1's G reply
+> copies five of six positional fields from teaching block 01 and is exactly
+> a one-cut splice of teaching blocks 02 and 01. The former "demonstrated" and
+> "full arc complete" claims are withdrawn. Reproduction and successor-design
+> requirements: `CLAIM_AUDIT.md` and `audit_claims.py`.
+
 > **Audit note (2026-08-14).** A parallel-agent maintenance pass audited this
 > document and the instruments; its valid corrections are recorded here by
 > annotation — the registered text below stands unedited (append-only rule).

@@ -1,5 +1,11 @@
 # Condition D — three external replies (LA1–LA3), decoded and graded
 
+> **Superseding audit status (2026-08-24): inference QUARANTINED.** The raw
+> replies and historical scores remain preserved. D1's threshold is reached
+> by the nuisance-only union of name familiarity and fraction presence (9/10),
+> so the old "channel open" conclusion is withdrawn. See
+> `../../CLAIM_AUDIT.md`.
+
 Received via the user, 2026-08-13; subject model(s) external (user-run, three
 attempts with the same SYNTHETIC_STIMULUS.txt). Graded against
 `synthetic/SYNTHETIC_KEY.md`. Raw glyphs preserved below verbatim.

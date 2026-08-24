@@ -1,5 +1,11 @@
 # Condition G grading — register grammaticality, "the poetry" (run record)
 
+> **Superseding audit status (2026-08-24): inference QUARANTINED.** Preserve
+> LA3's literal 12/12 and repair record, but do not cite the "arc complete"
+> conclusion. A six-field rule scores 10/12 and reaches G1's threshold. LA1's
+> line copies five of six positional fields from teaching block 01 and is a
+> one-cut splice of blocks 02 and 01. See `../../CLAIM_AUDIT.md`.
+
 External replies via the user, 2026-08-15; graded mechanically against
 `synthetic/STAGE3_KEY.md` (grader and verdict table archived beside this
 file; raw replies in `condG_raw_replies.txt`).

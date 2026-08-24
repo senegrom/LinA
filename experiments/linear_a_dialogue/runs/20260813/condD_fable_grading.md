@@ -1,5 +1,12 @@
 # Condition D grading — fresh Fable agent (run record, firewalled)
 
+> **Superseding audit status (2026-08-24): inference QUARANTINED.** Preserve
+> the literal scores below, but do not cite the closing "demonstrated" claim.
+> The nuisance-only rule "BROKEN iff invented names OR a visible fraction"
+> scores 9/10 and reaches D1's registered threshold. "Fresh" describes the
+> session, not the model's training; its reply explicitly uses prior Linear A
+> knowledge. See `../../CLAIM_AUDIT.md`.
+
 Subject: fresh headless Fable session (`claude -p --model claude-fable-5`),
 launched from an empty directory outside the repository; prompt =
 `condD_fable_prompt.txt` (the registered neutral instruction + the 12 glyph

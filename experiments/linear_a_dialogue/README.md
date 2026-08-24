@@ -1,7 +1,9 @@
 # Experiment — Linear-A-only model dialogue
 
-**Status: firewalled pilot tooling.** Nothing here may promote a type, move a
-coverage percentage, or enter `STATE.md`, `FINDINGS.md`, or the paper.
+**Status: QUARANTINED historical pilot tooling.** Nothing here may promote a
+type, move a coverage percentage, support a translation, or enter
+`STATE.md`, `FINDINGS.md`, or the paper. Exact raw records are retained for
+auditability, not as evidence.
 
 ## Current status
 
@@ -16,19 +18,30 @@ pilots. They are not formal tests:
   threshold of eight exceeds the eligible denominator.
 
 The exact original preregistration and grouped corrected surfaces are archived
-inside the dated run directory. Active prompt/key files are generated locally
-and intentionally untracked.
+inside the dated run directory.
 
-The synthetic conditions D/D-r/E/F (fabricated tablets; invented operator
-words) are ACTIVE and scored: see `PREREGISTRATION.md` (registered criteria +
-the 2026-08-14 audit note conceding two nuisance cues in D, whose graded
-passes rest on exact values the cues cannot produce) and the graded run
-records under `runs/20260813/` and `runs/20260814/`. Headline results:
-Stage 1 (arithmetic audit) passed by a clean-room Fable run and external
-subject LA3; Stage 2 (ostensive acquisition of two invented words) passed by
-LA1 and LA3. The registered instruments and keys live in `synthetic/`.
+Conditions D–G are also historical, not active evidence. The 2026-08-24
+source audit found two threshold-reaching nuisance baselines:
 
-## Generate a future B stimulus
+- D1: "BROKEN iff invented names or a visible fraction" scores **9/10**, not
+  the previously claimed ceiling of 8/10, and meets the registered threshold.
+- G1: "VALID iff exactly six fields" scores **10/12**, meeting the registered
+  threshold without learning slot order.
+
+The LA1 condition-G reply also copies five of six positional fields from one
+teaching block and is exactly a one-cut splice of teaching blocks 02 and 01.
+LA3's 12/12 result, Fable's exact arithmetic, and the other archived scores
+remain transcript facts, but the "channel works" and "full arc complete"
+headlines are withdrawn. See `CLAIM_AUDIT.md` for the exact distinction.
+
+## Reproduce the quarantine audit
+
+```bash
+python experiments/linear_a_dialogue/audit_claims.py
+python -m unittest tests.test_dialogue_claim_audit
+```
+
+## Generate a future B stimulus (development only)
 
 ```bash
 python experiments/linear_a_dialogue/build_prompt_corpus.py
@@ -37,10 +50,13 @@ python experiments/linear_a_dialogue/build_prompt_corpus.py
 Shuffling is the deterministic default. `--grouped` exists only to reproduce
 the invalidated pilot layout. Before a future run:
 
-1. hash-freeze the exact generated stimulus and key;
-2. write a new preregistration against that hash;
-3. verify the criterion does not exceed its eligible denominator;
-4. run once, with no prompt tuning after inspecting output.
+1. balance every surface cue against the target labels;
+2. freeze adversarial, copy, and trivial-structure baselines;
+3. hash-freeze the exact generated stimulus and key;
+4. write a new preregistration against those hashes;
+5. verify the criterion does not exceed its eligible denominator or become
+   attainable by any registered nuisance baseline;
+6. run multiple frozen seeds and report every attempt without prompt tuning.
 
 Condition C requires a separately generated closure-enriched selector; the
 longest-text selector is unsuitable.
@@ -51,13 +67,16 @@ longest-text selector is unsuitable.
 |---|---|
 | `build_prompt_corpus.py` | safe deterministic launcher; shuffled by default |
 | `build_prompt_corpus_grouped_pilot_source.txt` | preserved original generator source |
-| `PREREGISTRATION.md` | post-audit status and future requirements |
-| `runs/20260813/` | frozen raw pilot records, original preregistration and grouped reference surfaces |
+| `PREREGISTRATION.md` | historical registration with superseding audit annotations |
+| `CLAIM_AUDIT.md` | exact quarantine findings and successor requirements |
+| `audit_claims.py` | repository-relative, deterministic nuisance/copy audit |
+| `runs/` | frozen prompts, replies, keys, historical grading, and status annotations |
 
 ## Interpretation firewall
 
 Models have memorised Linear A literature. Fluent identification,
 transliteration or speculative glosses are expected contamination, not
-independent decipherment evidence. Only preregistered structural behavior
-against an explicit null can be scored, and even then it measures the model,
-not the script.
+independent decipherment evidence. A fresh session is not a fresh model. A
+preregistered score is not probative when an unregistered deterministic
+surface rule reaches its threshold. Even a redesigned experiment would
+measure the model, not the script.
