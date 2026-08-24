@@ -1,0 +1,57 @@
+ROUND 667 — MASKED-CONTEXT BROAD-ROLE CLASSIFIER
+==================================================
+
+Declared inputs
+  baseline: data/lineara.xyz/LinearAInscriptions.json
+  baseline sha256: cb3353688126f77f7f7af3059afed7cd582920fc03926b332057c639c333e660
+  R655: reports/r655/clean_core.json
+  R655 sha256: c4784b5c6ba0fe3afd187f22ef3474f6a33d97a414206fef968a1593a22609ad
+
+Calibration
+  occurrences: 1532
+  physical objects: 467
+  COMMODITY_LOGOGRAM_SLOT: 586
+  SYLLABIC_LABEL_SLOT: 891
+  TOTAL_OPERATOR_CONTEXT: 55
+
+Five-fold held-out evaluation (physical-object grouped)
+  model macro-F1: 0.452646
+  model balanced accuracy: 0.457286
+  global-majority macro-F1: 0.245151
+  stratified-majority macro-F1: 0.450565
+  strongest-baseline macro-F1: 0.450565
+  macro-F1 gain: 0.002081
+  balanced-accuracy gain: 0.002542
+  minimum per-class recall: 0.000000
+  per-class held-out recall:
+    COMMODITY_LOGOGRAM_SLOT: 0.443686
+    SYLLABIC_LABEL_SLOT: 0.928171
+    TOTAL_OPERATOR_CONTEXT: 0.000000
+
+Conditional null
+  simulations: 5000
+  informative objects: 128
+  informative occurrences: 927
+  null mean macro-F1: 0.386279
+  null 95% macro-F1: 0.401198
+  one-sided p: 0.000200
+
+Promotion decision
+  model validated: FALSE
+  reason: FAIL (macro_f1_gain, balanced_accuracy_gain, minimum_per_class_recall): no R655 role assignment; wholesale abstention
+  gate checks:
+    macro_f1_gain: FAIL
+    balanced_accuracy_gain: FAIL
+    minimum_per_class_recall: FAIL
+    conditional_permutation_p: PASS
+
+R655 application
+  inherited target occurrences: 93
+  crosswalked: 93
+  FUNCTION_CANDIDATE: 0
+  ABSTAIN: 93
+
+Interpretation
+  Output labels, if any, are context-slot FUNCTION candidates only.
+  They are not READs, glosses, sign values, or language evidence.
+  A failed global gate forces all 93 R655 targets to ABSTAIN.
