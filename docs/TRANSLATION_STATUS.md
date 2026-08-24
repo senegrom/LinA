@@ -1,24 +1,27 @@
-# Translation status after R670
+# Translation status after R678
 
 ## Current answer
 
 The repository does not have a defensible word-for-word translation of Linear
 A. It has an inherited whole-corpus functional rendering, a new source-critical
-apparatus, and a rebuild-only semantic-frame edition that keeps transcription,
-structure, attachment, lexical meaning, and completeness separate.
+apparatus, and an evidence-first rebuild-only semantic-frame edition that keeps
+sign content, physical-line placement, structure, attachment, lexical meaning,
+and completeness separate.
 
 For new work, use these layers in order:
 
 1. `reports/r664/source_critical_alignment.json` for witness agreement and
    disagreement;
-2. `artifacts/r665/semantic_frame_edition.json` (rebuild locally) for the
-   typed translation interface;
+2. `artifacts/r678/semantic_frame_v2.json` (rebuild locally) for the current
+   typed interface; R665 is its frozen historical input;
 3. `reports/r666/further_entry_audit.tsv` before asserting cross-line scope;
 4. R667/R669 abstentions before assigning a clean-core role or numbered-sign
    value;
 5. R670's material/domain failure before extrapolating structure across support
-   types or scripts; and
-6. `CORPUS_TRANSLATION.md` only as the legacy inherited functional surface.
+   types or scripts;
+6. R674/R676/R677 before treating an English display label, source-confidence
+   score, or cross-source stable spelling as a meaning; and
+7. `CORPUS_TRANSLATION.md` only as the legacy inherited functional surface.
 
 ## What changed
 
@@ -31,16 +34,27 @@ For new work, use these layers in order:
 | R668 | Can the narrow masked-value method recover known Linear B values? | Held-out top-1 38/40; MRR 0.965; 38/38 selective accuracy; permutation p = 0.00009999. | The method has a positive control, but only within its narrow one-edit/overlapping-source domain. |
 | R669 | Does the frozen method identify any Linear A numbered sign? | 22 signs × 61 candidates searched; zero provisional candidates after holdout, stability, and familywise gates. | Diagnostic winners are not readings; every tested sign remains opaque/unvalued. |
 | R670 | Does sign-blind administrative topology transfer across material or script? | Clay LOSO passes (gain 0.060), but vessel and sealing transfers fail; CH↔LA degree-preserving test abstains for missing exact-pair/domain metadata. | Do not generalize a clay structural model to other supports or treat the 32/60 aggregate as a rescorable same-language/role result. |
+| R674 | Does each non-NONE lexical-confidence label carry typed lexical evidence? | 849 lines were non-NONE, but zero carry typed lexical-evidence references; 888 English trigger slots are display conventions or structural/function labels. | Set lexical semantics to NONE/not assessed; retain labels only with an explicit display class. |
+| R675 | Is the 802/5,144 versus 772/4,942 SigLA discrepancy a decoder undercount? | No. The tracked 772/4,942 Marshal witness is structurally exhausted; the pinned extractor uses the same population definition for an absent 802/5,144 snapshot. Aggregate difference +30/+202; exact membership unreconstructable. | Treat the historical declaration as a superseded snapshot, not as missing rows or a reconstructed additive release. |
+| R676 | Does R665 source confidence respect aligned-source evidence? | Sign-content sensitivity finds zero overstatements; 80 HIGH physical-line labels have exact signs but non-invariant lineation and require HIGH→MEDIUM in a combined line-local score. | Separate sign content from placement; never flatten exact signs and differing lineation into one score. |
+| R677 | Are R665 structural loci invariant across the directly linked source layers? | 624/781 exact-or-boundary (0.799); artefact-weighted 0.793; bootstrap 95% [0.751, 0.832]; substitutions 157/781. The strong gate fails. | The 157-slot queue is transcription review only (`NO_AUTOMATIC_CHANGE`), not role or meaning validation. |
+| R678 | Can those controls be applied to the whole interface without rewriting science? | 1,721 records/3,913 lines/5,290 slots preserved. Sign content = 139/1,124/2,650 HIGH/MEDIUM/LOW; independent placement = 343 HIGH, 829 MEDIUM, 2,741 NONE; 849 lexical labels reset to NONE/not assessed. | Use the evidence-first typed-slot renderer and six separate axes. The canonical translation remains untouched. |
 
 ## Source-critical limits
 
 R664 directly decodes the committed `data/sigla/database.js` OCaml-Marshal
-payload. The observed witness has 772 map documents and 4,942 sign occurrences
-(3,286 word-assigned), SHA-256
-`89639e803ac6750b0b0252212d7259851418c85e18b740d7d6099d7bd744105f`.
-The historical provenance row instead claimed 802 documents, 5,144 signs, and
-a different hash. The repository preserves both statements and labels their
-relationship `UNRESOLVED_SNAPSHOT_MISMATCH`.
+payload. R675 validates its complete balanced map and all canonical field-4
+attestations: 772 documents and 4,942 sign occurrences (3,286 word-assigned).
+Its canonical tracked SHA-256 is
+`22902491c4edee9ebf7fb91edde8813c77c6d30237dff66a014b507fdf46f8e8`
+(Git blob `d0787664fb0fb5a9cebdc311bf59d4d355467c29`). R664's frozen report called the
+802/5,144 comparison `UNRESOLVED_SNAPSHOT_MISMATCH`; R675 supersedes that
+classification with `HISTORICAL_SNAPSHOT_SUPERSEDED`. The historical raw
+database (`cc624…`) and generated JSON (`7e215…`) are distinct absent
+artefacts. The +30/+202 aggregate difference is therefore not an exact list of
+additions: later derived tables only partially localize 30 absent IDs and 140
+word-sign rows, leaving 62 signs and any edits unresolved under the
+nested-addition sensitivity.
 
 RILA Supplement 1 remains missing as a committed witness: the crosswalk has
 zero rows. Its public totals must not be subtracted from the 1,721 database
@@ -57,17 +71,27 @@ metadata required to rerun R670.
 
 ## Semantic-frame contract
 
-Each R665 line keeps five confidence axes independent:
+Each R678 line reports six non-collapsed axes:
 
-- source transcription;
+- sign content;
+- physical-line placement;
 - structural role;
 - cross-line attachment;
 - lexical semantics; and
 - completeness.
 
+The placement axis consults only R664 line relations: HIGH requires an explicit
+`SAME_INDEX` event, MEDIUM means a lineation difference is present, and NONE
+means placement was not assessed. `WORD_BOUNDARY_DIFFERENCE` is non-informative
+because R664 assigns it before comparing line indices. The axis does not
+inspect sign conflict or damage. `HIGH` sign content is agreement among available aligned
+transcription/source layers, which are not asserted to be independent
+epigraphic witnesses.
+
 The diplomatic surface is the actual baseline sign sequence, with damage,
 uncertainty, ligatures, numerals, and dividers preserved. The inherited R653
-functional prose is labeled as inherited rather than diplomatic. Name-shaped
+functional prose is kept under a provenance-only legacy field. The default
+renderer shows typed slots, not a fluent paraphrase. Name-shaped
 slots become neutral `ENTITY/HEADING` placeholders unless an independent
 anchor warrants more. Optional hypothesis-inclusive prose is always separately
 named and cannot enable a hypothesis or change the conservative field.

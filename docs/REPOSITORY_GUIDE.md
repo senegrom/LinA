@@ -34,8 +34,9 @@ When surfaces disagree, use this order:
 
 1. identified source snapshot plus numbered analysis script;
 2. sibling numbered `_results.txt` and machine-readable report;
-3. source-critical apparatus (`r664`) and semantic-frame contract (`r665`)
-   for translation-facing questions;
+3. source-critical apparatus (`r664`, with its snapshot status resolved by
+   `r675`) and the current evidence-first semantic-frame contract (`r678`) for
+   translation-facing questions;
 4. `STATE.md`;
 5. `FINDINGS.md`;
 6. `PAPER_admin_system.md`;
@@ -48,7 +49,7 @@ A commit message or presentation page cannot promote a claim.
 
 Historical science runs through `r573`; the maintenance-only project interval
 574–616 is followed by evidence-intake and controlled follow-up science
-`r617`–`r670`. The missing `r622` address is intentional, and `r625`–`r628`
+`r617`–`r678`. The missing `r622` address is intentional, and `r625`–`r628`
 contain parallel registered scripts rather than a forced renumbering of work
 that was independently queued.
 
@@ -95,6 +96,17 @@ R665's full semantic-frame JSON/Markdown is rebuild-only under
 small audit/report files, and deterministic tests. Generated translation
 surfaces must never overwrite `CORPUS_TRANSLATION.md`; that legacy flagship
 changes only through an explicit, separately reviewed edition decision.
+
+R665 remains the frozen first-edition contract. The current translation-facing
+interface is R678, documented in
+[`SEMANTIC_FRAME_EDITION_V2.md`](SEMANTIC_FRAME_EDITION_V2.md), with its full
+rebuild-only JSON/Markdown under ignored `artifacts/r678/`. R678 reports six
+separate axes—sign content, physical-line placement, structure, attachment,
+lexical semantics, and completeness—with placement at 343 HIGH / 829 MEDIUM /
+2,741 NONE. It clears 849 unsupported legacy lexical
+axis labels, retains the 80 exact-sign/lineation-split cases explicitly, and
+uses R677's 157-slot queue only for transcription review. None of these
+interfaces may promote a reading or rewrite the canonical translation.
 
 ## Corrections
 

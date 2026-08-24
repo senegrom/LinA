@@ -15,26 +15,50 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
 
         claimed = rows["sigla_current_20260809"]
         observed = rows["sigla_observed_r664_20260824"]
-        self.assertIn("historical", claimed["status"])
+        self.assertIn("HISTORICAL_SNAPSHOT_SUPERSEDED", claimed["status"])
         self.assertIn("802", claimed["coverage"])
         self.assertIn("5144", claimed["coverage"])
+        self.assertIn("cc624f148fd84c94", claimed["pinned_revision"])
+        self.assertIn("7e2157090b847a1b", claimed["notes"])
+        self.assertIn("unreconstructable", claimed["notes"])
         self.assertIn("772", observed["coverage"])
         self.assertIn("4942", observed["coverage"])
+        self.assertIn("22902491c4edee9e", observed["pinned_revision"])
+        self.assertIn("d0787664fb0fb5a9", observed["pinned_revision"])
         self.assertIn("89639e803ac6750b", observed["pinned_revision"])
-        self.assertIn("unresolved", observed["status"])
+        self.assertIn("superseded", observed["status"])
 
     def test_current_translation_status_is_fail_closed(self):
         text = (ROOT / "docs/TRANSLATION_STATUS.md").read_text(encoding="utf-8")
-        self.assertIn("after R670", text)
+        self.assertIn("after R678", text)
         self.assertIn("zero provisional candidates", text)
         self.assertIn("93/93 abstain", text)
         self.assertIn("degree-preserving", text)
         self.assertIn("UNRESOLVED_SNAPSHOT_MISMATCH", text)
+        self.assertIn("HISTORICAL_SNAPSHOT_SUPERSEDED", text)
+        self.assertIn("849 lexical labels reset", text)
+        self.assertIn("157-slot queue", text)
+        self.assertIn("343 HIGH", text)
         self.assertIn("No fluent paraphrase", text)
 
-    def test_r665_derivatives_are_ignored(self):
+    def test_semantic_frame_derivatives_are_ignored(self):
         patterns = (ROOT / ".gitignore").read_text(encoding="utf-8").splitlines()
         self.assertIn("artifacts/r665/", patterns)
+        self.assertIn("artifacts/r678/", patterns)
+
+    def test_current_reader_surfaces_point_to_r678(self):
+        for relative_path in (
+            "README.md",
+            "STATE.md",
+            "START_HERE.md",
+            "analysis/README.md",
+        ):
+            text = (ROOT / relative_path).read_text(encoding="utf-8")
+            self.assertIn("r678", text.lower(), relative_path)
+
+        for relative_path in ("README.md", "STATE.md"):
+            text = (ROOT / relative_path).read_text(encoding="utf-8")
+            self.assertIn("SEMANTIC_FRAME_EDITION_V2.md", text, relative_path)
 
     def test_acquisition_queue_separates_access_from_redistribution(self):
         with (ROOT / "data/provenance/evidence_acquisition_queue.tsv").open(

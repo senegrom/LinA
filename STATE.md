@@ -1,6 +1,6 @@
 # STATE — Linear A program, current state
 
-*Authoritative current-state snapshot, maintained through Round 670 (2026). The core whole-corpus synthesis remains the inherited r573 result; r617–r670 add controlled external evidence, source-critical alignment, semantic-frame editioning, and leakage-safe calibration. Full thematic synthesis: `PAPER_admin_system.md`. `CORPUS_TRANSLATION.md` remains the legacy whole-corpus functional rendering; R664/R665 provide the current source apparatus and non-fluent semantic-frame interface.*
+*Authoritative current-state snapshot, maintained through Round 678 (2026). The core whole-corpus synthesis remains the inherited r573 result; r617–r678 add controlled external evidence, source-critical alignment, semantic-frame editioning, and leakage-safe calibration. Full thematic synthesis: `PAPER_admin_system.md`. `CORPUS_TRANSLATION.md` remains the legacy whole-corpus functional rendering; R664–R678 provide the current source apparatus and evidence-first non-fluent semantic-frame interface.*
 
 This document states only **what is correct now and survived** — the findings that held across the program's rounds and were not later refuted. The round-by-round history is not reproduced here; it lives in git and in `PAPER_admin_system.md`'s per-round citations.
 
@@ -109,9 +109,38 @@ The next programme did not reopen unconstrained cognate hunting. It froze the r5
   stronger degree-preserving cross-script test correctly returns
   `ABSTAIN_MISSING_IDENTITIES_AND_DOMAIN_METADATA`. Nothing moves toward a
   structural mapping, sign value, language identity, or decipherment.
+- **R674 — semantic provenance is not machine-verifiable in the legacy
+  interface.** The audit finds **849** lines whose inherited lexical-semantic
+  field is non-`NONE`, but **zero** machine-verifiable typed lexical
+  references. The legacy surfaces remain provenance, not evidence for lexical
+  translation.
+- **R675 — the SigLA snapshot mismatch is classified.** R664's frozen
+  `UNRESOLVED_SNAPSHOT_MISMATCH` finding remains historically correct for that
+  round, but the current registry supersedes it with
+  `HISTORICAL_SNAPSHOT_SUPERSEDED`. The tracked 772-document/4,942-attestation witness
+  is fully traversed; the historical 802/5,144 snapshot is absent. The known
+  +30-document/+202-attestation difference is aggregate-only, so an exact
+  document/attestation diff cannot be reconstructed.
+- **R676 — transcription confidence is separated from placement.** Sign-content
+  confidence is **139 HIGH / 1,124 MEDIUM / 2,650 LOW**. Eighty legacy HIGH
+  line-local labels preserve exact sign content but have only MEDIUM
+  physical-line placement; R678 therefore no longer presents them as
+  unqualified HIGH line-local transcription claims.
+- **R677 — cross-layer structural invariance fails the strong gate.** Among 781
+  comparable slots, **611 are exact, 13 boundary-different, and 157
+  substitutions**; token agreement is 0.799, artefact agreement 0.793, and the
+  bootstrap interval is 0.751–0.832. The 157 substitutions are a review queue,
+  not automatic semantic changes.
+- **R678 — evidence-first semantic frame v2.** The current interface exposes six
+  separate axes rather than collapsing content, placement, role, lexical
+  meaning, attachment, and completeness into one confidence label. Physical-line
+  placement is **343 HIGH / 829 MEDIUM / 2,741 NONE**; all 849 unsupported
+  lexical fields are cleared. The rebuild makes no promotion and does not
+  rewrite `CORPUS_TRANSLATION.md`; its contract is
+  `docs/SEMANTIC_FRAME_EDITION_V2.md`.
 - **R655 — the clean-core reader (`CLEAN_CORE.md`; descriptions corrected by R656–R663 above).** The 93 clean-core residue tokens (r646) rendered as a single readable page — the whole remaining linguistic frontier of the corpus, each token with its full administrative line context, shape, and position. The **key finding is that the frontier is barely lexical**: **84 of 93 bear an uncatalogued `*NNN` sign** (blocked on palaeography / sign catalogue, not translation) and **zero are multi-sign pure-syllabic word candidates** — the readable syllabic word content was almost entirely absorbed into names and recovered roles. So the standing unlock here is a **completed sign catalogue with secure `*NNN` identities** (the RILA-S1 palaeographic tables), not a bilingual. Every token stays OPAQUE; a reading-target list, not readings.
 
-**Net result:** the evidence programme improves provenance, catches real corrections and encoding hazards, and creates executable tests for future editions. R664–R670 also make the translation interface materially more honest: witness variants, structural roles, attachments, lexical hypotheses, completeness, and transfer domains no longer collapse into one sentence. They change **none** of the inherited r573 coverage, affiliation, or lexical-reading grades, and they add no Linear A value or cross-script structural candidate. P12/P33/P34 remain untriggered sensitivity checks, not confirmations.
+**Net result:** the evidence programme improves provenance, catches real corrections and encoding hazards, and creates executable tests for future editions. R664–R678 also make the translation interface materially more honest: witness variants, sign content, physical-line placement, structural roles, attachments, lexical hypotheses, completeness, and transfer domains no longer collapse into one sentence. They change **none** of the inherited r573 coverage, affiliation, or lexical-reading grades, and they add no Linear A value or cross-script structural candidate. P12/P33/P34 remain untriggered sensitivity checks, not confirmations.
 
 ## What the R410–R417 audit corrected (do not re-inflate)
 
@@ -135,4 +164,4 @@ The distinct question of which substrate *language* Linear A encodes is a **stru
 
 ## Deliverables
 
-`PAPER_admin_system.md` (standalone synthesis) · `CORPUS_TRANSLATION.md` (legacy function-level rendering of all 1,721 records) · `docs/SEMANTIC_FRAME_EDITION.md` (current translation-interface contract) · `FINDINGS.md` (calibrated findings) · `analysis/r563_predictions_ledger_results.txt` (35 pre-registered predictions) + `reports/r629/registered_predictions.json` (P36) · `analysis/r617_*` through `analysis/r670_*` (external-evidence and follow-up programme, with intentional numbering gaps) · `CLEAN_CORE.md` (the 93-token remaining frontier on one page, r655) · `reports/r617_*` through `reports/r670/`, `reports/queue/`, and `reports/batches/` (machine-readable audits, the living queue, and batch summaries) · `analysis/` (the scientific script/result ledger).
+`PAPER_admin_system.md` (standalone synthesis) · `CORPUS_TRANSLATION.md` (legacy function-level rendering of all 1,721 records) · `docs/SEMANTIC_FRAME_EDITION_V2.md` (current evidence-first translation-interface contract) · `FINDINGS.md` (calibrated findings) · `analysis/r563_predictions_ledger_results.txt` (35 pre-registered predictions) + `reports/r629/registered_predictions.json` (P36) · `analysis/r617_*` through `analysis/r678_*` (external-evidence and follow-up programme, with intentional numbering gaps) · `CLEAN_CORE.md` (the 93-token remaining frontier on one page, r655) · `reports/r617_*` through `reports/r678/`, `reports/queue/`, and `reports/batches/` (machine-readable audits, the living queue, and batch summaries) · `analysis/` (the scientific script/result ledger).

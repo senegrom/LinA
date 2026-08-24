@@ -10,7 +10,7 @@ the look-elsewhere problem faster than it increases information.
 
 The next programme therefore used **new or revised evidence under a frozen
 model**. Its first phase is `r617`–`r621`; registered formula/morphology controls
-and 2026 source audits continue through `r670` (with intentional gaps
+and 2026 source audits continue through `r678` (with intentional gaps
 and parallel registered scripts in several batches). These rounds are complete at the
 resolution of the currently inspected evidence. They improve provenance and
 future testability but move no r573 headline.
@@ -34,6 +34,8 @@ future testability but move no r573 headline.
 | `r634` | Rights-aware drawing/static-image/3D evidence audit | 7 drawing checks, 2 static checks, 2 3D metadata checks, 0 direct 3D checks/autopsies; no protected asset redistribution. |
 | `r635` | SigLA 2026 remainder reconciliation and correction queue | 4 exact / 8 conflicts / 1 label-scheme-open / 5 extraction gaps; baseline unchanged. |
 | `r636` | Current-source correction and recent-results audit | 18 exact AB21/AB22 family corrections across 14 documents; KH101 resolved in favour of the populated record; 1,378-row damage sidecar; no lexical, phonetic, grammatical, or affiliation promotion. |
+| `r664`–`r670` | Source-critical alignment, typed semantic frame, scope/role controls, and known-script/domain-transfer tests | Witness differences are explicit; cross-line carry, masked role prediction, Linear-A sound transfer, and vessel/sealing domain transfer do not pass their promotion gates. R665 remains a frozen first-edition interface. |
+| `r674`–`r678` | Detailed provenance, snapshot, confidence, and cross-witness alignment followed by an evidence-first interface | 849 legacy lexical-axis lines have 0 typed lexical references; R675 resolves the committed 772/4,942 SigLA payload as complete and the absent 802/5,144 declaration as a superseded snapshot; 80 exact-sign cases have differing lineation; the strong R677 invariance gate fails and yields a 157-slot review queue. R678 performs no promotion or canonical rewrite. |
 
 ## r617 — authoritative corpus delta and frozen predictions
 
@@ -188,7 +190,7 @@ added for plate collation. The 1,378-row damage-marker annex reconciles exactly
 to r547. Recent computational work strengthens adequacy/falsification controls
 but supplies no new decipherment result.
 
-## R664–R670 — translation improvement under an evidence firewall
+## R664–R678 — translation improvement under an evidence firewall
 
 These rounds implement the next translation-facing programme without changing
 the frozen baseline or canonical edition:
@@ -204,18 +206,37 @@ the frozen baseline or canonical edition:
 4. **mask the target when classifying context** (`r667`): the role model fails
    effect-size/per-class gates and abstains on the entire clean core;
 5. **require a known-script positive control** (`r668`): a narrow procedure
-   passes held-out Linear B while keeping exact overlap diagnostic-only; and
+   passes held-out Linear B while keeping exact overlap diagnostic-only;
 6. **freeze before touching Linear A** (`r669`): all 22 eligible numbered signs
-   abstain under object/form-disjoint validation and familywise correction; and
+   abstain under object/form-disjoint validation and familywise correction;
 7. **test domain transfer rather than extrapolating it** (`r670`): the
    sign-blind clay source control passes, vessel/sealing transfer fails, and the
    stronger CH↔LA test abstains because the committed aggregate lacks exact
-   pairs and object/material/site metadata.
+   pairs and object/material/site metadata;
+8. **audit lexical provenance before showing English labels** (`r674`): all
+   849 legacy non-NONE lexical-axis lines have zero typed lexical-evidence
+   references, so display labels cannot be treated as translations;
+9. **resolve the SigLA snapshot identity without inventing a diff** (`r675`):
+   the tracked 772-document / 4,942-attestation Marshal map is fully traversed;
+   the absent historical 802/5,144 snapshot is superseded, leaving only an
+   unreconstructable aggregate +30/+202 difference;
+10. **separate sign agreement from physical-line placement** (`r676`): 80
+    legacy HIGH cases retain exact sign content but are split by source-layer
+    lineation;
+11. **require structural invariance across aligned source layers** (`r677`):
+    the strong gate fails and 157 slots enter a transcription-review queue,
+    with no semantic mutation; and
+12. **make the evidence-first edition the default interface** (`r678`): six
+    uncollapsed axes include placement at 343 HIGH / 829 MEDIUM / 2,741 NONE,
+    while lexical semantics remains NONE without typed evidence.
 
 This sequence narrows the next legitimate translation gain to new evidence,
-not a more expressive paraphraser. The rebuild-only semantic-frame edition is
-the current interface; `CORPUS_TRANSLATION.md` remains a historical functional
-surface and must not be read as a diplomatic or lexical edition.
+not a more expressive paraphraser. The R665 rebuild remains a frozen historical
+interface; the R678 evidence-first rebuild documented in
+[`SEMANTIC_FRAME_EDITION_V2.md`](SEMANTIC_FRAME_EDITION_V2.md) is current.
+`CORPUS_TRANSLATION.md` remains a historical functional surface and must not be
+read as a diplomatic or lexical edition. No round in this sequence promotes a
+translation or rewrites that canonical file.
 
 ## Remaining high-information inputs
 

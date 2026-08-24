@@ -8,14 +8,14 @@ entry point for maintained code and new analysis rounds.
 ## Current numbering
 
 - **Scientific analysis ledger:** historical scripts through `r573`, followed by
-  external-evidence and controlled follow-up work `r617`–`r670` (with
+  external-evidence and controlled follow-up work `r617`–`r678` (with
   intentional gaps and some round numbers containing parallel registered tests).
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
   generated surfaces, and audits without adding scientific scripts.
 - The numbering gap is intentional; old scientific filenames remain stable
   citation addresses.
 
-## Current r617–r670 outcome
+## Current r617–r678 outcome
 
 - `r617`: the pinned public source contains no new records relative to the
   committed 1,721-record snapshot; it supplies six transcription corrections,
@@ -178,8 +178,9 @@ entry point for maintained code and new analysis rounds.
   aligns it sign/word/line-wise to the frozen baseline and older Zolden layer.
   The historical 802-document/5,144-sign provenance claim does not match the
   committed witness's observed 772/4,942; the discrepancy is explicitly
-  unresolved. Witness disagreement, joins, splits, lineation, and boundaries
-  remain separate apparatus events. No reading or text is promoted.
+  unresolved in this frozen round. R675 later resolves the mismatch at the
+  snapshot-class level. Witness disagreement, joins, splits, lineation, and
+  boundaries remain separate apparatus events. No reading or text is promoted.
 - `r665`: builds a source-linked semantic-frame edition beside, not over, the
   canonical translation. It separates actual diplomatic sign tokens, inherited
   functional rendering, structural paraphrase, five independent confidence
@@ -206,6 +207,24 @@ entry point for maintained code and new analysis rounds.
   aggregate, not pair identities, degrees, objects, materials, sites, or order
   authority, so the registered degree-preserving cross-script test abstains.
   Structural transfer, sign value, and language identity are not identified.
+- `r674`: audits semantic-claim provenance. It finds 849 legacy lines with a
+  non-`NONE` lexical-semantic label and zero typed lexical references; no
+  lexical claim is promoted.
+- `r675`: resolves the SigLA count mismatch at the snapshot-class level. The
+  tracked 772-document/4,942-attestation payload is fully traversed; the absent
+  historical 802/5,144 generated snapshot is superseded, and its exact
+  record-level delta cannot be reconstructed from committed evidence.
+- `r676`: separates sign-content agreement from physical-line placement.
+  Content-only comparison finds zero overstatements; 80 combined line-local
+  `HIGH` labels become `MEDIUM` because the signs agree but lineation differs.
+- `r677`: tests structural invariance across the aligned layers. The strong
+  gate fails: (611 exact + 13 boundary-preserving) / 781 = 0.799, while 157
+  substitutions enter a review-only queue. No semantic assignment changes.
+- `r678`: publishes the six-axis, evidence-first semantic-frame v2. Physical
+  line placement is `HIGH`/`MEDIUM`/`NONE` = 343/829/2,741, all 849 unsupported
+  lexical semantics are cleared, and there is no promotion or canonical
+  rewrite. The current interface is
+  [`docs/SEMANTIC_FRAME_EDITION_V2.md`](docs/SEMANTIC_FRAME_EDITION_V2.md).
 - `r644`: the LB name-slot homograph screen systematizes the proper-name
   channel (the one reading-adjacent route needing no bilingual). Aggregate
   personal-name-slot enrichment is NULL (p = 0.47 vs the 41.3% base rate),
@@ -234,7 +253,7 @@ entry point for maintained code and new analysis rounds.
   reconciled; overlay in `data/provenance/r647_sigla_gap_overlay.tsv`.
 
 The core r573 coverage and affiliation statements are unchanged. Full outputs
-are the numbered `analysis/r617_*` through `analysis/r670_*` ledger (with the
+are the numbered `analysis/r617_*` through `analysis/r678_*` ledger (with the
   declared gaps), machine-readable companions under `reports/`, and batch
   summaries under `reports/batches/`.
 
@@ -247,7 +266,7 @@ are the numbered `analysis/r617_*` through `analysis/r670_*` ledger (with the
 3. [`docs/CORPUS_PROVENANCE.md`](docs/CORPUS_PROVENANCE.md) — source granularity,
    RILA-S1 status, and identifier policy.
 4. [`docs/DECIPHERMENT_ROADMAP.md`](docs/DECIPHERMENT_ROADMAP.md) — what
-   `r617`–`r670` implement and which evidence remains blocked.
+   `r617`–`r678` implement and which evidence remains blocked.
 5. [`CONTRIBUTING.md`](CONTRIBUTING.md) — evidence and reproducibility gates.
 
 ## Maintained commands
@@ -304,9 +323,15 @@ python analysis/r647_sigla_gap_closure.py
 python analysis/r652_queue_and_prediction_consolidation.py
 python analysis/r653_corpus_translation_edition3.py
 python analysis/r655_clean_core_reader.py
+python analysis/r674_semantic_claim_provenance.py
+python analysis/r675_sigla_snapshot_mismatch_audit.py
+python analysis/r676_transcription_confidence_audit.py
+python analysis/r677_cross_witness_structural_invariance.py
+python analysis/r678_semantic_frame_v2.py
 ```
 
-`r629`–`r641`, `r644`–`r647`, and `r652`–`r655` need only committed inputs (the frozen baseline, derived source
+`r629`–`r641`, `r644`–`r647`, `r652`–`r655`, and `r674`–`r678` need only
+committed inputs (the frozen baseline, derived source
 manifests, `reports/r617_corpus_delta.json`, and `data/external/zolden/`), so
 they run without the upstream download or any protected source asset.
 

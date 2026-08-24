@@ -5,7 +5,7 @@
 The analyses load
 [`data/lineara.xyz/inscriptions.json`](../data/lineara.xyz/inscriptions.json), a
 frozen repository snapshot of lineara.xyz containing **1,721 source records**.
-`data/lineara.xyz/LinearAInscriptions.json`, used by R664–R669, is a
+`data/lineara.xyz/LinearAInscriptions.json`, used by R664–R678, is a
 byte-identical alias at SHA-256
 `cb3353688126f77f7f7af3059afed7cd582920fc03926b332057c639c333e660`.
 That is not safely equivalent to a count of physical documents: faces,
@@ -86,8 +86,21 @@ source changes through named downstream tests before considering promotion.
   sign occurrences** (3,286 assigned inside word groups), at SHA-256
   `89639e803ac6750b0b0252212d7259851418c85e18b740d7d6099d7bd744105f`.
   The earlier provenance row claimed 802/5,144 and pinned a different hash.
-  R664 therefore records `UNRESOLVED_SNAPSHOT_MISMATCH`; it does not invent
-  missing records or silently replace either historical statement.
+  The frozen R664 report therefore records `UNRESOLVED_SNAPSHOT_MISMATCH`; it
+  does not invent missing records or silently replace either historical
+  statement. R675 subsequently supersedes that *classification*, while
+  preserving the R664 report and its alignment events as historical evidence.
+- **R675 SigLA snapshot resolution.** A complete traversal of the tracked
+  Marshal map confirms that **772 documents / 4,942 attestations** is the full
+  committed snapshot, not a partial decode. Its canonical tracked SHA-256 is
+  `22902491c4edee9ebf7fb91edde8813c77c6d30237dff66a014b507fdf46f8e8`
+  (Git blob `d0787664fb0fb5a9cebdc311bf59d4d355467c29`); R664's hydrated-byte
+  hash above differs only by an outer terminal newline and yields the same
+  payload and counts. The historical **802 / 5,144** declaration refers to an
+  absent, superseded snapshot. Because neither its claimed raw payload nor its
+  generated JSON survives in checked history, historical minus tracked is only
+  an aggregate **+30 documents / +202 attestations**. It is not an exact
+  additive or per-document diff and must not be reconstructed by guesswork.
 - **Recent computational work.** The Briakos thesis, the Logos preprint, and
   Tsirkas corpus-validation release are registered with exact versions and
   hashes. Only the independently reproduced correction facts and methodological
@@ -110,6 +123,11 @@ R664 aligns three committed witnesses without treating any as a translation
 authority: the frozen 1,721-record lineara.xyz baseline, the directly decoded
 SigLA witness above, and the older Zolden-derived tables. RILA-S1 has **zero
 committed crosswalk rows** and is explicitly marked `MISSING_WITNESS`.
+
+This section reports the frozen R664 alignment. R675 changes only the snapshot
+identity status from unresolved to `HISTORICAL_SNAPSHOT_SUPERSEDED`; it does not
+rewrite these comparisons or turn any layer into an independent epigraphic or
+translation authority.
 
 The pairwise comparable-word results are:
 

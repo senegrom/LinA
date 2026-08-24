@@ -1,5 +1,11 @@
 # R665 semantic-frame edition
 
+> **Historical interface.** This page documents the frozen R665 first edition.
+> The current claim-safe interface is the
+> [R678 evidence-first semantic-frame edition v2](SEMANTIC_FRAME_EDITION_V2.md).
+> R665's checked outputs and invariants remain part of the scientific ledger;
+> they are not rewritten in place.
+
 R665 is a rebuild-only companion to the canonical whole-corpus translation. It
 does **not** replace or rewrite `CORPUS_TRANSLATION.md`, and it makes no new
 decipherment claim. Its purpose is to stop three evidentially different things
@@ -8,6 +14,15 @@ from collapsing into one fluent English sentence:
 1. what is displayed by the inherited transcription/source apparatus;
 2. what structural role the current programme actually supports; and
 3. what remains a lexical or cross-line attachment hypothesis.
+
+R678 retains those protections and adds the detailed-alignment controls that
+R665 could not express independently. Its six axes are sign content,
+physical-line placement, structure, attachment, lexical semantics, and
+completeness. It clears 849 unsupported legacy lexical-axis labels and keeps
+the 80 exact-sign/lineation-split cases visible; placement is 343 HIGH / 829
+MEDIUM / 2,741 NONE. R677's failed strong invariance gate contributes a
+157-slot transcription-review queue only. Neither edition promotes a reading
+or rewrites `CORPUS_TRANSLATION.md`.
 
 ## Build
 

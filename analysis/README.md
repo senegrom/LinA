@@ -8,7 +8,7 @@ visualisations, and git history. Do not mass-renumber or move them.
 
 - Historical scientific analysis: `r001`–`r573`.
 - Maintenance-only git-log interval: project rounds 574–616.
-- New-evidence and controlled follow-up programme: `r617`–`r670`, with
+- New-evidence and controlled follow-up programme: `r617`–`r678`, with
   `r622` unused, `r623`/`r624` results whose original scripts were not
   recovered from the stalled CI batch, and parallel registered scripts under
   `r625`–`r628`.
@@ -81,17 +81,24 @@ standard library.
 | `r661` | Full-corpus deployment modes for the seven priority signs (mobile compositional / initial base / support-restricted); P40 |
 | `r662` | Held-out sign-deployment classifier (balanced accuracy 0.918, permutation p = 0.0001): only `*118` is in-domain, as syllabogram-control-like deployment — not a sound value |
 | `r663` | `*118` dossier: DUAL_DEPLOYMENT_CONFIRMED / PRODUCTIVE_SUFFIX_NOT_IDENTIFIED (terminal-stem p = 0.99; repeated-form p = 0.085); P41/P42 |
-| `r664` | Direct multi-source critical alignment: full SigLA Marshal decode, physical-artifact crosswalk, separate sign/boundary/lineation events; historical 802/5,144 claim vs observed 772/4,942 remains unresolved |
+| `r664` | Direct multi-source critical alignment: full SigLA Marshal decode, physical-artifact crosswalk, separate sign/boundary/lineation events; its then-unresolved 802/5,144-vs-772/4,942 snapshot result is retained as frozen history and resolved at class level by `r675` |
 | `r665` | Rebuild-only semantic-frame edition: diplomatic tokens, inherited function rendering, five confidence axes, disabled lexical and attachment hypotheses; canonical translation untouched |
 | `r666` | Section-scope audit of all 391 *Further entry for* lines: entity carry 0/76; commodity carry 31/81 and no better than null; no promotion |
 | `r667` | Target-masked role calibration: negligible effect-size gains, TOTAL_OPERATOR recall 0, all 93 clean-core targets ABSTAIN |
 | `r668` | Linear B positive control for masked one-terminal-edit value recovery: 38/40 held-out top-1, 38/38 selective accuracy; exact overlap diagnostic-only |
 | `r669` | Frozen deployment to all 22 eligible Linear A numbered signs × 61 values: zero provisional candidates after object/form holdout and global Holm control |
 | `r670` | Sign-blind structural-domain robustness: clay LOSO control passes; frozen vessel/sealing transfer fails; degree-preserving CH↔LA test abstains because committed aggregates lack pair/domain metadata |
+| `r674` | Lexical-provenance audit: 849 legacy non-`NONE` lexical-semantic lines, zero typed lexical references; no lexical claim is promoted |
+| `r675` | SigLA snapshot mismatch audit: the tracked 772-document/4,942-attestation payload is fully traversed; the absent historical 802/5,144 generated snapshot is superseded and its exact record-level delta is unreconstructable |
+| `r676` | Transcription-confidence calibration: content-only comparison finds zero overstatements; 80 combined line-local `HIGH` labels become `MEDIUM` because their sign content agrees but lineation differs |
+| `r677` | Cross-witness structural-invariance gate: (611 exact + 13 boundary-preserving) / 781 = 0.799; 157 substitutions enter a review-only queue, so the gate fails and semantics do not change |
+| `r678` | Six-axis evidence-first semantic-frame v2: physical-line placement `HIGH`/`MEDIUM`/`NONE` = 343/829/2,741; clears all 849 unsupported lexical semantics with no promotion or canonical rewrite |
 
 The canonical synthesis remains [`../STATE.md`](../STATE.md). R648–R651 produce
 no promotion and are summarized in
 [`../reports/batches/R648_R651_SUMMARY.md`](../reports/batches/R648_R651_SUMMARY.md).
+The current claim-safe interface is
+[`../docs/SEMANTIC_FRAME_EDITION_V2.md`](../docs/SEMANTIC_FRAME_EDITION_V2.md).
 
 ## Cretan Hieroglyphic legacy guard
 
