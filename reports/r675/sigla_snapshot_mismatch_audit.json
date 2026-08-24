@@ -1,0 +1,363 @@
+{
+  "aggregate_historical_minus_current": {
+    "attestations": 202,
+    "confident": 172,
+    "documents": 30,
+    "doubtful": 0,
+    "erasures": 4,
+    "ghosts": 0,
+    "unreadable_or_unclassified": 30
+  },
+  "current_committed_witness": {
+    "attestations": {
+      "canonical_total": 4942,
+      "confident": 4540,
+      "documents_with_occurrence_index_gaps": [
+        {
+          "document": "HT 129",
+          "missing": [
+            5
+          ]
+        },
+        {
+          "document": "HT 130",
+          "missing": [
+            5
+          ]
+        }
+      ],
+      "doubtful": 44,
+      "duplicate_occurrence_indices_within_document": 0,
+      "erasures": 100,
+      "ghosts": 7,
+      "nonword_or_ungrouped": 1656,
+      "unique_canonical_objects": 4942,
+      "unreadable_or_unclassified": 358,
+      "word_assigned": 3286
+    },
+    "data_root": {
+      "fields": 1,
+      "tag": 0
+    },
+    "decoder_exhaustion": {
+      "all_canonical_attestations_counted": true,
+      "all_declared_objects_decoded": true,
+      "all_map_nodes_reached": true,
+      "both_payloads_consumed_to_eof": true,
+      "frontend_lexical_filter_applied_to_primary_count": false
+    },
+    "evidence_class": "DIRECT_LOCAL",
+    "javascript_variables": [
+      "signs",
+      "data"
+    ],
+    "map": {
+      "empty_attestation_documents": [
+        "HT 136b",
+        "HT 154L",
+        "HT Wa 1172",
+        "KH 56",
+        "KH 66",
+        "KH 78",
+        "MA 9",
+        "PH 22a",
+        "ZA 18b",
+        "ZA 30",
+        "ZA 33"
+      ],
+      "height": 12,
+      "metadata_key_mismatches": [],
+      "nodes": 772,
+      "normalisation_collision_group_count": 12,
+      "normalisation_collision_groups": [
+        {
+          "normalised_id": "HTWA1019",
+          "raw_ids": [
+            "HT Wa 1019α",
+            "HT Wa 1019γ"
+          ]
+        },
+        {
+          "normalised_id": "HTWA1020",
+          "raw_ids": [
+            "HT Wa 1020α",
+            "HT Wa 1020β",
+            "HT Wa 1020γ"
+          ]
+        },
+        {
+          "normalised_id": "HTWA1021",
+          "raw_ids": [
+            "HT Wa 1021α",
+            "HT Wa 1021β",
+            "HT Wa 1021γ"
+          ]
+        },
+        {
+          "normalised_id": "HTWA1025",
+          "raw_ids": [
+            "HT Wa 1025α",
+            "HT Wa 1025γ"
+          ]
+        },
+        {
+          "normalised_id": "HTWA1028",
+          "raw_ids": [
+            "HT Wa 1028α",
+            "HT Wa 1028γ"
+          ]
+        },
+        {
+          "normalised_id": "HTWA1029",
+          "raw_ids": [
+            "HT Wa 1029α",
+            "HT Wa 1029γ"
+          ]
+        },
+        {
+          "normalised_id": "KHWA1001",
+          "raw_ids": [
+            "KH Wa 1001α",
+            "KH Wa 1001γ"
+          ]
+        },
+        {
+          "normalised_id": "KHWA1002",
+          "raw_ids": [
+            "KH Wa 1002α",
+            "KH Wa 1002γ"
+          ]
+        },
+        {
+          "normalised_id": "KHWA1013",
+          "raw_ids": [
+            "KH Wa 1013α",
+            "KH Wa 1013γ"
+          ]
+        },
+        {
+          "normalised_id": "KHWA1014",
+          "raw_ids": [
+            "KH Wa 1014α",
+            "KH Wa 1014γ"
+          ]
+        },
+        {
+          "normalised_id": "KHWA1015",
+          "raw_ids": [
+            "KH Wa 1015α",
+            "KH Wa 1015γ"
+          ]
+        },
+        {
+          "normalised_id": "KHWA1016",
+          "raw_ids": [
+            "KH Wa 1016α",
+            "KH Wa 1016γ"
+          ]
+        }
+      ],
+      "raw_keys": 772,
+      "unique_document_objects": 772,
+      "unique_option_objects": 772,
+      "unique_raw_keys": 772,
+      "unique_spine_nodes": 772
+    },
+    "marshal_blobs": {
+      "data": {
+        "consumed_to_eof": true,
+        "declared_objects": 54614,
+        "decoded_object_table_entries": 54614,
+        "payload_bytes": 472384,
+        "raw_bytes": 472404,
+        "sha256": "a9797aa362591108c37e6de7ef0c9ce35ca9307b2975d5968a2c77d731d8bdfa",
+        "size32": 276246,
+        "size64": 251727
+      },
+      "signs": {
+        "consumed_to_eof": true,
+        "declared_objects": 2531,
+        "decoded_object_table_entries": 2531,
+        "payload_bytes": 15373,
+        "raw_bytes": 15393,
+        "sha256": "858e48880c840520a3ce1305f2bc414a311299949f5c1139ef2f512b0285ffd2",
+        "size32": 10962,
+        "size64": 10200
+      }
+    },
+    "path": "data/sigla/database.js",
+    "tracked_blob_matches_frozen_github_observation": true,
+    "tracked_canonical_bytes": 2439043,
+    "tracked_canonical_git_blob_sha1": "d0787664fb0fb5a9cebdc311bf59d4d355467c29",
+    "tracked_canonical_sha256": "22902491c4edee9ebf7fb91edde8813c77c6d30237dff66a014b507fdf46f8e8",
+    "transport_newline_normalisation": {
+      "marshal_payload_affected": false,
+      "policy": "STRIP_TRAILING_CR_LF_BYTES_THEN_APPEND_ONE_LF",
+      "scope": "OUTSIDE_EMBEDDED_MARSHAL_LITERALS"
+    }
+  },
+  "derived_document_localisation": {
+    "current_documents": 772,
+    "current_only_documents": 54,
+    "evidence_class": "DIRECT_LOCAL_WITH_INFERENCE_CEILING",
+    "exact_historical_delta_reconstructed": false,
+    "historical_minus_current_attestations": 202,
+    "interpretation": "The exact 30-ID cardinality match and 29 registered release faces strongly localise the document difference.  Because the historical raw snapshot is absent and the Zolden table omits 54 current IDs plus non-word signs, this is not an exact snapshot diff and cannot prove a purely additive history.",
+    "intersection": 718,
+    "registered_2026_release_faces_total": 30,
+    "registered_release_faces_absent_from_current": [
+      "GO 2a",
+      "GO 2b",
+      "KE 6a",
+      "KE 6b",
+      "KH 101",
+      "KH 102",
+      "KH 103",
+      "KH 104",
+      "KH 105",
+      "KH 93a",
+      "KH 93b",
+      "KN 49",
+      "KN 54",
+      "KN Za 10a",
+      "KN Za 10b",
+      "KN Za 17",
+      "KN Za 18",
+      "PE 1",
+      "PE 2",
+      "PH 54",
+      "PK 1a",
+      "PK 1b",
+      "THE 10",
+      "THE 11",
+      "THE 12",
+      "THE 7a",
+      "THE 7b",
+      "THE 8",
+      "THE 9"
+    ],
+    "registered_release_faces_present_in_current": [
+      "HT Zb 161"
+    ],
+    "unaccounted_if_nested_addition_model": 62,
+    "zolden_documents": 748,
+    "zolden_only_documents": 30,
+    "zolden_only_ids": [
+      "GO 2a",
+      "GO 2b",
+      "KE 6a",
+      "KE 6b",
+      "KH 101",
+      "KH 102",
+      "KH 103",
+      "KH 104",
+      "KH 105",
+      "KH 93a",
+      "KH 93b",
+      "KN 49",
+      "KN 54",
+      "KN Za 10a",
+      "KN Za 10b",
+      "KN Za 17",
+      "KN Za 18",
+      "PE 1",
+      "PE 2",
+      "PE 6",
+      "PH 54",
+      "PK 1a",
+      "PK 1b",
+      "THE 10",
+      "THE 11",
+      "THE 12",
+      "THE 7a",
+      "THE 7b",
+      "THE 8",
+      "THE 9"
+    ],
+    "zolden_only_other_ids": [
+      "PE 6"
+    ],
+    "zolden_only_registered_release_faces": 29,
+    "zolden_word_sign_rows_on_zolden_only_ids": 140
+  },
+  "diagnosis": {
+    "byte_hash_note": "Canonicalising only terminal transport CR/LF bytes reproduces tracked SHA-256 229024... / Git blob d078.... Such outer newlines do not affect either embedded Marshal payload or the 772/4942 logical counts. The tracked raw witness is not historical cc624....",
+    "claim_ceiling": "Exact historical per-document/sign changes require the cc624... raw bytes or its 7e215... generated output. Neither is present in the checked Git histories.",
+    "decoder_or_frontend_undercount": false,
+    "delta_membership_status": "PARTIALLY_LOCALISED_NOT_RECONSTRUCTED",
+    "logical_count_note": "The pinned primary extractor counts the same map entries and field-4 attestations and reports 802/5144 plus a distinct generated-output hash. The 30/202 difference is therefore a two-snapshot logical-data difference, not whitespace, word filtering, normalisation, or incomplete Marshal traversal.",
+    "status": "HISTORICAL_SNAPSHOT_SUPERSEDED",
+    "translation_or_value_promotions": 0
+  },
+  "historical_snapshot_claim": {
+    "counts": {
+      "attestations": 5144,
+      "confident": 4712,
+      "documents": 802,
+      "doubtful": 44,
+      "erasures": 104,
+      "ghosts": 7,
+      "unreadable_or_unclassified": 388
+    },
+    "evidence_class": "DIRECT_PINNED_AND_LOCAL_REGISTRY",
+    "generated_sigla_corpus_sha256": "7e2157090b847a1bafccd2a7465babd8a9c9b4f7de5b28ce22ecf9ce3f5106b8",
+    "hash_scope_warning": "cc624... hashes raw database.js; 7e215... hashes generated sigla_corpus.json. They are different artefacts.",
+    "primary_source": {
+      "absence_reason": "Both paths are explicitly gitignored and the README says third-party corpus data are not redistributed.",
+      "commit": "26c1dab15189cd924edf83a55ed10cc982f13b32",
+      "count_semantics": "document-map entries and every eight-field attestation in document field 4; same population definition as r664/r675",
+      "extractor_blob_sha1": "33a24a27af6e067b19cdb3d85b02da45ace71bb4",
+      "extractor_url": "https://github.com/ChristosTsirkas/corpus-validation-for-undeciphered-scripts-linear-a/blob/26c1dab15189cd924edf83a55ed10cc982f13b32/src/extract_sigla.py",
+      "generated_corpus_path_present_in_any_checked_commit": false,
+      "initial_release_commit": "46e7c1297f7b7e5b31aa2a66cdeeb05367111e7b",
+      "public_commits_checked": [
+        "46e7c1297f7b7e5b31aa2a66cdeeb05367111e7b",
+        "d5d1e5bb17327ee8905bfb3b99b222193623f2d7",
+        "2325e2d41e1461b0ad800f22dbdb78b7cc8d8627",
+        "64d33e0afaa34392c0091cbbcde94bdb09647f13",
+        "35c7f8aa3129e16ea714ba41bad24bcb42b200f1",
+        "2c176f8db0310c988357bcaf50d653cfe2b06c3a",
+        "26c1dab15189cd924edf83a55ed10cc982f13b32"
+      ],
+      "raw_database_path_present_in_any_checked_commit": false,
+      "readme_blob_sha1": "bf17019be084313854f8b5c0ae246b34da16fc12",
+      "readme_statement": "Expected generated result: 802 documents and 5144 attestations; a different result means SigLA changed.",
+      "readme_url": "https://github.com/ChristosTsirkas/corpus-validation-for-undeciphered-scripts-linear-a/blob/26c1dab15189cd924edf83a55ed10cc982f13b32/data/README.md",
+      "repository": "ChristosTsirkas/corpus-validation-for-undeciphered-scripts-linear-a"
+    },
+    "raw_database_sha256": "cc624f148fd84c94fd2910b0adf92ecace25f52f9175664122bdf8384a8f1b9d",
+    "registry_source_id": "sigla_current_20260809",
+    "retrieval_date": "2026-08-09"
+  },
+  "invariants": {
+    "current_map_and_attestations_fully_exhausted": true,
+    "different_raw_snapshot_hashes": true,
+    "historical_output_hash_not_mislabelled_as_raw_hash": true,
+    "historical_raw_or_output_available_for_exact_diff": false,
+    "no_translation_or_value_promotion": true,
+    "tracked_blob_reproduced_after_terminal_newline_canonicalisation": true
+  },
+  "question": "What explains the registered 802/5144 versus committed 772/4942 SigLA mismatch?",
+  "repository_history": {
+    "claimed_cc624_payload_committed_at_tracked_path": false,
+    "distinct_git_blobs_in_100_commit_window": [
+      "d0787664fb0fb5a9cebdc311bf59d4d355467c29"
+    ],
+    "evidence_class": "DIRECT_PINNED_GITHUB_METADATA",
+    "file_introduction_commit": "15cb2b9e3e071640412ac22c0fa4acc1c3815293",
+    "history_window": {
+      "commits_checked": 100,
+      "newest_commit": "2702bc54ec072cf0c11c5bafc5f6eb51125a28f9",
+      "newest_date": "2026-08-24T19:00:48Z",
+      "oldest_commit": "5c8fa481d57d11154211a564b92f94cae6ce2199",
+      "oldest_date": "2026-08-08T04:41:34Z"
+    },
+    "r636_commit_inside_checked_window": true,
+    "r636_registry_commit": "a8f8db60ff737af8c3bdfe4b1e63be9cee5ad292",
+    "scope": "The relevant Aug 8-24 window is exhaustive at 100 consecutive master commits and the introduction commit is checked. This does not assert that SHA-256 content can be searched as a Git object identifier; cc624... is not a Git SHA-1.",
+    "tracked_git_blob_at_introduction": "d0787664fb0fb5a9cebdc311bf59d4d355467c29",
+    "tracked_path": "data/sigla/database.js"
+  },
+  "round": "r675",
+  "schema_version": "1.0"
+}

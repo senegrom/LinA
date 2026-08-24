@@ -1,0 +1,42 @@
+==============================================================================
+R675 -- SIGLA SNAPSHOT-MISMATCH FORENSIC AUDIT
+==============================================================================
+
+Verdict: HISTORICAL_SNAPSHOT_SUPERSEDED.
+
+Tracked witness: 772 documents / 4942 attestations.
+Historical generated snapshot: 802 documents / 5144 attestations.
+Aggregate delta: +30 documents / +202 attestations (+172 confident, +0 doubtful, +30 unreadable; +4 erasures, +0 ghosts).
+
+Decoder exhaustion: both Marshal payloads reach EOF; declared object
+tables match; the balanced map has 772 unique raw keys and all 4,942
+canonical field-4 attestations are counted. The primary population
+includes 3,286 word-assigned plus 1,656 non-word/ungrouped signs.
+Normalised-ID collisions are diagnostic aliases and do not collapse
+the 772 raw map keys. Two occurrence-index gaps account for at most two
+indices, not the 202-attestation difference.
+
+Byte provenance: tracked canonical SHA-256 22902491c4edee9ebf7fb91edde8813c77c6d30237dff66a014b507fdf46f8e8 / Git blob d0787664fb0fb5a9cebdc311bf59d4d355467c29. Terminal transport
+CR/LF bytes are canonicalised to one LF; these outer bytes do not
+affect embedded Marshal payloads or logical counts. Historical raw
+cc624... and generated JSON 7e215... are
+different artefacts and neither is the tracked witness.
+
+History: 100 consecutive LinA commits (2026-08-08T04:41:34Z through
+2026-08-24T19:00:48Z), including r636, retain
+Git blob d0787664fb0fb5a9cebdc311bf59d4d355467c29; the introduction commit has the same blob.
+The upstream validation repository explicitly gitignores database.js
+and sigla_corpus.json; neither exists in any of its seven public commits.
+Pinned source: https://github.com/ChristosTsirkas/corpus-validation-for-undeciphered-scripts-linear-a/blob/26c1dab15189cd924edf83a55ed10cc982f13b32/data/README.md
+
+Partial localisation: the later derived table has exactly 30 IDs absent from the committed map;
+29 are registered 2026
+release faces and the remaining ID is PE 6. They carry 140 word-sign rows;
+62 of the 202-attestation
+aggregate difference remain non-word signs and/or other snapshot edits
+under a nested-addition model. This is cardinality concordance, not an
+exact historical diff, because the historical raw/output is absent.
+
+No transcription, reading, value, gloss, grammar, or affiliation was
+promoted.
+==============================================================================
