@@ -1,0 +1,61 @@
+==============================================================================
+R668 -- LINEAR B MASKED-VALUE RECOVERY CALIBRATION
+==============================================================================
+
+METHOD CALIBRATION ONLY -- no Linear A reading or affinity claim.
+
+SOURCE/OVERLAP AUDIT
+  Lexicons: A=3839, B=4791, exact intersection=3615,
+    Jaccard=0.721; A covered by B=0.942, B covered by A=0.755.
+  Name-slot annotations: A=1641, B=1751, intersection=1339, Jaccard=0.652.
+  Both name-slot tables are strict lexicon subsets. They are register
+  annotations, not independent samples. Exact overlap is too high to
+  treat the two lexicons as independent corpora.
+  Token filter: A clean=3714, excluded=125; B clean=4791, excluded=0.
+
+REPRODUCIBILITY
+  Seed=66820260824; simulations=10000; Python=3.12.13; standard library only.
+  A_lexicon: sha256=ecf9e402677c5835e1814efb6c67c2fd475d3b9bbec1d3e527a23c2d45a37041
+  A_names: sha256=adecd2b0ea91353840c15378de90117b01451884416b8d9b522869fe101fa3d0
+  B_lexicon: sha256=1722773feb2fa96e6425ee2b87d6392c3df38589e8c579b534aad57f4036a8d2
+  B_names: sha256=87d0f4ff0750e3ea5c0490635addafcf62d558c6630b629c4f4457a9ddfc5665
+
+LEAKAGE CONTROL
+  Primary score excludes the exact source word from target evidence.
+  Only a different one-terminal-edit relative can support a candidate.
+  Exact wildcard matching is retained as a diagnostic ceiling only.
+
+ELIGIBLE VALUES: 61; development=21, test=40.
+SELECTED ON DEVELOPMENT: min directional support=16, relative margin=0.10.
+  Development top-1=20/21 (0.952); coverage=0.905; selective accuracy=1.0.
+
+HELD-OUT TEST
+  Top-1: 38/40 (0.950).
+  MRR: 0.965.
+  Coverage: 38/40 (0.950).
+  Selective accuracy: 38/38 (1.0).
+  Held-out-context support for selected candidates: 0.602.
+
+NULLS
+  Label permutation (10000): mean correct=0.974; p(top-1 >= observed)=9.999e-05.
+  Uniform random value (10000): mean correct=0.643; p=9.999e-05.
+  Holm across all test values: minimum adjusted random-rank p=0.656; no per-value claim.
+
+DIRECTIONAL DIAGNOSTICS (paired, not independent)
+  A_to_B: primary-ranker top-1 38/40, MRR=0.961; exact-overlap ceiling 40/40; mean exact context overlap=0.973.
+  B_to_A: primary-ranker top-1 38/40, MRR=0.966; exact-overlap ceiling 40/40; mean exact context overlap=0.756.
+
+TEST ERRORS/ABSTENTIONS
+  pu: predicted wo, rank=3, margin=0.073, accepted=False
+  zo: predicted o, rank=4, margin=0.099, accepted=False
+  Abstained values: pu, zo
+
+VERDICT
+  POSITIVE_CONTROL_PASS: the declared known-script pattern procedure
+  beats its aggregate permutation null under leave-exact-word-out
+  scoring. The extensive source overlap and narrow one-edit model
+  bound the interpretation. This promotes no Linear A claim.
+
+Outputs:
+  reports/r668/lb_masked_value_calibration.json
+  reports/r668/lb_masked_value_calibration.tsv
