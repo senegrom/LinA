@@ -1,0 +1,188 @@
+{
+  "canonical_translation_sentinel": {
+    "path": "CORPUS_TRANSLATION.md",
+    "sha256_after": "71d0240b7e9113e80c3b53825894d0c2910718c5318602fac91c9c02b8fb2383",
+    "sha256_before": "71d0240b7e9113e80c3b53825894d0c2910718c5318602fac91c9c02b8fb2383",
+    "unchanged": true
+  },
+  "claim_ceiling": [
+    "HIGH sign content is agreement among aligned source layers, not independent epigraphic witnesses, decipherment, or epigraphic certainty.",
+    "Conventional English labels are cataloguing displays until typed lexical evidence is reviewed.",
+    "R677 failed its strong invariance gate and is advisory for transcription only.",
+    "No reading, gloss, grammar, cross-line scope, translation, or language affiliation is promoted."
+  ],
+  "hypotheses": {
+    "carried_context_nonempty_lines": 0,
+    "enabled": 0,
+    "total": 610
+  },
+  "inherited_r665_preservation": {
+    "preserved": true,
+    "projection_sha256_after": "068ee04eb579a1fe4acf73d55df2f4472dd18e91c283ec0af9a43415358b1088",
+    "projection_sha256_before": "068ee04eb579a1fe4acf73d55df2f4472dd18e91c283ec0af9a43415358b1088",
+    "scope": "record/line identity and order; diplomatic fields; slot role/surface/basis/lineage; hypotheses; grade; opacity; attachment; inherited confidence and rendering"
+  },
+  "interface_change_ledger": {
+    "lexical_semantics_rows": 849,
+    "r676_high_lineation_split_rows": 80,
+    "rows": 929,
+    "unique_lines": 923
+  },
+  "invariants": {
+    "all_hypotheses_disabled": true,
+    "all_r664_events_reachable": true,
+    "canonical_translation_write_attempts": 0,
+    "cross_line_carried_context_empty": true,
+    "lexical_semantics_all_none": true,
+    "line_count": true,
+    "no_sign_content_promotion": true,
+    "physical_line_placement_is_independent_not_promotion_comparable": true,
+    "r677_full_line_and_slot_coverage": true,
+    "r677_semantic_projection_unchanged": true,
+    "record_and_line_identity_order_preserved": true,
+    "record_count": true,
+    "sign_content_promotions": 0,
+    "source_only_events_quarantined": true,
+    "translation_or_value_promotions": 0
+  },
+  "lexical_provenance": {
+    "all_slot_display_class_slots": {
+      "CONVENTIONAL_SIGN_LABEL_REQUIRES_SOURCE_LINK": 546,
+      "FUNCTIONAL_OPERATOR_LABEL_NOT_LEXEME": 55,
+      "FUNCTIONAL_OR_HEADING_LABEL_NOT_LEXEME": 39,
+      "NON_LEXICAL_DISPLAY_SURFACE": 4354,
+      "STRUCTURAL_CATEGORY_LABEL_NOT_LEXEME": 296
+    },
+    "legacy_non_none_lines": 849,
+    "policy": "DISPLAY_LABELS_RETAINED_LEXICAL_CONFIDENCE_NOT_ASSESSED",
+    "r674_trigger_display_class_slots": {
+      "CONVENTIONAL_SIGN_LABEL_REQUIRES_SOURCE_LINK": 546,
+      "FUNCTIONAL_OPERATOR_LABEL_NOT_LEXEME": 55,
+      "STRUCTURAL_CATEGORY_LABEL_NOT_LEXEME": 287
+    },
+    "typed_lexical_evidence_refs": 0,
+    "v2_lexical_semantics_counts": {
+      "NONE": 3913
+    }
+  },
+  "manifest": {
+    "r665": {
+      "generator": {
+        "path": "analysis/r665_semantic_frame_edition.py",
+        "sha256": "a7ff2bde833e7b5952309381c20d4cc265a61986b073f4dd632b040e4c9df3c3"
+      },
+      "schema_version": "r665-1"
+    },
+    "r674": {
+      "generator": {
+        "path": "analysis/r674_semantic_claim_provenance.py",
+        "sha256": "a2e274235d5f03e07c58675c9aa470b32a9dfc3764103dfa721fba78e67e2c7d"
+      },
+      "ledger": {
+        "path": "reports/r674/lexical_provenance_ledger.tsv",
+        "sha256": "205d6632e6b79177cd2d35028970e2d8a5a7dc2d9294483afc05878a41fc629b"
+      },
+      "report": {
+        "path": "reports/r674/semantic_claim_provenance.json",
+        "sha256": "d1300eb0e42f82ecf7b3c55249adb73278ae47f3813ea6b992234b653112818c"
+      }
+    },
+    "r676": {
+      "generator": {
+        "path": "analysis/r676_transcription_confidence_audit.py",
+        "sha256": "020f5ae8f4bc257699c920bde2e5b543223cd8e124b07764e63b0a63fa893cc2"
+      },
+      "ledger": {
+        "path": "reports/r676/transcription_confidence_ledger.tsv",
+        "sha256": "b5ae8276dfbfc1ffed7d852c162510463ff4a90dee896455a9ed07ce48a39ee1"
+      },
+      "report": {
+        "path": "reports/r676/transcription_confidence_audit.json",
+        "sha256": "6ae072b020185c7bd6e8008d11d0104094acdfd4fa36fb9992b247db40c9fb1b"
+      }
+    },
+    "r677": {
+      "line_tsv": {
+        "path": "reports/r677/structural_line_alignment.tsv",
+        "sha256": "a13b27ffb100716b1dcff610918c5eacaed7d188f38ac4862e68eb5d8fc115f5"
+      },
+      "report": {
+        "path": "reports/r677/cross_witness_structural_invariance.json",
+        "sha256": "34ab1064f6eb5897c5c54f331000b7c5123f5a3d22bff6e4852b1a340e16001f"
+      },
+      "slot_tsv": {
+        "path": "reports/r677/structural_slot_alignment.tsv",
+        "sha256": "8d370195493c6403c7e1c7c8ee07d218ef5fbda44a22bc2c2714153d2e5b5db4"
+      },
+      "status": "LOADED_FULL"
+    }
+  },
+  "other_confidence_axes": {
+    "attachment": {
+      "HIGH": 1687,
+      "LOW": 391,
+      "NOT_APPLICABLE": 1835
+    },
+    "completeness": {
+      "HIGH": 37,
+      "LOW": 1524,
+      "MEDIUM": 1294,
+      "NONE": 1058
+    },
+    "structure": {
+      "HIGH": 34,
+      "LOW": 317,
+      "MEDIUM": 2504,
+      "NONE": 1058
+    }
+  },
+  "population": {
+    "physical_lines": 3913,
+    "r664_alignment_events_including_source_only": 5045,
+    "records": 1721,
+    "structural_slots": 5290
+  },
+  "r664_event_retention": {
+    "expected": 5045,
+    "retained": 5045,
+    "source_only_attached_to_baseline_line": 0,
+    "source_only_events": 73
+  },
+  "r677_advisory_overlay": {
+    "line_review_transcription": 175,
+    "line_rows": 3913,
+    "loaded_semantic_projection_sha256": "0db6542496a79e1cf5149a8fcaa721d2bf67d682b6f2ac092b6b56ea23a1b8a1",
+    "semantic_mutations": 0,
+    "semantic_projection_sha256": "0db6542496a79e1cf5149a8fcaa721d2bf67d682b6f2ac092b6b56ea23a1b8a1",
+    "slot_review_transcription": 157,
+    "slot_rows": 5290,
+    "status": "LOADED_FULL",
+    "unloaded_semantic_projection_sha256": "0db6542496a79e1cf5149a8fcaa721d2bf67d682b6f2ac092b6b56ea23a1b8a1"
+  },
+  "round": "r678",
+  "schema_version": "r678-1",
+  "source_axis_split": {
+    "legacy_source_transcription_counts": {
+      "HIGH": 139,
+      "LOW": 2650,
+      "MEDIUM": 1124
+    },
+    "physical_line_placement_counts": {
+      "HIGH": 343,
+      "MEDIUM": 829,
+      "NONE": 2741
+    },
+    "physical_line_placement_policy": "INDEPENDENT_R664_LINE_RELATION_ONLY; NONE_MEANS_NOT_ASSESSED",
+    "r676_high_lineation_splits": 80,
+    "sign_content_counts": {
+      "HIGH": 139,
+      "LOW": 2650,
+      "MEDIUM": 1124
+    },
+    "sign_content_downgrades": 0,
+    "sign_content_label_changes": 0,
+    "sign_content_policy": "MINIMUM_OF_INHERITED_LABEL_AND_R676_CONTENT_CEILING",
+    "sign_content_promotions": 0
+  },
+  "status": "EVIDENCE_FIRST_SEMANTIC_FRAME_V2_NOT_DECIPHERMENT"
+}

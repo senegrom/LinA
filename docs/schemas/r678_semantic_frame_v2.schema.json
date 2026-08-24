@@ -1,0 +1,406 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/senegrom/LinA/docs/schemas/r678_semantic_frame_v2.schema.json",
+  "title": "R678 evidence-first Linear A semantic-frame edition",
+  "type": "object",
+  "required": [
+    "round",
+    "schema_version",
+    "status",
+    "default_rendering",
+    "display_surface_notice",
+    "manifest",
+    "unmapped_source_critical_evidence",
+    "records"
+  ],
+  "properties": {
+    "round": {"const": "r678"},
+    "schema_version": {"const": "r678-1"},
+    "status": {"const": "EVIDENCE_FIRST_SEMANTIC_FRAME_V2_NOT_DECIPHERMENT"},
+    "default_rendering": {"const": "evidence_first_rendering"},
+    "display_surface_notice": {"type": "string", "minLength": 1},
+    "manifest": {"$ref": "#/$defs/manifest"},
+    "unmapped_source_critical_evidence": {"type": "array"},
+    "records": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/record"}
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "axisLabel": {
+      "enum": ["HIGH", "MEDIUM", "LOW", "NONE", "NOT_APPLICABLE"]
+    },
+    "displayClass": {
+      "enum": [
+        "CONVENTIONAL_SIGN_LABEL_REQUIRES_SOURCE_LINK",
+        "FUNCTIONAL_OPERATOR_LABEL_NOT_LEXEME",
+        "FUNCTIONAL_OR_HEADING_LABEL_NOT_LEXEME",
+        "STRUCTURAL_CATEGORY_LABEL_NOT_LEXEME",
+        "NON_LEXICAL_DISPLAY_SURFACE"
+      ]
+    },
+    "fileRef": {
+      "type": "object",
+      "required": ["path", "sha256"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      },
+      "additionalProperties": false
+    },
+    "manifest": {
+      "type": "object",
+      "required": ["r665", "r674", "r676", "r677"],
+      "properties": {
+        "r665": {
+          "type": "object",
+          "required": ["generator", "schema_version"],
+          "properties": {
+            "generator": {"$ref": "#/$defs/fileRef"},
+            "schema_version": {"const": "r665-1"}
+          },
+          "additionalProperties": false
+        },
+        "r674": {"$ref": "#/$defs/roundFiles"},
+        "r676": {"$ref": "#/$defs/roundFiles"},
+        "r677": {
+          "type": "object",
+          "required": ["status", "report", "slot_tsv", "line_tsv"],
+          "properties": {
+            "status": {"const": "LOADED_FULL"},
+            "report": {"$ref": "#/$defs/fileRef"},
+            "slot_tsv": {"$ref": "#/$defs/fileRef"},
+            "line_tsv": {"$ref": "#/$defs/fileRef"}
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "roundFiles": {
+      "type": "object",
+      "required": ["generator", "report", "ledger"],
+      "properties": {
+        "generator": {"$ref": "#/$defs/fileRef"},
+        "report": {"$ref": "#/$defs/fileRef"},
+        "ledger": {"$ref": "#/$defs/fileRef"}
+      },
+      "additionalProperties": false
+    },
+    "r677Review": {
+      "type": "object",
+      "required": [
+        "action",
+        "tri_stratum",
+        "artifact_id",
+        "scope",
+        "semantic_mutation_allowed"
+      ],
+      "properties": {
+        "action": {
+          "enum": [
+            "REVIEW_TRANSCRIPTION",
+            "NO_CHANGE_STABLE",
+            "NO_CHANGE_ABSTAIN",
+            "NO_CHANGE_EXCLUDED",
+            "ABSTAIN"
+          ]
+        },
+        "tri_stratum": {"type": "string"},
+        "artifact_id": {"type": "string"},
+        "scope": {"const": "TRANSCRIPTION_REVIEW_ONLY"},
+        "semantic_mutation_allowed": {"const": false},
+        "event_ids": {
+          "type": "array",
+          "items": {"type": "string"},
+          "uniqueItems": true
+        },
+        "link_status": {"type": "string"},
+        "claim_provenance_code": {"type": "string"},
+        "provenance_code": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "slot": {
+      "type": "object",
+      "required": [
+        "role",
+        "surface",
+        "basis",
+        "display_class",
+        "lexical_evidence_refs",
+        "r677_review"
+      ],
+      "properties": {
+        "role": {"type": "string", "minLength": 1},
+        "surface": {"type": "string"},
+        "basis": {"type": "string", "minLength": 1},
+        "evidence_rounds": {"type": "string"},
+        "display_class": {"$ref": "#/$defs/displayClass"},
+        "lexical_evidence_refs": {
+          "type": "array",
+          "maxItems": 0
+        },
+        "r677_review": {"$ref": "#/$defs/r677Review"}
+      },
+      "additionalProperties": false
+    },
+    "confidence": {
+      "type": "object",
+      "required": [
+        "sign_content",
+        "physical_line_placement",
+        "structure",
+        "attachment",
+        "lexical_semantics",
+        "completeness"
+      ],
+      "properties": {
+        "sign_content": {"$ref": "#/$defs/axisLabel"},
+        "physical_line_placement": {"$ref": "#/$defs/axisLabel"},
+        "structure": {"$ref": "#/$defs/axisLabel"},
+        "attachment": {"$ref": "#/$defs/axisLabel"},
+        "lexical_semantics": {"const": "NONE"},
+        "completeness": {"$ref": "#/$defs/axisLabel"}
+      },
+      "additionalProperties": false
+    },
+    "inheritedAxisBasis": {
+      "type": "object",
+      "required": ["policy", "rationale"],
+      "properties": {
+        "policy": {"const": "INHERITED_R665_NO_PROMOTION"},
+        "rationale": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "confidenceBasis": {
+      "type": "object",
+      "required": [
+        "sign_content",
+        "physical_line_placement",
+        "lexical_semantics",
+        "structure",
+        "attachment",
+        "completeness"
+      ],
+      "properties": {
+        "sign_content": {
+          "type": "object",
+          "required": [
+            "policy",
+            "evidence_ceiling",
+            "evidence_class",
+            "legacy_label_cap",
+            "event_ids_in_diplomatic_field",
+            "meaning"
+          ],
+          "properties": {
+            "policy": {"const": "R676_CONTENT_ONLY"},
+            "evidence_ceiling": {"enum": ["HIGH", "MEDIUM", "LOW"]},
+            "evidence_class": {"type": "string", "minLength": 1},
+            "legacy_label_cap": {"enum": ["HIGH", "MEDIUM", "LOW"]},
+            "event_ids_in_diplomatic_field": {"type": "integer", "minimum": 0},
+            "meaning": {"type": "string", "minLength": 1}
+          },
+          "additionalProperties": false
+        },
+        "physical_line_placement": {
+          "type": "object",
+          "required": [
+            "policy",
+            "evidence_class",
+            "event_ids_in_diplomatic_field",
+            "content_and_damage_fields_consulted",
+            "meaning"
+          ],
+          "properties": {
+            "policy": {"const": "R678_PLACEMENT_ONLY_FROM_R664_LINE_RELATION"},
+            "evidence_class": {
+              "enum": [
+                "SAME_INDEX_PLACEMENT_EVIDENCE_PRESENT",
+                "LINEATION_DIFFERENCE_PRESENT",
+                "NO_INFORMATIVE_LINE_PLACEMENT_EVIDENCE"
+              ]
+            },
+            "event_ids_in_diplomatic_field": {"type": "integer", "minimum": 0},
+            "content_and_damage_fields_consulted": {"const": false},
+            "meaning": {"type": "string", "minLength": 1}
+          },
+          "additionalProperties": false
+        },
+        "lexical_semantics": {
+          "type": "object",
+          "required": [
+            "policy",
+            "evidence_refs",
+            "generic_round_references_accepted",
+            "transcription_event_ids_accepted"
+          ],
+          "properties": {
+            "policy": {"const": "NO_TYPED_LEXICAL_EVIDENCE"},
+            "evidence_refs": {"type": "array", "maxItems": 0},
+            "generic_round_references_accepted": {"const": false},
+            "transcription_event_ids_accepted": {"const": false}
+          },
+          "additionalProperties": false
+        },
+        "structure": {"$ref": "#/$defs/inheritedAxisBasis"},
+        "attachment": {"$ref": "#/$defs/inheritedAxisBasis"},
+        "completeness": {"$ref": "#/$defs/inheritedAxisBasis"}
+      },
+      "additionalProperties": false
+    },
+    "line": {
+      "type": "object",
+      "required": [
+        "line_no",
+        "diplomatic",
+        "structural_frame",
+        "evidence_first_rendering",
+        "legacy_r665_interface",
+        "hypotheses",
+        "confidence",
+        "confidence_basis",
+        "inherited_grade",
+        "opaque_items",
+        "r677_review"
+      ],
+      "properties": {
+        "line_no": {},
+        "diplomatic": {
+          "type": "object",
+          "required": [
+            "transliteration",
+            "transliteration_tokens",
+            "signs",
+            "sign_tokens",
+            "basis",
+            "source_critical_event_ids",
+            "damage_and_uncertainty_preserved"
+          ],
+          "properties": {
+            "transliteration": {"type": "string"},
+            "transliteration_tokens": {
+              "type": "array",
+              "items": {"type": "string"}
+            },
+            "signs": {"type": "string"},
+            "sign_tokens": {
+              "type": "array",
+              "items": {"type": "string"}
+            },
+            "basis": {"type": "string", "minLength": 1},
+            "source_critical_event_ids": {
+              "type": "array",
+              "items": {"type": "string"},
+              "uniqueItems": true
+            },
+            "damage_and_uncertainty_preserved": {"const": true}
+          },
+          "additionalProperties": false
+        },
+        "structural_frame": {
+          "type": "object",
+          "required": ["slots", "cross_line_attachment", "carried_context"],
+          "properties": {
+            "slots": {
+              "type": "array",
+              "items": {"$ref": "#/$defs/slot"}
+            },
+            "cross_line_attachment": {"type": "string"},
+            "carried_context": {"type": "array", "maxItems": 0}
+          },
+          "additionalProperties": false
+        },
+        "evidence_first_rendering": {"type": "string"},
+        "legacy_r665_interface": {
+          "type": "object",
+          "required": [
+            "source_transcription",
+            "lexical_semantics",
+            "functional_rendering",
+            "conservative_paraphrase",
+            "confidence_rationale",
+            "status"
+          ],
+          "properties": {
+            "source_transcription": {"enum": ["HIGH", "MEDIUM", "LOW"]},
+            "lexical_semantics": {"$ref": "#/$defs/axisLabel"},
+            "functional_rendering": {"type": "string"},
+            "conservative_paraphrase": {"type": "string"},
+            "confidence_rationale": {
+              "type": "object",
+              "required": [
+                "source_transcription",
+                "structure",
+                "attachment",
+                "lexical_semantics",
+                "completeness"
+              ],
+              "properties": {
+                "source_transcription": {"type": "string"},
+                "structure": {"type": "string"},
+                "attachment": {"type": "string"},
+                "lexical_semantics": {"type": "string"},
+                "completeness": {"type": "string"}
+              },
+              "additionalProperties": false
+            },
+            "status": {"const": "PROVENANCE_ONLY_NOT_DEFAULT_TRANSLATION"}
+          },
+          "additionalProperties": false
+        },
+        "hypotheses": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["kind", "claim", "source", "status", "enabled"],
+            "properties": {
+              "kind": {"type": "string"},
+              "claim": {"type": "string"},
+              "source": {"type": "string"},
+              "status": {"type": "string"},
+              "enabled": {"const": false}
+            },
+            "additionalProperties": false
+          }
+        },
+        "confidence": {"$ref": "#/$defs/confidence"},
+        "confidence_basis": {"$ref": "#/$defs/confidenceBasis"},
+        "inherited_grade": {},
+        "opaque_items": {"type": "array"},
+        "r677_review": {"$ref": "#/$defs/r677Review"}
+      },
+      "additionalProperties": false
+    },
+    "record": {
+      "type": "object",
+      "required": [
+        "inscription_id",
+        "document_source_critical_event_ids",
+        "lines"
+      ],
+      "properties": {
+        "inscription_id": {"type": "string", "minLength": 1},
+        "site": {},
+        "support_header": {},
+        "register": {},
+        "genre": {},
+        "damage": {},
+        "inherited_document_confidence": {},
+        "document_source_critical_event_ids": {
+          "type": "array",
+          "items": {"type": "string"},
+          "uniqueItems": true
+        },
+        "lines": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/line"}
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}
