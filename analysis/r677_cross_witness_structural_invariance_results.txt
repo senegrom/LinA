@@ -1,0 +1,43 @@
+==============================================================================
+R677 -- CROSS-WITNESS ROBUSTNESS OF STRUCTURAL RENDERINGS
+==============================================================================
+
+FIREWALL: source/transcription robustness only; no role, scope, lexical,
+phonetic, affiliation, decipherment, or translation promotion.
+Records=1721; lines=3913; baseline physical artefacts=1609.
+Structural slots=5290; eligible non-quantity/non-opaque=3006; direct primary links=2314; tri-comparable=781.
+
+PRIMARY TRI-WITNESS TOKEN TEST
+------------------------------
+Comparable directly linked tokens=781 across 312 documents / 260 artefacts: EXACT=611, BOUNDARY_ONLY=13, SUBSTITUTION=157.
+Token exact-or-boundary fraction=0.799; equal-artefact fraction=0.793; cluster bootstrap 95%=[0.751,0.832].
+Strong source-invariance gate: artefact support=True; bootstrap lower>=0.90=False; substitution<=0.05=False; OVERALL=False.
+Coverage warning: ENTITY/HEADING supplies 91.5% of the tri-comparable set; semantic-label-only roles with zero direct links=LIVESTOCK, OPERATOR, OPERATOR/HEADING, PERSONNEL.
+Machine action: 157 exact slot-placement keys are queued for source-transcription review; edition action=NO_AUTOMATIC_CHANGE.
+
+RESTRICTED ROLE-VS-CONTROL NULL
+-------------------------------
+Exchangeable strata=119; rows=456; observed role-control=-0.068; null mean=-0.000; one-sided p=0.9578.
+Directly linked structural tokens are not preferentially stable under the registered null.
+Controls mean no direct surface link, not proven non-structural; contamination is conservative.
+
+R666 LINE FEATURES (DESCRIPTIVE; COMPLETE LEXICAL LINES ONLY)
+-------------------------------------------------------------
+ENTITY_ANCHOR: complete=536/867; line stable=0.813; artefact-weighted=0.799; TRANSCRIPTIONAL_ROBUSTNESS_ONLY_NOT_SEMANTIC_VALIDATION.
+COMMODITY_ANCHOR: complete=16/585; line stable=0.562; artefact-weighted=0.571; TRANSCRIPTIONAL_ROBUSTNESS_ONLY_NOT_SEMANTIC_VALIDATION.
+RULE: complete=0/55; line stable=NA; artefact-weighted=NA; ABSTAIN_NO_COMPLETE_LEXICAL_ALIGNMENT.
+TOTAL_CLOSE: complete=32/39; line stable=0.969; artefact-weighted=0.960; TRANSCRIPTIONAL_ROBUSTNESS_ONLY_NOT_SEMANTIC_VALIDATION.
+SECTION_HEADER: complete=18/42; line stable=0.500; artefact-weighted=0.893; TRANSCRIPTIONAL_ROBUSTNESS_ONLY_NOT_SEMANTIC_VALIDATION.
+DIVIDER_ONLY: complete=0/4; line stable=NA; artefact-weighted=NA; ABSTAIN_NO_COMPLETE_LEXICAL_ALIGNMENT.
+UNCERTAIN_TEXT: complete=211/1014; line stable=0.796; artefact-weighted=0.776; TRANSCRIPTIONAL_ROBUSTNESS_ONLY_NOT_SEMANTIC_VALIDATION.
+CROSS_LINE_CARRY_HYPOTHESIS: complete=76/391; line stable=0.776; artefact-weighted=0.807; TRANSCRIPTIONAL_ROBUSTNESS_ONLY_NOT_SEMANTIC_VALIDATION.
+
+SOURCE IDENTITY LIMIT
+---------------------
+SigLA status=UNRESOLVED_SNAPSHOT_MISMATCH: historical 802 docs/5144 signs versus observed 772/4942.
+
+VERDICT
+-------
+DIRECTLY_LINKED_STRUCTURAL_LOCUS_SET_FAILS_STRONG_SOURCE_INVARIANCE_GATE.
+NO PROMOTIONS. Exact witness agreement remains necessary but insufficient for meaning;
+conflicts require caution, and R666 line stability cannot validate cross-line scope.

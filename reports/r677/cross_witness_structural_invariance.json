@@ -1,0 +1,570 @@
+{
+  "round": "r677",
+  "script_version": "r677-v1",
+  "status": "SOURCE_CRITICAL_STRUCTURAL_ROBUSTNESS_AUDIT_NOT_DECIPHERMENT",
+  "preregistered_design": {
+    "independence_unit": "R664 physical artefact",
+    "primary_statistic": "equal-artefact mean of within-artefact exact-or-boundary fractions",
+    "primary_strata": [
+      "EXACT",
+      "BOUNDARY_ONLY",
+      "SUBSTITUTION"
+    ],
+    "simulations": 10000,
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 677,
+    "permutation_seed": 678,
+    "multiple_testing": "one registered permutation p-value; no correction applicable",
+    "leakage_firewall": "R665/R666 labels are fixed from baseline-side inherited fields before witness outcomes",
+    "claim_ceiling": "transcriptional robustness only; no structural meaning, scope, reading, or translation promotion"
+  },
+  "inputs": {
+    "r653": {
+      "path": "data/interpretive/r653_interpretive_records.json",
+      "sha256": "4059b7a1e7435b60c8a4a3e445e85dd5a90158e3adeebc41525732db64626823"
+    },
+    "baseline": {
+      "path": "data/lineara.xyz/LinearAInscriptions.json",
+      "sha256": "cb3353688126f77f7f7af3059afed7cd582920fc03926b332057c639c333e660"
+    },
+    "r664": {
+      "path": "reports/r664/source_critical_alignment.json",
+      "sha256": "7311e5484c6654a0c33e4850308cbaa7646c8dcaafdb65163fa0dded185c63c5"
+    },
+    "r665_script": {
+      "path": "analysis/r665_semantic_frame_edition.py",
+      "sha256": "a7ff2bde833e7b5952309381c20d4cc265a61986b073f4dd632b040e4c9df3c3"
+    },
+    "r666_script": {
+      "path": "analysis/r666_section_scope_model.py",
+      "sha256": "912eaf6d8044537e089ba5f72f76887c5a42ccf43ba143c74bbbe25de303f152"
+    }
+  },
+  "source_identity_limit": {
+    "sigla_claim_observation_status": "UNRESOLVED_SNAPSHOT_MISMATCH",
+    "historical_claim_documents": 802,
+    "observed_documents": 772,
+    "historical_claim_sign_attestations": 5144,
+    "observed_sign_occurrences": 4942
+  },
+  "population": {
+    "records": 1721,
+    "lines": 3913,
+    "baseline_physical_artifacts": 1609,
+    "r664_all_physical_artifacts_including_source_only": 1621,
+    "r664_baseline_alignment_events": 5045
+  },
+  "slot_linkage": {
+    "slots": 5290,
+    "primary_role_slots_excluding_quantity_and_opaque": 3006,
+    "primary_direct_links": 2314,
+    "primary_direct_link_fraction": 0.7697937458416501,
+    "tri_comparable_primary_links": 781,
+    "tri_comparable_fraction_of_primary_role_slots": 0.25981370592149033,
+    "entity_heading_fraction_of_tri_comparable_primary_links": 0.9154929577464789,
+    "role_totals": {
+      "CLASSIFIER": 151,
+      "COMMODITY/CATEGORY": 772,
+      "ENTITY/HEADING": 1745,
+      "FUNCTION": 12,
+      "LIGATURE/SIGLUM": 86,
+      "LIVESTOCK": 7,
+      "OPAQUE": 503,
+      "OPERATOR": 55,
+      "OPERATOR/HEADING": 39,
+      "PERSONNEL": 54,
+      "QUANTITY": 1781,
+      "UNIT": 85
+    },
+    "link_status_counts": {
+      "EXCLUDED_AMBIGUOUS_DIPLOMATIC_SURFACE": 2,
+      "EXCLUDED_EMPTY_NORMALIZED_SURFACE": 1,
+      "EXCLUDED_NO_EXACT_DIPLOMATIC_SURFACE": 689,
+      "EXCLUDED_OPAQUE_NOT_STRUCTURAL_READING": 503,
+      "EXCLUDED_QUANTITY_R664_OMITS_NUMERALS": 1781,
+      "PRIMARY_DIRECT_SURFACE_LINK": 2314
+    },
+    "primary_direct_links_by_role": {
+      "CLASSIFIER": 138,
+      "COMMODITY/CATEGORY": 258,
+      "ENTITY/HEADING": 1745,
+      "FUNCTION": 12,
+      "LIGATURE/SIGLUM": 81,
+      "UNIT": 80
+    },
+    "primary_roles_with_zero_direct_links": [
+      "LIVESTOCK",
+      "OPERATOR",
+      "OPERATOR/HEADING",
+      "PERSONNEL"
+    ],
+    "normalization_guard": "plus signs preserved; exactly one same-line diplomatic surface required"
+  },
+  "primary_tri_witness_structural_token_test": {
+    "rows": 781,
+    "documents": 312,
+    "physical_artifacts": 260,
+    "tri_strata": {
+      "BOUNDARY_ONLY": 13,
+      "EXACT": 611,
+      "SUBSTITUTION": 157
+    },
+    "exact_or_boundary": 624,
+    "token_fraction_exact_or_boundary": 0.7989756722151088,
+    "object_weighted_stability": 0.7932483207862763,
+    "cluster_bootstrap_95": [
+      0.75097652600436,
+      0.8317277700931547
+    ],
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 677,
+    "substitution_fraction": 0.20102432778489115,
+    "registered_gate": {
+      "min_physical_artifacts": 100,
+      "min_cluster_bootstrap_95_lower": 0.9,
+      "max_token_substitution_fraction": 0.05,
+      "physical_artifact_support_pass": true,
+      "bootstrap_lower_pass": false,
+      "substitution_fraction_pass": false,
+      "overall_source_invariance_support": false
+    }
+  },
+  "source_pair_descriptives": {
+    "lineara_baseline__sigla_current": {
+      "directly_linked_comparable_tokens": 823,
+      "physical_artifacts": 277,
+      "strata": {
+        "BOUNDARY_ONLY": 14,
+        "EXACT": 626,
+        "SUBSTITUTION": 183
+      },
+      "exact_or_boundary_fraction": 0.7776427703523694
+    },
+    "lineara_baseline__zolden_derived": {
+      "directly_linked_comparable_tokens": 822,
+      "physical_artifacts": 274,
+      "strata": {
+        "BOUNDARY_ONLY": 28,
+        "EXACT": 692,
+        "SUBSTITUTION": 102
+      },
+      "exact_or_boundary_fraction": 0.8759124087591241
+    }
+  },
+  "primary_descriptive_by_role": {
+    "CLASSIFIER": {
+      "rows": 9,
+      "documents": 5,
+      "physical_artifacts": 5,
+      "tri_strata": {
+        "EXACT": 1,
+        "SUBSTITUTION": 8
+      },
+      "exact_or_boundary": 1,
+      "token_fraction_exact_or_boundary": 0.1111111111111111,
+      "object_weighted_stability": 0.2,
+      "cluster_bootstrap_95": null,
+      "bootstrap_resamples": 0,
+      "bootstrap_seed": null
+    },
+    "COMMODITY/CATEGORY": {
+      "rows": 39,
+      "documents": 36,
+      "physical_artifacts": 35,
+      "tri_strata": {
+        "BOUNDARY_ONLY": 1,
+        "EXACT": 26,
+        "SUBSTITUTION": 12
+      },
+      "exact_or_boundary": 27,
+      "token_fraction_exact_or_boundary": 0.6923076923076923,
+      "object_weighted_stability": 0.6571428571428571,
+      "cluster_bootstrap_95": null,
+      "bootstrap_resamples": 0,
+      "bootstrap_seed": null
+    },
+    "ENTITY/HEADING": {
+      "rows": 715,
+      "documents": 293,
+      "physical_artifacts": 243,
+      "tri_strata": {
+        "BOUNDARY_ONLY": 12,
+        "EXACT": 579,
+        "SUBSTITUTION": 124
+      },
+      "exact_or_boundary": 591,
+      "token_fraction_exact_or_boundary": 0.8265734265734266,
+      "object_weighted_stability": 0.8239049173097257,
+      "cluster_bootstrap_95": null,
+      "bootstrap_resamples": 0,
+      "bootstrap_seed": null
+    },
+    "FUNCTION": {
+      "rows": 12,
+      "documents": 1,
+      "physical_artifacts": 1,
+      "tri_strata": {
+        "EXACT": 3,
+        "SUBSTITUTION": 9
+      },
+      "exact_or_boundary": 3,
+      "token_fraction_exact_or_boundary": 0.25,
+      "object_weighted_stability": 0.25,
+      "cluster_bootstrap_95": null,
+      "bootstrap_resamples": 0,
+      "bootstrap_seed": null
+    },
+    "LIGATURE/SIGLUM": {
+      "rows": 3,
+      "documents": 3,
+      "physical_artifacts": 3,
+      "tri_strata": {
+        "SUBSTITUTION": 3
+      },
+      "exact_or_boundary": 0,
+      "token_fraction_exact_or_boundary": 0.0,
+      "object_weighted_stability": 0.0,
+      "cluster_bootstrap_95": null,
+      "bootstrap_resamples": 0,
+      "bootstrap_seed": null
+    },
+    "UNIT": {
+      "rows": 3,
+      "documents": 3,
+      "physical_artifacts": 3,
+      "tri_strata": {
+        "EXACT": 2,
+        "SUBSTITUTION": 1
+      },
+      "exact_or_boundary": 2,
+      "token_fraction_exact_or_boundary": 0.6666666666666666,
+      "object_weighted_stability": 0.6666666666666666,
+      "cluster_bootstrap_95": null,
+      "bootstrap_resamples": 0,
+      "bootstrap_seed": null
+    }
+  },
+  "restricted_role_vs_control_permutation": {
+    "status": "SCORED",
+    "name": "WITHIN_ARTIFACT_DAMAGE_SIGN_SPAN_LABEL_PERMUTATION",
+    "exchangeable_strata": 119,
+    "physical_artifacts": 90,
+    "rows": 456,
+    "observed_role_minus_control": -0.06832399626517274,
+    "null_mean": -9.042950513537773e-06,
+    "p_one_sided_role_more_stable": 0.9578042195780422,
+    "simulations": 10000,
+    "seed": 678,
+    "preserves": [
+      "physical artefact",
+      "R664 pooled damage flag",
+      "R664 aligned sign-span bin (1, 2, 3+)",
+      "number of structural labels in each stratum",
+      "tri-witness stability outcomes"
+    ]
+  },
+  "r666_line_feature_robustness": {
+    "ENTITY_ANCHOR": {
+      "lines": 867,
+      "documents": 415,
+      "physical_artifacts": 203,
+      "tri_source_complete_lines": 536,
+      "tri_strata": {
+        "ABSTAIN": 331,
+        "BOUNDARY_ONLY": 11,
+        "EXACT": 425,
+        "SUBSTITUTION": 100
+      },
+      "line_fraction_exact_or_boundary": 0.8134328358208955,
+      "object_weighted_stability": 0.7994626660753184,
+      "cluster_bootstrap_95": null,
+      "bootstrap_resamples": 0,
+      "bootstrap_seed": null,
+      "disposition": "TRANSCRIPTIONAL_ROBUSTNESS_ONLY_NOT_SEMANTIC_VALIDATION"
+    },
+    "COMMODITY_ANCHOR": {
+      "lines": 585,
+      "documents": 251,
+      "physical_artifacts": 14,
+      "tri_source_complete_lines": 16,
+      "tri_strata": {
+        "ABSTAIN": 569,
+        "EXACT": 9,
+        "SUBSTITUTION": 7
+      },
+      "line_fraction_exact_or_boundary": 0.5625,
+      "object_weighted_stability": 0.5714285714285714,
+      "cluster_bootstrap_95": null,
+      "bootstrap_resamples": 0,
+      "bootstrap_seed": null,
+      "disposition": "TRANSCRIPTIONAL_ROBUSTNESS_ONLY_NOT_SEMANTIC_VALIDATION"
+    },
+    "RULE": {
+      "lines": 55,
+      "documents": 38,
+      "physical_artifacts": 0,
+      "tri_source_complete_lines": 0,
+      "tri_strata": {
+        "ABSTAIN": 55
+      },
+      "line_fraction_exact_or_boundary": null,
+      "object_weighted_stability": null,
+      "cluster_bootstrap_95": null,
+      "bootstrap_resamples": 0,
+      "bootstrap_seed": null,
+      "disposition": "ABSTAIN_NO_COMPLETE_LEXICAL_ALIGNMENT"
+    },
+    "TOTAL_CLOSE": {
+      "lines": 39,
+      "documents": 35,
+      "physical_artifacts": 25,
+      "tri_source_complete_lines": 32,
+      "tri_strata": {
+        "ABSTAIN": 7,
+        "BOUNDARY_ONLY": 1,
+        "EXACT": 30,
+        "SUBSTITUTION": 1
+      },
+      "line_fraction_exact_or_boundary": 0.96875,
+      "object_weighted_stability": 0.96,
+      "cluster_bootstrap_95": null,
+      "bootstrap_resamples": 0,
+      "bootstrap_seed": null,
+      "disposition": "TRANSCRIPTIONAL_ROBUSTNESS_ONLY_NOT_SEMANTIC_VALIDATION"
+    },
+    "SECTION_HEADER": {
+      "lines": 42,
+      "documents": 30,
+      "physical_artifacts": 7,
+      "tri_source_complete_lines": 18,
+      "tri_strata": {
+        "ABSTAIN": 24,
+        "EXACT": 9,
+        "SUBSTITUTION": 9
+      },
+      "line_fraction_exact_or_boundary": 0.5,
+      "object_weighted_stability": 0.8928571428571429,
+      "cluster_bootstrap_95": null,
+      "bootstrap_resamples": 0,
+      "bootstrap_seed": null,
+      "disposition": "TRANSCRIPTIONAL_ROBUSTNESS_ONLY_NOT_SEMANTIC_VALIDATION"
+    },
+    "DIVIDER_ONLY": {
+      "lines": 4,
+      "documents": 4,
+      "physical_artifacts": 0,
+      "tri_source_complete_lines": 0,
+      "tri_strata": {
+        "ABSTAIN": 4
+      },
+      "line_fraction_exact_or_boundary": null,
+      "object_weighted_stability": null,
+      "cluster_bootstrap_95": null,
+      "bootstrap_resamples": 0,
+      "bootstrap_seed": null,
+      "disposition": "ABSTAIN_NO_COMPLETE_LEXICAL_ALIGNMENT"
+    },
+    "UNCERTAIN_TEXT": {
+      "lines": 1014,
+      "documents": 480,
+      "physical_artifacts": 130,
+      "tri_source_complete_lines": 211,
+      "tri_strata": {
+        "ABSTAIN": 803,
+        "BOUNDARY_ONLY": 4,
+        "EXACT": 164,
+        "SUBSTITUTION": 43
+      },
+      "line_fraction_exact_or_boundary": 0.7962085308056872,
+      "object_weighted_stability": 0.7757692307692308,
+      "cluster_bootstrap_95": null,
+      "bootstrap_resamples": 0,
+      "bootstrap_seed": null,
+      "disposition": "TRANSCRIPTIONAL_ROBUSTNESS_ONLY_NOT_SEMANTIC_VALIDATION"
+    },
+    "CROSS_LINE_CARRY_HYPOTHESIS": {
+      "lines": 391,
+      "documents": 80,
+      "physical_artifacts": 35,
+      "tri_source_complete_lines": 76,
+      "tri_strata": {
+        "ABSTAIN": 315,
+        "BOUNDARY_ONLY": 3,
+        "EXACT": 56,
+        "SUBSTITUTION": 17
+      },
+      "line_fraction_exact_or_boundary": 0.7763157894736842,
+      "object_weighted_stability": 0.8071428571428572,
+      "cluster_bootstrap_95": null,
+      "bootstrap_resamples": 0,
+      "bootstrap_seed": null,
+      "disposition": "TRANSCRIPTIONAL_ROBUSTNESS_ONLY_NOT_SEMANTIC_VALIDATION"
+    }
+  },
+  "r666_scope_status_robustness": {
+    "DISTANCE_EXCEEDS_PRIMARY_LIMIT": {
+      "lines": 79,
+      "tri_source_complete_lines": 3,
+      "tri_strata": {
+        "ABSTAIN": 76,
+        "EXACT": 2,
+        "SUBSTITUTION": 1
+      },
+      "line_fraction_exact_or_boundary": 0.6666666666666666,
+      "physical_artifacts": 2,
+      "object_weighted_stability": 0.75,
+      "cluster_bootstrap_95": null,
+      "bootstrap_resamples": 0,
+      "bootstrap_seed": null,
+      "promotion_allowed": false,
+      "claim_ceiling": "ALIGNED SIGN STABILITY CANNOT VALIDATE CROSS-LINE SCOPE"
+    },
+    "NO_UNIQUE_ACTIVE_ENTITY": {
+      "lines": 64,
+      "tri_source_complete_lines": 8,
+      "tri_strata": {
+        "ABSTAIN": 56,
+        "EXACT": 2,
+        "SUBSTITUTION": 6
+      },
+      "line_fraction_exact_or_boundary": 0.25,
+      "physical_artifacts": 4,
+      "object_weighted_stability": 0.5,
+      "cluster_bootstrap_95": null,
+      "bootstrap_resamples": 0,
+      "bootstrap_seed": null,
+      "promotion_allowed": false,
+      "claim_ceiling": "ALIGNED SIGN STABILITY CANNOT VALIDATE CROSS-LINE SCOPE"
+    },
+    "ON_RULE_BOUNDARY": {
+      "lines": 11,
+      "tri_source_complete_lines": 0,
+      "tri_strata": {
+        "ABSTAIN": 11
+      },
+      "line_fraction_exact_or_boundary": null,
+      "physical_artifacts": 0,
+      "object_weighted_stability": null,
+      "cluster_bootstrap_95": null,
+      "bootstrap_resamples": 0,
+      "bootstrap_seed": null,
+      "promotion_allowed": false,
+      "claim_ceiling": "ALIGNED SIGN STABILITY CANNOT VALIDATE CROSS-LINE SCOPE"
+    },
+    "ON_SECTION_HEADER": {
+      "lines": 7,
+      "tri_source_complete_lines": 2,
+      "tri_strata": {
+        "ABSTAIN": 5,
+        "EXACT": 2
+      },
+      "line_fraction_exact_or_boundary": 1.0,
+      "physical_artifacts": 2,
+      "object_weighted_stability": 1.0,
+      "cluster_bootstrap_95": null,
+      "bootstrap_resamples": 0,
+      "bootstrap_seed": null,
+      "promotion_allowed": false,
+      "claim_ceiling": "ALIGNED SIGN STABILITY CANNOT VALIDATE CROSS-LINE SCOPE"
+    },
+    "ON_UNCERTAIN_TEXT": {
+      "lines": 140,
+      "tri_source_complete_lines": 58,
+      "tri_strata": {
+        "ABSTAIN": 82,
+        "BOUNDARY_ONLY": 3,
+        "EXACT": 47,
+        "SUBSTITUTION": 8
+      },
+      "line_fraction_exact_or_boundary": 0.8620689655172413,
+      "physical_artifacts": 32,
+      "object_weighted_stability": 0.8359375,
+      "cluster_bootstrap_95": null,
+      "bootstrap_resamples": 0,
+      "bootstrap_seed": null,
+      "promotion_allowed": false,
+      "claim_ceiling": "ALIGNED SIGN STABILITY CANNOT VALIDATE CROSS-LINE SCOPE"
+    },
+    "STRUCTURALLY_COMPATIBLE_CANDIDATE": {
+      "lines": 90,
+      "tri_source_complete_lines": 5,
+      "tri_strata": {
+        "ABSTAIN": 85,
+        "EXACT": 3,
+        "SUBSTITUTION": 2
+      },
+      "line_fraction_exact_or_boundary": 0.6,
+      "physical_artifacts": 5,
+      "object_weighted_stability": 0.6,
+      "cluster_bootstrap_95": null,
+      "bootstrap_resamples": 0,
+      "bootstrap_seed": null,
+      "promotion_allowed": false,
+      "claim_ceiling": "ALIGNED SIGN STABILITY CANNOT VALIDATE CROSS-LINE SCOPE"
+    }
+  },
+  "machine_actionable_recommendations": {
+    "placement_keys": {
+      "slot": [
+        "inscription_id",
+        "line_no",
+        "slot_index"
+      ],
+      "line": [
+        "inscription_id",
+        "line_no"
+      ]
+    },
+    "claim_provenance_is_separate_from_placement": true,
+    "provenance_codes": {
+      "R653_OLD_R665_SLOT": "claim from r653.old, extracted by frozen R665 implementation",
+      "R653_R665_R666": "line features from r653 record through frozen R665/R666 implementations"
+    },
+    "action_codes": {
+      "REVIEW_TRANSCRIPTION": "review source transcription only; do not change role, meaning, or translation automatically",
+      "NO_CHANGE_STABLE": "source locus is stable under this audit; semantic edition remains unchanged",
+      "ABSTAIN": "tri-witness evidence is missing/nonprimary; take no action",
+      "NO_CHANGE_EXCLUDED": "slot was outside the primary test; take no action",
+      "NO_CHANGE_ABSTAIN": "line evidence is insufficient; take no action"
+    },
+    "slot_action_counts": {
+      "ABSTAIN": 1533,
+      "NO_CHANGE_EXCLUDED": 2976,
+      "NO_CHANGE_STABLE": 624,
+      "REVIEW_TRANSCRIPTION": 157
+    },
+    "line_action_counts": {
+      "NO_CHANGE_ABSTAIN": 3052,
+      "NO_CHANGE_STABLE": 686,
+      "REVIEW_TRANSCRIPTION": 175
+    },
+    "transcription_review_queue": {
+      "file": "reports/r677/structural_slot_alignment.tsv",
+      "filter": "r677_action == REVIEW_TRANSCRIPTION",
+      "rows": 157,
+      "allowed_change": "source transcription review only; no automatic role/meaning/translation mutation"
+    },
+    "edition_change": "NO_AUTOMATIC_CHANGE"
+  },
+  "exclusions": {
+    "quantity": "R664 lexical alignment deliberately excludes numerals/fractions",
+    "opaque": "uncertainty label, not a structural/function reading",
+    "ambiguous_or_nonmatching_surface": "no unique direct token link; retained in TSV",
+    "missing_or_surface_only_witness": "not primary-comparable; retained in TSV",
+    "unmixed_permutation_strata": "cannot exchange labels within the registered restricted null",
+    "permutation_controls": "controls are tokens without a direct surface link, not proven non-structural tokens; latent structural controls make the contrast conservative",
+    "rules_and_dividers": "may have no R664 lexical event and therefore force line-level abstention",
+    "role_composition": "the tri-comparable primary set is dominated by ENTITY/HEADING; unlinked semantic-label-only roles are not generalized from it"
+  },
+  "verdict": "DIRECTLY_LINKED_STRUCTURAL_LOCUS_SET_FAILS_STRONG_SOURCE_INVARIANCE_GATE",
+  "promotion": false,
+  "promotions": [],
+  "claim_ceiling": [
+    "Exact signs across witnesses do not establish a role or meaning.",
+    "A sign conflict weakens the transcriptional basis but does not prove every individual role false.",
+    "Line stability cannot validate R666 cross-line attachment or section scope.",
+    "The directly linked set is mostly ENTITY/HEADING and does not represent unlinked English semantic labels.",
+    "All R665 hypotheses remain disabled and every R666 carry remains unpromoted.",
+    "The unresolved SigLA historical snapshot mismatch prevents a broader source-identity claim."
+  ]
+}
