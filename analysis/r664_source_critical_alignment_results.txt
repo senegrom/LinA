@@ -1,0 +1,27 @@
+==============================================================================
+R664 -- DETERMINISTIC MULTI-SOURCE CRITICAL ALIGNMENT
+==============================================================================
+
+Baseline: 1721 records; SigLA map: 772 documents, 4942 sign occurrences.
+SigLA provenance claim: 802 documents, 5144 sign attestations; claimed-vs-observed status UNRESOLVED_SNAPSHOT_MISMATCH.
+Document-like string diagnostic (non-parser): 764 (does not resolve the discrepancy).
+Older Zolden layer: 748 document rows, 3174 sign rows.
+RILA-S1 committed witness rows: 0 (explicitly MISSING).
+
+Physical-artifact containers: 1621
+Pooled baseline-comparison word events (descriptive): 2472
+Pooled baseline exact or boundary-only: 2032/2472 (82.20%)
+Pairwise summaries:
+  lineara_baseline__sigla_current: 965/1260 exact-or-boundary (76.59%); BASELINE_ONLY=1229, EXACT=946, JOIN_IN_SOURCE=5, SIGN_SUBSTITUTION=294, SOURCE_ONLY=64, SPLIT_IN_SOURCE=14, SURFACE_EQUIVALENT=1
+  lineara_baseline__zolden_derived: 1067/1212 exact-or-boundary (88.04%); BASELINE_ONLY=1271, EXACT=1041, JOIN_IN_SOURCE=17, SIGN_SUBSTITUTION=144, SOURCE_ONLY=9, SPLIT_IN_SOURCE=9, SURFACE_EQUIVALENT=1
+  sigla_current__zolden_derived: 1062/1175 exact-or-boundary (90.38%); EXACT=1062, LEFT_ONLY=104, SIGN_SUBSTITUTION=113
+Event inventory: BASELINE_ONLY=2500, EXACT=3049, JOIN_IN_SOURCE=22, LEFT_ONLY=104, SIGN_SUBSTITUTION=551, SOURCE_ONLY=73, SPLIT_IN_SOURCE=23, SURFACE_EQUIVALENT=2
+Lineation inventory: LINEATION_DIFFERENCE=1603, SAME_INDEX=1881, UNAVAILABLE=2795, WORD_BOUNDARY_DIFFERENCE=45
+
+Holdout HT9a boundary join events: 1
+Named AB21/AB22 overlays traceable: 18/18
+
+Interpretation: word-boundary and lineation differences are retained as
+critical-apparatus facts instead of being misreported as sign conflicts.
+No transcription, READ grade, gloss, grammar, or affiliation was promoted.
+==============================================================================
