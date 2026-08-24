@@ -1,0 +1,42 @@
+R676 transcription-confidence audit — deterministic run
+
+FROZEN INPUTS
+  R664 SHA-256: 7311e5484c6654a0c33e4850308cbaa7646c8dcaafdb65163fa0dded185c63c5
+  R665 generator SHA-256: a7ff2bde833e7b5952309381c20d4cc265a61986b073f4dd632b040e4c9df3c3
+  R653 normalized JSON SHA-256: 4059b7a1e7435b60c8a4a3e445e85dd5a90158e3adeebc41525732db64626823
+  baseline normalized JSON SHA-256: cb3353688126f77f7f7af3059afed7cd582920fc03926b332057c639c333e660
+
+TRACEABLE POPULATION
+  records / physical lines: 1721 / 3913
+  lines with / without R664 events: 2135 / 1778
+  unique line events / line placements: 4972 / 4981
+  source-only events / artifacts: 73 / 53
+
+PRIMARY PHYSICAL-LINE CALIBRATION
+  labels above ceiling: 80 / 3913 (2.0445%)
+  among aligned lines: 80 / 2135 (3.7471%)
+  among current HIGH: 80 / 139 (57.5540%)
+  affected record IDs / physical artifacts: 30 / 26
+  recommended HIGH -> MEDIUM downgrades: 80
+  labels below ceiling left unchanged: 1008
+
+SENSITIVITY CONTROLS
+  content-only, ignoring lineation: 0 labels above ceiling
+  require two comparison layers for HIGH: 83 above ceiling; 3 additional reviews
+
+SOURCE-ONLY QUARANTINE
+  source-only events: 73 (damaged: 58)
+  assigned to a baseline line: 0
+
+DISPOSITION
+  The 80 primary rows agree in sign sequence but not physical-line placement.
+  For a physical-line edition, HIGH should therefore become MEDIUM. If the
+  axis intentionally excludes placement, it should be renamed as a content-only
+  score; that sensitivity has zero overstatements. No upward promotions are made.
+
+INVARIANTS
+  all event/document/line joins traceable: PASS
+  all hard conflict/unmapped/damaged lines are LOW: PASS
+  source-only events imputed to baseline lines: 0 (PASS)
+  confidence promotions: 0 (PASS)
+  canonical/source write attempts: 0 (PASS)
