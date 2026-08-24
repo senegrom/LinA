@@ -1,0 +1,48 @@
+==============================================================================
+R666 -- SECTION BOUNDARIES AND CARRY-SCOPE VALIDATION
+==============================================================================
+
+FIREWALL: attachment/section structure only; no personhood, lexical,
+phonetic, language-affiliation, or decipherment claim.
+Script=r666-v1; seed=666; permutations=5000.
+r653 records=1721; lines=3913.
+
+BOUNDARY AUDIT
+--------------
+Rule lines=55 (56 markers); source markers=56; exact cross-check=True.
+Totals=39; explicit section-header lines=42; divider-only lines=4; uncertain/lost lines=1014.
+
+MASKED-ANCHOR HELD-OUT VALIDATION (PRIMARY DISTANCE <= 1)
+-----------------------------------------------------------
+ENTITY_SLOT: 0/76 exact, precision=0.000, Wilson95=[0.000,0.048], objects=24; null mean=0.126, raw p=1.0000, Holm p=1.0000; PROMOTE=False .
+COMMODITY: 31/81 exact, precision=0.383, Wilson95=[0.284,0.492], objects=20; null mean=0.426, raw p=0.9020, Holm p=1.0000; PROMOTE=False .
+
+Distance sensitivities (descriptive; not promotion endpoints):
+  ENTITY_SLOT: d<=1: 0/76=0.000; d<=2: 0/89=0.000; d<=3: 0/91=0.000; d<=4: 0/91=0.000
+  COMMODITY: d<=1: 31/81=0.383; d<=2: 35/93=0.376; d<=3: 36/96=0.375; d<=4: 36/97=0.371
+
+CURRENT 'FURTHER ENTRY FOR' AUDIT
+---------------------------------
+All 391 lines were enumerated in the TSV.
+  DISTANCE_EXCEEDS_PRIMARY_LIMIT: 79
+  NO_UNIQUE_ACTIVE_ENTITY: 64
+  ON_RULE_BOUNDARY: 11
+  ON_SECTION_HEADER: 7
+  ON_UNCERTAIN_TEXT: 140
+  STRUCTURALLY_COMPATIBLE_CANDIDATE: 90
+
+Because neither role passed the registered held-out promotion gate, even STRUCTURALLY_COMPATIBLE_CANDIDATE means only that no visible barrier contradicts attachment.  It must not be rendered as an asserted carry.
+
+REQUIRED OBJECT AUDITS
+----------------------
+HT9b: Further-entry lines=5; statuses=ON_RULE_BOUNDARY=1, ON_UNCERTAIN_TEXT=3, STRUCTURALLY_COMPATIBLE_CANDIDATE=1
+HT86a: Further-entry lines=2; statuses=ON_RULE_BOUNDARY=1, ON_SECTION_HEADER=1
+TY3a: Further-entry lines=16; statuses=DISTANCE_EXCEEDS_PRIMARY_LIMIT=2, NO_UNIQUE_ACTIVE_ENTITY=6, ON_RULE_BOUNDARY=4, ON_SECTION_HEADER=1, ON_UNCERTAIN_TEXT=1, STRUCTURALLY_COMPATIBLE_CANDIDATE=2
+HT96a: Further-entry lines=6; statuses=NO_UNIQUE_ACTIVE_ENTITY=1, ON_RULE_BOUNDARY=2, ON_UNCERTAIN_TEXT=3
+
+VERDICT
+-------
+NO AUTOMATIC ENTITY OR COMMODITY CARRY PROMOTED.
+Rules, totals, explicit section headers, divider-only lines, and unread/lost
+text are reset/abstention barriers.  The current fluent edition may retain
+scope hypotheses only as visibly marked candidates, never as plain English.

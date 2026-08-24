@@ -1,0 +1,809 @@
+{
+  "round": "r666",
+  "script_version": "r666-v1",
+  "status": "STRUCTURAL_SCOPE_AUDIT_NOT_DECIPHERMENT",
+  "seed": 666,
+  "permutations": 5000,
+  "primary_max_carry_distance": 1,
+  "promotion_gate": {
+    "min_test_predictions": 25,
+    "min_wilson_95_lower": 0.9,
+    "max_holm_p_exclusive": 0.05
+  },
+  "inputs": {
+    "interpretive_path": "/workspace/scratch/8932ca3804bc/LinA/data/interpretive/r653_interpretive_records.json",
+    "interpretive_sha256": "eefaaf18919a2fc2d52a02f540239a04c0ce81a8d775a0f57675228f433084f0",
+    "corpus_path": "/workspace/scratch/8932ca3804bc/LinA/data/lineara.xyz/LinearAInscriptions.json",
+    "corpus_sha256": "cb3353688126f77f7f7af3059afed7cd582920fc03926b332057c639c333e660"
+  },
+  "population": {
+    "records": 1721,
+    "lines": 3913,
+    "physical_objects": 1595
+  },
+  "boundaries": {
+    "rule_lines": 55,
+    "total_lines": 39,
+    "section_header_lines": 42,
+    "divider_only_lines": 4,
+    "uncertain_lines": 1014,
+    "r653_rule_occurrences": 56,
+    "corpus_rule_occurrences": 56,
+    "rule_crosscheck_exact": true
+  },
+  "validation": {
+    "ENTITY_SLOT": {
+      "primary_distance": 1,
+      "primary_test": {
+        "predictions": 76,
+        "exact": 0,
+        "precision": 0.0,
+        "wilson_95": [
+          0.0,
+          0.048113585065137326
+        ],
+        "objects": 24
+      },
+      "permutation": {
+        "observed": 0.0,
+        "null_mean": 0.12557105263157903,
+        "p_one_sided": 1.0
+      },
+      "distance_sensitivity": {
+        "1": {
+          "train": {
+            "predictions": 181,
+            "exact": 0,
+            "precision": 0.0,
+            "wilson_95": [
+              0.0,
+              0.02078245240652716
+            ],
+            "objects": 65
+          },
+          "test": {
+            "predictions": 76,
+            "exact": 0,
+            "precision": 0.0,
+            "wilson_95": [
+              0.0,
+              0.048113585065137326
+            ],
+            "objects": 24
+          }
+        },
+        "2": {
+          "train": {
+            "predictions": 205,
+            "exact": 1,
+            "precision": 0.004878048780487805,
+            "wilson_95": [
+              0.0008616150084189388,
+              0.027109166529309406
+            ],
+            "objects": 71
+          },
+          "test": {
+            "predictions": 89,
+            "exact": 0,
+            "precision": 0.0,
+            "wilson_95": [
+              3.469446951953614e-18,
+              0.04137654523625252
+            ],
+            "objects": 31
+          }
+        },
+        "3": {
+          "train": {
+            "predictions": 208,
+            "exact": 1,
+            "precision": 0.004807692307692308,
+            "wilson_95": [
+              0.0008491804735380176,
+              0.026725491893302256
+            ],
+            "objects": 73
+          },
+          "test": {
+            "predictions": 91,
+            "exact": 0,
+            "precision": 0.0,
+            "wilson_95": [
+              0.0,
+              0.04050400392888021
+            ],
+            "objects": 32
+          }
+        },
+        "4": {
+          "train": {
+            "predictions": 210,
+            "exact": 1,
+            "precision": 0.004761904761904762,
+            "wilson_95": [
+              0.0008410882735945795,
+              0.026475685811790724
+            ],
+            "objects": 73
+          },
+          "test": {
+            "predictions": 91,
+            "exact": 0,
+            "precision": 0.0,
+            "wilson_95": [
+              0.0,
+              0.04050400392888021
+            ],
+            "objects": 32
+          }
+        }
+      },
+      "holm_adjusted_p": 1.0,
+      "promote": false
+    },
+    "COMMODITY": {
+      "primary_distance": 1,
+      "primary_test": {
+        "predictions": 81,
+        "exact": 31,
+        "precision": 0.38271604938271603,
+        "wilson_95": [
+          0.28446535970964615,
+          0.4915875245275869
+        ],
+        "objects": 20
+      },
+      "permutation": {
+        "observed": 0.38271604938271603,
+        "null_mean": 0.4264271604938272,
+        "p_one_sided": 0.9020195960807839
+      },
+      "distance_sensitivity": {
+        "1": {
+          "train": {
+            "predictions": 98,
+            "exact": 42,
+            "precision": 0.42857142857142855,
+            "wilson_95": [
+              0.33511579016394677,
+              0.5274156369962931
+            ],
+            "objects": 48
+          },
+          "test": {
+            "predictions": 81,
+            "exact": 31,
+            "precision": 0.38271604938271603,
+            "wilson_95": [
+              0.28446535970964615,
+              0.4915875245275869
+            ],
+            "objects": 20
+          }
+        },
+        "2": {
+          "train": {
+            "predictions": 124,
+            "exact": 51,
+            "precision": 0.4112903225806452,
+            "wilson_95": [
+              0.3286166351047516,
+              0.49929521600407833
+            ],
+            "objects": 53
+          },
+          "test": {
+            "predictions": 93,
+            "exact": 35,
+            "precision": 0.3763440860215054,
+            "wilson_95": [
+              0.284634567575601,
+              0.4778638470488067
+            ],
+            "objects": 21
+          }
+        },
+        "3": {
+          "train": {
+            "predictions": 129,
+            "exact": 55,
+            "precision": 0.4263565891472868,
+            "wilson_95": [
+              0.34436062205298384,
+              0.5126117405763237
+            ],
+            "objects": 53
+          },
+          "test": {
+            "predictions": 96,
+            "exact": 36,
+            "precision": 0.375,
+            "wilson_95": [
+              0.2847260813834063,
+              0.47489281558101265
+            ],
+            "objects": 23
+          }
+        },
+        "4": {
+          "train": {
+            "predictions": 129,
+            "exact": 55,
+            "precision": 0.4263565891472868,
+            "wilson_95": [
+              0.34436062205298384,
+              0.5126117405763237
+            ],
+            "objects": 53
+          },
+          "test": {
+            "predictions": 97,
+            "exact": 36,
+            "precision": 0.3711340206185567,
+            "wilson_95": [
+              0.2816237546594088,
+              0.4704623387751138
+            ],
+            "objects": 23
+          }
+        }
+      },
+      "holm_adjusted_p": 1.0,
+      "promote": false
+    }
+  },
+  "current_edition_audit": {
+    "further_entry_lines": 391,
+    "entity_scope_status_counts": {
+      "STRUCTURALLY_COMPATIBLE_CANDIDATE": 90,
+      "DISTANCE_EXCEEDS_PRIMARY_LIMIT": 79,
+      "ON_UNCERTAIN_TEXT": 140,
+      "NO_UNIQUE_ACTIVE_ENTITY": 64,
+      "ON_RULE_BOUNDARY": 11,
+      "ON_SECTION_HEADER": 7
+    },
+    "required_objects": {
+      "HT9b": {
+        "further_entry_lines": 5,
+        "status_counts": {
+          "ON_RULE_BOUNDARY": 1,
+          "ON_UNCERTAIN_TEXT": 3,
+          "STRUCTURALLY_COMPATIBLE_CANDIDATE": 1
+        },
+        "lines": [
+          {
+            "inscription_id": "HT9b",
+            "object_id": "HT9",
+            "line_no": 3,
+            "old": "——(rule)",
+            "current_translation": "Further entry for WA-JA-PI: [horizontal section rule].",
+            "asserted_entity": "WA-JA-PI",
+            "pre_entity": "WA-JA-PI",
+            "entity_distance": 1,
+            "barrier": "RULE",
+            "entity_scope_status": "ON_RULE_BOUNDARY",
+            "commodity_carry_claim": false,
+            "pre_commodity": "",
+            "commodity_distance": "",
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "REMOVE_ENTITY_ATTACHMENT"
+          },
+          {
+            "inscription_id": "HT9b",
+            "object_id": "HT9",
+            "line_no": 4,
+            "old": "[[KA-*305]] ·",
+            "current_translation": "Further entry for WA-JA-PI: unread [KA-*305].",
+            "asserted_entity": "WA-JA-PI",
+            "pre_entity": "",
+            "entity_distance": "",
+            "barrier": "UNCERTAIN_TEXT",
+            "entity_scope_status": "ON_UNCERTAIN_TEXT",
+            "commodity_carry_claim": false,
+            "pre_commodity": "",
+            "commodity_distance": "",
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "REMOVE_ENTITY_ATTACHMENT"
+          },
+          {
+            "inscription_id": "HT9b",
+            "object_id": "HT9",
+            "line_no": 7,
+            "old": "[[*306-TU]] 8",
+            "current_translation": "Further entry for A-SI: unread [*306-TU] 8.",
+            "asserted_entity": "A-SI",
+            "pre_entity": "A-SI",
+            "entity_distance": 1,
+            "barrier": "UNCERTAIN_TEXT",
+            "entity_scope_status": "ON_UNCERTAIN_TEXT",
+            "commodity_carry_claim": false,
+            "pre_commodity": "",
+            "commodity_distance": "",
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "REMOVE_ENTITY_ATTACHMENT"
+          },
+          {
+            "inscription_id": "HT9b",
+            "object_id": "HT9",
+            "line_no": 8,
+            "old": "[[*324-DI-RA]] 2",
+            "current_translation": "Further entry for A-SI: unread [*324-DI-RA] 2.",
+            "asserted_entity": "A-SI",
+            "pre_entity": "",
+            "entity_distance": "",
+            "barrier": "UNCERTAIN_TEXT",
+            "entity_scope_status": "ON_UNCERTAIN_TEXT",
+            "commodity_carry_claim": false,
+            "pre_commodity": "",
+            "commodity_distance": "",
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "REMOVE_ENTITY_ATTACHMENT"
+          },
+          {
+            "inscription_id": "HT9b",
+            "object_id": "HT9",
+            "line_no": 10,
+            "old": "TA-I-AROMATICS{commodity-slot} 2",
+            "current_translation": "Further entry for QE-PU: commodity term TA-I-aromatics (referent class known; modifiers unread) 2.",
+            "asserted_entity": "QE-PU",
+            "pre_entity": "QE-PU",
+            "entity_distance": 1,
+            "barrier": "NONE",
+            "entity_scope_status": "STRUCTURALLY_COMPATIBLE_CANDIDATE",
+            "commodity_carry_claim": false,
+            "pre_commodity": "",
+            "commodity_distance": "",
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "CANDIDATE_ONLY_UNTIL_ROLE_GATE_PASSES"
+          }
+        ]
+      },
+      "HT86a": {
+        "further_entry_lines": 2,
+        "status_counts": {
+          "ON_RULE_BOUNDARY": 1,
+          "ON_SECTION_HEADER": 1
+        },
+        "lines": [
+          {
+            "inscription_id": "HT86a",
+            "object_id": "HT86",
+            "line_no": 6,
+            "old": "——(rule)",
+            "current_translation": "Further entry for QA-RA₂-WA: [horizontal section rule].",
+            "asserted_entity": "QA-RA₂-WA",
+            "pre_entity": "QA-RA₂-WA",
+            "entity_distance": 1,
+            "barrier": "RULE",
+            "entity_scope_status": "ON_RULE_BOUNDARY",
+            "commodity_carry_claim": false,
+            "pre_commodity": "GRAIN",
+            "commodity_distance": 4,
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "REMOVE_ENTITY_ATTACHMENT"
+          },
+          {
+            "inscription_id": "HT86a",
+            "object_id": "HT86",
+            "line_no": 7,
+            "old": "{header: toponym-or-operator, unresolved | r544} ·",
+            "current_translation": "Further entry for QA-RA₂-WA: A-DU account heading (perhaps an assessment term or a place).",
+            "asserted_entity": "QA-RA₂-WA",
+            "pre_entity": "",
+            "entity_distance": "",
+            "barrier": "SECTION_HEADER",
+            "entity_scope_status": "ON_SECTION_HEADER",
+            "commodity_carry_claim": false,
+            "pre_commodity": "",
+            "commodity_distance": "",
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "REMOVE_ENTITY_ATTACHMENT"
+          }
+        ]
+      },
+      "TY3a": {
+        "further_entry_lines": 16,
+        "status_counts": {
+          "STRUCTURALLY_COMPATIBLE_CANDIDATE": 2,
+          "DISTANCE_EXCEEDS_PRIMARY_LIMIT": 2,
+          "ON_RULE_BOUNDARY": 4,
+          "ON_SECTION_HEADER": 1,
+          "NO_UNIQUE_ACTIVE_ENTITY": 6,
+          "ON_UNCERTAIN_TEXT": 1
+        },
+        "lines": [
+          {
+            "inscription_id": "TY3a",
+            "object_id": "TY3",
+            "line_no": 4,
+            "old": "OIL(+QIf) 3 1/2",
+            "current_translation": "Further entry for NE-KI: 3 1/2 units of oil (subtype/adjunct +QIf).",
+            "asserted_entity": "NE-KI",
+            "pre_entity": "NE-KI",
+            "entity_distance": 1,
+            "barrier": "NONE",
+            "entity_scope_status": "STRUCTURALLY_COMPATIBLE_CANDIDATE",
+            "commodity_carry_claim": false,
+            "pre_commodity": "OIL",
+            "commodity_distance": 2,
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "CANDIDATE_ONLY_UNTIL_ROLE_GATE_PASSES"
+          },
+          {
+            "inscription_id": "TY3a",
+            "object_id": "TY3",
+            "line_no": 5,
+            "old": "OIL(+MI)",
+            "current_translation": "Further entry for NE-KI: oil (subtype/adjunct +MI).",
+            "asserted_entity": "NE-KI",
+            "pre_entity": "NE-KI",
+            "entity_distance": 2,
+            "barrier": "NONE",
+            "entity_scope_status": "DISTANCE_EXCEEDS_PRIMARY_LIMIT",
+            "commodity_carry_claim": false,
+            "pre_commodity": "OIL",
+            "commodity_distance": 1,
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "REMOVE_ENTITY_ATTACHMENT"
+          },
+          {
+            "inscription_id": "TY3a",
+            "object_id": "TY3",
+            "line_no": 6,
+            "old": "OIL(+U) 7 1/2",
+            "current_translation": "Further entry for NE-KI: 7 1/2 units of oil (subtype/adjunct +U).",
+            "asserted_entity": "NE-KI",
+            "pre_entity": "NE-KI",
+            "entity_distance": 3,
+            "barrier": "NONE",
+            "entity_scope_status": "DISTANCE_EXCEEDS_PRIMARY_LIMIT",
+            "commodity_carry_claim": false,
+            "pre_commodity": "OIL",
+            "commodity_distance": 1,
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "REMOVE_ENTITY_ATTACHMENT"
+          },
+          {
+            "inscription_id": "TY3a",
+            "object_id": "TY3",
+            "line_no": 7,
+            "old": "——(rule)",
+            "current_translation": "Further entry for NE-KI: [horizontal section rule].",
+            "asserted_entity": "NE-KI",
+            "pre_entity": "NE-KI",
+            "entity_distance": 4,
+            "barrier": "RULE",
+            "entity_scope_status": "ON_RULE_BOUNDARY",
+            "commodity_carry_claim": false,
+            "pre_commodity": "OIL",
+            "commodity_distance": 1,
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "REMOVE_ENTITY_ATTACHMENT"
+          },
+          {
+            "inscription_id": "TY3a",
+            "object_id": "TY3",
+            "line_no": 8,
+            "old": "{header: toponym-or-operator, unresolved | r544} · <...> OIL(+KI) 51",
+            "current_translation": "Further entry for NE-KI: A-DU account heading (perhaps an assessment term or a place) ; [lost text] oil (subtype/adjunct +KI) 51.",
+            "asserted_entity": "NE-KI",
+            "pre_entity": "",
+            "entity_distance": "",
+            "barrier": "SECTION_HEADER",
+            "entity_scope_status": "ON_SECTION_HEADER",
+            "commodity_carry_claim": false,
+            "pre_commodity": "",
+            "commodity_distance": "",
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "REMOVE_ENTITY_ATTACHMENT"
+          },
+          {
+            "inscription_id": "TY3a",
+            "object_id": "TY3",
+            "line_no": 9,
+            "old": "OIL(+KI+U) 2 D[ed.1/5?]",
+            "current_translation": "Further entry for NE-KI: 2 D[ed.1/5?] units of oil (subtype/adjunct +KI+U).",
+            "asserted_entity": "NE-KI",
+            "pre_entity": "",
+            "entity_distance": "",
+            "barrier": "NONE",
+            "entity_scope_status": "NO_UNIQUE_ACTIVE_ENTITY",
+            "commodity_carry_claim": false,
+            "pre_commodity": "",
+            "commodity_distance": "",
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "REMOVE_ENTITY_ATTACHMENT"
+          },
+          {
+            "inscription_id": "TY3a",
+            "object_id": "TY3",
+            "line_no": 10,
+            "old": "OIL(+KI+ME) 1",
+            "current_translation": "Further entry for NE-KI: 1 unit of oil (subtype/adjunct +KI+ME).",
+            "asserted_entity": "NE-KI",
+            "pre_entity": "",
+            "entity_distance": "",
+            "barrier": "NONE",
+            "entity_scope_status": "NO_UNIQUE_ACTIVE_ENTITY",
+            "commodity_carry_claim": false,
+            "pre_commodity": "OIL",
+            "commodity_distance": 1,
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "REMOVE_ENTITY_ATTACHMENT"
+          },
+          {
+            "inscription_id": "TY3a",
+            "object_id": "TY3",
+            "line_no": 11,
+            "old": "OIL(+QIf) 4 1/2",
+            "current_translation": "Further entry for NE-KI: 4 1/2 units of oil (subtype/adjunct +QIf).",
+            "asserted_entity": "NE-KI",
+            "pre_entity": "",
+            "entity_distance": "",
+            "barrier": "NONE",
+            "entity_scope_status": "NO_UNIQUE_ACTIVE_ENTITY",
+            "commodity_carry_claim": false,
+            "pre_commodity": "OIL",
+            "commodity_distance": 1,
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "REMOVE_ENTITY_ATTACHMENT"
+          },
+          {
+            "inscription_id": "TY3a",
+            "object_id": "TY3",
+            "line_no": 12,
+            "old": "OLIVES 4",
+            "current_translation": "Further entry for NE-KI: 4 units of olives.",
+            "asserted_entity": "NE-KI",
+            "pre_entity": "",
+            "entity_distance": "",
+            "barrier": "NONE",
+            "entity_scope_status": "NO_UNIQUE_ACTIVE_ENTITY",
+            "commodity_carry_claim": false,
+            "pre_commodity": "OIL",
+            "commodity_distance": 1,
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "REMOVE_ENTITY_ATTACHMENT"
+          },
+          {
+            "inscription_id": "TY3a",
+            "object_id": "TY3",
+            "line_no": 13,
+            "old": "——(rule)",
+            "current_translation": "Further entry for NE-KI: [horizontal section rule].",
+            "asserted_entity": "NE-KI",
+            "pre_entity": "",
+            "entity_distance": "",
+            "barrier": "RULE",
+            "entity_scope_status": "ON_RULE_BOUNDARY",
+            "commodity_carry_claim": false,
+            "pre_commodity": "OLIVES",
+            "commodity_distance": 1,
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "REMOVE_ENTITY_ATTACHMENT"
+          },
+          {
+            "inscription_id": "TY3a",
+            "object_id": "TY3",
+            "line_no": 15,
+            "old": "OIL(+MI) 2",
+            "current_translation": "Further entry for A-DA: 2 units of oil (subtype/adjunct +MI).",
+            "asserted_entity": "A-DA",
+            "pre_entity": "A-DA",
+            "entity_distance": 1,
+            "barrier": "NONE",
+            "entity_scope_status": "STRUCTURALLY_COMPATIBLE_CANDIDATE",
+            "commodity_carry_claim": false,
+            "pre_commodity": "OIL",
+            "commodity_distance": 1,
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "CANDIDATE_ONLY_UNTIL_ROLE_GATE_PASSES"
+          },
+          {
+            "inscription_id": "TY3a",
+            "object_id": "TY3",
+            "line_no": 17,
+            "old": "——(rule)",
+            "current_translation": "Further entry for KO-A-DU-WA: [horizontal section rule].",
+            "asserted_entity": "KO-A-DU-WA",
+            "pre_entity": "KO-A-DU-WA",
+            "entity_distance": 1,
+            "barrier": "RULE",
+            "entity_scope_status": "ON_RULE_BOUNDARY",
+            "commodity_carry_claim": false,
+            "pre_commodity": "OIL",
+            "commodity_distance": 1,
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "REMOVE_ENTITY_ATTACHMENT"
+          },
+          {
+            "inscription_id": "TY3a",
+            "object_id": "TY3",
+            "line_no": 18,
+            "old": "[[A-KU-TU-*361]]",
+            "current_translation": "Further entry for KO-A-DU-WA: unread [A-KU-TU-*361].",
+            "asserted_entity": "KO-A-DU-WA",
+            "pre_entity": "",
+            "entity_distance": "",
+            "barrier": "UNCERTAIN_TEXT",
+            "entity_scope_status": "ON_UNCERTAIN_TEXT",
+            "commodity_carry_claim": false,
+            "pre_commodity": "",
+            "commodity_distance": "",
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "REMOVE_ENTITY_ATTACHMENT"
+          },
+          {
+            "inscription_id": "TY3a",
+            "object_id": "TY3",
+            "line_no": 19,
+            "old": "{commodity-class*: KI} 5",
+            "current_translation": "Further entry for KO-A-DU-WA: 5 units in probable commodity/category KI.",
+            "asserted_entity": "KO-A-DU-WA",
+            "pre_entity": "",
+            "entity_distance": "",
+            "barrier": "NONE",
+            "entity_scope_status": "NO_UNIQUE_ACTIVE_ENTITY",
+            "commodity_carry_claim": false,
+            "pre_commodity": "",
+            "commodity_distance": "",
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "REMOVE_ENTITY_ATTACHMENT"
+          },
+          {
+            "inscription_id": "TY3a",
+            "object_id": "TY3",
+            "line_no": 20,
+            "old": "OIL(+TU) 1",
+            "current_translation": "Further entry for KO-A-DU-WA: 1 unit of oil (subtype/adjunct +TU).",
+            "asserted_entity": "KO-A-DU-WA",
+            "pre_entity": "",
+            "entity_distance": "",
+            "barrier": "NONE",
+            "entity_scope_status": "NO_UNIQUE_ACTIVE_ENTITY",
+            "commodity_carry_claim": false,
+            "pre_commodity": "",
+            "commodity_distance": "",
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "REMOVE_ENTITY_ATTACHMENT"
+          },
+          {
+            "inscription_id": "TY3a",
+            "object_id": "TY3",
+            "line_no": 21,
+            "old": "——(rule)",
+            "current_translation": "Further entry for KO-A-DU-WA: [horizontal section rule].",
+            "asserted_entity": "KO-A-DU-WA",
+            "pre_entity": "",
+            "entity_distance": "",
+            "barrier": "RULE",
+            "entity_scope_status": "ON_RULE_BOUNDARY",
+            "commodity_carry_claim": false,
+            "pre_commodity": "OIL",
+            "commodity_distance": 1,
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "REMOVE_ENTITY_ATTACHMENT"
+          }
+        ]
+      },
+      "HT96a": {
+        "further_entry_lines": 6,
+        "status_counts": {
+          "ON_UNCERTAIN_TEXT": 3,
+          "ON_RULE_BOUNDARY": 2,
+          "NO_UNIQUE_ACTIVE_ENTITY": 1
+        },
+        "lines": [
+          {
+            "inscription_id": "HT96a",
+            "object_id": "HT96",
+            "line_no": 4,
+            "old": "[[*323-*317]] 1",
+            "current_translation": "Further entry for RU-SA: unread [*323-*317] 1.",
+            "asserted_entity": "RU-SA",
+            "pre_entity": "RU-SA",
+            "entity_distance": 1,
+            "barrier": "UNCERTAIN_TEXT",
+            "entity_scope_status": "ON_UNCERTAIN_TEXT",
+            "commodity_carry_claim": false,
+            "pre_commodity": "GRAIN",
+            "commodity_distance": 2,
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "REMOVE_ENTITY_ATTACHMENT"
+          },
+          {
+            "inscription_id": "HT96a",
+            "object_id": "HT96",
+            "line_no": 6,
+            "old": "[[*323-*344]] 1",
+            "current_translation": "Further entry for PI-TA-RA: unread [*323-*344] 1.",
+            "asserted_entity": "PI-TA-RA",
+            "pre_entity": "PI-TA-RA",
+            "entity_distance": 1,
+            "barrier": "UNCERTAIN_TEXT",
+            "entity_scope_status": "ON_UNCERTAIN_TEXT",
+            "commodity_carry_claim": false,
+            "pre_commodity": "",
+            "commodity_distance": "",
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "REMOVE_ENTITY_ATTACHMENT"
+          },
+          {
+            "inscription_id": "HT96a",
+            "object_id": "HT96",
+            "line_no": 7,
+            "old": "——(rule)",
+            "current_translation": "Further entry for PI-TA-RA: [horizontal section rule].",
+            "asserted_entity": "PI-TA-RA",
+            "pre_entity": "",
+            "entity_distance": "",
+            "barrier": "RULE",
+            "entity_scope_status": "ON_RULE_BOUNDARY",
+            "commodity_carry_claim": false,
+            "pre_commodity": "",
+            "commodity_distance": "",
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "REMOVE_ENTITY_ATTACHMENT"
+          },
+          {
+            "inscription_id": "HT96a",
+            "object_id": "HT96",
+            "line_no": 9,
+            "old": "FIGS 2",
+            "current_translation": "Further entry for TE-NI: 2 units of figs.",
+            "asserted_entity": "TE-NI",
+            "pre_entity": "",
+            "entity_distance": "",
+            "barrier": "NONE",
+            "entity_scope_status": "NO_UNIQUE_ACTIVE_ENTITY",
+            "commodity_carry_claim": false,
+            "pre_commodity": "",
+            "commodity_distance": "",
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "REMOVE_ENTITY_ATTACHMENT"
+          },
+          {
+            "inscription_id": "HT96a",
+            "object_id": "HT96",
+            "line_no": 10,
+            "old": "——(rule)",
+            "current_translation": "Further entry for TE-NI: [horizontal section rule].",
+            "asserted_entity": "TE-NI",
+            "pre_entity": "",
+            "entity_distance": "",
+            "barrier": "RULE",
+            "entity_scope_status": "ON_RULE_BOUNDARY",
+            "commodity_carry_claim": false,
+            "pre_commodity": "FIGS",
+            "commodity_distance": 1,
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "REMOVE_ENTITY_ATTACHMENT"
+          },
+          {
+            "inscription_id": "HT96a",
+            "object_id": "HT96",
+            "line_no": 11,
+            "old": "<...>",
+            "current_translation": "Further entry for TE-NI: [lost text].",
+            "asserted_entity": "TE-NI",
+            "pre_entity": "",
+            "entity_distance": "",
+            "barrier": "UNCERTAIN_TEXT",
+            "entity_scope_status": "ON_UNCERTAIN_TEXT",
+            "commodity_carry_claim": false,
+            "pre_commodity": "",
+            "commodity_distance": "",
+            "commodity_scope_status": "NOT_CLAIMED",
+            "r666_action": "REMOVE_ENTITY_ATTACHMENT"
+          }
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Masked explicit anchors are an attachment-reconstruction proxy; they do not reveal the true scope of genuinely unmarked lines.",
+    "The normalized r653 old field supplies role classes; this round does not independently assign lexical meanings.",
+    "A failed promotion gate requires abstention; it is not evidence that every individual carry is false."
+  ]
+}
