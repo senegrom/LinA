@@ -1,0 +1,180 @@
+{
+  "canonical_translation_sentinel": {
+    "path": "CORPUS_TRANSLATION.md",
+    "sha256_after": "71d0240b7e9113e80c3b53825894d0c2910718c5318602fac91c9c02b8fb2383",
+    "sha256_before": "71d0240b7e9113e80c3b53825894d0c2910718c5318602fac91c9c02b8fb2383",
+    "unchanged": true
+  },
+  "claim_ceiling": [
+    "Encoded ordinal lineation is an alignment-interface construct, not direct physical placement.",
+    "The 151 HIGH-to-MEDIUM rows are a construct/evidence-gate migration, not a transcription or semantic change.",
+    "R679 review annotations remain review-only and do not adopt aliases, parser candidates, or source readings.",
+    "Aligned source layers are dependent computational layers, not independent epigraphic witnesses.",
+    "No p-value contributes to a line-confidence label.",
+    "No reading, sign value, gloss, grammar, attachment, translation, hypothesis, or language affiliation is promoted."
+  ],
+  "hypotheses": {
+    "enabled": 0,
+    "total": 610
+  },
+  "invariants": {
+    "all_hypotheses_disabled": true,
+    "all_r680_display_source_refs_preserved": true,
+    "canonical_translation_write_attempts": 0,
+    "exact_line_key_bijection": true,
+    "exact_slot_review_key_bijection": true,
+    "lexical_evidence_refs_empty": true,
+    "lexical_semantics_all_none": true,
+    "other_axes_byte_equivalent": true,
+    "r679_science_recomputed": false,
+    "semantic_mutations": 0,
+    "source_write_attempts": 0,
+    "translation_or_value_promotions": 0
+  },
+  "lexical_firewall": {
+    "lexical_semantics_counts": {
+      "NONE": 3913
+    },
+    "typed_lexical_evidence_refs": 0
+  },
+  "lineation_axis_migration": {
+    "active_construct": "R681_ENCODED_ORDINAL_LINEATION",
+    "active_counts": {
+      "HIGH": 192,
+      "MEDIUM": 980,
+      "NONE": 2741
+    },
+    "active_physical_line_placement_fields": 0,
+    "classification": "CONSTRUCT_AND_EVIDENCE_GATE_MIGRATION_NOT_TRANSCRIPTION_OR_SEMANTIC_CHANGE",
+    "construct_and_evidence_gate_high_to_medium": 151,
+    "evidence_class_counts": {
+      "ALL_EVENTS_SAME_ORDINAL_INDEX_BOTH_LAYERS": 192,
+      "ENCODED_ORDINAL_LINEATION_CONFLICT": 829,
+      "NO_INFORMATIVE_ENCODED_ORDINAL_COMPARISON": 2741,
+      "PARTIAL_OR_SINGLE_LAYER_SAME_ORDINAL_INDEX": 151
+    },
+    "legacy_construct": "R678_PHYSICAL_LINE_PLACEMENT",
+    "legacy_counts": {
+      "HIGH": 343,
+      "MEDIUM": 829,
+      "NONE": 2741
+    },
+    "legacy_r678_interfaces": 3913,
+    "line_keys": 3913,
+    "migration_class_counts": {
+      "CONSTRUCT_AND_EVIDENCE_GATE_MIGRATION_HIGH_TO_MEDIUM": 151,
+      "CONSTRUCT_RENAME_ONLY_LEVEL_UNCHANGED": 3762
+    },
+    "r679_r680_line_key_bijection": true
+  },
+  "manifest": {
+    "direct_inputs": {
+      "analysis/r680_display_span_provenance.py": {
+        "sha256": "2b3b22ab73d5a34671befd5f25c16f065d052253b651e14e0c9d4c332fa90bbb"
+      },
+      "reports/r679/encoded_lineation_audit.tsv": {
+        "sha256": "c3e364ff4cbdc5bf4763a60fb8470b707ffbab33412e72634a77aa48661d0d00"
+      },
+      "reports/r679/source_family_alignment_calibration.json": {
+        "sha256": "31de71517f9fa537c37a63fa97258e8c2cfcd4f7fe418fafbc5ccabc1a1c6759"
+      },
+      "reports/r679/transcription_review_queue.tsv": {
+        "sha256": "d79aa0f4bd225c785ffd40bd622b0d34ad33379f9cdd1730646f591a2b76a1e7"
+      },
+      "reports/r680/display_span_provenance.tsv": {
+        "sha256": "8c850c8f6be1b2dbb9e9d3996c97c114faf6d9fc115e86313923bb89739b11f1"
+      },
+      "reports/r680/display_span_provenance_audit.json": {
+        "sha256": "6d9ab925e00a139fc2ba8867bf406cb1c4c506d14817765bb2c1177eac6520bb"
+      }
+    },
+    "generator": "analysis/r681_semantic_frame_v3.py",
+    "python": "3.12.13",
+    "r679_science_recomputed": false
+  },
+  "other_axes_preservation": {
+    "byte_equivalent": true,
+    "projection_sha256_after": "39b89aeb5c2bc4439838b4d678d565574f568e7411b3b9940a1ac4f12858c450",
+    "projection_sha256_before": "39b89aeb5c2bc4439838b4d678d565574f568e7411b3b9940a1ac4f12858c450"
+  },
+  "outputs": {
+    "artifact_audit": "artifacts/r681/semantic_frame_v3.audit",
+    "artifact_json": "artifacts/r681/semantic_frame_v3.json",
+    "artifact_markdown": "artifacts/r681/semantic_frame_v3.md",
+    "lineation_migration_tsv": "reports/r681/lineation_axis_migration.tsv",
+    "slot_review_tsv": "reports/r681/slot_review_overlay.tsv"
+  },
+  "population": {
+    "physical_lines": 3913,
+    "r664_alignment_events_including_source_only": 5045,
+    "records": 1721,
+    "source_only_events": 73,
+    "structural_slots": 5290
+  },
+  "question": "Can R679's evidence-gated encoded ordinal lineation and review-only apparatus be exposed in an R680-preserving semantic-frame v3 interface?",
+  "r679_slot_review_overlay": {
+    "automatic_changes": 0,
+    "exact_r677_review_key_bijection": true,
+    "identity_validation": {
+      "artifact_matches": 157,
+      "errors": 0,
+      "line_event_membership_matches": 157,
+      "ordered_r677_event_pair_matches": 157,
+      "role_matches": 157,
+      "surface_matches": 157
+    },
+    "review_class_counts": {
+      "REVIEW_APPARATUS_PARSER_SUFFIX_CANDIDATE": 2,
+      "REVIEW_ENCODING_ALIAS_CANDIDATE": 48,
+      "REVIEW_SOURCE_FAMILY_CONSENSUS_VS_BASELINE": 45,
+      "REVIEW_THREE_WAY_SOURCE_DIVERGENCE": 1,
+      "REVIEW_UNCERTAINTY_COVERAGE_MARKER_ONLY": 54,
+      "REVIEW_WORD_BOUNDARY_ONLY": 7
+    },
+    "rows": 157,
+    "scope_counts": {
+      "TRANSCRIPTION_OR_APPARATUS_REVIEW_ONLY": 157
+    },
+    "semantic_mutations": 0,
+    "vs_suffix_candidate_rows": 2
+  },
+  "r680_display_source_preservation": {
+    "linked_refs": 897,
+    "match_granularity_counts": {
+      "BOUNDARY_SPAN": 3,
+      "MIXED_WHOLE_TOKEN_AND_BOUNDARY_SPAN": 1,
+      "NONE": 93,
+      "WHOLE_TOKEN": 800
+    },
+    "ordered_r664_event_match_kinds_preserved": true,
+    "preserved_exactly": true,
+    "projection_sha256_after": "ad1697b48d0c2f251a36c3b8d8fc0c22572c33cf7670fd0378ac413225dc6810",
+    "projection_sha256_before": "ad1697b48d0c2f251a36c3b8d8fc0c22572c33cf7670fd0378ac413225dc6810",
+    "status_counts": {
+      "ALIGNED_BOUNDARY_SPAN_REVIEW": 3,
+      "ALIGNED_EXACT_SIGN_SEQUENCE": 91,
+      "BASELINE_ONLY_NOT_ASSESSED": 662,
+      "NO_TOKEN_LEVEL_COMPARISON_NOT_ASSESSED": 93,
+      "VARIANT_REVIEW": 48
+    }
+  },
+  "reversible_gates": {
+    "r678_preserved": true,
+    "r678_sha256_after_stripping_r681_and_display_refs": "507bb44c79ea1e2d47f57332ab5a21cdb8f4e3d10e2fd4d25950f37d885ccaf0",
+    "r678_sha256_expected": "507bb44c79ea1e2d47f57332ab5a21cdb8f4e3d10e2fd4d25950f37d885ccaf0",
+    "r680_augmented_preserved": true,
+    "r680_augmented_sha256_after_stripping_r681": "23571726bd2792d27d02a28c79b89fb2995891fc747aab40f38274bd8035402b",
+    "r680_augmented_sha256_before": "23571726bd2792d27d02a28c79b89fb2995891fc747aab40f38274bd8035402b"
+  },
+  "round": "r681",
+  "schema_version": "r681-1",
+  "source_layer_context": {
+    "aligned_layers_are_independent_epigraphic_witnesses": false,
+    "independent_epigraphic_witnesses_directly_inspected": 0,
+    "restricted_permutation_feeds_line_confidence": false,
+    "restricted_permutation_is_diagnostic_only": true,
+    "source_ancestry_exact_r679": true,
+    "source_layer_dependence_exact_r679": true
+  },
+  "status": "EVIDENCE_FIRST_SEMANTIC_FRAME_V3_NOT_DECIPHERMENT"
+}

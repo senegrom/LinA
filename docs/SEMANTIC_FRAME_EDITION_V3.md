@@ -1,0 +1,96 @@
+# Evidence-first semantic-frame edition v3 schema
+
+Schema `r681-1` is an additive/reversible interface migration over the final
+R680 augmented R678 edition. It is not a translation or decipherment schema.
+The closed machine-readable contract is
+`docs/schemas/r681_semantic_frame_v3.schema.json`; every generated object is
+validated with unknown properties rejected.
+
+## Root fields
+
+- `round`: `r681`.
+- `schema_version`: `r681-1`.
+- `status`: `EVIDENCE_FIRST_SEMANTIC_FRAME_V3_NOT_DECIPHERMENT`.
+- `r681_manifest`: pinned direct inputs, the R680 augmented projection hash,
+  generator, Python version, and `r679_science_recomputed: false`.
+- `source_layer_context.source_ancestry`: an exact copy of checked R679
+  ancestry.
+- `source_layer_context.source_layer_dependence`: an exact copy of checked
+  R679 dependence results.
+- `source_layer_context.restricted_permutation_feeds_line_confidence`: always
+  `false`. The diagnostic p-value is never a line-confidence input.
+- `legacy_r680_overlay_identity`: the three root identity values needed for
+  exact reversal to the R680 augmented projection.
+
+The root context states that aligned layers are not independent epigraphic
+witnesses and that zero independent epigraphic witnesses were directly
+inspected.
+
+## Active lineation axis
+
+`line.confidence.physical_line_placement` is not active in v3. Its replacement
+is:
+
+```json
+"encoded_ordinal_lineation": "HIGH | MEDIUM | NONE"
+```
+
+Its typed `line.confidence_basis.encoded_ordinal_lineation` contains:
+
+- `source_round` and `r679_id`;
+- `construct` and `policy`;
+- `evidence_class` and `migration_class`;
+- exact R679 construct description, prior R678 label, and R679 recommended
+  interface action;
+- `artifact_id`, integer event/source-pair counts, source pairs, line
+  relations, and event IDs;
+- explicit false/zero independent-witness fields;
+- `restricted_permutation_diagnostic_used_for_line_confidence: false`;
+- `content_and_damage_fields_consulted: false` and `automatic_change: false`;
+- a meaning limited to encoded ordinal line indexes, not direct physical
+  placement.
+
+Every line preserves the removed R678 value and basis exactly:
+
+```json
+"legacy_r678_interface": {
+  "source_round": "r678",
+  "status": "PROVENANCE_ONLY_SUPERSEDED_CONSTRUCT",
+  "confidence": {"physical_line_placement": "..."},
+  "confidence_basis": {"physical_line_placement": {}}
+}
+```
+
+## Slot review overlay
+
+Only the exact 157 R677 `REVIEW_TRANSCRIPTION` slot keys have
+`slot.r679_review`. Each object contains:
+
+- `review_id`, `source_round`, and `review_class`;
+- `raw_layer_pattern`, `nuisance_class`, and
+  `known_spine_residual_pattern`;
+- `alias_candidates` as a list;
+- `vs_suffix_candidate` as a boolean and
+  `vs_suffix_candidate_label` as a string or `null`;
+- an ordered two-item `event_ids` list and an event map keyed by aligned
+  source pair;
+- `artifact_id`;
+- `scope: TRANSCRIPTION_OR_APPARATUS_REVIEW_ONLY`;
+- `status: REVIEW_ONLY_NO_AUTOMATIC_CHANGE`;
+- `automatic_change: false` and `semantic_mutation_allowed: false`.
+
+Role, surface, artifact, and event IDs are validated against both R677 and the
+R680 edition before attachment. Slots outside the 157-key set do not carry the
+field.
+
+## Preserved fields and reversal
+
+All final `display_source_refs`, including ordered
+`r664_event_match_kinds`, remain byte-equivalent. Sign content, structure,
+attachment, lexical semantics, completeness, diplomatic data, structural
+roles/surfaces, evidence rendering, R677 annotations, hypotheses, and all
+other scientific fields remain equivalent under the registered projection.
+
+Removing R681 fields and restoring the provenance-only R678 axis reproduces
+the exact R680 augmented canonical JSON hash. Removing
+`slot.display_source_refs` after that reproduces the exact rebuilt R678 hash.
