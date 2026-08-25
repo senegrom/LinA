@@ -1,0 +1,199 @@
+{
+  "canonical_translation_sentinel": {
+    "path": "CORPUS_TRANSLATION.md",
+    "sha256_after": "71d0240b7e9113e80c3b53825894d0c2910718c5318602fac91c9c02b8fb2383",
+    "sha256_before": "71d0240b7e9113e80c3b53825894d0c2910718c5318602fac91c9c02b8fb2383",
+    "unchanged": true
+  },
+  "claim_ceiling": [
+    "A display source reference proves only which pinned diplomatic token span a renderer label came from.",
+    "It does not prove that a conventional English catalogue label is a lexeme, meaning, or sign value.",
+    "R664 exact status is agreement among aligned source layers, not independent epigraphic confirmation.",
+    "No reading, gloss, grammar, attachment, translation, hypothesis, or language affiliation is promoted."
+  ],
+  "coverage": {
+    "display_class_counts": {
+      "CONVENTIONAL_SIGN_LABEL_REQUIRES_SOURCE_LINK": 546,
+      "FUNCTIONAL_OPERATOR_LABEL_NOT_LEXEME": 55,
+      "STRUCTURAL_CATEGORY_LABEL_NOT_LEXEME": 296
+    },
+    "distinct_source_spans": 888,
+    "intended_personnel_component_shared_spans": 9,
+    "linked_lines": 849,
+    "linked_slots": 897,
+    "mapping_rule_counts": {
+      "COMPOUND_COMPONENT_TOKEN": 9,
+      "CONVENTIONAL_TOKEN_FAMILY": 546,
+      "EXACT_TOKEN_IDENTITY": 259,
+      "HOST_TOKEN_INVERSE_DISPLAY_NORMALIZATION": 28,
+      "REGISTERED_OPERATOR_TOKEN": 55
+    },
+    "other_shared_source_spans": 0,
+    "r678_lexical_line_keys": 849,
+    "r678_lexical_line_keys_match_exactly": true,
+    "raw_baseline_token_matches": 897,
+    "raw_baseline_token_mismatches": 0,
+    "refs_per_linked_slot": {
+      "ONE": 897
+    },
+    "resolution_counts": {
+      "ORDINAL_BIJECTION": 2,
+      "UNIQUE": 895
+    },
+    "shared_source_spans": 9,
+    "span_relation_counts": {
+      "COMPONENT_OF": 9,
+      "WHOLE_TOKEN": 888
+    },
+    "unlinked_eligible_slots": 0
+  },
+  "hypotheses": {
+    "enabled": 0,
+    "total": 610
+  },
+  "invariants": {
+    "all_849_cleared_lines_covered": true,
+    "all_display_spans_match_raw_baseline_tokens": true,
+    "all_eligible_slots_linked": true,
+    "all_hypotheses_disabled": true,
+    "canonical_translation_write_attempts": 0,
+    "event_match_granularity_is_explicit": true,
+    "exact_status_pair_count_is_89_two_plus_2_one": true,
+    "exactly_one_ref_per_linked_slot": true,
+    "lexical_evidence_refs_remain_empty": true,
+    "lexical_semantics_all_none": true,
+    "only_intended_source_span_sharing": true,
+    "r678_lexical_line_keys_match_exactly": true,
+    "r678_projection_preserved": true,
+    "semantic_mutations": 0
+  },
+  "lexical_firewall": {
+    "display_refs_count_as_lexical_evidence": false,
+    "lexical_semantics_counts": {
+      "NONE": 3913
+    },
+    "typed_lexical_evidence_refs": 0
+  },
+  "manifest": {
+    "direct_inputs": {
+      "analysis/r678_semantic_frame_v2.py": {
+        "sha256": "415ac5d4f81e7964a79ca42ad74788f53b59bf27a9987b0e261c48f2a14f73b1"
+      },
+      "data/lineara.xyz/LinearAInscriptions.json": {
+        "sha256": "cb3353688126f77f7f7af3059afed7cd582920fc03926b332057c639c333e660"
+      },
+      "reports/r664/source_critical_alignment.json": {
+        "sha256": "7311e5484c6654a0c33e4850308cbaa7646c8dcaafdb65163fa0dded185c63c5"
+      },
+      "reports/r678/interface_changes.tsv": {
+        "sha256": "fce05540af47f30e295d51f5636f54004175a7f85f70e06fe580da638aa2fbfa"
+      },
+      "reports/r678/semantic_frame_v2_audit.json": {
+        "sha256": "fb9201ac5b42783ffbf41a2783779ce749c085abb6d9e92cac18719ab04f6a05"
+      }
+    },
+    "generator": "analysis/r680_display_span_provenance.py",
+    "python": "3.12.13",
+    "r678_transitive_manifest": {
+      "r665": {
+        "generator": {
+          "path": "analysis/r665_semantic_frame_edition.py",
+          "sha256": "a7ff2bde833e7b5952309381c20d4cc265a61986b073f4dd632b040e4c9df3c3"
+        },
+        "schema_version": "r665-1"
+      },
+      "r674": {
+        "generator": {
+          "path": "analysis/r674_semantic_claim_provenance.py",
+          "sha256": "a2e274235d5f03e07c58675c9aa470b32a9dfc3764103dfa721fba78e67e2c7d"
+        },
+        "ledger": {
+          "path": "reports/r674/lexical_provenance_ledger.tsv",
+          "sha256": "205d6632e6b79177cd2d35028970e2d8a5a7dc2d9294483afc05878a41fc629b"
+        },
+        "report": {
+          "path": "reports/r674/semantic_claim_provenance.json",
+          "sha256": "d1300eb0e42f82ecf7b3c55249adb73278ae47f3813ea6b992234b653112818c"
+        }
+      },
+      "r676": {
+        "generator": {
+          "path": "analysis/r676_transcription_confidence_audit.py",
+          "sha256": "020f5ae8f4bc257699c920bde2e5b543223cd8e124b07764e63b0a63fa893cc2"
+        },
+        "ledger": {
+          "path": "reports/r676/transcription_confidence_ledger.tsv",
+          "sha256": "b5ae8276dfbfc1ffed7d852c162510463ff4a90dee896455a9ed07ce48a39ee1"
+        },
+        "report": {
+          "path": "reports/r676/transcription_confidence_audit.json",
+          "sha256": "6ae072b020185c7bd6e8008d11d0104094acdfd4fa36fb9992b247db40c9fb1b"
+        }
+      },
+      "r677": {
+        "line_tsv": {
+          "path": "reports/r677/structural_line_alignment.tsv",
+          "sha256": "a13b27ffb100716b1dcff610918c5eacaed7d188f38ac4862e68eb5d8fc115f5"
+        },
+        "report": {
+          "path": "reports/r677/cross_witness_structural_invariance.json",
+          "sha256": "34ab1064f6eb5897c5c54f331000b7c5123f5a3d22bff6e4852b1a340e16001f"
+        },
+        "slot_tsv": {
+          "path": "reports/r677/structural_slot_alignment.tsv",
+          "sha256": "8d370195493c6403c7e1c7c8ee07d218ef5fbda44a22bc2c2714153d2e5b5db4"
+        },
+        "status": "LOADED_FULL"
+      }
+    }
+  },
+  "population": {
+    "eligible_display_slots": 897,
+    "physical_lines": 3913,
+    "r674_cleared_lines": 849,
+    "records": 1721,
+    "structural_slots": 5290
+  },
+  "question": "Can every relevant R678 display label be linked to exactly one diplomatic source span without creating lexical evidence or changing R678?",
+  "r678_additive_projection": {
+    "preserved": true,
+    "r678_sha256_after_removing_r680_fields": "507bb44c79ea1e2d47f57332ab5a21cdb8f4e3d10e2fd4d25950f37d885ccaf0",
+    "r678_sha256_before": "507bb44c79ea1e2d47f57332ab5a21cdb8f4e3d10e2fd4d25950f37d885ccaf0",
+    "r680_augmented_sha256": "23571726bd2792d27d02a28c79b89fb2995891fc747aab40f38274bd8035402b",
+    "removed_field": "slot.display_source_refs"
+  },
+  "round": "r680",
+  "schema_version": "r680-1",
+  "source_comparison": {
+    "aligned_layers_are_not_independent_epigraphic_witnesses": true,
+    "any_boundary_span_event_slots": 4,
+    "any_whole_token_event_slots": 801,
+    "exact_status_source_pair_count_distribution": {
+      "1": 2,
+      "2": 89
+    },
+    "exclusive_match_kind_counts": {
+      "BOUNDARY_SPAN": 3,
+      "MIXED_WHOLE_TOKEN_AND_BOUNDARY_SPAN": 1,
+      "NONE": 93,
+      "WHOLE_TOKEN": 800
+    },
+    "line_events_but_no_target_ref_match_slots": 0,
+    "line_level_event_id_slots_retired_as_status_endpoint": 804,
+    "line_level_presence_is_not_token_specific": true,
+    "mixed_whole_token_and_boundary_span_event_slots": 1,
+    "no_line_event_slots": 93,
+    "policy": "whole-token R664 comparisons require exact baseline surface, document, and baseline word index; JOIN/SPLIT comparisons may match a target reference inside a multi-token baseline span and remain ALIGNED_BOUNDARY_SPAN_REVIEW, never whole-token exact; explicit BASELINE_ONLY and no token-level comparison are separate not-assessed statuses; mixed whole-token/boundary event sets remain explicit; sign conflict/substitution controls their VARIANT_REVIEW status",
+    "pure_boundary_span_event_slots": 3,
+    "pure_whole_token_event_slots": 800,
+    "status_counts": {
+      "ALIGNED_BOUNDARY_SPAN_REVIEW": 3,
+      "ALIGNED_EXACT_SIGN_SEQUENCE": 91,
+      "BASELINE_ONLY_NOT_ASSESSED": 662,
+      "NO_TOKEN_LEVEL_COMPARISON_NOT_ASSESSED": 93,
+      "VARIANT_REVIEW": 48
+    },
+    "target_ref_event_slots": 804
+  },
+  "status": "TYPED_DISPLAY_SPAN_PROVENANCE_NOT_LEXICAL_EVIDENCE"
+}
