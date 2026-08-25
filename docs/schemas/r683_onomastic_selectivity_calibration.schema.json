@@ -1,0 +1,488 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/senegrom/LinA/docs/schemas/r683_onomastic_selectivity_calibration.schema.json",
+  "title": "R683 orthography-preserving onomastic-selectivity calibration",
+  "description": "Closed contract for the standalone R683 calibration report. R683 does not extend or mutate the R682 semantic-frame edition.",
+  "type": "object",
+  "required": [
+    "round",
+    "status",
+    "output_contract",
+    "question",
+    "manifest",
+    "r682_rebuild",
+    "population",
+    "source_robustness",
+    "expressible_pool",
+    "hypergeometric_sensitivities",
+    "orthography_preserving_permutation",
+    "physical_artifact_site_holdout",
+    "outputs",
+    "firewall",
+    "claim_ceiling"
+  ],
+  "properties": {
+    "round": {"const": "r683"},
+    "status": {"const": "ONOMASTIC_SELECTIVITY_NOT_DETECTED_NO_READING_PROMOTION"},
+    "output_contract": {"const": "STANDALONE_REPORT_ONLY_NO_SEMANTIC_FRAME_OVERLAY"},
+    "question": {"type": "string", "minLength": 1},
+    "manifest": {"$ref": "#/$defs/manifest"},
+    "r682_rebuild": {"$ref": "#/$defs/r682Rebuild"},
+    "population": {"$ref": "#/$defs/population"},
+    "source_robustness": {"$ref": "#/$defs/sourceRobustness"},
+    "expressible_pool": {"$ref": "#/$defs/expressiblePool"},
+    "hypergeometric_sensitivities": {"$ref": "#/$defs/hypergeometricSensitivities"},
+    "orthography_preserving_permutation": {"$ref": "#/$defs/permutationCalibration"},
+    "physical_artifact_site_holdout": {"$ref": "#/$defs/siteHoldout"},
+    "outputs": {"$ref": "#/$defs/outputs"},
+    "firewall": {"$ref": "#/$defs/firewall"},
+    "claim_ceiling": {
+      "const": [
+        "A total-homograph excess is orthographic-map calibration, not lexical semantics.",
+        "A name-slot label is positional evidence, not a certified person or place.",
+        "Digitization agreement is robustness within one corpus, not independent replication.",
+        "No exact name homograph has cross-site Linear A validation.",
+        "No result promotes a reading, gloss, cognate, entity class, sign value, translation, or affiliation."
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "nonnegativeInteger": {"type": "integer", "minimum": 0},
+    "probability": {"type": "number", "minimum": 0, "maximum": 1},
+    "exactPin": {
+      "type": "object",
+      "required": ["sha256", "policy"],
+      "properties": {
+        "sha256": {"$ref": "#/$defs/sha256"},
+        "policy": {"const": "EXACT_BYTES"}
+      },
+      "additionalProperties": false
+    },
+    "canonicalPin": {
+      "type": "object",
+      "required": ["sha256", "policy"],
+      "properties": {
+        "sha256": {"$ref": "#/$defs/sha256"},
+        "policy": {"const": "EXACT_OR_ONE_EXTRA_TERMINAL_LF_CANONICALIZED"}
+      },
+      "additionalProperties": false
+    },
+    "r682ExactPins": {
+      "type": "object",
+      "required": [
+        "CORPUS_TRANSLATION.md",
+        "analysis/r682_typed_onomastic_evidence.py",
+        "analysis/r682_typed_onomastic_evidence_results.txt",
+        "reports/r644/homograph_screen.json",
+        "reports/r682/onomastic_evidence_refs.tsv",
+        "reports/r682/semantic_frame_v3_onomastic_audit.json",
+        "reports/r682/typed_onomastic_catalogue.json"
+      ],
+      "properties": {
+        "CORPUS_TRANSLATION.md": {"$ref": "#/$defs/exactPin"},
+        "analysis/r682_typed_onomastic_evidence.py": {"$ref": "#/$defs/exactPin"},
+        "analysis/r682_typed_onomastic_evidence_results.txt": {"$ref": "#/$defs/exactPin"},
+        "reports/r644/homograph_screen.json": {"$ref": "#/$defs/exactPin"},
+        "reports/r682/onomastic_evidence_refs.tsv": {"$ref": "#/$defs/exactPin"},
+        "reports/r682/semantic_frame_v3_onomastic_audit.json": {"$ref": "#/$defs/exactPin"},
+        "reports/r682/typed_onomastic_catalogue.json": {"$ref": "#/$defs/exactPin"}
+      },
+      "additionalProperties": false
+    },
+    "r682CanonicalExternalManifest": {
+      "type": "object",
+      "required": [
+        "data/external/zolden/divergences.tsv",
+        "data/external/zolden/errata_lineara_v1.tsv",
+        "data/external/zolden/lb2_lexicon.tsv",
+        "data/external/zolden/lb2_name_slots.tsv",
+        "data/external/zolden/lb_lexicon.tsv",
+        "data/external/zolden/lb_name_slots.tsv"
+      ],
+      "properties": {
+        "data/external/zolden/divergences.tsv": {"$ref": "#/$defs/canonicalPin"},
+        "data/external/zolden/errata_lineara_v1.tsv": {"$ref": "#/$defs/canonicalPin"},
+        "data/external/zolden/lb2_lexicon.tsv": {"$ref": "#/$defs/canonicalPin"},
+        "data/external/zolden/lb2_name_slots.tsv": {"$ref": "#/$defs/canonicalPin"},
+        "data/external/zolden/lb_lexicon.tsv": {"$ref": "#/$defs/canonicalPin"},
+        "data/external/zolden/lb_name_slots.tsv": {"$ref": "#/$defs/canonicalPin"}
+      },
+      "additionalProperties": false
+    },
+    "manifest": {
+      "type": "object",
+      "required": [
+        "r682_exact_pins",
+        "r682_canonical_external_manifest",
+        "generator",
+        "runtime_contract"
+      ],
+      "properties": {
+        "r682_exact_pins": {"$ref": "#/$defs/r682ExactPins"},
+        "r682_canonical_external_manifest": {"$ref": "#/$defs/r682CanonicalExternalManifest"},
+        "generator": {"const": "analysis/r683_onomastic_selectivity_calibration.py"},
+        "runtime_contract": {"const": "PYTHON_STDLIB_ONLY_DETERMINISTIC_SPLITMIX64"}
+      },
+      "additionalProperties": false
+    },
+    "r682Rebuild": {
+      "type": "object",
+      "required": [
+        "checked_outputs_reproduced_exactly",
+        "r682_edition_mutated",
+        "r683_overlay_fields_added",
+        "edition_canonical_sha256",
+        "audit_canonical_sha256",
+        "catalogue_canonical_sha256",
+        "reference_rows",
+        "lexical_semantics_none",
+        "lexical_evidence_refs",
+        "combined_hypotheses_total",
+        "combined_hypotheses_enabled"
+      ],
+      "properties": {
+        "checked_outputs_reproduced_exactly": {"const": true},
+        "r682_edition_mutated": {"const": false},
+        "r683_overlay_fields_added": {"const": 0},
+        "edition_canonical_sha256": {"const": "3568181ca11c3ca06efebb10a8341a248d835fa339678b9ad8f5ec6dfc4ed6e6"},
+        "audit_canonical_sha256": {"const": "d800c250395ce476ea7ccb489e7c9aea123057c8ea257d392e6d89d2486495a8"},
+        "catalogue_canonical_sha256": {"const": "e01c6a825b23f744aba67f8725edf2352f207625d47980dfbb7ea69c8783eb42"},
+        "reference_rows": {"const": 29},
+        "lexical_semantics_none": {"const": 3913},
+        "lexical_evidence_refs": {"const": 0},
+        "combined_hypotheses_total": {"const": 614},
+        "combined_hypotheses_enabled": {"const": 0}
+      },
+      "additionalProperties": false
+    },
+    "population": {
+      "type": "object",
+      "required": [
+        "la_eligible_types",
+        "la_observed_normalized_signs",
+        "lb_full_pool_ge_3_signs",
+        "lb_expressible_pool",
+        "lb_unexpressible_pool_excluded",
+        "exact_homographs",
+        "exact_name_union",
+        "exact_name_both_digitizations",
+        "exact_name_digitization_1_only",
+        "exact_name_digitization_2_only",
+        "exact_stable_neither"
+      ],
+      "properties": {
+        "la_eligible_types": {"const": 482},
+        "la_observed_normalized_signs": {"const": 54},
+        "lb_full_pool_ge_3_signs": {"const": 4166},
+        "lb_expressible_pool": {"const": 1835},
+        "lb_unexpressible_pool_excluded": {"const": 2331},
+        "exact_homographs": {"const": 13},
+        "exact_name_union": {"const": 6},
+        "exact_name_both_digitizations": {"const": 4},
+        "exact_name_digitization_1_only": {"const": 2},
+        "exact_name_digitization_2_only": {"const": 0},
+        "exact_stable_neither": {"const": 7}
+      },
+      "additionalProperties": false
+    },
+    "sourceRobustness": {
+      "type": "object",
+      "required": [
+        "same_lb_corpus_not_independent_epigraphic_witnesses",
+        "both_digitizations",
+        "digitization_1_only",
+        "digitization_2_only",
+        "interpretation"
+      ],
+      "properties": {
+        "same_lb_corpus_not_independent_epigraphic_witnesses": {"const": true},
+        "both_digitizations": {"const": ["i-ja-te", "i-ta-ja", "ki-da-ro", "pa-ra-ne"]},
+        "digitization_1_only": {"const": ["da-i-pi-ta", "ta-na-ti"]},
+        "digitization_2_only": {"const": []},
+        "interpretation": {"type": "string", "minLength": 1}
+      },
+      "additionalProperties": false
+    },
+    "expressiblePool": {
+      "type": "object",
+      "required": [
+        "definition",
+        "words",
+        "name_union",
+        "name_both",
+        "name_digitization_1",
+        "name_digitization_2",
+        "digitization_discordant",
+        "stable_neither"
+      ],
+      "properties": {
+        "definition": {"type": "string", "minLength": 1},
+        "words": {"const": 1835},
+        "name_union": {"const": 758},
+        "name_both": {"const": 493},
+        "name_digitization_1": {"const": 610},
+        "name_digitization_2": {"const": 641},
+        "digitization_discordant": {"const": 265},
+        "stable_neither": {"const": 1077}
+      },
+      "additionalProperties": false
+    },
+    "hypergeometricCell": {
+      "type": "object",
+      "required": ["N", "K_name", "n_homographs", "k_name", "p_one_sided_ge"],
+      "properties": {
+        "N": {"type": "integer", "minimum": 1},
+        "K_name": {"$ref": "#/$defs/nonnegativeInteger"},
+        "n_homographs": {"$ref": "#/$defs/nonnegativeInteger"},
+        "k_name": {"$ref": "#/$defs/nonnegativeInteger"},
+        "p_one_sided_ge": {"$ref": "#/$defs/probability"}
+      },
+      "additionalProperties": false
+    },
+    "discordanceExcludedHypergeometricCell": {
+      "type": "object",
+      "required": [
+        "N",
+        "K_name",
+        "n_homographs",
+        "k_name",
+        "excluded_discordant_pool_words",
+        "excluded_discordant_homographs",
+        "p_one_sided_ge"
+      ],
+      "properties": {
+        "N": {"type": "integer", "minimum": 1},
+        "K_name": {"$ref": "#/$defs/nonnegativeInteger"},
+        "n_homographs": {"$ref": "#/$defs/nonnegativeInteger"},
+        "k_name": {"$ref": "#/$defs/nonnegativeInteger"},
+        "excluded_discordant_pool_words": {"$ref": "#/$defs/nonnegativeInteger"},
+        "excluded_discordant_homographs": {"$ref": "#/$defs/nonnegativeInteger"},
+        "p_one_sided_ge": {"$ref": "#/$defs/probability"}
+      },
+      "additionalProperties": false
+    },
+    "hypergeometricSensitivities": {
+      "type": "object",
+      "required": [
+        "r644_full_union_legacy",
+        "expressible_union",
+        "expressible_both_treating_discordant_as_other",
+        "expressible_both_vs_stable_neither",
+        "expressible_digitization_1",
+        "expressible_digitization_2"
+      ],
+      "properties": {
+        "r644_full_union_legacy": {"$ref": "#/$defs/hypergeometricCell"},
+        "expressible_union": {"$ref": "#/$defs/hypergeometricCell"},
+        "expressible_both_treating_discordant_as_other": {"$ref": "#/$defs/hypergeometricCell"},
+        "expressible_both_vs_stable_neither": {"$ref": "#/$defs/discordanceExcludedHypergeometricCell"},
+        "expressible_digitization_1": {"$ref": "#/$defs/hypergeometricCell"},
+        "expressible_digitization_2": {"$ref": "#/$defs/hypergeometricCell"}
+      },
+      "additionalProperties": false
+    },
+    "signGroups": {
+      "type": "object",
+      "required": ["CVA", "CVE", "CVI", "CVO", "CVU", "VA", "VE", "VI", "VO", "VU"],
+      "properties": {
+        "CVA": {"const": ["DA", "JA", "KA", "MA", "NA", "PA", "PA₃", "QA", "RA", "RA₂", "SA", "TA", "TA₂", "WA", "ZA"]},
+        "CVE": {"const": ["DE", "JE", "KE", "ME", "NE", "QE", "RE", "SE", "TE"]},
+        "CVI": {"const": ["DI", "KI", "MI", "NI", "PI", "RI", "SI", "TI", "WI"]},
+        "CVO": {"const": ["KO", "PO", "RO", "TO"]},
+        "CVU": {"const": ["AU", "DU", "JU", "KU", "MU", "NU", "PU", "PU₂", "RU", "SU", "TU", "ZU"]},
+        "VA": {"const": ["A"]},
+        "VE": {"const": ["E"]},
+        "VI": {"const": ["I"]},
+        "VO": {"const": ["O"]},
+        "VU": {"const": ["U"]}
+      },
+      "additionalProperties": false
+    },
+    "testDefinitions": {
+      "type": "object",
+      "required": [
+        "total_homographs",
+        "union_selectivity",
+        "both_selectivity",
+        "digitization_1_selectivity",
+        "digitization_2_selectivity"
+      ],
+      "properties": {
+        "total_homographs": {"type": "string", "minLength": 1},
+        "union_selectivity": {"type": "string", "minLength": 1},
+        "both_selectivity": {"type": "string", "minLength": 1},
+        "digitization_1_selectivity": {"type": "string", "minLength": 1},
+        "digitization_2_selectivity": {"type": "string", "minLength": 1}
+      },
+      "additionalProperties": false
+    },
+    "permutationTest": {
+      "type": "object",
+      "required": [
+        "exceedances",
+        "permutations",
+        "p_add_one",
+        "wilson_95_lower",
+        "wilson_95_upper",
+        "observed_integer_score",
+        "score_denominator",
+        "observed_value",
+        "null_mean",
+        "null_q025",
+        "null_q500",
+        "null_q975",
+        "alternative"
+      ],
+      "properties": {
+        "exceedances": {"$ref": "#/$defs/nonnegativeInteger"},
+        "permutations": {"type": "integer", "minimum": 100000},
+        "p_add_one": {"$ref": "#/$defs/probability"},
+        "wilson_95_lower": {"$ref": "#/$defs/probability"},
+        "wilson_95_upper": {"$ref": "#/$defs/probability"},
+        "observed_integer_score": {"type": "integer"},
+        "score_denominator": {"type": "integer", "minimum": 1},
+        "observed_value": {"type": "number"},
+        "null_mean": {"type": "number"},
+        "null_q025": {"type": "number"},
+        "null_q500": {"type": "number"},
+        "null_q975": {"type": "number"},
+        "alternative": {"const": "GREATER_THAN_OR_EQUAL_TO_OBSERVED"}
+      },
+      "additionalProperties": false
+    },
+    "permutationTests": {
+      "type": "object",
+      "required": [
+        "total_homographs",
+        "union_selectivity",
+        "both_selectivity",
+        "digitization_1_selectivity",
+        "digitization_2_selectivity"
+      ],
+      "properties": {
+        "total_homographs": {"$ref": "#/$defs/permutationTest"},
+        "union_selectivity": {"$ref": "#/$defs/permutationTest"},
+        "both_selectivity": {"$ref": "#/$defs/permutationTest"},
+        "digitization_1_selectivity": {"$ref": "#/$defs/permutationTest"},
+        "digitization_2_selectivity": {"$ref": "#/$defs/permutationTest"}
+      },
+      "additionalProperties": false
+    },
+    "permutationCalibration": {
+      "type": "object",
+      "required": [
+        "permutations",
+        "seed_decimal",
+        "prng",
+        "shuffle",
+        "fixed_signs",
+        "permuted_signs",
+        "groups",
+        "preserved",
+        "test_definitions",
+        "tests",
+        "mc_interval",
+        "interpretation"
+      ],
+      "properties": {
+        "permutations": {"type": "integer", "minimum": 100000},
+        "seed_decimal": {"const": 682683},
+        "prng": {"const": "SPLITMIX64_SPECIFIED_IN_GENERATOR"},
+        "shuffle": {"const": "UNBIASED_REJECTION_SAMPLED_FISHER_YATES"},
+        "fixed_signs": {"const": ["A", "E", "I", "O", "U"]},
+        "permuted_signs": {"const": 49},
+        "groups": {"$ref": "#/$defs/signGroups"},
+        "preserved": {
+          "const": [
+            "word_length",
+            "vowel_sequence",
+            "repeated_sign_pattern",
+            "type_population",
+            "token_occurrences",
+            "records",
+            "physical_artifacts",
+            "sites"
+          ]
+        },
+        "test_definitions": {"$ref": "#/$defs/testDefinitions"},
+        "tests": {"$ref": "#/$defs/permutationTests"},
+        "mc_interval": {"const": "WILSON_95_PERCENT_ON_ADD_ONE_BINOMIAL_SAMPLE"},
+        "interpretation": {"type": "string", "minLength": 1}
+      },
+      "additionalProperties": false
+    },
+    "siteHoldout": {
+      "type": "object",
+      "required": [
+        "artifact_rule",
+        "exact_name_token_references",
+        "exact_name_physical_artifact_sum",
+        "exact_name_types_on_multiple_artifacts",
+        "stable_nonname_physical_artifact_sum",
+        "stable_nonname_types_on_multiple_artifacts",
+        "exact_name_types_with_cross_site_validation",
+        "all_exact_types_with_cross_site_validation",
+        "cross_site_name_denominator",
+        "classification",
+        "inference_policy"
+      ],
+      "properties": {
+        "artifact_rule": {"const": "strip terminal a/b only when preceded by a digit"},
+        "exact_name_token_references": {"const": 12},
+        "exact_name_physical_artifact_sum": {"const": 11},
+        "exact_name_types_on_multiple_artifacts": {"const": 3},
+        "stable_nonname_physical_artifact_sum": {"const": 8},
+        "stable_nonname_types_on_multiple_artifacts": {"const": 1},
+        "exact_name_types_with_cross_site_validation": {"const": 0},
+        "all_exact_types_with_cross_site_validation": {"const": 0},
+        "cross_site_name_denominator": {"const": 6},
+        "classification": {"const": "NO_CROSS_SITE_VALIDATION_FOR_ANY_EXACT_NAME_HOMOGRAPH"},
+        "inference_policy": {"const": "DESCRIPTIVE_ONLY_SMALL_N_AND_POST_SELECTION"}
+      },
+      "additionalProperties": false
+    },
+    "outputs": {
+      "type": "object",
+      "required": ["report", "types", "results"],
+      "properties": {
+        "report": {"const": "reports/r683/onomastic_selectivity_calibration.json"},
+        "types": {"const": "reports/r683/onomastic_selectivity_types.tsv"},
+        "results": {"const": "analysis/r683_onomastic_selectivity_calibration_results.txt"}
+      },
+      "additionalProperties": false
+    },
+    "firewall": {
+      "type": "object",
+      "required": [
+        "standalone_report_only",
+        "r682_edition_overlay_fields_added",
+        "lexical_evidence_added",
+        "semantic_mutations",
+        "readings_promoted",
+        "entity_classes_resolved",
+        "sign_values_promoted",
+        "translations_changed",
+        "hypotheses_enabled",
+        "source_writes",
+        "canonical_translation_writes"
+      ],
+      "properties": {
+        "standalone_report_only": {"const": true},
+        "r682_edition_overlay_fields_added": {"const": 0},
+        "lexical_evidence_added": {"const": 0},
+        "semantic_mutations": {"const": 0},
+        "readings_promoted": {"const": 0},
+        "entity_classes_resolved": {"const": 0},
+        "sign_values_promoted": {"const": 0},
+        "translations_changed": {"const": 0},
+        "hypotheses_enabled": {"const": 0},
+        "source_writes": {"const": 0},
+        "canonical_translation_writes": {"const": 0}
+      },
+      "additionalProperties": false
+    }
+  },
+  "$comment": "R683 is a closed standalone calibration report. It adds no root, line, slot, evidence-reference, or hypothesis field to the R682 edition."
+}
