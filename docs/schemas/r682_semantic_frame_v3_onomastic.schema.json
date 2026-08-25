@@ -1,0 +1,2942 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/senegrom/LinA/docs/schemas/r682_semantic_frame_v3_onomastic.schema.json",
+  "title": "R682 typed onomastic-evidence overlay on semantic-frame v3",
+  "type": "object",
+  "required": [
+    "round",
+    "schema_version",
+    "status",
+    "default_rendering",
+    "display_surface_notice",
+    "manifest",
+    "unmapped_source_critical_evidence",
+    "records",
+    "legacy_r680_overlay_identity",
+    "r681_manifest",
+    "source_layer_context",
+    "legacy_r681_overlay_identity",
+    "r682_manifest",
+    "onomastic_evidence_context",
+    "onomastic_evidence_catalogue",
+    "optional_person_place_hypotheses"
+  ],
+  "properties": {
+    "round": {
+      "const": "r682"
+    },
+    "schema_version": {
+      "const": "r682-1"
+    },
+    "status": {
+      "const": "TYPED_ONOMASTIC_EVIDENCE_NOT_LEXICAL_SEMANTICS"
+    },
+    "default_rendering": {
+      "const": "evidence_first_rendering"
+    },
+    "display_surface_notice": {
+      "type": "string",
+      "minLength": 1
+    },
+    "manifest": {
+      "$ref": "#/$defs/inheritedManifest"
+    },
+    "unmapped_source_critical_evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/unmappedEvidence"
+      }
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/record"
+      }
+    },
+    "legacy_r680_overlay_identity": {
+      "$ref": "#/$defs/legacyRootIdentity"
+    },
+    "r681_manifest": {
+      "$ref": "#/$defs/r681Manifest"
+    },
+    "source_layer_context": {
+      "$ref": "#/$defs/sourceLayerContext"
+    },
+    "legacy_r681_overlay_identity": {
+      "$ref": "#/$defs/r681Identity"
+    },
+    "r682_manifest": {
+      "$ref": "#/$defs/r682Manifest"
+    },
+    "onomastic_evidence_context": {
+      "$ref": "#/$defs/onomasticContext"
+    },
+    "onomastic_evidence_catalogue": {
+      "$ref": "#/$defs/editionCatalogue"
+    },
+    "optional_person_place_hypotheses": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "$ref": "#/$defs/optionalHypothesis"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "axisLabel": {
+      "enum": [
+        "HIGH",
+        "MEDIUM",
+        "LOW",
+        "NONE",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "eventId": {
+      "type": "string",
+      "pattern": "^R664-E[0-9]{6}$"
+    },
+    "fileRef": {
+      "type": "object",
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        }
+      },
+      "additionalProperties": false
+    },
+    "hashOnlyRef": {
+      "type": "object",
+      "required": [
+        "sha256"
+      ],
+      "properties": {
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        }
+      },
+      "additionalProperties": false
+    },
+    "roundFiles": {
+      "type": "object",
+      "required": [
+        "generator",
+        "report",
+        "ledger"
+      ],
+      "properties": {
+        "generator": {
+          "$ref": "#/$defs/fileRef"
+        },
+        "report": {
+          "$ref": "#/$defs/fileRef"
+        },
+        "ledger": {
+          "$ref": "#/$defs/fileRef"
+        }
+      },
+      "additionalProperties": false
+    },
+    "inheritedManifest": {
+      "type": "object",
+      "required": [
+        "r665",
+        "r674",
+        "r676",
+        "r677"
+      ],
+      "properties": {
+        "r665": {
+          "type": "object",
+          "required": [
+            "generator",
+            "schema_version"
+          ],
+          "properties": {
+            "generator": {
+              "$ref": "#/$defs/fileRef"
+            },
+            "schema_version": {
+              "const": "r665-1"
+            }
+          },
+          "additionalProperties": false
+        },
+        "r674": {
+          "$ref": "#/$defs/roundFiles"
+        },
+        "r676": {
+          "$ref": "#/$defs/roundFiles"
+        },
+        "r677": {
+          "type": "object",
+          "required": [
+            "status",
+            "report",
+            "slot_tsv",
+            "line_tsv"
+          ],
+          "properties": {
+            "status": {
+              "const": "LOADED_FULL"
+            },
+            "report": {
+              "$ref": "#/$defs/fileRef"
+            },
+            "slot_tsv": {
+              "$ref": "#/$defs/fileRef"
+            },
+            "line_tsv": {
+              "$ref": "#/$defs/fileRef"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "legacyRootIdentity": {
+      "type": "object",
+      "required": [
+        "round",
+        "schema_version",
+        "status"
+      ],
+      "properties": {
+        "round": {
+          "const": "r678"
+        },
+        "schema_version": {
+          "const": "r678-1"
+        },
+        "status": {
+          "const": "EVIDENCE_FIRST_SEMANTIC_FRAME_V2_NOT_DECIPHERMENT"
+        }
+      },
+      "additionalProperties": false
+    },
+    "r681Manifest": {
+      "type": "object",
+      "required": [
+        "direct_inputs",
+        "r680_augmented_projection_sha256",
+        "r679_science_recomputed",
+        "generator",
+        "python"
+      ],
+      "properties": {
+        "direct_inputs": {
+          "type": "object",
+          "required": [
+            "reports/r679/source_family_alignment_calibration.json",
+            "reports/r679/transcription_review_queue.tsv",
+            "reports/r679/encoded_lineation_audit.tsv",
+            "analysis/r680_display_span_provenance.py",
+            "reports/r680/display_span_provenance_audit.json",
+            "reports/r680/display_span_provenance.tsv"
+          ],
+          "properties": {
+            "reports/r679/source_family_alignment_calibration.json": {
+              "$ref": "#/$defs/hashOnlyRef"
+            },
+            "reports/r679/transcription_review_queue.tsv": {
+              "$ref": "#/$defs/hashOnlyRef"
+            },
+            "reports/r679/encoded_lineation_audit.tsv": {
+              "$ref": "#/$defs/hashOnlyRef"
+            },
+            "analysis/r680_display_span_provenance.py": {
+              "$ref": "#/$defs/hashOnlyRef"
+            },
+            "reports/r680/display_span_provenance_audit.json": {
+              "$ref": "#/$defs/hashOnlyRef"
+            },
+            "reports/r680/display_span_provenance.tsv": {
+              "$ref": "#/$defs/hashOnlyRef"
+            }
+          },
+          "additionalProperties": false
+        },
+        "r680_augmented_projection_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "r679_science_recomputed": {
+          "const": false
+        },
+        "generator": {
+          "const": "analysis/r681_semantic_frame_v3.py"
+        },
+        "python": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "sourceAncestry": {
+      "type": "object",
+      "required": [
+        "zolden_repository",
+        "zolden_commit",
+        "upstream_sources",
+        "classification",
+        "aligned_layers",
+        "independent_epigraphic_witnesses_directly_inspected"
+      ],
+      "properties": {
+        "zolden_repository": {
+          "type": "string",
+          "minLength": 1
+        },
+        "zolden_commit": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "upstream_sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "classification": {
+          "const": "DERIVED_COMPILATION_NOT_INDEPENDENT_EPIGRAPHIC_WITNESS"
+        },
+        "aligned_layers": {
+          "const": 3
+        },
+        "independent_epigraphic_witnesses_directly_inspected": {
+          "const": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "twoByTwoContingency": {
+      "type": "object",
+      "required": [
+        "neither_adverse",
+        "sigla_current_only_adverse",
+        "zolden_only_adverse",
+        "both_adverse"
+      ],
+      "properties": {
+        "neither_adverse": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sigla_current_only_adverse": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "zolden_only_adverse": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "both_adverse": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "both_adverse_same_source_sign_sequence": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "damageCell": {
+      "type": "object",
+      "required": [
+        "rows",
+        "substitutions",
+        "substitution_fraction"
+      ],
+      "properties": {
+        "rows": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "substitutions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "substitution_fraction": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "damagePair": {
+      "type": "object",
+      "required": [
+        "damaged",
+        "undamaged"
+      ],
+      "properties": {
+        "damaged": {
+          "$ref": "#/$defs/damageCell"
+        },
+        "undamaged": {
+          "$ref": "#/$defs/damageCell"
+        }
+      },
+      "additionalProperties": false
+    },
+    "restrictedPermutation": {
+      "type": "object",
+      "required": [
+        "name",
+        "exchangeability_block",
+        "exchangeable_strata",
+        "physical_artifacts",
+        "rows",
+        "observed_same_locus_adverse_overlap",
+        "conditional_null_expectation",
+        "null_mean",
+        "null_min",
+        "null_max",
+        "p_one_sided_overlap",
+        "simulations",
+        "seed",
+        "claim_ceiling"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "exchangeability_block": {
+          "type": "string",
+          "minLength": 1
+        },
+        "exchangeable_strata": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "physical_artifacts": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "rows": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "observed_same_locus_adverse_overlap": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "conditional_null_expectation": {
+          "type": "number"
+        },
+        "null_mean": {
+          "type": "number"
+        },
+        "null_min": {
+          "type": "integer"
+        },
+        "null_max": {
+          "type": "integer"
+        },
+        "p_one_sided_overlap": {
+          "type": "number",
+          "minimum": 0
+        },
+        "simulations": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "seed": {
+          "type": "integer"
+        },
+        "claim_ceiling": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "sourceLayerDependence": {
+      "type": "object",
+      "required": [
+        "population",
+        "token_contingency",
+        "artifact_any_adverse_contingency",
+        "pair_specific_damage_descriptives",
+        "restricted_permutation"
+      ],
+      "properties": {
+        "population": {
+          "type": "object",
+          "required": [
+            "one_to_one_exact_overlay_or_substitution_loci",
+            "physical_artifacts"
+          ],
+          "properties": {
+            "one_to_one_exact_overlay_or_substitution_loci": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "physical_artifacts": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "additionalProperties": false
+        },
+        "token_contingency": {
+          "$ref": "#/$defs/twoByTwoContingency"
+        },
+        "artifact_any_adverse_contingency": {
+          "$ref": "#/$defs/twoByTwoContingency"
+        },
+        "pair_specific_damage_descriptives": {
+          "type": "object",
+          "required": [
+            "warning",
+            "sigla_current_pair",
+            "zolden_pair"
+          ],
+          "properties": {
+            "warning": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sigla_current_pair": {
+              "$ref": "#/$defs/damagePair"
+            },
+            "zolden_pair": {
+              "$ref": "#/$defs/damagePair"
+            }
+          },
+          "additionalProperties": false
+        },
+        "restricted_permutation": {
+          "$ref": "#/$defs/restrictedPermutation"
+        }
+      },
+      "additionalProperties": false
+    },
+    "sourceLayerContext": {
+      "type": "object",
+      "required": [
+        "source_round",
+        "source_ancestry",
+        "source_layer_dependence",
+        "aligned_layers_are_independent_epigraphic_witnesses",
+        "independent_epigraphic_witnesses_directly_inspected",
+        "restricted_permutation_is_diagnostic_only",
+        "restricted_permutation_feeds_line_confidence"
+      ],
+      "properties": {
+        "source_round": {
+          "const": "r679"
+        },
+        "source_ancestry": {
+          "$ref": "#/$defs/sourceAncestry"
+        },
+        "source_layer_dependence": {
+          "$ref": "#/$defs/sourceLayerDependence"
+        },
+        "aligned_layers_are_independent_epigraphic_witnesses": {
+          "const": false
+        },
+        "independent_epigraphic_witnesses_directly_inspected": {
+          "const": 0
+        },
+        "restricted_permutation_is_diagnostic_only": {
+          "const": true
+        },
+        "restricted_permutation_feeds_line_confidence": {
+          "const": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "unmappedEvidence": {
+      "type": "object",
+      "required": [
+        "r664_record_key",
+        "line_no",
+        "event_ids"
+      ],
+      "properties": {
+        "r664_record_key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "line_no": {
+          "type": "null"
+        },
+        "event_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/eventId"
+          },
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "r677Review": {
+      "type": "object",
+      "required": [
+        "action",
+        "tri_stratum",
+        "artifact_id",
+        "scope",
+        "semantic_mutation_allowed"
+      ],
+      "properties": {
+        "action": {
+          "enum": [
+            "REVIEW_TRANSCRIPTION",
+            "NO_CHANGE_STABLE",
+            "NO_CHANGE_ABSTAIN",
+            "NO_CHANGE_EXCLUDED",
+            "ABSTAIN"
+          ]
+        },
+        "tri_stratum": {
+          "type": "string"
+        },
+        "artifact_id": {
+          "type": "string"
+        },
+        "scope": {
+          "const": "TRANSCRIPTION_REVIEW_ONLY"
+        },
+        "semantic_mutation_allowed": {
+          "const": false
+        },
+        "event_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/eventId"
+          },
+          "uniqueItems": true
+        },
+        "link_status": {
+          "type": "string"
+        },
+        "claim_provenance_code": {
+          "type": "string"
+        },
+        "provenance_code": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "displayClass": {
+      "enum": [
+        "CONVENTIONAL_SIGN_LABEL_REQUIRES_SOURCE_LINK",
+        "FUNCTIONAL_OPERATOR_LABEL_NOT_LEXEME",
+        "FUNCTIONAL_OR_HEADING_LABEL_NOT_LEXEME",
+        "STRUCTURAL_CATEGORY_LABEL_NOT_LEXEME",
+        "NON_LEXICAL_DISPLAY_SURFACE"
+      ]
+    },
+    "displaySourceRef": {
+      "type": "object",
+      "required": [
+        "provenance_id",
+        "kind",
+        "source_layer",
+        "source_path",
+        "token_index_1based",
+        "baseline_word_index_0based",
+        "transliteration_token",
+        "sign_token",
+        "mapping_rule",
+        "span_relation",
+        "resolution",
+        "ordinal_in_group_1based",
+        "group_size",
+        "r664_comparison_status",
+        "r664_span_match_kind",
+        "r664_event_match_kinds",
+        "r664_source_pair_count",
+        "r664_source_pairs",
+        "r664_event_ids",
+        "lexical_evidence",
+        "semantic_mutation_allowed"
+      ],
+      "properties": {
+        "provenance_id": {
+          "type": "string",
+          "pattern": "^R680-P[0-9]{6}$"
+        },
+        "kind": {
+          "const": "DISPLAY_SOURCE_SPAN_NOT_LEXICAL_EVIDENCE"
+        },
+        "source_layer": {
+          "const": "lineara_baseline"
+        },
+        "source_path": {
+          "const": "data/lineara.xyz/LinearAInscriptions.json"
+        },
+        "token_index_1based": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "baseline_word_index_0based": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "transliteration_token": {
+          "type": "string"
+        },
+        "sign_token": {
+          "type": "string"
+        },
+        "mapping_rule": {
+          "enum": [
+            "COMPOUND_COMPONENT_TOKEN",
+            "CONVENTIONAL_TOKEN_FAMILY",
+            "EXACT_TOKEN_IDENTITY",
+            "HOST_TOKEN_INVERSE_DISPLAY_NORMALIZATION",
+            "REGISTERED_OPERATOR_TOKEN"
+          ]
+        },
+        "span_relation": {
+          "enum": [
+            "WHOLE_TOKEN",
+            "COMPONENT_OF"
+          ]
+        },
+        "resolution": {
+          "enum": [
+            "UNIQUE",
+            "ORDINAL_BIJECTION"
+          ]
+        },
+        "ordinal_in_group_1based": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "group_size": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "r664_comparison_status": {
+          "enum": [
+            "ALIGNED_BOUNDARY_SPAN_REVIEW",
+            "ALIGNED_EXACT_SIGN_SEQUENCE",
+            "BASELINE_ONLY_NOT_ASSESSED",
+            "NO_TOKEN_LEVEL_COMPARISON_NOT_ASSESSED",
+            "VARIANT_REVIEW"
+          ]
+        },
+        "r664_span_match_kind": {
+          "enum": [
+            "BOUNDARY_SPAN",
+            "MIXED_WHOLE_TOKEN_AND_BOUNDARY_SPAN",
+            "NONE",
+            "WHOLE_TOKEN"
+          ]
+        },
+        "r664_event_match_kinds": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "BOUNDARY_SPAN",
+              "WHOLE_TOKEN"
+            ]
+          }
+        },
+        "r664_source_pair_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "r664_source_pairs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "r664_event_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/eventId"
+          },
+          "uniqueItems": true
+        },
+        "lexical_evidence": {
+          "const": false
+        },
+        "semantic_mutation_allowed": {
+          "const": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "r679Review": {
+      "type": "object",
+      "required": [
+        "review_id",
+        "source_round",
+        "review_class",
+        "raw_layer_pattern",
+        "nuisance_class",
+        "known_spine_residual_pattern",
+        "alias_candidates",
+        "vs_suffix_candidate",
+        "vs_suffix_candidate_label",
+        "event_ids",
+        "event_ids_by_aligned_pair",
+        "artifact_id",
+        "scope",
+        "status",
+        "automatic_change",
+        "semantic_mutation_allowed"
+      ],
+      "properties": {
+        "review_id": {
+          "type": "string",
+          "pattern": "^R679-Q[0-9]{6}$"
+        },
+        "source_round": {
+          "const": "r679"
+        },
+        "review_class": {
+          "enum": [
+            "REVIEW_APPARATUS_PARSER_SUFFIX_CANDIDATE",
+            "REVIEW_ENCODING_ALIAS_CANDIDATE",
+            "REVIEW_SOURCE_FAMILY_CONSENSUS_VS_BASELINE",
+            "REVIEW_THREE_WAY_SOURCE_DIVERGENCE",
+            "REVIEW_UNCERTAINTY_COVERAGE_MARKER_ONLY",
+            "REVIEW_WORD_BOUNDARY_ONLY"
+          ]
+        },
+        "raw_layer_pattern": {
+          "type": "string",
+          "minLength": 1
+        },
+        "nuisance_class": {
+          "type": "string",
+          "minLength": 1
+        },
+        "known_spine_residual_pattern": {
+          "type": "string",
+          "minLength": 1
+        },
+        "alias_candidates": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "vs_suffix_candidate": {
+          "type": "boolean"
+        },
+        "vs_suffix_candidate_label": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "event_ids": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "$ref": "#/$defs/eventId"
+          },
+          "uniqueItems": true
+        },
+        "event_ids_by_aligned_pair": {
+          "type": "object",
+          "required": [
+            "lineara_baseline__sigla_current",
+            "lineara_baseline__zolden_derived"
+          ],
+          "properties": {
+            "lineara_baseline__sigla_current": {
+              "$ref": "#/$defs/eventId"
+            },
+            "lineara_baseline__zolden_derived": {
+              "$ref": "#/$defs/eventId"
+            }
+          },
+          "additionalProperties": false
+        },
+        "artifact_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope": {
+          "const": "TRANSCRIPTION_OR_APPARATUS_REVIEW_ONLY"
+        },
+        "status": {
+          "const": "REVIEW_ONLY_NO_AUTOMATIC_CHANGE"
+        },
+        "automatic_change": {
+          "const": false
+        },
+        "semantic_mutation_allowed": {
+          "const": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "slot": {
+      "type": "object",
+      "required": [
+        "role",
+        "surface",
+        "basis",
+        "display_class",
+        "lexical_evidence_refs",
+        "r677_review",
+        "display_source_refs"
+      ],
+      "properties": {
+        "role": {
+          "type": "string",
+          "minLength": 1
+        },
+        "surface": {
+          "type": "string"
+        },
+        "basis": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence_rounds": {
+          "type": "string"
+        },
+        "display_class": {
+          "$ref": "#/$defs/displayClass"
+        },
+        "lexical_evidence_refs": {
+          "type": "array",
+          "maxItems": 0
+        },
+        "r677_review": {
+          "$ref": "#/$defs/r677Review"
+        },
+        "display_source_refs": {
+          "type": "array",
+          "maxItems": 1,
+          "items": {
+            "$ref": "#/$defs/displaySourceRef"
+          }
+        },
+        "r679_review": {
+          "$ref": "#/$defs/r679Review"
+        }
+      },
+      "additionalProperties": false
+    },
+    "confidence": {
+      "type": "object",
+      "required": [
+        "sign_content",
+        "encoded_ordinal_lineation",
+        "structure",
+        "attachment",
+        "lexical_semantics",
+        "completeness"
+      ],
+      "properties": {
+        "sign_content": {
+          "$ref": "#/$defs/axisLabel"
+        },
+        "encoded_ordinal_lineation": {
+          "enum": [
+            "HIGH",
+            "MEDIUM",
+            "NONE"
+          ]
+        },
+        "structure": {
+          "$ref": "#/$defs/axisLabel"
+        },
+        "attachment": {
+          "$ref": "#/$defs/axisLabel"
+        },
+        "lexical_semantics": {
+          "const": "NONE"
+        },
+        "completeness": {
+          "$ref": "#/$defs/axisLabel"
+        }
+      },
+      "additionalProperties": false
+    },
+    "inheritedAxisBasis": {
+      "type": "object",
+      "required": [
+        "policy",
+        "rationale"
+      ],
+      "properties": {
+        "policy": {
+          "const": "INHERITED_R665_NO_PROMOTION"
+        },
+        "rationale": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "signContentBasis": {
+      "type": "object",
+      "required": [
+        "policy",
+        "evidence_ceiling",
+        "evidence_class",
+        "legacy_label_cap",
+        "event_ids_in_diplomatic_field",
+        "meaning"
+      ],
+      "properties": {
+        "policy": {
+          "const": "R676_CONTENT_ONLY"
+        },
+        "evidence_ceiling": {
+          "enum": [
+            "HIGH",
+            "MEDIUM",
+            "LOW"
+          ]
+        },
+        "evidence_class": {
+          "type": "string",
+          "minLength": 1
+        },
+        "legacy_label_cap": {
+          "enum": [
+            "HIGH",
+            "MEDIUM",
+            "LOW"
+          ]
+        },
+        "event_ids_in_diplomatic_field": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "meaning": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "lexicalBasis": {
+      "type": "object",
+      "required": [
+        "policy",
+        "evidence_refs",
+        "generic_round_references_accepted",
+        "transcription_event_ids_accepted"
+      ],
+      "properties": {
+        "policy": {
+          "const": "NO_TYPED_LEXICAL_EVIDENCE"
+        },
+        "evidence_refs": {
+          "type": "array",
+          "maxItems": 0
+        },
+        "generic_round_references_accepted": {
+          "const": false
+        },
+        "transcription_event_ids_accepted": {
+          "const": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "encodedLineationBasis": {
+      "type": "object",
+      "required": [
+        "source_round",
+        "r679_id",
+        "construct",
+        "construct_description",
+        "policy",
+        "evidence_class",
+        "migration_class",
+        "prior_r678_label",
+        "r679_recommended_action",
+        "artifact_id",
+        "event_count",
+        "source_pair_count",
+        "source_pairs",
+        "line_relations",
+        "event_ids",
+        "aligned_layers_are_independent_epigraphic_witnesses",
+        "independent_epigraphic_witnesses_directly_inspected",
+        "restricted_permutation_diagnostic_used_for_line_confidence",
+        "content_and_damage_fields_consulted",
+        "automatic_change",
+        "meaning"
+      ],
+      "properties": {
+        "source_round": {
+          "const": "r679"
+        },
+        "r679_id": {
+          "type": "string",
+          "pattern": "^R679-L[0-9]{6}$"
+        },
+        "construct": {
+          "const": "ENCODED_ORDINAL_LINEATION_NOT_DIRECT_PHYSICAL_PLACEMENT"
+        },
+        "construct_description": {
+          "const": "encoded ordinal lineation agreement, not direct physical placement"
+        },
+        "policy": {
+          "const": "R679_STRICT_ENCODED_ORDINAL_LINEATION_EVIDENCE_GATE"
+        },
+        "evidence_class": {
+          "enum": [
+            "ALL_EVENTS_SAME_ORDINAL_INDEX_BOTH_LAYERS",
+            "ENCODED_ORDINAL_LINEATION_CONFLICT",
+            "NO_INFORMATIVE_ENCODED_ORDINAL_COMPARISON",
+            "PARTIAL_OR_SINGLE_LAYER_SAME_ORDINAL_INDEX"
+          ]
+        },
+        "migration_class": {
+          "enum": [
+            "CONSTRUCT_AND_EVIDENCE_GATE_MIGRATION_HIGH_TO_MEDIUM",
+            "CONSTRUCT_RENAME_ONLY_LEVEL_UNCHANGED"
+          ]
+        },
+        "prior_r678_label": {
+          "enum": [
+            "HIGH",
+            "MEDIUM",
+            "NONE"
+          ]
+        },
+        "r679_recommended_action": {
+          "enum": [
+            "RECOMMEND_HIGH_TO_MEDIUM_FOR_FUTURE_INTERFACE",
+            "RENAME_CONSTRUCT_ONLY_NO_LEVEL_CHANGE"
+          ]
+        },
+        "artifact_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "event_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "source_pair_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "source_pairs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "line_relations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "event_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/eventId"
+          },
+          "uniqueItems": true
+        },
+        "aligned_layers_are_independent_epigraphic_witnesses": {
+          "const": false
+        },
+        "independent_epigraphic_witnesses_directly_inspected": {
+          "const": 0
+        },
+        "restricted_permutation_diagnostic_used_for_line_confidence": {
+          "const": false
+        },
+        "content_and_damage_fields_consulted": {
+          "const": false
+        },
+        "automatic_change": {
+          "const": false
+        },
+        "meaning": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "confidenceBasis": {
+      "type": "object",
+      "required": [
+        "sign_content",
+        "encoded_ordinal_lineation",
+        "lexical_semantics",
+        "structure",
+        "attachment",
+        "completeness"
+      ],
+      "properties": {
+        "sign_content": {
+          "$ref": "#/$defs/signContentBasis"
+        },
+        "encoded_ordinal_lineation": {
+          "$ref": "#/$defs/encodedLineationBasis"
+        },
+        "lexical_semantics": {
+          "$ref": "#/$defs/lexicalBasis"
+        },
+        "structure": {
+          "$ref": "#/$defs/inheritedAxisBasis"
+        },
+        "attachment": {
+          "$ref": "#/$defs/inheritedAxisBasis"
+        },
+        "completeness": {
+          "$ref": "#/$defs/inheritedAxisBasis"
+        }
+      },
+      "additionalProperties": false
+    },
+    "physicalPlacementBasis": {
+      "type": "object",
+      "required": [
+        "policy",
+        "evidence_class",
+        "event_ids_in_diplomatic_field",
+        "content_and_damage_fields_consulted",
+        "meaning"
+      ],
+      "properties": {
+        "policy": {
+          "const": "R678_PLACEMENT_ONLY_FROM_R664_LINE_RELATION"
+        },
+        "evidence_class": {
+          "enum": [
+            "SAME_INDEX_PLACEMENT_EVIDENCE_PRESENT",
+            "LINEATION_DIFFERENCE_PRESENT",
+            "NO_INFORMATIVE_LINE_PLACEMENT_EVIDENCE"
+          ]
+        },
+        "event_ids_in_diplomatic_field": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "content_and_damage_fields_consulted": {
+          "const": false
+        },
+        "meaning": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "legacyR678Interface": {
+      "type": "object",
+      "required": [
+        "source_round",
+        "status",
+        "confidence",
+        "confidence_basis"
+      ],
+      "properties": {
+        "source_round": {
+          "const": "r678"
+        },
+        "status": {
+          "const": "PROVENANCE_ONLY_SUPERSEDED_CONSTRUCT"
+        },
+        "confidence": {
+          "type": "object",
+          "required": [
+            "physical_line_placement"
+          ],
+          "properties": {
+            "physical_line_placement": {
+              "enum": [
+                "HIGH",
+                "MEDIUM",
+                "NONE"
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "confidence_basis": {
+          "type": "object",
+          "required": [
+            "physical_line_placement"
+          ],
+          "properties": {
+            "physical_line_placement": {
+              "$ref": "#/$defs/physicalPlacementBasis"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "legacyR665Interface": {
+      "type": "object",
+      "required": [
+        "source_transcription",
+        "lexical_semantics",
+        "functional_rendering",
+        "conservative_paraphrase",
+        "confidence_rationale",
+        "status"
+      ],
+      "properties": {
+        "source_transcription": {
+          "enum": [
+            "HIGH",
+            "MEDIUM",
+            "LOW"
+          ]
+        },
+        "lexical_semantics": {
+          "$ref": "#/$defs/axisLabel"
+        },
+        "functional_rendering": {
+          "type": "string"
+        },
+        "conservative_paraphrase": {
+          "type": "string"
+        },
+        "confidence_rationale": {
+          "type": "object",
+          "required": [
+            "source_transcription",
+            "structure",
+            "attachment",
+            "lexical_semantics",
+            "completeness"
+          ],
+          "properties": {
+            "source_transcription": {
+              "type": "string"
+            },
+            "structure": {
+              "type": "string"
+            },
+            "attachment": {
+              "type": "string"
+            },
+            "lexical_semantics": {
+              "type": "string"
+            },
+            "completeness": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        },
+        "status": {
+          "const": "PROVENANCE_ONLY_NOT_DEFAULT_TRANSLATION"
+        }
+      },
+      "additionalProperties": false
+    },
+    "diplomatic": {
+      "type": "object",
+      "required": [
+        "transliteration",
+        "transliteration_tokens",
+        "signs",
+        "sign_tokens",
+        "basis",
+        "source_critical_event_ids",
+        "damage_and_uncertainty_preserved"
+      ],
+      "properties": {
+        "transliteration": {
+          "type": "string"
+        },
+        "transliteration_tokens": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "signs": {
+          "type": "string"
+        },
+        "sign_tokens": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "basis": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_critical_event_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/eventId"
+          },
+          "uniqueItems": true
+        },
+        "damage_and_uncertainty_preserved": {
+          "const": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "hypothesis": {
+      "type": "object",
+      "required": [
+        "kind",
+        "claim",
+        "source",
+        "status",
+        "enabled"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string"
+        },
+        "claim": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "enabled": {
+          "const": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "structuralFrame": {
+      "type": "object",
+      "required": [
+        "slots",
+        "cross_line_attachment",
+        "carried_context"
+      ],
+      "properties": {
+        "slots": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/slot"
+          }
+        },
+        "cross_line_attachment": {
+          "type": "string"
+        },
+        "carried_context": {
+          "type": "array",
+          "maxItems": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "line": {
+      "type": "object",
+      "required": [
+        "line_no",
+        "diplomatic",
+        "structural_frame",
+        "evidence_first_rendering",
+        "legacy_r665_interface",
+        "hypotheses",
+        "confidence",
+        "confidence_basis",
+        "inherited_grade",
+        "opaque_items",
+        "r677_review",
+        "legacy_r678_interface",
+        "onomastic_evidence_refs"
+      ],
+      "properties": {
+        "line_no": {},
+        "diplomatic": {
+          "$ref": "#/$defs/diplomatic"
+        },
+        "structural_frame": {
+          "$ref": "#/$defs/structuralFrame"
+        },
+        "evidence_first_rendering": {
+          "type": "string"
+        },
+        "legacy_r665_interface": {
+          "$ref": "#/$defs/legacyR665Interface"
+        },
+        "hypotheses": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/hypothesis"
+          }
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        },
+        "confidence_basis": {
+          "$ref": "#/$defs/confidenceBasis"
+        },
+        "inherited_grade": {},
+        "opaque_items": {
+          "type": "array"
+        },
+        "r677_review": {
+          "$ref": "#/$defs/r677Review"
+        },
+        "legacy_r678_interface": {
+          "$ref": "#/$defs/legacyR678Interface"
+        },
+        "onomastic_evidence_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/onomasticEvidenceRef"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "record": {
+      "type": "object",
+      "required": [
+        "inscription_id",
+        "document_source_critical_event_ids",
+        "lines"
+      ],
+      "properties": {
+        "inscription_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "site": {},
+        "support_header": {},
+        "register": {},
+        "genre": {},
+        "damage": {},
+        "inherited_document_confidence": {},
+        "document_source_critical_event_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/eventId"
+          },
+          "uniqueItems": true
+        },
+        "lines": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/line"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "stringArray": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "r681Identity": {
+      "type": "object",
+      "required": [
+        "round",
+        "schema_version",
+        "status"
+      ],
+      "properties": {
+        "round": {
+          "const": "r681"
+        },
+        "schema_version": {
+          "const": "r681-1"
+        },
+        "status": {
+          "const": "EVIDENCE_FIRST_SEMANTIC_FRAME_V3_NOT_DECIPHERMENT"
+        }
+      },
+      "additionalProperties": false
+    },
+    "pin": {
+      "type": "object",
+      "required": [
+        "sha256",
+        "acceptance"
+      ],
+      "properties": {
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "acceptance": {
+          "enum": [
+            "EXACT_BYTES",
+            "EXACT_OR_ONE_EXTRA_TERMINAL_LF_CANONICALIZED"
+          ]
+        },
+        "source_manifest": {
+          "const": "data/external/zolden/MANIFEST.sha256"
+        }
+      },
+      "additionalProperties": false
+    },
+    "directInputs": {
+      "type": "object",
+      "required": [
+        "analysis/r681_semantic_frame_v3.py",
+        "reports/r681/semantic_frame_v3_audit.json",
+        "reports/r681/lineation_axis_migration.tsv",
+        "reports/r681/slot_review_overlay.tsv",
+        "analysis/r644_lb_nameslot_homograph_screen.py",
+        "reports/r644/homograph_screen.json",
+        "analysis/r645_anchor_candidate_dossiers.py",
+        "reports/r645/candidate_dossiers.json",
+        "analysis/r654_consensus_translation_data.py",
+        "data/lineara.xyz/LinearAInscriptions.json",
+        "data/external/zolden/SOURCE.json",
+        "data/external/zolden/MANIFEST.sha256",
+        "data/external/zolden/divergences.tsv",
+        "data/external/zolden/errata_lineara_v1.tsv",
+        "data/external/zolden/lb_name_slots.tsv",
+        "data/external/zolden/lb2_name_slots.tsv",
+        "data/external/zolden/lb_lexicon.tsv",
+        "data/external/zolden/lb2_lexicon.tsv"
+      ],
+      "properties": {
+        "analysis/r681_semantic_frame_v3.py": {
+          "$ref": "#/$defs/pin"
+        },
+        "reports/r681/semantic_frame_v3_audit.json": {
+          "$ref": "#/$defs/pin"
+        },
+        "reports/r681/lineation_axis_migration.tsv": {
+          "$ref": "#/$defs/pin"
+        },
+        "reports/r681/slot_review_overlay.tsv": {
+          "$ref": "#/$defs/pin"
+        },
+        "analysis/r644_lb_nameslot_homograph_screen.py": {
+          "$ref": "#/$defs/pin"
+        },
+        "reports/r644/homograph_screen.json": {
+          "$ref": "#/$defs/pin"
+        },
+        "analysis/r645_anchor_candidate_dossiers.py": {
+          "$ref": "#/$defs/pin"
+        },
+        "reports/r645/candidate_dossiers.json": {
+          "$ref": "#/$defs/pin"
+        },
+        "analysis/r654_consensus_translation_data.py": {
+          "$ref": "#/$defs/pin"
+        },
+        "data/lineara.xyz/LinearAInscriptions.json": {
+          "$ref": "#/$defs/pin"
+        },
+        "data/external/zolden/SOURCE.json": {
+          "$ref": "#/$defs/pin"
+        },
+        "data/external/zolden/MANIFEST.sha256": {
+          "$ref": "#/$defs/pin"
+        },
+        "data/external/zolden/divergences.tsv": {
+          "$ref": "#/$defs/pin"
+        },
+        "data/external/zolden/errata_lineara_v1.tsv": {
+          "$ref": "#/$defs/pin"
+        },
+        "data/external/zolden/lb_name_slots.tsv": {
+          "$ref": "#/$defs/pin"
+        },
+        "data/external/zolden/lb2_name_slots.tsv": {
+          "$ref": "#/$defs/pin"
+        },
+        "data/external/zolden/lb_lexicon.tsv": {
+          "$ref": "#/$defs/pin"
+        },
+        "data/external/zolden/lb2_lexicon.tsv": {
+          "$ref": "#/$defs/pin"
+        }
+      },
+      "additionalProperties": false
+    },
+    "r682Manifest": {
+      "type": "object",
+      "required": [
+        "direct_inputs",
+        "r681_projection_sha256",
+        "r644_r645_science_recomputed",
+        "generator",
+        "runtime"
+      ],
+      "properties": {
+        "direct_inputs": {
+          "$ref": "#/$defs/directInputs"
+        },
+        "r681_projection_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "r644_r645_science_recomputed": {
+          "const": false
+        },
+        "generator": {
+          "const": "analysis/r682_typed_onomastic_evidence.py"
+        },
+        "runtime": {
+          "const": "PYTHON_STDLIB_ONLY"
+        }
+      },
+      "additionalProperties": false
+    },
+    "stratum": {
+      "type": "object",
+      "required": [
+        "pool",
+        "pool_name",
+        "drawn",
+        "name_hits",
+        "p"
+      ],
+      "properties": {
+        "pool": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "pool_name": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "drawn": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "name_hits": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "p": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "lineInitialCell": {
+      "type": "object",
+      "required": [
+        "share",
+        "line_initial",
+        "occurrences"
+      ],
+      "properties": {
+        "share": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "line_initial": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "occurrences": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "nullScreen": {
+      "type": "object",
+      "required": [
+        "classification",
+        "la_types_eligible",
+        "lb_pool",
+        "exact_homograph_types",
+        "name_slot_homograph_types",
+        "non_name_slot_homograph_types",
+        "hit_classes",
+        "p_overall_one_sided",
+        "length_strata",
+        "line_initial_double_key",
+        "interpretation",
+        "promotion_allowed"
+      ],
+      "properties": {
+        "classification": {
+          "const": "NO_DETECTED_INVENTORY_WIDE_NAME_SLOT_ENRICHMENT"
+        },
+        "la_types_eligible": {
+          "const": 482
+        },
+        "lb_pool": {
+          "type": "object",
+          "required": [
+            "words",
+            "name_slot_words"
+          ],
+          "properties": {
+            "words": {
+              "const": 4166
+            },
+            "name_slot_words": {
+              "const": 1722
+            }
+          },
+          "additionalProperties": false
+        },
+        "exact_homograph_types": {
+          "const": 13
+        },
+        "name_slot_homograph_types": {
+          "const": 6
+        },
+        "non_name_slot_homograph_types": {
+          "const": 7
+        },
+        "hit_classes": {
+          "type": "object",
+          "required": [
+            "PERSONAL_NAME_SLOT",
+            "TOPONYM_LIKE",
+            "OTHER_LEXICON"
+          ],
+          "properties": {
+            "PERSONAL_NAME_SLOT": {
+              "const": 6
+            },
+            "TOPONYM_LIKE": {
+              "const": 4
+            },
+            "OTHER_LEXICON": {
+              "const": 3
+            }
+          },
+          "additionalProperties": false
+        },
+        "p_overall_one_sided": {
+          "const": 0.4651395189560219
+        },
+        "length_strata": {
+          "type": "object",
+          "required": [
+            "3 signs",
+            ">=4 signs"
+          ],
+          "properties": {
+            "3 signs": {
+              "$ref": "#/$defs/stratum"
+            },
+            ">=4 signs": {
+              "$ref": "#/$defs/stratum"
+            }
+          },
+          "additionalProperties": false
+        },
+        "line_initial_double_key": {
+          "type": "object",
+          "required": [
+            "name_slot",
+            "non_name_slot"
+          ],
+          "properties": {
+            "name_slot": {
+              "$ref": "#/$defs/lineInitialCell"
+            },
+            "non_name_slot": {
+              "$ref": "#/$defs/lineInitialCell"
+            }
+          },
+          "additionalProperties": false
+        },
+        "interpretation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "promotion_allowed": {
+          "const": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "sourceContext": {
+      "type": "object",
+      "required": [
+        "zolden_repository",
+        "zolden_commit",
+        "canonical_external_policy",
+        "remote_git_blob_identity_preflight_assertion",
+        "remote_git_blob_identity_preflight_provenance",
+        "remote_blob_verification_recomputed_by_r682",
+        "local_canonical_bytes_verified_against_committed_manifest",
+        "lb_indexes_are_digitizations_of_same_corpus",
+        "lb_indexes_are_independent_epigraphic_witnesses"
+      ],
+      "properties": {
+        "zolden_repository": {
+          "type": "string",
+          "minLength": 1
+        },
+        "zolden_commit": {
+          "const": "e4d7a256f2ee6c646ebe8090f1bc00fe99b6bff6"
+        },
+        "canonical_external_policy": {
+          "const": "EXACT_OR_ONE_EXTRA_TERMINAL_LF"
+        },
+        "remote_git_blob_identity_preflight_assertion": {
+          "const": "TASK_INPUT_REPORTS_IDENTICAL_TO_PINNED_COMMIT"
+        },
+        "remote_git_blob_identity_preflight_provenance": {
+          "const": "OUT_OF_BAND_TASK_PREFLIGHT"
+        },
+        "remote_blob_verification_recomputed_by_r682": {
+          "const": false
+        },
+        "local_canonical_bytes_verified_against_committed_manifest": {
+          "const": true
+        },
+        "lb_indexes_are_digitizations_of_same_corpus": {
+          "const": true
+        },
+        "lb_indexes_are_independent_epigraphic_witnesses": {
+          "const": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "baselineExclusion": {
+      "type": "object",
+      "required": [
+        "inscription_id",
+        "reason",
+        "transliteration_tokens",
+        "sign_tokens"
+      ],
+      "properties": {
+        "inscription_id": {
+          "const": "KNZg57b"
+        },
+        "reason": {
+          "const": "NO_TRANSLITERATION_TOKENS_WITH_SIGN_GLYPHS"
+        },
+        "transliteration_tokens": {
+          "const": 0
+        },
+        "sign_tokens": {
+          "const": 10
+        }
+      },
+      "additionalProperties": false
+    },
+    "baselineIndex": {
+      "type": "object",
+      "required": [
+        "join_population",
+        "exclusions",
+        "excluded_records_matching_r682_target_surfaces"
+      ],
+      "properties": {
+        "join_population": {
+          "const": "RECORDS_WITH_BASELINE_TRANSLITERATION_TOKENS"
+        },
+        "exclusions": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 1,
+          "items": {
+            "$ref": "#/$defs/baselineExclusion"
+          }
+        },
+        "excluded_records_matching_r682_target_surfaces": {
+          "const": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "onomasticContext": {
+      "type": "object",
+      "required": [
+        "r644_null_screen",
+        "source_context",
+        "r645_profile_calibration",
+        "baseline_token_index"
+      ],
+      "properties": {
+        "r644_null_screen": {
+          "$ref": "#/$defs/nullScreen"
+        },
+        "source_context": {
+          "$ref": "#/$defs/sourceContext"
+        },
+        "r645_profile_calibration": {
+          "type": "object",
+          "required": [
+            "eligible_types",
+            "counted_entries",
+            "occurrences",
+            "counted_entry_share",
+            "entity_class_resolution"
+          ],
+          "properties": {
+            "eligible_types": {
+              "const": 482
+            },
+            "counted_entries": {
+              "const": 318
+            },
+            "occurrences": {
+              "const": 594
+            },
+            "counted_entry_share": {
+              "const": 0.5353535353535354
+            },
+            "entity_class_resolution": {
+              "const": "PERSON_OR_PLACE_UNRESOLVED_BY_LA_PROFILE"
+            }
+          },
+          "additionalProperties": false
+        },
+        "baseline_token_index": {
+          "$ref": "#/$defs/baselineIndex"
+        }
+      },
+      "additionalProperties": false
+    },
+    "nameRow1": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "required": [
+        "source_path",
+        "row_key",
+        "slots",
+        "n_tablets",
+        "series"
+      ],
+      "properties": {
+        "source_path": {
+          "const": "data/external/zolden/lb_name_slots.tsv"
+        },
+        "row_key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "slots": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "n_tablets": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "series": {
+          "$ref": "#/$defs/stringArray"
+        }
+      },
+      "additionalProperties": false
+    },
+    "nameRow2": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "required": [
+        "source_path",
+        "row_key",
+        "slots",
+        "n_tablets"
+      ],
+      "properties": {
+        "source_path": {
+          "const": "data/external/zolden/lb2_name_slots.tsv"
+        },
+        "row_key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "slots": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "n_tablets": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "lexiconRow1": {
+      "type": "object",
+      "required": [
+        "source_path",
+        "row_key",
+        "count",
+        "series",
+        "sites"
+      ],
+      "properties": {
+        "source_path": {
+          "const": "data/external/zolden/lb_lexicon.tsv"
+        },
+        "row_key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "series": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "sites": {
+          "$ref": "#/$defs/stringArray"
+        }
+      },
+      "additionalProperties": false
+    },
+    "lexiconRow2": {
+      "type": "object",
+      "required": [
+        "source_path",
+        "row_key",
+        "count",
+        "sites",
+        "n_docs"
+      ],
+      "properties": {
+        "source_path": {
+          "const": "data/external/zolden/lb2_lexicon.tsv"
+        },
+        "row_key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sites": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "n_docs": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "lbDigitization1": {
+      "type": "object",
+      "required": [
+        "name_slot",
+        "lexicon"
+      ],
+      "properties": {
+        "name_slot": {
+          "$ref": "#/$defs/nameRow1"
+        },
+        "lexicon": {
+          "$ref": "#/$defs/lexiconRow1"
+        }
+      },
+      "additionalProperties": false
+    },
+    "lbDigitization2": {
+      "type": "object",
+      "required": [
+        "name_slot",
+        "lexicon"
+      ],
+      "properties": {
+        "name_slot": {
+          "$ref": "#/$defs/nameRow2"
+        },
+        "lexicon": {
+          "$ref": "#/$defs/lexiconRow2"
+        }
+      },
+      "additionalProperties": false
+    },
+    "lbSupport": {
+      "type": "object",
+      "required": [
+        "word",
+        "relationship",
+        "digitization_1",
+        "digitization_2",
+        "same_lb_corpus_not_independent_epigraphic_witnesses"
+      ],
+      "properties": {
+        "word": {
+          "type": "string",
+          "minLength": 1
+        },
+        "relationship": {
+          "enum": [
+            "EXACT_FORM",
+            "DERIVATIVE_CONTEXT_NOT_ENTITY_CLASS_SEPARATOR",
+            "NON_EXACT_LEGACY_COMPARATOR"
+          ]
+        },
+        "digitization_1": {
+          "$ref": "#/$defs/lbDigitization1"
+        },
+        "digitization_2": {
+          "$ref": "#/$defs/lbDigitization2"
+        },
+        "same_lb_corpus_not_independent_epigraphic_witnesses": {
+          "const": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "exactHomograph": {
+      "type": "object",
+      "required": [
+        "evidence_id",
+        "kind",
+        "la_surface",
+        "normalized_lb_surface",
+        "relation",
+        "digitization_support",
+        "lb_source_support",
+        "la_occurrences",
+        "la_records",
+        "la_sites",
+        "r644_hit_key",
+        "status",
+        "same_lb_corpus_not_independent_epigraphic_witnesses",
+        "lexical_evidence",
+        "promotion_allowed"
+      ],
+      "properties": {
+        "evidence_id": {
+          "type": "string",
+          "pattern": "^R682-H[0-9]{3}$"
+        },
+        "kind": {
+          "const": "EXACT_LB_NAME_SLOT_HOMOGRAPHY"
+        },
+        "la_surface": {
+          "type": "string",
+          "minLength": 1
+        },
+        "normalized_lb_surface": {
+          "type": "string",
+          "minLength": 1
+        },
+        "relation": {
+          "const": "EXACT_HOMOGRAPHY_IN_CONVENTIONAL_TRANSLITERATION"
+        },
+        "digitization_support": {
+          "enum": [
+            "BOTH_DIGITIZATIONS",
+            "DIGITIZATION_1_ONLY",
+            "DIGITIZATION_2_ONLY"
+          ]
+        },
+        "lb_source_support": {
+          "$ref": "#/$defs/lbSupport"
+        },
+        "la_occurrences": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "la_records": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "la_sites": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "r644_hit_key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "const": "TYPED_HOMOGRAPHY_NOT_READING_OR_ENTITY_CLASS"
+        },
+        "same_lb_corpus_not_independent_epigraphic_witnesses": {
+          "const": true
+        },
+        "lexical_evidence": {
+          "const": false
+        },
+        "promotion_allowed": {
+          "const": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "registeredAnchor": {
+      "type": "object",
+      "required": [
+        "evidence_id",
+        "kind",
+        "la_surface",
+        "registered_class",
+        "provenance",
+        "r644_exact_lb_homograph",
+        "r644_hit_class",
+        "typed_lb_source_rows",
+        "lb_comparator_relation",
+        "legacy_comparator_is_exact_homograph",
+        "la_occurrences",
+        "la_records",
+        "la_sites",
+        "status",
+        "lexical_evidence",
+        "promotion_allowed"
+      ],
+      "properties": {
+        "evidence_id": {
+          "type": "string",
+          "pattern": "^R682-A[0-9]{3}$"
+        },
+        "kind": {
+          "const": "REGISTERED_PRIOR_ANCHOR"
+        },
+        "la_surface": {
+          "enum": [
+            "PA-I-TO",
+            "SE-TO-I-JA",
+            "SU-KI-RI-TA",
+            "U-MI-NA-SI"
+          ]
+        },
+        "registered_class": {
+          "enum": [
+            "TOPONYM",
+            "CULT_ETHNIKON"
+          ]
+        },
+        "provenance": {
+          "const": "R644.KNOWN_IMPORTED_PRIOR"
+        },
+        "r644_exact_lb_homograph": {
+          "type": "boolean"
+        },
+        "r644_hit_class": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "typed_lb_source_rows": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 1,
+          "items": {
+            "$ref": "#/$defs/lbSupport"
+          }
+        },
+        "lb_comparator_relation": {
+          "enum": [
+            "EXACT_FORM",
+            "NON_EXACT_LEGACY_COMPARATOR"
+          ]
+        },
+        "legacy_comparator_is_exact_homograph": {
+          "type": "boolean"
+        },
+        "la_occurrences": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "la_records": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "la_sites": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "status": {
+          "const": "REGISTERED_PRIOR_NOT_RETESTED_BY_R682"
+        },
+        "lexical_evidence": {
+          "const": false
+        },
+        "promotion_allowed": {
+          "const": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "supportCorrection": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "required": [
+        "source_path",
+        "row_key",
+        "baseline_support",
+        "corrected_support",
+        "reason"
+      ],
+      "properties": {
+        "source_path": {
+          "const": "analysis/r654_consensus_translation_data.py"
+        },
+        "row_key": {
+          "type": "string",
+          "pattern": "^METADATA_CHANGES\\[ZA(8|10a)\\]$"
+        },
+        "baseline_support": {
+          "const": "Stone vessel"
+        },
+        "corrected_support": {
+          "const": "Tablet"
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "dossierOccurrence": {
+      "type": "object",
+      "required": [
+        "inscription_id",
+        "line_index_0based",
+        "line_no_1based",
+        "token_index_1based",
+        "baseline_word_index_0based",
+        "line_initial",
+        "line_text",
+        "slot_profile",
+        "r645_transliteration_damage_flag",
+        "diplomatic_sign_damage",
+        "site",
+        "baseline_support",
+        "support_correction",
+        "source_hygiene_flags"
+      ],
+      "properties": {
+        "inscription_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "line_index_0based": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "line_no_1based": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "token_index_1based": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "baseline_word_index_0based": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "line_initial": {
+          "type": "boolean"
+        },
+        "line_text": {
+          "type": "string"
+        },
+        "slot_profile": {
+          "type": "string",
+          "minLength": 1
+        },
+        "r645_transliteration_damage_flag": {
+          "type": "boolean"
+        },
+        "diplomatic_sign_damage": {
+          "type": "boolean"
+        },
+        "site": {
+          "type": "string",
+          "minLength": 1
+        },
+        "baseline_support": {
+          "type": "string"
+        },
+        "support_correction": {
+          "$ref": "#/$defs/supportCorrection"
+        },
+        "source_hygiene_flags": {
+          "$ref": "#/$defs/stringArray"
+        }
+      },
+      "additionalProperties": false
+    },
+    "profileDossier": {
+      "type": "object",
+      "required": [
+        "evidence_id",
+        "kind",
+        "la_surface",
+        "status",
+        "legacy_verdict",
+        "profile_tendency",
+        "entity_class_resolution",
+        "positive_control",
+        "positive_control_meaning",
+        "n_occurrences",
+        "n_records",
+        "counted_entries",
+        "recurrence_percentile",
+        "occurrences",
+        "typed_lb_source_rows",
+        "legacy_lb_dossier_text",
+        "legacy_prose_is_not_typed_source_evidence",
+        "lexical_evidence",
+        "promotion_allowed"
+      ],
+      "properties": {
+        "evidence_id": {
+          "type": "string",
+          "pattern": "^R682-D[0-9]{3}$"
+        },
+        "kind": {
+          "const": "R645_PROFILE_DOSSIER"
+        },
+        "la_surface": {
+          "enum": [
+            "A-KA-TA",
+            "DA-I-PI-TA",
+            "KI-DA-RO",
+            "PA-I-TO",
+            "TA-NA-TI"
+          ]
+        },
+        "status": {
+          "const": "LEGACY_PROFILE_REVIEW_ONLY"
+        },
+        "legacy_verdict": {
+          "type": "string",
+          "minLength": 1
+        },
+        "profile_tendency": {
+          "type": "string",
+          "minLength": 1
+        },
+        "entity_class_resolution": {
+          "const": "PERSON_OR_PLACE_UNRESOLVED_BY_LA_PROFILE"
+        },
+        "positive_control": {
+          "type": "boolean"
+        },
+        "positive_control_meaning": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "n_occurrences": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "n_records": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "counted_entries": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "recurrence_percentile": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "occurrences": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/dossierOccurrence"
+          }
+        },
+        "typed_lb_source_rows": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/lbSupport"
+          }
+        },
+        "legacy_lb_dossier_text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "legacy_prose_is_not_typed_source_evidence": {
+          "const": true
+        },
+        "lexical_evidence": {
+          "const": false
+        },
+        "promotion_allowed": {
+          "const": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "optionalHypothesis": {
+      "type": "object",
+      "required": [
+        "hypothesis_id",
+        "candidate_surface",
+        "allowed_entity_classes",
+        "profile_tendency",
+        "resolution",
+        "status",
+        "enabled",
+        "inherited_line_hypothesis",
+        "evidence_ids",
+        "lexical_evidence",
+        "promotion_allowed",
+        "semantic_mutation_allowed"
+      ],
+      "properties": {
+        "hypothesis_id": {
+          "type": "string",
+          "pattern": "^R682-X[0-9]{3}$"
+        },
+        "candidate_surface": {
+          "enum": [
+            "A-KA-TA",
+            "DA-I-PI-TA",
+            "KI-DA-RO",
+            "TA-NA-TI"
+          ]
+        },
+        "allowed_entity_classes": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "enum": [
+              "PERSON",
+              "PLACE"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "profile_tendency": {
+          "type": "string",
+          "minLength": 1
+        },
+        "resolution": {
+          "const": "PERSON_OR_PLACE_UNRESOLVED"
+        },
+        "status": {
+          "const": "OPTIONAL_NOT_ADOPTED"
+        },
+        "enabled": {
+          "const": false
+        },
+        "inherited_line_hypothesis": {
+          "const": false
+        },
+        "evidence_ids": {
+          "$ref": "#/$defs/stringArray"
+        },
+        "lexical_evidence": {
+          "const": false
+        },
+        "promotion_allowed": {
+          "const": false
+        },
+        "semantic_mutation_allowed": {
+          "const": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "editionCatalogue": {
+      "type": "object",
+      "required": [
+        "exact_lb_name_slot_homographs",
+        "registered_prior_anchors",
+        "legacy_profile_dossiers"
+      ],
+      "properties": {
+        "exact_lb_name_slot_homographs": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "$ref": "#/$defs/exactHomograph"
+          }
+        },
+        "registered_prior_anchors": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "$ref": "#/$defs/registeredAnchor"
+          }
+        },
+        "legacy_profile_dossiers": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "items": {
+            "$ref": "#/$defs/profileDossier"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "catalogueCounts": {
+      "type": "object",
+      "required": [
+        "exact_homograph_types",
+        "exact_homograph_refs",
+        "registered_anchor_types",
+        "registered_anchor_refs",
+        "registered_anchor_exact_lb_visible_types",
+        "registered_anchor_exact_lb_visible_refs",
+        "registered_anchor_nonexact_comparator_types",
+        "registered_anchor_nonexact_comparator_refs",
+        "profile_dossiers",
+        "profile_dossier_refs",
+        "optional_hypothesis_bundles",
+        "optional_hypothesis_bundles_enabled",
+        "total_line_refs",
+        "unique_token_spans",
+        "unique_la_surfaces"
+      ],
+      "properties": {
+        "exact_homograph_types": {
+          "const": 6
+        },
+        "exact_homograph_refs": {
+          "const": 12
+        },
+        "registered_anchor_types": {
+          "const": 4
+        },
+        "registered_anchor_refs": {
+          "const": 6
+        },
+        "registered_anchor_exact_lb_visible_types": {
+          "const": 3
+        },
+        "registered_anchor_exact_lb_visible_refs": {
+          "const": 4
+        },
+        "registered_anchor_nonexact_comparator_types": {
+          "const": 1
+        },
+        "registered_anchor_nonexact_comparator_refs": {
+          "const": 2
+        },
+        "profile_dossiers": {
+          "const": 5
+        },
+        "profile_dossier_refs": {
+          "const": 11
+        },
+        "optional_hypothesis_bundles": {
+          "const": 4
+        },
+        "optional_hypothesis_bundles_enabled": {
+          "const": 0
+        },
+        "total_line_refs": {
+          "const": 29
+        },
+        "unique_token_spans": {
+          "const": 19
+        },
+        "unique_la_surfaces": {
+          "const": 11
+        }
+      },
+      "additionalProperties": false
+    },
+    "typedCatalogue": {
+      "type": "object",
+      "required": [
+        "round",
+        "schema_version",
+        "status",
+        "r644_null_screen",
+        "source_context",
+        "exact_lb_name_slot_homographs",
+        "registered_prior_anchors",
+        "legacy_profile_dossiers",
+        "optional_person_place_hypotheses",
+        "counts",
+        "claim_ceiling"
+      ],
+      "properties": {
+        "round": {
+          "const": "r682"
+        },
+        "schema_version": {
+          "const": "r682-1"
+        },
+        "status": {
+          "const": "TYPED_ONOMASTIC_EVIDENCE_NOT_LEXICAL_SEMANTICS"
+        },
+        "r644_null_screen": {
+          "$ref": "#/$defs/nullScreen"
+        },
+        "source_context": {
+          "$ref": "#/$defs/sourceContext"
+        },
+        "exact_lb_name_slot_homographs": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "$ref": "#/$defs/exactHomograph"
+          }
+        },
+        "registered_prior_anchors": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "$ref": "#/$defs/registeredAnchor"
+          }
+        },
+        "legacy_profile_dossiers": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "items": {
+            "$ref": "#/$defs/profileDossier"
+          }
+        },
+        "optional_person_place_hypotheses": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "$ref": "#/$defs/optionalHypothesis"
+          }
+        },
+        "counts": {
+          "$ref": "#/$defs/catalogueCounts"
+        },
+        "claim_ceiling": {
+          "type": "array",
+          "minItems": 5,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "onomasticEvidenceRef": {
+      "type": "object",
+      "required": [
+        "reference_id",
+        "evidence_id",
+        "evidence_kind",
+        "inscription_id",
+        "line_no_1based",
+        "token_index_1based",
+        "baseline_word_index_0based",
+        "transliteration_token",
+        "sign_token",
+        "source_path",
+        "join_rule",
+        "relation",
+        "lexical_evidence",
+        "semantic_mutation_allowed",
+        "hypothesis_enabled"
+      ],
+      "properties": {
+        "reference_id": {
+          "type": "string",
+          "pattern": "^R682-R[0-9]{6}$"
+        },
+        "evidence_id": {
+          "type": "string",
+          "pattern": "^R682-[HAD][0-9]{3}$"
+        },
+        "evidence_kind": {
+          "enum": [
+            "EXACT_LB_NAME_SLOT_HOMOGRAPHY",
+            "REGISTERED_PRIOR_ANCHOR",
+            "R645_PROFILE_DOSSIER"
+          ]
+        },
+        "inscription_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "line_no_1based": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "token_index_1based": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "baseline_word_index_0based": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "transliteration_token": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sign_token": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_path": {
+          "const": "data/lineara.xyz/LinearAInscriptions.json"
+        },
+        "join_rule": {
+          "const": "EXACT_INSCRIPTION_AND_GLOBAL_WORD_INDEX"
+        },
+        "relation": {
+          "enum": [
+            "TYPE_ATTESTATION",
+            "REGISTERED_PRIOR_ATTESTATION",
+            "PROFILE_DOSSIER_ATTESTATION"
+          ]
+        },
+        "lexical_evidence": {
+          "const": false
+        },
+        "semantic_mutation_allowed": {
+          "const": false
+        },
+        "hypothesis_enabled": {
+          "const": false
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "$comment": "The inherited contract is the complete published R681 closed schema; R682 changes root identity and adds only typed onomastic root fields plus line.onomastic_evidence_refs."
+}

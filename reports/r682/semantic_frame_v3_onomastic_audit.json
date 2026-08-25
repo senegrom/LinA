@@ -1,0 +1,262 @@
+{
+  "canonical_translation_sentinel": {
+    "path": "CORPUS_TRANSLATION.md",
+    "sha256_after": "71d0240b7e9113e80c3b53825894d0c2910718c5318602fac91c9c02b8fb2383",
+    "sha256_before": "71d0240b7e9113e80c3b53825894d0c2910718c5318602fac91c9c02b8fb2383",
+    "unchanged": true
+  },
+  "claim_ceiling": [
+    "Exact conventional-transliteration homography is not a reading, cognate, or entity-class decision.",
+    "Two Linear B digitizations of one corpus are not independent epigraphic witnesses.",
+    "R645 counted-entry profiles cannot discriminate a person from a place.",
+    "Registered anchors are imported priors, not revalidated by this overlay.",
+    "No lexical semantic, inherited hypothesis, translation, sign value, or affiliation is promoted."
+  ],
+  "hypotheses": {
+    "combined_enabled": 0,
+    "combined_total": 614,
+    "inherited_line_enabled": 0,
+    "inherited_line_total": 610,
+    "optional_root_enabled": 0,
+    "optional_root_total": 4
+  },
+  "invariants": {
+    "all_29_refs_exact_record_global_word_joins": true,
+    "canonical_translation_write_attempts": 0,
+    "inherited_line_hypotheses_unchanged_disabled": true,
+    "lexical_evidence_refs_empty": true,
+    "lexical_semantics_all_none": true,
+    "no_surface_only_joins": true,
+    "optional_hypotheses_all_disabled": true,
+    "r644_null_screen_headlined": true,
+    "r645_person_place_unresolved": true,
+    "semantic_mutations": 0,
+    "source_write_attempts": 0,
+    "translation_or_value_promotions": 0,
+    "two_lb_indexes_are_not_independent_witnesses": true
+  },
+  "lexical_firewall": {
+    "lexical_semantics_counts": {
+      "NONE": 3913
+    },
+    "onomastic_refs_count_as_lexical_evidence": false,
+    "typed_lexical_evidence_refs": 0
+  },
+  "manifest": {
+    "audit_independent_of_permitted_terminal_lf_hydration": true,
+    "direct_inputs": {
+      "analysis/r644_lb_nameslot_homograph_screen.py": {
+        "acceptance": "EXACT_BYTES",
+        "sha256": "762846cfea7e3fafebd8fa0f9defe1d4c4f9ac54391d4bf46692f08e6d084e37"
+      },
+      "analysis/r645_anchor_candidate_dossiers.py": {
+        "acceptance": "EXACT_BYTES",
+        "sha256": "46c18f001615143f3b4c97de361d580677a7044d8f7472aa2aa842378acac90a"
+      },
+      "analysis/r654_consensus_translation_data.py": {
+        "acceptance": "EXACT_BYTES",
+        "sha256": "ba8709783499261c80b8225867e6c4a4ef1697272611e937e7bddd92e5d3bded"
+      },
+      "analysis/r681_semantic_frame_v3.py": {
+        "acceptance": "EXACT_BYTES",
+        "sha256": "3e58acab68ee66c31a9f7db63050d90405feae2a43a05594a52e817bccd18814"
+      },
+      "data/external/zolden/MANIFEST.sha256": {
+        "acceptance": "EXACT_BYTES",
+        "sha256": "2276bb614c655b42503a83c6bf2865cc11526ee40c5145b88e7ee306ddeaff32"
+      },
+      "data/external/zolden/SOURCE.json": {
+        "acceptance": "EXACT_BYTES",
+        "sha256": "f1a26ee3bab23774cf79425453b945fa4a6b93a3f21b07171fe161e4e7d582dd"
+      },
+      "data/external/zolden/divergences.tsv": {
+        "acceptance": "EXACT_OR_ONE_EXTRA_TERMINAL_LF_CANONICALIZED",
+        "sha256": "ddbe4bdd296acec318ab7ea9de99fe0ae06e23472c6ef1aaa71625e41d9a1c0c",
+        "source_manifest": "data/external/zolden/MANIFEST.sha256"
+      },
+      "data/external/zolden/errata_lineara_v1.tsv": {
+        "acceptance": "EXACT_OR_ONE_EXTRA_TERMINAL_LF_CANONICALIZED",
+        "sha256": "bb919eea532be289964a06f02a4a211706bb3197042f727faa6a7d29cce8427f",
+        "source_manifest": "data/external/zolden/MANIFEST.sha256"
+      },
+      "data/external/zolden/lb2_lexicon.tsv": {
+        "acceptance": "EXACT_OR_ONE_EXTRA_TERMINAL_LF_CANONICALIZED",
+        "sha256": "797fc72d44578fa3c6e21c3191cbf3514a929e563cfc7177c8941902330efdcf",
+        "source_manifest": "data/external/zolden/MANIFEST.sha256"
+      },
+      "data/external/zolden/lb2_name_slots.tsv": {
+        "acceptance": "EXACT_OR_ONE_EXTRA_TERMINAL_LF_CANONICALIZED",
+        "sha256": "047dffdb7c95a2907e71b24909c055fc3cb07773ea0029a33d573aefee528279",
+        "source_manifest": "data/external/zolden/MANIFEST.sha256"
+      },
+      "data/external/zolden/lb_lexicon.tsv": {
+        "acceptance": "EXACT_OR_ONE_EXTRA_TERMINAL_LF_CANONICALIZED",
+        "sha256": "7259f2c11c6db17fc57be880f6b33269f0a9d20da499beadb400154c994ca768",
+        "source_manifest": "data/external/zolden/MANIFEST.sha256"
+      },
+      "data/external/zolden/lb_name_slots.tsv": {
+        "acceptance": "EXACT_OR_ONE_EXTRA_TERMINAL_LF_CANONICALIZED",
+        "sha256": "7292aa9065bff433fa01660974f1c32bee10b4acbde92b61b42d1b67e6a44391",
+        "source_manifest": "data/external/zolden/MANIFEST.sha256"
+      },
+      "data/lineara.xyz/LinearAInscriptions.json": {
+        "acceptance": "EXACT_BYTES",
+        "sha256": "cb3353688126f77f7f7af3059afed7cd582920fc03926b332057c639c333e660"
+      },
+      "reports/r644/homograph_screen.json": {
+        "acceptance": "EXACT_BYTES",
+        "sha256": "27eb1595c30d965c569d987f057e210e3b6c4285a6960e3ddf472e951f2ec828"
+      },
+      "reports/r645/candidate_dossiers.json": {
+        "acceptance": "EXACT_BYTES",
+        "sha256": "650373d559622c47e71573cf4bd0a58b36a0ba160c7cd8a18a26c326cc4c7500"
+      },
+      "reports/r681/lineation_axis_migration.tsv": {
+        "acceptance": "EXACT_BYTES",
+        "sha256": "7887a555b5a1c306d63d491c3032da67e07d3d90b4e28b8dab6c34ed7ccdfc21"
+      },
+      "reports/r681/semantic_frame_v3_audit.json": {
+        "acceptance": "EXACT_BYTES",
+        "sha256": "68a5d7c7ddd9ec14a8e191c9f3dcb01ddfab2df1f8887ea630927390b0a3e9a8"
+      },
+      "reports/r681/slot_review_overlay.tsv": {
+        "acceptance": "EXACT_BYTES",
+        "sha256": "47dd2b56c85683852033b7cadc6fbd5f441a721e537e6d76fb892d76fa2b33bd"
+      }
+    },
+    "external_terminal_lf_policy": "EXACT_OR_ONE_EXTRA_TERMINAL_LF_CANONICALIZED",
+    "generator": "analysis/r682_typed_onomastic_evidence.py",
+    "r644_r645_science_recomputed": false
+  },
+  "outputs": {
+    "artifact_audit": "artifacts/r682/semantic_frame_v3_onomastic.audit",
+    "artifact_json": "artifacts/r682/semantic_frame_v3_onomastic.json",
+    "artifact_markdown": "artifacts/r682/semantic_frame_v3_onomastic.md",
+    "audit": "reports/r682/semantic_frame_v3_onomastic_audit.json",
+    "catalogue": "reports/r682/typed_onomastic_catalogue.json",
+    "references_tsv": "reports/r682/onomastic_evidence_refs.tsv"
+  },
+  "population": {
+    "inherited_line_hypotheses": 610,
+    "physical_lines": 3913,
+    "records": 1721,
+    "structural_slots": 5290
+  },
+  "question": "Can legacy onomastic material be exposed as typed, token-linked provenance without creating lexical semantics or resolving person versus place?",
+  "r644_null_screen": {
+    "classification": "NO_DETECTED_INVENTORY_WIDE_NAME_SLOT_ENRICHMENT",
+    "exact_homograph_types": 13,
+    "hit_classes": {
+      "OTHER_LEXICON": 3,
+      "PERSONAL_NAME_SLOT": 6,
+      "TOPONYM_LIKE": 4
+    },
+    "interpretation": "The screen did not detect concentration of exact homographs in Linear B name slots; the observed inventory also contains matches outside that slot class.",
+    "la_types_eligible": 482,
+    "lb_pool": {
+      "name_slot_words": 1722,
+      "words": 4166
+    },
+    "length_strata": {
+      "3 signs": {
+        "drawn": 10,
+        "name_hits": 5,
+        "p": 0.43210530689384674,
+        "pool": 1781,
+        "pool_name": 758
+      },
+      ">=4 signs": {
+        "drawn": 3,
+        "name_hits": 1,
+        "p": 0.7886773048218927,
+        "pool": 2385,
+        "pool_name": 964
+      }
+    },
+    "line_initial_double_key": {
+      "name_slot": {
+        "line_initial": 10,
+        "occurrences": 12,
+        "share": 0.8333333333333334
+      },
+      "non_name_slot": {
+        "line_initial": 8,
+        "occurrences": 8,
+        "share": 1.0
+      }
+    },
+    "name_slot_homograph_types": 6,
+    "non_name_slot_homograph_types": 7,
+    "p_overall_one_sided": 0.4651395189560219,
+    "promotion_allowed": false
+  },
+  "r645_profile_firewall": {
+    "a_ka_ta_diplomatic_sign_damage": true,
+    "a_ka_ta_r645_transliteration_damage_flag": false,
+    "dossiers": 5,
+    "pa_i_to_control_meaning": "LA counted-entry profiles cannot discriminate a person from a place",
+    "pa_i_to_positive_control": true,
+    "person_place_resolved": 0,
+    "status": "LEGACY_PROFILE_REVIEW_ONLY",
+    "za_baseline_support_preserved": true,
+    "za_r654_support_correction_separate": true
+  },
+  "reference_join": {
+    "baseline_index_exclusions": [
+      {
+        "inscription_id": "KNZg57b",
+        "reason": "NO_TRANSLITERATION_TOKENS_WITH_SIGN_GLYPHS",
+        "sign_tokens": 10,
+        "transliteration_tokens": 0
+      }
+    ],
+    "excluded_records_matching_r682_target_surfaces": 0,
+    "join_rule": "EXACT_INSCRIPTION_AND_GLOBAL_WORD_INDEX",
+    "kind_counts": {
+      "EXACT_LB_NAME_SLOT_HOMOGRAPHY": 12,
+      "R645_PROFILE_DOSSIER": 11,
+      "REGISTERED_PRIOR_ANCHOR": 6
+    },
+    "line_refs": 29,
+    "local_line_token_sign_validations": 29,
+    "surface_only_joins": 0,
+    "unique_la_surfaces": 11,
+    "unique_token_spans": 19
+  },
+  "reversible_gate": {
+    "r681_preserved_exactly": true,
+    "r681_sha256_after_stripping_r682": "4877582ad2a18bd37145eac40c9654f13be167979f9e2b573f43a3704859d070",
+    "r681_sha256_before": "4877582ad2a18bd37145eac40c9654f13be167979f9e2b573f43a3704859d070"
+  },
+  "round": "r682",
+  "schema_version": "r682-1",
+  "source_context": {
+    "canonical_external_policy": "EXACT_OR_ONE_EXTRA_TERMINAL_LF",
+    "lb_indexes_are_digitizations_of_same_corpus": true,
+    "lb_indexes_are_independent_epigraphic_witnesses": false,
+    "local_canonical_bytes_verified_against_committed_manifest": true,
+    "remote_blob_verification_recomputed_by_r682": false,
+    "remote_git_blob_identity_preflight_assertion": "TASK_INPUT_REPORTS_IDENTICAL_TO_PINNED_COMMIT",
+    "remote_git_blob_identity_preflight_provenance": "OUT_OF_BAND_TASK_PREFLIGHT",
+    "zolden_commit": "e4d7a256f2ee6c646ebe8090f1bc00fe99b6bff6",
+    "zolden_repository": "https://github.com/Zolden/DecipherLinearA"
+  },
+  "status": "TYPED_ONOMASTIC_EVIDENCE_NOT_LEXICAL_SEMANTICS",
+  "typed_catalogue": {
+    "exact_homograph_refs": 12,
+    "exact_homograph_types": 6,
+    "optional_hypothesis_bundles": 4,
+    "optional_hypothesis_bundles_enabled": 0,
+    "profile_dossier_refs": 11,
+    "profile_dossiers": 5,
+    "registered_anchor_exact_lb_visible_refs": 4,
+    "registered_anchor_exact_lb_visible_types": 3,
+    "registered_anchor_nonexact_comparator_refs": 2,
+    "registered_anchor_nonexact_comparator_types": 1,
+    "registered_anchor_refs": 6,
+    "registered_anchor_types": 4,
+    "total_line_refs": 29,
+    "unique_la_surfaces": 11,
+    "unique_token_spans": 19
+  }
+}
