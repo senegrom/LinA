@@ -1,0 +1,246 @@
+{
+  "audit_design": {
+    "alias_support_sensitivity": "specified mapping has zero determinate contradictions, >=10 other supporting artefacts, and >=3 supporting sites; target is not learned and remains a candidate only",
+    "design_status": "EXPLORATORY_OUTCOME_INSPECTED_NOT_PREREGISTERED",
+    "independence_unit": "R664 physical artefact; source layers are not independent units",
+    "null": "shuffle Zolden adverse labels within physical-artefact x current-layer-damage x Zolden-layer-damage x sign-span strata",
+    "positive_controls": "18 named r636 overlays remain traceable; HT9a remains a boundary event; all -VS glyph-cardinality checks must pass",
+    "primary_dependence_population": "one-to-one baseline token loci exact/overlay/substitution-comparable in both baseline-source pairs",
+    "promotion_rule": "none; no automatic source, transcription, semantic, or R678 change",
+    "question": "Which R664/R677 agreements are dependent-layer agreement, encoding nuisance, residual source conflict, or ordinal-lineation evidence?",
+    "seed": 679,
+    "simulations": 10000
+  },
+  "inputs": {
+    "data/external/zolden/SOURCE.json": {
+      "sha256": "f1a26ee3bab23774cf79425453b945fa4a6b93a3f21b07171fe161e4e7d582dd"
+    },
+    "data/lineara.xyz/LinearAInscriptions.json": {
+      "sha256": "cb3353688126f77f7f7af3059afed7cd582920fc03926b332057c639c333e660"
+    },
+    "reports/r636/ab21_ab22_correction_overlay.tsv": {
+      "sha256": "4eaa63a9247e6e327406b2c2fb35c7c8ae99ab38f362d48161b9a72170bb4ce7"
+    },
+    "reports/r664/source_critical_alignment.json": {
+      "sha256": "7311e5484c6654a0c33e4850308cbaa7646c8dcaafdb65163fa0dded185c63c5"
+    },
+    "reports/r677/structural_line_alignment.tsv": {
+      "sha256": "a13b27ffb100716b1dcff610918c5eacaed7d188f38ac4862e68eb5d8fc115f5"
+    },
+    "reports/r677/structural_slot_alignment.tsv": {
+      "sha256": "8d370195493c6403c7e1c7c8ee07d218ef5fbda44a22bc2c2714153d2e5b5db4"
+    }
+  },
+  "invariants": {
+    "automatic_changes": 0,
+    "line_rows_retained": true,
+    "queue_rows_retained": true,
+    "r678_writes": 0,
+    "source_writes": 0
+  },
+  "mechanical_controls": {
+    "ht9a_boundary_event_ids": [
+      "R664-E003032",
+      "R664-E003053"
+    ],
+    "pass": true,
+    "r636_overlay_ids_missing": [],
+    "r636_overlay_ids_traceable": 18,
+    "r636_overlay_rows": 18
+  },
+  "outputs": {
+    "lineation": "reports/r679/encoded_lineation_audit.tsv",
+    "queue": "reports/r679/transcription_review_queue.tsv"
+  },
+  "promotion": false,
+  "promotions": [],
+  "r677_queue_reclassification": {
+    "alias_candidates": {
+      "TXT:PA3->AB056": {
+        "alignment_abstentions": 3,
+        "claim_ceiling": "candidate normalization for apparatus alignment only; exploratory support is not sign-value evidence or independent validation",
+        "contradictory_rows": 0,
+        "gate": {
+          "minimum_other_supporting_artifacts_at_least_10": true,
+          "no_determinate_contradictions": true,
+          "support_sensitivity_gate_pass": true,
+          "supporting_sites_at_least_3": true
+        },
+        "method": "exploratory artifact-support sensitivity for an explicitly supplied mapping; no mapping induction is performed",
+        "minimum_other_supporting_artifacts": 21,
+        "queue_rows_examined": 30,
+        "status": "COMPUTATIONAL_ENCODING_ALIAS_CANDIDATE_NOT_ADOPTED",
+        "supported_rows": 27,
+        "supporting_physical_artifacts": 22,
+        "supporting_site_names": [
+          "Haghia Triada",
+          "Knossos",
+          "Phaistos",
+          "Syme"
+        ],
+        "supporting_sites": 4
+      },
+      "TXT:ZU->AB079": {
+        "alignment_abstentions": 0,
+        "claim_ceiling": "candidate normalization for apparatus alignment only; exploratory support is not sign-value evidence or independent validation",
+        "contradictory_rows": 0,
+        "gate": {
+          "minimum_other_supporting_artifacts_at_least_10": true,
+          "no_determinate_contradictions": true,
+          "support_sensitivity_gate_pass": true,
+          "supporting_sites_at_least_3": true
+        },
+        "method": "exploratory artifact-support sensitivity for an explicitly supplied mapping; no mapping induction is performed",
+        "minimum_other_supporting_artifacts": 21,
+        "queue_rows_examined": 22,
+        "status": "COMPUTATIONAL_ENCODING_ALIAS_CANDIDATE_NOT_ADOPTED",
+        "supported_rows": 22,
+        "supporting_physical_artifacts": 22,
+        "supporting_site_names": [
+          "Arkhalkhori",
+          "Haghia Triada",
+          "Khania",
+          "Knossos",
+          "Phaistos",
+          "Tylissos",
+          "Zakros"
+        ],
+        "supporting_sites": 7
+      }
+    },
+    "automatic_changes": 0,
+    "known_sign_spine_convergence_rows": 102,
+    "known_spine_nuisance_classes": {
+      "ALIAS_AND_UNCERTAINTY_COVERAGE": 3,
+      "ALIAS_ONLY": 45,
+      "NOT_APPLICABLE_BOUNDARY": 7,
+      "RESIDUAL": 48,
+      "UNCERTAINTY_COVERAGE_ONLY": 54
+    },
+    "r677_slot_review_rows": 157,
+    "raw_layer_patterns": {
+      "BASELINE_AND_ZOLDEN_VS_SIGLA_CURRENT": 54,
+      "SIGLA_AND_ZOLDEN_VS_BASELINE": 82,
+      "THREE_WAY": 14,
+      "WORD_BOUNDARY_DIFFERENCE": 7
+    },
+    "residual_known_spine_patterns": {
+      "SOURCE_LAYER_CONSENSUS_VS_BASELINE": 47,
+      "THREE_WAY": 1
+    },
+    "vs_queue_artifacts": [
+      "KHWC2008",
+      "KHWC2009"
+    ],
+    "vs_queue_rows": 2
+  },
+  "round": "r679",
+  "schema_version": "r679-2",
+  "source_ancestry": {
+    "aligned_layers": 3,
+    "classification": "DERIVED_COMPILATION_NOT_INDEPENDENT_EPIGRAPHIC_WITNESS",
+    "independent_epigraphic_witnesses_directly_inspected": 0,
+    "upstream_sources": [
+      "J. G. Younger underdot uncertainty marks",
+      "SigLA (Salgarella and Castellan), CC BY-NC-SA 4.0",
+      "GORILA and lineara.xyz-derived reconciliation",
+      "two independently digitised Linear B word/name-slot indexes"
+    ],
+    "zolden_commit": "e4d7a256f2ee6c646ebe8090f1bc00fe99b6bff6",
+    "zolden_repository": "https://github.com/Zolden/DecipherLinearA"
+  },
+  "source_layer_dependence": {
+    "artifact_any_adverse_contingency": {
+      "both_adverse": 88,
+      "neither_adverse": 186,
+      "sigla_current_only_adverse": 44,
+      "zolden_only_adverse": 0
+    },
+    "pair_specific_damage_descriptives": {
+      "sigla_current_pair": {
+        "damaged": {
+          "rows": 469,
+          "substitution_fraction": 0.2942430703624733,
+          "substitutions": 138
+        },
+        "undamaged": {
+          "rows": 669,
+          "substitution_fraction": 0.11808669656203288,
+          "substitutions": 79
+        }
+      },
+      "warning": "Each R664 damage flag pools baseline with that pair's source and is not cross-pair equivalent.",
+      "zolden_pair": {
+        "damaged": {
+          "rows": 460,
+          "substitution_fraction": 0.1,
+          "substitutions": 46
+        },
+        "undamaged": {
+          "rows": 678,
+          "substitution_fraction": 0.12684365781710916,
+          "substitutions": 86
+        }
+      }
+    },
+    "population": {
+      "one_to_one_exact_overlay_or_substitution_loci": 1138,
+      "physical_artifacts": 318
+    },
+    "restricted_permutation": {
+      "claim_ceiling": "diagnoses dependence among aligned computational layers; does not establish which transcription is epigraphically correct",
+      "conditional_null_expectation": 28.573786181139123,
+      "exchangeability_block": "R664 physical artefact x current-layer damage x Zolden-layer damage x sign span",
+      "exchangeable_strata": 62,
+      "name": "WITHIN_ARTIFACT_LAYER_SPECIFIC_DAMAGE_SIGN_SPAN_ADVERSE_OVERLAP",
+      "null_max": 46,
+      "null_mean": 28.5518,
+      "null_min": 13,
+      "observed_same_locus_adverse_overlap": 77,
+      "p_one_sided_overlap": 9.999000099990002e-05,
+      "physical_artifacts": 49,
+      "rows": 267,
+      "seed": 679,
+      "simulations": 10000
+    },
+    "token_contingency": {
+      "both_adverse": 132,
+      "both_adverse_same_source_sign_sequence": 114,
+      "neither_adverse": 921,
+      "sigla_current_only_adverse": 85,
+      "zolden_only_adverse": 0
+    }
+  },
+  "status": "SOURCE_FAMILY_AND_ALIGNMENT_APPARATUS_AUDIT_NOT_DECIPHERMENT",
+  "strict_encoded_ordinal_lineation": {
+    "automatic_changes": 0,
+    "construct": "encoded ordinal lineation agreement, not direct physical placement",
+    "evidence_classes": {
+      "ALL_EVENTS_SAME_ORDINAL_INDEX_BOTH_LAYERS": 192,
+      "ENCODED_ORDINAL_LINEATION_CONFLICT": 829,
+      "NO_INFORMATIVE_ENCODED_ORDINAL_COMPARISON": 2741,
+      "PARTIAL_OR_SINGLE_LAYER_SAME_ORDINAL_INDEX": 151
+    },
+    "lines": 3913,
+    "r678_recomputed_counts": {
+      "HIGH": 343,
+      "MEDIUM": 829,
+      "NONE": 2741
+    },
+    "recommended_high_to_medium": 151,
+    "strict_counts": {
+      "HIGH": 192,
+      "MEDIUM": 980,
+      "NONE": 2741
+    }
+  },
+  "verdict": "DEPENDENT_SOURCE_LAYERS_AND_ALIGNMENT_NUISANCE_REQUIRE_EXPLICIT_SEPARATION",
+  "vs_suffix_parser_audit": {
+    "all_tokens_cardinality_exact": true,
+    "candidate_status": "APPARATUS_PARSER_RULE_CANDIDATE_NOT_BASELINE_MUTATION",
+    "fail": 0,
+    "pass": 34,
+    "rule": "VS is tested as a catalogue suffix, not a hyphen-separated sign",
+    "tokens": 34
+  }
+}
