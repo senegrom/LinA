@@ -1,34 +1,43 @@
-# Translation status after R678
+# Translation status after R682
 
 ## Current answer
 
 The repository does not have a defensible word-for-word translation of Linear
 A. It has an inherited whole-corpus functional rendering, a new source-critical
 apparatus, and an evidence-first rebuild-only semantic-frame edition that keeps
-sign content, physical-line placement, structure, attachment, lexical meaning,
-and completeness separate.
+sign content, encoded ordinal lineation, structure, attachment, lexical meaning,
+and completeness separate. Display, review, and onomastic links are typed
+provenance, not translations.
 
 For new work, use these layers in order:
 
 1. `reports/r664/source_critical_alignment.json` for witness agreement and
    disagreement;
-2. `artifacts/r678/semantic_frame_v2.json` (rebuild locally) for the current
-   typed interface; R665 is its frozen historical input;
-3. `reports/r666/further_entry_audit.tsv` before asserting cross-line scope;
-4. R667/R669 abstentions before assigning a clean-core role or numbered-sign
+2. `reports/r679/source_family_alignment_calibration.json` and the detailed
+   [`R679 source-family alignment note`](R679_SOURCE_FAMILY_ALIGNMENT.md) before
+   treating computational-layer agreement as independent witness support or
+   ordinal lineation as direct physical placement;
+3. `reports/r680/display_span_provenance.tsv` before interpreting an English
+   display label as source-linked;
+4. `artifacts/r682/semantic_frame_v3_onomastic.json` (rebuild locally) for the
+   current typed overlay, validated by
+   [`schemas/r682_semantic_frame_v3_onomastic.schema.json`](schemas/r682_semantic_frame_v3_onomastic.schema.json),
+   with R681 semantic-frame v3 as its reversible base;
+5. `reports/r666/further_entry_audit.tsv` before asserting cross-line scope;
+6. R667/R669 abstentions before assigning a clean-core role or numbered-sign
    value;
-5. R670's material/domain failure before extrapolating structure across support
+7. R670's material/domain failure before extrapolating structure across support
    types or scripts;
-6. R674/R676/R677 before treating an English display label, source-confidence
+8. R674/R676/R677 before treating an English display label, source-confidence
    score, or cross-source stable spelling as a meaning; and
-7. `CORPUS_TRANSLATION.md` only as the legacy inherited functional surface.
+9. `CORPUS_TRANSLATION.md` only as the legacy inherited functional surface.
 
 ## What changed
 
 | Round | Question | Result | Translation consequence |
 |---|---|---|---|
 | R664 | Do the committed witnesses align at sign, word, and line level? | Baseline↔SigLA 965/1,260 exact/boundary (76.59%); baseline↔Zolden 1,067/1,212 (88.04%); SigLA↔Zolden 1,062/1,175 (90.38%). | Cite apparatus events; do not silently choose a witness or turn boundary differences into sign substitutions. |
-| R665 | Can the whole corpus be rendered without collapsing evidence types? | 1,721 records and 3,913 physical lines represented; diplomatic tokens are source-linked; inherited lexical and attachment conjectures are isolated and disabled. | Use five confidence axes and controlled structural paraphrases; no canonical rewrite. |
+| R665 | Can the whole corpus be rendered without collapsing evidence types? | 1,721 records and 3,913 physical lines represented; diplomatic tokens are source-linked; inherited lexical and attachment conjectures are isolated and disabled. | Use five separate confidence axes and controlled structural paraphrases; no canonical rewrite. |
 | R666 | Does an entity or commodity carry automatically into *Further entry for* lines? | Entity 0/76 held out; commodity 31/81 (0.383), no better than null; zero promotions. | Keep cross-line subjects and commodities empty unless separately evidenced. |
 | R667 | Can target-free context assign broad roles in the clean core? | Macro-F1 gain 0.0021; balanced-accuracy gain 0.0025; TOTAL_OPERATOR recall 0; 93/93 abstain. | Do not backfill FUNCTION roles from surrounding layout. |
 | R668 | Can the narrow masked-value method recover known Linear B values? | Held-out top-1 38/40; MRR 0.965; 38/38 selective accuracy; permutation p = 0.00009999. | The method has a positive control, but only within its narrow one-edit/overlapping-source domain. |
@@ -36,9 +45,13 @@ For new work, use these layers in order:
 | R670 | Does sign-blind administrative topology transfer across material or script? | Clay LOSO passes (gain 0.060), but vessel and sealing transfers fail; CH↔LA degree-preserving test abstains for missing exact-pair/domain metadata. | Do not generalize a clay structural model to other supports or treat the 32/60 aggregate as a rescorable same-language/role result. |
 | R674 | Does each non-NONE lexical-confidence label carry typed lexical evidence? | 849 lines were non-NONE, but zero carry typed lexical-evidence references; 888 English trigger slots are display conventions or structural/function labels. | Set lexical semantics to NONE/not assessed; retain labels only with an explicit display class. |
 | R675 | Is the 802/5,144 versus 772/4,942 SigLA discrepancy a decoder undercount? | No. The tracked 772/4,942 Marshal witness is structurally exhausted; the pinned extractor uses the same population definition for an absent 802/5,144 snapshot. Aggregate difference +30/+202; exact membership unreconstructable. | Treat the historical declaration as a superseded snapshot, not as missing rows or a reconstructed additive release. |
-| R676 | Does R665 source confidence respect aligned-source evidence? | Sign-content sensitivity finds zero overstatements; 80 HIGH physical-line labels have exact signs but non-invariant lineation and require HIGH→MEDIUM in a combined line-local score. | Separate sign content from placement; never flatten exact signs and differing lineation into one score. |
+| R676 | Does R665 source confidence respect aligned-source evidence? | Sign-content sensitivity finds zero overstatements; 80 HIGH combined line-local labels have exact signs but non-invariant lineation and require HIGH→MEDIUM in the then-named placement construct. | Separate sign content from encoded lineation; never flatten exact signs and differing line indexes into one score. |
 | R677 | Are R665 structural loci invariant across the directly linked source layers? | 624/781 exact-or-boundary (0.799); artefact-weighted 0.793; bootstrap 95% [0.751, 0.832]; substitutions 157/781. The strong gate fails. | The 157-slot queue is transcription review only (`NO_AUTOMATIC_CHANGE`), not role or meaning validation. |
-| R678 | Can those controls be applied to the whole interface without rewriting science? | 1,721 records/3,913 lines/5,290 slots preserved. Sign content = 139/1,124/2,650 HIGH/MEDIUM/LOW; independent placement = 343 HIGH, 829 MEDIUM, 2,741 NONE; 849 lexical labels reset to NONE/not assessed. | Use the evidence-first typed-slot renderer and six separate axes. The canonical translation remains untouched. |
+| R678 | Can those controls be applied to the whole interface without rewriting science? | 1,721 records/3,913 lines/5,290 slots preserved. Sign content = 139/1,124/2,650 HIGH/MEDIUM/LOW; legacy placement construct = 343 HIGH, 829 MEDIUM, 2,741 NONE; 849 lexical labels reset to NONE/not assessed. | Historical v2 interface only; its placement construct is provenance in R681. The canonical translation remains untouched. |
+| R679 | Are the aligned layers independent, and does placement terminology match the measured evidence? | They are dependent computational layers; Zolden is a derived compilation, not an independent epigraphic witness, and 0 independent witnesses were inspected. Strict encoded ordinal lineation = 192 HIGH / 980 MEDIUM / 2,741 NONE; 151 legacy HIGH→strict MEDIUM migrations are recommended. | R681 subsequently activates the axis and labels. Treat the dependence p-value as diagnostic only; do not infer epigraphic correctness or physical placement. |
+| R680 | Can display labels be linked to exact diplomatic spans without becoming lexical evidence? | 897 refs on 849 lines: 91 exact / 3 boundary / 48 variant / 662 baseline-only / 93 no token-level comparison; 800 whole / 3 boundary / 1 mixed / 93 none. | Cite the typed span/status; aligned computational layers are not independent witnesses and lexical evidence remains zero. |
+| R681 | Can the stricter apparatus become the active interface reversibly? | Semantic-frame v3 activates encoded ordinal lineation, preserves R678 placement as legacy provenance, attaches exactly 157 review-only annotations, and reverses exactly to R680/R678. | Use v3 for current lineation and review provenance; no alias, parser candidate, source reading, or semantic mutation is adopted. |
+| R682 | Can onomastic material be exposed without creating readings or person/place decisions? | R644's screen detected no inventory-wide enrichment; 29 refs on 19 exact token spans / 11 surfaces keep 6 homograph types, 4 imported priors, 5 legacy dossiers, and 4 optional disabled bundles distinct. | Zero new person/place resolutions; registered anchors keep only upstream status. Lexical semantics NONE = 3,913; lexical refs = 0; 610 inherited + 4 optional = 614 total / 0 enabled. |
 
 ## Source-critical limits
 
@@ -71,29 +84,34 @@ metadata required to rerun R670.
 
 ## Semantic-frame contract
 
-Each R678 line reports six non-collapsed axes:
+Each current R681/R682 line reports six non-collapsed axes:
 
 - sign content;
-- physical-line placement;
+- encoded ordinal lineation;
 - structural role;
 - cross-line attachment;
 - lexical semantics; and
 - completeness.
 
-The placement axis consults only R664 line relations: HIGH requires an explicit
-`SAME_INDEX` event, MEDIUM means a lineation difference is present, and NONE
-means placement was not assessed. `WORD_BOUNDARY_DIFFERENCE` is non-informative
-because R664 assigns it before comparing line indices. The axis does not
-inspect sign conflict or damage. `HIGH` sign content is agreement among available aligned
-transcription/source layers, which are not asserted to be independent
+The active lineation axis reports agreement in encoded ordinal line indexes,
+not direct physical placement. HIGH requires same-index evidence in both
+aligned layers, MEDIUM covers a conflict or partial/single-layer same-index
+evidence, and NONE means no informative ordinal comparison. It does not inspect
+content or damage, and the R679 dependence p-value never feeds confidence. The
+R678 physical-placement value survives only in `legacy_r678_interface`.
+`HIGH` sign content is agreement among available aligned transcription/source
+layers, which are dependent computational layers rather than independent
 epigraphic witnesses.
 
 The diplomatic surface is the actual baseline sign sequence, with damage,
 uncertainty, ligatures, numerals, and dividers preserved. The inherited R653
 functional prose is kept under a provenance-only legacy field. The default
-renderer shows typed slots, not a fluent paraphrase. Name-shaped
-slots become neutral `ENTITY/HEADING` placeholders unless an independent
-anchor warrants more. Optional hypothesis-inclusive prose is always separately
+renderer shows typed slots, not a fluent paraphrase. R680 display refs state
+whether a label has an exact, boundary, variant, baseline-only, or unassessed
+diplomatic relation. R682 onomastic refs point to exact token spans but are
+explicitly non-lexical; imported anchors and legacy profiles do not resolve
+person versus place. Name-shaped slots remain neutral `ENTITY/HEADING`
+placeholders. Optional hypothesis-inclusive prose is always separately
 named and cannot enable a hypothesis or change the conservative field.
 
 ## Promotion firewall
@@ -108,7 +126,8 @@ A future change may move:
 - READ or lexical gloss only through independent evidence beyond these
   structural procedures.
 
-No fluent paraphrase, exact Linear B homograph, diagnostic winner, small
+No fluent paraphrase, exact Linear B homograph, registered prior, legacy
+person/place profile, diagnostic winner, small
 p-value without its effect-size gates, repeated token on one physical object,
 or aggregate cross-script overlap without pair/domain metadata can promote a
 claim.

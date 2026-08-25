@@ -35,8 +35,8 @@ When surfaces disagree, use this order:
 1. identified source snapshot plus numbered analysis script;
 2. sibling numbered `_results.txt` and machine-readable report;
 3. source-critical apparatus (`r664`, with its snapshot status resolved by
-   `r675`) and the current evidence-first semantic-frame contract (`r678`) for
-   translation-facing questions;
+   `r675`), the `r679` source-family/lineation calibration, and the current
+   R682-on-v3 evidence-first interface for translation-facing questions;
 4. `STATE.md`;
 5. `FINDINGS.md`;
 6. `PAPER_admin_system.md`;
@@ -49,7 +49,7 @@ A commit message or presentation page cannot promote a claim.
 
 Historical science runs through `r573`; the maintenance-only project interval
 574–616 is followed by evidence-intake and controlled follow-up science
-`r617`–`r678`. The missing `r622` address is intentional, and `r625`–`r628`
+`r617`–`r682`. The missing `r622` address is intentional, and `r625`–`r628`
 contain parallel registered scripts rather than a forced renumbering of work
 that was independently queued.
 
@@ -97,16 +97,35 @@ small audit/report files, and deterministic tests. Generated translation
 surfaces must never overwrite `CORPUS_TRANSLATION.md`; that legacy flagship
 changes only through an explicit, separately reviewed edition decision.
 
-R665 remains the frozen first-edition contract. The current translation-facing
-interface is R678, documented in
+R665 remains the frozen first-edition contract. R678 is the frozen historical
+v2 contract, documented in
 [`SEMANTIC_FRAME_EDITION_V2.md`](SEMANTIC_FRAME_EDITION_V2.md), with its full
-rebuild-only JSON/Markdown under ignored `artifacts/r678/`. R678 reports six
-separate axes—sign content, physical-line placement, structure, attachment,
-lexical semantics, and completeness—with placement at 343 HIGH / 829 MEDIUM /
-2,741 NONE. It clears 849 unsupported legacy lexical
-axis labels, retains the 80 exact-sign/lineation-split cases explicitly, and
-uses R677's 157-slot queue only for transcription review. None of these
-interfaces may promote a reading or rewrite the canonical translation.
+rebuild-only JSON/Markdown under ignored `artifacts/r678/`. Its legacy
+physical-placement construct is 343 HIGH / 829 MEDIUM / 2,741 NONE; it clears
+849 unsupported legacy lexical-axis labels and retains the 80
+exact-sign/lineation-split cases explicitly.
+
+R679 establishes that the aligned computational layers are dependent rather
+than independent epigraphic witnesses and measures encoded ordinal lineation,
+not direct physical placement. Its full method and claim ceiling are in
+[`R679_SOURCE_FAMILY_ALIGNMENT.md`](R679_SOURCE_FAMILY_ALIGNMENT.md). R680 then attaches typed display-to-diplomatic
+span provenance to 897 slots on 849 lines. R681 publishes the v3 base contract,
+with active encoded ordinal lineation at 192 HIGH / 980 MEDIUM / 2,741 NONE,
+the R678 placement construct preserved only as legacy provenance, and all 157
+R677-derived annotations restricted to transcription/apparatus review.
+
+The current translation-facing interface is the reversible R682 typed
+onomastic-provenance overlay documented in
+[`R682_TYPED_ONOMASTIC_EVIDENCE.md`](R682_TYPED_ONOMASTIC_EVIDENCE.md), validated
+by the closed
+[`r682_semantic_frame_v3_onomastic.schema.json`](schemas/r682_semantic_frame_v3_onomastic.schema.json).
+It inherits the R681 v3 base documented in
+[`SEMANTIC_FRAME_EDITION_V3.md`](SEMANTIC_FRAME_EDITION_V3.md). Its full
+rebuild-only edition is `artifacts/r682/semantic_frame_v3_onomastic.json`. R682
+adds 29 typed references on 19 exact token spans under the controlling R644
+null; it resolves no person/place class and creates no lexical evidence. None
+of these interfaces may promote a reading or rewrite the canonical
+translation.
 
 ## Corrections
 

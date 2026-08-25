@@ -5,7 +5,7 @@
 The analyses load
 [`data/lineara.xyz/inscriptions.json`](../data/lineara.xyz/inscriptions.json), a
 frozen repository snapshot of lineara.xyz containing **1,721 source records**.
-`data/lineara.xyz/LinearAInscriptions.json`, used by R664–R678, is a
+`data/lineara.xyz/LinearAInscriptions.json`, used by R664–R682, is a
 byte-identical alias at SHA-256
 `cb3353688126f77f7f7af3059afed7cd582920fc03926b332057c639c333e660`.
 That is not safely equivalent to a count of physical documents: faces,
@@ -103,7 +103,7 @@ source changes through named downstream tests before considering promotion.
   additive or per-document diff and must not be reconstructed by guesswork.
 - **Recent computational work.** The Briakos thesis, the Logos preprint, and
   Tsirkas corpus-validation release are registered with exact versions and
-  hashes. Only the independently reproduced correction facts and methodological
+  hashes. Only the separately reproduced correction facts and methodological
   comparisons are ingested. External code, protected corpora, and PDFs are not
   redistributed.
 
@@ -119,10 +119,11 @@ that need corrected livestock identities should apply
 
 ## R664 multi-source critical alignment
 
-R664 aligns three committed witnesses without treating any as a translation
-authority: the frozen 1,721-record lineara.xyz baseline, the directly decoded
-SigLA witness above, and the older Zolden-derived tables. RILA-S1 has **zero
-committed crosswalk rows** and is explicitly marked `MISSING_WITNESS`.
+R664 aligns three committed computational transcription layers without treating
+any as a translation authority: the frozen 1,721-record lineara.xyz baseline,
+the directly decoded SigLA layer above, and the older Zolden-derived tables.
+RILA-S1 has **zero committed crosswalk rows** and is explicitly marked
+`MISSING_WITNESS`.
 
 This section reports the frozen R664 alignment. R675 changes only the snapshot
 identity status from unresolved to `HISTORICAL_SNAPSHOT_SUPERSEDED`; it does not
@@ -146,6 +147,50 @@ promote a sign identity, reading, gloss, or language assignment.
 The reproducible outputs are `reports/r664/source_critical_alignment.json`,
 `alignment_events.tsv`, `document_crosswalk.tsv`, and
 `source_inventory.tsv`.
+
+## R679–R682 source-family and interface provenance
+
+R679 pins the R664 apparatus and the R677 line/slot tables and classifies the
+Zolden layer as `DERIVED_COMPILATION_NOT_INDEPENDENT_EPIGRAPHIC_WITNESS`. Its
+declared ancestry includes Younger uncertainty marks, SigLA,
+GORILA/lineara.xyz reconciliation, and two Linear B digitizations. The three
+aligned layers are therefore dependent computational layers; **0 independent
+epigraphic witnesses were directly inspected** in R679.
+The complete method, queue classes, dependence controls, and claim ceiling are
+documented in
+[`R679_SOURCE_FAMILY_ALIGNMENT.md`](R679_SOURCE_FAMILY_ALIGNMENT.md).
+
+The dependence population contains 1,138 one-to-one comparable loci on 318
+physical artefacts. Both aligned source layers are adverse at 132 loci, and 114
+of those retain identical source sign sequences. R679's restricted permutation
+is explicitly an exploratory dependence diagnostic. It does not determine
+which transcription is epigraphically correct, and its p-value is never a
+line-confidence input.
+
+R679 also replaces the interpretation of R678's legacy placement label with
+the construct actually measured: encoded ordinal lineation agreement, not
+direct physical placement. The strict counts are 192 HIGH / 980 MEDIUM / 2,741
+NONE. The 151 legacy HIGH-to-strict-MEDIUM rows are construct/evidence-gate
+migrations, not corrections or downgrades of a physical fact.
+
+R680 adds typed display-to-diplomatic provenance for exactly 897 slots on 849
+lines without creating lexical evidence. R681 makes encoded ordinal lineation
+active in semantic-frame v3, preserves the R678 placement object only as legacy
+provenance, and attaches all 157 review rows as transcription/apparatus review
+only. R682 then adds 29 typed onomastic references on 19 exact token spans under
+the controlling null R644 screen. The two Linear B indexes are digitizations of
+the same corpus, not independent epigraphic witnesses. R682 makes zero new
+person/place resolutions: legacy dossiers and optional bundles stay
+review-only/unresolved, while registered anchors retain only their upstream
+status. No reading or lexical evidence is promoted.
+
+The current interface is the
+[`R682 typed onomastic-provenance overlay`](R682_TYPED_ONOMASTIC_EVIDENCE.md),
+validated by its closed
+[`R682 schema`](schemas/r682_semantic_frame_v3_onomastic.schema.json), and
+inheriting the [`semantic-frame v3 base`](SEMANTIC_FRAME_EDITION_V3.md). Checked provenance
+surfaces are under `reports/r679/` through `reports/r682/`; the rebuild-only
+current JSON is `artifacts/r682/semantic_frame_v3_onomastic.json`.
 
 ## RILA Supplement 1
 

@@ -10,7 +10,7 @@ the look-elsewhere problem faster than it increases information.
 
 The next programme therefore used **new or revised evidence under a frozen
 model**. Its first phase is `r617`–`r621`; registered formula/morphology controls
-and 2026 source audits continue through `r678` (with intentional gaps
+and 2026 source audits continue through `r682` (with intentional gaps
 and parallel registered scripts in several batches). These rounds are complete at the
 resolution of the currently inspected evidence. They improve provenance and
 future testability but move no r573 headline.
@@ -27,7 +27,7 @@ future testability but move no r573 headline.
 | `r623`–`r624` | Direct audit of the 2026 offering-formula and terminal `-JE` proposals | Formula order is real (16 documents / 50 comparisons / 0 inversions); `-JE` is an unnamed non-counted edge/relational candidate, not a named case or reading. |
 | `r625`–`r628` | Source robustness, deletion grammar, morphology/productivity, isolated-label, and formula-gap controls | No general paradigm, productive affix, gap token, or isolated-label meaning passes all registered gates; global held-out productivity is 0/100. |
 | `r629` | Text-only FC-H named tests plus P36 registration | Useful measurements (17/26 closure, 6 upward edits, stable raw order), but the provisional P12/P34 `SUPPORT` labels are reclassified by r632 because r629 omitted metadata effects and the exact event thresholds did not fire. |
-| `r630` | Independent-source correction adjudication and P36 blindness amendment | HT119 is edition-anchored; five corrections remain unadjudicated in-repo; the known HT27a counter-instance is pre-declared and excluded from future blind P36 scoring. |
+| `r630` | Compiled-edition correction adjudication and P36 blindness amendment | HT119 is reported as GORILA-edition-anchored through the external compilation; five corrections remain unadjudicated in-repo; the known HT27a counter-instance is pre-declared and excluded from future blind P36 scoring. |
 | `r631` | June 2026 SigLA Theran face/physical-object reconciliation | 7 face records / 6 objects / 1 exact object / 5 conflicts / 1 split object; source overlay only. |
 | `r632` | Exact downstream sensitivity plus P12/P33/P34 adjudication | All three registered triggers remain unmet. P12 moves 16/26 to 17/27 inside its bound; P33 remains 4/4; P34 archive order and scale remain stable. |
 | `r633` | Direct audit of 31 named hypotheses in *The Wor(l)ds of Linear A* | 60/70 cited forms reproduce; only 6/7 central-root forms literally contain `I-*301`; VSO/acrophony are not identified; the four-site roundel `A-` result is exploratory and post-selected. |
@@ -35,7 +35,11 @@ future testability but move no r573 headline.
 | `r635` | SigLA 2026 remainder reconciliation and correction queue | 4 exact / 8 conflicts / 1 label-scheme-open / 5 extraction gaps; baseline unchanged. |
 | `r636` | Current-source correction and recent-results audit | 18 exact AB21/AB22 family corrections across 14 documents; KH101 resolved in favour of the populated record; 1,378-row damage sidecar; no lexical, phonetic, grammatical, or affiliation promotion. |
 | `r664`–`r670` | Source-critical alignment, typed semantic frame, scope/role controls, and known-script/domain-transfer tests | Witness differences are explicit; cross-line carry, masked role prediction, Linear-A sound transfer, and vessel/sealing domain transfer do not pass their promotion gates. R665 remains a frozen first-edition interface. |
-| `r674`–`r678` | Detailed provenance, snapshot, confidence, and cross-witness alignment followed by an evidence-first interface | 849 legacy lexical-axis lines have 0 typed lexical references; R675 resolves the committed 772/4,942 SigLA payload as complete and the absent 802/5,144 declaration as a superseded snapshot; 80 exact-sign cases have differing lineation; the strong R677 invariance gate fails and yields a 157-slot review queue. R678 performs no promotion or canonical rewrite. |
+| `r674`–`r678` | Detailed provenance, snapshot, confidence, and cross-witness alignment followed by the historical v2 interface | 849 legacy lexical-axis lines have 0 typed lexical references; R675 resolves the committed 772/4,942 SigLA payload as complete and the absent 802/5,144 declaration as a superseded snapshot; 80 exact-sign cases have differing lineation; the strong R677 invariance gate fails and yields a 157-slot review queue. R678 performs no promotion or canonical rewrite. |
+| `r679` | Source-family dependence, queue-nuisance, and encoded-lineation calibration | The three aligned computational layers are dependent rather than independent epigraphic witnesses; 0 independent witnesses were directly inspected. All 157 queue rows remain review-only, and strict encoded ordinal lineation is 192/980/2,741 HIGH/MEDIUM/NONE. |
+| `r680` | Typed display-to-diplomatic span provenance | Exactly 897 slots on 849 lines receive typed span links: 91 exact / 3 boundary / 48 variant / 662 baseline-only / 93 without token-level comparison. Lexical evidence remains empty. |
+| `r681` | Evidence-first semantic-frame v3 migration | Encoded ordinal lineation becomes active; the R678 placement construct is retained only as legacy provenance; 157 transcription/apparatus-review annotations and all R680 references are preserved under exact reversal gates. |
+| `r682` | Typed onomastic-provenance overlay under the R644 null | 29 references cover 19 exact token spans / 11 surfaces; zero new person/place resolutions, optional bundles disabled, imported anchors upstream-status-only, and no reading or lexical meaning promoted. |
 
 ## r617 — authoritative corpus delta and frozen predictions
 
@@ -159,8 +163,9 @@ metadata changes and scored the coarse FC-H routing event even though the exact
 r563 triggers were absent. R632 records this as an explicit reclassification,
 not a deletion of the earlier ledger.
 
-R630 independently anchors HT119 to the printed GORILA value, leaves the other
-five corrections unresolved at the available in-repo image/sign resolution,
+R630 records HT119 as GORILA-edition-anchored through the external
+compilation, leaves the other five corrections unresolved at the available
+in-repo image/sign resolution,
 and pre-declares an HT27a correction that would move its residual away from
 closure. Those source findings and the append-only P36 blindness amendment are
 retained unchanged.
@@ -190,7 +195,7 @@ added for plate collation. The 1,378-row damage-marker annex reconciles exactly
 to r547. Recent computational work strengthens adequacy/falsification controls
 but supplies no new decipherment result.
 
-## R664–R678 — translation improvement under an evidence firewall
+## R664–R682 — translation improvement under an evidence firewall
 
 These rounds implement the next translation-facing programme without changing
 the frozen baseline or canonical edition:
@@ -220,20 +225,44 @@ the frozen baseline or canonical edition:
    the tracked 772-document / 4,942-attestation Marshal map is fully traversed;
    the absent historical 802/5,144 snapshot is superseded, leaving only an
    unreconstructable aggregate +30/+202 difference;
-10. **separate sign agreement from physical-line placement** (`r676`): 80
-    legacy HIGH cases retain exact sign content but are split by source-layer
-    lineation;
+10. **separate sign agreement from the legacy placement construct** (`r676`):
+    80 legacy HIGH cases retain exact sign content but are split by encoded
+    source-layer lineation;
 11. **require structural invariance across aligned source layers** (`r677`):
     the strong gate fails and 157 slots enter a transcription-review queue,
-    with no semantic mutation; and
-12. **make the evidence-first edition the default interface** (`r678`): six
-    uncollapsed axes include placement at 343 HIGH / 829 MEDIUM / 2,741 NONE,
-    while lexical semantics remains NONE without typed evidence.
+    with no semantic mutation;
+12. **publish the historical evidence-first v2 interface** (`r678`): six
+    uncollapsed axes include the legacy placement construct at 343 HIGH / 829
+    MEDIUM / 2,741 NONE, while lexical semantics remains NONE without typed
+    evidence;
+13. **calibrate source-family dependence and lineation** (`r679`): the aligned
+    computational layers are dependent; Zolden is a derived compilation, not
+    an independent epigraphic witness, and 0 independent epigraphic witnesses
+    are directly inspected. All 157 queue rows remain review-only, and the
+    measured construct is encoded ordinal lineation rather than direct physical
+    placement. The detailed method and claim ceiling are in
+    [`R679_SOURCE_FAMILY_ALIGNMENT.md`](R679_SOURCE_FAMILY_ALIGNMENT.md). Its restricted permutation is an exploratory dependence
+    diagnostic only, not an epigraphic-correctness test or confidence input;
+14. **attach display provenance without inventing lexemes** (`r680`): 897
+    display slots on 849 lines receive exact typed diplomatic-span links while
+    lexical evidence remains empty;
+15. **migrate reversibly to semantic-frame v3** (`r681`): encoded ordinal
+    lineation becomes active at 192 HIGH / 980 MEDIUM / 2,741 NONE, the R678
+    construct remains legacy-only, and 157 typed review annotations preserve
+    zero automatic changes; and
+16. **expose onomastic material as typed provenance** (`r682`): 29 references
+    on 19 exact spans remain controlled by the null R644 inventory screen, with
+    zero new person/place resolutions and every optional bundle disabled;
+    registered anchors retain only their upstream status.
 
 This sequence narrows the next legitimate translation gain to new evidence,
-not a more expressive paraphraser. The R665 rebuild remains a frozen historical
-interface; the R678 evidence-first rebuild documented in
-[`SEMANTIC_FRAME_EDITION_V2.md`](SEMANTIC_FRAME_EDITION_V2.md) is current.
+not a more expressive paraphraser. The R665 and R678 rebuilds remain frozen
+historical interfaces. The current interface is the R682 overlay documented in
+[`R682_TYPED_ONOMASTIC_EVIDENCE.md`](R682_TYPED_ONOMASTIC_EVIDENCE.md), validated
+by the closed
+[`R682 schema`](schemas/r682_semantic_frame_v3_onomastic.schema.json). It
+inherits the R681 v3 base contract documented in
+[`SEMANTIC_FRAME_EDITION_V3.md`](SEMANTIC_FRAME_EDITION_V3.md).
 `CORPUS_TRANSLATION.md` remains a historical functional surface and must not be
 read as a diplomatic or lexical edition. No round in this sequence promotes a
 translation or rewrites that canonical file.

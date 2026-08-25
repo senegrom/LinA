@@ -8,7 +8,7 @@ visualisations, and git history. Do not mass-renumber or move them.
 
 - Historical scientific analysis: `r001`–`r573`.
 - Maintenance-only git-log interval: project rounds 574–616.
-- New-evidence and controlled follow-up programme: `r617`–`r678`, with
+- New-evidence and controlled follow-up programme: `r617`–`r682`, with
   `r622` unused, `r623`/`r624` results whose original scripts were not
   recovered from the stalled CI batch, and parallel registered scripts under
   `r625`–`r628`.
@@ -47,7 +47,7 @@ standard library.
 | `r623`/`r624` | Literature audit (Davis 2026): class-level replication, lexical failure, terminal `-JE` screen |
 | `r625`–`r628` | `-JE` robustness + negative paradigm/productivity/formula-gap gates |
 | `r629` | FC-H text-only named tests; exact-trigger status corrected by `r632` |
-| `r630` | Independent-source adjudication: HT119 edition-anchored; pending errata pre-declared; P36 blindness amendment |
+| `r630` | Compiled-edition adjudication: HT119 reported as GORILA-edition-anchored through the external compilation; pending errata pre-declared; P36 blindness amendment |
 | `r631` | SigLA June 2026 Theran face/physical-object reconciliation |
 | `r632` | Full-delta source sensitivity and exact P12/P33/P34 trigger adjudication; registered thresholds not met |
 | `r633` | Direct named-hypothesis audit of *The Wor(l)ds of Linear A* |
@@ -57,11 +57,11 @@ standard library.
 | `r637` | Headline sensitivity of the SigLA word layer; HT9a operator scenario; zero formula/-JE exposure |
 | `r638` | HT9a adjudicated: SA-RO divergence retired as an alignment artifact |
 | `r639` | Fraction pins correction-robust; sign-level A717/A718 surfaces; ingestion sweep and payload cleanup |
-| `r640` | External Zolden hypothesis register audit: no contradictions; two independent convergences |
+| `r640` | External Zolden hypothesis-register audit: no contradictions; two computational convergences, later source-dependence-qualified by `r679` rather than treated as independent epigraphic replication |
 | `r641` | SigLA dating cross-check: 99.3% era agreement; strata and P31 conditionality intact |
 | `r642` | Cretan Hieroglyphic circularity audit: literal `KU-RO` lookup is not independent phonetic evidence |
 | `r643` | Raw-codepoint CH administrative-position screen, scored: 0 corrected candidates; held-out group has 2 corpus attestations but only 1 numeral-rich-screen attestation, still unscoreable |
-| `r644` | LB name-slot homograph screen: null personal-name enrichment; toponym channel re-finds the LB-visible anchors + A-KA-TA; 4 new candidates at candidate tier; P37 registered |
+| `r644` | LB name-slot homograph screen: no inventory-wide personal-name enrichment detected; toponym channel re-finds the LB-visible anchors + A-KA-TA; 4 new candidates at candidate tier; P37 registered |
 | `r645` | Candidate dossiers: TA-NA-TI and KI-DA-RO strengthen, DA-I-PI-TA holds, A-KA-TA ambiguous; PA-I-TO control shows LA slots cannot separate person from place |
 | `r646` | Residue quality-typed: 76/210 source-contested, 38 damage-on-record; CLEAN hard core 93 tokens ≈ 1.77% of everything written |
 | `r647` | Five SigLA extraction gaps closed with zero new conflicts; KN 49 gains a SigLA MM IIA dating; all 2026 SigLA documents reconciled |
@@ -92,13 +92,24 @@ standard library.
 | `r675` | SigLA snapshot mismatch audit: the tracked 772-document/4,942-attestation payload is fully traversed; the absent historical 802/5,144 generated snapshot is superseded and its exact record-level delta is unreconstructable |
 | `r676` | Transcription-confidence calibration: content-only comparison finds zero overstatements; 80 combined line-local `HIGH` labels become `MEDIUM` because their sign content agrees but lineation differs |
 | `r677` | Cross-witness structural-invariance gate: (611 exact + 13 boundary-preserving) / 781 = 0.799; 157 substitutions enter a review-only queue, so the gate fails and semantics do not change |
-| `r678` | Six-axis evidence-first semantic-frame v2: physical-line placement `HIGH`/`MEDIUM`/`NONE` = 343/829/2,741; clears all 849 unsupported lexical semantics with no promotion or canonical rewrite |
+| `r678` | Historical six-axis evidence-first semantic-frame v2: its legacy physical-placement construct is `HIGH`/`MEDIUM`/`NONE` = 343/829/2,741; clears all 849 unsupported lexical semantics with no promotion or canonical rewrite |
+| `r679` | Source-family and alignment-apparatus calibration: the aligned computational layers are dependent, with 0 independent epigraphic witnesses directly inspected; strict encoded ordinal lineation—not direct physical placement—is 192/980/2,741 HIGH/MEDIUM/NONE; all 157 review rows remain review-only |
+| `r680` | Typed display-to-diplomatic provenance: 897 slots on 849 lines receive exact span links; status 91 exact / 3 boundary / 48 variant / 662 baseline-only / 93 no token-level comparison; lexical evidence remains empty |
+| `r681` | Semantic-frame v3: activates encoded ordinal lineation, preserves the R678 placement construct only as legacy provenance, attaches 157 transcription/apparatus-review annotations, and reverses exactly through R680 to R678 |
+| `r682` | Typed onomastic provenance: 29 references on 19 exact token spans / 11 surfaces under the controlling R644 null; zero new person/place resolutions, optional bundles disabled, imported anchors upstream-status-only, and no lexical or entity-class claim promoted |
 
 The canonical synthesis remains [`../STATE.md`](../STATE.md). R648–R651 produce
 no promotion and are summarized in
 [`../reports/batches/R648_R651_SUMMARY.md`](../reports/batches/R648_R651_SUMMARY.md).
-The current claim-safe interface is
-[`../docs/SEMANTIC_FRAME_EDITION_V2.md`](../docs/SEMANTIC_FRAME_EDITION_V2.md).
+R679's source ancestry, dependence diagnostic, review queue, and claim ceiling
+are documented in
+[`../docs/R679_SOURCE_FAMILY_ALIGNMENT.md`](../docs/R679_SOURCE_FAMILY_ALIGNMENT.md).
+The current claim-safe interface is the R682 provenance overlay documented in
+[`../docs/R682_TYPED_ONOMASTIC_EVIDENCE.md`](../docs/R682_TYPED_ONOMASTIC_EVIDENCE.md),
+validated by its closed
+[`R682 schema`](../docs/schemas/r682_semantic_frame_v3_onomastic.schema.json),
+and inheriting the v3 base contract in
+[`../docs/SEMANTIC_FRAME_EDITION_V3.md`](../docs/SEMANTIC_FRAME_EDITION_V3.md).
 
 ## Cretan Hieroglyphic legacy guard
 

@@ -1,5 +1,11 @@
 # Evidence-first semantic-frame edition v3 schema
 
+> **Current base contract.** R681 v3 remains the reversible semantic-frame base.
+> The current translation-facing interface is the
+> [R682 typed onomastic-provenance overlay](R682_TYPED_ONOMASTIC_EVIDENCE.md),
+> validated by its own closed
+> [R682 schema](schemas/r682_semantic_frame_v3_onomastic.schema.json).
+
 Schema `r681-1` is an additive/reversible interface migration over the final
 R680 augmented R678 edition. It is not a translation or decipherment schema.
 The closed machine-readable contract is

@@ -30,7 +30,7 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
 
     def test_current_translation_status_is_fail_closed(self):
         text = (ROOT / "docs/TRANSLATION_STATUS.md").read_text(encoding="utf-8")
-        self.assertIn("after R678", text)
+        self.assertIn("after R682", text)
         self.assertIn("zero provisional candidates", text)
         self.assertIn("93/93 abstain", text)
         self.assertIn("degree-preserving", text)
@@ -39,14 +39,20 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
         self.assertIn("849 lexical labels reset", text)
         self.assertIn("157-slot queue", text)
         self.assertIn("343 HIGH", text)
+        self.assertIn("192 HIGH / 980 MEDIUM / 2,741 NONE", text)
+        self.assertIn("29 refs on 19 exact token spans / 11 surfaces", text)
+        self.assertIn("614 total / 0 enabled", text)
+        self.assertIn("r682_semantic_frame_v3_onomastic.schema.json", text)
         self.assertIn("No fluent paraphrase", text)
 
     def test_semantic_frame_derivatives_are_ignored(self):
         patterns = (ROOT / ".gitignore").read_text(encoding="utf-8").splitlines()
         self.assertIn("artifacts/r665/", patterns)
         self.assertIn("artifacts/r678/", patterns)
+        self.assertIn("artifacts/r681/", patterns)
+        self.assertIn("artifacts/r682/", patterns)
 
-    def test_current_reader_surfaces_point_to_r678(self):
+    def test_current_reader_surfaces_point_to_r682_and_v3(self):
         for relative_path in (
             "README.md",
             "STATE.md",
@@ -54,11 +60,25 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
             "analysis/README.md",
         ):
             text = (ROOT / relative_path).read_text(encoding="utf-8")
-            self.assertIn("r678", text.lower(), relative_path)
+            self.assertIn("r682", text.lower(), relative_path)
+            self.assertIn("SEMANTIC_FRAME_EDITION_V3.md", text, relative_path)
 
         for relative_path in ("README.md", "STATE.md"):
             text = (ROOT / relative_path).read_text(encoding="utf-8")
-            self.assertIn("SEMANTIC_FRAME_EDITION_V2.md", text, relative_path)
+            self.assertIn(
+                "r682_semantic_frame_v3_onomastic.schema.json",
+                text,
+                relative_path,
+            )
+
+        # Historical contracts remain findable, but they are no longer current.
+        for relative_path in (
+            "docs/SEMANTIC_FRAME_EDITION.md",
+            "docs/SEMANTIC_FRAME_EDITION_V2.md",
+        ):
+            text = (ROOT / relative_path).read_text(encoding="utf-8")
+            self.assertIn("Historical interface", text, relative_path)
+            self.assertIn("R682", text, relative_path)
 
     def test_acquisition_queue_separates_access_from_redistribution(self):
         with (ROOT / "data/provenance/evidence_acquisition_queue.tsv").open(

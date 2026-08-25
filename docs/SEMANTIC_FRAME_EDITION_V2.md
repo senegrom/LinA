@@ -1,15 +1,24 @@
 # R678 evidence-first semantic-frame edition v2
 
-R678 is the default claim-safe interface for inspecting the inherited R653
-functional rendering. It is a rebuild-only companion edition, not a
-decipherment and not a replacement for `CORPUS_TRANSLATION.md`.
+> **Historical interface.** This page documents the frozen R678 v2 edition.
+> The current claim-safe interface is the
+> [R682 typed onomastic-provenance overlay](R682_TYPED_ONOMASTIC_EVIDENCE.md)
+> validated by its closed
+> [R682 schema](schemas/r682_semantic_frame_v3_onomastic.schema.json), inheriting
+> the [semantic-frame v3 base](SEMANTIC_FRAME_EDITION_V3.md). R678's checked
+> outputs and measurements remain part of the ledger and are not rewritten.
+
+R678 was a rebuild-only companion edition for inspecting the inherited R653
+functional rendering, not a decipherment and not a replacement for
+`CORPUS_TRANSLATION.md`.
 
 The first edition (R665) prevented cross-line hypotheses from leaking into
 fluent prose. R678 adds two controls found necessary by the detailed source
 alignment:
 
-1. agreement about sign content is separated from agreement about placement
-   on a physical line; and
+1. agreement about sign content is separated from what R678 called placement
+   on a physical line—subsequently classified by R679/R681 as encoded ordinal
+   lineation, not direct physical placement; and
 2. inherited English terms are classified as display labels, never silently
    treated as translated lexemes.
 
@@ -38,9 +47,10 @@ into one score, and no statistical independence is implied:
 
 - `sign_content`: the inherited R665 label capped by R676's content-only
   aligned-source ceiling;
-- `physical_line_placement`: an independent placement-only assessment from
-  R664 `line_relation` fields; it does not inspect sign conflict, damage,
-  inherited grade, or `sign_content`;
+- `physical_line_placement`: a separate, now-legacy assessment from R664
+  `line_relation` fields; it does not inspect sign conflict, damage, inherited
+  grade, or `sign_content`. R679 later established that the measured construct
+  is encoded ordinal lineation, not direct physical placement;
 - `structure`: the unpromoted R665 structural label;
 - `attachment`: the unpromoted R665 same-line/cross-line scope label;
 - `lexical_semantics`: `NONE` until a typed lexical-evidence reference is
@@ -48,8 +58,8 @@ into one score, and no statistical independence is implied:
 - `completeness`: the unpromoted R665 completeness label.
 
 The split preserves all 139/1,124/2,650 HIGH/MEDIUM/LOW sign-content labels.
-Physical-line placement is HIGH on 343 lines with explicit `SAME_INDEX`
-evidence, MEDIUM on 829 lines with at least one lineation difference, and
+The legacy v2 physical-placement label is HIGH on 343 lines with explicit
+`SAME_INDEX` evidence, MEDIUM on 829 lines with at least one lineation difference, and
 NONE/not assessed on 2,741 lines with no informative placement comparison.
 R664 assigns `WORD_BOUNDARY_DIFFERENCE` before comparing line indices, so that
 relation alone is non-informative for placement. Exactly 80
@@ -57,6 +67,9 @@ legacy HIGH lines combine HIGH sign content with MEDIUM placement because their
 sign sequence is exact while source-layer lineation differs. A placement HIGH
 beside LOW sign content is not a promotion: the axes answer different
 questions.
+
+R679's detailed source-family method, dependence diagnostic, and claim ceiling
+are in [`R679_SOURCE_FAMILY_ALIGNMENT.md`](R679_SOURCE_FAMILY_ALIGNMENT.md).
 
 `HIGH` on `sign_content` therefore means agreement among the available aligned
 transcription/source layers. Those layers are not asserted to be independent

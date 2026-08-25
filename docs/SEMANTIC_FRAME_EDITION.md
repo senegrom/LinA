@@ -2,7 +2,10 @@
 
 > **Historical interface.** This page documents the frozen R665 first edition.
 > The current claim-safe interface is the
-> [R678 evidence-first semantic-frame edition v2](SEMANTIC_FRAME_EDITION_V2.md).
+> [R682 typed onomastic-provenance overlay](R682_TYPED_ONOMASTIC_EVIDENCE.md)
+> validated by its closed
+> [R682 schema](schemas/r682_semantic_frame_v3_onomastic.schema.json), inheriting
+> the [semantic-frame v3 base](SEMANTIC_FRAME_EDITION_V3.md).
 > R665's checked outputs and invariants remain part of the scientific ledger;
 > they are not rewritten in place.
 
@@ -15,14 +18,17 @@ from collapsing into one fluent English sentence:
 2. what structural role the current programme actually supports; and
 3. what remains a lexical or cross-line attachment hypothesis.
 
-R678 retains those protections and adds the detailed-alignment controls that
-R665 could not express independently. Its six axes are sign content,
-physical-line placement, structure, attachment, lexical semantics, and
-completeness. It clears 849 unsupported legacy lexical-axis labels and keeps
-the 80 exact-sign/lineation-split cases visible; placement is 343 HIGH / 829
-MEDIUM / 2,741 NONE. R677's failed strong invariance gate contributes a
-157-slot transcription-review queue only. Neither edition promotes a reading
-or rewrites `CORPUS_TRANSLATION.md`.
+R678 later retained those protections and added detailed-alignment controls.
+Its now-historical v2 contract reported six separate axes, including a legacy
+physical-placement construct at 343 HIGH / 829 MEDIUM / 2,741 NONE; it cleared
+849 unsupported lexical-axis labels and kept the 80
+exact-sign/lineation-split cases visible. R679 showed that this construct
+measures encoded ordinal lineation rather than direct physical placement, and
+R681 made that stricter construct active in v3. R677's failed strong invariance
+gate contributes a 157-slot transcription-review queue only. None of these
+editions promotes a reading or rewrites `CORPUS_TRANSLATION.md`.
+R679's full source-family method and claim ceiling are documented in
+[`R679_SOURCE_FAMILY_ALIGNMENT.md`](R679_SOURCE_FAMILY_ALIGNMENT.md).
 
 ## Build
 

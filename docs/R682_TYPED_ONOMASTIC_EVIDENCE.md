@@ -110,6 +110,9 @@ python -m unittest tests.test_r682_typed_onomastic_evidence
 ```
 
 Checked outputs are under `reports/r682/` and the compact console result is
-`analysis/r682_typed_onomastic_evidence_results.txt`. The full generated
-edition, Markdown rendering, and audit are reproducible ignored artifacts
-under `artifacts/r682/`.
+`analysis/r682_typed_onomastic_evidence_results.txt`. The current closed machine
+contract is
+[`schemas/r682_semantic_frame_v3_onomastic.schema.json`](schemas/r682_semantic_frame_v3_onomastic.schema.json);
+it inherits the R681 v3 base while requiring the typed R682 overlay fields. The
+full generated edition, Markdown rendering, and audit are reproducible ignored
+artifacts under `artifacts/r682/`.

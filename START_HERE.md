@@ -8,14 +8,14 @@ entry point for maintained code and new analysis rounds.
 ## Current numbering
 
 - **Scientific analysis ledger:** historical scripts through `r573`, followed by
-  external-evidence and controlled follow-up work `r617`–`r678` (with
+  external-evidence and controlled follow-up work `r617`–`r682` (with
   intentional gaps and some round numbers containing parallel registered tests).
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
   generated surfaces, and audits without adding scientific scripts.
 - The numbering gap is intentional; old scientific filenames remain stable
   citation addresses.
 
-## Current r617–r678 outcome
+## Current r617–r682 outcome
 
 - `r617`: the pinned public source contains no new records relative to the
   committed 1,721-record snapshot; it supplies six transcription corrections,
@@ -39,8 +39,9 @@ entry point for maintained code and new analysis rounds.
   sections; they provisionally label P12/P34 `SUPPORT`, P33 `UNDERPOWERED`, and
   register P36. R632 preserves the measurements but corrects the score because
   the full metadata delta and exact r563 trigger thresholds were not applied.
-- `r630`: the independent GORILA-errata layer edition-anchors HT119's
-  corrected 68 (the one P12 verdict flip); the other five corrections have no
+- `r630`: the compiled GORILA-errata layer reports HT119's corrected 68 as
+  GORILA-edition-anchored (the one P12 verdict flip); no printed edition witness
+  was directly inspected in-repo. The other five corrections have no
   in-repo numeral surface. Pending errata are pre-declared with today's
   impact computation — including HT27a, whose GORILA value would move a
   residual *away* from closure — and P36's blind-scoring set excludes the
@@ -67,7 +68,7 @@ entry point for maintained code and new analysis rounds.
   layer carries no numerals, so numeral corrections stay on the
   GORILA/RILA/errata path; the baseline is unchanged.
 - `r636`: a current-source sweep finds no newer SigLA release or lineara.xyz
-  revision, but independently confirms **18 exact AB21/AB22 family-level
+  revision, but separately confirms **18 exact AB21/AB22 family-level
   corrections across 14 documents** and resolves `KH101` in favour of the
   populated last entry already present in the baseline. A 1,378-row
   damage-marker annex makes the r547 parallel-layer issue machine-readable.
@@ -103,7 +104,8 @@ entry point for maintained code and new analysis rounds.
   contradictions. Convergences: the vowel-onset bias reproduces under a
   fully enumerated exact null (p = 0.0074 on our declared universe), and
   their DĀMOS-holdout onomasticon lands on three of our four registered
-  anchors (PA-I-TO, SE-TO-I-JA, SU-KI-RI-TA) by an independent route.
+  anchors (PA-I-TO, SE-TO-I-JA, SU-KI-RI-TA). R679 later shows this is a
+  dependent-source computational convergence, not independent replication.
   Their kober_grid vs our negative paradigm gates is different-endpoints,
   not contradiction; both programmes refuse the paradigm promotion.
 - `r641`: the SigLA dating layer agrees with the baseline period field at
@@ -183,7 +185,7 @@ entry point for maintained code and new analysis rounds.
   boundaries remain separate apparatus events. No reading or text is promoted.
 - `r665`: builds a source-linked semantic-frame edition beside, not over, the
   canonical translation. It separates actual diplomatic sign tokens, inherited
-  functional rendering, structural paraphrase, five independent confidence
+  functional rendering, structural paraphrase, five separate confidence
   axes, and disabled lexical/attachment hypotheses.
 - `r666`: audits all 391 legacy *Further entry for* lines. No implied
   cross-line carry passes: entity carry is 0/76 held out; commodity carry is
@@ -214,20 +216,46 @@ entry point for maintained code and new analysis rounds.
   tracked 772-document/4,942-attestation payload is fully traversed; the absent
   historical 802/5,144 generated snapshot is superseded, and its exact
   record-level delta cannot be reconstructed from committed evidence.
-- `r676`: separates sign-content agreement from physical-line placement.
+- `r676`: separates sign-content agreement from the historical placement construct.
   Content-only comparison finds zero overstatements; 80 combined line-local
   `HIGH` labels become `MEDIUM` because the signs agree but lineation differs.
 - `r677`: tests structural invariance across the aligned layers. The strong
   gate fails: (611 exact + 13 boundary-preserving) / 781 = 0.799, while 157
   substitutions enter a review-only queue. No semantic assignment changes.
-- `r678`: publishes the six-axis, evidence-first semantic-frame v2. Physical
-  line placement is `HIGH`/`MEDIUM`/`NONE` = 343/829/2,741, all 849 unsupported
+- `r678`: publishes the historical six-axis, evidence-first semantic-frame v2.
+  Its legacy physical-placement construct is `HIGH`/`MEDIUM`/`NONE` =
+  343/829/2,741, all 849 unsupported
   lexical semantics are cleared, and there is no promotion or canonical
-  rewrite. The current interface is
-  [`docs/SEMANTIC_FRAME_EDITION_V2.md`](docs/SEMANTIC_FRAME_EDITION_V2.md).
+  rewrite.
+- `r679`: establishes that the aligned source layers are dependent computational
+  layers; Zolden is a derived compilation, not an independent epigraphic
+  witness, and zero independent witnesses were directly inspected. It computes
+  strict encoded ordinal lineation, not direct physical placement: 192 HIGH /
+  980 MEDIUM / 2,741 NONE, recommending 151 legacy HIGH→strict MEDIUM
+  construct/evidence-gate migrations. R681 subsequently activates the axis and
+  labels. Detailed method: [`docs/R679_SOURCE_FAMILY_ALIGNMENT.md`](docs/R679_SOURCE_FAMILY_ALIGNMENT.md).
+- `r680`: links 897 display labels on 849 lines to typed diplomatic spans;
+  status is 91 exact / 3 boundary / 48 variant / 662 baseline-only / 93 without
+  a token comparison. Lexical evidence remains zero.
+- `r681`: makes encoded ordinal lineation active in semantic-frame v3,
+  preserves R678 placement only as legacy provenance, and attaches exactly 157
+  transcription/apparatus-review annotations. R680 and R678 reverse exactly.
+- `r682`: adds 29 typed onomastic references on 19 exact token spans and 11
+  surfaces under R644's screen, which detected no inventory-wide enrichment.
+  It makes zero new person/place resolutions: R645 dossiers and optional bundles
+  remain review-only/unresolved, while registered anchors retain their upstream
+  status. Lexical semantics are NONE on 3,913 lines; 610 inherited line
+  hypotheses plus four optional root bundles make 614 total, with zero enabled.
+  The current interface is
+  [`docs/R682_TYPED_ONOMASTIC_EVIDENCE.md`](docs/R682_TYPED_ONOMASTIC_EVIDENCE.md)
+  validated by
+  [`docs/schemas/r682_semantic_frame_v3_onomastic.schema.json`](docs/schemas/r682_semantic_frame_v3_onomastic.schema.json);
+  it inherits the R681 base documented in
+  [`docs/SEMANTIC_FRAME_EDITION_V3.md`](docs/SEMANTIC_FRAME_EDITION_V3.md).
 - `r644`: the LB name-slot homograph screen systematizes the proper-name
   channel (the one reading-adjacent route needing no bilingual). Aggregate
-  personal-name-slot enrichment is NULL (p = 0.47 vs the 41.3% base rate),
+  no inventory-wide personal-name-slot enrichment is detected (p = 0.47 vs
+  the 41.3% base rate),
   while the toponym-like channel mechanically re-finds the three
   LB-visible anchors and adds A-KA-TA (Knossos); three new personal-name
   candidates (TA-NA-TI, KI-DA-RO, DA-I-PI-TA) carry double keys. All stay
@@ -253,7 +281,7 @@ entry point for maintained code and new analysis rounds.
   reconciled; overlay in `data/provenance/r647_sigla_gap_overlay.tsv`.
 
 The core r573 coverage and affiliation statements are unchanged. Full outputs
-are the numbered `analysis/r617_*` through `analysis/r678_*` ledger (with the
+are the numbered `analysis/r617_*` through `analysis/r682_*` ledger (with the
   declared gaps), machine-readable companions under `reports/`, and batch
   summaries under `reports/batches/`.
 
@@ -265,9 +293,12 @@ are the numbered `analysis/r617_*` through `analysis/r678_*` ledger (with the
    endpoint.
 3. [`docs/CORPUS_PROVENANCE.md`](docs/CORPUS_PROVENANCE.md) — source granularity,
    RILA-S1 status, and identifier policy.
-4. [`docs/DECIPHERMENT_ROADMAP.md`](docs/DECIPHERMENT_ROADMAP.md) — what
-   `r617`–`r678` implement and which evidence remains blocked.
-5. [`CONTRIBUTING.md`](CONTRIBUTING.md) — evidence and reproducibility gates.
+4. [`docs/R679_SOURCE_FAMILY_ALIGNMENT.md`](docs/R679_SOURCE_FAMILY_ALIGNMENT.md)
+   — detailed source ancestry, dependence diagnostic, review queue, and claim
+   ceiling.
+5. [`docs/DECIPHERMENT_ROADMAP.md`](docs/DECIPHERMENT_ROADMAP.md) — what
+   `r617`–`r682` implement and which evidence remains blocked.
+6. [`CONTRIBUTING.md`](CONTRIBUTING.md) — evidence and reproducibility gates.
 
 ## Maintained commands
 
@@ -328,9 +359,13 @@ python analysis/r675_sigla_snapshot_mismatch_audit.py
 python analysis/r676_transcription_confidence_audit.py
 python analysis/r677_cross_witness_structural_invariance.py
 python analysis/r678_semantic_frame_v2.py
+python analysis/r679_source_family_alignment_calibration.py
+python analysis/r680_display_span_provenance.py
+python analysis/r681_semantic_frame_v3.py
+python analysis/r682_typed_onomastic_evidence.py
 ```
 
-`r629`–`r641`, `r644`–`r647`, `r652`–`r655`, and `r674`–`r678` need only
+`r629`–`r641`, `r644`–`r647`, `r652`–`r655`, and `r674`–`r682` need only
 committed inputs (the frozen baseline, derived source
 manifests, `reports/r617_corpus_delta.json`, and `data/external/zolden/`), so
 they run without the upstream download or any protected source asset.
