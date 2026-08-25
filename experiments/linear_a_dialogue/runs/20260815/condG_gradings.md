@@ -89,3 +89,18 @@ chose the JA-initial variant of all three formula words — the attested
 producing an onset sequence (𐘱𐘱𐘱) that occurs in **no teaching block**.
 Onset harmonisation is the one stylistic axis this register offers, and
 LA1 used it. Recorded as observation; nothing semantic follows.
+
+### Correction (2026-08-25) — the variant-selection claim above is wrong
+
+Verified against `synthetic/STAGE3_STIMULUS.txt` field-by-field (and
+independently by `../../audit_claims.py`): LA1's fields S2–S6 are
+byte-identical to teaching block 01, and S1 is byte-identical to teaching
+block 02's S1. The reply is a one-cut splice of two displayed examples.
+"Its variant selection is not copied" is therefore **false** — every
+JA-variant was copied inside a whole field; the only choice LA1 made was
+which block's S1 to splice (one binary decision, so the "harmonised"
+𐘱𐘱𐘱 onset cannot be distinguished from a coincidence at p = 0.5). The
+cento/attestation facts above remain true but are inherited from the
+stimulus builder's slot-filler harvest, not produced by LA1. My novelty
+check was whole-line equality only — inadequate, as the claim audit says.
+The stylistic-harmonisation observation is withdrawn.
