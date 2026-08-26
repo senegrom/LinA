@@ -1,0 +1,714 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/senegrom/LinA/docs/schemas/r685_site_conditioned_support_recalibration.schema.json",
+  "title": "R685 site-conditioned support recalibration",
+  "description": "Closed contract for the standalone R685 recalibration report. R685 does not extend or mutate the R684 or R682 semantic-frame editions.",
+  "$comment": "R685 is a closed standalone calibration report. It adds no edition, record, line, evidence-reference, hypothesis, reading, role, or sign-value field to R684 or R682.",
+  "type": "object",
+  "required": [
+    "round",
+    "status",
+    "output_contract",
+    "question",
+    "manifest",
+    "source_rebuild",
+    "population",
+    "observed",
+    "pair_inventory",
+    "controlling_recalibration_diagnostic",
+    "named_sensitivities",
+    "sensitivity_ensemble_overlap_audit",
+    "historical_r657_reference",
+    "conditioning_interpretation",
+    "p38_future_replication",
+    "outputs",
+    "firewall",
+    "claim_ceiling"
+  ],
+  "properties": {
+    "round": {"const": "r685"},
+    "status": {"const": "SITE_CONDITIONED_ASSOCIATION_NOT_DETECTED_POST_DISCOVERY_NO_PROMOTION"},
+    "output_contract": {"const": "STANDALONE_RECALIBRATION_NO_SEMANTIC_FRAME_OVERLAY"},
+    "question": {"const": "Does R657's frozen support concordance remain unusual after exact site-pair dependence is conditioned without promoting a post-discovery claim?"},
+    "manifest": {"$ref": "#/$defs/manifest"},
+    "source_rebuild": {
+      "const": {
+        "all_selected_endpoints_baseline_findspot_provenance": true,
+        "all_selected_endpoints_face_collapsed_artifact_distinct": true,
+        "baseline_record_global_word_locators_independently_rejoined": 14,
+        "endpoint_authority": "R684_CHECKED_OCCURRENCE_LEDGER",
+        "r655_occurrence_rows_independently_rejoined": 14,
+        "r656_unordered_type_aggregates_reproduced": true,
+        "r657_generator_rebuilt_checked_json_object": true,
+        "r657_semicolon_fields_positionally_zipped": false,
+        "r657_source_function_and_class_labels_imported": 0,
+        "r657_source_function_and_class_labels_inspected_for_parity_only": true,
+        "r657_unordered_type_aggregates_reproduced": true,
+        "r684_audit_status": "TYPED_OPAQUE_FRONTIER_EVIDENCE_NOT_READING",
+        "r684_reference_rows": 93,
+        "r684_selected_r657_reference_rows": 14,
+        "source_or_corpus_writes": 0
+      }
+    },
+    "population": {
+      "const": {
+        "baseline_findspot_provenance_endpoints": 14,
+        "broad_support_counts": {
+          "INKED_INSCRIPTION": 2,
+          "NODULE": 4,
+          "ROUNDEL": 6,
+          "VESSEL": 2
+        },
+        "cross_site_pairs": 3,
+        "declared_subscript_normalized_alignments": 2,
+        "distinct_exact_sites": 7,
+        "distinct_face_collapsed_physical_artifacts": 14,
+        "distinct_records": 14,
+        "exact_site_counts": {
+          "Arkhalkhori": 1,
+          "Fourni": 1,
+          "Haghia Triada": 2,
+          "Kea": 1,
+          "Khania": 7,
+          "Palaikastro": 1,
+          "Phaistos": 1
+        },
+        "exact_support_counts": {
+          "Clay vessel": 1,
+          "Inked inscription": 2,
+          "Nodule": 4,
+          "Roundel": 6,
+          "Stone vessel": 1
+        },
+        "raw_exact_surface_alignments": 12,
+        "same_site_pairs": 4,
+        "selected_occurrence_endpoints": 14,
+        "selected_types": 7,
+        "unique_record_global_word_locators": 14
+      }
+    },
+    "observed": {
+      "const": {
+        "broad_support_matched_pairs": 7,
+        "confirmatory_inference_allowed": false,
+        "cross_site_pairs": 3,
+        "exact_support_matched_pairs": 6,
+        "same_site_pairs": 4,
+        "selection_status": "POST_DISCOVERY_R656_FREQUENCY_TWO_INDEPENDENT_TYPES",
+        "support_statistic_contract": {
+          "broad_support": "FROZEN_R657_BROAD_SUPPORT_CLASSIFIER",
+          "broad_support_only_merge_in_selected_sample": "Clay vessel AND Stone vessel TO VESSEL",
+          "exact_support": "BYTE_SEMANTIC_EQUALITY_OF_FROZEN_SOURCE_STRINGS_WITH_NO_CASE_FOLDING_OR_SITE_GROUP_ALIASING",
+          "exact_support_labels": [
+            "Clay vessel",
+            "Inked inscription",
+            "Nodule",
+            "Roundel",
+            "Stone vessel"
+          ]
+        }
+      }
+    },
+    "pair_inventory": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 7,
+      "uniqueItems": true,
+      "items": {"$ref": "#/$defs/pairRecord"}
+    },
+    "controlling_recalibration_diagnostic": {"$ref": "#/$defs/testResult"},
+    "named_sensitivities": {"$ref": "#/$defs/namedSensitivities"},
+    "sensitivity_ensemble_overlap_audit": {
+      "const": {
+        "coarsened_only_configurations": 1350,
+        "coarsened_same_cross_pool_configurations": 1575,
+        "ensembles_identical": false,
+        "exactly_four_same_site_edge_configurations": 1575,
+        "exactly_four_same_site_only_configurations": 1350,
+        "intersection_configurations": 225,
+        "interpretation": "Equal universe sizes do not imply equal conditioning: the binary endpoint-pool predicate and the exactly-four-site-equal-edge predicate define different matching ensembles.",
+        "pairwise_intersection_matrix": {
+          "PRIMARY_EXACT_SITE_PAIR_STRATUM": {
+            "PRIMARY_EXACT_SITE_PAIR_STRATUM": 15,
+            "SENSITIVITY_COARSENED_SAME_CROSS_POOLS": 15,
+            "SENSITIVITY_EXACTLY_FOUR_SAME_SITE_EDGES": 15,
+            "SENSITIVITY_EXACT_SITE_PAIR_MULTISET": 15
+          },
+          "SENSITIVITY_COARSENED_SAME_CROSS_POOLS": {
+            "PRIMARY_EXACT_SITE_PAIR_STRATUM": 15,
+            "SENSITIVITY_COARSENED_SAME_CROSS_POOLS": 1575,
+            "SENSITIVITY_EXACTLY_FOUR_SAME_SITE_EDGES": 225,
+            "SENSITIVITY_EXACT_SITE_PAIR_MULTISET": 15
+          },
+          "SENSITIVITY_EXACTLY_FOUR_SAME_SITE_EDGES": {
+            "PRIMARY_EXACT_SITE_PAIR_STRATUM": 15,
+            "SENSITIVITY_COARSENED_SAME_CROSS_POOLS": 225,
+            "SENSITIVITY_EXACTLY_FOUR_SAME_SITE_EDGES": 1575,
+            "SENSITIVITY_EXACT_SITE_PAIR_MULTISET": 105
+          },
+          "SENSITIVITY_EXACT_SITE_PAIR_MULTISET": {
+            "PRIMARY_EXACT_SITE_PAIR_STRATUM": 15,
+            "SENSITIVITY_COARSENED_SAME_CROSS_POOLS": 15,
+            "SENSITIVITY_EXACTLY_FOUR_SAME_SITE_EDGES": 105,
+            "SENSITIVITY_EXACT_SITE_PAIR_MULTISET": 105
+          }
+        }
+      }
+    },
+    "historical_r657_reference": {"$ref": "#/$defs/historicalReference"},
+    "conditioning_interpretation": {
+      "const": {
+        "all_four_recalibrations_same_sample_post_discovery_sensitivities": true,
+        "cleaner_aggregate_topology_comparator": "SENSITIVITY_EXACT_SITE_PAIR_MULTISET",
+        "conditions_observed_label_to_site_topology_assignment": true,
+        "controlling_diagnostic_classification": "MAXIMALLY_CONDITIONED_POST_DISCOVERY_CONSERVATIVE_CONDITIONAL_DIAGNOSTIC_NOT_CONFIRMATORY",
+        "controlling_exact_site_pair_stratum_fraction": "1/5",
+        "controlling_exact_site_pair_stratum_p": 0.2,
+        "controlling_model_prespecified": false,
+        "failure_to_reject_interpreted_as_no_effect": false,
+        "independent_confirmation_tests": 0,
+        "informative_primary_stratum_support_endpoints": {
+          "Nodule": 2,
+          "Roundel": 4
+        },
+        "interpretation": "The frozen concordance is descriptive, but support conditioning beyond the observed type-assigned exact-site-pair strata is not detected.",
+        "only_informative_primary_stratum": ["Khania", "Khania"],
+        "p_values_combined": false,
+        "p_values_selected_by_minimum": false,
+        "sensitivity_results_override_controlling_diagnostic": false,
+        "singleton_strata": 4,
+        "site_conditioned_association_detected": false,
+        "successes_forced_before_permutation": {
+          "broad_support_matched_pairs": 4,
+          "exact_support_matched_pairs": 3
+        }
+      }
+    },
+    "p38_future_replication": {"$ref": "#/$defs/p38Wrapper"},
+    "outputs": {
+      "const": {
+        "null_distributions": "reports/r685/null_distributions.tsv",
+        "pair_inventory": "reports/r685/site_conditioned_pair_inventory.tsv",
+        "report": "reports/r685/site_conditioned_support_recalibration.json",
+        "results": "analysis/r685_site_conditioned_support_recalibration_results.txt"
+      }
+    },
+    "firewall": {
+      "const": {
+        "canonical_translation_writes": 0,
+        "functions_promoted": 0,
+        "glosses_promoted": 0,
+        "individual_type_promotions": 0,
+        "language_affiliations_promoted": 0,
+        "minimum_p_value_selected": false,
+        "p_values_combined": false,
+        "readings_promoted": 0,
+        "roles_promoted": 0,
+        "semantic_frame_overlay_fields_added": 0,
+        "semantic_mutations": 0,
+        "sign_values_promoted": 0,
+        "source_writes": 0,
+        "standalone_report_only": true,
+        "translations_changed": 0
+      }
+    },
+    "claim_ceiling": {
+      "const": [
+        "The frozen seven pairs are descriptively concordant on 6/7 exact supports and 7/7 broad supports.",
+        "After controlling by observed type-assigned exact-site-pair stratum, the exact, broad, and joint tails are 3/15 = 1/5; site-conditioned association is not detected.",
+        "The controlling diagnostic is maximally conditioned on the observed label-to-site-topology assignment: four singleton strata force three exact and four broad matches before permutation, so it is conservative and not a prespecified exchangeability model.",
+        "The smaller named sensitivity tails cannot override the controlling diagnostic and are not confirmatory.",
+        "R685 supersedes R657's inferential interpretation, not its frozen files or historical arithmetic.",
+        "P38 remains live, unchanged, and unevaluated; no current occurrence scores it.",
+        "No label system, function, denotation, role, reading, sign value, gloss, morpheme, translation, or language affiliation is promoted."
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "nonnegativeInteger": {"type": "integer", "minimum": 0},
+    "probability": {"type": "number", "minimum": 0, "maximum": 1},
+    "exactPin": {
+      "type": "object",
+      "required": ["policy", "sha256"],
+      "properties": {
+        "policy": {"const": "EXACT_BYTES"},
+        "sha256": {"$ref": "#/$defs/sha256"}
+      },
+      "additionalProperties": false
+    },
+    "exactInputPins": {
+      "type": "object",
+      "required": [
+        "CORPUS_TRANSLATION.md",
+        "analysis/r657_support_conditioned_low_frequency_labels.py",
+        "analysis/r657_support_conditioned_low_frequency_labels_results.txt",
+        "data/lineara.xyz/LinearAInscriptions.json",
+        "reports/r655/clean_core.json",
+        "reports/r656/clean_core_recurrence.json",
+        "reports/r657/P38_support_replication_prediction.json",
+        "reports/r657/support_conditioned_labels.json",
+        "reports/r657/support_conditioned_labels.tsv",
+        "reports/r684/opaque_frontier_refs.tsv",
+        "reports/r684/semantic_frame_v3_frontier_audit.json"
+      ],
+      "properties": {
+        "CORPUS_TRANSLATION.md": {"$ref": "#/$defs/exactPin"},
+        "analysis/r657_support_conditioned_low_frequency_labels.py": {"$ref": "#/$defs/exactPin"},
+        "analysis/r657_support_conditioned_low_frequency_labels_results.txt": {"$ref": "#/$defs/exactPin"},
+        "data/lineara.xyz/LinearAInscriptions.json": {"$ref": "#/$defs/exactPin"},
+        "reports/r655/clean_core.json": {"$ref": "#/$defs/exactPin"},
+        "reports/r656/clean_core_recurrence.json": {"$ref": "#/$defs/exactPin"},
+        "reports/r657/P38_support_replication_prediction.json": {"$ref": "#/$defs/exactPin"},
+        "reports/r657/support_conditioned_labels.json": {"$ref": "#/$defs/exactPin"},
+        "reports/r657/support_conditioned_labels.tsv": {"$ref": "#/$defs/exactPin"},
+        "reports/r684/opaque_frontier_refs.tsv": {"$ref": "#/$defs/exactPin"},
+        "reports/r684/semantic_frame_v3_frontier_audit.json": {"$ref": "#/$defs/exactPin"}
+      },
+      "additionalProperties": false
+    },
+    "manifest": {
+      "type": "object",
+      "required": [
+        "exact_input_pins",
+        "generator",
+        "runtime_contract",
+        "surface_normalization_policy"
+      ],
+      "properties": {
+        "exact_input_pins": {"$ref": "#/$defs/exactInputPins"},
+        "generator": {"const": "analysis/r685_site_conditioned_support_recalibration.py"},
+        "runtime_contract": {"const": "PYTHON_STDLIB_ONLY_DETERMINISTIC_EXHAUSTIVE_ENUMERATION"},
+        "surface_normalization_policy": {"const": "UNICODE_SUBSCRIPT_2_3_4_TO_ASCII_DIGIT"}
+      },
+      "additionalProperties": false
+    },
+    "twoStrings": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {"type": "string", "minLength": 1}
+    },
+    "twoIndices": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {"$ref": "#/$defs/nonnegativeInteger"}
+    },
+    "pairRecord": {
+      "type": "object",
+      "required": [
+        "broad_support_match",
+        "broad_supports",
+        "confirmatory_inference_allowed",
+        "exact_site_pair_signature",
+        "exact_sites",
+        "exact_support_match",
+        "exact_supports",
+        "individual_promotion",
+        "normalized_surface",
+        "occurrence_ids",
+        "occurrence_indices_0based",
+        "pair_id",
+        "physical_artifact_ids",
+        "post_discovery_selected",
+        "r656_recurrence_class",
+        "r657_exploratory_evidence_id",
+        "records",
+        "site_pattern",
+        "surface"
+      ],
+      "properties": {
+        "broad_support_match": {"const": true},
+        "broad_supports": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {"enum": ["INKED_INSCRIPTION", "NODULE", "ROUNDEL", "VESSEL"]}
+        },
+        "confirmatory_inference_allowed": {"const": false},
+        "exact_site_pair_signature": {"$ref": "#/$defs/twoSites"},
+        "exact_sites": {"$ref": "#/$defs/twoSites"},
+        "exact_support_match": {"type": "boolean"},
+        "exact_supports": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {"enum": ["Clay vessel", "Inked inscription", "Nodule", "Roundel", "Stone vessel"]}
+        },
+        "individual_promotion": {"const": "NONE_FREQUENCY_TWO"},
+        "normalized_surface": {"enum": ["*301-*301", "*306-TA-JE", "*338", "*805-MI", "*82", "PU2", "QI"]},
+        "occurrence_ids": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "uniqueItems": true,
+          "items": {"type": "string", "pattern": "^R685-O[0-9]{6}$"}
+        },
+        "occurrence_indices_0based": {"$ref": "#/$defs/twoIndices"},
+        "pair_id": {"type": "string", "pattern": "^R685-P[0-9]{6}$"},
+        "physical_artifact_ids": {"$ref": "#/$defs/twoStrings"},
+        "post_discovery_selected": {"const": true},
+        "r656_recurrence_class": {"enum": ["INDEPENDENT_SAME_SITE_REPEAT", "INDEPENDENT_CROSS_SITE_REPEAT"]},
+        "r657_exploratory_evidence_id": {"type": "string", "pattern": "^R684-S[0-9]{6}$"},
+        "records": {"$ref": "#/$defs/twoStrings"},
+        "site_pattern": {"enum": ["SAME_SITE", "CROSS_SITE"]},
+        "surface": {"enum": ["*301-*301", "*306-TA-JE", "*338", "*805-MI", "*82", "PU2", "QI"]}
+      },
+      "additionalProperties": false
+    },
+    "twoSites": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "enum": ["Arkhalkhori", "Fourni", "Haghia Triada", "Kea", "Khania", "Palaikastro", "Phaistos"]
+      }
+    },
+    "distributionCell": {
+      "type": "object",
+      "required": [
+        "broad_support_matched_pairs",
+        "configurations",
+        "exact_support_matched_pairs"
+      ],
+      "properties": {
+        "broad_support_matched_pairs": {"type": "integer", "minimum": 0, "maximum": 7},
+        "configurations": {"type": "integer", "minimum": 1},
+        "exact_support_matched_pairs": {"type": "integer", "minimum": 0, "maximum": 7}
+      },
+      "additionalProperties": false
+    },
+    "tail": {
+      "type": "object",
+      "required": [
+        "exact_fraction",
+        "p_greater_equal",
+        "tail_configurations",
+        "total_configurations"
+      ],
+      "properties": {
+        "exact_fraction": {"type": "string", "pattern": "^[1-9][0-9]*/[1-9][0-9]*$"},
+        "p_greater_equal": {"$ref": "#/$defs/probability"},
+        "tail_configurations": {"type": "integer", "minimum": 1},
+        "total_configurations": {"type": "integer", "minimum": 1}
+      },
+      "additionalProperties": false
+    },
+    "tails": {
+      "type": "object",
+      "required": ["broad_support", "exact_support", "joint"],
+      "properties": {
+        "broad_support": {"$ref": "#/$defs/tail"},
+        "exact_support": {"$ref": "#/$defs/tail"},
+        "joint": {"$ref": "#/$defs/tail"}
+      },
+      "additionalProperties": false
+    },
+    "testResult": {
+      "type": "object",
+      "required": [
+        "alternative",
+        "conditioning",
+        "confirmatory_inference_allowed",
+        "distribution",
+        "exchangeability_unit",
+        "limitations",
+        "minimum_p_selection_allowed",
+        "name",
+        "observed",
+        "p_value_combination_allowed",
+        "post_discovery",
+        "site_support_dependence_policy",
+        "tail_correction",
+        "tails",
+        "test_class",
+        "test_id",
+        "total_configurations"
+      ],
+      "properties": {
+        "alternative": {
+          "const": {
+            "broad_support": "MATCHED_PAIRS_GREATER_THAN_OR_EQUAL_TO_7",
+            "exact_support": "MATCHED_PAIRS_GREATER_THAN_OR_EQUAL_TO_6",
+            "joint": "EXACT_GE_6_AND_BROAD_GE_7"
+          }
+        },
+        "conditioning": {
+          "type": "array",
+          "minItems": 2,
+          "uniqueItems": true,
+          "items": {"type": "string", "minLength": 1}
+        },
+        "confirmatory_inference_allowed": {"const": false},
+        "distribution": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {"$ref": "#/$defs/distributionCell"}
+        },
+        "exchangeability_unit": {"type": "string", "minLength": 1},
+        "limitations": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {"type": "string", "minLength": 1}
+        },
+        "minimum_p_selection_allowed": {"const": false},
+        "name": {"type": "string", "minLength": 1},
+        "observed": {
+          "const": {
+            "broad_support_matched_pairs": 7,
+            "exact_support_matched_pairs": 6
+          }
+        },
+        "p_value_combination_allowed": {"const": false},
+        "post_discovery": {"const": true},
+        "site_support_dependence_policy": {"type": "string", "minLength": 1},
+        "tail_correction": {"const": "NONE_EXHAUSTIVE_EXACT_ENUMERATION"},
+        "tails": {"$ref": "#/$defs/tails"},
+        "test_class": {"enum": ["CONTROLLING_RECALIBRATION_DIAGNOSTIC", "SENSITIVITY_ONLY", "HISTORICAL_REFERENCE_ONLY_NOT_RECALIBRATED_NULL"]},
+        "test_id": {"enum": ["PRIMARY_EXACT_SITE_PAIR_STRATUM", "SENSITIVITY_COARSENED_SAME_CROSS_POOLS", "SENSITIVITY_EXACTLY_FOUR_SAME_SITE_EDGES", "SENSITIVITY_EXACT_SITE_PAIR_MULTISET", "HISTORICAL_R657_GLOBAL_PAIRING_REFERENCE"]},
+        "total_configurations": {"enum": [15, 105, 1575, 135135]}
+      },
+      "additionalProperties": false
+    },
+    "namedSensitivities": {
+      "type": "object",
+      "required": [
+        "coarsened_same_cross_pools",
+        "exact_site_pair_multiset",
+        "exactly_four_same_site_edges"
+      ],
+      "properties": {
+        "coarsened_same_cross_pools": {"$ref": "#/$defs/testResult"},
+        "exact_site_pair_multiset": {"$ref": "#/$defs/testResult"},
+        "exactly_four_same_site_edges": {"$ref": "#/$defs/testResult"}
+      },
+      "additionalProperties": false
+    },
+    "r657ReportedTest": {
+      "type": "object",
+      "required": [
+        "distribution",
+        "exact_p_greater_equal",
+        "observed_matched_pairs",
+        "tail_pairings",
+        "total_pairings"
+      ],
+      "properties": {
+        "distribution": {
+          "type": "object",
+          "properties": {
+            "0": {"type": "integer", "minimum": 1},
+            "1": {"type": "integer", "minimum": 1},
+            "2": {"type": "integer", "minimum": 1},
+            "3": {"type": "integer", "minimum": 1},
+            "4": {"type": "integer", "minimum": 1},
+            "5": {"type": "integer", "minimum": 1},
+            "6": {"type": "integer", "minimum": 1},
+            "7": {"type": "integer", "minimum": 1}
+          },
+          "additionalProperties": false
+        },
+        "exact_p_greater_equal": {"const": 0.000333000333000333},
+        "observed_matched_pairs": {"enum": [6, 7]},
+        "tail_pairings": {"const": 45},
+        "total_pairings": {"const": 135135}
+      },
+      "additionalProperties": false
+    },
+    "historicalReference": {
+      "type": "object",
+      "required": [
+        "arithmetic_preserved",
+        "frozen_r657_files_modified",
+        "inferential_interpretation_superseded",
+        "legacy_broad_tail_pairings",
+        "legacy_exact_fraction",
+        "legacy_exact_tail_pairings",
+        "legacy_total_pairings",
+        "not_a_recalibrated_null",
+        "r657_source_reported_tests",
+        "r685_recomputed_joint_view",
+        "test"
+      ],
+      "properties": {
+        "arithmetic_preserved": {"const": true},
+        "frozen_r657_files_modified": {"const": false},
+        "inferential_interpretation_superseded": {"const": true},
+        "legacy_broad_tail_pairings": {"const": 45},
+        "legacy_exact_fraction": {"const": "1/3003"},
+        "legacy_exact_tail_pairings": {"const": 45},
+        "legacy_total_pairings": {"const": 135135},
+        "not_a_recalibrated_null": {"const": true},
+        "r657_source_reported_tests": {
+          "type": "object",
+          "required": ["broad_support_test", "exact_support_test"],
+          "properties": {
+            "broad_support_test": {"$ref": "#/$defs/r657ReportedTest"},
+            "exact_support_test": {"$ref": "#/$defs/r657ReportedTest"}
+          },
+          "additionalProperties": false
+        },
+        "r685_recomputed_joint_view": {
+          "type": "object",
+          "required": ["distribution", "provenance", "tail"],
+          "properties": {
+            "distribution": {
+              "type": "array",
+              "minItems": 12,
+              "maxItems": 12,
+              "uniqueItems": true,
+              "items": {"$ref": "#/$defs/distributionCell"}
+            },
+            "provenance": {"const": "R685_RECOMPUTED_FROM_FROZEN_R657_ENDPOINTS_NOT_REPORTED_BY_R657"},
+            "tail": {"$ref": "#/$defs/tail"}
+          },
+          "additionalProperties": false
+        },
+        "test": {"$ref": "#/$defs/historicalTest"}
+      },
+      "additionalProperties": false
+    },
+    "historicalTest": {
+      "type": "object",
+      "required": [
+        "alternative",
+        "channel_provenance",
+        "conditioning",
+        "confirmatory_inference_allowed",
+        "distribution",
+        "exchangeability_unit",
+        "limitations",
+        "minimum_p_selection_allowed",
+        "name",
+        "observed",
+        "p_value_combination_allowed",
+        "post_discovery",
+        "site_support_dependence_policy",
+        "tail_correction",
+        "tails",
+        "test_class",
+        "test_id",
+        "total_configurations"
+      ],
+      "properties": {
+        "alternative": {
+          "const": {
+            "broad_support": "MATCHED_PAIRS_GREATER_THAN_OR_EQUAL_TO_7",
+            "exact_support": "MATCHED_PAIRS_GREATER_THAN_OR_EQUAL_TO_6",
+            "joint": "EXACT_GE_6_AND_BROAD_GE_7"
+          }
+        },
+        "channel_provenance": {
+          "const": {
+            "broad_support": "R657_REPORTED_AND_R685_INDEPENDENTLY_REPRODUCED",
+            "exact_support": "R657_REPORTED_AND_R685_INDEPENDENTLY_REPRODUCED",
+            "joint": "R685_RECOMPUTED_FROM_FROZEN_R657_ENDPOINTS_NOT_REPORTED_BY_R657"
+          }
+        },
+        "conditioning": {
+          "type": "array",
+          "minItems": 2,
+          "uniqueItems": true,
+          "items": {"type": "string", "minLength": 1}
+        },
+        "confirmatory_inference_allowed": {"const": false},
+        "distribution": {
+          "type": "array",
+          "minItems": 12,
+          "maxItems": 12,
+          "uniqueItems": true,
+          "items": {"$ref": "#/$defs/distributionCell"}
+        },
+        "exchangeability_unit": {"const": "ALL_FOURTEEN_DISTINGUISHABLE_OCCURRENCE_ENDPOINTS"},
+        "limitations": {
+          "type": "array",
+          "minItems": 3,
+          "uniqueItems": true,
+          "items": {"type": "string", "minLength": 1}
+        },
+        "minimum_p_selection_allowed": {"const": false},
+        "name": {"type": "string", "minLength": 1},
+        "observed": {
+          "const": {
+            "broad_support_matched_pairs": 7,
+            "exact_support_matched_pairs": 6
+          }
+        },
+        "p_value_combination_allowed": {"const": false},
+        "post_discovery": {"const": true},
+        "site_support_dependence_policy": {"type": "string", "minLength": 1},
+        "tail_correction": {"const": "NONE_EXHAUSTIVE_EXACT_ENUMERATION"},
+        "tails": {"$ref": "#/$defs/tails"},
+        "test_class": {"const": "HISTORICAL_REFERENCE_ONLY_NOT_RECALIBRATED_NULL"},
+        "test_id": {"const": "HISTORICAL_R657_GLOBAL_PAIRING_REFERENCE"},
+        "total_configurations": {"const": 135135}
+      },
+      "additionalProperties": false
+    },
+    "p38Wrapper": {
+      "type": "object",
+      "required": [
+        "evaluated_in_r685",
+        "inferential_promotion_in_r685_allowed",
+        "modified_by_r685",
+        "new_occurrences_adjudicated_in_r685",
+        "source_prediction"
+      ],
+      "properties": {
+        "evaluated_in_r685": {"const": false},
+        "inferential_promotion_in_r685_allowed": {"const": false},
+        "modified_by_r685": {"const": false},
+        "new_occurrences_adjudicated_in_r685": {"const": 0},
+        "source_prediction": {"$ref": "#/$defs/p38Prediction"}
+      },
+      "additionalProperties": false
+    },
+    "p38Prediction": {
+      "type": "object",
+      "required": [
+        "claim_ceiling",
+        "exclusions",
+        "failure",
+        "prediction_id",
+        "registered_by",
+        "status",
+        "success",
+        "targets",
+        "unit"
+      ],
+      "properties": {
+        "claim_ceiling": {"const": "support-conditioned FUNCTION replication; never sound or meaning"},
+        "exclusions": {
+          "const": [
+            "another face of an already counted object",
+            "duplicate database record",
+            "source-contested reading",
+            "damaged or uncertain exact-token identity"
+          ]
+        },
+        "failure": {"const": "new exact occurrence is securely on a different broad support class"},
+        "prediction_id": {"const": "P38"},
+        "registered_by": {"const": "r657"},
+        "status": {"const": "LIVE_FUTURE_EVIDENCE"},
+        "success": {"const": "new exact occurrence is on the frozen broad support class"},
+        "targets": {
+          "const": {
+            "*301-*301": "NODULE",
+            "*306-TA-JE": "INKED_INSCRIPTION",
+            "*338": "ROUNDEL",
+            "*805-MI": "ROUNDEL",
+            "*82": "NODULE",
+            "PU2": "VESSEL",
+            "QI": "ROUNDEL"
+          }
+        },
+        "unit": {"const": "first newly published, independently adjudicated exact-token occurrence"}
+      },
+      "additionalProperties": false
+    }
+  }
+}

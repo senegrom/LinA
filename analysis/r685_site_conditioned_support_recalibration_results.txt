@@ -1,0 +1,53 @@
+==============================================================================
+R685 -- SITE-CONDITIONED R657 SUPPORT RECALIBRATION
+==============================================================================
+STATUS: SITE_CONDITIONED_ASSOCIATION_NOT_DETECTED_POST_DISCOVERY_NO_PROMOTION
+
+FROZEN POPULATION / SOURCE REBUILD
+  R657 population: 7 types / 14 occurrence endpoints.
+  Exact source joins: 14; records=14; face-collapsed artifacts=14.
+  Surface alignment: raw exact=12; declared subscript-normalized=2.
+  Pair site pattern: same=4; cross=3; all endpoints use baseline findspot provenance.
+  R684 ledger -> R655/baseline locators -> R656/R657 unordered aggregates: PASS.
+
+OBSERVED LEGACY ASSOCIATION
+  Exact-support matches: 6/7.
+  Broad-support matches: 7/7.
+  Population and recalibration are post-discovery; confirmatory inference is forbidden.
+
+CONTROLLING RECALIBRATION DIAGNOSTIC
+  Each endpoint remains assigned to the unordered site-pair stratum of
+  its observed type; endpoints are rematched only within that stratum.
+  Null joint distribution (exact,broad): (4,5)=12; (6,7)=3; total=15.
+  PRIMARY: exact 3/15=1/5 p=0.200000000000; broad 3/15=1/5 p=0.200000000000; joint 3/15=1/5 p=0.200000000000.
+  Four singleton strata force 3 exact and 4 broad matches; only the six
+  Khania-Khania endpoints permute. This is a maximally conditioned,
+  post-discovery conservative diagnostic, not a prespecified exchangeability
+  model. Association beyond the observed exact-site-pair strata is not detected.
+
+NAMED SENSITIVITIES ONLY
+  COARSENED SAME/CROSS ENDPOINT POOLS: exact 9/1575=1/175 p=0.005714285714; broad 9/1575=1/175 p=0.005714285714; joint 9/1575=1/175 p=0.005714285714.
+  EXACTLY FOUR SAME-SITE EDGES: exact 15/1575=1/105 p=0.009523809524; broad 15/1575=1/105 p=0.009523809524; joint 15/1575=1/105 p=0.009523809524.
+  EXACT SITE-PAIR MULTISET / KH ENDPOINT REASSIGNMENT: exact 15/105=1/7 p=0.142857142857; broad 15/105=1/7 p=0.142857142857; joint 15/105=1/7 p=0.142857142857.
+  These exchangeability units are different. They are not independent
+  matching ensembles: their equal n=1,575 universes overlap in only 225
+  states (1,350 states are unique to each ensemble). They are not independent
+  tests, do not override the controlling diagnostic, and are never selected
+  by their minimum p-value or combined.
+  The exact-site-pair-multiset sensitivity is the cleaner comparator that
+  conditions aggregate site topology without fixing endpoint-to-stratum assignment.
+
+HISTORICAL R657 REFERENCE
+  GLOBAL UNCONDITIONED MATCHING: exact 45/135135=1/3003 p=0.000333000333; broad 45/135135=1/3003 p=0.000333000333; joint 45/135135=1/3003 p=0.000333000333.
+  Exact and broad marginals/tails are R657-reported and R685-reproduced;
+  the displayed joint distribution/tail is R685-recomputed from the frozen
+  endpoints and was not reported by R657.
+  The arithmetic is preserved as history. This is not a fifth recalibrated
+  null; its inferential interpretation is superseded, not its frozen files.
+
+P38 / CLAIM CEILING
+  P38 remains LIVE_FUTURE_EVIDENCE, unchanged, and unevaluated in R685.
+  No label system, function, denotation, role, reading, sign value, gloss,
+  morpheme, translation, hypothesis, or language affiliation is promoted.
+  Canonical/source writes, semantic mutations, and promotions: 0.
+==============================================================================
