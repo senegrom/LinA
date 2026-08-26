@@ -8,11 +8,16 @@
 > [`R683 onomastic-selectivity calibration`](R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md),
 > validated by its closed
 > [`report schema`](schemas/r683_onomastic_selectivity_calibration.schema.json),
-> is a standalone orthographic companion; the latest standalone calibration is
+> is a standalone orthographic companion. The later standalone site-conditioned
+> companion is
 > [`R685 site-conditioned support recalibration`](R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md),
 > validated by its closed
 > [`report schema`](schemas/r685_site_conditioned_support_recalibration.schema.json).
-> Neither companion adds edition fields or promotes a claim.
+> The latest standalone round is the post-discovery
+> [`R686 artifact/site deployment-transport audit`](R686_ARTIFACT_SITE_DEPLOYMENT_TRANSPORT.md),
+> validated by its closed
+> [`report schema`](schemas/r686_artifact_site_deployment_transport.schema.json).
+> None adds edition fields or promotes a claim.
 
 R682 adds a reversible provenance overlay to the R681 semantic-frame v3
 edition. It does not decipher Linear A and does not change a transcription,

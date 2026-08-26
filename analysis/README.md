@@ -8,7 +8,7 @@ visualisations, and git history. Do not mass-renumber or move them.
 
 - Historical scientific analysis: `r001`–`r573`.
 - Maintenance-only git-log interval: project rounds 574–616.
-- New-evidence and controlled follow-up programme: `r617`–`r685`, with
+- New-evidence and controlled follow-up programme: `r617`–`r686`, with
   `r622` unused, `r623`/`r624` results whose original scripts were not
   recovered from the stalled CI batch, and parallel registered scripts under
   `r625`–`r628`.
@@ -79,8 +79,8 @@ standard library.
 | `r659` | Numbered-sign ecology and priority ranking for the mapped high-burden signs; P39 |
 | `r660` | Logography-index sensitivity: r530's 0.4492 spans 0.486–0.525 under transparent alternatives; the support gradient is stable, the point estimate is not |
 | `r661` | Full-corpus deployment modes for the seven priority signs (mobile compositional / initial base / support-restricted); P40 |
-| `r662` | Held-out sign-deployment classifier (balanced accuracy 0.918, permutation p = 0.0001): only `*118` is in-domain, as syllabogram-control-like deployment — not a sound value |
-| `r663` | `*118` dossier: DUAL_DEPLOYMENT_CONFIRMED / PRODUCTIVE_SUFFIX_NOT_IDENTIFIED (terminal-stem p = 0.99; repeated-form p = 0.085); P41/P42 |
+| `r662` | Historical global held-out sign-deployment classifier (balanced accuracy 0.918, permutation p = 0.0001): the statistic separates its 57/9 control inventories, not a target-specific replication. Its generator/feature ledger is absent; the historical `*118` syllabogram-control-like description is not a sound value and is not robustly promoted by R686. |
+| `r663` | Historical `*118` dossier: DUAL_DEPLOYMENT_CONFIRMED / PRODUCTIVE_SUFFIX_NOT_IDENTIFIED (terminal-stem p = 0.99; repeated-form p = 0.085); R686 later limits the current deployment interpretation to fail-closed abstention; P41/P42 |
 | `r664` | Direct multi-source critical alignment: full SigLA Marshal decode, physical-artifact crosswalk, separate sign/boundary/lineation events; its then-unresolved 802/5,144-vs-772/4,942 snapshot result is retained as frozen history and resolved at class level by `r675` |
 | `r665` | Rebuild-only semantic-frame edition: diplomatic tokens, inherited function rendering, five confidence axes, disabled lexical and attachment hypotheses; canonical translation untouched |
 | `r666` | Section-scope audit of all 391 *Further entry for* lines: entity carry 0/76; commodity carry 31/81 and no better than null; no promotion |
@@ -99,7 +99,8 @@ standard library.
 | `r682` | Typed onomastic provenance: 29 references on 19 exact token spans / 11 surfaces under the controlling R644 null; zero new person/place resolutions, optional bundles disabled, imported anchors upstream-status-only, and no lexical or entity-class claim promoted |
 | `r683` | Standalone onomastic-selectivity calibration: total homographs 13 versus permutation mean 2.438690 (`p=0.000019999800`), but union/both name selectivity remains undetected (`p=0.115698843012` / `0.141268587314`); the source-specific split is non-robust, 12 refs occupy 11 artifacts, and cross-site validation is 0/6 |
 | `r684` | Current semantic edition/interface: overlays R682 directly with typed evidence and blockers at all 93 clean-frontier occurrences (85 types / 84 artifacts); every target remains OPAQUE/ABSTAIN and semantic mutations are zero |
-| `r685` | Latest standalone post-discovery site-conditioned calibration: primary exact-site-pair-stratum exact/broad/joint tails 3/15 = 0.2; named sensitivities 9/1575 = 1/175, 15/1575 = 1/105, and 15/105 = 1/7; no minimum-p selection, combination, edition field, or promotion |
+| `r685` | Standalone post-discovery site-conditioned calibration of R657: primary exact-site-pair-stratum exact/broad/joint tails 3/15 = 0.2; named sensitivities 9/1575 = 1/175, 15/1575 = 1/105, and 15/105 = 1/7; no minimum-p selection, combination, edition field, or promotion |
+| `r686` | Latest standalone post-discovery artifact/site deployment-transport audit: the primary method control passes (minimum BA 0.887804878049; 0/100,000; add-one p 0.000009999900; Wilson upper 0.000038413113), but the strict 42=39/3 non-HT support panel fails named-logogram recall at 1/3. Status `SITE_OR_SUPPORT_SENSITIVE_DEPLOYMENT_ABSTAIN`; all seven targets remain reported, five linked R684 refs remain OPAQUE/ABSTAIN, and no class/value/function/reading/translation is promoted. |
 
 The canonical synthesis remains [`../STATE.md`](../STATE.md). R648–R651 produce
 no promotion and are summarized in
@@ -119,14 +120,20 @@ R683 remains a standalone orthography-preserving companion documented in
 [`../docs/R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md`](../docs/R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md)
 and validated by the closed
 [`R683 report schema`](../docs/schemas/r683_onomastic_selectivity_calibration.schema.json).
-The programme's latest calibration is the standalone, no-overlay R685 report
+The site-conditioned R657 calibration remains the standalone, no-overlay R685 report
 documented in
 [`../docs/R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md`](../docs/R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md)
 and validated by the closed
 [`R685 report schema`](../docs/schemas/r685_site_conditioned_support_recalibration.schema.json).
 Its status is
 `SITE_CONDITIONED_ASSOCIATION_NOT_DETECTED_POST_DISCOVERY_NO_PROMOTION`.
-Neither R683 nor R685 supersedes R684 or promotes a claim.
+The latest standalone round is the post-discovery R686 deployment-transport
+audit documented in
+[`../docs/R686_ARTIFACT_SITE_DEPLOYMENT_TRANSPORT.md`](../docs/R686_ARTIFACT_SITE_DEPLOYMENT_TRANSPORT.md)
+and validated by the closed
+[`R686 report schema`](../docs/schemas/r686_artifact_site_deployment_transport.schema.json).
+Its fail-closed status is `SITE_OR_SUPPORT_SENSITIVE_DEPLOYMENT_ABSTAIN`.
+Neither R683, R685, nor R686 supersedes R684 or promotes a claim.
 
 ## Cretan Hieroglyphic legacy guard
 

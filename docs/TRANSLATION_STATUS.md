@@ -1,4 +1,4 @@
-# Translation status after R685
+# Translation status after R686
 
 ## Current answer
 
@@ -33,17 +33,22 @@ For new work, use these layers in order:
 6. [`R685's standalone site-conditioned recalibration`](R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md)
    and its closed
    [`report schema`](schemas/r685_site_conditioned_support_recalibration.schema.json)
-   before using R657's support-association tail; R685 is the latest calibration,
-   not an edition, and R657's 1/3003 is historical arithmetic rather than the
+   before using R657's support-association tail; R685 is a standalone
+   site-conditioned companion, not an edition, and R657's 1/3003 is historical arithmetic rather than the
    current inferential headline;
-7. `reports/r666/further_entry_audit.tsv` before asserting cross-line scope;
-8. R667/R669 abstentions before assigning a clean-core role or numbered-sign
+7. [`R686's standalone deployment-transport audit`](R686_ARTIFACT_SITE_DEPLOYMENT_TRANSPORT.md)
+   and its closed
+   [`report schema`](schemas/r686_artifact_site_deployment_transport.schema.json)
+   before treating R662's historical `*118` deployment description as current;
+   R686 is the latest standalone audit, not an edition;
+8. `reports/r666/further_entry_audit.tsv` before asserting cross-line scope;
+9. R667/R669 abstentions before assigning a clean-core role or numbered-sign
    value;
-9. R670's material/domain failure before extrapolating structure across support
+10. R670's material/domain failure before extrapolating structure across support
    types or scripts;
-10. R674/R676/R677 before treating an English display label, source-confidence
+11. R674/R676/R677 before treating an English display label, source-confidence
    score, or cross-source stable spelling as a meaning; and
-11. `CORPUS_TRANSLATION.md` only as the legacy inherited functional surface.
+12. `CORPUS_TRANSLATION.md` only as the legacy inherited functional surface.
 
 ## What changed
 
@@ -68,6 +73,7 @@ For new work, use these layers in order:
 | R683 | Does the conventional label map's total homograph excess concentrate selectively in Linear B name slots? | In 100,000 orthography-preserving permutations, total homographs are 13 versus null mean 2.438690 (`p = 0.000019999800`), but union and both-digitization selectivity are not detected (`p = 0.115698843012` / `0.141268587314`). Digitization 1/2 split (`0.009059909401` / `0.695043049570`) is non-robust. 12 exact-name refs occupy 11 artifacts; cross-site validation is 0/6. | Standalone orthographic companion only: total overlap calibrates orthography, not meaning. It adds no edition field. No reading, person/place class, sign value, translation, hypothesis, or affiliation is promoted. |
 | R684 | Can the complete clean opaque frontier be exposed as exact, typed evidence without importing candidate labels or creating readings? | All 93 occurrences resolve to exact baseline loci: 85 types, 89 record/line loci, and 84 face-collapsed artifacts. Typed recurrence, support, codepoint, deployment, role/value-abstention, and blocker channels remain separate. Every frontier reading is `OPAQUE`, every role is `ABSTAIN`, and semantic mutations are zero. | R684 is the current semantic edition/interface and overlays directly on R682; R683 remains outside the reversal chain. Typed blockers identify what evidence is missing, not sufficient conditions for a reading. |
 | R685 | Does R657's support agreement remain unusual after preserving site/support dependence? | The post-discovery primary exact-site-pair-stratum exact, broad, and joint tails are all `3/15 = 0.2`. Named sensitivities are `9/1575 = 1/175 = 0.005714285714`, `15/1575 = 1/105 = 0.009523809524`, and `15/105 = 1/7 = 0.142857142857`; no p-values are selected or combined. | `SITE_CONDITIONED_ASSOCIATION_NOT_DETECTED_POST_DISCOVERY_NO_PROMOTION`. Standalone calibration only; R684 remains current. R657's `45/135135 = 1/3003` remains historical arithmetic, not the current inferential headline. P38 stays live, unchanged, and unevaluated. |
+| R686 | Does R662's historical global `*118` deployment description transport across artifact, site, and support domains? | The primary method control passes: minimum balanced accuracy `0.887804878049`, `0/100000` joint label permutations, add-one `p = 0.000009999900`, Wilson upper `0.000038413113`. The strict non-HT Tablet-versus-non-Tablet panel has `42 = 39 syllabograms + 3 named logograms` controls and fails named-logogram recall at `1/3`. | `SITE_OR_SUPPORT_SENSITIVE_DEPLOYMENT_ABSTAIN`. The primary result calibrates the method, not the target. R662's historical syllabogram-control-like description is not robustly promoted/current; no sign class, value, reading, function, or translation is promoted, and all five R684 references remain `OPAQUE`/`ABSTAIN`. R684 remains current. |
 
 ## Source-critical limits
 
@@ -101,7 +107,7 @@ metadata required to rerun R670.
 ## Semantic-frame contract
 
 Each current R684 semantic-edition line inherits six non-collapsed axes from
-R681/R682 and may add typed opaque-frontier provenance. R683 and R685 add no
+R681/R682 and may add typed opaque-frontier provenance. R683, R685, and R686 add no
 line or root edition field:
 
 - sign content;
@@ -158,3 +164,10 @@ confirmation. The three named sensitivity tails (`1/175`, `1/105`, `1/7`)
 must remain separate, and the historical R657 `1/3003` must not be substituted,
 selected, or combined. None licenses a support-conditioned function, reading,
 value, gloss, translation, or affiliation claim.
+R686's primary method-control result (minimum balanced accuracy
+`0.887804878049`; `0/100000`; add-one `p = 0.000009999900`; Wilson upper
+`0.000038413113`) is not a target-specific p-value. Its strict 42-control
+support panel fails named-logogram recall at `1/3`, so
+`SITE_OR_SUPPORT_SENSITIVE_DEPLOYMENT_ABSTAIN` controls. It cannot promote
+R662's historical `*118` description, a sign class, value, reading, function,
+or translation; the five linked R684 references remain `OPAQUE`/`ABSTAIN`.

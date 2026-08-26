@@ -2,11 +2,15 @@
 
 > **Current semantic edition/interface.** R684 remains the current reversible
 > semantic-frame endpoint. R683 is the standalone orthographic companion. The
-> later
+> later site-conditioned companion is
 > [`R685 site-conditioned support recalibration`](R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md),
 > validated by its closed
-> [`report schema`](schemas/r685_site_conditioned_support_recalibration.schema.json),
-> is the latest standalone calibration and adds no edition fields.
+> [`report schema`](schemas/r685_site_conditioned_support_recalibration.schema.json).
+> The latest standalone round is the post-discovery
+> [`R686 artifact/site deployment-transport audit`](R686_ARTIFACT_SITE_DEPLOYMENT_TRANSPORT.md),
+> validated by its closed
+> [`report schema`](schemas/r686_artifact_site_deployment_transport.schema.json).
+> Neither later report adds edition fields or supersedes R684.
 
 R684 is an evidence/provenance interface for the 93 occurrences in the R655
 clean opaque frontier. It is not a decipherment, translation, lexical edition,
@@ -153,6 +157,20 @@ distributional/deployment status from R661–R663, including the held-out R662
 classifier and the separate `*118` dossier, but import no intrinsic sign class,
 morpheme, syllable, or meaning. Repeated evidence about the same signs in the
 same corpus is dependency context, not independent replication.
+
+R686 subsequently rebuilds the frozen R662 controls and all seven targets at
+artifact/site-conditioned resolution. Its primary method-control diagnostic
+passes (minimum bidirectional balanced accuracy **0.887804878049**;
+**0/100,000** label-permutation exceedances; add-one
+`p = 0.000009999900`; Wilson 95% upper **0.000038413113**), but that is global
+control-set separation, not a target-specific p-value. The strict
+non-Haghia-Triada Tablet/non-Tablet panel contains **42 controls = 39
+syllabograms + 3 named logograms** and fails because named-logogram recall is
+only **1/3** in one direction. R686 therefore fails closed at
+`SITE_OR_SUPPORT_SENSITIVE_DEPLOYMENT_ABSTAIN`: R662's historical
+syllabogram-control-like description for `*118` is not robustly promoted as a
+current intrinsic sign class. All five linked R684 `*118` references remain
+`OPAQUE`/`ABSTAIN`; no class, value, function, reading, or translation changes.
 
 ### R667 role abstention
 

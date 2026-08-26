@@ -1,5 +1,13 @@
 # R685: site-conditioned support recalibration
 
+> **Standalone site-conditioned companion.** R684 remains the current semantic
+> interface. The later and latest standalone round is the post-discovery
+> [`R686 artifact/site deployment-transport audit`](R686_ARTIFACT_SITE_DEPLOYMENT_TRANSPORT.md),
+> validated by its closed
+> [`report schema`](schemas/r686_artifact_site_deployment_transport.schema.json).
+> R686 tests a different deployment-transport question and does not replace
+> R685's controlling interpretation of the legacy R657 support null.
+
 R685 is a standalone calibration of the seven independent frequency-two types
 first analysed in R657. It is not an edition overlay, a decipherment, or a new
 semantic interface. **R684 remains the current semantic interface**, and R685
@@ -24,6 +32,7 @@ R682 semantic edition -> R684 typed opaque-frontier interface
 
 R683 standalone onomastic calibration companion
 R685 standalone site-conditioned calibration companion
+R686 standalone artifact/site deployment-transport audit
 ```
 
 R685 is not inserted between R682 and R684 and does not participate in the

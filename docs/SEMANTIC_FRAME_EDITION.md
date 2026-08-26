@@ -9,11 +9,15 @@
 > [R683 onomastic-selectivity calibration](R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md)
 > is a standalone orthographic companion, validated by its closed
 > [report schema](schemas/r683_onomastic_selectivity_calibration.schema.json).
-> The latest standalone round is
+> The later standalone site-conditioned companion is
 > [R685 site-conditioned support recalibration](R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md),
 > validated by its closed
 > [report schema](schemas/r685_site_conditioned_support_recalibration.schema.json).
-> Neither companion adds edition fields or supersedes R684.
+> The latest standalone round is the post-discovery
+> [R686 artifact/site deployment-transport audit](R686_ARTIFACT_SITE_DEPLOYMENT_TRANSPORT.md),
+> validated by its closed
+> [report schema](schemas/r686_artifact_site_deployment_transport.schema.json).
+> None adds edition fields or supersedes R684.
 > R665's checked outputs and invariants remain part of the scientific ledger;
 > they are not rewritten in place.
 

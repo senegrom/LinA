@@ -5,7 +5,7 @@
 The analyses load
 [`data/lineara.xyz/inscriptions.json`](../data/lineara.xyz/inscriptions.json), a
 frozen repository snapshot of lineara.xyz containing **1,721 source records**.
-`data/lineara.xyz/LinearAInscriptions.json`, used by R664–R685, is a
+`data/lineara.xyz/LinearAInscriptions.json`, used by R664–R686, is a
 byte-identical alias at SHA-256
 `cb3353688126f77f7f7af3059afed7cd582920fc03926b332057c639c333e660`.
 That is not safely equivalent to a count of physical documents: faces,
@@ -148,7 +148,7 @@ The reproducible outputs are `reports/r664/source_critical_alignment.json`,
 `alignment_events.tsv`, `document_crosswalk.tsv`, and
 `source_inventory.tsv`.
 
-## R679–R685 source-family, interface, and calibration provenance
+## R679–R686 source-family, interface, and calibration provenance
 
 R679 pins the R664 apparatus and the R677 line/slot tables and classifies the
 Zolden layer as `DERIVED_COMPILATION_NOT_INDEPENDENT_EPIGRAPHIC_WITNESS`. Its
@@ -225,16 +225,37 @@ remains live, unchanged, and unevaluated. Method and contract:
 and
 [`R685 schema`](schemas/r685_site_conditioned_support_recalibration.schema.json).
 
+R686 is a separate deployment-transport audit, not an edition or a replacement
+for R685's R657 support-association calibration. It rebuilds a **6,051-row**
+occurrence ledger directly from frozen source surfaces: **5,923 `RAW_EXACT` +
+128** declared Unicode-subscript-to-ASCII identity joins. Identifier and locus
+keys, not gloss text or positional zipping, drive the joins; `translatedWords`
+is never needed. R669 face-collapse semantics supply artifact units. The sole
+heterogeneous support artifact, MA1, is excluded from support-conditioned
+panels, while R679 exposure sensitivity excludes all **111** queue-represented
+records before reapplying eligibility. R686's primary method control passes
+(minimum balanced accuracy **0.887804878049**; **0/100000**; add-one
+**p = 0.000009999900**; Wilson upper **0.000038413113**), but the strict
+42-control support panel fails named-logogram recall at **1/3**. Status is
+`SITE_OR_SUPPORT_SENSITIVE_DEPLOYMENT_ABSTAIN`; R662's historical `*118`
+description is not robustly promoted/current, no sign class/value/reading/
+function/translation is promoted, and five R684 refs remain
+`OPAQUE`/`ABSTAIN`. Method and contract:
+[`R686_ARTIFACT_SITE_DEPLOYMENT_TRANSPORT.md`](R686_ARTIFACT_SITE_DEPLOYMENT_TRANSPORT.md)
+and
+[`R686 schema`](schemas/r686_artifact_site_deployment_transport.schema.json).
+
 The current interface is the
 [`R684 typed opaque-frontier overlay`](R684_TYPED_OPAQUE_FRONTIER.md), validated
 by its closed
 [`R684 schema`](schemas/r684_semantic_frame_v3_frontier.schema.json), over R682
 and the [`semantic-frame v3 base`](SEMANTIC_FRAME_EDITION_V3.md). Checked
-provenance surfaces are under `reports/r679/` through `reports/r685/`; the
+provenance surfaces are under `reports/r679/` through `reports/r686/`; the
 rebuild-only current semantic-edition JSON is
-`artifacts/r684/semantic_frame_v3_frontier.json`. R683 is a standalone
-orthographic companion and R685 is the latest standalone calibration; neither
-is an edition or promotion layer.
+`artifacts/r684/semantic_frame_v3_frontier.json`. R683 is the standalone
+orthographic companion, R685 the standalone site-conditioned companion, and
+R686 the latest standalone deployment-transport audit; none is an edition or
+promotion layer.
 
 ## RILA Supplement 1
 

@@ -7,10 +7,14 @@ is the later
 [`R684 typed opaque frontier`](R684_TYPED_OPAQUE_FRONTIER.md), validated by its
 closed
 [`schema`](schemas/r684_semantic_frame_v3_frontier.schema.json). The latest
-standalone calibration is
+site-conditioned standalone companion is
 [`R685 site-conditioned support recalibration`](R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md),
 validated by its closed
 [`schema`](schemas/r685_site_conditioned_support_recalibration.schema.json).
+The latest standalone round is the post-discovery
+[`R686 artifact/site deployment-transport audit`](R686_ARTIFACT_SITE_DEPLOYMENT_TRANSPORT.md),
+validated by its closed
+[`schema`](schemas/r686_artifact_site_deployment_transport.schema.json).
 R683 remains the orthography-preserving companion and changes no transcription,
 reading, sign value, gloss, entity class, translation, hypothesis, or
 language-affiliation claim.

@@ -8,14 +8,14 @@ entry point for maintained code and new analysis rounds.
 ## Current numbering
 
 - **Scientific analysis ledger:** historical scripts through `r573`, followed by
-  external-evidence and controlled follow-up work `r617`–`r685` (with
+  external-evidence and controlled follow-up work `r617`–`r686` (with
   intentional gaps and some round numbers containing parallel registered tests).
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
   generated surfaces, and audits without adding scientific scripts.
 - The numbering gap is intentional; old scientific filenames remain stable
   citation addresses.
 
-## Current r617–r685 outcome
+## Current r617–r686 outcome
 
 - `r617`: the pinned public source contains no new records relative to the
   committed 1,721-record snapshot; it supplies six transcription corrections,
@@ -172,10 +172,14 @@ entry point for maintained code and new analysis rounds.
   calibration; it is not a current support-system headline. The frontier is
   **unvalued, not uncatalogued**: r620 maps 48/55 sign IDs, leaving
   77/84 tokens fully mapped and 7 true gaps (P39/P40). A held-out
-  classifier (balanced accuracy 0.918, permutation p = 0.0001) admits
-  only `*118`, as syllabogram-control-like *deployment* — not a sound
-  value; `*118` closes DUAL_DEPLOYMENT_CONFIRMED /
-  PRODUCTIVE_SUFFIX_NOT_IDENTIFIED (P41/P42). r530's logography index
+  classifier (balanced accuracy 0.918, permutation p = 0.0001) historically
+  described only `*118` as syllabogram-control-like *deployment* — not a sound
+  value. That global control comparison is not a current target-specific
+  promotion: R686's artifact/site/support audit ends
+  `SITE_OR_SUPPORT_SENSITIVE_DEPLOYMENT_ABSTAIN` because its strict support
+  panel fails named-logogram recall. `*118` historically closed
+  DUAL_DEPLOYMENT_CONFIRMED / PRODUCTIVE_SUFFIX_NOT_IDENTIFIED (P41/P42), but
+  the former description is not robustly promoted. r530's logography index
   must be reported as the band 0.486–0.525. Surfaces:
   `CLEAN_CORE_RECURRENCE.md`, `SIGN_PRIORITY.md`, `STAR118_DOSSIER.md`.
 - `r664`: decodes the committed SigLA OCaml-Marshal payload directly and
@@ -281,11 +285,26 @@ entry point for maintained code and new analysis rounds.
   Status is
   `SITE_CONDITIONED_ASSOCIATION_NOT_DETECTED_POST_DISCOVERY_NO_PROMOTION`.
   The legacy R657 **45/135135 = 1/3003** is historical arithmetic only; P38
-  remains live, unchanged, and unevaluated. R685 is the latest standalone
-  calibration, not an edition. See
+  remains live, unchanged, and unevaluated. R685 is a standalone
+  site-conditioned companion, not an edition. See
   [`docs/R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md`](docs/R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md)
   and its closed
   [`schema`](docs/schemas/r685_site_conditioned_support_recalibration.schema.json).
+- `r686`: the latest standalone post-discovery deployment-transport audit
+  challenges R662's historical global description of `*118`. Its primary
+  method control passes (minimum balanced accuracy **0.887804878049**;
+  **0/100000** joint label permutations; add-one
+  **p = 0.000009999900**; Wilson upper **0.000038413113**), but the strict
+  non-HT Tablet-versus-non-Tablet support panel with **42 controls = 39
+  syllabograms + 3 named logograms** fails named-logogram recall at **1/3**.
+  The controlling interpretation is therefore
+  `SITE_OR_SUPPORT_SENSITIVE_DEPLOYMENT_ABSTAIN`: no sign class, value,
+  reading, function, or translation is promoted, and all five linked R684
+  frontier references remain `OPAQUE`/`ABSTAIN`. R684 remains the current
+  semantic edition/interface. See
+  [`docs/R686_ARTIFACT_SITE_DEPLOYMENT_TRANSPORT.md`](docs/R686_ARTIFACT_SITE_DEPLOYMENT_TRANSPORT.md)
+  and its closed
+  [`schema`](docs/schemas/r686_artifact_site_deployment_transport.schema.json).
 - `r644`: the LB name-slot homograph screen systematizes the proper-name
   channel (the one reading-adjacent route needing no bilingual). Aggregate
   no inventory-wide personal-name-slot enrichment is detected (p = 0.47 vs
@@ -315,7 +334,7 @@ entry point for maintained code and new analysis rounds.
   reconciled; overlay in `data/provenance/r647_sigla_gap_overlay.tsv`.
 
 The core r573 coverage and affiliation statements are unchanged. Full outputs
-are the numbered `analysis/r617_*` through `analysis/r685_*` ledger (with the
+are the numbered `analysis/r617_*` through `analysis/r686_*` ledger (with the
   declared gaps), machine-readable companions under `reports/`, and batch
   summaries under `reports/batches/`.
 
@@ -331,15 +350,18 @@ are the numbered `analysis/r617_*` through `analysis/r685_*` ledger (with the
    — detailed source ancestry, dependence diagnostic, review queue, and claim
    ceiling.
 5. [`docs/DECIPHERMENT_ROADMAP.md`](docs/DECIPHERMENT_ROADMAP.md) — what
-   `r617`–`r685` implement and which evidence remains blocked.
+   `r617`–`r686` implement and which evidence remains blocked.
 6. [`docs/R684_TYPED_OPAQUE_FRONTIER.md`](docs/R684_TYPED_OPAQUE_FRONTIER.md)
    — current semantic edition/interface and its typed frontier blockers.
 7. [`docs/R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md`](docs/R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md)
    — standalone orthographic companion and its no-overlay claim ceiling.
 8. [`docs/R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md`](docs/R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md)
-   — latest standalone calibration and the supersession of R657's inferential
+   — standalone site-conditioned companion and the supersession of R657's inferential
    headline.
-9. [`CONTRIBUTING.md`](CONTRIBUTING.md) — evidence and reproducibility gates.
+9. [`docs/R686_ARTIFACT_SITE_DEPLOYMENT_TRANSPORT.md`](docs/R686_ARTIFACT_SITE_DEPLOYMENT_TRANSPORT.md)
+   — latest standalone post-discovery deployment-transport audit and its
+   site/support-sensitive abstention.
+10. [`CONTRIBUTING.md`](CONTRIBUTING.md) — evidence and reproducibility gates.
 
 ## Maintained commands
 
@@ -407,9 +429,10 @@ python analysis/r682_typed_onomastic_evidence.py
 python analysis/r683_onomastic_selectivity_calibration.py
 python analysis/r684_typed_opaque_frontier.py --write-reports --write-artifacts
 python analysis/r685_site_conditioned_support_recalibration.py --write-reports
+python analysis/r686_artifact_site_deployment_transport.py --write-reports
 ```
 
-`r629`–`r641`, `r644`–`r647`, `r652`–`r655`, and `r674`–`r685` need only
+`r629`–`r641`, `r644`–`r647`, `r652`–`r655`, and `r674`–`r686` need only
 committed inputs (the frozen baseline, derived source
 manifests, `reports/r617_corpus_delta.json`, and `data/external/zolden/`), so
 they run without the upstream download or any protected source asset.

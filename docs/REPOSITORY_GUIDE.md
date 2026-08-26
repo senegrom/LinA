@@ -37,8 +37,9 @@ When surfaces disagree, use this order:
 3. source-critical apparatus (`r664`, with its snapshot status resolved by
    `r675`), the `r679` source-family/lineation calibration, the current
    R684-on-R682 evidence-first semantic interface, the standalone R683
-   orthographic companion, and the latest standalone R685 site-conditioned
-   calibration for translation-facing questions;
+   orthographic companion, the standalone R685 site-conditioned companion,
+   and the latest standalone R686 deployment-transport audit for
+   translation-facing questions;
 4. `STATE.md`;
 5. `FINDINGS.md`;
 6. `PAPER_admin_system.md`;
@@ -51,7 +52,7 @@ A commit message or presentation page cannot promote a claim.
 
 Historical science runs through `r573`; the maintenance-only project interval
 574–616 is followed by evidence-intake and controlled follow-up science
-`r617`–`r685`. The missing `r622` address is intentional, and `r625`–`r628`
+`r617`–`r686`. The missing `r622` address is intentional, and `r625`–`r628`
 contain parallel registered scripts rather than a forced renumbering of work
 that was independently queued.
 
@@ -143,7 +144,7 @@ the checked JSON is closed by
 [`r683_onomastic_selectivity_calibration.schema.json`](schemas/r683_onomastic_selectivity_calibration.schema.json).
 R683 promotes nothing and is not in the R682 → R684 edition chain.
 
-R685 is the latest scientific calibration, also not an interface edition. It
+R685 is a standalone site-conditioned companion, also not an interface edition. It
 rebuilds the 7-type / 14-artifact R657 population from R684's checked occurrence
 ledger and enumerates site-conditioned nulls. The post-discovery controlling
 exact-site-pair-stratum exact/broad/joint tail is **3/15 = 0.2**. The named
@@ -157,6 +158,22 @@ and unevaluated. Read
 [`R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md`](R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md);
 the checked JSON is closed by
 [`r685_site_conditioned_support_recalibration.schema.json`](schemas/r685_site_conditioned_support_recalibration.schema.json).
+
+R686 is the latest standalone scientific audit, not an interface edition and
+not a replacement for R685's distinct R657 recalibration. It tests whether
+R662's historical global syllabogram-control-like deployment description for
+`*118` transports across artifacts, sites, and supports. Its primary method
+control passes (minimum balanced accuracy **0.887804878049**; **0/100000**
+joint label permutations; add-one **p = 0.000009999900**; Wilson upper
+**0.000038413113**), but the strict 42-control support panel fails
+named-logogram recall at **1/3**. The controlling status is
+`SITE_OR_SUPPORT_SENSITIVE_DEPLOYMENT_ABSTAIN`; the historical R662 description
+is not robustly promoted/current. No sign class, value, reading, function, or
+translation is promoted, the five linked R684 references remain
+`OPAQUE`/`ABSTAIN`, and R684 remains the current semantic interface. Read
+[`R686_ARTIFACT_SITE_DEPLOYMENT_TRANSPORT.md`](R686_ARTIFACT_SITE_DEPLOYMENT_TRANSPORT.md);
+the checked JSON is closed by
+[`r686_artifact_site_deployment_transport.schema.json`](schemas/r686_artifact_site_deployment_transport.schema.json).
 
 ## Corrections
 

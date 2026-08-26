@@ -30,7 +30,7 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
 
     def test_current_translation_status_is_fail_closed(self):
         text = (ROOT / "docs/TRANSLATION_STATUS.md").read_text(encoding="utf-8")
-        self.assertIn("after R685", text)
+        self.assertIn("after R686", text)
         self.assertIn("zero provisional candidates", text)
         self.assertIn("93/93 abstain", text)
         self.assertIn("degree-preserving", text)
@@ -55,6 +55,7 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
         self.assertIn("r683_onomastic_selectivity_calibration.schema.json", text)
         self.assertIn("r684_semantic_frame_v3_frontier.schema.json", text)
         self.assertIn("r685_site_conditioned_support_recalibration.schema.json", text)
+        self.assertIn("r686_artifact_site_deployment_transport.schema.json", text)
         self.assertIn("R684 is the current semantic edition/interface", text)
         self.assertIn("3/15 = 0.2", text)
         self.assertIn("1/175", text)
@@ -66,6 +67,16 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
         )
         self.assertIn("historical arithmetic", text)
         self.assertIn("P38 stays live, unchanged, and unevaluated", text)
+        self.assertIn("minimum balanced accuracy `0.887804878049`", text)
+        self.assertIn("`0/100000`", text)
+        self.assertIn("add-one `p = 0.000009999900`", text)
+        self.assertIn("Wilson upper `0.000038413113`", text)
+        self.assertIn("42 = 39 syllabograms + 3 named logograms", text)
+        self.assertIn("named-logogram recall at `1/3`", text)
+        self.assertIn("SITE_OR_SUPPORT_SENSITIVE_DEPLOYMENT_ABSTAIN", text)
+        self.assertIn("not robustly promoted/current", text)
+        self.assertIn("all five R684 references remain `OPAQUE`/`ABSTAIN`", text)
+        self.assertIn("not a target-specific p-value", text)
         self.assertIn("No fluent paraphrase", text)
 
     def test_semantic_frame_derivatives_are_ignored(self):
@@ -88,6 +99,7 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
             self.assertIn("r682", text.lower(), relative_path)
             self.assertIn("r684", text.lower(), relative_path)
             self.assertIn("r685", text.lower(), relative_path)
+            self.assertIn("r686", text.lower(), relative_path)
             self.assertIn("SEMANTIC_FRAME_EDITION_V3.md", text, relative_path)
             self.assertIn(
                 "R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md", text, relative_path
@@ -110,6 +122,21 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
             )
             self.assertIn(
                 "r685_site_conditioned_support_recalibration.schema.json",
+                text,
+                relative_path,
+            )
+            self.assertIn(
+                "R686_ARTIFACT_SITE_DEPLOYMENT_TRANSPORT.md",
+                text,
+                relative_path,
+            )
+            self.assertIn(
+                "r686_artifact_site_deployment_transport.schema.json",
+                text,
+                relative_path,
+            )
+            self.assertIn(
+                "SITE_OR_SUPPORT_SENSITIVE_DEPLOYMENT_ABSTAIN",
                 text,
                 relative_path,
             )
@@ -136,6 +163,11 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
                 text,
                 relative_path,
             )
+            self.assertIn(
+                "r686_artifact_site_deployment_transport.schema.json",
+                text,
+                relative_path,
+            )
 
         # Historical contracts remain findable, but they are no longer current.
         for relative_path in (
@@ -148,6 +180,7 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
             self.assertIn("R683", text, relative_path)
             self.assertIn("R684", text, relative_path)
             self.assertIn("R685", text, relative_path)
+            self.assertIn("R686", text, relative_path)
             self.assertIn("standalone", text.lower(), relative_path)
 
         for relative_path in (
@@ -160,6 +193,7 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
             self.assertIn("R683", text, relative_path)
             self.assertIn("R684", text, relative_path)
             self.assertIn("R685", text, relative_path)
+            self.assertIn("R686", text, relative_path)
             self.assertIn(
                 "r683_onomastic_selectivity_calibration.schema.json",
                 text,
@@ -172,6 +206,11 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
             )
             self.assertIn(
                 "r685_site_conditioned_support_recalibration.schema.json",
+                text,
+                relative_path,
+            )
+            self.assertIn(
+                "r686_artifact_site_deployment_transport.schema.json",
                 text,
                 relative_path,
             )
