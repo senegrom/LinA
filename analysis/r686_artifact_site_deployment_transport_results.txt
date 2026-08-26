@@ -1,0 +1,41 @@
+==============================================================================
+R686 -- ARTIFACT/SITE-CONDITIONED DEPLOYMENT TRANSPORT
+==============================================================================
+STATUS: SITE_OR_SUPPORT_SENSITIVE_DEPLOYMENT_ABSTAIN
+
+SOURCE-ALIGNED POPULATION
+  Baseline: 1,721 records; semantic translation-layer accesses: 0.
+  Frozen controls/targets: 57 syllabograms + 9 named logograms; 7 targets.
+  *118: 26 occurrences / 24 records / 24 face-collapsed artifacts / 7 sites / 3 supports.
+  R684 exact frontier joins: 5, by record plus baseline global-word locator.
+  R669 physical-artifact collapse helper: exact pinned source import.
+
+CONTROLLING TABLET-ONLY SITE TRANSPORT
+  Eligible controls: 46 = 41 syllabograms + 5 named logograms.
+  *118 physical artifacts: Haghia Triada=12; non-Haghia Triada tablets=7.
+  A_TO_B HAGHIA_TRIADA_TABLET -> NON_HAGHIA_TRIADA_TABLET: BA=0.887804878049; syll recall=0.975609756098; named-logogram recall=0.800000000000; basic gate=PASS.
+  B_TO_A NON_HAGHIA_TRIADA_TABLET -> HAGHIA_TRIADA_TABLET: BA=0.939024390244; syll recall=0.878048780488; named-logogram recall=1.000000000000; basic gate=PASS.
+  Primary statistic=min directional BA=0.887804878049.
+  Permutations=100000; exceedances=0; +1 p=0.000009999900; Wilson95=[0.000000000000,0.000038413113].
+  Wilson-upper gate: PASS (upper <= 0.05 required).
+  Positive-control gate: PASS.
+
+*118 TARGET COMPATIBILITY / EMPIRICAL FOLD-MATCHED LOO RANKS
+  A_TO_B: test artifacts=7; prediction=SYLLABOGRAM; margin(logogram-positive)=-1.055457404593; rank_syll=0.285714285714; rank_log=0.500000000000; rank_overall=0.297872340426; gate=PASS.
+  B_TO_A: test artifacts=12; prediction=SYLLABOGRAM; margin(logogram-positive)=-0.562004121665; rank_syll=0.142857142857; rank_log=0.500000000000; rank_overall=0.148936170213; gate=PASS.
+  These are post-selection empirical ranks, not exchangeable conformal p-values.
+  Named-logogram exclusion is forbidden; five primary controls imply minimum rank=1/6.
+
+NAMED SENSITIVITIES (NEVER SELECTED OR COMBINED)
+  SENSITIVITY_ALL_SUPPORT_HT_NON_HT_TRANSPORT: controls=59 (53/6); control=CONTROL_DIAGNOSTIC_PASS; target=PASS; A_TO_B BA=0.833333 pred=SYLLABOGRAM artifacts=12; B_TO_A BA=0.924528 pred=SYLLABOGRAM artifacts=12.
+  SENSITIVITY_STRICT_NON_HT_TABLET_NON_TABLET_TRANSPORT: controls=42 (39/3); control=CONTROL_DIAGNOSTIC_FAIL_CLOSED; target=ABSTAIN; A_TO_B BA=0.666667 pred=SYLLABOGRAM artifacts=5; B_TO_A BA=0.948718 pred=SYLLABOGRAM artifacts=7.
+  SENSITIVITY_FULL_CORPUS_ARTIFACT_EQUAL_LOO_NON_TRANSPORT: controls=64 (56/8); control=CONTROL_DIAGNOSTIC_PASS; target=PASS; A_TO_B BA=0.919643 pred=SYLLABOGRAM artifacts=24.
+  SENSITIVITY_R679_RECORD_EXCLUSION_PRIMARY_TRANSPORT: controls=38 (33/5); control=CONTROL_DIAGNOSTIC_PASS; target=PASS; A_TO_B BA=0.884848 pred=SYLLABOGRAM artifacts=5; B_TO_A BA=0.878788 pred=SYLLABOGRAM artifacts=8.
+  Rejected provisional pool: 43=39/4 compared non-HT Tablets with all-site
+  non-Tablets. Adopted strict non-HT pool: 42=39/3.
+
+CLAIM CEILING
+  R686 is standalone and post-discovery. R684 remains the current semantic interface.
+  No R684 overlay, source/canonical write, class/value/role/reading/gloss/
+  morpheme/translation/affiliation promotion, p-value selection, or combination.
+==============================================================================

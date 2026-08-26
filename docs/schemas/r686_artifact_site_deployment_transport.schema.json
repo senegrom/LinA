@@ -1,0 +1,795 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/senegrom/LinA/docs/schemas/r686_artifact_site_deployment_transport.schema.json",
+  "title": "R686 artifact/site deployment-transport calibration",
+  "description": "Closed contract for the standalone R686 deployment-transport report. R686 does not extend or mutate the R684 semantic-frame edition.",
+  "$comment": "R686 is a standalone post-discovery calibration. Its empirical LOO values are compatibility ranks, not conformal p-values, and it promotes no sign class, value, role, reading, gloss, morpheme, translation, or affiliation.",
+  "type": "object",
+  "required": [
+    "round",
+    "status",
+    "output_contract",
+    "question",
+    "manifest",
+    "source_alignment",
+    "population",
+    "feature_contract",
+    "method_change_audit",
+    "controlling_panel",
+    "named_sensitivities",
+    "target_selection_audit",
+    "empirical_loo_compatibility_rank_contract",
+    "decision_logic",
+    "frontier_impact",
+    "outputs",
+    "firewall",
+    "claim_ceiling"
+  ],
+  "properties": {
+    "round": {"const": "r686"},
+    "status": {"const": "SITE_OR_SUPPORT_SENSITIVE_DEPLOYMENT_ABSTAIN"},
+    "output_contract": {"const": "STANDALONE_CALIBRATION_NO_R684_EDITION_OR_SCHEMA_OVERLAY"},
+    "question": {"const": "Does the sole R662 target-specific control-compatible deployment description transport across artifact-independent site domains under a newly specified position/boundary model?"},
+    "manifest": {"$ref": "#/$defs/manifest"},
+    "source_alignment": {
+      "const": {
+        "baseline_layers_accessed": [
+          "transliteration_tokens",
+          "sign_tokens",
+          "record_identity",
+          "site",
+          "support"
+        ],
+        "baseline_record_array_exception": {
+          "other_array_length_mismatches": 0,
+          "record_id": "KNZg57b",
+          "sign_tokens": 10,
+          "status": "NO_TRANSLITERATION_LAYER_ROWS_EXACT_AUDITED_SKIP",
+          "transliteration_tokens": 0
+        },
+        "baseline_records": 1721,
+        "r661_priority_sign_set_reproduced": true,
+        "r662_control_and_target_sets_reproduced": true,
+        "r663_safe_census_metadata_parsed": true,
+        "r663_safe_census_reproduced_from_r686_ledger": true,
+        "r663_verdict_interpretation_function_and_suffix_fields_imported": false,
+        "r669_physical_artifact_helper_imported_from_pinned_source": true,
+        "r679_artifact_field_disagreement_records": 18,
+        "r679_artifact_field_disagreement_rows": 21,
+        "r679_artifact_id_field_used_for_exclusion": false,
+        "r679_exclusion_join_key": "EXACT_INSCRIPTION_ID_ONLY",
+        "r679_sensitivity_is_independent_replication": false,
+        "r684_frontier_refs_exactly_rejoined_by_record_and_global_word_index": 5,
+        "r684_frontier_sign_tokens_exact": 5,
+        "r684_frontier_source_path_and_join_rule_exact": 5,
+        "r684_frontier_surface_alignment_raw_exact": 5,
+        "r684_global_classifier_statistic_is_per_sign_replication": false,
+        "r684_status": "TYPED_OPAQUE_FRONTIER_EVIDENCE_NOT_READING",
+        "semantic_translation_layer_accesses": 0,
+        "source_or_corpus_writes": 0
+      }
+    },
+    "population": {
+      "const": {
+        "frozen_priority_targets": ["*301", "*306", "*118", "*314", "*47", "*333", "*805"],
+        "historical_extraction_reconciliation": {
+          "admitting_decorated_near_match_yields_historical_count": 290,
+          "decorated_near_match_excluded_by_r686": {
+            "baseline_word_index_0based": 2,
+            "line_no_1based": 2,
+            "record_id": "KH42",
+            "site": "Khania",
+            "support": "Tablet",
+            "token_index_1based": 1,
+            "transliteration_token": "*307+*301["
+          },
+          "only_count_difference": "*301_R686_289_VERSUS_R662_290",
+          "r661_exact_hyphen_no_plus_count_for_star301": 274,
+          "status": "HISTORICAL_EXTRACTION_MECHANISM_NOT_BYTE_REPRODUCIBLE"
+        },
+        "historical_r662_target_occurrence_counts": {
+          "*118": 26,
+          "*301": 290,
+          "*306": 23,
+          "*314": 6,
+          "*333": 3,
+          "*47": 9,
+          "*805": 4
+        },
+        "known_control_signs_frozen_from_r662": 66,
+        "known_named_logogram_controls_frozen_from_r662": 9,
+        "known_syllabogram_controls_frozen_from_r662": 57,
+        "ledger_occurrence_rows_controls_and_targets": 6051,
+        "new_raw_exact_plus_component_occurrence_counts": {
+          "*118": 26,
+          "*301": 289,
+          "*306": 23,
+          "*314": 6,
+          "*333": 3,
+          "*47": 9,
+          "*805": 4
+        },
+        "physical_artifact_census": {
+          "heterogeneous_site_artifacts": 0,
+          "heterogeneous_support_artifacts": 1,
+          "multi_record_artifacts": 104,
+          "physical_artifacts": 1595,
+          "support_conflicts": {
+            "MA1": {
+              "policy": "EXCLUDE_FROM_EVERY_SUPPORT_CONDITIONED_PANEL",
+              "records": ["MA1a", "MA1b", "MA1c"],
+              "sites": ["Malia"],
+              "supports": ["3-sided bar", "Tablet"]
+            }
+          }
+        },
+        "r679_queue_rows": 157,
+        "r679_unique_exposed_records": 111,
+        "target_star118": {
+          "face_collapsed_artifacts": 24,
+          "occurrences": 26,
+          "position_counts": {
+            "final_multi": 18,
+            "initial_multi": 2,
+            "medial_multi": 3,
+            "standalone": 3
+          },
+          "r679_exact_target_lines_queued": 0,
+          "r679_exposed_records": ["ARKH1a", "HT122a", "HT13", "HT85a", "HT99b", "KH99"],
+          "r679_exposed_target_occurrences": 6,
+          "r684_frontier_references": 5,
+          "records": 24,
+          "site_artifact_counts": {
+            "Arkhalkhori": 2,
+            "Haghia Triada": 12,
+            "Khania": 3,
+            "Knossos": 2,
+            "Papourou": 1,
+            "Sitia": 1,
+            "Zakros": 3
+          },
+          "site_occurrence_counts": {
+            "Arkhalkhori": 2,
+            "Haghia Triada": 14,
+            "Khania": 3,
+            "Knossos": 2,
+            "Papourou": 1,
+            "Sitia": 1,
+            "Zakros": 3
+          },
+          "sites": 7,
+          "support_artifact_counts": {
+            "Stone object": 1,
+            "Stone vessel": 4,
+            "Tablet": 19
+          },
+          "support_occurrence_counts": {
+            "Stone object": 1,
+            "Stone vessel": 4,
+            "Tablet": 21
+          },
+          "supports": 3
+        }
+      }
+    },
+    "feature_contract": {
+      "const": {
+        "artifact_equal_weighting": "MEAN_OCCURRENCE_VECTOR_WITHIN_PHYSICAL_ARTIFACT_THEN_EQUAL_MEAN_ACROSS_ARTIFACTS",
+        "centroids": "FIT_ON_TRAINING_CONTROL_SIGNS_ONLY",
+        "changed_row_followed_numeral_classes": {
+          "LINEAR_A_FRACTION_SEQUENCE": 38,
+          "NONE": 1,
+          "UNICODE_SUPERSCRIPT_FRACTION": 245,
+          "UNICODE_VULGAR_FRACTION": 2
+        },
+        "changed_row_preceded_numeral_classes": {
+          "NONE": 285,
+          "UNICODE_SUPERSCRIPT_FRACTION": 1
+        },
+        "component_surface_alignment_counts": {
+          "RAW_EXACT": 5923,
+          "UNICODE_SUBSCRIPT_NORMALIZED": 128
+        },
+        "count": 9,
+        "damaged_or_decorated_components_admitted": false,
+        "declared_subscript_normalization_mappings": [
+          {"normalized_identity": "PA3", "occurrences": 45, "source_surface": "PA₃"},
+          {"normalized_identity": "PU2", "occurrences": 14, "source_surface": "PU₂"},
+          {"normalized_identity": "RA2", "occurrences": 52, "source_surface": "RA₂"},
+          {"normalized_identity": "TA2", "occurrences": 17, "source_surface": "TA₂"}
+        ],
+        "features": [
+          "standalone",
+          "plus_compound",
+          "initial_multi",
+          "medial_multi",
+          "final_multi",
+          "followed_numeral",
+          "preceded_numeral",
+          "line_initial",
+          "line_final"
+        ],
+        "heldout_control_sign_excluded_from_scaling_and_centroids": true,
+        "historical_r662_feature_count": 17,
+        "historical_r662_generator_or_feature_ledger_available": false,
+        "historical_r662_result_reproduced_as_new_model": false,
+        "initial_medial_final": "POSITION_OF_TARGET_BEARING_SEGMENT_IN_A_MULTI_SEGMENT_HYPHENATED_TOKEN",
+        "line_boundary": "TOKEN_IS_FIRST_OR_LAST_NON_NEWLINE_ITEM_ON_BASELINE_LINE",
+        "numeral_adjacency": "IMMEDIATE_SAME_LINE_WHOLE_TOKEN_MATCHES_ASCII_INTEGER_OR_SIMPLE_FRACTION, SUPERSCRIPT_FRACTION, VULGAR_FRACTION, AEGEAN_NUMBER_U+10107-U+10133, AEGEAN_FRACTION_U+10140-U+1018F, OR_LINEAR_A_FRACTION_U+10740-U+1075F",
+        "numeral_inventory_audit": {
+          "adversarial_pa3_ta2_not_numerals": true,
+          "aegean_fraction_sequence_tokens": 0,
+          "classes": {
+            "AEGEAN_NUMBER_SEQUENCE": 1,
+            "ASCII_INTEGER_OR_SIMPLE_FRACTION": 1304,
+            "LINEAR_A_FRACTION_SEQUENCE": 41,
+            "UNICODE_SUPERSCRIPT_FRACTION": 320,
+            "UNICODE_VULGAR_FRACTION": 1
+          },
+          "representative_unicode_fraction_recognized": true,
+          "tokens": 1667,
+          "unique_surfaces": 161
+        },
+        "plus_compound": "THE_TARGET_COMPONENT_OCCURS_INSIDE_A_PLUS_SEPARATED_HYPHEN_SEGMENT; A_PLUS_ELSEWHERE_IN_THE_TOKEN_DOES_NOT_SET_THE_FEATURE",
+        "rows_changed_relative_to_ascii_only_numeral_proxy": 286,
+        "scaling": "POPULATION_SD_DDOF_0_FIT_ON_TRAINING_CONTROL_SIGNS_ONLY",
+        "sign_artifacts_changed_relative_to_ascii_only_numeral_proxy": 229,
+        "signs_changed_relative_to_ascii_only_numeral_proxy": 50,
+        "standalone": "ONE_HYPHEN_SEGMENT_AND_ONE_PLUS_COMPONENT",
+        "subscript_policy": "UNICODE_SUBSCRIPT_DIGITS_TO_ASCII_FOR_CONTROL_IDENTITY",
+        "support_indicator_features_in_controlling_analysis": 0,
+        "unit": "RAW_EXACT_HYPHEN_SEGMENT_PLUS_COMPONENT",
+        "zero_variance_training_features_across_all_folds": 0
+      }
+    },
+    "method_change_audit": {
+      "const": {
+        "adopted_strict_panel": "SENSITIVITY_STRICT_NON_HT_TABLET_NON_TABLET_TRANSPORT",
+        "adopted_strict_pool": {"controls": 42, "named_logograms": 3, "syllabograms": 39},
+        "change_silently_applied": false,
+        "rejected_provisional_panel": "NON_HT_TABLET_VERSUS_ALL_SITE_NON_TABLET_43_CONTROLS_39_SYLLABOGRAM_4_NAMED_LOGOGRAM",
+        "rejection_reason": "THE_NON_TABLET_DOMAIN_INCLUDED_HAGHIA_TRIADA_AND_WAS_NOT_A_GENUINELY_SITE_RESTRICTED_COMPARATOR"
+      }
+    },
+    "controlling_panel": {"$ref": "#/$defs/primaryPanel"},
+    "named_sensitivities": {"$ref": "#/$defs/namedSensitivities"},
+    "target_selection_audit": {
+      "const": {
+        "all_seven_frozen_targets_reported": true,
+        "confirmatory_target_inference_allowed": false,
+        "historical_positive_target": "*118",
+        "historical_target_was_post_hoc_selected": true,
+        "minimum_p_value_selected": false,
+        "p_values_combined": false
+      }
+    },
+    "empirical_loo_compatibility_rank_contract": {
+      "const": {
+        "add_one": true,
+        "alpha": 0.05,
+        "control_calibration": "EACH_CONTROL_SCORE_USES_THE_OPPOSITE_DOMAIN_VECTOR_AND_EXCLUDES_THAT_SIGN_FROM_SCALING_AND_CENTROIDS",
+        "fold_matched_target_score": "FOR_EACH_HELDOUT_CONTROL_THE_TARGET_IS_RESCORED_WITH_THE_SAME_CONTROL_EXCLUDED_FROM_SCALING_AND_CENTROIDS",
+        "formal_exchangeable_conformal_p_value": false,
+        "interpretation": "EMPIRICAL_POST_SELECTION_LOO_COMPATIBILITY_RANK_ONLY",
+        "minimum_primary_named_logogram_empirical_rank_fraction": 0.16666666666666666,
+        "named_logogram_class_exclusion_allowed": false,
+        "nonconformity": "TRAIN_ONLY_SCALED_EUCLIDEAN_DISTANCE; TRUE_CLASS_DISTANCE_FOR_CLASS_CONDITIONAL_RANKS; MINIMUM_OF_TWO_CLASS_DISTANCES_FOR_OVERALL_RANK",
+        "point_prediction_score": "TARGET_VECTOR_SCORED_AGAINST_ALL_ELIGIBLE_TRAINING_DOMAIN_CONTROLS",
+        "primary_named_logogram_controls": 5,
+        "tail": "HELDOUT_CONTROL_NONCONFORMITY_GREATER_THAN_OR_EQUAL_TO_FOLD_MATCHED_TARGET"
+      }
+    },
+    "decision_logic": {
+      "const": {
+        "any_underpowered_flip_ood_or_control_failure": "SITE_OR_SUPPORT_SENSITIVE_DEPLOYMENT_ABSTAIN",
+        "direction_target_compatibility_requires": [
+          "AT_LEAST_5_PHYSICAL_ARTIFACTS_IN_TEST_DOMAIN",
+          "DIRECTION_CONTROL_GATE_PASS",
+          "PREDICTED_SYLLABOGRAM_CONTROL_CLASS",
+          "SYLLABOGRAM_EMPIRICAL_FOLD_MATCHED_LOO_RANK_FRACTION_GREATER_THAN_0_05",
+          "OVERALL_EMPIRICAL_FOLD_MATCHED_LOO_RANK_FRACTION_GREATER_THAN_0_05"
+        ],
+        "fail_closed": true,
+        "maximum_status": "CROSS_SITE_SYLLABOGRAM_CONTROL_COMPATIBLE_DEPLOYMENT_NOT_INTRINSIC_CLASS",
+        "maximum_status_requires_every_panel_control_and_star118_target_gate": true,
+        "observed_status": "SITE_OR_SUPPORT_SENSITIVE_DEPLOYMENT_ABSTAIN",
+        "primary_positive_control_requires": [
+          "MINIMUM_BIDIRECTIONAL_BALANCED_ACCURACY_STRICTLY_GREATER_THAN_0_5",
+          "EACH_CLASS_RECALL_AT_LEAST_0_5_IN_EACH_DIRECTION",
+          "JOINT_LABEL_PERMUTATION_P_ADD_ONE_AT_MOST_0_05",
+          "RAW_BINOMIAL_WILSON_95_UPPER_AT_MOST_0_05"
+        ]
+      }
+    },
+    "frontier_impact": {
+      "const": {
+        "r684_overlay_written": false,
+        "r684_reference_rows": 5,
+        "r684_remains_current_semantic_interface": true,
+        "reference_ids": ["R684-R000014", "R684-R000040", "R684-R000051", "R684-R000064", "R684-R000085"]
+      }
+    },
+    "outputs": {
+      "const": {
+        "control_transport_scores": "reports/r686/control_transport_scores.tsv",
+        "frontier_impact": "reports/r686/frontier_impact.tsv",
+        "occurrence_ledger": "reports/r686/deployment_occurrence_ledger.tsv",
+        "report": "reports/r686/artifact_site_deployment_transport.json",
+        "results": "analysis/r686_artifact_site_deployment_transport_results.txt",
+        "target_transport_scores": "reports/r686/target_transport_scores.tsv"
+      }
+    },
+    "firewall": {
+      "const": {
+        "canonical_translation_writes": 0,
+        "glosses_promoted": 0,
+        "inherited_r663_semantic_labels_imported": 0,
+        "language_affiliations_promoted": 0,
+        "minimum_p_value_selected": false,
+        "morphemes_promoted": 0,
+        "p_values_combined": false,
+        "r684_edition_overlay_fields_added": 0,
+        "readings_promoted": 0,
+        "roles_promoted": 0,
+        "semantic_mutations": 0,
+        "sign_classes_promoted": 0,
+        "sign_values_promoted": 0,
+        "source_writes": 0,
+        "standalone_report_only": true,
+        "translations_changed": 0
+      }
+    },
+    "claim_ceiling": {
+      "const": [
+        "R686 is a post-discovery deployment-transport calibration, not decipherment.",
+        "A passing result can show only cross-site compatibility with a control deployment geometry, never intrinsic sign class.",
+        "The named-logogram class cannot be excluded: the primary class-conditional empirical rank fraction has minimum 1/6.",
+        "No sound, value, role, reading, gloss, morpheme, translation, or affiliation is promoted."
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "nonnegativeInteger": {"type": "integer", "minimum": 0},
+    "probability": {"type": "number", "minimum": 0, "maximum": 1},
+    "nullableNumber": {"type": ["number", "null"]},
+    "exactPin": {
+      "type": "object",
+      "required": ["policy", "sha256"],
+      "properties": {
+        "policy": {"const": "EXACT_BYTES"},
+        "sha256": {"$ref": "#/$defs/sha256"}
+      },
+      "additionalProperties": false
+    },
+    "exactInputPins": {
+      "type": "object",
+      "required": [
+        "CORPUS_TRANSLATION.md",
+        "analysis/r669_la_numbered_sign_masked_recovery.py",
+        "data/lineara.xyz/LinearAInscriptions.json",
+        "reports/r661/priority_sign_deployment_modes.json",
+        "reports/r662/sign_deployment_classifier.json",
+        "reports/r663/star118_function_dossier.json",
+        "reports/r679/transcription_review_queue.tsv",
+        "reports/r684/opaque_frontier_refs.tsv",
+        "reports/r684/semantic_frame_v3_frontier_audit.json"
+      ],
+      "properties": {
+        "CORPUS_TRANSLATION.md": {"const": {"policy": "EXACT_BYTES", "sha256": "71d0240b7e9113e80c3b53825894d0c2910718c5318602fac91c9c02b8fb2383"}},
+        "analysis/r669_la_numbered_sign_masked_recovery.py": {"const": {"policy": "EXACT_BYTES", "sha256": "f821e2c312ebcd0e61a451615cf3f081efd02b0222a2f92c39801a2670b35605"}},
+        "data/lineara.xyz/LinearAInscriptions.json": {"const": {"policy": "EXACT_BYTES", "sha256": "cb3353688126f77f7f7af3059afed7cd582920fc03926b332057c639c333e660"}},
+        "reports/r661/priority_sign_deployment_modes.json": {"const": {"policy": "EXACT_BYTES", "sha256": "da216c82dff27532df3436fc2107618c38d930d555df6fc77c9b3235c091bc69"}},
+        "reports/r662/sign_deployment_classifier.json": {"const": {"policy": "EXACT_BYTES", "sha256": "28b87f4c76ff1f627296c42622dd1fb75ec096f445b3cbaa6e352ca8fb69143c"}},
+        "reports/r663/star118_function_dossier.json": {"const": {"policy": "EXACT_BYTES", "sha256": "66a347783371b288b9a4a81bec8d8479598416c312469fbabffbbbd26e41a0fd"}},
+        "reports/r679/transcription_review_queue.tsv": {"const": {"policy": "EXACT_BYTES", "sha256": "d79aa0f4bd225c785ffd40bd622b0d34ad33379f9cdd1730646f591a2b76a1e7"}},
+        "reports/r684/opaque_frontier_refs.tsv": {"const": {"policy": "EXACT_BYTES", "sha256": "462904bbb7706d0418492d91ddbaee08003242f70c905a024cd649b3b45215ed"}},
+        "reports/r684/semantic_frame_v3_frontier_audit.json": {"const": {"policy": "EXACT_BYTES", "sha256": "954fd9d12580a9e38cb3da4c3c60a43ce1689a1fd1b1e4477d29d0f7ec084777"}}
+      },
+      "additionalProperties": false
+    },
+    "manifest": {
+      "type": "object",
+      "required": ["exact_input_pins", "generator", "runtime_contract"],
+      "properties": {
+        "exact_input_pins": {"$ref": "#/$defs/exactInputPins"},
+        "generator": {"const": "analysis/r686_artifact_site_deployment_transport.py"},
+        "runtime_contract": {
+          "type": "object",
+          "required": ["checked_minimum_permutations", "checked_run", "deterministic_rng", "numpy", "permutations", "python"],
+          "properties": {
+            "checked_minimum_permutations": {"const": 100000},
+            "checked_run": {"const": true},
+            "deterministic_rng": {"const": "SPLITMIX64"},
+            "numpy": {"const": "2.3.5"},
+            "permutations": {"const": 100000},
+            "python": {"const": "3.12.13"}
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "confusion": {
+      "type": "object",
+      "required": [
+        "true_named_logogram_pred_named_logogram",
+        "true_named_logogram_pred_syll",
+        "true_named_logogram_pred_tie",
+        "true_syll_pred_named_logogram",
+        "true_syll_pred_syll",
+        "true_syll_pred_tie"
+      ],
+      "properties": {
+        "true_named_logogram_pred_named_logogram": {"$ref": "#/$defs/nonnegativeInteger"},
+        "true_named_logogram_pred_syll": {"$ref": "#/$defs/nonnegativeInteger"},
+        "true_named_logogram_pred_tie": {"$ref": "#/$defs/nonnegativeInteger"},
+        "true_syll_pred_named_logogram": {"$ref": "#/$defs/nonnegativeInteger"},
+        "true_syll_pred_syll": {"$ref": "#/$defs/nonnegativeInteger"},
+        "true_syll_pred_tie": {"$ref": "#/$defs/nonnegativeInteger"}
+      },
+      "additionalProperties": false
+    },
+    "directionDiagnostic": {
+      "type": "object",
+      "required": [
+        "balanced_accuracy",
+        "basic_positive_control_gate_pass",
+        "confusion",
+        "direction_id",
+        "eligible_controls",
+        "minimum_balanced_accuracy_gate_strictly_greater_than",
+        "minimum_each_class_recall_gate",
+        "named_logogram_controls",
+        "recall_named_logogram",
+        "recall_syllabogram",
+        "syllabogram_controls",
+        "test_domain",
+        "train_domain"
+      ],
+      "properties": {
+        "balanced_accuracy": {"$ref": "#/$defs/probability"},
+        "basic_positive_control_gate_pass": {"type": "boolean"},
+        "confusion": {"$ref": "#/$defs/confusion"},
+        "direction_id": {"enum": ["A_TO_B", "B_TO_A"]},
+        "eligible_controls": {"type": "integer", "minimum": 1},
+        "minimum_balanced_accuracy_gate_strictly_greater_than": {"const": 0.5},
+        "minimum_each_class_recall_gate": {"const": 0.5},
+        "named_logogram_controls": {"type": "integer", "minimum": 1},
+        "recall_named_logogram": {"$ref": "#/$defs/probability"},
+        "recall_syllabogram": {"$ref": "#/$defs/probability"},
+        "syllabogram_controls": {"type": "integer", "minimum": 1},
+        "test_domain": {"type": "string", "minLength": 1},
+        "train_domain": {"type": "string", "minLength": 1}
+      },
+      "additionalProperties": false
+    },
+    "targetDirection": {
+      "type": "object",
+      "required": [
+        "compatibility_gate_pass",
+        "direction_id",
+        "distance_named_logogram",
+        "distance_syllabogram",
+        "eligible",
+        "margin_named_logogram_positive",
+        "named_logogram_empirical_loo_rank_fraction",
+        "overall_empirical_loo_rank_fraction",
+        "predicted_control_class",
+        "status",
+        "syllabogram_empirical_loo_rank_fraction",
+        "test_artifacts"
+      ],
+      "properties": {
+        "compatibility_gate_pass": {"type": "boolean"},
+        "direction_id": {"enum": ["A_TO_B", "B_TO_A"]},
+        "distance_named_logogram": {"$ref": "#/$defs/nullableNumber"},
+        "distance_syllabogram": {"$ref": "#/$defs/nullableNumber"},
+        "eligible": {"type": "boolean"},
+        "margin_named_logogram_positive": {"$ref": "#/$defs/nullableNumber"},
+        "named_logogram_empirical_loo_rank_fraction": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+        "overall_empirical_loo_rank_fraction": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+        "predicted_control_class": {"enum": ["SYLLABOGRAM", "NAMED_LOGOGRAM", "TIE_ABSTAIN", "UNDERPOWERED_ABSTAIN"]},
+        "status": {"enum": ["SYLLABOGRAM_CONTROL_COMPATIBLE_DEPLOYMENT_ONLY", "TRANSPORT_COMPATIBILITY_ABSTAIN", "UNDERPOWERED_TRANSPORT_ABSTAIN"]},
+        "syllabogram_empirical_loo_rank_fraction": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+        "test_artifacts": {"$ref": "#/$defs/nonnegativeInteger"}
+      },
+      "additionalProperties": false
+    },
+    "targetSummary": {
+      "type": "object",
+      "required": [
+        "all_direction_control_gates_pass",
+        "all_directions_eligible",
+        "compatibility_pass_before_primary_permutation_gate",
+        "directions",
+        "panel_compatibility_pass",
+        "panel_target_status"
+      ],
+      "properties": {
+        "all_direction_control_gates_pass": {"type": "boolean"},
+        "all_directions_eligible": {"type": "boolean"},
+        "compatibility_pass_before_primary_permutation_gate": {"type": "boolean"},
+        "directions": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 2,
+          "items": {"$ref": "#/$defs/targetDirection"}
+        },
+        "panel_compatibility_pass": {"type": "boolean"},
+        "panel_target_status": {"enum": ["SYLLABOGRAM_CONTROL_COMPATIBLE_DEPLOYMENT_ONLY", "PANEL_TRANSPORT_ABSTAIN"]}
+      },
+      "additionalProperties": false
+    },
+    "targetMap": {
+      "type": "object",
+      "required": ["*301", "*306", "*118", "*314", "*47", "*333", "*805"],
+      "properties": {
+        "*301": {"$ref": "#/$defs/targetSummary"},
+        "*306": {"$ref": "#/$defs/targetSummary"},
+        "*118": {"$ref": "#/$defs/targetSummary"},
+        "*314": {"$ref": "#/$defs/targetSummary"},
+        "*47": {"$ref": "#/$defs/targetSummary"},
+        "*333": {"$ref": "#/$defs/targetSummary"},
+        "*805": {"$ref": "#/$defs/targetSummary"}
+      },
+      "additionalProperties": false
+    },
+    "distributionCell": {
+      "type": "object",
+      "required": ["balanced_accuracy_denominator", "minimum_accuracy_numerator", "minimum_balanced_accuracy", "permutations"],
+      "properties": {
+        "balanced_accuracy_denominator": {"const": 410},
+        "minimum_accuracy_numerator": {"type": "integer", "minimum": 0, "maximum": 410},
+        "minimum_balanced_accuracy": {"$ref": "#/$defs/probability"},
+        "permutations": {"type": "integer", "minimum": 1, "maximum": 100000}
+      },
+      "additionalProperties": false
+    },
+    "permutationTest": {
+      "type": "object",
+      "required": [
+        "alternative",
+        "balanced_accuracy_denominator",
+        "class_counts_preserved",
+        "confirmatory_inference_allowed",
+        "distribution",
+        "exceedances",
+        "fold_scaling_and_centroids_refit_under_each_label_assignment",
+        "mc_interval",
+        "minimum_p_value_selected",
+        "null_mean",
+        "null_q025",
+        "null_q500",
+        "null_q975",
+        "observed_direction_accuracy_numerators",
+        "observed_direction_balanced_accuracies",
+        "observed_minimum_balanced_accuracy",
+        "observed_minimum_numerator",
+        "p_add_one",
+        "p_values_combined",
+        "paired_domain_label_assignment_preserved",
+        "permutations",
+        "plus_one_applied_to_p_value_only",
+        "prediction_distance_ties_across_all_folds_and_permutations",
+        "raw_exceedance_rate",
+        "rng",
+        "seed",
+        "statistic",
+        "test_id",
+        "wilson_95_lower",
+        "wilson_95_upper"
+      ],
+      "properties": {
+        "alternative": {"const": "MINIMUM_DIRECTIONAL_BALANCED_ACCURACY_GREATER_THAN_OR_EQUAL_TO_OBSERVED"},
+        "balanced_accuracy_denominator": {"const": 410},
+        "class_counts_preserved": {"const": {"NAMED_LOGOGRAM": 5, "SYLLABOGRAM": 41}},
+        "confirmatory_inference_allowed": {"const": false},
+        "distribution": {
+          "type": "array",
+          "minItems": 229,
+          "maxItems": 229,
+          "uniqueItems": true,
+          "items": {"$ref": "#/$defs/distributionCell"}
+        },
+        "exceedances": {"const": 0},
+        "fold_scaling_and_centroids_refit_under_each_label_assignment": {"const": true},
+        "mc_interval": {"const": "WILSON_95_PERCENT_ON_RAW_EXCEEDANCES_OVER_PERMUTATIONS"},
+        "minimum_p_value_selected": {"const": false},
+        "null_mean": {"$ref": "#/$defs/probability"},
+        "null_q025": {"$ref": "#/$defs/probability"},
+        "null_q500": {"$ref": "#/$defs/probability"},
+        "null_q975": {"$ref": "#/$defs/probability"},
+        "observed_direction_accuracy_numerators": {
+          "const": [364, 385]
+        },
+        "observed_direction_balanced_accuracies": {
+          "const": [0.8878048780487805, 0.9390243902439024]
+        },
+        "observed_minimum_balanced_accuracy": {"const": 0.8878048780487805},
+        "observed_minimum_numerator": {"const": 364},
+        "p_add_one": {"const": 0.00000999990000099999},
+        "p_values_combined": {"const": false},
+        "paired_domain_label_assignment_preserved": {"const": true},
+        "permutations": {"const": 100000},
+        "plus_one_applied_to_p_value_only": {"const": true},
+        "prediction_distance_ties_across_all_folds_and_permutations": {"const": 0},
+        "raw_exceedance_rate": {"const": 0.0},
+        "rng": {"const": "SPLITMIX64_FLOYD_UNIFORM_FIXED_SIZE_SUBSET"},
+        "seed": {"const": 686662118},
+        "statistic": {"const": "MINIMUM_OF_TWO_DIRECTIONAL_BALANCED_ACCURACIES"},
+        "test_id": {"const": "PRIMARY_JOINT_INVENTORY_LABEL_PERMUTATION"},
+        "wilson_95_lower": {"const": 0.0},
+        "wilson_95_upper": {"const": 0.00003841311258303963}
+      },
+      "additionalProperties": false
+    },
+    "positiveControlGate": {
+      "type": "object",
+      "required": [
+        "each_class_recall_at_least_0_5_in_each_direction",
+        "fail_closed",
+        "joint_label_permutation_p_add_one_at_most_0_05",
+        "minimum_bidirectional_balanced_accuracy_strictly_greater_than_0_5",
+        "pass",
+        "raw_binomial_wilson_95_upper_at_most_0_05"
+      ],
+      "properties": {
+        "each_class_recall_at_least_0_5_in_each_direction": {"const": true},
+        "fail_closed": {"const": true},
+        "joint_label_permutation_p_add_one_at_most_0_05": {"const": true},
+        "minimum_bidirectional_balanced_accuracy_strictly_greater_than_0_5": {"const": true},
+        "pass": {"const": true},
+        "raw_binomial_wilson_95_upper_at_most_0_05": {"const": true}
+      },
+      "additionalProperties": false
+    },
+    "primaryPanel": {
+      "type": "object",
+      "required": [
+        "all_direction_basic_positive_control_gates_pass",
+        "controlling",
+        "cross_domain_artifact_overlap",
+        "cross_domain_sign_artifact_overlap",
+        "cross_domain_transport",
+        "direction_diagnostics",
+        "domain_a",
+        "domain_a_ledger_artifacts",
+        "domain_a_sign_artifacts",
+        "domain_b",
+        "domain_b_ledger_artifacts",
+        "domain_b_sign_artifacts",
+        "eligible_control_signs",
+        "eligible_controls",
+        "eligible_named_logogram_controls",
+        "eligible_syllabogram_controls",
+        "excluded_record_count",
+        "excluded_support_conflicted_artifacts",
+        "minimum_artifacts_per_control_in_each_domain",
+        "minimum_directional_balanced_accuracy",
+        "name",
+        "p_value_selected_or_combined",
+        "panel_class",
+        "panel_control_diagnostic_pass",
+        "panel_control_status",
+        "panel_id",
+        "permutation_test",
+        "positive_control_gate",
+        "targets"
+      ],
+      "properties": {
+        "all_direction_basic_positive_control_gates_pass": {"const": true},
+        "controlling": {"const": true},
+        "cross_domain_artifact_overlap": {"const": 0},
+        "cross_domain_sign_artifact_overlap": {"const": 0},
+        "cross_domain_transport": {"const": true},
+        "direction_diagnostics": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"$ref": "#/$defs/directionDiagnostic"}},
+        "domain_a": {"const": "HAGHIA_TRIADA_TABLET"},
+        "domain_a_ledger_artifacts": {"const": 138},
+        "domain_a_sign_artifacts": {"const": 1602},
+        "domain_b": {"const": "NON_HAGHIA_TRIADA_TABLET"},
+        "domain_b_ledger_artifacts": {"const": 137},
+        "domain_b_sign_artifacts": {"const": 709},
+        "eligible_control_signs": {"type": "array", "minItems": 46, "maxItems": 46, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "eligible_controls": {"const": 46},
+        "eligible_named_logogram_controls": {"const": 5},
+        "eligible_syllabogram_controls": {"const": 41},
+        "excluded_record_count": {"const": 0},
+        "excluded_support_conflicted_artifacts": {"const": ["MA1"]},
+        "minimum_artifacts_per_control_in_each_domain": {"const": 5},
+        "minimum_directional_balanced_accuracy": {"const": 0.8878048780487805},
+        "name": {"const": "Tablet-only Haghia Triada versus non-Haghia Triada transport"},
+        "p_value_selected_or_combined": {"const": false},
+        "panel_class": {"const": "CONTROLLING_CROSS_SITE_TRANSPORT_DIAGNOSTIC"},
+        "panel_control_diagnostic_pass": {"const": true},
+        "panel_control_status": {"const": "CONTROL_DIAGNOSTIC_PASS"},
+        "panel_id": {"const": "PRIMARY_TABLET_ONLY_HT_NON_HT_TRANSPORT"},
+        "permutation_test": {"$ref": "#/$defs/permutationTest"},
+        "positive_control_gate": {"$ref": "#/$defs/positiveControlGate"},
+        "targets": {"$ref": "#/$defs/targetMap"}
+      },
+      "additionalProperties": false
+    },
+    "sensitivityPanel": {
+      "type": "object",
+      "required": [
+        "all_direction_basic_positive_control_gates_pass",
+        "controlling",
+        "cross_domain_artifact_overlap",
+        "cross_domain_sign_artifact_overlap",
+        "cross_domain_transport",
+        "direction_diagnostics",
+        "domain_a",
+        "domain_a_ledger_artifacts",
+        "domain_a_sign_artifacts",
+        "domain_b",
+        "domain_b_ledger_artifacts",
+        "domain_b_sign_artifacts",
+        "eligible_control_signs",
+        "eligible_controls",
+        "eligible_named_logogram_controls",
+        "eligible_syllabogram_controls",
+        "excluded_record_count",
+        "excluded_support_conflicted_artifacts",
+        "minimum_artifacts_per_control_in_each_domain",
+        "minimum_directional_balanced_accuracy",
+        "name",
+        "p_value_selected_or_combined",
+        "panel_class",
+        "panel_control_diagnostic_pass",
+        "panel_control_status",
+        "panel_id",
+        "permutation_test",
+        "targets"
+      ],
+      "properties": {
+        "all_direction_basic_positive_control_gates_pass": {"type": "boolean"},
+        "controlling": {"const": false},
+        "cross_domain_artifact_overlap": {"$ref": "#/$defs/nonnegativeInteger"},
+        "cross_domain_sign_artifact_overlap": {"$ref": "#/$defs/nonnegativeInteger"},
+        "cross_domain_transport": {"type": "boolean"},
+        "direction_diagnostics": {"type": "array", "minItems": 1, "maxItems": 2, "items": {"$ref": "#/$defs/directionDiagnostic"}},
+        "domain_a": {"type": "string", "minLength": 1},
+        "domain_a_ledger_artifacts": {"type": "integer", "minimum": 1},
+        "domain_a_sign_artifacts": {"type": "integer", "minimum": 1},
+        "domain_b": {"type": "string", "minLength": 1},
+        "domain_b_ledger_artifacts": {"type": "integer", "minimum": 1},
+        "domain_b_sign_artifacts": {"type": "integer", "minimum": 1},
+        "eligible_control_signs": {"type": "array", "minItems": 1, "maxItems": 66, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+        "eligible_controls": {"type": "integer", "minimum": 1, "maximum": 66},
+        "eligible_named_logogram_controls": {"type": "integer", "minimum": 1, "maximum": 9},
+        "eligible_syllabogram_controls": {"type": "integer", "minimum": 1, "maximum": 57},
+        "excluded_record_count": {"$ref": "#/$defs/nonnegativeInteger"},
+        "excluded_support_conflicted_artifacts": {"type": "array", "maxItems": 1, "uniqueItems": true, "items": {"const": "MA1"}},
+        "minimum_artifacts_per_control_in_each_domain": {"const": 5},
+        "minimum_directional_balanced_accuracy": {"$ref": "#/$defs/probability"},
+        "name": {"type": "string", "minLength": 1},
+        "p_value_selected_or_combined": {"const": false},
+        "panel_class": {"enum": ["NAMED_SENSITIVITY_ONLY", "NAMED_SENSITIVITY_ONLY_NON_TRANSPORT_HISTORICAL_COMPARATOR"]},
+        "panel_control_diagnostic_pass": {"type": "boolean"},
+        "panel_control_status": {"enum": ["CONTROL_DIAGNOSTIC_PASS", "CONTROL_DIAGNOSTIC_FAIL_CLOSED"]},
+        "panel_id": {"enum": ["SENSITIVITY_ALL_SUPPORT_HT_NON_HT_TRANSPORT", "SENSITIVITY_FULL_CORPUS_ARTIFACT_EQUAL_LOO_NON_TRANSPORT", "SENSITIVITY_R679_RECORD_EXCLUSION_PRIMARY_TRANSPORT", "SENSITIVITY_STRICT_NON_HT_TABLET_NON_TABLET_TRANSPORT"]},
+        "permutation_test": {"const": null},
+        "targets": {"$ref": "#/$defs/targetMap"}
+      },
+      "additionalProperties": false
+    },
+    "namedSensitivities": {
+      "type": "object",
+      "required": [
+        "SENSITIVITY_ALL_SUPPORT_HT_NON_HT_TRANSPORT",
+        "SENSITIVITY_FULL_CORPUS_ARTIFACT_EQUAL_LOO_NON_TRANSPORT",
+        "SENSITIVITY_R679_RECORD_EXCLUSION_PRIMARY_TRANSPORT",
+        "SENSITIVITY_STRICT_NON_HT_TABLET_NON_TABLET_TRANSPORT"
+      ],
+      "properties": {
+        "SENSITIVITY_ALL_SUPPORT_HT_NON_HT_TRANSPORT": {"$ref": "#/$defs/sensitivityPanel"},
+        "SENSITIVITY_FULL_CORPUS_ARTIFACT_EQUAL_LOO_NON_TRANSPORT": {"$ref": "#/$defs/sensitivityPanel"},
+        "SENSITIVITY_R679_RECORD_EXCLUSION_PRIMARY_TRANSPORT": {"$ref": "#/$defs/sensitivityPanel"},
+        "SENSITIVITY_STRICT_NON_HT_TABLET_NON_TABLET_TRANSPORT": {"$ref": "#/$defs/sensitivityPanel"}
+      },
+      "additionalProperties": false
+    }
+  }
+}
