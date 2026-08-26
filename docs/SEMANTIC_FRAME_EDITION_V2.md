@@ -5,7 +5,12 @@
 > [R682 typed onomastic-provenance overlay](R682_TYPED_ONOMASTIC_EVIDENCE.md)
 > validated by its closed
 > [R682 schema](schemas/r682_semantic_frame_v3_onomastic.schema.json), inheriting
-> the [semantic-frame v3 base](SEMANTIC_FRAME_EDITION_V3.md). R678's checked
+> the [semantic-frame v3 base](SEMANTIC_FRAME_EDITION_V3.md). The later
+> [R683 onomastic-selectivity calibration](R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md)
+> is a standalone report, validated by its
+> [report schema](schemas/r683_onomastic_selectivity_calibration.schema.json),
+> and adds no edition fields. R682 remains the current semantic edition/schema.
+> R678's checked
 > outputs and measurements remain part of the ledger and are not rewritten.
 
 R678 was a rebuild-only companion edition for inspecting the inherited R653

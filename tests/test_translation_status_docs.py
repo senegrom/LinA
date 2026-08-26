@@ -30,7 +30,7 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
 
     def test_current_translation_status_is_fail_closed(self):
         text = (ROOT / "docs/TRANSLATION_STATUS.md").read_text(encoding="utf-8")
-        self.assertIn("after R682", text)
+        self.assertIn("after R683", text)
         self.assertIn("zero provisional candidates", text)
         self.assertIn("93/93 abstain", text)
         self.assertIn("degree-preserving", text)
@@ -43,6 +43,17 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
         self.assertIn("29 refs on 19 exact token spans / 11 surfaces", text)
         self.assertIn("614 total / 0 enabled", text)
         self.assertIn("r682_semantic_frame_v3_onomastic.schema.json", text)
+        self.assertIn("13 versus null mean 2.438690", text)
+        self.assertIn("p = 0.000019999800", text)
+        self.assertIn("p = 0.115698843012", text)
+        self.assertIn("0.141268587314", text)
+        self.assertIn("0.009059909401", text)
+        self.assertIn("0.695043049570", text)
+        self.assertIn("12 exact-name", text)
+        self.assertIn("11 artifacts", text)
+        self.assertIn("cross-site validation is 0/6", text)
+        self.assertIn("r683_onomastic_selectivity_calibration.schema.json", text)
+        self.assertIn("R682 remains the current semantic edition/schema", text)
         self.assertIn("No fluent paraphrase", text)
 
     def test_semantic_frame_derivatives_are_ignored(self):
@@ -52,7 +63,7 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
         self.assertIn("artifacts/r681/", patterns)
         self.assertIn("artifacts/r682/", patterns)
 
-    def test_current_reader_surfaces_point_to_r682_and_v3(self):
+    def test_current_reader_surfaces_separate_r683_calibration_from_r682_edition(self):
         for relative_path in (
             "README.md",
             "STATE.md",
@@ -60,13 +71,27 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
             "analysis/README.md",
         ):
             text = (ROOT / relative_path).read_text(encoding="utf-8")
+            self.assertIn("r683", text.lower(), relative_path)
             self.assertIn("r682", text.lower(), relative_path)
             self.assertIn("SEMANTIC_FRAME_EDITION_V3.md", text, relative_path)
+            self.assertIn(
+                "R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md", text, relative_path
+            )
+            self.assertIn(
+                "r683_onomastic_selectivity_calibration.schema.json",
+                text,
+                relative_path,
+            )
 
         for relative_path in ("README.md", "STATE.md"):
             text = (ROOT / relative_path).read_text(encoding="utf-8")
             self.assertIn(
                 "r682_semantic_frame_v3_onomastic.schema.json",
+                text,
+                relative_path,
+            )
+            self.assertIn(
+                "r683_onomastic_selectivity_calibration.schema.json",
                 text,
                 relative_path,
             )
@@ -79,6 +104,23 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
             text = (ROOT / relative_path).read_text(encoding="utf-8")
             self.assertIn("Historical interface", text, relative_path)
             self.assertIn("R682", text, relative_path)
+            self.assertIn("R683", text, relative_path)
+            self.assertIn("standalone", text.lower(), relative_path)
+
+        for relative_path in (
+            "docs/R682_TYPED_ONOMASTIC_EVIDENCE.md",
+            "docs/SEMANTIC_FRAME_EDITION.md",
+            "docs/SEMANTIC_FRAME_EDITION_V2.md",
+            "docs/SEMANTIC_FRAME_EDITION_V3.md",
+        ):
+            text = (ROOT / relative_path).read_text(encoding="utf-8")
+            self.assertIn("R683", text, relative_path)
+            self.assertIn(
+                "r683_onomastic_selectivity_calibration.schema.json",
+                text,
+                relative_path,
+            )
+            self.assertIn("R682 remains", text, relative_path)
 
     def test_acquisition_queue_separates_access_from_redistribution(self):
         with (ROOT / "data/provenance/evidence_acquisition_queue.tsv").open(

@@ -5,7 +5,7 @@
 The analyses load
 [`data/lineara.xyz/inscriptions.json`](../data/lineara.xyz/inscriptions.json), a
 frozen repository snapshot of lineara.xyz containing **1,721 source records**.
-`data/lineara.xyz/LinearAInscriptions.json`, used by R664–R682, is a
+`data/lineara.xyz/LinearAInscriptions.json`, used by R664–R683, is a
 byte-identical alias at SHA-256
 `cb3353688126f77f7f7af3059afed7cd582920fc03926b332057c639c333e660`.
 That is not safely equivalent to a count of physical documents: faces,
@@ -148,7 +148,7 @@ The reproducible outputs are `reports/r664/source_critical_alignment.json`,
 `alignment_events.tsv`, `document_crosswalk.tsv`, and
 `source_inventory.tsv`.
 
-## R679–R682 source-family and interface provenance
+## R679–R683 source-family, interface, and calibration provenance
 
 R679 pins the R664 apparatus and the R677 line/slot tables and classifies the
 Zolden layer as `DERIVED_COMPILATION_NOT_INDEPENDENT_EPIGRAPHIC_WITNESS`. Its
@@ -184,13 +184,29 @@ person/place resolutions: legacy dossiers and optional bundles stay
 review-only/unresolved, while registered anchors retain only their upstream
 status. No reading or lexical evidence is promoted.
 
+R683 rebuilds that R682 edition exactly and publishes a standalone calibration
+report rather than another overlay. Its 100,000 orthography-preserving
+permutations find 13 total homographs against mean 2.438690
+(`p = 0.000019999800`), an orthographic-map result only. Union and
+both-digitization name selectivity remain undetected (`p = 0.115698843012` and
+`0.141268587314`); the digitization-1/2 split (`0.009059909401` /
+`0.695043049570`) is non-robust. The 12 exact-name references occupy 11
+physical artifacts, and 0/6 types have cross-site validation. The method is
+documented in
+[`R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md`](R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md)
+and its report is validated by the closed
+[`R683 schema`](schemas/r683_onomastic_selectivity_calibration.schema.json).
+This is calibration provenance, not an edition schema or new witness.
+
 The current interface is the
 [`R682 typed onomastic-provenance overlay`](R682_TYPED_ONOMASTIC_EVIDENCE.md),
 validated by its closed
 [`R682 schema`](schemas/r682_semantic_frame_v3_onomastic.schema.json), and
 inheriting the [`semantic-frame v3 base`](SEMANTIC_FRAME_EDITION_V3.md). Checked provenance
-surfaces are under `reports/r679/` through `reports/r682/`; the rebuild-only
-current JSON is `artifacts/r682/semantic_frame_v3_onomastic.json`.
+surfaces are under `reports/r679/` through `reports/r683/`; the rebuild-only
+current semantic-edition JSON remains
+`artifacts/r682/semantic_frame_v3_onomastic.json`. R683 is the latest
+calibration round, while R682 remains the current semantic edition and schema.
 
 ## RILA Supplement 1
 

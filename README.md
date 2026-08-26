@@ -1,9 +1,9 @@
 # Linear A — A Source-Critical Computational Study
 
-> **The Bronze-Age script of Minoan Crete: a frozen r573 whole-corpus model followed by controlled r617–r682 external-evidence, source-alignment, and leakage-safe calibration tests.**
+> **The Bronze-Age script of Minoan Crete: a frozen r573 whole-corpus model followed by controlled r617–r683 external-evidence, source-alignment, and leakage-safe calibration tests.**
 
 ![status](https://img.shields.io/badge/status-source--aligned%2C%20lexical%20claims%20firewalled-blue)
-![rounds](https://img.shields.io/badge/programme-r682-blue)
+![rounds](https://img.shields.io/badge/programme-r683-blue)
 ![analyses](https://img.shields.io/badge/scientific%20scripts-580%2B-blue)
 ![dashboard](https://img.shields.io/badge/dashboard-v3%20available-success)
 ![paper](https://img.shields.io/badge/paper-PAPER__admin__system-informational)
@@ -16,7 +16,7 @@
 
 ## TL;DR
 
-Linear A is the writing system of Minoan Crete (c. 1800–1450 BCE). It has been undeciphered for over a century. This project is a long-running, **numbered programme through r682**: a whole-corpus descriptive investigation through r573 followed by controlled external-evidence, source-alignment, and robustness rounds r617–r682 over the committed 1,721-record snapshot. Its inherited headline is **"function recovered, language mostly not,"** but r664–r682 now expose the evidence behind that rendering instead of presenting it as undifferentiated English. The project does not claim word-for-word decipherment.
+Linear A is the writing system of Minoan Crete (c. 1800–1450 BCE). It has been undeciphered for over a century. This project is a long-running, **numbered programme through r683**: a whole-corpus descriptive investigation through r573 followed by controlled external-evidence, source-alignment, and robustness rounds r617–r683 over the committed 1,721-record snapshot. Its inherited headline is **"function recovered, language mostly not,"** but r664–r683 now expose and calibrate the evidence behind that rendering instead of presenting it as undifferentiated English. The project does not claim word-for-word decipherment.
 
 1. **The administrative *function* is substantially recovered.** KU-RO = "total" verifies arithmetically across the corpus (p ≈ 0.001). Commodity logograms, the `PN < CLASSIFIER < COMMODITY < NUMERAL` entry template (held-out accuracy 99.3%, R485), decimal+fractional metrology, the rigid libation-formula slot order, place names, and personnel records are all parseable. About **74.8% of word-types can be assigned a function or class**, 6.5% are securely *read*, and 18.7% remain opaque (coverage v3, r572; **token-level opacity 16.0%** after the final-target assault validated the sealing category-tags KU/KA/RO/ZE/SI and classed the *309/*815 families; no method can exceed 84.5% of types / 94.0% of tokens on this corpus). A full function-level rendering of every inscription is in **`CORPUS_TRANSLATION.md`**. At the *sign* level the script is overwhelmingly pronounceable — READ signs carry **85.8% of sign occurrences**. The deeper geography is a **partition** (r526–r553): the script, entry template, orthographic convention, and metrology are **pan-Cretan** — and, conditional on Phaistos's MM II dating, that shared platform is *centuries older* than the LM IB archives (r548) — while the accounting regimes are **site-local**: the operator chancery is a late Hagia Triada house practice (damage-robust, r547), Khania runs a roundel-receipt regime with no confirmed satellite, and Zakros — with Arkhanes — represents the island-default configuration (shared format, no chancery). KU-RO closure is bounded **[61.5%, 80%]** with one-sided damage bias. The capstone bound (r559/r572): **95.5% of everything written is formula + names + numbers** — the open-and-opaque residue where new linguistic content could hide is **3.99%** (210 tokens).
 
@@ -39,7 +39,7 @@ The historical independence clauses in the paragraph above must not be quoted
 as current findings. See the
 [`R679 source-family alignment note`](docs/R679_SOURCE_FAMILY_ALIGNMENT.md).
 
-**Translation-safety update (R664–R682).** R664 builds a sign/word/line critical
+**Translation-safety update (R664–R683).** R664 builds a sign/word/line critical
 apparatus across the frozen baseline, the directly decoded SigLA witness, and
 the older Zolden layer; it also exposes an unresolved SigLA snapshot mismatch
 (claimed 802 documents/5,144 signs versus observed 772/4,942). R665 replaces
@@ -77,7 +77,7 @@ evidence-first v2 frame with six separate axes, including the now-legacy R678
 `physical_line_placement` construct at **343 HIGH / 829 MEDIUM / 2,741 NONE**, and clears all 849 unsupported
 lexical fields. There are no promotions and no canonical rewrite.
 
-R679–R682 tighten that interface without adding readings. R679 establishes
+R679–R683 tighten and calibrate that interface without adding readings. R679 establishes
 that the aligned computational layers are dependent, replaces direct-physical
 language with **encoded ordinal lineation**, and recommends 151 legacy
 HIGH→strict MEDIUM construct/evidence-gate migrations; its strict counts are
@@ -93,6 +93,18 @@ anchors retain only their upstream status. Lexical semantics remain NONE on all
 3,913 lines; 610 inherited line hypotheses plus four optional root bundles make
 614 total, with zero enabled.
 
+R683 is a **standalone calibration report**, not a semantic-frame overlay. Its
+100,000 orthography-preserving permutations find 13 total homographs against a
+null mean of 2.438690 (`p = 0.000019999800`), which calibrates the conventional
+label map but is not semantic evidence. Name-slot selectivity is not robust:
+union `p = 0.115698843012`, both-digitization `p = 0.141268587314`; the
+digitization-1/2 split (`0.009059909401` / `0.695043049570`) is explicitly a
+non-robust sensitivity. The 12 exact-name references occupy 11 physical
+artifacts and **0 of 6** types have cross-site validation. No reading, entity
+class, sign value, translation, hypothesis, or affiliation is promoted. See
+the [`R683 calibration note`](docs/R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md)
+and closed [`R683 report schema`](docs/schemas/r683_onomastic_selectivity_calibration.schema.json).
+
 For current translation work, start with
 [`docs/R682_TYPED_ONOMASTIC_EVIDENCE.md`](docs/R682_TYPED_ONOMASTIC_EVIDENCE.md)
 with its closed
@@ -101,6 +113,8 @@ inheriting the R681 v3 base documented in
 [`docs/SEMANTIC_FRAME_EDITION_V3.md`](docs/SEMANTIC_FRAME_EDITION_V3.md),
 using the r664–r682 apparatus; treat `CORPUS_TRANSLATION.md` as the legacy whole-corpus
 functional rendering, not a diplomatic or lexical edition.
+R683 is the latest calibration round, while R682 remains the current semantic
+edition and schema because R683 adds no edition fields.
 
 This was framed as an **extraordinary claim** in earlier drafts — and the project's own red-team subsequently retired the extraordinary part. What survives is an ordinary but solid result: a structural model of Bronze-Age administrative practice, with the language itself still mostly locked. For the current state see **`PAPER_admin_system.md`**, **`STATE.md`**, and **`FINDINGS.md`**.
 
@@ -118,7 +132,9 @@ This README leads with the current converged state. The round-by-round history i
 
 | Read | For |
 |---|---|
-| [`START_HERE.md`](START_HERE.md) | Operational repository map, maintained commands, and r617–r682 outputs |
+| [`START_HERE.md`](START_HERE.md) | Operational repository map, maintained commands, and r617–r683 outputs |
+| [`docs/R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md`](docs/R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md) | Latest standalone calibration; no semantic-frame overlay or promotion |
+| [`docs/schemas/r683_onomastic_selectivity_calibration.schema.json`](docs/schemas/r683_onomastic_selectivity_calibration.schema.json) | Closed machine contract for the R683 report, not an edition schema |
 | [`docs/R682_TYPED_ONOMASTIC_EVIDENCE.md`](docs/R682_TYPED_ONOMASTIC_EVIDENCE.md) | Current typed provenance overlay; read with the v3 base contract |
 | [`docs/schemas/r682_semantic_frame_v3_onomastic.schema.json`](docs/schemas/r682_semantic_frame_v3_onomastic.schema.json) | Closed machine contract for the current R682 overlay |
 | [`docs/SEMANTIC_FRAME_EDITION_V3.md`](docs/SEMANTIC_FRAME_EDITION_V3.md) | Current evidence-first base interface: separate axes, diplomatic text, and disabled hypotheses |
@@ -131,7 +147,7 @@ This README leads with the current converged state. The round-by-round history i
 | [`STATE.md`](STATE.md) | **Definitive current-state doc**, the canonical scientific entry point |
 | [`PAPER_admin_system.md`](PAPER_admin_system.md) | The standalone publishable paper on the recovered administrative system |
 | [`FINDINGS.md`](FINDINGS.md) | Current findings ledger |
-| [`CORPUS_TRANSLATION.md`](CORPUS_TRANSLATION.md) | Legacy function-level rendering of all 1,721 records; consult R664–R682 before reuse |
+| [`CORPUS_TRANSLATION.md`](CORPUS_TRANSLATION.md) | Legacy function-level rendering of all 1,721 records; consult R664–R683 before reuse |
 | [`dashboard_v3.html`](dashboard_v3.html) | Self-contained interactive reference (post-audit) |
 
 **Honest framing.** The project delivers a securely reconstructed Bronze-Age administrative system, a coverage scorecard graded READ / FUNCTION-ASSIGNED / OPAQUE, and a pre-registered predictions ledger for future finds (`analysis/r563_predictions_ledger_results.txt`, the post-audit successor to an earlier falsifier statement several of whose criteria actually *fired* — the audit retired the affiliation headline and the inflated `Fisher p = 1.36e-42` / `ROC AUC = 1.0` statistics), all reproducible from the scripts. It does **not** deliver decipherment-strength reading in the Ventris–Chadwick sense.
@@ -150,7 +166,7 @@ This README leads with the current converged state. The round-by-round history i
 |---|---|
 | **Operational map and latest evidence rounds** | [`START_HERE.md`](START_HERE.md) |
 | **Read the standalone paper** (the administrative system, review-ready) | [`PAPER_admin_system.md`](PAPER_admin_system.md) |
-| **Current evidence-first translation interface** | [`docs/R682_TYPED_ONOMASTIC_EVIDENCE.md`](docs/R682_TYPED_ONOMASTIC_EVIDENCE.md), validated by the [`R682 schema`](docs/schemas/r682_semantic_frame_v3_onomastic.schema.json), over the [`R681 v3 base`](docs/SEMANTIC_FRAME_EDITION_V3.md) |
+| **Latest calibration / current semantic interface** | [`R683 standalone calibration`](docs/R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md), validated by its [`report schema`](docs/schemas/r683_onomastic_selectivity_calibration.schema.json); semantic edition remains [`R682`](docs/R682_TYPED_ONOMASTIC_EVIDENCE.md), validated by the [`R682 schema`](docs/schemas/r682_semantic_frame_v3_onomastic.schema.json), over the [`R681 v3 base`](docs/SEMANTIC_FRAME_EDITION_V3.md) |
 | **Legacy function-level rendering of every inscription** | [`CORPUS_TRANSLATION.md`](CORPUS_TRANSLATION.md) |
 | **5-minute version** | [`ABSTRACT.md`](ABSTRACT.md) |
 | **Browse interactively** (self-contained HTML) | [`dashboard_v3.html`](dashboard_v3.html) |
@@ -173,7 +189,7 @@ This README leads with the current converged state. The round-by-round history i
 | **Corpus** | 1,721 inscriptions (GORILA via lineara.xyz); ~1,237 word-types, ~3,591 lexical tokens, hapax-dominated |
 | **Sites** | 53 findspots — Hagia Triada (~64% of tokens), Khania, Zakros, Phaistos, and ~40 further Cretan sites, plus a small off-island tail |
 | **Scribes** | 102 hands identified (51 with 5+ tablets) |
-| **Rounds** | Numbered programme through r682: scientific work r1–r573 and r617–r682 (with intentional gaps); r574–r616 were maintenance-only |
+| **Rounds** | Numbered programme through r683: scientific work r1–r573 and r617–r683 (with intentional gaps); r574–r616 were maintenance-only |
 | **Analysis code** | standard-library Python 3 only; numbered self-contained scripts and sibling results in [`analysis/`](analysis/), with historical paths frozen |
 | **Method** | mandatory within-corpus null tests + held-out validation; no third-party numerics; no phonetic decipherment beyond standard readings |
 | **Coverage grading** | every word-type graded READ / FUNCTION-ASSIGNED / OPAQUE (coverage v3) |
@@ -247,6 +263,7 @@ LinA/
 ├── CORPUS_TRANSLATION.md              ← legacy function-level rendering of all 1,721 inscriptions
 ├── docs/SEMANTIC_FRAME_EDITION_V3.md  ← current evidence-first base interface
 ├── docs/R682_TYPED_ONOMASTIC_EVIDENCE.md ← current typed provenance overlay
+├── docs/R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md ← latest standalone calibration
 ├── dashboard_v3.html                  ← interactive self-contained HTML
 ├── linear-a-compendium.md             ← background: discovery, script, language
 ├── sign-inventory.md                  ← syllabary tables, logograms, fractions
@@ -260,7 +277,7 @@ LinA/
 ├── analysis/                          ← numbered scientific scripts + sibling results
 │   ├── rNNN_*.py                      ← one self-contained script per round, each with a sibling *_results.txt
 │   ├── r563_predictions_ledger_results.txt  ← 35 pre-registered predictions for future finds
-│   ├── r617_* … r682_*                ← external-evidence/follow-up programme and saved outputs (with gaps)
+│   ├── r617_* … r683_*                ← external-evidence/follow-up programme and saved outputs (with gaps)
 │   ├── viz/                           ← 11 interactive HTML visualisations
 │   │   ├── interactive_map.html       ← geographic map (53 sites)
 │   │   ├── inscription_browser.html   ← 1,721-inscription browser
@@ -289,7 +306,7 @@ LinA/
 
 ## How the rounds played out
 
-The programme ran through an early **affiliation-localization** era, the **R410–R417 critical self-audit**, and the post-audit **descriptive reconstruction** that is its actual result. R617–R663 froze that model and tested revised public data, named hypotheses, source robustness, and sign deployment without reopening unconstrained cognate search. R664–R682 add a source-critical apparatus, evidence-first semantic-frame editions, explicit scope tests, calibrated masked controls, a cross-material/cross-script robustness gate, dependent-source calibration, and typed display/onomastic provenance. Those rounds improve traceability and falsification while making zero new lexical, phonetic, grammatical, or affiliation promotions. See [`STATE.md`](STATE.md).
+The programme ran through an early **affiliation-localization** era, the **R410–R417 critical self-audit**, and the post-audit **descriptive reconstruction** that is its actual result. R617–R663 froze that model and tested revised public data, named hypotheses, source robustness, and sign deployment without reopening unconstrained cognate search. R664–R683 add a source-critical apparatus, evidence-first semantic-frame editions, explicit scope tests, calibrated masked controls, a cross-material/cross-script robustness gate, dependent-source calibration, typed display/onomastic provenance, and a standalone onomastic-selectivity calibration. Those rounds improve traceability and falsification while making zero new lexical, phonetic, grammatical, or affiliation promotions. See [`STATE.md`](STATE.md).
 
 ---
 

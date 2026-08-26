@@ -6,6 +6,11 @@
 > validated by its closed
 > [R682 schema](schemas/r682_semantic_frame_v3_onomastic.schema.json), inheriting
 > the [semantic-frame v3 base](SEMANTIC_FRAME_EDITION_V3.md).
+> The programme continues through the standalone
+> [R683 onomastic-selectivity calibration](R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md),
+> validated by its closed
+> [report schema](schemas/r683_onomastic_selectivity_calibration.schema.json).
+> R683 adds no edition fields, so R682 remains the current semantic edition.
 > R665's checked outputs and invariants remain part of the scientific ledger;
 > they are not rewritten in place.
 

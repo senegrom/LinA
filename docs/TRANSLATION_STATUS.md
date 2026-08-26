@@ -1,4 +1,4 @@
-# Translation status after R682
+# Translation status after R683
 
 ## Current answer
 
@@ -23,14 +23,19 @@ For new work, use these layers in order:
    current typed overlay, validated by
    [`schemas/r682_semantic_frame_v3_onomastic.schema.json`](schemas/r682_semantic_frame_v3_onomastic.schema.json),
    with R681 semantic-frame v3 as its reversible base;
-5. `reports/r666/further_entry_audit.tsv` before asserting cross-line scope;
-6. R667/R669 abstentions before assigning a clean-core role or numbered-sign
+5. [`R683's standalone calibration`](R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md)
+   and its closed
+   [`report schema`](schemas/r683_onomastic_selectivity_calibration.schema.json)
+   before treating R682 homographs as name evidence; R683 is not an edition
+   overlay, so R682 remains the current semantic edition/schema;
+6. `reports/r666/further_entry_audit.tsv` before asserting cross-line scope;
+7. R667/R669 abstentions before assigning a clean-core role or numbered-sign
    value;
-7. R670's material/domain failure before extrapolating structure across support
+8. R670's material/domain failure before extrapolating structure across support
    types or scripts;
-8. R674/R676/R677 before treating an English display label, source-confidence
+9. R674/R676/R677 before treating an English display label, source-confidence
    score, or cross-source stable spelling as a meaning; and
-9. `CORPUS_TRANSLATION.md` only as the legacy inherited functional surface.
+10. `CORPUS_TRANSLATION.md` only as the legacy inherited functional surface.
 
 ## What changed
 
@@ -52,6 +57,7 @@ For new work, use these layers in order:
 | R680 | Can display labels be linked to exact diplomatic spans without becoming lexical evidence? | 897 refs on 849 lines: 91 exact / 3 boundary / 48 variant / 662 baseline-only / 93 no token-level comparison; 800 whole / 3 boundary / 1 mixed / 93 none. | Cite the typed span/status; aligned computational layers are not independent witnesses and lexical evidence remains zero. |
 | R681 | Can the stricter apparatus become the active interface reversibly? | Semantic-frame v3 activates encoded ordinal lineation, preserves R678 placement as legacy provenance, attaches exactly 157 review-only annotations, and reverses exactly to R680/R678. | Use v3 for current lineation and review provenance; no alias, parser candidate, source reading, or semantic mutation is adopted. |
 | R682 | Can onomastic material be exposed without creating readings or person/place decisions? | R644's screen detected no inventory-wide enrichment; 29 refs on 19 exact token spans / 11 surfaces keep 6 homograph types, 4 imported priors, 5 legacy dossiers, and 4 optional disabled bundles distinct. | Zero new person/place resolutions; registered anchors keep only upstream status. Lexical semantics NONE = 3,913; lexical refs = 0; 610 inherited + 4 optional = 614 total / 0 enabled. |
+| R683 | Does the conventional label map's total homograph excess concentrate selectively in Linear B name slots? | In 100,000 orthography-preserving permutations, total homographs are 13 versus null mean 2.438690 (`p = 0.000019999800`), but union and both-digitization selectivity are not detected (`p = 0.115698843012` / `0.141268587314`). Digitization 1/2 split (`0.009059909401` / `0.695043049570`) is non-robust. 12 exact-name refs occupy 11 artifacts; cross-site validation is 0/6. | Standalone report only: total overlap calibrates orthography, not meaning. R682 remains the current semantic edition/schema. No reading, person/place class, sign value, translation, hypothesis, or affiliation is promoted. |
 
 ## Source-critical limits
 
@@ -84,7 +90,8 @@ metadata required to rerun R670.
 
 ## Semantic-frame contract
 
-Each current R681/R682 line reports six non-collapsed axes:
+Each current R681/R682 semantic-edition line reports six non-collapsed axes;
+R683 adds no line or root edition field:
 
 - sign content;
 - encoded ordinal lineation;
@@ -131,3 +138,6 @@ person/place profile, diagnostic winner, small
 p-value without its effect-size gates, repeated token on one physical object,
 or aggregate cross-script overlap without pair/domain metadata can promote a
 claim.
+In particular, R683's total-homograph `p = 0.000019999800` is an
+orthographic-map calibration only. Its source-specific digitization split is
+non-robust and cannot override the negative union/both endpoints.

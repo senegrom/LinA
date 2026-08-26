@@ -10,7 +10,7 @@ the look-elsewhere problem faster than it increases information.
 
 The next programme therefore used **new or revised evidence under a frozen
 model**. Its first phase is `r617`–`r621`; registered formula/morphology controls
-and 2026 source audits continue through `r682` (with intentional gaps
+and 2026 source audits continue through `r683` (with intentional gaps
 and parallel registered scripts in several batches). These rounds are complete at the
 resolution of the currently inspected evidence. They improve provenance and
 future testability but move no r573 headline.
@@ -40,6 +40,7 @@ future testability but move no r573 headline.
 | `r680` | Typed display-to-diplomatic span provenance | Exactly 897 slots on 849 lines receive typed span links: 91 exact / 3 boundary / 48 variant / 662 baseline-only / 93 without token-level comparison. Lexical evidence remains empty. |
 | `r681` | Evidence-first semantic-frame v3 migration | Encoded ordinal lineation becomes active; the R678 placement construct is retained only as legacy provenance; 157 transcription/apparatus-review annotations and all R680 references are preserved under exact reversal gates. |
 | `r682` | Typed onomastic-provenance overlay under the R644 null | 29 references cover 19 exact token spans / 11 surfaces; zero new person/place resolutions, optional bundles disabled, imported anchors upstream-status-only, and no reading or lexical meaning promoted. |
+| `r683` | Standalone orthography-preserving onomastic-selectivity calibration | Total homographs are 13 versus null mean 2.438690 (`p=0.000019999800`), but union/both name selectivity is not detected (`p=0.115698843012` / `0.141268587314`); source split is non-robust, 12 refs occupy 11 artifacts, and cross-site validation is 0/6. R682 remains the semantic edition. |
 
 ## r617 — authoritative corpus delta and frozen predictions
 
@@ -195,7 +196,7 @@ added for plate collation. The 1,378-row damage-marker annex reconciles exactly
 to r547. Recent computational work strengthens adequacy/falsification controls
 but supplies no new decipherment result.
 
-## R664–R682 — translation improvement under an evidence firewall
+## R664–R683 — translation improvement under an evidence firewall
 
 These rounds implement the next translation-facing programme without changing
 the frozen baseline or canonical edition:
@@ -253,7 +254,13 @@ the frozen baseline or canonical edition:
 16. **expose onomastic material as typed provenance** (`r682`): 29 references
     on 19 exact spans remain controlled by the null R644 inventory screen, with
     zero new person/place resolutions and every optional bundle disabled;
-    registered anchors retain only their upstream status.
+    registered anchors retain only their upstream status; and
+17. **calibrate onomastic selectivity without extending the edition** (`r683`):
+    100,000 orthography-preserving permutations detect an overall conventional-
+    label overlap but no robust concentration in name slots. The source-1/2
+    split is non-robust, 12 references reduce to 11 artifacts, and 0/6 types
+    have cross-site validation. The output is a standalone report with zero
+    edition fields or promotions.
 
 This sequence narrows the next legitimate translation gain to new evidence,
 not a more expressive paraphraser. The R665 and R678 rebuilds remain frozen
@@ -263,6 +270,11 @@ by the closed
 [`R682 schema`](schemas/r682_semantic_frame_v3_onomastic.schema.json). It
 inherits the R681 v3 base contract documented in
 [`SEMANTIC_FRAME_EDITION_V3.md`](SEMANTIC_FRAME_EDITION_V3.md).
+The latest programme round is the standalone
+[`R683 onomastic-selectivity calibration`](R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md),
+validated by its closed
+[`report schema`](schemas/r683_onomastic_selectivity_calibration.schema.json).
+It does not supersede the R682 semantic edition/schema.
 `CORPUS_TRANSLATION.md` remains a historical functional surface and must not be
 read as a diplomatic or lexical edition. No round in this sequence promotes a
 translation or rewrites that canonical file.

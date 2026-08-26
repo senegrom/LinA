@@ -1,5 +1,12 @@
 # R682: typed onomastic evidence overlay
 
+> **Current semantic edition; calibrated by R683.** R682 remains the current
+> semantic-frame overlay and closed edition schema. The later
+> [`R683 standalone calibration`](R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md),
+> validated by its closed
+> [`report schema`](schemas/r683_onomastic_selectivity_calibration.schema.json),
+> adds no edition fields and does not supersede this semantic contract.
+
 R682 adds a reversible provenance overlay to the R681 semantic-frame v3
 edition. It does not decipher Linear A and does not change a transcription,
 reading, sign value, gloss, grammatical analysis, translation, entity class,
@@ -18,6 +25,15 @@ types, 0.43210530689384674; four-or-more-sign types,
 Exact homography is therefore provenance for review, not a reading, cognate,
 or person/place result. The two Linear B indexes used here are digitizations
 of the same Linear B corpus and are not independent epigraphic witnesses.
+
+R683 subsequently strengthens that negative control. It observes 13 total
+homographs against a restricted permutation mean of 2.438690
+(`p = 0.000019999800`), but total overlap calibrates only the conventional
+orthographic map. Union and both-digitization name selectivity remain
+undetected (`p = 0.115698843012` / `0.141268587314`); the digitization-1/2
+split (`0.009059909401` / `0.695043049570`) is non-robust. The 12 exact-name
+references occupy 11 physical artifacts and 0/6 types have cross-site
+validation. No R682 status or semantic field changes.
 
 ## Four separate evidence types
 

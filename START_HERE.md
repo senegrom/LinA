@@ -8,14 +8,14 @@ entry point for maintained code and new analysis rounds.
 ## Current numbering
 
 - **Scientific analysis ledger:** historical scripts through `r573`, followed by
-  external-evidence and controlled follow-up work `r617`–`r682` (with
+  external-evidence and controlled follow-up work `r617`–`r683` (with
   intentional gaps and some round numbers containing parallel registered tests).
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
   generated surfaces, and audits without adding scientific scripts.
 - The numbering gap is intentional; old scientific filenames remain stable
   citation addresses.
 
-## Current r617–r682 outcome
+## Current r617–r683 outcome
 
 - `r617`: the pinned public source contains no new records relative to the
   committed 1,721-record snapshot; it supplies six transcription corrections,
@@ -252,6 +252,18 @@ entry point for maintained code and new analysis rounds.
   [`docs/schemas/r682_semantic_frame_v3_onomastic.schema.json`](docs/schemas/r682_semantic_frame_v3_onomastic.schema.json);
   it inherits the R681 base documented in
   [`docs/SEMANTIC_FRAME_EDITION_V3.md`](docs/SEMANTIC_FRAME_EDITION_V3.md).
+- `r683`: independently calibrates that onomastic layer without extending the
+  edition. In 100,000 orthography-preserving permutations, total homography is
+  13 versus a null mean of 2.438690 (`p = 0.000019999800`), an orthographic-map
+  result only. Union and both-digitization name selectivity are not detected
+  (`p = 0.115698843012` and `0.141268587314`); the digitization-1/2 split
+  (`0.009059909401` / `0.695043049570`) is non-robust. The 12 exact-name
+  references occupy 11 artifacts and 0/6 types have cross-site validation.
+  R683 is report-only: the current semantic edition/schema remains R682 and
+  no claim is promoted. See
+  [`docs/R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md`](docs/R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md)
+  and its closed
+  [`report schema`](docs/schemas/r683_onomastic_selectivity_calibration.schema.json).
 - `r644`: the LB name-slot homograph screen systematizes the proper-name
   channel (the one reading-adjacent route needing no bilingual). Aggregate
   no inventory-wide personal-name-slot enrichment is detected (p = 0.47 vs
@@ -281,7 +293,7 @@ entry point for maintained code and new analysis rounds.
   reconciled; overlay in `data/provenance/r647_sigla_gap_overlay.tsv`.
 
 The core r573 coverage and affiliation statements are unchanged. Full outputs
-are the numbered `analysis/r617_*` through `analysis/r682_*` ledger (with the
+are the numbered `analysis/r617_*` through `analysis/r683_*` ledger (with the
   declared gaps), machine-readable companions under `reports/`, and batch
   summaries under `reports/batches/`.
 
@@ -297,8 +309,10 @@ are the numbered `analysis/r617_*` through `analysis/r682_*` ledger (with the
    — detailed source ancestry, dependence diagnostic, review queue, and claim
    ceiling.
 5. [`docs/DECIPHERMENT_ROADMAP.md`](docs/DECIPHERMENT_ROADMAP.md) — what
-   `r617`–`r682` implement and which evidence remains blocked.
-6. [`CONTRIBUTING.md`](CONTRIBUTING.md) — evidence and reproducibility gates.
+   `r617`–`r683` implement and which evidence remains blocked.
+6. [`docs/R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md`](docs/R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md)
+   — latest calibration and its no-overlay claim ceiling.
+7. [`CONTRIBUTING.md`](CONTRIBUTING.md) — evidence and reproducibility gates.
 
 ## Maintained commands
 
@@ -363,9 +377,10 @@ python analysis/r679_source_family_alignment_calibration.py
 python analysis/r680_display_span_provenance.py
 python analysis/r681_semantic_frame_v3.py
 python analysis/r682_typed_onomastic_evidence.py
+python analysis/r683_onomastic_selectivity_calibration.py
 ```
 
-`r629`–`r641`, `r644`–`r647`, `r652`–`r655`, and `r674`–`r682` need only
+`r629`–`r641`, `r644`–`r647`, `r652`–`r655`, and `r674`–`r683` need only
 committed inputs (the frozen baseline, derived source
 manifests, `reports/r617_corpus_delta.json`, and `data/external/zolden/`), so
 they run without the upstream download or any protected source asset.

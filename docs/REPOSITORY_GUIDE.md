@@ -35,8 +35,9 @@ When surfaces disagree, use this order:
 1. identified source snapshot plus numbered analysis script;
 2. sibling numbered `_results.txt` and machine-readable report;
 3. source-critical apparatus (`r664`, with its snapshot status resolved by
-   `r675`), the `r679` source-family/lineation calibration, and the current
-   R682-on-v3 evidence-first interface for translation-facing questions;
+   `r675`), the `r679` source-family/lineation calibration, the current
+   R682-on-v3 evidence-first semantic interface, and the standalone R683
+   onomastic-selectivity calibration for translation-facing questions;
 4. `STATE.md`;
 5. `FINDINGS.md`;
 6. `PAPER_admin_system.md`;
@@ -49,7 +50,7 @@ A commit message or presentation page cannot promote a claim.
 
 Historical science runs through `r573`; the maintenance-only project interval
 574–616 is followed by evidence-intake and controlled follow-up science
-`r617`–`r682`. The missing `r622` address is intentional, and `r625`–`r628`
+`r617`–`r683`. The missing `r622` address is intentional, and `r625`–`r628`
 contain parallel registered scripts rather than a forced renumbering of work
 that was independently queued.
 
@@ -126,6 +127,18 @@ adds 29 typed references on 19 exact token spans under the controlling R644
 null; it resolves no person/place class and creates no lexical evidence. None
 of these interfaces may promote a reading or rewrite the canonical
 translation.
+
+R683 is the latest scientific calibration but not a new interface edition. It
+rebuilds R682 exactly and writes only a standalone report and 13-type audit
+table. The total-homograph excess (13 versus null mean 2.438690,
+`p = 0.000019999800`) calibrates the conventional orthographic map; union and
+both-digitization name selectivity are not detected (`p = 0.115698843012` /
+`0.141268587314`). The source-specific split is non-robust, 12 exact-name
+references occupy 11 artifacts, and cross-site validation is 0/6. Read
+[`R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md`](R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md);
+the checked JSON is closed by
+[`r683_onomastic_selectivity_calibration.schema.json`](schemas/r683_onomastic_selectivity_calibration.schema.json).
+R682 remains the current semantic edition/schema, and R683 promotes nothing.
 
 ## Corrections
 

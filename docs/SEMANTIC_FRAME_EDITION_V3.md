@@ -5,6 +5,11 @@
 > [R682 typed onomastic-provenance overlay](R682_TYPED_ONOMASTIC_EVIDENCE.md),
 > validated by its own closed
 > [R682 schema](schemas/r682_semantic_frame_v3_onomastic.schema.json).
+> The latest programme round is the standalone
+> [R683 onomastic-selectivity calibration](R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md),
+> validated by a closed
+> [report schema](schemas/r683_onomastic_selectivity_calibration.schema.json).
+> It adds no semantic-frame fields; R682 remains the current semantic edition.
 
 Schema `r681-1` is an additive/reversible interface migration over the final
 R680 augmented R678 edition. It is not a translation or decipherment schema.

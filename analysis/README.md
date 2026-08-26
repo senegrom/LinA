@@ -8,7 +8,7 @@ visualisations, and git history. Do not mass-renumber or move them.
 
 - Historical scientific analysis: `r001`–`r573`.
 - Maintenance-only git-log interval: project rounds 574–616.
-- New-evidence and controlled follow-up programme: `r617`–`r682`, with
+- New-evidence and controlled follow-up programme: `r617`–`r683`, with
   `r622` unused, `r623`/`r624` results whose original scripts were not
   recovered from the stalled CI batch, and parallel registered scripts under
   `r625`–`r628`.
@@ -97,6 +97,7 @@ standard library.
 | `r680` | Typed display-to-diplomatic provenance: 897 slots on 849 lines receive exact span links; status 91 exact / 3 boundary / 48 variant / 662 baseline-only / 93 no token-level comparison; lexical evidence remains empty |
 | `r681` | Semantic-frame v3: activates encoded ordinal lineation, preserves the R678 placement construct only as legacy provenance, attaches 157 transcription/apparatus-review annotations, and reverses exactly through R680 to R678 |
 | `r682` | Typed onomastic provenance: 29 references on 19 exact token spans / 11 surfaces under the controlling R644 null; zero new person/place resolutions, optional bundles disabled, imported anchors upstream-status-only, and no lexical or entity-class claim promoted |
+| `r683` | Standalone onomastic-selectivity calibration: total homographs 13 versus permutation mean 2.438690 (`p=0.000019999800`), but union/both name selectivity remains undetected (`p=0.115698843012` / `0.141268587314`); the source-specific split is non-robust, 12 refs occupy 11 artifacts, and cross-site validation is 0/6 |
 
 The canonical synthesis remains [`../STATE.md`](../STATE.md). R648–R651 produce
 no promotion and are summarized in
@@ -110,6 +111,12 @@ validated by its closed
 [`R682 schema`](../docs/schemas/r682_semantic_frame_v3_onomastic.schema.json),
 and inheriting the v3 base contract in
 [`../docs/SEMANTIC_FRAME_EDITION_V3.md`](../docs/SEMANTIC_FRAME_EDITION_V3.md).
+The programme's latest calibration is the standalone, no-overlay R683 report
+documented in
+[`../docs/R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md`](../docs/R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md)
+and validated by the closed
+[`R683 report schema`](../docs/schemas/r683_onomastic_selectivity_calibration.schema.json).
+R683 does not supersede the R682 semantic edition/schema and promotes no claim.
 
 ## Cretan Hieroglyphic legacy guard
 
