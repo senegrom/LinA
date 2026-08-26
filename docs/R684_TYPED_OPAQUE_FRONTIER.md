@@ -1,5 +1,13 @@
 # R684: typed evidence for the opaque frontier
 
+> **Current semantic edition/interface.** R684 remains the current reversible
+> semantic-frame endpoint. R683 is the standalone orthographic companion. The
+> later
+> [`R685 site-conditioned support recalibration`](R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md),
+> validated by its closed
+> [`report schema`](schemas/r685_site_conditioned_support_recalibration.schema.json),
+> is the latest standalone calibration and adds no edition fields.
+
 R684 is an evidence/provenance interface for the 93 occurrences in the R655
 clean opaque frontier. It is not a decipherment, translation, lexical edition,
 or sign-value proposal. Its purpose is to show, at each exact corpus locus,
@@ -76,7 +84,7 @@ supplies the corrected exact-type census and face-collapsed recurrence classes.
 Every occurrence remains `OPAQUE`; recurrence alone supplies no meaning or
 function.
 
-### R657 support association: downgraded and awaiting P38
+### R657 support association: historical arithmetic, recalibrated by R685
 
 R657 is integrated only as a safely reduced, post-discovery exploratory
 association for the **7 independent frequency-two types / 14 occurrences**.
@@ -95,6 +103,15 @@ identified in the same clean-core sample, so this is not a held-out
 replication. The global permutation null is also not site-calibrated: site and
 support regimes are entangled in this corpus. The small tail therefore cannot
 be read as independent semantic or functional evidence.
+
+R685 subsequently supplies the controlling site-conditioned interpretation.
+Its maximally conditioned, post-discovery exact-site-pair-stratum diagnostic
+has exact-, broad-, and joint-threshold tails **3/15 = 0.2**. The three named
+sensitivities are **9/1575 = 1/175**, **15/1575 = 1/105**, and
+**15/105 = 1/7**; all four nulls are same-sample calibrations, and no p-value
+is selected or combined. R657's 1/3003 therefore remains historical
+global-pairing arithmetic, not the current inferential headline. R685's status
+is `SITE_CONDITIONED_ASSOCIATION_NOT_DETECTED_POST_DISCOVERY_NO_PROMOTION`.
 
 The aggregate and per-type status is
 `LEGACY_EXPLORATORY_ASSOCIATION_NOT_SITE_CALIBRATED`, with replication status
@@ -218,6 +235,11 @@ independent epigraphic witness. A small p-value, codepoint mapping, repeated
 form, deployment resemblance, or search ranking cannot cross the lexical,
 role, or value firewall.
 
+R685 is likewise a standalone post-discovery companion, not an independent
+vote or an edition layer. It changes the interpretation of R657's global null,
+not any R684 occurrence, status, or field. P38 remains live, unchanged, and
+unevaluated.
+
 ## Reversal and promotion firewalls
 
 R684 preserves the complete R682 interface and adds typed root context,
@@ -280,3 +302,7 @@ python analysis/r684_typed_opaque_frontier.py --write-reports --write-artifacts
 
 No output of this command should be described as a word-for-word translation
 or decipherment of Linear A.
+
+For the current inferential reading of the embedded R657 support-association
+provenance, continue to
+[`R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md`](R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md).

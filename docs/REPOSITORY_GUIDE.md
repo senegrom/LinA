@@ -36,8 +36,9 @@ When surfaces disagree, use this order:
 2. sibling numbered `_results.txt` and machine-readable report;
 3. source-critical apparatus (`r664`, with its snapshot status resolved by
    `r675`), the `r679` source-family/lineation calibration, the current
-   R682-on-v3 evidence-first semantic interface, and the standalone R683
-   onomastic-selectivity calibration for translation-facing questions;
+   R684-on-R682 evidence-first semantic interface, the standalone R683
+   orthographic companion, and the latest standalone R685 site-conditioned
+   calibration for translation-facing questions;
 4. `STATE.md`;
 5. `FINDINGS.md`;
 6. `PAPER_admin_system.md`;
@@ -50,7 +51,7 @@ A commit message or presentation page cannot promote a claim.
 
 Historical science runs through `r573`; the maintenance-only project interval
 574–616 is followed by evidence-intake and controlled follow-up science
-`r617`–`r683`. The missing `r622` address is intentional, and `r625`–`r628`
+`r617`–`r685`. The missing `r622` address is intentional, and `r625`–`r628`
 contain parallel registered scripts rather than a forced renumbering of work
 that was independently queued.
 
@@ -115,20 +116,22 @@ with active encoded ordinal lineation at 192 HIGH / 980 MEDIUM / 2,741 NONE,
 the R678 placement construct preserved only as legacy provenance, and all 157
 R677-derived annotations restricted to transcription/apparatus review.
 
-The current translation-facing interface is the reversible R682 typed
-onomastic-provenance overlay documented in
-[`R682_TYPED_ONOMASTIC_EVIDENCE.md`](R682_TYPED_ONOMASTIC_EVIDENCE.md), validated
-by the closed
-[`r682_semantic_frame_v3_onomastic.schema.json`](schemas/r682_semantic_frame_v3_onomastic.schema.json).
-It inherits the R681 v3 base documented in
-[`SEMANTIC_FRAME_EDITION_V3.md`](SEMANTIC_FRAME_EDITION_V3.md). Its full
-rebuild-only edition is `artifacts/r682/semantic_frame_v3_onomastic.json`. R682
-adds 29 typed references on 19 exact token spans under the controlling R644
-null; it resolves no person/place class and creates no lexical evidence. None
-of these interfaces may promote a reading or rewrite the canonical
-translation.
+The current translation-facing interface is the reversible R684 typed
+opaque-frontier overlay documented in
+[`R684_TYPED_OPAQUE_FRONTIER.md`](R684_TYPED_OPAQUE_FRONTIER.md), validated by
+the closed
+[`r684_semantic_frame_v3_frontier.schema.json`](schemas/r684_semantic_frame_v3_frontier.schema.json).
+It overlays the R682 typed onomastic edition directly, inherits the R681 v3
+base documented in
+[`SEMANTIC_FRAME_EDITION_V3.md`](SEMANTIC_FRAME_EDITION_V3.md), and reverses to
+R682 exactly. Its full rebuild-only edition is
+`artifacts/r684/semantic_frame_v3_frontier.json`. R684 adds typed evidence and
+blockers at all 93 clean-frontier occurrences while retaining OPAQUE/ABSTAIN
+and zero semantic mutations. None of these interfaces may promote a reading or
+rewrite the canonical translation.
 
-R683 is the latest scientific calibration but not a new interface edition. It
+R683 is a standalone orthography-preserving companion, not an interface
+edition. It
 rebuilds R682 exactly and writes only a standalone report and 13-type audit
 table. The total-homograph excess (13 versus null mean 2.438690,
 `p = 0.000019999800`) calibrates the conventional orthographic map; union and
@@ -138,7 +141,22 @@ references occupy 11 artifacts, and cross-site validation is 0/6. Read
 [`R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md`](R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md);
 the checked JSON is closed by
 [`r683_onomastic_selectivity_calibration.schema.json`](schemas/r683_onomastic_selectivity_calibration.schema.json).
-R682 remains the current semantic edition/schema, and R683 promotes nothing.
+R683 promotes nothing and is not in the R682 → R684 edition chain.
+
+R685 is the latest scientific calibration, also not an interface edition. It
+rebuilds the 7-type / 14-artifact R657 population from R684's checked occurrence
+ledger and enumerates site-conditioned nulls. The post-discovery controlling
+exact-site-pair-stratum exact/broad/joint tail is **3/15 = 0.2**. The named
+sensitivities are **9/1575 = 1/175**, **15/1575 = 1/105**, and
+**15/105 = 1/7**; they must not be selected by minimum p-value or combined.
+R657's **45/135135 = 1/3003** is historical global-pairing arithmetic only.
+R685's status is
+`SITE_CONDITIONED_ASSOCIATION_NOT_DETECTED_POST_DISCOVERY_NO_PROMOTION`; R684
+remains the current semantic edition/interface and P38 remains live, unchanged,
+and unevaluated. Read
+[`R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md`](R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md);
+the checked JSON is closed by
+[`r685_site_conditioned_support_recalibration.schema.json`](schemas/r685_site_conditioned_support_recalibration.schema.json).
 
 ## Corrections
 

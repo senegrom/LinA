@@ -8,14 +8,14 @@ entry point for maintained code and new analysis rounds.
 ## Current numbering
 
 - **Scientific analysis ledger:** historical scripts through `r573`, followed by
-  external-evidence and controlled follow-up work `r617`–`r683` (with
+  external-evidence and controlled follow-up work `r617`–`r685` (with
   intentional gaps and some round numbers containing parallel registered tests).
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
   generated surfaces, and audits without adding scientific scripts.
 - The numbering gap is intentional; old scientific filenames remain stable
   citation addresses.
 
-## Current r617–r683 outcome
+## Current r617–r685 outcome
 
 - `r617`: the pinned public source contains no new records relative to the
   committed 1,721-record snapshot; it supplies six transcription corrections,
@@ -166,8 +166,10 @@ entry point for maintained code and new analysis rounds.
   token stays OPAQUE.
 - `r656`–`r663`: correct two r655/r646 descriptions and classify sign
   deployment. "Open" meant *below r559's recurrence threshold of 3*, not
-  hapax — the 93 occurrences are 85 types, and the 7 independent repeats
-  are perfectly support-stable (≈ 1/3,003; P38). The frontier is
+  hapax — the 93 occurrences are 85 types. R657's global-pairing arithmetic
+  for the 7 independent repeats (45/135,135 = 1/3,003) is retained as
+  historical, but R685 supersedes its inferential use with site-conditioned
+  calibration; it is not a current support-system headline. The frontier is
   **unvalued, not uncatalogued**: r620 maps 48/55 sign IDs, leaving
   77/84 tokens fully mapped and 7 true gaps (P39/P40). A held-out
   classifier (balanced accuracy 0.918, permutation p = 0.0001) admits
@@ -246,7 +248,7 @@ entry point for maintained code and new analysis rounds.
   remain review-only/unresolved, while registered anchors retain their upstream
   status. Lexical semantics are NONE on 3,913 lines; 610 inherited line
   hypotheses plus four optional root bundles make 614 total, with zero enabled.
-  The current interface is
+  This reversible predecessor interface is
   [`docs/R682_TYPED_ONOMASTIC_EVIDENCE.md`](docs/R682_TYPED_ONOMASTIC_EVIDENCE.md)
   validated by
   [`docs/schemas/r682_semantic_frame_v3_onomastic.schema.json`](docs/schemas/r682_semantic_frame_v3_onomastic.schema.json);
@@ -259,11 +261,31 @@ entry point for maintained code and new analysis rounds.
   (`p = 0.115698843012` and `0.141268587314`); the digitization-1/2 split
   (`0.009059909401` / `0.695043049570`) is non-robust. The 12 exact-name
   references occupy 11 artifacts and 0/6 types have cross-site validation.
-  R683 is report-only: the current semantic edition/schema remains R682 and
-  no claim is promoted. See
+  R683 is a report-only orthographic companion; no claim is promoted. See
   [`docs/R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md`](docs/R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md)
   and its closed
   [`report schema`](docs/schemas/r683_onomastic_selectivity_calibration.schema.json).
+- `r684`: overlays directly on R682 to form the **current semantic
+  edition/interface**. It resolves all 93 clean-frontier occurrences to exact
+  corpus loci (85 types / 84 face-collapsed artifacts), attaches typed evidence
+  channels and next-evidence blockers, and leaves every target
+  `OPAQUE`/`ABSTAIN` with zero semantic mutation. R683 is not in the edition
+  chain. See [`docs/R684_TYPED_OPAQUE_FRONTIER.md`](docs/R684_TYPED_OPAQUE_FRONTIER.md)
+  and its closed
+  [`schema`](docs/schemas/r684_semantic_frame_v3_frontier.schema.json).
+- `r685`: recalibrates R657's 7 types / 14 distinct artifacts under explicit
+  site-conditioned nulls without extending R684. The post-discovery primary
+  exact-site-pair-stratum tail is **3/15 = 0.2** for exact, broad, and joint
+  thresholds. Named sensitivities are **9/1575 = 1/175**,
+  **15/1575 = 1/105**, and **15/105 = 1/7**; none is selected or combined.
+  Status is
+  `SITE_CONDITIONED_ASSOCIATION_NOT_DETECTED_POST_DISCOVERY_NO_PROMOTION`.
+  The legacy R657 **45/135135 = 1/3003** is historical arithmetic only; P38
+  remains live, unchanged, and unevaluated. R685 is the latest standalone
+  calibration, not an edition. See
+  [`docs/R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md`](docs/R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md)
+  and its closed
+  [`schema`](docs/schemas/r685_site_conditioned_support_recalibration.schema.json).
 - `r644`: the LB name-slot homograph screen systematizes the proper-name
   channel (the one reading-adjacent route needing no bilingual). Aggregate
   no inventory-wide personal-name-slot enrichment is detected (p = 0.47 vs
@@ -293,7 +315,7 @@ entry point for maintained code and new analysis rounds.
   reconciled; overlay in `data/provenance/r647_sigla_gap_overlay.tsv`.
 
 The core r573 coverage and affiliation statements are unchanged. Full outputs
-are the numbered `analysis/r617_*` through `analysis/r683_*` ledger (with the
+are the numbered `analysis/r617_*` through `analysis/r685_*` ledger (with the
   declared gaps), machine-readable companions under `reports/`, and batch
   summaries under `reports/batches/`.
 
@@ -309,10 +331,15 @@ are the numbered `analysis/r617_*` through `analysis/r683_*` ledger (with the
    — detailed source ancestry, dependence diagnostic, review queue, and claim
    ceiling.
 5. [`docs/DECIPHERMENT_ROADMAP.md`](docs/DECIPHERMENT_ROADMAP.md) — what
-   `r617`–`r683` implement and which evidence remains blocked.
-6. [`docs/R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md`](docs/R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md)
-   — latest calibration and its no-overlay claim ceiling.
-7. [`CONTRIBUTING.md`](CONTRIBUTING.md) — evidence and reproducibility gates.
+   `r617`–`r685` implement and which evidence remains blocked.
+6. [`docs/R684_TYPED_OPAQUE_FRONTIER.md`](docs/R684_TYPED_OPAQUE_FRONTIER.md)
+   — current semantic edition/interface and its typed frontier blockers.
+7. [`docs/R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md`](docs/R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md)
+   — standalone orthographic companion and its no-overlay claim ceiling.
+8. [`docs/R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md`](docs/R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md)
+   — latest standalone calibration and the supersession of R657's inferential
+   headline.
+9. [`CONTRIBUTING.md`](CONTRIBUTING.md) — evidence and reproducibility gates.
 
 ## Maintained commands
 
@@ -378,9 +405,11 @@ python analysis/r680_display_span_provenance.py
 python analysis/r681_semantic_frame_v3.py
 python analysis/r682_typed_onomastic_evidence.py
 python analysis/r683_onomastic_selectivity_calibration.py
+python analysis/r684_typed_opaque_frontier.py --write-reports --write-artifacts
+python analysis/r685_site_conditioned_support_recalibration.py --write-reports
 ```
 
-`r629`–`r641`, `r644`–`r647`, `r652`–`r655`, and `r674`–`r683` need only
+`r629`–`r641`, `r644`–`r647`, `r652`–`r655`, and `r674`–`r685` need only
 committed inputs (the frozen baseline, derived source
 manifests, `reports/r617_corpus_delta.json`, and `data/external/zolden/`), so
 they run without the upstream download or any protected source asset.

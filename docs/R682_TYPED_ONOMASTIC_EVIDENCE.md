@@ -1,11 +1,18 @@
 # R682: typed onomastic evidence overlay
 
-> **Current semantic edition; calibrated by R683.** R682 remains the current
-> semantic-frame overlay and closed edition schema. The later
-> [`R683 standalone calibration`](R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md),
+> **Reversible predecessor to the current R684 interface.** R682 remains a
+> closed semantic-frame overlay, but the current semantic edition/interface is
+> [`R684 typed opaque frontier`](R684_TYPED_OPAQUE_FRONTIER.md), validated by
+> the closed
+> [`R684 schema`](schemas/r684_semantic_frame_v3_frontier.schema.json). The
+> [`R683 onomastic-selectivity calibration`](R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md),
 > validated by its closed
 > [`report schema`](schemas/r683_onomastic_selectivity_calibration.schema.json),
-> adds no edition fields and does not supersede this semantic contract.
+> is a standalone orthographic companion; the latest standalone calibration is
+> [`R685 site-conditioned support recalibration`](R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md),
+> validated by its closed
+> [`report schema`](schemas/r685_site_conditioned_support_recalibration.schema.json).
+> Neither companion adds edition fields or promotes a claim.
 
 R682 adds a reversible provenance overlay to the R681 semantic-frame v3
 edition. It does not decipher Linear A and does not change a transcription,
@@ -126,7 +133,7 @@ python -m unittest tests.test_r682_typed_onomastic_evidence
 ```
 
 Checked outputs are under `reports/r682/` and the compact console result is
-`analysis/r682_typed_onomastic_evidence_results.txt`. The current closed machine
+`analysis/r682_typed_onomastic_evidence_results.txt`. The closed R682 machine
 contract is
 [`schemas/r682_semantic_frame_v3_onomastic.schema.json`](schemas/r682_semantic_frame_v3_onomastic.schema.json);
 it inherits the R681 v3 base while requiring the typed R682 overlay fields. The

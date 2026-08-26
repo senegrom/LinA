@@ -30,7 +30,7 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
 
     def test_current_translation_status_is_fail_closed(self):
         text = (ROOT / "docs/TRANSLATION_STATUS.md").read_text(encoding="utf-8")
-        self.assertIn("after R683", text)
+        self.assertIn("after R685", text)
         self.assertIn("zero provisional candidates", text)
         self.assertIn("93/93 abstain", text)
         self.assertIn("degree-preserving", text)
@@ -53,7 +53,19 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
         self.assertIn("11 artifacts", text)
         self.assertIn("cross-site validation is 0/6", text)
         self.assertIn("r683_onomastic_selectivity_calibration.schema.json", text)
-        self.assertIn("R682 remains the current semantic edition/schema", text)
+        self.assertIn("r684_semantic_frame_v3_frontier.schema.json", text)
+        self.assertIn("r685_site_conditioned_support_recalibration.schema.json", text)
+        self.assertIn("R684 is the current semantic edition/interface", text)
+        self.assertIn("3/15 = 0.2", text)
+        self.assertIn("1/175", text)
+        self.assertIn("1/105", text)
+        self.assertIn("1/7", text)
+        self.assertIn(
+            "SITE_CONDITIONED_ASSOCIATION_NOT_DETECTED_POST_DISCOVERY_NO_PROMOTION",
+            text,
+        )
+        self.assertIn("historical arithmetic", text)
+        self.assertIn("P38 stays live, unchanged, and unevaluated", text)
         self.assertIn("No fluent paraphrase", text)
 
     def test_semantic_frame_derivatives_are_ignored(self):
@@ -62,8 +74,9 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
         self.assertIn("artifacts/r678/", patterns)
         self.assertIn("artifacts/r681/", patterns)
         self.assertIn("artifacts/r682/", patterns)
+        self.assertIn("artifacts/r684/", patterns)
 
-    def test_current_reader_surfaces_separate_r683_calibration_from_r682_edition(self):
+    def test_current_reader_surfaces_separate_r684_interface_and_companions(self):
         for relative_path in (
             "README.md",
             "STATE.md",
@@ -73,12 +86,30 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
             text = (ROOT / relative_path).read_text(encoding="utf-8")
             self.assertIn("r683", text.lower(), relative_path)
             self.assertIn("r682", text.lower(), relative_path)
+            self.assertIn("r684", text.lower(), relative_path)
+            self.assertIn("r685", text.lower(), relative_path)
             self.assertIn("SEMANTIC_FRAME_EDITION_V3.md", text, relative_path)
             self.assertIn(
                 "R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md", text, relative_path
             )
             self.assertIn(
                 "r683_onomastic_selectivity_calibration.schema.json",
+                text,
+                relative_path,
+            )
+            self.assertIn("R684_TYPED_OPAQUE_FRONTIER.md", text, relative_path)
+            self.assertIn(
+                "r684_semantic_frame_v3_frontier.schema.json",
+                text,
+                relative_path,
+            )
+            self.assertIn(
+                "R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md",
+                text,
+                relative_path,
+            )
+            self.assertIn(
+                "r685_site_conditioned_support_recalibration.schema.json",
                 text,
                 relative_path,
             )
@@ -95,6 +126,16 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
                 text,
                 relative_path,
             )
+            self.assertIn(
+                "r684_semantic_frame_v3_frontier.schema.json",
+                text,
+                relative_path,
+            )
+            self.assertIn(
+                "r685_site_conditioned_support_recalibration.schema.json",
+                text,
+                relative_path,
+            )
 
         # Historical contracts remain findable, but they are no longer current.
         for relative_path in (
@@ -105,6 +146,8 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
             self.assertIn("Historical interface", text, relative_path)
             self.assertIn("R682", text, relative_path)
             self.assertIn("R683", text, relative_path)
+            self.assertIn("R684", text, relative_path)
+            self.assertIn("R685", text, relative_path)
             self.assertIn("standalone", text.lower(), relative_path)
 
         for relative_path in (
@@ -115,12 +158,24 @@ class TranslationStatusDocumentationTests(unittest.TestCase):
         ):
             text = (ROOT / relative_path).read_text(encoding="utf-8")
             self.assertIn("R683", text, relative_path)
+            self.assertIn("R684", text, relative_path)
+            self.assertIn("R685", text, relative_path)
             self.assertIn(
                 "r683_onomastic_selectivity_calibration.schema.json",
                 text,
                 relative_path,
             )
-            self.assertIn("R682 remains", text, relative_path)
+            self.assertIn(
+                "r684_semantic_frame_v3_frontier.schema.json",
+                text,
+                relative_path,
+            )
+            self.assertIn(
+                "r685_site_conditioned_support_recalibration.schema.json",
+                text,
+                relative_path,
+            )
+            self.assertIn("current", text.lower(), relative_path)
 
     def test_acquisition_queue_separates_access_from_redistribution(self):
         with (ROOT / "data/provenance/evidence_acquisition_queue.tsv").open(

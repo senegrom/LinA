@@ -10,7 +10,7 @@ the look-elsewhere problem faster than it increases information.
 
 The next programme therefore used **new or revised evidence under a frozen
 model**. Its first phase is `r617`–`r621`; registered formula/morphology controls
-and 2026 source audits continue through `r683` (with intentional gaps
+and 2026 source audits continue through `r685` (with intentional gaps
 and parallel registered scripts in several batches). These rounds are complete at the
 resolution of the currently inspected evidence. They improve provenance and
 future testability but move no r573 headline.
@@ -40,7 +40,9 @@ future testability but move no r573 headline.
 | `r680` | Typed display-to-diplomatic span provenance | Exactly 897 slots on 849 lines receive typed span links: 91 exact / 3 boundary / 48 variant / 662 baseline-only / 93 without token-level comparison. Lexical evidence remains empty. |
 | `r681` | Evidence-first semantic-frame v3 migration | Encoded ordinal lineation becomes active; the R678 placement construct is retained only as legacy provenance; 157 transcription/apparatus-review annotations and all R680 references are preserved under exact reversal gates. |
 | `r682` | Typed onomastic-provenance overlay under the R644 null | 29 references cover 19 exact token spans / 11 surfaces; zero new person/place resolutions, optional bundles disabled, imported anchors upstream-status-only, and no reading or lexical meaning promoted. |
-| `r683` | Standalone orthography-preserving onomastic-selectivity calibration | Total homographs are 13 versus null mean 2.438690 (`p=0.000019999800`), but union/both name selectivity is not detected (`p=0.115698843012` / `0.141268587314`); source split is non-robust, 12 refs occupy 11 artifacts, and cross-site validation is 0/6. R682 remains the semantic edition. |
+| `r683` | Standalone orthography-preserving onomastic-selectivity calibration | Total homographs are 13 versus null mean 2.438690 (`p=0.000019999800`), but union/both name selectivity is not detected (`p=0.115698843012` / `0.141268587314`); source split is non-robust, 12 refs occupy 11 artifacts, and cross-site validation is 0/6. R683 is a companion, not an edition; R684 is now current. |
+| `r684` | Typed opaque-frontier semantic interface | R684 overlays directly on R682 and resolves all 93 clean-frontier occurrences to exact loci (85 types / 84 artifacts). Evidence channels and next-evidence blockers stay typed; every target remains OPAQUE/ABSTAIN and semantic mutations are zero. R684 is the current semantic edition/interface; R683 remains a standalone companion. |
+| `r685` | Standalone post-discovery site-conditioned recalibration of R657 | Primary exact-site-pair-stratum exact/broad/joint tails are 3/15 = 0.2. Named sensitivities are 9/1575 = 1/175, 15/1575 = 1/105, and 15/105 = 1/7; none is selected or combined. Status is `SITE_CONDITIONED_ASSOCIATION_NOT_DETECTED_POST_DISCOVERY_NO_PROMOTION`; legacy R657 1/3003 is historical arithmetic only. |
 
 ## r617 — authoritative corpus delta and frozen predictions
 
@@ -196,7 +198,7 @@ added for plate collation. The 1,378-row damage-marker annex reconciles exactly
 to r547. Recent computational work strengthens adequacy/falsification controls
 but supplies no new decipherment result.
 
-## R664–R683 — translation improvement under an evidence firewall
+## R664–R685 — translation improvement under an evidence firewall
 
 These rounds implement the next translation-facing programme without changing
 the frozen baseline or canonical edition:
@@ -260,21 +262,34 @@ the frozen baseline or canonical edition:
     label overlap but no robust concentration in name slots. The source-1/2
     split is non-robust, 12 references reduce to 11 artifacts, and 0/6 types
     have cross-site validation. The output is a standalone report with zero
-    edition fields or promotions.
+    edition fields or promotions;
+18. **expose the opaque frontier through typed evidence, not guesses** (`r684`):
+    overlay R682 directly, locate all 93 frontier occurrences exactly, keep
+    recurrence/support/codepoint/deployment/role/value channels separate, and
+    retain OPAQUE/ABSTAIN with zero semantic mutation; and
+19. **recalibrate the legacy support association under site structure** (`r685`):
+    enumerate four explicitly different post-discovery nulls. The controlling
+    exact-site-pair-stratum tail is 3/15 = 0.2; sensitivities are 1/175,
+    1/105, and 1/7, with no minimum-p selection or combination. The frozen
+    R657 1/3003 is historical global-null arithmetic, not current inference.
 
 This sequence narrows the next legitimate translation gain to new evidence,
 not a more expressive paraphraser. The R665 and R678 rebuilds remain frozen
-historical interfaces. The current interface is the R682 overlay documented in
-[`R682_TYPED_ONOMASTIC_EVIDENCE.md`](R682_TYPED_ONOMASTIC_EVIDENCE.md), validated
-by the closed
-[`R682 schema`](schemas/r682_semantic_frame_v3_onomastic.schema.json). It
-inherits the R681 v3 base contract documented in
+historical interfaces. The current interface is the R684 overlay documented in
+[`R684_TYPED_OPAQUE_FRONTIER.md`](R684_TYPED_OPAQUE_FRONTIER.md), validated by
+the closed
+[`R684 schema`](schemas/r684_semantic_frame_v3_frontier.schema.json). It
+overlays R682 directly and inherits the R681 v3 base contract documented in
 [`SEMANTIC_FRAME_EDITION_V3.md`](SEMANTIC_FRAME_EDITION_V3.md).
-The latest programme round is the standalone
+The standalone
 [`R683 onomastic-selectivity calibration`](R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md),
 validated by its closed
-[`report schema`](schemas/r683_onomastic_selectivity_calibration.schema.json).
-It does not supersede the R682 semantic edition/schema.
+[`report schema`](schemas/r683_onomastic_selectivity_calibration.schema.json),
+is the orthographic companion. The latest programme round is the standalone
+[`R685 site-conditioned support recalibration`](R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md),
+validated by its closed
+[`report schema`](schemas/r685_site_conditioned_support_recalibration.schema.json).
+Neither companion supersedes the R684 semantic edition/interface.
 `CORPUS_TRANSLATION.md` remains a historical functional surface and must not be
 read as a diplomatic or lexical edition. No round in this sequence promotes a
 translation or rewrites that canonical file.

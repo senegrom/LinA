@@ -2,14 +2,18 @@
 
 > **Current base contract.** R681 v3 remains the reversible semantic-frame base.
 > The current translation-facing interface is the
-> [R682 typed onomastic-provenance overlay](R682_TYPED_ONOMASTIC_EVIDENCE.md),
-> validated by its own closed
-> [R682 schema](schemas/r682_semantic_frame_v3_onomastic.schema.json).
-> The latest programme round is the standalone
-> [R683 onomastic-selectivity calibration](R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md),
-> validated by a closed
+> [R684 typed opaque frontier](R684_TYPED_OPAQUE_FRONTIER.md), validated by its
+> own closed
+> [R684 schema](schemas/r684_semantic_frame_v3_frontier.schema.json). R684
+> overlays R682 directly. The
+> [R683 onomastic-selectivity calibration](R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md)
+> is a standalone orthographic companion, validated by its closed
 > [report schema](schemas/r683_onomastic_selectivity_calibration.schema.json).
-> It adds no semantic-frame fields; R682 remains the current semantic edition.
+> The latest standalone round is
+> [R685 site-conditioned support recalibration](R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md),
+> validated by a closed
+> [report schema](schemas/r685_site_conditioned_support_recalibration.schema.json).
+> Neither companion adds semantic-frame fields or supersedes R684.
 
 Schema `r681-1` is an additive/reversible interface migration over the final
 R680 augmented R678 edition. It is not a translation or decipherment schema.

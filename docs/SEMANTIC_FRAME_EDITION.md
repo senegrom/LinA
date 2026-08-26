@@ -1,16 +1,19 @@
 # R665 semantic-frame edition
 
 > **Historical interface.** This page documents the frozen R665 first edition.
-> The current claim-safe interface is the
-> [R682 typed onomastic-provenance overlay](R682_TYPED_ONOMASTIC_EVIDENCE.md)
-> validated by its closed
-> [R682 schema](schemas/r682_semantic_frame_v3_onomastic.schema.json), inheriting
-> the [semantic-frame v3 base](SEMANTIC_FRAME_EDITION_V3.md).
-> The programme continues through the standalone
-> [R683 onomastic-selectivity calibration](R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md),
-> validated by its closed
+> The current claim-safe interface is
+> [R684 typed opaque frontier](R684_TYPED_OPAQUE_FRONTIER.md), validated by its
+> closed [R684 schema](schemas/r684_semantic_frame_v3_frontier.schema.json).
+> It overlays R682 and inherits the
+> [semantic-frame v3 base](SEMANTIC_FRAME_EDITION_V3.md). The
+> [R683 onomastic-selectivity calibration](R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md)
+> is a standalone orthographic companion, validated by its closed
 > [report schema](schemas/r683_onomastic_selectivity_calibration.schema.json).
-> R683 adds no edition fields, so R682 remains the current semantic edition.
+> The latest standalone round is
+> [R685 site-conditioned support recalibration](R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md),
+> validated by its closed
+> [report schema](schemas/r685_site_conditioned_support_recalibration.schema.json).
+> Neither companion adds edition fields or supersedes R684.
 > R665's checked outputs and invariants remain part of the scientific ledger;
 > they are not rewritten in place.
 

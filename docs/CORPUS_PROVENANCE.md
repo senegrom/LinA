@@ -5,7 +5,7 @@
 The analyses load
 [`data/lineara.xyz/inscriptions.json`](../data/lineara.xyz/inscriptions.json), a
 frozen repository snapshot of lineara.xyz containing **1,721 source records**.
-`data/lineara.xyz/LinearAInscriptions.json`, used by R664–R683, is a
+`data/lineara.xyz/LinearAInscriptions.json`, used by R664–R685, is a
 byte-identical alias at SHA-256
 `cb3353688126f77f7f7af3059afed7cd582920fc03926b332057c639c333e660`.
 That is not safely equivalent to a count of physical documents: faces,
@@ -148,7 +148,7 @@ The reproducible outputs are `reports/r664/source_critical_alignment.json`,
 `alignment_events.tsv`, `document_crosswalk.tsv`, and
 `source_inventory.tsv`.
 
-## R679–R683 source-family, interface, and calibration provenance
+## R679–R685 source-family, interface, and calibration provenance
 
 R679 pins the R664 apparatus and the R677 line/slot tables and classifies the
 Zolden layer as `DERIVED_COMPILATION_NOT_INDEPENDENT_EPIGRAPHIC_WITNESS`. Its
@@ -198,15 +198,43 @@ and its report is validated by the closed
 [`R683 schema`](schemas/r683_onomastic_selectivity_calibration.schema.json).
 This is calibration provenance, not an edition schema or new witness.
 
+R684 then rebuilds and hash-checks R682 and overlays the complete R655 clean
+frontier directly on that edition. Every one of the 93 occurrences is joined to
+an exact baseline locator; the result contains 85 exact types, 89 record/line
+loci, and 84 face-collapsed physical artifacts. R684 keeps recurrence, support,
+codepoint, deployment, role/value abstention, and next-evidence blockers typed
+and separate. It imports no R657 function candidate or class verdict and makes
+zero semantic mutations. The current interface is documented in
+[`R684_TYPED_OPAQUE_FRONTIER.md`](R684_TYPED_OPAQUE_FRONTIER.md) and validated
+by the closed
+[`R684 schema`](schemas/r684_semantic_frame_v3_frontier.schema.json).
+
+R685 is a standalone calibration sourced from the checked R684 occurrence
+ledger, not another semantic overlay. It selects the 14 rows with nonempty
+`r657_exploratory_evidence_id`, asserts 14 distinct face-collapsed artifacts
+and baseline findspot provenance, and independently enumerates four
+site-conditioned matching ensembles. The primary exact-site-pair-stratum
+exact/broad/joint tail is **3/15 = 0.2**; named sensitivities are
+**9/1575 = 1/175**, **15/1575 = 1/105**, and **15/105 = 1/7**. These are
+post-discovery same-sample calibrations and are neither selected nor combined.
+R657's **45/135135 = 1/3003** is retained as historical global-null arithmetic,
+but its inferential interpretation is superseded. R685's status is
+`SITE_CONDITIONED_ASSOCIATION_NOT_DETECTED_POST_DISCOVERY_NO_PROMOTION`; P38
+remains live, unchanged, and unevaluated. Method and contract:
+[`R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md`](R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md)
+and
+[`R685 schema`](schemas/r685_site_conditioned_support_recalibration.schema.json).
+
 The current interface is the
-[`R682 typed onomastic-provenance overlay`](R682_TYPED_ONOMASTIC_EVIDENCE.md),
-validated by its closed
-[`R682 schema`](schemas/r682_semantic_frame_v3_onomastic.schema.json), and
-inheriting the [`semantic-frame v3 base`](SEMANTIC_FRAME_EDITION_V3.md). Checked provenance
-surfaces are under `reports/r679/` through `reports/r683/`; the rebuild-only
-current semantic-edition JSON remains
-`artifacts/r682/semantic_frame_v3_onomastic.json`. R683 is the latest
-calibration round, while R682 remains the current semantic edition and schema.
+[`R684 typed opaque-frontier overlay`](R684_TYPED_OPAQUE_FRONTIER.md), validated
+by its closed
+[`R684 schema`](schemas/r684_semantic_frame_v3_frontier.schema.json), over R682
+and the [`semantic-frame v3 base`](SEMANTIC_FRAME_EDITION_V3.md). Checked
+provenance surfaces are under `reports/r679/` through `reports/r685/`; the
+rebuild-only current semantic-edition JSON is
+`artifacts/r684/semantic_frame_v3_frontier.json`. R683 is a standalone
+orthographic companion and R685 is the latest standalone calibration; neither
+is an edition or promotion layer.
 
 ## RILA Supplement 1
 

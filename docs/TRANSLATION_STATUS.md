@@ -1,4 +1,4 @@
-# Translation status after R683
+# Translation status after R685
 
 ## Current answer
 
@@ -19,23 +19,31 @@ For new work, use these layers in order:
    ordinal lineation as direct physical placement;
 3. `reports/r680/display_span_provenance.tsv` before interpreting an English
    display label as source-linked;
-4. `artifacts/r682/semantic_frame_v3_onomastic.json` (rebuild locally) for the
-   current typed overlay, validated by
+4. `artifacts/r684/semantic_frame_v3_frontier.json` (rebuild locally) for the
+   current typed semantic edition/interface, validated by
+   [`schemas/r684_semantic_frame_v3_frontier.schema.json`](schemas/r684_semantic_frame_v3_frontier.schema.json);
+   R684 overlays directly on R682, whose predecessor contract is
    [`schemas/r682_semantic_frame_v3_onomastic.schema.json`](schemas/r682_semantic_frame_v3_onomastic.schema.json),
-   with R681 semantic-frame v3 as its reversible base;
-5. [`R683's standalone calibration`](R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md)
+   and reverses to it exactly;
+5. [`R683's standalone orthographic calibration`](R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md)
    and its closed
    [`report schema`](schemas/r683_onomastic_selectivity_calibration.schema.json)
-   before treating R682 homographs as name evidence; R683 is not an edition
-   overlay, so R682 remains the current semantic edition/schema;
-6. `reports/r666/further_entry_audit.tsv` before asserting cross-line scope;
-7. R667/R669 abstentions before assigning a clean-core role or numbered-sign
+   before treating R682 homographs as name evidence; R683 is a companion, not
+   an edition overlay;
+6. [`R685's standalone site-conditioned recalibration`](R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md)
+   and its closed
+   [`report schema`](schemas/r685_site_conditioned_support_recalibration.schema.json)
+   before using R657's support-association tail; R685 is the latest calibration,
+   not an edition, and R657's 1/3003 is historical arithmetic rather than the
+   current inferential headline;
+7. `reports/r666/further_entry_audit.tsv` before asserting cross-line scope;
+8. R667/R669 abstentions before assigning a clean-core role or numbered-sign
    value;
-8. R670's material/domain failure before extrapolating structure across support
+9. R670's material/domain failure before extrapolating structure across support
    types or scripts;
-9. R674/R676/R677 before treating an English display label, source-confidence
+10. R674/R676/R677 before treating an English display label, source-confidence
    score, or cross-source stable spelling as a meaning; and
-10. `CORPUS_TRANSLATION.md` only as the legacy inherited functional surface.
+11. `CORPUS_TRANSLATION.md` only as the legacy inherited functional surface.
 
 ## What changed
 
@@ -57,7 +65,9 @@ For new work, use these layers in order:
 | R680 | Can display labels be linked to exact diplomatic spans without becoming lexical evidence? | 897 refs on 849 lines: 91 exact / 3 boundary / 48 variant / 662 baseline-only / 93 no token-level comparison; 800 whole / 3 boundary / 1 mixed / 93 none. | Cite the typed span/status; aligned computational layers are not independent witnesses and lexical evidence remains zero. |
 | R681 | Can the stricter apparatus become the active interface reversibly? | Semantic-frame v3 activates encoded ordinal lineation, preserves R678 placement as legacy provenance, attaches exactly 157 review-only annotations, and reverses exactly to R680/R678. | Use v3 for current lineation and review provenance; no alias, parser candidate, source reading, or semantic mutation is adopted. |
 | R682 | Can onomastic material be exposed without creating readings or person/place decisions? | R644's screen detected no inventory-wide enrichment; 29 refs on 19 exact token spans / 11 surfaces keep 6 homograph types, 4 imported priors, 5 legacy dossiers, and 4 optional disabled bundles distinct. | Zero new person/place resolutions; registered anchors keep only upstream status. Lexical semantics NONE = 3,913; lexical refs = 0; 610 inherited + 4 optional = 614 total / 0 enabled. |
-| R683 | Does the conventional label map's total homograph excess concentrate selectively in Linear B name slots? | In 100,000 orthography-preserving permutations, total homographs are 13 versus null mean 2.438690 (`p = 0.000019999800`), but union and both-digitization selectivity are not detected (`p = 0.115698843012` / `0.141268587314`). Digitization 1/2 split (`0.009059909401` / `0.695043049570`) is non-robust. 12 exact-name refs occupy 11 artifacts; cross-site validation is 0/6. | Standalone report only: total overlap calibrates orthography, not meaning. R682 remains the current semantic edition/schema. No reading, person/place class, sign value, translation, hypothesis, or affiliation is promoted. |
+| R683 | Does the conventional label map's total homograph excess concentrate selectively in Linear B name slots? | In 100,000 orthography-preserving permutations, total homographs are 13 versus null mean 2.438690 (`p = 0.000019999800`), but union and both-digitization selectivity are not detected (`p = 0.115698843012` / `0.141268587314`). Digitization 1/2 split (`0.009059909401` / `0.695043049570`) is non-robust. 12 exact-name refs occupy 11 artifacts; cross-site validation is 0/6. | Standalone orthographic companion only: total overlap calibrates orthography, not meaning. It adds no edition field. No reading, person/place class, sign value, translation, hypothesis, or affiliation is promoted. |
+| R684 | Can the complete clean opaque frontier be exposed as exact, typed evidence without importing candidate labels or creating readings? | All 93 occurrences resolve to exact baseline loci: 85 types, 89 record/line loci, and 84 face-collapsed artifacts. Typed recurrence, support, codepoint, deployment, role/value-abstention, and blocker channels remain separate. Every frontier reading is `OPAQUE`, every role is `ABSTAIN`, and semantic mutations are zero. | R684 is the current semantic edition/interface and overlays directly on R682; R683 remains outside the reversal chain. Typed blockers identify what evidence is missing, not sufficient conditions for a reading. |
+| R685 | Does R657's support agreement remain unusual after preserving site/support dependence? | The post-discovery primary exact-site-pair-stratum exact, broad, and joint tails are all `3/15 = 0.2`. Named sensitivities are `9/1575 = 1/175 = 0.005714285714`, `15/1575 = 1/105 = 0.009523809524`, and `15/105 = 1/7 = 0.142857142857`; no p-values are selected or combined. | `SITE_CONDITIONED_ASSOCIATION_NOT_DETECTED_POST_DISCOVERY_NO_PROMOTION`. Standalone calibration only; R684 remains current. R657's `45/135135 = 1/3003` remains historical arithmetic, not the current inferential headline. P38 stays live, unchanged, and unevaluated. |
 
 ## Source-critical limits
 
@@ -90,8 +100,9 @@ metadata required to rerun R670.
 
 ## Semantic-frame contract
 
-Each current R681/R682 semantic-edition line reports six non-collapsed axes;
-R683 adds no line or root edition field:
+Each current R684 semantic-edition line inherits six non-collapsed axes from
+R681/R682 and may add typed opaque-frontier provenance. R683 and R685 add no
+line or root edition field:
 
 - sign content;
 - encoded ordinal lineation;
@@ -141,3 +152,9 @@ claim.
 In particular, R683's total-homograph `p = 0.000019999800` is an
 orthographic-map calibration only. Its source-specific digitization split is
 non-robust and cannot override the negative union/both endpoints.
+R685's controlling exact-site-pair-stratum tail is `3/15 = 0.2`; all four
+R685 nulls are post-discovery same-sample calibrations, not independent
+confirmation. The three named sensitivity tails (`1/175`, `1/105`, `1/7`)
+must remain separate, and the historical R657 `1/3003` must not be substituted,
+selected, or combined. None licenses a support-conditioned function, reading,
+value, gloss, translation, or affiliation claim.

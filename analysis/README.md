@@ -8,7 +8,7 @@ visualisations, and git history. Do not mass-renumber or move them.
 
 - Historical scientific analysis: `r001`–`r573`.
 - Maintenance-only git-log interval: project rounds 574–616.
-- New-evidence and controlled follow-up programme: `r617`–`r683`, with
+- New-evidence and controlled follow-up programme: `r617`–`r685`, with
   `r622` unused, `r623`/`r624` results whose original scripts were not
   recovered from the stalled CI batch, and parallel registered scripts under
   `r625`–`r628`.
@@ -74,7 +74,7 @@ standard library.
 | `r654` | Consensus-edition branch merged as apparatus (three surfaces; 1 adopted change = the edition-4 HT119 adoption; 0 grade moves); merge review + repairs in `reports/r654/`; blob packaging removed — sources committed plain, hashes preserved; interpretive revision 1 neutralizes the legacy ≈-gloss family (88 entries, 26 records) |
 | `r655` | CLEAN_CORE.md: the 93-token remaining frontier on one page; finding — 84/93 bear `*NNN` signs, 0 multi-sign word candidates (palaeography, not a bilingual); the "uncatalogued"/"hapax" descriptions are corrected by `r656`/`r658` |
 | `r656` | Recurrence correction: r559's flag is frequency ≥ 3, so "open" ≠ hapax; 93 clean-core occurrences = 85 exact types (77 hapax, 8 frequency-2) |
-| `r657` | The seven independent repeats are perfectly support-stable (exact tail 45/135,135 ≈ 1/3,003); support-conditioned low-frequency label candidates, all still OPAQUE; P38 |
+| `r657` | Historical global-pairing result for seven independent repeats: exact 6/7, broad 7/7, tail 45/135,135 = 1/3,003. R685 supersedes its inferential interpretation because this null does not preserve site/support dependence; all types remain OPAQUE and P38 remains live. |
 | `r658` | Sign-catalogue audit: the frontier is unvalued, not uncatalogued — r620 maps 48/55 sign IDs and 86/93 occurrences; 77/84 tokens fully mapped; seven true crosswalk gaps |
 | `r659` | Numbered-sign ecology and priority ranking for the mapped high-burden signs; P39 |
 | `r660` | Logography-index sensitivity: r530's 0.4492 spans 0.486–0.525 under transparent alternatives; the support gradient is stable, the point estimate is not |
@@ -98,6 +98,8 @@ standard library.
 | `r681` | Semantic-frame v3: activates encoded ordinal lineation, preserves the R678 placement construct only as legacy provenance, attaches 157 transcription/apparatus-review annotations, and reverses exactly through R680 to R678 |
 | `r682` | Typed onomastic provenance: 29 references on 19 exact token spans / 11 surfaces under the controlling R644 null; zero new person/place resolutions, optional bundles disabled, imported anchors upstream-status-only, and no lexical or entity-class claim promoted |
 | `r683` | Standalone onomastic-selectivity calibration: total homographs 13 versus permutation mean 2.438690 (`p=0.000019999800`), but union/both name selectivity remains undetected (`p=0.115698843012` / `0.141268587314`); the source-specific split is non-robust, 12 refs occupy 11 artifacts, and cross-site validation is 0/6 |
+| `r684` | Current semantic edition/interface: overlays R682 directly with typed evidence and blockers at all 93 clean-frontier occurrences (85 types / 84 artifacts); every target remains OPAQUE/ABSTAIN and semantic mutations are zero |
+| `r685` | Latest standalone post-discovery site-conditioned calibration: primary exact-site-pair-stratum exact/broad/joint tails 3/15 = 0.2; named sensitivities 9/1575 = 1/175, 15/1575 = 1/105, and 15/105 = 1/7; no minimum-p selection, combination, edition field, or promotion |
 
 The canonical synthesis remains [`../STATE.md`](../STATE.md). R648–R651 produce
 no promotion and are summarized in
@@ -105,18 +107,26 @@ no promotion and are summarized in
 R679's source ancestry, dependence diagnostic, review queue, and claim ceiling
 are documented in
 [`../docs/R679_SOURCE_FAMILY_ALIGNMENT.md`](../docs/R679_SOURCE_FAMILY_ALIGNMENT.md).
-The current claim-safe interface is the R682 provenance overlay documented in
-[`../docs/R682_TYPED_ONOMASTIC_EVIDENCE.md`](../docs/R682_TYPED_ONOMASTIC_EVIDENCE.md),
-validated by its closed
-[`R682 schema`](../docs/schemas/r682_semantic_frame_v3_onomastic.schema.json),
-and inheriting the v3 base contract in
+The current claim-safe semantic edition/interface is R684, documented in
+[`../docs/R684_TYPED_OPAQUE_FRONTIER.md`](../docs/R684_TYPED_OPAQUE_FRONTIER.md)
+and validated by its closed
+[`R684 schema`](../docs/schemas/r684_semantic_frame_v3_frontier.schema.json).
+It overlays the R682 provenance edition documented in
+[`../docs/R682_TYPED_ONOMASTIC_EVIDENCE.md`](../docs/R682_TYPED_ONOMASTIC_EVIDENCE.md)
+and inherits the v3 base contract in
 [`../docs/SEMANTIC_FRAME_EDITION_V3.md`](../docs/SEMANTIC_FRAME_EDITION_V3.md).
-The programme's latest calibration is the standalone, no-overlay R683 report
-documented in
+R683 remains a standalone orthography-preserving companion documented in
 [`../docs/R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md`](../docs/R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md)
 and validated by the closed
 [`R683 report schema`](../docs/schemas/r683_onomastic_selectivity_calibration.schema.json).
-R683 does not supersede the R682 semantic edition/schema and promotes no claim.
+The programme's latest calibration is the standalone, no-overlay R685 report
+documented in
+[`../docs/R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md`](../docs/R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md)
+and validated by the closed
+[`R685 report schema`](../docs/schemas/r685_site_conditioned_support_recalibration.schema.json).
+Its status is
+`SITE_CONDITIONED_ASSOCIATION_NOT_DETECTED_POST_DISCOVERY_NO_PROMOTION`.
+Neither R683 nor R685 supersedes R684 or promotes a claim.
 
 ## Cretan Hieroglyphic legacy guard
 

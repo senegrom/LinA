@@ -2,9 +2,18 @@
 
 R683 asks whether the exact Linear A/Linear B homographs exposed by R682 are
 selectively concentrated in Linear B name slots. It is a standalone calibration
-report, not a new semantic-frame overlay; the current semantic edition remains
-R682. It changes no transcription, reading, sign value, gloss, entity class,
-translation, hypothesis, or language-affiliation claim.
+report, not a new semantic-frame overlay. The current semantic edition/interface
+is the later
+[`R684 typed opaque frontier`](R684_TYPED_OPAQUE_FRONTIER.md), validated by its
+closed
+[`schema`](schemas/r684_semantic_frame_v3_frontier.schema.json). The latest
+standalone calibration is
+[`R685 site-conditioned support recalibration`](R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md),
+validated by its closed
+[`schema`](schemas/r685_site_conditioned_support_recalibration.schema.json).
+R683 remains the orthography-preserving companion and changes no transcription,
+reading, sign value, gloss, entity class, translation, hypothesis, or
+language-affiliation claim.
 
 The result has two deliberately separate parts:
 
