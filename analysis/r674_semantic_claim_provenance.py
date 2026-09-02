@@ -234,7 +234,7 @@ def evaluate() -> tuple[dict[str, Any], list[dict[str, str]]]:
             "baseline": baseline_meta,
             "r664_alignment": alignment_meta,
             "r665_generator": {
-                "path": str(R665_SCRIPT.relative_to(REPO)),
+                "path": R665_SCRIPT.relative_to(REPO).as_posix(),
                 "byte_sha256": sha256_file(R665_SCRIPT),
                 "schema_version": R665.SCHEMA_VERSION,
             },

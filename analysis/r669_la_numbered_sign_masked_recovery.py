@@ -1150,7 +1150,7 @@ def main() -> None:
 
     OUT_JSON.parent.mkdir(parents=True, exist_ok=True)
     OUT_JSON.write_text(
-        json.dumps(payload, indent=2, sort_keys=True) + "\n", encoding="utf-8"
+        json.dumps(payload, indent=2, sort_keys=True) + "\n", encoding="utf-8", newline="\n"
     )
     write_tsv(inventory, records)
 
@@ -1216,7 +1216,7 @@ def main() -> None:
             f"  {OUT_TSV.relative_to(REPO)}",
         ]
     )
-    OUT_TEXT.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    OUT_TEXT.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
     print("\n".join(lines))
 
 

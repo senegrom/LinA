@@ -103,8 +103,8 @@ class MaskedRoleClassifierTests(unittest.TestCase):
         self.assertTrue(all(path.is_absolute() for path in declared))
         self.assertTrue(all(self.round.REPO in path.parents for path in declared))
         original_cwd = Path.cwd()
-        try:
-            with tempfile.TemporaryDirectory() as temporary:
+        with tempfile.TemporaryDirectory() as temporary:
+            try:
                 os.chdir(temporary)
                 self.assertEqual(
                     len(
@@ -120,8 +120,9 @@ class MaskedRoleClassifierTests(unittest.TestCase):
                     )["clean_core_count"],
                     93,
                 )
-        finally:
-            os.chdir(original_cwd)
+            finally:
+                # leave the directory before TemporaryDirectory removes it (Windows)
+                os.chdir(original_cwd)
 
     def test_grouped_folds_have_no_physical_object_leakage(self):
         folds = self.round.deterministic_group_folds(self.calibration)

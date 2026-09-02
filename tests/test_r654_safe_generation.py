@@ -75,7 +75,10 @@ class R654SafeGenerationTests(unittest.TestCase):
             target = Path(tmp) / "target"
             target.mkdir()
             link = Path(tmp) / "link"
-            link.symlink_to(target, target_is_directory=True)
+            try:
+                link.symlink_to(target, target_is_directory=True)
+            except OSError as exc:  # Windows without the symlink privilege
+                self.skipTest(f"symlink creation unavailable: {exc}")
             with self.assertRaisesRegex(ValueError, "symlink component"):
                 r654.configure_artifact_root(link)
 
@@ -88,7 +91,10 @@ class R654SafeGenerationTests(unittest.TestCase):
                     root = r654.configure_artifact_root(Path(tmp))
                     alias = root / "CORPUS_TRANSLATION.md"
                     if alias_kind == "symlink":
-                        alias.symlink_to(r654.CANONICAL_FLAGSHIP)
+                        try:
+                            alias.symlink_to(r654.CANONICAL_FLAGSHIP)
+                        except OSError as exc:  # Windows without the symlink privilege
+                            self.skipTest(f"symlink creation unavailable: {exc}")
                     else:
                         os.link(r654.CANONICAL_FLAGSHIP, alias)
                     old_unsafe = r654._unsafe_generate

@@ -17,11 +17,13 @@ _spec.loader.exec_module(r668)
 
 
 class R668LinearBCalibrationTests(unittest.TestCase):
+    # Pinned to the canonical committed bytes (LF; enforced by .gitattributes -text).
+    # Earlier pins were taken from a non-canonical checkout and could not pass on a clean clone.
     EXPECTED_HASHES = {
-        "A_lexicon": "ecf9e402677c5835e1814efb6c67c2fd475d3b9bbec1d3e527a23c2d45a37041",
-        "A_names": "adecd2b0ea91353840c15378de90117b01451884416b8d9b522869fe101fa3d0",
-        "B_lexicon": "1722773feb2fa96e6425ee2b87d6392c3df38589e8c579b534aad57f4036a8d2",
-        "B_names": "87d0f4ff0750e3ea5c0490635addafcf62d558c6630b629c4f4457a9ddfc5665",
+        "A_lexicon": "7259f2c11c6db17fc57be880f6b33269f0a9d20da499beadb400154c994ca768",
+        "A_names": "7292aa9065bff433fa01660974f1c32bee10b4acbde92b61b42d1b67e6a44391",
+        "B_lexicon": "797fc72d44578fa3c6e21c3191cbf3514a929e563cfc7177c8941902330efdcf",
+        "B_names": "047dffdb7c95a2907e71b24909c055fc3cb07773ea0029a33d573aefee528279",
     }
 
     def test_input_hash_anchors(self) -> None:

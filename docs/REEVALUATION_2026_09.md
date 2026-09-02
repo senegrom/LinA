@@ -49,8 +49,13 @@ real results and none of them is touched by anything below.
 derived compilation (R679: adverse-locus overlap 77 vs 28.6 expected,
 p = 0.0001), the GORILA-errata layer was compiled rather than inspected, and
 R682 is a defensible zero-promotion interface. It changed **no claim**, added
-roughly 700k lines of artefacts, and shipped hash gates that break on Windows
-checkouts and tests that regenerate tracked files (fixed in the R687 commit).
+roughly 700k lines of artefacts, and shipped a test layer that only passed on
+the machine that wrote it: on a Windows checkout every SHA-256 gate failed
+(CRLF worktree copies; pins taken from a checkout with an extra trailing
+newline), rebuilt reports differed by path separators, and tests regenerated
+tracked outputs — 198 tests, 5 failures, 12 errors before the hygiene commits
+that follow R691. None of this touched the science; all of it touched the
+reproducibility the science is supposed to rest on.
 
 ---
 

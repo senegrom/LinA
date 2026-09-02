@@ -12,3 +12,13 @@ data/lineara.xyz/inscriptions.json -text
 data/external/zolden/*.tsv -text
 reports/r668/lb_masked_value_calibration.json -text
 analysis/r668_lb_masked_value_calibration.py -text
+# Hash-pinned by later rounds (R676 pins the R664 report and the R665 script; R684 pins the R682 edition)
+reports/r664/source_critical_alignment.json -text
+analysis/r665_semantic_frame_edition.py -text
+# Reports and schemas read (and hashed) by later rounds; keep byte-exact on every platform
+reports/r678/*.json -text
+reports/r681/*.json -text
+reports/r681/*.tsv -text
+reports/r682/*.json -text
+reports/r682/*.tsv -text
+docs/schemas/*.json -text

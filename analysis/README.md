@@ -135,6 +135,18 @@ and validated by the closed
 Its fail-closed status is `SITE_OR_SUPPORT_SENSITIVE_DEPLOYMENT_ABSTAIN`.
 Neither R683, R685, nor R686 supersedes R684 or promotes a claim.
 
+R687–R691 are the September 2026 reevaluation rounds
+([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)):
+R687 tests the LB-transferred syllabary values against Linear A's own
+minimal-pair alternations (Linear B as positive control); R690 tests whether
+the word-final vowel oppositions carry an inflectional signature; R688
+power-audits the negative reading batteries R508/R518/R519 and R625–R628 and
+relabels their headlines untested-by-construction; R689 and R691 open and
+close an alternation-based route to consonant-series hypotheses for unvalued
+signs (R689 failed its Linear B control; R691's corrected likelihood shows the
+route carries no series information once sign frequency is conditioned on).
+None assigns a value, promotes a reading, or bears on affiliation.
+
 ## Cretan Hieroglyphic legacy guard
 
 The unnumbered `cretan_hieroglyphic*` files are retained as historical research
