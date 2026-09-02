@@ -54,8 +54,18 @@ the machine that wrote it: on a Windows checkout every SHA-256 gate failed
 (CRLF worktree copies; pins taken from a checkout with an extra trailing
 newline), rebuilt reports differed by path separators, and tests regenerated
 tracked outputs — 198 tests, 5 failures, 12 errors before the hygiene commits
-that follow R691. None of this touched the science; all of it touched the
-reproducibility the science is supposed to rest on.
+that follow R691, and 205 tests, 3 failures, 10 errors after them. The
+residual has one root cause, left for the authors of that chain to fix:
+`cb3353…` is R665's *normalized-JSON* hash of the corpus baseline
+(re-serialise with `indent=2`, append a newline) — a legitimate
+content-level identifier, and the one the provenance docs cite — but
+R670 and R677–R686 copied that value into **raw-byte** pins, and the
+committed corpus blob (`630abcd…`, no trailing newline) can never satisfy
+them on a clean clone. Either those rounds hash the baseline the R665 way
+or they re-pin to the blob and regenerate their reports; both are
+mechanical, and neither changes a number. None of this touched the
+science; all of it touched the reproducibility the science is supposed to
+rest on.
 
 ---
 
