@@ -1,0 +1,250 @@
+# Reevaluation, September 2026 — a ground-up reassessment of the programme
+
+*Written 2026-09-01/02 as a deliberate fresh-eyes pass over the whole programme:
+what is actually established, what was assumed, where the methodology has
+been self-defeating, and which compute-bound experiments remain. It cites only
+committed rounds and two new ones (R687, R688) built for this pass. It changes
+no baseline; every consequence is an overlay or a relabelling.*
+
+---
+
+## 0. Verdict in one paragraph
+
+The programme's **positive** descriptive claims survive re-derivation. Its
+**negative** claims do not survive as stated — not because any rejected reading
+is right, but because the instruments that rejected them could not have
+returned a positive in the region where most proposed readings live (two
+syllables, common nouns, small-count affixes). Two things were never done in
+680 rounds: the syllabary scaffold was never tested against Linear A's own
+alternations, and no negative battery was ever run against a positive control.
+R687 does the first (the transferred consonant series are internally supported,
+with Linear B as control); R688 does the second (the reading batteries have
+zero power at two syllables and reject accepted anchors). The last twenty-odd
+rounds (R664–R686) changed no scientific claim. And the roadmap's statement
+that "none of the open items is compute-bound" is false: §3 lists five.
+
+---
+
+## 1. What actually stands (re-derived, not recalled)
+
+**Coverage arithmetic (R572, R559).** "The role of ~84% of tokens is understood,
+the value of ~16% is read" decodes as: of 3,591 lexical tokens, READ = 570
+(15.9%), FUNCTION = 2,446 (68.1%), OPAQUE = 575 (16.0%). READ means standard
+scholarly readings only, and the 81 read word-types collapse to about 28
+distinct meanings (14 lexical — total-words, secure toponyms, cult titles — plus
+14 commodity classes). Numerals are a separate class (1,675 tokens, 31.8% of
+all content). "95.5% is formula, names and numbers" is 100 − 4.5%, the
+open-and-opaque residue; after R572's reclassification it is 210 tokens
+(3.99%), and R646's quality typing leaves **93 clean tokens = 1.77%**, of which
+84 carry a numbered sign. These numbers reproduce from the committed scripts.
+
+**The structural layer.** Entry template PN < CLF < COM < NUM (R485, 99.3%
+held-out); KU-RO closure 61.5% with a one-sided damage bound [61.5, 80]
+(R459/R489); libation slot order C = 1.0 on 16 inscriptions (R462); fractions:
+J = ½ pinned by an undamaged closure (R468), ⅛ additivity-dependent, ¼ and
+3/20 at N = 1 (R507), all correction-robust (R639). These are the programme's
+real results and none of them is touched by anything below.
+
+**The source-criticism arc (R664–R686).** Correct in substance: Zolden is a
+derived compilation (R679: adverse-locus overlap 77 vs 28.6 expected,
+p = 0.0001), the GORILA-errata layer was compiled rather than inspected, and
+R682 is a defensible zero-promotion interface. It changed **no claim**, added
+roughly 700k lines of artefacts, and shipped hash gates that break on Windows
+checkouts and tests that regenerate tracked files (fixed in the R687 commit).
+
+---
+
+## 2. Where the inherited framing was wrong or overstated
+
+### 2.1 The negative reading batteries had no power where it mattered (R688)
+
+R508 ("0/26 Linear B transfers"), R518 ("0/25 theonym/semantic readings") and
+R519 ("0/18 operator etymologies") are cited throughout the programme as
+"tested and failed". A source-level audit (Explore pass, then R688) finds:
+
+- **Eleven of R508's 26 and eleven of R518's 25 items have no comparand** —
+  they were never tested, only counted.
+- **Two-syllable candidates cannot pass by construction.** R508's own pooled
+  strict null at n = 2 is 0.053 with an expected chance-hit count of 1.000, so
+  the `pool_strict < 0.05` and `E[chance] < 1` gates fail automatically; R519
+  requires n ≥ 3 outright, and three of its four operators are two-syllable.
+  **KU-RO strict-matches *kullu and is rejected on length alone** (R519's own
+  lines say so). A strict match at n = 2 has a null match rate of roughly 5%
+  and remains unadjudicated either way — the point is that the battery could
+  not adjudicate it.
+- **Category gates foreclose common nouns**: R508's `cat == NAME` gate makes
+  every COMMON-category candidate unpassable a priori.
+- **R627's Benjamini–Hochberg correction over 100 tests returned q = 1 for
+  every affix**; R628 tested zero candidates ("Recurring candidate types
+  tested: 0") — a vacuous null cited as a negative.
+- **No positive control was ever run** on any of these instruments. The
+  known-script positive control (R668) arrived 150 rounds later and was never
+  retrofitted.
+
+R688 makes this reproducible: a gate-passability census per candidate, power
+curves P(pass | true reading, n) for n = 2..6, and the accepted toponym
+anchors pushed through R508's own stack as positive controls. Its numbers are
+in `analysis/r688_reading_battery_power_audit_results.txt`.
+
+**Consequence.** "0/25 semantic readings fail their null" must be re-labelled
+"k substantively testable, m untestable by construction, 0 pass". The
+programme's *policy* of removing value-semantic glosses (the 88 legacy glosses
+neutralised at R654) still stands — on the honest basis that they are
+unsupported speculation — but **not** on the basis that they were tested and
+failed. JA-SA-SA-RA-ME ≠ Asherah is a genuine no-match at five syllables and
+survives; the blanket "the r518 class fails" does not.
+
+### 2.2 The syllabary scaffold was assumed, never tested internally (R687)
+
+Every reading in the programme runs through consonant/vowel values transferred
+from Linear B (R486). That transfer had been calibrated cross-script (R683:
+exact LA↔LB homography under label permutation, 13 vs 2.44, p = 2e-5) but never
+tested against **Linear A's own alternations**: do the script's minimal pairs
+(word types differing in one sign) respect the grid?
+
+R687 enumerates 723 minimal pairs among 616 undamaged syllabic word types
+(561 classifiable under plain CV/V labels), classifies each differing sign
+pair as same-consonant / same-vowel / neither, and permutes the sign→label map
+10,000 times (pair structure fixed). Linear B (3,714 word types, 11,906 pairs)
+runs through the identical pipeline as the positive control.
+
+| statistic | Linear A | Linear B (control) |
+|---|---|---|
+| same-consonant, all positions | 57 vs 30.9 null, ratio 1.85, p = 0.0001 | 1,164 vs 686, ratio 1.70, p = 0.0001 |
+| same-consonant, word-final | 34 vs 16.8, ratio 2.02, p = 0.0003 | 528 vs 294, ratio 1.80, p = 0.0001 |
+| same-consonant under within-vowel-class null | ratio 1.97, p = 0.0001 | ratio 1.76, p = 0.0001 |
+| same-vowel under within-series null | ratio 1.26, p = 0.0024 | ratio 1.24, p = 0.0001 |
+| length ≥ 3 stratum | ratio 2.46, p = 0.0078 | ratio 2.38, p = 0.0001 |
+| types attested ≥ 2 only | ratio 2.67, p = 0.011 | — |
+| leave-one-sign-pair-out worst case | drop RA~RO → p = 0.0007 | — |
+
+Linear A's effect sizes **match or exceed Linear B's own**. The alternating
+word-final pairs are the familiar sets — KI-RO/KI-RA/KI-RU, KU-RO/KU-RA,
+A-DA/A-DE/A-DU, A-JA/A-JE/A-JU, DA-TA-RA/DA-TA-RE, JA-SA-SA-RA-ME/-MA — and
+the R series alone contributes 14 of the 57 same-consonant pairs.
+
+The pre-registered verdict is nevertheless **UNDERPOWERED_OR_NULL**, because
+the rule also demanded that both halves of a site split (HT-only vs non-HT-only
+word types) replicate at p < 0.05, and at 184 and 93 pairs they land at
+p = 0.14 and 0.08 — directionally consistent, individually underpowered. The
+rule was written before the run and is not relaxed after it; the split was a
+poor power choice and is recorded as such. What the primary endpoints say,
+recorded but not promoted: the transferred **consonant series are not
+arbitrary** relative to Linear A's own alternation structure, and Linear A has
+**word-final vowel alternation** at Linear B's rate — morphology or orthographic
+variation, undecidable here. This is the first aggregate language-level
+structural signal since terminal -JE (R625), and it is exactly the kind of
+signal the paradigm gates could not see, because they demanded that individual
+endings pass conjunctive gates with Benjamini–Hochberg over a hundred tests.
+
+### 2.3 "Independent" needs two words, not one
+
+There is one Linear A corpus. Nothing can be data-independent of it short of
+new epigraphy. R679 rightly retired "independent epigraphic witness" for
+Zolden's tables; but the same commit demoted R640's *analysis* convergence
+(a vowel-onset bias reproduced by different code on the same data) to
+"dependent computational convergence", as if analysis-independence were worth
+nothing. It is worth exactly what replication on the only corpus can ever be
+worth. Proposed vocabulary: **WITNESS-INDEPENDENT** (new transcription, plate,
+or object) versus **ANALYSIS-INDEPENDENT** (different code, same data). Both
+are reported; neither is oversold or dismissed.
+
+### 2.4 The burden of proof is asymmetric
+
+The programme demands everything of a positive (conjunctive gates, held-out
+folds, site replication, BH across families, n ≥ 3) and nothing of a negative
+(no positive control, no power statement, vacuous denominators counted as
+failures). That asymmetry is a ratchet that can only ever un-know things; it
+is the structural reason the programme now consists of un-hardening rounds.
+Both errors are errors. **Proposed standing rule: no negative result is
+citable without a positive control** — the R668 standard applied everywhere,
+retroactively (R688) and prospectively.
+
+### 2.5 The dialogue experiment
+
+The parallel agent's quarantine (`experiments/linear_a_dialogue/CLAIM_AUDIT.md`)
+was verified mechanically and accepted in full, including the withdrawal of my
+own onset-harmonisation observation (LA1's pericope is a one-cut splice of two
+teaching blocks). The lesson generalises to §2.4: coin-flip nulls for positives
+were as wrong there as face-value negatives are here. Recommendation: the
+experiment is an AI-evaluation project with no bearing on the script; spin it
+out or close it. Condition E (invented operators, 4/4 exact hidden values) is
+the one design worth carrying into any successor.
+
+### 2.6 The marginal value of the recent arc is near zero
+
+R664–R686: 25 rounds, zero claim changes, one interface endpoint (R682) that
+is already declared. Provenance work has reached its asymptote on the public
+corpus. Further rounds of that kind should wait for new data (RILA-S1,
+plates, drawings) rather than re-typing the same 3,913 lines.
+
+---
+
+## 3. New compute-bound approaches (the roadmap said none existed)
+
+**A. Retrofit positive controls to every negative** (R688 for the reading
+batteries; next: planted paradigms for R625–R628, planted theonym-like
+distributions for R518). Any instrument that fails its positive control has its
+negatives relabelled UNTESTED, not FAILED.
+
+**B. Series prediction for unvalued signs from alternation partners (proposed
+R689).** R669's context-similarity method abstained on all 22 eligible numbered
+signs. R687 opens a second, independent route: a numbered sign that stands in a
+minimal pair with a known sign in word-final position (X ~ -RA) inherits a
+*series hypothesis* from the alternation, the Kober-triplet logic applied to
+the masked-sign problem. Calibrate on Linear B by masking known signs and
+predicting their series from partners; then apply to the numbered signs. Weak
+per sign, but it is a value-adjacent signal the programme does not have.
+
+**C. The vowel-opposition signature (R690, run).** Inflecting languages
+alternate specific vowels (Linear B: -o/-a/-e). Among R687's same-consonant
+word-final pairs, is the distribution of vowel oppositions (A~E, A~U, A~O, …)
+non-uniform beyond what the label map predicts, and more concentrated than in
+non-final position? **Result: ORTHOGRAPHIC_VARIATION_FAVOURED.** Linear A's 34
+word-final oppositions are flat (G-statistic p = 0.65 under the within-series
+null; top-two concentration 0.32 against a null mean of 0.37; non-final is if
+anything more concentrated, 0.44), while Linear B's 528 are sharply structured
+(A~O alone 181 of 528, the Greek -a/-o opposition; concentration 0.50 vs 0.35,
+p = 0.0001). A post-hoc power check — sampling 34 oppositions from Linear B's
+own distribution — detects an LB-strength signature 86% of the time, so the
+flat result is informative for that effect size and uninformative for subtler
+ones. Reading: Linear A's word-final alternation preserves consonant series
+(R687) but prefers no vowel opposition; on present evidence it looks like free
+final-vowel variation (orthographic, or a morphology with many evenly used
+vowel-final endings), not a Greek-style two-way opposition. No case, number,
+or function is named.
+
+**D. Linear B as the effect-size reference for every structural instrument.**
+The LB lexicon is now in-repo. Every Linear A orthographic statistic — the OCP
+deficit (R528), phonotactic signatures, alternation and standardisation rates
+(R538) — should carry its Linear B counterpart as a known-inflecting-language
+reference point. R687 already shows LA ≈ LB on alternation structure.
+
+**E. Palaeographic scribe clustering** from SigLA drawings (research use under
+CC BY-NC-SA; assets never committed) — a change of object that the public
+corpus supports and no round has attempted.
+
+**What not to do.** Neural decipherment against a panel of candidate languages
+is not blocked by the stdlib rule; it is blocked by the data. At ~7,000 signs
+with every candidate failing at the lexical level, the expected yield is nil.
+Keep the door open with an annex policy (pinned environment, separate
+directory, never part of the frozen baseline) rather than a ban.
+
+---
+
+## 4. Recommendations, in order
+
+1. Adopt the positive-control rule (§2.4). Relabel the negatives in
+   `FINDINGS.md` and the paper by overlay, never by rewriting history.
+2. Run R689 (R690 is run: orthographic variation favoured at 86% power for an
+   LB-strength signature). Both are cheap, pre-registered, Linear-B-calibrated.
+3. Declare R682 the provenance endpoint and stop provenance rounds until new
+   data arrives.
+4. Test hygiene: tests must not regenerate tracked outputs; hash-compared
+   outputs must not embed runtime version strings; hash-gated inputs carry
+   `-text` attributes (done for R668/R669 in the R687 commit).
+5. Adopt the WITNESS-/ANALYSIS-INDEPENDENT vocabulary (§2.3).
+6. Spin out or close the dialogue experiment.
+
+*Nothing in this document assigns a value to a sign, promotes a reading, or
+bears on language affiliation. Its claims are about instruments.*

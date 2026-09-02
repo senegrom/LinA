@@ -1,0 +1,230 @@
+{
+  "round": "r690",
+  "seed": 69020260902,
+  "permutations": 10000,
+  "linear_a": {
+    "la_final": {
+      "n_pairs": 34,
+      "observed": {
+        "A~E": 4,
+        "A~I": 5,
+        "A~O": 4,
+        "A~U": 6,
+        "E~I": 4,
+        "E~O": 1,
+        "E~U": 4,
+        "I~O": 0,
+        "I~U": 3,
+        "O~U": 3
+      },
+      "null_mean": {
+        "A~E": 4.38,
+        "A~I": 3.538,
+        "A~O": 2.357,
+        "A~U": 5.544,
+        "E~I": 3.361,
+        "E~O": 2.191,
+        "E~U": 4.369,
+        "I~O": 2.374,
+        "I~U": 3.532,
+        "O~U": 2.353
+      },
+      "g_obs": 7.505694178895434,
+      "p_g": 0.65003499650035,
+      "concentration_top2": 0.3235294117647059,
+      "concentration_null_mean": 0.3685235294117647,
+      "concentration_null_p95": 0.47058823529411764,
+      "p_concentration": 0.8899110088991101
+    },
+    "la_nonfinal": {
+      "n_pairs": 23,
+      "observed": {
+        "A~E": 3,
+        "A~I": 5,
+        "A~O": 1,
+        "A~U": 5,
+        "E~I": 1,
+        "E~O": 0,
+        "E~U": 2,
+        "I~O": 2,
+        "I~U": 4,
+        "O~U": 0
+      },
+      "null_mean": {
+        "A~E": 3.562,
+        "A~I": 2.563,
+        "A~O": 1.754,
+        "A~U": 2.918,
+        "E~I": 2.217,
+        "E~O": 1.401,
+        "E~U": 2.586,
+        "I~O": 1.723,
+        "I~U": 2.554,
+        "O~U": 1.721
+      },
+      "g_obs": 11.478039591761084,
+      "p_g": 0.3702629737026297,
+      "concentration_top2": 0.43478260869565216,
+      "concentration_null_mean": 0.39490434782608697,
+      "concentration_null_p95": 0.4782608695652174,
+      "p_concentration": 0.35176482351764826
+    }
+  },
+  "linear_b": {
+    "lb_final": {
+      "n_pairs": 528,
+      "observed": {
+        "A~E": 74,
+        "A~I": 37,
+        "A~O": 181,
+        "A~U": 16,
+        "E~I": 29,
+        "E~O": 81,
+        "E~U": 10,
+        "I~O": 57,
+        "I~U": 15,
+        "O~U": 28
+      },
+      "null_mean": {
+        "A~E": 63.335,
+        "A~I": 60.642,
+        "A~O": 63.168,
+        "A~U": 39.004,
+        "E~I": 60.44,
+        "E~O": 63.084,
+        "E~U": 39.108,
+        "I~O": 60.93,
+        "I~U": 39.061,
+        "O~U": 39.229
+      },
+      "g_obs": 254.46835170816163,
+      "p_g": 9.999000099990002e-05,
+      "concentration_top2": 0.4962121212121212,
+      "concentration_null_mean": 0.34718617424242426,
+      "concentration_null_p95": 0.4071969696969697,
+      "p_concentration": 9.999000099990002e-05
+    },
+    "lb_nonfinal": {
+      "n_pairs": 636,
+      "observed": {
+        "A~E": 104,
+        "A~I": 83,
+        "A~O": 93,
+        "A~U": 60,
+        "E~I": 72,
+        "E~O": 72,
+        "E~U": 39,
+        "I~O": 49,
+        "I~U": 23,
+        "O~U": 41
+      },
+      "null_mean": {
+        "A~E": 67.079,
+        "A~I": 66.664,
+        "A~O": 66.825,
+        "A~U": 58.65,
+        "E~I": 66.807,
+        "E~O": 67.006,
+        "E~U": 58.769,
+        "I~O": 66.818,
+        "I~U": 58.82,
+        "O~U": 58.562
+      },
+      "g_obs": 78.12736025475539,
+      "p_g": 0.00019998000199980003,
+      "concentration_top2": 0.30974842767295596,
+      "concentration_null_mean": 0.2538836477987421,
+      "concentration_null_p95": 0.2830188679245283,
+      "p_concentration": 0.0012998700129987
+    }
+  },
+  "frequency_expectation": {
+    "la_final": {
+      "A~E": 5.11,
+      "A~I": 4.65,
+      "A~O": 2.32,
+      "A~U": 5.58,
+      "E~I": 3.41,
+      "E~O": 1.7,
+      "E~U": 4.09,
+      "I~O": 1.55,
+      "I~U": 3.72,
+      "O~U": 1.86
+    },
+    "lb_final": {
+      "A~E": 58.17,
+      "A~I": 58.17,
+      "A~O": 58.17,
+      "A~U": 44.75,
+      "E~I": 58.17,
+      "E~O": 58.17,
+      "E~U": 44.75,
+      "I~O": 58.17,
+      "I~U": 44.75,
+      "O~U": 44.75
+    }
+  },
+  "per_series_la_final": {
+    "R": {
+      "A~E": 1,
+      "E~O": 1,
+      "A~O": 4,
+      "O~U": 2,
+      "A~U": 2,
+      "E~U": 1,
+      "I~U": 1
+    },
+    "T": {
+      "E~I": 2,
+      "A~I": 1,
+      "E~U": 1
+    },
+    "K": {
+      "I~U": 2,
+      "A~I": 1,
+      "A~U": 1,
+      "E~I": 1
+    },
+    "Z": {
+      "A~U": 1
+    },
+    "S": {
+      "E~I": 1,
+      "A~I": 1
+    },
+    "D": {
+      "A~U": 1,
+      "E~U": 1,
+      "A~E": 1
+    },
+    "J": {
+      "A~U": 1,
+      "E~U": 1,
+      "A~E": 1
+    },
+    "M": {
+      "A~I": 1,
+      "A~E": 1
+    },
+    "P": {
+      "A~I": 1
+    },
+    "(vowel-only)": {
+      "O~U": 1
+    }
+  },
+  "verdict": "ORTHOGRAPHIC_VARIATION_FAVOURED",
+  "gates": {
+    "power_n_final": 34,
+    "power_ok": true,
+    "p1": 0.65003499650035,
+    "s1_concentration_final_gt_nonfinal": false,
+    "s2_lb_control_pass": true
+  },
+  "post_hoc_power_lb_strength": 0.8586,
+  "input_hashes": {
+    "corpus": "630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4",
+    "lb_lexicon": "7259f2c11c6db17fc57be880f6b33269f0a9d20da499beadb400154c994ca768",
+    "r687_module": "f666f490f7fdb694c856ba32ff83a2af7979f5127cfe66f7e1618add7ca465b4"
+  }
+}
