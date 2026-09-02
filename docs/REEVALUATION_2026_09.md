@@ -81,10 +81,34 @@ R519 ("0/18 operator etymologies") are cited throughout the programme as
   known-script positive control (R668) arrived 150 rounds later and was never
   retrofitted.
 
-R688 makes this reproducible: a gate-passability census per candidate, power
+R688 makes this reproducible — a gate-passability census per candidate, power
 curves P(pass | true reading, n) for n = 2..6, and the accepted toponym
-anchors pushed through R508's own stack as positive controls. Its numbers are
-in `analysis/r688_reading_battery_power_audit_results.txt`.
+anchors pushed through R508's own stack as positive controls — and corrects
+one detail of the reading above: R508's seventh gate is *labelled*
+`E[chance] < 1` but implemented as P(≥1 chance hit) < 1, which never bites;
+the two-syllable dead zone comes from `length ≥ 3` and the pooled null alone
+(under R421's original expected-count definition n = 3 would be dead too). The
+corrected headlines:
+
+| battery | reported | corrected | of which |
+|---|---|---|---|
+| R508 | 0 / 26 | **0 of 4 substantively testable** | 11 no comparand, 2 unpassable length, 6 unpassable category, 3 matched-but-gated |
+| R518 | 0 / 25 | **0 of 3 substantively testable** | 11 no comparand, 1 length, 8 category, 2 matched-but-gated |
+| R519 | 0 / 18 | **0 of 2 substantively testable** | 9 unpassable length, 3 category, 4 matched-but-gated |
+| R627 | 0 / 100 affixes | 60 of 100 could have passed alone under a perfect signal (87 jointly); 40 could never pass | small-count affixes |
+| R628 | "no word passes" | 0 of 0 tested | vacuous |
+
+Power: P(pass | true reading) is **0.000 at n = 2 for all three batteries and
+1.000 at n = 3..6** — the instruments are blind at two syllables and fully
+powered above. Positive controls: PA-I-TO, SE-TO-I-JA and SU-KI-RI-TA pass
+R508's as-implemented stack (the instrument is not absurd, just blind where
+most proposals live); R518's non-circularity gate rejects every exact
+homograph, the accepted anchors included — under that stack no exact-homograph
+reading could ever pass. The four substantive R508 failures (KU-NI-SU ~
+ko-no-so, A-RI-NI-TA ~ a-mi-ni-so, DA-RI-DA ~ ti-ri-to, PA-JA-RE ~ pa-ja-wo)
+are genuine no-matches and stand. Verdict:
+NEGATIVE_BATTERIES_UNDERPOWERED_RELABEL_AS_UNTESTED
+(`analysis/r688_reading_battery_power_audit_results.txt`).
 
 **Consequence.** "0/25 semantic readings fail their null" must be re-labelled
 "k substantively testable, m untestable by construction, 0 pass". The
@@ -136,6 +160,10 @@ variation, undecidable here. This is the first aggregate language-level
 structural signal since terminal -JE (R625), and it is exactly the kind of
 signal the paradigm gates could not see, because they demanded that individual
 endings pass conjunctive gates with Benjamini–Hochberg over a hundred tests.
+R691 (§3B) then locates the mechanism: the enrichment is carried by the
+concentration of alternation-prone signs in a few series, not by pair-level
+preservation beyond sign frequency — read "the labels are not arbitrary", not
+"each alternation keeps its consonant".
 
 ### 2.3 "Independent" needs two words, not one
 
@@ -187,14 +215,27 @@ batteries; next: planted paradigms for R625–R628, planted theonym-like
 distributions for R518). Any instrument that fails its positive control has its
 negatives relabelled UNTESTED, not FAILED.
 
-**B. Series prediction for unvalued signs from alternation partners (proposed
-R689).** R669's context-similarity method abstained on all 22 eligible numbered
-signs. R687 opens a second, independent route: a numbered sign that stands in a
-minimal pair with a known sign in word-final position (X ~ -RA) inherits a
-*series hypothesis* from the alternation, the Kober-triplet logic applied to
-the masked-sign problem. Calibrate on Linear B by masking known signs and
-predicting their series from partners; then apply to the numbered signs. Weak
-per sign, but it is a value-adjacent signal the programme does not have.
+**B. Series prediction for unvalued signs from alternation partners (R689,
+R691 — run; route closed).** R669's context-similarity method abstained on all
+22 eligible numbered signs. R687 seemed to open a second route: a numbered sign
+that alternates with known signs inherits a *series hypothesis* from its
+partners, the Kober-triplet logic applied to the masked-sign problem. It was
+built with a Linear B positive control and the control did its job twice.
+R689's first model failed it (accuracy 0.15). R691 iterated the likelihood on
+Linear B only — three model versions, all disclosed in its header — and the
+final tilt model exposes why the route is dead: once the partner distribution
+is conditioned on *which signs alternate frequently*, the additional
+same-series tilt is **rho = 1.02 in Linear A and 1.13 in Linear B**. A sign's
+partners carry almost no information about its own series in either script;
+Linear B manages 5 predictions in 62 (4 correct, 92% abstention), Linear A
+none, and the numbered signs would need 150–380 more partners each. Verdict
+CONTROL_FAIL, corroborating R669 from an independent direction. The lesson
+feeds back into §2.2: R687's enrichment is real, but its mechanism is that the
+signs which alternate most are concentrated in a few Linear B consonant series
+(R and K contribute 25 of 57 same-series pairs) — series-level concentration
+of alternation-prone signs, not pair-by-pair series preservation beyond
+frequency. That is still evidence the labels are not arbitrary; it is not a
+lever on individual unvalued signs.
 
 **C. The vowel-opposition signature (R690, run).** Inflecting languages
 alternate specific vowels (Linear B: -o/-a/-e). Among R687's same-consonant
@@ -236,8 +277,9 @@ directory, never part of the frozen baseline) rather than a ban.
 
 1. Adopt the positive-control rule (§2.4). Relabel the negatives in
    `FINDINGS.md` and the paper by overlay, never by rewriting history.
-2. Run R689 (R690 is run: orthographic variation favoured at 86% power for an
-   LB-strength signature). Both are cheap, pre-registered, Linear-B-calibrated.
+2. R689/R691 and R690 are run: the alternation route to series values is
+   closed (rho ≈ 1), and orthographic variation is favoured at 86% power for an
+   LB-strength signature. The remaining compute-bound items are A, D and E.
 3. Declare R682 the provenance endpoint and stop provenance rounds until new
    data arrives.
 4. Test hygiene: tests must not regenerate tracked outputs; hash-compared

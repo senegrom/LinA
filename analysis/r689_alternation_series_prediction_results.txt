@@ -1,0 +1,236 @@
+==============================================================================
+R689 -- CONSONANT-SERIES HYPOTHESES FOR UNVALUED SIGNS FROM ALTERNATION PARTNERS
+==============================================================================
+
+CLAIM CEILING: a series hypothesis is a consonant CLASS, never a phonetic value;
+nothing is promoted. Series and vowel-class leans are separate outputs and must
+not be combined into a syllable. No reading, baseline, or affiliation claim.
+Seed=68920260902 (permutation cross-check only); T=0.60; bin gate LB>=0.80 & LA>=0.70
+with >=5 predictions per corpus per bin; control: LB non-abstained accuracy >=0.80
+and margin over the majority-series baseline >=0.20. Stdlib only; deterministic.
+
+CENSUS (R687 loaders; plain-sign set exactly as in R687)
+  Linear A: records=1721; word types=616; signs=112; plain=53 in 17 series; unlabelled=59 (in minimal pairs: 37); minimal pairs=723; labelled pairs=561
+  Linear A regex-quirk plain signs kept as in R687 (singleton series): AU->A, GRA->GR, NWA->NW, OLE->OL
+  Linear B: word types=3714; signs=64; plain=62 in 14 series; unlabelled=2 (a2, a3); minimal pairs=11906; labelled pairs=11587
+  Linear B regex-quirk plain signs kept as in R687: ai->A, au->A
+
+ENRICHMENT RATIOS (R687 method; exact-expectation nulls; full labelled sets)
+  LA  final     n=  306  same-cons obs=   34 exp=   16.88 r=2.015  | same-vowel obs=   71 exp(within-series)=   57.49 r=1.235
+  LA  nonfinal  n=  255  same-cons obs=   23 exp=   14.06 r=1.635  | same-vowel obs=   62 exp(within-series)=   47.82 r=1.297
+  LA  pooled    n=  561  same-cons obs=   57 exp=   30.94 r=1.842  | same-vowel obs=  133 exp(within-series)=  105.31 r=1.263
+  LA  stratified ratios in use: consonant=yes; vowel=yes  (rule: both strata >= 20 same-class pairs)
+  LB  final     n= 4956  same-cons obs=  528 exp=  293.53 r=1.799  | same-vowel obs= 1142 exp(within-series)=  896.55 r=1.274
+  LB  nonfinal  n= 6631  same-cons obs=  636 exp=  392.74 r=1.619  | same-vowel obs= 1459 exp(within-series)= 1202.35 r=1.213
+  LB  pooled    n=11587  same-cons obs= 1164 exp=  686.27 r=1.696  | same-vowel obs= 2601 exp(within-series)= 2098.90 r=1.239
+  LB  stratified ratios in use: consonant=yes; vowel=yes  (rule: both strata >= 20 same-class pairs)
+  permutation cross-check (2000 seeded permutations, pooled same-consonant null mean): LA analytic=30.94 MC=31.16; LB analytic=686.27 MC=686.62
+
+LEAVE-ONE-SIGN-OUT: LINEAR B (positive control, values known)
+  signs=62; predicted=48; abstained=14 (rate 0.226); top-1 overall=0.113; accuracy among non-abstained=0.146
+  abstention reasons: ABSTAIN_CONFLICTING_PARTNERS=13, ABSTAIN_TOO_FEW_PARTNERS=1
+  baselines: majority series D all=0.081 non-abstained=0.104; random uniform=0.071; random prior-weighted=0.074
+  calibration by posterior bin: 0.6-0.7 n=4 acc=0.250; 0.7-0.8 n=6 acc=0.000; 0.8-0.9 n=10 acc=0.200; 0.9-1.0 n=28 acc=0.143
+  singleton-series signs (unrecoverable by construction, counted as errors): 0
+  wrong series predictions: da(D->R 0.92), de(D->T 0.98), di(D->T 0.76), do(D->K 0.95), du(D->T 0.98), i(VOWEL->K 0.80), jo(J->T 1.00), ke(K->T 0.98), ko(K->T 1.00), ma(M->R 0.85), me(M->K 0.95), mi(M->R 0.79), mo(M->K 0.92), na(N->K 1.00), ne(N->T 0.97), no(N->T 1.00), nu(N->K 0.99), pa(P->K 0.75), pe(P->VOWEL 0.62), pi(P->T 0.73), po(P->K 1.00), qa(Q->K 0.86), qe(Q->T 0.94), qo(Q->T 0.64), ra(R->K 0.89), re(R->T 0.84), ro(R->T 1.00), ru(R->K 0.87), sa(S->T 1.00), si(S->T 1.00), so(S->R 0.73), su(S->VOWEL 0.91), ta(T->K 0.79), te(T->K 0.63), tu(T->K 0.94), u(VOWEL->W 1.00), we(W->VOWEL 1.00), wi(W->T 0.85), wo(W->R 1.00), za(Z->R 0.82), ze(Z->K 0.99)
+  vowel class (secondary): predicted=47; abstained=15; accuracy among non-abstained=0.128; top-1 overall=0.097; majority A non-abstained=0.234
+  vowel calibration by bin: 0.6-0.7 n=6 acc=0.167; 0.7-0.8 n=7 acc=0.286; 0.8-0.9 n=5 acc=0.000; 0.9-1.0 n=29 acc=0.103
+
+LEAVE-ONE-SIGN-OUT: LINEAR A plain signs (second calibration)
+  signs=53; predicted=9; abstained=44 (rate 0.830); top-1 overall=0.000; accuracy among non-abstained=0.000
+  abstention reasons: ABSTAIN_CONFLICTING_PARTNERS=39, ABSTAIN_TOO_FEW_PARTNERS=5
+  baselines: majority series K all=0.094 non-abstained=0.111; random uniform=0.059; random prior-weighted=0.073
+  calibration by posterior bin: 0.6-0.7 n=6 acc=0.000; 0.7-0.8 n=1 acc=0.000; 0.8-0.9 n=2 acc=0.000; 0.9-1.0 n=0 acc=n/a
+  singleton-series signs (unrecoverable by construction, counted as errors): 4
+  wrong series predictions: A(VOWEL->K 0.68), DI(D->R 0.64), JA(J->R 0.69), KA(K->T 0.67), PI(P->R 0.60), PO(P->R 0.63), SA(S->K 0.81), TA(T->R 0.83), TU(T->K 0.72)
+  vowel class (secondary): predicted=13; abstained=40; accuracy among non-abstained=0.154; top-1 overall=0.038; majority A non-abstained=0.154
+  vowel calibration by bin: 0.6-0.7 n=5 acc=0.000; 0.7-0.8 n=4 acc=0.500; 0.8-0.9 n=3 acc=0.000; 0.9-1.0 n=1 acc=0.000
+
+LINEAR B DIGIT-SUFFIXED SIGNS (unlabelled under the R687 regex; conventional class VOWEL; descriptive)
+  a2   partners= 196 top=VOWEL  posterior=0.998 PREDICT
+  a3   partners= 121 top=VOWEL  posterior=0.755 PREDICT
+
+BIN GATE (LB acc >= 0.80 & LA acc >= 0.70, each bin with >= 5 predictions)
+  series 0.6-0.7: LB n=  4 acc=0.250 | LA n=  6 acc=0.000 -> CLOSED
+  series 0.7-0.8: LB n=  6 acc=0.000 | LA n=  1 acc=0.000 -> CLOSED
+  series 0.8-0.9: LB n= 10 acc=0.200 | LA n=  2 acc=0.000 -> CLOSED
+  series 0.9-1.0: LB n= 28 acc=0.143 | LA n=  0 acc=n/a -> CLOSED
+  vowel  0.6-0.7: LB n=  6 acc=0.167 | LA n=  5 acc=0.000 -> CLOSED
+  vowel  0.7-0.8: LB n=  7 acc=0.286 | LA n=  4 acc=0.500 -> CLOSED
+  vowel  0.8-0.9: LB n=  5 acc=0.000 | LA n=  3 acc=0.000 -> CLOSED
+  vowel  0.9-1.0: LB n= 29 acc=0.103 | LA n=  1 acc=0.000 -> CLOSED
+CONTROL: LB non-abstained accuracy=0.146 (>= 0.80) and margin over majority baseline 0.042 (>= 0.20) -> FAIL
+
+APPLICATION: LINEAR A UNLABELLED SIGNS (59; # marks a word-final partner)
+  sign   pairs lab unl  partner series counts              top     post  decision                       R669  agree
+  *118       0   0   0                                     -       0.00  ABSTAIN_TOO_FEW_PARTNERS       K     -
+  *164       1   1   0  D:1                                D       0.12  ABSTAIN_TOO_FEW_PARTNERS       VOWEL 0
+  *188       7   6   1  VOWEL:3 N:1 R:1 Z:1                VOWEL   0.32  ABSTAIN_CONFLICTING_PARTNERS   VOWEL 1
+  *21F      10   7   3  Q:2 S:2 D:1 K:1 P:1                S       0.20  ABSTAIN_CONFLICTING_PARTNERS   R     0
+  *22F       0   0   0                                     -       0.00  ABSTAIN_TOO_FEW_PARTNERS       -     -
+  *28B       0   0   0                                     -       0.00  ABSTAIN_TOO_FEW_PARTNERS       VOWEL -
+  *301      12  10   2  K:3 N:2 T:2 Q:1 R:1 VOWEL:1        K       0.29  ABSTAIN_CONFLICTING_PARTNERS   M     0
+  *305      19  19   0  K:5 S:3 J:2 M:2 D:1 N:1 P:1 Q:1 R: K       0.45  ABSTAIN_CONFLICTING_PARTNERS   VOWEL 0
+  *306       6   6   0  D:2 M:1 R:1 S:1 T:1                D       0.18  ABSTAIN_CONFLICTING_PARTNERS   VOWEL 0
+  *307       2   2   0  J:1 T:1                            T       0.16  ABSTAIN_CONFLICTING_PARTNERS   -     -
+  *308       7   5   2  D:2 J:1 K:1 T:1                    D       0.21  ABSTAIN_CONFLICTING_PARTNERS   -     -
+  *309       0   0   0                                     -       0.00  ABSTAIN_TOO_FEW_PARTNERS       -     -
+  *309B      0   0   0                                     -       0.00  ABSTAIN_TOO_FEW_PARTNERS       -     -
+  *309C      0   0   0                                     -       0.00  ABSTAIN_TOO_FEW_PARTNERS       -     -
+  *310       0   0   0                                     -       0.00  ABSTAIN_TOO_FEW_PARTNERS       D     -
+  *312       4   4   0  OL:1 S:1 T:1 VOWEL:1               T       0.13  ABSTAIN_CONFLICTING_PARTNERS   VOWEL 0
+  *314       1   1   0  R:1                                R       0.15  ABSTAIN_TOO_FEW_PARTNERS       VOWEL 0
+  *317       1   0   1                                     -       0.00  ABSTAIN_TOO_FEW_PARTNERS       -     -
+  *318       1   1   0  D:1                                D       0.12  ABSTAIN_TOO_FEW_PARTNERS       -     -
+  *321      10  10   0  R:4 D:2 P:2 Z:2                    R       0.51  ABSTAIN_CONFLICTING_PARTNERS   VOWEL 0
+  *322       2   2   0  T:1 VOWEL:1                        T       0.14  ABSTAIN_CONFLICTING_PARTNERS   -     -
+  *323       0   0   0                                     -       0.00  ABSTAIN_TOO_FEW_PARTNERS       VOWEL -
+  *324       1   1   0  Z:1                                K       0.09  ABSTAIN_TOO_FEW_PARTNERS       -     -
+  *325       2   2   0  D:2                                D       0.18  ABSTAIN_BELOW_THRESHOLD        VOWEL 0
+  *327       3   3   0  VOWEL:2 K:1                        VOWEL   0.21  ABSTAIN_CONFLICTING_PARTNERS   -     -
+  *328       2   1   1  R:1                                R       0.15  ABSTAIN_TOO_FEW_PARTNERS       -     -
+  *329       0   0   0                                     -       0.00  ABSTAIN_TOO_FEW_PARTNERS       -     -
+  *331       0   0   0                                     -       0.00  ABSTAIN_TOO_FEW_PARTNERS       VOWEL -
+  *333       1   1   0  J:1                                K       0.09  ABSTAIN_TOO_FEW_PARTNERS       VOWEL 0
+  *34        0   0   0                                     -       0.00  ABSTAIN_TOO_FEW_PARTNERS       VOWEL -
+  *342       0   0   0                                     -       0.00  ABSTAIN_TOO_FEW_PARTNERS       -     -
+  *344       1   0   1                                     -       0.00  ABSTAIN_TOO_FEW_PARTNERS       -     -
+  *345       6   5   1  S:2 D:1 K:1 P:1                    S       0.21  ABSTAIN_CONFLICTING_PARTNERS   -     -
+  *349       0   0   0                                     -       0.00  ABSTAIN_TOO_FEW_PARTNERS       -     -
+  *350       2   2   0  D:1 R:1                            R       0.16  ABSTAIN_CONFLICTING_PARTNERS   -     -
+  *351       1   1   0  M:1                                M       0.14  ABSTAIN_TOO_FEW_PARTNERS       -     -
+  *353       0   0   0                                     -       0.00  ABSTAIN_TOO_FEW_PARTNERS       -     -
+  *354       0   0   0                                     -       0.00  ABSTAIN_TOO_FEW_PARTNERS       -     -
+  *355       0   0   0                                     -       0.00  ABSTAIN_TOO_FEW_PARTNERS       -     -
+  *362       1   1   0  T:1                                T       0.17  ABSTAIN_TOO_FEW_PARTNERS       -     -
+  *363       0   0   0                                     -       0.00  ABSTAIN_TOO_FEW_PARTNERS       VOWEL -
+  *47        1   1   0  D:1                                D       0.12  ABSTAIN_TOO_FEW_PARTNERS       K     0
+  *49        5   4   1  T:2 J:1 S:1                        T       0.27  ABSTAIN_CONFLICTING_PARTNERS   VOWEL 0
+  *516       5   5   0  T:2 K:1 M:1 R:1                    T       0.25  ABSTAIN_CONFLICTING_PARTNERS   -     -
+  *539       3   1   2  Q:1                                K       0.09  ABSTAIN_TOO_FEW_PARTNERS       -     -
+  *554       3   1   2  Q:1                                K       0.09  ABSTAIN_TOO_FEW_PARTNERS       -     -
+  *802       0   0   0                                     -       0.00  ABSTAIN_TOO_FEW_PARTNERS       -     -
+  *805       2   2   0  N:1 VOWEL:1                        VOWEL   0.14  ABSTAIN_CONFLICTING_PARTNERS   VOWEL 1
+  *810       0   0   0                                     -       0.00  ABSTAIN_TOO_FEW_PARTNERS       -     -
+  *815       0   0   0                                     -       0.00  ABSTAIN_TOO_FEW_PARTNERS       -     -
+  *82        1   0   1                                     -       0.00  ABSTAIN_TOO_FEW_PARTNERS       -     -
+  *86       15  14   1  S:3 D:2 K:2 R:2 N:1 Q:1 T:1 VOWEL: S       0.19  ABSTAIN_CONFLICTING_PARTNERS   D     0
+  *903       0   0   0                                     -       0.00  ABSTAIN_TOO_FEW_PARTNERS       -     -
+  *904       0   0   0                                     -       0.00  ABSTAIN_TOO_FEW_PARTNERS       -     -
+  *905       3   2   1  T:1 VOWEL:1                        T       0.14  ABSTAIN_CONFLICTING_PARTNERS   -     -
+  PA₃        4   3   1  N:1 R:1 T:1                        R       0.13  ABSTAIN_CONFLICTING_PARTNERS   -     -
+  PU₂        3   2   1  N:1 VOWEL:1                        VOWEL   0.16  ABSTAIN_CONFLICTING_PARTNERS   -     -
+  RA₂       16  15   1  D:3 R:3 J:2 K:2 T:2 M:1 P:1 S:1    R       0.24  ABSTAIN_CONFLICTING_PARTNERS   -     -
+  TA₂       10   9   1  T:3 S:2 D:1 J:1 VOWEL:1 Z:1        T       0.37  ABSTAIN_CONFLICTING_PARTNERS   -     -
+  decisions: ABSTAIN_BELOW_THRESHOLD=1, ABSTAIN_CONFLICTING_PARTNERS=22, ABSTAIN_TOO_FEW_PARTNERS=36
+  partner detail for signs with >= 2 labelled partners:
+    *188   A E# I NI# RE ZU  ->  VOWEL:0.323 R:0.098 N:0.097 K:0.060 T:0.060 D:0.048
+    *21F   DI# KU# PA# QA QE SA# SI#  ->  S:0.199 K:0.123 D:0.099 P:0.099 Q:0.065 R:0.061
+    *301   E KA KE# KI# NA# NI# QE RI# TE TU#  ->  K:0.290 T:0.144 N:0.142 R:0.088 VOWEL:0.071 D:0.035
+    *305   A DI# JE# JU# KA KI KI# KO KU# MA MU NA# PA# QA# RU# SA SI SI# TI#  ->  K:0.449 S:0.109 J:0.062 M:0.054 R:0.051 T:0.051
+    *306   DA DE# MI RI SI TE  ->  D:0.179 R:0.111 T:0.111 M:0.089 S:0.089 K:0.068
+    *307   JA# TA#  ->  T:0.165 J:0.099 K:0.082 R:0.082 VOWEL:0.082 D:0.065
+    *308   DA# DU# JA# KA# TI#  ->  D:0.207 K:0.128 T:0.128 J:0.077 R:0.064 VOWEL:0.064
+    *312   OLE SA TA U  ->  T:0.131 VOWEL:0.131 S:0.105 K:0.080 R:0.080 D:0.064
+    *321   DA# DI# PA# PI# RA# RE# RO# RU# ZA# ZU#  ->  R:0.512 D:0.101 P:0.101 Z:0.050 K:0.031 T:0.031
+    *322   A TE  ->  T:0.138 VOWEL:0.138 K:0.084 R:0.084 D:0.067 M:0.067
+    *325   DE DU  ->  D:0.179 K:0.084 R:0.084 T:0.084 VOWEL:0.084 M:0.067
+    *327   A KA U  ->  VOWEL:0.207 K:0.127 R:0.077 T:0.077 D:0.062 M:0.062
+    *345   DI# KU# PA# SA# SI#  ->  S:0.207 K:0.128 D:0.103 P:0.103 R:0.064 T:0.064
+    *350   DE# RE#  ->  R:0.162 D:0.130 K:0.080 T:0.080 VOWEL:0.080 M:0.064
+    *49    JU# SU# TE# TI#  ->  T:0.269 S:0.107 J:0.080 K:0.066 R:0.066 VOWEL:0.066
+    *516   KA# MA# RU# TE# TU#  ->  T:0.246 K:0.122 R:0.122 M:0.098 VOWEL:0.061 D:0.048
+    *805   A NI  ->  VOWEL:0.139 N:0.111 K:0.085 R:0.085 T:0.085 D:0.068
+    *86    DA DU# I KI KU NU QE RE RO# SA SA# SI TI# ZA#  ->  S:0.190 R:0.145 K:0.118 D:0.116 T:0.089 VOWEL:0.072
+    *905   E TE  ->  T:0.138 VOWEL:0.138 K:0.084 R:0.084 D:0.067 M:0.067
+    PA₃    NU# RO TE  ->  R:0.129 T:0.129 N:0.127 K:0.079 VOWEL:0.079 D:0.063
+    PU₂    E# NI#  ->  VOWEL:0.162 N:0.130 K:0.080 R:0.080 T:0.080 D:0.064
+    RA₂    DA# DE# DI# JA# JA# KA# KO# MA# PO# RA# RO# RU# SA# TA# TI#  ->  R:0.241 D:0.193 K:0.120 T:0.120 J:0.072 M:0.048
+    TA₂    A DA JU# SI# SU# TA# TE# TI# ZA#  ->  T:0.365 S:0.145 VOWEL:0.073 D:0.058 J:0.054 K:0.045
+
+VOWEL CLASS (secondary; separate lean, not to be combined with the series column)
+  decisions: VOWEL_ABSTAIN_BELOW_THRESHOLD=3, VOWEL_ABSTAIN_CONFLICTING_PARTNERS=19, VOWEL_ABSTAIN_TOO_FEW_PARTNERS=36, VOWEL_LEAN_UNCALIBRATED=1
+    *188   E:2 I:2 A:1 U:1          top=A  posterior=0.264 VOWEL_ABSTAIN_CONFLICTING_PARTNERS
+    *21F   A:3 I:2 E:1 U:1          top=A  posterior=0.375 VOWEL_ABSTAIN_CONFLICTING_PARTNERS
+    *301   E:4 I:3 A:2 U:1          top=E  posterior=0.321 VOWEL_ABSTAIN_CONFLICTING_PARTNERS
+    *305   A:7 I:6 U:4 E:1 O:1      top=A  posterior=0.474 VOWEL_ABSTAIN_CONFLICTING_PARTNERS
+    *306   I:3 E:2 A:1              top=I  posterior=0.287 VOWEL_ABSTAIN_CONFLICTING_PARTNERS
+    *307   A:2                      top=A  posterior=0.376 VOWEL_ABSTAIN_BELOW_THRESHOLD
+    *308   A:3 I:1 U:1              top=A  posterior=0.396 VOWEL_ABSTAIN_CONFLICTING_PARTNERS
+    *312   A:2 E:1 U:1              top=A  posterior=0.360 VOWEL_ABSTAIN_CONFLICTING_PARTNERS
+    *321   A:4 I:2 U:2 E:1 O:1      top=A  posterior=0.396 VOWEL_ABSTAIN_CONFLICTING_PARTNERS
+    *322   A:1 E:1                  top=A  posterior=0.320 VOWEL_ABSTAIN_CONFLICTING_PARTNERS
+    *325   E:1 U:1                  top=U  posterior=0.260 VOWEL_ABSTAIN_CONFLICTING_PARTNERS
+    *327   A:2 U:1                  top=A  posterior=0.378 VOWEL_ABSTAIN_CONFLICTING_PARTNERS
+    *345   A:2 I:2 U:1              top=A  posterior=0.332 VOWEL_ABSTAIN_CONFLICTING_PARTNERS
+    *350   E:2                      top=E  posterior=0.285 VOWEL_ABSTAIN_BELOW_THRESHOLD
+    *49    U:2 E:1 I:1              top=U  posterior=0.285 VOWEL_ABSTAIN_CONFLICTING_PARTNERS
+    *516   A:2 U:2 E:1              top=A  posterior=0.328 VOWEL_ABSTAIN_CONFLICTING_PARTNERS
+    *805   A:1 I:1                  top=A  posterior=0.322 VOWEL_ABSTAIN_CONFLICTING_PARTNERS
+    *86    A:4 I:4 U:3 E:2 O:1      top=A  posterior=0.335 VOWEL_ABSTAIN_CONFLICTING_PARTNERS
+    *905   E:2                      top=E  posterior=0.306 VOWEL_ABSTAIN_BELOW_THRESHOLD
+    PA₃    E:1 O:1 U:1              top=A  posterior=0.248 VOWEL_ABSTAIN_CONFLICTING_PARTNERS
+    PU₂    E:1 I:1                  top=A  posterior=0.259 VOWEL_ABSTAIN_CONFLICTING_PARTNERS
+    RA₂    A:8 O:3 I:2 E:1 U:1      top=A  posterior=0.605 VOWEL_LEAN_UNCALIBRATED
+    TA₂    A:4 I:2 U:2 E:1          top=A  posterior=0.424 VOWEL_ABSTAIN_CONFLICTING_PARTNERS
+
+R669 CROSS-CHECK (descriptive: consonant class of R669's diagnostic winner vs R689 top series)
+  *164   R669 winner=a   class=VOWEL  R689 top=D      (ABSTAIN_TOO_FEW_PARTNERS) agree=0
+  *188   R669 winner=a   class=VOWEL  R689 top=VOWEL  (ABSTAIN_CONFLICTING_PARTNERS) agree=1
+  *21F   R669 winner=ra  class=R      R689 top=S      (ABSTAIN_CONFLICTING_PARTNERS) agree=0
+  *301   R669 winner=ma  class=M      R689 top=K      (ABSTAIN_CONFLICTING_PARTNERS) agree=0
+  *305   R669 winner=a   class=VOWEL  R689 top=K      (ABSTAIN_CONFLICTING_PARTNERS) agree=0
+  *306   R669 winner=a   class=VOWEL  R689 top=D      (ABSTAIN_CONFLICTING_PARTNERS) agree=0
+  *312   R669 winner=a   class=VOWEL  R689 top=T      (ABSTAIN_CONFLICTING_PARTNERS) agree=0
+  *314   R669 winner=a   class=VOWEL  R689 top=R      (ABSTAIN_TOO_FEW_PARTNERS) agree=0
+  *321   R669 winner=a   class=VOWEL  R689 top=R      (ABSTAIN_CONFLICTING_PARTNERS) agree=0
+  *325   R669 winner=a3  class=VOWEL  R689 top=D      (ABSTAIN_BELOW_THRESHOLD) agree=0
+  *333   R669 winner=a   class=VOWEL  R689 top=K      (ABSTAIN_TOO_FEW_PARTNERS) agree=0
+  *47    R669 winner=ki  class=K      R689 top=D      (ABSTAIN_TOO_FEW_PARTNERS) agree=0
+  *49    R669 winner=a   class=VOWEL  R689 top=T      (ABSTAIN_CONFLICTING_PARTNERS) agree=0
+  *805   R669 winner=a2  class=VOWEL  R689 top=VOWEL  (ABSTAIN_CONFLICTING_PARTNERS) agree=1
+  *86    R669 winner=do  class=D      R689 top=S      (ABSTAIN_CONFLICTING_PARTNERS) agree=0
+  signs in both with >= 1 partner: 15; class agreement=2; among PROVISIONAL hypotheses: 0/0. Agreement is descriptive only; R669 abstained on all.
+
+POST-HOC DIAGNOSTIC (added after the pre-registered run; disclosed; no LA decision and not the verdict depends on it)
+  Decomposition: ratio_R687 = (P_freq / p_sc) x (obs / P_freq). p_sc = R687 label-permutation null (sign shares);
+  P_freq = same-series probability for two distinct signs drawn from the partner-endpoint frequency distribution
+  (frequent signs clustering in few series = 'concentration'); obs / P_freq = residual pair-level same-series
+  preference, with p from a seeded endpoint re-pairing null (1000 permutations).
+  LA final     n=  306 obs share=0.111  p_sc=0.0552  P_freq=0.0845  ratio_R687=2.01 = concentration 1.53 x residual 1.31  (re-pairing null share=0.0850, residual p=0.0549)
+  LA nonfinal  n=  255 obs share=0.090  p_sc=0.0552  P_freq=0.0719  ratio_R687=1.64 = concentration 1.30 x residual 1.25  (re-pairing null share=0.0717, residual p=0.1149)
+  LA pooled    n=  561 obs share=0.102  p_sc=0.0552  P_freq=0.0731  ratio_R687=1.84 = concentration 1.33 x residual 1.39  (re-pairing null share=0.0737, residual p=0.0070)
+  LA endpoint base rates (pooled): R:0.145 K:0.135 S:0.110 T:0.104 D:0.101 VOWEL:0.084 J:0.083 M:0.078 P:0.075 N:0.037 Q:0.020 Z:0.015 OL:0.008 W:0.004
+  LB final     n= 4956 obs share=0.107  p_sc=0.0592  P_freq=0.0684  ratio_R687=1.80 = concentration 1.16 x residual 1.56  (re-pairing null share=0.0683, residual p=0.0010)
+  LB nonfinal  n= 6631 obs share=0.096  p_sc=0.0592  P_freq=0.0756  ratio_R687=1.62 = concentration 1.28 x residual 1.27  (re-pairing null share=0.0756, residual p=0.0010)
+  LB pooled    n=11587 obs share=0.100  p_sc=0.0592  P_freq=0.0710  ratio_R687=1.70 = concentration 1.20 x residual 1.42  (re-pairing null share=0.0709, residual p=0.0010)
+  LB endpoint base rates (pooled): T:0.127 K:0.126 R:0.114 VOWEL:0.106 W:0.082 P:0.081 N:0.075 M:0.064 D:0.059 S:0.057 J:0.045 Q:0.041 Z:0.019 A:0.003
+  exact-likelihood leave-one-out (LB, control only): signs=62 predicted=26 correct=19 abstained=36 accuracy among non-abstained=0.731; 0.6-0.7 n=2 acc=0.500; 0.7-0.8 n=4 acc=0.250; 0.8-0.9 n=3 acc=0.667; 0.9-1.0 n=17 acc=0.882
+    right: a(VOWEL 0.90), e(VOWEL 0.99), ja(J 1.00), jo(J 1.00), ka(K 1.00), ko(K 0.91), ma(M 0.83), mi(M 0.62), na(N 0.97), no(N 0.80), o(VOWEL 0.95), ra(R 1.00), ri(R 0.99), ro(R 0.94), so(S 0.71), ta(T 0.97), te(T 0.92), wa(W 0.96), wo(W 0.99); wrong: nu(N->K 0.78), sa(S->T 0.72), ti(T->S 0.86), u(VOWEL->W 1.00), we(W->VOWEL 0.98), wi(W->N 0.65), ze(Z->K 0.70)
+  exact-likelihood leave-one-out (LA, control only): signs=53 predicted=0 correct=0 abstained=53 accuracy among non-abstained=n/a; 0.6-0.7 n=0 acc=n/a; 0.7-0.8 n=0 acc=n/a; 0.8-0.9 n=0 acc=n/a; 0.9-1.0 n=0 acc=n/a
+    right: none; wrong: none
+  Reading (descriptive): the pre-registered form omits the normalisation term and is therefore driven by partner
+  base rates; the exact form is not, but the residual pair-level preference is too weak for per-sign inference.
+  Consequence for R687: its label-permutation enrichment is mostly series-level frequency concentration; the
+  pair-level residual is the quantity a successor round should pre-register and test. Not applied to Linear A here.
+
+VERDICT
+  POSITIVE_CONTROL_FAIL
+  Rule: control passes iff LB non-abstained accuracy >= 0.80 and beats the majority-series baseline
+        on the same signs by >= 0.20; PASS_WITH_N if N >= 1 PROVISIONAL_SERIES_HYPOTHESIS rows
+        (posterior >= 0.60 in a bin with LB acc >= 0.80 and LA acc >= 0.70, n >= 5 each);
+        PASS_ALL_ABSTAIN otherwise.
+  Provisional series hypotheses=0; uncalibrated series leans=0; abstentions=59.
+  A series hypothesis is a consonant class; no phonetic value is assigned to any sign; nothing is promoted.
+
+INPUT HASHES
+  corpus: 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4  data/lineara.xyz/inscriptions.json
+  lb_lexicon: 7259f2c11c6db17fc57be880f6b33269f0a9d20da499beadb400154c994ca768  data/external/zolden/lb_lexicon.tsv
+  r687_module: f666f490f7fdb694c856ba32ff83a2af7979f5127cfe66f7e1618add7ca465b4  analysis/r687_grid_consistency_minimal_pairs.py
+  r669_tsv: 04d47c9f203429dcdf5216cf5fbe53680cd8a421077d99f414a6b09e68b8c3a9  reports/r669/numbered_sign_masked_recovery.tsv
+
+Outputs:
+  reports/r689/lb_leave_one_out.tsv
+  reports/r689/la_plain_leave_one_out.tsv
+  reports/r689/unlabeled_sign_predictions.tsv
+  reports/r689/series_prediction.json

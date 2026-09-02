@@ -1,0 +1,377 @@
+==============================================================================
+R688 -- STATISTICAL POWER AUDIT OF THE NEGATIVE READING BATTERIES
+==============================================================================
+
+  CLAIM CEILING: this round changes no reading; it re-labels the evidentiary
+  status of negative results. 'Rejected by the battery' is split into 'tested
+  and failed' versus 'untestable by construction'. No value, gloss or
+  affiliation is proposed, promoted or moved.
+
+  seed=688   truths per length=500   lengths=[2, 3, 4, 5, 6]
+  pooled-null draws=40000 (the batteries' own N_NULL)   per-comparand draws: real=40000, simulated=2000 (reduced for runtime)
+
+==============================================================================
+0.  INPUTS (SHA-256)
+------------------------------------------------------------------------------
+  e383fb93ba3ea7a259cc304bb73fcfdbdef67a040e894bd27e7f3702c6b9fbd3  analysis/r508_linb_transfer_reading_tests.py
+  8edd1f1f79bc2de7ce86cab831686e29cdbd5f7ed59c341368b5bfee6599da15  analysis/r518_libation_theonym_tests.py
+  fb0138f0734f2431e398ea968c9fc186b44758b5dfc9d65220b1c053394b5ca4  analysis/r519_operator_etymology_tests.py
+  9a3c44f2db7d1880aebe990c45796d56d3ca4e380e7570847aaa82da21fd2662  analysis/r625_suffix_paradigm_network.py
+  9ca8e46f4f3c729adf1aa7dfe75ed04bc560000cb3b64188a4af86ba0181eac3  analysis/r627_heldout_affix_productivity.py
+  14d16da8da24b234170d78230f21425cf657b4d51e10780f6f2ad95368cf2ee3  analysis/r628_formula_gap_induction.py
+  630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4  data/lineara.xyz/inscriptions.json
+  1544b6e194569081eb9be346b8b958db54ff60323082a5a7050d3c40ebfef25d  analysis/r421_linb_value_transfer_audit.py  [r421 (imported by r508/r518)]
+  630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4  data/lineara.xyz/LinearAInscriptions.json  [byte-identical to inscriptions.json: True]
+
+==============================================================================
+A.  R508 -- LINEAR-B VALUE-TRANSFER READINGS  (headline '0 of 26')
+------------------------------------------------------------------------------
+A.1  The battery's own pooled skeleton-match null, re-run in its seed/call order
+  replication seed = 421 (the r421 import reseeds the RNG after the battery's own random.seed at module level); lengths [2, 3, 4, 5] in the battery's call order
+  n_syl  #opaque  strict(rerun)  strict(file)  loose(rerun)  loose(file) replicated  P(>=1) as impl.  E[count] R421
+      2      279         0.0532        0.0532        0.3769       0.3769        yes        0.9999998         14.850
+      3      282         0.0055        0.0055        0.1297       0.1297        yes        0.7903614          1.558
+      4      134         0.0000        0.0000        0.0079       0.0079        yes        0.0000000          0.000
+      5       42         0.0000        0.0000        0.0001       0.0001        yes        0.0000000          0.000
+      6       15         0.0000           n/a        0.0000          n/a        n/a        0.0000000          0.000
+  bit-exact replication of the committed table: 4/4 lengths
+  sign bag: 4088 sign tokens, 50 distinct; transfer-uncertain signs present in the bag: QA, QE, QI, WA, WI, ZA, ZE, ZO
+
+A.2  Gate-passability census (priority: NO_COMPARAND > MATCH_BUT_GATED > UNPASSABLE_LENGTH
+     > UNPASSABLE_CATEGORY > SUBSTANTIVE_FAIL > PASS)
+  candidate      comparand     n cat    strict class                deciding gate                      reason
+  SA-RA2         -             2 NONE        N NO_COMPARAND         none (untestable: no comparand)    no external comparand proposed (auto-NULL)
+  A-DU           -             2 NONE        N NO_COMPARAND         none (untestable: no comparand)    no external comparand proposed (auto-NULL)
+  KU-PA3-NU      ku-pa-ri-so   3 COMMON      N UNPASSABLE_CATEGORY  proper_name;secure_signs           candidate-intrinsic gate(s) fail regardless of match: proper_name (cat=COMMON), secure_signs (transfer-uncertain PA3)
+  I-RA2          e-ra          2 NAME        Y MATCH_BUT_GATED      secure_signs;length>=3;pool_strict_null<0.05 strict match rejected by gate(s): secure_signs, length>=3, pool_strict_null<0.05
+  DA-RE          da-re-u       2 NAME        N UNPASSABLE_LENGTH    length>=3;pool_strict_null<0.05    unsatisfiable at this length: length>=3, pool_strict_null<0.05
+  MA-DI          -             2 NONE        N NO_COMPARAND         none (untestable: no comparand)    no external comparand proposed (auto-NULL)
+  KA-PA          ka-ma         2 COMMON      N UNPASSABLE_LENGTH    length>=3;pool_strict_null<0.05    unsatisfiable at this length: length>=3, pool_strict_null<0.05; also candidate-intrinsic: proper_name (cat=COMMON)
+  SI-RU-TE       -             3 NONE        N NO_COMPARAND         none (untestable: no comparand)    no external comparand proposed (auto-NULL)
+  I-PI-NA-MA     -             4 NONE        N NO_COMPARAND         none (untestable: no comparand)    no external comparand proposed (auto-NULL)
+  U-NA-KA-NA-SI  -             5 NONE        N NO_COMPARAND         none (untestable: no comparand)    no external comparand proposed (auto-NULL)
+  PA-JA-RE       pa-ja-wo      3 NAME        N SUBSTANTIVE_FAIL     strict_match                       testable; no strict match
+  KI-RE-TA-NA    -             4 NONE        N NO_COMPARAND         none (untestable: no comparand)    no external comparand proposed (auto-NULL)
+  KI-RE-TA2      ko-re-te      3 COMMON      N UNPASSABLE_CATEGORY  proper_name;secure_signs           candidate-intrinsic gate(s) fail regardless of match: proper_name (cat=COMMON), secure_signs (transfer-uncertain TA2)
+  KI-RI-TA2      ko-ri-to      3 NAME        N UNPASSABLE_CATEGORY  secure_signs                       candidate-intrinsic gate(s) fail regardless of match: secure_signs (transfer-uncertain TA2)
+  DA-KU-SE-NE    -             4 NONE        N NO_COMPARAND         none (untestable: no comparand)    no external comparand proposed (auto-NULL)
+  MA-KA-RI-TE    ma-ka-ro      4 COMMON      N UNPASSABLE_CATEGORY  proper_name                        candidate-intrinsic gate(s) fail regardless of match: proper_name (cat=COMMON)
+  DA-RI-DA       ti-ri-to      3 NAME        N SUBSTANTIVE_FAIL     strict_match                       testable; no strict match
+  TA-NA-TI       ta-na-to      3 COMMON      N UNPASSABLE_CATEGORY  proper_name                        candidate-intrinsic gate(s) fail regardless of match: proper_name (cat=COMMON)
+  A-KA-RU        a-ke-ro       3 COMMON      N UNPASSABLE_CATEGORY  proper_name                        candidate-intrinsic gate(s) fail regardless of match: proper_name (cat=COMMON)
+  DI-NA-U        -             3 NONE        N NO_COMPARAND         none (untestable: no comparand)    no external comparand proposed (auto-NULL)
+  KU-NI-SU       ko-no-so      3 NAME        N SUBSTANTIVE_FAIL     strict_match                       testable; no strict match
+  TI-TI-KU       -             3 NONE        N NO_COMPARAND         none (untestable: no comparand)    no external comparand proposed (auto-NULL)
+  A-RI-NI-TA     a-mi-ni-so    4 NAME        N SUBSTANTIVE_FAIL     strict_match                       testable; no strict match
+  MA-KA-I-TA     -             4 NONE        N NO_COMPARAND         none (untestable: no comparand)    no external comparand proposed (auto-NULL)
+  PA-DE          pa-de         2 NAME        Y MATCH_BUT_GATED      length>=3;pool_strict_null<0.05    strict match rejected by gate(s): length>=3, pool_strict_null<0.05
+  PI-SA          pi-sa         2 NAME        Y MATCH_BUT_GATED      length>=3;pool_strict_null<0.05    strict match rejected by gate(s): length>=3, pool_strict_null<0.05
+
+  CORRECTED HEADLINE (R508): 0 of 4 substantively testable (19 untestable by construction, 3 matched-but-gated)
+    classes: NO_COMPARAND=11, UNPASSABLE_LENGTH=2, UNPASSABLE_CATEGORY=6, MATCH_BUT_GATED=3, SUBSTANTIVE_FAIL=4, PASS=0
+    stricter count -- testable AND same-length comparand: 4 of 4
+
+A.3  Look-elsewhere gate audit ('E[chance]<1')
+  R508 (and R518) label their seventh gate 'E[chance]<1' but implement it as
+  binom_p_at_least_one(pool_strict, #opaque tokens) < 1.0, i.e. the
+  PROBABILITY of >=1 chance strict hit, which is strictly below 1 at every
+  length (it equals 0.9999998 at n=2, printed as 1.000). R421, whose gate this
+  reproduces, defined the quantity as the EXPECTED COUNT #tokens x
+  P_null_strict and required it < 1. Under R421's definition the count is
+  14.85 at n=2 and 1.56 at n=3, so n=3 would ALSO be a dead zone; as
+  implemented the gate never bites, and the two-syllable rejections are
+  produced by 'length>=3' and 'pool_strict_null<0.05' (pooled strict null
+  0.0532 >= 0.05) alone. Both readings of the gate are carried through the
+  power curves and the positive controls; the census uses the stack AS
+  IMPLEMENTED.
+
+A.4  Positive controls: registered anchors through R508's full gate stack
+  PA-I-TO      /pa-i-to/ ~ /pa-i-to/  f=2 sites=1 n=3 signs=SECURE  match=STRICT
+      gates: strict_match=Y, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y
+      pc_strict(MC)=0.0001 pc_strict(exact)=0.000048 pool_strict=0.0055 P(>=1)=0.7904 E[count]=1.558
+      >>> as implemented: SUPPORTED (SPECULATIVE)   | with R421 expected-count gate: NULL  (rejected by: E[chance]<1)
+  SE-TO-I-JA   /se-to-i-ja/ ~ /se-to-i-ja/  f=1 sites=1 n=4 signs=SECURE  match=STRICT
+      gates: strict_match=Y, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y
+      pc_strict(MC)=0.0000 pc_strict(exact)=0.000004 pool_strict=0.0000 P(>=1)=0.0000 E[count]=0.000
+      >>> as implemented: SUPPORTED (SPECULATIVE)   | with R421 expected-count gate: SUPPORTED (SPECULATIVE)
+  SU-KI-RI-TA  /su-ki-ri-ta/ ~ /su-ki-ri-ta/  f=1 sites=1 n=4 signs=SECURE  match=STRICT
+      gates: strict_match=Y, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y
+      pc_strict(MC)=0.0000 pc_strict(exact)=0.000001 pool_strict=0.0000 P(>=1)=0.0000 E[count]=0.000
+      >>> as implemented: SUPPORTED (SPECULATIVE)   | with R421 expected-count gate: SUPPORTED (SPECULATIVE)
+  U-MI-NA-SI   /u-mi-na-si/ ~ /a-mi-ni-so/  f=2 sites=1 n=4 signs=SECURE  match=LOOSE-only
+      gates: strict_match=N, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y
+      pc_strict(MC)=0.0000 pc_strict(exact)=0.000001 pool_strict=0.0000 P(>=1)=0.0000 E[count]=0.000
+      >>> as implemented: NULL  (rejected by: strict_match)   | with R421 expected-count gate: NULL  (rejected by: strict_match)
+
+  task-specified anchors (PA-I-TO, SE-TO-I-JA, SU-KI-RI-TA) rejected by the as-implemented stack: none
+  including the supplementary U-MI-NA-SI: ['U-MI-NA-SI']
+  rejected under the R421 expected-count gate: ['PA-I-TO', 'U-MI-NA-SI']
+
+A.5  Power by length: P(pass | TRUE reading of n syllables) under R508's stack
+  A true reading = a random word from R508's sign bag whose comparand is its
+  own reading (strict match by construction). proper_name and secure_signs are
+  TREATED AS SATISFIED. Evaluated gates: length>=3, pc_strict_null<0.01
+  (battery MC at 2000 draws, and closed form), pool_strict_null<0.05 (battery
+  MC at 40000 draws), and the look-elsewhere gate in both readings.
+   n  P(pass) impl.  P(pass) R421-E P(self-strict)  P(pc<.01) MC  P(pc<.01) exact pool_strict  E[count] binding gates
+   2          0.000           0.000          1.000         0.998            1.000      0.0532    14.850 E[chance]<1 (R421: expected count<1);length>=3;pool_strict_null<0.05
+   3          1.000           0.000          1.000         1.000            1.000      0.0055     1.558 E[chance]<1 (R421: expected count<1)
+   4          1.000           1.000          1.000         1.000            1.000      0.0000     0.000 none
+   5          1.000           1.000          1.000         1.000            1.000      0.0000     0.000 none
+   6          1.000           1.000          1.000         1.000            1.000      0.0000     0.000 none
+
+==============================================================================
+B.  R518 -- LIBATION THEONYM / LITURGICAL READINGS  (headline '0 of 25')
+------------------------------------------------------------------------------
+B.1  The battery's own AUGMENTED pooled null, re-run in its seed/call order
+  replication seed = 421 (the r421 import reseeds the RNG after the battery's own random.seed at module level); lengths [2, 3, 4, 5, 6, 7] in the battery's call order
+  n_syl  #opaque  strict(rerun)  strict(file)  loose(rerun)  loose(file) replicated  P(>=1) as impl.  E[count] R421
+      2      279         0.0622        0.0622        0.4114       0.4114        yes        1.0000000         17.347
+      3      282         0.0063        0.0063        0.1465       0.1465        yes        0.8317358          1.777
+      4      134         0.0001        0.0001        0.0097       0.0097        yes        0.0133113          0.013
+      5       42         0.0000        0.0000        0.0002       0.0002        yes        0.0000000          0.000
+      6       15         0.0000        0.0000        0.0000       0.0000        yes        0.0000000          0.000
+      7        6         0.0000        0.0000        0.0000       0.0000        yes        0.0000000          0.000
+  bit-exact replication of the committed table: 6/6 lengths
+
+B.2  Gate-passability census
+  candidate           comparand      n cat    strict class                deciding gate                      reason
+  JA-SA-SA-RA-ME      a-si-ra-ta     5 NAME        N UNPASSABLE_CATEGORY  external_non_circular              candidate-intrinsic gate(s) fail regardless of match: external_non_circular (token-keyed: token on PROGRAM_INTERNAL, comparand external)
+  JA-SA-SA-RA-ME      i-sa-ra        5 NAME        N UNPASSABLE_CATEGORY  external_non_circular              candidate-intrinsic gate(s) fail regardless of match: external_non_circular (token-keyed: token on PROGRAM_INTERNAL, comparand external)
+  A-SA-SA-RA-ME       a-sa-ra-ta     5 NAME        N UNPASSABLE_CATEGORY  external_non_circular              candidate-intrinsic gate(s) fail regardless of match: external_non_circular (token-keyed: token on PROGRAM_INTERNAL, comparand external)
+  SA-SA-RA-ME         a-se-ra        4 NAME        N UNPASSABLE_CATEGORY  external_non_circular              candidate-intrinsic gate(s) fail regardless of match: external_non_circular (token-keyed: token on PROGRAM_INTERNAL, comparand external)
+  JA-SA-SA-RA         a-si-ra-ta     4 NAME        N UNPASSABLE_CATEGORY  external_non_circular              candidate-intrinsic gate(s) fail regardless of match: external_non_circular (token-keyed: token on PROGRAM_INTERNAL, comparand external)
+  JA-SA-SA-RA-MA      -              5 NONE        N NO_COMPARAND         none (untestable: no comparand)    no external comparand proposed (auto-NULL)
+  A-TA-I-*301-WA-JA   -              0 NONE        N NO_COMPARAND         none (untestable: unreadable token) token not readable (unread logogram *301)
+  A-NA-TI-*301-WA-JA  -              0 NONE        N NO_COMPARAND         none (untestable: unreadable token) token not readable (unread logogram *301)
+  JA-TA-I-*301-U-JA   -              0 NONE        N NO_COMPARAND         none (untestable: unreadable token) token not readable (unread logogram *301)
+  U-NA-KA-NA-SI       -              5 NONE        N NO_COMPARAND         none (untestable: no comparand)    no external comparand proposed (auto-NULL)
+  U-NA-KA-NA-SI       na-ka          5 COMMON      N UNPASSABLE_CATEGORY  proper_name                        candidate-intrinsic gate(s) fail regardless of match: proper_name (cat=COMMON)
+  U-NA-RU-KA-NA-TI    -              6 NONE        N NO_COMPARAND         none (untestable: no comparand)    no external comparand proposed (auto-NULL)
+  I-PI-NA-MA          -              4 NONE        N NO_COMPARAND         none (untestable: no comparand)    no external comparand proposed (auto-NULL)
+  I-PI-NA-MI-NA       -              5 NONE        N NO_COMPARAND         none (untestable: no comparand)    no external comparand proposed (auto-NULL)
+  SI-RU-TE            -              3 NONE        N NO_COMPARAND         none (untestable: no comparand)    no external comparand proposed (auto-NULL)
+  SI-RU-TE            si-ra          3 COMMON      N UNPASSABLE_CATEGORY  proper_name                        candidate-intrinsic gate(s) fail regardless of match: proper_name (cat=COMMON)
+  SI-RU               si-ra          2 COMMON      N UNPASSABLE_LENGTH    length>=3;pool_strict_null<0.05    unsatisfiable at this length: length>=3, pool_strict_null<0.05; also candidate-intrinsic: proper_name (cat=COMMON)
+  JA-DI-KI-TU         di-ka-ta       4 NAME        N SUBSTANTIVE_FAIL     strict_match                       testable; no strict match
+  A-DI-KI-TE          di-ka-ta       4 NAME        N SUBSTANTIVE_FAIL     strict_match                       testable; no strict match
+  JA-DI-KI-TE         di-ka-ta-jo    4 NAME        N SUBSTANTIVE_FAIL     strict_match                       testable; no strict match
+  I-DA-MA-TE          i-da-ma-te     4 NAME        Y MATCH_BUT_GATED      external_non_circular              strict match rejected by gate(s): external_non_circular
+  DA-MA-TE            da-ma-te       3 NAME        Y MATCH_BUT_GATED      external_non_circular              strict match rejected by gate(s): external_non_circular
+  TA-NA-RA-TE-U-TI-NU -              7 NONE        N NO_COMPARAND         none (untestable: no comparand)    no external comparand proposed (auto-NULL)
+  DU-PU2-RE           da-pu2-ri-to   3 COMMON      N UNPASSABLE_CATEGORY  proper_name;secure_signs           candidate-intrinsic gate(s) fail regardless of match: proper_name (cat=COMMON), secure_signs (transfer-uncertain PU2)
+  PU2-RE              -              2 NONE        N NO_COMPARAND         none (untestable: no comparand)    no external comparand proposed (auto-NULL)
+
+  CORRECTED HEADLINE (R518): 0 of 3 substantively testable (20 untestable by construction, 2 matched-but-gated)
+    classes: NO_COMPARAND=11, UNPASSABLE_LENGTH=1, UNPASSABLE_CATEGORY=8, MATCH_BUT_GATED=2, SUBSTANTIVE_FAIL=3, PASS=0
+    stricter count -- testable AND same-length comparand: 1 of 3
+  NOTE: 5 NAME-comparand hypotheses on the S3 family (JA-SA-SA-RA-ME etc.) are
+  unpassable because R518's external_non_circular gate is keyed on the LA
+  TOKEN (tok in PROGRAM_INTERNAL), not on the comparand: an externally
+  attested Ugaritic / Hurrian theonym cannot pass for these tokens under any
+  match. 2 candidates (I-DA-MA-TE, DA-MA-TE) strict-match and are rejected by
+  the same gate as self-matches (comparand == the token's own LB reading), a
+  rule that also rejects every exact LB homograph -- see B.4.
+
+B.3  Power by length under R518's 8-gate stack (external_non_circular, proper_name,
+     secure_signs treated as satisfied)
+   n  P(pass) impl.  P(pass) R421-E P(self-strict)  P(pc<.01) MC  P(pc<.01) exact pool_strict  E[count] binding gates
+   2          0.000           0.000          1.000         0.998            1.000      0.0622    17.347 E[chance]<1 (R421: expected count<1);length>=3;pool_strict_null<0.05
+   3          1.000           0.000          1.000         1.000            1.000      0.0063     1.777 E[chance]<1 (R421: expected count<1)
+   4          1.000           1.000          1.000         1.000            1.000      0.0001     0.013 none
+   5          1.000           1.000          1.000         1.000            1.000      0.0000     0.000 none
+   6          1.000           1.000          1.000         1.000            1.000      0.0000     0.000 none
+
+B.4  Supplementary: the registered anchors under R518's 8-gate stack
+  PA-I-TO      /pa-i-to/ ~ /pa-i-to/  f=2 sites=1 n=3 signs=SECURE  match=STRICT
+      gates: strict_match=Y, external_non_circular=N, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y
+      pc_strict(MC)=0.0001 pc_strict(exact)=0.000048 pool_strict=0.0063 P(>=1)=0.8317 E[count]=1.777
+      >>> as implemented: NULL  (rejected by: external_non_circular)   | with R421 expected-count gate: NULL  (rejected by: external_non_circular;E[chance]<1)
+  SE-TO-I-JA   /se-to-i-ja/ ~ /se-to-i-ja/  f=1 sites=1 n=4 signs=SECURE  match=STRICT
+      gates: strict_match=Y, external_non_circular=N, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y
+      pc_strict(MC)=0.0000 pc_strict(exact)=0.000004 pool_strict=0.0001 P(>=1)=0.0133 E[count]=0.013
+      >>> as implemented: NULL  (rejected by: external_non_circular)   | with R421 expected-count gate: NULL  (rejected by: external_non_circular)
+  SU-KI-RI-TA  /su-ki-ri-ta/ ~ /su-ki-ri-ta/  f=1 sites=1 n=4 signs=SECURE  match=STRICT
+      gates: strict_match=Y, external_non_circular=N, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y
+      pc_strict(MC)=0.0000 pc_strict(exact)=0.000001 pool_strict=0.0001 P(>=1)=0.0133 E[count]=0.013
+      >>> as implemented: NULL  (rejected by: external_non_circular)   | with R421 expected-count gate: NULL  (rejected by: external_non_circular)
+  U-MI-NA-SI   /u-mi-na-si/ ~ /a-mi-ni-so/  f=2 sites=1 n=4 signs=SECURE  match=LOOSE-only
+      gates: strict_match=N, external_non_circular=Y, proper_name=Y, secure_signs=Y, length>=3=Y, pc_strict_null<0.01=Y, pool_strict_null<0.05=Y, E[chance]<1=Y
+      pc_strict(MC)=0.0000 pc_strict(exact)=0.000001 pool_strict=0.0001 P(>=1)=0.0133 E[count]=0.013
+      >>> as implemented: NULL  (rejected by: strict_match)   | with R421 expected-count gate: NULL  (rejected by: strict_match)
+
+  anchors rejected by R518's stack: ['PA-I-TO', 'SE-TO-I-JA', 'SU-KI-RI-TA', 'U-MI-NA-SI']  (informational; not in the verdict rule)
+  An exact LB homograph is, by construction, its own LB-transfer reading, so
+  R518's self-match rule (comparand == reading -> circular) rejects every
+  exact homograph including the accepted toponym anchors. Under that stack no
+  exact-homograph reading could ever pass.
+
+==============================================================================
+C.  R519 -- CHANCERY OPERATOR ETYMOLOGIES  (headline '0 of 18')
+------------------------------------------------------------------------------
+C.1  R519's own nulls re-run in its seed (519) and call order vs the results file
+  sign bag: 4140 sign tokens over 850 distinct syllabic tokens
+  full lexicon n=2: loose 0.2616 (file 0.2616)  strict 0.0541 (file 0.0541)  replicated
+  full lexicon n=3: loose 0.0353 (file 0.0353)  strict 0.0023 (file 0.0023)  replicated
+  full lexicon n=4: loose 0.0002 (file 0.0002)  strict 0.0000 (file 0.0000)  replicated
+  class sub-lexicon nulls replicated: 9/9
+  per-operator family strict nulls: KU-RO=0.0098, KI-RO=0.0033, PO-TO-KU-RO=0.0000, SA-RA2=0.0054  (replicated 4/4)
+
+C.2  Gate-passability census (fabricated controls classified first as UNPASSABLE_CATEGORY)
+  operator     etymon        n class-null strict class                deciding gate              reason
+  KU-RO        ku-lu         2     0.0197      Y MATCH_BUT_GATED      length>=3                  strict match rejected by gate(s): length>=3
+  KU-RO        ko-lo         2     0.0197      Y MATCH_BUT_GATED      length>=3                  strict match rejected by gate(s): length>=3
+  KU-RO        ka-lu         2     0.0197      N UNPASSABLE_LENGTH    length>=3                  unsatisfiable at this length: length>=3
+  KU-RO        ho-lo         2     0.0197      Y MATCH_BUT_GATED      length>=3                  strict match rejected by gate(s): length>=3
+  KU-RO        ku-ki-lo      2     0.0197      N UNPASSABLE_LENGTH    length>=3                  unsatisfiable at this length: length>=3
+  KI-RO        ha-se-ru      2     0.0223      N UNPASSABLE_LENGTH    length>=3                  unsatisfiable at this length: length>=3
+  KI-RO        ka-re-o       2     0.0223      N UNPASSABLE_LENGTH    length>=3                  unsatisfiable at this length: length>=3
+  KI-RO        ka-re         2     0.0223      N UNPASSABLE_LENGTH    length>=3                  unsatisfiable at this length: length>=3
+  KI-RO        o-pe-ro       2     0.0223      N UNPASSABLE_LENGTH    length>=3                  unsatisfiable at this length: length>=3
+  KI-RO        ki-ru         2     0.0223      Y UNPASSABLE_CATEGORY  cited_not_control          fabricated control skeleton; matches are by construction, never evidence
+  PO-TO-KU-RO  pa-to-ko-lo   4     0.0000      N UNPASSABLE_CATEGORY  cited_not_control          fabricated control skeleton; matches are by construction, never evidence
+  PO-TO-KU-RO  na-pa-ru      4     0.0000      N SUBSTANTIVE_FAIL     strict_match               testable; no strict match
+  PO-TO-KU-RO  po-lu         4     0.0000      N SUBSTANTIVE_FAIL     strict_match               testable; no strict match
+  SA-RA2       sa-la         2     0.0129      Y MATCH_BUT_GATED      secure_signs;length>=3     strict match rejected by gate(s): secure_signs, length>=3
+  SA-RA2       sa-ra         2     0.0129      Y UNPASSABLE_CATEGORY  cited_not_control          fabricated control skeleton; matches are by construction, never evidence
+  SA-RA2       sa-ru         2     0.0129      N UNPASSABLE_LENGTH    length>=3                  unsatisfiable at this length: length>=3; also candidate-intrinsic: secure_signs (transfer-uncertain RA2)
+  SA-RA2       sa-qa-lu      2     0.0129      N UNPASSABLE_LENGTH    length>=3                  unsatisfiable at this length: length>=3; also candidate-intrinsic: secure_signs (transfer-uncertain RA2)
+  SA-RA2       za-za         2     0.0129      N UNPASSABLE_LENGTH    length>=3                  unsatisfiable at this length: length>=3; also candidate-intrinsic: secure_signs (transfer-uncertain RA2)
+
+  CORRECTED HEADLINE (R519): 0 of 2 substantively testable (12 untestable by construction, 4 matched-but-gated)
+    classes: NO_COMPARAND=0, UNPASSABLE_LENGTH=9, UNPASSABLE_CATEGORY=3, MATCH_BUT_GATED=4, SUBSTANTIVE_FAIL=2, PASS=0
+    stricter count -- testable AND same-length comparand: 0 of 2
+
+C.3  KU-RO ~ ku-lu (Akk. kullu) -- the script's own matcher
+  strict_match('ku-ro','ku-lu') = True   skeleton_match = True
+  gates failed: length>=3  -> class MATCH_BUT_GATED
+  n = 2 -> gate 'length>=3' fails BY CONSTRUCTION; every other gate is satisfied (cited, secure signs, family null 0.0098 < 0.05)
+  null context: full-lexicon strict null at n=2 = 0.0541; ALL/TOTAL class strict null at n=2 = 0.0197; P(random 2-sign LA word strict-matches ku-lu) = 0.0049
+  STATUS: a strict match at n=2 has a null match rate of roughly 5% against
+  the battery's own full comparand lexicon; it is neither promoted nor
+  dismissed here and REMAINS UNADJUDICATED. This is not a reading.
+
+C.4  Power by length under R519's gate (cited_not_control and secure_signs treated as
+     satisfied; the family null of a simulated truth is its own per-comparand null)
+  n=2: P(pass|true) = 0.000   P(self strict) = 1.000   P(family null<0.05) MC = 1.000, exact = 1.000   binding: length>=3
+  n=3: P(pass|true) = 1.000   P(self strict) = 1.000   P(family null<0.05) MC = 1.000, exact = 1.000   binding: none
+  n=4: P(pass|true) = 1.000   P(self strict) = 1.000   P(family null<0.05) MC = 1.000, exact = 1.000   binding: none
+  n=5: P(pass|true) = 1.000   P(self strict) = 1.000   P(family null<0.05) MC = 1.000, exact = 1.000   binding: none
+  n=6: P(pass|true) = 1.000   P(self strict) = 1.000   P(family null<0.05) MC = 1.000, exact = 1.000   binding: none
+
+==============================================================================
+D.  R627 -- HELD-OUT AFFIX PRODUCTIVITY  (100 tests, BH q; reported passes: 0)
+------------------------------------------------------------------------------
+  corpus: data\lineara.xyz\inscriptions.json records=1721 eligible types=932  committed tests=100 permutations=50000
+  affix tests recomputed: 100 (held-out trial counts match the committed JSON for 100/100)
+  Perfect-signal floor: p_floor = (usable x P_reach + 1) / (usable + 1), the
+  expected p when every held-out trial succeeds, where P_reach = product over
+  the affix's trials of the success rate of its matched null pool (the
+  probability the null also attains the maximum score), evaluated under the
+  same counterfactual -- the affix's own failing trials count as successes
+  inside their pools, so P_reach is never an artificial zero -- and usable =
+  50,000 (hard resolution floor 1/(usable+1) = 2.00e-05). q_floor_alone = BH q
+  of p_floor inserted among the other 99 OBSERVED p values (all observed q are
+  1.0); q_floor_joint = BH over all 100 floors (every affix perfect at once,
+  the most favourable multiplicity scenario). The structural gates (>=3
+  successes across >=2 folds and >=2 sites, >=1 leave-one-site-out success)
+  are achievable iff the affix has that many held-out trials.
+
+  kind    affix trials  obs    obs_p   P_reach   p_floor  q_alone  q_joint struct  passable
+  prefix  A         99   32   0.0732  1.40e-39  2.00e-05 2.00e-03 6.55e-05      Y         Y
+  prefix  I         44   18   0.2208  1.02e-20  2.00e-05 2.00e-03 6.55e-05      Y         Y
+  prefix  JA        46   13   0.9908  1.45e-18  2.00e-05 2.00e-03 6.55e-05      Y         Y
+  suffix  NA        41   16   0.4006  2.94e-17  2.00e-05 2.00e-03 6.55e-05      Y         Y
+  suffix  TI        38   17   0.2068  6.04e-17  2.00e-05 2.00e-03 6.55e-05      Y         Y
+  suffix  TE        36   12   0.5415  6.43e-17  2.00e-05 2.00e-03 6.55e-05      Y         Y
+  suffix  RE        39   14   0.8133  5.57e-15  2.00e-05 2.00e-03 6.55e-05      Y         Y
+  suffix  JA        42   20   0.5208  3.60e-14  2.00e-05 2.00e-03 6.55e-05      Y         Y
+  prefix  KA        30   16   0.1846  5.24e-14  2.00e-05 2.00e-03 6.55e-05      Y         Y
+  prefix  DA        29   13   0.4579  1.12e-12  2.00e-05 2.00e-03 6.55e-05      Y         Y
+  suffix  RA        31   16   0.3962  4.95e-12  2.00e-05 2.00e-03 6.55e-05      Y         Y
+  suffix  SE        19    7   0.1382  5.02e-12  2.00e-05 2.00e-03 6.55e-05      Y         Y
+  suffix  NE        24    8   0.8275  1.20e-11  2.00e-05 2.00e-03 6.55e-05      Y         Y
+  prefix  U         25    8   0.9228  3.25e-11  2.00e-05 2.00e-03 6.55e-05      Y         Y
+  suffix  TA        29   14   0.6463  5.39e-11  2.00e-05 2.00e-03 6.55e-05      Y         Y
+  prefix  KU        28   17   0.1744  4.27e-10  2.00e-05 2.00e-03 6.55e-05      Y         Y
+  suffix  SI        25   11   0.5988  4.86e-10  2.00e-05 2.00e-03 6.55e-05      Y         Y
+  prefix  TA        24    9   0.8214  4.91e-10  2.00e-05 2.00e-03 6.55e-05      Y         Y
+  prefix  TU        18    9   0.2588  8.06e-10  2.00e-05 2.00e-03 6.55e-05      Y         Y
+  prefix  KI        20    9   0.6575  5.07e-09  2.00e-05 2.00e-03 6.55e-05      Y         Y
+  ...
+  suffix  VS         5    0   1.0000  7.93e-01  7.93e-01 1.00e+00 7.93e-01      Y         N
+  suffix  *305       5    5   0.6324  6.33e-01  6.33e-01 1.00e+00 6.40e-01      Y         N
+  suffix  *321       4    3   0.8772  4.08e-01  4.08e-01 1.00e+00 4.16e-01      N         N
+  suffix  *301       4    2   0.9856  2.66e-01  2.66e-01 1.00e+00 2.74e-01      Y         N
+  prefix  *301       4    3   0.8395  2.44e-01  2.44e-01 1.00e+00 2.54e-01      Y         N
+  prefix  NE         4    4   0.2192  2.20e-01  2.20e-01 1.00e+00 2.32e-01      Y         N
+  prefix  RO         5    5   0.1682  1.67e-01  1.67e-01 1.00e+00 1.78e-01      Y         N
+  suffix  PU2        4    2   0.9344  1.49e-01  1.49e-01 1.00e+00 1.61e-01      Y         N
+
+  affixes whose q<0.05 was achievable alone (perfect signal)     : 60/100
+  ... AND whose structural gates were achievable (passable alone): 60/100
+  passable in the joint every-affix-perfect scenario             : 87/100
+  structural gates achievable                                     : 98/100
+  reported passes (committed R627)                                : 0/100
+  affixes that could NOT have passed even with a perfect signal   : 40  (prefix:*301, prefix:*306, prefix:B, prefix:DE, prefix:E, prefix:KO, prefix:NA, prefix:NE, prefix:NI, prefix:NU, prefix:PA3, prefix:PU, prefix:RE, prefix:RO, prefix:TE, prefix:WA, prefix:ZU, suffix:*118, suffix:*301, suffix:*305, suffix:*321, suffix:DU, suffix:E, suffix:JE, suffix:KE, suffix:MU, suffix:NU, suffix:PA, suffix:PI, suffix:PU, suffix:PU2, suffix:QA, suffix:RI, suffix:SA, suffix:SU, suffix:TA2, suffix:U, suffix:VS, suffix:WI, suffix:ZU)
+
+==============================================================================
+E.  R628 -- FORMULA-GAP INDUCTION  (vacuous denominator)
+------------------------------------------------------------------------------
+  ordered documents: 16 (matches frozen r623 set: True; committed: 16)
+  non-anchor candidate word occurrences: 25; distinct candidate words: 25; max physical artifacts per word: 1
+  words on >=2 artifacts (eligibility threshold): 0   committed eligible_candidate_types: 0
+  Every recurring-candidate statistic in R628 (interval p, BH q, split
+  replication, slot gate) is evaluated over an EMPTY candidate set. Its
+  verdict 'no recurring non-anchor word passes every gate' is 0 of 0: the
+  round tested nothing and its negative carries no evidential weight about
+  formula-gap words.
+
+==============================================================================
+F.  CORRECTED HEADLINES
+------------------------------------------------------------------------------
+  R508: reported '0 of 26'  ->  0 of 4 substantively testable (19 untestable by construction, 3 matched-but-gated); testable fraction 0.154; testable with same-length comparand 4
+  R518: reported '0 of 25'  ->  0 of 3 substantively testable (20 untestable by construction, 2 matched-but-gated); testable fraction 0.120; testable with same-length comparand 1
+  R519: reported '0 of 18'  ->  0 of 2 substantively testable (12 untestable by construction, 4 matched-but-gated); testable fraction 0.111; testable with same-length comparand 0
+  R627: reported 0 of 100 affixes pass  ->  60 of 100 could have passed alone under a perfect signal (87 jointly)
+  R628: reported 'no word passes'  ->  0 of 0 candidate types tested (vacuous)
+
+  Prior-audit facts, checked against the numbers above ([OK] verified, [DIFFERS] corrected):
+    [OK] r508 has 26 candidates, 11 with proposed='' (auto-NULL)
+    [OK] r508 gate is a 7-way conjunction
+    [OK] r508 pooled strict null at n=2 is 0.0532 (replicated bit-exactly)
+    [OK] 2-syllable r508 items cannot pass
+    [DIFFERS] ... because E[>=1 chance]=1.000 -- NO: the gate as implemented is P(>=1)<1, which PASSES at n=2 (0.9999998 < 1); the block comes from length>=3 and pool_strict_null<0.05
+    [OK] r518 has 25 candidates and an 8-way gate
+    [OK] r518 has 11 auto-NULL items (8 without comparand + 3 unreadable *301 openers)
+    [OK] I-DA-MA-TE / DA-MA-TE strict-match but fail external_non_circular
+    [OK] r519 requires n>=3; three of four operators are 2-syllable
+    [OK] KU-RO ~ ku-lu strict-matches and is rejected on length alone
+    [OK] r627 applies BH over 100 tests
+    [OK] r628 tested 0 recurring candidate types
+
+==============================================================================
+VERDICT
+------------------------------------------------------------------------------
+  RULE: NEGATIVE_BATTERIES_UNDERPOWERED_RELABEL_AS_UNTESTED if (C1) the substantively-
+        testable fraction < 0.5 in >=2 of the 3 reading batteries, OR (C2) any of the three
+        task-specified accepted anchors fails R508's as-implemented stack, OR (C3)
+        P(pass|true,n=2)=0 for both R508 and R519; NEGATIVE_BATTERIES_ADEQUATELY_POWERED
+        if none of C1-C3 and min power over n=3..6 >= 0.8 for R508, R518 and R519; MIXED
+        otherwise.
+  C1 = True  (testable fractions: r508=0.154, r518=0.120, r519=0.111)
+  C2 = False  (task-specified anchors rejected: none; with the supplementary U-MI-NA-SI included: ['U-MI-NA-SI'] -> label NEGATIVE_BATTERIES_UNDERPOWERED_RELABEL_AS_UNTESTED)
+  C3 = True  (P(pass|true,n=2): r508=0.000, r518=0.000, r519=0.000)
+  min power n=3..6: r508=1.000, r518=1.000, r519=1.000
+  LABEL: NEGATIVE_BATTERIES_UNDERPOWERED_RELABEL_AS_UNTESTED
+  SUMMARY: the reading batteries' '0 of N' negatives are, for most of N,
+  statements about the instrument (short candidates, common-word or
+  uncertain-sign candidates, token-keyed circularity, missing comparands,
+  length-mismatched comparands), not about the readings. The corrected counts
+  above are the ones that may be quoted. No candidate is promoted; the
+  2-syllable strict matches (I-RA2, PA-DE, PI-SA, KU-RO~ku-lu/ko-lo/ho-lo,
+  SA-RA2~sa-la) stay unadjudicated at a ~5% null rate, and the substrate
+  posterior is unmoved.
+==============================================================================
+END R688
+==============================================================================

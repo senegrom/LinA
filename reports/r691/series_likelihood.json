@@ -1,0 +1,858 @@
+{
+  "round": "r691",
+  "n_min": 5,
+  "threshold": 0.6,
+  "selected_variant": "multiplicity",
+  "tilt": {
+    "la": {
+      "rho": 1.0177022913210076,
+      "pairs": 561,
+      "same": 57,
+      "endpoint_expected": 56.11853832442067,
+      "mean_partners": 24.0
+    },
+    "lb": {
+      "rho": 1.1280199588048636,
+      "pairs": 11587,
+      "same": 1164,
+      "endpoint_expected": 1045.1523258824543,
+      "mean_partners": 378.88709677419354
+    }
+  },
+  "lb_series_multiplicity": {
+    "name": "LB series",
+    "distinct_partners": false,
+    "signs": 62,
+    "predicted": 5,
+    "abstained": 57,
+    "abstention_rate": 0.9193548387096774,
+    "accuracy_non_abstained": 0.8,
+    "top1_overall": 0.3870967741935484,
+    "majority_class": "VOWEL",
+    "majority_acc_non_abstained": 0.2,
+    "bins": {
+      "0.6-0.7": {
+        "n": 2,
+        "acc": 1.0
+      },
+      "0.7-0.8": {
+        "n": 2,
+        "acc": 1.0
+      },
+      "0.8-0.9": {
+        "n": 0,
+        "acc": null
+      },
+      "0.9-1.0": {
+        "n": 1,
+        "acc": 0.0
+      }
+    },
+    "abstention_reasons": {
+      "ABSTAIN_BELOW_THRESHOLD": 56,
+      "ABSTAIN_TOO_FEW_PARTNERS": 1
+    }
+  },
+  "lb_series_distinct": {
+    "name": "LB series",
+    "distinct_partners": true,
+    "signs": 62,
+    "predicted": 0,
+    "abstained": 62,
+    "abstention_rate": 1.0,
+    "accuracy_non_abstained": 0.0,
+    "top1_overall": 0.0,
+    "majority_class": "VOWEL",
+    "majority_acc_non_abstained": 0.0,
+    "bins": {
+      "0.6-0.7": {
+        "n": 0,
+        "acc": null
+      },
+      "0.7-0.8": {
+        "n": 0,
+        "acc": null
+      },
+      "0.8-0.9": {
+        "n": 0,
+        "acc": null
+      },
+      "0.9-1.0": {
+        "n": 0,
+        "acc": null
+      }
+    },
+    "abstention_reasons": {
+      "ABSTAIN_BELOW_THRESHOLD": 61,
+      "ABSTAIN_TOO_FEW_PARTNERS": 1
+    }
+  },
+  "lb_series": {
+    "name": "LB series",
+    "distinct_partners": false,
+    "signs": 62,
+    "predicted": 5,
+    "abstained": 57,
+    "abstention_rate": 0.9193548387096774,
+    "accuracy_non_abstained": 0.8,
+    "top1_overall": 0.3870967741935484,
+    "majority_class": "VOWEL",
+    "majority_acc_non_abstained": 0.2,
+    "bins": {
+      "0.6-0.7": {
+        "n": 2,
+        "acc": 1.0
+      },
+      "0.7-0.8": {
+        "n": 2,
+        "acc": 1.0
+      },
+      "0.8-0.9": {
+        "n": 0,
+        "acc": null
+      },
+      "0.9-1.0": {
+        "n": 1,
+        "acc": 0.0
+      }
+    },
+    "abstention_reasons": {
+      "ABSTAIN_BELOW_THRESHOLD": 56,
+      "ABSTAIN_TOO_FEW_PARTNERS": 1
+    }
+  },
+  "la_series": {
+    "name": "LA series",
+    "distinct_partners": false,
+    "signs": 53,
+    "predicted": 0,
+    "abstained": 53,
+    "abstention_rate": 1.0,
+    "accuracy_non_abstained": 0.0,
+    "top1_overall": 0.0,
+    "majority_class": "VOWEL",
+    "majority_acc_non_abstained": 0.0,
+    "bins": {
+      "0.6-0.7": {
+        "n": 0,
+        "acc": null
+      },
+      "0.7-0.8": {
+        "n": 0,
+        "acc": null
+      },
+      "0.8-0.9": {
+        "n": 0,
+        "acc": null
+      },
+      "0.9-1.0": {
+        "n": 0,
+        "acc": null
+      }
+    },
+    "abstention_reasons": {
+      "ABSTAIN_NO_POSITIVE_EVIDENCE": 15,
+      "ABSTAIN_TOO_FEW_PARTNERS": 8,
+      "ABSTAIN_BELOW_THRESHOLD": 30
+    }
+  },
+  "lb_vowel": {
+    "name": "LB vowel",
+    "distinct_partners": false,
+    "signs": 62,
+    "predicted": 1,
+    "abstained": 61,
+    "abstention_rate": 0.9838709677419355,
+    "accuracy_non_abstained": 0.0,
+    "top1_overall": 0.3709677419354839,
+    "majority_class": "A",
+    "majority_acc_non_abstained": 1.0,
+    "bins": {
+      "0.6-0.7": {
+        "n": 0,
+        "acc": null
+      },
+      "0.7-0.8": {
+        "n": 1,
+        "acc": 0.0
+      },
+      "0.8-0.9": {
+        "n": 0,
+        "acc": null
+      },
+      "0.9-1.0": {
+        "n": 0,
+        "acc": null
+      }
+    },
+    "abstention_reasons": {
+      "ABSTAIN_BELOW_THRESHOLD": 60,
+      "ABSTAIN_TOO_FEW_PARTNERS": 1
+    }
+  },
+  "la_vowel": {
+    "name": "LA vowel",
+    "distinct_partners": false,
+    "signs": 53,
+    "predicted": 0,
+    "abstained": 53,
+    "abstention_rate": 1.0,
+    "accuracy_non_abstained": 0.0,
+    "top1_overall": 0.2830188679245283,
+    "majority_class": "A",
+    "majority_acc_non_abstained": 0.0,
+    "bins": {
+      "0.6-0.7": {
+        "n": 0,
+        "acc": null
+      },
+      "0.7-0.8": {
+        "n": 0,
+        "acc": null
+      },
+      "0.8-0.9": {
+        "n": 0,
+        "acc": null
+      },
+      "0.9-1.0": {
+        "n": 0,
+        "acc": null
+      }
+    },
+    "abstention_reasons": {
+      "ABSTAIN_NO_POSITIVE_EVIDENCE": 45,
+      "ABSTAIN_TOO_FEW_PARTNERS": 8
+    }
+  },
+  "control_pass": false,
+  "calibrated_bins": [],
+  "unlabelled": [
+    {
+      "sign": "*164",
+      "n_partners": 1,
+      "partners": "DA",
+      "counts": {
+        "D": 1
+      },
+      "top": "VOWEL",
+      "posterior": 0.0998618090466669,
+      "llr": -0.0014819809885424056,
+      "decision": "ABSTAIN_TOO_FEW_PARTNERS",
+      "partners_needed_at_observed_share": null,
+      "r669_winner": "a",
+      "r669_series_agrees": true
+    },
+    {
+      "sign": "*188",
+      "n_partners": 6,
+      "partners": "A E I NI RE ZU",
+      "counts": {
+        "VOWEL": 3,
+        "R": 1,
+        "Z": 1,
+        "N": 1
+      },
+      "top": "VOWEL",
+      "posterior": 0.10445300492824028,
+      "llr": 0.04375040611835487,
+      "decision": "ABSTAIN_BELOW_THRESHOLD",
+      "partners_needed_at_observed_share": 321,
+      "r669_winner": "a",
+      "r669_series_agrees": true
+    },
+    {
+      "sign": "*21F",
+      "n_partners": 7,
+      "partners": "DI KU PA QA QE SA SI",
+      "counts": {
+        "Q": 2,
+        "S": 2,
+        "K": 1,
+        "D": 1,
+        "P": 1
+      },
+      "top": "K",
+      "posterior": 0.10026395329327026,
+      "llr": 0.0008905069810090961,
+      "decision": "ABSTAIN_BELOW_THRESHOLD",
+      "partners_needed_at_observed_share": null,
+      "r669_winner": "ra",
+      "r669_series_agrees": false
+    },
+    {
+      "sign": "*301",
+      "n_partners": 10,
+      "partners": "E KA KE KI NA NI QE RI TE TU",
+      "counts": {
+        "Q": 1,
+        "T": 2,
+        "VOWEL": 1,
+        "K": 3,
+        "R": 1,
+        "N": 2
+      },
+      "top": "K",
+      "posterior": 0.10284481655459939,
+      "llr": 0.028846686760760725,
+      "decision": "ABSTAIN_BELOW_THRESHOLD",
+      "partners_needed_at_observed_share": null,
+      "r669_winner": "ma",
+      "r669_series_agrees": false
+    },
+    {
+      "sign": "*305",
+      "n_partners": 19,
+      "partners": "A DI JE JU KA KIx2 KO KU MA MU NA PA QA RU SA SIx2 TI",
+      "counts": {
+        "M": 2,
+        "VOWEL": 1,
+        "K": 5,
+        "S": 3,
+        "P": 1,
+        "N": 1,
+        "T": 1,
+        "J": 2,
+        "R": 1,
+        "Q": 1,
+        "D": 1
+      },
+      "top": "K",
+      "posterior": 0.10439658349318477,
+      "llr": 0.04252550336720322,
+      "decision": "ABSTAIN_BELOW_THRESHOLD",
+      "partners_needed_at_observed_share": null,
+      "r669_winner": "a",
+      "r669_series_agrees": false
+    },
+    {
+      "sign": "*306",
+      "n_partners": 6,
+      "partners": "DA DE MI RI SI TE",
+      "counts": {
+        "R": 1,
+        "T": 1,
+        "M": 1,
+        "D": 2,
+        "S": 1
+      },
+      "top": "T",
+      "posterior": 0.10064118622399953,
+      "llr": 0.006481875676530382,
+      "decision": "ABSTAIN_BELOW_THRESHOLD",
+      "partners_needed_at_observed_share": null,
+      "r669_winner": "a",
+      "r669_series_agrees": false
+    },
+    {
+      "sign": "*307",
+      "n_partners": 2,
+      "partners": "JA TA",
+      "counts": {
+        "J": 1,
+        "T": 1
+      },
+      "top": "T",
+      "posterior": 0.10141582307759914,
+      "llr": 0.013858912347645531,
+      "decision": "ABSTAIN_TOO_FEW_PARTNERS",
+      "partners_needed_at_observed_share": 341,
+      "r669_winner": "",
+      "r669_series_agrees": null
+    },
+    {
+      "sign": "*308",
+      "n_partners": 5,
+      "partners": "DA DU JA KA TI",
+      "counts": {
+        "T": 1,
+        "K": 1,
+        "D": 2,
+        "J": 1
+      },
+      "top": "T",
+      "posterior": 0.10085082925713902,
+      "llr": 0.00832613484430917,
+      "decision": "ABSTAIN_BELOW_THRESHOLD",
+      "partners_needed_at_observed_share": null,
+      "r669_winner": "",
+      "r669_series_agrees": null
+    },
+    {
+      "sign": "*312",
+      "n_partners": 4,
+      "partners": "OLE SA TA U",
+      "counts": {
+        "S": 1,
+        "T": 1,
+        "OL": 1,
+        "VOWEL": 1
+      },
+      "top": "VOWEL",
+      "posterior": 0.10124549535012536,
+      "llr": 0.011619506729033481,
+      "decision": "ABSTAIN_TOO_FEW_PARTNERS",
+      "partners_needed_at_observed_share": null,
+      "r669_winner": "a",
+      "r669_series_agrees": true
+    },
+    {
+      "sign": "*314",
+      "n_partners": 1,
+      "partners": "RA",
+      "counts": {
+        "R": 1
+      },
+      "top": "R",
+      "posterior": 0.1014835089752955,
+      "llr": 0.014979008655811362,
+      "decision": "ABSTAIN_TOO_FEW_PARTNERS",
+      "partners_needed_at_observed_share": 159,
+      "r669_winner": "a",
+      "r669_series_agrees": false
+    },
+    {
+      "sign": "*317",
+      "n_partners": 0,
+      "partners": "",
+      "counts": {},
+      "top": "VOWEL",
+      "posterior": 0.1,
+      "llr": 0.0,
+      "decision": "ABSTAIN_TOO_FEW_PARTNERS",
+      "partners_needed_at_observed_share": null,
+      "r669_winner": "",
+      "r669_series_agrees": null
+    },
+    {
+      "sign": "*318",
+      "n_partners": 1,
+      "partners": "DI",
+      "counts": {
+        "D": 1
+      },
+      "top": "VOWEL",
+      "posterior": 0.0998618090466669,
+      "llr": -0.0014819809885424056,
+      "decision": "ABSTAIN_TOO_FEW_PARTNERS",
+      "partners_needed_at_observed_share": null,
+      "r669_winner": "",
+      "r669_series_agrees": null
+    },
+    {
+      "sign": "*321",
+      "n_partners": 10,
+      "partners": "DA DI PA PI RA RE RO RU ZA ZU",
+      "counts": {
+        "R": 4,
+        "D": 2,
+        "Z": 2,
+        "P": 2
+      },
+      "top": "R",
+      "posterior": 0.10464146408366844,
+      "llr": 0.044505502458894994,
+      "decision": "ABSTAIN_BELOW_THRESHOLD",
+      "partners_needed_at_observed_share": null,
+      "r669_winner": "a",
+      "r669_series_agrees": false
+    },
+    {
+      "sign": "*322",
+      "n_partners": 2,
+      "partners": "A TE",
+      "counts": {
+        "T": 1,
+        "VOWEL": 1
+      },
+      "top": "VOWEL",
+      "posterior": 0.10141771974072708,
+      "llr": 0.014583468706118293,
+      "decision": "ABSTAIN_TOO_FEW_PARTNERS",
+      "partners_needed_at_observed_share": 325,
+      "r669_winner": "",
+      "r669_series_agrees": null
+    },
+    {
+      "sign": "*324",
+      "n_partners": 1,
+      "partners": "ZU",
+      "counts": {
+        "Z": 1
+      },
+      "top": "VOWEL",
+      "posterior": 0.09993234440612007,
+      "llr": -0.0014819809885424056,
+      "decision": "ABSTAIN_TOO_FEW_PARTNERS",
+      "partners_needed_at_observed_share": null,
+      "r669_winner": "",
+      "r669_series_agrees": null
+    },
+    {
+      "sign": "*325",
+      "n_partners": 2,
+      "partners": "DE DU",
+      "counts": {
+        "D": 2
+      },
+      "top": "VOWEL",
+      "posterior": 0.099721540867268,
+      "llr": -0.0029639619770848113,
+      "decision": "ABSTAIN_TOO_FEW_PARTNERS",
+      "partners_needed_at_observed_share": null,
+      "r669_winner": "a3",
+      "r669_series_agrees": false
+    },
+    {
+      "sign": "*327",
+      "n_partners": 3,
+      "partners": "A KA U",
+      "counts": {
+        "K": 1,
+        "VOWEL": 2
+      },
+      "top": "VOWEL",
+      "posterior": 0.10303160082206599,
+      "llr": 0.03064891840077899,
+      "decision": "ABSTAIN_TOO_FEW_PARTNERS",
+      "partners_needed_at_observed_share": 231,
+      "r669_winner": "",
+      "r669_series_agrees": null
+    },
+    {
+      "sign": "*328",
+      "n_partners": 1,
+      "partners": "RO",
+      "counts": {
+        "R": 1
+      },
+      "top": "R",
+      "posterior": 0.1014835089752955,
+      "llr": 0.014979008655811362,
+      "decision": "ABSTAIN_TOO_FEW_PARTNERS",
+      "partners_needed_at_observed_share": 159,
+      "r669_winner": "",
+      "r669_series_agrees": null
+    },
+    {
+      "sign": "*333",
+      "n_partners": 1,
+      "partners": "JA",
+      "counts": {
+        "J": 1
+      },
+      "top": "VOWEL",
+      "posterior": 0.09989708437212805,
+      "llr": -0.0014819809885424056,
+      "decision": "ABSTAIN_TOO_FEW_PARTNERS",
+      "partners_needed_at_observed_share": null,
+      "r669_winner": "a",
+      "r669_series_agrees": true
+    },
+    {
+      "sign": "*344",
+      "n_partners": 0,
+      "partners": "",
+      "counts": {},
+      "top": "VOWEL",
+      "posterior": 0.1,
+      "llr": 0.0,
+      "decision": "ABSTAIN_TOO_FEW_PARTNERS",
+      "partners_needed_at_observed_share": null,
+      "r669_winner": "",
+      "r669_series_agrees": null
+    },
+    {
+      "sign": "*345",
+      "n_partners": 5,
+      "partners": "DI KU PA SA SI",
+      "counts": {
+        "S": 2,
+        "K": 1,
+        "D": 1,
+        "P": 1
+      },
+      "top": "K",
+      "posterior": 0.10058127494347108,
+      "llr": 0.005649628038778812,
+      "decision": "ABSTAIN_BELOW_THRESHOLD",
+      "partners_needed_at_observed_share": null,
+      "r669_winner": "",
+      "r669_series_agrees": null
+    },
+    {
+      "sign": "*350",
+      "n_partners": 2,
+      "partners": "DE RE",
+      "counts": {
+        "R": 1,
+        "D": 1
+      },
+      "top": "R",
+      "posterior": 0.10123365121178904,
+      "llr": 0.01241058662841962,
+      "decision": "ABSTAIN_TOO_FEW_PARTNERS",
+      "partners_needed_at_observed_share": 384,
+      "r669_winner": "",
+      "r669_series_agrees": null
+    },
+    {
+      "sign": "*351",
+      "n_partners": 1,
+      "partners": "MI",
+      "counts": {
+        "M": 1
+      },
+      "top": "VOWEL",
+      "posterior": 0.09986175343547762,
+      "llr": -0.0014819809885424056,
+      "decision": "ABSTAIN_TOO_FEW_PARTNERS",
+      "partners_needed_at_observed_share": null,
+      "r669_winner": "",
+      "r669_series_agrees": null
+    },
+    {
+      "sign": "*362",
+      "n_partners": 1,
+      "partners": "TE",
+      "counts": {
+        "T": 1
+      },
+      "top": "T",
+      "posterior": 0.10155689630987078,
+      "llr": 0.015703171515424316,
+      "decision": "ABSTAIN_TOO_FEW_PARTNERS",
+      "partners_needed_at_observed_share": 151,
+      "r669_winner": "",
+      "r669_series_agrees": null
+    },
+    {
+      "sign": "*47",
+      "n_partners": 1,
+      "partners": "DA",
+      "counts": {
+        "D": 1
+      },
+      "top": "VOWEL",
+      "posterior": 0.0998618090466669,
+      "llr": -0.0014819809885424056,
+      "decision": "ABSTAIN_TOO_FEW_PARTNERS",
+      "partners_needed_at_observed_share": null,
+      "r669_winner": "ki",
+      "r669_series_agrees": false
+    },
+    {
+      "sign": "*49",
+      "n_partners": 4,
+      "partners": "JU SU TE TI",
+      "counts": {
+        "T": 2,
+        "S": 1,
+        "J": 1
+      },
+      "top": "T",
+      "posterior": 0.10281339080288195,
+      "llr": 0.027717824695291063,
+      "decision": "ABSTAIN_TOO_FEW_PARTNERS",
+      "partners_needed_at_observed_share": 339,
+      "r669_winner": "a",
+      "r669_series_agrees": false
+    },
+    {
+      "sign": "*516",
+      "n_partners": 5,
+      "partners": "KA MA RU TE TU",
+      "counts": {
+        "R": 1,
+        "K": 1,
+        "T": 2,
+        "M": 1
+      },
+      "top": "T",
+      "posterior": 0.10252818467667256,
+      "llr": 0.025873565527512275,
+      "decision": "ABSTAIN_BELOW_THRESHOLD",
+      "partners_needed_at_observed_share": null,
+      "r669_winner": "",
+      "r669_series_agrees": null
+    },
+    {
+      "sign": "*539",
+      "n_partners": 1,
+      "partners": "QA",
+      "counts": {
+        "Q": 1
+      },
+      "top": "VOWEL",
+      "posterior": 0.099932351105878,
+      "llr": -0.0014819809885424056,
+      "decision": "ABSTAIN_TOO_FEW_PARTNERS",
+      "partners_needed_at_observed_share": null,
+      "r669_winner": "",
+      "r669_series_agrees": null
+    },
+    {
+      "sign": "*554",
+      "n_partners": 1,
+      "partners": "QA",
+      "counts": {
+        "Q": 1
+      },
+      "top": "VOWEL",
+      "posterior": 0.099932351105878,
+      "llr": -0.0014819809885424056,
+      "decision": "ABSTAIN_TOO_FEW_PARTNERS",
+      "partners_needed_at_observed_share": null,
+      "r669_winner": "",
+      "r669_series_agrees": null
+    },
+    {
+      "sign": "*805",
+      "n_partners": 2,
+      "partners": "A NI",
+      "counts": {
+        "N": 1,
+        "VOWEL": 1
+      },
+      "top": "VOWEL",
+      "posterior": 0.10145314988430136,
+      "llr": 0.014583468706118293,
+      "decision": "ABSTAIN_TOO_FEW_PARTNERS",
+      "partners_needed_at_observed_share": 325,
+      "r669_winner": "a2",
+      "r669_series_agrees": false
+    },
+    {
+      "sign": "*82",
+      "n_partners": 0,
+      "partners": "",
+      "counts": {},
+      "top": "VOWEL",
+      "posterior": 0.1,
+      "llr": 0.0,
+      "decision": "ABSTAIN_TOO_FEW_PARTNERS",
+      "partners_needed_at_observed_share": null,
+      "r669_winner": "",
+      "r669_series_agrees": null
+    },
+    {
+      "sign": "*86",
+      "n_partners": 14,
+      "partners": "DA DU I KI KU NU QE RE RO SAx2 SI TI ZA",
+      "counts": {
+        "K": 2,
+        "S": 3,
+        "R": 2,
+        "N": 1,
+        "Q": 1,
+        "VOWEL": 1,
+        "D": 2,
+        "Z": 1,
+        "T": 1
+      },
+      "top": "K",
+      "posterior": 0.10025425164741979,
+      "llr": 0.0017810139620181922,
+      "decision": "ABSTAIN_BELOW_THRESHOLD",
+      "partners_needed_at_observed_share": null,
+      "r669_winner": "do",
+      "r669_series_agrees": false
+    },
+    {
+      "sign": "*905",
+      "n_partners": 2,
+      "partners": "E TE",
+      "counts": {
+        "T": 1,
+        "VOWEL": 1
+      },
+      "top": "VOWEL",
+      "posterior": 0.10141771974072708,
+      "llr": 0.014583468706118293,
+      "decision": "ABSTAIN_TOO_FEW_PARTNERS",
+      "partners_needed_at_observed_share": 325,
+      "r669_winner": "",
+      "r669_series_agrees": null
+    },
+    {
+      "sign": "PA₃",
+      "n_partners": 3,
+      "partners": "NU RO TE",
+      "counts": {
+        "N": 1,
+        "T": 1,
+        "R": 1
+      },
+      "top": "T",
+      "posterior": 0.10116818863908328,
+      "llr": 0.012014653179866743,
+      "decision": "ABSTAIN_TOO_FEW_PARTNERS",
+      "partners_needed_at_observed_share": null,
+      "r669_winner": "",
+      "r669_series_agrees": null
+    },
+    {
+      "sign": "PU₂",
+      "n_partners": 2,
+      "partners": "E NI",
+      "counts": {
+        "N": 1,
+        "VOWEL": 1
+      },
+      "top": "VOWEL",
+      "posterior": 0.10145314988430136,
+      "llr": 0.014583468706118293,
+      "decision": "ABSTAIN_TOO_FEW_PARTNERS",
+      "partners_needed_at_observed_share": 325,
+      "r669_winner": "",
+      "r669_series_agrees": null
+    },
+    {
+      "sign": "RA₂",
+      "n_partners": 15,
+      "partners": "DA DE DI JAx2 KA KO MA PO RA RO RU SA TA TI",
+      "counts": {
+        "M": 1,
+        "R": 3,
+        "P": 1,
+        "D": 3,
+        "T": 2,
+        "S": 1,
+        "J": 2,
+        "K": 2
+      },
+      "top": "R",
+      "posterior": 0.10140340578664606,
+      "llr": 0.014115961638733174,
+      "decision": "ABSTAIN_BELOW_THRESHOLD",
+      "partners_needed_at_observed_share": null,
+      "r669_winner": "",
+      "r669_series_agrees": null
+    },
+    {
+      "sign": "TA₂",
+      "n_partners": 9,
+      "partners": "A DA JU SI SU TA TE TI ZA",
+      "counts": {
+        "D": 1,
+        "VOWEL": 1,
+        "Z": 1,
+        "S": 2,
+        "T": 3,
+        "J": 1
+      },
+      "top": "T",
+      "posterior": 0.10372151003430903,
+      "llr": 0.036043959539600226,
+      "decision": "ABSTAIN_BELOW_THRESHOLD",
+      "partners_needed_at_observed_share": null,
+      "r669_winner": "",
+      "r669_series_agrees": null
+    }
+  ],
+  "verdict": "CONTROL_FAIL",
+  "input_hashes": {
+    "corpus": "630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4",
+    "lb_lexicon": "7259f2c11c6db17fc57be880f6b33269f0a9d20da499beadb400154c994ca768",
+    "r687_module": "f666f490f7fdb694c856ba32ff83a2af7979f5127cfe66f7e1618add7ca465b4"
+  }
+}

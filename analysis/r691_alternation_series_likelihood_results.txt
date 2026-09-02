@@ -1,0 +1,94 @@
+==============================================================================
+R691 -- ALTERNATION-PARTNER SERIES INFERENCE, CORRECTED LIKELIHOOD (SUPERSEDES R689)
+==============================================================================
+
+CLAIM CEILING: a series lean is a consonant CLASS hypothesis, never a phonetic value;
+nothing is promoted; no reading, baseline, or affiliation claim. Model developed on
+the Linear B control (iterations v1-v3 disclosed in the header); only v3 touches Linear A.
+N_MIN=5; T=0.6; deterministic (analytic; no sampling); stdlib only.
+
+TILT FIT (rho reproduces the observed same-series pair count against the endpoint expectation)
+  Linear A: labelled pairs=561 same-series=57 endpoint-expected=56.1 rho=1.018
+  Linear B: labelled pairs=11587 same-series=1164 endpoint-expected=1045.2 rho=1.128
+  mean partners per plain sign (with multiplicity): LA 24.0, LB 378.9
+
+LEAVE-ONE-SIGN-OUT, LINEAR B (positive control; both partner-counting variants)
+  LB series [multiplicity]: signs=62 predicted=5 abstained=57 (rate 0.919); accuracy non-abstained=0.800; top-1 overall=0.387; majority 'VOWEL' non-abstained=0.200
+    bins: 0.6-0.7 n=2 acc=1.000; 0.7-0.8 n=2 acc=1.000; 0.8-0.9 n=0 acc=n/a; 0.9-1.0 n=1 acc=0.000
+    abstentions: ABSTAIN_BELOW_THRESHOLD=56, ABSTAIN_TOO_FEW_PARTNERS=1
+  LB series [distinct]: signs=62 predicted=0 abstained=62 (rate 1.000); accuracy non-abstained=0.000; top-1 overall=0.000; majority 'VOWEL' non-abstained=0.000
+    bins: 0.6-0.7 n=0 acc=n/a; 0.7-0.8 n=0 acc=n/a; 0.8-0.9 n=0 acc=n/a; 0.9-1.0 n=0 acc=n/a
+    abstentions: ABSTAIN_BELOW_THRESHOLD=61, ABSTAIN_TOO_FEW_PARTNERS=1
+  selected variant (higher LB non-abstained accuracy): multiplicity
+  LB wrong series predictions: u(VOWEL->w 0.99)
+
+LEAVE-ONE-SIGN-OUT, LINEAR A plain signs (second calibration; selected variant)
+  LA series [multiplicity]: signs=53 predicted=0 abstained=53 (rate 1.000); accuracy non-abstained=0.000; top-1 overall=0.000; majority 'VOWEL' non-abstained=0.000
+    bins: 0.6-0.7 n=0 acc=n/a; 0.7-0.8 n=0 acc=n/a; 0.8-0.9 n=0 acc=n/a; 0.9-1.0 n=0 acc=n/a
+    abstentions: ABSTAIN_NO_POSITIVE_EVIDENCE=15, ABSTAIN_TOO_FEW_PARTNERS=8, ABSTAIN_BELOW_THRESHOLD=30
+
+VOWEL CLASS (secondary; selected variant)
+  LB vowel [multiplicity]: signs=62 predicted=1 abstained=61 (rate 0.984); accuracy non-abstained=0.000; top-1 overall=0.371; majority 'A' non-abstained=1.000
+    bins: 0.6-0.7 n=0 acc=n/a; 0.7-0.8 n=1 acc=0.000; 0.8-0.9 n=0 acc=n/a; 0.9-1.0 n=0 acc=n/a
+    abstentions: ABSTAIN_BELOW_THRESHOLD=60, ABSTAIN_TOO_FEW_PARTNERS=1
+  LA vowel [multiplicity]: signs=53 predicted=0 abstained=53 (rate 1.000); accuracy non-abstained=0.000; top-1 overall=0.283; majority 'A' non-abstained=0.000
+    bins: 0.6-0.7 n=0 acc=n/a; 0.7-0.8 n=0 acc=n/a; 0.8-0.9 n=0 acc=n/a; 0.9-1.0 n=0 acc=n/a
+    abstentions: ABSTAIN_NO_POSITIVE_EVIDENCE=45, ABSTAIN_TOO_FEW_PARTNERS=8
+
+LINEAR A UNLABELLED SIGNS (numbered / subscript forms with minimal-pair partners)
+  sign       n  top     post    LLR  decision                          needed  r669
+  *305      19  K       0.10   0.04  ABSTAIN_BELOW_THRESHOLD                 a differ
+  RA₂       15  R       0.10   0.01  ABSTAIN_BELOW_THRESHOLD                 
+  *86       14  K       0.10   0.00  ABSTAIN_BELOW_THRESHOLD                 do differ
+  *301      10  K       0.10   0.03  ABSTAIN_BELOW_THRESHOLD                 ma differ
+  *321      10  R       0.10   0.04  ABSTAIN_BELOW_THRESHOLD                 a differ
+  TA₂        9  T       0.10   0.04  ABSTAIN_BELOW_THRESHOLD                 
+  *21F       7  K       0.10   0.00  ABSTAIN_BELOW_THRESHOLD                 ra differ
+  *188       6  VOWEL   0.10   0.04  ABSTAIN_BELOW_THRESHOLD            321  a agree
+  *306       6  T       0.10   0.01  ABSTAIN_BELOW_THRESHOLD                 a differ
+  *308       5  T       0.10   0.01  ABSTAIN_BELOW_THRESHOLD                 
+  *345       5  K       0.10   0.01  ABSTAIN_BELOW_THRESHOLD                 
+  *516       5  T       0.10   0.03  ABSTAIN_BELOW_THRESHOLD                 
+  *312       4  VOWEL   0.10   0.01  ABSTAIN_TOO_FEW_PARTNERS                a agree
+  *49        4  T       0.10   0.03  ABSTAIN_TOO_FEW_PARTNERS           339  a differ
+  *327       3  VOWEL   0.10   0.03  ABSTAIN_TOO_FEW_PARTNERS           231  
+  PA₃        3  T       0.10   0.01  ABSTAIN_TOO_FEW_PARTNERS                
+  *307       2  T       0.10   0.01  ABSTAIN_TOO_FEW_PARTNERS           341  
+  *322       2  VOWEL   0.10   0.01  ABSTAIN_TOO_FEW_PARTNERS           325  
+  *325       2  VOWEL   0.10  -0.00  ABSTAIN_TOO_FEW_PARTNERS                a3 differ
+  *350       2  R       0.10   0.01  ABSTAIN_TOO_FEW_PARTNERS           384  
+  *805       2  VOWEL   0.10   0.01  ABSTAIN_TOO_FEW_PARTNERS           325  a2 differ
+  *905       2  VOWEL   0.10   0.01  ABSTAIN_TOO_FEW_PARTNERS           325  
+  PU₂        2  VOWEL   0.10   0.01  ABSTAIN_TOO_FEW_PARTNERS           325  
+  *164       1  VOWEL   0.10  -0.00  ABSTAIN_TOO_FEW_PARTNERS                a agree
+  *314       1  R       0.10   0.01  ABSTAIN_TOO_FEW_PARTNERS           159  a differ
+  *318       1  VOWEL   0.10  -0.00  ABSTAIN_TOO_FEW_PARTNERS                
+  *324       1  VOWEL   0.10  -0.00  ABSTAIN_TOO_FEW_PARTNERS                
+  *328       1  R       0.10   0.01  ABSTAIN_TOO_FEW_PARTNERS           159  
+  *333       1  VOWEL   0.10  -0.00  ABSTAIN_TOO_FEW_PARTNERS                a agree
+  *351       1  VOWEL   0.10  -0.00  ABSTAIN_TOO_FEW_PARTNERS                
+  *362       1  T       0.10   0.02  ABSTAIN_TOO_FEW_PARTNERS           151  
+  *47        1  VOWEL   0.10  -0.00  ABSTAIN_TOO_FEW_PARTNERS                ki differ
+  *539       1  VOWEL   0.10  -0.00  ABSTAIN_TOO_FEW_PARTNERS                
+  *554       1  VOWEL   0.10  -0.00  ABSTAIN_TOO_FEW_PARTNERS                
+  *317       0  VOWEL   0.10   0.00  ABSTAIN_TOO_FEW_PARTNERS                
+  *344       0  VOWEL   0.10   0.00  ABSTAIN_TOO_FEW_PARTNERS                
+  *82        0  VOWEL   0.10   0.00  ABSTAIN_TOO_FEW_PARTNERS                
+
+VERDICT
+  CONTROL_FAIL
+  LB control (multiplicity): accuracy 0.800 (>=0.80), margin over majority 0.600 (>=0.20), abstention 0.919 (<=0.50) -> FAIL
+  calibrated LB bins (n>=5, acc>=0.80): none
+  unlabelled signs examined=37; provisional leans=0; uncalibrated leans=0; R669 diagnostic-winner series agreement 4/15 (descriptive)
+  A series lean is a consonant class, never a value; nothing is promoted.
+
+INPUT HASHES
+  corpus: 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4
+  lb_lexicon: 7259f2c11c6db17fc57be880f6b33269f0a9d20da499beadb400154c994ca768
+  r687_module: f666f490f7fdb694c856ba32ff83a2af7979f5127cfe66f7e1618add7ca465b4
+
+Outputs:
+  reports/r691/series_likelihood.json
+  reports/r691/lb_leave_one_out.tsv
+  reports/r691/la_plain_leave_one_out.tsv
+  reports/r691/unlabelled_sign_leans.tsv
