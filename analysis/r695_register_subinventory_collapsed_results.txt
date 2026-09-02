@@ -1,0 +1,31 @@
+==============================================================================
+R695 -- REGISTER SUB-INVENTORY AFTER COLLAPSING VARIANT FAMILIES
+==============================================================================
+
+CLAIM CEILING: which signs the scribes used for which texts; no language, dialect,
+period, value, or reading claim.
+Seed=69520260902; permutations=10000; stdlib only.
+
+CENSUS: libation-only types 105 -> families 86; admin-only types 376 -> families 201; shared types 11
+  largest libation families: JA-SA-SA-RA-ME [5]; JA-SA [4]; SI-RU-TE [4]; I-DA [3]; A-JA [2]
+
+TESTS (register labels permuted over FAMILIES)
+  T1 sign counts on representatives        G=131.6 null=103.7 p=0.0204 (families 287)
+  T2 sign presence/absence                 G=127.0 null=101.8 p=0.0259
+  T3 presence, representatives of 3-5 signs G=105.4 null=93.4 p=0.1640 (families 255, libation 65)
+
+  libation-enriched signs (families containing the sign: libation : admin): *301(6:2), ZA(7:4), KO(3:2), E(5:4), PI(7:7), SE(12:13), ME(4:4), I(19:27), SA(10:14), KA(10:14)
+
+VERDICT
+  REGISTER_SUBINVENTORY_NOT_ROBUST
+  rule: power gate >=20 libation families [86]; ROBUST iff T1,T2,T3 all p<0.01 [0.0204, 0.0259, 0.1640];
+        NOT_ROBUST iff any p>=0.05; else INDETERMINATE.
+  A robust difference would mean the libation texts draw on a different sign sub-inventory than the
+  ledgers even after variant collapsing -- a register fact, not a language identification.
+
+INPUT HASHES
+  corpus: 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4
+
+Outputs:
+  reports/r695/register_subinventory_collapsed.json
+  reports/r695/variant_families.tsv

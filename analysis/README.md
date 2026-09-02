@@ -149,7 +149,11 @@ R692 is a six-probe language-typology battery (onomastic formants shared with
 Linear B names, phonological list ordering, position-restricted sign
 inventories, reduplication, register sub-inventory, directional conditional
 entropy), each with a permutation null and Linear B comparators where the data
-allow; three probes detected structure and are registered as leads.
+allow; three probes detected structure and were followed up: R693 confirms
+the onomastic-formant sharing against a phonotactic-surrogate null
+(FORMANT_TRANSFER_SUPPORTED), R694 closes the word-final marker-class lead
+once the operator words are removed, and R695 closes the register
+sub-inventory lead after variant collapsing and length matching.
 None assigns a value, promotes a reading, or bears on affiliation.
 
 ## Cretan Hieroglyphic legacy guard

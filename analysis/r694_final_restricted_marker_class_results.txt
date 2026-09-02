@@ -1,0 +1,26 @@
+==============================================================================
+R694 -- WORD-FINAL MARKER CLASS AFTER REMOVING THE OPERATOR WORDS?
+==============================================================================
+
+CLAIM CEILING: positional restriction only; no value, function, or reading.
+Seed=69420260902; within-word shuffles=2000; stdlib only.
+
+CENSUS: word types=616; operator/heading types removed=8 ['A-DU', 'KA-PA', 'KI-RA', 'KI-RO', 'KU-RO', 'PO-TO-KU-RO', 'SA-RA₂', 'SA-RO']; kept=608
+
+POSITION-RESTRICTED SIGNS (>= 5 occurrences in words of >= 2 signs; >= 80% at the position)
+  final-restricted   1 (null 0.53, p=0.4313) = ['*118']
+  initial-restricted 1 (null 0.52, p=0.4298) = ['A']
+
+  *118: closes 8 word types on 8 distinct stems; 8/10 occurrences final; types: *21F-*118, *539-*118, *554-*118, A-KU-JU-PA-*118, DA-SI-*118, I-QA-*118, QA-*118, ZU-*301-SE-DE-*21F-*118
+
+VERDICT
+  NO_MARKER_CLASS
+  rule: >=2 final-restricted signs [1], set p<0.01 [0.4313], each on >=3 stems [['*118']]
+  NO_MARKER_CLASS means the R692 Q3 signal is lexicon (operator words, a terminal stem) and orthography,
+  not a grammatical ending class. No value or function is assigned to any sign.
+
+INPUT HASHES
+  corpus: 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4
+
+Outputs:
+  reports/r694/final_restricted_marker_class.json

@@ -1,0 +1,45 @@
+==============================================================================
+R693 -- ONOMASTIC FORMANT TRANSFER: NAMES OR PHONOTACTICS?
+==============================================================================
+
+CLAIM CEILING: a statistical property of two sign inventories; no name identified,
+no word read, no affiliation claim.
+Seed=69320260902; label permutations=10000; surrogate sets=2000; stdlib only.
+
+OBSERVED (R692 Q1 recomputed)
+  LA entry types=361; attested initial elements=204; LB name elements=724; LB non-name elements=792
+  share vs names 0.382 vs non-names 0.304  difference=+0.078
+
+C1  PHONOTACTIC SURROGATES (bigram model of LA entry-word initials; same set size)
+  unattested-only surrogates: mean diff +0.011; P(surrogate >= observed) = 0.0075
+  attested-allowed surrogates: mean diff +0.068; P(surrogate >= observed) = 0.3378
+
+C2  FREQUENCY STRATA (element attested in one entry type vs in >= 2)
+  singleton elements                           types= 175 elements= 175  diff=+0.051 (null -0.035) p=0.0119
+  elements in >= 2 entry types                 types=  68 elements=  29  diff=+0.241 (null -0.044) p=0.0035
+
+C3  SITE REPLICATION
+  HT-only entry words                          types= 239 elements= 139  diff=+0.094 (null -0.036) p=0.0007
+  entry words never at HT                      types= 114 elements=  77  diff=+0.104 (null -0.043) p=0.0118
+
+C4  LENGTH STRATA
+  entry words of 3 signs                       types= 160 elements= 143  diff=+0.084 (null -0.032) p=0.0022
+  entry words of >= 4 signs                    types=  83 elements=  78  diff=+0.090 (null -0.043) p=0.0138
+
+D   78 attested LA initial elements occur in LB names (32 of them in no LB common word); table: reports/r693/shared_formants.tsv
+
+VERDICT
+  FORMANT_TRANSFER_SUPPORTED
+  rule: SUPPORTED iff p_surrogate(unattested) < 0.01 [0.0075] & both site halves positive [+0.094, +0.104] with one p<0.05 [0.0007, 0.0118] & singleton stratum positive [+0.051];
+        PHONOTACTIC_EXPLANATION_FAVOURED iff p_surrogate >= 0.20; else INDETERMINATE.
+  Meaning if SUPPORTED: the specific attested LA name-initials, not Linear A phonotactics in general,
+  recur as the beginnings of Linear B names. No name is identified; no affiliation follows.
+
+INPUT HASHES
+  corpus: 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4
+  lb_lexicon: 7259f2c11c6db17fc57be880f6b33269f0a9d20da499beadb400154c994ca768
+  lb_names: 7292aa9065bff433fa01660974f1c32bee10b4acbde92b61b42d1b67e6a44391
+
+Outputs:
+  reports/r693/formant_transfer.json
+  reports/r693/shared_formants.tsv

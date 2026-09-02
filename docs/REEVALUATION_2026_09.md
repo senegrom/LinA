@@ -330,10 +330,36 @@ detected, three closed, one typological statement:
   68, p = 0.005; LB 270 vs 412), Linear A tolerating exact repetition
   relatively more (ratio 0.67 vs 0.33) — descriptive only.
 
-Ideas generated, in order of promise: R693 onomastic formant transfer with an
-etymological partition of the Linear B names; R694 the word-final restricted
-set as a marker class (what stems, what slots, what co-occurrence); R695 the
-register test with variant collapsing.
+Ideas generated and then run (R693–R695):
+
+- **R693 — FORMANT_TRANSFER_SUPPORTED.** No etymological lexicon of Linear B
+  names exists in the repository, so the phonotactic alternative was attacked
+  directly: a bigram model of Linear A entry-word initials generates
+  *unattested* but plausible two-sign elements, and 2,000 such surrogate sets
+  share with Linear B names beyond common words at a mean of only +0.011,
+  against +0.078 for the attested set (P(surrogate ≥ observed) = 0.0075,
+  threshold 0.01). The effect replicates in HT-only entry words (+0.094,
+  p = 0.0007) and in entry words never found at HT (+0.104, p = 0.012), in
+  three-sign and longer words, and in both singleton and repeated elements.
+  Seventy-eight attested initial elements occur in Linear B names, 32 of them
+  in no Linear B common word. Reading: the specific beginnings of Linear A
+  entry words recur as the beginnings of Linear B names — the Minoan
+  onomasticon carried into Mycenaean records, seen at formant level with a
+  control. It identifies no name and says nothing about affiliation; persons
+  and places are undistinguished (R645), and the name list is a dependent
+  digitisation (R679). A stricter surrogate (positional trigram) and an
+  etymological partition, when a lexicon becomes available, are the next
+  tightenings.
+- **R694 — NO_MARKER_CLASS.** With the eight operator words removed, only *118
+  remains word-final-restricted (p = 0.43). The Q3 lead was lexicon.
+- **R695 — REGISTER_SUBINVENTORY_NOT_ROBUST.** Collapsing edit-distance-1
+  variants (105 libation types → 86 families) drops the register difference
+  to p ≈ 0.02, and length-matching the representatives removes it (p = 0.16).
+  The Q5 lead was variant multiplicity and word length.
+
+Net: of six new questions, one produced a controlled positive about the
+language's onomastic layer; the others closed cleanly. That ratio is what an
+honest exploratory battery should look like.
 
 **What not to do.** Neural decipherment against a panel of candidate languages
 is not blocked by the stdlib rule; it is blocked by the data. At ~7,000 signs
