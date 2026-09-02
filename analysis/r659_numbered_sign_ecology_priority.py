@@ -19,6 +19,7 @@ R655 = ROOT / "reports/r655/clean_core.json"
 OUT_JSON = ROOT / "reports/r659/numbered_sign_ecology_priority.json"
 OUT_TSV = ROOT / "reports/r659/numbered_sign_ecology_priority.tsv"
 OUT_MD = ROOT / "SIGN_PRIORITY.md"
+MANUAL_MARKER = "<!-- manual sections below are preserved by r659 -->"
 OUT_PRED = ROOT / "reports/r659/P39_numbered_sign_ecology_prediction.json"
 OUT_RESULTS = ROOT / "analysis/r659_numbered_sign_ecology_priority_results.txt"
 
@@ -199,7 +200,14 @@ def write_outputs(result: dict[str, Any]) -> None:
         "suited to distributional, allographic and biscriptal testing.",
         "",
     ]
-    OUT_MD.write_text("\n".join(md), encoding="utf-8")
+    # Preserve hand-written sections appended after the marker (they are not
+    # generated here; rerunning the round must not clobber them).
+    generated = "\n".join(md)
+    if OUT_MD.exists():
+        existing = OUT_MD.read_text(encoding="utf-8")
+        if MANUAL_MARKER in existing:
+            generated = generated.rstrip("\n") + "\n\n" + existing[existing.index(MANUAL_MARKER):]
+    OUT_MD.write_text(generated, encoding="utf-8")
 
     lines = [
         "=" * 78,

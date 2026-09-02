@@ -30,6 +30,8 @@ All seven are singleton gaps. They are the material best suited to RILA-S1
 sign tables and plate collation. The recurrent mapped signs are instead 
 suited to distributional, allographic and biscriptal testing.
 
+<!-- manual sections below are preserved by r659 -->
+
 ## Frozen value-recovery result (R668–R669)
 
 That test has now been run. R668 first calibrates a narrow masked

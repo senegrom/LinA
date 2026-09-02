@@ -6,3 +6,9 @@ data/interpretive/r653_interpretive_records.json -text
 analysis/r654_consensus_translation_data.py -text
 analysis/r654_consensus_translation_edition.py -text
 analysis/r654_consensus_translation_edition_source.txt -text
+# R668/R669 hash-gated inputs (SHA-256 recorded in their reports; Windows autocrlf broke the gates)
+data/lineara.xyz/LinearAInscriptions.json -text
+data/lineara.xyz/inscriptions.json -text
+data/external/zolden/*.tsv -text
+reports/r668/lb_masked_value_calibration.json -text
+analysis/r668_lb_masked_value_calibration.py -text

@@ -1,0 +1,71 @@
+==============================================================================
+R687 -- INTERNAL GRID-CONSISTENCY TEST OF THE TRANSFERRED SYLLABARY VALUES
+==============================================================================
+
+CLAIM CEILING: script-level consistency of the transferred consonant/vowel
+labels with Linear A's own minimal-pair structure. No sign value, reading,
+baseline, or affiliation claim. Positive control: Linear B (known values).
+Seed=68720260901; permutations=10000; stdlib only; deterministic.
+
+CENSUS
+  Linear A: records=1721; eligible word types=616; signs=112 (plain CV/V with labels=53); minimal pairs=723; classifiable=561; word-final=306; L>=3=74
+  Linear B (control): word types=3714; signs=64 (plain=62); minimal pairs=11906; classifiable=11587; word-final=4956
+
+PRIMARY (Linear A, full label-permutation null)
+  P1 same-consonant, all positions, L>=2             n=  561  obs=  57 (0.102)  null=   30.9  ratio= 1.85  p=0.0001
+  P2 same-consonant, word-final, L>=2                n=  306  obs=  34 (0.111)  null=   16.8  ratio= 2.02  p=0.0003
+
+SECONDARY (Linear A)
+  S1 same-vowel, all positions (full null)           n=  561  obs= 133 (0.237)  null=  114.4  ratio= 1.16  p=0.0561
+  S1 same-vowel, all positions (within-series null)  n=  561  obs= 133 (0.237)  null=  105.4  ratio= 1.26  p=0.0024
+  S1 same-vowel, word-final (within-series null)     n=  306  obs=  71 (0.232)  null=   57.5  ratio= 1.23  p=0.0213
+  S2 same-consonant, all positions, L>=3             n=   74  obs=  10 (0.135)  null=    4.1  ratio= 2.46  p=0.0078
+  S2 same-consonant, word-final, L>=3                n=   34  obs=   6 (0.176)  null=    1.9  ratio= 3.20  p=0.0101
+  S3 P1 on HT-only word types                        n=  184  obs=  14 (0.076)  null=   10.1  ratio= 1.39  p=0.1374
+  S3 P1 on non-HT-only word types                    n=   93  obs=   9 (0.097)  null=    5.2  ratio= 1.74  p=0.0838
+  S4 P1 under within-vowel-class null                n=  561  obs=  57 (0.102)  null=   28.9  ratio= 1.97  p=0.0001
+  S4 P2 under within-vowel-class null                n=  306  obs=  34 (0.111)  null=   16.1  ratio= 2.11  p=0.0002
+
+ROBUSTNESS (Linear A)
+  R1 P1 restricted to types attested >=2             n=   61  obs=   9 (0.148)  null=    3.4  ratio= 2.67  p=0.0109
+  R2 leave-one-sign-pair-out worst case: drop RA~RO -> obs=53 null=30.7 p=0.0007
+
+POSITIVE CONTROL (Linear B, known values, identical pipeline)
+  LB P1 same-consonant, all positions, L>=2          n=11587  obs=1164 (0.100)  null=  686.2  ratio= 1.70  p=0.0001
+  LB P2 same-consonant, word-final, L>=2             n= 4956  obs= 528 (0.107)  null=  293.5  ratio= 1.80  p=0.0001
+  LB same-consonant, all positions, L>=3             n= 3608  obs= 508 (0.141)  null=  213.7  ratio= 2.38  p=0.0001
+  LB same-vowel, all positions (full null)           n=11587  obs=2601 (0.224)  null= 2186.7  ratio= 1.19  p=0.0001
+  LB same-vowel (within-series null)                 n=11587  obs=2601 (0.224)  null= 2099.1  ratio= 1.24  p=0.0001
+  LB P1 under within-vowel-class null                n=11587  obs=1164 (0.100)  null=  661.9  ratio= 1.76  p=0.0001
+
+SAME-CONSONANT CONTRIBUTIONS (Linear A, all positions)
+  series R            14
+  series K            11
+  series (vowel-only) 6
+  series S            5
+  series T            5
+  series M            4
+  series J            4
+  series P            3
+  series D            3
+  series Q            1
+  series Z            1
+  top sign pairs: RA~RO:4, KI~KU:4, SA~SI:3, A~U:2, TE~TI:2, KA~KI:2, KA~KU:2, A~I:2
+  word-final same-consonant word pairs (34): A-DA/A-DE; A-DA-RA/A-DA-RO; A-DU/A-DA; A-DU/A-DE; A-JA/A-JE; A-JU/A-JA; A-JU/A-JE; A-MA/A-MI; A-MI-DA-O/A-MI-DA-U; A-RU/A-RI; A-SI/A-SE; DA-KA/DA-KU; DA-KI/DA-KA; DA-KI/DA-KU; DA-TA-RA/DA-TA-RE; JA-SA/JA-SI; JA-SA-SA-RA-ME/JA-SA-SA-RA-MA; KA-KI/KA-KU; KI-RA/KI-RU; KI-RO/KI-RA; KI-RO/KI-RU; KU-PA/KU-PI; KU-RO/KU-RA; MA-RE/MA-RU ...
+
+VERDICT
+  UNDERPOWERED_OR_NULL
+  Rule: P1<0.025 & P2<0.025 & S4<0.05 & both S3 halves<0.05 & R2<0.05 & LB control (P1,P2<0.001);
+        VOWEL_CLASSES_NOT_DETECTED appended when S1 within-series p>=0.05.
+  Meaning: the transferred consonant series are not arbitrary relative to Linear A's own
+  alternations; word-final vowel alternation exists (morphology vs orthography undecidable here).
+  No sign value is assigned; no reading, baseline, or affiliation claim follows.
+
+INPUT HASHES
+  corpus: 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4  data/lineara.xyz/inscriptions.json
+  lb_lexicon: 7259f2c11c6db17fc57be880f6b33269f0a9d20da499beadb400154c994ca768  data/external/zolden/lb_lexicon.tsv
+
+Outputs:
+  reports/r687/grid_consistency.json
+  reports/r687/minimal_pairs_la.tsv
+  reports/r687/consonant_series_contributions.tsv
