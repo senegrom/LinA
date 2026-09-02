@@ -1,0 +1,67 @@
+==============================================================================
+R692 -- LANGUAGE-TYPOLOGY PROBE BATTERY: SIX NEW WAYS TO ASK ABOUT THE LANGUAGE
+==============================================================================
+
+CLAIM CEILING: structure and typology only; no value, reading, gloss, or affiliation.
+Seed=69220260902; permutations=10000 (label/order) / 2000 (within-word shuffle); per-probe alpha=0.01 (Bonferroni over 6 probes: 0.0083); stdlib only.
+
+CENSUS
+  Linear A records=1720; syllabic word types=616; entry-word types=361; non-entry types=255; tablets=393
+  Linear B word types=3714; name-slot types=1641
+
+Q1  ONOMASTIC FORMANTS SHARED WITH LINEAR B NAMES (share of LA element types found in LB names minus in LB non-names)
+  LA entry words: types=361 init-elements=204 final-elements=208; LB words=3102 (names 1380)
+    initial  vs names 0.382 vs non-names 0.304 diff=+0.078 (null -0.036) p=0.0006
+    final    vs names 0.168 vs non-names 0.202 diff=-0.034 (null -0.023) p=0.6794
+  LA non-entry words: types=255 init-elements=151 final-elements=175; LB words=3102 (names 1380)
+    initial  vs names 0.331 vs non-names 0.318 diff=+0.013 (null -0.035) p=0.1082
+    final    vs names 0.200 vs non-names 0.297 diff=-0.097 (null -0.031) p=0.9781
+  LA entry words, consonant-initial only (robustness): types=263 init-elements=153 final-elements=157; LB words=3102 (names 1380)
+    initial  vs names 0.379 vs non-names 0.268 diff=+0.111 (null -0.041) p=0.0002
+    final    vs names 0.178 vs non-names 0.210 diff=-0.032 (null -0.024) p=0.6329
+  initial formants of LA entry words found ONLY in LB names (32): A-SE, DI-DE, DU-RE, I-TA, JA-DU, JA-MI, JA-SA, KA-NU, KA-RO, KI-KI, KI-NI, KU-NI, KU-RA, KU-RE, MA-KA, MI-RU, PA-DA, PI-RU, PI-TA, QA-QA, QA-TI, RA-O, RA-TI, RI-MI, RU-MA, SA-SA, SI-DA, SI-MI, U-DE, WA-DU, WI-RA, WI-SA
+
+Q2  PHONOLOGICAL ORDERING OF LIST ENTRIES (tablets with >=4 distinct entries: 51; adjacent pairs 249)
+    same_initial_sign      observed=  14 null=   12.0 p=0.2797
+    same_initial_series    observed=  24 null=   21.6 p=0.2920
+    same_initial_vowel     observed=  65 null=   61.1 p=0.2451
+    same_final_sign        observed=  14 null=   10.7 p=0.1273
+
+Q3  POSITION-RESTRICTED SIGN INVENTORIES (signs >=5 occ. with >=80% of occurrences word-final / word-initial)
+  Linear A: words=867; final-restricted 3 (null 0.3, p=0.0025) = ['*118', 'RA2', 'RO']; initial-restricted 1 (null 0.3, p=0.2834) = ['A']
+  Linear B: words=3714; final-restricted 1 (null 0.0, p=0.0335) = ['JO']; initial-restricted 4 (null 0.0, p=0.0005) = ['A', 'A3', 'AI', 'AU']
+
+Q4  EXACT-SYLLABLE REDUPLICATION vs SAME-ONSET BASELINE (adjacent signs within words; within-word shuffle null)
+  Linear A: identical 37 (null 33.5; p_greater=0.2224, p_less=0.8516); same-onset-different-vowel 55 (null 68.2; p_less=0.0065); identical/same-onset ratio=0.6727272727272727
+  Linear B: identical 90 (null 104.8; p_greater=0.9835, p_less=0.0255); same-onset-different-vowel 270 (null 412.1; p_less=0.0005); identical/same-onset ratio=0.3333333333333333
+
+Q5  REGISTER SUB-INVENTORY (libation-only types 105 vs admin-only 376; shared 11)
+    G=162.4 null=110.2 p=0.0006; libation-enriched signs: *301(7:4), MU(3:2), E(6:6), SA(20:26), ZA(7:9), SE(12:17), ME(6:8), I(23:35)
+
+Q6  DIRECTIONAL CONDITIONAL ENTROPY (bits; H(final|penult) - H(initial|second); within-word shuffle null)
+  Linear A: H(final|penult)=2.891 H(initial|second)=2.797 asymmetry=+0.094 (null +0.002; p_less=0.9620)
+  Linear B: H(final|penult)=3.881 H(initial|second)=4.183 asymmetry=-0.303 (null -0.000; p_less=0.0005)
+
+OUTCOMES (alpha 0.01 per probe; Bonferroni over 6 probes = 0.0017 per test where two tests share a probe)
+  Q1_formants_initial          DETECTED
+  Q1_formants_final            NOT_DETECTED
+  Q2_ordering_initial_sign     NOT_DETECTED
+  Q2_ordering_initial_series   NOT_DETECTED
+  Q3_final_restricted          DETECTED
+  Q4_reduplication_excess      NOT_DETECTED
+  Q5_register_subinventory     DETECTED
+  Q6_final_lower_entropy       NOT_DETECTED
+
+VERDICT
+  DETECTED: ['Q1_formants_initial', 'Q3_final_restricted', 'Q5_register_subinventory']
+  Each DETECTED probe is a lead for a full pre-registered round, not a result about the language;
+  each NOT_DETECTED probe closes that door at this corpus size. No value, reading, or affiliation claim.
+
+INPUT HASHES
+  corpus: 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4
+  lb_lexicon: 7259f2c11c6db17fc57be880f6b33269f0a9d20da499beadb400154c994ca768
+  lb_names: 7292aa9065bff433fa01660974f1c32bee10b4acbde92b61b42d1b67e6a44391
+
+Outputs:
+  reports/r692/typology_probes.json
+  reports/r692/probe_summary.tsv

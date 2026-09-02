@@ -280,6 +280,61 @@ reference point. R687 already shows LA ≈ LB on alternation structure.
 CC BY-NC-SA; assets never committed) — a change of object that the public
 corpus supports and no round has attempted.
 
+**F. A language-typology probe battery (R692, run).** Six structural questions
+a language answers whether or not it can be read, each with a permutation null
+and, where the data allow, a Linear B comparator through identical code. Three
+detected, three closed, one typological statement:
+
+- *Q1 onomastic formants* — **DETECTED.** The initial two-sign elements of
+  Linear A entry words (the personal-name slot of R485) occur among Linear B
+  **name** initial elements at 38.2% against 30.4% among Linear B non-name
+  words (difference +0.078 against a label-permutation null of −0.036,
+  p = 0.0006). Final elements show nothing (p = 0.68) and Linear A non-entry
+  words show nothing (p = 0.11): names keep their beginnings and change their
+  endings when they cross into Greek. Restricting to consonant-initial entry
+  words (263 types) strengthens it: +0.111 against −0.041, p = 0.0002, so bare
+  vowel-initial words are not the driver. Thirty-two Linear A initial formants
+  occur in Linear B only in names (among them KU-NI, KA-NU, DI-DE, PI-TA,
+  SI-MI, RU-MA, WI-RA, JA-SA, SA-SA). This is the first controlled support in
+  this programme for the Minoan-names-in-Linear-B hypothesis, at formant
+  level (the exact-homograph screen R644 was null). The alternative to rule
+  out in a full round is name-like phonotactics rather than a shared
+  onomasticon: partition the Linear B names by Greek versus non-Greek
+  etymology and use an element-frequency-matched null.
+- *Q3 position-restricted signs* — **DETECTED, but lexical rather than
+  grammatical.** Linear A has three word-final-restricted signs (≥ 80% of ≥ 5
+  occurrences final; null 0.3, p = 0.003): **\*118, RA₂ and RO**. RO's
+  finality is the operator vocabulary (KU-RO, KI-RO, SA-RO, PO-TO-KU-RO),
+  \*118's is the terminal-stem behaviour already seen in R663, and RA₂ is a
+  variant sign; none is a candidate ending. Linear B's four
+  initial-restricted signs (A, A3, AI, AU; p = 0.0005) are the bare vowel
+  signs, an orthographic fact of the syllabary, not prefixes. The probe works
+  (it finds real positional restriction), but what it finds here is lexicon
+  and orthography; a marker-class round should remove the operator words
+  first and expect little.
+- *Q5 register sub-inventory* — **DETECTED**, with a caveat. Libation-only
+  word types use a different sign sub-inventory from administrative types
+  (G = 162 vs 110, p = 0.0006; enriched *301, MU, E, SA, ZA, SE, ME, I). The
+  variant families of the formula words inflate this; retest after collapsing
+  variants before reading anything into it.
+- *Q6 directional entropy* — **closed, and itself a result.** Linear B's final
+  sign is far more predictable from its penultimate than its initial from its
+  second (asymmetry −0.30 bits, p = 0.0005): the signature of suffixal
+  inflection. Linear A shows none of it (+0.09, p = 0.96). With R687 (final
+  alternation present at Linear B's rate) and R690 (no preferred vowel
+  oppositions) the picture is consistent: **Linear A's word-final material is
+  not a small closed inflectional system of the Greek type.**
+- *Q2 phonological list ordering* — closed (51 tablets, 249 adjacent pairs,
+  p ≥ 0.13). *Q4 reduplication* — closed: exact repeats at chance (37 vs
+  33.5); the same-onset deficit of R528 replicates in both scripts (LA 55 vs
+  68, p = 0.005; LB 270 vs 412), Linear A tolerating exact repetition
+  relatively more (ratio 0.67 vs 0.33) — descriptive only.
+
+Ideas generated, in order of promise: R693 onomastic formant transfer with an
+etymological partition of the Linear B names; R694 the word-final restricted
+set as a marker class (what stems, what slots, what co-occurrence); R695 the
+register test with variant collapsing.
+
 **What not to do.** Neural decipherment against a panel of candidate languages
 is not blocked by the stdlib rule; it is blocked by the data. At ~7,000 signs
 with every candidate failing at the lexical level, the expected yield is nil.

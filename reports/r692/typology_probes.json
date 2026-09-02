@@ -1,0 +1,395 @@
+{
+  "round": "r692",
+  "seed": 69220260902,
+  "permutations": 10000,
+  "alpha": 0.01,
+  "census": {
+    "la_records": 1720,
+    "la_word_types": 616,
+    "la_entry_types": 361,
+    "la_non_entry_types": 255,
+    "lb_word_types": 3714,
+    "lb_name_types": 1641
+  },
+  "q1_entry": {
+    "label": "LA entry words",
+    "la_types": 361,
+    "la_init_elements": 204,
+    "la_final_elements": 208,
+    "lb_words_used": 3102,
+    "lb_names_used": 1380,
+    "initial": {
+      "share_vs_names": 0.38235294117647056,
+      "share_vs_nonnames": 0.30392156862745096,
+      "difference": 0.0784313725490196,
+      "null_mean_difference": -0.036117156862745005,
+      "p": 0.0005999400059994001
+    },
+    "final": {
+      "share_vs_names": 0.16826923076923078,
+      "share_vs_nonnames": 0.20192307692307693,
+      "difference": -0.033653846153846145,
+      "null_mean_difference": -0.022620192307692362,
+      "p": 0.6794320567943206
+    },
+    "exclusive_initial_elements": [
+      "A-SE",
+      "DI-DE",
+      "DU-RE",
+      "I-TA",
+      "JA-DU",
+      "JA-MI",
+      "JA-SA",
+      "KA-NU",
+      "KA-RO",
+      "KI-KI",
+      "KI-NI",
+      "KU-NI",
+      "KU-RA",
+      "KU-RE",
+      "MA-KA",
+      "MI-RU",
+      "PA-DA",
+      "PI-RU",
+      "PI-TA",
+      "QA-QA",
+      "QA-TI",
+      "RA-O",
+      "RA-TI",
+      "RI-MI",
+      "RU-MA",
+      "SA-SA",
+      "SI-DA",
+      "SI-MI",
+      "U-DE",
+      "WA-DU",
+      "WI-RA",
+      "WI-SA"
+    ],
+    "exclusive_final_elements": [
+      "DA-TA",
+      "I-RO",
+      "JA-MA",
+      "KU-TA",
+      "MA-RO",
+      "MI-NU",
+      "NA-RO",
+      "NA-TU",
+      "RA-TI",
+      "RE-TE",
+      "RE-ZA",
+      "RU-KA",
+      "SE-ME",
+      "TA-NE"
+    ]
+  },
+  "q1_non_entry": {
+    "label": "LA non-entry words",
+    "la_types": 255,
+    "la_init_elements": 151,
+    "la_final_elements": 175,
+    "lb_words_used": 3102,
+    "lb_names_used": 1380,
+    "initial": {
+      "share_vs_names": 0.33112582781456956,
+      "share_vs_nonnames": 0.31788079470198677,
+      "difference": 0.013245033112582794,
+      "null_mean_difference": -0.03539735099337912,
+      "p": 0.10818918108189181
+    },
+    "final": {
+      "share_vs_names": 0.2,
+      "share_vs_nonnames": 0.29714285714285715,
+      "difference": -0.09714285714285714,
+      "null_mean_difference": -0.030500000000000978,
+      "p": 0.9781021897810219
+    },
+    "exclusive_initial_elements": [
+      "A-SE",
+      "A-TU",
+      "DA-NA",
+      "DA-U",
+      "JA-PA",
+      "JA-SA",
+      "JA-TI",
+      "KA-NI",
+      "KI-KI",
+      "KU-MI",
+      "KU-TU",
+      "MA-KA",
+      "NA-MA",
+      "PA-DA",
+      "PI-TA",
+      "QA-TI",
+      "SA-SA",
+      "SI-DA",
+      "WI-NA"
+    ],
+    "exclusive_final_elements": [
+      "A-NE",
+      "DA-TA",
+      "MI-NU",
+      "NA-TU",
+      "RA-KU",
+      "RI-KE",
+      "RU-SA",
+      "RU-TE",
+      "ZA-RE",
+      "ZA-TI"
+    ]
+  },
+  "q1_robustness_consonant_initial": {
+    "label": "LA entry words, consonant-initial only (robustness)",
+    "la_types": 263,
+    "la_init_elements": 153,
+    "la_final_elements": 157,
+    "lb_words_used": 3102,
+    "lb_names_used": 1380,
+    "initial": {
+      "share_vs_names": 0.3790849673202614,
+      "share_vs_nonnames": 0.2679738562091503,
+      "difference": 0.1111111111111111,
+      "null_mean_difference": -0.04080392156862849,
+      "p": 0.00019998000199980003
+    },
+    "final": {
+      "share_vs_names": 0.17834394904458598,
+      "share_vs_nonnames": 0.21019108280254778,
+      "difference": -0.031847133757961804,
+      "null_mean_difference": -0.024207006369427218,
+      "p": 0.632936706329367
+    },
+    "exclusive_initial_elements": [
+      "DI-DE",
+      "DU-RE",
+      "JA-DU",
+      "JA-MI",
+      "JA-SA",
+      "KA-NU",
+      "KA-RO",
+      "KI-KI",
+      "KI-NI",
+      "KU-NI",
+      "KU-RA",
+      "KU-RE",
+      "MA-KA",
+      "MI-RU",
+      "PA-DA",
+      "PI-RU",
+      "PI-TA",
+      "QA-QA",
+      "QA-TI",
+      "RA-O",
+      "RA-TI",
+      "RI-MI",
+      "RU-MA",
+      "SA-SA",
+      "SI-DA",
+      "SI-MI",
+      "WA-DU",
+      "WI-RA",
+      "WI-SA"
+    ],
+    "exclusive_final_elements": [
+      "DA-TA",
+      "I-RO",
+      "JA-MA",
+      "MA-RO",
+      "MI-NU",
+      "NA-RO",
+      "NA-TU",
+      "RA-TI",
+      "RE-TE",
+      "RE-ZA",
+      "SE-ME",
+      "TA-NE"
+    ]
+  },
+  "q2": {
+    "tablets": 51,
+    "adjacent_pairs": 249,
+    "same_initial_sign": {
+      "observed": 14,
+      "null_mean": 11.9832,
+      "p": 0.2796720327967203
+    },
+    "same_initial_series": {
+      "observed": 24,
+      "null_mean": 21.5949,
+      "p": 0.291970802919708
+    },
+    "same_initial_vowel": {
+      "observed": 65,
+      "null_mean": 61.0736,
+      "p": 0.2450754924507549
+    },
+    "same_final_sign": {
+      "observed": 14,
+      "null_mean": 10.7095,
+      "p": 0.1272872712728727
+    }
+  },
+  "q3q4q6_la": {
+    "label": "Linear A",
+    "words": 867,
+    "permutations": 2000,
+    "final_restricted_signs": [
+      "*118",
+      "RA2",
+      "RO"
+    ],
+    "initial_restricted_signs": [
+      "A"
+    ],
+    "final_restricted": {
+      "observed": 3,
+      "null_mean": 0.2885,
+      "p_greater": 0.0024987506246876563,
+      "p_less": 1.0
+    },
+    "initial_restricted": {
+      "observed": 1,
+      "null_mean": 0.317,
+      "p_greater": 0.28335832083958024,
+      "p_less": 0.9675162418790605
+    },
+    "identical_adjacent": {
+      "observed": 37,
+      "null_mean": 33.5395,
+      "p_greater": 0.2223888055972014,
+      "p_less": 0.8515742128935532
+    },
+    "same_onset_diff_vowel": {
+      "observed": 55,
+      "null_mean": 68.217,
+      "p_greater": 0.9970014992503748,
+      "p_less": 0.006496751624187906
+    },
+    "identical_over_same_onset_ratio": 0.6727272727272727,
+    "entropy": {
+      "h_final_given_penult": 2.8906960520181513,
+      "h_initial_given_second": 2.796604737346682,
+      "asymmetry_final_minus_initial": 0.09409131467146947,
+      "null_mean_asymmetry": 0.0015628302964443412,
+      "p_less": 0.9620189905047476,
+      "p_greater": 0.0384807596201899
+    }
+  },
+  "q3q4q6_lb": {
+    "label": "Linear B",
+    "words": 3714,
+    "permutations": 2000,
+    "final_restricted_signs": [
+      "JO"
+    ],
+    "initial_restricted_signs": [
+      "A",
+      "A3",
+      "AI",
+      "AU"
+    ],
+    "final_restricted": {
+      "observed": 1,
+      "null_mean": 0.033,
+      "p_greater": 0.033483258370814596,
+      "p_less": 1.0
+    },
+    "initial_restricted": {
+      "observed": 4,
+      "null_mean": 0.0455,
+      "p_greater": 0.0004997501249375312,
+      "p_less": 1.0
+    },
+    "identical_adjacent": {
+      "observed": 90,
+      "null_mean": 104.8,
+      "p_greater": 0.9835082458770614,
+      "p_less": 0.025487256371814093
+    },
+    "same_onset_diff_vowel": {
+      "observed": 270,
+      "null_mean": 412.099,
+      "p_greater": 1.0,
+      "p_less": 0.0004997501249375312
+    },
+    "identical_over_same_onset_ratio": 0.3333333333333333,
+    "entropy": {
+      "h_final_given_penult": 3.8807357943362084,
+      "h_initial_given_second": 4.18336161812822,
+      "asymmetry_final_minus_initial": -0.30262582379201186,
+      "null_mean_asymmetry": -9.291218926371148e-05,
+      "p_less": 0.0004997501249375312,
+      "p_greater": 1.0
+    }
+  },
+  "q5": {
+    "libation_only_types": 105,
+    "admin_only_types": 376,
+    "shared_types": 11,
+    "g_obs": 162.38164759098063,
+    "null_mean_g": 110.18021861020613,
+    "p": 0.0005999400059994001,
+    "libation_enriched_signs": [
+      {
+        "sign": "*301",
+        "lib": 7,
+        "adm": 4
+      },
+      {
+        "sign": "MU",
+        "lib": 3,
+        "adm": 2
+      },
+      {
+        "sign": "E",
+        "lib": 6,
+        "adm": 6
+      },
+      {
+        "sign": "SA",
+        "lib": 20,
+        "adm": 26
+      },
+      {
+        "sign": "ZA",
+        "lib": 7,
+        "adm": 9
+      },
+      {
+        "sign": "SE",
+        "lib": 12,
+        "adm": 17
+      },
+      {
+        "sign": "ME",
+        "lib": 6,
+        "adm": 8
+      },
+      {
+        "sign": "I",
+        "lib": 23,
+        "adm": 35
+      }
+    ]
+  },
+  "outcomes": {
+    "Q1_formants_initial": "DETECTED",
+    "Q1_formants_final": "NOT_DETECTED",
+    "Q2_ordering_initial_sign": "NOT_DETECTED",
+    "Q2_ordering_initial_series": "NOT_DETECTED",
+    "Q3_final_restricted": "DETECTED",
+    "Q4_reduplication_excess": "NOT_DETECTED",
+    "Q5_register_subinventory": "DETECTED",
+    "Q6_final_lower_entropy": "NOT_DETECTED"
+  },
+  "detected": [
+    "Q1_formants_initial",
+    "Q3_final_restricted",
+    "Q5_register_subinventory"
+  ],
+  "input_hashes": {
+    "corpus": "630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4",
+    "lb_lexicon": "7259f2c11c6db17fc57be880f6b33269f0a9d20da499beadb400154c994ca768",
+    "lb_names": "7292aa9065bff433fa01660974f1c32bee10b4acbde92b61b42d1b67e6a44391"
+  }
+}

@@ -145,6 +145,11 @@ relabels their headlines untested-by-construction; R689 and R691 open and
 close an alternation-based route to consonant-series hypotheses for unvalued
 signs (R689 failed its Linear B control; R691's corrected likelihood shows the
 route carries no series information once sign frequency is conditioned on).
+R692 is a six-probe language-typology battery (onomastic formants shared with
+Linear B names, phonological list ordering, position-restricted sign
+inventories, reduplication, register sub-inventory, directional conditional
+entropy), each with a permutation null and Linear B comparators where the data
+allow; three probes detected structure and are registered as leads.
 None assigns a value, promotes a reading, or bears on affiliation.
 
 ## Cretan Hieroglyphic legacy guard
