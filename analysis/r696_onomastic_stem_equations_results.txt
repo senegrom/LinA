@@ -1,0 +1,35 @@
+==============================================================================
+R696 -- STEM-LEVEL NAME EQUATIONS ACROSS THE ONOMASTIC BRIDGE, WITH FDR
+==============================================================================
+
+CLAIM CEILING: hypotheses with a false-discovery estimate, not readings; no pair promoted,
+no name identified as person or place, no affiliation claim; LB list is a dependent digitisation.
+Seed=69620260905; label permutations=10000; surrogate sets=2000; stdlib only.
+
+CENSUS: LA entry types=361; eligible (>=3 plain signs)=201; LB names=1641; LB non-names=2073
+OBSERVED: stem-matched in LB names 8 (0.040), in LB non-names 3 (0.015); difference +0.025; FULL matches in names 5
+
+T1  ENRICHMENT IN NAMES: difference +0.025 vs null mean -0.006; p = 0.0543
+T2  CHANCE MATCHES (unattested Markov surrogates): expected name-matched words 6.2 vs observed 8; P(surrogate >= observed) = 0.2374; FDR = 0.771; surrogate mean difference +0.020
+
+D   equations listed: 8 (LA words with >= 1 name match: 8); LB continuation signs after a fully-matched LA word: 
+
+T3  ENDING CORRESPONDENCE (LA final vowel x LB vowel at that position; pairs=3): UNDERPOWERED
+    table (LA->LB : count): E->O:2, I->U:1
+
+T4  REPLICATION on non-tablet syllabic words (n=69): matched in names 4 (0.058) vs non-names 2 (0.029); difference +0.029 (null -0.006) p=0.1033
+
+VERDICT
+  EQUATIONS_NOT_ENRICHED; ending correspondence UNDERPOWERED
+  rule: ENRICHED iff T1 p<0.01 [0.0543] & T2 p<0.01 [0.2374] & FDR<0.5 [0.771]; NOT_ENRICHED iff T1 or T2 p>=0.05.
+  An enriched list means more LA name-stems open LB names than phonotactics or common Greek words
+  explain; the listed pairs are hypotheses carrying the stated FDR, never readings.
+
+INPUT HASHES
+  corpus: 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4
+  lb_lexicon: 7259f2c11c6db17fc57be880f6b33269f0a9d20da499beadb400154c994ca768
+  lb_names: 7292aa9065bff433fa01660974f1c32bee10b4acbde92b61b42d1b67e6a44391
+
+Outputs:
+  reports/r696/stem_equations.json
+  reports/r696/stem_equations.tsv

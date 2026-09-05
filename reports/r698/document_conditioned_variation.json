@@ -1,0 +1,74 @@
+{
+  "round": "r698",
+  "seed": 69820260905,
+  "replicates": 10000,
+  "classes": {
+    "vowel_alternant_final": 34,
+    "other_final": 369,
+    "non_final": 320
+  },
+  "results": {
+    "vowel_alternant_final": {
+      "observed": {
+        "n": 34,
+        "same_document": 0.0,
+        "same_scribe_other_document": 0.125,
+        "n_with_scribes": 8,
+        "same_site": 0.3235294117647059
+      },
+      "null": {
+        "same_document_mean": 0.020144117647058823,
+        "same_document_p01": 0.0,
+        "same_document_p99": 0.08823529411764706,
+        "same_scribe_mean": 0.11960499571831902,
+        "same_scribe_p01": 0.0,
+        "same_scribe_p99": 0.375
+      },
+      "p_same_document_greater": 1.0,
+      "p_same_document_less": 0.49235076492350766
+    },
+    "other_final": {
+      "observed": {
+        "n": 369,
+        "same_document": 0.018970189701897018,
+        "same_scribe_other_document": 0.102803738317757,
+        "n_with_scribes": 107,
+        "same_site": 0.44715447154471544
+      },
+      "null": {
+        "same_document_mean": 0.015747696476964772,
+        "same_document_p01": 0.0027100271002710027,
+        "same_document_p99": 0.032520325203252036,
+        "same_scribe_mean": 0.09910053184108017,
+        "same_scribe_p01": 0.04065040650406504,
+        "same_scribe_p99": 0.16666666666666666
+      },
+      "p_same_document_greater": 0.3631636836316368,
+      "p_same_document_less": 0.7745225477452254
+    },
+    "non_final": {
+      "observed": {
+        "n": 320,
+        "same_document": 0.015625,
+        "same_scribe_other_document": 0.10344827586206896,
+        "n_with_scribes": 116,
+        "same_site": 0.515625
+      },
+      "null": {
+        "same_document_mean": 0.0165425,
+        "same_document_p01": 0.003125,
+        "same_document_p99": 0.034375,
+        "same_scribe_mean": 0.09865705582268408,
+        "same_scribe_p01": 0.038461538461538464,
+        "same_scribe_p99": 0.1721311475409836
+      },
+      "p_same_document_greater": 0.6226377362263774,
+      "p_same_document_less": 0.5581441855814419
+    }
+  },
+  "vowel_alternants_sharing_document": [],
+  "verdict": "INDETERMINATE",
+  "input_hashes": {
+    "corpus": "630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4"
+  }
+}

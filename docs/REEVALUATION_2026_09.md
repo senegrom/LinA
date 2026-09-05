@@ -384,5 +384,60 @@ directory, never part of the frozen baseline) rather than a ban.
 5. Adopt the WITNESS-/ANALYSIS-INDEPENDENT vocabulary (§2.3).
 6. Spin out or close the dialogue experiment.
 
+---
+
+## 5. Second pass (2026-09-05): the approach map, and four more instruments
+
+Asked to review every approach again and look for more, the second pass first
+lays out the whole space of approaches the programme has taken, then builds
+the instruments the R693 result made possible.
+
+### 5.1 Approach map
+
+| approach class | rounds | status after this pass |
+|---|---|---|
+| Document grammar, arithmetic, metrology, genre | R485, R459, R462, R468, R507, R572 … | **robust**; the programme's real result |
+| Etymological / affiliation matching (Semitic, Anatolian, Hurrian, Tyrsenian, Greek, Hattic …) | Bayesian syntheses; R508, R518, R519 | negatives relabelled **untested at two syllables** (R688); no positive; ~16% prior-dominated affiliation posterior unchanged |
+| Internal morphology from endings | R625–R628; R687, R690, R692 Q6, R698 | word-final alternation real at Linear B's rate, **unstructured**, not Greek-type inflection; spelling vs contrast undecidable by co-attestation |
+| Sign-value recovery for numbered signs | R668/R669 (context), R689/R691 (partners), R697 (bridge) | **all three routes closed** with controls; the frontier is data-bound (plates) |
+| Onomastic bridge to Linear B | R644 (exact), R692/R693 (formants), R696 (stems), R697 (signs), R699 (geography) | **formants shared, controlled**; whole stems and signs **not**; Cretan gradient undetectable |
+| Register / typology fingerprints | R411, R463, R528, R692, R694, R695 | Linear A lacks the suffixal-inflection signature; OCP deficit in both scripts; register sub-inventory and marker class **closed** |
+| Source criticism and provenance | R617–R686 | asymptote reached on the public corpus |
+| LLM dialogue | experiments/ | quarantined |
+| Untried and compute-bound | positional-trigram surrogate for R693; LB place-name partition; ending correspondences if stems ever match | small |
+| Untried and data-bound | RILA-S1 tables; Cypro-Minoan bridge; palaeographic scribe clustering from SigLA drawings | waiting on access |
+
+### 5.2 Four more instruments (R696–R699)
+
+- **R696 — stem-level name equations: EQUATIONS_NOT_ENRICHED.** Eight of 201
+  eligible Linear A entry words open Linear B names at stem level (five
+  whole-word: DA-I-PI-TA, I-TA-JA, KI-DA-RO, PA-RA-NE, TA-NA-TI) against three
+  opening common words (p = 0.054), and unattested surrogates produce 6.2 such
+  matches on average (FDR 0.77). The r645 anchor candidates sit in a set that
+  chance largely explains — a calibration of their tier, not a demotion.
+- **R697 — masked-sign recovery through the bridge: CONTROL_FAIL.** Filling a
+  masked known sign from Linear B names that agree everywhere else recovers it
+  in 8.8% of cases (baseline 7.9%), and in 0 of 20 when two names agree. The
+  third route to numbered-sign values closes; the two uncalibrated leans
+  (*314 → A, *301 → MA) may not be cited, though *301 → MA coincides with
+  R669's abstained diagnostic winner.
+- **R698 — document/scribe-conditioned variation: INDETERMINATE.** None of the
+  34 vowel-alternant pairs shares a document, but random frequency-matched
+  pairs almost never do either (0.02): the corpus is too sparse for this test.
+- **R699 — geography of the formants: INDETERMINATE.** Knossos-only names
+  share the Linear A initials more than mainland-only names (27.9% vs 19.1%),
+  but the larger Knossos set explains most of it (null +0.055; p = 0.17).
+
+### 5.3 What the onomastic result now means
+
+Linear A name-slot words and Linear B names share their *beginnings* — the
+name-forming elements — beyond phonotactics (R693), and share nothing further:
+not whole stems (R696), not sign identities (R697), and not detectably more at
+Knossos than on the mainland (R699). The consistent reading is a shared
+onomastic *tradition* rather than shared individuals or shared words: the
+Mycenaean archives, centuries later, still form names from the same initial
+elements the Minoan ledgers used. That is a statement about name-formation in
+the Aegean, obtained with controls; it names no one and reads nothing.
+
 *Nothing in this document assigns a value to a sign, promotes a reading, or
 bears on language affiliation. Its claims are about instruments.*

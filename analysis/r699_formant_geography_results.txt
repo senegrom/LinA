@@ -1,0 +1,32 @@
+==============================================================================
+R699 -- GEOGRAPHY OF THE SHARED FORMANTS: KNOSSOS VERSUS THE MAINLAND
+==============================================================================
+
+CLAIM CEILING: where a shared onomastic layer was current; no name, reading, or affiliation claim;
+LB list is a dependent digitisation.
+Seed=69920260905; permutations=10000; stdlib only.
+
+CENSUS: LB names with site data=1641; KN-only=859; mainland-only (PY/TH/MY)=603; both (dropped)=179
+        LA entry types=361; non-entry types=255
+
+SHARE OF LA ELEMENTS FOUND AMONG KN-ONLY NAMES MINUS AMONG MAINLAND-ONLY NAMES (site labels permuted)
+  entry_initial      elements= 204  KN 0.279  mainland 0.191  diff=+0.088 (null +0.055)  p=0.1723
+  entry_final        elements= 208  KN 0.139  mainland 0.082  diff=+0.058 (null +0.024)  p=0.0669
+  non_entry_initial  elements= 151  KN 0.232  mainland 0.166  diff=+0.066 (null +0.046)  p=0.3226
+
+  LA entry initials found in KN-only names but not mainland-only names (37): A-DU, A-KI, A-KU, DA-TA, DI-DE, DI-KI, I-KU, JA-DU, JA-MI, JA-SA, KA-NU, KA-PA, KA-SA, KI-DA, KI-KI, KI-RI, KI-TA, KU-NI, KU-PA, KU-RA, MA-TI, ME-KI, MI-RU, PA-I, PA-JA, PA-TA, QA-NU, QA-QA, QA-TI, RA-O, RA-TI, RI-MI, RU-MA, SI-DA, SI-KI, U-TA, WI-RA
+  LA entry initials found in mainland-only names but not KN-only names (19): A-SE, A-SI, DA-MI, DU-RE, KA-RI, KA-RO, KE-KI, KI-NI, MA-KA, MA-RI, MA-TE, O-KA, PA-DA, PI-RU, PI-TA, TU-RU, U-DE, WA-TU, WI-SA
+
+VERDICT
+  INDETERMINATE
+  rule: SUPPORTED iff entry-initial diff>0 & p<0.01 [+0.088, 0.1723] & non-entry p>=0.05 [0.3226]; NO_GRADIENT iff entry-initial p>=0.20.
+  A Knossos gradient would place the shared formant layer on Crete; its absence would favour generic
+  name-formation over a Minoan substrate. Neither identifies a name or bears on affiliation.
+
+INPUT HASHES
+  corpus: 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4
+  lb_lexicon: 7259f2c11c6db17fc57be880f6b33269f0a9d20da499beadb400154c994ca768
+  lb_names: 7292aa9065bff433fa01660974f1c32bee10b4acbde92b61b42d1b67e6a44391
+
+Outputs:
+  reports/r699/formant_geography.json

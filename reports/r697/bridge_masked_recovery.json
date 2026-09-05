@@ -1,0 +1,978 @@
+{
+  "round": "r697",
+  "seed": 69720260905,
+  "control": {
+    "words": 201,
+    "cases": 688,
+    "with_match": 114,
+    "with_two_agreeing": 20,
+    "accuracy_ge1": 0.08771929824561403,
+    "baseline_ge1": 0.07894736842105263,
+    "accuracy_ge2": 0.0,
+    "baseline_ge2": 0.1,
+    "pass": false,
+    "cells": {
+      "3|initial": {
+        "cases": 3,
+        "accuracy": 0.0,
+        "baseline": 0.0,
+        "calibrated": false
+      },
+      "3|medial": {
+        "cases": 8,
+        "accuracy": 0.0,
+        "baseline": 0.0,
+        "calibrated": false
+      },
+      "3|final": {
+        "cases": 9,
+        "accuracy": 0.0,
+        "baseline": 0.2222222222222222,
+        "calibrated": false
+      },
+      "4|initial": {
+        "cases": 0,
+        "accuracy": null,
+        "baseline": null,
+        "calibrated": false
+      },
+      "4|medial": {
+        "cases": 0,
+        "accuracy": null,
+        "baseline": null,
+        "calibrated": false
+      },
+      "4|final": {
+        "cases": 0,
+        "accuracy": null,
+        "baseline": null,
+        "calibrated": false
+      },
+      "5+|initial": {
+        "cases": 0,
+        "accuracy": null,
+        "baseline": null,
+        "calibrated": false
+      },
+      "5+|medial": {
+        "cases": 0,
+        "accuracy": null,
+        "baseline": null,
+        "calibrated": false
+      },
+      "5+|final": {
+        "cases": 0,
+        "accuracy": null,
+        "baseline": null,
+        "calibrated": false
+      }
+    },
+    "lb_inventory": 61
+  },
+  "surrogate": {
+    "words": 2000,
+    "ge2_agreeing": 38,
+    "rate": 0.019
+  },
+  "application": {
+    "words": 77,
+    "decisions": {
+      "ABSTAIN_NO_OR_CONFLICTING_MATCHES": 74,
+      "VALUE_LEAN_UNCALIBRATED": 2,
+      "ABSTAIN_DISAGREEMENT": 1
+    },
+    "rows": [
+      {
+        "word": "*164-RI-DA",
+        "sign": "*164",
+        "n": 3,
+        "i": 0,
+        "matches": 2,
+        "agreeing": 1,
+        "pred": null,
+        "gap_counter": {
+          "TI": 1,
+          "ME": 1
+        },
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "*21F-RI-TU-QA",
+        "sign": "*21F",
+        "n": 4,
+        "i": 0,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "*21F-TU-NE",
+        "sign": "*21F",
+        "n": 3,
+        "i": 0,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "*28B-NU-MA-RE",
+        "sign": "*28B",
+        "n": 4,
+        "i": 0,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "*301-U-RA",
+        "sign": "*301",
+        "n": 3,
+        "i": 0,
+        "matches": 1,
+        "agreeing": 1,
+        "pred": "RA",
+        "gap_counter": {
+          "RA": 1
+        },
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "*305-WA-NA",
+        "sign": "*305",
+        "n": 3,
+        "i": 0,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "*306-TA-JE",
+        "sign": "*306",
+        "n": 3,
+        "i": 0,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "*306-TU-JA",
+        "sign": "*306",
+        "n": 3,
+        "i": 0,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "*309-JU-KI",
+        "sign": "*309",
+        "n": 3,
+        "i": 0,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "*309-RI-WA-JU",
+        "sign": "*309",
+        "n": 4,
+        "i": 0,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "*309B-KI-PU",
+        "sign": "*309B",
+        "n": 3,
+        "i": 0,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "*309C-DA-JU",
+        "sign": "*309C",
+        "n": 3,
+        "i": 0,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "*309C-RU-KA",
+        "sign": "*309C",
+        "n": 3,
+        "i": 0,
+        "matches": 2,
+        "agreeing": 1,
+        "pred": null,
+        "gap_counter": {
+          "PO": 1,
+          "KU": 1
+        },
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "*312-TE-TE",
+        "sign": "*312",
+        "n": 3,
+        "i": 0,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "*314-TA-MA",
+        "sign": "*314",
+        "n": 3,
+        "i": 0,
+        "matches": 3,
+        "agreeing": 3,
+        "pred": "A",
+        "gap_counter": {
+          "A": 3
+        },
+        "decision": "VALUE_LEAN_UNCALIBRATED"
+      },
+      {
+        "word": "*324-DI-RA",
+        "sign": "*324",
+        "n": 3,
+        "i": 0,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "*333-DI-NA-SU-KA",
+        "sign": "*333",
+        "n": 5,
+        "i": 0,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "*333-DI-SU-KA",
+        "sign": "*333",
+        "n": 4,
+        "i": 0,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "*333-SA-MU",
+        "sign": "*333",
+        "n": 3,
+        "i": 0,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "*34-TI-RI-A-DI-DA-KI-TI-PA-KU",
+        "sign": "*34",
+        "n": 10,
+        "i": 0,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "*363-KE-MA-SE",
+        "sign": "*363",
+        "n": 4,
+        "i": 0,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "*47-KU-NA",
+        "sign": "*47",
+        "n": 3,
+        "i": 0,
+        "matches": 1,
+        "agreeing": 1,
+        "pred": "O",
+        "gap_counter": {
+          "O": 1
+        },
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "*47-NU-RA-JA",
+        "sign": "*47",
+        "n": 4,
+        "i": 0,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "*810-PI-KA",
+        "sign": "*810",
+        "n": 3,
+        "i": 0,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "*815-PA-TA-QE",
+        "sign": "*815",
+        "n": 4,
+        "i": 0,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "*815-QA-PA₃",
+        "sign": "*815",
+        "n": 3,
+        "i": 0,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "*815-SU-PA₃-RA",
+        "sign": "*815",
+        "n": 4,
+        "i": 0,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "*86-SI-NI",
+        "sign": "*86",
+        "n": 3,
+        "i": 0,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "*903-I-DU-WI",
+        "sign": "*903",
+        "n": 4,
+        "i": 0,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "A-*301-KI-TA-A",
+        "sign": "*301",
+        "n": 5,
+        "i": 1,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "A-*325-ZA",
+        "sign": "*325",
+        "n": 3,
+        "i": 1,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "A-DA-*21F-RI",
+        "sign": "*21F",
+        "n": 4,
+        "i": 2,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "A-KU-JU-PA-*118",
+        "sign": "*118",
+        "n": 5,
+        "i": 4,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "A-RE-NE-SI-DI-*301-PI-KE-PA-JA-TA-RI-SE-TE-RI-MU-A-JA-KU",
+        "sign": "*301",
+        "n": 19,
+        "i": 5,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "A-SA-SA-*802-ME",
+        "sign": "*802",
+        "n": 5,
+        "i": 3,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "A-SE-TU-*21F",
+        "sign": "*21F",
+        "n": 4,
+        "i": 3,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "A-TA-*350",
+        "sign": "*350",
+        "n": 3,
+        "i": 2,
+        "matches": 10,
+        "agreeing": 3,
+        "pred": "MA",
+        "gap_counter": {
+          "MA": 3,
+          "NO": 2,
+          "TU": 1,
+          "ZE": 1,
+          "O": 1
+        },
+        "decision": "ABSTAIN_DISAGREEMENT"
+      },
+      {
+        "word": "A-TA-I-*301-DE-KA",
+        "sign": "*301",
+        "n": 6,
+        "i": 3,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "A-TA-I-*301-WA-E",
+        "sign": "*301",
+        "n": 6,
+        "i": 3,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "A-TA-I-*301-WA-JA",
+        "sign": "*301",
+        "n": 6,
+        "i": 3,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "A-TO-*349-TO-I",
+        "sign": "*349",
+        "n": 5,
+        "i": 2,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "DA-RU-*329",
+        "sign": "*329",
+        "n": 3,
+        "i": 2,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "DA-SI-*118",
+        "sign": "*118",
+        "n": 3,
+        "i": 2,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "DA-U-*49",
+        "sign": "*49",
+        "n": 3,
+        "i": 2,
+        "matches": 2,
+        "agreeing": 1,
+        "pred": null,
+        "gap_counter": {
+          "DA": 1,
+          "TA": 1
+        },
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "DU-*314-RE",
+        "sign": "*314",
+        "n": 3,
+        "i": 1,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "I-KU-JU-TI-*28B",
+        "sign": "*28B",
+        "n": 5,
+        "i": 4,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "I-QA-*118",
+        "sign": "*118",
+        "n": 3,
+        "i": 2,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "JA-DI-KI-TE-TE-*307-PU₂-RE",
+        "sign": "*307",
+        "n": 8,
+        "i": 5,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "JA-TA-I-*301-U-JA",
+        "sign": "*301",
+        "n": 6,
+        "i": 3,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "KA-*314-SI",
+        "sign": "*314",
+        "n": 3,
+        "i": 1,
+        "matches": 1,
+        "agreeing": 1,
+        "pred": "RI",
+        "gap_counter": {
+          "RI": 1
+        },
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "KA-RI-*310-I",
+        "sign": "*310",
+        "n": 4,
+        "i": 2,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "KI-*310-RE",
+        "sign": "*310",
+        "n": 3,
+        "i": 1,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "KI-DE-MA-*323-NA",
+        "sign": "*323",
+        "n": 5,
+        "i": 3,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "NA-*21F-NE-MI-NA",
+        "sign": "*21F",
+        "n": 5,
+        "i": 1,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "NA-MA-MA-TI-TI-*904",
+        "sign": "*904",
+        "n": 6,
+        "i": 5,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "NU-DU-*331",
+        "sign": "*331",
+        "n": 3,
+        "i": 2,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "PA-*342-I",
+        "sign": "*342",
+        "n": 3,
+        "i": 1,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "PI-*34-TE",
+        "sign": "*34",
+        "n": 3,
+        "i": 1,
+        "matches": 3,
+        "agreeing": 1,
+        "pred": null,
+        "gap_counter": {
+          "RO": 1,
+          "PU": 1,
+          "RU": 1
+        },
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "PU-NI-KA-*363",
+        "sign": "*363",
+        "n": 4,
+        "i": 3,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "QA-*118-RA-RE",
+        "sign": "*118",
+        "n": 4,
+        "i": 1,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "QA-*310-I",
+        "sign": "*310",
+        "n": 3,
+        "i": 1,
+        "matches": 1,
+        "agreeing": 1,
+        "pred": "RA",
+        "gap_counter": {
+          "RA": 1
+        },
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "QA-MI-*47-NA-RA",
+        "sign": "*47",
+        "n": 5,
+        "i": 2,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "RA-*164-TI",
+        "sign": "*164",
+        "n": 3,
+        "i": 1,
+        "matches": 1,
+        "agreeing": 1,
+        "pred": "WO",
+        "gap_counter": {
+          "WO": 1
+        },
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "RA-*314-RA",
+        "sign": "*314",
+        "n": 3,
+        "i": 1,
+        "matches": 1,
+        "agreeing": 1,
+        "pred": "U",
+        "gap_counter": {
+          "U": 1
+        },
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "RI-QE-TI-A-SA-SA-RA-*325",
+        "sign": "*325",
+        "n": 8,
+        "i": 7,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "SA-*301-RI",
+        "sign": "*301",
+        "n": 3,
+        "i": 1,
+        "matches": 3,
+        "agreeing": 2,
+        "pred": "MA",
+        "gap_counter": {
+          "MA": 2,
+          "U": 1
+        },
+        "decision": "VALUE_LEAN_UNCALIBRATED"
+      },
+      {
+        "word": "SA-*323-MI",
+        "sign": "*323",
+        "n": 3,
+        "i": 1,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "SI-DU-*34-KU-MI",
+        "sign": "*34",
+        "n": 5,
+        "i": 2,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "SU-PU₂-*188",
+        "sign": "*188",
+        "n": 3,
+        "i": 2,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "TA-NA-I-*301-TI",
+        "sign": "*301",
+        "n": 5,
+        "i": 3,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "TA-NA-I-*301-U-TI-NU",
+        "sign": "*301",
+        "n": 7,
+        "i": 3,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "TO-*49-RE",
+        "sign": "*49",
+        "n": 3,
+        "i": 1,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "TU-*21F-RI-NA",
+        "sign": "*21F",
+        "n": 4,
+        "i": 1,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "U-*325-ZA",
+        "sign": "*325",
+        "n": 3,
+        "i": 1,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "U-*34-SI",
+        "sign": "*34",
+        "n": 3,
+        "i": 1,
+        "matches": 1,
+        "agreeing": 1,
+        "pred": "WA",
+        "gap_counter": {
+          "WA": 1
+        },
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "U-NU-*21F",
+        "sign": "*21F",
+        "n": 3,
+        "i": 2,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      },
+      {
+        "word": "ZU-*22F-DI",
+        "sign": "*22F",
+        "n": 3,
+        "i": 1,
+        "matches": 0,
+        "agreeing": 0,
+        "pred": null,
+        "gap_counter": {},
+        "decision": "ABSTAIN_NO_OR_CONFLICTING_MATCHES"
+      }
+    ]
+  },
+  "verdict": "CONTROL_FAIL",
+  "input_hashes": {
+    "corpus": "630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4",
+    "lb_lexicon": "7259f2c11c6db17fc57be880f6b33269f0a9d20da499beadb400154c994ca768",
+    "lb_names": "7292aa9065bff433fa01660974f1c32bee10b4acbde92b61b42d1b67e6a44391"
+  }
+}

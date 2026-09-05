@@ -153,7 +153,13 @@ allow; three probes detected structure and were followed up: R693 confirms
 the onomastic-formant sharing against a phonotactic-surrogate null
 (FORMANT_TRANSFER_SUPPORTED), R694 closes the word-final marker-class lead
 once the operator words are removed, and R695 closes the register
-sub-inventory lead after variant collapsing and length matching.
+sub-inventory lead after variant collapsing and length matching. R696–R699
+take the onomastic bridge further and find where it stops: stem-level name
+equations are at chance (R696, FDR 0.77), masked-sign recovery through
+agreeing Linear B names fails its control (R697), document-conditioned
+variation is indeterminate on this corpus (R698), and a Knossos-versus-
+mainland gradient is not detectable (R699) — the bridge carries name-forming
+elements, not names or signs.
 None assigns a value, promotes a reading, or bears on affiliation.
 
 ## Cretan Hieroglyphic legacy guard

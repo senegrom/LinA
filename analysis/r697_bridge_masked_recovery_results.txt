@@ -1,0 +1,48 @@
+==============================================================================
+R697 -- MASKED-SIGN RECOVERY THROUGH THE ONOMASTIC BRIDGE (POSITIVE-CONTROLLED)
+==============================================================================
+
+CLAIM CEILING: a value hypothesis is the LB sign filling the gap in matching names; not a reading,
+never written into an edition or baseline; LB list is a dependent digitisation.
+Seed=69720260905; surrogate words=2000; cell gate >= 20 cases and accuracy >= 0.5; stdlib only.
+
+POSITIVE CONTROL (mask one known sign of an LA entry word; predict it from LB names agreeing elsewhere)
+  control words=201; (word, position) cases=688; with >=1 match and a prediction=114; with >=2 agreeing=20
+  accuracy: >=1 match 0.088 (positional-majority baseline 0.079); >=2 agreeing 0.0 (baseline 0.1); chance ~ 1/61
+    cell n=3  initial cases=   3 accuracy=0.000 baseline=0.000 -> uncalibrated
+    cell n=3  medial  cases=   8 accuracy=0.000 baseline=0.000 -> uncalibrated
+    cell n=3  final   cases=   9 accuracy=0.000 baseline=0.222 -> uncalibrated
+
+SURROGATE CHANCE: 38/2000 unattested Markov words (0.019) obtain >= 2 agreeing LB matches at a random masked position
+
+APPLICATION: LA words with exactly one numbered/subscript sign among >= 3 signs = 77
+  decisions: ABSTAIN_NO_OR_CONFLICTING_MATCHES=74, VALUE_LEAN_UNCALIBRATED=2, ABSTAIN_DISAGREEMENT=1
+    *164-RI-DA               sign=*164   matches=2 agreeing=1 gap={'TI': 1, 'ME': 1} -> ABSTAIN_NO_OR_CONFLICTING_MATCHES
+    *301-U-RA                sign=*301   matches=1 agreeing=1 gap={'RA': 1} -> ABSTAIN_NO_OR_CONFLICTING_MATCHES
+    *309C-RU-KA              sign=*309C  matches=2 agreeing=1 gap={'PO': 1, 'KU': 1} -> ABSTAIN_NO_OR_CONFLICTING_MATCHES
+    *314-TA-MA               sign=*314   matches=3 agreeing=3 gap={'A': 3} -> VALUE_LEAN_UNCALIBRATED
+    *47-KU-NA                sign=*47    matches=1 agreeing=1 gap={'O': 1} -> ABSTAIN_NO_OR_CONFLICTING_MATCHES
+    A-TA-*350                sign=*350   matches=10 agreeing=3 gap={'MA': 3, 'NO': 2, 'TU': 1, 'ZE': 1, 'O': 1} -> ABSTAIN_DISAGREEMENT
+    DA-U-*49                 sign=*49    matches=2 agreeing=1 gap={'DA': 1, 'TA': 1} -> ABSTAIN_NO_OR_CONFLICTING_MATCHES
+    KA-*314-SI               sign=*314   matches=1 agreeing=1 gap={'RI': 1} -> ABSTAIN_NO_OR_CONFLICTING_MATCHES
+    PI-*34-TE                sign=*34    matches=3 agreeing=1 gap={'RO': 1, 'PU': 1, 'RU': 1} -> ABSTAIN_NO_OR_CONFLICTING_MATCHES
+    QA-*310-I                sign=*310   matches=1 agreeing=1 gap={'RA': 1} -> ABSTAIN_NO_OR_CONFLICTING_MATCHES
+    RA-*164-TI               sign=*164   matches=1 agreeing=1 gap={'WO': 1} -> ABSTAIN_NO_OR_CONFLICTING_MATCHES
+    RA-*314-RA               sign=*314   matches=1 agreeing=1 gap={'U': 1} -> ABSTAIN_NO_OR_CONFLICTING_MATCHES
+    SA-*301-RI               sign=*301   matches=3 agreeing=2 gap={'MA': 2, 'U': 1} -> VALUE_LEAN_UNCALIBRATED
+    U-*34-SI                 sign=*34    matches=1 agreeing=1 gap={'WA': 1} -> ABSTAIN_NO_OR_CONFLICTING_MATCHES
+
+VERDICT
+  CONTROL_FAIL
+  control: accuracy among >=2-agreeing cases 0.0 (gate 0.5), margin over positional-majority baseline -0.1 (gate 0.25) -> FAIL
+  No value hypothesis is a reading; nothing is written into any edition or baseline.
+
+INPUT HASHES
+  corpus: 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4
+  lb_lexicon: 7259f2c11c6db17fc57be880f6b33269f0a9d20da499beadb400154c994ca768
+  lb_names: 7292aa9065bff433fa01660974f1c32bee10b4acbde92b61b42d1b67e6a44391
+
+Outputs:
+  reports/r697/bridge_masked_recovery.json
+  reports/r697/positive_control_cases.tsv
+  reports/r697/numbered_sign_hypotheses.tsv

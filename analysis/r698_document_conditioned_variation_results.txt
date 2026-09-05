@@ -1,0 +1,39 @@
+==============================================================================
+R698 -- ORTHOGRAPHIC OR MORPHOLOGICAL? DOCUMENT- AND SCRIBE-CONDITIONED VARIATION
+==============================================================================
+
+CLAIM CEILING: whether alternants are free spellings of one word or contrasting forms; no meaning,
+value, function, or grammatical category is assigned.
+Seed=69820260905; replicate pair sets=10000; stdlib only.
+
+CENSUS: vowel_alternant_final=34 pairs; other_final=369 pairs; non_final=320 pairs; words with scribe data=322/616
+
+vowel_alternant_final: pairs=34
+  same document: observed 0.000 vs null mean 0.020 [1%..99%: 0.000..0.088]  p_greater=1.0000 p_less=0.4924
+  same scribe, other document: observed 0.125 (pairs with scribes 8) vs null mean 0.120
+  same site: observed 0.324
+
+other_final: pairs=369
+  same document: observed 0.019 vs null mean 0.016 [1%..99%: 0.003..0.033]  p_greater=0.3632 p_less=0.7745
+  same scribe, other document: observed 0.103 (pairs with scribes 107) vs null mean 0.099
+  same site: observed 0.447
+
+non_final: pairs=320
+  same document: observed 0.016 vs null mean 0.017 [1%..99%: 0.003..0.034]  p_greater=0.6226 p_less=0.5581
+  same scribe, other document: observed 0.103 (pairs with scribes 116) vs null mean 0.099
+  same site: observed 0.516
+
+VOWEL ALTERNANTS ON A COMMON DOCUMENT (0 of 34): 
+
+VERDICT (vowel-alternant final pairs)
+  INDETERMINATE
+  rule: >=20 pairs [34]; CONTRASTIVE if same-document rate 0.000 > null 99th pct 0.088; ORTHOGRAPHIC if < null 1st pct 0.000.
+  CONTRASTIVE means the alternants stand side by side on documents more than frequency-matched random
+  word pairs do -- they are not free spellings of one word; what the contrast means is not asked.
+
+INPUT HASHES
+  corpus: 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4
+
+Outputs:
+  reports/r698/document_conditioned_variation.json
+  reports/r698/alternant_attestations.tsv
