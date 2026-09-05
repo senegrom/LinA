@@ -428,6 +428,20 @@ the instruments the R693 result made possible.
   share the Linear A initials more than mainland-only names (27.9% vs 19.1%),
   but the larger Knossos set explains most of it (null +0.055; p = 0.17).
 
+### 5.2b The deliverable: Reading Edition 5 (R700)
+
+What a "best-effort translation" honestly is at this point: a plain-English
+reading of every inscription's *function*, composed from the evidence-tiered
+rendering and never going past it — "the entry headed by RE-ZA carries
+5 1/2", never "Reza gives five jars of wine". `CORPUS_TRANSLATION_2026_09.md`
+does that for all 1,721 records, keeps edition 4's tagged line under each
+reading as apparatus, and adds what this pass learned: the † mark for
+name-slot words whose beginnings recur in Linear B names, the ‡ mark for the
+eight chance-level stem matches, the R688 relabelling, distinct rendering of
+final-vowel alternants, and no numbered-sign values. It is generated from
+hash-recorded inputs and regenerable; edition 4 and the R573 control are
+untouched.
+
 ### 5.3 What the onomastic result now means
 
 Linear A name-slot words and Linear B names share their *beginnings* — the

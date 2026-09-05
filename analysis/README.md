@@ -159,7 +159,9 @@ equations are at chance (R696, FDR 0.77), masked-sign recovery through
 agreeing Linear B names fails its control (R697), document-conditioned
 variation is indeterminate on this corpus (R698), and a Knossos-versus-
 mainland gradient is not detectable (R699) — the bridge carries name-forming
-elements, not names or signs.
+elements, not names or signs. R700 generates the Reading Edition
+(`CORPUS_TRANSLATION_2026_09.md`): a plain-English, calibrated reading of
+every inscription over edition 4, carrying the R693/R696 onomastic marks.
 None assigns a value, promotes a reading, or bears on affiliation.
 
 ## Cretan Hieroglyphic legacy guard
