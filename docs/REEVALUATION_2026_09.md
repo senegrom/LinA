@@ -531,5 +531,20 @@ name elements not yet benchmarked.* A size-matched, formant-specific control
 plus a planted-signal calibration) is the registered next step. The reading
 edition's dagger text was amended in the generator and the edition regenerated.
 
+### 6.2 What changed in the reading edition (5.1)
+
+Asked whether any of this changes the best-effort translation: three things
+of form, nothing of value. A corpus census finds exactly one name-slot word
+standing between a commodity sign and its quantity — HT88's `FIGS ·
+KI-KI-NA 7` — and it is now labelled *name or commodity qualifier*, because
+the document grammar that assigns the name slot cannot exclude a commodity
+designation in that position (the *keikyne* fig comparison in the literature
+is a hypothesis the edition does not render). SA-RA2's 21 heading lines read
+*account-category heading; direction unresolved* instead of *disbursement
+header*, since no directional cue has been tested. The † text states R701's
+status. What does not change: the MA-RU words remain name-slot words rather
+than wool vocabulary, the HT31 *815-family labels remain vessel-class heads
+with their counts and never "cups", and no gloss is added anywhere.
+
 *Nothing in this document assigns a value to a sign, promotes a reading, or
 bears on language affiliation. Its claims are about instruments.*

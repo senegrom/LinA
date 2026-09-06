@@ -4,7 +4,7 @@
 
 ## Read this first
 
-**What this is.** A plain-English *reading* of all 1721 Linear A inscriptions, one paragraph each, composed from the programme's evidence-tiered rendering. Linear A is not deciphered. What can be read is the **function** of each document: numerals (exactly; fractions where pinned), commodity logograms (by depiction, through Linear B), the ledger operators KU-RO *total* / PO-TO-KU-RO *grand total* / KI-RO *owed, deficit* (by arithmetic: 61.5% of totals close exactly, r459/r527), five toponym anchors, the divine title JA-SA-SA-RA-ME (its status as a title, not its meaning), and the six-slot structure of the libation formula (r462). Name-slot words are called names because the document grammar puts them in the name slot (r485, 99.3% held-out) — not because any of them is read. Everything else is carried as written and marked *opaque*.
+**What this is.** A plain-English *reading* of all 1721 Linear A inscriptions, one paragraph each, composed from the programme's evidence-tiered rendering. Linear A is not deciphered. What can be read is the **function** of each document: numerals (exactly; fractions where pinned), commodity logograms (by depiction, through Linear B), the ledger operators KU-RO *total* / PO-TO-KU-RO *grand total* / KI-RO *owed, deficit* (by arithmetic: 61.5% of totals close exactly, r459/r527), five toponym anchors, the divine title JA-SA-SA-RA-ME (its status as a title, not its meaning), and the six-slot structure of the libation formula (r462). Name-slot words are called names because the document grammar puts them in the name slot (r485: typed field order predicted 296/298 held-out, against a 293/298 majority baseline — a validation of the *order*, not of what the words mean) — not because any of them is read. Everything else is carried as written and marked *opaque*.
 
 **How to read a line.** "RE-ZA (name) 5 1/2" means: *the entry headed by the name-shaped word RE-ZA carries the quantity 5 1/2 of the heading commodity*. "TOTAL 130 1/2" is the scribe's own KU-RO line, and the italic arithmetic note says whether the entries add up to it. A libation line reads slot by slot — "[invocation-word] A-TA-I-*301-WA-JA · [place/dedicand-word] JA-DI-KI-TU …" — because the *order* of the formula is secure and the *meaning* of its words is not.
 
@@ -14,6 +14,8 @@
 - **‡** marks the eight name-slot words that open a Linear B name at stem level (R696) — a chance-level set (FDR 0.77), listed for completeness, never an equation.
 - Word-final alternants (KI-RO / KI-RA / KI-RU; A-DA / A-DE / A-DU) stay distinct words: Linear A alternates final vowels at Linear B's rate but shows none of Linear B's inflectional signature (R687, R690, R692 Q6).
 - No numbered sign receives a value: the three value-recovery routes (context R669; alternation partners R691; Linear B name gap-filling R697) are all closed with positive controls.
+
+**Edition 5.1 (after the Astra review, 2026-09-06).** Three changes of form, none of value: the one name-slot word that stands between a commodity sign and its quantity (HT88, `FIGS · KI-KI-NA 7`) is labelled *name or commodity qualifier*, because the classifier's slot label cannot exclude a commodity designation there (the *keikyne* comparison in the literature is a hypothesis this edition does not render); SA-RA2 is labelled an *account-category heading* rather than a disbursement, since no directional cue has been tested; and the † text above states R701's status. The MA-RU words stay name-slot words, never wool vocabulary; HT31's *815-family labels stay vessel-class heads with their counts, never "cups".
 
 **Coverage.** 1721 inscriptions; 922 name-slot renderings (54 marked †, 14 marked ‡); 55 operator lines; 574 commodity glosses; 73 libation-slot renderings; 503 opaque tokens. Closure outcomes of KU-RO documents (r527): CLOSES 10, OPEN 10, UNTESTABLE 10, NEAR-MISS 4.
 
@@ -668,7 +670,7 @@
 > 1. PA-SE (name) grain(+QE) 20
 > 2. oil(+KI) 2
 > 3. *304 (measure unit, probable) 3
-> 4. SA-RA2 (disbursement header; r506) grain 10
+> 4. SA-RA2 (account-category heading; r506 reads it as disbursement, direction unresolved) grain 10
 > 5. figs 10
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
@@ -1078,7 +1080,7 @@
 > 4. oil(+KI) 1/2
 > 5. oil(+MI) 1
 > 6. oil(+TU) ~3/20?
-> 7. SA-RA2 (disbursement header; r506) oil(+DI) 1
+> 7. SA-RA2 (account-category heading; r506 reads it as disbursement, direction unresolved) oil(+DI) 1
 > 8. figs 2
 > 9. wine 3
 > 10. personnel{gang-total +KA | r513}(-VIN) 6
@@ -1116,7 +1118,7 @@
 
 **Reading.** Named-allocation roster concerning figs, grain, oil, wine (10 lines).
 > 1. A-SI-JA-KA (name) · Amnisos (place) ·
-> 2. SA-RA2 (disbursement header; r506) grain 20
+> 2. SA-RA2 (account-category heading; r506 reads it as disbursement, direction unresolved) grain 20
 > 3. oil(+DI) 5
 > 4. figs 2
 > 5. wine 4
@@ -1178,7 +1180,7 @@
 
 **Reading.** Mixed signatures concerning cyperus, figs, oil, wine (16 lines).
 > 1. SI (opaque) 4
-> 2. SA-RA2 (disbursement header; r506) cyperus
+> 2. SA-RA2 (account-category heading; r506 reads it as disbursement, direction unresolved) cyperus
 > 3. 14 1/2
 > 4. figs 7 D[ed.1/5?]
 > 5. wine 8 1/2
@@ -1256,7 +1258,7 @@
 
 **Reading.** Quantified multi-entry account concerning oil (11 lines).
 > 1. *307 (head-count unit)
-> 2. SA-RA2 (disbursement header; r506) · *308 (measure unit) 1/2
+> 2. SA-RA2 (account-category heading; r506 reads it as disbursement, direction unresolved) · *308 (measure unit) 1/2
 > 3. oil(+NE) J+K[fraction]
 > 4. QA2+[?]+PU (ligature/siglum) 1 K[ed.1/16?]
 > 5. QA2+[?]+RE (ligature/siglum) 1
@@ -1288,7 +1290,7 @@
 **Haghia Triada · Tablet · LMIB · scribe: HT Scribe 1 · findspot: Villa Magazine · genre: LEDGER · register: LEDGER(TAB) · damage: MODERATE (r547)**
 
 **Reading.** Quantified multi-entry account (9 lines).
-> 1. SA-RA2 (disbursement header; r506) · *401+*304 (vessel class)
+> 1. SA-RA2 (account-category heading; r506 reads it as disbursement, direction unresolved) · *401+*304 (vessel class)
 > 2. QA2+[?]+RE+PU (ligature/siglum) 1 ~1/4?
 > 3. QA2+[?]+RE (ligature/siglum) L2+L4[fraction]‹dmg›
 > 4. 3
@@ -1318,7 +1320,7 @@
 
 **Reading.** Mixed signatures concerning grain (14 lines).
 > 1. DA-JU-TE (name?) · SI-*516 (opaque) ·
-> 2. SA-RA2 (disbursement header; r506) · MI+JA+KA (ligature/siglum)
+> 2. SA-RA2 (account-category heading; r506 reads it as disbursement, direction unresolved) · MI+JA+KA (ligature/siglum)
 > 3. <...>
 > 4. B[ed.1/3?]
 > 5. E (commodity-class word) · grain 200
@@ -2858,7 +2860,7 @@
 **Reading.** Mixed signatures concerning figs, personnel (11 lines).
 > 1. A-DU (header word: place-name or operator, unresolved; r544) personnel (gang total +KA) 20
 > 2. RE-ZA (name) 6
-> 3. figs · KI-KI-NA† (name) 7
+> 3. figs · KI-KI-NA† (name-slot word after the commodity sign: name or commodity qualifier) 7
 > 4. OWED/DEFICIT ·
 > 5. KU-PA₃-PA₃ (name) 1
 > 6. KA-JU (name) 1
@@ -2921,7 +2923,7 @@
 
 **Reading.** Named-allocation roster concerning figs, grain, oil (8 lines).
 > 1. I-KU-RI-NA (name)
-> 2. SA-RA2 (disbursement header; r506) grain 20
+> 2. SA-RA2 (account-category heading; r506 reads it as disbursement, direction unresolved) grain 20
 > 3. figs 10
 > 4. oil(+DI) 3
 > 5. SI-RU-MA-RI-TA₂ (name) grain 1
@@ -3003,7 +3005,7 @@
 > 2. DI-RI-NA (name) · DA+RE+SE (ligature/siglum) 43 1/2
 > 3. KI-DI-NI (name) 5 J+H[fraction]
 > 4. A-SE (name) · I-GRA+PA (ligature/siglum) 26 JE[ed.3/4?]
-> 5. SA-RA2 (disbursement header; r506) 20
+> 5. SA-RA2 (account-category heading; r506 reads it as disbursement, direction unresolved) 20
 > 6. QA-QA-RU† (name) · I-GRA+PA (ligature/siglum) 5
 > 7. personnel(+unread-adjunct -I) 6
 > 8. DE-JU-KU (name) 1 1/2
@@ -3063,7 +3065,7 @@
 > 4. personnel (occupation class *313b) 18
 > 5. TA (opaque) 4
 > 6. TOTAL 110
-> 7. SA-RA2 (disbursement header; r506) cyperus 5
+> 7. SA-RA2 (account-category heading; r506 reads it as disbursement, direction unresolved) cyperus 5
 > 8. figs 3 ≈H[ed.1/6?]
 > 9. 2
 > 10. *318-*306 (opaque) 11
@@ -3286,7 +3288,7 @@
 **Haghia Triada · Tablet · LMIB · scribe: HT Scribe 7 · findspot: Casa Room 7 · genre: TOTAL_ONLY · register: LEDGER(TAB) · damage: INTACT (r547)**
 
 **Reading.** Total/summary marker only.
-> SA-RA2 (disbursement header; r506)
+> SA-RA2 (account-category heading; r506 reads it as disbursement, direction unresolved)
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
@@ -3348,7 +3350,7 @@
 
 **Reading.** Quantified multi-entry account concerning cyperus, figs, grain, wine (6 lines).
 > 1. A-DU (header word: place-name or operator, unresolved; r544) ·
-> 2. SA-RA2 (disbursement header; r506) cyperus 4
+> 2. SA-RA2 (account-category heading; r506 reads it as disbursement, direction unresolved) cyperus 4
 > 3. figs 4
 > 4. wine 1 ≈H[ed.1/6?]
 > 5. grain(+QE)
@@ -3396,7 +3398,7 @@
 > 5. *305 (count unit) 5
 > 6. personnel (occupation class *313a) 16
 > 7. TOTAL 97
-> 8. SA-RA2 (disbursement header; r506) cyperus 5 ~1/4?
+> 8. SA-RA2 (account-category heading; r506 reads it as disbursement, direction unresolved) cyperus 5 ~1/4?
 > 9. figs 2 double-mina[weight]
 > 10. wine 2 1/2
 > 11. oil(+U) 2 ≈H[ed.1/6?]
@@ -3431,7 +3433,7 @@
 > 2. oil(+U) 8
 > 3. oil(+MI) 8
 > 4. oil(+KI) 2
-> 5. SA-RA2 (disbursement header; r506) grain 41
+> 5. SA-RA2 (account-category heading; r506 reads it as disbursement, direction unresolved) grain 41
 > 6. oil 10
 > 7. DI+QE (ligature/siglum) 3
 > 8. KU-PA₃ (name) oil(+U) 2
@@ -3471,7 +3473,7 @@
 
 **Reading.** Named-allocation roster concerning grain, personnel (9 lines).
 > 1. KA-PA (name)
-> 2. SA-RA2 (disbursement header; r506) grain 976
+> 2. SA-RA2 (account-category heading; r506 reads it as disbursement, direction unresolved) grain 976
 > 3. PA₃-NI (name) grain(+PA) 33
 > 4. personnel(+unread-adjunct) grain(+PA) 33
 > 5. DI-RI-NA (name) 10
@@ -3554,7 +3556,7 @@
 > 1. KA-PA (name)
 > 2. <...>
 > 3. personnel(+unread-adjunct) 234
-> 4. SA-RA2 (disbursement header; r506) · personnel(+unread-adjunct) 235
+> 4. SA-RA2 (account-category heading; r506 reads it as disbursement, direction unresolved) · personnel(+unread-adjunct) 235
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
@@ -3857,7 +3859,7 @@
 
 **Reading.** Quantified multi-entry account concerning figs, grain, oil, wine (6 lines).
 > 1. KI-RI-TA₂ (name)
-> 2. SA-RA2 (disbursement header; r506) grain 10
+> 2. SA-RA2 (account-category heading; r506 reads it as disbursement, direction unresolved) grain 10
 > 3. oil 7
 > 4. figs 1
 > 5. wine 1
@@ -4190,7 +4192,7 @@
 
 **Reading.** Quantified multi-entry account concerning figs, grain, oil, wine (6 lines).
 > 1. KI-RI-TA₂ (name) oil(+QE+DI) 10
-> 2. SA-RA2 (disbursement header; r506) grain 5
+> 2. SA-RA2 (account-category heading; r506 reads it as disbursement, direction unresolved) grain 5
 > 3. oil 4
 > 4. figs 2
 > 5. wine 3
@@ -4383,7 +4385,7 @@
 > 3. oil(+KI) 1 D[ed.1/5?]
 > 4. oil(+U)
 > 5. oil(+MI) 1 1/2
-> 6. SA-RA2 (disbursement header; r506) grain 2
+> 6. SA-RA2 (account-category heading; r506 reads it as disbursement, direction unresolved) grain 2
 > 7. oil 1
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
@@ -4622,7 +4624,7 @@
 **Reading.** Quantified multi-entry account concerning cyperus, figs, wine (10 lines).
 > 1. <...>
 > 2. SI (opaque) 3
-> 3. SA-RA2 (disbursement header; r506) cyperus
+> 3. SA-RA2 (account-category heading; r506 reads it as disbursement, direction unresolved) cyperus
 > 4. <...>
 > 5. RA₂ (opaque)
 > 6. TOTAL

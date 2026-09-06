@@ -224,7 +224,7 @@ def prose_token(tok: str, tables: dict, dagger: dict, ddagger: dict, stats: coll
         prose_label = LABEL_PROSE.get(label, label.replace("-", " "))
         if label == "disbursement-header":
             stats["header_word"] += 1
-            return "SA-RA2 (disbursement header; r506)"
+            return "SA-RA2 (account-category heading; r506 reads it as disbursement, direction unresolved)"
         if label == "header" and word.startswith("toponym-or-operator"):
             stats["header_word"] += 1
             return "A-DU (header word: place-name or operator, unresolved; r544)"
@@ -300,9 +300,22 @@ def render_record(rid: str, rec: dict, tables: dict, dagger: dict, ddagger: dict
     genre = genre_of(rec["header"])
     summary = summary_bullet(rec["bullets"])
     lines_prose = []
+    comm_values = set(tables["COMM_GLOSS"].values())
     for num, content in rec["lines"]:
         toks = tokenize(content)
         words = [prose_token(t, tables, dagger, ddagger, stats) for t in toks]
+        # Astra A01: a name-slot word standing between a commodity sign and its quantity
+        # (COM [·] WORD NUM) may be a commodity qualifier rather than a name -- hedge the label.
+        for k, t in enumerate(toks):
+            if not t.startswith("{PN"):
+                continue
+            prev = [x for x in toks[:k] if x != "·"]
+            nxt = toks[k + 1] if k + 1 < len(toks) else ""
+            prev_base = re.match(r"([A-Z/]+(?:\([a-z]\))?)", prev[-1]).group(1) if prev and re.match(r"[A-Z/]", prev[-1]) else ""
+            if prev and prev_base in comm_values and re.match(r"^\d", nxt):
+                words[k] = words[k].replace("(name)", "(name-slot word after the commodity sign: name or commodity qualifier)")
+                stats["commodity_qualifier_hedge"] += 1
+                meta.setdefault("qualifier_hedges", []).append((rid, num, t[1:-1].partition(":")[2].strip()))
         lines_prose.append((num, " ".join(words).replace(" ·", " ·")))
     lead = lead_sentence(genre, tables, summary, len(rec["lines"]))
     closure = closure_sentence(rec["bullets"])
@@ -347,7 +360,7 @@ HEADER = """# CORPUS TRANSLATION — Reading Edition (Edition 5, September 2026)
 
 ## Read this first
 
-**What this is.** A plain-English *reading* of all {n_records} Linear A inscriptions, one paragraph each, composed from the programme's evidence-tiered rendering. Linear A is not deciphered. What can be read is the **function** of each document: numerals (exactly; fractions where pinned), commodity logograms (by depiction, through Linear B), the ledger operators KU-RO *total* / PO-TO-KU-RO *grand total* / KI-RO *owed, deficit* (by arithmetic: 61.5% of totals close exactly, r459/r527), five toponym anchors, the divine title JA-SA-SA-RA-ME (its status as a title, not its meaning), and the six-slot structure of the libation formula (r462). Name-slot words are called names because the document grammar puts them in the name slot (r485, 99.3% held-out) — not because any of them is read. Everything else is carried as written and marked *opaque*.
+**What this is.** A plain-English *reading* of all {n_records} Linear A inscriptions, one paragraph each, composed from the programme's evidence-tiered rendering. Linear A is not deciphered. What can be read is the **function** of each document: numerals (exactly; fractions where pinned), commodity logograms (by depiction, through Linear B), the ledger operators KU-RO *total* / PO-TO-KU-RO *grand total* / KI-RO *owed, deficit* (by arithmetic: 61.5% of totals close exactly, r459/r527), five toponym anchors, the divine title JA-SA-SA-RA-ME (its status as a title, not its meaning), and the six-slot structure of the libation formula (r462). Name-slot words are called names because the document grammar puts them in the name slot (r485: typed field order predicted 296/298 held-out, against a 293/298 majority baseline — a validation of the *order*, not of what the words mean) — not because any of them is read. Everything else is carried as written and marked *opaque*.
 
 **How to read a line.** "RE-ZA (name) 5 1/2" means: *the entry headed by the name-shaped word RE-ZA carries the quantity 5 1/2 of the heading commodity*. "TOTAL 130 1/2" is the scribe's own KU-RO line, and the italic arithmetic note says whether the entries add up to it. A libation line reads slot by slot — "[invocation-word] A-TA-I-*301-WA-JA · [place/dedicand-word] JA-DI-KI-TU …" — because the *order* of the formula is secure and the *meaning* of its words is not.
 
@@ -357,6 +370,8 @@ HEADER = """# CORPUS TRANSLATION — Reading Edition (Edition 5, September 2026)
 - **‡** marks the eight name-slot words that open a Linear B name at stem level (R696) — a chance-level set (FDR 0.77), listed for completeness, never an equation.
 - Word-final alternants (KI-RO / KI-RA / KI-RU; A-DA / A-DE / A-DU) stay distinct words: Linear A alternates final vowels at Linear B's rate but shows none of Linear B's inflectional signature (R687, R690, R692 Q6).
 - No numbered sign receives a value: the three value-recovery routes (context R669; alternation partners R691; Linear B name gap-filling R697) are all closed with positive controls.
+
+**Edition 5.1 (after the Astra review, 2026-09-06).** Three changes of form, none of value: the one name-slot word that stands between a commodity sign and its quantity (HT88, `FIGS · KI-KI-NA 7`) is labelled *name or commodity qualifier*, because the classifier's slot label cannot exclude a commodity designation there (the *keikyne* comparison in the literature is a hypothesis this edition does not render); SA-RA2 is labelled an *account-category heading* rather than a disbursement, since no directional cue has been tested; and the † text above states R701's status. The MA-RU words stay name-slot words, never wool vocabulary; HT31's *815-family labels stay vessel-class heads with their counts, never "cups".
 
 **Coverage.** {coverage}
 
@@ -401,13 +416,14 @@ def main() -> dict:
     genre_counts = collections.Counter()
     closure_counts = collections.Counter()
     current_site = None
+    meta = {}
     for rid, rec in ed4.items():
         site = rec["header"].split("·")[0].strip() if rec["header"] else ""
         if site != current_site:
             current_site = site
             body.append(f"## {site}")
             body.append("")
-        block, info = render_record(rid, rec, tables, dagger, ddagger, corpus.get(rid, {}), stats)
+        block, info = render_record(rid, rec, tables, dagger, ddagger, meta, stats)
         body.extend(block)
         ledger[rid] = info
         genre_counts[info["genre"]] += 1
@@ -440,6 +456,7 @@ def main() -> dict:
         w(f"  {k:<16} {v}")
     w("  genres: " + ", ".join(f"{k or 'NONE'} {v}" for k, v in genre_counts.most_common()))
     w("  closure: " + ", ".join(f"{k} {v}" for k, v in closure_counts.most_common()))
+    w("  commodity-qualifier hedges (COM [·] name-slot word NUM): " + (", ".join(f"{r} line {n}: {wd}" for r, n, wd in meta.get("qualifier_hedges", [])) or "none"))
     w()
     w("INPUT HASHES")
     for k, v in hashes.items():
@@ -448,6 +465,7 @@ def main() -> dict:
     w(f"Output: {OUT_MD.relative_to(ROOT).as_posix()} ({len(text.encode('utf-8'))} bytes); ledger: {OUT_JSON.relative_to(ROOT).as_posix()}")
     result = {"round": "r700", "records": len(ed4), "stats": dict(stats), "genres": dict(genre_counts), "closure": dict(closure_counts),
               "dagger_words": len(dagger), "double_dagger_words": len(ddagger), "output_bytes": len(text.encode("utf-8")),
+              "edition": "5.1", "commodity_qualifier_hedges": meta.get("qualifier_hedges", []),
               "output_sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(), "input_hashes": hashes, "ledger": ledger}
     OUT_JSON.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     OUT_RESULTS.write_text("\n".join(_out) + "\n", encoding="utf-8")
