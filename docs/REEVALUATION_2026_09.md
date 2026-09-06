@@ -453,5 +453,83 @@ Mycenaean archives, centuries later, still form names from the same initial
 elements the Minoan ledgers used. That is a statement about name-formation in
 the Aegean, obtained with controls; it names no one and reads nothing.
 
+---
+
+## 6. The Astra review (2026-09-05) and its consequences
+
+A third reviewer (`ASTRA.md`, merged 2026-09-06) audited the reevaluation
+through R700. Its findings were checked here before acceptance.
+
+**A07, the R693 surrogate sampler — confirmed and acted on.** R693's
+"unattested" surrogates were drawn from a bigram model fitted on the very
+initials it then excluded; since that model's support *is* the attested set,
+every conditional proposal was rejected and all accepted surrogates came from
+the independent-marginal fallback. Instrumented on the real corpus: 204
+attested initials = the conditional support exactly; 45,942 accepted
+proposals, all from the marginal branch, none from the conditional branch. So
+R693's p = 0.0075 compared attested initials against sign-frequency
+combinations — a weaker null than claimed — and its verdict is **superseded**
+by **R701**, which fits a smoothed transition model on all Linear A adjacent
+sign pairs (support beyond the attested initials), instruments every proposal
+by branch, and adds a Linear-B-internal positive control (half of the names
+against the other half) as the same-language reference. R701's outcome is
+recorded in §6.1 below and in STATE.
+
+**A08/A11 — confirmed as stated.** R480's textile census rests on TELA at one
+tablet (HT38, two ligatured tokens) while the literature discusses AB54/WA
+cloth uses on four documents: a reconciliation task, registered. R485's 99.3%
+is 296/298 against a 293/298 per-set majority baseline, with 260 of the test
+cases two-class (113 COM→NUM, 87 PN→NUM, 60 CLF→NUM) and only two four-class:
+it validates typed field order, not the semantics of the labels, and the
+programme's wording is adjusted accordingly.
+
+**A01–A06 — accepted as research proposals, not executed.** KI-KI-NA in
+`NI · KI-KI-NA 7` (HT88) as a fig designation or qualifier rather than a name
+(the *keikyne* comparison is Steele & Meissner's, not new); MA+RU wool-sign
+versus syllabic MA-RU words kept as separate claims; HT31 vessel labels as
+materially constrained classes; SA-RA2 / A-DU / KI-RI-TA2 as heading ranges
+rather than glosses. The first is the concrete test of whether default
+name-slot assignment hides lexical candidates, and is the next lexical round.
+
+**A10, A12–A15 — adopted as doctrine.** "Untestable is not refuted" already
+governs R688's relabelling and now the editions; the lexical frontier includes
+FUNCTION-assigned words, not only the opaque residue; positive controls must
+be matched to the task (lengths, counts, damage); a machine-readable
+claim-status registry with the six statuses proposed is the right successor to
+prose ledgers and is registered as the next maintenance round.
+
+**A13, the R700 dagger.** The † in the reading edition is descriptive — "this
+initial formant occurs in the Linear B name inventory only in names" — and its
+header no longer says "beyond phonotactics" unless R701 supports it. The
+generator, not the edition, was amended.
+
+### 6.1 R701 outcome
+
+**CONTROL_FAIL by the registered rule, with the Linear A effect surviving
+the corrected null.** With a smoothed transition model fitted on all Linear A
+adjacent sign pairs (743 pairs) or on non-entry words only (421), 70% and 55%
+of accepted surrogates come from observed transitions and every surrogate set
+completes — the sampler now does what R693 claimed. Against those surrogates
+the 176 attested plain initials still stand out: share vs Linear B names
+0.443, vs common words 0.352, difference +0.091 against surrogate means of
+−0.005 and −0.021 (99th percentiles +0.063 / +0.040); **p = 0.0010 and
+0.0005**. The pre-registered positive control — half the Linear B names
+against the other half minus common words — failed (mean −0.177, surrogate
+−0.185, detected in 1 of 10 splits), and it failed for reasons of its own
+design: half-names against all common words is size-mismatched, and Greek
+names are not formant-distinct from Greek words in the first place. The rule
+is not relaxed after the fact; the verdict stands as CONTROL_FAIL.
+
+What this leaves: the beginnings of Linear A name-slot words recur among the
+beginnings of Linear B names beyond Linear B common words (R692) and beyond a
+genuinely phonotactic Linear A null (R701). Whether that is an inherited
+onomastic layer cannot yet be benchmarked against a same-language reference.
+Astra's recommended wording is adopted with one amendment: *name-prefix
+enrichment observed; phonotactics as modelled does not explain it; inherited
+name elements not yet benchmarked.* A size-matched, formant-specific control
+(names against names, both halves against equal-size common-word subsets,
+plus a planted-signal calibration) is the registered next step. The reading
+edition's dagger text was amended in the generator and the edition regenerated.
+
 *Nothing in this document assigns a value to a sign, promotes a reading, or
 bears on language affiliation. Its claims are about instruments.*

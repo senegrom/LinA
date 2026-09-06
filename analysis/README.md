@@ -161,7 +161,11 @@ variation is indeterminate on this corpus (R698), and a Knossos-versus-
 mainland gradient is not detectable (R699) — the bridge carries name-forming
 elements, not names or signs. R700 generates the Reading Edition
 (`CORPUS_TRANSLATION_2026_09.md`): a plain-English, calibrated reading of
-every inscription over edition 4, carrying the R693/R696 onomastic marks.
+every inscription over edition 4, carrying the R692/R696 onomastic marks.
+R701 replaces R693's defective surrogate sampler (Astra review, A07) with a
+cross-fitted transition model: the Linear A effect survives (p ≤ 0.001) but
+the same-language positive control failed for design reasons, so R693's
+verdict is superseded and the inherited-name reading is not yet benchmarked.
 None assigns a value, promotes a reading, or bears on affiliation.
 
 ## Cretan Hieroglyphic legacy guard

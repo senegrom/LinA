@@ -1,0 +1,35 @@
+==============================================================================
+R701 -- ONOMASTIC FORMANT TRANSFER, CROSS-FITTED PHONOTACTIC CONTROL (SUPERSEDES R693'S VERDICT)
+==============================================================================
+
+CLAIM CEILING: a property of two sign inventories; no name identified, no word read, no affiliation;
+LB list is a dependent digitisation. R693's sampler is replaced (Astra A07 confirmed on the real corpus).
+Seed=70120260906; surrogate sets=2000 per family; alpha=0.1; LB control: 10 splits x 300 sets; stdlib only.
+
+CENSUS: attested entry initials=176; LA plain-sign inventory=57; LB name initials=724; LB non-name initials=792
+OBSERVED: share vs names 0.443 vs non-names 0.352; difference +0.091
+
+F1  transitions from ALL LA words: model pairs=743; surrogate mean diff -0.005 (95th +0.040, 99th +0.063); P(surrogate >= observed) = 0.0010
+     accepted proposals by branch: observed-transition 245583 (69.8%), smoothing 106417 (30.2%); sets complete 2000/2000
+F2  transitions from NON-entry LA words only: model pairs=421; surrogate mean diff -0.021 (95th +0.028, 99th +0.040); P(surrogate >= observed) = 0.0005
+     accepted proposals by branch: observed-transition 194377 (55.2%), smoothing 157623 (44.8%); sets complete 2000/2000
+
+LB-INTERNAL POSITIVE CONTROL (half-A name initials vs half-B names minus non-names; 10 splits)
+  mean same-language difference -0.177 vs surrogate mean -0.185; splits detected at p<0.01: 1/10; accepted branch mix observed-transition 1260609 / smoothing 107991
+    split 0: diff -0.169 (surrogate -0.188) p=0.1628
+    split 1: diff -0.183 (surrogate -0.186) p=0.4286
+    split 2: diff -0.195 (surrogate -0.183) p=0.7907
+
+VERDICT
+  CONTROL_FAIL
+  rule: control detected in >= 8/10 splits [1]; SUPPORTED_REVISED iff F1 p<0.01 [0.0010] & F2 p<0.01 [0.0005]; PHONOTACTIC iff F1 p>=0.20; else INDETERMINATE.
+  reading aid: LA difference +0.091 against a same-language (LB half vs half) reference of -0.177.
+  R693's FORMANT_TRANSFER_SUPPORTED is superseded by this verdict; no name is identified either way.
+
+INPUT HASHES
+  corpus: 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4
+  lb_lexicon: 7259f2c11c6db17fc57be880f6b33269f0a9d20da499beadb400154c994ca768
+  lb_names: 7292aa9065bff433fa01660974f1c32bee10b4acbde92b61b42d1b67e6a44391
+
+Outputs:
+  reports/r701/formant_transfer_crossfit.json
