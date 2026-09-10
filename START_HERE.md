@@ -439,16 +439,20 @@ they run without the upstream download or any protected source asset.
 
 The explicit duplicate policy is intentional: the upstream JavaScript contains
 two conflicting `KH101` entries. The parser's default remains fail-closed; the
-pinned workflow reproduces JavaScript `Map` last-value semantics only while
-writing hashes and differing fields to the audit report.
+manual import sequence above reproduces JavaScript `Map` last-value semantics
+only while writing hashes and differing fields to the audit report.
 
-The GitHub Actions workflow `.github/workflows/research-rounds.yml` performs the
-pinned `r617`–`r621` public-upstream run plus the committed-input `r636` audit,
-uploads their deterministic artifacts, and commits refreshed outputs directly
-to `master` with a loop-suppression marker. Other source audits are run locally
-because they depend on separately registered, rights-sensitive source
-surfaces; their committed outputs remain fully deterministic from the derived
-manifests.
+GitHub Actions runs `.github/workflows/repo-audit.yml` for unit tests and the
+structural audit on pushes to `master` and pull requests. It has read-only
+repository contents permissions and cancels superseded runs for the same
+workflow and ref.
+
+The former `.github/workflows/research-rounds.yml` was removed. No workflow
+automatically reruns historical research rounds or commits generated research
+outputs to `master`. Run the commands above locally when a research refresh is
+needed, review the generated differences, and commit accepted outputs
+deliberately. Rights-sensitive source audits also remain local; their committed
+outputs remain fully deterministic from the derived manifests.
 
 A frequency increase or iconographic resemblance is an invitation to run a
 registered test. It is not, by itself, a new READ or FUNCTION assignment.
