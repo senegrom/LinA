@@ -56,6 +56,7 @@ CORPUS = ROOT / "data" / "lineara.xyz" / "inscriptions.json"
 R573 = ROOT / "analysis" / "r573_corpus_translation_v3.py"
 R693_TSV = ROOT / "reports" / "r693" / "shared_formants.tsv"
 R696_TSV = ROOT / "reports" / "r696" / "stem_equations.tsv"
+R708_JSON = ROOT / "reports" / "r708" / "collation.json"
 OUT_MD = ROOT / "CORPUS_TRANSLATION_2026_09.md"
 OUT_DIR = ROOT / "reports" / "r700"
 OUT_JSON = OUT_DIR / "reading_edition_ledger.json"
@@ -336,6 +337,9 @@ def render_record(rid: str, rec: dict, tables: dict, dagger: dict, ddagger: dict
                 word = t[1:-1].partition(":")[2].strip()
                 if word in ddagger:
                     notes.append(f"‡ {word} opens the Linear B name {ddagger[word]} at stem level (R696: one of 8 such matches of which ~6 are expected by chance; not an identification)")
+    for n in meta.get("collation_notes", {}).get(rid, []):
+        notes.append(n)
+        stats["collation_note"] += 1
     if notes:
         out.append("")
         out.extend(f"- {n}" for n in dict.fromkeys(notes))
@@ -375,6 +379,8 @@ HEADER = """# CORPUS TRANSLATION — Reading Edition (Edition 5, September 2026)
 **Edition 5.1 (after the Astra review, 2026-09-06).** Three changes of form, none of value: the one name-slot word that stands between a commodity sign and its quantity (HT88, `FIGS · KI-KI-NA 7`) is labelled *name or commodity qualifier*, because the classifier's slot label cannot exclude a commodity designation there (the *keikyne* comparison in the literature is a hypothesis this edition does not render); SA-RA2 is labelled an *account-category heading* rather than a disbursement, since no directional cue has been tested; and the † text above states R701's status. The MA-RU words stay name-slot words, never wool vocabulary; HT31's *815-family labels stay vessel-class heads with their counts, never "cups".
 
 **Edition 5.2 (2026-09-23).** Two changes of form, none of value. The † text above states R704's calibration of the onomastic link (a planted-layer positive control, a positional phonotactic null and a size-matched Greek reference). The note on word-final alternants now says that the contrast holds names against names (R706). No reading changes. A full reading of the corpus (R703) registered one candidate apparatus note, QA-RA₂-WA (HT 86) as a possible spelling of QE-RA₂-U (HT 95). It is withheld until HT 95b's damaged second line is collated.
+
+**Edition 5.3 (2026-09-23).** Collation notes, none of value (R708). HT 95b's damaged second line was checked against the printed edition (GORILA I 154–155). It holds a single hardly legible sign without a quantity, not QA-RA₂-WA, so the registered falsifier of the QA-RA₂-WA / QE-RA₂-U lead did not fire. The lead now appears as a note on HT 86a and HT 95a. The same pages show two errors in the digital transcription, noted where they occur. The word divider in HT 95b's damaged line is an artefact of GORILA's one-illegible-sign notation. HT 86b is an erased first draft of HT 86a's opening, not an independent text. The tagged apparatus below each reading is edition 4, unchanged.
 
 **Coverage.** {coverage}
 
@@ -419,7 +425,7 @@ def main() -> dict:
     genre_counts = collections.Counter()
     closure_counts = collections.Counter()
     current_site = None
-    meta = {}
+    meta = {"collation_notes": json.loads(R708_JSON.read_text(encoding="utf-8"))["edition_notes"]}
     for rid, rec in ed4.items():
         site = rec["header"].split("·")[0].strip() if rec["header"] else ""
         if site != current_site:
@@ -452,7 +458,8 @@ def main() -> dict:
     text = HEADER.format(n_records=len(ed4), coverage=coverage, calibration=calibration) + "\n".join(body)
     OUT_MD.write_text(text, encoding="utf-8", newline="\n")
     hashes = {"edition4": sha256(EDITION4), "corpus": sha256(CORPUS), "r573_source": sha256(R573),
-              "r693_shared_formants": sha256(R693_TSV), "r696_stem_equations": sha256(R696_TSV)}
+              "r693_shared_formants": sha256(R693_TSV), "r696_stem_equations": sha256(R696_TSV),
+              "r708_collation": sha256(R708_JSON)}
     w()
     w("RENDERING STATS")
     for k, v in sorted(stats.items()):
@@ -468,7 +475,7 @@ def main() -> dict:
     w(f"Output: {OUT_MD.relative_to(ROOT).as_posix()} ({len(text.encode('utf-8'))} bytes); ledger: {OUT_JSON.relative_to(ROOT).as_posix()}")
     result = {"round": "r700", "records": len(ed4), "stats": dict(stats), "genres": dict(genre_counts), "closure": dict(closure_counts),
               "dagger_words": len(dagger), "double_dagger_words": len(ddagger), "output_bytes": len(text.encode("utf-8")),
-              "edition": "5.2", "commodity_qualifier_hedges": meta.get("qualifier_hedges", []),
+              "edition": "5.3", "commodity_qualifier_hedges": meta.get("qualifier_hedges", []),
               "output_sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(), "input_hashes": hashes, "ledger": ledger}
     OUT_JSON.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     OUT_RESULTS.write_text("\n".join(_out) + "\n", encoding="utf-8")

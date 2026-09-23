@@ -649,10 +649,11 @@ few of them. The next informative evidence is therefore new texts and better
 collation (HT 95b line 2; any new Za, Ze or roster document), not more
 statistics on the names already known.
 
-## 8. After the reading: four rounds (2026-09-23)
+## 8. After the reading: five rounds (2026-09-23)
 
 Asked what to run next, I chose three rounds, each with a working positive
-control. A fourth (R707) applies the genre rule that the third produced.
+control. A fourth (R707) applies the genre rule that the third produced, and
+a fifth (R708) carries out the collation that R703 registered.
 
 ### 8.1 The onomastic bridge, calibrated (R704)
 
@@ -714,6 +715,45 @@ names-against-names result.
 The † note now states R704's calibration, and the word-final note states
 R706's names-against-names contrast. No reading changes. The QE-RA₂-U /
 QA-RA₂-WA note stays withheld until HT 95b is collated.
+
+### 8.4 The collation (R708) and Edition 5.3
+
+HT 95b's damaged second line was checked against the printed edition (GORILA I
+154–155; HT 86 on pp. 134–135). The PDF and images served by lineara.xyz were
+read for collation, with hashes recorded, and nothing was committed. The line
+holds one hardly legible sign without a quantity; GORILA's first suggestion
+looks like the GRA sign that ends HT 95a's heading. It is not QA-RA₂-WA, so
+the R703 falsifier did not fire. Both members of the pair are securely read,
+and each face carries exactly six quantified recipients. The lead survives as
+a lead: a different recipient replacing QE-RA₂-U remains possible.
+
+The same pages exposed two errors in the digital baseline, both kept as an
+overlay rather than rebased. First, the "divider" in HT 95b's damaged line is
+GORILA's notation for one illegible sign (a dot in brackets) read as a word
+divider. Second, HT 86b is an erased first draft of HT 86a's opening, which
+GORILA prints between erasure brackets, so its four words are not independent
+attestations. GORILA also records two corrections: HT 95a's last two lines,
+with its QE-RA₂-U entry, are written over an erasure, and so is one sign of HT
+86a's MI-NU-TE. Its drawings support DA-ME on HT 95b against SigLA's DA-ZA.
+Edition 5.3 carries all of this as notes. The general lesson is that when a
+lead depends on a damaged line, the printed edition's own notation (brackets,
+dots, erasure marks) is evidence that the digital transcription may flatten.
+
+New texts, checked the same day, show no newly available transcription
+beyond what the repository already tracks:
+
+- **RILA-S1** (Del Freo and Zurbach 2024; 107 added documents) is still the
+  largest pending source, and it needs a lawfully acquired copy. Its intake
+  workflows stay retired.
+- **The Knossos ivory sceptre** (KN Zg 57/58) remains at its preliminary
+  publication (Ariadne; already encoded as constraints). No full
+  sign-by-sign edition was found.
+- **The Wor(l)ds of Linear A** (Salgarella and Petrakis, eds., 2026; open
+  access under CC BY-NC-ND) is new to the repository. It is registered as a
+  candidate source, to be reviewed for new documents or readings before any
+  intake.
+- **The Knossos roundel with TE** (Hallager and Weingarten 1992) is already
+  in the corpus as KNWc48.
 
 *Nothing in this document assigns a value to a sign, promotes a reading, or
 bears on language affiliation. Its claims are about instruments.*

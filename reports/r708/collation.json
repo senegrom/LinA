@@ -1,0 +1,219 @@
+{
+  "round": "r708",
+  "collated_on": "2026-09-23",
+  "consulted": [
+    {
+      "source": "GORILA I (PDF served by lineara.xyz)",
+      "url": "https://lineara.xyz/papers/GORILA-Vol1.pdf",
+      "sha256": "89a38b7174893b47cf250d89f9b10bab556170d367653c44389dc6966c9b01e4",
+      "pages": "134-135 (PDF 170-171: HT 86), 154-155 (PDF 190-191: HT 95)",
+      "rights": "(c) Ecole francaise d'Athenes; not redistributed"
+    },
+    {
+      "source": "lineara.xyz image HT95b-Facsimile.jpg",
+      "url": "https://lineara.xyz/images/HT95b-Facsimile.jpg",
+      "sha256": "03f00591442ea7594ce88972f5155240ee2855fda6a3546609378f9976622773",
+      "pages": "",
+      "rights": "(c) Ecole francaise d'Athenes; not redistributed"
+    },
+    {
+      "source": "lineara.xyz image HT95b-Inscription.jpg",
+      "url": "https://lineara.xyz/images/HT95b-Inscription.jpg",
+      "sha256": "233c9281910319c36ab92d478b5ed28600a99603e42edcc21f77cd3aa9f2fb3a",
+      "pages": "",
+      "rights": "(c) Ecole francaise d'Athenes; not redistributed"
+    },
+    {
+      "source": "lineara.xyz image HT95a-Facsimile.jpg",
+      "url": "https://lineara.xyz/images/HT95a-Facsimile.jpg",
+      "sha256": "fd66197882db4cb07b213c035875ad3ef192a53231c4548b80430699a978e2fd",
+      "pages": "",
+      "rights": "(c) Ecole francaise d'Athenes; not redistributed"
+    },
+    {
+      "source": "lineara.xyz image HT95a-Inscription.jpg",
+      "url": "https://lineara.xyz/images/HT95a-Inscription.jpg",
+      "sha256": "c83a32aa089b72d3d39b2772bb2ec15d78e7ce5b4b0fd67e8843797fb583e7a9",
+      "pages": "",
+      "rights": "(c) Ecole francaise d'Athenes; not redistributed"
+    },
+    {
+      "source": "lineara.xyz image HT86a-Facsimile.jpg",
+      "url": "https://lineara.xyz/images/HT86a-Facsimile.jpg",
+      "sha256": "64b5b716d16a19f555073c017a6c32b89c19032529e90919ea1183f330c8eeda",
+      "pages": "",
+      "rights": "(c) Ecole francaise d'Athenes; not redistributed"
+    },
+    {
+      "source": "lineara.xyz image HT86a-Inscription.jpg",
+      "url": "https://lineara.xyz/images/HT86a-Inscription.jpg",
+      "sha256": "802d8fdf03aab3e55920fcc522898737eae4aebd26eb42954b10b506e438c18b",
+      "pages": "",
+      "rights": "(c) Ecole francaise d'Athenes; not redistributed"
+    }
+  ],
+  "baseline_checks": {
+    "HT95b line 2 digital = lacuna, divider, lacuna after SA-RU 10": true,
+    "HT86b digital = ordinary text A-KA-RU / KU-NI-SU / SA-RU / DI-DE": true,
+    "HT86a digital QA-RA₂-WA 10": true,
+    "HT95a digital QE-RA₂-U 7": true,
+    "HT95b digital QE-RA₂-U 10": true,
+    "each of HT86a, HT95a, HT95b has exactly six quantified name-slot entries": true,
+    "five recipients shared by all three faces": true
+  },
+  "rosters": {
+    "HT86a": [
+      "DA-ME",
+      "DI-DE-RU",
+      "KU-NI-SU",
+      "MI-NU-TE",
+      "QA-RA₂-WA",
+      "SA-RU"
+    ],
+    "HT95a": [
+      "DA-ME",
+      "DI-DE-RU",
+      "KU-NI-SU",
+      "MI-NU-TE",
+      "QE-RA₂-U",
+      "SA-RU"
+    ],
+    "HT95b": [
+      "DA-ME",
+      "DI-DE-RU",
+      "KU-NI-SU",
+      "MI-NU-TE",
+      "QE-RA₂-U",
+      "SA-RU"
+    ]
+  },
+  "shared": [
+    "DA-ME",
+    "DI-DE-RU",
+    "KU-NI-SU",
+    "MI-NU-TE",
+    "SA-RU"
+  ],
+  "collation": [
+    {
+      "id": "C1",
+      "record": "HT95b",
+      "locus": ".2 (start of the second physical line)",
+      "kind": "ERRATUM_SPURIOUS_DIVIDER",
+      "status": "EDITION_ANCHORED",
+      "ref": "GORILA I 155 (transliteration, apparatus); 154 (photograph, drawing)",
+      "baseline": "lacuna, word divider, lacuna",
+      "printed": "one hardly legible sign, printed as a dot in square brackets; the apparatus calls it 'difficilement lisible' and offers three identifications, the first drawn like the GRA sign that ends the heading of HT 95a .1, the last a circle-with-cross form; no quantity follows, and GORILA's normalised list gives it a row of its own without a numeral",
+      "consequence": "the word divider is an artefact of GORILA's one-illegible-sign notation; the stretch cannot hold a three-sign name with a quantity"
+    },
+    {
+      "id": "C2",
+      "record": "HT86b",
+      "locus": "whole face",
+      "kind": "ERRATUM_ERASED_TEXT",
+      "status": "EDITION_ANCHORED",
+      "ref": "GORILA I 135 (transliteration, note); 134 (photograph, drawing)",
+      "baseline": "ordinary text: A-KA-RU | KU-NI-SU GRA+K+L 20 | SA-RU 20 | DI-DE",
+      "printed": "lines .1-.3 printed between erasure brackets, lines .4-6 as an erased blank, with the note 'texte actuel sur premier palimpseste'; photograph and drawing show the opening of HT 86a's list followed by scattered erased strokes",
+      "consequence": "the face is an erased first draft of HT 86a's opening; its words are not independent attestations"
+    },
+    {
+      "id": "C3",
+      "record": "HT95a",
+      "locus": ".4-.5",
+      "kind": "OBSERVATION_OVERWRITTEN",
+      "status": "EDITION_ANCHORED",
+      "ref": "GORILA I 155 (apparatus)",
+      "baseline": "DI-DE-RU 10 | QE-RA2-U 7 (no erasure marked)",
+      "printed": "apparatus: lines .4-5 written over an erasure (also .3, one sign over an erasure)",
+      "consequence": "the QE-RA2-U entry of HT 95a stands on an erased stretch"
+    },
+    {
+      "id": "C4",
+      "record": "HT86a",
+      "locus": ".5",
+      "kind": "OBSERVATION_OVERWRITTEN",
+      "status": "EDITION_ANCHORED",
+      "ref": "GORILA I 135 (apparatus)",
+      "baseline": "MI-NU-TE 20",
+      "printed": "apparatus: the last sign of MI-NU-TE is written over an erased sign, perhaps SA",
+      "consequence": "a correction inside the roster's MI-NU-TE entry"
+    },
+    {
+      "id": "C5",
+      "record": "HT95b",
+      "locus": ".2, word after the illegible sign",
+      "kind": "SOURCE_DIVERGENCE_NOTE",
+      "status": "PRINTED_EDITION_SUPPORTS_BASELINE",
+      "ref": "GORILA I 154-155; r664 event R664-E003280 (SigLA: DA-ZA)",
+      "baseline": "DA-ME",
+      "printed": "the second sign is drawn and printed with the same form as the ME of HT 95a .2",
+      "consequence": "the printed edition supports DA-ME, the roster's reading, against SigLA's DA-ZA"
+    },
+    {
+      "id": "C6",
+      "record": "HT86a",
+      "locus": ".3",
+      "kind": "CONFIRMATION",
+      "status": "CONFIRMED",
+      "ref": "GORILA I 135",
+      "baseline": "QA-RA2-WA 10",
+      "printed": "QA-RA2-WA 10, without apparatus note",
+      "consequence": "the HT 86 member of the pair is securely read"
+    },
+    {
+      "id": "C7",
+      "record": "HT95a/HT95b",
+      "locus": ".4-.5 on both faces",
+      "kind": "CONFIRMATION",
+      "status": "CONFIRMED",
+      "ref": "GORILA I 155",
+      "baseline": "QE-RA2-U 7 / QE-RA2-U 10",
+      "printed": "QE-RA2-U 7 / QE-RA2-U 10",
+      "consequence": "the HT 95 member of the pair is securely read on both faces"
+    }
+  ],
+  "l1_falsifier": "NOT_TRIGGERED",
+  "l1_status": "POST_HOC_LEAD_SURVIVED_FALSIFIER",
+  "erased_draft_attestations": {
+    "A-KA-RU": {
+      "tokens_baseline": 3,
+      "tokens_without_erased_draft": 2
+    },
+    "KU-NI-SU": {
+      "tokens_baseline": 5,
+      "tokens_without_erased_draft": 4
+    },
+    "SA-RU": {
+      "tokens_baseline": 6,
+      "tokens_without_erased_draft": 5
+    },
+    "DI-DE": {
+      "tokens_baseline": 1,
+      "tokens_without_erased_draft": 0
+    }
+  },
+  "errata_edition_anchored": [
+    "C1",
+    "C2"
+  ],
+  "edition_notes": {
+    "HT95b": [
+      "Collation (R708; GORILA I 154-155): line 3 is a single hardly legible sign without a quantity, printed as a dot in brackets; the word divider in this transcription is an artefact of that notation. The printed edition supports DA-ME in line 4 (SigLA reads DA-ZA)."
+    ],
+    "HT95a": [
+      "Collation (R708; GORILA I 155): the tablet's last two written lines (the end of KU-NI-SU's entry, DI-DE-RU 10 and QE-RA₂-U 7) are written over an erasure.",
+      "Lead (R703, R708): QE-RA₂-U may be the recipient written QA-RA₂-WA on HT 86a -- the two tablets list the same six grain recipients, five identical and the sixth complementary; the check against HT 95b's damaged line did not refute it. A lead, not a reading."
+    ],
+    "HT86a": [
+      "Lead (R703, R708): QA-RA₂-WA may be the recipient written QE-RA₂-U on HT 95 -- the two tablets list the same six grain recipients, five identical and the sixth complementary; the check against HT 95b's damaged line (GORILA I 155) did not refute it. A lead, not a reading.",
+      "Collation (R708; GORILA I 135): the last sign of MI-NU-TE is written over an erased sign."
+    ],
+    "HT86b": [
+      "Collation (R708; GORILA I 134-135): this face carries an erased first draft of HT 86a's opening (printed between erasure brackets, 'texte actuel sur premier palimpseste'); its words are not independent attestations."
+    ]
+  },
+  "input_hashes": {
+    "corpus": "630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4"
+  }
+}

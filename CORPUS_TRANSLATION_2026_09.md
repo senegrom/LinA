@@ -19,6 +19,8 @@
 
 **Edition 5.2 (2026-09-23).** Two changes of form, none of value. The † text above states R704's calibration of the onomastic link (a planted-layer positive control, a positional phonotactic null and a size-matched Greek reference). The note on word-final alternants now says that the contrast holds names against names (R706). No reading changes. A full reading of the corpus (R703) registered one candidate apparatus note, QA-RA₂-WA (HT 86) as a possible spelling of QE-RA₂-U (HT 95). It is withheld until HT 95b's damaged second line is collated.
 
+**Edition 5.3 (2026-09-23).** Collation notes, none of value (R708). HT 95b's damaged second line was checked against the printed edition (GORILA I 154–155). It holds a single hardly legible sign without a quantity, not QA-RA₂-WA, so the registered falsifier of the QA-RA₂-WA / QE-RA₂-U lead did not fire. The lead now appears as a note on HT 86a and HT 95a. The same pages show two errors in the digital transcription, noted where they occur. The word divider in HT 95b's damaged line is an artefact of GORILA's one-illegible-sign notation. HT 86b is an erased first draft of HT 86a's opening, not an independent text. The tagged apparatus below each reading is edition 4, unchanged.
+
 **Coverage.** 1721 inscriptions; 922 name-slot renderings (54 marked †, 14 marked ‡); 55 operator lines; 574 commodity glosses; 73 libation-slot renderings; 503 opaque tokens. Closure outcomes of KU-RO documents (r527): CLOSES 10, OPEN 10, UNTESTABLE 10, NEAR-MISS 4.
 
 **Symbols.** `(opaque)` no value and no recovered function · `‹dmg›`, `<…>`, `…` damage and lacunae as in edition 4 · `·` the scribe's word divider · `~1/4?`, `JE[ed.3/4?]` weakly pinned or editorial fraction values (r507/r521). The tagged edition-4 line is kept under each reading as *apparatus*.
@@ -2793,6 +2795,9 @@
 > 8. DA-ME (name) grain(+B) 20
 > 9. MI-NU-TE (name) 20
 
+- Lead (R703, R708): QA-RA₂-WA may be the recipient written QE-RA₂-U on HT 95 -- the two tablets list the same six grain recipients, five identical and the sixth complementary; the check against HT 95b's damaged line (GORILA I 155) did not refute it. A lead, not a reading.
+- Collation (R708; GORILA I 135): the last sign of MI-NU-TE is written over an erased sign.
+
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
 ```
@@ -2816,6 +2821,8 @@
 > 2. KU-NI-SU† (name) grain(+K+L) 20
 > 3. SA-RU (name) 20
 > 4. DI-DE (name?)
+
+- Collation (R708; GORILA I 134-135): this face carries an erased first draft of HT 86a's opening (printed between erasure brackets, 'texte actuel sur premier palimpseste'); its words are not independent attestations.
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
@@ -3145,6 +3152,9 @@
 > 6. DI-DE-RU† (name) 10
 > 7. QE-RA₂-U (name) 7
 
+- Collation (R708; GORILA I 155): the tablet's last two written lines (the end of KU-NI-SU's entry, DI-DE-RU 10 and QE-RA₂-U 7) are written over an erasure.
+- Lead (R703, R708): QE-RA₂-U may be the recipient written QA-RA₂-WA on HT 86a -- the two tablets list the same six grain recipients, five identical and the sixth complementary; the check against HT 95b's damaged line did not refute it. A lead, not a reading.
+
 - Source status (ed.3): in the SigLA source-divergence catalogue (word-level; r635/r637)
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
@@ -3172,6 +3182,8 @@
 > 6. KU-NI-SU† (name) 10
 > 7. DI-DE-RU† (name) 10
 > 8. QE-RA₂-U (name) 10
+
+- Collation (R708; GORILA I 154-155): line 3 is a single hardly legible sign without a quantity, printed as a dot in brackets; the word divider in this transcription is an artefact of that notation. The printed edition supports DA-ME in line 4 (SigLA reads DA-ZA).
 
 - Source status (ed.3): in the SigLA source-divergence catalogue (word-level; r635/r637)
 

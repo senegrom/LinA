@@ -190,7 +190,11 @@ closed-ending signature at Linear A's size in 30/30 subsets; Linear A
 name-slot words do not). R707 applies that rule to R690 and R687. Greek names
 alternate final vowels in a structured way (p = 0.0004; detectable at Linear
 A's size 98.5% of the time), Linear A's alternations stay flat, and the
-consonant-series benchmark is the same for names (R690_GENRE_ROBUST). None
+consonant-series benchmark is the same for names (R690_GENRE_ROBUST). R708
+collates R703's lead against the printed edition (GORILA I 134–135, 154–155).
+HT 95b's damaged line holds one illegible sign without a quantity, so the
+QA-RA₂-WA / QE-RA₂-U falsifier does not fire. Two edition-anchored errata
+follow: a spurious word divider in HT 95b, and HT 86b as an erased draft. None
 assigns a value, promotes a reading, or bears on affiliation.
 
 ## Cretan Hieroglyphic legacy guard
