@@ -1,0 +1,35 @@
+==============================================================================
+R706 -- GENRE-MATCHED CONTROLS FOR THE TYPOLOGY CONTRASTS (R692 Q6, R705): POST-HOC DIAGNOSTICS
+==============================================================================
+
+STATUS: post-hoc diagnostics, designed after R705 was scored; no registered verdict changes.
+CLAIM CEILING: typological properties of attested lexicons by genre; no value, reading, affix function or affiliation.
+Seed=70620260923; D1 surrogates=300; D2 shuffles=2000; D3 30 subsets x 199 shuffles; stdlib only.
+
+D1  R705 EDGE-ADDITION DIRECTION BY GENRE (length-matched Markov null, 300 surrogate lexicons)
+    LB names       1641 types: L  232 R  187; obs/null L 0.69 R 0.81; delta rho +0.164; p_right 0.0299
+                  added right: JO 34, RO 16, TA 15, NO 13, TO 12, O 11, QE 8, WE 7
+    LB non-names   2073 types: L  222 R  386; obs/null L 0.64 R 1.12; delta rho +0.556; p_right 0.0033
+                  added right: JO 37, DE 24, QE 23, JA 19, TA 16, NO 16, WO 15, TE 15
+    (R705, Linear A all types: delta rho +0.116; p_right 0.0797)
+
+D2  R692 Q6 DIRECTIONAL ENTROPY BY GENRE (within-word shuffle null, 2000 shuffles)
+    LB names            words  1641: H(final|penult) 3.252, H(initial|second) 3.819; asymmetry -0.568 (null +0.001; p_less 0.0005)
+    LB non-names        words  2073: H(final|penult) 3.705, H(initial|second) 3.794; asymmetry -0.089 (null -0.000; p_less 0.0045)
+    LA name-slot types  words   361: H(final|penult) 2.509, H(initial|second) 2.563; asymmetry -0.054 (null -0.002; p_less 0.2419)
+    LA non-entry types  words   255: H(final|penult) 2.243, H(initial|second) 2.130; asymmetry +0.113 (null +0.004; p_less 0.8811)
+
+D3  POWER AT LINEAR A'S NAME-SLOT SIZE (361 words): Linear B name subsets detect the signature in 30/30 = 1.00; asymmetry median -0.315 (range -0.532 to -0.168); Linear A name-slot types -0.054
+
+LABELS (post hoc; interpretation only)
+  Q6_GENRE_ROBUST: LB names p_less 0.0005; D3 power 1.00; LA name-slot p_less 0.2419
+  R705_GENRE_LIMITED: LB non-names p_right 0.0033; LB names p_right 0.0299
+  Registered verdicts unchanged: R692 Q6 (no Linear A signature) and R705 UNDERPOWERED.
+
+INPUT HASHES
+  corpus: 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4
+  lb_lexicon: 7259f2c11c6db17fc57be880f6b33269f0a9d20da499beadb400154c994ca768
+  lb_names: 7292aa9065bff433fa01660974f1c32bee10b4acbde92b61b42d1b67e6a44391
+
+Outputs:
+  reports/r706/genre_matched_typology.json

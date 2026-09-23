@@ -534,6 +534,7 @@ name elements not yet benchmarked.* A size-matched, formant-specific control
 (names against names, both halves against equal-size common-word subsets,
 plus a planted-signal calibration) is the registered next step. The reading
 edition's dagger text was amended in the generator and the edition regenerated.
+*(§8.1: R704 ran that step, and the link is calibrated.)*
 
 ### 6.2 What changed in the reading edition (5.1)
 
@@ -647,6 +648,61 @@ formula copied by different hands, scribes who spell consistently. There are
 few of them. The next informative evidence is therefore new texts and better
 collation (HT 95b line 2; any new Za, Ze or roster document), not more
 statistics on the names already known.
+
+## 8. After the reading: three rounds (2026-09-23)
+
+Asked what to run next, I chose three rounds, each with a working positive
+control.
+
+### 8.1 The onomastic bridge, calibrated (R704)
+
+R701 left the programme's one controlled positive about the language at
+CONTROL_FAIL. Its Linear B control compared half the names with all common
+words, and in Greek, names are built from common words. R704 measures this
+directly: against size-matched sets, Greek names favour other Greek names over
+Greek words by only +0.027. A planted-layer control takes the old control's
+place. Linear B name initials planted into Linear A-phonotactic surrogate sets
+are detected with power 0.92 when a quarter of the set is planted (f80 =
+0.25). Common-word initials are never detected (0 of 2,400), and false
+positives run at 0.7%. A stricter null draws second signs from the way
+non-entry Linear A words begin; it leaves the effect at p = 0.0005. The
+verdict is FORMANT_LINK_CALIBRATED.
+
+Two numbers now describe the bridge. The sharing equals a planted layer of
+about a fifth of the name-slot initials (0.20; band 0.10–0.30). And it is
+specific to what makes Linear B names un-Greek. Against the same size-matched
+sets, Linear A initials favour Linear B names by +0.110, four times the Greek
+names' own +0.027 (10 of 10 splits), and 18.2% of Linear A initials sit among
+name-only Linear B initials against 9.1% among word-only ones. That is what a
+Minoan component in the Mycenaean onomasticon would produce. An older stratum
+common to both would produce it too, and the test cannot tell the two apart.
+No name is identified.
+
+### 8.2 Where Linear A adds material (R705, R706)
+
+R705 counts one-sign edge additions (X / X-s, X / s-X) against three surrogate
+models. Linear B shows the suffixing signature under all three (Δρ +0.33).
+Linear A shows a weak right tilt (+0.12, p = 0.08) and no left bias. A Linear B
+lexicon of Linear A's size detects its own bias only 78% of the time, so the
+registered verdict is UNDERPOWERED. The post-hoc genre controls of R706
+explain why. Greek's right-edge additions live in its common vocabulary
+(+0.56); Greek names alone give +0.16, about Linear A's value. A corpus that is
+mostly names cannot show this signature, whatever the language did.
+
+The same controls strengthen R692 Q6. Greek names have more predictable
+endings than Greek words (asymmetry −0.57 against −0.09). Subsets of Greek
+names cut to the size of Linear A's name-slot vocabulary show this every time
+(30/30; range −0.53 to −0.17), while Linear A's name-slot words show none
+(−0.05). "Linear A's names are not built on a closed set of endings the way
+Greek names are" is therefore a names-against-names result with a positive
+control. Rule adopted: future Linear A / Linear B typology compares Linear A
+name-slot words with Linear B names.
+
+### 8.3 What changed in the edition (5.2)
+
+The † note now states R704's calibration, and the word-final note states
+R706's names-against-names contrast. No reading changes. The QE-RA₂-U /
+QA-RA₂-WA note stays withheld until HT 95b is collated.
 
 *Nothing in this document assigns a value to a sign, promotes a reading, or
 bears on language affiliation. Its claims are about instruments.*

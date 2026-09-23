@@ -176,7 +176,19 @@ reading observation mechanically with a declared multiplicity factor: two
 post-hoc leads (a complementary QE-RA₂-U / QA-RA₂-WA roster slot in HT 86 /
 HT 95; an architecture word family -SI-(A-)TE), two weak leads, three
 observations, and eleven observations already covered by earlier rounds.
-None assigns a value, promotes a reading, or bears on affiliation.
+R704 supplies the positive control that R701 registered. Planted layers of
+Linear B name initials are detected and common-word layers never are, and a
+stricter positional null leaves the effect intact (p = 0.0005). The observed
+sharing equals a planted layer of about a fifth of Linear A's name-slot
+initials, concentrated where Linear B names differ from Greek words
+(FORMANT_LINK_CALIBRATED). R705 asks at which edge Linear A adds material:
+Linear B's right-edge bias is detected under every null, while Linear A shows
+only a weak, non-significant right tilt (UNDERPOWERED). The post-hoc genre
+controls of R706 show why: that bias is Greek common vocabulary. They also
+show that R692 Q6's contrast holds names against names (Greek names carry the
+closed-ending signature at Linear A's size in 30/30 subsets; Linear A
+name-slot words do not). None assigns a value, promotes a reading, or bears
+on affiliation.
 
 ## Cretan Hieroglyphic legacy guard
 

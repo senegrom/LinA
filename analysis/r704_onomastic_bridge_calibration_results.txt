@@ -1,0 +1,56 @@
+==============================================================================
+R704 -- THE ONOMASTIC BRIDGE CALIBRATED: PLANTED-LAYER CONTROL, POSITIONAL NULL, GREEK REFERENCE
+==============================================================================
+
+CLAIM CEILING: sensitivity of the pipeline and the size of the observed sharing in units of a planted
+layer; no name identified, no word read, no direction of inheritance or affiliation; LB list dependent (R679).
+DISCLOSURE: the planted curve and the Greek reference were scouted on the control side before this
+file was written (name layer 63% at f=0.20, 95% at f=0.30; word layer 0%; Greek reference +0.021).
+Seed=70420260923; null sets=2000 (+1000 for FPR); planted replicates=300 per f and layer; F3 sets=2000; stdlib only.
+
+OBSERVED (reproduces R701): 176 attested entry initials; share vs LB names 0.443 vs non-names 0.352; difference +0.091; R701 F1 p=0.0010, F2 p=0.0005
+
+C1  PLANTED-LAYER POSITIVE CONTROL (R701 F1 surrogates; detection = statistic above the null 99th percentile)
+    null mean -0.006; threshold (99th) +0.062; false-positive rate on 1000 fresh null sets 0.007
+    f      name layer: mean  [p05, p95]        power | word layer: mean  power
+    0.05   +0.019 [-0.034, +0.068]   0.07 |   -0.033  0.00
+    0.10   +0.040 [-0.011, +0.091]   0.20 |   -0.058  0.00
+    0.15   +0.063 [+0.011, +0.114]   0.50 |   -0.081  0.00
+    0.20   +0.089 [+0.034, +0.136]   0.77 |   -0.106  0.00
+    0.25   +0.112 [+0.057, +0.165]   0.92 |   -0.131  0.00
+    0.30   +0.133 [+0.080, +0.188]   0.99 |   -0.158  0.00
+    0.40   +0.182 [+0.119, +0.244]   1.00 |   -0.205  0.00
+    0.50   +0.228 [+0.176, +0.290]   1.00 |   -0.258  0.00
+    f80 (name layer) = 0.25; max word-layer detection = 0.000 -> control PASSES
+
+C2  EQUIVALENT PLANTED FRACTION
+    the observed +0.091 equals a planted LB-name layer of f_eq = 0.204
+    grid values whose 5th-95th band contains it: [0.1, 0.15, 0.2, 0.25, 0.3]
+
+C3  POSITIONAL NULL F3 (s2 from word-initial pairs of NON-entry words; back-off to R701 F2)
+    surrogate mean -0.031 (95th +0.011, 99th +0.034); P(surrogate >= observed) = 0.0005
+    accepted proposals by branch: backoff_observed_transition 114870 (32.6%), backoff_smoothing 125351 (35.6%), positional_initial 111779 (31.8%); sets complete 2000/2000
+
+C4  SIZE-MATCHED GREEK REFERENCE (half-B LB names vs a size-matched non-name set; 10 splits)
+    Greek names (half A) favour other Greek names over Greek words by +0.027; Linear A initials against the same sets: +0.110
+    Linear A exceeds the Greek reference in 10/10 splits
+
+C5  EXCLUSIVE-INITIALS DECOMPOSITION
+    LB initials only in names: 336; only in common words: 404; in both: 388
+    Linear A initials in name-only 0.182 vs word-only 0.091 (difference +0.091)
+    reference, half-A Greek names against half-B name-only / word-only initials: 0.092 vs 0.269 (difference -0.178)
+
+VERDICT
+  FORMANT_LINK_CALIBRATED
+  rule: C1 passes iff FPR <= 0.02 [0.007], f80 exists [0.25], word layer <= 0.05 at every f [0.000];
+        CALIBRATED iff F1, F2, F3 all p < 0.01 [0.0010, 0.0005, 0.0005]; POSITIONAL_NULL_EXPLAINS iff F3 p >= 0.05.
+  R701's CONTROL_FAIL stays on record; this round supplies the control R701 registered as its next step.
+
+INPUT HASHES
+  corpus: 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4
+  lb_lexicon: 7259f2c11c6db17fc57be880f6b33269f0a9d20da499beadb400154c994ca768
+  lb_names: 7292aa9065bff433fa01660974f1c32bee10b4acbde92b61b42d1b67e6a44391
+
+Outputs:
+  reports/r704/onomastic_bridge_calibration.json
+  reports/r704/planted_layer_curve.tsv
