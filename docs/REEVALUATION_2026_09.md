@@ -649,10 +649,10 @@ few of them. The next informative evidence is therefore new texts and better
 collation (HT 95b line 2; any new Za, Ze or roster document), not more
 statistics on the names already known.
 
-## 8. After the reading: three rounds (2026-09-23)
+## 8. After the reading: four rounds (2026-09-23)
 
 Asked what to run next, I chose three rounds, each with a working positive
-control.
+control. A fourth (R707) applies the genre rule that the third produced.
 
 ### 8.1 The onomastic bridge, calibrated (R704)
 
@@ -697,6 +697,17 @@ names cut to the size of Linear A's name-slot vocabulary show this every time
 Greek names are" is therefore a names-against-names result with a positive
 control. Rule adopted: future Linear A / Linear B typology compares Linear A
 name-slot words with Linear B names.
+
+R707 applies the rule to the remaining contrasts. R690 found Linear A's
+word-final vowel alternations flat and Linear B's structured, but its Linear B
+reference was the whole lexicon. Greek names alone are just as structured: A~O
+in 45 of 100 word-final pairs (p = 0.0004), which Linear A's 34 pairs would
+catch 98.5% of the time. Linear A stays flat, so the verdict is
+R690_GENRE_ROBUST. R687's benchmark does not move either: Greek names keep the
+consonant series in minimal pairs at 1.72× (word-final 1.81×), and Linear A's
+1.85× (2.02×) sits right beside them. Linear A alternates final vowels as often
+as Greek names do, but without their preferred oppositions. That is now the
+names-against-names result.
 
 ### 8.3 What changed in the edition (5.2)
 

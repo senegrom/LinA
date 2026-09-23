@@ -187,8 +187,11 @@ only a weak, non-significant right tilt (UNDERPOWERED). The post-hoc genre
 controls of R706 show why: that bias is Greek common vocabulary. They also
 show that R692 Q6's contrast holds names against names (Greek names carry the
 closed-ending signature at Linear A's size in 30/30 subsets; Linear A
-name-slot words do not). None assigns a value, promotes a reading, or bears
-on affiliation.
+name-slot words do not). R707 applies that rule to R690 and R687. Greek names
+alternate final vowels in a structured way (p = 0.0004; detectable at Linear
+A's size 98.5% of the time), Linear A's alternations stay flat, and the
+consonant-series benchmark is the same for names (R690_GENRE_ROBUST). None
+assigns a value, promotes a reading, or bears on affiliation.
 
 ## Cretan Hieroglyphic legacy guard
 
