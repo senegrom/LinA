@@ -1,0 +1,93 @@
+==============================================================================
+R703 -- WHAT A FULL READING ADDS: POST-HOC LEADS FROM READING ALL 1,721 RECORDS
+==============================================================================
+
+CLAIM CEILING: leads and facts only; every probability is post hoc and shown with a declared
+multiplicity factor; no reading, gloss, value, identity or affiliation. Not for FINDINGS.md as a result.
+Seed=70320260922; document permutations=10000; stdlib only.
+
+TRANSCRIPT: reports/r703/corpus_reading_transcript.txt (1777 lines)
+
+WHAT THE CORPUS IS, READ END TO END
+  1721 records: 1199 carry no word of two or more signs (single signs,
+  logograms, numerals; 853 are one-token nodules), 267 carry one word, 245 carry two or more, 10 are empty.
+  1290 word tokens of two or more signs; 936 types, 787 of them attested once (84%).
+  word tokens by (corrected) support: Tablet 925, Stone vessel 129, Clay vessel 61, Roundel 41, Nodule 36, Metal object 30, Inked inscription 17, Lames (short thin tablet) 11, Stone object 11, 3-sided bar 9, Architecture 6, Graffito 4, Sealing 2, 4-sided bar 2, Label 2, clay vessel 2, Loom weight 1, Triton 1
+
+L1  ROSTER COMPLEMENTARITY (HT 86 vs HT 95, sides merged) -- POST_HOC_LEAD
+    shared recipients (5): DA-ME, DI-DE-RU, KU-NI-SU, MI-NU-TE, SA-RU
+    only in HT 86: QA-RA₂-WA; only in HT 95: QE-RA₂-U
+    HT86a: KU-NI-SU 20; SA-RU 20; DI-DE-RU 20; QA-RA₂-WA 10; DA-ME 20; MI-NU-TE 20
+    HT95a: DA-ME 10; MI-NU-TE 10; SA-RU 20; KU-NI-SU 10; DI-DE-RU 10; QE-RA₂-U 7
+    HT95b: DA-ME 10; MI-NU-TE 10; SA-RU 10; KU-NI-SU 10; DI-DE-RU 10; QE-RA₂-U 10
+    base rate of the relation (same middle sign, same first-sign consonant row, different first sign) among
+    14365 pairs of 170 three-sign HT tablet types: 19 = 0.0013;
+    x declared factor 10 = 0.013
+    falsifier: HT 95b line 2 is damaged ([?] | [?]); a collation reading QA-RA2-WA there refutes the identity
+    alternative: a different recipient replaced QE-RA2-U in HT 86 (not excluded by the data)
+
+L2  ARCHITECTURE WORD FAMILY -SI-(A-)TE -- POST_HOC_LEAD
+    architecture records: KNZe16 A-PI; KNZe44 I-WA-JA; KNZe45 KA-SI-A-TE; KNZe49 KE-SI-TE; KNZe56 O-DA; MAZe11 QE-SI-TE
+    matching: KNZe45, KNZe49, MAZe11 (3 of 6)
+    the ending elsewhere: KA-A-SI-TE THEZb13; SI-TE MILZb3,ZA26a
+    base rate 0.0022; P(>= 3 of 6) = 1.98e-07; x factor 24054 (support classes x distinct 2- and 3-sign endings) = 0.00476
+    KE-SI-TE / QE-SI-TE is in R687's minimal pairs (K/Q, same vowel); KA-A-SI-TE (Thera jar, 120 units) transposes KA-SI-A-TE
+
+L3  -NA-SI WORDS IN LEDGER HEADINGS -- WEAK_LEAD
+    admin -NA-SI tokens: HT28b U-MI-NA-SI (heading); HT117a U-MI-NA-SI (heading); HT126a DA-NA-SI (heading); KH7a E-NA-SI; KH60 RA-KI-TA-NA-SI (heading)
+    heading share of all admin word tokens 124/925 = 0.134; -NA-SI 4/5; P = 0.0014; x factor 526 (distinct 2-sign endings) = 0.758
+    the -NA-SI family in all registers: DA-NA-SI HT126a; E-NA-SI KH7a; JA-SA-U-NA-KA-NA-SI PKZa8; RA-KI-TA-NA-SI KH60; SE-KA-NA-SI SYZa3; U-MI-NA-SI HT117a,HT28b; U-NA-KA-NA-SI IOZa2,IOZa9,KOZa1,PKZa27; U-NA-KA-NA-SI-OLE SYZa2; U-NA-RU-KA-NA-SI IOZa16
+
+L4  PKZa11 / PKZa12, ONE FORMULA IN TWO WITNESSES (Palaikastro) -- OBSERVATION
+    A-TA-I-*301-WA-E   ~ A-TA-I-*301-WA-JA  right edge  differs E / JA  [secure: first word of both]
+    A-DI-KI-TE-TE      ~ A-DI-KI-TE         right edge  differs TE / 0  [secure: second word of both]
+    SA-SA-RA-ME        ~ RA-ME              left edge   differs SA-SA / 0  [uncertain: PKZa11 writes A / SA-SA-RA-ME across a line; PKZa12 line 3 is damaged]
+    A-KO-A-NE          ~ A-NE               interior    differs KO-A / 0  [uncertain: order differs (before vs after the -RA-ME word)]
+    U-NA-RU-KA-NA-TI   ~ U-NA-RU-KA-JA-SI   right edge  differs NA-TI / JA-SI  [secure: the U-NA-(RU-)KA- word of both]
+    I-NA-JA-PA-QA      ~ JA-PA-QA           left edge   differs I-NA / 0  [secure: last word of both (PKZa12 writes JA JA-PA-QA)]
+
+L5  SCRIBE-BOUND SPELLINGS -- OBSERVATION (R698 covers the general question)
+    KI-RE-TA-NA HT2,HT8a,HT108,HT120 [HT Scribe 2, HT Scribe 6]; KI-RE-TA₂ HT85b,HT129 [HT Scribe 15, HT Scribe 9]; KI-RI-TA₂ HT114a,HT121 [HT Scribe 4]
+    QE-RA₂-U HT1,HT95a,HT95b [HT Scribe 21]; QA-RA₂-WA HT86a [HT Scribe 6]; QE-RA₂-JA HT3 [no scribe]
+
+L6  ONE-SIGN INSERTION PAIRS INSIDE ONE DOCUMENT -- WEAK_LEAD (post hoc; prompted by ZA 10)
+    334 ledger documents (sides merged), 505 entry tokens of >= 2 signs
+    insertion pairs within a document: 4 (null 1.52; p = 0.0603): A-DU-KU-MI-NA / A-KU-MI-NA; A-TA-NA-TE / TA-NA-TE; DA-RE / SI-DA-RE; SI-TE-TU / SI-TU
+    substitution pairs within a document: 12 (null 17.51; p = 0.9404): *188-*308 / *188-DU; *323-*317 / *323-*344; A-RU / A-SI; KI-RO / KU-RO; KU-DA / KU-RO; KU-PA / KU-RO; KU-PA₃-NU / KU-PA₃-PA₃; NA-TI / TA-TI; OLE-JA / OLE-TA; PU-RA₂ / SA-RA₂; SA-RA₂ / SA-RU; TE-KI / TE-TU
+
+L7  HOW OFTEN THE CORPUS REPEATS ITSELF -- OBSERVATION
+    cross-document list pairs sharing >= 3 entry words: HT9a~HT122a (4); HT9b~HT122a (4); HT10a~HT85a (3); HT13~HT122a (3); HT86a~HT95a (5); HT86a~HT95b (5); ZA4a~ZA15a (3)
+    same-tablet side pairs: HT9a~HT9b (6); HT95a~HT95b (6)
+    single complementary slots: HT86a~HT95a: QA-RA₂-WA / QE-RA₂-U; HT86a~HT95b: QA-RA₂-WA / QE-RA₂-U; HT9a~HT9b: A-RU / A-SI
+
+KNOWN (checked against earlier rounds; not re-claimed)
+  - the Zakros 'Stone vessel' support mistag: R529 / R534 / R617 / R654 (its re-entry into R692-R696 is R702)
+  - reduplication (SA-SA, DI-DI, TI-TI, KI-KI, QA-QA ...): R528, R692 Q4 (exact repeats at chance)
+  - A- / I- / JA- prefixes; -JA / -TE / -TI / -NA / -SE endings: R627 (no affix passes held-out productivity; A- p = 0.073), R377 (-SE weak)
+  - long words that concatenate attested words (JA-SA-U-NA-KA-NA-SI ...): R344 compound parsing
+  - architecture words ending in -TE; the Samothrace nodule JA-SA SA-RA TE: open_exploration (uncalibrated; L2 sharpens the first)
+  - the same label on objects from different sites (*306-TA-JE, NU-RO, I-DA ...): R628 cross-site isolated labels
+  - variants written by one scribe / in one document: R698 (substitution alternants never share a document; INDETERMINATE)
+  - the Zakros ledger archive and its -ZA-SE names: R534
+  - regional variation of the libation formula: R502
+  - personnel-with-grain rows (PE 1: 72 persons / 36 grain): R454 named-ration genre
+  - a/b sides of HT 9, HT 86, HT 95 are one document each: R515
+
+STATUS
+  L1: POST_HOC_LEAD
+  L2: POST_HOC_LEAD
+  L3: WEAK_LEAD
+  L4: OBSERVATION
+  L5: OBSERVATION
+  L6: WEAK_LEAD
+  L7: OBSERVATION
+  No lead is a finding. POST_HOC_LEADs are registered for tests on new texts or on collation.
+
+INPUT / OUTPUT HASHES
+  corpus: 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4
+  transcript: 757ca158ef38ee1e3129ecc2f882696ba565ab9a77ca09e7ba891c47445f0311
+  overlay_module: 0d9a75dfed2f1b266ccaa75078de70117cf82e03789a789d4217637557ca4dd5
+
+Outputs:
+  reports/r703/reading_leads.json
+  reports/r703/corpus_reading_transcript.txt

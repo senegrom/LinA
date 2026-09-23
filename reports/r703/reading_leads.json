@@ -1,0 +1,825 @@
+{
+  "round": "r703",
+  "seed": 70320260922,
+  "permutations": 10000,
+  "profile": {
+    "records": 1721,
+    "content_classes": {
+      "two_or_more_multi_sign_words": 245,
+      "one_multi_sign_word": 267,
+      "no_multi_sign_word": 1199,
+      "empty": 10
+    },
+    "one_token_nodules": 853,
+    "multi_sign_word_tokens": 1290,
+    "multi_sign_word_types": 936,
+    "hapax_types": 787,
+    "tokens_by_corrected_support": {
+      "Tablet": 925,
+      "Stone vessel": 129,
+      "Clay vessel": 61,
+      "Roundel": 41,
+      "Nodule": 36,
+      "Metal object": 30,
+      "Inked inscription": 17,
+      "Lames (short thin tablet)": 11,
+      "Stone object": 11,
+      "3-sided bar": 9,
+      "Architecture": 6,
+      "Graffito": 4,
+      "Sealing": 2,
+      "4-sided bar": 2,
+      "Label": 2,
+      "clay vessel": 2,
+      "Loom weight": 1,
+      "Triton": 1
+    }
+  },
+  "L1_roster": {
+    "documents": {
+      "HT86": [
+        "KU-NI-SU",
+        "SA-RU",
+        "DI-DE-RU",
+        "QA-RA₂-WA",
+        "DA-ME",
+        "MI-NU-TE",
+        "KU-NI-SU",
+        "SA-RU"
+      ],
+      "HT95": [
+        "DA-ME",
+        "MI-NU-TE",
+        "SA-RU",
+        "KU-NI-SU",
+        "DI-DE-RU",
+        "QE-RA₂-U",
+        "SA-RU",
+        "DA-ME",
+        "MI-NU-TE",
+        "KU-NI-SU",
+        "DI-DE-RU",
+        "QE-RA₂-U"
+      ]
+    },
+    "shared": [
+      "DA-ME",
+      "DI-DE-RU",
+      "KU-NI-SU",
+      "MI-NU-TE",
+      "SA-RU"
+    ],
+    "only_HT86": [
+      "QA-RA₂-WA"
+    ],
+    "only_HT95": [
+      "QE-RA₂-U"
+    ],
+    "quantities": {
+      "HT86a": {
+        "KU-NI-SU": [
+          "20"
+        ],
+        "SA-RU": [
+          "20"
+        ],
+        "DI-DE-RU": [
+          "20"
+        ],
+        "QA-RA₂-WA": [
+          "10"
+        ],
+        "DA-ME": [
+          "20"
+        ],
+        "MI-NU-TE": [
+          "20"
+        ]
+      },
+      "HT95a": {
+        "DA-ME": [
+          "10"
+        ],
+        "MI-NU-TE": [
+          "10"
+        ],
+        "SA-RU": [
+          "20"
+        ],
+        "KU-NI-SU": [
+          "10"
+        ],
+        "DI-DE-RU": [
+          "10"
+        ],
+        "QE-RA₂-U": [
+          "7"
+        ]
+      },
+      "HT95b": {
+        "DA-ME": [
+          "10"
+        ],
+        "MI-NU-TE": [
+          "10"
+        ],
+        "SA-RU": [
+          "10"
+        ],
+        "KU-NI-SU": [
+          "10"
+        ],
+        "DI-DE-RU": [
+          "10"
+        ],
+        "QE-RA₂-U": [
+          "10"
+        ]
+      }
+    },
+    "ht_three_sign_types": 170,
+    "pairs": 14365,
+    "related_pairs": 19,
+    "related_examples": [
+      [
+        "A-RU-RA",
+        "I-RU-JA"
+      ],
+      [
+        "DA-JU-TE",
+        "DE-JU-KU"
+      ],
+      [
+        "DA-NA-SI",
+        "DI-NA-RO"
+      ],
+      [
+        "DA-NA-SI",
+        "DI-NA-U"
+      ],
+      [
+        "DA-RI-DA",
+        "DI-RI-NA"
+      ],
+      [
+        "DA-RI-DA",
+        "DU-RI-TE"
+      ],
+      [
+        "DA-RU-*329",
+        "DU-RU-WI"
+      ],
+      [
+        "DE-ME-TE",
+        "DU-ME-DI"
+      ],
+      [
+        "DI-RI-NA",
+        "DU-RI-TE"
+      ],
+      [
+        "I-TA-JA",
+        "U-TA-RO"
+      ],
+      [
+        "KA-PA-QE",
+        "KU-PA-JA"
+      ],
+      [
+        "KE-KI-RU",
+        "KI-KI-NA"
+      ],
+      [
+        "KI-MA-RU",
+        "KU-MA-JU"
+      ],
+      [
+        "KI-MA-RU",
+        "KU-MA-RO"
+      ],
+      [
+        "KI-RE-TA₂",
+        "KU-RE-JU"
+      ],
+      [
+        "PA-TA-NE",
+        "PI-TA-JA"
+      ],
+      [
+        "PA-TA-NE",
+        "PI-TA-RA"
+      ],
+      [
+        "QA-RA₂-WA",
+        "QE-RA₂-JA"
+      ],
+      [
+        "QA-RA₂-WA",
+        "QE-RA₂-U"
+      ]
+    ],
+    "base_rate": 0.0013226592412112774,
+    "multiplicity_factor": 10,
+    "p_corrected": 0.013226592412112773,
+    "status": "POST_HOC_LEAD",
+    "falsifier": "HT 95b line 2 is damaged ([?] | [?]); a collation reading QA-RA2-WA there refutes the identity",
+    "alternative": "a different recipient replaced QE-RA2-U in HT 86 (not excluded by the data)"
+  },
+  "L2_architecture": {
+    "architecture_records": {
+      "KNZe16": [
+        "A-PI"
+      ],
+      "KNZe44": [
+        "I-WA-JA"
+      ],
+      "KNZe45": [
+        "KA-SI-A-TE"
+      ],
+      "KNZe49": [
+        "KE-SI-TE"
+      ],
+      "KNZe56": [
+        "O-DA"
+      ],
+      "MAZe11": [
+        "QE-SI-TE"
+      ]
+    },
+    "matching_records": [
+      "KNZe45",
+      "KNZe49",
+      "MAZe11"
+    ],
+    "other_types_with_ending": {
+      "KA-A-SI-TE": [
+        "THEZb13"
+      ],
+      "SI-TE": [
+        "MILZb3",
+        "ZA26a"
+      ]
+    },
+    "base_rate": 0.002150537634408602,
+    "p_raw": 1.979558051982341e-07,
+    "multiplicity_factor": 24054,
+    "p_corrected": 0.0047616289382383225,
+    "status": "POST_HOC_LEAD",
+    "note": "KE-SI-TE / QE-SI-TE is in R687's minimal pairs (K/Q, same vowel); KA-A-SI-TE (Thera jar, 120 units) transposes KA-SI-A-TE"
+  },
+  "L3_nasi_headings": {
+    "admin_word_tokens": 925,
+    "heading_tokens": 124,
+    "base_rate": 0.13405405405405404,
+    "nasi_tokens": [
+      {
+        "record": "HT28b",
+        "word": "U-MI-NA-SI",
+        "heading": true
+      },
+      {
+        "record": "HT117a",
+        "word": "U-MI-NA-SI",
+        "heading": true
+      },
+      {
+        "record": "HT126a",
+        "word": "DA-NA-SI",
+        "heading": true
+      },
+      {
+        "record": "KH7a",
+        "word": "E-NA-SI",
+        "heading": false
+      },
+      {
+        "record": "KH60",
+        "word": "RA-KI-TA-NA-SI",
+        "heading": true
+      }
+    ],
+    "nasi_in_heading": 4,
+    "p_raw": 0.0014415275929236283,
+    "multiplicity_factor": 526,
+    "p_corrected": 0.7582435138778285,
+    "status": "WEAK_LEAD",
+    "family_all_registers": {
+      "DA-NA-SI": [
+        "HT126a"
+      ],
+      "E-NA-SI": [
+        "KH7a"
+      ],
+      "JA-SA-U-NA-KA-NA-SI": [
+        "PKZa8"
+      ],
+      "RA-KI-TA-NA-SI": [
+        "KH60"
+      ],
+      "SE-KA-NA-SI": [
+        "SYZa3"
+      ],
+      "U-MI-NA-SI": [
+        "HT117a",
+        "HT28b"
+      ],
+      "U-NA-KA-NA-SI": [
+        "IOZa2",
+        "IOZa9",
+        "KOZa1",
+        "PKZa27"
+      ],
+      "U-NA-KA-NA-SI-OLE": [
+        "SYZa2"
+      ],
+      "U-NA-RU-KA-NA-SI": [
+        "IOZa16"
+      ]
+    }
+  },
+  "L4_pk_two_witness": {
+    "PKZa11_words": [
+      "A-TA-I-*301-WA-E",
+      "A-DI-KI-TE-TE",
+      "PI-TE-RI",
+      "A-KO-A-NE",
+      "SA-SA-RA-ME",
+      "U-NA-RU-KA-NA-TI",
+      "I-PI-NA-MI-NA",
+      "SI-RU",
+      "I-NA-JA-PA-QA"
+    ],
+    "PKZa12_words": [
+      "A-TA-I-*301-WA-JA",
+      "A-DI-KI-TE",
+      "RA-ME",
+      "A-NE",
+      "U-NA-RU-KA-JA-SI",
+      "A-PA-DU-PA",
+      "JA-PA-QA"
+    ],
+    "aligned": [
+      {
+        "PKZa11": "A-TA-I-*301-WA-E",
+        "PKZa12": "A-TA-I-*301-WA-JA",
+        "confidence": "secure: first word of both",
+        "common_prefix": 5,
+        "common_suffix": 0,
+        "differs": [
+          "E",
+          "JA"
+        ],
+        "where": "right edge"
+      },
+      {
+        "PKZa11": "A-DI-KI-TE-TE",
+        "PKZa12": "A-DI-KI-TE",
+        "confidence": "secure: second word of both",
+        "common_prefix": 4,
+        "common_suffix": 0,
+        "differs": [
+          "TE",
+          ""
+        ],
+        "where": "right edge"
+      },
+      {
+        "PKZa11": "SA-SA-RA-ME",
+        "PKZa12": "RA-ME",
+        "confidence": "uncertain: PKZa11 writes A / SA-SA-RA-ME across a line; PKZa12 line 3 is damaged",
+        "common_prefix": 0,
+        "common_suffix": 2,
+        "differs": [
+          "SA-SA",
+          ""
+        ],
+        "where": "left edge"
+      },
+      {
+        "PKZa11": "A-KO-A-NE",
+        "PKZa12": "A-NE",
+        "confidence": "uncertain: order differs (before vs after the -RA-ME word)",
+        "common_prefix": 1,
+        "common_suffix": 1,
+        "differs": [
+          "KO-A",
+          ""
+        ],
+        "where": "interior"
+      },
+      {
+        "PKZa11": "U-NA-RU-KA-NA-TI",
+        "PKZa12": "U-NA-RU-KA-JA-SI",
+        "confidence": "secure: the U-NA-(RU-)KA- word of both",
+        "common_prefix": 4,
+        "common_suffix": 0,
+        "differs": [
+          "NA-TI",
+          "JA-SI"
+        ],
+        "where": "right edge"
+      },
+      {
+        "PKZa11": "I-NA-JA-PA-QA",
+        "PKZa12": "JA-PA-QA",
+        "confidence": "secure: last word of both (PKZa12 writes JA JA-PA-QA)",
+        "common_prefix": 0,
+        "common_suffix": 3,
+        "differs": [
+          "I-NA",
+          ""
+        ],
+        "where": "left edge"
+      }
+    ],
+    "status": "OBSERVATION"
+  },
+  "L5_scribe_spellings": {
+    "families": [
+      [
+        {
+          "word": "KI-RE-TA-NA",
+          "records": [
+            "HT2",
+            "HT8a",
+            "HT108",
+            "HT120"
+          ],
+          "scribes": [
+            "HT Scribe 2",
+            "HT Scribe 6"
+          ]
+        },
+        {
+          "word": "KI-RE-TA₂",
+          "records": [
+            "HT85b",
+            "HT129"
+          ],
+          "scribes": [
+            "HT Scribe 15",
+            "HT Scribe 9"
+          ]
+        },
+        {
+          "word": "KI-RI-TA₂",
+          "records": [
+            "HT114a",
+            "HT121"
+          ],
+          "scribes": [
+            "HT Scribe 4"
+          ]
+        }
+      ],
+      [
+        {
+          "word": "QE-RA₂-U",
+          "records": [
+            "HT1",
+            "HT95a",
+            "HT95b"
+          ],
+          "scribes": [
+            "HT Scribe 21"
+          ]
+        },
+        {
+          "word": "QA-RA₂-WA",
+          "records": [
+            "HT86a"
+          ],
+          "scribes": [
+            "HT Scribe 6"
+          ]
+        },
+        {
+          "word": "QE-RA₂-JA",
+          "records": [
+            "HT3"
+          ],
+          "scribes": []
+        }
+      ]
+    ],
+    "status": "OBSERVATION",
+    "covered_in_general_by": "R698 (INDETERMINATE)"
+  },
+  "L6_within_document_pairs": {
+    "documents": 334,
+    "entry_tokens": 505,
+    "entry_types": 354,
+    "indel_pairs_in_lexicon": 40,
+    "substitution_pairs_in_lexicon": 302,
+    "indel_pairs_within_documents": [
+      [
+        "A-DU-KU-MI-NA",
+        "A-KU-MI-NA"
+      ],
+      [
+        "A-TA-NA-TE",
+        "TA-NA-TE"
+      ],
+      [
+        "DA-RE",
+        "SI-DA-RE"
+      ],
+      [
+        "SI-TE-TU",
+        "SI-TU"
+      ]
+    ],
+    "indel_observed": 4,
+    "indel_null_mean": 1.5217,
+    "indel_p": 0.06029397060293971,
+    "substitution_pairs_within_documents": [
+      [
+        "*188-*308",
+        "*188-DU"
+      ],
+      [
+        "*323-*317",
+        "*323-*344"
+      ],
+      [
+        "A-RU",
+        "A-SI"
+      ],
+      [
+        "KI-RO",
+        "KU-RO"
+      ],
+      [
+        "KU-DA",
+        "KU-RO"
+      ],
+      [
+        "KU-PA",
+        "KU-RO"
+      ],
+      [
+        "KU-PA₃-NU",
+        "KU-PA₃-PA₃"
+      ],
+      [
+        "NA-TI",
+        "TA-TI"
+      ],
+      [
+        "OLE-JA",
+        "OLE-TA"
+      ],
+      [
+        "PU-RA₂",
+        "SA-RA₂"
+      ],
+      [
+        "SA-RA₂",
+        "SA-RU"
+      ],
+      [
+        "TE-KI",
+        "TE-TU"
+      ]
+    ],
+    "substitution_observed": 12,
+    "substitution_null_mean": 17.5058,
+    "substitution_p": 0.9404059594040596,
+    "documents_with_indel_pairs": {
+      "HT122": 1,
+      "ZA10": 2,
+      "ZA20": 1
+    },
+    "status": "WEAK_LEAD",
+    "note": "prompted by ZA 10 (post hoc); the statistic is corpus-wide; no Linear B document control exists in-repo"
+  },
+  "L7_parallel_census": {
+    "cross_document_pairs": [
+      {
+        "a": "HT9a",
+        "b": "HT122a",
+        "shared": 4,
+        "only_a": [
+          "A-RU",
+          "DI-NA-U",
+          "QE-PU"
+        ],
+        "only_b": [
+          "DA-RI-DA",
+          "DA-SI-*118",
+          "JA-MI-DA-RE",
+          "KU-DA",
+          "KU-PA₃-NU",
+          "PA-TA-NE",
+          "QA-*310-I",
+          "SI-DA-RE",
+          "TE-KI",
+          "U-DE-ZA"
+        ]
+      },
+      {
+        "a": "HT9b",
+        "b": "HT122a",
+        "shared": 4,
+        "only_a": [
+          "A-SI",
+          "DI-NA-U",
+          "QE-PU"
+        ],
+        "only_b": [
+          "DA-RI-DA",
+          "DA-SI-*118",
+          "JA-MI-DA-RE",
+          "KU-DA",
+          "KU-PA₃-NU",
+          "PA-TA-NE",
+          "QA-*310-I",
+          "SI-DA-RE",
+          "TE-KI",
+          "U-DE-ZA"
+        ]
+      },
+      {
+        "a": "HT10a",
+        "b": "HT85a",
+        "shared": 3,
+        "only_a": [
+          "*305-RU",
+          "ME-ZA",
+          "SA-MA"
+        ],
+        "only_b": [
+          "DA-SI-*118",
+          "KU-ZU-NI",
+          "PA₃-NI",
+          "TE-KE"
+        ]
+      },
+      {
+        "a": "HT13",
+        "b": "HT122a",
+        "shared": 3,
+        "only_a": [
+          "I-DU-NE-SI",
+          "KU-ZU-NI",
+          "RE-ZA",
+          "TE-TU"
+        ],
+        "only_b": [
+          "*306-TU",
+          "*324-DI-RA",
+          "DA-RI-DA",
+          "JA-MI-DA-RE",
+          "KU-DA",
+          "KU-PA₃-NU",
+          "PA-DE",
+          "PA-TA-NE",
+          "QA-*310-I",
+          "SI-DA-RE",
+          "U-DE-ZA"
+        ]
+      },
+      {
+        "a": "HT86a",
+        "b": "HT95a",
+        "shared": 5,
+        "only_a": [
+          "QA-RA₂-WA"
+        ],
+        "only_b": [
+          "QE-RA₂-U"
+        ]
+      },
+      {
+        "a": "HT86a",
+        "b": "HT95b",
+        "shared": 5,
+        "only_a": [
+          "QA-RA₂-WA"
+        ],
+        "only_b": [
+          "QE-RA₂-U"
+        ]
+      },
+      {
+        "a": "ZA4a",
+        "b": "ZA15a",
+        "shared": 3,
+        "only_a": [
+          "A-TI-RU",
+          "E-*82",
+          "JA-PA",
+          "KA-DI"
+        ],
+        "only_b": [
+          "*363-KE-MA-SE",
+          "I-TI-NI-SA",
+          "JA-SA-MU",
+          "MI-ZA-SE",
+          "SA-MI-DA-E"
+        ]
+      }
+    ],
+    "same_tablet_side_pairs": [
+      {
+        "a": "HT9a",
+        "b": "HT9b",
+        "shared": 6,
+        "only_a": [
+          "A-RU"
+        ],
+        "only_b": [
+          "A-SI"
+        ]
+      },
+      {
+        "a": "HT95a",
+        "b": "HT95b",
+        "shared": 6,
+        "only_a": [],
+        "only_b": []
+      }
+    ],
+    "complementary_single_slots": [
+      [
+        "HT86a",
+        "HT95a",
+        "QA-RA₂-WA",
+        "QE-RA₂-U"
+      ],
+      [
+        "HT86a",
+        "HT95b",
+        "QA-RA₂-WA",
+        "QE-RA₂-U"
+      ],
+      [
+        "HT9a",
+        "HT9b",
+        "A-RU",
+        "A-SI"
+      ]
+    ],
+    "status": "OBSERVATION"
+  },
+  "known": [
+    {
+      "observation": "the Zakros 'Stone vessel' support mistag",
+      "covered_by": "R529 / R534 / R617 / R654 (its re-entry into R692-R696 is R702)"
+    },
+    {
+      "observation": "reduplication (SA-SA, DI-DI, TI-TI, KI-KI, QA-QA ...)",
+      "covered_by": "R528, R692 Q4 (exact repeats at chance)"
+    },
+    {
+      "observation": "A- / I- / JA- prefixes; -JA / -TE / -TI / -NA / -SE endings",
+      "covered_by": "R627 (no affix passes held-out productivity; A- p = 0.073), R377 (-SE weak)"
+    },
+    {
+      "observation": "long words that concatenate attested words (JA-SA-U-NA-KA-NA-SI ...)",
+      "covered_by": "R344 compound parsing"
+    },
+    {
+      "observation": "architecture words ending in -TE; the Samothrace nodule JA-SA SA-RA TE",
+      "covered_by": "open_exploration (uncalibrated; L2 sharpens the first)"
+    },
+    {
+      "observation": "the same label on objects from different sites (*306-TA-JE, NU-RO, I-DA ...)",
+      "covered_by": "R628 cross-site isolated labels"
+    },
+    {
+      "observation": "variants written by one scribe / in one document",
+      "covered_by": "R698 (substitution alternants never share a document; INDETERMINATE)"
+    },
+    {
+      "observation": "the Zakros ledger archive and its -ZA-SE names",
+      "covered_by": "R534"
+    },
+    {
+      "observation": "regional variation of the libation formula",
+      "covered_by": "R502"
+    },
+    {
+      "observation": "personnel-with-grain rows (PE 1: 72 persons / 36 grain)",
+      "covered_by": "R454 named-ration genre"
+    },
+    {
+      "observation": "a/b sides of HT 9, HT 86, HT 95 are one document each",
+      "covered_by": "R515"
+    }
+  ],
+  "status": {
+    "L1": "POST_HOC_LEAD",
+    "L2": "POST_HOC_LEAD",
+    "L3": "WEAK_LEAD",
+    "L4": "OBSERVATION",
+    "L5": "OBSERVATION",
+    "L6": "WEAK_LEAD",
+    "L7": "OBSERVATION"
+  },
+  "hashes": {
+    "corpus": "630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4",
+    "transcript": "757ca158ef38ee1e3129ecc2f882696ba565ab9a77ca09e7ba891c47445f0311",
+    "overlay_module": "0d9a75dfed2f1b266ccaa75078de70117cf82e03789a789d4217637557ca4dd5"
+  }
+}

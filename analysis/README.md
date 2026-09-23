@@ -166,6 +166,16 @@ R701 replaces R693's defective surrogate sampler (Astra review, A07) with a
 cross-fitted transition model: the Linear A effect survives (p ≤ 0.001) but
 the same-language positive control failed for design reasons, so R693's
 verdict is superseded and the inherited-name reading is not yet benchmarked.
+R702 and R703 come from reading the whole corpus end to end. R702 finds that
+R692's layout loader read the raw support field, so the mistagged Zakros
+tablets (R529/R654) made up 58% of R692's "libation" tokens; it reproduces
+the published R692 Q2/Q5, R695 and R696 T4 numbers exactly, re-runs them on
+the adopted overlay, and every verdict holds (Q5 cleaner at p = 0.0001; R695
+still not robust). R703 regenerates the reading transcript and checks each
+reading observation mechanically with a declared multiplicity factor: two
+post-hoc leads (a complementary QE-RA₂-U / QA-RA₂-WA roster slot in HT 86 /
+HT 95; an architecture word family -SI-(A-)TE), two weak leads, three
+observations, and eleven observations already covered by earlier rounds.
 None assigns a value, promotes a reading, or bears on affiliation.
 
 ## Cretan Hieroglyphic legacy guard

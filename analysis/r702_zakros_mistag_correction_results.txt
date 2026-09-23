@@ -1,0 +1,52 @@
+==============================================================================
+R702 -- THE ZAKROS SUPPORT MISTAG RE-ENTERED R692 / R695 / R696: CORRECTED RE-RUNS
+==============================================================================
+
+CLAIM CEILING: data hygiene only; no new claim about the language. Original seeds, permutation
+counts and verdict rules; the corrected metadata is the adopted R654 overlay (53 changes).
+
+OVERLAY: 53 adopted changes; 53 apply to records in the R692 layout (0 records not in the layout: none)
+  register transitions: ADMIN -> OTHER: 4; LIBATION -> ADMIN: 44; LIBATION -> OTHER: 3; OTHER -> ADMIN: 2
+  LIBATION register: 107 records / 141 word tokens raw -> 60 records / 59 corrected; 82 of the raw libation word tokens (58.2%) came from mistagged Zakros records
+
+STEP 1 -- REPRODUCTION WITH THE RAW METADATA (must equal the committed JSON)
+  reproduced exactly: R692 Q2 (4 statistics), R692 Q5, R695 census/T1-T3/verdict, R696 T4
+
+STEP 2 -- CORRECTED RE-RUNS (adopted overlay; original seeds and permutation counts)
+  R692 Q2  tablets 51 -> 58; adjacent entry pairs 249 -> 292
+    same_initial_sign    raw obs  14 null  11.98 p=0.2797  |  corrected obs  21 null  14.95 p=0.0327
+    same_initial_series  raw obs  24 null  21.59 p=0.2920  |  corrected obs  32 null  26.07 p=0.0777
+    same_initial_vowel   raw obs  65 null  61.07 p=0.2451  |  corrected obs  89 null  81.38 p=0.0901
+    same_final_sign      raw obs  14 null  10.71 p=0.1273  |  corrected obs  16 null  12.95 p=0.1703
+  R692 Q5  libation-only types 105 -> 44; admin-only 376 -> 442; shared 11 -> 1
+    raw       G=162.4 null=110.2 p=0.0006; libation-enriched: *301(7:4), MU(3:2), E(6:6), SA(20:26), ZA(7:9), SE(12:17), ME(6:8), I(23:35)
+    corrected G=161.5 null=94.8 p=0.0001; libation-enriched: *301(5:5), ME(5:9), JA(16:33), SA(15:31), I(15:42), NA(14:44), U(7:23), RA(9:36)
+  R695     libation families 86 -> 37; admin families 201 -> 222
+    T1 sign counts         raw G= 131.6 null= 103.7 p=0.0204  |  corrected G= 126.1 null=  92.6 p=0.0098 (items 259)
+    T2 presence            raw G= 127.0 null= 101.8 p=0.0259  |  corrected G= 114.5 null=  90.7 p=0.0370 (items 259)
+    T3 presence 3-5 signs  raw G= 105.4 null=  93.4 p=0.1640  |  corrected G=  88.4 null=  81.2 p=0.2584 (items 236)
+    largest corrected libation families: JA-SA-SA-RA-ME [5]; A-TA-I-*301-WA-JA [2]; I-DA-A [2]; U-NA-KA-NA-SI [2]; A-JA [1]
+  R696 T4  (descriptive) words 69 -> 74; names-minus-non-names +0.029 (p=0.1033) -> +0.027 (null -0.006; p=0.1033)
+
+STEP 3 -- ORIGINAL VERDICT RULES ON THE CORRECTED STATISTICS
+  R692_Q2_ordering_initial_sign      NOT_DETECTED                       -> NOT_DETECTED
+  R692_Q2_ordering_initial_series    NOT_DETECTED                       -> NOT_DETECTED
+  R692_Q5_register_subinventory      DETECTED                           -> DETECTED
+  R695_verdict                       REGISTER_SUBINVENTORY_NOT_ROBUST   -> REGISTER_SUBINVENTORY_NOT_ROBUST
+
+VERDICT
+  CORRECTED_VERDICTS_UNCHANGED
+  rule: REPRODUCTION_FAIL if the raw re-run differs from the committed JSON; otherwise CHANGED iff any
+        verdict-bearing label (R692 Q2 x2, R692 Q5, R695) differs after the overlay; R696 T4 is descriptive.
+  The corrected numbers supersede R692 Q5, R692 Q2 and R695 as published; R692 Q1/Q3/Q4/Q6 and the
+  other rounds that reuse the loader never read support or register and stand as published.
+
+INPUT HASHES
+  corpus: 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4
+  lb_lexicon: 7259f2c11c6db17fc57be880f6b33269f0a9d20da499beadb400154c994ca768
+  lb_names: 7292aa9065bff433fa01660974f1c32bee10b4acbde92b61b42d1b67e6a44391
+  overlay_module: 0d9a75dfed2f1b266ccaa75078de70117cf82e03789a789d4217637557ca4dd5
+
+Outputs:
+  reports/r702/zakros_mistag_correction.json
+  reports/r702/register_changes.tsv

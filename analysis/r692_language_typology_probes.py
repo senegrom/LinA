@@ -150,7 +150,13 @@ def cv(sign: str):
 
 
 def load_la_layout():
-    """Per record: ordered content tokens with classes; entry words; register."""
+    """Per record: ordered content tokens with classes; entry words; register.
+
+    NOTE (R702): 'support' and 'register' here come from the RAW lineara.xyz metadata, which tags the
+    Zakros tablets ZA 1-33 (and three Zakros clay vessels) 'Stone vessel'. The published R692 numbers
+    were computed on it and are kept as published; for any support- or register-gated work use
+    r702_zakros_mistag_correction.load_la_layout_corrected() (the adopted R654 overlay applied).
+    """
     data = json.loads(CORPUS.read_text(encoding="utf-8"))
     records = []
     for key, rec in data.items():
