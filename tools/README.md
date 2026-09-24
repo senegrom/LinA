@@ -22,6 +22,19 @@ python tools/repo_audit.py --strict
 python tools/build_corpus_exports.py
 ```
 
+## Image tools (third-party dependencies; outputs stay local)
+
+- `signreader/` is a Linear A sign reader for photographs and drawings.
+  - Pipeline: detect, classify, order into lines, rescore with a sign-bigram model.
+  - Needs PyTorch and torchvision (the `D:/PyEnv/torch` environment). The dataset builders need only PIL and numpy.
+  - Held-out scores and data licences are in `signreader/README.md`. Torch-free unit tests: `tests/test_signreader_layout.py`.
+- `image_catalogue/` holds the polite, robots-aware collectors for the photographs and drawings the reader uses.
+  - Sources: Wikimedia Commons, SigLA, linearb.xyz, among others.
+  - Uses `requests` and writes one manifest row per file.
+
+Both write only under the gitignored `data/intake/local/`, or under the directories named by `LINA_SIGNREADER_WORK` /
+`LINA_IMAGE_CATALOGUE`. Images, drawings and model weights are never committed.
+
 ## Public-upstream research refresh
 
 ```bash
