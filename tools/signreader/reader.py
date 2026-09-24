@@ -1,11 +1,15 @@
 """Linear A sign reader: detect sign boxes (Faster R-CNN), classify each (ResNet-34; ensemble of the v1 and v2
-classifiers by default), order into lines, rescore each line with a sign-bigram model, merge numeral components.
+classifiers by default), order into lines, rescore each line with a sign-bigram model, split words (spacing rule and
+word-break model), merge numeral components.
 
 Usage (from tools/signreader/, with the torch environment):
-  python reader.py read IMAGE [IMAGE ...] [--cls v1,v2] [--lm-weight 0.2] [--overlay OUT_DIR]
-  python reader.py eval [--cls v1,v2]        score on the held-out documents (photo and drawing), detected vs gold
-                                             boxes, with and without the sequence model; writes <WORK>/results/
-The models are read from <WORK>/models/ (train_detector.py, train_classifier.py, train_classifier_v2.py).
+  python reader.py read IMAGE [IMAGE ...] [--cls v1,v2] [--lm-weight 0.2] [--overlay OUT_DIR] [--det det_frcnn.pt]
+  python reader.py eval [--cls v1,v2] [--det det_frcnn.pt]
+                                             score on the held-out documents (photo and drawing), detected vs gold
+                                             boxes, with and without the sequence model and the word-break model;
+                                             writes <WORK>/results/
+The models are read from <WORK>/models/ (train_detector.py, train_classifier.py, train_classifier_v2.py,
+train_boundary.py with results/boundary_combo.json). Without a word-break model, words are split by spacing only.
 """
 from __future__ import annotations
 
@@ -14,6 +18,7 @@ import json
 import sys
 from collections import defaultdict
 from pathlib import Path
+from statistics import median
 
 import numpy as np
 import torch
@@ -22,9 +27,10 @@ from PIL import Image, ImageDraw, ImageOps
 from torchvision.transforms import v2 as T
 
 from config import HELDOUT_DOCS, WORK, stem, work
-from layout import decode, order_lines, to_tokens
+from layout import SYL, WORD_GAP, decode, order_lines, to_tokens
 import scoring as sc
 from seqlm import BigramLM, line_sequences
+from train_boundary import Net as BoundaryNet, gap_crop
 from train_detector import build as build_detector
 
 DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
@@ -64,14 +70,54 @@ class Ensemble:
 
 
 class Reader:
-    def __init__(self, versions=("v1", "v2")):
+    def __init__(self, versions=("v1", "v2"), detector="det_frcnn.pt", boundary="boundary_resnet18.pt"):
         self.cls = Ensemble(versions)
-        dk = torch.load(WORK / "models" / "det_frcnn.pt", map_location="cpu", weights_only=False)
-        self.det = build_detector()
-        self.det.load_state_dict(dk["state_dict"])
-        self.det.eval().to(DEVICE)
-        self.thr = dk["threshold"]
+        self.det, self.thr = None, None
+        if detector and (WORK / "models" / detector).exists():
+            dk = torch.load(WORK / "models" / detector, map_location="cpu", weights_only=False)
+            self.det = build_detector()
+            self.det.load_state_dict(dk["state_dict"])
+            self.det.eval().to(DEVICE)
+            self.thr = dk["threshold"]
+        self.boundary, self.boundary_rule = None, None
+        combo = WORK / "results" / "boundary_combo.json"
+        if boundary and (WORK / "models" / boundary).exists() and combo.exists():
+            bk = torch.load(WORK / "models" / boundary, map_location="cpu", weights_only=False)
+            self.boundary = BoundaryNet(pretrained=False)
+            self.boundary.load_state_dict(bk["state_dict"])
+            self.boundary.eval().to(DEVICE)
+            self.boundary_rule = json.loads(combo.read_text(encoding="utf-8"))["choice"]
         self.lm = BigramLM(list(line_sequences({stem(d) for d in HELDOUT_DOCS})))
+
+    @torch.no_grad()
+    def word_breaks(self, gray, decoded):
+        """Per line, per element: True when a word break lies before it (only between two syllabic signs), from
+        the boundary model and the spacing rule as chosen on validation (results/boundary_combo.json)."""
+        if self.boundary is None:
+            return None
+        widths = [b[2] - b[0] for line in decoded for b, _ in line]
+        med_w = median(widths) if widths else 1.0
+        mode, t = self.boundary_rule["mode"], self.boundary_rule["threshold"]
+        out = []
+        for line in decoded:
+            flags = [False] * len(line)
+            idx = [k for k in range(1, len(line)) if SYL.match(line[k - 1][1]) and SYL.match(line[k][1])]
+            if idx:
+                xs, gs = [], []
+                for k in idx:
+                    left, right = line[k - 1][0], line[k][0]
+                    t_img = T.functional.to_dtype(T.functional.to_image(gap_crop(gray, left, right)), torch.float32,
+                                                  scale=True)
+                    xs.append(((t_img - 0.5) / 0.25).expand(3, -1, -1))
+                    gs.append([(right[0] - left[2]) / med_w])
+                with torch.autocast("cuda", dtype=torch.bfloat16, enabled=DEVICE.type == "cuda"):
+                    p = torch.sigmoid(self.boundary(torch.stack(xs).to(DEVICE),
+                                                    torch.tensor(gs, dtype=torch.float32, device=DEVICE)).float()).cpu()
+                for k, q, g in zip(idx, p.tolist(), gs):
+                    rule = g[0] > WORD_GAP
+                    flags[k] = rule if mode == "rule" else (q >= t if mode == "model" else (rule or q >= t))
+            out.append(flags)
+        return out
 
     @staticmethod
     def crop_tensor(gray, box):
@@ -99,16 +145,19 @@ class Reader:
 
     @torch.no_grad()
     def detect(self, gray):
+        if self.det is None:
+            raise FileNotFoundError(f"no detector model in {WORK / 'models'}: train one (train_detector.py) or pass boxes")
         rgb = ImageOps.autocontrast(gray, cutoff=1).convert("RGB")
         t = T.functional.to_dtype(T.functional.to_image(rgb), torch.float32, scale=True).to(DEVICE)
         out = self.det([t])[0]
         keep = out["scores"] >= self.thr
         return [tuple(b) for b in out["boxes"][keep].cpu().tolist()]
 
-    def read(self, gray, weight=0.2, boxes=None):
+    def read(self, gray, weight=0.2, boxes=None, word_model=True):
         boxes = self.detect(gray) if boxes is None else boxes
         decoded = decode(order_lines(boxes, self.classify(gray, boxes)), self.lm, weight)
-        return to_tokens(decoded), decoded
+        breaks = self.word_breaks(gray, decoded) if word_model else None
+        return to_tokens(decoded, breaks), decoded
 
 
 def tune_lm_weight(reader, index):
@@ -133,13 +182,15 @@ def tune_lm_weight(reader, index):
     return max(curve, key=curve.get), curve
 
 
-def evaluate(versions):
-    reader = Reader(versions)
+def evaluate(versions, detector="det_frcnn.pt"):
+    reader = Reader(versions, detector=detector)
     index = json.loads((WORK / "data" / "index.json").read_text(encoding="utf-8"))
     w_best, curve = tune_lm_weight(reader, index)
     print("LM weight on val (per-box accuracy, gold boxes):", {k: round(v, 4) for k, v in curve.items()}, "->", w_best)
     docs = [d for d in HELDOUT_DOCS if d in sc.corpus()]
-    modes = ("detected", "detected+lm", "gold_boxes", "gold_boxes+lm")
+    modes = ("detected", "detected+lm", "detected+lm+wb", "gold_boxes", "gold_boxes+lm", "gold_boxes+lm+wb")
+    if reader.boundary is None:
+        modes = tuple(m for m in modes if not m.endswith("+wb"))
     rows = {m: defaultdict(list) for m in modes}
     chance = {m: defaultdict(list) for m in modes}
     readings = {}
@@ -154,8 +205,8 @@ def evaluate(versions):
             cands = {k: reader.classify(gray, v) for k, v in src.items()}
             for mode in modes:
                 base = mode.split("+")[0]
-                lines = to_tokens(decode(order_lines(src[base], cands[base]), reader.lm,
-                                         w_best if mode.endswith("+lm") else 0.0))
+                decoded = decode(order_lines(src[base], cands[base]), reader.lm, w_best if "+lm" in mode else 0.0)
+                lines = to_tokens(decoded, reader.word_breaks(gray, decoded) if mode.endswith("+wb") else None)
                 pred = sc.pred_tokens(lines)
                 rows[mode][kind].append(sc.score(gold, pred))
                 readings[f"{mode}/{doc}-{suffix}"] = lines
@@ -163,9 +214,9 @@ def evaluate(versions):
                     if other != doc:
                         chance[mode][kind].append(sc.score(sc.gold_tokens(other), pred))
     summary = {m: {k: {"reader": sc.pooled(rows[m][k]), "chance": sc.pooled(chance[m][k])} for k in rows[m]} for m in modes}
-    tag = "+".join(versions)
-    out = {"classifiers": list(versions), "lm_weight": w_best, "lm_weight_curve": curve, "held_out_docs": docs,
-           "summary": summary, "readings": readings}
+    tag = "+".join(versions) + ("" if detector == "det_frcnn.pt" else "_" + Path(detector).stem)
+    out = {"classifiers": list(versions), "detector": detector, "lm_weight": w_best, "lm_weight_curve": curve,
+           "held_out_docs": docs, "summary": summary, "readings": readings}
     work("results", f"reader_eval_{tag}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     for mode in modes:
         for kind in ("photo", "drawing"):
@@ -195,12 +246,13 @@ def main():
     ap.add_argument("--cls", default="v1,v2")
     ap.add_argument("--lm-weight", type=float, default=0.2)
     ap.add_argument("--overlay", default=None)
+    ap.add_argument("--det", default="det_frcnn.pt")
     a = ap.parse_args()
     versions = tuple(a.cls.split(","))
     if a.cmd == "eval":
-        evaluate(versions)
+        evaluate(versions, a.det)
         return
-    reader = Reader(versions)
+    reader = Reader(versions, detector=a.det)
     for p in a.images:
         gray = ImageOps.grayscale(Image.open(p))
         lines, decoded = reader.read(gray, a.lm_weight)

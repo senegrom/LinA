@@ -103,10 +103,19 @@ def match_stats(preds, index_images, thr):
 
 
 def main():
+    """Usage: train_detector.py [EPOCHS] [--with-lb] -- --with-lb adds the Linear B images whose boxes are complete
+    (index_lb.json alignment 'exact', train split) to the training set and writes det_frcnn_v2.pt instead."""
+    with_lb = "--with-lb" in sys.argv
+    tag = "_v2" if with_lb else ""
     random.seed(SEED); torch.manual_seed(SEED)
     index = json.loads((ROOT / "data" / "index.json").read_text(encoding="utf-8"))
     imgs = index["images"]
     split = {s: [(n, im) for n, im in imgs.items() if im["split"] == s] for s in ("train", "val", "test")}
+    if with_lb:
+        lb = json.loads((ROOT / "data" / "index_lb.json").read_text(encoding="utf-8"))["images"]
+        extra = [(f"LB/{n}", im) for n, im in lb.items() if im["split"] == "train" and im.get("alignment") == "exact"]
+        split["train"] = split["train"] + extra
+        print(f"training images: {len(split['train'])} ({len(extra)} Linear B)", flush=True)
     dl_train = DataLoader(Pages(split["train"], True), batch_size=2, shuffle=True, num_workers=4, collate_fn=collate,
                           persistent_workers=True)
     dl_val = DataLoader(Pages(split["val"], False), batch_size=4, num_workers=2, collate_fn=collate)
@@ -150,10 +159,10 @@ def main():
     tp = predict(model, dl_test, device)
     tres = match_stats(tp, imgs, thr)
     (ROOT / "models").mkdir(exist_ok=True)
-    torch.save({"state_dict": best_state, "threshold": thr}, ROOT / "models" / "det_frcnn.pt")
-    out = {"epochs": EPOCHS, "threshold": thr, "val_best_f1": best, "test": tres, "history": hist}
+    torch.save({"state_dict": best_state, "threshold": thr}, ROOT / "models" / f"det_frcnn{tag}.pt")
+    out = {"epochs": EPOCHS, "with_lb": with_lb, "threshold": thr, "val_best_f1": best, "test": tres, "history": hist}
     (ROOT / "results").mkdir(exist_ok=True)
-    (ROOT / "results" / "detector_results.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
+    (ROOT / "results" / f"detector{tag}_results.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
     print("TEST:", json.dumps(tres), flush=True)
 
 

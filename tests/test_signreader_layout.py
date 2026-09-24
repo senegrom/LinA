@@ -34,6 +34,26 @@ class SignReaderLayoutTests(unittest.TestCase):
                 ((60, 0, 70, 10), "VIN"), ((72, 0, 82, 10), "RARE"), ((84, 0, 94, 10), "SA"), ((140, 0, 150, 10), "RA2")]
         self.assertEqual(self.layout.to_tokens([line]), [["KU-RO", "97", "VIN", "SA", "RA2"]])
 
+    def test_to_tokens_model_breaks_replace_spacing_between_syllabic_signs(self):
+        line = [((0, 0, 10, 10), "KU"), ((11, 0, 21, 10), "RO"), ((22, 0, 32, 10), "SA"), ((60, 0, 70, 10), "RA"),
+                ((71, 0, 81, 10), "10"), ((82, 0, 92, 10), "5")]
+        self.assertEqual(self.layout.to_tokens([line]), [["KU-RO-SA", "RA", "15"]])
+        breaks = [[False, False, True, False, True, False]]  # a break before SA; none before RA despite the wide gap
+        self.assertEqual(self.layout.to_tokens([line], breaks), [["KU-RO", "SA-RA", "15"]])
+
+    def test_benchmark_gold_mapping_and_registration(self):
+        bench = _import("benchmark_bothros")
+        table = {"AB008": "A", "AB060": "RA"}
+        self.assertEqual([bench.map_gold(c, table) for c in ("AB08", "AB60", "\U0001010c", "*301")],
+                         ["A", "RA", "6", "*301"])
+        imagemap = {"X-Inscription": [[10, 10, 50, 60, "RA2", 0]]}
+        self.assertEqual(bench.registration("X-Inscription.jpg", (10, 10, 50, 61), imagemap), ("lineara_imagemap", "RA2"))
+        self.assertEqual(bench.registration("X-Inscription.jpg", (80, 10, 120, 60), imagemap), ("unverified", None))
+        self.assertEqual(bench.registration("PSZa2-Inscription.jpg", (0, 0, 5, 5), imagemap), ("misregistered", None))
+        lo, hi = bench.wilson(69, 87)
+        self.assertAlmostEqual(lo, 0.696, places=3)
+        self.assertAlmostEqual(hi, 0.865, places=3)
+
     def test_decode_top1_without_lm(self):
         lines_c = [[((0, 0, 1, 1), [("KU", 0.6), ("KA", 0.4)]), ((2, 0, 3, 1), [("RO", 0.9), ("RU", 0.1)])]]
         self.assertEqual([[l for _, l in line] for line in self.layout.decode(lines_c)], [["KU", "RO"]])

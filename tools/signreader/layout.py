@@ -48,11 +48,13 @@ def decode(lines_c, lm=None, weight: float = 0.0):
     return out
 
 
-def to_tokens(lines):
+def to_tokens(lines, breaks=None):
+    """breaks: optional per-line lists; breaks[li][k] is True when a word break lies before element k (used only
+    between two syllabic signs, in place of the spacing rule)."""
     widths = [b[2] - b[0] for line in lines for b, _ in line]
     med_w = median(widths) if widths else 1.0
     out = []
-    for line in lines:
+    for li, line in enumerate(lines):
         toks, word, acc, prev_x1 = [], [], None, None
 
         def flush_word():
@@ -61,9 +63,10 @@ def to_tokens(lines):
                 toks.append("-".join(word))
                 word = []
 
-        for (x0, y0, x1, y1), l in line:
+        for k, ((x0, y0, x1, y1), l) in enumerate(line):
             gap = (x0 - prev_x1) if prev_x1 is not None else 0.0
             prev_x1 = x1
+            model_break = breaks[li][k] if breaks is not None else None
             if NUMERAL.match(l):
                 flush_word()
                 acc = (acc or 0) + int(l)
@@ -75,7 +78,8 @@ def to_tokens(lines):
                 flush_word()
                 continue
             if SYL.match(l):
-                if word and gap > WORD_GAP * med_w:
+                is_break = model_break if model_break is not None else gap > WORD_GAP * med_w
+                if word and is_break:
                     flush_word()
                 word.append(l)
             else:

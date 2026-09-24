@@ -13,7 +13,8 @@ Pipeline (one image in, a line-by-line reading out):
      when reading.
    - The reader averages v1 and v2.
 3. **Reading order and words** (`layout.py`): boxes are grouped into lines and read left to right.
-   - Signs close together form a word.
+   - Between two syllabic signs a word ends when they are far apart or when the word-break model says so
+     (`train_boundary.py`, see below).
    - Numeral components are added up (90 + 7 → 97).
 4. **Sequence model** (`seqlm.py`): a sign-bigram model of the corpus picks the most plausible path through each
    box's top-5 candidates (Viterbi).
@@ -28,13 +29,13 @@ Chance is the same reading scored against the other documents.
 
 | Images | Signs found (chance) | Precision | Whole words (chance) | Numerals |
 |---|---|---|---|---|
-| Photographs | **61.4 %** (11.1 %) | 65.9 % | 19.8 % (1.3 %) | 40.4 % |
-| Drawings | **80.3 %** (11.5 %) | 80.7 % | 32.9 % (1.6 %) | 54.7 % |
+| Photographs | **61.4 %** (11.1 %) | 65.9 % | 21.0 % (1.3 %) | 40.4 % |
+| Drawings | **80.3 %** (11.5 %) | 80.7 % | 40.0 % (1.9 %) | 54.7 % |
 
-Those rows use the detector's boxes, the v1+v2 classifier and the sequence model. With the true sign boxes instead,
-signs found rise to 65.9 % on photos and 81.4 % on drawings. For a single sign given its true box (no reading order),
-v2 names it correctly first time for 61.6 % of photo signs and 82.1 % of drawing signs; the right sign is among its top 5
-for 79.8 % and 93.8 %.
+Those rows use the detector's boxes, the v1+v2 classifier, the sequence model and the word-break model. With the true
+sign boxes instead, signs found rise to 65.9 % on photos and 81.4 % on drawings. For a single sign given its true box
+(no reading order), v2 names it correctly first time for 61.6 % of photo signs and 82.1 % of drawing signs; the right
+sign is among its top 5 for 79.8 % and 93.8 %.
 
 On one out-of-distribution museum photograph (KH 5, Wikimedia Commons, colour, oblique light), the v1 reader found 16
 of 22 signs.
@@ -43,12 +44,81 @@ of 22 signs.
 Agreement with the corpus measures that. It is not evidence for any reading, and the reader cannot see what the
 editors could not.
 
+### Word breaks
+
+The sign maps record which word each sign belongs to, so every pair of neighbouring syllabic signs on a line is labelled
+"break" or "no break" (`build_boundaries.py`: 4,702 pairs, 762 breaks). The spacing rule alone (gap wider than 0.45
+median sign widths) finds only 38 % of the breaks.
+
+The word-break model (`train_boundary.py`) is a ResNet-18 that looks at the stretch from the centre of the left sign
+to the centre of the right one, so it sees dividers as well as spacing, plus the gap width. `boundary_combo.py` chose,
+on the validation pairs, to call a break when the spacing rule fires *or* the model's probability is at least 0.75.
+
+| Held-out pairs (865, 118 breaks) | Precision | Recall | F1 | F1 of the spacing rule |
+|---|---|---|---|---|
+| Photographs | 70.2 % | 56.9 % | 0.629 | 0.532 |
+| Drawings | 65.3 % | 78.3 % | 0.712 | 0.558 |
+| All | 67.2 % | 67.8 % | 0.675 | 0.545 |
+
+End to end, whole words read correctly rise from 32.9 % to 40.0 % on drawings and from 19.8 % to 21.0 % on
+photographs. Sign scores do not change.
+
+### Detector v2 (with Linear B)
+
+`train_detector.py 12 --with-lb` adds the 553 Linear B training images whose boxes are complete (3,288 images in all).
+
+| Held-out | Detection F1 v1 | Detection F1 v2 | Signs found, v1 → v2 | Whole words, v1 → v2 |
+|---|---|---|---|---|
+| Photographs | 0.814 | 0.815 | 61.4 % → 59.3 % | 21.0 % → 21.6 % |
+| Drawings | 0.897 | 0.903 | 80.3 % → 81.6 % | 40.0 % → 42.9 % |
+
+None of these differences is clear of noise. The reader therefore keeps detector v1 by default (`--det det_frcnn_v2.pt`
+selects v2). That also keeps the linearb.xyz material, which has no stated licence, out of the default model.
+
+## Benchmark against BOTHROS
+
+BOTHROS (github.com/jmacdonald263/bothros: YOLO11s detector + ConvNeXt-Tiny classifier, weights CC BY-NC-SA) reports a
+Linear A "classifier oracle" of 79.3 % top-1. That is: the classifier is given the true box of each of 87 signs on 52
+held-out tablets and must name the sign. BOTHROS ships those boxes.
+
+We reproduced the 79.3 % with its benchmark weights and its own harness. All 52 photographs are byte-identical to
+lineara.xyz files. For the comparison our classifiers were retrained without those 52 tablets (`make_bench_work.py`).
+`benchmark_bothros.py` scores both models sign by sign.
+
+| Signs | n | BOTHROS | ours v1+v2 | ours v1 |
+|---|---|---|---|---|
+| all boxes (BOTHROS's protocol) | 87 | 79.3 % | 39.1 % | 41.4 % |
+| box confirmed by lineara.xyz, same label in both annotations, a sign we can name | 58 (57 for v1) | 84.5 % | 56.9 % | 61.4 % |
+| the same signs, right answer among the top 5 | 58 (57 for v1) | 87.9 % | 84.5 % | 86.0 % |
+| boxes that frame no sign (PSZa2) | 16 | 75.0 % | 0 % | 0 % |
+
+**Where the like-for-like comparison stands.** On confirmed boxes BOTHROS names the sign first time more often than
+our reader. Sign by sign, BOTHROS alone is right on 18 signs and ours alone on 2 (exact McNemar p = 0.0004). Among the
+top 5 the two are level (6 against 4, p = 0.75).
+
+**The benchmark is not clean.**
+- All 16 PSZa2 boxes lie on blank stone or on the paper background, checked at full resolution. The inscription runs
+  down the right edge and across the lower fragment; lineara.xyz boxes only the drawing of PSZa2, not this photograph.
+- BOTHROS's benchmark weights still name 12 of these 16 blank patches correctly, with median confidence 0.79. Pixels
+  without a sign cannot carry that information, so these crops were in its training data despite the held-out claim.
+- Whether other held-out tablets leaked cannot be settled from outside. The checkpoint's own validation accuracy
+  (0.593, on crops of its training tablets) is lower than its held-out 0.793. That fits leakage, but it also fits an
+  easy held-out set: mostly one-sign roundels and frequent signs.
+- One box (HTWa1298) has zero size; both harnesses skip it.
+- 7 of the 69 boxes that coincide with lineara.xyz boxes are labelled differently in the two annotations:
+  - RA / RA2 (HTWa1008, HTWa1011);
+  - PA / PA3 and PU / PU2 (MILZb2);
+  - three *409 / *411 against *409-VS / *411-VS.
+
+  Our models follow lineara.xyz, so their "RA2" on HTWa1008 and HTWa1011 is lineara.xyz's reading of those signs.
+
 **Known weaknesses:**
-- There is no word-divider detection; words are split by spacing only.
-- On photographs, numerals and small strokes are often missed.
+- On photographs, numerals and small strokes are often missed, and the first choice for a sign is often wrong when the
+  right one is among the top 5 (see the benchmark).
 - Training images are mostly scans of printed plates, so accuracy on museum photos is lower.
 - Rare signs fall into a RARE class.
 - Labels inherit lineara.xyz conventions: '*904' is A319, and '*560' is A559.
+- Word breaks on photographs are still found only about half the time.
 
 ## Data (nothing here is committed: images, drawings and weights stay local)
 
@@ -56,8 +126,9 @@ editors could not.
 |---|---|---|
 | lineara.xyz `items_image_map.js`: ~15,600 sign boxes with labels on 3,038 photos and drawings | main training and test data | the data file's author disclaims copyright; the images are GORILA plates (© École française d'Athènes), local research copies |
 | SigLA (sigla.phis.me): 5,033 labelled sign boxes on 787 tracings | extra Linear A training data | CC BY-NC-SA 4.0: non-commercial; models trained with it are non-commercial too |
-| linearb.xyz (github.com/mwenge/LinearBExplorer): 16,318 Linear B sign boxes; 13,211 labelled by transcription order (checked visually on 15 images) | Linear B pretraining | no licence stated: local research copy only |
+| linearb.xyz (github.com/mwenge/LinearBExplorer): 16,318 Linear B sign boxes; 13,211 labelled by transcription order (checked visually on 15 images) | Linear B pretraining (classifier v2, detector v2) | no licence stated: local research copy only |
 | Wikimedia Commons museum photos | out-of-distribution checks | per-file free licences (see the catalogue manifest) |
+| BOTHROS `eval/heldout/la_oracle.json` and benchmark weights | benchmark only | CC BY-NC-SA 4.0; not redistributed |
 
 **Legal basis for the local copies (Germany):**
 - §§ 44b, 60c and 60d UrhG allow text and data mining and copies for non-commercial scientific research.
@@ -84,11 +155,18 @@ python build_dataset.py          # index.json (splits by document; held-out docu
 python la_code_labels.py         # Unicode sign -> lineara.xyz label table (for SigLA / Linear B)
 python build_sigla.py            # index_sigla.json
 python lb_parse.py; python lb_sizes.py; python build_lb.py   # index_lb.json
-python train_detector.py 12      # ~40 min on an RTX 5070 Ti
+python train_detector.py 12      # ~40 min on an RTX 5070 Ti (add --with-lb for detector v2, ~55 min)
 python train_classifier.py 30    # v1, ~20 min
 python train_classifier_v2.py 18 12   # v2, ~5 min
-python reader.py eval            # scores on the held-out documents
+python build_boundaries.py; python train_boundary.py 25; python boundary_combo.py   # word breaks, ~6 min
+python reader.py eval            # scores on the held-out documents (--det det_frcnn_v2.pt for detector v2)
 python reader.py read IMAGE.jpg --overlay out/   # read any image; writes a picture with boxes and labels
+
+# benchmark against BOTHROS (its clone with weights in BOTHROS_DIR; lineara.xyz photographs under BOTHROS_IMAGES
+# at the relative paths of its la_oracle.json; its eval/eval_classifier_oracle.py writes the per-item records)
+python make_bench_work.py BENCH  # indexes with BOTHROS's held-out tablets moved out of train/val
+# with LINA_SIGNREADER_WORK=BENCH: train_classifier.py 30; train_classifier_v2.py 18 12; then
+python benchmark_bothros.py --cls v1,v2 --bothros-records oracle_la_classifier_la_oracle.json
 ```
 
 Rebuilding the three dataset indexes with these scripts reproduces the ones used for the reported models exactly.
