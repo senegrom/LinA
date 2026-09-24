@@ -1,0 +1,49 @@
+# Current corpus (R710)
+
+`linear_a_current.json` is the Linear A corpus with every adopted correction applied. It is **derived**:
+`analysis/r710_current_corpus.py` regenerates it byte for byte from the frozen baseline
+(`data/lineara.xyz/inscriptions.json`) and the committed overlays. It never replaces the baseline:
+- every round up to R709 stays reproducible on the baseline;
+- **new work should read this file**.
+
+| Class | What changed | Source |
+|---|---|---|
+| M | support metadata of 53 records (e.g. the Zakros tablets ZA 1–33 were tagged "Stone vessel") | R654 `METADATA_CHANGES` |
+| D | HT 119 line 2: 67 → 68 | R654 decision R617-HT119 (edition-anchored) |
+| A | 69 illegible signs that the digital transcription had turned into word dividers | R709 part A (GORILA / Younger notation) |
+| B | erased text removed (HT 115a, ARKH 1b, ARKH 3a, ZA 21b, HT 86b); ZA Wc 2's duplicated text made one flagged token | R709 part B |
+| B2 | HT 24a's MA+RU wool monogram no longer split into the "words" KI-MA-RU / MA-RU-ME | R709 part B2 |
+| C | sign labels `*904` → `*319`, `*560` → `*559` (the stored glyphs are A319 / A559) | R709 part C |
+| H | damage recorded only in the glyph field made explicit in the transliteration of 711 syllabic tokens | R709 part D census |
+
+For class A:
+- Two adjoining word fragments become one damaged word, e.g. `A-DU-[?]-ZA` for the old `A-DU | ZA`.
+- A fragment on one side only becomes `X-[?]` or `[?]-Y`.
+- With no fragment, the divider becomes `[?]`.
+
+**Damage conventions in `transliteratedWords`:**
+- `[?]`: an illegible or lost sign inside or beside a word.
+- `]` at the start of a token: the text is broken before the word, which may have lost its beginning.
+- `[` at the end: broken after the word, which may have lost its end.
+- These markers are added to syllabic tokens only. Numerals, logograms and fractions keep their damage in the glyph
+  field (`words`), as before.
+
+A token with any of `[`, `]` or `?` is not a clean word. The glyph field keeps its lacuna characters, so the standard
+damage filter (R687/R692/R698) behaves exactly as on the baseline.
+
+**Record annotations:** every changed or annotated record has an `r710` key:
+- `corrections`: the classes applied to it;
+- `open_variants`: R654 decisions left open, with the baseline reading, the alternative and the source; **recorded,
+  not applied**;
+- `flags`: e.g. MI Zb 3, whose attribution to Cypro-Minoan (Donnelly 2026) is recorded, not applied; ZA Wc 2's
+  undecided word division and contested last sign.
+
+**Files:**
+- `changelog.tsv`: one row per change (record, class, locus, before, after, source).
+- `manifest.json`: the hashes of the inputs and outputs.
+
+**Not included:**
+- RILA-S1, for lack of a lawfully obtained copy;
+- readings from the 2026 conference volume that the printed edition does not support.
+
+The layer adds no reading, value or identification beyond the listed, individually sourced corrections.

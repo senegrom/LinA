@@ -865,5 +865,20 @@ rounds should sort such sets, or pin PYTHONHASHSEED, before drawing.
     the other roundels, p ≈ 0.03. It was found post hoc, so it stays a lead.
   - Hogan's most connected nodes are candidates for transaction terms.
 
+## 10. A current corpus (R710)
+
+The corrections of R654, R708 and R709 have so far lived as overlays. R710 materialises them once as a derived
+layer, `data/corpus_current/linear_a_current.json`, with a change log and a manifest of hashes. The frozen
+baseline is untouched and remains the input of every round up to R709. New work reads the current layer. The layer
+contains:
+- 53 metadata fixes;
+- the edition-anchored HT 119 reading;
+- the 69 repaired illegible signs;
+- the erasures, the HT 24a monogram and the two sign labels;
+- damage that the glyph field recorded but the transliteration hid (711 syllabic tokens), now written explicitly.
+
+Everything still disputed is carried as an annotation rather than applied: the open R654 variants, ZA Wc 2's word
+division, and the Cypro-Minoan attribution of MI Zb 3.
+
 *Nothing in this document assigns a value to a sign, promotes a reading, or
 bears on language affiliation. Its claims are about instruments.*

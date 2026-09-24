@@ -1,0 +1,378 @@
+"""
+R710 -- THE CURRENT CORPUS: A DERIVED, VERSIONED LAYER WITH EVERY ADOPTED CORRECTION APPLIED
+=============================================================================================
+
+Why. The frozen baseline (data/lineara.xyz/inscriptions.json) stays the reproducibility anchor of every round, so
+corrections have so far lived only as overlays (R654, R702, R708, R709) and edition notes. This round materialises
+them once, as a derived corpus that new work can load directly: data/corpus_current/linear_a_current.json,
+with a per-record change log (data/corpus_current/changelog.tsv) and a manifest of input hashes. The baseline is not
+touched; re-running this script regenerates the layer byte for byte.
+
+What is applied (every change asserts its 'before' value):
+  M   support metadata: the 53 adopted R654 METADATA_CHANGES (incl. the Zakros tablets tagged 'Stone vessel').
+  D   the one ADOPTED, edition-anchored R654 transcription decision (HT119 line 2: 67 -> 68).
+  A   R709 illegible-sign splits (69 occurrences in 57 records): the spurious divider goes and the illegible sign
+      becomes explicit: two adjoining syllabic fragments on one line become one damaged word 'X-[?]-Y'; a fragment
+      on one side only becomes 'X-[?]' or '[?]-Y'; with no syllabic fragment the divider becomes the token '[?]'.
+  B   R709 erased text: the erased tokens of HT115a, ARKH1b, ARKH3a, ZA21b and HT86b are removed. ZA Wc 2's
+      duplicated text becomes one token 'A-TI-KA-A-DU-KO-[?]' (its last sign is [[MI]] in GORILA and the numeral 2
+      for Anastasiadou 2026; the word division is undecided) with a flag.
+  B2  R709 monogram: HT24a's KI-MA-RU / MA-RU-ME become KI + MA+RU and MA+RU+ME.
+  C   R709 sign labels: '*904' -> '*319' and '*560' -> '*559' (the stored glyphs are A319 and A559).
+  H   hidden damage made explicit: a syllabic token whose glyph carries a lacuna gets the break in its transliteration
+      (']' before, '[' after, '[?]' inside, as in the printed editions), so transliteration-only readers see what the
+      glyph field already records. Numerals, logograms and fractions keep their glyph marks only.
+Recorded, not applied (record-level 'r710' annotations): the R654 OPEN_VARIANT decisions (baseline and alternative
+readings with their sources) and the R709 flags (MI Zb 3: Cypro-Minoan attribution by Donnelly 2026).
+Not included: RILA-S1 (no lawful copy), readings from the 2026 volume that the printed edition does not support.
+
+Claim ceiling. A data layer. It adds no reading, value or identification beyond the listed, individually sourced
+corrections. Standard library only; deterministic.
+"""
+from __future__ import annotations
+
+import collections
+import copy
+import hashlib
+import importlib.util
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+BASELINE = ROOT / "data" / "lineara.xyz" / "inscriptions.json"
+OUT_DIR = ROOT / "data" / "corpus_current"
+OUT_JSON = OUT_DIR / "linear_a_current.json"
+OUT_LOG = OUT_DIR / "changelog.tsv"
+OUT_MANIFEST = OUT_DIR / "manifest.json"
+OUT_RESULTS = ROOT / "analysis" / "r710_current_corpus_results.txt"
+R709_JSON = ROOT / "reports" / "r709" / "plate_collation_errata.json"
+LACUNA = "\U0001076B"
+DIVIDER = "\U00010101"
+SIGN = re.compile(r"^(?:[A-Z]+[AEIOU][₂₃]?|[AEIOU][₂₃]?|\*\d+[A-Z]?)$")
+LABEL_FIXES = {"*904": "*319", "*560": "*559"}
+FLAGS = {"MIZb3": ["attribution_disputed: read as Cypro-Minoan CM 023-082 by Donnelly (Salgarella & Petrakis 2026, "
+                   "71-72); listed as doubtful (D 9) in RILA-S1"],
+         "ZAWc2": ["segmentation_uncertain", "final_sign_contested: [[MI]] (GORILA II 98) vs numeral 2 (Anastasiadou "
+                   "2026, 37-41, after Perna 1994)"]}
+
+
+def _load(name: str, rel: str):
+    spec = importlib.util.spec_from_file_location(name, ROOT / rel)
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules[name] = mod
+    spec.loader.exec_module(mod)
+    return mod
+
+
+r654d = _load("r654_consensus_translation_data", "analysis/r654_consensus_translation_data.py")
+r709 = _load("r709_for_r710", "analysis/r709_plate_collation_errata.py")
+
+_out: list[str] = []
+
+
+def w(line: str = "") -> None:
+    _out.append(line)
+    print(line)
+
+
+def sha256(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def is_syllabic(tok: str) -> bool:
+    return bool(tok) and all(p and SIGN.match(p) for p in tok.split("-"))
+
+
+class Log:
+    def __init__(self):
+        self.rows = []
+        self.by_rec = collections.defaultdict(list)
+
+    def add(self, rid, cid, kind, locus, before, after, ref):
+        self.rows.append((rid, cid, kind, str(locus), before, after, ref))
+        if cid not in self.by_rec[rid]:
+            self.by_rec[rid].append(cid)
+
+
+# ----------------------------------------------------------------------------
+# M, D
+# ----------------------------------------------------------------------------
+
+def apply_metadata(corpus, log):
+    for rid, (before, after, reason) in sorted(r654d.METADATA_CHANGES.items()):
+        rec = corpus.get(rid)
+        if rec is None:
+            continue
+        if rec.get("support") != before:
+            raise AssertionError(f"M {rid}: support {rec.get('support')!r} != {before!r}")
+        rec["support"] = after
+        log.add(rid, "M", "support_metadata", "support", before, after, f"R654 METADATA_CHANGES ({reason})")
+
+
+def apply_adopted_decisions(corpus, log):
+    n = 0
+    for d in r654d.DECISIONS:
+        if d.decision_class != "ADOPTED" or not d.status.startswith("EDITION_ANCHORED"):
+            continue
+        rec = corpus[d.record_id]
+        tw = rec["transliteratedWords"]
+        m = re.match(r"line (\d+)", d.locus)
+        line_no = int(m.group(1)) if m else None
+        line, hits = 1, []
+        for i, t in enumerate(tw):
+            if t == "\n":
+                line += 1
+                continue
+            if t == d.baseline and (line_no is None or line == line_no):
+                hits.append(i)
+        if len(hits) != 1:
+            raise AssertionError(f"D {d.decision_id}: {len(hits)} candidate tokens for {d.baseline!r} at {d.locus}")
+        tw[hits[0]] = d.selected
+        log.add(d.record_id, "D", "adopted_reading", f"{d.locus} (token {hits[0]})", d.baseline, d.selected,
+                f"R654 {d.decision_id} ({d.status}; {d.source})")
+        n += 1
+    return n
+
+
+def open_variants():
+    out = collections.defaultdict(list)
+    for d in r654d.DECISIONS:
+        if d.decision_class == "OPEN_VARIANT":
+            out[d.record_id].append({"locus": d.locus, "baseline": d.baseline, "alternative": d.alternative,
+                                     "status": d.status, "source": d.source})
+    return out
+
+
+# ----------------------------------------------------------------------------
+# A: illegible-sign splits (computed on the baseline, applied per record in one pass)
+# ----------------------------------------------------------------------------
+
+def apply_splits(corpus, splits, log):
+    by_rec = collections.defaultdict(list)
+    for s in splits:
+        by_rec[s["record"]].append(s)
+    for rid, occ in sorted(by_rec.items()):
+        rec = corpus[rid]
+        tw, gw = list(rec["transliteratedWords"]), list(rec["words"])
+        drop, repl = set(), {}
+        for s in occ:
+            d = s["divider_index"]
+            if tw[d] != DIVIDER:
+                raise AssertionError(f"A {rid}: token {d} is not a divider")
+            frag = {f["side"]: f["index"] for f in s["fragments"]}
+            L, R = frag.get("left"), frag.get("right")
+            if L is not None and R is not None and L == d - 1 and R == d + 1:
+                repl[L] = (f"{tw[L]}-[?]-{tw[R]}", gw[L] + gw[R])
+                drop.update({d, R})
+                how = "merged"
+            elif L is not None or R is not None:
+                if L is not None:
+                    repl[L] = (tw[L] + "-[?]", gw[L])
+                if R is not None:
+                    repl[R] = ("[?]-" + tw[R], gw[R])
+                drop.add(d)
+                how = "marked"
+            else:
+                repl[d] = ("[?]", LACUNA)
+                how = "divider->[?]"
+            before = " | ".join(tw[i] for i in (L, d, R) if i is not None).replace(DIVIDER, "DIVIDER")
+            after = " ".join(repl[i][0] for i in sorted(repl) if i in (L, d, R))
+            log.add(rid, "A", f"illegible_sign_split ({how})", f"divider token {d}", before, after,
+                    "R709 part A (GORILA / Younger one-illegible-sign notation)")
+        new_tw, new_gw = [], []
+        for i, (t, g) in enumerate(zip(tw, gw)):
+            if i in drop:
+                continue
+            if i in repl:
+                t, g = repl[i]
+            new_tw.append(t)
+            new_gw.append(g)
+        rec["transliteratedWords"], rec["words"] = new_tw, new_gw
+
+
+# ----------------------------------------------------------------------------
+# B, B2, C
+# ----------------------------------------------------------------------------
+
+def apply_erasures(corpus, log):
+    for rid, spec in r709.ERASED_OVERLAY.items():
+        rec = corpus[rid]
+        tw, gw = rec["transliteratedWords"], rec["words"]
+        for i, tok in spec["delete"]:
+            if tw[i] != tok:
+                raise AssertionError(f"B {rid}[{i}]: {tw[i]!r} != {tok!r}")
+        drop = {i for i, _ in spec["delete"]}
+        if rid == "ZAWc2":
+            g = gw[0]
+            keep_tw, keep_gw = ["A-TI-KA-A-DU-KO-[?]"], [g[:-1] + LACUNA]
+            log.add(rid, "B", "duplicate_and_contested_sign", "tokens 0-2",
+                    "A-TI-KA-A-DU-KO-MI / A-TI-KA-A-DU-KO-MI", keep_tw[0], spec["ref"])
+        else:
+            keep_tw, keep_gw = [], []
+            removed = [tw[i].replace(DIVIDER, "DIVIDER") for i in sorted(drop) if tw[i] != "\n"]
+            log.add(rid, "B", "erased_text_removed", f"tokens {sorted(drop)}", " ".join(removed), "", spec["ref"])
+        first = min(drop)
+        rec["transliteratedWords"] = [t for i, t in enumerate(tw) if i < first and i not in drop] + keep_tw + \
+                                     [t for i, t in enumerate(tw) if i > first and i not in drop]
+        rec["words"] = [g for i, g in enumerate(gw) if i < first and i not in drop] + keep_gw + \
+                       [g for i, g in enumerate(gw) if i > first and i not in drop]
+
+
+def apply_monograms(corpus, log):
+    new, mlog = r709.apply_logogram_overlay(corpus)
+    for e in mlog:
+        corpus[e["record"]] = new[e["record"]]
+        for before, after in e["replaced"]:
+            log.add(e["record"], "B2", "monogram_not_syllables", "HT24a", before, after, e["ref"])
+
+
+def apply_label_fixes(corpus, log):
+    n = 0
+    for rid, rec in corpus.items():
+        tw = rec.get("transliteratedWords") or []
+        for i, t in enumerate(tw):
+            parts = re.split(r"([-+])", t)
+            if any(p in LABEL_FIXES for p in parts):
+                new = "".join(LABEL_FIXES.get(p, p) for p in parts)
+                log.add(rid, "C", "sign_label", f"token {i}", t, new, "R709 part C (label contradicts stored glyph)")
+                tw[i] = new
+                n += 1
+    return n
+
+
+# ----------------------------------------------------------------------------
+# H: hidden damage made explicit (syllabic tokens only)
+# ----------------------------------------------------------------------------
+
+def mark_damage(tok: str, glyph: str) -> str | None:
+    if LACUNA not in glyph or any(c in tok for c in "[]?") or not is_syllabic(tok):
+        return None
+    parts = tok.split("-")
+    body = glyph.strip(LACUNA)
+    lead, trail = glyph.startswith(LACUNA), glyph.endswith(LACUNA)
+    inner_positions = []
+    if LACUNA in body:
+        chars = [c for c in body if c != LACUNA]
+        if len(chars) == len(parts):
+            k = 0
+            for c in body:
+                if c == LACUNA:
+                    if k not in inner_positions:
+                        inner_positions.append(k)
+                else:
+                    k += 1
+        else:
+            inner_positions = [len(parts)]
+    out = []
+    for k, p in enumerate(parts):
+        if k in inner_positions and 0 < k:
+            out.append("[?]")
+        out.append(p)
+    if len(parts) in inner_positions:
+        out.append("[?]")
+    s = "-".join(out)
+    return ("]" if lead else "") + s + ("[" if trail else "")
+
+
+def apply_hidden_damage(corpus, log):
+    n = 0
+    for rid, rec in corpus.items():
+        tw, gw = rec.get("transliteratedWords") or [], rec.get("words") or []
+        if len(tw) != len(gw):
+            continue
+        for i, (t, g) in enumerate(zip(tw, gw)):
+            new = mark_damage(t, g)
+            if new and new != t:
+                log.add(rid, "H", "hidden_damage_explicit", f"token {i}", t, new, "glyph field lacuna")
+                tw[i] = new
+                n += 1
+    return n
+
+
+# ----------------------------------------------------------------------------
+
+def build():
+    base = json.loads(BASELINE.read_text(encoding="utf-8"))
+    corpus = copy.deepcopy(base)
+    log = Log()
+    splits = r709.detect_splits(base)
+    split_recs = {s["record"] for s in splits}
+    if split_recs & (set(r709.ERASED_OVERLAY) | set(r709.LOGOGRAM_OVERLAY)):
+        raise AssertionError("A and B/B2 touch the same record; token indices would need composition")
+    apply_metadata(corpus, log)
+    n_dec = apply_adopted_decisions(corpus, log)
+    apply_splits(corpus, splits, log)
+    apply_erasures(corpus, log)
+    apply_monograms(corpus, log)
+    n_lab = apply_label_fixes(corpus, log)
+    n_hid = apply_hidden_damage(corpus, log)
+    variants = open_variants()
+    for rid in sorted(set(log.by_rec) | set(variants) | set(FLAGS)):
+        if rid not in corpus:
+            continue
+        ann = {}
+        if log.by_rec.get(rid):
+            ann["corrections"] = log.by_rec[rid]
+        if variants.get(rid):
+            ann["open_variants"] = variants[rid]
+        if FLAGS.get(rid):
+            ann["flags"] = FLAGS[rid]
+        corpus[rid]["r710"] = ann
+    return base, corpus, log, splits, n_dec, n_lab, n_hid, variants
+
+
+def main():
+    w("=" * 78)
+    w("R710 -- THE CURRENT CORPUS: A DERIVED LAYER WITH EVERY ADOPTED CORRECTION APPLIED")
+    w("=" * 78)
+    base, corpus, log, splits, n_dec, n_lab, n_hid, variants = build()
+    kinds = collections.Counter(r[1] for r in log.rows)
+    changed = sorted(log.by_rec)
+    w(f"corrections: {len(log.rows)} in {len(changed)} records: " + ", ".join(f"{k} {v}" for k, v in sorted(kinds.items())))
+    w(f"  M support metadata {kinds['M']}; D adopted readings {n_dec}; A illegible-sign splits {kinds['A']} "
+      f"({len(splits)} occurrences); B erasures {kinds['B']}; B2 monograms {kinds['B2']}; C labels {n_lab}; "
+      f"H hidden damage made explicit {n_hid}")
+    w(f"annotated only: {sum(len(v) for v in variants.values())} open variants in {len(variants)} records; flags on "
+      f"{', '.join(sorted(FLAGS))}")
+    # invariance: every record without a logged correction is identical to the baseline except the annotation key
+    untouched_diff = [rid for rid in base if rid not in log.by_rec
+                      and {k: v for k, v in corpus[rid].items() if k != "r710"} != base[rid]]
+    w(f"records without a logged correction that differ from the baseline: {len(untouched_diff)}")
+    lengths = [rid for rid, rec in corpus.items() if len(base[rid].get("transliteratedWords") or []) ==
+               len(base[rid].get("words") or []) and len(rec.get("transliteratedWords") or []) != len(rec.get("words") or [])]
+    w(f"records whose token and glyph lists fell out of step: {len(lengths)}")
+    if untouched_diff or lengths:
+        raise AssertionError("invariance check failed")
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    OUT_JSON.write_text(json.dumps(corpus, ensure_ascii=False, indent=0) + "\n", encoding="utf-8", newline="\n")
+    with OUT_LOG.open("w", encoding="utf-8", newline="\n") as fh:
+        fh.write("record\tcorrection\tkind\tlocus\tbefore\tafter\tref\n")
+        for row in log.rows:
+            fh.write("\t".join(str(x).replace("\t", " ").replace("\n", "\\n") for x in row) + "\n")
+    manifest = {"round": "r710", "generator": "analysis/r710_current_corpus.py",
+                "inputs": {"baseline": sha256(BASELINE), "r709_json": sha256(R709_JSON),
+                           "r654_module": sha256(ROOT / "analysis" / "r654_consensus_translation_data.py"),
+                           "r709_module": sha256(ROOT / "analysis" / "r709_plate_collation_errata.py")},
+                "outputs": {"linear_a_current.json": sha256(OUT_JSON), "changelog.tsv": sha256(OUT_LOG)},
+                "records": len(corpus), "changed_records": len(changed), "corrections": dict(sorted(kinds.items())),
+                "open_variant_records": len(variants), "flags": FLAGS}
+    OUT_MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    w("")
+    w("Outputs:")
+    for p in (OUT_JSON, OUT_LOG, OUT_MANIFEST):
+        w(f"  {p.relative_to(ROOT).as_posix()}  sha256 {sha256(p)}")
+    OUT_RESULTS.write_text("\n".join(_out) + "\n", encoding="utf-8", newline="\n")
+    return manifest
+
+
+def load_current() -> dict:
+    """The current corpus (baseline + every adopted correction). New rounds should read this; the frozen baseline
+    stays the input of every round published before R710."""
+    return json.loads(OUT_JSON.read_text(encoding="utf-8"))
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    main()
