@@ -21,6 +21,8 @@
 
 **Edition 5.3 (2026-09-23).** Collation notes, none of value (R708). HT 95b's damaged second line was checked against the printed edition (GORILA I 154–155). It holds a single hardly legible sign without a quantity, not QA-RA₂-WA, so the registered falsifier of the QA-RA₂-WA / QE-RA₂-U lead did not fire. The lead now appears as a note on HT 86a and HT 95a. The same pages show two errors in the digital transcription, noted where they occur. The word divider in HT 95b's damaged line is an artefact of GORILA's one-illegible-sign notation. HT 86b is an erased first draft of HT 86a's opening, not an independent text. The tagged apparatus below each reading is edition 4, unchanged.
 
+**Edition 5.4 (2026-09-24).** Collation notes, none of value (R709). The digital transcription turns an illegible sign printed in square brackets into lacuna, word divider, lacuna. The divider is not in the source, and the words on either side of it may be one damaged word. This happens 69 times in 57 inscriptions, each noted where it occurs. Seven cases, covering every kind, were checked on GORILA's pages and all seven confirm it: KH 11 prints A-DU-[·]-ZA where the transcription has A-DU · ZA, and PK 1 prints SI-[·]-NE-TI where it has SI · NE-TI. Five more inscriptions carry signs printed between erasure brackets as live text: HT 115a, ARKH 1b, ARKH 3a, ZA 21b and ZA Wc 2, whose text the transcription also duplicates. Two sign labels contradict the stored glyph: *904 is A319 and *560 is A559. No reading changes. The tagged apparatus below each reading is edition 4, unchanged.
+
 **Coverage.** 1721 inscriptions; 922 name-slot renderings (54 marked †, 14 marked ‡); 55 operator lines; 574 commodity glosses; 73 libation-slot renderings; 503 opaque tokens. Closure outcomes of KU-RO documents (r527): CLOSES 10, OPEN 10, UNTESTABLE 10, NEAR-MISS 4.
 
 **Symbols.** `(opaque)` no value and no recovered function · `‹dmg›`, `<…>`, `…` damage and lacunae as in edition 4 · `·` the scribe's word divider · `~1/4?`, `JE[ed.3/4?]` weakly pinned or editorial fraction values (r507/r521). The tagged edition-4 line is kept under each reading as *apparatus*.
@@ -467,6 +469,8 @@
 > 7. TA₂ (commodity-class word) 15
 > *Arithmetic: does NOT close: total (KU-RO) 10 vs sum 6 (residual +4)*
 
+- Collation (R709; GORILA I 23 (.1)): the printed edition has A-RU-RA-[.], a word whose last sign is illegible; the apparatus offers candidates. The word divider in this transcription (A-RU-RA |) is an artefact of the one-illegible-sign notation; read A-RU-RA-[?].
+
 - Source status (ed.3): hosts 1 clean open-and-opaque residue token(s): *322-RI (the corpus's hard linguistic frontier; r646)
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
@@ -525,6 +529,8 @@
 > 7. figs 1
 > 8. QA2+[?]+PU+RE (ligature/siglum) K[ed.1/16?]
 > 9. DA-I (name) 50
+
+- Sign label (R709): the sign transcribed *560 is stored as Unicode A559 (*559); the label, not the sign, differs from the literature.
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
@@ -854,6 +860,9 @@
 > 6. PA-SA-RI-JA (name?)
 > 7. MA-RU-ME (name) RU-I-KO (name?) *560 (commodity-class word)
 
+- Collation (R709; GORILA I 43 (.1-.5 and apparatus); control: HT 117a .3, GORILA I 197): all five lines give the MA+RU monogram as one sign in the commodity column (the sign the transcription itself stores as A559, labelled *560, in .5), with KI written after it in .1 (apparatus: 'inscrit apres') and ME beside it in .2-.4; the transcription splits the same sign into the syllables MA-RU four times (KI-MA-RU, MA-RU-ME x3). The textile chapter of the 2026 volume (pp. 122, 131, after Del Freo 2020) reads HT 24a the same way. Control: HT 117a .3 prints MA-RU as two separate syllabograms followed by 1 in a list of names, so that MA-RU stays a word. Not syllabic words: KI-MA-RU = KI MA+RU; MA-RU-ME = MA+RU+ME; MA-RU-ME = MA+RU+ME; MA-RU-ME = MA+RU+ME.
+- Sign label (R709): the sign transcribed *560 is stored as Unicode A559 (*559); the label, not the sign, differs from the literature.
+
 - Source status (ed.3): in the SigLA source-divergence catalogue (word-level; r635/r637)
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
@@ -1059,6 +1068,8 @@
 > 8. wine · grain · SA (commodity-class word) 4
 > 9. RE (commodity-class word) 40
 
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
+
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
 ```
@@ -1163,6 +1174,8 @@
 > 7. A-RE-DA-I (name) 2
 > 8. KA-DU-MA-NE (name) 1
 
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
+
 - Source status (ed.3): in the SigLA source-divergence catalogue (word-level; r635/r637)
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
@@ -1237,6 +1250,8 @@
 > 9. *815 (vessel-class head) 400
 > 10. *815-SU-PA₃-RA (vessel-class head) 300
 > 11. *815-PA-TA-QE (vessel-class head) 3000
+
+- Collation (R709; GORILA I 59 (.1)): the printed edition has [.]-TI-SA, a word whose first sign is illegible. The word divider in this transcription (| TI-SA) is an artefact of the one-illegible-sign notation; read [?]-TI-SA.
 
 - Source status (ed.3): in the SigLA source-divergence catalogue (word-level; r635/r637)
 
@@ -1421,6 +1436,8 @@
 > 9. KA-KI (name) 11
 > 10. A (opaque) 15
 > 11. · QE (opaque) 17
+
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
 
 - Source status (ed.3): in the SigLA source-divergence catalogue (word-level; r635/r637)
 
@@ -1699,6 +1716,8 @@
 > 10. · KU (opaque) ~1/4?
 > 11. KU (opaque) ~1/4?
 
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
+
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
 ```
@@ -1824,6 +1843,7 @@
 > 21. <...>
 
 - ‡ TA-NA-TI opens the Linear B name ta-na-ti at stem level (R696: one of 8 such matches of which ~6 are expected by chance; not an identification)
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
 
 - Source status (ed.3): in the SigLA source-divergence catalogue (word-level; r635/r637)
 
@@ -2336,6 +2356,8 @@
 > 20. <...>
 > 21. <...>
 
+- Collation (R709): 2 word dividers stand where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
+
 - Source status (ed.3): in the SigLA source-divergence catalogue (word-level; r635/r637)
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
@@ -2485,6 +2507,8 @@
 > 2. 4
 > 3. <...>
 
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
+
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
 ```
@@ -2544,6 +2568,8 @@
 **Reading.** Personnel muster (2 lines).
 > 1. SI-VIR+[?] (ligature/siglum) · <...>
 > 2. <...>
+
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
@@ -2623,6 +2649,8 @@
 > 6. KU-NI (name)
 > 7. ZU (opaque) 3
 > 8. <...>
+
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
@@ -2847,6 +2875,7 @@
 > 7. A-RA (name) · A-TU (name) 1
 
 - ‡ PI-TA-KE-SI opens the Linear B name pi-ta-ke-u at stem level (R696: one of 8 such matches of which ~6 are expected by chance; not an identification)
+- Collation (R709; GORILA I 137 (.5)): the printed edition has A-RA-[.]-A-TU; the apparatus allows A-RA-[.] and A-TU as two words and says the third sign is no longer identifiable. The word divider in this transcription (A-RA | A-TU) is an artefact of the one-illegible-sign notation; read A-RA-[?]-A-TU (or A-RA-[?] | A-TU).
 
 - Source status (ed.3): in the SigLA source-divergence catalogue (word-level; r635/r637)
 
@@ -3122,6 +3151,8 @@
 > 10. *21F-TU (opaque) · 1
 > *Arithmetic: CLOSES: total (KU-RO) 5 = entry sum (local model, 5 addend(s))*
 
+- Collation (R709): 2 word dividers stand where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
+
 - Source status (ed.3): DE-ME-TE is a contested transcription: SigLA reads RA-DE-ME-TE (ending-invariant; the corpus's one Demeter-shaped string carries this flag) (r635/r637)
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
@@ -3275,6 +3306,8 @@
 > 12. DE (opaque) ·
 > 13. (blank)
 > 14. 3 A (opaque) 5 <...>
+
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
 
 - Source status (ed.3): in the SigLA source-divergence catalogue (word-level; r635/r637)
 
@@ -3594,6 +3627,8 @@
 > 6. (blank)
 > 7. 8 SI (opaque) 3 <...>
 
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
+
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
 ```
@@ -3642,6 +3677,8 @@
 > 6. · RA₂-TI (name) 10
 > 7. JU (opaque)
 > 8. <...>
+
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
 
 - Source status (ed.3): in the SigLA source-divergence catalogue (word-level; r635/r637)
 
@@ -3921,6 +3958,7 @@
 > 11. <...>
 
 - ‡ PA-RA-NE opens the Linear B name pa-ra-ne at stem level (R696: one of 8 such matches of which ~6 are expected by chance; not an identification)
+- Collation (R709; GORILA I 189 (.2, .6, .7; '.1-9 Palimpseste')): *301-U-RA (.2), RI-SU-MA with vestiges (.6) and SU 2 with a fraction and vestiges (.7) are printed between erasure brackets on a palimpsest face. Not live text: *301-U-RA, RI-SU-MA, SU, 2, ¹⁄₅.
 
 - Source status (ed.3): SigLA's A718 row diverges from the unvalued quadruple 1/5-sign cluster -- fraction-SIGN divergence, arithmetic impact zero (r639)
 
@@ -4249,6 +4287,8 @@
 > 19. KU-DA (name) 1
 > *Arithmetic: does NOT close: total (KU-RO) 31 vs sum 22 (residual +9)*
 
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
+
 - Source status (ed.3): in the SigLA source-divergence catalogue (word-level; r635/r637)
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
@@ -4455,6 +4495,8 @@
 > 9. 2
 > 10. <...>
 
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
+
 - Source status (ed.3): in the SigLA source-divergence catalogue (word-level; r635/r637)
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
@@ -4593,6 +4635,8 @@
 > 3. RU (opaque) · <...> grain(+KU) 6
 > 4. <...>
 
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
+
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
 ```
@@ -4726,6 +4770,8 @@
 > 4. <...>
 > 5. <...>
 
+- Sign label (R709): the sign transcribed *904 is stored as Unicode A319 (*319); the label, not the sign, differs from the literature.
+
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
 ```
@@ -4784,6 +4830,8 @@
 > 1. <...>
 > 2. · TA-NE (name?)
 > 3. 2
+
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
@@ -4891,6 +4939,8 @@
 > 15. oil(+U) 2
 > 16. KA-PA (name) 1/2
 > 17. oil(+U) 6 1/2
+
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
 
 - Source status (ed.3): in the SigLA source-divergence catalogue (word-level; r635/r637)
 
@@ -5267,6 +5317,8 @@
 
 **Reading.** Unclassifiable (empty/fragmentary/opaque).
 > <...> · <...>
+
+- Collation (R709): a word divider stands where the source transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
@@ -16883,6 +16935,8 @@
 **Reading.** Cult/libation inscription.
 > · TU-SE-SU-KI (dedicant name?)
 
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
+
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
 ```
@@ -16978,6 +17032,8 @@
 **Reading.** Cult/libation inscription.
 > A-JU (dedicant name?) · NA-MA-MA-TI-TI-*904 (opaque)
 
+- Sign label (R709): the sign transcribed *904 is stored as Unicode A319 (*319); the label, not the sign, differs from the literature.
+
 - Source status (ed.3): in the SigLA source-divergence catalogue (word-level; r635/r637)
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
@@ -16996,6 +17052,8 @@
 > 3. *904 (commodity-class word) 2 ~1/4?
 > 4. *904 (commodity-class word) 3 ~3/8?
 > 5. TA-JA (dedicant name?) K[ed.1/16?]
+
+- Sign label (R709): the sign transcribed *904 is stored as Unicode A319 (*319); the label, not the sign, differs from the literature.
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
@@ -17301,6 +17359,8 @@
 > 12. B+L6[fraction]‹dmg›
 > 13. <...>
 
+- Collation (R709): 2 word dividers stand where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
+
 - Source status (ed.3): in the SigLA source-divergence catalogue (word-level; r635/r637)
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
@@ -17455,6 +17515,8 @@
 > 11. A-TA-*350 (opaque) *301 (classifier) 1
 > 12. *306 (classifier) 1
 > 13. SI-CYPERUS{commodity-slot} K+L2[fraction]
+
+- Collation (R709; GORILA III 39 (.1; photograph and drawing 38)): the printed edition has one word with one illegible sign between DU and ZA (A-DU-[.]-ZA); the apparatus names a candidate for the illegible sign as possible (Davis 2026, appendix, and Younger read RE). The word divider in this transcription (A-DU | ZA) is an artefact of the one-illegible-sign notation; read A-DU-[?]-ZA.
 
 - Source status (ed.3): in the SigLA source-divergence catalogue (word-level; r635/r637)
 
@@ -18130,6 +18192,8 @@
 > 2. WI+ZE[ (ligature/siglum) ‹dmg›
 > 3. <...>
 
+- Sign label (R709): the sign transcribed *560 is stored as Unicode A559 (*559); the label, not the sign, differs from the literature.
+
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
 ```
@@ -18246,6 +18310,8 @@
 > 4. QE (opaque) ·
 > 5. (blank)
 > 6. 1 ——(rule) ——(rule)
+
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
@@ -19035,6 +19101,8 @@
 > 4. <...>
 > 5. <...>
 
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
+
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
 ```
@@ -19062,6 +19130,8 @@
 > 10. *401+RU (vessel class) K[ed.1/16?]
 > 11. *401+RO (vessel class)
 > 12. <...>
+
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
@@ -21001,6 +21071,8 @@
 > 12. E-*82 (opaque) 50
 > 13. KA-DI (name) 3
 
+- Collation (R709): 2 word dividers stand where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
+
 - Source status (ed.3): in the SigLA source-divergence catalogue (word-level; r635/r637)
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
@@ -21234,6 +21306,8 @@
 > 6. A-TA-NA (name) · <...> QI+SI (ligature/siglum) 2
 > 7. · MA-JU (name) *22F (livestock class) 2
 > 8. WI-RA-RE-MI-TE† (name) *22F (livestock class) 1
+
+- Collation (R709): 2 word dividers stand where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
@@ -21694,6 +21768,8 @@
 > 6. <...>
 > 7. ME (opaque)
 
+- Collation (R709; GORILA III 197 (.7)): ME is printed between erasure brackets. Not live text: ME.
+
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
 ```
@@ -21719,6 +21795,8 @@
 > 6. 6
 > 7. DU-JU (name?)
 > 8. *22F (livestock class) 100
+
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
@@ -22007,6 +22085,8 @@
 > 1. A-TI-KA-A-DU-KO-MI (name)
 > 2. A-TI-KA-A-DU-KO-MI (name)
 
+- Collation (R709; GORILA II 98; Anastasiadou in Salgarella & Petrakis 2026, 37-41): one inscription in two lines, printed once, with its last sign between erasure brackets ([[MI]]); the baseline carries it twice and keeps MI as a live sign. Anastasiadou (autopsy, after Perna 1994) reads that sign as the numeral 2 and calls any word division arbitrary. Under either reading MI is not a live syllabogram and the word boundaries are undecided, so the text leaves the clean word lists. Not live text: A-TI-KA-A-DU-KO-MI, A-TI-KA-A-DU-KO-MI.
+
 - Source status (ed.3): in the SigLA source-divergence catalogue (word-level; r635/r637)
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
@@ -22115,6 +22195,8 @@
 > 2. PA (opaque)
 > 3. figs 2 F+K[fraction]
 
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
+
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
 ```
@@ -22160,6 +22242,8 @@
 > 7. PA (opaque)
 > 8. 1
 > 9. <...>
+
+- Sign label (R709): the sign transcribed *560 is stored as Unicode A559 (*559); the label, not the sign, differs from the literature.
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
@@ -23153,6 +23237,8 @@
 **Reading.** Cult/libation inscription.
 > QA-*305 (opaque) ·
 
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
+
 - Source status (ed.3): hosts 1 clean open-and-opaque residue token(s): QA-*305 (the corpus's hard linguistic frontier; r646)
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
@@ -23271,6 +23357,8 @@
 **Reading.** Unclassifiable (empty/fragmentary/opaque) (2 lines).
 > 1. MA-SU-MI (name?) · <...> · NA (opaque)
 > 2. <...>
+
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
 
 - Source status (ed.3): in the SigLA source-divergence catalogue (word-level; r635/r637)
 
@@ -23557,6 +23645,8 @@
 **Reading.** Unclassifiable (empty/fragmentary/opaque).
 > <...> ·
 
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
+
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
 ```
@@ -23583,6 +23673,8 @@
 **Reading.** Cult/libation inscription (2 lines).
 > 1. TA-NU-MU-TI (dedicant name?) · [divine-title / vocative] JA-SA-SA-RA-MA
 > 2. NA (opaque) · DA-WA (dedicant name?) · DU-WA-TO (dedicant name?) · I-JA (dedicant name?)
+
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
@@ -23611,6 +23703,8 @@
 **Reading.** Cult/libation inscription.
 > · JA (opaque) · <...> · JA (opaque) · JA-WA (dedicant name?) ·
 
+- Collation (R709): 3 word dividers stand where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
+
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
 ```
@@ -23625,6 +23719,8 @@
 > 1. KE-JU-MI (dedicant name?) ·
 > 2. ——(rule)
 > 3. *118-MI-NA (opaque)
+
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
 
 - Source status (ed.3): hosts 1 clean open-and-opaque residue token(s): *118-MI-NA (the corpus's hard linguistic frontier; r646)
 
@@ -23835,6 +23931,8 @@
 **Reading.** Cult/libation inscription (2 lines).
 > 1. A-KA-NU-ZA-TI (dedicant name?) · [cult-formula word] DU-RA-RE · A-ZU-RA (dedicant name?) ·
 > 2. JA-SA-RA-A-NA-NE (dedicant name?) · WI-PI (dedicant name?) ·
+
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
 
 - Source status (ed.3): in the SigLA source-divergence catalogue (word-level; r635/r637)
 
@@ -24055,6 +24153,8 @@
 > 18. MA-TE-TI (name) 1
 > 19. MA-KA-I-TA† (name) 1
 
+- Collation (R709; GORILA I 281 (.1)): the printed edition has SI-[.]-NE-TI, one word followed by its quantity. The word divider in this transcription (SI | NE-TI) is an artefact of the one-illegible-sign notation; read SI-[?]-NE-TI.
+
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
 ```
@@ -24142,6 +24242,8 @@
 > 1. <...>
 > 2. JA-U-PA-MA-I-DA (dedicant name?) · DI (commodity-class word)
 
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
+
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
 ```
@@ -24171,6 +24273,8 @@
 > 2. · RE (commodity-class word) · PI-TE-RI (dedicant name?) · A-KO-A-NE (dedicant name?) · [divine-title / vocative] A
 > 3. [divine-title / vocative] SA-SA-RA-ME · [predicate-word] U-NA-RU-KA-NA-TI ·
 > 4. [petition-word] I-PI-NA-MI-NA [closing-word] SI-RU · <...> · [cult-formula word] I-NA-JA-PA-QA
+
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
@@ -24251,6 +24355,8 @@
 
 **Reading.** Cult/libation inscription.
 > Ida(?) (place) · ·
+
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
@@ -25031,6 +25137,8 @@
 > 1. [invocation-word] A-TA-I-*301-WA-JA · [place/dedicand-word] JA-DI-KI-TU · [divine-title / vocative] JA-SA-SA-RA-ME · [predicate-word] U-NA-KA-NA-SI · [petition-word] I-PI-NA-MA ·
 > 2. [closing-word] SI-RU-TE · [extended close] TA-NA-RA-TE-U-TI-NU · I (opaque) ·
 
+- Collation (R709): 2 word dividers stand where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
+
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
 ```
@@ -25141,6 +25249,8 @@
 > 1. NA (opaque) · DA-DA (dedicant name?) ·
 > 2. U-TI-NU (dedicant name?) · I-NA-I-DA (dedicant name?)
 
+- Collation (R709): 2 word dividers stand where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
+
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
 ```
@@ -25156,6 +25266,8 @@
 > 1. · · [divine-title / vocative] JA-SA
 > 2. [divine-title / vocative] SA-RA-ME · I-TI (dedicant name?)
 
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
+
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
 ```
@@ -25169,6 +25281,8 @@
 
 **Reading.** Cult/libation inscription.
 > · MA-I (dedicant name?)
+
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
@@ -25301,6 +25415,8 @@
 > 5. ——(rule)
 > 6. NA (opaque) 8
 
+- Collation (R709; GORILA III 5 (.4)): NA 8 is printed between erasure brackets. Not live text: NA, 8.
+
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
 ```
@@ -25357,6 +25473,8 @@
 > 11. *312 (commodity-class word) 2
 > 12. KU (opaque) 3
 
+- Collation (R709; GORILA III 9 (.3)): the first *317 2 is printed between erasure brackets (the second, later on the face, is live). Not live text: *317, 2.
+
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
 ```
@@ -25411,6 +25529,8 @@
 > 5. DE-SU (name) · *47-TE (opaque) 5
 > 6. PI-TI-NE-A (name?)
 > 7. <...>
+
+- Collation (R709): 2 word dividers stand where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
 
 - Source status (ed.3): in the SigLA source-divergence catalogue (word-level; r635/r637)
 
@@ -25754,6 +25874,8 @@
 > 2. ——(rule)
 > 3. TA-NA-MA-JE (dedicant name?)
 > 4. ——(rule)
+
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
@@ -26110,6 +26232,8 @@
 > 20. oil(+TU) 1
 > 21. ——(rule)
 
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
+
 - Source status (ed.3): in the SigLA source-divergence catalogue (word-level; r635/r637)
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
@@ -26452,6 +26576,8 @@
 **Reading.** Sealing: personal-name WHO tag.
 > TI (commodity-class word) · I-SI (name)
 
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
+
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
 ```
@@ -26537,6 +26663,8 @@
 > 1. [predicate-word] NA-SI · [petition-word] I-PI-NA-MA · I-KU-PA₃-NA-TU-NA-TE (dedicant name?)
 > 2. PI-MI-NA-TE (dedicant name?) · I-NA-JA-RE-TA (dedicant name?) · QA (opaque) ·
 
+- Collation (R709): 2 word dividers stand where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
+
 - Source status (ed.3): three editors read -NU against the baseline's -TA (I-NA-JA-RE-TA); plate collation queued (r636)
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
@@ -26573,6 +26701,8 @@
 > 5. (blank)
 > 6. (blank)
 > 7. *401+RO (vessel class) ——(rule) KA (opaque) <...>
+
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
 
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
@@ -27078,6 +27208,8 @@
 > 2. <...>
 > 3. <...>
 
+- Collation (R709): a word divider stands where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
+
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
 ```
@@ -27157,6 +27289,8 @@
 **Reading.** Cult/libation inscription.
 > TA (opaque) · WI-TE-JA-MU (dedicant name?) · U-QE-TI (dedicant name?) · [divine-title / vocative] JA-SA-SA-RA-ME · TA-NU-NI-KI-NA (dedicant name?) · NI-NU-NI (dedicant name?) · <...> · I (opaque) ·
 
+- Collation (R709): 2 word dividers stand where Younger's transcription has one or more illegible signs in square brackets. The divider is an artefact of that notation; the words on either side may be one damaged word.
+
 <details><summary>Apparatus: edition-4 evidence-tier rendering (r573/r653)</summary>
 
 ```
@@ -27207,6 +27341,8 @@
 
 **Reading.** Cult/libation inscription.
 > A (opaque) · DA-*118 (opaque)
+
+- Collation (R709; GORILA IV 168): the printed edition has one four-sign word whose second sign is illegible (A-[.]-DA-*118). The word divider in this transcription (A | DA-*118) is an artefact of the one-illegible-sign notation; read A-[?]-DA-*118.
 
 - Source status (ed.3): hosts 1 clean open-and-opaque residue token(s): DA-*118 (the corpus's hard linguistic frontier; r646)
 

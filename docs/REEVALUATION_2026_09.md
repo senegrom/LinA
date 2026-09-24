@@ -755,5 +755,115 @@ beyond what the repository already tracks:
 - **The Knossos roundel with TE** (Hallager and Weingarten 1992) is already
   in the corpus as KNWc48.
 
+## 9. Reading the plates (2026-09-24)
+
+The question this time was whether the signs can be read from the images
+themselves. Three sources were read against the digital baseline:
+GORILA's photographs, drawings and transliterations (vols. I–IV, as served by
+lineara.xyz); Younger's transcription pages, from which the baseline was
+built; and the 2026 conference volume *The Wor(l)ds of Linear A*, read in
+full. All of it was read for collation only, with hashes recorded. No page
+image, drawing or transcription was committed. R709 records what the pages
+show and re-runs every recent round that reads the word list on the
+corrected data.
+
+### 9.1 What the digital baseline gets wrong (R709)
+
+- **Illegible signs turned into word dividers.** GORILA prints one
+  illegible sign as a dot in square brackets. Younger writes `[•]`, and `•`
+  is also his word divider. The baseline therefore carries each such sign as
+  lacuna, divider, lacuna. In the transliteration the lacunae disappear and
+  the divider stays, so one damaged word becomes two fragments that look like
+  words. This happens 69 times in 57 inscriptions. Younger's pages carry the
+  bracketed mark in 56 of the 57 documents. Seven cases, covering every kind,
+  were checked on GORILA's pages and all confirm it. KH 11 prints A-DU-[·]-ZA,
+  where the baseline has A-DU | ZA. PK 1 prints SI-[·]-NE-TI, HT 87
+  A-RA-[·]-A-TU, SI Zg 1 A-[·]-DA-*118, HT 31 [·]-TI-SA and HT 11a
+  A-RU-RA-[·]. The glyph field still marks every fragment as damaged (80 of
+  80), so the programme's standard damage filter (R687, R692, R698) never
+  counted them. Any analysis that reads the transliteration alone did count
+  them. The KH 11 "A-DU" is a recipient node in the published transaction
+  network, which links Khania to Haghia Triada through that word.
+- **Erased text kept as live text.** GORILA prints signs between erasure
+  brackets that the baseline carries as ordinary words:
+  - HT 115a: *301-U-RA, RI-SU-MA and SU 2 ⅕, on a palimpsest face (GORILA I 189);
+  - ARKH 1b: NA 8 (III 5);
+  - ARKH 3a: the first *317 2 (III 9);
+  - ZA 21b: ME (III 197);
+  - HT 86b: the whole face (R708);
+  - ZA Wc 2 (II 98): its last sign, [[MI]]. Anastasiadou reads it as the
+    numeral 2 (2026 volume, pp. 37–41). The baseline also carries this text
+    twice.
+- **A monogram split into syllables.** On HT 24a GORILA prints the MA+RU
+  monogram, the wool sign, as a single sign in all five lines (I 43). The
+  baseline itself stores that sign as A559 in the last line. In the other
+  four it splits the same sign into the syllables MA-RU, which creates the
+  "words" KI-MA-RU and MA-RU-ME. The textile chapter of the 2026 volume reads
+  HT 24a the same way (pp. 122, 131). As a control, HT 117a's MA-RU is printed
+  as two syllabograms in a list of names (I 197), and it stays a word. This
+  settles, for HT 24a, the MA+RU question that the Astra review left open
+  (§6).
+- **Sign labels that contradict the stored glyph.** Every "*904" in the
+  baseline is Unicode A319 (6 tokens: HT 132, HT Zd 155, HT Zd 157+156), and
+  every "*560" is A559 (4 tokens). Davis's *319 is therefore correct.
+- **Damage hidden from the transliteration.** 1,310 of 5,938 tokens (22%)
+  carry a lacuna only in the glyph field. 411 of them read as clean syllabic
+  words of two or more signs in the transliteration.
+
+**What the errata change.** Every round from R687 to R707 that reads the
+word list was re-run on the corrected data: 17 rounds, each on the baseline
+and on the overlay, in fresh interpreters under one fixed string-hash seed.
+No verdict or outcome label changes. The one visible numerical effect is
+R705. Its weak Linear A right-edge tilt (published p = 0.08) came partly from
+artefacts: 13 of its 120 right-edge pairs go. Among them are ZA 9's fragment
+A-TA-NA against A-TA-NA-TE and A-TA-NA-JE, HT 86b's erased DI-DE against
+DI-DE-RU, and HT 24a's monogram "MA-RU" against "MA-RU-ME". With the split
+words repaired and the erased text removed, the tilt falls to p = 0.30
+(power 0.73); under the standard damage filter it falls to p = 0.42 (power
+0.60). It is UNDERPOWERED either way.
+
+R709's registered verdict is nonetheless REPRODUCTION_FAIL. Seven of the
+seventeen rounds (R692, R693, R697, R701, R704, R705, R706) do not reproduce
+their committed numbers. A post-hoc audit shows why. Each iterates a Python
+set, or a dict built from one, inside a loop that draws random numbers, so
+its permutation and surrogate draws depend on the per-process string-hash
+seed. Across three hash seeds, every label of all seven rounds equals its
+committed label, and the corrected-data labels equal the baseline labels on
+every draw. The committed numbers are therefore valid draws but cannot be
+reproduced exactly. For example, R693's unattested-surrogate p ranges over
+0.0055–0.0085 (committed 0.0075), and R692 Q3's over 0.0015–0.0025. Future
+rounds should sort such sets, or pin PYTHONHASHSEED, before drawing.
+
+### 9.2 New sources
+
+- **The Knossos ivories (KN Zg 57/58).** No public image is good enough
+  for a sign-by-sign reading. The 2026 volume (pp. 126, 129, 176)
+  corroborates the aggregates already encoded: face C carries five textile
+  logograms of the TELA family, one of them a composite TELA+KA that is
+  unattested in Linear B. The full edition is still awaited.
+- **RILA-S1** re-edits the 107 inscriptions published after 1985 (2026
+  volume, p. 30). It still needs a lawfully obtained copy.
+- **Records without a transcription.** KE 6 shows no sign. HT W 231d–f and
+  HT Wc 3023 carry seal or non-script marks. ZO Za 1 cannot be read from the
+  excavation report's photograph.
+- **The 2026 volume** edits no new document. Its divergences from the
+  baseline are resolved in R709:
+  - PK Za 12c: the glyph field keeps the lacuna that GORILA IV 38 prints.
+  - TL Za 1: -SI is a restoration.
+  - KH Wa 1002: two composite signs, which Davis reads as one word.
+  - MI Zb 3: Donnelly reads the Melos jug handle as Cypro-Minoan. This is
+    flagged, not applied.
+  - HT 16, HT 20, HT 38 and HT Wc 3019: AB 54 is read as TELA. This is noted
+    as an interpretive label.
+
+  Three of its arguments are candidates for future rounds, none adopted:
+  - Davis's affixation argument rests on Duhoux's criterion, which he gives
+    without a chance baseline. It is testable with the programme's surrogate
+    machinery.
+  - Anastasiadou's observation that every roundel with an incised numeral
+    has an A-initial word holds in the corpus: 4 of 4, against 0 of 27 on
+    the other roundels, p ≈ 0.03. It was found post hoc, so it stays a lead.
+  - Hogan's most connected nodes are candidates for transaction terms.
+
 *Nothing in this document assigns a value to a sign, promotes a reading, or
 bears on language affiliation. Its claims are about instruments.*

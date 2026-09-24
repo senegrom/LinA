@@ -57,6 +57,7 @@ R573 = ROOT / "analysis" / "r573_corpus_translation_v3.py"
 R693_TSV = ROOT / "reports" / "r693" / "shared_formants.tsv"
 R696_TSV = ROOT / "reports" / "r696" / "stem_equations.tsv"
 R708_JSON = ROOT / "reports" / "r708" / "collation.json"
+R709_JSON = ROOT / "reports" / "r709" / "plate_collation_errata.json"
 OUT_MD = ROOT / "CORPUS_TRANSLATION_2026_09.md"
 OUT_DIR = ROOT / "reports" / "r700"
 OUT_JSON = OUT_DIR / "reading_edition_ledger.json"
@@ -382,6 +383,8 @@ HEADER = """# CORPUS TRANSLATION — Reading Edition (Edition 5, September 2026)
 
 **Edition 5.3 (2026-09-23).** Collation notes, none of value (R708). HT 95b's damaged second line was checked against the printed edition (GORILA I 154–155). It holds a single hardly legible sign without a quantity, not QA-RA₂-WA, so the registered falsifier of the QA-RA₂-WA / QE-RA₂-U lead did not fire. The lead now appears as a note on HT 86a and HT 95a. The same pages show two errors in the digital transcription, noted where they occur. The word divider in HT 95b's damaged line is an artefact of GORILA's one-illegible-sign notation. HT 86b is an erased first draft of HT 86a's opening, not an independent text. The tagged apparatus below each reading is edition 4, unchanged.
 
+**Edition 5.4 (2026-09-24).** Collation notes, none of value (R709). The digital transcription turns an illegible sign printed in square brackets into lacuna, word divider, lacuna. The divider is not in the source, and the words on either side of it may be one damaged word. This happens 69 times in 57 inscriptions, each noted where it occurs. Seven cases, covering every kind, were checked on GORILA's pages and all seven confirm it: KH 11 prints A-DU-[·]-ZA where the transcription has A-DU · ZA, and PK 1 prints SI-[·]-NE-TI where it has SI · NE-TI. Five more inscriptions carry signs printed between erasure brackets as live text: HT 115a, ARKH 1b, ARKH 3a, ZA 21b and ZA Wc 2, whose text the transcription also duplicates. Two sign labels contradict the stored glyph: *904 is A319 and *560 is A559. No reading changes. The tagged apparatus below each reading is edition 4, unchanged.
+
 **Coverage.** {coverage}
 
 **Symbols.** `(opaque)` no value and no recovered function · `‹dmg›`, `<…>`, `…` damage and lacunae as in edition 4 · `·` the scribe's word divider · `~1/4?`, `JE[ed.3/4?]` weakly pinned or editorial fraction values (r507/r521). The tagged edition-4 line is kept under each reading as *apparatus*.
@@ -425,7 +428,10 @@ def main() -> dict:
     genre_counts = collections.Counter()
     closure_counts = collections.Counter()
     current_site = None
-    meta = {"collation_notes": json.loads(R708_JSON.read_text(encoding="utf-8"))["edition_notes"]}
+    notes708 = json.loads(R708_JSON.read_text(encoding="utf-8"))["edition_notes"]
+    notes709 = json.loads(R709_JSON.read_text(encoding="utf-8"))["edition_notes"]
+    meta = {"collation_notes": {k: list(notes708.get(k, [])) + list(notes709.get(k, []))
+                                for k in sorted(set(notes708) | set(notes709))}}
     for rid, rec in ed4.items():
         site = rec["header"].split("·")[0].strip() if rec["header"] else ""
         if site != current_site:
@@ -459,7 +465,7 @@ def main() -> dict:
     OUT_MD.write_text(text, encoding="utf-8", newline="\n")
     hashes = {"edition4": sha256(EDITION4), "corpus": sha256(CORPUS), "r573_source": sha256(R573),
               "r693_shared_formants": sha256(R693_TSV), "r696_stem_equations": sha256(R696_TSV),
-              "r708_collation": sha256(R708_JSON)}
+              "r708_collation": sha256(R708_JSON), "r709_collation": sha256(R709_JSON)}
     w()
     w("RENDERING STATS")
     for k, v in sorted(stats.items()):
@@ -475,7 +481,7 @@ def main() -> dict:
     w(f"Output: {OUT_MD.relative_to(ROOT).as_posix()} ({len(text.encode('utf-8'))} bytes); ledger: {OUT_JSON.relative_to(ROOT).as_posix()}")
     result = {"round": "r700", "records": len(ed4), "stats": dict(stats), "genres": dict(genre_counts), "closure": dict(closure_counts),
               "dagger_words": len(dagger), "double_dagger_words": len(ddagger), "output_bytes": len(text.encode("utf-8")),
-              "edition": "5.3", "commodity_qualifier_hedges": meta.get("qualifier_hedges", []),
+              "edition": "5.4", "commodity_qualifier_hedges": meta.get("qualifier_hedges", []),
               "output_sha256": hashlib.sha256(text.encode("utf-8")).hexdigest(), "input_hashes": hashes, "ledger": ledger}
     OUT_JSON.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     OUT_RESULTS.write_text("\n".join(_out) + "\n", encoding="utf-8")

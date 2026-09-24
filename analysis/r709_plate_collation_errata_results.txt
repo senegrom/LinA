@@ -1,0 +1,198 @@
+==============================================================================
+R709 -- READING THE PLATES: SEGMENTATION, ERASURE AND LABEL ERRATA, COLLATED AGAINST GORILA
+==============================================================================
+
+CLAIM CEILING: collation facts, bookkeeping and re-runs of existing statistics; no reading, value,
+name or affiliation. GORILA and the 2026 volume are cited by page, not redistributed.
+
+A  ILLEGIBLE-SIGN SPLITS (a word divider flanked by lacunae in the raw sign string)
+  occurrences 69 in 57 records; sign context: no_sign 7, sign_both_sides 25, sign_left 18, sign_right 19
+  glyph/text alignment succeeded for 69 of 69
+  syllabic fragments adjoining the artefact: 80 tokens (41 of >= 2 signs, 38 types, reading as words in transliteratedWords); carrying a lacuna mark in the glyph field: 80; unflagged: 0
+  Younger: 131 bracketed-bullet groups in 88 document pages (token classes final 21, initial 17, internal 12, isolated 29)
+    documents with the artefact: 57; with a bracketed bullet in Younger: 56; without: HTW231
+    bracketed bullets the baseline renders some other way: 32 documents
+  GORILA page readings (every notation class represented):
+    KH11    internal  GORILA III 39 (.1; photograph and drawing 38) 'A-DU | ZA' -> A-DU-[?]-ZA
+    PK1     internal  GORILA I 281 (.1)                          'SI | NE-TI' -> SI-[?]-NE-TI
+    HT87    internal  GORILA I 137 (.5)                          'A-RA | A-TU' -> A-RA-[?]-A-TU (or A-RA-[?] | A-TU)
+    SIZg1   internal  GORILA IV 168                              'A | DA-*118' -> A-[?]-DA-*118
+    HT31    initial   GORILA I 59 (.1)                           '| TI-SA' -> [?]-TI-SA
+    HT11a   final     GORILA I 23 (.1)                           'A-RU-RA |' -> A-RU-RA-[?]
+    HT95b   isolated  GORILA I 155 (R708 C1)                     'lacuna | lacuna' -> [?]
+
+B  ERASED TEXT KEPT LIVE (read on GORILA's pages)
+    HT115a  GORILA I 189 (.2, .6, .7; '.1-9 Palimpseste')  not live: *301-U-RA RI-SU-MA SU 2 ¹⁄₅
+    ARKH1b  GORILA III 5 (.4)                              not live: NA 8
+    ARKH3a  GORILA III 9 (.3)                              not live: *317 2
+    ZA21b   GORILA III 197 (.7)                            not live: ME
+    HT86b   GORILA I 134-135 (R708 C2)                     not live: A-KA-RU KU-NI-SU GRA+K+L 20 SA-RU 20 DI-DE
+    ZAWc2   GORILA II 98; Anastasiadou in Salgarella & Petrakis 2026, 37-41 not live: A-TI-KA-A-DU-KO-MI A-TI-KA-A-DU-KO-MI
+B2 A MONOGRAM TRANSCRIBED AS SYLLABLES (read on GORILA's pages)
+    HT24a   GORILA I 43 (.1-.5 and apparatus); control: HT 117a .3, GORILA I 197 KI-MA-RU -> KI MA+RU; MA-RU-ME -> MA+RU+ME; MA-RU-ME -> MA+RU+ME; MA-RU-ME -> MA+RU+ME
+
+C  SIGN LABELS THAT CONTRADICT THE STORED GLYPH
+    label *560   glyph A559   4 tokens in HT12, HT24a, KH43, PH3a
+    label *904   glyph A319   6 tokens in HT132, HTZd155, HTZd157+156
+
+D  THE 2026 VOLUME, NEW DOCUMENTS, HIDDEN DAMAGE
+    KH11                         RESOLVED_ERRATUM
+    PKZa12                       RESOLVED_HIDDEN_DAMAGE
+    TLZa1                        RESOLVED_RESTORATION
+    HTZd155; HTZd157+156; HT132  RESOLVED_LABEL_ERRATUM
+    HT12; HT24a; KH43; PH3a      RESOLVED_LABEL_ERRATUM
+    ZAWc2                        RESOLVED_ERRATUM
+    KHWa1002                     INTERPRETIVE_COMPOSITES
+    SYZa2                        NO_BASELINE_CHANGE
+    MIZb3                        FLAGGED
+    HT24a                        RESOLVED_ERRATUM
+    HT16; HT20; HT38; HTWc3019   NOTED
+    KN Zg 57/58 (Knossos ivories, Anetaki plot)  NOT_ADDED
+    RILA-S1 (Del Freo & Zurbach 2024)            NOT_ADDED
+    records without a transcription in the baseline CHECKED_NO_TEXT
+  hidden damage: 1310 of 5938 tokens carry a lacuna only in the glyph field; 411 of them read as clean syllabic words of >= 2 signs in transliteratedWords (lacuna at end 150, endinner 3, inner 19, start 144, startend 91, startendinner 1, startinner 3)
+
+E  RE-RUNS ON OVERLAY O1 (errata) -- own code, seeds, permutation counts and verdict rules
+  r687: reproduced=yes; labels unchanged {'verdict': 'UNDERPOWERED_OR_NULL'}; p/power values moved: 5
+      .la_full_null.la_all_L2.p_sv: 0.05609 -> 0.05099
+      .la_full_null.la_ht_only_all_L2.p_sc: 0.1374 -> 0.1343
+      .la_full_null.la_ht_only_all_L2.p_sv: 0.1492 -> 0.1396
+      .la_within_series_null.la_all_L2.p_sv: 0.0024 -> 0.0021
+      .leave_one_pair_out_worst.p_sc: 0.0006999 -> 0.0005999
+  r689: reproduced=yes; labels unchanged {'verdict': 'POSITIVE_CONTROL_FAIL'}; p/power values moved: 5
+      .la_leave_one_out.vowel.predicted: 13 -> 14
+      .post_hoc_diagnostic.enrichment_decomposition.la.nonfinal.p_freq_null: 0.07192 -> 0.07214
+      .post_hoc_diagnostic.enrichment_decomposition.la.nonfinal.base_rates.P: 0.07059 -> 0.06746
+      .post_hoc_diagnostic.enrichment_decomposition.la.pooled.p_freq_null: 0.07313 -> 0.07321
+      .post_hoc_diagnostic.enrichment_decomposition.la.pooled.base_rates.P: 0.07487 -> 0.07348
+  r690: reproduced=yes; labels unchanged {'verdict': 'ORTHOGRAPHIC_VARIATION_FAVOURED'}; p/power values moved: 0
+  r692: reproduced=NO; labels unchanged {'outcomes': '3 DETECTED'}; p/power values moved: 17
+      .q1_entry.initial.p: 0.0005999 -> 0.0004
+      .q1_entry.final.p: 0.6794 -> 0.689
+      .q1_non_entry.initial.p: 0.1082 -> 0.1022
+      .q1_non_entry.final.p: 0.9781 -> 0.9715
+      .q1_robustness_consonant_initial.initial.p: 0.0002 -> 9.999e-05
+      .q1_robustness_consonant_initial.final.p: 0.6329 -> 0.6194
+  r693: reproduced=NO; labels unchanged {'verdict': 'FORMANT_TRANSFER_SUPPORTED'}; p/power values moved: 5
+      .c1_surrogates.unattested.p: 0.007996 -> 0.002999
+      .c1_surrogates.attested_allowed.p: 0.3468 -> 0.3043
+      .c2_frequency.singleton.p: 0.0119 -> 0.007299
+      .c3_site.ht_only.p: 0.0006999 -> 0.0002
+      .c4_length.len3.p: 0.0022 -> 0.0015
+  r694: reproduced=yes; labels unchanged {'verdict': 'NO_MARKER_CLASS'}; p/power values moved: 4
+      .final_restricted.p_greater: 0.4313 -> 0.4298
+      .final_restricted.p_less: 0.9135 -> 0.916
+      .initial_restricted.p_greater: 0.4298 -> 0.4148
+      .initial_restricted.p_less: 0.917 -> 0.9135
+  r695: reproduced=yes; labels unchanged {'verdict': 'REGISTER_SUBINVENTORY_NOT_ROBUST'}; p/power values moved: 3
+      .t1_counts.p: 0.0204 -> 0.0126
+      .t2_presence.p: 0.0259 -> 0.0176
+      .t3_presence_len3to5.p: 0.164 -> 0.1033
+  r696: reproduced=yes; labels unchanged {'verdict': 'EQUATIONS_NOT_ENRICHED'}; p/power values moved: 1
+      .t2.p: 0.2374 -> 0.2429
+  r697: reproduced=NO; labels unchanged {'verdict': 'CONTROL_FAIL'}; p/power values moved: 0
+  r698: reproduced=yes; labels unchanged {'verdict': 'INDETERMINATE'}; p/power values moved: 5
+      .results.vowel_alternant_final.p_same_document_less: 0.4924 -> 0.5244
+      .results.other_final.p_same_document_greater: 0.3632 -> 0.3542
+      .results.other_final.p_same_document_less: 0.7745 -> 0.7855
+      .results.non_final.p_same_document_greater: 0.6226 -> 0.6127
+      .results.non_final.p_same_document_less: 0.5581 -> 0.5697
+  r699: reproduced=yes; labels unchanged {'verdict': 'INDETERMINATE'}; p/power values moved: 3
+      .results.entry_initial.p: 0.1723 -> 0.165
+      .results.entry_final.p: 0.06689 -> 0.07019
+      .results.non_entry_initial.p: 0.3226 -> 0.3009
+  r701: reproduced=NO; labels unchanged {'verdict': 'CONTROL_FAIL'}; p/power values moved: 5
+      .families.F1.p95: 0.03977 -> 0.04
+      .families.F1.p99: 0.0625 -> 0.05714
+      .families.F1.p: 0.001499 -> 0.0009995
+      .families.F2.p95: 0.02841 -> 0.02286
+      .families.F2.p99: 0.04545 -> 0.04571
+  r703: reproduced=yes; labels unchanged {'status': '0 DETECTED'}; p/power values moved: 6
+      .L1_roster.pairs: 1.436e+04 -> 1.353e+04
+      .L1_roster.p_corrected: 0.01323 -> 0.01109
+      .L2_architecture.p_raw: 1.98e-07 -> 2.228e-07
+      .L2_architecture.p_corrected: 0.004762 -> 0.00519
+      .L3_nasi_headings.p_raw: 0.001442 -> 0.001449
+      .L3_nasi_headings.p_corrected: 0.7582 -> 0.7389
+  r704: reproduced=NO; labels unchanged {'verdict': 'FORMANT_LINK_CALIBRATED'}; p/power values moved: 4
+      .c3.p95: 0.01136 -> 0.005714
+      .c3.p99: 0.03409 -> 0.02286
+      .c3.instrument.proposed.positional_initial: 3.864e+05 -> 3.773e+05
+      .c3.instrument.accepted.positional_initial: 1.118e+05 -> 1.111e+05
+  r705: reproduced=NO; labels unchanged {'verdict': 'UNDERPOWERED'}; p/power values moved: 7
+      .results.LA.primary.p_right: 0.07973 -> 0.3023
+      .results.LA.primary.p_left: 0.9236 -> 0.701
+      .results.LA.S1.p_right: 0.2658 -> 0.4817
+      .results.LA.S1.p_left: 0.7375 -> 0.5216
+      .results.LA.S2.p_right: 0.4784 -> 0.6545
+      .results.LA.S2.p_left: 0.5249 -> 0.3488
+  r706: reproduced=NO; labels unchanged {'labels': '0 DETECTED', 'status': 'POST_HOC_DIAGNOSTIC'}; p/power values moved: 5
+      .d2_entropy.LA name-slot types.p_less: 0.2419 -> 0.2424
+      .d2_entropy.LA name-slot types.p_greater: 0.7586 -> 0.7581
+      .d2_entropy.LA non-entry types.p_less: 0.8811 -> 0.8821
+      .d2_entropy.LA non-entry types.p_greater: 0.1194 -> 0.1184
+      .d3_power.power: 1 -> 0.9667
+  r707: reproduced=yes; labels unchanged {'verdict': 'R690_GENRE_ROBUST'}; p/power values moved: 0
+  R705 baseline          LA 936 types / 1290 tokens; right 120 left 88 rho +0.309 (null +0.193) p_right 0.0797 p_left 0.9236; power 0.775
+  R705 O1 errata         LA 900 types / 1238 tokens; right 107 left 84 rho +0.241 (null +0.191) p_right 0.3023 p_left 0.7010; power 0.725
+  R705 O2 damage filter  LA 612 types / 870 tokens; right 44 left 33 rho +0.284 (null +0.254) p_right 0.4153 p_left 0.5880; power 0.600
+  R705 O2 labels (descriptive): {'verdict': 'UNDERPOWERED'}
+E2 POST-HOC HASH-ORDER AUDIT (rounds that failed step 1; fresh interpreters, PYTHONHASHSEED 0, 1, 2)
+  r692: baseline varies with the hash seed: True; labels equal the committed labels on every draw: True; O1 labels equal the baseline's on every draw: True
+      .q3q4q6_la.entropy.null_mean_asymmetry: committed 0.001563; baseline draws -0.001021-0.001731; O1 draws -0.001353-0.0008399
+      .q3q4q6_la.entropy.p_greater: committed 0.03848; baseline draws 0.03448-0.04198; O1 draws 0.05047-0.05597
+      .q3q4q6_la.entropy.p_less: committed 0.962; baseline draws 0.9585-0.966; O1 draws 0.9445-0.95
+      .q3q4q6_la.final_restricted.null_mean: committed 0.2885; baseline draws 0.297-0.322; O1 draws 0.2865-0.299
+      .q3q4q6_la.final_restricted.p_greater: committed 0.002499; baseline draws 0.001499-0.002499; O1 draws 0.0009995-0.002999
+      .q3q4q6_la.identical_adjacent.null_mean: committed 33.54; baseline draws 33.44-33.56; O1 draws 33.18-33.21
+      .q3q4q6_la.identical_adjacent.p_greater: committed 0.2224; baseline draws 0.2069-0.2109; O1 draws 0.1829-0.1939
+      .q3q4q6_la.identical_adjacent.p_less: committed 0.8516; baseline draws 0.8506-0.8641; O1 draws 0.8676-0.8851
+  r693: baseline varies with the hash seed: True; labels equal the committed labels on every draw: True; O1 labels equal the baseline's on every draw: True
+      .c1_surrogates.attested_allowed.mean_difference: committed 0.06807; baseline draws 0.06825-0.06873; O1 draws 0.07193-0.07247
+      .c1_surrogates.attested_allowed.p: committed 0.3378; baseline draws 0.3468-0.3578; O1 draws 0.3043-0.3223
+      .c1_surrogates.unattested.mean_difference: committed 0.01107; baseline draws 0.009598-0.009645; O1 draws 0.00734-0.008123
+      .c1_surrogates.unattested.p: committed 0.007496; baseline draws 0.005497-0.008496; O1 draws 0.002999-0.003998
+  r697: baseline varies with the hash seed: True; labels equal the committed labels on every draw: True; O1 labels equal the baseline's on every draw: True
+      .surrogate.ge2_agreeing: committed 38; baseline draws 40-48; O1 draws 44-46
+      .surrogate.rate: committed 0.019; baseline draws 0.02-0.024; O1 draws 0.022-0.023
+  r701: baseline varies with the hash seed: True; labels equal the committed labels on every draw: True; O1 labels equal the baseline's on every draw: True
+      .families.F1.instrument.accepted.observed_transition: committed 2.456e+05; baseline draws 2.456e+05-2.458e+05; O1 draws 2.437e+05-2.439e+05
+      .families.F1.instrument.accepted.smoothing: committed 1.064e+05; baseline draws 1.062e+05-1.064e+05; O1 draws 1.061e+05-1.063e+05
+      .families.F1.instrument.proposed.observed_transition: committed 5.88e+05; baseline draws 5.869e+05-5.875e+05; O1 draws 5.794e+05-5.803e+05
+      .families.F1.instrument.proposed.smoothing: committed 1.232e+05; baseline draws 1.229e+05-1.231e+05; O1 draws 1.229e+05-1.231e+05
+      .families.F1.mean_difference: committed -0.005389; baseline draws -0.005403--0.005199; O1 draws -0.01049--0.00938
+      .families.F1.p: committed 0.0009995; baseline draws 0.0009995-0.001999; O1 draws 0.0009995-0.001499
+      .families.F1.p95: committed 0.03977; baseline draws 0.03977-0.04545; O1 draws 0.04-0.04
+      .families.F1.p99: committed 0.0625; baseline draws 0.0625-0.06818; O1 draws 0.05714-0.05714
+  r704: baseline varies with the hash seed: True; labels equal the committed labels on every draw: True; O1 labels equal the baseline's on every draw: True
+      .c1.curve[0].mean: committed 0.01898; baseline draws 0.01809-0.01837; O1 draws 0.01324-0.01379
+      .c1.curve[0].p05: committed -0.03409; baseline draws -0.03409--0.02841; O1 draws -0.04--0.03429
+      .c1.curve[0].p95: committed 0.06818; baseline draws 0.06818-0.07386; O1 draws 0.06286-0.06857
+      .c1.curve[0].power: committed 0.06667; baseline draws 0.05333-0.06667; O1 draws 0.07-0.08333
+      .c1.curve[10].mean: committed 0.1334; baseline draws 0.1354-0.1388; O1 draws 0.1308-0.1326
+      .c1.curve[10].p05: committed 0.07955; baseline draws 0.07955-0.08523; O1 draws 0.07429-0.08
+      .c1.curve[10].p95: committed 0.1875; baseline draws 0.1932-0.1989; O1 draws 0.1829-0.2
+      .c1.curve[10].power: committed 0.99; baseline draws 0.9733-0.9933; O1 draws 0.9867-0.9933
+  r705: baseline varies with the hash seed: True; labels equal the committed labels on every draw: True; O1 labels equal the baseline's on every draw: True
+  r706: baseline varies with the hash seed: True; labels equal the committed labels on every draw: True; O1 labels equal the baseline's on every draw: True
+
+VERDICT
+  REPRODUCTION_FAIL: r692, r693, r697, r701, r704, r705, r706
+  rule: REPRODUCTION_FAIL if any baseline re-run differs from its committed JSON; CHANGED iff any round's
+        verdict / outcome labels differ on O1; UNCHANGED otherwise. The errata stand as an overlay either way.
+
+INPUT HASHES
+  corpus: 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4
+CONSULTED (not committed)
+  GORILA I (PDF served by lineara.xyz): https://lineara.xyz/papers/GORILA-Vol1.pdf sha256 89a38b7174893b47cf250d89f9b10bab556170d367653c44389dc6966c9b01e4 pp. 23, 43, 59, 137, 189, 197, 281 (PDF 59, 79, 95, 173, 225, 233, 317)
+  GORILA II (PDF served by lineara.xyz): https://lineara.xyz/papers/GORILA-Vol2.pdf sha256 9df7234e5219a136ff8f4334f0efaab8371ea905435fc5fc3dafaeb4aec8443a pp. 98 (PDF 158)
+  GORILA III (PDF served by lineara.xyz): https://lineara.xyz/papers/GORILA-Vol3.pdf sha256 b64919651686168e38e0f86bb2c0db9535a8aad093d20e7adc0190d262757bae pp. 5, 9, 38-39, 104, 197 (PDF 30, 34, 63-64, 129, 222)
+  GORILA IV (PDF served by lineara.xyz): https://lineara.xyz/papers/GORILA-Vol4.pdf sha256 28f5e2fb42492e2b4fc043cb891470bf24e468c6c6df64bbe8e66115108b9ece pp. 37-38, 130-131, 168 (PDF 80-81, 173-174, 211)
+  Salgarella & Petrakis (eds.) 2026, The Wor(l)ds of Linear A (ASASA(RAME) 1): https://epub.lib.uoa.gr/index.php/aura/article/view/2642 sha256 339a38a0d8d2b8939110b950aa773c2ce8f7ac17207afbed5417c95149efbf2b pp. whole volume read; cited pages in the tables
+  Younger's transcription pages (lineara.xyz mirror, commentary/*.html): https://github.com/mwenge/lineara.xyz pp. every file with bracketed bullets
+
+Outputs:
+  reports/r709/plate_collation_errata.json
+  reports/r709/illegible_sign_splits.tsv
+  reports/r709/erased_text_overlay.tsv
+  reports/r709/reruns.tsv
