@@ -1,0 +1,217 @@
+==============================================================================
+R712 -- THE WHOLE-CORPUS SYNOPSIS, RECHECKED
+==============================================================================
+
+CLAIM CEILING: re-runs and re-reading of existing statistics; no reading, value, name or affiliation.
+
+CLAIMS (committed value -> current-corpus value; status)
+  C01 HOLDS           Admin entry template PN < CLASSIFIER < COMMODITY < NUMERAL is near-rigid (order-consistency C = 0.992) against a permutation null
+      source r478_admin_entry_template
+      C_hoisted                0.9925 -> 0.992       
+      C_raw                    0.9919 -> 0.9914      
+      entries                     915 -> 882         
+      p                         5e-05 -> 5e-05       
+  C02 HOLDS           The template predicts held-out entries at 99.3% (vs ~46% random)
+      source r485_predictive_validation
+      acc                        99.3 -> 99.6        
+      random                     45.7 -> 47.2        
+  C03 HOLDS_MOVED     KU-RO = total: 16/26 = 61.5% of testable sections close, one-sided damage bound up to 80%
+      source r547_damage_survivorship_audit
+      closed_pct                 61.5 -> 64          
+      testable                     26 -> 25          
+      upper_pct                    80 -> 80          
+      why: moved beyond tolerance: ['closed_pct']
+  C04 HOLDS           Exact closures: about 48% of testable KU-RO sections close exactly (residual 0)
+      source r527_arithmetic_error_typology
+      testable                     26 -> 25          
+      imperfect                    15 -> 15          
+      exact_pct                 42.31 -> 40          
+      STALE_TEXT exact_pct: the synopsis says ~48, the source says 42.31
+  C05 HOLDS_MOVED     KU-RO closure rate is FRAGILE / SMALL-N: 61.5% [40.7, 80.8] (direction secure, rate wide)
+      source r489_robustness_audit
+      point                      61.5 -> 64          
+      lo                         40.7 -> 44          
+      label              FRAGILE / SMALL-N -> FRAGILE / SMALL-N
+      why: moved beyond tolerance: ['point', 'lo']
+  C06 HOLDS           Libation pericope order-consistency C = 1.0 (robust in value, small N)
+      source r489_robustness_audit
+      C                             1 -> 1           
+      label              ROBUST-VALUE / SMALL-N -> ROBUST-VALUE / SMALL-N
+  C07 HOLDS           Entry-template C is resampling-stable: 0.992 [0.984, 0.998] (ROBUST)
+      source r489_robustness_audit
+      C                         0.992 -> 0.991       
+      lo                        0.984 -> 0.983       
+      label                    ROBUST -> ROBUST      
+  C08 HOLDS           Isolating-leaning typology: within-word MI gap 0.60 bits [0.51, 0.68] (ROBUST)
+      source r489_robustness_audit
+      gap                         0.6 -> 0.62        
+      lo                         0.51 -> 0.51        
+      label                    ROBUST -> ROBUST      
+  C09 HOLDS           Commodity-basket modularity Q = 0.21 [0.04, 0.47] is soft (FRAGILE / WIDE)
+      source r489_robustness_audit
+      Q                          0.21 -> 0.23        
+      label              FRAGILE / WIDE -> FRAGILE / WIDE
+  C10 FAILS           Coverage v3, word types: 6.5% READ / 74.8% FUNCTION / 18.7% OPAQUE
+      source r572_coverage_v3
+      types                      1237 -> 1237        
+      read                        6.5 -> 6.5         
+      func                       74.8 -> 51.8        
+      opaque                     18.7 -> 19.7        
+      why: criterion not met
+  C11 HOLDS_MOVED     Coverage v3, lexical tokens: 15.9% READ / 68.1% FUNCTION / 16.0% OPAQUE
+      source r572_coverage_v3
+      tokens                     3591 -> 3591        
+      read                       15.9 -> 14.6        
+      func                       68.1 -> 54.5        
+      opaque                       16 -> 11          
+      why: moved beyond tolerance: ['read', 'func', 'opaque']
+  C12 HOLDS           Read signs carry 85.8% of sign occurrences (41.2% of signs read)
+      source r572_coverage_v3
+      share                      85.8 -> 85.8        
+      read_signs_pct             41.2 -> 41.2        
+  C13 HOLDS_MOVED     The open-and-opaque residue is 210 tokens, 3.99% of the corpus
+      source r572_coverage_v3
+      residue                     210 -> 216         
+      residue_pct                3.99 -> 4.75        
+      why: moved beyond tolerance: ['residue_pct']
+  C14 HOLDS_MOVED     Reachable ceiling: READ + FUNCTION <= 84.5% of types / 94.0% of tokens
+      source r572_coverage_v3
+      ceiling_types_pct          84.5 -> 82.1        
+      ceiling_tokens_pct           94 -> 93.1        
+      why: moved beyond tolerance: ['ceiling_types_pct']
+  C15 HOLDS_MOVED     95.5% of everything written is formula, names and numbers
+      source r559_formulaicity_index
+      formula_pct                95.5 -> 94          
+      why: moved beyond tolerance: ['formula_pct']
+  C16 HOLDS           The corpus is diachronically flat: commodity differences are place (HT vs Khania chi2 ~148), not time (early vs late chi2 ~20, permutation p ~0.16)
+      source r458_diachronic_axis
+      place_chi2                147.9 -> 145.8       
+      time_chi2                 19.78 -> 20.29       
+      time_perm_p              0.1587 -> 0.1459      
+      label                 FLAT/null -> FLAT/null   
+  C17 HOLDS           Spelling is 75-90% standardized, with no certifiable site-localism
+      source r538_orthographic_standardization
+      m0                        0.751 -> 0.759       
+      m1                        0.807 -> 0.815       
+      cert_p                   0.9064 -> 0.9064      
+  C18 HOLDS           No grammatical-number agreement: the isolating reading passed a falsifiable agreement test
+      source r532_number_agreement_test
+      family_hits                   0 -> 0           
+      marker_bh                     0 -> 0           
+  C19 HOLDS           No vowel harmony
+      source r528_vowel_harmony_ocp
+      identity           NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band) -> NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)
+      cls                NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band) -> NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)
+      height             NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band) -> NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)
+  C20 HOLDS           No calendar
+      source r522_calendar_temporal_test
+      label                      NULL -> NULL        
+  C21 NOT_REPRODUCED  No traceable cross-document transaction flow (the archive is independent snapshots)
+      source r520_cross_document_linkage
+      label              LARGELY NULL -> LARGELY NULL
+      why: baseline rerun differs on ['label']
+  C22 HOLDS           No within-tablet entry-sort (quantity-sort rejected; commodity grouping supported)
+      source r525_entry_ordering_conventions
+      H1                     REJECTED -> REJECTED    
+      H2                    SUPPORTED -> SUPPORTED   
+      H3                 UNDETERMINED -> UNDETERMINED
+      H4                 UNDETERMINED -> UNDETERMINED
+  C23 HOLDS           Khania's tablets and roundels are parallel systems, not a receipt -> ledger pipeline
+      source r555_khania_tablet_archive
+      J                        0.0165 -> 0.0143      
+      p                        0.0005 -> 0.0005      
+  C24 HOLDS           The archive tracks documents, not individuals
+      source r558_kiro_debtor_prosopography
+      label              NO cross-document individual tracking -> NO cross-document individual tracking
+  C25 HOLDS_MOVED     The operator chancery is a Haghia Triada house practice, damage-robust (outside HT the operators are essentially absent even when damage is matched)
+      source r547_damage_survivorship_audit
+      expected                   32.4 -> 21.3        
+      observed                      2 -> 2           
+      why: moved beyond tolerance: ['expected']
+  C26 HOLDS           Commodity ladder grain > oil > wine ~ figs ~ olives > aromatics > livestock survives survivorship correction
+      source r552_survivorship_corrected_economy
+      rho_claimed               0.854 -> 0.903       
+      p_claimed               0.00536 -> 0.00208     
+  C27 HOLDS           Fractions: J = 1/2 and 1/8 are pinned by undamaged relations
+      source r507_fraction_value_tests
+      eighth                   PINNED -> PINNED      
+  C28 RUN_FAIL        The *309 family is a muster-paradigm category head
+      source r564_target_309family
+      label              MUSTER-PARADIGM CATEGORY HEAD -> ?           
+      why: the current-corpus run failed or a quantity is missing: ['label']
+  C29 HOLDS           The *815 family is a quantified vessel-class head group
+      source r565_target_815family
+      label              QUANTIFIED VESSEL-IDEOGRAM-CLASS HEAD -> QUANTIFIED VESSEL-IDEOGRAM-CLASS HEAD
+  C30 HOLDS           The sealing category tags KU / KA / RO / ZE are a non-person stratum
+      source r567_target_whotags
+      KU                 PASS(non-person volume) (p=0.0005 at m=1) -> PASS(non-person volume) (p=0.0005 at m=1)
+      KA                 PASS(non-person volume) (p=0.0005 at m=1) -> PASS(non-person volume) (p=0.0005 at m=1)
+      RO                 PASS(non-person volume) (p=0.0005 at m=1) -> PASS(non-person volume) (p=0.0005 at m=1)
+      ZE                 PASS(non-person volume) (p=0.0005 at m=1) -> PASS(non-person volume) (p=0.0005 at m=1)
+
+RUNS (source rounds; reads of other rounds' outputs)
+  r458_diachronic_axis
+  r478_admin_entry_template
+  r485_predictive_validation
+  r489_robustness_audit
+  r507_fraction_value_tests
+  r520_cross_document_linkage
+  r522_calendar_temporal_test
+  r525_entry_ordering_conventions
+  r527_arithmetic_error_typology
+  r528_vowel_harmony_ocp
+  r532_number_agreement_test
+  r538_orthographic_standardization
+  r547_damage_survivorship_audit
+  r552_survivorship_corrected_economy
+  r555_khania_tablet_archive
+  r558_kiro_debtor_prosopography
+  r559_formulaicity_index
+  r564_target_309family
+  r565_target_815family
+  r567_target_whotags
+  r572_coverage_v3
+
+VERDICT
+  SYNOPSIS_REVISED: FAILS C10; unverified C21, C28
+  HOLDS_MOVED (the synopsis carries the new value): C03, C05, C11, C13, C14, C15, C25
+  STALE_TEXT (the synopsis misquotes its source): C04
+  rule: REVISED iff any claim FAILS; UNVERIFIED_IN_PART iff otherwise any claim is NOT_REPRODUCED or RUN_FAIL;
+        HOLDS otherwise. Moved values and stale text are wording corrections, outside the verdict.
+
+POST-HOC DIAGNOSTICS (written after the verdict was scored; they do not alter it)
+  D1 coverage over the actual lexical universe, types: 80 / 641 / 244 of 965 = READ 8.3% / FUNCTION 66.4% / OPAQUE 25.3%
+  D1 coverage over the actual lexical universe, tokens: 523 / 1958 / 396 of 2877 = READ 18.2% / FUNCTION 68.1% / OPAQUE 13.8%
+     (r572's ledger divides by its hard-coded baseline denominators, 1237 types and 3591 tokens; on the
+      current corpus the damage-marked tokens leave the lexical universe, so its printed shares do not sum
+      to 100. C10's criterion, READ < 10 and FUNCTION > 60, holds on the recomputed type shares.)
+  D2 ceiling: r572 claims <= 1015 reachable types against a current universe of 965: NOT VALID on the current corpus (baseline-derived count over a hard-coded denominator)
+  D3 r520: the baseline rerun moves the committed null statistics (PN+comm+qty p 8.00e-02 -> 1.03e-01; string-hash order); the verdict is LARGELY NULL committed, LARGELY NULL on the baseline rerun and LARGELY NULL on the current corpus
+  D4 r564: 7 of the 12 *309 entries on TY2 carry glyph damage; on the current corpus the damage marks enter the transliteration, r564's parser reads them as signs, and its verdict becomes: 'the registered adjudication rule was NOT met'. The verdict rests on one tablet whose *309 entries are mostly damaged and cannot be rechecked by its own code.
+  D5 lexical universe: baseline 3591 tokens / 1237 types (19 damaged tokens dropped); current 2877 / 965 (711 dropped: the glyph-only damage R710 writes into the transliteration)
+
+NULL CLAIMS AND POSITIVE CONTROLS (R688's rule; read, not rerun): reports/r712/null_controls.tsv
+  POWER_PARTIAL   No calendar
+  MACHINERY_ONLY  No traceable cross-document transaction flow; the archive is independent snapshots
+  POWER_PARTIAL   No within-tablet entry-sort
+  POWER_PARTIAL   No grammatical-number agreement (the isolating reading passed a falsifiable number-agreement test)
+  POWER_PARTIAL   No vowel harmony
+  CONTROLLED      No receipt→ledger pipeline at Khania; its tablets and roundels are parallel systems
+  MACHINERY_ONLY  The archive tracks documents, not individuals
+  POWER_PARTIAL   The register seal is a vocabulary wall, not a people wall (one pan-Cretan naming culture across registers)
+  MACHINERY_ONLY  Diachronic flatness: no time effect once place is controlled
+  CONTROLLED      Outside Haghia Triada the operators (KU-RO etc.) are essentially absent, and this survives damage-matching
+  MACHINERY_ONLY  No certifiable orthographic site-localism
+  MACHINERY_ONLY  Textile is a null in the commodity ladder
+  POWER_PARTIAL   The other positionally-biased affix candidates (besides -TE and -JE) are phonotactic preferences, not morphemes
+  POWER_PARTIAL   Structural absences in r493 (land tenure, transaction-direction morphology, gendered/age-graded personnel, ta-ra-si-ja, deity-recipient ledgers)
+  UNCONTROLLED    (additional; ROBUST list and STATE typology) Terminal -JE's paradigm-network, uncertainty and held-out-productivity gates are all negative
+  POWER_PARTIAL   (additional; STATE/FINDINGS propose-and-test) Every specific phonetic or lexical reading of an opaque item fails a within-corpus null, including KU-RO ~ Semitic 'all'
+
+INPUT HASHES
+  baseline: 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4
+  current: 3bc21e1c619990d28a069272ca315b2d2e2ac44947bd13fce8cc3e9e752d129c
+
+Outputs:
+  reports/r712/synopsis_recheck.json
+  reports/r712/claims.tsv

@@ -1,0 +1,910 @@
+{
+  "round": "r712",
+  "fingerprint": "2c823424b8fd29945ee3bec20b4f3d43b5640165e516c3e4224cd0d88a297bab",
+  "claims": 30,
+  "sources": [
+    "r458_diachronic_axis",
+    "r478_admin_entry_template",
+    "r485_predictive_validation",
+    "r489_robustness_audit",
+    "r507_fraction_value_tests",
+    "r520_cross_document_linkage",
+    "r522_calendar_temporal_test",
+    "r525_entry_ordering_conventions",
+    "r527_arithmetic_error_typology",
+    "r528_vowel_harmony_ocp",
+    "r532_number_agreement_test",
+    "r538_orthographic_standardization",
+    "r547_damage_survivorship_audit",
+    "r552_survivorship_corrected_economy",
+    "r555_khania_tablet_archive",
+    "r558_kiro_debtor_prosopography",
+    "r559_formulaicity_index",
+    "r564_target_309family",
+    "r565_target_815family",
+    "r567_target_whotags",
+    "r572_coverage_v3"
+  ],
+  "rows": [
+    {
+      "id": "C01",
+      "claim": "Admin entry template PN < CLASSIFIER < COMMODITY < NUMERAL is near-rigid (order-consistency C = 0.992) against a permutation null",
+      "source": "r478_admin_entry_template",
+      "committed": {
+        "C_hoisted": 0.9925,
+        "C_raw": 0.9919,
+        "entries": 915.0,
+        "p": 5e-05
+      },
+      "baseline_rerun": {
+        "C_hoisted": 0.9925,
+        "C_raw": 0.9919,
+        "entries": 915.0,
+        "p": 5e-05
+      },
+      "current": {
+        "C_hoisted": 0.992,
+        "C_raw": 0.9914,
+        "entries": 882.0,
+        "p": 5e-05
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "HOLDS",
+      "why": ""
+    },
+    {
+      "id": "C02",
+      "claim": "The template predicts held-out entries at 99.3% (vs ~46% random)",
+      "source": "r485_predictive_validation",
+      "committed": {
+        "acc": 99.3,
+        "random": 45.7
+      },
+      "baseline_rerun": {
+        "acc": 99.3,
+        "random": 45.7
+      },
+      "current": {
+        "acc": 99.6,
+        "random": 47.2
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "HOLDS",
+      "why": ""
+    },
+    {
+      "id": "C03",
+      "claim": "KU-RO = total: 16/26 = 61.5% of testable sections close, one-sided damage bound up to 80%",
+      "source": "r547_damage_survivorship_audit",
+      "committed": {
+        "closed_pct": 61.5,
+        "testable": 26.0,
+        "upper_pct": 80.0
+      },
+      "baseline_rerun": {
+        "closed_pct": 61.5,
+        "testable": 26.0,
+        "upper_pct": 80.0
+      },
+      "current": {
+        "closed_pct": 64.0,
+        "testable": 25.0,
+        "upper_pct": 80.0
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "HOLDS_MOVED",
+      "why": "moved beyond tolerance: ['closed_pct']"
+    },
+    {
+      "id": "C04",
+      "claim": "Exact closures: about 48% of testable KU-RO sections close exactly (residual 0)",
+      "source": "r527_arithmetic_error_typology",
+      "committed": {
+        "testable": 26.0,
+        "imperfect": 15.0,
+        "exact_pct": 42.30769230769231
+      },
+      "baseline_rerun": {
+        "testable": 26.0,
+        "imperfect": 15.0,
+        "exact_pct": 42.30769230769231
+      },
+      "current": {
+        "testable": 25.0,
+        "imperfect": 15.0,
+        "exact_pct": 40.0
+      },
+      "run_errors": [],
+      "stale_text": {
+        "exact_pct": {
+          "synopsis": "~48",
+          "source": 42.30769230769231
+        }
+      },
+      "status": "HOLDS",
+      "why": ""
+    },
+    {
+      "id": "C05",
+      "claim": "KU-RO closure rate is FRAGILE / SMALL-N: 61.5% [40.7, 80.8] (direction secure, rate wide)",
+      "source": "r489_robustness_audit",
+      "committed": {
+        "point": 61.5,
+        "lo": 40.7,
+        "label": "FRAGILE / SMALL-N"
+      },
+      "baseline_rerun": {
+        "point": 61.5,
+        "lo": 40.7,
+        "label": "FRAGILE / SMALL-N"
+      },
+      "current": {
+        "point": 64.0,
+        "lo": 44.0,
+        "label": "FRAGILE / SMALL-N"
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "HOLDS_MOVED",
+      "why": "moved beyond tolerance: ['point', 'lo']"
+    },
+    {
+      "id": "C06",
+      "claim": "Libation pericope order-consistency C = 1.0 (robust in value, small N)",
+      "source": "r489_robustness_audit",
+      "committed": {
+        "C": 1.0,
+        "label": "ROBUST-VALUE / SMALL-N"
+      },
+      "baseline_rerun": {
+        "C": 1.0,
+        "label": "ROBUST-VALUE / SMALL-N"
+      },
+      "current": {
+        "C": 1.0,
+        "label": "ROBUST-VALUE / SMALL-N"
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "HOLDS",
+      "why": ""
+    },
+    {
+      "id": "C07",
+      "claim": "Entry-template C is resampling-stable: 0.992 [0.984, 0.998] (ROBUST)",
+      "source": "r489_robustness_audit",
+      "committed": {
+        "C": 0.992,
+        "lo": 0.984,
+        "label": "ROBUST"
+      },
+      "baseline_rerun": {
+        "C": 0.992,
+        "lo": 0.984,
+        "label": "ROBUST"
+      },
+      "current": {
+        "C": 0.991,
+        "lo": 0.983,
+        "label": "ROBUST"
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "HOLDS",
+      "why": ""
+    },
+    {
+      "id": "C08",
+      "claim": "Isolating-leaning typology: within-word MI gap 0.60 bits [0.51, 0.68] (ROBUST)",
+      "source": "r489_robustness_audit",
+      "committed": {
+        "gap": 0.6,
+        "lo": 0.51,
+        "label": "ROBUST"
+      },
+      "baseline_rerun": {
+        "gap": 0.6,
+        "lo": 0.51,
+        "label": "ROBUST"
+      },
+      "current": {
+        "gap": 0.62,
+        "lo": 0.51,
+        "label": "ROBUST"
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "HOLDS",
+      "why": ""
+    },
+    {
+      "id": "C09",
+      "claim": "Commodity-basket modularity Q = 0.21 [0.04, 0.47] is soft (FRAGILE / WIDE)",
+      "source": "r489_robustness_audit",
+      "committed": {
+        "Q": 0.21,
+        "label": "FRAGILE / WIDE"
+      },
+      "baseline_rerun": {
+        "Q": 0.21,
+        "label": "FRAGILE / WIDE"
+      },
+      "current": {
+        "Q": 0.23,
+        "label": "FRAGILE / WIDE"
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "HOLDS",
+      "why": ""
+    },
+    {
+      "id": "C10",
+      "claim": "Coverage v3, word types: 6.5% READ / 74.8% FUNCTION / 18.7% OPAQUE",
+      "source": "r572_coverage_v3",
+      "committed": {
+        "types": 1237.0,
+        "read": 6.5,
+        "func": 74.8,
+        "opaque": 18.7
+      },
+      "baseline_rerun": {
+        "types": 1237.0,
+        "read": 6.5,
+        "func": 74.8,
+        "opaque": 18.7
+      },
+      "current": {
+        "types": 1237.0,
+        "read": 6.5,
+        "func": 51.8,
+        "opaque": 19.7
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "FAILS",
+      "why": "criterion not met"
+    },
+    {
+      "id": "C11",
+      "claim": "Coverage v3, lexical tokens: 15.9% READ / 68.1% FUNCTION / 16.0% OPAQUE",
+      "source": "r572_coverage_v3",
+      "committed": {
+        "tokens": 3591.0,
+        "read": 15.9,
+        "func": 68.1,
+        "opaque": 16.0
+      },
+      "baseline_rerun": {
+        "tokens": 3591.0,
+        "read": 15.9,
+        "func": 68.1,
+        "opaque": 16.0
+      },
+      "current": {
+        "tokens": 3591.0,
+        "read": 14.6,
+        "func": 54.5,
+        "opaque": 11.0
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "HOLDS_MOVED",
+      "why": "moved beyond tolerance: ['read', 'func', 'opaque']"
+    },
+    {
+      "id": "C12",
+      "claim": "Read signs carry 85.8% of sign occurrences (41.2% of signs read)",
+      "source": "r572_coverage_v3",
+      "committed": {
+        "share": 85.8,
+        "read_signs_pct": 41.2
+      },
+      "baseline_rerun": {
+        "share": 85.8,
+        "read_signs_pct": 41.2
+      },
+      "current": {
+        "share": 85.8,
+        "read_signs_pct": 41.2
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "HOLDS",
+      "why": ""
+    },
+    {
+      "id": "C13",
+      "claim": "The open-and-opaque residue is 210 tokens, 3.99% of the corpus",
+      "source": "r572_coverage_v3",
+      "committed": {
+        "residue": 210.0,
+        "residue_pct": 3.99
+      },
+      "baseline_rerun": {
+        "residue": 210.0,
+        "residue_pct": 3.99
+      },
+      "current": {
+        "residue": 216.0,
+        "residue_pct": 4.75
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "HOLDS_MOVED",
+      "why": "moved beyond tolerance: ['residue_pct']"
+    },
+    {
+      "id": "C14",
+      "claim": "Reachable ceiling: READ + FUNCTION <= 84.5% of types / 94.0% of tokens",
+      "source": "r572_coverage_v3",
+      "committed": {
+        "ceiling_types_pct": 84.5,
+        "ceiling_tokens_pct": 94.0
+      },
+      "baseline_rerun": {
+        "ceiling_types_pct": 84.5,
+        "ceiling_tokens_pct": 94.0
+      },
+      "current": {
+        "ceiling_types_pct": 82.1,
+        "ceiling_tokens_pct": 93.1
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "HOLDS_MOVED",
+      "why": "moved beyond tolerance: ['ceiling_types_pct']"
+    },
+    {
+      "id": "C15",
+      "claim": "95.5% of everything written is formula, names and numbers",
+      "source": "r559_formulaicity_index",
+      "committed": {
+        "formula_pct": 95.5
+      },
+      "baseline_rerun": {
+        "formula_pct": 95.5
+      },
+      "current": {
+        "formula_pct": 94.0
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "HOLDS_MOVED",
+      "why": "moved beyond tolerance: ['formula_pct']"
+    },
+    {
+      "id": "C16",
+      "claim": "The corpus is diachronically flat: commodity differences are place (HT vs Khania chi2 ~148), not time (early vs late chi2 ~20, permutation p ~0.16)",
+      "source": "r458_diachronic_axis",
+      "committed": {
+        "place_chi2": 147.9,
+        "time_chi2": 19.78,
+        "time_perm_p": 0.1587,
+        "label": "FLAT/null"
+      },
+      "baseline_rerun": {
+        "place_chi2": 147.9,
+        "time_chi2": 19.78,
+        "time_perm_p": 0.1587,
+        "label": "FLAT/null"
+      },
+      "current": {
+        "place_chi2": 145.8,
+        "time_chi2": 20.29,
+        "time_perm_p": 0.1459,
+        "label": "FLAT/null"
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "HOLDS",
+      "why": ""
+    },
+    {
+      "id": "C17",
+      "claim": "Spelling is 75-90% standardized, with no certifiable site-localism",
+      "source": "r538_orthographic_standardization",
+      "committed": {
+        "m0": 0.751,
+        "m1": 0.807,
+        "cert_p": 0.9064
+      },
+      "baseline_rerun": {
+        "m0": 0.751,
+        "m1": 0.807,
+        "cert_p": 0.9064
+      },
+      "current": {
+        "m0": 0.759,
+        "m1": 0.815,
+        "cert_p": 0.9064
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "HOLDS",
+      "why": ""
+    },
+    {
+      "id": "C18",
+      "claim": "No grammatical-number agreement: the isolating reading passed a falsifiable agreement test",
+      "source": "r532_number_agreement_test",
+      "committed": {
+        "family_hits": 0.0,
+        "marker_bh": 0.0
+      },
+      "baseline_rerun": {
+        "family_hits": 0.0,
+        "marker_bh": 0.0
+      },
+      "current": {
+        "family_hits": 0.0,
+        "marker_bh": 0.0
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "HOLDS",
+      "why": ""
+    },
+    {
+      "id": "C19",
+      "claim": "No vowel harmony",
+      "source": "r528_vowel_harmony_ocp",
+      "committed": {
+        "identity": "NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)",
+        "cls": "NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)",
+        "height": "NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)"
+      },
+      "baseline_rerun": {
+        "identity": "NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)",
+        "cls": "NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)",
+        "height": "NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)"
+      },
+      "current": {
+        "identity": "NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)",
+        "cls": "NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)",
+        "height": "NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)"
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "HOLDS",
+      "why": ""
+    },
+    {
+      "id": "C20",
+      "claim": "No calendar",
+      "source": "r522_calendar_temporal_test",
+      "committed": {
+        "label": "NULL"
+      },
+      "baseline_rerun": {
+        "label": "NULL"
+      },
+      "current": {
+        "label": "NULL"
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "HOLDS",
+      "why": ""
+    },
+    {
+      "id": "C21",
+      "claim": "No traceable cross-document transaction flow (the archive is independent snapshots)",
+      "source": "r520_cross_document_linkage",
+      "committed": {
+        "label": "LARGELY NULL"
+      },
+      "baseline_rerun": {
+        "label": null
+      },
+      "current": {
+        "label": "LARGELY NULL"
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "NOT_REPRODUCED",
+      "why": "baseline rerun differs on ['label']"
+    },
+    {
+      "id": "C22",
+      "claim": "No within-tablet entry-sort (quantity-sort rejected; commodity grouping supported)",
+      "source": "r525_entry_ordering_conventions",
+      "committed": {
+        "H1": "REJECTED",
+        "H2": "SUPPORTED",
+        "H3": "UNDETERMINED",
+        "H4": "UNDETERMINED"
+      },
+      "baseline_rerun": {
+        "H1": "REJECTED",
+        "H2": "SUPPORTED",
+        "H3": "UNDETERMINED",
+        "H4": "UNDETERMINED"
+      },
+      "current": {
+        "H1": "REJECTED",
+        "H2": "SUPPORTED",
+        "H3": "UNDETERMINED",
+        "H4": "UNDETERMINED"
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "HOLDS",
+      "why": ""
+    },
+    {
+      "id": "C23",
+      "claim": "Khania's tablets and roundels are parallel systems, not a receipt -> ledger pipeline",
+      "source": "r555_khania_tablet_archive",
+      "committed": {
+        "J": 0.0165,
+        "p": 0.0005
+      },
+      "baseline_rerun": {
+        "J": 0.0165,
+        "p": 0.0005
+      },
+      "current": {
+        "J": 0.0143,
+        "p": 0.0005
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "HOLDS",
+      "why": ""
+    },
+    {
+      "id": "C24",
+      "claim": "The archive tracks documents, not individuals",
+      "source": "r558_kiro_debtor_prosopography",
+      "committed": {
+        "label": "NO cross-document individual tracking"
+      },
+      "baseline_rerun": {
+        "label": "NO cross-document individual tracking"
+      },
+      "current": {
+        "label": "NO cross-document individual tracking"
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "HOLDS",
+      "why": ""
+    },
+    {
+      "id": "C25",
+      "claim": "The operator chancery is a Haghia Triada house practice, damage-robust (outside HT the operators are essentially absent even when damage is matched)",
+      "source": "r547_damage_survivorship_audit",
+      "committed": {
+        "expected": 32.4,
+        "observed": 2.0
+      },
+      "baseline_rerun": {
+        "expected": 32.4,
+        "observed": 2.0
+      },
+      "current": {
+        "expected": 21.3,
+        "observed": 2.0
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "HOLDS_MOVED",
+      "why": "moved beyond tolerance: ['expected']"
+    },
+    {
+      "id": "C26",
+      "claim": "Commodity ladder grain > oil > wine ~ figs ~ olives > aromatics > livestock survives survivorship correction",
+      "source": "r552_survivorship_corrected_economy",
+      "committed": {
+        "rho_claimed": 0.854,
+        "p_claimed": 0.00536
+      },
+      "baseline_rerun": {
+        "rho_claimed": 0.854,
+        "p_claimed": 0.00536
+      },
+      "current": {
+        "rho_claimed": 0.903,
+        "p_claimed": 0.00208
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "HOLDS",
+      "why": ""
+    },
+    {
+      "id": "C27",
+      "claim": "Fractions: J = 1/2 and 1/8 are pinned by undamaged relations",
+      "source": "r507_fraction_value_tests",
+      "committed": {
+        "eighth": "PINNED"
+      },
+      "baseline_rerun": {
+        "eighth": "PINNED"
+      },
+      "current": {
+        "eighth": "PINNED"
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "HOLDS",
+      "why": ""
+    },
+    {
+      "id": "C28",
+      "claim": "The *309 family is a muster-paradigm category head",
+      "source": "r564_target_309family",
+      "committed": {
+        "label": "MUSTER-PARADIGM CATEGORY HEAD"
+      },
+      "baseline_rerun": {
+        "label": "MUSTER-PARADIGM CATEGORY HEAD"
+      },
+      "current": {
+        "label": null
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "RUN_FAIL",
+      "why": "the current-corpus run failed or a quantity is missing: ['label']"
+    },
+    {
+      "id": "C29",
+      "claim": "The *815 family is a quantified vessel-class head group",
+      "source": "r565_target_815family",
+      "committed": {
+        "label": "QUANTIFIED VESSEL-IDEOGRAM-CLASS HEAD"
+      },
+      "baseline_rerun": {
+        "label": "QUANTIFIED VESSEL-IDEOGRAM-CLASS HEAD"
+      },
+      "current": {
+        "label": "QUANTIFIED VESSEL-IDEOGRAM-CLASS HEAD"
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "HOLDS",
+      "why": ""
+    },
+    {
+      "id": "C30",
+      "claim": "The sealing category tags KU / KA / RO / ZE are a non-person stratum",
+      "source": "r567_target_whotags",
+      "committed": {
+        "KU": "PASS(non-person volume) (p=0.0005 at m=1)",
+        "KA": "PASS(non-person volume) (p=0.0005 at m=1)",
+        "RO": "PASS(non-person volume) (p=0.0005 at m=1)",
+        "ZE": "PASS(non-person volume) (p=0.0005 at m=1)"
+      },
+      "baseline_rerun": {
+        "KU": "PASS(non-person volume) (p=0.0005 at m=1)",
+        "KA": "PASS(non-person volume) (p=0.0005 at m=1)",
+        "RO": "PASS(non-person volume) (p=0.0005 at m=1)",
+        "ZE": "PASS(non-person volume) (p=0.0005 at m=1)"
+      },
+      "current": {
+        "KU": "PASS(non-person volume) (p=0.0005 at m=1)",
+        "KA": "PASS(non-person volume) (p=0.0005 at m=1)",
+        "RO": "PASS(non-person volume) (p=0.0005 at m=1)",
+        "ZE": "PASS(non-person volume) (p=0.0005 at m=1)"
+      },
+      "run_errors": [],
+      "stale_text": {},
+      "status": "HOLDS",
+      "why": ""
+    }
+  ],
+  "runs": {
+    "r458_diachronic_axis": {
+      "baseline_error": "",
+      "current_error": "",
+      "reads_source_rounds": [],
+      "reads_other_committed_outputs": []
+    },
+    "r478_admin_entry_template": {
+      "baseline_error": "",
+      "current_error": "",
+      "reads_source_rounds": [],
+      "reads_other_committed_outputs": []
+    },
+    "r485_predictive_validation": {
+      "baseline_error": "",
+      "current_error": "",
+      "reads_source_rounds": [],
+      "reads_other_committed_outputs": []
+    },
+    "r489_robustness_audit": {
+      "baseline_error": "",
+      "current_error": "",
+      "reads_source_rounds": [],
+      "reads_other_committed_outputs": []
+    },
+    "r507_fraction_value_tests": {
+      "baseline_error": "",
+      "current_error": "",
+      "reads_source_rounds": [],
+      "reads_other_committed_outputs": []
+    },
+    "r520_cross_document_linkage": {
+      "baseline_error": "",
+      "current_error": "",
+      "reads_source_rounds": [],
+      "reads_other_committed_outputs": []
+    },
+    "r522_calendar_temporal_test": {
+      "baseline_error": "",
+      "current_error": "",
+      "reads_source_rounds": [],
+      "reads_other_committed_outputs": []
+    },
+    "r525_entry_ordering_conventions": {
+      "baseline_error": "",
+      "current_error": "",
+      "reads_source_rounds": [],
+      "reads_other_committed_outputs": []
+    },
+    "r527_arithmetic_error_typology": {
+      "baseline_error": "",
+      "current_error": "",
+      "reads_source_rounds": [],
+      "reads_other_committed_outputs": []
+    },
+    "r528_vowel_harmony_ocp": {
+      "baseline_error": "",
+      "current_error": "",
+      "reads_source_rounds": [],
+      "reads_other_committed_outputs": []
+    },
+    "r532_number_agreement_test": {
+      "baseline_error": "",
+      "current_error": "",
+      "reads_source_rounds": [],
+      "reads_other_committed_outputs": []
+    },
+    "r538_orthographic_standardization": {
+      "baseline_error": "",
+      "current_error": "",
+      "reads_source_rounds": [],
+      "reads_other_committed_outputs": []
+    },
+    "r547_damage_survivorship_audit": {
+      "baseline_error": "",
+      "current_error": "",
+      "reads_source_rounds": [],
+      "reads_other_committed_outputs": []
+    },
+    "r552_survivorship_corrected_economy": {
+      "baseline_error": "",
+      "current_error": "",
+      "reads_source_rounds": [],
+      "reads_other_committed_outputs": []
+    },
+    "r555_khania_tablet_archive": {
+      "baseline_error": "",
+      "current_error": "",
+      "reads_source_rounds": [],
+      "reads_other_committed_outputs": []
+    },
+    "r558_kiro_debtor_prosopography": {
+      "baseline_error": "",
+      "current_error": "",
+      "reads_source_rounds": [],
+      "reads_other_committed_outputs": []
+    },
+    "r559_formulaicity_index": {
+      "baseline_error": "",
+      "current_error": "",
+      "reads_source_rounds": [],
+      "reads_other_committed_outputs": []
+    },
+    "r564_target_309family": {
+      "baseline_error": "",
+      "current_error": "",
+      "reads_source_rounds": [],
+      "reads_other_committed_outputs": []
+    },
+    "r565_target_815family": {
+      "baseline_error": "",
+      "current_error": "",
+      "reads_source_rounds": [],
+      "reads_other_committed_outputs": []
+    },
+    "r567_target_whotags": {
+      "baseline_error": "",
+      "current_error": "",
+      "reads_source_rounds": [],
+      "reads_other_committed_outputs": []
+    },
+    "r572_coverage_v3": {
+      "baseline_error": "",
+      "current_error": "",
+      "reads_source_rounds": [],
+      "reads_other_committed_outputs": []
+    }
+  },
+  "fails": [
+    "C10"
+  ],
+  "unverified": [
+    "C21",
+    "C28"
+  ],
+  "moved": [
+    "C03",
+    "C05",
+    "C11",
+    "C13",
+    "C14",
+    "C15",
+    "C25"
+  ],
+  "stale_text": [
+    "C04"
+  ],
+  "verdict": "SYNOPSIS_REVISED",
+  "post_hoc": {
+    "D1_coverage_actual_denominators": {
+      "types": {
+        "read": 80,
+        "function": 641,
+        "opaque": 244,
+        "total": 965,
+        "shares_pct": [
+          8.3,
+          66.4,
+          25.3
+        ]
+      },
+      "tokens": {
+        "read": 523,
+        "function": 1958,
+        "opaque": 396,
+        "total": 2877,
+        "shares_pct": [
+          18.2,
+          68.1,
+          13.8
+        ]
+      }
+    },
+    "D2_ceiling": {
+      "ceiling_types_claimed": 1015,
+      "current_type_universe": 965,
+      "valid": false
+    },
+    "D3_r520": {
+      "committed_p": "8.00e-02",
+      "baseline_rerun_p": "1.03e-01",
+      "verdict_committed": "LARGELY NULL",
+      "verdict_baseline_rerun": "LARGELY NULL",
+      "verdict_current": "LARGELY NULL"
+    },
+    "D4_r564": {
+      "entries_on_TY2": 12,
+      "entries_with_glyph_damage": 7,
+      "current_verdict": "the registered adjudication rule was NOT met"
+    },
+    "D5_lexical_universe": {
+      "baseline": {
+        "lexical_tokens": 3591,
+        "types": 1237,
+        "numerals": 1675,
+        "damaged_lexical_dropped": 19
+      },
+      "current": {
+        "lexical_tokens": 2877,
+        "types": 965,
+        "numerals": 1669,
+        "damaged_lexical_dropped": 711
+      }
+    }
+  },
+  "input_hashes": {
+    "baseline": "630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4",
+    "current": "3bc21e1c619990d28a069272ca315b2d2e2ac44947bd13fce8cc3e9e752d129c"
+  }
+}

@@ -901,5 +901,24 @@ R703's lead labels hold with only that check replaced. It also shows where the c
 "secure" PK variants sit on recorded damage. The -TE-TE ~ -TE pair is broken in both witnesses exactly where the
 variant is. This is the one place where the corrected corpus weakens a stated observation.
 
+## 12. The whole-corpus synopsis rechecked (R712)
+
+The synopsis at the top of STATE.md and FINDINGS.md came from rounds R458–R572, run on the uncorrected baseline
+before this reevaluation. R712 reran 21 of those rounds from their own code, once on the baseline and once on the
+current corpus. Each run used a sandbox that redirects the corpus and keeps every write out of the repository.
+
+**Holds.** The administrative core holds: the entry template, its held-out prediction, the libation order, the
+chancery's absence outside Haghia Triada under damage matching, the commodity ladder, the MI gap, and the calendar,
+agreement and harmony verdicts. KU-RO closure is 64% of 25 testable sections, still fragile.
+
+**Moves.** The coverage line moves. Once the glyph-only damage is visible, 711 damaged tokens leave the lexical
+universe, and function-assigned word types fall from 74.8% to 66.4%. The synopsis also misquoted exact KU-RO closure
+as ~48%; the source says 42%, and 40% on the current corpus. The \*309-family verdict rests mostly on damaged
+entries of one tablet and can no longer be rechecked by its own code.
+
+**Most nulls lack a positive control.** Read against R688's rule, most of the synopsis's nulls were never
+positive-controlled. Only two are: Khania's parallel systems, and the chancery's absence outside Haghia Triada.
+The others should be stated as "not detected", not "absent".
+
 *Nothing in this document assigns a value to a sign, promotes a reading, or
 bears on language affiliation. Its claims are about instruments.*
