@@ -880,5 +880,26 @@ contains:
 Everything still disputed is carried as an annotation rather than applied: the open R654 variants, ZA Wc 2's word
 division, and the Cypro-Minoan attribution of MI Zb 3.
 
+## 11. The verdicts on the current corpus (R711)
+
+Do the programme's results survive when every correction is applied at once? R711 re-runs the seventeen
+verdict-bearing rounds (R687 to R707) on the current corpus with their own code, seeds and verdict rules. The seven
+rounds whose draws depend on Python's string-hash order are run under three hash seeds. The design and the verdict rule
+were fixed before any current-corpus run was scored.
+
+**Sixteen rounds keep every label on every draw.** This covers:
+- the consonant-series benchmark (R687) and the vowel-opposition results (R690, R707);
+- the onomastic bridge (R692, R693, R701, R704), whose p-values if anything strengthen;
+- the null, not-robust, failed-control and indeterminate results (R689, R694 to R699);
+- the genre-matched typology (R706).
+
+R705's lexicon loses a third of its types once the damage is visible, and it stays UNDERPOWERED.
+
+**R703 could not run.** Its PK Za 11 / 12 alignment requires its words to be clean, and five of them now carry
+damage marks. That is the registered RUN_FAIL. A post-hoc diagnostic, which leaves the verdict unchanged, shows that
+R703's lead labels hold with only that check replaced. It also shows where the corrected data bites: two of the four
+"secure" PK variants sit on recorded damage. The -TE-TE ~ -TE pair is broken in both witnesses exactly where the
+variant is. This is the one place where the corrected corpus weakens a stated observation.
+
 *Nothing in this document assigns a value to a sign, promotes a reading, or
 bears on language affiliation. Its claims are about instruments.*

@@ -1,0 +1,1245 @@
+{
+  "round": "r711",
+  "rounds": [
+    "r687",
+    "r689",
+    "r690",
+    "r692",
+    "r693",
+    "r694",
+    "r695",
+    "r696",
+    "r697",
+    "r698",
+    "r699",
+    "r701",
+    "r703",
+    "r704",
+    "r705",
+    "r706",
+    "r707"
+  ],
+  "hash_dependent": [
+    "r692",
+    "r693",
+    "r697",
+    "r701",
+    "r704",
+    "r705",
+    "r706"
+  ],
+  "dependent_seeds": [
+    0,
+    1,
+    2
+  ],
+  "r710_corrections": {
+    "A": 69,
+    "B": 6,
+    "B2": 4,
+    "C": 10,
+    "D": 1,
+    "H": 711,
+    "M": 53
+  },
+  "fingerprint": "3fb4e91081f8a0f3a871defca39b0b7b8bfad604992cb9ff7417abd3abfac6b8",
+  "carried_forward": true,
+  "rows": [
+    {
+      "round": "r687",
+      "seeds": [
+        0
+      ],
+      "reproduced": true,
+      "mismatches": [],
+      "run_fail": {},
+      "labels_committed": {
+        "verdict": "UNDERPOWERED_OR_NULL"
+      },
+      "labels_baseline": [
+        {
+          "verdict": "UNDERPOWERED_OR_NULL"
+        }
+      ],
+      "labels_current": [
+        {
+          "verdict": "UNDERPOWERED_OR_NULL"
+        }
+      ],
+      "labels_changed_on_seeds": [],
+      "moved_p_or_power": [
+        [
+          ".la_full_null.la_all_L2.p_sv",
+          0.0560943905609439,
+          0.050994900509949
+        ],
+        [
+          ".la_full_null.la_ht_only_all_L2.p_sc",
+          0.13738626137386262,
+          0.1342865713428657
+        ],
+        [
+          ".la_full_null.la_ht_only_all_L2.p_sv",
+          0.1491850814918508,
+          0.13958604139586042
+        ],
+        [
+          ".la_within_series_null.la_all_L2.p_sv",
+          0.0023997600239976003,
+          0.0020997900209979003
+        ],
+        [
+          ".leave_one_pair_out_worst.p_sc",
+          0.0006999300069993001,
+          0.0005999400059994001
+        ]
+      ],
+      "n_moved": 5
+    },
+    {
+      "round": "r689",
+      "seeds": [
+        0
+      ],
+      "reproduced": true,
+      "mismatches": [],
+      "run_fail": {},
+      "labels_committed": {
+        "verdict": "POSITIVE_CONTROL_FAIL"
+      },
+      "labels_baseline": [
+        {
+          "verdict": "POSITIVE_CONTROL_FAIL"
+        }
+      ],
+      "labels_current": [
+        {
+          "verdict": "POSITIVE_CONTROL_FAIL"
+        }
+      ],
+      "labels_changed_on_seeds": [],
+      "moved_p_or_power": [
+        [
+          ".la_leave_one_out.vowel.predicted",
+          13,
+          14
+        ],
+        [
+          ".post_hoc_diagnostic.enrichment_decomposition.la.nonfinal.p_freq_null",
+          0.0719238058680997,
+          0.07214180981167931
+        ],
+        [
+          ".post_hoc_diagnostic.enrichment_decomposition.la.nonfinal.base_rates.P",
+          0.07058823529411765,
+          0.06746031746031746
+        ],
+        [
+          ".post_hoc_diagnostic.enrichment_decomposition.la.pooled.p_freq_null",
+          0.07312695322087144,
+          0.0732125638621091
+        ],
+        [
+          ".post_hoc_diagnostic.enrichment_decomposition.la.pooled.base_rates.P",
+          0.07486631016042782,
+          0.07347670250896057
+        ]
+      ],
+      "n_moved": 5
+    },
+    {
+      "round": "r690",
+      "seeds": [
+        0
+      ],
+      "reproduced": true,
+      "mismatches": [],
+      "run_fail": {},
+      "labels_committed": {
+        "verdict": "ORTHOGRAPHIC_VARIATION_FAVOURED"
+      },
+      "labels_baseline": [
+        {
+          "verdict": "ORTHOGRAPHIC_VARIATION_FAVOURED"
+        }
+      ],
+      "labels_current": [
+        {
+          "verdict": "ORTHOGRAPHIC_VARIATION_FAVOURED"
+        }
+      ],
+      "labels_changed_on_seeds": [],
+      "moved_p_or_power": [],
+      "n_moved": 0
+    },
+    {
+      "round": "r692",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "reproduced": true,
+      "mismatches": [],
+      "run_fail": {},
+      "labels_committed": {
+        "outcomes": {
+          "Q1_formants_initial": "DETECTED",
+          "Q1_formants_final": "NOT_DETECTED",
+          "Q2_ordering_initial_sign": "NOT_DETECTED",
+          "Q2_ordering_initial_series": "NOT_DETECTED",
+          "Q3_final_restricted": "DETECTED",
+          "Q4_reduplication_excess": "NOT_DETECTED",
+          "Q5_register_subinventory": "DETECTED",
+          "Q6_final_lower_entropy": "NOT_DETECTED"
+        }
+      },
+      "labels_baseline": [
+        {
+          "outcomes": {
+            "Q1_formants_initial": "DETECTED",
+            "Q1_formants_final": "NOT_DETECTED",
+            "Q2_ordering_initial_sign": "NOT_DETECTED",
+            "Q2_ordering_initial_series": "NOT_DETECTED",
+            "Q3_final_restricted": "DETECTED",
+            "Q4_reduplication_excess": "NOT_DETECTED",
+            "Q5_register_subinventory": "DETECTED",
+            "Q6_final_lower_entropy": "NOT_DETECTED"
+          }
+        },
+        {
+          "outcomes": {
+            "Q1_formants_initial": "DETECTED",
+            "Q1_formants_final": "NOT_DETECTED",
+            "Q2_ordering_initial_sign": "NOT_DETECTED",
+            "Q2_ordering_initial_series": "NOT_DETECTED",
+            "Q3_final_restricted": "DETECTED",
+            "Q4_reduplication_excess": "NOT_DETECTED",
+            "Q5_register_subinventory": "DETECTED",
+            "Q6_final_lower_entropy": "NOT_DETECTED"
+          }
+        },
+        {
+          "outcomes": {
+            "Q1_formants_initial": "DETECTED",
+            "Q1_formants_final": "NOT_DETECTED",
+            "Q2_ordering_initial_sign": "NOT_DETECTED",
+            "Q2_ordering_initial_series": "NOT_DETECTED",
+            "Q3_final_restricted": "DETECTED",
+            "Q4_reduplication_excess": "NOT_DETECTED",
+            "Q5_register_subinventory": "DETECTED",
+            "Q6_final_lower_entropy": "NOT_DETECTED"
+          }
+        }
+      ],
+      "labels_current": [
+        {
+          "outcomes": {
+            "Q1_formants_initial": "DETECTED",
+            "Q1_formants_final": "NOT_DETECTED",
+            "Q2_ordering_initial_sign": "NOT_DETECTED",
+            "Q2_ordering_initial_series": "NOT_DETECTED",
+            "Q3_final_restricted": "DETECTED",
+            "Q4_reduplication_excess": "NOT_DETECTED",
+            "Q5_register_subinventory": "DETECTED",
+            "Q6_final_lower_entropy": "NOT_DETECTED"
+          }
+        },
+        {
+          "outcomes": {
+            "Q1_formants_initial": "DETECTED",
+            "Q1_formants_final": "NOT_DETECTED",
+            "Q2_ordering_initial_sign": "NOT_DETECTED",
+            "Q2_ordering_initial_series": "NOT_DETECTED",
+            "Q3_final_restricted": "DETECTED",
+            "Q4_reduplication_excess": "NOT_DETECTED",
+            "Q5_register_subinventory": "DETECTED",
+            "Q6_final_lower_entropy": "NOT_DETECTED"
+          }
+        },
+        {
+          "outcomes": {
+            "Q1_formants_initial": "DETECTED",
+            "Q1_formants_final": "NOT_DETECTED",
+            "Q2_ordering_initial_sign": "NOT_DETECTED",
+            "Q2_ordering_initial_series": "NOT_DETECTED",
+            "Q3_final_restricted": "DETECTED",
+            "Q4_reduplication_excess": "NOT_DETECTED",
+            "Q5_register_subinventory": "DETECTED",
+            "Q6_final_lower_entropy": "NOT_DETECTED"
+          }
+        }
+      ],
+      "labels_changed_on_seeds": [],
+      "moved_p_or_power": [
+        [
+          ".q1_entry.initial.p",
+          0.0005999400059994001,
+          0.00039996000399960006
+        ],
+        [
+          ".q1_entry.final.p",
+          0.6794320567943206,
+          0.689031096890311
+        ],
+        [
+          ".q1_non_entry.initial.p",
+          0.10818918108189181,
+          0.10218978102189781
+        ],
+        [
+          ".q1_non_entry.final.p",
+          0.9781021897810219,
+          0.9715028497150285
+        ],
+        [
+          ".q1_robustness_consonant_initial.initial.p",
+          0.00019998000199980003,
+          9.999000099990002e-05
+        ],
+        [
+          ".q1_robustness_consonant_initial.final.p",
+          0.632936706329367,
+          0.6194380561943805
+        ],
+        [
+          ".q2.same_initial_sign.p",
+          0.2796720327967203,
+          0.0326967303269673
+        ],
+        [
+          ".q2.same_initial_series.p",
+          0.291970802919708,
+          0.0776922307769223
+        ],
+        [
+          ".q2.same_initial_vowel.p",
+          0.2450754924507549,
+          0.09009099090090991
+        ],
+        [
+          ".q2.same_final_sign.p",
+          0.1272872712728727,
+          0.17028297170282972
+        ],
+        [
+          ".q3q4q6_la.final_restricted.p_greater",
+          0.0014992503748125937,
+          0.0029985007496251873
+        ],
+        [
+          ".q3q4q6_la.final_restricted.p_less",
+          1.0,
+          0.999000499750125
+        ],
+        [
+          ".q3q4q6_la.initial_restricted.p_greater",
+          0.2818590704647676,
+          0.2653673163418291
+        ],
+        [
+          ".q3q4q6_la.initial_restricted.p_less",
+          0.9770114942528736,
+          0.9720139930034982
+        ],
+        [
+          ".q3q4q6_la.identical_adjacent.p_greater",
+          0.2108945527236382,
+          0.19390304847576212
+        ],
+        [
+          ".q3q4q6_la.identical_adjacent.p_less",
+          0.8505747126436781,
+          0.8675662168915542
+        ],
+        [
+          ".q3q4q6_la.same_onset_diff_vowel.p_greater",
+          0.9970014992503748,
+          0.9955022488755623
+        ],
+        [
+          ".q3q4q6_la.same_onset_diff_vowel.p_less",
+          0.006496751624187906,
+          0.01199400299850075
+        ],
+        [
+          ".q3q4q6_la.entropy.p_less",
+          0.9600199900049975,
+          0.9445277361319341
+        ],
+        [
+          ".q3q4q6_la.entropy.p_greater",
+          0.04047976011994003,
+          0.0559720139930035
+        ],
+        [
+          ".q5.p",
+          0.0005999400059994001,
+          9.999000099990002e-05
+        ]
+      ],
+      "n_moved": 21
+    },
+    {
+      "round": "r693",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "reproduced": true,
+      "mismatches": [],
+      "run_fail": {},
+      "labels_committed": {
+        "verdict": "FORMANT_TRANSFER_SUPPORTED"
+      },
+      "labels_baseline": [
+        {
+          "verdict": "FORMANT_TRANSFER_SUPPORTED"
+        },
+        {
+          "verdict": "FORMANT_TRANSFER_SUPPORTED"
+        },
+        {
+          "verdict": "FORMANT_TRANSFER_SUPPORTED"
+        }
+      ],
+      "labels_current": [
+        {
+          "verdict": "FORMANT_TRANSFER_SUPPORTED"
+        },
+        {
+          "verdict": "FORMANT_TRANSFER_SUPPORTED"
+        },
+        {
+          "verdict": "FORMANT_TRANSFER_SUPPORTED"
+        }
+      ],
+      "labels_changed_on_seeds": [],
+      "moved_p_or_power": [
+        [
+          ".c1_surrogates.unattested.p",
+          0.0079960019990005,
+          0.0029985007496251873
+        ],
+        [
+          ".c1_surrogates.attested_allowed.p",
+          0.3468265867066467,
+          0.30434782608695654
+        ],
+        [
+          ".c2_frequency.singleton.p",
+          0.011898810118988102,
+          0.0072992700729927005
+        ],
+        [
+          ".c3_site.ht_only.p",
+          0.0006999300069993001,
+          0.00019998000199980003
+        ],
+        [
+          ".c4_length.len3.p",
+          0.0021997800219978004,
+          0.0014998500149985001
+        ]
+      ],
+      "n_moved": 5
+    },
+    {
+      "round": "r694",
+      "seeds": [
+        0
+      ],
+      "reproduced": true,
+      "mismatches": [],
+      "run_fail": {},
+      "labels_committed": {
+        "verdict": "NO_MARKER_CLASS"
+      },
+      "labels_baseline": [
+        {
+          "verdict": "NO_MARKER_CLASS"
+        }
+      ],
+      "labels_current": [
+        {
+          "verdict": "NO_MARKER_CLASS"
+        }
+      ],
+      "labels_changed_on_seeds": [],
+      "moved_p_or_power": [
+        [
+          ".final_restricted.p_greater",
+          0.4312843578210895,
+          0.42978510744627685
+        ],
+        [
+          ".final_restricted.p_less",
+          0.9135432283858071,
+          0.9160419790104948
+        ],
+        [
+          ".initial_restricted.p_greater",
+          0.42978510744627685,
+          0.4147926036981509
+        ],
+        [
+          ".initial_restricted.p_less",
+          0.9170414792603698,
+          0.9135432283858071
+        ]
+      ],
+      "n_moved": 4
+    },
+    {
+      "round": "r695",
+      "seeds": [
+        0
+      ],
+      "reproduced": true,
+      "mismatches": [],
+      "run_fail": {},
+      "labels_committed": {
+        "verdict": "REGISTER_SUBINVENTORY_NOT_ROBUST"
+      },
+      "labels_baseline": [
+        {
+          "verdict": "REGISTER_SUBINVENTORY_NOT_ROBUST"
+        }
+      ],
+      "labels_current": [
+        {
+          "verdict": "REGISTER_SUBINVENTORY_NOT_ROBUST"
+        }
+      ],
+      "labels_changed_on_seeds": [],
+      "moved_p_or_power": [
+        [
+          ".t1_counts.p",
+          0.020397960203979604,
+          0.005599440055994401
+        ],
+        [
+          ".t2_presence.p",
+          0.025897410258974102,
+          0.023397660233976603
+        ],
+        [
+          ".t3_presence_len3to5.p",
+          0.16398360163983602,
+          0.1812818718128187
+        ]
+      ],
+      "n_moved": 3
+    },
+    {
+      "round": "r696",
+      "seeds": [
+        0
+      ],
+      "reproduced": true,
+      "mismatches": [],
+      "run_fail": {},
+      "labels_committed": {
+        "verdict": "EQUATIONS_NOT_ENRICHED"
+      },
+      "labels_baseline": [
+        {
+          "verdict": "EQUATIONS_NOT_ENRICHED"
+        }
+      ],
+      "labels_current": [
+        {
+          "verdict": "EQUATIONS_NOT_ENRICHED"
+        }
+      ],
+      "labels_changed_on_seeds": [],
+      "moved_p_or_power": [
+        [
+          ".t2.p",
+          0.23738130934532733,
+          0.24287856071964017
+        ]
+      ],
+      "n_moved": 1
+    },
+    {
+      "round": "r697",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "reproduced": true,
+      "mismatches": [],
+      "run_fail": {},
+      "labels_committed": {
+        "verdict": "CONTROL_FAIL"
+      },
+      "labels_baseline": [
+        {
+          "verdict": "CONTROL_FAIL"
+        },
+        {
+          "verdict": "CONTROL_FAIL"
+        },
+        {
+          "verdict": "CONTROL_FAIL"
+        }
+      ],
+      "labels_current": [
+        {
+          "verdict": "CONTROL_FAIL"
+        },
+        {
+          "verdict": "CONTROL_FAIL"
+        },
+        {
+          "verdict": "CONTROL_FAIL"
+        }
+      ],
+      "labels_changed_on_seeds": [],
+      "moved_p_or_power": [],
+      "n_moved": 0
+    },
+    {
+      "round": "r698",
+      "seeds": [
+        0
+      ],
+      "reproduced": true,
+      "mismatches": [],
+      "run_fail": {},
+      "labels_committed": {
+        "verdict": "INDETERMINATE"
+      },
+      "labels_baseline": [
+        {
+          "verdict": "INDETERMINATE"
+        }
+      ],
+      "labels_current": [
+        {
+          "verdict": "INDETERMINATE"
+        }
+      ],
+      "labels_changed_on_seeds": [],
+      "moved_p_or_power": [
+        [
+          ".results.vowel_alternant_final.p_same_document_less",
+          0.49235076492350766,
+          0.5244475552444755
+        ],
+        [
+          ".results.other_final.p_same_document_greater",
+          0.3631636836316368,
+          0.3541645835416458
+        ],
+        [
+          ".results.other_final.p_same_document_less",
+          0.7745225477452254,
+          0.7855214478552145
+        ],
+        [
+          ".results.non_final.p_same_document_greater",
+          0.6226377362263774,
+          0.6127387261273872
+        ],
+        [
+          ".results.non_final.p_same_document_less",
+          0.5581441855814419,
+          0.5697430256974303
+        ]
+      ],
+      "n_moved": 5
+    },
+    {
+      "round": "r699",
+      "seeds": [
+        0
+      ],
+      "reproduced": true,
+      "mismatches": [],
+      "run_fail": {},
+      "labels_committed": {
+        "verdict": "INDETERMINATE"
+      },
+      "labels_baseline": [
+        {
+          "verdict": "INDETERMINATE"
+        }
+      ],
+      "labels_current": [
+        {
+          "verdict": "INDETERMINATE"
+        }
+      ],
+      "labels_changed_on_seeds": [],
+      "moved_p_or_power": [
+        [
+          ".results.entry_initial.p",
+          0.17228277172282772,
+          0.16498350164983502
+        ],
+        [
+          ".results.entry_final.p",
+          0.0668933106689331,
+          0.07019298070192981
+        ],
+        [
+          ".results.non_entry_initial.p",
+          0.32256774322567744,
+          0.30086991300869914
+        ]
+      ],
+      "n_moved": 3
+    },
+    {
+      "round": "r701",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "reproduced": true,
+      "mismatches": [],
+      "run_fail": {},
+      "labels_committed": {
+        "verdict": "CONTROL_FAIL"
+      },
+      "labels_baseline": [
+        {
+          "verdict": "CONTROL_FAIL"
+        },
+        {
+          "verdict": "CONTROL_FAIL"
+        },
+        {
+          "verdict": "CONTROL_FAIL"
+        }
+      ],
+      "labels_current": [
+        {
+          "verdict": "CONTROL_FAIL"
+        },
+        {
+          "verdict": "CONTROL_FAIL"
+        },
+        {
+          "verdict": "CONTROL_FAIL"
+        }
+      ],
+      "labels_changed_on_seeds": [],
+      "moved_p_or_power": [
+        [
+          ".families.F1.p95",
+          0.03977272727272729,
+          0.03999999999999998
+        ],
+        [
+          ".families.F1.p99",
+          0.0625,
+          0.05714285714285716
+        ],
+        [
+          ".families.F1.p",
+          0.0014992503748125937,
+          0.0004997501249375312
+        ],
+        [
+          ".families.F2.p95",
+          0.02840909090909091,
+          0.017142857142857182
+        ],
+        [
+          ".families.F2.p99",
+          0.04545454545454547,
+          0.04571428571428571
+        ]
+      ],
+      "n_moved": 5
+    },
+    {
+      "round": "r703",
+      "seeds": [
+        0
+      ],
+      "reproduced": true,
+      "mismatches": [],
+      "run_fail": {
+        "0": "pus_arg), Path(td), patches)\r\n                   ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"E:\\OneDrive\\Coding\\LinA\\analysis\\r709_plate_collation_errata.py\", line 834, in run_round\r\n    res = mod.main()\r\n  File \"E:\\OneDrive\\Coding\\LinA\\analysis\\r703_reading_leads_audit.py\", line 557, in main\r\n    l4 = lead_pk(d)\r\n  File \"E:\\OneDrive\\Coding\\LinA\\analysis\\r703_reading_leads_audit.py\", line 367, in lead_pk\r\n    raise AssertionError(f\"PK alignment word missing: {a} / {b}\")\r\nAssertionError: PK alignment word missing: A-DI-KI-TE-TE / A-DI-KI-TE\r\n"
+      },
+      "labels_committed": {
+        "status": {
+          "L1": "POST_HOC_LEAD",
+          "L2": "POST_HOC_LEAD",
+          "L3": "WEAK_LEAD",
+          "L4": "OBSERVATION",
+          "L5": "OBSERVATION",
+          "L6": "WEAK_LEAD",
+          "L7": "OBSERVATION"
+        }
+      },
+      "labels_baseline": [
+        {
+          "status": {
+            "L1": "POST_HOC_LEAD",
+            "L2": "POST_HOC_LEAD",
+            "L3": "WEAK_LEAD",
+            "L4": "OBSERVATION",
+            "L5": "OBSERVATION",
+            "L6": "WEAK_LEAD",
+            "L7": "OBSERVATION"
+          }
+        }
+      ],
+      "labels_current": [
+        null
+      ],
+      "labels_changed_on_seeds": [],
+      "moved_p_or_power": [],
+      "n_moved": 0
+    },
+    {
+      "round": "r704",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "reproduced": true,
+      "mismatches": [],
+      "run_fail": {},
+      "labels_committed": {
+        "verdict": "FORMANT_LINK_CALIBRATED"
+      },
+      "labels_baseline": [
+        {
+          "verdict": "FORMANT_LINK_CALIBRATED"
+        },
+        {
+          "verdict": "FORMANT_LINK_CALIBRATED"
+        },
+        {
+          "verdict": "FORMANT_LINK_CALIBRATED"
+        }
+      ],
+      "labels_current": [
+        {
+          "verdict": "FORMANT_LINK_CALIBRATED"
+        },
+        {
+          "verdict": "FORMANT_LINK_CALIBRATED"
+        },
+        {
+          "verdict": "FORMANT_LINK_CALIBRATED"
+        }
+      ],
+      "labels_changed_on_seeds": [],
+      "moved_p_or_power": [
+        [
+          ".c3.p95",
+          0.011363636363636354,
+          0.011428571428571399
+        ],
+        [
+          ".c3.p99",
+          0.034090909090909116,
+          0.02285714285714291
+        ],
+        [
+          ".c3.instrument.proposed.positional_initial",
+          386431,
+          377319
+        ],
+        [
+          ".c3.instrument.accepted.positional_initial",
+          111773,
+          111145
+        ]
+      ],
+      "n_moved": 4
+    },
+    {
+      "round": "r705",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "reproduced": true,
+      "mismatches": [],
+      "run_fail": {},
+      "labels_committed": {
+        "verdict": "UNDERPOWERED"
+      },
+      "labels_baseline": [
+        {
+          "verdict": "UNDERPOWERED"
+        },
+        {
+          "verdict": "UNDERPOWERED"
+        },
+        {
+          "verdict": "UNDERPOWERED"
+        }
+      ],
+      "labels_current": [
+        {
+          "verdict": "UNDERPOWERED"
+        },
+        {
+          "verdict": "UNDERPOWERED"
+        },
+        {
+          "verdict": "UNDERPOWERED"
+        }
+      ],
+      "labels_changed_on_seeds": [],
+      "moved_p_or_power": [
+        [
+          ".results.LA.primary.p_right",
+          0.07973421926910298,
+          0.4152823920265781
+        ],
+        [
+          ".results.LA.primary.p_left",
+          0.9235880398671097,
+          0.5880398671096345
+        ],
+        [
+          ".results.LA.S1.p_right",
+          0.26578073089701,
+          0.4717607973421927
+        ],
+        [
+          ".results.LA.S1.p_left",
+          0.7375415282392026,
+          0.53156146179402
+        ],
+        [
+          ".results.LA.S2.p_right",
+          0.47840531561461797,
+          0.6378737541528239
+        ],
+        [
+          ".results.LA.S2.p_left",
+          0.5249169435215947,
+          0.3654485049833887
+        ],
+        [
+          ".power.power",
+          0.775,
+          0.6
+        ]
+      ],
+      "n_moved": 7,
+      "lexicons": {
+        "baseline": {
+          "LA_types": 936,
+          "LA_tokens": 1290,
+          "LB_types": 3714
+        },
+        "current": {
+          "LA_types": 612,
+          "LA_tokens": 870,
+          "LB_types": 3714
+        }
+      }
+    },
+    {
+      "round": "r706",
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "reproduced": true,
+      "mismatches": [],
+      "run_fail": {},
+      "labels_committed": {
+        "labels": {
+          "q6": "Q6_GENRE_ROBUST",
+          "r705": "R705_GENRE_LIMITED"
+        },
+        "status": "POST_HOC_DIAGNOSTIC"
+      },
+      "labels_baseline": [
+        {
+          "labels": {
+            "q6": "Q6_GENRE_ROBUST",
+            "r705": "R705_GENRE_LIMITED"
+          },
+          "status": "POST_HOC_DIAGNOSTIC"
+        },
+        {
+          "labels": {
+            "q6": "Q6_GENRE_ROBUST",
+            "r705": "R705_GENRE_LIMITED"
+          },
+          "status": "POST_HOC_DIAGNOSTIC"
+        },
+        {
+          "labels": {
+            "q6": "Q6_GENRE_ROBUST",
+            "r705": "R705_GENRE_LIMITED"
+          },
+          "status": "POST_HOC_DIAGNOSTIC"
+        }
+      ],
+      "labels_current": [
+        {
+          "labels": {
+            "q6": "Q6_GENRE_ROBUST",
+            "r705": "R705_GENRE_LIMITED"
+          },
+          "status": "POST_HOC_DIAGNOSTIC"
+        },
+        {
+          "labels": {
+            "q6": "Q6_GENRE_ROBUST",
+            "r705": "R705_GENRE_LIMITED"
+          },
+          "status": "POST_HOC_DIAGNOSTIC"
+        },
+        {
+          "labels": {
+            "q6": "Q6_GENRE_ROBUST",
+            "r705": "R705_GENRE_LIMITED"
+          },
+          "status": "POST_HOC_DIAGNOSTIC"
+        }
+      ],
+      "labels_changed_on_seeds": [],
+      "moved_p_or_power": [
+        [
+          ".d2_entropy.LA name-slot types.p_less",
+          0.24187906046976512,
+          0.24237881059470265
+        ],
+        [
+          ".d2_entropy.LA name-slot types.p_greater",
+          0.7586206896551724,
+          0.7581209395302348
+        ],
+        [
+          ".d2_entropy.LA non-entry types.p_less",
+          0.8810594702648675,
+          0.8820589705147426
+        ],
+        [
+          ".d2_entropy.LA non-entry types.p_greater",
+          0.11944027986006997,
+          0.1184407796101949
+        ],
+        [
+          ".d3_power.power",
+          1.0,
+          0.9666666666666667
+        ]
+      ],
+      "n_moved": 5
+    },
+    {
+      "round": "r707",
+      "seeds": [
+        0
+      ],
+      "reproduced": true,
+      "mismatches": [],
+      "run_fail": {},
+      "labels_committed": {
+        "verdict": "R690_GENRE_ROBUST"
+      },
+      "labels_baseline": [
+        {
+          "verdict": "R690_GENRE_ROBUST"
+        }
+      ],
+      "labels_current": [
+        {
+          "verdict": "R690_GENRE_ROBUST"
+        }
+      ],
+      "labels_changed_on_seeds": [],
+      "moved_p_or_power": [],
+      "n_moved": 0
+    }
+  ],
+  "reproduction_failures": [],
+  "run_failures": [
+    "r703"
+  ],
+  "changed": [],
+  "verdict": "CURRENT_CORPUS_RUN_FAIL",
+  "post_hoc_r703": {
+    "labels_baseline": {
+      "status": {
+        "L1": "POST_HOC_LEAD",
+        "L2": "POST_HOC_LEAD",
+        "L3": "WEAK_LEAD",
+        "L4": "OBSERVATION",
+        "L5": "OBSERVATION",
+        "L6": "WEAK_LEAD",
+        "L7": "OBSERVATION"
+      }
+    },
+    "labels_current": {
+      "status": {
+        "L1": "POST_HOC_LEAD",
+        "L2": "POST_HOC_LEAD",
+        "L3": "WEAK_LEAD",
+        "L4": "OBSERVATION",
+        "L5": "OBSERVATION",
+        "L6": "WEAK_LEAD",
+        "L7": "OBSERVATION"
+      }
+    },
+    "labels_equal": true,
+    "committed_labels": {
+      "status": {
+        "L1": "POST_HOC_LEAD",
+        "L2": "POST_HOC_LEAD",
+        "L3": "WEAK_LEAD",
+        "L4": "OBSERVATION",
+        "L5": "OBSERVATION",
+        "L6": "WEAK_LEAD",
+        "L7": "OBSERVATION"
+      }
+    },
+    "moved_p_or_power": [
+      [
+        ".L1_roster.pairs",
+        14365,
+        9045
+      ],
+      [
+        ".L1_roster.p_corrected",
+        0.013226592412112773,
+        0.012161415146489774
+      ],
+      [
+        ".L2_architecture.p_raw",
+        1.979558051982341e-07,
+        8.865663081944979e-08
+      ],
+      [
+        ".L2_architecture.p_corrected",
+        0.0047616289382383225,
+        0.001539611050810565
+      ],
+      [
+        ".L3_nasi_headings.p_raw",
+        0.0014415275929236283,
+        0.007339410763978957
+      ],
+      [
+        ".L3_nasi_headings.p_corrected",
+        0.7582435138778285,
+        1.0
+      ]
+    ],
+    "pk_pairs": [
+      {
+        "PKZa11": "A-TA-I-*301-WA-E",
+        "PKZa12": "A-TA-I-*301-WA-JA",
+        "confidence": "secure: first word of both",
+        "where": "right edge",
+        "differs": [
+          "E",
+          "JA"
+        ],
+        "current_PKZa11": "A-TA-I-*301-WA-E",
+        "current_PKZa12": "A-TA-I-*301-WA-JA",
+        "damage_PKZa11": [],
+        "damage_PKZa12": []
+      },
+      {
+        "PKZa11": "A-DI-KI-TE-TE",
+        "PKZa12": "A-DI-KI-TE",
+        "confidence": "secure: second word of both",
+        "where": "right edge",
+        "differs": [
+          "TE",
+          ""
+        ],
+        "current_PKZa11": "A-DI-KI-TE-TE[",
+        "current_PKZa12": "A-DI-KI-TE[",
+        "damage_PKZa11": [
+          "right"
+        ],
+        "damage_PKZa12": [
+          "right"
+        ]
+      },
+      {
+        "PKZa11": "SA-SA-RA-ME",
+        "PKZa12": "RA-ME",
+        "confidence": "uncertain: PKZa11 writes A / SA-SA-RA-ME across a line; PKZa12 line 3 is damaged",
+        "where": "left edge",
+        "differs": [
+          "SA-SA",
+          ""
+        ],
+        "current_PKZa11": "SA-SA-RA-ME",
+        "current_PKZa12": "]RA-ME[",
+        "damage_PKZa11": [],
+        "damage_PKZa12": [
+          "left",
+          "right"
+        ]
+      },
+      {
+        "PKZa11": "A-KO-A-NE",
+        "PKZa12": "A-NE",
+        "confidence": "uncertain: order differs (before vs after the -RA-ME word)",
+        "where": "interior",
+        "differs": [
+          "KO-A",
+          ""
+        ],
+        "current_PKZa11": "A-KO-A-NE",
+        "current_PKZa12": "]A-[?]-NE",
+        "damage_PKZa11": [],
+        "damage_PKZa12": [
+          "left",
+          "interior"
+        ]
+      },
+      {
+        "PKZa11": "U-NA-RU-KA-NA-TI",
+        "PKZa12": "U-NA-RU-KA-JA-SI",
+        "confidence": "secure: the U-NA-(RU-)KA- word of both",
+        "where": "right edge",
+        "differs": [
+          "NA-TI",
+          "JA-SI"
+        ],
+        "current_PKZa11": "U-NA-RU-KA-NA-TI",
+        "current_PKZa12": "U-NA-RU-KA-[?]-JA-SI",
+        "damage_PKZa11": [],
+        "damage_PKZa12": [
+          "interior"
+        ]
+      },
+      {
+        "PKZa11": "I-NA-JA-PA-QA",
+        "PKZa12": "JA-PA-QA",
+        "confidence": "secure: last word of both (PKZa12 writes JA JA-PA-QA)",
+        "where": "left edge",
+        "differs": [
+          "I-NA",
+          ""
+        ],
+        "current_PKZa11": "I-NA-JA-PA-QA",
+        "current_PKZa12": "JA-PA-QA",
+        "damage_PKZa11": [],
+        "damage_PKZa12": []
+      }
+    ]
+  },
+  "input_hashes": {
+    "baseline": "630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4",
+    "current": "3bc21e1c619990d28a069272ca315b2d2e2ac44947bd13fce8cc3e9e752d129c"
+  }
+}
