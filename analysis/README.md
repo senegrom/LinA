@@ -208,14 +208,14 @@ R714 inventories the archive by use. It keeps 238 scripts: every round from R687
 holds, corrects, delivers or is re-run, and everything current code, tests and tools use. Another 58 serve only the
 legacy browse layer (`dashboard_v3.html`, `viz/`). It proposes 423 scripts and their 414 results files for discard;
 removing them changes no test outcome. `reports/r714/current_results.tsv` lists the 136 important pre-R687 results
-that hold, with R712's and R713's corrections attached. The round removes nothing.
+that hold, with R712's and R713's corrections attached. Both removable tiers were purged on 2026-09-25.
 
 ## Cretan Hieroglyphic legacy guard
 
-The unnumbered `cretan_hieroglyphic*` files are retained as historical research
-records, not current evidence. Their language-continuity, religious-reading and
-Tyrsenian claims predate the raw-sign and held-out controls introduced in r642.
-See [`LEGACY_CH_NOTE.md`](LEGACY_CH_NOTE.md).
+The unnumbered `cretan_hieroglyphic*` scripts were deleted in the 2026-09-25 purge.
+Their language-continuity, religious-reading and Tyrsenian claims were never current
+evidence: they predate the raw-sign and held-out controls introduced in r642. Current
+CH work follows [`docs/CRETAN_HIEROGLYPHIC_PROGRAM.md`](../docs/CRETAN_HIEROGLYPHIC_PROGRAM.md).
 
 ## Interpretation firewall
 

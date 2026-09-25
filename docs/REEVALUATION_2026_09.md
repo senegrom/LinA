@@ -962,7 +962,8 @@ outcome.
 The 136 important pre-R687 results that still hold are listed in one table, with R712's and R713's corrections
 attached. Seven of them are now qualified rather than current.
 
-Nothing has been removed. Removal is a separate step, and git keeps every file.
+On 2026-09-25 both removable tiers were purged: 481 scripts with their results files, and the old dashboard, viz
+and index pages.
 
 *Nothing in this document assigns a value to a sign, promotes a reading, or
 bears on language affiliation. Its claims are about instruments.*

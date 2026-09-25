@@ -3,9 +3,8 @@
 > **The Bronze-Age script of Minoan Crete: a frozen r573 whole-corpus model followed by controlled r617–r686 external-evidence, source-alignment, and leakage-safe calibration tests.**
 
 ![status](https://img.shields.io/badge/status-source--aligned%2C%20lexical%20claims%20firewalled-blue)
-![rounds](https://img.shields.io/badge/programme-r686-blue)
-![analyses](https://img.shields.io/badge/scientific%20scripts-580%2B-blue)
-![dashboard](https://img.shields.io/badge/dashboard-v3%20available-success)
+![rounds](https://img.shields.io/badge/programme-r714-blue)
+![analyses](https://img.shields.io/badge/scientific%20scripts-230%2B-blue)
 ![paper](https://img.shields.io/badge/paper-PAPER__admin__system-informational)
 ![affiliation](https://img.shields.io/badge/affiliation-~16%25%20%5B0.05--0.30%5D%20prior--dominated-orange)
 ![coverage](https://img.shields.io/badge/coverage%20v3%20(current%20corpus)-66.4%25%20function%2C%208.3%25%20read-orange)
@@ -199,7 +198,6 @@ This README leads with the current converged state. The round-by-round history i
 | [`PAPER_admin_system.md`](PAPER_admin_system.md) | The standalone publishable paper on the recovered administrative system |
 | [`FINDINGS.md`](FINDINGS.md) | Current findings ledger |
 | [`CORPUS_TRANSLATION.md`](CORPUS_TRANSLATION.md) | Legacy function-level rendering of all 1,721 records; consult R664–R686 before reuse |
-| [`dashboard_v3.html`](dashboard_v3.html) | Self-contained interactive reference (post-audit) |
 
 **Honest framing.** The project delivers a securely reconstructed Bronze-Age administrative system, a coverage scorecard graded READ / FUNCTION-ASSIGNED / OPAQUE, and a pre-registered predictions ledger for future finds (`analysis/r563_predictions_ledger_results.txt`, the post-audit successor to an earlier falsifier statement several of whose criteria actually *fired* — the audit retired the affiliation headline and the inflated `Fisher p = 1.36e-42` / `ROC AUC = 1.0` statistics), all reproducible from the scripts. It does **not** deliver decipherment-strength reading in the Ventris–Chadwick sense.
 
@@ -220,12 +218,6 @@ This README leads with the current converged state. The round-by-round history i
 | **Latest audit / current semantic interface** | Latest standalone audit: [`R686 artifact/site deployment transport`](docs/R686_ARTIFACT_SITE_DEPLOYMENT_TRANSPORT.md), validated by its [`report schema`](docs/schemas/r686_artifact_site_deployment_transport.schema.json). Current semantic edition/interface: [`R684 typed opaque frontier`](docs/R684_TYPED_OPAQUE_FRONTIER.md), validated by the [`R684 schema`](docs/schemas/r684_semantic_frame_v3_frontier.schema.json). [`R683`](docs/R683_ONOMASTIC_SELECTIVITY_CALIBRATION.md) is the orthographic companion and [`R685`](docs/R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md) the site-conditioned companion. |
 | **Legacy function-level rendering of every inscription** | [`CORPUS_TRANSLATION.md`](CORPUS_TRANSLATION.md) |
 | **5-minute version** | [`ABSTRACT.md`](ABSTRACT.md) |
-| **Browse interactively** (self-contained HTML) | [`dashboard_v3.html`](dashboard_v3.html) |
-| **Interactive visualisations** (map, timeline, browser, Sankey, network, ... — full set in the dashboard's Viz menu) | [`analysis/viz/interactive_map.html`](analysis/viz/interactive_map.html) |
-| **Geographic map of the corpus** (53 sites, click to inspect) | [`analysis/viz/interactive_map.html`](analysis/viz/interactive_map.html) |
-| **Chronological timeline** (MMIA → LMIIIA, click a period) | [`analysis/viz/interactive_timeline.html`](analysis/viz/interactive_timeline.html) |
-| **Inscription browser** (all 1,721 inscriptions, filter & search) | [`analysis/viz/inscription_browser.html`](analysis/viz/inscription_browser.html) |
-| **Commodity flow explorer** (sites → logograms → recipients) | [`analysis/viz/commodity_explorer.html`](analysis/viz/commodity_explorer.html) |
 | **Calibrated findings** (with confidence levels) | [`FINDINGS.md`](FINDINGS.md) |
 | **Sign inventory & syllabary tables** | [`sign-inventory.md`](sign-inventory.md) |
 | **The pre-registered predictions ledger** (35 falsifiable predictions for future finds) | [`analysis/r563_predictions_ledger_results.txt`](analysis/r563_predictions_ledger_results.txt) |
@@ -318,7 +310,6 @@ LinA/
 ├── docs/R684_TYPED_OPAQUE_FRONTIER.md ← current semantic edition/interface
 ├── docs/R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md ← standalone site-conditioned companion
 ├── docs/R686_ARTIFACT_SITE_DEPLOYMENT_TRANSPORT.md ← latest standalone deployment-transport audit
-├── dashboard_v3.html                  ← interactive self-contained HTML
 ├── linear-a-compendium.md             ← background: discovery, script, language
 ├── sign-inventory.md                  ← syllabary tables, logograms, fractions
 ├── bibliography.md                    ← scholarly references
@@ -332,18 +323,6 @@ LinA/
 │   ├── rNNN_*.py                      ← one self-contained script per round, each with a sibling *_results.txt
 │   ├── r563_predictions_ledger_results.txt  ← 35 pre-registered predictions for future finds
 │   ├── r617_* … r686_*                ← external-evidence/follow-up programme and saved outputs (with gaps)
-│   ├── viz/                           ← 11 interactive HTML visualisations
-│   │   ├── interactive_map.html       ← geographic map (53 sites)
-│   │   ├── inscription_browser.html   ← 1,721-inscription browser
-│   │   ├── commodity_explorer.html    ← sites → logograms → recipients
-│   │   ├── search.html                ← full-text search
-│   │   ├── site_network.html          ← force-directed site/vocab graph
-│   │   ├── morphology_explorer.html   ← prefix-stem-suffix explorer
-│   │   ├── frequency_distribution.html  ← Zipf curve
-│   │   ├── commodity_flow.html        ← Sankey diagram
-│   │   ├── formula_alignment.html     ← libation formula alignment
-│   │   ├── interactive_timeline.html  ← chronological timeline
-│   │   └── timeline.html              ← period timeline
 │   └── *_results.txt                  ← machine-readable outputs
 │
 └── data/

@@ -14,7 +14,7 @@ Current structure:
 ```text
 /
 ├── STATE.md, FINDINGS.md, PAPER_admin_system.md   canonical science
-├── CORPUS_TRANSLATION.md, dashboard_v3.html      legacy/generated reference outputs
+├── CORPUS_TRANSLATION.md                         legacy/generated reference output
 ├── START_HERE.md, CONTRIBUTING.md                 operational entry points
 ├── docs/                                          governance and research status
 ├── analysis/                                      numbered experiment ledger
@@ -43,7 +43,7 @@ When surfaces disagree, use this order:
 4. `STATE.md`;
 5. `FINDINGS.md`;
 6. `PAPER_admin_system.md`;
-7. legacy corpus translation, dashboards, and visualisations; and
+7. the legacy corpus translation; and
 8. git history.
 
 A commit message or presentation page cannot promote a claim.
