@@ -920,5 +920,31 @@ entries of one tablet and can no longer be rechecked by its own code.
 positive-controlled. Only two are: Khania's parallel systems, and the chancery's absence outside Haghia Triada.
 The others should be stated as "not detected", not "absent".
 
+## 13. What the round inventory found (R713)
+
+Reading all 209 pre-R687 rounds that the current documents cite, each against its own results, turned up errors the
+earlier audits had missed.
+
+**A circular validation.** R433's "content-defined dossiers recover the find-spot deposits (1.87×)" was partly built
+in: its graph weighted same-find-spot pairs. Without that weight the lift is exactly 1.00×.
+
+**Evidence read backwards.** The WHO/WHAT sealing contrast was supported by a statistic that shows names are *rarer*
+on the "WHO" nodules. The contrast is real, but it is a contrast of slots, not of persons against things.
+
+**The Zakros mistag, carried silently.** Three analyses still carried the stone-vessel mistag: the genre map, the
+livestock "votive" subtotal and the commodity network. The re-runs move Zakros from 45 libation texts to 3 and the
+votive livestock from 125 head to 0.
+
+**Statements stronger than their sources.** These are corrected to what the sources show:
+- Phaistos's template C;
+- the grade of two toponym anchors;
+- SA-RA2's direction;
+- the -JE gates;
+- R517's untested cells;
+- textile's absence;
+- HT-Wa's catalogue-order contiguity.
+
+The synopsis documents (STATE, FINDINGS, ABSTRACT, README, START_HERE, the paper) now carry the rechecked values.
+
 *Nothing in this document assigns a value to a sign, promotes a reading, or
 bears on language affiliation. Its claims are about instruments.*

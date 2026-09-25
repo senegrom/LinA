@@ -1,0 +1,58 @@
+==============================================================================
+R713 -- CORRECTIONS FOUND BY THE ROUND INVENTORY (post hoc)
+==============================================================================
+
+CLAIM CEILING: corrections of the programme's own statements and re-runs of its own code; no reading, value,
+name or affiliation.
+
+X1  R433 -- does content alone recover the find-spot groups? (baseline; hash seeds 0, 1, 2)
+    committed:            lift 1.87x  same-find-spot share 59.23%  p 0.0
+    as committed:       seed 0  lift 1.61x  same-find-spot share 51.12%  p 0.0
+    as committed:       seed 1  lift 1.68x  same-find-spot share 53.42%  p 0.0
+    as committed:       seed 2  lift 1.87x  same-find-spot share 59.23%  p 0.0
+    W_FINDSPOT = 0:     seed 0  lift 1.0x  same-find-spot share 31.86%  p 0.4555
+    W_FINDSPOT = 0:     seed 1  lift 1.0x  same-find-spot share 31.86%  p 0.4555
+    W_FINDSPOT = 0:     seed 2  lift 1.0x  same-find-spot share 31.86%  p 0.4555
+    -> the validation is built in: without the find-spot weight, content alone does not recover the deposits. The 1.87x claim is RETRACTED; the hub list (R471, R520) is unaffected.
+
+X2  R476 genre map, Zakros row and class totals
+    baseline Zakros N=53    LIBATION=45, UNCLASSIFIABLE=3, SEAL_TAG=2, SEAL_OTHER=1, SEAL_WHO=1, LABEL_TAG=1
+             LIBATION total 238.0  LEDGER total 191.0
+    current  Zakros N=53    LEDGER=22, UNCLASSIFIABLE=20, NAMED_ALLOC=3, LIBATION=3, SEAL_TAG=2, SEAL_OTHER=1
+             LIBATION total 196.0  LEDGER total 186.0
+
+X3  R479 livestock on 'cult supports'
+    baseline 125.0 head in 8.0 entries; Zakros rows among them: 4
+    current  0.0 head in 0.0 entries; Zakros rows among them: 0
+
+TEXT CORRECTIONS (read; source line quoted)
+  T1 WHO / WHAT sealing systems
+      source analysis/r467_roundel_what_grammar_results.txt: PN/word % 23.8% 3.7% 63.9%
+      correction: Names are rarer on nodules (3.7%) than on roundels (23.8%). The nodule's 'WHO' names the identity slot, whose bulk are non-person category tags (R464, R567); 'personal names occur on 23.8% of roundels versus 3.7% of nodules' does not confirm 'nodule = WHO'.
+  T2 Template C per site
+      source analysis/r543_minor_site_regimes_results.txt: PH 12 40 52/3 0.9455 0.00033 [0.786, 1.000]
+      correction: Template C is 0.95-1.00 at HT, KH and ZA and 0.9455 [0.786, 1.000] at Phaistos (small N); not '>= 0.95 at every computable site'.
+  T3 SA-RA2
+      source analysis/r506_adu_sara2_operator_tests_results.txt: SA-RA2 H-S2 commodity-disbursement header SUPPORTED
+      correction: SA-RA2 is an HT-only, line-initial account-category heading. R506 supported a commodity-disbursement header (H-S2); after the Astra review, Reading Edition 5.1 leaves the direction unresolved.
+  T4 Toponym anchors
+      source analysis/r466_toponym_geography_network_results.txt: >> U-MI-NA-SI = Amnisos [TOPONYM; PROBABLE]
+      correction: PA-I-TO is a secure toponym anchor; U-MI-NA-SI and SU-KI-RI-TA are probable (R466), SE-TO-I-JA an ethnikon.
+  T5 -JE / -TE promotion gates
+      source analysis/r625_suffix_paradigm_network_results.txt: paradigm p=0.51809928, BH q=0.91936087
+      correction: The paradigm, uncertainty and productivity gates cannot decide -JE: R625's gate fails -TE (p = 0.52) as well, and R627 could never have passed -JE (R688). -JE stays a candidate; the gates are uninformative, not negative.
+  T6 Non-LB comparand tests (R517)
+      source analysis/r517_nonlinb_comparand_tests_results.txt: family x candidate cells : 66
+      correction: R517 reused R508's gates and 39 of its 66 cells had no comparand: its 'no reading passes' is untested, not failed (R688's relabelling applies).
+  T7 Textile null
+      source docs/REEVALUATION_2026_09.md: **A08/A11 — confirmed as stated.** R480's textile census rests on TELA at one tablet (HT38, two ligatured tokens) while the literature discusses AB54/WA cloth uses on four documents: a reconciliation task, registered.
+      correction: 'Textile is a null' is open: the Astra review (A08) found cloth signs on four documents the census missed.
+  T8 HT-Wa block structure
+      source analysis/r566_target_370_results.txt: the bench ID numbering is CONTENT-SORTED -- 33 maximal
+      correction: Only the hand-purity half of R464's HT-Wa structure stands (R489); the block contiguity reflects content-sorted catalogue numbering (R566).
+  T9 KU-NI-SU
+      source analysis/r708_printed_edition_collation_results.txt: shared recipients: DA-ME, DI-DE-RU, KU-NI-SU, MI-NU-TE, SA-RU
+      correction: KU-NI-SU is 'a cereal' in the synopsis (R421) but a roster recipient in R703 / R708's HT 86 / HT 95 readings; the two readings are not reconciled (flag, no change of reading).
+
+Outputs:
+  reports/r713/inventory_corrections.json

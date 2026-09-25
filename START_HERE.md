@@ -28,12 +28,13 @@ entry point for maintained code and new analysis rounds.
   target-excluded provisional suggestions for KN Zg 57b.
 - `r621`: no recurrence threshold crossing and no lexical promotion.
 - `r623`/`r624`: literature audit (Davis 2026) — formula architecture replicates
-  at class level; every specific lexical/syntactic reading fails its null;
+  at class level; no specific lexical/syntactic reading is supported;
   terminal `-JE` emerges as a positional candidate (results committed; the
   original scripts were not recovered from the stalled CI batch).
 - `r625`–`r628`: `-JE` survives source/site/genre robustness screens as a
   robust unnamed relational-ending *candidate*; paradigm-network, uncertainty,
-  held-out-productivity, and formula-gap gates are all negative — no promotion.
+  held-out-productivity, and formula-gap gates cannot decide it (they fail
+  `-TE` too; R627 could never pass `-JE`: R688, R713) — no promotion.
 - `r629`: the text-only named tests measure 17/26 closure, six upward corrections,
   stable raw archive order, and tighter residuals in both touched testable
   sections; they provisionally label P12/P34 `SUPPORT`, P33 `UNDERPOWERED`, and
@@ -325,7 +326,8 @@ entry point for maintained code and new analysis rounds.
   registered gates (228 → 210 reproduced exactly): 76 tokens sit on
   source-contested documents, 3 on damage-adjacent lines, 38 on
   damage-bearing records — the CLEAN hard core is 93 tokens ≈ 1.77% of
-  everything written. Overlay annotation only; the 210/3.99% line stands.
+  everything written. Overlay annotation only; the registered line was
+  210 / 3.99% on the uncorrected baseline (216 / 4.75% on the current corpus, R712).
 - `r647`: the five SigLA extraction gaps close without a new conflict —
   KE 6 / KH 93 empty on both sides (KE 6a drawing visibly blank), KH 103's
   six-logogram sequence consistent with its commodity list, KN 49

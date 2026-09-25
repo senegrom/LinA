@@ -1,37 +1,95 @@
 # Linear A — Project Findings (calibrated)
 
-*The core finding ledger is maintained through Round 655; source-critical corrections and the translation-facing interface are current through Round 682. The whole-corpus synthesis remains the r573 result. The round-by-round history lives in git and in `PAPER_admin_system.md`'s per-round citations. Current-state companion: `STATE.md`. Full synthesis: `PAPER_admin_system.md`. Function-level rendering of every inscription: `CORPUS_TRANSLATION.md`; plain-English reading edition (edition 5, r700, September 2026): `CORPUS_TRANSLATION_2026_09.md`.*
+*The results that hold, rechecked in September 2026: R712 reran the synopsis's source rounds on the current corpus (R710, every adopted correction applied) and R713 recorded what the round inventory found wrong. Numbers are current-corpus values, with the uncorrected baseline's value in parentheses where it differs; every result names its source rounds. The round-by-round history lives in git and in `PAPER_admin_system.md`'s per-round citations. Current-state companion: `STATE.md`. Function-level rendering of every inscription: `CORPUS_TRANSLATION.md`; plain-English reading edition (edition 5, r700, September 2026): `CORPUS_TRANSLATION_2026_09.md`.*
 
 > **Source-critical correction (R679–R682).** R630 imported a compiled GORILA-errata report; no printed edition witness was directly inspected in-repo. R640's Zolden agreement is dependent-source computational convergence, not independent epigraphic replication. R682 exposes 29 typed onomastic references on 19 exact token spans under R644's non-detection screen, makes zero new person/place resolutions, preserves lexical semantics as NONE on all 3,913 lines, and leaves 610 inherited plus four optional hypotheses disabled. The current interface and closed schema are `docs/R682_TYPED_ONOMASTIC_EVIDENCE.md` and `docs/schemas/r682_semantic_frame_v3_onomastic.schema.json`.
 
-**One line:** *function recovered, language mostly not* — the administrative system is reconstructed; the *role* of ~84% of written tokens is understood, the *value* of ~16% is read.
+**One line:** *function recovered, language mostly not*. The administrative system is reconstructed: the *role* of ~86% of lexical tokens is understood and the *value* of ~18% is read.
 
 ---
 
-## ROBUST (CI-bounded; survived the audit and all later probing)
+## ROBUST (reproduced from their own code and holding on the current corpus, R712)
 
-- **Admin entry template** `PN < CLASSIFIER < COMMODITY < NUMERAL` — order-consistency **C = 0.992 [0.984–0.998]**; predicts held-out entries **99.3%** (vs ~46% random). Pan-Cretan (≥ 0.95 at every computable site).
-- **KU-RO = "total"** — arithmetic, mainstream, language-independent; ~48% of sections close exactly. (The closure *rate* is the fragile part — see below.)
-- **Two sealing systems** — HT-nodule = WHO / Khania-roundel = WHAT (roundel quantity carried off-text); plus a distinct vessel/object-class sign module.
-- **The pan-Cretan / site-local partition** — the syllabary, entry template, orthographic convention (standardization 0.75–0.90, no certifiable site-localism), and metrology are **pan-Cretan**; the operator chancery is a **Haghia Triada house practice** (damage-robust); Zakros + Arkhanes are the island default; the partition is **ancient** conditional on MM II Phaistos.
-- **Script-tradition triangle** CH → LA → LB — Linear A the pivot where the tabular ledger was invented (a script-tradition fact, firewalled from language).
-- **Isolating-leaning typology** — passed a falsifiable number-agreement test; within-word mutual-information gap 0.60 [0.51–0.68]; `-TE` the one securely grammatical suffix. Terminal `-JE` is a robust *candidate* for a second, unnamed relational ending (numeral-depleted, document-final, non-administrative; survives source/site/genre screens) — but the paradigm-network, uncertainty, and held-out-productivity gates are all negative, so it stays candidate-tier: no named case, no sound value.
-- **Coverage (v3):** word-types **6.5% read / 74.8% function-assigned / 18.7% opaque**; lexical tokens **15.9 / 68.1 / 16.0**; read signs carry **85.8%** of sign occurrences.
-- **The capstone:** **95.5%** of everything written is formula, names, and numbers; the open-and-opaque residue is **3.99%** (210 tokens); the reachable ceiling is **≤ 84.5% of types / 94.0% of tokens** (a bilingual would be required to move READ past 6.5%).
+- **Admin entry template** `PN < CLASSIFIER < COMMODITY < NUMERAL`, with the numeral the one obligatory slot. Order-consistency is **C = 0.992** (resampling lower bound 0.983) over 882 entries (baseline 915), and held-out entries are predicted at **99.6%**, against 47% random. The template is pan-Cretan: C = 0.95–1.00 at HT, KH and ZA, and 0.9455 at Phaistos on small N. *(R478, R485, R489, R529, R543, R712)*
+- **KU-RO = "total".** The reading is arithmetic, mainstream and language-independent; the closure *rate* is the fragile part (see below). *(R397, R459, R547)*
+- **The chancery is an HT house practice.** A closed class of about five operators, told apart by slot: KU-RO, KI-RO "owed", PO-TO-KU-RO "grand total", SA-RA2 (an account-category heading, direction unresolved) and A-DU (a document opener). Outside HT, damage-matched expectation is **21 operator-bearing documents, and 2 are found** (baseline 32 vs 2, P < 1/2000); this null is positively controlled. The operators form magnitude tiers (KI-RO < entries ≲ SA-RA2 ≪ KU-RO), not a reconciling flow system. *(R477, R506, R529, R533, R547, R712)*
+- **Two sealing instruments.**
+  - HT Wa nodules carry a single identity-slot sign. The bulk are category tags that are not persons: KU, KA, RO and ZE fail person and abbreviation models at p = 0.0005 each. A small head of tags is name-shaped (DA-KA, I-RA2, SI-KA). Dedicated scribal hands work single tags (hand-purity z = −20).
+  - Khania Wc roundels are one-slot commodity and object labels, with the quantity carried off-text as seal impressions (numerals on 4.6% of roundels vs 77.1% of tablets).
+  - Name-shaped words are rarer on nodules (3.7%) than on roundels (23.8%), so "WHO / WHAT" names the slots, not persons versus things.
+  - A counted vessel/object-class module (`*4NN-VS`, the `*815` family) is anchored in the Unicode vessel block.
+
+  *(R450, R464, R467, R473, R489, R505, R565, R567, R713)*
+- **Commodities and metrology.**
+  - **The commodity ladder** runs grain > oil > wine ≈ figs ≈ olives > aromatics > livestock, and survives survivorship correction (ρ = 0.90; baseline 0.85). Grain anchors a two-tier HT economy; oil is about 10× below grain; wine and figs are the mid tier; cyperus is a small Khania-enriched aromatic register; livestock is the smallest subsystem, with sex marked on the animal signs. *(R445, R448, R457, R479, R484, R552, R712)*
+  - **Integer notation** is purely additive Aegean (99.6% glyph/editor agreement). *(R475)*
+  - **Fractions:** only J = ½ is arithmetically pinned; ⅛ follows under additivity, and the rest are underdetermined. *(R468, R507, R639)*
+- **The pan-Cretan platform and the site-local regimes.**
+  - **Pan-Cretan:** the syllabary; the metrology (fraction signs at 13 sites, the ½ / ¼ spine at every major site); orthography (0.759 of recurring-word pairs spelled identically, baseline 0.751; subscript signs fixed per word).
+  - **Site-local regimes:** Khania's tablets and roundels are parallel systems, not a receipt → ledger pipeline (vocabulary J = 0.014, p = 0.0005; positively controlled). Zakros, with Arkhanes, is the island default, writing the shared format with no chancery. Phaistos's MM II tablets already carry the pan-Cretan layer without the chancery.
+  - **Off-island:** the platform extends at trace scale (46 records, 12 sites), and the chancery never travels.
+
+  *(R524, R534, R538, R541, R543, R548, R555, R562, R712)*
+- **Script tradition** CH → LA → LB: Linear A is the pivot where the tabular ledger was invented, a script-tradition fact firewalled from language. LA → LB keeps 11 of 16 ledger features. *(R481, R488)*
+- **Isolating-leaning typology.** The within-word MI gap is **0.62 bits** (lower bound 0.51; baseline 0.60 [0.51–0.68]), and the Zipf/Heaps profiles are natural-language. `-TE` is the one productive suffix. Terminal `-JE` is a *candidate* second relational ending: numeral-depleted, document-final and non-administrative, it survives source, site and genre screens, but is Thera-sensitive. The promotion gates cannot decide `-JE`, because they fail `-TE` too and R627 could never have passed `-JE`. *(R338, R411, R463, R489, R510, R623–R627, R688, R713)*
+- **Tablets were planned, not cramped** (short closing lines on 62% of tablets; versos sparser than rectos). *(R542)*
+- **Coverage (v3, current corpus).**
+  - Word types: **8.3% read / 66.4% function-assigned / 25.3% opaque** (965 types; baseline 6.5 / 74.8 / 18.7 of 1,237, where 711 glyph-damaged tokens counted as clean words).
+  - Lexical tokens: **18.2 / 68.1 / 13.8** (2,877; baseline 15.9 / 68.1 / 16.0).
+  - Read signs carry **85.8%** of sign occurrences.
+
+  *(R572, R712)*
+- **The capstone.**
+  - **94.0%** of everything written is formula, names and numbers (baseline 95.5%).
+  - The open-and-opaque residue is **216 tokens, 4.75%** (baseline 210, 3.99%). Its clean hard core, on the baseline, is 93 tokens (1.77%), dominated by numbered signs that are catalogued but unvalued.
+  - The baseline ceiling of ≤ 84.5% of types / 94.0% of tokens has not been recomputed on the current corpus.
+
+  *(R559, R572, R646, R655, R712)*
 
 ## FRAGILE / WIDE (real, but must not be hardened)
 
-- **KU-RO closure rate** — 61.5%, with a one-sided damage bound of **[61.5%, 80%]** (damage only ever deflated it): the *direction* is secure, the *rate* imprecise. The six pinned text corrections move the structural cell to **17/26 = 65.4%**; applying the complete public delta, including the ZA15b support reclassification, gives **17/27 = 63.0%**. Both are inside the band, but P12's registered trigger requires at least ten new undamaged computable sections and only one enters, so r632 reclassifies r629's provisional `SUPPORT` label as a **sensitivity result, not a prediction confirmation**. HT119's −2 → −1 change is reported as edition-anchored by the compiled GORILA-errata layer; no printed edition witness was directly inspected in-repo (r630; source status corrected by r679); HT127b's exact landing on 292 remains unadjudicated in-repo. The r637 word-identity sensitivity on HT9a (SigLA `SA-RO` vs `KU-RO`, worth ~1.5 closure points) was adjudicated and **retired** in r638: SigLA's own sign table carries the `KU-RO` signs on HT 9a — inside an `A-RU-KU-RO` word-grouping join whose split point is exactly the baseline's line break — while `SA-RO` is the *header* on both sides, so the catalogue row was an alignment artifact, confirmed by the public drawings (HT 9b's plain `KU-RO` as the same-tablet shape control). The closure instrument's word-identity flank is clean; only the GORILA fraction erratum on that line stays open (verdict-invariant either way). The committed-baseline headline stays 61.5% until edition-page adjudication rebases the corpus.
-- **Commodity-basket modularity** — Q = 0.21 [0.04–0.47], the least resampling-stable headline.
-- **Libation order-consistency C = 1.0** — robust in value but small-N (16 inscriptions; one re-segmentation would move it).
+- **KU-RO closure rate.** 16 of 25 testable sections close, **64%** (baseline 16/26 = 61.5%), with a CI lower bound of 44% and a one-sided damage bound of 80%. Only 40% close exactly; the synopsis's former "~48%" was an R410-era count, and the source gives 42% on the baseline. The *direction* is secure, the *rate* imprecise.
+  - The six pinned text corrections gave 17/26 on the baseline, and the complete public delta 17/27 = 63.0%. Both sit inside the band, but P12's registered trigger was not met, so R632 reclassifies R629's provisional `SUPPORT` as a sensitivity result.
+  - HT9a's SigLA `SA-RO` sensitivity is retired as an alignment artifact (R638). The GORILA fraction erratum on that line stays open, and it is verdict-invariant.
 
-## NULL / negative-space (surviving nulls — the empirical signature of a comprehensive description)
+  *(R459, R489, R527, R547, R629–R638, R712)*
+- **Commodity-basket modularity** — Q = 0.23 (baseline 0.21 [0.04–0.47]); a soft staple / aromatic split, not a community structure. *(R470, R489, R712)*
+- **Libation order-consistency C = 1.0** — robust in value but resting on 77 pairs from 16 inscriptions. *(R462, R489)*
 
-No calendar; no traceable cross-document transaction flow (the archive is independent snapshots); no within-tablet entry-sort; no grammatical-number agreement; no vowel harmony; no receipt→ledger pipeline at Khania (its tablets and roundels are parallel systems); the archive tracks documents, not individuals; the register seal is a *vocabulary* wall, not a *people* wall (one pan-Cretan naming culture across registers).
+## NOT DETECTED (nulls; control status per R712's reading against R688's rule)
 
-## The propose-and-test dichotomy
+Positively controlled, so they can be cited as absences:
+- the chancery outside Haghia Triada (above);
+- a receipt → ledger pipeline at Khania (above).
 
-Class-level function / metrology / sub-typing hypotheses can pass a within-corpus null; **every specific phonetic or lexical reading of an opaque item fails one** — across Linear B, Anatolian, Semitic, and Hurrian comparanda, theonyms, and operator etymologies (the two most-cited field readings, KU-RO ~ Semitic "all" and JA-SA-SA-RA-ME = Asherah, both fail at chance). The final one-target-at-a-time assault validated the sealing category-tags **KU / KA / RO / ZE / SI** and classed the **`*309`** (muster-paradigm category head) and **`*815`** (quantified vessel-class head group) sign-families, then formally exhausted the remainder.
+Not positively controlled, so they are stated as **not detected**:
+- **No calendar or dating formula.** The date-slot null finds only the libation head and A-DU; month lists have no control. *(R522)*
+- **No traceable cross-document transaction flow.** 86% of names are hapaxes and carry no linkage information; this rests on machinery checks only. *(R520)*
+- **No meaningful within-tablet entry-sort.** A small quantity-sort tendency is detected (+0.036, p = 0.0007), and commodity grouping is supported. *(R525)*
+- **No grammatical-number agreement.** Only near-deterministic agreement is detectable at family sizes of 10–20. *(R532)*
+- **No vowel harmony.** There is no planted-harmony control. An OCP-like identical-onset deficit is detected and replicates in Linear B. *(R528)*
+- **No cross-document tracking of individuals** (machinery only). *(R558)*
+- **No diachronic drift.** Place dominates time (commodity χ² 146 vs 20), but with one early archive time and place cannot be separated. *(R458, R554)*
+- **No certifiable orthographic site-localism.** Within-site agreement exceeds cross-site (p = 0.0017), but this is confounded with site-specific vocabulary; the clean formula test has 2 families. *(R538)*
+- **Textile.** R480 found TELA on one tablet; the Astra review found cloth signs on four documents the census missed. Open. *(R480, REEVALUATION §6)*
+- **The register seal is a vocabulary wall.** Whether one naming culture spans the admin and cult registers is underpowered. *(R557)*
+
+## Readings: the propose-and-test dichotomy
+
+Class-level function / metrology / sub-typing hypotheses can pass a within-corpus null. **No specific phonetic or lexical reading of an opaque item has passed one**, but most proposals could not have passed by construction:
+- 4 of R508's 26 Linear-B-transfer readings were substantively testable;
+- 3 of R518's 25 libation-word readings;
+- 2 of R519's 18 operator etymologies;
+- 27 of R517's 66 non-Linear-B cells had a comparand at all.
+
+They are therefore **unsupported, not refuted** (R688). The genuine no-matches stand: the Knossos/Amnisos-type transfers, and JA-SA-SA-RA-ME ≠ Asherah at five syllables. KU-RO ~ Semitic "all" is unadjudicated.
+
+The final one-target-at-a-time assault:
+- validated the sealing category-tags **KU / KA / RO / ZE / SI** (a non-person stratum);
+- classed the **`*815`** family as a quantified vessel-class head group;
+- classed the **`*309`** family as a muster-paradigm category head. This rests on one tablet, TY2, whose `*309` entries are mostly damaged, and it cannot be rechecked by its own code on the current corpus (R712).
+
+The remainder was formally exhausted at its attestation counts.
 
 ## EXTERNAL-EVIDENCE UPDATE (R617–R655; no headline movement)
 
@@ -40,7 +98,7 @@ Class-level function / metrology / sub-typing hypotheses can pass a within-corpu
 - **KN Zg 57 RU–vessel relation (strong lead, not a finding of meaning).** Token-level enrichment is extreme, but the target evidence is confined to **one distinct vessel base** and repeated observations are dependent. PA→vessel and KA→textile are underpowered. RU therefore remains a prioritized document/base-clustered test, not a semantic assignment.
 - **Allograph/codepoint layer (robust descriptive inventory, provisional transfer).** The exact crosswalk contains **267 mapping rows / 260 labels / 262 codepoints**, with seven one-to-many labels and five many-to-one codepoints. Nine of ten KN Zg 57b glyphs receive strict provisional suggestions from a training corpus that excludes all KN Zg 57/58 records. No sign identity is normalized automatically and no reading is promoted.
 - **Recurrence unlock (null).** No revised form crosses a standard recurrence threshold; there are **0 function-retest candidates, 0 READ candidates, and 0 promotions**. Frequency remains an unlock condition, not lexical evidence.
-- **Literature audit, Davis 2026 (class-level replication, lexical failure).** The formula *architecture* claims replicate — libation-family ordering with **0/50 pairwise inversions** (p ≈ 2.4e-10) — while every specific lexical/syntactic reading in the paper fails a within-corpus null (the subject-slot claim is falsified by SY Za 3; A-JA = "much", S1 = "gives", and VSO are unsupported). The one surviving screen hit is terminal `-JE` (see the typology bullet above); r625–r628 promoted it to a robust unnamed relational-ending *candidate* and bounded it with negative paradigm/productivity gates.
+- **Literature audit, Davis 2026 (class-level replication, lexical failure).** The formula *architecture* claims replicate — libation-family ordering with **0/50 pairwise inversions** (p ≈ 2.4e-10) — No specific lexical/syntactic reading in the paper is supported: the subject-slot claim is falsified by SY Za 3 (a genuine counter-example), and A-JA = "much", S1 = "gives" and VSO are unsupported. The one surviving screen hit is terminal `-JE` (see the typology bullet above). R625–R628 made it a robust unnamed relational-ending *candidate*; their paradigm and productivity gates cannot decide it, because they fail `-TE` too and R627 could never have passed `-JE` (R688, R713).
 - **FC-H named tests (r629, subsequently qualified).** The text-only run labelled P12 and P34 `SUPPORT`, P33 `UNDERPOWERED`, and forward-registered P36. It usefully showed 17/26 closure, six upward numeral edits, stable raw archive order, and two tighter touched residuals. However, it did not apply the 53 metadata changes and treated the coarse FC-H routing event as sufficient to score predictions whose exact r563 triggers were not met. R632 therefore preserves the measurements but reclassifies P12/P34 as sensitivities; P33 remains without a new join-derived test instance.
 - **Compiled-source adjudication (r630; source status corrected by r679).** The committed GORILA-errata control layer reports **HT119's corrected 68 as edition-anchored**, but no printed edition witness was directly inspected in-repo (1/6 corrections reported edition-anchored; the other five have no in-repo numeral surface — the SigLA sign table carries word signs only). Two pending GORILA-anchored errata are pre-declared with their impact computed today: no closure-verdict movement in any scenario, and **HT27a (335 → GORILA 355) would move its residual away from closure** (−13 → −33) — a recorded counter-instance to any "corrections always favour the model" narrative. P36's blind-scoring set now formally excludes the known errata records (append-only amendment, `reports/r630/p36_amendment.json`).
 
@@ -85,8 +143,25 @@ These rounds change no coverage percentage, no lexical READ, and no affiliation 
 
 ## Corrected / retired by the R410–R417 audit (do not re-inflate)
 
-The 16-event "Fisher p = 1.36e-42" (inflated → ~1e-14); the "ROC AUC = 1.0 perfect classifier" (retired — a small-N separation artifact); the R403 Theran Jaccard exclusivity (downgraded — a hapax artifact); KU-NI-SU = Knossos (it is a **cereal**); RU-KI-TO as the flagship anchor (corpus-internally absent, GORILA-only); and the pre-audit Tyrsenian / decisive-H_NEO framing.
+Retired or downgraded by the audit:
+- the 16-event "Fisher p = 1.36e-42" (inflated; the defensible figure is ~1e-14);
+- the "ROC AUC = 1.0 perfect classifier" (retired as a small-N separation artifact);
+- the R403 Theran Jaccard exclusivity (downgraded as a hapax artifact);
+- KU-NI-SU = Knossos (read as a cereal; R708 lists it among HT 86 / HT 95 roster recipients, unreconciled);
+- RU-KI-TO as the flagship anchor (corpus-internally absent, GORILA-only);
+- the pre-audit Tyrsenian / decisive-H_NEO framing.
+
+## Corrected by R712–R713 (September 2026; do not re-inflate)
+
+- **"Content-defined HT dossiers recover the physical find-spot deposits (1.87×)" is retracted.** R433's graph gave every content-linked pair that shares a find-spot an extra weight; without it, the lift is 1.00× (p = 0.46).
+- **"Names on 23.8% of roundels vs 3.7% of nodules" does not confirm "nodule = WHO".** Names are rarer on nodules.
+- **The genre map's and livestock subsystem's Zakros figures are withdrawn.** The mistagged Zakros ledgers were counted as 45 libation texts and as 125 votive livestock head; on the current corpus these are 3 and 0.
+- **Other stale statements:** "C ≥ 0.95 at every computable site" (Phaistos 0.9455); "~48% close exactly" (40%); the coverage line 6.5 / 74.8 / 18.7 (8.3 / 66.4 / 25.3 on the current corpus).
+- **Uncontrolled nulls** are stated as "not detected", not "absent".
 
 ## Affiliation (modest, firewalled, held lightly)
 
-A prior-dominated **~16% structured-subjective posterior, bounded [0.05, 0.30]** — never stated decisively, and unmoved by any reading. Corpus-internal-secure toponym anchors: **PA-I-TO** (Phaistos), **U-MI-NA-SI** (Amnisos), **SU-KI-RI-TA** (Sybrita), with **SE-TO-I-JA** (Setoia) a cult ethnikon.
+The affiliation question survives only as a prior-dominated **~16% structured-subjective posterior, bounded [0.05, 0.30]**. It is never stated decisively and is unmoved by any reading. The corpus-internal toponym anchors:
+- **PA-I-TO** (Phaistos), secure;
+- **U-MI-NA-SI** (Amnisos) and **SU-KI-RI-TA** (Sybrita), probable (R466);
+- **SE-TO-I-JA** (Setoia), a cult ethnikon.

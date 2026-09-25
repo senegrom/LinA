@@ -1,0 +1,140 @@
+{
+  "round": "r713",
+  "post_hoc": true,
+  "fingerprint": "0c7922f1f7c6b072071af5c98571d49388272855471ad2688f376f60e1881850",
+  "X1": {
+    "committed": {
+      "lift": 1.87,
+      "share": 59.23,
+      "p": 0.0
+    },
+    "as_committed": {
+      "0": {
+        "lift": 1.61,
+        "share": 51.12,
+        "p": 0.0
+      },
+      "1": {
+        "lift": 1.68,
+        "share": 53.42,
+        "p": 0.0
+      },
+      "2": {
+        "lift": 1.87,
+        "share": 59.23,
+        "p": 0.0
+      }
+    },
+    "w_findspot_0": {
+      "0": {
+        "lift": 1.0,
+        "share": 31.86,
+        "p": 0.4555
+      },
+      "1": {
+        "lift": 1.0,
+        "share": 31.86,
+        "p": 0.4555
+      },
+      "2": {
+        "lift": 1.0,
+        "share": 31.86,
+        "p": 0.4555
+      }
+    }
+  },
+  "X1_retract_1_87x": true,
+  "X2": {
+    "baseline": {
+      "zakros": "53    LIBATION=45, UNCLASSIFIABLE=3, SEAL_TAG=2, SEAL_OTHER=1, SEAL_WHO=1, LABEL_TAG=1",
+      "libation_total": 238.0,
+      "ledger_total": 191.0
+    },
+    "current": {
+      "zakros": "53    LEDGER=22, UNCLASSIFIABLE=20, NAMED_ALLOC=3, LIBATION=3, SEAL_TAG=2, SEAL_OTHER=1",
+      "libation_total": 196.0,
+      "ledger_total": 186.0
+    }
+  },
+  "X3": {
+    "baseline": {
+      "cult_head": 125.0,
+      "cult_entries": 8.0,
+      "za_cult_rows": 4
+    },
+    "current": {
+      "cult_head": 0.0,
+      "cult_entries": 0.0,
+      "za_cult_rows": 0
+    }
+  },
+  "text_corrections": [
+    {
+      "id": "T1",
+      "topic": "WHO / WHAT sealing systems",
+      "source": "analysis/r467_roundel_what_grammar_results.txt",
+      "quote": "PN/word % 23.8% 3.7% 63.9%",
+      "correction": "Names are rarer on nodules (3.7%) than on roundels (23.8%). The nodule's 'WHO' names the identity slot, whose bulk are non-person category tags (R464, R567); 'personal names occur on 23.8% of roundels versus 3.7% of nodules' does not confirm 'nodule = WHO'."
+    },
+    {
+      "id": "T2",
+      "topic": "Template C per site",
+      "source": "analysis/r543_minor_site_regimes_results.txt",
+      "quote": "PH 12 40 52/3 0.9455 0.00033 [0.786, 1.000]",
+      "correction": "Template C is 0.95-1.00 at HT, KH and ZA and 0.9455 [0.786, 1.000] at Phaistos (small N); not '>= 0.95 at every computable site'."
+    },
+    {
+      "id": "T3",
+      "topic": "SA-RA2",
+      "source": "analysis/r506_adu_sara2_operator_tests_results.txt",
+      "quote": "SA-RA2 H-S2 commodity-disbursement header SUPPORTED",
+      "correction": "SA-RA2 is an HT-only, line-initial account-category heading. R506 supported a commodity-disbursement header (H-S2); after the Astra review, Reading Edition 5.1 leaves the direction unresolved."
+    },
+    {
+      "id": "T4",
+      "topic": "Toponym anchors",
+      "source": "analysis/r466_toponym_geography_network_results.txt",
+      "quote": ">> U-MI-NA-SI = Amnisos [TOPONYM; PROBABLE]",
+      "correction": "PA-I-TO is a secure toponym anchor; U-MI-NA-SI and SU-KI-RI-TA are probable (R466), SE-TO-I-JA an ethnikon."
+    },
+    {
+      "id": "T5",
+      "topic": "-JE / -TE promotion gates",
+      "source": "analysis/r625_suffix_paradigm_network_results.txt",
+      "quote": "paradigm p=0.51809928, BH q=0.91936087",
+      "correction": "The paradigm, uncertainty and productivity gates cannot decide -JE: R625's gate fails -TE (p = 0.52) as well, and R627 could never have passed -JE (R688). -JE stays a candidate; the gates are uninformative, not negative."
+    },
+    {
+      "id": "T6",
+      "topic": "Non-LB comparand tests (R517)",
+      "source": "analysis/r517_nonlinb_comparand_tests_results.txt",
+      "quote": "family x candidate cells : 66",
+      "correction": "R517 reused R508's gates and 39 of its 66 cells had no comparand: its 'no reading passes' is untested, not failed (R688's relabelling applies)."
+    },
+    {
+      "id": "T7",
+      "topic": "Textile null",
+      "source": "docs/REEVALUATION_2026_09.md",
+      "quote": "**A08/A11 — confirmed as stated.** R480's textile census rests on TELA at one tablet (HT38, two ligatured tokens) while the literature discusses AB54/WA cloth uses on four documents: a reconciliation task, registered.",
+      "correction": "'Textile is a null' is open: the Astra review (A08) found cloth signs on four documents the census missed."
+    },
+    {
+      "id": "T8",
+      "topic": "HT-Wa block structure",
+      "source": "analysis/r566_target_370_results.txt",
+      "quote": "the bench ID numbering is CONTENT-SORTED -- 33 maximal",
+      "correction": "Only the hand-purity half of R464's HT-Wa structure stands (R489); the block contiguity reflects content-sorted catalogue numbering (R566)."
+    },
+    {
+      "id": "T9",
+      "topic": "KU-NI-SU",
+      "source": "analysis/r708_printed_edition_collation_results.txt",
+      "quote": "shared recipients: DA-ME, DI-DE-RU, KU-NI-SU, MI-NU-TE, SA-RU",
+      "correction": "KU-NI-SU is 'a cereal' in the synopsis (R421) but a roster recipient in R703 / R708's HT 86 / HT 95 readings; the two readings are not reconciled (flag, no change of reading)."
+    }
+  ],
+  "input_hashes": {
+    "baseline": "630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4",
+    "current": "3bc21e1c619990d28a069272ca315b2d2e2ac44947bd13fce8cc3e9e752d129c"
+  }
+}
