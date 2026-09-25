@@ -1,10 +1,12 @@
-"""Linear A sign reader: detect sign boxes (Faster R-CNN), classify each (ResNet-34; ensemble of the v1 and v2
-classifiers by default), order into lines, rescore each line with a sign-bigram model, split words (spacing rule and
-word-break model), merge numeral components.
+"""Linear A sign reader: detect sign boxes (Faster R-CNN), classify each (an ensemble of the classifiers v1 / v2,
+ResNet-34 at 112 px, and v3, ConvNeXt-Tiny at 224 px; by default the set chosen on the validation split), order into
+lines, rescore each line with a sign-bigram model, split words (spacing rule and word-break model), merge numeral
+components.
 
 Usage (from tools/signreader/, with the torch environment):
-  python reader.py read IMAGE [IMAGE ...] [--cls v1,v2] [--lm-weight 0.2] [--overlay OUT_DIR] [--det det_frcnn.pt]
-  python reader.py eval [--cls v1,v2] [--det det_frcnn.pt]
+  python reader.py read IMAGE [IMAGE ...] [--cls v1,v2,v3] [--lm-weight 0.2] [--overlay OUT_DIR] [--det det_frcnn.pt]
+  python reader.py eval [--cls v1,v2,v3] [--det det_frcnn.pt]
+                                             (--cls defaults to the set select_classifiers.py chose on val)
                                              score on the held-out documents (photo and drawing), detected vs gold
                                              boxes, with and without the sequence model and the word-break model;
                                              writes <WORK>/results/
@@ -22,7 +24,6 @@ from statistics import median
 
 import numpy as np
 import torch
-import torchvision
 from PIL import Image, ImageDraw, ImageOps
 from torchvision.transforms import v2 as T
 
@@ -31,47 +32,99 @@ from layout import SYL, WORD_GAP, decode, order_lines, to_tokens
 import scoring as sc
 from seqlm import BigramLM, line_sequences
 from train_boundary import Net as BoundaryNet, gap_crop
+from train_classifier import build_model
+from train_classifier_v3 import EVAL_MARGIN, context_canvas, windows
 from train_detector import build as build_detector
 
 DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-CLASSIFIERS = {"v1": "cls_resnet34.pt", "v2": "cls_v2.pt"}
+CLASSIFIERS = {"v1": "cls_resnet34.pt", "v2": "cls_v2.pt", "v3": "cls_v3.pt"}
+CHOICE = WORK / "results" / "classifier_choice.json"   # written by select_classifiers.py (chosen on val)
+TTA_MARGINS = (0.06, 0.12, 0.20)   # test-time windows for v3 members, when chosen on val
 TOPK = 5
 SIZE = 112
 
 
-class Ensemble:
-    """One or more sign classifiers; probabilities averaged per label over the Linear A label space."""
+def default_choice() -> tuple:
+    """(classifier set, v3 window margins) chosen on the validation split, if select_classifiers.py has run."""
+    if CHOICE.exists():
+        c = json.loads(CHOICE.read_text(encoding="utf-8"))
+        return tuple(c["versions"]), tuple(c.get("tta_margins", (EVAL_MARGIN,)))
+    return ("v1", "v2"), (EVAL_MARGIN,)
 
-    def __init__(self, versions):
+
+def default_versions() -> tuple:
+    return default_choice()[0]
+
+
+def crop_tensor(gray, box, size=SIZE):
+    """v1 / v2 input: the box plus 12 % margin, autocontrast, square-padded with its edge median, size x size."""
+    x0, y0, x1, y1 = box
+    w, h = x1 - x0, y1 - y0
+    m = 0.12
+    c = gray.crop((int(max(0, x0 - m * w)), int(max(0, y0 - m * h)), int(min(gray.width, x1 + m * w)),
+                   int(min(gray.height, y1 + m * h))))
+    c = ImageOps.autocontrast(c, cutoff=1)
+    s = max(c.size)
+    fill = int(np.median(np.asarray(c)[[0, -1], :]))
+    canvas = Image.new("L", (s, s), fill)
+    canvas.paste(c, ((s - c.width) // 2, (s - c.height) // 2))
+    t = T.functional.to_dtype(T.functional.to_image(canvas.resize((size, size), Image.BILINEAR)), torch.float32,
+                              scale=True)
+    return ((t - 0.5) / 0.25).expand(3, -1, -1)
+
+
+class Ensemble:
+    """One or more sign classifiers; probabilities averaged per label over the Linear A label space. Each member
+    prepares its own input as it was trained: v1 / v2 a padded crop (crop_tensor), v3 a context canvas and window
+    (train_classifier_v3.context_canvas / windows), averaged over `tta_margins` window margins."""
+
+    def __init__(self, versions, tta_margins=(EVAL_MARGIN,)):
+        self.tta = tuple(tta_margins)
         self.members = []
         for v in versions:
             ck = torch.load(WORK / "models" / CLASSIFIERS[v], map_location="cpu", weights_only=False)
-            m = torchvision.models.resnet34()
-            m.fc = torch.nn.Sequential(torch.nn.Dropout(0.2), torch.nn.Linear(m.fc.in_features, len(ck["classes"])))
+            m = build_model(len(ck["classes"]), ck.get("arch", "resnet34"), pretrained=False)
             m.load_state_dict(ck["state_dict"])
             m.eval().to(DEVICE)
             mask = torch.tensor(ck.get("la_mask", [True] * len(ck["classes"])))
-            self.members.append((m, ck["classes"], mask))
-        self.labels = sorted({c for _, cl, mk in self.members for c, k in zip(cl, mk.tolist()) if k})
+            self.members.append({"model": m, "classes": ck["classes"], "mask": mask,
+                                 "input": (ck.get("pipeline", "crop"), ck.get("size", SIZE))})
+        self.labels = sorted({c for mb in self.members for c, k in zip(mb["classes"], mb["mask"].tolist()) if k})
         lidx = {c: i for i, c in enumerate(self.labels)}
-        self.maps = [torch.tensor([lidx.get(c, -1) for c in cl]) for _, cl, _ in self.members]
+        self.maps = [torch.tensor([lidx.get(c, -1) for c in mb["classes"]]) for mb in self.members]
+
+    def inputs(self, gray, boxes, pipeline, size):
+        """A list of input batches (views) for one member type; their probabilities are averaged."""
+        if pipeline == "v3_canvas":
+            canv, cb = zip(*(context_canvas(gray, b) for b in boxes))
+            c = torch.from_numpy(np.stack(canv)).to(DEVICE)
+            bx = torch.tensor(cb, dtype=torch.float32, device=DEVICE)
+            return [windows(c, bx, False, m) for m in self.tta]
+        return [torch.stack([crop_tensor(gray, b, size) for b in boxes]).to(DEVICE)]
 
     @torch.no_grad()
-    def probs(self, x):
-        total = torch.zeros(x.shape[0], len(self.labels))
-        for (m, _, mask), mp in zip(self.members, self.maps):
-            with torch.autocast("cuda", dtype=torch.bfloat16, enabled=DEVICE.type == "cuda"):
-                logits = m(x).float().cpu()
-            logits[:, ~mask] = -1e9
-            p = torch.softmax(logits, 1)
+    def probs(self, gray, boxes):
+        total = torch.zeros(len(boxes), len(self.labels))
+        prepared = {}
+        for mb, mp in zip(self.members, self.maps):
+            if mb["input"] not in prepared:
+                prepared[mb["input"]] = self.inputs(gray, boxes, *mb["input"])
+            p = 0
+            for x in prepared[mb["input"]]:
+                with torch.autocast("cuda", dtype=torch.bfloat16, enabled=DEVICE.type == "cuda"):
+                    logits = mb["model"](x).float().cpu()
+                logits[:, ~mb["mask"]] = -1e9
+                p = p + torch.softmax(logits, 1)
+            p = p / len(prepared[mb["input"]])
             keep = mp >= 0
             total[:, mp[keep]] += p[:, keep]
         return total / len(self.members)
 
 
 class Reader:
-    def __init__(self, versions=("v1", "v2"), detector="det_frcnn.pt", boundary="boundary_resnet18.pt"):
-        self.cls = Ensemble(versions)
+    def __init__(self, versions=None, detector="det_frcnn.pt", boundary="boundary_resnet18.pt", tta_margins=None):
+        chosen, tta = default_choice()
+        self.cls = Ensemble(versions or chosen, tta_margins or tta)
         self.det, self.thr = None, None
         if detector and (WORK / "models" / detector).exists():
             dk = torch.load(WORK / "models" / detector, map_location="cpu", weights_only=False)
@@ -119,28 +172,11 @@ class Reader:
             out.append(flags)
         return out
 
-    @staticmethod
-    def crop_tensor(gray, box):
-        x0, y0, x1, y1 = box
-        w, h = x1 - x0, y1 - y0
-        m = 0.12
-        c = gray.crop((int(max(0, x0 - m * w)), int(max(0, y0 - m * h)), int(min(gray.width, x1 + m * w)),
-                       int(min(gray.height, y1 + m * h))))
-        c = ImageOps.autocontrast(c, cutoff=1)
-        s = max(c.size)
-        fill = int(np.median(np.asarray(c)[[0, -1], :]))
-        canvas = Image.new("L", (s, s), fill)
-        canvas.paste(c, ((s - c.width) // 2, (s - c.height) // 2))
-        t = T.functional.to_dtype(T.functional.to_image(canvas.resize((SIZE, SIZE), Image.BILINEAR)), torch.float32,
-                                  scale=True)
-        return ((t - 0.5) / 0.25).expand(3, -1, -1)
-
     @torch.no_grad()
     def classify(self, gray, boxes, k=TOPK):
         if not boxes:
             return []
-        x = torch.stack([self.crop_tensor(gray, b) for b in boxes]).to(DEVICE)
-        conf, idx = self.cls.probs(x).topk(k, dim=1)
+        conf, idx = self.cls.probs(gray, boxes).topk(k, dim=1)
         return [[(self.cls.labels[i], float(c)) for i, c in zip(ii.tolist(), cc.tolist())] for ii, cc in zip(idx, conf)]
 
     @torch.no_grad()
@@ -243,12 +279,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd", choices=["read", "eval"])
     ap.add_argument("images", nargs="*")
-    ap.add_argument("--cls", default="v1,v2")
+    ap.add_argument("--cls", default=None, help="classifiers, e.g. v1,v2,v3 (default: the set chosen on val)")
     ap.add_argument("--lm-weight", type=float, default=0.2)
     ap.add_argument("--overlay", default=None)
     ap.add_argument("--det", default="det_frcnn.pt")
     a = ap.parse_args()
-    versions = tuple(a.cls.split(","))
+    versions = tuple(a.cls.split(",")) if a.cls else default_versions()
     if a.cmd == "eval":
         evaluate(versions, a.det)
         return

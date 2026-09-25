@@ -71,6 +71,12 @@ class SignReaderLayoutTests(unittest.TestCase):
         self.assertEqual((s["sign_matches"], s["gold_signs"], s["pred_signs"]), (3, 4, 4))
         self.assertEqual((s["num_matches"], s["word_hits"]), (1, 1))
 
+    def test_gold_tokens_damage_keeps_legible_signs_but_not_the_word(self):
+        data = {"X": {"transliteratedWords": ["]RA-RI", "KU-RO", "PI-[?]-SE", "KU-RO[", "[?]", "\n", "5", "]E["]}}
+        signs, nums, words = self.scoring.gold_tokens("X", data)
+        self.assertEqual(signs, ["RA", "RI", "KU", "RO", "PI", "SE", "KU", "RO", "E"])
+        self.assertEqual((nums, words), ([5], ["KU-RO"]))
+
     def test_gold_tokens_from_the_corpus(self):
         signs, nums, words = self.scoring.gold_tokens("HT13")
         self.assertIn("KU-RO", words)

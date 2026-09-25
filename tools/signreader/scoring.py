@@ -29,18 +29,23 @@ def norm(t: str) -> str:
 
 
 def gold_tokens(doc: str, data: dict | None = None):
+    """Gold signs, numerals and words of a document. Damage written into a syllabic token (']KU-RO', 'KU-RO[',
+    'PI-[?]-SE', as in R710's current corpus) keeps the token's legible signs as gold signs, but the token no longer
+    counts as a word to be read exactly; '[?]' is an illegible sign and is not scored."""
     data = data or corpus()
     signs, nums, words = [], [], []
     for t in data[doc].get("transliteratedWords") or []:
         if t in ("\n", DIVIDER) or LACUNA in t:
             continue
         t2 = norm(t)
-        if "-" in t2 and all(SIGN.match(s) for s in t2.split("-")):
-            parts = t2.split("-")
-            signs += parts
-            words.append(t2)
-        elif SIGN.match(t2):
-            signs.append(t2)
+        core = t2[1:] if t2.startswith("]") else t2
+        core = core[:-1] if core.endswith("[") else core
+        damaged = core != t2 or "[?]" in core
+        parts = core.split("-")
+        if all(SIGN.match(p) or p == "[?]" for p in parts) and any(SIGN.match(p) for p in parts):
+            signs += [p for p in parts if p != "[?]"]
+            if len(parts) >= 2 and not damaged:
+                words.append(core)
         elif t2.isdigit():
             nums.append(int(t2))
     return signs, nums, words

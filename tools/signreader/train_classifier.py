@@ -24,7 +24,7 @@ from config import WORK  # noqa: E402
 ROOT = WORK
 SIZE = 112
 CTX = 0.40          # context cached around each box (fraction of box size, each side)
-EPOCHS = int(sys.argv[1]) if len(sys.argv) > 1 else 30
+EPOCHS = int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].isdigit() else 30
 BATCH = 128
 SEED = 709
 
@@ -60,8 +60,8 @@ def square_pad(img: Image.Image, fill: int) -> Image.Image:
 
 
 class Crops(Dataset):
-    def __init__(self, items, train: bool):
-        self.items, self.train = items, train
+    def __init__(self, items, train: bool, size: int = SIZE):
+        self.items, self.train, self.size = items, train, size
         self.aug = T.Compose([
             T.RandomAffine(degrees=8, translate=(0.04, 0.04), scale=(0.9, 1.1), shear=4),
             T.ColorJitter(brightness=0.35, contrast=0.35),
@@ -72,9 +72,12 @@ class Crops(Dataset):
     def __len__(self):
         return len(self.items)
 
+    def arr(self, it):
+        return it["arr"]
+
     def __getitem__(self, i):
         it = self.items[i]
-        arr = it["arr"]
+        arr = self.arr(it)
         bx0, by0, bx1, by1 = it["box"]
         w, h = bx1 - bx0, by1 - by0
         if self.train:  # jitter the crop window around the box
@@ -87,7 +90,7 @@ class Crops(Dataset):
         img = Image.fromarray(arr[cy0:cy1, cx0:cx1] if cy1 > cy0 + 2 and cx1 > cx0 + 2 else arr)
         img = ImageOps.autocontrast(img, cutoff=1)
         fill = int(np.median(np.asarray(img)[[0, -1], :]))
-        img = square_pad(img, fill).resize((SIZE, SIZE), Image.BILINEAR)
+        img = square_pad(img, fill).resize((self.size, self.size), Image.BILINEAR)
         t = T.functional.to_image(img)
         t = T.functional.to_dtype(t, torch.float32, scale=True)
         if self.train:
@@ -97,9 +100,17 @@ class Crops(Dataset):
         return t.expand(3, -1, -1), it["y"]
 
 
-def build_model(n_classes: int) -> nn.Module:
-    m = torchvision.models.resnet34(weights=torchvision.models.ResNet34_Weights.IMAGENET1K_V1)
-    m.fc = nn.Sequential(nn.Dropout(0.2), nn.Linear(m.fc.in_features, n_classes))
+def build_model(n_classes: int, arch: str = "resnet34", pretrained: bool = True) -> nn.Module:
+    """ImageNet-initialised backbone with a fresh head (pretrained=False when a trained state_dict follows)."""
+    if arch == "resnet34":
+        m = torchvision.models.resnet34(weights=torchvision.models.ResNet34_Weights.IMAGENET1K_V1 if pretrained else None)
+        m.fc = nn.Sequential(nn.Dropout(0.2), nn.Linear(m.fc.in_features, n_classes))
+    elif arch == "convnext_tiny":
+        m = torchvision.models.convnext_tiny(
+            weights=torchvision.models.ConvNeXt_Tiny_Weights.IMAGENET1K_V1 if pretrained else None)
+        m.classifier[2] = nn.Sequential(nn.Dropout(0.2), nn.Linear(m.classifier[2].in_features, n_classes))
+    else:
+        raise ValueError(f"unknown arch {arch}")
     return m
 
 

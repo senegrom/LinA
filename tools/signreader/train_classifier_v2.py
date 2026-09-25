@@ -22,8 +22,8 @@ from train_classifier import Crops, build_model, SIZE, CTX  # noqa: E402
 from config import WORK  # noqa: E402
 
 ROOT = WORK
-EPOCHS1 = int(sys.argv[1]) if len(sys.argv) > 1 else 18
-EPOCHS2 = int(sys.argv[2]) if len(sys.argv) > 2 else 12
+EPOCHS1 = int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].isdigit() else 18
+EPOCHS2 = int(sys.argv[2]) if len(sys.argv) > 2 and sys.argv[2].isdigit() else 12
 MIN_TRAIN = 8
 MAX_SIDE = 192
 EXCLUDE = {"UNIDENTIFIED", "LB:UNLABELLED", "LB:OTHER"}
@@ -35,7 +35,7 @@ def load_index(name):
     return d["images"]
 
 
-def crops_from(images, source, splits):
+def crops_from(images, source, splits, max_side=MAX_SIDE):
     out, cache = [], {}
     for name, im in images.items():
         if im["split"] not in splits:
@@ -57,8 +57,8 @@ def crops_from(images, source, splits):
             ex0, ey0, ex1, ey1 = max(0, x0 - mx), max(0, y0 - my), min(W, x1 + mx), min(H, y1 + my)
             c = g.crop((ex0, ey0, ex1, ey1))
             s = 1.0
-            if max(c.size) > MAX_SIDE:
-                s = MAX_SIDE / max(c.size)
+            if max(c.size) > max_side:
+                s = max_side / max(c.size)
                 c = c.resize((max(1, round(c.width * s)), max(1, round(c.height * s))), Image.BILINEAR)
             out.append({"arr": np.asarray(c, dtype=np.uint8),
                         "box": (round((x0 - ex0) * s), round((y0 - ey0) * s), round((x1 - ex0) * s), round((y1 - ey0) * s)),
