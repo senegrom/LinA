@@ -1,0 +1,90 @@
+==============================================================================
+R714 -- THE ROUND INVENTORY: WHAT STANDS, WHAT CAN GO
+==============================================================================
+
+SCRIPTS  719 in analysis/: 691 before R687 (192 without a round id), 28 from R687 on; 737 other files in analysis/
+CITED    200 pre-R687 round ids with a script are cited by the current documents; 209 cited rounds are classified (reading pass):
+         CURRENT 130, QUALIFIED 26, CORRECTION 19, DELIVERABLE 15, HISTORICAL 11, SUPERSEDED 7, RETRACTED 1
+         cited but unclassified (ranges and passing mentions): 0
+KEEP     238 scripts (210 pre-R687): roots 229, kept only as dependencies 9; files 240, report folders 54
+LEGACY   58 scripts (58 pre-R687), 56 results files, 27 generated files
+DISCARD  423 scripts (423 pre-R687), 414 results files
+DISCARD  by class: UNCITED 289, no round id 130, HISTORICAL 3, SUPERSEDED 1
+R664-R686 (the parallel agent's rounds) outside KEEP: 0
+HAZARDS  scripts that write a hand-maintained document: update_findings.py -> FINDINGS.md (DISCARD)
+MENTIONS 2 of 837 DISCARD paths are named in a current document or an analysis note (to be edited if the discard runs)
+         (nothing is removed by this round)
+
+CORRECTED 20 classified rounds carry R712 / R713 corrections; CURRENT -> QUALIFIED: R433, R450, R476, R479, R480, R564, R572
+
+THE IMPORTANT PRE-R687 RESULTS THAT HOLD: 136 rounds (CURRENT / QUALIFIED, HIGH / MEDIUM) in reports/r714/current_results.tsv; HIGH ones ('*' = corrected by R712 / R713):
+  R377  QUALIFIED Of R348's 9 positional-bias suffix candidates only -TE (R338 allative) is a unified grammatical morpheme; the others are phonotactic/polysemous or register-bound endings,
+  R397  QUALIFIED KU-RO = Σ(entries) holds arithmetically (R397: 15/25 = 60.0% of sections close within ±1 against a 3.8% random-pairing null); the rate now cited is R459's 16/26 = 61.5% (
+  R411  CURRENT   Information-theoretic typing puts Linear A as isolating-leaning with weak/light affixation: no cross-boundary entropy spike, short tokens (mean 1.95 signs), only moderate
+  R415  QUALIFIED The affiliation joint posterior for (H_NEO, H_AEG_CYCLADIC, H_ANATOLIAN_IE) is ~0.16 (0.1647 naive / 0.1625 discounted), carried only as a firewalled, prior-dominated, st
+  R445  CURRENT   Grain (GRA) anchors a two-tier Haghia Triada economy (Villa Magazine bulk storage vs a Casa allocation dossier kept by HT Scribe 6), with cereal kind marked by syllabic w
+  R448  CURRENT   Oil is the secondary staple: OLE 735 units in 108 entries and OLIV 331 units in 27 entries, about 10x below grain at HT (447 vs ~4,598 units), with no recorded olive-to-o
+  R450* QUALIFIED Linear A has two opposed sealing systems: the Khania Wc roundels (101) are single-sign commodity/object labels (81% logograms, no PNs, no written numerals = WHAT), the HT
+  R457  CURRENT   Cyperus (CYP) is a small high-value aromatic register: 153.5 units in 63 entries in small fractional amounts, Khania-enriched by incidence (4.64x), heading its own aromat
+  R458  CURRENT   No diachronic drift survives rarefaction/permutation: the commodity mix is flat (perm p=0.16) and resolves to place (HT-vs-KH chi2≈148 vs early-vs-late ≈20); openers, clo
+  R459  CURRENT   KU-RO = Σ(entries) closes on 16/26 = 61.5% of undamaged testable sections (structural read; 12/24 = 50.0% strict-local), robust to fraction policy; PO-TO-KU-RO nests subt
+  R462  CURRENT   The libation formula follows one canonical slot order (A-TA-I-*301-WA-JA < toponym < deity < U-NA-KA-NA-SI < I-PI-NA-MA < SI-RU-TE) with order-consistency C = 1.0 (77/77 
+  R463  CURRENT   Within-word adjacent mutual information sits +0.60 bits above a frequency-matched positional-shuffle null (z=+37, Miller-Madow corrected): a genuine sequential/phonotacti
+  R464* QUALIFIED Tag-dedicated scribal hands work the 858-nodule HT Wa archive (43/51 hands write one tag; hand-purity z = -20, ROBUST per R489); the block contiguity (29 runs vs 720 ± 10
+  R466* CURRENT   The administratively used toponyms are an HT-centred handful: PA-I-TO (Phaistos; secure; HT 97a, HT 120), U-MI-NA-SI (Amnisos) and SU-KI-RI-TA (Sybrita) as probable, SE-T
+  R467* CURRENT   The Khania roundel is a one-slot label whose quantity is off-text (numerals on 4.6% of roundels vs 77.1% of tablets); multi-sign/PN words sit on 23.8% of roundels vs 3.7%
+  R468  CURRENT   Corpus arithmetic pins only J = 1/2 (HT104's undamaged closure); U+10744 = 1/8 follows only under additivity, and the remaining ~15 fraction signs are arithmetically unde
+  R470  CURRENT   Tablet commodity co-occurrence forms a soft staple core (GRA-OLE-OLIV-*30x) against an aromatic core (CYP), bridged by FIG, VIN and OLE: modularity Q = 0.21 (R489 CI [0.0
+  R473  QUALIFIED A small, roundel-concentrated object/vessel-class sign module (32 types, 14 attested at least twice: *4NN-VS series, *164, *322, GAL) exists. It is disjoint from count-un
+  R475  CURRENT   Integer notation is purely additive Aegean (glyph decode = editor integer on 1,292/1,297 = 99.6%); the surviving corpus administers ~8.6k notational units of bulk staples
+  R476* QUALIFIED A rule-based classifier gives every inscription one functional genre: 91.1% receive a positive genre (SEAL_TAG 49.6%, LIBATION 13.8%, LEDGER 11.1%, SEAL_WHAT 7.1% …; 8.9%
+  R477  CURRENT   The chancery is a functional closed class of about five formally name-shaped operators, told apart by slot rather than spelling: KU-RO (34 docs), SA-RA2 (20), KI-RO (12),
+  R478  CURRENT   Ledger entries follow PN < CLF < COM < NUM with order-consistency C = 0.992 (raw and hoisted) over 915 multi-slot entries against a 0.50 null (p = 0.00005); the numeral i
+  R479* QUALIFIED Livestock is the smallest commodity subsystem (27 of 1,721 records, 1.6%; ~282 counted head); OVIS/SUS/EQU are absent and BOS occurs only in GRA+BOSm; counted animals use
+  R480* QUALIFIED Textile is a null: the TELA ideogram occurs only on HT38 (two ligatured tokens) and *164 is 13 bare Khania roundels; under a roundel baseline the 'Khania textile hub' enr
+  R481  CURRENT   LinA→LinB administrative format on a 16-feature ledger: 11 continuity, 2 divergence (Linear B splits dry/liquid metrology and marks human gender), 2 partial/parallel, 1 L
+  R484  CURRENT   Wine (VIN, 739.5 units) and figs (the bare NI ideogram, no FIC token, 391.7 units) are mid-tier secondary staples; VIN is lightly sub-typed by a small saturating adjunct 
+  R485  QUALIFIED A train-only slot order recovers PN<CLF<COM<NUM and predicts held-out entry order at 99.3% (296/298) against a 98.3% per-set majority and 45.7% random baseline; it valida
+  R488  CURRENT   CH→LA is a partial inheritance and a sharper break than LA→LB: LA takes commodity ideograms, additive numerals, a fraction series and sealed-clay tagging from CH (cited),
+  R489* CURRENT   Bootstrap and jackknife bounds show three robust results: template C = 0.992 [0.984–0.998], hand-purity z = -20.0 ± 0.10 and the MI gap 0.60 [0.51–0.68] bits. Libation C 
+  R505  CURRENT   The *4NN-VS series is a counted vessel/container class (Unicode vessel-block shape, numeral-counted on ledgers vs bare on roundels, disjoint from count-units); *411/*408/
+  R506* QUALIFIED SA-RA2 is an HT-only, line-initial heading followed by a commodity (18/20 vs a 0.11 baseline, p = 9.5e-16), not a total or cult word, with its 'disbursement' direction un
+  R508  QUALIFIED Of 26 Linear-B-transfer readings only 4 were substantively testable and none passed. The four no-matches stand (KU-NI-SU ~ ko-no-so, A-RI-NI-TA ~ a-mi-ni-so, DA-RI-DA ~ t
+  R510  CURRENT   Of 10 name-edge affixes only -TE reaches the grammatical-function bar (re-verifying R338: edge-enriched, both registers, non-counted slot); U-NA-/JA-SA-/A-TA- are bound c
+  R517* QUALIFIED Across 22 candidates × 3 families (Anatolian, Semitic, Hurrian; 66 cells) no proposed reading beat the skeleton-match null, but 39 cells had no cited comparand and the on
+  R518  QUALIFIED Of 25 libation-word theonym/liturgical readings only 3 were substantively testable and none passed; JA-SA-SA-RA-ME ≠ Asherah stands as a genuine five-syllable no-match. E
+  R519  QUALIFIED Of the 18 operator-etymology tests only 2 were substantively testable and neither passes; 9 were unpassable by length, 3 by category and 4 strict matches were gated out (
+  R520* CURRENT   No traceable cross-document transaction flow: same party + same commodity linkage gives 5 matches vs null 2.4 (p=0.09), mostly recto/verso of one tablet; names are site-f
+  R522  CURRENT   Linear A records no calendar or dating apparatus: 0 me-no-shaped tokens, no month-list or 'month N' frame; the date-slot null surfaces only the libation head (11/11 docum
+  R524  CURRENT   The syllabary is pan-Cretan: all sites draw on one inventory; 2 of 59 syllabograms are single-site but neither beats a sampling null, repertoire sizes follow sample depth
+  R525  CURRENT   No within-tablet entry sort: quantity-sort rejected (monotonicity 0.73 vs null 0.70, a negligible +0.04), roster order undetermined (a stable set, not an order); only lay
+  R528  CURRENT   There is no vowel harmony: identity and class indices are null under all three nulls. Identical-onset adjacent syllables show an OCP-like deficit (0.051 vs 0.078, p ≈ 0.0
+  R532  CURRENT   No grammatical-number agreement: after tablet/genre and distant-numeral controls no word-form family covaries with numeral class (BH-corrected), while the machinery's pos
+  R533  CURRENT   Across the HT archive the operators form magnitude tiers (medians KI-RO 1 < entries 4 ≲ SA-RA2 10 ≪ KU-RO 87; KI-RO vs KU-RO p = 0.0002), not a reconciling flow system: 0
+  R534  QUALIFIED Zakros (44 records / 31 tablets under the ID-series gate) writes the shared ledger format (template C = 0.955, p = 0.0002; a canonical-slot KU-RO on ZA15b that does not c
+  R538  CURRENT   Spelling is 75–90% standardized (identical-pair index 0.751 raw, 0.895 under the strict morphology firewall), with no certifiable site-localism (within- vs cross-site p ≈
+  R541  CURRENT   Metrology is pan-Cretan: fraction signs at 13 sites (HT holds 52% of fraction tokens, below its syllabogram share), the {1/2, 1/4} spine head at every major site, spine c
+  R542  CURRENT   Linear A tablets were planned, not cramped: flat body density, short closing lines (the last line is the document minimum on 62% of tablets; d = −1.38, p = 0.0002), KU-RO
+  R543* CURRENT   Beyond HT, KH and ZA, the minor sites resolve into three regimes plus satellites: Arkhanes patterns with Zakros as the island default, Phaistos and Malia are own-profile 
+  R547* CURRENT   Damage deflates rather than drives the headlines: HT is better preserved (mean damage 0.49 vs 0.74), yet the non-HT operator absence is damage-robust (32 expected vs 2 ob
+  R548  CURRENT   The MM II Phaistos cluster already writes the pan-Cretan layer while the HT chancery is absent: entry template C = 0.923 (the HT-trained order predicts 29/30 PH entries),
+  R554  CURRENT   The context field is the corpus's only internal dating: 80.8% of records are stamped but HT is blanket LM IB and only 43 records (2.5%) are MM-stamped; nothing in the wri
+  R555  CURRENT   Khania tablets and roundels are parallel systems, not a receipt→ledger pipeline (vocabulary J=0.0165, instrument-permutation p=0.0005, below both split-half baselines); K
+  R557  CURRENT   Libation dedicant-slot name candidates rarely recur in the ledgers (2 exact matches among 79 types vs 15.6 expected under a same-stock split-half, but at the HT-vs-others
+  R558  CURRENT   The KI-RO arrears population (16 occurrences on 12 documents) shows no cross-document tracking of individuals. Repeat debtors sit at the hub-recurrence rewiring baseline 
+  R559* CURRENT   95.5% of everything written is formula, names and numbers; the open-and-opaque residue it defines (frequency < 3, no repeated n-gram, no known structure, opaque) was 228 
+  R562  CURRENT   The off-island corpus (46 records, 12 sites; 2.7% of the corpus) is a pan-Aegean extension of the platform at trace scale (syllabary, entry template, fractions, divider a
+  R564* QUALIFIED The *309 family on TY2 is a muster-paradigm category head — a roster-category column with a closed subcategory-tail grammar over integer-only large tallies — with all fiv
+  R565  CURRENT   The *815 family on HT31 is a quantified vessel-ideogram-class head group (U+106A2 vessel-block anchor; line-initial heads with integer tallies 10/400/300/3000, not a summ
+  R567  CURRENT   The heavy HT-Wa tags KU, KA, RO and ZE are WHO-instrument category tags (a non-person stratum): person/abbreviation models fail per-tag volume exceedance (p = 0.0005 each
+  R572* QUALIFIED Coverage v3: word-types 6.5% READ / 74.8% FUNCTION / 18.7% OPAQUE (N = 1,237); lexical tokens 15.9 / 68.1 / 16.0 (N = 3,591); opaque-token share 11.4–18.6% across sensiti
+  R623  CURRENT   Davis 2026's offering-formula architecture replicates at class level (16 documents, 50 pairwise comparisons, 0 inversions); terminal -JE (7 types) and -TE (44) are the on
+  R625* CURRENT   Terminal -JE (7 types / 8 occurrences) is a robust unnamed relational-ending candidate — numeral-depleted, document-final, non-administrative (type screen q = 0.0023), su
+  R626  QUALIFIED Formula family order replicates (16 documents, 50 comparisons, 0 inversions; an ordered optional-slot grammar with no new lexical function); -JE (and -TE, -TI) fail the u
+  R627* QUALIFIED Held-out affix productivity: 0/100 prefixes and suffixes pass (BH q = 1 throughout), but only 60/100 could have passed and -JE could not, so its -JE gate is untested rath
+
+Outputs:
+  reports/r714/round_inventory.tsv
+  reports/r714/current_results.tsv
+  reports/r714/discard_list.tsv
+  reports/r714/inventory.json

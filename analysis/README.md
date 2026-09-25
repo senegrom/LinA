@@ -204,6 +204,12 @@ R709 collates the digital baseline against GORILA I–IV, Younger's pages and th
 None
 assigns a value, promotes a reading, or bears on affiliation.
 
+R714 inventories the archive by use. It keeps 238 scripts: every round from R687 on, every cited round that still
+holds, corrects, delivers or is re-run, and everything current code, tests and tools use. Another 58 serve only the
+legacy browse layer (`dashboard_v3.html`, `viz/`). It proposes 423 scripts and their 414 results files for discard;
+removing them changes no test outcome. `reports/r714/current_results.tsv` lists the 136 important pre-R687 results
+that hold, with R712's and R713's corrections attached. The round removes nothing.
+
 ## Cretan Hieroglyphic legacy guard
 
 The unnumbered `cretan_hieroglyphic*` files are retained as historical research

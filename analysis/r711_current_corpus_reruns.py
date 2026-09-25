@@ -93,6 +93,12 @@ def sha256(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def text_sha(path: Path) -> str:
+    """sha256 with CRLF read as LF, so a fingerprint is the same on every checkout (git's autocrlf rewrites the line
+    endings of text files)."""
+    return hashlib.sha256(Path(path).read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+
+
 def seeds_of(rnd: str) -> tuple:
     return DEPENDENT_SEEDS if rnd in HASH_DEPENDENT else (0,)
 
@@ -100,11 +106,11 @@ def seeds_of(rnd: str) -> tuple:
 def fingerprint() -> str:
     """Everything the re-runs depend on: both corpora, R709's harness, every round's source and committed JSON, the
     Linear B inputs, the seed plan. Unchanged -> the committed rows are carried forward (the runs are deterministic)."""
-    parts = [sha256(BASELINE), sha256(CURRENT), sha256(ROOT / "analysis" / "r709_plate_collation_errata.py")]
+    parts = [text_sha(BASELINE), text_sha(CURRENT), text_sha(ROOT / "analysis" / "r709_plate_collation_errata.py")]
     for rnd, rel in r709.RERUN_ROUNDS:
-        parts += [rnd, sha256(ROOT / rel), sha256(r709.committed_json_path(rnd)), str(seeds_of(rnd))]
+        parts += [rnd, text_sha(ROOT / rel), text_sha(r709.committed_json_path(rnd)), str(seeds_of(rnd))]
     for p in sorted((ROOT / "data" / "external" / "zolden").glob("*.tsv")):
-        parts.append(sha256(p))
+        parts.append(text_sha(p))
     parts += [f"harness={HARNESS}", json.dumps(r709.DEPENDS, sort_keys=True)]
     return hashlib.sha256("|".join(parts).encode("utf-8")).hexdigest()
 

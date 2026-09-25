@@ -258,6 +258,12 @@ def sha256(path: Path) -> str:
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
+def text_sha(path: Path) -> str:
+    """sha256 with CRLF read as LF, so a fingerprint is the same on every checkout (git's autocrlf rewrites the line
+    endings of text files)."""
+    return hashlib.sha256(Path(path).read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+
+
 # ----------------------------------------------------------------------------- sandbox (subprocess entry point)
 
 def _sandbox_cli(script: str, corpus: str, outdir: str, upstream_json: str | None) -> None:
@@ -534,9 +540,9 @@ def post_hoc(runs_meta: dict) -> dict:
 
 
 def fingerprint() -> str:
-    parts = [sha256(BASELINE), sha256(CURRENT), sha256(Path(__file__)), f"harness={HARNESS}"]
+    parts = [text_sha(BASELINE), text_sha(CURRENT), text_sha(Path(__file__)), f"harness={HARNESS}"]
     for s in sorted({c["source"] for c in CLAIMS}):
-        parts += [s, sha256(ROOT / "analysis" / f"{s}.py"), sha256(ROOT / "analysis" / f"{s}_results.txt")]
+        parts += [s, text_sha(ROOT / "analysis" / f"{s}.py"), text_sha(ROOT / "analysis" / f"{s}_results.txt")]
     return hashlib.sha256("|".join(parts).encode("utf-8")).hexdigest()
 
 

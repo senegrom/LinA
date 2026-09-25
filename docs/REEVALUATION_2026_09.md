@@ -946,5 +946,23 @@ votive livestock from 125 head to 0.
 
 The synopsis documents (STATE, FINDINGS, ABSTRACT, README, START_HERE, the paper) now carry the rechecked values.
 
+## 14. The round inventory (R714)
+
+The archive's 691 pre-R687 scripts were sorted by use, not by age. A script stays if current work stands on it:
+- a round from R687 on;
+- a cited round whose result still holds, or that corrects, delivers or re-runs something;
+- anything the tests and tools use;
+- the generator of a current document;
+- everything these import or read.
+
+That keeps 238 scripts. Another 58 serve only the old browse layer (the dashboard and the viz pages). The remaining
+423 scripts and their 414 results files carry nothing current. Removing them in a clean checkout changes no test
+outcome.
+
+The 136 important pre-R687 results that still hold are listed in one table, with R712's and R713's corrections
+attached. Seven of them are now qualified rather than current.
+
+Nothing has been removed. Removal is a separate step, and git keeps every file.
+
 *Nothing in this document assigns a value to a sign, promotes a reading, or
 bears on language affiliation. Its claims are about instruments.*

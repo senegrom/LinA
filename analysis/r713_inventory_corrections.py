@@ -88,6 +88,12 @@ def sha(path: Path) -> str:
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
+def text_sha(path: Path) -> str:
+    """sha256 with CRLF read as LF, so a fingerprint is the same on every checkout (git's autocrlf rewrites the line
+    endings of text files)."""
+    return hashlib.sha256(Path(path).read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+
+
 def sandbox(script: Path, corpus: Path, tag: str, seed: str = "0") -> str:
     """Run `script` in R712's sandbox (cached by script, corpus and seed); return its results text ('' on failure)."""
     key = hashlib.sha256(f"{sha(script)}|{sha(corpus)}|{seed}".encode()).hexdigest()[:16]
@@ -195,8 +201,8 @@ TEXT = [
 
 def fingerprint() -> str:
     """Everything the re-runs depend on; unchanged -> the committed re-runs are carried forward."""
-    parts = [sha(Path(__file__)), sha(BASELINE), sha(CURRENT)] + [
-        sha(ROOT / "analysis" / f) for f in ("r433_archival_dossier_reconstruction.py", "r476_document_genre_typology.py",
+    parts = [text_sha(Path(__file__)), text_sha(BASELINE), text_sha(CURRENT)] + [
+        text_sha(ROOT / "analysis" / f) for f in ("r433_archival_dossier_reconstruction.py", "r476_document_genre_typology.py",
                                              "r479_livestock_gender_subsystem.py", "r712_synopsis_recheck.py")]
     return hashlib.sha256("|".join(parts).encode()).hexdigest()
 
