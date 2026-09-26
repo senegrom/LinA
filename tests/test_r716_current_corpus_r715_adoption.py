@@ -36,7 +36,8 @@ class R716CurrentCorpusAdoption(unittest.TestCase):
     def test_adoption_touches_exactly_r715s_records(self):
         expected = sorted(set(self.r715.ERASED_LIVE) | set(self.r715.NUMERAL_MISREAD))
         self.assertEqual(self.data["changed_records"], expected)
-        self.assertEqual(self.data["corrections_E"], 12)
+        manifest = json.loads(self.mod.MANIFEST.read_text(encoding="utf-8"))
+        self.assertEqual(self.data["corrections_E"], manifest["corrections"]["E"])
         self.assertEqual(self.data["layer_sha256"]["current"], self.mod.sha(self.mod.CURRENT))
 
     def test_kuro_outcomes(self):

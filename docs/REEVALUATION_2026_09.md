@@ -991,5 +991,17 @@ baseline had made it close by two errors that cancelled: the erased entry was re
 misread as 291. The corrected record says something about the scribe instead: the entry was erased after the total
 was written, and the total was left as it stood.
 
+## 17. The collation, closed (R717)
+
+R715's open ends are settled:
+- TY 2's misread numeral is in the printed edition after all, and is applied;
+- KH 8's erased entry is printed as erased;
+- PK Zg 22 postdates GORILA.
+
+The one class of the digital text that had not been checked against its own glyphs, the syllabic labels, is clean.
+
+A sample of the reader's remaining numeral flags found no further errors. So the productive checks were the
+exhaustive ones, the erasure brackets and the glyph values; the reader's value was in pointing at the first of them.
+
 *Nothing in this document assigns a value to a sign, promotes a reading, or
 bears on language affiliation. Its claims are about instruments.*

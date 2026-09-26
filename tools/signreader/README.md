@@ -174,8 +174,11 @@ checked against GORILA or against Younger's transcription:
   - seven records (eight erasures) where erased text is kept as live text, three of them by merging an erased numeral
     into a live one:
     HT 36 64 for ⟦20⟧ 44, HT 34 KI-RO 37 for 30 ⟦7⟧, HT 46b 6 for 2 ⟦4⟧;
-  - four misread numerals, three of them totals (HT 127b KU-RO 291 for 292, HT 67 KU-RO 402 for 420, HT 131b
-    PO-TO-KU-RO 451 for 452).
+  - five misread numerals, three of them totals (HT 127b KU-RO 291 for 292, HT 67 KU-RO 402 for 420, HT 131b
+    PO-TO-KU-RO 451 for 452; also HT 107 and TY 2).
+  R716 applied them to the current corpus; KU-RO closure there falls from 64 % to 60 %. A sample of nine more
+  numeral flags checked against GORILA (R717) found the corpus right every time: outside erasures, the numeral flags
+  are the reader's own miscounts.
 - **Image data errors.** The strongest syllabogram flags were errors in lineara.xyz's image data, not its text:
   - a box labelled TE where the text (and the sign) has TU (HT 42+59);
   - a picture of another nodule filed under HT Wa 1005.

@@ -14,11 +14,12 @@ What this round records.
   A. Erased text the baseline keeps live (ERASED_LIVE). R709 listed six records. A scan of every erasure in Younger's
      transcriptions (the baseline's source; the mirror is not committed) adds seven records, with eight erasures.
      Three merge an erased numeral into a live one (HT 36 64 for 20 erased + 44, HT 34 KI-RO 37 for 30 + 7 erased,
-     HT 46b 6 for 2 + 4 erased). Five are checked in GORILA; KH 8 and PK Zg 22 rest on Younger.
+     HT 46b 6 for 2 + 4 erased). Six are checked in GORILA (KH 8 by R717); PK Zg 22 is not in GORILA and rests on
+     Younger.
   B. Numerals the transliteration misreads (NUMERAL_MISREAD). Every integer of the baseline is compared with the value
      its own glyph token encodes (Aegean Numbers block). 5 of 1,297 disagree, the 5 R475 counted and never examined.
-     GORILA prints the glyph value in all four that were checked; three of them are totals. TY 2 has no page pointer and
-     stays unverified.
+     GORILA prints the glyph value in all five; three of them are totals. TY 2, whose record has no page pointer, was
+     found in GORILA I 325 by R717.
   C. lineara.xyz image data (IMAGE_DATA), not the text: image maps whose boxes run one sign off, a box whose label
      disagrees with both the text and the sign, and a picture of another nodule filed under HT Wa 1005.
   D. An uncertainty the digital text drops (UNCERTAIN_FLATTENED): PA 1's third sign is underdotted in GORILA.
@@ -84,10 +85,11 @@ ERASED_LIVE = {
              "printed": "the whole face is printed between erasure brackets: [[A-[...]-JA *180 137]] [[160]]. The "
                         "baseline keeps it live, with 123 for 137"},
     "KH8": {"edits": [(9, "\n", "\n", DELETE), (10, "NI", "\U0001061D", DELETE), (11, "¹⁄₂", "\U00010746", DELETE)],
-            "ref": "Younger (the baseline's source); GORILA III 56 not checked",
-            "printed": "Younger: '.2 [[FIC J]]'. The baseline keeps it as a live 'NI ½' (NI is lineara.xyz's FIC)"},
+            "ref": "GORILA III 33 (.2; checked by R717); Younger",
+            "printed": "'.2 ]-TA 2 CYP+D J [[FIC J]][', the fig sign as on .4; Younger: '.2 [[FIC J]]'. The baseline keeps "
+                       "it as a live 'NI ½' (NI is lineara.xyz's FIC)"},
     "PKZg22": {"edits": [(0, "VIN-VIN", "\U0001064D\U0001064D", ("replace", "VIN", "\U0001064D"))],
-               "ref": "Younger (the baseline's source); no GORILA page pointer",
+               "ref": "Younger (the baseline's source); not in GORILA I-IV (R717)",
                "printed": "Younger: 'VINum [[VINum]]'. The baseline doubles it into a live word VIN-VIN"},
 }
 
@@ -101,9 +103,10 @@ NUMERAL_MISREAD = {
     "HT131b": {"index": 13, "baseline": "451", "edition": "452", "ref": "GORILA I 227 (.4-5: []452 J[)",
                "note": "PO-TO-KU-RO total"},
     "HT107": {"index": 7, "baseline": "84", "edition": "86", "ref": "GORILA I 175 (.3)", "note": "entry after TE"},
+    "TY2": {"index": 22, "baseline": "82", "edition": "84", "ref": "GORILA I 325 (.3-4; found by R717)",
+            "note": "entry after VIR+[?] on the *309 document"},
 }
-UNVERIFIED_NUMERAL = {"TY2": {"index": 22, "baseline": "82", "glyph_value": 84,
-                              "note": "no GORILA page pointer in the corpus; not checked"}}
+UNVERIFIED_NUMERAL = {}
 
 # ---------------------------------------------------------------------------- C. lineara.xyz image data
 IMAGE_DATA = {

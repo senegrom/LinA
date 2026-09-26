@@ -1,6 +1,6 @@
 # STATE — Linear A program, current state
 
-*Authoritative current-state snapshot, maintained through Round 716 (2026). The core whole-corpus synthesis remains the inherited r573 result; r617–r686 add controlled external evidence, source-critical alignment, semantic-frame editioning, and leakage-safe calibration; r687–r691 are the September 2026 reevaluation rounds (`docs/REEVALUATION_2026_09.md`): the value scaffold tested internally, the negative reading batteries power-audited and relabelled, and one new route to sign values opened and closed. Full thematic synthesis: `PAPER_admin_system.md`. `CORPUS_TRANSLATION.md` remains the legacy whole-corpus functional rendering. R684 is the current evidence-first semantic edition/interface; R683 is the standalone orthographic companion, R685 the standalone site-conditioned companion, and R686 the latest standalone post-discovery deployment-transport audit. None of the companions adds edition fields.*
+*Authoritative current-state snapshot, maintained through Round 717 (2026). The core whole-corpus synthesis remains the inherited r573 result; r617–r686 add controlled external evidence, source-critical alignment, semantic-frame editioning, and leakage-safe calibration; r687–r691 are the September 2026 reevaluation rounds (`docs/REEVALUATION_2026_09.md`): the value scaffold tested internally, the negative reading batteries power-audited and relabelled, and one new route to sign values opened and closed. Full thematic synthesis: `PAPER_admin_system.md`. `CORPUS_TRANSLATION.md` remains the legacy whole-corpus functional rendering. R684 is the current evidence-first semantic edition/interface; R683 is the standalone orthographic companion, R685 the standalone site-conditioned companion, and R686 the latest standalone post-discovery deployment-transport audit. None of the companions adds edition fields.*
 
 This document states only **what is correct now and survived** — the findings that held across the program's rounds and were not later refuted. The round-by-round history is not reproduced here; it lives in git and in `PAPER_admin_system.md`'s per-round citations.
 
@@ -247,13 +247,13 @@ The next programme did not reopen unconstrained cognate hunting. It froze the r5
     - HT 46b: 6 for 2 ⟦4⟧;
     - HT 127b: ⟦KI+MU 14⟧;
     - MA 4b: the whole face;
-    - KH 8 and PK Zg 22: on Younger's evidence only.
-  - **Misread numerals.** 5 of the 1,297 integers disagree with their own glyphs; R475 counted them but never looked at them. GORILA prints the glyph value in all four that were checked:
+    - KH 8 (confirmed in GORILA III 33 by R717) and PK Zg 22 (not in GORILA; Younger only).
+  - **Misread numerals.** 5 of the 1,297 integers disagree with their own glyphs; R475 counted them but never looked at them. GORILA prints the glyph value in all five:
     - HT 127b: KU-RO 292, not 291; the total counts the erased entry;
     - HT 67: KU-RO 420[, not 402;
     - HT 131b: PO-TO-KU-RO 452, not 451;
-    - HT 107: 86, not 84.
-    TY 2 is unverified.
+    - HT 107: 86, not 84;
+    - TY 2: 84, not 82 (found in GORILA I 325 by R717).
   - **lineara.xyz image data, not the text:**
     - image maps whose boxes run one sign off (HT 123+124a, HT 117a, ZA 5b, PK Za 12);
     - one mislabelled box (HT 42+59);
@@ -261,7 +261,7 @@ The next programme did not reopen unconstrained cognate hunting. It froze the r5
   - **Applied by R716**, with the re-runs they force (below).
 
   `analysis/r715_reader_collation_errata.py`, `reports/r715/`.
-- **R716 — R715's errata adopted into the current corpus.** R710's build gains step E. The current corpus is regenerated (12 corrections in 10 records; the old layer still rebuilds byte for byte without step E), and everything pinned to it is re-run.
+- **R716 — R715's errata adopted into the current corpus.** R710's build gains step E. The current corpus is regenerated (12 corrections in 10 records; 13 in 11 once R717 added TY 2; the old layer still rebuilds byte for byte without step E), and everything pinned to it is re-run.
   - **KU-RO closure falls to 15/25 = 60%** (from 64% on the R710 corpus; baseline 16/26 = 61.5%). Exact closures stay at 40%. The CI lower bound is 40% and the one-sided damage bound 79%.
     - The one section that moves is HT 127b. On the R710 corpus it closed within one unit only because two errors cancelled: the erased KI+MU 14 counted live (292) against a total misread as 291.
     - Corrected, its live entries sum to 278 against KU-RO 292. The scribe's total counts the entry that was later erased.
@@ -274,6 +274,16 @@ The next programme did not reopen unconstrained cognate hunting. It froze the r5
   - **R714:** the corrections column is refreshed (`--refresh-corrections`); the inventory itself is kept as taken before the purge.
 
   `analysis/r716_current_corpus_r715_adoption.py`, `reports/r716/`, `analysis/r710_current_corpus.py` (step E).
+- **R717 — collation follow-up (post hoc).**
+  - **TY 2** is in GORILA I 325 (its record had no page pointer). The entry is printed 84, its glyph value, and it joins R715's misread numerals. Step E now makes 13 corrections in 11 records, and R711–R714 and R716 were regenerated.
+  - **KH 8's** erased ⟦FIC ½⟧ is printed in GORILA III 33.
+  - **PK Zg 22** is not in GORILA I–IV, so its correction stays on Younger's transcription.
+  - **Syllabic labels against their glyphs:** no disagreement among 5,683 signs in 1,550 records. The 38 tokens whose sign count differs from their glyph count are notation (\*4NN-VS, \*8NN, \*903). So the text's errors were in its numerals and erasures, both now checked corpus-wide.
+  - **The reader's numeral flags, sampled:** in 9 flags checked against GORILA's printed numbers, the corpus agrees with the edition every time.
+    - Two of them are explained by GORILA's apparatus: HT 85a's "seventh unit" is a fingernail mark, and HT 89's VIN 6 may be written over an original 3 or 4.
+    - Outside the erasure class, these flags are the reader's own miscounts.
+
+  `analysis/r717_collation_followup.py`, `reports/r717/`.
 - **R655 — the clean-core reader (`CLEAN_CORE.md`; descriptions corrected by R656–R663 above).** The 93 clean-core residue tokens (r646) render the remaining frontier with full context. Of 84 star-bearing tokens, **77 are fully codepoint-mapped** and only seven are true crosswalk gaps; the frontier is mostly **mapped but unvalued**, not uncatalogued. Zero are multi-sign pure-syllabic word candidates. Every token stays OPAQUE; this is a reading-target list, not readings.
 
 **Net result:** the evidence programme improves provenance, catches real corrections and encoding hazards, and creates executable tests for future editions. R664–R686 make the translation interface materially more honest and calibrate its onomastic, support-association, and deployment-transport layers: witness variants, sign content, encoded ordinal lineation, structural roles, attachments, display/review/onomastic/frontier provenance, lexical hypotheses, completeness, and transfer domains no longer collapse into one sentence. They change **none** of the inherited r573 coverage, affiliation, or lexical-reading grades, and they add no Linear A value, support-conditioned function, sign-class promotion, or cross-script structural candidate. P12/P33/P34 remain untriggered sensitivity checks, not confirmations.

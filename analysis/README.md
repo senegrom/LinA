@@ -212,8 +212,8 @@ that hold, with R712's and R713's corrections attached. Both removable tiers wer
 
 R715 records errata of the digital baseline found with the sign reader's help:
 - erased text kept live in seven more records (HT 36, HT 34, HT 46b, HT 127b, MA 4b, KH 8, PK Zg 22);
-- four misread numerals, three of them totals (HT 127b KU-RO 292, HT 67 KU-RO 420, HT 131b PO-TO-KU-RO 452, HT 107
-  86);
+- five misread numerals, three of them totals (HT 127b KU-RO 292, HT 67 KU-RO 420, HT 131b PO-TO-KU-RO 452, HT 107
+  86, TY 2 84; TY 2 found by R717);
 - errors in lineara.xyz's image data.
 
 It applies nothing to the current corpus.
@@ -221,6 +221,14 @@ It applies nothing to the current corpus.
 R716 applies them: R710 gains step E, and everything pinned to the current corpus is re-run. KU-RO closure falls
 from 64% to 60% (15/25). HT 127b stops closing: its total counts an entry the scribe erased, and the baseline had
 hidden this behind a misread total. Nothing else moves beyond rounding.
+
+R717 settles R715's open ends:
+- TY 2's numeral is confirmed and applied;
+- KH 8 is confirmed in GORILA III;
+- PK Zg 22 is not in GORILA.
+
+It also finds the syllabic labels consistent with their glyphs (5,683 signs), and a sample of the reader's numeral
+flags without a single further error.
 
 ## Cretan Hieroglyphic legacy guard
 
