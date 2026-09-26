@@ -104,6 +104,81 @@ End-to-end figures here use the v1 + v2 classifiers.
 None of these differences is clear of noise. The reader therefore keeps detector v1 by default (`--det det_frcnn_v2.pt`
 selects v2). That also keeps the linearb.xyz material, which has no stated licence, out of the default model.
 
+### Why photographs lag
+
+With the true boxes of the validation and test documents, v3 names 64 % of photographed signs and 84 % of drawn ones.
+Four checks narrow down why:
+
+- **Resolution is not the cause.** Photo accuracy is flat across box sizes: 63 %, 62 %, 70 % and 65 % by quartile.
+- **The gap is in every frequency band.** It is largest for signs with 8-30 training examples: 40 % against 71 % on
+  drawings. For the commonest signs it is 80 % against 92 %.
+- **The same sign in both views.** There are 1,535 signs whose tablet has one photograph and one drawing with the same
+  labels. The drawing alone is read right 317 times, the photograph alone 46 times. A contact sheet of 48 such pairs
+  shows mostly signs that the photograph does not show legibly (worn clay, halftone plates, shadow). The drawing records
+  what the editor saw on the object.
+- **Some photo boxes sit on the wrong sign.** 8.4 % of photo errors name a neighbouring box's label, against 3.6 % by
+  chance. On drawings it is 1.4 %. Almost all of it comes from two image maps whose boxes run one sign off: HT 123+124a
+  and HT 117a (a held-out document). Without HT 117a, test photo accuracy moves by 0.3 points.
+
+### Classifier v4: no gain
+
+`train_classifier_v4.py` fine-tunes v3 for photographs:
+- photographs drawn twice as often;
+- photo-style augmentation (illumination field, gamma, low contrast, texture, noise);
+- cross-view distillation: frozen v3 reads a sign's drawing, and the student must match that distribution when it reads
+  the same sign's photograph (5,440 training pairs).
+
+On the test documents with true boxes it scores 69.3 % on photographs and 85.4 % on drawings, against v3's 69.0 % and
+85.1 %. On the 897 paired test signs, "drawing right, photograph wrong" goes from 154 to 147. Its ablation (`--no-kd`:
+same schedule without distillation) never beat v3 on validation. v4 is therefore not adopted. With the same data the
+photo gap does not close. It needs photographs the model has not seen, and many of the failures are signs that cannot
+be read from the photograph.
+
+## Collation: cross-validated readers
+
+A reader can check a transcription, or an image map, only on images it did not train on.
+`train_classifier_kfold.py 12 8` trains five v3-recipe classifiers. Each leaves out one fifth of the 1,448 lineara.xyz
+tablets (all images and faces of a tablet together, and the SigLA drawings of those tablets too), and each reads only
+the tablets it left out. The five runs take 52 minutes. Held-out top-1 per fold is 59-66 % on photographs and 78-81 %
+on drawings. Every one of the 15,346 lineara.xyz sign boxes thus has a reading from a model that never saw its tablet.
+`collation_kfold.py` runs two checks on these readings, each with a positive control:
+
+- **Misregistered image maps.** It asks whether the readings fit the labels shifted by one box better than the labels as
+  given: the best run of four boxes, for offsets -1 and +1. Control: in clean images a run of 6-12 labels is shifted by
+  one, and 92-99 % of these shifts are caught, depending on the threshold. Eleven images score 8 or more. The top ones
+  checked by eye are real:
+  - HT 123+124a, photograph;
+  - HT 117a, photograph;
+  - ZA 5b, photograph (the map puts line 2's last sign KA at the start of line 3, and every later box sits one sign off);
+  - PK Za 12, drawing (the first box sits on a damaged patch).
+  The list is `results/kfold/misregistration.tsv`.
+- **Transcription errors.** A wrong transcribed label is wrong in every image of a tablet, while a reader error usually
+  shows in one image only.
+  - Single-view flags are useless: 200-350 false flags per 1,000 signs.
+  - Flagging a pair only when the photograph and the drawing both prefer the same other sign catches about 65 % of
+    planted errors, with 16-38 false flags per 1,000 signs. That is an upper bound, since the "clean" labels may hold
+    real errors.
+
+  There are 217 such flags at a log-probability margin of 1. Most are things the reader cannot judge:
+  - rare signs (56);
+  - fraction signs that share a shape with syllabograms, which only context tells apart (39: RI / ⅕, E / ¼, ≈⅙ / PA);
+  - ligatures (20).
+
+  The syllabogram swaps and numeral counts (80 at margin 1.5) are the list for a human.
+
+**What checking the flags found (R715).** The flags led to two whole-corpus checks and to these findings, each
+checked against GORILA or against Younger's transcription:
+- **Text errors.** One flag (the last numeral of HT 36) led to GORILA's erasure brackets. From there, a scan of every
+  erasure in Younger's transcriptions and a check of every numeral against its own glyphs found errors in the
+  lineara.xyz text:
+  - eight records where erased text is kept as live text, three of them by merging an erased numeral into a live one:
+    HT 36 64 for ⟦20⟧ 44, HT 34 KI-RO 37 for 30 ⟦7⟧, HT 46b 6 for 2 ⟦4⟧;
+  - four misread numerals, three of them totals (HT 127b KU-RO 291 for 292, HT 67 KU-RO 402 for 420, HT 131b
+    PO-TO-KU-RO 451 for 452).
+- **Image data errors.** The strongest syllabogram flags were errors in lineara.xyz's image data, not its text:
+  - a box labelled TE where the text (and the sign) has TU (HT 42+59);
+  - a picture of another nodule filed under HT Wa 1005.
+
 ## Benchmark against BOTHROS
 
 BOTHROS (github.com/jmacdonald263/bothros: YOLO11s detector + ConvNeXt-Tiny classifier, weights CC BY-NC-SA) reports a
@@ -148,6 +223,10 @@ our validation split, not on this benchmark.
 - The detector costs about 6 points of signs found on photographs (64.7 % with its boxes, 71.5 % with the true
   boxes). A detector at higher resolution is the next lever; training one here is CPU-bound on the loader.
 - Training images are mostly scans of printed plates, so accuracy on museum photos is lower.
+- Many photographed signs cannot be read from the photograph at all (see "Why photographs lag"); on those the drawing,
+  i.e. the editor's reading of the object, is the only witness.
+- A few lineara.xyz image maps put their boxes one sign off (`results/kfold/misregistration.tsv`); they are still in
+  the training data.
 - Rare signs fall into a RARE class.
 - Labels inherit lineara.xyz conventions: '*904' is A319, and '*560' is A559.
 - Word breaks on photographs are still found only about half the time.
@@ -192,6 +271,10 @@ python train_classifier.py 30    # v1, ~20 min
 python train_classifier_v2.py 18 12   # v2, ~5 min
 python train_classifier_v3.py 15 10   # v3, ~15 min (needs ~10 GB of GPU memory)
 python select_classifiers.py     # the classifier set and v3 test-time windows, chosen on val
+python train_classifier_v4.py 12  # v4 (cross-view distillation; not adopted), ~20 min; --no-kd = the ablation
+python train_classifier_kfold.py 12 8   # five cross-validated readers, ~52 min
+python collation_kfold.py        # misregistered image maps and two-view transcription flags, with controls
+python collation_control.py      # the planted-error control on the held-out documents alone
 python build_boundaries.py; python train_boundary.py 25; python boundary_combo.py   # word breaks, ~6 min
 python reader.py eval            # scores on the held-out documents (--det det_frcnn_v2.pt for detector v2)
 python rescore.py                # the same readings scored against the baseline and against R710's current corpus
