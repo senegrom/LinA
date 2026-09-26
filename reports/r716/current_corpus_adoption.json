@@ -1,0 +1,407 @@
+{
+ "round": "r716",
+ "post_hoc": true,
+ "adopted": "r715",
+ "changed_records": [
+  "HT107",
+  "HT127b",
+  "HT131b",
+  "HT34",
+  "HT36",
+  "HT46b",
+  "HT67",
+  "KH8",
+  "MA4b",
+  "PKZg22"
+ ],
+ "layer_sha256": {
+  "pre_r716": "3bc21e1c619990d28a069272ca315b2d2e2ac44947bd13fce8cc3e9e752d129c",
+  "current": "cc489eb96317b63601fa73a904a5dca0d58e48f1ed53f3094021a03f23348aed"
+ },
+ "corrections_E": 12,
+ "kuro_kiro_runs": {
+  "r397": {
+   "baseline": {
+    "closure": [
+     "60.0",
+     "15",
+     "25"
+    ]
+   },
+   "pre_r716": {
+    "closure": [
+     "65.2",
+     "15",
+     "23"
+    ]
+   },
+   "current": {
+    "closure": [
+     "60.9",
+     "14",
+     "23"
+    ]
+   }
+  },
+  "r459": {
+   "baseline": {
+    "closure_full_half_int": [
+     "61.5",
+     "61.5",
+     "57.7"
+    ],
+    "closing_sections": [
+     "16",
+     "26",
+     "61.5"
+    ],
+    "HT127b": [
+     "292",
+     "291",
+     "+1",
+     "NEAR-FRAC"
+    ],
+    "HT131b_potokuro": [
+     "451+1/2"
+    ]
+   },
+   "pre_r716": {
+    "closure_full_half_int": [
+     "64.0",
+     "64.0",
+     "60.0"
+    ],
+    "closing_sections": [
+     "16",
+     "25",
+     "64.0"
+    ],
+    "HT127b": [
+     "292",
+     "291",
+     "+1",
+     "NEAR-FRAC"
+    ],
+    "HT131b_potokuro": [
+     "451+1/2"
+    ]
+   },
+   "current": {
+    "closure_full_half_int": [
+     "60.0",
+     "60.0",
+     "56.0"
+    ],
+    "closing_sections": [
+     "15",
+     "25",
+     "60.0"
+    ],
+    "HT127b": [
+     "278",
+     "292",
+     "-14",
+     "MISMATCH"
+    ],
+    "HT131b_potokuro": [
+     "452+1/2"
+    ]
+   }
+  },
+  "r533": {
+   "baseline": {
+    "kiro_median": [
+     "21",
+     "1.00"
+    ],
+    "kuro_median": [
+     "33",
+     "87.00"
+    ],
+    "kiro_vs_kuro": [
+     "-4.82",
+     "0.0002"
+    ],
+    "mass_ratio": [
+     "0.163"
+    ]
+   },
+   "pre_r716": {
+    "kiro_median": [
+     "20",
+     "1.00"
+    ],
+    "kuro_median": [
+     "28",
+     "90.25"
+    ],
+    "kiro_vs_kuro": [
+     "-4.48",
+     "0.0002"
+    ],
+    "mass_ratio": [
+     "0.193"
+    ]
+   },
+   "current": {
+    "kiro_median": [
+     "20",
+     "1.00"
+    ],
+    "kuro_median": [
+     "28",
+     "90.25"
+    ],
+    "kiro_vs_kuro": [
+     "-4.53",
+     "0.0002"
+    ],
+    "mass_ratio": [
+     "0.191"
+    ]
+   }
+  },
+  "r558": {
+   "baseline": {
+    "HT34_kiro": [
+     "37"
+    ],
+    "verdict_e": [
+     "NO cross-document individual tracking. The strict repeat-debtor"
+    ]
+   },
+   "pre_r716": {
+    "HT34_kiro": [
+     "37"
+    ],
+    "verdict_e": [
+     "NO cross-document individual tracking. The strict repeat-debtor"
+    ]
+   },
+   "current": {
+    "HT34_kiro": [
+     "30"
+    ],
+    "verdict_e": [
+     "NO cross-document individual tracking. The strict repeat-debtor"
+    ]
+   }
+  }
+ },
+ "r711": {
+  "verdict": [
+   "CURRENT_CORPUS_RUN_FAIL",
+   "CURRENT_CORPUS_RUN_FAIL"
+  ],
+  "labels_moved": []
+ },
+ "r712": {
+  "verdict": [
+   "SYNOPSIS_REVISED",
+   "SYNOPSIS_REVISED"
+  ],
+  "claims_moved": {
+   "C01": {
+    "status": [
+     "HOLDS",
+     "HOLDS"
+    ],
+    "current": [
+     {
+      "C_hoisted": 0.992,
+      "C_raw": 0.9914,
+      "entries": 882.0,
+      "p": 5e-05
+     },
+     {
+      "C_hoisted": 0.992,
+      "C_raw": 0.9914,
+      "entries": 880.0,
+      "p": 5e-05
+     }
+    ]
+   },
+   "C02": {
+    "status": [
+     "HOLDS",
+     "HOLDS"
+    ],
+    "current": [
+     {
+      "acc": 99.6,
+      "random": 47.2
+     },
+     {
+      "acc": 99.5,
+      "random": 46.5
+     }
+    ]
+   },
+   "C03": {
+    "status": [
+     "HOLDS_MOVED",
+     "HOLDS"
+    ],
+    "current": [
+     {
+      "closed_pct": 64.0,
+      "testable": 25.0,
+      "upper_pct": 80.0
+     },
+     {
+      "closed_pct": 60.0,
+      "testable": 25.0,
+      "upper_pct": 78.9
+     }
+    ]
+   },
+   "C05": {
+    "status": [
+     "HOLDS_MOVED",
+     "HOLDS"
+    ],
+    "current": [
+     {
+      "label": "FRAGILE / SMALL-N",
+      "lo": 44.0,
+      "point": 64.0
+     },
+     {
+      "point": 60.0,
+      "lo": 40.0,
+      "label": "FRAGILE / SMALL-N"
+     }
+    ]
+   },
+   "C09": {
+    "status": [
+     "HOLDS",
+     "HOLDS"
+    ],
+    "current": [
+     {
+      "Q": 0.23,
+      "label": "FRAGILE / WIDE"
+     },
+     {
+      "Q": 0.24,
+      "label": "FRAGILE / WIDE"
+     }
+    ]
+   },
+   "C10": {
+    "status": [
+     "FAILS",
+     "FAILS"
+    ],
+    "current": [
+     {
+      "func": 51.8,
+      "opaque": 19.7,
+      "read": 6.5,
+      "types": 1237.0
+     },
+     {
+      "types": 1237.0,
+      "read": 6.5,
+      "func": 51.7,
+      "opaque": 19.6
+     }
+    ]
+   },
+   "C11": {
+    "status": [
+     "HOLDS_MOVED",
+     "HOLDS_MOVED"
+    ],
+    "current": [
+     {
+      "func": 54.5,
+      "opaque": 11.0,
+      "read": 14.6,
+      "tokens": 3591.0
+     },
+     {
+      "tokens": 3591.0,
+      "read": 14.6,
+      "func": 54.4,
+      "opaque": 11.0
+     }
+    ]
+   },
+   "C13": {
+    "status": [
+     "HOLDS_MOVED",
+     "HOLDS_MOVED"
+    ],
+    "current": [
+     {
+      "residue": 216.0,
+      "residue_pct": 4.75
+     },
+     {
+      "residue": 216.0,
+      "residue_pct": 4.76
+     }
+    ]
+   },
+   "C16": {
+    "status": [
+     "HOLDS",
+     "HOLDS"
+    ],
+    "current": [
+     {
+      "label": "FLAT/null",
+      "place_chi2": 145.8,
+      "time_chi2": 20.29,
+      "time_perm_p": 0.1459
+     },
+     {
+      "place_chi2": 146.4,
+      "time_chi2": 20.22,
+      "time_perm_p": 0.1465,
+      "label": "FLAT/null"
+     }
+    ]
+   },
+   "C25": {
+    "status": [
+     "HOLDS_MOVED",
+     "HOLDS_MOVED"
+    ],
+    "current": [
+     {
+      "expected": 21.3,
+      "observed": 2.0
+     },
+     {
+      "expected": 20.5,
+      "observed": 2.0
+     }
+    ]
+   }
+  }
+ },
+ "r713": {
+  "moved": {
+   "X2_current": [
+    {
+     "ledger_total": 186.0,
+     "libation_total": 196.0,
+     "zakros": "53    LEDGER=22, UNCLASSIFIABLE=20, NAMED_ALLOC=3, LIBATION=3, SEAL_TAG=2, SEAL_OTHER=1"
+    },
+    {
+     "zakros": "53    LEDGER=22, UNCLASSIFIABLE=20, NAMED_ALLOC=3, LIBATION=3, SEAL_TAG=2, SEAL_OTHER=1",
+     "libation_total": 196.0,
+     "ledger_total": 185.0
+    }
+   ]
+  }
+ },
+ "input_hashes": {
+  "before_r716.json": "b290e148f4e9c655f36070ee43cb268f10bc6a4dfb5868e0ceae8afdf131f50d",
+  "manifest": "2a5834933bfef1b0c8e11a105877be50f1b46be1d6f35811179957063a96f75b",
+  "r715_module": "9ee0a1ee8de1885fe8b4c1b302a1940f5d534b37e5868e8603b9e5114677b6a7"
+ }
+}

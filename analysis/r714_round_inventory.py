@@ -332,6 +332,61 @@ def closure(roots: set, deps: dict, reasons: dict) -> set:
     return keep
 
 
+def important_results(cls: dict) -> tuple:
+    """R712's and R713's corrections attached to the classified rounds; writes current_results.tsv. Returns (fixes,
+    effective class per round, the important results that hold, the rounds moved from CURRENT to QUALIFIED)."""
+    fixes = corrections()
+    eff = {}
+    for r, c in cls.items():
+        down = any(d for _, d in fixes.get(r, ()))
+        eff[r] = "QUALIFIED" if c["class"] == "CURRENT" and down else c["class"]
+    cur = [(r, c) for r, c in sorted(cls.items()) if eff[r] in ("CURRENT", "QUALIFIED") and c["importance"] in ("HIGH", "MEDIUM")]
+    with OUT_CUR.open("w", encoding="utf-8", newline="\n") as fh:
+        fh.write("round\tclass\timportance\tresult_as_it_stands\tqualifier\tcorrected_by_r712_r713\n")
+        for r, c in sorted(cur, key=lambda rc: ({"HIGH": 0, "MEDIUM": 1}[rc[1]["importance"]], rc[0])):
+            fx = " | ".join(t for t, _ in fixes.get(r, ())).replace("\t", " ").replace("\n", " ")
+            fh.write(f"R{r:03d}\t{eff[r]}\t{c['importance']}\t{c['result_as_it_stands']}\t{c['qualifier_or_successor']}"
+                     f"\t{fx}\n")
+    downgraded = sorted(r for r in cls if eff[r] != cls[r]["class"])
+    return fixes, eff, cur, downgraded
+
+
+def corrections_lines(cls: dict, fixes: dict, eff: dict, cur: list, downgraded: list) -> list:
+    lines = [f"CORRECTED {sum(1 for r in cls if fixes.get(r))} classified rounds carry R712 / R713 corrections; "
+             f"CURRENT -> QUALIFIED: {', '.join(f'R{r:03d}' for r in downgraded)}", "",
+             f"THE IMPORTANT PRE-R687 RESULTS THAT HOLD: {len(cur)} rounds (CURRENT / QUALIFIED, HIGH / MEDIUM) in "
+             f"{OUT_CUR.relative_to(ROOT).as_posix()}; HIGH ones ('*' = corrected by R712 / R713):"]
+    for r, c in cur:
+        if c["importance"] == "HIGH":
+            lines.append(f"  R{r:03d}{'*' if fixes.get(r) else ' '} {eff[r]:<9} {c['result_as_it_stands'][:170]}")
+    lines += ["", "Outputs:"] + [f"  {p.relative_to(ROOT).as_posix()}" for p in (OUT_INV, OUT_CUR, OUT_DISCARD, OUT_JSON)]
+    return lines
+
+
+def input_hashes() -> dict:
+    return {p.relative_to(ROOT).as_posix(): text_sha(p) for p in (CLASSIFICATION, R712_JSON, R713_JSON)}
+
+
+def refresh_corrections() -> dict:
+    """R716: the current corpus gained R715's errata and R712 / R713 were regenerated on it. This rewrites what R714
+    derives from them: current_results.tsv, the matching fields of inventory.json, and the tail of the results file.
+    The inventory itself stays as it was taken on 2026-09-25, before the purge; re-running main() now would inventory
+    the purged archive instead."""
+    data = json.loads(OUT_JSON.read_text(encoding="utf-8"))
+    cls = load_classification()
+    fixes, eff, cur, downgraded = important_results(cls)
+    data.update({"important_results_that_hold": len(cur),
+                 "corrected_rounds": sorted(f"R{r:03d}" for r in cls if fixes.get(r)),
+                 "downgraded": [f"R{r:03d}" for r in downgraded], "input_hashes": input_hashes(),
+                 "corrections_refreshed_by": "r716"})
+    OUT_JSON.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    head = OUT_RESULTS.read_text(encoding="utf-8").split("\nCORRECTED ", 1)[0]
+    lines = corrections_lines(cls, fixes, eff, cur, downgraded)
+    OUT_RESULTS.write_text(head + "\n" + "\n".join(lines) + "\n", encoding="utf-8", newline="\n")
+    print("\n".join(lines[:1]))
+    return data
+
+
 def main() -> dict:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     w("=" * 78)
@@ -461,19 +516,7 @@ def main() -> dict:
             fh.write(f"{n}\t{'' if r is None else 'R%03d' % r}\t{','.join(sorted(cite.get(r, []))) if r is not None else ''}"
                      f"\t{klass}\t{c.get('importance', '')}\t{tier_of[n]}\t{why}\n")
     # --- the important results that hold, with R712's and R713's corrections attached
-    fixes = corrections()
-    eff = {}
-    for r, c in cls.items():
-        down = any(d for _, d in fixes.get(r, ()))
-        eff[r] = "QUALIFIED" if c["class"] == "CURRENT" and down else c["class"]
-    cur = [(r, c) for r, c in sorted(cls.items()) if eff[r] in ("CURRENT", "QUALIFIED") and c["importance"] in ("HIGH", "MEDIUM")]
-    with OUT_CUR.open("w", encoding="utf-8", newline="\n") as fh:
-        fh.write("round\tclass\timportance\tresult_as_it_stands\tqualifier\tcorrected_by_r712_r713\n")
-        for r, c in sorted(cur, key=lambda rc: ({"HIGH": 0, "MEDIUM": 1}[rc[1]["importance"]], rc[0])):
-            fx = " | ".join(t for t, _ in fixes.get(r, ())).replace("\t", " ").replace("\n", " ")
-            fh.write(f"R{r:03d}\t{eff[r]}\t{c['importance']}\t{c['result_as_it_stands']}\t{c['qualifier_or_successor']}"
-                     f"\t{fx}\n")
-    downgraded = sorted(r for r in cls if eff[r] != cls[r]["class"])
+    fixes, eff, cur, downgraded = important_results(cls)
     # --- discard list (both tiers that could go)
     rows = []
     for n in sorted(names):
@@ -532,19 +575,9 @@ def main() -> dict:
       f"in a current document or an analysis note (to be edited if the discard runs)")
     w("         (nothing is removed by this round)")
     w()
-    w(f"CORRECTED {sum(1 for r in cls if fixes.get(r))} classified rounds carry R712 / R713 corrections; "
-      f"CURRENT -> QUALIFIED: {', '.join(f'R{r:03d}' for r in downgraded)}")
-    w()
-    w(f"THE IMPORTANT PRE-R687 RESULTS THAT HOLD: {len(cur)} rounds (CURRENT / QUALIFIED, HIGH / MEDIUM) in "
-      f"{OUT_CUR.relative_to(ROOT).as_posix()}; HIGH ones ('*' = corrected by R712 / R713):")
-    for r, c in cur:
-        if c["importance"] == "HIGH":
-            w(f"  R{r:03d}{'*' if fixes.get(r) else ' '} {eff[r]:<9} {c['result_as_it_stands'][:170]}")
-    w()
-    hashes = {p.relative_to(ROOT).as_posix(): text_sha(p) for p in (CLASSIFICATION, R712_JSON, R713_JSON)}
-    w("Outputs:")
-    for p in (OUT_INV, OUT_CUR, OUT_DISCARD, OUT_JSON):
-        w(f"  {p.relative_to(ROOT).as_posix()}")
+    for line in corrections_lines(cls, fixes, eff, cur, downgraded):
+        w(line)
+    hashes = input_hashes()
     result = {"round": "r714", "scripts": len(names), "pre_r687": len(pre), "cited_classified": len(cls),
               "class_counts": dict(cls_counts), "cited_unclassified": [f"R{r:03d}" for r in unclassified],
               "keep": sorted(keep), "legacy": sorted(legacy), "discard": discard,
@@ -561,4 +594,7 @@ def main() -> dict:
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
-    main()
+    if "--refresh-corrections" in sys.argv:
+        refresh_corrections()
+    else:
+        main()

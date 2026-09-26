@@ -48,7 +48,7 @@
 
 ## FRAGILE / WIDE (real, but must not be hardened)
 
-- **KU-RO closure rate.** 16 of 25 testable sections close, **64%** (baseline 16/26 = 61.5%), with a CI lower bound of 44% and a one-sided damage bound of 80%. Only 40% close exactly; the synopsis's former "~48%" was an R410-era count, and the source gives 42% on the baseline. The *direction* is secure, the *rate* imprecise.
+- **KU-RO closure rate.** 15 of 25 testable sections close, **60%** (baseline 16/26 = 61.5%), with a CI lower bound of 40% and a one-sided damage bound of 79%. HT 127b no longer counts as closing: its KU-RO 292 equals its entries only with an entry the scribe erased (R715, R716). Only 40% close exactly; the synopsis's former "~48%" was an R410-era count, and the source gives 42% on the baseline. The *direction* is secure, the *rate* imprecise.
   - The six pinned text corrections gave 17/26 on the baseline, and the complete public delta 17/27 = 63.0%. Both sit inside the band, but P12's registered trigger was not met, so R632 reclassifies R629's provisional `SUPPORT` as a sensitivity result.
   - HT9a's SigLA `SA-RO` sensitivity is retired as an alignment artifact (R638). The GORILA fraction erratum on that line stays open, and it is verdict-invariant.
 

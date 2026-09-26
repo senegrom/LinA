@@ -245,14 +245,14 @@ The surviving, correct-now findings at their proper confidence (calibrated ledge
 
 | # | Finding | Confidence |
 |---|---------|------------|
-| 1 | **KU-RO = "total"** — arithmetic, language-independent; 16 of 25 testable sections close (64%), 40% exactly | Robust |
+| 1 | **KU-RO = "total"** — arithmetic, language-independent; 15 of 25 testable sections close (60%), 40% exactly | Robust |
 | 2 | **Admin entry template** `PN < CLASSIFIER < COMMODITY < NUMERAL` — order-consistency C = 0.992; predicts held-out entries 99.6% | Robust |
 | 3 | **Two sealing instruments** — HT-nodule identity-slot tags (mostly non-person categories) / Khania-roundel commodity labels (quantity off-text) | Robust |
 | 4 | **Pan-Cretan / site-local partition** — script, template, orthography, metrology pan-Cretan; the chancery a Hagia Triada house practice (damage-matched 21 expected vs 2 found outside HT) | Robust |
 | 5 | **Coverage v3 + capstone** (current corpus) — 8.3% types read / 66.4% function / 25.3% opaque; 94.0% formula+names+numbers; residue 4.75% | Robust |
 | 6 | **Script-tradition triangle** CH → LA → LB — Linear A the pivot where the tabular ledger was invented (firewalled from language) | Robust |
 | 7 | **Propose-and-test dichotomy** — class/function hypotheses can pass a within-corpus null; no specific phonetic/lexical reading has passed one (most untestable by construction, R688) | Robust |
-| 8 | **KU-RO closure rate** — 64% (16/25; baseline 61.5%), one-sided bound 80%; direction secure, rate imprecise | Fragile |
+| 8 | **KU-RO closure rate** — 60% (15/25; baseline 61.5%), one-sided bound 79%; direction secure, rate imprecise | Fragile |
 | 9 | **Substrate affiliation** — a firewalled, prior-dominated ~16% [0.05–0.30] hypothesis; moved by no reading | Modest |
 | 10 | **Corrected / retired** — Fisher p=1.36e-42 (→ ~1e-14), AUC=1.0 (retired), KU-NI-SU="Knossos" (it is a cereal), P(H_NEO)≈98.6% (re-bounded) | — |
 
@@ -270,7 +270,7 @@ In the interest of intellectual honesty, here is what this project does **not** 
 
 4. **Every specific phonetic/lexical reading of an opaque item fails its within-corpus null** (Linear B, Anatolian, Semitic, Hurrian, theonyms, operator etymologies — including KU-RO ~ Semitic "all" and JA-SA-SA-RA-ME = Asherah).
 
-5. **The fragile headlines must not be hardened:** the KU-RO closure *rate* (64%, one-sided bound 80%), commodity-basket modularity (Q = 0.23; baseline 0.21 [0.04–0.47]), and the libation order-consistency C = 1.0 (small-N).
+5. **The fragile headlines must not be hardened:** the KU-RO closure *rate* (60%, one-sided bound 79%), commodity-basket modularity (Q = 0.23; baseline 0.21 [0.04–0.47]), and the libation order-consistency C = 1.0 (small-N).
 
 6. **Retired statistics** (documented as corrected, not quietly dropped): the 16-event Fisher p = 1.36e-42 (inflated → ~1e-14), ROC AUC = 1.0 (small-N artifact), the R403 Theran Jaccard, KU-NI-SU = "Knossos" (a cereal), *301 = JO, and the pre-audit P(H_NEO) ≈ 98.6% / Tyrsenian framing.
 

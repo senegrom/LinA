@@ -57,33 +57,36 @@ WITNESSES = {  # downloaded to a scratchpad for reading only (R708's precedent);
 DELETE = ("delete",)
 
 # ---------------------------------------------------------------------------- A. erased text kept live
-# record -> edits [(index into transliteratedWords, expected baseline token, action)], action ('delete',) or
-# ('replace', token)
+# record -> edits [(index, expected baseline token, expected baseline glyph, action)]; action ('delete',) drops the
+# token and its glyph, ('replace', token, glyph) rewrites both. A line break left without a line is dropped with it.
 ERASED_LIVE = {
-    "HT36": {"edits": [(2, "64", ("replace", "44")), (11, "6", DELETE)],
+    "HT36": {"edits": [(2, "64", "\U00010111\U00010113\U0001010A", ("replace", "44", "\U00010113\U0001010A")),
+                       (10, "\n", "\n", DELETE), (11, "6", "\U0001010C", DELETE)],
              "ref": "GORILA I 69 (.1-2, .5); Younger",
              "printed": "'[[20]] 44 J' on .1-2, the second half of line .1 written over an erasure, and '[[6]]' on .5. "
-                        "The baseline merges the erased 20 into 64 and keeps the erased 6"},
-    "HT34": {"edits": [(38, "37", ("replace", "30"))],
+                        "The baseline merges the erased 20 into 64 (glyphs 20 + 40 + 4) and keeps the erased 6"},
+    "HT34": {"edits": [(38, "37", "\U00010112\U0001010D", ("replace", "30", "\U00010112"))],
              "ref": "GORILA I 65 (.6); Younger",
              "printed": "KI-RO 30 [[7]]. The apparatus allows that the seven strokes were instead incised later, in "
                         "slightly drier clay; the printed reading keeps them erased"},
-    "HT46b": {"edits": [(7, "6", ("replace", "2"))],
+    "HT46b": {"edits": [(7, "6", "\U0001076B\U00010108\U0001010A", ("replace", "2", "\U0001076B\U00010108"))],
               "ref": "GORILA I 89 (.3); Younger",
-              "printed": "]2 [[4]], the 2 underdotted, the whole line written over an erasure"},
-    "HT127b": {"edits": [(23, "KI+MU", DELETE), (24, "14", DELETE)],
+              "printed": "]2 [[4]], the 2 underdotted, the whole line written over an erasure; the baseline's glyphs "
+                         "hold the live 2 and the erased 4, summed to 6"},
+    "HT127b": {"edits": [(22, "\n", "\n", DELETE), (23, "KI+MU", "\U000106D6", DELETE),
+                         (24, "14", "\U00010110\U0001010A", DELETE)],
                "ref": "GORILA I 219 (.6); Younger",
                "printed": "[[KI+MU 14]] on .6, lines .6-7 written over an erasure. The KU-RO on .7 counts the erased "
                           "entry: 156 + 72 + 24 + 15 + 11 + 14 = 292 (Younger says the same)"},
-    "MA4b": {"edits": [(0, "A-JA", DELETE), (1, "HIDE+[?]", DELETE), (2, "123", DELETE), (3, "\n", DELETE),
-                       (4, "160", DELETE)],
+    "MA4b": {"edits": [(0, "A-JA", None, DELETE), (1, "HIDE+[?]", None, DELETE), (2, "123", None, DELETE),
+                       (3, "\n", "\n", DELETE), (4, "160", None, DELETE)],
              "ref": "GORILA I 273; Younger",
              "printed": "the whole face is printed between erasure brackets: [[A-[...]-JA *180 137]] [[160]]. The "
                         "baseline keeps it live, with 123 for 137"},
-    "KH8": {"edits": [(10, "NI", DELETE), (11, "¹⁄₂", DELETE)],
+    "KH8": {"edits": [(9, "\n", "\n", DELETE), (10, "NI", "\U0001061D", DELETE), (11, "¹⁄₂", "\U00010746", DELETE)],
             "ref": "Younger (the baseline's source); GORILA III 56 not checked",
             "printed": "Younger: '.2 [[FIC J]]'. The baseline keeps it as a live 'NI ½' (NI is lineara.xyz's FIC)"},
-    "PKZg22": {"edits": [(0, "VIN-VIN", ("replace", "VIN"))],
+    "PKZg22": {"edits": [(0, "VIN-VIN", "\U0001064D\U0001064D", ("replace", "VIN", "\U0001064D"))],
                "ref": "Younger (the baseline's source); no GORILA page pointer",
                "printed": "Younger: 'VINum [[VINum]]'. The baseline doubles it into a live word VIN-VIN"},
 }
@@ -172,35 +175,70 @@ def numeral_check(base: dict) -> tuple[int, list]:
     return n, out
 
 
-def guards(base: dict) -> list:
-    """Every edit's expected baseline token at its index; a list of failures (empty when all hold)."""
+def record_guards(rid: str, rec: dict) -> list:
+    """The failures of one record against the tokens and glyphs its edits expect (empty when all hold)."""
     bad = []
-    for rid, spec in ERASED_LIVE.items():
-        tw = base.get(rid, {}).get("transliteratedWords", [])
-        for idx, expected, _ in spec["edits"]:
-            if idx >= len(tw) or tw[idx] != expected:
-                bad.append(f"{rid}[{idx}] expected {expected!r}, found {tw[idx] if idx < len(tw) else None!r}")
-    for rid, spec in {**NUMERAL_MISREAD, **UNVERIFIED_NUMERAL}.items():
-        tw = base.get(rid, {}).get("transliteratedWords", [])
-        if spec["index"] >= len(tw) or tw[spec["index"]] != spec["baseline"]:
-            bad.append(f"{rid}[{spec['index']}] expected {spec['baseline']!r}")
-    for rid, spec in UNCERTAIN_FLATTENED.items():
-        tw = base.get(rid, {}).get("transliteratedWords", [])
-        if spec["index"] >= len(tw) or tw[spec["index"]] != spec["token"]:
-            bad.append(f"{rid}[{spec['index']}] expected {spec['token']!r}")
+    tw, gw = rec.get("transliteratedWords") or [], rec.get("words") or []
+    for idx, token, glyph, _ in ERASED_LIVE.get(rid, {}).get("edits", []):
+        if idx >= len(tw) or tw[idx] != token:
+            bad.append(f"{rid}[{idx}] expected {token!r}, found {tw[idx] if idx < len(tw) else None!r}")
+        elif glyph is not None and (idx >= len(gw) or gw[idx] != glyph):
+            bad.append(f"{rid}[{idx}] glyph differs")
+    spec = NUMERAL_MISREAD.get(rid) or UNVERIFIED_NUMERAL.get(rid)
+    if spec and (spec["index"] >= len(tw) or tw[spec["index"]] != spec["baseline"]):
+        bad.append(f"{rid}[{spec['index']}] expected {spec['baseline']!r}")
+    spec = UNCERTAIN_FLATTENED.get(rid)
+    if spec and (spec["index"] >= len(tw) or tw[spec["index"]] != spec["token"]):
+        bad.append(f"{rid}[{spec['index']}] expected {spec['token']!r}")
     return bad
 
 
-def apply_errata(words: dict) -> dict:
-    """The transliteratedWords of the records R715 corrects, with A and B applied (for the round that applies them)."""
+def guards(base: dict) -> list:
+    """Every edit's expected baseline token (and glyph) at its index; a list of failures (empty when all hold)."""
+    bad = []
+    for rid in sorted(set(ERASED_LIVE) | set(NUMERAL_MISREAD) | set(UNVERIFIED_NUMERAL) | set(UNCERTAIN_FLATTENED)):
+        bad += record_guards(rid, base.get(rid, {}))
+    return bad
+
+
+def apply_record(rid: str, rec: dict) -> list:
+    """Apply A and B to one record in place (tokens and glyphs in step); returns the log entries
+    [(kind, locus, before, after, ref)]. The record must still carry the baseline's token indices."""
+    bad = record_guards(rid, rec)
+    if bad:
+        raise AssertionError("; ".join(bad))
+    tw, gw = list(rec["transliteratedWords"]), list(rec["words"])
+    log = []
+    if rid in NUMERAL_MISREAD:
+        spec = NUMERAL_MISREAD[rid]
+        tw[spec["index"]] = spec["edition"]
+        log.append(("numeral_misread", f"token {spec['index']}", spec["baseline"], spec["edition"], spec["ref"]))
+    if rid in ERASED_LIVE:
+        spec = ERASED_LIVE[rid]
+        dropped = []
+        for idx, token, _, action in spec["edits"]:
+            if action == DELETE:
+                if token != "\n":
+                    dropped.append(token)
+                tw[idx] = gw[idx] = None
+            else:
+                log.append(("erased_text_removed", f"token {idx}", token, action[1], spec["ref"]))
+                tw[idx], gw[idx] = action[1], action[2]
+        if dropped:
+            idxs = [e[0] for e in spec["edits"] if e[3] == DELETE]
+            log.append(("erased_text_removed", f"tokens {idxs}", " ".join(dropped), "", spec["ref"]))
+    rec["transliteratedWords"] = [t for t in tw if t is not None]
+    rec["words"] = [g for g in gw if g is not None]
+    return log
+
+
+def apply_errata(base: dict) -> dict:
+    """The records R715 corrects, with A and B applied to copies of the baseline records."""
     out = {}
     for rid in sorted(set(ERASED_LIVE) | set(NUMERAL_MISREAD)):
-        tw = list(words[rid])
-        for idx, _, action in ERASED_LIVE.get(rid, {}).get("edits", []):
-            tw[idx] = None if action == DELETE else action[1]
-        if rid in NUMERAL_MISREAD:
-            tw[NUMERAL_MISREAD[rid]["index"]] = NUMERAL_MISREAD[rid]["edition"]
-        out[rid] = [t for t in tw if t is not None]
+        rec = {"transliteratedWords": list(base[rid]["transliteratedWords"]), "words": list(base[rid]["words"])}
+        apply_record(rid, rec)
+        out[rid] = rec
     return out
 
 
@@ -229,7 +267,8 @@ def main() -> dict:
     w()
     w(f"ERASED TEXT KEPT LIVE (R709 had six records; {len(ERASED_LIVE)} more):")
     for rid, spec in ERASED_LIVE.items():
-        edits = ", ".join(f"{e[1]!r} -> {'deleted' if e[2] == DELETE else repr(e[2][1])}" for e in spec["edits"])
+        edits = ", ".join(f"{e[1]!r} -> {'deleted' if e[3] == DELETE else repr(e[3][1])}" for e in spec["edits"]
+                          if e[1] != "\n")
         w(f"  {rid:<7} {edits}  [{spec['ref']}]")
     w()
     w("IMAGE DATA (lineara.xyz pictures and image maps, not the text):")
@@ -246,13 +285,13 @@ def main() -> dict:
         n_cand = sum(1 for _ in csv.DictReader(fh, delimiter="\t", quoting=csv.QUOTE_NONE))
     w(f"READER   {reader['boxes']} boxes in {reader['images']} images read out of sample; two-view flags at margin 1: "
       f"{reader['collation']['natural_both_view_flags_theta_1']}; syllabogram / numeral candidates: {n_cand}")
-    corrected = apply_errata({rid: base[rid]["transliteratedWords"] for rid in set(ERASED_LIVE) | set(NUMERAL_MISREAD)})
+    corrected = apply_errata(base)
     result = {
         "round": "r715", "post_hoc": True, "applied_to_current_corpus": False,
         "erased_live": ERASED_LIVE, "numeral_misread": NUMERAL_MISREAD, "unverified_numeral": UNVERIFIED_NUMERAL,
         "image_data": IMAGE_DATA, "uncertain_flattened": UNCERTAIN_FLATTENED,
         "numeral_check": {"integers": n_int, "mismatches": [list(m) for m in mism]},
-        "corrected_words": corrected, "witnesses": WITNESSES,
+        "corrected_records": corrected, "witnesses": WITNESSES,
         "reader": {"boxes": reader["boxes"], "images": reader["images"],
                    "two_view_flags_margin_1": reader["collation"]["natural_both_view_flags_theta_1"],
                    "candidates": n_cand},

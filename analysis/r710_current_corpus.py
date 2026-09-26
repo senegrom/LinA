@@ -19,6 +19,11 @@ What is applied (every change asserts its 'before' value):
       for Anastasiadou 2026; the word division is undecided) with a flag.
   B2  R709 monogram: HT24a's KI-MA-RU / MA-RU-ME become KI + MA+RU and MA+RU+ME.
   C   R709 sign labels: '*904' -> '*319' and '*560' -> '*559' (the stored glyphs are A319 and A559).
+  E   R715 errata, adopted by R716 (2026-09-26): erased text the baseline keeps live in seven more records (HT36,
+      HT34, HT46b, HT127b, MA4b, KH8, PKZg22) is removed, tokens and glyphs in step; the four misread numerals take
+      the edition's value, which their own glyphs already encode (HT127b KU-RO 292, HT67 KU-RO 420, HT131b
+      PO-TO-KU-RO 452, HT107 86). The edits carry baseline token indices, so no earlier step may re-index these
+      records (checked).
   H   hidden damage made explicit: a syllabic token whose glyph carries a lacuna gets the break in its transliteration
       (']' before, '[' after, '[?]' inside, as in the printed editions), so transliteration-only readers see what the
       glyph field already records. Numerals, logograms and fractions keep their glyph marks only.
@@ -68,6 +73,7 @@ def _load(name: str, rel: str):
 
 r654d = _load("r654_consensus_translation_data", "analysis/r654_consensus_translation_data.py")
 r709 = _load("r709_for_r710", "analysis/r709_plate_collation_errata.py")
+r715 = _load("r715_for_r710", "analysis/r715_reader_collation_errata.py")
 
 _out: list[str] = []
 
@@ -220,6 +226,19 @@ def apply_erasures(corpus, log):
                        [g for i, g in enumerate(gw) if i > first and i not in drop]
 
 
+def apply_r715(corpus, log, reindexed: set) -> int:
+    recs = sorted(set(r715.ERASED_LIVE) | set(r715.NUMERAL_MISREAD))
+    clash = set(recs) & reindexed
+    if clash:
+        raise AssertionError(f"E: records re-indexed by an earlier step: {sorted(clash)}")
+    n = 0
+    for rid in recs:
+        for kind, locus, before, after, ref in r715.apply_record(rid, corpus[rid]):
+            log.add(rid, "E", kind, locus, before, after, ref)
+            n += 1
+    return n
+
+
 def apply_monograms(corpus, log):
     new, mlog = r709.apply_logogram_overlay(corpus)
     for e in mlog:
@@ -293,7 +312,8 @@ def apply_hidden_damage(corpus, log):
 
 # ----------------------------------------------------------------------------
 
-def build():
+def build(with_r715: bool = True):
+    """The current corpus; with_r715=False gives the layer as it stood before R716 adopted R715 (step E)."""
     base = json.loads(BASELINE.read_text(encoding="utf-8"))
     corpus = copy.deepcopy(base)
     log = Log()
@@ -307,6 +327,8 @@ def build():
     apply_erasures(corpus, log)
     apply_monograms(corpus, log)
     n_lab = apply_label_fixes(corpus, log)
+    if with_r715:
+        apply_r715(corpus, log, split_recs | set(r709.ERASED_OVERLAY) | set(r709.LOGOGRAM_OVERLAY))
     n_hid = apply_hidden_damage(corpus, log)
     variants = open_variants()
     for rid in sorted(set(log.by_rec) | set(variants) | set(FLAGS)):
@@ -333,6 +355,7 @@ def main():
     w(f"corrections: {len(log.rows)} in {len(changed)} records: " + ", ".join(f"{k} {v}" for k, v in sorted(kinds.items())))
     w(f"  M support metadata {kinds['M']}; D adopted readings {n_dec}; A illegible-sign splits {kinds['A']} "
       f"({len(splits)} occurrences); B erasures {kinds['B']}; B2 monograms {kinds['B2']}; C labels {n_lab}; "
+      f"E R715 errata {kinds['E']}; "
       f"H hidden damage made explicit {n_hid}")
     w(f"annotated only: {sum(len(v) for v in variants.values())} open variants in {len(variants)} records; flags on "
       f"{', '.join(sorted(FLAGS))}")
@@ -354,7 +377,8 @@ def main():
     manifest = {"round": "r710", "generator": "analysis/r710_current_corpus.py",
                 "inputs": {"baseline": sha256(BASELINE), "r709_json": sha256(R709_JSON),
                            "r654_module": sha256(ROOT / "analysis" / "r654_consensus_translation_data.py"),
-                           "r709_module": sha256(ROOT / "analysis" / "r709_plate_collation_errata.py")},
+                           "r709_module": sha256(ROOT / "analysis" / "r709_plate_collation_errata.py"),
+                           "r715_module": sha256(ROOT / "analysis" / "r715_reader_collation_errata.py")},
                 "outputs": {"linear_a_current.json": sha256(OUT_JSON), "changelog.tsv": sha256(OUT_LOG)},
                 "records": len(corpus), "changed_records": len(changed), "corrections": dict(sorted(kinds.items())),
                 "open_variant_records": len(variants), "flags": FLAGS}

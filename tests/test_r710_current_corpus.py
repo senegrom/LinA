@@ -52,6 +52,9 @@ class R710CurrentCorpus(unittest.TestCase):
         self.assertIn("MA+RU+ME", tw("HT24a"))                           # B2: monogram
         self.assertIn("NA-MA-MA-TI-TI-*319", tw("HTZd155"))              # C: label
         self.assertIn("68", tw("HT119"))                                 # D: adopted reading
+        self.assertEqual(tw("HT127b")[-1], "292")                        # E: R715 misread total
+        self.assertNotIn("KI+MU 14", " ".join(tw("HT127b")))             # E: R715 erased entry removed
+        self.assertEqual(tw("MA4b"), [])                                  # E: R715 erased face
         self.assertEqual(self.committed["ZA1a"]["support"], "Tablet")    # M: metadata
         self.assertIn("U-NA-RU-KA-[?]-JA-SI", tw("PKZa12"))              # H: hidden damage explicit
         self.assertIn("flags", self.committed["MIZb3"]["r710"])

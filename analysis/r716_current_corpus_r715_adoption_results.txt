@@ -1,0 +1,29 @@
+==============================================================================
+R716 -- R715'S ERRATA ADOPTED INTO THE CURRENT CORPUS, AND WHAT MOVES
+==============================================================================
+
+LAYER    step E adopted: 12 corrections in 10 records (HT107, HT127b, HT131b, HT34, HT36, HT46b, HT67, KH8, MA4b, PKZg22)
+         current corpus sha256 3bc21e1c619990d2... -> cc489eb96317b636... (the pre-R716 layer rebuilds byte for byte without step E)
+
+KU-RO / KI-RO ROUNDS on baseline | current before | current after:
+  R397 closure rate: 60.0% (15/25) | 65.2% (15/23) | 60.9% (14/23)
+  R459 closing sections: 16/26 = 61.5% | 16/25 = 64.0% | 15/25 = 60.0%   (full / half / int: 61.5/61.5/57.7 | 64.0/64.0/60.0 | 60.0/60.0/56.0)
+  R459 HT127b (sum, KU-RO, residual, status): 292 291 +1 NEAR-FRAC | 292 291 +1 NEAR-FRAC | 278 292 -14 MISMATCH
+  R459 HT131b PO-TO-KU-RO: 451+1/2 | 451+1/2 | 452+1/2
+  R533 KI-RO vs KU-RO medians and p: 1.00 vs 87.00, p 0.0002 | 1.00 vs 90.25, p 0.0002 | 1.00 vs 90.25, p 0.0002; mass ratio 0.163 | 0.193 | 0.191
+  R558 HT34 KI-RO: 37 | 37 | 30; verdict (e) unchanged: True
+
+R711     verdict CURRENT_CORPUS_RUN_FAIL -> CURRENT_CORPUS_RUN_FAIL; rounds whose current-corpus labels move: none
+R712     verdict SYNOPSIS_REVISED -> SYNOPSIS_REVISED; claims that move: 10
+  C01: HOLDS -> HOLDS; {'C_hoisted': 0.992, 'C_raw': 0.9914, 'entries': 882.0, 'p': 5e-05} -> {'C_hoisted': 0.992, 'C_raw': 0.9914, 'entries': 880.0, 'p': 5e-05}
+  C02: HOLDS -> HOLDS; {'acc': 99.6, 'random': 47.2} -> {'acc': 99.5, 'random': 46.5}
+  C03: HOLDS_MOVED -> HOLDS; {'closed_pct': 64.0, 'testable': 25.0, 'upper_pct': 80.0} -> {'closed_pct': 60.0, 'testable': 25.0, 'upper_pct': 78.9}
+  C05: HOLDS_MOVED -> HOLDS; {'label': 'FRAGILE / SMALL-N', 'lo': 44.0, 'point': 64.0} -> {'point': 60.0, 'lo': 40.0, 'label': 'FRAGILE / SMALL-N'}
+  C09: HOLDS -> HOLDS; {'Q': 0.23, 'label': 'FRAGILE / WIDE'} -> {'Q': 0.24, 'label': 'FRAGILE / WIDE'}
+  C10: FAILS -> FAILS; {'func': 51.8, 'opaque': 19.7, 'read': 6.5, 'types': 1237.0} -> {'types': 1237.0, 'read': 6.5, 'func': 51.7, 'opaque': 19.6}
+  C11: HOLDS_MOVED -> HOLDS_MOVED; {'func': 54.5, 'opaque': 11.0, 'read': 14.6, 'tokens': 3591.0} -> {'tokens': 3591.0, 'read': 14.6, 'func': 54.4, 'opaque': 11.0}
+  C13: HOLDS_MOVED -> HOLDS_MOVED; {'residue': 216.0, 'residue_pct': 4.75} -> {'residue': 216.0, 'residue_pct': 4.76}
+  C16: HOLDS -> HOLDS; {'label': 'FLAT/null', 'place_chi2': 145.8, 'time_chi2': 20.29, 'time_perm_p': 0.1459} -> {'place_chi2': 146.4, 'time_chi2': 20.22, 'time_perm_p': 0.1465, 'label': 'FLAT/null'}
+  C25: HOLDS_MOVED -> HOLDS_MOVED; {'expected': 21.3, 'observed': 2.0} -> {'expected': 20.5, 'observed': 2.0}
+R713     re-runs that move: ['X2_current']
+  X2_current: {'ledger_total': 186.0, 'libation_total': 196.0, 'zakros': '53    LEDGER=22, UNCLASSIFIABLE=20, NAMED_ALLOC=3, LIBATION=3, SEAL_TAG=2, SEAL_OTHER=1'} -> {'zakros': '53    LEDGER=22, UNCLASSIFIABLE=20, NAMED_ALLOC=3, LIBATION=3, SEAL_TAG=2, SEAL_OTHER=1', 'libation_total': 196.0, 'ledger_total': 185.0}

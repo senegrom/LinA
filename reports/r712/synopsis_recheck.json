@@ -1,6 +1,6 @@
 {
   "round": "r712",
-  "fingerprint": "812d96b806fccb6ff83235550999e2699885e0c8c59b458f86a36acd56da692d",
+  "fingerprint": "6c8d3b93c42dbfe46fe089e89bed21cf7d10d65f7dc855794a0cf131ce6158bc",
   "claims": 30,
   "sources": [
     "r458_diachronic_axis",
@@ -45,7 +45,7 @@
       "current": {
         "C_hoisted": 0.992,
         "C_raw": 0.9914,
-        "entries": 882.0,
+        "entries": 880.0,
         "p": 5e-05
       },
       "run_errors": [],
@@ -66,8 +66,8 @@
         "random": 45.7
       },
       "current": {
-        "acc": 99.6,
-        "random": 47.2
+        "acc": 99.5,
+        "random": 46.5
       },
       "run_errors": [],
       "stale_text": {},
@@ -89,14 +89,14 @@
         "upper_pct": 80.0
       },
       "current": {
-        "closed_pct": 64.0,
+        "closed_pct": 60.0,
         "testable": 25.0,
-        "upper_pct": 80.0
+        "upper_pct": 78.9
       },
       "run_errors": [],
       "stale_text": {},
-      "status": "HOLDS_MOVED",
-      "why": "moved beyond tolerance: ['closed_pct']"
+      "status": "HOLDS",
+      "why": ""
     },
     {
       "id": "C04",
@@ -142,14 +142,14 @@
         "label": "FRAGILE / SMALL-N"
       },
       "current": {
-        "point": 64.0,
-        "lo": 44.0,
+        "point": 60.0,
+        "lo": 40.0,
         "label": "FRAGILE / SMALL-N"
       },
       "run_errors": [],
       "stale_text": {},
-      "status": "HOLDS_MOVED",
-      "why": "moved beyond tolerance: ['point', 'lo']"
+      "status": "HOLDS",
+      "why": ""
     },
     {
       "id": "C06",
@@ -233,7 +233,7 @@
         "label": "FRAGILE / WIDE"
       },
       "current": {
-        "Q": 0.23,
+        "Q": 0.24,
         "label": "FRAGILE / WIDE"
       },
       "run_errors": [],
@@ -260,8 +260,8 @@
       "current": {
         "types": 1237.0,
         "read": 6.5,
-        "func": 51.8,
-        "opaque": 19.7
+        "func": 51.7,
+        "opaque": 19.6
       },
       "run_errors": [],
       "stale_text": {},
@@ -287,7 +287,7 @@
       "current": {
         "tokens": 3591.0,
         "read": 14.6,
-        "func": 54.5,
+        "func": 54.4,
         "opaque": 11.0
       },
       "run_errors": [],
@@ -330,7 +330,7 @@
       },
       "current": {
         "residue": 216.0,
-        "residue_pct": 4.75
+        "residue_pct": 4.76
       },
       "run_errors": [],
       "stale_text": {},
@@ -393,9 +393,9 @@
         "label": "FLAT/null"
       },
       "current": {
-        "place_chi2": 145.8,
-        "time_chi2": 20.29,
-        "time_perm_p": 0.1459,
+        "place_chi2": 146.4,
+        "time_chi2": 20.22,
+        "time_perm_p": 0.1465,
         "label": "FLAT/null"
       },
       "run_errors": [],
@@ -587,7 +587,7 @@
         "observed": 2.0
       },
       "current": {
-        "expected": 21.3,
+        "expected": 20.5,
         "observed": 2.0
       },
       "run_errors": [],
@@ -834,8 +834,6 @@
     "C28"
   ],
   "moved": [
-    "C03",
-    "C05",
     "C11",
     "C13",
     "C14",
@@ -850,30 +848,30 @@
     "D1_coverage_actual_denominators": {
       "types": {
         "read": 80,
-        "function": 641,
-        "opaque": 244,
-        "total": 965,
+        "function": 640,
+        "opaque": 243,
+        "total": 963,
         "shares_pct": [
           8.3,
-          66.4,
-          25.3
+          66.5,
+          25.2
         ]
       },
       "tokens": {
         "read": 523,
-        "function": 1958,
-        "opaque": 396,
-        "total": 2877,
+        "function": 1955,
+        "opaque": 395,
+        "total": 2873,
         "shares_pct": [
           18.2,
-          68.1,
-          13.8
+          68.0,
+          13.7
         ]
       }
     },
     "D2_ceiling": {
-      "ceiling_types_claimed": 1015,
-      "current_type_universe": 965,
+      "ceiling_types_claimed": 1016,
+      "current_type_universe": 963,
       "valid": false
     },
     "D3_r520": {
@@ -896,15 +894,15 @@
         "damaged_lexical_dropped": 19
       },
       "current": {
-        "lexical_tokens": 2877,
-        "types": 965,
-        "numerals": 1669,
+        "lexical_tokens": 2873,
+        "types": 963,
+        "numerals": 1664,
         "damaged_lexical_dropped": 711
       }
     }
   },
   "input_hashes": {
     "baseline": "630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4",
-    "current": "3bc21e1c619990d28a069272ca315b2d2e2ac44947bd13fce8cc3e9e752d129c"
+    "current": "cc489eb96317b63601fa73a904a5dca0d58e48f1ed53f3094021a03f23348aed"
   }
 }

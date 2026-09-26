@@ -218,6 +218,10 @@ R715 records errata of the digital baseline found with the sign reader's help:
 
 It applies nothing to the current corpus.
 
+R716 applies them: R710 gains step E, and everything pinned to the current corpus is re-run. KU-RO closure falls
+from 64% to 60% (15/25). HT 127b stops closing: its total counts an entry the scribe erased, and the baseline had
+hidden this behind a misread total. Nothing else moves beyond rounding.
+
 ## Cretan Hieroglyphic legacy guard
 
 The unnumbered `cretan_hieroglyphic*` scripts were deleted in the 2026-09-25 purge.

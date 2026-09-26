@@ -1,4 +1,4 @@
-# Current corpus (R710)
+# Current corpus (R710; class E added by R716)
 
 `linear_a_current.json` is the Linear A corpus with every adopted correction applied. It is **derived**:
 `analysis/r710_current_corpus.py` regenerates it byte for byte from the frozen baseline
@@ -14,7 +14,8 @@
 | B | erased text removed (HT 115a, ARKH 1b, ARKH 3a, ZA 21b, HT 86b); ZA Wc 2's duplicated text made one flagged token | R709 part B |
 | B2 | HT 24a's MA+RU wool monogram no longer split into the "words" KI-MA-RU / MA-RU-ME | R709 part B2 |
 | C | sign labels `*904` → `*319`, `*560` → `*559` (the stored glyphs are A319 / A559) | R709 part C |
-| H | damage recorded only in the glyph field made explicit in the transliteration of 711 syllabic tokens | R709 part D census |
+| E | erased text kept live removed in seven more records (HT 36, HT 34, HT 46b, HT 127b, MA 4b, KH 8, PK Zg 22), tokens and glyphs in step; four misread numerals set to the value their own glyphs encode (HT 127b KU-RO 292, HT 67 KU-RO 420, HT 131b PO-TO-KU-RO 452, HT 107 86) | R715 (GORILA I / II pages; KH 8 and PK Zg 22 on Younger), adopted by R716 |
+| H | damage recorded only in the glyph field made explicit in the transliteration of 710 syllabic tokens | R709 part D census |
 
 For class A:
 - Two adjoining word fragments become one damaged word, e.g. `A-DU-[?]-ZA` for the old `A-DU | ZA`.

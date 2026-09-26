@@ -909,7 +909,7 @@ current corpus. Each run used a sandbox that redirects the corpus and keeps ever
 
 **Holds.** The administrative core holds: the entry template, its held-out prediction, the libation order, the
 chancery's absence outside Haghia Triada under damage matching, the commodity ladder, the MI gap, and the calendar,
-agreement and harmony verdicts. KU-RO closure is 64% of 25 testable sections, still fragile.
+agreement and harmony verdicts. KU-RO closure is 64% of 25 testable sections (60% once R716 applies R715's errata), still fragile.
 
 **Moves.** The coverage line moves. Once the glyph-only damage is visible, 711 damaged tokens leave the lexical
 universe, and function-assigned word types fall from 74.8% to 66.4%. The synopsis also misquoted exact KU-RO closure
@@ -978,7 +978,18 @@ more:
 - four numerals are misread, three of them totals. In all four, the digital record's own glyph field has the right
   value.
 
-None of this is applied yet: the KU-RO arithmetic reads several of these numbers.
+R716 applies it (section 16).
+
+## 16. The errata applied (R716)
+
+R715's corrections now sit in the current corpus as R710's step E, and everything that reads the current corpus was
+re-run. Most of it does not move: none of R711's verdicts, none of R533's tiers, none of R558's findings.
+
+One headline does. KU-RO closure on the current corpus falls from 64% to 60% (15 of 25 sections), because HT 127b
+stops closing. Its total, 292, is the sum of its entries only if an entry the scribe later erased is counted. The
+baseline had made it close by two errors that cancelled: the erased entry was read as live, and the total was
+misread as 291. The corrected record says something about the scribe instead: the entry was erased after the total
+was written, and the total was left as it stood.
 
 *Nothing in this document assigns a value to a sign, promotes a reading, or
 bears on language affiliation. Its claims are about instruments.*

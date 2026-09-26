@@ -49,11 +49,17 @@ class R715ReaderCollationErrata(unittest.TestCase):
         erased = int(tw[24])                                         # [[KI+MU 14]]
         self.assertEqual(subtotal + sum(entries) + erased, int(self.mod.NUMERAL_MISREAD["HT127b"]["edition"]))
 
-    def test_corrected_words_follow_from_the_tables(self):
-        words = {rid: self.base[rid]["transliteratedWords"] for rid in self.data["corrected_words"]}
-        self.assertEqual(self.mod.apply_errata(words), self.data["corrected_words"])
-        self.assertEqual(self.data["corrected_words"]["HT36"][2], "44")
-        self.assertNotIn("VIN-VIN", self.data["corrected_words"]["PKZg22"])
+    def test_corrected_records_follow_from_the_tables(self):
+        corrected = self.mod.apply_errata(self.base)
+        self.assertEqual(corrected, self.data["corrected_records"])
+        for rid, rec in corrected.items():
+            self.assertEqual(len(rec["transliteratedWords"]), len(rec["words"]), rid)
+            for t, g in zip(rec["transliteratedWords"], rec["words"]):
+                if t.isdigit() and self.mod.glyph_value(g) is not None:
+                    self.assertEqual(self.mod.glyph_value(g), int(t), (rid, t))   # numerals agree with their glyphs
+        self.assertEqual(corrected["HT36"]["transliteratedWords"][2], "44")
+        self.assertEqual(corrected["PKZg22"]["transliteratedWords"], ["VIN"])
+        self.assertEqual(corrected["MA4b"]["transliteratedWords"], [])
 
     def test_verified_misregistered_maps_score_high(self):
         with (REPORT / "misregistration.tsv").open(encoding="utf-8", newline="") as fh:
