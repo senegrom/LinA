@@ -171,7 +171,8 @@ checked against GORILA or against Younger's transcription:
 - **Text errors.** One flag (the last numeral of HT 36) led to GORILA's erasure brackets. From there, a scan of every
   erasure in Younger's transcriptions and a check of every numeral against its own glyphs found errors in the
   lineara.xyz text:
-  - eight records where erased text is kept as live text, three of them by merging an erased numeral into a live one:
+  - seven records (eight erasures) where erased text is kept as live text, three of them by merging an erased numeral
+    into a live one:
     HT 36 64 for ⟦20⟧ 44, HT 34 KI-RO 37 for 30 ⟦7⟧, HT 46b 6 for 2 ⟦4⟧;
   - four misread numerals, three of them totals (HT 127b KU-RO 291 for 292, HT 67 KU-RO 402 for 420, HT 131b
     PO-TO-KU-RO 451 for 452).

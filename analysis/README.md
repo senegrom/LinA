@@ -210,6 +210,14 @@ legacy browse layer (`dashboard_v3.html`, `viz/`). It proposes 423 scripts and t
 removing them changes no test outcome. `reports/r714/current_results.tsv` lists the 136 important pre-R687 results
 that hold, with R712's and R713's corrections attached. Both removable tiers were purged on 2026-09-25.
 
+R715 records errata of the digital baseline found with the sign reader's help:
+- erased text kept live in seven more records (HT 36, HT 34, HT 46b, HT 127b, MA 4b, KH 8, PK Zg 22);
+- four misread numerals, three of them totals (HT 127b KU-RO 292, HT 67 KU-RO 420, HT 131b PO-TO-KU-RO 452, HT 107
+  86);
+- errors in lineara.xyz's image data.
+
+It applies nothing to the current corpus.
+
 ## Cretan Hieroglyphic legacy guard
 
 The unnumbered `cretan_hieroglyphic*` scripts were deleted in the 2026-09-25 purge.

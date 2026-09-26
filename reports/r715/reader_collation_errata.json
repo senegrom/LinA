@@ -1,0 +1,464 @@
+{
+ "round": "r715",
+ "post_hoc": true,
+ "applied_to_current_corpus": false,
+ "erased_live": {
+  "HT36": {
+   "edits": [
+    [
+     2,
+     "64",
+     [
+      "replace",
+      "44"
+     ]
+    ],
+    [
+     11,
+     "6",
+     [
+      "delete"
+     ]
+    ]
+   ],
+   "ref": "GORILA I 69 (.1-2, .5); Younger",
+   "printed": "'[[20]] 44 J' on .1-2, the second half of line .1 written over an erasure, and '[[6]]' on .5. The baseline merges the erased 20 into 64 and keeps the erased 6"
+  },
+  "HT34": {
+   "edits": [
+    [
+     38,
+     "37",
+     [
+      "replace",
+      "30"
+     ]
+    ]
+   ],
+   "ref": "GORILA I 65 (.6); Younger",
+   "printed": "KI-RO 30 [[7]]. The apparatus allows that the seven strokes were instead incised later, in slightly drier clay; the printed reading keeps them erased"
+  },
+  "HT46b": {
+   "edits": [
+    [
+     7,
+     "6",
+     [
+      "replace",
+      "2"
+     ]
+    ]
+   ],
+   "ref": "GORILA I 89 (.3); Younger",
+   "printed": "]2 [[4]], the 2 underdotted, the whole line written over an erasure"
+  },
+  "HT127b": {
+   "edits": [
+    [
+     23,
+     "KI+MU",
+     [
+      "delete"
+     ]
+    ],
+    [
+     24,
+     "14",
+     [
+      "delete"
+     ]
+    ]
+   ],
+   "ref": "GORILA I 219 (.6); Younger",
+   "printed": "[[KI+MU 14]] on .6, lines .6-7 written over an erasure. The KU-RO on .7 counts the erased entry: 156 + 72 + 24 + 15 + 11 + 14 = 292 (Younger says the same)"
+  },
+  "MA4b": {
+   "edits": [
+    [
+     0,
+     "A-JA",
+     [
+      "delete"
+     ]
+    ],
+    [
+     1,
+     "HIDE+[?]",
+     [
+      "delete"
+     ]
+    ],
+    [
+     2,
+     "123",
+     [
+      "delete"
+     ]
+    ],
+    [
+     3,
+     "\n",
+     [
+      "delete"
+     ]
+    ],
+    [
+     4,
+     "160",
+     [
+      "delete"
+     ]
+    ]
+   ],
+   "ref": "GORILA I 273; Younger",
+   "printed": "the whole face is printed between erasure brackets: [[A-[...]-JA *180 137]] [[160]]. The baseline keeps it live, with 123 for 137"
+  },
+  "KH8": {
+   "edits": [
+    [
+     10,
+     "NI",
+     [
+      "delete"
+     ]
+    ],
+    [
+     11,
+     "¹⁄₂",
+     [
+      "delete"
+     ]
+    ]
+   ],
+   "ref": "Younger (the baseline's source); GORILA III 56 not checked",
+   "printed": "Younger: '.2 [[FIC J]]'. The baseline keeps it as a live 'NI ½' (NI is lineara.xyz's FIC)"
+  },
+  "PKZg22": {
+   "edits": [
+    [
+     0,
+     "VIN-VIN",
+     [
+      "replace",
+      "VIN"
+     ]
+    ]
+   ],
+   "ref": "Younger (the baseline's source); no GORILA page pointer",
+   "printed": "Younger: 'VINum [[VINum]]'. The baseline doubles it into a live word VIN-VIN"
+  }
+ },
+ "numeral_misread": {
+  "HT127b": {
+   "index": 27,
+   "baseline": "291",
+   "edition": "292",
+   "ref": "GORILA I 219 (.7); Younger",
+   "note": "KU-RO total"
+  },
+  "HT67": {
+   "index": 5,
+   "baseline": "402",
+   "edition": "420",
+   "ref": "GORILA I 121 (.2: 420[, broken after)",
+   "note": "KU-RO total (broken)"
+  },
+  "HT131b": {
+   "index": 13,
+   "baseline": "451",
+   "edition": "452",
+   "ref": "GORILA I 227 (.4-5: []452 J[)",
+   "note": "PO-TO-KU-RO total"
+  },
+  "HT107": {
+   "index": 7,
+   "baseline": "84",
+   "edition": "86",
+   "ref": "GORILA I 175 (.3)",
+   "note": "entry after TE"
+  }
+ },
+ "unverified_numeral": {
+  "TY2": {
+   "index": 22,
+   "baseline": "82",
+   "glyph_value": 84,
+   "note": "no GORILA page pointer in the corpus; not checked"
+  }
+ },
+ "image_data": {
+  "misregistered_maps": {
+   "check": "tools/signreader/collation_kfold.py, check 1 (best run of four boxes; planted one-sign shifts caught 92-99 %); scores in reports/r715/misregistration.tsv",
+   "verified_by_eye": {
+    "HT123+124a-Inscription": "photograph; stretches of boxes one sign off",
+    "HT117a-Inscription": "photograph; one of the reader's 24 held-out test documents",
+    "ZA5b-Inscription": "photograph; the map puts line 2's last sign (KA) at the start of line 3, so the later boxes sit one sign off",
+    "PKZa12-Facsimile": "drawing; the first box sits on a damaged patch and the line runs one sign off"
+   }
+  },
+  "mislabelled_box": {
+   "images": [
+    "HT42+59-Facsimile",
+    "HT42+59-Inscription"
+   ],
+   "box": 21,
+   "map_label": "TE",
+   "text": "the baseline reads RE-TU there, and the sign is TU; only the image-map label is wrong"
+  },
+  "wrong_image": {
+   "record": "HTWa1005",
+   "printed": "GORILA II 4: Wa 1005 is in group a), the sign pair of DA-KA, as the baseline reads",
+   "image": "lineara.xyz's HTWa1005 pictures show a nodule of group c) (GORILA II 6: Wa 1014-1018), whose first sign is the trident-shaped one; the text stands, the picture is another nodule's"
+  }
+ },
+ "uncertain_flattened": {
+  "PA1": {
+   "index": 0,
+   "token": "A-KU-JU-PA-*118",
+   "ref": "GORILA I 284",
+   "printed": "the third sign (JU) is underdotted; the baseline reads it as certain; the reader proposes I"
+  }
+ },
+ "numeral_check": {
+  "integers": 1297,
+  "mismatches": [
+   [
+    "HT107",
+    7,
+    "84",
+    86,
+    false
+   ],
+   [
+    "HT127b",
+    27,
+    "291",
+    292,
+    false
+   ],
+   [
+    "HT131b",
+    13,
+    "451",
+    452,
+    true
+   ],
+   [
+    "HT67",
+    5,
+    "402",
+    420,
+    true
+   ],
+   [
+    "TY2",
+    22,
+    "82",
+    84,
+    false
+   ]
+  ]
+ },
+ "corrected_words": {
+  "HT107": [
+   "𐝫",
+   "\n",
+   "3",
+   "\n",
+   "𐝫",
+   "\n",
+   "TE",
+   "86",
+   "\n",
+   "*332",
+   "7"
+  ],
+  "HT127b": [
+   "𐝫",
+   "\n",
+   "𐝫",
+   "\n",
+   "NE",
+   "13",
+   "\n",
+   "KU-RO",
+   "*307",
+   "156",
+   "\n",
+   "KU",
+   "72",
+   "\n",
+   "VIR+*313c",
+   "24",
+   "\n",
+   "KI+MU",
+   "15",
+   "\n",
+   "*301",
+   "11",
+   "\n",
+   "\n",
+   "KU-RO",
+   "292"
+  ],
+  "HT131b": [
+   "𐝫",
+   "\n",
+   "NI",
+   "30",
+   "\n",
+   "OLIV",
+   "2",
+   "\n",
+   "VIN+SA",
+   "\n",
+   "—",
+   "\n",
+   "PO-TO-KU-RO",
+   "452",
+   "¹⁄₂"
+  ],
+  "HT34": [
+   "DA-JU-TE",
+   "𐄁",
+   "SI-*516",
+   "𐄁",
+   "\n",
+   "SA-RA₂",
+   "𐄁",
+   "MI+JA+KA",
+   "\n",
+   "𐝫",
+   "\n",
+   "¹⁄₃",
+   "\n",
+   "E",
+   "𐄁",
+   "GRA",
+   "200",
+   "\n",
+   "E+[ ]",
+   "2",
+   "𐝅𐝇",
+   "\n",
+   "QA2+[?]+PU",
+   "≈ ¹⁄₆",
+   "\n",
+   "QA2+[?]+RE",
+   "¹⁄₄",
+   "\n",
+   "MI+JA+I",
+   "245",
+   "\n",
+   "SA+MU+KU",
+   "100",
+   "\n",
+   "PA₃",
+   "70",
+   "\n",
+   "KI-RO",
+   "30",
+   "\n",
+   "E+KA",
+   "¹⁄₁₆",
+   "\n",
+   "PU",
+   "¹⁄₈"
+  ],
+  "HT36": [
+   "JE-DI",
+   "*307+*387-GRA+QE",
+   "44",
+   "¹⁄₂",
+   "\n",
+   "DU-ZU-WA",
+   "7",
+   "¹⁄₂",
+   "\n",
+   "𐝫",
+   "\n"
+  ],
+  "HT46b": [
+   "𐝫",
+   "\n",
+   "𐝫",
+   "\n",
+   "16",
+   "¹⁄₂",
+   "\n",
+   "2"
+  ],
+  "HT67": [
+   "𐝫",
+   "\n",
+   "𐝫",
+   "\n",
+   "KU-RO",
+   "420",
+   "\n",
+   "NI",
+   "𐄁",
+   "TE",
+   "400"
+  ],
+  "KH8": [
+   "𐝫",
+   "\n",
+   "RE",
+   "\n",
+   "TA",
+   "2",
+   "\n",
+   "CYP+D",
+   "¹⁄₂",
+   "\n",
+   "\n",
+   "GRA",
+   "¹⁄₂",
+   "\n",
+   "*304",
+   "¹⁄₄",
+   "\n",
+   "CYP",
+   "¹⁄₄",
+   "\n",
+   "VIR+[?]",
+   "\n",
+   "NI",
+   "¹⁄₄",
+   "\n",
+   "*312",
+   "1",
+   "\n",
+   "QA2+[?]+PU",
+   "1"
+  ],
+  "MA4b": [],
+  "PKZg22": [
+   "VIN"
+  ]
+ },
+ "witnesses": {
+  "GORILA I": {
+   "url": "https://lineara.xyz/papers/GORILA-Vol1.pdf",
+   "sha256": "89a38b7174893b47cf250d89f9b10bab556170d367653c44389dc6966c9b01e4"
+  },
+  "GORILA II": {
+   "url": "https://lineara.xyz/papers/GORILA-Vol2.pdf",
+   "sha256": "9df7234e5219a136ff8f4334f0efaab8371ea905435fc5fc3dafaeb4aec8443a"
+  }
+ },
+ "reader": {
+  "boxes": 15346,
+  "images": 3038,
+  "two_view_flags_margin_1": 217,
+  "candidates": 80
+ },
+ "input_hashes": {
+  "baseline": "630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4",
+  "collation_candidates.tsv": "8c476001a528fbebcdac9ac07ed0aff32fef48e62b91ed611b2d86674f001a0f",
+  "collation_flags.tsv": "fa77dabdc769280090495cf4d5120b738207648bdc5e24f5997af3b0511d03e0",
+  "misregistration.tsv": "fc5648fd4bcb2f9969224c4142f62aa3cfccb2059f74d815874082dd3b0bd7fc",
+  "collation_kfold.json": "cbd4a9bf003d8dd3bcdea726ab33a52925c50a694f9691b8bc69c4bcd7d7ac33"
+ }
+}

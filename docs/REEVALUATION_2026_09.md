@@ -965,5 +965,20 @@ attached. Seven of them are now qualified rather than current.
 On 2026-09-25 both removable tiers were purged: 481 scripts with their results files, and the old dashboard, viz
 and index pages.
 
+## 15. Reader-assisted collation (R715)
+
+The sign reader was turned on the corpus itself. Five readers, each blind to a fifth of the tablets, read every sign box.
+A sign was flagged when both the photograph and the drawing of a tablet disagreed with its label. Checked against the
+printed edition, most of the strongest flags were errors in lineara.xyz's image data: boxes one sign off, a mislabelled
+box, a picture of the wrong nodule.
+
+One flag led to erasure brackets that the digital text had dropped, and two follow-up checks over the whole corpus found
+more:
+- seven records keep erased text as live text, three of them by adding an erased numeral into a live one;
+- four numerals are misread, three of them totals. In all four, the digital record's own glyph field has the right
+  value.
+
+None of this is applied yet: the KU-RO arithmetic reads several of these numbers.
+
 *Nothing in this document assigns a value to a sign, promotes a reading, or
 bears on language affiliation. Its claims are about instruments.*

@@ -1,0 +1,32 @@
+==============================================================================
+R715 -- READER-ASSISTED COLLATION: ERRATA OF THE DIGITAL BASELINE (post hoc)
+==============================================================================
+
+GUARDS   all hold
+NUMERALS 1297 integers of the baseline checked against their own glyphs; 5 disagree:
+  HT107    token  7: transliterated   84, glyphs   86  edition = glyph value (GORILA I 175 (.3))
+  HT127b   token 27: transliterated  291, glyphs  292  edition = glyph value (GORILA I 219 (.7); Younger)
+  HT131b   token 13: transliterated  451, glyphs  452 (+ other marks)  edition = glyph value (GORILA I 227 (.4-5: []452 J[))
+  HT67     token  5: transliterated  402, glyphs  420 (+ other marks)  edition = glyph value (GORILA I 121 (.2: 420[, broken after))
+  TY2      token 22: transliterated   82, glyphs   84  unverified
+
+ERASED TEXT KEPT LIVE (R709 had six records; 7 more):
+  HT36    '64' -> '44', '6' -> deleted  [GORILA I 69 (.1-2, .5); Younger]
+  HT34    '37' -> '30'  [GORILA I 65 (.6); Younger]
+  HT46b   '6' -> '2'  [GORILA I 89 (.3); Younger]
+  HT127b  'KI+MU' -> deleted, '14' -> deleted  [GORILA I 219 (.6); Younger]
+  MA4b    'A-JA' -> deleted, 'HIDE+[?]' -> deleted, '123' -> deleted, '\n' -> deleted, '160' -> deleted  [GORILA I 273; Younger]
+  KH8     'NI' -> deleted, '¹⁄₂' -> deleted  [Younger (the baseline's source); GORILA III 56 not checked]
+  PKZg22  'VIN-VIN' -> 'VIN'  [Younger (the baseline's source); no GORILA page pointer]
+
+IMAGE DATA (lineara.xyz pictures and image maps, not the text):
+  misregistered map  HT123+124a-Inscription: photograph; stretches of boxes one sign off
+  misregistered map  HT117a-Inscription: photograph; one of the reader's 24 held-out test documents
+  misregistered map  ZA5b-Inscription: photograph; the map puts line 2's last sign (KA) at the start of line 3, so the later boxes sit one sign off
+  misregistered map  PKZa12-Facsimile: drawing; the first box sits on a damaged patch and the line runs one sign off
+  mislabelled box    HT 42+59 box 21: map label TE; the baseline reads RE-TU there, and the sign is TU; only the image-map label is wrong
+  wrong image        HT Wa 1005: lineara.xyz's HTWa1005 pictures show a nodule of group c) (GORILA II 6: Wa 1014-1018), whose first sign is the trident-shaped one; the text stands, the picture is another nodule's
+
+UNCERTAINTY DROPPED: PA 1 third sign (JU) underdotted in GORILA I 284, certain in the baseline
+
+READER   15346 boxes in 3038 images read out of sample; two-view flags at margin 1: 217; syllabogram / numeral candidates: 80
