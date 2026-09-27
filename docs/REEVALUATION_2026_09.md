@@ -1026,5 +1026,14 @@ its unit cites a round whose outputs hold its numbers, by hand for the 122 other
 to the purge. Six sentences had gone stale and are corrected, the most visible being the README summary's KU-RO
 rate (64% for R716's 60%) and its statement that every reading "fails its null", which R688 had already qualified.
 
+## 20. Scribal hands from the sign drawings (R720)
+
+Item E of §3, palaeographic scribe clustering, is tried for the first time. SigLA's drawings of the identified
+signs in its 103 larger documents were embedded, and documents compared sign by sign against the corpus's scribe
+attributions. The registered measure, deep features with each sign's average removed, fails its own same-object
+control and does not separate hands. The plain shape overlap of the silhouettes does (AUC 0.63, p = 0.007), but it
+was a secondary measure. R721, registered before its data was computed, puts that lead to documents R720 never
+used.
+
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. Its claims are about instruments.*

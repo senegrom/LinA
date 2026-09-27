@@ -1,6 +1,6 @@
 # STATE — Linear A program, current state
 
-*Authoritative current-state snapshot, maintained through Round 719 (2026). The core whole-corpus synthesis remains the inherited r573 result; r617–r686 add controlled external evidence, source-critical alignment, semantic-frame editioning, and leakage-safe calibration; r687–r691 are the September 2026 reevaluation rounds (`docs/REEVALUATION_2026_09.md`): the value scaffold tested internally, the negative reading batteries power-audited and relabelled, and one new route to sign values opened and closed. Full thematic synthesis: `PAPER_admin_system.md`. `CORPUS_TRANSLATION.md` remains the legacy whole-corpus functional rendering. R684 is the current evidence-first semantic edition/interface; R683 is the standalone orthographic companion, R685 the standalone site-conditioned companion, and R686 the latest standalone post-discovery deployment-transport audit. None of the companions adds edition fields.*
+*Authoritative current-state snapshot, maintained through Round 720 (2026). The core whole-corpus synthesis remains the inherited r573 result; r617–r686 add controlled external evidence, source-critical alignment, semantic-frame editioning, and leakage-safe calibration; r687–r691 are the September 2026 reevaluation rounds (`docs/REEVALUATION_2026_09.md`): the value scaffold tested internally, the negative reading batteries power-audited and relabelled, and one new route to sign values opened and closed. Full thematic synthesis: `PAPER_admin_system.md`. `CORPUS_TRANSLATION.md` remains the legacy whole-corpus functional rendering. R684 is the current evidence-first semantic edition/interface; R683 is the standalone orthographic companion, R685 the standalone site-conditioned companion, and R686 the latest standalone post-discovery deployment-transport audit. None of the companions adds edition fields.*
 
 This document states only **what is correct now and survived** — the findings that held across the program's rounds and were not later refuted. The round-by-round history is not reproduced here; it lives in git and in `PAPER_admin_system.md`'s per-round citations.
 
@@ -301,6 +301,17 @@ The next programme did not reopen unconstrained cognate hunting. It froze the r5
   - No sentence's only evidence was purged. R718's two were the only losses.
 
   `analysis/r719_roundless_claims_audit.py`, `reports/r719/`.
+- **R720 — scribal hands from SigLA's sign drawings (the reevaluation's untried item E): CONTROL_FAILS, with a lead.** Can the drawings of individual signs tell scribes apart?
+  - The data: 2,353 identified signs in the 103 SigLA documents with at least 15 of them, embedded by `tools/signreader/scribe_hands.py` (the drawings stay local). Two documents are compared only on the signs both contain. The corpus's scribe attributions (54 tablets, 25 hands) are the reference.
+  - The registered primary measure is VGG19 features with each sign's mean removed.
+    - Its same-object control, faces of one tablet against different hands, gives AUC 0.663, but on only 16 face pairs the interval reaches 0.490, so the control fails.
+    - Same hand against different hands on different tablets gives AUC 0.537 (p = 0.18).
+    - Leave-one-tablet-out attribution gets 6 of 37 tablets right (p = 0.27).
+  - The secondary measure, plain silhouette overlap, does separate hands: AUC 0.630, p = 0.007, on 78 same-hand and 773 different-hand pairs. Post hoc it attributes 8 of 37 tablets (p = 0.052), but its own same-object control is equally underpowered.
+  - The claim ceiling: the attributions are themselves palaeographic, and scribe, deposit and drawing session partly coincide.
+  - R721 tests the lead on documents R720 never saw. It was registered and committed before its data was computed.
+
+  `analysis/r720_scribe_hands.py`, `reports/r720/`, `tools/signreader/scribe_hands.py`.
 - **R655 — the clean-core reader (`CLEAN_CORE.md`; descriptions corrected by R656–R663 above).** The 93 clean-core residue tokens (r646) render the remaining frontier with full context. Of 84 star-bearing tokens, **77 are fully codepoint-mapped** and only seven are true crosswalk gaps; the frontier is mostly **mapped but unvalued**, not uncatalogued. Zero are multi-sign pure-syllabic word candidates. Every token stays OPAQUE; this is a reading-target list, not readings.
 
 **Net result:** the evidence programme improves provenance, catches real corrections and encoding hazards, and creates executable tests for future editions. R664–R686 make the translation interface materially more honest and calibrate its onomastic, support-association, and deployment-transport layers: witness variants, sign content, encoded ordinal lineation, structural roles, attachments, display/review/onomastic/frontier provenance, lexical hypotheses, completeness, and transfer domains no longer collapse into one sentence. They change **none** of the inherited r573 coverage, affiliation, or lexical-reading grades, and they add no Linear A value, support-conditioned function, sign-class promotion, or cross-script structural candidate. P12/P33/P34 remain untriggered sensitivity checks, not confirmations.

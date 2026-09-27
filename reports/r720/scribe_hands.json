@@ -1,0 +1,151 @@
+{
+ "round": "r720",
+ "design_fixed_before_results": true,
+ "seed": 720,
+ "perms": 10000,
+ "boot": 2000,
+ "min_shared": 3,
+ "alpha": 0.05,
+ "n_docs": 103,
+ "n_tablets_attributed": 54,
+ "hands_multi": {
+  "ARKH Scribe 1": [
+   "ARKH1",
+   "ARKH2"
+  ],
+  "HT Scribe 2": [
+   "HT101",
+   "HT108",
+   "HT8",
+   "HT89",
+   "HT90"
+  ],
+  "HT Scribe 5": [
+   "HT102",
+   "HT104",
+   "HT93"
+  ],
+  "HT Scribe 3": [
+   "HT103",
+   "HT118"
+  ],
+  "HT Scribe 8": [
+   "HT115",
+   "HT13",
+   "HT140",
+   "HT96"
+  ],
+  "HT Scribe 9": [
+   "HT117",
+   "HT119",
+   "HT122",
+   "HT128",
+   "HT85",
+   "HT87",
+   "HT94"
+  ],
+  "HT Scribe 11": [
+   "HT12",
+   "HT27",
+   "HT7"
+  ],
+  "HT Scribe 6": [
+   "HT120",
+   "HT86"
+  ],
+  "HT Scribe 14": [
+   "HT14",
+   "HT47"
+  ],
+  "HT Scribe 12": [
+   "HT31",
+   "HT39"
+  ],
+  "HT Scribe 7": [
+   "HT88",
+   "HT97"
+  ],
+  "KH Scribe 2": [
+   "KH11",
+   "KH5",
+   "KH6",
+   "KH7"
+  ],
+  "ZA Scribe 2": [
+   "ZA11",
+   "ZA8"
+  ],
+  "ZA Scribe 1": [
+   "ZA4",
+   "ZA5",
+   "ZA6"
+  ]
+ },
+ "t0": {
+  "auc": 0.6632842820181113,
+  "ci95": [
+   0.49025069637883006,
+   0.8072033898305084
+  ],
+  "n_same_tablet": 16,
+  "n_diff_scribe": 773,
+  "passes": false
+ },
+ "t1": {
+  "auc": 0.5368444621355358,
+  "p": 0.17948205179482052,
+  "n_same": 78,
+  "n_diff": 773
+ },
+ "t2": {
+  "top1": 6,
+  "tried": 37,
+  "p": 0.26673326673326675
+ },
+ "secondary": {
+  "t1_iou": {
+   "auc": 0.6297724483364846,
+   "p": 0.006999300069993001,
+   "n_same": 78,
+   "n_diff": 773
+  },
+  "t1_min5": {
+   "auc": 0.521011396011396,
+   "p": 0.3408659134086591,
+   "n_same": 52,
+   "n_diff": 486
+  }
+ },
+ "post_hoc": {
+  "t0_iou": {
+   "auc": 0.641898447606727,
+   "ci95": [
+    0.478890306122449,
+    0.7919184290030211
+   ],
+   "n_same_tablet": 16,
+   "n_diff_scribe": 773,
+   "passes": false
+  },
+  "t2_iou": {
+   "top1": 8,
+   "tried": 37,
+   "p": 0.05194805194805195
+  }
+ },
+ "verdict": "CONTROL_FAILS",
+ "t3_leads": [],
+ "similarity_inputs": {
+  "sigla_index_sha256": "820a2b91557890f0b8b3a7e8923937f8f921541fbba844cbad855878aced32d3",
+  "vgg19_sha256": "dcbb9e9dad569fff7a846263a77324fc34978fea2bfb039c012d710e1776ae44",
+  "corpus_sha256": "630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4"
+ },
+ "similarity_params": {
+  "min_signs": 15,
+  "size": 112,
+  "silhouette": 48,
+  "margin": 0.12,
+  "features": "VGG19 ImageNet, features[:27] (conv4_4+ReLU), GAP, L2, class-centred",
+  "dropped_labels": "^(UNIDENTIFIED|[0-9]+|.*⁄.*|≈.*|\\.3)$"
+ }
+}

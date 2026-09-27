@@ -183,6 +183,20 @@ checked against GORILA or against Younger's transcription:
   - a box labelled TE where the text (and the sign) has TU (HT 42+59);
   - a picture of another nodule filed under HT Wa 1005.
 
+## Scribal hands (R720, R721)
+
+`scribe_hands.py` asks whether SigLA's sign drawings carry the hand that wrote them. It crops every identified sign
+of the SigLA documents (numerals, fractions and UNIDENTIFIED dropped) and embeds each two ways. The first is VGG19
+(ImageNet) block-4 features with each sign's mean removed. The second is the binarised silhouette. Two documents are
+compared only on the sign classes both contain.
+- The default run takes the documents with at least 15 identified signs and writes
+  `reports/r720/scribe_doc_similarity.json`.
+- `--r721` takes those with at least 8 and writes `reports/r721/scribe_doc_similarity_min8.json`.
+
+Only these document-by-document numbers are written; the drawings (CC BY-NC-SA 4.0) and the per-sign features
+(`data/intake/local/`) stay local. The statistics are the standard-library rounds `analysis/r720_scribe_hands.py` and
+`analysis/r721_scribe_hands_confirmation.py`.
+
 ## Benchmark against BOTHROS
 
 BOTHROS (github.com/jmacdonald263/bothros: YOLO11s detector + ConvNeXt-Tiny classifier, weights CC BY-NC-SA) reports a

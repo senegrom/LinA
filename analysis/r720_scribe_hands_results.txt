@@ -1,0 +1,15 @@
+==============================================================================
+R720 -- SCRIBAL HANDS FROM SigLA'S SIGN DRAWINGS
+==============================================================================
+103 documents; 54 attributed tablets in 25 hands, 14 hands with two or more tablets; 4197 document pairs share >= 3 sign classes
+
+T0 positive control, faces of one tablet vs different hands at one site: AUC 0.663 [0.490, 0.807] (16 vs 773 pairs) -> FAILS
+T1 hands, same vs different hand, different tablets, same site: AUC 0.537, p = 0.1795 (78 vs 773 pairs)
+T2 leave-one-tablet-out attribution: 6 of 37 tablets to the right hand, p = 0.267
+secondary: T1 on silhouette overlap AUC 0.630, p = 0.0070; T1 at >= 5 shared classes AUC 0.521, p = 0.3409 (52 vs 486)
+
+VERDICT: CONTROL_FAILS
+
+POST HOC (designed after the results above): the silhouette measure under the same tests
+   T0 on silhouette overlap: AUC 0.642 [0.479, 0.792] (16 vs 773 pairs) -> fails
+   T2 on silhouette overlap: 8 of 37 tablets to the right hand, p = 0.052

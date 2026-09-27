@@ -245,6 +245,14 @@ FINDINGS, README, ABSTRACT and START_HERE to their evidence, in the kept outputs
 21cf43d, and reads the 122 it cannot settle mechanically by hand. No other claim lost its evidence. Six stale
 sentences are corrected.
 
+R720 asks whether SigLA's sign drawings tell scribes apart (palaeographic hands, the reevaluation's item E). It
+compares 103 documents sign by sign, using similarities from `tools/signreader/scribe_hands.py`, against the corpus's
+attributions:
+- the registered deep-feature measure fails its same-object control and does not separate hands;
+- the secondary silhouette overlap does (AUC 0.63, p = 0.007).
+
+Verdict CONTROL_FAILS, with that lead. R721 tests the lead on the documents R720 did not use.
+
 ## Cretan Hieroglyphic legacy guard
 
 The unnumbered `cretan_hieroglyphic*` scripts were deleted in the 2026-09-25 purge.
