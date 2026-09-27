@@ -253,6 +253,10 @@ attributions:
 
 Verdict CONTROL_FAILS, with that lead. R721 tests the lead on the documents R720 did not use.
 
+R721, registered before its data existed (028199e), does not confirm the lead. On the 70 documents with 8–14
+identified signs, silhouette overlap is at chance (AUC 0.516, p = 0.82). The deep features, reported only, reach
+0.592 there, the reverse of R720. Neither measure holds across both samples.
+
 ## Cretan Hieroglyphic legacy guard
 
 The unnumbered `cretan_hieroglyphic*` scripts were deleted in the 2026-09-25 purge.

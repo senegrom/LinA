@@ -1035,5 +1035,10 @@ control and does not separate hands. The plain shape overlap of the silhouettes 
 was a secondary measure. R721, registered before its data was computed, puts that lead to documents R720 never
 used.
 
+R721 does not confirm it: on the 70 smaller documents, silhouette overlap is at chance (AUC 0.52), while the deep
+features, now reported only, separate hands weakly (0.59). Neither measure holds across both samples, so the lead
+is withdrawn. Whether scribal hands are recoverable from these drawings at all remains open; these two
+representations, at these sample sizes, do not recover them.
+
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. Its claims are about instruments.*
