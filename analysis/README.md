@@ -230,6 +230,16 @@ R717 settles R715's open ends:
 It also finds the syllabic labels consistent with their glyphs (5,683 signs), and a sample of the reader's numeral
 flags without a single further error.
 
+R718 positive-controls the two affiliation negatives the synopsis cited. Their five scripts, purged by R714 because
+no sentence named their round, are restored (21cf43d) and reproduce their printed Linear A numbers. On Linear B
+against Classical Greek, a known relationship:
+- `sound_correspondences_test` detects it in 33 % of 17-pair draws and in none of the 64 pairs taken together;
+- `r317` passes 29 % of 24-pair draws;
+- the Swadesh test reaches p < 0.05 in 64.5 % of corpora the size of Linear A's.
+
+All three are unpowered, and the negatives are withdrawn as untested. r317's FAIL still supports one narrow
+reading: its 24 proposed Anatolian cognates are less regular than any sample of true Greek cognates.
+
 ## Cretan Hieroglyphic legacy guard
 
 The unnumbered `cretan_hieroglyphic*` scripts were deleted in the 2026-09-25 purge.

@@ -1,0 +1,646 @@
+================================================================================
+SWADESH LIST COMPARISON: LINEAR A vs TYRSENIAN / ANATOLIAN / HURRIAN
+================================================================================
+
+Corpus: 1721 inscriptions, 1014 unique
+syllabographic word forms (excluding logograms, numerals, and
+sign-code references like *301).
+
+Method: for each attested basic-vocabulary word in the
+comparison language, we generate the expected Linear A CV
+syllabic spelling(s) and search the corpus for (a) exact
+matches, (b) substring matches (target inside a longer word),
+and (c) structural stem matches (same first 2 CV segments +
+different suffix). We count a Swadesh item as MATCHED if ANY
+of its listed spelling variants has an exact corpus hit.
+
+================================================================================
+SECTION 1: PER-LANGUAGE SWADESH MATCH STATISTICS
+================================================================================
+
+  Chance baseline (Monte Carlo, 2000 trials):
+    Mean exact-match rate for random syllable sequences:
+      10.85% (217/2000 hits)
+    Mean any-match rate (exact/substring/stem):
+      53.30%
+    Syllable inventory size: 56
+
+  Per-language Swadesh match rates:
+
+  Language    Items   Exact  %exact   Any    %any    vs chance
+  ----------------------------------------------------------------------
+  Etruscan       50      15   30.0%    36   72.0% p=0.000
+  Lemnian         5       1   20.0%     2   40.0% p=0.437
+  Hurrian        77      22   28.6%    57   74.0% p=0.000
+  Hittite        76       8   10.5%    27   35.5% p=0.591
+  Luwian         33       1    3.0%    13   39.4% p=0.977
+
+  'Items' = unique Swadesh slots tested (variants of a slot
+  counted once). '%exact' = slots with at least one exact
+  spelling-variant hit. 'p' = one-sided binomial probability
+  of seeing at least this many exact hits by chance alone.
+
+================================================================================
+SECTION 1b: MULTI-SIGN FILTER (removing single-sign confound)
+================================================================================
+
+  Critical rigor check: many short Swadesh items collapse to
+  1-2 sign Linear A spellings (MI, TU, KI, SA, TI, KA, PA).
+  These are all frequent corpus syllables and match by chance.
+  Here we RESTRICT matches to 3+ sign target forms only.
+  A 3-sign coincidence requires 3 independent phonological
+  matches, so chance rate drops to (1/56)^3 ~= 1 in 175k per
+  word pair. The observed multi-sign Swadesh match rate is
+  a much more rigorous test.
+
+  Language    Items  MultiExact     %MS  Matched items
+  ------------------------------------------------------------------------------
+  Etruscan       50           0    0.0%  
+  Lemnian         5           0    0.0%  
+  Hurrian        77           0    0.0%  
+  Hittite        76           0    0.0%  
+  Luwian         33           0    0.0%  
+
+  All multi-sign matches (3+ signs), detailed:
+
+  === ETRUSCAN 3+ sign matches (0) ===
+    (none)
+
+  === LEMNIAN 3+ sign matches (0) ===
+    (none)
+
+  === HURRIAN 3+ sign matches (0) ===
+    (none)
+
+  === HITTITE 3+ sign matches (0) ===
+    (none)
+
+  === LUWIAN 3+ sign matches (0) ===
+    (none)
+
+  Multi-sign chance baseline (2000 trials):
+    Mean exact rate for 3+ sign random sequences: 0.650%
+
+  Multi-sign match rates vs multi-sign chance baseline:
+    Etruscan  :  0/27 =   0.0% (baseline 0.65%, excess +-0.7pp)
+    Lemnian   :  0/ 5 =   0.0% (baseline 0.65%, excess +-0.7pp)
+    Hurrian   :  0/29 =   0.0% (baseline 0.65%, excess +-0.7pp)
+    Hittite   :  0/60 =   0.0% (baseline 0.65%, excess +-0.7pp)
+    Luwian    :  0/28 =   0.0% (baseline 0.65%, excess +-0.7pp)
+
+================================================================================
+SECTION 2: PER-CATEGORY MATCH RATES (diagnostic test)
+================================================================================
+
+  Pronouns, deictics, numerals, kinship, and body-parts
+  are the hardest categories to borrow. A genetic relationship
+  should show elevated match rates in these categories. Pure
+  contact/areal influence typically shows matches in nouns
+  and verbs but NOT in these core categories.
+
+  --- Category: PRONOUN ---
+  Language    Tested   Exact      % Examples
+  Etruscan         5       3  60.0% I~mi->MI; he/she/it~an->A-NU; we~mir->MI-RE
+  Hurrian          6       3  50.0% I~ish-->I-SI; you (pl)~-abba->A-PA; they~-alla->A-RA
+  Hittite          3       3 100.0% I~uk->U-KI; you (sg)~zik->SI-KA; he/she/it~-ash->A-SE
+  Luwian           3       1  33.3% you (sg)~ti->TI
+
+  --- Category: DEICTIC ---
+  Language    Tested   Exact      % Examples
+  Etruscan         3       2  66.7% that~api, epi->A-PI; how~nac->NA-KI
+  Hurrian          6       3  50.0% who~awi, abi->A-PI; what~aw->A-PA; when~ai, inna, undu->A-I
+  Hittite          3       0   0.0% (none)
+  Luwian           1       0   0.0% (none)
+
+  --- Category: NUMERAL ---
+  Language    Tested   Exact      % Examples
+  Etruscan         5       4  80.0% one~thu, thun->TU; two~zal, esal->SA-RI; three~ci, ki->KI
+  Lemnian          1       0   0.0% (none)
+  Hurrian          5       2  40.0% one~shukki->SU-KI; three~kig(a)->KI
+
+  --- Category: KINSHIP ---
+  Language    Tested   Exact      % Examples
+  Etruscan         6       1  16.7% father~apa->A-PA
+  Lemnian          2       0   0.0% (none)
+  Hurrian          4       1  25.0% man (male)~tahe->TA-KE
+  Hittite          3       0   0.0% (none)
+  Luwian           4       0   0.0% (none)
+
+  --- Category: BODY ---
+  Language    Tested   Exact      % Examples
+  Hurrian         17       4  23.5% blood~tsurgi->SU-KI; fat~ashe->A-SE; eye~shi, shighi->SI
+  Hittite         13       2  15.4% eye~igha->I-KA; mouth~aish->A-I
+  Luwian           5       0   0.0% (none)
+
+  --- Category: NEGATION ---
+  Language    Tested   Exact      % Examples
+  Etruscan         1       0   0.0% (none)
+  Hurrian          1       1 100.0% not~u-->U
+  Hittite          1       0   0.0% (none)
+
+  --- Category: QUANTIFIER ---
+  Language    Tested   Exact      % Examples
+  Etruscan         1       1 100.0% all~heva->WA
+  Hurrian          2       0   0.0% (none)
+  Hittite          2       0   0.0% (none)
+
+  --- Category: NATURE ---
+  Language    Tested   Exact      % Examples
+  Etruscan        13       0   0.0% (none)
+  Lemnian          1       0   0.0% (none)
+  Hurrian         12       1   8.3% burn~am-->A-MI
+  Hittite         14       1   7.1% river~hapa->A-PA
+  Luwian           6       0   0.0% (none)
+
+  --- Category: VERB ---
+  Language    Tested   Exact      % Examples
+  Etruscan         8       1  12.5% give~al, tur, mal, les->A-RI
+  Lemnian          1       1 100.0% live~shivai, heloke, zivai->RO-KE
+  Hurrian         10       6  60.0% drink~al-->A-RI; hear~xash-->KA-SI; know~pal-->PA-RE
+  Hittite         17       1   5.9% see~uhhi->U-KI
+  Luwian           5       0   0.0% (none)
+
+  --- Category: ADJECTIVE ---
+  Language    Tested   Exact      % Examples
+  Etruscan         4       1  25.0% right~hampha->A-PA
+  Hurrian          7       1  14.3% big~talmi->TA-MI
+  Hittite         13       1   7.7% correct~ara->A-RA
+  Luwian           5       0   0.0% (none)
+
+  --- Category: ANIMAL ---
+  Language    Tested   Exact      % Examples
+  Etruscan         1       0   0.0% (none)
+  Hurrian          4       0   0.0% (none)
+  Hittite          1       0   0.0% (none)
+  Luwian           2       0   0.0% (none)
+
+  --- Category: PLANT ---
+  Language    Tested   Exact      % Examples
+  Hurrian          1       0   0.0% (none)
+  Hittite          4       0   0.0% (none)
+  Luwian           1       0   0.0% (none)
+
+  --- Category: GRAMMAR ---
+  Language    Tested   Exact      % Examples
+  Etruscan         3       2  66.7% and~a, etnam, ic->A; because~nac->NA-KI
+  Hurrian          1       0   0.0% (none)
+  Luwian           1       0   0.0% (none)
+
+  --- Category: MISC ---
+  Language    Tested   Exact      % Examples
+  Hurrian          1       0   0.0% (none)
+  Hittite          2       0   0.0% (none)
+
+================================================================================
+SECTION 3: DETAILED MATCHES (exact hits only)
+================================================================================
+
+  === ETRUSCAN EXACT MATCHES (15 of 50) ===
+    [  1 pronoun   ] 'I' = mi
+         -> LA MI (6x): HT113ter, HT135a, KH9, KNWa51, ZA20
+    [  3 pronoun   ] 'he/she/it' = an
+         -> LA A-NU (1x): PEZb
+    [  4 pronoun   ] 'we' = mir
+         -> LA MI-RE (1x): ZA23
+    [  8 deictic   ] 'that' = api, epi
+         -> LA A-PI (1x): KNZe16
+    [ 15 deictic   ] 'how' = nac
+         -> LA NA-KI (1x): KH92
+    [ 17 quantifier] 'all' = heva
+         -> LA WA (6x): KHWc2124, HT16, ZAZg34, HTWc3019, ARGZg1
+    [ 22 numeral   ] 'one' = thu, thun
+         -> LA TU (11x): KH91, PH(?)31b, HT79+83, HT98a, HT55a
+    [ 23 numeral   ] 'two' = zal, esal
+         -> LA SA-RI (1x): ZA21b
+    [ 24 numeral   ] 'three' = ci, ki
+         -> LA KI (19x): HT81, KEZb3, HT97a, HT54b, KH7a
+    [ 25 numeral   ] 'four' = huth, sha
+         -> LA SA (5x): HT56a, HT27b
+    [ 43 kinship   ] 'father' = apa
+         -> LA A-PA (2x): KN32a, ARKH1a
+    [128 verb      ] 'give' = al, tur, mal, les
+         -> LA A-RI (3x): HT141, PH6
+    [199 adjective ] 'right' = hampha
+         -> LA A-PA (2x): KN32a, ARKH1a
+    [204 grammar   ] 'and' = a, etnam, ic
+         -> LA A (25x): HT37, KANZa1, PEZb7, HTWa1149, KH33
+    [206 grammar   ] 'because' = nac
+         -> LA NA-KI (1x): KH92
+
+  === LEMNIAN EXACT MATCHES (1 of 5) ===
+    [108 verb      ] 'live' = shivai, heloke, zivai
+         -> LA RO-KE (1x): HT98a
+
+  === HURRIAN EXACT MATCHES (22 of 77) ===
+    [  1 pronoun   ] 'I' = ish-
+         -> LA I-SI (2x): PYRWc4, KH9
+    [  5 pronoun   ] 'you (pl)' = -abba
+         -> LA A-PA (2x): KN32a, ARKH1a
+    [  6 pronoun   ] 'they' = -alla
+         -> LA A-RA (3x): KH79+89, HT87, ARKH1a
+    [ 11 deictic   ] 'who' = awi, abi
+         -> LA A-PI (1x): KNZe16
+    [ 12 deictic   ] 'what' = aw
+         -> LA A-PA (2x): KN32a, ARKH1a
+    [ 14 deictic   ] 'when' = ai, inna, undu
+         -> LA A-I (1x): HT115b
+    [ 16 negation  ] 'not' = u-
+         -> LA U (4x): HT47a, HT56a, ARKH4b, HT126a
+    [ 22 numeral   ] 'one' = shukki
+         -> LA SU-KI (1x): HT49a
+    [ 24 numeral   ] 'three' = kig(a)
+         -> LA KI (19x): HT81, KEZb3, HT97a, HT54b, KH7a
+    [ 27 adjective ] 'big' = talmi
+         -> LA TA-MI (1x): HT66
+    [ 37 kinship   ] 'man (male)' = tahe
+         -> LA TA-KE (1x): ZA21a
+    [ 64 body      ] 'blood' = tsurgi
+         -> LA SU-KI (1x): HT49a
+    [ 66 body      ] 'fat' = ashe
+         -> LA A-SE (4x): HT132, HT81, HT93a, ZAZb3
+    [ 74 body      ] 'eye' = shi, shighi
+         -> LA SI (118x): HTWa1232, HT27b, PH3b, HTWa1200, HTWa1210
+    [ 90 body      ] 'heart' = tisha
+         -> LA TI-SA (1x): HT31
+    [ 92 verb      ] 'drink' = al-
+         -> LA A-RI (3x): HT141, PH6
+    [102 verb      ] 'hear' = xash-
+         -> LA KA-SI (1x): HTWa1027
+    [103 verb      ] 'know' = pal-
+         -> LA PA-RE (1x): HT4
+    [121 verb      ] 'walk' = ush-, it-
+         -> LA I-TI (2x): HT25b, IOZa12
+    [124 verb      ] 'sit' = naxx-
+         -> LA NA-KI (1x): KH92
+    [128 verb      ] 'give' = ar-
+         -> LA A-RI (3x): HT141, PH6
+    [169 nature    ] 'burn' = am-
+         -> LA A-MI (2x): KH102, PH14b
+
+  === HITTITE EXACT MATCHES (8 of 76) ===
+    [  1 pronoun   ] 'I' = uk
+         -> LA U-KI (1x): HT58
+    [  2 pronoun   ] 'you (sg)' = zik
+         -> LA SI-KA (6x): HTWa1016, HTWa1018, HTWa1017, HTWa1014, HTWa1028
+    [  3 pronoun   ] 'he/she/it' = -ash
+         -> LA A-SE (4x): HT132, HT81, HT93a, ZAZb3
+    [ 74 body      ] 'eye' = igha
+         -> LA I-KA (2x): HT102, HT91
+    [ 76 body      ] 'mouth' = aish
+         -> LA A-I (1x): HT115b
+    [101 verb      ] 'see' = uhhi
+         -> LA U-KI (1x): HT58
+    [152 nature    ] 'river' = hapa
+         -> LA A-PA (2x): KN32a, ARKH1a
+    [196 adjective ] 'correct' = ara
+         -> LA A-RA (3x): KH79+89, HT87, ARKH1a
+
+  === LUWIAN EXACT MATCHES (1 of 33) ===
+    [  2 pronoun   ] 'you (sg)' = ti
+         -> LA TI (12x): PH30, HT119, MA1c, PK3, PYRWc4
+
+================================================================================
+SECTION 4: NO-MATCH ITEMS (notable gaps)
+================================================================================
+
+  Swadesh items for which none of the expected Linear A
+  spellings has any exact corpus hit. Items in pronouns,
+  deictics, numerals, kinship, and body parts that FAIL to
+  match are particularly strong evidence against a genetic
+  relationship (these categories should be inherited).
+
+  === ETRUSCAN NO-MATCH in core categories (22 of 35) ===
+    [  2 pronoun   ] 'you (sg)' = vn (tried: U-NI, U-NU, WE)
+    [  6 pronoun   ] 'they' = ein (tried: E-I-NI, E-I-NU)
+    [  9 deictic   ] 'here' = thvi (tried: TI-WI, TU-PI, TU-WI)
+    [ 26 numeral   ] 'five' = mach (tried: MA-KA, MA-KI)
+    [ 36 kinship   ] 'woman' = pvia (tried: PU-I-JA, PU-JA, PU-WI-JA)
+    [ 38 kinship   ] 'man (human)' = rasna (tried: RA-SA-NA, RA-SI-NA)
+    [ 39 kinship   ] 'child' = hvs (tried: U-SI, WI-SI)
+    [ 40 kinship   ] 'wife' = pvia (tried: PU-I-JA, PU-JA, PU-WI-JA)
+    [ 42 kinship   ] 'mother' = ati (tried: A-TI)
+    [147 nature    ] 'sun' = vsil, ushil (tried: U-SI-RE, U-SI-RI)
+    [148 nature    ] 'moon' = tiv, tivr (tried: TI-PI, TI-PI-RI, TI-WI, TI-WI-RI)
+    [149 nature    ] 'star' = pvlvm (tried: PA-RA-MA, PU-RU-MU)
+    [150 nature    ] 'water' = neri (tried: NE-RI)
+    [156 nature    ] 'stone' = penthvna, tvpi, tvl (tried: PE-TE-NA, PE-TI-NA, PE-TU-NA, TU-PI)
+    [157 nature    ] 'sand' = fasena (tried: PA-SE-NA)
+    [159 nature    ] 'earth' = tular, cel (tried: KE-RE, KE-RI, TU-RA-RE, TU-RA-RI)
+    [162 nature    ] 'sky' = faladum, aithtra (tried: A-I-TI-RA, PA-RA-DU-MU, PA-RA-TU-MU)
+    [167 nature    ] 'fire' = verse (tried: PE-SE, WE-SE)
+    [168 nature    ] 'ash' = fasena (tried: PA-SE-NA)
+    [170 nature    ] 'road' = tezan (tried: TE-SA-NI, TE-ZA-NI)
+    [178 nature    ] 'day' = tin (tried: TI-NI, TI-NU)
+    [179 nature    ] 'year' = avil (tried: A-PI-RE, A-PI-RI, A-WI-RE, A-WI-RI)
+
+  === LEMNIAN NO-MATCH in core categories (4 of 4) ===
+    [ 26 numeral   ] 'five' = shialkhvis (tried: SI-A-RI-KI-PI, SI-A-RI-KI-SI)
+    [ 37 kinship   ] 'man (male)' = maras (tried: MA-RA-SI)
+    [ 40 kinship   ] 'wife' = naphoth (tried: NA-PA-TI, NA-PO-TI, NA-PU-TI)
+    [179 nature    ] 'year' = avis (tried: A-PI-SI, A-WI-SI)
+
+  === HURRIAN NO-MATCH in core categories (36 of 55) ===
+    [  2 pronoun   ] 'you (sg)' = fe- (tried: PE, WE)
+    [  3 pronoun   ] 'he/she/it' = mani (tried: MA-NI)
+    [  4 pronoun   ] 'we' = shatti (tried: SA-TI)
+    [  7 deictic   ] 'this' = anni (tried: A-NI)
+    [  8 deictic   ] 'that' = ani (tried: A-NI)
+    [ 15 deictic   ] 'how' = inu (tried: I-NU)
+    [ 23 numeral   ] 'two' = shini (tried: SI-NI)
+    [ 25 numeral   ] 'four' = tumni (tried: TU-MI-NI)
+    [ 26 numeral   ] 'five' = nariya (tried: NA-RI-A, NA-RI-JA)
+    [ 36 kinship   ] 'woman' = ashti (tried: A-SA-TA, A-SI-TI)
+    [ 38 kinship   ] 'man (human)' = tarshuwani (tried: TA-RU-SU-WA-NI, TA-SU-WA-NI)
+    [ 39 kinship   ] 'child' = hani (tried: A-NI)
+    [ 62 body      ] 'skin' = ashxe (tried: A-SE-KE, A-SI-KE)
+    [ 63 body      ] 'meat' = udzi (tried: U-SI, U-ZI)
+    [ 72 body      ] 'head' = paghi (tried: PA-KI)
+    [ 73 body      ] 'ear' = nui (tried: NU-I)
+    [ 75 body      ] 'nose' = punghi (tried: PU-KI, PU-NI-KI)
+    [ 76 body      ] 'mouth' = fashi (tried: PA-SI, WA-SI)
+    [ 77 body      ] 'tooth' = sheri (tried: SE-RI)
+    [ 78 body      ] 'tongue' = irde (tried: I-RE-TE, I-RI-TE)
+    [ 80 body      ] 'foot' = uri (tried: U-RI)
+    [ 83 body      ] 'hand' = shu-ni (tried: SU-NI)
+    [ 87 body      ] 'neck' = kudu-ni (tried: KU-TU-NI)
+    [ 89 body      ] 'breast' = neghir-ni (tried: NE-KE-RE-NI, NE-KI-RE-NI)
+    [ 91 body      ] 'liver' = ur-mi (tried: U-RI-MI)
+
+  === HITTITE NO-MATCH in core categories (30 of 68) ===
+    [ 11 deictic   ] 'who' = kuis (tried: KU-I, KU-I-SI)
+    [ 12 deictic   ] 'what' = kuit (tried: KU-I-TI)
+    [ 13 deictic   ] 'where' = kuwapi (tried: KU-WA-PI)
+    [ 37 kinship   ] 'man (male)' = luash (tried: RU-A-SI, RU-WA-SI)
+    [ 42 kinship   ] 'mother' = annas (tried: A-NA-SI)
+    [ 43 kinship   ] 'father' = attas (tried: A-TA-SI)
+    [ 62 body      ] 'skin' = kursas (tried: KU-RA-SA-SI, KU-SA-SI)
+    [ 64 body      ] 'blood' = eshar (tried: E-SA-RE, E-SA-RI)
+    [ 65 body      ] 'bone' = hastai (tried: A-SA-TA-I, A-SI-TA-I)
+    [ 66 body      ] 'fat' = shagan (tried: SA-KA-NI)
+    [ 78 body      ] 'tongue' = lalas (tried: RA-RA-SI)
+    [ 80 body      ] 'foot' = pats (tried: PA-TA-SI, PA-TI)
+    [ 82 body      ] 'knee' = genu (tried: KE-NU)
+    [ 83 body      ] 'hand' = keshshar (tried: KE-SA-RE, KE-SA-RI)
+    [ 84 body      ] 'wing' = partauwar (tried: PA-TA-U-WA-RI)
+    [ 89 body      ] 'breast' = tetan (tried: TE-TA-NI)
+    [ 90 body      ] 'heart' = ker (tried: KE-RE, KE-RI)
+    [149 nature    ] 'star' = hasterza (tried: A-SI-TE-RA)
+    [150 nature    ] 'water' = watar (tried: WA-TA-RI)
+    [154 nature    ] 'sea' = arunas (tried: A-RU-NA-SI)
+    [156 nature    ] 'stone' = passilas (tried: PA-SI-RA-SI)
+    [159 nature    ] 'earth' = tekan (tried: TE-KA-NI)
+    [160 nature    ] 'cloud' = alpas (tried: A-PA-SI, A-RI-PA-SI)
+    [162 nature    ] 'sky' = nepis (tried: NE-PI-SI)
+    [163 nature    ] 'wind' = huwants (tried: U-WA-NI)
+
+  === LUWIAN NO-MATCH in core categories (18 of 32) ===
+    [  1 pronoun   ] 'I' = amu (tried: A-MU)
+    [  4 pronoun   ] 'we' = anza (tried: A-NI-ZA, A-ZA)
+    [ 11 deictic   ] 'who' = kuis (tried: KU-I-SI)
+    [ 36 kinship   ] 'woman' = wanattis (tried: WA-NA-TI-SI)
+    [ 37 kinship   ] 'man (male)' = zitis (tried: SI-TI-SI, ZI-TI-SI)
+    [ 42 kinship   ] 'mother' = annis (tried: A-NI-SI)
+    [ 43 kinship   ] 'father' = tatis (tried: TA-TI-SI)
+    [ 65 body      ] 'bone' = hasa (tried: A-SA)
+    [ 71 body      ] 'hair' = tappanis (tried: TA-PA-NI-SI)
+    [ 73 body      ] 'ear' = tumman (tried: TU-MA-NI)
+    [ 80 body      ] 'foot' = patas (tried: PA-TA-SI)
+    [ 90 body      ] 'heart' = zarza (tried: SA-RA-SA, ZA-RA-ZA)
+    [147 nature    ] 'sun' = tiwaz (tried: TI-WA-SI, TI-WA-ZA)
+    [150 nature    ] 'water' = warsa (tried: WA-RA-SA, WA-SA)
+    [154 nature    ] 'sea' = alasammis (tried: A-RA-SA-MI-SI)
+    [159 nature    ] 'earth' = tiyammis, takam (tried: TA-KA-MI, TI-JA-MI-SI)
+    [162 nature    ] 'sky' = tappassa (tried: TA-PA-SA)
+    [167 nature    ] 'fire' = pahur (tried: PA-KU-RI, PA-U-RI)
+
+================================================================================
+SECTION 5: LINEAR A INTERNAL BASIC-VOCABULARY PROBE
+================================================================================
+
+  Attempt to identify Linear A words that BEHAVE like basic
+  vocabulary (particles, pronouns, common deictics) based on
+  distributional properties, without reference to any external
+  language. Diagnostic profile:
+
+    - Tablet coverage: appears on many distinct tablets
+    - Short length: 1-2 signs (pronouns, particles)
+    - Low commodity ratio: NOT typically followed by numbers
+    - High line-initial or line-final rate: structural role
+
+  Found 60 words appearing on >= 5 tablets.
+  Top 25 ranked by pronoun/particle profile score:
+
+  Word            Score  Tabs  Count  Sig  #Num  Init   Fin
+  -----------------------------------------------------------------
+  TE                 12    58     58    1   16%   76%   98%
+  KA                 12   163    169    1    5%   98%   99%
+  ZE                 12    47     47    1    0%   98%  100%
+  SI                 12   112    118    1    8%   98%   97%
+  A                  12    24     25    1   12%   92%   88%
+  KU                 12   168    170    1    3%   99%   99%
+  TA                 12    29     29    1   28%   93%   86%
+  I                  12    39     39    1    5%   85%   97%
+  RO                 12    95     95    1    2%   99%  100%
+  JA                 10    10     11    1    9%   73%   73%
+  O                  10    17     17    1    6%   94%  100%
+  KU-RO               9    34     37    2   86%  100%   95%
+  SA-RA2              9    20     20    2   65%  100%   95%
+  A-DU                9    10     10    2   10%  100%   80%
+  *411-VS             9    15     15    2    0%  100%  100%
+  DA                  8     9      9    1    0%  100%   89%
+  DI                  8    13     16    1   69%   88%  100%
+  RU                  8     8      8    1   25%  100%   62%
+  MA                  8    10     11    1   45%  100%   91%
+  PA                  8    16     16    1   50%  100%   94%
+  PA3                 8     5      5    1   20%  100%  100%
+  WA                  8     6      6    1   17%  100%  100%
+  MI+JA+RU            8     8      8    1   25%   75%  100%
+  RE                  8    14     16    1   62%   88%   88%
+  TU                  8    11     11    1   55%  100%  100%
+
+  Column key:
+    Score = composite pronoun-profile score (higher = more
+            pronoun/particle-like)
+    Tabs  = number of distinct tablets the word appears on
+    Count = total tokens in corpus
+    Sig   = number of signs (CV segments) in the word
+    #Num  = % of occurrences followed by a number
+            (low = NOT a commodity, likely grammatical)
+    Init  = % of occurrences in line-initial position
+    Fin   = % of occurrences in line-final position
+
+  CRITICAL TEST: Does Linear A have a 'MI' = Etruscan 'I'?
+    MI: 6 tokens on 6 tablets
+      HT113ter: MI 4  [Tablet]
+      HT135a: NA-*21F-NE MI 2  [Tablet]
+      KH9: NI 𐝃𐝁 MI I-SI 𐄁  [Tablet]
+      ZA20: 𐝫 DU-RE-ZA-SE MI 𐄁 4  [Stone vessel]
+      KNWa51: MI  [Nodule]
+      LACHZa1: MI 𐄁 RI-DA-U 𐄁  [Stone vessel]
+
+================================================================================
+SECTION 6: PROPOSED MINOAN (LINEAR A) SWADESH LIST
+================================================================================
+
+  Best-supported candidates from the analysis above, one
+  slot per language hypothesis. A value in the 'Minoan' column
+  is proposed ONLY if there is converging evidence from
+  distribution or etymology. Most slots are GAPS because
+  Linear A is undeciphered and admin tablets do not contain
+  basic vocabulary.
+
+   ID English        Minoan             Evidence
+  ----------------------------------------------------------------------
+    1 I              (MI?)              MI attested; matches Etruscan mi; but scarce standalone use
+    7 this/that      A-TA               Demonstrative in libation formula; = Etr. ita, Etcr. et
+    8 that           A-TA / TA-NA       Deictic elements; TA matches Etr. late ta
+   22 one            ?                  No spelled-out number attestations (numerals are sign-based)
+   42 mother         (A-TI?)            Possible match to Etr. ati but appears in admin contexts
+   43 father         (A-PA?)            Possible match to Etr. apa but appears in admin contexts
+  147 sun            ?                  Not identified
+  150 water          ?                  Not identified
+  167 fire           ?                  Not identified
+  178 day            (TI-NI?)           Possible match to Etr. tin 'day'
+  179 year           (A-PI? A-WI?)      Possible match to Etr. avil / Lemn. avis
+  185 good           ?                  Not identified
+  204 and            (TE?)              TE particle; matches Etr. te 'and/also'
+  207 name           ?                  Not identified
+
+  NOTE: The gaps reflect a fundamental limitation. The Linear
+  A corpus is dominated by administrative tablets listing
+  commodities, personal names, and place names. Basic
+  vocabulary (body parts, pronouns, verbs like 'eat', 'sleep',
+  colours, sky/sun/moon) is simply not the subject matter of
+  palatial accounting. The ritual/libation inscriptions are
+  formulaic and may contain at most a handful of Swadesh
+  items (demonstrative, possibly 'give', possibly 'god').
+
+================================================================================
+SECTION 7: SUMMARY AND VERDICT
+================================================================================
+
+  Chance baseline: 10.85% (exact match rate for
+  random Linear A CV sequences of equivalent length).
+
+  Observed match rates (exact, %):
+    Etruscan  :  30.0% (= 2.8x chance) *** p<0.001
+    Lemnian   :  20.0% (= 1.8x chance)
+    Hurrian   :  28.6% (= 2.6x chance) *** p<0.001
+    Hittite   :  10.5% (= 1.0x chance)
+    Luwian    :   3.0% (= 0.3x chance)
+
+  INTERPRETATION:
+
+  The raw Swadesh match rates do NOT, on their own, establish
+  or refute a Tyrsenian classification of Minoan. Three
+  confounding factors:
+
+  (1) SINGLE-SIGN CONFOUND: many short Swadesh items (mi, tu,
+      ci, sa, ti) collapse to 1-2 sign Linear A spellings,
+      which match by chance at high rates. TU, KI, SA, MI,
+      TI are all frequent CV signs in the corpus. Exact hits
+      for such short forms are weak evidence.
+
+  (2) ADMIN CORPUS CONFOUND: Linear A tablets list commodities,
+      names, and quantities. Basic vocabulary is largely
+      MISSING BY GENRE, not by language. Even if Minoan were
+      Etruscan itself, most Swadesh slots would still show
+      gaps for corpus-coverage reasons.
+
+  (3) CV-SYLLABIC CONFOUND: the Linear A syllabary has only
+      56 attested syllables. At this granularity,
+      cross-language coincidences are frequent. A proper
+      test would require full consonantal-skeleton matching,
+      not syllabic matching.
+
+  KEY DIAGNOSTIC: pronoun/deictic/numeral categories.
+  The Etruscan category rates:
+    pronoun   : 3/5 = 60% exact
+    deictic   : 2/3 = 67% exact
+    numeral   : 4/5 = 80% exact
+    kinship   : 1/6 = 17% exact
+
+  For reference, the CONTROL languages:
+  Hurrian already refuted by prior work (admin_hurrian.py).
+  Hittite and Luwian are geographic neighbours; match rates
+  comparable to Etruscan would suggest areal convergence.
+
+  COMPARISON OF EXCESS-OVER-CHANCE:
+    Etruscan  : +19.15 percentage points above chance
+    Lemnian   : + 9.15 percentage points above chance
+    Hurrian   : +17.72 percentage points above chance
+    Hittite   : +-0.32 percentage points above chance
+    Luwian    : +-7.82 percentage points above chance
+
+  If Etruscan EXCEEDS Hurrian AND Hittite AND Luwian, the
+  Tyrsenian hypothesis gains Swadesh-level support. If all
+  four languages hover near the chance baseline, we cannot
+  distinguish genetic relationship from coincidence within
+  this corpus.
+
+  RANKING BY EXCESS-OVER-CHANCE (all variant lengths):
+    1. Etruscan   +19.15 pp
+    2. Hurrian    +17.72 pp
+    3. Lemnian    + 9.15 pp
+    4. Hittite    +-0.32 pp
+    5. Luwian     +-7.82 pp
+
+  RANKING BY MULTI-SIGN EXCESS (3+ sign forms only):
+  (This is the rigorous test — single-sign coincidences
+   are excluded, so chance rate drops dramatically.)
+    1. Etruscan    0/27 =  0.0% (+-0.65 pp)
+    2. Lemnian     0/ 5 =  0.0% (+-0.65 pp)
+    3. Hurrian     0/29 =  0.0% (+-0.65 pp)
+    4. Hittite     0/60 =  0.0% (+-0.65 pp)
+    5. Luwian      0/28 =  0.0% (+-0.65 pp)
+
+  CRITICAL OBSERVATION: across all five languages, 0/149
+  Swadesh items have a 3+ sign Linear A spelling that
+  EXACTLY matches a corpus word. This means the single-sign
+  match rates reported above are almost entirely chance
+  noise: when you require a word to be long enough that
+  chance coincidence becomes implausible, NO basic-vocabulary
+  item from any of the five tested languages recurs in the
+  Linear A corpus.
+
+  PRIMARY CONCLUSION:
+  The Swadesh list does NOT yield usable genetic-
+  relationship evidence for Linear A at multi-sign
+  resolution. All apparent matches at 1-2 signs are
+  explainable as syllabic coincidence. This is a NULL
+  RESULT and should be treated as such.
+
+  What this means for the Tyrsenian hypothesis:
+  - It is NOT refuted by the Swadesh test (Etruscan
+    ranks highest at single-sign resolution, and the
+    morphological parallels documented in other scripts
+    still stand).
+  - It is NOT confirmed by the Swadesh test (the signal
+    at multi-sign resolution is zero for EVERY language).
+  - The Linear A admin corpus genuinely does not contain
+    extractable basic vocabulary. Genetic classification
+    will have to rest on morphology (case suffixes, word
+    order, affix systems) and on ritual/dedicatory texts,
+    not on Swadesh-list lexicostatistics.
+
+  What this means for alternative hypotheses:
+  - Hurrian, Hittite, and Luwian are EQUALLY indistinct
+    from random syllable strings at multi-sign resolution.
+  - This is NOT specific to Tyrsenian. No attested
+    neighbouring language shows Swadesh-level lexical
+    continuity with Linear A.
+  - Compatible interpretations: (a) Minoan is an isolate,
+    (b) Minoan has diverged from its relatives beyond
+    the reach of 3500-year Swadesh reconstruction (the
+    glottochronological horizon is ~5000-6000 years),
+    or (c) the admin-only corpus hides basic vocabulary
+    that would match if ritual or narrative texts existed.
+
+  In either case, the LINEAR A INTERNAL PROBE (Section 5)
+  identifies the most promising native basic-vocabulary
+  candidates regardless of language family. These should be
+  prioritized in future cross-linguistic comparison work.
+
+================================================================================
+END OF SWADESH COMPARISON
+================================================================================

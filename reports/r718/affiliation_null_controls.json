@@ -1,0 +1,391 @@
+{
+ "round": "r718",
+ "post_hoc": true,
+ "seed": 718,
+ "draws": 2000,
+ "swadesh_thin_draws": 1000,
+ "power_bar": 0.8,
+ "alpha": 0.05,
+ "reported": {
+  "swadesh_all": {
+   "Etruscan": [
+    15,
+    50
+   ],
+   "Lemnian": [
+    1,
+    5
+   ],
+   "Hurrian": [
+    22,
+    77
+   ],
+   "Hittite": [
+    8,
+    76
+   ],
+   "Luwian": [
+    1,
+    33
+   ]
+  },
+  "swadesh_3plus": {
+   "Etruscan": [
+    0,
+    27
+   ],
+   "Lemnian": [
+    0,
+    5
+   ],
+   "Hurrian": [
+    0,
+    29
+   ],
+   "Hittite": [
+    0,
+    60
+   ],
+   "Luwian": [
+    0,
+    28
+   ]
+  },
+  "swadesh_3plus_chance": 0.0065,
+  "sct_correspondences": 21,
+  "sct_nontrivial_systematic": 0,
+  "r317": [
+   0.391,
+   0.6,
+   "FAIL"
+  ]
+ },
+ "fidelity": {
+  "all": {
+   "Etruscan": [
+    15,
+    50
+   ],
+   "Lemnian": [
+    1,
+    5
+   ],
+   "Hurrian": [
+    22,
+    77
+   ],
+   "Hittite": [
+    8,
+    76
+   ],
+   "Luwian": [
+    1,
+    33
+   ]
+  },
+  "3plus": {
+   "Etruscan": [
+    0,
+    27
+   ],
+   "Lemnian": [
+    0,
+    5
+   ],
+   "Hurrian": [
+    0,
+    29
+   ],
+   "Hittite": [
+    0,
+    60
+   ],
+   "Luwian": [
+    0,
+    28
+   ]
+  },
+  "3plus_chance": 0.0055,
+  "3plus_p_zero": 0.43965633128200354,
+  "sct_pairs": 17,
+  "sct_valid": 21,
+  "sct_nontrivial": 0,
+  "r317_pairs": 24,
+  "r317": [
+   0.391304347826087,
+   0.6,
+   "FAIL"
+  ],
+  "la_tokens": 2473,
+  "la_forms": 1014
+ },
+ "swadesh_control": {
+  "lb_forms": 4890,
+  "lb_tokens": 13346,
+  "spellings": {
+   "ego": "E-KO",
+   "su": "SU",
+   "hemeis": "E-ME",
+   "houtos": "O-TO",
+   "ekeinos": "E-KE-NO",
+   "tis": "TI",
+   "ti": "TI",
+   "ou": "O",
+   "pas": "PA",
+   "polus": "PO-RU",
+   "heis": "E",
+   "duo": "DU-O",
+   "treis": "TE-RE",
+   "tettares": "TE-TA-RE",
+   "pente": "PE-TE",
+   "megas": "ME-KA",
+   "makros": "MA-KO-RO",
+   "mikros": "MI-KO-RO",
+   "brachus": "PA-RA-KU",
+   "gune": "KU-NE",
+   "aner": "A-NE",
+   "anthropos": "A-TO-RO-PO",
+   "pais": "PA",
+   "meter": "ME-TE",
+   "pater": "PA-TE",
+   "zoon": "ZO-O",
+   "ichthus": "I-KU-TU",
+   "ornis": "O-NI",
+   "kuon": "KU-O",
+   "phtheir": "PE-TE",
+   "ophis": "O-PI",
+   "skolex": "KO-RE",
+   "dendron": "DE-DO-RO",
+   "rhabdos": "RA-PO-DO",
+   "karpos": "KA-PO",
+   "sperma": "PE-MA",
+   "phullon": "PU-RO",
+   "rhiza": "RI-ZA",
+   "phloios": "PO-RO-JO",
+   "anthos": "A-TO",
+   "poa": "PO-A",
+   "schoinos": "KO-NO",
+   "derma": "DE-MA",
+   "kreas": "KE-RE-A",
+   "haima": "A-MA",
+   "osteon": "O-TE-O",
+   "stear": "TE-A",
+   "oion": "O-JO",
+   "keras": "KE-RA",
+   "oura": "O-RA",
+   "pteron": "PE-TE-RO",
+   "thrix": "TI-RI",
+   "kephale": "KE-PA-RE",
+   "ous": "O",
+   "ophthalmos": "O-PA-TA-MO",
+   "rhis": "RI",
+   "stoma": "TO-MA",
+   "odous": "O-DO",
+   "glossa": "KO-RO-SA",
+   "onux": "O-NU",
+   "pous": "PO",
+   "skelos": "KE-RO",
+   "gonu": "KO-NU",
+   "cheir": "KE",
+   "pterux": "PE-TE-RU",
+   "gaster": "KA-TE",
+   "entera": "E-TE-RA",
+   "trachelos": "TA-RA-KE-RO",
+   "noton": "NO-TO",
+   "mastos": "MA-TO",
+   "kardia": "KA-DI-A",
+   "hepar": "E-PA",
+   "pino": "PI-NO",
+   "esthio": "E-TI-O",
+   "dakno": "DA-KO-NO",
+   "horao": "O-RA-O",
+   "akouo": "A-KO-O",
+   "oida": "O-DA",
+   "katheudo": "KA-TE-U-DO",
+   "zao": "ZA-O",
+   "thnesko": "TE-NE-KO",
+   "kteino": "KE-TE-NO",
+   "neo": "NE-O",
+   "petomai": "PE-TO-MA",
+   "baino": "PA-NO",
+   "erchomai": "E-KO-MA",
+   "keimai": "KE-MA",
+   "kathemai": "KA-TE-MA",
+   "histemi": "I-TE-MI",
+   "didomi": "DI-DO-MI",
+   "lego": "RE-KO",
+   "helios": "E-RI-O",
+   "selene": "SE-RE-NE",
+   "aster": "A-TE",
+   "hudor": "U-DO",
+   "huetos": "U-E-TO",
+   "potamos": "PO-TA-MO",
+   "thalassa": "TA-RA-SA",
+   "hals": "A",
+   "lithos": "RI-TO",
+   "psammos": "PA-SA-MO",
+   "ge": "KE",
+   "nephos": "NE-PO",
+   "ouranos": "O-RA-NO",
+   "anemos": "A-NE-MO",
+   "chion": "KI-O",
+   "kapnos": "KA-PO-NO",
+   "pur": "PU",
+   "tephra": "TE-PA-RA",
+   "kaio": "KA-JO",
+   "hodos": "O-DO",
+   "oros": "O-RO",
+   "eruthros": "E-RU-TO-RO",
+   "chloros": "KO-RO-RO",
+   "xanthos": "KA-SA-TO",
+   "leukos": "RE-U-KO",
+   "melas": "ME-RA",
+   "nux": "NU",
+   "hemera": "E-ME-RA",
+   "etos": "E-TO",
+   "thermos": "TE-MO",
+   "psuchros": "PU-SU-KO-RO",
+   "pleres": "PE-RE-RE",
+   "neos": "NE-O",
+   "palaios": "PA-RA-JO",
+   "agathos": "A-KA-TO",
+   "sapros": "SA-PO-RO",
+   "orthos": "O-TO",
+   "xeros": "KE-SE-RO",
+   "onoma": "O-NO-MA"
+  },
+  "all": {
+   "slots": 130,
+   "hits": 46,
+   "hit_forms": [
+    "A-KA-TO",
+    "A-MA",
+    "A-NE",
+    "A-NE-MO",
+    "A-TE",
+    "A-TO",
+    "E-KO",
+    "E-ME",
+    "E-RU-TO-RO",
+    "E-TO",
+    "KA-JO",
+    "KA-PO",
+    "KA-SA-TO",
+    "KA-TE",
+    "KE-RA",
+    "KE-RO",
+    "KO-NO",
+    "KU-NE",
+    "MA-TO",
+    "ME-RA",
+    "ME-TE",
+    "NE-O",
+    "NO-TO",
+    "O-JO",
+    "O-NU",
+    "O-PI",
+    "O-RA",
+    "O-RO",
+    "O-TO",
+    "PA-NO",
+    "PA-RA-JO",
+    "PA-RA-KU",
+    "PA-TE",
+    "PE-MA",
+    "PO-RU",
+    "PU-RO",
+    "RE-U-KO",
+    "RI-TO",
+    "RI-ZA",
+    "TE-PA-RA",
+    "TE-RE",
+    "TI-RI",
+    "TO-MA",
+    "U-DO"
+   ],
+   "chance_rate": 0.168,
+   "expected": 21.84,
+   "p": 2.4807335008863564e-07
+  },
+  "3plus": {
+   "slots": 54,
+   "hits": 8,
+   "hit_forms": [
+    "A-KA-TO",
+    "A-NE-MO",
+    "E-RU-TO-RO",
+    "KA-SA-TO",
+    "PA-RA-JO",
+    "PA-RA-KU",
+    "RE-U-KO",
+    "TE-PA-RA"
+   ],
+   "chance_rate": 0.0175,
+   "expected": 0.9450000000000001,
+   "p": 4.464614536418166e-06
+  },
+  "thinned": {
+   "retention": 0.1852989659823168,
+   "draws": 1000,
+   "hits": {
+    "0": 1,
+    "1": 14,
+    "2": 80,
+    "3": 260,
+    "4": 335,
+    "5": 228,
+    "6": 67,
+    "7": 15
+   },
+   "detection_rate": 0.645
+  }
+ },
+ "sct_draws": {
+  "0": 1335,
+  "1": 530,
+  "2": 121,
+  "3": 13,
+  "4": 1
+ },
+ "sct_detect_rate": 0.3325,
+ "sct_full_pool": 0,
+ "r317_draws": {
+  "MIXED": 1425,
+  "PASS": 575
+ },
+ "r317_pass_rate": 0.2875,
+ "r317_mean_rates": [
+  0.6508190409706268,
+  0.8873292748917748
+ ],
+ "r317_full_pool": [
+  0.7058823529411765,
+  0.9166666666666666,
+  "PASS"
+ ],
+ "excludes": {
+  "swadesh_slot_hit_rate_thinned": 0.07298148148148148,
+  "swadesh_p_zero_if_as_close": {
+   "Etruscan": 0.12923705914166575,
+   "Lemnian": 0.6846081255254863,
+   "Hurrian": 0.11106158997849898,
+   "Hittite": 0.010599968947642266,
+   "Luwian": 0.11980514710319713
+  },
+  "sct_p_zero_if_as_close": 0.6675,
+  "r317_p_fail_if_as_close": 0.0,
+  "r317_p_as_irregular_if_as_close": 0.0
+ },
+ "verdicts": {
+  "swadesh_3plus": "UNPOWERED",
+  "sound_correspondences_test": "UNPOWERED",
+  "r317": "UNPOWERED"
+ },
+ "input_hashes": {
+  "data/external/zolden/lb_lexicon.tsv": "7259f2c11c6db17fc57be880f6b33269f0a9d20da499beadb400154c994ca768",
+  "data/external/zolden/lb2_lexicon.tsv": "797fc72d44578fa3c6e21c3191cbf3514a929e563cfc7177c8941902330efdcf",
+  "analysis/swadesh_comparison.py": "87331460e2d258bd697b66d967c591761c6a12f38f7d7e493c6caa7cb45cabf2",
+  "analysis/sound_correspondences_test.py": "004e5fba0d2e65b9870506d32dd043accf16ffc88505ac1703f61662fbd0a314",
+  "analysis/r317_sound_correspondence_cognacy.py": "156cbaf8bb7b473bff3578f5c6e9b7f13a47414468a80439c4b3e0472ac672d2"
+ }
+}

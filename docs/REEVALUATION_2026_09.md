@@ -1003,5 +1003,21 @@ The one class of the digital text that had not been checked against its own glyp
 A sample of the reader's remaining numeral flags found no further errors. So the productive checks were the
 exhaustive ones, the erasure brackets and the glyph values; the reader's value was in pointing at the first of them.
 
-*Nothing in this document assigns a value to a sign, promotes a reading, or
-bears on language affiliation. Its claims are about instruments.*
+## 18. The affiliation nulls, positive-controlled (R718)
+
+The synopsis carried two affiliation negatives that R688's rule should have stopped, since neither had a positive
+control. Run on Linear B against Classical Greek, where the relationship is known, neither procedure detects it
+reliably at the sample sizes it was used with:
+- the sound-correspondence tests pass 29–33 % of draws, and one of them finds no systematic correspondence even
+  among all 64 established pairs;
+- the Swadesh test reaches significance in 64.5 % of corpora the size of Linear A's, and Linear A's empty result is
+  one that chance alone gives about 40 % of the time.
+
+Both negatives are withdrawn as untested. One narrow result survives: the 24 proposed Linear A–Anatolian cognates
+are less regular than any sample of true Greek cognates.
+
+The case also exposes a blind spot in R714's inventory. It kept scripts that something cited by round number,
+and these two claims were cited by sentence. Their scripts were purged, and are now restored.
+
+*Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
+(§18) is to withdraw two negatives as untested. Its claims are about instruments.*

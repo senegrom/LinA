@@ -1,0 +1,31 @@
+==============================================================================
+R718 -- THE AFFILIATION NULLS, POSITIVE-CONTROLLED (post hoc)
+==============================================================================
+
+0. FIDELITY: the restored procedures on their own Linear A inputs reproduce their printed numbers
+   Swadesh, exact hits at all lengths: Etruscan 15/50, Lemnian 1/5, Hurrian 22/77, Hittite 8/76, Luwian 1/33
+   Swadesh, 3+ signs: 0/149 slots hit; chance rate 0.550% (printed 0.650 %), so 0.82 hits are expected by chance and P(0 hits | chance alone) = 0.44
+   sound_correspondences_test (17 PRIMARY+SECONDARY pairs): 21 correspondences, 0 non-trivial systematic
+   r317 (24 pairs): syllabogram 39.1%, consonant 60.0%, FAIL
+   Linear A corpus as the Swadesh test reads it: 1014 syllabographic word forms, 2473 tokens
+
+1. SWADESH CONTROL: 130 Classical Greek items spelled in Linear B by rule, against 4890 Linear B word forms (13346 tokens)
+   all lengths: 46/130 slots hit; chance rate 16.800% (expected 21.84); one-sided binomial p = 2.5e-07
+                hit forms: A-KA-TO, A-MA, A-NE, A-NE-MO, A-TE, A-TO, E-KO, E-ME, E-RU-TO-RO, E-TO, KA-JO, KA-PO, KA-SA-TO, KA-TE, KE-RA, KE-RO, KO-NO, KU-NE, MA-TO, ME-RA, ME-TE, NE-O, NO-TO, O-JO, O-NU, O-PI, O-RA, O-RO, O-TO, PA-NO, PA-RA-JO, PA-RA-KU, PA-TE, PE-MA, PO-RU, PU-RO, RE-U-KO, RI-TO, RI-ZA, TE-PA-RA, TE-RE, TI-RI, TO-MA, U-DO
+   3+ signs   : 8/54 slots hit; chance rate 1.750% (expected 0.95); one-sided binomial p = 4.5e-06
+                hit forms: A-KA-TO, A-NE-MO, E-RU-TO-RO, KA-SA-TO, PA-RA-JO, PA-RA-KU, RE-U-KO, TE-PA-RA
+   thinned to Linear A's size (keep 18.5% of tokens, 1000 draws): 3+ sign hits 0: 0.1%, 1: 1.4%, 2: 8.0%, 3: 26.0%, 4: 33.5%, 5: 22.8%, 6: 6.7%, 7: 1.5%; p < 0.05 in 64.5%
+
+2. CORRESPONDENCE CONTROLS: 64 Linear B - Classical Greek identifications
+   sound_correspondences_test, 17-pair draws: non-trivial systematic correspondences 0: 66.8%, 1: 26.5%, 2: 6.0%, 3: 0.7%, 4: 0.1%; at least one in 33.2%; whole pool: 0
+   r317, 24-pair draws: MIXED 71.2%, PASS 28.7% (mean rates 65.1% / 88.7%); whole pool: PASS (70.6% / 91.7%)
+
+3. WHAT THE LINEAR A OUTCOMES STILL EXCLUDE: the chance that a relationship as close as Linear B - Classical Greek gives an outcome as empty as Linear A's
+   Swadesh 3+ signs, 0 hits (per-slot hit rate 7.3% on Linear A-sized corpora): Etruscan 12.9%, Lemnian 68.5%, Hurrian 11.1%, Hittite 1.1%, Luwian 12.0%
+   sound_correspondences_test, 0 non-trivial systematic: 66.8% (the most common outcome)
+   r317, FAIL at 39.1% / 60.0%: FAIL in 0.0% of draws; rates at or below both Linear A's in 0.0%
+
+VERDICT (POWERED = the known relationship detected in >= 80% of draws):
+   swadesh_3plus: UNPOWERED
+   sound_correspondences_test: UNPOWERED
+   r317: UNPOWERED

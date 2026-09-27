@@ -284,6 +284,17 @@ The next programme did not reopen unconstrained cognate hunting. It froze the r5
     - Outside the erasure class, these flags are the reader's own miscounts.
 
   `analysis/r717_collation_followup.py`, `reports/r717/`.
+- **R718 — the affiliation nulls, positive-controlled (post hoc).** The synopsis cited two affiliation negatives that had never been positive-controlled (R688).
+  - Their five scripts had been removed by R714's purge, because neither sentence names a round. They are restored from 21cf43d, and each reproduces its printed Linear A numbers.
+  - Each procedure was then run on Linear B against Classical Greek, a known relationship.
+  - **Correspondence tests.** `sound_correspondences_test` finds a systematic correspondence in 33 % of 17-pair draws, and in none of the 64 established pairs taken together: Linear B's spelling mergers (k for k/g/kh, r for r/l) count as counterexamples, so more data means fewer passes. Its Linear A zero is the most common outcome even for Greek (67 %). `r317` passes 29 % of 24-pair draws.
+  - **Swadesh.** Greek spelled in Linear B by rule matches 8 of 54 three-sign items in the Linear B lexicon (p = 4.5e-6). On corpora thinned to Linear A's size it reaches p < 0.05 in only 64.5 % of draws. Linear A's 0 of 149 is what chance alone gives about 40 % of the time.
+  - All three procedures are **UNPOWERED**, and both negatives are withdrawn as untested.
+  - What survives is narrow. r317's 24 proposed Linear A–Anatolian cognates are less regular than any draw of true Greek cognates (FAIL in 0 of 2,000 draws), so they are not cognates at that distance. The zero Swadesh matches are unlikely at same-language closeness only for Hittite (1 %).
+  - "Every candidate family" was Etruscan (`sound_correspondences_test`) and one mixed Anatolian list (`r317`).
+  - The purge's blind spot: R714 kept a script only if something cited its round, and these two claims were cited by sentence. Other round-less synopsis sentences may have lost their evidence the same way; they are not yet checked.
+
+  `analysis/r718_affiliation_null_controls.py`, `reports/r718/`; the five restored scripts in `analysis/`.
 - **R655 — the clean-core reader (`CLEAN_CORE.md`; descriptions corrected by R656–R663 above).** The 93 clean-core residue tokens (r646) render the remaining frontier with full context. Of 84 star-bearing tokens, **77 are fully codepoint-mapped** and only seven are true crosswalk gaps; the frontier is mostly **mapped but unvalued**, not uncatalogued. Zero are multi-sign pure-syllabic word candidates. Every token stays OPAQUE; this is a reading-target list, not readings.
 
 **Net result:** the evidence programme improves provenance, catches real corrections and encoding hazards, and creates executable tests for future editions. R664–R686 make the translation interface materially more honest and calibrate its onomastic, support-association, and deployment-transport layers: witness variants, sign content, encoded ordinal lineation, structural roles, attachments, display/review/onomastic/frontier provenance, lexical hypotheses, completeness, and transfer domains no longer collapse into one sentence. They change **none** of the inherited r573 coverage, affiliation, or lexical-reading grades, and they add no Linear A value, support-conditioned function, sign-class promotion, or cross-script structural candidate. P12/P33/P34 remain untriggered sensitivity checks, not confirmations.
@@ -303,11 +314,22 @@ The next programme did not reopen unconstrained cognate hunting. It froze the r5
 - **"≥ 0.95 at every computable site" was false.** Phaistos has template C = 0.9455, on small N (R543).
 - **"~48% of KU-RO sections close exactly" was an R410-era count.** The source says 42%; the current corpus gives 40% (R712).
 - **The coverage line 6.5 / 74.8 / 18.7 counted glyph-damaged tokens as clean words.** On the current corpus it is 8.3 / 66.4 / 25.3 (R712).
-- **Most synopsis nulls were never positive-controlled.** They are stated as "not detected", not "absent" (R712, `reports/r712/null_controls.tsv`). The exceptions are the chancery's absence outside HT and Khania's parallel instruments.
+- **Most synopsis nulls were never positive-controlled.** They are stated as "not detected", not "absent" (R712, `reports/r712/null_controls.tsv`). The exceptions are the chancery's absence outside HT and Khania's parallel instruments. R718 controls the two affiliation nulls: both are unpowered and withdrawn as untested.
+
+## What R718 withdrew (September 2026; do not re-cite)
+
+- **"Sound correspondences fail the comparative-method regularity test against every candidate family" is withdrawn as untested.** On Linear B against Classical Greek, the tests detect the relationship in 33 % (`sound_correspondences_test`) and 29 % (`r317`) of draws at their sample sizes. The first finds nothing even among all 64 established pairs. The candidate families were Etruscan and one mixed Anatolian list. Still citable: r317's 24 proposed Anatolian cognates are less regular than any sample of true Greek cognates.
+- **"Swadesh comparison returns no basic-vocabulary matches" is withdrawn as untested.** Short forms do match (15/50 Etruscan, 22/77 Hurrian: the single-sign confound). At 3+ signs the result is 0 of 149, which chance gives about 40 % of the time. The test detects Greek in Linear B in only 64.5 % of corpora the size of Linear A's.
 
 ## The affiliation inference (modest, firewalled, held lightly)
 
-The distinct question of which substrate *language* Linear A encodes is a **structured-subjective hypothesis at a prior-dominated ~16% joint posterior, bounded [0.05, 0.30]** — driven by analyst-set likelihood ratios, not a measured frequency, and left essentially unmoved by the entire descriptive arc. It is firewalled from every descriptive result above, is never stated decisively, and no proposed reading moves it. Sound correspondences fail the comparative-method regularity test against every candidate family, and Swadesh comparison returns no basic-vocabulary matches. The corpus-internal toponym anchors reduce to **PA-I-TO** (Phaistos; secure), with **U-MI-NA-SI** (Amnisos) and **SU-KI-RI-TA** (Sybrita) probable (R466) and **SE-TO-I-JA** (Setoia) a cult ethnikon. RU-KI-TO and KO-NO-SO are corpus-internally absent, and KU-NI-SU is not Knossos. It is read as a cereal, while R708's reading of the HT 86 / HT 95 roster lists it among the recipients; the two are unreconciled (R713).
+The distinct question of which substrate *language* Linear A encodes is a **structured-subjective hypothesis at a prior-dominated ~16% joint posterior, bounded [0.05, 0.30]** — driven by analyst-set likelihood ratios, not a measured frequency, and left essentially unmoved by the entire descriptive arc. It is firewalled from every descriptive result above, is never stated decisively, and no proposed reading moves it. The two affiliation negatives once cited here are withdrawn as untested (R718). Run on Linear B against Classical Greek, a known relationship:
+- the sound-correspondence tests detect it in 29–33 % of draws;
+- the Swadesh test detects it in 64.5 % of corpora the size of Linear A's.
+
+Linear A's 0 of 149 three-sign Swadesh matches is what chance gives about 40 % of the time. One narrow result survives: r317's 24 proposed Anatolian cognates are less regular than any sample of true Greek cognates.
+
+The corpus-internal toponym anchors reduce to **PA-I-TO** (Phaistos; secure), with **U-MI-NA-SI** (Amnisos) and **SU-KI-RI-TA** (Sybrita) probable (R466) and **SE-TO-I-JA** (Setoia) a cult ethnikon. RU-KI-TO and KO-NO-SO are corpus-internally absent, and KU-NI-SU is not Knossos. It is read as a cereal, while R708's reading of the HT 86 / HT 95 roster lists it among the recipients; the two are unreconciled (R713).
 
 ## Standing disciplines and data guards
 
