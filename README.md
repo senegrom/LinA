@@ -205,7 +205,7 @@ This README leads with the current converged state. The round-by-round history i
 
 ## The Bottom Line
 
-**Function recovered, language mostly not.** Linear A's administrative *system* is substantially reconstructed — two sealing instruments (HT-nodule identity slot / Khania-roundel commodity label), two rigid slot grammars (the libation pericope and the `PN < CLASSIFIER < COMMODITY < NUMERAL` ledger entry, which predicts held-out entries at 99.6%), a closed ~5-operator chancery whose arithmetic (KU-RO = total) closes on 64% of testable sections (one-sided bound 80%), a full commodity ladder, and an additive metrology — split into a **pan-Cretan layer that travels with the script** and **site-local accounting regimes**, with Phaistos's MM II tablets already on the shared platform. Coverage v3 on the current corpus: **8.3% of word types read, 66.4% function-assigned, 25.3% opaque** (lexical tokens 18.2 / 68.1 / 13.8); read signs carry **85.8% of sign occurrences**; **94.0% of everything written is formula, names, and numbers**, leaving a 4.75% open-and-opaque residue. Which substrate *language* the script encodes is a separate, **firewalled, prior-dominated ~16% [0.05–0.30] hypothesis** — held lightly, moved by no reading. See `STATE.md` / `PAPER_admin_system.md`.
+**Function recovered, language mostly not.** Linear A's administrative *system* is substantially reconstructed — two sealing instruments (HT-nodule identity slot / Khania-roundel commodity label), two rigid slot grammars (the libation pericope and the `PN < CLASSIFIER < COMMODITY < NUMERAL` ledger entry, which predicts held-out entries at 99.6%), a closed ~5-operator chancery whose arithmetic (KU-RO = total) closes on 60% of testable sections (one-sided bound 79%), a full commodity ladder, and an additive metrology — split into a **pan-Cretan layer that travels with the script** and **site-local accounting regimes**, with Phaistos's MM II tablets already on the shared platform. Coverage v3 on the current corpus: **8.3% of word types read, 66.4% function-assigned, 25.3% opaque** (lexical tokens 18.2 / 68.1 / 13.8); read signs carry **85.8% of sign occurrences**; **94.0% of everything written is formula, names, and numbers**, leaving a 4.75% open-and-opaque residue. Which substrate *language* the script encodes is a separate, **firewalled, prior-dominated ~16% [0.05–0.30] hypothesis** — held lightly, moved by no reading. See `STATE.md` / `PAPER_admin_system.md`.
 
 ---
 
@@ -268,7 +268,7 @@ In the interest of intellectual honesty, here is what this project does **not** 
 
 3. **Substrate affiliation is not decided.** It is a firewalled, prior-dominated **~16% [0.05–0.30]** hypothesis (R415/R491) — never stated decisively, moved by no proposed reading. The sound-correspondence and Swadesh negatives are withdrawn as untested (R718): run on Linear B against Classical Greek, a known relationship, those tests detect it in 29–65 % of draws.
 
-4. **Every specific phonetic/lexical reading of an opaque item fails its within-corpus null** (Linear B, Anatolian, Semitic, Hurrian, theonyms, operator etymologies — including KU-RO ~ Semitic "all" and JA-SA-SA-RA-ME = Asherah).
+4. **No specific phonetic/lexical reading of an opaque item has passed a within-corpus null** (Linear B, Anatolian, Semitic, Hurrian, theonyms, operator etymologies — including KU-RO ~ Semitic "all" and JA-SA-SA-RA-ME = Asherah). Most could not have passed by construction, so they are unsupported rather than refuted (R688).
 
 5. **The fragile headlines must not be hardened:** the KU-RO closure *rate* (60%, one-sided bound 79%), commodity-basket modularity (Q = 0.23; baseline 0.21 [0.04–0.47]), and the libation order-consistency C = 1.0 (small-N).
 
@@ -280,7 +280,7 @@ The successor to the earlier falsifier statement is the pre-registered **predict
 
 ## Reproducibility
 
-All results are deterministic and use **standard-library Python 3 only** (Python 3.12+) — no third-party numerics, no network, no randomness. Every quantitative claim traces to a committed script under `analysis/`, each of which writes its stdout to a sibling `*_results.txt`. To reproduce:
+The analysis rounds use **standard-library Python 3 only** (Python 3.12+), with no network access. Their random draws are seeded, and seven rounds (R692–R706) also need `PYTHONHASHSEED` pinned to reproduce exactly (R709). The sign reader in `tools/signreader/` is the exception: it needs PyTorch. Every quantitative claim traces to a committed script under `analysis/`, each of which writes its stdout to a sibling `*_results.txt`. To reproduce:
 
 ```bash
 git clone https://github.com/senegrom/LinA.git

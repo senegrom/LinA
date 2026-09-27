@@ -1,0 +1,268 @@
+==============================================================================
+R719 -- DID THE PURGE TAKE ANY SYNOPSIS CLAIM'S EVIDENCE WITH IT? (post hoc)
+==============================================================================
+audited: the surfaces and kept outputs at 89db670; purged outputs read from 21cf43d
+evidence: 464 kept output files, 469 purged output files
+empirical sentences: 636; CITED 508, CITED_ELSEWHERE 77, CITED_PURGED 1, CITED_UNMATCHED 4, KEPT 30, NOT_FOUND 1, NO_NUMBERS 6, PURGED_ONLY 3, R712_MAPPED 6
+read by hand: 122 (49 individually, the rest of CITED_ELSEWHERE as a group): NOT_A_CLAIM 15, SOURCED_KEPT 101, STALE_TEXT 6
+VERDICT: NO_EVIDENCE_LOST. Stale wording corrected by R719: 6 sentences.
+
+--- CITED_PURGED (1)
+[STATE:0.0] *Authoritative current-state snapshot, maintained through Round 717 (2026).
+     numbers ['717']
+     kept [('reports/r625/terminal_je_source_robustness.json', 1, False)]
+     purged [('analysis/r212_aramaic_arabic_cross_validation_results.txt', 1, True), ('analysis/r345_lina_hapax_context_results.txt', 1, False)]
+     REVIEW: STALE_TEXT -- header: 'maintained through Round 717'; the number is a round count
+
+--- PURGED_ONLY (3)
+[ABSTRACT:16.1] **CHIC** *Corpus Hieroglyphicarum Inscriptionum Cretae*. Études Crétoises 31 (1996).
+     numbers ['31']
+     kept [('analysis/comprehensive_glossary_results.txt', 1, False), ('analysis/full_translation_HT31_results.txt', 1, False), ('analysis/r338_lina_grammatical_morpheme_analysis_results.txt', 1, False)]
+     purged [('analysis/cretan_hieroglyphic_deep_results.txt', 1, True), ('analysis/admin_translator_r89_pn_tagged_results.txt', 1, False), ('analysis/adna_neolithic_evidence_results.txt', 1, False)]
+     REVIEW: NOT_A_CLAIM -- bibliography (Etudes Cretoises 31)
+[ABSTRACT:18.2] Aegaeum 36, Peeters (2014).
+     numbers ['36']
+     kept [('analysis/comprehensive_glossary_results.txt', 1, False), ('analysis/r338_lina_grammatical_morpheme_analysis_results.txt', 1, False), ('analysis/r350_ch_lina_semantic_continuity_results.txt', 1, False)]
+     purged [('analysis/hagia_triada_archive_results.txt', 1, True), ('analysis/inked_inscriptions_deep_results.txt', 1, True), ('analysis/minoan_religion_synthesis_results.txt', 1, True)]
+     REVIEW: NOT_A_CLAIM -- bibliography (Aegaeum 36)
+[START_HERE:2.0] - **Maintenance-only interval:** git-log rounds 574–616 changed documentation, generated surfaces, and audits without adding scientific scripts.
+     numbers ['574', '616']
+     kept [('analysis/r552_survivorship_corrected_economy_results.txt', 1, True), ('analysis/r478_admin_entry_template_results.txt', 1, False), ('analysis/r626_morphology_uncertainty_audit_results.txt', 1, False)]
+     purged [('analysis/r345_lina_hapax_context_results.txt', 2, False), ('analysis/personal_name_structure_results.txt', 1, False), ('analysis/r443_lexical_dialect_test_results.txt', 1, False)]
+     REVIEW: NOT_A_CLAIM -- maintenance history (rounds 574-616)
+
+--- CITED_UNMATCHED (4)
+[STATE:90.0] - **R701 — formant transfer with a cross-fitted phonotactic control (supersedes R693's verdict): CONTROL_FAIL, with the Linear A effect surviving the corrected null.** The Astra review (A07) showed R693's surrogate sampler had degenerated: 
+     numbers ['45,942']
+     kept []
+     purged []
+     REVIEW: SOURCED_KEPT -- R701: the 45,942 marginal-fallback proposals are in r701's docstring
+[STATE:93.1] Layers of common-word initials are never detected (0 of 2,400), and the false-positive rate is 0.007.
+     numbers ['2,400', '0.007']
+     kept [('analysis/r461_onomastic_morphology_sites_results.txt', 1, True), ('analysis/r524_site_sign_repertoires_results.txt', 1, True), ('analysis/r528_vowel_harmony_ocp_results.txt', 1, True)]
+     purged [('analysis/adna_neolithic_evidence_results.txt', 1, True), ('analysis/cretan_hieroglyphic_results.txt', 1, True), ('analysis/etruscan_head_to_head_results.txt', 1, True)]
+     REVIEW: SOURCED_KEPT -- R704: false-positive rate 0.007 in its results and JSON
+[STATE:96.2] Non-names show the same (p = 0.0002).
+     numbers ['0.0002']
+     kept [('analysis/comparative_method_results.txt', 1, False), ('analysis/r431_quantity_naturalness_test_results.txt', 1, False), ('analysis/r461_onomastic_morphology_sites_results.txt', 1, False)]
+     purged [('analysis/comparative_method_results.txt', 1, False), ('analysis/deity_name_clustering_results.txt', 1, False), ('analysis/diachronic_drift_analysis_results.txt', 1, False)]
+     REVIEW: SOURCED_KEPT -- R707: p(G) = 0.0002 in its results
+[STATE:147.0] - HT 46b: 6 for 2 ⟦4⟧;
+     numbers ['46']
+     kept [('analysis/comprehensive_glossary_results.txt', 1, False), ('analysis/r412_cooccurrence_network_results.txt', 1, False), ('analysis/r419_fraction_system_reconstruction_results.txt', 1, False)]
+     purged [('analysis/a_only_signs_audit_r79_results.txt', 1, False), ('analysis/admin_translator_r89_pn_tagged_results.txt', 1, False), ('analysis/b_results.txt', 1, False)]
+     REVIEW: NOT_A_CLAIM -- a tablet number in R715's list (the entry is R715's)
+
+--- NOT_FOUND (1)
+[START_HERE:65.0] 10.
+     numbers ['10']
+     kept [('analysis/comparative_method_results.txt', 1, False), ('analysis/comprehensive_glossary_results.txt', 1, False), ('analysis/formula_full_translation_results.txt', 1, False)]
+     purged [('analysis/a_only_signs_audit_r79_results.txt', 1, False), ('analysis/a_only_signs_stage_b_r98_results.txt', 1, False), ('analysis/a_ta_i_301_wa_ja_results.txt', 1, False)]
+     REVIEW: NOT_A_CLAIM -- a list number
+
+--- KEPT (30)
+[STATE:3.0] **Function recovered, language mostly not.** Linear A is the undeciphered administrative and cult script of Minoan Crete (c. 1800-1450 BCE; committed GORILA/lineara.xyz snapshot, 1,721 database records).
+     numbers ['-1450', '1,721']
+     kept [('analysis/comparative_method_results.txt', 2, True), ('analysis/r412_cooccurrence_network_results.txt', 2, True), ('reports/r625/terminal_je_source_robustness.json', 2, True)]
+     purged [('analysis/anatolian_substrate_test_results.txt', 2, True), ('analysis/comparative_method_results.txt', 2, True), ('analysis/cretan_hieroglyphic_results.txt', 2, True)]
+     REVIEW: NOT_A_CLAIM -- headline: dates and record count
+[STATE:13.0] - the entry template (C 0.95–1.00 at HT, KH and ZA; 0.9455 at Phaistos, small N);
+     numbers ['0.95', '1.00', '0.9455']
+     kept [('analysis/r550_cross_round_consistency_audit_results.txt', 3, True), ('analysis/r713_inventory_corrections_results.txt', 3, True), ('reports/r713/inventory_corrections.json', 3, True)]
+     purged [('analysis/a_only_signs_stage_b_r98_results.txt', 2, True), ('analysis/adna_neolithic_evidence_results.txt', 2, True), ('analysis/anatolian_bayesian_revalidation_results.txt', 2, True)]
+     REVIEW: SOURCED_KEPT -- R543 (C 0.9455 at Phaistos) and R712
+[STATE:14.0] - orthographic convention (76% of recurring-word pairs spelled identically; within-site agreement exceeds cross-site, but that is confounded with site-specific vocabulary, and the clean two-family test has no power);
+     numbers ['76%']
+     kept [('analysis/r321_lina_linb_syllabary_comparison_results.txt', 1, True), ('analysis/r418_phonotactic_bigram_grammar_results.txt', 1, True), ('analysis/r461_onomastic_morphology_sites_results.txt', 1, True)]
+     purged [('analysis/a_only_signs_stage_b_r98_results.txt', 1, True), ('analysis/a_ta_i_301_wa_ja_results.txt', 1, True), ('analysis/admin_translator_r89_pn_tagged_results.txt', 1, True)]
+     REVIEW: SOURCED_KEPT -- R538: pooled identical-pair share 0.767, per-family mean 0.761 (R712 C17)
+[STATE:218.1] **Snapshot-aware data gates:** the committed baseline mis-tags all 44 Zakros tablet-series records as `Stone vessel`; gate them by ID series.
+     numbers ['44']
+     kept [('analysis/comprehensive_glossary_results.txt', 1, True), ('analysis/r350_ch_lina_semantic_continuity_results.txt', 1, True), ('analysis/r399_archaic_cult_formula_scan_results.txt', 1, True)]
+     purged [('analysis/corpus_index_results.txt', 1, True), ('analysis/cretan_hieroglyphic_deep_results.txt', 1, True), ('analysis/eteocretan_full_audit_results.txt', 1, True)]
+     REVIEW: SOURCED_KEPT -- R654's METADATA_CHANGES and R702 (the Zakros mistag)
+[FINDINGS:2.1] The administrative system is reconstructed: the *role* of ~86% of lexical tokens is understood and the *value* of ~18% is read.
+     numbers ['86%', '18%']
+     kept [('analysis/r412_cooccurrence_network_results.txt', 2, True), ('analysis/r433_archival_dossier_reconstruction_results.txt', 2, True), ('analysis/r440_count_unit_class_consolidation_results.txt', 2, True)]
+     purged [('analysis/a_only_signs_audit_r79_results.txt', 2, True), ('analysis/admin_translator_r89_pn_tagged_results.txt', 2, True), ('analysis/admin_tyrsenian_results.txt', 2, True)]
+     REVIEW: SOURCED_KEPT -- coverage v3 (R572; R712 C10-C11): 68.1% function-assigned + 18.2% read
+[FINDINGS:117.0] The affiliation question survives only as a prior-dominated **~16% structured-subjective posterior, bounded [0.05, 0.30]**.
+     numbers ['16%', '0.05', '0.30']
+     kept [('analysis/r461_onomastic_morphology_sites_results.txt', 3, True), ('analysis/r470_commodity_basket_network_results.txt', 3, True), ('analysis/r482_per_site_archive_profiles_results.txt', 3, True)]
+     purged [('analysis/anatolian_bayesian_revalidation_results.txt', 3, True), ('analysis/bayesian_synthesis_r58_results.txt', 3, True), ('analysis/blockers_decipherment_r81_results.txt', 3, True)]
+     REVIEW: SOURCED_KEPT -- R415 (joint posterior 0.1647) and R491
+[README:27.0] **Function recovered, language mostly not.** Linear A's administrative *system* is substantially reconstructed — two sealing instruments (HT-nodule identity slot / Khania-roundel commodity label), two rigid slot grammars (the libation peric
+     numbers ['99.6%', '64%', '80%']
+     kept [('analysis/r417_r178_heldout_test_results.txt', 3, True), ('analysis/r461_onomastic_morphology_sites_results.txt', 3, True), ('analysis/r464_ht_wa_archive_structure_results.txt', 3, True)]
+     purged [('analysis/admin_translator_r89_pn_tagged_results.txt', 3, True), ('analysis/final_bayesian_synthesis_results.txt', 3, True), ('analysis/r166_pg_hattic_sign_cooccurrence_results.txt', 3, True)]
+     REVIEW: STALE_TEXT -- KU-RO closure quoted as 64% with an 80% bound; R716 gives 60% and 79%
+[README:27.1] Coverage v3 on the current corpus: **8.3% of word types read, 66.4% function-assigned, 25.3% opaque** (lexical tokens 18.2 / 68.1 / 13.8); read signs carry **85.8% of sign occurrences**; **94.0% of everything written is formula, names, and 
+     numbers ['66.4%', '25.3%', '18.2', '68.1', '13.8', '4.75%']
+     kept [('reports/r714/current_results.tsv', 5, True), ('reports/r714/cited_rounds_classification.tsv', 4, True), ('analysis/r461_onomastic_morphology_sites_results.txt', 3, True)]
+     purged [('analysis/r274_symmetric_matcher_revalidation_results.txt', 3, True), ('analysis/r420_scribal_hand_stylometry_results.txt', 3, True), ('analysis/sign301_brute_force_results.txt', 3, True)]
+     REVIEW: SOURCED_KEPT -- coverage v3 (R572; R712)
+[README:27.2] Which substrate *language* the script encodes is a separate, **firewalled, prior-dominated ~16% [0.05–0.30] hypothesis** — held lightly, moved by no reading.
+     numbers ['16%', '0.05', '0.30']
+     kept [('analysis/comparative_method_results.txt', 3, True), ('analysis/r461_onomastic_morphology_sites_results.txt', 3, True), ('analysis/r470_commodity_basket_network_results.txt', 3, True)]
+     purged [('analysis/anatolian_bayesian_revalidation_results.txt', 3, True), ('analysis/bayesian_synthesis_r58_results.txt', 3, True), ('analysis/ch_la_continuity_audit_results.txt', 3, True)]
+     REVIEW: SOURCED_KEPT -- R415 and R491
+[README:35.1] **Most word *values* are unread.** Only 18.2% of lexical tokens (8.3% of word types) are securely read; grammatical/positional function is recovered for most words, specific lexical meaning is not.
+     numbers ['18.2%', '8.3%']
+     kept [('analysis/r412_cooccurrence_network_results.txt', 2, True), ('analysis/r470_commodity_basket_network_results.txt', 2, True), ('analysis/r484_wine_fig_subsystem_results.txt', 2, True)]
+     purged [('analysis/bayesian_family_inference_results.txt', 2, True), ('analysis/fraction_contexts_results.txt', 2, True), ('analysis/r176_lba_network_diffusion_model_results.txt', 2, True)]
+     REVIEW: SOURCED_KEPT -- coverage v3 (R572; R712)
+[README:40.0] The successor to the earlier falsifier statement is the pre-registered **predictions ledger** ([`analysis/r563_predictions_ledger_results.txt`](analysis/r563_predictions_ledger_results.txt)) — 35 falsifiable predictions for future finds.
+     numbers ['35']
+     kept [('analysis/r350_ch_lina_semantic_continuity_results.txt', 1, True), ('analysis/r412_cooccurrence_network_results.txt', 1, True), ('analysis/r446_lexical_core_enumeration_results.txt', 1, True)]
+     purged [('analysis/a_only_signs_audit_r79_results.txt', 1, True), ('analysis/af_results.txt', 1, True), ('analysis/anatolian_substrate_test_results.txt', 1, True)]
+     REVIEW: NOT_A_CLAIM -- pointer to R563's predictions ledger
+[README:42.0] All results are deterministic and use **standard-library Python 3 only** (Python 3.12+) — no third-party numerics, no network, no randomness.
+     numbers ['3.12']
+     kept [('analysis/r471_admin_hub_prosopography_results.txt', 1, True), ('analysis/r418_phonotactic_bigram_grammar_results.txt', 1, False), ('analysis/r557_cult_dedicant_onomastics_results.txt', 1, False)]
+     purged [('analysis/r155_fair_multidb_bayesian_results.txt', 1, False), ('analysis/r540_zipf_abbreviation_economy_results.txt', 1, False)]
+     REVIEW: STALE_TEXT -- 'standard-library Python 3 only ... no randomness': the rounds seed their random draws, and tools/signreader needs PyTorch
+[README:43.0] The committed corpus snapshot is in `data/lineara.xyz/inscriptions.json` (1,721 database records, JSON) and `data/linear_a_corpus.tsv` (compact TSV).
+     numbers ['1,721']
+     kept [('analysis/comparative_method_results.txt', 1, True), ('analysis/r350_ch_lina_semantic_continuity_results.txt', 1, True), ('analysis/r377_batch_suffix_calibration_se_na_de_je_du_results.txt', 1, True)]
+     purged [('analysis/a_only_signs_audit_r79_results.txt', 1, True), ('analysis/a_only_signs_stage_b_r98_results.txt', 1, True), ('analysis/a_ta_na_corpus_audit_r140_results.txt', 1, True)]
+     REVIEW: NOT_A_CLAIM -- where the snapshot is
+[README:48.0] This project synthesises ~50 scholarly references; full bibliography in [`bibliography.md`](bibliography.md) and [`bibliography_complete.md`](bibliography_complete.md).
+     numbers ['50']
+     kept [('analysis/r317_sound_correspondence_cognacy_results.txt', 1, True), ('analysis/r321_lina_linb_syllabary_comparison_results.txt', 1, True), ('analysis/r338_lina_grammatical_morpheme_analysis_results.txt', 1, True)]
+     purged [('analysis/admin_hurrian_results.txt', 1, True), ('analysis/bayesian_synthesis_r50_htyr_results.txt', 1, True), ('analysis/bayesian_synthesis_r63_results.txt', 1, True)]
+     REVIEW: NOT_A_CLAIM -- bibliography count
+[README:83.0] > *"The substrate-affiliation hypothesis is a prior-dominated ~16% [0.05–0.30] range, firewalled from every descriptive result and moved by no reading."* — `STATE.md`
+     numbers ['16%', '0.05', '0.30']
+     kept [('analysis/comparative_method_results.txt', 3, True), ('analysis/r461_onomastic_morphology_sites_results.txt', 3, True), ('analysis/r470_commodity_basket_network_results.txt', 3, True)]
+     purged [('analysis/anatolian_bayesian_revalidation_results.txt', 3, True), ('analysis/bayesian_synthesis_r58_results.txt', 3, True), ('analysis/ch_la_continuity_audit_results.txt', 3, True)]
+     REVIEW: SOURCED_KEPT -- quotes STATE; R415 and R491
+[ABSTRACT:0.1] Heise (project lead, computational analysis)* *Program period: Rounds 1-573 (2025-2026).
+     numbers ['573']
+     kept [('analysis/r573_corpus_translation_v3_results.txt', 1, True), ('reports/r625/terminal_je_source_robustness.json', 1, True), ('analysis/r475_numeral_scale_economy_results.txt', 1, False)]
+     purged [('analysis/r345_lina_hapax_context_results.txt', 1, True)]
+     REVIEW: STALE_TEXT -- 'Program period: Rounds 1-573'
+[ABSTRACT:3.0] **Background.** Linear A is the undeciphered administrative and cult script of Minoan Crete (c. 1800-1450 BCE), recorded in the GORILA corpus and analysed here through the lineara.xyz digital edition — 1,721 inscriptions across Haghia Triad
+     numbers ['-1450', '1,721', '40']
+     kept [('analysis/r412_cooccurrence_network_results.txt', 3, True), ('reports/r625/terminal_je_source_robustness.json', 3, True), ('reports/r714/cited_rounds_classification.tsv', 3, True)]
+     purged [('analysis/eteocretan_full_audit_results.txt', 3, True), ('analysis/hagia_triada_archive_results.txt', 3, True), ('analysis/keftiu_deep_extraction_results.txt', 3, True)]
+     REVIEW: NOT_A_CLAIM -- background
+[ABSTRACT:3.1] The program is a long-running, ~573-round computational investigation using only standard-library Python, deterministic scripts, and mandatory within-corpus null tests, run under a strict **descriptive-versus-affiliation firewall**.
+     numbers ['573']
+     kept [('analysis/r475_numeral_scale_economy_results.txt', 1, True), ('analysis/r538_orthographic_standardization_results.txt', 1, True), ('analysis/r573_corpus_translation_v3_results.txt', 1, True)]
+     purged [('analysis/r345_lina_hapax_context_results.txt', 1, False)]
+     REVIEW: STALE_TEXT -- '~573-round computational investigation'
+[ABSTRACT:4.4] The libation pericope has order-consistency C = 1.0, on 16 inscriptions.
+     numbers ['1.0', '16']
+     kept [('analysis/comparative_method_results.txt', 2, True), ('analysis/comprehensive_glossary_results.txt', 2, True), ('analysis/r338_lina_grammatical_morpheme_analysis_results.txt', 2, True)]
+     purged [('analysis/a_only_signs_audit_r79_results.txt', 2, True), ('analysis/a_only_signs_stage_b_r98_results.txt', 2, True), ('analysis/admin_translator_r85_results.txt', 2, True)]
+     REVIEW: SOURCED_KEPT -- R462 and R489 (R712 C06)
+[ABSTRACT:4.5] The administrative ledger entry `PN < CLASSIFIER < COMMODITY < NUMERAL` has C = 0.992 and generalises to held-out tablets at 99.6%.
+     numbers ['0.992', '99.6%']
+     kept [('analysis/r531_quantling_laws_results.txt', 2, True), ('analysis/r714_round_inventory_results.txt', 2, True), ('analysis/r716_current_corpus_r715_adoption_results.txt', 2, True)]
+     purged [('analysis/sign_polyvalence_audit_results.txt', 2, False), ('analysis/admin_translator_r89_pn_tagged_results.txt', 1, True), ('analysis/bayesian_family_inference_results.txt', 1, True)]
+     REVIEW: SOURCED_KEPT -- R478 and R485 (R712 C01, C02)
+[ABSTRACT:4.6] A closed class of roughly **five operators** (KU-RO "total", PO-TO-KU-RO "grand total", KI-RO "owed/deficit", SA-RA2 an account-category heading, A-DU a document opener) drives an additive-Aegean arithmetic. KU-RO = Σ(entries) closes on 60%
+     numbers ['60%', '79%']
+     kept [('analysis/r397_gra_arithmetic_verification_results.txt', 2, True), ('analysis/r410_critical_meta_audit_results.txt', 2, True), ('analysis/r431_quantity_naturalness_test_results.txt', 2, True)]
+     purged [('analysis/admin_translator_r89_pn_tagged_results.txt', 2, True), ('analysis/bayesian_family_inference_results.txt', 2, True), ('analysis/cretan_hieroglyphic_deep_results.txt', 2, True)]
+     REVIEW: SOURCED_KEPT -- the chancery rounds (R459, R527, R533; R712)
+[ABSTRACT:5.2] Outside HT, damage-matched expectation is 21 operator-bearing documents, and 2 are found.
+     numbers ['21']
+     kept [('analysis/r338_lina_grammatical_morpheme_analysis_results.txt', 1, True), ('analysis/r350_ch_lina_semantic_continuity_results.txt', 1, True), ('analysis/r397_gra_arithmetic_verification_results.txt', 1, True)]
+     purged [('analysis/admin_translator_r85_results.txt', 1, True), ('analysis/admin_tyrsenian_results.txt', 1, True), ('analysis/adna_neolithic_evidence_results.txt', 1, True)]
+     REVIEW: SOURCED_KEPT -- R547 (R712 C25)
+[ABSTRACT:6.0] **Coverage and the reading ceiling.** An audited READ / FUNCTION-ASSIGNED / OPAQUE partition (coverage v3, on the corrected corpus) places **8.3% of word types securely read, 66.4% function-assigned and 25.3% opaque** (of 965 types).
+     numbers ['66.4%', '25.3%', '965']
+     kept [('analysis/r503_opaque_word_meaning_tests_results.txt', 2, True), ('analysis/r536_ocp_decomposition_results.txt', 2, True), ('analysis/r557_cult_dedicant_onomastics_results.txt', 2, True)]
+     purged [('analysis/r437_sign_frequency_rank_stability_results.txt', 2, True), ('analysis/r496_sign_collocation_ngram_results.txt', 2, True), ('analysis/sign301_brute_force_results.txt', 2, False)]
+     REVIEW: SOURCED_KEPT -- R572 (R712 C10-C12)
+[ABSTRACT:6.1] At the lexical-token level it is **18.2% read, 68.1% function-assigned and 13.8% opaque** (of 2,877 tokens).
+     numbers ['68.1%', '13.8%', '2,877']
+     kept [('analysis/r461_onomastic_morphology_sites_results.txt', 2, True), ('analysis/r470_commodity_basket_network_results.txt', 2, True), ('analysis/r525_entry_ordering_conventions_results.txt', 2, True)]
+     purged [('analysis/unsupervised_clustering_results.txt', 2, False), ('analysis/a_only_signs_audit_r79_results.txt', 1, True), ('analysis/anatolian_hurrian_deep_probe_results.txt', 1, True)]
+     REVIEW: SOURCED_KEPT -- R572 (R712 C11)
+[ABSTRACT:6.5] **94.0% of everything written is formula, names and numbers**, and the open-and-opaque residue, the only material in which genuinely new linguistic content could hide, is **216 tokens (4.75% of the corpus)**.
+     numbers ['4.75%']
+     kept [('analysis/comparative_method_results.txt', 1, True), ('analysis/r321_lina_linb_syllabary_comparison_results.txt', 1, True), ('analysis/r377_batch_suffix_calibration_se_na_de_je_du_results.txt', 1, True)]
+     purged [('analysis/a_only_signs_audit_r79_results.txt', 1, True), ('analysis/adna_neolithic_evidence_results.txt', 1, True), ('analysis/anatolian_bayesian_revalidation_results.txt', 1, True)]
+     REVIEW: SOURCED_KEPT -- R559 and R572 (R712 C13, C15)
+[ABSTRACT:9.2] The descriptive layer is robust and stands entirely without the Bayesian affiliation frame; the affiliation inference is the ~16% prior-dominated hypothesis described above.
+     numbers ['16%']
+     kept [('analysis/comparative_method_results.txt', 1, True), ('analysis/r338_lina_grammatical_morpheme_analysis_results.txt', 1, True), ('analysis/r377_batch_suffix_calibration_se_na_de_je_du_results.txt', 1, True)]
+     purged [('analysis/admin_hurrian_results.txt', 1, True), ('analysis/admin_translator_r85_results.txt', 1, True), ('analysis/admin_translator_r89_pn_tagged_results.txt', 1, True)]
+     REVIEW: SOURCED_KEPT -- R415 and R491
+[ABSTRACT:12.0] - **`CORPUS_TRANSLATION.md`** — a best-attempt *function-level* rendering of all 1,721 inscriptions under the evidence tiers (secure values translated, recovered roles braced, everything else shown untranslated; no phonetic readings, no the
+     numbers ['1,721']
+     kept [('analysis/comparative_method_results.txt', 1, True), ('analysis/r350_ch_lina_semantic_continuity_results.txt', 1, True), ('analysis/r377_batch_suffix_calibration_se_na_de_je_du_results.txt', 1, True)]
+     purged [('analysis/a_only_signs_audit_r79_results.txt', 1, True), ('analysis/a_only_signs_stage_b_r98_results.txt', 1, True), ('analysis/a_ta_na_corpus_audit_r140_results.txt', 1, True)]
+     REVIEW: NOT_A_CLAIM -- pointer to CORPUS_TRANSLATION.md
+[ABSTRACT:14.0] - The pre-registered **predictions ledger** (`analysis/r563_predictions_ledger_results.txt`) — 35 falsifiable predictions for future finds, the post-audit successor to a Popperian falsifier statement.
+     numbers ['35']
+     kept [('analysis/r350_ch_lina_semantic_continuity_results.txt', 1, True), ('analysis/r412_cooccurrence_network_results.txt', 1, True), ('analysis/r446_lexical_core_enumeration_results.txt', 1, True)]
+     purged [('analysis/a_only_signs_audit_r79_results.txt', 1, True), ('analysis/af_results.txt', 1, True), ('analysis/anatolian_substrate_test_results.txt', 1, True)]
+     REVIEW: NOT_A_CLAIM -- pointer to R563's 35 predictions
+[ABSTRACT:21.1] "The Minoan Scripts: Fact and Theory." *American Journal of Archaeology* 52 (1948).
+     numbers ['52']
+     kept [('analysis/r350_ch_lina_semantic_continuity_results.txt', 1, True), ('analysis/r411_information_theoretic_typology_results.txt', 1, True), ('analysis/r457_cyp_aromatic_subsystem_results.txt', 1, True)]
+     purged [('analysis/commodity_grades_results.txt', 1, True), ('analysis/cypro_minoan_results.txt', 1, True), ('analysis/d_results.txt', 1, True)]
+     REVIEW: NOT_A_CLAIM -- bibliography
+[ABSTRACT:23.3] The affiliation inference remains a ~16%-posterior (prior-dominated, [0.05-0.30]) hypothesis, firewalled from the descriptive reconstruction and held lightly.*
+     numbers ['16%', '0.05', '0.30']
+     kept [('analysis/comparative_method_results.txt', 3, True), ('analysis/r461_onomastic_morphology_sites_results.txt', 3, True), ('analysis/r470_commodity_basket_network_results.txt', 3, True)]
+     purged [('analysis/anatolian_bayesian_revalidation_results.txt', 3, True), ('analysis/bayesian_synthesis_r58_results.txt', 3, True), ('analysis/ch_la_continuity_audit_results.txt', 3, True)]
+     REVIEW: SOURCED_KEPT -- R415 and R491
+
+--- NO_NUMBERS (6)
+[FINDINGS:55.0] Class-level function / metrology / sub-typing hypotheses can pass a within-corpus null.
+     numbers []
+     kept []
+     purged []
+     REVIEW: SOURCED_KEPT -- the propose-and-test dichotomy (R508-R519, R567; qualified by R688)
+[README:19.1] What survives is an ordinary but solid result: a structural model of Bronze-Age administrative practice, with the language itself still mostly locked.
+     numbers []
+     kept []
+     purged []
+     REVIEW: NOT_A_CLAIM -- framing
+[README:37.1] **Every specific phonetic/lexical reading of an opaque item fails its within-corpus null** (Linear B, Anatolian, Semitic, Hurrian, theonyms, operator etymologies — including KU-RO ~ Semitic "all" and JA-SA-SA-RA-ME = Asherah).
+     numbers []
+     kept []
+     purged []
+     REVIEW: STALE_TEXT -- 'every specific reading ... fails its within-corpus null': R688 found most could not have passed by construction; unsupported, not refuted
+[ABSTRACT:5.5] No cross-document tracking of individuals was detected.
+     numbers []
+     kept []
+     purged []
+     REVIEW: SOURCED_KEPT -- R558 (R712 C24)
+[ABSTRACT:7.1] Class-level function, metrology and sub-typing hypotheses can pass a within-corpus null.
+     numbers []
+     kept []
+     purged []
+     REVIEW: SOURCED_KEPT -- as FINDINGS:55.0
+[START_HERE:68.1] The parser's default remains fail-closed; the manual import sequence above reproduces JavaScript `Map` last-value semantics only while writing hashes and differing fields to the audit report.
+     numbers []
+     kept []
+     purged []
+     REVIEW: NOT_A_CLAIM -- tool behaviour
+
+--- CITED_ELSEWHERE (77)
+[STATE:20.0] - no meaningful within-tablet entry-sort (a small quantity-sort tendency, +0.036, is detected).
+     numbers ['0.036']
+     kept [('analysis/r417_r178_heldout_test_results.txt', 1, True), ('analysis/r511_logogram_adjunct_meaning_tests_results.txt', 1, True), ('analysis/r514_gra_vin_fig_adjunct_tests_results.txt', 1, True)]
+     purged [('analysis/la_core_phonotactic_signature_results.txt', 1, False), ('analysis/r254_genetic_continuity_negative_controls_results.txt', 1, False), ('analysis/r256_diagnostic_roc_analysis_results.txt', 1, False)]
+     REVIEW: SOURCED_KEPT -- R525: quantity-sort effect +0.036 (R712 C22)
+[STATE:209.0] The distinct question of which substrate *language* Linear A encodes is a **structured-subjective hypothesis at a prior-dominated ~16% joint posterior, bounded [0.05, 0.30]** — driven by analyst-set likelihood ratios, not a measured frequen
+     numbers ['16%', '0.05', '0.30']
+     kept [('analysis/comparative_method_results.txt', 3, True), ('analysis/r461_onomastic_morphology_sites_results.txt', 3, True), ('analysis/r470_commodity_basket_network_results.txt', 3, True)]
+     purged [('analysis/anatolian_bayesian_revalidation_results.txt', 3, True), ('analysis/bayesian_synthesis_r58_results.txt', 3, True), ('analysis/blockers_decipherment_r81_results.txt', 3, True)]
+     REVIEW: SOURCED_KEPT -- R415: joint posterior 0.1647 (R491)
+[FINDINGS:8.3] Dedicated scribal hands work single tags (hand-purity z = −20).
+     numbers ['-20']
+     kept [('analysis/comparative_method_results.txt', 1, True), ('analysis/comprehensive_glossary_results.txt', 1, True), ('analysis/r317_sound_correspondence_cognacy_results.txt', 1, True)]
+     purged [('analysis/admin_tyrsenian_results.txt', 1, True), ('analysis/adna_neolithic_evidence_results.txt', 1, True), ('analysis/adna_recheck_r63_results.txt', 1, True)]
+     REVIEW: SOURCED_KEPT -- R464: 43/51 hands write one tag, hand-entropy z = -20 (also R489)
+[FINDINGS:9.0] - Khania Wc roundels are one-slot commodity and object labels, with the quantity carried off-text as seal impressions (numerals on 4.6% of roundels vs 77.1% of tablets).
+     numbers ['4.6%', '77.1%']
+     kept [('analysis/r410_critical_meta_audit_results.txt', 2, True), ('analysis/r460_ira2_wa_nodule_pn_results.txt', 2, True), ('analysis/r464_ht_wa_archive_structure_results.txt', 2, True)]
+     purged [('analysis/bayesian_family_inference_results.txt', 2, True), ('analysis/ch_la_continuity_audit_results.txt', 2, True), ('analysis/numeral_lexicon_audit_results.txt', 2, True)]
+     REVIEW: SOURCED_KEPT -- R467: numeral present on 4.6% of roundels
+

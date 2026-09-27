@@ -1,0 +1,6424 @@
+{
+ "round": "r719",
+ "post_hoc": true,
+ "surfaces": [
+  "STATE.md",
+  "FINDINGS.md",
+  "README.md",
+  "ABSTRACT.md",
+  "START_HERE.md"
+ ],
+ "pre_purge": "21cf43d",
+ "purge": "364c7df",
+ "n_kept_outputs": 464,
+ "n_purged_outputs": 469,
+ "counts": {
+  "CITED": 508,
+  "CITED_ELSEWHERE": 77,
+  "CITED_PURGED": 1,
+  "CITED_UNMATCHED": 4,
+  "KEPT": 30,
+  "NOT_FOUND": 1,
+  "NO_NUMBERS": 6,
+  "PURGED_ONLY": 3,
+  "R712_MAPPED": 6
+ },
+ "reviewed": [
+  {
+   "id": "STATE:0.0",
+   "surface": "STATE.md",
+   "sentence": "*Authoritative current-state snapshot, maintained through Round 717 (2026).",
+   "numbers": [
+    "717"
+   ],
+   "cited_rounds": [
+    573,
+    617,
+    683,
+    684,
+    685,
+    686,
+    687,
+    691
+   ],
+   "reeval": true,
+   "kept": [
+    [
+     "reports/r625/terminal_je_source_robustness.json",
+     1,
+     false
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r212_aramaic_arabic_cross_validation_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r345_lina_hapax_context_results.txt",
+     1,
+     false
+    ]
+   ],
+   "status": "CITED_PURGED",
+   "review": {
+    "verdict": "STALE_TEXT",
+    "note": "header: 'maintained through Round 717'; the number is a round count"
+   }
+  },
+  {
+   "id": "STATE:3.0",
+   "surface": "STATE.md",
+   "sentence": "**Function recovered, language mostly not.** Linear A is the undeciphered administrative and cult script of Minoan Crete (c. 1800-1450 BCE; committed GORILA/lineara.xyz snapshot, 1,721 database records).",
+   "numbers": [
+    "-1450",
+    "1,721"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/comparative_method_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r412_cooccurrence_network_results.txt",
+     2,
+     true
+    ],
+    [
+     "reports/r625/terminal_je_source_robustness.json",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/anatolian_substrate_test_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/comparative_method_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/cretan_hieroglyphic_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "NOT_A_CLAIM",
+    "note": "headline: dates and record count"
+   }
+  },
+  {
+   "id": "STATE:8.0",
+   "surface": "STATE.md",
+   "sentence": "- **Commodities and metrology.** The commodity ladder runs grain > oil > wine ≈ figs ≈ olives > aromatics > livestock; it survives survivorship correction (ρ = 0.90; R552, R712).",
+   "numbers": [
+    "0.90"
+   ],
+   "cited_rounds": [
+    468,
+    480,
+    507,
+    552,
+    712
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r321_lina_linb_syllabary_comparison_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r432_hapax_vs_recurring_phonotactics_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r440_count_unit_class_consolidation_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/admin_translator_r89_pn_tagged_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/anatolian_hurrian_deep_probe_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/correlation_aware_bayesian_r138_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:9.1",
+   "surface": "STATE.md",
+   "sentence": "On the current corpus the Zakros ledgers once mistagged as stone vessels are no longer counted as libation texts: 196 libation records, not 238 (R713).",
+   "numbers": [
+    "196",
+    "238"
+   ],
+   "cited_rounds": [
+    476,
+    557,
+    713
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "reports/r625/terminal_je_source_robustness.json",
+     2,
+     true
+    ],
+    [
+     "reports/r686/artifact_site_deployment_transport.json",
+     2,
+     true
+    ],
+    [
+     "reports/r714/current_results.tsv",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/corpus_index_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r345_lina_hapax_context_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/bilingual_search_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:13.0",
+   "surface": "STATE.md",
+   "sentence": "- the entry template (C 0.95–1.00 at HT, KH and ZA; 0.9455 at Phaistos, small N);",
+   "numbers": [
+    "0.95",
+    "1.00",
+    "0.9455"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r550_cross_round_consistency_audit_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/r713_inventory_corrections_results.txt",
+     3,
+     true
+    ],
+    [
+     "reports/r713/inventory_corrections.json",
+     3,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/a_only_signs_stage_b_r98_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/adna_neolithic_evidence_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/anatolian_bayesian_revalidation_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "R543 (C 0.9455 at Phaistos) and R712"
+   }
+  },
+  {
+   "id": "STATE:14.0",
+   "surface": "STATE.md",
+   "sentence": "- orthographic convention (76% of recurring-word pairs spelled identically; within-site agreement exceeds cross-site, but that is confounded with site-specific vocabulary, and the clean two-family test has no power);",
+   "numbers": [
+    "76%"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r321_lina_linb_syllabary_comparison_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r418_phonotactic_bigram_grammar_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r461_onomastic_morphology_sites_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/a_only_signs_stage_b_r98_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/a_ta_i_301_wa_ja_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/admin_translator_r89_pn_tagged_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "R538: pooled identical-pair share 0.767, per-family mean 0.761 (R712 C17)"
+   }
+  },
+  {
+   "id": "STATE:20.0",
+   "surface": "STATE.md",
+   "sentence": "- no meaningful within-tablet entry-sort (a small quantity-sort tendency, +0.036, is detected).",
+   "numbers": [
+    "0.036"
+   ],
+   "cited_rounds": [
+    554,
+    712
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r417_r178_heldout_test_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r511_logogram_adjunct_meaning_tests_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r514_gra_vin_fig_adjunct_tests_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/la_core_phonotactic_signature_results.txt",
+     1,
+     false
+    ],
+    [
+     "analysis/r254_genetic_continuity_negative_controls_results.txt",
+     1,
+     false
+    ],
+    [
+     "analysis/r256_diagnostic_roc_analysis_results.txt",
+     1,
+     false
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "R525: quantity-sort effect +0.036 (R712 C22)"
+   }
+  },
+  {
+   "id": "STATE:23.0",
+   "surface": "STATE.md",
+   "sentence": "- **word types: 8.3% READ / 66.4% FUNCTION-assigned / 25.3% OPAQUE** (965 types);",
+   "numbers": [
+    "8.3%",
+    "66.4%",
+    "25.3%",
+    "965"
+   ],
+   "cited_rounds": [
+    712
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r557_cult_dedicant_onomastics_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/r539_quantity_mixture_contexts_results.txt",
+     3,
+     false
+    ],
+    [
+     "analysis/r448_olive_oil_subsystem_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/a_only_signs_stage_b_r98_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/bayesian_family_inference_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r225_admin_cooccurrence_network_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:56.1",
+   "surface": "STATE.md",
+   "sentence": "Merge-time fixes (recorded in `reports/r654/MASTER_MERGE_REVIEW.md`): the pinned frozen R573 control materialized from its git blob (both hashes verify); the interpretive payload's corrupted base64 framing repaired losslessly (content hash unchanged); a test-suite guard added so `generate()` can never clobber the flagship (69 tests pass); rebuild-only derivatives gitignored.",
+   "numbers": [
+    "69"
+   ],
+   "cited_rounds": [
+    518,
+    573,
+    617,
+    654,
+    655
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r350_ch_lina_semantic_continuity_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r431_quantity_naturalness_test_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r458_diachronic_axis_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/admin_translator_r89_pn_tagged_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/build_report_pdf_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/corpus_index_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:57.6",
+   "surface": "STATE.md",
+   "sentence": "A held-out nearest-centroid **deployment classifier** (trained only on 57 known syllabograms + 9 named logograms; leave-one-sign-out balanced accuracy **0.918**, 10,000-permutation **p = 0.0001**) puts only `*118` in-domain as *syllabogram-control-like in deployment* — never a sound value; its own held-out errors (`NI`, `QA2`, `QI`) show known syllabograms can be used logographically.",
+   "numbers": [
+    "57",
+    "10,000",
+    "0.0001"
+   ],
+   "cited_rounds": [
+    530,
+    559,
+    573,
+    617,
+    620,
+    646,
+    655,
+    656,
+    657,
+    663,
+    685
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r687_grid_consistency_minimal_pairs_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/r690_vowel_opposition_signature_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/r707_genre_matched_vowel_oppositions_results.txt",
+     3,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/la_cm_continuity_audit_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/r472_tablet_recto_verso_structure_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/deity_name_clustering_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:57.7",
+   "surface": "STATE.md",
+   "sentence": "`*118` closes **DUAL_DEPLOYMENT_CONFIRMED / PRODUCTIVE_SUFFIX_NOT_IDENTIFIED** (terminal-stem p = 0.99; repeated-form p = 0.085; P41/P42).",
+   "numbers": [
+    "0.99",
+    "0.085"
+   ],
+   "cited_rounds": [
+    530,
+    559,
+    573,
+    617,
+    620,
+    646,
+    655,
+    656,
+    657,
+    663,
+    685
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r565_target_815family_results.txt",
+     2,
+     true
+    ],
+    [
+     "reports/r714/cited_rounds_classification.tsv",
+     2,
+     true
+    ],
+    [
+     "reports/r714/current_results.tsv",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r383_lina_topic_clustering_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/etruscan_head_to_head_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/evidence_fragility_ranking_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:57.8",
+   "surface": "STATE.md",
+   "sentence": "Separately, **r530's logography index 0.4492 is assumption-sensitive** — transparent alternatives span **0.486–0.525**; report the band, not the point.",
+   "numbers": [
+    "0.4492",
+    "0.525"
+   ],
+   "cited_rounds": [
+    530,
+    559,
+    573,
+    617,
+    620,
+    646,
+    655,
+    656,
+    657,
+    663,
+    685
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "reports/r714/cited_rounds_classification.tsv",
+     2,
+     true
+    ],
+    [
+     "analysis/r660_star_syllable_logography_sensitivity_results.txt",
+     1,
+     true
+    ],
+    [
+     "reports/r714/current_results.tsv",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/layer2_anatolian_enumeration_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/pregreek_lexical_search_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r153_adversarial_falsifier_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:61.0",
+   "surface": "STATE.md",
+   "sentence": "- **R667 — masked role inference is negative.** Five-fold out-of-physical-object macro-F1 improves on the stronger baseline by only 0.0021, balanced accuracy by 0.0025, and TOTAL_OPERATOR recall is 0.",
+   "numbers": [
+    "0.0021",
+    "0.0025"
+   ],
+   "cited_rounds": [
+    573,
+    617,
+    655,
+    667
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r528_vowel_harmony_ocp_results.txt",
+     2,
+     true
+    ],
+    [
+     "reports/r714/cited_rounds_classification.tsv",
+     2,
+     true
+    ],
+    [
+     "analysis/comparative_method_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/comparative_method_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/knowledge_graph_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r153_adversarial_falsifier_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:63.0",
+   "surface": "STATE.md",
+   "sentence": "- **R670 — structural-domain transfer is not identified.** A raw-sign-blind topology model passes a leave-one-site-out source control on clay administrative objects (balanced accuracy 0.641 vs stratified null 0.581; gain 0.060; p = 0.00009999).",
+   "numbers": [
+    "0.641",
+    "0.581",
+    "0.060",
+    "0.00009999"
+   ],
+   "cited_rounds": [
+    573,
+    617,
+    655,
+    670
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "reports/r714/cited_rounds_classification.tsv",
+     3,
+     true
+    ],
+    [
+     "analysis/r350_ch_lina_semantic_continuity_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r416_r403_nmatched_null_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r437_sign_frequency_rank_stability_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/a_only_signs_audit_r79_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/anatolian_bayesian_revalidation_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:63.1",
+   "surface": "STATE.md",
+   "sentence": "The same frozen model fails on vessels (gain 0.003; p = 0.434; positive sites concentrated) and sealings (gain -0.003; p = 1; only 16 positive objects).",
+   "numbers": [
+    "0.003",
+    "0.434",
+    "-0.003",
+    "16"
+   ],
+   "cited_rounds": [
+    573,
+    617,
+    655,
+    670
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r550_cross_round_consistency_audit_results.txt",
+     4,
+     true
+    ],
+    [
+     "reports/r714/cited_rounds_classification.tsv",
+     4,
+     true
+    ],
+    [
+     "analysis/r432_hapax_vs_recurring_phonotactics_results.txt",
+     3,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/etruscan_full_sweep_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/r298_cycladic_cult_tradition_connection_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/diachronic_drift_analysis_results.txt",
+     3,
+     false
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:77.0",
+   "surface": "STATE.md",
+   "sentence": "- **R687 — internal grid-consistency test of the transferred syllabary values (new approach; reevaluation 2026-09).** The LB-derived consonant/vowel scaffold had only been calibrated cross-script (R683).",
+   "numbers": [
+    "-09"
+   ],
+   "cited_rounds": [
+    573,
+    617,
+    655,
+    683,
+    687
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r410_critical_meta_audit_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r419_fraction_system_reconstruction_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r486_syllabary_cv_grid_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/new_lexical_hypotheses_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/phaistos_disc_deep_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/phaistos_disc_h_tyr_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:78.1",
+   "surface": "STATE.md",
+   "sentence": "Verdict **ORTHOGRAPHIC_VARIATION_FAVOURED**; a post-hoc power check (labelled, outside the rule) gives 0.86 to detect an LB-strength signature at n = 34.",
+   "numbers": [
+    "0.86",
+    "34"
+   ],
+   "cited_rounds": [
+    573,
+    617,
+    655,
+    687,
+    690
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r461_onomastic_morphology_sites_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r482_per_site_archive_profiles_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r503_opaque_word_meaning_tests_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/a_only_signs_audit_r79_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r228_spatial_distribution_clustering_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r376_qa2_e_di_quantification_subsystem_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:81.3",
+   "surface": "STATE.md",
+   "sentence": "**Q5**: libation-only word types use a different sign sub-inventory (G 162 vs 110, p = 0.0006) — inflated by formula-variant families; retest needed.",
+   "numbers": [
+    "162",
+    "110",
+    "0.0006"
+   ],
+   "cited_rounds": [
+    528,
+    573,
+    617,
+    644,
+    655,
+    663,
+    687,
+    690,
+    692,
+    702,
+    706
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r533_archive_flow_reconciliation_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r550_cross_round_consistency_audit_results.txt",
+     2,
+     true
+    ],
+    [
+     "reports/r686/artifact_site_deployment_transport.json",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r197_egyptian_coptic_anti_profile_control_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r345_lina_hapax_context_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r540_zipf_abbreviation_economy_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:83.0",
+   "surface": "STATE.md",
+   "sentence": "- **R694 — the R692 Q3 lead closed.** With the eight operator/heading words removed (KU-RO, KI-RO, PO-TO-KU-RO, SA-RA₂, A-DU, SA-RO, KA-PA, KI-RA), only `*118` remains word-final-restricted (1 sign; null 0.53; p = 0.43), closing 8 word types on 8 stems — the R663 terminal-stem behaviour, not an ending class.",
+   "numbers": [
+    "0.53",
+    "0.43"
+   ],
+   "cited_rounds": [
+    573,
+    617,
+    655,
+    663,
+    692,
+    694
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r536_ocp_decomposition_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r537_opaque_function_clustering_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r539_quantity_mixture_contexts_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r225_admin_cooccurrence_network_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/r226_admin_functional_role_inventory_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/r228_spatial_distribution_clustering_results.txt",
+     2,
+     false
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:84.2",
+   "surface": "STATE.md",
+   "sentence": "*R702 re-ran it with the Zakros tablets out of the libation register: 37 families, length-matched T3 p = 0.26, verdict unchanged.* `analysis/r695_register_subinventory_collapsed.py`, `reports/r695/`.",
+   "numbers": [
+    "37",
+    "0.26"
+   ],
+   "cited_rounds": [
+    573,
+    617,
+    655,
+    692,
+    695,
+    702
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r530_logography_index_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r531_quantling_laws_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r536_ocp_decomposition_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r288_cognate_vs_phonotactic_resolution_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r443_lexical_dialect_test_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r465_logogram_ligature_grammar_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:90.0",
+   "surface": "STATE.md",
+   "sentence": "- **R701 — formant transfer with a cross-fitted phonotactic control (supersedes R693's verdict): CONTROL_FAIL, with the Linear A effect surviving the corrected null.** The Astra review (A07) showed R693's surrogate sampler had degenerated: the conditional bigram fitted on the attested initials has those initials as its entire support, so every conditional proposal was rejected and all 45,942 accepted surrogates were independent-marginal draws.",
+   "numbers": [
+    "45,942"
+   ],
+   "cited_rounds": [
+    573,
+    617,
+    655,
+    693,
+    701,
+    704
+   ],
+   "reeval": false,
+   "kept": [],
+   "purged": [],
+   "status": "CITED_UNMATCHED",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "R701: the 45,942 marginal-fallback proposals are in r701's docstring"
+   }
+  },
+  {
+   "id": "STATE:92.9",
+   "surface": "STATE.md",
+   "sentence": "**WEAK_LEADs.** -NA-SI words sit in ledger headings (4 of 5 vs a 13% base; corrected 0.76).",
+   "numbers": [
+    "13%",
+    "0.76"
+   ],
+   "cited_rounds": [
+    573,
+    617,
+    655,
+    703,
+    711
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r461_onomastic_morphology_sites_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r482_per_site_archive_profiles_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r537_opaque_function_clustering_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r378_site_specialization_cross_validation_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r437_sign_frequency_rank_stability_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r496_sign_collocation_ngram_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:93.1",
+   "surface": "STATE.md",
+   "sentence": "Layers of common-word initials are never detected (0 of 2,400), and the false-positive rate is 0.007.",
+   "numbers": [
+    "2,400",
+    "0.007"
+   ],
+   "cited_rounds": [
+    573,
+    617,
+    655,
+    701,
+    704
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r461_onomastic_morphology_sites_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r524_site_sign_repertoires_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r528_vowel_harmony_ocp_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/adna_neolithic_evidence_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/cretan_hieroglyphic_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/etruscan_head_to_head_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_UNMATCHED",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "R704: false-positive rate 0.007 in its results and JSON"
+   }
+  },
+  {
+   "id": "STATE:94.2",
+   "surface": "STATE.md",
+   "sentence": "The Linear B control shows a right-edge bias under all three nulls (Δρ +0.33, p = 0.003; added -JO, -TA, -RO, -DE, -QE).",
+   "numbers": [
+    "0.33",
+    "0.003"
+   ],
+   "cited_rounds": [
+    573,
+    617,
+    655,
+    705,
+    706
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "reports/r714/cited_rounds_classification.tsv",
+     2,
+     true
+    ],
+    [
+     "analysis/r524_site_sign_repertoires_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/r546_ligature_productivity_results.txt",
+     2,
+     false
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/a_only_signs_stage_b_r98_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/beekes_strict_database_r102_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/etruscan_head_to_head_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:94.3",
+   "surface": "STATE.md",
+   "sentence": "Linear A shows Δρ +0.116 (p_right 0.080, p_left 0.92) and no left bias under any null.",
+   "numbers": [
+    "0.116",
+    "0.080",
+    "0.92"
+   ],
+   "cited_rounds": [
+    573,
+    617,
+    655,
+    705,
+    706
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r689_alternation_series_prediction_results.txt",
+     3,
+     false
+    ],
+    [
+     "analysis/r416_r403_nmatched_null_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/r470_commodity_basket_network_results.txt",
+     2,
+     false
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r183_hattic_phonotactic_markers_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/r191_tyrsenian_phonotactic_markers_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/r225_admin_cooccurrence_network_results.txt",
+     2,
+     false
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:95.2",
+   "surface": "STATE.md",
+   "sentence": "Linear A name-slot types show none (−0.054, p = 0.24).",
+   "numbers": [
+    "-0.054",
+    "0.24"
+   ],
+   "cited_rounds": [
+    573,
+    617,
+    655,
+    705,
+    706
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r536_ocp_decomposition_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/r689_alternation_series_prediction_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/r412_cooccurrence_network_results.txt",
+     1,
+     false
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r183_hattic_phonotactic_markers_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/diachronic_drift_analysis_results.txt",
+     1,
+     false
+    ],
+    [
+     "analysis/etruscan_head_to_head_results.txt",
+     1,
+     false
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:96.2",
+   "surface": "STATE.md",
+   "sentence": "Non-names show the same (p = 0.0002).",
+   "numbers": [
+    "0.0002"
+   ],
+   "cited_rounds": [
+    573,
+    617,
+    655,
+    687,
+    690,
+    707
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/comparative_method_results.txt",
+     1,
+     false
+    ],
+    [
+     "analysis/r431_quantity_naturalness_test_results.txt",
+     1,
+     false
+    ],
+    [
+     "analysis/r461_onomastic_morphology_sites_results.txt",
+     1,
+     false
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/comparative_method_results.txt",
+     1,
+     false
+    ],
+    [
+     "analysis/deity_name_clustering_results.txt",
+     1,
+     false
+    ],
+    [
+     "analysis/diachronic_drift_analysis_results.txt",
+     1,
+     false
+    ]
+   ],
+   "status": "CITED_UNMATCHED",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "R707: p(G) = 0.0002 in its results"
+   }
+  },
+  {
+   "id": "STATE:96.4",
+   "surface": "STATE.md",
+   "sentence": "Linear A's word-final alternations are flat (p = 0.65; name-slot types alone p = 0.81, n = 17).",
+   "numbers": [
+    "0.65",
+    "0.81",
+    "17"
+   ],
+   "cited_rounds": [
+    573,
+    617,
+    655,
+    687,
+    690,
+    707
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r538_orthographic_standardization_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/r537_opaque_function_clustering_results.txt",
+     3,
+     false
+    ],
+    [
+     "analysis/r539_quantity_mixture_contexts_results.txt",
+     3,
+     false
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/final_bayesian_synthesis_results.txt",
+     3,
+     false
+    ],
+    [
+     "analysis/hierarchical_bayesian_r106_results.txt",
+     3,
+     false
+    ],
+    [
+     "analysis/r420_scribal_hand_stylometry_results.txt",
+     3,
+     false
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:97.8",
+   "surface": "STATE.md",
+   "sentence": "The baseline is not rebased; the errata are an overlay, and Reading Edition 5.3 carries them as notes.",
+   "numbers": [
+    "5.3"
+   ],
+   "cited_rounds": [
+    573,
+    617,
+    655,
+    703,
+    708
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r470_commodity_basket_network_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r481_lina_vs_linb_admin_format_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r524_site_sign_repertoires_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r472_tablet_recto_verso_structure_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r495_divider_layout_grammar_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/divergence_dating_results.txt",
+     1,
+     false
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:98.21",
+   "surface": "STATE.md",
+   "sentence": "Reading Edition 5.4 carries the notes.",
+   "numbers": [
+    "5.4"
+   ],
+   "cited_rounds": [
+    573,
+    617,
+    655,
+    687,
+    692,
+    693,
+    697,
+    701,
+    704,
+    705,
+    706,
+    707,
+    708,
+    709
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r448_olive_oil_subsystem_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r524_site_sign_repertoires_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r534_zakros_corrected_archive_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/la_cm_continuity_audit_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/meta_state_r104_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r173_meta_analysis_synthesis_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:99.2",
+   "surface": "STATE.md",
+   "sentence": "It holds 854 logged changes in 418 records (`changelog.tsv`; input and output hashes in `manifest.json`):",
+   "numbers": [
+    "854",
+    "418"
+   ],
+   "cited_rounds": [
+    573,
+    617,
+    655,
+    710
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "reports/r625/terminal_je_source_robustness.json",
+     2,
+     false
+    ],
+    [
+     "analysis/r450_khania_roundel_system_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r458_diachronic_axis_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/c_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r237_palaikastro_deep_audit_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r345_lina_hapax_context_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:106.0",
+   "surface": "STATE.md",
+   "sentence": "- glyph-only damage made explicit in 711 syllabic tokens (`]` before, `[` after, `[?]` inside).",
+   "numbers": [
+    "711"
+   ],
+   "cited_rounds": [
+    573,
+    617,
+    655,
+    710
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r486_syllabary_cv_grid_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r712_synopsis_recheck_results.txt",
+     1,
+     true
+    ],
+    [
+     "reports/r712/synopsis_recheck.json",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r345_lina_hapax_context_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:108.2",
+   "surface": "STATE.md",
+   "sentence": "There every adopted correction applies at once, including the 711 syllabic tokens whose glyph-only damage is now written into the transliteration.",
+   "numbers": [
+    "711"
+   ],
+   "cited_rounds": [
+    617,
+    654,
+    655,
+    687,
+    703,
+    707,
+    709,
+    710,
+    711
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r486_syllabary_cv_grid_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r712_synopsis_recheck_results.txt",
+     1,
+     true
+    ],
+    [
+     "reports/r712/synopsis_recheck.json",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r345_lina_hapax_context_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:109.1",
+   "surface": "STATE.md",
+   "sentence": "R693's unattested-surrogate p goes 0.008 → 0.003 and R701's F1 p 0.0015 → 0.0005.",
+   "numbers": [
+    "0.008",
+    "0.003",
+    "0.0015",
+    "0.0005"
+   ],
+   "cited_rounds": [
+    617,
+    654,
+    655,
+    687,
+    693,
+    695,
+    701,
+    703,
+    705,
+    707,
+    709,
+    710,
+    711
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r528_vowel_harmony_ocp_results.txt",
+     4,
+     false
+    ],
+    [
+     "analysis/r461_onomastic_morphology_sites_results.txt",
+     3,
+     false
+    ],
+    [
+     "analysis/r527_arithmetic_error_typology_results.txt",
+     3,
+     false
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r496_sign_collocation_ngram_results.txt",
+     4,
+     false
+    ],
+    [
+     "analysis/etruscan_head_to_head_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/r266_joint_posterior_r260_r262_results.txt",
+     2,
+     false
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:109.2",
+   "surface": "STATE.md",
+   "sentence": "R695's T1 goes 0.020 → 0.006 while its length-matched T3 stays at 0.18, so the label NOT_ROBUST holds.",
+   "numbers": [
+    "0.020",
+    "0.006",
+    "0.18"
+   ],
+   "cited_rounds": [
+    617,
+    654,
+    655,
+    687,
+    693,
+    695,
+    701,
+    703,
+    705,
+    707,
+    709,
+    710,
+    711
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r536_ocp_decomposition_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/r461_onomastic_morphology_sites_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r470_commodity_basket_network_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/anatolian_bayesian_revalidation_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/bayesian_family_inference_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/etruscan_head_to_head_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:109.4",
+   "surface": "STATE.md",
+   "sentence": "Its p_right goes 0.08 → 0.42, and it stays UNDERPOWERED.",
+   "numbers": [
+    "0.08",
+    "0.42"
+   ],
+   "cited_rounds": [
+    617,
+    654,
+    655,
+    687,
+    693,
+    695,
+    701,
+    703,
+    705,
+    707,
+    709,
+    710,
+    711
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r539_quantity_mixture_contexts_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r554_chronological_strata_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r556_instrument_grammar_matrix_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/la_core_feature_catalog_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/bayesian_synthesis_r58_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/evidence_fragility_ranking_results.txt",
+     2,
+     false
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:111.1",
+   "surface": "STATE.md",
+   "sentence": "R703's seven status labels then equal the baseline's: L2's corrected p goes 0.005 → 0.0015, and L3 stays a weak lead.",
+   "numbers": [
+    "0.005",
+    "0.0015"
+   ],
+   "cited_rounds": [
+    617,
+    654,
+    655,
+    687,
+    703,
+    707,
+    709,
+    710,
+    711
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r461_onomastic_morphology_sites_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r541_fraction_geography_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r421_linb_value_transfer_audit_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r496_sign_collocation_ngram_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/diachronic_drift_analysis_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r264_cretan_anatolian_toponym_suffix_test_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:115.1",
+   "surface": "STATE.md",
+   "sentence": "The commodity ladder holds too (survivorship-corrected ρ = 0.85 → 0.90), as do the fraction pins, the \\*815 family and the KU/KA/RO/ZE non-person tags.",
+   "numbers": [
+    "0.85",
+    "0.90"
+   ],
+   "cited_rounds": [
+    458,
+    478,
+    572,
+    617,
+    655,
+    710,
+    711,
+    712
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r321_lina_linb_syllabary_comparison_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r461_onomastic_morphology_sites_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r510_morpheme_function_tests_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/anatolian_bayesian_revalidation_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/anatolian_hurrian_deep_probe_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/bayesian_family_inference_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:147.0",
+   "surface": "STATE.md",
+   "sentence": "- HT 46b: 6 for 2 ⟦4⟧;",
+   "numbers": [
+    "46"
+   ],
+   "cited_rounds": [
+    617,
+    655,
+    709,
+    714,
+    715,
+    716
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/comprehensive_glossary_results.txt",
+     1,
+     false
+    ],
+    [
+     "analysis/r412_cooccurrence_network_results.txt",
+     1,
+     false
+    ],
+    [
+     "analysis/r419_fraction_system_reconstruction_results.txt",
+     1,
+     false
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/a_only_signs_audit_r79_results.txt",
+     1,
+     false
+    ],
+    [
+     "analysis/admin_translator_r89_pn_tagged_results.txt",
+     1,
+     false
+    ],
+    [
+     "analysis/b_results.txt",
+     1,
+     false
+    ]
+   ],
+   "status": "CITED_UNMATCHED",
+   "review": {
+    "verdict": "NOT_A_CLAIM",
+    "note": "a tablet number in R715's list (the entry is R715's)"
+   }
+  },
+  {
+   "id": "STATE:148.0",
+   "surface": "STATE.md",
+   "sentence": "- HT 127b: ⟦KI+MU 14⟧;",
+   "numbers": [
+    "127",
+    "14"
+   ],
+   "cited_rounds": [
+    617,
+    655,
+    709,
+    714,
+    715,
+    716
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r458_diachronic_axis_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/r475_numeral_scale_economy_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/r533_archive_flow_reconciliation_results.txt",
+     2,
+     false
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/corpus_index_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/etruscan_head_to_head_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/r166_pg_hattic_sign_cooccurrence_results.txt",
+     2,
+     false
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:164.2",
+   "surface": "STATE.md",
+   "sentence": "The CI lower bound is 40% and the one-sided damage bound 79%.",
+   "numbers": [
+    "40%",
+    "79%"
+   ],
+   "cited_rounds": [
+    617,
+    655,
+    710,
+    715,
+    716,
+    717
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r397_gra_arithmetic_verification_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r527_arithmetic_error_typology_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r539_quantity_mixture_contexts_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r398_ht_wa_nodule_inventory_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r499_commodity_fractionality_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/a_only_signs_audit_r79_results.txt",
+     2,
+     false
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:165.0",
+   "surface": "STATE.md",
+   "sentence": "- The one section that moves is HT 127b.",
+   "numbers": [
+    "127"
+   ],
+   "cited_rounds": [
+    617,
+    655,
+    710,
+    715,
+    716,
+    717
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r458_diachronic_axis_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r533_archive_flow_reconciliation_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r534_zakros_corrected_archive_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/sigla_db_audit_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/sign301_decipherment_r77_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/corpus_index_results.txt",
+     1,
+     false
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:172.1",
+   "surface": "STATE.md",
+   "sentence": "R713's genre-map ledger total goes from 186 to 185 (MA 4b's erased face).",
+   "numbers": [
+    "186",
+    "185"
+   ],
+   "cited_rounds": [
+    572,
+    617,
+    655,
+    710,
+    712,
+    713,
+    715,
+    716,
+    717
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "reports/r686/artifact_site_deployment_transport.json",
+     2,
+     true
+    ],
+    [
+     "reports/r625/terminal_je_source_robustness.json",
+     2,
+     false
+    ],
+    [
+     "reports/r668/lb_masked_value_calibration.json",
+     2,
+     false
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r422_palace_economy_reconstruction_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/corpus_index_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/r345_lina_hapax_context_results.txt",
+     2,
+     false
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:178.0",
+   "surface": "STATE.md",
+   "sentence": "- **PK Zg 22** is not in GORILA I–IV, so its correction stays on Younger's transcription.",
+   "numbers": [
+    "22"
+   ],
+   "cited_rounds": [
+    617,
+    655,
+    716,
+    717
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r419_fraction_system_reconstruction_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r421_linb_value_transfer_audit_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r433_archival_dossier_reconstruction_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/admin_hurrian_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/bilingual_search_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/build_geo_chronology_viz_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:181.0",
+   "surface": "STATE.md",
+   "sentence": "- Two of them are explained by GORILA's apparatus: HT 85a's \"seventh unit\" is a fingernail mark, and HT 89's VIN 6 may be written over an original 3 or 4.",
+   "numbers": [
+    "85",
+    "89"
+   ],
+   "cited_rounds": [
+    617,
+    655,
+    716,
+    717
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r321_lina_linb_syllabary_comparison_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r464_ht_wa_archive_structure_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r553_coverage_scorecard_v2_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/corpus_index_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/lb_continuity_audit_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r390_sign_307_semantic_role_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:187.1",
+   "surface": "STATE.md",
+   "sentence": "Its Linear A zero is the most common outcome even for Greek (67 %).",
+   "numbers": [
+    "67%"
+   ],
+   "cited_rounds": [
+    317,
+    617,
+    655,
+    688,
+    717,
+    718
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r411_information_theoretic_typology_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r431_quantity_naturalness_test_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r441_logogram_abbreviation_test_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/a_only_signs_stage_b_r98_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/commodity_grades_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/cross_script_benchmark_r128_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:188.2",
+   "surface": "STATE.md",
+   "sentence": "Linear A's 0 of 149 is what chance alone gives about 40 % of the time.",
+   "numbers": [
+    "149",
+    "40%"
+   ],
+   "cited_rounds": [
+    617,
+    655,
+    688,
+    717,
+    718
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r410_critical_meta_audit_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r418_phonotactic_bigram_grammar_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r464_ht_wa_archive_structure_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/anatolian_bayesian_revalidation_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/bayesian_family_inference_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/falsifiability_audit_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:207.1",
+   "surface": "STATE.md",
+   "sentence": "The first finds nothing even among all 64 established pairs.",
+   "numbers": [
+    "64"
+   ],
+   "cited_rounds": [
+    317,
+    718
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r350_ch_lina_semantic_continuity_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r478_admin_entry_template_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r484_wine_fig_subsystem_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r319_r251_re_examination_post_r317_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r343_cypro_minoan_deep_dive_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r376_qa2_e_di_quantification_subsystem_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:208.1",
+   "surface": "STATE.md",
+   "sentence": "At 3+ signs the result is 0 of 149, which chance gives about 40 % of the time.",
+   "numbers": [
+    "149",
+    "40%"
+   ],
+   "cited_rounds": [
+    718
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r410_critical_meta_audit_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r418_phonotactic_bigram_grammar_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r464_ht_wa_archive_structure_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/anatolian_bayesian_revalidation_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/bayesian_family_inference_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/falsifiability_audit_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:209.0",
+   "surface": "STATE.md",
+   "sentence": "The distinct question of which substrate *language* Linear A encodes is a **structured-subjective hypothesis at a prior-dominated ~16% joint posterior, bounded [0.05, 0.30]** — driven by analyst-set likelihood ratios, not a measured frequency, and left essentially unmoved by the entire descriptive arc. It is firewalled from every descriptive result above, is never stated decisively, and no proposed reading moves it.",
+   "numbers": [
+    "16%",
+    "0.05",
+    "0.30"
+   ],
+   "cited_rounds": [
+    718
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/comparative_method_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/r461_onomastic_morphology_sites_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/r470_commodity_basket_network_results.txt",
+     3,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/anatolian_bayesian_revalidation_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/bayesian_synthesis_r58_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/blockers_decipherment_r81_results.txt",
+     3,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "R415: joint posterior 0.1647 (R491)"
+   }
+  },
+  {
+   "id": "STATE:212.0",
+   "surface": "STATE.md",
+   "sentence": "Linear A's 0 of 149 three-sign Swadesh matches is what chance gives about 40 % of the time.",
+   "numbers": [
+    "149",
+    "40%"
+   ],
+   "cited_rounds": [
+    317
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r410_critical_meta_audit_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r418_phonotactic_bigram_grammar_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r464_ht_wa_archive_structure_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/anatolian_bayesian_revalidation_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/bayesian_family_inference_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/divergence_dating_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "STATE:218.1",
+   "surface": "STATE.md",
+   "sentence": "**Snapshot-aware data gates:** the committed baseline mis-tags all 44 Zakros tablet-series records as `Stone vessel`; gate them by ID series.",
+   "numbers": [
+    "44"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/comprehensive_glossary_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r350_ch_lina_semantic_continuity_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r399_archaic_cult_formula_scan_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/corpus_index_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/cretan_hieroglyphic_deep_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/eteocretan_full_audit_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "R654's METADATA_CHANGES and R702 (the Zakros mistag)"
+   }
+  },
+  {
+   "id": "FINDINGS:2.1",
+   "surface": "FINDINGS.md",
+   "sentence": "The administrative system is reconstructed: the *role* of ~86% of lexical tokens is understood and the *value* of ~18% is read.",
+   "numbers": [
+    "86%",
+    "18%"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r412_cooccurrence_network_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r433_archival_dossier_reconstruction_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r440_count_unit_class_consolidation_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/a_only_signs_audit_r79_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/admin_translator_r89_pn_tagged_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/admin_tyrsenian_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "coverage v3 (R572; R712 C10-C11): 68.1% function-assigned + 18.2% read"
+   }
+  },
+  {
+   "id": "FINDINGS:8.3",
+   "surface": "FINDINGS.md",
+   "sentence": "Dedicated scribal hands work single tags (hand-purity z = −20).",
+   "numbers": [
+    "-20"
+   ],
+   "cited_rounds": [
+    712
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/comparative_method_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/comprehensive_glossary_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r317_sound_correspondence_cognacy_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/admin_tyrsenian_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/adna_neolithic_evidence_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/adna_recheck_r63_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "R464: 43/51 hands write one tag, hand-entropy z = -20 (also R489)"
+   }
+  },
+  {
+   "id": "FINDINGS:9.0",
+   "surface": "FINDINGS.md",
+   "sentence": "- Khania Wc roundels are one-slot commodity and object labels, with the quantity carried off-text as seal impressions (numerals on 4.6% of roundels vs 77.1% of tablets).",
+   "numbers": [
+    "4.6%",
+    "77.1%"
+   ],
+   "cited_rounds": [
+    712
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r410_critical_meta_audit_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r460_ira2_wa_nodule_pn_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r464_ht_wa_archive_structure_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/bayesian_family_inference_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/ch_la_continuity_audit_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/numeral_lexicon_audit_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "R467: numeral present on 4.6% of roundels"
+   }
+  },
+  {
+   "id": "FINDINGS:14.0",
+   "surface": "FINDINGS.md",
+   "sentence": "- **The commodity ladder** runs grain > oil > wine ≈ figs ≈ olives > aromatics > livestock, and survives survivorship correction (ρ = 0.90; baseline 0.85).",
+   "numbers": [
+    "0.90",
+    "0.85"
+   ],
+   "cited_rounds": [
+    445,
+    448,
+    450,
+    457,
+    464,
+    467,
+    473,
+    479,
+    484,
+    489,
+    505,
+    552,
+    565,
+    567,
+    712,
+    713
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r321_lina_linb_syllabary_comparison_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r461_onomastic_morphology_sites_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r510_morpheme_function_tests_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/anatolian_hurrian_deep_probe_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/correlation_aware_bayesian_r138_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/falsifiability_audit_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "FINDINGS:19.0",
+   "surface": "FINDINGS.md",
+   "sentence": "- **Site-local regimes:** Khania's tablets and roundels are parallel systems, not a receipt → ledger pipeline (vocabulary J = 0.014, p = 0.0005; positively controlled).",
+   "numbers": [
+    "0.014",
+    "0.0005"
+   ],
+   "cited_rounds": [
+    450,
+    464,
+    467,
+    473,
+    489,
+    505,
+    565,
+    567,
+    712,
+    713
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r461_onomastic_morphology_sites_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r510_morpheme_function_tests_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r527_arithmetic_error_typology_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r496_sign_collocation_ngram_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/bayesian_synthesis_final_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/diachronic_drift_analysis_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "FINDINGS:32.1",
+   "surface": "FINDINGS.md",
+   "sentence": "Its clean hard core, on the baseline, is 93 tokens (1.77%), dominated by numbered signs that are catalogued but unvalued.",
+   "numbers": [
+    "93",
+    "1.77%"
+   ],
+   "cited_rounds": [
+    572,
+    712
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r526_numeral_roundness_forensics_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r543_minor_site_regimes_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r557_cult_dedicant_onomastics_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/etruscan_head_to_head_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r392_ki_ro_deficit_arithmetic_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r420_scribal_hand_stylometry_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "FINDINGS:35.1",
+   "surface": "FINDINGS.md",
+   "sentence": "HT 127b no longer counts as closing: its KU-RO 292 equals its entries only with an entry the scribe erased (R715, R716).",
+   "numbers": [
+    "127",
+    "292"
+   ],
+   "cited_rounds": [
+    410,
+    715,
+    716
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r475_numeral_scale_economy_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r630_independent_source_adjudication_results.txt",
+     2,
+     true
+    ],
+    [
+     "reports/r686/artifact_site_deployment_transport.json",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/corpus_index_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r345_lina_hapax_context_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/meta_analysis_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "FINDINGS:47.0",
+   "surface": "FINDINGS.md",
+   "sentence": "- **No meaningful within-tablet entry-sort.** A small quantity-sort tendency is detected (+0.036, p = 0.0007), and commodity grouping is supported.",
+   "numbers": [
+    "0.036",
+    "0.0007"
+   ],
+   "cited_rounds": [
+    525,
+    688,
+    712
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r693_onomastic_formant_transfer_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r417_r178_heldout_test_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r510_morpheme_function_tests_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r277_symmetric_audit_other_rounds_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r292_final_tuple_post_koine_resolution_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r420_scribal_hand_stylometry_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "FINDINGS:51.0",
+   "surface": "FINDINGS.md",
+   "sentence": "- **No diachronic drift.** Place dominates time (commodity χ² 146 vs 20), but with one early archive time and place cannot be separated.",
+   "numbers": [
+    "146",
+    "20"
+   ],
+   "cited_rounds": [
+    458,
+    554,
+    688,
+    712
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r441_logogram_abbreviation_test_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r533_archive_flow_reconciliation_results.txt",
+     2,
+     true
+    ],
+    [
+     "reports/r686/artifact_site_deployment_transport.json",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/corpus_index_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/negative_space_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r345_lina_hapax_context_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "FINDINGS:55.0",
+   "surface": "FINDINGS.md",
+   "sentence": "Class-level function / metrology / sub-typing hypotheses can pass a within-corpus null.",
+   "numbers": [],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [],
+   "purged": [],
+   "status": "NO_NUMBERS",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "the propose-and-test dichotomy (R508-R519, R567; qualified by R688)"
+   }
+  },
+  {
+   "id": "FINDINGS:59.0",
+   "surface": "FINDINGS.md",
+   "sentence": "- 27 of R517's 66 non-Linear-B cells had a comparand at all.",
+   "numbers": [
+    "27",
+    "66"
+   ],
+   "cited_rounds": [
+    517
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r481_lina_vs_linb_admin_format_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r550_cross_round_consistency_audit_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r714_round_inventory_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/admin_hurrian_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/admin_translator_r85_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/admin_translator_r89_pn_tagged_results.txt",
+     2,
+     false
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "FINDINGS:67.0",
+   "surface": "FINDINGS.md",
+   "sentence": "- **KN Zg 58 fractions (robust non-identifiability).** Six distinct fraction signs are reported, but their identities, values, and explicit inequalities are unpublished.",
+   "numbers": [
+    "58"
+   ],
+   "cited_rounds": [
+    617,
+    655
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r321_lina_linb_syllabary_comparison_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r350_ch_lina_semantic_continuity_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r397_gra_arithmetic_verification_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/a_only_signs_audit_r79_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/a_only_signs_stage_b_r98_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/admin_translator_r89_pn_tagged_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "FINDINGS:68.0",
+   "surface": "FINDINGS.md",
+   "sentence": "- **KN Zg 57 RU–vessel relation (strong lead, not a finding of meaning).** Token-level enrichment is extreme, but the target evidence is confined to **one distinct vessel base** and repeated observations are dependent.",
+   "numbers": [
+    "57"
+   ],
+   "cited_rounds": [
+    617,
+    655
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/comprehensive_glossary_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r317_sound_correspondence_cognacy_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r338_lina_grammatical_morpheme_analysis_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/admin_translator_r85_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/admin_translator_r89_pn_tagged_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/bayesian_synthesis_r58_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "FINDINGS:69.0",
+   "surface": "FINDINGS.md",
+   "sentence": "- **Allograph/codepoint layer (robust descriptive inventory, provisional transfer).** The exact crosswalk contains **267 mapping rows / 260 labels / 262 codepoints**, with seven one-to-many labels and five many-to-one codepoints.",
+   "numbers": [
+    "260",
+    "262"
+   ],
+   "cited_rounds": [
+    617,
+    655
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r620_allograph_layer_results.txt",
+     2,
+     true
+    ],
+    [
+     "reports/r620_allograph_layer.json",
+     2,
+     true
+    ],
+    [
+     "reports/r625/terminal_je_source_robustness.json",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r345_lina_hapax_context_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/sign301_decipherment_r77_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/corpus_index_results.txt",
+     2,
+     false
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "FINDINGS:69.1",
+   "surface": "FINDINGS.md",
+   "sentence": "Nine of ten KN Zg 57b glyphs receive strict provisional suggestions from a training corpus that excludes all KN Zg 57/58 records.",
+   "numbers": [
+    "57",
+    "58"
+   ],
+   "cited_rounds": [
+    617,
+    655
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r450_khania_roundel_system_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r457_cyp_aromatic_subsystem_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r461_onomastic_morphology_sites_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/admin_translator_r85_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/admin_translator_r89_pn_tagged_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/b_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "FINDINGS:75.1",
+   "surface": "FINDINGS.md",
+   "sentence": "The best `A-TA-NA` / `-TE` / `-JE` triplet fails corrected/general and source-clean controls, and the registered held-out affix screen passes **0/100 gates**.",
+   "numbers": [
+    "100"
+   ],
+   "cited_rounds": [
+    623,
+    632
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r317_sound_correspondence_cognacy_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r321_lina_linb_syllabary_comparison_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r410_critical_meta_audit_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/anatolian_bayesian_revalidation_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/bayesian_family_inference_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/bayesian_synthesis_r63_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "FINDINGS:97.1",
+   "surface": "FINDINGS.md",
+   "sentence": "Merge-time repairs: frozen R573 control materialized, corrupted payload framing fixed losslessly, a test guard added (69 tests pass).",
+   "numbers": [
+    "69"
+   ],
+   "cited_rounds": [
+    518,
+    573,
+    633,
+    654,
+    655
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r350_ch_lina_semantic_continuity_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r431_quantity_naturalness_test_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r458_diachronic_axis_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/etruscan_head_to_head_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/hagia_triada_archive_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/mycenaean_substrate_r118_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "FINDINGS:99.0",
+   "surface": "FINDINGS.md",
+   "sentence": "- **Sign deployment is classifiable; sign value is not (r662/r663).** A held-out nearest-centroid classifier trained only on known syllabograms and named logograms (balanced accuracy **0.918**, permutation **p = 0.0001**) admits exactly one generic sign to its control domain: `*118`, as *syllabogram-control-like in **deployment*** — explicitly not a sound value, and its own held-out errors (`NI`, `QA2`, `QI`) prove known syllabograms can be deployed logographically.",
+   "numbers": [
+    "0.0001"
+   ],
+   "cited_rounds": [
+    530,
+    633,
+    655,
+    662,
+    663
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r421_linb_value_transfer_audit_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r461_onomastic_morphology_sites_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r467_roundel_what_grammar_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/anatolian_hurrian_deep_probe_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/deity_name_clustering_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/diachronic_drift_analysis_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "FINDINGS:99.1",
+   "surface": "FINDINGS.md",
+   "sentence": "`*118` closes **DUAL_DEPLOYMENT_CONFIRMED / PRODUCTIVE_SUFFIX_NOT_IDENTIFIED** (terminal-stem p = 0.99; repeated-form p = 0.085).",
+   "numbers": [
+    "0.99",
+    "0.085"
+   ],
+   "cited_rounds": [
+    530,
+    633,
+    655,
+    662,
+    663
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r565_target_815family_results.txt",
+     2,
+     true
+    ],
+    [
+     "reports/r714/cited_rounds_classification.tsv",
+     2,
+     true
+    ],
+    [
+     "reports/r714/current_results.tsv",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r383_lina_topic_clustering_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/etruscan_head_to_head_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/evidence_fragility_ranking_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "FINDINGS:99.2",
+   "surface": "FINDINGS.md",
+   "sentence": "Companion sensitivity: r530's logography index **0.449 must be reported as 0.486–0.525** — the support gradient is stable, the point estimate is not.",
+   "numbers": [
+    "0.486",
+    "0.525"
+   ],
+   "cited_rounds": [
+    530,
+    633,
+    655,
+    662,
+    663
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r660_star_syllable_logography_sensitivity_results.txt",
+     2,
+     true
+    ],
+    [
+     "reports/r714/cited_rounds_classification.tsv",
+     2,
+     true
+    ],
+    [
+     "reports/r714/current_results.tsv",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r153_adversarial_falsifier_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/r157_luwian_theonym_strict_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/pregreek_lexical_search_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "FINDINGS:100.2",
+   "surface": "FINDINGS.md",
+   "sentence": "No value, reading, or affiliation moves. r691 then shows the mechanism: conditioned on which signs alternate frequently, the additional same-series tilt is only 1.02 (LB 1.13) — the labels are non-arbitrary because alternation-prone signs cluster in a few series (R, K), not because each pair keeps its consonant; the partner route to series values for numbered signs is closed (CONTROL_FAIL; R669's abstentions corroborated).",
+   "numbers": [
+    "1.02",
+    "1.13"
+   ],
+   "cited_rounds": [
+    633,
+    655,
+    669,
+    687,
+    690,
+    691
+   ],
+   "reeval": true,
+   "kept": [
+    [
+     "analysis/r484_wine_fig_subsystem_results.txt",
+     2,
+     true
+    ],
+    [
+     "reports/r715/misregistration.tsv",
+     2,
+     false
+    ],
+    [
+     "analysis/r417_r178_heldout_test_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r378_site_specialization_cross_validation_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/bayesian_synthesis_r58_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/bayesian_synthesis_r63_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "FINDINGS:102.7",
+   "surface": "FINDINGS.md",
+   "sentence": "The sharing stops at the formant: whole-stem matches between LA entry words and LB names are at chance (r696: 8 observed vs 6.2 expected from unattested surrogates, FDR 0.77 — the r645 anchor candidates sit in that set), and filling a masked known sign from LB names that agree everywhere else fails its control (r697: accuracy 0.09, 0/20 with two agreeing names), so the bridge carries name-forming elements, not names or sign identities.",
+   "numbers": [
+    "6.2",
+    "0.77",
+    "0.09",
+    "20"
+   ],
+   "cited_rounds": [
+    633,
+    645,
+    655,
+    687,
+    690,
+    692,
+    693,
+    694,
+    695,
+    696,
+    697,
+    699,
+    701,
+    702,
+    704,
+    705,
+    706,
+    707
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "reports/r714/cited_rounds_classification.tsv",
+     4,
+     true
+    ],
+    [
+     "reports/r714/current_results.tsv",
+     4,
+     true
+    ],
+    [
+     "analysis/r458_diachronic_axis_results.txt",
+     3,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/falsifiability_audit_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/final_bayesian_synthesis_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/r228_spatial_distribution_clustering_results.txt",
+     3,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "FINDINGS:102.10",
+   "surface": "FINDINGS.md",
+   "sentence": "Linear A's three word-final-restricted signs (p = 0.003) are `*118`, `RA₂` and `RO` — the operator words and a terminal stem, lexicon not grammar — and Linear B's four initial-restricted signs are its bare vowel signs, orthography not prefixes.",
+   "numbers": [
+    "0.003"
+   ],
+   "cited_rounds": [
+    633,
+    645,
+    655,
+    687,
+    690,
+    692,
+    693,
+    694,
+    695,
+    696,
+    697,
+    699,
+    701,
+    702,
+    704,
+    705,
+    706,
+    707
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r432_hapax_vs_recurring_phonotactics_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r458_diachronic_axis_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r461_onomastic_morphology_sites_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/etruscan_head_to_head_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r496_sign_collocation_ngram_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/red_team_review_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "FINDINGS:102.13",
+   "surface": "FINDINGS.md",
+   "sentence": "Greek names carry the signature even more strongly (−0.57; detected in 30/30 subsets of Linear A's size), while Linear A's name-slot words show none (−0.05).",
+   "numbers": [
+    "-0.57",
+    "30",
+    "-0.05"
+   ],
+   "cited_rounds": [
+    633,
+    645,
+    655,
+    687,
+    690,
+    692,
+    693,
+    694,
+    695,
+    696,
+    697,
+    699,
+    701,
+    702,
+    704,
+    705,
+    706,
+    707
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r461_onomastic_morphology_sites_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/r528_vowel_harmony_ocp_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/r551_sign188_dossier_results.txt",
+     3,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/falsifiability_audit_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/la_lemnian_direct_comparison_results.txt",
+     3,
+     false
+    ],
+    [
+     "analysis/r226_admin_functional_role_inventory_results.txt",
+     3,
+     false
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "FINDINGS:114.0",
+   "surface": "FINDINGS.md",
+   "sentence": "- **The genre map's and livestock subsystem's Zakros figures are withdrawn.** The mistagged Zakros ledgers were counted as 45 libation texts and as 125 votive livestock head; on the current corpus these are 3 and 0.",
+   "numbers": [
+    "45",
+    "125"
+   ],
+   "cited_rounds": [
+    712,
+    713
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r461_onomastic_morphology_sites_results.txt",
+     2,
+     true
+    ],
+    [
+     "reports/r625/terminal_je_source_robustness.json",
+     2,
+     true
+    ],
+    [
+     "reports/r686/artifact_site_deployment_transport.json",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/a_only_signs_audit_r79_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/a_only_signs_stage_b_r98_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/admin_translator_r89_pn_tagged_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "FINDINGS:117.0",
+   "surface": "FINDINGS.md",
+   "sentence": "The affiliation question survives only as a prior-dominated **~16% structured-subjective posterior, bounded [0.05, 0.30]**.",
+   "numbers": [
+    "16%",
+    "0.05",
+    "0.30"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r461_onomastic_morphology_sites_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/r470_commodity_basket_network_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/r482_per_site_archive_profiles_results.txt",
+     3,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/anatolian_bayesian_revalidation_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/bayesian_synthesis_r58_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/blockers_decipherment_r81_results.txt",
+     3,
+     true
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "R415 (joint posterior 0.1647) and R491"
+   }
+  },
+  {
+   "id": "README:3.0",
+   "surface": "README.md",
+   "sentence": "Linear A is the writing system of Minoan Crete (c. 1800–1450 BCE).",
+   "numbers": [
+    "1450"
+   ],
+   "cited_rounds": [
+    573,
+    617,
+    664,
+    686
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/comparative_method_results.txt",
+     1,
+     true
+    ],
+    [
+     "reports/r714/cited_rounds_classification.tsv",
+     1,
+     true
+    ],
+    [
+     "reports/r714/current_results.tsv",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/admin_hurrian_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/adna_neolithic_evidence_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/adna_recheck_r63_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "README:8.18",
+   "surface": "README.md",
+   "sentence": "A held-out deployment classifier (balanced accuracy 0.918, permutation p = 0.0001) admits only `*118`, as syllabogram-control-like *deployment* rather than a sound value, and r530's logography index is restated as the band 0.486–0.525.",
+   "numbers": [
+    "0.918",
+    "0.0001",
+    "0.486",
+    "0.525"
+   ],
+   "cited_rounds": [
+    530,
+    559,
+    563,
+    573,
+    617,
+    620,
+    629,
+    630,
+    632,
+    635,
+    636,
+    637,
+    638,
+    639,
+    640,
+    641,
+    642,
+    643,
+    644,
+    645,
+    646,
+    647,
+    648,
+    651,
+    652,
+    653,
+    654,
+    655,
+    656,
+    657,
+    663,
+    685
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "reports/r714/cited_rounds_classification.tsv",
+     4,
+     true
+    ],
+    [
+     "reports/r714/current_results.tsv",
+     3,
+     true
+    ],
+    [
+     "analysis/r660_star_syllable_logography_sensitivity_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r157_luwian_theonym_strict_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r153_adversarial_falsifier_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/anatolian_hurrian_deep_probe_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "README:19.1",
+   "surface": "README.md",
+   "sentence": "What survives is an ordinary but solid result: a structural model of Bronze-Age administrative practice, with the language itself still mostly locked.",
+   "numbers": [],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [],
+   "purged": [],
+   "status": "NO_NUMBERS",
+   "review": {
+    "verdict": "NOT_A_CLAIM",
+    "note": "framing"
+   }
+  },
+  {
+   "id": "README:27.0",
+   "surface": "README.md",
+   "sentence": "**Function recovered, language mostly not.** Linear A's administrative *system* is substantially reconstructed — two sealing instruments (HT-nodule identity slot / Khania-roundel commodity label), two rigid slot grammars (the libation pericope and the `PN < CLASSIFIER < COMMODITY < NUMERAL` ledger entry, which predicts held-out entries at 99.6%), a closed ~5-operator chancery whose arithmetic (KU-RO = total) closes on 64% of testable sections (one-sided bound 80%), a full commodity ladder, and an additive metrology — split into a **pan-Cretan layer that travels with the script** and **site-local accounting regimes**, with Phaistos's MM II tablets already on the shared platform.",
+   "numbers": [
+    "99.6%",
+    "64%",
+    "80%"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r417_r178_heldout_test_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/r461_onomastic_morphology_sites_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/r464_ht_wa_archive_structure_results.txt",
+     3,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/admin_translator_r89_pn_tagged_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/final_bayesian_synthesis_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/r166_pg_hattic_sign_cooccurrence_results.txt",
+     3,
+     true
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "STALE_TEXT",
+    "note": "KU-RO closure quoted as 64% with an 80% bound; R716 gives 60% and 79%"
+   }
+  },
+  {
+   "id": "README:27.1",
+   "surface": "README.md",
+   "sentence": "Coverage v3 on the current corpus: **8.3% of word types read, 66.4% function-assigned, 25.3% opaque** (lexical tokens 18.2 / 68.1 / 13.8); read signs carry **85.8% of sign occurrences**; **94.0% of everything written is formula, names, and numbers**, leaving a 4.75% open-and-opaque residue.",
+   "numbers": [
+    "66.4%",
+    "25.3%",
+    "18.2",
+    "68.1",
+    "13.8",
+    "4.75%"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "reports/r714/current_results.tsv",
+     5,
+     true
+    ],
+    [
+     "reports/r714/cited_rounds_classification.tsv",
+     4,
+     true
+    ],
+    [
+     "analysis/r461_onomastic_morphology_sites_results.txt",
+     3,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r274_symmetric_matcher_revalidation_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/r420_scribal_hand_stylometry_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/sign301_brute_force_results.txt",
+     3,
+     true
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "coverage v3 (R572; R712)"
+   }
+  },
+  {
+   "id": "README:27.2",
+   "surface": "README.md",
+   "sentence": "Which substrate *language* the script encodes is a separate, **firewalled, prior-dominated ~16% [0.05–0.30] hypothesis** — held lightly, moved by no reading.",
+   "numbers": [
+    "16%",
+    "0.05",
+    "0.30"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/comparative_method_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/r461_onomastic_morphology_sites_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/r470_commodity_basket_network_results.txt",
+     3,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/anatolian_bayesian_revalidation_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/bayesian_synthesis_r58_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/ch_la_continuity_audit_results.txt",
+     3,
+     true
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "R415 and R491"
+   }
+  },
+  {
+   "id": "README:35.1",
+   "surface": "README.md",
+   "sentence": "**Most word *values* are unread.** Only 18.2% of lexical tokens (8.3% of word types) are securely read; grammatical/positional function is recovered for most words, specific lexical meaning is not.",
+   "numbers": [
+    "18.2%",
+    "8.3%"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r412_cooccurrence_network_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r470_commodity_basket_network_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r484_wine_fig_subsystem_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/bayesian_family_inference_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/fraction_contexts_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r176_lba_network_diffusion_model_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "coverage v3 (R572; R712)"
+   }
+  },
+  {
+   "id": "README:36.2",
+   "surface": "README.md",
+   "sentence": "The sound-correspondence and Swadesh negatives are withdrawn as untested (R718): run on Linear B against Classical Greek, a known relationship, those tests detect it in 29–65 % of draws.",
+   "numbers": [
+    "29",
+    "65%"
+   ],
+   "cited_rounds": [
+    415,
+    491,
+    718
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r563_predictions_ledger_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r707_genre_matched_vowel_oppositions_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/swadesh_comparison_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/falsifiability_audit_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/final_bayesian_synthesis_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/meta_analysis_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "README:37.1",
+   "surface": "README.md",
+   "sentence": "**Every specific phonetic/lexical reading of an opaque item fails its within-corpus null** (Linear B, Anatolian, Semitic, Hurrian, theonyms, operator etymologies — including KU-RO ~ Semitic \"all\" and JA-SA-SA-RA-ME = Asherah).",
+   "numbers": [],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [],
+   "purged": [],
+   "status": "NO_NUMBERS",
+   "review": {
+    "verdict": "STALE_TEXT",
+    "note": "'every specific reading ... fails its within-corpus null': R688 found most could not have passed by construction; unsupported, not refuted"
+   }
+  },
+  {
+   "id": "README:40.0",
+   "surface": "README.md",
+   "sentence": "The successor to the earlier falsifier statement is the pre-registered **predictions ledger** ([`analysis/r563_predictions_ledger_results.txt`](analysis/r563_predictions_ledger_results.txt)) — 35 falsifiable predictions for future finds.",
+   "numbers": [
+    "35"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r350_ch_lina_semantic_continuity_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r412_cooccurrence_network_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r446_lexical_core_enumeration_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/a_only_signs_audit_r79_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/af_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/anatolian_substrate_test_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "NOT_A_CLAIM",
+    "note": "pointer to R563's predictions ledger"
+   }
+  },
+  {
+   "id": "README:42.0",
+   "surface": "README.md",
+   "sentence": "All results are deterministic and use **standard-library Python 3 only** (Python 3.12+) — no third-party numerics, no network, no randomness.",
+   "numbers": [
+    "3.12"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r471_admin_hub_prosopography_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r418_phonotactic_bigram_grammar_results.txt",
+     1,
+     false
+    ],
+    [
+     "analysis/r557_cult_dedicant_onomastics_results.txt",
+     1,
+     false
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r155_fair_multidb_bayesian_results.txt",
+     1,
+     false
+    ],
+    [
+     "analysis/r540_zipf_abbreviation_economy_results.txt",
+     1,
+     false
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "STALE_TEXT",
+    "note": "'standard-library Python 3 only ... no randomness': the rounds seed their random draws, and tools/signreader needs PyTorch"
+   }
+  },
+  {
+   "id": "README:43.0",
+   "surface": "README.md",
+   "sentence": "The committed corpus snapshot is in `data/lineara.xyz/inscriptions.json` (1,721 database records, JSON) and `data/linear_a_corpus.tsv` (compact TSV).",
+   "numbers": [
+    "1,721"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/comparative_method_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r350_ch_lina_semantic_continuity_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r377_batch_suffix_calibration_se_na_de_je_du_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/a_only_signs_audit_r79_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/a_only_signs_stage_b_r98_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/a_ta_na_corpus_audit_r140_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "NOT_A_CLAIM",
+    "note": "where the snapshot is"
+   }
+  },
+  {
+   "id": "README:48.0",
+   "surface": "README.md",
+   "sentence": "This project synthesises ~50 scholarly references; full bibliography in [`bibliography.md`](bibliography.md) and [`bibliography_complete.md`](bibliography_complete.md).",
+   "numbers": [
+    "50"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r317_sound_correspondence_cognacy_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r321_lina_linb_syllabary_comparison_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r338_lina_grammatical_morpheme_analysis_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/admin_hurrian_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/bayesian_synthesis_r50_htyr_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/bayesian_synthesis_r63_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "NOT_A_CLAIM",
+    "note": "bibliography count"
+   }
+  },
+  {
+   "id": "README:83.0",
+   "surface": "README.md",
+   "sentence": "> *\"The substrate-affiliation hypothesis is a prior-dominated ~16% [0.05–0.30] range, firewalled from every descriptive result and moved by no reading.\"* — `STATE.md`",
+   "numbers": [
+    "16%",
+    "0.05",
+    "0.30"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/comparative_method_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/r461_onomastic_morphology_sites_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/r470_commodity_basket_network_results.txt",
+     3,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/anatolian_bayesian_revalidation_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/bayesian_synthesis_r58_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/ch_la_continuity_audit_results.txt",
+     3,
+     true
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "quotes STATE; R415 and R491"
+   }
+  },
+  {
+   "id": "ABSTRACT:0.1",
+   "surface": "ABSTRACT.md",
+   "sentence": "Heise (project lead, computational analysis)* *Program period: Rounds 1-573 (2025-2026).",
+   "numbers": [
+    "573"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r573_corpus_translation_v3_results.txt",
+     1,
+     true
+    ],
+    [
+     "reports/r625/terminal_je_source_robustness.json",
+     1,
+     true
+    ],
+    [
+     "analysis/r475_numeral_scale_economy_results.txt",
+     1,
+     false
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r345_lina_hapax_context_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "STALE_TEXT",
+    "note": "'Program period: Rounds 1-573'"
+   }
+  },
+  {
+   "id": "ABSTRACT:1.0",
+   "surface": "ABSTRACT.md",
+   "sentence": "> **This abstract was rewritten (2026-07-06) to describe the current program.** The project's early phase (Rounds 1-417) pursued a probabilistic *substrate-affiliation localization*.",
+   "numbers": [
+    "-07",
+    "06",
+    "417"
+   ],
+   "cited_rounds": [
+    410,
+    417
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r505_objectclass_denotation_tests_results.txt",
+     3,
+     true
+    ],
+    [
+     "reports/r628/cross_site_isolated_labels.json",
+     3,
+     false
+    ],
+    [
+     "analysis/comparative_method_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/bayesian_synthesis_r50_htyr_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/comparative_method_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/exotic_families_test_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "ABSTRACT:2.0",
+   "surface": "ABSTRACT.md",
+   "sentence": "> **Rechecked 2026-09-25 (R712, R713).** The synopsis's source rounds were rerun on the current corpus (R710: every adopted correction applied), and the round inventory's corrections were applied.",
+   "numbers": [
+    "-09",
+    "25"
+   ],
+   "cited_rounds": [
+    710,
+    712,
+    713
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r410_critical_meta_audit_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r419_fraction_system_reconstruction_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r470_commodity_basket_network_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/new_lexical_hypotheses_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/phaistos_disc_deep_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/phaistos_disc_h_tyr_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "ABSTRACT:3.0",
+   "surface": "ABSTRACT.md",
+   "sentence": "**Background.** Linear A is the undeciphered administrative and cult script of Minoan Crete (c. 1800-1450 BCE), recorded in the GORILA corpus and analysed here through the lineara.xyz digital edition — 1,721 inscriptions across Haghia Triada (HT), Khania (KH), Zakros (ZA), Phaistos (PH) and ~40 further Cretan findspots, plus a small off-island tail.",
+   "numbers": [
+    "-1450",
+    "1,721",
+    "40"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r412_cooccurrence_network_results.txt",
+     3,
+     true
+    ],
+    [
+     "reports/r625/terminal_je_source_robustness.json",
+     3,
+     true
+    ],
+    [
+     "reports/r714/cited_rounds_classification.tsv",
+     3,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/eteocretan_full_audit_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/hagia_triada_archive_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/keftiu_deep_extraction_results.txt",
+     3,
+     true
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "NOT_A_CLAIM",
+    "note": "background"
+   }
+  },
+  {
+   "id": "ABSTRACT:3.1",
+   "surface": "ABSTRACT.md",
+   "sentence": "The program is a long-running, ~573-round computational investigation using only standard-library Python, deterministic scripts, and mandatory within-corpus null tests, run under a strict **descriptive-versus-affiliation firewall**.",
+   "numbers": [
+    "573"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r475_numeral_scale_economy_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r538_orthographic_standardization_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r573_corpus_translation_v3_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r345_lina_hapax_context_results.txt",
+     1,
+     false
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "STALE_TEXT",
+    "note": "'~573-round computational investigation'"
+   }
+  },
+  {
+   "id": "ABSTRACT:4.4",
+   "surface": "ABSTRACT.md",
+   "sentence": "The libation pericope has order-consistency C = 1.0, on 16 inscriptions.",
+   "numbers": [
+    "1.0",
+    "16"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/comparative_method_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/comprehensive_glossary_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r338_lina_grammatical_morpheme_analysis_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/a_only_signs_audit_r79_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/a_only_signs_stage_b_r98_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/admin_translator_r85_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "R462 and R489 (R712 C06)"
+   }
+  },
+  {
+   "id": "ABSTRACT:4.5",
+   "surface": "ABSTRACT.md",
+   "sentence": "The administrative ledger entry `PN < CLASSIFIER < COMMODITY < NUMERAL` has C = 0.992 and generalises to held-out tablets at 99.6%.",
+   "numbers": [
+    "0.992",
+    "99.6%"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r531_quantling_laws_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r714_round_inventory_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r716_current_corpus_r715_adoption_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/sign_polyvalence_audit_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/admin_translator_r89_pn_tagged_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/bayesian_family_inference_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "R478 and R485 (R712 C01, C02)"
+   }
+  },
+  {
+   "id": "ABSTRACT:4.6",
+   "surface": "ABSTRACT.md",
+   "sentence": "A closed class of roughly **five operators** (KU-RO \"total\", PO-TO-KU-RO \"grand total\", KI-RO \"owed/deficit\", SA-RA2 an account-category heading, A-DU a document opener) drives an additive-Aegean arithmetic. KU-RO = Σ(entries) closes on 60% of testable sections, within a one-sided bound of 79%: damage can only have deflated the rate.",
+   "numbers": [
+    "60%",
+    "79%"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r397_gra_arithmetic_verification_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r410_critical_meta_audit_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r431_quantity_naturalness_test_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/admin_translator_r89_pn_tagged_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/bayesian_family_inference_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/cretan_hieroglyphic_deep_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "the chancery rounds (R459, R527, R533; R712)"
+   }
+  },
+  {
+   "id": "ABSTRACT:5.2",
+   "surface": "ABSTRACT.md",
+   "sentence": "Outside HT, damage-matched expectation is 21 operator-bearing documents, and 2 are found.",
+   "numbers": [
+    "21"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r338_lina_grammatical_morpheme_analysis_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r350_ch_lina_semantic_continuity_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r397_gra_arithmetic_verification_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/admin_translator_r85_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/admin_tyrsenian_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/adna_neolithic_evidence_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "R547 (R712 C25)"
+   }
+  },
+  {
+   "id": "ABSTRACT:5.5",
+   "surface": "ABSTRACT.md",
+   "sentence": "No cross-document tracking of individuals was detected.",
+   "numbers": [],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [],
+   "purged": [],
+   "status": "NO_NUMBERS",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "R558 (R712 C24)"
+   }
+  },
+  {
+   "id": "ABSTRACT:6.0",
+   "surface": "ABSTRACT.md",
+   "sentence": "**Coverage and the reading ceiling.** An audited READ / FUNCTION-ASSIGNED / OPAQUE partition (coverage v3, on the corrected corpus) places **8.3% of word types securely read, 66.4% function-assigned and 25.3% opaque** (of 965 types).",
+   "numbers": [
+    "66.4%",
+    "25.3%",
+    "965"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r503_opaque_word_meaning_tests_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r536_ocp_decomposition_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r557_cult_dedicant_onomastics_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r437_sign_frequency_rank_stability_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r496_sign_collocation_ngram_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/sign301_brute_force_results.txt",
+     2,
+     false
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "R572 (R712 C10-C12)"
+   }
+  },
+  {
+   "id": "ABSTRACT:6.1",
+   "surface": "ABSTRACT.md",
+   "sentence": "At the lexical-token level it is **18.2% read, 68.1% function-assigned and 13.8% opaque** (of 2,877 tokens).",
+   "numbers": [
+    "68.1%",
+    "13.8%",
+    "2,877"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r461_onomastic_morphology_sites_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r470_commodity_basket_network_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r525_entry_ordering_conventions_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/unsupervised_clustering_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/a_only_signs_audit_r79_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/anatolian_hurrian_deep_probe_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "R572 (R712 C11)"
+   }
+  },
+  {
+   "id": "ABSTRACT:6.5",
+   "surface": "ABSTRACT.md",
+   "sentence": "**94.0% of everything written is formula, names and numbers**, and the open-and-opaque residue, the only material in which genuinely new linguistic content could hide, is **216 tokens (4.75% of the corpus)**.",
+   "numbers": [
+    "4.75%"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/comparative_method_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r321_lina_linb_syllabary_comparison_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r377_batch_suffix_calibration_se_na_de_je_du_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/a_only_signs_audit_r79_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/adna_neolithic_evidence_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/anatolian_bayesian_revalidation_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "R559 and R572 (R712 C13, C15)"
+   }
+  },
+  {
+   "id": "ABSTRACT:7.1",
+   "surface": "ABSTRACT.md",
+   "sentence": "Class-level function, metrology and sub-typing hypotheses can pass a within-corpus null.",
+   "numbers": [],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [],
+   "purged": [],
+   "status": "NO_NUMBERS",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "as FINDINGS:55.0"
+   }
+  },
+  {
+   "id": "ABSTRACT:8.3",
+   "surface": "ABSTRACT.md",
+   "sentence": "One narrow result survives: the 24 proposed Anatolian cognates are less regular than any sample of true Greek cognates.",
+   "numbers": [
+    "24"
+   ],
+   "cited_rounds": [
+    415,
+    466,
+    491,
+    708,
+    718
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r317_sound_correspondence_cognacy_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r338_lina_grammatical_morpheme_analysis_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r410_critical_meta_audit_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/admin_hurrian_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/admin_translator_r85_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/admin_translator_r89_pn_tagged_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "ABSTRACT:9.2",
+   "surface": "ABSTRACT.md",
+   "sentence": "The descriptive layer is robust and stands entirely without the Bayesian affiliation frame; the affiliation inference is the ~16% prior-dominated hypothesis described above.",
+   "numbers": [
+    "16%"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/comparative_method_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r338_lina_grammatical_morpheme_analysis_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r377_batch_suffix_calibration_se_na_de_je_du_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/admin_hurrian_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/admin_translator_r85_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/admin_translator_r89_pn_tagged_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "R415 and R491"
+   }
+  },
+  {
+   "id": "ABSTRACT:12.0",
+   "surface": "ABSTRACT.md",
+   "sentence": "- **`CORPUS_TRANSLATION.md`** — a best-attempt *function-level* rendering of all 1,721 inscriptions under the evidence tiers (secure values translated, recovered roles braced, everything else shown untranslated; no phonetic readings, no theonyms).",
+   "numbers": [
+    "1,721"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/comparative_method_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r350_ch_lina_semantic_continuity_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r377_batch_suffix_calibration_se_na_de_je_du_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/a_only_signs_audit_r79_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/a_only_signs_stage_b_r98_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/a_ta_na_corpus_audit_r140_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "NOT_A_CLAIM",
+    "note": "pointer to CORPUS_TRANSLATION.md"
+   }
+  },
+  {
+   "id": "ABSTRACT:14.0",
+   "surface": "ABSTRACT.md",
+   "sentence": "- The pre-registered **predictions ledger** (`analysis/r563_predictions_ledger_results.txt`) — 35 falsifiable predictions for future finds, the post-audit successor to a Popperian falsifier statement.",
+   "numbers": [
+    "35"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r350_ch_lina_semantic_continuity_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r412_cooccurrence_network_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r446_lexical_core_enumeration_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/a_only_signs_audit_r79_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/af_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/anatolian_substrate_test_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "NOT_A_CLAIM",
+    "note": "pointer to R563's 35 predictions"
+   }
+  },
+  {
+   "id": "ABSTRACT:16.1",
+   "surface": "ABSTRACT.md",
+   "sentence": "**CHIC** *Corpus Hieroglyphicarum Inscriptionum Cretae*. Études Crétoises 31 (1996).",
+   "numbers": [
+    "31"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/comprehensive_glossary_results.txt",
+     1,
+     false
+    ],
+    [
+     "analysis/full_translation_HT31_results.txt",
+     1,
+     false
+    ],
+    [
+     "analysis/r338_lina_grammatical_morpheme_analysis_results.txt",
+     1,
+     false
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/cretan_hieroglyphic_deep_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/admin_translator_r89_pn_tagged_results.txt",
+     1,
+     false
+    ],
+    [
+     "analysis/adna_neolithic_evidence_results.txt",
+     1,
+     false
+    ]
+   ],
+   "status": "PURGED_ONLY",
+   "review": {
+    "verdict": "NOT_A_CLAIM",
+    "note": "bibliography (Etudes Cretoises 31)"
+   }
+  },
+  {
+   "id": "ABSTRACT:18.2",
+   "surface": "ABSTRACT.md",
+   "sentence": "Aegaeum 36, Peeters (2014).",
+   "numbers": [
+    "36"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/comprehensive_glossary_results.txt",
+     1,
+     false
+    ],
+    [
+     "analysis/r338_lina_grammatical_morpheme_analysis_results.txt",
+     1,
+     false
+    ],
+    [
+     "analysis/r350_ch_lina_semantic_continuity_results.txt",
+     1,
+     false
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/hagia_triada_archive_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/inked_inscriptions_deep_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/minoan_religion_synthesis_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "PURGED_ONLY",
+   "review": {
+    "verdict": "NOT_A_CLAIM",
+    "note": "bibliography (Aegaeum 36)"
+   }
+  },
+  {
+   "id": "ABSTRACT:21.1",
+   "surface": "ABSTRACT.md",
+   "sentence": "\"The Minoan Scripts: Fact and Theory.\" *American Journal of Archaeology* 52 (1948).",
+   "numbers": [
+    "52"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r350_ch_lina_semantic_continuity_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r411_information_theoretic_typology_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r457_cyp_aromatic_subsystem_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/commodity_grades_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/cypro_minoan_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/d_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "NOT_A_CLAIM",
+    "note": "bibliography"
+   }
+  },
+  {
+   "id": "ABSTRACT:23.3",
+   "surface": "ABSTRACT.md",
+   "sentence": "The affiliation inference remains a ~16%-posterior (prior-dominated, [0.05-0.30]) hypothesis, firewalled from the descriptive reconstruction and held lightly.*",
+   "numbers": [
+    "16%",
+    "0.05",
+    "0.30"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/comparative_method_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/r461_onomastic_morphology_sites_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/r470_commodity_basket_network_results.txt",
+     3,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/anatolian_bayesian_revalidation_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/bayesian_synthesis_r58_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/ch_la_continuity_audit_results.txt",
+     3,
+     true
+    ]
+   ],
+   "status": "KEPT",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "R415 and R491"
+   }
+  },
+  {
+   "id": "START_HERE:2.0",
+   "surface": "START_HERE.md",
+   "sentence": "- **Maintenance-only interval:** git-log rounds 574–616 changed documentation, generated surfaces, and audits without adding scientific scripts.",
+   "numbers": [
+    "574",
+    "616"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r552_survivorship_corrected_economy_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r478_admin_entry_template_results.txt",
+     1,
+     false
+    ],
+    [
+     "analysis/r626_morphology_uncertainty_audit_results.txt",
+     1,
+     false
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r345_lina_hapax_context_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/personal_name_structure_results.txt",
+     1,
+     false
+    ],
+    [
+     "analysis/r443_lexical_dialect_test_results.txt",
+     1,
+     false
+    ]
+   ],
+   "status": "PURGED_ONLY",
+   "review": {
+    "verdict": "NOT_A_CLAIM",
+    "note": "maintenance history (rounds 574-616)"
+   }
+  },
+  {
+   "id": "START_HERE:22.1",
+   "surface": "START_HERE.md",
+   "sentence": "Convergences: the vowel-onset bias reproduces under a fully enumerated exact null (p = 0.0074 on our declared universe), and their DĀMOS-holdout onomasticon lands on three of our four registered anchors (PA-I-TO, SE-TO-I-JA, SU-KI-RI-TA).",
+   "numbers": [
+    "0.0074"
+   ],
+   "cited_rounds": [
+    617,
+    640,
+    679,
+    686
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "reports/r714/cited_rounds_classification.tsv",
+     1,
+     true
+    ],
+    [
+     "reports/r714/current_results.tsv",
+     1,
+     true
+    ],
+    [
+     "analysis/r528_vowel_harmony_ocp_results.txt",
+     1,
+     false
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/l1_l2_posterior_r142_results.txt",
+     1,
+     false
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "START_HERE:30.4",
+   "surface": "START_HERE.md",
+   "sentence": "A held-out classifier (balanced accuracy 0.918, permutation p = 0.0001) historically described only `*118` as syllabogram-control-like *deployment* — not a sound value.",
+   "numbers": [
+    "0.918",
+    "0.0001"
+   ],
+   "cited_rounds": [
+    530,
+    559,
+    617,
+    620,
+    646,
+    655,
+    656,
+    657,
+    663,
+    685,
+    686
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "reports/r714/cited_rounds_classification.tsv",
+     2,
+     true
+    ],
+    [
+     "analysis/r460_ira2_wa_nodule_pn_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/r461_onomastic_morphology_sites_results.txt",
+     1,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/anatolian_hurrian_deep_probe_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/deity_name_clustering_results.txt",
+     1,
+     true
+    ],
+    [
+     "analysis/diachronic_drift_analysis_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "START_HERE:30.6",
+   "surface": "START_HERE.md",
+   "sentence": "`*118` historically closed DUAL_DEPLOYMENT_CONFIRMED / PRODUCTIVE_SUFFIX_NOT_IDENTIFIED (P41/P42), but the former description is not robustly promoted. r530's logography index must be reported as the band 0.486–0.525.",
+   "numbers": [
+    "0.486",
+    "0.525"
+   ],
+   "cited_rounds": [
+    530,
+    559,
+    617,
+    620,
+    646,
+    655,
+    656,
+    657,
+    663,
+    685,
+    686
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r660_star_syllable_logography_sensitivity_results.txt",
+     2,
+     true
+    ],
+    [
+     "reports/r714/cited_rounds_classification.tsv",
+     2,
+     true
+    ],
+    [
+     "reports/r714/current_results.tsv",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r153_adversarial_falsifier_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/r157_luwian_theonym_strict_results.txt",
+     2,
+     false
+    ],
+    [
+     "analysis/layer2_anatolian_enumeration_results.txt",
+     1,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "START_HERE:37.0",
+   "surface": "START_HERE.md",
+   "sentence": "- `r670`: a sign-identity-blind topology model passes its leave-one-site-out clay positive control (balanced accuracy 0.641 vs null 0.581; gain 0.060), but frozen transfer is null on vessels (gain 0.003, p = 0.434) and sealings (gain -0.003, p = 1).",
+   "numbers": [
+    "0.641",
+    "0.581",
+    "0.060",
+    "0.003",
+    "0.434",
+    "-0.003"
+   ],
+   "cited_rounds": [
+    617,
+    670,
+    686
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "reports/r714/cited_rounds_classification.tsv",
+     6,
+     true
+    ],
+    [
+     "analysis/r461_onomastic_morphology_sites_results.txt",
+     3,
+     true
+    ],
+    [
+     "analysis/r527_arithmetic_error_typology_results.txt",
+     3,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/bayesian_synthesis_final_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/etruscan_full_sweep_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/etruscan_head_to_head_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "START_HERE:51.1",
+   "surface": "START_HERE.md",
+   "sentence": "Aggregate no inventory-wide personal-name-slot enrichment is detected (p = 0.47 vs the 41.3% base rate), while the toponym-like channel mechanically re-finds the three LB-visible anchors and adds A-KA-TA (Knossos); three new personal-name candidates (TA-NA-TI, KI-DA-RO, DA-I-PI-TA) carry double keys.",
+   "numbers": [
+    "0.47",
+    "41.3%"
+   ],
+   "cited_rounds": [
+    617,
+    644,
+    686
+   ],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/r536_ocp_decomposition_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r537_opaque_function_clustering_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r571_target_tail_sweep_results.txt",
+     2,
+     true
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/r226_admin_functional_role_inventory_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r437_sign_frequency_rank_stability_results.txt",
+     2,
+     true
+    ],
+    [
+     "analysis/r465_logogram_ligature_grammar_results.txt",
+     2,
+     true
+    ]
+   ],
+   "status": "CITED_ELSEWHERE",
+   "review": {
+    "verdict": "SOURCED_KEPT",
+    "note": "cited round kept; numbers reprinted, rounded or re-run"
+   }
+  },
+  {
+   "id": "START_HERE:65.0",
+   "surface": "START_HERE.md",
+   "sentence": "10.",
+   "numbers": [
+    "10"
+   ],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [
+    [
+     "analysis/comparative_method_results.txt",
+     1,
+     false
+    ],
+    [
+     "analysis/comprehensive_glossary_results.txt",
+     1,
+     false
+    ],
+    [
+     "analysis/formula_full_translation_results.txt",
+     1,
+     false
+    ]
+   ],
+   "purged": [
+    [
+     "analysis/a_only_signs_audit_r79_results.txt",
+     1,
+     false
+    ],
+    [
+     "analysis/a_only_signs_stage_b_r98_results.txt",
+     1,
+     false
+    ],
+    [
+     "analysis/a_ta_i_301_wa_ja_results.txt",
+     1,
+     false
+    ]
+   ],
+   "status": "NOT_FOUND",
+   "review": {
+    "verdict": "NOT_A_CLAIM",
+    "note": "a list number"
+   }
+  },
+  {
+   "id": "START_HERE:68.1",
+   "surface": "START_HERE.md",
+   "sentence": "The parser's default remains fail-closed; the manual import sequence above reproduces JavaScript `Map` last-value semantics only while writing hashes and differing fields to the audit report.",
+   "numbers": [],
+   "cited_rounds": [],
+   "reeval": false,
+   "kept": [],
+   "purged": [],
+   "status": "NO_NUMBERS",
+   "review": {
+    "verdict": "NOT_A_CLAIM",
+    "note": "tool behaviour"
+   }
+  }
+ ],
+ "review_verdicts": {
+  "NOT_A_CLAIM": 15,
+  "SOURCED_KEPT": 101,
+  "STALE_TEXT": 6
+ },
+ "verdict": "NO_EVIDENCE_LOST",
+ "lost": [],
+ "unreviewed": [],
+ "stale_fixes": {
+  "STATE:0.0": "'maintained through Round 719'",
+  "README:27.0": "KU-RO 'closes on 60% of testable sections (one-sided bound 79%)'",
+  "README:37.1": "'No specific phonetic/lexical reading of an opaque item has passed a within-corpus null' + R688's qualification",
+  "README:42.0": "'The analysis rounds are deterministic and use standard-library Python 3 only ... random draws are seeded; the sign reader (tools/signreader) needs PyTorch'",
+  "ABSTRACT:0.1": "'Rounds 1-719'",
+  "ABSTRACT:3.1": "'~720-round'"
+ },
+ "audited_rev": "89db670",
+ "surface_sha256": {
+  "STATE.md": "e8725750504f76ce0638fd92c30677144184949ef759b5479e4d7cc5f00d9e5f",
+  "FINDINGS.md": "eed22c13e7e2adf39b6ddeff9fff10bce3894e0a1cc5769093b968a906304ecf",
+  "README.md": "10606a66587cf138d3e4a9e66a9a75a5f40bb10550c1b4262e832948b5617b93",
+  "ABSTRACT.md": "a50c2e99e48853ca2d046a141efe48b625e521dd44b2e0cd45e51cce9204d84c",
+  "START_HERE.md": "a94dde92a08ef4f75dbdd2267aa7150090d275df8e783f382811d6a9f845a7cd"
+ }
+}

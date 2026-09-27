@@ -240,6 +240,11 @@ against Classical Greek, a known relationship:
 All three are unpowered, and the negatives are withdrawn as untested. r317's FAIL still supports one narrow
 reading: its 24 proposed Anatolian cognates are less regular than any sample of true Greek cognates.
 
+R719 checks the rest of the synopsis for the loss R718 found. It traces all 636 result-stating sentences of STATE,
+FINDINGS, README, ABSTRACT and START_HERE to their evidence, in the kept outputs and in the purged ones read back from
+21cf43d, and reads the 122 it cannot settle mechanically by hand. No other claim lost its evidence. Six stale
+sentences are corrected.
+
 ## Cretan Hieroglyphic legacy guard
 
 The unnumbered `cretan_hieroglyphic*` scripts were deleted in the 2026-09-25 purge.

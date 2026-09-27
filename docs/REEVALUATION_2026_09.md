@@ -1019,5 +1019,12 @@ are less regular than any sample of true Greek cognates.
 The case also exposes a blind spot in R714's inventory. It kept scripts that something cited by round number,
 and these two claims were cited by sentence. Their scripts were purged, and are now restored.
 
+## 19. The rest of the synopsis, checked for the same loss (R719)
+
+Every result-stating sentence of the synopsis (636 in five files) was traced to its evidence: mechanically where
+its unit cites a round whose outputs hold its numbers, by hand for the 122 others. No other claim lost its evidence
+to the purge. Six sentences had gone stale and are corrected, the most visible being the README summary's KU-RO
+rate (64% for R716's 60%) and its statement that every reading "fails its null", which R688 had already qualified.
+
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. Its claims are about instruments.*
