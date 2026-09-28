@@ -104,9 +104,9 @@ PINNED_SHA256 = {
     R661: "da216c82dff27532df3436fc2107618c38d930d555df6fc77c9b3235c091bc69",
     R662: "28b87f4c76ff1f627296c42622dd1fb75ec096f445b3cbaa6e352ca8fb69143c",
     R663: "66a347783371b288b9a4a81bec8d8479598416c312469fbabffbbbd26e41a0fd",
-    R669_SCRIPT: "f821e2c312ebcd0e61a451615cf3f081efd02b0222a2f92c39801a2670b35605",
+    R669_SCRIPT: "e0e6325f0934b94d42944a077d4b2bda1ee66abfcb3fb77c4f212bb3ee7347fc",
     R679_QUEUE: "d79aa0f4bd225c785ffd40bd622b0d34ad33379f9cdd1730646f591a2b76a1e7",
-    R684_AUDIT: "954fd9d12580a9e38cb3da4c3c60a43ce1689a1fd1b1e4477d29d0f7ec084777",
+    R684_AUDIT: "978b8fd91484630da32750308e23128b7cccaaceb33e5becf05d92117fb22f56",
     R684_REFS: "462904bbb7706d0418492d91ddbaee08003242f70c905a024cd649b3b45215ed",
     CANONICAL_SENTINEL: "71d0240b7e9113e80c3b53825894d0c2910718c5318602fac91c9c02b8fb2383",
 }
@@ -262,10 +262,21 @@ def float_text(value: float | None) -> str:
     return "" if value is None else f"{value:.12f}"
 
 
+def pinned_sha256(path: Path, expected: str) -> str:
+    """The pin, when the file matches it up to line ends and final newlines (a Windows checkout writes CRLF; the
+    pinning checkout's final newlines differed from the committed files); otherwise the raw SHA-256."""
+    raw = path.read_bytes()
+    core = raw.replace(b"\r\n", b"\n").rstrip(b"\n")
+    forms = (raw, raw + b"\n", raw.replace(b"\r\n", b"\n"), core, core + b"\n", core + b"\n\n")
+    if any(hashlib.sha256(form).hexdigest() == expected for form in forms):
+        return expected
+    return hashlib.sha256(raw).hexdigest()
+
+
 def require_pins() -> dict[str, dict[str, str]]:
     manifest: dict[str, dict[str, str]] = {}
     for path, expected in PINNED_SHA256.items():
-        observed = sha256(path)
+        observed = pinned_sha256(path, expected)
         if observed != expected:
             raise AssertionError(
                 f"R686 pin mismatch for {relative(path)}: {observed} != {expected}"

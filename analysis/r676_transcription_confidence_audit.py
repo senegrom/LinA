@@ -559,9 +559,9 @@ def generate(
     edition, edition_audit = r665.build_edition(source, baseline, alignment)
     report, ledger = audit_edition(edition, event_map(r664))
     report["inputs"] = {
-        "r664_path": str(r664_path.relative_to(REPO)) if r664_path.is_relative_to(REPO) else str(r664_path),
+        "r664_path": r664_path.relative_to(REPO).as_posix() if r664_path.is_relative_to(REPO) else r664_path.as_posix(),
         "r664_sha256": r664_sha,
-        "r665_script_path": str(R665_SCRIPT.relative_to(REPO)),
+        "r665_script_path": R665_SCRIPT.relative_to(REPO).as_posix(),
         "r665_script_sha256": sha256(R665_SCRIPT),
         "r653_normalized_json_sha256": source_meta["normalized_json_sha256"],
         "baseline_normalized_json_sha256": baseline_meta["normalized_json_sha256"],
@@ -575,9 +575,9 @@ def generate(
     if output_dir is not None:
         output_dir.mkdir(parents=True, exist_ok=True)
         (output_dir / OUT_JSON.name).write_bytes(canonical_json_bytes(report))
-        (output_dir / OUT_TSV.name).write_text(ledger_tsv(ledger), encoding="utf-8")
+        (output_dir / OUT_TSV.name).write_text(ledger_tsv(ledger), encoding="utf-8", newline="\n")
     if output_text is not None:
-        output_text.write_text(results_text(report), encoding="utf-8")
+        output_text.write_text(results_text(report), encoding="utf-8", newline="\n")
     return report, ledger
 
 

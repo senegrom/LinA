@@ -89,7 +89,7 @@ PINNED_SHA256 = {
     R657: "0831f0d6e34191131edba850d81bb4a0f94abe58e10fa51c8b6d2c6873153f9d",
     R657_TSV: "f69981ce4e8ba4cb4bfd84a666d4b24a7e4781c604c8bdf40a1dc14161bad1b6",
     R657_P38: "6e163138841db333c90a1a5f46a8a51dd4720ad2ba67033d9dd884e24b1616ba",
-    R684_AUDIT: "954fd9d12580a9e38cb3da4c3c60a43ce1689a1fd1b1e4477d29d0f7ec084777",
+    R684_AUDIT: "978b8fd91484630da32750308e23128b7cccaaceb33e5becf05d92117fb22f56",
     R684_REFS: "462904bbb7706d0418492d91ddbaee08003242f70c905a024cd649b3b45215ed",
     CANONICAL_SENTINEL: "71d0240b7e9113e80c3b53825894d0c2910718c5318602fac91c9c02b8fb2383",
 }
@@ -233,10 +233,21 @@ def assert_safe_outputs(*values: Any) -> None:
         visit(item)
 
 
+def pinned_sha256(path: Path, expected: str) -> str:
+    """The pin, when the file matches it up to line ends and final newlines (a Windows checkout writes CRLF; the
+    pinning checkout's final newlines differed from the committed files); otherwise the raw SHA-256."""
+    raw = path.read_bytes()
+    core = raw.replace(b"\r\n", b"\n").rstrip(b"\n")
+    forms = (raw, raw + b"\n", raw.replace(b"\r\n", b"\n"), core, core + b"\n", core + b"\n\n")
+    if any(hashlib.sha256(form).hexdigest() == expected for form in forms):
+        return expected
+    return hashlib.sha256(raw).hexdigest()
+
+
 def require_pins() -> dict[str, dict[str, str]]:
     manifest: dict[str, dict[str, str]] = {}
     for path, expected in PINNED_SHA256.items():
-        observed = sha256(path)
+        observed = pinned_sha256(path, expected)
         if observed != expected:
             raise AssertionError(
                 f"R685 pin mismatch for {relative(path)}: {observed} != {expected}"

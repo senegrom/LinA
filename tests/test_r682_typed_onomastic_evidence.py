@@ -118,7 +118,7 @@ class R682TypedOnomasticEvidenceTests(unittest.TestCase):
 
     def test_pins_and_checked_outputs_are_exact(self) -> None:
         for path, expected in R682.EXACT_PINNED_SHA256.items():
-            self.assertEqual(R682.sha256(path), expected)
+            self.assertEqual(R682.pinned_sha256(path, expected), expected)
         manifest = R682.require_pins()
         for path, expected in R682.CANONICAL_EXTERNAL_SHA256.items():
             key = R682.relative(path)

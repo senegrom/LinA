@@ -89,16 +89,27 @@ def load_tsv(path: Path) -> list[dict[str, str]]:
         return list(csv.DictReader(handle, delimiter="\t"))
 
 
+def pinned_sha256(path: Path, expected: str) -> str:
+    """The pin, when the file matches it up to line ends and final newlines (a Windows checkout writes CRLF; the
+    pinning checkout's final newlines differed from the committed files); otherwise the raw SHA-256."""
+    raw = path.read_bytes()
+    core = raw.replace(b"\r\n", b"\n").rstrip(b"\n")
+    forms = (raw, raw.replace(b"\r\n", b"\n"), core, core + b"\n", core + b"\n\n")
+    if any(hashlib.sha256(form).hexdigest() == expected for form in forms):
+        return expected
+    return hashlib.sha256(raw).hexdigest()
+
+
 def verify_inputs() -> dict[str, dict[str, str]]:
     manifest: dict[str, dict[str, str]] = {}
     for path, expected in PINNED_SHA256.items():
-        observed = sha256(path)
+        observed = pinned_sha256(path, expected)
         if observed != expected:
             raise ValueError(
-                f"R679 input mismatch for {path.relative_to(REPO)}: "
+                f"R679 input mismatch for {path.relative_to(REPO).as_posix()}: "
                 f"expected {expected}, got {observed}"
             )
-        manifest[str(path.relative_to(REPO))] = {"sha256": observed}
+        manifest[path.relative_to(REPO).as_posix()] = {"sha256": observed}
     return manifest
 
 
@@ -706,8 +717,8 @@ def evaluate() -> tuple[dict[str, Any], list[dict[str, str]], list[dict[str, str
         "strict_encoded_ordinal_lineation": encoded,
         "mechanical_controls": control,
         "outputs": {
-            "queue": str(OUT_QUEUE.relative_to(REPO)),
-            "lineation": str(OUT_LINEATION.relative_to(REPO)),
+            "queue": OUT_QUEUE.relative_to(REPO).as_posix(),
+            "lineation": OUT_LINEATION.relative_to(REPO).as_posix(),
         },
         "verdict": "DEPENDENT_SOURCE_LAYERS_AND_ALIGNMENT_NUISANCE_REQUIRE_EXPLICIT_SEPARATION",
         "promotion": False, "promotions": [],
@@ -780,11 +791,11 @@ def generate() -> dict[str, Any]:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     OUT_JSON.write_text(
         json.dumps(report, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
-        encoding="utf-8",
+        encoding="utf-8", newline="\n",
     )
-    OUT_QUEUE.write_text(tsv_text(queue_rows, QUEUE_FIELDS), encoding="utf-8")
-    OUT_LINEATION.write_text(tsv_text(line_rows, LINEATION_FIELDS), encoding="utf-8")
-    OUT_TEXT.write_text(results_text(report), encoding="utf-8")
+    OUT_QUEUE.write_text(tsv_text(queue_rows, QUEUE_FIELDS), encoding="utf-8", newline="\n")
+    OUT_LINEATION.write_text(tsv_text(line_rows, LINEATION_FIELDS), encoding="utf-8", newline="\n")
+    OUT_TEXT.write_text(results_text(report), encoding="utf-8", newline="\n")
     return report
 
 

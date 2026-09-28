@@ -28,9 +28,9 @@ R684_REFS = REPO / "reports/r684/opaque_frontier_refs.tsv"
 BASELINE = REPO / "data/lineara.xyz/LinearAInscriptions.json"
 
 EXPECTED_SHA256 = {
-    SCRIPT: "a0ff5e22fddae16901b5e97b7a9f0ee0e37dbb79f6d9ed592325b914f027f7fd",
+    SCRIPT: "16a33eb4a49282d589007448cbbace2e60589a0115550439bd7b063762da92dc",
     RESULTS: "823a973c7a54348368a54ab5b6adab2f5727ce7f654ac5c35c2cf32dacd9684d",
-    REPORT: "9a09c97b892663affe3493c5d805512c09b9f2e1c486871b340aefa5dc95eb13",
+    REPORT: "513eb80ca20e2850cbc5cdda4582e5417125d4fd0ea19520a98a90bdabb5933f",
     PAIR_TSV: "a8e587a2770c0e58519261da197400afa82814a070090a5c6a0cf2608cca771e",
     NULL_TSV: "7f8a6dc590ea618adc6b9807b0de96faceb761e7e90f7933f708d66c7ab1ffdf",
 }
@@ -305,13 +305,13 @@ class R685SiteConditionedSupportRecalibrationTests(unittest.TestCase):
         self.assertLess(self.enumeration_seconds, 60.0)
 
         for path, expected in EXPECTED_SHA256.items():
-            self.assertEqual(R685.sha256(path), expected)
+            self.assertEqual(R685.pinned_sha256(path, expected), expected)
         manifest = R685.require_pins()
         self.assertEqual(
             set(manifest), {R685.relative(path) for path in R685.PINNED_SHA256}
         )
         for path, expected in R685.PINNED_SHA256.items():
-            self.assertEqual(R685.sha256(path), expected)
+            self.assertEqual(R685.pinned_sha256(path, expected), expected)
             self.assertEqual(
                 manifest[R685.relative(path)],
                 {"sha256": expected, "policy": "EXACT_BYTES"},

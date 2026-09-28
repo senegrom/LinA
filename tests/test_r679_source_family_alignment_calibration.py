@@ -41,7 +41,7 @@ class R679SourceFamilyAlignmentCalibrationTests(unittest.TestCase):
             R679.tsv_text(self.line_rows, R679.LINEATION_FIELDS),
         )
         for path, expected in R679.PINNED_SHA256.items():
-            self.assertEqual(R679.sha256(path), expected)
+            self.assertEqual(R679.pinned_sha256(path, expected), expected)
 
     def test_zolden_is_a_dependent_compilation_not_replication(self) -> None:
         ancestry = self.report["source_ancestry"]

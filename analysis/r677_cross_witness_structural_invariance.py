@@ -159,17 +159,28 @@ R665 = _load_peer("r677_frozen_r665", R665_SCRIPT)
 R666 = _load_peer("r677_frozen_r666", R666_SCRIPT)
 
 
+def pinned_sha256(path: Path, expected: str) -> str:
+    """The pin, when the file matches it up to line ends and final newlines (a Windows checkout writes CRLF; the
+    pinning checkout's final newlines differed from the committed files); otherwise the raw SHA-256."""
+    raw = path.read_bytes()
+    core = raw.replace(b"\r\n", b"\n").rstrip(b"\n")
+    forms = (raw, raw.replace(b"\r\n", b"\n"), core, core + b"\n", core + b"\n\n")
+    if any(hashlib.sha256(form).hexdigest() == expected for form in forms):
+        return expected
+    return hashlib.sha256(raw).hexdigest()
+
+
 def verify_pins(paths: dict[str, Path]) -> dict[str, dict[str, str]]:
     manifest: dict[str, dict[str, str]] = {}
     for key, path in paths.items():
-        observed = sha256_path(path)
         expected = PINNED_SHA256[key]
+        observed = pinned_sha256(path, expected)
         if observed != expected:
             raise ValueError(
                 f"R677 frozen input mismatch for {key}: expected {expected}, got {observed}"
             )
         manifest[key] = {
-            "path": str(path.relative_to(REPO)),
+            "path": path.relative_to(REPO).as_posix(),
             "sha256": observed,
         }
     return manifest

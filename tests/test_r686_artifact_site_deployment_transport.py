@@ -32,9 +32,9 @@ R684_REFS = REPO / "reports/r684/opaque_frontier_refs.tsv"
 R669_SCRIPT = REPO / "analysis/r669_la_numbered_sign_masked_recovery.py"
 
 EXPECTED_SHA256 = {
-    SCRIPT: "31473e7fb1b558a0010af4ddcf35bb4457317d9e65447ef0791f2b82693c47ef",
+    SCRIPT: "39dba83cc0aab6cbc7e92fd006077966141bcb4faf2658491716011c91542ff7",
     RESULTS: "77223bd1bcd88c6a49fe92780271cf50d838e9de24e65b5a1a838df0b57e04ff",
-    REPORT: "276a6e9c842a84975e84f7739bac12b1707d5a69e35622a60b2c232022de2bfd",
+    REPORT: "d2d14fa7411eca77d7b23d48203944b17436ab920b4da849cfe51e3a765306c2",
     OCCURRENCE_TSV: "7dbb8364fba6d2222e9711a6de652d5ec0819220d2e722aad0c51ee423aff352",
     CONTROL_TSV: "e2cad82507eda2f9023b3105cda95ae2f87ef03677cd9bcac5af55e28807d49f",
     TARGET_TSV: "bd69f51de0bdb7f6b77d711ea38c84af65b8118b8983bf72c3ff7d508a4251d0",
@@ -259,11 +259,11 @@ class R686ArtifactSiteDeploymentTransportTests(unittest.TestCase):
         self.assertLess(self.evaluate_seconds, 600.0)
 
         for path, expected in EXPECTED_SHA256.items():
-            self.assertEqual(R686.sha256(path), expected)
+            self.assertEqual(R686.pinned_sha256(path, expected), expected)
         manifest = R686.require_pins()
         self.assertEqual(set(manifest), {R686.relative(path) for path in R686.PINNED_SHA256})
         for path, expected in R686.PINNED_SHA256.items():
-            self.assertEqual(R686.sha256(path), expected)
+            self.assertEqual(R686.pinned_sha256(path, expected), expected)
             self.assertEqual(
                 manifest[R686.relative(path)],
                 {"sha256": expected, "policy": "EXACT_BYTES"},

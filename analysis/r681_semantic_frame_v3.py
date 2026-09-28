@@ -50,8 +50,8 @@ PINNED_SHA256 = {
     R679_REPORT: "31de71517f9fa537c37a63fa97258e8c2cfcd4f7fe418fafbc5ccabc1a1c6759",
     R679_QUEUE: "d79aa0f4bd225c785ffd40bd622b0d34ad33379f9cdd1730646f591a2b76a1e7",
     R679_LINEATION: "c3e364ff4cbdc5bf4763a60fb8470b707ffbab33412e72634a77aa48661d0d00",
-    R680_SCRIPT: "2b3b22ab73d5a34671befd5f25c16f065d052253b651e14e0c9d4c332fa90bbb",
-    R680_AUDIT: "6d9ab925e00a139fc2ba8867bf406cb1c4c506d14817765bb2c1177eac6520bb",
+    R680_SCRIPT: "5a7dcb9641d5e4427a5dbb55a574455fc5ed35259fea123754f9ea83f3076a6d",
+    R680_AUDIT: "1e55fe5a3951dae714abb8f1fd08c43b80610848b91323199fa27c1e164ddd67",
     R680_TSV: "8c850c8f6be1b2dbb9e9d3996c97c114faf6d9fc115e86313923bb89739b11f1",
 }
 
@@ -117,13 +117,24 @@ def canonical_hash(value: Any) -> str:
 
 
 def relative(path: Path) -> str:
-    return str(path.relative_to(REPO)) if path.is_relative_to(REPO) else str(path)
+    return path.relative_to(REPO).as_posix() if path.is_relative_to(REPO) else path.as_posix()
+
+
+def pinned_sha256(path: Path, expected: str) -> str:
+    """The pin, when the file matches it up to line ends and final newlines (a Windows checkout writes CRLF; the
+    pinning checkout's final newlines differed from the committed files); otherwise the raw SHA-256."""
+    raw = path.read_bytes()
+    core = raw.replace(b"\r\n", b"\n").rstrip(b"\n")
+    forms = (raw, raw.replace(b"\r\n", b"\n"), core, core + b"\n", core + b"\n\n")
+    if any(hashlib.sha256(form).hexdigest() == expected for form in forms):
+        return expected
+    return hashlib.sha256(raw).hexdigest()
 
 
 def require_pins() -> dict[str, dict[str, str]]:
     manifest: dict[str, dict[str, str]] = {}
     for path, expected in PINNED_SHA256.items():
-        observed = sha256(path)
+        observed = pinned_sha256(path, expected)
         if observed != expected:
             raise ValueError(
                 f"R681 input mismatch for {relative(path)}: "
@@ -853,7 +864,7 @@ def write_reports(
     audit_path.write_bytes(canonical_json_bytes(audit))
     migration_path.write_bytes(tsv_bytes(migration_rows, LINE_MIGRATION_FIELDS))
     review_path.write_bytes(tsv_bytes(review_rows, SLOT_REVIEW_FIELDS))
-    RESULTS_PATH.write_text(results_text(audit), encoding="utf-8")
+    RESULTS_PATH.write_text(results_text(audit), encoding="utf-8", newline="\n")
     return {
         "audit": relative(audit_path),
         "lineation_migration": relative(migration_path),
@@ -868,7 +879,7 @@ def write_artifacts(edition: dict[str, Any], audit: dict[str, Any]) -> dict[str,
     markdown_path = ARTIFACT_ROOT / "semantic_frame_v3.md"
     audit_path = ARTIFACT_ROOT / "semantic_frame_v3.audit"
     json_path.write_bytes(canonical_json_bytes(edition))
-    markdown_path.write_text(render_markdown(edition), encoding="utf-8")
+    markdown_path.write_text(render_markdown(edition), encoding="utf-8", newline="\n")
     audit_path.write_bytes(canonical_json_bytes(audit))
     return {
         "artifact_json": relative(json_path),

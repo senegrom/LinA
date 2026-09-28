@@ -79,9 +79,9 @@ SUBS = str.maketrans("₂₃₄", "234")
 # R682 is rebuilt, not merely trusted as a serialized input.  These hashes pin
 # its generator and every checked output used to verify that rebuild.
 R682_PINNED_SHA256 = {
-    R682_SCRIPT: "5b4ee4ea863bb489144732b4cfdd242d7e137798745f2a656e7ee084dcfaeb23",
+    R682_SCRIPT: "01c4055bd61094740f383e64f671e7da8be02f9afe868cc57325ea7a8a499c7f",
     R682_RESULTS: "84bcfe7a3d1ba949fdb0920b289f5cf4911e9f0566e1bc025d7d1273c3d2695b",
-    R682_AUDIT: "d800c250395ce476ea7ccb489e7c9aea123057c8ea257d392e6d89d2486495a8",
+    R682_AUDIT: "af9185c1f862713e1d37e308e1fbe63785124326367369c59e645dca1272fccc",
     R682_CATALOGUE: "e01c6a825b23f744aba67f8725edf2352f207625d47980dfbb7ea69c8783eb42",
     R682_REFS: "2af8122f8ff46f03167d9c9e1abbdc08673637dd549f21abe6decb8a47b87124",
     R644_REPORT: "27eb1595c30d965c569d987f057e210e3b6c4285a6960e3ddf472e951f2ec828",
@@ -144,10 +144,21 @@ def load_module(name: str, path: Path) -> Any:
     return module
 
 
+def pinned_sha256(path: Path, expected: str) -> str:
+    """The pin, when the file matches it up to line ends and final newlines (a Windows checkout writes CRLF; the
+    pinning checkout's final newlines differed from the committed files); otherwise the raw SHA-256."""
+    raw = path.read_bytes()
+    core = raw.replace(b"\r\n", b"\n").rstrip(b"\n")
+    forms = (raw, raw + b"\n", raw.replace(b"\r\n", b"\n"), core, core + b"\n", core + b"\n\n")
+    if any(hashlib.sha256(form).hexdigest() == expected for form in forms):
+        return expected
+    return hashlib.sha256(raw).hexdigest()
+
+
 def require_r682_pins() -> dict[str, dict[str, str]]:
     manifest: dict[str, dict[str, str]] = {}
     for path, expected in R682_PINNED_SHA256.items():
-        observed = sha256(path)
+        observed = pinned_sha256(path, expected)
         if observed != expected:
             raise AssertionError(
                 f"R683 pin mismatch for {relative(path)}: {observed} != {expected}"

@@ -12,7 +12,8 @@ The output is the document x document similarity table (with the number of share
 reports/r720/scribe_doc_similarity.json; the statistics are in analysis/r720_scribe_hands.py (standard library).
 SigLA's drawings (CC BY-NC-SA 4.0) stay local; only these derived numbers are written. Deterministic (no training).
 
-    D:/PyEnv/torch/Scripts/python.exe tools/signreader/scribe_hands.py
+    python tools/signreader/scribe_hands.py    (torch environment; reads <WORK>/data/index_sigla.json, WORK as in
+                                               config.py, i.e. LINA_SIGNREADER_WORK)
 """
 from __future__ import annotations
 
@@ -28,8 +29,10 @@ import torch
 import torchvision
 from PIL import Image, ImageOps
 
+from config import WORK
+
 ROOT = Path(__file__).resolve().parents[2]
-SIGLA_INDEX = Path("E:/tmp-claude/signreader/data/index_sigla.json")
+SIGLA_INDEX = WORK / "data" / "index_sigla.json"
 CORPUS = ROOT / "data" / "lineara.xyz" / "inscriptions.json"
 VGG_WEIGHTS = Path.home() / ".cache" / "torch" / "hub" / "checkpoints" / "vgg19-dcbb9e9d.pth"
 OUT = ROOT / "reports" / "r720" / "scribe_doc_similarity.json"

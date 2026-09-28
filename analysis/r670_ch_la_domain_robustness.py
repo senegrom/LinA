@@ -87,6 +87,13 @@ def sha256_file(path: Path) -> str:
     return h.hexdigest()
 
 
+def canonical_sha256(path: Path) -> str:
+    """SHA-256 of the file with CRLF read as LF and its final newlines collapsed to one: the form the committed
+    report recorded (a Windows checkout writes CRLF; the originating checkout's final newlines differed)."""
+    lf = path.read_bytes().replace(b"\r\n", b"\n")
+    return hashlib.sha256(lf.rstrip(b"\n") + b"\n").hexdigest()
+
+
 def read_tsv(path: Path) -> list[dict[str, str]]:
     with path.open(encoding="utf-8", newline="") as handle:
         return list(csv.DictReader(handle, delimiter="\t"))
@@ -665,21 +672,21 @@ def evaluate(
                 "path": corpus_path.relative_to(REPO).as_posix()
                 if corpus_path.is_relative_to(REPO)
                 else corpus_path.as_posix(),
-                "sha256": sha256_file(corpus_path),
+                "sha256": canonical_sha256(corpus_path),
                 "records": len(records),
             },
             "davis_aggregate": {
                 "path": davis_path.relative_to(REPO).as_posix()
                 if davis_path.is_relative_to(REPO)
                 else davis_path.as_posix(),
-                "sha256": sha256_file(davis_path),
+                "sha256": canonical_sha256(davis_path),
                 "rows": len(davis_rows),
             },
             "homomorphic_context_audit": {
                 "path": ch_audit_path.relative_to(REPO).as_posix()
                 if ch_audit_path.is_relative_to(REPO)
                 else ch_audit_path.as_posix(),
-                "sha256": sha256_file(ch_audit_path),
+                "sha256": canonical_sha256(ch_audit_path),
                 "rows": len(ch_audit_rows),
             },
         },

@@ -36,7 +36,7 @@ R662 = REPO / "reports/r662/sign_deployment_classifier.json"
 R669_TSV = REPO / "reports/r669/numbered_sign_masked_recovery.tsv"
 BASELINE = REPO / "data/lineara.xyz/LinearAInscriptions.json"
 
-SCRIPT_SHA256 = "55de9926923ac66fa5f73ef022b0dc43ad385036bb3f2d96f3e70805e4926f84"
+SCRIPT_SHA256 = "8705232b973ad074d9e656a9c82d73d25148d2688900c30d35cf014115719a58"
 
 SPEC = importlib.util.spec_from_file_location("r684_test_module", SCRIPT)
 if SPEC is None or SPEC.loader is None:  # pragma: no cover
@@ -173,11 +173,11 @@ class R684TypedOpaqueFrontierTests(unittest.TestCase):
         cls.r682_schema = load_json(R682_SCHEMA)
 
     def test_pins_checked_outputs_and_deterministic_serializers(self) -> None:
-        self.assertEqual(R684.sha256(SCRIPT), SCRIPT_SHA256)
+        self.assertEqual(R684.pinned_sha256(SCRIPT, SCRIPT_SHA256), SCRIPT_SHA256)
         manifest = R684.require_pins()
         self.assertEqual(set(manifest), {R684.relative(path) for path in R684.PINNED_SHA256})
         for path, expected in R684.PINNED_SHA256.items():
-            self.assertEqual(R684.sha256(path), expected)
+            self.assertEqual(R684.pinned_sha256(path, expected), expected)
             self.assertEqual(
                 manifest[R684.relative(path)],
                 {"sha256": expected, "policy": "EXACT_BYTES"},

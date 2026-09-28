@@ -95,6 +95,23 @@ def sha256_file(path: Path) -> str:
     return digest.hexdigest()
 
 
+def canonical_sha256(path: Path) -> str:
+    """SHA-256 of the file with CRLF read as LF and its final newlines collapsed to one: the form the committed
+    report recorded (a Windows checkout writes CRLF; the originating checkout's final newlines differed)."""
+    lf = path.read_bytes().replace(b"\r\n", b"\n")
+    return hashlib.sha256(lf.rstrip(b"\n") + b"\n").hexdigest()
+
+
+def portable(meta: dict[str, Any]) -> dict[str, Any]:
+    """An R665 input record with a forward-slash path and its byte hash in canonical form."""
+    out = dict(meta)
+    if "path" in out:
+        out["path"] = str(out["path"]).replace("\\", "/")
+        if "byte_sha256" in out:
+            out["byte_sha256"] = canonical_sha256(REPO / out["path"])
+    return out
+
+
 def display_class(slot: dict[str, Any]) -> str:
     """Classify what an inherited English surface is doing in the UI."""
     role = str(slot.get("role", ""))
@@ -230,9 +247,9 @@ def evaluate() -> tuple[dict[str, Any], list[dict[str, str]]]:
             "independently inspectable lexical-evidence link?"
         ),
         "declared_inputs": {
-            "r653_interpretive_source": source_meta,
-            "baseline": baseline_meta,
-            "r664_alignment": alignment_meta,
+            "r653_interpretive_source": portable(source_meta),
+            "baseline": portable(baseline_meta),
+            "r664_alignment": portable(alignment_meta),
             "r665_generator": {
                 "path": R665_SCRIPT.relative_to(REPO).as_posix(),
                 "byte_sha256": sha256_file(R665_SCRIPT),

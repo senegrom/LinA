@@ -67,6 +67,19 @@ mechanical, and neither changes a number. None of this touched the
 science; all of it touched the reproducibility the science is supposed to
 rest on.
 
+*Fixed 2026-09-28.* Every hash gate in the layer now accepts a file whose
+bytes match the pin after line endings are normalised, with or without the
+extra final newlines of the checkout the pins were taken from. `cb3353…`
+is the committed blob plus one newline, so it verifies on any clone. Hashes
+the layer records use one form (LF, one final newline), recorded paths use
+forward slashes, outputs are written with LF, and the layer's reports and
+results files are marked `-text`. Fixing R669, R674 and R676 changed their
+bytes, so the rounds that pin them (R678–R686) were re-pinned in dependency
+order and their reports regenerated. The diffs are pins, derived hashes,
+path separators and runtime version strings; no number moved. R686's schema
+no longer demands one exact Python and NumPy version. The whole suite, 446
+tests, passes on a fresh Windows checkout.
+
 ---
 
 ## 2. Where the inherited framing was wrong or overstated

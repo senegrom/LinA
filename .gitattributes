@@ -53,3 +53,10 @@ reports/r721/*.json -text
 # R710 current corpus: its sha256 is recorded in data/corpus_current/manifest.json
 data/corpus_current/linear_a_current.json -text
 data/corpus_current/changelog.tsv -text
+# R664-R686 layer: every output its tests compare byte for byte stays LF on a Windows checkout (hygiene, 2026-09-28)
+reports/r66[4-9]/** -text
+reports/r67[0-9]/** -text
+reports/r68[0-6]/** -text
+analysis/r66[4-9]_*_results.txt -text
+analysis/r67[0-9]_*_results.txt -text
+analysis/r68[0-6]_*_results.txt -text

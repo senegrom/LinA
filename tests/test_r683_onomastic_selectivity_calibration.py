@@ -23,9 +23,9 @@ SCHEMA = REPO / "docs/schemas/r683_onomastic_selectivity_calibration.schema.json
 R682_SCHEMA = REPO / "docs/schemas/r682_semantic_frame_v3_onomastic.schema.json"
 
 EXPECTED_SHA256 = {
-    SCRIPT: "7c44c573bc5d14610fd8dd5bb69d1b65b0c3d236a4974dd4e36abc4fa9699705",
+    SCRIPT: "bdda1131c243dc32f4eeca1c77519da77524c9ea515aef0a9e686c2bae90ca20",
     RESULTS: "c88b1791b4305d577248482a08f218c827b79ffd4ce00a2455c1c45b4862e3ba",
-    REPORT: "f5432e092cb61151f6c8e193b757ea22deb368d1124cc106aa34ee11e4973c4e",
+    REPORT: "0e069645db72b2b598464366fe5d9195958a268d11b64cc0e48bf3ca711a67f5",
     TYPES: "9f8056da6eea47e09dd3831365f159e6a398d00415ec9c13e87d720da9fc9a62",
 }
 
@@ -164,9 +164,9 @@ class R683OnomasticSelectivityCalibrationTests(unittest.TestCase):
     def test_exact_pins_fresh_checked_outputs_and_no_writes(self) -> None:
         self.assertEqual(self.tracked_before, self.tracked_after)
         for path, expected in EXPECTED_SHA256.items():
-            self.assertEqual(R683.sha256(path), expected)
+            self.assertEqual(R683.pinned_sha256(path, expected), expected)
         for path, expected in R683.R682_PINNED_SHA256.items():
-            self.assertEqual(R683.sha256(path), expected)
+            self.assertEqual(R683.pinned_sha256(path, expected), expected)
         self.assertEqual(REPORT.read_bytes(), R683.canonical_json_bytes(self.report))
         self.assertEqual(TYPES.read_bytes(), R683.tsv_bytes(self.rows))
         self.assertEqual(

@@ -77,7 +77,7 @@
   "manifest": {
     "direct_inputs": {
       "analysis/r678_semantic_frame_v2.py": {
-        "sha256": "415ac5d4f81e7964a79ca42ad74788f53b59bf27a9987b0e261c48f2a14f73b1"
+        "sha256": "b2e4421f2f6b1c7e001b53789017d1e4c633ee2347dc8ad93bc0e3f2e7a05e5b"
       },
       "data/lineara.xyz/LinearAInscriptions.json": {
         "sha256": "cb3353688126f77f7f7af3059afed7cd582920fc03926b332057c639c333e660"
@@ -89,11 +89,11 @@
         "sha256": "fce05540af47f30e295d51f5636f54004175a7f85f70e06fe580da638aa2fbfa"
       },
       "reports/r678/semantic_frame_v2_audit.json": {
-        "sha256": "fb9201ac5b42783ffbf41a2783779ce749c085abb6d9e92cac18719ab04f6a05"
+        "sha256": "fed4cbe7793c20d4c8988db212f2d5a812c8a7100218e4dd1fc84388e1a41859"
       }
     },
     "generator": "analysis/r680_display_span_provenance.py",
-    "python": "3.12.13",
+    "python": "3.14.5",
     "r678_transitive_manifest": {
       "r665": {
         "generator": {
@@ -105,7 +105,7 @@
       "r674": {
         "generator": {
           "path": "analysis/r674_semantic_claim_provenance.py",
-          "sha256": "a2e274235d5f03e07c58675c9aa470b32a9dfc3764103dfa721fba78e67e2c7d"
+          "sha256": "d5483a67a1632a9ed95872fe9732b72b29216625a04b357892b066ef8511812a"
         },
         "ledger": {
           "path": "reports/r674/lexical_provenance_ledger.tsv",
@@ -119,7 +119,7 @@
       "r676": {
         "generator": {
           "path": "analysis/r676_transcription_confidence_audit.py",
-          "sha256": "020f5ae8f4bc257699c920bde2e5b543223cd8e124b07764e63b0a63fa893cc2"
+          "sha256": "22f3062c62ab7168678dad0f1c5511648ead85527076937c588873b34bdc8c65"
         },
         "ledger": {
           "path": "reports/r676/transcription_confidence_ledger.tsv",
@@ -157,9 +157,9 @@
   "question": "Can every relevant R678 display label be linked to exactly one diplomatic source span without creating lexical evidence or changing R678?",
   "r678_additive_projection": {
     "preserved": true,
-    "r678_sha256_after_removing_r680_fields": "507bb44c79ea1e2d47f57332ab5a21cdb8f4e3d10e2fd4d25950f37d885ccaf0",
-    "r678_sha256_before": "507bb44c79ea1e2d47f57332ab5a21cdb8f4e3d10e2fd4d25950f37d885ccaf0",
-    "r680_augmented_sha256": "23571726bd2792d27d02a28c79b89fb2995891fc747aab40f38274bd8035402b",
+    "r678_sha256_after_removing_r680_fields": "995526123ad254bf030841667a8ea50baf3dac9906c55b1a65c1d6815bd356ca",
+    "r678_sha256_before": "995526123ad254bf030841667a8ea50baf3dac9906c55b1a65c1d6815bd356ca",
+    "r680_augmented_sha256": "f067f0ae53d934f56719c9470dca5b0bd9c095da4d669e21775987bc6bc0e0b9",
     "removed_field": "slot.display_source_refs"
   },
   "round": "r680",

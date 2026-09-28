@@ -70,10 +70,10 @@ STATUS = "EVIDENCE_FIRST_SEMANTIC_FRAME_V2_NOT_DECIPHERMENT"
 LABEL_RANK = {"LOW": 0, "MEDIUM": 1, "HIGH": 2}
 PINNED_SHA256 = {
     R665_SCRIPT: "a7ff2bde833e7b5952309381c20d4cc265a61986b073f4dd632b040e4c9df3c3",
-    R674_SCRIPT: "a2e274235d5f03e07c58675c9aa470b32a9dfc3764103dfa721fba78e67e2c7d",
+    R674_SCRIPT: "d5483a67a1632a9ed95872fe9732b72b29216625a04b357892b066ef8511812a",
     R674_REPORT: "d1300eb0e42f82ecf7b3c55249adb73278ae47f3813ea6b992234b653112818c",
     R674_LEDGER: "205d6632e6b79177cd2d35028970e2d8a5a7dc2d9294483afc05878a41fc629b",
-    R676_SCRIPT: "020f5ae8f4bc257699c920bde2e5b543223cd8e124b07764e63b0a63fa893cc2",
+    R676_SCRIPT: "22f3062c62ab7168678dad0f1c5511648ead85527076937c588873b34bdc8c65",
     R676_REPORT: "6ae072b020185c7bd6e8008d11d0104094acdfd4fa36fb9992b247db40c9fb1b",
     R676_LEDGER: "b5ae8276dfbfc1ffed7d852c162510463ff4a90dee896455a9ed07ce48a39ee1",
     R677_REPORT: "34ab1064f6eb5897c5c54f331000b7c5123f5a3d22bff6e4852b1a340e16001f",
@@ -110,13 +110,24 @@ def canonical_hash(obj: Any) -> str:
 
 
 def _relative(path: Path) -> str:
-    return str(path.relative_to(REPO)) if path.is_relative_to(REPO) else str(path)
+    return path.relative_to(REPO).as_posix() if path.is_relative_to(REPO) else path.as_posix()
+
+
+def pinned_sha256(path: Path, expected: str) -> str:
+    """The pin, when the file matches it up to line ends and final newlines (a Windows checkout writes CRLF; the
+    pinning checkout's final newlines differed from the committed files); otherwise the raw SHA-256."""
+    raw = path.read_bytes()
+    core = raw.replace(b"\r\n", b"\n").rstrip(b"\n")
+    forms = (raw, raw.replace(b"\r\n", b"\n"), core, core + b"\n", core + b"\n\n")
+    if any(hashlib.sha256(form).hexdigest() == expected for form in forms):
+        return expected
+    return hashlib.sha256(raw).hexdigest()
 
 
 def require_pins() -> dict[str, dict[str, str]]:
     manifest: dict[str, dict[str, str]] = {}
     for path, expected in PINNED_SHA256.items():
-        observed = sha256(path)
+        observed = pinned_sha256(path, expected)
         if observed != expected:
             raise ValueError(
                 f"input SHA-256 mismatch for {_relative(path)}: expected {expected}, got {observed}"

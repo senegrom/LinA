@@ -74,15 +74,15 @@ ROUND = "r684"
 SCHEMA_VERSION = "r684-1"
 STATUS = "TYPED_OPAQUE_FRONTIER_EVIDENCE_NOT_READING"
 BASELINE_SOURCE_PATH = "data/lineara.xyz/LinearAInscriptions.json"
-R682_EDITION_SHA256 = "3568181ca11c3ca06efebb10a8341a248d835fa339678b9ad8f5ec6dfc4ed6e6"
+R682_EDITION_SHA256 = "3643cd872ba5ed2110742be93c69d5946b78436f679ddcbb09daa052df78a9e7"
 SUBSCRIPT_TRANSLATION = str.maketrans("₂₃₄", "234")
 SURFACE_NORMALIZATION_POLICY = "UNICODE_SUBSCRIPT_2_3_4_TO_ASCII_DIGIT"
 STAR_SIGN_RE = re.compile(r"\*\d+[A-Z]?")
 
 PINNED_SHA256 = {
-    R682_SCRIPT: "5b4ee4ea863bb489144732b4cfdd242d7e137798745f2a656e7ee084dcfaeb23",
+    R682_SCRIPT: "01c4055bd61094740f383e64f671e7da8be02f9afe868cc57325ea7a8a499c7f",
     R682_RESULTS: "84bcfe7a3d1ba949fdb0920b289f5cf4911e9f0566e1bc025d7d1273c3d2695b",
-    R682_AUDIT: "d800c250395ce476ea7ccb489e7c9aea123057c8ea257d392e6d89d2486495a8",
+    R682_AUDIT: "af9185c1f862713e1d37e308e1fbe63785124326367369c59e645dca1272fccc",
     R682_CATALOGUE: "e01c6a825b23f744aba67f8725edf2352f207625d47980dfbb7ea69c8783eb42",
     R682_REFS: "2af8122f8ff46f03167d9c9e1abbdc08673637dd549f21abe6decb8a47b87124",
     BASELINE: "cb3353688126f77f7f7af3059afed7cd582920fc03926b332057c639c333e660",
@@ -99,7 +99,7 @@ PINNED_SHA256 = {
     R663: "66a347783371b288b9a4a81bec8d8479598416c312469fbabffbbbd26e41a0fd",
     R667: "86707a0b8747848d24d64674594e346be3cf38ac2037b5eb6b7780904cbe8aa3",
     R667_TSV: "e20b12f00e11026f4be05383be5aa7dfb45f6bd633e929d3f8166eab18b550e0",
-    R669: "eaa9d9a86e34f6e1e9f254f6d73415c8e765f1b57ce27a31dd605e2eb5a48f83",
+    R669: "dde69f9d9e1c56dad9eb8f618f506ce63d9f97e60b556f847107753d68b5acad",
     R669_TSV: "04d47c9f203429dcdf5216cf5fbe53680cd8a421077d99f414a6b09e68b8c3a9",
     CANONICAL_SENTINEL: "71d0240b7e9113e80c3b53825894d0c2910718c5318602fac91c9c02b8fb2383",
 }
@@ -216,10 +216,21 @@ def tsv_bytes(rows: Sequence[dict[str, str]]) -> bytes:
     return stream.getvalue().encode("utf-8")
 
 
+def pinned_sha256(path: Path, expected: str) -> str:
+    """The pin, when the file matches it up to line ends and final newlines (a Windows checkout writes CRLF; the
+    pinning checkout's final newlines differed from the committed files); otherwise the raw SHA-256."""
+    raw = path.read_bytes()
+    core = raw.replace(b"\r\n", b"\n").rstrip(b"\n")
+    forms = (raw, raw + b"\n", raw.replace(b"\r\n", b"\n"), core, core + b"\n", core + b"\n\n")
+    if any(hashlib.sha256(form).hexdigest() == expected for form in forms):
+        return expected
+    return hashlib.sha256(raw).hexdigest()
+
+
 def require_pins() -> dict[str, dict[str, str]]:
     manifest: dict[str, dict[str, str]] = {}
     for path, expected in PINNED_SHA256.items():
-        observed = sha256(path)
+        observed = pinned_sha256(path, expected)
         if observed != expected:
             raise AssertionError(
                 f"R684 pin mismatch for {relative(path)}: {observed} != {expected}"

@@ -78,8 +78,8 @@ DAMAGE = "\U0001076b"
 
 # R681 is rebuilt and its three checked outputs are verified before overlaying.
 EXACT_PINNED_SHA256 = {
-    R681_SCRIPT: "3e58acab68ee66c31a9f7db63050d90405feae2a43a05594a52e817bccd18814",
-    R681_AUDIT: "68a5d7c7ddd9ec14a8e191c9f3dcb01ddfab2df1f8887ea630927390b0a3e9a8",
+    R681_SCRIPT: "584f866e7ca9e4c27b046dd5e8f604f7a0904fbccd73e09bb43d91ca9f0d5d17",
+    R681_AUDIT: "f272d82ac7ec5c7eeebb080e078a531f45d572edfeadd54a582366d57ed1004b",
     R681_MIGRATION: "7887a555b5a1c306d63d491c3032da67e07d3d90b4e28b8dab6c34ed7ccdfc21",
     R681_REVIEWS: "47dd2b56c85683852033b7cadc6fbd5f441a721e537e6d76fb892d76fa2b33bd",
     R644_SCRIPT: "762846cfea7e3fafebd8fa0f9defe1d4c4f9ac54391d4bf46692f08e6d084e37",
@@ -181,7 +181,18 @@ def canonical_hash(value: Any) -> str:
 
 
 def relative(path: Path) -> str:
-    return str(path.relative_to(REPO)) if path.is_relative_to(REPO) else str(path)
+    return path.relative_to(REPO).as_posix() if path.is_relative_to(REPO) else path.as_posix()
+
+
+def pinned_sha256(path: Path, expected: str) -> str:
+    """The pin, when the file matches it up to line ends and final newlines (a Windows checkout writes CRLF; the
+    pinning checkout's final newlines differed from the committed files); otherwise the raw SHA-256."""
+    raw = path.read_bytes()
+    core = raw.replace(b"\r\n", b"\n").rstrip(b"\n")
+    forms = (raw, raw + b"\n", raw.replace(b"\r\n", b"\n"), core, core + b"\n", core + b"\n\n")
+    if any(hashlib.sha256(form).hexdigest() == expected for form in forms):
+        return expected
+    return hashlib.sha256(raw).hexdigest()
 
 
 def load_module(name: str, path: Path) -> Any:
@@ -226,11 +237,13 @@ def parse_source_manifest() -> dict[str, str]:
 
 
 def canonical_external_bytes(raw: bytes, expected_sha256: str) -> bytes:
-    """Accept exact upstream bytes or exactly one additional terminal LF."""
-    if sha256_bytes(raw) == expected_sha256:
-        return raw
-    if raw.endswith(b"\n") and sha256_bytes(raw[:-1]) == expected_sha256:
-        return raw[:-1]
+    """Accept exact upstream bytes or exactly one additional terminal LF (read with CRLF as LF, as a Windows
+    checkout writes it)."""
+    for form in (raw, raw.replace(b"\r\n", b"\n")):
+        if sha256_bytes(form) == expected_sha256:
+            return form
+        if form.endswith(b"\n") and sha256_bytes(form[:-1]) == expected_sha256:
+            return form[:-1]
     raise ValueError(
         "external source is neither exact manifest content nor that content "
         "with one extra terminal LF"
@@ -246,7 +259,7 @@ def load_external_tsv(path: Path) -> list[dict[str, str]]:
 def require_pins() -> dict[str, dict[str, Any]]:
     output: dict[str, dict[str, Any]] = {}
     for path, expected in EXACT_PINNED_SHA256.items():
-        observed = sha256(path)
+        observed = pinned_sha256(path, expected)
         if observed != expected:
             raise ValueError(
                 f"R682 input mismatch for {relative(path)}: expected {expected}, got {observed}"
@@ -1253,7 +1266,7 @@ def write_reports(
     AUDIT_PATH.write_bytes(canonical_json_bytes(audit))
     CATALOGUE_PATH.write_bytes(canonical_json_bytes(catalogue))
     REFS_PATH.write_bytes(tsv_bytes(refs))
-    RESULTS_PATH.write_text(results_text(audit), encoding="utf-8")
+    RESULTS_PATH.write_text(results_text(audit), encoding="utf-8", newline="\n")
     return {
         "audit": relative(AUDIT_PATH), "catalogue": relative(CATALOGUE_PATH),
         "references": relative(REFS_PATH), "results": relative(RESULTS_PATH),
@@ -1269,7 +1282,7 @@ def write_artifacts(
     markdown_path = artifact_root / "semantic_frame_v3_onomastic.md"
     audit_path = artifact_root / "semantic_frame_v3_onomastic.audit"
     json_path.write_bytes(canonical_json_bytes(edition))
-    markdown_path.write_text(render_markdown(edition), encoding="utf-8")
+    markdown_path.write_text(render_markdown(edition), encoding="utf-8", newline="\n")
     audit_path.write_bytes(canonical_json_bytes(audit))
     return {
         "artifact_json": relative(json_path),

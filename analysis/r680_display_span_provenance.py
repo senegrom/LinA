@@ -59,8 +59,8 @@ BASELINE_PATH = "data/lineara.xyz/LinearAInscriptions.json"
 RAW_BASELINE = REPO / BASELINE_PATH
 
 PINNED_SHA256 = {
-    R678_SCRIPT: "415ac5d4f81e7964a79ca42ad74788f53b59bf27a9987b0e261c48f2a14f73b1",
-    R678_REPORT: "fb9201ac5b42783ffbf41a2783779ce749c085abb6d9e92cac18719ab04f6a05",
+    R678_SCRIPT: "b2e4421f2f6b1c7e001b53789017d1e4c633ee2347dc8ad93bc0e3f2e7a05e5b",
+    R678_REPORT: "fed4cbe7793c20d4c8988db212f2d5a812c8a7100218e4dd1fc84388e1a41859",
     R678_LEDGER: "fce05540af47f30e295d51f5636f54004175a7f85f70e06fe580da638aa2fbfa",
     R664_REPORT: "7311e5484c6654a0c33e4850308cbaa7646c8dcaafdb65163fa0dded185c63c5",
     RAW_BASELINE: "cb3353688126f77f7f7af3059afed7cd582920fc03926b332057c639c333e660",
@@ -159,13 +159,24 @@ def canonical_hash(value: Any) -> str:
 
 
 def _relative(path: Path) -> str:
-    return str(path.relative_to(REPO)) if path.is_relative_to(REPO) else str(path)
+    return path.relative_to(REPO).as_posix() if path.is_relative_to(REPO) else path.as_posix()
+
+
+def pinned_sha256(path: Path, expected: str) -> str:
+    """The pin, when the file matches it up to line ends and final newlines (a Windows checkout writes CRLF; the
+    pinning checkout's final newlines differed from the committed files); otherwise the raw SHA-256."""
+    raw = path.read_bytes()
+    core = raw.replace(b"\r\n", b"\n").rstrip(b"\n")
+    forms = (raw, raw.replace(b"\r\n", b"\n"), core, core + b"\n", core + b"\n\n")
+    if any(hashlib.sha256(form).hexdigest() == expected for form in forms):
+        return expected
+    return hashlib.sha256(raw).hexdigest()
 
 
 def require_pins() -> dict[str, dict[str, str]]:
     manifest: dict[str, dict[str, str]] = {}
     for path, expected in PINNED_SHA256.items():
-        observed = sha256(path)
+        observed = pinned_sha256(path, expected)
         if observed != expected:
             raise ValueError(
                 f"input SHA-256 mismatch for {_relative(path)}: "
@@ -946,7 +957,7 @@ def write_reports(
     ledger_path = report_root / "display_span_provenance.tsv"
     audit_path.write_bytes(canonical_json_bytes(audit))
     ledger_path.write_bytes(ledger_bytes(rows))
-    results_path.write_text(results_text(audit), encoding="utf-8")
+    results_path.write_text(results_text(audit), encoding="utf-8", newline="\n")
     return {
         "audit": _relative(audit_path),
         "ledger": _relative(ledger_path),

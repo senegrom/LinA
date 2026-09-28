@@ -1079,7 +1079,7 @@ def main() -> None:
     }
     inputs = {
         name: {
-            "path": str(path.relative_to(REPO)),
+            "path": path.relative_to(REPO).as_posix(),
             "sha256": sha256_file(path),
         }
         for name, path in files.items()
@@ -1212,8 +1212,8 @@ def main() -> None:
             ],
             "",
             "Outputs:",
-            f"  {OUT_JSON.relative_to(REPO)}",
-            f"  {OUT_TSV.relative_to(REPO)}",
+            f"  {OUT_JSON.relative_to(REPO).as_posix()}",
+            f"  {OUT_TSV.relative_to(REPO).as_posix()}",
         ]
     )
     OUT_TEXT.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")

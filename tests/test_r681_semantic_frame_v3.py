@@ -110,7 +110,7 @@ class R681SemanticFrameV3Tests(unittest.TestCase):
 
     def test_pins_and_checked_outputs_are_exact(self) -> None:
         for path, expected in R681.PINNED_SHA256.items():
-            self.assertEqual(R681.sha256(path), expected)
+            self.assertEqual(R681.pinned_sha256(path, expected), expected)
         self.assertEqual(AUDIT.read_bytes(), R681.canonical_json_bytes(self.audit))
         self.assertEqual(
             MIGRATION.read_bytes(),
