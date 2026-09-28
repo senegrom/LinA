@@ -44,3 +44,16 @@ experiments/linear_a_dialogue/PROMPT_CORPUS.md
 experiments/linear_a_dialogue/KEY_DO_NOT_SHOW.md
 experiments/linear_a_dialogue/MESSAGE_PURE.txt
 experiments/linear_a_dialogue/MESSAGE_INDEXED.txt
+
+# 3D models and RTI captures are never committed: INSCRIBE and other restricted sources stay local, and so does
+# anything derived from them (see tools/signreader/README.md, "Better sources")
+*.nxz
+*.nxs
+*.ply
+*.obj
+*.mtl
+*.glb
+*.gltf
+*.stl
+*.rti
+*.ptm
