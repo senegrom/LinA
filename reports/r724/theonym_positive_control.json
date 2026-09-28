@@ -1,0 +1,234 @@
+{
+ "round": "R724",
+ "post_hoc": true,
+ "power_bar": 0.8,
+ "inputs_sha256_lf": {
+  "analysis/r518_libation_theonym_tests.py": "8edd1f1f79bc2de7ce86cab831686e29cdbd5f7ed59c341368b5bfee6599da15",
+  "analysis/r518_libation_theonym_tests_results.txt": "8408af80e18e4e8ea545d9d644f297f0068124db7063a74f16ca961795e0a13f",
+  "analysis/r718_affiliation_null_controls.py": "51a586c57c541b403170b44805e86e2b96b37d42e689187a17fd9421be26a3f1"
+ },
+ "fidelity": {
+  "r518_candidates": 25,
+  "results_file_reproduced": true
+ },
+ "controls": [
+  {
+   "token": "DI-WE",
+   "classical": "dii",
+   "comparand": "di-i",
+   "gloss": "Zeus, dative Diwei (Classical dative Dii)",
+   "attestation": "PY Tn 316",
+   "reading": "di-we",
+   "syllables": 2,
+   "status": "READABLE",
+   "strict_match": false,
+   "loose_match": false,
+   "self_match": false,
+   "pc_strict_null": 0.00475,
+   "pool_strict_null": 0.065025,
+   "outcome": "FAIL",
+   "failed_gates": [
+    "strict_match",
+    "secure_signs",
+    "length>=3",
+    "pool_strict_null<0.05"
+   ],
+   "r518_verdict": "NULL",
+   "r518_why": "no match even at the loose skeleton level (the proposed comparand does not fit the transferred reading)"
+  },
+  {
+   "token": "E-RA",
+   "classical": "hera",
+   "comparand": "e-ra",
+   "gloss": "Hera",
+   "attestation": "PY Tn 316",
+   "reading": "e-ra",
+   "syllables": 2,
+   "status": "SECURE",
+   "strict_match": true,
+   "loose_match": true,
+   "self_match": true,
+   "pc_strict_null": 0.001,
+   "pool_strict_null": 0.065025,
+   "outcome": "FAIL",
+   "failed_gates": [
+    "external_non_circular",
+    "length>=3",
+    "pool_strict_null<0.05"
+   ],
+   "r518_verdict": "NULL",
+   "r518_why": "strict match but CIRCULAR -- comparand IS the token's own LB reading (self-match) (not external evidence; R421 anti-circularity rule)"
+  },
+  {
+   "token": "PO-SE-DA-O",
+   "classical": "poseidon",
+   "comparand": "po-se-do",
+   "gloss": "Poseidon, nominative Poseidaon",
+   "attestation": "PY Es 653",
+   "reading": "po-se-da-o",
+   "syllables": 4,
+   "status": "SECURE",
+   "strict_match": false,
+   "loose_match": false,
+   "self_match": false,
+   "pc_strict_null": 0.0,
+   "pool_strict_null": 5e-05,
+   "outcome": "FAIL",
+   "failed_gates": [
+    "strict_match"
+   ],
+   "r518_verdict": "NULL",
+   "r518_why": "no match even at the loose skeleton level (the proposed comparand does not fit the transferred reading)"
+  },
+  {
+   "token": "E-MA-A2",
+   "classical": "hermei",
+   "comparand": "e-me",
+   "gloss": "Hermes, dative Hermahai (Classical dative Hermei)",
+   "attestation": "PY Tn 316",
+   "reading": "e-ma-a2",
+   "syllables": 3,
+   "status": "READABLE",
+   "strict_match": false,
+   "loose_match": false,
+   "self_match": false,
+   "pc_strict_null": 0.00155,
+   "pool_strict_null": 0.006625,
+   "outcome": "FAIL",
+   "failed_gates": [
+    "strict_match",
+    "secure_signs"
+   ],
+   "r518_verdict": "NULL",
+   "r518_why": "no match even at the loose skeleton level (the proposed comparand does not fit the transferred reading)"
+  },
+  {
+   "token": "A-TA-NA-PO-TI-NI-JA",
+   "classical": "athenapotnia",
+   "comparand": "a-te-na-po-ti-ni-a",
+   "gloss": "Athana Potnia",
+   "attestation": "KN V 52",
+   "reading": "a-ta-na-po-ti-ni-ja",
+   "syllables": 7,
+   "status": "SECURE",
+   "strict_match": false,
+   "loose_match": false,
+   "self_match": false,
+   "pc_strict_null": 0.0,
+   "pool_strict_null": 0.0,
+   "outcome": "FAIL",
+   "failed_gates": [
+    "strict_match"
+   ],
+   "r518_verdict": "NULL",
+   "r518_why": "no match even at the loose skeleton level (the proposed comparand does not fit the transferred reading)"
+  },
+  {
+   "token": "E-RI-NU",
+   "classical": "erinus",
+   "comparand": "e-ri-nu",
+   "gloss": "Erinys",
+   "attestation": "KN Fp 1",
+   "reading": "e-ri-nu",
+   "syllables": 3,
+   "status": "SECURE",
+   "strict_match": true,
+   "loose_match": true,
+   "self_match": true,
+   "pc_strict_null": 2.5e-05,
+   "pool_strict_null": 0.006625,
+   "outcome": "FAIL",
+   "failed_gates": [
+    "external_non_circular"
+   ],
+   "r518_verdict": "NULL",
+   "r518_why": "strict match but CIRCULAR -- comparand IS the token's own LB reading (self-match) (not external evidence; R421 anti-circularity rule)"
+  },
+  {
+   "token": "A-TE-MI-TO",
+   "classical": "artemidos",
+   "comparand": "a-te-mi-do",
+   "gloss": "Artemis, genitive Artemitos (Classical genitive Artemidos)",
+   "attestation": "PY Es 650",
+   "reading": "a-te-mi-to",
+   "syllables": 4,
+   "status": "SECURE",
+   "strict_match": true,
+   "loose_match": true,
+   "self_match": false,
+   "pc_strict_null": 0.0,
+   "pool_strict_null": 5e-05,
+   "outcome": "PASS",
+   "failed_gates": [],
+   "r518_verdict": "SUPPORTED (SPECULATIVE)",
+   "r518_why": "beats the skeleton-match null on all gates"
+  },
+  {
+   "token": "E-RE-U-TI-JA",
+   "classical": "eileithuia",
+   "comparand": "e-re-tu-ja",
+   "gloss": "Eileithyia (Eleuthia)",
+   "attestation": "KN Gg 705",
+   "reading": "e-re-u-ti-ja",
+   "syllables": 5,
+   "status": "SECURE",
+   "strict_match": false,
+   "loose_match": false,
+   "self_match": false,
+   "pc_strict_null": 0.0,
+   "pool_strict_null": 0.0,
+   "outcome": "FAIL",
+   "failed_gates": [
+    "strict_match"
+   ],
+   "r518_verdict": "NULL",
+   "r518_why": "no match even at the loose skeleton level (the proposed comparand does not fit the transferred reading)"
+  },
+  {
+   "token": "PO-TI-NI-JA",
+   "classical": "potnia",
+   "comparand": "po-ti-ni-a",
+   "gloss": "Potnia",
+   "attestation": "PY Fr 1235",
+   "reading": "po-ti-ni-ja",
+   "syllables": 4,
+   "status": "SECURE",
+   "strict_match": false,
+   "loose_match": false,
+   "self_match": false,
+   "pc_strict_null": 0.0,
+   "pool_strict_null": 5e-05,
+   "outcome": "FAIL",
+   "failed_gates": [
+    "strict_match"
+   ],
+   "r518_verdict": "NULL",
+   "r518_why": "no match even at the loose skeleton level (the proposed comparand does not fit the transferred reading)"
+  }
+ ],
+ "not_readable": [
+  {
+   "token": "E-NU-WA-RI-JO",
+   "theonym": "Enyalios",
+   "sign": "JO"
+  },
+  {
+   "token": "PA-JA-WO-NE",
+   "theonym": "Paiawon",
+   "sign": "WO"
+  },
+  {
+   "token": "DI-WO-NU-SO",
+   "theonym": "Dionysos",
+   "sign": "WO"
+  },
+  {
+   "token": "I-PE-ME-DE-JA",
+   "theonym": "Iphimedeia",
+   "sign": "PE"
+  }
+ ],
+ "passed": 1,
+ "power": 0.1111111111111111,
+ "verdict": "UNPOWERED"
+}

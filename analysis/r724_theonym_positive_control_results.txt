@@ -1,0 +1,27 @@
+R724 -- R518's THEONYM TEST, POSITIVE-CONTROLLED (post hoc)
+==============================================================================
+
+CLAIM CEILING: this round is about the instrument R518, not about any Linear A word. It reads nothing.
+
+0. FIDELITY
+  R518's main() on its own 25 candidates renders its committed results file: True
+
+1. KNOWN THEONYMS PLANTED AS CANDIDATES (Linear B spelling ~ Classical form, spelled by R718's rule)
+  token                 comparand           n  strict self  outcome  gates failed
+  DI-WE                 di-i                2       N    N  FAIL     strict_match, secure_signs, length>=3, pool_strict_null<0.05
+  E-RA                  e-ra                2       Y    Y  FAIL     external_non_circular, length>=3, pool_strict_null<0.05
+  PO-SE-DA-O            po-se-do            4       N    N  FAIL     strict_match
+  E-MA-A2               e-me                3       N    N  FAIL     strict_match, secure_signs
+  A-TA-NA-PO-TI-NI-JA   a-te-na-po-ti-ni-a  7       N    N  FAIL     strict_match
+  E-RI-NU               e-ri-nu             3       Y    Y  FAIL     external_non_circular
+  A-TE-MI-TO            a-te-mi-do          4       Y    N  PASS     -
+  E-RE-U-TI-JA          e-re-tu-ja          5       N    N  FAIL     strict_match
+  PO-TI-NI-JA           po-ti-ni-a          4       N    N  FAIL     strict_match
+
+  not readable by R421's sign table, so not run: E-NU-WA-RI-JO Enyalios (JO); PA-JA-WO-NE Paiawon (WO); DI-WO-NU-SO Dionysos (WO); I-PE-ME-DE-JA Iphimedeia (PE)
+
+VERDICT
+  1 of 9 known theonyms pass R518's gates (power 0.11; bar 0.8): UNPOWERED
+  R518's negatives ('0 of 25 theonym/liturgical readings') are relabelled UNTESTED: the stack
+  rejects true theonym equations within one language, so its rejections of the libation words
+  carry no information about whether those readings are true.

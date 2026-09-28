@@ -144,7 +144,9 @@ programme's *policy* of removing value-semantic glosses (the 88 legacy glosses
 neutralised at R654) still stands — on the honest basis that they are
 unsupported speculation — but **not** on the basis that they were tested and
 failed. JA-SA-SA-RA-ME ≠ Asherah is a genuine no-match at five syllables and
-survives; the blanket "the r518 class fails" does not.
+survives; the blanket "the r518 class fails" does not. *(Withdrawn by R724,
+§21: the matcher gives the same no-match to six of nine true theonym
+equations, so this one is untested too.)*
 
 ### 2.2 The syllabary scaffold was assumed, never tested internally (R687)
 
@@ -241,7 +243,8 @@ plates, drawings) rather than re-typing the same 3,913 lines.
 **A. Retrofit positive controls to every negative** (R688 for the reading
 batteries; next: planted paradigms for R625–R628, planted theonym-like
 distributions for R518). Any instrument that fails its positive control has its
-negatives relabelled UNTESTED, not FAILED.
+negatives relabelled UNTESTED, not FAILED. *(Run: R723 and R724, §21. Both
+instruments fail their controls.)*
 
 **B. Series prediction for unvalued signs from alternation partners (R689,
 R691 — run; route closed).** R669's context-similarity method abstained on all
@@ -393,6 +396,7 @@ directory, never part of the frozen baseline) rather than a ban.
 2. R689/R691 and R690 are run: the alternation route to series values is
    closed (rho ≈ 1), and orthographic variation is favoured at 86% power for an
    LB-strength signature. The remaining compute-bound items are A, D and E.
+   *(A is run as R723/R724 (§21) and E as R720/R721 (§20); D remains.)*
 3. Declare R682 the provenance endpoint and stop provenance rounds until new
    data arrives.
 4. Test hygiene: tests must not regenerate tracked outputs; hash-compared
@@ -1052,6 +1056,31 @@ R721 does not confirm it: on the 70 smaller documents, silhouette overlap is at 
 features, now reported only, separate hands weakly (0.59). Neither measure holds across both samples, so the lead
 is withdrawn. Whether scribal hands are recoverable from these drawings at all remains open; these two
 representations, at these sample sizes, do not recover them.
+
+## 21. The remaining negatives, positive-controlled (R723, R724)
+
+Item A of §3 asked for positive controls on the negatives R688 left: the morphology gates of R625–R628 and the
+theonym test of R518. Both rounds were registered, in 666b318 and 668d0dd, before their controls ran. Both use real
+controls instead of the planned synthetic ones, because whether a planted signal is found depends on the strength
+its planter chooses.
+
+**R723** runs R625's and R627's gates, unchanged, on Linear B documents: Mycenaean Greek, an inflecting language, in
+the same syllabary and the same administrative genre. It uses 20 draws matched to Linear A's 1,305 word occurrences.
+In none of the draws does either gate pass anything. The Greek suffixes appended to complete words (-qe, -de, -phi,
+-si, -i) each have 15–20 types at this size, and R625's paradigm test gives them q of 0.90–0.97. With ten times the
+data, the full Linear B corpus, R625 promotes one of the five. The morphology negatives are therefore untested: the
+gates would have missed Greek. It also explains why -TE fails the same gate: at this size every real suffix fails
+it.
+
+**R724** plants nine Linear B theonyms into R518's own code. Their comparands are the Classical Greek forms, spelled
+by R718's rule, which is the easiest case of the situation R518 models. One passes (Artemis). Hera and the Erinys
+match exactly and are rejected as circular. The other six, Zeus, Poseidon, Hermes, Athana Potnia, Eileithyia and
+Potnia, get "no match even at the loose skeleton level", the verdict R518 gave JA-SA-SA-RA-ME against Asherah. That
+verdict therefore says nothing about the libation words. §2.1's "JA-SA-SA-RA-ME ≠ Asherah survives" is withdrawn:
+the identification is unsupported and untested, not refuted.
+
+This completes item A as §3 scoped it. Item D, Linear B reference values for the structural statistics, is the
+last compute-bound item.
 
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. Its claims are about instruments.*

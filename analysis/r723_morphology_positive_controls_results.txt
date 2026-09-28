@@ -1,0 +1,72 @@
+R723 -- THE MORPHOLOGY NEGATIVES, POSITIVE-CONTROLLED (post hoc)
+==============================================================================
+
+CLAIM CEILING: this round is about the instruments R625 and R627, not about Linear A. It names no
+morpheme, case, value or affiliation.
+
+0. FIDELITY (both instruments re-run on their own Linear A input)
+  corpus data/lineara.xyz/inscriptions.json: 1,662 documents with a word, 1,305 eligible occurrences, 932 types, 475 artifacts, 49 sites
+  R625: 54 endings, committed report reproduced: True; promotions: none
+  R627: 100 affixes, committed report reproduced: True; passes: none
+
+1. LINEAR B INPUT
+  linearb.xyz @ 84e0b00 LinearBInscriptions.js (local research copy, not committed)
+  sha256 5c19300f81cffb3b83b5c79b6a7b8f565b8e895ae3365f293cccac58990a6119
+  5,832 inscriptions (57 duplicate keys, last wins); 2,046 broken words dropped;
+  343 words with a short unvalued-sign number padded; 5,693 tokenised records
+  size target: Linear A's 1,305 eligible word occurrences; 20 draws
+
+  draw  docs  occ  types artifacts sites | R625 promotions            | R627 passes
+     0   395 1307    830       395     8 | -                          | -
+     1   356 1316    869       356    10 | -                          | -
+     2   320 1307    849       320     9 | -                          | -
+     3   315 1334    842       315     8 | -                          | -
+     4   345 1306    854       345     9 | -                          | -
+     5   400 1307    881       400    13 | -                          | -
+     6   463 1307    922       463    11 | -                          | -
+     7   359 1306    774       359     8 | -                          | -
+     8   370 1305    835       370    12 | -                          | -
+     9   354 1310    827       354     7 | -                          | -
+    10   405 1306    882       405    11 | -                          | -
+    11   359 1315    875       359     7 | -                          | -
+    12   337 1329    888       337     8 | -                          | -
+    13   387 1305    769       387    10 | -                          | -
+    14   383 1305    833       383    10 | -                          | -
+    15   387 1305    829       387     7 | -                          | -
+    16   382 1310    871       382    11 | -                          | -
+    17   386 1306    861       386    10 | -                          | -
+    18   351 1307    872       351     7 | -                          | -
+    19   327 1309    868       327     6 | -                          | -
+
+2. POWER AT LINEAR A'S SIZE (truth set: QE, DE, PI, SI, I)
+  R625 promotion gate: a truth-set suffix passes in 0/20 draws (power 0.00); anything passes in 0/20
+    passes by label: none
+  R627 productivity gate: a truth-set suffix passes in 0/20 draws (power 0.00); anything passes in 0/20
+    passes by label: none
+
+3. TRUTH-SET SUFFIXES IN THE DRAWS (medians over the draws that test them; gate = passes)
+  -QE  R625 tested in 20: types 20, q(paradigm) 0.902, q(final) 1, q(numeral) 1, gate 0
+       R627 tested in 20: held-out successes 4/18, q 1, gate 0
+  -DE  R625 tested in 20: types 17, q(paradigm) 0.961, q(final) 1, q(numeral) 1, gate 0
+       R627 tested in 20: held-out successes 5/15, q 1, gate 0
+  -PI  R625 tested in 20: types 16, q(paradigm) 0.956, q(final) 1, q(numeral) 1, gate 0
+       R627 tested in 20: held-out successes 5/14, q 1, gate 0
+  -SI  R625 tested in 20: types 18, q(paradigm) 0.929, q(final) 0.731, q(numeral) 1, gate 0
+       R627 tested in 20: held-out successes 5/15, q 1, gate 0
+  -I   R625 tested in 20: types 15, q(paradigm) 0.973, q(final) 0.999, q(numeral) 1, gate 0
+       R627 tested in 20: held-out successes 4/14, q 1, gate 0
+
+4. THE FULL LINEAR B CORPUS THROUGH R625 (about ten times Linear A's size)
+  13,147 occurrences, 5,019 types, 18 sites; 67 endings tested; promotions: I
+    -QE  types 138, q(paradigm) 0.00268, q(final) 1, q(numeral) 0.97, gate False
+    -DE  types 116, q(paradigm) 0.158, q(final) 1, q(numeral) 0.464, gate False
+    -PI  types 81, q(paradigm) 0.207, q(final) 1, q(numeral) 0.143, gate False
+    -SI  types 86, q(paradigm) 0.777, q(final) 0.0104, q(numeral) 0.0345, gate False
+    -I   types 109, q(paradigm) 0.0491, q(final) 0.412, q(numeral) 0.000713, gate True
+
+VERDICT
+  R625: UNPOWERED (power 0.00; bar 0.8)
+  R627: UNPOWERED (power 0.00; bar 0.8)
+  R626 inherits R625's verdict; R628 tested 0 of 0 (R688).
+  R625/R626 'no ending passes every morphology/function gate' -> UNTESTED: the gate misses Greek suffixes at Linear A's size.
+  R627 'no affix passes the held-out productivity gates' -> UNTESTED: the gate misses Greek suffixes at Linear A's size.

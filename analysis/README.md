@@ -257,6 +257,16 @@ R721, registered before its data existed (028199e), does not confirm the lead. O
 identified signs, silhouette overlap is at chance (AUC 0.516, p = 0.82). The deep features, reported only, reach
 0.592 there, the reverse of R720. Neither measure holds across both samples.
 
+R723 and R724 positive-control the last negatives R688 left uncontrolled. Both were registered (666b318, 668d0dd)
+before their controls ran.
+- R723 runs R625's and R627's gates, unchanged, on Linear B documents in 20 draws matched to Linear A's 1,305 word
+  occurrences. The documents come from linearb.xyz, a local research copy set in `LINA_LINEARB_JS` and never committed.
+  Neither gate passes anything in any draw, and the full Linear B corpus promotes one of five Greek suffixes. So
+  R625–R627's negatives are untested (R628 tested nothing).
+- R724 plants nine Linear B theonyms, with their Classical forms as comparands, into R518's own code. After R518 has
+  reproduced its results file, one of the nine passes. Six get the "no match even at the loose level" verdict its
+  Asherah comparison received, so R518's rejections carry no information.
+
 ## Cretan Hieroglyphic legacy guard
 
 The unnumbered `cretan_hieroglyphic*` scripts were deleted in the 2026-09-25 purge.

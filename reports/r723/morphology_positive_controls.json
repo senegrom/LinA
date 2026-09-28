@@ -1,0 +1,3281 @@
+{
+ "round": "R723",
+ "post_hoc": true,
+ "seed": 723,
+ "replicates": 20,
+ "power_bar": 0.8,
+ "truth_set": [
+  "QE",
+  "DE",
+  "PI",
+  "SI",
+  "I"
+ ],
+ "target_eligible_occurrences": 1305,
+ "instrument_sha256_lf": {
+  "analysis/r625_suffix_paradigm_network.py": "aff280a0866ecb74d9af16e12c6b1120d5dd39356b8492113c8f8036d2aa1bb9",
+  "analysis/r627_heldout_affix_productivity.py": "f09a22f9e6fe8253f4ecbdd38fdf8bea0d0c60da4690e2991d9315f28567342f"
+ },
+ "fidelity": {
+  "corpus": "data/lineara.xyz/inscriptions.json",
+  "linear_a": {
+   "documents": 1662,
+   "eligible_occurrences": 1305,
+   "eligible_types": 932,
+   "artifacts": 475,
+   "sites": 49
+  },
+  "r625_rows": 54,
+  "r625_reproduced": true,
+  "r625_promotions": [],
+  "r625_eligible_occurrences": 1305,
+  "r627_rows": 100,
+  "r627_reproduced": true,
+  "r627_productive": []
+ },
+ "linear_b": {
+  "source": "linearb.xyz @ 84e0b00 LinearBInscriptions.js (local research copy, not committed)",
+  "source_sha256": "5c19300f81cffb3b83b5c79b6a7b8f565b8e895ae3365f293cccac58990a6119",
+  "inscriptions": 5832,
+  "duplicate_keys_last_wins": 57,
+  "broken_words_dropped": 2046,
+  "two_digit_signs_padded": 343,
+  "tokenised_records": 5693
+ },
+ "draws": [
+  {
+   "replicate": 0,
+   "sample": {
+    "documents": 395,
+    "eligible_occurrences": 1307,
+    "eligible_types": 830,
+    "artifacts": 395,
+    "sites": 8
+   },
+   "r625": {
+    "eligible_occurrences": 1307,
+    "eligible_types": 830,
+    "endings_tested": 44,
+    "promotions": [],
+    "truth": {
+     "QE": {
+      "types": 12,
+      "occurrences": 31,
+      "sites": 3,
+      "bare_stems": 3,
+      "alternant_stems": 1,
+      "p_paradigm": 0.34830606775728973,
+      "q_paradigm": 0.9294498808282963,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999236486403782,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 5,
+      "folds_numeral_replicated": 0,
+      "promotion_gate": false
+     },
+     "DE": {
+      "types": 18,
+      "occurrences": 39,
+      "sites": 5,
+      "bare_stems": 3,
+      "alternant_stems": 4,
+      "p_paradigm": 0.6832126714931402,
+      "q_paradigm": 0.999920003199872,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9107363200472797,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 5,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "PI": {
+      "types": 22,
+      "occurrences": 27,
+      "sites": 4,
+      "bare_stems": 5,
+      "alternant_stems": 4,
+      "p_paradigm": 0.359105635774569,
+      "q_paradigm": 0.9294498808282963,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999236486403782,
+      "folds_evaluable": 4,
+      "folds_final_replicated": 3,
+      "folds_numeral_replicated": 4,
+      "promotion_gate": false
+     },
+     "SI": {
+      "types": 12,
+      "occurrences": 18,
+      "sites": 4,
+      "bare_stems": 1,
+      "alternant_stems": 7,
+      "p_paradigm": 0.04575816967321307,
+      "q_paradigm": 0.7157047051451274,
+      "q_final": 0.736045823526177,
+      "q_num_deplete": 0.9999236486403782,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 2,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "I": {
+      "types": 10,
+      "occurrences": 10,
+      "sites": 4,
+      "bare_stems": 0,
+      "alternant_stems": 2,
+      "p_paradigm": 0.9598016079356826,
+      "q_paradigm": 0.999920003199872,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999236486403782,
+      "folds_evaluable": 4,
+      "folds_final_replicated": 2,
+      "folds_numeral_replicated": 4,
+      "promotion_gate": false
+     }
+    }
+   },
+   "r627": {
+    "eligible_occurrences": 1307,
+    "eligible_types": 830,
+    "tests": 90,
+    "productive": [],
+    "truth": {
+     "QE": {
+      "types": 12,
+      "fold_trials": 11,
+      "fold_successes": 0,
+      "success_folds": 0,
+      "success_sites": 0,
+      "site_successes": 2,
+      "p_productivity": 1.0,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "DE": {
+      "types": 18,
+      "fold_trials": 15,
+      "fold_successes": 5,
+      "success_folds": 3,
+      "success_sites": 3,
+      "site_successes": 7,
+      "p_productivity": 0.7914641707165857,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "PI": {
+      "types": 22,
+      "fold_trials": 21,
+      "fold_successes": 6,
+      "success_folds": 4,
+      "success_sites": 3,
+      "site_successes": 5,
+      "p_productivity": 0.45465090698186034,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "SI": {
+      "types": 12,
+      "fold_trials": 9,
+      "fold_successes": 4,
+      "success_folds": 3,
+      "success_sites": 3,
+      "site_successes": 4,
+      "p_productivity": 0.127217455650887,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "I": {
+      "types": 10,
+      "fold_trials": 10,
+      "fold_successes": 2,
+      "success_folds": 2,
+      "success_sites": 1,
+      "site_successes": 2,
+      "p_productivity": 0.9093418131637367,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     }
+    }
+   }
+  },
+  {
+   "replicate": 1,
+   "sample": {
+    "documents": 356,
+    "eligible_occurrences": 1316,
+    "eligible_types": 869,
+    "artifacts": 356,
+    "sites": 10
+   },
+   "r625": {
+    "eligible_occurrences": 1316,
+    "eligible_types": 869,
+    "endings_tested": 40,
+    "promotions": [],
+    "truth": {
+     "QE": {
+      "types": 17,
+      "occurrences": 36,
+      "sites": 2,
+      "bare_stems": 4,
+      "alternant_stems": 4,
+      "p_paradigm": 0.06447742090316387,
+      "q_paradigm": 0.5226457608362333,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999997725578111,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 5,
+      "folds_numeral_replicated": 2,
+      "promotion_gate": false
+     },
+     "DE": {
+      "types": 17,
+      "occurrences": 25,
+      "sites": 4,
+      "bare_stems": 2,
+      "alternant_stems": 5,
+      "p_paradigm": 0.6124955001799928,
+      "q_paradigm": 0.9560232975296372,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999997725578111,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 1,
+      "folds_numeral_replicated": 3,
+      "promotion_gate": false
+     },
+     "PI": {
+      "types": 21,
+      "occurrences": 51,
+      "sites": 2,
+      "bare_stems": 3,
+      "alternant_stems": 3,
+      "p_paradigm": 0.562097516099356,
+      "q_paradigm": 0.9560232975296372,
+      "q_final": 1.0,
+      "q_num_deplete": 0.8124254823937537,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 4,
+      "promotion_gate": false
+     },
+     "SI": {
+      "types": 12,
+      "occurrences": 13,
+      "sites": 4,
+      "bare_stems": 0,
+      "alternant_stems": 5,
+      "p_paradigm": 0.45686172553097876,
+      "q_paradigm": 0.9214831406743731,
+      "q_final": 0.881089548609178,
+      "q_num_deplete": 0.9999997725578111,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 2,
+      "folds_numeral_replicated": 0,
+      "promotion_gate": false
+     },
+     "I": {
+      "types": 13,
+      "occurrences": 16,
+      "sites": 4,
+      "bare_stems": 3,
+      "alternant_stems": 4,
+      "p_paradigm": 0.07839686412543498,
+      "q_paradigm": 0.5226457608362333,
+      "q_final": 0.7494351098087237,
+      "q_num_deplete": 0.8124254823937537,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 3,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     }
+    }
+   },
+   "r627": {
+    "eligible_occurrences": 1316,
+    "eligible_types": 869,
+    "tests": 88,
+    "productive": [],
+    "truth": {
+     "QE": {
+      "types": 17,
+      "fold_trials": 15,
+      "fold_successes": 3,
+      "success_folds": 3,
+      "success_sites": 2,
+      "site_successes": 1,
+      "p_productivity": 0.29375412491750164,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "DE": {
+      "types": 17,
+      "fold_trials": 15,
+      "fold_successes": 5,
+      "success_folds": 4,
+      "success_sites": 2,
+      "site_successes": 4,
+      "p_productivity": 0.7393652126957461,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "PI": {
+      "types": 21,
+      "fold_trials": 17,
+      "fold_successes": 4,
+      "success_folds": 3,
+      "success_sites": 2,
+      "site_successes": 4,
+      "p_productivity": 0.6938661226775464,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "SI": {
+      "types": 12,
+      "fold_trials": 11,
+      "fold_successes": 3,
+      "success_folds": 2,
+      "success_sites": 2,
+      "site_successes": 2,
+      "p_productivity": 0.9120817583648327,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "I": {
+      "types": 13,
+      "fold_trials": 12,
+      "fold_successes": 6,
+      "success_folds": 3,
+      "success_sites": 3,
+      "site_successes": 4,
+      "p_productivity": 0.10237795244095119,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     }
+    }
+   }
+  },
+  {
+   "replicate": 2,
+   "sample": {
+    "documents": 320,
+    "eligible_occurrences": 1307,
+    "eligible_types": 849,
+    "artifacts": 320,
+    "sites": 9
+   },
+   "r625": {
+    "eligible_occurrences": 1307,
+    "eligible_types": 849,
+    "endings_tested": 39,
+    "promotions": [],
+    "truth": {
+     "QE": {
+      "types": 20,
+      "occurrences": 40,
+      "sites": 5,
+      "bare_stems": 5,
+      "alternant_stems": 6,
+      "p_paradigm": 0.042438302467901284,
+      "q_paradigm": 0.827546898124075,
+      "q_final": 1.0,
+      "q_num_deplete": 0.678090601014598,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "DE": {
+      "types": 17,
+      "occurrences": 35,
+      "sites": 4,
+      "bare_stems": 4,
+      "alternant_stems": 5,
+      "p_paradigm": 0.1331946722131115,
+      "q_paradigm": 0.8881764729410823,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999157100524706,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 2,
+      "promotion_gate": false
+     },
+     "PI": {
+      "types": 16,
+      "occurrences": 17,
+      "sites": 3,
+      "bare_stems": 2,
+      "alternant_stems": 4,
+      "p_paradigm": 0.6832126714931402,
+      "q_paradigm": 0.8881764729410823,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999157100524706,
+      "folds_evaluable": 3,
+      "folds_final_replicated": 0,
+      "folds_numeral_replicated": 3,
+      "promotion_gate": false
+     },
+     "SI": {
+      "types": 16,
+      "occurrences": 22,
+      "sites": 4,
+      "bare_stems": 2,
+      "alternant_stems": 5,
+      "p_paradigm": 0.24883004679812806,
+      "q_paradigm": 0.8881764729410823,
+      "q_final": 0.2846687830837391,
+      "q_num_deplete": 0.9999157100524706,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 5,
+      "folds_numeral_replicated": 2,
+      "promotion_gate": false
+     },
+     "I": {
+      "types": 12,
+      "occurrences": 14,
+      "sites": 3,
+      "bare_stems": 2,
+      "alternant_stems": 1,
+      "p_paradigm": 0.5731370745170193,
+      "q_paradigm": 0.8881764729410823,
+      "q_final": 0.6251604252986129,
+      "q_num_deplete": 0.9999157100524706,
+      "folds_evaluable": 4,
+      "folds_final_replicated": 2,
+      "folds_numeral_replicated": 1,
+      "promotion_gate": false
+     }
+    }
+   },
+   "r627": {
+    "eligible_occurrences": 1307,
+    "eligible_types": 849,
+    "tests": 91,
+    "productive": [],
+    "truth": {
+     "QE": {
+      "types": 20,
+      "fold_trials": 16,
+      "fold_successes": 6,
+      "success_folds": 2,
+      "success_sites": 4,
+      "site_successes": 9,
+      "p_productivity": 0.19481610367792643,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "DE": {
+      "types": 17,
+      "fold_trials": 14,
+      "fold_successes": 4,
+      "success_folds": 3,
+      "success_sites": 3,
+      "site_successes": 3,
+      "p_productivity": 0.44235115297694044,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "PI": {
+      "types": 16,
+      "fold_trials": 16,
+      "fold_successes": 5,
+      "success_folds": 3,
+      "success_sites": 2,
+      "site_successes": 3,
+      "p_productivity": 0.8225435491290174,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "SI": {
+      "types": 16,
+      "fold_trials": 13,
+      "fold_successes": 3,
+      "success_folds": 2,
+      "success_sites": 2,
+      "site_successes": 3,
+      "p_productivity": 0.5784084318313634,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "I": {
+      "types": 12,
+      "fold_trials": 12,
+      "fold_successes": 3,
+      "success_folds": 2,
+      "success_sites": 2,
+      "site_successes": 2,
+      "p_productivity": 0.2391352172956541,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     }
+    }
+   }
+  },
+  {
+   "replicate": 3,
+   "sample": {
+    "documents": 315,
+    "eligible_occurrences": 1334,
+    "eligible_types": 842,
+    "artifacts": 315,
+    "sites": 8
+   },
+   "r625": {
+    "eligible_occurrences": 1334,
+    "eligible_types": 842,
+    "endings_tested": 41,
+    "promotions": [],
+    "truth": {
+     "QE": {
+      "types": 13,
+      "occurrences": 13,
+      "sites": 3,
+      "bare_stems": 5,
+      "alternant_stems": 2,
+      "p_paradigm": 0.10823567057317707,
+      "q_paradigm": 0.6339517847857514,
+      "q_final": 0.8407316927335546,
+      "q_num_deplete": 0.9999356745873734,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 1,
+      "folds_numeral_replicated": 0,
+      "promotion_gate": false
+     },
+     "DE": {
+      "types": 16,
+      "occurrences": 42,
+      "sites": 3,
+      "bare_stems": 4,
+      "alternant_stems": 6,
+      "p_paradigm": 0.22463101475940964,
+      "q_paradigm": 0.9976400943962241,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999356745873734,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 3,
+      "promotion_gate": false
+     },
+     "PI": {
+      "types": 14,
+      "occurrences": 35,
+      "sites": 4,
+      "bare_stems": 1,
+      "alternant_stems": 7,
+      "p_paradigm": 0.43294268229270827,
+      "q_paradigm": 0.9976400943962241,
+      "q_final": 1.0,
+      "q_num_deplete": 0.2979937451125457,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 3,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "SI": {
+      "types": 18,
+      "occurrences": 23,
+      "sites": 3,
+      "bare_stems": 3,
+      "alternant_stems": 5,
+      "p_paradigm": 0.31778728850845966,
+      "q_paradigm": 0.9976400943962241,
+      "q_final": 0.5212471542370275,
+      "q_num_deplete": 0.9999356745873734,
+      "folds_evaluable": 4,
+      "folds_final_replicated": 3,
+      "folds_numeral_replicated": 0,
+      "promotion_gate": false
+     },
+     "I": {
+      "types": 6,
+      "occurrences": 6,
+      "sites": 2,
+      "bare_stems": 1,
+      "alternant_stems": 0,
+      "p_paradigm": 0.7222911083556658,
+      "q_paradigm": 0.9976400943962241,
+      "q_final": 0.24956461085280454,
+      "q_num_deplete": 0.9999356745873734,
+      "folds_evaluable": 4,
+      "folds_final_replicated": 3,
+      "folds_numeral_replicated": 0,
+      "promotion_gate": false
+     }
+    }
+   },
+   "r627": {
+    "eligible_occurrences": 1334,
+    "eligible_types": 842,
+    "tests": 89,
+    "productive": [],
+    "truth": {
+     "QE": {
+      "types": 13,
+      "fold_trials": 13,
+      "fold_successes": 5,
+      "success_folds": 3,
+      "success_sites": 3,
+      "site_successes": 2,
+      "p_productivity": 0.07933841323173536,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "DE": {
+      "types": 16,
+      "fold_trials": 15,
+      "fold_successes": 8,
+      "success_folds": 2,
+      "success_sites": 3,
+      "site_successes": 7,
+      "p_productivity": 0.16729665406691865,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "PI": {
+      "types": 14,
+      "fold_trials": 12,
+      "fold_successes": 6,
+      "success_folds": 3,
+      "success_sites": 3,
+      "site_successes": 7,
+      "p_productivity": 0.48361032779344415,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "SI": {
+      "types": 18,
+      "fold_trials": 15,
+      "fold_successes": 5,
+      "success_folds": 4,
+      "success_sites": 3,
+      "site_successes": 5,
+      "p_productivity": 0.7730045399092018,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "I": {
+      "types": 6,
+      "fold_trials": 6,
+      "fold_successes": 1,
+      "success_folds": 1,
+      "success_sites": 1,
+      "site_successes": 0,
+      "p_productivity": 0.6452870942581148,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     }
+    }
+   }
+  },
+  {
+   "replicate": 4,
+   "sample": {
+    "documents": 345,
+    "eligible_occurrences": 1306,
+    "eligible_types": 854,
+    "artifacts": 345,
+    "sites": 9
+   },
+   "r625": {
+    "eligible_occurrences": 1306,
+    "eligible_types": 854,
+    "endings_tested": 40,
+    "promotions": [],
+    "truth": {
+     "QE": {
+      "types": 13,
+      "occurrences": 26,
+      "sites": 3,
+      "bare_stems": 3,
+      "alternant_stems": 2,
+      "p_paradigm": 0.4653813847446102,
+      "q_paradigm": 0.907163713451462,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999986455174608,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 2,
+      "folds_numeral_replicated": 4,
+      "promotion_gate": false
+     },
+     "DE": {
+      "types": 15,
+      "occurrences": 38,
+      "sites": 3,
+      "bare_stems": 3,
+      "alternant_stems": 3,
+      "p_paradigm": 0.38242470301187953,
+      "q_paradigm": 0.907163713451462,
+      "q_final": 1.0,
+      "q_num_deplete": 0.4855873458876996,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "PI": {
+      "types": 10,
+      "occurrences": 19,
+      "sites": 2,
+      "bare_stems": 3,
+      "alternant_stems": 1,
+      "p_paradigm": 0.3189872405103796,
+      "q_paradigm": 0.907163713451462,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999986455174608,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "SI": {
+      "types": 22,
+      "occurrences": 25,
+      "sites": 4,
+      "bare_stems": 2,
+      "alternant_stems": 8,
+      "p_paradigm": 0.2154713811447542,
+      "q_paradigm": 0.8095676172953081,
+      "q_final": 0.9615895551662659,
+      "q_num_deplete": 0.9999986455174608,
+      "folds_evaluable": 4,
+      "folds_final_replicated": 1,
+      "folds_numeral_replicated": 4,
+      "promotion_gate": false
+     },
+     "I": {
+      "types": 18,
+      "occurrences": 21,
+      "sites": 4,
+      "bare_stems": 3,
+      "alternant_stems": 1,
+      "p_paradigm": 0.563217471301148,
+      "q_paradigm": 0.9633614655413784,
+      "q_final": 0.9615895551662659,
+      "q_num_deplete": 0.9999986455174608,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 2,
+      "folds_numeral_replicated": 4,
+      "promotion_gate": false
+     }
+    }
+   },
+   "r627": {
+    "eligible_occurrences": 1306,
+    "eligible_types": 854,
+    "tests": 90,
+    "productive": [],
+    "truth": {
+     "QE": {
+      "types": 13,
+      "fold_trials": 12,
+      "fold_successes": 3,
+      "success_folds": 2,
+      "success_sites": 1,
+      "site_successes": 2,
+      "p_productivity": 0.6832063358732825,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "DE": {
+      "types": 15,
+      "fold_trials": 12,
+      "fold_successes": 4,
+      "success_folds": 2,
+      "success_sites": 2,
+      "site_successes": 5,
+      "p_productivity": 0.372252554948901,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "PI": {
+      "types": 10,
+      "fold_trials": 9,
+      "fold_successes": 3,
+      "success_folds": 3,
+      "success_sites": 2,
+      "site_successes": 2,
+      "p_productivity": 0.15589688206235874,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "SI": {
+      "types": 22,
+      "fold_trials": 21,
+      "fold_successes": 8,
+      "success_folds": 3,
+      "success_sites": 4,
+      "site_successes": 6,
+      "p_productivity": 0.14795704085918282,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "I": {
+      "types": 18,
+      "fold_trials": 18,
+      "fold_successes": 2,
+      "success_folds": 2,
+      "success_sites": 2,
+      "site_successes": 1,
+      "p_productivity": 0.991740165196696,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     }
+    }
+   }
+  },
+  {
+   "replicate": 5,
+   "sample": {
+    "documents": 400,
+    "eligible_occurrences": 1307,
+    "eligible_types": 881,
+    "artifacts": 400,
+    "sites": 13
+   },
+   "r625": {
+    "eligible_occurrences": 1307,
+    "eligible_types": 881,
+    "endings_tested": 43,
+    "promotions": [],
+    "truth": {
+     "QE": {
+      "types": 22,
+      "occurrences": 43,
+      "sites": 3,
+      "bare_stems": 5,
+      "alternant_stems": 6,
+      "p_paradigm": 0.33358665653373865,
+      "q_paradigm": 0.9024580193262858,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9997960118198727,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 5,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "DE": {
+      "types": 22,
+      "occurrences": 31,
+      "sites": 3,
+      "bare_stems": 2,
+      "alternant_stems": 5,
+      "p_paradigm": 0.7973681052757889,
+      "q_paradigm": 0.9607726802039029,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9997960118198727,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 3,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "PI": {
+      "types": 20,
+      "occurrences": 29,
+      "sites": 2,
+      "bare_stems": 2,
+      "alternant_stems": 5,
+      "p_paradigm": 0.46118155273789047,
+      "q_paradigm": 0.9100808381457846,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9997960118198727,
+      "folds_evaluable": 4,
+      "folds_final_replicated": 2,
+      "folds_numeral_replicated": 0,
+      "promotion_gate": false
+     },
+     "SI": {
+      "types": 18,
+      "occurrences": 21,
+      "sites": 3,
+      "bare_stems": 2,
+      "alternant_stems": 7,
+      "p_paradigm": 0.17731290748370065,
+      "q_paradigm": 0.847161669088792,
+      "q_final": 0.42223649392584645,
+      "q_num_deplete": 0.9997960118198727,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "I": {
+      "types": 19,
+      "occurrences": 24,
+      "sites": 3,
+      "bare_stems": 2,
+      "alternant_stems": 4,
+      "p_paradigm": 0.35370585176592934,
+      "q_paradigm": 0.9024580193262858,
+      "q_final": 0.27904279083540645,
+      "q_num_deplete": 0.9997960118198727,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 4,
+      "promotion_gate": false
+     }
+    }
+   },
+   "r627": {
+    "eligible_occurrences": 1307,
+    "eligible_types": 881,
+    "tests": 95,
+    "productive": [],
+    "truth": {
+     "QE": {
+      "types": 22,
+      "fold_trials": 20,
+      "fold_successes": 5,
+      "success_folds": 4,
+      "success_sites": 3,
+      "site_successes": 5,
+      "p_productivity": 0.9361212775744485,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "DE": {
+      "types": 22,
+      "fold_trials": 20,
+      "fold_successes": 6,
+      "success_folds": 4,
+      "success_sites": 3,
+      "site_successes": 7,
+      "p_productivity": 0.758284834303314,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "PI": {
+      "types": 20,
+      "fold_trials": 19,
+      "fold_successes": 4,
+      "success_folds": 2,
+      "success_sites": 2,
+      "site_successes": 3,
+      "p_productivity": 0.6148277034459311,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "SI": {
+      "types": 18,
+      "fold_trials": 16,
+      "fold_successes": 7,
+      "success_folds": 5,
+      "success_sites": 3,
+      "site_successes": 4,
+      "p_productivity": 0.14447711045779085,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "I": {
+      "types": 19,
+      "fold_trials": 17,
+      "fold_successes": 5,
+      "success_folds": 4,
+      "success_sites": 2,
+      "site_successes": 4,
+      "p_productivity": 0.1998360032799344,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     }
+    }
+   }
+  },
+  {
+   "replicate": 6,
+   "sample": {
+    "documents": 463,
+    "eligible_occurrences": 1307,
+    "eligible_types": 922,
+    "artifacts": 463,
+    "sites": 11
+   },
+   "r625": {
+    "eligible_occurrences": 1307,
+    "eligible_types": 922,
+    "endings_tested": 43,
+    "promotions": [],
+    "truth": {
+     "QE": {
+      "types": 21,
+      "occurrences": 31,
+      "sites": 2,
+      "bare_stems": 6,
+      "alternant_stems": 4,
+      "p_paradigm": 0.06739730410783569,
+      "q_paradigm": 0.7314007439702411,
+      "q_final": 1.0,
+      "q_num_deplete": 0.7678375112602169,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 4,
+      "promotion_gate": false
+     },
+     "DE": {
+      "types": 11,
+      "occurrences": 27,
+      "sites": 4,
+      "bare_stems": 2,
+      "alternant_stems": 1,
+      "p_paradigm": 0.7102115915363385,
+      "q_paradigm": 0.9978000879964802,
+      "q_final": 1.0,
+      "q_num_deplete": 0.7678375112602169,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 1,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "PI": {
+      "types": 7,
+      "occurrences": 16,
+      "sites": 2,
+      "bare_stems": 0,
+      "alternant_stems": 3,
+      "p_paradigm": 0.29854805807767687,
+      "q_paradigm": 0.9538536105614599,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999999876692247,
+      "folds_evaluable": 4,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 0,
+      "promotion_gate": false
+     },
+     "SI": {
+      "types": 11,
+      "occurrences": 14,
+      "sites": 3,
+      "bare_stems": 2,
+      "alternant_stems": 4,
+      "p_paradigm": 0.3337466501339946,
+      "q_paradigm": 0.9538536105614599,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9323672958924857,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 3,
+      "folds_numeral_replicated": 2,
+      "promotion_gate": false
+     },
+     "I": {
+      "types": 17,
+      "occurrences": 17,
+      "sites": 5,
+      "bare_stems": 2,
+      "alternant_stems": 3,
+      "p_paradigm": 0.6514939402423903,
+      "q_paradigm": 0.9978000879964802,
+      "q_final": 1.0,
+      "q_num_deplete": 0.7678375112602169,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 3,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     }
+    }
+   },
+   "r627": {
+    "eligible_occurrences": 1307,
+    "eligible_types": 922,
+    "tests": 90,
+    "productive": [],
+    "truth": {
+     "QE": {
+      "types": 21,
+      "fold_trials": 19,
+      "fold_successes": 6,
+      "success_folds": 3,
+      "success_sites": 2,
+      "site_successes": 2,
+      "p_productivity": 0.06901861962760744,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "DE": {
+      "types": 11,
+      "fold_trials": 7,
+      "fold_successes": 1,
+      "success_folds": 1,
+      "success_sites": 1,
+      "site_successes": 3,
+      "p_productivity": 1.0,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "PI": {
+      "types": 7,
+      "fold_trials": 6,
+      "fold_successes": 2,
+      "success_folds": 2,
+      "success_sites": 1,
+      "site_successes": 3,
+      "p_productivity": 0.4902701945961081,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "SI": {
+      "types": 11,
+      "fold_trials": 9,
+      "fold_successes": 4,
+      "success_folds": 3,
+      "success_sites": 3,
+      "site_successes": 3,
+      "p_productivity": 0.882442351152977,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "I": {
+      "types": 17,
+      "fold_trials": 17,
+      "fold_successes": 5,
+      "success_folds": 4,
+      "success_sites": 4,
+      "site_successes": 5,
+      "p_productivity": 0.23319533609327814,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     }
+    }
+   }
+  },
+  {
+   "replicate": 7,
+   "sample": {
+    "documents": 359,
+    "eligible_occurrences": 1306,
+    "eligible_types": 774,
+    "artifacts": 359,
+    "sites": 8
+   },
+   "r625": {
+    "eligible_occurrences": 1306,
+    "eligible_types": 774,
+    "endings_tested": 40,
+    "promotions": [],
+    "truth": {
+     "QE": {
+      "types": 21,
+      "occurrences": 38,
+      "sites": 4,
+      "bare_stems": 4,
+      "alternant_stems": 3,
+      "p_paradigm": 0.312827486900524,
+      "q_paradigm": 0.9914680335863488,
+      "q_final": 0.9999429357371632,
+      "q_num_deplete": 0.9401910264185543,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 3,
+      "folds_numeral_replicated": 4,
+      "promotion_gate": false
+     },
+     "DE": {
+      "types": 14,
+      "occurrences": 49,
+      "sites": 4,
+      "bare_stems": 2,
+      "alternant_stems": 3,
+      "p_paradigm": 0.8490060397584097,
+      "q_paradigm": 0.9914680335863488,
+      "q_final": 0.9999429357371632,
+      "q_num_deplete": 0.9401910264185543,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 2,
+      "folds_numeral_replicated": 3,
+      "promotion_gate": false
+     },
+     "PI": {
+      "types": 13,
+      "occurrences": 26,
+      "sites": 2,
+      "bare_stems": 3,
+      "alternant_stems": 3,
+      "p_paradigm": 0.32302707891684335,
+      "q_paradigm": 0.9914680335863488,
+      "q_final": 0.9999429357371632,
+      "q_num_deplete": 0.9401910264185543,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "SI": {
+      "types": 18,
+      "occurrences": 22,
+      "sites": 3,
+      "bare_stems": 3,
+      "alternant_stems": 7,
+      "p_paradigm": 0.08107675692972281,
+      "q_paradigm": 0.6486140554377825,
+      "q_final": 0.2849405170955318,
+      "q_num_deplete": 0.9401910264185543,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 5,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "I": {
+      "types": 22,
+      "occurrences": 22,
+      "sites": 4,
+      "bare_stems": 3,
+      "alternant_stems": 4,
+      "p_paradigm": 0.38334466621335145,
+      "q_paradigm": 0.9914680335863488,
+      "q_final": 0.6313233491116201,
+      "q_num_deplete": 0.9401910264185543,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 3,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     }
+    }
+   },
+   "r627": {
+    "eligible_occurrences": 1306,
+    "eligible_types": 774,
+    "tests": 89,
+    "productive": [],
+    "truth": {
+     "QE": {
+      "types": 21,
+      "fold_trials": 20,
+      "fold_successes": 4,
+      "success_folds": 3,
+      "success_sites": 3,
+      "site_successes": 4,
+      "p_productivity": 0.40501189976200475,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "DE": {
+      "types": 14,
+      "fold_trials": 11,
+      "fold_successes": 2,
+      "success_folds": 2,
+      "success_sites": 2,
+      "site_successes": 4,
+      "p_productivity": 0.9966200675986481,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "PI": {
+      "types": 13,
+      "fold_trials": 12,
+      "fold_successes": 5,
+      "success_folds": 3,
+      "success_sites": 2,
+      "site_successes": 4,
+      "p_productivity": 0.1513769724605508,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "SI": {
+      "types": 18,
+      "fold_trials": 17,
+      "fold_successes": 7,
+      "success_folds": 3,
+      "success_sites": 3,
+      "site_successes": 5,
+      "p_productivity": 0.20815583688326234,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "I": {
+      "types": 22,
+      "fold_trials": 22,
+      "fold_successes": 7,
+      "success_folds": 3,
+      "success_sites": 3,
+      "site_successes": 5,
+      "p_productivity": 0.10535789284214316,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     }
+    }
+   }
+  },
+  {
+   "replicate": 8,
+   "sample": {
+    "documents": 370,
+    "eligible_occurrences": 1305,
+    "eligible_types": 835,
+    "artifacts": 370,
+    "sites": 12
+   },
+   "r625": {
+    "eligible_occurrences": 1305,
+    "eligible_types": 835,
+    "endings_tested": 40,
+    "promotions": [],
+    "truth": {
+     "QE": {
+      "types": 21,
+      "occurrences": 27,
+      "sites": 3,
+      "bare_stems": 3,
+      "alternant_stems": 4,
+      "p_paradigm": 0.5008199672013119,
+      "q_paradigm": 0.9892804287828486,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999997039936049,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 5,
+      "folds_numeral_replicated": 3,
+      "promotion_gate": false
+     },
+     "DE": {
+      "types": 17,
+      "occurrences": 32,
+      "sites": 3,
+      "bare_stems": 4,
+      "alternant_stems": 3,
+      "p_paradigm": 0.6077356905723771,
+      "q_paradigm": 0.9892804287828486,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999997039936049,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 1,
+      "folds_numeral_replicated": 2,
+      "promotion_gate": false
+     },
+     "PI": {
+      "types": 14,
+      "occurrences": 18,
+      "sites": 2,
+      "bare_stems": 0,
+      "alternant_stems": 3,
+      "p_paradigm": 0.9892804287828487,
+      "q_paradigm": 0.9892804287828486,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999997039936049,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 2,
+      "promotion_gate": false
+     },
+     "SI": {
+      "types": 22,
+      "occurrences": 26,
+      "sites": 3,
+      "bare_stems": 3,
+      "alternant_stems": 4,
+      "p_paradigm": 0.65629374825007,
+      "q_paradigm": 0.9892804287828486,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9537839692360699,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 2,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "I": {
+      "types": 17,
+      "occurrences": 20,
+      "sites": 3,
+      "bare_stems": 3,
+      "alternant_stems": 3,
+      "p_paradigm": 0.3172673093076277,
+      "q_paradigm": 0.9892804287828486,
+      "q_final": 0.5824884935595873,
+      "q_num_deplete": 0.9999997039936049,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     }
+    }
+   },
+   "r627": {
+    "eligible_occurrences": 1305,
+    "eligible_types": 835,
+    "tests": 89,
+    "productive": [],
+    "truth": {
+     "QE": {
+      "types": 21,
+      "fold_trials": 20,
+      "fold_successes": 5,
+      "success_folds": 3,
+      "success_sites": 2,
+      "site_successes": 5,
+      "p_productivity": 0.506829863402732,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "DE": {
+      "types": 17,
+      "fold_trials": 15,
+      "fold_successes": 4,
+      "success_folds": 3,
+      "success_sites": 2,
+      "site_successes": 5,
+      "p_productivity": 0.9812003759924801,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "PI": {
+      "types": 14,
+      "fold_trials": 12,
+      "fold_successes": 2,
+      "success_folds": 2,
+      "success_sites": 1,
+      "site_successes": 2,
+      "p_productivity": 0.9941201175976481,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "SI": {
+      "types": 22,
+      "fold_trials": 19,
+      "fold_successes": 5,
+      "success_folds": 4,
+      "success_sites": 2,
+      "site_successes": 1,
+      "p_productivity": 0.7119057618847623,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "I": {
+      "types": 17,
+      "fold_trials": 15,
+      "fold_successes": 4,
+      "success_folds": 3,
+      "success_sites": 2,
+      "site_successes": 3,
+      "p_productivity": 0.3641527169456611,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     }
+    }
+   }
+  },
+  {
+   "replicate": 9,
+   "sample": {
+    "documents": 354,
+    "eligible_occurrences": 1310,
+    "eligible_types": 827,
+    "artifacts": 354,
+    "sites": 7
+   },
+   "r625": {
+    "eligible_occurrences": 1310,
+    "eligible_types": 827,
+    "endings_tested": 43,
+    "promotions": [],
+    "truth": {
+     "QE": {
+      "types": 24,
+      "occurrences": 38,
+      "sites": 3,
+      "bare_stems": 6,
+      "alternant_stems": 4,
+      "p_paradigm": 0.15267389304427822,
+      "q_paradigm": 0.7789855072463768,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999966252382397,
+      "folds_evaluable": 4,
+      "folds_final_replicated": 3,
+      "folds_numeral_replicated": 0,
+      "promotion_gate": false
+     },
+     "DE": {
+      "types": 18,
+      "occurrences": 44,
+      "sites": 3,
+      "bare_stems": 5,
+      "alternant_stems": 4,
+      "p_paradigm": 0.30078796848126077,
+      "q_paradigm": 0.8622588429796142,
+      "q_final": 1.0,
+      "q_num_deplete": 0.21731956709288028,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 3,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "PI": {
+      "types": 22,
+      "occurrences": 35,
+      "sites": 2,
+      "bare_stems": 2,
+      "alternant_stems": 6,
+      "p_paradigm": 0.7312107515699372,
+      "q_paradigm": 0.9749143367598629,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999966252382397,
+      "folds_evaluable": 4,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 1,
+      "promotion_gate": false
+     },
+     "SI": {
+      "types": 18,
+      "occurrences": 23,
+      "sites": 3,
+      "bare_stems": 3,
+      "alternant_stems": 7,
+      "p_paradigm": 0.1579536818527259,
+      "q_paradigm": 0.7789855072463768,
+      "q_final": 0.5870470697319289,
+      "q_num_deplete": 0.6131163464872668,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 3,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "I": {
+      "types": 21,
+      "occurrences": 37,
+      "sites": 3,
+      "bare_stems": 1,
+      "alternant_stems": 5,
+      "p_paradigm": 0.813727450901964,
+      "q_paradigm": 0.9749143367598629,
+      "q_final": 1.0,
+      "q_num_deplete": 0.2564907934953835,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     }
+    }
+   },
+   "r627": {
+    "eligible_occurrences": 1310,
+    "eligible_types": 827,
+    "tests": 93,
+    "productive": [],
+    "truth": {
+     "QE": {
+      "types": 24,
+      "fold_trials": 22,
+      "fold_successes": 2,
+      "success_folds": 2,
+      "success_sites": 2,
+      "site_successes": 3,
+      "p_productivity": 0.9545009099818004,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "DE": {
+      "types": 18,
+      "fold_trials": 16,
+      "fold_successes": 4,
+      "success_folds": 3,
+      "success_sites": 2,
+      "site_successes": 6,
+      "p_productivity": 0.9418411631767365,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "PI": {
+      "types": 22,
+      "fold_trials": 19,
+      "fold_successes": 5,
+      "success_folds": 3,
+      "success_sites": 2,
+      "site_successes": 6,
+      "p_productivity": 0.8266034679306414,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "SI": {
+      "types": 18,
+      "fold_trials": 15,
+      "fold_successes": 6,
+      "success_folds": 4,
+      "success_sites": 3,
+      "site_successes": 6,
+      "p_productivity": 0.23089538209235816,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "I": {
+      "types": 21,
+      "fold_trials": 19,
+      "fold_successes": 6,
+      "success_folds": 5,
+      "success_sites": 3,
+      "site_successes": 5,
+      "p_productivity": 0.4601907961840763,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     }
+    }
+   }
+  },
+  {
+   "replicate": 10,
+   "sample": {
+    "documents": 405,
+    "eligible_occurrences": 1306,
+    "eligible_types": 882,
+    "artifacts": 405,
+    "sites": 11
+   },
+   "r625": {
+    "eligible_occurrences": 1306,
+    "eligible_types": 882,
+    "endings_tested": 44,
+    "promotions": [],
+    "truth": {
+     "QE": {
+      "types": 19,
+      "occurrences": 34,
+      "sites": 3,
+      "bare_stems": 3,
+      "alternant_stems": 3,
+      "p_paradigm": 0.4474221031158754,
+      "q_paradigm": 0.927347521483756,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999999999052278,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 0,
+      "promotion_gate": false
+     },
+     "DE": {
+      "types": 16,
+      "occurrences": 35,
+      "sites": 3,
+      "bare_stems": 2,
+      "alternant_stems": 6,
+      "p_paradigm": 0.3622255109795608,
+      "q_paradigm": 0.927347521483756,
+      "q_final": 1.0,
+      "q_num_deplete": 0.8564852715680088,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "PI": {
+      "types": 7,
+      "occurrences": 11,
+      "sites": 3,
+      "bare_stems": 0,
+      "alternant_stems": 1,
+      "p_paradigm": 0.9982400703971841,
+      "q_paradigm": 0.9982400703971841,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999999999052278,
+      "folds_evaluable": 3,
+      "folds_final_replicated": 3,
+      "folds_numeral_replicated": 3,
+      "promotion_gate": false
+     },
+     "SI": {
+      "types": 15,
+      "occurrences": 17,
+      "sites": 4,
+      "bare_stems": 1,
+      "alternant_stems": 4,
+      "p_paradigm": 0.6119755209791609,
+      "q_paradigm": 0.9285145835545888,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999999999052278,
+      "folds_evaluable": 4,
+      "folds_final_replicated": 1,
+      "folds_numeral_replicated": 4,
+      "promotion_gate": false
+     },
+     "I": {
+      "types": 17,
+      "occurrences": 20,
+      "sites": 4,
+      "bare_stems": 4,
+      "alternant_stems": 2,
+      "p_paradigm": 0.18383264669413224,
+      "q_paradigm": 0.927347521483756,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999999999052278,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 1,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     }
+    }
+   },
+   "r627": {
+    "eligible_occurrences": 1306,
+    "eligible_types": 882,
+    "tests": 96,
+    "productive": [],
+    "truth": {
+     "QE": {
+      "types": 19,
+      "fold_trials": 18,
+      "fold_successes": 2,
+      "success_folds": 2,
+      "success_sites": 2,
+      "site_successes": 4,
+      "p_productivity": 0.9630607387852242,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "DE": {
+      "types": 16,
+      "fold_trials": 12,
+      "fold_successes": 4,
+      "success_folds": 3,
+      "success_sites": 3,
+      "site_successes": 6,
+      "p_productivity": 0.7812243755124898,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "PI": {
+      "types": 7,
+      "fold_trials": 6,
+      "fold_successes": 0,
+      "success_folds": 0,
+      "success_sites": 0,
+      "site_successes": 1,
+      "p_productivity": 1.0,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "SI": {
+      "types": 15,
+      "fold_trials": 13,
+      "fold_successes": 4,
+      "success_folds": 3,
+      "success_sites": 3,
+      "site_successes": 4,
+      "p_productivity": 0.38047239055218895,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "I": {
+      "types": 17,
+      "fold_trials": 17,
+      "fold_successes": 4,
+      "success_folds": 2,
+      "success_sites": 3,
+      "site_successes": 2,
+      "p_productivity": 0.7332853342933141,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     }
+    }
+   }
+  },
+  {
+   "replicate": 11,
+   "sample": {
+    "documents": 359,
+    "eligible_occurrences": 1315,
+    "eligible_types": 875,
+    "artifacts": 359,
+    "sites": 7
+   },
+   "r625": {
+    "eligible_occurrences": 1315,
+    "eligible_types": 875,
+    "endings_tested": 39,
+    "promotions": [],
+    "truth": {
+     "QE": {
+      "types": 22,
+      "occurrences": 33,
+      "sites": 2,
+      "bare_stems": 4,
+      "alternant_stems": 3,
+      "p_paradigm": 0.39442422303107877,
+      "q_paradigm": 0.9583216671333147,
+      "q_final": 0.9992201128814466,
+      "q_num_deplete": 0.9063353292584365,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 3,
+      "folds_numeral_replicated": 3,
+      "promotion_gate": false
+     },
+     "DE": {
+      "types": 26,
+      "occurrences": 50,
+      "sites": 3,
+      "bare_stems": 9,
+      "alternant_stems": 7,
+      "p_paradigm": 0.013719451221951121,
+      "q_paradigm": 0.24283028678852847,
+      "q_final": 0.9992201128814466,
+      "q_num_deplete": 0.9999992936037987,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 5,
+      "folds_numeral_replicated": 0,
+      "promotion_gate": false
+     },
+     "PI": {
+      "types": 18,
+      "occurrences": 30,
+      "sites": 2,
+      "bare_stems": 3,
+      "alternant_stems": 3,
+      "p_paradigm": 0.39266429342826287,
+      "q_paradigm": 0.9583216671333147,
+      "q_final": 0.9992201128814466,
+      "q_num_deplete": 0.9999992936037987,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 5,
+      "folds_numeral_replicated": 0,
+      "promotion_gate": false
+     },
+     "SI": {
+      "types": 20,
+      "occurrences": 25,
+      "sites": 4,
+      "bare_stems": 1,
+      "alternant_stems": 5,
+      "p_paradigm": 0.7866485340586377,
+      "q_paradigm": 0.9583216671333147,
+      "q_final": 0.717820132942568,
+      "q_num_deplete": 0.7643309797331522,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 4,
+      "promotion_gate": false
+     },
+     "I": {
+      "types": 11,
+      "occurrences": 13,
+      "sites": 3,
+      "bare_stems": 3,
+      "alternant_stems": 2,
+      "p_paradigm": 0.1451541938322467,
+      "q_paradigm": 0.9435022599096036,
+      "q_final": 0.9992201128814466,
+      "q_num_deplete": 0.7643309797331522,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     }
+    }
+   },
+   "r627": {
+    "eligible_occurrences": 1315,
+    "eligible_types": 875,
+    "tests": 88,
+    "productive": [],
+    "truth": {
+     "QE": {
+      "types": 22,
+      "fold_trials": 20,
+      "fold_successes": 3,
+      "success_folds": 3,
+      "success_sites": 2,
+      "site_successes": 1,
+      "p_productivity": 0.6920261594768105,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "DE": {
+      "types": 26,
+      "fold_trials": 24,
+      "fold_successes": 13,
+      "success_folds": 5,
+      "success_sites": 3,
+      "site_successes": 8,
+      "p_productivity": 0.0024599508009839803,
+      "q_productivity": 0.21647567048659028,
+      "productivity_gate": false
+     },
+     "PI": {
+      "types": 18,
+      "fold_trials": 14,
+      "fold_successes": 4,
+      "success_folds": 3,
+      "success_sites": 1,
+      "site_successes": 1,
+      "p_productivity": 0.5113297734045319,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "SI": {
+      "types": 20,
+      "fold_trials": 19,
+      "fold_successes": 6,
+      "success_folds": 5,
+      "success_sites": 3,
+      "site_successes": 5,
+      "p_productivity": 0.5401891962160756,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "I": {
+      "types": 11,
+      "fold_trials": 9,
+      "fold_successes": 3,
+      "success_folds": 3,
+      "success_sites": 2,
+      "site_successes": 1,
+      "p_productivity": 0.40785184296314075,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     }
+    }
+   }
+  },
+  {
+   "replicate": 12,
+   "sample": {
+    "documents": 337,
+    "eligible_occurrences": 1329,
+    "eligible_types": 888,
+    "artifacts": 337,
+    "sites": 8
+   },
+   "r625": {
+    "eligible_occurrences": 1329,
+    "eligible_types": 888,
+    "endings_tested": 42,
+    "promotions": [],
+    "truth": {
+     "QE": {
+      "types": 38,
+      "occurrences": 52,
+      "sites": 4,
+      "bare_stems": 5,
+      "alternant_stems": 5,
+      "p_paradigm": 0.4338226470941162,
+      "q_paradigm": 0.9387464501419943,
+      "q_final": 0.9996471081356171,
+      "q_num_deplete": 0.9997458502481651,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 0,
+      "promotion_gate": false
+     },
+     "DE": {
+      "types": 23,
+      "occurrences": 42,
+      "sites": 4,
+      "bare_stems": 6,
+      "alternant_stems": 2,
+      "p_paradigm": 0.7330106795728171,
+      "q_paradigm": 1.0,
+      "q_final": 0.9996471081356171,
+      "q_num_deplete": 0.12498773108630061,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 5,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "PI": {
+      "types": 22,
+      "occurrences": 43,
+      "sites": 3,
+      "bare_stems": 1,
+      "alternant_stems": 10,
+      "p_paradigm": 0.5043798248070077,
+      "q_paradigm": 0.9527410207939507,
+      "q_final": 0.9996471081356171,
+      "q_num_deplete": 0.12498773108630061,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 3,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "SI": {
+      "types": 13,
+      "occurrences": 27,
+      "sites": 4,
+      "bare_stems": 1,
+      "alternant_stems": 6,
+      "p_paradigm": 0.17259309627614897,
+      "q_paradigm": 0.7256109755609775,
+      "q_final": 0.8290583775047975,
+      "q_num_deplete": 0.45872601559983767,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "I": {
+      "types": 15,
+      "occurrences": 20,
+      "sites": 3,
+      "bare_stems": 2,
+      "alternant_stems": 4,
+      "p_paradigm": 0.32438702451901924,
+      "q_paradigm": 0.9082836686532539,
+      "q_final": 0.26295847577214504,
+      "q_num_deplete": 0.7411869918860737,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     }
+    }
+   },
+   "r627": {
+    "eligible_occurrences": 1329,
+    "eligible_types": 888,
+    "tests": 91,
+    "productive": [],
+    "truth": {
+     "QE": {
+      "types": 38,
+      "fold_trials": 36,
+      "fold_successes": 3,
+      "success_folds": 3,
+      "success_sites": 2,
+      "site_successes": 4,
+      "p_productivity": 0.7979240415191696,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "DE": {
+      "types": 23,
+      "fold_trials": 22,
+      "fold_successes": 5,
+      "success_folds": 3,
+      "success_sites": 3,
+      "site_successes": 5,
+      "p_productivity": 0.8915021699566009,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "PI": {
+      "types": 22,
+      "fold_trials": 20,
+      "fold_successes": 9,
+      "success_folds": 5,
+      "success_sites": 2,
+      "site_successes": 8,
+      "p_productivity": 0.4027319453610928,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "SI": {
+      "types": 13,
+      "fold_trials": 8,
+      "fold_successes": 3,
+      "success_folds": 3,
+      "success_sites": 2,
+      "site_successes": 4,
+      "p_productivity": 0.635227295454091,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "I": {
+      "types": 15,
+      "fold_trials": 14,
+      "fold_successes": 5,
+      "success_folds": 3,
+      "success_sites": 3,
+      "site_successes": 4,
+      "p_productivity": 0.19203615927681447,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     }
+    }
+   }
+  },
+  {
+   "replicate": 13,
+   "sample": {
+    "documents": 387,
+    "eligible_occurrences": 1305,
+    "eligible_types": 769,
+    "artifacts": 387,
+    "sites": 10
+   },
+   "r625": {
+    "eligible_occurrences": 1305,
+    "eligible_types": 769,
+    "endings_tested": 38,
+    "promotions": [],
+    "truth": {
+     "QE": {
+      "types": 13,
+      "occurrences": 31,
+      "sites": 3,
+      "bare_stems": 3,
+      "alternant_stems": 4,
+      "p_paradigm": 0.027998880044798207,
+      "q_paradigm": 0.5172859752276575,
+      "q_final": 1.0,
+      "q_num_deplete": 0.999999999998167,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 3,
+      "folds_numeral_replicated": 0,
+      "promotion_gate": false
+     },
+     "DE": {
+      "types": 17,
+      "occurrences": 32,
+      "sites": 4,
+      "bare_stems": 2,
+      "alternant_stems": 5,
+      "p_paradigm": 0.7451301947922083,
+      "q_paradigm": 0.9494553551191286,
+      "q_final": 1.0,
+      "q_num_deplete": 0.999999999998167,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 3,
+      "folds_numeral_replicated": 0,
+      "promotion_gate": false
+     },
+     "PI": {
+      "types": 16,
+      "occurrences": 27,
+      "sites": 4,
+      "bare_stems": 5,
+      "alternant_stems": 4,
+      "p_paradigm": 0.040838366465341384,
+      "q_paradigm": 0.5172859752276575,
+      "q_final": 1.0,
+      "q_num_deplete": 0.999999999998167,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 4,
+      "promotion_gate": false
+     },
+     "SI": {
+      "types": 9,
+      "occurrences": 10,
+      "sites": 3,
+      "bare_stems": 1,
+      "alternant_stems": 4,
+      "p_paradigm": 0.3110675572977081,
+      "q_paradigm": 0.9494553551191286,
+      "q_final": 0.8095727285718938,
+      "q_num_deplete": 0.999999999998167,
+      "folds_evaluable": 4,
+      "folds_final_replicated": 2,
+      "folds_numeral_replicated": 0,
+      "promotion_gate": false
+     },
+     "I": {
+      "types": 16,
+      "occurrences": 32,
+      "sites": 4,
+      "bare_stems": 2,
+      "alternant_stems": 2,
+      "p_paradigm": 0.7848486060557578,
+      "q_paradigm": 0.9620724848425418,
+      "q_final": 1.0,
+      "q_num_deplete": 0.518510250666561,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 1,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     }
+    }
+   },
+   "r627": {
+    "eligible_occurrences": 1305,
+    "eligible_types": 769,
+    "tests": 89,
+    "productive": [],
+    "truth": {
+     "QE": {
+      "types": 13,
+      "fold_trials": 11,
+      "fold_successes": 3,
+      "success_folds": 2,
+      "success_sites": 2,
+      "site_successes": 3,
+      "p_productivity": 0.1639167216655667,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "DE": {
+      "types": 17,
+      "fold_trials": 15,
+      "fold_successes": 4,
+      "success_folds": 3,
+      "success_sites": 3,
+      "site_successes": 5,
+      "p_productivity": 0.994080118397632,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "PI": {
+      "types": 16,
+      "fold_trials": 12,
+      "fold_successes": 4,
+      "success_folds": 3,
+      "success_sites": 3,
+      "site_successes": 5,
+      "p_productivity": 0.5773884522309554,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "SI": {
+      "types": 9,
+      "fold_trials": 8,
+      "fold_successes": 3,
+      "success_folds": 2,
+      "success_sites": 1,
+      "site_successes": 2,
+      "p_productivity": 0.4898302033959321,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "I": {
+      "types": 16,
+      "fold_trials": 15,
+      "fold_successes": 4,
+      "success_folds": 3,
+      "success_sites": 3,
+      "site_successes": 3,
+      "p_productivity": 0.42261154776904464,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     }
+    }
+   }
+  },
+  {
+   "replicate": 14,
+   "sample": {
+    "documents": 383,
+    "eligible_occurrences": 1305,
+    "eligible_types": 833,
+    "artifacts": 383,
+    "sites": 10
+   },
+   "r625": {
+    "eligible_occurrences": 1305,
+    "eligible_types": 833,
+    "endings_tested": 42,
+    "promotions": [],
+    "truth": {
+     "QE": {
+      "types": 21,
+      "occurrences": 31,
+      "sites": 4,
+      "bare_stems": 2,
+      "alternant_stems": 6,
+      "p_paradigm": 0.1939522419103236,
+      "q_paradigm": 0.9442902283908644,
+      "q_final": 0.9978836080652204,
+      "q_num_deplete": 0.9999996281146233,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 3,
+      "folds_numeral_replicated": 3,
+      "promotion_gate": false
+     },
+     "DE": {
+      "types": 11,
+      "occurrences": 25,
+      "sites": 3,
+      "bare_stems": 3,
+      "alternant_stems": 1,
+      "p_paradigm": 0.2221511139554418,
+      "q_paradigm": 0.9442902283908644,
+      "q_final": 0.9978836080652204,
+      "q_num_deplete": 0.9999996281146233,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 0,
+      "promotion_gate": false
+     },
+     "PI": {
+      "types": 20,
+      "occurrences": 35,
+      "sites": 3,
+      "bare_stems": 1,
+      "alternant_stems": 7,
+      "p_paradigm": 0.5035798568057278,
+      "q_paradigm": 0.9900130824035333,
+      "q_final": 0.9978836080652204,
+      "q_num_deplete": 0.9999996281146233,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 3,
+      "folds_numeral_replicated": 4,
+      "promotion_gate": false
+     },
+     "SI": {
+      "types": 19,
+      "occurrences": 21,
+      "sites": 3,
+      "bare_stems": 0,
+      "alternant_stems": 8,
+      "p_paradigm": 0.28290868365265387,
+      "q_paradigm": 0.9900130824035333,
+      "q_final": 0.7312541370291693,
+      "q_num_deplete": 0.9999996281146233,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 1,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "I": {
+      "types": 10,
+      "occurrences": 10,
+      "sites": 3,
+      "bare_stems": 2,
+      "alternant_stems": 2,
+      "p_paradigm": 0.156153753849846,
+      "q_paradigm": 0.9442902283908644,
+      "q_final": 0.7312541370291693,
+      "q_num_deplete": 0.9999996281146233,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 1,
+      "folds_numeral_replicated": 0,
+      "promotion_gate": false
+     }
+    }
+   },
+   "r627": {
+    "eligible_occurrences": 1305,
+    "eligible_types": 833,
+    "tests": 87,
+    "productive": [],
+    "truth": {
+     "QE": {
+      "types": 21,
+      "fold_trials": 20,
+      "fold_successes": 5,
+      "success_folds": 4,
+      "success_sites": 3,
+      "site_successes": 5,
+      "p_productivity": 0.500769984600308,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "DE": {
+      "types": 11,
+      "fold_trials": 7,
+      "fold_successes": 0,
+      "success_folds": 0,
+      "success_sites": 0,
+      "site_successes": 2,
+      "p_productivity": 1.0,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "PI": {
+      "types": 20,
+      "fold_trials": 17,
+      "fold_successes": 6,
+      "success_folds": 5,
+      "success_sites": 3,
+      "site_successes": 6,
+      "p_productivity": 0.5652486950260994,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "SI": {
+      "types": 19,
+      "fold_trials": 19,
+      "fold_successes": 8,
+      "success_folds": 4,
+      "success_sites": 3,
+      "site_successes": 6,
+      "p_productivity": 0.15259694806103877,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "I": {
+      "types": 10,
+      "fold_trials": 10,
+      "fold_successes": 4,
+      "success_folds": 4,
+      "success_sites": 2,
+      "site_successes": 1,
+      "p_productivity": 0.03027939441211176,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     }
+    }
+   }
+  },
+  {
+   "replicate": 15,
+   "sample": {
+    "documents": 387,
+    "eligible_occurrences": 1305,
+    "eligible_types": 829,
+    "artifacts": 387,
+    "sites": 7
+   },
+   "r625": {
+    "eligible_occurrences": 1305,
+    "eligible_types": 829,
+    "endings_tested": 40,
+    "promotions": [],
+    "truth": {
+     "QE": {
+      "types": 15,
+      "occurrences": 20,
+      "sites": 2,
+      "bare_stems": 4,
+      "alternant_stems": 3,
+      "p_paradigm": 0.16155353785848567,
+      "q_paradigm": 0.7807687692492301,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999999586746894,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 3,
+      "folds_numeral_replicated": 3,
+      "promotion_gate": false
+     },
+     "DE": {
+      "types": 23,
+      "occurrences": 28,
+      "sites": 4,
+      "bare_stems": 3,
+      "alternant_stems": 4,
+      "p_paradigm": 0.8222871085156593,
+      "q_paradigm": 1.0,
+      "q_final": 1.0,
+      "q_num_deplete": 0.8748836362602537,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 2,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "PI": {
+      "types": 14,
+      "occurrences": 21,
+      "sites": 3,
+      "bare_stems": 4,
+      "alternant_stems": 5,
+      "p_paradigm": 0.0671973121075157,
+      "q_paradigm": 0.3979269400652546,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999999586746894,
+      "folds_evaluable": 4,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 4,
+      "promotion_gate": false
+     },
+     "SI": {
+      "types": 21,
+      "occurrences": 26,
+      "sites": 3,
+      "bare_stems": 1,
+      "alternant_stems": 5,
+      "p_paradigm": 0.8105275788968441,
+      "q_paradigm": 1.0,
+      "q_final": 0.3076365076778926,
+      "q_num_deplete": 0.8748836362602537,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 3,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "I": {
+      "types": 13,
+      "occurrences": 15,
+      "sites": 3,
+      "bare_stems": 1,
+      "alternant_stems": 2,
+      "p_paradigm": 0.8219271229150834,
+      "q_paradigm": 1.0,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999999586746894,
+      "folds_evaluable": 4,
+      "folds_final_replicated": 2,
+      "folds_numeral_replicated": 4,
+      "promotion_gate": false
+     }
+    }
+   },
+   "r627": {
+    "eligible_occurrences": 1305,
+    "eligible_types": 829,
+    "tests": 89,
+    "productive": [],
+    "truth": {
+     "QE": {
+      "types": 15,
+      "fold_trials": 14,
+      "fold_successes": 4,
+      "success_folds": 3,
+      "success_sites": 2,
+      "site_successes": 4,
+      "p_productivity": 0.38613227735445294,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "DE": {
+      "types": 23,
+      "fold_trials": 22,
+      "fold_successes": 6,
+      "success_folds": 3,
+      "success_sites": 3,
+      "site_successes": 5,
+      "p_productivity": 0.7224855502889942,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "PI": {
+      "types": 14,
+      "fold_trials": 12,
+      "fold_successes": 5,
+      "success_folds": 3,
+      "success_sites": 1,
+      "site_successes": 4,
+      "p_productivity": 0.2592748145037099,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "SI": {
+      "types": 21,
+      "fold_trials": 18,
+      "fold_successes": 5,
+      "success_folds": 3,
+      "success_sites": 3,
+      "site_successes": 4,
+      "p_productivity": 0.8469830603387932,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "I": {
+      "types": 13,
+      "fold_trials": 11,
+      "fold_successes": 3,
+      "success_folds": 2,
+      "success_sites": 2,
+      "site_successes": 2,
+      "p_productivity": 0.6387472250554989,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     }
+    }
+   }
+  },
+  {
+   "replicate": 16,
+   "sample": {
+    "documents": 382,
+    "eligible_occurrences": 1310,
+    "eligible_types": 871,
+    "artifacts": 382,
+    "sites": 11
+   },
+   "r625": {
+    "eligible_occurrences": 1310,
+    "eligible_types": 871,
+    "endings_tested": 45,
+    "promotions": [],
+    "truth": {
+     "QE": {
+      "types": 20,
+      "occurrences": 39,
+      "sites": 2,
+      "bare_stems": 3,
+      "alternant_stems": 4,
+      "p_paradigm": 0.2906683732650694,
+      "q_paradigm": 0.970675458695938,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999954788857386,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 4,
+      "promotion_gate": false
+     },
+     "DE": {
+      "types": 19,
+      "occurrences": 41,
+      "sites": 4,
+      "bare_stems": 4,
+      "alternant_stems": 6,
+      "p_paradigm": 0.22707091716331346,
+      "q_paradigm": 0.970675458695938,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999954788857386,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 0,
+      "promotion_gate": false
+     },
+     "PI": {
+      "types": 22,
+      "occurrences": 31,
+      "sites": 3,
+      "bare_stems": 3,
+      "alternant_stems": 5,
+      "p_paradigm": 0.7244510219591216,
+      "q_paradigm": 0.9725210991560338,
+      "q_final": 0.9605095361709479,
+      "q_num_deplete": 0.9999954788857386,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 1,
+      "folds_numeral_replicated": 1,
+      "promotion_gate": false
+     },
+     "SI": {
+      "types": 15,
+      "occurrences": 19,
+      "sites": 4,
+      "bare_stems": 2,
+      "alternant_stems": 9,
+      "p_paradigm": 0.008159673613055477,
+      "q_paradigm": 0.3671853125874965,
+      "q_final": 0.6507732227783208,
+      "q_num_deplete": 0.9999954788857386,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 3,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "I": {
+      "types": 9,
+      "occurrences": 10,
+      "sites": 3,
+      "bare_stems": 1,
+      "alternant_stems": 2,
+      "p_paradigm": 0.7311707531698732,
+      "q_paradigm": 0.9725210991560338,
+      "q_final": 0.6507732227783208,
+      "q_num_deplete": 0.9999954788857386,
+      "folds_evaluable": 4,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 4,
+      "promotion_gate": false
+     }
+    }
+   },
+   "r627": {
+    "eligible_occurrences": 1310,
+    "eligible_types": 871,
+    "tests": 90,
+    "productive": [],
+    "truth": {
+     "QE": {
+      "types": 20,
+      "fold_trials": 18,
+      "fold_successes": 4,
+      "success_folds": 3,
+      "success_sites": 2,
+      "site_successes": 3,
+      "p_productivity": 0.6522669546609068,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "DE": {
+      "types": 19,
+      "fold_trials": 16,
+      "fold_successes": 5,
+      "success_folds": 3,
+      "success_sites": 2,
+      "site_successes": 6,
+      "p_productivity": 0.759864802703946,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "PI": {
+      "types": 22,
+      "fold_trials": 20,
+      "fold_successes": 6,
+      "success_folds": 3,
+      "success_sites": 3,
+      "site_successes": 4,
+      "p_productivity": 0.8237835243295134,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "SI": {
+      "types": 15,
+      "fold_trials": 13,
+      "fold_successes": 8,
+      "success_folds": 5,
+      "success_sites": 3,
+      "site_successes": 5,
+      "p_productivity": 0.06771864562708746,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "I": {
+      "types": 9,
+      "fold_trials": 8,
+      "fold_successes": 2,
+      "success_folds": 2,
+      "success_sites": 2,
+      "site_successes": 2,
+      "p_productivity": 0.8935621287574248,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     }
+    }
+   }
+  },
+  {
+   "replicate": 17,
+   "sample": {
+    "documents": 386,
+    "eligible_occurrences": 1306,
+    "eligible_types": 861,
+    "artifacts": 386,
+    "sites": 10
+   },
+   "r625": {
+    "eligible_occurrences": 1306,
+    "eligible_types": 861,
+    "endings_tested": 42,
+    "promotions": [],
+    "truth": {
+     "QE": {
+      "types": 23,
+      "occurrences": 35,
+      "sites": 3,
+      "bare_stems": 5,
+      "alternant_stems": 5,
+      "p_paradigm": 0.09023639054437822,
+      "q_paradigm": 0.7466101355945762,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999999925607577,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 5,
+      "folds_numeral_replicated": 1,
+      "promotion_gate": false
+     },
+     "DE": {
+      "types": 22,
+      "occurrences": 46,
+      "sites": 4,
+      "bare_stems": 2,
+      "alternant_stems": 7,
+      "p_paradigm": 0.6180152793888245,
+      "q_paradigm": 0.9874529156764764,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999999925607577,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 0,
+      "promotion_gate": false
+     },
+     "PI": {
+      "types": 9,
+      "occurrences": 15,
+      "sites": 3,
+      "bare_stems": 1,
+      "alternant_stems": 3,
+      "p_paradigm": 0.3419463221471141,
+      "q_paradigm": 0.9874529156764764,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999999925607577,
+      "folds_evaluable": 4,
+      "folds_final_replicated": 3,
+      "folds_numeral_replicated": 4,
+      "promotion_gate": false
+     },
+     "SI": {
+      "types": 14,
+      "occurrences": 18,
+      "sites": 4,
+      "bare_stems": 0,
+      "alternant_stems": 1,
+      "p_paradigm": 0.999920003199872,
+      "q_paradigm": 1.0,
+      "q_final": 0.4539198471444561,
+      "q_num_deplete": 0.9999999925607577,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 5,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "I": {
+      "types": 11,
+      "occurrences": 16,
+      "sites": 3,
+      "bare_stems": 2,
+      "alternant_stems": 1,
+      "p_paradigm": 0.5862965481380745,
+      "q_paradigm": 0.9874529156764764,
+      "q_final": 1.0,
+      "q_num_deplete": 0.9999999925607577,
+      "folds_evaluable": 4,
+      "folds_final_replicated": 3,
+      "folds_numeral_replicated": 4,
+      "promotion_gate": false
+     }
+    }
+   },
+   "r627": {
+    "eligible_occurrences": 1306,
+    "eligible_types": 861,
+    "tests": 91,
+    "productive": [],
+    "truth": {
+     "QE": {
+      "types": 23,
+      "fold_trials": 22,
+      "fold_successes": 5,
+      "success_folds": 3,
+      "success_sites": 3,
+      "site_successes": 5,
+      "p_productivity": 0.25645487090258196,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "DE": {
+      "types": 22,
+      "fold_trials": 18,
+      "fold_successes": 6,
+      "success_folds": 2,
+      "success_sites": 3,
+      "site_successes": 8,
+      "p_productivity": 0.5332293354132918,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "PI": {
+      "types": 9,
+      "fold_trials": 8,
+      "fold_successes": 3,
+      "success_folds": 2,
+      "success_sites": 3,
+      "site_successes": 3,
+      "p_productivity": 0.10373792524149517,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "SI": {
+      "types": 14,
+      "fold_trials": 12,
+      "fold_successes": 2,
+      "success_folds": 2,
+      "success_sites": 2,
+      "site_successes": 2,
+      "p_productivity": 0.9544009119817604,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "I": {
+      "types": 11,
+      "fold_trials": 9,
+      "fold_successes": 3,
+      "success_folds": 1,
+      "success_sites": 2,
+      "site_successes": 2,
+      "p_productivity": 0.40527189456210877,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     }
+    }
+   }
+  },
+  {
+   "replicate": 18,
+   "sample": {
+    "documents": 351,
+    "eligible_occurrences": 1307,
+    "eligible_types": 872,
+    "artifacts": 351,
+    "sites": 7
+   },
+   "r625": {
+    "eligible_occurrences": 1307,
+    "eligible_types": 872,
+    "endings_tested": 39,
+    "promotions": [],
+    "truth": {
+     "QE": {
+      "types": 15,
+      "occurrences": 36,
+      "sites": 2,
+      "bare_stems": 5,
+      "alternant_stems": 4,
+      "p_paradigm": 0.07299708011679533,
+      "q_paradigm": 0.8345666173353065,
+      "q_final": 0.9999867904361205,
+      "q_num_deplete": 0.9299548786266925,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 1,
+      "folds_numeral_replicated": 3,
+      "promotion_gate": false
+     },
+     "DE": {
+      "types": 16,
+      "occurrences": 26,
+      "sites": 4,
+      "bare_stems": 5,
+      "alternant_stems": 6,
+      "p_paradigm": 0.1497940082396704,
+      "q_paradigm": 0.8345666173353065,
+      "q_final": 0.8928602693841983,
+      "q_num_deplete": 0.9299548786266925,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 0,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "PI": {
+      "types": 14,
+      "occurrences": 22,
+      "sites": 2,
+      "bare_stems": 3,
+      "alternant_stems": 4,
+      "p_paradigm": 0.2729490820367185,
+      "q_paradigm": 0.8345666173353066,
+      "q_final": 0.9999867904361205,
+      "q_num_deplete": 0.9299548786266925,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 4,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "SI": {
+      "types": 18,
+      "occurrences": 25,
+      "sites": 4,
+      "bare_stems": 2,
+      "alternant_stems": 8,
+      "p_paradigm": 0.3423863045478181,
+      "q_paradigm": 0.8345666173353066,
+      "q_final": 0.8604458043429672,
+      "q_num_deplete": 0.9299548786266925,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 1,
+      "folds_numeral_replicated": 4,
+      "promotion_gate": false
+     },
+     "I": {
+      "types": 15,
+      "occurrences": 28,
+      "sites": 4,
+      "bare_stems": 1,
+      "alternant_stems": 3,
+      "p_paradigm": 0.8530458781648734,
+      "q_paradigm": 1.0,
+      "q_final": 0.9999867904361205,
+      "q_num_deplete": 0.9299548786266925,
+      "folds_evaluable": 4,
+      "folds_final_replicated": 3,
+      "folds_numeral_replicated": 4,
+      "promotion_gate": false
+     }
+    }
+   },
+   "r627": {
+    "eligible_occurrences": 1307,
+    "eligible_types": 872,
+    "tests": 86,
+    "productive": [],
+    "truth": {
+     "QE": {
+      "types": 15,
+      "fold_trials": 13,
+      "fold_successes": 6,
+      "success_folds": 5,
+      "success_sites": 2,
+      "site_successes": 5,
+      "p_productivity": 0.06571868562628748,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "DE": {
+      "types": 16,
+      "fold_trials": 13,
+      "fold_successes": 9,
+      "success_folds": 4,
+      "success_sites": 3,
+      "site_successes": 9,
+      "p_productivity": 0.2108957820843583,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "PI": {
+      "types": 14,
+      "fold_trials": 11,
+      "fold_successes": 5,
+      "success_folds": 3,
+      "success_sites": 2,
+      "site_successes": 3,
+      "p_productivity": 0.15873682526349472,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "SI": {
+      "types": 18,
+      "fold_trials": 15,
+      "fold_successes": 7,
+      "success_folds": 4,
+      "success_sites": 2,
+      "site_successes": 8,
+      "p_productivity": 0.5680686386272275,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "I": {
+      "types": 15,
+      "fold_trials": 14,
+      "fold_successes": 4,
+      "success_folds": 2,
+      "success_sites": 2,
+      "site_successes": 3,
+      "p_productivity": 0.6737665246695066,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     }
+    }
+   }
+  },
+  {
+   "replicate": 19,
+   "sample": {
+    "documents": 327,
+    "eligible_occurrences": 1309,
+    "eligible_types": 868,
+    "artifacts": 327,
+    "sites": 6
+   },
+   "r625": {
+    "eligible_occurrences": 1309,
+    "eligible_types": 868,
+    "endings_tested": 39,
+    "promotions": [],
+    "truth": {
+     "QE": {
+      "types": 16,
+      "occurrences": 20,
+      "sites": 2,
+      "bare_stems": 5,
+      "alternant_stems": 3,
+      "p_paradigm": 0.19495220191192353,
+      "q_paradigm": 0.6316633048963756,
+      "q_final": 0.9999871012341028,
+      "q_num_deplete": 0.9999888645178848,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 2,
+      "folds_numeral_replicated": 1,
+      "promotion_gate": false
+     },
+     "DE": {
+      "types": 20,
+      "occurrences": 40,
+      "sites": 3,
+      "bare_stems": 8,
+      "alternant_stems": 7,
+      "p_paradigm": 0.013639454421823127,
+      "q_paradigm": 0.4400973961041558,
+      "q_final": 0.9999871012341028,
+      "q_num_deplete": 0.23888326036526275,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 5,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "PI": {
+      "types": 18,
+      "occurrences": 35,
+      "sites": 3,
+      "bare_stems": 1,
+      "alternant_stems": 7,
+      "p_paradigm": 0.6079756809727611,
+      "q_paradigm": 0.9168966574670347,
+      "q_final": 0.9999871012341028,
+      "q_num_deplete": 0.6827359084756532,
+      "folds_evaluable": 4,
+      "folds_final_replicated": 2,
+      "folds_numeral_replicated": 3,
+      "promotion_gate": false
+     },
+     "SI": {
+      "types": 17,
+      "occurrences": 18,
+      "sites": 3,
+      "bare_stems": 0,
+      "alternant_stems": 5,
+      "p_paradigm": 0.8304067837286508,
+      "q_paradigm": 0.992545752715346,
+      "q_final": 0.43252856755957253,
+      "q_num_deplete": 0.6827359084756532,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 3,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     },
+     "I": {
+      "types": 15,
+      "occurrences": 18,
+      "sites": 5,
+      "bare_stems": 4,
+      "alternant_stems": 4,
+      "p_paradigm": 0.1813127474901004,
+      "q_paradigm": 0.6316633048963756,
+      "q_final": 0.9999871012341028,
+      "q_num_deplete": 0.6827359084756532,
+      "folds_evaluable": 5,
+      "folds_final_replicated": 2,
+      "folds_numeral_replicated": 5,
+      "promotion_gate": false
+     }
+    }
+   },
+   "r627": {
+    "eligible_occurrences": 1309,
+    "eligible_types": 868,
+    "tests": 88,
+    "productive": [],
+    "truth": {
+     "QE": {
+      "types": 16,
+      "fold_trials": 14,
+      "fold_successes": 4,
+      "success_folds": 3,
+      "success_sites": 2,
+      "site_successes": 3,
+      "p_productivity": 0.4351112977740445,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "DE": {
+      "types": 20,
+      "fold_trials": 18,
+      "fold_successes": 8,
+      "success_folds": 3,
+      "success_sites": 3,
+      "site_successes": 7,
+      "p_productivity": 0.1493370132597348,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "PI": {
+      "types": 18,
+      "fold_trials": 18,
+      "fold_successes": 8,
+      "success_folds": 4,
+      "success_sites": 2,
+      "site_successes": 5,
+      "p_productivity": 0.48053038939221215,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "SI": {
+      "types": 17,
+      "fold_trials": 16,
+      "fold_successes": 5,
+      "success_folds": 3,
+      "success_sites": 3,
+      "site_successes": 2,
+      "p_productivity": 0.48521029579408415,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     },
+     "I": {
+      "types": 15,
+      "fold_trials": 15,
+      "fold_successes": 7,
+      "success_folds": 4,
+      "success_sites": 4,
+      "site_successes": 4,
+      "p_productivity": 0.20507589848203037,
+      "q_productivity": 1.0,
+      "productivity_gate": false
+     }
+    }
+   }
+  }
+ ],
+ "full_corpus_r625": {
+  "sample": {
+   "documents": 5693,
+   "eligible_occurrences": 13147,
+   "eligible_types": 5019,
+   "artifacts": 3646,
+   "sites": 18
+  },
+  "r625": {
+   "eligible_occurrences": 13147,
+   "eligible_types": 5019,
+   "endings_tested": 67,
+   "promotions": [
+    "I"
+   ],
+   "truth": {
+    "QE": {
+     "types": 138,
+     "occurrences": 316,
+     "sites": 6,
+     "bare_stems": 70,
+     "alternant_stems": 55,
+     "p_paradigm": 7.999680012799488e-05,
+     "q_paradigm": 0.0026798928042878283,
+     "q_final": 1.0,
+     "q_num_deplete": 0.9701950460797524,
+     "folds_evaluable": 5,
+     "folds_final_replicated": 5,
+     "folds_numeral_replicated": 0,
+     "promotion_gate": false
+    },
+    "DE": {
+     "types": 116,
+     "occurrences": 378,
+     "sites": 5,
+     "bare_stems": 52,
+     "alternant_stems": 49,
+     "p_paradigm": 0.015559377624895005,
+     "q_paradigm": 0.15773083362379792,
+     "q_final": 1.0,
+     "q_num_deplete": 0.4643352141633961,
+     "folds_evaluable": 5,
+     "folds_final_replicated": 5,
+     "folds_numeral_replicated": 4,
+     "promotion_gate": false
+    },
+    "PI": {
+     "types": 81,
+     "occurrences": 221,
+     "sites": 4,
+     "bare_stems": 33,
+     "alternant_stems": 41,
+     "p_paradigm": 0.030918763249470023,
+     "q_paradigm": 0.20715571377144917,
+     "q_final": 1.0,
+     "q_num_deplete": 0.1430312434194866,
+     "folds_evaluable": 5,
+     "folds_final_replicated": 5,
+     "folds_numeral_replicated": 4,
+     "promotion_gate": false
+    },
+    "SI": {
+     "types": 86,
+     "occurrences": 206,
+     "sites": 4,
+     "bare_stems": 23,
+     "alternant_stems": 45,
+     "p_paradigm": 0.49862005519779207,
+     "q_paradigm": 0.776919620889583,
+     "q_final": 0.010442544495042191,
+     "q_num_deplete": 0.03452246909607457,
+     "folds_evaluable": 5,
+     "folds_final_replicated": 4,
+     "folds_numeral_replicated": 5,
+     "promotion_gate": false
+    },
+    "I": {
+     "types": 109,
+     "occurrences": 193,
+     "sites": 5,
+     "bare_stems": 59,
+     "alternant_stems": 36,
+     "p_paradigm": 0.0021999120035198594,
+     "q_paradigm": 0.04913136807861019,
+     "q_final": 0.4117332923684742,
+     "q_num_deplete": 0.0007132484227785808,
+     "folds_evaluable": 5,
+     "folds_final_replicated": 4,
+     "folds_numeral_replicated": 5,
+     "promotion_gate": true
+    }
+   }
+  }
+ },
+ "summary": {
+  "r625": {
+   "draws": 20,
+   "draws_passing_a_truth_suffix": 0,
+   "draws_passing_anything": 0,
+   "power_truth": 0.0,
+   "power_any": 0.0,
+   "pass_frequency": {},
+   "verdict": "UNPOWERED"
+  },
+  "r627": {
+   "draws": 20,
+   "draws_passing_a_truth_suffix": 0,
+   "draws_passing_anything": 0,
+   "power_truth": 0.0,
+   "power_any": 0.0,
+   "pass_frequency": {},
+   "verdict": "UNPOWERED"
+  }
+ }
+}
