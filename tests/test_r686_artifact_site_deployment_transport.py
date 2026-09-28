@@ -237,11 +237,12 @@ class R686ArtifactSiteDeploymentTransportTests(unittest.TestCase):
             FRONTIER_TSV,
             RESULTS,
         )))
-        cls.tracked_before = {path: R686.sha256(path) for path in tracked}
+        # artifacts/r684/ is gitignored (rebuild-only) and absent on a fresh clone; absent must stay absent
+        cls.tracked_before = {path: R686.sha256(path) if path.exists() else None for path in tracked}
         started = time.monotonic()
         cls.result = R686.generate(reports=False, permutations=100000)
         cls.evaluate_seconds = time.monotonic() - started
-        cls.tracked_after = {path: R686.sha256(path) for path in tracked}
+        cls.tracked_after = {path: R686.sha256(path) if path.exists() else None for path in tracked}
         cls.report = cls.result["report"]
         cls.occurrence_rows = cls.result["occurrence_rows"]
         cls.control_rows = cls.result["control_rows"]

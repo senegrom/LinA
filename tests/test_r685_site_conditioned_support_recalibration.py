@@ -273,11 +273,12 @@ class R685SiteConditionedSupportRecalibrationTests(unittest.TestCase):
             NULL_TSV,
             RESULTS,
         )))
-        cls.tracked_before = {path: R685.sha256(path) for path in tracked}
+        # artifacts/r684/ is gitignored (rebuild-only) and absent on a fresh clone; absent must stay absent
+        cls.tracked_before = {path: R685.sha256(path) if path.exists() else None for path in tracked}
         started = time.monotonic()
         cls.result = R685.generate(reports=False)
         cls.evaluate_seconds = time.monotonic() - started
-        cls.tracked_after = {path: R685.sha256(path) for path in tracked}
+        cls.tracked_after = {path: R685.sha256(path) if path.exists() else None for path in tracked}
         cls.report = cls.result["report"]
         cls.inventory = cls.result["inventory"]
         cls.null_rows = cls.result["null_rows"]

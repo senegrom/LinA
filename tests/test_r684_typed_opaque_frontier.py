@@ -191,14 +191,16 @@ class R684TypedOpaqueFrontierTests(unittest.TestCase):
         self.assertEqual(
             RESULTS.read_bytes(), R684.results_text(self.audit).encode("utf-8")
         )
-        self.assertEqual(
-            ARTIFACT_JSON.read_bytes(), R684.canonical_json_bytes(self.edition)
-        )
+        # artifacts/r684/ is gitignored (rebuild-only, --write-artifacts): each is compared when present, and on a
+        # fresh clone there is nothing to compare
         rendered = R684.render_markdown(self.edition).encode("utf-8")
-        self.assertEqual(ARTIFACT_MARKDOWN.read_bytes(), rendered)
-        self.assertEqual(
-            ARTIFACT_AUDIT.read_bytes(), R684.canonical_json_bytes(self.audit)
-        )
+        for artifact, expected in (
+            (ARTIFACT_JSON, R684.canonical_json_bytes(self.edition)),
+            (ARTIFACT_MARKDOWN, rendered),
+            (ARTIFACT_AUDIT, R684.canonical_json_bytes(self.audit)),
+        ):
+            if artifact.exists():
+                self.assertEqual(artifact.read_bytes(), expected)
         self.assertEqual(self.paths, {})
         self.assertEqual(R684.tsv_bytes(self.tsv_rows), R684.tsv_bytes(self.tsv_rows))
         self.assertEqual(R684.results_text(self.audit), R684.results_text(self.audit))
