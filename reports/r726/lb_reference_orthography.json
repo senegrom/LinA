@@ -1,0 +1,2145 @@
+{
+ "round": "R726",
+ "seed": 726,
+ "draws_n": 20,
+ "la_multisign_tokens": 1381,
+ "pythonhashseed": "0",
+ "inputs_sha256_lf": {
+  "analysis/r538_orthographic_standardization.py": "8be7622c38187c2c71a43746f788ce7e8815d67d337baec7f393744ba5910cd1",
+  "analysis/r538_orthographic_standardization_results.txt": "efef8f0d29ee2fd237d5f2564946949193ed373f98953502beee0e3fc76e1474",
+  "data/lineara.xyz/inscriptions.json": "630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4"
+ },
+ "lb_extra_syllabograms": [
+  "JO",
+  "WO",
+  "WE",
+  "SO",
+  "NO",
+  "MO",
+  "PE",
+  "DO",
+  "QO",
+  "A2",
+  "A3",
+  "PTE",
+  "RO2",
+  "RA3",
+  "DWE",
+  "DWO",
+  "TWO"
+ ],
+ "fidelity": {
+  "results_reproduced_as_line_multiset": true
+ },
+ "linear_b": {
+  "source": "linearb.xyz @ 84e0b00 LinearBInscriptions.js (local research copy, not committed)",
+  "source_sha256": "5c19300f81cffb3b83b5c79b6a7b8f565b8e895ae3365f293cccac58990a6119",
+  "inscriptions": 5832,
+  "multisign_tokens": 13152
+ },
+ "linear_a": {
+  "clean_occurrences": 796,
+  "clean_types": 565,
+  "anchor_types": 44,
+  "families": 42,
+  "variable_families": 22,
+  "variable_share": 0.5238095238095238,
+  "final_only_share_of_variable": 0.4090909090909091,
+  "streams": {
+   "SPELLING (medial-bearing)": 6,
+   "EDGE-MIXED (FINAL+INITIAL)": 2,
+   "EDGE-MIXED (INITIAL+SUBSCR)": 1,
+   "INFL-AMBIG (final-only)": 9,
+   "PREFIX-AMBIG (initial-only)": 4
+  },
+  "token_majority_share": 0.8287937743190662,
+  "index": {
+   "M0": {
+    "pooled": 0.7511870845204178,
+    "family_mean": 0.7504525966931982,
+    "family_median": 0.8333333333333334
+   },
+   "M1": {
+    "pooled": 0.8071428571428572,
+    "family_mean": 0.8360199717488461,
+    "family_median": 1.0
+   },
+   "M2": {
+    "pooled": 0.8947963800904978,
+    "family_mean": 0.9098714400814761,
+    "family_median": 1.0
+   },
+   "M3": {
+    "pooled": 0.7673314339981007,
+    "family_mean": 0.7528196253760163,
+    "family_median": 0.8947368421052632
+   }
+  },
+  "localism": {
+   "all_multisite|M0": {
+    "delta": 0.40148444190693694,
+    "null": 0.20214245811232262,
+    "sd": 0.05645663812875101,
+    "p_localism": 0.001999333555481506,
+    "p_two_sided": 0.0036654448517160947,
+    "within_pairs": 565,
+    "cross_pairs": 186,
+    "families": 16,
+    "within_identical": 0.8530973451327434,
+    "cross_identical": 0.45161290322580644
+   },
+   "variable_multisite|M0": {
+    "delta": 0.36347463211069625,
+    "null": 0.11155881854829837,
+    "sd": 0.0710624854701772,
+    "p_localism": 0.0016661112962345886,
+    "p_two_sided": 0.002999000333222259,
+    "within_pairs": 290,
+    "cross_pairs": 157,
+    "families": 13,
+    "within_identical": 0.7137931034482758,
+    "cross_identical": 0.3503184713375796
+   },
+   "variable_firewalled|M1": {
+    "delta": 0.30114296784192174,
+    "null": 0.04541454252338103,
+    "sd": 0.0741004955274407,
+    "p_localism": 0.0026657780739753416,
+    "p_two_sided": 0.004998333888703766,
+    "within_pairs": 267,
+    "cross_pairs": 116,
+    "families": 13,
+    "within_identical": 0.7752808988764045,
+    "cross_identical": 0.47413793103448276
+   },
+   "variable_subscript_merged|M3": {
+    "delta": 0.25519437733362615,
+    "null": 0.14720275699918356,
+    "sd": 0.06213093128614294,
+    "p_localism": 0.0639786737754082,
+    "p_two_sided": 0.12762412529156947,
+    "within_pairs": 290,
+    "cross_pairs": 157,
+    "families": 13,
+    "within_identical": 0.7137931034482758,
+    "cross_identical": 0.4585987261146497
+   }
+  }
+ },
+ "linear_b_full": {
+  "clean_occurrences": 8157,
+  "clean_types": 3171,
+  "anchor_types": 508,
+  "families": 351,
+  "variable_families": 255,
+  "variable_share": 0.7264957264957265,
+  "final_only_share_of_variable": 0.25098039215686274,
+  "streams": {
+   "SPELLING (medial-bearing)": 154,
+   "EDGE-MIXED (FINAL+INITIAL)": 21,
+   "INFL-AMBIG (final-only)": 64,
+   "PREFIX-AMBIG (initial-only)": 14,
+   "SUBSCRIPT-ONLY": 2
+  },
+  "token_majority_share": 0.6679491468718635,
+  "index": {
+   "M0": {
+    "pooled": 0.4659015509662437,
+    "family_mean": 0.6026439316482712,
+    "family_median": 0.5636363636363636
+   },
+   "M1": {
+    "pooled": 0.5525060448342282,
+    "family_mean": 0.7272907251047155,
+    "family_median": 0.8759124087591241
+   },
+   "M2": {
+    "pooled": 0.5739384754233753,
+    "family_mean": 0.7710721157765152,
+    "family_median": 0.9962335216572504
+   },
+   "M3": {
+    "pooled": 0.4660501506731912,
+    "family_mean": 0.6051733053682826,
+    "family_median": 0.5714285714285714
+   }
+  },
+  "localism": {
+   "all_multisite|M0": {
+    "delta": 0.34035292536339834,
+    "null": 0.062165227666465615,
+    "sd": 0.019813759921247325,
+    "p_localism": 0.0003332222592469177,
+    "p_two_sided": 0.0003332222592469177,
+    "within_pairs": 172230,
+    "cross_pairs": 87458,
+    "families": 200,
+    "within_identical": 0.5305928119375254,
+    "cross_identical": 0.19023988657412702
+   },
+   "variable_multisite|M0": {
+    "delta": 0.3429804389329515,
+    "null": 0.06287783941559377,
+    "sd": 0.019931224790982367,
+    "p_localism": 0.0003332222592469177,
+    "p_two_sided": 0.0003332222592469177,
+    "within_pairs": 171748,
+    "cross_pairs": 87034,
+    "families": 175,
+    "within_identical": 0.5292754500780212,
+    "cross_identical": 0.18629501114506974
+   },
+   "variable_firewalled|M1": {
+    "delta": 0.43731879863249123,
+    "null": 0.07437091812375485,
+    "sd": 0.022110589042324595,
+    "p_localism": 0.0003332222592469177,
+    "p_two_sided": 0.0003332222592469177,
+    "within_pairs": 139518,
+    "cross_pairs": 75687,
+    "families": 175,
+    "within_identical": 0.6515431700569102,
+    "cross_identical": 0.214224371424419
+   },
+   "variable_subscript_merged|M3": {
+    "delta": 0.34269917255710625,
+    "null": 0.06293272653756989,
+    "sd": 0.019675946621871186,
+    "p_localism": 0.0003332222592469177,
+    "p_two_sided": 0.0003332222592469177,
+    "within_pairs": 171748,
+    "cross_pairs": 87034,
+    "families": 175,
+    "within_identical": 0.5292929175303351,
+    "cross_identical": 0.18659374497322886
+   }
+  },
+  "documents": 5832,
+  "multisign_tokens": 13152
+ },
+ "linear_b_draws": [
+  {
+   "clean_occurrences": 832,
+   "clean_types": 546,
+   "anchor_types": 48,
+   "families": 45,
+   "variable_families": 18,
+   "variable_share": 0.4,
+   "final_only_share_of_variable": 0.5,
+   "streams": {
+    "SPELLING (medial-bearing)": 7,
+    "EDGE-MIXED (FINAL+INITIAL)": 1,
+    "INFL-AMBIG (final-only)": 9,
+    "PREFIX-AMBIG (initial-only)": 1
+   },
+   "token_majority_share": 0.8571428571428571,
+   "index": {
+    "M0": {
+     "pooled": 0.7978589420654912,
+     "family_mean": 0.8099136919725154,
+     "family_median": 1.0
+    },
+    "M1": {
+     "pooled": 0.9017793594306049,
+     "family_mean": 0.9142819661544677,
+     "family_median": 1.0
+    },
+    "M2": {
+     "pooled": 0.9392142327650111,
+     "family_mean": 0.9323971537907281,
+     "family_median": 1.0
+    },
+    "M3": {
+     "pooled": 0.7978589420654912,
+     "family_mean": 0.8099136919725154,
+     "family_median": 1.0
+    }
+   },
+   "localism": {
+    "all_multisite|M0": {
+     "delta": 0.16665700090858115,
+     "null": -0.0754436270707998,
+     "sd": 0.05393781353705524,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 387,
+     "cross_pairs": 401,
+     "families": 17,
+     "within_identical": 0.8449612403100775,
+     "cross_identical": 0.6783042394014963
+    },
+    "variable_multisite|M0": {
+     "delta": 0.26136363636363635,
+     "null": -0.07757804380933392,
+     "sd": 0.100226020222302,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 264,
+     "cross_pairs": 264,
+     "families": 13,
+     "within_identical": 0.7727272727272727,
+     "cross_identical": 0.5113636363636364
+    },
+    "variable_firewalled|M1": {
+     "delta": 0.26190011705033167,
+     "null": -0.11462632048316161,
+     "sd": 0.10490736286132954,
+     "p_localism": 0.0006664445184938354,
+     "p_two_sided": 0.000999666777740753,
+     "within_pairs": 233,
+     "cross_pairs": 220,
+     "families": 13,
+     "within_identical": 0.8755364806866953,
+     "cross_identical": 0.6136363636363636
+    },
+    "variable_subscript_merged|M3": {
+     "delta": 0.26136363636363635,
+     "null": -0.08021052089006422,
+     "sd": 0.09695434478454365,
+     "p_localism": 0.0006664445184938354,
+     "p_two_sided": 0.000999666777740753,
+     "within_pairs": 264,
+     "cross_pairs": 264,
+     "families": 13,
+     "within_identical": 0.7727272727272727,
+     "cross_identical": 0.5113636363636364
+    }
+   },
+   "documents": 407,
+   "multisign_tokens": 1381
+  },
+  {
+   "clean_occurrences": 845,
+   "clean_types": 494,
+   "anchor_types": 49,
+   "families": 45,
+   "variable_families": 20,
+   "variable_share": 0.4444444444444444,
+   "final_only_share_of_variable": 0.35,
+   "streams": {
+    "SPELLING (medial-bearing)": 5,
+    "EDGE-MIXED (FINAL+INITIAL)": 4,
+    "INFL-AMBIG (final-only)": 7,
+    "PREFIX-AMBIG (initial-only)": 4
+   },
+   "token_majority_share": 0.8303341902313625,
+   "index": {
+    "M0": {
+     "pooled": 0.6793078055964654,
+     "family_mean": 0.7938852904730098,
+     "family_median": 1.0
+    },
+    "M1": {
+     "pooled": 0.8921663442940039,
+     "family_mean": 0.9078941467756813,
+     "family_median": 1.0
+    },
+    "M2": {
+     "pooled": 0.9341772151898734,
+     "family_mean": 0.9563696619660942,
+     "family_median": 1.0
+    },
+    "M3": {
+     "pooled": 0.6793078055964654,
+     "family_mean": 0.7938852904730098,
+     "family_median": 1.0
+    }
+   },
+   "localism": {
+    "all_multisite|M0": {
+     "delta": 0.31346715234183264,
+     "null": 0.13257974426147254,
+     "sd": 0.07752679695183992,
+     "p_localism": 0.009330223258913695,
+     "p_two_sided": 0.018327224258580473,
+     "within_pairs": 828,
+     "cross_pairs": 374,
+     "families": 20,
+     "within_identical": 0.6690821256038647,
+     "cross_identical": 0.35561497326203206
+    },
+    "variable_multisite|M0": {
+     "delta": 0.36203707649691025,
+     "null": 0.14839194299639924,
+     "sd": 0.09097349850604752,
+     "p_localism": 0.00866377874041986,
+     "p_two_sided": 0.016994335221592802,
+     "within_pairs": 722,
+     "cross_pairs": 325,
+     "families": 17,
+     "within_identical": 0.6204986149584487,
+     "cross_identical": 0.25846153846153846
+    },
+    "variable_firewalled|M1": {
+     "delta": 0.4768957345971564,
+     "null": 0.13190386014907385,
+     "sd": 0.08790521654638381,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 512,
+     "cross_pairs": 211,
+     "families": 17,
+     "within_identical": 0.875,
+     "cross_identical": 0.3981042654028436
+    },
+    "variable_subscript_merged|M3": {
+     "delta": 0.36203707649691025,
+     "null": 0.14718439296200037,
+     "sd": 0.08920586702168026,
+     "p_localism": 0.009330223258913695,
+     "p_two_sided": 0.018327224258580473,
+     "within_pairs": 722,
+     "cross_pairs": 325,
+     "families": 17,
+     "within_identical": 0.6204986149584487,
+     "cross_identical": 0.25846153846153846
+    }
+   },
+   "documents": 390,
+   "multisign_tokens": 1400
+  },
+  {
+   "clean_occurrences": 853,
+   "clean_types": 495,
+   "anchor_types": 55,
+   "families": 51,
+   "variable_families": 28,
+   "variable_share": 0.5490196078431373,
+   "final_only_share_of_variable": 0.5357142857142857,
+   "streams": {
+    "SPELLING (medial-bearing)": 8,
+    "INFL-AMBIG (final-only)": 15,
+    "EDGE-MIXED (FINAL+INITIAL)": 2,
+    "PREFIX-AMBIG (initial-only)": 3
+   },
+   "token_majority_share": 0.8385542168674699,
+   "index": {
+    "M0": {
+     "pooled": 0.723267750213858,
+     "family_mean": 0.7592178339322282,
+     "family_median": 0.7777777777777778
+    },
+    "M1": {
+     "pooled": 0.8928194297782471,
+     "family_mean": 0.8972906281220545,
+     "family_median": 1.0
+    },
+    "M2": {
+     "pooled": 0.9394444444444444,
+     "family_mean": 0.9384802730864391,
+     "family_median": 1.0
+    },
+    "M3": {
+     "pooled": 0.723267750213858,
+     "family_mean": 0.7592178339322282,
+     "family_median": 0.7777777777777778
+    }
+   },
+   "localism": {
+    "all_multisite|M0": {
+     "delta": 0.1185743410514053,
+     "null": -0.010865788634174502,
+     "sd": 0.08536902061290316,
+     "p_localism": 0.07597467510829724,
+     "p_two_sided": 0.15161612795734755,
+     "within_pairs": 763,
+     "cross_pairs": 504,
+     "families": 21,
+     "within_identical": 0.6225425950196593,
+     "cross_identical": 0.503968253968254
+    },
+    "variable_multisite|M0": {
+     "delta": 0.2642194356772537,
+     "null": 0.03758270471944487,
+     "sd": 0.11401482279641194,
+     "p_localism": 0.01866044651782739,
+     "p_two_sided": 0.03698767077640786,
+     "within_pairs": 617,
+     "cross_pairs": 342,
+     "families": 18,
+     "within_identical": 0.5332252836304701,
+     "cross_identical": 0.26900584795321636
+    },
+    "variable_firewalled|M1": {
+     "delta": 0.5368581765076836,
+     "null": 0.11083685344444733,
+     "sd": 0.11612950521801502,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 363,
+     "cross_pairs": 249,
+     "families": 18,
+     "within_identical": 0.90633608815427,
+     "cross_identical": 0.36947791164658633
+    },
+    "variable_subscript_merged|M3": {
+     "delta": 0.2642194356772537,
+     "null": 0.035390032801489564,
+     "sd": 0.1122957259381726,
+     "p_localism": 0.019993335554815063,
+     "p_two_sided": 0.0396534488503832,
+     "within_pairs": 617,
+     "cross_pairs": 342,
+     "families": 18,
+     "within_identical": 0.5332252836304701,
+     "cross_identical": 0.26900584795321636
+    }
+   },
+   "documents": 382,
+   "multisign_tokens": 1395
+  },
+  {
+   "clean_occurrences": 898,
+   "clean_types": 578,
+   "anchor_types": 53,
+   "families": 49,
+   "variable_families": 27,
+   "variable_share": 0.5510204081632653,
+   "final_only_share_of_variable": 0.4074074074074074,
+   "streams": {
+    "EDGE-MIXED (FINAL+INITIAL)": 2,
+    "SPELLING (medial-bearing)": 10,
+    "PREFIX-AMBIG (initial-only)": 4,
+    "INFL-AMBIG (final-only)": 11
+   },
+   "token_majority_share": 0.8202247191011236,
+   "index": {
+    "M0": {
+     "pooled": 0.6706932773109243,
+     "family_mean": 0.750779743640389,
+     "family_median": 0.8461538461538461
+    },
+    "M1": {
+     "pooled": 0.8170185540627,
+     "family_mean": 0.8782047334037769,
+     "family_median": 1.0
+    },
+    "M2": {
+     "pooled": 0.8861901457321305,
+     "family_mean": 0.9148902250249585,
+     "family_median": 1.0
+    },
+    "M3": {
+     "pooled": 0.6706932773109243,
+     "family_mean": 0.750779743640389,
+     "family_median": 0.8461538461538461
+    }
+   },
+   "localism": {
+    "all_multisite|M0": {
+     "delta": 0.285358674971052,
+     "null": 0.13317364400981133,
+     "sd": 0.09168501617351738,
+     "p_localism": 0.056981006331222925,
+     "p_two_sided": 0.11362879040319894,
+     "within_pairs": 647,
+     "cross_pairs": 303,
+     "families": 15,
+     "within_identical": 0.6846986089644513,
+     "cross_identical": 0.39933993399339934
+    },
+    "variable_multisite|M0": {
+     "delta": 0.29264761904761905,
+     "null": 0.12849775776282965,
+     "sd": 0.09803803592275305,
+     "p_localism": 0.053315561479506834,
+     "p_two_sided": 0.10629790069976675,
+     "within_pairs": 625,
+     "cross_pairs": 294,
+     "families": 13,
+     "within_identical": 0.6736,
+     "cross_identical": 0.38095238095238093
+    },
+    "variable_firewalled|M1": {
+     "delta": 0.3595624339610914,
+     "null": 0.08707108411385227,
+     "sd": 0.10308688795448807,
+     "p_localism": 0.01166277907364212,
+     "p_two_sided": 0.02299233588803732,
+     "within_pairs": 519,
+     "cross_pairs": 248,
+     "families": 13,
+     "within_identical": 0.8111753371868978,
+     "cross_identical": 0.45161290322580644
+    },
+    "variable_subscript_merged|M3": {
+     "delta": 0.29264761904761905,
+     "null": 0.12976681166218984,
+     "sd": 0.09602052584468164,
+     "p_localism": 0.05031656114628457,
+     "p_two_sided": 0.10029990003332223,
+     "within_pairs": 625,
+     "cross_pairs": 294,
+     "families": 13,
+     "within_identical": 0.6736,
+     "cross_identical": 0.38095238095238093
+    }
+   },
+   "documents": 319,
+   "multisign_tokens": 1381
+  },
+  {
+   "clean_occurrences": 866,
+   "clean_types": 583,
+   "anchor_types": 47,
+   "families": 41,
+   "variable_families": 18,
+   "variable_share": 0.43902439024390244,
+   "final_only_share_of_variable": 0.5,
+   "streams": {
+    "SPELLING (medial-bearing)": 4,
+    "INFL-AMBIG (final-only)": 9,
+    "EDGE-MIXED (FINAL+INITIAL)": 3,
+    "PREFIX-AMBIG (initial-only)": 2
+   },
+   "token_majority_share": 0.8547297297297297,
+   "index": {
+    "M0": {
+     "pooled": 0.8278820375335121,
+     "family_mean": 0.7912728193215999,
+     "family_median": 1.0
+    },
+    "M1": {
+     "pooled": 0.9323671497584541,
+     "family_mean": 0.8952919438285291,
+     "family_median": 1.0
+    },
+    "M2": {
+     "pooled": 0.9590062111801242,
+     "family_mean": 0.9344512195121951,
+     "family_median": 1.0
+    },
+    "M3": {
+     "pooled": 0.8278820375335121,
+     "family_mean": 0.7912728193215999,
+     "family_median": 1.0
+    }
+   },
+   "localism": {
+    "all_multisite|M0": {
+     "delta": 0.008908139915004831,
+     "null": -0.07040975523920313,
+     "sd": 0.06021665256155466,
+     "p_localism": 0.10429856714428523,
+     "p_two_sided": 0.20826391202932357,
+     "within_pairs": 322,
+     "cross_pairs": 228,
+     "families": 14,
+     "within_identical": 0.6273291925465838,
+     "cross_identical": 0.618421052631579
+    },
+    "variable_multisite|M0": {
+     "delta": 0.16075619295958282,
+     "null": -0.02268310471831677,
+     "sd": 0.09972627286669737,
+     "p_localism": 0.023992002665778073,
+     "p_two_sided": 0.04765078307230923,
+     "within_pairs": 236,
+     "cross_pairs": 130,
+     "families": 9,
+     "within_identical": 0.4915254237288136,
+     "cross_identical": 0.33076923076923076
+    },
+    "variable_firewalled|M1": {
+     "delta": 0.4396761133603239,
+     "null": 0.014354965376219359,
+     "sd": 0.14260132509638068,
+     "p_localism": 0.004998333888703766,
+     "p_two_sided": 0.009663445518160613,
+     "within_pairs": 130,
+     "cross_pairs": 95,
+     "families": 8,
+     "within_identical": 0.8923076923076924,
+     "cross_identical": 0.45263157894736844
+    },
+    "variable_subscript_merged|M3": {
+     "delta": 0.16075619295958282,
+     "null": -0.022667134641424173,
+     "sd": 0.0979184521648846,
+     "p_localism": 0.01899366877707431,
+     "p_two_sided": 0.0376541152949017,
+     "within_pairs": 236,
+     "cross_pairs": 130,
+     "families": 9,
+     "within_identical": 0.4915254237288136,
+     "cross_identical": 0.33076923076923076
+    }
+   },
+   "documents": 370,
+   "multisign_tokens": 1381
+  },
+  {
+   "clean_occurrences": 923,
+   "clean_types": 563,
+   "anchor_types": 43,
+   "families": 40,
+   "variable_families": 17,
+   "variable_share": 0.425,
+   "final_only_share_of_variable": 0.23529411764705882,
+   "streams": {
+    "SPELLING (medial-bearing)": 11,
+    "INFL-AMBIG (final-only)": 4,
+    "EDGE-MIXED (FINAL+INITIAL)": 1,
+    "PREFIX-AMBIG (initial-only)": 1
+   },
+   "token_majority_share": 0.8396739130434783,
+   "index": {
+    "M0": {
+     "pooled": 0.7313717997707299,
+     "family_mean": 0.8005383403146562,
+     "family_median": 1.0
+    },
+    "M1": {
+     "pooled": 0.8668478260869565,
+     "family_mean": 0.8748707230879404,
+     "family_median": 1.0
+    },
+    "M2": {
+     "pooled": 0.8990136214185064,
+     "family_mean": 0.9040757845025441,
+     "family_median": 1.0
+    },
+    "M3": {
+     "pooled": 0.7329002674818494,
+     "family_mean": 0.805300245076561,
+     "family_median": 1.0
+    }
+   },
+   "localism": {
+    "all_multisite|M0": {
+     "delta": 0.4590686274509804,
+     "null": 0.18671190080934552,
+     "sd": 0.12240928835791108,
+     "p_localism": 0.004998333888703766,
+     "p_two_sided": 0.009663445518160613,
+     "within_pairs": 1020,
+     "cross_pairs": 336,
+     "families": 17,
+     "within_identical": 0.7715686274509804,
+     "cross_identical": 0.3125
+    },
+    "variable_multisite|M0": {
+     "delta": 0.4060124269005848,
+     "null": 0.09026847702497438,
+     "sd": 0.11674090191916467,
+     "p_localism": 0.003998667110963012,
+     "p_two_sided": 0.007664111962679107,
+     "within_pairs": 576,
+     "cross_pairs": 285,
+     "families": 13,
+     "within_identical": 0.5954861111111112,
+     "cross_identical": 0.18947368421052632
+    },
+    "variable_firewalled|M1": {
+     "delta": 0.5542914635090164,
+     "null": 0.07582942659391258,
+     "sd": 0.13091253447731938,
+     "p_localism": 0.0006664445184938354,
+     "p_two_sided": 0.000999666777740753,
+     "within_pairs": 438,
+     "cross_pairs": 236,
+     "families": 13,
+     "within_identical": 0.7831050228310502,
+     "cross_identical": 0.2288135593220339
+    },
+    "variable_subscript_merged|M3": {
+     "delta": 0.39197733918128663,
+     "null": 0.09596769225068255,
+     "sd": 0.11301744925880661,
+     "p_localism": 0.0026657780739753416,
+     "p_two_sided": 0.004998333888703766,
+     "within_pairs": 576,
+     "cross_pairs": 285,
+     "families": 13,
+     "within_identical": 0.5954861111111112,
+     "cross_identical": 0.20350877192982456
+    }
+   },
+   "documents": 363,
+   "multisign_tokens": 1423
+  },
+  {
+   "clean_occurrences": 859,
+   "clean_types": 552,
+   "anchor_types": 45,
+   "families": 42,
+   "variable_families": 19,
+   "variable_share": 0.4523809523809524,
+   "final_only_share_of_variable": 0.3157894736842105,
+   "streams": {
+    "SPELLING (medial-bearing)": 10,
+    "INFL-AMBIG (final-only)": 6,
+    "EDGE-MIXED (FINAL+INITIAL)": 1,
+    "PREFIX-AMBIG (initial-only)": 2
+   },
+   "token_majority_share": 0.8502994011976048,
+   "index": {
+    "M0": {
+     "pooled": 0.7054619703930577,
+     "family_mean": 0.7950304747234572,
+     "family_median": 1.0
+    },
+    "M1": {
+     "pooled": 0.9237967914438503,
+     "family_mean": 0.9039676143641564,
+     "family_median": 1.0
+    },
+    "M2": {
+     "pooled": 0.9331532748143146,
+     "family_mean": 0.9323096209670325,
+     "family_median": 1.0
+    },
+    "M3": {
+     "pooled": 0.7054619703930577,
+     "family_mean": 0.7950304747234572,
+     "family_median": 1.0
+    }
+   },
+   "localism": {
+    "all_multisite|M0": {
+     "delta": 0.22035218357616398,
+     "null": -0.048562418135719224,
+     "sd": 0.07453278369012349,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 863,
+     "cross_pairs": 305,
+     "families": 15,
+     "within_identical": 0.6465816917728853,
+     "cross_identical": 0.4262295081967213
+    },
+    "variable_multisite|M0": {
+     "delta": 0.3641009809974618,
+     "null": -0.045942720473062935,
+     "sd": 0.09720792425845329,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 678,
+     "cross_pairs": 215,
+     "families": 12,
+     "within_identical": 0.5501474926253688,
+     "cross_identical": 0.18604651162790697
+    },
+    "variable_firewalled|M1": {
+     "delta": 0.21320224719101122,
+     "null": 0.033785135808043425,
+     "sd": 0.09545104489138767,
+     "p_localism": 0.05198267244251916,
+     "p_two_sided": 0.1036321226257914,
+     "within_pairs": 445,
+     "cross_pairs": 64,
+     "families": 12,
+     "within_identical": 0.8382022471910112,
+     "cross_identical": 0.625
+    },
+    "variable_subscript_merged|M3": {
+     "delta": 0.3641009809974618,
+     "null": -0.0450318916430949,
+     "sd": 0.09464230777973844,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 678,
+     "cross_pairs": 215,
+     "families": 12,
+     "within_identical": 0.5501474926253688,
+     "cross_identical": 0.18604651162790697
+    }
+   },
+   "documents": 375,
+   "multisign_tokens": 1393
+  },
+  {
+   "clean_occurrences": 810,
+   "clean_types": 562,
+   "anchor_types": 50,
+   "families": 45,
+   "variable_families": 28,
+   "variable_share": 0.6222222222222222,
+   "final_only_share_of_variable": 0.42857142857142855,
+   "streams": {
+    "SPELLING (medial-bearing)": 10,
+    "EDGE-MIXED (FINAL+INITIAL)": 3,
+    "INFL-AMBIG (final-only)": 12,
+    "PREFIX-AMBIG (initial-only)": 3
+   },
+   "token_majority_share": 0.8113879003558719,
+   "index": {
+    "M0": {
+     "pooled": 0.7129707112970711,
+     "family_mean": 0.708112452849295,
+     "family_median": 0.6666666666666666
+    },
+    "M1": {
+     "pooled": 0.848605577689243,
+     "family_mean": 0.8498412698412697,
+     "family_median": 1.0
+    },
+    "M2": {
+     "pooled": 0.8893528183716075,
+     "family_mean": 0.8966938000271333,
+     "family_median": 1.0
+    },
+    "M3": {
+     "pooled": 0.7129707112970711,
+     "family_mean": 0.708112452849295,
+     "family_median": 0.6666666666666666
+    }
+   },
+   "localism": {
+    "all_multisite|M0": {
+     "delta": 0.20673076923076916,
+     "null": -0.02305022284007248,
+     "sd": 0.03849353410835106,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 416,
+     "cross_pairs": 416,
+     "families": 18,
+     "within_identical": 0.8221153846153846,
+     "cross_identical": 0.6153846153846154
+    },
+    "variable_multisite|M0": {
+     "delta": 0.223845914577247,
+     "null": -0.017679857435231143,
+     "sd": 0.039403296464425384,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 413,
+     "cross_pairs": 397,
+     "families": 17,
+     "within_identical": 0.8208232445520581,
+     "cross_identical": 0.5969773299748111
+    },
+    "variable_firewalled|M1": {
+     "delta": 0.1366109530583215,
+     "null": -0.0006118523337801976,
+     "sd": 0.03812896049144295,
+     "p_localism": 0.001999333555481506,
+     "p_two_sided": 0.0036654448517160947,
+     "within_pairs": 370,
+     "cross_pairs": 304,
+     "families": 17,
+     "within_identical": 0.9162162162162162,
+     "cross_identical": 0.7796052631578947
+    },
+    "variable_subscript_merged|M3": {
+     "delta": 0.223845914577247,
+     "null": -0.01723263070585608,
+     "sd": 0.039588905897987484,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 413,
+     "cross_pairs": 397,
+     "families": 17,
+     "within_identical": 0.8208232445520581,
+     "cross_identical": 0.5969773299748111
+    }
+   },
+   "documents": 443,
+   "multisign_tokens": 1412
+  },
+  {
+   "clean_occurrences": 796,
+   "clean_types": 491,
+   "anchor_types": 35,
+   "families": 32,
+   "variable_families": 17,
+   "variable_share": 0.53125,
+   "final_only_share_of_variable": 0.5294117647058824,
+   "streams": {
+    "SPELLING (medial-bearing)": 5,
+    "INFL-AMBIG (final-only)": 9,
+    "PREFIX-AMBIG (initial-only)": 3
+   },
+   "token_majority_share": 0.8522012578616353,
+   "index": {
+    "M0": {
+     "pooled": 0.7570977917981072,
+     "family_mean": 0.7819751364598801,
+     "family_median": 0.9473684210526315
+    },
+    "M1": {
+     "pooled": 0.9239653512993262,
+     "family_mean": 0.9344401256797334,
+     "family_median": 1.0
+    },
+    "M2": {
+     "pooled": 0.9504950495049505,
+     "family_mean": 0.9677694514215012,
+     "family_median": 1.0
+    },
+    "M3": {
+     "pooled": 0.7570977917981072,
+     "family_mean": 0.7819751364598801,
+     "family_median": 0.9473684210526315
+    }
+   },
+   "localism": {
+    "all_multisite|M0": {
+     "delta": 0.08359499423806505,
+     "null": -0.01023747943012722,
+     "sd": 0.10561366548268726,
+     "p_localism": 0.19460179940019992,
+     "p_two_sided": 0.388870376541153,
+     "within_pairs": 952,
+     "cross_pairs": 649,
+     "families": 14,
+     "within_identical": 0.7153361344537815,
+     "cross_identical": 0.6317411402157165
+    },
+    "variable_multisite|M0": {
+     "delta": 0.09407480411275837,
+     "null": -0.0006820813021337274,
+     "sd": 0.11165252962942057,
+     "p_localism": 0.2069310229923359,
+     "p_two_sided": 0.4135288237254249,
+     "within_pairs": 926,
+     "cross_pairs": 618,
+     "families": 10,
+     "within_identical": 0.7073434125269978,
+     "cross_identical": 0.6132686084142395
+    },
+    "variable_firewalled|M1": {
+     "delta": 0.20422025257791687,
+     "null": 0.025846667885713784,
+     "sd": 0.06917157853812247,
+     "p_localism": 0.020993002332555816,
+     "p_two_sided": 0.04165278240586471,
+     "within_pairs": 685,
+     "cross_pairs": 504,
+     "families": 9,
+     "within_identical": 0.9562043795620438,
+     "cross_identical": 0.751984126984127
+    },
+    "variable_subscript_merged|M3": {
+     "delta": 0.09407480411275837,
+     "null": -0.0012405654062741123,
+     "sd": 0.11176952447179143,
+     "p_localism": 0.20626457847384205,
+     "p_two_sided": 0.4121959346884372,
+     "within_pairs": 926,
+     "cross_pairs": 618,
+     "families": 10,
+     "within_identical": 0.7073434125269978,
+     "cross_identical": 0.6132686084142395
+    }
+   },
+   "documents": 362,
+   "multisign_tokens": 1383
+  },
+  {
+   "clean_occurrences": 803,
+   "clean_types": 524,
+   "anchor_types": 48,
+   "families": 43,
+   "variable_families": 22,
+   "variable_share": 0.5116279069767442,
+   "final_only_share_of_variable": 0.3181818181818182,
+   "streams": {
+    "SPELLING (medial-bearing)": 11,
+    "PREFIX-AMBIG (initial-only)": 2,
+    "INFL-AMBIG (final-only)": 7,
+    "EDGE-MIXED (FINAL+INITIAL)": 2
+   },
+   "token_majority_share": 0.8108108108108109,
+   "index": {
+    "M0": {
+     "pooled": 0.6260601387818041,
+     "family_mean": 0.7551434095620142,
+     "family_median": 0.8
+    },
+    "M1": {
+     "pooled": 0.7667610953729934,
+     "family_mean": 0.8424262637763011,
+     "family_median": 1.0
+    },
+    "M2": {
+     "pooled": 0.803960396039604,
+     "family_mean": 0.8817427092391733,
+     "family_median": 1.0
+    },
+    "M3": {
+     "pooled": 0.6260601387818041,
+     "family_mean": 0.7551434095620142,
+     "family_median": 0.8
+    }
+   },
+   "localism": {
+    "all_multisite|M0": {
+     "delta": 0.33381581841532026,
+     "null": 0.038919445796757574,
+     "sd": 0.06261757522640661,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 431,
+     "cross_pairs": 327,
+     "families": 22,
+     "within_identical": 0.5754060324825986,
+     "cross_identical": 0.2415902140672783
+    },
+    "variable_multisite|M0": {
+     "delta": 0.3732109079445145,
+     "null": 0.05276573041946598,
+     "sd": 0.06658249343162496,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 416,
+     "cross_pairs": 305,
+     "families": 17,
+     "within_identical": 0.5600961538461539,
+     "cross_identical": 0.18688524590163935
+    },
+    "variable_firewalled|M1": {
+     "delta": 0.3976047904191617,
+     "null": 0.07513119556390337,
+     "sd": 0.08660631196798078,
+     "p_localism": 0.0023325558147284237,
+     "p_two_sided": 0.00433188937020993,
+     "within_pairs": 334,
+     "cross_pairs": 190,
+     "families": 17,
+     "within_identical": 0.6976047904191617,
+     "cross_identical": 0.3
+    },
+    "variable_subscript_merged|M3": {
+     "delta": 0.3732109079445145,
+     "null": 0.05246636017296858,
+     "sd": 0.06531910293026556,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 416,
+     "cross_pairs": 305,
+     "families": 17,
+     "within_identical": 0.5600961538461539,
+     "cross_identical": 0.18688524590163935
+    }
+   },
+   "documents": 391,
+   "multisign_tokens": 1381
+  },
+  {
+   "clean_occurrences": 897,
+   "clean_types": 508,
+   "anchor_types": 52,
+   "families": 47,
+   "variable_families": 23,
+   "variable_share": 0.48936170212765956,
+   "final_only_share_of_variable": 0.4782608695652174,
+   "streams": {
+    "SPELLING (medial-bearing)": 7,
+    "EDGE-MIXED (FINAL+INITIAL)": 2,
+    "INFL-AMBIG (final-only)": 11,
+    "PREFIX-AMBIG (initial-only)": 3
+   },
+   "token_majority_share": 0.8507109004739336,
+   "index": {
+    "M0": {
+     "pooled": 0.7612568837058633,
+     "family_mean": 0.7898779874318264,
+     "family_median": 1.0
+    },
+    "M1": {
+     "pooled": 0.8861236802413273,
+     "family_mean": 0.9009324915309742,
+     "family_median": 1.0
+    },
+    "M2": {
+     "pooled": 0.9219301686936053,
+     "family_mean": 0.9357427178124763,
+     "family_median": 1.0
+    },
+    "M3": {
+     "pooled": 0.7612568837058633,
+     "family_mean": 0.7898779874318264,
+     "family_median": 1.0
+    }
+   },
+   "localism": {
+    "all_multisite|M0": {
+     "delta": 0.04625849261528947,
+     "null": -0.09457892914738375,
+     "sd": 0.11038305950257027,
+     "p_localism": 0.13128957014328557,
+     "p_two_sided": 0.2622459180273242,
+     "within_pairs": 806,
+     "cross_pairs": 313,
+     "families": 12,
+     "within_identical": 0.6724565756823822,
+     "cross_identical": 0.6261980830670927
+    },
+    "variable_multisite|M0": {
+     "delta": 0.235784543325527,
+     "null": -0.013683109089227735,
+     "sd": 0.15568468382993314,
+     "p_localism": 0.055314895034988334,
+     "p_two_sided": 0.11029656781072976,
+     "within_pairs": 610,
+     "cross_pairs": 175,
+     "families": 10,
+     "within_identical": 0.5672131147540984,
+     "cross_identical": 0.3314285714285714
+    },
+    "variable_firewalled|M1": {
+     "delta": 0.41228175797712224,
+     "null": 0.0016273232024425074,
+     "sd": 0.16710971300838454,
+     "p_localism": 0.015661446184605132,
+     "p_two_sided": 0.030989670109963344,
+     "within_pairs": 453,
+     "cross_pairs": 165,
+     "families": 10,
+     "within_identical": 0.7637969094922737,
+     "cross_identical": 0.3515151515151515
+    },
+    "variable_subscript_merged|M3": {
+     "delta": 0.235784543325527,
+     "null": -0.009212865902577189,
+     "sd": 0.1559283093584806,
+     "p_localism": 0.05631456181272909,
+     "p_two_sided": 0.11229590136621126,
+     "within_pairs": 610,
+     "cross_pairs": 175,
+     "families": 10,
+     "within_identical": 0.5672131147540984,
+     "cross_identical": 0.3314285714285714
+    }
+   },
+   "documents": 370,
+   "multisign_tokens": 1383
+  },
+  {
+   "clean_occurrences": 825,
+   "clean_types": 558,
+   "anchor_types": 43,
+   "families": 40,
+   "variable_families": 21,
+   "variable_share": 0.525,
+   "final_only_share_of_variable": 0.38095238095238093,
+   "streams": {
+    "SPELLING (medial-bearing)": 9,
+    "EDGE-MIXED (FINAL+INITIAL)": 1,
+    "INFL-AMBIG (final-only)": 8,
+    "PREFIX-AMBIG (initial-only)": 3
+   },
+   "token_majority_share": 0.8274647887323944,
+   "index": {
+    "M0": {
+     "pooled": 0.6695174098961515,
+     "family_mean": 0.7520444051478534,
+     "family_median": 0.8333333333333334
+    },
+    "M1": {
+     "pooled": 0.8810289389067524,
+     "family_mean": 0.8841259475407013,
+     "family_median": 1.0
+    },
+    "M2": {
+     "pooled": 0.9005751848808545,
+     "family_mean": 0.9192152332549869,
+     "family_median": 1.0
+    },
+    "M3": {
+     "pooled": 0.6695174098961515,
+     "family_mean": 0.7520444051478534,
+     "family_median": 0.8333333333333334
+    }
+   },
+   "localism": {
+    "all_multisite|M0": {
+     "delta": 0.48515959398312336,
+     "null": -0.049524272841257044,
+     "sd": 0.09251109790401167,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 629,
+     "cross_pairs": 260,
+     "families": 14,
+     "within_identical": 0.6120826709062003,
+     "cross_identical": 0.12692307692307692
+    },
+    "variable_multisite|M0": {
+     "delta": 0.5323642276422764,
+     "null": -0.023885114336456476,
+     "sd": 0.09831714957901992,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 625,
+     "cross_pairs": 246,
+     "families": 10,
+     "within_identical": 0.6096,
+     "cross_identical": 0.07723577235772358
+    },
+    "variable_firewalled|M1": {
+     "delta": 0.6635536398467432,
+     "null": 0.014995965138883259,
+     "sd": 0.11366247793124458,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 432,
+     "cross_pairs": 87,
+     "families": 10,
+     "within_identical": 0.8819444444444444,
+     "cross_identical": 0.21839080459770116
+    },
+    "variable_subscript_merged|M3": {
+     "delta": 0.5323642276422764,
+     "null": -0.02514950371492569,
+     "sd": 0.09615869606741512,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 625,
+     "cross_pairs": 246,
+     "families": 10,
+     "within_identical": 0.6096,
+     "cross_identical": 0.07723577235772358
+    }
+   },
+   "documents": 414,
+   "multisign_tokens": 1408
+  },
+  {
+   "clean_occurrences": 781,
+   "clean_types": 548,
+   "anchor_types": 49,
+   "families": 42,
+   "variable_families": 20,
+   "variable_share": 0.47619047619047616,
+   "final_only_share_of_variable": 0.35,
+   "streams": {
+    "SPELLING (medial-bearing)": 8,
+    "EDGE-MIXED (FINAL+INITIAL)": 2,
+    "INFL-AMBIG (final-only)": 7,
+    "PREFIX-AMBIG (initial-only)": 3
+   },
+   "token_majority_share": 0.7976653696498055,
+   "index": {
+    "M0": {
+     "pooled": 0.6410537870472008,
+     "family_mean": 0.7581539025866757,
+     "family_median": 1.0
+    },
+    "M1": {
+     "pooled": 0.8156424581005587,
+     "family_mean": 0.8575246765372816,
+     "family_median": 1.0
+    },
+    "M2": {
+     "pooled": 0.8500727802037845,
+     "family_mean": 0.9054705215419501,
+     "family_median": 1.0
+    },
+    "M3": {
+     "pooled": 0.6410537870472008,
+     "family_mean": 0.7581539025866757,
+     "family_median": 1.0
+    }
+   },
+   "localism": {
+    "all_multisite|M0": {
+     "delta": 0.31928119596384086,
+     "null": -0.0074364598268576165,
+     "sd": 0.05372411731318951,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 314,
+     "cross_pairs": 291,
+     "families": 19,
+     "within_identical": 0.6560509554140127,
+     "cross_identical": 0.33676975945017185
+    },
+    "variable_multisite|M0": {
+     "delta": 0.40775240384615385,
+     "null": 0.062226649125320374,
+     "sd": 0.05915589784417919,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 312,
+     "cross_pairs": 256,
+     "families": 16,
+     "within_identical": 0.6538461538461539,
+     "cross_identical": 0.24609375
+    },
+    "variable_firewalled|M1": {
+     "delta": 0.35243139142994706,
+     "null": 0.0712035956513194,
+     "sd": 0.07589409437262926,
+     "p_localism": 0.0006664445184938354,
+     "p_two_sided": 0.000999666777740753,
+     "within_pairs": 248,
+     "cross_pairs": 134,
+     "families": 16,
+     "within_identical": 0.8225806451612904,
+     "cross_identical": 0.4701492537313433
+    },
+    "variable_subscript_merged|M3": {
+     "delta": 0.40775240384615385,
+     "null": 0.06043706244783681,
+     "sd": 0.05870581165966022,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 312,
+     "cross_pairs": 256,
+     "families": 16,
+     "within_identical": 0.6538461538461539,
+     "cross_identical": 0.24609375
+    }
+   },
+   "documents": 383,
+   "multisign_tokens": 1382
+  },
+  {
+   "clean_occurrences": 823,
+   "clean_types": 536,
+   "anchor_types": 50,
+   "families": 47,
+   "variable_families": 23,
+   "variable_share": 0.48936170212765956,
+   "final_only_share_of_variable": 0.391304347826087,
+   "streams": {
+    "SPELLING (medial-bearing)": 11,
+    "INFL-AMBIG (final-only)": 9,
+    "EDGE-MIXED (FINAL+INITIAL)": 1,
+    "PREFIX-AMBIG (initial-only)": 2
+   },
+   "token_majority_share": 0.8475609756097561,
+   "index": {
+    "M0": {
+     "pooled": 0.7165605095541401,
+     "family_mean": 0.7670606776989756,
+     "family_median": 1.0
+    },
+    "M1": {
+     "pooled": 0.8875739644970414,
+     "family_mean": 0.8739121607081557,
+     "family_median": 1.0
+    },
+    "M2": {
+     "pooled": 0.9133964817320703,
+     "family_mean": 0.9036530845041484,
+     "family_median": 1.0
+    },
+    "M3": {
+     "pooled": 0.7165605095541401,
+     "family_mean": 0.7670606776989756,
+     "family_median": 1.0
+    }
+   },
+   "localism": {
+    "all_multisite|M0": {
+     "delta": 0.3739889243161604,
+     "null": -0.04747286618341052,
+     "sd": 0.08492519989240273,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 606,
+     "cross_pairs": 295,
+     "families": 23,
+     "within_identical": 0.5841584158415841,
+     "cross_identical": 0.21016949152542372
+    },
+    "variable_multisite|M0": {
+     "delta": 0.49089613967247914,
+     "null": 0.0048084949878876015,
+     "sd": 0.09100443704678651,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 557,
+     "cross_pairs": 247,
+     "families": 15,
+     "within_identical": 0.547576301615799,
+     "cross_identical": 0.05668016194331984
+    },
+    "variable_firewalled|M1": {
+     "delta": 0.6129402505410901,
+     "null": 0.11070258515091687,
+     "sd": 0.12227981189842016,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 386,
+     "cross_pairs": 79,
+     "families": 15,
+     "within_identical": 0.7901554404145078,
+     "cross_identical": 0.17721518987341772
+    },
+    "variable_subscript_merged|M3": {
+     "delta": 0.49089613967247914,
+     "null": 0.0067378164601248495,
+     "sd": 0.09190161345183973,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 557,
+     "cross_pairs": 247,
+     "families": 15,
+     "within_identical": 0.547576301615799,
+     "cross_identical": 0.05668016194331984
+    }
+   },
+   "documents": 421,
+   "multisign_tokens": 1400
+  },
+  {
+   "clean_occurrences": 886,
+   "clean_types": 539,
+   "anchor_types": 44,
+   "families": 41,
+   "variable_families": 20,
+   "variable_share": 0.4878048780487805,
+   "final_only_share_of_variable": 0.35,
+   "streams": {
+    "SPELLING (medial-bearing)": 9,
+    "INFL-AMBIG (final-only)": 7,
+    "PREFIX-AMBIG (initial-only)": 4
+   },
+   "token_majority_share": 0.8613333333333333,
+   "index": {
+    "M0": {
+     "pooled": 0.845950936428383,
+     "family_mean": 0.765950804515941,
+     "family_median": 1.0
+    },
+    "M1": {
+     "pooled": 0.9215517241379311,
+     "family_mean": 0.8773972812886561,
+     "family_median": 1.0
+    },
+    "M2": {
+     "pooled": 0.9665461121157324,
+     "family_mean": 0.9169266495769914,
+     "family_median": 1.0
+    },
+    "M3": {
+     "pooled": 0.845950936428383,
+     "family_mean": 0.765950804515941,
+     "family_median": 1.0
+    }
+   },
+   "localism": {
+    "all_multisite|M0": {
+     "delta": 0.09486552679444216,
+     "null": 0.006916624301306563,
+     "sd": 0.10014551863759548,
+     "p_localism": 0.17627457514161946,
+     "p_two_sided": 0.352215928023992,
+     "within_pairs": 1522,
+     "cross_pairs": 859,
+     "families": 20,
+     "within_identical": 0.8876478318002629,
+     "cross_identical": 0.7927823050058207
+    },
+    "variable_multisite|M0": {
+     "delta": 0.1395152904225293,
+     "null": 0.02882232481988598,
+     "sd": 0.13968531617433777,
+     "p_localism": 0.19060313228923692,
+     "p_two_sided": 0.3808730423192269,
+     "within_pairs": 1390,
+     "cross_pairs": 678,
+     "families": 13,
+     "within_identical": 0.8769784172661871,
+     "cross_identical": 0.7374631268436578
+    },
+    "variable_firewalled|M1": {
+     "delta": 0.11924164074833854,
+     "null": 0.028490196324225916,
+     "sd": 0.1323296516829743,
+     "p_localism": 0.19260246584471843,
+     "p_two_sided": 0.38487170943018995,
+     "within_pairs": 1339,
+     "cross_pairs": 632,
+     "families": 12,
+     "within_identical": 0.9103808812546677,
+     "cross_identical": 0.7911392405063291
+    },
+    "variable_subscript_merged|M3": {
+     "delta": 0.1395152904225293,
+     "null": 0.028288250890370438,
+     "sd": 0.1454402311488466,
+     "p_localism": 0.1919360213262246,
+     "p_two_sided": 0.38353882039320225,
+     "within_pairs": 1390,
+     "cross_pairs": 678,
+     "families": 13,
+     "within_identical": 0.8769784172661871,
+     "cross_identical": 0.7374631268436578
+    }
+   },
+   "documents": 369,
+   "multisign_tokens": 1430
+  },
+  {
+   "clean_occurrences": 900,
+   "clean_types": 555,
+   "anchor_types": 54,
+   "families": 50,
+   "variable_families": 27,
+   "variable_share": 0.54,
+   "final_only_share_of_variable": 0.48148148148148145,
+   "streams": {
+    "INFL-AMBIG (final-only)": 13,
+    "SPELLING (medial-bearing)": 10,
+    "EDGE-MIXED (FINAL+INITIAL)": 2,
+    "PREFIX-AMBIG (initial-only)": 2
+   },
+   "token_majority_share": 0.8242894056847545,
+   "index": {
+    "M0": {
+     "pooled": 0.6789650215620507,
+     "family_mean": 0.7523296446587469,
+     "family_median": 0.8181818181818182
+    },
+    "M1": {
+     "pooled": 0.8834164588528678,
+     "family_mean": 0.8791215603084003,
+     "family_median": 1.0
+    },
+    "M2": {
+     "pooled": 0.9171521035598705,
+     "family_mean": 0.916444684944685,
+     "family_median": 1.0
+    },
+    "M3": {
+     "pooled": 0.6789650215620507,
+     "family_mean": 0.7523296446587469,
+     "family_median": 0.8181818181818182
+    }
+   },
+   "localism": {
+    "all_multisite|M0": {
+     "delta": 0.2049512987012987,
+     "null": -0.008902455141739133,
+     "sd": 0.06892277062285025,
+     "p_localism": 0.0016661112962345886,
+     "p_two_sided": 0.002999000333222259,
+     "within_pairs": 616,
+     "cross_pairs": 352,
+     "families": 22,
+     "within_identical": 0.6737012987012987,
+     "cross_identical": 0.46875
+    },
+    "variable_multisite|M0": {
+     "delta": 0.220144508036752,
+     "null": -0.01454956027138468,
+     "sd": 0.07465503898118486,
+     "p_localism": 0.0013328890369876708,
+     "p_two_sided": 0.0023325558147284237,
+     "within_pairs": 563,
+     "cross_pairs": 324,
+     "families": 17,
+     "within_identical": 0.6429840142095915,
+     "cross_identical": 0.4228395061728395
+    },
+    "variable_firewalled|M1": {
+     "delta": 0.28720459467093495,
+     "null": 0.02476789989064728,
+     "sd": 0.09044319049535032,
+     "p_localism": 0.00866377874041986,
+     "p_two_sided": 0.016994335221592802,
+     "within_pairs": 430,
+     "cross_pairs": 247,
+     "families": 17,
+     "within_identical": 0.8418604651162791,
+     "cross_identical": 0.5546558704453441
+    },
+    "variable_subscript_merged|M3": {
+     "delta": 0.220144508036752,
+     "null": -0.02003852903084297,
+     "sd": 0.07254689389482312,
+     "p_localism": 0.000999666777740753,
+     "p_two_sided": 0.0016661112962345886,
+     "within_pairs": 563,
+     "cross_pairs": 324,
+     "families": 17,
+     "within_identical": 0.6429840142095915,
+     "cross_identical": 0.4228395061728395
+    }
+   },
+   "documents": 338,
+   "multisign_tokens": 1397
+  },
+  {
+   "clean_occurrences": 908,
+   "clean_types": 525,
+   "anchor_types": 54,
+   "families": 51,
+   "variable_families": 21,
+   "variable_share": 0.4117647058823529,
+   "final_only_share_of_variable": 0.42857142857142855,
+   "streams": {
+    "SPELLING (medial-bearing)": 8,
+    "EDGE-MIXED (FINAL+INITIAL)": 4,
+    "INFL-AMBIG (final-only)": 9
+   },
+   "token_majority_share": 0.8413461538461539,
+   "index": {
+    "M0": {
+     "pooled": 0.7343608340888486,
+     "family_mean": 0.8001832372757522,
+     "family_median": 1.0
+    },
+    "M1": {
+     "pooled": 0.9281894576012223,
+     "family_mean": 0.9078773617063126,
+     "family_median": 1.0
+    },
+    "M2": {
+     "pooled": 0.9375,
+     "family_mean": 0.9270060209942113,
+     "family_median": 1.0
+    },
+    "M3": {
+     "pooled": 0.7343608340888486,
+     "family_mean": 0.8001832372757522,
+     "family_median": 1.0
+    }
+   },
+   "localism": {
+    "all_multisite|M0": {
+     "delta": 0.13714031376085273,
+     "null": 0.13786684893740017,
+     "sd": 0.12142026037096419,
+     "p_localism": 0.49050316561146284,
+     "p_two_sided": 0.9806731089636788,
+     "within_pairs": 1373,
+     "cross_pairs": 504,
+     "families": 19,
+     "within_identical": 0.6212672978878369,
+     "cross_identical": 0.48412698412698413
+    },
+    "variable_multisite|M0": {
+     "delta": 0.01611496258206696,
+     "null": 0.01935032298842254,
+     "sd": 0.11583880900142843,
+     "p_localism": 0.48250583138953684,
+     "p_two_sided": 0.9646784405198268,
+     "within_pairs": 947,
+     "cross_pairs": 460,
+     "families": 15,
+     "within_identical": 0.4508975712777191,
+     "cross_identical": 0.43478260869565216
+    },
+    "variable_firewalled|M1": {
+     "delta": 0.2751927531722159,
+     "null": -0.04540781116203121,
+     "sd": 0.07760660196379361,
+     "p_localism": 0.0006664445184938354,
+     "p_two_sided": 0.000999666777740753,
+     "within_pairs": 465,
+     "cross_pairs": 311,
+     "families": 14,
+     "within_identical": 0.9182795698924732,
+     "cross_identical": 0.6430868167202572
+    },
+    "variable_subscript_merged|M3": {
+     "delta": 0.01611496258206696,
+     "null": 0.01698163109723018,
+     "sd": 0.11864673388012859,
+     "p_localism": 0.46984338553815397,
+     "p_two_sided": 0.939353548817061,
+     "within_pairs": 947,
+     "cross_pairs": 460,
+     "families": 15,
+     "within_identical": 0.4508975712777191,
+     "cross_identical": 0.43478260869565216
+    }
+   },
+   "documents": 344,
+   "multisign_tokens": 1406
+  },
+  {
+   "clean_occurrences": 835,
+   "clean_types": 506,
+   "anchor_types": 42,
+   "families": 39,
+   "variable_families": 21,
+   "variable_share": 0.5384615384615384,
+   "final_only_share_of_variable": 0.42857142857142855,
+   "streams": {
+    "SPELLING (medial-bearing)": 7,
+    "EDGE-MIXED (FINAL+INITIAL)": 2,
+    "PREFIX-AMBIG (initial-only)": 3,
+    "INFL-AMBIG (final-only)": 9
+   },
+   "token_majority_share": 0.8475073313782991,
+   "index": {
+    "M0": {
+     "pooled": 0.766107678729038,
+     "family_mean": 0.8004705323021278,
+     "family_median": 0.9166666666666666
+    },
+    "M1": {
+     "pooled": 0.9293361884368309,
+     "family_mean": 0.9269330950306752,
+     "family_median": 1.0
+    },
+    "M2": {
+     "pooled": 0.9633740288568258,
+     "family_mean": 0.9474435824775193,
+     "family_median": 1.0
+    },
+    "M3": {
+     "pooled": 0.766107678729038,
+     "family_mean": 0.8004705323021278,
+     "family_median": 0.9166666666666666
+    }
+   },
+   "localism": {
+    "all_multisite|M0": {
+     "delta": 0.2169677553122471,
+     "null": 0.1335022666690311,
+     "sd": 0.08249977145125785,
+     "p_localism": 0.1586137954015328,
+     "p_two_sided": 0.31689436854381875,
+     "within_pairs": 806,
+     "cross_pairs": 371,
+     "families": 19,
+     "within_identical": 0.8126550868486352,
+     "cross_identical": 0.5956873315363881
+    },
+    "variable_multisite|M0": {
+     "delta": 0.2809817792068595,
+     "null": 0.1483541227989345,
+     "sd": 0.09578253549160737,
+     "p_localism": 0.09730089970009996,
+     "p_two_sided": 0.19426857714095302,
+     "within_pairs": 750,
+     "cross_pairs": 311,
+     "families": 15,
+     "within_identical": 0.7986666666666666,
+     "cross_identical": 0.5176848874598071
+    },
+    "variable_firewalled|M1": {
+     "delta": 0.22562540198368375,
+     "null": 0.041549010802368926,
+     "sd": 0.08238763912103013,
+     "p_localism": 0.036654448517160945,
+     "p_two_sided": 0.07297567477507498,
+     "within_pairs": 645,
+     "cross_pairs": 229,
+     "families": 15,
+     "within_identical": 0.9286821705426357,
+     "cross_identical": 0.7030567685589519
+    },
+    "variable_subscript_merged|M3": {
+     "delta": 0.2809817792068595,
+     "null": 0.1481149755107192,
+     "sd": 0.09723628269737508,
+     "p_localism": 0.0959680106631123,
+     "p_two_sided": 0.19160279906697766,
+     "within_pairs": 750,
+     "cross_pairs": 311,
+     "families": 15,
+     "within_identical": 0.7986666666666666,
+     "cross_identical": 0.5176848874598071
+    }
+   },
+   "documents": 425,
+   "multisign_tokens": 1391
+  },
+  {
+   "clean_occurrences": 852,
+   "clean_types": 534,
+   "anchor_types": 37,
+   "families": 32,
+   "variable_families": 17,
+   "variable_share": 0.53125,
+   "final_only_share_of_variable": 0.35294117647058826,
+   "streams": {
+    "EDGE-MIXED (FINAL+INITIAL)": 1,
+    "SPELLING (medial-bearing)": 10,
+    "INFL-AMBIG (final-only)": 6
+   },
+   "token_majority_share": 0.779874213836478,
+   "index": {
+    "M0": {
+     "pooled": 0.5813278008298756,
+     "family_mean": 0.7528134318141291,
+     "family_median": 0.875
+    },
+    "M1": {
+     "pooled": 0.7800668151447662,
+     "family_mean": 0.8879677896285626,
+     "family_median": 1.0
+    },
+    "M2": {
+     "pooled": 0.8309608540925267,
+     "family_mean": 0.9012616066570588,
+     "family_median": 1.0
+    },
+    "M3": {
+     "pooled": 0.5813278008298756,
+     "family_mean": 0.7528134318141291,
+     "family_median": 0.875
+    }
+   },
+   "localism": {
+    "all_multisite|M0": {
+     "delta": 0.3007976456908018,
+     "null": 0.006648634073693556,
+     "sd": 0.08903584381485564,
+     "p_localism": 0.0006664445184938354,
+     "p_two_sided": 0.000999666777740753,
+     "within_pairs": 1219,
+     "cross_pairs": 412,
+     "families": 15,
+     "within_identical": 0.51681706316653,
+     "cross_identical": 0.21601941747572814
+    },
+    "variable_multisite|M0": {
+     "delta": 0.3913933532635292,
+     "null": 0.034954328506171764,
+     "sd": 0.09243090080469442,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 1153,
+     "cross_pairs": 358,
+     "families": 12,
+     "within_identical": 0.4891587163920208,
+     "cross_identical": 0.09776536312849161
+    },
+    "variable_firewalled|M1": {
+     "delta": 0.6577378232660148,
+     "null": 0.11649165254947602,
+     "sd": 0.10818225786116169,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 706,
+     "cross_pairs": 248,
+     "families": 12,
+     "within_identical": 0.7988668555240793,
+     "cross_identical": 0.14112903225806453
+    },
+    "variable_subscript_merged|M3": {
+     "delta": 0.3913933532635292,
+     "null": 0.030323406913058973,
+     "sd": 0.0935128284452865,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 1153,
+     "cross_pairs": 358,
+     "families": 12,
+     "within_identical": 0.4891587163920208,
+     "cross_identical": 0.09776536312849161
+    }
+   },
+   "documents": 403,
+   "multisign_tokens": 1381
+  },
+  {
+   "clean_occurrences": 927,
+   "clean_types": 568,
+   "anchor_types": 51,
+   "families": 45,
+   "variable_families": 23,
+   "variable_share": 0.5111111111111111,
+   "final_only_share_of_variable": 0.34782608695652173,
+   "streams": {
+    "EDGE-MIXED (FINAL+INITIAL)": 2,
+    "SPELLING (medial-bearing)": 9,
+    "INFL-AMBIG (final-only)": 8,
+    "PREFIX-AMBIG (initial-only)": 4
+   },
+   "token_majority_share": 0.8268733850129198,
+   "index": {
+    "M0": {
+     "pooled": 0.7232779097387173,
+     "family_mean": 0.7844290923321408,
+     "family_median": 0.9310344827586207
+    },
+    "M1": {
+     "pooled": 0.9107676969092722,
+     "family_mean": 0.8878523881397444,
+     "family_median": 1.0
+    },
+    "M2": {
+     "pooled": 0.9311926605504587,
+     "family_mean": 0.9321141757348654,
+     "family_median": 1.0
+    },
+    "M3": {
+     "pooled": 0.7232779097387173,
+     "family_mean": 0.7844290923321408,
+     "family_median": 0.9310344827586207
+    }
+   },
+   "localism": {
+    "all_multisite|M0": {
+     "delta": 0.13711032063633222,
+     "null": -0.07304156792006705,
+     "sd": 0.07122592890602217,
+     "p_localism": 0.006331222925691436,
+     "p_two_sided": 0.012329223592135955,
+     "within_pairs": 936,
+     "cross_pairs": 519,
+     "families": 17,
+     "within_identical": 0.7286324786324786,
+     "cross_identical": 0.5915221579961464
+    },
+    "variable_multisite|M0": {
+     "delta": 0.18991894110404262,
+     "null": -0.05959395753083195,
+     "sd": 0.07574370876720099,
+     "p_localism": 0.0023325558147284237,
+     "p_two_sided": 0.00433188937020993,
+     "within_pairs": 880,
+     "cross_pairs": 443,
+     "families": 13,
+     "within_identical": 0.7113636363636363,
+     "cross_identical": 0.5214446952595937
+    },
+    "variable_firewalled|M1": {
+     "delta": 0.3075425038639876,
+     "null": 0.01157273987618427,
+     "sd": 0.047172313511872586,
+     "p_localism": 0.0003332222592469177,
+     "p_two_sided": 0.0003332222592469177,
+     "within_pairs": 647,
+     "cross_pairs": 350,
+     "families": 13,
+     "within_identical": 0.9675425038639877,
+     "cross_identical": 0.66
+    },
+    "variable_subscript_merged|M3": {
+     "delta": 0.18991894110404262,
+     "null": -0.057905151819535525,
+     "sd": 0.07595939492987998,
+     "p_localism": 0.0026657780739753416,
+     "p_two_sided": 0.004998333888703766,
+     "within_pairs": 880,
+     "cross_pairs": 443,
+     "families": 13,
+     "within_identical": 0.7113636363636363,
+     "cross_identical": 0.5214446952595937
+    }
+   },
+   "documents": 392,
+   "multisign_tokens": 1422
+  }
+ ],
+ "comparison": {
+  "variable_share": {
+   "la": 0.5238095238095238,
+   "lb_min": 0.4,
+   "lb_median": 0.5111111111111111,
+   "lb_max": 0.6222222222222222,
+   "lb_draws": 20,
+   "placement": "WITHIN_LB"
+  },
+  "final_only_share_of_variable": {
+   "la": 0.4090909090909091,
+   "lb_min": 0.23529411764705882,
+   "lb_median": 0.4074074074074074,
+   "lb_max": 0.5357142857142857,
+   "lb_draws": 20,
+   "placement": "WITHIN_LB"
+  },
+  "token_majority_share": {
+   "la": 0.8287937743190662,
+   "lb_min": 0.779874213836478,
+   "lb_median": 0.8396739130434783,
+   "lb_max": 0.8613333333333333,
+   "lb_draws": 20,
+   "placement": "WITHIN_LB"
+  },
+  "index_M0_pooled": {
+   "la": 0.7511870845204178,
+   "lb_min": 0.5813278008298756,
+   "lb_median": 0.723267750213858,
+   "lb_max": 0.845950936428383,
+   "lb_draws": 20,
+   "placement": "WITHIN_LB"
+  },
+  "index_M0_family_mean": {
+   "la": 0.7504525966931982,
+   "lb_min": 0.708112452849295,
+   "lb_median": 0.7819751364598801,
+   "lb_max": 0.8099136919725154,
+   "lb_draws": 20,
+   "placement": "WITHIN_LB"
+  },
+  "index_M1_pooled": {
+   "la": 0.8071428571428572,
+   "lb_min": 0.7667610953729934,
+   "lb_median": 0.8921663442940039,
+   "lb_max": 0.9323671497584541,
+   "lb_draws": 20,
+   "placement": "WITHIN_LB"
+  },
+  "index_M1_family_mean": {
+   "la": 0.8360199717488461,
+   "lb_min": 0.8424262637763011,
+   "lb_median": 0.8879677896285626,
+   "lb_max": 0.9344401256797334,
+   "lb_draws": 20,
+   "placement": "BELOW_LB"
+  },
+  "index_M2_pooled": {
+   "la": 0.8947963800904978,
+   "lb_min": 0.803960396039604,
+   "lb_median": 0.9311926605504587,
+   "lb_max": 0.9665461121157324,
+   "lb_draws": 20,
+   "placement": "WITHIN_LB"
+  },
+  "index_M2_family_mean": {
+   "la": 0.9098714400814761,
+   "lb_min": 0.8817427092391733,
+   "lb_median": 0.9270060209942113,
+   "lb_max": 0.9677694514215012,
+   "lb_draws": 20,
+   "placement": "WITHIN_LB"
+  },
+  "index_M3_pooled": {
+   "la": 0.7673314339981007,
+   "lb_min": 0.5813278008298756,
+   "lb_median": 0.723267750213858,
+   "lb_max": 0.845950936428383,
+   "lb_draws": 20,
+   "placement": "WITHIN_LB"
+  },
+  "index_M3_family_mean": {
+   "la": 0.7528196253760163,
+   "lb_min": 0.708112452849295,
+   "lb_median": 0.7819751364598801,
+   "lb_max": 0.8099136919725154,
+   "lb_draws": 20,
+   "placement": "WITHIN_LB"
+  },
+  "localism_all_multisite|M0_delta": {
+   "la": 0.40148444190693694,
+   "lb_min": 0.008908139915004831,
+   "lb_median": 0.2169677553122471,
+   "lb_max": 0.48515959398312336,
+   "lb_draws": 20,
+   "placement": "WITHIN_LB"
+  },
+  "localism_variable_multisite|M0_delta": {
+   "la": 0.36347463211069625,
+   "lb_min": 0.01611496258206696,
+   "lb_median": 0.2809817792068595,
+   "lb_max": 0.5323642276422764,
+   "lb_draws": 20,
+   "placement": "WITHIN_LB"
+  },
+  "localism_variable_firewalled|M1_delta": {
+   "la": 0.30114296784192174,
+   "lb_min": 0.11924164074833854,
+   "lb_median": 0.3595624339610914,
+   "lb_max": 0.6635536398467432,
+   "lb_draws": 20,
+   "placement": "WITHIN_LB"
+  },
+  "localism_variable_subscript_merged|M3_delta": {
+   "la": 0.25519437733362615,
+   "lb_min": 0.01611496258206696,
+   "lb_median": 0.2809817792068595,
+   "lb_max": 0.5323642276422764,
+   "lb_draws": 20,
+   "placement": "WITHIN_LB"
+  },
+  "localism_power": {
+   "draws_testable": 20,
+   "draws_p_below_0.05": 14,
+   "draws": 20
+  }
+ }
+}

@@ -67,10 +67,10 @@ Not positively controlled, so they are stated as **not detected**:
 - **No traceable cross-document transaction flow.** 86% of names are hapaxes and carry no linkage information; this rests on machinery checks only. *(R520)*
 - **No meaningful within-tablet entry-sort.** A small quantity-sort tendency is detected (+0.036, p = 0.0007), and commodity grouping is supported. *(R525)*
 - **No grammatical-number agreement.** Only near-deterministic agreement is detectable at family sizes of 10–20. *(R532)*
-- **No vowel harmony.** There is no planted-harmony control. An OCP-like identical-onset deficit is detected and replicates in Linear B. *(R528)*
+- **No vowel harmony.** An OCP-like identical-onset deficit is detected and replicates in Linear B. Linear B, run through the same code at Linear A's size, shows a same-vowel excess in every sample (1.3 times chance, the footprint of its cluster spelling). Linear A shows none, so the harmony null is powered against a Linear B-strength effect. Linear A's identical-onset deficit is weaker than Linear B's (0.65 of chance against 0.35), and Linear A lacks Linear B's avoidance of same-place onsets and of repeated signs. *(R528, R725)*
 - **No cross-document tracking of individuals** (machinery only). *(R558)*
 - **No diachronic drift.** Place dominates time (commodity χ² 146 vs 20), but with one early archive time and place cannot be separated. *(R458, R554)*
-- **No certifiable orthographic site-localism.** Within-site agreement exceeds cross-site (p = 0.0017), but this is confounded with site-specific vocabulary; the clean formula test has 2 families. *(R538)*
+- **No certifiable orthographic site-localism.** Within-site agreement exceeds cross-site (p = 0.0017), but this is confounded with site-specific vocabulary; the clean formula test has 2 families. Linear B at the same size shows the same excess (DELTA +0.02 to +0.53 against Linear A's +0.36; p < 0.05 in 14 of 20 samples). Linear B's spread brackets almost all of R538's standardisation statistics. Linear A's spelling is about as standardised as Linear B's. *(R538, R726)*
 - **Textile.** R480 found TELA on one tablet; the Astra review found cloth signs on four documents the census missed. Open. *(R480, REEVALUATION §6)*
 - **The register seal is a vocabulary wall.** Whether one naming culture spans the admin and cult registers is underpowered. *(R557)*
 

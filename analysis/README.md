@@ -267,6 +267,20 @@ before their controls ran.
   reproduced its results file, one of the nine passes. Six get the "no match even at the loose level" verdict its
   Asherah comparison received, so R518's rejections carry no information.
 
+R725 and R726 give Linear A's structural statistics Linear B counterparts computed by each round's own code (the
+reevaluation's item D). The full corpus and 20 samples of Linear A's size are run, after each round has
+reproduced its own Linear A numbers.
+- R725 runs R528 on the in-repo Linear B lexicon.
+  - Linear B shows a same-vowel excess in every sample, the footprint of its cluster spelling. Linear A shows
+    none.
+  - Linear A's identical-onset deficit is half as strong as Linear B's.
+  - Linear A lacks Linear B's avoidance of same-place onsets and repeated signs, and its word-final onsets are
+    less selective than Linear B's.
+- R726 runs R538's source on the linearb.xyz documents. The substitutions are its input, its output and Linear
+  B's extra signs. Linear B's damage is written as lineara.xyz's lacuna mark. Linear B's spread brackets almost
+  every one of R538's standardisation statistics, the within-site localism excess included (Linear B's own test
+  succeeds in 14 of 20 samples).
+
 ## Cretan Hieroglyphic legacy guard
 
 The unnumbered `cretan_hieroglyphic*` scripts were deleted in the 2026-09-25 purge.

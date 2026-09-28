@@ -290,7 +290,8 @@ or function is named.
 The LB lexicon is now in-repo. Every Linear A orthographic statistic — the OCP
 deficit (R528), phonotactic signatures, alternation and standardisation rates
 (R538) — should carry its Linear B counterpart as a known-inflecting-language
-reference point. R687 already shows LA ≈ LB on alternation structure.
+reference point. R687 already shows LA ≈ LB on alternation structure. *(Run:
+R725 and R726, §22.)*
 
 **E. Palaeographic scribe clustering** from SigLA drawings (research use under
 CC BY-NC-SA; assets never committed) — a change of object that the public
@@ -396,7 +397,8 @@ directory, never part of the frozen baseline) rather than a ban.
 2. R689/R691 and R690 are run: the alternation route to series values is
    closed (rho ≈ 1), and orthographic variation is favoured at 86% power for an
    LB-strength signature. The remaining compute-bound items are A, D and E.
-   *(A is run as R723/R724 (§21) and E as R720/R721 (§20); D remains.)*
+   *(A is run as R723/R724 (§21), E as R720/R721 (§20) and D as R725/R726
+   (§22).)*
 3. Declare R682 the provenance endpoint and stop provenance rounds until new
    data arrives.
 4. Test hygiene: tests must not regenerate tracked outputs; hash-compared
@@ -1081,6 +1083,31 @@ the identification is unsupported and untested, not refuted.
 
 This completes item A as §3 scoped it. Item D, Linear B reference values for the structural statistics, is the
 last compute-bound item.
+
+## 22. Linear B as the reference for the structural statistics (R725, R726)
+
+Item D of §3 asked that Linear A's structural statistics carry Linear B counterparts computed the same way. R725
+(phonotactics, R528) and R726 (spelling, R538) run each round's own code on Linear B. Each covers the full corpus
+and 20 samples of Linear A's size, after the round has reproduced its own Linear A numbers. Both were registered
+(eddbb0b, 768cfd9) before their Linear B runs.
+
+The phonotactics separate the scripts. Linear B has a same-vowel excess in every sample, the footprint of its rule
+of writing a consonant cluster with the following vowel. Linear A has none. R528's "no vowel harmony" is therefore
+a powered negative against an effect of Linear B's size. Both scripts avoid identical onsets in adjacent
+syllables, but Linear B far more (0.35 of chance against 0.65). Linear B also avoids same-place onsets and
+repeated signs, where Linear A avoids neither. Linear A's word-final onsets are less selective than in any Linear B
+sample. That is the edge-side view of R692's finding that Linear A lacks Linear B's suffixal inflection.
+
+The spelling does not separate them. At Linear A's size, Linear B's spread brackets almost every one of R538's
+statistics: how many families vary, where they vary, the four standardisation indices, and the within-site
+excess. Linear B's own localism test succeeds in 14 of 20 samples. Linear A's orthography is as standardised as a
+Mycenaean administrative one, and its site-local agreement is ordinary for such a script.
+
+Together with R687 (alternation structure, LA ≈ LB), R690 and R707 (the final-vowel oppositions, LA flat, LB
+structured) and R692 (the directional entropy, LA lacking LB's asymmetry), the reference is now in place for the
+programme's structural statistics. The picture is consistent. Linear A was written with the same kind of
+standardised syllabic orthography as Linear B, but its sign sequences do not look like Linear B's writing of
+Greek: no same-vowel spelling footprint, weaker onset dissimilation, and no suffixal-inflection edges.
 
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. Its claims are about instruments.*

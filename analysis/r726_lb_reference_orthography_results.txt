@@ -1,0 +1,43 @@
+R726 -- LINEAR B REFERENCE VALUES FOR R538's ORTHOGRAPHIC STANDARDISATION (item D, part 2)
+==============================================================================
+
+FIREWALL: spelling statistics of two corpora; no reading, value or affiliation.
+
+0. INPUTS AND FIDELITY
+  R538 executed on its own Linear A input reproduces its committed results (as a multiset of lines): True
+  Linear B: linearb.xyz @ 84e0b00 LinearBInscriptions.js (local research copy, not committed)
+  sha256 5c19300f81cffb3b83b5c79b6a7b8f565b8e895ae3365f293cccac58990a6119; 5,832 inscriptions, 13,152 unbroken multi-sign tokens
+  20 draws matched to Linear A's 1,381 multi-sign tokens; seed 726; PYTHONHASHSEED=0
+
+1. THE CLEAN POOL AND THE FAMILIES
+                          Linear A   LB full   LB@LA-size min / median / max
+  clean occurrences             796      8157   781 / 853 / 927
+  clean types                   565      3171   491 / 546 / 583
+  anchor types (>=3)             44       508   35 / 49 / 55
+  anchored families              42       351   32 / 45 / 51
+  variable families              22       255   17 / 21 / 28
+  streams, Linear A: {'SPELLING (medial-bearing)': 6, 'EDGE-MIXED (FINAL+INITIAL)': 2, 'EDGE-MIXED (INITIAL+SUBSCR)': 1, 'INFL-AMBIG (final-only)': 9, 'PREFIX-AMBIG (initial-only)': 4}
+  streams, LB full : {'SPELLING (medial-bearing)': 154, 'EDGE-MIXED (FINAL+INITIAL)': 21, 'INFL-AMBIG (final-only)': 64, 'PREFIX-AMBIG (initial-only)': 14, 'SUBSCRIPT-ONLY': 2}
+
+2. STATISTICS AND THEIR PLACEMENT
+  statistic                                  Linear A   LB full   LB@LA-size min / median / max   placement
+  variable_share                                0.524     0.726   0.400 / 0.511 / 0.622   WITHIN_LB
+  final_only_share_of_variable                  0.409     0.251   0.235 / 0.407 / 0.536   WITHIN_LB
+  token_majority_share                          0.829     0.668   0.780 / 0.840 / 0.861   WITHIN_LB
+  index_M0_pooled                               0.751     0.466   0.581 / 0.723 / 0.846   WITHIN_LB
+  index_M0_family_mean                          0.750     0.603   0.708 / 0.782 / 0.810   WITHIN_LB
+  index_M1_pooled                               0.807     0.553   0.767 / 0.892 / 0.932   WITHIN_LB
+  index_M1_family_mean                          0.836     0.727   0.842 / 0.888 / 0.934   BELOW_LB
+  index_M2_pooled                               0.895     0.574   0.804 / 0.931 / 0.967   WITHIN_LB
+  index_M2_family_mean                          0.910     0.771   0.882 / 0.927 / 0.968   WITHIN_LB
+  index_M3_pooled                               0.767     0.466   0.581 / 0.723 / 0.846   WITHIN_LB
+  index_M3_family_mean                          0.753     0.605   0.708 / 0.782 / 0.810   WITHIN_LB
+  localism_all_multisite|M0_delta               0.401     0.340   0.009 / 0.217 / 0.485   WITHIN_LB
+  localism_variable_multisite|M0_delta          0.363     0.343   0.016 / 0.281 / 0.532   WITHIN_LB
+  localism_variable_firewalled|M1_delta         0.301     0.437   0.119 / 0.360 / 0.664   WITHIN_LB
+  localism_variable_subscript_merged|M3_delta    0.255     0.343   0.016 / 0.281 / 0.532   WITHIN_LB
+
+3. THE LOCALISM TEST (variable multi-site families, mode M0)
+  Linear A  13 families; within 0.714 vs cross 0.350; DELTA +0.363 (null +0.112 +/- 0.071); p(localism) 0.0017
+  LB full   175 families; within 0.529 vs cross 0.186; DELTA +0.343 (null +0.063 +/- 0.020); p(localism) 0.0003
+  LB@LA-size: testable in 20/20 draws; p(localism) < 0.05 in 14

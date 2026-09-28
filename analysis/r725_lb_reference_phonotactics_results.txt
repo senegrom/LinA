@@ -1,0 +1,50 @@
+R725 -- LINEAR B REFERENCE VALUES FOR R528's PHONOTACTIC STATISTICS (item D, part 1)
+==============================================================================
+
+FIREWALL: the transliterated script stream of two corpora; no phoneme, value or affiliation is named.
+
+0. INPUTS AND FIDELITY
+  Linear A: R528's loader, 763 types / 1074 tokens; every printed R528 value reproduced: True
+  Linear B: data/external/zolden/lb_lexicon.tsv, 3,713 types / 10,194 tokens after R528's filters (*NN-bearing (excluded) 125, INCLUDED 3713, sign outside the grid (excluded) 1)
+  20 draws of 763 Linear B types; R_PERM 2000 per null; seed 725
+
+1. THE HEADLINE STATISTICS (types; consonant tests exclude words with an adjacent identical sign)
+  statistic                   null    LA obs   LA z   LA verdict |  LB full obs  z     verdict |  LB@LA-size z min/median/max  verdicts fired  placement
+  V identity                  NULL-1 0.2760  +0.96  NULL     | 0.2829 +12.18  EXCESS   |  +3.87  +5.82  +6.65  EXCESS 20              BELOW_LB
+  V identity                  NULL-2 0.2760  -0.29  NULL     | 0.2829 +12.71  EXCESS   |  +3.46  +5.81  +7.24  EXCESS 20              BELOW_LB
+  V identity                  NULL-3 0.2760  -0.42  NULL     | 0.2829 +14.60  EXCESS   |  +4.79  +6.74  +8.25  EXCESS 20              BELOW_LB
+  V back/front class          NULL-1 0.5225  +0.94  NULL     | 0.5319  +0.19  NULL     |  -1.81  +0.16  +1.69  NULL 20                WITHIN_LB
+  V back/front class          NULL-2 0.5225  -0.13  NULL     | 0.5319  +0.83  NULL     |  -1.13  +0.33  +2.22  NULL 20                WITHIN_LB
+  V back/front class          NULL-3 0.5225  -0.10  NULL     | 0.5319  +3.31  EXCESS   |  +0.14  +1.48  +3.27  EXCESS 5, NULL 15      BELOW_LB
+  V height class              NULL-1 0.3626  +1.30  NULL     | 0.3989  +5.45  EXCESS   |  +0.56  +2.96  +4.34  EXCESS 15, NULL 5      WITHIN_LB
+  V height class              NULL-2 0.3626  -0.68  NULL     | 0.3989  +4.93  EXCESS   |  -0.04  +2.42  +3.53  EXCESS 10, NULL 10     BELOW_LB
+  V height class              NULL-3 0.3626  -1.00  NULL     | 0.3989  +7.26  EXCESS   |  +1.53  +3.43  +4.55  EXCESS 19, NULL 1      BELOW_LB
+  C identical onset (OCP)     NULL-1 0.0506  -1.00  NULL     | 0.0276  -7.84  DEFICIT  |  -4.48  -3.38  -1.76  DEFICIT 18, NULL 2     ABOVE_LB
+  C identical onset (OCP)     NULL-2 0.0506  -3.45  DEFICIT  | 0.0276 -14.92  DEFICIT  |  -7.49  -6.65  -5.52  DEFICIT 20             ABOVE_LB
+  C identical onset (OCP)     NULL-3 0.0506  -3.49  DEFICIT  | 0.0276 -15.96  DEFICIT  |  -7.81  -7.01  -5.91  DEFICIT 20             ABOVE_LB
+  C same place, other onset   NULL-2 0.3539  +0.39  NULL     | 0.2182  -6.07  DEFICIT  |  -3.54  -2.66  -1.75  DEFICIT 15, NULL 5     ABOVE_LB
+  C same place, other onset   NULL-3 0.3539  -0.23  NULL     | 0.2182  -7.89  DEFICIT  |  -4.33  -3.64  -2.81  DEFICIT 20             ABOVE_LB
+  identical sign adjacency    NULL-2 0.0205  -1.55  NULL     | 0.0096  -8.80  DEFICIT  |  -5.20  -3.93  -3.43  DEFICIT 20             ABOVE_LB
+  identical sign adjacency    NULL-3 0.0205  -1.19  NULL     | 0.0096  -7.46  DEFICIT  |  -4.85  -3.33  -2.71  DEFICIT 20             ABOVE_LB
+
+2. WORD EDGES (tokens, words of three or more signs; total-variation distance final vs medial)
+  vowels  LA 0.1726 (p 0.0005) | LB full 0.2637 (p 0.0005) | LB@LA-size 0.1464 / 0.2937 / 0.3451, p < 0.01 in 20/20  WITHIN_LB
+  onsets  LA 0.1661 (p 0.0005) | LB full 0.2580 (p 0.0005) | LB@LA-size 0.2687 / 0.3323 / 0.4389, p < 0.01 in 20/20  BELOW_LB
+
+READING (the rule fixed in the script header)
+  V identity                  NULL-1 LA NULL     BELOW_LB ; R528's rule fires in 20/20 Linear B draws of Linear A's size
+  V identity                  NULL-2 LA NULL     BELOW_LB ; R528's rule fires in 20/20 Linear B draws of Linear A's size
+  V identity                  NULL-3 LA NULL     BELOW_LB ; R528's rule fires in 20/20 Linear B draws of Linear A's size
+  V back/front class          NULL-1 LA NULL     WITHIN_LB; R528's rule fires in 0/20 Linear B draws of Linear A's size
+  V back/front class          NULL-2 LA NULL     WITHIN_LB; R528's rule fires in 0/20 Linear B draws of Linear A's size
+  V back/front class          NULL-3 LA NULL     BELOW_LB ; R528's rule fires in 5/20 Linear B draws of Linear A's size
+  V height class              NULL-1 LA NULL     WITHIN_LB; R528's rule fires in 15/20 Linear B draws of Linear A's size
+  V height class              NULL-2 LA NULL     BELOW_LB ; R528's rule fires in 10/20 Linear B draws of Linear A's size
+  V height class              NULL-3 LA NULL     BELOW_LB ; R528's rule fires in 19/20 Linear B draws of Linear A's size
+  C identical onset (OCP)     NULL-1 LA NULL     ABOVE_LB ; R528's rule fires in 18/20 Linear B draws of Linear A's size
+  C identical onset (OCP)     NULL-2 LA DEFICIT  ABOVE_LB ; R528's rule fires in 20/20 Linear B draws of Linear A's size
+  C identical onset (OCP)     NULL-3 LA DEFICIT  ABOVE_LB ; R528's rule fires in 20/20 Linear B draws of Linear A's size
+  C same place, other onset   NULL-2 LA NULL     ABOVE_LB ; R528's rule fires in 15/20 Linear B draws of Linear A's size
+  C same place, other onset   NULL-3 LA NULL     ABOVE_LB ; R528's rule fires in 20/20 Linear B draws of Linear A's size
+  identical sign adjacency    NULL-2 LA NULL     ABOVE_LB ; R528's rule fires in 20/20 Linear B draws of Linear A's size
+  identical sign adjacency    NULL-3 LA NULL     ABOVE_LB ; R528's rule fires in 20/20 Linear B draws of Linear A's size
