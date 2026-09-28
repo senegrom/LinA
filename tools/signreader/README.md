@@ -258,6 +258,26 @@ our validation split, not on this benchmark.
 | linearb.xyz (github.com/mwenge/LinearBExplorer): 16,318 Linear B sign boxes; 13,211 labelled by transcription order (checked visually on 15 images) | Linear B pretraining (classifier v2, detector v2) | no licence stated: local research copy only |
 | Wikimedia Commons museum photos | out-of-distribution checks | per-file free licences (see the catalogue manifest) |
 | BOTHROS `eval/heldout/la_oracle.json` and benchmark weights | benchmark only | CC BY-NC-SA 4.0; not redistributed |
+| EFA photothèque (Archimage R3042): MA 10, colour slide, IIIF 4252x2610 | reference photograph | CC BY-NC-SA 4.0 |
+| Montecchi 2019 (*Contare a Haghia Triada*, CNR eprints 23866): colour plates of HT 20, 27, 31, 94a, 100, 123a | colour test photographs | volume CC BY-NC-ND 2.5; photographs © Heraklion Archaeological Museum |
+| Heraklion Archaeological Museum collection (ca.heraklionmuseum.gr): 19 Linear A-inscribed objects, 700 px, watermarked | colour views of non-tablet inscriptions | no licence stated: local research copy only |
+
+### Better sources (surveyed 2026-09-28)
+
+The photographs above are GORILA's plates as 150 dpi grayscale scans; CEFAEL serves the same scans. SigLA's
+drawings are Krita raster tracings of GORILA's drawings, one layer per sign (Salgarella and Castellan 2021, §3.2). They
+therefore carry no stroke paths, and they record GORILA's draughtsman and SigLA's tracer before the scribe. That may be
+why the drawings did not recover scribal hands (R720, R721).
+
+The sources that would change this are not open:
+- **INSCRIBE** (ERC, Bologna) has 3D models of **72 Linear A objects** (48 tablets, most from Khania and Phaistos),
+  listed at inscribercproject.com/Linear_A.php. They are for viewing; reproduction needs written permission.
+- **RTI** of Linear A exists (Giorgi and Lopez 2026, doi:10.1016/j.daach.2026.e00508; the Greco and Flouda
+  acquisitions at Heraklion), unreleased.
+- The **EFA photothèque** publishes only ~7% of its holdings. Its one public Linear A slide (MA 10) resolves individual
+  strokes and their overlaps at about four times GORILA's resolution.
+
+Any of the three would allow stroke-level (ductus) features, which item E needs, and relit renderings for the reader.
 
 **Legal basis for the local copies (Germany):**
 - §§ 44b, 60c and 60d UrhG allow text and data mining and copies for non-commercial scientific research.
