@@ -69,6 +69,7 @@ standard library.
 | `r649` | Preregistered raw-codepoint replacement using seven atomic observable position profiles; pending generated raw tables |
 | `r650` | Sign 031 materiality audit: five apparent families, but no support-matched securely ordered bare/+031 paradigm; suffix not identified |
 | `r651` | Davis 2024 pair-overlap audit: CH→LA 32/60 reproduces, but the fixed-inventory null establishes non-random transfer rather than same-language identity |
+| `r727` | Davis 2024 against known answers: Greek in Linear B reaches his z ≥ 2 bar against Linear A in 20–36% of 60-pair samples, so the control does not decide (UNRELIABLE); CH→LA sits above 93–98% of them (CH_LA_INTERMEDIATE); the degree-preserving null is underpowered by its registered gate (DEGREE_NULL_UNPOWERED) |
 | `r652` | Master correction queue + live-prediction register (reports/queue/); stroke-edit typology for the five pending numerals |
 | `r653` | CORPUS_TRANSLATION.md edition 4: one adopted edition-anchored correction (HT119 67→68) + source-trust annotation layer (203 records); folds the r654 consensus decision into the readable flagship |
 | `r654` | Consensus-edition branch merged as apparatus (three surfaces; 1 adopted change = the edition-4 HT119 adoption; 0 grade moves); merge review + repairs in `reports/r654/`; blob packaging removed — sources committed plain, hashes preserved; interpretive revision 1 neutralizes the legacy ≈-gloss family (88 entries, 26 records) |
@@ -280,6 +281,21 @@ reproduced its own Linear A numbers.
   B's extra signs. Linear B's damage is written as lineara.xyz's lacuna mark. Linear B's spread brackets almost
   every one of R538's standardisation statistics, the within-site localism excess included (Linear B's own test
   succeeds in 14 of 20 samples).
+
+R727 tests Davis 2024's syllabotactic criterion (z ≥ 2 = "same language"; Cretan Hieroglyphic against Linear A at
+z 2.91) against known answers. It was registered in fb559de before any text was scored. Davis's tables were decoded
+from the open-access chapter, are kept local (`LINA_DAVIS_TABLES`) and reproduce his four scores exactly and his z to
+two decimals. The Linear B documents are the local linearb.xyz copy (`LINA_LINEARB_JS`).
+- Shared-script control: 1,000 random 60-pair Linear B texts against his Linear A benchmark reach the bar in 35.8% of
+  draws (19.5% without names) with only the signs used permuted, and in 93.3% with all 21 signs. Verdict UNRELIABLE:
+  the control does not decide. Failing needed ≥ 50% under the present-signs null, with and without names; holding
+  needed ≤ 5% under the all-21 null. His CH->LA score sits above 93.4% of these samples (97.8% without names;
+  CH_LA_INTERMEDIATE).
+- Degree-preserving null (every sign keeps its partner counts and self-pairs): verdict DEGREE_NULL_UNPOWERED (power
+  0.76 < 0.80 in one same-language control). CH->LA's z_deg 1.29 is reported but uninformative; the null keeps Davis's
+  Cypriot->Linear B control at 2.22.
+- Reported: texts with only Linear B's sign frequencies reach the bar in 4.5% of synthetic pairs (with Linear A's on
+  both sides, 83%); Linear A texts against his Linear B benchmark reach it in 88%.
 
 ## Cretan Hieroglyphic legacy guard
 

@@ -349,6 +349,34 @@ The next programme did not reopen unconstrained cognate hunting. It froze the r5
   - So Linear A's spelling is about as standardised as Linear B's, a standardised administrative orthography, and its within-site agreement is ordinary for such a script: it is no sign of unusual local orthographies. R538's own caveat stands: family variation cannot separate spelling from inflection or vocabulary, so the matching final-only share is no evidence of inflection.
 
   `analysis/r726_lb_reference_orthography.py`, `reports/r726/`.
+- **R727 — Davis 2024's syllabotactic test against known answers (registered in fb559de): verdict A UNRELIABLE (the control does not decide), qualifier CH_LA_INTERMEDIATE, verdict B DEGREE_NULL_UNPOWERED (no conclusion).** Davis reads a pair-overlap z ≥ 2 as "same language". Against his uniform null, Cretan Hieroglyphic against Linear A reaches z 2.91 (p 0.003). R727 runs two of the controls R651 listed as missing for the step from "not chance" to "same language". Davis's tables were decoded from the open-access chapter and kept local; they reproduce his four scores exactly and his z to two decimals (his Monte Carlo means and SDs to within 0.012).
+  - **The shared-script control (primary).** Linear B writes Greek in a script taken over from Linear A. By Davis's own conclusion (p. 183), its language is not Linear A's.
+    - 1,000 random 60-pair Linear B texts were scored against his Linear A benchmark (Table 8.4).
+    - With only the signs a text uses permuted, 35.8% reach his bar. This extends his rule of leaving out signs that form no pair in the target (p. 169 n. 10).
+    - With all 21 signs permuted, as in his own Hieroglyphic test, 93.3% do.
+    - With the 2,802 listed name forms removed, 19.5% reach it; unglossed Minoan words and loanwords may remain. Complete words with the names kept give 36.5%.
+    - The draws are overlapping samples of one corpus, so each rate describes that corpus under its reading rule.
+    - Failing needed ≥ 50% under the present-signs null, with and without the names. Holding needed ≤ 5% under the all-21 null. The rates fall between, so the verdict is UNRELIABLE: the control does not decide.
+    - Every same-language control sample (Knossos↔Pylos, Linear A halves) reaches the bar under both nulls, so the criterion is sensitive. Its specificity for a related script is what stays open.
+  - **Where CH->LA sits.** Hieroglyphic uses all 21 signs, so its z is 2.91 under either null.
+    - Under the present-signs null its z is above 93.4% of the Linear B texts, and above 97.8% once their names are removed. That is the upper part of their range, short of the registered 1% bar (CH_LA_INTERMEDIATE).
+    - Under the all-21 null about half of the Linear B texts reach it (52%, and 43% without names).
+    - In raw overlap the median Linear B text scores 32 of 60, the same as Hieroglyphic. The difference in z comes from the signs each text uses.
+  - **The degree-preserving null (no conclusion).** Its tables keep every sign's numbers of distinct partners and its self-pairs.
+    - It is calibrated: it fires on 1.5–2.5% of synthetic texts with no pair structure.
+    - It does not miss Davis's Cypriot->Linear B control (z_deg 2.22), so the registered qualifier is not triggered.
+    - It caught same-language text in 83% (Knossos→Pylos), 76% (Pylos→Knossos) and 98% (Linear A halves) of draws. The registered gate required 80% in every control, so verdict B is DEGREE_NULL_UNPOWERED.
+    - CH->LA's z_deg, 1.29 (p 0.14), is reported but uninformative by the registered rule. The power controls were far stronger signals (median present-signs z 4.4–5.7, against 2.91).
+    - Two variants that R727 neither calibrated nor power-checked give 1.06 (target rewired, p 0.19) and 1.77 (degree-binned remapping, p 0.06).
+  - **Reported only:**
+    - Texts with Linear B's sign frequencies and no pair structure reach the bar against a Linear A-frequency benchmark in 4.5% of synthetic pairs. So the real Linear B rate (35.8%) is not sign frequencies alone. Two texts that both have Linear A's sign frequencies reach it in 83%.
+    - Linear A texts against his Linear B benchmark reach the bar in 88% of draws. This is the analogue of his CH->LB test, which gave z 1.76.
+    - On his 10-sign control instrument, Linear B, like Cypriot, almost never reaches the bar against Linear A (0.2% of draws). On the 21-sign instrument the rate is 20–36%.
+    - His control experiment showed specificity on a dense instrument, not on the instrument his main experiment uses. On the 10-sign instrument a 60-pair target covers 60 of the 100 possible pairs, and Tables 8.7 and 8.8 hold 78 and 52.
+  - **Reading (registered).** Neither control decides. R727 leaves R651's verdict unchanged: the overlap is non-random homomorph pair transfer, which does not by itself distinguish a shared language from inherited script values. Hypothesis 2 gains no support from R727. The holdouts the CH plan asks for stay unscoreable, because Davis's tables carry no per-pair object, site or material.
+  - **R651 erratum.** `data/cross_script/davis_2024_syllabotactic_results.tsv` gives 140 benchmark pairs for Cypriot->Linear A. Davis's 10-sign Linear A benchmark (Table 8.8) has 52, and his Cypriot->Linear B benchmark (Table 8.7) has 78. For the 10-sign set R651's density expectation should divide by 100, not 441. The file is left unchanged because R727 pins it. No CH row or verdict of R651 is affected.
+
+  `analysis/r727_davis_syllabotactic_controls.py`, `reports/r727/` (local inputs: Davis's decoded tables, his PDF, linearb.xyz; none committed).
 - **R655 — the clean-core reader (`CLEAN_CORE.md`; descriptions corrected by R656–R663 above).** The 93 clean-core residue tokens (r646) render the remaining frontier with full context. Of 84 star-bearing tokens, **77 are fully codepoint-mapped** and only seven are true crosswalk gaps; the frontier is mostly **mapped but unvalued**, not uncatalogued. Zero are multi-sign pure-syllabic word candidates. Every token stays OPAQUE; this is a reading-target list, not readings.
 
 **Net result:** the evidence programme improves provenance, catches real corrections and encoding hazards, and creates executable tests for future editions. R664–R686 make the translation interface materially more honest and calibrate its onomastic, support-association, and deployment-transport layers: witness variants, sign content, encoded ordinal lineation, structural roles, attachments, display/review/onomastic/frontier provenance, lexical hypotheses, completeness, and transfer domains no longer collapse into one sentence. They change **none** of the inherited r573 coverage, affiliation, or lexical-reading grades, and they add no Linear A value, support-conditioned function, sign-class promotion, or cross-script structural candidate. P12/P33/P34 remain untriggered sensitivity checks, not confirmations.

@@ -1109,5 +1109,58 @@ programme's structural statistics. The picture is consistent. Linear A was writt
 standardised syllabic orthography as Linear B, but its sign sequences do not look like Linear B's writing of
 Greek: no same-vowel spelling footprint, weaker onset dissimilation, and no suffixal-inflection edges.
 
+## 23. Davis's Hieroglyphic–Linear A test against known answers (R727)
+
+Davis (2024, ch. 8 of the open-access *Cretan Hieroglyphic*) argues that Cretan Hieroglyphic and Linear A write the
+same language. His 2σ convention (p. 167, n. 8) is a threshold against chance alone. Against his uniform null,
+Hieroglyphic against Linear A reaches z = 2.91 (p = 0.003), and he reads z ≥ 2 as "same language". R651 recomputed his
+printed numbers and listed the controls that the step from "not chance" to "same language" lacks. R727 runs two of
+them. It was registered in fb559de before any Linear A or Linear B text was scored, after two pre-registration
+reviews. His tables were decoded from the chapter and kept local; they reproduce his four scores exactly and his z to
+two decimals.
+
+**The shared-script control does not decide (UNRELIABLE).** Linear B writes Greek in a script taken over from Linear
+A, and by Davis's own conclusion (p. 183) its language is not Linear A's. A thousand random 60-pair Linear B texts were
+scored against his Linear A benchmark.
+- With only the signs a text uses permuted, 35.8% reach his bar, and 19.5% once the listed names are removed. This
+  extends his rule of leaving out signs that form no pair in the target (p. 169 n. 10).
+- With all 21 signs permuted, as in his own Hieroglyphic test, 93.3% do.
+
+Failing needed at least 50% under the present-signs null, with and without the names; holding needed at most 5% under
+the all-21 null. The rates fall between the bars, so the control does not decide. Every same-language control sample
+reaches the bar, so the criterion is sensitive; its specificity for a related script is what stays open.
+
+Under the present-signs null, Hieroglyphic's score sits above 93.4% of the Linear B texts, and above 97.8% once their
+names are removed. That is the upper part of their range, short of the registered 1% bar (CH_LA_INTERMEDIATE). Under
+the all-21 null about half of the Linear B texts reach it.
+
+**The degree-preserving null gives no conclusion either (DEGREE_NULL_UNPOWERED).** Its tables keep every sign's
+numbers of distinct partners and its self-pairs. It is calibrated: it fires on 1.5–2.5% of synthetic texts with no
+pair structure. It also keeps Davis's own Cypriot→Linear B control above 2 (z_deg 2.22). But it caught same-language
+text in only 76% of Pylos→Knossos draws, under the registered 80% gate.
+
+Hieroglyphic→Linear A's z_deg, 1.29 (p 0.14), is therefore reported but uninformative: the controls that measured
+power were much stronger signals (median present-signs z 4.4–5.7, against 2.91). Two variants that R727 did not
+calibrate or power-check, target-rewired and degree-binned, give 1.06 and 1.77 (p 0.19 and 0.06).
+
+**Three reported facts.**
+- Texts with Linear B's sign frequencies and no pair structure reach Davis's bar against a Linear A-frequency
+  benchmark in 4.5% of synthetic pairs, so the real Linear B rate is not sign frequencies alone. Two synthetic texts
+  that both have Linear A's sign frequencies reach it in 83%.
+- Linear A texts against his Linear B benchmark reach it in 88% of draws. This is the analogue of his
+  Hieroglyphic→Linear B test, which gave z 1.76.
+- On his 10-sign control instrument, Linear B, like Cypriot, almost never reaches the bar against Linear A (0.2%); on
+  the 21-sign instrument the rate is 20–36%. His control experiment showed specificity on a dense instrument, not on
+  the instrument his main experiment uses. There, a 60-pair target covers 60 of the 100 possible pairs, and his Tables
+  8.7 and 8.8 hold 78 and 52.
+
+The draws are overlapping samples of one corpus, so each rate describes that corpus under its reading rule.
+
+R727 leaves R651's verdict unchanged. The Hieroglyphic–Linear A overlap is non-random homomorph pair transfer, which
+does not by itself distinguish a shared language from inherited script values. Hypothesis 2 gains no support from
+R727. The holdouts the Cretan Hieroglyphic plan asks for stay unscoreable, because his tables carry no per-pair object,
+site or material.
+
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
-(§18) is to withdraw two negatives as untested. Its claims are about instruments.*
+(§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;
+its control does not decide, and it names no language. Its claims are about instruments.*
