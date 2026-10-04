@@ -326,4 +326,6 @@ python make_bench_work.py BENCH  # indexes with BOTHROS's held-out tablets moved
 python benchmark_bothros.py --cls v1,v2 --bothros-records oracle_la_classifier_la_oracle.json
 ```
 
-Rebuilding the three dataset indexes with these scripts reproduces the ones used for the reported models exactly.
+The reported models were trained before `build_dataset.py` found the lineara.xyz images saved under escaped file names
+('?', '<', '>'; fixed 2026-10-04). Rebuilding `index.json` now adds those 27 images (235 boxes: 25 training images and
+2 validation images, none held out). Otherwise the three dataset indexes are reproduced exactly.

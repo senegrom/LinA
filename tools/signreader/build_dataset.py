@@ -25,6 +25,17 @@ def norm_label(lab: str) -> str:
     return lab.translate(SUB).strip()
 
 
+def image_path(name: str):
+    """The local file of a lineara.xyz image. The extraction saved names containing '?', '<' or '>' under escaped
+    names (lineara_files/_path_map.tsv: '?' -> '_3f_', '<' -> '_3c_', '>' -> '_3e_'); before this lookup those 27
+    images (235 sign boxes, among them all four views of PH(?)31a/b) were skipped as missing."""
+    path = LINEARA_IMAGES / f"{name}.jpg"
+    if path.exists():
+        return path
+    escaped = LINEARA_IMAGES / (name.replace("?", "_3f_").replace("<", "_3c_").replace(">", "_3e_") + ".jpg")
+    return escaped if escaped.exists() else None
+
+
 def main():
     raw = json.loads((WORK / "items_image_map.json").read_text(encoding="utf-8"))
     test_stems = {stem(d) for d in HELDOUT_DOCS}
@@ -34,8 +45,8 @@ def main():
     val_stems = set(rng.sample(pool, k=round(0.08 * len(pool))))
     images = {}
     for name, items in raw.items():
-        path = LINEARA_IMAGES / f"{name}.jpg"
-        if not path.exists():
+        path = image_path(name)
+        if path is None:
             continue
         boxes = [it for it in items if it.get("coords") and it.get("ideogram") not in (None, "*900")]
         if not boxes:
