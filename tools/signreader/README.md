@@ -134,6 +134,88 @@ same schedule without distillation) never beat v3 on validation. v4 is therefore
 photo gap does not close. It needs photographs the model has not seen, and many of the failures are signs that cannot
 be read from the photograph.
 
+### INSCRIBE 3D renders: no measurable gain (local experiment, INSCRIBE-derived)
+
+INSCRIBE's 3D models (a local research copy; see "Data") include 45 tablets that lineara.xyz has image maps for:
+- all 24 Khania tablets;
+- 16 from Phaistos;
+- two each from Haghia Triada and Mallia;
+- one from Knossos.
+
+**Registration.** `inscribe3d.py` turns each tablet face into a height field on a 0.1 mm grid. The face's GORILA
+facsimile image map is then registered onto the incised grooves of the relief. For 12 faces the facsimile does not fit,
+and SigLA's tracing is used instead. Two reviewers checked every overlay by eye, and an independent second review
+agreed with every face decision. 57 faces were accepted, keeping 649 of their 660 boxes; the 11 dropped boxes lie on
+breaks. Three faces were rejected: two narrow sides of MA 6, and PH 11.
+
+The second review flagged three more boxes, all faithful to an upstream image map that is itself wrong:
+- KH 88 "8" covers 3 of the numeral's 4 stroke columns;
+- PH 2 "1" lies beside its stroke;
+- MA 4a "50": the relief shows a sixth dot.
+
+These three are dropped for future runs. The runs below still contain them (3 of 577 training signs).
+
+**Renders.** `build_inscribe.py` renders each face under 12 lights: eight azimuths at 35° elevation, two at 20° and two
+at 55°. Shading is Lambertian with cast shadows, times the scan's vertex colour where there is one. That gives 684
+renders. Splits follow the tablet:
+- KH 5 and PH 6 (held-out documents): 50 test signs;
+- KH 18 and PH 25 (validation documents): 17 signs;
+- the other 53 faces: 577 training signs.
+
+**Training.** `train_classifier_v3r.py` trains v3's recipe with the renders as a fourth source. Each physical sign
+counts once, however many lights it is rendered under. The class list comes from the other sources, so every run
+shares it. The renders' source weight was chosen on validation from 1, 2 and 4; weight 4 won (69.8 % against 69.7 %
+for weights 1 and 2). The run without renders scored higher on validation still (70.4 %).
+
+| Classifier (true boxes, held-out documents) | Val | Photos, top-1 / top-5 | Drawings, top-1 / top-5 | Renders of KH 5 and PH 6, top-1 |
+|---|---|---|---|---|
+| v3, the reader's (index before the file-name fix) | | 69.0 / 84.5 % | 85.1 / 95.3 % | 75.8 % |
+| v3r, no renders (fixed index) | 70.4 % | 69.2 / 84.9 % | 86.0 / 96.0 % | 71.8 % |
+| v3r, renders at weight 1 | 69.7 % | 68.7 / 86.4 % | 85.9 / 95.1 % | 78.3 % |
+| v3r, renders at weight 2 | 69.7 % | 67.9 / 84.5 % | 86.0 / 95.0 % | 76.5 % |
+| v3r, renders at weight 4 (chosen) | 69.8 % | 68.3 / 84.8 % | 86.5 / 95.8 % | 81.5 % |
+
+Compared sign by sign with the run without renders (`compare_v3r.py base r4`):
+- photographs: 69 signs only it reads right, against 59 only the render model reads right (exact McNemar p = 0.43);
+- drawings: 25 against 31 (p = 0.50).
+
+The render column covers only 50 signs. `eval_renders_v3r.py` scores it:
+- the reader's v3, which never saw a render, reads 75.8 % of the held-out renders;
+- relighting helps: it reads 86 % of those signs right under at least one light, and 80 % from the mean over all
+  twelve.
+
+**Cross-validated, all tablets.** The held-out documents include only one Khania and one Phaistos tablet. The question
+therefore needs the per-tablet folds of the collation readers (`train_classifier_kfold_v3r.py`): five folds, run twice
+on the same indexes, without renders (`kbase`) and with them (`kren`, weight 4). A fold's renders are left out with its
+tablet, so no tablet is read with the help of its own relief. `compare_kfold_v3r.py` fixed the test in e0bd50f, before
+the render arm ran. Differences are top-1 with renders minus without, with tablet-bootstrap 95 % intervals and
+tablet-level sign-flip p values:
+
+| Signs | n | Without → with | Difference | p |
+|---|---|---|---|---|
+| **Khania and Phaistos tablets (primary)** | 2,024 | 68.3 → 69.4 % | +1.1 (−0.2 to +2.6) | 0.14 |
+| the same, photographs | 1,012 | 61.5 → 63.6 % | +2.2 (+0.3 to +4.3) | 0.031 |
+| the same, drawings | 1,012 | 75.1 → 75.1 % | 0.0 (−1.4 to +1.6) | 1.0 |
+| Khania photographs | 739 | 65.0 → 67.5 % | +2.6 (+0.5 to +4.8) | 0.021 |
+| Phaistos tablets | 549 | 60.5 → 60.8 % | +0.4 (−2.9 to +4.4) | 0.92 |
+| every other site (no harm) | 13,238 | 72.4 → 72.5 % | +0.1 (−0.4 to +0.6) | 0.74 |
+
+The registered primary test is not significant. The photo rows are secondary and uncorrected for the number of rows,
+so the gain on Khania photographs (+2.6 points) is a lead, not a result. Nothing gets worse elsewhere.
+
+**What it means.** At this size (577 physical signs, 49 Khania and Phaistos faces), relit renders do not measurably
+improve reading photographs or drawings. They may help Khania photographs a little; confirming that needs more objects.
+Two things would add them:
+- INSCRIBE's seven inscribed bars (about 60 signs), whose faces need per-face frames;
+- HT 114, a held-out tablet, which would add render test signs.
+
+The more useful finding may be the other way round. The reader already reads relit renders of tablets it never saw at
+about the rate it reads photographs, and better when it can choose the light. The 3D models could therefore serve as a
+third witness beside photograph and drawing when checking transcriptions.
+
+The renders, their index and every model trained on them stay in the local work directory. Only this code and these
+statistics are committed. The default reader does not use them.
+
 ## Collation: cross-validated readers
 
 A reader can check a transcription, or an image map, only on images it did not train on.
@@ -261,6 +343,7 @@ our validation split, not on this benchmark.
 | EFA photothèque (Archimage R3042): MA 10, colour slide, IIIF 4252x2610 | reference photograph | CC BY-NC-SA 4.0 |
 | Montecchi 2019 (*Contare a Haghia Triada*, CNR eprints 23866): colour plates of HT 20, 27, 31, 94a, 100, 123a | colour test photographs | volume CC BY-NC-ND 2.5; photographs © Heraklion Archaeological Museum |
 | Heraklion Archaeological Museum collection (ca.heraklionmuseum.gr): 19 Linear A-inscribed objects, 700 px, watermarked | colour views of non-tablet inscriptions | no licence stated: local research copy only |
+| INSCRIBE (inscribercproject.com, ERC, Bologna): 3D models of 72 Linear A objects; 57 tablet faces registered with their GORILA image maps | relit renders for the v3r experiment (not in the default reader) | all rights reserved by INSCRIBE; local research copy (see the legal basis below); models, renders and weights stay local |
 
 ### Better sources (surveyed 2026-09-28)
 
@@ -271,7 +354,8 @@ why the drawings did not recover scribal hands (R720, R721).
 
 The sources that would change this are not open:
 - **INSCRIBE** (ERC, Bologna) has 3D models of **72 Linear A objects** (48 tablets, most from Khania and Phaistos),
-  listed at inscribercproject.com/Linear_A.php. They are for viewing; reproduction needs written permission.
+  listed at inscribercproject.com/Linear_A.php. They are for viewing; reproduction needs written permission. A local
+  research copy is used for the render experiment above.
 - **RTI** of Linear A exists (Giorgi and Lopez 2026, doi:10.1016/j.daach.2026.e00508; the Greco and Flouda
   acquisitions at Heraklion), unreleased.
 - The **EFA photothèque** publishes only ~7% of its holdings. Its one public Linear A slide (MA 10) resolves individual
@@ -317,6 +401,15 @@ python build_boundaries.py; python train_boundary.py 25; python boundary_combo.p
 python reader.py eval            # scores on the held-out documents (--det det_frcnn_v2.pt for detector v2)
 python rescore.py                # the same readings scored against the baseline and against R710's current corpus
 python reader.py read IMAGE.jpg --overlay out/   # read any image; writes a picture with boxes and labels
+
+# INSCRIBE renders (local experiment, INSCRIBE-derived; WORK must lie outside the repository). The registration of the
+# GORILA image maps onto the reliefs (boxes.json) is made outside this repository.
+python build_inscribe.py         # renders of the registered faces -> index_inscribe.json (LINA_INSCRIBE_REG, LINA_INSCRIBE_PLY)
+python train_classifier_v3r.py base --no-renders; python train_classifier_v3r.py r4 --src-weight 4   # (also r1, r2)
+python compare_v3r.py base r4    # paired comparison on the held-out documents
+python eval_renders_v3r.py cls_v3.pt cls_v3r_base.pt cls_v3r_r4.pt   # reading the renders of KH 5 and PH 6
+python train_classifier_kfold_v3r.py kbase --no-renders; python train_classifier_kfold_v3r.py kren --src-weight 4
+python compare_kfold_v3r.py kbase kren   # the registered Khania/Phaistos test
 
 # benchmark against BOTHROS (its clone with weights in BOTHROS_DIR; lineara.xyz photographs under BOTHROS_IMAGES
 # at the relative paths of its la_oracle.json; its eval/eval_classifier_oracle.py writes the per-item records)
