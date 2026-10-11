@@ -6,6 +6,7 @@ Output: <WORK>/data/index.json with
   images           {name: {path, kind, doc, split, width, height, boxes: [[x0, y0, x1, y1, label, class_idx], ...]}}
 Splits are by document stem (all faces of a tablet together): test = the held-out documents; val = a seeded 8% of the
 remaining stems; train = the rest. '*900' entries and entries without coordinates are placeholders and are dropped.
+build_pr14.py builds the indexes of its two arms with `build_index` (arm b keeps arm a's split of every tablet).
 """
 import json
 import random
@@ -36,25 +37,36 @@ def image_path(name: str):
     return escaped if escaped.exists() else None
 
 
-def main():
-    raw = json.loads((WORK / "items_image_map.json").read_text(encoding="utf-8"))
+def doc_of(name: str) -> str:
+    return re.sub(r"-(Inscription|Facsimile)$", "", name)
+
+
+def default_splits(raw: dict) -> dict:
+    """Tablet stem -> split for every image name of the map: the held-out documents' tablets are test, a seeded 8% of
+    the other tablets val, the rest train."""
     test_stems = {stem(d) for d in HELDOUT_DOCS}
-    stems = sorted({stem(re.sub(r"-(Inscription|Facsimile)$", "", n)) for n in raw})
+    stems = sorted({stem(doc_of(n)) for n in raw})
     rng = random.Random(20260924)
     pool = [s for s in stems if s not in test_stems]
     val_stems = set(rng.sample(pool, k=round(0.08 * len(pool))))
+    return {s: "test" if s in test_stems else ("val" if s in val_stems else "train") for s in stems}
+
+
+def build_index(raw: dict, find_image=image_path, splits: dict | None = None) -> dict:
+    """The index of one map. find_image(name) -> local picture or None (skipped); splits: stem -> split (default:
+    `default_splits(raw)`)."""
+    splits = default_splits(raw) if splits is None else splits
     images = {}
     for name, items in raw.items():
-        path = image_path(name)
+        path = find_image(name)
         if path is None:
             continue
         boxes = [it for it in items if it.get("coords") and it.get("ideogram") not in (None, "*900")]
         if not boxes:
             continue
-        doc = re.sub(r"-(Inscription|Facsimile)$", "", name)
+        doc = doc_of(name)
         kind = "photo" if name.endswith("-Inscription") else "drawing"
-        s = stem(doc)
-        split = "test" if s in test_stems else ("val" if s in val_stems else "train")
+        split = splits[stem(doc)]
         w, h = Image.open(path).size
         bl = []
         for it in boxes:
@@ -73,13 +85,23 @@ def main():
     for im in images.values():
         for b in im["boxes"]:
             b.append(cidx.get(b[4], cidx["RARE"]))
-    out = {"classes": classes, "min_train": MIN_TRAIN, "blind_test_docs": HELDOUT_DOCS, "images": images}
-    work("data", "index.json").write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
+    return {"classes": classes, "min_train": MIN_TRAIN, "blind_test_docs": HELDOUT_DOCS, "images": images}
+
+
+def describe(index: dict) -> None:
+    images = index["images"]
     by = Counter((im["split"], im["kind"]) for im in images.values())
     nb = Counter((im["split"], im["kind"]) for im in images.values() for _ in im["boxes"])
-    print("classes:", len(classes), "(incl. RARE)")
+    print("classes:", len(index["classes"]), "(incl. RARE)")
     for k in sorted(by):
         print(f"  {k[0]:<5} {k[1]:<7} images {by[k]:>5} boxes {nb[k]:>6}")
+
+
+def main():
+    raw = json.loads((WORK / "items_image_map.json").read_text(encoding="utf-8"))
+    out = build_index(raw)
+    work("data", "index.json").write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
+    describe(out)
 
 
 if __name__ == "__main__":

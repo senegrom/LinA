@@ -219,6 +219,58 @@ third witness beside photograph and drawing when checking transcriptions.
 The renders, their index and every model trained on them stay in the local work directory. Only this code and these
 statistics are committed. The default reader does not use them.
 
+### Corrected image maps from lineara.xyz PR #14 (registered; not yet run)
+
+The reader's lineara.xyz data were extracted at lineara.xyz 43fe7cf (2026-08-03). Upstream master 9c81beb adds the map
+fixes of PR #13 (ZA 5b, HT 117a, PK Za 12, HT 42+59: five images). PR #14 (draft) corrects more maps. It also
+replaces pictures that show another nodule (HT Wa 1002-1005, KH Wa 1017, 1018 and 1020) or cut through a sign (the
+PH 3a facsimile). `compare_kfold_pr14.py` registers a test of whether training on PR #14's maps changes held-out
+accuracy. It was committed before either arm was trained.
+
+**Arms.** `build_pr14.py` builds both datasets into `<WORK>/pr14` and pins every input by SHA-256:
+- a: the maps and pictures of 9c81beb;
+- b: PR #14's maps and the 12 pictures it replaces (ten of them carry sign boxes).
+
+Everything else is shared:
+- the splits;
+- the five folds of the kbase and kren runs (the tablets are the same, so the folds are identical);
+- one class list: kbase's 213 classes, plus '—' and '*561';
+- the recipe of `train_classifier_kfold_pr14.py`, which is kbase's code: 12 + 8 epochs, seeds 7140 + fold, no model
+  selection.
+
+A third run, a2, repeats arm a with other seeds as a noise control.
+
+**What differs.** 127 of the 3,065 images change. Arm a has 15,581 classifier crops and arm b 15,590; 271 and 280
+of them have no identical crop in the other arm (list: `<WORK>/pr14/crop_diff.tsv`).
+
+| Kind of change | Count | In the held-out documents |
+|---|---|---|
+| label, same box | 174 (81 ruling lines, '10' → '—') | 17 |
+| box moved, same label | 16 | 7 |
+| box and label | 20 | 0 |
+| picture replaced | 28 | 0 |
+| box removed | 33 | 4 |
+| box added | 42 | 4 |
+
+The ruling lines shape the design. Arm a has no example of '—' (89 crops in arm b) or enough of '*561' (6), so on
+the corrected labels it is wrong on those crops by construction. On the old labels, arm a is favoured the same way on
+16 crops.
+
+**Test.** Each fold's model reads its held-out tablets twice, with identical crops in every run:
+- with PR #14's boxes and labels (the corrected set);
+- with 9c81beb's (the old set).
+
+The primary is top-1 on the 15,310 crops that are identical in both arms (same picture, box and label), photographs
+and drawings pooled. It is tested with the tablet-level sign-flip test of `compare_kfold_v3r.py`. Neither arm is
+right on these crops by construction, so the test asks whether the corrections change what the reader gets right
+beyond the crops they touch. A significant difference counts only if the noise control on the same crops is not
+significant and is smaller. The verdict is then GAIN or HARM. All crops of the corrected set, the changed crops and the
+vocabulary crops are reported but not decided. A draft that took all corrected crops as the primary was set aside
+before any arm was trained, because the vocabulary crops alone would win it for arm b. The full registration, with
+every secondary group, is the docstring of `compare_kfold_pr14.py`.
+
+**Results.** Not run yet.
+
 ## Collation: cross-validated readers
 
 A reader can check a transcription, or an image map, only on images it did not train on.
@@ -230,7 +282,7 @@ on drawings. Every one of the 15,346 lineara.xyz sign boxes thus has a reading f
 
 - **Misregistered image maps.** It asks whether the readings fit the labels shifted by one box better than the labels as
   given: the best run of four boxes, for offsets -1 and +1. Control: in clean images a run of 6-12 labels is shifted by
-  one, and 92-99 % of these shifts are caught, depending on the threshold. Eleven images score 8 or more. The top ones
+  one, and 92-99 % of these shifts are caught, depending on the threshold. Thirteen images score 8 or more. The top ones
   checked by eye are real:
   - HT 123+124a, photograph;
   - HT 117a, photograph;
@@ -329,7 +381,8 @@ our validation split, not on this benchmark.
 - Many photographed signs cannot be read from the photograph at all (see "Why photographs lag"); on those the drawing,
   i.e. the editor's reading of the object, is the only witness.
 - A few lineara.xyz image maps put their boxes one sign off (`results/kfold/misregistration.tsv`); they are still in
-  the training data.
+  the training data. Of the 13 maps that score 8 or more there, upstream PR #13 corrects three (PK Za 12, HT 117a,
+  ZA 5b) and PR #14 changes nine others, HT 123+124a among them; see "Corrected image maps from lineara.xyz PR #14".
 - Rare signs fall into a RARE class.
 - Labels inherit lineara.xyz conventions: '*904' is A319, and '*560' is A559.
 - Word breaks on photographs are still found only about half the time.
@@ -413,6 +466,13 @@ python compare_v3r.py base r4    # paired comparison on the held-out documents
 python eval_renders_v3r.py cls_v3.pt cls_v3r_base.pt cls_v3r_r4.pt   # reading the renders of KH 5 and PH 6
 python train_classifier_kfold_v3r.py kbase --no-renders; python train_classifier_kfold_v3r.py kren --src-weight 4
 python compare_kfold_v3r.py kbase kren   # the registered Khania/Phaistos test
+
+# PR #14's corrected image maps (registered in compare_kfold_pr14.py before any arm was trained; WORK holds
+# data/index_sigla.json and data/index_lb.json; everything else goes to <WORK>/pr14)
+python build_pr14.py --clone LINEARA_CLONE_WITH_9c81beb --pr-state PR14_BUILT_TREE   # both arms' data, no training
+python train_classifier_kfold_pr14.py a a; python train_classifier_kfold_pr14.py b b   # about 1 h each
+python train_classifier_kfold_pr14.py a a2 --seed-offset 100   # the noise control, about 1 h
+python compare_kfold_pr14.py a b a2      # the registered test
 
 # benchmark against BOTHROS (its clone with weights in BOTHROS_DIR; lineara.xyz photographs under BOTHROS_IMAGES
 # at the relative paths of its la_oracle.json; its eval/eval_classifier_oracle.py writes the per-item records)
