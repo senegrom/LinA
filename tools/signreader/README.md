@@ -61,12 +61,15 @@ On one out-of-distribution museum photograph (KH 5, Wikimedia Commons, colour, o
 of 22 signs.
 
 **Against the corrected corpus.** `rescore.py` scores the same readings against R710's current corpus, where every
-adopted correction is applied. Seven of the 24 held-out documents change, for example `KU-RO` → `KU-RO[` (HT 85a) and
-`SI` + `NE-TI` → `SI-[?]-NE-TI` (PK 1). A damaged word's legible signs still count as gold signs, but the damaged
-word no longer counts as a word to be read exactly. Signs found and numerals do not move, because every legible sign is
-the same in both. Whole words move slightly: photographs 28.1 % → 28.5 %, drawings 41.8 % → 41.6 %. The previous
-reader moved the same way (21.0 % → 21.5 %, 40.0 % → 40.4 %). Rescoring against the baseline reproduces the stored
-scores exactly.
+adopted correction is applied. Eight of the 24 held-out documents change, for example `KU-RO` → `KU-RO[` (HT 85a),
+`SI` + `NE-TI` → `SI-[?]-NE-TI` (PK 1) and, since R728, PE 1's first word split in two and SY Za 2's
+`JA-SU-MA-TU-OLIV 1` written as a word, a logogram and a divider. A damaged word's legible signs still count as gold
+signs, but the damaged word no longer counts as a word to be read exactly. In the photographs, signs found and numerals
+do not move, because every legible sign is the same in both. In the drawings, SY Za 2 adds four gold signs (the
+JA-SU-MA-TU its fused token had hidden from the scorer) and loses its "numeral": signs 80.5 % → 80.4 %, numerals
+56.4 % → 56.7 %. Whole words move slightly: photographs 28.1 % → 28.3 %, drawings 41.8 % → 41.7 %. The previous reader
+moved the same way (21.0 % → 21.4 %, 40.0 % → 40.5 %). Rescoring against the baseline reproduces the stored scores
+exactly (R728 reruns this scoring on the baseline, the layer before its step F and the corrected layer).
 
 **What the numbers mean.** The reader reproduces the editors' identifications (lineara.xyz / GORILA) from the pictures.
 Agreement with the corpus measures that. It is not evidence for any reading, and the reader cannot see what the

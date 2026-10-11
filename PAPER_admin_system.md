@@ -7,11 +7,11 @@
 *Source-critical correction (R679–R682).* Historical language below that calls the R630 HT119 result or R640 Zolden convergence “independent” is superseded. R630 imported a compiled GORILA-errata report; no printed edition witness was directly inspected in-repo. Zolden derives from SigLA, GORILA/lineara.xyz, Younger, and related computational inputs, so R640 is dependent-source computational convergence, not independent epigraphic replication. The current translation-facing interface is the R682 typed provenance overlay (`docs/R682_TYPED_ONOMASTIC_EVIDENCE.md`), validated by its closed schema (`docs/schemas/r682_semantic_frame_v3_onomastic.schema.json`) over the R681 v3 base.
 
 *Rechecked September 2026 (R712, R713).* R712 reran this paper's source rounds on the current corpus (R710: every adopted correction applied, including 711 tokens whose glyph-recorded damage is now explicit), and R713 recorded what the round inventory found wrong. Wrong statements are corrected in place below. Numbers that were right for the uncorrected baseline but move on the current corpus:
-- **coverage v3:** word types 8.3% read / 66.4% function / 25.3% opaque (was 6.5 / 74.8 / 18.7); lexical tokens 18.2 / 68.1 / 13.8 (was 15.9 / 68.1 / 16.0);
-- **formula, names and numbers:** 94.0% (was 95.5%);
+- **coverage v3:** word types 8.3% read / 66.5% function / 25.2% opaque (was 6.5 / 74.8 / 18.7); lexical tokens 18.3 / 67.8 / 13.9 (was 15.9 / 68.1 / 16.0);
+- **formula, names and numbers:** 93.9% (was 95.5%);
 - **open-and-opaque residue:** 216 tokens = 4.75% (was 210 = 3.99%); the 84.5% / 94.0% ceiling has not been recomputed;
 - **KU-RO closure:** 15/25 = 60% (was 16/26 = 61.5%; HT 127b's total counts an erased entry, R715/R716), 40% exactly;
-- **held-out template prediction:** 99.6% (was 99.3%).
+- **held-out template prediction:** 99.5% (was 99.3%).
 
 Most of the negative-space nulls were never positive-controlled and should be read as "not detected" (`reports/r712/null_controls.tsv`). The current synopsis is `STATE.md` / `FINDINGS.md`.
 

@@ -24,11 +24,20 @@ What is applied (every change asserts its 'before' value):
       the edition's value, which their own glyphs already encode (HT127b KU-RO 292, HT67 KU-RO 420, HT131b
       PO-TO-KU-RO 452, HT107 86). The edits carry baseline token indices, so no earlier step may re-index these
       records (checked).
+  F   the reading corrections of lineara.xyz PR #14 not adopted before (analysis/r728_pr14_errata.py), adopted by R728
+      (2026-10-11): PE1's U-KA-RE-A-SE-SI-NA is two words; SYZa2's JA-SU-MA-TU-OLIV and U-NA-KA-NA-SI-OLE are a word
+      and a logogram each, and its '1' is a word divider; SKOZc1 reads QA-KI-ZU; ZA6a loses a spurious divider and
+      takes GORILA's line breaks; GOWc3's '20,2' is the numerals 20 and 2; KNZg57b's glyph strings become its own face
+      B words (they were a copy of KNZg57a's face A), which are transliterated; HTW231d-f lose the string 'None'.
+      Unlike A-E, F sets all five text fields of its records (words, transliteratedWords, translatedWords,
+      parsedInscription, transcription) to the PR's values. The edits carry baseline token indices, and F's records
+      must still equal the baseline when F runs (checked).
   H   hidden damage made explicit: a syllabic token whose glyph carries a lacuna gets the break in its transliteration
       (']' before, '[' after, '[?]' inside, as in the printed editions), so transliteration-only readers see what the
       glyph field already records. Numerals, logograms and fractions keep their glyph marks only.
 Recorded, not applied (record-level 'r710' annotations): the R654 OPEN_VARIANT decisions (baseline and alternative
-readings with their sources) and the R709 flags (MI Zb 3: Cypro-Minoan attribution by Donnelly 2026).
+readings with their sources) and MA4a's 53 / 63 (R728); the R709 flags (MI Zb 3: Cypro-Minoan attribution by Donnelly
+2026) and R728's (KN Zg 57b: face B's reading unverified).
 Not included: RILA-S1 (no lawful copy), readings from the 2026 volume that the printed edition does not support.
 
 Claim ceiling. A data layer. It adds no reading, value or identification beyond the listed, individually sourced
@@ -74,6 +83,7 @@ def _load(name: str, rel: str):
 r654d = _load("r654_consensus_translation_data", "analysis/r654_consensus_translation_data.py")
 r709 = _load("r709_for_r710", "analysis/r709_plate_collation_errata.py")
 r715 = _load("r715_for_r710", "analysis/r715_reader_collation_errata.py")
+r728 = _load("r728_for_r710", "analysis/r728_pr14_errata.py")
 
 _out: list[str] = []
 
@@ -239,6 +249,24 @@ def apply_r715(corpus, log, reindexed: set) -> int:
     return n
 
 
+def apply_r728(corpus, base, log, reindexed: set) -> int:
+    """Step F. Its edits carry baseline indices: no earlier step may have touched the text of its records (the support
+    field, which step M corrects, is not text)."""
+    recs = sorted(r728.TEXT)
+    clash = set(recs) & reindexed
+    if clash:
+        raise AssertionError(f"F: records re-indexed by an earlier step: {sorted(clash)}")
+    n = 0
+    for rid in recs:
+        moved = [f for f in r728.TEXT_FIELDS if corpus[rid].get(f) != base[rid].get(f)]
+        if moved:
+            raise AssertionError(f"F {rid}: {moved} differ from the baseline before step F")
+        for kind, locus, before, after, ref in r728.apply_record(rid, corpus[rid]):
+            log.add(rid, "F", kind, locus, before, after, ref)
+            n += 1
+    return n
+
+
 def apply_monograms(corpus, log):
     new, mlog = r709.apply_logogram_overlay(corpus)
     for e in mlog:
@@ -312,8 +340,10 @@ def apply_hidden_damage(corpus, log):
 
 # ----------------------------------------------------------------------------
 
-def build(with_r715: bool = True):
-    """The current corpus; with_r715=False gives the layer as it stood before R716 adopted R715 (step E)."""
+def build(with_r715: bool = True, with_r728: bool = True):
+    """The current corpus. with_r728=False gives the layer as it stood before R728 adopted PR #14's corrections (step
+    F, with its open variant and flag); with_r715=False and with_r728=False, the layer before R716 adopted R715 (step
+    E)."""
     base = json.loads(BASELINE.read_text(encoding="utf-8"))
     corpus = copy.deepcopy(base)
     log = Log()
@@ -327,11 +357,21 @@ def build(with_r715: bool = True):
     apply_erasures(corpus, log)
     apply_monograms(corpus, log)
     n_lab = apply_label_fixes(corpus, log)
+    reindexed = split_recs | set(r709.ERASED_OVERLAY) | set(r709.LOGOGRAM_OVERLAY)
     if with_r715:
-        apply_r715(corpus, log, split_recs | set(r709.ERASED_OVERLAY) | set(r709.LOGOGRAM_OVERLAY))
+        apply_r715(corpus, log, reindexed)
+        reindexed |= set(r715.ERASED_LIVE) | set(r715.NUMERAL_MISREAD)
+    if with_r728:
+        apply_r728(corpus, base, log, reindexed)
     n_hid = apply_hidden_damage(corpus, log)
     variants = open_variants()
-    for rid in sorted(set(log.by_rec) | set(variants) | set(FLAGS)):
+    flags = {rid: list(f) for rid, f in FLAGS.items()}
+    if with_r728:
+        for rid, vs in r728.OPEN_VARIANTS.items():
+            variants[rid] = variants.get(rid, []) + vs
+        for rid, fl in r728.FLAGS.items():
+            flags[rid] = flags.get(rid, []) + fl
+    for rid in sorted(set(log.by_rec) | set(variants) | set(flags)):
         if rid not in corpus:
             continue
         ann = {}
@@ -339,26 +379,27 @@ def build(with_r715: bool = True):
             ann["corrections"] = log.by_rec[rid]
         if variants.get(rid):
             ann["open_variants"] = variants[rid]
-        if FLAGS.get(rid):
-            ann["flags"] = FLAGS[rid]
+        if flags.get(rid):
+            ann["flags"] = flags[rid]
         corpus[rid]["r710"] = ann
-    return base, corpus, log, splits, n_dec, n_lab, n_hid, variants
+    return base, corpus, log, splits, n_dec, n_lab, n_hid, variants, flags
 
 
 def main():
     w("=" * 78)
     w("R710 -- THE CURRENT CORPUS: A DERIVED LAYER WITH EVERY ADOPTED CORRECTION APPLIED")
     w("=" * 78)
-    base, corpus, log, splits, n_dec, n_lab, n_hid, variants = build()
+    base, corpus, log, splits, n_dec, n_lab, n_hid, variants, flags = build()
     kinds = collections.Counter(r[1] for r in log.rows)
     changed = sorted(log.by_rec)
     w(f"corrections: {len(log.rows)} in {len(changed)} records: " + ", ".join(f"{k} {v}" for k, v in sorted(kinds.items())))
     w(f"  M support metadata {kinds['M']}; D adopted readings {n_dec}; A illegible-sign splits {kinds['A']} "
       f"({len(splits)} occurrences); B erasures {kinds['B']}; B2 monograms {kinds['B2']}; C labels {n_lab}; "
-      f"E R715 errata {kinds['E']}; "
+      f"E R715 errata {kinds['E']}; F PR #14 corrections {kinds['F']} in "
+      f"{len({r[0] for r in log.rows if r[1] == 'F'})} records; "
       f"H hidden damage made explicit {n_hid}")
     w(f"annotated only: {sum(len(v) for v in variants.values())} open variants in {len(variants)} records; flags on "
-      f"{', '.join(sorted(FLAGS))}")
+      f"{', '.join(sorted(flags))}")
     # invariance: every record without a logged correction is identical to the baseline except the annotation key
     untouched_diff = [rid for rid in base if rid not in log.by_rec
                       and {k: v for k, v in corpus[rid].items() if k != "r710"} != base[rid]]
@@ -378,10 +419,11 @@ def main():
                 "inputs": {"baseline": sha256(BASELINE), "r709_json": sha256(R709_JSON),
                            "r654_module": sha256(ROOT / "analysis" / "r654_consensus_translation_data.py"),
                            "r709_module": sha256(ROOT / "analysis" / "r709_plate_collation_errata.py"),
-                           "r715_module": sha256(ROOT / "analysis" / "r715_reader_collation_errata.py")},
+                           "r715_module": sha256(ROOT / "analysis" / "r715_reader_collation_errata.py"),
+                           "r728_module": sha256(ROOT / "analysis" / "r728_pr14_errata.py")},
                 "outputs": {"linear_a_current.json": sha256(OUT_JSON), "changelog.tsv": sha256(OUT_LOG)},
                 "records": len(corpus), "changed_records": len(changed), "corrections": dict(sorted(kinds.items())),
-                "open_variant_records": len(variants), "flags": FLAGS}
+                "open_variant_records": len(variants), "flags": flags}
     OUT_MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     w("")
     w("Outputs:")

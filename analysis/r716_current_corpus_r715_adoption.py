@@ -27,6 +27,9 @@ to GORILA's page or to Younger's transcription. No reading, value, name or affil
 round was pre-registered.
 Usage: r716_current_corpus_r715_adoption.py (sandbox runs are cached under LINA_R716_RUNS, default
 data/intake/local/r716_runs, which is gitignored).
+Since R728 (step F) the current corpus is no longer the layer this round produced. Both of its layers still rebuild byte
+for byte (R710 without step F, with and without step E), and its committed outputs stand; the round does not run again,
+because R711-R713 now describe the later layer.
 """
 from __future__ import annotations
 
@@ -49,6 +52,7 @@ OUT_JSON = OUT_DIR / "current_corpus_adoption.json"
 OUT_RESULTS = ROOT / "analysis" / "r716_current_corpus_r715_adoption_results.txt"
 RUNS = Path(os.environ.get("LINA_R716_RUNS", ROOT / "data" / "intake" / "local" / "r716_runs"))
 PRE_R716_SHA = "3bc21e1c619990d28a069272ca315b2d2e2ac44947bd13fce8cc3e9e752d129c"   # the layer committed at aeb8a83
+POST_R716_SHA = "7ad438c9bd208758b3e146cad9652dffc8f7d306db6d71704691f364cdcb3fdc"  # R716's layer (with R717's TY 2)
 SCRIPTS = {"r397": "r397_gra_arithmetic_verification.py", "r459": "r459_total_hierarchy_arithmetic.py",
            "r533": "r533_archive_flow_reconciliation.py", "r558": "r558_kiro_debtor_prosopography.py"}
 
@@ -129,8 +133,11 @@ def main() -> dict:
     w("R716 -- R715'S ERRATA ADOPTED INTO THE CURRENT CORPUS, AND WHAT MOVES")
     w("=" * 78)
     w()
-    after = r710.build()[1]
-    before = r710.build(with_r715=False)[1]
+    if sha(CURRENT) != POST_R716_SHA:
+        raise SystemExit("the current corpus has moved on since R716 (R728 added step F): R716's layers rebuild with "
+                         "R710's build(with_r728=False), and its committed outputs stand")
+    after = r710.build(with_r728=False)[1]
+    before = r710.build(with_r715=False, with_r728=False)[1]
     assert layer_text(after) == CURRENT.read_text(encoding="utf-8"), "the committed layer is not R710's build"
     pre = RUNS / "linear_a_current_pre_r716.json"
     pre.write_text(layer_text(before), encoding="utf-8", newline="\n")

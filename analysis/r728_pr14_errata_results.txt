@@ -1,0 +1,43 @@
+==============================================================================
+R728 -- THE PR #14 READING CORRECTIONS, AS DATA (post hoc)
+==============================================================================
+
+GUARDS   all hold
+
+CORRECTIONS (9 records; adopted into the current corpus as R710's step F):
+  GOWc3    two_numerals_written_as_one       token 1        '𐄑,𐄈' -> '20 2'
+           tokens 2 -> 3; [Younger (the baseline's source); lineara.xyz PR #14 (C13)]
+  HTW231d  empty_value_written_out           token 0        'None' -> ''
+           tokens 1 -> 0; [the record's own fields; lineara.xyz PR #14 (T18)]
+  HTW231e  empty_value_written_out           token 0        'None' -> ''
+           tokens 1 -> 0; [the record's own fields; lineara.xyz PR #14 (T18)]
+  HTW231f  empty_value_written_out           token 0        'None' -> ''
+           tokens 1 -> 0; [the record's own fields; lineara.xyz PR #14 (T18)]
+  KNZg57b  transliteration_filled            transliteratedWords, translatedWords '(empty)' -> 'I KU WI RA KA DU [?] GRA GRA OLIV'
+           tokens 10 -> 10; [Kanta, Nakassis, Palaima & Perna 2024, 37-39 (the record's linked source); lineara.xyz PR #14 (T11)]
+  PE1      word_division                     token 0        'U-KA-RE-A-SE-SI-NA' -> 'U-KA-RE A-SE-SI-NA'
+           tokens 16 -> 17; [Younger (the baseline's source); SigLA; lineara.xyz issue #5; lineara.xyz PR #14 (T12)]
+  SKOZc1   sign_misread                      token 3        'QA-KI-TI' -> 'QA-KI-ZU'
+           tokens 4 -> 4; [Perna, Kanta & Tyree 2005, 327-330 (the edition, the record's linked source); lineara.xyz PR #14 (C06)]
+  SYZa2    logogram_not_part_of_word         token 2        'JA-SU-MA-TU-OLIV' -> 'JA-SU-MA-TU OLIV'
+  SYZa2    divider_read_as_numeral           token 3        '1' -> 'DIVIDER'
+  SYZa2    logogram_not_part_of_word         token 5        'U-NA-KA-NA-SI-OLE' -> 'U-NA-KA-NA-SI OLE'
+           tokens 8 -> 10; [GORILA V 64-65; Younger; lineara.xyz PR #14 (T13)]
+  ZA6a     spurious_divider_and_line_breaks  tokens 24-33   '/ / / / / DIVIDER OLIV 25 *304 20' -> '/ OLIV / 25 / *304 / 20 /'
+           tokens 35 -> 34; [GORILA III 157; Younger; the record's own parsedInscription; lineara.xyz PR #14 (C07)]
+
+OPEN VARIANT  MA4a line 3 numeral (HIDE+SA+L): 53 (kept) / 63 (OPEN_COLLATION)
+FLAG          KNZg57b: reading_unverified
+KH101         one entry in the baseline; nothing to change
+
+PR BUILD LinearAInscriptions.js sha256 2e191de5846ce51a...: corrected text equals the build in 9 of 9 records; other fields the build moves are the recorded ones: True; MA4a reads 63 there at the recorded token: True; KH101's text equals the build's: True
+
+CENSUS   the build's text differs from the baseline in 41 records:
+  step F (this module): 9; open variant: MA4a
+  handled by earlier steps (25): B ARKH1b, ARKH3a, HT115a, HT86b, ZA21b, ZAWc2; B2+C HT24a; C HT12, HT132, HTZd155, HTZd157+156, KH43, PH3a; D HT119; E HT107, HT127b, HT131b, HT34, HT36, HT46b, HT67, KH8, MA4b, PKZg22, TY2
+    erasures: the PR keeps erased text and marks it [[ ]]; the layer removes it (R709 step B, R715 step E). MA 4b's erased number is 137 in the PR; the layer removes the face
+    ZAWc2: the PR reads A-TI-KA A-DU-KO [[MI]]; the layer keeps one flagged token, A-TI-KA-A-DU-KO-[?] (R709: word division undecided, last sign contested)
+    HT24a: the PR moves the MA+RU+ME that opens line 5 to the end of line 4, after PA-SA-RI-JA (GORILA I 43), and writes the ligatures as GORILA's *546 and *561 over the monogram glyph; the layer keeps the baseline's line and writes KI + MA+RU and MA+RU+ME (R709 step B2)
+    MA+RU labels: the PR numbers the MA+RU glyph per occurrence after GORILA (HT 12 *559, PH 3a *558, KH 43 *562, HT 24a's last *560); step C maps every *560 to *559, so the labels of PH 3a and of HT 24a's last sign differ, and KH 43's *559-RE is one sign, *562, in the PR
+  upstream commit 9c81beb, not part of PR #14 and not in the current corpus: HT127a, HTWa1020, HTWa1021bis, HTWc3016, HTWc3017, HTWeWc3020
+  unexplained: none

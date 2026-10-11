@@ -155,6 +155,23 @@ KH8	E	erased_text_removed	tokens [9, 10, 11]	NI ¹⁄₂		GORILA III 33 (.2; che
 MA4b	E	erased_text_removed	tokens [0, 1, 2, 3, 4]	A-JA HIDE+[?] 123 160		GORILA I 273; Younger
 PKZg22	E	erased_text_removed	token 0	VIN-VIN	VIN	Younger (the baseline's source); not in GORILA I-IV (R717)
 TY2	E	numeral_misread	token 22	82	84	GORILA I 325 (.3-4; found by R717)
+GOWc3	F	two_numerals_written_as_one	token 1	𐄑,𐄈	20 2	Younger (the baseline's source); lineara.xyz PR #14 (C13)
+GOWc3	F	glyph_string	parsedInscription, transcription	𐄑,𐄈	𐄑𐄈	Younger (the baseline's source); lineara.xyz PR #14 (C13)
+HTW231d	F	empty_value_written_out	token 0	None		the record's own fields; lineara.xyz PR #14 (T18)
+HTW231e	F	empty_value_written_out	token 0	None		the record's own fields; lineara.xyz PR #14 (T18)
+HTW231f	F	empty_value_written_out	token 0	None		the record's own fields; lineara.xyz PR #14 (T18)
+KNZg57b	F	transliteration_filled	transliteratedWords, translatedWords	(empty)	I KU WI RA KA DU 𐝫 GRA GRA OLIV	Kanta, Nakassis, Palaima & Perna 2024, 37-39 (the record's linked source); lineara.xyz PR #14 (T11)
+KNZg57b	F	glyph_string	parsedInscription, transcription	𐜪𐜪𐜫𐜩𐜶𐝫𐝫𐝫𐝫𐘝𐝫𐝫𐝫𐝫𐚪𐝫𐝫	𐘚𐙂𐘣𐘴𐘾𐘬𐝫𐙉𐙉𐙋	Kanta, Nakassis, Palaima & Perna 2024, 37-39 (the record's linked source); lineara.xyz PR #14 (T11)
+PE1	F	word_division	token 0	U-KA-RE-A-SE-SI-NA	U-KA-RE A-SE-SI-NA	Younger (the baseline's source); SigLA; lineara.xyz issue #5; lineara.xyz PR #14 (T12)
+SKOZc1	F	sign_misread	token 3	QA-KI-TI	QA-KI-ZU	Perna, Kanta & Tyree 2005, 327-330 (the edition, the record's linked source); lineara.xyz PR #14 (C06)
+SKOZc1	F	glyph_string	parsedInscription, transcription	𐘌𐘸𐘠	𐘌𐘸𐙀	Perna, Kanta & Tyree 2005, 327-330 (the edition, the record's linked source); lineara.xyz PR #14 (C06)
+SYZa2	F	logogram_not_part_of_word	token 2	JA-SU-MA-TU-OLIV	JA-SU-MA-TU OLIV	GORILA V 64-65; Younger; lineara.xyz PR #14 (T13)
+SYZa2	F	divider_read_as_numeral	token 3	1	DIVIDER	GORILA V 64-65; Younger; lineara.xyz PR #14 (T13)
+SYZa2	F	logogram_not_part_of_word	token 5	U-NA-KA-NA-SI-OLE	U-NA-KA-NA-SI OLE	GORILA V 64-65; Younger; lineara.xyz PR #14 (T13)
+SYZa2	F	glyph_string	parsedInscription, transcription	𐙋𐄇\n	𐙋𐄁\n	GORILA V 64-65; Younger; lineara.xyz PR #14 (T13)
+ZA6a	F	spurious_divider_and_line_breaks	tokens 24-33	\n \n \n \n \n DIVIDER OLIV 25 *304 20	\n OLIV \n 25 \n *304 \n 20 \n	GORILA III 157; Younger; the record's own parsedInscription; lineara.xyz PR #14 (C07)
+ZA6a	F	glyph_string	parsedInscription	𐘚𐘈𐝫𐄁	𐘚𐘈𐝫	GORILA III 157; Younger; the record's own parsedInscription; lineara.xyz PR #14 (C07)
+ZA6a	F	glyph_string	transcription	𐘈\n𐝫𐄁	𐘈\n𐝫	GORILA III 157; Younger; the record's own parsedInscription; lineara.xyz PR #14 (C07)
 HT2	H	hidden_damage_explicit	token 11	KI-RE-TA-NA	]KI-RE-TA-NA	glyph field lacuna
 HT3	H	hidden_damage_explicit	token 2	MA	]MA[	glyph field lacuna
 HT3	H	hidden_damage_explicit	token 4	DI-NA	]DI-NA[	glyph field lacuna
@@ -614,7 +631,7 @@ MI2	H	hidden_damage_explicit	token 0	PU	PU[	glyph field lacuna
 MI2	H	hidden_damage_explicit	token 4	DU-KA	]DU-KA[	glyph field lacuna
 MILZb1	H	hidden_damage_explicit	token 0	PA₃-SI-*47	]PA₃-SI-*47	glyph field lacuna
 NEZa1	H	hidden_damage_explicit	token 0	I-DA	]I-DA[	glyph field lacuna
-PE1	H	hidden_damage_explicit	token 10	E-KA	E-KA[	glyph field lacuna
+PE1	H	hidden_damage_explicit	token 11	E-KA	E-KA[	glyph field lacuna
 PE2	H	hidden_damage_explicit	token 5	RU-PI-*305-MI	RU-PI-[?]-*305-MI	glyph field lacuna
 PEZb	H	hidden_damage_explicit	token 0	A-NU	]A-NU[	glyph field lacuna
 PEZb7	H	hidden_damage_explicit	token 0	A	]A	glyph field lacuna
@@ -710,7 +727,7 @@ PYR2	H	hidden_damage_explicit	token 0	*304	]*304	glyph field lacuna
 PYRZb5	H	hidden_damage_explicit	token 0	TE-JA	]TE-JA[	glyph field lacuna
 SKZb1	H	hidden_damage_explicit	token 0	A-MA-RA-NE	A-MA-RA-NE[	glyph field lacuna
 SKOZc1	H	hidden_damage_explicit	token 1	NA-TU-*301-NE	NA-TU-*301-NE[	glyph field lacuna
-SKOZc1	H	hidden_damage_explicit	token 3	QA-KI-TI	]QA-KI-TI[	glyph field lacuna
+SKOZc1	H	hidden_damage_explicit	token 3	QA-KI-ZU	]QA-KI-ZU[	glyph field lacuna
 SYZa1	H	hidden_damage_explicit	token 0	A-TA-I-*301-WA-JA	]A-TA-I-*301-WA-JA	glyph field lacuna
 SYZa1	H	hidden_damage_explicit	token 4	JA	JA[	glyph field lacuna
 SYZa3	H	hidden_damage_explicit	token 0	A-TA-I-*301-WA-JA	A-TA-I-*301-WA-[?]-JA	glyph field lacuna
@@ -761,8 +778,8 @@ ZA6a	H	hidden_damage_explicit	token 4	*34-JU-TE-MI	*34-JU-TE-MI[	glyph field lac
 ZA6a	H	hidden_damage_explicit	token 8	I-SE	I-SE[	glyph field lacuna
 ZA6a	H	hidden_damage_explicit	token 16	I	I[	glyph field lacuna
 ZA6a	H	hidden_damage_explicit	token 20	PU₂-RA₂	]PU₂-RA₂	glyph field lacuna
-ZA6a	H	hidden_damage_explicit	token 32	*304	*304[	glyph field lacuna
-ZA6a	H	hidden_damage_explicit	token 34	I-SE	I-SE[	glyph field lacuna
+ZA6a	H	hidden_damage_explicit	token 29	*304	*304[	glyph field lacuna
+ZA6a	H	hidden_damage_explicit	token 33	I-SE	I-SE[	glyph field lacuna
 ZA6b	H	hidden_damage_explicit	token 19	PA-ZA	PA-ZA[	glyph field lacuna
 ZA6b	H	hidden_damage_explicit	token 21	I-MA	]I-MA[	glyph field lacuna
 ZA7a	H	hidden_damage_explicit	token 6	A-RE-TU-MI	A-RE-TU-MI[	glyph field lacuna

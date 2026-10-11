@@ -55,9 +55,28 @@ class R710CurrentCorpus(unittest.TestCase):
         self.assertEqual(tw("HT127b")[-1], "292")                        # E: R715 misread total
         self.assertNotIn("KI+MU 14", " ".join(tw("HT127b")))             # E: R715 erased entry removed
         self.assertEqual(tw("MA4b"), [])                                  # E: R715 erased face
+        self.assertEqual(tw("PE1")[:2], ["U-KA-RE", "A-SE-SI-NA"])       # F: PR #14 word division
+        self.assertEqual(tw("SYZa2")[2:5], ["JA-SU-MA-TU", "OLIV", "\U00010101"])   # F: logogram; divider, not 1
+        self.assertEqual(tw("SKOZc1")[-1], "]QA-KI-ZU[")                 # F: ZU, then H marks the breaks
+        self.assertNotIn("\U00010101", self.committed["ZA6a"]["transliteratedWords"])  # F: spurious divider gone
+        self.assertEqual(tw("GOWc3"), ["*809", "20", "2"])                # F: two numerals
+        self.assertEqual(len(tw("KNZg57b")), len(self.committed["KNZg57b"]["words"]))  # F: face B transliterated
+        self.assertEqual(tw("HTW231d"), [])                               # F: 'None' removed
+        self.assertEqual(self.committed["MA4a"]["transliteratedWords"][7], "53")      # recorded, not applied
+        self.assertEqual(self.committed["MA4a"]["r710"]["open_variants"][0]["alternative"], "63")
+        self.assertIn("flags", self.committed["KNZg57b"]["r710"])
         self.assertEqual(self.committed["ZA1a"]["support"], "Tablet")    # M: metadata
         self.assertIn("U-NA-RU-KA-[?]-JA-SI", tw("PKZa12"))              # H: hidden damage explicit
         self.assertIn("flags", self.committed["MIZb3"]["r710"])
+
+    def test_step_f_touches_only_its_records(self):
+        before = self.mod.build(with_r728=False)[1]
+        moved = sorted(r for r in self.built if {k: v for k, v in self.built[r].items() if k != "r710"}
+                       != {k: v for k, v in before[r].items() if k != "r710"})
+        self.assertEqual(moved, sorted(self.mod.r728.TEXT))
+        rows = [r for r in self.log.rows if r[1] == "F"]
+        self.assertEqual(len(rows), self.manifest["corrections"]["F"])
+        self.assertIn("r728_module", self.manifest["inputs"])
 
     def test_token_and_glyph_lists_stay_aligned(self):
         for rid, rec in self.committed.items():

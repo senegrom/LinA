@@ -2,7 +2,10 @@
 fb559de; its repository inputs are unchanged; the engine is checked on synthetic data; the Linear A reading recomputes;
 every summary, rate, verdict and qualifier follows from the committed draws, and the results file from the report; no
 Linear B word form, Aegean character or Davis pair list is in the outputs. Checks that need the local copies (Davis's
-decoded tables, linearb.xyz) run only where those copies exist."""
+decoded tables, linearb.xyz) run only where those copies exist.
+R728 later added step F to the current corpus. R727's Linear A input is the layer before it, which R710 rebuilds byte
+for byte (build(with_r728=False)); the input and the reading checks use that rebuilt layer."""
+import functools
 import hashlib
 import importlib.util
 import itertools
@@ -11,6 +14,7 @@ import random
 import re
 import statistics
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -21,6 +25,7 @@ HAVE_NUMPY = importlib.util.find_spec("numpy") is not None
 REPORT = ROOT / "reports" / "r727" / "davis_syllabotactic_controls.json"
 DRAWS = ROOT / "reports" / "r727" / "davis_syllabotactic_controls_draws.json"
 RESULTS = ROOT / "analysis" / "r727_davis_syllabotactic_controls_results.txt"
+LA_PIN = "data/corpus_current/linear_a_current.json"
 
 
 def _load(name, rel):
@@ -33,6 +38,13 @@ def _load(name, rel):
 
 def _lf_sha(rel):
     return hashlib.sha256((ROOT / rel).read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+
+
+@functools.lru_cache(maxsize=1)
+def _registered_layer() -> str:
+    """The current corpus as R727 read it: R710's build without R728's step F, in R710's serialisation."""
+    r710 = _load("r710_for_r727_test", "analysis/r710_current_corpus.py")
+    return json.dumps(r710.build(with_r728=False)[1], ensure_ascii=False, indent=0) + "\n"
 
 
 class R727Registration(unittest.TestCase):
@@ -48,6 +60,9 @@ class R727Registration(unittest.TestCase):
 
     def test_inputs_unchanged(self):
         for rel, digest in self.data["local_inputs"]["repository_lf"].items():
+            if rel == LA_PIN:            # the layer before R728's step F, rebuilt
+                self.assertEqual(hashlib.sha256(_registered_layer().encode("utf-8")).hexdigest(), digest, rel)
+                continue
             self.assertEqual(_lf_sha(rel), digest, rel)
 
     def test_parameters_are_the_registered_ones(self):
@@ -132,7 +147,14 @@ class R727Engine(unittest.TestCase):
 
     def test_linear_a_side_recomputes(self):
         m = self.mod
-        docs, census = m.la_documents()
+        with tempfile.TemporaryDirectory() as td:
+            layer = Path(td) / "linear_a_registered.json"
+            layer.write_text(_registered_layer(), encoding="utf-8", newline="\n")
+            saved, m.LA_CURRENT = m.LA_CURRENT, layer
+            try:
+                docs, census = m.la_documents()
+            finally:
+                m.LA_CURRENT = saved
         self.assertEqual(census, self.data["census"]["linear_a"])
         self.assertEqual(len(m.pairs_of([m.indexed(w, m.IDX21) for w in docs])), self.data["sizes"]["benchmarks"]["repo_LA"])
 

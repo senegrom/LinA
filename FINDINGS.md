@@ -10,7 +10,7 @@
 
 ## ROBUST (reproduced from their own code and holding on the current corpus, R712)
 
-- **Admin entry template** `PN < CLASSIFIER < COMMODITY < NUMERAL`, with the numeral the one obligatory slot. Order-consistency is **C = 0.992** (resampling lower bound 0.983) over 882 entries (baseline 915), and held-out entries are predicted at **99.6%**, against 47% random. The template is pan-Cretan: C = 0.95–1.00 at HT, KH and ZA, and 0.9455 at Phaistos on small N. *(R478, R485, R489, R529, R543, R712)*
+- **Admin entry template** `PN < CLASSIFIER < COMMODITY < NUMERAL`, with the numeral the one obligatory slot. Order-consistency is **C = 0.992** (resampling lower bound 0.983) over 879 entries (baseline 915), and held-out entries are predicted at **99.5%**, against 47% random. The template is pan-Cretan: C = 0.95–1.00 at HT, KH and ZA, and 0.9455 at Phaistos on small N. *(R478, R485, R489, R529, R543, R712)*
 - **KU-RO = "total".** The reading is arithmetic, mainstream and language-independent; the closure *rate* is the fragile part (see below). *(R397, R459, R547)*
 - **The chancery is an HT house practice.** A closed class of about five operators, told apart by slot: KU-RO, KI-RO "owed", PO-TO-KU-RO "grand total", SA-RA2 (an account-category heading, direction unresolved) and A-DU (a document opener). Outside HT, damage-matched expectation is **21 operator-bearing documents, and 2 are found** (baseline 32 vs 2, P < 1/2000); this null is positively controlled. The operators form magnitude tiers (KI-RO < entries ≲ SA-RA2 ≪ KU-RO), not a reconciling flow system. *(R477, R506, R529, R533, R547, R712)*
 - **Two sealing instruments.**
@@ -34,13 +34,13 @@
 - **Isolating-leaning typology.** The within-word MI gap is **0.62 bits** (lower bound 0.51; baseline 0.60 [0.51–0.68]), and the Zipf/Heaps profiles are natural-language. `-TE` is the one productive suffix. Terminal `-JE` is a *candidate* second relational ending: numeral-depleted, document-final and non-administrative, it survives source, site and genre screens, but is Thera-sensitive. The promotion gates cannot decide `-JE`: they fail `-TE` too, R627 could never have passed `-JE`, and at Linear A's size they miss every Greek suffix in Linear B (R723). *(R338, R411, R463, R489, R510, R623–R627, R688, R713, R723)*
 - **Tablets were planned, not cramped** (short closing lines on 62% of tablets; versos sparser than rectos). *(R542)*
 - **Coverage (v3, current corpus).**
-  - Word types: **8.3% read / 66.4% function-assigned / 25.3% opaque** (965 types; baseline 6.5 / 74.8 / 18.7 of 1,237, where 711 glyph-damaged tokens counted as clean words).
-  - Lexical tokens: **18.2 / 68.1 / 13.8** (2,877; baseline 15.9 / 68.1 / 16.0).
+  - Word types: **8.3% read / 66.5% function-assigned / 25.2% opaque** (963 types; baseline 6.5 / 74.8 / 18.7 of 1,237, where 711 glyph-damaged tokens counted as clean words).
+  - Lexical tokens: **18.3 / 67.8 / 13.9** (2,884; baseline 15.9 / 68.1 / 16.0).
   - Read signs carry **85.8%** of sign occurrences.
 
   *(R572, R712)*
 - **The capstone.**
-  - **94.0%** of everything written is formula, names and numbers (baseline 95.5%).
+  - **93.9%** of everything written is formula, names and numbers (baseline 95.5%).
   - The open-and-opaque residue is **216 tokens, 4.75%** (baseline 210, 3.99%). Its clean hard core, on the baseline, is 93 tokens (1.77%), dominated by numbered signs that are catalogued but unvalued.
   - The baseline ceiling of ≤ 84.5% of types / 94.0% of tokens has not been recomputed on the current corpus.
 
@@ -53,7 +53,7 @@
   - HT9a's SigLA `SA-RO` sensitivity is retired as an alignment artifact (R638). The GORILA fraction erratum on that line stays open, and it is verdict-invariant.
 
   *(R459, R489, R527, R547, R629–R638, R712)*
-- **Commodity-basket modularity** — Q = 0.23 (baseline 0.21 [0.04–0.47]); a soft staple / aromatic split, not a community structure. *(R470, R489, R712)*
+- **Commodity-basket modularity** — Q = 0.24 (baseline 0.21 [0.04–0.47]); a soft staple / aromatic split, not a community structure. *(R470, R489, R712)*
 - **Libation order-consistency C = 1.0** — robust in value but resting on 77 pairs from 16 inscriptions. *(R462, R489)*
 
 ## NOT DETECTED (nulls; control status per R712's reading against R688's rule)
@@ -156,7 +156,7 @@ Retired or downgraded by the audit:
 - **"Content-defined HT dossiers recover the physical find-spot deposits (1.87×)" is retracted.** R433's graph gave every content-linked pair that shares a find-spot an extra weight; without it, the lift is 1.00× (p = 0.46).
 - **"Names on 23.8% of roundels vs 3.7% of nodules" does not confirm "nodule = WHO".** Names are rarer on nodules.
 - **The genre map's and livestock subsystem's Zakros figures are withdrawn.** The mistagged Zakros ledgers were counted as 45 libation texts and as 125 votive livestock head; on the current corpus these are 3 and 0.
-- **Other stale statements:** "C ≥ 0.95 at every computable site" (Phaistos 0.9455); "~48% close exactly" (40%); the coverage line 6.5 / 74.8 / 18.7 (8.3 / 66.4 / 25.3 on the current corpus).
+- **Other stale statements:** "C ≥ 0.95 at every computable site" (Phaistos 0.9455); "~48% close exactly" (40%); the coverage line 6.5 / 74.8 / 18.7 (8.3 / 66.5 / 25.2 on the current corpus).
 - **Uncontrolled nulls** are stated as "not detected", not "absent".
 
 ## Affiliation (modest, firewalled, held lightly)

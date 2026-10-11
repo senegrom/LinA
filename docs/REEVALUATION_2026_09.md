@@ -1161,6 +1161,33 @@ does not by itself distinguish a shared language from inherited script values. H
 R727. The holdouts the Cretan Hieroglyphic plan asks for stay unscoreable, because his tables carry no per-pair object,
 site or material.
 
+## 24. The PR #14 readings applied (R728)
+
+The user's second pull request to lineara.xyz corrects the site's data, which the frozen baseline copies. Most of its
+readings were already in the current corpus. R728 adopts the rest as R710's step F, each with its source:
+- PE 1's first word is two words, U-KA-RE and A-SE-SI-NA;
+- on the Syme libation table SY Za 2, JA-SU-MA-TU and U-NA-KA-NA-SI stand apart from the olive and oil signs, and a
+  divider had been read as the numeral 1;
+- SKO Zc 1's fragment B ends in ZU, not TI;
+- ZA 6a loses a divider that is an illegible sign, and takes GORILA's line breaks;
+- GO Wc 3's "20,2" is two numerals;
+- KN Zg 57b's glyph text had been copied from the other face of the ring, and its own face is now transliterated;
+- three records lose the word "None".
+
+MA 4a's 53 / 63 is recorded, not applied: the extra ten-dot that would make 63 sits at the edge of a break, and the
+edition reads 53.
+
+Nothing that reads the current corpus changes its verdict. R711's labels hold on every draw, R712's claims keep their
+status, and the KU-RO rounds do not move. The values that do move are small: the formula, names and numbers share
+drops from 94.0% to 93.9%, and KN Zg 57b, transliterated at last, adds a libation-class record to the genre map.
+R727, registered on the layer before F, was run again on the corrected layer: both of its verdicts hold, and its
+calibration rates move by a percentage point.
+
+The census against the PR's final build also shows what remains open. The maintainer's own split of *304+PA from the
+next word (six records) is in the PR's base but in neither the PR nor the current corpus. The earlier steps write some
+corrections differently from the PR: they delete erased text rather than mark it, keep ZA Wc 2 as one flagged token,
+and differ on HT 24a's line 4–5 boundary and on the numbering of the MA+RU monogram.
+
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;
 its control does not decide, and it names no language. Its claims are about instruments.*

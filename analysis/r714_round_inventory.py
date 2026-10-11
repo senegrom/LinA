@@ -367,18 +367,18 @@ def input_hashes() -> dict:
     return {p.relative_to(ROOT).as_posix(): text_sha(p) for p in (CLASSIFICATION, R712_JSON, R713_JSON)}
 
 
-def refresh_corrections() -> dict:
+def refresh_corrections(by: str = "r716") -> dict:
     """R716: the current corpus gained R715's errata and R712 / R713 were regenerated on it. This rewrites what R714
     derives from them: current_results.tsv, the matching fields of inventory.json, and the tail of the results file.
     The inventory itself stays as it was taken on 2026-09-25, before the purge; re-running main() now would inventory
-    the purged archive instead."""
+    the purged archive instead. A later adoption round passes its own name (R728: --refresh-corrections r728)."""
     data = json.loads(OUT_JSON.read_text(encoding="utf-8"))
     cls = load_classification()
     fixes, eff, cur, downgraded = important_results(cls)
     data.update({"important_results_that_hold": len(cur),
                  "corrected_rounds": sorted(f"R{r:03d}" for r in cls if fixes.get(r)),
                  "downgraded": [f"R{r:03d}" for r in downgraded], "input_hashes": input_hashes(),
-                 "corrections_refreshed_by": "r716"})
+                 "corrections_refreshed_by": by})
     OUT_JSON.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     head = OUT_RESULTS.read_text(encoding="utf-8").split("\nCORRECTED ", 1)[0]
     lines = corrections_lines(cls, fixes, eff, cur, downgraded)
@@ -595,6 +595,7 @@ def main() -> dict:
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     if "--refresh-corrections" in sys.argv:
-        refresh_corrections()
+        _i = sys.argv.index("--refresh-corrections")
+        refresh_corrections(sys.argv[_i + 1] if len(sys.argv) > _i + 1 else "r716")
     else:
         main()

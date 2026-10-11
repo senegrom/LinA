@@ -14,7 +14,8 @@ Method (mechanical, then read by hand).
      null, ...).
   2. A sentence is CITED if its unit or a parent bullet names a round (R###) or a REEVALUATION section.
   3. An uncited sentence is MAPPED if it shares its numbers with one of R712's 30 synopsis claims. Each of those
-     claims names its source script, and R712 re-ran it.
+     claims names its source script, and R712 re-ran it. R712's claim table is read as audited (at AUDITED), since
+     later rounds regenerate it (R728).
   4. The rest are looked up by their numbers, in the forms a results file prints them, in the computational
      outputs only (analysis/*_results.txt; reports/*.json, *.tsv, *.txt, *.csv):
      - those kept at HEAD;
@@ -31,6 +32,7 @@ from __future__ import annotations
 
 import csv
 import hashlib
+import io
 import json
 import re
 import subprocess
@@ -310,12 +312,14 @@ def supports(top: tuple | None, n: int) -> bool:
 
 
 def r712_claims() -> list[dict]:
+    """R712's claim table as audited (at AUDITED, like the surfaces), so that the audit still reproduces after later
+    rounds regenerate R712 on a corrected layer (R728)."""
     out = []
-    with R712_CLAIMS.open(encoding="utf-8", newline="") as fh:
-        for row in csv.DictReader(fh, delimiter="\t"):
-            text = " ".join([row["claim"], row["committed"], row["current"]])
-            out.append({"id": row["id"], "source": row["source"], "status": row["status"],
-                        "nums": index_text(text)[0], "words": content_words(row["claim"])})
+    rel = R712_CLAIMS.relative_to(ROOT).as_posix()
+    for row in csv.DictReader(io.StringIO(read_at(AUDITED, [rel])[rel], newline=""), delimiter="\t"):
+        text = " ".join([row["claim"], row["committed"], row["current"]])
+        out.append({"id": row["id"], "source": row["source"], "status": row["status"],
+                    "nums": index_text(text)[0], "words": content_words(row["claim"])})
     return out
 
 

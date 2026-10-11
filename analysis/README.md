@@ -297,6 +297,17 @@ two decimals. The Linear B documents are the local linearb.xyz copy (`LINA_LINEA
 - Reported: texts with only Linear B's sign frequencies reach the bar in 4.5% of synthetic pairs (with Linear A's on
   both sides, 83%); Linear A texts against his Linear B benchmark reach it in 88%.
 
+R728 adopts the readings of lineara.xyz PR #14 that the current corpus did not have yet. `r728_pr14_errata.py` holds
+them as data, each edit asserting the baseline tokens it replaces and each record checked against the PR's final
+build: PE 1's split word, SY Za 2's logograms and divider, SKO Zc 1's ZU, ZA 6a's line breaks without a spurious
+divider, GO Wc 3's two numerals, KN Zg 57b's own face B text, and HT W 231d–f without the string "None". MA 4a's 53 / 63
+is recorded as an open variant. R710 gains step F (17 corrections in 9 records), and
+`r728_current_corpus_pr14_adoption.py` re-runs everything that reads the current corpus. No verdict or claim status
+moves: R711's labels hold on every draw, R712's 30 claims keep their status, and the KU-RO rounds do not move. The
+formula share is 93.9% (was 94.0%) and the genre map counts 197 libation records (196). R727, run again on the
+corrected layer outside its registered outputs, keeps both verdicts; only its Linear A-derived arms move, by at most a
+percentage point.
+
 ## Cretan Hieroglyphic legacy guard
 
 The unnumbered `cretan_hieroglyphic*` scripts were deleted in the 2026-09-25 purge.
