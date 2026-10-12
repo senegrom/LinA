@@ -219,13 +219,13 @@ third witness beside photograph and drawing when checking transcriptions.
 The renders, their index and every model trained on them stay in the local work directory. Only this code and these
 statistics are committed. The default reader does not use them.
 
-### Corrected image maps from lineara.xyz PR #14 (registered; not yet run)
+### Corrected image maps from lineara.xyz PR #14: no measurable change
 
 The reader's lineara.xyz data were extracted at lineara.xyz 43fe7cf (2026-08-03). Upstream master 9c81beb adds the map
 fixes of PR #13 (ZA 5b, HT 117a, PK Za 12, HT 42+59: five images). PR #14 (draft) corrects more maps. It also
 replaces pictures that show another nodule (HT Wa 1002-1005, KH Wa 1017, 1018 and 1020) or cut through a sign (the
 PH 3a facsimile). `compare_kfold_pr14.py` registers a test of whether training on PR #14's maps changes held-out
-accuracy. It was committed before either arm was trained.
+accuracy. It was committed in 3cae0d7, before either arm was trained.
 
 **Arms.** `build_pr14.py` builds both datasets into `<WORK>/pr14` and pins every input by SHA-256:
 - a: the maps and pictures of 9c81beb;
@@ -269,7 +269,51 @@ vocabulary crops are reported but not decided. A draft that took all corrected c
 before any arm was trained, because the vocabulary crops alone would win it for arm b. The full registration, with
 every secondary group, is the docstring of `compare_kfold_pr14.py`.
 
-**Results.** Not run yet.
+**Results.** The verdict is NO_MEASURABLE_CHANGE. Accuracy is top-1, arm a → arm b. Differences are b − a in points,
+with tablet-bootstrap 95 % intervals and tablet-level sign-flip p values:
+
+| Crops (corrected labels unless marked) | n | a → b | Difference | p |
+|---|---|---|---|---|
+| **identical in both arms (primary)** | 15,310 | 72.7 → 72.6 % | −0.10 (−0.58 to +0.40) | 0.72 |
+| the same, noise control (a → a2) | 15,310 | 72.7 → 72.7 % | +0.01 (−0.48 to +0.48) | 1.0 |
+| every crop | 15,590 | 72.2 → 72.6 % | +0.41 (−0.10 to +0.94) | 0.14 |
+| the same, photographs | 7,692 | 63.7 → 64.1 % | +0.40 (−0.39 to +1.21) | 0.33 |
+| the same, drawings | 7,898 | 80.4 → 80.9 % | +0.42 (−0.17 to +1.02) | 0.18 |
+| changed crops | 280 | 40.0 → 68.2 % | +28.2 (+16.4 to +44.1) | < 0.0001 |
+| of them, '—' and '*561' (arm a cannot be right) | 95 | 0.0 → 85.3 % | +85.3 (+70.9 to +96.0) | < 0.0001 |
+| of them, the others | 185 | 60.5 → 59.5 % | −1.1 (−5.5 to +2.9) | 0.80 |
+| held-out documents | 2,230 | 78.7 → 79.5 % | +0.81 (−1.10 to +3.06) | 0.54 |
+| old labels, every crop | 15,581 | 72.2 → 71.7 % | −0.55 (−1.08 to −0.02) | 0.045 |
+| old labels, changed crops | 271 | 43.5 → 17.3 % | −26.2 (−42.1 to −14.7) | < 0.0001 |
+
+On the crops that are the same in both arms, the reader trained on PR #14's maps is right on 15 fewer. That is
+within the half point the registration expected, and two runs on the same data differ as much: arm a and arm b
+disagree on 1,271 of these crops, arm a and a2 on 1,295. The draft primary that was set aside before training (every
+crop of the corrected set) would have given the same verdict (+0.41 points, p = 0.14).
+
+The one clear effect is on the ruling lines (`describe_pr14.py`, written after the test). 9c81beb stores 82 of them
+as the numeral 10. Arm b reads 75 of those 82 as '—'; arm a reads 74 of them as 10, as its maps taught it. That is
+most of the changed crops on both label sets, and most of the old-label row: of the 86 crops arm b loses there, 73 are
+ruling lines it no longer calls 10. The new class costs the tens nothing:
+- arm b calls only 7 crops '—' that are something else, one of them a ten;
+- it reads the 333 unchanged tens as well as arm a (305 against 303).
+On the other changed crops neither arm is better. Neither arm reads any of the six '*561' crops. They all lie on HT 24a
+(as do SigLA's three), so the fold that reads them trains on none.
+
+Sites (rows not corrected for the 16 sites):
+- **HT** (Haghia Triada tablets), a registered row, shows the only nominal difference: +0.90 points, p = 0.019. Of
+  the 65 crops arm b gains there, 40 are ruling lines. On its unchanged crops the difference is +0.36 points
+  (p = 0.36), less than the noise control's +0.49 there.
+- **PH** (Phaistos), broken down the same way after the run: its 521 unchanged crops come out 19 lower for arm b
+  (−3.6 points, p = 0.023; 16 of the 19 on photographs). The noise control there is 8 lower (p = 0.41). With 16
+  sites, about one such value is expected by chance, so it is a lead, not a result.
+
+**What it means.** Training on PR #14's corrected maps does not measurably change what the classifier reads right on
+the signs the corrections leave alone: no gain and no harm beyond about half a point. Its measurable effect is that
+ruling lines become a class of their own instead of tens, at no cost to the tens. The full reader adds numeral
+strokes up, so a ruling line read as 10 adds 10 to a total; that end-to-end effect was not measured. As registered,
+none of this bears on whether PR #14's readings are right. The default reader still uses the 43fe7cf maps. The
+three runs took 45-46 minutes each.
 
 ## Collation: cross-validated readers
 
@@ -470,9 +514,10 @@ python compare_kfold_v3r.py kbase kren   # the registered Khania/Phaistos test
 # PR #14's corrected image maps (registered in compare_kfold_pr14.py before any arm was trained; WORK holds
 # data/index_sigla.json and data/index_lb.json; everything else goes to <WORK>/pr14)
 python build_pr14.py --clone LINEARA_CLONE_WITH_9c81beb --pr-state PR14_BUILT_TREE   # both arms' data, no training
-python train_classifier_kfold_pr14.py a a; python train_classifier_kfold_pr14.py b b   # about 1 h each
-python train_classifier_kfold_pr14.py a a2 --seed-offset 100   # the noise control, about 1 h
+python train_classifier_kfold_pr14.py a a; python train_classifier_kfold_pr14.py b b   # about 45 min each
+python train_classifier_kfold_pr14.py a a2 --seed-offset 100   # the noise control, about 45 min
 python compare_kfold_pr14.py a b a2      # the registered test
+python describe_pr14.py a b a2           # where the secondary differences come from (descriptive, after the test)
 
 # benchmark against BOTHROS (its clone with weights in BOTHROS_DIR; lineara.xyz photographs under BOTHROS_IMAGES
 # at the relative paths of its la_oracle.json; its eval/eval_classifier_oracle.py writes the per-item records)
