@@ -25,4 +25,6 @@ jobs:
       - name: Structural audit
         # Link checking is initially advisory because historical/generated
         # surfaces may contain pre-existing local-link exceptions.
-        run: python tools/repo_audit.py --no-links
+        # --strict: any audit warning fails the build (0 warnings since b4b71a5;
+        # explained archive exceptions live in PAIRING_EXCEPTIONS).
+        run: python tools/repo_audit.py --no-links --strict
