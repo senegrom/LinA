@@ -37,6 +37,9 @@ Usage: r728_current_corpus_pr14_adoption.py. Sandbox and R727 runs are cached un
 data/intake/local/r728_runs, gitignored). R727 needs its local inputs (LINA_DAVIS_TABLES, LINA_LINEARB_JS), and the
 rescoring the sign reader's stored readings (LINA_SIGNREADER_WORK). Where a local input is missing, the committed values
 are carried forward and the transcript says so.
+Since R729 (step G) the current corpus is no longer the layer this round produced. Both of its layers still rebuild byte
+for byte (R710 with with_r729=False, with and without step F), and its committed outputs stand; the round does not run
+again, because R711-R713 now describe the later layer.
 """
 from __future__ import annotations
 
@@ -61,6 +64,7 @@ OUT_RESULTS = ROOT / "analysis" / "r728_current_corpus_pr14_adoption_results.txt
 R727_REPORT = ROOT / "reports" / "r727" / "davis_syllabotactic_controls.json"
 RUNS = Path(os.environ.get("LINA_R728_RUNS", ROOT / "data" / "intake" / "local" / "r728_runs"))
 PRE_R728_SHA = "7ad438c9bd208758b3e146cad9652dffc8f7d306db6d71704691f364cdcb3fdc"   # the layer committed at 80b92cb
+POST_R728_SHA = "f42b392e8a451b2315518da412c7135eb218bcc550a1eaeedb012e90abcf70b5"  # R728's layer (committed at d403e43)
 LA_PIN = "data/corpus_current/linear_a_current.json"
 SCRIPTS = {"r397": "r397_gra_arithmetic_verification.py", "r459": "r459_total_hierarchy_arithmetic.py",
            "r533": "r533_archive_flow_reconciliation.py", "r558": "r558_kiro_debtor_prosopography.py"}
@@ -266,7 +270,10 @@ def main() -> dict:
     w("R728 -- THE PR #14 READING CORRECTIONS ADOPTED INTO THE CURRENT CORPUS, AND WHAT MOVES")
     w("=" * 78)
     w()
-    after = r710.build()[1]
+    if sha(CURRENT) != POST_R728_SHA:
+        raise SystemExit("the current corpus has moved on since R728 (R729 added step G): R728's layers rebuild with "
+                         "R710's build(with_r729=False), and its committed outputs stand")
+    after = r710.build(with_r729=False)[1]
     before = r710.build(with_r728=False)[1]
     assert layer_text(after) == CURRENT.read_text(encoding="utf-8"), "the committed layer is not R710's build"
     pre = RUNS / "linear_a_current_pre_r728.json"

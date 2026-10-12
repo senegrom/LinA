@@ -308,6 +308,24 @@ formula share is 93.9% (was 94.0%) and the genre map counts 197 libation records
 corrected layer outside its registered outputs, keeps both verdicts; only its Linear A-derived arms move, by at most a
 percentage point.
 
+R729 decides how the current corpus treats what R728 left open. `r729_open_items_errata.py` holds it as data: each
+edit names the tokens it expects, and each record names the steps applied before it. R710 gains step G (21 corrections
+in 4 records): HT 24a's MA+RU ME group ends line .4, and its monogram is stored as U+106E2 and labelled `*559`
+throughout, by the user's decision (KI stays its own token; translatedWords follows with the site's glosses); KH 43's
+group is the complex logogram `*559+RE`, no longer a syllabic word; HT 119's glyph token, gloss and glyph strings
+follow step D's 68; HT Wc 3017's transcription loses a duplicated A629. Upstream lineara.xyz 9c81beb's split of
+`*304+PA` is not applied, by the user's decision of 2026-10-12, and stays an open variant on its six records: GORILA V
+287 numbers the four roundel and nodule pairs as single complex signs, and HT 127a and HT Wa 1020 are sign groups in
+GORILA. Six R654 variants that steps A and E settled move to `resolved_variants`; GO 2's variant goes on GO2r, with a
+note that R635's word order for GO 2, KN Za 10 and KH 104 is a sort artefact; five variants whose locus a step rewrote
+get a note on the layer's reading. The census against PR #14's build explains all 31 records that still differ from it
+(10 equal it once step H's damage marks are set aside). `r729_current_corpus_adoption.py` re-runs everything that reads
+the current corpus. No verdict or claim status moves: R711's labels hold on every draw and its seed-0 p-values and
+powers do not move; R712's entry template counts 883 multi-slot entries (879), with lower bound 0.984 (0.983); R713's
+ledger total is 186 (185: KH 43); the KU-RO rounds keep every tracked value. R727, run again on the new layer outside
+its registered outputs, keeps both verdicts and reproduces R728's re-run except for one Linear A word (KH 43); the sign
+reader's rescoring does not move.
+
 ## Cretan Hieroglyphic legacy guard
 
 The unnumbered `cretan_hieroglyphic*` scripts were deleted in the 2026-09-25 purge.

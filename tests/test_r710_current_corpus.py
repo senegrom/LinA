@@ -1,4 +1,5 @@
-"""R710 current corpus: regenerates in memory and must equal the committed layer; spot checks of each correction class."""
+"""R710 current corpus: regenerates in memory and must equal the committed layer and change log byte for byte, with the
+manifest's pins; spot checks of each correction class."""
 import hashlib
 import importlib.util
 import json
@@ -30,13 +31,25 @@ class R710CurrentCorpus(unittest.TestCase):
 
     def test_regeneration_equals_committed_layer(self):
         self.assertEqual(self.built, self.committed)
+        text = json.dumps(self.built, ensure_ascii=False, indent=0) + "\n"          # R710's serialisation (main())
+        self.assertEqual(text.encode("utf-8"), CUR.read_bytes())                    # key order included
 
     def test_manifest_and_changelog_agree(self):
         rows = LOG.read_text(encoding="utf-8").strip().split("\n")[1:]
         self.assertEqual(len(rows), sum(self.manifest["corrections"].values()))
         self.assertEqual(len(rows), len(self.log.rows))
+        text = "record\tcorrection\tkind\tlocus\tbefore\tafter\tref\n" + "".join(      # R710's serialisation (main())
+            "\t".join(str(x).replace("\t", " ").replace("\n", "\\n") for x in row) + "\n" for row in self.log.rows)
+        self.assertEqual(text.encode("utf-8"), LOG.read_bytes())
+        for name, path in (("linear_a_current.json", CUR), ("changelog.tsv", LOG)):
+            self.assertEqual(self.manifest["outputs"][name], hashlib.sha256(path.read_bytes()).hexdigest(), name)
         self.assertEqual(self.manifest["inputs"]["baseline"],
                          hashlib.sha256((ROOT / "data" / "lineara.xyz" / "inscriptions.json").read_bytes()).hexdigest())
+        modules = {"r654_module": "r654_consensus_translation_data.py", "r709_module": "r709_plate_collation_errata.py",
+                   "r715_module": "r715_reader_collation_errata.py", "r728_module": "r728_pr14_errata.py",
+                   "r729_module": "r729_open_items_errata.py"}
+        for key, rel in modules.items():                    # pinned as LF text: the same on any checkout
+            self.assertEqual(self.manifest["inputs"][key], self.mod.text_sha256(ROOT / "analysis" / rel), key)
 
     def test_untouched_records_equal_the_baseline(self):
         for rid, rec in self.committed.items():
@@ -49,7 +62,7 @@ class R710CurrentCorpus(unittest.TestCase):
         self.assertEqual(tw("PK1")[0], "SI-[?]-NE-TI")
         self.assertNotIn("*301-U-RA", tw("HT115a"))                      # B: erased text removed
         self.assertEqual(tw("ZAWc2"), ["A-TI-KA-A-DU-KO-[?]"])             # B: duplicate + contested sign
-        self.assertIn("MA+RU+ME", tw("HT24a"))                           # B2: monogram
+        self.assertIn("*559+ME", tw("HT24a"))                            # B2 and G: monogram, type label
         self.assertIn("NA-MA-MA-TI-TI-*319", tw("HTZd155"))              # C: label
         self.assertIn("68", tw("HT119"))                                 # D: adopted reading
         self.assertEqual(tw("HT127b")[-1], "292")                        # E: R715 misread total
@@ -62,6 +75,13 @@ class R710CurrentCorpus(unittest.TestCase):
         self.assertEqual(tw("GOWc3"), ["*809", "20", "2"])                # F: two numerals
         self.assertEqual(len(tw("KNZg57b")), len(self.committed["KNZg57b"]["words"]))  # F: face B transliterated
         self.assertEqual(tw("HTW231d"), [])                               # F: 'None' removed
+        self.assertEqual(self.committed["HT24a"]["transliteratedWords"][15:18], ["PA-SA-RI-JA", "*559+ME", "\n"])  # G
+        self.assertEqual(tw("KH43")[0], "*559+RE")                       # G: one complex logogram, not a word
+        self.assertEqual(self.committed["HT119"]["translatedWords"][4], "68")          # G: gloss follows step D
+        self.assertEqual(self.committed["HTWc3017"]["transcription"].count("\U0001071D"), 1)  # G: duplicate gone
+        self.assertNotIn("open_variants", self.committed["HT107"]["r710"])              # R729: settled by step E
+        self.assertIn("resolved_variants", self.committed["HT107"]["r710"])
+        self.assertIn("open_variants", self.committed["GO2r"]["r710"])                  # R729: GO 2's variant
         self.assertEqual(self.committed["MA4a"]["transliteratedWords"][7], "53")      # recorded, not applied
         self.assertEqual(self.committed["MA4a"]["r710"]["open_variants"][0]["alternative"], "63")
         self.assertIn("flags", self.committed["KNZg57b"]["r710"])
@@ -71,12 +91,24 @@ class R710CurrentCorpus(unittest.TestCase):
 
     def test_step_f_touches_only_its_records(self):
         before = self.mod.build(with_r728=False)[1]
-        moved = sorted(r for r in self.built if {k: v for k, v in self.built[r].items() if k != "r710"}
+        after = self.mod.build(with_r729=False)[1]                     # R728's layer
+        moved = sorted(r for r in after if {k: v for k, v in after[r].items() if k != "r710"}
                        != {k: v for k, v in before[r].items() if k != "r710"})
         self.assertEqual(moved, sorted(self.mod.r728.TEXT))
         rows = [r for r in self.log.rows if r[1] == "F"]
         self.assertEqual(len(rows), self.manifest["corrections"]["F"])
         self.assertIn("r728_module", self.manifest["inputs"])
+
+    def test_step_g_touches_only_its_records(self):
+        before = self.mod.build(with_r729=False)[1]
+        moved = sorted(r for r in self.built if {k: v for k, v in self.built[r].items() if k != "r710"}
+                       != {k: v for k, v in before[r].items() if k != "r710"})
+        self.assertEqual(moved, sorted(self.mod.r729.TEXT))
+        rows = [r for r in self.log.rows if r[1] == "G"]
+        self.assertEqual(len(rows), self.manifest["corrections"]["G"])
+        self.assertIn("r729_module", self.manifest["inputs"])
+        with self.assertRaises(ValueError):                            # G is defined on top of E and F
+            self.mod.build(with_r728=False, with_r729=True)
 
     def test_token_and_glyph_lists_stay_aligned(self):
         for rid, rec in self.committed.items():

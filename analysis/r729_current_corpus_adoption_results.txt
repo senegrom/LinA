@@ -1,0 +1,104 @@
+==============================================================================
+R729 -- WHAT R728 LEFT OPEN, ADOPTED INTO THE CURRENT CORPUS, AND WHAT MOVES
+==============================================================================
+
+LAYER    step G adopted: 21 corrections in 4 records (HT119, HT24a, HTWc3017, KH43)
+         annotations move in 22 records: APZa2, GO2r, HT107, HT119, HT127a, HT127b, HT131b, HT24a, HT67, HT94b, HTWa1020, HTWa1021bis, HTWc3016, HTWc3017, HTWeWc3020, KH104, KH43, KNZa10, PE1, PE2, PK1, TY2
+         open variants in 28 records (manifest 28); R654 variants resolved in 6 records (manifest 6)
+         change log: rows gained or lost besides G: [['HT24a', 'H', 'hidden_damage_explicit', 'token 2'], ['KH43', 'H', 'hidden_damage_explicit', 'token 0']] (all step H rows of G records: True)
+         current corpus sha256 f42b392e8a451b23... -> d8a5fedc2fd97513... (the pre-R729 layer and its change log rebuild byte for byte without step G)
+
+KU-RO / KI-RO ROUNDS on baseline | current before | current after:
+  R397 closure rate: 60.0% (15/25) | 60.9% (14/23) | 60.9% (14/23)
+  R459 closing sections: 16/26 = 61.5% | 15/25 = 60.0% | 15/25 = 60.0%
+  R459 HT127b (sum, KU-RO, residual, status): 292 291 +1 NEAR-FRAC | 278 292 -14 MISMATCH | 278 292 -14 MISMATCH
+  R533 KI-RO vs KU-RO medians and p: 1.00 vs 87.00, p 0.0002 | 1.00 vs 90.25, p 0.0002 | 1.00 vs 90.25, p 0.0002; mass ratio 0.163 | 0.191 | 0.191
+  R558 HT34 KI-RO: 37 | 30 | 30; verdict (e) unchanged: True
+  results file identical on the layer before G and the new layer: R397 yes, R459 yes, R533 NO, R558 NO
+    R533: 27 lines removed and 30 added, in 22 places (aligned by difflib; before -> after):
+      '(untagged)     5128+7/60(n400,d109)         20(n1) 251+7/20(n18,d2)     2387(n18,d1)     97(n1)' -> '(untagged)     5096+37/60(n396,d107)         20(n1) 251+7/20(n18,d2)     2387(n18,d1)     97(n1)'
+      added: '*559 obj                   21(n3)              .              .                .          .'
+      '(untagged)     2957+17/40(n244,d79)              .        202(n6)          367(n7)          .' -> '(untagged)     2925+37/40(n240,d77)              .        202(n6)          367(n7)          .'
+      added: '*559 obj                   21(n3)              .              .                .          .'
+      '(untagged)       1283+41/48(n165)              .        202(n6)          367(n7)          .' -> '(untagged)       1267+41/48(n163)              .        202(n6)          367(n7)          .'
+      added: '*559 obj                   21(n3)              .              .                .          .'
+      'no-operator docs      139  10842+1/4 |     2266      351       88      544      268       34       23     2174' -> 'no-operator docs      139  10842+1/4 |     2266      351       88      544      268       34       23     2143'
+      'observed weighted variance of deficit share = 0.02100' -> 'observed weighted variance of deficit share = 0.02117'
+      'permutation p (share heterogeneity >= observed) = 0.1179' -> 'permutation p (share heterogeneity >= observed) = 0.1174'
+      '(untagged)     deficit share=0.057  null pct=0.910  (n=257)' -> '(untagged)     deficit share=0.058  null pct=0.916  (n=253)'
+      'CYP spice      deficit share=0.028  null pct=0.704  (n=23)' -> 'CYP spice      deficit share=0.028  null pct=0.703  (n=23)'
+      'GRA grain      deficit share=0.004  null pct=0.725  (n=107)' -> 'GRA grain      deficit share=0.004  null pct=0.697  (n=107)'
+      'OLIV olives    deficit share=0.029  null pct=0.044  (n=22)' -> 'OLIV olives    deficit share=0.029  null pct=0.052  (n=22)'
+      '*188 obj       deficit share=0.835  null pct=0.953  (n=16)' -> '*188 obj       deficit share=0.835  null pct=0.949  (n=16)'
+      'chi-square-like heterogeneity stat = 1.35 ; permutation p = 0.9875' -> 'chi-square-like heterogeneity stat = 1.35 ; permutation p = 0.9825'
+      'two-sided permutation p = 0.9685' -> 'two-sided permutation p = 0.9750'
+      'SA-RA2 vs KU-RO              n=15 vs 28  med 10.0 vs 90.2  z=-3.02  p_perm=0.0017' -> 'SA-RA2 vs KU-RO              n=15 vs 28  med 10.0 vs 90.2  z=-3.02  p_perm=0.0025'
+      'clean-only: n=13 vs 25  z=-2.53  p_perm=0.0120' -> 'clean-only: n=13 vs 25  z=-2.53  p_perm=0.0072'
+      'SA-RA2 vs PLAIN entries      n=15 vs 874  med 10.0 vs 4.0  z=+2.38  p_perm=0.0180' -> 'SA-RA2 vs PLAIN entries      n=15 vs 874  med 10.0 vs 4.0  z=+2.38  p_perm=0.0155'
+      'clean-only: n=13 vs 689  z=+2.33  p_perm=0.0175' -> 'clean-only: n=13 vs 689  z=+2.33  p_perm=0.0187'
+      'KI-RO vs PLAIN entries       n=20 vs 874  med 1.0 vs 4.0  z=-1.85  p_perm=0.0677' -> 'KI-RO vs PLAIN entries       n=20 vs 874  med 1.0 vs 4.0  z=-1.85  p_perm=0.0635'
+      'clean-only: n=18 vs 689  z=-1.91  p_perm=0.0580' -> 'clean-only: n=18 vs 689  z=-1.91  p_perm=0.0555'
+      'GRA SA-RA2 vs GRA plain entries: n=7 vs 97  z=+0.99  p_perm=0.3207' -> 'GRA SA-RA2 vs GRA plain entries: n=7 vs 97  z=+0.99  p_perm=0.3394'
+      'vs KU-RO totals: n=28 median=90.2   z=+0.68  p_perm=0.4976' -> 'vs KU-RO totals: n=28 median=90.2   z=+0.68  p_perm=0.5024'
+      'bootstrap 95% CI of mass ratio sum(SA-RA2 docs)/sum(KU-RO): [0.43, 2.34]' -> 'bootstrap 95% CI of mass ratio sum(SA-RA2 docs)/sum(KU-RO): [0.43, 2.37]'
+      '(untagged)         74 1335+199/240' -> '(untagged)         73 1333+199/240'
+      '(bootstrap 95% CI [0.01, 0.60], driven by HT15's 400).  Per' -> '(bootstrap 95% CI [0.01, 0.59], driven by HT15's 400).  Per'
+      'share heterogeneity (p=0.118, UNDERPOWERED, B2); the powered doc-' -> 'share heterogeneity (p=0.117, UNDERPOWERED, B2); the powered doc-'
+      '(p=0.988; wine-vs-grain contrast p=0.969, B3).  No commodity-specific' -> '(p=0.983; wine-vs-grain contrast p=0.975, B3).  No commodity-specific'
+      'entry range) << KU-RO (med 87; SA-RA2 vs KU-RO p=0.0017).  But the' -> 'entry range) << KU-RO (med 87; SA-RA2 vs KU-RO p=0.0025).  But the'
+    R558: 1 lines removed and 1 added, in 1 places (aligned by difflib; before -> after):
+      'token exclusions: damaged/nonclean token (guard i)=479, not PN-shape=382, ligature=230, function/operator/toponym/formula=86, glyph lacuna (guard ii)=13' -> 'token exclusions: damaged/nonclean token (guard i)=480, not PN-shape=382, ligature=229, function/operator/toponym/formula=86, glyph lacuna (guard ii)=13'
+
+R711     verdict CURRENT_CORPUS_RUN_FAIL -> CURRENT_CORPUS_RUN_FAIL; rounds whose current-corpus labels move: none
+         current-corpus p-values and powers that move (seed 0): none
+         R705 Linear A lexicon on the current corpus: 613 types / 872 tokens -> 613 / 872
+         R703 post-hoc diagnostic: labels equal the baseline's True -> True; L4 pairs unchanged: True
+R712     verdict SYNOPSIS_REVISED -> SYNOPSIS_REVISED; claims that move: 2
+  C01: HOLDS -> HOLDS; {'C_hoisted': 0.992, 'C_raw': 0.9914, 'entries': 879.0, 'p': 5e-05} -> {'C_hoisted': 0.992, 'C_raw': 0.9914, 'entries': 883.0, 'p': 5e-05}
+  C07: HOLDS -> HOLDS; {'C': 0.991, 'lo': 0.983, 'label': 'ROBUST'} -> {'C': 0.991, 'lo': 0.984, 'label': 'ROBUST'}
+         post-hoc diagnostics that move: none
+R713     re-runs that move: ['X2_current']
+  X2_current: {'zakros': '53    LEDGER=22, UNCLASSIFIABLE=20, NAMED_ALLOC=3, LIBATION=3, SEAL_TAG=2, SEAL_OTHER=1', 'libation_total': 197.0, 'ledger_total': 185.0} -> {'zakros': '53    LEDGER=22, UNCLASSIFIABLE=20, NAMED_ALLOC=3, LIBATION=3, SEAL_TAG=2, SEAL_OTHER=1', 'libation_total': 197.0, 'ledger_total': 186.0}
+R714     important results that hold 136 -> 136; downgraded ['R433', 'R450', 'R476', 'R479', 'R480', 'R564', 'R572'] -> ['R433', 'R450', 'R476', 'R479', 'R480', 'R564', 'R572']; corrections column moves in: none (refreshed by r729)
+
+R727     against R727's registered report (layer before F): verdict A UNRELIABLE -> UNRELIABLE; verdict B DEGREE_NULL_UNPOWERED -> DEGREE_NULL_UNPOWERED; qualifiers ['CH_LA_INTERMEDIATE'] -> ['CH_LA_INTERMEDIATE']
+         Linear A reading: {'words': 1381, 'damaged tokens whose lacunae cannot be aligned (dropped)': 5, 'records with token and glyph lists out of step (skipped)': 1, 'records': 1721} -> {'words': 1381, 'damaged tokens whose lacunae cannot be aligned (dropped)': 5, 'records': 1721}; repository benchmark pairs 144 -> 144
+         arms that do not read the Linear A corpus reproduce exactly: True
+         rates that move: {'C1_deg_fire': [0.025, 0.015], 'C2_deg_fire': [0.015, 0.025], 'C2_fire_present': [0.045, 0.0425]}
+         REV_LA_to_LB: fire 0.877 / 0.993 -> 0.877 / 0.993; z_deg >= 2 0.100 -> 0.097
+         REV_LA_to_LB_xyz: fire 0.879 / 0.994 -> 0.875 / 0.994; z_deg >= 2 0.077 -> 0.072
+         PC_LA_halves: fire 1.000 / 1.000 -> 1.000 / 1.000; z_deg >= 2 0.980 -> 0.975
+         C1_LA_LA: fire 0.825 / 0.980 -> 0.815 / 0.983; z_deg >= 2 0.025 -> 0.015
+         C2_LB_LA: fire 0.045 / 0.448 -> 0.043 / 0.412; z_deg >= 2 0.015 -> 0.025
+R727     against R728's re-run (layer before G): verdict A UNRELIABLE -> UNRELIABLE; verdict B DEGREE_NULL_UNPOWERED -> DEGREE_NULL_UNPOWERED; qualifiers ['CH_LA_INTERMEDIATE'] -> ['CH_LA_INTERMEDIATE']
+         Linear A reading: {'words': 1382, 'damaged tokens whose lacunae cannot be aligned (dropped)': 5, 'records': 1721} -> {'words': 1381, 'damaged tokens whose lacunae cannot be aligned (dropped)': 5, 'records': 1721}; repository benchmark pairs 144 -> 144
+         arms that do not read the Linear A corpus reproduce exactly: True
+         rates that move: none
+
+RESCORE  held-out documents whose gold moves with G: none
+  v1+v3  photo   words 0.281 (47/167) | 0.283 (45/159) | 0.283 (45/159)
+                 numerals 0.450 (77/171) | 0.450 (77/171) | 0.450 (77/171); signs 0.647 (332/513) | 0.647 (332/513) | 0.647 (332/513)
+  v1+v3  drawing words 0.418 (71/170) | 0.417 (68/163) | 0.417 (68/163)
+                 numerals 0.564 (97/172) | 0.567 (97/171) | 0.567 (97/171); signs 0.805 (424/527) | 0.804 (427/531) | 0.804 (427/531)
+  v1+v2  photo   words 0.210 (35/167) | 0.214 (34/159) | 0.214 (34/159)
+                 numerals 0.404 (69/171) | 0.404 (69/171) | 0.404 (69/171); signs 0.614 (315/513) | 0.614 (315/513) | 0.614 (315/513)
+  v1+v2  drawing words 0.400 (68/170) | 0.405 (66/163) | 0.405 (66/163)
+                 numerals 0.547 (94/172) | 0.550 (94/171) | 0.550 (94/171); signs 0.803 (423/527) | 0.806 (428/531) | 0.806 (428/531)
+  (detected+lm+wb, baseline | current before | current after; tools/signreader/README.md quotes these cells)
+
+CONSUMERS of the current corpus (tracked scripts in analysis/ and tools/): 12; unclassified: none
+  analysis/r710_current_corpus.py: the generator (step G and R729's annotation pass added)
+  analysis/r711_current_corpus_reruns.py: regenerated
+  analysis/r712_synopsis_recheck.py: regenerated
+  analysis/r713_inventory_corrections.py: regenerated (reads the corpus through R712's paths)
+  analysis/r716_current_corpus_r715_adoption.py: not re-run: it stops with a message; its layers rebuild byte for byte (R710 with with_r728=False)
+  analysis/r717_collation_followup.py: not re-run: reads TY 2's transliteratedWords only, which step G does not change
+  analysis/r727_davis_syllabotactic_controls.py: registered on the layer before F; run again on the new layer (its report: reports/r729/r727_on_corrected_layer.json)
+  analysis/r728_current_corpus_pr14_adoption.py: not re-run: it stops with a message; its layers rebuild byte for byte (R710 with with_r729=False)
+  analysis/r728_pr14_errata.py: step F's data; its census describes R728's layer, which its test rebuilds with build(with_r729=False)
+  analysis/r729_current_corpus_adoption.py: this round
+  analysis/r729_open_items_errata.py: this round's data; its census reads the regenerated layer
+  tools/signreader/rescore.py: rescored here on the three corpora
+
+TRANSLATEDWORDS scripts run on the current corpus: 46 distinct (r711 17, r712 21, r713 2, kuro_kiro 4, other 3); missing: none
+         those that name translatedWords, themselves or in a local module they name: none

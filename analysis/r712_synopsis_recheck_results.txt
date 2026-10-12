@@ -9,7 +9,7 @@ CLAIMS (committed value -> current-corpus value; status)
       source r478_admin_entry_template
       C_hoisted                0.9925 -> 0.992       
       C_raw                    0.9919 -> 0.9914      
-      entries                     915 -> 879         
+      entries                     915 -> 883         
       p                         5e-05 -> 5e-05       
   C02 HOLDS           The template predicts held-out entries at 99.3% (vs ~46% random)
       source r485_predictive_validation
@@ -38,7 +38,7 @@ CLAIMS (committed value -> current-corpus value; status)
   C07 HOLDS           Entry-template C is resampling-stable: 0.992 [0.984, 0.998] (ROBUST)
       source r489_robustness_audit
       C                         0.992 -> 0.991       
-      lo                        0.984 -> 0.983       
+      lo                        0.984 -> 0.984       
       label                    ROBUST -> ROBUST      
   C08 HOLDS           Isolating-leaning typology: within-word MI gap 0.60 bits [0.51, 0.68] (ROBUST)
       source r489_robustness_audit
@@ -208,7 +208,7 @@ NULL CLAIMS AND POSITIVE CONTROLS (R688's rule; read, not rerun): reports/r712/n
 
 INPUT HASHES
   baseline: 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4
-  current: f42b392e8a451b2315518da412c7135eb218bcc550a1eaeedb012e90abcf70b5
+  current: d8a5fedc2fd97513acd684cf4565a2d26e2354ca61af2a2ef6cd184d70940a5f
 
 Outputs:
   reports/r712/synopsis_recheck.json

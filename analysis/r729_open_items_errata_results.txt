@@ -1,0 +1,77 @@
+==============================================================================
+R729 -- WHAT R728 LEFT OPEN, AS DATA (post hoc)
+==============================================================================
+
+GUARDS   baseline-anchored (HTWc3017): all hold; the others are guarded inside R710's build, where step G runs
+
+CORRECTIONS (4 records, 21 rows; adopted into the current corpus as R710's step G):
+  HT119     glyph_follows_adopted_reading   words token 4                                '𐄕𐄍' -> '𐄕𐄎'
+  HT119     gloss_follows_adopted_reading   translatedWords token 4                      '67' -> '68'
+  HT119     glyph_string                    parsedInscription, transcription             '𐙇𐄕𐄍' -> '𐙇𐄕𐄎'
+            tokens 29 -> 29; [R654 R617-HT119 (step D); GORILA I 203 (.1 VIR 68); Younger HT 119; upstream lineara.xyz b74138b; PR #14 build]
+  HT24a     line_placement                  words, transliteratedWords tokens 16-17      '/ MA+RU+ME' -> 'MA+RU+ME /'
+  HT24a     line_placement                  translatedWords tokens 15-16                 '/ MA-RU-ME' -> 'MA-RU-ME /'
+  HT24a     monogram_glyph_and_type_label   words, transliteratedWords token 16          'MA+RU+ME' -> '*559+ME'
+  HT24a     monogram_glyph_and_type_label   words, transliteratedWords token 12          'MA+RU+ME' -> '*559+ME'
+  HT24a     monogram_glyph_and_type_label   words, transliteratedWords token 6           'MA+RU+ME' -> '*559+ME'
+  HT24a     monogram_glyph_and_type_label   words, transliteratedWords token 2           'MA+RU' -> '*559'
+  HT24a     glosses_in_step                 translatedWords token 1                      'KI-MA-RU' -> 'KI *560'
+  HT24a     glyph_string                    parsedInscription                            '𐘸𐙁𐘘[?]' -> '𐘸𐛢[?]'
+  HT24a     glyph_string                    parsedInscription                            '𐙁𐘘𐘋𐄐' -> '𐛢𐘋𐄐'
+  HT24a     glyph_string                    parsedInscription                            '𐙁𐘘𐘋𐄌' -> '𐛢𐘋𐄌'
+  HT24a     glyph_string                    parsedInscription                            '𐘱𐙁𐘘𐘋/' -> '𐘱𐛢𐘋[?]/'
+  HT24a     glyph_string                    transcription                                '𐘸𐙁𐘘[?]' -> '𐘸𐛢[?]'
+  HT24a     glyph_string                    transcription                                '𐙁𐘘𐘋𐄐' -> '𐛢𐘋𐄐'
+  HT24a     glyph_string                    transcription                                '𐙁𐘘𐘋𐄌' -> '𐛢𐘋𐄌'
+  HT24a     glyph_string                    transcription                                '𐘱𐛢[?]/' -> '𐘱𐛢𐘋[?]/'
+            tokens 20 -> 20; [GORILA I 42-43 (drawing; normalised and tabular copies .1-.5); GORILA V 266 (A 546, A 560, A 561); Younger HT 24 a.1-5; PR #14 (T08, T09); type label by the user's decision of 2026-10-12]
+  HTWc3017  duplicated_glyph                transcription                                '𐜝𐜝' -> '𐜝'
+            tokens 5 -> 5; [lineara.xyz's ideograms.js and tags.js (*625); GORILA II 77; GORILA V 287 (A 625); Younger HT Wc 3017]
+  KH43      complex_logogram_not_a_word     transliteratedWords token 0                  '*559-RE' -> '*559+RE'
+  KH43      glyph_string                    transcription                                '[?]𐙁𐘘𐘙' -> '[?]𐛢𐘙'
+            tokens 6 -> 6; [GORILA III 70-71 (.1 ]MA+RU RE 2, logogram column); GORILA V p. XX and 266 (A 562); Younger KH 43; PR #14 build (transcription)]
+
+OPEN VARIANTS (R729: 8 in 6 records; not applied):
+  HT127a       line 3 (token 5): *304+PA-DA-*47-KU (kept) / *304+PA | DA-*47-KU (OPEN_INTERPRETATION)
+  HTWa1020     face α (token 0): *304+PA-KU-PA (kept) / *304+PA | KU-PA (OPEN_EDITION_VS_YOUNGER)
+  HTWa1021bis  token 0: *304+PA-CYP+D (kept) / *304+PA | CYP+D (OPEN_CONVENTION)
+  HTWa1021bis  second element of token 0: CYP+D (*624) (kept) / *316+D (GORILA A 631: *304+PA beside *316 with D) (OPEN_EDITION_VS_YOUNGER)
+  HTWc3016     face b (token 1): *304+PA-CYP+D (kept) / *304+PA | CYP+D (OPEN_CONVENTION)
+  HTWc3017     face b (token 4): CYP+D-*304+PA (kept) / CYP+D | *304+PA (OPEN_CONVENTION)
+  HTWc3017     face b, between CYP+D and *304+PA (inside token 4): no divider (kept) / word divider (U+10101) (OPEN_EDITION)
+  HTWeWc3020   face b (token 1): *304+PA-CYP+D (kept) / *304+PA | CYP+D (OPEN_CONVENTION)
+R654 VARIANT ON A NON-RECORD ID: GO2r/GO2v -> ['GO2r']
+NOTES ON OPEN VARIANTS: APZa2 (R636-APZA2: layer, step A); GO2r (R635-GO2: note); KH104 (R635-KH104: note); KNZa10 (R635-KNZA10: layer, step A, note); PE1 (R635-PE1: layer, step F); PE2 (R635-PE2: layer, step H); PK1 (R635-PK1: layer, step A)
+RESOLVED (moved to resolved_variants): HT107 R617-HT107 by step E; HT127b R617-HT127B by step E; HT131b R617-HT131B by step E; HT67 R617-HT67 by step E; HT94b R635-HT94B by step A; TY2 R617-TY2 by step E
+LAYER    open variants 30 in 28 records; resolved 6 in 6 records
+         R710's build sha256 d8a5fedc2fd97513...; the committed layer is this build: True
+
+SIGLA ORDER (data/external/zolden/sigla_signs.tsv; 'line' takes the values 0, 1, 2):
+  GO2r    R635's order: SI-TE; RO; KA; SI-RO-PA; KU-SE; DA; SE-SI; RE (R654's alternative: yes)
+          SigLA's own:  RO; KA; SI-TE; SI-RO-PA; KU-SE; DA; RE; SE-SI
+  KH104   R635's order: PA-AB47; SE; DA-RE (R654's alternative: yes)
+          SigLA's own:  SE; PA-AB47; DA-RE
+  KNZa10  R635's order: JA-SA-SA-RA-MA; TA-NU-MU-TI; DA-WA-DU-WA-TO; I-JA; NA (R654's alternative: yes)
+          SigLA's own:  TA-NU-MU-TI; JA-SA-SA-RA-MA; NA; DA-WA-DU-WA-TO; I-JA
+
+TRANSLATEDWORDS on the layer (F and G records aside): 59 records out of step (A 49, B 6, E 4); 20 more keep a stale gloss in place (A 8, C 5, E 7)
+
+PR BUILD sha256 2e191de5846ce51a...: step G's records equal to the build: HT119; differ, explained: HT24a (words, transliteratedWords, translatedWords: HT24a, MA+RU labels, R709 part D); HTWc3017 (words, transliteratedWords, translatedWords, parsedInscription, transcription: open_variant); KH43 (transliteratedWords, translatedWords: MA+RU labels)
+         other fields the build moves are the recorded ones: True
+
+CENSUS   the build's text differs from the baseline in 41 records; the layer now equals the build in 10 of them (step H's damage marks set aside):
+  step G: HT119, HT24a, HTWc3017, KH43; step F: 9; earlier steps: 22; only an open variant: HT127a, HTWa1020, HTWa1021bis, HTWc3016, HTWeWc3020, MA4a; nothing: none
+  differs, explained by HT24a + MA+RU labels + R709 part D: HT24a
+  differs, explained by MA+RU labels: KH43
+  differs, explained by MA+RU labels + translatedWords: PH3a
+  differs, explained by ZAWc2 + translatedWords: ZAWc2
+  differs, explained by erasures + translatedWords: ARKH1b, ARKH3a, HT115a, HT127b, HT34, HT36, HT46b, HT86b, KH8, MA4b, PKZg22, ZA21b
+  differs, explained by open_variant: HT127a, HTWa1020, HTWa1021bis, HTWc3016, HTWc3017, HTWeWc3020, MA4a
+  differs, explained by translatedWords: HT107, HT12, HT131b, HT132, HT67, HTZd155, HTZd157+156, TY2
+    HT24a: since R729 the line placement and the monogram glyph follow PR #14 (GORILA I 42-43): the .4 group ends line .4 and U+106E2 stands in all five lines, so both glyph strings equal the build's. The layer keeps KI as its own token (GORILA I 43's tabular copy sets it after a tick in the word column) and labels the monogram *559, with ME joined by '+', where the PR writes GORILA V 266's numbers *546 (KI with the monogram), *561 and *560; translatedWords keeps the site's glosses (KI, *560, MA-RU-ME)
+    MA+RU labels: the PR numbers the monogram per attestation after GORILA V 266 (HT 12 *559, PH 3a *558, HT 24a *546 / *561 / *560, KH 43 *562). The layer writes the type label *559 at every attestation, with adjuncts joined by '+' (HT 24a *559+ME; KH 43 *559+RE, two glyphs in both), by the user's decision of 2026-10-12, and keeps GORILA's numbers in GORILA_NUMBERS: the stored glyph is Unicode's A559, and Unicode encodes none of A546, A558, A560, A561 or A562. translatedWords keeps the site's glosses (*560, *560-RE, MA-RU-ME)
+    R709 part D: R709 part D files the baseline's *560 in HT 12, HT 24a, KH 43 and PH 3a as RESOLVED_LABEL_ERRATUM, because the stored glyph is Unicode's A559. That holds under the type-label convention. GORILA V 266 numbers HT 24a .5 A 560, so under GORILA's per-attestation numbers *560 is right there (HT 12 is A 559, PH 3a A 558, KH 43 A 562). R709's module and report are pinned and unchanged
+    erasures: the PR keeps erased text and marks it [[ ]]; the layer removes it from words and transliteratedWords (R709 step B, R715 step E), and translatedWords keeps it unmarked (see 'translatedWords'). MA 4b's erased number is 137 in the PR; the layer removes the face (after R728's note)
+    ZAWc2: the PR reads A-TI-KA A-DU-KO [[MI]]; in words and transliteratedWords the layer keeps one flagged token, A-TI-KA-A-DU-KO-[?] (R709: word division undecided, last sign contested), and translatedWords keeps the baseline's two copies (see 'translatedWords') (after R728's note)
+    translatedWords: steps B, C and E corrected transliteratedWords (B and E also words: erased text removed, ZA Wc 2's two copies made one flagged token, misread numerals read as their glyphs) and left translatedWords with the site's glosses of the baseline readings: the erased text, whole tokens or part of a token (ARKH 1b, ARKH 3a, HT 115a, HT 86b, ZA 21b by step B; HT 127b, HT 34, HT 36, HT 46b, KH 8, MA 4b, PK Zg 22 by step E), ZA Wc 2's two copies, *560 / *904 for the relabelled signs (HT 12, PH 3a, HT 132, HT Zd 155, HT Zd 157+156) and the misread numerals (HT 107, HT 67, HT 131b, TY 2, HT 127b). PR #14's build writes its own readings into translatedWords (and marks the erased text [[ ]]). R729 changes translatedWords only in its own records; the rest is left to a later structural round
+  unexplained: none

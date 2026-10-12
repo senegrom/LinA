@@ -1188,6 +1188,36 @@ next word (six records) is in the PR's base but in neither the PR nor the curren
 corrections differently from the PR: they delete erased text rather than mark it, keep ZA Wc 2 as one flagged token,
 and differ on HT 24a's line 4–5 boundary and on the numbering of the MA+RU monogram.
 
+## 25. What R728 left open (R729)
+
+R728 applied the PR #14 readings and left four questions open. R729 decides how the current corpus treats them, with
+the user's decisions of 2026-10-12: R710's step G corrects four records (21 corrections), and annotations record the
+rest. Some questions stay open.
+- HT 24a: GORILA I 42–43 put the MA+RU ME group at the end of line .4, as the record's own glyph strings do, and the
+  token lists now agree. The monogram is stored as one glyph in all five lines and labelled *559 (the user's decision),
+  the number of the one glyph Unicode encodes; GORILA's own numbers for the attestations are kept beside the layer.
+- KH 43's group is one complex logogram, *559+RE, as GORILA III 71 and V 266 class it, so it no longer counts as a
+  syllabic word.
+- HT 119's glyphs and HT Wc 3017's transcription now follow the records' other fields.
+- The maintainer's split of *304+PA from the sign beside it is not applied, by the user's decision. GORILA V 287
+  numbers each of the four roundel and nodule pairs as one complex sign, and the baseline writes five other complex
+  signs of GORILA V 286 that have no code point as one token each; HT 127a and HT Wa 1020 are sign groups in GORILA. The
+  split stays an open variant on all six records.
+- Six R654 variants that later steps had settled are marked resolved. PE 1's stays open, because the strokes after RE
+  and after NA may be word dividers and the first edition has not been consulted. GO 2's variant, which covers both
+  faces and which the layer had dropped, now sits on GO2r, with a note that R635 ordered SigLA's words by a column that
+  is not a line number.
+
+Nothing that reads the current corpus changes its verdict. R711's labels do not move on any draw, nor its seed-0
+p-values and powers. R712's claims keep their status; the entry template counts 883 multi-slot entries (879) and its
+resampling lower bound is 0.984 (0.983). In R713's genre map KH 43 joins the ledgers (186, from 185). The KU-RO rounds
+keep every value R716 tracks. R727, run again on the new layer, keeps both verdicts; against R728's re-run only its
+Linear A word count moves, by one (KH 43). The sign reader's scores do not move.
+
+Against PR #14's build, the layer now equals 10 of the 41 records the build changes, once step H's damage marks are set
+aside. The other 31 differ by recorded conventions (erased text removed, type labels, translatedWords left as the site
+has it) or by an open variant.
+
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;
 its control does not decide, and it names no language. Its claims are about instruments.*

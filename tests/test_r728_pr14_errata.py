@@ -1,7 +1,8 @@
 """R728: lineara.xyz PR #14's reading corrections as data. Every edit names the baseline tokens and fragments it
 expects; the corrected records follow from the tables, with their token lists in step; each correction does what its
-evidence says; the recorded check against the PR's final build holds, and is repeated where the build is present; MA 4a
-is recorded, not applied; KH 101 is a single entry in the baseline."""
+evidence says; the recorded check against the PR's final build holds, and is repeated where the build is present (the
+census on R728's own layer, rebuilt without R729's step G); MA 4a is recorded, not applied; KH 101 is a single entry in
+the baseline."""
 import hashlib
 import importlib.util
 import json
@@ -105,7 +106,12 @@ class R728PR14Errata(unittest.TestCase):
         self.assertEqual(hashlib.sha256(self.mod.BUILD.read_bytes()).hexdigest(), self.mod.BUILD_SHA256)
         build = self.mod.read_build(self.mod.BUILD)
         self.assertEqual(self.mod.build_check(self.base, self.fixed, build), self.data["build_check"])
-        layer = json.loads(CURRENT.read_text(encoding="utf-8"))
+        spec = importlib.util.spec_from_file_location("r710_for_r728_errata_test",
+                                                      ROOT / "analysis" / "r710_current_corpus.py")
+        r710 = importlib.util.module_from_spec(spec)
+        sys.modules["r710_for_r728_errata_test"] = r710
+        spec.loader.exec_module(r710)
+        layer = r710.build(with_r729=False)[1]                  # R728's layer (R729's step G came later)
         self.assertEqual(self.mod.census(self.base, build, layer), self.data["census"])
 
     def test_ma4a_recorded_not_applied(self):

@@ -10,7 +10,7 @@
 
 ## ROBUST (reproduced from their own code and holding on the current corpus, R712)
 
-- **Admin entry template** `PN < CLASSIFIER < COMMODITY < NUMERAL`, with the numeral the one obligatory slot. Order-consistency is **C = 0.992** (resampling lower bound 0.983) over 879 entries (baseline 915), and held-out entries are predicted at **99.5%**, against 47% random. The template is pan-Cretan: C = 0.95–1.00 at HT, KH and ZA, and 0.9455 at Phaistos on small N. *(R478, R485, R489, R529, R543, R712)*
+- **Admin entry template** `PN < CLASSIFIER < COMMODITY < NUMERAL`, with the numeral the one obligatory slot. Order-consistency is **C = 0.992** (resampling lower bound 0.984) over 883 entries (baseline 915), and held-out entries are predicted at **99.5%**, against 47% random. The template is pan-Cretan: C = 0.95–1.00 at HT, KH and ZA, and 0.9455 at Phaistos on small N. *(R478, R485, R489, R529, R543, R712)*
 - **KU-RO = "total".** The reading is arithmetic, mainstream and language-independent; the closure *rate* is the fragile part (see below). *(R397, R459, R547)*
 - **The chancery is an HT house practice.** A closed class of about five operators, told apart by slot: KU-RO, KI-RO "owed", PO-TO-KU-RO "grand total", SA-RA2 (an account-category heading, direction unresolved) and A-DU (a document opener). Outside HT, damage-matched expectation is **21 operator-bearing documents, and 2 are found** (baseline 32 vs 2, P < 1/2000); this null is positively controlled. The operators form magnitude tiers (KI-RO < entries ≲ SA-RA2 ≪ KU-RO), not a reconciling flow system. *(R477, R506, R529, R533, R547, R712)*
 - **Two sealing instruments.**

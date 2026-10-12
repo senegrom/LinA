@@ -1,0 +1,1725 @@
+{
+ "round": "r729",
+ "post_hoc": true,
+ "pr": "mwenge/lineara.xyz#14",
+ "build_sha256": "2e191de5846ce51a087f9f44ce06536b2c05f381477691522c56fcd6a48a1a3f",
+ "text": {
+  "HT24a": {
+   "after_steps": [
+    "B2",
+    "C"
+   ],
+   "edits": [
+    [
+     "line_placement",
+     [
+      "words",
+      "transliteratedWords"
+     ],
+     16,
+     [
+      [
+       "\n",
+       "\n"
+      ],
+      [
+       "𐙁𐘘𐘋𐝫",
+       "MA+RU+ME"
+      ]
+     ],
+     [
+      [
+       "𐙁𐘘𐘋𐝫",
+       "MA+RU+ME"
+      ],
+      [
+       "\n",
+       "\n"
+      ]
+     ]
+    ],
+    [
+     "line_placement",
+     [
+      "translatedWords"
+     ],
+     15,
+     [
+      [
+       "\n"
+      ],
+      [
+       "MA-RU-ME"
+      ]
+     ],
+     [
+      [
+       "MA-RU-ME"
+      ],
+      [
+       "\n"
+      ]
+     ]
+    ],
+    [
+     "monogram_glyph_and_type_label",
+     [
+      "words",
+      "transliteratedWords"
+     ],
+     16,
+     [
+      [
+       "𐙁𐘘𐘋𐝫",
+       "MA+RU+ME"
+      ]
+     ],
+     [
+      [
+       "𐛢𐘋𐝫",
+       "*559+ME"
+      ]
+     ]
+    ],
+    [
+     "monogram_glyph_and_type_label",
+     [
+      "words",
+      "transliteratedWords"
+     ],
+     12,
+     [
+      [
+       "𐙁𐘘𐘋",
+       "MA+RU+ME"
+      ]
+     ],
+     [
+      [
+       "𐛢𐘋",
+       "*559+ME"
+      ]
+     ]
+    ],
+    [
+     "monogram_glyph_and_type_label",
+     [
+      "words",
+      "transliteratedWords"
+     ],
+     6,
+     [
+      [
+       "𐙁𐘘𐘋",
+       "MA+RU+ME"
+      ]
+     ],
+     [
+      [
+       "𐛢𐘋",
+       "*559+ME"
+      ]
+     ]
+    ],
+    [
+     "monogram_glyph_and_type_label",
+     [
+      "words",
+      "transliteratedWords"
+     ],
+     2,
+     [
+      [
+       "𐙁𐘘𐝫",
+       "MA+RU"
+      ]
+     ],
+     [
+      [
+       "𐛢𐝫",
+       "*559"
+      ]
+     ]
+    ],
+    [
+     "glosses_in_step",
+     [
+      "translatedWords"
+     ],
+     1,
+     [
+      [
+       "KI-MA-RU"
+      ]
+     ],
+     [
+      [
+       "KI"
+      ],
+      [
+       "*560"
+      ]
+     ]
+    ]
+   ],
+   "strings": {
+    "parsedInscription": [
+     [
+      "𐘸𐙁𐘘𐝫",
+      "𐘸𐛢𐝫"
+     ],
+     [
+      "𐙁𐘘𐘋𐄐",
+      "𐛢𐘋𐄐"
+     ],
+     [
+      "𐙁𐘘𐘋𐄌",
+      "𐛢𐘋𐄌"
+     ],
+     [
+      "𐘱𐙁𐘘𐘋\n",
+      "𐘱𐛢𐘋𐝫\n"
+     ]
+    ],
+    "transcription": [
+     [
+      "𐘸𐙁𐘘𐝫",
+      "𐘸𐛢𐝫"
+     ],
+     [
+      "𐙁𐘘𐘋𐄐",
+      "𐛢𐘋𐄐"
+     ],
+     [
+      "𐙁𐘘𐘋𐄌",
+      "𐛢𐘋𐄌"
+     ],
+     [
+      "𐘱𐛢𐝫\n",
+      "𐘱𐛢𐘋𐝫\n"
+     ]
+    ]
+   },
+   "ref": "GORILA I 42-43 (drawing; normalised and tabular copies .1-.5); GORILA V 266 (A 546, A 560, A 561); Younger HT 24 a.1-5; PR #14 (T08, T09); type label by the user's decision of 2026-10-12",
+   "evidence": "GORILA I 43's normalised copy reads '.4 PA-SA-RI-JA · MA+RU ME[' and '.5 RU-I-KO · MA+RU[' (transliterated, underdots omitted: both copies underdot the .4 ME and the .5 RU and I), and its tabular copy sets the same groups on rows .4 and .5; the drawing on GORILA I 42 puts the monogram at the right end of line 4. Younger agrees (a.4 'PA-SA-RI-JA MA+RU <u>ME</u> {*561}['), and so do the record's own glyph strings: only the token lists had the group on the RU-I-KO line. GORILA I 43 draws one monogram in all five lines. The baseline spells it with the syllable glyphs MA RU in the groups of lines .1-.4 in words and parsedInscription, and of lines .1-.3 in the transcription, whose .4 group stores U+106E2 (Unicode's A559) without ME; all three store U+106E2 in .5. Step B2 kept MA RU in words (R709 requires new glyphs to partition the old ones). Both glyph strings now equal PR #14's build, which also restores the lacuna after the .4 ME (parsedInscription) and the .4 ME itself (transcription). The label is the type label *559, which step C gives the stored glyph, with ME joined by '+'; GORILA V 266 numbers the attestations A 546 (.1, with KI), A 561 (.2-.4) and A 560 (.5) (GORILA_NUMBERS). KI stays its own token: GORILA I 43's tabular copy sets it in the word column after a tick (step B2). translatedWords takes the site's glosses: KI, as for all 19 other standalone KI in the baseline; *560 for the monogram, as in HT 12, PH 3a and HT 24a .5; MA-RU-ME for MA+RU+ME."
+  },
+  "KH43": {
+   "after_steps": [
+    "C"
+   ],
+   "edits": [
+    [
+     "complex_logogram_not_a_word",
+     [
+      "transliteratedWords"
+     ],
+     0,
+     [
+      [
+       "*559-RE"
+      ]
+     ],
+     [
+      [
+       "*559+RE"
+      ]
+     ]
+    ]
+   ],
+   "strings": {
+    "transcription": [
+     [
+      "𐝫𐙁𐘘𐘙",
+      "𐝫𐛢𐘙"
+     ]
+    ]
+   },
+   "ref": "GORILA III 70-71 (.1 ]MA+RU RE 2, logogram column); GORILA V p. XX and 266 (A 562); Younger KH 43; PR #14 build (transcription)",
+   "evidence": "GORILA III 71's tabular copy sets ']MA+RU RE 2' in the logogram column (apparatus: RE 'peut-être ajouté après coup'). GORILA V 266 indexes the group as the complex sign A 562, and V p. XX defines complex signs as ligatures or juxtapositions of signs that do not form sign groups worth words. Younger sets ']<u>MA</u>+RU-RE {*562}' in the logogram column. The record's words and parsedInscription store LACUNA A559 RE; only the transcription spelled the monogram MA RU, and it now equals PR #14's build. With a hyphen, ']*559-RE' was a two-sign syllabic word for R710's sign test, which is why step H bracketed it; with '+' it is a logogram, like HT 24a's *559+ME. translatedWords keeps *560-RE, the site's gloss of this token."
+  },
+  "HT119": {
+   "after_steps": [
+    "D"
+   ],
+   "edits": [
+    [
+     "glyph_follows_adopted_reading",
+     [
+      "words"
+     ],
+     4,
+     [
+      [
+       "𐄕𐄍"
+      ]
+     ],
+     [
+      [
+       "𐄕𐄎"
+      ]
+     ]
+    ],
+    [
+     "gloss_follows_adopted_reading",
+     [
+      "translatedWords"
+     ],
+     4,
+     [
+      [
+       "67"
+      ]
+     ],
+     [
+      [
+       "68"
+      ]
+     ]
+    ]
+   ],
+   "strings": {
+    "parsedInscription": [
+     [
+      "𐙇𐄕𐄍",
+      "𐙇𐄕𐄎"
+     ]
+    ],
+    "transcription": [
+     [
+      "𐙇𐄕𐄍",
+      "𐙇𐄕𐄎"
+     ]
+    ]
+   },
+   "ref": "R654 R617-HT119 (step D); GORILA I 203 (.1 VIR 68); Younger HT 119; upstream lineara.xyz b74138b; PR #14 build",
+   "evidence": "Step D (R654's one edition-anchored decision) set transliteratedWords to 68 and left the glyph token (60 7), its gloss (67) and both glyph strings (VIR 60 7) at the baseline's 67. GORILA I 203's tabular copy reads '.1 VIR 68', and its apparatus calls one more unit stroke 'fort peu vraisemblable'; Younger reads VIR 68. The record now equals PR #14's build in all five fields."
+  },
+  "HTWc3017": {
+   "after_steps": [],
+   "edits": [],
+   "strings": {
+    "transcription": [
+     [
+      "𐜝𐜝",
+      "𐜝"
+     ]
+    ]
+   },
+   "string_kind": "duplicated_glyph",
+   "ref": "lineara.xyz's ideograms.js and tags.js (*625); GORILA II 77; GORILA V 287 (A 625); Younger HT Wc 3017",
+   "evidence": "The transcription reads QA KU RE · DI A303 A703D A629 A629. lineara.xyz's own sign tables write *625 as the three glyphs A303 A703D A629 (ideograms.js 'CYP+D+*304+PA', tags.js '*625'), and this transcription is the only one in the baseline that holds them. GORILA II 77, GORILA V 287 (A 625) and Younger ('*625 [*303+D {*624} *304+PA {*629}]') have one *304+PA on face b, as do the record's words, parsedInscription and token lists, so the last A629 is a stray duplicate. The token stays CYP+D-*304+PA (the user's decision of 2026-10-12; OPEN_VARIANTS). The transcription keeps its other differences from parsedInscription: it has no *306 and no second divider."
+  }
+ },
+ "open_variants": {
+  "HT127a": [
+   {
+    "locus": "line 3 (token 5)",
+    "baseline": "*304+PA-DA-*47-KU",
+    "alternative": "*304+PA | DA-*47-KU",
+    "status": "OPEN_INTERPRETATION",
+    "source": "R729: upstream lineara.xyz 9c81beb (2026-09-28, after A. Acedo) splits the group; Younger's commentary proposes ']*304+PA {*629} <•> DA-*47-KU[' with an editorial divider; GORILA I 218-219, GORILA V 287 ('304+03-01-47-81', a sign group under A 629) and Younger's own text (']*304+PA-DA-*47-KU[') write one group"
+   }
+  ],
+  "HTWa1020": [
+   {
+    "locus": "face α (token 0)",
+    "baseline": "*304+PA-KU-PA",
+    "alternative": "*304+PA | KU-PA",
+    "status": "OPEN_EDITION_VS_YOUNGER",
+    "source": "R729: Younger prints 'a: *304+PA {*629} KU-PA', and Valério reads 'probably *304+PA ... and KU-PA (transaction term?)'; upstream lineara.xyz 9c81beb (2026-09-28, after A. Acedo) splits likewise; GORILA V 287 indexes one sign group ('304+03-81-03', HT Wa 1020α) and GORILA II 7 marks no division"
+   }
+  ],
+  "HTWa1021bis": [
+   {
+    "locus": "token 0",
+    "baseline": "*304+PA-CYP+D",
+    "alternative": "*304+PA | CYP+D",
+    "status": "OPEN_CONVENTION",
+    "source": "R729: upstream lineara.xyz 9c81beb (2026-09-28, after A. Acedo) writes two tokens, and Younger writes two logograms ('*304+PA {*629} *303+D {*624} 3'); GORILA V 287 numbers the pair as one complex sign, A 631, and GORILA V p. XX defines complex signs as juxtapositions of signs that do not form words; the layer keeps one token, as the baseline writes five other complex signs of GORILA V 286 that have no code point as one token each (SI-CYP, TA₂-CYP, *304-CYP, *306-CYP+E and *348-CYP: A 533, A 543, A 632, A 636, A 647), by the user's decision of 2026-10-12"
+   },
+   {
+    "locus": "second element of token 0",
+    "baseline": "CYP+D (*624)",
+    "alternative": "*316+D (GORILA A 631: *304+PA beside *316 with D)",
+    "status": "OPEN_EDITION_VS_YOUNGER",
+    "source": "R729: GORILA V 287 lists HT Wa <1021bis> under A 631 ('304+03''316'D''); A 631's drawing on GORILA V p. XXVI and the nodule's drawing on GORILA II 7 give the second sign the hooked top of *316; Younger reads *303+D {*624}, citing GORILA II 7's drawing; the record's transcription holds A807 where its words and parsedInscription hold A624"
+   }
+  ],
+  "HTWc3016": [
+   {
+    "locus": "face b (token 1)",
+    "baseline": "*304+PA-CYP+D",
+    "alternative": "*304+PA | CYP+D",
+    "status": "OPEN_CONVENTION",
+    "source": "R729: upstream lineara.xyz 9c81beb (2026-09-28, after A. Acedo) writes two tokens, and Younger's logogram column has two logograms ('b: *304+PA {*629} *303+D {*624}'); GORILA V 287 numbers the pair as one complex sign, A 630, and GORILA V p. XX defines complex signs as juxtapositions of signs that do not form words; the layer keeps one token, as the baseline writes five other complex signs of GORILA V 286 that have no code point as one token each (SI-CYP, TA₂-CYP, *304-CYP, *306-CYP+E and *348-CYP: A 533, A 543, A 632, A 636, A 647), by the user's decision of 2026-10-12"
+   }
+  ],
+  "HTWc3017": [
+   {
+    "locus": "face b (token 4)",
+    "baseline": "CYP+D-*304+PA",
+    "alternative": "CYP+D | *304+PA",
+    "status": "OPEN_CONVENTION",
+    "source": "R729: upstream lineara.xyz 9c81beb (2026-09-28, after A. Acedo) writes two tokens; Younger's logogram column reads 'b: *625 [*303+D {*624} *304+PA {*629}]'; GORILA V 287 numbers the pair as one complex sign, A 625, and GORILA V p. XX defines complex signs as juxtapositions of signs that do not form words; the layer keeps one token, as the baseline writes five other complex signs of GORILA V 286 that have no code point as one token each (SI-CYP, TA₂-CYP, *304-CYP, *306-CYP+E and *348-CYP: A 533, A 543, A 632, A 636, A 647), by the user's decision of 2026-10-12"
+   },
+   {
+    "locus": "face b, between CYP+D and *304+PA (inside token 4)",
+    "baseline": "no divider",
+    "alternative": "word divider (U+10101)",
+    "status": "OPEN_EDITION",
+    "source": "R729: GORILA II 77 draws a dot between the two signs, and its normalised text sets there the same tick as after RE and after *306 on face a; GORILA V 287 draws the dot inside the complex sign A 625; GORILA V 77 (corrigenda to GORILA II) deletes the line label .1-2 and gives face b the apparatus 'sur [[ ]]'; Younger (*625) and the record's fields have no divider"
+   }
+  ],
+  "HTWeWc3020": [
+   {
+    "locus": "face b (token 1)",
+    "baseline": "*304+PA-CYP+D",
+    "alternative": "*304+PA | CYP+D",
+    "status": "OPEN_CONVENTION",
+    "source": "R729: upstream lineara.xyz 9c81beb (2026-09-28, after A. Acedo) writes two tokens, and Younger's logogram column has two logograms ('b: *304+PA {*629} *303+D {*624}'); GORILA V 287 numbers the pair as one complex sign, A 630, and GORILA V p. XX defines complex signs as juxtapositions of signs that do not form words; the layer keeps one token, as the baseline writes five other complex signs of GORILA V 286 that have no code point as one token each (SI-CYP, TA₂-CYP, *304-CYP, *306-CYP+E and *348-CYP: A 533, A 543, A 632, A 636, A 647), by the user's decision of 2026-10-12"
+   }
+  ]
+ },
+ "variant_records": {
+  "GO2r/GO2v": [
+   "GO2r"
+  ]
+ },
+ "variant_notes": {
+  "APZa2": {
+   "decision": "R636-APZA2",
+   "layer": {
+    "step": "A",
+    "reading": [
+     "I-NA-JA-RE-TA-[?]-QA"
+    ],
+    "note": "the sign at issue (TA / NU) is the fifth of the merged token. GORILA IV 5 (.2) prints I-NA-JA-RE-TA[ ]-QA, with TA underdotted and an open gap between the two fragments (HM 2479 and 2480, drawn apart); Younger has three lost signs there (TA [ • • • ]-QA). Step A's single [?] for that gap is a lead, not applied"
+   }
+  },
+  "GO2r": {
+   "decision": "R635-GO2",
+   "note": "R729: R635 ordered SigLA's words by the 'line' column of data/external/zolden/sigla_signs.tsv, which takes only the values 0, 1 and 2 and is not a line number. In SigLA's own order (word_idx, the order of the sign boxes on its drawings) GO 2a reads RO; KA; SI-TE; SI-RO-PA; KU-SE and GO 2b DA; RE; SE-SI (as sigla_signs.tsv renders them, without the three signs SigLA leaves unread). The alternative's order is that sort's. On the verso SigLA equals the baseline (DA; RE; SE-SI), so no variant is recorded on GO2v"
+  },
+  "KH104": {
+   "decision": "R635-KH104",
+   "note": "R729: R635 ordered SigLA's words by the 'line' column of data/external/zolden/sigla_signs.tsv, which takes only the values 0, 1 and 2 and is not a line number. In SigLA's own order (word_idx, the order of the sign boxes on its drawings) KH 104 reads SE; PA-AB47; DA-RE (as sigla_signs.tsv renders it, without the erasure, the unread sign and the logograms and fraction SigLA marks). The alternative's order is that sort's"
+  },
+  "KNZa10": {
+   "decision": "R635-KNZA10",
+   "layer": {
+    "step": "A",
+    "reading": [
+     "DA-WA-[?]-DU-WA-TO"
+    ],
+    "note": "step A joins DA-WA-[?]-DU-WA-TO as GORILA IV 9 (face b) and Younger print it (DA-WA-[·]-DU-WA-TO); SigLA reads the same word, with its third sign unread (sign 4 of face b). GORILA IV 9's continuous copy has no divider between MA and NA, and Younger reads JA-SA-SA-RA-MA-NA across the corner; the baseline, the layer and SigLA separate NA (not applied)"
+   },
+   "note": "R729: R635 ordered SigLA's words by the 'line' column of data/external/zolden/sigla_signs.tsv, which takes only the values 0, 1 and 2 and is not a line number. In SigLA's own order (word_idx, the order of the sign boxes on its drawings) KN Za 10 reads TA-NU-MU-TI; JA-SA-SA-RA-MA (face a) and NA; DA-WA-DU-WA-TO; I-JA (face b), as sigla_signs.tsv renders them: the baseline's word order. The alternative's order is that sort's"
+  },
+  "PE1": {
+   "decision": "R635-PE1",
+   "layer": {
+    "step": "F",
+    "reading": [
+     "U-KA-RE",
+     "A-SE-SI-NA"
+    ],
+    "note": "step F splits U-KA-RE A-SE-SI-NA without a divider token (Younger prints none). Free-standing strokes after RE and after NA are visible in lineara.xyz's facsimile and photograph, in SigLA's tracing and in a photograph on Wikimedia Commons (the file 'Linear A tablet from Petras, AM Sitia, 258614'). The first edition (Tsipopoulou & Hallager 1996, 25-30) has not been consulted, so the variant stays open"
+   }
+  },
+  "PE2": {
+   "decision": "R635-PE2",
+   "layer": {
+    "step": "H",
+    "reading": [
+     "RU-PI-[?]-*305-MI"
+    ],
+    "note": "step H marks the lacuna of the glyph field; Younger reads RU-PI[ ]-*305-MI; SigLA reads two words there, RU-PI-[?] and SA-*305-MI. PE 2 is not in GORILA (Tsipopoulou & Hallager 1996, 30-31, after Younger)"
+   }
+  },
+  "PK1": {
+   "decision": "R635-PK1",
+   "layer": {
+    "step": "A",
+    "reading": [
+     "SI-[?]-NE-TI"
+    ],
+    "note": "GORILA I 281 (.1) and Younger read SI-[·]-NE-TI, as step A does; SigLA reads a-[?]-ne-ti (A for SI; sigla_signs.tsv renders it A-NE-TI)"
+   }
+  }
+ },
+ "resolved_variants": {
+  "HT107": [
+   {
+    "decision": "R617-HT107",
+    "step": "E",
+    "row": [
+     "numeral_misread",
+     "token 7",
+     "84",
+     "86"
+    ],
+    "reading": [
+     "86"
+    ],
+    "reads": "alternative",
+    "legacy": [
+     7,
+     [
+      "84"
+     ]
+    ],
+    "ref": "R715 NUMERAL_MISREAD, adopted by R716 (step E): GORILA I 175 (.3) prints TE 86; the glyphs encode 86"
+   }
+  ],
+  "HT127b": [
+   {
+    "decision": "R617-HT127B",
+    "step": "E",
+    "row": [
+     "numeral_misread",
+     "token 27",
+     "291",
+     "292"
+    ],
+    "reading": [
+     "292"
+    ],
+    "reads": "alternative",
+    "legacy": [
+     27,
+     [
+      "291"
+     ]
+    ],
+    "ref": "R715 NUMERAL_MISREAD, adopted by R716 (step E): GORILA I 219 (.7) prints KU-RO 292. The total counts the erased [[KI+MU 14]] of .6 (Younger: 'including ... the erasure in b.6'), which step E removes, so the live entries sum to 278 and R654's arithmetic argument does not carry over"
+   }
+  ],
+  "HT131b": [
+   {
+    "decision": "R617-HT131B",
+    "step": "E",
+    "row": [
+     "numeral_misread",
+     "token 13",
+     "451",
+     "452"
+    ],
+    "reading": [
+     "452",
+     "¹⁄₂"
+    ],
+    "reads": "alternative",
+    "legacy": [
+     13,
+     [
+      "451"
+     ]
+    ],
+    "ref": "R715 NUMERAL_MISREAD, adopted by R716 (step E): GORILA I 227 (.4-5) prints PO-TO-KU-RO []452 J[; the glyphs encode 452"
+   }
+  ],
+  "HT67": [
+   {
+    "decision": "R617-HT67",
+    "step": "E",
+    "row": [
+     "numeral_misread",
+     "token 5",
+     "402",
+     "420"
+    ],
+    "reading": [
+     "420"
+    ],
+    "reads": "alternative",
+    "legacy": [
+     5,
+     [
+      "402"
+     ]
+    ],
+    "ref": "R715 NUMERAL_MISREAD, adopted by R716 (step E): GORILA I 121 (.2) prints ]KU-RO 42̣0[, the 2 underdotted (a damaged sign completed by the editors, GORILA I p. XXXIV); Younger 4<u>2</u>0[; the glyphs encode 420; no source prints 402"
+   }
+  ],
+  "HT94b": [
+   {
+    "decision": "R635-HT94B",
+    "step": "A",
+    "row": [
+     "illegible_sign_split (merged)",
+     "divider token 25",
+     "RA | DIVIDER | DE-ME-TE",
+     "RA-[?]-DE-ME-TE"
+    ],
+    "reading": [
+     "RA-[?]-DE-ME-TE"
+    ],
+    "reads": "alternative_lost_sign_marked",
+    "legacy": [
+     24,
+     [
+      "RA",
+      "𐄁",
+      "DE-ME-TE"
+     ]
+    ],
+    "ref": "step A (R709 part A); GORILA I 153 (.5; drawing I 152), checked in R729: *86 · RA-[·]-DE-ME-TE 1 (DE underdotted); apparatus 'peut-être RA-RI-DE-ME-TE' (RI and DE underdotted); Younger b.4 the same, 'or: RA-RI-DE-ME-TE'. SigLA itself reads ra-[?]-de-me-te (sign 19 unread, one word); the alternative RA-DE-ME-TE is the zolden table's rendering, which drops unread signs. No theonym reading follows"
+   }
+  ],
+  "TY2": [
+   {
+    "decision": "R617-TY2",
+    "step": "E",
+    "row": [
+     "numeral_misread",
+     "token 22",
+     "82",
+     "84"
+    ],
+    "reading": [
+     "84"
+    ],
+    "reads": "alternative",
+    "legacy": [
+     22,
+     [
+      "82"
+     ]
+    ],
+    "ref": "R715 NUMERAL_MISREAD, TY 2 added by R717 (step E): GORILA I 325 (.3-4) prints 84; the glyphs encode 84"
+   }
+  ]
+ },
+ "notes": {
+  "HT24a": {
+   "records": [
+    "HT24a"
+   ],
+   "note": "since R729 the line placement and the monogram glyph follow PR #14 (GORILA I 42-43): the .4 group ends line .4 and U+106E2 stands in all five lines, so both glyph strings equal the build's. The layer keeps KI as its own token (GORILA I 43's tabular copy sets it after a tick in the word column) and labels the monogram *559, with ME joined by '+', where the PR writes GORILA V 266's numbers *546 (KI with the monogram), *561 and *560; translatedWords keeps the site's glosses (KI, *560, MA-RU-ME)"
+  },
+  "MA+RU labels": {
+   "records": [
+    "HT24a",
+    "KH43",
+    "PH3a"
+   ],
+   "note": "the PR numbers the monogram per attestation after GORILA V 266 (HT 12 *559, PH 3a *558, HT 24a *546 / *561 / *560, KH 43 *562). The layer writes the type label *559 at every attestation, with adjuncts joined by '+' (HT 24a *559+ME; KH 43 *559+RE, two glyphs in both), by the user's decision of 2026-10-12, and keeps GORILA's numbers in GORILA_NUMBERS: the stored glyph is Unicode's A559, and Unicode encodes none of A546, A558, A560, A561 or A562. translatedWords keeps the site's glosses (*560, *560-RE, MA-RU-ME)"
+  },
+  "R709 part D": {
+   "records": [
+    "HT24a"
+   ],
+   "note": "R709 part D files the baseline's *560 in HT 12, HT 24a, KH 43 and PH 3a as RESOLVED_LABEL_ERRATUM, because the stored glyph is Unicode's A559. That holds under the type-label convention. GORILA V 266 numbers HT 24a .5 A 560, so under GORILA's per-attestation numbers *560 is right there (HT 12 is A 559, PH 3a A 558, KH 43 A 562). R709's module and report are pinned and unchanged"
+  },
+  "erasures": {
+   "records": [
+    "ARKH1b",
+    "ARKH3a",
+    "HT115a",
+    "HT127b",
+    "HT34",
+    "HT36",
+    "HT46b",
+    "HT86b",
+    "KH8",
+    "MA4b",
+    "PKZg22",
+    "ZA21b"
+   ],
+   "note": "the PR keeps erased text and marks it [[ ]]; the layer removes it from words and transliteratedWords (R709 step B, R715 step E), and translatedWords keeps it unmarked (see 'translatedWords'). MA 4b's erased number is 137 in the PR; the layer removes the face (after R728's note)"
+  },
+  "ZAWc2": {
+   "records": [
+    "ZAWc2"
+   ],
+   "note": "the PR reads A-TI-KA A-DU-KO [[MI]]; in words and transliteratedWords the layer keeps one flagged token, A-TI-KA-A-DU-KO-[?] (R709: word division undecided, last sign contested), and translatedWords keeps the baseline's two copies (see 'translatedWords') (after R728's note)"
+  },
+  "translatedWords": {
+   "records": [
+    "ARKH1b",
+    "ARKH3a",
+    "HT107",
+    "HT115a",
+    "HT12",
+    "HT127b",
+    "HT131b",
+    "HT132",
+    "HT34",
+    "HT36",
+    "HT46b",
+    "HT67",
+    "HT86b",
+    "HTZd155",
+    "HTZd157+156",
+    "KH8",
+    "MA4b",
+    "PH3a",
+    "PKZg22",
+    "TY2",
+    "ZA21b",
+    "ZAWc2"
+   ],
+   "note": "steps B, C and E corrected transliteratedWords (B and E also words: erased text removed, ZA Wc 2's two copies made one flagged token, misread numerals read as their glyphs) and left translatedWords with the site's glosses of the baseline readings: the erased text, whole tokens or part of a token (ARKH 1b, ARKH 3a, HT 115a, HT 86b, ZA 21b by step B; HT 127b, HT 34, HT 36, HT 46b, KH 8, MA 4b, PK Zg 22 by step E), ZA Wc 2's two copies, *560 / *904 for the relabelled signs (HT 12, PH 3a, HT 132, HT Zd 155, HT Zd 157+156) and the misread numerals (HT 107, HT 67, HT 131b, TY 2, HT 127b). PR #14's build writes its own readings into translatedWords (and marks the erased text [[ ]]). R729 changes translatedWords only in its own records; the rest is left to a later structural round"
+  }
+ },
+ "gorila_numbers": {
+  "source": "GORILA V 266",
+  "HT12": {
+   "token 16 (.4)": "A 559"
+  },
+  "HT24a": {
+   "tokens 1-2 (.1, KI and the monogram)": "A 546",
+   "token 6 (.2)": "A 561",
+   "token 12 (.3)": "A 561",
+   "token 16 (.4)": "A 561",
+   "token 19 (.5)": "A 560"
+  },
+  "KH43": {
+   "token 0 (.1)": "A 562"
+  },
+  "PH3a": {
+   "token 11 (.3)": "A 558"
+  }
+ },
+ "outside": {
+  "KH43": {
+   "imageRightsURL": [
+    "papers/GORILA-Vol3.pdf#page=94",
+    "papers/GORILA-Vol3.pdf#page=95"
+   ]
+  }
+ },
+ "g_rows": [
+  [
+   "HT119",
+   "G",
+   "glyph_follows_adopted_reading",
+   "words token 4",
+   "𐄕𐄍",
+   "𐄕𐄎",
+   "R654 R617-HT119 (step D); GORILA I 203 (.1 VIR 68); Younger HT 119; upstream lineara.xyz b74138b; PR #14 build"
+  ],
+  [
+   "HT119",
+   "G",
+   "gloss_follows_adopted_reading",
+   "translatedWords token 4",
+   "67",
+   "68",
+   "R654 R617-HT119 (step D); GORILA I 203 (.1 VIR 68); Younger HT 119; upstream lineara.xyz b74138b; PR #14 build"
+  ],
+  [
+   "HT119",
+   "G",
+   "glyph_string",
+   "parsedInscription, transcription",
+   "𐙇𐄕𐄍",
+   "𐙇𐄕𐄎",
+   "R654 R617-HT119 (step D); GORILA I 203 (.1 VIR 68); Younger HT 119; upstream lineara.xyz b74138b; PR #14 build"
+  ],
+  [
+   "HT24a",
+   "G",
+   "line_placement",
+   "words, transliteratedWords tokens 16-17",
+   "\n MA+RU+ME",
+   "MA+RU+ME \n",
+   "GORILA I 42-43 (drawing; normalised and tabular copies .1-.5); GORILA V 266 (A 546, A 560, A 561); Younger HT 24 a.1-5; PR #14 (T08, T09); type label by the user's decision of 2026-10-12"
+  ],
+  [
+   "HT24a",
+   "G",
+   "line_placement",
+   "translatedWords tokens 15-16",
+   "\n MA-RU-ME",
+   "MA-RU-ME \n",
+   "GORILA I 42-43 (drawing; normalised and tabular copies .1-.5); GORILA V 266 (A 546, A 560, A 561); Younger HT 24 a.1-5; PR #14 (T08, T09); type label by the user's decision of 2026-10-12"
+  ],
+  [
+   "HT24a",
+   "G",
+   "monogram_glyph_and_type_label",
+   "words, transliteratedWords token 16",
+   "MA+RU+ME",
+   "*559+ME",
+   "GORILA I 42-43 (drawing; normalised and tabular copies .1-.5); GORILA V 266 (A 546, A 560, A 561); Younger HT 24 a.1-5; PR #14 (T08, T09); type label by the user's decision of 2026-10-12"
+  ],
+  [
+   "HT24a",
+   "G",
+   "monogram_glyph_and_type_label",
+   "words, transliteratedWords token 12",
+   "MA+RU+ME",
+   "*559+ME",
+   "GORILA I 42-43 (drawing; normalised and tabular copies .1-.5); GORILA V 266 (A 546, A 560, A 561); Younger HT 24 a.1-5; PR #14 (T08, T09); type label by the user's decision of 2026-10-12"
+  ],
+  [
+   "HT24a",
+   "G",
+   "monogram_glyph_and_type_label",
+   "words, transliteratedWords token 6",
+   "MA+RU+ME",
+   "*559+ME",
+   "GORILA I 42-43 (drawing; normalised and tabular copies .1-.5); GORILA V 266 (A 546, A 560, A 561); Younger HT 24 a.1-5; PR #14 (T08, T09); type label by the user's decision of 2026-10-12"
+  ],
+  [
+   "HT24a",
+   "G",
+   "monogram_glyph_and_type_label",
+   "words, transliteratedWords token 2",
+   "MA+RU",
+   "*559",
+   "GORILA I 42-43 (drawing; normalised and tabular copies .1-.5); GORILA V 266 (A 546, A 560, A 561); Younger HT 24 a.1-5; PR #14 (T08, T09); type label by the user's decision of 2026-10-12"
+  ],
+  [
+   "HT24a",
+   "G",
+   "glosses_in_step",
+   "translatedWords token 1",
+   "KI-MA-RU",
+   "KI *560",
+   "GORILA I 42-43 (drawing; normalised and tabular copies .1-.5); GORILA V 266 (A 546, A 560, A 561); Younger HT 24 a.1-5; PR #14 (T08, T09); type label by the user's decision of 2026-10-12"
+  ],
+  [
+   "HT24a",
+   "G",
+   "glyph_string",
+   "parsedInscription",
+   "𐘸𐙁𐘘𐝫",
+   "𐘸𐛢𐝫",
+   "GORILA I 42-43 (drawing; normalised and tabular copies .1-.5); GORILA V 266 (A 546, A 560, A 561); Younger HT 24 a.1-5; PR #14 (T08, T09); type label by the user's decision of 2026-10-12"
+  ],
+  [
+   "HT24a",
+   "G",
+   "glyph_string",
+   "parsedInscription",
+   "𐙁𐘘𐘋𐄐",
+   "𐛢𐘋𐄐",
+   "GORILA I 42-43 (drawing; normalised and tabular copies .1-.5); GORILA V 266 (A 546, A 560, A 561); Younger HT 24 a.1-5; PR #14 (T08, T09); type label by the user's decision of 2026-10-12"
+  ],
+  [
+   "HT24a",
+   "G",
+   "glyph_string",
+   "parsedInscription",
+   "𐙁𐘘𐘋𐄌",
+   "𐛢𐘋𐄌",
+   "GORILA I 42-43 (drawing; normalised and tabular copies .1-.5); GORILA V 266 (A 546, A 560, A 561); Younger HT 24 a.1-5; PR #14 (T08, T09); type label by the user's decision of 2026-10-12"
+  ],
+  [
+   "HT24a",
+   "G",
+   "glyph_string",
+   "parsedInscription",
+   "𐘱𐙁𐘘𐘋\n",
+   "𐘱𐛢𐘋𐝫\n",
+   "GORILA I 42-43 (drawing; normalised and tabular copies .1-.5); GORILA V 266 (A 546, A 560, A 561); Younger HT 24 a.1-5; PR #14 (T08, T09); type label by the user's decision of 2026-10-12"
+  ],
+  [
+   "HT24a",
+   "G",
+   "glyph_string",
+   "transcription",
+   "𐘸𐙁𐘘𐝫",
+   "𐘸𐛢𐝫",
+   "GORILA I 42-43 (drawing; normalised and tabular copies .1-.5); GORILA V 266 (A 546, A 560, A 561); Younger HT 24 a.1-5; PR #14 (T08, T09); type label by the user's decision of 2026-10-12"
+  ],
+  [
+   "HT24a",
+   "G",
+   "glyph_string",
+   "transcription",
+   "𐙁𐘘𐘋𐄐",
+   "𐛢𐘋𐄐",
+   "GORILA I 42-43 (drawing; normalised and tabular copies .1-.5); GORILA V 266 (A 546, A 560, A 561); Younger HT 24 a.1-5; PR #14 (T08, T09); type label by the user's decision of 2026-10-12"
+  ],
+  [
+   "HT24a",
+   "G",
+   "glyph_string",
+   "transcription",
+   "𐙁𐘘𐘋𐄌",
+   "𐛢𐘋𐄌",
+   "GORILA I 42-43 (drawing; normalised and tabular copies .1-.5); GORILA V 266 (A 546, A 560, A 561); Younger HT 24 a.1-5; PR #14 (T08, T09); type label by the user's decision of 2026-10-12"
+  ],
+  [
+   "HT24a",
+   "G",
+   "glyph_string",
+   "transcription",
+   "𐘱𐛢𐝫\n",
+   "𐘱𐛢𐘋𐝫\n",
+   "GORILA I 42-43 (drawing; normalised and tabular copies .1-.5); GORILA V 266 (A 546, A 560, A 561); Younger HT 24 a.1-5; PR #14 (T08, T09); type label by the user's decision of 2026-10-12"
+  ],
+  [
+   "HTWc3017",
+   "G",
+   "duplicated_glyph",
+   "transcription",
+   "𐜝𐜝",
+   "𐜝",
+   "lineara.xyz's ideograms.js and tags.js (*625); GORILA II 77; GORILA V 287 (A 625); Younger HT Wc 3017"
+  ],
+  [
+   "KH43",
+   "G",
+   "complex_logogram_not_a_word",
+   "transliteratedWords token 0",
+   "*559-RE",
+   "*559+RE",
+   "GORILA III 70-71 (.1 ]MA+RU RE 2, logogram column); GORILA V p. XX and 266 (A 562); Younger KH 43; PR #14 build (transcription)"
+  ],
+  [
+   "KH43",
+   "G",
+   "glyph_string",
+   "transcription",
+   "𐝫𐙁𐘘𐘙",
+   "𐝫𐛢𐘙",
+   "GORILA III 70-71 (.1 ]MA+RU RE 2, logogram column); GORILA V p. XX and 266 (A 562); Younger KH 43; PR #14 build (transcription)"
+  ]
+ ],
+ "g_records": {
+  "HT119": {
+   "words": [
+    "𐙳",
+    "𐄒𐄊",
+    "\n",
+    "𐙇",
+    "𐄕𐄎",
+    "\n",
+    "𐘭𐘻𐘤",
+    "𐄐𐄉",
+    "\n",
+    "𐘺𐘱",
+    "𐄐",
+    "\n",
+    "𐙂𐘰𐘅𐘹",
+    "𐄍",
+    "\n",
+    "𐘠",
+    "𐄍",
+    "\n",
+    "𐘱𐚅",
+    "𐄐",
+    "\n",
+    "𐙚𐘹",
+    "𐄈",
+    "\n",
+    "𐙳𐘶",
+    "𐄎",
+    "\n",
+    "𐙂𐘁",
+    "𐄙𐄕"
+   ],
+   "transliteratedWords": [
+    "*327",
+    "34",
+    "\n",
+    "VIR+[?]",
+    "68",
+    "\n",
+    "RI-MI-SI",
+    "13",
+    "\n",
+    "KO-JA",
+    "10",
+    "\n",
+    "KU-PA₃-NA-TU",
+    "7",
+    "\n",
+    "TI",
+    "7",
+    "\n",
+    "JA-*345",
+    "10",
+    "\n",
+    "*306-TU",
+    "2",
+    "\n",
+    "*327-JU",
+    "8",
+    "\n",
+    "KU-RO",
+    "160"
+   ],
+   "translatedWords": [
+    "*327",
+    "34",
+    "\n",
+    "VIR+[?]",
+    "68",
+    "\n",
+    "RI-MI-SI",
+    "13",
+    "\n",
+    "KO-JA",
+    "10",
+    "\n",
+    "KU-PA₃-NA-TU",
+    "7",
+    "\n",
+    "TI",
+    "7",
+    "\n",
+    "JA-*345",
+    "10",
+    "\n",
+    "*306-TU",
+    "2",
+    "\n",
+    "*327-JU",
+    "8",
+    "\n",
+    "\"total\"",
+    "160"
+   ],
+   "parsedInscription": "𐙳𐄒𐄊\n𐙇𐄕𐄎\n𐘭𐘻𐘤𐄐𐄉\n𐘺𐘱𐄐\n𐙂𐘰𐘅𐘹𐄍\n𐘠𐄍\n𐘱𐚅𐄐\n𐙚𐘹𐄈\n𐙳𐘶𐄎\n𐙂𐘁𐄙𐄕",
+   "transcription": "𐙳𐄒𐄊𐙇𐄕𐄎\n𐘭𐘻𐘤𐄐𐄉𐘺𐘱𐄐\n𐙂𐘰𐘅𐘹𐄍𐘠𐄍\n𐘱𐚅𐄐𐙚𐘹𐄈𐙳𐘶\n𐄎𐙂𐘁𐄙𐄕"
+  },
+  "HT24a": {
+   "words": [
+    "𐙂𐘰𐘭𐘱",
+    "𐘸",
+    "𐛢𐝫",
+    "\n",
+    "𐝫𐄌",
+    "\n",
+    "𐛢𐘋",
+    "𐄐",
+    "\n",
+    "𐝫𐄏",
+    "𐝆",
+    "\n",
+    "𐛢𐘋",
+    "𐄌",
+    "\n",
+    "𐘂𐘞𐘭𐘱",
+    "𐛢𐘋𐝫",
+    "\n",
+    "𐘘𐘚𐘺",
+    "𐛢𐝫"
+   ],
+   "transliteratedWords": [
+    "KU-PA₃-RI-JA",
+    "KI",
+    "*559[",
+    "\n",
+    "6",
+    "\n",
+    "*559+ME",
+    "10",
+    "\n",
+    "9",
+    "¹⁄₂",
+    "\n",
+    "*559+ME",
+    "6",
+    "\n",
+    "PA-SA-RI-JA",
+    "*559+ME",
+    "\n",
+    "RU-I-KO",
+    "*559["
+   ],
+   "translatedWords": [
+    "KU-PA₃-RI-JA",
+    "KI",
+    "*560",
+    "\n",
+    "6",
+    "\n",
+    "MA-RU-ME",
+    "10",
+    "\n",
+    "9",
+    "¹⁄₂",
+    "\n",
+    "MA-RU-ME",
+    "6",
+    "\n",
+    "from PA-SA-RI",
+    "MA-RU-ME",
+    "\n",
+    "RU-I-KO",
+    "*560"
+   ],
+   "parsedInscription": "𐙂𐘰𐘭𐘱𐘸𐛢𐝫\n𐝫𐄌\n𐛢𐘋𐄐\n𐝫𐄏𐝆\n𐛢𐘋𐄌\n𐘂𐘞𐘭𐘱𐛢𐘋𐝫\n𐘘𐘚𐘺𐛢𐝫",
+   "transcription": "𐙂𐘰𐘭𐘱𐘸𐛢𐝫\n𐝫𐄌𐛢𐘋𐄐\n𐝫𐄏𐝆𐛢𐘋𐄌\n𐘂𐘞𐘭𐘱𐛢𐘋𐝫\n𐘘𐘚𐘺𐛢𐝫"
+  },
+  "HTWc3017": {
+   "words": [
+    "𐘌𐙂𐘙",
+    "𐄁",
+    "𐘆𐙚",
+    "𐄁",
+    "𐜙𐜝"
+   ],
+   "transliteratedWords": [
+    "QA-KU-RE",
+    "𐄁",
+    "DI-*306",
+    "𐄁",
+    "CYP+D-*304+PA"
+   ],
+   "translatedWords": [
+    "QA-KU-RE",
+    "𐄁",
+    "DI-*306",
+    "𐄁",
+    "CYP+D-*304+PA"
+   ],
+   "parsedInscription": "𐘌𐙂𐘙𐄁𐘆𐙚𐄁𐜙𐜝",
+   "transcription": "𐘌𐙂𐘙𐄁𐘆𐙗𐝂𐜝"
+  },
+  "KH43": {
+   "words": [
+    "𐝫𐛢𐘙",
+    "𐄈",
+    "\n",
+    "𐛇𐝫",
+    "\n",
+    "𐝫"
+   ],
+   "transliteratedWords": [
+    "*559+RE",
+    "2",
+    "\n",
+    "WI+ZE[",
+    "\n",
+    "𐝫"
+   ],
+   "translatedWords": [
+    "*560-RE",
+    "2",
+    "\n",
+    "WI+ZE[",
+    "\n",
+    "𐝫"
+   ],
+   "parsedInscription": "𐝫𐛢𐘙𐄈\n𐛇𐝫\n𐝫",
+   "transcription": "𐝫𐛢𐘙𐄈𐛇𐝫\n𐝫"
+  }
+ },
+ "sigla_orders": {
+  "line_values": [
+   "0",
+   "1",
+   "2"
+  ],
+  "GO2r": {
+   "r635_order": "SI-TE; RO; KA; SI-RO-PA; KU-SE; DA; SE-SI; RE",
+   "sigla_order": "RO; KA; SI-TE; SI-RO-PA; KU-SE; DA; RE; SE-SI",
+   "r635_order_is_r654_alternative": true
+  },
+  "KH104": {
+   "r635_order": "PA-AB47; SE; DA-RE",
+   "sigla_order": "SE; PA-AB47; DA-RE",
+   "r635_order_is_r654_alternative": true
+  },
+  "KNZa10": {
+   "r635_order": "JA-SA-SA-RA-MA; TA-NU-MU-TI; DA-WA-DU-WA-TO; I-JA; NA",
+   "sigla_order": "TA-NU-MU-TI; JA-SA-SA-RA-MA; NA; DA-WA-DU-WA-TO; I-JA",
+   "r635_order_is_r654_alternative": true
+  }
+ },
+ "translated_words": {
+  "out_of_step": {
+   "A": [
+    "APZa2",
+    "ARKH4a",
+    "HT106",
+    "HT108",
+    "HT11a",
+    "HT122a",
+    "HT126a",
+    "HT128b",
+    "HT135b",
+    "HT140",
+    "HT27b",
+    "HT29",
+    "HT31",
+    "HT37",
+    "HT45b",
+    "HT49a",
+    "HT62+73",
+    "HT68",
+    "HT79+83",
+    "HT87",
+    "HT94b",
+    "HT97a",
+    "HTZb158a",
+    "IOZa11",
+    "IOZa13",
+    "IOZa2",
+    "KANZa1",
+    "KH11",
+    "KH50",
+    "KH7a",
+    "KH90",
+    "KN22c",
+    "KNZa10",
+    "KNZa18",
+    "KNZa19",
+    "KNZc7",
+    "PEZg6",
+    "PH1b",
+    "PHZb48",
+    "PK1",
+    "PKZa11",
+    "PKZa9",
+    "PLZf1",
+    "PYRWc4",
+    "SIZg1",
+    "TY3a",
+    "ZA22",
+    "ZA4a",
+    "ZA9"
+   ],
+   "B": [
+    "ARKH1b",
+    "ARKH3a",
+    "HT115a",
+    "HT86b",
+    "ZA21b",
+    "ZAWc2"
+   ],
+   "E": [
+    "HT127b",
+    "HT36",
+    "KH8",
+    "MA4b"
+   ]
+  },
+  "stale_in_place": {
+   "A": [
+    "HT72",
+    "HT95b",
+    "HTW231c",
+    "IOZa12",
+    "KH91",
+    "KNWc43",
+    "MI2",
+    "PKZa17"
+   ],
+   "C": [
+    "HT12",
+    "HT132",
+    "HTZd155",
+    "HTZd157+156",
+    "PH3a"
+   ],
+   "E": [
+    "HT107",
+    "HT131b",
+    "HT34",
+    "HT46b",
+    "HT67",
+    "PKZg22",
+    "TY2"
+   ]
+  },
+  "n_out_of_step": 59,
+  "n_stale_in_place": 20
+ },
+ "build_check": {
+  "text": {
+   "HT119": {
+    "equal": true,
+    "fields_differ": [],
+    "explained_by": []
+   },
+   "HT24a": {
+    "equal": false,
+    "fields_differ": [
+     "words",
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "explained_by": [
+     "HT24a",
+     "MA+RU labels",
+     "R709 part D"
+    ]
+   },
+   "HTWc3017": {
+    "equal": false,
+    "fields_differ": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "explained_by": [
+     "open_variant"
+    ]
+   },
+   "KH43": {
+    "equal": false,
+    "fields_differ": [
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "explained_by": [
+     "MA+RU labels"
+    ]
+   }
+  },
+  "other_fields_moved_by_the_build": {
+   "KH43": {
+    "imageRightsURL": [
+     "papers/GORILA-Vol3.pdf#page=94",
+     "papers/GORILA-Vol3.pdf#page=95"
+    ]
+   }
+  },
+  "other_fields_as_recorded": true,
+  "unexplained": []
+ },
+ "census": {
+  "G": [
+   "HT119",
+   "HT24a",
+   "HTWc3017",
+   "KH43"
+  ],
+  "F": [
+   "GOWc3",
+   "HTW231d",
+   "HTW231e",
+   "HTW231f",
+   "KNZg57b",
+   "PE1",
+   "SKOZc1",
+   "SYZa2",
+   "ZA6a"
+  ],
+  "earlier_steps": {
+   "ARKH1b": [
+    "B"
+   ],
+   "ARKH3a": [
+    "B"
+   ],
+   "HT107": [
+    "E"
+   ],
+   "HT115a": [
+    "B"
+   ],
+   "HT12": [
+    "C"
+   ],
+   "HT127b": [
+    "E"
+   ],
+   "HT131b": [
+    "E"
+   ],
+   "HT132": [
+    "C"
+   ],
+   "HT34": [
+    "E"
+   ],
+   "HT36": [
+    "E"
+   ],
+   "HT46b": [
+    "E"
+   ],
+   "HT67": [
+    "E"
+   ],
+   "HT86b": [
+    "B"
+   ],
+   "HTZd155": [
+    "C"
+   ],
+   "HTZd157+156": [
+    "C"
+   ],
+   "KH8": [
+    "E"
+   ],
+   "MA4b": [
+    "E"
+   ],
+   "PH3a": [
+    "C"
+   ],
+   "PKZg22": [
+    "E"
+   ],
+   "TY2": [
+    "E"
+   ],
+   "ZA21b": [
+    "B"
+   ],
+   "ZAWc2": [
+    "B"
+   ]
+  },
+  "open_variant": [
+   "HT127a",
+   "HTWa1020",
+   "HTWa1021bis",
+   "HTWc3016",
+   "HTWeWc3020",
+   "MA4a"
+  ],
+  "none": [],
+  "equal_to_build": [
+   "GOWc3",
+   "HT119",
+   "HTW231d",
+   "HTW231e",
+   "HTW231f",
+   "KNZg57b",
+   "PE1",
+   "SKOZc1",
+   "SYZa2",
+   "ZA6a"
+  ],
+  "differs": {
+   "ARKH1b": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "explained_by": [
+     "erasures",
+     "translatedWords"
+    ]
+   },
+   "ARKH3a": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "explained_by": [
+     "erasures",
+     "translatedWords"
+    ]
+   },
+   "HT107": {
+    "fields": [
+     "translatedWords"
+    ],
+    "explained_by": [
+     "translatedWords"
+    ]
+   },
+   "HT115a": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "explained_by": [
+     "erasures",
+     "translatedWords"
+    ]
+   },
+   "HT12": {
+    "fields": [
+     "translatedWords"
+    ],
+    "explained_by": [
+     "translatedWords"
+    ]
+   },
+   "HT127a": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "explained_by": [
+     "open_variant"
+    ]
+   },
+   "HT127b": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "explained_by": [
+     "erasures",
+     "translatedWords"
+    ]
+   },
+   "HT131b": {
+    "fields": [
+     "translatedWords"
+    ],
+    "explained_by": [
+     "translatedWords"
+    ]
+   },
+   "HT132": {
+    "fields": [
+     "translatedWords"
+    ],
+    "explained_by": [
+     "translatedWords"
+    ]
+   },
+   "HT24a": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "explained_by": [
+     "HT24a",
+     "MA+RU labels",
+     "R709 part D"
+    ]
+   },
+   "HT34": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "explained_by": [
+     "erasures",
+     "translatedWords"
+    ]
+   },
+   "HT36": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "explained_by": [
+     "erasures",
+     "translatedWords"
+    ]
+   },
+   "HT46b": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "explained_by": [
+     "erasures",
+     "translatedWords"
+    ]
+   },
+   "HT67": {
+    "fields": [
+     "translatedWords"
+    ],
+    "explained_by": [
+     "translatedWords"
+    ]
+   },
+   "HT86b": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "explained_by": [
+     "erasures",
+     "translatedWords"
+    ]
+   },
+   "HTWa1020": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "explained_by": [
+     "open_variant"
+    ]
+   },
+   "HTWa1021bis": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "explained_by": [
+     "open_variant"
+    ]
+   },
+   "HTWc3016": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "explained_by": [
+     "open_variant"
+    ]
+   },
+   "HTWc3017": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "explained_by": [
+     "open_variant"
+    ]
+   },
+   "HTWeWc3020": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "explained_by": [
+     "open_variant"
+    ]
+   },
+   "HTZd155": {
+    "fields": [
+     "translatedWords"
+    ],
+    "explained_by": [
+     "translatedWords"
+    ]
+   },
+   "HTZd157+156": {
+    "fields": [
+     "translatedWords"
+    ],
+    "explained_by": [
+     "translatedWords"
+    ]
+   },
+   "KH43": {
+    "fields": [
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "explained_by": [
+     "MA+RU labels"
+    ]
+   },
+   "KH8": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "explained_by": [
+     "erasures",
+     "translatedWords"
+    ]
+   },
+   "MA4a": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "explained_by": [
+     "open_variant"
+    ]
+   },
+   "MA4b": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription",
+     "transcription"
+    ],
+    "explained_by": [
+     "erasures",
+     "translatedWords"
+    ]
+   },
+   "PH3a": {
+    "fields": [
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "explained_by": [
+     "MA+RU labels",
+     "translatedWords"
+    ]
+   },
+   "PKZg22": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "explained_by": [
+     "erasures",
+     "translatedWords"
+    ]
+   },
+   "TY2": {
+    "fields": [
+     "translatedWords"
+    ],
+    "explained_by": [
+     "translatedWords"
+    ]
+   },
+   "ZA21b": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords"
+    ],
+    "explained_by": [
+     "erasures",
+     "translatedWords"
+    ]
+   },
+   "ZAWc2": {
+    "fields": [
+     "words",
+     "transliteratedWords",
+     "translatedWords",
+     "parsedInscription"
+    ],
+    "explained_by": [
+     "ZAWc2",
+     "translatedWords"
+    ]
+   }
+  },
+  "unexplained": []
+ },
+ "layer": {
+  "sha256": "d8a5fedc2fd97513acd684cf4565a2d26e2354ca61af2a2ef6cd184d70940a5f",
+  "committed": true
+ },
+ "input_hashes": {
+  "baseline": "630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4",
+  "sigla_signs": "07479e54349f850dbec700e31632835cca2d205485046fd1577aa7654bb91b1b"
+ }
+}

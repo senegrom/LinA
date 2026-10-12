@@ -1,0 +1,3645 @@
+{
+ "round": "r729",
+ "post_hoc": true,
+ "adopted": "r729_open_items_errata",
+ "changed_records": [
+  "HT119",
+  "HT24a",
+  "HTWc3017",
+  "KH43"
+ ],
+ "annotated_records": [
+  "APZa2",
+  "GO2r",
+  "HT107",
+  "HT119",
+  "HT127a",
+  "HT127b",
+  "HT131b",
+  "HT24a",
+  "HT67",
+  "HT94b",
+  "HTWa1020",
+  "HTWa1021bis",
+  "HTWc3016",
+  "HTWc3017",
+  "HTWeWc3020",
+  "KH104",
+  "KH43",
+  "KNZa10",
+  "PE1",
+  "PE2",
+  "PK1",
+  "TY2"
+ ],
+ "changelog_invariant": {
+  "gained_not_G": [
+   [
+    "HT24a",
+    "H",
+    "hidden_damage_explicit",
+    "token 2",
+    "*559",
+    "*559["
+   ]
+  ],
+  "lost": [
+   [
+    "KH43",
+    "H",
+    "hidden_damage_explicit",
+    "token 0",
+    "*559-RE",
+    "]*559-RE"
+   ]
+  ],
+  "holds": true
+ },
+ "layer_sha256": {
+  "pre_r729": "f42b392e8a451b2315518da412c7135eb218bcc550a1eaeedb012e90abcf70b5",
+  "current": "d8a5fedc2fd97513acd684cf4565a2d26e2354ca61af2a2ef6cd184d70940a5f"
+ },
+ "changelog_sha256": {
+  "pre_r729": "97c27fb8ed916512bead1276e3087ee5805493b653748861474b4482a09cf8ea"
+ },
+ "corrections_G": 21,
+ "corrections_H": 710,
+ "open_variant_records": 28,
+ "resolved_variant_records": 6,
+ "kuro_kiro_runs": {
+  "r397": {
+   "baseline": {
+    "closure": [
+     "60.0",
+     "15",
+     "25"
+    ]
+   },
+   "pre_r729": {
+    "closure": [
+     "60.9",
+     "14",
+     "23"
+    ]
+   },
+   "current": {
+    "closure": [
+     "60.9",
+     "14",
+     "23"
+    ]
+   }
+  },
+  "r459": {
+   "baseline": {
+    "closure_full_half_int": [
+     "61.5",
+     "61.5",
+     "57.7"
+    ],
+    "closing_sections": [
+     "16",
+     "26",
+     "61.5"
+    ],
+    "HT127b": [
+     "292",
+     "291",
+     "+1",
+     "NEAR-FRAC"
+    ],
+    "HT131b_potokuro": [
+     "451+1/2"
+    ]
+   },
+   "pre_r729": {
+    "closure_full_half_int": [
+     "60.0",
+     "60.0",
+     "56.0"
+    ],
+    "closing_sections": [
+     "15",
+     "25",
+     "60.0"
+    ],
+    "HT127b": [
+     "278",
+     "292",
+     "-14",
+     "MISMATCH"
+    ],
+    "HT131b_potokuro": [
+     "452+1/2"
+    ]
+   },
+   "current": {
+    "closure_full_half_int": [
+     "60.0",
+     "60.0",
+     "56.0"
+    ],
+    "closing_sections": [
+     "15",
+     "25",
+     "60.0"
+    ],
+    "HT127b": [
+     "278",
+     "292",
+     "-14",
+     "MISMATCH"
+    ],
+    "HT131b_potokuro": [
+     "452+1/2"
+    ]
+   }
+  },
+  "r533": {
+   "baseline": {
+    "kiro_median": [
+     "21",
+     "1.00"
+    ],
+    "kuro_median": [
+     "33",
+     "87.00"
+    ],
+    "kiro_vs_kuro": [
+     "-4.82",
+     "0.0002"
+    ],
+    "mass_ratio": [
+     "0.163"
+    ]
+   },
+   "pre_r729": {
+    "kiro_median": [
+     "20",
+     "1.00"
+    ],
+    "kuro_median": [
+     "28",
+     "90.25"
+    ],
+    "kiro_vs_kuro": [
+     "-4.53",
+     "0.0002"
+    ],
+    "mass_ratio": [
+     "0.191"
+    ]
+   },
+   "current": {
+    "kiro_median": [
+     "20",
+     "1.00"
+    ],
+    "kuro_median": [
+     "28",
+     "90.25"
+    ],
+    "kiro_vs_kuro": [
+     "-4.53",
+     "0.0002"
+    ],
+    "mass_ratio": [
+     "0.191"
+    ]
+   }
+  },
+  "r558": {
+   "baseline": {
+    "HT34_kiro": [
+     "37"
+    ],
+    "verdict_e": [
+     "NO cross-document individual tracking. The strict repeat-debtor"
+    ]
+   },
+   "pre_r729": {
+    "HT34_kiro": [
+     "30"
+    ],
+    "verdict_e": [
+     "NO cross-document individual tracking. The strict repeat-debtor"
+    ]
+   },
+   "current": {
+    "HT34_kiro": [
+     "30"
+    ],
+    "verdict_e": [
+     "NO cross-document individual tracking. The strict repeat-debtor"
+    ]
+   }
+  }
+ },
+ "kuro_kiro_results_identical_pre_vs_current": {
+  "r397": true,
+  "r459": true,
+  "r533": false,
+  "r558": false
+ },
+ "kuro_kiro_results_diff": {
+  "r533": {
+   "removed": 27,
+   "added": 30,
+   "blocks": [
+    {
+     "op": "replace",
+     "before_from": 90,
+     "after_from": 90,
+     "before": [
+      "(untagged)     5128+7/60(n400,d109)         20(n1) 251+7/20(n18,d2)     2387(n18,d1)     97(n1)"
+     ],
+     "after": [
+      "(untagged)     5096+37/60(n396,d107)         20(n1) 251+7/20(n18,d2)     2387(n18,d1)     97(n1)"
+     ]
+    },
+    {
+     "op": "insert",
+     "before_from": 118,
+     "after_from": 118,
+     "before": [],
+     "after": [
+      "*559 obj                   21(n3)              .              .                .          ."
+     ]
+    },
+    {
+     "op": "replace",
+     "before_from": 134,
+     "after_from": 135,
+     "before": [
+      "(untagged)     2957+17/40(n244,d79)              .        202(n6)          367(n7)          ."
+     ],
+     "after": [
+      "(untagged)     2925+37/40(n240,d77)              .        202(n6)          367(n7)          ."
+     ]
+    },
+    {
+     "op": "insert",
+     "before_from": 163,
+     "after_from": 164,
+     "before": [],
+     "after": [
+      "*559 obj                   21(n3)              .              .                .          ."
+     ]
+    },
+    {
+     "op": "replace",
+     "before_from": 172,
+     "after_from": 174,
+     "before": [
+      "(untagged)       1283+41/48(n165)              .        202(n6)          367(n7)          ."
+     ],
+     "after": [
+      "(untagged)       1267+41/48(n163)              .        202(n6)          367(n7)          ."
+     ]
+    },
+    {
+     "op": "insert",
+     "before_from": 200,
+     "after_from": 202,
+     "before": [],
+     "after": [
+      "*559 obj                   21(n3)              .              .                .          ."
+     ]
+    },
+    {
+     "op": "replace",
+     "before_from": 211,
+     "after_from": 214,
+     "before": [
+      "no-operator docs      139  10842+1/4 |     2266      351       88      544      268       34       23     2174"
+     ],
+     "after": [
+      "no-operator docs      139  10842+1/4 |     2266      351       88      544      268       34       23     2143"
+     ]
+    },
+    {
+     "op": "replace",
+     "before_from": 247,
+     "after_from": 250,
+     "before": [
+      "observed weighted variance of deficit share = 0.02100",
+      "permutation p (share heterogeneity >= observed) = 0.1179"
+     ],
+     "after": [
+      "observed weighted variance of deficit share = 0.02117",
+      "permutation p (share heterogeneity >= observed) = 0.1174"
+     ]
+    },
+    {
+     "op": "replace",
+     "before_from": 253,
+     "after_from": 256,
+     "before": [
+      "(untagged)     deficit share=0.057  null pct=0.910  (n=257)"
+     ],
+     "after": [
+      "(untagged)     deficit share=0.058  null pct=0.916  (n=253)"
+     ]
+    },
+    {
+     "op": "replace",
+     "before_from": 255,
+     "after_from": 258,
+     "before": [
+      "CYP spice      deficit share=0.028  null pct=0.704  (n=23)",
+      "GRA grain      deficit share=0.004  null pct=0.725  (n=107)",
+      "OLIV olives    deficit share=0.029  null pct=0.044  (n=22)",
+      "*188 obj       deficit share=0.835  null pct=0.953  (n=16)"
+     ],
+     "after": [
+      "CYP spice      deficit share=0.028  null pct=0.703  (n=23)",
+      "GRA grain      deficit share=0.004  null pct=0.697  (n=107)",
+      "OLIV olives    deficit share=0.029  null pct=0.052  (n=22)",
+      "*188 obj       deficit share=0.835  null pct=0.949  (n=16)"
+     ]
+    },
+    {
+     "op": "replace",
+     "before_from": 281,
+     "after_from": 284,
+     "before": [
+      "chi-square-like heterogeneity stat = 1.35 ; permutation p = 0.9875"
+     ],
+     "after": [
+      "chi-square-like heterogeneity stat = 1.35 ; permutation p = 0.9825"
+     ]
+    },
+    {
+     "op": "replace",
+     "before_from": 283,
+     "after_from": 286,
+     "before": [
+      "two-sided permutation p = 0.9685"
+     ],
+     "after": [
+      "two-sided permutation p = 0.9750"
+     ]
+    },
+    {
+     "op": "replace",
+     "before_from": 384,
+     "after_from": 387,
+     "before": [
+      "SA-RA2 vs KU-RO              n=15 vs 28  med 10.0 vs 90.2  z=-3.02  p_perm=0.0017",
+      "clean-only: n=13 vs 25  z=-2.53  p_perm=0.0120"
+     ],
+     "after": [
+      "SA-RA2 vs KU-RO              n=15 vs 28  med 10.0 vs 90.2  z=-3.02  p_perm=0.0025",
+      "clean-only: n=13 vs 25  z=-2.53  p_perm=0.0072"
+     ]
+    },
+    {
+     "op": "replace",
+     "before_from": 387,
+     "after_from": 390,
+     "before": [
+      "SA-RA2 vs PLAIN entries      n=15 vs 874  med 10.0 vs 4.0  z=+2.38  p_perm=0.0180",
+      "clean-only: n=13 vs 689  z=+2.33  p_perm=0.0175"
+     ],
+     "after": [
+      "SA-RA2 vs PLAIN entries      n=15 vs 874  med 10.0 vs 4.0  z=+2.38  p_perm=0.0155",
+      "clean-only: n=13 vs 689  z=+2.33  p_perm=0.0187"
+     ]
+    },
+    {
+     "op": "replace",
+     "before_from": 393,
+     "after_from": 396,
+     "before": [
+      "KI-RO vs PLAIN entries       n=20 vs 874  med 1.0 vs 4.0  z=-1.85  p_perm=0.0677",
+      "clean-only: n=18 vs 689  z=-1.91  p_perm=0.0580"
+     ],
+     "after": [
+      "KI-RO vs PLAIN entries       n=20 vs 874  med 1.0 vs 4.0  z=-1.85  p_perm=0.0635",
+      "clean-only: n=18 vs 689  z=-1.91  p_perm=0.0555"
+     ]
+    },
+    {
+     "op": "replace",
+     "before_from": 410,
+     "after_from": 413,
+     "before": [
+      "GRA SA-RA2 vs GRA plain entries: n=7 vs 97  z=+0.99  p_perm=0.3207"
+     ],
+     "after": [
+      "GRA SA-RA2 vs GRA plain entries: n=7 vs 97  z=+0.99  p_perm=0.3394"
+     ]
+    },
+    {
+     "op": "replace",
+     "before_from": 415,
+     "after_from": 418,
+     "before": [
+      "vs KU-RO totals: n=28 median=90.2   z=+0.68  p_perm=0.4976",
+      "bootstrap 95% CI of mass ratio sum(SA-RA2 docs)/sum(KU-RO): [0.43, 2.34]"
+     ],
+     "after": [
+      "vs KU-RO totals: n=28 median=90.2   z=+0.68  p_perm=0.5024",
+      "bootstrap 95% CI of mass ratio sum(SA-RA2 docs)/sum(KU-RO): [0.43, 2.37]"
+     ]
+    },
+    {
+     "op": "replace",
+     "before_from": 441,
+     "after_from": 444,
+     "before": [
+      "(untagged)         74 1335+199/240"
+     ],
+     "after": [
+      "(untagged)         73 1333+199/240"
+     ]
+    },
+    {
+     "op": "replace",
+     "before_from": 487,
+     "after_from": 490,
+     "before": [
+      "(bootstrap 95% CI [0.01, 0.60], driven by HT15's 400).  Per"
+     ],
+     "after": [
+      "(bootstrap 95% CI [0.01, 0.59], driven by HT15's 400).  Per"
+     ]
+    },
+    {
+     "op": "replace",
+     "before_from": 492,
+     "after_from": 495,
+     "before": [
+      "share heterogeneity (p=0.118, UNDERPOWERED, B2); the powered doc-"
+     ],
+     "after": [
+      "share heterogeneity (p=0.117, UNDERPOWERED, B2); the powered doc-"
+     ]
+    },
+    {
+     "op": "replace",
+     "before_from": 494,
+     "after_from": 497,
+     "before": [
+      "(p=0.988; wine-vs-grain contrast p=0.969, B3).  No commodity-specific"
+     ],
+     "after": [
+      "(p=0.983; wine-vs-grain contrast p=0.975, B3).  No commodity-specific"
+     ]
+    },
+    {
+     "op": "replace",
+     "before_from": 506,
+     "after_from": 509,
+     "before": [
+      "entry range) << KU-RO (med 87; SA-RA2 vs KU-RO p=0.0017).  But the"
+     ],
+     "after": [
+      "entry range) << KU-RO (med 87; SA-RA2 vs KU-RO p=0.0025).  But the"
+     ]
+    }
+   ]
+  },
+  "r558": {
+   "removed": 1,
+   "added": 1,
+   "blocks": [
+    {
+     "op": "replace",
+     "before_from": 395,
+     "after_from": 395,
+     "before": [
+      "token exclusions: damaged/nonclean token (guard i)=479, not PN-shape=382, ligature=230, function/operator/toponym/formula=86, glyph lacuna (guard ii)=13"
+     ],
+     "after": [
+      "token exclusions: damaged/nonclean token (guard i)=480, not PN-shape=382, ligature=229, function/operator/toponym/formula=86, glyph lacuna (guard ii)=13"
+     ]
+    }
+   ]
+  }
+ },
+ "r711": {
+  "verdict": [
+   "CURRENT_CORPUS_RUN_FAIL",
+   "CURRENT_CORPUS_RUN_FAIL"
+  ],
+  "labels_moved": [],
+  "numbers_moved": {},
+  "r705_lexicon_current": [
+   {
+    "LA_types": 613,
+    "LA_tokens": 872,
+    "LB_types": 3714
+   },
+   {
+    "LA_types": 613,
+    "LA_tokens": 872,
+    "LB_types": 3714
+   }
+  ],
+  "r703_diagnostic_labels_equal": [
+   true,
+   true
+  ]
+ },
+ "r712": {
+  "verdict": [
+   "SYNOPSIS_REVISED",
+   "SYNOPSIS_REVISED"
+  ],
+  "claims_moved": {
+   "C01": {
+    "status": [
+     "HOLDS",
+     "HOLDS"
+    ],
+    "current": [
+     {
+      "C_hoisted": 0.992,
+      "C_raw": 0.9914,
+      "entries": 879.0,
+      "p": 5e-05
+     },
+     {
+      "C_hoisted": 0.992,
+      "C_raw": 0.9914,
+      "entries": 883.0,
+      "p": 5e-05
+     }
+    ]
+   },
+   "C07": {
+    "status": [
+     "HOLDS",
+     "HOLDS"
+    ],
+    "current": [
+     {
+      "C": 0.991,
+      "lo": 0.983,
+      "label": "ROBUST"
+     },
+     {
+      "C": 0.991,
+      "lo": 0.984,
+      "label": "ROBUST"
+     }
+    ]
+   }
+  },
+  "post_hoc_moved": []
+ },
+ "r713": {
+  "moved": {
+   "X2_current": [
+    {
+     "zakros": "53    LEDGER=22, UNCLASSIFIABLE=20, NAMED_ALLOC=3, LIBATION=3, SEAL_TAG=2, SEAL_OTHER=1",
+     "libation_total": 197.0,
+     "ledger_total": 185.0
+    },
+    {
+     "zakros": "53    LEDGER=22, UNCLASSIFIABLE=20, NAMED_ALLOC=3, LIBATION=3, SEAL_TAG=2, SEAL_OTHER=1",
+     "libation_total": 197.0,
+     "ledger_total": 186.0
+    }
+   ]
+  }
+ },
+ "r714": {
+  "important_results_that_hold": [
+   136,
+   136
+  ],
+  "downgraded": [
+   [
+    "R433",
+    "R450",
+    "R476",
+    "R479",
+    "R480",
+    "R564",
+    "R572"
+   ],
+   [
+    "R433",
+    "R450",
+    "R476",
+    "R479",
+    "R480",
+    "R564",
+    "R572"
+   ]
+  ],
+  "column_moved": []
+ },
+ "r727": {
+  "vs_registered": {
+   "verdict_A": [
+    "UNRELIABLE",
+    "UNRELIABLE"
+   ],
+   "verdict_B": [
+    "DEGREE_NULL_UNPOWERED",
+    "DEGREE_NULL_UNPOWERED"
+   ],
+   "qualifiers": [
+    [
+     "CH_LA_INTERMEDIATE"
+    ],
+    [
+     "CH_LA_INTERMEDIATE"
+    ]
+   ],
+   "rates_moved": {
+    "C1_deg_fire": [
+     0.025,
+     0.015
+    ],
+    "C2_deg_fire": [
+     0.015,
+     0.025
+    ],
+    "C2_fire_present": [
+     0.045,
+     0.0425
+    ]
+   },
+   "census_linear_a": [
+    {
+     "words": 1381,
+     "damaged tokens whose lacunae cannot be aligned (dropped)": 5,
+     "records with token and glyph lists out of step (skipped)": 1,
+     "records": 1721
+    },
+    {
+     "words": 1381,
+     "damaged tokens whose lacunae cannot be aligned (dropped)": 5,
+     "records": 1721
+    }
+   ],
+   "repo_LA_pairs": [
+    144,
+    144
+   ],
+   "arms_moved": {
+    "REV_LA_to_LB": {
+     "before": {
+      "draws": 1000,
+      "fire_present": 0.877,
+      "fire_21": 0.993,
+      "deg_fire": 0.1,
+      "deg_p05": 0.125,
+      "zp": {
+       "min": 0.6221305636679769,
+       "p05": 1.7547655195643506,
+       "p25": 2.312566130785769,
+       "median": 2.711938869026245,
+       "p75": 3.0708329098295057,
+       "p95": 3.596515895836435,
+       "max": 4.593252038456879,
+       "mean": 2.6864433446339913
+      },
+      "z21": {
+       "min": 1.6259217779629078,
+       "p05": 2.4661900779815,
+       "p25": 2.884419922350419,
+       "median": 3.1905179298780753,
+       "p75": 3.5037952605046705,
+       "p95": 3.9615759344040473,
+       "max": 4.788028039873502,
+       "mean": 3.192879487818159
+      },
+      "z_deg": {
+       "min": -2.5401393754641464,
+       "p05": -0.7716729541169199,
+       "p25": 0.1413463830643689,
+       "median": 0.7433988112805489,
+       "p75": 1.4253911702651512,
+       "p95": 2.2921826341391593,
+       "max": 3.8137590600052484,
+       "mean": 0.7590204472437074
+      },
+      "obs": {
+       "min": 38,
+       "p05": 42,
+       "p25": 44,
+       "median": 46,
+       "p75": 48,
+       "p95": 50,
+       "max": 53,
+       "mean": 45.962
+      },
+      "n_present": {
+       "min": 16,
+       "p05": 18,
+       "p25": 19,
+       "median": 19,
+       "p75": 20,
+       "p95": 21,
+       "max": 21,
+       "mean": 19.248
+      }
+     },
+     "after": {
+      "draws": 1000,
+      "fire_present": 0.877,
+      "fire_21": 0.993,
+      "deg_fire": 0.097,
+      "deg_p05": 0.122,
+      "zp": {
+       "min": 0.6221305636679769,
+       "p05": 1.7428299307749953,
+       "p25": 2.311043855471914,
+       "median": 2.7097231849744228,
+       "p75": 3.0652479199552514,
+       "p95": 3.5950111900689485,
+       "max": 4.593252038456879,
+       "mean": 2.6830004658260553
+      },
+      "z21": {
+       "min": 1.6259217779629078,
+       "p05": 2.4636332598256834,
+       "p25": 2.881941838407173,
+       "median": 3.1866074267316904,
+       "p75": 3.500355789382974,
+       "p95": 3.9544401969777105,
+       "max": 4.788028039873502,
+       "mean": 3.187707007187505
+      },
+      "z_deg": {
+       "min": -2.5401393754641464,
+       "p05": -0.7770196965574594,
+       "p25": 0.09085343325186479,
+       "median": 0.730743977318717,
+       "p75": 1.371088941704591,
+       "p95": 2.2658046261566485,
+       "max": 3.8137590600052484,
+       "mean": 0.7332027486996102
+      },
+      "obs": {
+       "min": 38,
+       "p05": 42,
+       "p25": 44,
+       "median": 46,
+       "p75": 48,
+       "p95": 50,
+       "max": 53,
+       "mean": 45.91
+      },
+      "n_present": {
+       "min": 16,
+       "p05": 18,
+       "p25": 19,
+       "median": 19,
+       "p75": 20,
+       "p95": 21,
+       "max": 21,
+       "mean": 19.254
+      }
+     }
+    },
+    "REV_LA_to_LB_xyz": {
+     "before": {
+      "draws": 1000,
+      "fire_present": 0.879,
+      "fire_21": 0.994,
+      "deg_fire": 0.077,
+      "deg_p05": 0.096,
+      "zp": {
+       "min": 0.4521096795715778,
+       "p05": 1.6892353717037354,
+       "p25": 2.2792420671758316,
+       "median": 2.7054721128634185,
+       "p75": 3.0625172546271657,
+       "p95": 3.5817342989078207,
+       "max": 4.539945437528528,
+       "mean": 2.6760897746153636
+      },
+      "z21": {
+       "min": 1.6925356805417644,
+       "p05": 2.4193443258720317,
+       "p25": 2.8865523147389007,
+       "median": 3.171997840718796,
+       "p75": 3.4835608791287926,
+       "p95": 3.9226702536775804,
+       "max": 4.765269105279746,
+       "mean": 3.1839108138966288
+      },
+      "z_deg": {
+       "min": -2.3448675407219093,
+       "p05": -0.9294774534851946,
+       "p25": -0.03671576731408611,
+       "median": 0.6191851765219987,
+       "p75": 1.2523667769412394,
+       "p95": 2.2042382384717487,
+       "max": 3.4509396741311793,
+       "mean": 0.6205460174077644
+      },
+      "obs": {
+       "min": 38,
+       "p05": 41,
+       "p25": 44,
+       "median": 46,
+       "p75": 47,
+       "p95": 49,
+       "max": 53,
+       "mean": 45.531
+      },
+      "n_present": {
+       "min": 16,
+       "p05": 18,
+       "p25": 19,
+       "median": 19,
+       "p75": 20,
+       "p95": 21,
+       "max": 21,
+       "mean": 19.248
+      }
+     },
+     "after": {
+      "draws": 1000,
+      "fire_present": 0.875,
+      "fire_21": 0.994,
+      "deg_fire": 0.072,
+      "deg_p05": 0.092,
+      "zp": {
+       "min": 0.4521096795715778,
+       "p05": 1.6892353717037354,
+       "p25": 2.2766443107835634,
+       "median": 2.7059976577545224,
+       "p75": 3.0563918933870426,
+       "p95": 3.5795503745197497,
+       "max": 4.570525361983425,
+       "mean": 2.6720664571632127
+      },
+      "z21": {
+       "min": 1.6925356805417644,
+       "p05": 2.4193443258720317,
+       "p25": 2.8805575115306015,
+       "median": 3.1711317880317798,
+       "p75": 3.482998042715398,
+       "p95": 3.925450533970527,
+       "max": 4.765269105279746,
+       "mean": 3.1781861390689103
+      },
+      "z_deg": {
+       "min": -2.3448675407219093,
+       "p05": -0.9296900303823802,
+       "p25": -0.06505823946637009,
+       "median": 0.586194530786185,
+       "p75": 1.1912795456129386,
+       "p95": 2.1927950735093984,
+       "max": 3.4509396741311793,
+       "mean": 0.5887384876496337
+      },
+      "obs": {
+       "min": 38,
+       "p05": 41,
+       "p25": 44,
+       "median": 46,
+       "p75": 47,
+       "p95": 49,
+       "max": 53,
+       "mean": 45.478
+      },
+      "n_present": {
+       "min": 16,
+       "p05": 18,
+       "p25": 19,
+       "median": 19,
+       "p75": 20,
+       "p95": 21,
+       "max": 21,
+       "mean": 19.254
+      }
+     }
+    },
+    "PC_LA_halves": {
+     "before": {
+      "draws": 200,
+      "fire_present": 1.0,
+      "fire_21": 1.0,
+      "deg_fire": 0.98,
+      "deg_p05": 0.99,
+      "zp": {
+       "min": 4.093091329209585,
+       "p05": 4.5729082324378565,
+       "p25": 5.20596490336276,
+       "median": 5.658814491993288,
+       "p75": 6.10762714024185,
+       "p95": 6.745467924310865,
+       "max": 7.192086605003277,
+       "mean": 5.65550708391014
+      },
+      "z21": {
+       "min": 4.721140307783822,
+       "p05": 5.302531457743744,
+       "p25": 5.783316098026694,
+       "median": 6.1817629027014105,
+       "p75": 6.538185384048375,
+       "p95": 6.991775206379668,
+       "max": 7.765332709546373,
+       "mean": 6.161806094910944
+      },
+      "z_deg": {
+       "min": 1.6310984750175874,
+       "p05": 2.2164281670198043,
+       "p25": 2.9666954984491136,
+       "median": 3.473385117578761,
+       "p75": 3.9733083503061613,
+       "p95": 4.62896802877382,
+       "max": 5.234947413247304,
+       "mean": 3.4450471787761416
+      },
+      "obs": {
+       "min": 34,
+       "p05": 37,
+       "p25": 39,
+       "median": 41,
+       "p75": 43,
+       "p95": 45,
+       "max": 50,
+       "mean": 40.975
+      },
+      "n_present": {
+       "min": 17,
+       "p05": 18,
+       "p25": 19,
+       "median": 19,
+       "p75": 20,
+       "p95": 21,
+       "max": 21,
+       "mean": 19.32
+      }
+     },
+     "after": {
+      "draws": 200,
+      "fire_present": 1.0,
+      "fire_21": 1.0,
+      "deg_fire": 0.975,
+      "deg_p05": 0.99,
+      "zp": {
+       "min": 4.093091329209585,
+       "p05": 4.501092006597235,
+       "p25": 5.193330133392764,
+       "median": 5.584930992640848,
+       "p75": 6.050349387376076,
+       "p95": 6.709947507280061,
+       "max": 7.183450930753796,
+       "mean": 5.609065119358973
+      },
+      "z21": {
+       "min": 4.721140307783822,
+       "p05": 5.243717041125966,
+       "p25": 5.737686106745224,
+       "median": 6.0833641496455435,
+       "p75": 6.511508019217407,
+       "p95": 6.95723395864005,
+       "max": 7.758710838566982,
+       "mean": 6.117002830876265
+      },
+      "z_deg": {
+       "min": 1.6310984750175874,
+       "p05": 2.1884817625405697,
+       "p25": 2.9222640411164678,
+       "median": 3.3637565244400474,
+       "p75": 3.9341505865970174,
+       "p95": 4.62896802877382,
+       "max": 4.893219505715131,
+       "mean": 3.3768588955311167
+      },
+      "obs": {
+       "min": 34,
+       "p05": 36,
+       "p25": 39,
+       "median": 41,
+       "p75": 43,
+       "p95": 45,
+       "max": 50,
+       "mean": 40.705
+      },
+      "n_present": {
+       "min": 17,
+       "p05": 18,
+       "p25": 19,
+       "median": 19,
+       "p75": 20,
+       "p95": 21,
+       "max": 21,
+       "mean": 19.325
+      }
+     }
+    }
+   },
+   "stage_c_moved": {
+    "C1_LA_LA": {
+     "before": {
+      "draws": 400,
+      "fire_present": 0.825,
+      "fire_21": 0.98,
+      "deg_fire": 0.025,
+      "deg_p05": 0.04,
+      "zp": {
+       "min": 0.31439553177245,
+       "p05": 1.23231310310105,
+       "p25": 2.168206161370721,
+       "median": 2.6325844005714036,
+       "p75": 3.2902957334413365,
+       "p95": 3.9723816383274264,
+       "max": 4.7666315110035935,
+       "mean": 2.6865207208275423
+      },
+      "z21": {
+       "min": 1.6604394492121615,
+       "p05": 2.261087311957266,
+       "p25": 2.9694599789310847,
+       "median": 3.4578748260391605,
+       "p75": 3.926796479649676,
+       "p95": 4.540686095776442,
+       "max": 5.332461636623576,
+       "mean": 3.4469530993017177
+      },
+      "z_deg": {
+       "min": -2.8640981581324434,
+       "p05": -1.6367363045306276,
+       "p25": -0.5992022425004505,
+       "median": 0.07377029505658834,
+       "p75": 0.697462844594663,
+       "p95": 1.6955674116781,
+       "max": 2.9016029435865986,
+       "mean": 0.05210422679123075
+      },
+      "obs": {
+       "min": 26,
+       "p05": 29,
+       "p25": 33,
+       "median": 35,
+       "p75": 38,
+       "p95": 41,
+       "max": 44,
+       "mean": 35.08
+      },
+      "n_present": {
+       "min": 16,
+       "p05": 17,
+       "p25": 18,
+       "median": 19,
+       "p75": 19,
+       "p95": 20,
+       "max": 21,
+       "mean": 18.6025
+      }
+     },
+     "after": {
+      "draws": 400,
+      "fire_present": 0.815,
+      "fire_21": 0.9825,
+      "deg_fire": 0.015,
+      "deg_p05": 0.0175,
+      "zp": {
+       "min": 0.432990637564666,
+       "p05": 1.299549767616732,
+       "p25": 2.149943531558261,
+       "median": 2.6815926044731526,
+       "p75": 3.1635914819343,
+       "p95": 3.8375488818929493,
+       "max": 4.429270252955481,
+       "mean": 2.6582633671558518
+      },
+      "z21": {
+       "min": 1.210761700812507,
+       "p05": 2.3342102854850597,
+       "p25": 3.011630399267159,
+       "median": 3.443586175629344,
+       "p75": 3.8805094198905903,
+       "p95": 4.471560282519514,
+       "max": 5.154624741647447,
+       "mean": 3.42052612165918
+      },
+      "z_deg": {
+       "min": -3.539713352133728,
+       "p05": -1.5327473160403358,
+       "p25": -0.6866190449339215,
+       "median": -0.02445187239220092,
+       "p75": 0.7000301370136486,
+       "p95": 1.55947478977811,
+       "max": 2.8876844849152015,
+       "mean": -0.008507121719970973
+      },
+      "obs": {
+       "min": 24,
+       "p05": 29,
+       "p25": 33,
+       "median": 35,
+       "p75": 37,
+       "p95": 40,
+       "max": 46,
+       "mean": 34.94
+      },
+      "n_present": {
+       "min": 16,
+       "p05": 17,
+       "p25": 18,
+       "median": 19,
+       "p75": 19,
+       "p95": 20,
+       "max": 21,
+       "mean": 18.6425
+      }
+     }
+    },
+    "C2_LB_LA": {
+     "before": {
+      "draws": 400,
+      "fire_present": 0.045,
+      "fire_21": 0.4475,
+      "deg_fire": 0.015,
+      "deg_p05": 0.02,
+      "zp": {
+       "min": -1.8769296616279858,
+       "p05": -1.0618796598015716,
+       "p25": -0.0915994909580975,
+       "median": 0.5219963452731494,
+       "p75": 1.147612285475984,
+       "p95": 1.924633959067054,
+       "max": 3.4143687361666686,
+       "mean": 0.49520513571825814
+      },
+      "z21": {
+       "min": 0.16856903737931853,
+       "p05": 0.7441001706734839,
+       "p25": 1.3972165687384075,
+       "median": 1.9037280254338955,
+       "p75": 2.3534375872067237,
+       "p95": 2.890186864319078,
+       "max": 3.7621981878898527,
+       "mean": 1.8724517520211463
+      },
+      "z_deg": {
+       "min": -3.115881293991228,
+       "p05": -1.5120267419263924,
+       "p25": -0.6280674008705966,
+       "median": 0.11922494339456556,
+       "p75": 0.7191914922987633,
+       "p95": 1.4771892158816922,
+       "max": 3.057815022898717,
+       "mean": 0.022452819229102555
+      },
+      "obs": {
+       "min": 20,
+       "p05": 23,
+       "p25": 26,
+       "median": 29,
+       "p75": 31,
+       "p95": 34,
+       "max": 37,
+       "mean": 28.4575
+      },
+      "n_present": {
+       "min": 13,
+       "p05": 15,
+       "p25": 16,
+       "median": 16,
+       "p75": 17,
+       "p95": 18,
+       "max": 19,
+       "mean": 16.315
+      }
+     },
+     "after": {
+      "draws": 400,
+      "fire_present": 0.0425,
+      "fire_21": 0.4125,
+      "deg_fire": 0.025,
+      "deg_p05": 0.0425,
+      "zp": {
+       "min": -2.654052187547524,
+       "p05": -1.0114334665068558,
+       "p25": -0.11548127523577467,
+       "median": 0.44550660841326156,
+       "p75": 1.073834045996032,
+       "p95": 1.9192719085114784,
+       "max": 2.899068991426156,
+       "mean": 0.4685713560870729
+      },
+      "z21": {
+       "min": 0.005061953118706003,
+       "p05": 0.7963459648027231,
+       "p25": 1.3800678623019489,
+       "median": 1.852907610318295,
+       "p75": 2.2629511341973076,
+       "p95": 3.111441680788191,
+       "max": 3.606159997613926,
+       "mean": 1.8525847196183352
+      },
+      "z_deg": {
+       "min": -3.369360030732048,
+       "p05": -1.6873264802325105,
+       "p25": -0.6851356613514222,
+       "median": -0.01288569845360102,
+       "p75": 0.6406739880595251,
+       "p95": 1.744826110283821,
+       "max": 2.6295430770346173,
+       "mean": -0.004115526859872912
+      },
+      "obs": {
+       "min": 19,
+       "p05": 23,
+       "p25": 26,
+       "median": 28,
+       "p75": 30,
+       "p95": 34,
+       "max": 38,
+       "mean": 28.355
+      },
+      "n_present": {
+       "min": 13,
+       "p05": 15,
+       "p25": 16,
+       "median": 16,
+       "p75": 17,
+       "p95": 18,
+       "max": 19,
+       "mean": 16.315
+      }
+     }
+    }
+   },
+   "linear_a_free_arms_reproduce": true
+  },
+  "vs_r728_rerun": {
+   "verdict_A": [
+    "UNRELIABLE",
+    "UNRELIABLE"
+   ],
+   "verdict_B": [
+    "DEGREE_NULL_UNPOWERED",
+    "DEGREE_NULL_UNPOWERED"
+   ],
+   "qualifiers": [
+    [
+     "CH_LA_INTERMEDIATE"
+    ],
+    [
+     "CH_LA_INTERMEDIATE"
+    ]
+   ],
+   "rates_moved": {},
+   "census_linear_a": [
+    {
+     "words": 1382,
+     "damaged tokens whose lacunae cannot be aligned (dropped)": 5,
+     "records": 1721
+    },
+    {
+     "words": 1381,
+     "damaged tokens whose lacunae cannot be aligned (dropped)": 5,
+     "records": 1721
+    }
+   ],
+   "repo_LA_pairs": [
+    144,
+    144
+   ],
+   "arms_moved": {},
+   "stage_c_moved": {},
+   "linear_a_free_arms_reproduce": true
+  }
+ },
+ "rescore": {
+  "readers": {
+   "v1+v3": {
+    "baseline": {
+     "detected": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.645224171539961,
+        "sign_precision": 0.6939203354297694,
+        "sign_error_rate": 0.40545808966861596,
+        "numeral_recall": 0.43859649122807015,
+        "word_recall": 0.19161676646706588,
+        "gold_signs": 513,
+        "pred_signs": 477,
+        "sign_matches": 331,
+        "gold_nums": 171,
+        "num_matches": 75,
+        "gold_words": 167,
+        "word_hits": 32
+       },
+       "chance": {
+        "sign_recall": 0.11121254875923313,
+        "sign_precision": 0.12214018776775135,
+        "sign_error_rate": 1.0839903726450328,
+        "numeral_recall": 0.09874326750448834,
+        "word_recall": 0.01399326250323918,
+        "gold_signs": 12049,
+        "pred_signs": 10971,
+        "sign_matches": 1340,
+        "gold_nums": 3899,
+        "num_matches": 385,
+        "gold_words": 3859,
+        "word_hits": 54
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8140417457305503,
+        "sign_precision": 0.8202676864244742,
+        "sign_error_rate": 0.2428842504743833,
+        "numeral_recall": 0.563953488372093,
+        "word_recall": 0.36470588235294116,
+        "gold_signs": 527,
+        "pred_signs": 523,
+        "sign_matches": 429,
+        "gold_nums": 172,
+        "num_matches": 97,
+        "gold_words": 170,
+        "word_hits": 62
+       },
+       "chance": {
+        "sign_recall": 0.11399333650642551,
+        "sign_precision": 0.11946130185385319,
+        "sign_error_rate": 1.1130414088529272,
+        "numeral_recall": 0.09698750918442321,
+        "word_recall": 0.017826194602624412,
+        "gold_signs": 12606,
+        "pred_signs": 12029,
+        "sign_matches": 1437,
+        "gold_nums": 4083,
+        "num_matches": 396,
+        "gold_words": 4039,
+        "word_hits": 72
+       }
+      }
+     },
+     "detected+lm": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.6471734892787524,
+        "sign_precision": 0.7248908296943232,
+        "sign_error_rate": 0.3820662768031189,
+        "numeral_recall": 0.4502923976608187,
+        "word_recall": 0.24550898203592814,
+        "gold_signs": 513,
+        "pred_signs": 458,
+        "sign_matches": 332,
+        "gold_nums": 171,
+        "num_matches": 77,
+        "gold_words": 167,
+        "word_hits": 41
+       },
+       "chance": {
+        "sign_recall": 0.1117105153954685,
+        "sign_precision": 0.12777672299221568,
+        "sign_error_rate": 1.0695493401942069,
+        "numeral_recall": 0.10387278789433188,
+        "word_recall": 0.021249028245659496,
+        "gold_signs": 12049,
+        "pred_signs": 10534,
+        "sign_matches": 1346,
+        "gold_nums": 3899,
+        "num_matches": 405,
+        "gold_words": 3859,
+        "word_hits": 82
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8045540796963947,
+        "sign_precision": 0.8107074569789675,
+        "sign_error_rate": 0.2428842504743833,
+        "numeral_recall": 0.563953488372093,
+        "word_recall": 0.3411764705882353,
+        "gold_signs": 527,
+        "pred_signs": 523,
+        "sign_matches": 424,
+        "gold_nums": 172,
+        "num_matches": 97,
+        "gold_words": 170,
+        "word_hits": 58
+       },
+       "chance": {
+        "sign_recall": 0.11613517372679677,
+        "sign_precision": 0.12170587746279823,
+        "sign_error_rate": 1.1126447723306363,
+        "numeral_recall": 0.0982120989468528,
+        "word_recall": 0.020054468927952464,
+        "gold_signs": 12606,
+        "pred_signs": 12029,
+        "sign_matches": 1464,
+        "gold_nums": 4083,
+        "num_matches": 401,
+        "gold_words": 4039,
+        "word_hits": 81
+       }
+      }
+     },
+     "detected+lm+wb": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.6471734892787524,
+        "sign_precision": 0.7248908296943232,
+        "sign_error_rate": 0.3820662768031189,
+        "numeral_recall": 0.4502923976608187,
+        "word_recall": 0.281437125748503,
+        "gold_signs": 513,
+        "pred_signs": 458,
+        "sign_matches": 332,
+        "gold_nums": 171,
+        "num_matches": 77,
+        "gold_words": 167,
+        "word_hits": 47
+       },
+       "chance": {
+        "sign_recall": 0.1117105153954685,
+        "sign_precision": 0.12777672299221568,
+        "sign_error_rate": 1.0695493401942069,
+        "numeral_recall": 0.10387278789433188,
+        "word_recall": 0.022026431718061675,
+        "gold_signs": 12049,
+        "pred_signs": 10534,
+        "sign_matches": 1346,
+        "gold_nums": 3899,
+        "num_matches": 405,
+        "gold_words": 3859,
+        "word_hits": 85
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8045540796963947,
+        "sign_precision": 0.8107074569789675,
+        "sign_error_rate": 0.2428842504743833,
+        "numeral_recall": 0.563953488372093,
+        "word_recall": 0.4176470588235294,
+        "gold_signs": 527,
+        "pred_signs": 523,
+        "sign_matches": 424,
+        "gold_nums": 172,
+        "num_matches": 97,
+        "gold_words": 170,
+        "word_hits": 71
+       },
+       "chance": {
+        "sign_recall": 0.11613517372679677,
+        "sign_precision": 0.12170587746279823,
+        "sign_error_rate": 1.1126447723306363,
+        "numeral_recall": 0.0982120989468528,
+        "word_recall": 0.0230255013617232,
+        "gold_signs": 12606,
+        "pred_signs": 12029,
+        "sign_matches": 1464,
+        "gold_nums": 4083,
+        "num_matches": 401,
+        "gold_words": 4039,
+        "word_hits": 93
+       }
+      }
+     },
+     "gold_boxes": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.7056530214424951,
+        "sign_precision": 0.7342799188640974,
+        "sign_error_rate": 0.34502923976608185,
+        "numeral_recall": 0.6900584795321637,
+        "word_recall": 0.2874251497005988,
+        "gold_signs": 513,
+        "pred_signs": 493,
+        "sign_matches": 362,
+        "gold_nums": 171,
+        "num_matches": 118,
+        "gold_words": 167,
+        "word_hits": 48
+       },
+       "chance": {
+        "sign_recall": 0.112374470910449,
+        "sign_precision": 0.11941088279389717,
+        "sign_error_rate": 1.0995933272470744,
+        "numeral_recall": 0.1161836368299564,
+        "word_recall": 0.01399326250323918,
+        "gold_signs": 12049,
+        "pred_signs": 11339,
+        "sign_matches": 1354,
+        "gold_nums": 3899,
+        "num_matches": 453,
+        "gold_words": 3859,
+        "word_hits": 54
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8292220113851992,
+        "sign_precision": 0.8371647509578544,
+        "sign_error_rate": 0.2125237191650854,
+        "numeral_recall": 0.7906976744186046,
+        "word_recall": 0.4294117647058823,
+        "gold_signs": 527,
+        "pred_signs": 522,
+        "sign_matches": 437,
+        "gold_nums": 172,
+        "num_matches": 136,
+        "gold_words": 170,
+        "word_hits": 73
+       },
+       "chance": {
+        "sign_recall": 0.11454862763763288,
+        "sign_precision": 0.12027319673496585,
+        "sign_error_rate": 1.1181183563382515,
+        "numeral_recall": 0.12025471467058535,
+        "word_recall": 0.01931171081950978,
+        "gold_signs": 12606,
+        "pred_signs": 12006,
+        "sign_matches": 1444,
+        "gold_nums": 4083,
+        "num_matches": 491,
+        "gold_words": 4039,
+        "word_hits": 78
+       }
+      }
+     },
+     "gold_boxes+lm": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.7153996101364523,
+        "sign_precision": 0.7661795407098121,
+        "sign_error_rate": 0.32943469785575047,
+        "numeral_recall": 0.7134502923976608,
+        "word_recall": 0.32335329341317365,
+        "gold_signs": 513,
+        "pred_signs": 479,
+        "sign_matches": 367,
+        "gold_nums": 171,
+        "num_matches": 122,
+        "gold_words": 167,
+        "word_hits": 54
+       },
+       "chance": {
+        "sign_recall": 0.11278944310731182,
+        "sign_precision": 0.12335481528546792,
+        "sign_error_rate": 1.086231222508092,
+        "numeral_recall": 0.1320851500384714,
+        "word_recall": 0.020730759264058048,
+        "gold_signs": 12049,
+        "pred_signs": 11017,
+        "sign_matches": 1359,
+        "gold_nums": 3899,
+        "num_matches": 515,
+        "gold_words": 3859,
+        "word_hits": 80
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8197343453510436,
+        "sign_precision": 0.8307692307692308,
+        "sign_error_rate": 0.21631878557874762,
+        "numeral_recall": 0.7965116279069767,
+        "word_recall": 0.4294117647058823,
+        "gold_signs": 527,
+        "pred_signs": 520,
+        "sign_matches": 432,
+        "gold_nums": 172,
+        "num_matches": 137,
+        "gold_words": 170,
+        "word_hits": 73
+       },
+       "chance": {
+        "sign_recall": 0.1170077740758369,
+        "sign_precision": 0.12332775919732442,
+        "sign_error_rate": 1.1132793907663017,
+        "numeral_recall": 0.12074455057555719,
+        "word_recall": 0.025253775687051252,
+        "gold_signs": 12606,
+        "pred_signs": 11960,
+        "sign_matches": 1475,
+        "gold_nums": 4083,
+        "num_matches": 493,
+        "gold_words": 4039,
+        "word_hits": 102
+       }
+      }
+     },
+     "gold_boxes+lm+wb": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.7153996101364523,
+        "sign_precision": 0.7661795407098121,
+        "sign_error_rate": 0.32943469785575047,
+        "numeral_recall": 0.7134502923976608,
+        "word_recall": 0.32934131736526945,
+        "gold_signs": 513,
+        "pred_signs": 479,
+        "sign_matches": 367,
+        "gold_nums": 171,
+        "num_matches": 122,
+        "gold_words": 167,
+        "word_hits": 55
+       },
+       "chance": {
+        "sign_recall": 0.11278944310731182,
+        "sign_precision": 0.12335481528546792,
+        "sign_error_rate": 1.086231222508092,
+        "numeral_recall": 0.1320851500384714,
+        "word_recall": 0.021249028245659496,
+        "gold_signs": 12049,
+        "pred_signs": 11017,
+        "sign_matches": 1359,
+        "gold_nums": 3899,
+        "num_matches": 515,
+        "gold_words": 3859,
+        "word_hits": 82
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8197343453510436,
+        "sign_precision": 0.8307692307692308,
+        "sign_error_rate": 0.21631878557874762,
+        "numeral_recall": 0.7965116279069767,
+        "word_recall": 0.4470588235294118,
+        "gold_signs": 527,
+        "pred_signs": 520,
+        "sign_matches": 432,
+        "gold_nums": 172,
+        "num_matches": 137,
+        "gold_words": 170,
+        "word_hits": 76
+       },
+       "chance": {
+        "sign_recall": 0.1170077740758369,
+        "sign_precision": 0.12332775919732442,
+        "sign_error_rate": 1.1132793907663017,
+        "numeral_recall": 0.12074455057555719,
+        "word_recall": 0.026244119831641495,
+        "gold_signs": 12606,
+        "pred_signs": 11960,
+        "sign_matches": 1475,
+        "gold_nums": 4083,
+        "num_matches": 493,
+        "gold_words": 4039,
+        "word_hits": 106
+       }
+      }
+     }
+    },
+    "pre_r729": {
+     "detected": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.645224171539961,
+        "sign_precision": 0.6939203354297694,
+        "sign_error_rate": 0.40545808966861596,
+        "numeral_recall": 0.43859649122807015,
+        "word_recall": 0.18867924528301888,
+        "gold_signs": 513,
+        "pred_signs": 477,
+        "sign_matches": 331,
+        "gold_nums": 171,
+        "num_matches": 75,
+        "gold_words": 159,
+        "word_hits": 30
+       },
+       "chance": {
+        "sign_recall": 0.10991183982862322,
+        "sign_precision": 0.12159329140461216,
+        "sign_error_rate": 1.0785202274038066,
+        "numeral_recall": 0.09724013412432293,
+        "word_recall": 0.0135464643727987,
+        "gold_signs": 12137,
+        "pred_signs": 10971,
+        "sign_matches": 1334,
+        "gold_nums": 3877,
+        "num_matches": 377,
+        "gold_words": 3691,
+        "word_hits": 50
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8135593220338984,
+        "sign_precision": 0.8260038240917782,
+        "sign_error_rate": 0.23540489642184556,
+        "numeral_recall": 0.5672514619883041,
+        "word_recall": 0.3558282208588957,
+        "gold_signs": 531,
+        "pred_signs": 523,
+        "sign_matches": 432,
+        "gold_nums": 171,
+        "num_matches": 97,
+        "gold_words": 163,
+        "word_hits": 58
+       },
+       "chance": {
+        "sign_recall": 0.1124153143217268,
+        "sign_precision": 0.11862997755424391,
+        "sign_error_rate": 1.107688671813455,
+        "numeral_recall": 0.09529672494459493,
+        "word_recall": 0.017348524080787155,
+        "gold_signs": 12694,
+        "pred_signs": 12029,
+        "sign_matches": 1427,
+        "gold_nums": 4061,
+        "num_matches": 387,
+        "gold_words": 3862,
+        "word_hits": 67
+       }
+      }
+     },
+     "detected+lm": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.6471734892787524,
+        "sign_precision": 0.7248908296943232,
+        "sign_error_rate": 0.3820662768031189,
+        "numeral_recall": 0.4502923976608187,
+        "word_recall": 0.24528301886792453,
+        "gold_signs": 513,
+        "pred_signs": 458,
+        "sign_matches": 332,
+        "gold_nums": 171,
+        "num_matches": 77,
+        "gold_words": 159,
+        "word_hits": 39
+       },
+       "chance": {
+        "sign_recall": 0.11040619592980143,
+        "sign_precision": 0.12720713878868425,
+        "sign_error_rate": 1.0644310785202273,
+        "numeral_recall": 0.1023987619293268,
+        "word_recall": 0.02031969655919805,
+        "gold_signs": 12137,
+        "pred_signs": 10534,
+        "sign_matches": 1340,
+        "gold_nums": 3877,
+        "num_matches": 397,
+        "gold_words": 3691,
+        "word_hits": 75
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8041431261770244,
+        "sign_precision": 0.8164435946462715,
+        "sign_error_rate": 0.23540489642184556,
+        "numeral_recall": 0.5672514619883041,
+        "word_recall": 0.3374233128834356,
+        "gold_signs": 531,
+        "pred_signs": 523,
+        "sign_matches": 427,
+        "gold_nums": 171,
+        "num_matches": 97,
+        "gold_words": 163,
+        "word_hits": 55
+       },
+       "chance": {
+        "sign_recall": 0.11462108082558689,
+        "sign_precision": 0.12095768559314989,
+        "sign_error_rate": 1.1073735623129037,
+        "numeral_recall": 0.0965279487810884,
+        "word_recall": 0.019419989642672192,
+        "gold_signs": 12694,
+        "pred_signs": 12029,
+        "sign_matches": 1455,
+        "gold_nums": 4061,
+        "num_matches": 392,
+        "gold_words": 3862,
+        "word_hits": 75
+       }
+      }
+     },
+     "detected+lm+wb": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.6471734892787524,
+        "sign_precision": 0.7248908296943232,
+        "sign_error_rate": 0.3820662768031189,
+        "numeral_recall": 0.4502923976608187,
+        "word_recall": 0.2830188679245283,
+        "gold_signs": 513,
+        "pred_signs": 458,
+        "sign_matches": 332,
+        "gold_nums": 171,
+        "num_matches": 77,
+        "gold_words": 159,
+        "word_hits": 45
+       },
+       "chance": {
+        "sign_recall": 0.11040619592980143,
+        "sign_precision": 0.12720713878868425,
+        "sign_error_rate": 1.0644310785202273,
+        "numeral_recall": 0.1023987619293268,
+        "word_recall": 0.020861555134109998,
+        "gold_signs": 12137,
+        "pred_signs": 10534,
+        "sign_matches": 1340,
+        "gold_nums": 3877,
+        "num_matches": 397,
+        "gold_words": 3691,
+        "word_hits": 77
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8041431261770244,
+        "sign_precision": 0.8164435946462715,
+        "sign_error_rate": 0.23540489642184556,
+        "numeral_recall": 0.5672514619883041,
+        "word_recall": 0.4171779141104294,
+        "gold_signs": 531,
+        "pred_signs": 523,
+        "sign_matches": 427,
+        "gold_nums": 171,
+        "num_matches": 97,
+        "gold_words": 163,
+        "word_hits": 68
+       },
+       "chance": {
+        "sign_recall": 0.11462108082558689,
+        "sign_precision": 0.12095768559314989,
+        "sign_error_rate": 1.1073735623129037,
+        "numeral_recall": 0.0965279487810884,
+        "word_recall": 0.021750388399792854,
+        "gold_signs": 12694,
+        "pred_signs": 12029,
+        "sign_matches": 1455,
+        "gold_nums": 4061,
+        "num_matches": 392,
+        "gold_words": 3862,
+        "word_hits": 84
+       }
+      }
+     },
+     "gold_boxes": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.7056530214424951,
+        "sign_precision": 0.7342799188640974,
+        "sign_error_rate": 0.34502923976608185,
+        "numeral_recall": 0.6900584795321637,
+        "word_recall": 0.27672955974842767,
+        "gold_signs": 513,
+        "pred_signs": 493,
+        "sign_matches": 362,
+        "gold_nums": 171,
+        "num_matches": 118,
+        "gold_words": 159,
+        "word_hits": 44
+       },
+       "chance": {
+        "sign_recall": 0.11073576666392024,
+        "sign_precision": 0.11852897080871329,
+        "sign_error_rate": 1.0938452665403313,
+        "numeral_recall": 0.1142636058808357,
+        "word_recall": 0.0135464643727987,
+        "gold_signs": 12137,
+        "pred_signs": 11339,
+        "sign_matches": 1344,
+        "gold_nums": 3877,
+        "num_matches": 443,
+        "gold_words": 3691,
+        "word_hits": 50
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8267419962335216,
+        "sign_precision": 0.8409961685823755,
+        "sign_error_rate": 0.2128060263653484,
+        "numeral_recall": 0.7953216374269005,
+        "word_recall": 0.4294478527607362,
+        "gold_signs": 531,
+        "pred_signs": 522,
+        "sign_matches": 439,
+        "gold_nums": 171,
+        "num_matches": 136,
+        "gold_words": 163,
+        "word_hits": 70
+       },
+       "chance": {
+        "sign_recall": 0.1132030880731054,
+        "sign_precision": 0.11969015492253873,
+        "sign_error_rate": 1.112809201197416,
+        "numeral_recall": 0.11893622260526963,
+        "word_recall": 0.018643190056965304,
+        "gold_signs": 12694,
+        "pred_signs": 12006,
+        "sign_matches": 1437,
+        "gold_nums": 4061,
+        "num_matches": 483,
+        "gold_words": 3862,
+        "word_hits": 72
+       }
+      }
+     },
+     "gold_boxes+lm": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.7153996101364523,
+        "sign_precision": 0.7661795407098121,
+        "sign_error_rate": 0.32943469785575047,
+        "numeral_recall": 0.7134502923976608,
+        "word_recall": 0.3270440251572327,
+        "gold_signs": 513,
+        "pred_signs": 479,
+        "sign_matches": 367,
+        "gold_nums": 171,
+        "num_matches": 122,
+        "gold_words": 159,
+        "word_hits": 52
+       },
+       "chance": {
+        "sign_recall": 0.11073576666392024,
+        "sign_precision": 0.12199328310792412,
+        "sign_error_rate": 1.0810744005932273,
+        "numeral_recall": 0.1299974206860975,
+        "word_recall": 0.0197778379842861,
+        "gold_signs": 12137,
+        "pred_signs": 11017,
+        "sign_matches": 1344,
+        "gold_nums": 3877,
+        "num_matches": 504,
+        "gold_words": 3691,
+        "word_hits": 73
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8192090395480226,
+        "sign_precision": 0.8365384615384616,
+        "sign_error_rate": 0.21657250470809794,
+        "numeral_recall": 0.8011695906432749,
+        "word_recall": 0.43558282208588955,
+        "gold_signs": 531,
+        "pred_signs": 520,
+        "sign_matches": 435,
+        "gold_nums": 171,
+        "num_matches": 137,
+        "gold_words": 163,
+        "word_hits": 71
+       },
+       "chance": {
+        "sign_recall": 0.11533007720182764,
+        "sign_precision": 0.12240802675585284,
+        "sign_error_rate": 1.1079250039388688,
+        "numeral_recall": 0.11942871213986703,
+        "word_recall": 0.024080787156913516,
+        "gold_signs": 12694,
+        "pred_signs": 11960,
+        "sign_matches": 1464,
+        "gold_nums": 4061,
+        "num_matches": 485,
+        "gold_words": 3862,
+        "word_hits": 93
+       }
+      }
+     },
+     "gold_boxes+lm+wb": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.7153996101364523,
+        "sign_precision": 0.7661795407098121,
+        "sign_error_rate": 0.32943469785575047,
+        "numeral_recall": 0.7134502923976608,
+        "word_recall": 0.3333333333333333,
+        "gold_signs": 513,
+        "pred_signs": 479,
+        "sign_matches": 367,
+        "gold_nums": 171,
+        "num_matches": 122,
+        "gold_words": 159,
+        "word_hits": 53
+       },
+       "chance": {
+        "sign_recall": 0.11073576666392024,
+        "sign_precision": 0.12199328310792412,
+        "sign_error_rate": 1.0810744005932273,
+        "numeral_recall": 0.1299974206860975,
+        "word_recall": 0.02031969655919805,
+        "gold_signs": 12137,
+        "pred_signs": 11017,
+        "sign_matches": 1344,
+        "gold_nums": 3877,
+        "num_matches": 504,
+        "gold_words": 3691,
+        "word_hits": 75
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8192090395480226,
+        "sign_precision": 0.8365384615384616,
+        "sign_error_rate": 0.21657250470809794,
+        "numeral_recall": 0.8011695906432749,
+        "word_recall": 0.4539877300613497,
+        "gold_signs": 531,
+        "pred_signs": 520,
+        "sign_matches": 435,
+        "gold_nums": 171,
+        "num_matches": 137,
+        "gold_words": 163,
+        "word_hits": 74
+       },
+       "chance": {
+        "sign_recall": 0.11533007720182764,
+        "sign_precision": 0.12240802675585284,
+        "sign_error_rate": 1.1079250039388688,
+        "numeral_recall": 0.11942871213986703,
+        "word_recall": 0.024857586742620404,
+        "gold_signs": 12694,
+        "pred_signs": 11960,
+        "sign_matches": 1464,
+        "gold_nums": 4061,
+        "num_matches": 485,
+        "gold_words": 3862,
+        "word_hits": 96
+       }
+      }
+     }
+    },
+    "current": {
+     "detected": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.645224171539961,
+        "sign_precision": 0.6939203354297694,
+        "sign_error_rate": 0.40545808966861596,
+        "numeral_recall": 0.43859649122807015,
+        "word_recall": 0.18867924528301888,
+        "gold_signs": 513,
+        "pred_signs": 477,
+        "sign_matches": 331,
+        "gold_nums": 171,
+        "num_matches": 75,
+        "gold_words": 159,
+        "word_hits": 30
+       },
+       "chance": {
+        "sign_recall": 0.10991183982862322,
+        "sign_precision": 0.12159329140461216,
+        "sign_error_rate": 1.0785202274038066,
+        "numeral_recall": 0.09724013412432293,
+        "word_recall": 0.0135464643727987,
+        "gold_signs": 12137,
+        "pred_signs": 10971,
+        "sign_matches": 1334,
+        "gold_nums": 3877,
+        "num_matches": 377,
+        "gold_words": 3691,
+        "word_hits": 50
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8135593220338984,
+        "sign_precision": 0.8260038240917782,
+        "sign_error_rate": 0.23540489642184556,
+        "numeral_recall": 0.5672514619883041,
+        "word_recall": 0.3558282208588957,
+        "gold_signs": 531,
+        "pred_signs": 523,
+        "sign_matches": 432,
+        "gold_nums": 171,
+        "num_matches": 97,
+        "gold_words": 163,
+        "word_hits": 58
+       },
+       "chance": {
+        "sign_recall": 0.1124153143217268,
+        "sign_precision": 0.11862997755424391,
+        "sign_error_rate": 1.107688671813455,
+        "numeral_recall": 0.09529672494459493,
+        "word_recall": 0.017348524080787155,
+        "gold_signs": 12694,
+        "pred_signs": 12029,
+        "sign_matches": 1427,
+        "gold_nums": 4061,
+        "num_matches": 387,
+        "gold_words": 3862,
+        "word_hits": 67
+       }
+      }
+     },
+     "detected+lm": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.6471734892787524,
+        "sign_precision": 0.7248908296943232,
+        "sign_error_rate": 0.3820662768031189,
+        "numeral_recall": 0.4502923976608187,
+        "word_recall": 0.24528301886792453,
+        "gold_signs": 513,
+        "pred_signs": 458,
+        "sign_matches": 332,
+        "gold_nums": 171,
+        "num_matches": 77,
+        "gold_words": 159,
+        "word_hits": 39
+       },
+       "chance": {
+        "sign_recall": 0.11040619592980143,
+        "sign_precision": 0.12720713878868425,
+        "sign_error_rate": 1.0644310785202273,
+        "numeral_recall": 0.1023987619293268,
+        "word_recall": 0.02031969655919805,
+        "gold_signs": 12137,
+        "pred_signs": 10534,
+        "sign_matches": 1340,
+        "gold_nums": 3877,
+        "num_matches": 397,
+        "gold_words": 3691,
+        "word_hits": 75
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8041431261770244,
+        "sign_precision": 0.8164435946462715,
+        "sign_error_rate": 0.23540489642184556,
+        "numeral_recall": 0.5672514619883041,
+        "word_recall": 0.3374233128834356,
+        "gold_signs": 531,
+        "pred_signs": 523,
+        "sign_matches": 427,
+        "gold_nums": 171,
+        "num_matches": 97,
+        "gold_words": 163,
+        "word_hits": 55
+       },
+       "chance": {
+        "sign_recall": 0.11462108082558689,
+        "sign_precision": 0.12095768559314989,
+        "sign_error_rate": 1.1073735623129037,
+        "numeral_recall": 0.0965279487810884,
+        "word_recall": 0.019419989642672192,
+        "gold_signs": 12694,
+        "pred_signs": 12029,
+        "sign_matches": 1455,
+        "gold_nums": 4061,
+        "num_matches": 392,
+        "gold_words": 3862,
+        "word_hits": 75
+       }
+      }
+     },
+     "detected+lm+wb": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.6471734892787524,
+        "sign_precision": 0.7248908296943232,
+        "sign_error_rate": 0.3820662768031189,
+        "numeral_recall": 0.4502923976608187,
+        "word_recall": 0.2830188679245283,
+        "gold_signs": 513,
+        "pred_signs": 458,
+        "sign_matches": 332,
+        "gold_nums": 171,
+        "num_matches": 77,
+        "gold_words": 159,
+        "word_hits": 45
+       },
+       "chance": {
+        "sign_recall": 0.11040619592980143,
+        "sign_precision": 0.12720713878868425,
+        "sign_error_rate": 1.0644310785202273,
+        "numeral_recall": 0.1023987619293268,
+        "word_recall": 0.020861555134109998,
+        "gold_signs": 12137,
+        "pred_signs": 10534,
+        "sign_matches": 1340,
+        "gold_nums": 3877,
+        "num_matches": 397,
+        "gold_words": 3691,
+        "word_hits": 77
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8041431261770244,
+        "sign_precision": 0.8164435946462715,
+        "sign_error_rate": 0.23540489642184556,
+        "numeral_recall": 0.5672514619883041,
+        "word_recall": 0.4171779141104294,
+        "gold_signs": 531,
+        "pred_signs": 523,
+        "sign_matches": 427,
+        "gold_nums": 171,
+        "num_matches": 97,
+        "gold_words": 163,
+        "word_hits": 68
+       },
+       "chance": {
+        "sign_recall": 0.11462108082558689,
+        "sign_precision": 0.12095768559314989,
+        "sign_error_rate": 1.1073735623129037,
+        "numeral_recall": 0.0965279487810884,
+        "word_recall": 0.021750388399792854,
+        "gold_signs": 12694,
+        "pred_signs": 12029,
+        "sign_matches": 1455,
+        "gold_nums": 4061,
+        "num_matches": 392,
+        "gold_words": 3862,
+        "word_hits": 84
+       }
+      }
+     },
+     "gold_boxes": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.7056530214424951,
+        "sign_precision": 0.7342799188640974,
+        "sign_error_rate": 0.34502923976608185,
+        "numeral_recall": 0.6900584795321637,
+        "word_recall": 0.27672955974842767,
+        "gold_signs": 513,
+        "pred_signs": 493,
+        "sign_matches": 362,
+        "gold_nums": 171,
+        "num_matches": 118,
+        "gold_words": 159,
+        "word_hits": 44
+       },
+       "chance": {
+        "sign_recall": 0.11073576666392024,
+        "sign_precision": 0.11852897080871329,
+        "sign_error_rate": 1.0938452665403313,
+        "numeral_recall": 0.1142636058808357,
+        "word_recall": 0.0135464643727987,
+        "gold_signs": 12137,
+        "pred_signs": 11339,
+        "sign_matches": 1344,
+        "gold_nums": 3877,
+        "num_matches": 443,
+        "gold_words": 3691,
+        "word_hits": 50
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8267419962335216,
+        "sign_precision": 0.8409961685823755,
+        "sign_error_rate": 0.2128060263653484,
+        "numeral_recall": 0.7953216374269005,
+        "word_recall": 0.4294478527607362,
+        "gold_signs": 531,
+        "pred_signs": 522,
+        "sign_matches": 439,
+        "gold_nums": 171,
+        "num_matches": 136,
+        "gold_words": 163,
+        "word_hits": 70
+       },
+       "chance": {
+        "sign_recall": 0.1132030880731054,
+        "sign_precision": 0.11969015492253873,
+        "sign_error_rate": 1.112809201197416,
+        "numeral_recall": 0.11893622260526963,
+        "word_recall": 0.018643190056965304,
+        "gold_signs": 12694,
+        "pred_signs": 12006,
+        "sign_matches": 1437,
+        "gold_nums": 4061,
+        "num_matches": 483,
+        "gold_words": 3862,
+        "word_hits": 72
+       }
+      }
+     },
+     "gold_boxes+lm": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.7153996101364523,
+        "sign_precision": 0.7661795407098121,
+        "sign_error_rate": 0.32943469785575047,
+        "numeral_recall": 0.7134502923976608,
+        "word_recall": 0.3270440251572327,
+        "gold_signs": 513,
+        "pred_signs": 479,
+        "sign_matches": 367,
+        "gold_nums": 171,
+        "num_matches": 122,
+        "gold_words": 159,
+        "word_hits": 52
+       },
+       "chance": {
+        "sign_recall": 0.11073576666392024,
+        "sign_precision": 0.12199328310792412,
+        "sign_error_rate": 1.0810744005932273,
+        "numeral_recall": 0.1299974206860975,
+        "word_recall": 0.0197778379842861,
+        "gold_signs": 12137,
+        "pred_signs": 11017,
+        "sign_matches": 1344,
+        "gold_nums": 3877,
+        "num_matches": 504,
+        "gold_words": 3691,
+        "word_hits": 73
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8192090395480226,
+        "sign_precision": 0.8365384615384616,
+        "sign_error_rate": 0.21657250470809794,
+        "numeral_recall": 0.8011695906432749,
+        "word_recall": 0.43558282208588955,
+        "gold_signs": 531,
+        "pred_signs": 520,
+        "sign_matches": 435,
+        "gold_nums": 171,
+        "num_matches": 137,
+        "gold_words": 163,
+        "word_hits": 71
+       },
+       "chance": {
+        "sign_recall": 0.11533007720182764,
+        "sign_precision": 0.12240802675585284,
+        "sign_error_rate": 1.1079250039388688,
+        "numeral_recall": 0.11942871213986703,
+        "word_recall": 0.024080787156913516,
+        "gold_signs": 12694,
+        "pred_signs": 11960,
+        "sign_matches": 1464,
+        "gold_nums": 4061,
+        "num_matches": 485,
+        "gold_words": 3862,
+        "word_hits": 93
+       }
+      }
+     },
+     "gold_boxes+lm+wb": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.7153996101364523,
+        "sign_precision": 0.7661795407098121,
+        "sign_error_rate": 0.32943469785575047,
+        "numeral_recall": 0.7134502923976608,
+        "word_recall": 0.3333333333333333,
+        "gold_signs": 513,
+        "pred_signs": 479,
+        "sign_matches": 367,
+        "gold_nums": 171,
+        "num_matches": 122,
+        "gold_words": 159,
+        "word_hits": 53
+       },
+       "chance": {
+        "sign_recall": 0.11073576666392024,
+        "sign_precision": 0.12199328310792412,
+        "sign_error_rate": 1.0810744005932273,
+        "numeral_recall": 0.1299974206860975,
+        "word_recall": 0.02031969655919805,
+        "gold_signs": 12137,
+        "pred_signs": 11017,
+        "sign_matches": 1344,
+        "gold_nums": 3877,
+        "num_matches": 504,
+        "gold_words": 3691,
+        "word_hits": 75
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8192090395480226,
+        "sign_precision": 0.8365384615384616,
+        "sign_error_rate": 0.21657250470809794,
+        "numeral_recall": 0.8011695906432749,
+        "word_recall": 0.4539877300613497,
+        "gold_signs": 531,
+        "pred_signs": 520,
+        "sign_matches": 435,
+        "gold_nums": 171,
+        "num_matches": 137,
+        "gold_words": 163,
+        "word_hits": 74
+       },
+       "chance": {
+        "sign_recall": 0.11533007720182764,
+        "sign_precision": 0.12240802675585284,
+        "sign_error_rate": 1.1079250039388688,
+        "numeral_recall": 0.11942871213986703,
+        "word_recall": 0.024857586742620404,
+        "gold_signs": 12694,
+        "pred_signs": 11960,
+        "sign_matches": 1464,
+        "gold_nums": 4061,
+        "num_matches": 485,
+        "gold_words": 3862,
+        "word_hits": 96
+       }
+      }
+     }
+    }
+   },
+   "v1+v2": {
+    "baseline": {
+     "detected": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.6081871345029239,
+        "sign_precision": 0.6446280991735537,
+        "sign_error_rate": 0.45614035087719296,
+        "numeral_recall": 0.4093567251461988,
+        "word_recall": 0.17365269461077845,
+        "gold_signs": 513,
+        "pred_signs": 484,
+        "sign_matches": 312,
+        "gold_nums": 171,
+        "num_matches": 70,
+        "gold_words": 167,
+        "word_hits": 29
+       },
+       "chance": {
+        "sign_recall": 0.10839073782056602,
+        "sign_precision": 0.11731943945382681,
+        "sign_error_rate": 1.0960245663540542,
+        "numeral_recall": 0.10207745575788664,
+        "word_recall": 0.009587976159626846,
+        "gold_signs": 12049,
+        "pred_signs": 11132,
+        "sign_matches": 1306,
+        "gold_nums": 3899,
+        "num_matches": 398,
+        "gold_words": 3859,
+        "word_hits": 37
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8007590132827325,
+        "sign_precision": 0.8115384615384615,
+        "sign_error_rate": 0.2523719165085389,
+        "numeral_recall": 0.5465116279069767,
+        "word_recall": 0.3235294117647059,
+        "gold_signs": 527,
+        "pred_signs": 520,
+        "sign_matches": 422,
+        "gold_nums": 172,
+        "num_matches": 94,
+        "gold_words": 170,
+        "word_hits": 55
+       },
+       "chance": {
+        "sign_recall": 0.1126447723306362,
+        "sign_precision": 0.11872909698996656,
+        "sign_error_rate": 1.1097889893701411,
+        "numeral_recall": 0.09576291942199364,
+        "word_recall": 0.016093092349591484,
+        "gold_signs": 12606,
+        "pred_signs": 11960,
+        "sign_matches": 1420,
+        "gold_nums": 4083,
+        "num_matches": 391,
+        "gold_words": 4039,
+        "word_hits": 65
+       }
+      }
+     },
+     "detected+lm": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.6140350877192983,
+        "sign_precision": 0.6589958158995816,
+        "sign_error_rate": 0.442495126705653,
+        "numeral_recall": 0.40350877192982454,
+        "word_recall": 0.19760479041916168,
+        "gold_signs": 513,
+        "pred_signs": 478,
+        "sign_matches": 315,
+        "gold_nums": 171,
+        "num_matches": 69,
+        "gold_words": 167,
+        "word_hits": 33
+       },
+       "chance": {
+        "sign_recall": 0.11121254875923313,
+        "sign_precision": 0.12188466436237948,
+        "sign_error_rate": 1.0878911112955432,
+        "numeral_recall": 0.10310335983585535,
+        "word_recall": 0.012697590049235553,
+        "gold_signs": 12049,
+        "pred_signs": 10994,
+        "sign_matches": 1340,
+        "gold_nums": 3899,
+        "num_matches": 402,
+        "gold_words": 3859,
+        "word_hits": 49
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8026565464895635,
+        "sign_precision": 0.8072519083969466,
+        "sign_error_rate": 0.2504743833017078,
+        "numeral_recall": 0.5465116279069767,
+        "word_recall": 0.32941176470588235,
+        "gold_signs": 527,
+        "pred_signs": 524,
+        "sign_matches": 423,
+        "gold_nums": 172,
+        "num_matches": 94,
+        "gold_words": 170,
+        "word_hits": 56
+       },
+       "chance": {
+        "sign_recall": 0.11462795494209106,
+        "sign_precision": 0.11989711251244607,
+        "sign_error_rate": 1.1148659368554656,
+        "numeral_recall": 0.09723242713690913,
+        "word_recall": 0.016340678385739046,
+        "gold_signs": 12606,
+        "pred_signs": 12052,
+        "sign_matches": 1445,
+        "gold_nums": 4083,
+        "num_matches": 397,
+        "gold_words": 4039,
+        "word_hits": 66
+       }
+      }
+     },
+     "detected+lm+wb": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.6140350877192983,
+        "sign_precision": 0.6589958158995816,
+        "sign_error_rate": 0.442495126705653,
+        "numeral_recall": 0.40350877192982454,
+        "word_recall": 0.20958083832335328,
+        "gold_signs": 513,
+        "pred_signs": 478,
+        "sign_matches": 315,
+        "gold_nums": 171,
+        "num_matches": 69,
+        "gold_words": 167,
+        "word_hits": 35
+       },
+       "chance": {
+        "sign_recall": 0.11121254875923313,
+        "sign_precision": 0.12188466436237948,
+        "sign_error_rate": 1.0878911112955432,
+        "numeral_recall": 0.10310335983585535,
+        "word_recall": 0.012697590049235553,
+        "gold_signs": 12049,
+        "pred_signs": 10994,
+        "sign_matches": 1340,
+        "gold_nums": 3899,
+        "num_matches": 402,
+        "gold_words": 3859,
+        "word_hits": 49
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8026565464895635,
+        "sign_precision": 0.8072519083969466,
+        "sign_error_rate": 0.2504743833017078,
+        "numeral_recall": 0.5465116279069767,
+        "word_recall": 0.4,
+        "gold_signs": 527,
+        "pred_signs": 524,
+        "sign_matches": 423,
+        "gold_nums": 172,
+        "num_matches": 94,
+        "gold_words": 170,
+        "word_hits": 68
+       },
+       "chance": {
+        "sign_recall": 0.11462795494209106,
+        "sign_precision": 0.11989711251244607,
+        "sign_error_rate": 1.1148659368554656,
+        "numeral_recall": 0.09723242713690913,
+        "word_recall": 0.019064124783362217,
+        "gold_signs": 12606,
+        "pred_signs": 12052,
+        "sign_matches": 1445,
+        "gold_nums": 4083,
+        "num_matches": 397,
+        "gold_words": 4039,
+        "word_hits": 77
+       }
+      }
+     },
+     "gold_boxes": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.6432748538011696,
+        "sign_precision": 0.6626506024096386,
+        "sign_error_rate": 0.4191033138401559,
+        "numeral_recall": 0.6491228070175439,
+        "word_recall": 0.23353293413173654,
+        "gold_signs": 513,
+        "pred_signs": 498,
+        "sign_matches": 330,
+        "gold_nums": 171,
+        "num_matches": 111,
+        "gold_words": 167,
+        "word_hits": 39
+       },
+       "chance": {
+        "sign_recall": 0.11245746534982157,
+        "sign_precision": 0.11829928409289331,
+        "sign_error_rate": 1.1096356544111545,
+        "numeral_recall": 0.12362144139522954,
+        "word_recall": 0.01762114537444934,
+        "gold_signs": 12049,
+        "pred_signs": 11454,
+        "sign_matches": 1355,
+        "gold_nums": 3899,
+        "num_matches": 482,
+        "gold_words": 3859,
+        "word_hits": 68
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8064516129032258,
+        "sign_precision": 0.8236434108527132,
+        "sign_error_rate": 0.22580645161290322,
+        "numeral_recall": 0.7906976744186046,
+        "word_recall": 0.4117647058823529,
+        "gold_signs": 527,
+        "pred_signs": 516,
+        "sign_matches": 425,
+        "gold_nums": 172,
+        "num_matches": 136,
+        "gold_words": 170,
+        "word_hits": 70
+       },
+       "chance": {
+        "sign_recall": 0.1155798825955894,
+        "sign_precision": 0.12276710481968318,
+        "sign_error_rate": 1.1091543709344756,
+        "numeral_recall": 0.11878520695566985,
+        "word_recall": 0.021787571180985392,
+        "gold_signs": 12606,
+        "pred_signs": 11868,
+        "sign_matches": 1457,
+        "gold_nums": 4083,
+        "num_matches": 485,
+        "gold_words": 4039,
+        "word_hits": 88
+       }
+      }
+     },
+     "gold_boxes+lm": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.6588693957115009,
+        "sign_precision": 0.6828282828282828,
+        "sign_error_rate": 0.4015594541910331,
+        "numeral_recall": 0.672514619883041,
+        "word_recall": 0.25748502994011974,
+        "gold_signs": 513,
+        "pred_signs": 495,
+        "sign_matches": 338,
+        "gold_nums": 171,
+        "num_matches": 115,
+        "gold_words": 167,
+        "word_hits": 43
+       },
+       "chance": {
+        "sign_recall": 0.11270644866793925,
+        "sign_precision": 0.11927975406236276,
+        "sign_error_rate": 1.1014192049132707,
+        "numeral_recall": 0.12849448576558092,
+        "word_recall": 0.01865768333765224,
+        "gold_signs": 12049,
+        "pred_signs": 11385,
+        "sign_matches": 1358,
+        "gold_nums": 3899,
+        "num_matches": 501,
+        "gold_words": 3859,
+        "word_hits": 72
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8140417457305503,
+        "sign_precision": 0.8187022900763359,
+        "sign_error_rate": 0.222011385199241,
+        "numeral_recall": 0.7848837209302325,
+        "word_recall": 0.4176470588235294,
+        "gold_signs": 527,
+        "pred_signs": 524,
+        "sign_matches": 429,
+        "gold_nums": 172,
+        "num_matches": 135,
+        "gold_words": 170,
+        "word_hits": 71
+       },
+       "chance": {
+        "sign_recall": 0.11788037442487705,
+        "sign_precision": 0.1232990375041487,
+        "sign_error_rate": 1.1174044105981278,
+        "numeral_recall": 0.11878520695566985,
+        "word_recall": 0.023768259470165882,
+        "gold_signs": 12606,
+        "pred_signs": 12052,
+        "sign_matches": 1486,
+        "gold_nums": 4083,
+        "num_matches": 485,
+        "gold_words": 4039,
+        "word_hits": 96
+       }
+      }
+     },
+     "gold_boxes+lm+wb": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.6588693957115009,
+        "sign_precision": 0.6828282828282828,
+        "sign_error_rate": 0.4015594541910331,
+        "numeral_recall": 0.672514619883041,
+        "word_recall": 0.2754491017964072,
+        "gold_signs": 513,
+        "pred_signs": 495,
+        "sign_matches": 338,
+        "gold_nums": 171,
+        "num_matches": 115,
+        "gold_words": 167,
+        "word_hits": 46
+       },
+       "chance": {
+        "sign_recall": 0.11270644866793925,
+        "sign_precision": 0.11927975406236276,
+        "sign_error_rate": 1.1014192049132707,
+        "numeral_recall": 0.12849448576558092,
+        "word_recall": 0.019175952319253693,
+        "gold_signs": 12049,
+        "pred_signs": 11385,
+        "sign_matches": 1358,
+        "gold_nums": 3899,
+        "num_matches": 501,
+        "gold_words": 3859,
+        "word_hits": 74
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8140417457305503,
+        "sign_precision": 0.8187022900763359,
+        "sign_error_rate": 0.222011385199241,
+        "numeral_recall": 0.7848837209302325,
+        "word_recall": 0.45294117647058824,
+        "gold_signs": 527,
+        "pred_signs": 524,
+        "sign_matches": 429,
+        "gold_nums": 172,
+        "num_matches": 135,
+        "gold_words": 170,
+        "word_hits": 77
+       },
+       "chance": {
+        "sign_recall": 0.11788037442487705,
+        "sign_precision": 0.1232990375041487,
+        "sign_error_rate": 1.1174044105981278,
+        "numeral_recall": 0.11878520695566985,
+        "word_recall": 0.02500618965090369,
+        "gold_signs": 12606,
+        "pred_signs": 12052,
+        "sign_matches": 1486,
+        "gold_nums": 4083,
+        "num_matches": 485,
+        "gold_words": 4039,
+        "word_hits": 101
+       }
+      }
+     }
+    },
+    "pre_r729": {
+     "detected": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.6081871345029239,
+        "sign_precision": 0.6446280991735537,
+        "sign_error_rate": 0.45614035087719296,
+        "numeral_recall": 0.4093567251461988,
+        "word_recall": 0.1761006289308176,
+        "gold_signs": 513,
+        "pred_signs": 484,
+        "sign_matches": 312,
+        "gold_nums": 171,
+        "num_matches": 70,
+        "gold_words": 159,
+        "word_hits": 28
+       },
+       "chance": {
+        "sign_recall": 0.10752245200626184,
+        "sign_precision": 0.1172296083363277,
+        "sign_error_rate": 1.0900552030979649,
+        "numeral_recall": 0.10033531080732525,
+        "word_recall": 0.008940666486047142,
+        "gold_signs": 12137,
+        "pred_signs": 11132,
+        "sign_matches": 1305,
+        "gold_nums": 3877,
+        "num_matches": 389,
+        "gold_words": 3691,
+        "word_hits": 33
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.800376647834275,
+        "sign_precision": 0.8173076923076923,
+        "sign_error_rate": 0.24670433145009416,
+        "numeral_recall": 0.5497076023391813,
+        "word_recall": 0.31901840490797545,
+        "gold_signs": 531,
+        "pred_signs": 520,
+        "sign_matches": 425,
+        "gold_nums": 171,
+        "num_matches": 94,
+        "gold_words": 163,
+        "word_hits": 52
+       },
+       "chance": {
+        "sign_recall": 0.11107609894438317,
+        "sign_precision": 0.11789297658862877,
+        "sign_error_rate": 1.104458799432803,
+        "numeral_recall": 0.09406550110810145,
+        "word_recall": 0.01579492490937338,
+        "gold_signs": 12694,
+        "pred_signs": 11960,
+        "sign_matches": 1410,
+        "gold_nums": 4061,
+        "num_matches": 382,
+        "gold_words": 3862,
+        "word_hits": 61
+       }
+      }
+     },
+     "detected+lm": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.6140350877192983,
+        "sign_precision": 0.6589958158995816,
+        "sign_error_rate": 0.442495126705653,
+        "numeral_recall": 0.40350877192982454,
+        "word_recall": 0.1949685534591195,
+        "gold_signs": 513,
+        "pred_signs": 478,
+        "sign_matches": 315,
+        "gold_nums": 171,
+        "num_matches": 69,
+        "gold_words": 159,
+        "word_hits": 31
+       },
+       "chance": {
+        "sign_recall": 0.11024141056274203,
+        "sign_precision": 0.1217027469528834,
+        "sign_error_rate": 1.0822278981626432,
+        "numeral_recall": 0.10110910497807583,
+        "word_recall": 0.01219181793551883,
+        "gold_signs": 12137,
+        "pred_signs": 10994,
+        "sign_matches": 1338,
+        "gold_nums": 3877,
+        "num_matches": 392,
+        "gold_words": 3691,
+        "word_hits": 45
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8060263653483992,
+        "sign_precision": 0.816793893129771,
+        "sign_error_rate": 0.24293785310734464,
+        "numeral_recall": 0.5497076023391813,
+        "word_recall": 0.32515337423312884,
+        "gold_signs": 531,
+        "pred_signs": 524,
+        "sign_matches": 428,
+        "gold_nums": 171,
+        "num_matches": 94,
+        "gold_words": 163,
+        "word_hits": 53
+       },
+       "chance": {
+        "sign_recall": 0.11312431069796755,
+        "sign_precision": 0.1191503484898772,
+        "sign_error_rate": 1.109579328816764,
+        "numeral_recall": 0.09554296971189362,
+        "word_recall": 0.01605385810460901,
+        "gold_signs": 12694,
+        "pred_signs": 12052,
+        "sign_matches": 1436,
+        "gold_nums": 4061,
+        "num_matches": 388,
+        "gold_words": 3862,
+        "word_hits": 62
+       }
+      }
+     },
+     "detected+lm+wb": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.6140350877192983,
+        "sign_precision": 0.6589958158995816,
+        "sign_error_rate": 0.442495126705653,
+        "numeral_recall": 0.40350877192982454,
+        "word_recall": 0.2138364779874214,
+        "gold_signs": 513,
+        "pred_signs": 478,
+        "sign_matches": 315,
+        "gold_nums": 171,
+        "num_matches": 69,
+        "gold_words": 159,
+        "word_hits": 34
+       },
+       "chance": {
+        "sign_recall": 0.11024141056274203,
+        "sign_precision": 0.1217027469528834,
+        "sign_error_rate": 1.0822278981626432,
+        "numeral_recall": 0.10110910497807583,
+        "word_recall": 0.01219181793551883,
+        "gold_signs": 12137,
+        "pred_signs": 10994,
+        "sign_matches": 1338,
+        "gold_nums": 3877,
+        "num_matches": 392,
+        "gold_words": 3691,
+        "word_hits": 45
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8060263653483992,
+        "sign_precision": 0.816793893129771,
+        "sign_error_rate": 0.24293785310734464,
+        "numeral_recall": 0.5497076023391813,
+        "word_recall": 0.4049079754601227,
+        "gold_signs": 531,
+        "pred_signs": 524,
+        "sign_matches": 428,
+        "gold_nums": 171,
+        "num_matches": 94,
+        "gold_words": 163,
+        "word_hits": 66
+       },
+       "chance": {
+        "sign_recall": 0.11312431069796755,
+        "sign_precision": 0.1191503484898772,
+        "sign_error_rate": 1.109579328816764,
+        "numeral_recall": 0.09554296971189362,
+        "word_recall": 0.018125323666494046,
+        "gold_signs": 12694,
+        "pred_signs": 12052,
+        "sign_matches": 1436,
+        "gold_nums": 4061,
+        "num_matches": 388,
+        "gold_words": 3862,
+        "word_hits": 70
+       }
+      }
+     },
+     "gold_boxes": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.6432748538011696,
+        "sign_precision": 0.6626506024096386,
+        "sign_error_rate": 0.4191033138401559,
+        "numeral_recall": 0.6491228070175439,
+        "word_recall": 0.23270440251572327,
+        "gold_signs": 513,
+        "pred_signs": 498,
+        "sign_matches": 330,
+        "gold_nums": 171,
+        "num_matches": 111,
+        "gold_words": 159,
+        "word_hits": 37
+       },
+       "chance": {
+        "sign_recall": 0.11147730081568756,
+        "sign_precision": 0.11812467260345731,
+        "sign_error_rate": 1.1035676031968362,
+        "numeral_recall": 0.12148568480784111,
+        "word_recall": 0.01679761582227039,
+        "gold_signs": 12137,
+        "pred_signs": 11454,
+        "sign_matches": 1353,
+        "gold_nums": 3877,
+        "num_matches": 471,
+        "gold_words": 3691,
+        "word_hits": 62
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8060263653483992,
+        "sign_precision": 0.8294573643410853,
+        "sign_error_rate": 0.224105461393597,
+        "numeral_recall": 0.7953216374269005,
+        "word_recall": 0.4171779141104294,
+        "gold_signs": 531,
+        "pred_signs": 516,
+        "sign_matches": 428,
+        "gold_nums": 171,
+        "num_matches": 136,
+        "gold_words": 163,
+        "word_hits": 68
+       },
+       "chance": {
+        "sign_recall": 0.11414841657475973,
+        "sign_precision": 0.12209302325581395,
+        "sign_error_rate": 1.1037498030565622,
+        "numeral_recall": 0.11745875400147747,
+        "word_recall": 0.020714655618850338,
+        "gold_signs": 12694,
+        "pred_signs": 11868,
+        "sign_matches": 1449,
+        "gold_nums": 4061,
+        "num_matches": 477,
+        "gold_words": 3862,
+        "word_hits": 80
+       }
+      }
+     },
+     "gold_boxes+lm": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.6588693957115009,
+        "sign_precision": 0.6828282828282828,
+        "sign_error_rate": 0.4015594541910331,
+        "numeral_recall": 0.672514619883041,
+        "word_recall": 0.2578616352201258,
+        "gold_signs": 513,
+        "pred_signs": 495,
+        "sign_matches": 338,
+        "gold_nums": 171,
+        "num_matches": 115,
+        "gold_words": 159,
+        "word_hits": 41
+       },
+       "chance": {
+        "sign_recall": 0.11139490813215787,
+        "sign_precision": 0.11875274483970136,
+        "sign_error_rate": 1.0954107275273957,
+        "numeral_recall": 0.1263863812225948,
+        "word_recall": 0.017610403684638308,
+        "gold_signs": 12137,
+        "pred_signs": 11385,
+        "sign_matches": 1352,
+        "gold_nums": 3877,
+        "num_matches": 490,
+        "gold_words": 3691,
+        "word_hits": 65
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8135593220338984,
+        "sign_precision": 0.8244274809160306,
+        "sign_error_rate": 0.22033898305084745,
+        "numeral_recall": 0.7894736842105263,
+        "word_recall": 0.4233128834355828,
+        "gold_signs": 531,
+        "pred_signs": 524,
+        "sign_matches": 432,
+        "gold_nums": 171,
+        "num_matches": 135,
+        "gold_words": 163,
+        "word_hits": 69
+       },
+       "chance": {
+        "sign_recall": 0.11643296045375769,
+        "sign_precision": 0.12263524726186525,
+        "sign_error_rate": 1.1120214274460376,
+        "numeral_recall": 0.11745875400147747,
+        "word_recall": 0.02278612118073537,
+        "gold_signs": 12694,
+        "pred_signs": 12052,
+        "sign_matches": 1478,
+        "gold_nums": 4061,
+        "num_matches": 477,
+        "gold_words": 3862,
+        "word_hits": 88
+       }
+      }
+     },
+     "gold_boxes+lm+wb": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.6588693957115009,
+        "sign_precision": 0.6828282828282828,
+        "sign_error_rate": 0.4015594541910331,
+        "numeral_recall": 0.672514619883041,
+        "word_recall": 0.27672955974842767,
+        "gold_signs": 513,
+        "pred_signs": 495,
+        "sign_matches": 338,
+        "gold_nums": 171,
+        "num_matches": 115,
+        "gold_words": 159,
+        "word_hits": 44
+       },
+       "chance": {
+        "sign_recall": 0.11139490813215787,
+        "sign_precision": 0.11875274483970136,
+        "sign_error_rate": 1.0954107275273957,
+        "numeral_recall": 0.1263863812225948,
+        "word_recall": 0.01815226225955026,
+        "gold_signs": 12137,
+        "pred_signs": 11385,
+        "sign_matches": 1352,
+        "gold_nums": 3877,
+        "num_matches": 490,
+        "gold_words": 3691,
+        "word_hits": 67
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8135593220338984,
+        "sign_precision": 0.8244274809160306,
+        "sign_error_rate": 0.22033898305084745,
+        "numeral_recall": 0.7894736842105263,
+        "word_recall": 0.4662576687116564,
+        "gold_signs": 531,
+        "pred_signs": 524,
+        "sign_matches": 432,
+        "gold_nums": 171,
+        "num_matches": 135,
+        "gold_words": 163,
+        "word_hits": 76
+       },
+       "chance": {
+        "sign_recall": 0.11643296045375769,
+        "sign_precision": 0.12263524726186525,
+        "sign_error_rate": 1.1120214274460376,
+        "numeral_recall": 0.11745875400147747,
+        "word_recall": 0.023821853961677887,
+        "gold_signs": 12694,
+        "pred_signs": 12052,
+        "sign_matches": 1478,
+        "gold_nums": 4061,
+        "num_matches": 477,
+        "gold_words": 3862,
+        "word_hits": 92
+       }
+      }
+     }
+    },
+    "current": {
+     "detected": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.6081871345029239,
+        "sign_precision": 0.6446280991735537,
+        "sign_error_rate": 0.45614035087719296,
+        "numeral_recall": 0.4093567251461988,
+        "word_recall": 0.1761006289308176,
+        "gold_signs": 513,
+        "pred_signs": 484,
+        "sign_matches": 312,
+        "gold_nums": 171,
+        "num_matches": 70,
+        "gold_words": 159,
+        "word_hits": 28
+       },
+       "chance": {
+        "sign_recall": 0.10752245200626184,
+        "sign_precision": 0.1172296083363277,
+        "sign_error_rate": 1.0900552030979649,
+        "numeral_recall": 0.10033531080732525,
+        "word_recall": 0.008940666486047142,
+        "gold_signs": 12137,
+        "pred_signs": 11132,
+        "sign_matches": 1305,
+        "gold_nums": 3877,
+        "num_matches": 389,
+        "gold_words": 3691,
+        "word_hits": 33
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.800376647834275,
+        "sign_precision": 0.8173076923076923,
+        "sign_error_rate": 0.24670433145009416,
+        "numeral_recall": 0.5497076023391813,
+        "word_recall": 0.31901840490797545,
+        "gold_signs": 531,
+        "pred_signs": 520,
+        "sign_matches": 425,
+        "gold_nums": 171,
+        "num_matches": 94,
+        "gold_words": 163,
+        "word_hits": 52
+       },
+       "chance": {
+        "sign_recall": 0.11107609894438317,
+        "sign_precision": 0.11789297658862877,
+        "sign_error_rate": 1.104458799432803,
+        "numeral_recall": 0.09406550110810145,
+        "word_recall": 0.01579492490937338,
+        "gold_signs": 12694,
+        "pred_signs": 11960,
+        "sign_matches": 1410,
+        "gold_nums": 4061,
+        "num_matches": 382,
+        "gold_words": 3862,
+        "word_hits": 61
+       }
+      }
+     },
+     "detected+lm": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.6140350877192983,
+        "sign_precision": 0.6589958158995816,
+        "sign_error_rate": 0.442495126705653,
+        "numeral_recall": 0.40350877192982454,
+        "word_recall": 0.1949685534591195,
+        "gold_signs": 513,
+        "pred_signs": 478,
+        "sign_matches": 315,
+        "gold_nums": 171,
+        "num_matches": 69,
+        "gold_words": 159,
+        "word_hits": 31
+       },
+       "chance": {
+        "sign_recall": 0.11024141056274203,
+        "sign_precision": 0.1217027469528834,
+        "sign_error_rate": 1.0822278981626432,
+        "numeral_recall": 0.10110910497807583,
+        "word_recall": 0.01219181793551883,
+        "gold_signs": 12137,
+        "pred_signs": 10994,
+        "sign_matches": 1338,
+        "gold_nums": 3877,
+        "num_matches": 392,
+        "gold_words": 3691,
+        "word_hits": 45
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8060263653483992,
+        "sign_precision": 0.816793893129771,
+        "sign_error_rate": 0.24293785310734464,
+        "numeral_recall": 0.5497076023391813,
+        "word_recall": 0.32515337423312884,
+        "gold_signs": 531,
+        "pred_signs": 524,
+        "sign_matches": 428,
+        "gold_nums": 171,
+        "num_matches": 94,
+        "gold_words": 163,
+        "word_hits": 53
+       },
+       "chance": {
+        "sign_recall": 0.11312431069796755,
+        "sign_precision": 0.1191503484898772,
+        "sign_error_rate": 1.109579328816764,
+        "numeral_recall": 0.09554296971189362,
+        "word_recall": 0.01605385810460901,
+        "gold_signs": 12694,
+        "pred_signs": 12052,
+        "sign_matches": 1436,
+        "gold_nums": 4061,
+        "num_matches": 388,
+        "gold_words": 3862,
+        "word_hits": 62
+       }
+      }
+     },
+     "detected+lm+wb": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.6140350877192983,
+        "sign_precision": 0.6589958158995816,
+        "sign_error_rate": 0.442495126705653,
+        "numeral_recall": 0.40350877192982454,
+        "word_recall": 0.2138364779874214,
+        "gold_signs": 513,
+        "pred_signs": 478,
+        "sign_matches": 315,
+        "gold_nums": 171,
+        "num_matches": 69,
+        "gold_words": 159,
+        "word_hits": 34
+       },
+       "chance": {
+        "sign_recall": 0.11024141056274203,
+        "sign_precision": 0.1217027469528834,
+        "sign_error_rate": 1.0822278981626432,
+        "numeral_recall": 0.10110910497807583,
+        "word_recall": 0.01219181793551883,
+        "gold_signs": 12137,
+        "pred_signs": 10994,
+        "sign_matches": 1338,
+        "gold_nums": 3877,
+        "num_matches": 392,
+        "gold_words": 3691,
+        "word_hits": 45
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8060263653483992,
+        "sign_precision": 0.816793893129771,
+        "sign_error_rate": 0.24293785310734464,
+        "numeral_recall": 0.5497076023391813,
+        "word_recall": 0.4049079754601227,
+        "gold_signs": 531,
+        "pred_signs": 524,
+        "sign_matches": 428,
+        "gold_nums": 171,
+        "num_matches": 94,
+        "gold_words": 163,
+        "word_hits": 66
+       },
+       "chance": {
+        "sign_recall": 0.11312431069796755,
+        "sign_precision": 0.1191503484898772,
+        "sign_error_rate": 1.109579328816764,
+        "numeral_recall": 0.09554296971189362,
+        "word_recall": 0.018125323666494046,
+        "gold_signs": 12694,
+        "pred_signs": 12052,
+        "sign_matches": 1436,
+        "gold_nums": 4061,
+        "num_matches": 388,
+        "gold_words": 3862,
+        "word_hits": 70
+       }
+      }
+     },
+     "gold_boxes": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.6432748538011696,
+        "sign_precision": 0.6626506024096386,
+        "sign_error_rate": 0.4191033138401559,
+        "numeral_recall": 0.6491228070175439,
+        "word_recall": 0.23270440251572327,
+        "gold_signs": 513,
+        "pred_signs": 498,
+        "sign_matches": 330,
+        "gold_nums": 171,
+        "num_matches": 111,
+        "gold_words": 159,
+        "word_hits": 37
+       },
+       "chance": {
+        "sign_recall": 0.11147730081568756,
+        "sign_precision": 0.11812467260345731,
+        "sign_error_rate": 1.1035676031968362,
+        "numeral_recall": 0.12148568480784111,
+        "word_recall": 0.01679761582227039,
+        "gold_signs": 12137,
+        "pred_signs": 11454,
+        "sign_matches": 1353,
+        "gold_nums": 3877,
+        "num_matches": 471,
+        "gold_words": 3691,
+        "word_hits": 62
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8060263653483992,
+        "sign_precision": 0.8294573643410853,
+        "sign_error_rate": 0.224105461393597,
+        "numeral_recall": 0.7953216374269005,
+        "word_recall": 0.4171779141104294,
+        "gold_signs": 531,
+        "pred_signs": 516,
+        "sign_matches": 428,
+        "gold_nums": 171,
+        "num_matches": 136,
+        "gold_words": 163,
+        "word_hits": 68
+       },
+       "chance": {
+        "sign_recall": 0.11414841657475973,
+        "sign_precision": 0.12209302325581395,
+        "sign_error_rate": 1.1037498030565622,
+        "numeral_recall": 0.11745875400147747,
+        "word_recall": 0.020714655618850338,
+        "gold_signs": 12694,
+        "pred_signs": 11868,
+        "sign_matches": 1449,
+        "gold_nums": 4061,
+        "num_matches": 477,
+        "gold_words": 3862,
+        "word_hits": 80
+       }
+      }
+     },
+     "gold_boxes+lm": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.6588693957115009,
+        "sign_precision": 0.6828282828282828,
+        "sign_error_rate": 0.4015594541910331,
+        "numeral_recall": 0.672514619883041,
+        "word_recall": 0.2578616352201258,
+        "gold_signs": 513,
+        "pred_signs": 495,
+        "sign_matches": 338,
+        "gold_nums": 171,
+        "num_matches": 115,
+        "gold_words": 159,
+        "word_hits": 41
+       },
+       "chance": {
+        "sign_recall": 0.11139490813215787,
+        "sign_precision": 0.11875274483970136,
+        "sign_error_rate": 1.0954107275273957,
+        "numeral_recall": 0.1263863812225948,
+        "word_recall": 0.017610403684638308,
+        "gold_signs": 12137,
+        "pred_signs": 11385,
+        "sign_matches": 1352,
+        "gold_nums": 3877,
+        "num_matches": 490,
+        "gold_words": 3691,
+        "word_hits": 65
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8135593220338984,
+        "sign_precision": 0.8244274809160306,
+        "sign_error_rate": 0.22033898305084745,
+        "numeral_recall": 0.7894736842105263,
+        "word_recall": 0.4233128834355828,
+        "gold_signs": 531,
+        "pred_signs": 524,
+        "sign_matches": 432,
+        "gold_nums": 171,
+        "num_matches": 135,
+        "gold_words": 163,
+        "word_hits": 69
+       },
+       "chance": {
+        "sign_recall": 0.11643296045375769,
+        "sign_precision": 0.12263524726186525,
+        "sign_error_rate": 1.1120214274460376,
+        "numeral_recall": 0.11745875400147747,
+        "word_recall": 0.02278612118073537,
+        "gold_signs": 12694,
+        "pred_signs": 12052,
+        "sign_matches": 1478,
+        "gold_nums": 4061,
+        "num_matches": 477,
+        "gold_words": 3862,
+        "word_hits": 88
+       }
+      }
+     },
+     "gold_boxes+lm+wb": {
+      "photo": {
+       "reader": {
+        "sign_recall": 0.6588693957115009,
+        "sign_precision": 0.6828282828282828,
+        "sign_error_rate": 0.4015594541910331,
+        "numeral_recall": 0.672514619883041,
+        "word_recall": 0.27672955974842767,
+        "gold_signs": 513,
+        "pred_signs": 495,
+        "sign_matches": 338,
+        "gold_nums": 171,
+        "num_matches": 115,
+        "gold_words": 159,
+        "word_hits": 44
+       },
+       "chance": {
+        "sign_recall": 0.11139490813215787,
+        "sign_precision": 0.11875274483970136,
+        "sign_error_rate": 1.0954107275273957,
+        "numeral_recall": 0.1263863812225948,
+        "word_recall": 0.01815226225955026,
+        "gold_signs": 12137,
+        "pred_signs": 11385,
+        "sign_matches": 1352,
+        "gold_nums": 3877,
+        "num_matches": 490,
+        "gold_words": 3691,
+        "word_hits": 67
+       }
+      },
+      "drawing": {
+       "reader": {
+        "sign_recall": 0.8135593220338984,
+        "sign_precision": 0.8244274809160306,
+        "sign_error_rate": 0.22033898305084745,
+        "numeral_recall": 0.7894736842105263,
+        "word_recall": 0.4662576687116564,
+        "gold_signs": 531,
+        "pred_signs": 524,
+        "sign_matches": 432,
+        "gold_nums": 171,
+        "num_matches": 135,
+        "gold_words": 163,
+        "word_hits": 76
+       },
+       "chance": {
+        "sign_recall": 0.11643296045375769,
+        "sign_precision": 0.12263524726186525,
+        "sign_error_rate": 1.1120214274460376,
+        "numeral_recall": 0.11745875400147747,
+        "word_recall": 0.023821853961677887,
+        "gold_signs": 12694,
+        "pred_signs": 12052,
+        "sign_matches": 1478,
+        "gold_nums": 4061,
+        "num_matches": 477,
+        "gold_words": 3862,
+        "word_hits": 92
+       }
+      }
+     }
+    }
+   }
+  },
+  "gold_changed": {}
+ },
+ "consumers": {
+  "found": [
+   "analysis/r710_current_corpus.py",
+   "analysis/r711_current_corpus_reruns.py",
+   "analysis/r712_synopsis_recheck.py",
+   "analysis/r713_inventory_corrections.py",
+   "analysis/r716_current_corpus_r715_adoption.py",
+   "analysis/r717_collation_followup.py",
+   "analysis/r727_davis_syllabotactic_controls.py",
+   "analysis/r728_current_corpus_pr14_adoption.py",
+   "analysis/r728_pr14_errata.py",
+   "analysis/r729_current_corpus_adoption.py",
+   "analysis/r729_open_items_errata.py",
+   "tools/signreader/rescore.py"
+  ],
+  "unclassified": [],
+  "classified_not_found": []
+ },
+ "translated_words_readers": {
+  "lists": {
+   "r711": 17,
+   "r712": 21,
+   "r713": 2,
+   "kuro_kiro": 4,
+   "other": 3
+  },
+  "n_scripts": 46,
+  "scripts": [
+   "analysis/r397_gra_arithmetic_verification.py",
+   "analysis/r458_diachronic_axis.py",
+   "analysis/r459_total_hierarchy_arithmetic.py",
+   "analysis/r476_document_genre_typology.py",
+   "analysis/r478_admin_entry_template.py",
+   "analysis/r479_livestock_gender_subsystem.py",
+   "analysis/r485_predictive_validation.py",
+   "analysis/r489_robustness_audit.py",
+   "analysis/r507_fraction_value_tests.py",
+   "analysis/r520_cross_document_linkage.py",
+   "analysis/r522_calendar_temporal_test.py",
+   "analysis/r525_entry_ordering_conventions.py",
+   "analysis/r527_arithmetic_error_typology.py",
+   "analysis/r528_vowel_harmony_ocp.py",
+   "analysis/r532_number_agreement_test.py",
+   "analysis/r533_archive_flow_reconciliation.py",
+   "analysis/r538_orthographic_standardization.py",
+   "analysis/r547_damage_survivorship_audit.py",
+   "analysis/r552_survivorship_corrected_economy.py",
+   "analysis/r555_khania_tablet_archive.py",
+   "analysis/r558_kiro_debtor_prosopography.py",
+   "analysis/r559_formulaicity_index.py",
+   "analysis/r564_target_309family.py",
+   "analysis/r565_target_815family.py",
+   "analysis/r567_target_whotags.py",
+   "analysis/r572_coverage_v3.py",
+   "analysis/r687_grid_consistency_minimal_pairs.py",
+   "analysis/r689_alternation_series_prediction.py",
+   "analysis/r690_vowel_opposition_signature.py",
+   "analysis/r692_language_typology_probes.py",
+   "analysis/r693_onomastic_formant_transfer.py",
+   "analysis/r694_final_restricted_marker_class.py",
+   "analysis/r695_register_subinventory_collapsed.py",
+   "analysis/r696_onomastic_stem_equations.py",
+   "analysis/r697_bridge_masked_recovery.py",
+   "analysis/r698_document_conditioned_variation.py",
+   "analysis/r699_formant_geography.py",
+   "analysis/r701_formant_transfer_crossfit.py",
+   "analysis/r703_reading_leads_audit.py",
+   "analysis/r704_onomastic_bridge_calibration.py",
+   "analysis/r705_edge_addition_direction.py",
+   "analysis/r706_genre_matched_typology.py",
+   "analysis/r707_genre_matched_vowel_oppositions.py",
+   "analysis/r717_collation_followup.py",
+   "analysis/r727_davis_syllabotactic_controls.py",
+   "tools/signreader/rescore.py"
+  ],
+  "missing": [],
+  "read_translatedWords": {}
+ },
+ "input_hashes": {
+  "before_r729.json": "694d2fa44f844a149da95e9d5cb37b8deed921fe688f3f78bf7a0ec38656bbd6",
+  "manifest": "1a18e95bfcd85808a5d8a1a12b688b7ea7cf07f98d6b0ec89089b3643deb97a3",
+  "r729_module": "f73687180722775484ef992abd5a2b2ea8b129b831a0bca70aec84a1452c58e2"
+ }
+}
