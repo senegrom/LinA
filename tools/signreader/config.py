@@ -31,6 +31,13 @@ def stem(doc: str) -> str:
     return doc[:-1] if re.fullmatch(r".*\d[a-z]", doc) else doc
 
 
+def seed_offset() -> int:
+    """LINA_SEED_OFFSET, added to the seed of every default trainer (train_detector.py, train_classifier.py,
+    train_classifier_v2.py, train_classifier_v3.py, train_boundary.py) to repeat a run with other seeds, e.g. as a noise
+    control. Unset, it is 0 and every trainer seeds exactly as before."""
+    return int(os.environ.get("LINA_SEED_OFFSET", "0"))
+
+
 def work(*parts: str) -> Path:
     p = WORK.joinpath(*parts)
     p.parent.mkdir(parents=True, exist_ok=True)

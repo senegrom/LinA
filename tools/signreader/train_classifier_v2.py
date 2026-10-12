@@ -2,6 +2,7 @@
 fine-tune on Linear A only. Linear B-only classes ('LB:...') are auxiliary targets during pretraining and masked out at
 inference. Model selection on the lineara.xyz val split; the test split (blind-reading documents, all faces; SigLA
 tracings of the same documents are also excluded) is scored once at the end with ground-truth boxes.
+The seed is SEED plus LINA_SEED_OFFSET (config.seed_offset; 0 when unset, recorded in the results when set).
 Outputs: models/cls_v2.pt, results/classifier_v2_results.json.
 """
 import json
@@ -19,7 +20,7 @@ from PIL import Image, ImageOps
 from torch.utils.data import DataLoader, WeightedRandomSampler
 
 from train_classifier import Crops, build_model, SIZE, CTX  # noqa: E402
-from config import WORK  # noqa: E402
+from config import WORK, seed_offset  # noqa: E402
 
 ROOT = WORK
 EPOCHS1 = int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].isdigit() else 18
@@ -123,7 +124,11 @@ def train_stage(model, items, epochs, lr, device, val_items, dl_val, mask, t0, t
 
 
 def main():
-    random.seed(SEED); np.random.seed(SEED); torch.manual_seed(SEED)
+    offset = seed_offset()
+    seed = SEED + offset
+    if offset:
+        print(f"seed {seed} (LINA_SEED_OFFSET {offset})", flush=True)
+    random.seed(seed); np.random.seed(seed); torch.manual_seed(seed)
     t0 = time.time()
     la = load_index("index.json")
     sg = load_index("index_sigla.json")
@@ -153,6 +158,8 @@ def main():
     out = {"classes": len(classes), "la_eligible": int(mask.sum()), "train_crops": {"lineara": len(tr_la), "sigla": len(tr_sg),
            "lb": len(tr_lb)}, "best_val_mean_top1": {"stage1": b1, "stage2": b2}, "chosen": "stage2" if b2 >= b1 else "stage1",
            "test": tres, "history": h1 + h2}
+    if offset:
+        out["seed_offset"] = offset
     (ROOT / "results" / "classifier_v2_results.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
     print("TEST (ground-truth boxes):", json.dumps(tres), flush=True)
 

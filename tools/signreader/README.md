@@ -311,9 +311,122 @@ Sites (rows not corrected for the 16 sites):
 **What it means.** Training on PR #14's corrected maps does not measurably change what the classifier reads right on
 the signs the corrections leave alone: no gain and no harm beyond about half a point. Its measurable effect is that
 ruling lines become a class of their own instead of tens, at no cost to the tens. The full reader adds numeral
-strokes up, so a ruling line read as 10 adds 10 to a total; that end-to-end effect was not measured. As registered,
-none of this bears on whether PR #14's readings are right. The default reader still uses the 43fe7cf maps. The
-three runs took 45-46 minutes each.
+strokes up, so a ruling line read as 10 adds 10 to a total; that end-to-end effect was not measured (the next section
+registers that measurement). As registered, none of this bears on whether PR #14's readings are right. The default
+reader still uses the 43fe7cf maps. The three runs took 45-46 minutes each.
+
+### Default reader retrained on PR #14's maps (registered; not yet run)
+
+The k-fold test above covers one classifier given the true boxes. The default reader also has a detector, a
+classifier set and a sequence-model weight chosen on validation, and word breaks, and it adds up numeral strokes. A
+ruling line read as 10 can add 10 to a total or stand as a numeral of its own. A '—' ends a numeral, and the scorer
+ignores it. `compare_default_pr14.py` registers a test of whether the whole reader, retrained on PR #14's maps,
+becomes the default. It was committed before any arm was trained, and the run's driver refuses to start or resume
+unless `tools/signreader` is committed and unchanged since its first start.
+
+**Arms.** `build_default_pr14.py` prepares one work directory per arm from the `<WORK>/pr14` build. It trains nothing:
+- a: the maps and pictures of 9c81beb;
+- b: PR #14's maps and the pictures it replaces;
+- a2: arm a again with `LINA_SEED_OFFSET=100`, so every trainer's seed 709 becomes 809. This is the noise control: it
+  shows how far two runs on the same data differ end to end.
+
+Every input is pinned by SHA-256, down to a digest of all the pictures each index references and the baseline corpus.
+Arms a and b share seed 709 and the order of their training images. In the k-fold comparison, which did the same, a and
+b disagreed on 1,271 unchanged crops and a and a2 on 1,295, so the shared seed keeps b barely closer to a. To the extent
+that it does, b − a varies less than a2 − a, and condition 3 below leans towards ADOPT.
+
+**Shared.**
+- the SigLA and Linear B indexes;
+- the splits: the 24 held-out documents are test in both arms;
+- the default recipe, with the epochs the current default models record: `train_detector.py 12`,
+  `train_classifier.py 30`, `train_classifier_v2.py 18 12`, `train_classifier_v3.py 15 10`, `select_classifiers.py`,
+  the word-break steps (`train_boundary.py 25`) and `reader.py eval`. The test refuses an arm whose results record
+  other epochs, or whose v2 and v3 record other training-crop counts than its indexes hold (both skip unreadable
+  pictures silently).
+
+**Evaluation.** `compare_default_pr14.py` scores each arm's stored readings again, document by document, with
+`scoring.py`:
+- photographs (22 documents) and drawings (23) are separate views;
+- the document is the unit of the test. The p value is exact: it swaps each document's pair of scores or not, which
+  for signs found is the sign-flip test on the per-document differences in matched signs. That p is the test. The
+  95 % document-bootstrap interval is descriptive: with few documents differing it can exclude zero where the exact p
+  cannot go below 2 / 2^m (0.25 for three documents).
+
+`eval_rulings_pr14.py` records what each arm reads at every ruling line, with the true boxes and with the detector's.
+IoU does not work for these long, thin boxes: the current default's detector boxes 8 of the 12 scored ruling lines,
+reads all 8 as 10, and only 2 of them reach IoU 0.5. So a detection matches a ruling line when its vertical span
+contains the line's centre, it is at least 3 times as wide as high, and it spans at least 25 % of the line's width.
+On the current default's detections this matches those 8 and both ZA 15b lines, and none of the 49 sign boxes that
+cross a line's centre. The script also:
+- records every '—' read elsewhere, and whether it splits a total ('90', '—', '7' instead of 97);
+- writes each arm's readings again with every numeral read at a ruling line relabelled '—', so that the numeral
+  scores can be compared without the ruling lines;
+- reads arm b's corrected boxes of the held-out images with every arm, so that the true-box scores use the same boxes;
+- reads the 45 images with one fixed configuration for every arm (v1 + v3, weight 0.4), because each arm chooses its
+  classifier set and weight on its own validation split and both choices are near ties;
+- reads the other faces of the held-out tablets (186 gold signs and 70 numerals per view), among them TY 3b, the only
+  held-out face where a ruling line read as 10 would join a numeral.
+
+**Decision rule.** The configuration is the headline one: the detector's boxes, each arm's own classifier set and
+sequence-model weight chosen on its validation split, and word breaks, scored against the frozen corpus. The primary
+is signs found, on photographs and on drawings. Every arm has the same gold signs, so the rule counts whole signs. A
+harm counts on a view when all of these hold there:
+1. arm b finds fewer signs than arm a;
+2. the two-sided document-level p is below 0.05;
+3. b's loss is larger in size than the noise control's difference, |b − a| > |a2 − a| in matched signs (a tie is not
+   a harm).
+
+If no harm counts on either view, the verdict is ADOPT: the reader trained on PR #14's maps becomes the default.
+Otherwise it is KEEP. Until a2 has run, a difference that meets 1 and 2 gives PENDING_NOISE_CONTROL. No gain has to be
+shown, since the maps are corrections. Losses in precision or whole words do not block ADOPT, and neither does arm b
+scoring below the current default. Unlike the k-fold rule, a harm counts even if the noise control is itself
+significant, since ADOPT is what the rule returns when nothing is shown. Such a KEEP is labelled "noise control
+significant". The verdict is CHECKS_FAILED if:
+- the arms' held-out documents or gold signs differ;
+- recomputed scores do not reproduce `reader.py eval`'s;
+- the baseline corpus is not the pinned one;
+- the decisive code is not the registered code.
+
+**Positive control.** ADOPT means only that no harm was detected, and the test is weak. On stored runs, the reader's
+own headline change (v1 + v2 → v1 + v3) gained 3.3 points of signs on photographs with p = 0.10. After the runs, harms
+of 1-10 points are therefore planted in a copy of arm a, with a2 − a's per-document differences (random signs) as
+noise, and the rule is applied to 2,000 draws per harm. The output gives the smallest harm counted in at least 80 % of
+the draws. With two stored runs that differ only in the detector standing in for a and a2, that is 6 points on
+photographs and 5 on drawings (photographs: 6, 17, 31, 50, 69 and 82 % at 1-6 points; drawings: 10, 28, 54, 76 and
+92 % at 1-5 points).
+
+**Reported but not decided** (not corrected for their number; a nominal p < 0.05 is a lead):
+- the numeral question: numeral recall and precision, b against a and a2 against a; what each arm reads at the
+  ruling lines; the same numeral scores with the ruling lines relabelled '—'; and the '—' read elsewhere. The ruling
+  lines lie on three documents per view, so no p value below 0.25 is possible there, and stored runs that differ in
+  the detector alone differ by about 4 points in numeral precision. These rows describe; they cannot resolve the
+  effect;
+- sign precision and whole words;
+- signs found with the common true boxes, with the fixed configuration, and on the other held-out faces;
+- the same readings scored against R710's current corpus;
+- arms a, b and a2 against the current default.
+
+**Expectation, stated before any run** (`compare_default_pr14.py --expectation` reproduces the counts and the power):
+- PR #14's map has 12 ruling lines on the 45 held-out images that `reader.py eval` reads: HT 117a (one on the
+  photograph, one on the drawing), HT 86a (one and one) and TY 3a (four and four). 9c81beb has 11 of them as boxes
+  labelled 10; the fourth on the TY 3a photograph has no box. Seven more lie on other faces of held-out tablets (HT 9b,
+  TY 3b, ZA 15b), which `reader.py eval` does not read.
+- Arm a should read most of the ruling lines it finds as 10 and arm b most as '—', as in the k-fold runs (74 and 75
+  of 82).
+- With the true boxes, none of the 12 has a numeral next to it in its line. A ruling line read as 10 should therefore
+  stand as a numeral of its own, which costs numeral precision rather than recall.
+- If every true box were read as its map label, arm a's labels would give 5 more numerals than arm b's on
+  photographs (177 against 172) and 6 more on drawings (181 against 175): numeral precision 2.7 and 3.6 points lower.
+  Through the ruling lines, numeral recall should move by about one numeral at most per ruling line read differently;
+  a '—' read on a numeral stroke elsewhere would also move it.
+- Signs found should not change beyond the noise control.
+
+**Claim ceiling.** The test measures agreement with the corpus transliteration on 24 documents, for the whole reader.
+ADOPT does not exclude harms smaller than the positive control's 80 % size (expected from the stored runs: 6 points
+on photographs, 5 on drawings). There is one run per arm plus one noise control, so differences no larger than the
+noise control's are not resolved. It says nothing about whether PR #14's readings are right.
+
+**Results.** Not run yet.
 
 ## Collation: cross-validated readers
 
@@ -478,6 +591,8 @@ only PIL and numpy. Paths come from `config.py`:
   `data/intake/local/signreader`.
 - `LINA_IMAGE_CATALOGUE` holds the downloaded catalogue. It defaults to `data/intake/local/image_catalogue`; see
   `tools/image_catalogue/`.
+- `LINA_SEED_OFFSET` is added to the seed of every default trainer (detector, v1, v2, v3, word breaks). Unset, it is 0
+  and the seeds are as before.
 
 ```
 # 0. images: lineara.xyz images in data/intake/upstream/lineara_files/images/ (from the lineara.xyz repository);
@@ -518,6 +633,22 @@ python train_classifier_kfold_pr14.py a a; python train_classifier_kfold_pr14.py
 python train_classifier_kfold_pr14.py a a2 --seed-offset 100   # the noise control, about 45 min
 python compare_kfold_pr14.py a b a2      # the registered test
 python describe_pr14.py a b a2           # where the secondary differences come from (descriptive, after the test)
+
+# The default reader retrained on PR #14's maps (registered in compare_default_pr14.py before any arm was trained).
+# MAIN is the work directory that holds the pr14 build above; ARMS is the arms' parent directory (here
+# E:/agents/LinA/signreader_pr14d). The whole sequence takes about 1 h 45 min per arm, 40 of them the detector. A
+# driver outside the repository (ARMS/run_driver.py) runs it at Idle priority, after committing the registration: it
+# checks the committed code, the library versions and the free GPU memory before every step.
+python build_default_pr14.py a ARMS/a --main MAIN     # also b ARMS/b and a2 ARMS/a2; data only
+# then for each arm, with LINA_SIGNREADER_WORK=ARMS/<arm> (and LINA_SEED_OFFSET=100 for a2 only):
+python build_default_pr14.py <arm> ARMS/<arm> --main MAIN --check   # also checks LINA_SEED_OFFSET
+python train_detector.py 12; python train_classifier.py 30; python train_classifier_v2.py 18 12
+python train_classifier_v3.py 15 10; python select_classifiers.py
+python build_boundaries.py; python train_boundary.py 25; python boundary_combo.py
+python reader.py eval; python rescore.py
+python eval_rulings_pr14.py --common-index ARMS/b/data/index.json   # ruling lines and the extra readings
+# and once all three arms are done:
+python compare_default_pr14.py --root ARMS --main MAIN   # the registered test; --expectation prints the expectation
 
 # benchmark against BOTHROS (its clone with weights in BOTHROS_DIR; lineara.xyz photographs under BOTHROS_IMAGES
 # at the relative paths of its la_oracle.json; its eval/eval_classifier_oracle.py writes the per-item records)

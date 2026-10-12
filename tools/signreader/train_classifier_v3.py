@@ -11,7 +11,8 @@ blur, erasing -- runs batched on the GPU (`windows`). The reader uses the same c
 and reading prepare crops identically.
 
 Model selection on the lineara.xyz val split (mean of the photo and drawing top-1); the test split is scored once at
-the end with ground-truth boxes. Usage: train_classifier_v3.py [EPOCHS1] [EPOCHS2].
+the end with ground-truth boxes. The seed is SEED plus LINA_SEED_OFFSET (config.seed_offset; 0 when unset, recorded in
+the results when set). Usage: train_classifier_v3.py [EPOCHS1] [EPOCHS2].
 Outputs: models/cls_v3.pt, results/classifier_v3_results.json.
 """
 import json
@@ -27,7 +28,7 @@ import torch.nn as nn
 import torch.nn.functional as F
 from PIL import Image, ImageOps
 
-from config import WORK
+from config import WORK, seed_offset
 from train_classifier import CTX, build_model
 from train_classifier_v2 import EXCLUDE, MIN_TRAIN, load_index
 
@@ -263,7 +264,11 @@ def train_stage(model, split: Split, epochs, lr, val: Split, mask, t0, tag):
 
 
 def main():
-    random.seed(SEED); np.random.seed(SEED); torch.manual_seed(SEED)
+    offset = seed_offset()
+    seed = SEED + offset
+    if offset:
+        print(f"seed {seed} (LINA_SEED_OFFSET {offset})", flush=True)
+    random.seed(seed); np.random.seed(seed); torch.manual_seed(seed)
     t0 = time.time()
     la, sg, lb = load_index("index.json"), load_index("index_sigla.json"), load_index("index_lb.json")
     meta = build_store({"train": [(la, "lineara", {"train"}), (sg, "sigla", {"train"}), (lb, "lb", {"train"})],
@@ -296,6 +301,8 @@ def main():
            "train_crops": {k: src[k] for k in ("lineara", "sigla", "lb")},
            "best_val_mean_top1": {"stage1": b1, "stage2": b2}, "chosen": "stage2" if b2 >= b1 else "stage1",
            "test": tres, "history": h1 + h2}
+    if offset:
+        out["seed_offset"] = offset
     (WORK / "results").mkdir(exist_ok=True)
     (WORK / "results" / "classifier_v3_results.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
     print("TEST (ground-truth boxes):", json.dumps(tres), flush=True)

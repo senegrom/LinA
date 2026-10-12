@@ -12,6 +12,7 @@ Usage (from tools/signreader/, with the torch environment):
                                              writes <WORK>/results/
 The models are read from <WORK>/models/ (train_detector.py, train_classifier.py, train_classifier_v2.py,
 train_boundary.py with results/boundary_combo.json). Without a word-break model, words are split by spacing only.
+`read_modes` reads one image in every mode of `evaluate`; eval_rulings_pr14.py reads its images with it.
 """
 from __future__ import annotations
 
@@ -218,6 +219,24 @@ def tune_lm_weight(reader, index):
     return max(curve, key=curve.get), curve
 
 
+def read_modes(reader, gray, src: dict, modes, w_best: float, breaks_out: dict | None = None) -> dict:
+    """One image read in several modes, as `evaluate` reads each held-out image: src maps a box source ('detected',
+    'gold_boxes', ...) to its boxes; a mode is a source, optionally with '+lm' (the sequence model at weight w_best)
+    and '+wb' (the word-break model). Returns {mode: (decoded lines of (box, label), tokens per line)}; breaks_out,
+    if given, receives each mode's word-break flags (None without '+wb'). eval_rulings_pr14.py reads with the same
+    function."""
+    cands = {k: reader.classify(gray, v) for k, v in src.items()}
+    out = {}
+    for mode in modes:
+        base = mode.split("+")[0]
+        decoded = decode(order_lines(src[base], cands[base]), reader.lm, w_best if "+lm" in mode else 0.0)
+        breaks = reader.word_breaks(gray, decoded) if mode.endswith("+wb") else None
+        out[mode] = decoded, to_tokens(decoded, breaks)
+        if breaks_out is not None:
+            breaks_out[mode] = breaks
+    return out
+
+
 def evaluate(versions, detector="det_frcnn.pt"):
     reader = Reader(versions, detector=detector)
     index = json.loads((WORK / "data" / "index.json").read_text(encoding="utf-8"))
@@ -238,11 +257,7 @@ def evaluate(versions, detector="det_frcnn.pt"):
             gray = ImageOps.grayscale(Image.open(im["path"]))
             gold = sc.gold_tokens(doc)
             src = {"detected": reader.detect(gray), "gold_boxes": [tuple(b[:4]) for b in im["boxes"]]}
-            cands = {k: reader.classify(gray, v) for k, v in src.items()}
-            for mode in modes:
-                base = mode.split("+")[0]
-                decoded = decode(order_lines(src[base], cands[base]), reader.lm, w_best if "+lm" in mode else 0.0)
-                lines = to_tokens(decoded, reader.word_breaks(gray, decoded) if mode.endswith("+wb") else None)
+            for mode, (_, lines) in read_modes(reader, gray, src, modes, w_best).items():
                 pred = sc.pred_tokens(lines)
                 rows[mode][kind].append(sc.score(gold, pred))
                 readings[f"{mode}/{doc}-{suffix}"] = lines

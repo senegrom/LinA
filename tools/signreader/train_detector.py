@@ -1,5 +1,6 @@
 """Sign detector: Faster R-CNN (ResNet-50 FPN v2, COCO weights) fine-tuned to find sign boxes (one class, 'sign')
 on photographs and drawings. Train split for training, val split for the score threshold, test split scored once.
+The seed is SEED plus LINA_SEED_OFFSET (config.seed_offset; 0 when unset, recorded in the results when set).
 Outputs: models/det_frcnn.pt, results/detector_results.json.
 """
 import json
@@ -17,7 +18,7 @@ from torchvision import tv_tensors
 from torchvision.models.detection import fasterrcnn_resnet50_fpn_v2, FasterRCNN_ResNet50_FPN_V2_Weights
 from torchvision.models.detection.faster_rcnn import FastRCNNPredictor
 from torchvision.transforms import v2 as T
-from config import WORK  # noqa: E402
+from config import WORK, seed_offset  # noqa: E402
 
 ROOT = WORK
 EPOCHS = int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].isdigit() else 24
@@ -107,7 +108,11 @@ def main():
     (index_lb.json alignment 'exact', train split) to the training set and writes det_frcnn_v2.pt instead."""
     with_lb = "--with-lb" in sys.argv
     tag = "_v2" if with_lb else ""
-    random.seed(SEED); torch.manual_seed(SEED)
+    offset = seed_offset()
+    seed = SEED + offset
+    if offset:
+        print(f"seed {seed} (LINA_SEED_OFFSET {offset})", flush=True)
+    random.seed(seed); torch.manual_seed(seed)
     index = json.loads((ROOT / "data" / "index.json").read_text(encoding="utf-8"))
     imgs = index["images"]
     split = {s: [(n, im) for n, im in imgs.items() if im["split"] == s] for s in ("train", "val", "test")}
@@ -161,6 +166,8 @@ def main():
     (ROOT / "models").mkdir(exist_ok=True)
     torch.save({"state_dict": best_state, "threshold": thr}, ROOT / "models" / f"det_frcnn{tag}.pt")
     out = {"epochs": EPOCHS, "with_lb": with_lb, "threshold": thr, "val_best_f1": best, "test": tres, "history": hist}
+    if offset:
+        out["seed_offset"] = offset
     (ROOT / "results").mkdir(exist_ok=True)
     (ROOT / "results" / f"detector{tag}_results.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
     print("TEST:", json.dumps(tres), flush=True)

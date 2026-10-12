@@ -2,6 +2,7 @@
 sign to the centre of the right one) plus the relative gap width, and predicts whether a word break lies between
 them (it learns visible dividers and spacing together). ResNet-18 (ImageNet weights) on 64x128 crops.
 Baseline: the reader's spacing rule (gap > 0.45 median sign widths). Model selection on val; test scored once.
+The seed is SEED plus LINA_SEED_OFFSET (config.seed_offset; 0 when unset, recorded in the results when set).
 Outputs: models/boundary_resnet18.pt, results/boundary_results.json.
 """
 import json
@@ -18,7 +19,7 @@ from PIL import Image, ImageOps
 from torch.utils.data import DataLoader, Dataset
 from torchvision.transforms import v2 as T
 
-from config import WORK
+from config import WORK, seed_offset
 from layout import WORD_GAP
 
 EPOCHS = int(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1].isdigit() else 25
@@ -107,7 +108,11 @@ def by_kind(pairs, pred):
 
 
 def main():
-    random.seed(SEED); np.random.seed(SEED); torch.manual_seed(SEED)
+    offset = seed_offset()
+    seed = SEED + offset
+    if offset:
+        print(f"seed {seed} (LINA_SEED_OFFSET {offset})", flush=True)
+    random.seed(seed); np.random.seed(seed); torch.manual_seed(seed)
     data = json.loads((WORK / "data" / "boundaries.json").read_text(encoding="utf-8"))["pairs"]
     split = defaultdict(list)
     for p in data:
@@ -140,6 +145,8 @@ def main():
     res = {"model": by_kind(split["test"], [q >= best_thr for q in pt]),
            "spacing_rule": by_kind(split["test"], [p["gap_rel"] > WORD_GAP for p in split["test"]]),
            "threshold": best_thr, "val_best_f1": best, "epochs": EPOCHS}
+    if offset:
+        res["seed_offset"] = offset
     torch.save({"state_dict": best_state, "threshold": best_thr, "size": [H, W]}, WORK / "models" / "boundary_resnet18.pt")
     (WORK / "results" / "boundary_results.json").write_text(json.dumps(res, indent=1), encoding="utf-8")
     for k in ("photo", "drawing", "all"):

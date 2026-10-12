@@ -2,6 +2,7 @@
 
 Crops come from data/index.json (lineara.xyz sign maps). Training uses train-split boxes of both domains; model selection
 on val; the test split (the blind-reading documents, all faces) is scored once at the end with ground-truth boxes.
+The seed is SEED plus LINA_SEED_OFFSET (config.seed_offset; 0 when unset, recorded in the results when set).
 Outputs: models/cls_resnet34.pt, results/classifier_results.json.
 """
 import json
@@ -19,7 +20,7 @@ import torchvision
 from PIL import Image, ImageOps
 from torch.utils.data import DataLoader, Dataset, WeightedRandomSampler
 from torchvision.transforms import v2 as T
-from config import WORK  # noqa: E402
+from config import WORK, seed_offset  # noqa: E402
 
 ROOT = WORK
 SIZE = 112
@@ -135,7 +136,11 @@ def evaluate(model, loader, items, device, n_classes):
 
 
 def main():
-    random.seed(SEED); np.random.seed(SEED); torch.manual_seed(SEED)
+    offset = seed_offset()
+    seed = SEED + offset
+    if offset:
+        print(f"seed {seed} (LINA_SEED_OFFSET {offset})", flush=True)
+    random.seed(seed); np.random.seed(seed); torch.manual_seed(seed)
     index = json.loads((ROOT / "data" / "index.json").read_text(encoding="utf-8"))
     classes = index["classes"]
     t0 = time.time()
@@ -186,6 +191,8 @@ def main():
     per_sorted = sorted(((c, n, k / n) for c, (n, k) in per.items()), key=lambda r: -r[1])
     out = {"classes": len(classes), "epochs": EPOCHS, "best_val_mean_top1": best, "test": tres,
            "test_per_class_top": [[c, n, round(a, 3)] for c, n, a in per_sorted[:40]], "history": history}
+    if offset:
+        out["seed_offset"] = offset
     (ROOT / "results").mkdir(exist_ok=True)
     (ROOT / "results" / "classifier_results.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
     print("TEST (ground-truth boxes):", json.dumps(tres), flush=True)
