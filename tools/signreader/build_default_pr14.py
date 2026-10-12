@@ -7,7 +7,7 @@ boundary_combo.py, reader.py, rescore.py) read everything from one work director
 LINA_SIGNREADER_WORK sets). This script prepares that directory for one arm, from the data build_pr14.py built for the
 k-fold comparison and from the main work directory, before any arm is trained.
 
-Arms (each in its own work directory, e.g. E:/agents/LinA/signreader_pr14d/<arm>):
+Arms (each in its own work directory, <ARMS>/<arm>; compare_default_pr14.py's --root names ARMS):
   a   lineara.xyz upstream master 9c81beb: <MAIN>/pr14/data/index_a.json and <MAIN>/pr14/items_image_map_a.json;
   b   PR #14's final state: index_b.json and items_image_map_b.json. index_b.json points at the 10 replaced pictures
       that carry boxes, which stay in <MAIN>/pr14/images_b;

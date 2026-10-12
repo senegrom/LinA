@@ -15,7 +15,7 @@ numeral components added up (layout.to_tokens: 90 + 7 -> 97). A ruling line read
 as a numeral of its own; a '—' ends a numeral, and scoring.pred_tokens ignores it. This test retrains the whole reader
 on each arm and decides whether the reader trained on PR #14's maps replaces the default.
 
-Arms (build_default_pr14.py; one work directory each under E:/agents/LinA/signreader_pr14d/):
+Arms (build_default_pr14.py; one work directory each under --root, LINA_PR14D_ROOT or signreader_pr14d beside WORK):
   a   the maps and pictures of lineara.xyz upstream master 9c81beb (build_pr14.py's index_a.json and
       items_image_map_a.json);
   b   PR #14's maps and the pictures it replaces (index_b.json and items_image_map_b.json);
