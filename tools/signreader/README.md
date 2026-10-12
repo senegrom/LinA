@@ -653,7 +653,8 @@ our validation split, not on this benchmark.
 - Rare signs fall into a RARE class.
 - Labels inherit lineara.xyz conventions: '*904' is A319, and '*560' is A559. Since PR #14's maps, ruling lines are a
   class of their own ('—'), which the scorer ignores.
-- Word breaks on photographs are still found only about half the time.
+- Word breaks on photographs are still often missed: the default finds 36 of the 60 held-out breaks (60 %; the
+  previous default 56.9 %).
 
 ## Data (nothing here is committed: images, drawings and weights stay local)
 
