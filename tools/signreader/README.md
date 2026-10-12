@@ -33,29 +33,49 @@ Chance is the same reading scored against the other documents.
 
 | Images | Signs found (chance) | Precision | Whole words (chance) | Numerals |
 |---|---|---|---|---|
-| Photographs | **64.7 %** (11.2 %) | 72.5 % | 28.1 % (2.2 %) | 45.0 % |
-| Drawings | **80.5 %** (11.6 %) | 81.1 % | 41.8 % (2.3 %) | 56.4 % |
+| Photographs | **63.5 %** (11.0 %) | 75.8 % | 27.5 % (1.7 %) | 41.5 % |
+| Drawings | **83.1 %** (11.5 %) | 84.4 % | 52.4 % (3.2 %) | 55.8 % |
 
-Those rows use:
+Since 2026-10-12 the default reader is the whole reader retrained on lineara.xyz PR #14's corrected image maps: arm b
+of the registered test "Default reader retrained on PR #14's maps" below, whose verdict was ADOPT. Its models are that
+arm's (see "Running it"). The rows use:
 - the detector's boxes;
-- the classifier set chosen on validation, v1 + v3;
+- the classifier set chosen on validation: v3, which reads each sign through three windows (margins 0.06, 0.12,
+  0.20);
 - the sequence model, at weight 0.4 chosen on validation;
-- the word-break model.
+- the word-break model (spacing rule or model, threshold 0.7, chosen on validation).
 
-The previous reader (v1 + v2, weight 0.2) found 61.4 % / 80.3 % of signs, with precision 65.9 % / 80.7 %, and 21.0 % /
-40.0 % of whole words. With the true sign boxes instead, signs found are 71.5 % on photos and 82.0 % on drawings (before:
-65.9 % and 81.4 %).
+The previous default was v1 + v3 at weight 0.4, trained on lineara.xyz 43fe7cf's maps. It found 64.7 % / 80.5 % of
+signs, with precision 72.5 % / 81.1 %, 28.1 % / 41.8 % of whole words and 45.0 % / 56.4 % of numerals.
 
-For a single sign given its true box (no reading order):
+Against it the new default:
+- finds 1.2 points fewer signs on photographs (p = 0.67) and 2.7 points more on drawings (p = 0.04);
+- reads 10.6 points more whole words on drawings (p = 0.003).
+
+All three retrained arms gain on drawings by similar amounts, so that gain comes from what they share, not from PR
+#14's corrections (see the test below).
+
+With the true sign boxes instead, the new default finds 70.6 % of signs on photos and 83.9 % on drawings (the previous
+default 71.5 % and 82.0 %). Before v3 (v1 + v2, weight 0.2) the reader found 61.4 % / 80.3 % of signs.
+
+For a single sign given its true box (no reading order), the classifiers of the new default score:
 
 | Classifier | Photos, top-1 | Photos, top-5 | Drawings, top-1 | Drawings, top-5 |
 |---|---|---|---|---|
-| v1 | 60.7 % | 79.9 % | 80.1 % | 93.5 % |
-| v2 | 61.6 % | 79.8 % | 82.1 % | 93.8 % |
-| v3 | **69.0 %** | **84.5 %** | **85.1 %** | **95.3 %** |
+| v1 | 60.5 % | 80.4 % | 80.3 % | 93.7 % |
+| v2 | 64.1 % | 82.8 % | 84.1 % | 94.0 % |
+| v3 | **70.0 %** | **87.1 %** | **84.7 %** | **95.6 %** |
 
-The choice of set was made on the validation boxes (`results/classifier_choice.json`). v1 + v3 scored 69.2 % (mean of
-photos and drawings), v3 alone 69.1 %, v1 + v2 65.5 %. Adding v2 to v3 lowered the score, and so did test-time windows.
+The previous default's v3 scored 69.0 %, 84.5 %, 85.1 % and 95.3 %.
+
+The choice of set was made on the validation boxes (`results/classifier_choice.json`), scored as the mean of photos and
+drawings:
+- v3 with the three windows: 72.0 %;
+- v3 alone: 71.5 %;
+- v2 + v3: 71.3 %;
+- v1 + v3: 70.3 %.
+
+The previous default's validation chose v1 + v3 (69.2 %, against 69.1 % for v3 alone). Both choices are near ties.
 
 On one out-of-distribution museum photograph (KH 5, Wikimedia Commons, colour, oblique light), the v1 reader found 16
 of 22 signs.
@@ -64,12 +84,16 @@ of 22 signs.
 adopted correction is applied. Eight of the 24 held-out documents change, for example `KU-RO` → `KU-RO[` (HT 85a),
 `SI` + `NE-TI` → `SI-[?]-NE-TI` (PK 1) and, since R728, PE 1's first word split in two and SY Za 2's
 `JA-SU-MA-TU-OLIV 1` written as a word, a logogram and a divider. A damaged word's legible signs still count as gold
-signs, but the damaged word no longer counts as a word to be read exactly. In the photographs, signs found and numerals
-do not move, because every legible sign is the same in both. In the drawings, SY Za 2 adds four gold signs (the
-JA-SU-MA-TU its fused token had hidden from the scorer) and loses its "numeral": signs 80.5 % → 80.4 %, numerals
-56.4 % → 56.7 %. Whole words move slightly: photographs 28.1 % → 28.3 %, drawings 41.8 % → 41.7 %. The previous reader
-moved the same way (21.0 % → 21.4 %, 40.0 % → 40.5 %). Rescoring against the baseline reproduces the stored scores
-exactly (R728 reruns this scoring on the baseline, the layer before its step F and the corrected layer).
+signs, but the damaged word no longer counts as a word to be read exactly. For the default reader:
+- photographs: signs found (63.5 %) and numerals (41.5 %) do not move, because every legible sign is the same in both
+  corpora;
+- drawings: SY Za 2 adds four gold signs (the JA-SU-MA-TU its fused token had hidden from the scorer) and loses its
+  "numeral", so signs go 83.1 % → 83.2 % and numerals 55.8 % → 56.1 %;
+- whole words move slightly: photographs 27.5 % → 27.0 %, drawings 52.4 % → 52.1 %.
+
+The previous default moved the same way: signs 80.5 % → 80.4 % and numerals 56.4 % → 56.7 % on drawings, whole words
+28.1 % → 28.3 % and 41.8 % → 41.7 %. Rescoring against the baseline reproduces the stored scores exactly. R728 reruns
+the previous default's scoring on the baseline, on the layer before its step F and on the corrected layer.
 
 **What the numbers mean.** The reader reproduces the editors' identifications (lineara.xyz / GORILA) from the pictures.
 Agreement with the corpus measures that. It is not evidence for any reading, and the reader cannot see what the
@@ -313,16 +337,17 @@ the signs the corrections leave alone: no gain and no harm beyond about half a p
 ruling lines become a class of their own instead of tens, at no cost to the tens. The full reader adds numeral
 strokes up, so a ruling line read as 10 adds 10 to a total; that end-to-end effect was not measured (the next section
 registers that measurement). As registered, none of this bears on whether PR #14's readings are right. The default
-reader still uses the 43fe7cf maps. The three runs took 45-46 minutes each.
+reader then still used the 43fe7cf maps; since the next section's test it uses PR #14's. The three runs took 45-46
+minutes each.
 
-### Default reader retrained on PR #14's maps (registered; not yet run)
+### Default reader retrained on PR #14's maps: adopted
 
 The k-fold test above covers one classifier given the true boxes. The default reader also has a detector, a
 classifier set and a sequence-model weight chosen on validation, and word breaks, and it adds up numeral strokes. A
 ruling line read as 10 can add 10 to a total or stand as a numeral of its own. A '—' ends a numeral, and the scorer
 ignores it. `compare_default_pr14.py` registers a test of whether the whole reader, retrained on PR #14's maps,
-becomes the default. It was committed before any arm was trained, and the run's driver refuses to start or resume
-unless `tools/signreader` is committed and unchanged since its first start.
+becomes the default. It was committed (d9e8ccb, with a docstring fix in 4240685) before any arm was trained, and the
+run's driver refuses to start or resume unless `tools/signreader` is committed and unchanged since its first start.
 
 **Arms.** `build_default_pr14.py` prepares one work directory per arm from the `<WORK>/pr14` build. It trains nothing:
 - a: the maps and pictures of 9c81beb;
@@ -426,7 +451,79 @@ ADOPT does not exclude harms smaller than the positive control's 80 % size (expe
 on photographs, 5 on drawings). There is one run per arm plus one noise control, so differences no larger than the
 noise control's are not resolved. It says nothing about whether PR #14's readings are right.
 
-**Results.** Not run yet.
+**Results** (run 2026-10-12 on 4240685, about 52 minutes per arm; `compare_default_pr14.py --root ARMS --main MAIN`):
+
+Each arm chose its own configuration on its own validation split:
+- arm a: v3 with the three windows, sequence-model weight 0.2;
+- arm b: v3 with the three windows, weight 0.4;
+- a2: v2 + v3 with the three windows, weight 0.2.
+
+Every check passed:
+- the held-out documents and gold;
+- the stored scores reproduced;
+- the baseline corpus pin;
+- the exact p equal to the sign-flip p;
+- the decisive files equal to the registered tree.
+
+| Signs found | Arm a | Arm b | b − a (95 % interval) | Exact p | a2 − a (p) | Harm counts |
+|---|---|---|---|---|---|---|
+| Photographs (513 gold) | 65.3 % | 63.5 % | −9 signs, −1.75 points (−4.3 to +0.6) | 0.27 | +7 signs, +1.4 points (0.42) | no |
+| Drawings (527 gold) | 82.7 % | 83.1 % | +2 signs, +0.38 points (−2.0 to +2.8) | 0.88 | +8 signs, +1.5 points (0.28) | no |
+
+**Verdict: ADOPT.** No harm counts, because the document-level p is far above 0.05 on both views. On photographs arm
+b's loss is larger than the noise control's difference (condition 3 holds) but not significant. As registered, arm
+b's models are now the default reader (the headline at the top).
+
+**Positive control.** A2 − a's per-document differences serve as the noise. Planted harms count in at least 80 % of
+draws only from 6 points on photographs (84 %) and from 5 points on drawings (82 %). At 2 points they count in 18 % and
+24 % of draws. The ADOPT therefore does not exclude a loss of up to about 5 points on photographs or 4 on drawings; the
+observed −1.75 points lies well inside that range.
+
+**Ruling lines** (`eval_rulings_pr14.py`):
+- With the true boxes, arm a reads all 19 ruling lines on the held-out tablets as 10, and so does a2. Arm b reads all
+  19 as '—'.
+- With the detector's boxes and the thin-box match, of the 12 scored lines:
+  - arm a finds 8 and reads all 8 as 10. On TY 3a two of them come out of the detector in two or three pieces, which
+    the reader adds up to 20.
+  - arm b finds 7 and reads all 7 as '—'.
+  - a2 finds 5, all read as 10.
+  - Only 3 (arm a) and 2 (arm b) of the 12 lines have a detection with IoU 0.5 or more.
+- Arm b read '—' once anywhere else: a detection on TY 3b, beside NE, that matches no true box. It never read '—'
+  between or beside numerals.
+
+**Numerals.**
+- On every scored face a ruling line read as 10 stands as a numeral of its own. A total changes in one place only: on
+  the TY 3b drawing (not scored), where arms a and a2 read 1 as 11 with the true boxes.
+- Relabelling the numerals arm a reads at ruling lines as '—' removes 4 of its 118 predicted numerals on photographs
+  and 5 of 139 on drawings (true boxes: 6 of 174 and 6 of 183). Its numeral precision rises by 0.3 and 1.8 points
+  (true boxes 2.4 and 2.7). With the detector's boxes, recall loses numerals that matched only by coincidence (2 of
+  70 matched on photographs, 1 of 97 on drawings). With the true boxes it does not move.
+- Between the whole readers, numeral recall differs by +0.6 and −0.6 points (p = 1.0). Numeral precision differs by
+  −2.5 and −0.2 points with the detector's boxes (p = 0.47, 0.98) and by +3.0 and +1.9 with the common true boxes
+  (p = 0.42, 0.36). A2 − a moves numeral recall on photographs by +4.1 points, so these differences are noise-sized.
+  The registered expectation (precision up a few points for arm b) holds with the true boxes only.
+
+**Secondary rows** (not corrected; nominal p < 0.05 is a lead):
+- one row reaches it: with the fixed configuration (v1 + v3, weight 0.4), arm b's sign precision on drawings is 3.2
+  points lower (p = 0.003). A2 − a moves the same row by −2.2 points (p = 0.18).
+- signs found with the fixed configuration: +1.6 points on photographs (p = 0.31) and −1.7 on drawings (p = 0.18);
+- with the common true boxes: −1.0 (p = 0.59) and −1.7 (p = 0.17);
+- on the 13 other held-out faces: 0.0 and 0.0;
+- against R710's current corpus, the differences are the same as against the baseline.
+
+**Against the previous default** (context): all three retrained arms beat it on drawings:
+- signs found: +2.3, +2.7 and +3.8 points (arms a, b, a2; p = 0.064, 0.038, 0.004);
+- whole words: +10.6, +10.6 and +8.8 points (p = 0.008, 0.003, 0.03).
+
+On photographs the arms differ from it by +0.6, −1.2 and +2.0 points (p ≥ 0.57). The drawing gain shows in all three
+arms, so it comes from what they share: upstream's map fixes since 43fe7cf, the 27 pictures build_dataset.py used to
+skip, and a fresh training run. It does not come from PR #14.
+
+**What it means.** Retraining the whole reader on PR #14's maps costs no measurable signs: −1.75 points on photographs
+(p = 0.27) and +0.4 on drawings, within a retrain's own variation (+1.4 and +1.5 points). Losses of up to about 5
+points on photographs are not excluded. The one clear effect is on the ruling lines. The reader now reads them as '—'
+and no longer as the numeral 10; in arm a they added 4 to 6 spurious numerals per view and, on TY 3b, one wrong
+total. As registered, nothing here bears on whether PR #14's readings are right.
 
 ## Collation: cross-validated readers
 
@@ -501,7 +598,10 @@ We reproduced the 79.3 % with its benchmark weights and its own harness. All 52 
 lineara.xyz files. For the comparison our classifiers were retrained without those 52 tablets (`make_bench_work.py`).
 `benchmark_bothros.py` scores both models sign by sign.
 
-| Signs | n | BOTHROS | ours v1 + v3 (the reader) | ours v3 | ours v1 + v2 (before v3) |
+The benchmark was run with the previous default's recipe (v1 + v3, 43fe7cf maps) and has not been rerun for the
+2026-10-12 default.
+
+| Signs | n | BOTHROS | ours v1 + v3 (the reader then) | ours v3 | ours v1 + v2 (before v3) |
 |---|---|---|---|---|---|
 | all boxes (BOTHROS's protocol) | 87 | 79.3 % | 44.8 % | 41.4 % | 39.1 % |
 | box confirmed by lineara.xyz, same label in both annotations, a sign we can name | 58 | 84.5 % | 65.5 % | 60.3 % | 56.9 % |
@@ -532,16 +632,18 @@ our validation split, not on this benchmark.
 **Known weaknesses:**
 - On photographs, numerals and small strokes are often missed, and the first choice for a sign is still wrong more
   often than BOTHROS's when the right one is among the top 5 (see the benchmark).
-- The detector costs about 6 points of signs found on photographs (64.7 % with its boxes, 71.5 % with the true
+- The detector costs about 7 points of signs found on photographs (63.5 % with its boxes, 70.6 % with the true
   boxes). A detector at higher resolution is the next lever; training one here is CPU-bound on the loader.
 - Training images are mostly scans of printed plates, so accuracy on museum photos is lower.
 - Many photographed signs cannot be read from the photograph at all (see "Why photographs lag"); on those the drawing,
   i.e. the editor's reading of the object, is the only witness.
-- A few lineara.xyz image maps put their boxes one sign off (`results/kfold/misregistration.tsv`); they are still in
-  the training data. Of the 13 maps that score 8 or more there, upstream PR #13 corrects three (PK Za 12, HT 117a,
-  ZA 5b) and PR #14 changes nine others, HT 123+124a among them; see "Corrected image maps from lineara.xyz PR #14".
+- A few lineara.xyz image maps put their boxes one sign off (`results/kfold/misregistration.tsv`, from readers trained
+  on the 43fe7cf maps). Of the 13 maps that score 8 or more there, upstream PR #13 corrects three (PK Za 12, HT 117a,
+  ZA 5b) and PR #14 changes nine others, HT 123+124a among them. The default reader trains on PR #14's maps, which
+  include both; see "Corrected image maps from lineara.xyz PR #14".
 - Rare signs fall into a RARE class.
-- Labels inherit lineara.xyz conventions: '*904' is A319, and '*560' is A559.
+- Labels inherit lineara.xyz conventions: '*904' is A319, and '*560' is A559. Since PR #14's maps, ruling lines are a
+  class of their own ('—'), which the scorer ignores.
 - Word breaks on photographs are still found only about half the time.
 
 ## Data (nothing here is committed: images, drawings and weights stay local)
@@ -588,7 +690,10 @@ stated licence. RILA-S1 is not used anywhere.
 Use the torch environment (`D:/PyEnv/torch`, Python 3.14, CUDA) for training and reading. The dataset builders need
 only PIL and numpy. Paths come from `config.py`:
 - `LINA_SIGNREADER_WORK` holds indexes, crops, models and results. It defaults to the gitignored
-  `data/intake/local/signreader`.
+  `data/intake/local/signreader`. The default reader's models are those of arm b of the registered PR #14 test (the
+  work directory `build_default_pr14.py b ARMS/b` prepared): point `LINA_SIGNREADER_WORK` at it to read with the
+  default. The previous default (43fe7cf maps), the k-fold readers and the pr14 build stay in the main work directory
+  (MAIN below).
 - `LINA_IMAGE_CATALOGUE` holds the downloaded catalogue. It defaults to `data/intake/local/image_catalogue`; see
   `tools/image_catalogue/`.
 - `LINA_SEED_OFFSET` is added to the seed of every default trainer (detector, v1, v2, v3, word breaks). Unset, it is 0
@@ -636,9 +741,10 @@ python describe_pr14.py a b a2           # where the secondary differences come 
 
 # The default reader retrained on PR #14's maps (registered in compare_default_pr14.py before any arm was trained).
 # MAIN is the work directory that holds the pr14 build above; ARMS is the arms' parent directory (here
-# E:/agents/LinA/signreader_pr14d). The whole sequence takes about 1 h 45 min per arm, 40 of them the detector. A
-# driver outside the repository (ARMS/run_driver.py) runs it at Idle priority, after committing the registration: it
-# checks the committed code, the library versions and the free GPU memory before every step.
+# E:/agents/LinA/signreader_pr14d). On 2026-10-12 the whole sequence took about 50 minutes per arm, 24-33 of them the
+# detector. A driver outside the repository (ARMS/run_driver.py) runs it at Idle priority, after committing the
+# registration: it checks the committed code, the library versions and the free GPU memory before every step. Arm b's
+# work directory now holds the default reader.
 python build_default_pr14.py a ARMS/a --main MAIN     # also b ARMS/b and a2 ARMS/a2; data only
 # then for each arm, with LINA_SIGNREADER_WORK=ARMS/<arm> (and LINA_SEED_OFFSET=100 for a2 only):
 python build_default_pr14.py <arm> ARMS/<arm> --main MAIN --check   # also checks LINA_SEED_OFFSET
