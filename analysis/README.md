@@ -9,9 +9,13 @@ visualisations, and git history. Do not mass-renumber or move them.
 - Historical scientific analysis: `r001`–`r573`.
 - Maintenance-only git-log interval: project rounds 574–616.
 - New-evidence and controlled follow-up programme: `r617`–`r686`, with
-  `r622` unused, `r623`/`r624` results whose original scripts were not
+  `r622` and `r671`–`r673` unused, `r623`/`r624` results whose original scripts were not
   recovered from the stalled CI batch, and parallel registered scripts under
   `r625`–`r628`.
+- 2026 reevaluation programme: `r687`–`r729`
+  ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)), with
+  `r722` unused and two scripts each under `r728` and `r729` (the errata data and
+  the adoption re-runs).
 
 The filename gap is intentional. A substantive correction belongs in a new
 round that cites the old one; cosmetic rewrites of historical scripts destroy
@@ -128,8 +132,8 @@ and validated by the closed
 [`R685 report schema`](../docs/schemas/r685_site_conditioned_support_recalibration.schema.json).
 Its status is
 `SITE_CONDITIONED_ASSOCIATION_NOT_DETECTED_POST_DISCOVERY_NO_PROMOTION`.
-The latest standalone round is the post-discovery R686 deployment-transport
-audit documented in
+The latest standalone deployment-transport audit is the post-discovery R686,
+documented in
 [`../docs/R686_ARTIFACT_SITE_DEPLOYMENT_TRANSPORT.md`](../docs/R686_ARTIFACT_SITE_DEPLOYMENT_TRANSPORT.md)
 and validated by the closed
 [`R686 report schema`](../docs/schemas/r686_artifact_site_deployment_transport.schema.json).

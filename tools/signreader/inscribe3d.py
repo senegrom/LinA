@@ -1,8 +1,8 @@
 """Relit renders of INSCRIBE's 3D tablet models (INSCRIBE-derived code; the models, renders and anything trained on
 them stay local: all rights reserved by INSCRIBE, private research use only -- see README.md, "Data").
 
-A tablet face becomes a height field on a 0.1 mm grid, built as E:/agents/LinA/inscribe_work/heightfield.py builds
-it, so that sign boxes registered there apply unchanged:
+A tablet face becomes a height field on a 0.1 mm grid, built as heightfield.py of the local INSCRIBE incision study
+builds it (that code stays local), so that sign boxes registered there apply unchanged:
 - the model frame is kept when its z axis is (within 20 degrees) the thinnest principal axis, else the PCA frame;
 - side +1 is the face whose outward normal is +z, side -1 the -z face, mirrored in x so that it reads like the obverse;
 - column = floor((x - x0) / PIX), row = floor(H - 1 - (y - y0) / PIX), row 0 at the top;

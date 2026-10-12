@@ -52,9 +52,11 @@ A commit message or presentation page cannot promote a claim.
 
 Historical science runs through `r573`; the maintenance-only project interval
 574–616 is followed by evidence-intake and controlled follow-up science
-`r617`–`r686`. The missing `r622` address is intentional, and `r625`–`r628`
-contain parallel registered scripts rather than a forced renumbering of work
-that was independently queued.
+`r617`–`r686` and the 2026 reevaluation rounds `r687`–`r729`
+([`REEVALUATION_2026_09.md`](REEVALUATION_2026_09.md)). The missing `r622`
+address is intentional; `r671`–`r673` and `r722` are also unused, and no
+record says why. `r625`–`r628` contain parallel registered scripts rather
+than a forced renumbering of work that was independently queued.
 
 Use:
 
@@ -159,7 +161,7 @@ and unevaluated. Read
 the checked JSON is closed by
 [`r685_site_conditioned_support_recalibration.schema.json`](schemas/r685_site_conditioned_support_recalibration.schema.json).
 
-R686 is the latest standalone scientific audit, not an interface edition and
+R686 is the latest standalone deployment-transport audit, not an interface edition and
 not a replacement for R685's distinct R657 recalibration. It tests whether
 R662's historical global syllabogram-control-like deployment description for
 `*118` transports across artifacts, sites, and supports. Its primary method

@@ -28,7 +28,8 @@ python tools/build_corpus_exports.py
   - Pipeline: detect, classify, order into lines, rescore with a sign-bigram model, split words with a word-break model.
   - Needs PyTorch and torchvision (the `D:/PyEnv/torch` environment). The dataset builders need only PIL and numpy.
   - Held-out scores, the benchmark against BOTHROS and data licences are in `signreader/README.md`. Torch-free unit
-    tests: `tests/test_signreader_layout.py`.
+    tests: `tests/test_signreader_layout.py`, `tests/test_signreader_pr14.py` and
+    `tests/test_signreader_pr14_default.py`.
 - `image_catalogue/` holds the polite, robots-aware collectors for the photographs and drawings the reader uses.
   - Sources: Wikimedia Commons, SigLA, linearb.xyz, among others.
   - Uses `requests` and writes one manifest row per file.

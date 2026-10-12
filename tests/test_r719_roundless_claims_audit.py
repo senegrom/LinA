@@ -2,6 +2,7 @@
 settle mechanically carries a hand verdict, none is LOST, and the stale wording it found is corrected."""
 import importlib.util
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -46,7 +47,9 @@ class R719RoundlessClaimsAudit(unittest.TestCase):
         self.assertIn("closes on 60% of testable sections (one-sided bound 79%)", readme)
         self.assertNotIn("fails its within-corpus null", readme)
         self.assertNotIn("no randomness", readme)
-        self.assertIn("Rounds 1-719", abstract)
+        period = re.search(r"Program period: Rounds 1-(\d+) ", abstract)
+        self.assertIsNotNone(period)
+        self.assertGreaterEqual(int(period.group(1)), 719)
         self.assertNotIn("573-round", abstract)
         self.assertNotIn("maintained through Round 717", (ROOT / "STATE.md").read_text(encoding="utf-8"))
 

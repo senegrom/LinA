@@ -14,6 +14,9 @@ and 2026 source audits continue through `r686` (with intentional gaps
 and parallel registered scripts in several batches). These rounds are complete at the
 resolution of the currently inspected evidence. They improve provenance and
 future testability but move no r573 headline.
+Rounds from `r687` on (the September 2026 reevaluation and the rounds after it)
+are recorded in [`REEVALUATION_2026_09.md`](REEVALUATION_2026_09.md), not in
+this roadmap.
 
 ## Adjudicated status
 
@@ -301,8 +304,7 @@ is the orthographic companion. The standalone
 [`R685 site-conditioned support recalibration`](R685_SITE_CONDITIONED_SUPPORT_RECALIBRATION.md),
 validated by its closed
 [`report schema`](schemas/r685_site_conditioned_support_recalibration.schema.json),
-is the site-conditioned companion. The latest programme round is the
-standalone
+is the site-conditioned companion. The latest standalone deployment-transport audit is the
 [`R686 artifact/site deployment-transport audit`](R686_ARTIFACT_SITE_DEPLOYMENT_TRANSPORT.md),
 validated by its closed
 [`report schema`](schemas/r686_artifact_site_deployment_transport.schema.json).

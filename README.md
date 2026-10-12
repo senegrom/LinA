@@ -1,9 +1,9 @@
 # Linear A — A Source-Critical Computational Study
 
-> **The Bronze-Age script of Minoan Crete: a frozen r573 whole-corpus model followed by controlled r617–r686 external-evidence, source-alignment, and leakage-safe calibration tests.**
+> **The Bronze-Age script of Minoan Crete: a frozen r573 whole-corpus model followed by controlled r617–r686 external-evidence, source-alignment, and leakage-safe calibration tests and the r687–r729 reevaluation.**
 
 ![status](https://img.shields.io/badge/status-source--aligned%2C%20lexical%20claims%20firewalled-blue)
-![rounds](https://img.shields.io/badge/programme-r714-blue)
+![rounds](https://img.shields.io/badge/programme-r729-blue)
 ![analyses](https://img.shields.io/badge/scientific%20scripts-230%2B-blue)
 ![paper](https://img.shields.io/badge/paper-PAPER__admin__system-informational)
 ![affiliation](https://img.shields.io/badge/affiliation-~16%25%20%5B0.05--0.30%5D%20prior--dominated-orange)
@@ -15,7 +15,7 @@
 
 ## TL;DR
 
-Linear A is the writing system of Minoan Crete (c. 1800–1450 BCE). It has been undeciphered for over a century. This project is a long-running, **numbered programme through r686**: a whole-corpus descriptive investigation through r573 followed by controlled external-evidence, source-alignment, and robustness rounds r617–r686 over the committed 1,721-record snapshot. Its inherited headline is **"function recovered, language mostly not,"** but r664–r686 now expose and calibrate the evidence behind that rendering instead of presenting it as undifferentiated English. The project does not claim word-for-word decipherment.
+Linear A is the writing system of Minoan Crete (c. 1800–1450 BCE). It has been undeciphered for over a century. This project is a long-running, **numbered programme through r729**: a whole-corpus descriptive investigation through r573; controlled external-evidence, source-alignment, and robustness rounds r617–r686 over the committed 1,721-record snapshot; and the 2026 reevaluation rounds r687–r729 (`docs/REEVALUATION_2026_09.md`). Its inherited headline is **"function recovered, language mostly not,"** but r664–r686 now expose and calibrate the evidence behind that rendering instead of presenting it as undifferentiated English. The project does not claim word-for-word decipherment.
 
 1. **The administrative *function* is substantially recovered.** KU-RO = "total" verifies arithmetically across the corpus (p ≈ 0.001). Commodity logograms, the `PN < CLASSIFIER < COMMODITY < NUMERAL` entry template (held-out accuracy 99.5% on the current corpus, R485/R712), decimal+fractional metrology, the rigid libation-formula slot order, place names, and personnel records are all parseable. About **66.5% of word types can be assigned a function or class**, 8.3% are securely *read*, and 25.2% remain opaque (coverage v3 on the current corpus, R712; **token-level opacity 13.9%**). On the uncorrected baseline, where 711 glyph-damaged tokens counted as clean words, the figures were 74.8 / 6.5 / 18.7. A full function-level rendering of every inscription is in **`CORPUS_TRANSLATION.md`**. At the *sign* level the script is overwhelmingly pronounceable — READ signs carry **85.8% of sign occurrences**. The deeper geography is a **partition** (r526–r553): the script, entry template, orthographic convention, and metrology are **pan-Cretan** — and Phaistos's MM II tablets already carry it without the chancery (r548), though with one early archive time and place cannot be separated (r554) — while the accounting regimes are **site-local**: the operator chancery is a late Hagia Triada house practice (damage-robust, r547), Khania runs a roundel-receipt regime with no confirmed satellite, and Zakros — with Arkhanes — represents the island-default configuration (shared format, no chancery). KU-RO closes on **60%** of testable sections (15/25; one-sided damage bound 79%). The capstone bound (r559/r572, current corpus): **93.9% of everything written is formula + names + numbers** — the open-and-opaque residue where new linguistic content could hide is **4.75%** (216 tokens).
 
@@ -232,7 +232,7 @@ This README leads with the current converged state. The round-by-round history i
 | **Corpus** | 1,721 inscriptions (GORILA via lineara.xyz); ~1,237 word-types, ~3,591 lexical tokens, hapax-dominated |
 | **Sites** | 53 findspots — Hagia Triada (~64% of tokens), Khania, Zakros, Phaistos, and ~40 further Cretan sites, plus a small off-island tail |
 | **Scribes** | 102 hands identified (51 with 5+ tablets) |
-| **Rounds** | Numbered programme through r686: scientific work r1–r573 and r617–r686 (with intentional gaps); r574–r616 were maintenance-only |
+| **Rounds** | Numbered programme through r729: scientific work r1–r573 and r617–r729 (with gaps); r574–r616 were maintenance-only |
 | **Analysis code** | standard-library Python 3 only; numbered self-contained scripts and sibling results in [`analysis/`](analysis/), with historical paths frozen |
 | **Method** | mandatory within-corpus null tests + held-out validation; no third-party numerics; no phonetic decipherment beyond standard readings |
 | **Coverage grading** | every word-type graded READ / FUNCTION-ASSIGNED / OPAQUE (coverage v3) |
@@ -289,7 +289,7 @@ cd LinA
 python analysis/<round-script>.py     # any analysis/rNNN_*.py — prints and writes *_results.txt
 ```
 
-The committed corpus snapshot is in `data/lineara.xyz/inscriptions.json` (1,721 database records, JSON) and `data/linear_a_corpus.tsv` (compact TSV). No API calls, no network dependencies — everything is local and deterministic. The test suite (`python -m unittest discover -s tests`, 446 tests) passes on a fresh checkout, Windows included. The pre-registered predictions ledger is `analysis/r563_predictions_ledger_results.txt`.
+The committed corpus snapshot is in `data/lineara.xyz/inscriptions.json` (1,721 database records, JSON) and `data/linear_a_corpus.tsv` (compact TSV). No API calls, no network dependencies — everything is local and deterministic. The test suite runs with `python -m unittest discover -s tests`. On 2026-10-12, after R729 and the hygiene pass that followed it, it has 559 tests; the full run on Windows passes with 6 skips, or 3 with the local research inputs. The last recorded run on a fresh checkout was at 446 tests (1f3b10e, 2026-09-28). The pre-registered predictions ledger is `analysis/r563_predictions_ledger_results.txt`.
 
 ---
 
@@ -323,6 +323,7 @@ LinA/
 │   ├── rNNN_*.py                      ← one self-contained script per round, each with a sibling *_results.txt
 │   ├── r563_predictions_ledger_results.txt  ← 35 pre-registered predictions for future finds
 │   ├── r617_* … r686_*                ← external-evidence/follow-up programme and saved outputs (with gaps)
+│   ├── r687_* … r729_*                ← 2026 reevaluation rounds and saved outputs (r722 unused)
 │   └── *_results.txt                  ← machine-readable outputs
 │
 └── data/

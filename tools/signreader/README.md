@@ -102,21 +102,27 @@ editors could not.
 ### Word breaks
 
 The sign maps record which word each sign belongs to, so every pair of neighbouring syllabic signs on a line is labelled
-"break" or "no break" (`build_boundaries.py`: 4,702 pairs, 762 breaks). The spacing rule alone (gap wider than 0.45
-median sign widths) finds only 38 % of the breaks.
+"break" or "no break" (`build_boundaries.py`). PR #14's maps, which the default reader uses, give 4,763 pairs and 783
+breaks; 43fe7cf's maps, which the previous default used, gave 4,702 and 762. The spacing rule alone (gap wider than
+0.45 median sign widths) finds only 45 of the 121 held-out breaks (37 %; on 43fe7cf's maps 45 of 118, 38 %).
 
 The word-break model (`train_boundary.py`) is a ResNet-18 that looks at the stretch from the centre of the left sign
 to the centre of the right one, so it sees dividers as well as spacing, plus the gap width. `boundary_combo.py` chose,
-on the validation pairs, to call a break when the spacing rule fires *or* the model's probability is at least 0.75.
+on the validation pairs, to call a break when the spacing rule fires *or* the model's probability is at least 0.7. For
+the previous default it chose the same rule with 0.75.
 
-| Held-out pairs (865, 118 breaks) | Precision | Recall | F1 | F1 of the spacing rule |
+| Held-out pairs (866, 121 breaks) | Precision | Recall | F1 | F1 of the spacing rule |
 |---|---|---|---|---|
-| Photographs | 70.2 % | 56.9 % | 0.629 | 0.532 |
-| Drawings | 65.3 % | 78.3 % | 0.712 | 0.558 |
-| All | 67.2 % | 67.8 % | 0.675 | 0.545 |
+| Photographs | 69.2 % | 60.0 % | 0.643 | 0.519 |
+| Drawings | 78.5 % | 83.6 % | 0.810 | 0.552 |
+| All | 74.4 % | 71.9 % | 0.731 | 0.536 |
 
-End to end, with the v1 + v2 classifiers, whole words read correctly rise from 32.9 % to 40.0 % on drawings and from
-19.8 % to 21.0 % on photographs. Sign scores do not change.
+The previous default (865 held-out pairs, 118 breaks) scored precision 70.2 %, 65.3 % and 67.2 % (photographs,
+drawings, all), recall 56.9 %, 78.3 % and 67.8 %, and F1 0.629, 0.712 and 0.675 (spacing rule 0.532, 0.558 and
+0.545).
+
+End to end, with the v1 + v2 classifiers and the previous default's word-break model, whole words read correctly rise
+from 32.9 % to 40.0 % on drawings and from 19.8 % to 21.0 % on photographs. Sign scores do not change.
 
 ### Detector v2 (with Linear B)
 
@@ -335,8 +341,8 @@ Sites (rows not corrected for the 16 sites):
 **What it means.** Training on PR #14's corrected maps does not measurably change what the classifier reads right on
 the signs the corrections leave alone: no gain and no harm beyond about half a point. Its measurable effect is that
 ruling lines become a class of their own instead of tens, at no cost to the tens. The full reader adds numeral
-strokes up, so a ruling line read as 10 adds 10 to a total; that end-to-end effect was not measured (the next section
-registers that measurement). As registered, none of this bears on whether PR #14's readings are right. The default
+strokes up, so a ruling line read as 10 adds 10 to a total; that end-to-end effect was not measured here (the next
+section measures it). As registered, none of this bears on whether PR #14's readings are right. The default
 reader then still used the 43fe7cf maps; since the next section's test it uses PR #14's. The three runs took 45-46
 minutes each.
 
@@ -363,11 +369,11 @@ that it does, b − a varies less than a2 − a, and condition 3 below leans tow
 **Shared.**
 - the SigLA and Linear B indexes;
 - the splits: the 24 held-out documents are test in both arms;
-- the default recipe, with the epochs the current default models record: `train_detector.py 12`,
-  `train_classifier.py 30`, `train_classifier_v2.py 18 12`, `train_classifier_v3.py 15 10`, `select_classifiers.py`,
-  the word-break steps (`train_boundary.py 25`) and `reader.py eval`. The test refuses an arm whose results record
-  other epochs, or whose v2 and v3 record other training-crop counts than its indexes hold (both skip unreadable
-  pictures silently).
+- the default recipe, with the epochs the previous default's models (v1 + v3, 43fe7cf maps) record:
+  `train_detector.py 12`, `train_classifier.py 30`, `train_classifier_v2.py 18 12`, `train_classifier_v3.py 15 10`,
+  `select_classifiers.py`, the word-break steps (`train_boundary.py 25`) and `reader.py eval`. The test refuses an arm
+  whose results record other epochs, or whose v2 and v3 record other training-crop counts than its indexes hold (both
+  skip unreadable pictures silently).
 
 **Evaluation.** `compare_default_pr14.py` scores each arm's stored readings again, document by document, with
 `scoring.py`:
@@ -378,10 +384,10 @@ that it does, b − a varies less than a2 − a, and condition 3 below leans tow
   cannot go below 2 / 2^m (0.25 for three documents).
 
 `eval_rulings_pr14.py` records what each arm reads at every ruling line, with the true boxes and with the detector's.
-IoU does not work for these long, thin boxes: the current default's detector boxes 8 of the 12 scored ruling lines,
+IoU does not work for these long, thin boxes: the previous default's detector boxes 8 of the 12 scored ruling lines,
 reads all 8 as 10, and only 2 of them reach IoU 0.5. So a detection matches a ruling line when its vertical span
 contains the line's centre, it is at least 3 times as wide as high, and it spans at least 25 % of the line's width.
-On the current default's detections this matches those 8 and both ZA 15b lines, and none of the 49 sign boxes that
+On the previous default's detections this matches those 8 and both ZA 15b lines, and none of the 49 sign boxes that
 cross a line's centre. The script also:
 - records every '—' read elsewhere, and whether it splits a total ('90', '—', '7' instead of 97);
 - writes each arm's readings again with every numeral read at a ruling line relabelled '—', so that the numeral
@@ -404,7 +410,7 @@ harm counts on a view when all of these hold there:
 If no harm counts on either view, the verdict is ADOPT: the reader trained on PR #14's maps becomes the default.
 Otherwise it is KEEP. Until a2 has run, a difference that meets 1 and 2 gives PENDING_NOISE_CONTROL. No gain has to be
 shown, since the maps are corrections. Losses in precision or whole words do not block ADOPT, and neither does arm b
-scoring below the current default. Unlike the k-fold rule, a harm counts even if the noise control is itself
+scoring below the previous default. Unlike the k-fold rule, a harm counts even if the noise control is itself
 significant, since ADOPT is what the rule returns when nothing is shown. Such a KEEP is labelled "noise control
 significant". The verdict is CHECKS_FAILED if:
 - the arms' held-out documents or gold signs differ;
@@ -429,7 +435,7 @@ photographs and 5 on drawings (photographs: 6, 17, 31, 50, 69 and 82 % at 1-6 po
 - sign precision and whole words;
 - signs found with the common true boxes, with the fixed configuration, and on the other held-out faces;
 - the same readings scored against R710's current corpus;
-- arms a, b and a2 against the current default.
+- arms a, b and a2 against the previous default (v1 + v3, 43fe7cf maps).
 
 **Expectation, stated before any run** (`compare_default_pr14.py --expectation` reproduces the counts and the power):
 - PR #14's map has 12 ruling lines on the 45 held-out images that `reader.py eval` reads: HT 117a (one on the
@@ -650,7 +656,7 @@ our validation split, not on this benchmark.
 
 | Source | Use | Licence / status |
 |---|---|---|
-| lineara.xyz `items_image_map.js`: ~15,600 sign boxes with labels on 3,038 photos and drawings | main training and test data | the data file's author disclaims copyright; the images are GORILA plates (© École française d'Athènes), local research copies |
+| lineara.xyz `items_image_map.js`: ~15,600 sign boxes with labels on 3,065 photos and drawings (before the escaped-name fix of 2026-10-04: 15,346 boxes on 3,038) | main training and test data | the data file's author disclaims copyright; the images are GORILA plates (© École française d'Athènes), local research copies |
 | SigLA (sigla.phis.me): 5,033 labelled sign boxes on 787 tracings | extra Linear A training data | CC BY-NC-SA 4.0: non-commercial; models trained with it are non-commercial too |
 | linearb.xyz (github.com/mwenge/LinearBExplorer): 16,318 Linear B sign boxes; 13,211 labelled by transcription order (checked visually on 15 images) | Linear B pretraining (classifier v2, detector v2) | no licence stated: local research copy only |
 | Wikimedia Commons museum photos | out-of-distribution checks | per-file free licences (see the catalogue manifest) |
@@ -764,6 +770,12 @@ python make_bench_work.py BENCH  # indexes with BOTHROS's held-out tablets moved
 python benchmark_bothros.py --cls v1,v2 --bothros-records oracle_la_classifier_la_oracle.json
 ```
 
-The reported models were trained before `build_dataset.py` found the lineara.xyz images saved under escaped file names
-('?', '<', '>'; fixed 2026-10-04). Rebuilding `index.json` now adds those 27 images (235 boxes: 25 training images and
-2 validation images, none held out). Otherwise the three dataset indexes are reproduced exactly.
+The models of the main work directory and the benchmark's classifiers were trained before `build_dataset.py` found the
+lineara.xyz images saved under escaped file names ('?', '<', '>'; fixed 2026-10-04). The main work directory holds the
+previous default (v1 + v3, 43fe7cf maps), v4, detector v2 and the collation readers. The INSCRIBE runs, both PR #14
+tests and the default adopted on 2026-10-12 were trained with those images. Rebuilding `index.json` from the 43fe7cf
+clone now adds those 27 images (235 boxes: 25 training images and 2 validation images, none held out). Ten of the new
+training boxes are '*21M' (on PH(?)31a/b). That brings '*21M' from 4 to 14 training boxes and makes it a class, so there
+are 154 classes instead of 153 and the class numbers after it shift by one. `build_sigla.py` takes its splits from
+`index.json`, so four SigLA documents then change split: KNZg<21> and THE8 move to training, PE6 and PHWc42 to
+validation. Otherwise the three dataset indexes are reproduced exactly.

@@ -10,6 +10,10 @@ entry point for maintained code and new analysis rounds.
 - **Scientific analysis ledger:** historical scripts through `r573`, followed by
   external-evidence and controlled follow-up work `r617`–`r686` (with
   intentional gaps and some round numbers containing parallel registered tests).
+- **Reevaluation and follow-up rounds:** `r687`–`r691` are the September 2026
+  reevaluation, and `r692`–`r729` are its follow-up rounds (`r722` was never
+  used). Each round is documented in
+  [`docs/REEVALUATION_2026_09.md`](docs/REEVALUATION_2026_09.md).
 - **Maintenance-only interval:** git-log rounds 574–616 changed documentation,
   generated surfaces, and audits without adding scientific scripts.
 - The numbering gap is intentional; old scientific filenames remain stable

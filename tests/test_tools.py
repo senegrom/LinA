@@ -63,6 +63,65 @@ class RepoAuditTests(unittest.TestCase):
             self.assertEqual(report.warnings, 0)
             self.assertEqual(report.highest_analysis_round, 1)
 
+    def test_escapes_in_source_are_not_unc_paths(self) -> None:
+        # tools/lineara_js_to_json.py:33 and analysis/r478_admin_entry_template.py:753.
+        escapes = (
+            r'''_ES6_ESCAPE = re.compile(r"\\u\{([0-9A-Fa-f]+)\}")''',
+            r'''wrap("SEGMENTATION RULE (non-circular): split on \"\\n\"; each line "''',
+        )
+        for line in escapes:
+            self.assertEqual(repo_audit._path_hits(line + "\n"), [], line)
+
+    def test_drive_and_unc_paths_are_still_flagged(self) -> None:
+        # Built from pieces, so that this file does not itself contain a machine path.
+        backslash = chr(92)
+        lines = (
+            'DATA = r"' + "E" + ':/data/lineara.xyz/inscriptions.json"',
+            "DATA = r'" + "C" + ":" + backslash + "data" + backslash + "inscriptions.json'",
+            'SHARE = r"' + backslash * 2 + "fileserver" + backslash + 'share"',
+            'SHARE = "' + backslash * 4 + "fileserver" + backslash * 2 + 'share"',
+        )
+        for line in lines:
+            self.assertEqual([hit for hit, _ in repo_audit._path_hits(line + "\n")], [1], line)
+
+    def test_pairing_exception_is_one_note_and_other_orphans_still_warn(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            analysis = Path(tmp) / "analysis"
+            analysis.mkdir()
+            for name in (
+                "r643_cretan_hieroglyphic_operator_screen.py",
+                "r643_cretan_hieroglyphic_operator_screen_results.txt",
+                "r643_cretan_hieroglyphic_operator_screen_core.py",
+                "r002_orphan.py",
+                "r003_orphan_results.txt",
+            ):
+                (analysis / name).write_text("# fixture\n", encoding="utf-8")
+            findings, scripts, results, _ = repo_audit.audit_round_pairs(Path(tmp))
+            codes = sorted((item.severity, item.code, item.path) for item in findings)
+            self.assertEqual(
+                codes,
+                [
+                    ("NOTE", "DUPLICATE_ANALYSIS_ROUND", "analysis"),
+                    ("NOTE", "PAIRING_EXCEPTIONS", "analysis"),
+                    ("WARNING", "ROUND_RESULT_MISSING", "analysis/r002_orphan.py"),
+                    ("WARNING", "ROUND_SCRIPT_MISSING", "analysis/r003_orphan_results.txt"),
+                ],
+            )
+            self.assertEqual((scripts, results), (3, 2))
+
+    def test_pairing_exceptions_name_unpaired_archive_files(self) -> None:
+        analysis = ROOT / "analysis"
+        for name, reason in repo_audit.PAIRING_EXCEPTIONS.items():
+            self.assertTrue(reason.strip(), name)
+            self.assertTrue((analysis / name).is_file(), f"{name} is gone; drop its exception")
+            if name.endswith("_results.txt"):
+                partner = name.removesuffix("_results.txt") + ".py"
+            else:
+                partner = name.removesuffix(".py") + "_results.txt"
+            self.assertFalse(
+                (analysis / partner).exists(), f"{name} is paired now; drop its exception"
+            )
+
 
 class CorpusDeltaTests(unittest.TestCase):
     def test_crosswalk_and_frequency_crossing(self) -> None:

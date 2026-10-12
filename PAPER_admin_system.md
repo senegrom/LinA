@@ -63,7 +63,7 @@ A transparent rule-based classifier (R476, the capstone synthesis) assigns every
 | TOTAL_ONLY | 2 | 0.1% | total/summary marker, little other content |
 | ARREARS | 1 | 0.1% | KI-RO deficit / amount-owed list |
 
-*Correction (R713).* LIBATION is assigned by support, and the 44 Zakros ledgers mistagged "Stone vessel" in the source data were counted as libation texts (45 of the 53 Zakros records). On the current corpus, Zakros has 3 LIBATION records and LIBATION falls from 238 to 196 corpus-wide.
+*Correction (R713).* LIBATION is assigned by support, and the 44 Zakros ledgers mistagged "Stone vessel" in the source data were counted as libation texts (45 of the 53 Zakros records). On the current corpus, Zakros has 3 LIBATION records and LIBATION falls from 238 to 197 corpus-wide (R713; R728 adds KN Zg 57b).
 
 **91.1% of inscriptions receive a positive functional genre**; 8.9% are honestly left unclassifiable (fragments are not force-fitted). The shape resolves into three blocks: ~1,027 single-tag **sealings** (~60% of all records), ~299 economic **account** documents, and 238 **cult/libation** inscriptions.
 

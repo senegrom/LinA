@@ -6,7 +6,8 @@ utility adds guardrails around that ledger while preserving its paths.  It
 checks:
 
 * canonical project entry points;
-* ``rNNN_name.py`` / ``rNNN_name_results.txt`` pairing;
+* ``rNNN_name.py`` / ``rNNN_name_results.txt`` pairing, apart from the files
+  listed with their provenance in ``PAIRING_EXCEPTIONS``;
 * duplicate analysis-round identifiers;
 * broken local Markdown links; and
 * machine-specific absolute paths.
@@ -32,8 +33,12 @@ from urllib.parse import unquote
 ROUND_SCRIPT_RE = re.compile(r"^r(?P<round>\d{3})_(?P<stem>.+)\.py$")
 ROUND_RESULT_RE = re.compile(r"^r(?P<round>\d{3})_(?P<stem>.+)_results\.txt$")
 MARKDOWN_LINK_RE = re.compile(r"!?\[[^\]]*\]\((?P<target>[^)]+)\)")
+# Drive paths (letter, colon, slash or backslash) and UNC paths (two backslashes,
+# a server name of two or more characters, a separator, a share name).  Escapes in
+# source text such as r"\\u\{" or "\\n\" have a one-character "server" and no
+# share, so they are not paths.
 WINDOWS_ABS_RE = re.compile(
-    r"(?<![A-Za-z0-9_])(?:[A-Za-z]:[\\/]|\\\\[A-Za-z0-9_.-]+[\\/])"
+    r"(?<![A-Za-z0-9_])(?:[A-Za-z]:[\\/]|\\\\[A-Za-z0-9_.-]{2,}[\\/]+[A-Za-z0-9_.-])"
 )
 POSIX_HOME_RE = re.compile(r"(?<![A-Za-z0-9_])/(?:Users|home)/[A-Za-z0-9_.-]+/")
 
@@ -54,6 +59,60 @@ CANONICAL_PATHS = (
     "tools/repo_audit.py",
     "tools/corpus_delta.py",
 )
+
+# Archive files that break the rNNN_name.py / rNNN_name_results.txt pairing for a
+# recorded reason.  The audit reports them in one NOTE instead of a WARNING each.
+# tests/test_tools.py checks that every entry still names an unpaired file.
+PAIRING_EXCEPTIONS: dict[str, str] = {
+    # Imported helpers: other code imports them; they have no run record of their own.
+    # Do not run the R643 core alone: its main() rewrites the round's results file and
+    # reports/r643/operator_screen.json with the held-out diagnostic that 4cb1440
+    # superseded; tests/test_r643_heldout_scope.py reads that JSON.
+    "r643_cretan_hieroglyphic_operator_screen_core.py": (
+        "helper: R643's registered scorer, moved byte for byte (blob a0d5de8) out of "
+        "r643_cretan_hieroglyphic_operator_screen.py by 4cb1440, which rewrote that file "
+        "as the scope-corrected entry point that imports this one and writes the round's "
+        "results file"
+    ),
+    "r654_consensus_translation_data.py": (
+        "helper: static R654 decision data with no I/O; imported by the preserved generator "
+        "r654_consensus_translation_edition_source.txt and loaded by R682, R702, R703 and R710"
+    ),
+    # R410 (448601d) is a written audit committed with three probe scripts.
+    "r410_audit_probe.py": (
+        "R410 probe; its numbers are printed in the appendix of "
+        "r410_critical_meta_audit_results.txt"
+    ),
+    "r410_audit_probe2.py": (
+        "R410 exploratory probe (Thera and *301 counts by substring, both replaced "
+        "in r410_audit_probe.py); output not recorded"
+    ),
+    "r410_audit_probe3.py": (
+        "R410 probe: exact site=='Thera' count and support split. "
+        "r410_critical_meta_audit_results.txt:280-282 quotes both (18 records: 9 clay vessel, "
+        "6 tablet, 1 stone, 1 loom weight, 1 triton) but credits r410_audit_probe.py, "
+        "which prints only the count"
+    ),
+    "r410_critical_meta_audit_results.txt": (
+        "R410's written audit, committed with r410_audit_probe*.py in 448601d; "
+        "no r410_critical_meta_audit.py in the history"
+    ),
+    # Results committed without any script (the gap is noted in analysis/README.md).
+    # Keep the expected script names free: R626 imports
+    # r623_asasa_formula_hypothesis_audit.py if that file exists.
+    "r623_asasa_formula_hypothesis_audit_results.txt": (
+        "results-only commit a3616fa; no script under any name in the history"
+    ),
+    "r624_terminal_je_followup_results.txt": (
+        "results-only commit 1984c52; no script under any name in the history"
+    ),
+    # A captured unittest log, not a round's run record: 2482e1b committed it with
+    # the test module whose run it records. No script of the expected name is in the history.
+    "r654_consensus_translation_edition_test_results.txt": (
+        "unittest log of tests/test_r654_consensus_translation.py (11 tests, 2482e1b), "
+        "a test file deleted in a1661ca"
+    ),
+}
 
 SKIP_LINK_SCHEMES = (
     "http://",
@@ -176,8 +235,12 @@ def audit_round_pairs(root: Path) -> tuple[list[Finding], int, int, int | None]:
             results[f"{round_id:03d}:{stem}"] = (round_id, path)
 
     findings: list[Finding] = []
+    excepted = 0
     for key, (_round_id, path) in scripts.items():
         if key not in results:
+            if path.name in PAIRING_EXCEPTIONS:
+                excepted += 1
+                continue
             expected = path.with_name(f"{path.stem}_results.txt")
             findings.append(
                 Finding(
@@ -190,6 +253,9 @@ def audit_round_pairs(root: Path) -> tuple[list[Finding], int, int, int | None]:
 
     for key, (_round_id, path) in results.items():
         if key not in scripts:
+            if path.name in PAIRING_EXCEPTIONS:
+                excepted += 1
+                continue
             expected = path.with_name(path.name.removesuffix("_results.txt") + ".py")
             findings.append(
                 Finding(
@@ -199,6 +265,19 @@ def audit_round_pairs(root: Path) -> tuple[list[Finding], int, int, int | None]:
                     f"expected sibling script {expected.name!r}",
                 )
             )
+
+    if excepted:
+        findings.append(
+            Finding(
+                "NOTE",
+                "PAIRING_EXCEPTIONS",
+                "analysis",
+                (
+                    f"{excepted} archive file(s) break the script/results pairing "
+                    "for reasons recorded in PAIRING_EXCEPTIONS (tools/repo_audit.py)"
+                ),
+            )
+        )
 
     for round_id, paths in sorted(by_round.items()):
         if len(paths) > 1:
