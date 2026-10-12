@@ -19,7 +19,12 @@ entry point for maintained code and new analysis rounds.
 - The numbering gap is intentional; old scientific filenames remain stable
   citation addresses.
 
-## Current r617–r686 outcome
+## Current outcome: r617–r686 and the 2026 reevaluation r687–r729
+
+The bullets below give the outcome of `r617`–`r686`. The 2026 reevaluation
+rounds `r687`–`r729` came after them; their outcomes are in
+[`docs/REEVALUATION_2026_09.md`](docs/REEVALUATION_2026_09.md), and
+[`STATE.md`](STATE.md) gives the current state.
 
 - `r617`: the pinned public source contains no new records relative to the
   committed 1,721-record snapshot; it supplies six transcription corrections,
@@ -33,8 +38,8 @@ entry point for maintained code and new analysis rounds.
 - `r621`: no recurrence threshold crossing and no lexical promotion.
 - `r623`/`r624`: literature audit (Davis 2026) — formula architecture replicates
   at class level; no specific lexical/syntactic reading is supported;
-  terminal `-JE` emerges as a positional candidate (results committed; the
-  original scripts were not recovered from the stalled CI batch).
+  terminal `-JE` emerges as a positional candidate (results committed without
+  their scripts, a3616fa and 1984c52).
 - `r625`–`r628`: `-JE` survives source/site/genre robustness screens as a
   robust unnamed relational-ending *candidate*; paradigm-network, uncertainty,
   held-out-productivity, and formula-gap gates cannot decide it (they fail
@@ -339,7 +344,9 @@ entry point for maintained code and new analysis rounds.
   sign-for-sign consistent. Every 2026 SigLA release document is now
   reconciled; overlay in `data/provenance/r647_sigla_gap_overlay.tsv`.
 
-The core r573 coverage and affiliation statements are unchanged. Full outputs
+`r617`–`r686` leave the core r573 coverage and affiliation statements
+unchanged. Later, R712 corrected the coverage line on the current corpus and
+R718 withdrew the two affiliation negatives as untested (`STATE.md`). Full outputs
 are the numbered `analysis/r617_*` through `analysis/r686_*` ledger (with the
   declared gaps), machine-readable companions under `reports/`, and batch
   summaries under `reports/batches/`.

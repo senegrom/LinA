@@ -202,7 +202,7 @@ for weights 1 and 2). The run without renders scored higher on validation still 
 
 | Classifier (true boxes, held-out documents) | Val | Photos, top-1 / top-5 | Drawings, top-1 / top-5 | Renders of KH 5 and PH 6, top-1 |
 |---|---|---|---|---|
-| v3, the reader's (index before the file-name fix) | | 69.0 / 84.5 % | 85.1 / 95.3 % | 75.8 % |
+| v3 of the previous default reader (43fe7cf maps; index before the file-name fix) | | 69.0 / 84.5 % | 85.1 / 95.3 % | 75.8 % |
 | v3r, no renders (fixed index) | 70.4 % | 69.2 / 84.9 % | 86.0 / 96.0 % | 71.8 % |
 | v3r, renders at weight 1 | 69.7 % | 68.7 / 86.4 % | 85.9 / 95.1 % | 78.3 % |
 | v3r, renders at weight 2 | 69.7 % | 67.9 / 84.5 % | 86.0 / 95.0 % | 76.5 % |
@@ -213,9 +213,11 @@ Compared sign by sign with the run without renders (`compare_v3r.py base r4`):
 - drawings: 25 against 31 (p = 0.50).
 
 The render column covers only 50 signs. `eval_renders_v3r.py` scores it:
-- the reader's v3, which never saw a render, reads 75.8 % of the held-out renders;
+- the previous default reader's v3, which never saw a render, reads 75.8 % of the held-out renders;
 - relighting helps: it reads 86 % of those signs right under at least one light, and 80 % from the mean over all
   twelve.
+
+The default adopted on 2026-10-12 has not been run on the renders.
 
 **Cross-validated, all tablets.** The held-out documents include only one Khania and one Phaistos tablet. The question
 therefore needs the per-tablet folds of the collation readers (`train_classifier_kfold_v3r.py`): five folds, run twice
@@ -242,9 +244,9 @@ Two things would add them:
 - INSCRIBE's seven inscribed bars (about 60 signs), whose faces need per-face frames;
 - HT 114, a held-out tablet, which would add render test signs.
 
-The more useful finding may be the other way round. The reader already reads relit renders of tablets it never saw at
-about the rate it reads photographs, and better when it can choose the light. The 3D models could therefore serve as a
-third witness beside photograph and drawing when checking transcriptions.
+The more useful finding may be the other way round. The previous default reader's v3 already reads relit renders of
+tablets it never saw at about the rate it reads photographs, and better when it can choose the light. The 3D models
+could therefore serve as a third witness beside photograph and drawing when checking transcriptions.
 
 The renders, their index and every model trained on them stay in the local work directory. Only this code and these
 statistics are committed. The default reader does not use them.
@@ -636,8 +638,9 @@ our validation split, not on this benchmark.
   Our models follow lineara.xyz, so their "RA2" on HTWa1008 and HTWa1011 is lineara.xyz's reading of those signs.
 
 **Known weaknesses:**
-- On photographs, numerals and small strokes are often missed, and the first choice for a sign is still wrong more
-  often than BOTHROS's when the right one is among the top 5 (see the benchmark).
+- On photographs, numerals and small strokes are often missed. With the previous default, the first choice for a sign
+  was still wrong more often than BOTHROS's when the right one was among the top 5 (see the benchmark, which has not
+  been rerun for the 2026-10-12 default).
 - The detector costs about 7 points of signs found on photographs (63.5 % with its boxes, 70.6 % with the true
   boxes). A detector at higher resolution is the next lever; training one here is CPU-bound on the loader.
 - Training images are mostly scans of printed plates, so accuracy on museum photos is lower.

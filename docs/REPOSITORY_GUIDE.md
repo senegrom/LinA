@@ -89,10 +89,13 @@ not add them.
 ## Generated outputs
 
 Generated files should identify their generator, input snapshot, and whether
-manual edits will be overwritten. The `r617`–`r621` Actions workflow downloads
-the pinned public candidate snapshot, runs that sequence, uploads an artifact,
-and commits changed deterministic outputs directly to `master` using a
-`[skip research]` loop guard. R623–R634 consume committed derived manifests and
+manual edits will be overwritten. Research outputs are regenerated locally and
+committed by hand (`START_HERE.md`, "Maintained commands"). The `r617`–`r621`
+Actions workflow that used to download the pinned public candidate snapshot,
+run that sequence, and commit the outputs directly to `master`
+(`.github/workflows/research-rounds.yml`) was removed in a1661ca (2026-08-13).
+The only workflow left, `repo-audit.yml`, runs the unit tests and the
+structural audit. R623–R634 consume committed derived manifests and
 rights-aware source metadata; protected PDFs, photographs, drawings, RTI files,
 and 3D datasets never become generated repository outputs.
 

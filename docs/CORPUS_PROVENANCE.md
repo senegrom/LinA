@@ -1,15 +1,33 @@
 # Corpus provenance and identifier policy
 
-## Current computational baseline
+## Computational baseline and current corpus
 
-The analyses load
+The frozen baseline is
 [`data/lineara.xyz/inscriptions.json`](../data/lineara.xyz/inscriptions.json), a
-frozen repository snapshot of lineara.xyz containing **1,721 source records**.
-`data/lineara.xyz/LinearAInscriptions.json`, used by R664–R686, is a
-byte-identical alias at SHA-256
-`cb3353688126f77f7f7af3059afed7cd582920fc03926b332057c639c333e660`.
-That is not safely equivalent to a count of physical documents: faces,
+repository snapshot of lineara.xyz containing **1,721 source records**. That
+count is not safely equivalent to a count of physical documents: faces,
 fragments, joins, doubtful texts, and source-specific segmentation differ.
+`data/lineara.xyz/LinearAInscriptions.json`, used by R664–R686, is a
+byte-identical alias. Both files have SHA-256
+`630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4`.
+Most of R664–R686 record
+`cb3353688126f77f7f7af3059afed7cd582920fc03926b332057c639c333e660` instead.
+That is the SHA-256 of the same bytes with a final newline, which R665 pins as
+the normalized JSON hash. The baseline has not changed since it was committed
+(80353c7). It stays the reference snapshot: the analyses up to R709 ran on it.
+
+The current corpus,
+[`data/corpus_current/linear_a_current.json`](../data/corpus_current/linear_a_current.json),
+is the baseline with every adopted correction applied. It is derived:
+`analysis/r710_current_corpus.py` (R710) regenerates it byte for byte from the
+frozen baseline and the committed overlays. R716, R728 and R729 added the
+correction classes E, F and G. Each of them regenerated R711 (the verdict
+rounds), R712 (the synopsis claims) and R713 on the new layer. New work should
+read the current corpus, but some rounds since R710 read the frozen baseline.
+R715 lists errata of the baseline itself. R718 and R723–R726 read it through
+the earlier instruments they re-run, and R720 and R721 take scribe and site
+from it. [`data/corpus_current/README.md`](../data/corpus_current/README.md)
+lists the correction classes and the scripts run on the current corpus.
 
 Never describe the numerical difference between this record count and an
 edition's document total as “missing inscriptions” without an artefact-level
@@ -17,9 +35,10 @@ crosswalk.
 
 ## Pinned public-source reconciliation (R617)
 
-The maintained workflow compares the baseline with the public lineara.xyz
-JavaScript at commit
-`43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a`. The adjudicated delta is:
+R617 compares the baseline with the public lineara.xyz JavaScript at commit
+`43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a`. It is run by hand
+(`START_HERE.md`, “Maintained commands”); the GitHub workflow that used to run
+it was removed in a1661ca. The adjudicated delta is:
 
 - baseline records: 1,721;
 - candidate records: 1,721;
@@ -370,7 +389,9 @@ evidence presently held by the repository.
 5. run `tools/corpus_delta.py` / `r617` and publish the full delta;
 6. score r563 predictions before changing any model;
 7. adjudicate changed readings against edition pages; and
-8. only then update the accepted corpus baseline.
+8. only then adopt the accepted corrections into the current corpus
+   (`data/corpus_current/`, as R716, R717, R728 and R729 did); the frozen
+   baseline is not edited.
 
 The source field `translatedWords` is excluded from evidentiary analysis because
 it contains legacy glosses. It may remain for provenance, but it cannot validate

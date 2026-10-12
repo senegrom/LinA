@@ -40,16 +40,28 @@ Both write only under the gitignored `data/intake/local/`, or under the director
 ## Public-upstream research refresh
 
 ```bash
-mkdir -p data/intake/upstream
+mkdir -p data/intake/upstream reports
 curl -fL \
   https://raw.githubusercontent.com/mwenge/lineara.xyz/43fe7cf1abc8e6bb1ea3228c3a1bd5938709620a/LinearAInscriptions.js \
   -o data/intake/upstream/LinearAInscriptions.js
 python tools/lineara_js_to_json.py \
   data/intake/upstream/LinearAInscriptions.js \
   --map inscriptions \
-  --output data/intake/upstream/inscriptions.json
+  --output data/intake/upstream/inscriptions.json \
+  --duplicate-policy last \
+  --duplicates-report reports/r617_upstream_duplicate_keys.json
 python analysis/r617_external_corpus_reconciliation.py
 ```
 
-The GitHub Actions research workflow runs the full `r617`–`r621` sequence and
-commits deterministic outputs to `master`.
+The pinned upstream file has two conflicting `KH101` entries, and the converter
+rejects duplicate keys by default. `--duplicate-policy last` keeps the last
+entry, as a JavaScript `Map` does, and the report records the hashes of both
+entries and the fields that differ.
+
+No workflow runs this sequence any more. The GitHub Actions research workflow
+that ran `r617`–`r621` and committed their outputs to `master`
+(`.github/workflows/research-rounds.yml`) was removed in a1661ca (2026-08-13).
+Run the sequence locally, review the changes, and commit accepted outputs by
+hand; the full command list is in `START_HERE.md` ("Maintained commands"). The
+only workflow left, `repo-audit.yml`, runs the unit tests and the structural
+audit.
