@@ -9,7 +9,7 @@ CLAIMS (committed value -> current-corpus value; status)
       source r478_admin_entry_template
       C_hoisted                0.9925 -> 0.992       
       C_raw                    0.9919 -> 0.9914      
-      entries                     915 -> 883         
+      entries                     915 -> 884         
       p                         5e-05 -> 5e-05       
   C02 HOLDS           The template predicts held-out entries at 99.3% (vs ~46% random)
       source r485_predictive_validation
@@ -45,24 +45,25 @@ CLAIMS (committed value -> current-corpus value; status)
       gap                         0.6 -> 0.62        
       lo                         0.51 -> 0.51        
       label                    ROBUST -> ROBUST      
-  C09 HOLDS           Commodity-basket modularity Q = 0.21 [0.04, 0.47] is soft (FRAGILE / WIDE)
+  C09 HOLDS_MOVED     Commodity-basket modularity Q = 0.21 [0.04, 0.47] is soft (FRAGILE / WIDE)
       source r489_robustness_audit
-      Q                          0.21 -> 0.24        
+      Q                          0.21 -> 0.13        
       label              FRAGILE / WIDE -> FRAGILE / WIDE
+      why: moved beyond tolerance: ['Q']
   C10 FAILS           Coverage v3, word types: 6.5% READ / 74.8% FUNCTION / 18.7% OPAQUE
       source r572_coverage_v3
       types                      1237 -> 1237        
-      read                        6.5 -> 6.5         
-      func                       74.8 -> 51.7        
-      opaque                     18.7 -> 19.6        
+      read                        6.5 -> 6.6         
+      func                       74.8 -> 51.2        
+      opaque                     18.7 -> 19.1        
       why: criterion not met
   C11 HOLDS_MOVED     Coverage v3, lexical tokens: 15.9% READ / 68.1% FUNCTION / 16.0% OPAQUE
       source r572_coverage_v3
       tokens                     3591 -> 3591        
-      read                       15.9 -> 14.7        
-      func                       68.1 -> 54.5        
-      opaque                       16 -> 11.1        
-      why: moved beyond tolerance: ['read', 'func', 'opaque']
+      read                       15.9 -> 15          
+      func                       68.1 -> 54.6        
+      opaque                       16 -> 10.9        
+      why: moved beyond tolerance: ['func', 'opaque']
   C12 HOLDS           Read signs carry 85.8% of sign occurrences (41.2% of signs read)
       source r572_coverage_v3
       share                      85.8 -> 85.8        
@@ -74,24 +75,25 @@ CLAIMS (committed value -> current-corpus value; status)
       why: moved beyond tolerance: ['residue_pct']
   C14 HOLDS_MOVED     Reachable ceiling: READ + FUNCTION <= 84.5% of types / 94.0% of tokens
       source r572_coverage_v3
-      ceiling_types_pct          84.5 -> 82.1        
-      ceiling_tokens_pct           94 -> 93.1        
+      ceiling_types_pct          84.5 -> 82.7        
+      ceiling_tokens_pct           94 -> 93.3        
       why: moved beyond tolerance: ['ceiling_types_pct']
   C15 HOLDS_MOVED     95.5% of everything written is formula, names and numbers
       source r559_formulaicity_index
-      formula_pct                95.5 -> 93.9        
+      formula_pct                95.5 -> 94.1        
       why: moved beyond tolerance: ['formula_pct']
   C16 HOLDS           The corpus is diachronically flat: commodity differences are place (HT vs Khania chi2 ~148), not time (early vs late chi2 ~20, permutation p ~0.16)
       source r458_diachronic_axis
-      place_chi2                147.9 -> 146.4       
-      time_chi2                 19.78 -> 20.22       
-      time_perm_p              0.1587 -> 0.1465      
+      place_chi2                147.9 -> 145.7       
+      time_chi2                 19.78 -> 20.53       
+      time_perm_p              0.1587 -> 0.1472      
       label                 FLAT/null -> FLAT/null   
-  C17 HOLDS           Spelling is 75-90% standardized, with no certifiable site-localism
+  C17 HOLDS_MOVED     Spelling is 75-90% standardized, with no certifiable site-localism
       source r538_orthographic_standardization
-      m0                        0.751 -> 0.76        
-      m1                        0.807 -> 0.815       
-      cert_p                   0.9064 -> 0.9087      
+      m0                        0.751 -> 0.769       
+      m1                        0.807 -> 0.816       
+      cert_p                   0.9064 -> 0.4075      
+      why: moved beyond tolerance: ['cert_p']
   C18 HOLDS           No grammatical-number agreement: the isolating reading passed a falsifiable agreement test
       source r532_number_agreement_test
       family_hits                   0 -> 0           
@@ -116,20 +118,20 @@ CLAIMS (committed value -> current-corpus value; status)
       H4                 UNDETERMINED -> UNDETERMINED
   C23 HOLDS           Khania's tablets and roundels are parallel systems, not a receipt -> ledger pipeline
       source r555_khania_tablet_archive
-      J                        0.0165 -> 0.0143      
+      J                        0.0165 -> 0.0191      
       p                        0.0005 -> 0.0005      
   C24 HOLDS           The archive tracks documents, not individuals
       source r558_kiro_debtor_prosopography
       label              NO cross-document individual tracking -> NO cross-document individual tracking
   C25 HOLDS_MOVED     The operator chancery is a Haghia Triada house practice, damage-robust (outside HT the operators are essentially absent even when damage is matched)
       source r547_damage_survivorship_audit
-      expected                   32.4 -> 20.5        
+      expected                   32.4 -> 20.2        
       observed                      2 -> 2           
       why: moved beyond tolerance: ['expected']
   C26 HOLDS           Commodity ladder grain > oil > wine ~ figs ~ olives > aromatics > livestock survives survivorship correction
       source r552_survivorship_corrected_economy
-      rho_claimed               0.854 -> 0.903       
-      p_claimed               0.00536 -> 0.00208     
+      rho_claimed               0.854 -> 0.952       
+      p_claimed               0.00536 -> 0.0006      
   C27 HOLDS           Fractions: J = 1/2 and 1/8 are pinned by undamaged relations
       source r507_fraction_value_tests
       eighth                   PINNED -> PINNED      
@@ -172,21 +174,21 @@ RUNS (source rounds; reads of other rounds' outputs)
 
 VERDICT
   SYNOPSIS_REVISED: FAILS C10; unverified C21, C28
-  HOLDS_MOVED (the synopsis carries the new value): C11, C13, C14, C15, C25
+  HOLDS_MOVED (the synopsis carries the new value): C09, C11, C13, C14, C15, C17, C25
   STALE_TEXT (the synopsis misquotes its source): C04
   rule: REVISED iff any claim FAILS; UNVERIFIED_IN_PART iff otherwise any claim is NOT_REPRODUCED or RUN_FAIL;
         HOLDS otherwise. Moved values and stale text are wording corrections, outside the verdict.
 
 POST-HOC DIAGNOSTICS (written after the verdict was scored; they do not alter it)
-  D1 coverage over the actual lexical universe, types: 80 / 640 / 243 of 963 = READ 8.3% / FUNCTION 66.5% / OPAQUE 25.2%
-  D1 coverage over the actual lexical universe, tokens: 528 / 1956 / 400 of 2884 = READ 18.3% / FUNCTION 67.8% / OPAQUE 13.9%
+  D1 coverage over the actual lexical universe, types: 82 / 633 / 236 of 951 = READ 8.6% / FUNCTION 66.6% / OPAQUE 24.8%
+  D1 coverage over the actual lexical universe, tokens: 537 / 1959 / 391 of 2887 = READ 18.6% / FUNCTION 67.9% / OPAQUE 13.5%
      (r572's ledger divides by its hard-coded baseline denominators, 1237 types and 3591 tokens; on the
       current corpus the damage-marked tokens leave the lexical universe, so its printed shares do not sum
       to 100. C10's criterion, READ < 10 and FUNCTION > 60, holds on the recomputed type shares.)
-  D2 ceiling: r572 claims <= 1016 reachable types against a current universe of 963: NOT VALID on the current corpus (baseline-derived count over a hard-coded denominator)
+  D2 ceiling: r572 claims <= 1023 reachable types against a current universe of 951: NOT VALID on the current corpus (baseline-derived count over a hard-coded denominator)
   D3 r520: the baseline rerun moves the committed null statistics (PN+comm+qty p 8.00e-02 -> 1.03e-01; string-hash order); the verdict is LARGELY NULL committed, LARGELY NULL on the baseline rerun and LARGELY NULL on the current corpus
   D4 r564: 7 of the 12 *309 entries on TY2 carry glyph damage; on the current corpus the damage marks enter the transliteration, r564's parser reads them as signs, and its verdict becomes: 'the registered adjudication rule was NOT met'. The verdict rests on one tablet whose *309 entries are mostly damaged and cannot be rechecked by its own code.
-  D5 lexical universe: baseline 3591 tokens / 1237 types (19 damaged tokens dropped); current 2884 / 963 (711 dropped: the glyph-only damage R710 writes into the transliteration)
+  D5 lexical universe: baseline 3591 tokens / 1237 types (19 damaged tokens dropped); current 2887 / 951 (718 dropped: the glyph-only damage R710 writes into the transliteration)
 
 NULL CLAIMS AND POSITIVE CONTROLS (R688's rule; read, not rerun): reports/r712/null_controls.tsv
   POWER_PARTIAL   No calendar
@@ -208,7 +210,7 @@ NULL CLAIMS AND POSITIVE CONTROLS (R688's rule; read, not rerun): reports/r712/n
 
 INPUT HASHES
   baseline: 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4
-  current: d8a5fedc2fd97513acd684cf4565a2d26e2354ca61af2a2ef6cd184d70940a5f
+  current: 7693d51ecbcfd535996cd0a454980c57cc764d3e113b0b903097ca005ff119aa
 
 Outputs:
   reports/r712/synopsis_recheck.json

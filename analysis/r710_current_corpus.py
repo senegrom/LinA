@@ -38,24 +38,45 @@ What is applied (every change asserts its 'before' value):
       stores U+106E2 and its group is the complex logogram *559+RE, not a syllabic word; HT119's glyph token, gloss
       and glyph strings follow step D's 68; HTWc3017's transcription loses a duplicated A629. Each G record names the
       earlier steps that touched it, and the edits name the tokens those steps left (checked when G runs).
+  G2  GORILA's complex signs and R729's leads (analysis/r730_complex_signs_errata.py), adopted by R730 (2026-10-15):
+      every GORILA complex sign the layer wrote as one hyphenated token is one token written with '+' (NE+KI+[ ],
+      *805+MI, GRA+PA3, SI+CYP, *304+PA+CYP+D; the user's decisions of 2026-10-12 and 2026-10-14); twelve tokens that
+      join a complex sign or a sign to an item GORILA's tabular copy sets apart and GORILA V indexes apart become two;
+      HT23a's cups and HT82's vase take the glyphs every source's reading gives; fifteen labels follow the stored glyph's
+      GORILA formula; words across a stone's corner are one token on the face line that holds most of their signs
+      (KNZa10, PKZa11, PKZa14, and on Younger's reading IOZa16 and IOZa12; as lineara.xyz encodes KOZa1); HT127a's numeral
+      takes GORILA's break, HT23b GORILA's and Younger's divider. G2 undoes five of step A's changes, which were not
+      illegible signs: AP Za 2's two merges across a gap between fragments (the fragments are written apart, without the
+      baseline's dividers), IO Za 2's merge across a partly preserved divider, and the lost signs at HT 27b and HT 140
+      where Younger restores a divider apart from the word (the baseline's divider returns). G2 keeps all three token
+      lists of its records in step (its guard checks the lengths and where dividers and line breaks fall). As in G, each
+      record names the earlier steps that touched it.
   H   hidden damage made explicit: a syllabic token whose glyph carries a lacuna gets the break in its transliteration
       (']' before, '[' after, '[?]' inside, as in the printed editions), so transliteration-only readers see what the
-      glyph field already records. Numerals, logograms and fractions keep their glyph marks only.
-translatedWords keeps the site's glosses of the baseline readings. Steps A-E do not update it; F and G keep it in step
-for their own records (F with the PR's values; G with the site's glosses, so it keeps *560 and *560-RE for HT24a's and
-KH43's monogram). F and G records aside, records that A, B or E re-indexed have translatedWords of a different length
-from the other two lists, and records that A, C or E corrected in place keep the old gloss there (R729 counts both: 59
-and 20 records).
+      glyph field already records. Numerals and fractions keep their glyph marks only. The test is R710's sign test on
+      the label, so H also brackets single logograms whose labels pass it (R730 counts at least 79 on its layer: GRA, OLE,
+      NI read as FIC, *118, *131C, *21F, *21M, *22F, *556, *557, *559, *801). It writes '[?]' inside a word wherever the glyph
+      field has a lacuna there (24 rows), also where the lacuna is the edge of a restoration bracket, not a lost sign
+      (e.g. IO Za 2's JA-SA-SA-RA-[?]-ME). A later round changes H behind its own flag.
+translatedWords keeps the site's glosses of the baseline readings. Steps A-E do not update it; F, G and G2 keep it in
+step for their own records (F with the PR's values; G and G2 with the site's glosses, so G keeps *560 and *560-RE for
+HT24a's and KH43's monogram, and G2's relabels keep the old labels). F, G and G2 records aside, records that A, B or E
+re-indexed have translatedWords of a different length from the other two lists, and records that A, C or E corrected
+in place keep the old gloss there (R729 and R730 count both).
 Recorded, not applied (record-level 'r710' annotations): the R654 OPEN_VARIANT decisions (baseline and alternative
 readings with their sources) and MA4a's 53 / 63 (R728); the R709 flags (MI Zb 3: Cypro-Minoan attribution by Donnelly
 2026) and R728's (KN Zg 57b: face B's reading unverified). R729 adds open variants for upstream lineara.xyz 9c81beb's
 split of *304+PA (six records), HTWc3017's divider and HTWa1021bis's second sign; puts R654's GO 2 variant on GO2r;
 notes where R635's SigLA order is a sort artefact (GO 2, KN Za 10, KH 104) and where a step rewrote a variant's locus
 (AP Za 2, KN Za 10, PK 1, PE 1, PE 2); and moves the R654 variants that steps A and E settled (HT94b; HT107, HT127b,
-HT131b, HT67, TY2) to 'resolved_variants', with R654's fields unchanged.
+HT131b, HT67, TY2) to 'resolved_variants', with R654's fields unchanged. R730 adds 20 open variants (readings the
+printed pages do not settle, among them HT24a's GORILA-only dividers), replaces R729's 'layer' notes on AP Za 2 and KN Za
+10, adds 'layer' notes to R729's six variants on the roundel and nodule pairs (G2 writes their token with '+'), and
+resolves KN Za 10's variant (steps A and G2). R729's pass reads G2's records as they stood before G2.
 Not included: RILA-S1 (no lawful copy), readings from the 2026 volume that the printed edition does not support.
-build() is the current layer; build(with_r729=False) is R728's layer (f42b392e...); build(with_r728=False) is R716's
-(7ad438c9...); build(with_r715=False, with_r728=False) is the layer before R716 (3bc21e1c...).
+build() is the current layer; build(with_r730=False) is R729's layer (d8a5fedc...); build(with_r729=False) is R728's
+(f42b392e...); build(with_r728=False) is R716's (7ad438c9...); build(with_r715=False, with_r728=False) is the layer
+before R716 (3bc21e1c...).
 
 Claim ceiling. A data layer. It adds no reading, value or identification beyond the listed, individually sourced
 corrections. Standard library only; deterministic.
@@ -102,6 +123,7 @@ r709 = _load("r709_for_r710", "analysis/r709_plate_collation_errata.py")
 r715 = _load("r715_for_r710", "analysis/r715_reader_collation_errata.py")
 r728 = _load("r728_for_r710", "analysis/r728_pr14_errata.py")
 r729 = _load("r729_for_r710", "analysis/r729_open_items_errata.py")
+r730 = _load("r730_for_r710", "analysis/r730_complex_signs_errata.py")
 
 _out: list[str] = []
 
@@ -313,6 +335,44 @@ def apply_r729(corpus, base, log, reindexed: set) -> int:
     return n
 
 
+def apply_r730(corpus, base, log, reindexed: set) -> int:
+    """Step G2, after G and before H, with step G's guards: each record names the correction classes earlier steps
+    logged for it (M aside), and they must be exactly those; a record no earlier step touched is edited at baseline
+    indices and must still equal the baseline in all five text fields and must not have been re-indexed."""
+    n = 0
+    for rid in sorted(r730.TEXT):
+        prior = [c for c in log.by_rec.get(rid, []) if c != "M"]
+        declared = list(r730.TEXT[rid]["after_steps"])
+        if prior != declared:
+            raise AssertionError(f"G2 {rid}: earlier steps {prior} != declared {declared}")
+        if not declared:
+            if rid in reindexed:
+                raise AssertionError(f"G2 {rid}: re-indexed by an earlier step")
+            moved = [f for f in r730.TEXT_FIELDS if corpus[rid].get(f) != base[rid].get(f)]
+            if moved:
+                raise AssertionError(f"G2 {rid}: {moved} differ from the baseline before step G2")
+        for kind, locus, before, after, ref in r730.apply_record(rid, corpus[rid]):
+            log.add(rid, "G2", kind, locus, before, after, ref)
+            n += 1
+    return n
+
+
+def pre_g2_view(corpus: dict, pre_g2: dict) -> dict:
+    """The corpus with step G2's records as they stood before G2, with step H's marks applied to them: what R729's
+    annotation pass was written against (its notes name tokens that G2 rewrites, e.g. step A's merged token in AP Za 2)."""
+    view = dict(corpus)
+    for rid, rec in pre_g2.items():
+        v = copy.deepcopy(rec)
+        tw, gw = v.get("transliteratedWords") or [], v.get("words") or []
+        if len(tw) == len(gw):
+            for i, (t, g) in enumerate(zip(tw, gw)):
+                m = mark_damage(t, g)
+                if m and m != t:
+                    tw[i] = m
+        view[rid] = v
+    return view
+
+
 def apply_monograms(corpus, log):
     new, mlog = r709.apply_logogram_overlay(corpus)
     for e in mlog:
@@ -386,16 +446,22 @@ def apply_hidden_damage(corpus, log):
 
 # ----------------------------------------------------------------------------
 
-def build(with_r715: bool = True, with_r728: bool = True, with_r729: bool | None = None):
-    """The current corpus. with_r729=False gives the layer as it stood before R729 (step G and its annotations);
-    with_r728=False the layer before R728 adopted PR #14's corrections (step F, with its open variant and flag);
-    with_r715=False and with_r728=False, the layer before R716 adopted R715 (step E). with_r729=None means 'with_r715
-    and with_r728': step G and R729's annotations are defined on top of steps E and F, so asking for them without both
-    raises."""
+def build(with_r715: bool = True, with_r728: bool = True, with_r729: bool | None = None,
+          with_r730: bool | None = None):
+    """The current corpus. with_r730=False gives the layer as it stood before R730 (step G2 and its annotations);
+    with_r729=False the layer before R729 (step G and its annotations); with_r728=False the layer before R728 adopted
+    PR #14's corrections (step F, with its open variant and flag); with_r715=False and with_r728=False, the layer before
+    R716 adopted R715 (step E). with_r729=None means 'with_r715 and with_r728': step G and R729's annotations are defined
+    on top of steps E and F, so asking for them without both raises. with_r730=None means with_r729 as resolved: step G2
+    and R730's annotations are defined on top of step G, so asking for them without it raises."""
     if with_r729 is None:
         with_r729 = with_r715 and with_r728
     elif with_r729 and not (with_r715 and with_r728):
         raise ValueError("step G and R729's annotations are defined on top of steps E and F (with_r715, with_r728)")
+    if with_r730 is None:
+        with_r730 = with_r729
+    elif with_r730 and not with_r729:
+        raise ValueError("step G2 and R730's annotations are defined on top of step G (with_r729)")
     base = json.loads(BASELINE.read_text(encoding="utf-8"))
     corpus = copy.deepcopy(base)
     log = Log()
@@ -418,6 +484,11 @@ def build(with_r715: bool = True, with_r728: bool = True, with_r729: bool | None
         reindexed |= set(r728.TEXT)
     if with_r729:
         apply_r729(corpus, base, log, reindexed)
+        reindexed |= {rid for rid, spec in r729.TEXT.items() if spec["edits"]}
+    pre_g2 = {}
+    if with_r730:
+        pre_g2 = {rid: copy.deepcopy(corpus[rid]) for rid in r730.TEXT}
+        apply_r730(corpus, base, log, reindexed)
     n_hid = apply_hidden_damage(corpus, log)
     variants = open_variants()
     flags = {rid: list(f) for rid, f in FLAGS.items()}
@@ -428,7 +499,10 @@ def build(with_r715: bool = True, with_r728: bool = True, with_r729: bool | None
             flags[rid] = flags.get(rid, []) + fl
     resolved = {}
     if with_r729:
-        variants, resolved = r729.annotate(corpus, variants, log.rows, r654d.DECISIONS)
+        view = pre_g2_view(corpus, pre_g2) if with_r730 else corpus
+        variants, resolved = r729.annotate(view, variants, log.rows, r654d.DECISIONS)
+    if with_r730:
+        variants, resolved = r730.annotate(corpus, variants, resolved, log.rows, r654d.DECISIONS)
     for rid in sorted(set(log.by_rec) | set(variants) | set(flags) | set(resolved)):
         if rid not in corpus:
             if with_r729:
@@ -460,6 +534,7 @@ def main():
       f"E R715 errata {kinds['E']}; F PR #14 corrections {kinds['F']} in "
       f"{len({r[0] for r in log.rows if r[1] == 'F'})} records; "
       f"G R729 corrections {kinds['G']} in {len({r[0] for r in log.rows if r[1] == 'G'})} records; "
+      f"G2 R730 corrections {kinds['G2']} in {len({r[0] for r in log.rows if r[1] == 'G2'})} records; "
       f"H hidden damage made explicit {n_hid}")
     w(f"annotated only: {sum(len(v) for v in variants.values())} open variants in {len(variants)} records; "
       f"{sum(len(v) for v in resolved.values())} R654 variants resolved by later steps, in {len(resolved)} records; "
@@ -485,7 +560,8 @@ def main():
                            "r709_module": text_sha256(ROOT / "analysis" / "r709_plate_collation_errata.py"),
                            "r715_module": text_sha256(ROOT / "analysis" / "r715_reader_collation_errata.py"),
                            "r728_module": text_sha256(ROOT / "analysis" / "r728_pr14_errata.py"),
-                           "r729_module": text_sha256(ROOT / "analysis" / "r729_open_items_errata.py")},
+                           "r729_module": text_sha256(ROOT / "analysis" / "r729_open_items_errata.py"),
+                           "r730_module": text_sha256(ROOT / "analysis" / "r730_complex_signs_errata.py")},
                 "outputs": {"linear_a_current.json": sha256(OUT_JSON), "changelog.tsv": sha256(OUT_LOG)},
                 "records": len(corpus), "changed_records": len(changed), "corrections": dict(sorted(kinds.items())),
                 "open_variant_records": len(variants), "open_variants": sum(len(v) for v in variants.values()),

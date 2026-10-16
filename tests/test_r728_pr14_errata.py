@@ -12,7 +12,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / "reports" / "r728"
-CURRENT = ROOT / "data" / "corpus_current" / "linear_a_current.json"
 DIV = "\U00010101"
 
 
@@ -120,7 +119,12 @@ class R728PR14Errata(unittest.TestCase):
         self.assertEqual((v["baseline"], v["alternative"]), ("53", "63"))
         i = self.mod.MA4A_BUILD["index"]
         self.assertEqual(self.base["MA4a"]["transliteratedWords"][i], "53")
-        cur = json.loads(CURRENT.read_text(encoding="utf-8"))
+        spec = importlib.util.spec_from_file_location("r710_for_r728_ma4a_test",
+                                                      ROOT / "analysis" / "r710_current_corpus.py")
+        r710 = importlib.util.module_from_spec(spec)
+        sys.modules["r710_for_r728_ma4a_test"] = r710
+        spec.loader.exec_module(r710)
+        cur = r710.build(with_r729=False)[1]            # R728's layer (R730's step G2 later split MA 4a's first token)
         self.assertEqual(cur["MA4a"]["transliteratedWords"][i], "53")
         self.assertIn(v, cur["MA4a"]["r710"]["open_variants"])
         self.assertNotIn("corrections", cur["MA4a"]["r710"])

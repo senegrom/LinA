@@ -52,7 +52,7 @@ A commit message or presentation page cannot promote a claim.
 
 Historical science runs through `r573`; the maintenance-only project interval
 574–616 is followed by evidence-intake and controlled follow-up science
-`r617`–`r686` and the 2026 reevaluation rounds `r687`–`r729`
+`r617`–`r686` and the 2026 reevaluation rounds `r687`–`r730`
 ([`REEVALUATION_2026_09.md`](REEVALUATION_2026_09.md)). The missing `r622`
 address is intentional; `r671`–`r673` and `r722` are also unused, and no
 record says why. `r625`–`r628` contain parallel registered scripts rather

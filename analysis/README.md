@@ -12,9 +12,9 @@ visualisations, and git history. Do not mass-renumber or move them.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r729`
+- 2026 reevaluation programme: `r687`–`r730`
   ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)), with
-  `r722` unused and two scripts each under `r728` and `r729` (the errata data and
+  `r722` unused and two scripts each under `r728`, `r729` and `r730` (the errata data and
   the adoption re-runs).
 
 The filename gap is intentional. A substantive correction belongs in a new
@@ -329,6 +329,31 @@ powers do not move; R712's entry template counts 883 multi-slot entries (879), w
 ledger total is 186 (185: KH 43); the KU-RO rounds keep every tracked value. R727, run again on the new layer outside
 its registered outputs, keeps both verdicts and reproduces R728's re-run except for one Linear A word (KH 43); the sign
 reader's rescoring does not move.
+
+R730 decides how the current corpus writes GORILA's complex signs (A 501–A 664), seven of which the layer had written as
+hyphenated syllabic words (TY 3a NE-KI, HT 93a GRA-PA₃, HT 24b `*539-*118`, HT 38 `*554-*118`, KH Wc 2054/2055
+`*805-MI`, KH Wc 2065 `*805-*351`), and settles R729's leads. `r730_complex_signs_errata.py` holds it as data, in
+R729's format: each edit names the tokens it expects, and each record names the steps applied before it. R710 gains
+step G2 (95 corrections in 58 records): every complex sign the layer wrote as one hyphenated token is one token
+written with `+` (the user's decisions of 2026-10-12 and 2026-10-14: NE+KI+[ ], `*805+MI`, GRA+PA3, and the 19
+complex signs with a logogram that R729 had kept with a hyphen); twelve tokens that joined a complex sign or a sign to
+an item that GORILA's tabular copy sets apart and GORILA V indexes apart become two; HT 23a's cups and HT 82's vase
+take the glyphs every source's reading gives; fifteen labels follow the stored glyph's GORILA formula; words across a
+stone's corner are one token, as lineara.xyz encodes KO Za 1 (KN Za 10, PK Za 11, PK Za 14, and on Younger's reading
+alone IO Za 16 and IO Za 12); five step-A illegible signs are undone (AP Za 2 twice, IO Za 2, HT 27b, HT 140); HT
+127a's numeral takes GORILA's break and HT 23b gains GORILA's and Younger's divider. Every G2 record keeps its three
+token lists in step. Recorded, not applied: 20 open variants (among them HT 24a's three dividers, which only GORILA
+prints); KN Za 10's R654 variant is resolved. On GORILA V's index (443 attestations), no complex sign is still a
+multi-sign syllabic word except the GORILA sign group HT 34 SI-`*516`; the census against PR #14's build explains all
+124 records that differ from it. `r730_current_corpus_adoption.py` re-runs everything that reads the current corpus. No verdict moves, and
+no claim that held fails. R711's labels hold on every draw; its seed-0 p-values and powers move in 15 of the 16 rounds
+that run, because their inputs change (e.g. R695's t1 p 0.0039 → 0.0103; R705's power 0.675 → 0.425, UNDERPOWERED as
+before). R712 stays SYNOPSIS_REVISED, and two of its claims now hold with moved values: C09's modularity Q is 0.13
+(0.24; FRAGILE / WIDE as before) and C17's site-localism p is 0.41 (0.91). R713's ledger total is 187 (186); the
+KU-RO rounds keep every tracked value. R727, run again on the new layer outside its registered outputs, keeps both
+verdicts; its Linear A reading has 1,344 words (1,381), because the 37 tokens now written with `+` or split apart are
+no longer hyphenated words. Of the sign reader's held-out documents only TY 3a's gold moves (three gold signs and one
+word fewer).
 
 ## Cretan Hieroglyphic legacy guard
 

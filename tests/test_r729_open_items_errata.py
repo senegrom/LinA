@@ -3,7 +3,9 @@ raises; a G record whose earlier steps differ from the declared ones stops the b
 find their tokens; each correction does what its
 evidence says, with the token lists in step; step H's count stays 710; the recorded check against PR #14's build and
 the census explain every difference, and are repeated where the build is present; the open, noted and resolved
-variants are where the tables put them; the type labels contradict no stored glyph."""
+variants are where the tables put them; the type labels contradict no stored glyph. Since R730 added step G2, R729's own
+layer is R710's build without step G2 (it rebuilds byte for byte), and the manifest's values before R730 come from
+reports/r730/before_r730.json."""
 import hashlib
 import importlib.util
 import json
@@ -13,8 +15,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / "reports" / "r729"
-CURRENT = ROOT / "data" / "corpus_current" / "linear_a_current.json"
 MANIFEST = ROOT / "data" / "corpus_current" / "manifest.json"
+BEFORE_R730 = ROOT / "reports" / "r730" / "before_r730.json"
 A559, A629, LAC, MA, RU = "\U000106E2", "\U0001071D", "\U0001076B", "\U00010641", "\U00010618"
 
 
@@ -41,8 +43,9 @@ class R729OpenItemsErrata(unittest.TestCase):
     def setUpClass(cls):
         cls.r710 = _load("r710_for_r729_test", "analysis/r710_current_corpus.py")
         cls.mod = cls.r710.r729
-        cls.base, cls.layer, cls.log, *_ = cls.r710.build()
+        cls.base, cls.layer, cls.log, *_ = cls.r710.build(with_r730=False)        # R729's layer (G2 came later)
         cls.pre, cls.pre_log = cls.r710.build(with_r729=False)[1:3]
+        cls.prev730 = json.loads(BEFORE_R730.read_text(encoding="utf-8"))
         cls.data = json.loads((REPORT / "open_items_errata.json").read_text(encoding="utf-8"))
         cls.undo = cls.mod.h_undo(cls.log.rows)
 
@@ -187,7 +190,7 @@ class R729OpenItemsErrata(unittest.TestCase):
             self.assertEqual(len(hit), 1, rid)
         ma4a = ann["MA4a"]["open_variants"]                   # R728's variant untouched
         self.assertEqual((ma4a[0]["baseline"], ma4a[0]["alternative"]), ("53", "63"))
-        manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
+        manifest = self.prev730["layer"]                       # the manifest as R729 left it, before R730
         self.assertEqual(manifest["open_variant_records"], sum(1 for a in ann.values() if a.get("open_variants")))
         self.assertEqual(manifest["open_variants"], sum(len(a.get("open_variants", [])) for a in ann.values()))
         self.assertEqual(manifest["resolved_variant_records"], len(self.mod.RESOLVED_VARIANTS))
@@ -225,7 +228,9 @@ class R729OpenItemsErrata(unittest.TestCase):
         self.assertTrue(self.data["post_hoc"])
         self.assertEqual(self.data["input_hashes"]["baseline"], self.mod.text_sha(self.mod.BASELINE))
         self.assertEqual(self.data["input_hashes"]["sigla_signs"], self.mod.text_sha(self.mod.SIGLA_SIGNS))
-        self.assertEqual(self.data["layer"]["sha256"], hashlib.sha256(CURRENT.read_bytes()).hexdigest())
+        text = json.dumps(self.layer, ensure_ascii=False, indent=0) + "\n"            # R729's layer, rebuilt
+        self.assertEqual(self.data["layer"]["sha256"], hashlib.sha256(text.encode("utf-8")).hexdigest())
+        self.assertEqual(self.data["layer"]["sha256"], self.prev730["layer"]["sha256"])   # committed until R730
         self.assertTrue(self.data["layer"]["committed"])
 
 

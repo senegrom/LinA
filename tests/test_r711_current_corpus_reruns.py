@@ -61,8 +61,13 @@ class R711Reruns(unittest.TestCase):
             self.assertNotIn("error", diag)
             self.assertEqual(len(diag["pk_pairs"]), 6)
             self.assertEqual(diag["labels_equal"], diag["labels_current"] == diag["labels_baseline"])
+            current = json.loads(self.mod.CURRENT.read_text(encoding="utf-8"))
             for p in diag["pk_pairs"]:  # the stand-in found every aligned word by its legible signs
-                self.assertEqual(self.mod.legible(p["current_PKZa11"]), p["PKZa11"])
+                if p["current_PKZa11"] is None:   # since R730 (step G2) PK Za 11 joins A | SA-SA-RA-ME across the corner
+                    self.assertEqual(p["PKZa11"], "SA-SA-RA-ME")
+                    self.assertIn("A-SA-SA-RA-ME", current["PKZa11"]["transliteratedWords"])
+                else:
+                    self.assertEqual(self.mod.legible(p["current_PKZa11"]), p["PKZa11"])
                 self.assertEqual(self.mod.legible(p["current_PKZa12"]), p["PKZa12"])
         self.assertEqual(self.mod.legible("]A-[?]-NE"), "A-NE")
         self.assertEqual(self.mod.damage_sites("A-DI-KI-TE-TE["), ["right"])

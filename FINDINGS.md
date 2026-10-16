@@ -10,9 +10,9 @@
 
 ## ROBUST (reproduced from their own code and holding on the current corpus, R712)
 
-- **Admin entry template** `PN < CLASSIFIER < COMMODITY < NUMERAL`, with the numeral the one obligatory slot. Order-consistency is **C = 0.992** (resampling lower bound 0.984) over 883 entries (baseline 915), and held-out entries are predicted at **99.5%**, against 47% random. The template is pan-Cretan: C = 0.95–1.00 at HT, KH and ZA, and 0.9455 at Phaistos on small N. *(R478, R485, R489, R529, R543, R712)*
+- **Admin entry template** `PN < CLASSIFIER < COMMODITY < NUMERAL`, with the numeral the one obligatory slot. Order-consistency is **C = 0.992** (resampling lower bound 0.984) over 884 entries (baseline 915), and held-out entries are predicted at **99.5%**, against 47% random. The template is pan-Cretan: C = 0.95–1.00 at HT, KH and ZA, and 0.9455 at Phaistos on small N. *(R478, R485, R489, R529, R543, R712)*
 - **KU-RO = "total".** The reading is arithmetic, mainstream and language-independent; the closure *rate* is the fragile part (see below). *(R397, R459, R547)*
-- **The chancery is an HT house practice.** A closed class of about five operators, told apart by slot: KU-RO, KI-RO "owed", PO-TO-KU-RO "grand total", SA-RA2 (an account-category heading, direction unresolved) and A-DU (a document opener). Outside HT, damage-matched expectation is **21 operator-bearing documents, and 2 are found** (baseline 32 vs 2, P < 1/2000); this null is positively controlled. The operators form magnitude tiers (KI-RO < entries ≲ SA-RA2 ≪ KU-RO), not a reconciling flow system. *(R477, R506, R529, R533, R547, R712)*
+- **The chancery is an HT house practice.** A closed class of about five operators, told apart by slot: KU-RO, KI-RO "owed", PO-TO-KU-RO "grand total", SA-RA2 (an account-category heading, direction unresolved) and A-DU (a document opener). Outside HT, damage-matched expectation is **20 operator-bearing documents, and 2 are found** (baseline 32 vs 2, P < 1/2000); this null is positively controlled. The operators form magnitude tiers (KI-RO < entries ≲ SA-RA2 ≪ KU-RO), not a reconciling flow system. *(R477, R506, R529, R533, R547, R712)*
 - **Two sealing instruments.**
   - HT Wa nodules carry a single identity-slot sign. The bulk are category tags that are not persons: KU, KA, RO and ZE fail person and abbreviation models at p = 0.0005 each. A small head of tags is name-shaped (DA-KA, I-RA2, SI-KA). Dedicated scribal hands work single tags (hand-purity z = −20).
   - Khania Wc roundels are one-slot commodity and object labels, with the quantity carried off-text as seal impressions (numerals on 4.6% of roundels vs 77.1% of tablets).
@@ -21,12 +21,12 @@
 
   *(R450, R464, R467, R473, R489, R505, R565, R567, R713)*
 - **Commodities and metrology.**
-  - **The commodity ladder** runs grain > oil > wine ≈ figs ≈ olives > aromatics > livestock, and survives survivorship correction (ρ = 0.90; baseline 0.85). Grain anchors a two-tier HT economy; oil is about 10× below grain; wine and figs are the mid tier; cyperus is a small Khania-enriched aromatic register; livestock is the smallest subsystem, with sex marked on the animal signs. *(R445, R448, R457, R479, R484, R552, R712)*
+  - **The commodity ladder** runs grain > oil > wine ≈ figs ≈ olives > aromatics > livestock, and survives survivorship correction (ρ = 0.95; baseline 0.85). Grain anchors a two-tier HT economy; oil is about 10× below grain; wine and figs are the mid tier; cyperus is a small Khania-enriched aromatic register; livestock is the smallest subsystem, with sex marked on the animal signs. *(R445, R448, R457, R479, R484, R552, R712)*
   - **Integer notation** is purely additive Aegean (99.6% glyph/editor agreement). *(R475)*
   - **Fractions:** only J = ½ is arithmetically pinned; ⅛ follows under additivity, and the rest are underdetermined. *(R468, R507, R639)*
 - **The pan-Cretan platform and the site-local regimes.**
-  - **Pan-Cretan:** the syllabary; the metrology (fraction signs at 13 sites, the ½ / ¼ spine at every major site); orthography (0.759 of recurring-word pairs spelled identically, baseline 0.751; subscript signs fixed per word).
-  - **Site-local regimes:** Khania's tablets and roundels are parallel systems, not a receipt → ledger pipeline (vocabulary J = 0.014, p = 0.0005; positively controlled). Zakros, with Arkhanes, is the island default, writing the shared format with no chancery. Phaistos's MM II tablets already carry the pan-Cretan layer without the chancery.
+  - **Pan-Cretan:** the syllabary; the metrology (fraction signs at 13 sites, the ½ / ¼ spine at every major site); orthography (0.769 of recurring-word pairs spelled identically, baseline 0.751; subscript signs fixed per word).
+  - **Site-local regimes:** Khania's tablets and roundels are parallel systems, not a receipt → ledger pipeline (vocabulary J = 0.019, p = 0.0005; positively controlled). Zakros, with Arkhanes, is the island default, writing the shared format with no chancery. Phaistos's MM II tablets already carry the pan-Cretan layer without the chancery.
   - **Off-island:** the platform extends at trace scale (46 records, 12 sites), and the chancery never travels.
 
   *(R524, R534, R538, R541, R543, R548, R555, R562, R712)*
@@ -34,13 +34,13 @@
 - **Isolating-leaning typology.** The within-word MI gap is **0.62 bits** (lower bound 0.51; baseline 0.60 [0.51–0.68]), and the Zipf/Heaps profiles are natural-language. `-TE` is the one productive suffix. Terminal `-JE` is a *candidate* second relational ending: numeral-depleted, document-final and non-administrative, it survives source, site and genre screens, but is Thera-sensitive. The promotion gates cannot decide `-JE`: they fail `-TE` too, R627 could never have passed `-JE`, and at Linear A's size they miss every Greek suffix in Linear B (R723). *(R338, R411, R463, R489, R510, R623–R627, R688, R713, R723)*
 - **Tablets were planned, not cramped** (short closing lines on 62% of tablets; versos sparser than rectos). *(R542)*
 - **Coverage (v3, current corpus).**
-  - Word types: **8.3% read / 66.5% function-assigned / 25.2% opaque** (963 types; baseline 6.5 / 74.8 / 18.7 of 1,237, where 711 glyph-damaged tokens counted as clean words).
-  - Lexical tokens: **18.3 / 67.8 / 13.9** (2,884; baseline 15.9 / 68.1 / 16.0).
+  - Word types: **8.6% read / 66.6% function-assigned / 24.8% opaque** (951 types; baseline 6.5 / 74.8 / 18.7 of 1,237, where 718 glyph-damaged tokens counted as clean words).
+  - Lexical tokens: **18.6 / 67.9 / 13.5** (2,887; baseline 15.9 / 68.1 / 16.0).
   - Read signs carry **85.8%** of sign occurrences.
 
   *(R572, R712)*
 - **The capstone.**
-  - **93.9%** of everything written is formula, names and numbers (baseline 95.5%).
+  - **94.1%** of everything written is formula, names and numbers (baseline 95.5%).
   - The open-and-opaque residue is **216 tokens, 4.75%** (baseline 210, 3.99%). Its clean hard core, on the baseline, is 93 tokens (1.77%), dominated by numbered signs that are catalogued but unvalued.
   - The baseline ceiling of ≤ 84.5% of types / 94.0% of tokens has not been recomputed on the current corpus.
 
@@ -53,7 +53,7 @@
   - HT9a's SigLA `SA-RO` sensitivity is retired as an alignment artifact (R638). The GORILA fraction erratum on that line stays open, and it is verdict-invariant.
 
   *(R459, R489, R527, R547, R629–R638, R712)*
-- **Commodity-basket modularity** — Q = 0.24 (baseline 0.21 [0.04–0.47]); a soft staple / aromatic split, not a community structure. *(R470, R489, R712)*
+- **Commodity-basket modularity** — Q = 0.13 [0.03–0.36] (baseline 0.21 [0.04–0.47]); a soft staple / aromatic split, not a community structure. The point value is unstable: on R729's layer it was 0.24, and R730's corrections add two co-occurrence edges (*30x–CYP, GRA–VIN) that change the partition. *(R470, R489, R712, R730)*
 - **Libation order-consistency C = 1.0** — robust in value but resting on 77 pairs from 16 inscriptions. *(R462, R489)*
 
 ## NOT DETECTED (nulls; control status per R712's reading against R688's rule)
@@ -69,7 +69,7 @@ Not positively controlled, so they are stated as **not detected**:
 - **No grammatical-number agreement.** Only near-deterministic agreement is detectable at family sizes of 10–20. *(R532)*
 - **No vowel harmony.** An OCP-like identical-onset deficit is detected and replicates in Linear B. Linear B, run through the same code at Linear A's size, shows a same-vowel excess in every sample (1.3 times chance, the footprint of its cluster spelling). Linear A shows none, so the harmony null is powered against a Linear B-strength effect. Linear A's identical-onset deficit is weaker than Linear B's (0.65 of chance against 0.35), and Linear A lacks Linear B's avoidance of same-place onsets and of repeated signs. *(R528, R725)*
 - **No cross-document tracking of individuals** (machinery only). *(R558)*
-- **No diachronic drift.** Place dominates time (commodity χ² 146 vs 20), but with one early archive time and place cannot be separated. *(R458, R554)*
+- **No diachronic drift.** Place dominates time (commodity χ² 146 vs 21), but with one early archive time and place cannot be separated. *(R458, R554)*
 - **No certifiable orthographic site-localism.** Within-site agreement exceeds cross-site (p = 0.0017), but this is confounded with site-specific vocabulary; the clean formula test has 2 families. Linear B at the same size shows the same excess (DELTA +0.02 to +0.53 against Linear A's +0.36; p < 0.05 in 14 of 20 samples). Linear B's spread brackets almost all of R538's standardisation statistics. Linear A's spelling is about as standardised as Linear B's. *(R538, R726)*
 - **Textile.** R480 found TELA on one tablet; the Astra review found cloth signs on four documents the census missed. Open. *(R480, REEVALUATION §6)*
 - **The register seal is a vocabulary wall.** Whether one naming culture spans the admin and cult registers is underpowered. *(R557)*
@@ -156,7 +156,7 @@ Retired or downgraded by the audit:
 - **"Content-defined HT dossiers recover the physical find-spot deposits (1.87×)" is retracted.** R433's graph gave every content-linked pair that shares a find-spot an extra weight; without it, the lift is 1.00× (p = 0.46).
 - **"Names on 23.8% of roundels vs 3.7% of nodules" does not confirm "nodule = WHO".** Names are rarer on nodules.
 - **The genre map's and livestock subsystem's Zakros figures are withdrawn.** The mistagged Zakros ledgers were counted as 45 libation texts and as 125 votive livestock head; on the current corpus these are 3 and 0.
-- **Other stale statements:** "C ≥ 0.95 at every computable site" (Phaistos 0.9455); "~48% close exactly" (40%); the coverage line 6.5 / 74.8 / 18.7 (8.3 / 66.5 / 25.2 on the current corpus).
+- **Other stale statements:** "C ≥ 0.95 at every computable site" (Phaistos 0.9455); "~48% close exactly" (40%); the coverage line 6.5 / 74.8 / 18.7 (8.6 / 66.6 / 24.8 on the current corpus).
 - **Uncontrolled nulls** are stated as "not detected", not "absent".
 
 ## Affiliation (modest, firewalled, held lightly)

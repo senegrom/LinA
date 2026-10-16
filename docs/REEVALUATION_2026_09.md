@@ -1218,6 +1218,63 @@ Against PR #14's build, the layer now equals 10 of the 41 records the build chan
 aside. The other 31 differ by recorded conventions (erased text removed, type labels, translatedWords left as the site
 has it) or by an open variant.
 
+## 26. GORILA's complex signs (R730)
+
+GORILA V numbers A 501–A 664 as complex signs: ligatures or juxtapositions of signs that do not form sign groups worth
+words. Two independent censuses of them against the current corpus, one from GORILA V's index (443 attestations) and one
+from Younger's numbers and SigLA's boxes (451 entries), found the same seven tokens in seven records that the layer
+wrote as hyphenated syllabic words, so that every syllabic word filter counted them: TY 3a NE-KI, HT 93a GRA-PA₃, HT 24b
+*539-*118, HT 38 *554-*118, KH Wc 2054 and 2055 *805-MI, and KH Wc 2065 *805-*351. R730 decides how the current corpus
+writes complex signs, with the user's decisions of 2026-10-12 and 2026-10-14, and settles R729's smaller leads. R710's
+step G2 makes 95 corrections in 58 records:
+- Every complex sign the layer wrote as one hyphenated token is one token written with "+": made only of syllabograms
+  (NE+KI+[ ], with the lost element GORILA and Younger print; *805+MI; *805+*351; SI+ME+KI; KH 94's QA+[?]+PU) or
+  containing a logogram (HT 93a's GRA+PA3, and the 19 tokens R729 had kept with the baseline's hyphen, such as SI+CYP
+  and the roundels' *304+PA+CYP+D). None of them counts as a syllabic word now.
+- Twelve tokens that joined a complex sign, or a sign, to an item that GORILA's tabular copy sets apart and GORILA V
+  indexes apart become two, e.g. HT 24b's *539 and *118, and HT 130's SI and CYP. GORILA V's numbering governs over the
+  tabular copies' columns, which also set apart the parts of 12 of the 19 complex signs with a logogram; those stay one
+  token.
+- HT 23a's two cups and HT 82's vase take the glyphs every source's reading gives.
+- Fifteen labels that contradicted the stored glyph's GORILA formula follow it, e.g. *401+RA, *307+*307, GRA+K+L2.
+- Words that run across a stone's corner are one token on the face line that holds most of their signs, as lineara.xyz
+  encodes KO Za 1: KN Za 10's JA-SA-SA-RA-MA-NA, PK Za 11 and PK Za 14, as GORILA reads them, and IO Za 16 and IO Za 12
+  on Younger's reading alone (neither is in GORILA, and the first editions were not read).
+- Five of step A's illegible signs were not illegible signs, and G2 undoes them: AP Za 2's two gaps between fragments
+  (GORILA IV 5; the fragments are now written apart, without the baseline's dividers), IO Za 2's partly preserved
+  divider (GORILA V 19), and the dividers Younger restores apart from the word at HT 27b and HT 140 (GORILA I 237 sets
+  HT 140's traces in its divider column).
+- HT 127a's numeral takes the break GORILA I 219 prints after it, and HT 23b the divider GORILA and Younger print.
+
+Recorded, not applied: 20 open variants, readings the printed pages do not settle. Among them are HT 24a's three
+dividers, which only GORILA prints. R730 records as open variants the disagreements between GORILA and Younger that it
+examined and could not settle (also the GORILA-only dividers of HT 14.3, HT 16.4 and HT 121.1, and PH Wc 37, 39 and 40,
+which GORILA V indexes as one sign group across two faces), and corrects only where the edition and Younger agree
+against the record, as at HT 23b. GORILA V's other groups across two faces, and dividers elsewhere, were not checked one
+by one. KN Za 10's R654 variant is resolved: step A settled DA-WA-[?]-DU-WA-TO, G2 settles NA's place, and the
+alternative's word order is R635's sort artefact. KH 43's lineation is not changed: the token lists follow the tabular
+rows, and the transcription gives the physical line.
+
+Nothing that reads the current corpus changes its verdict, and no claim that held fails. R711's labels do not move on
+any draw; its seed-0 p-values and powers move in 15 of the 16 rounds that run, because their inputs change and their
+seeded draws follow the inputs (R695's t1 p 0.0039 → 0.0103; R705's power 0.675 → 0.425, still underpowered). Two of
+R712's claims now hold with moved values: the commodity-basket modularity is Q 0.13 (0.24; still fragile and wide),
+because two more co-occurrence edges pass Holm's test, and R538's clean formula test of site-localism gives p 0.41
+(0.91), because the corner joins change the JA-SA-SA-RA-ME family; neither claim changes its reading. The commodity
+ladder, corrected for survivorship, correlates more closely (ρ 0.95, from 0.90). Coverage v3 reads 8.6% of word types
+(8.3%) and leaves 24.8% opaque (25.2%). In R713's genre map the ledger total is 187 (186). The KU-RO rounds keep every
+value R716 tracks. R727, run again on the new layer, keeps both verdicts; its Linear A reading has 1,344 words (1,381),
+because the 37 tokens now written with "+" or split apart are no longer hyphenated words. Of the sign reader's held-out
+documents only TY 3a's gold moves: its two complex signs are no longer scored as signs or words.
+
+Against PR #14's build, once step H's damage marks are set aside, the layer's text differs in 124 records, 31 of them
+records the build changes. Each difference is a recorded convention or an open variant.
+
+The round also found that step H brackets single logograms whose labels pass R710's sign test, a syllable or a sign
+number (at least 79 on the new layer, such as GRA[ and NI[) and writes a [?] at the edge of a restoration bracket (24
+rows hold a [?] inside a word, some of them lost signs), although the layer's README said it marks syllabic words only.
+This is now documented; a later round will change step H behind its own build flag.
+
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;
 its control does not decide, and it names no language. Its claims are about instruments.*

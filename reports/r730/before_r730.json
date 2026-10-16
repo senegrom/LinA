@@ -1,0 +1,1247 @@
+{
+ "r711": {
+  "verdict": "CURRENT_CORPUS_RUN_FAIL",
+  "labels_current": {
+   "r687": [
+    {
+     "verdict": "UNDERPOWERED_OR_NULL"
+    }
+   ],
+   "r689": [
+    {
+     "verdict": "POSITIVE_CONTROL_FAIL"
+    }
+   ],
+   "r690": [
+    {
+     "verdict": "ORTHOGRAPHIC_VARIATION_FAVOURED"
+    }
+   ],
+   "r692": [
+    {
+     "outcomes": {
+      "Q1_formants_initial": "DETECTED",
+      "Q1_formants_final": "NOT_DETECTED",
+      "Q2_ordering_initial_sign": "NOT_DETECTED",
+      "Q2_ordering_initial_series": "NOT_DETECTED",
+      "Q3_final_restricted": "DETECTED",
+      "Q4_reduplication_excess": "NOT_DETECTED",
+      "Q5_register_subinventory": "DETECTED",
+      "Q6_final_lower_entropy": "NOT_DETECTED"
+     }
+    },
+    {
+     "outcomes": {
+      "Q1_formants_initial": "DETECTED",
+      "Q1_formants_final": "NOT_DETECTED",
+      "Q2_ordering_initial_sign": "NOT_DETECTED",
+      "Q2_ordering_initial_series": "NOT_DETECTED",
+      "Q3_final_restricted": "DETECTED",
+      "Q4_reduplication_excess": "NOT_DETECTED",
+      "Q5_register_subinventory": "DETECTED",
+      "Q6_final_lower_entropy": "NOT_DETECTED"
+     }
+    },
+    {
+     "outcomes": {
+      "Q1_formants_initial": "DETECTED",
+      "Q1_formants_final": "NOT_DETECTED",
+      "Q2_ordering_initial_sign": "NOT_DETECTED",
+      "Q2_ordering_initial_series": "NOT_DETECTED",
+      "Q3_final_restricted": "DETECTED",
+      "Q4_reduplication_excess": "NOT_DETECTED",
+      "Q5_register_subinventory": "DETECTED",
+      "Q6_final_lower_entropy": "NOT_DETECTED"
+     }
+    }
+   ],
+   "r693": [
+    {
+     "verdict": "FORMANT_TRANSFER_SUPPORTED"
+    },
+    {
+     "verdict": "FORMANT_TRANSFER_SUPPORTED"
+    },
+    {
+     "verdict": "FORMANT_TRANSFER_SUPPORTED"
+    }
+   ],
+   "r694": [
+    {
+     "verdict": "NO_MARKER_CLASS"
+    }
+   ],
+   "r695": [
+    {
+     "verdict": "REGISTER_SUBINVENTORY_NOT_ROBUST"
+    }
+   ],
+   "r696": [
+    {
+     "verdict": "EQUATIONS_NOT_ENRICHED"
+    }
+   ],
+   "r697": [
+    {
+     "verdict": "CONTROL_FAIL"
+    },
+    {
+     "verdict": "CONTROL_FAIL"
+    },
+    {
+     "verdict": "CONTROL_FAIL"
+    }
+   ],
+   "r698": [
+    {
+     "verdict": "INDETERMINATE"
+    }
+   ],
+   "r699": [
+    {
+     "verdict": "INDETERMINATE"
+    }
+   ],
+   "r701": [
+    {
+     "verdict": "CONTROL_FAIL"
+    },
+    {
+     "verdict": "CONTROL_FAIL"
+    },
+    {
+     "verdict": "CONTROL_FAIL"
+    }
+   ],
+   "r703": [
+    null
+   ],
+   "r704": [
+    {
+     "verdict": "FORMANT_LINK_CALIBRATED"
+    },
+    {
+     "verdict": "FORMANT_LINK_CALIBRATED"
+    },
+    {
+     "verdict": "FORMANT_LINK_CALIBRATED"
+    }
+   ],
+   "r705": [
+    {
+     "verdict": "UNDERPOWERED"
+    },
+    {
+     "verdict": "UNDERPOWERED"
+    },
+    {
+     "verdict": "UNDERPOWERED"
+    }
+   ],
+   "r706": [
+    {
+     "labels": {
+      "q6": "Q6_GENRE_ROBUST",
+      "r705": "R705_GENRE_LIMITED"
+     },
+     "status": "POST_HOC_DIAGNOSTIC"
+    },
+    {
+     "labels": {
+      "q6": "Q6_GENRE_ROBUST",
+      "r705": "R705_GENRE_LIMITED"
+     },
+     "status": "POST_HOC_DIAGNOSTIC"
+    },
+    {
+     "labels": {
+      "q6": "Q6_GENRE_ROBUST",
+      "r705": "R705_GENRE_LIMITED"
+     },
+     "status": "POST_HOC_DIAGNOSTIC"
+    }
+   ],
+   "r707": [
+    {
+     "verdict": "R690_GENRE_ROBUST"
+    }
+   ]
+  },
+  "moved_p_or_power": {
+   "r687": [
+    [
+     ".la_full_null.la_all_L2.p_sv",
+     0.0560943905609439,
+     0.050994900509949
+    ],
+    [
+     ".la_full_null.la_ht_only_all_L2.p_sc",
+     0.13738626137386262,
+     0.1342865713428657
+    ],
+    [
+     ".la_full_null.la_ht_only_all_L2.p_sv",
+     0.1491850814918508,
+     0.13958604139586042
+    ],
+    [
+     ".la_within_series_null.la_all_L2.p_sv",
+     0.0023997600239976003,
+     0.0020997900209979003
+    ],
+    [
+     ".leave_one_pair_out_worst.p_sc",
+     0.0006999300069993001,
+     0.0005999400059994001
+    ]
+   ],
+   "r689": [
+    [
+     ".la_leave_one_out.vowel.predicted",
+     13,
+     14
+    ],
+    [
+     ".post_hoc_diagnostic.enrichment_decomposition.la.nonfinal.p_freq_null",
+     0.0719238058680997,
+     0.07214180981167931
+    ],
+    [
+     ".post_hoc_diagnostic.enrichment_decomposition.la.nonfinal.base_rates.P",
+     0.07058823529411765,
+     0.06746031746031746
+    ],
+    [
+     ".post_hoc_diagnostic.enrichment_decomposition.la.pooled.p_freq_null",
+     0.07312695322087144,
+     0.0732125638621091
+    ],
+    [
+     ".post_hoc_diagnostic.enrichment_decomposition.la.pooled.base_rates.P",
+     0.07486631016042782,
+     0.07347670250896057
+    ]
+   ],
+   "r690": [],
+   "r692": [
+    [
+     ".q1_entry.initial.p",
+     0.0005999400059994001,
+     0.00039996000399960006
+    ],
+    [
+     ".q1_entry.final.p",
+     0.6794320567943206,
+     0.689031096890311
+    ],
+    [
+     ".q1_non_entry.initial.p",
+     0.10818918108189181,
+     0.11548845115488451
+    ],
+    [
+     ".q1_non_entry.final.p",
+     0.9781021897810219,
+     0.9487051294870513
+    ],
+    [
+     ".q1_robustness_consonant_initial.initial.p",
+     0.00019998000199980003,
+     9.999000099990002e-05
+    ],
+    [
+     ".q1_robustness_consonant_initial.final.p",
+     0.632936706329367,
+     0.6194380561943805
+    ],
+    [
+     ".q2.same_initial_sign.p",
+     0.2796720327967203,
+     0.0326967303269673
+    ],
+    [
+     ".q2.same_initial_series.p",
+     0.291970802919708,
+     0.0776922307769223
+    ],
+    [
+     ".q2.same_initial_vowel.p",
+     0.2450754924507549,
+     0.09009099090090991
+    ],
+    [
+     ".q2.same_final_sign.p",
+     0.1272872712728727,
+     0.17028297170282972
+    ],
+    [
+     ".q3q4q6_la.final_restricted.p_greater",
+     0.0014992503748125937,
+     0.0029985007496251873
+    ],
+    [
+     ".q3q4q6_la.initial_restricted.p_greater",
+     0.2818590704647676,
+     0.2723638180909545
+    ],
+    [
+     ".q3q4q6_la.initial_restricted.p_less",
+     0.9770114942528736,
+     0.974512743628186
+    ],
+    [
+     ".q3q4q6_la.identical_adjacent.p_greater",
+     0.2108945527236382,
+     0.20589705147426288
+    ],
+    [
+     ".q3q4q6_la.identical_adjacent.p_less",
+     0.8505747126436781,
+     0.8600699650174912
+    ],
+    [
+     ".q3q4q6_la.same_onset_diff_vowel.p_greater",
+     0.9970014992503748,
+     0.9965017491254373
+    ],
+    [
+     ".q3q4q6_la.same_onset_diff_vowel.p_less",
+     0.006496751624187906,
+     0.0069965017491254375
+    ],
+    [
+     ".q3q4q6_la.entropy.p_less",
+     0.9600199900049975,
+     0.9580209895052474
+    ],
+    [
+     ".q3q4q6_la.entropy.p_greater",
+     0.04047976011994003,
+     0.04247876061969016
+    ],
+    [
+     ".q5.p",
+     0.0005999400059994001,
+     9.999000099990002e-05
+    ]
+   ],
+   "r693": [
+    [
+     ".c1_surrogates.unattested.p",
+     0.0079960019990005,
+     0.0029985007496251873
+    ],
+    [
+     ".c1_surrogates.attested_allowed.p",
+     0.3468265867066467,
+     0.30434782608695654
+    ],
+    [
+     ".c2_frequency.singleton.p",
+     0.011898810118988102,
+     0.0072992700729927005
+    ],
+    [
+     ".c3_site.ht_only.p",
+     0.0006999300069993001,
+     0.00019998000199980003
+    ],
+    [
+     ".c4_length.len3.p",
+     0.0021997800219978004,
+     0.0014998500149985001
+    ]
+   ],
+   "r694": [
+    [
+     ".final_restricted.p_greater",
+     0.4312843578210895,
+     0.43228385807096453
+    ],
+    [
+     ".final_restricted.p_less",
+     0.9135432283858071,
+     0.9150424787606197
+    ],
+    [
+     ".initial_restricted.p_greater",
+     0.42978510744627685,
+     0.4407796101949025
+    ],
+    [
+     ".initial_restricted.p_less",
+     0.9170414792603698,
+     0.9095452273863068
+    ]
+   ],
+   "r695": [
+    [
+     ".t1_counts.p",
+     0.020397960203979604,
+     0.0038996100389961006
+    ],
+    [
+     ".t2_presence.p",
+     0.025897410258974102,
+     0.0184981501849815
+    ],
+    [
+     ".t3_presence_len3to5.p",
+     0.16398360163983602,
+     0.13158684131586842
+    ]
+   ],
+   "r696": [
+    [
+     ".t2.p",
+     0.23738130934532733,
+     0.24287856071964017
+    ]
+   ],
+   "r697": [],
+   "r698": [
+    [
+     ".results.vowel_alternant_final.p_same_document_less",
+     0.49235076492350766,
+     0.5356464353564644
+    ],
+    [
+     ".results.other_final.p_same_document_greater",
+     0.3631636836316368,
+     0.34766523347665235
+    ],
+    [
+     ".results.other_final.p_same_document_less",
+     0.7745225477452254,
+     0.788021197880212
+    ],
+    [
+     ".results.non_final.p_same_document_greater",
+     0.6226377362263774,
+     0.5893410658934106
+    ],
+    [
+     ".results.non_final.p_same_document_less",
+     0.5581441855814419,
+     0.5888411158884111
+    ]
+   ],
+   "r699": [
+    [
+     ".results.entry_initial.p",
+     0.17228277172282772,
+     0.16498350164983502
+    ],
+    [
+     ".results.entry_final.p",
+     0.0668933106689331,
+     0.07019298070192981
+    ],
+    [
+     ".results.non_entry_initial.p",
+     0.32256774322567744,
+     0.31616838316168383
+    ]
+   ],
+   "r701": [
+    [
+     ".families.F1.p95",
+     0.03977272727272729,
+     0.03999999999999998
+    ],
+    [
+     ".families.F1.p99",
+     0.0625,
+     0.05714285714285716
+    ],
+    [
+     ".families.F1.p",
+     0.0014992503748125937,
+     0.0009995002498750624
+    ],
+    [
+     ".families.F2.p95",
+     0.02840909090909091,
+     0.022857142857142854
+    ],
+    [
+     ".families.F2.p99",
+     0.04545454545454547,
+     0.04571428571428571
+    ]
+   ],
+   "r703": [],
+   "r704": [
+    [
+     ".c3.p95",
+     0.011363636363636354,
+     0.005714285714285727
+    ],
+    [
+     ".c3.p99",
+     0.034090909090909116,
+     0.022857142857142854
+    ],
+    [
+     ".c3.instrument.proposed.positional_initial",
+     386431,
+     376380
+    ],
+    [
+     ".c3.instrument.accepted.positional_initial",
+     111773,
+     111333
+    ]
+   ],
+   "r705": [
+    [
+     ".results.LA.primary.p_right",
+     0.07973421926910298,
+     0.46179401993355484
+    ],
+    [
+     ".results.LA.primary.p_left",
+     0.9235880398671097,
+     0.5415282392026578
+    ],
+    [
+     ".results.LA.S1.p_right",
+     0.26578073089701,
+     0.4883720930232558
+    ],
+    [
+     ".results.LA.S1.p_left",
+     0.7375415282392026,
+     0.5149501661129569
+    ],
+    [
+     ".results.LA.S2.p_right",
+     0.47840531561461797,
+     0.6910299003322259
+    ],
+    [
+     ".results.LA.S2.p_left",
+     0.5249169435215947,
+     0.3122923588039867
+    ],
+    [
+     ".power.power",
+     0.775,
+     0.675
+    ]
+   ],
+   "r706": [
+    [
+     ".d2_entropy.LA name-slot types.p_less",
+     0.24187906046976512,
+     0.24237881059470265
+    ],
+    [
+     ".d2_entropy.LA name-slot types.p_greater",
+     0.7586206896551724,
+     0.7581209395302348
+    ],
+    [
+     ".d2_entropy.LA non-entry types.p_less",
+     0.8810594702648675,
+     0.8905547226386806
+    ],
+    [
+     ".d2_entropy.LA non-entry types.p_greater",
+     0.11944027986006997,
+     0.10994502748625687
+    ],
+    [
+     ".d3_power.power",
+     1.0,
+     0.9666666666666667
+    ]
+   ],
+   "r707": []
+  },
+  "n_moved": {
+   "r687": 5,
+   "r689": 5,
+   "r690": 0,
+   "r692": 20,
+   "r693": 5,
+   "r694": 4,
+   "r695": 3,
+   "r696": 1,
+   "r697": 0,
+   "r698": 5,
+   "r699": 3,
+   "r701": 5,
+   "r703": 0,
+   "r704": 4,
+   "r705": 7,
+   "r706": 5,
+   "r707": 0
+  },
+  "lexicons_r705": {
+   "baseline": {
+    "LA_types": 936,
+    "LA_tokens": 1290,
+    "LB_types": 3714
+   },
+   "current": {
+    "LA_types": 613,
+    "LA_tokens": 872,
+    "LB_types": 3714
+   }
+  },
+  "post_hoc_r703": {
+   "labels_current": {
+    "status": {
+     "L1": "POST_HOC_LEAD",
+     "L2": "POST_HOC_LEAD",
+     "L3": "WEAK_LEAD",
+     "L4": "OBSERVATION",
+     "L5": "OBSERVATION",
+     "L6": "WEAK_LEAD",
+     "L7": "OBSERVATION"
+    }
+   },
+   "labels_equal": true,
+   "moved_p_or_power": [
+    [
+     ".L1_roster.pairs",
+     14365,
+     9045
+    ],
+    [
+     ".L1_roster.p_corrected",
+     0.013226592412112773,
+     0.012161415146489774
+    ],
+    [
+     ".L2_architecture.p_raw",
+     1.979558051982341e-07,
+     8.822115204278526e-08
+    ],
+    [
+     ".L2_architecture.p_corrected",
+     0.0047616289382383225,
+     0.0015354009301526347
+    ],
+    [
+     ".L3_nasi_headings.p_raw",
+     0.0014415275929236283,
+     0.007570470486657261
+    ],
+    [
+     ".L3_nasi_headings.p_corrected",
+     0.7582435138778285,
+     1.0
+    ]
+   ],
+   "pk_pairs": [
+    {
+     "PKZa11": "A-TA-I-*301-WA-E",
+     "PKZa12": "A-TA-I-*301-WA-JA",
+     "confidence": "secure: first word of both",
+     "where": "right edge",
+     "differs": [
+      "E",
+      "JA"
+     ],
+     "current_PKZa11": "A-TA-I-*301-WA-E",
+     "current_PKZa12": "A-TA-I-*301-WA-JA",
+     "damage_PKZa11": [],
+     "damage_PKZa12": []
+    },
+    {
+     "PKZa11": "A-DI-KI-TE-TE",
+     "PKZa12": "A-DI-KI-TE",
+     "confidence": "secure: second word of both",
+     "where": "right edge",
+     "differs": [
+      "TE",
+      ""
+     ],
+     "current_PKZa11": "A-DI-KI-TE-TE[",
+     "current_PKZa12": "A-DI-KI-TE[",
+     "damage_PKZa11": [
+      "right"
+     ],
+     "damage_PKZa12": [
+      "right"
+     ]
+    },
+    {
+     "PKZa11": "SA-SA-RA-ME",
+     "PKZa12": "RA-ME",
+     "confidence": "uncertain: PKZa11 writes A / SA-SA-RA-ME across a line; PKZa12 line 3 is damaged",
+     "where": "left edge",
+     "differs": [
+      "SA-SA",
+      ""
+     ],
+     "current_PKZa11": "SA-SA-RA-ME",
+     "current_PKZa12": "]RA-ME[",
+     "damage_PKZa11": [],
+     "damage_PKZa12": [
+      "left",
+      "right"
+     ]
+    },
+    {
+     "PKZa11": "A-KO-A-NE",
+     "PKZa12": "A-NE",
+     "confidence": "uncertain: order differs (before vs after the -RA-ME word)",
+     "where": "interior",
+     "differs": [
+      "KO-A",
+      ""
+     ],
+     "current_PKZa11": "A-KO-A-NE",
+     "current_PKZa12": "]A-[?]-NE",
+     "damage_PKZa11": [],
+     "damage_PKZa12": [
+      "left",
+      "interior"
+     ]
+    },
+    {
+     "PKZa11": "U-NA-RU-KA-NA-TI",
+     "PKZa12": "U-NA-RU-KA-JA-SI",
+     "confidence": "secure: the U-NA-(RU-)KA- word of both",
+     "where": "right edge",
+     "differs": [
+      "NA-TI",
+      "JA-SI"
+     ],
+     "current_PKZa11": "U-NA-RU-KA-NA-TI",
+     "current_PKZa12": "U-NA-RU-KA-[?]-JA-SI",
+     "damage_PKZa11": [],
+     "damage_PKZa12": [
+      "interior"
+     ]
+    },
+    {
+     "PKZa11": "I-NA-JA-PA-QA",
+     "PKZa12": "JA-PA-QA",
+     "confidence": "secure: last word of both (PKZa12 writes JA JA-PA-QA)",
+     "where": "left edge",
+     "differs": [
+      "I-NA",
+      ""
+     ],
+     "current_PKZa11": "I-NA-JA-PA-QA",
+     "current_PKZa12": "JA-PA-QA",
+     "damage_PKZa11": [],
+     "damage_PKZa12": []
+    }
+   ]
+  },
+  "fingerprint": "54197e9e3b30ecdd8e37b484239588023042ee31dee6c4ddcde8c3190a58177c"
+ },
+ "r712": {
+  "verdict": "SYNOPSIS_REVISED",
+  "claims": {
+   "C01": {
+    "status": "HOLDS",
+    "current": {
+     "C_hoisted": 0.992,
+     "C_raw": 0.9914,
+     "entries": 883.0,
+     "p": 5e-05
+    }
+   },
+   "C02": {
+    "status": "HOLDS",
+    "current": {
+     "acc": 99.5,
+     "random": 46.9
+    }
+   },
+   "C03": {
+    "status": "HOLDS",
+    "current": {
+     "closed_pct": 60.0,
+     "testable": 25.0,
+     "upper_pct": 78.9
+    }
+   },
+   "C04": {
+    "status": "HOLDS",
+    "current": {
+     "testable": 25.0,
+     "imperfect": 15.0,
+     "exact_pct": 40.0
+    }
+   },
+   "C05": {
+    "status": "HOLDS",
+    "current": {
+     "point": 60.0,
+     "lo": 40.0,
+     "label": "FRAGILE / SMALL-N"
+    }
+   },
+   "C06": {
+    "status": "HOLDS",
+    "current": {
+     "C": 1.0,
+     "label": "ROBUST-VALUE / SMALL-N"
+    }
+   },
+   "C07": {
+    "status": "HOLDS",
+    "current": {
+     "C": 0.991,
+     "lo": 0.984,
+     "label": "ROBUST"
+    }
+   },
+   "C08": {
+    "status": "HOLDS",
+    "current": {
+     "gap": 0.62,
+     "lo": 0.51,
+     "label": "ROBUST"
+    }
+   },
+   "C09": {
+    "status": "HOLDS",
+    "current": {
+     "Q": 0.24,
+     "label": "FRAGILE / WIDE"
+    }
+   },
+   "C10": {
+    "status": "FAILS",
+    "current": {
+     "types": 1237.0,
+     "read": 6.5,
+     "func": 51.7,
+     "opaque": 19.6
+    }
+   },
+   "C11": {
+    "status": "HOLDS_MOVED",
+    "current": {
+     "tokens": 3591.0,
+     "read": 14.7,
+     "func": 54.5,
+     "opaque": 11.1
+    }
+   },
+   "C12": {
+    "status": "HOLDS",
+    "current": {
+     "share": 85.8,
+     "read_signs_pct": 41.2
+    }
+   },
+   "C13": {
+    "status": "HOLDS_MOVED",
+    "current": {
+     "residue": 216.0,
+     "residue_pct": 4.75
+    }
+   },
+   "C14": {
+    "status": "HOLDS_MOVED",
+    "current": {
+     "ceiling_types_pct": 82.1,
+     "ceiling_tokens_pct": 93.1
+    }
+   },
+   "C15": {
+    "status": "HOLDS_MOVED",
+    "current": {
+     "formula_pct": 93.9
+    }
+   },
+   "C16": {
+    "status": "HOLDS",
+    "current": {
+     "place_chi2": 146.4,
+     "time_chi2": 20.22,
+     "time_perm_p": 0.1465,
+     "label": "FLAT/null"
+    }
+   },
+   "C17": {
+    "status": "HOLDS",
+    "current": {
+     "m0": 0.76,
+     "m1": 0.815,
+     "cert_p": 0.9087
+    }
+   },
+   "C18": {
+    "status": "HOLDS",
+    "current": {
+     "family_hits": 0.0,
+     "marker_bh": 0.0
+    }
+   },
+   "C19": {
+    "status": "HOLDS",
+    "current": {
+     "identity": "NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)",
+     "cls": "NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)",
+     "height": "NULL-1 NULL (within chance band); NULL-2 NULL (within chance band); NULL-3 NULL (within chance band)"
+    }
+   },
+   "C20": {
+    "status": "HOLDS",
+    "current": {
+     "label": "NULL"
+    }
+   },
+   "C21": {
+    "status": "NOT_REPRODUCED",
+    "current": {
+     "label": "LARGELY NULL"
+    }
+   },
+   "C22": {
+    "status": "HOLDS",
+    "current": {
+     "H1": "REJECTED",
+     "H2": "SUPPORTED",
+     "H3": "UNDETERMINED",
+     "H4": "UNDETERMINED"
+    }
+   },
+   "C23": {
+    "status": "HOLDS",
+    "current": {
+     "J": 0.0143,
+     "p": 0.0005
+    }
+   },
+   "C24": {
+    "status": "HOLDS",
+    "current": {
+     "label": "NO cross-document individual tracking"
+    }
+   },
+   "C25": {
+    "status": "HOLDS_MOVED",
+    "current": {
+     "expected": 20.5,
+     "observed": 2.0
+    }
+   },
+   "C26": {
+    "status": "HOLDS",
+    "current": {
+     "rho_claimed": 0.903,
+     "p_claimed": 0.00208
+    }
+   },
+   "C27": {
+    "status": "HOLDS",
+    "current": {
+     "eighth": "PINNED"
+    }
+   },
+   "C28": {
+    "status": "RUN_FAIL",
+    "current": {
+     "label": null
+    }
+   },
+   "C29": {
+    "status": "HOLDS",
+    "current": {
+     "label": "QUANTIFIED VESSEL-IDEOGRAM-CLASS HEAD"
+    }
+   },
+   "C30": {
+    "status": "HOLDS",
+    "current": {
+     "KU": "PASS(non-person volume) (p=0.0005 at m=1)",
+     "KA": "PASS(non-person volume) (p=0.0005 at m=1)",
+     "RO": "PASS(non-person volume) (p=0.0005 at m=1)",
+     "ZE": "PASS(non-person volume) (p=0.0005 at m=1)"
+    }
+   }
+  },
+  "post_hoc": {
+   "D1_coverage_actual_denominators": {
+    "types": {
+     "read": 80,
+     "function": 640,
+     "opaque": 243,
+     "total": 963,
+     "shares_pct": [
+      8.3,
+      66.5,
+      25.2
+     ]
+    },
+    "tokens": {
+     "read": 528,
+     "function": 1956,
+     "opaque": 400,
+     "total": 2884,
+     "shares_pct": [
+      18.3,
+      67.8,
+      13.9
+     ]
+    }
+   },
+   "D2_ceiling": {
+    "ceiling_types_claimed": 1016,
+    "current_type_universe": 963,
+    "valid": false
+   },
+   "D3_r520": {
+    "committed_p": "8.00e-02",
+    "baseline_rerun_p": "1.03e-01",
+    "verdict_committed": "LARGELY NULL",
+    "verdict_baseline_rerun": "LARGELY NULL",
+    "verdict_current": "LARGELY NULL"
+   },
+   "D4_r564": {
+    "entries_on_TY2": 12,
+    "entries_with_glyph_damage": 7,
+    "current_verdict": "the registered adjudication rule was NOT met"
+   },
+   "D5_lexical_universe": {
+    "baseline": {
+     "lexical_tokens": 3591,
+     "types": 1237,
+     "numerals": 1675,
+     "damaged_lexical_dropped": 19
+    },
+    "current": {
+     "lexical_tokens": 2884,
+     "types": 963,
+     "numerals": 1665,
+     "damaged_lexical_dropped": 711
+    }
+   }
+  },
+  "fingerprint": "f3c4b17f2f890b7832563d41b4f30ab29596f54713f66dcd83adaafa59ad35a3"
+ },
+ "r713": {
+  "X1_w_findspot_0": {
+   "0": {
+    "lift": 1.0,
+    "share": 31.86,
+    "p": 0.4555
+   },
+   "1": {
+    "lift": 1.0,
+    "share": 31.86,
+    "p": 0.4555
+   },
+   "2": {
+    "lift": 1.0,
+    "share": 31.86,
+    "p": 0.4555
+   }
+  },
+  "X2_current": {
+   "zakros": "53    LEDGER=22, UNCLASSIFIABLE=20, NAMED_ALLOC=3, LIBATION=3, SEAL_TAG=2, SEAL_OTHER=1",
+   "libation_total": 197.0,
+   "ledger_total": 186.0
+  },
+  "X3_current": {
+   "cult_head": 0.0,
+   "cult_entries": 0.0,
+   "za_cult_rows": 0
+  },
+  "fingerprint": "517f2ce55d9cb2bfa7e02b6e81156f005af1c67eb55853a04a44fce2cd74ad1f"
+ },
+ "r714": {
+  "important_results_that_hold": 136,
+  "corrected_rounds": [
+   "R421",
+   "R433",
+   "R450",
+   "R464",
+   "R466",
+   "R467",
+   "R476",
+   "R479",
+   "R480",
+   "R506",
+   "R517",
+   "R520",
+   "R543",
+   "R547",
+   "R559",
+   "R564",
+   "R572",
+   "R625",
+   "R627"
+  ],
+  "downgraded": [
+   "R433",
+   "R450",
+   "R476",
+   "R479",
+   "R480",
+   "R564",
+   "R572"
+  ],
+  "corrected_by_r712_r713": {
+   "R377": "",
+   "R397": "",
+   "R411": "",
+   "R415": "",
+   "R445": "",
+   "R448": "",
+   "R450": "R713 T1: Names are rarer on nodules (3.7%) than on roundels (23.8%). The nodule's 'WHO' names the identity slot, whose bulk are non-person category tags (R464, R567); 'personal names occur on 23.8% of roundels versus 3.7% of nodules' does not confirm 'nodule = WHO'.",
+   "R457": "",
+   "R458": "",
+   "R459": "",
+   "R462": "",
+   "R463": "",
+   "R464": "R713 T8: Only the hand-purity half of R464's HT-Wa structure stands (R489); the block contiguity reflects content-sorted catalogue numbering (R566).",
+   "R466": "R713 T4: PA-I-TO is a secure toponym anchor; U-MI-NA-SI and SU-KI-RI-TA are probable (R466), SE-TO-I-JA an ethnikon.",
+   "R467": "R713 T1: Names are rarer on nodules (3.7%) than on roundels (23.8%). The nodule's 'WHO' names the identity slot, whose bulk are non-person category tags (R464, R567); 'personal names occur on 23.8% of roundels versus 3.7% of nodules' does not confirm 'nodule = WHO'.",
+   "R468": "",
+   "R470": "",
+   "R473": "",
+   "R475": "",
+   "R476": "R713 X2: on the current corpus the Zakros ledgers mistagged 'Stone vessel' leave LIBATION (corpus LIBATION 238 -> 197; Zakros now LEDGER=22, UNCLASSIFIABLE=20, NAMED_ALLOC=3, LIBATION=3, SEAL_TAG=2, SEAL_OTHER=1)",
+   "R477": "",
+   "R478": "",
+   "R479": "R713 X3: livestock on 'cult supports' 125 head in 8 entries -> 0 (the Zakros mistag)",
+   "R480": "R713 T7: 'Textile is a null' is open: the Astra review (A08) found cloth signs on four documents the census missed.",
+   "R481": "",
+   "R484": "",
+   "R485": "",
+   "R488": "",
+   "R489": "",
+   "R505": "",
+   "R506": "R713 T3: SA-RA2 is an HT-only, line-initial account-category heading. R506 supported a commodity-disbursement header (H-S2); after the Astra review, Reading Edition 5.1 leaves the direction unresolved.",
+   "R508": "",
+   "R510": "",
+   "R517": "R713 T6: R517 reused R508's gates and 39 of its 66 cells had no comparand: its 'no reading passes' is untested, not failed (R688's relabelling applies).",
+   "R518": "",
+   "R519": "",
+   "R520": "R712 C21 the re-run on the frozen baseline does not reproduce the committed text; verdict LARGELY NULL on the committed, re-run and current corpus (p 8.00e-02 -> 1.03e-01) (R712 D3)",
+   "R522": "",
+   "R524": "",
+   "R525": "",
+   "R528": "",
+   "R532": "",
+   "R533": "",
+   "R534": "",
+   "R538": "",
+   "R541": "",
+   "R542": "",
+   "R543": "R713 T2: Template C is 0.95-1.00 at HT, KH and ZA and 0.9455 [0.786, 1.000] at Phaistos (small N); not '>= 0.95 at every computable site'.",
+   "R547": "R712 C25 holds; on the current corpus expected 32.4 -> 20.5",
+   "R548": "",
+   "R554": "",
+   "R555": "",
+   "R557": "",
+   "R558": "",
+   "R559": "R712 C15 holds; on the current corpus formula_pct 95.5 -> 93.9",
+   "R562": "",
+   "R564": "R712 C28 cannot run on the current corpus; 7 of 12 TY2 entries carry glyph damage; on the current corpus the registered adjudication rule was NOT met (R712 D4)",
+   "R565": "",
+   "R567": "",
+   "R572": "R712 C10 fails as registered on the current corpus (types 1237.0 -> 1237.0, read 6.5 -> 6.5, func 74.8 -> 51.7, opaque 18.7 -> 19.6); on the current corpus's own denominators READ / FUNCTION / OPAQUE = 8.3/66.5/25.2% of 963 types and 18.3/67.8/13.9% of 2884 tokens (R712 D1) | R712 C11 holds; on the current corpus read 15.9 -> 14.7, func 68.1 -> 54.5, opaque 16.0 -> 11.1; on the current corpus's own denominators READ / FUNCTION / OPAQUE = 8.3/66.5/25.2% of 963 types and 18.3/67.8/13.9% of 2884 tokens (R712 D1) | R712 C13 holds; on the current corpus residue_pct 3.99 -> 4.75 | R712 C14 holds; on the current corpus ceiling_types_pct 84.5 -> 82.1; the ceiling was computed on 1016 types, more than the current type universe (963): not valid as stated (R712 D2)",
+   "R623": "",
+   "R625": "R713 T5: The paradigm, uncertainty and productivity gates cannot decide -JE: R625's gate fails -TE (p = 0.52) as well, and R627 could never have passed -JE (R688). -JE stays a candidate; the gates are uninformative, not negative.",
+   "R626": "",
+   "R627": "R713 T5: The paradigm, uncertainty and productivity gates cannot decide -JE: R625's gate fails -TE (p = 0.52) as well, and R627 could never have passed -JE (R688). -JE stays a candidate; the gates are uninformative, not negative.",
+   "R321": "",
+   "R338": "",
+   "R399": "",
+   "R412": "",
+   "R418": "",
+   "R419": "",
+   "R426": "",
+   "R431": "",
+   "R432": "",
+   "R433": "R713 X1: the find-spot validation is retracted: lift 1.00x without the built-in same-find-spot weight (p = 0.4555), 1.61-1.87x as committed by hash seed; the hub list stands",
+   "R436": "",
+   "R441": "",
+   "R442": "",
+   "R449": "",
+   "R451": "",
+   "R460": "",
+   "R461": "",
+   "R469": "",
+   "R471": "",
+   "R474": "",
+   "R483": "",
+   "R486": "",
+   "R493": "",
+   "R503": "",
+   "R504": "",
+   "R507": "",
+   "R509": "",
+   "R511": "",
+   "R512": "",
+   "R513": "",
+   "R515": "",
+   "R521": "",
+   "R523": "",
+   "R526": "",
+   "R527": "",
+   "R530": "",
+   "R535": "",
+   "R536": "",
+   "R537": "",
+   "R539": "",
+   "R545": "",
+   "R546": "",
+   "R549": "",
+   "R552": "",
+   "R556": "",
+   "R566": "",
+   "R571": "",
+   "R617": "",
+   "R618": "",
+   "R619": "",
+   "R624": "",
+   "R628": "",
+   "R629": "",
+   "R630": "",
+   "R631": "",
+   "R633": "",
+   "R636": "",
+   "R637": "",
+   "R639": "",
+   "R640": "",
+   "R641": "",
+   "R643": "",
+   "R644": "",
+   "R645": "",
+   "R646": "",
+   "R647": "",
+   "R651": "",
+   "R661": "",
+   "R663": "",
+   "R668": "",
+   "R669": "",
+   "R683": ""
+  },
+  "corrections_refreshed_by": "r729"
+ },
+ "layer": {
+  "sha256": "d8a5fedc2fd97513acd684cf4565a2d26e2354ca61af2a2ef6cd184d70940a5f",
+  "manifest_text_sha256": "1a18e95bfcd85808a5d8a1a12b688b7ea7cf07f98d6b0ec89089b3643deb97a3",
+  "corrections": {
+   "A": 69,
+   "B": 6,
+   "B2": 4,
+   "C": 10,
+   "D": 1,
+   "E": 13,
+   "F": 17,
+   "G": 21,
+   "H": 710,
+   "M": 53
+  },
+  "open_variant_records": 28,
+  "open_variants": 30,
+  "resolved_variant_records": 6,
+  "changelog_sha256": "0b15e2e12d66f72823258ee88cd6fe4bd4e36e75f7175a5b156281567451eba0"
+ },
+ "source": "reports/r711, r712, r713, r714 and data/corpus_current/manifest.json as committed at 3121f5b (before R730 regenerated them)"
+}

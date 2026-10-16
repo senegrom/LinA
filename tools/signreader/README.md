@@ -81,19 +81,25 @@ On one out-of-distribution museum photograph (KH 5, Wikimedia Commons, colour, o
 of 22 signs.
 
 **Against the corrected corpus.** `rescore.py` scores the same readings against R710's current corpus, where every
-adopted correction is applied. Eight of the 24 held-out documents change, for example `KU-RO` → `KU-RO[` (HT 85a),
-`SI` + `NE-TI` → `SI-[?]-NE-TI` (PK 1) and, since R728, PE 1's first word split in two and SY Za 2's
-`JA-SU-MA-TU-OLIV 1` written as a word, a logogram and a divider. A damaged word's legible signs still count as gold
-signs, but the damaged word no longer counts as a word to be read exactly. For the default reader:
-- photographs: signs found (63.5 %) and numerals (41.5 %) do not move, because every legible sign is the same in both
-  corpora;
+adopted correction is applied. Eleven of the 24 held-out documents change, for example `KU-RO` → `KU-RO[` (HT 85a),
+`SI` + `NE-TI` → `SI-[?]-NE-TI` (PK 1), since R728, PE 1's first word split in two and SY Za 2's
+`JA-SU-MA-TU-OLIV 1` written as a word, a logogram and a divider, and since R730, TY 3a's `NE-KI` and `]KI` written
+as the complex signs `NE+KI+[ ]` and `KI+[ ]`. A damaged word's legible signs still count as gold signs, but the
+damaged word no longer counts as a word to be read exactly. A complex sign is not a syllabic word, so it counts as
+neither: TY 3a loses three gold signs and the word NE-KI. R730's other changes to held-out documents (HT 28a, HT 85a,
+HT 86a, ZA 15a) touch only logogram tokens, which the scorer does not count. For the default reader:
+- photographs: numerals (41.5 %) do not move, and signs found stay at 63.5 % (324 of 510 gold signs, from 326 of
+  513 on the baseline: TY 3a's three gold signs leave, and the reader's matches drop by two);
 - drawings: SY Za 2 adds four gold signs (the JA-SU-MA-TU its fused token had hidden from the scorer) and loses its
-  "numeral", so signs go 83.1 % → 83.2 % and numerals 55.8 % → 56.1 %;
-- whole words move slightly: photographs 27.5 % → 27.0 %, drawings 52.4 % → 52.1 %.
+  "numeral", and TY 3a loses three gold signs without changing the reader's matches, so signs go 83.1 % → 83.7 %
+  (442 of 528) and numerals 55.8 % → 56.1 %;
+- whole words move slightly: photographs 27.5 % → 27.2 %, drawings 52.4 % → 52.5 %.
 
-The previous default moved the same way: signs 80.5 % → 80.4 % and numerals 56.4 % → 56.7 % on drawings, whole words
-28.1 % → 28.3 % and 41.8 % → 41.7 %. Rescoring against the baseline reproduces the stored scores exactly. R728 reruns
-the previous default's scoring on the baseline, on the layer before its step F and on the corrected layer.
+The previous default's scores against the corrected corpus: on drawings signs 80.5 % → 80.9 % and numerals 56.4 % →
+56.7 %; on photographs signs 64.7 % → 65.3 % (332 of 513 → 333 of 510); whole words 28.1 % → 28.5 % (photographs) and
+41.8 % → 42.0 % (drawings). Rescoring against the baseline reproduces the stored scores exactly. R728, R729
+and R730 rerun the scoring on the baseline, on the layer before their step and on the corrected layer (R730's
+adoption report gives all three readers' numbers).
 
 **What the numbers mean.** The reader reproduces the editors' identifications (lineara.xyz / GORILA) from the pictures.
 Agreement with the corpus measures that. It is not evidence for any reading, and the reader cannot see what the
