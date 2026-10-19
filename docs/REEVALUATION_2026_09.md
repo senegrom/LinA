@@ -906,7 +906,8 @@ verdict-bearing rounds (R687 to R707) on the current corpus with their own code,
 rounds whose draws depend on Python's string-hash order are run under three hash seeds. The design and the verdict rule
 were fixed before any current-corpus run was scored.
 
-**Sixteen rounds keep every label on every draw.** This covers:
+**Sixteen rounds keep every label on every draw** (fifteen since R731, whose layer moves R699's label to
+NO_GEOGRAPHIC_GRADIENT; §27). This covers:
 - the consonant-series benchmark (R687) and the vowel-opposition results (R690, R707);
 - the onomastic bridge (R692, R693, R701, R704), whose p-values if anything strengthen;
 - the null, not-robust, failed-control and indeterminate results (R689, R694 to R699);
@@ -1274,6 +1275,78 @@ The round also found that step H brackets single logograms whose labels pass R71
 number (at least 79 on the new layer, such as GRA[ and NI[) and writes a [?] at the edge of a restoration bracket (24
 rows hold a [?] inside a word, some of them lost signs), although the layer's README said it marks syllabic words only.
 This is now documented; a later round will change step H behind its own build flag.
+
+## 27. The leads R730 left open (R731)
+
+R730 left leads in the current corpus: dividers that GORILA and Younger print and the record lacks (or the reverse),
+sign groups across a stone's corner, complex signs still written as separate tokens, step H's brackets on logograms and
+its [?] at restoration edges, and translatedWords out of step in 48 records and with a stale gloss in 17 more. Seven
+investigations (two divider censuses, a census of GORILA V's sign groups across faces, a census of complex signs, two
+step H censuses and a translatedWords census), a synthesis and six sceptics, one per group of changes, prepared the
+changes. The user decided six conventions on 2026-10-18. R710's build gains three steps behind its own flag, build(with_r731):
+- Step T puts translatedWords in step in 60 records (72 edits), by R730's rules. Every record now has its three token
+  lists in step. Relabelled tokens keep the site's gloss, and HT 68's [?]-JU and ZA Wc 2's A-TI-KA-A-DU-KO-[?] take
+  their labels (two of the user's decisions).
+- Step G3 makes 46 corrections in 26 records. Dividers that GORILA and Younger print and the record lacks are restored
+  in six records; PK Za 12's dividers move, and HT 37's doubled one goes. Five dividers that render a lost sign or a
+  lost element, which step A missed, become [?] or go. At HT 73.2 and HT W 231c step A's [?] is undone, and the
+  baseline's divider returns. Two sign groups across a corner are joined: PK Za 16's PU₂-RE-JA[ and PK Za 11's
+  A-DI-KI-TE-TE-[?]-[?]-RE, with one [?] for each lost sign (a decision). KH 85's *304+CYP and HT 24a's KI+*559 are one
+  complex sign each; the second is a decision, and it reverses R729's split. KH 103's OLE+JA and OLE+TA, PE Ws's
+  GRA+TI+E and PE Wy 5's OLE+*307 are logograms with an adjunct, not words. Three tokens that joined fragments the
+  editions print apart are written apart (KN Zb 35, KN Zf 31, PK Za 8), and IO Za 11 and PL Zf 1 regain the [?] that
+  step A's composition lost.
+- Step H marks syllabic tokens only, on a wide line (a decision): every part of a multi-sign token is a syllabic value
+  or a sign written by number, or a single token is a syllabic value other than NI or one of three signs written by
+  number that GORILA prints inside a broken sign group. Logograms keep their damage in the glyph field only, as CYP,
+  VIN and OLIV always did, so 107 of R730's marks are withheld. Signs that the editions restore at the edge of a lacuna
+  are written with edge brackets (a decision): JA-SA-SA-RA[-ME, U-NA-KA-NA-]SI[, I-PI-]NA-MA, and ZA 11a's damaged
+  space DI-DI-KO-RA-ME[-]TA₂. The 9 real losses inside a word keep [?]. Step H writes 607 rows instead of 716: 107
+  withheld, 10 on tokens step G3 removes or rewrites, and 8 new on the tokens it splits or joins.
+
+Recorded, not applied: 28 open variants in 26 records. Most are dividers or bullets that only one edition prints:
+Younger at HT 28b, around *516 at KH 12, KH Wc 2066, KH Wc 2070 and ZA 1a, and at MI 2, PH 12a and HT 123+124a; GORILA
+at HT 11b, HT 25b, MA 1a, MA 1b, KH 88 and KN 32b. The others are ZA 20, HT 43 .2 (A 517 as one complex sign; 6 for 5), KN Zb 40's group across lines,
+IO Za 2 .2, HT 34, HT 140 and the loci of R731's own changes. KN Zg 57a gets a flag: its face A reading is the site's
+own, and its first label contradicts its glyph. Without R731 the old layer rebuilds byte for byte.
+
+One label moves. R711's re-run of R699, the geography of the shared formants, gives NO_GEOGRAPHIC_GRADIENT instead of
+INDETERMINATE. R699's rule gives NO_GEOGRAPHIC_GRADIENT when the entry-initial p is at least 0.20. On R730's layer the
+Knossos share of the entry-initial elements was 0.278, against 0.195 for the mainland (205 elements; difference 0.083,
+p 0.192). On R731's layer it is 0.279 against 0.196 (204 elements, as the four relabelled words leave the entry list
+and take one element with them; difference 0.083, p 0.218). The observed difference barely moves (0.0829 → 0.0833); the seeded
+permutation p crosses the line. On the baseline R699 is INDETERMINATE (p 0.172). Both labels say that no gradient is
+supported. R699 has no positive control, so by R688's rule the new label does not show that a gradient is absent, and
+R699's reading of an absence (generic name-formation rather than a Minoan substrate) is not taken up; both readings
+stay open. So in R731 one current-corpus label moves, with no change of reading. R711's verdict stays
+CURRENT_CORPUS_RUN_FAIL (R703), and every other label holds on every draw.
+
+R712's claims keep their status, and their values move for three reasons, which two post-hoc test layers separate:
+steps T and G3 with R710's whole step H, then R731's edge brackets on the 12 restoration forms, then the wide line.
+Step T changes only translatedWords, which none of these scripts reads, so the first step's moves are G3's. On R730's
+layer single logograms whose glyph field has a lacuna were bracketed, and the source rounds read them as damaged
+tokens or not as commodities; on R731's layer they read as logograms again. With the wide line the entry template
+counts 931 multi-slot entries (884), the commodity ladder, corrected for survivorship, correlates at ρ 0.854, the
+baseline's value (0.952 on R730's layer), the open-and-opaque residue is 215 tokens (216), and R713's genre map has
+200 ledgers (187). With G3, held-out entries are predicted at 99.1% (99.5%) and coverage v3 counts 85 word types as
+read (82). With the edge brackets, formula, names and numbers make up 94.3% (94.1%): R559 drops a token with an edge
+bracket as damaged but keeps one whose only mark is an inner [?]. The residue's share, 4.62% (4.75%), moves at all
+three steps, and the modularity Q with G3 and the wide line (0.13, then 0.11, then 0.15). R699's move goes with G3:
+both test layers give R731's values. The KU-RO rounds keep every value R716 tracks, although their tables change. R727, run again on the new layer,
+keeps both verdicts, and its Linear A reading has 1,340 words (1,344). Its repository benchmark is built from the
+corpus, so its A_LB_to_LA_repo arm also reads the Linear A corpus: the pair TI-E, attested only in PE Ws's GRA-TI-E, now the complex
+sign GRA+TI+E, leaves the benchmark (143 pairs, from 144), and that arm moves a little. The sign reader's scores do not
+move. A second run of the build, the R731 module and the adoption reproduces every output byte for byte.
+
+Against PR #14's build, once step H's damage marks are set aside, the layer's text differs in 135 records, 27 of them
+records the build changes. Each difference is explained. Since R731 the layer differs from the build on purpose in step
+T's and step G3's records.
+
+Left open: leads that need a round on the glyph fields (PL Zf 1's lost sign, shown twice, as in twelve records of the
+layer; errors in the glyph strings only), readings the pages do not settle (the I-shaped sign of HT Zd 155–157, which
+GORILA V calls perhaps punctuation; PR Za 1's *802 and HT 49a's *370; Younger's OVISf and CAPm against *22F and *21M;
+TY 2's *309 complex signs; ARKH 4a's gap; THE Zb 13's erased signs), and two censuses not done (the dividers that only
+GORILA's normalised copies print, and GORILA V's sign groups across lines).
 
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;

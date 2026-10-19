@@ -1,0 +1,325 @@
+==============================================================================
+R731 -- THE LEADS R730 LEFT OPEN, ADOPTED INTO THE CURRENT CORPUS, AND WHAT MOVES
+==============================================================================
+
+LAYER    steps T, G3 and R731's step H adopted: T 72 rows, G3 46 rows in 26 records; H 716 -> 607 (107 marks withheld)
+         text moves in 164 records (G3 8, G3+H 12, H 84, T 46, T+G3 4, T+G3+H 2, T+H 8); annotations move in 133; records that lose their 'r710' key (they equal the baseline again): 30
+         open variants in 70 records (manifest 70); R654 variants resolved in 7 records (manifest 7)
+         change log: 162 rows gained ({'G3': 46, 'H': 44, 'T': 72}), 153 lost ({'H': 153}); only T, G3 and H rows move, every lost H row explained: True
+         current corpus sha256 7693d51ecbcfd535... -> 6b7bdb9945bd5026... (the pre-R731 layer and its change log rebuild byte for byte without R731)
+R717     TY 2 reads 84, not 82, on the new layer: True
+
+WORDS    standard damage filter (R687/R692/R698): 606 types / 864 tokens -> 602 / 860; types lost: GRA-TI-E, OLE-*307, OLE-JA, OLE-TA; gained: none
+WORDS    R705's lexicon: 606 types / 864 tokens -> 602 / 860; types lost: GRA-TI-E, OLE-*307, OLE-JA, OLE-TA; gained: none
+
+KU-RO / KI-RO ROUNDS on baseline | current before | current after:
+  R397 closure rate: 60.0% (15/25) | 60.9% (14/23) | 60.9% (14/23)
+  R459 closing sections: 16/26 = 61.5% | 15/25 = 60.0% | 15/25 = 60.0%
+  R459 HT127b (sum, KU-RO, residual, status): 292 291 +1 NEAR-FRAC | 278 292 -14 MISMATCH | 278 292 -14 MISMATCH
+  R533 KI-RO vs KU-RO medians and p: 1.00 vs 87.00, p 0.0002 | 1.00 vs 90.25, p 0.0002 | 1.00 vs 90.25, p 0.0002; mass ratio 0.163 | 0.191 | 0.191
+  R558 HT34 KI-RO: 37 | 30 | 30; verdict (e) unchanged: True
+  results file identical on the layer before R731 and the new layer: R397 NO, R459 NO, R533 NO, R558 NO
+    R397: 2 lines removed and 2 added, in 2 places (aligned by difflib; before -> after):
+      'All GRA-bearing admin tablets (with or without KU-RO): 69' -> 'All GRA-bearing admin tablets (with or without KU-RO): 74'
+      'GRA admin tablets in corpus (total, includes those without KU-RO): 69' -> 'GRA admin tablets in corpus (total, includes those without KU-RO): 74'
+    R459: 1 lines removed and 1 added, in 1 places (aligned by difflib; before -> after):
+      'HT123+124b       11   1.00 OWED-AMOUNT  5         KI-RO 5' -> 'HT123+124b       12   1.00 OWED-AMOUNT  5         KI-RO 5'
+    R533: 76 lines removed and 78 added, in 47 places (aligned by difflib; before -> after):
+      '(untagged)     5055+13/15(n391,d104)         20(n1) 251+7/20(n18,d2)     2387(n18,d1)     97(n1)' -> '(untagged)     4317+193/240(n372,d95)         20(n1) 251+7/20(n18,d2)     2387(n18,d1)     97(n1)'
+      'GRA grain      4148+13/16(n68,d16)       1082(n7)              .       100(n1,d1)          .' -> 'GRA grain      4133+1/16(n69,d16)       1082(n7)              .       100(n1,d1)          .'
+      removed: '*307 obj          420+1/2(n16,d2)              .              .          491(n2)          .'
+      removed: 'OLE oil         771+7/16(n93,d13)          1(n1)              .                .          .'
+      removed: '*188 obj            55+1/8(n9,d2)              .        400(n1)                .          .'
+      removed: 'FIG figs(NI)   281+19/240(n30,d4)              .              .                .          .'
+      removed: 'OLIV olives       185+1/6(n16,d2)              .              .       93+1/2(n1)          .'
+      added: '*307 obj          460+1/2(n18,d4)              .              .          491(n2)          .'
+      added: 'OLE oil        885+15/16(n96,d14)          1(n1)              .                .          .'
+      added: 'FIG figs(NI)   864+19/240(n41,d12)              .              .                .          .'
+      added: '*188 obj          55+3/16(n10,d2)              .        400(n1)                .          .'
+      added: 'OLIV olives       173+1/6(n14,d1)              .              .       93+1/2(n1)          .'
+      '*86 obj            116+1/2(n7,d1)              .              .                .          .' -> '*305 obj          127+1/2(n11,d3)              .              .                .          .'
+      '*305 obj           113+1/2(n8,d2)              .              .                .          .' -> '*86 obj            118+1/2(n8,d2)              .              .                .          .'
+      '*318 obj            85+1/2(n8,d5)              .              .                .          .' -> '*318 obj            87+1/2(n9,d5)              .              .                .          .'
+      added: '*22F obj                57(n2,d1)              .              .                .          .'
+      removed: '*22F obj                   27(n1)              .              .                .          .'
+      'GRA grain      5185+9/20(n100,d21)       1082(n7)         30(n1)      1160(n2,d1)          .' -> 'GRA grain       4740+1/5(n97,d20)       1082(n7)         30(n1)      1160(n2,d1)          .'
+      '(untagged)     2914+7/40(n235,d77)              .        202(n6)          367(n7)          .' -> '(untagged)     2148+49/80(n216,d63)              .        202(n6)          367(n7)          .'
+      removed: 'VIN wine       738+33/40(n59,d11)              .              .      162+1/4(n2) 452+1/2(n1,d1)'
+      removed: '*307 obj              533(n29,d5)              .              .          783(n3)          .'
+      removed: 'OLE oil        791+7/16(n106,d16)          1(n1)              .                .          .'
+      removed: '*188 obj         60+19/60(n13,d2)              .     405(n2,d1)           20(n1)          .'
+      removed: '*86 obj           256+1/2(n11,d1)              .              .          180(n1)          .'
+      removed: 'FIG figs(NI)   368+139/240(n43,d6)              .              .                .          .'
+      removed: 'CYP spice       153+11/12(n17,d5)  28+3/4(n4,d2)          8(n1)       100(n1,d1)          .'
+      removed: 'OLIV olives     185+11/12(n17,d2)              .  8+7/20(n4,d1)       93+1/2(n1)          .'
+      added: 'FIG figs(NI)   1380+19/240(n58,d18)              .              .                .          .'
+      added: '*307 obj              573(n31,d7)              .              .          783(n3)          .'
+      added: 'VIN wine       708+33/40(n58,d10)              .              .      162+1/4(n2) 452+1/2(n1,d1)'
+      added: 'OLE oil        943+15/16(n109,d18)          1(n1)              .                .          .'
+      added: '*188 obj        60+91/240(n14,d2)              .     405(n2,d1)           20(n1)          .'
+      added: '*86 obj           258+1/2(n12,d2)              .              .          180(n1)          .'
+      added: 'OLIV olives     173+11/12(n15,d1)              .  8+7/20(n4,d1)       93+1/2(n1)          .'
+      added: 'CYP spice       138+11/12(n16,d4)  28+3/4(n4,d2)          8(n1)       100(n1,d1)          .'
+      added: '*305 obj          139+1/2(n13,d3)              .              .                .          .'
+      removed: '*305 obj          125+1/2(n10,d2)              .              .                .          .'
+      removed: '*318 obj        114+23/60(n13,d6)              .              .                .          .'
+      added: '*318 obj        116+23/60(n14,d6)              .              .                .          .'
+      added: '*22F obj                80(n3,d2)              .              .                .          .'
+      '*301 obj            67+1/4(n9,d1)              .              .                .          .' -> '*301 obj           68+1/4(n10,d1)              .              .                .          .'
+      added: '*559 obj            36+1/2(n5,d2)              .              .                .          .'
+      removed: '*22F obj                   27(n1)              .              .                .          .'
+      removed: '*559 obj                   21(n3)              .              .                .          .'
+      added: '*21F obj          26+1/16(n14,d1)              .              .                .          .'
+      'GRA grain       4248+133/240(n79)       1082(n7)         30(n1)         1060(n1)          .' -> 'GRA grain        4178+13/240(n77)       1082(n7)         30(n1)         1060(n1)          .'
+      '(untagged)        1256+5/48(n158)              .        202(n6)          367(n7)          .' -> '(untagged)        1244+7/24(n153)              .        202(n6)          367(n7)          .'
+      'OLE oil            661+11/16(n90)          1(n1)              .                .          .' -> 'OLE oil             674+3/16(n91)          1(n1)              .                .          .'
+      '*188 obj            41+49/60(n11)              .        400(n1)           20(n1)          .' -> '*188 obj          41+211/240(n12)              .        400(n1)           20(n1)          .'
+      'FIG figs(NI)     336+211/240(n37)              .              .                .          .' -> 'FIG figs(NI)     401+211/240(n40)              .              .                .          .'
+      'OLIV olives        178+11/12(n15)              .     2+7/20(n3)       93+1/2(n1)          .' -> 'OLIV olives        172+11/12(n14)              .     2+7/20(n3)       93+1/2(n1)          .'
+      '*305 obj              122+1/2(n8)              .              .                .          .' -> '*305 obj             134+1/2(n10)              .              .                .          .'
+      '*301 obj               53+1/4(n8)              .              .                .          .' -> '*301 obj               54+1/4(n9)              .              .                .          .'
+      '*318 obj             39+53/60(n7)              .              .                .          .' -> '*318 obj             41+53/60(n8)              .              .                .          .'
+      added: '*21F obj             20+1/16(n13)              .              .                .          .'
+      'KU-RO docs             26  2210+9/40 |       61       23       96      195       39      108      565      334' -> 'KU-RO docs             26  2210+9/40 |       61       23       96      165       84       93      565      334'
+      'no-operator docs      139  10842+1/4 |     2299      351       88      511      278       34       23     2131' -> 'no-operator docs      139  10842+1/4 |     1853      503       76      511     1244       34       23     1365'
+      added: '*307 obj             0.00    0     783.00    3          0  no KI-RO mass'
+      removed: '*307 obj             0.00    0     783.00    3          0  no KI-RO mass'
+      'observed weighted variance of deficit share = 0.02128' -> 'observed weighted variance of deficit share = 0.02362'
+      'permutation p (share heterogeneity >= observed) = 0.1209' -> 'permutation p (share heterogeneity >= observed) = 0.1054'
+      '(untagged)     deficit share=0.058  null pct=0.899  (n=248)' -> '(untagged)     deficit share=0.074  null pct=0.921  (n=229)'
+      'CYP spice      deficit share=0.028  null pct=0.702  (n=23)' -> 'CYP spice      deficit share=0.029  null pct=0.716  (n=22)'
+      'GRA grain      deficit share=0.004  null pct=0.713  (n=110)' -> 'GRA grain      deficit share=0.004  null pct=0.722  (n=107)'
+      'OLIV olives    deficit share=0.029  null pct=0.051  (n=22)' -> 'OLIV olives    deficit share=0.030  null pct=0.069  (n=20)'
+      '*188 obj       deficit share=0.835  null pct=0.944  (n=16)' -> '*188 obj       deficit share=0.834  null pct=0.953  (n=17)'
+      'GRA grain          40          2        0.050' -> 'GRA grain          42          2        0.048'
+      'OLE oil            34          1        0.029' -> 'OLE oil            36          1        0.028'
+      'OLIV olives        11          1        0.091' -> 'OLIV olives        10          1        0.100'
+      'FIG figs(NI)       24          2        0.083' -> 'FIG figs(NI)       34          2        0.059'
+      'chi-square-like heterogeneity stat = 1.27 ; permutation p = 0.9885' -> 'chi-square-like heterogeneity stat = 1.08 ; permutation p = 0.9955'
+      'wine-vs-grain contrast: VIN rate - GRA rate = -0.007' -> 'wine-vs-grain contrast: VIN rate - GRA rate = -0.004'
+      'two-sided permutation p = 0.9720' -> 'two-sided permutation p = 0.9790'
+      'HT123+124    plain=148+73/120 KI-RO=13+7/20  KU-ROs=HT123+124a@12=93+1/2, HT123+124a@14=25+1/6, HT123+124b@10=20' -> 'HT123+124    plain=148+73/120 KI-RO=13+7/20  KU-ROs=HT123+124a@12=93+1/2, HT123+124a@14=25+1/6, HT123+124b@11=20'
+      'SA-RA2 vs KU-RO              n=15 vs 28  med 10.0 vs 90.2  z=-3.02  p_perm=0.0022' -> 'SA-RA2 vs KU-RO              n=15 vs 28  med 10.0 vs 90.2  z=-3.02  p_perm=0.0027'
+      'clean-only: n=13 vs 25  z=-2.53  p_perm=0.0120' -> 'clean-only: n=13 vs 25  z=-2.53  p_perm=0.0095'
+      'SA-RA2 vs PLAIN entries      n=15 vs 874  med 10.0 vs 4.0  z=+2.38  p_perm=0.0155' -> 'SA-RA2 vs PLAIN entries      n=15 vs 874  med 10.0 vs 4.0  z=+2.38  p_perm=0.0125'
+      'clean-only: n=13 vs 688  z=+2.33  p_perm=0.0195' -> 'clean-only: n=13 vs 688  z=+2.33  p_perm=0.0185'
+      'KI-RO vs PLAIN entries       n=20 vs 874  med 1.0 vs 4.0  z=-1.85  p_perm=0.0705' -> 'KI-RO vs PLAIN entries       n=20 vs 874  med 1.0 vs 4.0  z=-1.85  p_perm=0.0647'
+      'clean-only: n=18 vs 688  z=-1.91  p_perm=0.0495' -> 'clean-only: n=18 vs 688  z=-1.91  p_perm=0.0540'
+      'GRA SA-RA2 vs GRA plain entries: n=7 vs 100  z=+1.02  p_perm=0.3137' -> 'GRA SA-RA2 vs GRA plain entries: n=7 vs 97  z=+1.15  p_perm=0.2572'
+      'vs KU-RO totals: n=28 median=90.2   z=+0.68  p_perm=0.4891' -> 'vs KU-RO totals: n=28 median=90.2   z=+0.68  p_perm=0.4964'
+      'bootstrap 95% CI of mass ratio sum(SA-RA2 docs)/sum(KU-RO): [0.43, 2.39]' -> 'bootstrap 95% CI of mass ratio sum(SA-RA2 docs)/sum(KU-RO): [0.41, 2.42]'
+      removed: '(untagged)         73 1333+199/240'
+      removed: 'VIR people         10     245+5/16'
+      removed: 'GRA grain           8      177+1/2'
+      removed: 'CYP spice          57    122+59/80'
+      added: '(untagged)         62 1314+103/240'
+      added: 'VIR people          9     245+1/16'
+      added: 'GRA grain           9          178'
+      added: 'CYP spice          55    121+43/80'
+      added: '*306 obj            6       23+1/2'
+      added: 'FIG figs(NI)       14       21+5/6'
+      removed: '*306 obj            4           19'
+      removed: 'FIG figs(NI)        8       9+1/12'
+      removed: '*401 obj            9        8+1/8'
+      removed: 'VIN wine            8    7+143/240'
+      removed: '*304 obj            6       5+7/12'
+      added: '*401 obj            8        7+1/8'
+      added: 'VIN wine            7    5+227/240'
+      added: '*304 obj            7      5+47/60'
+      '(bootstrap 95% CI [0.01, 0.59], driven by HT15's 400).  Per' -> '(bootstrap 95% CI [0.01, 0.62], driven by HT15's 400).  Per'
+      'share heterogeneity (p=0.121, UNDERPOWERED, B2); the powered doc-' -> 'share heterogeneity (p=0.105, UNDERPOWERED, B2); the powered doc-'
+      '(p=0.989; wine-vs-grain contrast p=0.972, B3).  No commodity-specific' -> '(p=0.996; wine-vs-grain contrast p=0.979, B3).  No commodity-specific'
+      'entry range) << KU-RO (med 87; SA-RA2 vs KU-RO p=0.0022).  But the' -> 'entry range) << KU-RO (med 87; SA-RA2 vs KU-RO p=0.0027).  But the'
+      'SA-RA2 DOCUMENT total is KU-RO-scale (p=0.49, CI spans 1, D3):' -> 'SA-RA2 DOCUMENT total is KU-RO-scale (p=0.50, CI spans 1, D3):'
+    R558: 8 lines removed and 9 added, in 3 places (aligned by difflib; before -> after):
+      removed: 'L7   KA-NA[[dmg]'
+      removed: 'L8   ]SI-DU[dmg] ≈ ¹⁄₆'
+      removed: 'L9   DU-MA-I-NA ³⁄₈'
+      removed: 'L10  KU-RO 20'
+      removed: 'L11  KI-RO 5[dmg]'
+      removed: 'KI-RO @L11  mode=VALUED-UNTAGGED'
+      added: 'L7   𐄁'
+      added: 'L8   KA-NA[[dmg]'
+      added: 'L9   ]SI-DU[dmg] ≈ ¹⁄₆'
+      added: 'L10  DU-MA-I-NA ³⁄₈'
+      added: 'L11  KU-RO 20'
+      added: 'L12  KI-RO 5[dmg]'
+      added: 'KI-RO @L12  mode=VALUED-UNTAGGED'
+      'L1   KA-KI 𐄁 𐄁 SU[[dmg]' -> 'L1   KA-KI 𐄁 SU[[dmg]'
+      'token exclusions: damaged/nonclean token (guard i)=480, not PN-shape=387, ligature=232, function/operator/toponym/formula=86, glyph lacuna (guard ii)=13' -> 'token exclusions: damaged/nonclean token (guard i)=436, not PN-shape=386, ligature=233, function/operator/toponym/formula=86, glyph lacuna (guard ii)=55'
+
+R711     verdict CURRENT_CORPUS_RUN_FAIL -> CURRENT_CORPUS_RUN_FAIL; rounds whose current-corpus labels move: ['r699']
+         current-corpus p-values and powers that move (seed 0): ['r687', 'r689', 'r692', 'r693', 'r694', 'r695', 'r696', 'r698', 'r699', 'r701', 'r704', 'r705', 'r706']
+           ('= baseline': R711 lists no value there, because the current-corpus value equals the baseline's; at most four per round, the report has all)
+           r687 .la_full_null.la_all_L2.p_sc: = baseline -> 0.0002
+           r687 .la_full_null.la_all_L2.p_sv: 0.05119 -> 0.0287
+           r687 .la_full_null.la_all_L3.p_sc: 0.0217 -> 0.0342
+           r687 .la_full_null.la_all_L3.p_sv: 0.509 -> 0.4817
+           r687: 13 more of 17
+           r689 .calibration_full.la.p_sc: = baseline -> 0.05961
+           r689 .calibration_full.la.pool_size: = baseline -> 51
+           r689 .la_leave_one_out.series.predicted: 8 -> 6
+           r689 .la_leave_one_out.vowel.predicted: 14 -> 17
+           r689: 9 more of 13
+           r692 .q1_entry.final.p: 0.6769 -> = baseline
+           r692 .q3q4q6_la.entropy.p_greater: 0.01899 -> 0.006997
+           r692 .q3q4q6_la.entropy.p_less: 0.9815 -> 0.9935
+           r692 .q3q4q6_la.final_restricted.p_greater: 0.003498 -> 0.001999
+           r692: 7 more of 11
+           r693 .c1_surrogates.attested_allowed.p: 0.2674 -> 0.2619
+           r693 .c1_surrogates.unattested.p: 0.0009995 -> 0.001499
+           r694 .final_restricted.p_less: 0.5757 -> 0.5627
+           r694 .initial_restricted.p_greater: 0.4223 -> 0.4003
+           r694 .initial_restricted.p_less: 0.911 -> 0.914
+           r695 .t1_counts.p: 0.0103 -> 0.0101
+           r695 .t2_presence.p: 0.0388 -> 0.039
+           r695 .t3_presence_len3to5.p: 0.2866 -> 0.2903
+           r696 .t2.p: 0.2234 -> 0.2104
+           r698 .results.non_final.p_same_document_greater: 0.5657 -> 0.5563
+           r698 .results.non_final.p_same_document_less: 0.6159 -> 0.6273
+           r698 .results.other_final.p_same_document_greater: 0.3313 -> 0.4957
+           r698 .results.other_final.p_same_document_less: 0.8004 -> 0.6716
+           r698: 1 more of 5
+           r699 .results.entry_final.p: 0.07669 -> = baseline
+           r699 .results.entry_initial.p: 0.1918 -> 0.2182
+           r701 .families.F1.p95: 0.03955 -> 0.03409
+           r701 .families.F1.p99: 0.0565 -> 0.05114
+           r701 .families.F2.p95: 0.01695 -> 0.01705
+           r701 .families.F2.p99: 0.03955 -> 0.03977
+           r704 .c3.instrument.accepted.positional_initial: 1.122e+05 -> 1.125e+05
+           r704 .c3.instrument.proposed.positional_initial: 3.778e+05 -> 3.818e+05
+           r704 .c3.p95: 0.00565 -> 0.005682
+           r704 .c3.p99: 0.0226 -> 0.02273
+           r705 .results.LA.S1.p_left: 0.3621 -> 0.3189
+           r705 .results.LA.S1.p_right: 0.6412 -> 0.6844
+           r705 .results.LA.S2.p_left: 0.2591 -> 0.2458
+           r705 .results.LA.S2.p_right: 0.7475 -> 0.7575
+           r705: 2 more of 6
+           r706 .d2_entropy.LA name-slot types.p_greater: 0.6992 -> 0.6127
+           r706 .d2_entropy.LA name-slot types.p_less: 0.3013 -> 0.3878
+           r706 .d3_power.power: = baseline -> 0.9333
+         R705 Linear A lexicon on the current corpus: 606 types / 864 tokens -> 602 / 860
+         R703 post-hoc diagnostic: labels equal the baseline's True -> True; L4 pairs unchanged: False
+           L4 pair A-DI-KI-TE-TE ~ A-DI-KI-TE: as the layer writes them, PK Za 11 A-DI-KI-TE-TE[ -> None, PK Za 12 A-DI-KI-TE[ -> A-DI-KI-TE[ (None: no token with those legible signs)
+R712     verdict SYNOPSIS_REVISED -> SYNOPSIS_REVISED; claims that move: 14
+  C01: HOLDS -> HOLDS; {'C_hoisted': 0.992, 'C_raw': 0.9914, 'entries': 884.0, 'p': 5e-05} -> {'C_hoisted': 0.9924, 'C_raw': 0.9918, 'entries': 931.0, 'p': 5e-05}
+  C02: HOLDS -> HOLDS; {'acc': 99.5, 'random': 46.9} -> {'acc': 99.1, 'random': 47.0}
+  C07: HOLDS -> HOLDS; {'C': 0.991, 'lo': 0.984, 'label': 'ROBUST'} -> {'C': 0.992, 'lo': 0.984, 'label': 'ROBUST'}
+  C08: HOLDS -> HOLDS; {'gap': 0.62, 'lo': 0.51, 'label': 'ROBUST'} -> {'gap': 0.63, 'lo': 0.52, 'label': 'ROBUST'}
+  C09: HOLDS_MOVED -> HOLDS_MOVED; {'Q': 0.13, 'label': 'FRAGILE / WIDE'} -> {'Q': 0.15, 'label': 'FRAGILE / WIDE'}
+  C10: FAILS -> FAILS; {'types': 1237.0, 'read': 6.6, 'func': 51.2, 'opaque': 19.1} -> {'types': 1237.0, 'read': 6.9, 'func': 51.1, 'opaque': 19.2}
+  C11: HOLDS_MOVED -> HOLDS_MOVED; {'tokens': 3591.0, 'read': 15.0, 'func': 54.6, 'opaque': 10.9} -> {'tokens': 3591.0, 'read': 15.8, 'func': 56.3, 'opaque': 11.0}
+  C13: HOLDS_MOVED -> HOLDS_MOVED; {'residue': 216.0, 'residue_pct': 4.75} -> {'residue': 215.0, 'residue_pct': 4.62}
+  C14: HOLDS_MOVED -> HOLDS_MOVED; {'ceiling_types_pct': 82.7, 'ceiling_tokens_pct': 93.3} -> {'ceiling_types_pct': 82.6, 'ceiling_tokens_pct': 93.3}
+  C15: HOLDS_MOVED -> HOLDS_MOVED; {'formula_pct': 94.1} -> {'formula_pct': 94.3}
+  C16: HOLDS -> HOLDS; {'place_chi2': 145.7, 'time_chi2': 20.53, 'time_perm_p': 0.1472, 'label': 'FLAT/null'} -> {'place_chi2': 144.5, 'time_chi2': 21.85, 'time_perm_p': 0.1239, 'label': 'FLAT/null'}
+  C23: HOLDS -> HOLDS; {'J': 0.0191, 'p': 0.0005} -> {'J': 0.0207, 'p': 0.0005}
+  C25: HOLDS_MOVED -> HOLDS_MOVED; {'expected': 20.2, 'observed': 2.0} -> {'expected': 20.3, 'observed': 2.0}
+  C26: HOLDS -> HOLDS; {'rho_claimed': 0.952, 'p_claimed': 0.0006} -> {'rho_claimed': 0.854, 'p_claimed': 0.00536}
+         post-hoc diagnostics that move: ['D1_coverage_actual_denominators', 'D2_ceiling', 'D5_lexical_universe']
+R713     re-runs that move: ['X2_current']
+  X2_current: {'zakros': '53    LEDGER=21, UNCLASSIFIABLE=20, NAMED_ALLOC=4, LIBATION=3, SEAL_TAG=2, SEAL_OTHER=1', 'libation_total': 197.0, 'ledger_total': 187.0} -> {'zakros': '53    LEDGER=22, UNCLASSIFIABLE=19, NAMED_ALLOC=4, LIBATION=3, SEAL_TAG=2, SEAL_OTHER=1', 'libation_total': 197.0, 'ledger_total': 200.0}
+R714     important results that hold 136 -> 136; downgraded ['R433', 'R450', 'R476', 'R479', 'R480', 'R564', 'R572'] -> ['R433', 'R450', 'R476', 'R479', 'R480', 'R564', 'R572']; corrections column moves in: ['R476', 'R489', 'R547', 'R559', 'R572'] (refreshed by r731)
+
+SOURCES  (post hoc): where the moves come from. Each moved value on four layers: the layer before R731 | steps T
+         and G3 with R710's step H (681874ae497982a2...) | the same with R731's 12 restoration forms, which is the new
+         layer with the 107 marks the wide line withholds put back (6568c79f7319f838...) | the new layer. After '->', the
+         steps at which the value moves: T/G3, edge brackets (decision 1), wide line (decision 2). Step T changes only
+         translatedWords, which none of these scripts reads, so a T/G3 move is G3's
+  R699 label; entry-initial elements, Knossos and mainland shares, difference, p: INDETERMINATE; 205, 0.278, 0.195, 0.083, 0.192 | NO_GEOGRAPHIC_GRADIENT; 204, 0.279, 0.196, 0.083, 0.218 | NO_GEOGRAPHIC_GRADIENT; 204, 0.279, 0.196, 0.083, 0.218 | NO_GEOGRAPHIC_GRADIENT; 204, 0.279, 0.196, 0.083, 0.218 -> T/G3
+  R712 C01 C_hoisted: 0.992 | 0.992 | 0.992 | 0.9924 -> wide line
+  R712 C01 C_raw: 0.9914 | 0.9914 | 0.9914 | 0.9918 -> wide line
+  R712 C01 entries: 884 | 884 | 884 | 931 -> wide line
+  R712 C02 acc: 99.5 | 99.1 | 99.1 | 99.1 -> T/G3
+  R712 C02 random: 46.9 | 46.8 | 46.8 | 47 -> T/G3 + wide line
+  R712 C07 C: 0.991 | 0.991 | 0.991 | 0.992 -> wide line
+  R712 C08 gap: 0.62 | 0.62 | 0.62 | 0.63 -> wide line
+  R712 C08 lo: 0.51 | 0.52 | 0.52 | 0.52 -> T/G3
+  R712 C09 Q: 0.13 | 0.11 | 0.11 | 0.15 -> T/G3 + wide line
+  R712 C10 func: 51.2 | 50.9 | 50.9 | 51.1 -> T/G3 + wide line
+  R712 C10 opaque: 19.1 | 19.3 | 18.5 | 19.2 -> T/G3 + edge brackets + wide line
+  R712 C10 read: 6.6 | 6.9 | 6.9 | 6.9 -> T/G3
+  R712 C11 func: 54.6 | 54.5 | 54.5 | 56.3 -> T/G3 + wide line
+  R712 C11 opaque: 10.9 | 10.9 | 10.6 | 11 -> edge brackets + wide line
+  R712 C11 read: 15 | 15 | 15 | 15.8 -> wide line
+  R712 C13 residue: 216 | 216 | 216 | 215 -> wide line
+  R712 C13 residue_pct: 4.75 | 4.74 | 4.75 | 4.62 -> T/G3 + edge brackets + wide line
+  R712 C14 ceiling_types_pct: 82.7 | 82.5 | 83.3 | 82.6 -> T/G3 + edge brackets + wide line
+  R712 C15 formula_pct: 94.1 | 94.1 | 94.3 | 94.3 -> edge brackets
+  R712 C16 place_chi2: 145.7 | 143.9 | 143.9 | 144.5 -> T/G3 + wide line
+  R712 C16 time_chi2: 20.53 | 20.44 | 20.44 | 21.85 -> T/G3 + wide line
+  R712 C16 time_perm_p: 0.1472 | 0.1488 | 0.1488 | 0.1239 -> T/G3 + wide line
+  R712 C23 J: 0.0191 | 0.0193 | 0.0193 | 0.0207 -> T/G3 + wide line
+  R712 C25 expected: 20.2 | 20.3 | 20.3 | 20.3 -> T/G3
+  R712 C26 p_claimed: 0.0006 | 0.0006 | 0.0006 | 0.00536 -> wide line
+  R712 C26 rho_claimed: 0.952 | 0.952 | 0.952 | 0.854 -> wide line
+  R712 D1 types, read / function / opaque of all: 82 / 633 / 236 of 951 | 85 / 630 / 239 of 954 | 85 / 630 / 229 of 944 | 85 / 632 / 238 of 955 -> read T/G3, function T/G3 + wide line, opaque T/G3 + edge brackets + wide line, total T/G3 + edge brackets + wide line
+  R712 D1 tokens, read / function / opaque of all: 537 / 1959 / 391 of 2887 | 540 / 1956 / 393 of 2889 | 540 / 1956 / 382 of 2878 | 569 / 2021 / 395 of 2985 -> read T/G3 + wide line, function T/G3 + wide line, opaque T/G3 + edge brackets + wide line, total T/G3 + edge brackets + wide line
+  R712 D5 lexical tokens / types / damaged tokens dropped: 2887 / 951 / 718 | 2889 / 954 / 716 | 2878 / 944 / 727 | 2985 / 955 / 620 -> lexical_tokens T/G3 + edge brackets + wide line, types T/G3 + edge brackets + wide line, damaged_lexical_dropped T/G3 + edge brackets + wide line
+  R713 X2 zakros: 53    LEDGER=21, UNCLASSIFIABLE=20, NAMED_ALLOC=4, LIBATION=3, SEAL_TAG=2, SEAL_OTHER=1 | 53    LEDGER=21, UNCLASSIFIABLE=20, NAMED_ALLOC=4, LIBATION=3, SEAL_TAG=2, SEAL_OTHER=1 | 53    LEDGER=21, UNCLASSIFIABLE=20, NAMED_ALLOC=4, LIBATION=3, SEAL_TAG=2, SEAL_OTHER=1 | 53    LEDGER=22, UNCLASSIFIABLE=19, NAMED_ALLOC=4, LIBATION=3, SEAL_TAG=2, SEAL_OTHER=1 -> wide line
+  R713 X2 ledger_total: 187 | 187 | 187 | 200 -> wide line
+  KU-RO lines found in only one of the two layers' results files, and how many of them each test layer's file has
+        beyond the other layer's count (T/G3 with R710's step H, then with R731's edge brackets):
+        R397: 2 only before R731, 2 and 2 of them on the test layers; 2 only on the new layer, 0 and 0
+        R459: 1 only before R731, 0 and 0 of them on the test layers; 1 only on the new layer, 1 and 1
+        R533: 75 only before R731, 70 and 70 of them on the test layers; 77 only on the new layer, 3 and 3
+        R558: 8 only before R731, 0 and 0 of them on the test layers; 9 only on the new layer, 8 and 8
+  R558 token exclusions (damaged or not clean, not PN-shape, ligature, function words, glyph lacuna): 480, 387, 232, 86, 13 | 478, 386, 233, 86, 13 | 478, 386, 233, 86, 13 | 436, 386, 233, 86, 55 -> damaged or not clean T/G3 + wide line, not PN-shape T/G3, ligature T/G3, glyph lacuna wide line
+
+R727     against R727's registered report (layer before F): verdict A UNRELIABLE -> UNRELIABLE; verdict B DEGREE_NULL_UNPOWERED -> DEGREE_NULL_UNPOWERED; qualifiers ['CH_LA_INTERMEDIATE'] -> ['CH_LA_INTERMEDIATE']
+         Linear A reading: {'words': 1381, 'damaged tokens whose lacunae cannot be aligned (dropped)': 5, 'records with token and glyph lists out of step (skipped)': 1, 'records': 1721} -> {'words': 1340, 'damaged tokens whose lacunae cannot be aligned (dropped)': 5, 'records': 1721}; repository benchmark pairs (the corpus's attested sign pairs on the 21-sign grid) 144 -> 143
+         arms that do not read the Linear A corpus reproduce exactly: True (A_LB_to_LA_repo reads it through that benchmark)
+         rates that move: {'C1_deg_fire': [0.025, 0.0225], 'C2_deg_fire': [0.015, 0.0225], 'C2_fire_present': [0.045, 0.0325]}
+         A_LB_to_LA_repo: fire 0.307 / 0.919 -> 0.324 / 0.919; z_deg >= 2 0.022 -> 0.029
+         REV_LA_to_LB: fire 0.877 / 0.993 -> 0.874 / 0.993; z_deg >= 2 0.100 -> 0.093
+         REV_LA_to_LB_xyz: fire 0.879 / 0.994 -> 0.872 / 0.993; z_deg >= 2 0.077 -> 0.068
+         PC_LA_halves: fire 1.000 / 1.000 -> 1.000 / 1.000; z_deg >= 2 0.980 -> 0.970
+         C1_LA_LA: fire 0.825 / 0.980 -> 0.835 / 0.978; z_deg >= 2 0.025 -> 0.022
+         C2_LB_LA: fire 0.045 / 0.448 -> 0.033 / 0.380; z_deg >= 2 0.015 -> 0.022
+R727     against R730's re-run (layer before R731): verdict A UNRELIABLE -> UNRELIABLE; verdict B DEGREE_NULL_UNPOWERED -> DEGREE_NULL_UNPOWERED; qualifiers ['CH_LA_INTERMEDIATE'] -> ['CH_LA_INTERMEDIATE']
+         Linear A reading: {'words': 1344, 'damaged tokens whose lacunae cannot be aligned (dropped)': 5, 'records': 1721} -> {'words': 1340, 'damaged tokens whose lacunae cannot be aligned (dropped)': 5, 'records': 1721}; repository benchmark pairs (the corpus's attested sign pairs on the 21-sign grid) 144 -> 143
+         arms that do not read the Linear A corpus reproduce exactly: True (A_LB_to_LA_repo reads it through that benchmark)
+         rates that move: {'C1_deg_fire': [0.025, 0.0225], 'C2_deg_fire': [0.01, 0.0225], 'C2_fire_present': [0.0425, 0.0325]}
+         A_LB_to_LA_repo: fire 0.307 / 0.919 -> 0.324 / 0.919; z_deg >= 2 0.022 -> 0.029
+         REV_LA_to_LB: fire 0.877 / 0.993 -> 0.874 / 0.993; z_deg >= 2 0.097 -> 0.093
+         REV_LA_to_LB_xyz: fire 0.876 / 0.994 -> 0.872 / 0.993; z_deg >= 2 0.072 -> 0.068
+         PC_LA_halves: fire 1.000 / 1.000 -> 1.000 / 1.000; z_deg >= 2 0.975 -> 0.970
+         C1_LA_LA: fire 0.810 / 0.973 -> 0.835 / 0.978; z_deg >= 2 0.025 -> 0.022
+         C2_LB_LA: fire 0.043 / 0.393 -> 0.033 / 0.380; z_deg >= 2 0.010 -> 0.022
+R727     repository benchmark pairs against R730's layer: lost TI-E; gained none (TI-E was attested only in PE Ws's GRA-TI-E, now GRA+TI+E)
+
+RESCORE  held-out documents whose gold moves with R731: none
+  v1+v3  photo   words 0.281 (47/167) | 0.285 (45/158) | 0.285 (45/158)
+                 numerals 0.450 (77/171) | 0.450 (77/171) | 0.450 (77/171); signs 0.647 (332/513) | 0.653 (333/510) | 0.653 (333/510)
+  v1+v3  drawing words 0.418 (71/170) | 0.420 (68/162) | 0.420 (68/162)
+                 numerals 0.564 (97/172) | 0.567 (97/171) | 0.567 (97/171); signs 0.805 (424/527) | 0.809 (427/528) | 0.809 (427/528)
+  v1+v2  photo   words 0.210 (35/167) | 0.215 (34/158) | 0.215 (34/158)
+                 numerals 0.404 (69/171) | 0.404 (69/171) | 0.404 (69/171); signs 0.614 (315/513) | 0.616 (314/510) | 0.616 (314/510)
+  v1+v2  drawing words 0.400 (68/170) | 0.407 (66/162) | 0.407 (66/162)
+                 numerals 0.547 (94/172) | 0.550 (94/171) | 0.550 (94/171); signs 0.803 (423/527) | 0.809 (427/528) | 0.809 (427/528)
+  default photo   words 0.275 (46/167) | 0.272 (43/158) | 0.272 (43/158)
+                 numerals 0.415 (71/171) | 0.415 (71/171) | 0.415 (71/171); signs 0.635 (326/513) | 0.635 (324/510) | 0.635 (324/510)
+  default drawing words 0.524 (89/170) | 0.525 (85/162) | 0.525 (85/162)
+                 numerals 0.558 (96/172) | 0.561 (96/171) | 0.561 (96/171); signs 0.831 (438/527) | 0.837 (442/528) | 0.837 (442/528)
+  (detected+lm+wb, baseline | current before | current after; tools/signreader/README.md quotes these cells)
+
+CONSUMERS of the current corpus (tracked scripts in analysis/ and tools/): 16; unclassified: none
+  analysis/r710_current_corpus.py: the generator (steps T and G3, R731's step H and annotation pass added behind build(with_r731))
+  analysis/r711_current_corpus_reruns.py: regenerated
+  analysis/r712_synopsis_recheck.py: regenerated
+  analysis/r713_inventory_corrections.py: regenerated (reads the corpus through R712's paths)
+  analysis/r716_current_corpus_r715_adoption.py: not re-run: it stops with a message; its layers rebuild byte for byte (R710 with with_r728=False)
+  analysis/r717_collation_followup.py: not re-run: reads TY 2's transliteratedWords only; its check is repeated on the new layer here
+  analysis/r727_davis_syllabotactic_controls.py: registered on the layer before F; run again on the new layer (its report: reports/r731/r727_on_corrected_layer.json)
+  analysis/r728_current_corpus_pr14_adoption.py: not re-run: it stops with a message; its layers rebuild byte for byte (R710 with with_r729=False)
+  analysis/r728_pr14_errata.py: step F's data; its census describes R728's layer, which its test rebuilds with build(with_r729=False)
+  analysis/r729_current_corpus_adoption.py: not re-run: it stops with a message; its layers rebuild byte for byte (R710 with with_r730=False)
+  analysis/r729_open_items_errata.py: step G's data; its census describes R729's layer, which its tests rebuild with build(with_r730=False)
+  analysis/r730_complex_signs_errata.py: step G2's data; its census describes R730's layer, which its tests rebuild with build(with_r731=False); its main() reads build(), so it is not re-run after R731
+  analysis/r730_current_corpus_adoption.py: not re-run: it stops with a message; its layers rebuild byte for byte (R710 with with_r731=False)
+  analysis/r731_current_corpus_adoption.py: this round
+  analysis/r731_open_leads_errata.py: this round's data; its censuses read the regenerated layer
+  tools/signreader/rescore.py: rescored here on the three corpora
+
+TRANSLATEDWORDS scripts run on the current corpus: 46 distinct (r711 17, r712 21, r713 2, kuro_kiro 4, other 3); missing: none
+         those that name translatedWords, themselves or in a local module they name: none

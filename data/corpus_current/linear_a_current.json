@@ -409,7 +409,7 @@
 "transliteratedWords": [
 "𐝫",
 "\n",
-"]*307[",
+"*307",
 "\n",
 "]MA-SI",
 "30",
@@ -1511,7 +1511,6 @@
 "transcription": "𐘇𐘘𐘴𐝫𐄁𐝫\n𐄉𐘾𐘁𐘅𐄈𐘇\n𐙮𐘭𐄇𐙂𐘁𐄐𐘇\n𐘲𐘱𐄇𐙇𐘚\n𐄉𐘷𐄐𐄋",
 "translatedWords": [
 "A-RU-RA",
-"𐄁",
 "3",
 "\n",
 "KA-RO-NA",
@@ -1578,7 +1577,8 @@
 ],
 "r710": {
 "corrections": [
-"A"
+"A",
+"T"
 ]
 }
 },
@@ -1683,6 +1683,15 @@
 "r710": {
 "corrections": [
 "H"
+],
+"open_variants": [
+{
+"locus": "line .1 (after tokens 0 and 2)",
+"baseline": "no divider",
+"alternative": "word divider (U+10101) after ]DE-NU, uncertain in GORILA; GORILA also prints an uncertain ':' after RU-RA₂",
+"status": "OPEN_EDITION_VS_YOUNGER",
+"source": "R731: GORILA I 23 (normalised copy; tabular '!' and ':' underdotted) and V 71 (row HT 11b.1 corrects only ]DE-NU; the two ticks below belong to HT 12.1-2 and 12.3); against Younger (HT 11 b.1 ']DE-NU' / 'RU-RA2') and every field of the record"
+}
 ]
 }
 },
@@ -2909,7 +2918,7 @@
 "CYP",
 "¹⁄₃",
 "\n",
-"OLE[",
+"OLE",
 "¹⁄₃",
 "\n",
 "MI+JA+RU",
@@ -2982,8 +2991,7 @@
 "transcription": "𐙂𐘰𐘭𐘱𐘸𐛢𐝫\n𐝫𐄌𐛢𐘋𐄐\n𐝫𐄏𐝆𐛢𐘋𐄌\n𐘂𐘞𐘭𐘱𐛢𐘋𐝫\n𐘘𐘚𐘺𐛢𐝫",
 "translatedWords": [
 "KU-PA₃-RI-JA",
-"KI",
-"*560",
+"KI-MA-RU",
 "\n",
 "6",
 "\n",
@@ -3004,8 +3012,7 @@
 ],
 "transliteratedWords": [
 "KU-PA₃-RI-JA",
-"KI",
-"*559[",
+"KI+*559",
 "\n",
 "6",
 "\n",
@@ -3022,12 +3029,11 @@
 "*559+ME",
 "\n",
 "RU-I-KO",
-"*559["
+"*559"
 ],
 "words": [
 "𐙂𐘰𐘭𐘱",
-"𐘸",
-"𐛢𐝫",
+"𐘸𐛢𐝫",
 "\n",
 "𐝫𐄌",
 "\n",
@@ -3051,7 +3057,7 @@
 "B2",
 "C",
 "G",
-"H"
+"G3"
 ],
 "open_variants": [
 {
@@ -3059,7 +3065,8 @@
 "baseline": "no divider",
 "alternative": "word divider (U+10101) after KU-PA₃-RI-JA, PA-SA-RI-JA and RU-I-KO",
 "status": "OPEN_EDITION_VS_YOUNGER",
-"source": "R730: GORILA I 42 (drawing: a dot at each place) and 43 (normalised copy '.1 KU-PA3-RI-JA · KI', '.4 PA-SA-RI-JA · MA+RU ME[', '.5 RU-I-KO · MA+RU['; tabular copy: a tick before KI on .1), GORILA V 71 (corrigenda, Tabulaire: ticks on rows HT 24a.4 and .5) and V 266 (A 546 with the dot before KI); against Younger (HT 24 a.1, a.4, a.5: no divider, although his tables mark dividers elsewhere in this layout, e.g. HT 2.1 'A-KA-RU •', HT 23 b.1 'NI-RA •'), every field of the record and PR #14's build. SigLA's drawing is a tracing of GORILA I 42"
+"source": "R730: GORILA I 42 (drawing: a dot at each place) and 43 (normalised copy '.1 KU-PA3-RI-JA · KI', '.4 PA-SA-RI-JA · MA+RU ME[', '.5 RU-I-KO · MA+RU['; tabular copy: a tick before KI on .1), GORILA V 71 (corrigenda, Tabulaire: ticks on rows HT 24a.4 and .5) and V 266 (A 546 with the dot before KI); against Younger (HT 24 a.1, a.4, a.5: no divider, although his tables mark dividers elsewhere in this layout, e.g. HT 2.1 'A-KA-RU •', HT 23 b.1 'NI-RA •'), every field of the record and PR #14's build. SigLA's drawing is a tracing of GORILA I 42",
+"note": "R731: since step G3 writes KI and the monogram as one token (A 546), the three places are after tokens 0, 14 and 17"
 }
 ]
 }
@@ -3099,7 +3106,7 @@
 "1"
 ],
 "transliteratedWords": [
-"]*118",
+"*118",
 "1",
 "³⁄₄",
 "\n",
@@ -3128,8 +3135,7 @@
 ],
 "r710": {
 "corrections": [
-"G2",
-"H"
+"G2"
 ]
 }
 },
@@ -3334,7 +3340,25 @@
 "\n",
 "𐙂𐘁",
 "𐄔𐄈"
+],
+"r710": {
+"open_variants": [
+{
+"locus": "line .1 (token 2, the vestigia)",
+"baseline": "no divider",
+"alternative": "a word divider (U+10101) among the vestigia of line .1",
+"status": "OPEN_EDITION_VS_YOUNGER",
+"source": "R731: GORILA V 71 (corrigenda, Tabulaire: a tick on row HT 25b.1, which GORILA I 45's tabular copy gives as ']vest.['; I 44's drawing shows two short strokes at the broken top edge); against Younger (HT 25 b.1 ']vest.[') and every field of the record"
+},
+{
+"locus": "line .3 (after token 9)",
+"baseline": "no divider",
+"alternative": "word divider (U+10101) between I-TI and VIR+[?]",
+"status": "OPEN_EDITION_VS_YOUNGER",
+"source": "R731: GORILA I 44 (drawing) and I 45 (normalised copy '.3 TI · VIR 28'); against GORILA I 45's tabular copy (no tick), Younger ('WI-TE-RO • I-TI VIR 28') and every field of the record; no corrigendum adds it"
+}
 ]
+}
 },
 "HT26a": {
 "context": "LMIB",
@@ -3793,7 +3817,7 @@
 "\n",
 "VIN",
 "𐄁",
-"]GRA",
+"GRA",
 "𐄁",
 "SA",
 "4",
@@ -3859,12 +3883,7 @@
 "alternative": "VIN GRA, nothing between (A 597 ]131a'120')",
 "status": "OPEN_EDITION_VS_YOUNGER",
 "source": "R730: GORILA I 51 (.6 ']VIN GRA ·' in the tabular copy, 'VIN GRA ·' in the normalised copy) and GORILA V 274 (A 597 at HT 27b.2.6); GORILA V 274 and 277 draw A 597 with a dot between VIN and GRA, after .2; against Younger ('VINa [•] GRA •', a divider restored as at b.2) and the record's fields. Step A had written '[?]-GRA'; R730's step G2 restores the baseline's tokens",
-"layer": {
-"round": "R730",
-"step": "H",
-"reading": "]GRA",
-"note": "step H marks the lacuna the glyph field stores before GRA, the closing bracket of Younger's restored divider (the opening one follows VIN, whose label step H does not mark); GORILA I 51 prints no break between VIN and GRA"
-}
+"note": "R731: step H marks syllabic tokens only; at tokens 34-36 the layer reads the baseline's VIN | DIVIDER | GRA (step G2 restored the divider and GRA; step A never changed VIN), and the lacuna before GRA stays in the glyph field, as the one after VIN does"
 }
 ]
 }
@@ -4169,7 +4188,18 @@
 "𐄉",
 "\n",
 "𐝃"
+],
+"r710": {
+"open_variants": [
+{
+"locus": "line .6 (token 33)",
+"baseline": "¹⁄₄ (E) alone",
+"alternative": "Younger's 'b.6 •' beside the fraction E: an unread logogram before E, as SigLA reads the line, or a mark after E (GORILA I 52's drawing leaves no room before E)",
+"status": "OPEN_EDITION_VS_YOUNGER",
+"source": "R731: Younger (HT 28 b.6 '•' in the logogram column, 'E' underlined in the fraction column) and SigLA HT 28b (occ 27 unidentified logogram at the left edge, occ 28 A704 after it); against GORILA I 52-53 (drawing: E at the left edge, an unread mark after it; normalised '.6 E[ ]', tabular '.6 E[') and every field of the record; GORILA V 71 rewrites the row ('E ?', '[·] ?') without settling it"
+}
 ]
+}
 },
 "HT29": {
 "context": "LMIB",
@@ -4195,7 +4225,7 @@
 "RU-MA-TA",
 "2",
 "\n",
-"𐄁",
+"[?]",
 "1",
 "\n",
 "PA-JA-RE",
@@ -4207,7 +4237,6 @@
 "SA-*323-MI",
 "1",
 "\n",
-"𐄁",
 "KI-TA",
 "2",
 "\n",
@@ -4221,7 +4250,7 @@
 "RU-MA-TA",
 "2",
 "\n",
-"𐄁",
+"[?]",
 "1",
 "\n",
 "PA-JA-RE",
@@ -4246,7 +4275,7 @@
 "𐘘𐙁𐘳",
 "𐄈𐝫",
 "\n",
-"𐄁",
+"𐝫",
 "𐄇",
 "\n",
 "𐘂𐘱𐘙",
@@ -4270,6 +4299,8 @@
 "r710": {
 "corrections": [
 "A",
+"T",
+"G3",
 "H"
 ]
 }
@@ -4469,7 +4500,6 @@
 "support": "Tablet",
 "transcription": "𐝫𐄁𐝫𐘠𐘞𐄁𐘫𐘺𐄁𐚪𐝫\n𐝫𐄋𐚢𐘌𐘰𐄐𐚯𐘲𐘫𐄐\n𐝫𐚰𐘾𐘁𐘰𐄐𐘞𐘱𐙁𐄒𐝫\n𐝫𐄐𐘸𐘦𐙁𐙯𐘅\n𐝫𐚢𐝫𐄜𐚢𐘲𐘰𐘴𐄛\n𐚢𐘂𐘳𐘿𐄤",
 "translatedWords": [
-"𐄁",
 "TI-SA",
 "𐄁",
 "PU-KO",
@@ -4576,7 +4606,8 @@
 ],
 "r710": {
 "corrections": [
-"A"
+"A",
+"T"
 ]
 }
 },
@@ -4729,12 +4760,15 @@
 "names": [
 "HT33"
 ],
-"parsedInscription": "𐘞𐘽𐄁𐜫\n𐚺𐄇𐝃\n𐚹𐝉𐝋𐝫\n𐝫𐄉\n𐛆𐝃𐝉\n𐛜𐝂\n𐙙𐄘\n𐜦𐄙\n𐛐𐄙",
+"parsedInscription": "𐝫𐄁\n𐘞𐘽𐄁𐜫\n𐚺𐄇𐝃\n𐚹𐝉𐝋𐝫\n𐝫𐄉\n𐛆𐝃𐝉\n𐛜𐝂\n𐙙𐄘\n𐜦𐄙\n𐛐𐄙",
 "scribe": "HT Scribe 1",
 "site": "Haghia Triada",
 "support": "Tablet",
-"transcription": "𐘞𐘽𐄁𐜫\n𐚺𐄇𐝃𐚹𐝉𐝋𐝫\n𐝫𐄉𐛆𐝃𐝉𐛜𐝂\n𐙙𐄘𐜦𐄙𐛐𐄙",
+"transcription": "𐝫𐄁𐘞𐘽𐄁𐜫\n𐚺𐄇𐝃𐚹𐝉𐝋𐝫\n𐝫𐄉𐛆𐝃𐝉𐛜𐝂\n𐙙𐄘𐜦𐄙𐛐𐄙",
 "translatedWords": [
+"𐝫",
+"𐄁",
+"\n",
 "SA-RA₂",
 "𐄁",
 "*401+*304",
@@ -4764,6 +4798,9 @@
 "100"
 ],
 "transliteratedWords": [
+"𐝫",
+"𐄁",
+"\n",
 "SA-RA₂",
 "𐄁",
 "*401+*304",
@@ -4793,6 +4830,9 @@
 "100"
 ],
 "words": [
+"𐝫",
+"𐄁",
+"\n",
 "𐘞𐘽",
 "𐄁",
 "𐜫",
@@ -4822,13 +4862,17 @@
 "𐄙"
 ],
 "r710": {
+"corrections": [
+"G3"
+],
 "open_variants": [
 {
 "locus": "line .2 (token 4)",
 "baseline": "QA2+[?]+RE+PU (A509)",
 "alternative": "QA2+[?]+PU (A 510)",
 "status": "OPEN_EDITION_VS_YOUNGER",
-"source": "R730: GORILA V 173 (A 510 at HT 33.2; A 509 only at HT 45b.1) and GORILA I 63 (a cup with PU and no RE prongs); against Younger ({*509}) and SigLA HT 33 (occ 5 A509), which agree with the baseline"
+"source": "R730: GORILA V 173 (A 510 at HT 33.2; A 509 only at HT 45b.1) and GORILA I 63 (a cup with PU and no RE prongs); against Younger ({*509}) and SigLA HT 33 (occ 5 A509), which agree with the baseline",
+"note": "R731: since step G3 adds the traces and the divider GORILA I 63 and Younger print at the start of line .1, the token is token 7"
 }
 ]
 }
@@ -4892,7 +4936,7 @@
 "70",
 "\n",
 "\"owed\"",
-"37",
+"30",
 "\n",
 "E+KA",
 "¹⁄₁₆",
@@ -4996,7 +5040,17 @@
 ],
 "r710": {
 "corrections": [
-"E"
+"E",
+"T"
+],
+"open_variants": [
+{
+"locus": "line .1 (token 2)",
+"baseline": "SI-*516",
+"alternative": "SI[ ]*516 (a lacuna between SI and I+[?])",
+"status": "OPEN_EDITION_VS_YOUNGER",
+"source": "R731: Younger SI[ ]I+[?] {*516} (logogram column) against GORILA I 64 (hatched damage between SI and I), I 65 (SI⌞ ⌟I+[?] in both copies, no sign read), V 72 (the tabular row redrawn closed up), V 191 and 208 (41-̣28+[?]: two signs, the hyphen between them underdotted in both entries and in V 191's drawn group) and SigLA HT 34 (occ 4 SI, occ 5 A516)"
+}
 ]
 }
 },
@@ -5192,17 +5246,16 @@
 "names": [
 "HT37"
 ],
-"parsedInscription": "𐛛𐄁\n𐘾𐘸𐄁𐄁𐘲𐝫\n𐝫𐘙𐘲𐝫\n𐝫\n𐝫𐄌\n𐝫\n𐘸𐙠𐘙𐄇\n𐘸𐘁𐄁\n𐘾𐘸𐄐𐄇\n𐘇𐄐𐄋\n𐝫𐄁𐝫𐘿𐄐𐄍",
+"parsedInscription": "𐛛𐄁\n𐘾𐘸𐄁𐘲𐝫\n𐝫𐘙𐘲𐝫\n𐝫\n𐝫𐄌\n𐝫\n𐘸𐙠𐘙𐄇\n𐘸𐘁𐄁\n𐘾𐘸𐄐𐄇\n𐘇𐄐𐄋\n𐝫𐄁𐝫𐘿𐄐𐄍",
 "scribe": "",
 "site": "Haghia Triada",
 "support": "Tablet",
-"transcription": "𐛛𐄁𐘾𐘸𐄁𐄁𐘲𐝫\n𐝫𐘙𐘲𐝫\n𐄌𐝫\n𐘸𐙠𐘙𐄇\n𐘸𐘁𐄁𐘾𐘸𐄐𐄇𐘇𐄐𐄋\n𐝫𐄁𐝫𐘿𐄐𐄍",
+"transcription": "𐛛𐄁𐘾𐘸𐄁𐘲𐝫\n𐝫𐘙𐘲𐝫\n𐄌𐝫\n𐘸𐙠𐘙𐄇\n𐘸𐘁𐄁𐘾𐘸𐄐𐄇𐘇𐄐𐄋\n𐝫𐄁𐝫𐘿𐄐𐄍",
 "translatedWords": [
 "liquid?",
 "𐄁",
 "\n",
 "KA-KI",
-"𐄁",
 "𐄁",
 "SU",
 "\n",
@@ -5226,7 +5279,6 @@
 "A",
 "15",
 "\n",
-"𐄁",
 "QE",
 "17"
 ],
@@ -5235,7 +5287,6 @@
 "𐄁",
 "\n",
 "KA-KI",
-"𐄁",
 "𐄁",
 "SU[",
 "\n",
@@ -5268,7 +5319,6 @@
 "\n",
 "𐘾𐘸",
 "𐄁",
-"𐄁",
 "𐘲𐝫",
 "\n",
 "𐝫𐘙𐘲𐝫",
@@ -5297,6 +5347,8 @@
 "r710": {
 "corrections": [
 "A",
+"T",
+"G3",
 "H"
 ]
 }
@@ -5553,7 +5605,7 @@
 "\n",
 "KI-DA-TA",
 "𐄁",
-"GRA[",
+"GRA",
 "134",
 "\n",
 "KU-RO[",
@@ -5808,7 +5860,7 @@
 "2",
 "\n",
 "KU[",
-"]OLE[",
+"OLE",
 "\n",
 "𐝫",
 "\n",
@@ -5916,7 +5968,25 @@
 "𐄁",
 "𐛭",
 "𐄋𐝫"
+],
+"r710": {
+"open_variants": [
+{
+"locus": "line .2 (tokens 4-6)",
+"baseline": "I | DIVIDER | GRA+PA",
+"alternative": "I+GRA+PA (A 517, one complex sign; no divider)",
+"status": "OPEN_EDITION_VS_YOUNGER",
+"source": "R731: GORILA I 82 (drawing: a dot after the second I, beyond a crack), GORILA I 83 (normalised copy: nothing between the second I and GRA+PA; tabular copy I ⌞'⌟ GRA+PA, a tick inside half brackets; apparatus: a divider after the second I or the prolonged horizontal bar of the sign), GORILA V 72 (corrigendum: the row redrawn I ⌞ ⌟ GRA+PA, the half brackets empty), GORILA V p. XXIV, 191 and 274 (A 517 '28''120+03' at HT 43.2, as at HT 93a and HT 120, which the layer writes I+GRA+PA) and SigLA HT 43 (occ 7 A517); against Younger ('• I • GRA+PA {*574}'; '• I GRA+PA' at HT 93a and HT 120) and every field of the record"
+},
+{
+"locus": "line .2 (token 7)",
+"baseline": "5",
+"alternative": "6 (6̣[)",
+"status": "OPEN_EDITION_VS_YOUNGER",
+"source": "R731: GORILA V 72 (corrigendum to HT 43.1-2: 6̣[ in both copies, where GORILA I 83 prints 5̣[); against Younger ('5 [', the 5 underlined) and every field of the record"
+}
 ]
+}
 },
 "HT44a": {
 "context": "LMIB",
@@ -5965,7 +6035,7 @@
 "transliteratedWords": [
 "I-QA-*118",
 "𐄁",
-"GRA[",
+"GRA",
 "\n",
 "OLE+KI",
 "3",
@@ -5979,7 +6049,7 @@
 "OLIV",
 "1",
 "\n",
-"]NI",
+"NI",
 "1",
 "\n",
 "VIN",
@@ -6009,12 +6079,7 @@
 "𐙍𐝫",
 "\n",
 "𐝫"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "HT44b": {
 "context": "LMIB",
@@ -6063,7 +6128,7 @@
 "\n",
 "5",
 "\n",
-"NI[",
+"NI",
 "\n",
 "VIN",
 "75",
@@ -6144,12 +6209,12 @@
 "\n",
 "PA[",
 "\n",
-"]*86",
+"*86",
 "𐄁",
 "*305",
 "2",
 "\n",
-"]*318",
+"*318",
 "𐄁",
 "*305",
 "2"
@@ -6221,9 +6286,7 @@
 "liquid?",
 "𐝉",
 "\n",
-"PA",
-"𐄁",
-"A",
+"PA-[?]-A",
 "20",
 "¹⁄₃",
 "\n",
@@ -6307,6 +6370,7 @@
 "r710": {
 "corrections": [
 "A",
+"T",
 "H"
 ],
 "open_variants": [
@@ -6404,7 +6468,7 @@
 "16",
 "¹⁄₂",
 "\n",
-"6"
+"2"
 ],
 "transliteratedWords": [
 "𐝫",
@@ -6428,7 +6492,8 @@
 ],
 "r710": {
 "corrections": [
-"E"
+"E",
+"T"
 ]
 }
 },
@@ -6588,7 +6653,6 @@
 "translatedWords": [
 "𐝫",
 "\n",
-"𐄁",
 "RA₂-DU",
 "\n",
 "TA-NA-TI",
@@ -6763,6 +6827,7 @@
 "r710": {
 "corrections": [
 "A",
+"T",
 "H"
 ]
 }
@@ -6895,7 +6960,7 @@
 "\n",
 "—",
 "\n",
-"]GRA[",
+"GRA",
 "\n",
 "¹⁄₄",
 "\n",
@@ -6947,12 +7012,7 @@
 "\n",
 "𐛺",
 "𐝃𐝄"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "HT50b": {
 "context": "LMIB",
@@ -7329,7 +7389,7 @@
 "\n",
 "40",
 "\n",
-"]OLE[",
+"OLE",
 "\n",
 "100",
 "\n",
@@ -7592,7 +7652,7 @@
 "MA-RE",
 "1",
 "\n",
-"]*301",
+"*301",
 "1",
 "\n",
 "SI-RU",
@@ -7910,7 +7970,7 @@
 "𐝫"
 ],
 "transliteratedWords": [
-"]*305",
+"*305",
 "8",
 "\n",
 "𐝫",
@@ -7924,12 +7984,7 @@
 "𐝫",
 "\n",
 "𐝫"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "HT58": {
 "context": "LMIB",
@@ -8170,7 +8225,7 @@
 "scribe": "",
 "site": "Haghia Triada",
 "support": "Tablet",
-"transcription": "𐝫𐘞𐘴𐄁𐘃𐄁𐙍𐝫\n𐝫𐄐𐄎𐘛𐘠𐝫𐄁𐝫𐄌𐘆𐝫\n𐝫𐄊𐝃𐘾𐝫\n𐝫𐙇𐝫𐄊𐘺𐝫\n𐝫𐘯𐄐𐄍𐝫\n𐝫𐄑𐄋𐝫\n𐝫\n𐝫𐙂𐝫\n𐝫𐄇𐘂𐘚𐘸𐝫\n𐝫𐄎\n𐘞𐘁𐘿𐝫\n𐝫𐄑𐄎\n𐝫\n𐝫",
+"transcription": "𐝫𐘞𐘴𐄁𐘃𐄁𐙍𐝫\n𐝫𐄐𐄎𐘛𐘠𐝫𐄁𐝫𐄌𐘆𐝫\n𐝫𐄊𐝃𐘾𐝫\n𐝫𐙇𐝫𐄊𐘺𐝫\n𐝫𐘯𐄐𐄍𐝫\n𐝫𐄑𐄋𐝫\n𐝫\n𐝫𐙂𐝫\n𐝫𐄁𐄇𐘂𐘚𐘸𐝫\n𐝫𐄎\n𐘞𐘁𐘿𐝫\n𐝫𐄑𐄎\n𐝫\n𐝫",
 "translatedWords": [
 "SA-RA",
 "𐄁",
@@ -8178,7 +8233,6 @@
 "𐄁",
 "wine",
 "\n",
-"𐄁",
 "NA",
 "grain",
 "15",
@@ -8190,7 +8244,6 @@
 "18",
 "\n",
 "*28B-TI",
-"𐄁",
 "6",
 "\n",
 "DI",
@@ -8246,8 +8299,7 @@
 "\n",
 "18",
 "\n",
-"*28B-TI[",
-"𐄁",
+"*28B-TI-[?]",
 "6",
 "\n",
 "DI[",
@@ -8271,7 +8323,7 @@
 "\n",
 "]KU[",
 "\n",
-"[?]",
+"𐄁",
 "1",
 "\n",
 "PA-I-KI[",
@@ -8304,7 +8356,6 @@
 "𐝫𐄐𐄎",
 "\n",
 "𐘛𐘠𐝫",
-"𐄁",
 "𐄌",
 "\n",
 "𐘆𐝫",
@@ -8328,7 +8379,7 @@
 "\n",
 "𐝫𐙂𐝫",
 "\n",
-"𐝫",
+"𐄁",
 "𐝫𐄇𐝫",
 "\n",
 "𐘂𐘚𐘸𐝫",
@@ -8346,7 +8397,18 @@
 "r710": {
 "corrections": [
 "A",
+"T",
+"G3",
 "H"
+],
+"open_variants": [
+{
+"locus": "HT 73 line .2 (token 41)",
+"baseline": "1",
+"alternative": "no numeral (GORILA I 117 prints none on HT 73.2)",
+"status": "OPEN_EDITION_VS_YOUNGER",
+"source": "R731: GORILA I 117 (HT 73[+]62 .2: normalised ']· PA I KI[', tabular ']'' with only the divider tick, no number; apparatus '.2 Trace à gauche') against Younger (HT 73 .2 '] 1 [' in the number column) and every field of the record"
+}
 ]
 }
 },
@@ -8658,7 +8720,7 @@
 "𐝫",
 "\n",
 "\"total\"",
-"402",
+"420",
 "\n",
 "figs",
 "𐄁",
@@ -8673,7 +8735,7 @@
 "]KU-RO",
 "420",
 "\n",
-"]NI",
+"NI",
 "𐄁",
 "TE",
 "400"
@@ -8694,6 +8756,7 @@
 "r710": {
 "corrections": [
 "E",
+"T",
 "H"
 ],
 "resolved_variants": [
@@ -8710,7 +8773,7 @@
 "reading": "420",
 "reads": "alternative",
 "ref": "R715 NUMERAL_MISREAD, adopted by R716 (step E): GORILA I 121 (.2) prints ]KU-RO 42̣0[, the 2 underdotted (a damaged sign completed by the editors, GORILA I p. XXXIV); Younger 4<u>2</u>0[; the glyphs encode 420; no source prints 402",
-"translatedWords": "still '402' at token 5: a legacy field, not updated by steps A-E"
+"translatedWords": "in step since R731's step T: '420' for 420"
 }
 }
 ]
@@ -8737,8 +8800,7 @@
 "support": "Tablet",
 "transcription": "𐝫𐄁𐝫𐘶𐄁𐙇𐝫\n𐝫𐄊𐝫\n𐝫",
 "translatedWords": [
-"𐄁",
-"flour",
+"[?]-JU",
 "𐄁",
 "VIR+[?]",
 "\n",
@@ -8766,7 +8828,8 @@
 ],
 "r710": {
 "corrections": [
-"A"
+"A",
+"T"
 ]
 }
 },
@@ -8882,7 +8945,7 @@
 "𐝫"
 ],
 "transliteratedWords": [
-"]NI",
+"NI",
 "𐄁",
 "TE",
 "30",
@@ -8943,7 +9006,7 @@
 "transcription": "𐘤𐙇𐝫𐄁𐝫\n𐝫\n𐝫",
 "translatedWords": [
 "SI-VIR+[?]",
-"𐄁",
+"[?]",
 "𐝫",
 "\n",
 "𐝫",
@@ -8967,7 +9030,8 @@
 ],
 "r710": {
 "corrections": [
-"A"
+"A",
+"T"
 ]
 }
 },
@@ -9167,7 +9231,6 @@
 "1",
 "\n",
 "TU",
-"𐄁",
 "3",
 "\n",
 "KU-NI",
@@ -9180,7 +9243,7 @@
 "transliteratedWords": [
 "]I",
 "𐄁",
-"*305[",
+"*305",
 "\n",
 "]KA",
 "𐄁",
@@ -9226,6 +9289,7 @@
 "r710": {
 "corrections": [
 "A",
+"T",
 "H"
 ]
 }
@@ -9862,24 +9926,13 @@
 "site": "Haghia Triada",
 "support": "Tablet",
 "transcription": "𐘇𐘾𐘘𐄁𐙂𐘝\n𐘲𐛷𐄑𐘞𐘘𐄑\n𐘆𐘦",
-"translatedWords": [
-"A-KA-RU",
-"𐄁",
-"\n",
-"Kunisu (a place)",
-"grain",
-"20",
-"\n",
-"SA-RU",
-"20",
-"\n",
-"DI-DE"
-],
+"translatedWords": [],
 "transliteratedWords": [],
 "words": [],
 "r710": {
 "corrections": [
-"B"
+"B",
+"T"
 ]
 }
 },
@@ -9924,9 +9977,7 @@
 "KU-RU-KU",
 "1",
 "\n",
-"A-RA",
-"𐄁",
-"A-TU",
+"A-RA-[?]-A-TU",
 "1"
 ],
 "transliteratedWords": [
@@ -9979,7 +10030,8 @@
 ],
 "r710": {
 "corrections": [
-"A"
+"A",
+"T"
 ]
 }
 },
@@ -10604,7 +10656,6 @@
 "¹⁄₂",
 "\n",
 "O-TI",
-"𐄁",
 "3",
 "\n",
 "DA-RI-DA",
@@ -10665,8 +10716,7 @@
 "1",
 "¹⁄₂",
 "\n",
-"O-TI[",
-"𐄁",
+"O-TI-[?]",
 "3",
 "\n",
 "DA-RI-DA",
@@ -10728,7 +10778,6 @@
 "𐝆",
 "\n",
 "𐘵𐘠𐝫",
-"𐄁",
 "𐄉",
 "\n",
 "𐘀𐘭𐘀",
@@ -10753,6 +10802,7 @@
 "r710": {
 "corrections": [
 "G2",
+"G3",
 "H"
 ]
 }
@@ -11002,13 +11052,10 @@
 "*86",
 "𐄁",
 "\n",
-"RA",
-"𐄁",
-"DE-ME-TE",
+"RA-[?]-DE-ME-TE",
 "1",
 "\n",
 "*21F-TU",
-"𐄁",
 "1"
 ],
 "transliteratedWords": [
@@ -11075,7 +11122,8 @@
 ],
 "r710": {
 "corrections": [
-"A"
+"A",
+"T"
 ],
 "resolved_variants": [
 {
@@ -11091,7 +11139,7 @@
 "reading": "RA-[?]-DE-ME-TE",
 "reads": "alternative_lost_sign_marked",
 "ref": "step A (R709 part A); GORILA I 153 (.5; drawing I 152), checked in R729: *86 · RA-[·]-DE-ME-TE 1 (DE underdotted); apparatus 'peut-être RA-RI-DE-ME-TE' (RI and DE underdotted); Younger b.4 the same, 'or: RA-RI-DE-ME-TE'. SigLA itself reads ra-[?]-de-me-te (sign 19 unread, one word); the alternative RA-DE-ME-TE is the zolden table's rendering, which drops unread signs. No theonym reading follows",
-"translatedWords": "still 'RA DIVIDER DE-ME-TE' at tokens 24-26: a legacy field, not updated by steps A-E"
+"translatedWords": "in step since R731's step T: 'RA-[?]-DE-ME-TE' for RA-[?]-DE-ME-TE"
 }
 }
 ]
@@ -11215,7 +11263,7 @@
 "10",
 "\n",
 "𐝫",
-"𐄁",
+"[?]",
 "𐝫",
 "\n",
 "DA-ME",
@@ -11287,7 +11335,8 @@
 ],
 "r710": {
 "corrections": [
-"A"
+"A",
+"T"
 ]
 }
 },
@@ -11384,7 +11433,7 @@
 "TE-NI",
 "20",
 "\n",
-"]NI",
+"NI",
 "2",
 "\n",
 "—",
@@ -11852,7 +11901,7 @@
 "transliteratedWords": [
 "𐝫",
 "\n",
-"]*188[",
+"*188",
 "\n",
 "VIN",
 "³⁄₄",
@@ -11870,12 +11919,7 @@
 "\n",
 "𐘀𐘘𐘗𐘃",
 "𐝇"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "HT99a": {
 "context": "LMIB",
@@ -12739,7 +12783,6 @@
 "—",
 "\n",
 "DA",
-"𐄁",
 "\n",
 "\n",
 "8",
@@ -12794,6 +12837,7 @@
 "r710": {
 "corrections": [
 "A",
+"T",
 "H"
 ]
 }
@@ -12826,7 +12870,7 @@
 "𐝫",
 "\n",
 "TE",
-"84",
+"86",
 "\n",
 "*332",
 "7"
@@ -12859,7 +12903,8 @@
 ],
 "r710": {
 "corrections": [
-"E"
+"E",
+"T"
 ],
 "resolved_variants": [
 {
@@ -12875,7 +12920,7 @@
 "reading": "86",
 "reads": "alternative",
 "ref": "R715 NUMERAL_MISREAD, adopted by R716 (step E): GORILA I 175 (.3) prints TE 86; the glyphs encode 86",
-"translatedWords": "still '84' at token 7: a legacy field, not updated by steps A-E"
+"translatedWords": "in step since R731's step T: '86' for 86"
 }
 }
 ]
@@ -12917,7 +12962,6 @@
 "DU-SU-NI",
 "5",
 "\n",
-"𐄁",
 "RA₂-TI",
 "10",
 "\n",
@@ -12974,6 +13018,7 @@
 "r710": {
 "corrections": [
 "A",
+"T",
 "H"
 ]
 }
@@ -13102,7 +13147,7 @@
 "KU-RO",
 "100",
 "\n",
-"]NI",
+"NI",
 "15",
 "\n",
 "60"
@@ -13122,12 +13167,7 @@
 "𐄐𐄋𐝫",
 "\n",
 "𐝫𐄕"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "HT110b": {
 "context": "LMIB",
@@ -13179,7 +13219,7 @@
 "³⁄₄"
 ],
 "transliteratedWords": [
-"GRA[",
+"GRA",
 "\n",
 "]RO",
 "20",
@@ -13298,7 +13338,7 @@
 "DI",
 "14",
 "\n",
-"]NI[",
+"NI",
 "\n",
 "𐝫"
 ],
@@ -13379,7 +13419,7 @@
 "QE[",
 "\n",
 "NA[",
-"]NI",
+"NI",
 "1",
 "\n",
 "𐝫"
@@ -13438,7 +13478,7 @@
 "𐝫"
 ],
 "transliteratedWords": [
-"*21F[",
+"*21F",
 "\n",
 "]TU-PA[",
 "\n",
@@ -14110,7 +14150,7 @@
 "GRA",
 "5",
 "\n",
-"OLE[",
+"OLE",
 "5",
 "\n",
 "OLE+MI",
@@ -14190,12 +14230,7 @@
 "\n",
 "𐙘",
 "𐄉"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "HT116b": {
 "context": "LMIB",
@@ -14983,7 +15018,6 @@
 "2",
 "\n",
 "PA",
-"𐄁",
 "\n",
 "DI",
 "1",
@@ -15149,6 +15183,7 @@
 "r710": {
 "corrections": [
 "A",
+"T",
 "H"
 ]
 }
@@ -15483,6 +15518,13 @@
 "alternative": "A711-X after Montecchi 2019",
 "status": "OPEN_PLATE_COLLATION",
 "source": "r630/r639"
+},
+{
+"locus": "line .8 (token 53)",
+"baseline": "*308 | DIVIDER",
+"alternative": "divider erased (Younger '*308[[•]]')",
+"status": "OPEN_EDITION_VS_YOUNGER",
+"source": "R731: Younger (HT 123+124 a.7-9); against GORILA I 211 (apparatus: the lower dot of an erased ':' possibly left as a divider; tabular '*308 !') and V 74 (tick on row HT 123a.8), which the record follows"
 }
 ]
 }
@@ -15502,11 +15544,11 @@
 "names": [
 "HT123+124b"
 ],
-"parsedInscription": "𐙓𐙜𐄐𐄇\n𐙢𐄇𐝕\n𐘠𐘀𐘳𐄁\n𐘢𐘞𐄊\n𐙓𐄇\n𐙓𐘬𐄁𐄐\n𐘹𐘂𐘆𐘀𐝆𐝉\n𐘾𐘅𐝫\n𐝫𐘤𐘬𐝀\n𐘬𐙁𐘚𐘅𐝃𐝄\n𐙂𐘁𐄑\n𐘸𐘁𐄋𐝫",
+"parsedInscription": "𐙓𐙜𐄐𐄇\n𐙢𐄇𐝕\n𐘠𐘀𐘳𐄁\n𐘢𐘞𐄊\n𐙓𐄇\n𐙓𐘬𐄁𐄐\n𐘹𐘂𐘆𐘀𐝆𐝉\n𐄁\n𐘾𐘅𐝫\n𐝫𐘤𐘬𐝀\n𐘬𐙁𐘚𐘅𐝃𐝄\n𐙂𐘁𐄑\n𐘸𐘁𐄋𐝫",
 "scribe": "HT Scribe 6",
 "site": "Haghia Triada",
 "support": "Tablet",
-"transcription": "𐙓𐙜𐄐𐄇𐙢𐄇𐝕\n𐘠𐘀𐘳𐄁𐘢𐘞𐄊𐙓\n𐄇𐙓𐘬𐄐𐘹𐘂𐘆𐘀\n𐝆𐝉𐘾𐘅𐝫𐘤𐘬\n𐝀𐘬𐙁𐘚𐘅𐝃𐝄\n𐙂𐘁𐄑𐘸𐘁𐄋",
+"transcription": "𐙓𐙜𐄐𐄇𐙢𐄇𐝕\n𐘠𐘀𐘳𐄁𐘢𐘞𐄊𐙓\n𐄇𐙓𐘬𐄁𐄐𐘹𐘂𐘆𐘀\n𐝆𐝉𐄁𐘾𐘅𐝫𐘤𐘬\n𐝀𐘬𐙁𐘚𐘅𐝃𐝄\n𐙂𐘁𐄑𐘸𐘁𐄋",
 "translatedWords": [
 "*188-*308",
 "11",
@@ -15530,6 +15572,8 @@
 "\n",
 "TU-PA-DI-DA",
 "13/20",
+"\n",
+"𐄁",
 "\n",
 "KA-NA",
 "\n",
@@ -15569,6 +15613,8 @@
 "TU-PA-DI-DA",
 "13/20",
 "\n",
+"𐄁",
+"\n",
 "KA-NA[",
 "\n",
 "]SI-DU",
@@ -15607,6 +15653,8 @@
 "𐘹𐘂𐘆𐘀",
 "𐝆𐝉",
 "\n",
+"𐄁",
+"\n",
 "𐘾𐘅𐝫",
 "\n",
 "𐝫𐘤𐘬",
@@ -15623,6 +15671,7 @@
 ],
 "r710": {
 "corrections": [
+"G3",
 "H"
 ]
 }
@@ -15688,7 +15737,7 @@
 "GRA",
 "2",
 "\n",
-"OLE[",
+"OLE",
 "1"
 ],
 "words": [
@@ -15835,7 +15884,6 @@
 "𐄁",
 "\n",
 "A-NA",
-"𐄁",
 "1",
 "\n",
 "U",
@@ -15913,6 +15961,7 @@
 "r710": {
 "corrections": [
 "A",
+"T",
 "H"
 ]
 }
@@ -15959,7 +16008,7 @@
 "𐝫"
 ],
 "transliteratedWords": [
-"]*305",
+"*305",
 "3",
 "\n",
 "6",
@@ -15968,7 +16017,7 @@
 "4",
 "\n",
 "𐄁",
-"*21F[",
+"*21F",
 "\n",
 "𐝫",
 "\n",
@@ -16113,11 +16162,8 @@
 "*301",
 "11",
 "\n",
-"KI+MU",
-"14",
-"\n",
 "\"total\"",
-"291"
+"292"
 ],
 "transliteratedWords": [
 "𐝫",
@@ -16176,6 +16222,7 @@
 "r710": {
 "corrections": [
 "E",
+"T",
 "H"
 ],
 "resolved_variants": [
@@ -16192,7 +16239,7 @@
 "reading": "292",
 "reads": "alternative",
 "ref": "R715 NUMERAL_MISREAD, adopted by R716 (step E): GORILA I 219 (.7) prints KU-RO 292. The total counts the erased [[KI+MU 14]] of .6 (Younger: 'including ... the erasure in b.6'), which step E removes, so the live entries sum to 278 and R654's arithmetic argument does not carry over",
-"translatedWords": "still '291' at token 27: a legacy field, not updated by steps A-E"
+"translatedWords": "in step since R731's step T: '292' for 292"
 }
 }
 ]
@@ -16213,16 +16260,17 @@
 "names": [
 "HT128a"
 ],
-"parsedInscription": "𐙲𐄁\n𐘂𐘴\n𐘹𐘘𐘯𐘈𐘋𐙉𐝫𐄐\n𐘮𐘹𐙁𐘙𐛲𐄐𐄈𐝫\n𐝫𐘻𐘳𐛭𐝆𐝫\n𐛲𐄌\n𐘆𐝫\n𐛲𐄊\n𐙁𐘭𐝫\n𐝫",
+"parsedInscription": "𐙲𐄁\n𐘂𐘴𐄁\n𐘹𐘘𐘯𐘈𐘋𐙉𐝫𐄐\n𐘮𐘹𐙁𐘙𐛲𐄐𐄈𐝫\n𐝫𐘻𐘳𐛭𐝆𐝫\n𐛲𐄌\n𐘆𐝫\n𐛲𐄊\n𐙁𐘭𐝫\n𐝫",
 "scribe": "HT Scribe 9",
 "site": "Haghia Triada",
 "support": "Tablet",
-"transcription": "𐙲𐄁𐘂𐘴𐘹𐘘𐘯𐘈𐘋\n𐙉𐝫𐄐𐘮𐘹𐙁𐘙𐛲𐄐𐄈\n𐝫𐘻𐘳𐛭𐝆𐝫𐛲𐄌𐘆\n𐝫𐛲𐄊𐙁𐘭\n𐝫",
+"transcription": "𐙲𐄁𐘂𐘴𐄁𐘹𐘘𐘯𐘈𐘋\n𐙉𐝫𐄐𐘮𐘹𐙁𐘙𐛲𐄐𐄈\n𐝫𐘻𐘳𐛭𐝆𐝫𐛲𐄌𐘆\n𐝫𐛲𐄊𐙁𐘭\n𐝫",
 "translatedWords": [
 "*326",
 "𐄁",
 "\n",
 "PA-RA",
+"𐄁",
 "\n",
 "TU-RU-NU-SE-ME",
 "grain",
@@ -16253,9 +16301,10 @@
 "𐄁",
 "\n",
 "PA-RA",
+"𐄁",
 "\n",
 "TU-RU-NU-SE-ME",
-"GRA[",
+"GRA",
 "10",
 "\n",
 "WA-TU-MA-RE",
@@ -16283,6 +16332,7 @@
 "𐄁",
 "\n",
 "𐘂𐘴",
+"𐄁",
 "\n",
 "𐘹𐘘𐘯𐘈𐘋",
 "𐙉𐝫",
@@ -16310,6 +16360,7 @@
 ],
 "r710": {
 "corrections": [
+"G3",
 "H"
 ]
 }
@@ -16343,7 +16394,6 @@
 "1",
 "\n",
 "RU",
-"𐄁",
 "𐝫",
 "grain",
 "6",
@@ -16382,7 +16432,8 @@
 ],
 "r710": {
 "corrections": [
-"A"
+"A",
+"T"
 ]
 }
 },
@@ -16456,7 +16507,7 @@
 "OLE+KI",
 "6",
 "\n",
-"]OLE[",
+"OLE",
 "\n",
 "𐝫"
 ],
@@ -16486,12 +16537,7 @@
 "𐝫𐙖𐝫",
 "\n",
 "𐝫"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "HT130": {
 "context": "LMIB",
@@ -16646,7 +16692,7 @@
 "transliteratedWords": [
 "𐝫",
 "\n",
-"]NI",
+"NI",
 "62",
 "\n",
 "KU[",
@@ -16657,7 +16703,7 @@
 "GRA",
 "58",
 "\n",
-"]OLE",
+"OLE",
 "12",
 "¹⁄₂",
 "\n",
@@ -16727,13 +16773,13 @@
 "—",
 "\n",
 "\"grand total\"",
-"451",
+"452",
 "¹⁄₂"
 ],
 "transliteratedWords": [
 "𐝫",
 "\n",
-"]NI",
+"NI",
 "30",
 "\n",
 "OLIV",
@@ -16767,7 +16813,7 @@
 "r710": {
 "corrections": [
 "E",
-"H"
+"T"
 ],
 "resolved_variants": [
 {
@@ -16783,7 +16829,7 @@
 "reading": "452 ¹⁄₂",
 "reads": "alternative",
 "ref": "R715 NUMERAL_MISREAD, adopted by R716 (step E): GORILA I 227 (.4-5) prints PO-TO-KU-RO []452 J[; the glyphs encode 452",
-"translatedWords": "still '451' at token 13: a legacy field, not updated by steps A-E"
+"translatedWords": "in step since R731's step T: '452' for 452; '¹⁄₂' for ¹⁄₂"
 }
 }
 ]
@@ -17020,7 +17066,6 @@
 "translatedWords": [
 "𐝫",
 "\n",
-"𐄁",
 "TA-NE",
 "\n",
 "2"
@@ -17041,7 +17086,8 @@
 ],
 "r710": {
 "corrections": [
-"A"
+"A",
+"T"
 ]
 }
 },
@@ -17074,7 +17120,7 @@
 "𐝫"
 ],
 "transliteratedWords": [
-"]*22F",
+"*22F",
 "30",
 "\n",
 "23",
@@ -17088,12 +17134,7 @@
 "𐝫𐄑𐄉𐝫",
 "\n",
 "𐝫"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "HT136b": {
 "context": "LMIB",
@@ -17176,13 +17217,13 @@
 "𐝫",
 "\n",
 "]TA₂",
-"GRA[",
+"GRA",
 "3",
 "\n",
 "OLE+MI",
 "6",
 "\n",
-"]OLE",
+"OLE",
 "2",
 "\n",
 "𐝫"
@@ -17244,7 +17285,7 @@
 "transliteratedWords": [
 "]PU-MA-KU[",
 "\n",
-"]GRA[",
+"GRA",
 "1",
 "\n",
 "OLE",
@@ -17454,6 +17495,15 @@
 "A",
 "G2",
 "H"
+],
+"open_variants": [
+{
+"locus": "line .2 (token 18)",
+"baseline": "*86-SI-*118-KA",
+"alternative": "[?]-SI-*118 | KA (a lost first sign; KA apart, with the numeral 3)",
+"status": "OPEN_EDITION_VS_YOUNGER",
+"source": "R731: GORILA I 237 (*8̣6̣ SỊ *118 KA 3 in both copies) and V 271 (8̣6̣-4̣1̣-118-77, one sign group at HT 140.2) against Younger's own reading (U-*34-SI • [•]-SI-*118 | KA 3; no part of *86 seen, SI two-thirds lost)"
+}
 ]
 }
 },
@@ -17731,7 +17781,7 @@
 "\n",
 "¹⁄₂",
 "\n",
-"]NI[",
+"NI",
 "\n",
 "𐝫"
 ],
@@ -17867,7 +17917,7 @@
 "\n",
 "OLIV",
 "\n",
-"]GRA[",
+"GRA",
 "\n",
 "𐝫",
 "\n",
@@ -18013,7 +18063,7 @@
 "transliteratedWords": [
 "𐝫",
 "\n",
-"]NI",
+"NI",
 "14",
 "\n",
 "3",
@@ -18027,12 +18077,7 @@
 "\n",
 "𐝫𐄉",
 "𐝃"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "HT154g": {
 "context": "LMIB",
@@ -18440,17 +18485,28 @@
 ],
 "transliteratedWords": [
 "𐝫",
-"[?]",
+"𐄁",
 "𐝫"
 ],
 "words": [
 "𐝫",
-"𐝫",
+"𐄁",
 "𐝫"
 ],
 "r710": {
 "corrections": [
-"A"
+"A",
+"T",
+"G3"
+],
+"open_variants": [
+{
+"locus": "token 1",
+"baseline": "DIVIDER",
+"alternative": "an unread sign ([?]), as step A read it",
+"status": "OPEN_EDITION",
+"source": "R731: Younger HT154N.html (after Raison-Pope 1994, 149) prints ']•[', a bare bullet between breaks; he writes a divider so, but also a sign he could not read (MI 2 '.1 PU-•[', IO Za 2 'I-•-•['). HT W 231 is not in GORILA (V 87: 'HT 162-1000 vacantes'), and the first edition was not read; the layer follows the record's fields, which have a divider"
+}
 ]
 }
 },
@@ -45419,7 +45475,6 @@
 "support": "Clay vessel",
 "transcription": "𐝫𐄁𐝫𐘹𐘈𐘲𐘸",
 "translatedWords": [
-"𐄁",
 "TU-SE-SU-KI"
 ],
 "transliteratedWords": [
@@ -45430,7 +45485,8 @@
 ],
 "r710": {
 "corrections": [
-"A"
+"A",
+"T"
 ]
 }
 },
@@ -45685,12 +45741,13 @@
 "names": [
 "HTZd157+156"
 ],
-"parsedInscription": "𐘣𐘱𐘲𐙁𐘠𐘠𐙫𐄇\n𐙫𐄇𐝆\n𐙫𐄈𐝃\n𐙫𐄉𐝃𐝄\n𐘳𐘱𐝇𐝫",
+"parsedInscription": "𐄁𐘣𐘱𐘲𐙁𐘠𐘠𐙫𐄇\n𐙫𐄇𐝆\n𐙫𐄈𐝃\n𐙫𐄉𐝃𐝄\n𐘳𐘱𐝇𐝫",
 "scribe": "",
 "site": "Haghia Triada",
 "support": "Graffito",
 "transcription": "𐝫𐘗𐄇𐘗𐄇𐝆𐙫𐄈𐝃𐙫𐄉𐝃𐝄𐘳𐘱𐝇𐝫",
 "translatedWords": [
+"𐄁",
 "WI-JA-SU-MA-TI-TI",
 "*904",
 "1",
@@ -45711,6 +45768,7 @@
 "¹⁄₁₆"
 ],
 "transliteratedWords": [
+"𐄁",
 "WI-JA-SU-MA-TI-TI",
 "*319",
 "1",
@@ -45731,6 +45789,7 @@
 "¹⁄₁₆"
 ],
 "words": [
+"𐄁",
 "𐘣𐘱𐘲𐙁𐘠𐘠",
 "𐙫",
 "𐄇",
@@ -45752,7 +45811,8 @@
 ],
 "r710": {
 "corrections": [
-"C"
+"C",
+"G3"
 ]
 }
 },
@@ -46067,9 +46127,9 @@
 "𐄁",
 "JA-DI-KI-TU",
 "𐄁",
-"JA-SA-SA-RA-[?]-ME",
+"JA-SA-SA-RA[-ME",
 "𐄁",
-"U-NA-KA-NA-[?]-SI[",
+"U-NA-KA-NA-]SI[",
 "𐄁",
 "]I-PI-NA-MA",
 "𐄁",
@@ -46103,6 +46163,21 @@
 "A",
 "G2",
 "H"
+],
+"open_variants": [
+{
+"locus": "line .2 (token 15)",
+"baseline": "I | DIVIDER",
+"alternative": "I-DA[ (GORILA I DA -[)",
+"status": "OPEN_EDITION_VS_YOUNGER",
+"source": "R731: GORILA V 19 (continuous copy .2 … I DA -[; face b.2 ends I, face c.2 DA -[) and V 188 (28-01-[ at IO Za 2b-c.2) against Younger (.2 … I-•-•[: two illegible signs; 'GORILA reads DA, but it could be something else')",
+"layer": {
+"round": "R731",
+"step": "A",
+"reading": "I-[?]",
+"note": "step A writes the baseline I | DIVIDER as I and one illegible sign; GORILA reads DA there and Younger an illegible sign, and both continue the word into a break (GORILA's '-[', which V 137 counts as a sign; Younger a second illegible sign, then '['), which transliteratedWords does not show"
+}
+}
 ]
 }
 },
@@ -46374,10 +46449,10 @@
 "requesting"
 ],
 "transliteratedWords": [
-"JA-SA-SA-[?]-RA-ME",
+"JA-SA-SA[-RA-ME",
 "\n",
 "𐄁",
-"U-NA-KA-[?]-NA-SI"
+"U-NA-KA[-NA-SI"
 ],
 "words": [
 "𐘱𐘞𐘞𐝫𐘴𐘋",
@@ -46445,17 +46520,14 @@
 "support": "Stone vessel",
 "transcription": "𐝫𐘅𐝫𐄁𐝫𐘀𐘀𐝫𐄁𐝫\n𐝫𐘉𐘠𐘯𐄁𐘚𐘅𐘚𐘀𐝫",
 "translatedWords": [
-"NA",
-"𐄁",
-"DA-DA",
-"𐄁",
+"NA-[?]-DA-DA-[?]",
 "\n",
 "U-TI-NU",
 "𐄁",
 "I-NA-I-DA"
 ],
 "transliteratedWords": [
-"NA-[?]-DA-DA",
+"NA-[?]-DA-DA-[?]",
 "\n",
 "]U-TI-NU",
 "𐄁",
@@ -46471,6 +46543,8 @@
 "r710": {
 "corrections": [
 "A",
+"T",
+"G3",
 "H"
 ]
 }
@@ -46544,7 +46618,6 @@
 "support": "Stone vessel",
 "transcription": "𐝫𐄁𐝫𐙁𐘚𐝫",
 "translatedWords": [
-"𐄁",
 "MA-I"
 ],
 "transliteratedWords": [
@@ -46555,7 +46628,8 @@
 ],
 "r710": {
 "corrections": [
-"A"
+"A",
+"T"
 ]
 }
 },
@@ -46585,7 +46659,7 @@
 "I-DI"
 ],
 "transliteratedWords": [
-"SI-[?]-RU-TE",
+"SI-]RU-TE",
 "𐄁",
 "I-DI["
 ],
@@ -46628,7 +46702,7 @@
 "transliteratedWords": [
 "]I-PI-NA-MA",
 "𐄁",
-"SI-RU-[?]-TE"
+"SI-RU[-TE"
 ],
 "words": [
 "𐝫𐘚𐘢𐘅𐙁",
@@ -46675,7 +46749,7 @@
 "JA-SA-SA-RA-ME",
 "𐄁",
 "\n",
-"U-NA-RU-KA-[?]-NA-SI"
+"U-NA-RU-KA[-NA-SI"
 ],
 "words": [
 "𐝫𐙌",
@@ -46778,9 +46852,7 @@
 "support": "Stone vessel",
 "transcription": "𐘇𐝫𐄁𐝫𐘚\n𐝫\n𐝫",
 "translatedWords": [
-"A",
-"𐄁",
-"I",
+"A-[?]-I",
 "\n",
 "𐝫",
 "\n",
@@ -46802,7 +46874,8 @@
 ],
 "r710": {
 "corrections": [
-"A"
+"A",
+"T"
 ]
 }
 },
@@ -47090,7 +47163,7 @@
 "3",
 "¹⁄₂",
 "\n",
-"NI[",
+"NI",
 "\n",
 "𐝫"
 ],
@@ -47268,7 +47341,7 @@
 "transliteratedWords": [
 "A-DU-RE[",
 "\n",
-"]*306",
+"*306",
 "4",
 "\n",
 "CYP",
@@ -47486,7 +47559,7 @@
 "CYP+D",
 "¹⁄₂",
 "\n",
-"*347[",
+"*347",
 "\n",
 "CYP",
 "¹⁄₂",
@@ -47494,7 +47567,7 @@
 "RI-TA-JE",
 "CYP+D",
 "\n",
-"]*21M",
+"*21M",
 "1",
 "\n",
 "CYP+D",
@@ -47611,9 +47684,7 @@
 "support": "Tablet",
 "transcription": "𐝫\n𐝫𐘗𐝫𐄁𐝫𐘸𐙺𐄊𐜙𐄇𐝫\n𐝫𐘚𐜚𐝇𐘡𐘅𐘤𐄁\n𐛪𐄐𐜙𐝆𐘚𐘱𐘂𐘋𐄁𐘳𐘳𐄁\n𐘌𐘠𐘸𐙇𐄊𐜙𐝁𐘈𐙙𐄁𐙂\n𐝫𐄁𐝫𐘺𐘡𐛪𐝫𐄐𐄎𐜙𐄇𐝆𐝃𐝉𐝫\n𐝫𐝁𐝌",
 "translatedWords": [
-"NE",
-"𐄁",
-"KI",
+"NE-[?]-KI",
 "*334",
 "4",
 "\n",
@@ -47647,9 +47718,7 @@
 "SE-*305",
 "𐄁",
 "\n",
-"KU",
-"𐄁",
-"KO-E",
+"KU-[?]-KO-E",
 "VIR+*313b",
 "18",
 "\n",
@@ -47758,6 +47827,7 @@
 "r710": {
 "corrections": [
 "A",
+"T",
 "H"
 ],
 "open_variants": [
@@ -47900,9 +47970,6 @@
 "cyperus",
 "¹⁄₂",
 "\n",
-"figs",
-"¹⁄₂",
-"\n",
 "grain",
 "¹⁄₂",
 "\n",
@@ -47934,7 +48001,7 @@
 "CYP+D",
 "¹⁄₂",
 "\n",
-"]GRA",
+"GRA",
 "¹⁄₂",
 "\n",
 "*304",
@@ -47945,7 +48012,7 @@
 "\n",
 "VIR+[?]",
 "\n",
-"]NI",
+"NI",
 "¹⁄₄",
 "\n",
 "*312",
@@ -47988,6 +48055,7 @@
 "r710": {
 "corrections": [
 "E",
+"T",
 "H"
 ]
 }
@@ -48414,7 +48482,7 @@
 "\n",
 "¹⁄₃",
 "\n",
-"*335[",
+"*335",
 "¹⁄₃",
 "\n",
 "*516",
@@ -48463,8 +48531,14 @@
 "𐝫"
 ],
 "r710": {
-"corrections": [
-"H"
+"open_variants": [
+{
+"locus": "line .2 (token 14)",
+"baseline": "*516, no dividers",
+"alternative": "a word divider before and after *516 (Younger '• I+[?] {*516} •'); a bare bullet in Younger can also stand for an unread sign",
+"status": "OPEN_EDITION_VS_YOUNGER",
+"source": "R731: Younger (KH 12 .2); against GORILA III 40-41 (no divider in either copy; V 78 has no row for KH 12) and every field of the record"
+}
 ]
 }
 },
@@ -48624,7 +48698,7 @@
 "CYP",
 "¹⁄₁₆",
 "\n",
-"]NI",
+"NI",
 "¹⁄₄",
 "\n",
 "VIR+*307",
@@ -48714,7 +48788,7 @@
 "NI",
 "¹⁄₂",
 "\n",
-"]NI",
+"NI",
 "¹⁄₄"
 ],
 "words": [
@@ -48726,12 +48800,7 @@
 "\n",
 "𐝫𐘝",
 "𐝃"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "KH16": {
 "context": "LMIB",
@@ -48849,9 +48918,9 @@
 "4",
 "𐝆𐝁",
 "\n",
-"NI[",
+"NI",
 "\n",
-"]NI",
+"NI",
 "1",
 "\n",
 "A[",
@@ -48933,7 +49002,7 @@
 "\n",
 "I-KU-PI[",
 "\n",
-"]*131C",
+"*131C",
 "1",
 "\n",
 "KU",
@@ -49435,7 +49504,7 @@
 "VIR+[?]",
 "60",
 "\n",
-"]NI",
+"NI",
 "2",
 "𐝃𐝋",
 "\n",
@@ -49460,12 +49529,7 @@
 "𐝫",
 "\n",
 "𐝫"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "KH27": {
 "context": "LMIB",
@@ -49498,7 +49562,7 @@
 "transliteratedWords": [
 "𐝫",
 "\n",
-"]NI[",
+"NI",
 "\n",
 "GRA+PA",
 "4"
@@ -49510,12 +49574,7 @@
 "\n",
 "𐝫𐛭",
 "𐄊𐝫"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "KH28": {
 "context": "LMIB",
@@ -49683,7 +49742,7 @@
 "\n",
 "𐝫𐝉𐝫",
 "\n",
-"]NI",
+"NI",
 "9"
 ],
 "words": [
@@ -49693,12 +49752,7 @@
 "\n",
 "𐝫𐘝",
 "𐄏"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "KH31": {
 "context": "LMIB",
@@ -49911,7 +49965,7 @@
 "CYP+E",
 "2",
 "\n",
-"NI[",
+"NI",
 "\n",
 "𐝫",
 "\n",
@@ -49926,12 +49980,7 @@
 "𐝫",
 "\n",
 "𐝫"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "KH35": {
 "context": "LMIB",
@@ -50424,7 +50473,7 @@
 "\n",
 "𐝫",
 "\n",
-"]*335[",
+"*335",
 "\n",
 "𐝫"
 ],
@@ -50436,12 +50485,7 @@
 "𐝫𐙻𐝫",
 "\n",
 "𐝫"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "KH45": {
 "context": "LMIB",
@@ -50588,7 +50632,7 @@
 "\n",
 "]RA",
 "𐄁",
-"*306["
+"*306"
 ],
 "words": [
 "𐝫",
@@ -50692,7 +50736,6 @@
 "2",
 "\n",
 "QE",
-"𐄁",
 "\n",
 "\n",
 "1",
@@ -50734,6 +50777,7 @@
 "r710": {
 "corrections": [
 "A",
+"T",
 "H"
 ]
 }
@@ -50932,7 +50976,7 @@
 "CYP+E",
 "1",
 "\n",
-"GRA[",
+"GRA",
 "1",
 "\n",
 "𐝫",
@@ -50949,12 +50993,7 @@
 "𐝫",
 "\n",
 "𐝫"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "KH55": {
 "context": "LMIB",
@@ -51000,7 +51039,7 @@
 "\n",
 "3",
 "\n",
-"NI[",
+"NI",
 "\n",
 "𐝫"
 ],
@@ -51017,12 +51056,7 @@
 "𐘝𐝫",
 "\n",
 "𐝫"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "KH56": {
 "context": "LMIB",
@@ -51183,7 +51217,7 @@
 "CYP",
 "4",
 "\n",
-"NI[",
+"NI",
 "\n",
 "CYP+E",
 "1",
@@ -51334,7 +51368,7 @@
 "transliteratedWords": [
 "]RA-KI-TA-NA-SI[",
 "\n",
-"]*131C",
+"*131C",
 "𐝍",
 "\n",
 "TA2+CYP",
@@ -51644,7 +51678,7 @@
 "transliteratedWords": [
 "𐝫",
 "\n",
-"]NI[",
+"NI",
 "\n",
 "𐝫"
 ],
@@ -51654,12 +51688,7 @@
 "𐝫𐘝𐝫",
 "\n",
 "𐝫"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "KH66": {
 "context": "LMIB",
@@ -52399,7 +52428,7 @@
 "transliteratedWords": [
 "¹⁄₅",
 "\n",
-"OLE[",
+"OLE",
 "\n",
 "𐝫"
 ],
@@ -52409,12 +52438,7 @@
 "𐙖𐝫",
 "\n",
 "𐝫"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "KH81": {
 "context": "LMIB",
@@ -52522,10 +52546,10 @@
 "OLE+RI",
 "𐝉𐝫",
 "\n",
-"]*315",
+"*315",
 "1",
 "\n",
-"]*336[",
+"*336",
 "\n",
 "𐝫"
 ],
@@ -52543,12 +52567,7 @@
 "𐝫𐙼𐝫",
 "\n",
 "𐝫"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "KH83": {
 "context": "LMIB",
@@ -52653,10 +52672,10 @@
 "CYP",
 "¹⁄₂",
 "\n",
-"]*301",
+"*301",
 "1",
 "\n",
-"*306[",
+"*306",
 "\n",
 "*401+RU",
 "\n",
@@ -52676,12 +52695,7 @@
 "𐜩𐝫",
 "\n",
 "𐝫"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "KH85": {
 "context": "LMIB",
@@ -52698,7 +52712,7 @@
 "names": [
 "KH85"
 ],
-"parsedInscription": "𐝫\n𐝫𐜐𐝆\n𐙜𐝫\n𐝫𐜩𐝇\n𐙏𐝫\n𐝫𐙘𐝫\n𐝫𐙗𐝫𐝂𐝫\n𐝫",
+"parsedInscription": "𐝫\n𐝫𐜐𐝆\n𐙜𐝫\n𐝫𐜩𐝇\n𐙏𐝫\n𐝫𐙘𐝫𐝫𐙗𐝫𐝂𐝫\n𐝫",
 "scribe": "KH Scribe 1",
 "site": "Khania",
 "support": "Tablet",
@@ -52716,9 +52730,7 @@
 "\n",
 "vinegar",
 "\n",
-"olive oil",
-"\n",
-"cyperus",
+"*304-CYP",
 "¹⁄₅",
 "\n",
 "𐝫"
@@ -52729,16 +52741,14 @@
 "OLE+TA",
 "¹⁄₂",
 "\n",
-"*308[",
+"*308",
 "\n",
 "*401+RU",
 "¹⁄₁₆",
 "\n",
-"*131C[",
+"*131C",
 "\n",
-"]*304[",
-"\n",
-"CYP",
+"*304+CYP",
 "¹⁄₅",
 "\n",
 "𐝫"
@@ -52756,16 +52766,14 @@
 "\n",
 "𐙏𐝫",
 "\n",
-"𐝫𐙘𐝫",
-"\n",
-"𐝫𐙗𐝫",
+"𐝫𐙘𐝫𐝫𐙗𐝫",
 "𐝂𐝫",
 "\n",
 "𐝫"
 ],
 "r710": {
 "corrections": [
-"H"
+"G3"
 ]
 }
 },
@@ -52884,7 +52892,7 @@
 "\n",
 "𐝫𐝉",
 "\n",
-"*306[",
+"*306",
 "\n",
 "¹⁄₂",
 "\n",
@@ -52904,12 +52912,7 @@
 "\n",
 "𐘖",
 "𐄇"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "KH88": {
 "context": "",
@@ -52969,7 +52972,18 @@
 "𐄎",
 "\n",
 "𐝫"
+],
+"r710": {
+"open_variants": [
+{
+"locus": "line .2 (after token 7)",
+"baseline": "no divider",
+"alternative": "word divider (U+10101) after PU-DE (the transcription has it)",
+"status": "OPEN_EDITION_VS_YOUNGER",
+"source": "R731: GORILA V 41 (normalised copy '.2 NI 10 PU DE ·'; the tabular '.2-3 PU DE 8' lacks it); against Younger (KH 88 '.2-3 PU-DE 8') and the token lists and parsedInscription (the transcription has it)"
+}
 ]
+}
 },
 "KH90": {
 "context": "",
@@ -52994,7 +53008,6 @@
 "translatedWords": [
 "𐝫",
 "\n",
-"𐄁",
 "JA",
 "\n",
 "MA-TA-RI-TA",
@@ -53028,6 +53041,7 @@
 "r710": {
 "corrections": [
 "A",
+"T",
 "H"
 ]
 }
@@ -53096,7 +53110,7 @@
 "\n",
 "VIN",
 "\n",
-"]*316",
+"*316",
 "1",
 "13/20",
 "\n",
@@ -53107,7 +53121,7 @@
 "TU",
 "¹⁄₁₆",
 "\n",
-"NI[",
+"NI",
 "\n",
 "*401+RU",
 "¹⁄₁₆",
@@ -56375,7 +56389,18 @@
 ],
 "words": [
 "𐛀"
+],
+"r710": {
+"open_variants": [
+{
+"locus": "token 0",
+"baseline": "*516, no dividers",
+"alternative": "a word divider before and after *516 (Younger); a bare bullet in Younger can also stand for an unread sign",
+"status": "OPEN_EDITION_VS_YOUNGER",
+"source": "R731: Younger (KH Wc 2066 '• I+[?] {*516} •'); against GORILA III 139 (photograph and facsimile: no dot or short stroke) and V 191 (A 516 at KH Wc 2066) and every field of the record"
+}
 ]
+}
 },
 "KHWc2067": {
 "context": "LMIB",
@@ -56497,7 +56522,18 @@
 ],
 "words": [
 "𐛀"
+],
+"r710": {
+"open_variants": [
+{
+"locus": "token 0",
+"baseline": "*516, no dividers",
+"alternative": "a word divider before and after *516 (Younger); a bare bullet in Younger can also stand for an unread sign",
+"status": "OPEN_EDITION_VS_YOUNGER",
+"source": "R731: Younger (KH Wc 2070 '• I+[?] {*516} •'); against GORILA III 140 (photographs and facsimile: face a shows the sign, two horizontal strokes and a short vertical stroke below it at the break, which GORILA does not interpret; no dot) and V 191 (A 516 at KH Wc 2070a) and every field of the record"
+}
 ]
+}
 },
 "KHWc2074": {
 "context": "LMIB",
@@ -57674,7 +57710,6 @@
 "MA-SU-MI",
 "𐄁",
 "𐝫",
-"𐄁",
 "NA",
 "\n",
 "𐝫"
@@ -57698,6 +57733,7 @@
 "r710": {
 "corrections": [
 "A",
+"T",
 "H"
 ]
 }
@@ -57743,13 +57779,13 @@
 "\n",
 "𐝫",
 "\n",
-"]*22F",
+"*22F",
 "1",
 "\n",
-"]*310",
+"*310",
 "9",
 "\n",
-"]GRA[",
+"GRA",
 "5",
 "\n",
 "𐝫"
@@ -57769,12 +57805,7 @@
 "𐄋𐝫",
 "\n",
 "𐝫"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "KN28b": {
 "context": "",
@@ -57962,6 +57993,15 @@
 "r710": {
 "corrections": [
 "H"
+],
+"open_variants": [
+{
+"locus": "line .2 (after token 4)",
+"baseline": "no divider",
+"alternative": "word divider (U+10101) after ]SA-PU (the transcription has it)",
+"status": "OPEN_EDITION_VS_YOUNGER",
+"source": "R731: GORILA I 265 (normalised '.2 ]-SA PU · PA'; tabular '.2 ]-SA PU '', with PA[ on the next row); against Younger (KN 32 b.2 ']-SA-PU' / 'PA[') and the token lists and parsedInscription (the transcription has it)"
+}
 ]
 }
 },
@@ -58002,7 +58042,7 @@
 "\n",
 "]PU-RA[",
 "\n",
-"]*131C",
+"*131C",
 "¹⁄₁₆",
 "\n",
 "𐝫"
@@ -58406,7 +58446,7 @@
 "transcription": "𐝫𐄁𐝫",
 "translatedWords": [
 "𐝫",
-"𐄁"
+"[?]"
 ],
 "transliteratedWords": [
 "𐝫",
@@ -58418,7 +58458,8 @@
 ],
 "r710": {
 "corrections": [
-"A"
+"A",
+"T"
 ]
 }
 },
@@ -58597,15 +58638,12 @@
 "support": "Stone vessel",
 "transcription": "𐝫𐄁𐝫𐘱𐄁𐝫𐄁𐝫𐘱𐄁𐘱𐘮𐝫𐄁𐝫",
 "translatedWords": [
-"𐄁",
 "JA",
 "𐄁",
 "𐝫",
-"𐄁",
 "JA",
 "𐄁",
-"JA-WA",
-"𐄁"
+"JA-WA"
 ],
 "transliteratedWords": [
 "[?]-JA",
@@ -58625,7 +58663,8 @@
 ],
 "r710": {
 "corrections": [
-"A"
+"A",
+"T"
 ]
 }
 },
@@ -58651,7 +58690,6 @@
 "transcription": "𐝫𐘥𐘶𐘻𐝫𐄁𐝫\n—\n𐝫𐙈𐘻𐘅",
 "translatedWords": [
 "KE-JU-MI",
-"𐄁",
 "\n",
 "—",
 "\n",
@@ -58674,6 +58712,7 @@
 "r710": {
 "corrections": [
 "A",
+"T",
 "H"
 ]
 }
@@ -58877,13 +58916,15 @@
 "names": [
 "KNZb35"
 ],
-"parsedInscription": "𐝫𐘱𐝫𐘆𐝫𐘣𐝫𐝫𐙖𐄙\n𐘝𐄈",
+"parsedInscription": "𐝫𐘱𐝫𐝫𐘆𐝫𐝫𐘣𐝫𐝫𐙖𐄙\n𐘝𐄈",
 "scribe": "",
 "site": "Knossos",
 "support": "Clay vessel",
 "transcription": "𐝫𐘱𐝫𐘆𐝫𐘣𐝫𐙖𐄙𐘝𐄈",
 "translatedWords": [
-"JA-DI-WI",
+"JA",
+"DI",
+"WI",
 "olive oil",
 "100",
 "\n",
@@ -58891,15 +58932,19 @@
 "2"
 ],
 "transliteratedWords": [
-"]JA-[?]-DI-[?]-WI[",
-"]OLE",
+"]JA[",
+"]DI[",
+"]WI[",
+"OLE",
 "100",
 "\n",
 "NI",
 "2"
 ],
 "words": [
-"𐝫𐘱𐝫𐘆𐝫𐘣𐝫",
+"𐝫𐘱𐝫",
+"𐝫𐘆𐝫",
+"𐝫𐘣𐝫",
 "𐝫𐙖",
 "𐄙",
 "\n",
@@ -58908,6 +58953,7 @@
 ],
 "r710": {
 "corrections": [
+"G3",
 "H"
 ]
 }
@@ -59058,7 +59104,18 @@
 "𐘇𐘂𐘸",
 "\n",
 "𐘉𐘅𐘇"
+],
+"r710": {
+"open_variants": [
+{
+"locus": "lines .1-.2 (tokens 0-2)",
+"baseline": "A-PA-KI | U-NA-A",
+"alternative": "A-PA-KI-U-NA-A (one sign group across lines .1-.2)",
+"status": "OPEN_EDITION_VS_YOUNGER",
+"source": "R731: GORILA V 168 ('08-03-67-10-06-08', KN Zb 40.1-2; GORILA IV 83's copies set the lines apart with no divider); against Younger ('.1: A-PA-KI', '.2: U-NA-A') and SigLA KN Zb 40 (two words)"
+}
 ]
+}
 },
 "KNZb52": {
 "context": "LMIA",
@@ -59236,8 +59293,7 @@
 "\n",
 "JA-SA-RA-A-NA-NE",
 "𐄁",
-"WI-PI",
-"𐄁"
+"WI-PI"
 ],
 "transliteratedWords": [
 "A-KA-NU-ZA-TI",
@@ -59265,7 +59321,8 @@
 ],
 "r710": {
 "corrections": [
-"A"
+"A",
+"T"
 ]
 }
 },
@@ -59516,13 +59573,14 @@
 "names": [
 "KNZf31"
 ],
-"parsedInscription": "𐝫𐘤𐝫𐘤𐘍𐘗𐙠𐄁𐘀𐘬𐘻𐘗𐄁𐘌𐘻𐘨𐘅𐘴𐄁𐘇𐘮𐘢𐄁𐘃𐘲𐘦𐘈𐘥𐘚𐄁𐘇𐘀𐘴𐄁𐘠𐘆𐘃𐘌𐘠𐄁𐘳𐘞𐘍𐄁𐘳𐘃𐘚𐘥𐘍𐘙𐄁𐝫",
+"parsedInscription": "𐝫𐘤𐝫𐝫𐘤𐘍𐘗𐙠𐄁𐘀𐘬𐘻𐘗𐄁𐘌𐘻𐘨𐘅𐘴𐄁𐘇𐘮𐘢𐄁𐘃𐘲𐘦𐘈𐘥𐘚𐄁𐘇𐘀𐘴𐄁𐘠𐘆𐘃𐘌𐘠𐄁𐘳𐘞𐘍𐄁𐘳𐘃𐘚𐘥𐘍𐘙𐄁𐝫",
 "scribe": "",
 "site": "Knossos",
 "support": "Metal object",
 "transcription": "𐝫𐘤𐝫𐘤𐘍𐘗𐙠𐄁𐘀𐘬𐘻𐘗𐄁𐘌𐘻𐘨𐘅𐘴𐄁𐘇𐘮𐘢𐄁𐘃𐘲𐘦𐘈𐘥𐘚𐄁𐘇𐘀𐘴𐄁𐘠𐘆𐘃𐘌𐘠𐄁𐘳𐘞𐘍𐄁𐘳𐘃𐘚𐘥𐘍𐘙𐄁𐝫",
 "translatedWords": [
-"SI-SI-ZA-NE-*310",
+"SI",
+"SI-ZA-NE-*310",
 "𐄁",
 "DA-DU-MI-NE",
 "𐄁",
@@ -59542,7 +59600,8 @@
 "𐄁"
 ],
 "transliteratedWords": [
-"]SI-[?]-SI-ZA-NE-*310",
+"]SI[",
+"]SI-ZA-NE-*310",
 "𐄁",
 "DA-DU-MI-NE",
 "𐄁",
@@ -59562,7 +59621,8 @@
 "𐄁"
 ],
 "words": [
-"𐝫𐘤𐝫𐘤𐘍𐘗𐙠",
+"𐝫𐘤𐝫",
+"𐝫𐘤𐘍𐘗𐙠",
 "𐄁",
 "𐘀𐘬𐘻𐘗",
 "𐄁",
@@ -59583,6 +59643,7 @@
 ],
 "r710": {
 "corrections": [
+"G3",
 "H"
 ]
 }
@@ -59852,13 +59913,14 @@
 "names": [
 "MA1a"
 ],
-"parsedInscription": "𐄂𐘚𐘬𐘣𐘨\n𐘿𐘦𐘻𐘯𐄁",
+"parsedInscription": "𐄂𐘚𐘬𐘣𐄁𐘨\n𐘿𐘦𐘻𐘯𐄁",
 "scribe": "",
 "site": "Malia",
 "support": "3-sided bar",
 "transcription": "𐄂𐘚𐘬𐘣𐄁𐘨𐄁𐘿𐘦𐘻𐘯𐄁",
 "translatedWords": [
 "*903-I-DU-WI",
+"𐄁",
 "*47",
 "\n",
 "QE-DE-MI-NU",
@@ -59866,6 +59928,7 @@
 ],
 "transliteratedWords": [
 "*903-I-DU-WI",
+"𐄁",
 "*47",
 "\n",
 "QE-DE-MI-NU",
@@ -59873,11 +59936,26 @@
 ],
 "words": [
 "𐄂𐘚𐘬𐘣",
+"𐄁",
 "𐘨",
 "\n",
 "𐘿𐘦𐘻𐘯",
 "𐄁"
+],
+"r710": {
+"corrections": [
+"G3"
+],
+"open_variants": [
+{
+"locus": "line .1 (after token 2)",
+"baseline": "no divider (token lists, parsedInscription)",
+"alternative": "word divider (U+10101) after *47 (the record's transcription has it)",
+"status": "OPEN_EDITION_VS_YOUNGER",
+"source": "R731: GORILA I 269 ('*47 ·' in both copies); against Younger (MA 1 a.1 'X I-DU-WI • *47') and the token lists and parsedInscription"
+}
 ]
+}
 },
 "MA1b": {
 "context": "",
@@ -59919,7 +59997,18 @@
 "𐘨",
 "\n",
 "𐘿𐘦𐘻𐘯"
+],
+"r710": {
+"open_variants": [
+{
+"locus": "line .1 (after token 2)",
+"baseline": "no divider (token lists, parsedInscription)",
+"alternative": "word divider (U+10101) after *47 (the record's transcription has it)",
+"status": "OPEN_EDITION_VS_YOUNGER",
+"source": "R731: GORILA I 269 ('*47 ·' in both copies); against Younger (MA 1 b.1 'A-MA • *47') and the token lists and parsedInscription"
+}
 ]
+}
 },
 "MA1c": {
 "context": "",
@@ -60195,18 +60284,13 @@
 "site": "Malia",
 "support": "Tablet",
 "transcription": "𐘇𐝫𐝫𐘱𐙒𐄙𐄑𐄉𐄙𐄕",
-"translatedWords": [
-"A-JA",
-"hide?",
-"123",
-"\n",
-"160"
-],
+"translatedWords": [],
 "transliteratedWords": [],
 "words": [],
 "r710": {
 "corrections": [
-"E"
+"E",
+"T"
 ]
 }
 },
@@ -60890,6 +60974,15 @@
 "A",
 "G2",
 "H"
+],
+"open_variants": [
+{
+"locus": "line .4 (token 12)",
+"baseline": "KA",
+"alternative": "an unread sign between breaks (Younger '] • [' in the logogram column, the bullet underlined; on MI 2 his bare bullet at .1, PU-•[, stands for an unread sign); perhaps an uncertain word divider",
+"status": "OPEN_EDITION_VS_YOUNGER",
+"source": "R731: Younger (MI 2 .4, bullet underlined); against GORILA V 56-57 (drawing: the upper half of a circled cross; ']KA[', KA underdotted, both copies), SigLA MI 2 (occ 5 ka) and every field of the record"
+}
 ]
 }
 },
@@ -61466,13 +61559,33 @@
 "1"
 ],
 "transliteratedWords": [
-"GRA-TI-E",
+"GRA+TI+E",
 "1"
 ],
 "words": [
 "𐙉𐘠𐘡",
 "𐄇"
+],
+"r710": {
+"corrections": [
+"G3"
+],
+"open_variants": [
+{
+"locus": "token 0",
+"baseline": "GRA-TI-E",
+"alternative": "GRA+TI | E",
+"status": "OPEN_EDITION",
+"source": "R731: Younger 'GRA+TI  E 1' (E set apart by a space, though Younger also spaces juxtaposed complex signs, e.g. 'KI MA+RU[ {*546}', 'SA VINa {*522}'); first edition not consulted; not in GORILA or SigLA",
+"layer": {
+"round": "R731",
+"step": "G3",
+"reading": "GRA+TI+E",
+"note": "one token, the stored glyphs' labels joined by '+'"
+}
+}
 ]
+}
 },
 "PEWy5": {
 "context": "",
@@ -61500,7 +61613,7 @@
 "¹⁄₂"
 ],
 "transliteratedWords": [
-"OLE-*307",
+"OLE+*307",
 "1",
 "¹⁄₂"
 ],
@@ -61508,7 +61621,12 @@
 "𐙖𐙛",
 "𐄇",
 "𐝆"
+],
+"r710": {
+"corrections": [
+"G3"
 ]
+}
 },
 "PEZb": {
 "context": "",
@@ -61751,9 +61869,7 @@
 "support": "Stone object",
 "transcription": "𐘚𐘅𐝫𐄁𐝫𐘃\n—\n𐘳𐘅𐙁𐘧\n—",
 "translatedWords": [
-"I-NA",
-"𐄁",
-"TE",
+"I-NA-[?]-TE",
 "\n",
 "—",
 "\n",
@@ -61781,7 +61897,8 @@
 ],
 "r710": {
 "corrections": [
-"A"
+"A",
+"T"
 ]
 }
 },
@@ -61830,7 +61947,7 @@
 "translatedWords": [
 "DI-RA-DI-NA",
 "*316",
-"𐄁",
+"[?]",
 "𐝉",
 "\n",
 "JA",
@@ -61846,7 +61963,7 @@
 "transliteratedWords": [
 "]DI-RA-DI-NA",
 "*316",
-"𐄁",
+"[?]",
 "𐝉",
 "\n",
 "]JA",
@@ -61862,7 +61979,7 @@
 "words": [
 "𐝫𐘆𐘴𐘆𐘅",
 "𐙨",
-"𐄁",
+"𐝫",
 "𐝉",
 "\n",
 "𐝫𐘱",
@@ -61877,6 +61994,7 @@
 ],
 "r710": {
 "corrections": [
+"G3",
 "H"
 ]
 }
@@ -61902,7 +62020,6 @@
 "support": "Tablet",
 "transcription": "𐝫𐄁𐝫𐘅𐄇𐘂𐝫\n𐝫𐘝𐄈𐝄𐝇",
 "translatedWords": [
-"𐄁",
 "NA",
 "1",
 "\n",
@@ -61918,7 +62035,7 @@
 "\n",
 "PA[",
 "\n",
-"]NI",
+"NI",
 "2",
 "𐝄𐝇"
 ],
@@ -61935,6 +62052,7 @@
 "r710": {
 "corrections": [
 "A",
+"T",
 "H"
 ]
 }
@@ -62050,18 +62168,18 @@
 "𐝫"
 ],
 "transliteratedWords": [
-"]*556",
+"*556",
 "1",
 "\n",
 "TA",
 "\n",
-"]*557",
+"*557",
 "1",
 "\n",
 "*563",
 "𐝓",
 "\n",
-"]*559",
+"*559",
 "𐝓",
 "\n",
 "PA-RA",
@@ -62336,7 +62454,7 @@
 "]DA-RA",
 "L",
 "\n",
-"]*131C",
+"*131C",
 "𐝈𐝃",
 "\n",
 "𐝫"
@@ -62496,7 +62614,7 @@
 "transliteratedWords": [
 "𐝫",
 "\n",
-"]*316",
+"*316",
 "1",
 "\n",
 "*318+[ ]",
@@ -62512,12 +62630,7 @@
 "𐜢𐝫",
 "\n",
 "𐝫"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "PH9a": {
 "context": "",
@@ -62705,7 +62818,18 @@
 "𐙇𐙿𐙒",
 "𐄐𐝫",
 "𐝈𐝈"
+],
+"r710": {
+"open_variants": [
+{
+"locus": "token 0 (the logogram group)",
+"baseline": "no divider",
+"alternative": "a word divider beside the logogram group (Younger 'a • *180-*339 VIR 10 [ L L', whose sign order differs from the record's); a bare bullet in Younger can also stand for an unread sign",
+"status": "OPEN_EDITION_VS_YOUNGER",
+"source": "R731: Younger (PH 12 a); against GORILA I 300-301 (the dot after HIDE in the normalised copy is the numeral 10, which the tabular copy writes '10[' with no tick) and every field of the record, which has the 10"
+}
 ]
+}
 },
 "PH12b": {
 "context": "",
@@ -62830,16 +62954,11 @@
 "*356"
 ],
 "transliteratedWords": [
-"]*356"
+"*356"
 ],
 "words": [
 "𐝫𐚐"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "PH13c": {
 "context": "",
@@ -63184,16 +63303,11 @@
 "*360"
 ],
 "transliteratedWords": [
-"]*360["
+"*360"
 ],
 "words": [
 "𐝫𐚔𐝫"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "PH18a": {
 "context": "",
@@ -63827,7 +63941,6 @@
 "\n",
 "she-goat",
 "\n",
-"𐄁",
 "NE",
 "1",
 "\n",
@@ -63861,9 +63974,8 @@
 "*21M",
 "1",
 "\n",
-"*22F[",
+"*22F",
 "\n",
-"𐄁",
 "]NE",
 "1",
 "\n",
@@ -63899,7 +64011,6 @@
 "\n",
 "𐘓𐝫",
 "\n",
-"𐄁",
 "𐝫𐘗",
 "𐄇",
 "\n",
@@ -63922,7 +64033,23 @@
 ],
 "r710": {
 "corrections": [
+"G3",
 "H"
+],
+"open_variants": [
+{
+"locus": "line .3 (token 14)",
+"baseline": "DIVIDER | NE",
+"alternative": "a complex sign with a lost element: NE+[ ] (GORILA) or [ ]+NE (Younger)",
+"status": "OPEN_EDITION_VS_YOUNGER",
+"source": "R731: GORILA I 319 (tabular '.3 ]NE+[ ] 1', no divider) against Younger ('a.2 OVISf [' / 'a.3 •]+NE 1', a lost first element); both read no divider, and R731 drops the record's divider; GORILA V 180 indexes the sign as ]24 (NE after a break), as the layer writes it",
+"layer": {
+"round": "R731",
+"step": "H",
+"reading": "]NE",
+"note": "since R731 step G3 drops the record's divider and step H marks the break before NE; neither edition's lost element is written"
+}
+}
 ]
 }
 },
@@ -63984,7 +64111,7 @@
 "transliteratedWords": [
 "𐝫",
 "\n",
-"]*22F",
+"*22F",
 "2",
 "\n",
 "*21F",
@@ -64003,7 +64130,7 @@
 "5",
 "\n",
 "TE-RI",
-"*21M[",
+"*21M",
 "\n",
 "1",
 "\n",
@@ -64714,8 +64841,7 @@
 "support": "Clay vessel",
 "transcription": "𐘌𐙙𐝫𐄁𐝫",
 "translatedWords": [
-"QA-*305",
-"𐄁"
+"QA-*305"
 ],
 "transliteratedWords": [
 "QA-*305-[?]"
@@ -64725,7 +64851,8 @@
 ],
 "r710": {
 "corrections": [
-"A"
+"A",
+"T"
 ]
 }
 },
@@ -64752,9 +64879,7 @@
 "support": "Tablet",
 "transcription": "𐘤𐝫𐄁𐝫𐘗𐘠𐄇𐘾𐘌𐄈\n—\n𐘇𐘬𐘍𐄇𐘷𐘳𐘙𐄇\n—\n𐘷𐘠𐘃𐄇𐘵𐘾𐘻𐘍𐘤\n—\n𐘚𐘅𐄇\n—\n𐘵𐘃𐘱𐄇\n—\n𐘴𐘅𐘹𐘲𐄇𐘝𐘻𐄇𐘹\n—\n𐘲𐄇𐙁𐘠𐘍𐘚𐘃𐄇\n—\n𐙁𐘃𐘠𐄇𐙁𐘾𐘚𐘳𐄇",
 "translatedWords": [
-"SI",
-"𐄁",
-"NE-TI",
+"SI-[?]-NE-TI",
 "1",
 "\n",
 "KA-QA",
@@ -64911,7 +65036,8 @@
 ],
 "r710": {
 "corrections": [
-"A"
+"A",
+"T"
 ],
 "open_variants": [
 {
@@ -65069,7 +65195,7 @@
 "names": [
 "PKZa8"
 ],
-"parsedInscription": "𐝫𐘯𐄁𐘰𐘡𐄁𐘱𐘆𐘸𐘃𐘃𐙛𐘜𐘙𐄁𐘹𐘋𐘚\n𐘱𐘞𐝫𐘉𐘅𐘾𐘅𐘤𐝫\n𐘚𐘢𐝫",
+"parsedInscription": "𐝫𐘯𐄁𐘰𐘡𐄁𐘱𐘆𐘸𐘃𐘃𐙛𐘜𐘙𐄁𐘹𐘋𐘚\n𐘱𐘞𐝫𐝫𐘉𐘅𐘾𐘅𐘤𐝫\n𐘚𐘢𐝫",
 "scribe": "",
 "site": "Palaikastro",
 "support": "Stone vessel",
@@ -65083,7 +65209,8 @@
 "𐄁",
 "TU-ME-I",
 "\n",
-"JA-SA-U-NA-KA-NA-SI",
+"JA-SA",
+"requesting",
 "\n",
 "I-PI"
 ],
@@ -65096,7 +65223,8 @@
 "𐄁",
 "TU-ME-I",
 "\n",
-"JA-SA-[?]-U-NA-KA-NA-SI[",
+"JA-SA[",
+"]U-NA-KA-NA-SI[",
 "\n",
 "I-PI["
 ],
@@ -65109,12 +65237,14 @@
 "𐄁",
 "𐘹𐘋𐘚",
 "\n",
-"𐘱𐘞𐝫𐘉𐘅𐘾𐘅𐘤𐝫",
+"𐘱𐘞𐝫",
+"𐝫𐘉𐘅𐘾𐘅𐘤𐝫",
 "\n",
 "𐘚𐘢𐝫"
 ],
 "r710": {
 "corrections": [
+"G3",
 "H"
 ]
 }
@@ -65142,9 +65272,7 @@
 "translatedWords": [
 "𐝫",
 "\n",
-"JA-U-PA-MA-I-DA",
-"𐄁",
-"DI"
+"JA-U-PA-MA-I-DA-[?]-DI"
 ],
 "transliteratedWords": [
 "𐝫",
@@ -65158,7 +65286,8 @@
 ],
 "r710": {
 "corrections": [
-"A"
+"A",
+"T"
 ]
 }
 },
@@ -65224,7 +65353,7 @@
 "names": [
 "PKZa11"
 ],
-"parsedInscription": "𐘇𐘳𐘚𐙕𐘮𐘡𐄁𐘇𐘆𐘸𐘃𐘃𐝫𐄁\n𐄁𐝫𐘙𐄁𐘢𐘃𐘭𐄁𐘇𐘺𐘇𐘗𐄁\n𐘇𐘞𐘞𐘴𐘋𐄁𐘉𐘅𐘘𐘾𐘅𐘠𐄁\n𐘚𐘢𐘅𐘻𐘅𐝫𐘤𐘘𐝫𐄁𐝫𐄁𐘚𐘅𐘱𐘂𐘌",
+"parsedInscription": "𐘇𐘳𐘚𐙕𐘮𐘡𐄁𐘇𐘆𐘸𐘃𐘃𐝫𐄁𐄁𐝫𐘙𐄁\n𐘢𐘃𐘭𐄁𐘇𐘺𐘇𐘗𐄁\n𐘇𐘞𐘞𐘴𐘋𐄁𐘉𐘅𐘘𐘾𐘅𐘠𐄁\n𐘚𐘢𐘅𐘻𐘅𐝫𐘤𐘘𐝫𐄁𐝫𐄁𐘚𐘅𐘱𐘂𐘌",
 "scribe": "",
 "site": "Palaikastro",
 "support": "Stone vessel",
@@ -65235,9 +65364,6 @@
 "from Dikte",
 "𐄁",
 "\n",
-"𐄁",
-"RE",
-"𐄁",
 "PI-TE-RI",
 "𐄁",
 "A-KO-A-NE",
@@ -65257,12 +65383,9 @@
 "transliteratedWords": [
 "A-TA-I-*301-WA-E",
 "𐄁",
-"A-DI-KI-TE-TE[",
+"A-DI-KI-TE-TE-[?]-[?]-RE",
 "𐄁",
 "\n",
-"𐄁",
-"]RE",
-"𐄁",
 "PI-TE-RI",
 "𐄁",
 "A-KO-A-NE",
@@ -65282,12 +65405,9 @@
 "words": [
 "𐘇𐘳𐘚𐙕𐘮𐘡",
 "𐄁",
-"𐘇𐘆𐘸𐘃𐘃𐝫",
+"𐘇𐘆𐘸𐘃𐘃𐝫𐝫𐘙",
 "𐄁",
 "\n",
-"𐄁",
-"𐝫𐘙",
-"𐄁",
 "𐘢𐘃𐘭",
 "𐄁",
 "𐘇𐘺𐘇𐘗",
@@ -65308,7 +65428,23 @@
 "corrections": [
 "A",
 "G2",
+"G3",
 "H"
+],
+"open_variants": [
+{
+"locus": "faces a-b (token 2)",
+"baseline": "A-DI-KI-TE-TE | DIVIDER | DIVIDER | RE",
+"alternative": "A-DI-KI-TE-TE-[?]-[?]-DA (DA underdotted; GORILA's apparatus reads U, DU or KU for face a's lost sign)",
+"status": "OPEN_EDITION_VS_YOUNGER",
+"source": "R731: GORILA IV 34 (face copy b '[·]-DA ·'; continuous copy 'TE TE-[· ·]-DA ·') and GORILA V 161 ('08-07-67-04-04-[..]-01', 01 underdotted; asterisked 10, 51, 81) against Younger ('b: •]-RE'; 'probably RE (GORILA reads DA)') and the baseline",
+"layer": {
+"round": "R731",
+"step": "G3",
+"reading": "A-DI-KI-TE-TE-[?]-[?]-RE",
+"note": "R731 joins the group across the corner, as GORILA and Younger both read it (two lost signs, one on each face); the last sign stays the baseline's and Younger's RE"
+}
+}
 ]
 }
 },
@@ -65338,13 +65474,13 @@
 "Dikte",
 "\n",
 "SI",
-"\n",
-"𐄁",
-"𐄁",
-"\n",
 "RA-ME",
+"\n",
 "A-NE",
+"𐄁",
 "U-NA-RU-KA-JA-SI",
+"𐄁",
+"\n",
 "A-PA-DU-PA",
 "JA",
 "JA-PA-QA"
@@ -65355,13 +65491,13 @@
 "A-DI-KI-TE[",
 "\n",
 "]SI[",
-"\n",
-"𐄁",
-"𐄁",
-"\n",
 "]RA-ME[",
+"\n",
 "]A-[?]-NE",
+"𐄁",
 "U-NA-RU-KA-[?]-JA-SI",
+"𐄁",
+"\n",
 "A-PA-DU-PA[",
 "JA[",
 "JA-PA-QA"
@@ -65372,19 +65508,20 @@
 "𐘇𐘆𐘸𐘃𐝫",
 "\n",
 "𐝫𐘤𐝫",
-"\n",
-"𐄁",
-"𐄁",
-"\n",
 "𐝫𐘴𐘋𐝫",
+"\n",
 "𐝫𐘇𐝫𐝫𐘗",
+"𐄁",
 "𐘉𐘅𐘘𐘾𐝫𐝫𐘱𐘤",
+"𐄁",
+"\n",
 "𐘇𐘂𐘬𐘂𐝫𐝫",
 "𐘱𐝫",
 "𐘱𐘂𐘌"
 ],
 "r710": {
 "corrections": [
+"G3",
 "H"
 ]
 }
@@ -65484,7 +65621,7 @@
 "names": [
 "PKZa16"
 ],
-"parsedInscription": "𐝫𐘄𐘞𐄁𐘜\n𐘙𐘱𐝫",
+"parsedInscription": "𐝫𐘄𐘞𐄁\n𐘜𐘙𐘱𐝫",
 "scribe": "",
 "site": "Palaikastro",
 "support": "Stone vessel",
@@ -65492,26 +65629,24 @@
 "translatedWords": [
 "TO-SA",
 "𐄁",
-"PU₂",
 "\n",
-"RE-JA"
+"PU₂"
 ],
 "transliteratedWords": [
 "]TO-SA",
 "𐄁",
-"PU₂",
 "\n",
-"RE-JA["
+"PU₂-RE-JA["
 ],
 "words": [
 "𐝫𐘄𐘞",
 "𐄁",
-"𐘜",
 "\n",
-"𐘙𐘱𐝫"
+"𐘜𐘙𐘱𐝫"
 ],
 "r710": {
 "corrections": [
+"G3",
 "H"
 ]
 }
@@ -65539,7 +65674,7 @@
 "translatedWords": [
 "Mt Ida",
 "𐄁",
-"𐄁"
+"[?]"
 ],
 "transliteratedWords": [
 "]I-DA",
@@ -65554,6 +65689,7 @@
 "r710": {
 "corrections": [
 "A",
+"T",
 "H"
 ]
 }
@@ -65889,7 +66025,7 @@
 "support": "Stone object",
 "transcription": "𐙍𐙍",
 "translatedWords": [
-"VIN-VIN"
+"wine"
 ],
 "transliteratedWords": [
 "VIN"
@@ -65899,7 +66035,8 @@
 ],
 "r710": {
 "corrections": [
-"E"
+"E",
+"T"
 ]
 }
 },
@@ -65937,9 +66074,7 @@
 "NI-NU-NI",
 "𐄁",
 "𐝫",
-"𐄁",
-"I",
-"𐄁"
+"I"
 ],
 "transliteratedWords": [
 "]TA",
@@ -65955,7 +66090,7 @@
 "NI-NU-NI",
 "𐄁",
 "𐝫",
-"I-[?]"
+"[?]-I-[?]"
 ],
 "words": [
 "𐝫𐘳",
@@ -65976,6 +66111,8 @@
 "r710": {
 "corrections": [
 "A",
+"T",
+"G3",
 "H"
 ]
 }
@@ -66252,18 +66389,13 @@
 "¹⁄₂"
 ],
 "transliteratedWords": [
-"]*304",
+"*304",
 "¹⁄₂"
 ],
 "words": [
 "𐝫𐙘",
 "𐝆"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "PYRWc4": {
 "context": "",
@@ -66286,9 +66418,7 @@
 "support": "Roundel",
 "transcription": "𐘠𐝫𐄁𐝫𐘚𐘤𐝯",
 "translatedWords": [
-"TI",
-"𐄁",
-"I-SI"
+"TI-[?]-I-SI"
 ],
 "transliteratedWords": [
 "TI-[?]-I-SI"
@@ -66298,7 +66428,8 @@
 ],
 "r710": {
 "corrections": [
-"A"
+"A",
+"T"
 ]
 }
 },
@@ -66466,9 +66597,7 @@
 "support": "Stone object",
 "transcription": "𐘇𐝫𐄁𐝫𐘀𐙈",
 "translatedWords": [
-"A",
-"𐄁",
-"DA-*118"
+"A-[?]-DA-*118"
 ],
 "transliteratedWords": [
 "A-[?]-DA-*118"
@@ -66478,7 +66607,8 @@
 ],
 "r710": {
 "corrections": [
-"A"
+"A",
+"T"
 ]
 }
 },
@@ -66695,7 +66825,7 @@
 "divine"
 ],
 "transliteratedWords": [
-"A-TA-I-*301-WA-[?]-JA",
+"A-TA-I-*301-WA[-JA",
 "SE-KA-NA-SI[",
 "SI-RU-TE"
 ],
@@ -66878,7 +67008,7 @@
 "JA-JA"
 ],
 "transliteratedWords": [
-"A-TA-[?]-I-*301-WA-JA",
+"A-TA-]I-*301-WA-JA",
 "𐄁",
 "JA-JA["
 ],
@@ -67127,16 +67257,11 @@
 "olive oil"
 ],
 "transliteratedWords": [
-"]OLE["
+"OLE"
 ],
 "words": [
 "𐝫𐙖𐝫"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "THEfr.3": {
 "context": "",
@@ -67161,16 +67286,11 @@
 "olive oil"
 ],
 "transliteratedWords": [
-"]OLE["
+"OLE"
 ],
 "words": [
 "𐝫𐙖𐝫"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "THEtab.4": {
 "context": "",
@@ -67278,7 +67398,7 @@
 "transliteratedWords": [
 "10",
 "\n",
-"]*801",
+"*801",
 "200"
 ],
 "words": [
@@ -67286,12 +67406,7 @@
 "\n",
 "𐝫𐝡",
 "𐝫𐄚𐝫"
-],
-"r710": {
-"corrections": [
-"H"
 ]
-}
 },
 "THEZb1": {
 "context": "",
@@ -67671,8 +67786,8 @@
 "𐄁",
 "\n",
 "U-NA-KA-NA[",
-"I-PI-[?]-NA-MA",
-"SI-RU-[?]-TE"
+"I-PI-]NA-MA",
+"SI-RU[-TE"
 ],
 "words": [
 "𐘇𐘳𐘚𐙕𐘮𐘱",
@@ -67866,7 +67981,7 @@
 "6",
 "\n",
 "VIR+[?]",
-"82",
+"84",
 "\n",
 "*309C-DA-JU",
 "17",
@@ -67888,7 +68003,7 @@
 "*309B-[?]-*34-PU-PI",
 "500",
 "\n",
-"*309[",
+"*309",
 "290",
 "\n",
 "*309B-KI-PU",
@@ -67903,7 +68018,7 @@
 "\n",
 "*309-RI-JU[",
 "\n",
-"*309[",
+"*309",
 "6",
 "\n",
 "VIR+[?]",
@@ -67921,7 +68036,7 @@
 "]*309B-RI-JU",
 "250",
 "\n",
-"*309B[",
+"*309B",
 "\n",
 "𐝫"
 ],
@@ -67969,6 +68084,7 @@
 "r710": {
 "corrections": [
 "E",
+"T",
 "H"
 ],
 "resolved_variants": [
@@ -67985,7 +68101,7 @@
 "reading": "84",
 "reads": "alternative",
 "ref": "R715 NUMERAL_MISREAD, TY 2 added by R717 (step E): GORILA I 325 (.3-4) prints 84; the glyphs encode 84",
-"translatedWords": "still '82' at token 22: a legacy field, not updated by steps A-E"
+"translatedWords": "in step since R731's step T: '84' for 84"
 }
 }
 ]
@@ -68133,7 +68249,7 @@
 "2",
 "\n",
 "]KO-A-DU-WA",
-"OLE[",
+"OLE",
 "7",
 "¹⁄₅",
 "\n",
@@ -68547,6 +68663,15 @@
 "r710": {
 "corrections": [
 "M"
+],
+"open_variants": [
+{
+"locus": "line .1 (before token 0)",
+"baseline": "no divider",
+"alternative": "word divider (U+10101) before *516; a bare bullet in Younger can also stand for an unread sign",
+"status": "OPEN_EDITION_VS_YOUNGER",
+"source": "R731: Younger (ZA 1 a.1 '• I+[?] {*516} •'); against GORILA I 333 (both copies: a divider after *516 only; V 76 corrects only ZA 1a.2) and every field of the record"
+}
 ]
 }
 },
@@ -68631,9 +68756,7 @@
 "\n",
 "E",
 "\n",
-"PI",
-"𐄁",
-"SE",
+"PI-[?]-SE",
 "5",
 "\n",
 "JA-TO-JA",
@@ -68645,7 +68768,6 @@
 "JA-PA",
 "1",
 "\n",
-"𐄁",
 "TU-ME-SE",
 "18",
 "\n",
@@ -68742,6 +68864,7 @@
 "corrections": [
 "M",
 "A",
+"T",
 "H"
 ]
 }
@@ -69026,7 +69149,7 @@
 "\n",
 "25",
 "\n",
-"*304[",
+"*304",
 "\n",
 "20",
 "\n",
@@ -69440,12 +69563,10 @@
 "4",
 "\n",
 "A-TA-NA",
-"𐄁",
 "𐝫",
 "QI+SI",
 "2",
 "\n",
-"𐄁",
 "MA-JU",
 "she-goat",
 "2",
@@ -69516,6 +69637,7 @@
 "corrections": [
 "M",
 "A",
+"T",
 "H"
 ]
 }
@@ -69829,7 +69951,7 @@
 "𐝫"
 ],
 "transliteratedWords": [
-"DI-DI-KO-RA-ME-[?]-TA₂",
+"DI-DI-KO-RA-ME[-]TA₂",
 "𐄁",
 "*516",
 "𐄁",
@@ -70677,7 +70799,7 @@
 "2",
 "double mina",
 "\n",
-"GRA[",
+"GRA",
 "2",
 "double mina",
 "\n",
@@ -70918,6 +71040,15 @@
 "corrections": [
 "M",
 "H"
+],
+"open_variants": [
+{
+"locus": "line .2 (token 5)",
+"baseline": "DIVIDER before 4",
+"alternative": "no divider: ]4 after a break (traces of three signs after MI)",
+"status": "OPEN_EDITION_VS_YOUNGER",
+"source": "R731: GORILA III 192-193 (normalised '.2 SE[ ]MI[ ]4 SI TE TU 1'; tabular ']4' in the number column, no divider; apparatus 'Traces de trois signes après MI'); against Younger (']•' in the logogram column before 4) and every field of the record; Younger's ']•' stands before the number in his logogram column and may be one of GORILA's traces, the unread sign that 4 counts. Then both editions read a sign, not a divider, and the entry becomes a correction in HT 29's class"
+}
 ]
 }
 },
@@ -71067,8 +71198,7 @@
 "𐝫",
 "\n",
 "𐝫",
-"\n",
-"ME"
+"\n"
 ],
 "transliteratedWords": [
 "I-DA[",
@@ -71102,6 +71232,7 @@
 "corrections": [
 "M",
 "B",
+"T",
 "H"
 ]
 }
@@ -71137,7 +71268,6 @@
 "1",
 "\n",
 "RA",
-"𐄁",
 "𐝫",
 "she-goat",
 "1",
@@ -71152,7 +71282,7 @@
 "transliteratedWords": [
 "𐝫",
 "\n",
-"]*22F[",
+"*22F",
 "\n",
 "*22M",
 "1",
@@ -71197,6 +71327,7 @@
 "corrections": [
 "M",
 "A",
+"T",
 "H"
 ]
 }
@@ -71285,7 +71416,7 @@
 ],
 "transliteratedWords": [
 "I-DA",
-"GRA[",
+"GRA",
 "\n",
 "𐝫",
 "\n",
@@ -71301,8 +71432,7 @@
 ],
 "r710": {
 "corrections": [
-"M",
-"H"
+"M"
 ]
 }
 },
@@ -71428,7 +71558,7 @@
 "𐄁",
 "DI-DI[",
 "\n",
-"]*22F",
+"*22F",
 "13",
 "\n",
 "JA-KI[",
@@ -71485,7 +71615,7 @@
 "𐝫"
 ],
 "transliteratedWords": [
-"]*22F",
+"*22F",
 "7",
 "\n",
 "𐝫"
@@ -71498,8 +71628,7 @@
 ],
 "r710": {
 "corrections": [
-"M",
-"H"
+"M"
 ]
 }
 },
@@ -71973,9 +72102,7 @@
 "support": "Roundel",
 "transcription": "𐘇𐘠𐘾𐘇\n𐘬𐘺𐘻",
 "translatedWords": [
-"A-TI-KA-A-DU-KO-MI",
-"\n",
-"A-TI-KA-A-DU-KO-MI"
+"A-TI-KA-A-DU-KO-[?]"
 ],
 "transliteratedWords": [
 "A-TI-KA-A-DU-KO-[?]"
@@ -71985,7 +72112,8 @@
 ],
 "r710": {
 "corrections": [
-"B"
+"B",
+"T"
 ],
 "flags": [
 "segmentation_uncertain",
@@ -72008,7 +72136,7 @@
 "names": [
 "ZAZb3"
 ],
-"parsedInscription": "𐙍𐄒𐄈\n𐘆𐘆𐘾𐘈𐘇𐘞𐘕𐘗𐘇𐘈\n𐘇𐘳𐘚𐙕𐘦𐘾𐄁𐘇𐘙𐘢𐘙𐘅𐄁𐘠𐘠𐙂",
+"parsedInscription": "𐙍𐄒𐄈\n𐘆𐘆𐘾𐘈𐄁𐘇𐘞𐘕𐘗𐄁𐘇𐘈\n𐘇𐘳𐘚𐙕𐘦𐘾𐄁𐘇𐘙𐘢𐘙𐘅𐄁𐘠𐘠𐙂",
 "scribe": "",
 "site": "Zakros",
 "support": "Clay vessel",
@@ -72018,7 +72146,9 @@
 "32",
 "\n",
 "DI-DI-KA-SE",
+"𐄁",
 "A-SA-MU-NE",
+"𐄁",
 "A-SE",
 "\n",
 "gives",
@@ -72032,7 +72162,9 @@
 "32",
 "\n",
 "DI-DI-KA-SE",
+"𐄁",
 "A-SA-MU-NE",
+"𐄁",
 "A-SE",
 "\n",
 "A-TA-I-*301-DE-KA",
@@ -72046,7 +72178,9 @@
 "𐄒𐄈",
 "\n",
 "𐘆𐘆𐘾𐘈",
+"𐄁",
 "𐘇𐘞𐘕𐘗",
+"𐄁",
 "𐘇𐘈",
 "\n",
 "𐘇𐘳𐘚𐙕𐘦𐘾",
@@ -72057,7 +72191,8 @@
 ],
 "r710": {
 "corrections": [
-"M"
+"M",
+"G3"
 ]
 }
 },
@@ -72589,9 +72724,7 @@
 "𐝫",
 "\n",
 "—",
-"\n",
-"NA",
-"8"
+"\n"
 ],
 "transliteratedWords": [
 "A[",
@@ -72622,6 +72755,7 @@
 "r710": {
 "corrections": [
 "B",
+"T",
 "H"
 ]
 }
@@ -72747,8 +72881,6 @@
 "\n",
 "2",
 "\n",
-"*317",
-"2",
 "\n",
 "𐝫",
 "\n",
@@ -72770,7 +72902,7 @@
 ],
 "transliteratedWords": [
 "]KA-NE",
-"GRA[",
+"GRA",
 "\n",
 "¹⁄₅",
 "\n",
@@ -72839,6 +72971,7 @@
 "r710": {
 "corrections": [
 "B",
+"T",
 "H"
 ]
 }
@@ -72894,7 +73027,7 @@
 "GRA",
 "1",
 "\n",
-"OLE[",
+"OLE",
 "\n",
 "𐝫",
 "\n",
@@ -72965,14 +73098,10 @@
 "RE",
 "5",
 "\n",
-"A",
-"𐄁",
-"flour",
+"A-[?]-JU",
 "4",
 "\n",
-"DE-SU",
-"𐄁",
-"*47-TE",
+"DE-SU-[?]-*47-TE",
 "5",
 "\n",
 "PI-TI-NE-A",
@@ -73022,6 +73151,7 @@
 "r710": {
 "corrections": [
 "A",
+"T",
 "H"
 ]
 }
@@ -74243,10 +74373,10 @@
 "OLE",
 "11",
 "\n",
-"OLE-JA",
+"OLE+JA",
 "1",
 "\n",
-"OLE-TA",
+"OLE+TA",
 "8",
 "\n",
 "NI",
@@ -74272,7 +74402,27 @@
 "𐄑𐄉",
 "\n",
 "𐝫𐙍"
+],
+"r710": {
+"corrections": [
+"G3"
+],
+"open_variants": [
+{
+"locus": "line .2 (token 3)",
+"baseline": "OLE-JA",
+"alternative": "MI+JA (A548, which GORILA V p. XXIV draws ]7̣3̣+5̣7̣ from its only attestation, PH 3b.1)",
+"status": "OPEN_EDITION",
+"source": "R731: SigLA KH 103 occ 2 A548 (a logogram; SigLA also reads A548 at PH 3b) against the record glyphs A302 AB057 (OLE with a syllabogram, as GORILA A 608-623); first edition (Vlasaki and Godart) not consulted; no Younger file",
+"layer": {
+"round": "R731",
+"step": "G3",
+"reading": "OLE+JA",
+"note": "R731 joins the stored glyphs' labels with '+': a complex logogram on either reading"
+}
+}
 ]
+}
 },
 "KNWa51": {
 "context": "",
@@ -74992,7 +75142,12 @@
 "𐚪",
 "𐝫",
 "𐝫"
+],
+"r710": {
+"flags": [
+"reading_unverified: face A's signs are lineara.xyz's own; Kanta, Nakassis, Palaima and Perna 2024 (37-39) describe the face (at least ten vases, six amphorae, some with a syllabogram in ligature, vas+PA, vas+RU; a rhyton and a tripod without one) but print no sign-by-sign reading; token 0's label *401+RU (the site's label of A651) contradicts its glyph A652 (401VAS+RA), and token 1 labels the same glyph *652"
 ]
+}
 },
 "KNZg57b": {
 "context": "",

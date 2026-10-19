@@ -12,10 +12,10 @@ visualisations, and git history. Do not mass-renumber or move them.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r730`
+- 2026 reevaluation programme: `r687`–`r731`
   ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)), with
-  `r722` unused and two scripts each under `r728`, `r729` and `r730` (the errata data and
-  the adoption re-runs).
+  `r722` unused and two scripts each under `r728`, `r729`, `r730` and `r731` (the errata
+  data and the adoption re-runs).
 
 The filename gap is intentional. A substantive correction belongs in a new
 round that cites the old one; cosmetic rewrites of historical scripts destroy
@@ -315,7 +315,8 @@ percentage point.
 R729 decides how the current corpus treats what R728 left open. `r729_open_items_errata.py` holds it as data: each
 edit names the tokens it expects, and each record names the steps applied before it. R710 gains step G (21 corrections
 in 4 records): HT 24a's MA+RU ME group ends line .4, and its monogram is stored as U+106E2 and labelled `*559`
-throughout, by the user's decision (KI stays its own token; translatedWords follows with the site's glosses); KH 43's
+throughout, by the user's decision (KI stays its own token, until R731 joins it as `KI+*559`; translatedWords follows
+with the site's glosses); KH 43's
 group is the complex logogram `*559+RE`, no longer a syllabic word; HT 119's glyph token, gloss and glyph strings
 follow step D's 68; HT Wc 3017's transcription loses a duplicated A629. Upstream lineara.xyz 9c81beb's split of
 `*304+PA` is not applied, by the user's decision of 2026-10-12, and stays an open variant on its six records: GORILA V
@@ -354,6 +355,39 @@ KU-RO rounds keep every tracked value. R727, run again on the new layer outside 
 verdicts; its Linear A reading has 1,344 words (1,381), because the 37 tokens now written with `+` or split apart are
 no longer hyphenated words. Of the sign reader's held-out documents only TY 3a's gold moves (three gold signs and one
 word fewer).
+
+R731 takes up the leads R730 left open, with the user's decisions of 2026-10-18. `r731_open_leads_errata.py` holds
+the outcome as data, in R730's format: each edit names the tokens it expects, and each record names the steps applied
+before it. R710 gains three steps behind build(with_r731). Step T re-aligns translatedWords (72 edits in 60 records),
+so that every record's three token lists are in step; relabels keep the site's gloss. Step G3 makes 46 corrections in
+26 records: dividers restored or removed where GORILA and Younger agree, step A's [?] undone at HT 73.2 and HT W 231c,
+PK Za 12's misplaced dividers, the corner joins PK Za 16 `PU₂-RE-JA[` and PK Za 11 `A-DI-KI-TE-TE-[?]-[?]-RE`, KH 85
+`*304+CYP`, HT 24a `KI+*559`, the relabels KH 103 `OLE+JA` and `OLE+TA`, PE Ws `GRA+TI+E` and PE Wy 5 `OLE+*307`,
+three merged tokens written apart (KN Zb 35, KN Zf 31, PK Za 8), and the [?] that step A's composition lost at IO Za
+11 and PL Zf 1. The revised step H marks syllabic tokens only, on the wide line (107 of R730's marks are withheld), and
+writes restored signs with edge brackets (`JA-SA-SA-RA[-ME`, `I-PI-]NA-MA`); it writes 607 rows instead of 716 (107
+withheld, 10 on tokens G3 removes or rewrites, 8 new on the tokens it splits or joins).
+Recorded, not applied: 28 open variants in 26 records, a flag on KN Zg 57a and notes on three of R730's variants.
+build(with_r731=False) rebuilds R730's layer byte for byte. `r731_current_corpus_adoption.py` re-runs everything
+that reads the current corpus. One current-corpus label moves: R699 goes from INDETERMINATE to NO_GEOGRAPHIC_GRADIENT.
+Its observed difference barely moves (+0.0829 → +0.0833), and its seeded permutation p, 0.218 (0.192 on R730's
+layer), crosses the rule's 0.20 line; both labels say that no gradient is supported, and since R699 has no positive
+control, the new label does not show that a gradient is absent (R688's rule). R711's verdict stays
+CURRENT_CORPUS_RUN_FAIL (R703). R712
+stays SYNOPSIS_REVISED, and no claim changes status. Two post-hoc test layers show where the moves come from (the
+adoption's SOURCES block): steps T and G3 with R710's whole step H, then R731's edge brackets, then the wide line. The
+largest go with the wide line, under which the source rounds read damaged logograms as logograms again: the entry
+template counts 931 multi-slot entries (884), the survivorship-corrected ladder ρ is 0.854 (0.952; 0.854 on the
+baseline), and R713's ledger total is 200 (187). The held-out accuracy (99.1%) and the operator expectation (20.3)
+move with step G3 (step T changes only translatedWords, which none of these scripts reads), and so does R699's label;
+the formula share (94.3%) moves with the edge brackets, which R559 reads as damage. The KU-RO rounds keep every
+tracked value. R727, run again on the new layer outside
+its registered outputs, keeps both verdicts. Its Linear A
+reading has 1,340 words (1,344), and its repository benchmark, which is built from the corpus, loses TI-E (143 pairs,
+from 144). No held-out document's gold moves, so the sign reader's scores do not move; `tools/signreader/scoring.py`
+now strips per-part brackets, so the restoration forms keep their gold signs. R729's and R730's errata modules read
+R710's default build() and must not be re-run after R731; R730's adoption script stops with a message if run again, as
+R716's, R728's and R729's do.
 
 ## Cretan Hieroglyphic legacy guard
 

@@ -47,7 +47,8 @@ class R710CurrentCorpus(unittest.TestCase):
                          hashlib.sha256((ROOT / "data" / "lineara.xyz" / "inscriptions.json").read_bytes()).hexdigest())
         modules = {"r654_module": "r654_consensus_translation_data.py", "r709_module": "r709_plate_collation_errata.py",
                    "r715_module": "r715_reader_collation_errata.py", "r728_module": "r728_pr14_errata.py",
-                   "r729_module": "r729_open_items_errata.py", "r730_module": "r730_complex_signs_errata.py"}
+                   "r729_module": "r729_open_items_errata.py", "r730_module": "r730_complex_signs_errata.py",
+                   "r731_module": "r731_open_leads_errata.py"}
         for key, rel in modules.items():                    # pinned as LF text: the same on any checkout
             self.assertEqual(self.manifest["inputs"][key], self.mod.text_sha256(ROOT / "analysis" / rel), key)
 
@@ -75,7 +76,8 @@ class R710CurrentCorpus(unittest.TestCase):
         self.assertEqual(tw("GOWc3"), ["*809", "20", "2"])                # F: two numerals
         self.assertEqual(len(tw("KNZg57b")), len(self.committed["KNZg57b"]["words"]))  # F: face B transliterated
         self.assertEqual(tw("HTW231d"), [])                               # F: 'None' removed
-        self.assertEqual(self.committed["HT24a"]["transliteratedWords"][15:18], ["PA-SA-RI-JA", "*559+ME", "\n"])  # G
+        self.assertEqual(self.committed["HT24a"]["transliteratedWords"][14:17], ["PA-SA-RI-JA", "*559+ME", "\n"])  # G
+        # (since R731's step G3 joins KI and the monogram, token 1, the line ends one token earlier)
         self.assertEqual(tw("KH43")[0], "*559+RE")                       # G: one complex logogram, not a word
         self.assertEqual(self.committed["HT119"]["translatedWords"][4], "68")          # G: gloss follows step D
         self.assertEqual(self.committed["HTWc3017"]["transcription"].count("\U0001071D"), 1)  # G: duplicate gone
@@ -113,13 +115,15 @@ class R710CurrentCorpus(unittest.TestCase):
             self.mod.build(with_r728=False, with_r729=True)
 
     def test_step_g2_touches_only_its_records(self):
-        """R730's step G2: the layer without it is R729's (d8a5fedc...), G2 moves the text of exactly its records, its
-        rows are the manifest's, every G2 record ends with three token lists in step, and G2 needs step G."""
+        """R730's step G2: the layer without it is R729's (d8a5fedc...), G2 moves the text of exactly its records (on
+        R730's layer, build(with_r731=False)), its rows are the manifest's, every G2 record ends with three token lists
+        in step, and G2 needs step G."""
         before = self.mod.build(with_r730=False)[1]
         text = json.dumps(before, ensure_ascii=False, indent=0) + "\n"
         self.assertEqual(hashlib.sha256(text.encode("utf-8")).hexdigest(),
                          "d8a5fedc2fd97513acd684cf4565a2d26e2354ca61af2a2ef6cd184d70940a5f")
-        moved = sorted(r for r in self.built if {k: v for k, v in self.built[r].items() if k != "r710"}
+        r730_layer = self.mod.build(with_r731=False)[1]
+        moved = sorted(r for r in r730_layer if {k: v for k, v in r730_layer[r].items() if k != "r710"}
                        != {k: v for k, v in before[r].items() if k != "r710"})
         self.assertEqual(moved, sorted(self.mod.r730.TEXT))
         rows = [r for r in self.log.rows if r[1] == "G2"]
@@ -138,6 +142,42 @@ class R710CurrentCorpus(unittest.TestCase):
         self.assertEqual(tw("KNZa10")[2:5], ["JA-SA-SA-RA-MA-NA", "\U00010101", "\n"])   # G2: the corner join
         with self.assertRaises(ValueError):                            # G2 is defined on top of G
             self.mod.build(with_r729=False, with_r730=True)
+
+    def test_steps_t_g3_and_r731_h(self):
+        """R731: the layer without it is R730's (7693d51e..., change log ed33d523...); the text moves in exactly step T's
+        and G3's records and the records whose step H rows change; T's, G3's and H's rows are the manifest's; every
+        record's three token lists are in step; R731 needs step G2."""
+        _, before, before_log, *_ = self.mod.build(with_r731=False)
+        text = json.dumps(before, ensure_ascii=False, indent=0) + "\n"
+        self.assertEqual(hashlib.sha256(text.encode("utf-8")).hexdigest(),
+                         "7693d51ecbcfd535996cd0a454980c57cc764d3e113b0b903097ca005ff119aa")
+        log = "record\tcorrection\tkind\tlocus\tbefore\tafter\tref\n" + "".join(
+            "\t".join(str(x).replace("\t", " ").replace("\n", "\\n") for x in row) + "\n" for row in before_log.rows)
+        self.assertEqual(hashlib.sha256(log.encode("utf-8")).hexdigest(),
+                         "ed33d52317d1b25adf60de1da0fb9194f5c45825aee3650690e7f1820174450f")
+        r731 = self.mod.r731
+        moved = {r for r in self.built if {k: v for k, v in self.built[r].items() if k != "r710"}
+                 != {k: v for k, v in before[r].items() if k != "r710"}}
+        hrows = lambda lg, rid: sorted((r[3], r[5]) for r in lg.rows if r[0] == rid and r[1] == "H")  # noqa: E731
+        h_moved = {r for r in self.built if hrows(self.log, r) != hrows(before_log, r)}
+        self.assertEqual(moved, set(r731.GLOSSES) | set(r731.TEXT) | h_moved)
+        for step in ("T", "G3", "H"):
+            self.assertEqual(len([r for r in self.log.rows if r[1] == step]), self.manifest["corrections"][step], step)
+        self.assertIn("r731_module", self.manifest["inputs"])
+        self.assertEqual([rid for rid, rec in self.committed.items() if not r731.in_step(rec)], [])
+        tr = lambda rid: self.committed[rid]["translatedWords"]  # noqa: E731
+        self.assertEqual(tr("HT107")[7], "86")                          # T: the gloss follows step E's numeral
+        self.assertEqual(tr("ZAWc2"), ["A-TI-KA-A-DU-KO-[?]"])          # T: one token, one gloss
+        self.assertEqual(tr("HT12")[16], "*560")                        # T: a relabel keeps the site's gloss
+        tw = lambda rid: self.committed[rid]["transliteratedWords"]  # noqa: E731
+        self.assertEqual(tw("HT24a")[1], "KI+*559")                     # G3: A 546 as one token
+        self.assertEqual(tw("PKZa11")[2], "A-DI-KI-TE-TE-[?]-[?]-RE")    # G3: one [?] per lost sign
+        self.assertEqual(tw("IOZa2")[4], "JA-SA-SA-RA[-ME")              # H: a restoration edge
+        self.assertEqual(tw("TY3a")[60], "KI+[ ]")
+        self.assertIn("OLE", tw("TY3a"))                                # H: logograms are no longer bracketed
+        self.assertEqual(len(self.log.held), 107)
+        with self.assertRaises(ValueError):                            # R731 is defined on top of G2
+            self.mod.build(with_r730=False, with_r731=True)
 
     def test_token_and_glyph_lists_stay_aligned(self):
         for rid, rec in self.committed.items():

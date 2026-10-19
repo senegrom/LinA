@@ -20,9 +20,10 @@ The current corpus,
 [`data/corpus_current/linear_a_current.json`](../data/corpus_current/linear_a_current.json),
 is the baseline with every adopted correction applied. It is derived:
 `analysis/r710_current_corpus.py` (R710) regenerates it byte for byte from the
-frozen baseline and the committed overlays. R716, R728, R729 and R730 added the
-correction classes E, F, G and G2. Each of them regenerated R711 (the verdict
-rounds), R712 (the synopsis claims) and R713 on the new layer. New work should
+frozen baseline and the committed overlays. R716, R728, R729, R730 and R731
+added the correction classes E, F, G, G2, T and G3, and R731 revised class H.
+Each of them regenerated R711 (the verdict rounds), R712 (the synopsis claims)
+and R713 on the new layer. New work should
 read the current corpus, but some rounds since R710 read the frozen baseline.
 R715 lists errata of the baseline itself. R718 and R723–R726 read it through
 the earlier instruments they re-run, and R720 and R721 take scribe and site
@@ -390,7 +391,7 @@ evidence presently held by the repository.
 6. score r563 predictions before changing any model;
 7. adjudicate changed readings against edition pages; and
 8. only then adopt the accepted corrections into the current corpus
-   (`data/corpus_current/`, as R716, R717, R728, R729 and R730 did); the frozen
+   (`data/corpus_current/`, as R716, R717, R728, R729, R730 and R731 did); the frozen
    baseline is not edited.
 
 The source field `translatedWords` is excluded from evidentiary analysis because

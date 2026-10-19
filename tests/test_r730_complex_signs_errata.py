@@ -3,7 +3,9 @@ broken record raises; a G2 record whose earlier steps differ from the declared o
 what its evidence says, with all three token lists in step; step H's rows move only in G2 records; no GORILA complex sign
 is still a multi-sign syllabic word except a GORILA sign group; the recorded check against PR #14's build and the census
 explain every difference, and are repeated where the build is present; the open, noted and resolved variants are where
-the tables put them; the labels contradict no stored glyph."""
+the tables put them; the labels contradict no stored glyph. Since R731 added steps T and G3 and revised step H, R730's
+own layer is R710's build without R731 (it rebuilds byte for byte), and the manifest's values before R731 come from
+reports/r731/before_r731.json."""
 import copy
 import csv
 import hashlib
@@ -15,8 +17,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / "reports" / "r730"
-CURRENT = ROOT / "data" / "corpus_current" / "linear_a_current.json"
 MANIFEST = ROOT / "data" / "corpus_current" / "manifest.json"
+BEFORE_R731 = ROOT / "reports" / "r731" / "before_r731.json"
 NL, DIV, LAC = "\n", "\U00010101", "\U0001076B"
 A508, A510, A653 = "\U000106B9", "\U000106BB", "\U0001072B"
 GRA, PA3 = "\U00010649", "\U00010630"
@@ -45,9 +47,10 @@ class R730ComplexSignsErrata(unittest.TestCase):
     def setUpClass(cls):
         cls.r710 = _load("r710_for_r730_test", "analysis/r710_current_corpus.py")
         cls.mod = cls.r710.r730
-        cls.base, cls.layer, cls.log, *_ = cls.r710.build()
+        cls.base, cls.layer, cls.log, *_ = cls.r710.build(with_r731=False)       # R730's layer (R731 came later)
         cls.pre, cls.pre_log = cls.r710.build(with_r730=False)[1:3]
         cls.data = json.loads((REPORT / "complex_signs_errata.json").read_text(encoding="utf-8"))
+        cls.prev731 = json.loads(BEFORE_R731.read_text(encoding="utf-8"))
         cls.undo = cls.mod.h_undo(cls.log.rows)
 
     def test_every_baseline_anchored_edit_names_the_tokens_it_expects(self):
@@ -252,7 +255,7 @@ class R730ComplexSignsErrata(unittest.TestCase):
 
     def test_h_count_and_change_log(self):
         rows = [r for r in self.log.rows if r[1] == "H"]
-        self.assertEqual(len(rows), json.loads(MANIFEST.read_text(encoding="utf-8"))["corrections"]["H"])
+        self.assertEqual(len(rows), self.prev731["layer"]["corrections"]["H"])   # the manifest before R731
         self.assertEqual(len(rows), 716)
         old, new = set(self.pre_log.rows), set(self.log.rows)
         moved = sorted(r[:6] for r in (new - old) | (old - new) if r[1] != "G2")
@@ -358,7 +361,7 @@ class R730ComplexSignsErrata(unittest.TestCase):
         self.assertNotIn("not applied", res[0]["layer"]["note"])
         for rid in self.r710.r729.RESOLVED_VARIANTS:            # R729's resolutions stand
             self.assertEqual(ann[rid]["resolved_variants"][0]["resolution"]["round"], "R729", rid)
-        manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
+        manifest = self.prev731["layer"]                       # the manifest as R730 left it, before R731
         self.assertEqual(manifest["open_variant_records"], sum(1 for a in ann.values() if a.get("open_variants")))
         self.assertEqual(manifest["open_variants"], sum(len(a.get("open_variants", [])) for a in ann.values()))
         self.assertEqual(manifest["resolved_variant_records"], sum(1 for a in ann.values() if a.get("resolved_variants")))
@@ -414,7 +417,9 @@ class R730ComplexSignsErrata(unittest.TestCase):
     def test_recorded_inputs(self):
         self.assertTrue(self.data["post_hoc"])
         self.assertEqual(self.data["input_hashes"]["baseline"], self.mod.text_sha(self.mod.BASELINE))
-        self.assertEqual(self.data["layer"]["sha256"], hashlib.sha256(CURRENT.read_bytes()).hexdigest())
+        text = json.dumps(self.layer, ensure_ascii=False, indent=0) + "\n"            # R730's layer, rebuilt
+        self.assertEqual(self.data["layer"]["sha256"], hashlib.sha256(text.encode("utf-8")).hexdigest())
+        self.assertEqual(self.data["layer"]["sha256"], self.prev731["layer"]["sha256"])   # committed until R731
         self.assertTrue(self.data["layer"]["committed"])
         self.assertEqual(json.loads(json.dumps(self.mod.TEXT, ensure_ascii=False)), self.data["text"])
 

@@ -97,9 +97,20 @@ HT 86a, ZA 15a) touch only logogram tokens, which the scorer does not count. For
 
 The previous default's scores against the corrected corpus: on drawings signs 80.5 % → 80.9 % and numerals 56.4 % →
 56.7 %; on photographs signs 64.7 % → 65.3 % (332 of 513 → 333 of 510); whole words 28.1 % → 28.5 % (photographs) and
-41.8 % → 42.0 % (drawings). Rescoring against the baseline reproduces the stored scores exactly. R728, R729
-and R730 rerun the scoring on the baseline, on the layer before their step and on the corrected layer (R730's
-adoption report gives all three readers' numbers).
+41.8 % → 42.0 % (drawings). Rescoring against the baseline reproduces the stored scores exactly. R728, R729,
+R730 and R731 rerun the scoring on the baseline, on the layer before their step and on the corrected layer (R730's
+and R731's adoption reports give all three readers' numbers).
+
+Since R731 the current corpus writes restored signs at a restoration edge with edge brackets inside the token (IO Za
+2's `JA-SA-SA-RA[-ME`, TL Za 1's `I-PI-]NA-MA`) and ZA 11a's damaged space between two read signs as `ME[-]TA₂`.
+`scoring.gold_tokens` strips a leading `]` and a trailing `[` on each part of a token and reads `[-]` as a damaged
+space, so these 12 tokens in 9 records keep the 57 gold signs they kept in their earlier `[?]` forms and count as
+damaged words (stripping only the token's edges would have dropped all 57). On the baseline and on R730's layer the
+scorer gives every document the same gold as before. None of the nine records is a held-out document, and rescoring the
+stored held-out readings (v1+v3, v1+v2 and the default reader) on R731's layer gives exactly their scores on R730's
+layer: R731's other changes to the gold (HT 24a's `KI+*559`, KH 85's `*304+CYP`, and the logograms with an adjunct in
+KH 103, PE Ws and PE Wy 5) touch no held-out document either. R731's step H no longer brackets single logograms, which
+changes no gold: the scorer's own sign test passes `OLE` or `GRA` with or without the bracket.
 
 **What the numbers mean.** The reader reproduces the editors' identifications (lineara.xyz / GORILA) from the pictures.
 Agreement with the corpus measures that. It is not evidence for any reading, and the reader cannot see what the

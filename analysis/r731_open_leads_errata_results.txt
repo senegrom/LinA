@@ -1,0 +1,160 @@
+==============================================================================
+R731 -- THE LEADS R730 LEFT OPEN, AS DATA (post hoc)
+==============================================================================
+
+GUARDS   16 baseline-anchored G3 records: all hold; the 10 others, and step T, are guarded inside R710's build
+
+STEP T   72 edits in 60 records (after steps: A 45, B 5, E 10; gloss_follows_adopted_reading 15, glosses_in_step 57); relabels keeping the site's gloss: HT12, HT132, HTZd155, HTZd157+156, PH3a; derive_glosses() == GLOSSES: True
+
+STEP G3  26 records, 46 rows:
+  HT123+124b   divider_restored               token 22                             '/' -> '/ DIVIDER /'
+  HT123+124b   divider_restored               parsedInscription                    '𐝉/𐘾' -> '𐝉/𐄁/𐘾'
+  HT123+124b   divider_restored               transcription                        '𐙓𐘬𐄐' -> '𐙓𐘬𐄁𐄐'
+  HT123+124b   divider_restored               transcription                        '𐝉𐘾' -> '𐝉𐄁𐘾'
+               R731-02; tokens 36 -> 38
+  HT128a       divider_restored               token 3                              'PA-RA' -> 'PA-RA DIVIDER'
+  HT128a       divider_restored               parsedInscription                    '𐘴/𐘹' -> '𐘴𐄁/𐘹'
+  HT128a       divider_restored               transcription                        '𐘴𐘹' -> '𐘴𐄁𐘹'
+               R731-02; tokens 28 -> 29
+  HT24a        complex_sign_one_token         tokens 1-2                           'KI *559' -> 'KI+*559'
+               R731-10; tokens 20 -> 19
+  HT29         lost_sign_not_a_divider        token 3                              'DIVIDER' -> '[?]'
+               R731-04; tokens 23 -> 23
+  HT33         traces_and_divider_restored    token 0                              'SA-RA₂' -> '[?] DIVIDER / SA-RA₂'
+  HT33         divider_restored               parsedInscription                    '𐘞𐘽𐄁' -> '[?]𐄁/𐘞𐘽𐄁'
+  HT33         divider_restored               transcription                        '𐘞𐘽𐄁' -> '[?]𐄁𐘞𐘽𐄁'
+               R731-02; tokens 27 -> 30
+  HT37         doubled_divider                tokens 4-5                           'DIVIDER DIVIDER' -> 'DIVIDER'
+  HT37         doubled_divider                parsedInscription, transcription     '𐘸𐄁𐄁𐘲' -> '𐘸𐄁𐘲'
+               R731-03; tokens 30 -> 29
+  HT62+73      divider_not_a_sign             token 41                             '[?]' -> 'DIVIDER'
+  HT62+73      lost_sign_not_a_divider        tokens 16-17                         '*28B-TI DIVIDER' -> '*28B-TI-[?]'
+  HT62+73      divider_restored               transcription                        '[?]𐄇' -> '[?]𐄁𐄇'
+               R731-05, R731-04; tokens 55 -> 54
+  HT93a        lost_sign_not_a_divider        tokens 38-39                         'O-TI DIVIDER' -> 'O-TI-[?]'
+               R731-04; tokens 60 -> 59
+  HTW231c      divider_not_a_sign             token 1                              '[?]' -> 'DIVIDER'
+               R731-05; tokens 3 -> 3
+  HTZd157+156  divider_restored               token 0                              'WI-JA-SU-MA-TI-TI' -> 'DIVIDER WI-JA-SU-MA-TI-TI'
+  HTZd157+156  divider_restored               parsedInscription                    '𐘣𐘱𐘲' -> '𐄁𐘣𐘱𐘲'
+               R731-02; tokens 18 -> 19
+  IOZa11       step_a_composition             transliteratedWords, translatedWords token 0 'NA-[?]-DA-DA' -> 'NA-[?]-DA-DA-[?]'
+               R731-12; tokens 5 -> 5
+  KH103        complex_logogram_not_a_word    transliteratedWords token 3          'OLE-JA' -> 'OLE+JA'
+  KH103        complex_logogram_not_a_word    transliteratedWords token 6          'OLE-TA' -> 'OLE+TA'
+               R731-09; tokens 15 -> 15
+  KH85         complex_sign_one_token         tokens 12-14                         '*304 / CYP' -> '*304+CYP'
+  KH85         complex_sign_one_token         parsedInscription                    '[?]𐙘[?]/[?]𐙗' -> '[?]𐙘[?][?]𐙗'
+               R731-08; tokens 18 -> 16
+  KNZb35       fragments_written_apart        token 0                              'JA-DI-WI' -> 'JA DI WI'
+  KNZb35       fragments_written_apart        parsedInscription                    '[?]𐘱[?]𐘆[?]𐘣[?]' -> '[?]𐘱[?][?]𐘆[?][?]𐘣[?]'
+               R731-11; tokens 6 -> 8
+  KNZf31       fragments_written_apart        token 0                              'SI-SI-ZA-NE-*310' -> 'SI SI-ZA-NE-*310'
+  KNZf31       fragments_written_apart        parsedInscription                    '[?]𐘤[?]𐘤𐘍' -> '[?]𐘤[?][?]𐘤𐘍'
+               R731-11; tokens 18 -> 19
+  MA1a         divider_restored               token 0                              '*903-I-DU-WI' -> '*903-I-DU-WI DIVIDER'
+  MA1a         divider_restored               parsedInscription                    '𐘣𐘨' -> '𐘣𐄁𐘨'
+               R731-02; tokens 5 -> 6
+  PEWs         complex_logogram_not_a_word    transliteratedWords token 0          'GRA-TI-E' -> 'GRA+TI+E'
+               R731-09; tokens 2 -> 2
+  PEWy5        complex_logogram_not_a_word    transliteratedWords token 0          'OLE-*307' -> 'OLE+*307'
+               R731-09; tokens 3 -> 3
+  PH(?)31a     lost_element_not_a_divider     token 14                             'DIVIDER' -> ''
+               R731-04; tokens 34 -> 33
+  PH1a         lost_sign_not_a_divider        token 2                              'DIVIDER' -> '[?]'
+               R731-04; tokens 14 -> 14
+  PKZa11       sign_group_across_corner       tokens 2-7                           'A-DI-KI-TE-TE DIVIDER / DIVIDER RE DIVIDER' -> 'A-DI-KI-TE-TE-[?]-[?]-RE DIVIDER /'
+  PKZa11       sign_group_across_corner       parsedInscription                    '[?]𐄁/𐄁[?]𐘙𐄁' -> '[?]𐄁𐄁[?]𐘙𐄁/'
+               R731-07; tokens 23 -> 20
+  PKZa12       dividers_and_face_line_moved   tokens 5-11                          '/ DIVIDER DIVIDER / RA-ME A-NE U-NA-RU-KA-JA-SI' -> 'RA-ME / A-NE DIVIDER U-NA-RU-KA-JA-SI DIVIDER /'
+               R731-03; tokens 15 -> 15
+  PKZa16       sign_group_across_corner       tokens 2-4                           'PU₂ / RE-JA' -> '/ PU₂-RE-JA'
+  PKZa16       sign_group_across_corner       parsedInscription                    '𐄁𐘜/𐘙' -> '𐄁/𐘜𐘙'
+               R731-06; tokens 5 -> 4
+  PKZa8        fragments_written_apart        token 8                              'JA-SA-U-NA-KA-NA-SI' -> 'JA-SA U-NA-KA-NA-SI'
+  PKZa8        fragments_written_apart        parsedInscription                    '𐘱𐘞[?]𐘉' -> '𐘱𐘞[?][?]𐘉'
+               R731-11; tokens 11 -> 12
+  PLZf1        step_a_composition             transliteratedWords token 13         'I-[?]' -> '[?]-I-[?]'
+               R731-12; tokens 14 -> 14
+  ZAZb3        divider_restored               tokens 3-4                           'DI-DI-KA-SE A-SA-MU-NE' -> 'DI-DI-KA-SE DIVIDER A-SA-MU-NE DIVIDER'
+  ZAZb3        divider_restored               parsedInscription                    '𐘈𐘇𐘞𐘕𐘗𐘇' -> '𐘈𐄁𐘇𐘞𐘕𐘗𐄁𐘇'
+               R731-02; tokens 12 -> 14
+
+STEP H   rows 716 -> 607: 107 withheld (NI 27, GRA 15, OLE 14, *22F 7, *131C 5, *306 4, *305 3, *21F 2, *21M 2, *301 2, *304 2, *309 2, *316 2, *335 2, *559 2, *118 1, *188 1, *307 1, *308 1, *309B 1, *310 1, *315 1, *318 1, *336 1, *347 1, *356 1, *360 1, *556 1, *557 1, *801 1, *86 1); 106 of them in Younger's logogram column (7 read by hand; THE fr. 2 and fr. 3, which have no table, read OLE); HT 116a has no Younger table
+         10 more go with step G3's edits: HT24a *559, HT62+73 *28B-TI, HT93a O-TI, KH85 *304, KNZb35 JA-DI-WI, KNZf31 SI-SI-ZA-NE-*310, PKZa11 A-DI-KI-TE-TE, PKZa11 RE, PKZa16 RE-JA, PKZa8 JA-SA-U-NA-KA-NA-SI
+         8 are new on the tokens G3 splits or joins: KNZb35 DI, KNZb35 JA, KNZb35 WI, KNZf31 SI, KNZf31 SI-ZA-NE-*310, PKZa16 PU₂-RE-JA, PKZa8 JA-SA, PKZa8 U-NA-KA-NA-SI
+         restoration edges and damaged space (12): IOZa2 token 4: JA-SA-SA-RA-ME -> JA-SA-SA-RA[-ME; IOZa2 token 6: U-NA-KA-NA-SI -> U-NA-KA-NA-]SI[; IOZa9 token 0: JA-SA-SA-RA-ME -> JA-SA-SA[-RA-ME; IOZa9 token 3: U-NA-KA-NA-SI -> U-NA-KA[-NA-SI; IOZa14 token 0: SI-RU-TE -> SI-]RU-TE; IOZa15 token 2: SI-RU-TE -> SI-RU[-TE; IOZa16 token 5: U-NA-RU-KA-NA-SI -> U-NA-RU-KA[-NA-SI; SYZa3 token 0: A-TA-I-*301-WA-JA -> A-TA-I-*301-WA[-JA; SYZa8 token 0: A-TA-I-*301-WA-JA -> A-TA-]I-*301-WA-JA; TLZa1 token 9: I-PI-NA-MA -> I-PI-]NA-MA; TLZa1 token 10: SI-RU-TE -> SI-RU[-TE; ZA11a token 0: DI-DI-KO-RA-ME-TA₂ -> DI-DI-KO-RA-ME[-]TA₂
+         rows on single logogram tokens (R730's labels): 79 -> 0; rows with a [?] inside a word: 24 -> 9 (KH94 token 6: I-[?]-ZA[; KNZc6 token 6: JU-KU-NA-PA-KU-NU-U-[?]-I-ZU; KNZe44 token 0: I-[?]-WA-JA; PE2 token 5: RU-PI-[?]-*305-MI; PKZa12 token 7: ]A-[?]-NE; PKZa12 token 9: U-NA-RU-KA-[?]-JA-SI; PRZa1 token 0: TA-NA-SU-TE-[?]-KE; THEZb13 token 2: KA-A-SI-[?]-TE; TY2 token 0: *309B-[?]-*34-PU-PI)
+
+TRANSLATEDWORDS records whose three token lists are out of step: 0 of 1721; stale glosses: 0; relabels keeping the site's gloss by design: C HT12, HT132, HTZd155, PH3a; G3 KH103, PEWs, PEWy5
+
+OPEN VARIANTS (R731: 28 in 26 records; not applied):
+  PH(?)31a    line .3 (token 14): DIVIDER | NE (kept) / a complex sign with a lost element: NE+[ ] (GORILA) or [ ]+NE (Younger) (OPEN_EDITION_VS_YOUNGER; layer, step H: ]NE)
+  HT62+73     HT 73 line .2 (token 41): 1 (kept) / no numeral (GORILA I 117 prints none on HT 73.2) (OPEN_EDITION_VS_YOUNGER)
+  PKZa11      faces a-b (token 2): A-DI-KI-TE-TE | DIVIDER | DIVIDER | RE (kept) / A-DI-KI-TE-TE-[?]-[?]-DA (DA underdotted; GORILA's apparatus reads U, DU or KU for face a's lost sign) (OPEN_EDITION_VS_YOUNGER; layer, step G3: A-DI-KI-TE-TE-[?]-[?]-RE)
+  KH103       line .2 (token 3): OLE-JA (kept) / MI+JA (A548, which GORILA V p. XXIV draws ]7̣3̣+5̣7̣ from its only attestation, PH 3b.1) (OPEN_EDITION; layer, step G3: OLE+JA)
+  PEWs        token 0: GRA-TI-E (kept) / GRA+TI | E (OPEN_EDITION; layer, step G3: GRA+TI+E)
+  HT28b       line .6 (token 33): ¹⁄₄ (E) alone (kept) / Younger's 'b.6 •' beside the fraction E: an unread logogram before E, as SigLA reads the line, or a mark after E (GORILA I 52's drawing leaves no room before E) (OPEN_EDITION_VS_YOUNGER)
+  KH12        line .2 (token 14): *516, no dividers (kept) / a word divider before and after *516 (Younger '• I+[?] {*516} •'); a bare bullet in Younger can also stand for an unread sign (OPEN_EDITION_VS_YOUNGER)
+  KHWc2066    token 0: *516, no dividers (kept) / a word divider before and after *516 (Younger); a bare bullet in Younger can also stand for an unread sign (OPEN_EDITION_VS_YOUNGER)
+  KHWc2070    token 0: *516, no dividers (kept) / a word divider before and after *516 (Younger); a bare bullet in Younger can also stand for an unread sign (OPEN_EDITION_VS_YOUNGER)
+  ZA1a        line .1 (before token 0): no divider (kept) / word divider (U+10101) before *516; a bare bullet in Younger can also stand for an unread sign (OPEN_EDITION_VS_YOUNGER)
+  MI2         line .4 (token 12): KA (kept) / an unread sign between breaks (Younger '] • [' in the logogram column, the bullet underlined; on MI 2 his bare bullet at .1, PU-•[, stands for an unread sign); perhaps an uncertain word divider (OPEN_EDITION_VS_YOUNGER)
+  PH12a       token 0 (the logogram group): no divider (kept) / a word divider beside the logogram group (Younger 'a • *180-*339 VIR 10 [ L L', whose sign order differs from the record's); a bare bullet in Younger can also stand for an unread sign (OPEN_EDITION_VS_YOUNGER)
+  HT123+124a  line .8 (token 53): *308 | DIVIDER (kept) / divider erased (Younger '*308[[•]]') (OPEN_EDITION_VS_YOUNGER)
+  HT11b       line .1 (after tokens 0 and 2): no divider (kept) / word divider (U+10101) after ]DE-NU, uncertain in GORILA; GORILA also prints an uncertain ':' after RU-RA₂ (OPEN_EDITION_VS_YOUNGER)
+  HT25b       line .1 (token 2, the vestigia): no divider (kept) / a word divider (U+10101) among the vestigia of line .1 (OPEN_EDITION_VS_YOUNGER)
+  HT25b       line .3 (after token 9): no divider (kept) / word divider (U+10101) between I-TI and VIR+[?] (OPEN_EDITION_VS_YOUNGER)
+  MA1a        line .1 (after token 2): no divider (token lists, parsedInscription) (kept) / word divider (U+10101) after *47 (the record's transcription has it) (OPEN_EDITION_VS_YOUNGER)
+  MA1b        line .1 (after token 2): no divider (token lists, parsedInscription) (kept) / word divider (U+10101) after *47 (the record's transcription has it) (OPEN_EDITION_VS_YOUNGER)
+  KH88        line .2 (after token 7): no divider (kept) / word divider (U+10101) after PU-DE (the transcription has it) (OPEN_EDITION_VS_YOUNGER)
+  KN32b       line .2 (after token 4): no divider (kept) / word divider (U+10101) after ]SA-PU (the transcription has it) (OPEN_EDITION_VS_YOUNGER)
+  ZA20        line .2 (token 5): DIVIDER before 4 (kept) / no divider: ]4 after a break (traces of three signs after MI) (OPEN_EDITION_VS_YOUNGER)
+  HT43        line .2 (tokens 4-6): I | DIVIDER | GRA+PA (kept) / I+GRA+PA (A 517, one complex sign; no divider) (OPEN_EDITION_VS_YOUNGER)
+  HT43        line .2 (token 7): 5 (kept) / 6 (6̣[) (OPEN_EDITION_VS_YOUNGER)
+  KNZb40      lines .1-.2 (tokens 0-2): A-PA-KI | U-NA-A (kept) / A-PA-KI-U-NA-A (one sign group across lines .1-.2) (OPEN_EDITION_VS_YOUNGER)
+  HTW231c     token 1: DIVIDER (kept) / an unread sign ([?]), as step A read it (OPEN_EDITION)
+  IOZa2       line .2 (token 15): I | DIVIDER (kept) / I-DA[ (GORILA I DA -[) (OPEN_EDITION_VS_YOUNGER; layer, step A: I-[?])
+  HT34        line .1 (token 2): SI-*516 (kept) / SI[ ]*516 (a lacuna between SI and I+[?]) (OPEN_EDITION_VS_YOUNGER)
+  HT140       line .2 (token 18): *86-SI-*118-KA (kept) / [?]-SI-*118 | KA (a lost first sign; KA apart, with the numeral 3) (OPEN_EDITION_VS_YOUNGER)
+LAYER UPDATES: HT27b line .6 (tokens 34-36) ('layer' removed); HT33 line .2 (token 4); HT24a lines .1, .4, .5 (after tokens 0, 15, 18)
+RESOLUTION UPDATES (R729's translatedWords text): HT107, HT127b, HT131b, HT67, HT94b, TY2
+FLAGS    KNZg57a
+LAYER    open variants 77 in 70 records; resolved 7 in 7 records; flags on KNZg57a, KNZg57b, MIZb3, ZAWc2
+         R710's build sha256 6b7bdb9945bd5026...; the committed layer is this build: True
+
+COMPLEX SIGNS (GORILA V's index, 443 attestations; 13 not in the layer): multi-sign syllabic words (standard filter or R705) on R730's layer: 1: HT34 SI-*516 (A 516); after R731: 1: HT34 SI-*516 (A 516) (GORILA sign groups only: True)
+
+PR BUILD sha256 2e191de5846ce51a...: step T's and G3's records equal to the build: HT107, HT131b, HT67, HTW231c, TY2; the other 75 differ, each explained; other fields the build moves in G3's records (GORILA links) are the recorded ones: True
+CENSUS   the layer's text differs from the build in 135 records (step H's marks set aside); 27 of them are records the build changes; equal: 1586
+  classes A+G2: 9
+  classes A+G2+G3: 1
+  classes A+T: 39
+  classes A+T+G3: 5
+  classes B+G2: 1
+  classes B+T: 5
+  classes B2+C+G+G3: 1
+  classes C: 4
+  classes C+G: 1
+  classes C+G3: 1
+  classes E+G2: 1
+  classes E+T: 6
+  classes G+G2: 1
+  classes G2: 42
+  classes G2+G3: 1
+  classes G3: 16
+  classes none: 1
+  unexplained: none
+
+NOTE R731 vs PR #14: since R731 the layer differs on purpose from PR #14's build in step T's and step G3's records (step H's marks set aside): T re-aligns translatedWords by R730's rules, where the build writes its own readings (it keeps step A's dividers, marks erased text [[ ]], reads MA 4b as 137 and ZA Wc 2 as three tokens, and writes the new labels), and G3's corrections are not in the build. HT 107, HT 131b, HT 67 and TY 2 equal the build after step T (on R730's layer they differed only in translatedWords), and HT W 231c equals the baseline and the build again after step G3
+NOTE divider census: R731 compared Younger's dividers with the layer in the 1643 records that align with a Younger reading (420 junctions with a divider-like item on either side) and read GORILA V 70-80's corrigenda ticks (50 ticks on 48 rows); GORILA's normalised copies were not censused one by one. The rule: a correction where GORILA and Younger agree against the record (R731-02 restores 7 list dividers in 6 records, plus the transcription-only divider of HT 123+124b b.3; R731-03 moves PK Za 12's dividers and removes HT 37's doubled one; R731-04 writes as a lost sign or a lost element the dividers at HT 29, PH 1a, HT 62+73.3, HT 93a and PH(?)31a that step A missed; R731-05 restores the dividers step A read as signs at HT 73.2 and HT W 231c); an open variant where they disagree (R731-15, R731-16, R731-17); a note where a post-GORILA record rests on Younger alone. A dot in GORILA's normalised copies can be a numeral (PH 12a's 10: those copies draw tens as dots), so it is not read as a divider without the tabular copy. A bare bullet in Younger is not always a divider: he also writes a present but unread sign as a bare bullet (MI 2 '.1 PU-•[', IO Za 2 'I-•-•[', IO Za 11 '.b … I-NA-I-DA-•[', SY Zb 7 '•-RA-KI-•-NI-SE', ARKH 4 'A-[•]-•-JU') and underlines uncertain dividers and uncertain signs alike, so a lone bullet in his logogram column (HT 28b.6, MI 2.4, ZA 20.2) may be an unread sign. Younger brackets *516 with bullets in all four of KH 12, KH Wc 2066, KH Wc 2070 and ZA 1a, as he does at HT 96b.2, HT 118.1 and ZA 11a.1, where GORILA prints both dividers too (I 157, I 201, III 173); at HT 34.1, HT 154.1 and ZA 11b.1 both editions have a divider after it only. In those four records GORILA prints none before *516, and one after it only at ZA 1a.1. The variants record his reading; they do not settle it
+NOTE cross-face census: R731 read GORILA V's index entries for sign groups across faces or a corner (86 entries at 16 loci in 10 records, each on the page), the layer's face boundaries (120 in 76 records; 63 places in 50 records where signs meet with no divider) and Younger's continuations (141 hyphen or bracket rows; 9 real continuations in 7 records). R730-12's corner rule joins PK Za 16's PU₂-RE-JA[ and PK Za 11's A-DI-KI-TE-TE-[?]-[?]-RE (R731-06, R731-07). KN Wc 26's RU-JA-NI-PI across faces a-b is only GORILA's asterisked apparatus reading (the main reading, V 182 and II 85, Younger and SigLA have RU-JA | NI-PI): kept, as are 16 places that the sources read as two groups. KN Zb 40's A-PA-KI-U-NA-A (GORILA V 168) runs across a line break on a pithoid jar, not a face: an open variant (R731-18). Already one token: IO Za 2 (four groups), KO Za 1 (two), HT Wc 3014, PK Za 12 and R730's five corner joins; R730's PH Wc 37, 39 and 40 stay open variants. GORILA V's sign groups across lines ('.1-2' loci) were not censused; KN Zb 40 and HT 25b.3 are recorded because they were examined
+NOTE complex signs: a GORILA complex sign is one '+' token unless a divider printed by the copies stands between its parts, or GORILA and Younger disagree, in which case the record's tokens stay with an open variant: HT 43's A 517 (R731), and R730's HT 27b .6 A 597 (tokens 34-36; GORILA I 51 prints nothing between VIN and GRA, Younger restores a divider; V 274 'HT 27b.2.6') and KH 7a's A 641. HT 27b .2's A 597 and A 590 stay apart because GORILA I 51 and Younger print the dividers and V 274/277 draw them; KH 85's A 633 (*304+CYP) and HT 24a's A 546 (KI+*559) are one token. The census of GORILA V's 443 printed attestations found these 7 split (HT 43 A 517, HT 24a A 546, HT 27b A 590 and A 597 twice, KH 85 A 633, KH 7a A 641); 852 machine attestations add none. A logogram with a syllabic adjunct is a complex logogram, not a word, also where GORILA does not number it (post-GORILA KH 103 OLE+JA and OLE+TA, PE Ws GRA+TI+E, PE Wy 5 OLE+*307; GORILA V's A 608-623 are OLE with a sign). Labels join the stored glyphs' labels with '+', as R730 decided. This supersedes R730's NOTES['complex signs'] list of the complex signs that stayed separate tokens
+NOTE step H: R731 revises step H behind build(with_r731) (the user's decisions 1, 2 and 5 of 2026-10-18). (a) The wide line: a token is marked only if every part of a multi-sign token is one of lineara.xyz's 59 syllabic values or a sign written by number, or a single token is a syllabic value other than NI, or one of three signs written by number that GORILA prints inside a broken sign group (PH 15b *357, GORILA I 305; PH 17a *359, I 307; PH 26 *314, I 313). Every other token keeps its damage in the glyph field only, as CYP, VIN, OLIV, numerals and fractions always did; GORILA V pp. XVIII-XIX declines to classify signs by function, so the line is a convention. On the R731 build 107 of R730's rows are withheld (NI 27, GRA 15, OLE 14, *22F 7, *131C 5, *559 2, *21F 2, *21M 2, *118, *556, *557 and *801 one each, A 301-371 standing alone 27, *188, *86; 109 on R730's layer, where KH 85's ]*304[ and HT 24a's *559[ still stood alone), and step H writes 607 rows (716 on R730's layer, less the 107, less 10 rows on tokens step G3 removes or rewrites, plus 8 on the tokens it splits or joins). (b) Restored signs at an inner restoration edge are written with edge brackets, as Younger and GORILA V's index write them (12 tokens in 9 records): JA-SA-SA-RA[-ME and U-NA-KA-NA-]SI[ (IO Za 2), JA-SA-SA[-RA-ME and U-NA-KA[-NA-SI (IO Za 9), SI-]RU-TE (IO Za 14), SI-RU[-TE (IO Za 15, TL Za 1), U-NA-RU-KA[-NA-SI (IO Za 16), A-TA-I-*301-WA[-JA (SY Za 3), A-TA-]I-*301-WA-JA (SY Za 8), I-PI-]NA-MA (TL Za 1); ZA 11a's damaged space between two read signs is '[-]' (DI-DI-KO-RA-ME[-]TA₂). GORILA V's index includes the restored signs only in IO Za 2's two groups and IO Za 9's U-NA-KA[-NA-SI: it indexes IO Za 9's first group without them ('57-31-31['), TL Za 1's entries restore nothing (the restorations there are Younger's), V 231 omits SY Za 3, and IO Za 16 and SY Za 8 rest on Younger alone. Marks are written per token, and a bracket's scope ends with its token: SY Za 3's bracket opened in token 0 does not close in the token lists, which lack Younger's ]•-•-• and [•] TE. No filter, lexicon or R727 input moves with the notation; the sign reader's scorer, which stripped only a token's edge brackets, strips a leading ']' and a trailing '[' on each part since R731, so these tokens keep their 57 gold signs (none of the nine records is a held-out document). (c) The 9 real inner losses keep [?] (KH 94, KN Zc 6, KN Ze 44, PE 2, PK Za 12 at tokens 7 and 9, PR Za 1, THE Zb 13, TY 2). PK Za 11's two lost signs are written [?]-[?] (A-DI-KI-TE-TE-[?]-[?]-RE; step G3, decision 5). Elsewhere step H writes one [?] per glyph-field lacuna and step A one per detection, and such a [?] may stand for more than one sign: THE Zb 13, two signs in the first edition's distortion; PK Za 12, Younger '2?'; ARKH 4a and IO Za 11, see the leads. KN Zc 6's [?] is GORILA's s.8, one sign, with s.7 read as U after Younger (GORILA IV 121). The glyph field's double lacuna stands for one lost sign in step A's merges (IO Za 11, KN Za 10) and for two at PK Za 11; the labels tell them apart. The three tokens whose inner [?] joined fragments the editions print apart are written apart by step G3 (KN Zb 35, KN Zf 31, PK Za 8). This supersedes R730's NOTES['step H'], which named the old forms and said that the sign reader scores TY 3a's OLE[: it scores OLE because its own sign test passes OLE, with or without the bracket
+NOTE translatedWords: since R731 every record has its three token lists in step (the same length, dividers and line breaks at the same indices): step T re-aligns translatedWords in 60 records (72 edits) by R730's rules (a merged word takes its label; a word with a lost sign keeps its gloss; a divider read as a sign takes '[?]'; the glosses of removed text and step A's divider glosses go; a gloss follows a reading an earlier step adopted: the numerals, erasures inside a token, PK Zg 22's 'wine'). By the user's decisions of 2026-10-18 relabelled tokens keep the site's gloss (decision 4: step C's five records HT 12, HT 132, HT Zd 155, HT Zd 157+156 and PH 3a, G's and G2's relabels, and R731's KH 103 OLE-JA and OLE-TA, PE Ws GRA-TI-E and PE Wy 5 OLE-*307), and HT 68's [?]-JU and ZA Wc 2's A-TI-KA-A-DU-KO-[?] take their labels (decision 6: the site's 'flour' glossed HT 68's JU as a logogram, and its two copies of ZA Wc 2 re-asserted the contested MI). Joins take the site's gloss of the pair: KH 85 '*304-CYP' (as at KH 13), HT 24a 'KI-MA-RU' (the baseline token's gloss); a word joined across a corner keeps its first part's (PK Za 16 PU₂, PK Za 11 'from Dikte'); fragments written apart take the site's glosses of the parts. This supersedes R729's NOTES 'translatedWords' and the translatedWords clauses of its 'erasures' and 'ZAWc2', and R730's NOTES 'translatedWords' and the closing clause of its 'step A'. No script run on the current corpus names the field (R730's adoption census)
+NOTE R709 part A (R731): R730's NOTES['R709 part A'] said that HT 62+73, HT 79+83 and HT W 231c have no Younger file; they do (HT62[+]73.html, HT79[+]83.html, HT154N.html). At HT 73.2 both editions print a divider where step A wrote [?] (GORILA I 117's dot and tick; Younger's unbracketed bullet set apart): step G3 undoes it, as R730 undid HT 27b and HT 140. At HT W 231c Younger, its only edition (GORILA does not include it: GORILA V 87's concordance has HT 162-1000 vacant, and its Haghia Triada series ends with HT (?) Wc 3022 on V 104), prints ']•[', a bullet between breaks attached to no word, where every field of the record has a divider: step G3 undoes it too (the lead's ruling in R731), and the record equals the baseline again; a bare bullet in Younger can also be an unread sign. HT 79+83's TU-[?] stays: Younger ']TU-[•] 3' and GORILA I 127 ']TU-[·] 3' attach the lost sign to TU. Step A also missed five dividers that render a lost sign or a lost element: four of them (HT 29, PH 1a, HT 62+73.3, HT 93a) because step A reads parsedInscription only, where the lacunae around the divider are incomplete; PH(?)31a's divider opens a line, so neither glyph string has LACUNA DIVIDER LACUNA. Step G3 writes them (R731-04). Two of its compositions lost a [?] (IO Za 11, PL Zf 1; R731-12). R709 and step A stay as they are (pinned)
+NOTE HT 24a: since R731 the layer writes KI and the MA+RU monogram as one token, KI+*559 (GORILA V's A 546; the user's decision of 2026-10-18), glossed 'KI-MA-RU'. R729's NOTES['HT24a'] (KI kept apart) and its GORILA_NUMBERS['HT24a'], R729's NOTES['MA+RU labels'] where it lists HT 24a's glosses, and R730's NOTES['HT 24a'] are superseded; R731's GORILA_NUMBERS give the indices on the new layer. The three dividers only GORILA prints stay R730's open variant (after tokens 0, 14 and 17 now)
+NOTE KH 103, PE Ws, PE Wy 5: all three records are post-GORILA, and their first editions are not held locally: R731-09 writes the stored glyphs' labels joined by '+' (OLE+JA, OLE+TA, GRA+TI+E, OLE+*307), as a logogram with an adjunct, and records SigLA's A548 (KH 103) and Younger's spacing (PE Ws) as open variants
+NOTE underdots: the layer encodes no underdots. GORILA's underdotted readings that R731 adopts or records carry no mark: adopted, PK Za 16's PU₂ and JA, HT 24a's KI, HT 128a's divider (an underdotted stroke in GORILA I 221's tabular copy); recorded as open variants, PK Za 11's DA, HT 43's 6, KH 103's A 548 and HT 34's hyphen between SI and I+[?] (GORILA V 191 and 208)
+NOTE superseded: R731's notes supersede, where R731 changes what they describe: R730's NOTES 'leads', 'complex signs', 'step H', 'translatedWords', 'R709 part A', 'HT 24a', the closing translatedWords clause of 'step A', and 'step A' for HT W 231c and HT 73.2, where step G3 undoes step A; R729's NOTES 'HT24a', 'MA+RU labels' (HT 24a's glosses), 'translatedWords' and the translatedWords clauses of 'erasures' and 'ZAWc2'; R729's GORILA_NUMBERS['HT24a']. The R729 and R730 modules stay pinned and unedited; R729's and R730's errata modules read R710's build() and must not be re-run after R731
+NOTE leads: not R731's (no text change): IO Za 11's missing leading ']' (its glyph starts with a lacuna and Younger prints ']-NA-', but step H skips tokens that already carry [?]) and Younger's three lost signs after DA-DA (the token writes one); PL Zf 1's first lost sign, shown twice after R731-12 (the bare lacuna token 12 and the [?] of [?]-I-[?]): the site writes a lost sign as LACUNA DIVIDER LACUNA, and where a lacuna is its own token step A's [?] stands beside it, in twelve records of the layer (HT 72, HT 95b, HT 128b, KH 91, KN 22c, KN Wc 43, KN Za 18, PK Za 11, PL Zf 1, TY 3a, ZA 9, ZA 22), so no fix within one record is clean (a fields round); HT Zd 155, 156 and 157's I-shaped sign, which GORILA V 80 calls perhaps punctuation ('I p.-ê. (signe de) ponctuation'; for HT Zd 156 '[ et T p.-ê. signes de ponctuation'), which bears on the *319 lead and on step C's *904 -> *319 relabels there (GORILA V 180 also indexes NE at HT Zd 156); HT Zd 157+156's *319 at tokens 1 and 4, where Younger and the record's own transcription read NE (GORILA IV 132-135), with Younger's word-final -*319 and the unread stroke before the initial divider; TL Za 1 token 8's SI (GORILA SI[ underdotted, Younger [SI); PR Za 1 token 4's *802, which GORILA IV 48 and Younger read RA; HT 49a.6's *370, where GORILA V 72 and Younger read a lost sign; Younger's OVISf and CAPm against *22F and *21M (7 records); TY 2's *309 complex-sign readings; ARKH 4a's A-[ ]-JU, a gap of unknown length (GORILA III 13) where step A writes one [?]; THE Zb 13's [[•-•-04]] (the first edition's two signs and TE, erased by the distortion; Karnava and Nikolakopoulou 2005) against the layer's live TE; KH 99's erased last sign; KAM Zb 1's 'NU-RO • - • - •' and SY Za 3's [•] TE (post-GORILA, Younger alone); glyph-string-only errors for a fields round (HT 115b's transcription '~|~', HT 61's extra transcription line, HT 28b b.1-2's divider placement, PK Za 12's parsedInscription numeral 1 and its transcription's RU for SI, the KH 13 and KH 85 transcriptions without A303, KH 83's A650 in the transcription); the dividers that only GORILA's normalised copies print and GORILA V's sign groups across lines, not censused; the 'PK Zb ?' record, which conflates two documents, and SAM Wa 1, a Hieroglyphic seal impression split as JA-SA | SA-RA (records hygiene). The reader-movement claims of the step H investigation (R558, R533, R459, R397, R712's sources, R713's R476 and R479) rest on a function-level census and are settled by the adoption's re-runs

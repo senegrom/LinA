@@ -31,21 +31,24 @@ def norm(t: str) -> str:
 def gold_tokens(doc: str, data: dict | None = None):
     """Gold signs, numerals and words of a document. Damage written into a syllabic token (']KU-RO', 'KU-RO[',
     'PI-[?]-SE', as in R710's current corpus) keeps the token's legible signs as gold signs, but the token no longer
-    counts as a word to be read exactly; '[?]' is an illegible sign and is not scored."""
+    counts as a word to be read exactly; '[?]' is an illegible sign and is not scored. Since R731 a restoration edge
+    can stand inside a token (IO Za 2's 'JA-SA-SA-RA[-ME', TL Za 1's 'I-PI-]NA-MA'), and '[-]' is a damaged space between
+    two read signs (ZA 11a's 'DI-DI-KO-RA-ME[-]TA2'): a leading ']' and a trailing '[' are stripped on each part, so these
+    tokens keep the signs they kept as '[?]' forms and count as damaged words."""
     data = data or corpus()
     signs, nums, words = [], [], []
     for t in data[doc].get("transliteratedWords") or []:
         if t in ("\n", DIVIDER) or LACUNA in t:
             continue
         t2 = norm(t)
-        core = t2[1:] if t2.startswith("]") else t2
-        core = core[:-1] if core.endswith("[") else core
-        damaged = core != t2 or "[?]" in core
-        parts = core.split("-")
+        parts = t2.replace("[-]", "-").split("-")
+        parts = [p[1:] if p.startswith("]") else p for p in parts]
+        parts = [p[:-1] if p.endswith("[") else p for p in parts]
+        damaged = "[" in t2 or "]" in t2
         if all(SIGN.match(p) or p == "[?]" for p in parts) and any(SIGN.match(p) for p in parts):
             signs += [p for p in parts if p != "[?]"]
             if len(parts) >= 2 and not damaged:
-                words.append(core)
+                words.append("-".join(parts))
         elif t2.isdigit():
             nums.append(int(t2))
     return signs, nums, words
