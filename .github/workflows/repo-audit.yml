@@ -52,9 +52,3 @@ jobs:
         # --strict: any audit warning fails the build (0 warnings since b4b71a5;
         # explained archive exceptions live in PAIRING_EXCEPTIONS).
         run: python tools/repo_audit.py --no-links --strict
-      - name: Files the tests rewrote
-        if: ${{ !cancelled() }}
-        run: |
-          git status --porcelain
-          git diff --stat
-          git diff -U0 -- reports/r668 reports/r669 | head -n 160

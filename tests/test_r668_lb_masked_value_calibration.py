@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import contextlib
 import importlib.util
 import json
 import sys
@@ -14,6 +15,18 @@ assert _spec and _spec.loader
 r668 = importlib.util.module_from_spec(_spec)
 sys.modules[_spec.name] = r668
 _spec.loader.exec_module(r668)
+
+
+@contextlib.contextmanager
+def committed_outputs_kept(*paths: Path):
+    """main() rewrites the round's committed outputs in place. Put their committed bytes back afterwards: the report
+    records its inputs' relative paths with the platform's separator, and R669 and R684 pin the committed bytes."""
+    saved = {path: path.read_bytes() for path in paths if path.exists()}
+    try:
+        yield
+    finally:
+        for path, data in saved.items():
+            path.write_bytes(data)
 
 
 class R668LinearBCalibrationTests(unittest.TestCase):
@@ -90,8 +103,9 @@ class R668LinearBCalibrationTests(unittest.TestCase):
         self.assertEqual(set(discovery_1) | set(validation_1), set(words))
 
     def test_full_deterministic_run_and_claim_firewall(self) -> None:
-        r668.main()
-        payload = json.loads(r668.OUT_JSON.read_text(encoding="utf-8"))
+        with committed_outputs_kept(r668.OUT_TEXT, r668.OUT_JSON, r668.OUT_TSV):
+            r668.main()
+            payload = json.loads(r668.OUT_JSON.read_text(encoding="utf-8"))
         self.assertEqual(payload["eligibility"]["n_candidate_values"], 61)
         self.assertEqual(len(payload["eligibility"]["development_values"]), 21)
         self.assertEqual(len(payload["eligibility"]["test_values"]), 40)
