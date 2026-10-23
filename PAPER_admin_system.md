@@ -6,13 +6,17 @@
 
 *Source-critical correction (R679–R682).* Historical language below that calls the R630 HT119 result or R640 Zolden convergence “independent” is superseded. R630 imported a compiled GORILA-errata report; no printed edition witness was directly inspected in-repo. Zolden derives from SigLA, GORILA/lineara.xyz, Younger, and related computational inputs, so R640 is dependent-source computational convergence, not independent epigraphic replication. R682 is the typed provenance overlay (`docs/R682_TYPED_ONOMASTIC_EVIDENCE.md`), validated by its closed schema (`docs/schemas/r682_semantic_frame_v3_onomastic.schema.json`) over the R681 v3 base. The current translation-facing interface is R684, which overlays R682 directly (`docs/R684_TYPED_OPAQUE_FRONTIER.md`, closed schema `docs/schemas/r684_semantic_frame_v3_frontier.schema.json`).
 
-*Rechecked September 2026 (R712, R713).* R712 reran this paper's source rounds on the current corpus (R710: every adopted correction applied, including 607 tokens whose glyph-recorded damage is now explicit), and R713 recorded what the round inventory found wrong. Wrong statements are corrected in place below. Numbers that were right for the uncorrected baseline but move on the current corpus:
-- **coverage v3:** word types 8.9% read / 66.2% function / 24.9% opaque (was 6.5 / 74.8 / 18.7); lexical tokens 19.1 / 67.7 / 13.2 (was 15.9 / 68.1 / 16.0);
-- **formula, names and numbers:** 94.3% (was 95.5%);
-- **open-and-opaque residue:** 215 tokens = 4.62% (was 210 = 3.99%); the 84.5% / 94.0% ceiling has not been recomputed;
-- **commodity-basket modularity:** Q = 0.15 (was 0.21 [0.04–0.47]), still FRAGILE / WIDE; the point value moves with the corrections (0.13 on R730's layer, 0.15 on R731's) (R712, C09);
+*Rechecked September 2026 (R712, R713).* R712 reran this paper's source rounds on the current corpus (R710: every adopted correction applied, including 615 tokens whose glyph-recorded damage is now explicit), and R713 recorded what the round inventory found wrong. Wrong statements are corrected in place below. Numbers that were right for the uncorrected baseline but move on the current corpus:
+- **coverage v3:** word types 9.0% read / 66.3% function / 24.7% opaque (was 6.5 / 74.8 / 18.7); lexical tokens 19.0 / 67.9 / 13.1 (was 15.9 / 68.1 / 16.0);
+- **formula, names and numbers:** 94.5% (was 95.5%);
+- **open-and-opaque residue:** 220 tokens = 4.73% (was 210 = 3.99%); the 84.5% / 94.0% ceiling has not been recomputed;
+- **commodity-basket modularity:** Q = 0.15 (was 0.21 [0.04–0.47]), still FRAGILE / WIDE; the point value moves with the corrections (0.13 on R730's layer, 0.15 on R731's and R732's) (R712, C09);
 - **KU-RO closure:** 15/25 = 60% (was 16/26 = 61.5%; HT 127b's total counts an erased entry, R715/R716), 40% exactly;
-- **held-out template prediction:** 99.1% (was 99.3%).
+- **entry-template order-consistency:** C = 0.994, resampling lower bound 0.988 (was 0.992 [0.984–0.998]) (R712, C01, C07);
+- **held-out template prediction:** 99.1% (was 99.3%);
+- **diachronic axis:** place χ² 144 against time χ² 23, time permutation p 0.099 (was ≈ 148, ≈ 20 and 0.16; 144.5, 21.85 and 0.124 on R731's layer), still flat; R732's step (p 0.124 → 0.099) comes from HT 38's sheep sign, now written QI, which R458's commodity list does not name, and a post-hoc test layer that writes it OVIS gives R731's values (R712, C16; R732);
+- **entry ordering (§9.6):** on R732's layer R525 calls the commodity contiguity undetermined and the personnel / commodity blocking rejected, so its recheck fails as registered (R712, C22); R732's post-hoc decomposition traces both calls to the layer's notation meeting R525's parser in two records, not to new evidence about entry order;
+- **the \*309 family (§9.9):** its "syllabic tails" are the baseline's hyphenated tokens on TY 2, a form neither edition prints (Younger reads each sign group and its 309 sign as one ligature, e.g. \*309a+JU-KI, kept as an open variant; GORILA V sets them apart); since R732 the current corpus writes TY 2 as GORILA V does (sign group, \*309 logogram, numeral), and R564's code no longer runs on it (R712, C28).
 
 Most of the negative-space nulls were never positive-controlled and should be read as "not detected" (`reports/r712/null_controls.tsv`). The current synopsis is `STATE.md` / `FINDINGS.md`.
 

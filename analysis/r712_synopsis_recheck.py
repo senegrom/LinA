@@ -387,6 +387,12 @@ def run_batch(jobs: list[tuple]) -> dict:
     return done
 
 
+def rel_error(err: str | None) -> str:
+    """A run's traceback with the checkout's absolute path cut off before analysis/ or tools/, so that the report does
+    not depend on where the repository lives."""
+    return re.sub(r'File "[^"]*?[\\/](analysis|tools)[\\/]', r'File "\1/', err or "")
+
+
 def results_text(run: dict | None, script: str) -> str | None:
     if not run:
         return None
@@ -596,8 +602,8 @@ def main() -> dict:
             for s in ready:
                 cur_runs[s] = got[(s, "current")]
                 remaining.remove(s)
-        runs_meta = {s: {"baseline_error": (base_runs[(s, "baseline")].get("error") or "")[-600:],
-                         "current_error": (cur_runs[s].get("error") or "")[-600:],
+        runs_meta = {s: {"baseline_error": rel_error(base_runs[(s, "baseline")].get("error"))[-600:],
+                         "current_error": rel_error(cur_runs[s].get("error"))[-600:],
                          "reads_source_rounds": deps[s], "reads_other_committed_outputs": foreign[s]} for s in sources}
         diag = post_hoc({s: {"baseline_dir": base_runs[(s, "baseline")]["dir"], "current_dir": cur_runs[s]["dir"]}
                          for s in sources})
@@ -605,7 +611,7 @@ def main() -> dict:
         for c in CLAIMS:
             committed_text = (ROOT / "analysis" / f"{c['source']}_results.txt").read_text(encoding="utf-8", errors="replace")
             b_run, c_run = base_runs[(c["source"], "baseline")], cur_runs[c["source"]]
-            errs = [e for e in (b_run.get("error"), c_run.get("error")) if e]
+            errs = [rel_error(e) for e in (b_run.get("error"), c_run.get("error")) if e]
             rows.append(evaluate(c, values(c, committed_text), values(c, results_text(b_run, c["source"])),
                                  values(c, results_text(c_run, c["source"])) if not c_run.get("error") else None,
                                  [e[-300:] for e in errs]))
@@ -667,10 +673,11 @@ def main() -> dict:
           f"{d3['verdict_baseline_rerun']} on the baseline rerun and {d3['verdict_current']} on the current corpus")
     d4 = diag.get("D4_r564", {})
     if d4:
+        current = (f"r564's parser reads them as signs, and its verdict becomes: '{d4['current_verdict']}'"
+                   if d4["current_verdict"] is not None else "and r564 does not run on it (C28's run error)")
         w(f"  D4 r564: {d4['entries_with_glyph_damage']} of the {d4['entries_on_TY2']} *309 entries on TY2 carry glyph "
-          f"damage; on the current corpus the damage marks enter the transliteration, r564's parser reads them as signs, "
-          f"and its verdict becomes: '{d4['current_verdict']}'. The verdict rests on one tablet whose *309 entries are "
-          f"mostly damaged and cannot be rechecked by its own code.")
+          f"damage; on the current corpus the damage marks enter the transliteration, {current}. The verdict rests on "
+          f"one tablet whose *309 entries are mostly damaged and cannot be rechecked by its own code.")
     d5 = diag.get("D5_lexical_universe", {})
     if d5 and d5.get("current"):
         b, c = d5["baseline"], d5["current"]

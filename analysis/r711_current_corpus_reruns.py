@@ -48,6 +48,7 @@ import hashlib
 import importlib.util
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -113,6 +114,12 @@ def fingerprint() -> str:
         parts.append(text_sha(p))
     parts += [f"harness={HARNESS}", json.dumps(r709.DEPENDS, sort_keys=True)]
     return hashlib.sha256("|".join(parts).encode("utf-8")).hexdigest()
+
+
+def rel_error(err: str) -> str:
+    """A run's traceback with the checkout's absolute path cut off before analysis/ or tools/, so that the report does
+    not depend on where the repository lives (R732)."""
+    return re.sub(r'File "[^"]*?[\\/](analysis|tools)[\\/]', r'File "\1/', err)
 
 
 def run_jobs(jobs: list[tuple], tmp: Path, paths: dict) -> dict:
@@ -217,7 +224,7 @@ def build_rows(done: dict) -> list[dict]:
         else:
             mismatches = r709.deep_diff(raw[0]["result"], pub)
             reproduced = not mismatches
-        run_fail = {s: c["error"][-600:] for s, c in zip(seeds, cur) if "error" in c}
+        run_fail = {s: rel_error(c["error"])[-600:] for s, c in zip(seeds, cur) if "error" in c}
         changed = [s for s, r, c in zip(seeds, raw, cur) if "error" not in r and "error" not in c
                    and r["labels"] != c["labels"]]
         ok0 = "error" not in raw[0] and "error" not in cur[0]
@@ -332,6 +339,8 @@ def main() -> dict:
     if carried:
         w(f"  inputs unchanged (fingerprint {fp[:16]}...): the committed rows are carried forward")
         rows = prev["rows"]
+        for r in rows:                          # rows committed before R732 still hold the checkout's absolute path
+            r["run_fail"] = {s: rel_error(e) for s, e in r["run_fail"].items()}
     else:
         rows = build_rows(execute())
     repro_bad = [r["round"] for r in rows if not r["reproduced"]]

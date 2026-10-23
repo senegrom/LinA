@@ -15,7 +15,7 @@ HAZARDS  scripts that write a hand-maintained document: update_findings.py -> FI
 MENTIONS 2 of 837 DISCARD paths are named in a current document or an analysis note (to be edited if the discard runs)
          (nothing is removed by this round)
 
-CORRECTED 21 classified rounds carry R712 / R713 corrections; CURRENT -> QUALIFIED: R433, R450, R476, R479, R480, R564, R572
+CORRECTED 22 classified rounds carry R712 / R713 corrections; CURRENT -> QUALIFIED: R433, R450, R476, R479, R480, R525, R564, R572
 
 THE IMPORTANT PRE-R687 RESULTS THAT HOLD: 136 rounds (CURRENT / QUALIFIED, HIGH / MEDIUM) in reports/r714/current_results.tsv; HIGH ones ('*' = corrected by R712 / R713):
   R377  QUALIFIED Of R348's 9 positional-bias suffix candidates only -TE (R338 allative) is a unified grammatical morpheme; the others are phonotactic/polysemous or register-bound endings,
@@ -26,7 +26,7 @@ THE IMPORTANT PRE-R687 RESULTS THAT HOLD: 136 rounds (CURRENT / QUALIFIED, HIGH 
   R448  CURRENT   Oil is the secondary staple: OLE 735 units in 108 entries and OLIV 331 units in 27 entries, about 10x below grain at HT (447 vs ~4,598 units), with no recorded olive-to-o
   R450* QUALIFIED Linear A has two opposed sealing systems: the Khania Wc roundels (101) are single-sign commodity/object labels (81% logograms, no PNs, no written numerals = WHAT), the HT
   R457  CURRENT   Cyperus (CYP) is a small high-value aromatic register: 153.5 units in 63 entries in small fractional amounts, Khania-enriched by incidence (4.64x), heading its own aromat
-  R458  CURRENT   No diachronic drift survives rarefaction/permutation: the commodity mix is flat (perm p=0.16) and resolves to place (HT-vs-KH chi2≈148 vs early-vs-late ≈20); openers, clo
+  R458* CURRENT   No diachronic drift survives rarefaction/permutation: the commodity mix is flat (perm p=0.16) and resolves to place (HT-vs-KH chi2≈148 vs early-vs-late ≈20); openers, clo
   R459  CURRENT   KU-RO = Σ(entries) closes on 16/26 = 61.5% of undamaged testable sections (structural read; 12/24 = 50.0% strict-local), robust to fraction policy; PO-TO-KU-RO nests subt
   R462  CURRENT   The libation formula follows one canonical slot order (A-TA-I-*301-WA-JA < toponym < deity < U-NA-KA-NA-SI < I-PI-NA-MA < SI-RU-TE) with order-consistency C = 1.0 (77/77 
   R463  CURRENT   Within-word adjacent mutual information sits +0.60 bits above a frequency-matched positional-shuffle null (z=+37, Miller-Madow corrected): a genuine sequential/phonotacti
@@ -57,7 +57,7 @@ THE IMPORTANT PRE-R687 RESULTS THAT HOLD: 136 rounds (CURRENT / QUALIFIED, HIGH 
   R520* CURRENT   No traceable cross-document transaction flow: same party + same commodity linkage gives 5 matches vs null 2.4 (p=0.09), mostly recto/verso of one tablet; names are site-f
   R522  CURRENT   Linear A records no calendar or dating apparatus: 0 me-no-shaped tokens, no month-list or 'month N' frame; the date-slot null surfaces only the libation head (11/11 docum
   R524  CURRENT   The syllabary is pan-Cretan: all sites draw on one inventory; 2 of 59 syllabograms are single-site but neither beats a sampling null, repertoire sizes follow sample depth
-  R525  CURRENT   No within-tablet entry sort: quantity-sort rejected (monotonicity 0.73 vs null 0.70, a negligible +0.04), roster order undetermined (a stable set, not an order); only lay
+  R525* QUALIFIED No within-tablet entry sort: quantity-sort rejected (monotonicity 0.73 vs null 0.70, a negligible +0.04), roster order undetermined (a stable set, not an order); only lay
   R528  CURRENT   There is no vowel harmony: identity and class indices are null under all three nulls. Identical-onset adjacent syllables show an OCP-like deficit (0.051 vs 0.078, p ≈ 0.0
   R532  CURRENT   No grammatical-number agreement: after tablet/genre and distant-numeral controls no word-form family covaries with numeral class (BH-corrected), while the machinery's pos
   R533  CURRENT   Across the HT archive the operators form magnitude tiers (medians KI-RO 1 < entries 4 ≲ SA-RA2 10 ≪ KU-RO 87; KI-RO vs KU-RO p = 0.0002), not a reconciling flow system: 0
@@ -72,7 +72,7 @@ THE IMPORTANT PRE-R687 RESULTS THAT HOLD: 136 rounds (CURRENT / QUALIFIED, HIGH 
   R555  CURRENT   Khania tablets and roundels are parallel systems, not a receipt→ledger pipeline (vocabulary J=0.0165, instrument-permutation p=0.0005, below both split-half baselines); K
   R557  CURRENT   Libation dedicant-slot name candidates rarely recur in the ledgers (2 exact matches among 79 types vs 15.6 expected under a same-stock split-half, but at the HT-vs-others
   R558  CURRENT   The KI-RO arrears population (16 occurrences on 12 documents) shows no cross-document tracking of individuals. Repeat debtors sit at the hub-recurrence rewiring baseline 
-  R559* CURRENT   95.5% of everything written is formula, names and numbers; the open-and-opaque residue it defines (frequency < 3, no repeated n-gram, no known structure, opaque) was 228 
+  R559  CURRENT   95.5% of everything written is formula, names and numbers; the open-and-opaque residue it defines (frequency < 3, no repeated n-gram, no known structure, opaque) was 228 
   R562  CURRENT   The off-island corpus (46 records, 12 sites; 2.7% of the corpus) is a pan-Aegean extension of the platform at trace scale (syllabary, entry template, fractions, divider a
   R564* QUALIFIED The *309 family on TY2 is a muster-paradigm category head — a roster-category column with a closed subcategory-tail grammar over integer-only large tallies — with all fiv
   R565  CURRENT   The *815 family on HT31 is a quantified vessel-ideogram-class head group (U+106A2 vessel-block anchor; line-initial heads with integer tallies 10/400/300/3000, not a summ

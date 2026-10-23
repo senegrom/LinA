@@ -12,10 +12,10 @@ visualisations, and git history. Do not mass-renumber or move them.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r731`
+- 2026 reevaluation programme: `r687`–`r732`
   ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)), with
-  `r722` unused and two scripts each under `r728`, `r729`, `r730` and `r731` (the errata
-  data and the adoption re-runs).
+  `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731` and `r732` (the
+  errata data and the adoption re-runs).
 
 The filename gap is intentional. A substantive correction belongs in a new
 round that cites the old one; cosmetic rewrites of historical scripts destroy
@@ -369,7 +369,8 @@ writes restored signs with edge brackets (`JA-SA-SA-RA[-ME`, `I-PI-]NA-MA`); it 
 withheld, 10 on tokens G3 removes or rewrites, 8 new on the tokens it splits or joins).
 Recorded, not applied: 28 open variants in 26 records, a flag on KN Zg 57a and notes on three of R730's variants.
 build(with_r731=False) rebuilds R730's layer byte for byte. `r731_current_corpus_adoption.py` re-runs everything
-that reads the current corpus. One current-corpus label moves: R699 goes from INDETERMINATE to NO_GEOGRAPHIC_GRADIENT.
+that reads the current corpus. One current-corpus label moves: R699 goes from INDETERMINATE to NO_GEOGRAPHIC_GRADIENT
+(and back to INDETERMINATE on R732's layer, below).
 Its observed difference barely moves (+0.0829 → +0.0833), and its seeded permutation p, 0.218 (0.192 on R730's
 layer), crosses the rule's 0.20 line; both labels say that no gradient is supported, and since R699 has no positive
 control, the new label does not show that a gradient is absent (R688's rule). R711's verdict stays
@@ -388,6 +389,37 @@ from 144). No held-out document's gold moves, so the sign reader's scores do not
 now strips per-part brackets, so the restoration forms keep their gold signs. R729's and R730's errata modules read
 R710's default build() and must not be re-run after R731; R730's adoption script stops with a message if run again, as
 R716's, R728's and R729's do.
+
+R732 takes up the leads R731 left open and the two censuses it did not do (GORILA's normalised copies, divider by
+divider, and GORILA V's sign groups across lines), with the user's decisions Q1–Q6 of 2026-10-21.
+`r732_fields_round_errata.py` holds the outcome as data, in R731's format: each edit names the tokens it expects, each
+record names the steps applied before it, and glyph strings change by named fragments. R710 gains step G4 and a revised
+step H behind build(with_r732). Step G4 makes 200 corrections in 87 records: readings both editions print against the
+record's sign (HT Zd 157+156's NE and word-final `*319`, TL Za 1's SI, HT 17's `*164` and 38, ZA 22's 7), 19 sheep and
+goat logograms in 15 records and THE tab.4's two signs, lost signs both editions print (HT 115b, HT 62, KN Za 18, KN Za
+19, HT 49a, HT 6b, TY 2), signs and sign groups set apart (KN Zc 6, HT 96a, PH(?)31b, KH 97a, THE Zb 13), line breaks
+and erasures, text no source has, glyph-string errors in 17 records, RA and TE for A802 and A800, the lost-sign rule
+(one `[?]` per lost sign where the editions agree on the count; bracket-only lacuna tokens join their `[?]` token),
+parsedInscription following the layer, KAM Zb 1, SY Zb 7 and HT Zb 162 as Younger writes them, TY 2 in GORILA V's
+structure (sign group | `*309` | numeral), and SAM Wa 1's Hieroglyphic seal impression and PH 28b's graffito out of the
+token lists. R732's step H adds edge marks to tokens whose only mark is a lost sign's `[?]` (10 rows, e.g.
+`]NE-[?]-KI`, `]PI-[?]-SE[`); it writes 615 rows instead of 607. Recorded, not applied: 33 open variants in 22 records,
+two R654 variants resolved (HT 10a, HT 17), flags on nine records and a note on KH 7a's R730 variant.
+build(with_r732=False) rebuilds R731's layer byte for byte. `r732_current_corpus_adoption.py` re-runs everything that
+reads the current corpus. R699's label goes back to INDETERMINATE (p 0.151; 0.218 on R731's layer), and R711's verdict
+stays CURRENT_CORPUS_RUN_FAIL (R703). R712 stays SYNOPSIS_REVISED, but C22 (R525's entry ordering) now fails as
+registered, so R714 lists R525 as qualified; C16 (R458's diachronic axis) holds with a moved value, C15 (the formula
+share, 94.5%) holds again, and R564 (C28) no longer runs. A post-hoc decomposition (one test layer per G4 record, read
+with the rounds' own functions) shows that C22's and C16's moves are R732's notation meeting legacy parsers, not new
+evidence: R525 sees damage only in the lacuna glyph, so joining HT 128b's lacuna token into `RU-[?]-[?]` lets it count
+a line with two lost signs, and HT 38's corrected sheep sign is written QI, which neither R525's nor R458's commodity
+lexicon names (they list OVIS); with QI written OVIS, R458 returns its earlier values. HT 6b's `MA-RI-[?]-I` alone
+carries R699's label (without it p is 0.205, on the 0.20 line within Monte Carlo error), and C15's status moves with
+the edge marks, not with G4. The KU-RO rounds keep every tracked value. R727, run again on the new layer outside its
+registered outputs, keeps both verdicts; its repository benchmark loses four pairs (139, from 143), each attested only
+in one record G4 corrects. The sign reader's scores do not move. R729's, R730's and R731's errata modules read R710's
+default build() and must not be re-run after R732; R731's adoption script stops with a message if run again, as
+R716's, R728's, R729's and R730's do.
 
 ## Cretan Hieroglyphic legacy guard
 

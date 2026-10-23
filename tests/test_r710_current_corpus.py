@@ -48,7 +48,7 @@ class R710CurrentCorpus(unittest.TestCase):
         modules = {"r654_module": "r654_consensus_translation_data.py", "r709_module": "r709_plate_collation_errata.py",
                    "r715_module": "r715_reader_collation_errata.py", "r728_module": "r728_pr14_errata.py",
                    "r729_module": "r729_open_items_errata.py", "r730_module": "r730_complex_signs_errata.py",
-                   "r731_module": "r731_open_leads_errata.py"}
+                   "r731_module": "r731_open_leads_errata.py", "r732_module": "r732_fields_round_errata.py"}
         for key, rel in modules.items():                    # pinned as LF text: the same on any checkout
             self.assertEqual(self.manifest["inputs"][key], self.mod.text_sha256(ROOT / "analysis" / rel), key)
 
@@ -145,8 +145,9 @@ class R710CurrentCorpus(unittest.TestCase):
 
     def test_steps_t_g3_and_r731_h(self):
         """R731: the layer without it is R730's (7693d51e..., change log ed33d523...); the text moves in exactly step T's
-        and G3's records and the records whose step H rows change; T's, G3's and H's rows are the manifest's; every
-        record's three token lists are in step; R731 needs step G2."""
+        and G3's records and the records whose step H rows change (on R731's layer, build(with_r732=False)); T's and
+        G3's rows are the manifest's, and R731's H rows are the manifest's as R731 left it (reports/r732/before_r732.json);
+        every record's three token lists are in step; R731 needs step G2."""
         _, before, before_log, *_ = self.mod.build(with_r731=False)
         text = json.dumps(before, ensure_ascii=False, indent=0) + "\n"
         self.assertEqual(hashlib.sha256(text.encode("utf-8")).hexdigest(),
@@ -155,13 +156,17 @@ class R710CurrentCorpus(unittest.TestCase):
             "\t".join(str(x).replace("\t", " ").replace("\n", "\\n") for x in row) + "\n" for row in before_log.rows)
         self.assertEqual(hashlib.sha256(log.encode("utf-8")).hexdigest(),
                          "ed33d52317d1b25adf60de1da0fb9194f5c45825aee3650690e7f1820174450f")
+        _, r731_layer, r731_log, *_ = self.mod.build(with_r732=False)               # R731's layer (R732 came later)
         r731 = self.mod.r731
-        moved = {r for r in self.built if {k: v for k, v in self.built[r].items() if k != "r710"}
+        moved = {r for r in r731_layer if {k: v for k, v in r731_layer[r].items() if k != "r710"}
                  != {k: v for k, v in before[r].items() if k != "r710"}}
         hrows = lambda lg, rid: sorted((r[3], r[5]) for r in lg.rows if r[0] == rid and r[1] == "H")  # noqa: E731
-        h_moved = {r for r in self.built if hrows(self.log, r) != hrows(before_log, r)}
+        h_moved = {r for r in r731_layer if hrows(r731_log, r) != hrows(before_log, r)}
         self.assertEqual(moved, set(r731.GLOSSES) | set(r731.TEXT) | h_moved)
+        prev = json.loads((ROOT / "reports" / "r732" / "before_r732.json").read_text(encoding="utf-8"))["layer"]
         for step in ("T", "G3", "H"):
+            self.assertEqual(len([r for r in r731_log.rows if r[1] == step]), prev["corrections"][step], step)
+        for step in ("T", "G3"):
             self.assertEqual(len([r for r in self.log.rows if r[1] == step]), self.manifest["corrections"][step], step)
         self.assertIn("r731_module", self.manifest["inputs"])
         self.assertEqual([rid for rid, rec in self.committed.items() if not r731.in_step(rec)], [])
@@ -173,11 +178,51 @@ class R710CurrentCorpus(unittest.TestCase):
         self.assertEqual(tw("HT24a")[1], "KI+*559")                     # G3: A 546 as one token
         self.assertEqual(tw("PKZa11")[2], "A-DI-KI-TE-TE-[?]-[?]-RE")    # G3: one [?] per lost sign
         self.assertEqual(tw("IOZa2")[4], "JA-SA-SA-RA[-ME")              # H: a restoration edge
-        self.assertEqual(tw("TY3a")[60], "KI+[ ]")
+        self.assertEqual(r731_layer["TY3a"]["transliteratedWords"][60], "KI+[ ]")   # (R732's G4 moves it to 59)
         self.assertIn("OLE", tw("TY3a"))                                # H: logograms are no longer bracketed
-        self.assertEqual(len(self.log.held), 107)
+        self.assertEqual(len(r731_log.held), 107)
         with self.assertRaises(ValueError):                            # R731 is defined on top of G2
             self.mod.build(with_r730=False, with_r731=True)
+
+    def test_step_g4_and_r732_edge_marks(self):
+        """R732: the layer without it is R731's (6b7bdb99..., change log b2087d63...); the text moves in exactly step G4's
+        records and the records whose step H rows change, and the step H rows that move outside G4's records are the
+        edge marks; G4's and H's rows are the manifest's; every record's three token lists are in step; R732 needs
+        R731."""
+        _, before, before_log, *_ = self.mod.build(with_r732=False)
+        text = json.dumps(before, ensure_ascii=False, indent=0) + "\n"
+        self.assertEqual(hashlib.sha256(text.encode("utf-8")).hexdigest(),
+                         "6b7bdb9945bd502675b8bc248716dc3d31b56ff3d7b7219ec6128b179691c22e")
+        log = "record\tcorrection\tkind\tlocus\tbefore\tafter\tref\n" + "".join(
+            "\t".join(str(x).replace("\t", " ").replace("\n", "\\n") for x in row) + "\n" for row in before_log.rows)
+        self.assertEqual(hashlib.sha256(log.encode("utf-8")).hexdigest(),
+                         "b2087d6399e141974f50b157c722c4a637fecd464ad38cad7a75d1d1076dc165")
+        r732 = self.mod.r732
+        moved = {r for r in self.built if {k: v for k, v in self.built[r].items() if k != "r710"}
+                 != {k: v for k, v in before[r].items() if k != "r710"}}
+        hrows = lambda lg, rid: sorted((r[3], r[5]) for r in lg.rows if r[0] == rid and r[1] == "H")  # noqa: E731
+        h_moved = {r for r in self.built if hrows(self.log, r) != hrows(before_log, r)}
+        self.assertEqual(moved, set(r732.TEXT) | h_moved)
+        self.assertLessEqual(h_moved - set(r732.TEXT), {rid for rid, _ in r732.EDGE_ROWS})
+        edge = sorted((r[0], int(r[3].split()[1])) for r in self.log.rows if r[1] == "H" and r[6] == r732.EDGE_REF)
+        self.assertEqual(edge, sorted(r732.EDGE_ROWS))
+        for step in ("G4", "H"):
+            self.assertEqual(len([r for r in self.log.rows if r[1] == step]), self.manifest["corrections"][step], step)
+        self.assertIn("r732_module", self.manifest["inputs"])
+        self.assertEqual([rid for rid, rec in self.committed.items() if not r732.in_step(rec)], [])
+        tw = lambda rid: self.committed[rid]["transliteratedWords"]  # noqa: E731
+        tr = lambda rid: self.committed[rid]["translatedWords"]  # noqa: E731
+        self.assertEqual(tw("HTZd157+156")[1:3], ["WI-JA-SU-MA-TI-TI-*319", "]NE"])    # G4: one word, NE read
+        self.assertEqual(tr("HTZd157+156")[1], "WI-JA-SU-MA-TI-TI")
+        self.assertEqual((tw("PH(?)31b")[32], tw("THEtab.4")[0]), ("*21M", "*21M"))     # G4: OVIS, not CAP
+        self.assertEqual(tw("TY2")[32:34], ["[?]-RU-KA", "*309C"])         # G4: sign group and logogram apart
+        self.assertEqual(tw("TY3a")[23], "A-DU-[?]-[?]")                   # G4: the bracket token joined, two lost signs
+        self.assertEqual(tw("TY3a")[59], "KI+[ ]")                         # (one token earlier than on R731's layer)
+        self.assertEqual((tw("ZA4a")[6], tw("KH7a")[0]), ("]PI-[?]-SE[", "]NE-[?]-KI"))    # H: edge marks
+        self.assertEqual(self.committed["HT17"]["r710"]["resolved_variants"][0]["resolution"]["reads"], "alternative")
+        self.assertEqual(len(self.log.held), 110)
+        with self.assertRaises(ValueError):                            # R732 is defined on top of R731
+            self.mod.build(with_r731=False, with_r732=True)
 
     def test_token_and_glyph_lists_stay_aligned(self):
         for rid, rec in self.committed.items():

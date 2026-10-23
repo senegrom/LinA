@@ -117,6 +117,36 @@ class R714RoundInventory(unittest.TestCase):
         for cid in [t["id"] for t in r713["text_corrections"]] + ["X1", "X2", "X3"]:
             self.assertIn(cid, self.mod.R713_TARGETS, cid)
 
+    def test_corrections_tolerate_a_run_fail_row_without_current_values(self):
+        """R732: a source that crashes on the current corpus leaves its R712 row with no current values (R712's C28:
+        R564 on TY 2's separated *309 logograms). corrections() still classes the round as downgraded, and a moved
+        row's values are read as before (a synthetic R712 report; R713's is the committed one)."""
+        import tempfile
+        r712 = json.loads(self.mod.R712_JSON.read_text(encoding="utf-8"))
+        rows = [{"id": "C98", "source": "r998_synthetic", "status": "RUN_FAIL",
+                 "why": "the current-corpus run failed or a quantity is missing", "committed": {"label": "X"},
+                 "current": None},
+                {"id": "C99", "source": "r999_synthetic", "status": "HOLDS_MOVED",
+                 "why": "moved beyond tolerance: ['q']", "committed": {"q": 1.0, "r": 3.0}, "current": {"q": 2.0, "r": 3.0}}]
+        real = self.mod.R712_JSON
+        with tempfile.TemporaryDirectory() as td:
+            path = Path(td) / "synopsis_recheck.json"
+            path.write_text(json.dumps({"rows": rows, "post_hoc": r712["post_hoc"]}), encoding="utf-8")
+            self.mod.R712_JSON = path
+            try:
+                fixes = self.mod.corrections()
+            finally:
+                self.mod.R712_JSON = real
+        self.assertEqual(fixes[998], [("R712 C98 cannot run on the current corpus", True)])
+        self.assertEqual(fixes[999], [("R712 C99 holds; on the current corpus q 1.0 -> 2.0", False)])
+
+    def test_d4_diagnostic_when_r564_does_not_run(self):
+        """R732: R564 crashes on the current corpus, so R712's D4 records no current verdict; the text says so instead
+        of printing None."""
+        d = {"entries_with_glyph_damage": 7, "entries_on_TY2": 9, "current_verdict": None}
+        self.assertEqual(self.mod.diagnostic("D4_r564", d),
+                         "7 of 9 TY2 entries carry glyph damage; on the current corpus R564 does not run (R712 D4)")
+
 
 if __name__ == "__main__":
     unittest.main()

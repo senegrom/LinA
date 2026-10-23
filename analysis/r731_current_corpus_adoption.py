@@ -56,6 +56,9 @@ Usage: r731_current_corpus_adoption.py [--snapshot-before REV]. Sandbox and R727
 and the rescoring the sign reader's stored readings (LINA_SIGNREADER_WORK; the current default reader's work folder in
 LINA_SIGNREADER_DEFAULT, where given). Where a local input is missing, the committed values are carried forward and the
 transcript says so. Run every job at the lowest CPU priority.
+Since R732 (step G4 and R732's step H) the current corpus is no longer the layer this round produced. Both of its layers
+still rebuild byte for byte (R710 with with_r732=False, with and without R731), and its committed outputs stand; the
+round does not run again, because R711-R713 now describe the later layer.
 """
 from __future__ import annotations
 
@@ -86,6 +89,7 @@ R730_R727 = ROOT / "reports" / "r730" / "r727_on_corrected_layer.json"
 RUNS = Path(os.environ.get("LINA_R731_RUNS", ROOT / "data" / "intake" / "local" / "r731_runs"))
 PRE_R731_SHA = "7693d51ecbcfd535996cd0a454980c57cc764d3e113b0b903097ca005ff119aa"      # the layer committed at b5a7447
 PRE_R731_LOG_SHA = "ed33d52317d1b25adf60de1da0fb9194f5c45825aee3650690e7f1820174450f"  # its changelog
+POST_R731_SHA = "6b7bdb9945bd502675b8bc248716dc3d31b56ff3d7b7219ec6128b179691c22e"     # R731's layer (committed at 6503f70)
 SNAPSHOT_REV = "b5a7447"
 LA_PIN = "data/corpus_current/linear_a_current.json"
 LACUNA = "\U0001076B"
@@ -628,7 +632,10 @@ def main() -> dict:
     w("R731 -- THE LEADS R730 LEFT OPEN, ADOPTED INTO THE CURRENT CORPUS, AND WHAT MOVES")
     w("=" * 78)
     w()
-    _, after, log_after, *_ = r710.build()
+    if sha(CURRENT) != POST_R731_SHA:
+        raise SystemExit("the current corpus has moved on since R731 (R732 added step G4 and edge marks to step H): "
+                         "R731's layers rebuild with R710's build(with_r732=False), and its committed outputs stand")
+    _, after, log_after, *_ = r710.build(with_r732=False)
     _, before, log_before, *_ = r710.build(with_r731=False)
     assert layer_text(after) == CURRENT.read_text(encoding="utf-8"), "the committed layer is not R710's build"
     pre = RUNS / "linear_a_current_pre_r731.json"

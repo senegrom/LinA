@@ -68,6 +68,20 @@ What is applied (every change asserts its 'before' value):
       and PK Za 8 joined, written apart; the [?] step A's composition lost at IO Za 11 and PL Zf 1. G3 runs with G2's guards (each
       record names the earlier steps, T included, that touched it), and every G3 record ends with its three token lists
       in step.
+  G4  R731's open leads and the two censuses it did not do (analysis/r732_fields_round_errata.py, adopted by R732, the
+      user's decisions of 2026-10-21; after G3 and before H): readings both editions print against the record's sign
+      (HT Zd 157+156's NE and word-final *319, TL Za 1's SI, HT 17's *164 and 38, ZA 22's 7); the sheep and goat
+      logograms that contradict GORILA V's index and Younger (19 tokens in 15 records, THE tab.4's two); lost signs both
+      editions print that the record writes as a sign, a break or nothing (HT 115b, HT 62, KN Za 18, KN Za 19, HT 49a,
+      HT 6b); signs and sign groups the editions set apart (KN Zc 6, HT 96a, PH(?)31b, KH 97a, THE Zb 13); line breaks no
+      source prints; erased text (HT 10a, KH Wc 2123, KH 99, THE Zb 3); THE Zb 13's second 120, PS Za 2's '6', HT 111b's
+      order, KH 79's transliteration; glyph-string errors; RA and TE for A802 and A800; the lost-sign rule (bracket-only
+      lacuna tokens join their [?] token, and one [?] per lost sign where the editions agree on the count);
+      parsedInscription follows the layer where the site's string is defective or stale; three Younger-only records; TY 2
+      in GORILA V's structure (group | logogram | numeral); SAM Wa 1's Hieroglyphic seal impression and PH 28b's graffito
+      leave the token lists.
+      87 records, with G3's guards (each record names the earlier steps, T and G3 included, that touched it); every G4
+      record ends with its three token lists in step.
   H   hidden damage made explicit: a syllabic token whose glyph carries a lacuna gets the break in its transliteration
       (']' before, '[' after, '[?]' inside, as in the printed editions), so transliteration-only readers see what the
       glyph field already records. Numerals and fractions keep their glyph marks only. Since R731 (the user's decisions
@@ -76,12 +90,15 @@ What is applied (every change asserts its 'before' value):
       prints inside a broken sign group; logograms keep their damage in the glyph field only (107 of R730's rows are
       withheld, and recorded). Where the inner lacuna is the edge of an editorial restoration, the restored signs are
       written with edge brackets (IO Za 2's JA-SA-SA-RA[-ME, U-NA-KA-NA-]SI[; ZA 11a's damaged space ME[-]TA₂), and the
-      real losses keep '[?]'. Before R731 (build(with_r731=False)) the test was R710's sign test on the label, which also
+      real losses keep '[?]'. Since R732 a token whose only damage mark is a lost sign's [?] also takes ']' / '[' where its
+      glyph starts / ends with a lacuna the [?] does not account for (R732-04's edge marks, 10 rows: ]NE-[?]-KI,
+      [?]-[?]-TA-NE[, ...). Before R731 (build(with_r731=False)) the test was R710's sign test on the label, which also
       bracketed single logograms (R730 counts at least 79 on its layer), and every inner lacuna was written '[?]'.
 translatedWords keeps the site's glosses. Since R731's step T every record has its three token lists in step (the same
 length, dividers and line breaks at the same indices; checked when the layer is written); relabels keep the site's gloss
-by design (usually the old label: step C's *560 and *904, G's *560 and *560-RE, G2's and G3's relabels), and F, G, G2 and
-G3 set it for their own records (F with the PR's values; the others with the site's glosses). Without R731, records that
+by design (usually the old label: step C's *560 and *904, G's *560 and *560-RE, G2's and G3's relabels), and F, G, G2, G3
+and G4 set it for their own records (F with the PR's values; the others with the site's glosses; G4's glosses follow the
+readings it adopts, and a word with a lost sign keeps its gloss). Without R731, records that
 A, B or E re-indexed have translatedWords of a different length from the other two lists, and records that A, C or E
 corrected in place keep the old gloss there (R729 and R730 count both).
 Recorded, not applied (record-level 'r710' annotations): the R654 OPEN_VARIANT decisions (baseline and alternative
@@ -98,11 +115,17 @@ variants in 26 records (dividers that only GORILA or only Younger prints, HT 43'
 flag on KN Zg 57a, notes on R730's variants at HT 27b (whose 'layer' entry goes: step H no longer marks GRA), HT 33 and HT
 24a (loci G3 moved), and rewrites the translatedWords text of R729's six resolutions. Steps T, G3 and R731's H run on the
 corpus forked after G2: a copy runs R730's tail (the old step H, R729's and R730's passes), and R731's pass re-checks the
-inherited annotations against the new layer.
+inherited annotations against the new layer. R732 adds open variants (dividers one edition prints, readings the editions
+do not share, TY 2's seven, KO(?) Zf 2's and PH Zb 5's GORILA readings, MA 6a's 45), moves R654's HT 10a and HT 17
+variants, which step G4 settles, to 'resolved_variants', notes KH 7a's R730 variant (whose 'layer' entry goes: the edge
+mark writes ]NE-[?]-KI), and adds flags (HT Zd 157+156, KN Wc 43, MI 2, PH 28b, PYR Wc 4, PYR Zb 5, PK Zb ?, SAM Wa 1,
+KH 79). Steps G4 and R732's H run on the corpus forked a second time, after G3: the copy runs R731's tail (R731's step H
+and pass), and R732's pass re-checks every inherited annotation against the new layer.
 Not included: RILA-S1 (no lawful copy), readings from the 2026 volume that the printed edition does not support.
-build() is the current layer; build(with_r731=False) is R730's layer (7693d51e...); build(with_r730=False) is R729's
-(d8a5fedc...); build(with_r729=False) is R728's (f42b392e...); build(with_r728=False) is R716's (7ad438c9...);
-build(with_r715=False, with_r728=False) is the layer before R716 (3bc21e1c...).
+build() is the current layer; build(with_r732=False) is R731's layer (6b7bdb99...); build(with_r731=False) is R730's
+(7693d51e...); build(with_r730=False) is R729's (d8a5fedc...); build(with_r729=False) is R728's (f42b392e...);
+build(with_r728=False) is R716's (7ad438c9...); build(with_r715=False, with_r728=False) is the layer before R716
+(3bc21e1c...).
 
 Claim ceiling. A data layer. It adds no reading, value or identification beyond the listed, individually sourced
 corrections. Standard library only; deterministic.
@@ -151,6 +174,7 @@ r728 = _load("r728_for_r710", "analysis/r728_pr14_errata.py")
 r729 = _load("r729_for_r710", "analysis/r729_open_items_errata.py")
 r730 = _load("r730_for_r710", "analysis/r730_complex_signs_errata.py")
 r731 = _load("r731_for_r710", "analysis/r731_open_leads_errata.py")
+r732 = _load("r732_for_r710", "analysis/r732_fields_round_errata.py")
 
 _out: list[str] = []
 
@@ -430,6 +454,29 @@ def apply_r731(corpus, base, log, reindexed: set) -> int:
     return n
 
 
+def apply_r732(corpus, base, log, reindexed: set) -> int:
+    """Step G4, after G3 and before H, with step G3's guards: each record names the correction classes earlier steps
+    logged for it (M aside, T and G3 included), and they must be exactly those; a record no earlier step touched is
+    edited at baseline indices and must still equal the baseline in all five text fields and must not have been
+    re-indexed; every G4 record ends with its three token lists in step."""
+    n = 0
+    for rid in sorted(r732.TEXT):
+        prior = [c for c in log.by_rec.get(rid, []) if c != "M"]
+        declared = list(r732.TEXT[rid]["after_steps"])
+        if prior != declared:
+            raise AssertionError(f"G4 {rid}: earlier steps {prior} != declared {declared}")
+        if not declared:
+            if rid in reindexed:
+                raise AssertionError(f"G4 {rid}: re-indexed by an earlier step")
+            moved = [f for f in r732.TEXT_FIELDS if corpus[rid].get(f) != base[rid].get(f)]
+            if moved:
+                raise AssertionError(f"G4 {rid}: {moved} differ from the baseline before step G4")
+        for kind, locus, before, after, ref in r732.apply_record(rid, corpus[rid]):
+            log.add(rid, "G4", kind, locus, before, after, ref)
+            n += 1
+    return n
+
+
 def pre_g2_view(corpus: dict, pre_g2: dict) -> dict:
     """The corpus with step G2's records as they stood before G2, with step H's marks applied to them: what R729's
     annotation pass was written against (its notes name tokens that G2 rewrites, e.g. step A's merged token in AP Za 2)."""
@@ -502,11 +549,12 @@ def mark_damage(tok: str, glyph: str) -> str | None:
     return ("]" if lead else "") + s + ("[" if trail else "")
 
 
-def apply_hidden_damage(corpus, log, eligible=None, marker=None, held=None):
+def apply_hidden_damage(corpus, log, eligible=None, marker=None, held=None, edge=None):
     """Step H. Without arguments, R710's rule (R730's layer and before). R731 passes its rule: `eligible(rid, token)`
     decides whether a token may be marked (a rejected mark goes to `held`, {(record, token index): (token, mark)}, and no
     row is written), and `marker(rid, i, token, glyph)` gives the (form, ref) of a token whose inner lacuna is a
-    restoration edge, or None."""
+    restoration edge, or None. R732 adds `edge(rid, token, glyph)`: for a token the rule leaves unmarked because it
+    carries a lost sign's [?], the (form, ref) of its edge marks, or None."""
     n = 0
     for rid, rec in corpus.items():
         tw, gw = rec.get("transliteratedWords") or [], rec.get("words") or []
@@ -528,6 +576,12 @@ def apply_hidden_damage(corpus, log, eligible=None, marker=None, held=None):
                 log.add(rid, "H", "hidden_damage_explicit", f"token {i}", t, new, ref)
                 tw[i] = new
                 n += 1
+            elif edge is not None and new is None:
+                form = edge(rid, t, g)
+                if form is not None and form[0] != t:
+                    log.add(rid, "H", "hidden_damage_explicit", f"token {i}", t, form[0], form[1])
+                    tw[i] = form[0]
+                    n += 1
     return n
 
 
@@ -553,18 +607,32 @@ def _r730_tail(corpus, log, pre_g2, with_r728, with_r729, with_r730):
     return n_hid, variants, flags, resolved
 
 
+def _r731_tail(corpus, log, variants, flags, resolved):
+    """R731's step H and annotation pass on the objects given (which it changes): the build's tail as R731 wrote it.
+    Returns (n_hid, variants, flags, resolved)."""
+    n_hid = apply_hidden_damage(corpus, log, eligible=r731.eligible, marker=r731.restored_form, held=log.held)
+    variants, resolved, flags = r731.annotate(corpus, variants, resolved, flags, log.rows, log.held,
+                                              r654d.DECISIONS, r729=r729, r730=r730)
+    return n_hid, variants, flags, resolved
+
+
 def build(with_r715: bool = True, with_r728: bool = True, with_r729: bool | None = None,
-          with_r730: bool | None = None, with_r731: bool | None = None):
-    """The current corpus. with_r731=False gives the layer as it stood before R731 (steps T and G3, R731's step H and
-    its annotations); with_r730=False the layer before R730 (step G2 and its annotations); with_r729=False the layer
-    before R729 (step G and its annotations); with_r728=False the layer before R728 adopted PR #14's corrections (step
-    F, with its open variant and flag); with_r715=False and with_r728=False, the layer before R716 adopted R715 (step E).
+          with_r730: bool | None = None, with_r731: bool | None = None, with_r732: bool | None = None):
+    """The current corpus. with_r732=False gives the layer as it stood before R732 (step G4, R732's step H and its
+    annotations); with_r731=False the layer before R731 (steps T and G3, R731's step H and its annotations);
+    with_r730=False the layer before R730 (step G2 and its annotations); with_r729=False the layer before R729 (step G
+    and its annotations); with_r728=False the layer before R728 adopted PR #14's corrections (step F, with its open
+    variant and flag); with_r715=False and with_r728=False, the layer before R716 adopted R715 (step E).
     with_r729=None means 'with_r715 and with_r728': step G and R729's annotations are defined on top of steps E and F,
     so asking for them without both raises. with_r730=None means with_r729 as resolved: step G2 and R730's annotations
     are defined on top of step G, so asking for them without it raises. with_r731=None means with_r730 as resolved, and
-    asking for R731 without step G2 raises. With R731 the build forks after G2: a copy runs R730's tail (R710's step H,
-    R729's and R730's passes), which gives the inherited annotations; the corpus then gets steps T, G3 and R731's step
-    H (its withheld marks in log.held), and R731's pass re-checks the inherited annotations."""
+    asking for R731 without step G2 raises; with_r732=None means with_r731 as resolved, and asking for R732 without
+    R731 raises. With R731 the build forks after G2: a copy runs R730's tail (R710's step H, R729's and R730's passes),
+    which gives the inherited annotations; the corpus then gets steps T and G3. Without R732 it then gets R731's step H
+    (its withheld marks in log.held), and R731's pass re-checks the inherited annotations. With R732 it forks a second
+    time, after G3: a copy runs R731's tail (R731's step H and pass), which gives the inherited annotations; the corpus
+    then gets step G4 and R732's step H (R731's rule with R732's edge marks), and R732's pass re-checks every inherited
+    annotation."""
     if with_r729 is None:
         with_r729 = with_r715 and with_r728
     elif with_r729 and not (with_r715 and with_r728):
@@ -577,6 +645,10 @@ def build(with_r715: bool = True, with_r728: bool = True, with_r729: bool | None
         with_r731 = with_r730
     elif with_r731 and not with_r730:
         raise ValueError("steps T and G3, R731's step H and R731's annotations are defined on top of step G2 (with_r730)")
+    if with_r732 is None:
+        with_r732 = with_r731
+    elif with_r732 and not with_r731:
+        raise ValueError("step G4, R732's step H and R732's annotations are defined on top of R731 (with_r731)")
     base = json.loads(BASELINE.read_text(encoding="utf-8"))
     corpus = copy.deepcopy(base)
     log = Log()
@@ -610,9 +682,17 @@ def build(with_r715: bool = True, with_r728: bool = True, with_r729: bool | None
         reindexed |= {rid for rid, spec in r730.TEXT.items() if spec["edits"]}
         apply_r731_glosses(corpus, base, log)
         apply_r731(corpus, base, log, reindexed)
-        n_hid = apply_hidden_damage(corpus, log, eligible=r731.eligible, marker=r731.restored_form, held=log.held)
-        variants, resolved, flags = r731.annotate(corpus, variants, resolved, flags, log.rows, log.held,
-                                                  r654d.DECISIONS, r729=r729, r730=r730)
+        if with_r732:
+            snap2, snap2_log = copy.deepcopy(corpus), copy.deepcopy(log)    # the second fork: R731's tail on a copy
+            _, variants, flags, resolved = _r731_tail(snap2, snap2_log, variants, flags, resolved)
+            reindexed |= {rid for rid, spec in r731.TEXT.items() if spec["edits"]}
+            apply_r732(corpus, base, log, reindexed)
+            n_hid = apply_hidden_damage(corpus, log, eligible=r731.eligible, marker=r731.restored_form, held=log.held,
+                                        edge=r732.edge_marks)
+            variants, resolved, flags = r732.annotate(corpus, variants, resolved, flags, log.rows, log.held,
+                                                      r654d.DECISIONS, r729=r729, r730=r730, r731=r731)
+        else:
+            n_hid, variants, flags, resolved = _r731_tail(corpus, log, variants, flags, resolved)
     else:
         n_hid, variants, flags, resolved = _r730_tail(corpus, log, pre_g2, with_r728, with_r729, with_r730)
     for rid in sorted(set(log.by_rec) | set(variants) | set(flags) | set(resolved)):
@@ -649,7 +729,9 @@ def main():
       f"G2 R730 corrections {kinds['G2']} in {len({r[0] for r in log.rows if r[1] == 'G2'})} records; "
       f"T R731 translatedWords edits {kinds['T']} in {len({r[0] for r in log.rows if r[1] == 'T'})} records; "
       f"G3 R731 corrections {kinds['G3']} in {len({r[0] for r in log.rows if r[1] == 'G3'})} records; "
-      f"H hidden damage made explicit {n_hid} ({len(log.held)} marks withheld by R731's rule)")
+      f"G4 R732 corrections {kinds['G4']} in {len({r[0] for r in log.rows if r[1] == 'G4'})} records; "
+      f"H hidden damage made explicit {n_hid} ({len(log.held)} marks withheld by R731's rule; "
+      f"{sum(1 for r in log.rows if r[1] == 'H' and r[6] == r732.EDGE_REF)} edge marks on lost-sign tokens, R732)")
     w(f"annotated only: {sum(len(v) for v in variants.values())} open variants in {len(variants)} records; "
       f"{sum(len(v) for v in resolved.values())} R654 variants resolved by later steps, in {len(resolved)} records; "
       f"flags on {', '.join(sorted(flags))}")
@@ -679,7 +761,8 @@ def main():
                            "r728_module": text_sha256(ROOT / "analysis" / "r728_pr14_errata.py"),
                            "r729_module": text_sha256(ROOT / "analysis" / "r729_open_items_errata.py"),
                            "r730_module": text_sha256(ROOT / "analysis" / "r730_complex_signs_errata.py"),
-                           "r731_module": text_sha256(ROOT / "analysis" / "r731_open_leads_errata.py")},
+                           "r731_module": text_sha256(ROOT / "analysis" / "r731_open_leads_errata.py"),
+                           "r732_module": text_sha256(ROOT / "analysis" / "r732_fields_round_errata.py")},
                 "outputs": {"linear_a_current.json": sha256(OUT_JSON), "changelog.tsv": sha256(OUT_LOG)},
                 "records": len(corpus), "changed_records": len(changed), "corrections": dict(sorted(kinds.items())),
                 "open_variant_records": len(variants), "open_variants": sum(len(v) for v in variants.values()),

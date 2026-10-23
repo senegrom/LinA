@@ -1,4 +1,4 @@
-# Current corpus (R710; class E added by R716, class F by R728, class G by R729, class G2 by R730, classes T and G3 by R731)
+# Current corpus (R710; class E added by R716, class F by R728, class G by R729, class G2 by R730, classes T and G3 by R731, class G4 by R732)
 
 `linear_a_current.json` is the Linear A corpus with every adopted correction applied. It is **derived**:
 `analysis/r710_current_corpus.py` regenerates it byte for byte from the frozen baseline
@@ -20,19 +20,30 @@
 | G2 | every GORILA complex sign (A 501–A 664) that the layer wrote as one hyphenated token is one token written with `+`, so none is a syllabic word: made only of syllabograms (TY 3a `NE+KI+[ ]`, KH Wc 2054 and 2055 `*805+MI`, KH Wc 2065 `*805+*351`, HT 24b `SI+ME+KI`, KH 94 `QA+[?]+PU`) or containing a logogram (HT 93a `GRA+PA3`, and the 19 tokens R729 had kept with the baseline's hyphen, e.g. `I+GRA+PA`, `SI+CYP`, `TA2+CYP`, `*304+PA+CYP+D`); twelve tokens that joined a complex sign or a sign to an item that GORILA's tabular copy sets apart and GORILA V indexes apart become two (e.g. HT 24b `*539` and `*118`, HT 130 SI and CYP; GORILA V's numbering governs over the tabular columns, so the complex signs above stay one token); HT 23a's two cups and HT 82's vase take the glyphs every source's reading gives; fifteen labels follow the stored glyph's GORILA formula (e.g. `*401+RA`, `*307+*307`, `*317+KI`); words that run across a stone's corner are one token on the face line that holds most of their signs, as lineara.xyz encodes KO Za 1 (KN Za 10 JA-SA-SA-RA-MA-NA, PK Za 11, PK Za 14, and on Younger's reading alone IO Za 16 and IO Za 12; parsedInscription follows the token lists, the transcription keeps the physical break); five class A changes are undone (see class A); HT 127a's numeral takes GORILA's break (glyph field only); HT 23b gains GORILA's and Younger's divider. 95 corrections in 58 records, each record naming the classes applied before G2; G2 keeps its records' three token lists in step (the same length, dividers and line breaks at the same indices) | R730 (`analysis/r730_complex_signs_errata.py`: GORILA I–V pages, Younger, SigLA, lineara.xyz's sign tables; the writing conventions by the user's decisions of 2026-10-12 and 2026-10-14) |
 | T | translatedWords put in step in 60 records (72 edits), so that every record's three token lists have the same length, with dividers and line breaks at the same indices: a merged word takes its label, a word with a lost sign keeps its gloss, a divider read as a sign takes `[?]`, the glosses of removed text and step A's divider glosses go, and a gloss follows a reading an earlier step adopted (numerals, erasures inside a token). Relabelled tokens keep the site's gloss (step C's five records, G's, G2's and G3's relabels), and HT 68's `[?]-JU` and ZA Wc 2's `A-TI-KA-A-DU-KO-[?]` take their labels. Each record names the classes applied before T, and each edit the baseline glosses it expects | R731 (`analysis/r731_open_leads_errata.py`; the rules of R730's translatedWords note; the user's decisions of 2026-10-18) |
 | G3 | the leads R730 left open: dividers that GORILA and Younger print and the record lacks (HT 128a, HT 123+124b, HT 33, HT Zd 157+156, MA 1a, ZA Zb 3), PK Za 12's misplaced dividers and HT 37's doubled one; dividers that render a lost sign or a lost element, which step A missed (HT 29, PH 1a, HT 62+73.3, HT 93a, PH(?)31a); step A's `[?]` undone, the baseline's divider returning, at HT 73.2, where both editions print a divider set apart from any word, and at HT W 231c, where Younger's bare bullet between breaks agrees with the record's divider (an open variant keeps the unread-sign reading); the sign groups across a stone's corner at PK Za 16 (`PU₂-RE-JA[`) and PK Za 11 (`A-DI-KI-TE-TE-[?]-[?]-RE`); KH 85's A 633 and HT 24a's A 546 as one `+` token (`*304+CYP`, `KI+*559`); KH 103's `OLE+JA` and `OLE+TA`, PE Ws's `GRA+TI+E` and PE Wy 5's `OLE+*307`, logograms with an adjunct; the fragments KN Zb 35, KN Zf 31 and PK Za 8 joined, written apart; the `[?]` step A's composition lost at IO Za 11 and PL Zf 1. 46 corrections in 26 records, each record naming the classes applied before G3; every G3 record ends with its three token lists in step | R731 (`analysis/r731_open_leads_errata.py`: GORILA I-V pages, Younger, SigLA, the records' own fields; HT 24a's join and PK Za 11's two lost signs by the user's decisions of 2026-10-18) |
-| H | damage recorded only in the glyph field made explicit in the transliteration of 607 syllabic tokens (716 on R730's layer, where step H also bracketed logograms); since R731 restored signs at a restoration edge are written with edge brackets | R709 part D census; R731 (the rule and the notation, by the user's decisions of 2026-10-18) |
+| G4 | R731's open leads and the two censuses it did not do: readings both editions print against the record's sign (HT Zd 157+156's NE and word-final `*319`, TL Za 1's SI, HT 17's *164 and 38, ZA 22's 7 after GORILA V 79's corrigendum); the sheep and goat logograms that contradict GORILA V 176-178 and Younger (19 tokens in 15 records), and THE tab.4's two signs, OVIS after Boulotis 2008; lost signs both editions print that the record writes as a sign, a break or nothing (HT 115b .4, HT 62 .1, KN Za 18, KN Za 19, HT 49a .3 and .6, HT 6b .2-3, TY 2); signs and sign groups the editions set apart (KN Zc 6, HT 96a, PH(?)31b, KH 97a, THE Zb 13); line breaks no source prints (HT Zd 157+156, TL Za 1); erased text (HT 10a, KH Wc 2123, KH 99, THE Zb 3); numerals, an order and a transliteration no source has (THE Zb 13's second 120, PS Za 2's 6, HT 111b's order, KH 79's transliteration written in glyphs); glyph-string errors (lines filed under the wrong record, dividers, single signs, duplicates, an empty parsedInscription); RA and TE for the code points U+10762 and U+10760, which the site uses for GORILA's drawn shapes (decision Q6 A); one `[?]` per lost sign where the editions agree on the count, the bracket-only lacuna tokens joined to their `[?]` token (decision Q1 A); KAM Zb 1, SY Zb 7 and HT Zb 162 as Younger writes them (decision Q3 a); TY 2 as group, logogram and numeral in GORILA V 76's structure (decision Q5 A); SAM Wa 1's Hieroglyphic seal impression and PH 28b's graffito removed (decision Q4 A). parsedInscription completes the site's lost-sign notation and drops the text the token lists no longer hold; the transcription keeps the site's physical text (decision Q2 A). 200 corrections in 87 records, each record naming the classes applied before G4; every G4 record ends with its three token lists in step | R732 (`analysis/r732_fields_round_errata.py`: GORILA I-V pages, Younger, Boulotis 2008, Karnava and Nikolakopoulou 2005, the records' own fields; the user's decisions Q1-Q6 of 2026-10-21) |
+| H | damage recorded only in the glyph field made explicit in the transliteration of 615 syllabic tokens (607 on R731's layer; 716 on R730's layer, where step H also bracketed logograms); since R731 restored signs at a restoration edge are written with edge brackets; since R732 a token whose only damage mark is a lost sign's `[?]` takes the edge marks its glyph's lacunae call for (10 tokens) | R709 part D census; R731 (the rule and the notation, by the user's decisions of 2026-10-18); R732 (R732-04, with the sceptic's correction) |
 
 For class A:
 - Two adjoining word fragments become one damaged word, e.g. `A-DU-[?]-ZA` for the old `A-DU | ZA`.
 - A fragment on one side only becomes `X-[?]` or `[?]-Y`.
 - With no fragment, the divider becomes `[?]`.
 
-**Damage conventions in `transliteratedWords`** (since R731; the user's decisions of 2026-10-18):
+**Damage conventions in `transliteratedWords`** (since R731; the user's decisions of 2026-10-18 and, since R732, of
+2026-10-21):
 - `[?]`: an illegible or lost sign inside or beside a word. PK Za 11's two lost signs are written `[?]-[?]`
-  (`A-DI-KI-TE-TE-[?]-[?]-RE`; step G3, by the user's decision 5 of 2026-10-18). Elsewhere step H writes one `[?]` per
-  lacuna of the glyph field and step A one per detection, and such a `[?]` may stand for more than one sign: THE Zb 13
-  (`KA-A-SI-[?]-TE`), two signs in the first edition's distortion; PK Za 12, Younger "2?"; ARKH 4a and IO Za 11 (see
-  R731's leads). KN Zc 6's `[?]` is one sign, GORILA's s.8, with s.7 read as U after Younger.
+  (`A-DI-KI-TE-TE-[?]-[?]-RE`; step G3, by the user's decision 5 of 2026-10-18). Since R732 (decisions Q1 A and Q2 A)
+  the layer writes one `[?]` per lost sign wherever R732 read both editions' count: HT 128b, TY 3a, KN Za 18 (twice),
+  HT 122a, HT 135b, MI 2, HT 115b, HT 62 .1, THE Zb 13 (`KA-A-SI-[?]-[?]-TE`, two signs in the first edition's
+  distortion) and ARKH 4a (`A-[?]-[?]-JU`), and, by decision Q3 a, Younger's counts at IO Za 11 and IO Za 12. The `[?]`
+  is hyphenated into the word the editions attach it to, or is its own token where they set it apart (KN Za 18's last
+  group, KN Za 19); an unread sign Younger prints in a group is written the same way (KAM Zb 1 `[?]-[?]-[?]`, SY Zb 7).
+  The counts are a sample, not a census: elsewhere step H writes one `[?]` per lacuna of the glyph field and step A one
+  per detection, and such a `[?]` may still stand for more than one sign; a `[?]` for a gap of unknown length stays
+  where neither edition counts (PR Za 1's `TA-NA-SU-TE-[?]-KE`; PK Za 12, Younger "2?"). KN Zc 6's `[?]` is one sign,
+  GORILA's s.8, with s.7 read as U after Younger.
+- Since R732 a lacuna token that is only a bracket of a lost sign is no token (its glyph joins the `[?]` token; 11 in 10
+  records); a bare lacuna token that also stands for a break the editions print stays (HT 72 and KH 91, token 2), as
+  does KN Wc 43's token 0 (flagged: side a's vestigia or the bracket of side b's lost sign).
 - `]` at the start of a token: the text is broken before the word, which may have lost its beginning.
 - `[` at the end: broken after the word, which may have lost its end.
 - `[` or `]` inside a hyphenated (syllabic) token: the edge of a lacuna that the editions fill with restored signs. `[`
@@ -41,6 +52,13 @@ For class A:
   restored), IO Za 9's `JA-SA-SA[-RA-ME`, TL Za 1's `I-PI-]NA-MA`. The restored signs are written, but were not read
   on the object. 11 tokens in 8 records (IO Za 2, IO Za 9, IO Za 14, IO Za 15, IO Za 16, SY Za 3, SY Za 8, TL Za 1);
   with ZA 11a's damaged space (`[-]`, below), step H writes 12 such forms in 9 records.
+- Since R732 (R732-04) a token whose only damage mark is a lost sign's `[?]` also takes `]` where its glyph starts with
+  a lacuna and the token does not start with `[?]`, and `[` where its glyph ends with one and the token does not end
+  with `[?]` (10 tokens in 10 records, e.g. ZA 4a `]PI-[?]-SE[`, KH 7a `]NE-[?]-KI`, PK Za 9
+  `]JA-U-PA-MA-I-DA-[?]-DI[`); every other part of such a token must be one of the signs step H marks (below, NI
+  included), and `+` tokens are excluded. The notation cannot show a break the editions print before a leading `[?]` or
+  after a final `[?]` (KN Za 18 token 0, MI 2, IO Za 13, HT 135b and KH 90's opening breaks, HT 122a's and HT 49a .3's
+  closing ones).
 - `+[ ]` in a complex sign (a `+` token): an element the editions print as lost (e.g. TY 3a `NE+KI+[ ]`, `*401+[ ]`);
   `+[?]+`: an unread element (KH 94 `QA+[?]+PU`).
 - `[-]`: a damaged space between two read signs, which may have held a divider (ZA 11a's `DI-DI-KO-RA-ME[-]TA₂`).
@@ -50,14 +68,17 @@ For class A:
   syllabic values or a sign written by number, a single syllabic value other than NI (alone, NI is the fig logogram),
   and three signs written by number that GORILA prints inside a broken sign group (PH 15b `*357`, PH 17a `*359`, PH 26
   `*314`). On R730's layer step H also bracketed single logograms whose labels passed R710's sign test (GRA, OLE, NI read
-  as FIC, signs written by number); R731 withholds those marks (107 on its build) and no longer writes `[?]` at a
-  restoration edge: of R730's 24 rows with a `[?]` inside a word, 11 were restoration edges and 1 ZA 11a's damaged
-  space (now written as above), 3 joined fragments the editions print apart (now separate tokens) and 9 are lost signs,
-  which keep `[?]` (KH 94, KN Zc 6, KN Ze 44, PE 2, PK Za 12 twice, PR Za 1, THE Zb 13, TY 2). build(with_r731=False)
-  rebuilds the earlier layer.
+  as FIC, signs written by number); R731 withholds those marks (107 on its build, 110 on R732's) and no longer writes
+  `[?]` at a restoration edge: of R730's 24 rows with a `[?]` inside a word, 11 were restoration edges and 1 ZA 11a's
+  damaged space (now written as above), 3 joined fragments the editions print apart (now separate tokens) and 9 are
+  lost signs, which keep `[?]` (KH 94, KN Zc 6, KN Ze 44, PE 2, PK Za 12 twice, PR Za 1, THE Zb 13, TY 2). Since R732
+  step G4 writes THE Zb 13's and TY 2's `[?]`, and step H's lost signs inside a word are the other seven (KN Zc 6's at
+  token 7, once R732-05 sets its first group apart). build(with_r731=False) rebuilds R730's layer and
+  build(with_r732=False) R731's.
 - Numerals, logograms and fractions keep their damage in the glyph field (`words`) only, as CYP, VIN and OLIV always
-  did. The glyph field cannot tell a restoration edge from a lost sign (both store one lacuna), and its double lacuna
-  stands for one lost sign in step A's merges (IO Za 11, KN Za 10) but for two at PK Za 11: the labels tell them apart.
+  did. The glyph field cannot tell a restoration edge from a lost sign (both store one lacuna), and its lacunae do not
+  count signs (a double lacuna stands for one lost sign in step A's merge at KN Za 10, for two at PK Za 11): the labels
+  tell them apart, and since R732 they count the lost signs where the editions agree.
 
 A token with any of `[`, `]` or `?` is not a clean word. The glyph field keeps its lacuna characters, so the standard
 damage filter (R687/R692/R698) behaves exactly as on the baseline. Transliteration-only readers see what step H writes:
@@ -109,22 +130,41 @@ and keeps a restoration form's signs as gold signs (`tools/signreader/scoring.py
     first sign (SigLA's A548), PE Ws's E (set apart in Younger) and HT W 231c's divider (Younger's bare bullet may be
     an unread sign). Five carry a `layer` entry (PH(?)31a, PK Za 11, KH 103, PE Ws, IO Za 2). R731 also adds a `note`
     to three of R730's variants: HT 27b .6, whose `layer` entry goes (step H no longer marks GRA, and the layer reads
-    the baseline's VIN | DIVIDER | GRA there), and HT 33 .2 and HT 24a, whose loci step G3 moved. The layer has 77
-    open variants in 70 records.
-- `resolved_variants` (R729, R730): R654 variants that a later step settled: HT 107, HT 127b, HT 131b, HT 67 and TY 2
-  by step E, HT 94b by step A (R729); KN Za 10 by steps A and G2 (R730: step A reads DA-WA-[?]-DU-WA-TO, G2 joins
-  JA-SA-SA-RA-MA-NA across the corner, and the alternative's word order is R635's sort artefact). R654's fields are
-  unchanged; a `resolution` gives the steps, the layer's reading, how it relates to R654's readings (`alternative`,
-  `alternative_lost_sign_marked`, or `superseded_lost_sign_marked`: the layer reads neither, but the edition's word
-  with its lost sign marked), the printed evidence, and the state of translatedWords. A resolved entry keeps the
-  `layer` and `note` keys the open variant carried. R731 rewrites the translatedWords text of R729's six resolutions,
-  which said the gloss was still the baseline's: step T has put it in step (e.g. HT 107's "in step since R731's step
-  T: '86' for 86");
+    the baseline's VIN | DIVIDER | GRA there), and HT 33 .2 and HT 24a, whose loci step G3 moved. On R731's layer
+    there were 77 open variants in 70 records.
+  - R732 adds 33 in 22 records, readings the pages do not settle. Dividers the editions do not share (R732-16, from
+    R732's census of GORILA's normalised copies): HT 32 .1, HT 96a .3 and .5, PH 28b .1, KH 10 .3, PK Za 15, HT 49a .2
+    and TL Za 1 face b, and KH 97a's comma (the first edition); TL Za 1 .2's U-NA-KA-NA[-SI. Readings the editions do
+    not share (R732-17): HT 115a's RI-SU-MA-NU-WI, HT 97b's SA | *332 | E, KH 83's A 650 before 15, the OVISf of HT
+    128b and HT Wc 3024, THE tab.4's two signs (Younger's OVIS against Boulotis 2008's ram and ewe, which the layer
+    reads), SY Za 3's unread signs (Younger), HT 27b's VIN+GRA and VIN+SI (A 597, A 590), HT 10a's two entries,
+    which Younger reads as erased, and PH(?)31b's b.4 and b.5 (GORILA's lost sign before RU, where Younger reads RI,
+    and its break before A-MI-DA-O). TY 2's seven (decision Q5 A): Younger's ligatures (all nine groups, and his main
+    reading at .3a) and GORILA's readings at .2b, .3b, .4, .5a and .5b. The two refuted glyph-string items, KO(?) Zf 2's
+    QA and PH Zb 5's WI (GORILA V readings that the transcriptions store), and MA 6a's 35 against Younger's 45 (the
+    sign-reader collation of 2026-10-21). Nine carry a `layer` entry (TL Za 1, THE tab.4 twice, TY 2 six times). R732
+    also adds a `note` to KH 7a's R730 variant, whose `layer` entry goes (R732's edge mark writes `]NE-[?]-KI`). The
+    layer has 108 open variants in 88 records.
+- `resolved_variants` (R729, R730, R732): R654 variants that a later step settled: HT 107, HT 127b, HT 131b, HT 67 and
+  TY 2 by step E, HT 94b by step A (R729); KN Za 10 by steps A and G2 (R730: step A reads DA-WA-[?]-DU-WA-TO, G2 joins
+  JA-SA-SA-RA-MA-NA across the corner, and the alternative's word order is R635's sort artefact); HT 17 and HT 10a by
+  step G4 (R732: HT 17 reads 38, R654's alternative; HT 10a reads 10 with the 4 erased, neither 14 nor 104). R654's
+  fields are unchanged; a `resolution` gives the steps, the layer's reading, how it relates to R654's readings
+  (`alternative`, `alternative_lost_sign_marked`, `superseded_lost_sign_marked`: the layer reads neither, but the
+  edition's word with its lost sign marked, or `superseded_erasure_removed`: neither, the editions' reading with the
+  erased sign removed), the printed evidence, and the state of translatedWords. A resolved entry keeps the `layer` and
+  `note` keys the open variant carried. R731 rewrites the translatedWords text of R729's six resolutions, which said
+  the gloss was still the baseline's: step T has put it in step (e.g. HT 107's "in step since R731's step T: '86' for
+  86");
 - `flags`: e.g. MI Zb 3, whose attribution to Cypro-Minoan (Donnelly 2026) is recorded, not applied; ZA Wc 2's
   undecided word division and contested last sign; KN Zg 57b's face B reading, the site's own, which no edition
   prints sign by sign; and since R731 KN Zg 57a's face A reading, also the site's own (Kanta, Nakassis, Palaima and
   Perna 2024 describe the face but print no sign-by-sign reading), whose token 0 label `*401+RU` contradicts its glyph
-  A652.
+  A652. R732 flags HT Zd 157+156 (a stroke before WI that no source reads), KN Wc 43 (its bare lacuna token), MI 2 and
+  PH 28b (token lines that match no edition's lines; PH 28b's graffito, removed), PYR Wc 4 (a sign only the glyph
+  strings hold), PYR Zb 5 (attribution disputed: Linear A or Cretan Hieroglyphic), PK Zb ? (two documents in one
+  record), SAM Wa 1 (a Hieroglyphic seal impression, removed) and KH 79 (the signs of KH 79+89 a second time, with
+  GORILA III 95's pre-join reading; whether its token lists should be emptied is the user's call).
 
 **translatedWords** keeps the site's glosses (for a numeral, the numeral). Since R731's step T every record has its
 three token lists in step: the same length, with dividers and line breaks at the same indices (R710 checks this when it
@@ -149,6 +189,12 @@ site's glosses, so HT 24a and KH 43 keep `*560` and `*560-RE` for the monogram):
 - step A's merged words take their label (A-DU-[?]-ZA, DA-WA-[?]-DU-WA-TO), and a gloss follows the reading an
   earlier step adopted (HT 36's 44; `[?]` where step A read a divider as an illegible sign).
 
+G4 sets translatedWords for its own records by the same rules: a gloss follows a reading G4 adopts (the sheep and goat
+logograms take the site's gloss of the sign they now are, e.g. THE tab.4's "ram" and "ewe", and HT 38's and KH Wc
+2063's QI "sheep"), a joined word keeps the site's gloss of its first part (HT Zd 157+156's WI-JA-SU-MA-TI-TI-*319
+"WI-JA-SU-MA-TI-TI"), split parts take the site's glosses, a word with a lost sign keeps its gloss, and a token the
+site glosses nowhere takes its label.
+
 Before R731 (R730's layer, which build(with_r731=False) rebuilds), F, G and G2 records aside, 48 records had
 translatedWords of a different length from the other two lists (re-indexed by step A 40, B 5, E 3), and 17 more kept,
 at a token a step corrected in place, the gloss of the baseline reading (A 5: dividers now `[?]`; C 5: `*560` /
@@ -158,13 +204,13 @@ IO Za 2, KH 11, KN Za 10, PK Za 11, TY 3a) and 3 kept a divider's gloss at step 
 R730's layer none of the 46 scripts run on the current corpus (R711's 17 rounds, R712's 21 sources, R713's two re-runs
 on it, the KU-RO and KI-RO rounds R397, R459 and R533 (R558 is one of R712's), R717, R727 and the sign reader's
 rescoring) read translatedWords: none names the field, in its own code or in a local module it refers to (R729's and
-R730's adoption rounds check this, and R731's repeats the check).
+R730's adoption rounds check this, and R731's and R732's repeat the check).
 
 **Files:**
 - `changelog.tsv`: one row per change (record, class, locus, before, after, source).
 - `manifest.json`: the hashes of the inputs and outputs. Since R729 the data modules are hashed as text with LF line
   ends, so a checkout that gives them CRLF line ends yields the same pins; R730 adds `r730_module`, R731
-  `r731_module`.
+  `r731_module`, R732 `r732_module`.
 
 **Not included:**
 - RILA-S1, for lack of a lawfully obtained copy;

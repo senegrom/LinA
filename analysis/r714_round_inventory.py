@@ -275,7 +275,7 @@ def diagnostic(key: str, d: dict) -> str:
                 f"{d['baseline_rerun_p']}) (R712 D3)")
     if key.startswith("D4"):
         return (f"{d['entries_with_glyph_damage']} of {d['entries_on_TY2']} TY2 entries carry glyph damage; on the current "
-                f"corpus {d['current_verdict']} (R712 D4)")
+                f"corpus {d['current_verdict'] or 'R564 does not run'} (R712 D4)")
     return ""
 
 
@@ -287,7 +287,8 @@ def corrections() -> dict:
         if row["status"] == "HOLDS":
             continue
         moved = re.findall(r"'(\w+)'", row.get("why", ""))
-        vals = ", ".join(f"{k} {row['committed'].get(k)} -> {row['current'].get(k)}"
+        current = row["current"] or {}          # a RUN_FAIL row whose current-corpus run crashed has none (R732: C28)
+        vals = ", ".join(f"{k} {row['committed'].get(k)} -> {current.get(k)}"
                          for k in (moved or row["committed"]) if k in row["committed"])
         text = f"R712 {row['id']} " + {
             "HOLDS_MOVED": f"holds; on the current corpus {vals}",

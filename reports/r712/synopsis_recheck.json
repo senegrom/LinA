@@ -1,6 +1,6 @@
 {
   "round": "r712",
-  "fingerprint": "fdd05493ced5272a13f3d4b40bd3968f0202043ecb7110f5ff4f044267bb1ad1",
+  "fingerprint": "c167a3b8626ebb6311d625dd81cfe7393d24ad8dbbb025b28b77041565f6ddcb",
   "claims": 30,
   "sources": [
     "r458_diachronic_axis",
@@ -43,8 +43,8 @@
         "p": 5e-05
       },
       "current": {
-        "C_hoisted": 0.9924,
-        "C_raw": 0.9918,
+        "C_hoisted": 0.9941,
+        "C_raw": 0.9936,
         "entries": 931.0,
         "p": 5e-05
       },
@@ -187,8 +187,8 @@
         "label": "ROBUST"
       },
       "current": {
-        "C": 0.992,
-        "lo": 0.984,
+        "C": 0.994,
+        "lo": 0.988,
         "label": "ROBUST"
       },
       "run_errors": [],
@@ -260,8 +260,8 @@
       "current": {
         "types": 1237.0,
         "read": 6.9,
-        "func": 51.1,
-        "opaque": 19.2
+        "func": 50.7,
+        "opaque": 18.9
       },
       "run_errors": [],
       "stale_text": {},
@@ -287,8 +287,8 @@
       "current": {
         "tokens": 3591.0,
         "read": 15.8,
-        "func": 56.3,
-        "opaque": 11.0
+        "func": 56.5,
+        "opaque": 10.9
       },
       "run_errors": [],
       "stale_text": {},
@@ -329,8 +329,8 @@
         "residue_pct": 3.99
       },
       "current": {
-        "residue": 215.0,
-        "residue_pct": 4.62
+        "residue": 220.0,
+        "residue_pct": 4.73
       },
       "run_errors": [],
       "stale_text": {},
@@ -350,7 +350,7 @@
         "ceiling_tokens_pct": 94.0
       },
       "current": {
-        "ceiling_types_pct": 82.6,
+        "ceiling_types_pct": 82.9,
         "ceiling_tokens_pct": 93.3
       },
       "run_errors": [],
@@ -369,12 +369,12 @@
         "formula_pct": 95.5
       },
       "current": {
-        "formula_pct": 94.3
+        "formula_pct": 94.5
       },
       "run_errors": [],
       "stale_text": {},
-      "status": "HOLDS_MOVED",
-      "why": "moved beyond tolerance: ['formula_pct']"
+      "status": "HOLDS",
+      "why": ""
     },
     {
       "id": "C16",
@@ -393,15 +393,15 @@
         "label": "FLAT/null"
       },
       "current": {
-        "place_chi2": 144.5,
-        "time_chi2": 21.85,
-        "time_perm_p": 0.1239,
+        "place_chi2": 143.9,
+        "time_chi2": 22.57,
+        "time_perm_p": 0.0989,
         "label": "FLAT/null"
       },
       "run_errors": [],
       "stale_text": {},
-      "status": "HOLDS",
-      "why": ""
+      "status": "HOLDS_MOVED",
+      "why": "moved beyond tolerance: ['time_perm_p']"
     },
     {
       "id": "C17",
@@ -418,9 +418,9 @@
         "cert_p": 0.9064
       },
       "current": {
-        "m0": 0.769,
-        "m1": 0.816,
-        "cert_p": 0.4075
+        "m0": 0.776,
+        "m1": 0.823,
+        "cert_p": 0.2919
       },
       "run_errors": [],
       "stale_text": {},
@@ -526,14 +526,14 @@
       },
       "current": {
         "H1": "REJECTED",
-        "H2": "SUPPORTED",
+        "H2": "UNDETERMINED",
         "H3": "UNDETERMINED",
-        "H4": "UNDETERMINED"
+        "H4": "REJECTED"
       },
       "run_errors": [],
       "stale_text": {},
-      "status": "HOLDS",
-      "why": ""
+      "status": "FAILS",
+      "why": "; labels changed: ['H2', 'H4']"
     },
     {
       "id": "C23",
@@ -548,7 +548,7 @@
         "p": 0.0005
       },
       "current": {
-        "J": 0.0207,
+        "J": 0.0208,
         "p": 0.0005
       },
       "run_errors": [],
@@ -587,7 +587,7 @@
         "observed": 2.0
       },
       "current": {
-        "expected": 20.3,
+        "expected": 20.7,
         "observed": 2.0
       },
       "run_errors": [],
@@ -644,13 +644,13 @@
       "baseline_rerun": {
         "label": "MUSTER-PARADIGM CATEGORY HEAD"
       },
-      "current": {
-        "label": null
-      },
-      "run_errors": [],
+      "current": null,
+      "run_errors": [
+        "en runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"analysis/r564_target_309family.py\", line 664, in <module>\n    mx_final_sign, mx_final = finals.most_common(1)[0]\n                              ~~~~~~~~~~~~~~~~~~~~~^^^\nIndexError: list index out of range\n"
+      ],
       "stale_text": {},
       "status": "RUN_FAIL",
-      "why": "the current-corpus run failed or a quantity is missing: ['label']"
+      "why": "the current-corpus run failed or a quantity is missing: ['en runpy>\", line 98, in _run_module_code\\n  File \"<frozen runpy>\", line 88, in _run_code\\n  File \"analysis/r564_target_309family.py\", line 664, in <module>\\n    mx_final_sign, mx_final = finals.most_common(1)[0]\\n                              ~~~~~~~~~~~~~~~~~~~~~^^^\\nIndexError: list index out of range\\n']"
     },
     {
       "id": "C29",
@@ -803,7 +803,7 @@
     },
     "r564_target_309family": {
       "baseline_error": "",
-      "current_error": "",
+      "current_error": "Traceback (most recent call last):\n  File \"analysis/r712_synopsis_recheck.py\", line 328, in _sandbox_cli\n    runpy.run_path(script, run_name=\"__main__\")\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen runpy>\", line 294, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"analysis/r564_target_309family.py\", line 664, in <module>\n    mx_final_sign, mx_final = finals.most_common(1)[0]\n                              ~~~~~~~~~~~~~~~~~~~~~^^^\nIndexError: list index out of range\n",
       "reads_source_rounds": [],
       "reads_other_committed_outputs": []
     },
@@ -827,7 +827,8 @@
     }
   },
   "fails": [
-    "C10"
+    "C10",
+    "C22"
   ],
   "unverified": [
     "C21",
@@ -838,7 +839,7 @@
     "C11",
     "C13",
     "C14",
-    "C15",
+    "C16",
     "C17",
     "C25"
   ],
@@ -850,30 +851,30 @@
     "D1_coverage_actual_denominators": {
       "types": {
         "read": 85,
-        "function": 632,
-        "opaque": 238,
-        "total": 955,
+        "function": 627,
+        "opaque": 234,
+        "total": 946,
         "shares_pct": [
-          8.9,
-          66.2,
-          24.9
+          9.0,
+          66.3,
+          24.7
         ]
       },
       "tokens": {
-        "read": 569,
-        "function": 2021,
-        "opaque": 395,
-        "total": 2985,
+        "read": 567,
+        "function": 2030,
+        "opaque": 393,
+        "total": 2990,
         "shares_pct": [
-          19.1,
-          67.7,
-          13.2
+          19.0,
+          67.9,
+          13.1
         ]
       }
     },
     "D2_ceiling": {
-      "ceiling_types_claimed": 1022,
-      "current_type_universe": 955,
+      "ceiling_types_claimed": 1025,
+      "current_type_universe": 946,
       "valid": false
     },
     "D3_r520": {
@@ -886,7 +887,7 @@
     "D4_r564": {
       "entries_on_TY2": 12,
       "entries_with_glyph_damage": 7,
-      "current_verdict": "the registered adjudication rule was NOT met"
+      "current_verdict": null
     },
     "D5_lexical_universe": {
       "baseline": {
@@ -896,15 +897,15 @@
         "damaged_lexical_dropped": 19
       },
       "current": {
-        "lexical_tokens": 2985,
-        "types": 955,
+        "lexical_tokens": 2990,
+        "types": 946,
         "numerals": 1665,
-        "damaged_lexical_dropped": 620
+        "damaged_lexical_dropped": 629
       }
     }
   },
   "input_hashes": {
     "baseline": "630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4",
-    "current": "6b7bdb9945bd502675b8bc248716dc3d31b56ff3d7b7219ec6128b179691c22e"
+    "current": "1300f4e619e7641e101a1ccbb578af4feb2131905d723e78b095a5b9b29b5232"
   }
 }
