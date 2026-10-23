@@ -1,9 +1,13 @@
 """Create a work directory for the BOTHROS benchmark (benchmark_bothros.py): a copy of the three dataset indexes in
 which every image of BOTHROS's held-out Linear A oracle tablets is moved from 'train'/'val' to a split 'bench', so
-the classifiers retrained there have not seen those tablets either. Images are referenced, not copied.
+the classifiers retrained there have not seen those tablets either. Images are referenced, not copied, and moved by
+document: three benchmark photographs that lineara.xyz also files under other tablets stay in training under those
+numbers (benchmark_bothros.IN_TRAINING).
 
-Usage: BOTHROS_DIR=<clone> python make_bench_work.py DEST
+Usage: BOTHROS_DIR=<clone> python make_bench_work.py DEST [--labels FILE]
        then with LINA_SIGNREADER_WORK=DEST: train_classifier.py 30; train_classifier_v2.py 18 12; benchmark_bothros.py
+--labels: the sign table benchmark_bothros.py maps BOTHROS's codes with (la_code_labels.py's output), copied to DEST;
+default <WORK>/la_code_labels.json. The default reader's work directory has none: pass the main work directory's.
 """
 import json
 import os
@@ -42,7 +46,8 @@ def main():
         d["bench_docs"] = sorted(bench)
         (dst / "data" / name).write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
         print(f"{name}: {moved} images moved to 'bench'")
-    shutil.copy2(WORK / "la_code_labels.json", dst / "la_code_labels.json")
+    labels = Path(sys.argv[sys.argv.index("--labels") + 1]) if "--labels" in sys.argv else WORK / "la_code_labels.json"
+    shutil.copy2(labels, dst / "la_code_labels.json")
     (dst / "bothros_heldout.json").write_text(json.dumps(sorted(bench)), encoding="utf-8")
 
 

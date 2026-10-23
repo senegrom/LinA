@@ -1,7 +1,11 @@
 """Torch-free checks of the sign reader's reading order, tokenisation, sequence model and scoring."""
+import contextlib
 import importlib
+import io
+import json
 import os
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -53,6 +57,63 @@ class SignReaderLayoutTests(unittest.TestCase):
         lo, hi = bench.wilson(69, 87)
         self.assertAlmostEqual(lo, 0.696, places=3)
         self.assertAlmostEqual(hi, 0.865, places=3)
+
+    def test_benchmark_not_in_training_strata_and_resummarise(self):
+        bench = _import("benchmark_bothros")
+        shared = next(iter(bench.IN_TRAINING))  # a benchmark photograph whose copy under another tablet is in training
+
+        def row(image, i, ok, registration="lineara_imagemap"):
+            return {"image": f"photographs/{image}", "gt_idx": i, "code": "AB77", "gold": "KA",
+                    "top5": ["KA" if ok else "TA", "KA"], "top1_ok": ok, "top5_ok": True, "gold_in_label_space": True,
+                    "registration": registration,
+                    "imagemap_label": "KA" if registration == "lineara_imagemap" else None}
+
+        ours = [row("A-Inscription.jpg", 0, False), row("B-Inscription.jpg", 0, True), row(shared, 0, False),
+                row(shared, 1, True), row("PSZa2-Inscription.jpg", 0, False, "misregistered")]
+        both = [dict(r, top1_ok=True, top5_probs=[0.9, 0.1]) for r in ours]
+        s = bench.summary(ours)
+        self.assertEqual([s[k]["n"] for k in ("all", "all_not_in_training", bench.LIKE_FOR_LIKE,
+                                              bench.LIKE_FOR_LIKE_CLEAN)], [5, 3, 4, 2])
+        self.assertEqual(bench.paired(ours, both)["top1_ok"]["bothros_only"], 2)
+        self.assertEqual(bench.paired(ours, both, clean=True),
+                         {"n": 2, "top1_ok": {"bothros_only": 1, "ours_only": 0, "mcnemar_exact_p": 1.0},
+                          "top5_ok": {"bothros_only": 0, "ours_only": 0, "mcnemar_exact_p": 1.0}})
+        with tempfile.TemporaryDirectory() as t:
+            # a result stored before the '_not_in_training' strata existed
+            old = {k: v for k, v in s.items() if not k.endswith(bench.NOT_IN_TRAINING)}
+            old_both = {k: v for k, v in bench.summary(both).items() if not k.endswith(bench.NOT_IN_TRAINING)}
+            stored, other = Path(t) / "result.json", Path(t) / "other.json"
+            stored.write_text(json.dumps({"classifiers": ["v3"], "ours": {"summary": old, "rows": ours},
+                                          "bothros": {"summary": old_both, "meta": {}, "rows": both},
+                                          "paired": bench.paired(ours, both)}), encoding="utf-8")
+            other.write_text(json.dumps({"classifiers": ["v1"], "ours": {"rows": [dict(r, top5=["KA"], top1_ok=True)
+                                                                                  for r in ours]}}), encoding="utf-8")
+            before = stored.read_bytes()
+            with contextlib.redirect_stdout(io.StringIO()):
+                out, unchanged = bench.resummarise(stored, [other])
+            self.assertEqual((out, unchanged, stored.read_bytes()),
+                             (Path(t) / "result.resummarised.json", True, before))
+            res = json.loads(out.read_text(encoding="utf-8"))
+            self.assertEqual(res["ours"]["summary"][bench.LIKE_FOR_LIKE_CLEAN]["n"], 2)
+            self.assertEqual(res["paired_not_in_training"]["top1_ok"]["bothros_only"], 1)
+            v = res["versus"][0]["strata"][bench.LIKE_FOR_LIKE_CLEAN]
+            self.assertEqual((v["n"], v["first_choice_differs"], v["top1_ok"]["other_only"]), (2, 1, 1))
+            with self.assertRaises(SystemExit):  # a re-summarised output is not a stored result
+                bench.resummarise(out)
+            # a stored stratum that no longer comes out the same is reported
+            moved = {**old, "all": {**old["all"], "n": 6}}
+            stored.write_text(json.dumps({"classifiers": ["v3"], "ours": {"summary": moved, "rows": ours}}),
+                              encoding="utf-8")
+            with contextlib.redirect_stdout(io.StringIO()):
+                self.assertFalse(bench.resummarise(stored)[1])
+            # and so is a stored comparison without the shared photographs (results written since 2026-10-21)
+            stored.write_text(json.dumps({"classifiers": ["v3"], "ours": {"summary": s, "rows": ours},
+                                          "bothros": {"summary": bench.summary(both), "meta": {}, "rows": both},
+                                          "paired": bench.paired(ours, both),
+                                          "paired_not_in_training": {**bench.paired(ours, both, clean=True), "n": 3}}),
+                              encoding="utf-8")
+            with contextlib.redirect_stdout(io.StringIO()):
+                self.assertFalse(bench.resummarise(stored)[1])
 
     def test_decode_top1_without_lm(self):
         lines_c = [[((0, 0, 1, 1), [("KU", 0.6), ("KA", 0.4)]), ((2, 0, 3, 1), [("RO", 0.9), ("RU", 0.1)])]]

@@ -619,24 +619,77 @@ BOTHROS (github.com/jmacdonald263/bothros: YOLO11s detector + ConvNeXt-Tiny clas
 Linear A "classifier oracle" of 79.3 % top-1. That is: the classifier is given the true box of each of 87 signs on 52
 held-out tablets and must name the sign. BOTHROS ships those boxes.
 
-We reproduced the 79.3 % with its benchmark weights and its own harness. All 52 photographs are byte-identical to
-lineara.xyz files. For the comparison our classifiers were retrained without those 52 tablets (`make_bench_work.py`).
-`benchmark_bothros.py` scores both models sign by sign.
+We reproduced the 79.3 % with its benchmark weights and its own harness (2026-09-24). All 52 photographs are
+byte-identical to lineara.xyz files. For the comparison our classifiers were retrained without those 52 tablets
+(`make_bench_work.py`). `benchmark_bothros.py` scores both models sign by sign. The oracle reads single boxes, so the
+sequence model and the word breaks play no part.
 
-The benchmark was run with the previous default's recipe (v1 + v3, 43fe7cf maps) and has not been rerun for the
-2026-10-12 default.
+The benchmark was first run with the previous default's recipe (v1 + v3, 43fe7cf maps). On 2026-10-21 it was rerun for
+the 2026-10-12 default with the same protocol:
+- The work directory holds copies of arm b's indexes (PR #14's maps; arm b's directory was only read), with the same
+  52 tablets moved out of training and validation: 97 lineara.xyz images (48 photographs, 49 drawings) and 50 SigLA
+  drawings, but no Linear B images. These are the images moved in 2026-09; no image filed under those tablets is left
+  in training or validation. Three of the 52 photographs are also filed under other tablets, and those copies stayed in
+  training, in 2026-09 as now (the same photograph, cropped differently): HT Wa 1005's photograph is
+  HTWa1018-Inscription and shows HT Wa 1018 (R715; GORILA II 68), KH Wc 2034's is KHWc2035-Inscription and shows
+  KH Wc 2035 (GORILA III 127), and KH Wc 2110's own photograph is also filed as KHWc2109-Inscription (GORILA III 145).
+  The SigLA and Linear B indexes are byte-identical to 2026-09's. The lineara.xyz training set has 242
+  more crops than in 2026-09 (11,888 against 11,646): 233 from the images saved under escaped names and 9 net from
+  PR #14's maps.
+- v1 and v3 were retrained there with arm b's recipe: the code arm b was trained with, the same epochs and the same
+  seeds. The classifier choice is arm b's, made on its validation split: v3 with three windows (margins 0.06, 0.12,
+  0.20).
+- BOTHROS's side is its per-item records of 2026-09. Its `la_oracle.json` is unchanged (clone 6bcaae4): the same 87
+  boxes, and the SHA-256 prefix recorded in those records.
+- The photographs were staged again from lineara.xyz 43fe7cf. For HT Wa 1005, arm b reads PR #14's replacement picture.
+  The benchmark crops the upstream picture, the one BOTHROS boxed (HT Wa 1018's photograph, see below).
+- Control: the 2026-09 classifiers read the restaged photographs with today's code. On all 87 boxes they give exactly
+  their 2026-09 readings.
 
-| Signs | n | BOTHROS | ours v1 + v3 (the reader then) | ours v3 | ours v1 + v2 (before v3) |
-|---|---|---|---|---|---|
-| all boxes (BOTHROS's protocol) | 87 | 79.3 % | 44.8 % | 41.4 % | 39.1 % |
-| box confirmed by lineara.xyz, same label in both annotations, a sign we can name | 58 | 84.5 % | 65.5 % | 60.3 % | 56.9 % |
-| the same signs, right answer among the top 5 | 58 | 87.9 % | 86.2 % | 87.9 % | 84.5 % |
-| boxes that frame no sign (PSZa2) | 16 | 75.0 % | 0 % | 0 % | 0 % |
+| Signs | n | BOTHROS | ours: the default since 2026-10-12 (v3, three windows) | ours v1 + v3 (the previous default, 2026-09) | ours v3 (2026-09) | ours v1 + v2 (before v3) |
+|---|---|---|---|---|---|---|
+| all boxes (BOTHROS's protocol) | 87 | 79.3 % | 47.1 % | 44.8 % | 41.4 % | 39.1 % |
+| box confirmed by lineara.xyz, same label in both annotations, a sign we can name, photograph not found in our training data | 54 | 83.3 % | 70.4 % | 66.7 % | 61.1 % | 57.4 % |
+| the same signs, right answer among the top 5 | 54 | 87.0 % | 87.0 % | 87.0 % | 88.9 % | 85.2 % |
+| boxes that frame no sign (PSZa2) | 16 | 75.0 % | 0 % | 0 % | 0 % | 0 % |
 
-**Where the like-for-like comparison stands.** On confirmed boxes BOTHROS still names the sign first time more often
-than our reader. Sign by sign, BOTHROS alone is right on 14 signs and ours alone on 3 (exact McNemar p = 0.013); with
-v1 + v2 it was 18 against 2 (p = 0.0004). Among the top 5 the two are level (5 against 4). The v1 + v3 set was chosen on
-our validation split, not on this benchmark.
+Without the four boxes on the three photographs also filed under other tablets, the first row has 83 boxes: BOTHROS
+78.3 %, the default 47.0 %.
+
+Retrained in 2026-10 in the same way, two more configurations score:
+- v1 + v3 with one window (the previous default's set and the PR #14 test's fixed configuration): 46.0 %, 68.5 %,
+  87.0 % and 0 % on these rows;
+- v3 with one window: 47.1 %, 70.4 %, 87.0 % and 0 %.
+
+The three windows change 8 of the 87 first choices. One of them becomes right and one becomes wrong.
+
+**Where the like-for-like comparison stands.** On confirmed boxes BOTHROS still names more signs first time than our
+reader: 83.3 % (95 % Wilson interval 71.3-91.0 %) against 70.4 % (57.2-80.9 %).
+
+Sign by sign, with exact McNemar p:
+
+| Our reader | BOTHROS alone right | Ours alone right | p |
+|---|---|---|---|
+| the default | 9 | 2 | 0.065 |
+| the previous default | 12 | 3 | 0.035 |
+| v1 + v2 | 16 | 2 | 0.0013 |
+| v1 + v3, retrained in 2026-10 | 10 | 2 | 0.039 |
+
+With 54 signs the default's gap is not significant at the 0.05 level. Among the top 5 the two are level (4 against 4,
+p = 1).
+
+Of these 54 signs, the default names 5 that the previous default missed and misses 3 that it named (p = 0.73). The gain
+is within noise. The default's set was chosen on our validation split, not on this benchmark; that split holds 12 images
+of six of the 52 tablets (14 boxes, 7 of them benchmark boxes), as the main work directory's did in 2026-09. v3 with one
+window scores the same totals here.
+
+**Strata.** A box counts as confirmed when it coincides with a box of lineara.xyz's 43fe7cf map of the same photograph
+(`--strata-index`; upstream master 9c81beb gives the same strata), as in 2026-09. Counted as in 2026-09, with the four
+boxes on the three shared photographs, the set has 58 signs: BOTHROS 84.5 %, the default 69.0 % (11 against 2,
+p = 0.022), the previous default 65.5 % (14 against 3, p = 0.013). On those four boxes every reader of ours gives the
+training copy's label (SI and KA from HT Wa 1018, O from KH Wc 2035, *86+*188 from KH Wc 2109): two count as wrong, two
+as right. PR #14 replaces the HT Wa 1005 photograph; against its maps those two boxes are unconfirmed (56 signs), and
+the other two shared photographs remain.
 
 **The benchmark is not clean.**
 - All 16 PSZa2 boxes lie on blank stone or on the paper background, checked at full resolution. The inscription runs
@@ -646,6 +699,17 @@ our validation split, not on this benchmark.
 - Whether other held-out tablets leaked cannot be settled from outside. The checkpoint's own validation accuracy
   (0.593, on crops of its training tablets) is lower than its held-out 0.793. That fits leakage, but it also fits an
   easy held-out set: mostly one-sign roundels and frequent signs.
+- Three photographs are also lineara.xyz images of other tablets on which our classifiers were trained (see above);
+  their four boxes are left out of the like-for-like set. BOTHROS gives the held-out tablet's label on all four. On
+  the two where lineara.xyz's map of the same photograph under the other number differs, it gives DA (confidence 0.95)
+  where that map has SI, and O (0.65) where it has *86+*188. The first photograph shows HT Wa 1018 (GORILA II 68), so
+  BOTHROS names DA, the label of lineara.xyz's HT Wa 1005 map, on the sign HT Wa 1018's map labels SI, as it names
+  PSZa2's blank patches; on one box this is not counted as a shown leak. The second is KH Wc 2110's own photograph
+  (GORILA III 145): O is right, and the training copy's *86+*188 is wrong.
+- A screen of all lineara.xyz pictures (2026-10-23: local features over every series, verified by alignment and by
+  eye) found no other benchmark photograph among our training images. It would miss mirrored copies. The same screen
+  found misfiled pictures in other lineara.xyz records (to be sent upstream); none of them is among the 24 held-out
+  documents of our own test split.
 - One box (HTWa1298) has zero size; both harnesses skip it.
 - 7 of the 69 boxes that coincide with lineara.xyz boxes are labelled differently in the two annotations:
   - RA / RA2 (HTWa1008, HTWa1011);
@@ -655,9 +719,9 @@ our validation split, not on this benchmark.
   Our models follow lineara.xyz, so their "RA2" on HTWa1008 and HTWa1011 is lineara.xyz's reading of those signs.
 
 **Known weaknesses:**
-- On photographs, numerals and small strokes are often missed. With the previous default, the first choice for a sign
-  was still wrong more often than BOTHROS's when the right one was among the top 5 (see the benchmark, which has not
-  been rerun for the 2026-10-12 default).
+- On photographs, numerals and small strokes are often missed. The default's first choice for a sign is still wrong
+  more often than BOTHROS's when the right one is among the top 5 (see the benchmark, rerun for the 2026-10-12
+  default).
 - The detector costs about 7 points of signs found on photographs (63.5 % with its boxes, 70.6 % with the true
   boxes). A detector at higher resolution is the next lever; training one here is CPU-bound on the loader.
 - Training images are mostly scans of printed plates, so accuracy on museum photos is lower.
@@ -783,20 +847,33 @@ python eval_rulings_pr14.py --common-index ARMS/b/data/index.json   # ruling lin
 # and once all three arms are done:
 python compare_default_pr14.py --root ARMS --main MAIN   # the registered test; --expectation prints the expectation
 
-# benchmark against BOTHROS (its clone with weights in BOTHROS_DIR; lineara.xyz photographs under BOTHROS_IMAGES
-# at the relative paths of its la_oracle.json; its eval/eval_classifier_oracle.py writes the per-item records)
-python make_bench_work.py BENCH  # indexes with BOTHROS's held-out tablets moved out of train/val
-# with LINA_SIGNREADER_WORK=BENCH: train_classifier.py 30; train_classifier_v2.py 18 12; train_classifier_v3.py 15 10;
-# copy results/classifier_choice.json from the main work directory (the choice is made on its val split); then
-python benchmark_bothros.py --cls v1,v2 --bothros-records oracle_la_classifier_la_oracle.json
+# benchmark against BOTHROS (its clone in BOTHROS_DIR; lineara.xyz photographs under BOTHROS_IMAGES at the relative
+# paths of its la_oracle.json; its eval/eval_classifier_oracle.py, run with its weights, writes the per-item records
+# RECORDS; the 2026-10-21 rerun rebuilt RECORDS from the rows of the 2026-09 results)
+# with LINA_SIGNREADER_WORK=ARMS/b (the default's directory; it has no sign table, hence --labels):
+python make_bench_work.py BENCH --labels MAIN/la_code_labels.json   # indexes with BOTHROS's tablets out of train/val
+# with LINA_SIGNREADER_WORK=BENCH: train_classifier.py 30; train_classifier_v3.py 15 10 (train_classifier_v2.py 18 12
+# for v2); copy results/classifier_choice.json from ARMS/b (the choice is made on its val split); then
+python benchmark_bothros.py --cls v3 --strata-index MAIN/data/index.json --bothros-records RECORDS   # the default
+python benchmark_bothros.py --cls v1,v3 --tta 0.12 --strata-index MAIN/data/index.json --bothros-records RECORDS
+# --tta 0.12: one window for v3, as in 2026-09 (default: the windows chosen on val); --strata-index
+# MAIN/data/index.json: lineara.xyz 43fe7cf's maps, the strata of 2026-09 (default: BENCH's own index, PR #14's maps)
+# each run overwrites BENCH/results/benchmark_bothros.json: keep a copy per configuration. RECORDS needs only meta and,
+# per box, tablet, gt_idx, top5, top5_probs, correct1, correct5 (rebuilt on 2026-10-21 from the bothros rows of the
+# 2026-09 results). The 2026-09 bench: the same with LINA_SIGNREADER_WORK=MAIN for make_bench_work.py and the choice
+# copied from MAIN.
+python benchmark_bothros.py --resummarise COPY.json   # a copy of a stored result, scored again from its rows with
+# today's stratum definitions (the rows keep their stored registrations; no torch): writes COPY.resummarised.json
+# next to it; --versus OTHER.json adds a sign-by-sign comparison with another stored configuration. The figures for
+# 54 signs of the 2026-09 runs come from re-summarised copies of their results.
 ```
 
-The models of the main work directory and the benchmark's classifiers were trained before `build_dataset.py` found the
-lineara.xyz images saved under escaped file names ('?', '<', '>'; fixed 2026-10-04). The main work directory holds the
-previous default (v1 + v3, 43fe7cf maps), v4, detector v2 and the collation readers. The INSCRIBE runs, both PR #14
-tests and the default adopted on 2026-10-12 were trained with those images. Rebuilding `index.json` from the 43fe7cf
-clone now adds those 27 images (235 boxes: 25 training images and 2 validation images, none held out). Ten of the new
-training boxes are '*21M' (on PH(?)31a/b). That brings '*21M' from 4 to 14 training boxes and makes it a class, so there
-are 154 classes instead of 153 and the class numbers after it shift by one. `build_sigla.py` takes its splits from
-`index.json`, so four SigLA documents then change split: KNZg<21> and THE8 move to training, PE6 and PHWc42 to
-validation. Otherwise the three dataset indexes are reproduced exactly.
+The models of the main work directory and the 2026-09 benchmark's classifiers were trained before `build_dataset.py`
+found the lineara.xyz images saved under escaped file names ('?', '<', '>'; fixed 2026-10-04). The main work directory
+holds the previous default (v1 + v3, 43fe7cf maps), v4, detector v2 and the collation readers. The INSCRIBE runs, both
+PR #14 tests, the default adopted on 2026-10-12 and the 2026-10 benchmark's classifiers were trained with those images.
+Rebuilding `index.json` from the 43fe7cf clone now adds those 27 images (235 boxes: 25 training images and 2 validation
+images, none held out). Ten of the new training boxes are '*21M' (on PH(?)31a/b). That brings '*21M' from 4 to 14
+training boxes and makes it a class, so there are 154 classes instead of 153 and the class numbers after it shift by
+one. `build_sigla.py` takes its splits from `index.json`, so four SigLA documents then change split: KNZg<21> and THE8
+move to training, PE6 and PHWc42 to validation. Otherwise the three dataset indexes are reproduced exactly.
