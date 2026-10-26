@@ -12,7 +12,7 @@ visualisations, and git history. Do not mass-renumber or move them.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r732`
+- 2026 reevaluation programme: `r687`–`r733`
   ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)), with
   `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731` and `r732` (the
   errata data and the adoption re-runs).
@@ -408,8 +408,9 @@ two R654 variants resolved (HT 10a, HT 17), flags on nine records and a note on 
 build(with_r732=False) rebuilds R731's layer byte for byte. `r732_current_corpus_adoption.py` re-runs everything that
 reads the current corpus. R699's label goes back to INDETERMINATE (p 0.151; 0.218 on R731's layer), and R711's verdict
 stays CURRENT_CORPUS_RUN_FAIL (R703). R712 stays SYNOPSIS_REVISED, but C22 (R525's entry ordering) now fails as
-registered, so R714 lists R525 as qualified; C16 (R458's diachronic axis) holds with a moved value, C15 (the formula
-share, 94.5%) holds again, and R564 (C28) no longer runs. A post-hoc decomposition (one test layer per G4 record, read
+registered, so R714 lists R525 as qualified (R733, below, traces the failure to R525's parser); C16 (R458's diachronic
+axis) holds with a moved value, C15 (the formula share, 94.5%) holds again, and R564 (C28) no longer runs. A post-hoc
+decomposition (one test layer per G4 record, read
 with the rounds' own functions) shows that C22's and C16's moves are R732's notation meeting legacy parsers, not new
 evidence: R525 sees damage only in the lacuna glyph, so joining HT 128b's lacuna token into `RU-[?]-[?]` lets it count
 a line with two lost signs, and HT 38's corrected sheep sign is written QI, which neither R525's nor R458's commodity
@@ -420,6 +421,33 @@ registered outputs, keeps both verdicts; its repository benchmark loses four pai
 in one record G4 corrects. The sign reader's scores do not move. R729's, R730's and R731's errata modules read R710's
 default build() and must not be re-run after R732; R731's adoption script stops with a message if run again, as
 R716's, R728's, R729's and R730's do.
+
+R733 re-tests R525's entry-ordering claim, whose failure on R732's layer (R712's C22) R732's decomposition had traced to
+R525's parser. By the user's decision of 2026-10-23 it was registered in 36f22b1
+(`docs/R733_R525_NOTATION_REGISTRATION.md`) before any of its arms was computed on either current layer, and its script
+was committed before the registered run. `r733_r525_notation_retest.py` runs R525's own code, executed from its
+committed blob, under three parsers: R525's original one; L, which decides the verdict (a token without `+` that holds
+`[?]` marks its line damaged, and the token QI is the commodity OVIS); and LB, a sensitivity with no weight (L, with
+edge brackets outside `+` tokens read as damage too). Every call is decided on a fresh stream of 1,000,000 shuffles per
+test, with the same seeds on every layer and for every parser. Every control passes: each parser reproduces R525's
+committed results on the baseline; the baseline rewritten in the current notation makes R525's committed code print
+R712's failure pattern, while the arms recover R525's committed results where they read the notation; the fresh-stream
+engine replays R525's own stream exactly; and the gates confirm the pinned inputs, R712's committed C22 rows, R732's
+recorded values and the census, by which commodity grouping (H2) and the blocking of personnel against commodities (H4)
+are one computation on both layers. Verdict NOTATION_ARTEFACT: under L, C22 holds on R731's and R732's layers with
+R525's committed labels (H2 SUPPORTED, p 0.008825; H4 UNDETERMINED, p 0.043968). On the same stream the original parser
+holds on R731's layer and fails on R732's, as R712 recorded. LB fails on both layers (FAILS_UNDER_NOTATION): it reads
+464 and 461 lines more than L, and every one in a record aligned with the baseline keeps its damage there only in the
+glyph field (390 and 386; 74 are in records not aligned, and R525 already flags KH 79 .2 on the baseline); no control
+calibrates it, and the difference is reported, not resolved. Reported: A1, the baseline read with L after flagging the
+lines that L adds on R731's layer in records aligned with the baseline (33 of 37), holds; A2: under L, 23 of H2's 47
+single-tablet removals give another decided label (5 more are on the line), and 9 of H4's 13 do. By the registered
+reading the failure of R712's C22, and with it R714's downgrade of R525, came from R525's parser not reading R732's
+notation, not from R732's corrections; this does not make C22 robust, show that entries are free-order (R525's tests
+have no positive control), make R712's FAILS row wrong as a record of what R525's committed code reads, or mean that
+R525 otherwise reads the current corpus as it reads the baseline. R733 edits no other round's output; by the user's
+decision of 2026-10-26, R714 marks the downgrade as a notation artefact, citing R733, once R734's adoption
+regenerates it.
 
 ## Cretan Hieroglyphic legacy guard
 

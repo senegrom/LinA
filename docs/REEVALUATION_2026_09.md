@@ -936,7 +936,10 @@ universe, and function-assigned word types fall from 74.8% to 66.4%. The synopsi
 as ~48%; the source says 42%, and 40% on the current corpus. The \*309-family verdict rests mostly on damaged
 entries of one tablet and can no longer be rechecked by its own code (since R732 that code does not run at all, §28).
 Since R732 the entry-ordering claim (R525) also fails as registered; a post-hoc decomposition traces the failure to the
-layer's new notation meeting R525's parser rather than to new evidence (§28).
+layer's new notation meeting R525's parser rather than to new evidence (§28). R733's registered re-test, with a parser
+that reads that notation, finds R525's committed calls holding on both current layers, though single tablets can turn
+them; for commodity grouping and the blocking of personnel against commodities the two layers are one computation, not
+a replication (§29).
 
 **Most nulls lack a positive control.** Read against R688's rule, most of the synopsis's nulls were never
 positive-controlled. Only two are: Khania's parallel systems, and the chancery's absence outside Haghia Triada.
@@ -982,7 +985,8 @@ That keeps 238 scripts. Another 58 serve only the old browse layer (the dashboar
 outcome.
 
 The 136 important pre-R687 results that still hold are listed in one table, with R712's and R713's corrections
-attached. Seven of them are now qualified rather than current (eight since R732, which adds R525; §28).
+attached. Seven of them are now qualified rather than current (eight since R732, which adds R525, §28; R733 traces that
+downgrade to R525's parser, and by the user's decision of 2026-10-26 R714 marks it as a notation artefact, §29).
 
 On 2026-09-25 both removable tiers were purged: 481 scripts with their results files, and the old dashboard, viz
 and index pages.
@@ -1423,8 +1427,9 @@ they list OVIS, which no layer writes, so the token drops out of both commodity 
 OVIS. With HT 38's QI written OVIS, R458 returns its values from before R732. Some of these calls sit within 2 Monte
 Carlo SE of R525's lines at its 20,000 shuffles, so its one random stream, not the records, decides them; on a fresh
 stream H2 comes back, decided, only with both records reverted. Whether R714 should mark the downgrade as a parser
-artefact is the user's call. C15's status moves with step H's edge marks, not with G4: R559 drops a token with an edge
-bracket as damaged, and the new layer's share sits 0.05 points above the line that R712's tolerance draws.
+artefact was the user's call; R733 tests the reading's C22 part in a registered round (§29), and C16 (R458) is outside
+it. C15's status moves with step H's edge marks, not with G4: R559 drops a token with an edge bracket as damaged, and
+the new layer's share sits 0.05 points above the line that R712's tolerance draws.
 
 Other values move without a change of status. The entry template's C is 0.994 (0.992). Coverage v3 reads 9.0% of 946
 word types (8.9% of 955) and leaves 24.7% opaque (24.9%); the open-and-opaque residue is 220 tokens, 4.73% (215,
@@ -1445,6 +1450,83 @@ Left open: KH 79's duplicate token lists and splitting PK Zb ? (the user's call)
 the screening flagged but did not read on GORILA's pages; a notation for a gap of unknown length; the lacuna-notation
 differences between the glyph strings and the token lists; Younger's bullets in 35 documents; GORILA's apparatus
 alternatives beyond the sample R732 records; and the PH(?)31b facsimile's image map, one sign off (upstream).
+
+## 29. R525's entry ordering with a notation-aware parser (R733)
+
+R732's adoption found R712's C22, the synopsis's entry-ordering claim from R525, failing on R732's layer, and its
+post-hoc decomposition traced the failure to the layer's notation meeting R525's parser (§28). R525 counts a line as
+damaged only when one of its tokens holds the lacuna glyph, so the lost signs R732 writes as [?] inside a word
+(HT 128b's RU-[?]-[?], TY 3a's A-DU-[?]-[?]) enter its tests as intact lines; and its commodity lexicon lists OVIS, not
+QI, the sign HT 38's sheep is now written with. On 2026-10-23 the user decided to re-test R525 "with a damage test that
+reads [?] and a lexicon that names QI, on both layers (R731's and R732's)", in a new round registered before it ran.
+R733 was registered in 36f22b1, after two pre-registration reviews and before any of its arms was computed on either
+layer (`docs/R733_R525_NOTATION_REGISTRATION.md`). Its script (45ca7df) was committed before the registered run, which
+used it unchanged. A second run of the script reproduces every output byte for byte.
+
+**The design.** R525's own code runs from its committed blob with only its damage flag and its lexicon wrapped; its
+seed, shuffle counts, pools, statistics and label rules are unchanged. The deciding parser, L, marks a line damaged when
+a token without '+' holds [?], and reads the token QI as OVIS. A sensitivity parser, LB, also reads edge brackets
+outside '+' tokens as damage and has no weight in the verdict; R525's original parser runs beside both. Every call is
+decided on a fresh stream of 1,000,000 shuffles per test, with the same seeds on every layer and for every parser;
+R525's own stream (20,000 shuffles per test, 50,000 for the roster null) is reported beside it. The census fixed one
+fact before registration: under either arm R732's corrections do not reach commodity grouping (H2) or the blocking of
+personnel against commodities (H4). R732's move in those two tests therefore could not survive, and for them the two
+layers are one computation, not a replication. What the run could decide was L's level: whether R525's committed calls
+hold on the current corpus once its parser reads the lost-sign notation and names QI.
+
+**Every control passed.** Each parser reproduces R525's committed results file on the baseline, but the baseline has no
+[?] outside '+' tokens, so this is a regression check, not a test of the damage rule. The positive control rewrites the
+baseline in the current notation with its content unchanged: the bare lacuna tokens of 16 entry lines become separate
+[?] tokens (in a second version, HT 128b .3's and KN 22c .1's become breaks), and its three standalone CAP become QI.
+From these changes of notation alone R525's committed code prints R712's failure pattern, while L gives R525's committed
+results where it reads the notation (the [?] tokens) and LB on both versions. The fresh-stream engine replays R525's own
+stream on the baseline's pools and reproduces every committed number. The original parser reproduces R712's committed
+C22 rows on both layers and R732's recorded values, and the census facts held in the run.
+
+**The verdict is NOTATION_ARTEFACT.** Under L, C22 holds on both layers with R525's committed labels, every call
+decided:
+- quantity sort REJECTED (192 tablets; effect +0.042, below R525's 0.05; p 0.00002);
+- commodity grouping SUPPORTED (47 tablets; G 0.666 against 0.541, p 0.008825, one computation for both layers);
+- roster order UNDETERMINED (7 pairs, fewer than R525's 8);
+- the blocking of personnel against commodities UNDETERMINED (13 tablets; p 0.043968, one computation for both layers).
+
+On the same stream the original parser holds on R731's layer and fails on R732's (there commodity grouping has p 0.023
+and the blocking p 0.143), as R712 recorded from R525's one stream; on R731's layer L leaves every call where the
+original parser puts it.
+
+The registered reading: with the lost-sign notation read as damage and QI named, R525's committed calls hold on the
+current corpus, on R731's and R732's layers. The failure of R712's C22 on R732's layer, and with it R714's downgrade of
+R525, came from R525's parser not reading R732's notation, not from R732's corrections. For H2 and H4 that half was
+fixed by the census; the run decided only that C22 holds at L's level. It does not mean that C22 is robust (its calls
+turn on few records; below), that entries are free-order (R525's tests have never had a positive control, so their
+REJECTED and UNDETERMINED labels are not evidence of absence; R688), that R712's FAILS row is wrong as a record of what
+R525's committed code reads, or that R525 otherwise reads the current corpus as it reads the baseline (the registration
+lists what it reads differently there under every parser, among them complex signs written with '+' and step H's
+brackets on words it types by spelling; these readings are part of every current-layer label). R733 edits no other
+round's output. By the user's decision of 2026-10-26, R714 marks the downgrade as a notation artefact, citing
+R733, once R734's adoption regenerates it.
+
+**The sensitivity differs.** Under LB, C22 fails on both layers (FAILS_UNDER_NOTATION): commodity grouping sits on the
+0.01 line (39 tablets, p 0.010146) and the blocking is SUPPORTED (13 tablets, p 0.007194); on R731's layer LB moves
+R525's calls (R731_MOVED: through lines that R525's committed run read as intact; it does not mean that R731's
+corrections were wrong). LB reads 464 lines more than L on R731's layer and 461 on R732's. Every one in a record aligned
+with the baseline keeps its damage there only in the glyph field (390 and 386), except KH 79 .2 on R732's layer, which
+R525 already flags on the baseline; 74 are in records not aligned. LB therefore measures R525 with the glyph field's
+damage read, a question the registration does not ask, and no control calibrates it. The difference is reported, not
+resolved.
+
+**Two reported analyses.** A1 marks on the baseline the lines that L reads as damaged on R731's layer and the original
+parser does not, in records whose entry lines align with the baseline's (33 of the 37: lost signs that the baseline
+writes as dividers or keeps only in its glyph field, and HT 29 .2), and reads the baseline with L: C22 holds there too.
+A2 counts the single tablets each call turns on (100,000 shuffles, fixed seeds). Under L, removing any one of 23 of
+commodity grouping's 47 tablets makes it UNDETERMINED, and 5 more removals put it on the line; 9 of the blocking test's
+13 tablets turn that call, 8 to REJECTED and one to SUPPORTED. On the baseline, under the original parser, no single
+tablet turns commodity grouping and 6 of 14 turn the blocking. C22 holds at L's level, on calls that single tablets can
+turn.
+
+Left open: a planted-signal power analysis of R525's tests (R688), whose power R733's labels inherit; R525 with the
+glyph field's damage read as such, which would change its baseline results too and needs its own control; and R458
+(C16), whose lexicon has the same QI gap.
 
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;

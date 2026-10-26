@@ -3,7 +3,7 @@
 ## Function recovered, language mostly not — a descriptive program over the 1,721-inscription corpus
 
 *Author: G. Heise (project lead, computational analysis)*
-*Program period: Rounds 1-732 (2025-2026). Authoritative state: `STATE.md`; standalone paper: `PAPER_admin_system.md`; full corpus rendering: `CORPUS_TRANSLATION.md`.*
+*Program period: Rounds 1-733 (2025-2026). Authoritative state: `STATE.md`; standalone paper: `PAPER_admin_system.md`; full corpus rendering: `CORPUS_TRANSLATION.md`.*
 
 > **This abstract was rewritten (2026-07-06) to describe the current program.** The project's early phase (Rounds 1-417) pursued a probabilistic *substrate-affiliation localization*. The **R410-R417 critical self-audit** corrected that program's headline statistics (a 16-event Fisher composite, a "perfect classifier" AUC) and re-bounded its central posterior to a prior-dominated ~16% range; the project then ran as a purely **descriptive** reconstruction. The affiliation inference is retained below only as the modest, firewalled hypothesis it now is — it is not the program's result. The earlier affiliation abstract is preserved in the project's git history.
 

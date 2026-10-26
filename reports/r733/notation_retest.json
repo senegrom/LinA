@@ -1,0 +1,3759 @@
+{
+ "round": "R733",
+ "mode": "registered",
+ "registration": {
+  "path": "docs/R733_R525_NOTATION_REGISTRATION.md",
+  "sha256_lf": "c35ae8513d0ed4375cf365121b46ee6619af49be5941c08c7351f261486a1dde"
+ },
+ "script": {
+  "path": "analysis/r733_r525_notation_retest.py",
+  "sha256_lf": "f664699563acafafdfa65358f0900f5ad75774d38f2b8e48140e06f8e727342d"
+ },
+ "python": "3.14.5",
+ "nperm": {
+  "fresh": 1000000,
+  "r732": 100000,
+  "fragility": 100000
+ },
+ "own_stream": {
+  "seed": 525,
+  "nperm": {
+   "H1": 20000,
+   "H2": 20000,
+   "H2_hoisted": 20000,
+   "H4": 20000,
+   "H3": 50000
+  }
+ },
+ "census": {
+  "file": "notation_census.json",
+  "sha256": "54c1785ed5766df4dc3293b80f0f5957abfec9417836820af604bd28181d2692"
+ },
+ "controls": {
+  "G1": {
+   "layer baseline": "394ce8551dee:data/lineara.xyz/inscriptions.json blob 6ff14f80409d03216b77dcb6d54a6f2a35443fe7 sha256 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4",
+   "layer r731": "55d2e7aadc95:data/corpus_current/linear_a_current.json blob 1c8002192f8fdbe10cbd2adf063c23b02ef76265 sha256 6b7bdb9945bd502675b8bc248716dc3d31b56ff3d7b7219ec6128b179691c22e",
+   "layer r732": "394ce8551dee:data/corpus_current/linear_a_current.json blob 2d2cbf13d0bd91df8ac60a8b922cdd8d14fa0dc4 sha256 1300f4e619e7641e101a1ccbb578af4feb2131905d723e78b095a5b9b29b5232",
+   "code r525": "394ce8551dee:analysis/r525_entry_ordering_conventions.py blob 80f41c81745a980dddbc9f5dbde04eafc2e558b6 sha256 a787ada75a8969cd574eff2d1f449f30311784d6d7c60afa288acc8cfa452738",
+   "code r525_results": "394ce8551dee:analysis/r525_entry_ordering_conventions_results.txt blob 10c234ec2867e9d37a6abdf29282e08c9069d227 sha256 2b2c35b4043ee151e871544cbb56e96e4b64bc4f4a3bd2e1bcba6a3058883aad",
+   "code r712": "394ce8551dee:analysis/r712_synopsis_recheck.py blob 919cb1ec01228f5cb7cb3755b30f2446f0223ed1 sha256 2ab93b7b433f3b79e37f92135ccce7c834f8559d3eaad2806da6b509b01be7bd",
+   "report r712_on_r731": "55d2e7aadc95:reports/r712/synopsis_recheck.json blob 6c07525d641c83d6c157b64354d137abf9f3272e sha256 e4a30f4dce41a37bcea8f2184c954a2365424a6af98d1245250cd6a5cf75e8bb",
+   "report r712_on_r732": "394ce8551dee:reports/r712/synopsis_recheck.json blob 40204d319aae729a483e50e8941844c0216fe586 sha256 977a1c8ab06c01531bbae145d9da0ff0ca6a367c3936be97f58c6d060054f69c",
+   "report r732_adoption": "394ce8551dee:reports/r732/current_corpus_adoption.json blob 1bcb09e22eb30c976df8d934069655d6d0aea9e7 sha256 dc20606c1cc1a8c2db656462461a55b7f672b617ee8e365caa4c06d18cf0b08a"
+  },
+  "expected_G6_G7": {
+   "r731": {
+    "labels": {
+     "H1": "REJECTED",
+     "H2": "SUPPORTED",
+     "H3": "UNDETERMINED",
+     "H4": "UNDETERMINED"
+    },
+    "r712_status": "HOLDS",
+    "quantities": {
+     "H2_n": 47,
+     "H2_G": 0.6668,
+     "H2_null": 0.5405,
+     "H2_p": 0.0079,
+     "H2_effect": 0.1262,
+     "H2_perfect": 22,
+     "H4_n": 14,
+     "H4_G": 0.8226,
+     "H4_null": 0.6862,
+     "H4_p": 0.02955,
+     "H4_effect": 0.1364,
+     "H4_perfect": 9
+    },
+    "state_labels": {
+     "H1": "REJECTED",
+     "H2": "SUPPORTED",
+     "H3": "UNDETERMINED",
+     "H4": "UNDETERMINED"
+    },
+    "r732_fresh_p": {
+     "H2": 0.00762,
+     "H4": 0.02816
+    }
+   },
+   "r732": {
+    "labels": {
+     "H1": "REJECTED",
+     "H2": "UNDETERMINED",
+     "H3": "UNDETERMINED",
+     "H4": "REJECTED"
+    },
+    "r712_status": "FAILS",
+    "quantities": {
+     "H2_n": 47,
+     "H2_G": 0.6456,
+     "H2_null": 0.5405,
+     "H2_p": 0.02375,
+     "H2_effect": 0.1052,
+     "H2_perfect": 21,
+     "H4_n": 15,
+     "H4_G": 0.7678,
+     "H4_null": 0.6856,
+     "H4_p": 0.14594,
+     "H4_effect": 0.0821,
+     "H4_perfect": 9
+    },
+    "state_labels": {
+     "H1": "REJECTED",
+     "H2": "UNDETERMINED",
+     "H3": "UNDETERMINED",
+     "H4": "REJECTED"
+    },
+    "r732_fresh_p": {
+     "H2": 0.02336,
+     "H4": 0.142409
+    }
+   },
+   "r732_fresh_design": {
+    "nperm": 100000,
+    "seeds": {
+     "H2": 7320002,
+     "H4": 7320004
+    }
+   }
+  },
+  "expected_G6_G7_consistent": true,
+  "R712_evaluate": {
+   "R525's committed labels": {
+    "r712": "HOLDS",
+    "r733": "HOLDS"
+   },
+   "R712's labels on R732's layer (original parser)": {
+    "r712": "FAILS",
+    "r733": "FAILS"
+   }
+  },
+  "R712_evaluate_agrees": true,
+  "unit_checks": {
+   "r525_label": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "h3_label": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "calls": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "branch": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "c22": [
+    true,
+    true,
+    true
+   ],
+   "arm_label": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "verdict": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "own_vs_fresh": [
+    true,
+    true,
+    true
+   ],
+   "r731_question": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "original_replicated": [
+    true,
+    true
+   ],
+   "predicates": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "all_pass": true
+  },
+  "registration_sha256_lf": "c35ae8513d0ed4375cf365121b46ee6619af49be5941c08c7351f261486a1dde",
+  "registration_is_the_registered_text": true,
+  "constants_check": {
+   "LEXICON": true,
+   "OWN": true,
+   "FRESH": true,
+   "R732_FRESH": true,
+   "FRAGILITY": true,
+   "THRESHOLDS": true,
+   "SE_WIDTH": true,
+   "COMMITTED_LABELS": true,
+   "DECIDING_ARM": true,
+   "G9_H1_RECORDS": true,
+   "G9_H2_RELABEL": true,
+   "LOST_SIGN": true,
+   "BREAK_MARK": true,
+   "inputs_table": true,
+   "all_pass": true
+  },
+  "readings_check": {
+   "NOTATION_ARTEFACT": true,
+   "FAILS_UNDER_NOTATION": true,
+   "MOVED_BY_CORRECTIONS": true,
+   "UNDECIDED": true,
+   "CONTROL_FAILS": true,
+   "RUN_STOPPED": true,
+   "`LB` (sensitivity)": true,
+   "R731_MOVED (per arm)": true,
+   "A HOLDS by starvation": true,
+   "ORIGINAL_NOT_REPLICATED": true,
+   "same blocks": true,
+   "all_pass": true
+  },
+  "PC1": {
+   "original": {
+    "identical_except_corpus_line": true
+   },
+   "L": {
+    "identical_except_corpus_line": true
+   },
+   "LB": {
+    "identical_except_corpus_line": true
+   },
+   "pools_identical_to_original": {
+    "L": {
+     "n_admin": true,
+     "H1": true,
+     "H2": true,
+     "H2_hoisted": true,
+     "H4": true,
+     "H3": true,
+     "grain_lead": true,
+     "tablets": true
+    },
+    "LB": {
+     "n_admin": true,
+     "H1": true,
+     "H2": true,
+     "H2_hoisted": true,
+     "H4": true,
+     "H3": true,
+     "grain_lead": true,
+     "tablets": true
+    }
+   },
+   "input_on_baseline": {
+    "tokens without '+' holding [?]": 0,
+    "tokens without '+' holding '[' or ']' outside [?]": 0,
+    "R525 entry lines an arm reads as damaged and R525 does not": {
+     "L": 0,
+     "LB": 0
+    },
+    "standalone QI on R525 entry lines (read as OVIS by L and LB)": [
+     "KHWc2102.1",
+     "PHWc44.1"
+    ]
+   },
+   "passes": true
+  },
+  "PC2": {
+   "L": {
+    "rewrites": {
+     "entry lines re-written": 16,
+     "of them, lines whose only R525 damage was a bare lacuna token": 16,
+     "CAP written QI": 3,
+     "lines": [
+      "HT31.1: 𐄁 TI-SA 𐄁 PU-KO 𐄁 *410-VS 𐝫 -> 𐄁 TI-SA 𐄁 PU-KO 𐄁 *410-VS [?]",
+      "HT38.5: CAP 3 -> QI 3",
+      "HT49a.7: 𐝫 1 -> [?] 1",
+      "HT49a.18: 𐝫 5 -> [?] 5",
+      "HT72.1: SI-VIR+[?] 𐄁 𐝫 -> SI-VIR+[?] 𐄁 [?]",
+      "HT97a.14: 3 A 5 𐝫 -> 3 A 5 [?]",
+      "HT100.2: *304+PA 𐝫 -> *304+PA [?]",
+      "HT106.7: 8 SI 3 𐝫 -> 8 SI 3 [?]",
+      "HT113.4: 30 O 2 ¹⁄₂ 𐝫 -> 30 O 2 ¹⁄₂ [?]",
+      "HT128b.3: RU 𐄁 𐝫 GRA+KU 6 -> RU 𐄁 [?] GRA+KU 6",
+      "HTWc3014.1: KU-MI-NA-QE 𐄁 CAP -> KU-MI-NA-QE 𐄁 QI",
+      "KH10.3: 𐝫 ¹⁄₂ -> [?] ¹⁄₂",
+      "KH92.3: NA-KI 1 𐝫 -> NA-KI 1 [?]",
+      "KHWc2063.1: CAP -> QI",
+      "KN22c.1: MA-SU-MI 𐄁 𐝫 𐄁 NA -> MA-SU-MI 𐄁 [?] 𐄁 NA",
+      "TY3a.8: A-DU 𐄁 𐝫 OLE+KI 51 -> A-DU 𐄁 [?] OLE+KI 51",
+      "ARKH3b.7: VIN 1 𐝫 -> VIN 1 [?]",
+      "GO2v.7: 1 ¹⁄₈ DA RE 1 SE-SI 𐝫 𐝫 -> 1 ¹⁄₈ DA RE 1 SE-SI [?] [?]",
+      "KH104.2: 𐝫 DA-RE GRA -> [?] DA-RE GRA"
+     ]
+    },
+    "sha256": "117066f79b9a94b3ec6946b461d5f13be899d0772c96e9443691b09946e51b82",
+    "original": {
+     "equals_committed": false,
+     "differing_lines": 170,
+     "first_differences": [
+      [
+       "  tablets with >=3 quantified entries : 178",
+       "  tablets with >=3 quantified entries : 179"
+      ],
+      [
+       "  observed mean M    = 0.7349",
+       "  observed mean M    = 0.7284"
+      ],
+      [
+       "  shuffled null mean = 0.6988 (sd 0.0108)",
+       "  shuffled null mean = 0.6994 (sd 0.0107)"
+      ],
+      [
+       "  one-sided p (M>=obs) = 0.00065",
+       "  one-sided p (M>=obs) = 0.00365"
+      ],
+      [
+       "  effect size (obs-null) = +0.0361",
+       "  effect size (obs-null) = +0.0290"
+      ],
+      [
+       "  tablets PERFECTLY monotone (M=1.0): 40/178",
+       "  tablets PERFECTLY monotone (M=1.0): 38/179"
+      ],
+      [
+       "     sits only +0.036 above the shuffled null -- a negligible effect (the",
+       "     sits only +0.029 above the shuffled null -- a negligible effect (the"
+      ],
+      [
+       "     p=0.0006 merely reflects the large N=178, not a real ordering). The",
+       "     p=0.0036 merely reflects the large N=179, not a real ordering). The"
+      ],
+      [
+       "     two-thirds of the time). Only 40 tablets are perfectly monotone. Quantities",
+       "     two-thirds of the time). Only 38 tablets are perfectly monotone. Quantities"
+      ],
+      [
+       "      observed mean G    = 0.6773",
+       "      observed mean G    = 0.6531"
+      ]
+     ],
+     "labels": {
+      "H1": "REJECTED",
+      "H2": "UNDETERMINED",
+      "H3": "UNDETERMINED",
+      "H4": "REJECTED"
+     },
+     "c22_as_r712_evaluates_it": "FAILS",
+     "numbers": {
+      "H1": [
+       "179",
+       "0.7284",
+       "0.6994",
+       "0.0107",
+       "0.00365"
+      ],
+      "H2": [
+       "41",
+       "0.6531",
+       "0.5321",
+       "0.0546",
+       "0.01235"
+      ],
+      "H2_hoisted": [
+       "60",
+       "0.8432",
+       "0.5537"
+      ],
+      "H4": [
+       "15",
+       "0.7733",
+       "0.6881",
+       "0.0751",
+       "0.13274"
+      ],
+      "H3": [
+       "6",
+       "-0.1667",
+       "+0.0000",
+       "0.73019"
+      ],
+      "N_ADMIN": [
+       "1423"
+      ],
+      "grain_lead": [
+       "74",
+       "41",
+       "28"
+      ],
+      "H2_effect_perfect": [
+       "+0.1210",
+       "19"
+      ],
+      "H4_effect_perfect": [
+       "+0.0852",
+       "9"
+      ]
+     }
+    },
+    "L": {
+     "equals_committed (OVIS read as CAP)": true,
+     "differing_lines": 0,
+     "first_differences": [],
+     "labels": {
+      "H1": "REJECTED",
+      "H2": "SUPPORTED",
+      "H3": "UNDETERMINED",
+      "H4": "UNDETERMINED"
+     },
+     "c22_as_r712_evaluates_it": "HOLDS",
+     "numbers": {
+      "H1": [
+       "178",
+       "0.7349",
+       "0.6988",
+       "0.0108",
+       "0.00065"
+      ],
+      "H2": [
+       "41",
+       "0.6773",
+       "0.5347",
+       "0.0552",
+       "0.00355"
+      ],
+      "H2_hoisted": [
+       "60",
+       "0.8598",
+       "0.5523"
+      ],
+      "H4": [
+       "14",
+       "0.8286",
+       "0.6886",
+       "0.0734",
+       "0.02240"
+      ],
+      "H3": [
+       "6",
+       "-0.1667",
+       "+0.0003",
+       "0.73073"
+      ],
+      "N_ADMIN": [
+       "1423"
+      ],
+      "grain_lead": [
+       "75",
+       "41",
+       "28"
+      ],
+      "H2_effect_perfect": [
+       "+0.1426",
+       "20"
+      ],
+      "H4_effect_perfect": [
+       "+0.1400",
+       "9"
+      ]
+     }
+    },
+    "LB": {
+     "equals_committed (OVIS read as CAP)": true,
+     "differing_lines": 0,
+     "first_differences": [],
+     "labels": {
+      "H1": "REJECTED",
+      "H2": "SUPPORTED",
+      "H3": "UNDETERMINED",
+      "H4": "UNDETERMINED"
+     },
+     "c22_as_r712_evaluates_it": "HOLDS",
+     "numbers": {
+      "H1": [
+       "178",
+       "0.7349",
+       "0.6988",
+       "0.0108",
+       "0.00065"
+      ],
+      "H2": [
+       "41",
+       "0.6773",
+       "0.5347",
+       "0.0552",
+       "0.00355"
+      ],
+      "H2_hoisted": [
+       "60",
+       "0.8598",
+       "0.5523"
+      ],
+      "H4": [
+       "14",
+       "0.8286",
+       "0.6886",
+       "0.0734",
+       "0.02240"
+      ],
+      "H3": [
+       "6",
+       "-0.1667",
+       "+0.0003",
+       "0.73073"
+      ],
+      "N_ADMIN": [
+       "1423"
+      ],
+      "grain_lead": [
+       "75",
+       "41",
+       "28"
+      ],
+      "H2_effect_perfect": [
+       "+0.1426",
+       "20"
+      ],
+      "H4_effect_perfect": [
+       "+0.1400",
+       "9"
+      ]
+     }
+    },
+    "required_to_reproduce": [
+     "L",
+     "LB"
+    ],
+    "power": true,
+    "passes": true
+   },
+   "B": {
+    "rewrites": {
+     "CAP written QI": 3,
+     "entry lines re-written": 2,
+     "of them, lines whose only R525 damage was the re-written lacuna tokens": 2,
+     "lacuna tokens written as breaks": 2,
+     "lines": [
+      "HT38.5: CAP 3 -> QI 3",
+      "HT128b.3: RU 𐄁 𐝫 GRA+KU 6 -> RU[ 𐄁 GRA+KU 6",
+      "HTWc3014.1: KU-MI-NA-QE 𐄁 CAP -> KU-MI-NA-QE 𐄁 QI",
+      "KHWc2063.1: CAP -> QI",
+      "KN22c.1: MA-SU-MI 𐄁 𐝫 𐄁 NA -> MA-SU-MI 𐄁 𐄁 ]NA"
+     ]
+    },
+    "sha256": "a3310d97fb44fd4f640559c08194ac80361ae9d54a424c8b94fa947e6b3ec66b",
+    "original": {
+     "equals_committed": false,
+     "differing_lines": 168,
+     "first_differences": [
+      [
+       "  tablets with >=3 quantified entries : 178",
+       "  tablets with >=3 quantified entries : 179"
+      ],
+      [
+       "  observed mean M    = 0.7349",
+       "  observed mean M    = 0.7336"
+      ],
+      [
+       "  shuffled null mean = 0.6988 (sd 0.0108)",
+       "  shuffled null mean = 0.6994 (sd 0.0108)"
+      ],
+      [
+       "  effect size (obs-null) = +0.0361",
+       "  effect size (obs-null) = +0.0342"
+      ],
+      [
+       "  tablets PERFECTLY monotone (M=1.0): 40/178",
+       "  tablets PERFECTLY monotone (M=1.0): 40/179"
+      ],
+      [
+       "     sits only +0.036 above the shuffled null -- a negligible effect (the",
+       "     sits only +0.034 above the shuffled null -- a negligible effect (the"
+      ],
+      [
+       "     p=0.0006 merely reflects the large N=178, not a real ordering). The",
+       "     p=0.0006 merely reflects the large N=179, not a real ordering). The"
+      ],
+      [
+       "      observed mean G    = 0.6773",
+       "      observed mean G    = 0.6530"
+      ],
+      [
+       "      shuffled null mean = 0.5347 (sd 0.0552)",
+       "      shuffled null mean = 0.5349 (sd 0.0550)"
+      ],
+      [
+       "      one-sided p (G>=obs) = 0.00355",
+       "      one-sided p (G>=obs) = 0.01345"
+      ]
+     ],
+     "labels": {
+      "H1": "REJECTED",
+      "H2": "UNDETERMINED",
+      "H3": "UNDETERMINED",
+      "H4": "REJECTED"
+     },
+     "c22_as_r712_evaluates_it": "FAILS",
+     "numbers": {
+      "H1": [
+       "179",
+       "0.7336",
+       "0.6994",
+       "0.0108",
+       "0.00065"
+      ],
+      "H2": [
+       "41",
+       "0.6530",
+       "0.5349",
+       "0.0550",
+       "0.01345"
+      ],
+      "H2_hoisted": [
+       "60",
+       "0.8431",
+       "0.5550"
+      ],
+      "H4": [
+       "15",
+       "0.7733",
+       "0.6877",
+       "0.0753",
+       "0.13314"
+      ],
+      "H3": [
+       "6",
+       "-0.1667",
+       "+0.0005",
+       "0.73079"
+      ],
+      "N_ADMIN": [
+       "1423"
+      ],
+      "grain_lead": [
+       "74",
+       "41",
+       "28"
+      ],
+      "H2_effect_perfect": [
+       "+0.1181",
+       "19"
+      ],
+      "H4_effect_perfect": [
+       "+0.0857",
+       "9"
+      ]
+     }
+    },
+    "L": {
+     "equals_committed (OVIS read as CAP)": false,
+     "differing_lines": 169,
+     "first_differences": [
+      [
+       "  tablets with >=3 quantified entries : 178",
+       "  tablets with >=3 quantified entries : 179"
+      ],
+      [
+       "  observed mean M    = 0.7349",
+       "  observed mean M    = 0.7336"
+      ],
+      [
+       "  shuffled null mean = 0.6988 (sd 0.0108)",
+       "  shuffled null mean = 0.6994 (sd 0.0108)"
+      ],
+      [
+       "  effect size (obs-null) = +0.0361",
+       "  effect size (obs-null) = +0.0342"
+      ],
+      [
+       "  tablets PERFECTLY monotone (M=1.0): 40/178",
+       "  tablets PERFECTLY monotone (M=1.0): 40/179"
+      ],
+      [
+       "     sits only +0.036 above the shuffled null -- a negligible effect (the",
+       "     sits only +0.034 above the shuffled null -- a negligible effect (the"
+      ],
+      [
+       "     p=0.0006 merely reflects the large N=178, not a real ordering). The",
+       "     p=0.0006 merely reflects the large N=179, not a real ordering). The"
+      ],
+      [
+       "      tablets with >=2 literal-commodity entries : 41",
+       "      tablets with >=2 literal-commodity entries : 42"
+      ],
+      [
+       "      observed mean G    = 0.6773",
+       "      observed mean G    = 0.6612"
+      ],
+      [
+       "      shuffled null mean = 0.5347 (sd 0.0552)",
+       "      shuffled null mean = 0.5377 (sd 0.0549)"
+      ]
+     ],
+     "labels": {
+      "H1": "REJECTED",
+      "H2": "UNDETERMINED",
+      "H3": "UNDETERMINED",
+      "H4": "REJECTED"
+     },
+     "c22_as_r712_evaluates_it": "FAILS",
+     "numbers": {
+      "H1": [
+       "179",
+       "0.7336",
+       "0.6994",
+       "0.0108",
+       "0.00065"
+      ],
+      "H2": [
+       "42",
+       "0.6612",
+       "0.5377",
+       "0.0549",
+       "0.01210"
+      ],
+      "H2_hoisted": [
+       "61",
+       "0.8457",
+       "0.5540"
+      ],
+      "H4": [
+       "15",
+       "0.7733",
+       "0.6880",
+       "0.0752",
+       "0.13354"
+      ],
+      "H3": [
+       "6",
+       "-0.1667",
+       "-0.0006",
+       "0.72905"
+      ],
+      "N_ADMIN": [
+       "1423"
+      ],
+      "grain_lead": [
+       "75",
+       "41",
+       "28"
+      ],
+      "H2_effect_perfect": [
+       "+0.1235",
+       "20"
+      ],
+      "H4_effect_perfect": [
+       "+0.0853",
+       "9"
+      ]
+     }
+    },
+    "LB": {
+     "equals_committed (OVIS read as CAP)": true,
+     "differing_lines": 0,
+     "first_differences": [],
+     "labels": {
+      "H1": "REJECTED",
+      "H2": "SUPPORTED",
+      "H3": "UNDETERMINED",
+      "H4": "UNDETERMINED"
+     },
+     "c22_as_r712_evaluates_it": "HOLDS",
+     "numbers": {
+      "H1": [
+       "178",
+       "0.7349",
+       "0.6988",
+       "0.0108",
+       "0.00065"
+      ],
+      "H2": [
+       "41",
+       "0.6773",
+       "0.5347",
+       "0.0552",
+       "0.00355"
+      ],
+      "H2_hoisted": [
+       "60",
+       "0.8598",
+       "0.5523"
+      ],
+      "H4": [
+       "14",
+       "0.8286",
+       "0.6886",
+       "0.0734",
+       "0.02240"
+      ],
+      "H3": [
+       "6",
+       "-0.1667",
+       "+0.0003",
+       "0.73073"
+      ],
+      "N_ADMIN": [
+       "1423"
+      ],
+      "grain_lead": [
+       "75",
+       "41",
+       "28"
+      ],
+      "H2_effect_perfect": [
+       "+0.1426",
+       "20"
+      ],
+      "H4_effect_perfect": [
+       "+0.1400",
+       "9"
+      ]
+     }
+    },
+    "required_to_reproduce": [
+     "LB"
+    ],
+    "power": true,
+    "passes": true
+   }
+  },
+  "ENGINE": {
+   "H1": {
+    "committed": [
+     "178",
+     "0.7349",
+     "0.6988",
+     "0.0108",
+     "0.00065"
+    ],
+    "replayed": [
+     "178",
+     "0.7349",
+     "0.6988",
+     "0.0108",
+     "0.00065"
+    ],
+    "equal": true
+   },
+   "H2": {
+    "committed": [
+     "41",
+     "0.6773",
+     "0.5347",
+     "0.0552",
+     "0.00355"
+    ],
+    "replayed": [
+     "41",
+     "0.6773",
+     "0.5347",
+     "0.0552",
+     "0.00355"
+    ],
+    "equal": true
+   },
+   "H2_hoisted": {
+    "committed": [
+     "60",
+     "0.8598",
+     "0.5523"
+    ],
+    "replayed": [
+     "60",
+     "0.8598",
+     "0.5523"
+    ],
+    "equal": true
+   },
+   "H4": {
+    "committed": [
+     "14",
+     "0.8286",
+     "0.6886",
+     "0.0734",
+     "0.02240"
+    ],
+    "replayed": [
+     "14",
+     "0.8286",
+     "0.6886",
+     "0.0734",
+     "0.02240"
+    ],
+    "equal": true
+   },
+   "H3": {
+    "committed": [
+     "6",
+     "-0.1667",
+     "+0.0003",
+     "0.73073"
+    ],
+    "replayed": [
+     "6",
+     "-0.1667",
+     "+0.0003",
+     "0.73073"
+    ],
+    "equal": true
+   },
+   "labels_equal": true,
+   "passes": true
+  },
+  "first_failed_gate": null,
+  "all_pass": true
+ },
+ "stand_ins": {
+  "r731": {
+   "name": "r731",
+   "corpus_line": "Corpus: r731 = 55d2e7aadc95:data/corpus_current/linear_a_current.json blob 1c8002192f8fdbe10cbd2adf063c23b02ef76265 sha256 6b7bdb9945bd502675b8bc248716dc3d31b56ff3d7b7219ec6128b179691c22e"
+  },
+  "r732": {
+   "name": "r732",
+   "corpus_line": "Corpus: r732 = 394ce8551dee:data/corpus_current/linear_a_current.json blob 2d2cbf13d0bd91df8ac60a8b922cdd8d14fa0dc4 sha256 1300f4e619e7641e101a1ccbb578af4feb2131905d723e78b095a5b9b29b5232"
+  }
+ },
+ "gates": {
+  "G6": {
+   "r731": {
+    "fields": {
+     "labels (R712's row)": {
+      "got": {
+       "H1": "REJECTED",
+       "H2": "SUPPORTED",
+       "H3": "UNDETERMINED",
+       "H4": "UNDETERMINED"
+      },
+      "expected": {
+       "H1": "REJECTED",
+       "H2": "SUPPORTED",
+       "H3": "UNDETERMINED",
+       "H4": "UNDETERMINED"
+      },
+      "equal": true
+     },
+     "labels (R732's state)": {
+      "got": {
+       "H1": "REJECTED",
+       "H2": "SUPPORTED",
+       "H3": "UNDETERMINED",
+       "H4": "UNDETERMINED"
+      },
+      "expected": {
+       "H1": "REJECTED",
+       "H2": "SUPPORTED",
+       "H3": "UNDETERMINED",
+       "H4": "UNDETERMINED"
+      },
+      "equal": true
+     },
+     "H2_n": {
+      "got": 47,
+      "expected": 47,
+      "equal": true
+     },
+     "H2_G": {
+      "got": 0.6668,
+      "expected": 0.6668,
+      "equal": true
+     },
+     "H2_null": {
+      "got": 0.5405,
+      "expected": 0.5405,
+      "equal": true
+     },
+     "H2_p": {
+      "got": 0.0079,
+      "expected": 0.0079,
+      "equal": true
+     },
+     "H2_effect": {
+      "got": 0.1262,
+      "expected": 0.1262,
+      "equal": true
+     },
+     "H2_perfect": {
+      "got": 22,
+      "expected": 22,
+      "equal": true
+     },
+     "H4_n": {
+      "got": 14,
+      "expected": 14,
+      "equal": true
+     },
+     "H4_G": {
+      "got": 0.8226,
+      "expected": 0.8226,
+      "equal": true
+     },
+     "H4_null": {
+      "got": 0.6862,
+      "expected": 0.6862,
+      "equal": true
+     },
+     "H4_p": {
+      "got": 0.02955,
+      "expected": 0.02955,
+      "equal": true
+     },
+     "H4_effect": {
+      "got": 0.1364,
+      "expected": 0.1364,
+      "equal": true
+     },
+     "H4_perfect": {
+      "got": 9,
+      "expected": 9,
+      "equal": true
+     }
+    },
+    "passes": true
+   },
+   "r732": {
+    "fields": {
+     "labels (R712's row)": {
+      "got": {
+       "H1": "REJECTED",
+       "H2": "UNDETERMINED",
+       "H3": "UNDETERMINED",
+       "H4": "REJECTED"
+      },
+      "expected": {
+       "H1": "REJECTED",
+       "H2": "UNDETERMINED",
+       "H3": "UNDETERMINED",
+       "H4": "REJECTED"
+      },
+      "equal": true
+     },
+     "labels (R732's state)": {
+      "got": {
+       "H1": "REJECTED",
+       "H2": "UNDETERMINED",
+       "H3": "UNDETERMINED",
+       "H4": "REJECTED"
+      },
+      "expected": {
+       "H1": "REJECTED",
+       "H2": "UNDETERMINED",
+       "H3": "UNDETERMINED",
+       "H4": "REJECTED"
+      },
+      "equal": true
+     },
+     "H2_n": {
+      "got": 47,
+      "expected": 47,
+      "equal": true
+     },
+     "H2_G": {
+      "got": 0.6456,
+      "expected": 0.6456,
+      "equal": true
+     },
+     "H2_null": {
+      "got": 0.5405,
+      "expected": 0.5405,
+      "equal": true
+     },
+     "H2_p": {
+      "got": 0.02375,
+      "expected": 0.02375,
+      "equal": true
+     },
+     "H2_effect": {
+      "got": 0.1052,
+      "expected": 0.1052,
+      "equal": true
+     },
+     "H2_perfect": {
+      "got": 21,
+      "expected": 21,
+      "equal": true
+     },
+     "H4_n": {
+      "got": 15,
+      "expected": 15,
+      "equal": true
+     },
+     "H4_G": {
+      "got": 0.7678,
+      "expected": 0.7678,
+      "equal": true
+     },
+     "H4_null": {
+      "got": 0.6856,
+      "expected": 0.6856,
+      "equal": true
+     },
+     "H4_p": {
+      "got": 0.14594,
+      "expected": 0.14594,
+      "equal": true
+     },
+     "H4_effect": {
+      "got": 0.0821,
+      "expected": 0.0821,
+      "equal": true
+     },
+     "H4_perfect": {
+      "got": 9,
+      "expected": 9,
+      "equal": true
+     }
+    },
+    "passes": true
+   },
+   "passes": true
+  },
+  "G7": {
+   "r731": {
+    "fields": {
+     "H2 p": {
+      "got": 0.00762,
+      "expected": 0.00762,
+      "equal": true
+     },
+     "H4 p": {
+      "got": 0.02816,
+      "expected": 0.02816,
+      "equal": true
+     }
+    },
+    "passes": true
+   },
+   "r732": {
+    "fields": {
+     "H2 p": {
+      "got": 0.02336,
+      "expected": 0.02336,
+      "equal": true
+     },
+     "H4 p": {
+      "got": 0.142409,
+      "expected": 0.142409,
+      "equal": true
+     }
+    },
+    "passes": true
+   },
+   "design": {
+    "got": {
+     "nperm": 100000,
+     "seeds": {
+      "H2": 7320002,
+      "H4": 7320004
+     }
+    },
+    "expected": {
+     "nperm": 100000,
+     "seeds": {
+      "H2": 7320002,
+      "H4": 7320004
+     }
+    },
+    "equal": true
+   },
+   "passes": true
+  },
+  "G8": {
+   "r731": true,
+   "r732": true
+  },
+  "G9": {
+   "L": {
+    "H2 patterns equal": true,
+    "H2 tablets whose literal sequence differs": [
+     "HT38"
+    ],
+    "H4 pools equal": true,
+    "H1 records that differ": [
+     "HT10a",
+     "HT115b",
+     "HT17",
+     "HT49a",
+     "HT6b",
+     "TY2",
+     "ZA22"
+    ],
+    "passes": true
+   },
+   "LB": {
+    "H2 patterns equal": true,
+    "H2 tablets whose literal sequence differs": [
+     "HT38"
+    ],
+    "H4 pools equal": true,
+    "H1 records that differ": [
+     "HT10a",
+     "HT17",
+     "HT49a",
+     "HT6b",
+     "TY2",
+     "ZA22"
+    ],
+    "passes": true
+   }
+  },
+  "G8 (fresh)": {
+   "r731": true,
+   "r732": true
+  },
+  "G9 (fresh)": {
+   "L": {
+    "fresh H2 and H4 identical": {
+     "H2": true,
+     "H4": true
+    },
+    "passes": true
+   },
+   "LB": {
+    "fresh H2 and H4 identical": {
+     "H2": true,
+     "H4": true
+    },
+    "passes": true
+   }
+  }
+ },
+ "states": {
+  "baseline": {
+   "every parser": {
+    "fresh": {
+     "H1": {
+      "obs_mean": 0.7348941944447562,
+      "null_mean": 0.6987203819370158,
+      "null_sd": 0.010814711223730107,
+      "p": 0.000501999498000502,
+      "n_units": 178,
+      "nperm": 1000000
+     },
+     "H2": {
+      "obs_mean": 0.6773413578291627,
+      "null_mean": 0.5350660825783973,
+      "null_sd": 0.054929461771843276,
+      "p": 0.004084995915004085,
+      "n_units": 41,
+      "nperm": 1000000
+     },
+     "H2_hoisted": {
+      "obs_mean": 0.8598015873015873,
+      "null_mean": 0.5520650498075999,
+      "null_sd": 0.03792067961404946,
+      "p": 9.99999000001e-07,
+      "n_units": 60,
+      "nperm": 1000000
+     },
+     "H4": {
+      "obs_mean": 0.8285714285714285,
+      "null_mean": 0.6888240142857143,
+      "null_sd": 0.07338076826097092,
+      "p": 0.023675976324023677,
+      "n_units": 14,
+      "nperm": 1000000
+     },
+     "H3": {
+      "obs_mean": -0.16666666666666666,
+      "null_mean": 9.938888888888889e-05,
+      "null_sd": 0.30243585076103735,
+      "p": 0.7306282693717306,
+      "n_units": 6,
+      "nperm": 1000000
+     }
+    },
+    "calls": {
+     "H1": [
+      "REJECTED"
+     ],
+     "H2": [
+      "SUPPORTED"
+     ],
+     "H4": [
+      "UNDETERMINED"
+     ],
+     "H3": [
+      "UNDETERMINED"
+     ]
+    },
+    "branches": {
+     "H1": "|effect| < 0.05",
+     "H2": "p < 0.01 and effect >= 0.10",
+     "H4": "0.01 <= p < 0.05",
+     "H3": "n 6 < 8"
+    },
+    "statuses": [
+     "HOLDS"
+    ],
+    "status": "HOLDS",
+    "holds_by_starvation": false,
+    "own": {
+     "labels": {
+      "H1": "REJECTED",
+      "H2": "SUPPORTED",
+      "H3": "UNDETERMINED",
+      "H4": "UNDETERMINED"
+     },
+     "status": "HOLDS",
+     "numbers": {
+      "H1": [
+       "178",
+       "0.7349",
+       "0.6988",
+       "0.0108",
+       "0.00065"
+      ],
+      "H2": [
+       "41",
+       "0.6773",
+       "0.5347",
+       "0.0552",
+       "0.00355"
+      ],
+      "H2_hoisted": [
+       "60",
+       "0.8598",
+       "0.5523"
+      ],
+      "H4": [
+       "14",
+       "0.8286",
+       "0.6886",
+       "0.0734",
+       "0.02240"
+      ],
+      "H3": [
+       "6",
+       "-0.1667",
+       "+0.0003",
+       "0.73073"
+      ],
+      "N_ADMIN": [
+       "1423"
+      ],
+      "grain_lead": [
+       "75",
+       "41",
+       "28"
+      ],
+      "H2_effect_perfect": [
+       "+0.1426",
+       "20"
+      ],
+      "H4_effect_perfect": [
+       "+0.1400",
+       "9"
+      ]
+     }
+    },
+    "grain_lead": [
+     75,
+     41,
+     28
+    ],
+    "n_admin": 1423
+   }
+  },
+  "r731": {
+   "original": {
+    "fresh": {
+     "H1": {
+      "obs_mean": 0.7344243790397638,
+      "null_mean": 0.6964964004308583,
+      "null_sd": 0.010095104126844738,
+      "p": 0.000104999895000105,
+      "n_units": 195,
+      "nperm": 1000000
+     },
+     "H2": {
+      "obs_mean": 0.6667587731417518,
+      "null_mean": 0.5405013778714194,
+      "null_sd": 0.05307997146047048,
+      "p": 0.007873992126007874,
+      "n_units": 47,
+      "nperm": 1000000
+     },
+     "H2_hoisted": {
+      "obs_mean": 0.8549122174122175,
+      "null_mean": 0.550053462478683,
+      "null_sd": 0.037156076463152055,
+      "p": 9.99999000001e-07,
+      "n_units": 66,
+      "nperm": 1000000
+     },
+     "H4": {
+      "obs_mean": 0.8226190476190477,
+      "null_mean": 0.6863937797619047,
+      "null_sd": 0.07386517745223478,
+      "p": 0.02827997172002828,
+      "n_units": 14,
+      "nperm": 1000000
+     },
+     "H3": {
+      "obs_mean": 0.0,
+      "null_mean": 0.000503952380952381,
+      "null_sd": 0.29608373133958327,
+      "p": 0.5171834828165172,
+      "n_units": 7,
+      "nperm": 1000000
+     }
+    },
+    "calls": {
+     "H1": [
+      "REJECTED"
+     ],
+     "H2": [
+      "SUPPORTED"
+     ],
+     "H4": [
+      "UNDETERMINED"
+     ],
+     "H3": [
+      "UNDETERMINED"
+     ]
+    },
+    "branches": {
+     "H1": "|effect| < 0.05",
+     "H2": "p < 0.01 and effect >= 0.10",
+     "H4": "0.01 <= p < 0.05",
+     "H3": "n 7 < 8"
+    },
+    "statuses": [
+     "HOLDS"
+    ],
+    "status": "HOLDS",
+    "holds_by_starvation": false,
+    "own": {
+     "labels": {
+      "H1": "REJECTED",
+      "H2": "SUPPORTED",
+      "H3": "UNDETERMINED",
+      "H4": "UNDETERMINED"
+     },
+     "status": "HOLDS",
+     "numbers": {
+      "H1": [
+       "195",
+       "0.7344",
+       "0.6964",
+       "0.0102",
+       "0.00020"
+      ],
+      "H2": [
+       "47",
+       "0.6668",
+       "0.5405",
+       "0.0529",
+       "0.00790"
+      ],
+      "H2_hoisted": [
+       "66",
+       "0.8549",
+       "0.5503"
+      ],
+      "H4": [
+       "14",
+       "0.8226",
+       "0.6862",
+       "0.0741",
+       "0.02955"
+      ],
+      "H3": [
+       "7",
+       "+0.0000",
+       "+0.0027",
+       "0.52303"
+      ],
+      "N_ADMIN": [
+       "1461"
+      ],
+      "grain_lead": [
+       "80",
+       "46",
+       "32"
+      ],
+      "H2_effect_perfect": [
+       "+0.1262",
+       "22"
+      ],
+      "H4_effect_perfect": [
+       "+0.1364",
+       "9"
+      ]
+     }
+    },
+    "r732_stream": {
+     "H2": {
+      "obs_mean": 0.6667587731417518,
+      "null_mean": 0.5402337948328267,
+      "null_sd": 0.053088467623342864,
+      "p": 0.007619923800761992,
+      "n_units": 47,
+      "nperm": 100000,
+      "calls": [
+       "SUPPORTED"
+      ],
+      "branch": "p < 0.01 and effect >= 0.10"
+     },
+     "H4": {
+      "obs_mean": 0.8226190476190477,
+      "null_mean": 0.6862424285714286,
+      "null_sd": 0.07390935456426728,
+      "p": 0.028159718402815972,
+      "n_units": 14,
+      "nperm": 100000,
+      "calls": [
+       "UNDETERMINED"
+      ],
+      "branch": "0.01 <= p < 0.05"
+     }
+    },
+    "grain_lead": [
+     80,
+     46,
+     32
+    ],
+    "n_admin": 1461
+   },
+   "L": {
+    "fresh": {
+     "H1": {
+      "obs_mean": 0.7384575927544678,
+      "null_mean": 0.6965315117042752,
+      "null_sd": 0.01009889180146034,
+      "p": 2.1999978000022e-05,
+      "n_units": 192,
+      "nperm": 1000000
+     },
+     "H2": {
+      "obs_mean": 0.6656949433545178,
+      "null_mean": 0.5411390417334438,
+      "null_sd": 0.05315448232623532,
+      "p": 0.008824991175008824,
+      "n_units": 47,
+      "nperm": 1000000
+     },
+     "H2_hoisted": {
+      "obs_mean": 0.8545334295334296,
+      "null_mean": 0.5515450239095501,
+      "null_sd": 0.03718302814102153,
+      "p": 9.99999000001e-07,
+      "n_units": 66,
+      "nperm": 1000000
+     },
+     "H4": {
+      "obs_mean": 0.8128205128205128,
+      "null_mean": 0.6933414282051282,
+      "null_sd": 0.07079527289020522,
+      "p": 0.04396795603204397,
+      "n_units": 13,
+      "nperm": 1000000
+     },
+     "H3": {
+      "obs_mean": 0.0,
+      "null_mean": 0.000503952380952381,
+      "null_sd": 0.29608373133958327,
+      "p": 0.5171834828165172,
+      "n_units": 7,
+      "nperm": 1000000
+     }
+    },
+    "calls": {
+     "H1": [
+      "REJECTED"
+     ],
+     "H2": [
+      "SUPPORTED"
+     ],
+     "H4": [
+      "UNDETERMINED"
+     ],
+     "H3": [
+      "UNDETERMINED"
+     ]
+    },
+    "branches": {
+     "H1": "|effect| < 0.05",
+     "H2": "p < 0.01 and effect >= 0.10",
+     "H4": "0.01 <= p < 0.05",
+     "H3": "n 7 < 8"
+    },
+    "statuses": [
+     "HOLDS"
+    ],
+    "status": "HOLDS",
+    "holds_by_starvation": false,
+    "own": {
+     "labels": {
+      "H1": "REJECTED",
+      "H2": "SUPPORTED",
+      "H3": "UNDETERMINED",
+      "H4": "UNDETERMINED"
+     },
+     "status": "HOLDS",
+     "numbers": {
+      "H1": [
+       "192",
+       "0.7385",
+       "0.6965",
+       "0.0101",
+       "0.00005"
+      ],
+      "H2": [
+       "47",
+       "0.6657",
+       "0.5411",
+       "0.0528",
+       "0.00790"
+      ],
+      "H2_hoisted": [
+       "66",
+       "0.8545",
+       "0.5520"
+      ],
+      "H4": [
+       "13",
+       "0.8128",
+       "0.6935",
+       "0.0708",
+       "0.04205"
+      ],
+      "H3": [
+       "7",
+       "+0.0000",
+       "-0.0006",
+       "0.51611"
+      ],
+      "N_ADMIN": [
+       "1461"
+      ],
+      "grain_lead": [
+       "80",
+       "46",
+       "32"
+      ],
+      "H2_effect_perfect": [
+       "+0.1246",
+       "22"
+      ],
+      "H4_effect_perfect": [
+       "+0.1193",
+       "8"
+      ]
+     }
+    },
+    "r732_stream": {
+     "H2": {
+      "obs_mean": 0.6656949433545178,
+      "null_mean": 0.5413978568665377,
+      "null_sd": 0.05300313052785217,
+      "p": 0.008719912800871992,
+      "n_units": 47,
+      "nperm": 100000,
+      "calls": [
+       "SUPPORTED"
+      ],
+      "branch": "p < 0.01 and effect >= 0.10"
+     },
+     "H4": {
+      "obs_mean": 0.8128205128205128,
+      "null_mean": 0.6929640897435897,
+      "null_sd": 0.07093994501838073,
+      "p": 0.04332956670433296,
+      "n_units": 13,
+      "nperm": 100000,
+      "calls": [
+       "UNDETERMINED"
+      ],
+      "branch": "0.01 <= p < 0.05"
+     }
+    },
+    "grain_lead": [
+     80,
+     46,
+     32
+    ],
+    "n_admin": 1461
+   },
+   "LB": {
+    "fresh": {
+     "H1": {
+      "obs_mean": 0.7260991785991786,
+      "null_mean": 0.6973260292941046,
+      "null_sd": 0.010591188733392034,
+      "p": 0.003796996203003797,
+      "n_units": 170,
+      "nperm": 1000000
+     },
+     "H2": {
+      "obs_mean": 0.6573463573463574,
+      "null_mean": 0.5264977704721205,
+      "null_sd": 0.05706158100980048,
+      "p": 0.010145989854010147,
+      "n_units": 39,
+      "nperm": 1000000
+     },
+     "H2_hoisted": {
+      "obs_mean": 0.8464901477832513,
+      "null_mean": 0.5458691045112455,
+      "null_sd": 0.0415340603247088,
+      "p": 9.99999000001e-07,
+      "n_units": 58,
+      "nperm": 1000000
+     },
+     "H4": {
+      "obs_mean": 0.8705128205128205,
+      "null_mean": 0.6983848512820513,
+      "null_sd": 0.07599103540296254,
+      "p": 0.007193992806007194,
+      "n_units": 13,
+      "nperm": 1000000
+     },
+     "H3": {
+      "obs_mean": 0.0,
+      "null_mean": 0.000503952380952381,
+      "null_sd": 0.29608373133958327,
+      "p": 0.5171834828165172,
+      "n_units": 7,
+      "nperm": 1000000
+     }
+    },
+    "calls": {
+     "H1": [
+      "REJECTED"
+     ],
+     "H2": [
+      "SUPPORTED",
+      "UNDETERMINED"
+     ],
+     "H4": [
+      "SUPPORTED"
+     ],
+     "H3": [
+      "UNDETERMINED"
+     ]
+    },
+    "branches": {
+     "H1": "|effect| < 0.05",
+     "H2": "0.01 <= p < 0.05",
+     "H4": "p < 0.01 and effect >= 0.10",
+     "H3": "n 7 < 8"
+    },
+    "statuses": [
+     "FAILS"
+    ],
+    "status": "FAILS",
+    "holds_by_starvation": false,
+    "own": {
+     "labels": {
+      "H1": "REJECTED",
+      "H2": "UNDETERMINED",
+      "H3": "UNDETERMINED",
+      "H4": "SUPPORTED"
+     },
+     "status": "FAILS",
+     "numbers": {
+      "H1": [
+       "170",
+       "0.7261",
+       "0.6975",
+       "0.0106",
+       "0.00450"
+      ],
+      "H2": [
+       "39",
+       "0.6573",
+       "0.5270",
+       "0.0575",
+       "0.01115"
+      ],
+      "H2_hoisted": [
+       "58",
+       "0.8465",
+       "0.5461"
+      ],
+      "H4": [
+       "13",
+       "0.8705",
+       "0.6991",
+       "0.0758",
+       "0.00760"
+      ],
+      "H3": [
+       "7",
+       "+0.0000",
+       "+0.0018",
+       "0.51985"
+      ],
+      "N_ADMIN": [
+       "1461"
+      ],
+      "grain_lead": [
+       "80",
+       "46",
+       "32"
+      ],
+      "H2_effect_perfect": [
+       "+0.1304",
+       "18"
+      ],
+      "H4_effect_perfect": [
+       "+0.1714",
+       "9"
+      ]
+     }
+    },
+    "r732_stream": {
+     "H2": {
+      "obs_mean": 0.6573463573463574,
+      "null_mean": 0.5265628508343508,
+      "null_sd": 0.057404879824533676,
+      "p": 0.01035989640103599,
+      "n_units": 39,
+      "nperm": 100000,
+      "calls": [
+       "SUPPORTED",
+       "UNDETERMINED"
+      ],
+      "branch": "0.01 <= p < 0.05"
+     },
+     "H4": {
+      "obs_mean": 0.8705128205128205,
+      "null_mean": 0.6981840256410257,
+      "null_sd": 0.07638515657562561,
+      "p": 0.0076899231007689925,
+      "n_units": 13,
+      "nperm": 100000,
+      "calls": [
+       "SUPPORTED"
+      ],
+      "branch": "p < 0.01 and effect >= 0.10"
+     }
+    },
+    "grain_lead": [
+     80,
+     46,
+     32
+    ],
+    "n_admin": 1461
+   }
+  },
+  "r732": {
+   "original": {
+    "fresh": {
+     "H1": {
+      "obs_mean": 0.7330040707591728,
+      "null_mean": 0.6971560940630515,
+      "null_sd": 0.010127673361272651,
+      "p": 0.000222999777000223,
+      "n_units": 196,
+      "nperm": 1000000
+     },
+     "H2": {
+      "obs_mean": 0.6456433637284701,
+      "null_mean": 0.5406192270516718,
+      "null_sd": 0.05303244480585949,
+      "p": 0.023090976909023092,
+      "n_units": 47,
+      "nperm": 1000000
+     },
+     "H2_hoisted": {
+      "obs_mean": 0.8398578273578273,
+      "null_mean": 0.5525421700172723,
+      "null_sd": 0.037290020782384116,
+      "p": 9.99999000001e-07,
+      "n_units": 66,
+      "nperm": 1000000
+     },
+     "H4": {
+      "obs_mean": 0.7677777777777778,
+      "null_mean": 0.6848862955555556,
+      "null_sd": 0.07586381863228447,
+      "p": 0.14256485743514258,
+      "n_units": 15,
+      "nperm": 1000000
+     },
+     "H3": {
+      "obs_mean": 0.0,
+      "null_mean": 0.000503952380952381,
+      "null_sd": 0.29608373133958327,
+      "p": 0.5171834828165172,
+      "n_units": 7,
+      "nperm": 1000000
+     }
+    },
+    "calls": {
+     "H1": [
+      "REJECTED"
+     ],
+     "H2": [
+      "UNDETERMINED"
+     ],
+     "H4": [
+      "REJECTED"
+     ],
+     "H3": [
+      "UNDETERMINED"
+     ]
+    },
+    "branches": {
+     "H1": "|effect| < 0.05",
+     "H2": "0.01 <= p < 0.05",
+     "H4": "p >= 0.05",
+     "H3": "n 7 < 8"
+    },
+    "statuses": [
+     "FAILS"
+    ],
+    "status": "FAILS",
+    "holds_by_starvation": false,
+    "own": {
+     "labels": {
+      "H1": "REJECTED",
+      "H2": "UNDETERMINED",
+      "H3": "UNDETERMINED",
+      "H4": "REJECTED"
+     },
+     "status": "FAILS",
+     "numbers": {
+      "H1": [
+       "196",
+       "0.7330",
+       "0.6971",
+       "0.0102",
+       "0.00030"
+      ],
+      "H2": [
+       "47",
+       "0.6456",
+       "0.5405",
+       "0.0535",
+       "0.02375"
+      ],
+      "H2_hoisted": [
+       "66",
+       "0.8399",
+       "0.5531"
+      ],
+      "H4": [
+       "15",
+       "0.7678",
+       "0.6856",
+       "0.0759",
+       "0.14594"
+      ],
+      "H3": [
+       "7",
+       "+0.0000",
+       "+0.0030",
+       "0.52255"
+      ],
+      "N_ADMIN": [
+       "1460"
+      ],
+      "grain_lead": [
+       "79",
+       "46",
+       "32"
+      ],
+      "H2_effect_perfect": [
+       "+0.1052",
+       "21"
+      ],
+      "H4_effect_perfect": [
+       "+0.0821",
+       "9"
+      ]
+     }
+    },
+    "r732_stream": {
+     "H2": {
+      "obs_mean": 0.6456433637284701,
+      "null_mean": 0.5408588287740629,
+      "null_sd": 0.05313424346515186,
+      "p": 0.023359766402335978,
+      "n_units": 47,
+      "nperm": 100000,
+      "calls": [
+       "UNDETERMINED"
+      ],
+      "branch": "0.01 <= p < 0.05"
+     },
+     "H4": {
+      "obs_mean": 0.7677777777777778,
+      "null_mean": 0.6853880666666667,
+      "null_sd": 0.0754867109345679,
+      "p": 0.14240857591424086,
+      "n_units": 15,
+      "nperm": 100000,
+      "calls": [
+       "REJECTED"
+      ],
+      "branch": "p >= 0.05"
+     }
+    },
+    "grain_lead": [
+     79,
+     46,
+     32
+    ],
+    "n_admin": 1460
+   },
+   "L": {
+    "fresh": {
+     "H1": {
+      "obs_mean": 0.7389889479733229,
+      "null_mean": 0.6969006605448949,
+      "null_sd": 0.010099110248551191,
+      "p": 2.2999977000023e-05,
+      "n_units": 192,
+      "nperm": 1000000
+     },
+     "H2": {
+      "obs_mean": 0.6656949433545178,
+      "null_mean": 0.5411390417334438,
+      "null_sd": 0.05315448232623532,
+      "p": 0.008824991175008824,
+      "n_units": 47,
+      "nperm": 1000000
+     },
+     "H2_hoisted": {
+      "obs_mean": 0.8522954822954824,
+      "null_mean": 0.5519317946159397,
+      "null_sd": 0.03762360092637439,
+      "p": 9.99999000001e-07,
+      "n_units": 65,
+      "nperm": 1000000
+     },
+     "H4": {
+      "obs_mean": 0.8128205128205128,
+      "null_mean": 0.6933414282051282,
+      "null_sd": 0.07079527289020522,
+      "p": 0.04396795603204397,
+      "n_units": 13,
+      "nperm": 1000000
+     },
+     "H3": {
+      "obs_mean": 0.0,
+      "null_mean": 0.000503952380952381,
+      "null_sd": 0.29608373133958327,
+      "p": 0.5171834828165172,
+      "n_units": 7,
+      "nperm": 1000000
+     }
+    },
+    "calls": {
+     "H1": [
+      "REJECTED"
+     ],
+     "H2": [
+      "SUPPORTED"
+     ],
+     "H4": [
+      "UNDETERMINED"
+     ],
+     "H3": [
+      "UNDETERMINED"
+     ]
+    },
+    "branches": {
+     "H1": "|effect| < 0.05",
+     "H2": "p < 0.01 and effect >= 0.10",
+     "H4": "0.01 <= p < 0.05",
+     "H3": "n 7 < 8"
+    },
+    "statuses": [
+     "HOLDS"
+    ],
+    "status": "HOLDS",
+    "holds_by_starvation": false,
+    "own": {
+     "labels": {
+      "H1": "REJECTED",
+      "H2": "SUPPORTED",
+      "H3": "UNDETERMINED",
+      "H4": "UNDETERMINED"
+     },
+     "status": "HOLDS",
+     "numbers": {
+      "H1": [
+       "192",
+       "0.7390",
+       "0.6969",
+       "0.0101",
+       "0.00005"
+      ],
+      "H2": [
+       "47",
+       "0.6657",
+       "0.5410",
+       "0.0528",
+       "0.00820"
+      ],
+      "H2_hoisted": [
+       "65",
+       "0.8523",
+       "0.5519"
+      ],
+      "H4": [
+       "13",
+       "0.8128",
+       "0.6937",
+       "0.0711",
+       "0.04415"
+      ],
+      "H3": [
+       "7",
+       "+0.0000",
+       "-0.0004",
+       "0.51791"
+      ],
+      "N_ADMIN": [
+       "1460"
+      ],
+      "grain_lead": [
+       "80",
+       "46",
+       "32"
+      ],
+      "H2_effect_perfect": [
+       "+0.1247",
+       "22"
+      ],
+      "H4_effect_perfect": [
+       "+0.1192",
+       "8"
+      ]
+     }
+    },
+    "r732_stream": {
+     "H2": {
+      "obs_mean": 0.6656949433545178,
+      "null_mean": 0.5413978568665377,
+      "null_sd": 0.05300313052785217,
+      "p": 0.008719912800871992,
+      "n_units": 47,
+      "nperm": 100000,
+      "calls": [
+       "SUPPORTED"
+      ],
+      "branch": "p < 0.01 and effect >= 0.10"
+     },
+     "H4": {
+      "obs_mean": 0.8128205128205128,
+      "null_mean": 0.6929640897435897,
+      "null_sd": 0.07093994501838073,
+      "p": 0.04332956670433296,
+      "n_units": 13,
+      "nperm": 100000,
+      "calls": [
+       "UNDETERMINED"
+      ],
+      "branch": "0.01 <= p < 0.05"
+     }
+    },
+    "grain_lead": [
+     80,
+     46,
+     32
+    ],
+    "n_admin": 1460
+   },
+   "LB": {
+    "fresh": {
+     "H1": {
+      "obs_mean": 0.7271425959661254,
+      "null_mean": 0.6980375339856713,
+      "null_sd": 0.010591509151348289,
+      "p": 0.003476996523003477,
+      "n_units": 170,
+      "nperm": 1000000
+     },
+     "H2": {
+      "obs_mean": 0.6573463573463574,
+      "null_mean": 0.5264977704721205,
+      "null_sd": 0.05706158100980048,
+      "p": 0.010145989854010147,
+      "n_units": 39,
+      "nperm": 1000000
+     },
+     "H2_hoisted": {
+      "obs_mean": 0.8464901477832513,
+      "null_mean": 0.5458691045112455,
+      "null_sd": 0.0415340603247088,
+      "p": 9.99999000001e-07,
+      "n_units": 58,
+      "nperm": 1000000
+     },
+     "H4": {
+      "obs_mean": 0.8705128205128205,
+      "null_mean": 0.6983848512820513,
+      "null_sd": 0.07599103540296254,
+      "p": 0.007193992806007194,
+      "n_units": 13,
+      "nperm": 1000000
+     },
+     "H3": {
+      "obs_mean": 0.0,
+      "null_mean": 0.000503952380952381,
+      "null_sd": 0.29608373133958327,
+      "p": 0.5171834828165172,
+      "n_units": 7,
+      "nperm": 1000000
+     }
+    },
+    "calls": {
+     "H1": [
+      "REJECTED"
+     ],
+     "H2": [
+      "SUPPORTED",
+      "UNDETERMINED"
+     ],
+     "H4": [
+      "SUPPORTED"
+     ],
+     "H3": [
+      "UNDETERMINED"
+     ]
+    },
+    "branches": {
+     "H1": "|effect| < 0.05",
+     "H2": "0.01 <= p < 0.05",
+     "H4": "p < 0.01 and effect >= 0.10",
+     "H3": "n 7 < 8"
+    },
+    "statuses": [
+     "FAILS"
+    ],
+    "status": "FAILS",
+    "holds_by_starvation": false,
+    "own": {
+     "labels": {
+      "H1": "REJECTED",
+      "H2": "UNDETERMINED",
+      "H3": "UNDETERMINED",
+      "H4": "SUPPORTED"
+     },
+     "status": "FAILS",
+     "numbers": {
+      "H1": [
+       "170",
+       "0.7271",
+       "0.6980",
+       "0.0106",
+       "0.00370"
+      ],
+      "H2": [
+       "39",
+       "0.6573",
+       "0.5268",
+       "0.0575",
+       "0.01125"
+      ],
+      "H2_hoisted": [
+       "58",
+       "0.8465",
+       "0.5460"
+      ],
+      "H4": [
+       "13",
+       "0.8705",
+       "0.6995",
+       "0.0757",
+       "0.00750"
+      ],
+      "H3": [
+       "7",
+       "+0.0000",
+       "+0.0002",
+       "0.51599"
+      ],
+      "N_ADMIN": [
+       "1460"
+      ],
+      "grain_lead": [
+       "80",
+       "46",
+       "32"
+      ],
+      "H2_effect_perfect": [
+       "+0.1305",
+       "18"
+      ],
+      "H4_effect_perfect": [
+       "+0.1710",
+       "9"
+      ]
+     }
+    },
+    "r732_stream": {
+     "H2": {
+      "obs_mean": 0.6573463573463574,
+      "null_mean": 0.5265628508343508,
+      "null_sd": 0.057404879824533676,
+      "p": 0.01035989640103599,
+      "n_units": 39,
+      "nperm": 100000,
+      "calls": [
+       "SUPPORTED",
+       "UNDETERMINED"
+      ],
+      "branch": "0.01 <= p < 0.05"
+     },
+     "H4": {
+      "obs_mean": 0.8705128205128205,
+      "null_mean": 0.6981840256410257,
+      "null_sd": 0.07638515657562561,
+      "p": 0.0076899231007689925,
+      "n_units": 13,
+      "nperm": 100000,
+      "calls": [
+       "SUPPORTED"
+      ],
+      "branch": "p < 0.01 and effect >= 0.10"
+     }
+    },
+    "grain_lead": [
+     80,
+     46,
+     32
+    ],
+    "n_admin": 1460
+   }
+  }
+ },
+ "labels": {
+  "L": "NOTATION_ARTEFACT",
+  "LB": "FAILS_UNDER_NOTATION"
+ },
+ "label_statuses": {
+  "L": {
+   "r731": "HOLDS",
+   "r732": "HOLDS"
+  },
+  "LB": {
+   "r731": "FAILS",
+   "r732": "FAILS"
+  }
+ },
+ "labels_printed": {
+  "L": "NOTATION_ARTEFACT",
+  "LB": "FAILS_UNDER_NOTATION"
+ },
+ "original_statuses": {
+  "r731": "HOLDS",
+  "r732": "FAILS"
+ },
+ "first_failed_gate": null,
+ "verdict": "NOTATION_ARTEFACT",
+ "verdict_printed": "NOTATION_ARTEFACT",
+ "qualifiers": [
+  "LB (sensitivity, no weight in the verdict): FAILS_UNDER_NOTATION; L and LB differ",
+  "original parser (registered stream): R731 HOLDS, R732 FAILS"
+ ],
+ "r731_question": {
+  "L": "R731_UNMOVED",
+  "LB": "R731_MOVED"
+ },
+ "own_stream_position_effects": {
+  "L": {
+   "H2": {
+    "r731": [
+     "47",
+     "0.6657",
+     "0.5411",
+     "0.0528",
+     "0.00790"
+    ],
+    "r732": [
+     "47",
+     "0.6657",
+     "0.5410",
+     "0.0528",
+     "0.00820"
+    ]
+   },
+   "H4": {
+    "r731": [
+     "13",
+     "0.8128",
+     "0.6935",
+     "0.0708",
+     "0.04205"
+    ],
+    "r732": [
+     "13",
+     "0.8128",
+     "0.6937",
+     "0.0711",
+     "0.04415"
+    ]
+   }
+  },
+  "LB": {
+   "H2": {
+    "r731": [
+     "39",
+     "0.6573",
+     "0.5270",
+     "0.0575",
+     "0.01115"
+    ],
+    "r732": [
+     "39",
+     "0.6573",
+     "0.5268",
+     "0.0575",
+     "0.01125"
+    ]
+   },
+   "H4": {
+    "r731": [
+     "13",
+     "0.8705",
+     "0.6991",
+     "0.0758",
+     "0.00760"
+    ],
+    "r732": [
+     "13",
+     "0.8705",
+     "0.6995",
+     "0.0757",
+     "0.00750"
+    ]
+   }
+  }
+ },
+ "A1": {
+  "lines flagged": 33,
+  "flagged": [
+   "ARKH4a.4",
+   "ARKH4a.5",
+   "HT106.5",
+   "HT108.6",
+   "HT11a.1",
+   "HT122a.4",
+   "HT126a.2",
+   "HT135b.2",
+   "HT29.2",
+   "HT29.6",
+   "HT37.11",
+   "HT45b.9",
+   "HT49a.2",
+   "HT62+73.2",
+   "HT62+73.5",
+   "HT68.1",
+   "HT79+83.5",
+   "HT87.7",
+   "HT93a.9",
+   "HT94b.10",
+   "HT94b.9",
+   "HT97a.12",
+   "KH11.1",
+   "KH50.4",
+   "KH7a.1",
+   "KH7a.10",
+   "KH90.2",
+   "KH94.4",
+   "PE2.3",
+   "PH1a.1",
+   "PH1b.1",
+   "PK1.1",
+   "TY2.1"
+  ],
+  "calls": {
+   "H1": [
+    "REJECTED"
+   ],
+   "H2": [
+    "SUPPORTED"
+   ],
+   "H4": [
+    "UNDETERMINED"
+   ],
+   "H3": [
+    "UNDETERMINED"
+   ]
+  },
+  "status": "HOLDS",
+  "holds_by_starvation": false,
+  "H4 tablets": 13,
+  "own": {
+   "labels": {
+    "H1": "REJECTED",
+    "H2": "SUPPORTED",
+    "H3": "UNDETERMINED",
+    "H4": "UNDETERMINED"
+   },
+   "status": "HOLDS"
+  },
+  "statuses": [
+   "HOLDS"
+  ],
+  "branches": {
+   "H1": "|effect| < 0.05",
+   "H2": "p < 0.01 and effect >= 0.10",
+   "H4": "0.01 <= p < 0.05",
+   "H3": "n 6 < 8"
+  },
+  "fresh": {
+   "H1": {
+    "obs_mean": 0.7392365570937,
+    "null_mean": 0.6988786397052392,
+    "null_sd": 0.01074361472655244,
+    "p": 0.000111999888000112,
+    "n_units": 175,
+    "nperm": 1000000
+   },
+   "H2": {
+    "obs_mean": 0.6761218456340408,
+    "null_mean": 0.5354507638739309,
+    "null_sd": 0.05505810471818914,
+    "p": 0.004502995497004503,
+    "n_units": 41,
+    "nperm": 1000000
+   },
+   "H2_hoisted": {
+    "obs_mean": 0.8598015873015873,
+    "null_mean": 0.5543790326665464,
+    "null_sd": 0.037855204345722766,
+    "p": 9.99999000001e-07,
+    "n_units": 60,
+    "nperm": 1000000
+   },
+   "H4": {
+    "obs_mean": 0.8192307692307692,
+    "null_mean": 0.6959000782051282,
+    "null_sd": 0.07026598698476567,
+    "p": 0.03721096278903721,
+    "n_units": 13,
+    "nperm": 1000000
+   },
+   "H3": {
+    "obs_mean": -0.16666666666666666,
+    "null_mean": 9.938888888888889e-05,
+    "null_sd": 0.30243585076103735,
+    "p": 0.7306282693717306,
+    "n_units": 6,
+    "nperm": 1000000
+   }
+  }
+ },
+ "own_stream_vs_fresh": {},
+ "holds_by_starvation": [],
+ "A2": {
+  "baseline (original)": {
+   "H2": {
+    "tablets": 41,
+    "full pool": [
+     "SUPPORTED"
+    ],
+    "removals with another decided label": 0,
+    "removals on the line (or the full call on the line)": 0,
+    "those removals": [],
+    "full pool result": {
+     "obs_mean": 0.6773413578291627,
+     "null_mean": 0.5349962737303348,
+     "null_sd": 0.05460958100051504,
+     "p": 0.003989960100398996,
+     "n_units": 41,
+     "nperm": 100000
+    },
+    "removal results": [
+     {
+      "obs_mean": 0.6842748917748918,
+      "null_mean": 0.5383839804112553,
+      "null_sd": 0.055830278888369736,
+      "p": 0.003689963100368996,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "HT14"
+     },
+     {
+      "obs_mean": 0.6942748917748918,
+      "null_mean": 0.5357789447510822,
+      "null_sd": 0.05509880870689874,
+      "p": 0.0016899831001689982,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "HT18"
+     },
+     {
+      "obs_mean": 0.6692748917748917,
+      "null_mean": 0.5358169447510822,
+      "null_sd": 0.0550787312400964,
+      "p": 0.006949930500694993,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "HT21"
+     },
+     {
+      "obs_mean": 0.6692748917748917,
+      "null_mean": 0.533469719426407,
+      "null_sd": 0.05609120112154719,
+      "p": 0.006749932500674993,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "HT23a"
+     },
+     {
+      "obs_mean": 0.6692748917748917,
+      "null_mean": 0.538456219426407,
+      "null_sd": 0.05515569555587814,
+      "p": 0.008199918000819992,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "HT27a"
+     },
+     {
+      "obs_mean": 0.6764177489177489,
+      "null_mean": 0.5354618194805195,
+      "null_sd": 0.05620061730085639,
+      "p": 0.005359946400535995,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "HT28a"
+     },
+     {
+      "obs_mean": 0.6942748917748918,
+      "null_mean": 0.5403086281926407,
+      "null_sd": 0.05606817735900627,
+      "p": 0.0023199768002319975,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "HT28b"
+     },
+     {
+      "obs_mean": 0.6942748917748918,
+      "null_mean": 0.5411519160714285,
+      "null_sd": 0.05593467658751785,
+      "p": 0.0025299747002529975,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "HT30"
+     },
+     {
+      "obs_mean": 0.6692748917748917,
+      "null_mean": 0.5357084435606061,
+      "null_sd": 0.054797262099519704,
+      "p": 0.006239937600623993,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "HT35"
+     },
+     {
+      "obs_mean": 0.6692748917748917,
+      "null_mean": 0.5319116025974026,
+      "null_sd": 0.05511021810991864,
+      "p": 0.005889941100588994,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "HT38"
+     },
+     {
+      "obs_mean": 0.6692748917748917,
+      "null_mean": 0.5374510523268399,
+      "null_sd": 0.0558906303157897,
+      "p": 0.00868991310086899,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "HT44a"
+     },
+     {
+      "obs_mean": 0.6692748917748917,
+      "null_mean": 0.5371954981601732,
+      "null_sd": 0.05594885268829347,
+      "p": 0.007779922200777992,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "HT50a"
+     },
+     {
+      "obs_mean": 0.6692748917748917,
+      "null_mean": 0.5332513831168831,
+      "null_sd": 0.05578552012618358,
+      "p": 0.0062699373006269935,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "HT58"
+     },
+     {
+      "obs_mean": 0.6942748917748918,
+      "null_mean": 0.5402219377705628,
+      "null_sd": 0.05587826700289761,
+      "p": 0.002239977600223998,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "HT90"
+     },
+     {
+      "obs_mean": 0.677608225108225,
+      "null_mean": 0.535739551948052,
+      "null_sd": 0.05602411962470063,
+      "p": 0.004939950600493995,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "HT91"
+     },
+     {
+      "obs_mean": 0.6692748917748917,
+      "null_mean": 0.5351463935606061,
+      "null_sd": 0.05574644510239411,
+      "p": 0.007329926700732993,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "HT93a"
+     },
+     {
+      "obs_mean": 0.6817748917748918,
+      "null_mean": 0.5392607142857143,
+      "null_sd": 0.055917919669889404,
+      "p": 0.004529954700452995,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "HT94a"
+     },
+     {
+      "obs_mean": 0.6692748917748917,
+      "null_mean": 0.5402643797077923,
+      "null_sd": 0.055862326107338905,
+      "p": 0.008959910400895992,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "HT100"
+     },
+     {
+      "obs_mean": 0.6764177489177489,
+      "null_mean": 0.5361877184523809,
+      "null_sd": 0.05614308712710595,
+      "p": 0.005299947000529995,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "HT101"
+     },
+     {
+      "obs_mean": 0.6692748917748917,
+      "null_mean": 0.5319031593073593,
+      "null_sd": 0.055346575776950326,
+      "p": 0.005659943400565994,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "HT102"
+     },
+     {
+      "obs_mean": 0.6842748917748918,
+      "null_mean": 0.538436529004329,
+      "null_sd": 0.056236197920796635,
+      "p": 0.003929960700392996,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "HT116a"
+     },
+     {
+      "obs_mean": 0.6942748917748918,
+      "null_mean": 0.5385127272186148,
+      "null_sd": 0.055095182707641854,
+      "p": 0.0017499825001749982,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "HT121"
+     },
+     {
+      "obs_mean": 0.677608225108225,
+      "null_mean": 0.5284554772186147,
+      "null_sd": 0.056268179104968924,
+      "p": 0.003149968500314997,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "HT125a"
+     },
+     {
+      "obs_mean": 0.6692748917748917,
+      "null_mean": 0.5316059063852814,
+      "null_sd": 0.05517184627348125,
+      "p": 0.005459945400545995,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "HT125b"
+     },
+     {
+      "obs_mean": 0.677608225108225,
+      "null_mean": 0.5371074116341992,
+      "null_sd": 0.055989307544139076,
+      "p": 0.004939950600493995,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "HT129"
+     },
+     {
+      "obs_mean": 0.6692748917748917,
+      "null_mean": 0.5317839430194805,
+      "null_sd": 0.05519160415917898,
+      "p": 0.005639943600563994,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "HT137"
+     },
+     {
+      "obs_mean": 0.6692748917748917,
+      "null_mean": 0.5274733117424243,
+      "null_sd": 0.056272637576134384,
+      "p": 0.0054299457005429945,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "HT140"
+     },
+     {
+      "obs_mean": 0.6692748917748917,
+      "null_mean": 0.531568651948052,
+      "null_sd": 0.055249198496241304,
+      "p": 0.005659943400565994,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "KH5"
+     },
+     {
+      "obs_mean": 0.6892748917748918,
+      "null_mean": 0.5357663925324675,
+      "null_sd": 0.05586209008267794,
+      "p": 0.0024899751002489976,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "KH7a"
+     },
+     {
+      "obs_mean": 0.6942748917748918,
+      "null_mean": 0.5405919208333334,
+      "null_sd": 0.05557212143375151,
+      "p": 0.002169978300216998,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "KH8"
+     },
+     {
+      "obs_mean": 0.6692748917748917,
+      "null_mean": 0.5386826531385281,
+      "null_sd": 0.054981620276449976,
+      "p": 0.007469925300746993,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "KH9"
+     },
+     {
+      "obs_mean": 0.6792748917748919,
+      "null_mean": 0.5345261332792208,
+      "null_sd": 0.05625487811856983,
+      "p": 0.004089959100408996,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "KH11"
+     },
+     {
+      "obs_mean": 0.677608225108225,
+      "null_mean": 0.5320748871753247,
+      "null_sd": 0.05622529258290343,
+      "p": 0.004089959100408996,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "KH14"
+     },
+     {
+      "obs_mean": 0.6692748917748917,
+      "null_mean": 0.5318809963203464,
+      "null_sd": 0.05539728758523693,
+      "p": 0.005729942700572995,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "KH15"
+     },
+     {
+      "obs_mean": 0.6692748917748917,
+      "null_mean": 0.5319107463203463,
+      "null_sd": 0.055323394750716445,
+      "p": 0.005629943700562994,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "KH20"
+     },
+     {
+      "obs_mean": 0.677608225108225,
+      "null_mean": 0.5282034223484849,
+      "null_sd": 0.056282105517591274,
+      "p": 0.0033899661003389966,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "KH58"
+     },
+     {
+      "obs_mean": 0.6942748917748918,
+      "null_mean": 0.5359281904761906,
+      "null_sd": 0.05556937184626414,
+      "p": 0.0016499835001649984,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "PE1"
+     },
+     {
+      "obs_mean": 0.6715476190476191,
+      "null_mean": 0.5248982089285714,
+      "null_sd": 0.0564076386198252,
+      "p": 0.004099959000409996,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "TY3a"
+     },
+     {
+      "obs_mean": 0.6942748917748918,
+      "null_mean": 0.5317226657467533,
+      "null_sd": 0.05516380191766361,
+      "p": 0.0012299877001229987,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "ARKH3a"
+     },
+     {
+      "obs_mean": 0.6692748917748917,
+      "null_mean": 0.5360555886904762,
+      "null_sd": 0.05535095247055111,
+      "p": 0.007369926300736992,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "ARKH3b"
+     },
+     {
+      "obs_mean": 0.6692748917748917,
+      "null_mean": 0.5358228031926408,
+      "null_sd": 0.05597507247735517,
+      "p": 0.007579924200757993,
+      "n_units": 40,
+      "nperm": 100000,
+      "tablet": "KH103"
+     }
+    ],
+    "full pool branch": "p < 0.01 and effect >= 0.10"
+   },
+   "H4": {
+    "tablets": 14,
+    "full pool": [
+     "UNDETERMINED"
+    ],
+    "removals with another decided label": 6,
+    "removals on the line (or the full call on the line)": 0,
+    "those removals": [
+     "HT27a: REJECTED",
+     "HT93a: REJECTED",
+     "HT94a: REJECTED",
+     "HT100: REJECTED",
+     "KH7a: SUPPORTED",
+     "PE1: SUPPORTED"
+    ],
+    "full pool result": {
+     "obs_mean": 0.8285714285714285,
+     "null_mean": 0.6885934880952381,
+     "null_sd": 0.07342985070297885,
+     "p": 0.023549764502354978,
+     "n_units": 14,
+     "nperm": 100000
+    },
+    "removal results": [
+     {
+      "obs_mean": 0.8153846153846154,
+      "null_mean": 0.7007889230769231,
+      "null_sd": 0.07515516288104582,
+      "p": 0.060799392006079936,
+      "n_units": 13,
+      "nperm": 100000,
+      "tablet": "HT27a"
+     },
+     {
+      "obs_mean": 0.823076923076923,
+      "null_mean": 0.6709735769230769,
+      "null_sd": 0.07922670046838377,
+      "p": 0.02250977490225098,
+      "n_units": 13,
+      "nperm": 100000,
+      "tablet": "HT28a"
+     },
+     {
+      "obs_mean": 0.8153846153846154,
+      "null_mean": 0.6802114743589743,
+      "null_sd": 0.07806998160269372,
+      "p": 0.03681963180368196,
+      "n_units": 13,
+      "nperm": 100000,
+      "tablet": "HT58"
+     },
+     {
+      "obs_mean": 0.8153846153846154,
+      "null_mean": 0.6899690641025642,
+      "null_sd": 0.07046174933420163,
+      "p": 0.03539964600353997,
+      "n_units": 13,
+      "nperm": 100000,
+      "tablet": "HT62+73"
+     },
+     {
+      "obs_mean": 0.8153846153846154,
+      "null_mean": 0.6834104743589743,
+      "null_sd": 0.0766405009543927,
+      "p": 0.038059619403805964,
+      "n_units": 13,
+      "nperm": 100000,
+      "tablet": "HT89"
+     },
+     {
+      "obs_mean": 0.8153846153846154,
+      "null_mean": 0.700713923076923,
+      "null_sd": 0.07524903282474248,
+      "p": 0.06112938870611294,
+      "n_units": 13,
+      "nperm": 100000,
+      "tablet": "HT93a"
+     },
+     {
+      "obs_mean": 0.8153846153846154,
+      "null_mean": 0.6935786410256409,
+      "null_sd": 0.07773454323977373,
+      "p": 0.05511944880551194,
+      "n_units": 13,
+      "nperm": 100000,
+      "tablet": "HT94a"
+     },
+     {
+      "obs_mean": 0.8153846153846154,
+      "null_mean": 0.6904205769230769,
+      "null_sd": 0.07816187089914621,
+      "p": 0.05219947800521995,
+      "n_units": 13,
+      "nperm": 100000,
+      "tablet": "HT100"
+     },
+     {
+      "obs_mean": 0.8153846153846154,
+      "null_mean": 0.690586717948718,
+      "null_sd": 0.07013787081974253,
+      "p": 0.03481965180348197,
+      "n_units": 13,
+      "nperm": 100000,
+      "tablet": "HT102"
+     },
+     {
+      "obs_mean": 0.8769230769230769,
+      "null_mean": 0.701572858974359,
+      "null_sd": 0.07705466819377116,
+      "p": 0.007059929400705993,
+      "n_units": 13,
+      "nperm": 100000,
+      "tablet": "KH7a"
+     },
+     {
+      "obs_mean": 0.8346153846153845,
+      "null_mean": 0.6774551025641026,
+      "null_sd": 0.07830341607973487,
+      "p": 0.01774982250177498,
+      "n_units": 13,
+      "nperm": 100000,
+      "tablet": "KH8"
+     },
+     {
+      "obs_mean": 0.8153846153846154,
+      "null_mean": 0.6799648076923076,
+      "null_sd": 0.0781550362536573,
+      "p": 0.03684963150368496,
+      "n_units": 13,
+      "nperm": 100000,
+      "tablet": "KH9"
+     },
+     {
+      "obs_mean": 0.8346153846153845,
+      "null_mean": 0.6773787435897437,
+      "null_sd": 0.07870618466993867,
+      "p": 0.017799822001779982,
+      "n_units": 13,
+      "nperm": 100000,
+      "tablet": "KH14"
+     },
+     {
+      "obs_mean": 0.8923076923076922,
+      "null_mean": 0.7032688333333333,
+      "null_sd": 0.07267811681345444,
+      "p": 0.0017699823001769983,
+      "n_units": 13,
+      "nperm": 100000,
+      "tablet": "PE1"
+     }
+    ],
+    "full pool branch": "0.01 <= p < 0.05"
+   }
+  },
+  "L on r731": {
+   "H2": {
+    "tablets": 47,
+    "full pool": [
+     "SUPPORTED"
+    ],
+    "removals with another decided label": 23,
+    "removals on the line (or the full call on the line)": 5,
+    "those removals": [
+     "HT21: UNDETERMINED",
+     "HT23a: UNDETERMINED",
+     "HT27a: UNDETERMINED",
+     "HT28a: UNDETERMINED",
+     "HT35: UNDETERMINED",
+     "HT38: UNDETERMINED",
+     "HT44a: UNDETERMINED",
+     "HT50a: UNDETERMINED",
+     "HT58: UNDETERMINED",
+     "HT91: SUPPORTED/UNDETERMINED",
+     "HT93a: UNDETERMINED",
+     "HT94a: SUPPORTED/UNDETERMINED",
+     "HT100: UNDETERMINED",
+     "HT101: UNDETERMINED",
+     "HT102: UNDETERMINED",
+     "HT125b: UNDETERMINED",
+     "HT129: SUPPORTED/UNDETERMINED",
+     "HT130: UNDETERMINED",
+     "HT137: UNDETERMINED",
+     "HT140: SUPPORTED/UNDETERMINED",
+     "KH5: UNDETERMINED",
+     "KH9: UNDETERMINED",
+     "KH15: UNDETERMINED",
+     "KH20: UNDETERMINED",
+     "ZA11a: SUPPORTED/UNDETERMINED",
+     "ZA18a: UNDETERMINED",
+     "ARKH3b: UNDETERMINED",
+     "KH103: UNDETERMINED"
+    ],
+    "full pool result": {
+     "obs_mean": 0.6656949433545178,
+     "null_mean": 0.5412999270056185,
+     "null_sd": 0.05299369957451201,
+     "p": 0.009329906700932991,
+     "n_units": 47,
+     "nperm": 100000
+    },
+    "removal results": [
+     {
+      "obs_mean": 0.6714709203839638,
+      "null_mean": 0.5439726823828346,
+      "null_sd": 0.05405145751046057,
+      "p": 0.008269917300826992,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT14"
+     },
+     {
+      "obs_mean": 0.6801665725578769,
+      "null_mean": 0.5418504719555807,
+      "null_sd": 0.05313270152806554,
+      "p": 0.004029959700402996,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT18"
+     },
+     {
+      "obs_mean": 0.6584274421230943,
+      "null_mean": 0.5418722110860155,
+      "null_sd": 0.05305159137602499,
+      "p": 0.012799872001279987,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT21"
+     },
+     {
+      "obs_mean": 0.6584274421230943,
+      "null_mean": 0.5398559313946923,
+      "null_sd": 0.053805342596867284,
+      "p": 0.012359876401235988,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT23a"
+     },
+     {
+      "obs_mean": 0.6584274421230943,
+      "null_mean": 0.5441933226990401,
+      "null_sd": 0.053166871575233456,
+      "p": 0.014869851301486985,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT27a"
+     },
+     {
+      "obs_mean": 0.664638622247318,
+      "null_mean": 0.541257442923019,
+      "null_sd": 0.05409864251134766,
+      "p": 0.010799892001079989,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT28a"
+     },
+     {
+      "obs_mean": 0.6801665725578769,
+      "null_mean": 0.5461428354037268,
+      "null_sd": 0.054075334693304965,
+      "p": 0.0058499415005849945,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT28b"
+     },
+     {
+      "obs_mean": 0.6801665725578769,
+      "null_mean": 0.5464962308488613,
+      "null_sd": 0.05407661490458147,
+      "p": 0.006049939500604994,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT30"
+     },
+     {
+      "obs_mean": 0.6584274421230943,
+      "null_mean": 0.5418428057124036,
+      "null_sd": 0.05314793632632614,
+      "p": 0.013669863301366986,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT35"
+     },
+     {
+      "obs_mean": 0.6584274421230943,
+      "null_mean": 0.5384720408432148,
+      "null_sd": 0.05329226020647626,
+      "p": 0.011409885901140988,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT38"
+     },
+     {
+      "obs_mean": 0.6584274421230943,
+      "null_mean": 0.5436150394786373,
+      "null_sd": 0.053820673333360665,
+      "p": 0.015809841901580985,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT44a"
+     },
+     {
+      "obs_mean": 0.6584274421230943,
+      "null_mean": 0.5430246812535291,
+      "null_sd": 0.05399538989712168,
+      "p": 0.015359846401535985,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT50a"
+     },
+     {
+      "obs_mean": 0.6584274421230943,
+      "null_mean": 0.5398528262281197,
+      "null_sd": 0.053743929555324775,
+      "p": 0.012639873601263988,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT58"
+     },
+     {
+      "obs_mean": 0.6801665725578769,
+      "null_mean": 0.5457515577827969,
+      "null_sd": 0.05377645406477753,
+      "p": 0.005599944000559995,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT90"
+     },
+     {
+      "obs_mean": 0.6656738189346886,
+      "null_mean": 0.5419887228025598,
+      "null_sd": 0.0537608121229279,
+      "p": 0.00942990570094299,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT91"
+     },
+     {
+      "obs_mean": 0.6584274421230943,
+      "null_mean": 0.5410456826181065,
+      "null_sd": 0.05366865460882286,
+      "p": 0.013279867201327986,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT93a"
+     },
+     {
+      "obs_mean": 0.6692970073404857,
+      "null_mean": 0.5448749639092791,
+      "null_sd": 0.054045013293960054,
+      "p": 0.01003989960100399,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT94a"
+     },
+     {
+      "obs_mean": 0.6584274421230943,
+      "null_mean": 0.5459729389704499,
+      "null_sd": 0.05386059792673014,
+      "p": 0.017089829101708982,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT100"
+     },
+     {
+      "obs_mean": 0.664638622247318,
+      "null_mean": 0.5425746306700546,
+      "null_sd": 0.054083678506230144,
+      "p": 0.011189888101118988,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT101"
+     },
+     {
+      "obs_mean": 0.6584274421230943,
+      "null_mean": 0.5382630641821946,
+      "null_sd": 0.05315672054069198,
+      "p": 0.010989890101098989,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT102"
+     },
+     {
+      "obs_mean": 0.6714709203839638,
+      "null_mean": 0.5439758098061359,
+      "null_sd": 0.05411909420869765,
+      "p": 0.008769912300876991,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT116a"
+     },
+     {
+      "obs_mean": 0.6801665725578769,
+      "null_mean": 0.5441964008093356,
+      "null_sd": 0.05323240716430154,
+      "p": 0.0047199528004719955,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT121"
+     },
+     {
+      "obs_mean": 0.6656738189346886,
+      "null_mean": 0.5355208210991906,
+      "null_sd": 0.05419268746454488,
+      "p": 0.007659923400765992,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT125a"
+     },
+     {
+      "obs_mean": 0.6584274421230943,
+      "null_mean": 0.5384713413796348,
+      "null_sd": 0.053314905436897875,
+      "p": 0.011389886101138988,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT125b"
+     },
+     {
+      "obs_mean": 0.6656738189346886,
+      "null_mean": 0.5433986617259552,
+      "null_sd": 0.05402376293222831,
+      "p": 0.01063989360106399,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT129"
+     },
+     {
+      "obs_mean": 0.6584274421230943,
+      "null_mean": 0.5422284608036891,
+      "null_sd": 0.05339803652627761,
+      "p": 0.013919860801391987,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT130"
+     },
+     {
+      "obs_mean": 0.6584274421230943,
+      "null_mean": 0.538233237483531,
+      "null_sd": 0.053476653383811655,
+      "p": 0.011999880001199987,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT137"
+     },
+     {
+      "obs_mean": 0.6584274421230943,
+      "null_mean": 0.53472868779409,
+      "null_sd": 0.053988788187687015,
+      "p": 0.010129898701012989,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "HT140"
+     },
+     {
+      "obs_mean": 0.6584274421230943,
+      "null_mean": 0.5380491102013928,
+      "null_sd": 0.05330986864905965,
+      "p": 0.010889891101088988,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "KH5"
+     },
+     {
+      "obs_mean": 0.6747317899491813,
+      "null_mean": 0.5402182516469038,
+      "null_sd": 0.05413052903196043,
+      "p": 0.005839941600583994,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "KH7a"
+     },
+     {
+      "obs_mean": 0.6801665725578769,
+      "null_mean": 0.5443308230754753,
+      "null_sd": 0.0530456346468176,
+      "p": 0.0047299527004729955,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "KH8"
+     },
+     {
+      "obs_mean": 0.6584274421230943,
+      "null_mean": 0.5443364752493883,
+      "null_sd": 0.05317959972168104,
+      "p": 0.015139848601513985,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "KH9"
+     },
+     {
+      "obs_mean": 0.6714709203839638,
+      "null_mean": 0.5408693092414831,
+      "null_sd": 0.054134155236581626,
+      "p": 0.007089929100708993,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "KH11"
+     },
+     {
+      "obs_mean": 0.6656738189346886,
+      "null_mean": 0.5380861603613778,
+      "null_sd": 0.053923379151558815,
+      "p": 0.008449915500844991,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "KH14"
+     },
+     {
+      "obs_mean": 0.6584274421230943,
+      "null_mean": 0.5382724728025597,
+      "null_sd": 0.053289160752561966,
+      "p": 0.011249887501124989,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "KH15"
+     },
+     {
+      "obs_mean": 0.6584274421230943,
+      "null_mean": 0.5382746467156032,
+      "null_sd": 0.05325161146765419,
+      "p": 0.01134988650113499,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "KH20"
+     },
+     {
+      "obs_mean": 0.6656738189346886,
+      "null_mean": 0.5353009824957651,
+      "null_sd": 0.054088525911789816,
+      "p": 0.006899931000689993,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "KH58"
+     },
+     {
+      "obs_mean": 0.6801665725578769,
+      "null_mean": 0.5419666054959533,
+      "null_sd": 0.05387197788534597,
+      "p": 0.004619953800461996,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "PE1"
+     },
+     {
+      "obs_mean": 0.6604037267080746,
+      "null_mean": 0.5327825403726708,
+      "null_sd": 0.05408536244505441,
+      "p": 0.008059919400805991,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "TY3a"
+     },
+     {
+      "obs_mean": 0.6692970073404857,
+      "null_mean": 0.5365855469132318,
+      "null_sd": 0.05396000140347293,
+      "p": 0.0062699373006269935,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "ZA6a"
+     },
+     {
+      "obs_mean": 0.6692970073404857,
+      "null_mean": 0.5419775034349709,
+      "null_sd": 0.053473921240691065,
+      "p": 0.008179918200817992,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "ZA6b"
+     },
+     {
+      "obs_mean": 0.6656738189346886,
+      "null_mean": 0.5432815366553736,
+      "null_sd": 0.05382701359483627,
+      "p": 0.01063989360106399,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "ZA11a"
+     },
+     {
+      "obs_mean": 0.6801665725578769,
+      "null_mean": 0.5384515660643704,
+      "null_sd": 0.05332601127218906,
+      "p": 0.003299967000329997,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "ZA11b"
+     },
+     {
+      "obs_mean": 0.6584274421230943,
+      "null_mean": 0.5418037204027856,
+      "null_sd": 0.053175781691063954,
+      "p": 0.012919870801291988,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "ZA18a"
+     },
+     {
+      "obs_mean": 0.6801665725578769,
+      "null_mean": 0.5382174953886694,
+      "null_sd": 0.05339308835253905,
+      "p": 0.0032699673003269967,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "ARKH3a"
+     },
+     {
+      "obs_mean": 0.6584274421230943,
+      "null_mean": 0.5418508841991342,
+      "null_sd": 0.053532642405232825,
+      "p": 0.013969860301396986,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "ARKH3b"
+     },
+     {
+      "obs_mean": 0.6584274421230943,
+      "null_mean": 0.5418413296630905,
+      "null_sd": 0.054005528889792036,
+      "p": 0.014139858601413986,
+      "n_units": 46,
+      "nperm": 100000,
+      "tablet": "KH103"
+     }
+    ],
+    "full pool branch": "p < 0.01 and effect >= 0.10"
+   },
+   "H4": {
+    "tablets": 13,
+    "full pool": [
+     "UNDETERMINED"
+    ],
+    "removals with another decided label": 9,
+    "removals on the line (or the full call on the line)": 0,
+    "those removals": [
+     "HT27a: REJECTED",
+     "HT58: REJECTED",
+     "HT89: REJECTED",
+     "HT93a: REJECTED",
+     "HT94a: REJECTED",
+     "HT100: REJECTED",
+     "HT102: REJECTED",
+     "KH9: REJECTED",
+     "PE1: SUPPORTED"
+    ],
+    "full pool result": {
+     "obs_mean": 0.8128205128205128,
+     "null_mean": 0.6933853589743589,
+     "null_sd": 0.07067784587972313,
+     "p": 0.044409555904440956,
+     "n_units": 13,
+     "nperm": 100000
+    },
+    "removal results": [
+     {
+      "obs_mean": 0.7972222222222222,
+      "null_mean": 0.7063367222222223,
+      "null_sd": 0.0724465237704106,
+      "p": 0.1076389236107639,
+      "n_units": 12,
+      "nperm": 100000,
+      "tablet": "HT27a"
+     },
+     {
+      "obs_mean": 0.8055555555555555,
+      "null_mean": 0.6748252777777778,
+      "null_sd": 0.07666743073240438,
+      "p": 0.04227957720422796,
+      "n_units": 12,
+      "nperm": 100000,
+      "tablet": "HT28a"
+     },
+     {
+      "obs_mean": 0.7972222222222222,
+      "null_mean": 0.6841398194444445,
+      "null_sd": 0.07545911855573281,
+      "p": 0.06569934300656993,
+      "n_units": 12,
+      "nperm": 100000,
+      "tablet": "HT58"
+     },
+     {
+      "obs_mean": 0.7972222222222222,
+      "null_mean": 0.6880554861111111,
+      "null_sd": 0.07404563561442741,
+      "p": 0.07056929430705693,
+      "n_units": 12,
+      "nperm": 100000,
+      "tablet": "HT89"
+     },
+     {
+      "obs_mean": 0.7972222222222222,
+      "null_mean": 0.7063084166666668,
+      "null_sd": 0.07222474449330149,
+      "p": 0.1076789232107679,
+      "n_units": 12,
+      "nperm": 100000,
+      "tablet": "HT93a"
+     },
+     {
+      "obs_mean": 0.7972222222222222,
+      "null_mean": 0.6982851388888889,
+      "null_sd": 0.07516197935298463,
+      "p": 0.1017089829101709,
+      "n_units": 12,
+      "nperm": 100000,
+      "tablet": "HT94a"
+     },
+     {
+      "obs_mean": 0.7972222222222222,
+      "null_mean": 0.6953084722222221,
+      "null_sd": 0.07547201712939355,
+      "p": 0.08866911330886691,
+      "n_units": 12,
+      "nperm": 100000,
+      "tablet": "HT100"
+     },
+     {
+      "obs_mean": 0.7972222222222222,
+      "null_mean": 0.695354263888889,
+      "null_sd": 0.06576963768864623,
+      "p": 0.06345936540634593,
+      "n_units": 12,
+      "nperm": 100000,
+      "tablet": "HT102"
+     },
+     {
+      "obs_mean": 0.8597222222222222,
+      "null_mean": 0.7024919583333333,
+      "null_sd": 0.07426368602921897,
+      "p": 0.013789862101378987,
+      "n_units": 12,
+      "nperm": 100000,
+      "tablet": "KH7a"
+     },
+     {
+      "obs_mean": 0.8250000000000001,
+      "null_mean": 0.6841526527777778,
+      "null_sd": 0.0752995916553111,
+      "p": 0.027359726402735974,
+      "n_units": 12,
+      "nperm": 100000,
+      "tablet": "KH8"
+     },
+     {
+      "obs_mean": 0.7972222222222222,
+      "null_mean": 0.6842095972222222,
+      "null_sd": 0.07517810029669868,
+      "p": 0.06488935110648894,
+      "n_units": 12,
+      "nperm": 100000,
+      "tablet": "KH9"
+     },
+     {
+      "obs_mean": 0.8180555555555555,
+      "null_mean": 0.6816492222222224,
+      "null_sd": 0.07614913762965896,
+      "p": 0.03429965700342997,
+      "n_units": 12,
+      "nperm": 100000,
+      "tablet": "KH14"
+     },
+     {
+      "obs_mean": 0.8805555555555555,
+      "null_mean": 0.708993,
+      "null_sd": 0.06847771801528033,
+      "p": 0.0035699643003569963,
+      "n_units": 12,
+      "nperm": 100000,
+      "tablet": "PE1"
+     }
+    ],
+    "full pool branch": "0.01 <= p < 0.05"
+   }
+  }
+ },
+ "readings": [
+  {
+   "name": "NOTATION_ARTEFACT",
+   "text": "**NOTATION_ARTEFACT.**\n- *What it means*: with the lost-sign notation read as damage and QI named, R525's committed calls hold on the current\n  corpus, on R731's and R732's layers. Under `L`, R732's corrections do not reach H2 or H4 (G9). So the failure of\n  R712's C22 on R732's layer, and with it R714's downgrade of R525, came from R525's parser not reading R732's\n  notation, not from R732's corrections. For H2 and H4 that half was fixed by the census; the run decided only that C22\n  holds at `L`'s level. For H2 and H4 the two layers are one computation (G9), so their agreement is not a\n  replication.\n- *What it does not mean*:\n  - That C22 is robust: its calls turn on few records (PC2, R732's decomposition; A2 counts them).\n  - That entries are free-order: R525's tests have never had a positive control (no planted ordering signal was put\n    through them; R688's rule), so their REJECTED and UNDETERMINED labels are not evidence of absence.\n  - That R712's FAILS row is wrong as a record of what R525's committed code reads. R733 edits no other round's\n    output; whether R714 marks the downgrade as a parser artefact is the user's call.\n  - That R525 reads the current corpus as it reads the baseline otherwise: the readings under (c) are part of the\n    label, as they are of the original parser's HOLDS on R731's layer.\n"
+  },
+  {
+   "name": "`LB` (sensitivity)",
+   "text": "**`LB` (sensitivity).** `LB` reads 464 lines more than `L` on R731's layer and 461 on R732's. Every aligned one keeps\nits damage on the baseline only in the glyph field (390 and 386; 74 are in records not aligned, and on R732's layer\none, KH 79 .2, is flagged by R525 on the baseline). Its label measures R525 with the glyph field's damage read, a\nquestion this registration does not ask, and no control calibrates it. `L`'s break and lost-sign asymmetry, the\nreason for `LB`, has no input to H2 or H4 (G9). When `L` and `LB` differ, the difference is reported, not resolved.\n"
+  },
+  {
+   "name": "R731_MOVED (per arm)",
+   "text": "**R731_MOVED (per arm).** The arm moves R525's calls on R731's layer through lines that R525's committed run also\nread as intact (for `L`, the 37 lines above). It does not mean that R731's corrections were wrong.\n"
+  }
+ ]
+}

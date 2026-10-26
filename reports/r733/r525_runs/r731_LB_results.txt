@@ -1,0 +1,254 @@
+==============================================================================
+R525 -- WITHIN-DOCUMENT ENTRY-ORDERING CONVENTIONS  (is there sorting?)
+==============================================================================
+
+  DESCRIPTIVE structural module. R478 fixed the WITHIN-ENTRY slot order
+  (PN<CLF<COM<NUM); R449 the BETWEEN-ENTRY commodity order (grain-first). R525
+  tests what governs the SEQUENCE of ENTRIES (lines) within one multi-entry
+  tablet. Four sorting hypotheses, each vs a SHUFFLED-ENTRY null with an
+  effect size; each tablet is its own null so tablet SIZE is controlled. No
+  phonetic claim (PN=name-shaped token, COM=commodity logogram). Segmentation
+  REUSED from R478 (split on \n; tag tokens by an INDEPENDENT lexicon, never
+  by position); R464 numeral guard.
+
+Corpus: r731 = 55d2e7aadc95:data/corpus_current/linear_a_current.json blob 1c8002192f8fdbe10cbd2adf063c23b02ef76265 sha256 6b7bdb9945bd502675b8bc248716dc3d31b56ff3d7b7219ec6128b179691c22e
+  total inscriptions          : 1721
+  ADMIN tablets analysed      : 1461
+
+HYPOTHESES:
+  H1  QUANTITY-SORT       entries ordered by amount (monotone run)?
+  H2  COMMODITY-GROUPING  same-commodity entries contiguous (not interleaved)?
+  H3  ROSTER-ORDER        recurring names recur in the SAME sequence?
+  H4  PERSONNEL/COMMODITY VIR census vs commodity kept in separate blocks?
+  [baseline] R449 grain-LEAD: GRA the first commodity on multi-com tablets.
+
+==============================================================================
+H1.  QUANTITY-SORT  (are quantified entries amount-ordered?)
+------------------------------------------------------------------------------
+  Per tablet with >=3 quantified content entries (non-total, non-SA-RA2,
+  undamaged), take the entry quantities IN TABLET ORDER and score monotonicity
+  M = max(non-increasing steps, non-decreasing steps)/steps (1.0 = perfectly
+  sorted either direction; ~0.5+ for short runs by chance). NULL = reshuffle
+  each tablet's OWN quantity multiset (size controlled), recompute mean M.
+
+  tablets with >=3 quantified entries : 170
+  observed mean M    = 0.7261
+  shuffled null mean = 0.6975 (sd 0.0106)
+  one-sided p (M>=obs) = 0.00450
+  effect size (obs-null) = +0.0286
+  tablets PERFECTLY monotone (M=1.0): 34/170
+
+  Examples (tablet : quantities in order : M):
+     HT17      [37, 10, 5]  M=1.00
+     HT23b     [0.333333, 0.333333, 1, 7]  M=1.00
+     HT24b     [1.75, 1.75, 1]  M=1.00
+     HT25a     [1, 1, 1, 1, 1]  M=1.00
+     HT26a     [21, 15, 5]  M=1.00
+     HT41a     [10, 10, 2]  M=1.00
+     HT6b      [3.16667, 1, 3, 66, 3.25, 35, 17.5]  M=0.50
+     HT19      [30, 5.5, 43.5]  M=0.50
+     HT26b     [9, 4, 12, 2, 7]  M=0.50
+     HT27b     [1, 14, 4, 70, 4]  M=0.50
+
+  VERDICT H1 (quantity-sort): REJECTED
+     Entries are NOT meaningfully sorted by amount. The observed monotonicity
+     sits only +0.029 above the shuffled null -- a negligible effect (the
+     p=0.0045 merely reflects the large N=170, not a real ordering). The
+     short-run baseline is already ~0.70 by chance (a length-3 run is monotone
+     two-thirds of the time). Only 34 tablets are perfectly monotone. Quantities
+     track the WHO/WHAT of each line, NOT a numeric sort.
+
+==============================================================================
+H2.  COMMODITY-GROUPING  (same-commodity entries contiguous?)
+------------------------------------------------------------------------------
+  Grouping G = 1-(R-k)/(L-k) over the per-ENTRY commodity sequence, where
+  R=#same-commodity runs, k=#distinct commodities, L=length: G=1 perfectly
+  grouped (one block per commodity), G=0 maximally interleaved. NULL =
+  reshuffle each tablet's OWN commodity multiset.
+
+  TWO measurements are reported. (1) LITERAL (PRIMARY, confound-free): only
+  entries that OVERTLY name a commodity contribute -- this asks whether
+  free-standing commodity entries are blocked. (2) HOISTED (CONTROL): a bare
+  PN+NUM body line inherits its section-header commodity (R478). The HOISTED
+  number is contiguous BY CONSTRUCTION of the header-led column layout (a
+  commodity declared once and inherited by the rows beneath it is trivially
+  one run), so it CANNOT test an independent sort -- it merely re-describes
+  the layout. The verdict rests on the LITERAL measurement.
+
+  (1) LITERAL (free-standing commodity entries; PRIMARY):
+      tablets with >=2 literal-commodity entries : 39
+      observed mean G    = 0.6573
+      shuffled null mean = 0.5270 (sd 0.0575)
+      one-sided p (G>=obs) = 0.01115
+      effect size (obs-null) = +0.1304
+      tablets PERFECTLY grouped (G=1.0): 18/39
+
+  (2) HOISTED control (confounded by the header layout -- NOT a sort):
+      tablets with >=2-commodity hoisted seq : 58
+      observed mean G    = 0.8465
+      shuffled null mean = 0.5461
+      effect size (obs-null) = +0.3004
+
+  Examples (tablet : LITERAL commodity entry-sequence : G):
+     HT21      [GRA OLE OLE OLIV]  G=1.00
+     HT23a     [CYP OLE OLE OLE VIN]  G=1.00
+     HT27a     [VIR VIR CYP NI VIN]  G=1.00
+     HT35      [CYP OLE OLE VIN]  G=1.00
+     HT38      [CAP TELA TELA]  G=1.00
+     HT18      [GRA OLE GRA NI]  G=0.00
+     HT28b     [GRA OLE NI VIN NI VIN OLE VIN]  G=0.00
+     HT30      [CYP NI VIN OLE NI VIN OLE]  G=0.00
+     HT90      [GRA NI OLE GRA NI OLE]  G=0.00
+     HT121     [OLE GRA OLE NI VIN]  G=0.00
+
+  VERDICT H2 (commodity-grouping): UNDETERMINED
+     On the confound-free LITERAL measurement the grouping signal is weak (mean G
+     0.66 vs null 0.53, effect +0.13): many genuinely multi-commodity tablets are
+     INTERLEAVED (e.g. HT30 CYP NI VIN OLE NI VIN OLE, G=0; HT90 GRA NI OLE GRA
+     NI OLE, G=0). The strong HOISTED number (G~0.85) is an artefact of the
+     header-led column layout, NOT an entry-sort rule. Same-commodity blocking is
+     therefore at most a TENDENCY of the header/paragraphos layout, not a
+     governing sort of free entries.
+
+==============================================================================
+H4.  PERSONNEL vs COMMODITY BLOCKING  (VIR block vs consumable block)
+------------------------------------------------------------------------------
+  Per tablet carrying BOTH a personnel (VIR) commodity and a consumable
+  commodity (LITERAL overt-commodity entries only, confound-free), build the
+  2-symbol entry sequence (P=VIR, C=other) and score the same grouping G.
+  SUPPORTED would mean VIR and consumables sit in separate contiguous blocks
+  (HT100: a VIR census, KU-RO, then a SA-RA2 commodity block). NULL =
+  reshuffle the P/C multiset per tablet.
+
+  tablets with BOTH a VIR and a consumable entry : 13
+  observed mean G    = 0.8705
+  shuffled null mean = 0.6991 (sd 0.0758)
+  one-sided p (G>=obs) = 0.00760
+  effect size (obs-null) = +0.1714
+  tablets PERFECTLY blocked (G=1.0): 9/13
+
+  Cases (tablet : P/C entry-sequence : G):
+     HT27a     [PPCCC]  G=1.00
+     HT58      [PCCCC]  G=1.00
+     HT89      [PCCC]  G=1.00
+     HT93a     [CCCPP]  G=1.00
+     HT94a     [PPCCCCC]  G=1.00
+     HT100     [PPCCCCCC]  G=1.00
+     HT102     [CCP]  G=1.00
+     KH9       [PCCC]  G=1.00
+     PE1       [PCC]  G=1.00
+     HT28a     [CCCCCCCCPCCC]  G=0.90
+     KH14      [CCCCPC]  G=0.75
+     KH8       [CCCPC]  G=0.67
+     KH7a      [CPCPC]  G=0.00
+
+  VERDICT H4 (personnel/commodity blocking): SUPPORTED
+
+==============================================================================
+H3.  ROSTER-ORDER  (do recurring names recur in the SAME sequence?)
+------------------------------------------------------------------------------
+  Take the recurring-name roster (PN tokens on >=2 admin tablets, the
+  R454/R433 stable-roster notion) and, for every tablet PAIR sharing >=2
+  recurring names, measure Kendall rank-correlation tau of those names' ENTRY
+  positions between the two tablets (+1 same order, -1 reversed). NULL =
+  randomly permute one tablet's shared-name order.
+
+  recurring PN tokens (on >=2 admin tablets) : 69
+  tablet PAIRS sharing >=2 recurring names   : 7
+
+  Per-pair shared-name sequences and tau:
+     HT10a   HT85a    k=2  tau=-1.00
+        HT10a: ['DA-RE', 'DA-RI-DA']
+        HT85a: ['DA-RI-DA', 'DA-RE']
+     HT10b   HT7a     k=2  tau=-1.00
+        HT10b: ['DA-RE', 'TA-NA-TI']
+        HT7a: ['TA-NA-TI', 'DA-RE']
+     HT86a   HT95a    k=3  tau=-0.33
+        HT86a: ['DI-DE-RU', 'DA-ME', 'MI-NU-TE']
+        HT95a: ['DA-ME', 'MI-NU-TE', 'DI-DE-RU']
+     HT86a   HT95b    k=4  tau=+0.00
+        HT86a: ['DI-DE-RU', 'A-DU', 'DA-ME', 'MI-NU-TE']
+        HT95b: ['A-DU', 'DA-ME', 'MI-NU-TE', 'DI-DE-RU']
+     HT95a   HT95b    k=4  tau=+1.00
+        HT95a: ['DA-ME', 'MI-NU-TE', 'DI-DE-RU', 'QE-RA2-U']
+        HT95b: ['DA-ME', 'MI-NU-TE', 'DI-DE-RU', 'QE-RA2-U']
+     HT9a    HT9b     k=3  tau=+0.33
+        HT9a: ['*306-TU', 'DI-NA-U', 'QE-PU']
+        HT9b: ['*306-TU', 'QE-PU', 'DI-NA-U']
+     ZA15a   ZA4a     k=2  tau=+1.00
+        ZA15a: ['QE-SI-ZU-E', 'SI-PI-KI']
+        ZA4a: ['QE-SI-ZU-E', 'SI-PI-KI']
+
+  observed mean tau  = +0.0000
+  shuffled null mean = +0.0018
+  one-sided p (tau>=obs) = 0.51985
+
+  VERDICT H3 (roster-order): UNDETERMINED
+     The roster-ORDER hypothesis is DATA-STARVED: only a handful of tablet pairs
+     share two or more recurring names, far too few for a powered
+     rank-correlation null. The qualifying pairs are MIXED (some keep the shared
+     names in the same relative order, others reverse them), so even
+     descriptively there is no stable cross-tablet name sequence. The R454 roster
+     is a stable SET of regulars, NOT a stable ORDER.
+
+==============================================================================
+BASELINE.  R449 GRAIN-LEAD  (the one ordering convention known to hold)
+------------------------------------------------------------------------------
+  multi-commodity tablets                 : 80
+  ...with GRA present                     : 46
+  ...where GRA is the FIRST commodity     : 32  (70%)
+  This re-confirms (does not re-derive) R449: when grain is on a
+  multi-commodity tablet it leads the commodity sequence. This is the ONE
+  robust between-entry ordering convention; it is a COMMODITY lead, not an
+  entry-SORT.
+
+==============================================================================
+BOTTOM LINE
+------------------------------------------------------------------------------
+
+  Within a multi-entry Linear A ledger there is NO entry-SORT: the sequence of
+  entries is not ranked by quantity, not keyed to a fixed name order, and
+  personnel/commodity blocks are not reliably separated. The ONE entry-level
+  regularity is a moderate COMMODITY-CONTIGUITY tendency that follows the
+  R449/R478 commodity-block-then-list layout, not a fresh sorting rule.
+  Testing four hypotheses against shuffled-entry nulls (each tablet its own
+  null, so size is controlled): QUANTITY-SORT is REJECTED (mean monotonicity
+  0.73 vs null 0.70, p=0.004, N=170 tablets; the significant p merely reflects
+  N -- the effect is a negligible +0.03) -- amounts track each line's named
+  party, not a numeric ranking; COMMODITY-GROUPING is UNDETERMINED on the
+  confound-free LITERAL test (mean grouping 0.66 vs null 0.53, effect +0.13,
+  p=0.0111, N=39) -- same-commodity entries are contiguous more often than
+  chance, a MODERATE tendency (a sizeable minority still interleave, HT30/HT90
+  at G=0) that mirrors the header-led column layout rather than an independent
+  sort, as the inflated hoisted grouping (G~0.85) underlines; ROSTER-ORDER is
+  UNDETERMINED (only 7 tablet-pairs share >=2 recurring names -- data-starved,
+  and those pairs are MIXED in direction with a slightly NEGATIVE mean tau, so
+  the R454 roster is a stable SET, not a stable ORDER); PERSONNEL/COMMODITY
+  BLOCKING is SUPPORTED (only 13 tablets carry both a VIR census and a
+  consumable sub-ledger -- underpowered; the clean cases like HT100 PPCCCCCC
+  do block, but PE1/KH7a interleave). The clearest ordering convention remains
+  R449's grain-LEAD (70% of GRA-bearing multi-commodity tablets open on GRA)
+  -- a commodity LEAD inherited by a header, NOT an entry sort. CONCLUSION:
+  entries are essentially FREE-ORDER; the only structure on the entry SEQUENCE
+  is the R449 grain-first lead and the R478 commodity-header-then-rows layout
+  (which produces the moderate H2 contiguity), neither of which is a sort of
+  free-standing entries. Verdict tally -- SUPPORTED: H4 personnel/commodity
+  blocking; REJECTED: H1 quantity-sort; UNDETERMINED: H2 commodity-grouping,
+  H3 roster-order. DESCRIPTIVE; no phonetic claim.
+
+  CAVEATS: (i) one \n-line = one entry is the R478 segmentation assumption;
+  multi-head lines are rare. (ii) the HOISTED grouping number is reported but
+  is NOT used for the verdict: a commodity declared once in a header and
+  inherited by the rows beneath it is contiguous BY CONSTRUCTION of the
+  R478/R449 column layout, so it re-describes the layout rather than testing
+  an independent sort -- the verdict uses the LITERAL free-standing-commodity
+  measurement. (iii) the monotonicity baseline for short runs is well above
+  0.5 (a length-3 run is monotone ~2/3 of the time by chance), which the
+  per-tablet shuffle null absorbs. (iv) quantities use the R464-guarded summed
+  numeral run; uncountable Aegean glyphs fold to 0. (v) H3/H4 are data-limited
+  (few qualifying tablets), reported descriptively and marked UNDETERMINED,
+  not forced.
+
+==============================================================================
+END OF R525 REPORT
+==============================================================================

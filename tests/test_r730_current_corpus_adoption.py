@@ -19,6 +19,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / "reports" / "r730"
+# R733 (a registered round) names the current corpus's path only to read R731's and R732's layers from git blobs
+# at pinned revisions: it reads no current corpus and has no adoption round of its own to classify it.
+NOT_CONSUMERS = {"analysis/r733_r525_notation_retest.py"}
 
 
 def _load(name, rel):
@@ -141,11 +144,12 @@ class R730CurrentCorpusAdoption(unittest.TestCase):
             self.assertEqual(resc["readers"][tag]["baseline"].keys(), resc["readers"][tag]["current"].keys(), tag)
 
     def test_every_reader_of_the_current_corpus_is_accounted_for(self):
-        """R730's readers, and the scripts R731 and R732 added (classified by their adoption rounds)."""
+        """R730's readers, and the scripts R731 and R732 added (classified by their adoption rounds); R733's is none."""
         cons = self.mod.consumers()
         r731 = _load("r731_adoption_for_r730_test", "analysis/r731_current_corpus_adoption.py")
         r732 = _load("r732_adoption_for_r730_test", "analysis/r732_current_corpus_adoption.py")
         new = (set(r731.CONSUMERS) | set(r732.CONSUMERS)) - set(self.mod.CONSUMERS)
+        new |= NOT_CONSUMERS
         self.assertEqual(set(cons["unclassified"]) - new, set())
         self.assertEqual(cons["classified_not_found"], [])
         self.assertEqual(sorted(set(cons["found"]) - new), self.data["consumers"]["found"])

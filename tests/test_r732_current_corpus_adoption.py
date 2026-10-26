@@ -26,6 +26,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / "reports" / "r732"
+# R733 (a registered round) names the current corpus's path only to read R731's and R732's layers from git blobs
+# at pinned revisions: it reads no current corpus and has no adoption round of its own to classify it.
+NOT_CONSUMERS = {"analysis/r733_r525_notation_retest.py"}
 ADOPTION = REPORT / "current_corpus_adoption.json"
 
 
@@ -496,10 +499,12 @@ class R732CurrentCorpusAdoption(unittest.TestCase):
             self.assertEqual(resc["default_reader"]["pre_r732"], resc["default_reader"]["current"])
 
     def test_every_reader_of_the_current_corpus_is_accounted_for(self):
+        """R732's readers; R733's script names the path but is none."""
         cons = self.mod.consumers()
-        self.assertEqual(cons["unclassified"], [])
+        new = set(NOT_CONSUMERS)
+        self.assertEqual(set(cons["unclassified"]) - new, set())
         self.assertEqual(cons["classified_not_found"], [])
-        self.assertEqual(cons["found"], self.data["consumers"]["found"])
+        self.assertEqual(sorted(set(cons["found"]) - new), self.data["consumers"]["found"])
 
     def test_snapshot_before_reproduces_from_git(self):
         try:

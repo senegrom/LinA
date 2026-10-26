@@ -1,0 +1,155 @@
+R733 -- R525'S ENTRY-ORDERING TESTS WITH A NOTATION-AWARE PARSER (the registered run)
+======================================================================================================================
+Registration: docs/R733_R525_NOTATION_REGISTRATION.md sha256 (LF) c35ae8513d0ed4375cf365121b46ee6619af49be5941c08c7351f261486a1dde. Script: analysis/r733_r525_notation_retest.py sha256 (LF) f664699563acafafdfa65358f0900f5ad75774d38f2b8e48140e06f8e727342d. Python 3.14.5.
+Parsers: original = R525 as committed (a token holds U+1076B); L = original + a token without '+' holds '[?]', and QI = OVIS (decides the verdict); LB = L + a token without '+' holds '[' or ']' outside '[?]' (a sensitivity, no weight in the verdict).
+R525's own stream (each main() in a fresh interpreter under PYTHONHASHSEED=0): seed 525; H1 20,000, H2 20,000, H2_hoisted 20,000, H4 20,000, H3 50,000 shuffles, from one stream.
+Census (line features only; no pool, mean or p): notation_census.json sha256 54c1785ed5766df4dc3293b80f0f5957abfec9417836820af604bd28181d2692
+Controls (gates 1 to 6, in the registered order):
+  G1 pin, layer baseline: 394ce8551dee:data/lineara.xyz/inscriptions.json blob 6ff14f80409d03216b77dcb6d54a6f2a35443fe7 sha256 630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4
+  G1 pin, layer r731: 55d2e7aadc95:data/corpus_current/linear_a_current.json blob 1c8002192f8fdbe10cbd2adf063c23b02ef76265 sha256 6b7bdb9945bd502675b8bc248716dc3d31b56ff3d7b7219ec6128b179691c22e
+  G1 pin, layer r732: 394ce8551dee:data/corpus_current/linear_a_current.json blob 2d2cbf13d0bd91df8ac60a8b922cdd8d14fa0dc4 sha256 1300f4e619e7641e101a1ccbb578af4feb2131905d723e78b095a5b9b29b5232
+  G1 pin, code r525: 394ce8551dee:analysis/r525_entry_ordering_conventions.py blob 80f41c81745a980dddbc9f5dbde04eafc2e558b6 sha256 a787ada75a8969cd574eff2d1f449f30311784d6d7c60afa288acc8cfa452738
+  G1 pin, code r525_results: 394ce8551dee:analysis/r525_entry_ordering_conventions_results.txt blob 10c234ec2867e9d37a6abdf29282e08c9069d227 sha256 2b2c35b4043ee151e871544cbb56e96e4b64bc4f4a3bd2e1bcba6a3058883aad
+  G1 pin, code r712: 394ce8551dee:analysis/r712_synopsis_recheck.py blob 919cb1ec01228f5cb7cb3755b30f2446f0223ed1 sha256 2ab93b7b433f3b79e37f92135ccce7c834f8559d3eaad2806da6b509b01be7bd
+  G1 pin, report r712_on_r731: 55d2e7aadc95:reports/r712/synopsis_recheck.json blob 6c07525d641c83d6c157b64354d137abf9f3272e sha256 e4a30f4dce41a37bcea8f2184c954a2365424a6af98d1245250cd6a5cf75e8bb
+  G1 pin, report r712_on_r732: 394ce8551dee:reports/r712/synopsis_recheck.json blob 40204d319aae729a483e50e8941844c0216fe586 sha256 977a1c8ab06c01531bbae145d9da0ff0ca6a367c3936be97f58c6d060054f69c
+  G1 pin, report r732_adoption: 394ce8551dee:reports/r732/current_corpus_adoption.json blob 1bcb09e22eb30c976df8d934069655d6d0aea9e7 sha256 dc20606c1cc1a8c2db656462461a55b7f672b617ee8e365caa4c06d18cf0b08a
+  G1, the committed reports G6 and G7 read: R712's C22 rows r731 HOLDS {"H1": "REJECTED", "H2": "SUPPORTED", "H3": "UNDETERMINED", "H4": "UNDETERMINED"}; r732 FAILS {"H1": "REJECTED", "H2": "UNDETERMINED", "H3": "UNDETERMINED", "H4": "REJECTED"}; R732's fresh stream {"nperm": 100000, "seeds": {"H2": 7320002, "H4": 7320004}}: as registered True
+  R712's evaluate (from its blob) against R733's status function: R525's committed labels: R712 HOLDS, R733 HOLDS; R712's labels on R732's layer (original parser): R712 FAILS, R733 FAILS; agree True
+  unit checks on fabricated values and the README's forms: r525_label 6/6, h3_label 4/4, calls 4/4, branch 4/4, c22 3/3, arm_label 13/13, verdict 9/9, own_vs_fresh 3/3, r731_question 4/4, original_replicated 2/2, predicates 12/12; all pass True
+  the registration read: sha256 (LF) c35ae8513d0ed4375cf365121b46ee6619af49be5941c08c7351f261486a1dde, the registered text True (reported, not a gate; the round's test 1 pins it)
+  its Registered constants and Inputs tables against the script: LEXICON True, OWN True, FRESH True, R732_FRESH True, FRAGILITY True, THRESHOLDS True, SE_WIDTH True, COMMITTED_LABELS True, DECIDING_ARM True, G9_H1_RECORDS True, G9_H2_RELABEL True, LOST_SIGN True, BREAK_MARK True, inputs_table True, all_pass True
+  its Readings against the script's (test 2; not a gate): 10 of 10 blocks equal, the same blocks True
+  PC1, R525's main() on the baseline reproduces R525's committed results file (the corpus line excepted): original True, L True, LB True; the arms' pools equal the original's: L True, LB True; passes True
+    the parsers' input on the baseline: {"tokens without '+' holding [?]": 0, "tokens without '+' holding '[' or ']' outside [?]": 0, "R525 entry lines an arm reads as damaged and R525 does not": {"L": 0, "LB": 0}, "standalone QI on R525 entry lines (read as OVIS by L and LB)": ["KHWc2102.1", "PHWc44.1"]}
+  PC2, S_L (sha256 117066f79b9a94b3ec6946b461d5f13be899d0772c96e9443691b09946e51b82): entry lines re-written 16; of them, lines whose only R525 damage was a bare lacuna token 16; CAP written QI 3; must reproduce: L, LB; power (the original parser's C22 FAILS) True; passes True
+      HT31.1: 𐄁 TI-SA 𐄁 PU-KO 𐄁 *410-VS 𐝫 -> 𐄁 TI-SA 𐄁 PU-KO 𐄁 *410-VS [?]
+      HT38.5: CAP 3 -> QI 3
+      HT49a.7: 𐝫 1 -> [?] 1
+      HT49a.18: 𐝫 5 -> [?] 5
+      HT72.1: SI-VIR+[?] 𐄁 𐝫 -> SI-VIR+[?] 𐄁 [?]
+      HT97a.14: 3 A 5 𐝫 -> 3 A 5 [?]
+      HT100.2: *304+PA 𐝫 -> *304+PA [?]
+      HT106.7: 8 SI 3 𐝫 -> 8 SI 3 [?]
+      HT113.4: 30 O 2 ¹⁄₂ 𐝫 -> 30 O 2 ¹⁄₂ [?]
+      HT128b.3: RU 𐄁 𐝫 GRA+KU 6 -> RU 𐄁 [?] GRA+KU 6
+      HTWc3014.1: KU-MI-NA-QE 𐄁 CAP -> KU-MI-NA-QE 𐄁 QI
+      KH10.3: 𐝫 ¹⁄₂ -> [?] ¹⁄₂
+      KH92.3: NA-KI 1 𐝫 -> NA-KI 1 [?]
+      KHWc2063.1: CAP -> QI
+      KN22c.1: MA-SU-MI 𐄁 𐝫 𐄁 NA -> MA-SU-MI 𐄁 [?] 𐄁 NA
+      TY3a.8: A-DU 𐄁 𐝫 OLE+KI 51 -> A-DU 𐄁 [?] OLE+KI 51
+      ARKH3b.7: VIN 1 𐝫 -> VIN 1 [?]
+      GO2v.7: 1 ¹⁄₈ DA RE 1 SE-SI 𐝫 𐝫 -> 1 ¹⁄₈ DA RE 1 SE-SI [?] [?]
+      KH104.2: 𐝫 DA-RE GRA -> [?] DA-RE GRA
+    original: equals_committed False (170 differing lines); labels {"H1": "REJECTED", "H2": "UNDETERMINED", "H3": "UNDETERMINED", "H4": "REJECTED"}; C22 as R712 evaluates it FAILS
+    L: equals_committed (OVIS read as CAP) True (0 differing lines); labels {"H1": "REJECTED", "H2": "SUPPORTED", "H3": "UNDETERMINED", "H4": "UNDETERMINED"}; C22 as R712 evaluates it HOLDS
+    LB: equals_committed (OVIS read as CAP) True (0 differing lines); labels {"H1": "REJECTED", "H2": "SUPPORTED", "H3": "UNDETERMINED", "H4": "UNDETERMINED"}; C22 as R712 evaluates it HOLDS
+  PC2, S_B (sha256 a3310d97fb44fd4f640559c08194ac80361ae9d54a424c8b94fa947e6b3ec66b): CAP written QI 3; entry lines re-written 2; of them, lines whose only R525 damage was the re-written lacuna tokens 2; lacuna tokens written as breaks 2; must reproduce: LB; power (the original parser's C22 FAILS) True; passes True
+      HT38.5: CAP 3 -> QI 3
+      HT128b.3: RU 𐄁 𐝫 GRA+KU 6 -> RU[ 𐄁 GRA+KU 6
+      HTWc3014.1: KU-MI-NA-QE 𐄁 CAP -> KU-MI-NA-QE 𐄁 QI
+      KHWc2063.1: CAP -> QI
+      KN22c.1: MA-SU-MI 𐄁 𐝫 𐄁 NA -> MA-SU-MI 𐄁 𐄁 ]NA
+    original: equals_committed False (168 differing lines); labels {"H1": "REJECTED", "H2": "UNDETERMINED", "H3": "UNDETERMINED", "H4": "REJECTED"}; C22 as R712 evaluates it FAILS
+    L: equals_committed (OVIS read as CAP) False (169 differing lines); labels {"H1": "REJECTED", "H2": "UNDETERMINED", "H3": "UNDETERMINED", "H4": "REJECTED"}; C22 as R712 evaluates it FAILS
+    LB: equals_committed (OVIS read as CAP) True (0 differing lines); labels {"H1": "REJECTED", "H2": "SUPPORTED", "H3": "UNDETERMINED", "H4": "UNDETERMINED"}; C22 as R712 evaluates it HOLDS
+  ENGINE, R525's stream replayed by the fresh-stream engine on the baseline's pools (replayed / committed): H1 178 0.7349 0.6988 0.0108 0.00065 / 178 0.7349 0.6988 0.0108 0.00065; H2 41 0.6773 0.5347 0.0552 0.00355 / 41 0.6773 0.5347 0.0552 0.00355; H2_hoisted 60 0.8598 0.5523 / 60 0.8598 0.5523; H4 14 0.8286 0.6886 0.0734 0.02240 / 14 0.8286 0.6886 0.0734 0.02240; H3 6 -0.1667 +0.0003 0.73073 / 6 -0.1667 +0.0003 0.73073; labels equal True; passes True
+  first control that fails: none
+R733 target section (registered); shuffles: fresh 1,000,000, r732 100,000, fragility 100,000
+  r731: Corpus: r731 = 55d2e7aadc95:data/corpus_current/linear_a_current.json blob 1c8002192f8fdbe10cbd2adf063c23b02ef76265 sha256 6b7bdb9945bd502675b8bc248716dc3d31b56ff3d7b7219ec6128b179691c22e
+  r732: Corpus: r732 = 394ce8551dee:data/corpus_current/linear_a_current.json blob 2d2cbf13d0bd91df8ac60a8b922cdd8d14fa0dc4 sha256 1300f4e619e7641e101a1ccbb578af4feb2131905d723e78b095a5b9b29b5232
+Gates:
+  G6: {"r731": {"fields": {"labels (R712's row)": {"got": {"H1": "REJECTED", "H2": "SUPPORTED", "H3": "UNDETERMINED", "H4": "UNDETERMINED"}, "expected": {"H1": "REJECTED", "H2": "SUPPORTED", "H3": "UNDETERMINED", "H4": "UNDETERMINED"}, "equal": true}, "labels (R732's state)": {"got": {"H1": "REJECTED", "H2": "SUPPORTED", "H3": "UNDETERMINED", "H4": "UNDETERMINED"}, "expected": {"H1": "REJECTED", "H2": "SUPPORTED", "H3": "UNDETERMINED", "H4": "UNDETERMINED"}, "equal": true}, "H2_n": {"got": 47, "expected": 47, "equal": true}, "H2_G": {"got": 0.6668, "expected": 0.6668, "equal": true}, "H2_null": {"got": 0.5405, "expected": 0.5405, "equal": true}, "H2_p": {"got": 0.0079, "expected": 0.0079, "equal": true}, "H2_effect": {"got": 0.1262, "expected": 0.1262, "equal": true}, "H2_perfect": {"got": 22, "expected": 22, "equal": true}, "H4_n": {"got": 14, "expected": 14, "equal": true}, "H4_G": {"got": 0.8226, "expected": 0.8226, "equal": true}, "H4_null": {"got": 0.6862, "expected": 0.6862, "equal": true}, "H4_p": {"got": 0.02955, "expected": 0.02955, "equal": true}, "H4_effect": {"got": 0.1364, "expected": 0.1364, "equal": true}, "H4_perfect": {"got": 9, "expected": 9, "equal": true}}, "passes": true}, "r732": {"fields": {"labels (R712's row)": {"got": {"H1": "REJECTED", "H2": "UNDETERMINED", "H3": "UNDETERMINED", "H4": "REJECTED"}, "expected": {"H1": "REJECTED", "H2": "UNDETERMINED", "H3": "UNDETERMINED", "H4": "REJECTED"}, "equal": true}, "labels (R732's state)": {"got": {"H1": "REJECTED", "H2": "UNDETERMINED", "H3": "UNDETERMINED", "H4": "REJECTED"}, "expected": {"H1": "REJECTED", "H2": "UNDETERMINED", "H3": "UNDETERMINED", "H4": "REJECTED"}, "equal": true}, "H2_n": {"got": 47, "expected": 47, "equal": true}, "H2_G": {"got": 0.6456, "expected": 0.6456, "equal": true}, "H2_null": {"got": 0.5405, "expected": 0.5405, "equal": true}, "H2_p": {"got": 0.02375, "expected": 0.02375, "equal": true}, "H2_effect": {"got": 0.1052, "expected": 0.1052, "equal": true}, "H2_perfect": {"got": 21, "expected": 21, "equal": true}, "H4_n": {"got": 15, "expected": 15, "equal": true}, "H4_G": {"got": 0.7678, "expected": 0.7678, "equal": true}, "H4_null": {"got": 0.6856, "expected": 0.6856, "equal": true}, "H4_p": {"got": 0.14594, "expected": 0.14594, "equal": true}, "H4_effect": {"got": 0.0821, "expected": 0.0821, "equal": true}, "H4_perfect": {"got": 9, "expected": 9, "equal": true}}, "passes": true}, "passes": true}
+  G7: {"r731": {"fields": {"H2 p": {"got": 0.00762, "expected": 0.00762, "equal": true}, "H4 p": {"got": 0.02816, "expected": 0.02816, "equal": true}}, "passes": true}, "r732": {"fields": {"H2 p": {"got": 0.02336, "expected": 0.02336, "equal": true}, "H4 p": {"got": 0.142409, "expected": 0.142409, "equal": true}}, "passes": true}, "design": {"got": {"nperm": 100000, "seeds": {"H2": 7320002, "H4": 7320004}}, "expected": {"nperm": 100000, "seeds": {"H2": 7320002, "H4": 7320004}}, "equal": true}, "passes": true}
+  G8: {"r731": true, "r732": true}
+  G9: {"L": {"H2 patterns equal": true, "H2 tablets whose literal sequence differs": ["HT38"], "H4 pools equal": true, "H1 records that differ": ["HT10a", "HT115b", "HT17", "HT49a", "HT6b", "TY2", "ZA22"], "passes": true}, "LB": {"H2 patterns equal": true, "H2 tablets whose literal sequence differs": ["HT38"], "H4 pools equal": true, "H1 records that differ": ["HT10a", "HT17", "HT49a", "HT6b", "TY2", "ZA22"], "passes": true}}
+  G8 (fresh): {"r731": true, "r732": true}
+  G9 (fresh): {"L": {"fresh H2 and H4 identical": {"H2": true, "H4": true}, "passes": true}, "LB": {"fresh H2 and H4 identical": {"H2": true, "H4": true}, "passes": true}}
+[baseline / every parser] C22 HOLDS (statuses HOLDS); own stream HOLDS {"H1": "REJECTED", "H2": "SUPPORTED", "H3": "UNDETERMINED", "H4": "UNDETERMINED"}
+    H1: n 178, observed 0.7349 against 0.6987 (sd 0.0108), effect +0.0362, p 0.000502: REJECTED (|effect| < 0.05)
+    H2: n 41, observed 0.6773 against 0.5351 (sd 0.0549), effect +0.1423, p 0.004085: SUPPORTED (p < 0.01 and effect >= 0.10)
+    H4: n 14, observed 0.8286 against 0.6888 (sd 0.0734), effect +0.1397, p 0.023676: UNDETERMINED (0.01 <= p < 0.05)
+    H3: n 6, observed -0.1667 against 0.0001 (sd 0.3024), tau -0.1667, p 0.730628: UNDETERMINED (n 6 < 8)
+    hoisted control (no label): n 60, observed 0.8598 against 0.5521 (sd 0.0379), effect +0.3077, p 0.000001
+    grain lead [75, 41, 28]; admin tablets 1423
+[r731 / original] C22 HOLDS (statuses HOLDS); own stream HOLDS {"H1": "REJECTED", "H2": "SUPPORTED", "H3": "UNDETERMINED", "H4": "UNDETERMINED"}
+    H1: n 195, observed 0.7344 against 0.6965 (sd 0.0101), effect +0.0379, p 0.000105: REJECTED (|effect| < 0.05)
+    H2: n 47, observed 0.6668 against 0.5405 (sd 0.0531), effect +0.1263, p 0.007874: SUPPORTED (p < 0.01 and effect >= 0.10)
+    H4: n 14, observed 0.8226 against 0.6864 (sd 0.0739), effect +0.1362, p 0.028280: UNDETERMINED (0.01 <= p < 0.05)
+    H3: n 7, observed 0.0000 against 0.0005 (sd 0.2961), tau +0.0000, p 0.517183: UNDETERMINED (n 7 < 8)
+    hoisted control (no label): n 66, observed 0.8549 against 0.5501 (sd 0.0372), effect +0.3049, p 0.000001
+    R732's stream: H2 n 47, p 0.007620: SUPPORTED (p < 0.01 and effect >= 0.10); H4 n 14, p 0.028160: UNDETERMINED (0.01 <= p < 0.05); grain lead [80, 46, 32]; admin tablets 1461
+[r731 / L] C22 HOLDS (statuses HOLDS); own stream HOLDS {"H1": "REJECTED", "H2": "SUPPORTED", "H3": "UNDETERMINED", "H4": "UNDETERMINED"}
+    H1: n 192, observed 0.7385 against 0.6965 (sd 0.0101), effect +0.0419, p 0.000022: REJECTED (|effect| < 0.05)
+    H2: n 47, observed 0.6657 against 0.5411 (sd 0.0532), effect +0.1246, p 0.008825: SUPPORTED (p < 0.01 and effect >= 0.10)
+    H4: n 13, observed 0.8128 against 0.6933 (sd 0.0708), effect +0.1195, p 0.043968: UNDETERMINED (0.01 <= p < 0.05)
+    H3: n 7, observed 0.0000 against 0.0005 (sd 0.2961), tau +0.0000, p 0.517183: UNDETERMINED (n 7 < 8)
+    hoisted control (no label): n 66, observed 0.8545 against 0.5515 (sd 0.0372), effect +0.3030, p 0.000001
+    R732's stream: H2 n 47, p 0.008720: SUPPORTED (p < 0.01 and effect >= 0.10); H4 n 13, p 0.043330: UNDETERMINED (0.01 <= p < 0.05); grain lead [80, 46, 32]; admin tablets 1461
+[r731 / LB] C22 FAILS (statuses FAILS); own stream FAILS {"H1": "REJECTED", "H2": "UNDETERMINED", "H3": "UNDETERMINED", "H4": "SUPPORTED"}
+    H1: n 170, observed 0.7261 against 0.6973 (sd 0.0106), effect +0.0288, p 0.003797: REJECTED (|effect| < 0.05)
+    H2: n 39, observed 0.6573 against 0.5265 (sd 0.0571), effect +0.1308, p 0.010146: SUPPORTED/UNDETERMINED (0.01 <= p < 0.05)
+    H4: n 13, observed 0.8705 against 0.6984 (sd 0.0760), effect +0.1721, p 0.007194: SUPPORTED (p < 0.01 and effect >= 0.10)
+    H3: n 7, observed 0.0000 against 0.0005 (sd 0.2961), tau +0.0000, p 0.517183: UNDETERMINED (n 7 < 8)
+    hoisted control (no label): n 58, observed 0.8465 against 0.5459 (sd 0.0415), effect +0.3006, p 0.000001
+    R732's stream: H2 n 39, p 0.010360: SUPPORTED/UNDETERMINED (0.01 <= p < 0.05); H4 n 13, p 0.007690: SUPPORTED (p < 0.01 and effect >= 0.10); grain lead [80, 46, 32]; admin tablets 1461
+[r732 / original] C22 FAILS (statuses FAILS); own stream FAILS {"H1": "REJECTED", "H2": "UNDETERMINED", "H3": "UNDETERMINED", "H4": "REJECTED"}
+    H1: n 196, observed 0.7330 against 0.6972 (sd 0.0101), effect +0.0358, p 0.000223: REJECTED (|effect| < 0.05)
+    H2: n 47, observed 0.6456 against 0.5406 (sd 0.0530), effect +0.1050, p 0.023091: UNDETERMINED (0.01 <= p < 0.05)
+    H4: n 15, observed 0.7678 against 0.6849 (sd 0.0759), effect +0.0829, p 0.142565: REJECTED (p >= 0.05)
+    H3: n 7, observed 0.0000 against 0.0005 (sd 0.2961), tau +0.0000, p 0.517183: UNDETERMINED (n 7 < 8)
+    hoisted control (no label): n 66, observed 0.8399 against 0.5525 (sd 0.0373), effect +0.2873, p 0.000001
+    R732's stream: H2 n 47, p 0.023360: UNDETERMINED (0.01 <= p < 0.05); H4 n 15, p 0.142409: REJECTED (p >= 0.05); grain lead [79, 46, 32]; admin tablets 1460
+[r732 / L] C22 HOLDS (statuses HOLDS); own stream HOLDS {"H1": "REJECTED", "H2": "SUPPORTED", "H3": "UNDETERMINED", "H4": "UNDETERMINED"}
+    H1: n 192, observed 0.7390 against 0.6969 (sd 0.0101), effect +0.0421, p 0.000023: REJECTED (|effect| < 0.05)
+    H2: n 47, observed 0.6657 against 0.5411 (sd 0.0532), effect +0.1246, p 0.008825: SUPPORTED (p < 0.01 and effect >= 0.10)
+    H4: n 13, observed 0.8128 against 0.6933 (sd 0.0708), effect +0.1195, p 0.043968: UNDETERMINED (0.01 <= p < 0.05)
+    H3: n 7, observed 0.0000 against 0.0005 (sd 0.2961), tau +0.0000, p 0.517183: UNDETERMINED (n 7 < 8)
+    hoisted control (no label): n 65, observed 0.8523 against 0.5519 (sd 0.0376), effect +0.3004, p 0.000001
+    R732's stream: H2 n 47, p 0.008720: SUPPORTED (p < 0.01 and effect >= 0.10); H4 n 13, p 0.043330: UNDETERMINED (0.01 <= p < 0.05); grain lead [80, 46, 32]; admin tablets 1460
+[r732 / LB] C22 FAILS (statuses FAILS); own stream FAILS {"H1": "REJECTED", "H2": "UNDETERMINED", "H3": "UNDETERMINED", "H4": "SUPPORTED"}
+    H1: n 170, observed 0.7271 against 0.6980 (sd 0.0106), effect +0.0291, p 0.003477: REJECTED (|effect| < 0.05)
+    H2: n 39, observed 0.6573 against 0.5265 (sd 0.0571), effect +0.1308, p 0.010146: SUPPORTED/UNDETERMINED (0.01 <= p < 0.05)
+    H4: n 13, observed 0.8705 against 0.6984 (sd 0.0760), effect +0.1721, p 0.007194: SUPPORTED (p < 0.01 and effect >= 0.10)
+    H3: n 7, observed 0.0000 against 0.0005 (sd 0.2961), tau +0.0000, p 0.517183: UNDETERMINED (n 7 < 8)
+    hoisted control (no label): n 58, observed 0.8465 against 0.5459 (sd 0.0415), effect +0.3006, p 0.000001
+    R732's stream: H2 n 39, p 0.010360: SUPPORTED/UNDETERMINED (0.01 <= p < 0.05); H4 n 13, p 0.007690: SUPPORTED (p < 0.01 and effect >= 0.10); grain lead [80, 46, 32]; admin tablets 1460
+Labels: L NOTATION_ARTEFACT; LB FAILS_UNDER_NOTATION
+VERDICT: NOTATION_ARTEFACT
+  LB (sensitivity, no weight in the verdict): FAILS_UNDER_NOTATION; L and LB differ
+  original parser (registered stream): R731 HOLDS, R732 FAILS
+R731 question: L R731_UNMOVED; LB R731_MOVED
+Own-stream calls not among the fresh-stream calls (the fresh call is the registered one): none
+Own stream, stream-position effects (an arm's H2 or H4 values differ between the layers on equal pools): L {"H2": {"r731": ["47", "0.6657", "0.5411", "0.0528", "0.00790"], "r732": ["47", "0.6657", "0.5410", "0.0528", "0.00820"]}, "H4": {"r731": ["13", "0.8128", "0.6935", "0.0708", "0.04205"], "r732": ["13", "0.8128", "0.6937", "0.0711", "0.04415"]}}; LB {"H2": {"r731": ["39", "0.6573", "0.5270", "0.0575", "0.01115"], "r732": ["39", "0.6573", "0.5268", "0.0575", "0.01125"]}, "H4": {"r731": ["13", "0.8705", "0.6991", "0.0758", "0.00760"], "r732": ["13", "0.8705", "0.6995", "0.0757", "0.00750"]}}
+A1 (reported): 33 lines flagged; C22 HOLDS (statuses HOLDS); own stream HOLDS {"H1": "REJECTED", "H2": "SUPPORTED", "H3": "UNDETERMINED", "H4": "UNDETERMINED"}
+    H1: n 175, observed 0.7392 against 0.6989 (sd 0.0107), effect +0.0404, p 0.000112: REJECTED (|effect| < 0.05)
+    H2: n 41, observed 0.6761 against 0.5355 (sd 0.0551), effect +0.1407, p 0.004503: SUPPORTED (p < 0.01 and effect >= 0.10)
+    H4: n 13, observed 0.8192 against 0.6959 (sd 0.0703), effect +0.1233, p 0.037211: UNDETERMINED (0.01 <= p < 0.05)
+    H3: n 6, observed -0.1667 against 0.0001 (sd 0.3024), tau -0.1667, p 0.730628: UNDETERMINED (n 6 < 8)
+    hoisted control (no label): n 60, observed 0.8598 against 0.5544 (sd 0.0379), effect +0.3054, p 0.000001
+A2 (reported), baseline (original): H2 41 tablets, full SUPPORTED (p < 0.01 and effect >= 0.10), 0 removals give another decided label, 0 on the line; H4 14 tablets, full UNDETERMINED (0.01 <= p < 0.05), 6 removals give another decided label, 0 on the line
+A2 (reported), L on r731: H2 47 tablets, full SUPPORTED (p < 0.01 and effect >= 0.10), 23 removals give another decided label, 5 on the line; H4 13 tablets, full UNDETERMINED (0.01 <= p < 0.05), 9 removals give another decided label, 0 on the line
+Readings (printed with the verdict):
+  **NOTATION_ARTEFACT.**
+  - *What it means*: with the lost-sign notation read as damage and QI named, R525's committed calls hold on the current
+    corpus, on R731's and R732's layers. Under `L`, R732's corrections do not reach H2 or H4 (G9). So the failure of
+    R712's C22 on R732's layer, and with it R714's downgrade of R525, came from R525's parser not reading R732's
+    notation, not from R732's corrections. For H2 and H4 that half was fixed by the census; the run decided only that C22
+    holds at `L`'s level. For H2 and H4 the two layers are one computation (G9), so their agreement is not a
+    replication.
+  - *What it does not mean*:
+    - That C22 is robust: its calls turn on few records (PC2, R732's decomposition; A2 counts them).
+    - That entries are free-order: R525's tests have never had a positive control (no planted ordering signal was put
+      through them; R688's rule), so their REJECTED and UNDETERMINED labels are not evidence of absence.
+    - That R712's FAILS row is wrong as a record of what R525's committed code reads. R733 edits no other round's
+      output; whether R714 marks the downgrade as a parser artefact is the user's call.
+    - That R525 reads the current corpus as it reads the baseline otherwise: the readings under (c) are part of the
+      label, as they are of the original parser's HOLDS on R731's layer.
+  **`LB` (sensitivity).** `LB` reads 464 lines more than `L` on R731's layer and 461 on R732's. Every aligned one keeps
+  its damage on the baseline only in the glyph field (390 and 386; 74 are in records not aligned, and on R732's layer
+  one, KH 79 .2, is flagged by R525 on the baseline). Its label measures R525 with the glyph field's damage read, a
+  question this registration does not ask, and no control calibrates it. `L`'s break and lost-sign asymmetry, the
+  reason for `LB`, has no input to H2 or H4 (G9). When `L` and `LB` differ, the difference is reported, not resolved.
+  **R731_MOVED (per arm).** The arm moves R525's calls on R731's layer through lines that R525's committed run also
+  read as intact (for `L`, the 37 lines above). It does not mean that R731's corrections were wrong.
