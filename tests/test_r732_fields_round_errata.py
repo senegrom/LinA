@@ -7,7 +7,9 @@ its fragment's own kind; R732's step H writes 615 rows, 10 of them R732-04's edg
 marks) and the 7 inner losses; the open variants, resolutions, layer update and flags are where the tables put them,
 every other inherited annotation is R731's unchanged,
 and the annotation guards raise; the recorded censuses explain every difference from PR #14's build and are repeated
-where the local inputs are present; the report records the module it was made from."""
+where the local inputs are present; the report records the module it was made from. Since R734 added step G5, R732's
+own layer is R710's build without R734 (it rebuilds byte for byte), and the manifest's values before R734 come from
+reports/r734/before_r734.json."""
 import collections
 import copy
 import csv
@@ -20,8 +22,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / "reports" / "r732"
-CURRENT = ROOT / "data" / "corpus_current" / "linear_a_current.json"
 MANIFEST = ROOT / "data" / "corpus_current" / "manifest.json"
+BEFORE_R734 = ROOT / "reports" / "r734" / "before_r734.json"
 NL, DIV, LAC = "\n", "\U00010101", "\U0001076B"
 R731_LAYER = "6b7bdb9945bd502675b8bc248716dc3d31b56ff3d7b7219ec6128b179691c22e"
 R731_LOG = "b2087d6399e141974f50b157c722c4a637fecd464ad38cad7a75d1d1076dc165"
@@ -49,10 +51,11 @@ class R732FieldsRoundErrata(unittest.TestCase):
     def setUpClass(cls):
         cls.r710 = _load("r710_for_r732_test", "analysis/r710_current_corpus.py")
         cls.mod = cls.r710.r732
-        cls.base, cls.layer, cls.log, *_ = cls.r710.build()
+        cls.base, cls.layer, cls.log, *_ = cls.r710.build(with_r734=False)         # R732's layer (R734 came later)
         cls.pre, cls.pre_log = cls.r710.build(with_r732=False)[1:3]                # R731's layer
         cls.data = json.loads((REPORT / "fields_round_errata.json").read_text(encoding="utf-8"))
         cls.manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
+        cls.prev734 = json.loads(BEFORE_R734.read_text(encoding="utf-8"))["layer"]   # the manifest as R732 left it
         cls.undo = cls.mod.h_undo(cls.log.rows)
 
     def tw(self, rid):
@@ -119,7 +122,7 @@ class R732FieldsRoundErrata(unittest.TestCase):
         self.assertEqual((len(changed), len(g4)), (92, 87))
         rows = [r for r in self.log.rows if r[1] == "G4"]
         self.assertEqual(len(rows), 200)
-        self.assertEqual(len(rows), self.manifest["corrections"]["G4"])
+        self.assertEqual(len(rows), self.prev734["corrections"]["G4"])             # the manifest before R734
         self.assertEqual([list(r) for r in rows], self.data["g4_rows"])
         self.assertEqual([r for r, rec in self.layer.items() if not self.mod.in_step(rec)], [])
         for rid, rec in self.data["g4_records"].items():
@@ -158,7 +161,7 @@ class R732FieldsRoundErrata(unittest.TestCase):
         """615 rows: R731's rule on the new tokens and R732-04's 10 edge marks; 110 withheld marks; the inner losses."""
         rows = [r for r in self.log.rows if r[1] == "H"]
         self.assertEqual(len(rows), 615)
-        self.assertEqual(len(rows), self.manifest["corrections"]["H"])
+        self.assertEqual(len(rows), self.prev734["corrections"]["H"])              # the manifest before R734
         edge = sorted((r[0], int(r[3].split()[1])) for r in rows if r[6] == self.mod.EDGE_REF)
         self.assertEqual(edge, sorted(self.mod.EDGE_ROWS))
         self.assertEqual(sorted(self.mod.inner_losses(self.log.rows)), sorted(self.mod.INNER_LOSSES))
@@ -309,9 +312,10 @@ class R732FieldsRoundErrata(unittest.TestCase):
             self.assertFalse([x for x in ann[rid].get("open_variants", []) if x.get("source") == "r636/r637/r652"], rid)
         self.assertEqual(ann["KH79"]["flags"], self.mod.FLAGS["KH79"])
         self.assertEqual(ann["PH28b"]["flags"], self.mod.FLAGS["PH28b"])
-        self.assertEqual((self.manifest["open_variant_records"], self.manifest["open_variants"],
-                          self.manifest["resolved_variant_records"]), (88, 108, 9))
-        self.assertEqual(self.manifest["open_variants"], sum(len(a.get("open_variants", [])) for a in ann.values()))
+        manifest = self.prev734                                         # the manifest as R732 left it, before R734
+        self.assertEqual((manifest["open_variant_records"], manifest["open_variants"],
+                          manifest["resolved_variant_records"]), (88, 108, 9))
+        self.assertEqual(manifest["open_variants"], sum(len(a.get("open_variants", [])) for a in ann.values()))
         self.assertEqual(sorted(rid for rid, a in ann.items() if a.get("flags")),
                          sorted({"KNZg57a", "KNZg57b", "MIZb3", "ZAWc2"} | set(self.mod.FLAGS)))
         self.assertEqual([r for r in self.pre if "r710" in self.pre[r] and "r710" not in self.layer[r]], [])
@@ -444,7 +448,9 @@ class R732FieldsRoundErrata(unittest.TestCase):
         self.assertEqual(self.data["input_hashes"]["baseline"], self.mod.text_sha(self.mod.BASELINE))
         self.assertEqual(self.data["input_hashes"]["r732_module"],          # the report is the module's current output
                          self.mod.text_sha(ROOT / "analysis" / "r732_fields_round_errata.py"))
-        self.assertEqual(self.data["layer"]["sha256"], hashlib.sha256(CURRENT.read_bytes()).hexdigest())
+        text = json.dumps(self.layer, ensure_ascii=False, indent=0) + "\n"            # R732's layer, rebuilt
+        self.assertEqual(self.data["layer"]["sha256"], hashlib.sha256(text.encode("utf-8")).hexdigest())
+        self.assertEqual(self.data["layer"]["sha256"], self.prev734["sha256"])         # committed until R734
         self.assertTrue(self.data["layer"]["committed"])
         self.assertEqual(json.loads(json.dumps(self.mod.TEXT, ensure_ascii=False)), self.data["text"])
         self.assertEqual(self.manifest["inputs"]["r732_module"],

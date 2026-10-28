@@ -11,14 +11,15 @@
   "r729_module": "f73687180722775484ef992abd5a2b2ea8b129b831a0bca70aec84a1452c58e2",
   "r730_module": "0eddc5c6bf6b5f44d63ab7fc554a765da61c16f4528df2ed0f247c3431f6b740",
   "r731_module": "ad57e3894b197e797378a546fde9a9e8d36edca46e12ded3b7bcb081d68382c8",
-  "r732_module": "79d0ef8c85195cb20803bc5e93df1b1e487c58dc05b985099880ceb650a6acd6"
+  "r732_module": "79d0ef8c85195cb20803bc5e93df1b1e487c58dc05b985099880ceb650a6acd6",
+  "r734_module": "5b992052d8debeffd0ae1cefe2967fb53db2f5c5222450493e4c8e19cae089cb"
  },
  "outputs": {
-  "linear_a_current.json": "1300f4e619e7641e101a1ccbb578af4feb2131905d723e78b095a5b9b29b5232",
-  "changelog.tsv": "3dd683554a388cb24d57eb57488f97ce1541a90a1c90fc28454a0f509d8c096b"
+  "linear_a_current.json": "9dfbc914ce0b50066af0bafc632fa6a460efdd43529872b961e8969ed7dd6f3c",
+  "changelog.tsv": "9c58e14d1e4008fe4befcd9b768a149d5315b25449653b9d6f343261b883090f"
  },
  "records": 1721,
- "changed_records": 446,
+ "changed_records": 458,
  "corrections": {
   "A": 69,
   "B": 6,
@@ -31,13 +32,14 @@
   "G2": 95,
   "G3": 46,
   "G4": 200,
-  "H": 615,
+  "G5": 24,
+  "H": 613,
   "M": 53,
   "T": 72
  },
- "open_variant_records": 88,
- "open_variants": 108,
- "resolved_variant_records": 9,
+ "open_variant_records": 146,
+ "open_variants": 196,
+ "resolved_variant_records": 10,
  "flags": {
   "MIZb3": [
    "attribution_disputed: read as Cypro-Minoan CM 023-082 by Donnelly (Salgarella & Petrakis 2026, 71-72); listed as doubtful (D 9) in RILA-S1"
@@ -78,7 +80,56 @@
    "script_mixed: the cushion-seal impression (Cretan Hieroglyphic 042-019, CHIC #137; Younger 'H: JA-SA <-SA-RA>', A-SA in his Hieroglyphic commentary) is not Linear A, and <-SA-RA> is his supplement, not on the object; R732 removed the tokens JA-SA | SA-RA; the incised TE 10 K stays (CHIC: 'Linear A (?)')"
   ],
   "KH79": [
-   "duplicate_record: GORILA V 38-39 joins KH 79 and KH 89 as KH 79+89 (.3 ]-PA-DA-NI; Younger KH 79+89 .3 ]-PA-DA-NI), which the layer also holds as KH79+89 (token 6 ]PA-DA-NI); KH79 keeps GORILA III 95's pre-join reading of the same signs (]PA-DA[), so readers that keep damaged words (R727) count the pair PA-DA twice"
+   "duplicate_record: GORILA V 38-39 joins KH 79 and KH 89 as KH 79+89 (.3 ]-PA-DA-NI; Younger KH 79+89 .3 ]-PA-DA-NI), which the layer also holds as KH79+89 (token 6 ]PA-DA-NI); KH79 keeps GORILA III 95's pre-join reading of the same signs (]PA-DA[), so readers that keep damaged words (R727) count the pair PA-DA twice",
+   "duplicate_record_emptied: since R734 the token lists are empty (the user's decision of 2026-10-23). The signs, ]PA-DA[, are counted once, in KH79+89 (token 6 ]PA-DA-NI). The glyph strings keep the site's text, GORILA III 95's pre-join reading. R732's flag above describes the layer before R734; its last clause (PA-DA counted twice) no longer holds"
+  ],
+  "THEZb13": [
+   "concordance_uncertain: Younger's page THE Zb 11 may describe this pithos, which no Younger page carries. Younger: '(Bennett & Owens; Karnava, Horizons conf. forthcoming) pithos from House of the Ladies, with 4 signs', '.1: • • • VIN+TE 120'. For: both are Akrotiri pithoi with VIN+TE (A 588) before 120, and Younger cites Karnava, one of the first editors (Karnava and Nikolakopoulou 2005, the record's source), whose n. 27 knows A 588 elsewhere only at KN Zb 34. Against: Younger has three unread signs before VIN+TE and nothing after 120, where the first edition reads AB 21, '588', 120 and 77-08-41-[[•-•-04]], six visible signs; and his findspot (the House of the Ladies) is not the edition's (trench 64A south of Xeste 2). The layer has no THE Zb 11 record. Younger reports a forthcoming paper, so his text is not recorded as a variant"
+  ],
+  "HT60": [
+   "reading_unsupported: tokens 12-13 hold the fraction glyph E (¹⁄₄) and 5. Neither edition reads a fraction there: GORILA V 72's corrigendum has the sign E (AB 38) with 3 (V 203; V 317's list for the fraction E omits HT 60), and GORILA I 115 and Younger have OLE with 5 (R734's open variant; decision Q7 A keeps the record's tokens)"
+  ],
+  "HTWa1733": [
+   "duplicate_record: one of the two fragments of the nodule HT Wa 1733+1845 (GORILA V 14 and V 3's raccords; GORILA V 77: 'Wa 1845 : disparaît, raccordé à HT Wa 1733'; Younger HT Wa 1845+1733). The layer holds the joined nodule as HTWa1845+1733, with the same *301; since R734 this record's token lists are empty and its glyph strings are the site's (GORILA II 58's pre-join reading)"
+  ],
+  "KHWc2096": [
+   "duplicate_record: the fragment GORILA V 46 joins to KH Wc 2044 ('2044 + fr.'; Younger KH Wc 2044+2096). The layer holds the roundel's one sign, *164, as KHWc2044. This record's pictures are GORILA III 130's KH Wc 2044 before the join; since R734 this record's token lists are empty and its glyph strings are the site's"
+  ],
+  "KHWc2091": [
+   "duplicate_record: a fragment of the roundel KH Wc 2059 (Younger KH Wc 2059+2091+2092; GORILA III 136), with the same picture files and reading as KHWc2059, which keeps the text; since R734 this record's token lists are empty and its glyph strings are the site's"
+  ],
+  "KHWc2092": [
+   "duplicate_record: a fragment of the roundel KH Wc 2059 (Younger KH Wc 2059+2091+2092; GORILA III 136), with the same picture files and reading as KHWc2059, which keeps the text; since R734 this record's token lists are empty and its glyph strings are the site's"
+  ],
+  "KHWc2089": [
+   "duplicate_record: part of the roundel KH Wc 2088+2089+fr (Younger's one entry; Hallager 1996a, Roundel 2: 126). KHWc2088 holds its vestige of a sign, and this record's picture fields name KHWc2088's files; since R734 this record's token lists are empty and its glyph strings are the site's"
+  ],
+  "PEWy5": [
+   "duplicate_record: the object Younger edits as PE Zg 5 (Siteia Mus. 8606; Tsipopoulou & Hallager 1996: 38-39), with byte-identical pictures and the same text as PEZg5, which keeps the text. PE Wy 5 has no source; since R734 this record's token lists are empty and its glyph strings are the site's"
+  ],
+  "KNWb50": [
+   "duplicate_record: the nodule HM 1236, which Hallager's first edition numbers KN Wa 50 (KNWa50 keeps the text, *301); Younger's KN Wb 50; since R734 this record's token lists are empty and its glyph strings are the site's"
+  ],
+  "KNWb51": [
+   "duplicate_record: the nodule HM 369, which Hallager's first edition numbers KN Wa 51; KNWa51 keeps the text, since R734 the editions' unread sign ([?]), with the record's former MI (the first edition's 'not incompatible' identification) as an open variant. This is Younger's KN Wb 51, whose bullet the site wrote as a divider glyph; since R734 this record's token lists are empty and its glyph strings are the site's"
+  ],
+  "MYZf1": [
+   "duplicate_record: the flange of the Shaft Grave IV cauldron (NMA 576; Palaima 2003, this record's source). Younger edits it as MY Zf 2, and the layer holds it as MYZf2 (AI), which keeps the text. This record's A 529 (SI+SE, Owens 1999) is an open variant there; since R734 this record's token lists are empty and its glyph strings are the site's"
+  ],
+  "FOZc1": [
+   "duplicate_record: the painted larnax rim of Phourni Tholos E that Younger edits as ARKH Zc 8 (HM 21.172; Sakellarakis 1975; 1997 fig. 295). This record's picture is the inset drawing of ARKHZc8's facsimile, and its text is the same *306-TA-JE; ARKHZc8 keeps the text; since R734 this record's token lists are empty and its glyph strings are the site's"
+  ],
+  "PRZa1": [
+   "uncounted_gap: token 0's [?] (TA-NA-SU-TE-[?]-KE) stands for a lacuna neither edition counts (GORILA IV 48, both copies 'TA NA SU TE[ ]-KE'; Younger 'TE[ ]-KE'). Younger's commentary cites Davis 2011, 476, who reads one sign there ('DA or RO for the 5th sign'). Elsewhere the layer's [?] marks one sign position (decision Q4 A)"
+  ],
+  "PKZa12": [
+   "uncounted_gap: tokens 7 (]A-[?]-NE) and 9 (U-NA-RU-KA-[?]-JA-SI) carry a [?] for a lacuna that GORILA IV 38 does not count ('A[ ]-NE', 'U NA RU KA[ ]JA SI') and Younger estimates ('[ 2? ]', '[ 1? ]'). GORILA IV 38's apparatus finds traces before NE compatible with A and traces after KA not incompatible with NA (V 160 asterisks ']A-[ ]A-NE'), and Younger's commentary calls ']A-[ ] A-NE' and 'U-NA-RU-KA-NA-JA-SI' possible: at token 9 both offer one sign (decision Q4 A)"
+  ],
+  "KH94": [
+   "uncounted_gap: token 6's [?] (I-[?]-ZA[) renders Younger's uncounted '[ ]' ('.2-3 I [ ] ZA['). The first edition prints two broken lines, not one group (R730's open variant) (decision Q4 A)"
+  ],
+  "PE2": [
+   "uncounted_gap: token 5's [?] (RU-PI-[?]-*305-MI) renders Younger's uncounted '[ ]' ('.2 RU-PI[ ]-*305-MI'). SigLA reads two words, RU-PI-[?] and SA-*305-MI, one unread sign and then SA (R729's open variant), and the first edition is not held (decision Q4 A)"
   ]
  }
 }

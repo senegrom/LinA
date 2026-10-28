@@ -45,12 +45,13 @@
     "G2": 95,
     "G3": 46,
     "G4": 200,
-    "H": 615,
+    "G5": 24,
+    "H": 613,
     "M": 53,
     "T": 72
   },
-  "fingerprint": "931c8cda3b370af1dadec00fc9ee63cdadaa8573fa52bc2e490714233c08c7b9",
-  "carried_forward": true,
+  "fingerprint": "70870cd38d24b31d59d4b6eed77676ec9297f5466346aeda84375feb81dbb1e8",
+  "carried_forward": false,
   "rows": [
     {
       "round": "r687",
@@ -463,47 +464,42 @@
         [
           ".q3q4q6_la.final_restricted.p_greater",
           0.0014992503748125937,
-          0.0029985007496251873
+          0.0024987506246876563
         ],
         [
           ".q3q4q6_la.initial_restricted.p_greater",
           0.2818590704647676,
-          0.27886056971514245
+          0.2993503248375812
         ],
         [
           ".q3q4q6_la.initial_restricted.p_less",
           0.9770114942528736,
-          0.960519740129935
+          0.9695152423788106
         ],
         [
           ".q3q4q6_la.identical_adjacent.p_greater",
           0.2108945527236382,
-          0.10794602698650675
+          0.12743628185907047
         ],
         [
           ".q3q4q6_la.identical_adjacent.p_less",
           0.8505747126436781,
-          0.9320339830084957
-        ],
-        [
-          ".q3q4q6_la.same_onset_diff_vowel.p_greater",
-          0.9970014992503748,
-          0.9945027486256871
+          0.9250374812593704
         ],
         [
           ".q3q4q6_la.same_onset_diff_vowel.p_less",
           0.006496751624187906,
-          0.0079960019990005
+          0.004997501249375313
         ],
         [
           ".q3q4q6_la.entropy.p_less",
           0.9600199900049975,
-          0.9845077461269365
+          0.9865067466266867
         ],
         [
           ".q3q4q6_la.entropy.p_greater",
           0.04047976011994003,
-          0.015992003998001
+          0.013993003498250875
         ],
         [
           ".q5.p",
@@ -511,7 +507,7 @@
           0.0006999300069993001
         ]
       ],
-      "n_moved": 20
+      "n_moved": 19
     },
     {
       "round": "r693",
@@ -776,27 +772,27 @@
         [
           ".results.vowel_alternant_final.p_same_document_less",
           0.49235076492350766,
-          0.5632436756324367
+          0.5478452154784521
         ],
         [
           ".results.other_final.p_same_document_greater",
           0.3631636836316368,
-          0.6699330066993301
+          0.6725327467253275
         ],
         [
           ".results.other_final.p_same_document_less",
           0.7745225477452254,
-          0.5052494750524947
+          0.5065493450654934
         ],
         [
           ".results.non_final.p_same_document_greater",
           0.6226377362263774,
-          0.5671432856714329
+          0.5713428657134286
         ],
         [
           ".results.non_final.p_same_document_less",
           0.5581441855814419,
-          0.617038296170383
+          0.615038496150385
         ]
       ],
       "n_moved": 5
@@ -915,7 +911,7 @@
       "reproduced": true,
       "mismatches": [],
       "run_fail": {
-        "0": "pus_arg), Path(td), patches)\r\n                   ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"analysis/r709_plate_collation_errata.py\", line 834, in run_round\r\n    res = mod.main()\r\n  File \"analysis/r703_reading_leads_audit.py\", line 557, in main\r\n    l4 = lead_pk(d)\r\n  File \"analysis/r703_reading_leads_audit.py\", line 367, in lead_pk\r\n    raise AssertionError(f\"PK alignment word missing: {a} / {b}\")\r\nAssertionError: PK alignment word missing: A-DI-KI-TE-TE / A-DI-KI-TE\r\n"
+        "0": "s, _, secs = run_round(tag, rel, None if corpus_arg == \"-\" else Path(corpus_arg), Path(td), patches)\r\n                   ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"analysis/r709_plate_collation_errata.py\", line 834, in run_round\r\n    res = mod.main()\r\n  File \"analysis/r703_reading_leads_audit.py\", line 557, in main\r\n    l4 = lead_pk(d)\r\n  File \"analysis/r703_reading_leads_audit.py\", line 367, in lead_pk\r\n    raise AssertionError(f\"PK alignment word missing: {a} / {b}\")\r\nAssertionError: PK alignment word missing: A-DI-KI-TE-TE / A-DI-KI-TE\r\n"
       },
       "labels_committed": {
         "status": {
@@ -1078,7 +1074,7 @@
         [
           ".power.power",
           0.775,
-          0.675
+          0.7
         ]
       ],
       "n_moved": 7,
@@ -1090,7 +1086,7 @@
         },
         "current": {
           "LA_types": 594,
-          "LA_tokens": 854,
+          "LA_tokens": 853,
           "LB_types": 3714
         }
       }
@@ -1416,6 +1412,6 @@
   },
   "input_hashes": {
     "baseline": "630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4",
-    "current": "1300f4e619e7641e101a1ccbb578af4feb2131905d723e78b095a5b9b29b5232"
+    "current": "9dfbc914ce0b50066af0bafc632fa6a460efdd43529872b961e8969ed7dd6f3c"
   }
 }

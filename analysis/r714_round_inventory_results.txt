@@ -15,7 +15,8 @@ HAZARDS  scripts that write a hand-maintained document: update_findings.py -> FI
 MENTIONS 2 of 837 DISCARD paths are named in a current document or an analysis note (to be edited if the discard runs)
          (nothing is removed by this round)
 
-CORRECTED 22 classified rounds carry R712 / R713 corrections; CURRENT -> QUALIFIED: R433, R450, R476, R479, R480, R525, R564, R572
+CORRECTED 22 classified rounds carry R712 / R713 corrections; CURRENT -> QUALIFIED: R433, R450, R476, R479, R480, R525 (marked as a notation artefact, citing R733), R564, R572
+MARKED   R525 (R712 C22 FAILS): the downgrade is marked as a notation artefact (the user's decision of 2026-10-26): R525's committed parser does not read R732's notation, and R712's FAILS row stays a true record of what that code reads; citing R733's registered verdict NOTATION_ARTEFACT: parser L ([?] read as damage, QI read as OVIS; label NOTATION_ARTEFACT) C22 HOLDS on R731's and R732's layers; sensitivity LB (no weight in the verdict; label FAILS_UNDER_NOTATION) C22 FAILS on R731's and R732's layers; for H2 and H4 the two layers are one computation under L and LB (G9), so their agreement is not a replication; C22 fragile (A2 under L: 23 of H2's 47 and 9 of H4's 13 single-tablet removals give another decided label) (reports/r733/notation_retest.json)
 
 THE IMPORTANT PRE-R687 RESULTS THAT HOLD: 136 rounds (CURRENT / QUALIFIED, HIGH / MEDIUM) in reports/r714/current_results.tsv; HIGH ones ('*' = corrected by R712 / R713):
   R377  QUALIFIED Of R348's 9 positional-bias suffix candidates only -TE (R338 allative) is a unified grammatical morpheme; the others are phonotactic/polysemous or register-bound endings,
@@ -57,7 +58,7 @@ THE IMPORTANT PRE-R687 RESULTS THAT HOLD: 136 rounds (CURRENT / QUALIFIED, HIGH 
   R520* CURRENT   No traceable cross-document transaction flow: same party + same commodity linkage gives 5 matches vs null 2.4 (p=0.09), mostly recto/verso of one tablet; names are site-f
   R522  CURRENT   Linear A records no calendar or dating apparatus: 0 me-no-shaped tokens, no month-list or 'month N' frame; the date-slot null surfaces only the libation head (11/11 docum
   R524  CURRENT   The syllabary is pan-Cretan: all sites draw on one inventory; 2 of 59 syllabograms are single-site but neither beats a sampling null, repertoire sizes follow sample depth
-  R525* QUALIFIED No within-tablet entry sort: quantity-sort rejected (monotonicity 0.73 vs null 0.70, a negligible +0.04), roster order undetermined (a stable set, not an order); only lay
+  R525* QUALIFIED (marked as a notation artefact, citing R733) No within-tablet entry sort: quantity-sort rejected (monotonicity 0.73 vs null 0.70, a negligible +0.04), roster order undetermined (a stable set, not an order); only lay
   R528  CURRENT   There is no vowel harmony: identity and class indices are null under all three nulls. Identical-onset adjacent syllables show an OCP-like deficit (0.051 vs 0.078, p ≈ 0.0
   R532  CURRENT   No grammatical-number agreement: after tablet/genre and distant-numeral controls no word-form family covaries with numeral class (BH-corrected), while the machinery's pos
   R533  CURRENT   Across the HT archive the operators form magnitude tiers (medians KI-RO 1 < entries 4 ≲ SA-RA2 10 ≪ KU-RO 87; KI-RO vs KU-RO p = 0.0002), not a reconciling flow system: 0

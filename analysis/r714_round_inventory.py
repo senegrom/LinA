@@ -40,7 +40,25 @@ Outputs:
                                         and MEDIUM, as the reading pass states them;
   reports/r714/discard_list.tsv         the files a discard would remove, with tier and the documents that mention
                                         them (nothing is removed by this round);
-  reports/r714/inventory.json           counts and the three sets.
+  reports/r714/inventory.json           counts and the three sets (and, since 2026-10-26, downgrades_marked).
+
+Marks (added 2026-10-26, on the user's decision of that day). R732's layer made R712's C22 (R525's entry ordering)
+fail as registered, so R714 moved R525 from CURRENT to QUALIFIED. R733, a registered re-test of R525 with a
+notation-aware parser, returned NOTATION_ARTEFACT: with [?] read as damage and QI named (parser L), R525's committed
+calls hold on R731's and R732's layers, so the failure came from R525's parser not reading R732's notation. R712's
+FAILS row stays a true record of what R525's committed code reads. The user decided that R714 keeps that row, its
+correction text and the downgrade, and marks the downgrade as a notation artefact, citing R733 (L: HOLDS; LB: FAILS;
+C22 fragile per A2), from the regeneration in R734's adoption on. LATER_MARKS lists the R712 claims that a later
+registered round marks in this way (here C22 -> R733). Every value of a mark is read from the round's committed report,
+which is an input (input_hashes). A missing report, a report that is not the registered run, a verdict other than the
+one that marks the claim, or an R712 row whose status and labels differ from those of the row the round examined stops
+the run before anything is written: no note rather than a wrong one. Only the status and labels are compared, not the
+layer: from R734's refresh on, the row is R712's re-run on a later layer, which R733 did not examine. The mark is
+written there on the user's decision of 2026-10-26, and its note names the layers R733 ran on; R714 does not check
+what parser L gives on the later layer. The mark appears in the three outputs a refresh rewrites: appended to the
+claim's correction text (current_results.tsv); in the results file's tail, on the 'CURRENT -> QUALIFIED' line with a
+MARKED line after it and on the round's line in the HIGH list; and in inventory.json's downgrades_marked (round, claim,
+marking round, decision, source, values, note). inventory.json's downgraded list keeps the plain round ids.
 
 Claim ceiling. Bookkeeping over the programme's own records. No reading, value, name or affiliation.
 Standard library only; deterministic.
@@ -68,6 +86,7 @@ OUT_JSON = OUT_DIR / "inventory.json"
 OUT_RESULTS = ROOT / "analysis" / "r714_round_inventory_results.txt"
 R712_JSON = ROOT / "reports" / "r712" / "synopsis_recheck.json"
 R713_JSON = ROOT / "reports" / "r713" / "inventory_corrections.json"
+R733_JSON = ROOT / "reports" / "r733" / "notation_retest.json"
 DOCS = ["STATE.md", "FINDINGS.md", "ABSTRACT.md", "PAPER_admin_system.md", "START_HERE.md", "README.md"]
 KEEP_CLASSES = {"CURRENT", "QUALIFIED", "CORRECTION", "DELIVERABLE"}
 FIRST_CURRENT_ROUND = 687
@@ -96,6 +115,16 @@ def w(line: str = "") -> None:
 def text_sha(path: Path) -> str:
     """sha256 with CRLF read as LF (git's autocrlf rewrites the line endings of text files on checkout)."""
     return hashlib.sha256(Path(path).read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+
+
+def rel(path: Path) -> str:
+    """A path as R714 records it: repository-relative, posix (a path outside the repository, such as an output
+    redirected by a test, is recorded as it is)."""
+    p = Path(path)
+    try:
+        return p.relative_to(ROOT).as_posix()
+    except ValueError:
+        return p.as_posix()
 
 
 def round_of(name: str):
@@ -279,10 +308,101 @@ def diagnostic(key: str, d: dict) -> str:
     return ""
 
 
+def _on_layers(statuses: dict) -> str:
+    """{'r731': 'HOLDS', 'r732': 'HOLDS'} -> "HOLDS on R731's and R732's layers"."""
+    by = defaultdict(list)
+    for layer, status in sorted(statuses.items()):
+        by[status].append(f"{layer.upper()}'s")
+    return ", ".join(f"{s} on {' and '.join(ls)} layer{'s' if len(ls) > 1 else ''}" for s, ls in by.items())
+
+
+def r733_mark(rep: dict, row: dict, spec: dict) -> tuple:
+    """R733's mark on R712's C22 row: (the note, its values), every value read from R733's report (reports/r733/
+    notation_retest.json): the verdict, parser L's and the sensitivity LB's labels and C22 statuses on R731's and R732's
+    layers, the parsers under which G9 (fresh) found H2's and H4's results identical on the two layers (one computation,
+    so the layers' agreement there is not a replication), and A2's fragility counts under L (on R731's layer; by R733's
+    G9 the H2 and H4 pools are R732's too). The note also says what the artefact is (R525's committed parser does not
+    read R732's notation) and that R712's row stays a true record of what that code reads (R733's reading; the user's
+    question of 2026-10-26). R712's row must carry the status and labels that R733 pinned before its run for the row it
+    examined (R712 on R732's layer: controls.expected_G6_G7.r732 in R733's report); a row with another status or other
+    labels is refused, since R733's verdict does not describe it. Only those are compared, not the layer: from R734's
+    refresh on, the row is R712's re-run on a later layer, which R733 did not examine, and the mark rests on that re-run
+    giving the calls R733 examined."""
+    seen = rep["controls"]["expected_G6_G7"]["r732"]
+    if (row["status"], row["current"]) != (seen["r712_status"], seen["labels"]):
+        raise ValueError(f"R714 refuses to mark R712 {row['id']}: its row ({row['status']}, {row['current']}) does not "
+                         f"carry the status and labels of the row {spec['round']} examined ({seen['r712_status']}, "
+                         f"{seen['labels']}; R712 on R732's layer)")
+    st, labels, a2 = rep["label_statuses"], rep["labels"], rep["A2"]["L on r731"]
+    g9 = rep["gates"]["G9 (fresh)"]
+    one = [arm for arm in ("L", "LB") if g9[arm]["passes"]]
+    key = "removals with another decided label"
+    values = {"verdict": rep["verdict"],
+              "L": {"label": labels["L"], "C22": st["L"]},
+              "LB": {"label": labels["LB"], "C22": st["LB"]},
+              "G9_H2_H4_one_computation": one,
+              "A2_L": {h: {"tablets": a2[h]["tablets"], "removals_with_another_decided_label": a2[h][key]}
+                       for h in ("H2", "H4")}}
+    once = (f"; for H2 and H4 the two layers are one computation under {' and '.join(one)} (G9), so their agreement is "
+            f"not a replication") if one else ""
+    note = (f"the downgrade is marked as {spec['mark']} ({spec['decision']}): R525's committed parser does not read "
+            f"R732's notation, and R712's {row['status']} row stays a true record of what that code reads; citing "
+            f"{spec['round']}'s registered verdict {rep['verdict']}: parser L ([?] read as damage, QI read as OVIS; label "
+            f"{labels['L']}) C22 {_on_layers(st['L'])}; sensitivity LB (no weight in the verdict; label {labels['LB']}) "
+            f"C22 {_on_layers(st['LB'])}{once}; C22 fragile (A2 under L: {a2['H2'][key]} of H2's "
+            f"{a2['H2']['tablets']} and {a2['H4'][key]} of H4's {a2['H4']['tablets']} single-tablet removals give another "
+            f"decided label)")
+    return note, values
+
+
+# R712 claims whose failure a later registered round traced to the source round's parser not reading a layer's notation
+# rather than to that layer's corrections (R733: R525's parser, R732's notation), and that R714 marks (the user's
+# decision of 2026-10-26; see the docstring): claim -> the marking round, its committed report, the verdict that marks
+# the claim, the mark, the decision, and the function that reads the note and its values from the report. R712's row,
+# its correction text and the downgrade stay; the note is appended to the text.
+LATER_MARKS = {"C22": {"round": "R733", "report": R733_JSON, "verdict": "NOTATION_ARTEFACT",
+                       "mark": "a notation artefact", "decision": "the user's decision of 2026-10-26", "read": r733_mark}}
+
+
+def later_marks(r712: dict | None = None) -> dict:
+    """claim -> the mark that a later registered round puts on R712's row for the claim (LATER_MARKS), for each listed
+    claim whose row does not hold: the round R714 corrects, the claim, R712's status, the mark, the marking round and its
+    verdict, the decision, the report (source), the values read from it and the note. Raises when the report is missing,
+    is not the round's registered run or gives another verdict, or when the row's status and labels are not those of the
+    row the round examined (the layer is not compared): the callers read the marks before they write anything, so no
+    note is written rather than a wrong one."""
+    if r712 is None:
+        r712 = json.loads(R712_JSON.read_text(encoding="utf-8"))
+    out = {}
+    for row in r712["rows"]:
+        spec = LATER_MARKS.get(row["id"])
+        if spec is None or row["status"] == "HOLDS":
+            continue
+        path = Path(spec["report"])
+        if not path.exists():
+            raise FileNotFoundError(f"R714 refuses to mark R712 {row['id']}: {spec['round']}'s report {rel(path)} is "
+                                    f"missing")
+        rep = json.loads(path.read_text(encoding="utf-8"))
+        if (rep.get("round"), rep.get("mode")) != (spec["round"], "registered"):
+            raise ValueError(f"R714 refuses to mark R712 {row['id']}: {rel(path)} is not {spec['round']}'s registered "
+                             f"run (round {rep.get('round')}, mode {rep.get('mode')})")
+        if rep.get("verdict") != spec["verdict"]:
+            raise ValueError(f"R714 refuses to mark R712 {row['id']}: {spec['round']}'s verdict is {rep.get('verdict')}, "
+                             f"not {spec['verdict']}, the verdict on which {spec['decision']} marks the downgrade")
+        note, values = spec["read"](rep, row, spec)
+        out[row["id"]] = {"round": f"R{round_of(row['source'] + '.py'):03d}", "claim": row["id"],
+                          "r712_status": row["status"], "mark": spec["mark"], "marked_by": spec["round"],
+                          "verdict": rep["verdict"], "decision": spec["decision"], "source": rel(path),
+                          "values": values, "note": note}
+    return out
+
+
 def corrections() -> dict:
-    """round -> [(correction text, downgrade)] from R712's re-check and R713's corrections."""
+    """round -> [(correction text, downgrade)] from R712's re-check and R713's corrections. A row that a later
+    registered round marks (later_marks) keeps its text and its downgrade; the mark's note is appended to the text."""
     out = defaultdict(list)
     r712 = json.loads(R712_JSON.read_text(encoding="utf-8"))
+    marks = later_marks(r712)
     for row in r712["rows"]:
         if row["status"] == "HOLDS":
             continue
@@ -299,6 +419,8 @@ def corrections() -> dict:
         if row["id"] in R712_DIAGNOSTICS:
             key = R712_DIAGNOSTICS[row["id"]]
             text += "; " + diagnostic(key, r712["post_hoc"][key])
+        if row["id"] in marks:
+            text += "; " + marks[row["id"]]["note"]
         out[round_of(row["source"] + ".py")].append((text, row["status"] in R712_DOWNGRADE))
     r713 = json.loads(R713_JSON.read_text(encoding="utf-8"))
     x1, x2, x3 = r713["X1"], r713["X2"], r713["X3"]
@@ -335,7 +457,10 @@ def closure(roots: set, deps: dict, reasons: dict) -> set:
 
 def important_results(cls: dict) -> tuple:
     """R712's and R713's corrections attached to the classified rounds; writes current_results.tsv. Returns (fixes,
-    effective class per round, the important results that hold, the rounds moved from CURRENT to QUALIFIED)."""
+    effective class per round, the important results that hold, the rounds moved from CURRENT to QUALIFIED, the marks on
+    R712's rows in claim order). A mark changes no class: its row's downgrade stays."""
+    marks = later_marks()                       # read (and checked) before the table is written
+    marked = [marks[c] for c in sorted(marks)]
     fixes = corrections()
     eff = {}
     for r, c in cls.items():
@@ -349,46 +474,61 @@ def important_results(cls: dict) -> tuple:
             fh.write(f"R{r:03d}\t{eff[r]}\t{c['importance']}\t{c['result_as_it_stands']}\t{c['qualifier_or_successor']}"
                      f"\t{fx}\n")
     downgraded = sorted(r for r in cls if eff[r] != cls[r]["class"])
-    return fixes, eff, cur, downgraded
+    return fixes, eff, cur, downgraded, marked
 
 
-def corrections_lines(cls: dict, fixes: dict, eff: dict, cur: list, downgraded: list) -> list:
+def corrections_lines(cls: dict, fixes: dict, eff: dict, cur: list, downgraded: list, marked: list = ()) -> list:
+    tags = defaultdict(str)                      # round -> its marks, as the 'CURRENT -> QUALIFIED' line and the HIGH
+    for m in marked:                             # list name them (the note itself is on the MARKED line)
+        tags[m["round"]] += f" (marked as {m['mark']}, citing {m['marked_by']})"
     lines = [f"CORRECTED {sum(1 for r in cls if fixes.get(r))} classified rounds carry R712 / R713 corrections; "
-             f"CURRENT -> QUALIFIED: {', '.join(f'R{r:03d}' for r in downgraded)}", "",
-             f"THE IMPORTANT PRE-R687 RESULTS THAT HOLD: {len(cur)} rounds (CURRENT / QUALIFIED, HIGH / MEDIUM) in "
-             f"{OUT_CUR.relative_to(ROOT).as_posix()}; HIGH ones ('*' = corrected by R712 / R713):"]
+             f"CURRENT -> QUALIFIED: {', '.join(f'R{r:03d}' + tags.get(f'R{r:03d}', '') for r in downgraded)}"]
+    lines += [f"MARKED   {m['round']} (R712 {m['claim']} {m['r712_status']}): {m['note']} ({m['source']})" for m in marked]
+    lines += ["", f"THE IMPORTANT PRE-R687 RESULTS THAT HOLD: {len(cur)} rounds (CURRENT / QUALIFIED, HIGH / MEDIUM) in "
+              f"{rel(OUT_CUR)}; HIGH ones ('*' = corrected by R712 / R713):"]
     for r, c in cur:
         if c["importance"] == "HIGH":
-            lines.append(f"  R{r:03d}{'*' if fixes.get(r) else ' '} {eff[r]:<9} {c['result_as_it_stands'][:170]}")
-    lines += ["", "Outputs:"] + [f"  {p.relative_to(ROOT).as_posix()}" for p in (OUT_INV, OUT_CUR, OUT_DISCARD, OUT_JSON)]
+            lines.append(f"  R{r:03d}{'*' if fixes.get(r) else ' '} {eff[r]:<9}{tags.get(f'R{r:03d}', '')} "
+                         f"{c['result_as_it_stands'][:170]}")
+    lines += ["", "Outputs:"] + [f"  {rel(p)}" for p in (OUT_INV, OUT_CUR, OUT_DISCARD, OUT_JSON)]
     return lines
 
 
 def input_hashes() -> dict:
-    return {p.relative_to(ROOT).as_posix(): text_sha(p) for p in (CLASSIFICATION, R712_JSON, R713_JSON)}
+    """The LF text sha of each input: the classification, R712's and R713's reports, and the report of each round that
+    marks an R712 row (LATER_MARKS; R733's since 2026-10-26)."""
+    paths = [CLASSIFICATION, R712_JSON, R713_JSON] + sorted({Path(s["report"]) for s in LATER_MARKS.values()})
+    return {rel(p): text_sha(p) for p in paths}
 
 
 def refresh_corrections(by: str = "r716") -> dict:
     """R716: the current corpus gained R715's errata and R712 / R713 were regenerated on it. This rewrites what R714
     derives from them: current_results.tsv, the matching fields of inventory.json, and the tail of the results file.
     The inventory itself stays as it was taken on 2026-09-25, before the purge; re-running main() now would inventory
-    the purged archive instead. A later adoption round passes its own name (R728: --refresh-corrections r728)."""
+    the purged archive instead. A later adoption round passes its own name (R728: --refresh-corrections r728). Since
+    2026-10-26 (the user's decision; R734's adoption is the first refresh with it) it also writes the marks of
+    LATER_MARKS: the note in the claim's correction text, the mark on the 'CURRENT -> QUALIFIED' line with a MARKED line
+    after it and on the round's line in the tail's HIGH list, and inventory.json's downgrades_marked. A mark that cannot
+    be read stops it before anything is written."""
     data = json.loads(OUT_JSON.read_text(encoding="utf-8"))
     cls = load_classification()
-    fixes, eff, cur, downgraded = important_results(cls)
+    hashes = input_hashes()                     # every input, the marking rounds' reports too, is read before writing
+    fixes, eff, cur, downgraded, marked = important_results(cls)
     data.update({"important_results_that_hold": len(cur),
                  "corrected_rounds": sorted(f"R{r:03d}" for r in cls if fixes.get(r)),
-                 "downgraded": [f"R{r:03d}" for r in downgraded], "input_hashes": input_hashes(),
-                 "corrections_refreshed_by": by})
+                 "downgraded": [f"R{r:03d}" for r in downgraded], "input_hashes": hashes,
+                 "corrections_refreshed_by": by, "downgrades_marked": marked})
     OUT_JSON.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     head = OUT_RESULTS.read_text(encoding="utf-8").split("\nCORRECTED ", 1)[0]
-    lines = corrections_lines(cls, fixes, eff, cur, downgraded)
+    lines = corrections_lines(cls, fixes, eff, cur, downgraded, marked)
     OUT_RESULTS.write_text(head + "\n" + "\n".join(lines) + "\n", encoding="utf-8", newline="\n")
     print("\n".join(lines[:1]))
     return data
 
 
 def main() -> dict:
+    input_hashes()                               # the inputs and the marks are read (and checked) before any write
+    later_marks()
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     w("=" * 78)
     w("R714 -- THE ROUND INVENTORY: WHAT STANDS, WHAT CAN GO")
@@ -410,9 +550,9 @@ def main() -> dict:
     external = {}
     for folder in ("tests", "tools"):
         for p in sorted((ROOT / folder).rglob("*.py")):
-            rel = str(p.relative_to(ROOT)).replace("\\", "/")
-            if rel not in SELF:
-                external[rel] = refs(p.read_text(encoding="utf-8", errors="replace"), None)
+            relp = str(p.relative_to(ROOT)).replace("\\", "/")
+            if relp not in SELF:
+                external[relp] = refs(p.read_text(encoding="utf-8", errors="replace"), None)
     r712 = json.loads(R712_JSON.read_text(encoding="utf-8"))
     rechecked = {f"{s}.py" for s in r712["sources"]} | {"r433_archival_dossier_reconstruction.py",
                                                        "r476_document_genre_typology.py",
@@ -517,7 +657,7 @@ def main() -> dict:
             fh.write(f"{n}\t{'' if r is None else 'R%03d' % r}\t{','.join(sorted(cite.get(r, []))) if r is not None else ''}"
                      f"\t{klass}\t{c.get('importance', '')}\t{tier_of[n]}\t{why}\n")
     # --- the important results that hold, with R712's and R713's corrections attached
-    fixes, eff, cur, downgraded = important_results(cls)
+    fixes, eff, cur, downgraded, marked = important_results(cls)
     # --- discard list (both tiers that could go)
     rows = []
     for n in sorted(names):
@@ -576,7 +716,7 @@ def main() -> dict:
       f"in a current document or an analysis note (to be edited if the discard runs)")
     w("         (nothing is removed by this round)")
     w()
-    for line in corrections_lines(cls, fixes, eff, cur, downgraded):
+    for line in corrections_lines(cls, fixes, eff, cur, downgraded, marked):
         w(line)
     hashes = input_hashes()
     result = {"round": "r714", "scripts": len(names), "pre_r687": len(pre), "cited_classified": len(cls),
@@ -587,7 +727,7 @@ def main() -> dict:
               "round_tests": {t: sorted(x for x in round_tests if test_tier[x] == t) for t in TIERS},
               "hazards": hazards, "important_results_that_hold": len(cur),
               "corrected_rounds": sorted(f"R{r:03d}" for r in cls if fixes.get(r)),
-              "downgraded": [f"R{r:03d}" for r in downgraded], "input_hashes": hashes}
+              "downgraded": [f"R{r:03d}" for r in downgraded], "downgrades_marked": marked, "input_hashes": hashes}
     OUT_JSON.write_text(json.dumps(result, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     OUT_RESULTS.write_text("\n".join(_out) + "\n", encoding="utf-8", newline="\n")
     return result

@@ -1613,8 +1613,53 @@
  ],
  "input_hashes": {
   "reports/r714/cited_rounds_classification.tsv": "44c76242e468c1d8cb51dedade100773f8f38cace7663d366365c1a8ebcb0aeb",
-  "reports/r712/synopsis_recheck.json": "977a1c8ab06c01531bbae145d9da0ff0ca6a367c3936be97f58c6d060054f69c",
-  "reports/r713/inventory_corrections.json": "995a341178d991ce1be3e970f23b74d376e165645b551d0e0452792116cde9b5"
+  "reports/r712/synopsis_recheck.json": "b5de70ad32bc8d19a1289f237c8fb0bbd046c8bf9d0e6446ce757002f28befbe",
+  "reports/r713/inventory_corrections.json": "07ecb704dfe173b2e1f1065035b62628f1c76fc14f06445d4bfd194b669fafdd",
+  "reports/r733/notation_retest.json": "5ab52da81f83e3ffebcfec5402ca982ce67ce7184439646980bd59304776655e"
  },
- "corrections_refreshed_by": "r732"
+ "corrections_refreshed_by": "r734",
+ "downgrades_marked": [
+  {
+   "round": "R525",
+   "claim": "C22",
+   "r712_status": "FAILS",
+   "mark": "a notation artefact",
+   "marked_by": "R733",
+   "verdict": "NOTATION_ARTEFACT",
+   "decision": "the user's decision of 2026-10-26",
+   "source": "reports/r733/notation_retest.json",
+   "values": {
+    "verdict": "NOTATION_ARTEFACT",
+    "L": {
+     "label": "NOTATION_ARTEFACT",
+     "C22": {
+      "r731": "HOLDS",
+      "r732": "HOLDS"
+     }
+    },
+    "LB": {
+     "label": "FAILS_UNDER_NOTATION",
+     "C22": {
+      "r731": "FAILS",
+      "r732": "FAILS"
+     }
+    },
+    "G9_H2_H4_one_computation": [
+     "L",
+     "LB"
+    ],
+    "A2_L": {
+     "H2": {
+      "tablets": 47,
+      "removals_with_another_decided_label": 23
+     },
+     "H4": {
+      "tablets": 13,
+      "removals_with_another_decided_label": 9
+     }
+    }
+   },
+   "note": "the downgrade is marked as a notation artefact (the user's decision of 2026-10-26): R525's committed parser does not read R732's notation, and R712's FAILS row stays a true record of what that code reads; citing R733's registered verdict NOTATION_ARTEFACT: parser L ([?] read as damage, QI read as OVIS; label NOTATION_ARTEFACT) C22 HOLDS on R731's and R732's layers; sensitivity LB (no weight in the verdict; label FAILS_UNDER_NOTATION) C22 FAILS on R731's and R732's layers; for H2 and H4 the two layers are one computation under L and LB (G9), so their agreement is not a replication; C22 fragile (A2 under L: 23 of H2's 47 and 9 of H4's 13 single-tablet removals give another decided label)"
+  }
+ ]
 }

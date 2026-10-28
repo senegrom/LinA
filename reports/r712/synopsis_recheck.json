@@ -1,6 +1,6 @@
 {
   "round": "r712",
-  "fingerprint": "c167a3b8626ebb6311d625dd81cfe7393d24ad8dbbb025b28b77041565f6ddcb",
+  "fingerprint": "c40cdd9932745ab5765db774011756137df590820235f413a06bb6bad28743d2",
   "claims": 30,
   "sources": [
     "r458_diachronic_axis",
@@ -66,8 +66,8 @@
         "random": 45.7
       },
       "current": {
-        "acc": 99.1,
-        "random": 47.0
+        "acc": 99.2,
+        "random": 47.4
       },
       "run_errors": [],
       "stale_text": {},
@@ -188,7 +188,7 @@
       },
       "current": {
         "C": 0.994,
-        "lo": 0.988,
+        "lo": 0.989,
         "label": "ROBUST"
       },
       "run_errors": [],
@@ -211,7 +211,7 @@
         "label": "ROBUST"
       },
       "current": {
-        "gap": 0.63,
+        "gap": 0.62,
         "lo": 0.52,
         "label": "ROBUST"
       },
@@ -259,9 +259,9 @@
       },
       "current": {
         "types": 1237.0,
-        "read": 6.9,
+        "read": 6.8,
         "func": 50.7,
-        "opaque": 18.9
+        "opaque": 19.0
       },
       "run_errors": [],
       "stale_text": {},
@@ -287,7 +287,7 @@
       "current": {
         "tokens": 3591.0,
         "read": 15.8,
-        "func": 56.5,
+        "func": 56.4,
         "opaque": 10.9
       },
       "run_errors": [],
@@ -350,7 +350,7 @@
         "ceiling_tokens_pct": 94.0
       },
       "current": {
-        "ceiling_types_pct": 82.9,
+        "ceiling_types_pct": 82.8,
         "ceiling_tokens_pct": 93.3
       },
       "run_errors": [],
@@ -393,15 +393,15 @@
         "label": "FLAT/null"
       },
       "current": {
-        "place_chi2": 143.9,
-        "time_chi2": 22.57,
-        "time_perm_p": 0.0989,
+        "place_chi2": 144.4,
+        "time_chi2": 25.68,
+        "time_perm_p": 0.0718,
         "label": "FLAT/null"
       },
       "run_errors": [],
       "stale_text": {},
       "status": "HOLDS_MOVED",
-      "why": "moved beyond tolerance: ['time_perm_p']"
+      "why": "moved beyond tolerance: ['time_chi2', 'time_perm_p']"
     },
     {
       "id": "C17",
@@ -548,7 +548,7 @@
         "p": 0.0005
       },
       "current": {
-        "J": 0.0208,
+        "J": 0.0209,
         "p": 0.0005
       },
       "run_errors": [],
@@ -587,7 +587,7 @@
         "observed": 2.0
       },
       "current": {
-        "expected": 20.7,
+        "expected": 20.4,
         "observed": 2.0
       },
       "run_errors": [],
@@ -850,30 +850,30 @@
   "post_hoc": {
     "D1_coverage_actual_denominators": {
       "types": {
-        "read": 85,
+        "read": 84,
         "function": 627,
-        "opaque": 234,
+        "opaque": 235,
         "total": 946,
         "shares_pct": [
-          9.0,
+          8.9,
           66.3,
-          24.7
+          24.8
         ]
       },
       "tokens": {
         "read": 567,
-        "function": 2030,
+        "function": 2024,
         "opaque": 393,
-        "total": 2990,
+        "total": 2984,
         "shares_pct": [
           19.0,
-          67.9,
-          13.1
+          67.8,
+          13.2
         ]
       }
     },
     "D2_ceiling": {
-      "ceiling_types_claimed": 1025,
+      "ceiling_types_claimed": 1024,
       "current_type_universe": 946,
       "valid": false
     },
@@ -897,15 +897,15 @@
         "damaged_lexical_dropped": 19
       },
       "current": {
-        "lexical_tokens": 2990,
+        "lexical_tokens": 2984,
         "types": 946,
-        "numerals": 1665,
-        "damaged_lexical_dropped": 629
+        "numerals": 1664,
+        "damaged_lexical_dropped": 627
       }
     }
   },
   "input_hashes": {
     "baseline": "630abcd0b8aff0c1d36a5cdea92b475f906ff448bd6573292aa10d172f805bb4",
-    "current": "1300f4e619e7641e101a1ccbb578af4feb2131905d723e78b095a5b9b29b5232"
+    "current": "9dfbc914ce0b50066af0bafc632fa6a460efdd43529872b961e8969ed7dd6f3c"
   }
 }

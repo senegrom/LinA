@@ -907,7 +907,8 @@ rounds whose draws depend on Python's string-hash order are run under three hash
 were fixed before any current-corpus run was scored.
 
 **Sixteen rounds keep every label on every draw** (fifteen on R731's layer, which moves R699's label to
-NO_GEOGRAPHIC_GRADIENT, §27; sixteen again on R732's, where R699 is INDETERMINATE again, §28). This covers:
+NO_GEOGRAPHIC_GRADIENT, §27; sixteen again on R732's, where R699 is INDETERMINATE again, §28, and on R734's, which
+moves no label, §30). This covers:
 - the consonant-series benchmark (R687) and the vowel-opposition results (R690, R707);
 - the onomastic bridge (R692, R693, R701, R704), whose p-values if anything strengthen;
 - the null, not-robust, failed-control and indeterminate results (R689, R694 to R699);
@@ -939,7 +940,9 @@ Since R732 the entry-ordering claim (R525) also fails as registered; a post-hoc 
 layer's new notation meeting R525's parser rather than to new evidence (§28). R733's registered re-test, with a parser
 that reads that notation, finds R525's committed calls holding on both current layers, though single tablets can turn
 them; for commodity grouping and the blocking of personnel against commodities the two layers are one computation, not
-a replication (§29).
+a replication (§29). Since R734's adoption regenerated it, R714 marks its downgrade of R525 as a notation artefact,
+citing R733, by the user's decision of 2026-10-26; on R734's layer nine claims' values move, and no claim's status
+does (§30).
 
 **Most nulls lack a positive control.** Read against R688's rule, most of the synopsis's nulls were never
 positive-controlled. Only two are: Khania's parallel systems, and the chancery's absence outside Haghia Triada.
@@ -986,7 +989,8 @@ outcome.
 
 The 136 important pre-R687 results that still hold are listed in one table, with R712's and R713's corrections
 attached. Seven of them are now qualified rather than current (eight since R732, which adds R525, §28; R733 traces that
-downgrade to R525's parser, and by the user's decision of 2026-10-26 R714 marks it as a notation artefact, §29).
+downgrade to R525's parser, §29, and by the user's decision of 2026-10-26 R714 marks it as a notation artefact, citing
+R733, since R734's adoption regenerated it, §30).
 
 On 2026-09-25 both removable tiers were purged: 481 scripts with their results files, and the old dashboard, viz
 and index pages.
@@ -1392,9 +1396,11 @@ Recorded, not applied: 33 open variants in 22 records. They are dividers that on
 GORILA's normalised copies, and KH 97a's first edition), readings the editions do not share (among them HT 27b's two
 complex signs, HT 10a's entries that Younger reads as erased, THE tab.4's two signs and PH(?)31b's b.4 and b.5), TY 2's
 ligatures and the readings in which Younger and GORILA differ there, the two items the sceptics refuted (KO(?) Zf 2 and
-PH Zb 5, GORILA V readings that the transcriptions store) and MA 6a's 35 against Younger's 45. Two R654 variants are
-resolved (HT 10a, HT 17), and nine records are flagged, among them KH 79, which holds KH 79+89's signs a second time
-(whether its token lists should be emptied is the user's call). Without R732 the old layer rebuilds byte for byte.
+PH Zb 5, GORILA V readings that the transcriptions store) and MA 6a's 35 against Younger's 45 (R734 applies 45, which
+GORILA V's corrigendum also reads, §30). Two R654 variants are resolved (HT 10a, HT 17), and nine records are flagged,
+among them KH 79, which holds KH 79+89's signs a second time (whether its token lists should be emptied was the user's
+call; on 2026-10-23 the user decided that they are, and R734 empties them, §30). Without R732 the old layer rebuilds
+byte for byte.
 
 The two censuses. GORILA's normalised copies, read record by record (537 records), agree with the layer in 502; 21
 differ only where an earlier variant is recorded, MA 4b only in its erased face, seven give R732's new divider
@@ -1444,12 +1450,15 @@ every output byte for byte.
 Against PR #14's build, once step H's damage marks are set aside, the layer's text differs in 180 records, 28 of them
 records the build changes. Each difference is explained. Since R732 the layer differs from the build on purpose in step
 G4's records too: none of R732's corrections is in the build. The user has approved sending R732's plain errata to
-lineara.xyz as further commits to PR #14; they are in preparation.
+lineara.xyz as further commits to PR #14; they went to it in the push of 2026-10-26 (commits 11–13), and none of R734's
+corrections is among them (§30).
 
 Left open: KH 79's duplicate token lists and splitting PK Zb ? (the user's call); KN Zc 6's line breaks; the lost signs
 the screening flagged but did not read on GORILA's pages; a notation for a gap of unknown length; the lacuna-notation
 differences between the glyph strings and the token lists; Younger's bullets in 35 documents; GORILA's apparatus
-alternatives beyond the sample R732 records; and the PH(?)31b facsimile's image map, one sign off (upstream).
+alternatives beyond the sample R732 records; and the PH(?)31b facsimile's image map, one sign off (upstream). R734
+takes up KH 79's token lists, KN Zc 6's line breaks, the gaps of unknown length (they keep their [?], with a flag) and,
+for GORILA V's corrigenda, the editions' alternatives; GORILA I–IV's own apparatus is a later census (§30).
 
 ## 29. R525's entry ordering with a notation-aware parser (R733)
 
@@ -1504,7 +1513,7 @@ R525's committed code reads, or that R525 otherwise reads the current corpus as 
 lists what it reads differently there under every parser, among them complex signs written with '+' and step H's
 brackets on words it types by spelling; these readings are part of every current-layer label). R733 edits no other
 round's output. By the user's decision of 2026-10-26, R714 marks the downgrade as a notation artefact, citing
-R733, once R734's adoption regenerates it.
+R733; since R734's adoption regenerated R714, it does (§30).
 
 **The sensitivity differs.** Under LB, C22 fails on both layers (FAILS_UNDER_NOTATION): commodity grouping sits on the
 0.01 line (39 tablets, p 0.010146) and the blocking is SUPPORTED (13 tablets, p 0.007194); on R731's layer LB moves
@@ -1527,6 +1536,93 @@ turn.
 Left open: a planted-signal power analysis of R525's tests (R688), whose power R733's labels inherit; R525 with the
 glyph field's damage read as such, which would change its baseline results too and needs its own control; and R458
 (C16), whose lexicon has the same QI gap.
+
+## 30. GORILA V's corrigenda and the duplicate records (R734)
+
+R732 left leads in the current corpus: KN Zc 6's line breaks, KAM Zb 1's parsedInscription, Younger's KI+ME at HT 26
+b.3 and his THE Zb 11, a notation for a gap of unknown length, and a full census of GORILA V's corrigenda, of which its
+reviews had found two rows by sampling. It also left a question: KH 79 holds KH 79+89's signs a second time, and on
+2026-10-23 the user decided that its token lists are emptied, while the record, its flag and the site's glyph strings
+stay. Three investigations prepared R734: a census of the whole corrigenda table (GORILA V pp. 70–80), a census of the
+records that hold another record's signs a second time, and R732's mechanical leads. A synthesis of twelve change
+groups, the user's seven decisions of 2026-10-24, an apparatus builder and three sceptics (128 items: 92 confirmed, 36
+corrected, none refuted) followed, then a review. The user decided as the synthesis recommended except on one question:
+a reading that an edition offers only as an alternative is now a per-record open variant (Q5 B), where the synthesis
+recommended a note. R710's build gains step G5 behind its own flag, build(with_r734); without it R732's layer rebuilds
+byte for byte.
+
+**The corrigenda census.** All 382 rows (vol. I 248, II 37, III 73, IV 24) were read on 300-dpi renders against R732's
+layer and Younger. 92 agree with the layer and 24 had already been applied (12 of them by R732); 49 are open variants
+(25 recorded by earlier rounds), 74 are matters of notation, and 141 change no text (61 of these are apparatus). The
+positive control holds: every row an earlier round applied comes out as applied, and every row an earlier round
+recorded as a variant comes out as that round's variant. Two rows are corrections that Younger shares against every
+field of the record: MA 6a .1 reads 45, not 35 (GORILA V 75), which settles R732's open variant, and HT 128a .4 gains an
+entry, ]GRA 1 (GORILA V 74), which GORILA V's index shows to be new, not a reading of the GRA+KU 4 beside it. By
+decision Q6 B a third row is applied: HT 9b .1 is WA-JA-PI-[?], with the one illegible sign that GORILA V counts and
+that Younger's hyphen places in the word.
+
+**The duplicates.** The census read the nine records whose names join two numbers, objects under two numbers (shared
+pictures, museum numbers, Younger's single entries) and a text screen of 596 pairs of records that share a three-sign
+run, in which all 195 pairs above the floor were false alarms. It found eleven true duplicate records in ten groups. By
+the user's rule each keeps its record, its flags and the site's glyph strings, its token lists are empty, and a flag
+names the record that keeps the text: KH 79 (KH 79+89), HT Wa 1733 (HT Wa 1845+1733), KH Wc 2096 (KH Wc 2044), KH Wc
+2091 and 2092 (KH Wc 2059), KH Wc 2089 (KH Wc 2088), PE Wy 5 (PE Zg 5), KN Wb 50 and 51 (KN Wa 50 and 51), MY Zf 1 (MY
+Zf 2) and FO Zc 1 (ARKH Zc 8). Every legible sign of an emptied record is in its keeper, except MY Zf 1's A 529,
+Owens's identification, which becomes an open variant of MY Zf 2's AI. Duplicates of one or two signs are found only by
+external evidence.
+
+**Step G5** makes 24 corrections in 18 records: the three corrigenda above; KN Zc 6's line breaks as GORILA IV 121 and
+the record's transcription print them; KAM Zb 1's parsedInscription with its token's three lacunae; MY Zf 2's label AI
+for the Linear B glyph its transliteration held; KN Wa 51's MI written as the editions' unread sign, because the first
+edition prints only vestiges and calls MI "not incompatible with the remains", and Younger prints one unread sign (the
+sceptics' correction, kept by the user on 2026-10-28); and the eleven emptied records. Step H is R732's, unchanged, and
+writes 613 rows (615). The five gaps of unknown length that no edition counts keep their [?] and carry a flag (decision
+Q4 A); a reader still cannot tell them from one lost sign.
+
+**Recorded, not applied:** 89 open variants in 71 records. 22 are GORILA V's corrigenda against Younger, where the
+layer keeps its reading (for instance SA-*315 for SA-RO at HT 9a, 17, 19 and 42+59). By decision Q5 B, 61 are
+alternatives the editions offer: 33 from the apparatus rows of GORILA V's corrigenda, 3 from apparatus readings in rows
+of other classes and 25 converted from R732's sampled alternatives and divider census. The review corrected one of
+them: at ZA 15a a.4 GORILA III 183's note reads "devant MI", so its small vertical trace stands before MI, the line's
+first sign, which R732's divider census had read as *28B. Others record Younger's letters KI+ME against his own number
+(HT 26b, HT 127b) and the readings that the keepers of emptied records set aside (KN Wa 51's MI, MY Zf 2's A 529, PE Zg
+5's one-token OLE+*307, decision Q3 B). GORILA I–IV's own apparatus is a later census. With R734's flags on 17
+records, the layer has 196 open variants in 146 records, 10 resolved, and 32 flags on 29 records.
+
+**Nothing moves at the level of verdicts.** R711's verdict stays CURRENT_CORPUS_RUN_FAIL (R703), no current-corpus label
+moves, and R699 stays INDETERMINATE (p 0.151). R712 stays SYNOPSIS_REVISED with the same statuses, and nine claims'
+values move, among them: held-out prediction is 99.2% (99.1%), the template's resampled lower bound 0.989 (0.988), the
+MI gap 0.62 bits (0.63), the time permutation p of R458's diachronic axis 0.072 (0.099; still flat), and outside Haghia
+Triada 20.4 operator-bearing documents are expected (20.7) and 2 found. Coverage v3 reads 8.9% of 946 word types (9.0%)
+and leaves 24.8% opaque (24.7%). Two post-hoc test layers, R732's layer with the seven corrections and then with the
+eleven emptied records as well, show which step moves each value: the MI gap, the lower bound and R572's type ceiling
+move with the corrections; the held-out accuracy, the operator expectation, R713's genre-map totals (195 libation
+records, 199 ledgers) and the word census with the emptied duplicates; R458's time values with both. The standard damage
+filter and R705's lexicon go from 594 types and 854 tokens to 594 and 853 (*306-TA-JE is counted once), and R705's power
+from 0.675 to 0.70, still underpowered. The KU-RO rounds keep every value R716 tracks. R727, run again on the new layer,
+keeps both verdicts and its 139 benchmark pairs; its Linear A reading has 1,335 words (1,337). The sign reader's scores
+do not move. A second run of the adoption reproduces every output byte for byte.
+
+**R714's mark.** By the user's decision of 2026-10-26 (§29), R714 marks its downgrade of R525 as a notation artefact,
+citing R733, and R734's adoption is the regeneration that writes it; R733's report is now one of R714's inputs. R525
+stays qualified, and R712's failing row stays the record of what R525's committed code reads. The note says so, and it
+cites R733's verdict with its limits: under parser L, C22 holds on R731's and R732's layers, and under the sensitivity
+LB it fails; for commodity grouping and the blocking of personnel against commodities the two layers are one
+computation, not a replication; and single tablets can turn the calls. R714 checks only that R712's row has the status
+and labels of the row R733 examined, not the layer. A post-hoc check made in the review of the mark, not a committed
+computation, found R525's inputs under L on R734's layer equal to R732's except for HT 128a's new entry, which leaves
+quantity sort rejected; that check is to be repeated at every later adoption that keeps the mark. The mark is R714's
+bookkeeping, not a correction of R734's.
+
+Against PR #14's build, once step H's damage marks are set aside, the layer's text differs in 193 records (180), each
+explained. None of R734's corrections is in the pull request; whether any go upstream is the user's call.
+
+Left open: GORILA I–IV's apparatus and Younger's "or:" commentary (later censuses); Younger's lost ligatured elements
+where GORILA V files a damaged simple sign; a census of breaks after numerals; two GORILA-against-Younger readings
+outside the corrigenda (KH 21 .3, ZA 14 .2); GORILA V's Addenda; transliterations written in glyphs for fraction
+compounds; duplicates of one or two signs; metadata errata for upstream (site fields and links); and R732's leads that
+R734 does not take up (PK Zb ?, the lost signs the screening flagged, the lacuna-notation differences, Younger's
+bullets, the PH(?)31b image map).
 
 *Nothing in this document assigns a value to a sign or promotes a reading. Its one bearing on language affiliation
 (§18) is to withdraw two negatives as untested. §23 tests a published same-language criterion against known answers;

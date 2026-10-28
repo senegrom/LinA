@@ -12,10 +12,10 @@ visualisations, and git history. Do not mass-renumber or move them.
   `r622` and `r671`–`r673` unused, `r623`/`r624` results committed without
   their scripts (a3616fa, 1984c52), and parallel registered scripts under
   `r625`–`r628`.
-- 2026 reevaluation programme: `r687`–`r733`
+- 2026 reevaluation programme: `r687`–`r734`
   ([`../docs/REEVALUATION_2026_09.md`](../docs/REEVALUATION_2026_09.md)), with
-  `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731` and `r732` (the
-  errata data and the adoption re-runs).
+  `r722` unused and two scripts each under `r728`, `r729`, `r730`, `r731`, `r732` and `r734`
+  (the errata data and the adoption re-runs).
 
 The filename gap is intentional. A substantive correction belongs in a new
 round that cites the old one; cosmetic rewrites of historical scripts destroy
@@ -404,7 +404,8 @@ parsedInscription following the layer, KAM Zb 1, SY Zb 7 and HT Zb 162 as Younge
 structure (sign group | `*309` | numeral), and SAM Wa 1's Hieroglyphic seal impression and PH 28b's graffito out of the
 token lists. R732's step H adds edge marks to tokens whose only mark is a lost sign's `[?]` (10 rows, e.g.
 `]NE-[?]-KI`, `]PI-[?]-SE[`); it writes 615 rows instead of 607. Recorded, not applied: 33 open variants in 22 records,
-two R654 variants resolved (HT 10a, HT 17), flags on nine records and a note on KH 7a's R730 variant.
+two R654 variants resolved (HT 10a, HT 17), flags on nine records and a note on KH 7a's R730 variant (R734, below,
+settles MA 6a's variant and empties KH 79's token lists).
 build(with_r732=False) rebuilds R731's layer byte for byte. `r732_current_corpus_adoption.py` re-runs everything that
 reads the current corpus. R699's label goes back to INDETERMINATE (p 0.151; 0.218 on R731's layer), and R711's verdict
 stays CURRENT_CORPUS_RUN_FAIL (R703). R712 stays SYNOPSIS_REVISED, but C22 (R525's entry ordering) now fails as
@@ -446,8 +447,39 @@ reading the failure of R712's C22, and with it R714's downgrade of R525, came fr
 notation, not from R732's corrections; this does not make C22 robust, show that entries are free-order (R525's tests
 have no positive control), make R712's FAILS row wrong as a record of what R525's committed code reads, or mean that
 R525 otherwise reads the current corpus as it reads the baseline. R733 edits no other round's output; by the user's
-decision of 2026-10-26, R714 marks the downgrade as a notation artefact, citing R733, once R734's adoption
-regenerates it.
+decision of 2026-10-26, R714 marks the downgrade as a notation artefact, citing R733, and since R734's adoption
+regenerated R714 it does (below).
+
+R734 takes up R732's mechanical leads, a full census of GORILA V's corrigenda (all 382 rows of pp. 70–80, of which
+R732's reviews had found two by sampling) and the records that hold another record's signs a second time, with the
+user's decision of 2026-10-23 on KH 79 and decisions Q1–Q7 of 2026-10-24 (all as recommended except Q5 B).
+`r734_corrigenda_duplicates_errata.py` holds the outcome as data, in R732's format. R710 gains step G5 behind
+build(with_r734): 24 corrections in 18 records. Seven records are corrected: MA 6a's 45 and HT 128a's new entry
+`]GRA 1` (GORILA V's corrigenda, which Younger shares; MA 6a's settles R732's open variant), HT 9b's `WA-JA-PI-[?]`
+(decision Q6 B), KN Zc 6's line breaks as GORILA IV 121 prints them, KAM Zb 1's parsedInscription, MY Zf 2's label AI
+for the Linear B glyph its transliteration held, and KN Wa 51's `[?]`, the editions' unread sign, for MI (the sceptics'
+correction, which the user kept on 2026-10-28, with MI as an open variant). Eleven records that duplicate another (KH
+79, HT Wa 1733, KH Wc 2096, 2091, 2092 and 2089, PE Wy 5, KN Wb 50 and 51, MY Zf 1, FO Zc 1) keep their record, flags
+and the site's glyph strings, and their token lists are emptied (KH 79 by the user's decision of 2026-10-23, the other
+ten by decision Q1 A). R732's step H runs unchanged and writes 613 rows. Recorded, not applied: 89 open variants in 71
+records, among them GORILA V's corrigenda against Younger and, by decision Q5 B, 61 alternatives the editions offer (the
+readings of GORILA V's corrigenda apparatus, three apparatus readings in rows of other classes and R732's sampled
+alternatives, converted; at ZA 15a a.4, where GORILA III 183's note reads "devant MI", the review corrected the variant
+converted from R732's divider census, which had read that sign as `*28B`); R732's MA 6a variant resolved; 17 flags (the
+emptied records, THE Zb 13, HT 60 and the four records with a gap of unknown length, decision Q4 A).
+build(with_r734=False) rebuilds R732's layer byte for byte. `r734_current_corpus_adoption.py` re-runs everything that
+reads the current corpus. No verdict, label or claim status moves: R711 stays CURRENT_CORPUS_RUN_FAIL (R703) and R699
+INDETERMINATE (p 0.151); R712 stays SYNOPSIS_REVISED, and nine claims' values move (among them held-out prediction
+99.2%, the MI gap 0.62, C16's time permutation p 0.072, the operator expectation 20.4); R713's genre map counts 195
+libation records (197) and 199 ledgers (200); the standard filter and R705's lexicon count `*306-TA-JE` once, as FO Zc 1
+is emptied (594 types, 853 tokens), and R705's power is 0.70 (0.675). Two post-hoc test layers, the seven corrections
+alone and with the eleven emptied duplicates, show which step moves each value. R714, regenerated with
+`--refresh-corrections r734`, now marks its downgrade of R525 as a notation artefact, citing R733 (the user's decision
+of 2026-10-26; R733's report is one of R714's inputs); R525 stays QUALIFIED and R712's FAILS row stands. The KU-RO
+rounds keep every tracked value. R727, run again on the new layer outside its registered outputs, keeps both verdicts
+and its 139 benchmark pairs. The sign reader's scores do not move. R729's to R732's errata modules read R710's default
+build() and must not be re-run after R734; R732's adoption script stops with a message if run again, as R716's and
+R728's to R731's do.
 
 ## Cretan Hieroglyphic legacy guard
 
